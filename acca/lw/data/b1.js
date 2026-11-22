@@ -17,7 +17,7 @@
       visual: {
         kind: "flow", title: "Does the CISG apply?",
         steps: [
-          { h: "Sale of goods?", t: "Not mainly services, and not goods made from materials the buyer mostly supplies" },
+          { h: "Sale of goods?", t: "Not mainly services, and not goods made from a substantial part of materials the buyer supplies" },
           { h: "Different states?", t: "Places of business in different states, known when the contract is made" },
           { h: "Contracting State link?", t: "Both states are Contracting States, or the conflict rules lead to one" },
           { h: "Excluded sale?", t: "Not consumer goods, auction, execution, securities, money, ships, aircraft, electricity" },
@@ -205,7 +205,7 @@
       },
       traps: [
         { wrong: "Acceptance takes effect when posted.", right: "Under the CISG it takes effect when it reaches the offeror." },
-        { wrong: "Silence can be acceptance if the offer says so.", right: "Silence or inactivity alone is never acceptance." },
+        { wrong: "Silence can be acceptance if the offer says so.", right: "An offeror cannot impose this: silence or inactivity does not in itself amount to acceptance." },
         { wrong: "Any change to the offer makes a counter-offer.", right: "Immaterial changes give an acceptance unless the offeror objects promptly." },
         { wrong: "A late acceptance is always void.", right: "It works if the offeror promptly treats it as effective." }
       ],
@@ -280,7 +280,7 @@
       answer: 0,
       wrong: { 1: "Nationality is expressly ignored in deciding whether the CISG applies.", 2: "Where directors live is irrelevant; the test is the parties' places of business." },
       why: "The CISG's basic test is that the parties' places of business are in different states, with a link to a Contracting State.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1a-02", o: "b1a", type: "mc", marks: 1, diff: 1,
@@ -289,7 +289,7 @@
       answer: 1,
       wrong: { 0: "Sales of stocks, shares, investment securities, negotiable instruments and money are expressly excluded." },
       why: "Shares are not goods for the CISG's purposes; the Convention excludes sales of securities and money.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1a-03", o: "b1a", type: "mc", marks: 1, diff: 1,
@@ -302,7 +302,7 @@
       answer: 0,
       wrong: { 1: "Nationality is ignored.", 2: "States join the Convention, but it governs contracts between private parties." },
       why: "Places of business in different Contracting States bring a sale of goods within the CISG.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1a-04", o: "b1a", type: "mr", marks: 1, diff: 1,
@@ -311,7 +311,7 @@
       answer: [0, 2],
       wrong: { 1: "A business sale of machine parts is an ordinary sale of goods within the CISG." },
       why: "Sales by auction and sales of ships, vessels, hovercraft or aircraft are among the sales the CISG lists as excluded.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1a-05", o: "b1a", type: "match", marks: 1, diff: 2,
@@ -324,7 +324,7 @@
       cols: ["Governed", "Left out"],
       answer: [0, 1, 1],
       why: "The CISG governs formation and the parties' rights and obligations. Validity and the effect on property in the goods are left to the applicable national law.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1a-06", o: "b1a", type: "mc", marks: 1, diff: 2,
@@ -333,7 +333,7 @@
       answer: 2,
       wrong: { 0: "Late delivery is a breach of the seller's obligations, which the CISG governs.", 1: "Delivering the wrong quantity is non-conformity, which the CISG governs." },
       why: "Liability for death or personal injury is left to national law; the CISG deals with the parties' contractual rights and duties.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1a-07", o: "b1a", type: "mc", marks: 1, diff: 2,
@@ -346,7 +346,7 @@
       answer: 1,
       wrong: { 0: "Made-to-order goods are a sale only if the buyer does not supply a substantial part of the materials.", 2: "The price is irrelevant to this test." },
       why: "A contract for goods to be manufactured is not a sale under the CISG if the party ordering them supplies a substantial part of the materials.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1a-08", o: "b1a", type: "mc", marks: 2, diff: 2,
@@ -360,7 +360,7 @@
       answer: 3,
       wrong: { 0: "The basic test is met, but a listed exclusion takes the sale out.", 1: "A camera is plainly goods.", 2: "The CISG sets no minimum or maximum price." },
       why: "Goods bought for personal, family or household use are excluded unless the seller neither knew nor ought to have known of that use; here the dealer knew.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1a-09", o: "b1a", type: "match", marks: 2, diff: 2,
@@ -374,7 +374,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "Nationality is ignored, and validity (such as mistake) is left to national law. The CISG can apply through private international law, and electricity is an excluded sale.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1a-10", o: "b1a", type: "mc", marks: 2, diff: 3,
@@ -383,7 +383,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also right: nationality is ignored.", 1: "Statement 1 is also right: the international link must be apparent.", 3: "Both statements are right." },
       why: "A party must know the deal is international when it is made, and nationality plays no part: only places of business count.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1a-11", o: "b1a", type: "mr", marks: 2, diff: 2,
@@ -398,7 +398,7 @@
       answer: [0, 2],
       wrong: { 1: "Wheat sold between traders is an ordinary sale of goods.", 3: "Servers bought by a bank for its business are goods within the CISG.", 4: "Fertiliser bought for a business is within the CISG." },
       why: "Ships and vessels, and stocks, shares and investment securities, are on the CISG's list of excluded sales.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1a-12", o: "b1a", type: "mc", marks: 2, diff: 2,
@@ -412,7 +412,7 @@
       answer: 1,
       wrong: { 0: "Ships, vessels, hovercraft and aircraft are excluded.", 2: "Money is excluded.", 3: "Sales on execution or otherwise by authority of law are excluded." },
       why: "Raw cotton sold to a mill is an ordinary commercial sale of goods, so the CISG can apply.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1a-13", o: "b1a", type: "mc", marks: 2, diff: 3,
@@ -426,7 +426,7 @@
       answer: 0,
       wrong: { 1: "The head office is not decisive; the closest place of business is.", 2: "A foreign office counts only if it is the place closest to the contract.", 3: "Firms with several places of business are covered; a rule picks the relevant one." },
       why: "Where a party has several places of business, the relevant one has the closest relationship to the contract and its performance. Here that is State B, so both parties are in one state.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1a-14", o: "b1a", type: "match", marks: 2, diff: 3,
@@ -439,7 +439,7 @@
       cols: ["The CISG can apply", "The CISG does not apply"],
       answer: [0, 1, 0],
       why: "The CISG does not apply where the main part of the supplier's obligations is labour or other services. A sale with a minor service element, and a plain sale of goods, are within it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1a-15", o: "b1a", type: "mc", marks: 1, diff: 1,
@@ -448,7 +448,7 @@
       answer: 1,
       wrong: { 0: "Whether parties are companies, traders or private persons is not taken into account; only consumer purchases are excluded, by their purpose." },
       why: "The CISG ignores the civil or commercial character of the parties; it looks at places of business and the kind of sale.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // b1b: general rules
     {
@@ -458,7 +458,7 @@
       answer: 1,
       wrong: { 0: "The aim is uniform, international reading, not national custom.", 2: "Strict liability is not one of the interpretation aims." },
       why: "The CISG is to be read with regard to its international character, uniformity in its application and good faith in international trade.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1b-02", o: "b1b", type: "mc", marks: 1, diff: 1,
@@ -467,7 +467,7 @@
       answer: 1,
       wrong: { 0: "The CISG requires no writing or other form, unless a state's Article 96 declaration applies." },
       why: "Freedom of form: a contract need not be made or evidenced in writing and may be proved by any means, including witnesses.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1b-03", o: "b1b", type: "mc", marks: 1, diff: 2,
@@ -480,7 +480,7 @@
       answer: 0,
       wrong: { 1: "National law is used only if no general principle settles the question, and then the law chosen by private international law.", 2: "Neither party chooses the gap-filling rule." },
       why: "Gaps in matters the CISG governs are filled by its general principles; only failing those does the applicable national law step in.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1b-04", o: "b1b", type: "mr", marks: 1, diff: 2,
@@ -493,7 +493,7 @@
       answer: [0, 2],
       wrong: { 1: "An unagreed usage binds only if the parties knew or ought to have known of it and it is widely known and regularly observed in their trade." },
       why: "Parties are bound by usages they agreed to and by practices established between themselves.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1b-05", o: "b1b", type: "match", marks: 1, diff: 3,
@@ -505,7 +505,7 @@
       cols: ["By the maker's intent", "As a reasonable person would understand it"],
       answer: [0, 1],
       why: "Intent governs where the other party knew or could not have been unaware of it; otherwise the understanding of a reasonable person of the same kind in the same circumstances applies.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1b-06", o: "b1b", type: "mc", marks: 1, diff: 1,
@@ -514,7 +514,7 @@
       answer: 0,
       wrong: { 1: "Parties cannot extend the CISG's scope by this rule; it lets them exclude or vary it.", 2: "No registration is needed or provided for." },
       why: "Freedom of contract: the parties may exclude the CISG or derogate from or vary most of its provisions.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1b-07", o: "b1b", type: "mc", marks: 1, diff: 2,
@@ -527,7 +527,7 @@
       answer: 1,
       wrong: { 0: "A national usage binds only if it meets the test: known or ought to be known, and widely observed in the trade.", 2: "One party's habit is not a practice established between them." },
       why: "Parties are taken to have agreed to usages they knew or ought to have known that are widely known and regularly observed in international trade of that type.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1b-08", o: "b1b", type: "mc", marks: 2, diff: 2,
@@ -541,7 +541,7 @@
       answer: 3,
       wrong: { 0: "A practice established between the parties binds both of them.", 1: "No writing is needed for a practice to bind.", 2: "Established practices bind the parties and so shape their obligations." },
       why: "Parties are bound by any practices they have established between themselves.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1b-09", o: "b1b", type: "match", marks: 2, diff: 2,
@@ -555,7 +555,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "No form is required, and the reasonable-person test applies where intent was not known. The CISG is read internationally, and its general principles fill gaps before national law.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1b-10", o: "b1b", type: "mc", marks: 2, diff: 2,
@@ -564,7 +564,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: established practices bind the parties.", 2: "Statement 2 is wrong.", 3: "Statement 1 is right: all relevant circumstances count." },
       why: "All relevant circumstances are considered, including negotiations, practices, usages and later conduct, and practices between the parties bind them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1b-11", o: "b1b", type: "mr", marks: 2, diff: 2,
@@ -579,7 +579,7 @@
       answer: [0, 2],
       wrong: { 1: "No signature is required.", 3: "No notarisation or other formality is required.", 4: "Offers may be made orally." },
       why: "The CISG frees contracts from form requirements, allows proof by any means and defines writing to include telegram and telex.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1b-12", o: "b1b", type: "mc", marks: 2, diff: 2,
@@ -593,7 +593,7 @@
       answer: 2,
       wrong: { 0: "International character is named.", 1: "The need to promote uniformity is named.", 3: "Good faith in international trade is named." },
       why: "The CISG's interpretation rule names its international character, uniformity in application and good faith; it says nothing about protecting a weaker party.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1b-13", o: "b1b", type: "mc", marks: 2, diff: 1,
@@ -605,9 +605,9 @@
         "A court must approve the exclusion first"
       ],
       answer: 0,
-      wrong: { 1: "The CISG is not mandatory: parties may exclude it.", 2: "An exclusion takes out the whole Convention, not part of it.", 3: "No court approval is needed." },
+      wrong: { 1: "The CISG is not mandatory: parties may exclude it.", 2: "This clause excludes the whole Convention, not just part of it.", 3: "No court approval is needed." },
       why: "The parties may exclude the application of the CISG; their contract is then governed by the applicable national law.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1b-14", o: "b1b", type: "match", marks: 2, diff: 3,
@@ -620,7 +620,7 @@
       cols: ["Parties may vary", "Parties may not vary"],
       answer: [0, 0, 1],
       why: "Parties may vary any provision except Article 12, which keeps a state's Article 96 writing requirement in force whatever the parties agree.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1b-15", o: "b1b", type: "mc", marks: 1, diff: 2,
@@ -629,7 +629,7 @@
       answer: 0,
       wrong: { 1: "The CISG lets parties modify or end a contract by agreement alone, though a written clause requiring changes in writing must generally be respected." },
       why: "Freedom of form extends to changes: mere agreement is enough to modify or terminate a contract.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // b1c: offers
     {
@@ -639,7 +639,7 @@
       answer: 1,
       wrong: { 0: "Sending is not enough: until it arrives it can still be withdrawn.", 2: "The offeree need not read it; delivery to them or their place of business is enough." },
       why: "An offer takes effect when it reaches the offeree, which includes delivery to its place of business or mailing address.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1c-02", o: "b1c", type: "mc", marks: 1, diff: 1,
@@ -648,7 +648,7 @@
       answer: 0,
       wrong: { 1: "A proposal not addressed to specific persons is only an invitation, unless its maker clearly indicates otherwise." },
       why: "An offer must be addressed to one or more specific persons; general proposals are treated as invitations to make offers.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1c-03", o: "b1c", type: "mc", marks: 1, diff: 2,
@@ -657,7 +657,7 @@
       answer: 0,
       wrong: { 1: "Delivery terms can be filled in by the CISG's own rules; they are not required.", 2: "Payment method is not part of the definiteness test." },
       why: "An offer is sufficiently definite if it indicates the goods and expressly or impliedly fixes or makes provision for determining the quantity and the price.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1c-04", o: "b1c", type: "mr", marks: 1, diff: 2,
@@ -670,7 +670,7 @@
       answer: [0, 2],
       wrong: { 1: "The means of sending an offer does not affect whether it can be revoked." },
       why: "An offer cannot be revoked if it indicates that it is irrevocable, or if the offeree reasonably relied on it as irrevocable and acted in reliance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1c-05", o: "b1c", type: "match", marks: 1, diff: 2,
@@ -682,7 +682,7 @@
       cols: ["Withdrawal", "Revocation"],
       answer: [0, 1],
       why: "Withdrawal stops an offer before it takes effect; revocation cancels an effective offer, and only until the offeree dispatches an acceptance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1c-06", o: "b1c", type: "mc", marks: 1, diff: 2,
@@ -691,7 +691,7 @@
       answer: 2,
       wrong: { 0: "Drafting an acceptance does not stop a revocation that arrives first.", 1: "Considering the offer does not protect the offeree." },
       why: "Once the offeree has dispatched an acceptance, the offer can no longer be revoked, even though the acceptance takes effect only on arrival.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1c-07", o: "b1c", type: "mc", marks: 1, diff: 1,
@@ -700,7 +700,7 @@
       answer: 2,
       wrong: { 0: "A private decision has no effect until communicated.", 1: "A rejection takes effect on arrival, not on dispatch." },
       why: "An offer, even an irrevocable one, is terminated when a rejection reaches the offeror.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1c-08", o: "b1c", type: "mc", marks: 2, diff: 2,
@@ -714,7 +714,7 @@
       answer: 0,
       wrong: { 1: "Before an offer arrives, it can be withdrawn; revocation concerns offers already effective.", 2: "The offer never took effect, so there is nothing for the buyer to reply to.", 3: "Any means of communication may be used to withdraw an offer." },
       why: "An offer may be withdrawn if the withdrawal reaches the offeree before or at the same time as the offer.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1c-09", o: "b1c", type: "match", marks: 2, diff: 3,
@@ -728,7 +728,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Withdrawal works even for irrevocable offers, and a rejection ends any offer. Revocation is too late once an acceptance is dispatched, and an offer needs an intention to be bound.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1c-10", o: "b1c", type: "mc", marks: 2, diff: 2,
@@ -737,13 +737,13 @@
       answer: 3,
       wrong: { 0: "Statement 1 is wrong: an offer must show an intention to be bound.", 1: "Statement 2 is wrong: the rule is the other way round.", 2: "Both statements are wrong." },
       why: "An offer needs definiteness and an intention to be bound. A proposal to the public is only an invitation, unless its maker clearly indicates otherwise.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1c-11", o: "b1c", type: "mr", marks: 2, diff: 3,
       stem: "An offeror fixes a period for acceptance. Which TWO of the following statements about when that period starts are correct under the CISG?",
       options: [
-        "A period set in a letter runs from the date shown on the letter",
+        "A period set in a letter runs from its date, or the envelope's if undated",
         "A period set by telephone runs from when the offer reaches the offeree",
         "A period set in a letter runs from when the offeree opens it",
         "A period set by telephone runs from when the offeror dials",
@@ -752,7 +752,7 @@
       answer: [0, 1],
       wrong: { 2: "For a letter the period runs from the date shown on it (or the envelope), not from opening.", 3: "For instant means the period runs from arrival, not from dialling.", 4: "For a letter the start is the date shown on it, not its arrival." },
       why: "For a letter the period runs from the date shown on it or, failing that, on the envelope; for telephone and other instant means, from when the offer reaches the offeree.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1c-12", o: "b1c", type: "mc", marks: 2, diff: 2,
@@ -766,7 +766,7 @@
       answer: 3,
       wrong: { 0: "A rejection ends the offer when it reaches the offeror.", 1: "An effective revocation ends the offer.", 2: "The offer lapses when the fixed time passes." },
       why: "Silence during the acceptance period has no effect: the offer stays open until it lapses, is rejected or is effectively revoked.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1c-13", o: "b1c", type: "mc", marks: 2, diff: 3,
@@ -780,7 +780,7 @@
       answer: 1,
       wrong: { 0: "Revocation before acceptance is normally possible, but not for an offer the offeree reasonably relied on.", 2: "Irrevocable offers are the exception to this rule.", 3: "Most CISG offers can be revoked until an acceptance is dispatched." },
       why: "An offer cannot be revoked if it was reasonable for the offeree to rely on it as irrevocable and the offeree acted in reliance on it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1c-14", o: "b1c", type: "match", marks: 2, diff: 2,
@@ -793,7 +793,7 @@
       cols: ["Has reached", "Has not reached"],
       answer: [0, 0, 1],
       why: "A communication reaches the offeree when made orally to it or delivered to it, its place of business or mailing address. A lost letter never reaches it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1c-15", o: "b1c", type: "mc", marks: 1, diff: 2,
@@ -802,7 +802,7 @@
       answer: 0,
       wrong: { 1: "The CISG expressly provides that an oral offer must be accepted immediately unless the circumstances show otherwise." },
       why: "An oral offer lapses if not accepted at once, unless the circumstances show that more time was intended.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // b1d: acceptance
     {
@@ -811,8 +811,8 @@
       options: ["conduct", "silence", "performance"],
       answer: 1,
       wrong: { 0: "Conduct indicating assent can be an acceptance.", 2: "Performing an act such as dispatching the goods can be an acceptance where allowed." },
-      why: "Acceptance needs a statement or conduct indicating assent; silence or inactivity alone is never enough.",
-      rev: []
+      why: "Acceptance needs a statement or conduct indicating assent; silence or inactivity is not enough in itself.",
+      rev: ['solve', 'fact']
     },
     {
       id: "b1d-02", o: "b1d", type: "mc", marks: 1, diff: 1,
@@ -821,7 +821,7 @@
       answer: 1,
       wrong: { 0: "The CISG has no posting rule: acceptance takes effect when the indication of assent reaches the offeror." },
       why: "A CISG acceptance becomes effective when it reaches the offeror, within the time fixed or a reasonable time.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1d-03", o: "b1d", type: "mc", marks: 1, diff: 1,
@@ -830,7 +830,7 @@
       answer: 1,
       wrong: { 0: "An offer alone makes no contract.", 2: "Delivery is performance of a contract already made." },
       why: "A contract is concluded at the moment an acceptance of an offer becomes effective.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1d-04", o: "b1d", type: "mr", marks: 1, diff: 1,
@@ -839,7 +839,7 @@
       answer: [0, 2],
       wrong: { 1: "Silence or inactivity does not in itself amount to acceptance." },
       why: "A statement made by, or other conduct of, the offeree indicating assent to an offer is an acceptance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1d-05", o: "b1d", type: "match", marks: 1, diff: 1,
@@ -851,7 +851,7 @@
       cols: ["Acceptance", "Counter-offer"],
       answer: [1, 0],
       why: "Time of delivery is a material term, so changing it makes the reply a rejection and counter-offer. A reply on the exact terms is an acceptance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1d-06", o: "b1d", type: "mc", marks: 1, diff: 2,
@@ -860,7 +860,7 @@
       answer: 2,
       wrong: { 0: "The offeror must act without delay, not within a long period.", 1: "No formality is needed; an oral message or a notice is enough." },
       why: "A late acceptance works if the offeror without delay informs the offeree orally, or dispatches a notice, that it treats it as effective.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1d-07", o: "b1d", type: "mc", marks: 1, diff: 3,
@@ -869,7 +869,7 @@
       answer: 0,
       wrong: { 1: "Where acceptance by an act without notice is allowed, the offeror need not learn of it first.", 2: "Arrival of the goods is later performance." },
       why: "Where the offer, practices or usage let the offeree accept by an act without notice, acceptance takes effect when the act is performed, within the time allowed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1d-08", o: "b1d", type: "mc", marks: 2, diff: 2,
@@ -883,7 +883,7 @@
       answer: 1,
       wrong: { 0: "The reply does not accept the offer as it stands.", 2: "A counter-offer needs its own acceptance before any contract exists.", 3: "Only immaterial changes become part of a contract unless rejected; this change is material." },
       why: "The place of delivery is a material term, so the reply is a rejection and a counter-offer.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1d-09", o: "b1d", type: "match", marks: 2, diff: 3,
@@ -897,7 +897,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Acceptances can be withdrawn like offers, and immaterial changes give an acceptance unless promptly objected to. The contract then includes the changes, and dispute-settlement terms are material.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1d-10", o: "b1d", type: "mc", marks: 2, diff: 3,
@@ -905,8 +905,8 @@
       options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
       answer: 2,
       wrong: { 0: "Statement 2 is also right.", 1: "Statement 1 is also right: a delayed letter can still be effective.", 3: "Both statements are right." },
-      why: "A letter delayed in transit works as an acceptance unless the offeror promptly treats the offer as lapsed, and silence alone is never acceptance.",
-      rev: []
+      why: "A letter delayed in transit works as an acceptance unless the offeror promptly treats the offer as lapsed, and silence alone is not acceptance.",
+      rev: ['solve', 'fact']
     },
     {
       id: "b1d-11", o: "b1d", type: "mr", marks: 2, diff: 2,
@@ -921,7 +921,7 @@
       answer: [1, 3],
       wrong: { 0: "The CISG has no posting rule.", 2: "An uncommunicated decision has no effect.", 4: "No confirmation is needed; the contract is made when acceptance takes effect." },
       why: "Acceptance takes effect when the indication of assent reaches the offeror, and silence or inactivity alone is not acceptance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1d-12", o: "b1d", type: "mc", marks: 2, diff: 2,
@@ -935,7 +935,7 @@
       answer: 3,
       wrong: { 0: "Quantity is listed as material.", 1: "Time of delivery is listed as material.", 2: "Settlement of disputes is listed as material." },
       why: "The CISG treats terms on price, payment, quality, quantity, delivery, liability and disputes as material. An order number on an invoice touches none of these.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1d-13", o: "b1d", type: "mc", marks: 2, diff: 2,
@@ -949,7 +949,7 @@
       answer: 0,
       wrong: { 1: "No written confirmation is required.", 2: "A late acceptance can still work if the offeror promptly treats it as effective.", 3: "The late acceptance itself becomes effective; no new offer is needed." },
       why: "A late acceptance is effective if the offeror without delay informs the offeree orally, or by notice, that it treats it as effective.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1d-14", o: "b1d", type: "match", marks: 2, diff: 3,
@@ -962,7 +962,7 @@
       cols: ["When it reaches the offeror", "When the act is performed"],
       answer: [0, 1, 0],
       why: "Communicated acceptances take effect when they reach the offeror. Where acceptance by an act without notice is allowed, it takes effect when the act is performed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1d-15", o: "b1d", type: "mc", marks: 1, diff: 1,
@@ -971,7 +971,7 @@
       answer: 1,
       wrong: { 0: "Assent must be indicated by a statement or conduct and must reach the offeror; a private decision does nothing." },
       why: "Acceptance needs an indication of assent that reaches the offeror, so an uncommunicated decision forms no contract.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // b1e: ICC Incoterms
     {
@@ -981,7 +981,7 @@
       answer: 1,
       wrong: { 0: "UNCITRAL drafted the CISG and the arbitration Model Law, not Incoterms.", 2: "The WTO deals with trade rules between governments." },
       why: "The International Chamber of Commerce publishes the Incoterms rules; the current edition is Incoterms 2020.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1e-02", o: "b1e", type: "mc", marks: 1, diff: 1,
@@ -990,7 +990,7 @@
       answer: 1,
       wrong: { 0: "Incoterms deal with delivery, costs, risk and duties such as customs; ownership is left to the contract and the applicable law." },
       why: "Risk and ownership are different: Incoterms fix when risk passes but say nothing about transfer of title.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1e-03", o: "b1e", type: "mc", marks: 1, diff: 1,
@@ -999,7 +999,7 @@
       answer: 2,
       wrong: { 0: "DDP is the opposite: the seller delivers at the destination, cleared for import.", 1: "Under CIF the seller pays freight and insurance to the destination port." },
       why: "Under EXW the seller just makes the goods available at its premises or another named place, not loaded and not cleared for export.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1e-04", o: "b1e", type: "mr", marks: 1, diff: 1,
@@ -1008,7 +1008,7 @@
       answer: [0, 2],
       wrong: { 1: "Under FOB the seller has no duty to insure; the buyer arranges carriage and any insurance." },
       why: "CIF and CIP are the only rules that oblige the seller to insure; CIP requires the higher level of cover.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1e-05", o: "b1e", type: "match", marks: 1, diff: 2,
@@ -1017,7 +1017,7 @@
       cols: ["Sea and inland waterway only", "Any mode of transport"],
       answer: [0, 1, 1],
       why: "FAS, FOB, CFR and CIF are for sea and inland waterway; the other seven rules, including DAP and CPT, suit any mode.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1e-06", o: "b1e", type: "mc", marks: 1, diff: 1,
@@ -1026,7 +1026,7 @@
       answer: 0,
       wrong: { 1: "Handover to the first carrier is the delivery point under CPT and CIP.", 2: "Alongside the ship is the delivery point under FAS." },
       why: "Free On Board: the seller delivers, and risk passes, when the goods are on board the vessel the buyer nominated.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1e-07", o: "b1e", type: "mc", marks: 1, diff: 2,
@@ -1035,7 +1035,7 @@
       answer: 2,
       wrong: { 0: "Under DAP the goods are delivered ready for unloading; the buyer unloads.", 1: "Under DDP the goods are delivered ready for unloading, though cleared for import." },
       why: "DPU, Delivered at Place Unloaded, is the only Incoterms rule that requires the seller to unload at the destination.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1e-08", o: "b1e", type: "mc", marks: 2, diff: 2,
@@ -1049,7 +1049,7 @@
       answer: 3,
       wrong: { 0: "Paying freight to the destination does not keep the risk with the seller.", 1: "The seller insures for the buyer's benefit; it does not bear the risk.", 2: "Incoterms do not split risk; it passes at a single point." },
       why: "Under CIF the seller delivers, and risk passes, when the goods are on board at shipment. The buyer bears the loss but can claim on the insurance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1e-09", o: "b1e", type: "match", marks: 2, diff: 2,
@@ -1063,7 +1063,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 1, 0],
       why: "Incoterms apply only by agreement, and under DDP the seller handles import clearance. Under EXW the seller does not load, and Incoterms never fix the price.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1e-10", o: "b1e", type: "mc", marks: 2, diff: 3,
@@ -1072,7 +1072,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also right.", 1: "Statement 1 is also right: the C rules split cost and risk.", 3: "Both statements are right." },
       why: "C rules have two critical points: risk passes at shipment, cost runs to destination. Under D rules the seller bears risk until delivery at the destination.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1e-11", o: "b1e", type: "mr", marks: 2, diff: 2,
@@ -1087,7 +1087,7 @@
       answer: [0, 3],
       wrong: { 1: "Incoterms allocate carriage costs.", 2: "Incoterms fix when risk passes.", 4: "Incoterms say who clears goods for export." },
       why: "Incoterms deal with delivery, costs, risk and duties such as customs. Transfer of ownership and remedies for breach are outside them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1e-12", o: "b1e", type: "mc", marks: 2, diff: 2,
@@ -1096,7 +1096,7 @@
       answer: 2,
       wrong: { 0: "FCA (Free Carrier) is an Incoterms 2020 rule.", 1: "DPU (Delivered at Place Unloaded) is an Incoterms 2020 rule.", 3: "CIP (Carriage and Insurance Paid To) is an Incoterms 2020 rule." },
       why: "DAT (Delivered at Terminal) appeared in Incoterms 2010; Incoterms 2020 replaced it with DPU, which allows any place of unloading.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1e-13", o: "b1e", type: "mc", marks: 2, diff: 3,
@@ -1110,7 +1110,7 @@
       answer: 1,
       wrong: { 0: "Where delivery is at the seller's premises under FCA, the seller loads and clears for export.", 2: "Under FCA the buyer arranges and pays main carriage.", 3: "FCA imposes no duty on the seller to insure." },
       why: "Under FCA at the seller's premises, delivery is made when the goods are loaded on the buyer's carrier's vehicle; the seller also clears them for export.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1e-14", o: "b1e", type: "match", marks: 2, diff: 2,
@@ -1119,7 +1119,7 @@
       cols: ["The seller", "The buyer"],
       answer: [1, 1, 1, 0],
       why: "The buyer clears for import under every rule except DDP, where the seller delivers cleared for import with duties paid.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1e-15", o: "b1e", type: "mc", marks: 1, diff: 2,
@@ -1128,7 +1128,7 @@
       answer: 0,
       wrong: { 1: "Incoterms 2020 raised the minimum cover for CIP, while CIF kept the lower minimum." },
       why: "Under Incoterms 2020, CIP requires wide cover (Institute Cargo Clauses (A)), while CIF requires only the minimum (Clauses (C)), unless the parties agree otherwise.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -1148,7 +1148,7 @@
           answer: 2,
           wrong: { 0: "The CISG applies unless excluded; no express choice is needed.", 1: "Cloth is an ordinary sale of goods, not an excluded sale.", 3: "The CISG governs both formation and the parties' rights and obligations." },
           why: "A sale of goods between parties with places of business in different Contracting States is within the CISG unless they exclude it.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b1-01-2", type: "match", marks: 2, diff: 3,
@@ -1162,7 +1162,7 @@
           cols: ["True", "False"],
           answer: [1, 0, 1, 0],
           why: "The offer said it was irrevocable, so it could not be revoked, though it could have been withdrawn before arrival. Changing the place of delivery is material, so the reply is a rejection and counter-offer, which ends even an irrevocable offer.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b1-01-3", type: "mc", marks: 2, diff: 2,
@@ -1176,10 +1176,10 @@
           answer: 1,
           wrong: { 0: "A counter-offer needs acceptance, and silence alone is not acceptance.", 2: "The original offer ended when the counter-offer reached Zephyr.", 3: "The CISG sets no period after which silence turns into acceptance." },
           why: "Lumiere's reply is a counter-offer. Zephyr's silence or inactivity does not in itself amount to acceptance, so no contract exists yet.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };
