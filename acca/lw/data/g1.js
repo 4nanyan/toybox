@@ -8,7 +8,7 @@
       points: [
         { h: "What liquidation is", t: "**Liquidation** (winding up) ends a company's life: a **liquidator** collects and sells its assets, pays its debts and returns any surplus to the members. The company is then **dissolved**." },
         { h: "Members' voluntary liquidation", t: "An **MVL** is for a **solvent** company: one able to pay all its debts. Owners use it when the company has served its purpose, for example on retirement or a group reorganisation." },
-        { h: "Declaration of solvency", t: "The **directors** (or a majority of them) make a formal declaration that, after full inquiry, the company will pay its debts in full within a stated period of **no more than 12 months**. It includes a statement of assets and liabilities." },
+        { h: "Declaration of solvency", t: "The **directors** (or a majority of them) make a formal declaration that, after full inquiry, the company will pay its debts in full within **no more than 12 months**, with a statement of assets and liabilities." },
         { h: "Timing and honesty", t: "The declaration must be made within **five weeks before** the resolution to wind up. A director who makes it **without reasonable grounds** commits a **criminal offence**." },
         { h: "Start and liquidator", t: "The members pass a **special resolution** to wind up, and the liquidation starts then. The **members** appoint the liquidator; the creditors, who will be paid in full, have no say." },
         { h: "Directors and liquidator", t: "Once the liquidator is appointed, the **directors' powers cease**, except as the members or the liquidator allow. The liquidator pays every debt, then returns the **surplus** to the members." },
@@ -114,7 +114,7 @@
         { h: "What it is", t: "**Compulsory liquidation** is a winding up **ordered by the court** on a **petition**. It is the usual route for a creditor who is not being paid." },
         { h: "Who may petition", t: "The **company** itself (after a special resolution), its **directors**, one or more **creditors**, and **members** (contributories). The state may also petition in the public interest." },
         { h: "Inability to pay debts", t: "The most common ground. It is shown by a **formal written demand** for a debt above a legal minimum left unpaid for **three weeks**, an **unpaid court judgment**, or proof the company cannot pay debts as they fall due." },
-        { h: "Just and equitable", t: "The court may wind up where it is **just and equitable**: a member **excluded from management** of a company run like a partnership (**Ebrahimi v Westbourne Galleries**, 1973), **deadlock** (**Re Yenidje Tobacco**, 1916), or a **failed main purpose** (**Re German Date Coffee**, 1882)." },
+        { h: "Just and equitable", t: "The court may wind up where it is **just and equitable**: a member **excluded from management** of a quasi-partnership (**Ebrahimi v Westbourne Galleries**, 1973), **deadlock** (**Re Yenidje Tobacco**, 1916), or a **failed main purpose** (**Re German Date Coffee**, 1882)." },
         { h: "Other grounds", t: "A **special resolution** of the company to be wound up by the court; a **public company** without a **trading certificate** after a year; a company that does not **start business** within a year or **stops** for a whole year." },
         { h: "Petition to order", t: "The petition is presented; the court may appoint a **provisional liquidator** to protect the assets; at the **hearing** the court decides; if it makes a **winding-up order**, a court officer usually becomes liquidator." },
         { h: "Effects", t: "The liquidation is treated as starting when the **petition was presented**. Dispositions of property after that are **void** unless the court approves; legal actions against the company **stop**; the order acts as **notice of dismissal** to employees." }
@@ -161,7 +161,7 @@
     },
     g1d: {
       cap: "Who is paid first",
-      tldr: "A liquidator pays fixed charge holders, then costs, preferential creditors, floating charges, unsecured creditors, deferred debts and members.",
+      tldr: "A liquidator pays fixed charges, then costs, preferential debts, floating charges, unsecured creditors, deferred debts, members.",
       icon: "layers",
       points: [
         { h: "Fixed charges first", t: "Holders of a **fixed charge** are paid from the sale of the **asset** the charge covers. If it raises less than the debt, the **shortfall** ranks as an unsecured debt." },
@@ -218,7 +218,7 @@
     },
     g1e: {
       cap: "Why administration?",
-      tldr: "Administration aims first to rescue the company; failing that, a better result for creditors than liquidation; last, to pay secured or preferential creditors.",
+      tldr: "Administration aims to rescue the company; failing that, a better result for creditors; last, to pay secured or preferential creditors.",
       icon: "shield",
       points: [
         { h: "What it is", t: "**Administration** puts a company in financial difficulty under the control of an **administrator**, an insolvency practitioner, while a **moratorium** protects it from its creditors." },
@@ -265,12 +265,12 @@
       }
     },
     g1f: {
-      cap: "Appointing an administrator",
-      tldr: "The court, a qualifying floating charge holder, or the company or its directors appoint an administrator; a moratorium then shields the company.",
+      cap: "Appointment",
+      tldr: "The court, a qualifying floating charge holder, or the company or its directors appoint an administrator; a moratorium then follows.",
       icon: "lock",
       points: [
         { h: "Who can be appointed", t: "Only a qualified **insolvency practitioner** may act as administrator." },
-        { h: "By the court", t: "The company, its directors or one or more **creditors** may apply. The court makes an order if the company **is or is likely to become unable to pay its debts** and the order is **reasonably likely to achieve** the purpose of administration." },
+        { h: "By the court", t: "The company, its directors or **creditors** may apply. The court acts if the company **is or is likely to become unable to pay its debts** and the order is **reasonably likely to achieve** the purpose of administration." },
         { h: "Out of court: charge holder", t: "The holder of a **qualifying floating charge** (over the whole or most of the company's property) may appoint an administrator by filing notice at court, without a hearing." },
         { h: "Out of court: company", t: "The **company** or its **directors** may also appoint out of court by filing notice. An **unsecured creditor** cannot: it must apply to the court." },
         { h: "The moratorium", t: "While the company is in administration, without the administrator's consent or the court's permission no one may **wind it up**, **enforce security**, **repossess goods** held under hire purchase or **start legal proceedings** against it." },
@@ -313,14 +313,14 @@
       }
     },
     g1g: {
-      cap: "The administrator's job",
-      tldr: "An administrator acts as the company's agent with wide powers to manage it, and must act for the creditors as a whole, quickly and efficiently.",
+      cap: "Powers and duties",
+      tldr: "An administrator is the company's agent, with wide powers to manage it, and must act for the creditors as a whole, quickly and efficiently.",
       icon: "target",
       points: [
         { h: "Agent and officer", t: "The administrator acts as the company's **agent**, so contracts made bind the company. An administrator is also an **officer of the court**." },
         { h: "Management powers", t: "Power to do **anything necessary** to manage the company's affairs, business and property: carry on the business, **sell assets**, **borrow**, bring or defend **legal proceedings** in the company's name." },
         { h: "Directors and meetings", t: "The administrator may **remove and appoint directors**, call **meetings** of members or creditors, and apply to the court for **directions**." },
-        { h: "Charged property", t: "Property under a **floating charge** may be sold as if uncharged; the charge holder keeps the **same priority** over the proceeds. Property under a **fixed charge** may be sold only with the **court's permission**, the proceeds going to that charge holder." },
+        { h: "Charged property", t: "**Floating-charge** property may be sold as if uncharged; the holder keeps the **same priority** over the proceeds. **Fixed-charge** property needs the **court's permission**, and the proceeds go to that charge holder." },
         { h: "Main duties", t: "Act in the interests of the **creditors as a whole**; perform the functions as **quickly and efficiently** as reasonably practicable; take **custody or control** of all the company's property." },
         { h: "Proposals", t: "The administrator obtains a **statement of affairs** from the officers and sends **proposals** for achieving the purpose to the creditors for **approval**, then manages the company in line with them." },
         { h: "Answerable to the court", t: "A creditor or member may apply to the court if the administrator acts, or proposes to act, so as to **unfairly harm** their interests." }
@@ -475,7 +475,7 @@
     },
     {
       id: "g1a-11", o: "g1a", type: "match", marks: 2, diff: 2,
-      stem: "Members' voluntary liquidation: is each of the following statements true or false?",
+      stem: "Are these statements about a members' voluntary liquidation true or false?",
       rows: [
         "It can close a company that has served its purpose but can pay its debts",
         "The declaration of solvency is made by the members in general meeting",
@@ -782,13 +782,13 @@
       id: "g1c-08", o: "g1c", type: "mc", marks: 2, diff: 2,
       stem: "Which of the following is an effect of a winding-up order?",
       options: [
-        "Legal actions against the company stop unless the court allows them",
         "The directors carry on managing with full powers",
         "The company's debts are cancelled",
-        "Every member becomes liable for the company's debts"
+        "Every member becomes liable for the company's debts",
+        "Legal actions against the company stop unless the court allows them"
       ],
-      answer: 0,
-      wrong: { 1: "Control passes to the liquidator, and the directors' powers end.", 2: "Debts are not cancelled; they are paid as far as the assets allow.", 3: "Members of a limited company are liable only for any amount unpaid on their shares." },
+      answer: 3,
+      wrong: { 0: "Control passes to the liquidator, and the directors' powers end.", 1: "Debts are not cancelled; they are paid as far as the assets allow.", 2: "Members of a limited company are liable only for any amount unpaid on their shares." },
       why: "On a winding-up order, proceedings against the company are stayed unless the court gives permission, so that creditors are treated in the legal order.",
       rev: []
     },
@@ -1138,7 +1138,7 @@
     },
     {
       id: "g1e-10", o: "g1e", type: "match", marks: 2, diff: 2,
-      stem: "Purpose of administration: is each of the following statements true or false?",
+      stem: "Decide whether each statement about the purpose of administration is true or false.",
       rows: [
         "A sale of the business as a going concern usually fetches more than a break-up",
         "Administration protects the company from creditors' legal actions while it lasts",
@@ -1331,13 +1331,13 @@
       id: "g1f-12", o: "g1f", type: "mc", marks: 2, diff: 2,
       stem: "Ravensby Bank holds a floating charge over the whole of Hollin Ltd's property. Hollin has failed to repay the loan on time.\nHow may Ravensby put Hollin into administration?",
       options: [
-        "By appointing an administrator out of court",
         "Only by winning a court hearing",
         "By seizing all Hollin's assets itself",
-        "Only with the consent of Hollin's members"
+        "Only with the consent of Hollin's members",
+        "By appointing an administrator out of court"
       ],
-      answer: 0,
-      wrong: { 1: "A qualifying floating charge holder need not go through a hearing.", 2: "Seizing assets is not a route into administration.", 3: "The members' consent is not needed." },
+      answer: 3,
+      wrong: { 0: "A qualifying floating charge holder need not go through a hearing.", 1: "Seizing assets is not a route into administration.", 2: "The members' consent is not needed." },
       why: "A charge over the whole of the company's property is a qualifying floating charge, whose holder may appoint an administrator by filing notice at court.",
       rev: []
     },
@@ -1508,13 +1508,13 @@
       id: "g1g-13", o: "g1g", type: "mc", marks: 2, diff: 3,
       stem: "The creditors of Ashby Foods Ltd reject the administrator's proposals.\nWhat follows?",
       options: [
-        "The administrator reports this to the court, which may end the administration or make another order",
-        "The proposals take effect anyway",
-        "The creditors appoint new directors",
-        "The company is dissolved at once"
+        "The proposals take effect anyway, without approval",
+        "The creditors take over and appoint new directors",
+        "The company is dissolved at once, with no liquidation",
+        "The administrator reports to the court, which may end the appointment"
       ],
-      answer: 0,
-      wrong: { 1: "Proposals bind only once the creditors approve them.", 2: "Creditors have no power to appoint directors.", 3: "Dissolution needs its own procedure; it does not follow at once." },
+      answer: 3,
+      wrong: { 0: "Proposals bind only once the creditors approve them.", 1: "Creditors have no power to appoint directors.", 2: "Dissolution needs its own procedure; it does not follow at once." },
       why: "If the creditors do not approve the proposals, the administrator reports to the court, which may end the appointment or make any other order it thinks fit.",
       rev: []
     },
