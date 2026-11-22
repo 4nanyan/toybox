@@ -12,7 +12,7 @@
         { h: "Limited partnership", t: "A **limited partnership** has at least one **general partner** with unlimited liability and one or more **limited partners**, whose liability is limited to the **capital they agreed to contribute**. It must be **registered** to exist as such." },
         { h: "The limited partner's bargain", t: "A limited partner must **not take part in managing** the business and has **no power to bind the firm**. One who does take part in management becomes liable for the firm's debts **like a general partner** while doing so." },
         { h: "Capital stays in", t: "A limited partner may **not withdraw** the capital contributed while still a partner. If capital is taken back, the limited partner stays liable up to the amount withdrawn." },
-        { h: "Other differences", t: "The **death or bankruptcy** of a limited partner does not end a limited partnership, and a limited partner cannot end the firm by giving notice. A limited partner's share may be passed on with the general partners' consent." }
+        { h: "Other differences", t: "As a rule, the **death or bankruptcy** of a limited partner does not end a limited partnership, and a limited partner cannot end the firm by giving notice. A limited partner's share may be passed on with the general partners' consent." }
       ],
       visual: {
         kind: "compare", title: "Ordinary and limited partnerships",
@@ -64,7 +64,7 @@
         { h: "Three elements", t: "There must be (1) a **business** (any trade, occupation or profession), (2) carried on **in common** by the partners, and (3) **with a view of profit**. A plan to make a profit is enough, even if none is made." },
         { h: "Profit sharing as evidence", t: "Sharing profits is **strong evidence** of a partnership but **not conclusive** (Cox v Hickman). Sharing gross returns, being paid a share of profits as wages, or as interest on a loan, does not by itself make someone a partner." },
         { h: "The partnership agreement", t: "Partners usually set their terms in a **partnership agreement**: the firm's name and business, capital, how **profits and losses** are shared, salaries and drawings, **management** and voting, admitting, **retiring** and **expelling** partners, and how the firm ends." },
-        { h: "Default rules", t: "Where the agreement is **silent**, partnership law fills the gap: partners share **capital and profits equally**, bear **losses** in the same shares, may all **take part in management**, receive **no salary** and no interest on capital." },
+        { h: "Default rules", t: "Where the agreement is **silent**, partnership law fills the gap: partners share **profits equally**, whatever capital each put in, bear **losses** in the same shares, may all **take part in management**, receive **no salary** and no interest on capital." },
         { h: "Decisions", t: "Ordinary matters are settled by a **majority** of partners. Changing the **nature of the business** or **admitting a new partner** needs **every partner's consent**. A partner can be **expelled** only if the agreement allows it." },
         { h: "Duties to each other", t: "Partners owe each other the **utmost good faith**: they must give true accounts and full information, hand over any **private profit** made from firm business and not run a **competing business** without consent." }
       ],
@@ -97,7 +97,7 @@
       traps: [
         { wrong: "A partnership needs a written agreement.", right: "It can arise by spoken agreement or by conduct alone." },
         { wrong: "Anyone who shares profits is a partner.", right: "Profit sharing is strong evidence but not conclusive; the whole facts decide." },
-        { wrong: "Profits follow the capital each partner put in.", right: "Without an agreement, profits and capital are shared equally." },
+        { wrong: "Profits follow the capital each partner put in.", right: "Without an agreement, profits are shared equally, whatever capital each partner put in." },
         { wrong: "A majority can admit a new partner.", right: "Admitting a partner needs the consent of every existing partner." },
         { wrong: "Partners are paid a salary for their work.", right: "No partner is entitled to a salary unless the agreement provides one." }
       ],
@@ -274,7 +274,7 @@
       answer: 1,
       wrong: { 0: "Growth is not part of the definition; the aim must be profit.", 2: "The business need not be a trade; professions and occupations count too. The aim is profit." },
       why: "Partnership is defined as persons carrying on a business in common with a view of profit. Any business counts, and an aim of profit is needed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-02", o: "d2a", type: "mc", marks: 1, diff: 1,
@@ -283,7 +283,7 @@
       answer: 0,
       wrong: { 1: "Limited liability for some partners is possible only in a registered limited partnership, not an ordinary one." },
       why: "In an ordinary (general) partnership each partner can be made to pay the firm's debts from their own assets if the firm's assets are not enough.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-03", o: "d2a", type: "mc", marks: 1, diff: 1,
@@ -292,7 +292,7 @@
       answer: 0,
       wrong: { 1: "Liability is measured by capital, not by profit.", 2: "An equal share of all debts would be unlimited liability split between partners, not limited liability." },
       why: "In a limited partnership a limited partner risks only the capital they agreed to put in, as long as they keep out of management.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-04", o: "d2a", type: "mc", marks: 1, diff: 2,
@@ -301,7 +301,7 @@
       answer: 1,
       wrong: { 0: "A firm of limited partners only would leave no one with unlimited liability, which is not allowed.", 2: "A partnership needs at least two persons, and one must be a general partner." },
       why: "A limited partnership must have at least one general partner with unlimited liability and at least one limited partner.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-05", o: "d2a", type: "mr", marks: 1, diff: 2,
@@ -314,7 +314,7 @@
       answer: [0, 2],
       wrong: { 1: "A limited partner is not an agent of the firm and has no power to bind it." },
       why: "In return for limited liability, a limited partner keeps out of management and leaves the agreed capital in the firm. Only general partners can bind it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-06", o: "d2a", type: "match", marks: 1, diff: 2,
@@ -327,7 +327,7 @@
       cols: ["Ordinary partnership", "Limited partnership"],
       answer: [0, 1, 1],
       why: "An ordinary partnership arises from the facts without formality. A limited partnership must be registered, and its limited partners risk only their capital.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-07", o: "d2a", type: "mc", marks: 1, diff: 2,
@@ -336,7 +336,7 @@
       answer: 1,
       wrong: { 0: "Trust law is not the basis on which a partner acts for the firm.", 2: "Insolvency law matters when a firm fails, but it does not explain why a partner can act for the firm." },
       why: "Each partner is an agent of the firm and of the other partners, so the law of agency governs how partners bind one another.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-08", o: "d2a", type: "mc", marks: 2, diff: 2,
@@ -345,7 +345,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: a limited partnership must be registered.", 2: "Only statement 1 is correct; registration is required.", 3: "Statement 1 is correct: there must be at least one general partner." },
       why: "A limited partnership needs at least one general partner with unlimited liability, and it exists as a limited partnership only once registered.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-09", o: "d2a", type: "mc", marks: 2, diff: 2,
@@ -359,7 +359,7 @@
       answer: 1,
       wrong: { 0: "Limited liability depends on the limited partner keeping out of management.", 2: "Her conduct affects her own liability; it does not turn the firm into an ordinary partnership.", 3: "That is the normal limited position, which she loses by managing." },
       why: "A limited partner who takes part in management is liable for the firm's debts incurred during that time as though a general partner.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-10", o: "d2a", type: "match", marks: 2, diff: 2,
@@ -373,7 +373,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 0],
       why: "Partnership needs two or more persons. General partners in a limited partnership are liable without limit. A limited partner cannot dissolve the firm by notice, and their death does not end it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-11", o: "d2a", type: "mr", marks: 2, diff: 2,
@@ -388,7 +388,7 @@
       answer: [0, 1],
       wrong: { 2: "An ordinary partnership need not be registered, and liability does not depend on registration.", 3: "Limiting liability to capital needs a registered limited partnership.", 4: "Limited partners exist only in a limited partnership." },
       why: "An ordinary partnership arises from the facts without formality, and every partner has unlimited liability for the firm's debts.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-12", o: "d2a", type: "mc", marks: 2, diff: 2,
@@ -402,16 +402,16 @@
       answer: 2,
       wrong: { 0: "Limited liability is the point of being a limited partner.", 1: "A limited partner must keep out of management.", 3: "The capital contributed must stay in the firm." },
       why: "A limited partner is not an agent of the firm and cannot bind it. That power belongs to the general partners.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-13", o: "d2a", type: "mc", marks: 2, diff: 3,
-      stem: "Lorcan Vey contributed 30,000 as a limited partner and kept out of management. He later withdrew 10,000 of it. The firm then failed with large debts. Up to what amount is Lorcan liable for the firm's debts?",
+      stem: "Lorcan Vey contributed 30,000 as a limited partner and kept out of management. He later withdrew 10,000 of it. The firm then failed with large debts. In total, counting both the capital left in the firm and any sum he can be made to pay back, up to what amount is Lorcan liable for the firm's debts?",
       options: ["Nothing, as he is a limited partner", "10,000", "30,000", "Without limit"],
       answer: 2,
       wrong: { 0: "A limited partner is liable up to the capital contributed, not for nothing.", 1: "10,000 is only the part withdrawn; the 20,000 still in the firm is also at risk.", 3: "He did not manage the firm, so his liability stays limited." },
       why: "A limited partner risks the capital contributed. Withdrawing part of it does not reduce that liability: he stays liable up to the 10,000 withdrawn as well as the 20,000 left in, so 30,000 in all.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-14", o: "d2a", type: "mc", marks: 2, diff: 2,
@@ -425,7 +425,7 @@
       answer: 3,
       wrong: { 0: "A limited partner must contribute capital; that capital is what is at risk.", 1: "A limited partner must keep out of management.", 2: "A limited partner cannot bind the firm." },
       why: "A limited partner invests capital and shares profits, but risks only that capital, as long as they keep out of management.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-15", o: "d2a", type: "match", marks: 2, diff: 2,
@@ -438,7 +438,7 @@
       cols: ["Unlimited", "Limited to capital contributed"],
       answer: [0, 0, 1],
       why: "Partners in an ordinary partnership and general partners in a limited partnership are liable without limit. Only a limited partner who keeps out of management risks no more than their capital.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // d2b: forming a partnership
@@ -449,7 +449,7 @@
       answer: 2,
       wrong: { 0: "A deed is one way to record the agreement, but it is not required.", 1: "Registration is needed for a limited partnership, not an ordinary one." },
       why: "An ordinary partnership exists whenever persons carry on a business in common with a view of profit, whether they agree in writing, by word of mouth or by conduct.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2b-02", o: "d2b", type: "mc", marks: 1, diff: 1,
@@ -458,7 +458,7 @@
       answer: 1,
       wrong: { 0: "Profit sharing is strong evidence but not conclusive; an employee paid a share of profit is not a partner." },
       why: "Sharing profits points towards a partnership, but the court looks at all the facts (Cox v Hickman). Wages or loan interest paid as a share of profits do not make someone a partner.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2b-03", o: "d2b", type: "mc", marks: 1, diff: 1,
@@ -466,8 +466,8 @@
       options: ["equally", "according to capital", "according to hours worked"],
       answer: 0,
       wrong: { 1: "Capital shares decide profit shares only if the partners agree so.", 2: "Work done does not set profit shares unless agreed." },
-      why: "The default rule is that partners share capital and profits equally, and bear losses in the same shares, unless they agree otherwise.",
-      rev: []
+      why: "The default rule is that partners share profits equally, whatever capital each put in, and bear losses in the same shares, unless they agree otherwise.",
+      rev: ['solve', 'fact']
     },
     {
       id: "d2b-04", o: "d2b", type: "mc", marks: 1, diff: 2,
@@ -476,7 +476,7 @@
       answer: 1,
       wrong: { 0: "A majority settles ordinary matters, but not admitting a partner.", 2: "No single partner can admit a new partner alone under the default rules." },
       why: "Partnership rests on mutual trust, so the default rule is that no one becomes a partner without every existing partner's consent.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2b-05", o: "d2b", type: "mr", marks: 1, diff: 2,
@@ -489,7 +489,7 @@
       answer: [0, 1],
       wrong: { 2: "An aim of profit is enough; a firm that makes a loss can still be a partnership." },
       why: "A partnership needs a business, carried on in common, with a view of profit. Whether a profit is in fact made does not matter.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2b-06", o: "d2b", type: "match", marks: 1, diff: 2,
@@ -502,7 +502,7 @@
       cols: ["Majority of partners", "Every partner's consent"],
       answer: [0, 1, 1],
       why: "Ordinary matters are decided by a majority. A change in the nature of the business and the admission of a new partner need every partner's consent.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2b-07", o: "d2b", type: "mc", marks: 1, diff: 2,
@@ -511,7 +511,7 @@
       answer: 2,
       wrong: { 0: "The default rules give no salary; one is paid only if the agreement provides it.", 1: "A partner is not an employee and has no default right to pay." },
       why: "Partners are rewarded through their share of profits. A partner gets a salary only if the agreement provides one.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2b-08", o: "d2b", type: "mc", marks: 2, diff: 2,
@@ -520,7 +520,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: losses follow profit shares by default.", 1: "Statement 1 is also correct: no written form is required.", 3: "Both statements state the law correctly." },
       why: "A partnership agreement needs no particular form, and under the default rules partners bear losses in the shares in which they take profits.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2b-09", o: "d2b", type: "mc", marks: 2, diff: 2,
@@ -534,7 +534,7 @@
       answer: 3,
       wrong: { 0: "Sharing profits is evidence, not proof; interest on a loan paid from profits does not by itself make a partner.", 1: "A limited partner must be part of a registered limited partnership; Eskil is a lender.", 2: "Lending money is not the same as carrying on the business in common." },
       why: "A lender whose interest varies with profits is not for that reason a partner. Eskil does not carry on the business in common with Marisol.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2b-10", o: "d2b", type: "match", marks: 2, diff: 2,
@@ -543,12 +543,12 @@
         "Every partner may take part in managing the business",
         "Partners receive interest on the capital they contributed",
         "A majority of partners may expel a partner",
-        "Partners share the capital of the firm equally"
+        "Partners share the profits of the firm equally"
       ],
       cols: ["Yes", "No"],
       answer: [0, 1, 1, 0],
-      why: "By default every partner may manage, and capital and profits are shared equally. No interest is paid on capital, and a partner can be expelled only if the agreement allows it.",
-      rev: []
+      why: "By default every partner may manage, and profits are shared equally. No interest is paid on capital, and a partner can be expelled only if the agreement allows it.",
+      rev: ['fact']
     },
     {
       id: "d2b-11", o: "d2b", type: "mr", marks: 2, diff: 2,
@@ -563,7 +563,7 @@
       answer: [0, 2],
       wrong: { 1: "Partners answer for the firm's debts, not each other's private debts.", 3: "There is no default duty to work equal hours.", 4: "Partners must give each other true accounts and full information." },
       why: "Partners owe each other the utmost good faith, so they must hand over private profits made from firm business and must not run a competing business without consent.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2b-12", o: "d2b", type: "mc", marks: 2, diff: 2,
@@ -577,7 +577,7 @@
       answer: 1,
       wrong: { 0: "Profit and loss sharing is a core term, often replacing the equal-shares default.", 2: "Retirement terms decide what happens when a partner leaves.", 3: "Management and voting are core terms of the agreement." },
       why: "A partnership agreement deals with the firm: its capital, profits, management, changes of partners and ending. Partners' private investments are outside it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2b-13", o: "d2b", type: "mc", marks: 2, diff: 3,
@@ -591,7 +591,7 @@
       answer: 1,
       wrong: { 0: "That shares profit by capital, which applies only if agreed.", 2: "Contributing more capital gives no default right to all the profit.", 3: "With two partners there is no majority, and profit shares are set by the default rule unless agreed." },
       why: "With no agreement, the default rule shares profits equally whatever each partner contributed, so each takes 25,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2b-14", o: "d2b", type: "match", marks: 2, diff: 2,
@@ -605,7 +605,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "A view of profit is enough, so a loss-making firm can be a partnership. Sharing gross returns does not by itself create one. Partners owe full information. Profits are shared equally by default.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2b-15", o: "d2b", type: "mc", marks: 2, diff: 2,
@@ -619,7 +619,7 @@
       answer: 3,
       wrong: { 0: "A partner may not keep a private profit made from the firm's business.", 1: "The buyer has no claim to the fee under partnership law.", 2: "Disclosure after the event is not enough; the profit belongs to the firm." },
       why: "Partners owe each other the utmost good faith. A private profit made from firm business without consent must be accounted for to the firm.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // d2c: partners as agents
@@ -630,7 +630,7 @@
       answer: 1,
       wrong: { 0: "Partners deal with creditors on the firm's behalf but are not their agents.", 2: "Customers are third parties, not principals." },
       why: "Each partner acts for the firm and for the other partners, so what a partner does with authority binds them all.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2c-02", o: "d2c", type: "mc", marks: 1, diff: 1,
@@ -639,7 +639,7 @@
       answer: 0,
       wrong: { 1: "The third party's knowledge matters only where the partner had no actual authority." },
       why: "An act within actual authority always binds the firm. The exception about the third party's knowledge applies only to acts done without actual authority.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2c-03", o: "d2c", type: "mc", marks: 1, diff: 2,
@@ -648,7 +648,7 @@
       answer: 0,
       wrong: { 1: "Partners in professional firms, such as accountants, usually have no implied power to borrow.", 2: "The kind of liability does not decide the power to borrow; whether the firm trades does." },
       why: "Borrowing is usual for firms that buy and sell goods, so partners in trading firms have implied power to borrow and give security for the firm.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2c-04", o: "d2c", type: "mc", marks: 1, diff: 2,
@@ -661,7 +661,7 @@
       answer: 1,
       wrong: { 0: "The other partner did not approve; the firm was bound without consent.", 2: "The agreement in fact forbade car sales, yet the firm was still bound." },
       why: "The sale was an act of the kind usually done by a garage business, and the buyer did not know of any limit, so the partner's usual authority bound the firm.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2c-05", o: "d2c", type: "mr", marks: 1, diff: 2,
@@ -674,7 +674,7 @@
       answer: [0, 1],
       wrong: { 2: "The other partners' later dislike does not undo a contract the partner had usual authority to make." },
       why: "Usual authority does not bind the firm where the third party knew of the lack of authority, or did not know or believe they were dealing with a partner.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2c-06", o: "d2c", type: "match", marks: 1, diff: 2,
@@ -687,7 +687,7 @@
       cols: ["Stated by the partners", "Needed to do the agreed job", "What is normal for a firm of that kind"],
       answer: [0, 1, 2],
       why: "Express authority is stated; implied authority is what is needed to carry out the authority given; usual authority comes from what partners in such a firm normally do.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2c-07", o: "d2c", type: "mc", marks: 1, diff: 2,
@@ -696,7 +696,7 @@
       answer: 0,
       wrong: { 1: "Breach may be a ground for dissolution but is not a duty owed for the loss.", 2: "A guarantee is a promise to a creditor, not compensation to fellow partners." },
       why: "The firm is liable to the outsider, but inside the firm the partner who broke the agreement must make good the other partners' loss.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2c-08", o: "d2c", type: "mc", marks: 2, diff: 2,
@@ -705,7 +705,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: an outsider is affected by a restriction only if they know of it.", 2: "Only statement 1 is correct.", 3: "Statement 1 is correct: the firm answers for wrongs done in the ordinary course of its business." },
       why: "The firm is liable for wrongs done in the ordinary course of business. An internal limit on a partner's authority does not bind an outsider who knows nothing of it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2c-09", o: "d2c", type: "mc", marks: 2, diff: 2,
@@ -719,7 +719,7 @@
       answer: 3,
       wrong: { 0: "The limit does not bind Rennet Vineyards, which did not know of it.", 1: "A partner acting within usual authority binds the firm, not just himself.", 2: "No approval is needed; usual authority binds the firm already." },
       why: "Buying stock is usual for a wine merchant. Rennet did not know of the limit and dealt with Ivo as a partner, so his usual authority binds the firm.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2c-10", o: "d2c", type: "match", marks: 2, diff: 2,
@@ -733,7 +733,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 1, 0],
       why: "Acts within actual authority bind the firm. A yacht for private use is not usual grocery business. Usual authority binds the firm only where the supplier did not know of the limit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2c-11", o: "d2c", type: "mr", marks: 2, diff: 2,
@@ -748,7 +748,7 @@
       answer: [0, 2],
       wrong: { 1: "Admitting a partner needs every partner's consent, not one partner's act.", 3: "Changing the nature of the business needs every partner's consent.", 4: "Giving away firm property is never part of the usual business." },
       why: "In a trading firm, buying stock and borrowing on the firm's credit are usual acts. Changes to the firm itself need every partner's consent.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2c-12", o: "d2c", type: "mc", marks: 2, diff: 3,
@@ -762,7 +762,7 @@
       answer: 3,
       wrong: { 0: "The implied power to borrow belongs to partners in trading firms, not usually to professional ones.", 1: "The firm is either bound or not; liability is not split by halves.", 2: "Believing Orla is a partner is not enough if the act is outside the usual business of such a firm." },
       why: "An architects' practice is a non-trading firm, so borrowing is not within a partner's usual authority. Without actual authority, Orla does not bind the firm.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2c-13", o: "d2c", type: "mc", marks: 2, diff: 2,
@@ -776,7 +776,7 @@
       answer: 2,
       wrong: { 0: "Express actual authority always binds the firm.", 1: "Usual authority binds the firm where the outsider knows nothing of the limit.", 3: "The firm is liable for wrongs a partner commits in the ordinary course of its business." },
       why: "Usual authority covers only acts of the kind the firm usually does. An act outside that business, with no actual authority, binds only the partner who did it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2c-14", o: "d2c", type: "match", marks: 2, diff: 2,
@@ -790,7 +790,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Authorised contracts bind the firm and all partners. Outsiders may rely on usual authority without seeing the agreement. A partner who breaks a limit must indemnify the others. Professional firms' partners usually have no implied power to borrow.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2c-15", o: "d2c", type: "mc", marks: 2, diff: 2,
@@ -804,7 +804,7 @@
       answer: 3,
       wrong: { 0: "The order binds the firm, so the supplier is not limited to the ordering partner.", 1: "Partners who did not agree are still liable once the firm is bound.", 2: "The breach matters only between the partners; it does not affect the supplier." },
       why: "Once a partner's act binds the firm, every partner is liable for the debt. The breach of the agreement is settled between the partners by an indemnity.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // d2d: liability of partners
@@ -815,7 +815,7 @@
       answer: 1,
       wrong: { 0: "A new partner answers only for debts incurred after joining, unless they agree to take on earlier ones." },
       why: "Liability follows the time a person is a partner. A new partner is not liable for earlier debts unless they agree, for example by a novation with the creditor.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2d-02", o: "d2d", type: "mc", marks: 1, diff: 1,
@@ -824,7 +824,7 @@
       answer: 0,
       wrong: { 1: "Liability covers every debt incurred during the partnership, not only the last month.", 2: "Partners are liable for firm debts whoever signed for them." },
       why: "Retiring does not end liability for debts incurred while a partner. Only an agreement with the creditor, such as a novation, can release the retiring partner.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2d-03", o: "d2d", type: "mc", marks: 1, diff: 2,
@@ -833,7 +833,7 @@
       answer: 1,
       wrong: { 0: "A guarantee adds a person who will pay; it does not release anyone.", 2: "Dissolution ends the partnership; it does not release a partner from its debts." },
       why: "Novation replaces one debtor with another by agreement with the creditor, so the retiring partner is released and the new firm takes on the debt.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2d-04", o: "d2d", type: "mc", marks: 1, diff: 2,
@@ -842,7 +842,7 @@
       answer: 0,
       wrong: { 1: "Public notice protects against new contacts, not those who already dealt with the firm.", 2: "Without notice, existing contacts may hold the retired partner liable for later debts." },
       why: "Those who dealt with the firm before need actual notice, such as a letter, to stop them holding the retired partner liable for debts incurred after retirement.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2d-05", o: "d2d", type: "mr", marks: 1, diff: 2,
@@ -855,7 +855,7 @@
       answer: [0, 1],
       wrong: { 2: "A lender paid from profits is not a partner and is not held out as one." },
       why: "Holding out makes a person liable to those who rely on it, and a retired partner without proper notice may be liable to old customers for later debts.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2d-06", o: "d2d", type: "match", marks: 1, diff: 2,
@@ -868,7 +868,7 @@
       cols: ["Yes", "No"],
       answer: [1, 0, 0],
       why: "Partners are liable for debts incurred while they are partners. The July joiner was not yet a partner in May; the other two were.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2d-07", o: "d2d", type: "mc", marks: 1, diff: 2,
@@ -877,7 +877,7 @@
       answer: 0,
       wrong: { 1: "Ratification is a principal approving an unauthorised act after it is done.", 2: "Novation replaces one debtor with another by agreement." },
       why: "Holding out applies to someone who is not a partner but represents themselves, or knowingly lets themselves be represented, as one.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2d-08", o: "d2d", type: "mc", marks: 2, diff: 2,
@@ -886,7 +886,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: existing suppliers need actual notice.", 2: "Only statement 1 is correct.", 3: "Statement 1 is correct: old debts stay with the retiring partner." },
       why: "Retiring does not end liability for old debts. Those who already dealt with the firm need actual notice; public notice covers only others.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2d-09", o: "d2d", type: "mc", marks: 2, diff: 3,
@@ -900,7 +900,7 @@
       answer: 3,
       wrong: { 0: "Notice protects against people who knew of the partner; Pell never did.", 1: "There is no rule that liability lasts a year after retirement.", 2: "A retired partner can be liable for later debts to those who knew of them and had no notice." },
       why: "A person who never knew the retired partner was a partner did not rely on them, so cannot hold them liable for later debts (Tower Cabinet v Ingram).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2d-10", o: "d2d", type: "match", marks: 2, diff: 2,
@@ -914,7 +914,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 1, 0],
       why: "Each general partner can be made to pay a whole debt and then recover the others' shares. A limited partner risks only their capital. Death ends liability for later debts.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2d-11", o: "d2d", type: "mr", marks: 2, diff: 2,
@@ -929,7 +929,7 @@
       answer: [0, 2],
       wrong: { 1: "A new partner is not liable for debts incurred before joining.", 3: "As a general partner her liability for debts after joining is unlimited.", 4: "Liability starts as soon as she becomes a partner." },
       why: "A new partner is liable without limit for debts incurred while a partner, and for earlier debts only by agreement, such as a novation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2d-12", o: "d2d", type: "mc", marks: 2, diff: 2,
@@ -943,7 +943,7 @@
       answer: 2,
       wrong: { 0: "Actual notice protects against those who dealt with the firm before.", 1: "Public notice protects against those who did not deal with the firm before.", 3: "Removing the name helps avoid holding out as a partner." },
       why: "Outsiders are not affected by what the partners say among themselves. Notice must reach existing contacts directly and others publicly.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2d-13", o: "d2d", type: "mc", marks: 2, diff: 3,
@@ -957,7 +957,7 @@
       answer: 3,
       wrong: { 0: "Holding out makes a person liable although not a real partner.", 1: "There is no rule halving the liability of a person held out.", 2: "Holding out does not depend on sharing profits." },
       why: "Bram knowingly allowed himself to be represented as a partner, and Siskin gave credit relying on that, so he is liable to Siskin as if he were a partner.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2d-14", o: "d2d", type: "match", marks: 2, diff: 2,
@@ -970,7 +970,7 @@
       cols: ["Actual notice needed", "Public notice is enough", "No notice needed"],
       answer: [0, 1, 2],
       why: "Existing contacts need actual notice; new contacts who knew of Una as a partner are covered by public notice; someone who never knew of her cannot rely on her at all.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2d-15", o: "d2d", type: "mc", marks: 2, diff: 2,
@@ -984,7 +984,7 @@
       answer: 1,
       wrong: { 0: "No notice had been given; the decision did not depend on one.", 2: "The size of the debt was not the reason.", 3: "There was no novation." },
       why: "The creditor had not known of him as a partner before the retirement, and he had not knowingly allowed the notepaper to be used, so he was not liable.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // d2e: ending a partnership
@@ -995,7 +995,7 @@
       answer: 1,
       wrong: { 0: "Capital is repaid third, after creditors and partners' loans.", 2: "Partners' loans come second, after outside creditors." },
       why: "Debts to people who are not partners rank first, then partners' advances, then capital, and any surplus is shared like profits.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2e-02", o: "d2e", type: "mc", marks: 1, diff: 1,
@@ -1004,7 +1004,7 @@
       answer: 1,
       wrong: { 0: "Illegality dissolves the partnership automatically, and no agreement can keep it going." },
       why: "A partnership is dissolved when its business becomes unlawful. The partners cannot agree otherwise.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2e-03", o: "d2e", type: "mc", marks: 1, diff: 1,
@@ -1013,7 +1013,7 @@
       answer: 0,
       wrong: { 1: "Security for a debt has nothing to do with ending the firm.", 2: "Every partner's consent is not needed; one partner's notice is enough." },
       why: "A partnership with no fixed term can be ended by any partner giving notice of their intention to dissolve it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2e-04", o: "d2e", type: "mc", marks: 1, diff: 2,
@@ -1022,7 +1022,7 @@
       answer: 1,
       wrong: { 0: "Some authority must remain so the affairs can be wound up.", 2: "Partners cannot start new business after dissolution." },
       why: "Partners keep authority only to wind up the firm's affairs and finish work already begun.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2e-05", o: "d2e", type: "mr", marks: 1, diff: 2,
@@ -1035,7 +1035,7 @@
       answer: [0, 1],
       wrong: { 2: "Persistent breach is a ground on which a partner may ask the court to dissolve the firm." },
       why: "Death, bankruptcy, expiry of a fixed term and completion of a single venture end a partnership without the court. Persistent breach needs a court order.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2e-06", o: "d2e", type: "match", marks: 1, diff: 2,
@@ -1048,7 +1048,7 @@
       cols: ["Automatically", "Only by court order"],
       answer: [1, 0, 1],
       why: "Illegality dissolves the firm at once. A business that can only run at a loss and a partner's permanent incapacity are grounds on which a partner may apply to the court.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2e-07", o: "d2e", type: "mc", marks: 1, diff: 2,
@@ -1057,7 +1057,7 @@
       answer: 1,
       wrong: { 0: "Losses follow profit shares, not capital, unless the partners agree otherwise.", 2: "There is no default rule that the partner at fault bears the whole loss." },
       why: "By default partners bear losses, including a loss of capital, in the same shares as they take profits.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2e-08", o: "d2e", type: "mc", marks: 2, diff: 2,
@@ -1066,7 +1066,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: the surplus goes in the profit-sharing ratio.", 1: "Statement 1 is also correct: advances rank before capital.", 3: "Both statements describe the order correctly." },
       why: "After outside creditors, partners' advances are repaid, then capital, and the surplus is divided in the shares in which profits are shared.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2e-09", o: "d2e", type: "match", marks: 2, diff: 2,
@@ -1080,7 +1080,7 @@
       cols: ["First", "Second", "Third", "Fourth"],
       answer: [2, 1, 0, 3],
       why: "Outside creditors such as suppliers are paid first, then partners' advances, then capital, and the surplus is shared last.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2e-10", o: "d2e", type: "mr", marks: 2, diff: 2,
@@ -1095,16 +1095,16 @@
       answer: [1, 3],
       wrong: { 0: "Death dissolves the firm without the court, subject to the agreement.", 2: "Expiry of a fixed term dissolves the firm without the court.", 4: "Illegality dissolves the firm automatically." },
       why: "The court may dissolve a firm for conduct that harms the business, persistent breach, permanent incapacity, a business run only at a loss, or where it is just and equitable.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2e-11", o: "d2e", type: "mc", marks: 2, diff: 3,
-      stem: "Quill & Ashby is dissolved with 70,000 after selling its assets. It owes outside creditors 40,000. Pia Quill lent the firm 10,000 beyond her capital. Each partner contributed 15,000 capital and profits are shared equally. How much capital does each partner get back?",
+      stem: "Quill & Ashby is dissolved with 70,000 after selling its assets. It owes outside creditors 40,000. Pia Quill lent the firm 10,000 beyond her capital. Each of its two partners contributed 15,000 capital and profits are shared equally. How much capital does each partner get back?",
       options: ["15,000", "10,000", "20,000", "5,000"],
       answer: 1,
       wrong: { 0: "Full capital needs 30,000, but only 20,000 is left after creditors and Pia's loan.", 2: "That ignores Pia's loan, which is repaid before capital.", 3: "That takes the whole 10,000 loss from each partner instead of sharing it, 5,000 each." },
       why: "70,000 less 40,000 for creditors leaves 30,000; less Pia's 10,000 loan leaves 20,000. Capital due is 30,000, a 10,000 loss shared equally, so each recovers 15,000 less 5,000: 10,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2e-12", o: "d2e", type: "match", marks: 2, diff: 2,
@@ -1118,7 +1118,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Expiry of a fixed term and completion of a single venture end the firm. A partner's bankruptcy dissolves it unless agreed otherwise. After dissolution partners may only wind up, not start new business.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2e-13", o: "d2e", type: "mc", marks: 2, diff: 2,
@@ -1132,7 +1132,7 @@
       answer: 2,
       wrong: { 0: "Notice from a partner ends a partnership at will.", 1: "Completing the single venture ends the firm.", 3: "Illegality dissolves the firm automatically." },
       why: "A business that can only be carried on at a loss is a ground for asking the court to dissolve the firm; it does not end the partnership by itself.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2e-14", o: "d2e", type: "mc", marks: 2, diff: 2,
@@ -1146,7 +1146,7 @@
       answer: 3,
       wrong: { 0: "An estate does not become a partner by default.", 1: "No court order is needed; death dissolves the firm unless agreed otherwise.", 2: "Creditors have no say in whether the firm continues." },
       why: "Unless the agreement provides that the firm continues, the death of a partner dissolves the partnership. Agreements often do provide for the firm to carry on.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2e-15", o: "d2e", type: "mc", marks: 2, diff: 2,
@@ -1160,13 +1160,13 @@
       answer: 3,
       wrong: { 0: "Notice does not change the order of payment; creditors always come first.", 1: "Notice does not freeze assets.", 2: "Dissolution takes effect on the dissolving event, not on registration of notice." },
       why: "Without notice, people who dealt with the firm may go on extending credit and later hold the partners liable as though the firm still traded.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
     {
       id: "mtq-d2-01", area: "d", o: ["d2b", "d2c", "d2d", "d2e"],
-      scenario: "Alder, Brisk & Colley is an ordinary partnership of three partners selling garden machinery. Its written agreement says partners share profits equally and that no partner may make a purchase above 20,000 without the others' consent. Linus Brisk orders 35,000 of mowers from Harrow Engines, which knows nothing of the limit. In June, Delia Colley retires; the firm writes to its regular suppliers but publishes no public notice. In August, Saffron Alder admits her cousin Teodor as a partner without asking Linus. In October the partners agree to dissolve the firm.",
+      scenario: "Alder, Brisk & Colley is an ordinary partnership of three partners selling garden machinery. Its written agreement says partners share profits equally and that no partner may make a purchase above 20,000 without the others' consent. In May, Linus Brisk orders 35,000 of mowers from Harrow Engines, which knows nothing of the limit. In June, Delia Colley retires; the firm writes to its regular suppliers but publishes no public notice. In August, Saffron Alder admits her cousin Teodor as a partner without asking Linus. In October the partners agree to dissolve the firm.",
       items: [
         {
           id: "mtq-d2-01-1", type: "mc", marks: 2, diff: 2,
@@ -1175,12 +1175,12 @@
         "Linus alone, as he broke the purchase limit",
         "The firm, but only up to 20,000",
         "No one, as the contract was made without authority",
-        "The firm, and so every partner, with Linus owing the others an indemnity"
+        "The firm, and so every partner at the time of the order, with Linus owing the others an indemnity"
       ],
           answer: 3,
           wrong: { 0: "Buying stock is usual for the firm and Harrow did not know of the limit, so the firm is bound.", 1: "An internal limit unknown to the supplier does not cap the firm's liability.", 2: "Usual authority binds the firm where the outsider knows nothing of the limit." },
           why: "Buying mowers is usual business for a garden machinery firm, and Harrow knew nothing of the limit, so Linus bound the firm. He must indemnify his partners for any loss.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d2-01-2", type: "match", marks: 2, diff: 3,
@@ -1194,7 +1194,7 @@
           cols: ["Yes", "No"],
           answer: [0, 1, 0, 1],
           why: "Delia stays liable for debts incurred while a partner. The letter was actual notice to regular suppliers. With no public notice, a new supplier who knew of her may hold her liable; one who never heard of her cannot.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d2-01-3", type: "mr", marks: 2, diff: 2,
@@ -1209,10 +1209,10 @@
           answer: [0, 2],
           wrong: { 1: "When the agreement is silent, admitting a partner needs every partner's consent.", 3: "Outside creditors such as Harrow are paid before any capital.", 4: "By default losses are borne in the profit-sharing ratio, here equally." },
           why: "A new partner may be admitted only with every partner's consent. After dissolution, authority continues as far as needed to wind up, including finishing work begun.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };
