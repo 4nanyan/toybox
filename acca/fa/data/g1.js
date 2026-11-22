@@ -621,6 +621,123 @@
         }
       ],
       rev: ['solve', 'fact']
+    },
+    {
+      id: 'mtq-g1-03', area: 'g', o: ['g1a', 'g1b', 'g2a'],
+      scenario: 'Tobias Wren runs a bicycle shop as a sole trader. His trial balance at 31 December 20X7 is below, in $\'000. Still to be dealt with: (1) closing inventory was counted at $61,000; (2) during the year, before the count, Tobias took goods costing $4,000 for his own use, and nothing has been recorded; (3) fixtures and fittings are depreciated at 10% a year on cost; (4) a debt of $5,000 is to be written off, and the allowance for receivables is then to be 5% of the remaining receivables; (5) rent is $2,000 a month, and the rent account includes $6,000 paid for January to March 20X8; (6) an electricity bill of $3,000 for October to December 20X7 has not been recorded in other expenses; (7) the bank loan was taken out on 1 July 20X7 at 8% a year; no interest has been paid or recorded, and the loan is repaid in five equal instalments of $10,000 on 30 June each year, the first on 30 June 20X8.',
+      table: {
+        caption: 'Tobias Wren: trial balance at 31 December 20X7 ($\'000)',
+        head: ['Account', 'Debit $\'000', 'Credit $\'000'],
+        rows: [
+          ['Capital at 1 January 20X7', '', 74],
+          ['Drawings', 38, ''],
+          ['Fixtures and fittings at cost', 160, ''],
+          ['Fixtures and fittings: accumulated depreciation at 1 January 20X7', '', 60],
+          ['Inventory at 1 January 20X7', 54, ''],
+          ['Trade receivables', 45, ''],
+          ['Allowance for receivables at 1 January 20X7', '', 3],
+          ['Cash at bank', 17, ''],
+          ['Trade payables', '', 36],
+          ['8% bank loan', '', 50],
+          ['Sales', '', 460],
+          ['Purchases', 268, ''],
+          ['Rent', 30, ''],
+          ['Other expenses', 71, '']
+        ]
+      },
+      items: [
+        {
+          id: 'mtq-g1-03-1', type: 'fill', marks: 6, diff: 2, unit: "$'000",
+          stem: 'Tobias\'s profit for the year ended 31 December 20X7, after all the adjustments, is $83,000. Complete his statement of financial position at 31 December 20X7.',
+          lines: [
+            { t: 'Non-current assets', head: true },
+            { t: 'Fixtures and fittings: carrying amount', gap: { value: 84, dp: 0 } },
+            { t: 'Current assets', head: true },
+            { t: 'Inventory', gap: { value: 61, dp: 0 } },
+            { t: 'Trade receivables, net of the allowance', gap: { value: 38, dp: 0 } },
+            { t: 'Prepayment', gap: { value: 6, dp: 0 } },
+            { t: 'Cash at bank', v: 17 },
+            { t: 'Total current assets', gap: { value: 122, dp: 0 }, total: true },
+            { t: 'Total assets', gap: { value: 206, dp: 0 }, total: true },
+            { t: 'Capital', head: true },
+            { t: 'Capital at 1 January 20X7', v: 74 },
+            { t: 'Profit for the year', v: 83 },
+            { t: 'Drawings (deduct)', gap: { value: 42, dp: 0 } },
+            { t: 'Capital at 31 December 20X7', gap: { value: 115, dp: 0 }, total: true },
+            { t: 'Non-current liabilities', head: true },
+            { t: 'Bank loan', gap: { value: 40, dp: 0 } },
+            { t: 'Current liabilities', head: true },
+            { t: 'Trade payables', v: 36 },
+            { t: 'Accruals', gap: { value: 5, dp: 0 } },
+            { t: 'Bank loan', gap: { value: 10, dp: 0 } },
+            { t: 'Total current liabilities', gap: { value: 51, dp: 0 }, total: true },
+            { t: 'Total capital and liabilities', gap: { value: 206, dp: 0 }, total: true }
+          ],
+          steps: [
+            'All figures in $\'000.',
+            'Fixtures = $160 - ($60 + 10% x $160 = $16) = $84.',
+            'Receivables = $45 - $5 written off = $40, less allowance 5% x $40 = $2: $38.',
+            'Prepayment = rent for January to March 20X8 = $6.',
+            'Current assets = $61 + $38 + $6 + $17 = $122; total assets = $84 + $122 = $206.',
+            'Drawings = $38 + goods taken $4 = $42; closing capital = $74 + $83 - $42 = $115.',
+            'Bank loan: the $10 instalment due on 30 June 20X8 is current; the other $40 is non-current.',
+            'Accruals = electricity $3 + loan interest ($50 x 8% x 6/12) $2 = $5.',
+            'Current liabilities = $36 + $5 + $10 = $51; total capital and liabilities = $115 + $40 + $51 = $206.'
+          ],
+          why: 'Goods the owner takes are drawings. A loan repaid in instalments is split: what falls due within twelve months is current, the rest non-current. The closing allowance is deducted from receivables, and the statement balances because capital equals net assets.',
+          rev: []
+        },
+        {
+          id: 'mtq-g1-03-2', type: 'match', marks: 4, diff: 2,
+          stem: 'Is each of these items shown in current liabilities in Tobias\'s statement of financial position at 31 December 20X7?',
+          rows: [
+            'The amount owed to trade suppliers',
+            'The unrecorded electricity bill for October to December 20X7',
+            'The loan instalment due on 30 June 20X8',
+            'The loan instalments due after 31 December 20X8',
+            'The rent paid for January to March 20X8',
+            'The loan interest owed for July to December 20X7',
+            'The allowance for receivables',
+            'The cash at bank of $17,000'
+          ],
+          cols: ['Yes', 'No'],
+          answer: [0, 0, 0, 1, 1, 0, 1, 1],
+          why: 'Current liabilities are amounts owed and due within twelve months: payables, accruals for electricity and interest, and the next loan instalment. Later instalments are non-current, prepaid rent and cash are current assets, and the allowance is deducted from receivables.',
+          rev: []
+        },
+        {
+          id: 'mtq-g1-03-3', type: 'fill', marks: 5, diff: 2, unit: "$'000",
+          stem: 'Complete these lines of Tobias\'s statement of profit or loss for the year ended 31 December 20X7.',
+          lines: [
+            { t: 'Sales', v: 460 },
+            { t: 'Cost of sales', head: true },
+            { t: 'Opening inventory', v: 54 },
+            { t: 'Purchases, after the goods taken for own use', gap: { value: 264, dp: 0 } },
+            { t: 'Closing inventory ($61,000)', gap: { choose: ['Add', 'Deduct'], answer: 1 } },
+            { t: 'Cost of sales', gap: { value: 257, dp: 0 }, total: true },
+            { t: 'Gross profit', gap: { value: 203, dp: 0 }, total: true },
+            { t: 'Expenses', head: true },
+            { t: 'Rent', gap: { value: 24, dp: 0 } },
+            { t: 'Other expenses', gap: { value: 74, dp: 0 } },
+            { t: 'Depreciation of fixtures and fittings', gap: { value: 16, dp: 0 } },
+            { t: 'Irrecoverable debts, including the change in the allowance', gap: { value: 4, dp: 0 } },
+            { t: 'Loan interest', gap: { value: 2, dp: 0 } }
+          ],
+          steps: [
+            'All figures in $\'000.',
+            'Purchases = $268 - $4 goods taken = $264.',
+            'Cost of sales = $54 + $264 - $61 = $257; gross profit = $460 - $257 = $203.',
+            'Rent = 12 x $2 = $24 ($30 paid less $6 prepaid).',
+            'Other expenses = $71 + $3 electricity accrued = $74.',
+            'Depreciation = 10% x $160 = $16.',
+            'Irrecoverable debts = $5 written off - allowance decrease ($3 to $2) $1 = $4.',
+            'Loan interest = $50 x 8% x 6/12 = $2.'
+          ],
+          why: 'Under the accruals concept each expense is the cost of the year: prepaid rent comes out, the unpaid bill and interest go in. A fall in the allowance is credited against the irrecoverable debts expense. Goods taken by the owner leave purchases, not sales.',
+          rev: []
+        }
+      ],
+      rev: []
     }
   ]
 };

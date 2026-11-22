@@ -1433,6 +1433,199 @@
       wrong: { 0: "This fits a recession, not a period of growth.", 1: "Rising incomes support higher, not lower, sales volumes.", 2: "Low unemployment makes staff scarcer, pushing wage rates up." },
       why: "Growth lifts demand, so sales volumes rise, while a tight labour market pushes up wage rates.",
       rev: ["solve", "fact"]
+    },
+
+    // Added 2026-11-22: calculations and spreadsheet-format data, as the exam sets them
+    {
+      id: "d2a-16", o: "d2a", type: "mc", marks: 2, diff: 2,
+      stem: "Tarrant Ltd makes one product. Its limits for next year are shown below. What is Tarrant's principal budget factor, and how many units at most can it sell?",
+      table: { caption: "Tarrant Ltd: limits for next year", head: ["Resource", "Available", "Needed per unit"], rows: [["Sales demand", "9,000 units", "-"], ["Material", "30,000 kg", "4 kg"], ["Labour", "50,000 hours", "2 hours"], ["Machine time", "20,000 hours", "2 hours"]] },
+      options: ["Material, 7,500 units", "Sales demand, 9,000 units", "Machine time, 10,000 units", "Material, 30,000 units"],
+      answer: 0,
+      wrong: { 1: "Demand is not the tightest limit: material allows only 30,000 ÷ 4 = 7,500 units.", 2: "This picks the limit nearest to demand; the principal budget factor is the one allowing the fewest units.", 3: "This reads the kilograms available as units, without dividing by the 4 kg each unit needs." },
+      why: "Units allowed: demand 9,000; material 30,000 ÷ 4 = 7,500; labour 50,000 ÷ 2 = 25,000; machine time 20,000 ÷ 2 = 10,000. Material allows the fewest, so it is the principal budget factor and sales are limited to 7,500 units.",
+      rev: []
+    },
+    {
+      id: "d2b-16", o: "d2b", type: "num", marks: 2, diff: 2,
+      stem: "Gorran Ltd's budgeted sales are shown below. It holds finished goods at the end of each month equal to 15% of the next month's budgeted sales, and its inventory at the start of May follows this policy. How many units should Gorran produce in May? Give your answer to the nearest unit.",
+      table: { caption: "Gorran Ltd: budgeted sales", head: ["Month", "Sales (units)"], rows: [["April", "6,000"], ["May", "7,500"], ["June", "8,000"]] },
+      answer: { value: 7575, dp: 0, unit: "units" },
+      steps: [
+        "Closing inventory for May = 15% x June sales 8,000 = 1,200 units.",
+        "Opening inventory for May = closing inventory for April = 15% x May sales 7,500 = 1,125 units.",
+        "Production = sales + closing inventory - opening inventory = 7,500 + 1,200 - 1,125 = 7,575 units."
+      ],
+      why: "The production budget starts from sales and adjusts for finished goods inventory: add the inventory wanted at the end, deduct what is already held at the start.",
+      rev: []
+    },
+    {
+      id: "d2b-17", o: "d2b", type: "num", marks: 2, diff: 3,
+      stem: "Breckon Ltd plans to produce 4,000 units next month. Each unit contains 3 kg of material, and 4% of the material put into production is lost as waste. It holds 2,000 kg of material now and wants 1,500 kg at the end of the month. Material costs $4 per kg. What is the budgeted cost of material purchases for the month? Give your answer to the nearest $.",
+      answer: { value: 48000, dp: 0, unit: "$" },
+      steps: [
+        "Material in the finished units = 4,000 x 3 kg = 12,000 kg.",
+        "Only 96% of material put in ends up in units, so usage = 12,000 ÷ 0.96 = 12,500 kg.",
+        "Purchases = usage + closing inventory - opening inventory = 12,500 + 1,500 - 2,000 = 12,000 kg.",
+        "Cost = 12,000 kg x $4 = $48,000."
+      ],
+      why: "Waste is a share of the input, so usage is the output need divided by (1 - 4%), not multiplied by 1.04. Purchases then adjust usage for the change in material inventory.",
+      rev: []
+    },
+    {
+      id: "d2b-18", o: "d2b", type: "num", marks: 2, diff: 2,
+      stem: "Part of Quarrington Ltd's production budget spreadsheet is shown below. What value does cell C5 show? Give your answer to the nearest unit.",
+      table: { caption: "Quarrington Ltd: production budget", head: ["Row", "A", "B", "C", "D"], rows: [["1", "", "January", "February", "March"], ["2", "Sales (units)", 6000, 7000, 8000], ["3", "Closing inventory (units)", "=C2*$B$7", "=D2*$B$7", ""], ["4", "Opening inventory (units)", 1200, "=B3", "=C3"], ["5", "Production (units)", "=B2+B3-B4", "=C2+C3-C4", ""], ["6", "", "", "", ""], ["7", "Closing inventory as % of next month's sales", "20%", "", ""]] },
+      answer: { value: 7200, dp: 0, unit: "units" },
+      steps: [
+        "C2 = 7,000.",
+        "C3 = D2 x B7 = 8,000 x 20% = 1,600.",
+        "C4 = B3 = C2 x B7 = 7,000 x 20% = 1,400.",
+        "C5 = C2 + C3 - C4 = 7,000 + 1,600 - 1,400 = 7,200."
+      ],
+      why: "February's production is its sales plus its closing inventory (20% of March sales) less its opening inventory, which the sheet takes from January's closing inventory in B3.",
+      rev: []
+    },
+    {
+      id: "d2b-19", o: "d2b", type: "mc", marks: 2, diff: 2,
+      stem: "Selby Ltd's materials budget spreadsheet is shown below. Which formula should be entered in cell B6 to give the kilograms of material to buy in June?",
+      table: { caption: "Selby Ltd: materials budget", head: ["Row", "A", "B"], rows: [["1", "Item", "June"], ["2", "Production (units)", 2500], ["3", "Material per unit (kg)", 4], ["4", "Closing material inventory (kg)", 1800], ["5", "Opening material inventory (kg)", 2200], ["6", "Material purchases (kg)", ""]] },
+      options: ["=B2*B3-B4+B5", "=(B2+B4-B5)*B3", "=B2+B3+B4-B5", "=B2*B3+B4-B5"],
+      answer: 3,
+      wrong: { 0: "This reverses the inventory adjustment: closing inventory is added to usage and opening inventory deducted.", 1: "This treats the material inventories, already in kg, as units of product and multiplies them by kg per unit again.", 2: "This adds units and kg per unit; usage is production multiplied by the kg each unit needs." },
+      why: "Purchases = usage (production x kg per unit) + closing material inventory - opening material inventory, so B6 holds =B2*B3+B4-B5, giving 10,000 + 1,800 - 2,200 = 9,600 kg.",
+      rev: []
+    },
+    {
+      id: "d2c-16", o: "d2c", type: "num", marks: 2, diff: 3,
+      stem: "Of Penrose Ltd's credit sales, 30% are paid in the month of sale, with a 2% discount for prompt payment; 60% are paid in the following month; 8% in the month after that; and 2% are never paid. Using the sales below, what are Penrose's budgeted cash receipts in March? Give your answer to the nearest $.",
+      table: { caption: "Penrose Ltd: budgeted credit sales", head: ["Month", "Credit sales ($)"], rows: [["January", "30,000"], ["February", "40,000"], ["March", "50,000"]] },
+      answer: { value: 41100, dp: 0, unit: "$" },
+      steps: [
+        "From March sales: $50,000 x 30% x 98% = $14,700.",
+        "From February sales: $40,000 x 60% = $24,000.",
+        "From January sales: $30,000 x 8% = $2,400.",
+        "March receipts = $14,700 + $24,000 + $2,400 = $41,100."
+      ],
+      why: "Each month's receipts gather the share of several months' sales paid then. The discount cuts the cash from prompt payers, and irrecoverable debts bring in no cash at all.",
+      rev: []
+    },
+    {
+      id: "d2c-17", o: "d2c", type: "num", marks: 2, diff: 2,
+      stem: "Part of Ambleside Ltd's cash budget spreadsheet is shown below. What value does cell C8 show? Give your answer to the nearest $.",
+      table: { caption: "Ambleside Ltd: cash budget ($)", head: ["Row", "A", "B", "C"], rows: [["1", "", "January", "February"], ["2", "Receipts", 42000, 38000], ["3", "Payments to suppliers", 18000, 21000], ["4", "Wages", 15000, 15000], ["5", "Overheads", 6500, 7200], ["6", "Net cash flow", "=B2-SUM(B3:B5)", "=C2-SUM(C3:C5)"], ["7", "Opening balance", 3000, "=B8"], ["8", "Closing balance", "=B7+B6", "=C7+C6"]] },
+      answer: { value: 300, dp: 0, unit: "$" },
+      steps: [
+        "B6 = 42,000 - (18,000 + 15,000 + 6,500) = 2,500; B8 = 3,000 + 2,500 = 5,500.",
+        "C6 = 38,000 - (21,000 + 15,000 + 7,200) = 38,000 - 43,200 = -5,200.",
+        "C7 = B8 = 5,500.",
+        "C8 = 5,500 + (-5,200) = 300."
+      ],
+      why: "February opens with January's closing balance (C7 =B8), and its net outflow of $5,200 leaves a closing balance of $300.",
+      rev: []
+    },
+    {
+      id: "d2c-18", o: "d2c", type: "mc", marks: 2, diff: 3,
+      stem: "Wenlock Ltd receives 40% of each month's credit sales in the month of sale and 60% in the following month. A formula is to be entered in cell C4 and copied into D4, so that each shows the cash received from credit sales that month. Which formula should be entered in C4?",
+      table: { caption: "Wenlock Ltd: receipts working", head: ["Row", "A", "B", "C", "D"], rows: [["1", "", "January", "February", "March"], ["2", "Credit sales ($)", 20000, 24000, 30000], ["3", "", "", "", ""], ["4", "Cash received ($)", "", "", ""], ["5", "", "", "", ""], ["6", "Received in the month of sale", "40%", "", ""], ["7", "Received the month after sale", "60%", "", ""]] },
+      options: ["=C2*B6+B2*B7", "=C2*$B$6+B2*$B$7", "=B2*$B$6+C2*$B$7", "=C2*$B$6+C2*$B$7"],
+      answer: 1,
+      wrong: { 0: "The value in C4 would be right, but copied into D4 the relative references become C6 and C7, which are empty.", 2: "This applies 40% to last month's sales and 60% to this month's, the reverse of the terms.", 3: "This ignores the one-month delay, as if all of this month's sales were received now." },
+      why: "This month's sales (C2) times 40% plus last month's (B2) times 60%, with the rates held by absolute references so they stay fixed when copied: C4 shows $21,600 and D4 $26,400.",
+      rev: []
+    },
+    {
+      id: "d2c-19", o: "d2c", type: "num", marks: 2, diff: 2,
+      stem: "Halsey Ltd pays for 25% of its purchases in the month of purchase, taking a 2% discount, and for the rest in the following month. Using the purchases below, what are its budgeted payments to suppliers in March? Give your answer to the nearest $.",
+      table: { caption: "Halsey Ltd: budgeted purchases", head: ["Month", "Purchases ($)"], rows: [["January", "20,000"], ["February", "24,000"], ["March", "18,000"]] },
+      answer: { value: 22410, dp: 0, unit: "$" },
+      steps: [
+        "For March purchases: $18,000 x 25% x 98% = $4,410.",
+        "For February purchases: $24,000 x 75% = $18,000.",
+        "March payments = $4,410 + $18,000 = $22,410."
+      ],
+      why: "March pays a quarter of its own purchases less the 2% discount, and the remaining three quarters of February's purchases in full. January's purchases were settled by the end of February.",
+      rev: []
+    },
+    {
+      id: "d2d-16", o: "d2d", type: "num", marks: 2, diff: 2,
+      stem: "Lydford Ltd's budget for next year includes the figures below. What is its budgeted profit for the year? Give your answer to the nearest $.",
+      table: { caption: "Lydford Ltd: budget extracts", head: ["Item", "$"], rows: [["Sales", "400,000"], ["Opening inventory", "30,000"], ["Purchases", "250,000"], ["Closing inventory", "40,000"], ["Wages", "50,000"], ["Depreciation", "12,000"], ["Rent", "28,000"], ["Repayment of a bank loan", "20,000"]] },
+      answer: { value: 70000, dp: 0, unit: "$" },
+      steps: [
+        "Cost of sales = 30,000 + 250,000 - 40,000 = $240,000.",
+        "Gross profit = 400,000 - 240,000 = $160,000.",
+        "Expenses = wages 50,000 + depreciation 12,000 + rent 28,000 = $90,000; the loan repayment is not an expense.",
+        "Profit = 160,000 - 90,000 = $70,000."
+      ],
+      why: "The budgeted statement of profit or loss charges depreciation, although it is not cash, and leaves out the loan repayment, which reduces a liability and appears only in the cash budget.",
+      rev: []
+    },
+    {
+      id: "d2d-17", o: "d2d", type: "num", marks: 2, diff: 3,
+      stem: "Morvah Ltd's budget for the year includes the figures below. What are its budgeted trade receivables at the end of the year? Give your answer to the nearest $.",
+      table: { caption: "Morvah Ltd: budget extracts", head: ["Item", "$"], rows: [["Trade receivables at the start of the year", "36,000"], ["Credit sales", "420,000"], ["Cash sales", "25,000"], ["Cash received from credit customers", "401,000"], ["Irrecoverable debts written off", "3,000"]] },
+      answer: { value: 52000, dp: 0, unit: "$" },
+      steps: [
+        "Closing receivables = opening + credit sales - cash received - debts written off.",
+        "= 36,000 + 420,000 - 401,000 - 3,000 = $52,000.",
+        "Cash sales are paid at once and never become receivables."
+      ],
+      why: "Receivables rise with credit sales and fall when customers pay or a debt is written off. Cash sales do not pass through receivables.",
+      rev: []
+    },
+    {
+      id: "d2d-18", o: "d2d", type: "num", marks: 2, diff: 1,
+      stem: "Part of Treen Ltd's budgeted statement of profit or loss spreadsheet is shown below. What value does cell B6 show? Give your answer to the nearest $.",
+      table: { caption: "Treen Ltd: budgeted profit", head: ["Row", "A", "B"], rows: [["1", "", "Budget ($)"], ["2", "Sales", 250000], ["3", "Cost of sales", "=B2*$B$8"], ["4", "Gross profit", "=B2-B3"], ["5", "Expenses", 62000], ["6", "Profit", "=B4-B5"], ["7", "", ""], ["8", "Cost of sales as % of sales", "60%"]] },
+      answer: { value: 38000, dp: 0, unit: "$" },
+      steps: [
+        "B3 = 250,000 x 60% = 150,000.",
+        "B4 = 250,000 - 150,000 = 100,000.",
+        "B6 = 100,000 - 62,000 = 38,000."
+      ],
+      why: "Each formula takes the cells it names: cost of sales from the rate in B8, gross profit from sales less cost of sales, and profit from gross profit less expenses.",
+      rev: []
+    },
+    {
+      id: "d2e-16", o: "d2e", type: "num", marks: 2, diff: 2,
+      stem: "Kenwyn Ltd's budget is to sell 10,000 units at $20 each. Variable cost is $12 a unit and fixed costs are $50,000. In a what-if test, the price is cut by 5% and sales volume rises by 10%, with costs per unit and fixed costs unchanged. What is the budgeted profit in this test? Give your answer to the nearest $.",
+      answer: { value: 27000, dp: 0, unit: "$" },
+      steps: [
+        "New price = $20 x 95% = $19; contribution per unit = $19 - $12 = $7.",
+        "New volume = 10,000 x 110% = 11,000 units.",
+        "Contribution = 11,000 x $7 = $77,000.",
+        "Profit = $77,000 - $50,000 = $27,000 (the original budget was $30,000)."
+      ],
+      why: "A what-if test changes the inputs and works the budget through again. The price cut takes 5% off revenue per unit but nothing off variable cost, so contribution per unit falls from $8 to $7.",
+      rev: []
+    },
+    {
+      id: "d2e-17", o: "d2e", type: "num", marks: 2, diff: 2,
+      stem: "Elstow Ltd's budget spreadsheet is shown below. For a what-if test, the manager changes cell B2 to 12,000 and cell B3 to 16. What value does cell B6 then show? Give your answer to the nearest $.",
+      table: { caption: "Elstow Ltd: budget model", head: ["Row", "A", "B"], rows: [["1", "Selling price per unit ($)", 25], ["2", "Sales volume (units)", 10000], ["3", "Variable cost per unit ($)", 15], ["4", "Fixed costs ($)", 80000], ["5", "", ""], ["6", "Budgeted profit ($)", "=(B1-B3)*B2-B4"]] },
+      answer: { value: 28000, dp: 0, unit: "$" },
+      steps: [
+        "After the change: B1 = 25, B2 = 12,000, B3 = 16, B4 = 80,000.",
+        "B6 = (25 - 16) x 12,000 - 80,000.",
+        "= 108,000 - 80,000 = 28,000."
+      ],
+      why: "A what-if test changes only the input cells; the formula in B6 then works out profit from the new inputs. The budget before the change showed $20,000.",
+      rev: []
+    },
+    {
+      id: "d2e-18", o: "d2e", type: "num", marks: 2, diff: 3,
+      stem: "Carnmore Ltd has prepared three scenarios for next year, shown below. Fixed costs of $40,000 are committed and will be paid whichever scenario happens. In the high scenario only, an extra shift will add a further $15,000 of fixed costs. What is the expected budgeted profit? Give your answer to the nearest $.",
+      table: { caption: "Carnmore Ltd: scenarios", head: ["Scenario", "Probability", "Contribution ($)"], rows: [["High", "0.3", "120,000"], ["Central", "0.5", "90,000"], ["Low", "0.2", "50,000"]] },
+      answer: { value: 46500, dp: 0, unit: "$" },
+      steps: [
+        "Expected contribution = 0.3 x 120,000 + 0.5 x 90,000 + 0.2 x 50,000 = 36,000 + 45,000 + 10,000 = $91,000.",
+        "Committed fixed costs arise in every scenario: deduct them in full, $40,000.",
+        "The extra shift arises only in the high scenario: 0.3 x $15,000 = $4,500.",
+        "Expected profit = 91,000 - 40,000 - 4,500 = $46,500."
+      ],
+      why: "A cost paid whichever scenario happens is deducted in full, not weighted by a probability; a cost that arises in one scenario only is weighted by that scenario's probability.",
+      rev: []
     }
   ],
   mtq: [

@@ -1867,6 +1867,47 @@
       wrong: { 1: "Passing of risk does not cover loss caused by the seller's own act or omission.", 2: "The loss came from Fairweather's packing, not the carrier's fault.", 3: "Fragile goods follow the same risk rules as any other goods." },
       why: "Article 66: loss or damage after risk has passed does not free the buyer from paying unless it is due to an act or omission of the seller. Inadequate packing is also a lack of conformity existing when risk passed (Articles 35 and 36).",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "b2a-16", o: "b2a", type: "mc", marks: 2, diff: 2,
+      stem: "A contract governed by the CISG does not say where the seller must deliver. Which of the following is NOT a way in which the Convention may require the seller to deliver?",
+      options: [
+        "Handing the goods to the first carrier, where the contract involves carriage",
+        "Placing the goods at the buyer's disposal where both knew they were held",
+        "Placing the goods at the buyer's disposal at the seller's place of business",
+        "Bringing the goods to the buyer's place of business"
+      ],
+      answer: 3,
+      wrong: { 0: "Article 31(a) sets this rule where the contract involves carriage of the goods.", 1: "Article 31(b) applies to specific goods, or goods from a stock, that both parties knew were at a particular place.", 2: "Article 31(c) is the fallback rule in all other cases." },
+      why: "Article 31 never makes the buyer's place of business the default place of delivery: the seller hands over to the first carrier, or puts the goods at the buyer's disposal where they are known to be or at its own place of business.",
+      rev: []
+    },
+    {
+      id: "b2h-16", o: "b2h", type: "mc", marks: 1, diff: 2,
+      stem: "Which of the following is NOT an effect of avoiding a contract under the CISG?",
+      options: [
+        "Both parties are released from their duties to perform",
+        "Any clause on how disputes are settled ceases to apply",
+        "A party who has performed may claim back what it supplied"
+      ],
+      answer: 1,
+      wrong: { 0: "Article 81(1) releases both parties from their obligations, subject to any damages due.", 2: "Article 81(2) lets a party who has performed claim restitution of what it supplied or paid." },
+      why: "Article 81(1): avoidance does not affect any provision of the contract for the settlement of disputes, or any other provision governing the parties' rights and obligations once the contract is avoided.",
+      rev: []
+    },
+    {
+      id: "b2i-16", o: "b2i", type: "mc", marks: 2, diff: 2,
+      stem: "Which of the following statements about the passing of risk under the CISG is NOT correct?",
+      options: [
+        "Risk passes to the buyer only when it becomes owner of the goods",
+        "Risk does not pass until the goods are clearly identified to the contract",
+        "Risk on goods sold in transit generally passes when the contract is concluded",
+        "Once risk has passed, the buyer must still pay for goods later lost by accident"
+      ],
+      answer: 0,
+      wrong: { 1: "Article 67(2) holds risk back until the goods are clearly identified, by markings, documents, notice or otherwise.", 2: "Article 68 passes risk on goods sold in transit from the time the contract is concluded.", 3: "Article 66: loss after risk has passed does not free the buyer from paying, unless it is due to the seller's act or omission." },
+      why: "The CISG does not deal with property in the goods (Article 4(b)), and its risk rules in Articles 67 to 69 turn on handover to a carrier, conclusion of the contract or taking over, not on when ownership passes.",
+      rev: []
     }
   ],
   mtq: [
@@ -1919,6 +1960,83 @@
         }
       ],
       rev: ['solve', 'fact']
+    },
+    {
+      id: "mtq-b2-02", area: "b", o: ["b2f", "b2g", "b2h"],
+      scenario: "Halvard Timber agrees to sell 500 cubic metres of oak to Okonjo Furniture at $400 a cubic metre, for delivery on 1 June. The contract is governed by the CISG. On 1 May Halvard emails Okonjo that it has sold the oak to another customer and will not deliver. On 3 May, when the market price is $450 a cubic metre, Okonjo sends Halvard a notice declaring the contract avoided. On 10 May it reasonably buys 500 cubic metres from another supplier at $460 a cubic metre. Because the new supplier is further away, Okonjo pays $3,000 more for transport, a cost Halvard could have foreseen. The replacement oak arrives late, so Okonjo misses a $20,000 early-finish bonus under a hotel contract that Halvard knew nothing about and could not have foreseen.",
+      items: [
+        {
+          id: "mtq-b2-02-1", type: "match", marks: 4, diff: 2,
+          stem: "Is each of the following statements about Okonjo's avoidance of the contract correct?",
+          rows: [
+            "Okonjo could declare the contract avoided before 1 June, the date for delivery",
+            "Okonjo first had to give Halvard notice so that it could give adequate assurance that it would perform",
+            "Okonjo's avoidance was effective only once it was declared by notice to Halvard",
+            "Okonjo had to wait until 1 June before buying replacement oak"
+          ],
+          cols: ["Yes", "No"],
+          answer: [0, 1, 0, 1],
+          why: "Article 72(1): where it is clear before the date for performance that a party will commit a fundamental breach, the other may avoid. No notice to allow assurance is needed where the party has declared it will not perform (Article 72(3)). Avoidance must be declared by notice (Article 26), and the buyer may then buy replacements.",
+          rev: []
+        },
+        {
+          id: "mtq-b2-02-2", type: "mc", marks: 2, diff: 3, fixed: true,
+          stem: "Okonjo validly avoided the contract. What is the most Okonjo can claim from Halvard as damages?",
+          options: ["$28,000", "$30,000", "$33,000", "$53,000"],
+          answer: 2,
+          wrong: { 0: "This uses the market price on 3 May (Article 76), which applies only where there was no substitute purchase.", 1: "This leaves out the further loss of $3,000 extra transport, which Article 75 allows on top of the price difference.", 3: "This adds the $20,000 bonus, which Halvard could not have foreseen, so Article 74 excludes it." },
+          why: "Article 75: the price difference on the substitute purchase, 500 x ($460 - $400) = $30,000, plus further foreseeable loss under Article 74, the $3,000 transport: $33,000. The unforeseeable $20,000 bonus is excluded.",
+          rev: []
+        }
+      ],
+      rev: []
+    },
+    {
+      id: "mtq-b2-03", area: "b", o: ["b2d", "b2e", "b2g"],
+      scenario: "Castellan Ceramics sells 2,000 floor tiles to Rudd Interiors for $50,000 under a contract governed by the CISG. The contract says the price is due 30 days after delivery but names no place for payment. Castellan delivers conforming tiles on time. The 30 days pass and Rudd has not paid. Castellan writes to Rudd fixing an additional period of 15 days for payment. Rudd does not reply. The 15 days pass and the price is still unpaid.",
+      items: [
+        {
+          id: "mtq-b2-03-1", type: "mc", marks: 1, diff: 2,
+          stem: "Where must Rudd pay the price?",
+          options: [
+            "At Rudd's own place of business",
+            "Where the tiles were handed over",
+            "At Castellan's place of business"
+          ],
+          answer: 2,
+          wrong: { 0: "The Convention never makes the buyer's premises the default place of payment.", 1: "Payment at the place of handover applies only where the price is to be paid against the handing over of the goods or documents (Article 57(1)(b)); here it is due 30 days later." },
+          why: "Article 57(1)(a): where the buyer is not bound to pay at any other particular place, it must pay at the seller's place of business.",
+          rev: []
+        },
+        {
+          id: "mtq-b2-03-2", type: "mc", marks: 1, diff: 2,
+          stem: "Rudd sent no notice that it would not pay. While the 15 days were running, what could Castellan do?",
+          options: [
+            "Claim damages for the delay",
+            "Declare the contract avoided",
+            "Sue Rudd for the price"
+          ],
+          answer: 0,
+          wrong: { 1: "During the additional period the seller may not resort to any remedy for breach, including avoidance (Article 63(2)).", 2: "Requiring payment is also a remedy the seller may not use during the additional period (Article 63(2))." },
+          why: "Article 63(2): unless the buyer has said it will not perform within the additional period, the seller may not resort to any remedy for breach during it, but it is not deprived of any right to claim damages for delay.",
+          rev: []
+        },
+        {
+          id: "mtq-b2-03-3", type: "match", marks: 4, diff: 2,
+          stem: "The 15 days have now passed. Are the following statements about Castellan's position true or false?",
+          rows: [
+            "Castellan may now declare the contract avoided",
+            "Castellan may claim interest on the $50,000 at a rate the Convention fixes",
+            "Instead of avoiding, Castellan may require Rudd to pay the price",
+            "If Castellan avoids the contract, it loses any right to claim damages"
+          ],
+          cols: ["True", "False"],
+          answer: [0, 1, 0, 1],
+          why: "Article 64(1)(b): the seller may avoid once the buyer fails to pay within the additional period. Article 62: it may instead require payment. Article 78 gives interest on sums in arrears but sets no rate. Avoidance does not end the right to damages (Articles 61(2) and 81(1)).",
+          rev: []
+        }
+      ],
+      rev: []
     }
   ]
 };

@@ -1710,6 +1710,124 @@
       wrong: { 0: "Statement 2 is also correct: cash flows after payback play no part.", 1: "Statement 1 is also correct: simple payback adds undiscounted cash flows.", 3: "Both are well-known weaknesses of simple payback." },
       why: "Simple payback adds cash flows without discounting them and stops once the outlay is recovered, so both statements describe its weaknesses.",
       rev: ['solve', 'fact']
+    },
+
+    // Added 2026-11-22: calculations, spreadsheet-format data and the traps the examiners name
+    {
+      id: "d4b-16", o: "d4b", type: "mc", marks: 2, diff: 2,
+      stem: "Cell B1 of Dunmore Ltd's spreadsheet holds the monthly interest rate charged on a loan, compounded monthly. Which formula in cell B2 gives the effective annual rate?",
+      table: { caption: "Dunmore Ltd: loan rate", head: ["Row", "A", "B"], rows: [["1", "Monthly interest rate", "1%"], ["2", "Effective annual rate", ""]] },
+      options: ["=B1*12", "=(1+B1)^12-1", "=(1+B1)^12", "=(1+B1)^(1/12)-1"],
+      answer: 1,
+      wrong: { 0: "Multiplying by 12 gives the nominal rate of 12%, ignoring interest earned on interest.", 2: "Without the -1 this gives the growth factor 1.1268, not the rate.", 3: "This converts the wrong way, finding a monthly rate from a yearly one." },
+      why: "Effective annual rate = (1 + monthly rate)^12 - 1, so B2 holds =(1+B1)^12-1, giving 1.01^12 - 1 = 12.68%.",
+      rev: []
+    },
+    {
+      id: "d4b-17", o: "d4b", type: "num", marks: 2, diff: 2,
+      stem: "Rosa Penhale invests $10,000 in an account paying a nominal 12% a year, compounded monthly. What will the account hold after two years? Give your answer to the nearest $.",
+      answer: { value: 12697, dp: 0, unit: "$" },
+      steps: [
+        "Monthly rate = 12% ÷ 12 = 1%.",
+        "Two years = 24 months.",
+        "Value = $10,000 x 1.01^24 = $10,000 x 1.26973 = $12,697."
+      ],
+      why: "With monthly compounding, interest is added each month at a twelfth of the nominal rate, so the sum grows by 1.01 for each of 24 months. Compounding yearly at 12% would give only $12,544.",
+      rev: []
+    },
+    {
+      id: "d4b-18", o: "d4b", type: "num", marks: 2, diff: 2,
+      stem: "A loan carries an effective annual interest rate of 10%. What is the equivalent monthly rate, compounded monthly? Give your answer as a percentage to two decimal places.",
+      answer: { value: 0.80, dp: 2, unit: "%" },
+      steps: [
+        "Monthly rate = (1 + annual rate)^(1/12) - 1.",
+        "= 1.10^(1/12) - 1 = 1.007974 - 1 = 0.007974.",
+        "= 0.7974%, or 0.80% to two decimal places."
+      ],
+      why: "Twelve months at the monthly rate must compound to the annual rate, so the monthly rate is the twelfth root of 1.10, less 1. Dividing 10% by 12 (0.83%) overstates it, as it ignores compounding.",
+      rev: []
+    },
+    {
+      id: "d4c-16", o: "d4c", type: "num", marks: 2, diff: 3,
+      stem: "Tregony Estates will receive rent of $5,000 a year for ever, with the first receipt at the end of year 4. Using the present value table, what is the present value of the rent at a discount rate of 8%? Give your answer to the nearest $.",
+      answer: { value: 49625, dp: 0, unit: "$" },
+      steps: [
+        "A perpetuity starting at the end of year 4 is valued at the end of year 3: $5,000 ÷ 0.08 = $62,500.",
+        "Discount that value back 3 years: the 8% factor for year 3 is 0.794.",
+        "Present value = $62,500 x 0.794 = $49,625."
+      ],
+      why: "The perpetuity formula values the receipts one period before the first one, so a perpetuity starting in year 4 is valued at year 3 and discounted by the year 3 factor, not the year 4 factor.",
+      rev: []
+    },
+    {
+      id: "d4c-17", o: "d4c", type: "mc", marks: 2, diff: 2,
+      stem: "Hartley Ltd will lease a machine for six years, paying $8,000 a year with the first payment made today. Using the annuity table and a discount rate of 7%, what is the present value of the lease payments?",
+      options: ["$38,136", "$32,800", "$48,000", "$40,800"],
+      answer: 3,
+      wrong: { 0: "This uses the 6-year factor (4.767), as if the payments were at the end of years 1 to 6.", 1: "This values the five later payments but leaves out the one made today.", 2: "This adds the six payments without discounting them." },
+      why: "Six payments starting now are one at year 0 plus five at the end of years 1 to 5: $8,000 + $8,000 x 4.100 = $40,800.",
+      rev: []
+    },
+    {
+      id: "d4d-17", o: "d4d", type: "mc", marks: 2, diff: 3,
+      stem: "A project for Cardew Ltd needs 800 kg of material. Cardew holds 500 kg, bought for $6 per kg, which it has no other use for and could sell as scrap for $2 per kg. The material now costs $7.50 per kg to buy. What is the relevant cost of the material for the project?",
+      options: ["$3,250", "$6,000", "$5,250", "$2,250"],
+      answer: 0,
+      wrong: { 1: "This prices all 800 kg at replacement cost, as if the material held were in regular use and had to be replaced.", 2: "This uses the $6 the material held cost; that price is sunk.", 3: "This counts only the 300 kg to buy and treats the material held as free, ignoring the scrap value given up." },
+      why: "Using the 500 kg held gives up their scrap value: 500 x $2 = $1,000. The other 300 kg must be bought: 300 x $7.50 = $2,250. Relevant cost = $3,250.",
+      rev: []
+    },
+    {
+      id: "d4e-16", o: "d4e", type: "num", marks: 2, diff: 2,
+      stem: "Part of Lostwith Ltd's project appraisal spreadsheet is shown below. What value does cell B5 show? Give your answer to the nearest $.",
+      table: { caption: "Lostwith Ltd: project appraisal", head: ["Row", "A", "B", "C", "D", "E"], rows: [["1", "Year", 0, 1, 2, 3], ["2", "Cash flow ($)", -60000, 25000, 25000, 30000], ["3", "Discount factor at 12%", "1.000", "0.893", "0.797", "0.712"], ["4", "Present value ($)", "=B2*B3", "=C2*C3", "=D2*D3", "=E2*E3"], ["5", "Net present value ($)", "=SUM(B4:E4)", "", "", ""]] },
+      answer: { value: 3610, dp: 0, unit: "$" },
+      steps: [
+        "B4 = -60,000 x 1.000 = -60,000.",
+        "C4 = 25,000 x 0.893 = 22,325; D4 = 25,000 x 0.797 = 19,925; E4 = 30,000 x 0.712 = 21,360.",
+        "B5 = -60,000 + 22,325 + 19,925 + 21,360 = 3,610."
+      ],
+      why: "Row 4 discounts each year's cash flow, and B5 adds the present values, including the year 0 outlay, to give the NPV.",
+      rev: []
+    },
+    {
+      id: "d4e-17", o: "d4e", type: "num", marks: 2, diff: 3,
+      stem: "Polgarth Ltd may buy a machine for $70,000, to be used for 4 years. Its yearly contribution is uncertain: $40,000 (probability 0.25), $30,000 (0.5) or $20,000 (0.25). It would add $6,000 a year to fixed cash costs, and $4,000 a year of existing head office costs, which will not change, would be charged to it. All flows arise at the end of each year. What is the expected NPV at 10%? Give your answer to the nearest $.",
+      answer: { value: 6080, dp: 0, unit: "$" },
+      steps: [
+        "Expected yearly contribution = 0.25 x 40,000 + 0.5 x 30,000 + 0.25 x 20,000 = $30,000.",
+        "Relevant yearly cash flow = 30,000 - 6,000 extra fixed costs = $24,000; the head office costs are committed and not relevant.",
+        "Present value = $24,000 x 3.170 (4-year annuity factor at 10%) = $76,080.",
+        "Expected NPV = 76,080 - 70,000 = $6,080."
+      ],
+      why: "Only cash flows the decision changes are relevant: the extra $6,000 is, but the head office costs are paid whether or not the machine is bought. Deducting them would give a negative NPV of $(6,600).",
+      rev: []
+    },
+    {
+      id: "d4f-16", o: "d4f", type: "num", marks: 2, diff: 3,
+      stem: "A project costs $50,000 now and brings in $14,000 at the end of each of the next 5 years. Using the annuity table at 12% and 13% and linear interpolation, what is its IRR? Give your answer as a percentage to one decimal place.",
+      answer: { value: 12.4, dp: 1, unit: "%" },
+      steps: [
+        "NPV at 12% = 14,000 x 3.605 - 50,000 = $470.",
+        "NPV at 13% = 14,000 x 3.517 - 50,000 = $(762).",
+        "IRR = 12% + [470 ÷ (470 + 762)] x 1% = 12% + 0.38% = 12.38%.",
+        "To one decimal place, 12.4%."
+      ],
+      why: "The NPV is positive at 12% and negative at 13%, so the IRR lies between them. Interpolation finds where the NPV falls to zero. Equally, the IRR is where the annuity factor equals 50,000 ÷ 14,000 = 3.571.",
+      rev: []
+    },
+    {
+      id: "d4g-16", o: "d4g", type: "num", marks: 2, diff: 1,
+      stem: "A project costs $90,000 now. Its cash inflows are $20,000 in year 1, $30,000 in year 2 and $25,000 in each of years 3 to 5, arising evenly through each year. What is its simple payback period? Give your answer in years to one decimal place.",
+      answer: { value: 3.6, dp: 1, unit: "years" },
+      steps: [
+        "Cumulative cash: year 1 $(70,000); year 2 $(40,000); year 3 $(15,000); year 4 $10,000.",
+        "Payback falls in year 4, with $15,000 still to recover at its start.",
+        "Fraction = $15,000 ÷ $25,000 = 0.6.",
+        "Payback = 3.6 years."
+      ],
+      why: "A cumulative total of the undiscounted cash flows shows when the outlay is recovered; with even flows within a year, the fraction is the amount left over that year's inflow.",
+      rev: []
     }
   ],
   mtq: [
@@ -1841,6 +1959,111 @@
         }
       ],
       rev: ['solve', 'fact']
+    },
+    {
+      id: "mtq-d4-03", area: "d", o: ["d4d", "d4e", "d4g"],
+      scenario: "Ashgrove Bakery is considering a new oven line for a range of pastries. Tom Hesketh, the management accountant, has gathered the data below. The line would cost $110,000, paid now (year 0), and would be sold for $10,000 at the end of year 4; depreciation would be $25,000 a year. Last month the bakery paid $5,000 for market research into the pastries. A new supervisor would be hired for the line at $22,000 a year. The line would take over part of a store now sublet to a neighbour for $4,000 a year, and that rent would be lost. Head office costs of $7,000 a year would be apportioned to the line, although total head office costs would not change. The line would be paid for with a bank loan costing $6,600 a year in interest. Ashgrove's cost of capital is 10%. For discounting, all yearly flows arise at the end of the year.",
+      table: { caption: "Ashgrove Bakery: oven line", head: ["Item ($)", "Year 0", "Year 1", "Year 2", "Year 3", "Year 4"], rows: [["Cost of the oven line", "(110,000)", "", "", "", ""], ["Contribution from pastry sales", "", "60,000", "70,000", "70,000", "50,000"], ["Sale of the oven line", "", "", "", "", "10,000"]] },
+      items: [
+        {
+          id: "mtq-d4-03-1", type: "match", marks: 2, diff: 1,
+          stem: "Is each of the following a relevant cash flow in appraising the oven line?",
+          rows: ["The $5,000 market research", "Depreciation of the oven line", "The head office costs apportioned to the line", "The new supervisor's salary", "The rent lost on the store", "Interest on the bank loan"],
+          cols: ["Yes", "No"],
+          answer: [1, 1, 1, 0, 0, 1],
+          why: "The research is sunk, depreciation moves no cash and total head office costs do not change. The supervisor is an extra cost and the lost rent an opportunity cost. Interest is left out because the cost of finance is in the 10% discount rate.",
+          rev: []
+        },
+        {
+          id: "mtq-d4-03-2", type: "fill", marks: 6, diff: 2, unit: "$",
+          stem: "Complete the NPV of the oven line at 10%, using the present value table. Give each figure to the nearest $.",
+          lines: [
+            { t: "Relevant net cash flows", head: true },
+            { t: "Year 1", gap: { value: 34000, dp: 0 } },
+            { t: "Year 2", gap: { value: 44000, dp: 0 } },
+            { t: "Year 3", gap: { value: 44000, dp: 0 } },
+            { t: "Year 4, including the sale of the line", gap: { value: 34000, dp: 0 } },
+            { t: "Present values at 10%", head: true },
+            { t: "Year 0: cost of the oven line", v: "(110,000)" },
+            { t: "Year 1", gap: { value: 30906, dp: 0 } },
+            { t: "Year 2", gap: { value: 36344, dp: 0 } },
+            { t: "Year 3", gap: { value: 33044, dp: 0 } },
+            { t: "Year 4", gap: { value: 23222, dp: 0 } },
+            { t: "Net present value", gap: { value: 13516, dp: 0 }, total: true },
+            { t: "On NPV alone, the oven line should be", gap: { choose: ["Accepted", "Rejected"], answer: 0 } }
+          ],
+          steps: [
+            "Relevant yearly costs = supervisor $22,000 + rent lost $4,000 = $26,000.",
+            "Year 1: 60,000 - 26,000 = $34,000. Years 2 and 3: 70,000 - 26,000 = $44,000. Year 4: 50,000 - 26,000 + 10,000 = $34,000.",
+            "10% factors: 0.909, 0.826, 0.751, 0.683.",
+            "Present values: 34,000 x 0.909 = 30,906; 44,000 x 0.826 = 36,344; 44,000 x 0.751 = 33,044; 34,000 x 0.683 = 23,222.",
+            "Total = 123,516; NPV = 123,516 - 110,000 = $13,516, positive, so accept."
+          ],
+          why: "Only the cash flows the line causes are discounted: contribution, the supervisor, the lost rent and the sale proceeds. A positive NPV means the line earns more than the 10% cost of capital.",
+          rev: []
+        },
+        {
+          id: "mtq-d4-03-3", type: "mc", marks: 2, diff: 2,
+          stem: "Assuming the relevant cash flows arise evenly through each year, what is the oven line's simple payback period, to one decimal place?",
+          options: ["1.7 years", "2.7 years", "2.8 years", "3.4 years"],
+          answer: 1,
+          wrong: { 0: "This uses the contribution alone, leaving out the supervisor's salary and the lost rent.", 2: "This divides the outlay by the average yearly flow ($156,000 ÷ 4 = $39,000); with uneven flows a cumulative total is needed.", 3: "This is the discounted payback period, using present values." },
+          why: "Cumulative relevant cash: year 1 $(76,000), year 2 $(32,000), year 3 $12,000. Payback = 2 + $32,000 ÷ $44,000 = 2.73, about 2.7 years.",
+          rev: []
+        }
+      ],
+      rev: []
+    },
+    {
+      id: "mtq-d4-04", area: "d", o: ["d4d", "d4e", "d4f"],
+      scenario: "Pellow Logistics is considering an automated parcel-sorting system for its main depot. Anika Bose, the finance manager, has prepared the data below. The board will approve the system only if it adds to the wealth of the shareholders. The system would cost $95,000, paid now, and would have no value after 4 years; depreciation on it would be $23,750 a year. It would use the depot's existing storage racking, which otherwise would be sold now for $12,000; the racking's carrying amount is $8,000. The system would save the staff costs shown in the table, and a maintenance contract for it would cost $5,000 a year. Pellow has already spent $3,000 on a feasibility study. The depot manager, whose salary of $40,000 will not change, would oversee the system. The depot's share of the company's insurance premium, $2,500 a year, would also not change. Pellow's cost of capital is 8%, and all yearly flows arise at the end of the year.",
+      table: { caption: "Pellow Logistics: staff costs saved", head: ["Year", "Staff costs saved ($)"], rows: [["1", "30,000"], ["2", "35,000"], ["3", "40,000"], ["4", "40,000"]] },
+      items: [
+        {
+          id: "mtq-d4-04-1", type: "match", marks: 3, diff: 2,
+          stem: "Is each of the following a relevant cash flow in appraising the sorting system?",
+          rows: ["The $12,000 the racking would fetch if sold now", "The $8,000 carrying amount of the racking", "The $3,000 feasibility study", "The depot manager's salary", "The $5,000 yearly maintenance contract", "The depot's share of the insurance premium"],
+          cols: ["Yes", "No"],
+          answer: [0, 1, 1, 1, 0, 1],
+          why: "Using the racking gives up its $12,000 sale value, an opportunity cost; its carrying amount is a past book figure. The study is sunk, and the salary and insurance do not change. The maintenance contract is an extra cash cost.",
+          rev: []
+        },
+        {
+          id: "mtq-d4-04-2", type: "fill", marks: 5, diff: 2, unit: "$",
+          stem: "Complete the NPV of the sorting system at 8%, using the present value table. Give each figure to the nearest $.",
+          lines: [
+            { t: "Year 0", head: true },
+            { t: "Cost of the system", v: "(95,000)" },
+            { t: "Sale value of the racking given up", gap: { value: 12000, dp: 0 } },
+            { t: "Present values of the yearly net cash flows at 8%", head: true },
+            { t: "Year 1", gap: { value: 23150, dp: 0 } },
+            { t: "Year 2", gap: { value: 25710, dp: 0 } },
+            { t: "Year 3", gap: { value: 27790, dp: 0 } },
+            { t: "Year 4", gap: { value: 25725, dp: 0 } },
+            { t: "Net present value (a negative figure with a minus sign)", gap: { value: -4625, dp: 0, signed: true }, total: true },
+            { t: "On NPV alone, the system should be", gap: { choose: ["Accepted", "Rejected"], answer: 1 } }
+          ],
+          steps: [
+            "Year 0 outflow = 95,000 + 12,000 racking sale value given up = $107,000.",
+            "Yearly net cash flow = staff saved - maintenance 5,000: $25,000, $30,000, $35,000, $35,000.",
+            "8% factors: 0.926, 0.857, 0.794, 0.735.",
+            "Present values: 25,000 x 0.926 = 23,150; 30,000 x 0.857 = 25,710; 35,000 x 0.794 = 27,790; 35,000 x 0.735 = 25,725.",
+            "Total = 102,375; NPV = 102,375 - 107,000 = -$4,625, negative, so reject."
+          ],
+          why: "The racking's sale value is lost when the project starts, so it is a year 0 outflow. Without it the NPV would look positive at $7,375; with it, the system earns less than the 8% cost of capital.",
+          rev: []
+        },
+        {
+          id: "mtq-d4-04-3", type: "mc", marks: 2, diff: 2,
+          stem: "At a discount rate of 4% the system's NPV is $5,840, and at 10% it is $(9,305). Using linear interpolation between these two rates, what is the system's IRR, to one decimal place?",
+          options: ["6.3%", "7.7%", "14.1%", "2.3%"],
+          answer: 0,
+          wrong: { 1: "This puts the negative NPV ($9,305) on top of the fraction instead of the NPV at the lower rate.", 2: "This divides by the difference of the two NPVs instead of their sum, as if both had the same sign.", 3: "This works out the fraction of the gap (2.3 points) but does not add it to the lower rate of 4%." },
+          why: "IRR = 4% + [5,840 ÷ (5,840 + 9,305)] x (10% - 4%) = 4% + 0.386 x 6% = 6.3%. It is below the 8% cost of capital, which agrees with the negative NPV.",
+          rev: []
+        }
+      ],
+      rev: []
     }
   ]
 };

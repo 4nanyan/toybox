@@ -1791,6 +1791,47 @@
       wrong: { 0: "Plc is the ending for a public company, not a private one.", 1: "A private limited company's name must normally end with limited or ltd.", 3: "A name suggesting a link with the government needs official approval first." },
       why: "A private limited company's name must end with limited or ltd, must not use a public company's ending, and needs approval first if it suggests a link with the government.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "d4c-16", o: "d4c", type: "mc", marks: 1, diff: 2,
+      stem: "Which of the following is NOT delivered to the Registrar of Companies with the application to register a private company?",
+      options: [
+        "A trading certificate",
+        "A statement of compliance",
+        "A statement of capital and initial shareholdings"
+      ],
+      answer: 0,
+      wrong: { 1: "The statement of compliance, confirming the Act's requirements are met, goes with the application.", 2: "A company with a share capital delivers a statement of capital and initial shareholdings." },
+      why: "A trading certificate is issued by the Registrar, and only to a public company after registration, once it shows it has the authorised minimum share capital. It is never part of the application.",
+      rev: []
+    },
+    {
+      id: "d4d-16", o: "d4d", type: "mc", marks: 2, diff: 2,
+      stem: "Which of the following statements about the confirmation statement is NOT correct?",
+      options: [
+        "It must be delivered at least once in every 12 months",
+        "It confirms that the information held at Companies House is up to date",
+        "It must be delivered within 14 days after the end of its review period",
+        "It must be delivered together with the company's annual accounts"
+      ],
+      answer: 3,
+      wrong: { 0: "Each review period is at most 12 months, so a statement is due at least once a year.", 1: "Confirming that the registered information is correct is the statement's purpose.", 2: "The Companies Act 2006 gives 14 days after the review period ends." },
+      why: "The confirmation statement and the annual accounts are separate filings with separate deadlines; the statement only confirms, or updates, the information already on the register.",
+      rev: []
+    },
+    {
+      id: "d4h-16", o: "d4h", type: "mc", marks: 2, diff: 2,
+      stem: "Which of the following is NOT a ground on which a proposed company name may be refused?",
+      options: [
+        "It is the same as a name already on the register",
+        "Its use would be a criminal offence",
+        "It does not describe what the company does",
+        "It is offensive"
+      ],
+      answer: 2,
+      wrong: { 0: "A name the same as one already on the index of names may not be registered.", 1: "A name whose use would be an offence may not be registered.", 3: "An offensive name may not be registered." },
+      why: "The Companies Act 2006 bars names that are the same as an existing name, whose use would be an offence or that are offensive. Nothing requires a name to describe the business.",
+      rev: []
     }
   ],
   mtq: [
@@ -1843,6 +1884,91 @@
         }
       ],
       rev: ['solve', 'fact']
+    },
+    {
+      id: "mtq-d4-02", area: "d", o: ["d4e", "d4g"],
+      scenario: "Quarrington Tools Ltd has four members, who are also its directors. Its articles provide:\n1. Fenella Akers, a solicitor who is not a member, is to act as the company's solicitor for life.\n2. A member who wishes to sell shares must first offer them to the other members at a fair value.\n3. Hana Morrow may appoint one director while she holds at least 20% of the shares; this article may be changed only with her written consent.\nIvo Petrak, a member, has agreed to sell his shares to an outsider without first offering them to the others. The board has also replaced Fenella with another firm.",
+      items: [
+        {
+          id: "mtq-d4-02-1", type: "match", marks: 4, diff: 2,
+          stem: "Is each of the following statements about Quarrington's articles correct?",
+          rows: [
+            "Fenella can enforce article 1 against the company",
+            "Hana, as a member, can enforce article 2 against Ivo",
+            "Article 2 can be changed by a special resolution, passed by at least 75% of the votes cast",
+            "Article 2 can be changed by an ordinary resolution if the board recommends it"
+          ],
+          cols: ["Yes", "No"],
+          answer: [1, 0, 0, 1],
+          why: "Under s.33 Companies Act 2006 the articles bind the company and its members, as members, only; an outsider such as Fenella cannot enforce them (Eley v Positive Life). Members can enforce them against each other (Rayfield v Hands). Articles are changed by special resolution, 75% of votes cast (s.21).",
+          rev: []
+        },
+        {
+          id: "mtq-d4-02-2", type: "mc", marks: 2, diff: 3,
+          stem: "The other members want to delete article 3. What is the position?",
+          options: [
+            "Article 3 is void, because articles may not be entrenched",
+            "A unanimous resolution of the board can delete article 3",
+            "A special resolution alone can delete article 3",
+            "Without Hana's consent, a special resolution will not do"
+          ],
+          answer: 3,
+          wrong: { 0: "Section 22 Companies Act 2006 allows a provision for entrenchment in the articles.", 1: "The directors have no power to change the articles; only the members do.", 2: "An entrenched provision needs more than the special resolution that is otherwise enough." },
+          why: "Section 22: articles may say that a provision can be changed only if conditions more restrictive than a special resolution are met, here Hana's consent. It can still be changed by agreement of all the members or by court order.",
+          rev: []
+        }
+      ],
+      rev: []
+    },
+    {
+      id: "mtq-d4-03", area: "d", o: ["d4b", "d4c", "d4d"],
+      scenario: "Lucan Vey is forming Seabright Kayaks Ltd. Before it is registered he signs an order with Tarn Boats for 20 kayaks, signing \"for Seabright Kayaks Ltd, L. Vey\". Nothing in the order deals with his own liability. Seabright is then registered as a private company. Lucan holds 30% of its shares; two investors hold 45% and 25%. When the kayaks are delivered, Seabright's board refuses to accept them.",
+      items: [
+        {
+          id: "mtq-d4-03-1", type: "mc", marks: 2, diff: 2,
+          stem: "Who is liable to Tarn Boats on the order for the kayaks?",
+          options: [
+            "Seabright, because it is named in the order",
+            "Lucan personally, as there is no agreement to the contrary",
+            "Seabright, if its board ratifies the order",
+            "No one, because the company did not exist"
+          ],
+          answer: 1,
+          wrong: { 0: "A company cannot be party to a contract made before it existed.", 2: "A company cannot ratify a contract made before it existed (Kelner v Baxter); it would need a new contract.", 3: "Section 51 replaced the old view that such a contract binds no one." },
+          why: "Section 51 Companies Act 2006: a contract that purports to be made by a company before it is formed takes effect as one made with the person acting for it, who is personally liable, subject to any agreement to the contrary.",
+          rev: []
+        },
+        {
+          id: "mtq-d4-03-2", type: "mr", marks: 2, diff: 2,
+          stem: "Which TWO of the following had to be delivered to the Registrar of Companies to register Seabright?",
+          options: [
+            "A memorandum of association",
+            "A trading certificate",
+            "A statement of proposed officers",
+            "The first confirmation statement",
+            "Minutes of the first board meeting"
+          ],
+          answer: [0, 2],
+          wrong: { 1: "A trading certificate is issued by the Registrar, and only to a public company.", 3: "A confirmation statement is filed after registration, at least once every 12 months.", 4: "Board minutes are kept by the company; they are not filed to register it." },
+          why: "Under the Companies Act 2006 the application for registration is delivered with a memorandum of association and, among other documents, a statement of the proposed officers, a statement of capital and a statement of compliance.",
+          rev: []
+        },
+        {
+          id: "mtq-d4-03-3", type: "match", marks: 2, diff: 2,
+          stem: "Are the following statements about Seabright's registers and filings true or false?",
+          rows: [
+            "Lucan is a person with significant control because of his 30% holding",
+            "The investor with exactly 25% is a person with significant control by that holding alone",
+            "Seabright must deliver a confirmation statement at least once in every 12 months",
+            "Seabright's confirmation statement must include its annual accounts"
+          ],
+          cols: ["True", "False"],
+          answer: [0, 1, 0, 1],
+          why: "A person with significant control holds, directly or indirectly, more than 25% of the shares or voting rights, so exactly 25% is not enough by itself. A confirmation statement is due at least once in every 12 months; accounts are filed separately.",
+          rev: []
+        }
+      ],
+      rev: []
     }
   ]
 };

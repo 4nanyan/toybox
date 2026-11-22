@@ -1113,6 +1113,407 @@
         }
       ],
       rev: ["solve", "fact"]
+    },
+    {
+      id: "mtq-h1-03", area: "h", o: ["h1c", "h1d"],
+      scenario: "On 1 January 20X5 Ardley Co bought 800,000 of the 1,000,000 $1 ordinary shares of Brenton Co for $2,600,000 in cash, shown as the investment below. The non-controlling interest is measured at fair value, which was $600,000 at acquisition. Brenton's retained earnings were then $900,000, and its land was worth $300,000 more than its carrying amount; the land is still held and Brenton has not recorded the uplift. Goodwill has been impaired by $100,000 in total since acquisition. During 20X8 Brenton sold goods to Ardley for $200,000 at cost plus 25%; at 31 December 20X8 Ardley still holds $100,000 of them, at their transfer price. At that date Ardley's receivables include $70,000 due from Brenton, and Brenton's payables include $50,000 due to Ardley: Brenton sent Ardley $20,000 in cash on 30 December, which Ardley received on 2 January 20X9.",
+      table: { caption: "Statements of financial position at 31 December 20X8", head: ["Item", "Ardley Co $'000", "Brenton Co $'000"], rows: [["Investment in Brenton", 2600, "-"], ["Property, plant and equipment", 4200, 2100], ["Inventory", 640, 380], ["Trade receivables", 520, 310], ["Cash", 180, 90], ["Share capital ($1 shares)", 2000, 1000], ["Retained earnings", 4700, 1400], ["Trade payables", 1440, 480]] },
+      items: [
+        {
+          id: "mtq-h1-03-1", type: "fill", marks: 11, diff: 3, unit: "$'000",
+          stem: "Complete the goodwill working and the consolidated statement of financial position of the Ardley group at 31 December 20X8.",
+          lines: [
+            { t: "Goodwill", head: true },
+            { t: "Consideration paid in cash", v: 2600 },
+            { t: "Non-controlling interest at acquisition, at fair value", gap: { value: 600, dp: 0 } },
+            { t: "Brenton's net assets at acquisition: share capital", gap: { value: 1000, dp: 0 } },
+            { t: "Brenton's net assets at acquisition: retained earnings", gap: { value: 900, dp: 0 } },
+            { t: "Brenton's net assets at acquisition: fair value adjustment to land", gap: { value: 300, dp: 0 } },
+            { t: "The net assets at acquisition are", gap: { choose: ["Added", "Deducted"], answer: 1 } },
+            { t: "Goodwill at acquisition", gap: { value: 1000, dp: 0 }, total: true },
+            { t: "Impairment to 31 December 20X8", gap: { value: 100, dp: 0 } },
+            { t: "Consolidated statement of financial position at 31 December 20X8", head: true },
+            { t: "Goodwill", gap: { value: 900, dp: 0 } },
+            { t: "Property, plant and equipment", gap: { value: 6600, dp: 0 } },
+            { t: "Inventory", gap: { value: 1000, dp: 0 } },
+            { t: "Trade receivables", gap: { value: 760, dp: 0 } },
+            { t: "Cash", gap: { value: 290, dp: 0 } },
+            { t: "Total assets", gap: { value: 9550, dp: 0 }, total: true },
+            { t: "Share capital", v: 2000 },
+            { t: "Retained earnings", gap: { value: 5004, dp: 0 } },
+            { t: "Non-controlling interest", gap: { value: 676, dp: 0 } },
+            { t: "Total equity", gap: { value: 7680, dp: 0 }, total: true },
+            { t: "Trade payables", gap: { value: 1870, dp: 0 } },
+            { t: "Total equity and liabilities", gap: { value: 9550, dp: 0 }, total: true }
+          ],
+          steps: [
+            "Goodwill: consideration 2,600 + non-controlling interest 600 = 3,200, less net assets at acquisition (1,000 + 900 + 300 = 2,200) = 1,000; less impairment 100 = 900.",
+            "Property, plant and equipment = 4,200 + 2,100 + 300 land uplift = 6,600.",
+            "Unrealised profit: goods held 100 x 25/125 = 20. Brenton made the sale, so it comes off Brenton's post-acquisition profit. Inventory = 640 + 380 - 20 = 1,000.",
+            "Cash in transit: Ardley's receivable falls by 20 to 50 and group cash rises by 20; the matching 50 then cancels. Receivables = 520 + 310 - 70 = 760; cash = 180 + 90 + 20 = 290; payables = 1,440 + 480 - 50 = 1,870.",
+            "Brenton's post-acquisition retained earnings = 1,400 - 900 - 20 = 480.",
+            "Retained earnings = 4,700 + 80% x 480 (384) - 80% x 100 impairment (80) = 5,004.",
+            "Non-controlling interest = 600 + 20% x 480 (96) - 20% x 100 impairment (20) = 676.",
+            "Total assets = 900 + 6,600 + 1,000 + 760 + 290 = 9,550. Equity = 2,000 + 5,004 + 676 = 7,680; plus payables 1,870 = 9,550, so the statement balances."
+          ],
+          why: "Goodwill is consideration plus the non-controlling interest less the fair value of net assets acquired. The subsidiary's assets are added in full, intra-group balances cancel once the cash in transit is put into cash, and the unrealised profit, made by the subsidiary, and the impairment under the fair value method are shared 80:20.",
+          rev: []
+        },
+        {
+          id: "mtq-h1-03-2", type: "mc", marks: 2, diff: 3,
+          stem: "Suppose Ardley had chosen to measure the non-controlling interest at its share of Brenton's net assets instead. What would the non-controlling interest have been at 31 December 20X8?",
+          options: ["$536,000", "$540,000", "$476,000", "$516,000"],
+          answer: 0,
+          wrong: { 1: "This leaves out the $20,000 unrealised profit, which Brenton made and which reduces its net assets.", 2: "This leaves out the $300,000 fair value uplift on Brenton's land.", 3: "This also charges 20% of the goodwill impairment; under this method goodwill is the parent's alone, so its impairment falls only on the parent." },
+          why: "Under the share-of-net-assets method the non-controlling interest is 20% of Brenton's net assets at fair value at the reporting date: 20% x (1,000,000 + 1,400,000 + 300,000 - 20,000) = 20% x $2,680,000 = $536,000.",
+          rev: []
+        },
+        {
+          id: "mtq-h1-03-3", type: "match", marks: 2, diff: 2,
+          stem: "Is each of these a correct step in preparing the Ardley group's consolidated statement of financial position?",
+          rows: ["Add the $20,000 cash in transit to the group's cash", "Deduct the whole $20,000 unrealised profit from Ardley's retained earnings alone", "Include all of Brenton's property, plant and equipment, not 80% of it", "Show Ardley's investment in Brenton as a non-current asset of the group"],
+          cols: ["Yes", "No"],
+          answer: [0, 1, 0, 1],
+          why: "Cash in transit is group cash. Brenton made the unrealised profit, so the non-controlling interest bears 20% of it. A subsidiary's assets are added in full. The investment is replaced by goodwill and never appears in the group statement.",
+          rev: []
+        }
+      ],
+      rev: []
+    },
+    {
+      id: "mtq-h1-04", area: "h", o: ["h1b", "h1c", "h1d"],
+      scenario: "On 1 April 20X7 Corwen Co bought 480,000 of the 800,000 $1 ordinary shares of Dunmere Co. It paid $900,000 in cash, which is the investment shown below, and issued one new Corwen $1 share for every two Dunmere shares bought, when a Corwen share was worth $4.50; the share issue has not yet been recorded. The non-controlling interest is measured at its share of net assets. Dunmere made a profit of $480,000 in the year to 31 December 20X7, earned evenly. At acquisition Dunmere's plant was worth $200,000 more than its carrying amount, with a remaining life of five years. After the acquisition Corwen sold goods to Dunmere for $150,000 at a gross margin of 20%; Dunmere holds $60,000 of them at their transfer price at 31 December 20X7, when it owes Corwen $45,000, as both companies' records show.",
+      table: { caption: "Statements of financial position at 31 December 20X7", head: ["Item", "Corwen Co $'000", "Dunmere Co $'000"], rows: [["Investment in Dunmere", 900, "-"], ["Property, plant and equipment", 3500, 2040], ["Inventory", 420, 310], ["Trade receivables", 380, 250], ["Cash", 260, 120], ["Share capital ($1 shares)", 2000, 800], ["Share premium", 500, "-"], ["Retained earnings", 2280, 1560], ["Trade payables", 680, 360]] },
+      items: [
+        {
+          id: "mtq-h1-04-1", type: "fill", marks: 11, diff: 3, unit: "$'000",
+          stem: "Complete the workings and the consolidated statement of financial position of the Corwen group at 31 December 20X7.",
+          lines: [
+            { t: "Workings", head: true },
+            { t: "Dunmere's retained earnings at 1 April 20X7", gap: { value: 1200, dp: 0 } },
+            { t: "Extra depreciation on the plant's fair value adjustment to 31 December 20X7", gap: { value: 30, dp: 0 } },
+            { t: "The shares Corwen issued are measured at", gap: { choose: ["Their nominal value", "Their fair value on 1 April 20X7"], answer: 1 } },
+            { t: "Consolidated statement of financial position at 31 December 20X7", head: true },
+            { t: "Goodwill", gap: { value: 660, dp: 0 } },
+            { t: "Property, plant and equipment", gap: { value: 5710, dp: 0 } },
+            { t: "Inventory", gap: { value: 718, dp: 0 } },
+            { t: "Trade receivables", gap: { value: 585, dp: 0 } },
+            { t: "Cash", gap: { value: 380, dp: 0 } },
+            { t: "Total assets", gap: { value: 8053, dp: 0 }, total: true },
+            { t: "Share capital", gap: { value: 2240, dp: 0 } },
+            { t: "Share premium", gap: { value: 1340, dp: 0 } },
+            { t: "Retained earnings", gap: { value: 2466, dp: 0 } },
+            { t: "Non-controlling interest", gap: { value: 1012, dp: 0 } },
+            { t: "Total equity", gap: { value: 7058, dp: 0 }, total: true },
+            { t: "Trade payables", gap: { value: 995, dp: 0 } },
+            { t: "Total equity and liabilities", gap: { value: 8053, dp: 0 }, total: true }
+          ],
+          steps: [
+            "Retained earnings at acquisition = 1,560 - 480 x 9/12 (360) = 1,200.",
+            "Extra depreciation = 200 / 5 years x 9/12 = 30.",
+            "Share issue: 480,000 / 2 = 240,000 shares x $4.50 = 1,080: share capital 240, share premium 840. Consideration = 900 + 1,080 = 1,980.",
+            "Net assets at acquisition = 800 + 1,200 + 200 = 2,200; non-controlling interest at acquisition = 40% x 2,200 = 880.",
+            "Goodwill = 1,980 + 880 - 2,200 = 660.",
+            "Property, plant and equipment = 3,500 + 2,040 + 200 - 30 = 5,710.",
+            "Unrealised profit = 60 x 20% = 12 (Corwen sold). Inventory = 420 + 310 - 12 = 718.",
+            "Receivables = 380 + 250 - 45 = 585; cash = 260 + 120 = 380; payables = 680 + 360 - 45 = 995.",
+            "Dunmere's post-acquisition profit = 360 - 30 = 330. Retained earnings = 2,280 + 60% x 330 (198) - 12 = 2,466.",
+            "Non-controlling interest = 880 + 40% x 330 = 1,012 (check: 40% x (800 + 1,560 + 200 - 30) = 40% x 2,530 = 1,012).",
+            "Share capital = 2,000 + 240 = 2,240; share premium = 500 + 840 = 1,340.",
+            "Total assets = 660 + 5,710 + 718 + 585 + 380 = 8,053. Equity = 2,240 + 1,340 + 2,466 + 1,012 = 7,058; plus payables 995 = 8,053, so the statement balances."
+          ],
+          why: "Only Dunmere's profit after 1 April is post-acquisition. Shares given as consideration are measured at fair value, split between share capital and share premium. The plant uplift is depreciated from acquisition and shared with the non-controlling interest; the unrealised profit, made by Corwen, falls on the group alone.",
+          rev: []
+        },
+        {
+          id: "mtq-h1-04-2", type: "mc", marks: 2, diff: 1,
+          stem: "Corwen Co also holds shares in four other companies. Which of them is a subsidiary of Corwen?",
+          options: ["Rendle Co: 45% of the votes, with the other 55% held by one other investor", "Stoke Co: 30% of the votes and two of the nine seats on its board", "Tarrant Co: 15% of the shares, held to earn dividends", "Ulvery Co: 40% of the votes and the right to appoint most of its board"],
+          answer: 3,
+          wrong: { 0: "Another investor holds most of the votes, so Corwen does not control Rendle; it may have significant influence.", 1: "30% with a minority of board seats gives significant influence, which makes Stoke an associate, not a subsidiary.", 2: "A small holding with no influence is a trade investment." },
+          why: "A subsidiary is an entity the parent controls. The right to appoint most of the board gives Corwen power over Ulvery, even with under half of the votes.",
+          rev: []
+        },
+        {
+          id: "mtq-h1-04-3", type: "match", marks: 2, diff: 2,
+          stem: "Is each statement about the Corwen group's consolidated statement of financial position at 31 December 20X7 true?",
+          rows: ["Dunmere's profit for January to March 20X7 is part of the group's retained earnings", "The extra depreciation on the plant's fair value adjustment is shared with the non-controlling interest", "The $12,000 unrealised profit reduces the non-controlling interest", "The $45,000 Dunmere owes Corwen is removed from both receivables and payables"],
+          cols: ["Yes", "No"],
+          answer: [1, 0, 1, 0],
+          why: "Profit before 1 April is pre-acquisition and sits in the net assets acquired. The extra depreciation reduces Dunmere's post-acquisition profit, which is shared 60:40. Corwen made the unrealised profit, so the group bears it alone. Intra-group balances cancel on both sides.",
+          rev: []
+        }
+      ],
+      rev: []
+    },
+    {
+      id: "mtq-h1-05", area: "h", o: ["h1c", "h1d"],
+      scenario: "On 1 January 20X4 Elmstead Co bought 900,000 of the 1,200,000 $1 ordinary shares of Farrow Co. It paid $1,500,000 in cash and issued 300,000 of its own $1 shares, worth $5.00 each; both are recorded in the investment below. The non-controlling interest is measured at fair value, $900,000 at acquisition. Farrow's retained earnings were then $1,000,000, and a building was worth $400,000 more than its carrying amount, with 20 years of life left; Farrow has not recorded the uplift. Goodwill has been impaired by $200,000 in total. In 20X6 Elmstead sold goods to Farrow for $240,000 at cost plus 20%, and Farrow holds half of them at 31 December 20X6. At that date Elmstead's receivables include $95,000 due from Farrow; Farrow's payables show $65,000 due to Elmstead, because Farrow's payment of $30,000 on 31 December reached Elmstead in January.",
+      table: { caption: "Statements of financial position at 31 December 20X6", head: ["Item", "Elmstead Co $'000", "Farrow Co $'000"], rows: [["Investment in Farrow", 3000, "-"], ["Property, plant and equipment", 5200, 3100], ["Inventory", 860, 540], ["Trade receivables", 740, 420], ["Cash", 150, 60], ["Share capital ($1 shares)", 3000, 1200], ["Share premium", 1800, "-"], ["Retained earnings", 3950, 1800], ["Trade payables", 1200, 1120]] },
+      items: [
+        {
+          id: "mtq-h1-05-1", type: "fill", marks: 6, diff: 2, unit: "$'000",
+          stem: "Complete the workings for goodwill and for the non-controlling interest at 31 December 20X6.",
+          lines: [
+            { t: "Goodwill", head: true },
+            { t: "Consideration: cash", v: 1500 },
+            { t: "Consideration: shares", gap: { value: 1500, dp: 0 } },
+            { t: "Non-controlling interest at acquisition", gap: { value: 900, dp: 0 } },
+            { t: "Farrow's share capital", gap: { value: 1200, dp: 0 } },
+            { t: "Farrow's retained earnings at acquisition", gap: { value: 1000, dp: 0 } },
+            { t: "Fair value adjustment to the building", gap: { value: 400, dp: 0 } },
+            { t: "The net assets at acquisition are", gap: { choose: ["Added", "Deducted"], answer: 1 } },
+            { t: "Goodwill at acquisition", gap: { value: 1300, dp: 0 }, total: true },
+            { t: "Impairment to date", gap: { value: 200, dp: 0 } },
+            { t: "Goodwill at 31 December 20X6", gap: { value: 1100, dp: 0 }, total: true },
+            { t: "Non-controlling interest", head: true },
+            { t: "At acquisition", v: 900 },
+            { t: "Share of Farrow's post-acquisition retained earnings", gap: { value: 185, dp: 0 } },
+            { t: "Share of the goodwill impairment", gap: { value: 50, dp: 0 } },
+            { t: "Non-controlling interest at 31 December 20X6", gap: { value: 1035, dp: 0 }, total: true }
+          ],
+          steps: [
+            "Shares issued = 300,000 x $5.00 = 1,500.",
+            "Net assets at acquisition = 1,200 + 1,000 + 400 = 2,600.",
+            "Goodwill = 1,500 + 1,500 + 900 - 2,600 = 1,300; less impairment 200 = 1,100.",
+            "Extra depreciation on the building = 400 / 20 = 20 a year x 3 years (20X4 to 20X6) = 60.",
+            "Farrow's post-acquisition retained earnings = 1,800 - 1,000 - 60 = 740 (the unrealised profit is Elmstead's, so it is not deducted here).",
+            "Share = 25% x 740 = 185; share of impairment = 25% x 200 = 50.",
+            "Non-controlling interest = 900 + 185 - 50 = 1,035."
+          ],
+          why: "Under the fair value method the non-controlling interest starts at its fair value, takes its share of the subsidiary's post-acquisition profit, after the extra depreciation on the fair value uplift, and bears its share of the goodwill impairment.",
+          rev: []
+        },
+        {
+          id: "mtq-h1-05-2", type: "fill", marks: 5, diff: 2, unit: "$'000",
+          stem: "Complete these lines of the consolidated statement of financial position at 31 December 20X6.",
+          lines: [
+            { t: "Property, plant and equipment", gap: { value: 8640, dp: 0 } },
+            { t: "Unrealised profit deducted from inventory", gap: { value: 20, dp: 0 } },
+            { t: "Inventory", gap: { value: 1380, dp: 0 } },
+            { t: "Intra-group receivable removed", gap: { value: 95, dp: 0 } },
+            { t: "Trade receivables", gap: { value: 1065, dp: 0 } },
+            { t: "Cash", gap: { value: 240, dp: 0 } },
+            { t: "Total current assets", gap: { value: 2685, dp: 0 }, total: true },
+            { t: "Trade payables", gap: { value: 2255, dp: 0 } }
+          ],
+          steps: [
+            "Property, plant and equipment = 5,200 + 3,100 + 400 uplift - 60 depreciation on it = 8,640.",
+            "Goods Farrow still holds = 240 / 2 = 120 at transfer price; profit in them = 120 x 20/120 = 20.",
+            "Inventory = 860 + 540 - 20 = 1,380.",
+            "Cash in transit 30 goes to group cash, leaving Elmstead's receivable at 65 to cancel against Farrow's payable: receivables = 740 + 420 - 95 = 1,065.",
+            "Cash = 150 + 60 + 30 = 240. Total current assets = 1,380 + 1,065 + 240 = 2,685.",
+            "Trade payables = 1,200 + 1,120 - 65 = 2,255.",
+            "Check the whole statement: retained earnings 3,950 + 75% x 740 - 75% x 200 - 20 = 4,335; assets 1,100 + 8,640 + 2,685 = 12,425 = equity 3,000 + 1,800 + 4,335 + 1,035 + payables 2,255."
+          ],
+          why: "Unrealised profit on a mark-up of 20% on cost is 20/120 of the goods' transfer price. Cash in transit is moved into cash first; the intra-group receivable and payable then agree and both are removed.",
+          rev: []
+        },
+        {
+          id: "mtq-h1-05-3", type: "mc", marks: 2, diff: 3,
+          stem: "What are the consolidated retained earnings of the Elmstead group at 31 December 20X6?",
+          options: ["$4,380,000", "$4,335,000", "$4,285,000", "$4,340,000"],
+          answer: 1,
+          wrong: { 0: "This leaves out the $60,000 extra depreciation on the building's fair value uplift.", 2: "This charges all of the $200,000 impairment to the group; under the fair value method 25% falls on the non-controlling interest.", 3: "This charges only 75% of the unrealised profit, but Elmstead made the sale, so the group bears all of it." },
+          why: "Retained earnings = 3,950,000 + 75% x (1,800,000 - 1,000,000 - 60,000) - 75% x 200,000 impairment - 20,000 unrealised profit = 3,950,000 + 555,000 - 150,000 - 20,000 = $4,335,000.",
+          rev: []
+        },
+        {
+          id: "mtq-h1-05-4", type: "match", marks: 2, diff: 2,
+          stem: "Is each statement about the Elmstead group's consolidated statement of financial position true?",
+          rows: ["Farrow's share capital of $1,200,000 is part of consolidated equity", "Consolidated share capital includes the 300,000 shares Elmstead issued to buy Farrow", "The extra depreciation on the building reduces the non-controlling interest", "The $20,000 unrealised profit reduces the non-controlling interest"],
+          cols: ["Yes", "No"],
+          answer: [1, 0, 0, 1],
+          why: "A subsidiary's share capital is cancelled against the investment in the goodwill working; the parent's shares, including those issued for the acquisition, are group equity. The extra depreciation lowers Farrow's post-acquisition profit, which the non-controlling interest shares; Elmstead's unrealised profit does not touch it.",
+          rev: []
+        }
+      ],
+      rev: []
+    },
+    {
+      id: "mtq-h1-06", area: "h", o: ["h1c", "h1d"],
+      scenario: "On 1 April 20X8 Grantley Co bought 1,600,000 of the 2,000,000 $1 ordinary shares of Hollins Co. It paid $2,000,000 in cash and issued 400,000 of its own $1 shares, worth $3.50 each; both are recorded in the investment below. The non-controlling interest is measured at fair value, $1,000,000 at acquisition. Hollins made a profit of $720,000 in the year to 30 September 20X8, earned evenly. At acquisition Hollins' land was worth $300,000 more than its carrying amount; it is still held and the uplift is not recorded. Goodwill has not been impaired. After the acquisition Hollins sold goods to Grantley for $400,000 at a gross margin of 25%; at 30 September 20X8 Grantley holds $160,000 of them, at their transfer price, and owes Hollins $85,000, as both companies' records show.",
+      table: { caption: "Statements of financial position at 30 September 20X8", head: ["Item", "Grantley Co $'000", "Hollins Co $'000"], rows: [["Investment in Hollins", 3400, "-"], ["Property, plant and equipment", 6100, 3600], ["Inventory", 720, 480], ["Trade receivables", 560, 390], ["Cash", 220, 150], ["Share capital ($1 shares)", 4000, 2000], ["Share premium", 1800, "-"], ["Retained earnings", 3900, 2160], ["Trade payables", 1300, 460]] },
+      items: [
+        {
+          id: "mtq-h1-06-1", type: "fill", marks: 11, diff: 3, unit: "$'000",
+          stem: "Complete the workings and the consolidated statement of financial position of the Grantley group at 30 September 20X8.",
+          lines: [
+            { t: "Workings", head: true },
+            { t: "Hollins' retained earnings at 1 April 20X8", gap: { value: 1800, dp: 0 } },
+            { t: "Hollins' net assets at acquisition, at fair value", gap: { value: 4100, dp: 0 } },
+            { t: "Unrealised profit in Grantley's inventory", gap: { value: 40, dp: 0 } },
+            { t: "Hollins' post-acquisition profit, after the unrealised profit", gap: { value: 320, dp: 0 } },
+            { t: "The unrealised profit is shared with the non-controlling interest, because the seller is", gap: { choose: ["Grantley Co, the parent", "Hollins Co, the subsidiary"], answer: 1 } },
+            { t: "Consolidated statement of financial position at 30 September 20X8", head: true },
+            { t: "Goodwill", gap: { value: 300, dp: 0 } },
+            { t: "Property, plant and equipment", gap: { value: 10000, dp: 0 } },
+            { t: "Inventory", gap: { value: 1160, dp: 0 } },
+            { t: "Trade receivables", gap: { value: 865, dp: 0 } },
+            { t: "Cash", gap: { value: 370, dp: 0 } },
+            { t: "Total assets", gap: { value: 12695, dp: 0 }, total: true },
+            { t: "Share capital", v: 4000 },
+            { t: "Share premium", v: 1800 },
+            { t: "Retained earnings", gap: { value: 4156, dp: 0 } },
+            { t: "Non-controlling interest", gap: { value: 1064, dp: 0 } },
+            { t: "Total equity", gap: { value: 11020, dp: 0 }, total: true },
+            { t: "Trade payables", gap: { value: 1675, dp: 0 } },
+            { t: "Total equity and liabilities", gap: { value: 12695, dp: 0 }, total: true }
+          ],
+          steps: [
+            "Retained earnings at acquisition = 2,160 - 720 x 6/12 (360) = 1,800.",
+            "Net assets at acquisition = 2,000 + 1,800 + 300 = 4,100.",
+            "Consideration = 2,000 + 400,000 x $3.50 (1,400) = 3,400. Goodwill = 3,400 + 1,000 - 4,100 = 300.",
+            "Unrealised profit = 160 x 25% margin = 40. Hollins sold, so post-acquisition profit = 360 - 40 = 320.",
+            "Property, plant and equipment = 6,100 + 3,600 + 300 = 10,000. Inventory = 720 + 480 - 40 = 1,160.",
+            "Receivables = 560 + 390 - 85 = 865; cash = 220 + 150 = 370; payables = 1,300 + 460 - 85 = 1,675.",
+            "Retained earnings = 3,900 + 80% x 320 (256) = 4,156. Non-controlling interest = 1,000 + 20% x 320 (64) = 1,064.",
+            "Total assets = 300 + 10,000 + 1,160 + 865 + 370 = 12,695. Equity = 4,000 + 1,800 + 4,156 + 1,064 = 11,020; plus payables 1,675 = 12,695, so the statement balances."
+          ],
+          why: "Hollins joined the group half way through the year, so half its profit is pre-acquisition and sits in the net assets acquired. The unrealised profit arose in Hollins, the seller, so it reduces Hollins' post-acquisition profit, which is shared 80:20.",
+          rev: []
+        },
+        {
+          id: "mtq-h1-06-2", type: "mc", marks: 2, diff: 3,
+          stem: "Suppose Grantley, not Hollins, had made the same intra-group sales at the same margin, with the same goods still held. What would the consolidated retained earnings have been at 30 September 20X8?",
+          options: ["$4,148,000", "$4,188,000", "$4,436,000", "$4,220,000"],
+          answer: 0,
+          wrong: { 1: "This leaves out the $40,000 unrealised profit, which must still be removed whichever company sold.", 2: "This takes 80% of Hollins' profit for the whole year, including the six months before acquisition.", 3: "This adds all of Hollins' post-acquisition profit; the group takes only its 80% share." },
+          why: "With the parent as seller the unrealised profit falls on the group alone: 3,900,000 + 80% x 360,000 post-acquisition profit - 40,000 = 3,900,000 + 288,000 - 40,000 = $4,148,000.",
+          rev: []
+        },
+        {
+          id: "mtq-h1-06-3", type: "match", marks: 2, diff: 2,
+          stem: "Is each of these part of the Grantley group's consolidated statement of financial position at 30 September 20X8?",
+          rows: ["The $300,000 fair value uplift on Hollins' land", "Hollins' profit for October 20X7 to March 20X8, within group retained earnings", "The $85,000 Grantley owes Hollins, within trade payables", "The 400,000 shares Grantley issued to buy Hollins, within share capital"],
+          cols: ["Yes", "No"],
+          answer: [0, 1, 1, 0],
+          why: "The land is consolidated at its fair value at acquisition. Profit before 1 April is pre-acquisition. A balance between group companies cancels. The parent's shares issued as consideration are group share capital.",
+          rev: []
+        }
+      ],
+      rev: []
+    },
+    {
+      id: "mtq-h1-07", area: "h", o: ["h1e"],
+      scenario: "Kestle Co bought 70% of the ordinary shares of Lanmore Co on 1 May 20X9. Both prepare statements to 31 December, and Lanmore's income and expenses arise evenly through the year. At acquisition Lanmore's plant was worth $120,000 more than its carrying amount, with four years of life left; the extra depreciation is charged to operating expenses. The non-controlling interest is measured at fair value, and goodwill was impaired by $25,000 in 20X9, also charged to operating expenses. After the acquisition Lanmore sold goods to Kestle for $240,000 at cost plus 20%; Kestle still holds $90,000 of them at their transfer price at 31 December 20X9. There were no other intra-group transactions.",
+      table: { caption: "Statements of profit or loss for the year to 31 December 20X9", head: ["Item", "Kestle Co $'000", "Lanmore Co $'000"], rows: [["Revenue", 4200, 1800], ["Cost of sales", "(2,520)", "(1,080)"], ["Gross profit", 1680, 720], ["Operating expenses", "(720)", "(300)"], ["Profit before tax", 960, 420], ["Tax", "(230)", "(90)"], ["Profit for the year", 730, 330]] },
+      items: [
+        {
+          id: "mtq-h1-07-1", type: "fill", marks: 11, diff: 3, unit: "$'000",
+          stem: "Complete the workings and the consolidated statement of profit or loss of the Kestle group for the year to 31 December 20X9.",
+          lines: [
+            { t: "Workings", head: true },
+            { t: "Lanmore's revenue included", gap: { value: 1200, dp: 0 } },
+            { t: "Intra-group sales removed", gap: { value: 240, dp: 0 } },
+            { t: "Unrealised profit in Kestle's closing inventory", gap: { value: 15, dp: 0 } },
+            { t: "Unrealised profit: added to or deducted from cost of sales", gap: { choose: ["Added", "Deducted"], answer: 0 } },
+            { t: "Extra depreciation on the plant's fair value adjustment", gap: { value: 20, dp: 0 } },
+            { t: "Lanmore's adjusted post-acquisition profit, shared with the non-controlling interest", gap: { value: 160, dp: 0 } },
+            { t: "Consolidated statement of profit or loss for the year to 31 December 20X9", head: true },
+            { t: "Revenue", gap: { value: 5160, dp: 0 } },
+            { t: "Cost of sales", gap: { value: 3015, dp: 0 } },
+            { t: "Gross profit", gap: { value: 2145, dp: 0 }, total: true },
+            { t: "Operating expenses", gap: { value: 965, dp: 0 } },
+            { t: "Profit before tax", gap: { value: 1180, dp: 0 }, total: true },
+            { t: "Tax", gap: { value: 290, dp: 0 } },
+            { t: "Profit for the year", gap: { value: 890, dp: 0 }, total: true },
+            { t: "Profit for the year attributable to", head: true },
+            { t: "Owners of Kestle Co", gap: { value: 842, dp: 0 } },
+            { t: "Non-controlling interest", gap: { value: 48, dp: 0 } }
+          ],
+          steps: [
+            "Lanmore is a subsidiary for 8 months (May to December): revenue 1,800 x 8/12 = 1,200; cost of sales 1,080 x 8/12 = 720; operating expenses 300 x 8/12 = 200; tax 90 x 8/12 = 60; profit 330 x 8/12 = 220.",
+            "Unrealised profit = 90 x 20/120 = 15.",
+            "Extra depreciation = 120 / 4 years x 8/12 = 20.",
+            "Revenue = 4,200 + 1,200 - 240 = 5,160. Cost of sales = 2,520 + 720 - 240 + 15 = 3,015. Gross profit = 2,145.",
+            "Operating expenses = 720 + 200 + 20 + 25 = 965. Profit before tax = 2,145 - 965 = 1,180. Tax = 230 + 60 = 290. Profit for the year = 890.",
+            "Lanmore's adjusted profit = 220 - 15 unrealised profit - 20 depreciation - 25 impairment (shared under the fair value method) = 160; non-controlling interest = 30% x 160 = 48.",
+            "Owners of Kestle = 890 - 48 = 842. Check: 730 + 70% x 160 (112) = 842."
+          ],
+          why: "Lanmore's results are added from 1 May only. Intra-group sales leave revenue and cost of sales; the unrealised profit raises cost of sales. Lanmore made that profit, and with the extra depreciation and, under the fair value method, the impairment it reduces the profit shared with the non-controlling interest.",
+          rev: []
+        },
+        {
+          id: "mtq-h1-07-2", type: "mc", marks: 2, diff: 3,
+          stem: "Suppose Kestle, not Lanmore, had made the same intra-group sales at the same mark-up, with the same goods still held. What would the profit for the year attributable to the non-controlling interest have been?",
+          options: ["$60,000", "$66,000", "$52,500", "$99,000"],
+          answer: 2,
+          wrong: { 0: "This leaves out the non-controlling interest's 30% share of the $25,000 goodwill impairment, which it bears under the fair value method.", 1: "This is 30% of Lanmore's eight months' profit with no adjustments for the extra depreciation or the impairment.", 3: "This is 30% of Lanmore's profit for the whole year, including the four months before acquisition." },
+          why: "With the parent as seller the unrealised profit falls on the owners of Kestle only. Non-controlling interest = 30% x (220,000 - 20,000 extra depreciation - 25,000 impairment) = 30% x 175,000 = $52,500.",
+          rev: []
+        },
+        {
+          id: "mtq-h1-07-3", type: "match", marks: 2, diff: 2,
+          stem: "Is each statement about the Kestle group's consolidated statement of profit or loss for 20X9 true?",
+          rows: ["The $240,000 intra-group sales are removed from both revenue and cost of sales", "Lanmore's tax for January to April 20X9 is part of the group's tax charge", "Part of the goodwill impairment is borne by the non-controlling interest", "The unrealised profit falls wholly on the owners of Kestle"],
+          cols: ["Yes", "No"],
+          answer: [0, 1, 0, 1],
+          why: "Equal amounts come out of revenue and cost of sales. Lanmore's results before 1 May are pre-acquisition, its tax included. Under the fair value method the impairment is shared. Lanmore, the seller, made the unrealised profit, so the non-controlling interest bears 30% of it.",
+          rev: []
+        }
+      ],
+      rev: []
+    },
+    {
+      id: "mtq-h1-08", area: "h", o: ["h1c", "h1e"],
+      scenario: "Mabry Co bought 600,000 of the 1,000,000 $1 ordinary shares of Netherby Co on 1 October 20X8 for $2,000,000 in cash. Both prepare statements to 31 March, and Netherby's income and expenses arise evenly through the year. The non-controlling interest is measured at its share of net assets. Netherby's retained earnings were $1,600,000 at 31 March 20X9, and at acquisition its land was worth $100,000 more than its carrying amount; the land is still held. All year Mabry sold goods to Netherby at $30,000 a month, at a gross margin of 25%. At 31 March 20X9 Netherby holds $80,000 of goods bought from Mabry since 1 October, at their transfer price. There were no other intra-group transactions.",
+      table: { caption: "Statements of profit or loss for the year to 31 March 20X9", head: ["Item", "Mabry Co $'000", "Netherby Co $'000"], rows: [["Revenue", 5600, 2400], ["Cost of sales", "(3,360)", "(1,440)"], ["Gross profit", 2240, 960], ["Operating expenses", "(980)", "(400)"], ["Profit before tax", 1260, 560], ["Tax", "(300)", "(120)"], ["Profit for the year", 960, 440]] },
+      items: [
+        {
+          id: "mtq-h1-08-1", type: "fill", marks: 11, diff: 3, unit: "$'000",
+          stem: "Complete the workings and the consolidated statement of profit or loss of the Mabry group for the year to 31 March 20X9.",
+          lines: [
+            { t: "Workings", head: true },
+            { t: "Netherby's revenue included", gap: { value: 1200, dp: 0 } },
+            { t: "Netherby's cost of sales included", gap: { value: 720, dp: 0 } },
+            { t: "Netherby's operating expenses included", gap: { value: 200, dp: 0 } },
+            { t: "Intra-group sales removed", gap: { value: 180, dp: 0 } },
+            { t: "Unrealised profit in Netherby's closing inventory", gap: { value: 20, dp: 0 } },
+            { t: "The unrealised profit is borne by", gap: { choose: ["The owners of Mabry only", "The owners of Mabry and the non-controlling interest"], answer: 0 } },
+            { t: "Consolidated statement of profit or loss for the year to 31 March 20X9", head: true },
+            { t: "Revenue", gap: { value: 6620, dp: 0 } },
+            { t: "Cost of sales", gap: { value: 3920, dp: 0 } },
+            { t: "Gross profit", gap: { value: 2700, dp: 0 }, total: true },
+            { t: "Operating expenses", gap: { value: 1180, dp: 0 } },
+            { t: "Profit before tax", gap: { value: 1520, dp: 0 }, total: true },
+            { t: "Tax", gap: { value: 360, dp: 0 } },
+            { t: "Profit for the year", gap: { value: 1160, dp: 0 }, total: true },
+            { t: "Profit for the year attributable to", head: true },
+            { t: "Owners of Mabry Co", gap: { value: 1072, dp: 0 } },
+            { t: "Non-controlling interest", gap: { value: 88, dp: 0 } }
+          ],
+          steps: [
+            "Netherby is a subsidiary for 6 months (October to March): revenue 2,400 x 6/12 = 1,200; cost of sales 1,440 x 6/12 = 720; operating expenses 400 x 6/12 = 200; tax 120 x 6/12 = 60; profit 440 x 6/12 = 220.",
+            "Only sales made after 1 October are intra-group: 30 x 6 months = 180. Sales before then were to a company outside the group and stay in.",
+            "Unrealised profit = 80 x 25% margin = 20. Mabry sold, so it falls on the owners of Mabry only.",
+            "Revenue = 5,600 + 1,200 - 180 = 6,620. Cost of sales = 3,360 + 720 - 180 + 20 = 3,920. Gross profit = 2,700.",
+            "Operating expenses = 980 + 200 = 1,180. Profit before tax = 2,700 - 1,180 = 1,520. Tax = 300 + 60 = 360. Profit for the year = 1,160.",
+            "Non-controlling interest = 40% x 220 = 88. Owners of Mabry = 1,160 - 88 = 1,072. Check: 960 - 20 + 60% x 220 (132) = 1,072."
+          ],
+          why: "Netherby's results are added from 1 October only, and only sales made after that date are intra-group. The unrealised profit raises cost of sales; Mabry made it, so the non-controlling interest's share is of Netherby's own post-acquisition profit, unadjusted.",
+          rev: []
+        },
+        {
+          id: "mtq-h1-08-2", type: "mc", marks: 2, diff: 3,
+          stem: "What is the goodwill arising on Mabry's acquisition of Netherby?",
+          options: ["$572,000", "$380,000", "$644,000", "$512,000"],
+          answer: 3,
+          wrong: { 0: "This leaves out the $100,000 fair value uplift on Netherby's land.", 1: "This uses Netherby's retained earnings at 31 March 20X9, after the acquisition, not at 1 October 20X8.", 2: "This uses Netherby's retained earnings at 1 April 20X8, the start of the year, not at the acquisition date." },
+          why: "Retained earnings at acquisition = 1,600,000 - 440,000 x 6/12 = 1,380,000; net assets = 1,000,000 + 1,380,000 + 100,000 = 2,480,000. Goodwill = 2,000,000 + 40% x 2,480,000 (992,000) - 2,480,000 = $512,000.",
+          rev: []
+        },
+        {
+          id: "mtq-h1-08-3", type: "match", marks: 2, diff: 2,
+          stem: "Is each statement about the Mabry group's consolidated statement of financial position at 31 March 20X9 true?",
+          rows: ["The land's $100,000 fair value uplift is included in property, plant and equipment", "Netherby's share capital is shown within consolidated equity", "The unrealised profit reduces consolidated inventory", "Netherby's retained earnings at acquisition are part of group retained earnings"],
+          cols: ["Yes", "No"],
+          answer: [0, 1, 0, 1],
+          why: "The subsidiary's assets are consolidated at fair value. Its share capital and pre-acquisition retained earnings are part of the net assets acquired, cancelled in the goodwill working. The unrealised profit comes off the group's inventory.",
+          rev: []
+        }
+      ],
+      rev: []
     }
   ]
 };
