@@ -439,14 +439,14 @@
       stem: "Which comparison of a partnership and a company is correct?",
       options: [
         "A partnership must be registered; a company need not be",
-        "A partner may usually bind the firm; a member as such cannot bind the company",
+        "A partner may bind the firm; a member as such may not",
         "Partners have limited liability; members do not",
         "A partnership has perpetual succession; a company does not"
       ],
       answer: 1,
       wrong: { 0: "It is the other way round: a company must be registered.", 2: "It is the other way round: members usually have limited liability.", 3: "It is the other way round: a company has perpetual succession." },
       why: "Each partner is an agent of the firm. A member is not an agent of the company merely by owning shares; the company acts through its directors.",
-      rev: ['solve', 'fact']
+      rev: ['fact']
     },
 
     // d3b: limited liability
@@ -615,14 +615,14 @@
       stem: "Why does limited liability matter to investors in large companies?",
       options: [
         "It guarantees them a return on their shares",
-        "It lets them invest knowing their loss cannot exceed what they put in or still owe",
+        "It caps their loss at what they paid or still owe",
         "It gives them the right to manage the company",
         "It lets them claim the company's assets personally"
       ],
       answer: 1,
       wrong: { 0: "Limited liability caps loss; it does not promise any return.", 2: "Management belongs to the directors; limited liability gives no right to manage.", 3: "The company's assets belong to the company, not the members." },
       why: "Investors can buy shares knowing their risk is capped at the price of the shares, which makes it easier for companies to raise capital from many people.",
-      rev: ['solve', 'fact']
+      rev: ['fact']
     },
 
     // d3c: kinds of company
@@ -953,7 +953,7 @@
       options: [
         "The claim fails, because Tobias could not employ himself",
         "The claim fails, because a director cannot also be an employee",
-        "The claim can succeed, because the company was a separate person able to employ him",
+        "The claim can succeed, as the company was a separate person",
         "The claim succeeds only for 2% of the sum, the shares he did not own"
       ],
       answer: 2,
@@ -972,7 +972,7 @@
       cols: ["The company's", "The members'"],
       answer: [0, 1, 0],
       why: "The company owns its property and owes its debts. The members own their shares, which are their property, not the company's.",
-      rev: ['solve', 'fact']
+      rev: ['fact']
     },
     {
       id: "d3d-15", o: "d3d", type: "mc", marks: 2, diff: 2,
@@ -981,12 +981,12 @@
         "The secrecy of a company's accounts from the public",
         "The rule that directors' decisions cannot be questioned",
         "The privacy of a company's list of members",
-        "The separation that stops outsiders reaching the members behind a company"
+        "The line between a company and the members behind it"
       ],
       answer: 3,
       wrong: { 0: "Company accounts are filed publicly; the veil is not about secrecy of accounts.", 1: "The veil concerns members' separation from the company, not directors' decisions.", 2: "The veil is not about keeping the members' names private." },
       why: "Separate personality draws a veil between the company and its members: the company's acts, assets and debts are its own, and outsiders deal with it.",
-      rev: ['solve', 'fact']
+      rev: ['fact']
     },
 
     // d3e: lifting the veil
@@ -1120,12 +1120,12 @@
         "A company used to evade an existing contractual promise",
         "A company used to avoid completing an agreed sale of land",
         "Directors knowingly carrying on business to defraud creditors",
-        "A company formed so that its owner's liability for future debts is limited"
+        "A company formed to limit its owner's risk for future debts"
       ],
       answer: 3,
       wrong: { 0: "Gilford Motor v Horne lifted the veil for this.", 1: "Jones v Lipman lifted the veil for this.", 2: "Fraudulent trading is a statutory ground." },
       why: "Forming a company to limit liability for future debts is the lawful purpose of incorporation recognised in Salomon, not a reason to lift the veil.",
-      rev: ['solve', 'fact']
+      rev: ['fact']
     },
     {
       id: "d3e-13", o: "d3e", type: "mc", marks: 2, diff: 3,
@@ -1162,12 +1162,12 @@
         "The veil will be lifted, because the group acts as one economic unit",
         "The veil will be lifted, because the structure was chosen to limit liability",
         "The workers may claim from Larkspur's shareholders",
-        "The subsidiary is a separate person, and arranging a group to limit future liability is lawful"
+        "The veil will not be lifted, as limiting future liability is lawful"
       ],
       answer: 3,
       wrong: { 0: "Adams v Cape rejected treating a group as a single economic unit in this way.", 1: "Using a structure to limit future liability is lawful; it is evasion of existing duties that is not.", 2: "Shareholders have limited liability and are further removed still." },
       why: "Adams v Cape Industries held that each company in a group is separate and that structuring a group to limit future liability is not a reason to pierce the veil.",
-      rev: ['solve', 'fact']
+      rev: ['fact']
     }
   ],
   mtq: [
@@ -1209,13 +1209,13 @@
           options: [
             "It cannot, because the company made no promise",
             "It can, because a company owned by a person who made a promise is always bound by it",
-            "It may obtain an order against Wilhelmina and the company if the company is being used to evade her promise",
+            "It may get an order against both if the company is used to evade her promise",
             "It can only claim as an unsecured creditor in the liquidation"
           ],
           answer: 2,
           wrong: { 0: "A company used as a façade to evade its controller's existing promise does not shield her (Gilford Motor v Horne).", 1: "The veil is not lifted always; it is lifted where the company is used to evade an existing obligation.", 3: "Ashgrove's aim is to stop the trading, and it is not owed a debt by the company." },
           why: "Wilhelmina was under an existing obligation not to trade. If the company is used to evade it, the court may lift the veil and grant an injunction against both, as in Gilford Motor v Horne.",
-          rev: ['solve', 'fact']
+          rev: ['fact']
         }
       ],
       rev: ['solve', 'fact']

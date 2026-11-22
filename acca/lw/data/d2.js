@@ -420,12 +420,12 @@
         "To avoid any duty to contribute capital to the firm",
         "To take control of the firm's day-to-day management",
         "To gain the power to bind the firm in contracts",
-        "To share in the profits while risking no more than the capital put in"
+        "To share profits but risk only their capital"
       ],
       answer: 3,
       wrong: { 0: "A limited partner must contribute capital; that capital is what is at risk.", 1: "A limited partner must keep out of management.", 2: "A limited partner cannot bind the firm." },
       why: "A limited partner invests capital and shares profits, but risks only that capital, as long as they keep out of management.",
-      rev: ['solve', 'fact']
+      rev: ['fact']
     },
     {
       id: "d2a-15", o: "d2a", type: "match", marks: 2, diff: 2,
@@ -754,15 +754,15 @@
       id: "d2c-12", o: "d2c", type: "mc", marks: 2, diff: 3,
       stem: "Orla Penhale is a partner in a firm of architects. Without asking her partners she borrows 50,000 from a lender in the firm's name. The lender knows the firm is an architects' practice. What is the most likely position?",
       options: [
-        "The firm is bound, as every partner may borrow for the firm",
+        "The firm is bound, as every partner has implied power to borrow for the firm",
         "The firm is bound only for half the loan",
         "The firm is bound because the lender believed Orla was a partner",
-        "The firm is not bound unless Orla had actual authority, as borrowing is not usual for such a firm"
+        "The firm is not bound unless Orla had actual authority to borrow"
       ],
       answer: 3,
       wrong: { 0: "The implied power to borrow belongs to partners in trading firms, not usually to professional ones.", 1: "The firm is either bound or not; liability is not split by halves.", 2: "Believing Orla is a partner is not enough if the act is outside the usual business of such a firm." },
       why: "An architects' practice is a non-trading firm, so borrowing is not within a partner's usual authority. Without actual authority, Orla does not bind the firm.",
-      rev: ['solve', 'fact']
+      rev: ['fact']
     },
     {
       id: "d2c-13", o: "d2c", type: "mc", marks: 2, diff: 2,
@@ -770,13 +770,13 @@
       options: [
         "A contract a partner makes with the express consent of all partners",
         "A usual contract by a partner whose limit is unknown to the other party",
-        "A contract that is outside the kind of business the firm carries on, made without authority",
+        "A contract outside the firm's kind of business, made without authority",
         "Damage caused by a partner's careless driving on firm business"
       ],
       answer: 2,
       wrong: { 0: "Express actual authority always binds the firm.", 1: "Usual authority binds the firm where the outsider knows nothing of the limit.", 3: "The firm is liable for wrongs a partner commits in the ordinary course of its business." },
       why: "Usual authority covers only acts of the kind the firm usually does. An act outside that business, with no actual authority, binds only the partner who did it.",
-      rev: ['solve', 'fact']
+      rev: ['fact']
     },
     {
       id: "d2c-14", o: "d2c", type: "match", marks: 2, diff: 2,
@@ -1172,15 +1172,15 @@
           id: "mtq-d2-01-1", type: "mc", marks: 2, diff: 2,
           stem: "Who is liable to Harrow Engines for the price of the mowers?",
           options: [
-        "Linus alone, as he broke the purchase limit",
+        "Linus alone, as he broke the limit the partnership agreement set",
         "The firm, but only up to 20,000",
-        "No one, as the contract was made without authority",
-        "The firm, and so every partner at the time of the order, with Linus owing the others an indemnity"
+        "No one, as Linus made the contract without his partners' authority",
+        "The firm, and so all partners, with Linus indemnifying the others"
       ],
           answer: 3,
           wrong: { 0: "Buying stock is usual for the firm and Harrow did not know of the limit, so the firm is bound.", 1: "An internal limit unknown to the supplier does not cap the firm's liability.", 2: "Usual authority binds the firm where the outsider knows nothing of the limit." },
           why: "Buying mowers is usual business for a garden machinery firm, and Harrow knew nothing of the limit, so Linus bound the firm. He must indemnify his partners for any loss.",
-          rev: ['solve', 'fact']
+          rev: ['fact']
         },
         {
           id: "mtq-d2-01-2", type: "match", marks: 2, diff: 3,
