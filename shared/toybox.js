@@ -533,6 +533,15 @@
           ['i1', 'I1', 1, 'Why financial statements are analysed'], ['i2', 'I2', 3, 'Ratios'], ['i3', 'I3', 2, 'Analysis of financial statements']
         ];
   const ACCA_FA_LIVE = ['a1', 'a2', 'a3', 'a4', 'a5', 'b1', 'b2', 'c1', 'c2', 'd1', 'd2', 'd3', 'd4', 'd5', 'd6', 'd7', 'd8', 'd9', 'd10', 'e1', 'e2', 'f1', 'f2', 'f3', 'g1', 'g2', 'g3', 'g4', 'g5', 'g6', 'h1', 'h2', 'i1', 'i2', 'i3'];
+  // ACCA LW (Global variant), the same way (acca/lw/data/outcomes.js)
+  const ACCA_LW_PARTS = [
+          ['a1', 'A1', 5, 'Business, political and legal systems'], ['a2', 'A2', 4, 'International trade and conflict of laws'], ['a3', 'A3', 6, 'Alternative dispute resolution'], ['b1', 'B1', 5, 'The CISG and ICC Incoterms'],
+          ['b2', 'B2', 9, 'Obligations of seller and buyer'], ['c1', 'C1', 7, 'Transport documents and payment'], ['d1', 'D1', 4, 'Agency law'], ['d2', 'D2', 5, 'Partnerships'],
+          ['d3', 'D3', 5, 'Corporations and legal personality'], ['d4', 'D4', 8, 'Forming and constituting a company'], ['e1', 'E1', 6, 'Share capital'], ['e2', 'E2', 6, 'Loan capital'],
+          ['e3', 'E3', 4, 'Capital maintenance and dividends'], ['f1', 'F1', 7, 'Company directors'], ['f2', 'F2', 3, 'Other company officers'], ['f3', 'F3', 4, 'Company meetings and resolutions'],
+          ['g1', 'G1', 7, 'Insolvency and administration'], ['h1', 'H1', 8, 'Fraudulent and criminal behaviour']
+        ];
+  const ACCA_LW_LIVE = [];
   const COURSES = [
     {
       id: 'japanese',
@@ -911,6 +920,13 @@
             href: `acca/fa/study/?set=${id}`, soon: !ACCA_FA_LIVE.includes(id), title: { en: `${code} · ${title}` } })),
           name: { en: 'Financial Accounting (FA)', fr: 'Financial Accounting (FA)', 'zh-Hans': 'Financial Accounting (FA)', ja: 'Financial Accounting (FA)', ko: 'Financial Accounting (FA)', de: 'Financial Accounting (FA)' },
           desc: { en: 'Applied Knowledge · double entry, financial statements, groups', fr: 'Connaissances appliquées · partie double, états financiers, groupes', 'zh-Hans': '应用知识 · 复式记账、财务报表、集团', ja: '応用知識 · 複式簿記、財務諸表、グループ', ko: '응용 지식 · 복식부기, 재무제표, 그룹', de: 'Angewandtes Wissen · doppelte Buchführung, Abschlüsse, Konzerne' }
+        },
+        {
+          id: 'acca-lw', href: 'acca/lw/', group: 'papers',
+          parts: ACCA_LW_PARTS.map(([id, code, total, title], i) => ({ kind: 'outcomes', n: i + 1, total, storageKey: `acca-lw-${id}-v1`,
+            href: `acca/lw/study/?set=${id}`, soon: !ACCA_LW_LIVE.includes(id), title: { en: `${code} · ${title}` } })),
+          name: { en: 'Corporate and Business Law (LW)', fr: 'Corporate and Business Law (LW)', 'zh-Hans': 'Corporate and Business Law (LW)', ja: 'Corporate and Business Law (LW)', ko: 'Corporate and Business Law (LW)', de: 'Corporate and Business Law (LW)' },
+          desc: { en: 'Applied Skills · contracts, companies, directors, insolvency', fr: 'Compétences appliquées · contrats, sociétés, administrateurs, insolvabilité', 'zh-Hans': '应用技能 · 合同、公司、董事、破产', ja: '応用スキル · 契約、会社、取締役、倒産', ko: '응용 기술 · 계약, 회사, 이사, 도산', de: 'Angewandte Fähigkeiten · Verträge, Gesellschaften, Direktoren, Insolvenz' }
         }
       ]
     }
