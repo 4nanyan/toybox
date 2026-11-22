@@ -177,9 +177,9 @@
         { h: "When the agent is liable", t: "The agent is personally liable if it **contracts in its own name** without saying it is an agent, **agrees** to be liable, **trade custom** makes it so, or it is really acting for **itself**." },
         { h: "Warranty of authority", t: "An agent who claims authority it does not have gives an implied **warranty of authority**. If the principal is not bound, the third party can sue the **agent**, even if it honestly believed it had authority (**Yonge v Toynbee**, 1910)." },
         { h: "No warranty claim", t: "There is no claim on the warranty if the third party **knew** the agent lacked authority, or if the principal **ratifies**, so that the principal is bound instead." },
-        { h: "Undisclosed principal", t: "Under the common-law rule, if the agent hides that it acts for anyone, the third party may sue the **agent**. On discovering the principal it may **elect** to sue the principal instead; once it clearly chooses one, it cannot then sue the other." },
+        { h: "Undisclosed principal", t: "Under the common-law rule, if the agent hides that it acts for anyone, the third party may sue the **agent**, or on discovering the principal **elect** to sue it; once it clearly chooses, it cannot sue the other." },
         { h: "Principal's right to sue", t: "An undisclosed principal can usually enforce the contract, but not if its terms exclude this or the third party's **choice of whom to deal with** mattered (**Said v Butt**, 1920)." },
-        { h: "No ratification", t: "Under the common-law rule, an undisclosed principal **cannot ratify** a contract made without authority (**Keighley Maxsted v Durant**), so in that case the agent alone faces the third party." }
+        { h: "No ratification", t: "Under the common-law rule an undisclosed principal **cannot ratify** an unauthorised contract (**Keighley Maxsted v Durant**), so the agent alone faces the third party." }
       ],
       visual: {
         kind: "compare", title: "Who answers to the third party",
