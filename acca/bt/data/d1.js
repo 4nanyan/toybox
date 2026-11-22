@@ -300,11 +300,11 @@
     {
       id: "d1a-02", o: "d1a", type: "mc", marks: 1, diff: 1,
       stem: "Which of the following best describes leadership?",
-      options: ["Planning and controlling the use of resources", "Influencing people to work willingly towards goals", "Checking each day that tasks meet the standard"],
+      options: ["Planning, organising and controlling the use of resources", "Influencing people to work willingly towards goals", "Checking each day that tasks meet the standard"],
       answer: 1,
       wrong: { 0: "This describes management.", 2: "This describes supervision." },
       why: "Leadership is about influence: getting people to work willingly, with commitment, towards a goal. It rests on personal influence rather than on formal authority alone.",
-      rev: ['solve', 'fact']
+      rev: ['fact']
     },
     {
       id: "d1a-03", o: "d1a", type: "match", marks: 2, diff: 2,
@@ -359,11 +359,11 @@
     {
       id: "d1a-08", o: "d1a", type: "mc", marks: 1, diff: 2,
       stem: "A manager can influence staff through a source that an informal leader, who holds no post, does not have. What is it?",
-      options: ["Personal charisma", "Expert knowledge of the work", "Authority from the position held"],
+      options: ["Personal charisma", "Expert knowledge of the work being done", "Authority from the position held"],
       answer: 2,
       wrong: { 0: "Charisma is personal, so an informal leader can have it too.", 1: "Expertise is personal, so an informal leader can have it too." },
       why: "Formal authority comes from a position in the structure. An informal leader influences others only through personal qualities such as charisma or expertise.",
-      rev: ['solve', 'fact']
+      rev: ['fact']
     },
     {
       id: "d1a-09", o: "d1a", type: "match", marks: 2, diff: 1,
@@ -382,7 +382,7 @@
       id: "d1a-10", o: "d1a", type: "mc", marks: 2, diff: 2,
       stem: "Which of the following is NOT usually part of a supervisor's job?",
       options: [
-        "Planning the team's work for the coming week",
+        "Planning the team's work and rota for the coming week",
         "Deciding which new markets the company will enter",
         "Training new staff in work methods",
         "Dealing with minor discipline issues"
@@ -390,7 +390,7 @@
       answer: 1,
       wrong: { 0: "Short-term planning of a team's work is a core supervisory task.", 2: "Supervisors commonly train new staff on the job.", 3: "Supervisors usually handle minor discipline first." },
       why: "Choosing markets is a strategic decision for senior management. Supervisors deal with the day-to-day running of a team: scheduling, training and discipline.",
-      rev: ['solve', 'fact']
+      rev: ['fact']
     },
     {
       id: "d1a-11", o: "d1a", type: "mc", marks: 1, diff: 1,
@@ -406,14 +406,14 @@
       stem: "Tomasz runs the design department of Larchmont Interiors. His budgets are always accurate, his schedules are met and his cost controls are praised by the finance director. Yet his staff say he never explains where the department is heading, and morale is low. Which statement is most accurate?",
       options: [
         "He is an effective leader but a weak manager",
-        "He is a supervisor rather than a manager",
+        "He is only a first-line supervisor rather than a manager",
         "He lacks formal authority over his staff",
         "He is a capable manager who shows little leadership"
       ],
       answer: 3,
       wrong: { 0: "It is the other way round: his planning and control are strong, his influence on staff weak.", 1: "He runs a department with budgets and schedules, which is management above first-line level.", 2: "As head of the department he has formal authority over his staff." },
       why: "Planning, budgeting and control are management skills. Giving direction and winning willing commitment are leadership. Tomasz shows the first without the second.",
-      rev: ['solve', 'fact']
+      rev: ['fact']
     },
     {
       id: "d1a-13", o: "d1a", type: "mc", marks: 1, diff: 2,
@@ -690,7 +690,7 @@
       id: "d1c-10", o: "d1c", type: "mc", marks: 2, diff: 2,
       stem: "Which of the following is NOT a reason why a manager may be reluctant to delegate?",
       options: [
-        "Fear that the subordinate will do the job badly",
+        "Fear that the subordinate will do the job badly or slowly",
         "A wish to keep control of work they enjoy",
         "Lack of trust in the subordinate's ability",
         "A wish to free time for planning and higher-level work"
@@ -698,7 +698,7 @@
       answer: 3,
       wrong: { 0: "Fear of poor work is a common reason for holding back.", 1: "Wanting to keep enjoyable work is a common reason for holding back.", 2: "Lack of trust is a common reason for holding back." },
       why: "Freeing time for planning is a reason to delegate, not to hold back. Fear of poor work, lack of trust and a wish for control all make managers reluctant.",
-      rev: ['solve', 'fact']
+      rev: ['fact']
     },
     {
       id: "d1c-11", o: "d1c", type: "mc", marks: 1, diff: 1,
@@ -716,12 +716,12 @@
         "He has authority without responsibility",
         "He has responsibility without matching authority",
         "He has been given functional authority",
-        "He holds referent power over the site staff"
+        "He holds referent power over the site staff he works with"
       ],
       answer: 1,
       wrong: { 0: "It is the reverse: he has a duty but no rights to act.", 2: "Functional authority would let him impose rules on others, which he cannot do.", 3: "Nothing suggests staff follow him because they admire him." },
       why: "Kofi is held responsible for an outcome without the authority to act on it. Authority should match responsibility, or the person cannot do the job.",
-      rev: ['solve', 'fact']
+      rev: ['fact']
     },
     {
       id: "d1c-13", o: "d1c", type: "mc", marks: 1, diff: 1,

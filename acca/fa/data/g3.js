@@ -257,13 +257,13 @@
       options: [
         "No, every disclosure a standard lists must be given",
         "Yes, information that is not material need not be disclosed",
-        "Yes, but only if the auditors agree in writing",
+        "Yes, but only if the auditors agree to the omission in writing",
         "No, unless the amount is shown on the face instead"
       ],
       answer: 1,
       wrong: { 0: "IAS 1 says a specific disclosure need not be given if the information is not material.", 2: "Materiality is the entity's judgement under IAS 1; no written agreement is needed.", 3: "Immaterial items do not need to be shown anywhere." },
       why: "Under IAS 1 an entity need not give a specific disclosure required by a standard if the information is not material.",
-      rev: ["solve", "fact"]
+      rev: ["fact"]
     },
     {
       id: "g3a-12", o: "g3a", type: "mc", marks: 2, diff: 1,
@@ -271,13 +271,13 @@
       options: [
         "Breaking down a total into its classes",
         "Disclosing an item that is not recognised",
-        "Reporting an event after the reporting period",
+        "Reporting a non-adjusting event after the reporting period",
         "Stating the measurement bases and policies used"
       ],
       answer: 3,
       wrong: { 0: "No total is analysed here; the note says how items are measured.", 1: "Buildings and land are recognised assets.", 2: "Nothing here happened after the year end." },
       why: "Measurement bases (revaluation or cost) and depreciation policies are accounting policies, which the notes must state so users understand the figures.",
-      rev: ["solve", "fact"]
+      rev: ["fact"]
     },
     {
       id: "g3a-13", o: "g3a", type: "mr", marks: 2, diff: 2,

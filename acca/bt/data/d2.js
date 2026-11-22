@@ -64,11 +64,11 @@
     {
       id: "d2a-01", o: "d2a", type: "mc", marks: 1, diff: 1,
       stem: "A group that forms among staff who share lunch breaks and interests, without being set up by management, is ________ group.\nWhich word correctly completes this sentence?",
-      options: ["a formal", "an informal", "a project"],
+      options: ["a formal", "an informal", "a temporary project"],
       answer: 1,
       wrong: { 0: "Formal groups are set up by the organisation for a task.", 2: "A project team is a formal group created for a task." },
       why: "Informal groups arise from social contact, friendships and shared interests rather than from the organisation's structure.",
-      rev: ['solve', 'fact']
+      rev: ['fact']
     },
     {
       id: "d2a-02", o: "d2a", type: "mc", marks: 1, diff: 1,
@@ -118,25 +118,25 @@
     {
       id: "d2a-07", o: "d2a", type: "mc", marks: 1, diff: 2,
       stem: "According to Janis, groupthink is most likely in a group that is ________.\nWhich words correctly complete this sentence?",
-      options: ["new and loosely knit", "highly cohesive and insulated", "large and often in conflict"],
+      options: ["new and loosely knit", "highly cohesive and insulated", "large and often in open conflict"],
       answer: 1,
       wrong: { 0: "A new, loosely knit group has little pressure to agree.", 2: "Open conflict means dissent is voiced, the opposite of groupthink." },
       why: "Janis linked groupthink to strong cohesion, insulation from outside views and a strong leader, which together make members put agreement before judgement.",
-      rev: ['solve', 'fact']
+      rev: ['fact']
     },
     {
       id: "d2a-08", o: "d2a", type: "mc", marks: 2, diff: 2,
       stem: "Which of the following is an advantage of group decision-making over individual decision-making?",
       options: [
         "Decisions are reached faster",
-        "One person is clearly accountable",
+        "One person is clearly accountable for the result",
         "Members are more committed to the outcome",
         "The decision is always less risky"
       ],
       answer: 2,
       wrong: { 0: "Groups are usually slower, as views must be heard and reconciled.", 1: "Clear personal accountability is an advantage of individual decisions.", 3: "Groups can take riskier decisions (the risky shift), so this is not always so." },
       why: "Taking part in a decision builds commitment to it. Groups also pool knowledge and check ideas, but they are slower and may shift towards risk.",
-      rev: ['solve', 'fact']
+      rev: ['fact']
     },
     {
       id: "d2a-09", o: "d2a", type: "match", marks: 2, diff: 2,
@@ -209,13 +209,13 @@
       options: [
         "Higher morale among members",
         "Greater openness to outsiders' views",
-        "Norms that may oppose management",
+        "Norms that may oppose management's wishes",
         "A higher risk of groupthink"
       ],
       answer: 1,
       wrong: { 0: "Strong bonds usually raise morale.", 2: "A cohesive group can set and enforce its own norms, which may clash with management's.", 3: "Janis linked groupthink to high cohesion." },
       why: "Very cohesive groups tend to look inward and may dismiss outsiders' views; that insulation is one of the conditions for groupthink.",
-      rev: ['solve', 'fact']
+      rev: ['fact']
     },
     {
       id: "d2a-15", o: "d2a", type: "match", marks: 2, diff: 2,
@@ -236,14 +236,14 @@
       stem: "Which statement best describes the nomothetic approach to personality?",
       options: [
         "Personality is unique to each person",
-        "Personality changes with every new job",
+        "Personality changes completely with every new job",
         "Personality is made of measurable, stable traits",
         "Personality is decided only by group norms"
       ],
       answer: 2,
       wrong: { 0: "Uniqueness is the idiographic view.", 1: "Neither approach claims this; the idiographic view sees gradual development, not change with each job.", 3: "Norms influence behaviour, but neither approach says they alone decide personality." },
       why: "The nomothetic approach treats personality as fixed traits that can be measured and compared, as in personality tests used in selection.",
-      rev: ['solve', 'fact']
+      rev: ['fact']
     }
   ],
   mtq: [

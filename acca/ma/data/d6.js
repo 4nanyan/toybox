@@ -246,20 +246,20 @@
     {
       id: "d6a-08", o: "d6a", type: "mc", marks: 2, diff: 1,
       stem: "Brent manages a production department. Under the controllability principle, which cost should NOT be used to judge his performance?",
-      options: ["Materials used in his department", "Overtime he has authorised", "Head office rent apportioned to him", "Repairs to machines he schedules"],
+      options: ["Materials used in his own department", "Overtime he has authorised", "Head office rent apportioned to him", "Repairs to machines he schedules"],
       answer: 2,
       wrong: { 0: "His department's use of materials, and so wastage, is within his influence.", 1: "He decides whether to authorise overtime, so it is controllable by him.", 3: "He schedules the repairs, so he influences this cost." },
       why: "The controllability principle holds managers responsible only for what they can control or significantly influence. Head office rent is set elsewhere and merely shared out to his department.",
-      rev: ['solve', 'fact']
+      rev: ['fact']
     },
     {
       id: "d6a-09", o: "d6a", type: "mc", marks: 2, diff: 2,
       stem: "Carys has $15,000 left in her department's training budget in the final month of the year. She books courses of doubtful value so that next year's budget is not cut. Which feature of the budget system most likely encourages this?",
-      options: ["Next year's budget is based on this year's spending", "Actual costs are compared with a flexed budget", "Managers take part in setting their own budgets", "Variances are reported to managers every month"],
+      options: ["Next year's budget is based on this year's spending", "Actual costs are compared with a budget flexed to actual output", "Managers take part in setting their own budgets", "Variances are reported to managers every month"],
       answer: 0,
       wrong: { 1: "Flexing adjusts for activity and does not reward spending.", 2: "Participation does not by itself link next year's budget to this year's spending.", 3: "Monthly reporting does not penalise an underspend." },
       why: "When next year's budget is set by adding to this year's spending (incremental budgeting), an underspend leads to a cut, so managers spend it or lose it.",
-      rev: ['solve', 'fact']
+      rev: ['fact']
     },
     {
       id: "d6a-10", o: "d6a", type: "mc", marks: 2, diff: 1,
@@ -587,11 +587,11 @@
     {
       id: "d6c-09", o: "d6c", type: "mc", marks: 2, diff: 1,
       stem: "What is the main advantage of an imposed budget?",
-      options: ["Managers feel ownership of it", "It fits the organisation's overall plans", "Local knowledge is fully used", "Morale among budget holders rises"],
+      options: ["Managers feel ownership of it", "It fits the organisation's overall plans", "Local knowledge is fully used", "Budget holders' morale and motivation rise"],
       answer: 1,
-      wrong: { 0: "Ownership comes from taking part; imposed budgets give little.", 2: "Imposed budgets make little use of local knowledge.", 3: "Imposition tends to lower morale, not raise it." },
+      wrong: { 0: "Ownership comes from taking part; imposed budgets give little.", 2: "Imposed budgets make little use of local knowledge.", 3: "Imposition tends to lower morale and motivation, not raise them." },
       why: "Senior managers who set the budget can make sure it matches the organisation's strategy and resources, and it is quicker to prepare.",
-      rev: ['solve', 'fact']
+      rev: ['fact']
     },
     {
       id: "d6c-10", o: "d6c", type: "match", marks: 2, diff: 2,
@@ -610,11 +610,11 @@
     {
       id: "d6c-11", o: "d6c", type: "mc", marks: 2, diff: 2,
       stem: "Kestrel Ltd has six divisions run by experienced managers in different, stable markets. The board wants the managers committed to their targets. Which approach suits Kestrel best?",
-      options: ["Imposed budgeting, because it is quicker", "Participative budgeting, to save time", "Imposed budgeting, to avoid any slack", "Participative budgeting, to use their knowledge"],
+      options: ["Imposed budgeting, because it is quicker to prepare", "Participative budgeting, to save time", "Imposed budgeting, to avoid any slack", "Participative budgeting, to use their knowledge"],
       answer: 3,
       wrong: { 0: "Speed is not Kestrel's priority; imposition would lose commitment.", 1: "Participation takes more time, not less.", 2: "Imposition may reduce slack but loses the commitment the board wants." },
       why: "Experienced managers in different markets have local knowledge the board lacks, and taking part in setting targets builds the commitment the board is seeking. Senior review can control slack.",
-      rev: ['solve', 'fact']
+      rev: ['fact']
     },
     {
       id: "d6c-12", o: "d6c", type: "mr", marks: 2, diff: 3,

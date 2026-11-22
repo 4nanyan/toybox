@@ -124,11 +124,11 @@
     {
       id: "a4a-02", o: "a4a", type: "mc", marks: 2, diff: 1,
       stem: "IFRS S2, which deals with climate-related disclosures, was issued by ________.\nWhich words correctly complete this sentence?",
-      options: ["the IFRS Interpretations Committee", "the International Accounting Standards Board", "the IFRS Advisory Council", "the International Sustainability Standards Board"],
+      options: ["the IFRS Interpretations Committee of the IFRS Foundation", "the International Accounting Standards Board", "the IFRS Advisory Council", "the International Sustainability Standards Board"],
       answer: 3,
       wrong: { 0: "The Committee interprets existing accounting standards; it issues no standards.", 1: "The IASB issues IFRS Accounting Standards, not sustainability disclosure standards.", 2: "The Advisory Council gives advice and issues nothing." },
       why: "The ISSB, set up by the IFRS Foundation in 2021, issues IFRS Sustainability Disclosure Standards, including IFRS S1 and IFRS S2.",
-      rev: ["solve", "fact"]
+      rev: ["fact"]
     },
     {
       id: "a4a-03", o: "a4a", type: "match", marks: 2, diff: 2,
@@ -314,14 +314,14 @@
       stem: "No IFRS Accounting Standard deals with a transaction that Coldwell Ltd has entered into. In developing an accounting policy, which source should its directors consider first?",
       options: [
         "The Conceptual Framework's definitions and concepts",
-        "The policy of its largest competitor",
+        "The accounting policy adopted by its largest competitor",
         "IFRS Accounting Standards dealing with similar issues",
         "The treatment that gives the lowest tax charge"
       ],
       answer: 2,
       wrong: { 0: "The Framework is used, but after standards dealing with similar issues.", 1: "A competitor's policy is not an authoritative source.", 3: "Tax effects do not decide the accounting treatment." },
       why: "Management uses judgement, looking first at the requirements of standards that deal with similar and related issues, and then at the definitions and concepts in the Conceptual Framework.",
-      rev: ["solve", "fact"]
+      rev: ["fact"]
     },
     {
       id: "a4b-04", o: "a4b", type: "mr", marks: 2, diff: 1,
@@ -434,11 +434,11 @@
     {
       id: "a4b-12", o: "a4b", type: "mc", marks: 2, diff: 1,
       stem: "A company whose financial statements comply with IFRS Accounting Standards must include ________ in its notes.\nWhich words correctly complete this sentence?",
-      options: ["a certificate from the IASB", "an explicit and unreserved statement of compliance", "a list of every shareholder", "a forecast of next year's profit"],
+      options: ["a certificate from the IASB", "an explicit and unreserved statement of compliance", "a list of every shareholder", "a forecast of next year's profit and its main assumptions"],
       answer: 1,
       wrong: { 0: "The IASB does not certify individual companies.", 2: "A list of shareholders is not a disclosure IFRS requires in the notes.", 3: "IFRS does not require profit forecasts." },
       why: "A company that meets every requirement of IFRS must say so in an explicit and unreserved statement; it may not describe its statements as compliant unless they meet all the requirements.",
-      rev: ["solve", "fact"]
+      rev: ["fact"]
     },
     {
       id: "a4b-13", o: "a4b", type: "mc", marks: 2, diff: 2,

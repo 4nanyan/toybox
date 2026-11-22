@@ -307,11 +307,11 @@
     {
       id: "f4c-03", o: "f4c", type: "mc", marks: 1, diff: 2,
       stem: "When resolving an ethical dilemma, which step should an accountant take first?",
-      options: ["Resign from the post", "Establish the relevant facts", "Escalate to the board"],
+      options: ["Resign from the post", "Establish the relevant facts", "Escalate the matter straight to the board"],
       answer: 1,
       wrong: { 0: "Withdrawal is the last resort, once other steps have failed.", 2: "Escalation comes after the facts, procedures and alternatives have been considered." },
       why: "A dilemma is resolved step by step, beginning with the facts; consulting, escalating and finally withdrawing come only if earlier steps do not resolve it.",
-      rev: ['solve', 'fact']
+      rev: ['fact']
     },
     {
       id: "f4c-04", o: "f4c", type: "mr", marks: 2, diff: 2,
@@ -440,12 +440,12 @@
         "Linking his bonus to reported profit",
         "Having another qualified person review his work",
         "Asking him to promote the company to lenders",
-        "Giving him the same duties for longer"
+        "Giving him the same duties for several more years"
       ],
       answer: 1,
       wrong: { 0: "A profit-linked bonus would add a self-interest threat.", 2: "Promoting the company to lenders would add an advocacy threat.", 3: "Longer in the same role would add a familiarity risk and do nothing about self-review." },
       why: "Jonas faces a self-review threat. Review of his work by someone else is a work-environment safeguard that removes reliance on him checking his own figures.",
-      rev: ['solve', 'fact']
+      rev: ['fact']
     },
     {
       id: "f4c-15", o: "f4c", type: "mc", marks: 1, diff: 1,
