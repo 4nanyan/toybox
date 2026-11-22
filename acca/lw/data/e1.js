@@ -1011,7 +1011,7 @@
     },
     {
       id: "e1e-05", o: "e1e", type: "mc", marks: 2, diff: 2,
-      stem: "Leonie holds 400 shares in Marlow plc. Marlow makes a 1-for-4 rights issue at $1.50 a share. Leonie neither takes up nor sells her rights, and they lapse.\nWhat is the effect on Leonie?",
+      stem: "Leonie holds 400 shares in Marlow plc. Marlow makes a 1-for-4 rights issue at $1.50 a share. The other members take up all their rights, but Leonie neither takes up nor sells hers, and they lapse.\nWhat is the effect on Leonie?",
       options: [
         "She receives 100 new shares free",
         "Her percentage holding in Marlow falls",
@@ -1292,7 +1292,7 @@
             "Plan 1 must first be offered to the existing ordinary shareholders in proportion to their holdings",
             "Plan 2 brings new cash into Broadacre",
             "Plan 2 falls outside the pre-emption rules",
-            "If Silas does not take up his offer under plan 1, his percentage of the votes will fall"
+            "If Silas does not take up his offer under plan 1 and the shares go to others, his percentage of the votes will fall"
           ],
           cols: ["True", "False"],
           answer: [0, 1, 0, 0],

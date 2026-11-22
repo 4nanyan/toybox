@@ -290,9 +290,9 @@
     {
       id: "a1a-01", o: "a1a", type: "mc", marks: 1, diff: 1,
       stem: "In a ________ economy, the state owns most resources and decides what is produced.\nWhich word correctly completes this sentence?",
-      options: ["market", "mixed", "command"],
+      options: ["free market", "mixed", "command"],
       answer: 2,
-      wrong: { 0: "In a market economy, prices and private owners decide what is produced.", 1: "A mixed economy combines markets with some state ownership; the state does not decide most output." },
+      wrong: { 0: "In a free market economy, prices and private owners decide what is produced.", 1: "A mixed economy combines markets with some state ownership; the state does not decide most output." },
       why: "In a command (planned) economy, the state owns most resources and sets output and prices through a central plan.",
       rev: []
     },
@@ -437,9 +437,9 @@
     {
       id: "a1a-14", o: "a1a", type: "mc", marks: 1, diff: 2,
       stem: "A change of government that leads to the ________ of private industries will need new laws transferring their ownership to the state.\nWhich word correctly completes this sentence?",
-      options: ["privatisation", "nationalisation", "deregulation"],
+      options: ["privatisation", "nationalisation", "decentralisation"],
       answer: 1,
-      wrong: { 0: "Privatisation moves ownership from the state to private owners, the opposite direction.", 2: "Deregulation removes rules; it does not change who owns an industry." },
+      wrong: { 0: "Privatisation moves ownership from the state to private owners, the opposite direction.", 2: "Decentralisation moves power to local or regional bodies; it does not transfer ownership to the state." },
       why: "Nationalisation transfers private industries into state ownership. It is a political decision that changes the economic system and needs new law to carry it out.",
       rev: []
     },
@@ -604,7 +604,7 @@
         "Putting laws into effect",
         "Running public services",
         "Deciding whether a law was broken in a dispute",
-        "Making and carrying out government policy"
+        "Making government policy and carrying it out day to day"
       ],
       answer: 2,
       wrong: { 0: "Putting laws into effect is the executive's core task.", 1: "Public services are run by government departments and officials.", 3: "Government policy is set and carried out by the executive." },
@@ -762,7 +762,7 @@
       options: [
         "It is a civil case",
         "Elspeth is the claimant",
-        "Corwin Lets Ltd is the defendant",
+        "Corwin Lets Ltd, the company she sues, is the defendant",
         "She must prove her case beyond reasonable doubt"
       ],
       answer: 3,
@@ -950,7 +950,7 @@
         "Distinguishing it on its material facts",
         "Showing it was made by a lower court",
         "A higher court overruling it",
-        "Ignoring a binding ratio because the case is old"
+        "Treating it as void because it is old"
       ],
       answer: 3,
       wrong: { 0: "Distinguishing is the main way to avoid a precedent.", 1: "Decisions of lower courts do not bind higher courts.", 2: "A higher court can overrule a precedent." },
@@ -1162,11 +1162,11 @@
           id: "mtq-a1-01-2", type: "mr", marks: 2, diff: 3,
           stem: "Which TWO statements about the earlier appeal court decision are correct?",
           options: [
-            "The trial court must follow its ratio decidendi if the material facts are the same",
+            "Its ratio binds the trial court if the material facts are the same",
             "The judge's remark about a self-employed driver binds the trial court",
-            "The trial court could avoid it if a material fact were found to differ",
+            "The trial court may distinguish it if a material fact differs",
             "The trial court may ignore it because it involved different parties",
-            "It binds only if it was decided in the last ten years"
+            "It binds only if it was decided within the last ten years"
           ],
           answer: [0, 2],
           wrong: { 1: "That remark was not needed for the decision, so it is obiter dicta and only persuasive.", 3: "A precedent binds later cases on the same point whoever the parties are.", 4: "A precedent does not expire with age." },

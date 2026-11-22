@@ -7,7 +7,7 @@
       icon: "globe",
       points: [
         { h: "The problem", t: "Each country has its **own law**. A contract between parties in different countries is linked to more than one legal system, and those systems may give **different answers** to the same question." },
-        { h: "Conflict of laws", t: "Also called **private international law**: the rules a court uses to decide **jurisdiction** (may it hear the case?), the **applicable law** (whose law governs?) and the **recognition and enforcement** of foreign judgments. Each country has its own." },
+        { h: "Conflict of laws", t: "Also called **private international law**: the rules a court uses to decide **jurisdiction** (may it hear the case?), the **applicable law** (whose law governs?) and the **recognition and enforcement** of foreign judgments. Each country has its own, though conventions and regional instruments harmonise them among many states." },
         { h: "Parties may choose", t: "Parties can usually pick the governing law in a **choice of law clause** and the forum in a **jurisdiction clause** or an **arbitration clause**. Courts generally respect such choices." },
         { h: "When nothing is chosen", t: "The court applies its own conflict rules, which usually look for the country **most closely connected** with the contract. The answer may be hard to predict." },
         { h: "Risks without rules", t: "Uncertainty, the **cost** of foreign advice, **forum shopping**, cases in two countries with **conflicting judgments**, and judgments that cannot be enforced where the loser's assets are." },
@@ -47,7 +47,7 @@
         { wrong: "International contracts are governed by 'international law'.", right: "A contract is governed by a national law, unless a uniform law such as the CISG applies." },
         { wrong: "A judgment can be enforced anywhere.", right: "It must usually be recognised by the courts of the country where enforcement is sought." },
         { wrong: "Choosing a court settles the governing law.", right: "Jurisdiction and applicable law are separate questions; a contract should answer both." },
-        { wrong: "Conflict rules are the same everywhere.", right: "Each country has its own, which is why international rules are needed." }
+        { wrong: "Conflict rules are the same everywhere.", right: "They are national law and differ unless a convention or regional instrument harmonises them." }
       ],
       check: {
         q: "What does a choice of law clause decide?",
@@ -253,11 +253,11 @@
     },
     {
       id: "a2a-03", o: "a2a", type: "mc", marks: 1, diff: 1,
-      stem: "Each country has its own rules for deciding which law applies to a cross-border dispute.\nIs this statement true or false?",
+      stem: "Unless they have been harmonised by a convention or regional instrument, the rules for deciding which law applies to a cross-border dispute can differ from one country to another.\nIs this statement true or false?",
       options: ["True", "False"],
       answer: 0,
-      wrong: { 1: "Conflict rules are part of each country's own law, which is why they can differ." },
-      why: "Each legal system has its own conflict of laws rules, so courts in different countries may reach different answers unless international rules harmonise them.",
+      wrong: { 1: "Conflict rules are part of each country's own law, so where nothing harmonises them they can differ." },
+      why: "Conflict of laws rules are part of national law. Conventions and regional instruments harmonise them among the states that adopt them; elsewhere courts in different countries may reach different answers.",
       rev: []
     },
     {
@@ -324,7 +324,7 @@
       stem: "Which of the following statements is/are correct?\n(1) Without international rules, parties to a cross-border dispute may face cases in two countries that reach opposite results.\n(2) Without international rules, no law at all would govern cross-border contracts.",
       options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
       answer: 0,
-      wrong: { 1: "Statement 1 is correct and statement 2 is not, so the answer is the reverse.", 2: "Statement 2 is false: a national law always governs, found through each court's conflict rules.", 3: "Statement 1 is correct: parallel cases can lead to conflicting judgments." },
+      wrong: { 1: "Statement 1 is correct and statement 2 is not, so the answer is the reverse.", 2: "Statement 2 is false: each court's conflict rules point to a law that governs the contract.", 3: "Statement 1 is correct: parallel cases can lead to conflicting judgments." },
       why: "National conflict rules always point to some law, but they differ, so the outcome can depend on where the case is brought. International rules reduce that risk.",
       rev: []
     },
@@ -345,7 +345,7 @@
     {
       id: "a2a-11", o: "a2a", type: "mc", marks: 1, diff: 1,
       stem: "What is the main reason a business includes a choice of law clause in an export contract?",
-      options: ["To avoid paying sales tax", "To give certainty about which rules apply", "To fix the price of the goods"],
+      options: ["To avoid paying sales tax in the buyer's country", "To give certainty about which rules apply", "To fix the price of the goods in advance"],
       answer: 1,
       wrong: { 0: "A choice of law clause does not change tax liability.", 2: "The price is set by the contract's commercial terms." },
       why: "Naming the governing law tells both parties in advance which rules decide their rights, removing the uncertainty of conflict rules.",
@@ -747,9 +747,9 @@
     {
       id: "a2d-01", o: "a2d", type: "mc", marks: 1, diff: 1,
       stem: "Incoterms, the standard terms that set out who bears the costs and risks of moving goods, are published by the ________.\nWhich words correctly complete this sentence?",
-      options: ["World Trade Organization", "International Chamber of Commerce", "International Court of Justice"],
+      options: ["World Trade Organization", "International Chamber of Commerce", "United Nations Conference on Trade and Development"],
       answer: 1,
-      wrong: { 0: "The WTO sets rules of trade between states, not private trade terms.", 2: "The International Court of Justice decides disputes between states." },
+      wrong: { 0: "The WTO sets rules of trade between states, not private trade terms.", 2: "UNCTAD helps developing countries benefit from trade; it does not publish private trade terms." },
       why: "The ICC, a private organisation of businesses, publishes Incoterms, most recently Incoterms 2020.",
       rev: []
     },
@@ -857,7 +857,7 @@
     {
       id: "a2d-11", o: "a2d", type: "mc", marks: 1, diff: 2,
       stem: "UNIDROIT is best described as:",
-      options: ["a private association of businesses", "a court for trade disputes", "an independent intergovernmental organisation"],
+      options: ["a private association of businesses based in Paris", "a court that hears disputes between traders", "an independent intergovernmental organisation"],
       answer: 2,
       wrong: { 0: "That describes the ICC.", 1: "UNIDROIT drafts rules; it does not decide disputes." },
       why: "UNIDROIT, the International Institute for the Unification of Private Law, is an independent intergovernmental organisation founded in 1926 and based in Rome.",
@@ -938,7 +938,7 @@
           id: "mtq-a2-01-2", type: "mr", marks: 2, diff: 3,
           stem: "Which TWO statements about country T's tariff are correct?",
           options: [
-            "Country V can raise the tariff through WTO dispute settlement",
+            "Country V can challenge the tariff through WTO dispute settlement",
             "Brandt Components can bring a case against country T at the WTO itself",
             "Applying the tariff to V alone may breach most-favoured-nation treatment",
             "The OECD can order country T to remove the tariff",
