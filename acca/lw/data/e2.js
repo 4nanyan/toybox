@@ -322,12 +322,12 @@
     },
     {
       id: "e2a-02", o: "e2a", type: "mc", marks: 1, diff: 1,
-      stem: "General Auction Estate v Smith (1891) held that a trading company has an implied power to borrow for its business.\nIs this statement true or false?",
-      options: ["True", "False"],
-      answer: 0,
-      wrong: { 1: "That is the point the case decided." },
+      stem: "General Auction Estate v Smith (1891) decided which of the following?",
+      options: ["A company may borrow only under an express power in its articles", "A trading company has an implied power to borrow", "Any company, trading or not, has an implied power to borrow"],
+      answer: 1,
+      wrong: { 0: "The case held that borrowing is incidental to trading, so a trading company needs no express power.", 2: "The implied power goes with trading; it was not extended to every company." },
       why: "The case established that borrowing is incidental to trading, so a trading company may borrow for its business without an express power.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "e2a-03", o: "e2a", type: "mc", marks: 1, diff: 2,
@@ -387,12 +387,12 @@
     },
     {
       id: "e2a-08", o: "e2a", type: "mc", marks: 1, diff: 1,
-      stem: "A company's articles can limit how much its directors may borrow.\nIs this statement true or false?",
-      options: ["True", "False"],
-      answer: 0,
-      wrong: { 1: "Articles commonly set such a cap." },
+      stem: "A company's articles ________ the amount its directors may borrow.\nWhich words correctly complete this sentence?",
+      options: ["can never limit", "must always fix", "may limit"],
+      answer: 2,
+      wrong: { 0: "Articles commonly cap the directors' borrowing, so that larger loans need the members' approval.", 1: "There is no duty to fix a limit; the articles may leave borrowing to the directors." },
       why: "The articles may cap the directors' borrowing, so that larger loans need the members' approval.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "e2a-09", o: "e2a", type: "match", marks: 2, diff: 2,
@@ -432,13 +432,13 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "e2a-12", o: "e2a", type: "mr", marks: 1, diff: 2,
-      stem: "Which TWO powers usually go with a company's power to borrow?",
-      options: ["Power to give security over its assets", "Power to pay dividends out of capital", "Power to issue debentures"],
-      answer: [0, 2],
-      wrong: { 1: "Dividends may never be paid out of capital." },
-      why: "A power to borrow normally carries the powers to issue debentures and to charge assets as security for the loan.",
-      rev: ['solve', 'fact']
+      id: "e2a-12", o: "e2a", type: "mc", marks: 1, diff: 2,
+      stem: "Which of the following powers does NOT usually go with a company's power to borrow?",
+      options: ["Power to pay dividends out of capital", "Power to give security over its assets", "Power to issue debentures"],
+      answer: 0,
+      wrong: { 1: "A power to borrow normally carries a power to charge assets as security for the loan.", 2: "Issuing debentures is the usual way of borrowing under the power." },
+      why: "A power to borrow normally carries the powers to issue debentures and to charge assets as security for the loan. Dividends may never be paid out of capital.",
+      rev: []
     },
     {
       id: "e2a-13", o: "e2a", type: "mc", marks: 2, diff: 2,
@@ -480,12 +480,12 @@
     },
     {
       id: "e2b-02", o: "e2b", type: "mc", marks: 1, diff: 1,
-      stem: "A debenture must always be secured by a charge over the company's assets.\nIs this statement true or false?",
-      options: ["True", "False"],
-      answer: 1,
-      wrong: { 0: "A debenture records a debt, which may be secured or unsecured." },
+      stem: "Which of the following is correct about a debenture?",
+      options: ["It must be secured by a fixed charge", "It must be secured by a charge of some kind", "It may be secured or unsecured"],
+      answer: 2,
+      wrong: { 0: "A debenture records a debt; it need not be secured at all, let alone by a fixed charge.", 1: "Most debentures are secured, but a document recording an unsecured loan is still a debenture." },
       why: "Most debentures in practice are secured, but the term covers any document recording a company's debt, including an unsecured loan.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "e2b-03", o: "e2b", type: "mc", marks: 1, diff: 1,
@@ -544,12 +544,12 @@
     },
     {
       id: "e2b-08", o: "e2b", type: "mc", marks: 1, diff: 2,
-      stem: "Debentures issued as a series usually rank equally (pari passu) with each other.\nIs this statement true or false?",
-      options: ["True", "False"],
-      answer: 0,
-      wrong: { 1: "Debentures in a series are usually issued to rank equally." },
+      stem: "Debentures issued as a series usually rank ________.\nWhich words correctly complete this sentence?",
+      options: ["in the order they were issued", "equally with each other", "behind all other debts"],
+      answer: 1,
+      wrong: { 0: "A pari passu clause stops earlier holders in the series ranking ahead of later ones.", 2: "Nothing makes a series rank behind all other debts; secured debentures often rank ahead of them." },
       why: "A series of debentures is issued on the same terms, with a pari passu clause so that no holder in the series ranks ahead of another.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "e2b-09", o: "e2b", type: "mc", marks: 2, diff: 2,
@@ -584,13 +584,13 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "e2b-12", o: "e2b", type: "mr", marks: 1, diff: 1,
-      stem: "Which TWO of the following are true of a debenture?",
-      options: ["It gives the holder a vote", "It records a debt", "It may be secured or unsecured"],
-      answer: [1, 2],
-      wrong: { 0: "Debenture holders are creditors, with no vote in general meetings." },
-      why: "A debenture records or creates a debt owed by the company. It may be backed by a charge or be unsecured.",
-      rev: ['solve', 'fact']
+      id: "e2b-12", o: "e2b", type: "mc", marks: 1, diff: 1,
+      stem: "Which of the following is NOT true of a debenture?",
+      options: ["It records a debt owed by the company", "It gives the holder a vote", "It may be secured or unsecured"],
+      answer: 1,
+      wrong: { 0: "A debenture records or creates a debt owed by the company.", 2: "A debenture may be backed by a charge or be unsecured." },
+      why: "A debenture records or creates a debt owed by the company and may be backed by a charge or be unsecured. Debenture holders are creditors, with no vote in general meetings.",
+      rev: []
     },
     {
       id: "e2b-13", o: "e2b", type: "mc", marks: 2, diff: 2,
@@ -633,12 +633,12 @@
     },
     {
       id: "e2c-02", o: "e2c", type: "mc", marks: 1, diff: 1,
-      stem: "In a winding up, debenture holders are paid before shareholders.\nIs this statement true or false?",
-      options: ["True", "False"],
+      stem: "In a winding up, which of the following is correct about debenture holders and shareholders?",
+      options: ["Debenture holders are paid before shareholders", "Shareholders are repaid before debenture holders", "Both are paid together, pro rata to what they put in"],
       answer: 0,
-      wrong: { 1: "Creditors, including debenture holders, are paid before members." },
+      wrong: { 1: "Members are repaid only after all creditors, including debenture holders.", 2: "Creditors and members do not share together; creditors are paid first." },
       why: "Debenture holders are creditors. All creditors are paid before members receive anything back in a winding up.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "e2c-03", o: "e2c", type: "mc", marks: 1, diff: 2,
@@ -726,21 +726,21 @@
     },
     {
       id: "e2c-10", o: "e2c", type: "mc", marks: 1, diff: 1,
-      stem: "Unlike debentures, shares cannot be secured by a charge over the company's assets.\nIs this statement true or false?",
-      options: ["True", "False"],
-      answer: 0,
-      wrong: { 1: "A charge secures a debt, and share capital is not a debt." },
-      why: "A charge is security for a debt. Shareholders are members, not creditors, so their shares cannot be secured over the company's assets.",
-      rev: ['solve', 'fact']
+      stem: "Which of the following can be secured by a charge over a company's assets?",
+      options: ["Ordinary shares", "Preference shares", "Debentures"],
+      answer: 2,
+      wrong: { 0: "Shareholders are members, not creditors, so there is no debt for a charge to secure.", 1: "Preference shares are still shares; priority for dividends is not security over assets." },
+      why: "A charge is security for a debt. Debenture holders are creditors, so a debenture can be secured; shareholders are members, so their shares cannot be secured over the company's assets.",
+      rev: []
     },
     {
-      id: "e2c-11", o: "e2c", type: "mr", marks: 1, diff: 1,
-      stem: "Which TWO features belong to ordinary shares rather than debentures?",
-      options: ["A fixed rate of interest", "Voting rights", "A right to share in surplus assets in a winding up"],
-      answer: [1, 2],
-      wrong: { 0: "A fixed rate of interest is a feature of debentures." },
-      why: "Ordinary shares normally vote and take the surplus left in a winding up. Debentures carry interest and no vote.",
-      rev: ['solve', 'fact']
+      id: "e2c-11", o: "e2c", type: "mc", marks: 1, diff: 1,
+      stem: "Which of the following features belongs to debentures rather than to ordinary shares?",
+      options: ["Voting rights", "A fixed rate of interest", "A share in surplus assets in a winding up"],
+      answer: 1,
+      wrong: { 0: "Votes belong to ordinary shares; debenture holders are creditors with no vote.", 2: "The surplus in a winding up goes to the members, usually the ordinary shareholders." },
+      why: "Debentures carry interest, usually at a fixed rate, and no vote. Ordinary shares normally vote and take the surplus left in a winding up.",
+      rev: []
     },
     {
       id: "e2c-12", o: "e2c", type: "mc", marks: 2, diff: 1,
@@ -806,12 +806,12 @@
     },
     {
       id: "e2d-02", o: "e2d", type: "mc", marks: 1, diff: 1,
-      stem: "Under a fixed charge, the company may usually sell the charged asset without the lender's consent.\nIs this statement true or false?",
-      options: ["True", "False"],
+      stem: "Under a fixed charge, which of the following is correct?",
+      options: ["The company may sell the charged asset at will in trade", "The company needs the lender's consent to sell it", "The lender owns the asset until it is repaid"],
       answer: 1,
-      wrong: { 0: "The lender's control of the asset is what makes a charge fixed." },
+      wrong: { 0: "Freedom to deal with assets in the course of trade marks a floating charge, not a fixed one.", 2: "A charge gives the lender security over the asset; ownership stays with the company." },
       why: "A fixed charge attaches to specific property, and the company cannot sell or deal with it without the lender's consent.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "e2d-03", o: "e2d", type: "mc", marks: 1, diff: 1,
@@ -885,12 +885,12 @@
     },
     {
       id: "e2d-09", o: "e2d", type: "mc", marks: 1, diff: 1,
-      stem: "A charge gives the lender a right to be repaid from the charged assets ahead of unsecured creditors.\nIs this statement true or false?",
-      options: ["True", "False"],
+      stem: "What does a charge give the lender if the company defaults?",
+      options: ["Repayment from the charged assets ahead of unsecured creditors", "A right to vote at the company's general meetings until repaid", "A claim against the members personally for the debt"],
       answer: 0,
-      wrong: { 1: "Priority over unsecured creditors is the point of taking security." },
+      wrong: { 1: "A charge is security for a debt; it gives no membership rights such as a vote.", 2: "A charge is over the company's assets; members' liability stays limited." },
       why: "A charge is security: if the company defaults, the charged assets are used to repay the lender before unsecured creditors share in them.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "e2d-10", o: "e2d", type: "mc", marks: 2, diff: 2,
@@ -921,13 +921,13 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "e2d-12", o: "e2d", type: "mr", marks: 1, diff: 1,
-      stem: "Which TWO assets are typical subjects of a floating charge?",
-      options: ["A named ship", "Inventory", "Trade receivables"],
-      answer: [1, 2],
-      wrong: { 0: "A specific, identified asset like a ship suits a fixed charge." },
-      why: "A floating charge suits assets that change in the course of trade, such as inventory and receivables. Specific assets suit a fixed charge.",
-      rev: ['solve', 'fact']
+      id: "e2d-12", o: "e2d", type: "mc", marks: 1, diff: 1,
+      stem: "Which of the following assets is NOT a typical subject of a floating charge?",
+      options: ["Inventory", "Trade receivables", "A named ship"],
+      answer: 2,
+      wrong: { 0: "Inventory changes in the course of trade, which suits a floating charge.", 1: "Receivables are collected and replaced in trade, which suits a floating charge." },
+      why: "A floating charge suits assets that change in the course of trade, such as inventory and receivables. A specific, identified asset such as a ship suits a fixed charge.",
+      rev: []
     },
     {
       id: "e2d-13", o: "e2d", type: "mc", marks: 1, diff: 2,
@@ -979,12 +979,12 @@
     },
     {
       id: "e2e-02", o: "e2e", type: "mc", marks: 1, diff: 1,
-      stem: "Two registered floating charges over the same assets generally rank in the order in which they were created.\nIs this statement true or false?",
-      options: ["True", "False"],
+      stem: "Two properly registered floating charges cover the same assets.\nWhich of the following generally ranks first?",
+      options: ["The charge created first", "The charge for the larger sum", "Neither: they rank equally"],
       answer: 0,
-      wrong: { 1: "Between charges of the same kind, the first created generally ranks first." },
+      wrong: { 1: "The size of the debt does not decide priority between charges of the same kind.", 2: "Charges of the same kind do not rank equally by default; the first created generally ranks first." },
       why: "Where two charges are of the same kind and both properly registered, the one created first generally has priority.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "e2e-03", o: "e2e", type: "mc", marks: 2, diff: 2,
@@ -1067,12 +1067,12 @@
     },
     {
       id: "e2e-10", o: "e2e", type: "mc", marks: 1, diff: 2,
-      stem: "A floating charge holder can stop a later fixed charge from ranking ahead of it simply because its own charge was created first.\nIs this statement true or false?",
-      options: ["True", "False"],
-      answer: 1,
-      wrong: { 0: "Being first is not enough; the floating charge needs a negative pledge that binds the later lender." },
+      stem: "Which of the following lets an earlier floating charge rank ahead of a later fixed charge over the same asset?",
+      options: ["Being created before the fixed charge", "Registration with the registrar before the fixed charge", "A negative pledge the later lender knew of"],
+      answer: 2,
+      wrong: { 0: "Being first is not enough: a later fixed charge ranks ahead of an earlier floating charge.", 1: "Registering first does not change the rule that a fixed charge ranks ahead of an earlier floating one." },
       why: "A later fixed charge ranks ahead of an earlier floating charge unless a negative pledge clause binds the later lender through actual notice.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "e2e-11", o: "e2e", type: "mc", marks: 2, diff: 2,
@@ -1089,17 +1089,13 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "e2e-12", o: "e2e", type: "mr", marks: 1, diff: 2,
-      stem: "Lindsell Ltd gave Penhale Bank a floating charge over all its assets, then later gave Tregony Finance a fixed charge over one machine. Both are registered and there is no negative pledge. Which TWO statements are correct?",
-      options: [
-        "Tregony ranks first over the machine",
-        "Penhale ranks first over the machine because its charge is older",
-        "Penhale's charge still covers Lindsell's other assets of its class"
-      ],
-      answer: [0, 2],
-      wrong: { 1: "Age does not let a floating charge beat a later fixed charge." },
-      why: "Tregony's fixed charge ranks ahead over the machine. Penhale's floating charge remains security over Lindsell's other assets.",
-      rev: ['solve', 'fact']
+      id: "e2e-12", o: "e2e", type: "mc", marks: 1, diff: 2,
+      stem: "Lindsell Ltd gave Penhale Bank a floating charge over all its assets, then later gave Tregony Finance a fixed charge over one machine. Both are registered and there is no negative pledge.\nWhich of the following statements is NOT correct?",
+      options: ["Penhale ranks first over the machine because its charge is older", "Tregony ranks first over the machine", "Penhale's charge still covers Lindsell's other assets of its class"],
+      answer: 0,
+      wrong: { 1: "Without a negative pledge, a later fixed charge ranks ahead of an earlier floating charge.", 2: "Penhale's floating charge remains security over Lindsell's other assets." },
+      why: "Age does not let a floating charge beat a later fixed charge. Tregony's fixed charge ranks ahead over the machine; Penhale's floating charge remains security over Lindsell's other assets.",
+      rev: []
     },
     {
       id: "e2e-13", o: "e2e", type: "mc", marks: 1, diff: 2,
@@ -1141,12 +1137,12 @@
     },
     {
       id: "e2f-02", o: "e2f", type: "mc", marks: 1, diff: 1,
-      stem: "If a charge is not registered in time, the loan it secures is cancelled and the company need not repay it.\nIs this statement true or false?",
-      options: ["True", "False"],
+      stem: "A company fails to register a charge in time.\nWhich of the following is correct?",
+      options: ["The loan is cancelled and need not be repaid", "The debt stands and becomes repayable at once", "The charge stays fully valid against all creditors"],
       answer: 1,
-      wrong: { 0: "Only the security is affected; the debt remains." },
+      wrong: { 0: "Only the security is affected; the debt remains.", 2: "An unregistered charge is void against a liquidator, an administrator and creditors." },
       why: "Failure to register makes the charge void against a liquidator, an administrator and creditors. The debt still stands, and the money becomes repayable at once.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "e2f-03", o: "e2f", type: "mc", marks: 2, diff: 2,
@@ -1220,12 +1216,12 @@
     },
     {
       id: "e2f-09", o: "e2f", type: "mc", marks: 1, diff: 3,
-      stem: "Under the company law rules in this syllabus, a charge not registered in time is still valid between the company and the lender while the company is solvent and not in administration.\nIs this statement true or false?",
-      options: ["True", "False"],
+      stem: "Under the company law rules in this syllabus, a charge was not registered in time.\nAgainst which of the following does it remain effective?",
+      options: ["The company itself, while solvent", "A liquidator appointed to wind it up", "An administrator appointed over it"],
       answer: 0,
-      wrong: { 1: "The charge is void against a liquidator, an administrator and creditors, not against the company itself." },
+      wrong: { 1: "Failure to register makes the charge void against a liquidator.", 2: "Failure to register makes the charge void against an administrator." },
       why: "Failure to register makes the charge void against a liquidator, an administrator and creditors. As between the company and the lender it remains effective, but the money becomes repayable at once.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "e2f-10", o: "e2f", type: "mc", marks: 2, diff: 2,
@@ -1242,13 +1238,13 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "e2f-11", o: "e2f", type: "mr", marks: 1, diff: 2,
-      stem: "Which TWO are delivered to the registrar when a charge is registered?",
-      options: ["The minutes of the last board meeting", "A statement of the charge's particulars", "A copy of the document creating the charge"],
-      answer: [1, 2],
-      wrong: { 0: "Board minutes are not part of registering a charge." },
-      why: "Registration involves delivering the particulars of the charge with a copy of the document that creates it.",
-      rev: ['solve', 'fact']
+      id: "e2f-11", o: "e2f", type: "mc", marks: 1, diff: 2,
+      stem: "Which of the following is NOT delivered to the registrar when a charge is registered?",
+      options: ["A statement of the charge's particulars", "A copy of the document creating the charge", "The minutes of the last board meeting"],
+      answer: 2,
+      wrong: { 0: "The particulars of the charge are delivered for registration.", 1: "A certified copy of the document creating the charge is delivered with the particulars." },
+      why: "Registration involves delivering the particulars of the charge with a copy of the document that creates it. Board minutes are not part of it.",
+      rev: []
     },
     {
       id: "e2f-12", o: "e2f", type: "mc", marks: 2, diff: 1,

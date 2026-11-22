@@ -9,11 +9,11 @@
         { h: "Why it is banned", t: "Markets work only if investors trust that prices are fair. An insider who trades on secret news takes profit from, or passes loss to, investors who could not know. The law makes it a **crime**." },
         { h: "Inside information", t: "Information is **inside information** when it relates to particular securities or issuers, is **specific or precise**, has **not been made public**, and would be likely to have a **significant effect on the price** if it were." },
         { h: "Who is an insider", t: "A **primary insider** has the information through being a **director, employee or shareholder** of the issuer, or through access from their **job, office or profession**. A **secondary insider** knowingly got it from such a person." },
-        { h: "Three offences", t: "An insider commits an offence by **dealing** in the securities, by **encouraging** another person to deal (whether or not they then deal), or by **disclosing** the information other than in the proper course of their job." },
+        { h: "Three offences", t: "Under the **Criminal Justice Act 1993** (s.52) an insider commits an offence by **dealing**, by **encouraging** another to deal (whether or not they do), or by **disclosing** the information other than in the proper course of their job." },
         { h: "Knowledge needed", t: "The person must **know** that the information is inside information and that it came from an inside source. A vague rumour from a stranger differs from a tip from the finance director." },
         { h: "Defences", t: "An insider has a defence if they **did not expect to profit** because of the information, **believed on reasonable grounds** it had been made public widely enough, or **would have dealt anyway** without it." },
         { h: "Selling counts too", t: "**Dealing** means **buying or selling**. An insider who sells to **avoid a loss** deals just as much as one who buys to make a profit." },
-        { h: "Penalties", t: "As a crime, insider dealing is punished by **fines, imprisonment or both**, after proof **beyond reasonable doubt**." }
+        { h: "Penalties", t: "As a crime, insider dealing is punished by **fines, imprisonment or both**, after proof **beyond reasonable doubt**. In the UK the **Financial Conduct Authority** (FCA) can prosecute it." }
       ],
       visual: {
         kind: "flow", title: "Is it insider dealing?",
@@ -67,7 +67,7 @@
         { h: "Manipulation", t: "**Market manipulation** includes trades or orders that give **false or misleading signals** about supply, demand or price, that keep a price at an **artificial level**, that use **fictitious devices or deception**, or **spreading false information**." },
         { h: "Anyone can commit it", t: "Market abuse can be committed by **any person**, including a **company**, not only by individuals who are insiders." },
         { h: "No intent needed", t: "Market abuse is judged by the **effect** of the behaviour on the market. The regulator need not prove dishonest intent or meet the criminal standard of proof." },
-        { h: "Regulator's powers", t: "The market **regulator** enforces the regime. It can impose **fines**, issue a **public statement** of censure, seek **injunctions** to stop the behaviour and order **restitution** to those who lost." },
+        { h: "Regulator's powers", t: "In the UK the **FCA** enforces the **UK Market Abuse Regulation**. It can impose **fines**, issue a **public statement** of censure, seek **injunctions** to stop the behaviour and order **restitution** to those who lost." },
         { h: "Prevention duties", t: "Issuers must **announce inside information** as soon as possible and keep **insider lists**; firms must have systems to **detect and report suspicious orders and trades**." }
       ],
       visual: {
@@ -121,9 +121,9 @@
         { h: "Placement", t: "**Placement** is the first stage: the criminal cash is put into the financial system, for example paid into bank accounts in small sums or mixed with the takings of a cash business." },
         { h: "Layering", t: "**Layering** hides the trail: the funds are moved through many **transactions**, accounts, companies and countries so that their source becomes hard to trace." },
         { h: "Integration", t: "**Integration** is the last stage: the funds come back into the **legitimate economy** looking clean, for example as the purchase of property, a business or luxury goods, or as a 'loan'." },
-        { h: "Laundering offences", t: "It is an offence to **conceal, disguise, convert, transfer** or remove criminal property, to **enter into an arrangement** that helps another to do so, or to **acquire, use or possess** it, knowing or suspecting it is criminal property." },
-        { h: "Failure to report", t: "A person in a **regulated business** (such as accountancy or banking) commits an offence by **failing to report** a known or suspected case, or one they had reasonable grounds to suspect, to the firm's **nominated officer** or the authorities." },
-        { h: "Tipping off", t: "**Tipping off** is telling someone, usually the suspect, that a report has been made or an investigation is under way, in a way likely to **prejudice** it. Making an **authorised report** before acting is a defence to the laundering offences." }
+        { h: "Laundering offences", t: "The **Proceeds of Crime Act 2002**: to **conceal, convert or transfer** criminal property (s.327), to **enter into an arrangement** helping another to (s.328), or to **acquire, use or possess** it (s.329), knowing or suspecting what it is." },
+        { h: "Failure to report", t: "A person in the **regulated sector** (such as accountancy) commits an offence by **failing to disclose** (s.330) a known or suspected case, or one they had reasonable grounds to suspect, to the **nominated officer** or the **NCA**." },
+        { h: "Tipping off", t: "**Tipping off** (s.333A) is telling someone, usually the suspect, that a report has been made or an investigation is under way, in a way likely to **prejudice** it. An **authorised disclosure** before acting is a defence to laundering." }
       ],
       visual: {
         kind: "flow", title: "The three stages of laundering",
@@ -172,10 +172,10 @@
       tldr: "A firm fights laundering with a risk-based approach: assess risks, set controls, name an officer, train and screen staff.",
       icon: "shield",
       points: [
-        { h: "Risk-based approach", t: "A business must **identify and assess** the money laundering risks it faces and match its controls to them: **more effort where the risk is higher**, less where it is lower." },
+        { h: "Risk-based approach", t: "The **Money Laundering Regulations 2017** require a business to **identify and assess** the money laundering risks it faces and match its controls to them: **more effort where the risk is higher**, less where it is lower." },
         { h: "Risk assessment", t: "The firm's **risk assessment** looks at its **customers**, the **countries** it deals with, its **products and services**, its **transactions** and its **delivery channels**, such as clients it never meets. It is **written down** and kept up to date." },
         { h: "Policies and controls", t: "The firm sets **written policies, controls and procedures** covering customer checks, reporting, record keeping, monitoring and communication, in proportion to its size and risks, and **approved by senior management**." },
-        { h: "Nominated officer", t: "A **nominated officer** (money laundering reporting officer, MLRO) receives staff **suspicion reports**, decides whether to pass them to the national **financial intelligence unit**, and is the contact for the authorities." },
+        { h: "Nominated officer", t: "A **nominated officer** (MLRO) receives staff **suspicion reports** and decides whether to send a **suspicious activity report** to the **National Crime Agency** (NCA), the UK's financial intelligence unit." },
         { h: "Senior responsibility", t: "A member of **senior management** or the board is responsible for compliance. The tone set at the top decides whether staff take the rules seriously." },
         { h: "People", t: "Staff are **screened** on joining and in sensitive roles, and **trained** regularly to spot warning signs and to know how to report. Staff must know that reporting protects them." },
         { h: "Independent review", t: "Where its size and nature call for it, the firm has an **independent audit** of its controls, which tests whether policies are followed and work, and reports weaknesses to management." }
@@ -232,7 +232,7 @@
         { h: "Simplified and enhanced", t: "**Simplified** due diligence may be used where the risk is shown to be **low**. **Enhanced** checks are needed where it is **high**: politically exposed persons and their families and associates, high-risk countries, and unusual transactions with no clear purpose." },
         { h: "If CDD fails", t: "A firm that **cannot complete** CDD must **not** start the relationship or carry out the transaction, must **end** an existing relationship, and must consider whether to make a **suspicion report**." },
         { h: "Relying on others", t: "A firm may **rely on another regulated firm** to carry out CDD, but it stays **responsible** for any failure. It must obtain the information at once and be able to get copies of the evidence **without delay**." },
-        { h: "Record keeping", t: "CDD evidence and the records of transactions are kept for **at least five years** after the relationship ends or the occasional transaction is completed, so that the authorities can follow the trail." },
+        { h: "Record keeping", t: "Under the **Money Laundering Regulations 2017**, CDD evidence and transaction records are kept for **five years** after the relationship ends or the occasional transaction is completed, so that the authorities can follow the trail." },
         { h: "Monitor and communicate", t: "The **MLRO reports** to senior management on how the rules are kept, an **independent review** tests controls, and policies are **communicated** to all staff, branches and subsidiaries through training and written guidance." }
       ],
       visual: {
@@ -282,14 +282,14 @@
       tldr: "Offering or taking an advantage to make a function be performed improperly is bribery; a company is liable if it fails to prevent it.",
       icon: "handshake",
       points: [
-        { h: "Giving a bribe", t: "A person **bribes** another by **offering, promising or giving** a financial or other **advantage**, intending it to bring about the **improper performance** of a function, or to **reward** improper performance." },
-        { h: "Taking a bribe", t: "A person is **bribed** when they **request, agree to receive or accept** an advantage intending that a function should be performed improperly, or as a reward for performing it improperly." },
+        { h: "Giving a bribe", t: "Under the **Bribery Act 2010 s.1** a person **bribes** another by **offering, promising or giving** a financial or other **advantage**, intending to bring about or **reward** the **improper performance** of a function." },
+        { h: "Taking a bribe", t: "Under **s.2** a person is **bribed** when they **request, agree to receive or accept** an advantage intending that a function should be performed improperly, or as a reward for performing it improperly." },
         { h: "Improper performance", t: "A function is performed improperly when it breaks the expectation that it will be done in **good faith**, **impartially** or in line with a **position of trust**, judged by what a **reasonable person** would expect." },
         { h: "Public and private", t: "Bribery covers **public functions** and **private business** alike: an advantage given to a buyer at another company is a bribe as much as one given to a tax inspector." },
-        { h: "Foreign officials", t: "**Bribing a foreign public official** is a separate offence: an advantage meant to **influence** the official in that role, in order to **obtain or keep business** or a business advantage." },
-        { h: "Failing to prevent", t: "A **commercial organisation** commits an offence if a person **associated** with it (an employee, agent or anyone performing services for it) bribes another to obtain or keep business or an advantage **for the organisation**." },
+        { h: "Foreign officials", t: "**Bribing a foreign public official** is a separate offence (**s.6**): an advantage meant to **influence** the official in that role, in order to **obtain or keep business** or a business advantage." },
+        { h: "Failing to prevent", t: "Under **s.7** a **commercial organisation** commits an offence if a person **associated** with it (an employee, agent or anyone performing services for it) bribes another to obtain or keep business or an advantage **for it**." },
         { h: "Adequate procedures", t: "The organisation's only **defence** is that it had **adequate procedures** to prevent bribery, such as top-level commitment, risk assessment, due diligence on agents, training, and monitoring and review." },
-        { h: "Hospitality and penalties", t: "Reasonable, proportionate **hospitality** is not in itself a bribe; lavish gifts meant to sway a decision can be. Individuals face **fines and imprisonment**, organisations **fines**." }
+        { h: "Hospitality and penalties", t: "Reasonable, proportionate **hospitality** is not in itself a bribe; lavish gifts meant to sway a decision can be. Individuals face up to **ten years' imprisonment** and an unlimited fine; organisations an **unlimited fine**." }
       ],
       visual: {
         kind: "compare", title: "The bribery offences",
@@ -342,9 +342,9 @@
         { h: "Running a company", t: "Officers commit offences by **falsifying or destroying accounting records**, **failing to keep** proper records, or making **false statements** to auditors or the authorities." },
         { h: "Winding up", t: "In a winding up, officers commit offences by **concealing or removing** company property, **destroying or falsifying** books, making **false statements** to the liquidator, or hiding assets in **anticipation** of the winding up." },
         { h: "Evasion and avoidance", t: "**Tax evasion** is illegal: hiding income or giving false information so as **not to pay tax that is due**. **Tax avoidance** uses the law to reduce tax and is not a crime, though it may be challenged." },
-        { h: "Failing to prevent tax evasion", t: "A **relevant body** commits an offence when a person **associated** with it (an employee, agent or other service provider), acting in that role, **criminally facilitates** another's tax evasion and the body failed to prevent it." },
-        { h: "Failing to prevent fraud", t: "A relevant body also commits an offence when an associated person commits **fraud intending to benefit** the body or its clients. Fraud aimed **against** the body itself is therefore not what this offence targets." },
-        { h: "To whom it applies", t: "These failure-to-prevent offences apply to **relevant bodies**, meaning organisations: **companies and partnerships**. They do not apply to individuals, who are liable for their own fraud or evasion." },
+        { h: "Failing to prevent tax evasion", t: "Under the **Criminal Finances Act 2017** a **relevant body** commits an offence when a person **associated** with it, acting in that role, **criminally facilitates** another's tax evasion and the body failed to prevent it." },
+        { h: "Failing to prevent fraud", t: "Under the **Economic Crime and Corporate Transparency Act 2023** (in force 1 September 2025), a body commits an offence when an associated person commits **fraud intending to benefit** it or its clients. Fraud **against** the body is excluded." },
+        { h: "To whom it applies", t: "Both apply to **companies and partnerships**, not individuals. Failure to prevent fraud catches only **large** ones, meeting two of: **over 250 employees**, **over £36m turnover**, **over £18m total assets** in the previous year." },
         { h: "The defence", t: "The body has a defence if it had **reasonable prevention procedures** in place, or if it was not reasonable to expect any. It need not have known of the offence to be liable." }
       ],
       visual: {
@@ -393,14 +393,14 @@
       tldr: "Fraudulent trading needs dishonesty and is also a crime; wrongful trading is directors trading on when insolvency is unavoidable.",
       icon: "scale",
       points: [
-        { h: "Fraudulent trading", t: "**Fraudulent trading** is carrying on a company's business with **intent to defraud creditors** or for any **fraudulent purpose**, such as taking customers' money for goods the company knows it will never supply." },
+        { h: "Fraudulent trading", t: "**Fraudulent trading** (**Insolvency Act 1986 s.213**) is carrying on a company's business with **intent to defraud creditors** or for any **fraudulent purpose**, such as taking customers' money for goods it knows it will never supply." },
         { h: "Dishonesty needed", t: "Fraudulent trading needs **actual dishonesty**. In **Re Patrick and Lyon (1933)** the court held that it requires real moral blame, not mere carelessness or bad judgement." },
         { h: "Anyone knowingly a party", t: "Liability is not limited to directors: **any person knowingly a party** to the fraud, such as a manager or an outside lender, can be liable." },
-        { h: "Civil and criminal", t: "In a **winding up** the court, on the **liquidator's** application, can order those responsible to **contribute** to the company's assets. Fraudulent trading is also a **crime**, whether or not the company is wound up." },
-        { h: "Wrongful trading", t: "**Wrongful trading** is a **civil** matter only. A **director** is liable if, before the company went into **insolvent liquidation**, they knew or **ought to have concluded** that there was **no reasonable prospect** of avoiding it, and carried on." },
+        { h: "Civil and criminal", t: "In a **winding up** the court, on the **liquidator's** application, can order those responsible to **contribute** to the company's assets. Fraudulent trading is also a **crime** (**Companies Act 2006 s.993**), whether or not the company is wound up." },
+        { h: "Wrongful trading", t: "**Wrongful trading** (**s.214**) is a **civil** matter only. A **director** is liable if, before the company went into **insolvent liquidation**, they knew or **ought to have concluded** that there was **no reasonable prospect** of avoiding it, and carried on." },
         { h: "The standard", t: "A director is judged against a **reasonably diligent person** with both the knowledge, skill and experience **expected** of someone in their role and the knowledge, skill and experience they **actually have**. The higher standard applies." },
         { h: "The defence", t: "A director escapes liability by showing that, once they knew or ought to have known, they **took every step** to minimise the potential loss to **creditors**. In **Re Produce Marketing Consortium (1989)** the directors failed and had to contribute." },
-        { h: "The result", t: "Money ordered to be paid goes to the **company's assets** for the creditors. Directors who traded fraudulently or wrongfully may also be **disqualified** from acting as directors." }
+        { h: "The result", t: "Money ordered to be paid goes to the **company's assets** for the creditors. Directors who traded fraudulently or wrongfully may also be **disqualified** under the **Company Directors Disqualification Act 1986** (s.10)." }
       ],
       visual: {
         kind: "compare", title: "Fraudulent and wrongful trading",
@@ -457,21 +457,29 @@
     },
     {
       id: "h1a-02", o: "h1a", type: "mc", marks: 1, diff: 2,
-      stem: "An insider can commit the offence of encouraging another person to deal even if that person never deals.\nIs this statement true or false?",
-      options: ["True", "False"],
+      stem: "When is the offence of encouraging another person to deal in securities on inside information complete?",
+      options: [
+        "When the encouragement is given",
+        "When the other person deals",
+        "When the other person makes a profit"
+      ],
       answer: 0,
-      wrong: { 1: "The encouraging offence is complete when the encouragement is given; no dealing needs to follow." },
+      wrong: { 1: "No dealing needs to follow; encouraging is a separate offence from dealing.", 2: "Profit is irrelevant; the offence is the encouragement itself." },
       why: "Encouraging another to deal is a separate offence from dealing. It is committed by the encouragement itself, whether or not any dealing takes place.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
-      id: "h1a-03", o: "h1a", type: "mr", marks: 1, diff: 1,
-      stem: "Which TWO of the following are offences under the law on insider dealing?",
-      options: ["Dealing in securities on the basis of inside information", "Disclosing inside information other than in the proper course of a job", "Failing to report a suspicion that someone else has dealt"],
-      answer: [0, 1],
-      wrong: { 2: "A duty to report suspicions belongs to the money laundering rules; the insider dealing offences are dealing, encouraging and disclosing." },
-      why: "The three insider dealing offences are dealing, encouraging another person to deal, and disclosing inside information other than in the proper performance of a job, office or profession.",
-      rev: ['solve', 'fact']
+      id: "h1a-03", o: "h1a", type: "mc", marks: 1, diff: 1,
+      stem: "Which of the following is NOT an offence under the law on insider dealing?",
+      options: [
+        "Dealing in securities on the basis of inside information",
+        "Disclosing inside information other than in the proper course of a job",
+        "Failing to report a suspicion that someone else has dealt"
+      ],
+      answer: 2,
+      wrong: { 0: "Dealing on inside information is the main insider dealing offence.", 1: "Improper disclosure of inside information is one of the three insider dealing offences." },
+      why: "A duty to report suspicions belongs to the money laundering rules. The insider dealing offences are dealing, encouraging another to deal and disclosing inside information improperly.",
+      rev: []
     },
     {
       id: "h1a-04", o: "h1a", type: "mc", marks: 1, diff: 1,
@@ -497,12 +505,16 @@
     },
     {
       id: "h1a-06", o: "h1a", type: "mc", marks: 1, diff: 2,
-      stem: "Emrys Talbot overhears a stranger in a café say that a listed company might be taken over one day. He has no idea where the rumour came from, but he buys some of its shares.\nEmrys is an insider. Is this statement true or false?",
-      options: ["True", "False"],
+      stem: "Emrys Talbot overhears a stranger in a café say that a listed company might be taken over one day. He has no idea where the rumour came from, but he buys some of its shares.\nWhat is Emrys's position?",
+      options: [
+        "He is an insider, as he dealt on a rumour",
+        "He is not an insider: the rumour is not inside information",
+        "He is an insider only if the takeover happens"
+      ],
       answer: 1,
-      wrong: { 0: "A vague rumour is not specific or precise, and Emrys does not know that it came from an inside source." },
+      wrong: { 0: "Dealing on a rumour is not enough: the information must be inside information from an inside source.", 2: "What happens later does not turn a vague rumour into inside information." },
       why: "An insider must have inside information, specific or precise and unpublished, knowing that it is inside information from an inside source. A vague rumour from an unknown stranger meets neither test.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "h1a-07", o: "h1a", type: "mc", marks: 1, diff: 2,
@@ -626,30 +638,34 @@
     },
     {
       id: "h1b-02", o: "h1b", type: "mc", marks: 1, diff: 1,
-      stem: "A company, as well as an individual, can be liable under the market abuse regime.\nIs this statement true or false?",
-      options: ["True", "False"],
-      answer: 0,
-      wrong: { 1: "Market abuse can be committed by any person, companies included." },
+      stem: "Who can be liable under the market abuse regime?",
+      options: ["Individual insiders only", "Any person, including a company", "Listed companies only"],
+      answer: 1,
+      wrong: { 0: "Market abuse reaches further than insider dealing; it is not limited to insiders.", 2: "Individuals can be liable as well as companies." },
       why: "The market abuse regime applies to any person, so companies can be liable as well as individuals.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "h1b-03", o: "h1b", type: "mc", marks: 1, diff: 2,
-      stem: "To impose a penalty for market abuse, the regulator must prove that the person intended to deceive the market.\nIs this statement true or false?",
-      options: ["True", "False"],
+      stem: "Market abuse is judged mainly by ________.\nWhich words correctly complete this sentence?",
+      options: [
+        "the person's dishonest intent",
+        "the effect of the behaviour on the market",
+        "whether a criminal court has convicted"
+      ],
       answer: 1,
-      wrong: { 0: "Market abuse is judged by the effect of the behaviour; dishonest intent need not be proved." },
+      wrong: { 0: "Dishonest intent need not be proved for market abuse.", 2: "The regime is civil; no criminal conviction is needed." },
       why: "The market abuse regime looks at the effect of behaviour on the market. It is civil, so the regulator need not prove intent or meet the criminal standard of proof.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
-      id: "h1b-04", o: "h1b", type: "mr", marks: 1, diff: 1,
-      stem: "Which TWO of the following are forms of market abuse?",
+      id: "h1b-04", o: "h1b", type: "mc", marks: 1, diff: 1,
+      stem: "Which of the following is NOT a form of market abuse?",
       options: ["Unlawful disclosure of inside information", "Wrongful trading", "Market manipulation"],
-      answer: [0, 2],
-      wrong: { 1: "Wrongful trading is a director's civil liability in an insolvency, not market abuse." },
-      why: "Market abuse covers insider dealing, unlawful disclosure of inside information and market manipulation.",
-      rev: ['solve', 'fact']
+      answer: 1,
+      wrong: { 0: "Unlawful disclosure of inside information is one of the three kinds of market abuse.", 2: "Market manipulation is one of the three kinds of market abuse." },
+      why: "Wrongful trading is a director's civil liability in an insolvency. Market abuse covers insider dealing, unlawful disclosure of inside information and market manipulation.",
+      rev: []
     },
     {
       id: "h1b-05", o: "h1b", type: "mc", marks: 1, diff: 1,
@@ -796,12 +812,12 @@
     },
     {
       id: "h1c-02", o: "h1c", type: "mc", marks: 1, diff: 1,
-      stem: "Only the proceeds of drug dealing can be the subject of money laundering.\nIs this statement true or false?",
-      options: ["True", "False"],
+      stem: "The proceeds of which crimes can be the subject of money laundering?",
+      options: ["Drug dealing only", "Any crime, tax evasion included", "Crimes involving more than a set sum"],
       answer: 1,
-      wrong: { 0: "The proceeds of any crime, including fraud, theft and tax evasion, can be laundered." },
-      why: "Money laundering covers the proceeds of any criminal conduct, not only drug dealing.",
-      rev: ['solve', 'fact']
+      wrong: { 0: "Money laundering is not limited to drug money.", 2: "There is no minimum amount; small sums are criminal property too." },
+      why: "Money laundering covers the proceeds of any criminal conduct, including fraud, theft and tax evasion.",
+      rev: []
     },
     {
       id: "h1c-03", o: "h1c", type: "mc", marks: 1, diff: 1,
@@ -813,13 +829,17 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "h1c-04", o: "h1c", type: "mr", marks: 1, diff: 2,
-      stem: "Which TWO of the following are offences under anti-money-laundering law?",
-      options: ["Acquiring property known to be criminal property", "Refusing a large cash payment from a customer", "Telling a suspect that a report about them has been made"],
-      answer: [0, 2],
-      wrong: { 1: "Refusing a payment is not an offence; it may be a sensible response to a suspicion." },
-      why: "Acquiring, using or possessing criminal property is a laundering offence, and telling a suspect about a report in a way likely to prejudice an investigation is tipping off.",
-      rev: ['solve', 'fact']
+      id: "h1c-04", o: "h1c", type: "mc", marks: 1, diff: 2,
+      stem: "Which of the following is NOT an offence under anti-money-laundering law?",
+      options: [
+        "Acquiring property known to be criminal property",
+        "Refusing a large cash payment from a customer",
+        "Telling a suspect that a report about them has been made"
+      ],
+      answer: 1,
+      wrong: { 0: "Acquiring, using or possessing criminal property is a laundering offence.", 2: "Telling a suspect about a report in a way likely to prejudice an investigation is tipping off." },
+      why: "Refusing a payment is not an offence; it may be a sensible response to a suspicion. Acquiring criminal property and tipping off are offences.",
+      rev: []
     },
     {
       id: "h1c-05", o: "h1c", type: "mc", marks: 1, diff: 1,
@@ -845,12 +865,16 @@
     },
     {
       id: "h1c-07", o: "h1c", type: "mc", marks: 1, diff: 2,
-      stem: "An accountant who has reported a suspicion of money laundering about a client may then tell the client that the report has been made.\nIs this statement true or false?",
-      options: ["True", "False"],
+      stem: "An accountant has reported a suspicion of money laundering about a client. The client asks whether anything is wrong.\nWhat should the accountant do?",
+      options: [
+        "Tell the client, as a matter of courtesy",
+        "Not reveal the report, as that may be tipping off",
+        "Tell the client, as the report is already made"
+      ],
       answer: 1,
-      wrong: { 0: "Telling the client could prejudice an investigation and be the offence of tipping off." },
+      wrong: { 0: "Courtesy is no defence; revealing the report could prejudice an investigation.", 2: "Once a report is made, revealing it is exactly what tipping off covers." },
       why: "Disclosing that a report has been made, in a way likely to prejudice an investigation, is tipping off. The accountant must not alert the client.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "h1c-08", o: "h1c", type: "mc", marks: 2, diff: 2,
@@ -971,30 +995,38 @@
     },
     {
       id: "h1d-02", o: "h1d", type: "mc", marks: 1, diff: 1,
-      stem: "A firm's anti-money-laundering policies and controls should be approved by its senior management.\nIs this statement true or false?",
-      options: ["True", "False"],
+      stem: "Who should approve a firm's anti-money-laundering policies and controls?",
+      options: ["The firm's senior management", "Each member of staff", "The firm's clients"],
       answer: 0,
-      wrong: { 1: "Senior management is responsible for compliance and approves the policies." },
+      wrong: { 1: "Staff must follow and be trained in the policies, but approval belongs to senior management.", 2: "Clients have no role in approving a firm's controls." },
       why: "Senior management approval shows commitment at the top and makes a named senior person responsible for the firm's compliance.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "h1d-03", o: "h1d", type: "mc", marks: 1, diff: 1,
-      stem: "Once a firm has written its money laundering risk assessment, it never needs to update it.\nIs this statement true or false?",
-      options: ["True", "False"],
+      stem: "When should a firm update its written money laundering risk assessment?",
+      options: [
+        "Never, once it has been written",
+        "Whenever its business or risks change",
+        "Only when a regulator asks it to"
+      ],
       answer: 1,
-      wrong: { 0: "Risks change with new customers, products and countries, so the assessment must be kept up to date." },
+      wrong: { 0: "Risks change with new customers, products and countries, so the assessment must be kept up to date.", 2: "Keeping the assessment current is the firm's own duty, not only a response to the regulator." },
       why: "A risk assessment is reviewed and updated whenever the business or the risks it faces change.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
-      id: "h1d-04", o: "h1d", type: "mr", marks: 1, diff: 1,
-      stem: "Which TWO factors should a firm consider in its money laundering risk assessment?",
-      options: ["The countries its customers are based in", "Its competitors' fee levels", "The products and services it offers"],
-      answer: [0, 2],
-      wrong: { 1: "What competitors charge says nothing about the firm's exposure to laundering." },
-      why: "A risk assessment considers customers, countries, products and services, transactions and delivery channels.",
-      rev: ['solve', 'fact']
+      id: "h1d-04", o: "h1d", type: "mc", marks: 1, diff: 1,
+      stem: "Which of the following is NOT a factor a firm should consider in its money laundering risk assessment?",
+      options: [
+        "The countries its customers are based in",
+        "Its competitors' fee levels",
+        "The products and services it offers"
+      ],
+      answer: 1,
+      wrong: { 0: "Countries are a key risk factor.", 2: "Products and services are a key risk factor." },
+      why: "What competitors charge says nothing about the firm's exposure to laundering. A risk assessment considers customers, countries, products and services, transactions and delivery channels.",
+      rev: []
     },
     {
       id: "h1d-05", o: "h1d", type: "mc", marks: 1, diff: 1,
@@ -1146,12 +1178,16 @@
     },
     {
       id: "h1e-02", o: "h1e", type: "mc", marks: 1, diff: 1,
-      stem: "Customer due diligence is needed only when a business relationship starts.\nIs this statement true or false?",
-      options: ["True", "False"],
+      stem: "When is customer due diligence needed?",
+      options: [
+        "Only when a business relationship starts",
+        "At the start and whenever laundering is suspected",
+        "Only for customers based abroad"
+      ],
       answer: 1,
-      wrong: { 0: "CDD is also needed for large occasional transactions, on suspicion of laundering and on doubts about information held, and the relationship is monitored throughout." },
-      why: "CDD continues through ongoing monitoring, and it is repeated whenever laundering is suspected or the firm doubts identity information it already holds.",
-      rev: ['solve', 'fact']
+      wrong: { 0: "CDD is also needed on suspicion of laundering, on doubts about information held and for some occasional transactions.", 2: "CDD applies to all customers; enhanced checks apply to high-risk ones." },
+      why: "CDD is done when a relationship starts, for occasional transactions above a set amount, whenever laundering is suspected and when the firm doubts information it holds, with ongoing monitoring throughout.",
+      rev: []
     },
     {
       id: "h1e-03", o: "h1e", type: "mc", marks: 1, diff: 1,
@@ -1163,22 +1199,26 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "h1e-04", o: "h1e", type: "mr", marks: 1, diff: 1,
-      stem: "Which TWO of the following are part of customer due diligence?",
-      options: ["Identifying the beneficial owner", "Agreeing the fee with the customer", "Understanding the purpose of the business relationship"],
-      answer: [0, 2],
-      wrong: { 1: "Fees are a commercial matter, not part of CDD." },
-      why: "CDD covers identifying and verifying the customer, identifying the beneficial owner, understanding the purpose and nature of the relationship, and ongoing monitoring.",
-      rev: ['solve', 'fact']
+      id: "h1e-04", o: "h1e", type: "mc", marks: 1, diff: 1,
+      stem: "Which of the following is NOT part of customer due diligence?",
+      options: [
+        "Identifying the beneficial owner",
+        "Agreeing the fee with the customer",
+        "Understanding the purpose of the business relationship"
+      ],
+      answer: 1,
+      wrong: { 0: "Identifying the beneficial owner is part of CDD.", 2: "Understanding the purpose and nature of the relationship is part of CDD." },
+      why: "Fees are a commercial matter. CDD covers identifying and verifying the customer, identifying the beneficial owner, understanding the relationship, and ongoing monitoring.",
+      rev: []
     },
     {
       id: "h1e-05", o: "h1e", type: "mc", marks: 1, diff: 2,
-      stem: "A firm that relies on customer due diligence carried out by another regulated firm remains responsible for any failure in it.\nIs this statement true or false?",
-      options: ["True", "False"],
-      answer: 0,
-      wrong: { 1: "Reliance does not pass on responsibility; the firm that relies is still liable." },
-      why: "A firm may rely on another regulated firm's CDD, but it keeps responsibility for meeting the rules.",
-      rev: ['solve', 'fact']
+      stem: "A firm relies on customer due diligence carried out by another regulated firm, and the checks prove faulty.\nWho remains responsible for meeting the rules?",
+      options: ["Only the firm that did the checks", "The firm that relied on the checks", "The customer"],
+      answer: 1,
+      wrong: { 0: "Reliance does not pass responsibility to the other firm.", 2: "The rules bind the firm, not its customer." },
+      why: "A firm may rely on another regulated firm's CDD, but it keeps responsibility for any failure in it.",
+      rev: []
     },
     {
       id: "h1e-06", o: "h1e", type: "match", marks: 1, diff: 2,
@@ -1321,30 +1361,34 @@
     },
     {
       id: "h1f-02", o: "h1f", type: "mc", marks: 1, diff: 1,
-      stem: "Bribery offences apply only where a public official is involved.\nIs this statement true or false?",
-      options: ["True", "False"],
-      answer: 1,
-      wrong: { 0: "Bribery covers private business as well as public functions." },
-      why: "Bribery covers public functions and private business activity alike, such as a payment to another company's buyer.",
-      rev: ['solve', 'fact']
+      stem: "To which activities do the bribery offences apply?",
+      options: ["Public functions only", "Private business only", "Both public functions and private business"],
+      answer: 2,
+      wrong: { 0: "Bribery also covers private business, such as a payment to another company's buyer.", 1: "Bribery also covers public functions, such as those of officials." },
+      why: "The Bribery Act 2010 covers public functions and private business activity alike.",
+      rev: []
     },
     {
       id: "h1f-03", o: "h1f", type: "mc", marks: 1, diff: 2,
-      stem: "A company can be liable for failing to prevent bribery even if its directors did not know of the bribe.\nIs this statement true or false?",
-      options: ["True", "False"],
-      answer: 0,
-      wrong: { 1: "The corporate offence needs no knowledge; the only defence is adequate procedures." },
-      why: "A commercial organisation is liable when an associated person bribes to win or keep business for it, unless it had adequate procedures to prevent bribery.",
-      rev: ['solve', 'fact']
+      stem: "When can a company be liable for failing to prevent a bribe paid by its agent?",
+      options: [
+        "Only if its directors knew of the bribe",
+        "Without knowledge, unless it had adequate procedures",
+        "Only if the bribe came out of the company's own funds"
+      ],
+      answer: 1,
+      wrong: { 0: "The corporate offence needs no knowledge by the directors.", 2: "Whose money paid the bribe does not matter." },
+      why: "Under the Bribery Act 2010 s.7, a commercial organisation is liable when an associated person bribes to win or keep business for it, unless it had adequate procedures to prevent bribery.",
+      rev: []
     },
     {
-      id: "h1f-04", o: "h1f", type: "mr", marks: 1, diff: 1,
-      stem: "Which TWO of the following can be an advantage for the purposes of bribery?",
+      id: "h1f-04", o: "h1f", type: "mc", marks: 1, diff: 1,
+      stem: "Which of the following is NOT an advantage for the purposes of bribery?",
       options: ["A cash payment", "A copy of a published price list", "A free luxury holiday"],
-      answer: [0, 2],
-      wrong: { 1: "A published price list, available to all, gives no advantage." },
-      why: "An advantage may be financial or of any other kind: money, gifts, trips, jobs or favours.",
-      rev: ['solve', 'fact']
+      answer: 1,
+      wrong: { 0: "Cash is a financial advantage.", 2: "A free holiday is an advantage of another kind." },
+      why: "A published price list, available to all, gives no advantage. An advantage may be financial or of any other kind: money, gifts, trips, jobs or favours.",
+      rev: []
     },
     {
       id: "h1f-05", o: "h1f", type: "mc", marks: 1, diff: 1,
@@ -1496,30 +1540,34 @@
     },
     {
       id: "h1g-02", o: "h1g", type: "mc", marks: 1, diff: 1,
-      stem: "Tax evasion is a criminal offence.\nIs this statement true or false?",
-      options: ["True", "False"],
+      stem: "Which of the following is a criminal offence?",
+      options: ["Tax evasion", "Tax avoidance", "Tax planning"],
       answer: 0,
-      wrong: { 1: "Illegally escaping tax that is due, by hiding income or giving false information, is a crime." },
+      wrong: { 1: "Avoidance uses the law to reduce tax; it is not a crime, though it may be challenged.", 2: "Arranging affairs lawfully to pay less tax is not a crime." },
       why: "Tax evasion is dishonestly escaping tax that is due, and it is a crime. Tax avoidance, within the law, is not.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "h1g-03", o: "h1g", type: "mc", marks: 1, diff: 2,
-      stem: "The corporate offence of failing to prevent the facilitation of tax evasion applies to relevant bodies. A sole trader is a relevant body.\nIs this statement true or false?",
-      options: ["True", "False"],
-      answer: 1,
-      wrong: { 0: "A relevant body is an organisation, such as a company or partnership; a sole trader is an individual." },
-      why: "Relevant bodies are organisations: companies and partnerships. A sole trader is an individual, who is liable for their own offence if they help another evade tax.",
-      rev: ['solve', 'fact']
+      stem: "Which of the following is NOT a relevant body for the offence of failing to prevent the facilitation of tax evasion?",
+      options: ["A limited company", "A partnership", "A sole trader"],
+      answer: 2,
+      wrong: { 0: "A company is a relevant body.", 1: "A partnership is a relevant body." },
+      why: "Relevant bodies under the Criminal Finances Act 2017 are organisations: companies and partnerships. A sole trader is an individual, liable for their own offence if they help another evade tax.",
+      rev: []
     },
     {
-      id: "h1g-04", o: "h1g", type: "mr", marks: 1, diff: 1,
-      stem: "Which TWO of the following are offences an officer can commit in connection with a winding up?",
-      options: ["Concealing company property from the liquidator", "Submitting a genuine claim as a creditor", "Falsifying the company's books"],
-      answer: [0, 2],
-      wrong: { 1: "Making a genuine claim in the liquidation is lawful." },
+      id: "h1g-04", o: "h1g", type: "mc", marks: 1, diff: 1,
+      stem: "Which of the following is an offence an officer can commit in connection with a winding up?",
+      options: [
+        "Concealing company property from the liquidator",
+        "Submitting a genuine claim as a creditor",
+        "Voting at a meeting of creditors"
+      ],
+      answer: 0,
+      wrong: { 1: "Making a genuine claim in the liquidation is lawful.", 2: "Voting as a creditor is a lawful right." },
       why: "Officers commit offences by concealing or removing company property, or by destroying or falsifying the books, in or before a winding up.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "h1g-05", o: "h1g", type: "mc", marks: 1, diff: 1,
@@ -1549,8 +1597,8 @@
       options: ["Individuals only", "Government departments only", "Companies and partnerships"],
       answer: 2,
       wrong: { 0: "Individuals are liable for their own offences; the failure-to-prevent offences target organisations.", 1: "The offences are aimed at businesses, not only the state." },
-      why: "The failure-to-prevent offences apply to relevant bodies: incorporated bodies, such as companies, and partnerships.",
-      rev: ['solve', 'fact']
+      why: "Both offences apply to relevant bodies: companies and partnerships. Failing to prevent fraud (Economic Crime and Corporate Transparency Act 2023) applies only to large ones.",
+      rev: []
     },
     {
       id: "h1g-08", o: "h1g", type: "mc", marks: 2, diff: 3,
@@ -1671,30 +1719,34 @@
     },
     {
       id: "h1h-02", o: "h1h", type: "mc", marks: 1, diff: 1,
-      stem: "Wrongful trading is a criminal offence.\nIs this statement true or false?",
-      options: ["True", "False"],
+      stem: "What kind of liability does wrongful trading give rise to?",
+      options: ["Criminal only", "Civil only", "Both civil and criminal"],
       answer: 1,
-      wrong: { 0: "Wrongful trading gives only civil liability; fraudulent trading is the one that is also a crime." },
-      why: "Wrongful trading leads to a civil order to contribute to the company's assets. Fraudulent trading is both civil and criminal.",
-      rev: ['solve', 'fact']
+      wrong: { 0: "Wrongful trading is not a crime.", 2: "Fraudulent trading is both civil and criminal; wrongful trading is civil only." },
+      why: "Wrongful trading (Insolvency Act 1986 s.214) leads to a civil order to contribute to the company's assets. Fraudulent trading is both civil and criminal.",
+      rev: []
     },
     {
       id: "h1h-03", o: "h1h", type: "mc", marks: 1, diff: 2,
-      stem: "A person who is not a director can be liable for fraudulent trading.\nIs this statement true or false?",
-      options: ["True", "False"],
-      answer: 0,
-      wrong: { 1: "Any person knowingly a party to the fraudulent trading can be liable, not only directors." },
+      stem: "Who can be liable for fraudulent trading?",
+      options: ["Directors only", "Any person knowingly a party to it", "Shadow directors only"],
+      answer: 1,
+      wrong: { 0: "Liability is not limited to directors.", 2: "Shadow directors can be liable, but so can anyone else knowingly a party." },
       why: "Liability for fraudulent trading extends to anyone knowingly a party to it, such as a manager or an outside lender.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
-      id: "h1h-04", o: "h1h", type: "mr", marks: 1, diff: 2,
-      stem: "Which TWO of the following are true of wrongful trading?",
-      options: ["It requires proof of dishonesty", "It applies to directors, including shadow directors", "It is judged by what a director ought to have concluded"],
-      answer: [1, 2],
-      wrong: { 0: "Dishonesty is needed for fraudulent trading, not wrongful trading." },
-      why: "Wrongful trading applies to directors and shadow directors who knew or ought to have concluded that insolvent liquidation could not reasonably be avoided.",
-      rev: ['solve', 'fact']
+      id: "h1h-04", o: "h1h", type: "mc", marks: 1, diff: 2,
+      stem: "Which of the following is NOT true of wrongful trading?",
+      options: [
+        "It requires proof of dishonesty",
+        "It applies to directors, including shadow directors",
+        "It is judged by what a director ought to have concluded"
+      ],
+      answer: 0,
+      wrong: { 1: "Wrongful trading applies to directors, shadow directors included.", 2: "It is judged by what the director knew or ought to have concluded." },
+      why: "Dishonesty is needed for fraudulent trading, not wrongful trading, which applies to directors who knew or ought to have concluded that insolvent liquidation could not reasonably be avoided.",
+      rev: []
     },
     {
       id: "h1h-05", o: "h1h", type: "mc", marks: 1, diff: 2,
@@ -1834,6 +1886,166 @@
       wrong: { 1: "Wrongful trading is civil; prison is not available for it.", 3: "Contributions go to the company's assets for all creditors." },
       why: "The court can order the director to contribute to the company's assets, and a director who has traded wrongfully may also be disqualified.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "h1a-16", o: "h1a", type: "mc", marks: 1, diff: 1,
+      stem: "In the UK, insider dealing is a criminal offence under the ________.\nWhich words correctly complete this sentence?",
+      options: ["Criminal Justice Act 1993", "Proceeds of Crime Act 2002", "Bribery Act 2010"],
+      answer: 0,
+      wrong: { 1: "The Proceeds of Crime Act 2002 sets the money laundering offences.", 2: "The Bribery Act 2010 sets the bribery offences." },
+      why: "Part V of the Criminal Justice Act 1993 (s.52) makes dealing, encouraging another to deal and disclosing inside information offences.",
+      rev: []
+    },
+    {
+      id: "h1b-16", o: "h1b", type: "mc", marks: 1, diff: 1,
+      stem: "In the UK, the civil market abuse regime is enforced by ________.\nWhich words correctly complete this sentence?",
+      options: ["the Financial Conduct Authority", "the Registrar of Companies", "the National Crime Agency"],
+      answer: 0,
+      wrong: { 1: "The Registrar keeps the register of companies and does not police markets.", 2: "The NCA receives suspicious activity reports about money laundering." },
+      why: "The FCA enforces the UK Market Abuse Regulation and can fine, censure publicly, seek injunctions and order restitution.",
+      rev: []
+    },
+    {
+      id: "h1c-16", o: "h1c", type: "mc", marks: 2, diff: 2,
+      stem: "Which of the following is NOT one of the principal money laundering offences in the Proceeds of Crime Act 2002, ss.327-329?",
+      options: [
+        "Concealing, converting or transferring criminal property",
+        "Entering into an arrangement that helps another keep criminal property",
+        "Acquiring, using or possessing criminal property",
+        "Making an authorised disclosure before dealing with the property"
+      ],
+      answer: 3,
+      wrong: { 0: "Concealing, converting or transferring criminal property is the s.327 offence.", 1: "Entering into such an arrangement is the s.328 offence.", 2: "Acquiring, using or possessing criminal property is the s.329 offence." },
+      why: "An authorised disclosure, made before the act, is a defence to the principal offences, not an offence. The three principal offences are in ss.327, 328 and 329.",
+      rev: []
+    },
+    {
+      id: "h1c-17", o: "h1c", type: "mc", marks: 2, diff: 2,
+      stem: "Consider these statements about money laundering law in the UK:\n1. A person in the regulated sector commits an offence by failing to disclose a suspicion of laundering.\n2. Tipping off is an offence only if the suspect then moves the money.\n3. The proceeds of tax evasion can be criminal property.\nWhich statements are correct?",
+      options: ["1 and 2 only", "1 and 3 only", "2 and 3 only", "1, 2 and 3"],
+      answer: 1,
+      wrong: { 0: "Statement 2 is wrong: tipping off needs only a disclosure likely to prejudice an investigation.", 2: "Statement 2 is wrong, and statement 1 is correct.", 3: "Statement 2 is wrong, so not all three are correct." },
+      why: "Failure to disclose (s.330) is an offence in the regulated sector, and any crime, tax evasion included, produces criminal property. Tipping off (s.333A) is complete once the disclosure is likely to prejudice an investigation.",
+      rev: []
+    },
+    {
+      id: "h1d-16", o: "h1d", type: "mc", marks: 1, diff: 1,
+      stem: "In the UK, a nominated officer who decides that a suspicion should be reported sends a suspicious activity report to ________.\nWhich words correctly complete this sentence?",
+      options: ["the Registrar of Companies", "the National Crime Agency", "the Secretary of State"],
+      answer: 1,
+      wrong: { 0: "The Registrar keeps the register of companies and does not receive suspicion reports.", 2: "Reports go to the UK's financial intelligence unit, not to a minister." },
+      why: "The National Crime Agency houses the UK Financial Intelligence Unit, which receives and analyses suspicious activity reports.",
+      rev: []
+    },
+    {
+      id: "h1e-16", o: "h1e", type: "mc", marks: 2, diff: 2,
+      stem: "Under the Money Laundering Regulations 2017, which of the following is NOT required of an accountancy firm?",
+      options: [
+        "A written risk assessment of its money laundering risks",
+        "Customer due diligence before a business relationship starts",
+        "Keeping CDD records for five years after the relationship ends",
+        "Reporting every client's cash payment to the NCA"
+      ],
+      answer: 3,
+      wrong: { 0: "A written, up-to-date risk assessment is required.", 1: "CDD must be carried out when a business relationship is established.", 2: "CDD records must be kept for five years after the relationship ends." },
+      why: "Reports are made when there is knowledge or suspicion of laundering, not for every cash payment. The Regulations require a risk assessment, CDD and record keeping.",
+      rev: []
+    },
+    {
+      id: "h1f-16", o: "h1f", type: "mc", marks: 1, diff: 2,
+      stem: "A commercial organisation's offence of failing to prevent bribery is in section ________ of the Bribery Act 2010.\nWhich number correctly completes this sentence?",
+      options: ["1", "6", "7"],
+      answer: 2,
+      wrong: { 0: "Section 1 is the offence of bribing another person.", 1: "Section 6 is the offence of bribing a foreign public official." },
+      why: "Section 7 makes a commercial organisation liable when an associated person bribes to obtain or keep business for it, subject to the adequate procedures defence.",
+      rev: []
+    },
+    {
+      id: "h1f-17", o: "h1f", type: "match", marks: 2, diff: 2,
+      stem: "Under the Bribery Act 2010, which offence may each person commit?",
+      rows: [
+        "Imogen offers a customer's buyer a holiday to place an order",
+        "Dmitri, a buyer, asks a supplier for cash to renew its contract",
+        "Lucia, a manager, accepts a car meant to make her favour a bidder",
+        "Ansel promises a job to an inspector's son to pass a site"
+      ],
+      cols: ["Bribing another (s.1)", "Being bribed (s.2)"],
+      answer: [0, 1, 1, 0],
+      why: "Offering or promising an advantage to bring about improper performance is bribing (s.1). Requesting or accepting one is being bribed (s.2), whether or not anything is then done.",
+      rev: []
+    },
+    {
+      id: "h1f-18", o: "h1f", type: "mc", marks: 2, diff: 2,
+      stem: "What is the maximum term of imprisonment for an individual convicted on indictment of bribing another person under the Bribery Act 2010?",
+      options: ["Two years", "Seven years", "Ten years", "Fourteen years"],
+      answer: 2,
+      wrong: { 0: "Two years is the maximum for tipping off, not for bribery.", 1: "Seven years understates the Act's maximum.", 3: "Fourteen years is the maximum for the principal money laundering offences, not for bribery." },
+      why: "Under the Bribery Act 2010 s.11, an individual convicted on indictment faces up to ten years' imprisonment, an unlimited fine or both. An organisation faces an unlimited fine.",
+      rev: []
+    },
+    {
+      id: "h1g-16", o: "h1g", type: "mc", marks: 1, diff: 1,
+      stem: "The offence of failing to prevent fraud in the Economic Crime and Corporate Transparency Act 2023 applies only to ________ organisations.\nWhich word correctly completes this sentence?",
+      options: ["listed", "large", "regulated"],
+      answer: 1,
+      wrong: { 0: "A listing is not the test; private companies can be caught.", 2: "Being regulated is not the test; the Act uses a size test." },
+      why: "The offence applies to large organisations: those meeting two of the three tests of more than 250 employees, more than £36m turnover and more than £18m total assets.",
+      rev: []
+    },
+    {
+      id: "h1g-17", o: "h1g", type: "mc", marks: 2, diff: 3,
+      stem: "For the offence of failing to prevent fraud, an organisation is large if it met at least two of three conditions in the previous financial year.\nWhich set states those conditions?",
+      options: [
+        "Over 250 employees; turnover over £36m; total assets over £18m",
+        "Over 50 employees; turnover over £10.2m; total assets over £5.1m",
+        "Over 250 employees; turnover over £18m; total assets over £36m",
+        "Over 500 employees; turnover over £500m; total assets over £100m"
+      ],
+      answer: 0,
+      wrong: { 1: "These are the old small-company limits in company law, not the 2023 Act's test.", 2: "The turnover and total assets figures are the wrong way round.", 3: "These figures are far too high; the Act catches much smaller organisations." },
+      why: "Under the Economic Crime and Corporate Transparency Act 2023, a large organisation meets two or more of: more than 250 employees, more than £36m turnover and more than £18m total assets.",
+      rev: []
+    },
+    {
+      id: "h1g-18", o: "h1g", type: "match", marks: 2, diff: 3,
+      stem: "Spindlewood Retail Ltd had 310 employees, turnover of £30m and total assets of £20m last year. A sales manager, acting for it, lies to customers to boost its sales. Spindlewood has no fraud prevention procedures.\nIs each statement correct?",
+      rows: [
+        "Spindlewood is a large organisation for the failure-to-prevent-fraud offence",
+        "Spindlewood can be liable only if a director knew of the fraud",
+        "Reasonable fraud prevention procedures would have been a defence",
+        "The offence would also cover a fraud aimed against Spindlewood itself"
+      ],
+      cols: ["Yes", "No"],
+      answer: [0, 1, 0, 1],
+      why: "Spindlewood meets two tests (over 250 employees, over £18m assets), so it is large. No knowledge is needed; reasonable procedures are the defence. The offence covers fraud meant to benefit the body, not fraud against it.",
+      rev: []
+    },
+    {
+      id: "h1h-16", o: "h1h", type: "mc", marks: 1, diff: 2,
+      stem: "Wrongful trading is dealt with in section ________ of the Insolvency Act 1986.\nWhich number correctly completes this sentence?",
+      options: ["213", "214", "122"],
+      answer: 1,
+      wrong: { 0: "Section 213 deals with fraudulent trading.", 2: "Section 122 sets the grounds for compulsory winding up." },
+      why: "Section 214 lets the court order a director to contribute where they knew or ought to have concluded that insolvent liquidation could not reasonably be avoided.",
+      rev: []
+    },
+    {
+      id: "h1h-17", o: "h1h", type: "mc", marks: 2, diff: 2,
+      stem: "Consider these statements:\n1. Under the Insolvency Act 1986 s.213, only directors can be ordered to contribute for fraudulent trading.\n2. Under s.214, a director has a defence if they took every step to minimise the potential loss to creditors.\n3. Fraudulent trading is also a crime under the Companies Act 2006, whether or not the company is wound up.\nWhich statements are correct?",
+      options: ["1 and 2 only", "1 and 3 only", "2 and 3 only", "1, 2 and 3"],
+      answer: 2,
+      wrong: { 0: "Statement 1 is wrong: s.213 reaches anyone knowingly a party.", 1: "Statement 1 is wrong, and statement 2 is correct.", 3: "Statement 1 is wrong, so not all three are correct." },
+      why: "Section 213 covers any person knowingly a party to the fraud. The every-step defence belongs to s.214. Companies Act 2006 s.993 makes fraudulent trading a crime in or outside a winding up.",
+      rev: []
+    },
+    {
+      id: "h1h-18", o: "h1h", type: "match", marks: 2, diff: 2,
+      stem: "Match each provision to what it deals with.",
+      rows: ["Insolvency Act 1986 s.213", "Insolvency Act 1986 s.214", "Companies Act 2006 s.993"],
+      cols: ["Wrongful trading", "The crime of fraudulent trading", "Civil liability for fraudulent trading"],
+      answer: [2, 0, 1],
+      why: "Section 213 lets the liquidator seek a contribution for fraudulent trading; s.214 covers wrongful trading; s.993 of the Companies Act 2006 makes fraudulent trading a criminal offence.",
+      rev: []
     }
   ],
   mtq: [
@@ -1886,6 +2098,56 @@
         }
       ],
       rev: ['solve', 'fact']
+    },
+    {
+      id: "mtq-h1-02", area: "h", o: ["h1f", "h1g"],
+      scenario: "Corvane Systems Ltd, a UK company, had 280 employees, turnover of £40m and total assets of £15m last year. Idris Fenwick, a sales agent working for Corvane, paid £20,000 to a procurement manager at a private customer company to win a contract for Corvane. Separately, Mara Ellison, a sales director, told customers that a Corvane product held a safety certificate it did not have, to increase Corvane's sales. Corvane's board knew of neither act, and Corvane had no procedures against bribery or fraud.",
+      items: [
+        {
+          id: "mtq-h1-02-1", type: "match", marks: 2, diff: 3,
+          stem: "For the offence of failing to prevent fraud under the Economic Crime and Corporate Transparency Act 2023, is each statement correct?",
+          rows: [
+            "Corvane is a large organisation",
+            "Corvane would be outside the offence if its turnover had been £30m",
+            "Corvane can be liable only if its board ordered Mara's statements",
+            "Mara's fraud must have been meant to benefit Corvane or its clients"
+          ],
+          cols: ["Yes", "No"],
+          answer: [0, 0, 1, 0],
+          why: "Corvane meets two tests (over 250 employees, over £36m turnover). With £30m turnover it would meet only one. No board knowledge is needed, and the fraud must be meant to benefit the body or its clients.",
+          rev: []
+        },
+        {
+          id: "mtq-h1-02-2", type: "mc", marks: 2, diff: 2,
+          stem: "Which offence under the Bribery Act 2010 may Corvane itself have committed because of Idris's payment?",
+          options: [
+            "Section 1, bribing another person",
+            "Section 2, being bribed",
+            "Section 7, failing to prevent bribery",
+            "Section 6, bribing a foreign public official"
+          ],
+          answer: 2,
+          wrong: { 0: "Idris made the payment; Corvane's own liability for an agent's bribe is under s.7.", 1: "Being bribed is the offence of the person who receives the advantage.", 3: "The procurement manager works for a private company, not a foreign state." },
+          why: "Idris is an associated person who bribed to obtain business for Corvane, so Corvane may be liable under s.7 unless it had adequate procedures, which it did not.",
+          rev: []
+        },
+        {
+          id: "mtq-h1-02-3", type: "mr", marks: 2, diff: 2,
+          stem: "Which TWO of the following statements are correct?",
+          options: [
+            "Adequate procedures to prevent bribery would have given Corvane a defence",
+            "Corvane can be liable for the bribe only if a director approved it",
+            "The procurement manager may commit an offence under the Bribery Act 2010 s.2",
+            "The payment is outside the Act because the customer is a private company",
+            "Corvane faces up to ten years' imprisonment for the bribery offence"
+          ],
+          answer: [0, 2],
+          wrong: { 1: "The s.7 offence needs no knowledge or approval by the directors.", 3: "The Act covers private business as well as public functions.", 4: "A company cannot be imprisoned; it faces an unlimited fine." },
+          why: "The only defence to s.7 is adequate procedures. Accepting an advantage to perform a function improperly is being bribed under s.2.",
+          rev: []
+        }
+      ],
+      rev: []
     }
   ]
 };
