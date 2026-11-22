@@ -2047,7 +2047,7 @@
           cols: ["Yes", "No"],
           answer: [0, 1, 1, 0, 1, 1, 1, 0],
           why: "Depreciation is non-cash, and an unpaid purchase is no cash flow yet. IAS 7 allows interest paid in operating or financing, and dividends paid in financing or operating (lowering that total). Both methods reach the same cash generated from operations. Tax paid is deducted, not the charge added back. A bonus issue moves no cash; such an overdraft is a cash equivalent.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-g5-01-4", type: "mc", marks: 2, diff: 2,
@@ -2061,10 +2061,10 @@
             "The whole cash received, $500,000, is shown as proceeds from sale under investing activities."
           ],
           why: "Under the indirect method a gain on disposal is reversed out of profit, and the full proceeds go in investing activities, so the sale is counted once, as cash received.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         }
       ],
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "mtq-g5-02", area: "g", o: ["g5c", "g5d", "g5f", "g5g"],
@@ -2145,10 +2145,10 @@
           cols: ["Yes", "No"],
           answer: [1, 1, 0, 0, 0, 1, 1, 1],
           why: "Bonus issues and revaluations move no cash, and the revaluation never passed through profit. IAS 7 lets dividends paid be operating or financing and interest paid operating or financing. More payables keep cash in the business, while more receivables tie it up. Issuing loan notes is financing, whatever the money is spent on.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         }
       ],
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "mtq-g5-03", area: "g", o: ["g5c", "g5d", "g5f"],
@@ -2240,7 +2240,7 @@
             "In operating activities the gain of 30 is deducted; the 310 received is an investing inflow."
           ],
           why: "The result on disposal is the price less the carrying amount, so each extra dollar of proceeds is an extra dollar of profit. The indirect method then deducts a gain (or adds back a loss), so only investing activities hold the cash from the sale.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-g5-03-4", type: "match", marks: 3, diff: 2,
@@ -2256,10 +2256,10 @@
           cols: ["Yes", "No"],
           answer: [1, 1, 0, 0, 1, 1],
           why: "Only transactions that move money in or out of the bank change cash: collecting from a customer and paying a dividend do. Depreciation, a bonus issue and a revaluation are entries with no cash, and a credit purchase moves no cash until it is paid.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         }
       ],
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "mtq-g5-04", area: "g", o: ["g5a", "g5d", "g5f", "g5g"],
@@ -2336,7 +2336,7 @@
             "The $300,000 borrowed is shown as proceeds from a loan under financing activities."
           ],
           why: "IAS 7 includes in cash and cash equivalents only an overdraft repayable on demand that forms part of the entity's cash management. Other bank borrowing is a financing cash flow when it is taken out.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-g5-04-3", type: "match", marks: 3, diff: 2,
@@ -2352,10 +2352,10 @@
           cols: ["Yes", "No"],
           answer: [0, 1, 0, 0, 1, 0],
           why: "More inventory ties up cash, and higher accruals would keep cash longer. The investing inflow is the proceeds of 170, not the gain. IAS 7 lets dividends paid be operating or financing. Depreciation moves no cash. Borrowing brings in cash but is not income, so profit is unchanged.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         }
       ],
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "mtq-g5-05", area: "g", o: ["g5a", "g5c", "g5d", "g5f", "g5g"],
@@ -2461,10 +2461,10 @@
             "The revaluation went to the revaluation surplus: it changed neither profit nor cash."
           ],
           why: "Profit and cash differ because of timing (working capital), capital spending, financing flows and non-cash items in profit. A revaluation surplus is outside profit and moves no cash, so it explains none of the gap.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         }
       ],
-      rev: ['fact']
+      rev: ['solve', 'fact']
     }
   ]
 };

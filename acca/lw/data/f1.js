@@ -402,9 +402,9 @@
     {
       id: "f1a-03", o: "f1a", type: "mc", marks: 1, diff: 1,
       stem: "When directors make a contract on behalf of the company within their authority, who is party to it?",
-      options: ["The directors personally", "The company", "The members"],
-      answer: 1,
-      wrong: { 0: "Acting as agents within their authority, directors bind the company, not themselves.", 2: "Directors are agents of the company, not of the members." },
+      options: ["The company", "The directors personally", "The members"],
+      answer: 0,
+      wrong: { 1: "Acting as agents within their authority, directors bind the company, not themselves.", 2: "Directors are agents of the company, not of the members." },
       why: "Directors act as agents of the company. An agent acting within authority creates a contract between the principal, here the company, and the third party.",
       rev: []
     },
@@ -421,12 +421,12 @@
       id: "f1a-05", o: "f1a", type: "mc", marks: 1, diff: 2,
       stem: "Which of the following is NOT a way in which members can control a board that has full management powers under the articles?",
       options: [
-        "Removing directors by ordinary resolution",
         "Overruling any board decision by ordinary resolution",
+        "Removing directors by ordinary resolution",
         "Changing the articles by special resolution"
       ],
-      answer: 1,
-      wrong: { 0: "Members may remove any director by ordinary resolution.", 2: "Members may change the articles, and so the board's powers, by special resolution." },
+      answer: 0,
+      wrong: { 1: "Members may remove any director by ordinary resolution.", 2: "Members may change the articles, and so the board's powers, by special resolution." },
       why: "Where the articles give management to the board, an ordinary resolution cannot override its decisions. The members' control lies in removing directors and changing the articles.",
       rev: []
     },
@@ -600,12 +600,12 @@
       id: "f1b-05", o: "f1b", type: "mc", marks: 1, diff: 2,
       stem: "Which of the following is NOT a typical feature of an executive director?",
       options: [
-        "A management job in the business",
         "No day-to-day role in the company",
+        "A management job in the business",
         "A service contract with the company"
       ],
-      answer: 1,
-      wrong: { 0: "An executive director holds a management job, such as finance director.", 2: "An executive director is usually employed under a service contract." },
+      answer: 0,
+      wrong: { 1: "An executive director holds a management job, such as finance director.", 2: "An executive director is usually employed under a service contract." },
       why: "Having no day-to-day role describes a non-executive director. An executive works in the business, usually under a service contract.",
       rev: []
     },

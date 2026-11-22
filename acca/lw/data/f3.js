@@ -112,7 +112,7 @@
         { h: "If the directors fail", t: "The members who made the request may **call the meeting themselves**. The company must repay their **reasonable expenses** and may recover them from the directors at fault." },
         { h: "The court", t: "If it is **impracticable** to call or hold a meeting in the normal way, the court may order one and set how it is run, even with a **quorum of one** (**Re El Sombrero Ltd**, 1958)." },
         { h: "Others", t: "A public company's directors must call a meeting if its **net assets fall to half or less** of its called-up share capital. A resigning **auditor** may require a meeting to explain the reasons." },
-        { h: "Length of notice", t: "At least **14 clear days** for a general meeting; **21 clear days** for a public company's AGM (**s.307**). The notice gives the date, time and place, the general nature of the business and the right to appoint a proxy." },
+        { h: "Length of notice", t: "At least **14 clear days** for a general meeting; **21 clear days** for a public company's AGM (**s.307**). The notice gives the date, time, place, the general nature of the business and the right to appoint a proxy." },
         { h: "Short notice", t: "A general meeting may be held at shorter notice if members holding **90%** of the voting shares agree (**95%** in a public company). A public company's AGM needs **all** members entitled to vote (s.337)." }
       ],
       visual: {
@@ -221,11 +221,11 @@
       stem: "When must a private company hold an annual general meeting?",
       options: [
         "Every year, within six months of its year end",
-        "Only if its articles require one",
-        "Only if it has more than 50 members"
+        "Only if it has more than 50 members",
+        "Only if its articles require one"
       ],
-      answer: 1,
-      wrong: { 0: "The six-month rule applies to public companies only.", 2: "The number of members does not decide it." },
+      answer: 2,
+      wrong: { 0: "The six-month rule applies to public companies only.", 1: "The number of members does not decide it." },
       why: "A private company has no legal duty to hold an AGM. It must hold one only if its articles require it, and it can take most decisions by written resolution.",
       rev: []
     },
@@ -242,12 +242,12 @@
       id: "f3a-04", o: "f3a", type: "mc", marks: 1, diff: 1,
       stem: "Which of the following is usually dealt with at a public company's AGM?",
       options: [
-        "Appointing or re-appointing the auditor",
+        "Setting the pay of junior staff",
         "Approving each week's spending by the managers",
-        "Setting the pay of junior staff"
+        "Appointing or re-appointing the auditor"
       ],
-      answer: 0,
-      wrong: { 1: "Day-to-day spending is management, which belongs to the board.", 2: "Staff pay is a management matter for the board and its executives." },
+      answer: 2,
+      wrong: { 0: "Staff pay is a management matter for the board and its executives.", 1: "Day-to-day spending is management, which belongs to the board." },
       why: "The AGM is where the members receive the accounts and reports and appoint the auditor. Running the business is left to the directors.",
       rev: []
     },
@@ -399,9 +399,9 @@
     {
       id: "f3b-03", o: "f3b", type: "mc", marks: 1, diff: 1,
       stem: "Which companies may pass a members' written resolution instead of holding a meeting?",
-      options: ["Private companies only", "Public companies only", "Any company"],
-      answer: 0,
-      wrong: { 1: "Public companies must hold meetings; the written procedure is not open to them.", 2: "The written resolution procedure is limited to private companies." },
+      options: ["Any company", "Public companies only", "Private companies only"],
+      answer: 2,
+      wrong: { 0: "The written resolution procedure is limited to private companies.", 1: "Public companies must hold meetings; the written procedure is not open to them." },
       why: "Only a private company may pass members' resolutions in writing. A public company must hold a meeting.",
       rev: []
     },

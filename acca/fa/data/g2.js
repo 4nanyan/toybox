@@ -1105,10 +1105,10 @@
           cols: ["Yes", "No"],
           answer: [0, 1, 0, 1, 0, 1, 0, 0],
           why: "Last year's under-provision is added to the income tax expense, so it reduces profit, though it is not an operating expense. So do the increase in the allowance, the interest owed, depreciation and the written-off debt. A dividend is a distribution taken from retained earnings, the insurance for next year is a prepayment, and only the change in the allowance, not its balance, is charged.",
-          rev: ["fact"]
+          rev: ['solve', 'fact']
         }
       ],
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     }
   ]
 };

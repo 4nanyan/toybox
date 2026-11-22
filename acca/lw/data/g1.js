@@ -386,9 +386,9 @@
     {
       id: "g1a-03", o: "g1a", type: "mc", marks: 1, diff: 1,
       stem: "In a members' voluntary liquidation, who appoints the liquidator?",
-      options: ["The creditors", "The members", "The court"],
-      answer: 1,
-      wrong: { 0: "The creditors choose the liquidator in a creditors' voluntary liquidation; in an MVL they expect to be paid in full and have no say.", 2: "The court is involved only in a compulsory liquidation." },
+      options: ["The creditors", "The court", "The members"],
+      answer: 2,
+      wrong: { 0: "The creditors choose the liquidator in a creditors' voluntary liquidation; in an MVL they expect to be paid in full and have no say.", 1: "The court is involved only in a compulsory liquidation." },
       why: "Because the company is solvent, the members control an MVL and appoint the liquidator.",
       rev: []
     },
@@ -406,11 +406,11 @@
       stem: "Which of the following is NOT part of a declaration of solvency?",
       options: [
         "A statement that the debts will be paid in full within a stated period",
-        "A list of the home addresses of every member",
-        "A statement of the company's assets and liabilities"
+        "A statement of the company's assets and liabilities",
+        "A list of the home addresses of every member"
       ],
-      answer: 1,
-      wrong: { 0: "The statement that the debts will be paid in full within no more than 12 months is the heart of the declaration.", 2: "The declaration must include a statement of the company's assets and liabilities." },
+      answer: 2,
+      wrong: { 0: "The statement that the debts will be paid in full within no more than 12 months is the heart of the declaration.", 1: "The declaration must include a statement of the company's assets and liabilities." },
       why: "Members' addresses say nothing about whether the company can pay its debts. After full inquiry, the directors state that the debts will be paid in full within no more than 12 months, with a statement of assets and liabilities.",
       rev: []
     },
@@ -547,11 +547,11 @@
       stem: "Which of the following starts a creditors' voluntary liquidation?",
       options: [
         "A court order on a creditor's petition",
-        "A special resolution of the members",
-        "A decision of the creditors alone"
+        "A decision of the creditors alone",
+        "A special resolution of the members"
       ],
-      answer: 1,
-      wrong: { 0: "A court order on a petition starts a compulsory liquidation; a CVL is voluntary.", 2: "The creditors choose the liquidator, but the decision to wind up is the members' resolution." },
+      answer: 2,
+      wrong: { 0: "A court order on a petition starts a compulsory liquidation; a CVL is voluntary.", 1: "The creditors choose the liquidator, but the decision to wind up is the members' resolution." },
       why: "Like an MVL, a CVL begins when the members pass a special resolution to wind up. Only a compulsory liquidation needs a court order.",
       rev: []
     },
@@ -578,11 +578,11 @@
       stem: "Which of the following is NOT a feature of a creditors' voluntary liquidation?",
       options: [
         "The directors give the creditors a statement of affairs",
-        "The members' nominee is always the liquidator",
-        "The creditors may set up a liquidation committee"
+        "The creditors may set up a liquidation committee",
+        "The members' nominee is always the liquidator"
       ],
-      answer: 1,
-      wrong: { 0: "The directors must give the creditors a statement of the company's affairs.", 2: "The creditors may form a liquidation committee to oversee the liquidator." },
+      answer: 2,
+      wrong: { 0: "The directors must give the creditors a statement of the company's affairs.", 1: "The creditors may form a liquidation committee to oversee the liquidator." },
       why: "If the members and the creditors nominate different liquidators, the creditors' choice normally prevails, so the members' nominee is not always appointed.",
       rev: []
     },
@@ -722,11 +722,11 @@
       stem: "When the court makes a winding-up order, from when is the liquidation treated as having started?",
       options: [
         "The date of the winding-up order",
-        "The date the petition was presented",
-        "The date the Official Receiver takes office"
+        "The date the Official Receiver takes office",
+        "The date the petition was presented"
       ],
-      answer: 1,
-      wrong: { 0: "The start is backdated to the petition, so that assets cannot be moved away while the petition is pending.", 2: "The Official Receiver takes office on the order, but the liquidation counts from the petition." },
+      answer: 2,
+      wrong: { 0: "The start is backdated to the petition, so that assets cannot be moved away while the petition is pending.", 1: "The Official Receiver takes office on the order, but the liquidation counts from the petition." },
       why: "Under the Insolvency Act 1986 s.129, a compulsory liquidation is treated as starting when the petition was presented, not when the order is made.",
       rev: []
     },
@@ -742,9 +742,9 @@
     {
       id: "g1c-04", o: "g1c", type: "mc", marks: 1, diff: 1,
       stem: "Which of the following has NO standing to present a petition for the compulsory liquidation of a company?",
-      options: ["The company itself", "A customer who owes the company money", "A creditor of the company"],
-      answer: 1,
-      wrong: { 0: "The company itself may petition after passing a special resolution.", 2: "A creditor may petition; it is the usual petitioner." },
+      options: ["The company itself", "A creditor of the company", "A customer who owes the company money"],
+      answer: 2,
+      wrong: { 0: "The company itself may petition after passing a special resolution.", 1: "A creditor may petition; it is the usual petitioner." },
       why: "A customer who owes money is a debtor of the company, not a creditor. Under s.124 the company, its directors, its creditors and its contributories may petition.",
       rev: []
     },

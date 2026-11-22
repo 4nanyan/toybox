@@ -684,7 +684,7 @@
           answer: 0,
           wrong: { 1: "This is the marginal costing profit: 2,950 x $60 - $96,000. Absorption costing carries $32 of fixed overhead in each of the 250 benches left in inventory.", 2: "This leaves out the $6,400 (F) fixed overhead volume variance from making 200 benches more than budgeted.", 3: "This treats the volume variance as adverse, though output was 200 benches above budget, so overhead was over-absorbed." },
           why: "Fixed overhead is $96,000 ÷ 3,000 = $32 a bench, so standard profit is $60 - $32 = $28. Budgeted profit 3,000 x $28 = $84,000, less the sales volume profit variance of 50 x $28 = $1,400 (A), plus the volume variance of 200 x $32 = $6,400 (F), gives $89,000. That is $8,000 (250 benches x $32) above the marginal profit of $81,000.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e3-03-3", type: "mc", marks: 2, diff: 2,
@@ -697,7 +697,7 @@
           rev: ['solve', 'fact']
         }
       ],
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "mtq-e3-04", area: "e", o: ["e3a", "e3b"],

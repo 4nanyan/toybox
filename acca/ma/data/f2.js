@@ -2725,7 +2725,7 @@
             "Payables payment period = $480,000 ÷ $4,380,000 x 365 = 40 days."
           ],
           why: "The manager is judged on controllable profit, so apportioned head office costs are left out. RI deducts 12% of capital employed; receivables go over credit sales, inventory and payables over cost of sales.",
-          rev: ["fact"]
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-f2-04-2", type: "match", marks: 3, diff: 3,
@@ -2762,7 +2762,7 @@
           rev: ["solve", "fact"]
         }
       ],
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     }
   ]
 };
