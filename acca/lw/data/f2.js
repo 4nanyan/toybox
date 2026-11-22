@@ -374,11 +374,11 @@
     },
     {
       id: "f2b-05", o: "f2b", type: "mc", marks: 1, diff: 2,
-      stem: "Which of the following is NOT a right of a company's auditor?",
-      options: ["A vote on resolutions at general meetings", "Access to the company's books at all times", "Requiring information and explanations from officers"],
+      stem: "Which of the following is a right of a company's auditor?",
+      options: ["Access to the books at all times", "A vote on resolutions at general meetings", "A seat on the board as a director"],
       answer: 0,
-      wrong: { 1: "An auditor may see the company's books, accounts and vouchers at all times.", 2: "An auditor may require information and explanations from officers and employees." },
-      why: "An auditor may see the books at all times and require information and explanations from officers. It may attend and speak at general meetings on audit matters, but has no vote as auditor.",
+      wrong: { 1: "The auditor may attend and speak at general meetings on audit matters, but has no vote as auditor.", 2: "An auditor must be independent of the company, so it cannot also be one of its directors." },
+      why: "An auditor may see the company's books, accounts and vouchers at all times and require information and explanations from officers and employees.",
       rev: []
     },
     {

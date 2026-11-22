@@ -1196,10 +1196,10 @@
     },
     {
       id: "a3f-04", o: "a3f", type: "mc", marks: 1, diff: 2,
-      stem: "Which of the following is NOT a requirement for the form of an award under the Model Law?",
-      options: ["It is approved by a court before delivery", "It is in writing and signed", "It states its date and the place of arbitration"],
-      answer: 0,
-      wrong: { 1: "An award must be in writing and signed by the arbitrators.", 2: "An award must state its date and the place of arbitration." },
+      stem: "Which of the following is a requirement for the form of an award under the Model Law?",
+      options: ["It is approved by a court first", "It is in writing and signed", "It is read aloud to the parties"],
+      answer: 1,
+      wrong: { 0: "No court approval is needed before an award is delivered.", 2: "A signed copy is delivered to each party; nothing requires the award to be read aloud." },
       why: "An award must be in writing, signed, reasoned unless agreed otherwise, and state its date and place; a signed copy goes to each party. No court approval is needed.",
       rev: []
     },

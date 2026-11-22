@@ -606,11 +606,11 @@
     },
     {
       id: "a2c-04", o: "a2c", type: "mc", marks: 1, diff: 1,
-      stem: "Which of the following is a WTO agreement?",
-      options: ["The CISG, on international sales", "TRIPS, on intellectual property", "Incoterms 2020, on delivery terms"],
+      stem: "Which of the following is NOT a WTO agreement?",
+      options: ["GATS, on trade in services", "The CISG, on sales of goods", "TRIPS, on intellectual property"],
       answer: 1,
-      wrong: { 0: "The CISG is a UN convention prepared by UNCITRAL, not a WTO agreement.", 2: "Incoterms are rules published by the ICC, a private body, not a WTO agreement." },
-      why: "The WTO's main agreements are the GATT (goods), GATS (services) and TRIPS (trade-related aspects of intellectual property).",
+      wrong: { 0: "GATS, the General Agreement on Trade in Services, is one of the WTO's main agreements.", 2: "TRIPS, on trade-related aspects of intellectual property, is one of the WTO's main agreements." },
+      why: "The CISG is a UN convention prepared by UNCITRAL, not a WTO agreement. The WTO's main agreements are the GATT (goods), GATS (services) and TRIPS (trade-related aspects of intellectual property).",
       rev: []
     },
     {
