@@ -1958,7 +1958,7 @@
   ],
   mtq: [
     {
-      id: "mtq-g5-01", area: "g", o: ["g5d", "g5f", "g5g"],
+      id: "mtq-g5-01", area: "g", o: ["g5c", "g5d", "g5f", "g5g"],
       scenario: "Ashcombe Ltd is preparing its statement of cash flows for the year ended 31 December 20X8 by the indirect method. Its statements of financial position are below. Statement of profit or loss for 20X8, in $'000: revenue 6,200; cost of sales (3,900); operating expenses (1,280), which include depreciation of 520 and a loss on disposal of 40; finance costs (70); profit before tax 950; income tax (250); profit for the year 700. Notes: (1) plant with a carrying amount of 220 was sold during the year; there were no revaluations; (2) all shares issued in the year were issued for cash; (3) dividends were paid in cash, and nothing else passed through retained earnings; (4) Ashcombe shows interest paid under operating activities and dividends paid under financing activities, choices IAS 7 allows.",
       table: {
         caption: "Ashcombe Ltd: statements of financial position at 31 December",
@@ -1991,8 +1991,8 @@
             { t: "(Increase)/decrease in trade receivables", gap: { value: -125, dp: 0, signed: true } },
             { t: "Increase/(decrease) in trade payables", gap: { value: -50, dp: 0, signed: true } },
             { t: "Cash generated from operations", gap: { value: 1475, dp: 0 }, total: true },
-            { t: "Interest paid", gap: { value: 60, dp: 0 } },
-            { t: "Income tax paid", gap: { value: 340, dp: 0 } },
+            { t: "Interest paid (deducted)", gap: { value: 60, dp: 0 } },
+            { t: "Income tax paid (deducted)", gap: { value: 340, dp: 0 } },
             { t: "Net cash from operating activities", gap: { value: 1075, dp: 0 }, total: true }
           ],
           steps: [
@@ -2033,35 +2033,34 @@
         },
         {
           id: "mtq-g5-01-3", type: "match", marks: 4, diff: 2,
-          stem: "Are the following statements about Ashcombe's statement of cash flows for 20X8 correct?",
+          stem: "Are the following statements about Ashcombe's statement of cash flows correct?",
           rows: [
-            "The decrease in inventories is added in working out cash generated from operations.",
-            "The loss on disposal is shown as a cash outflow under investing activities.",
-            "The share issue raised $450,000 of cash, including the premium.",
-            "Interest paid is less than the finance cost because interest payable rose.",
-            "Repaying the bank loan is shown under investing activities.",
-            "Income tax paid in the year is less than the tax charge in profit or loss.",
-            "Dividends paid are worked out from the movement on retained earnings.",
-            "Cash and cash equivalents fell by $65,000 in the year."
+            "Depreciation is added back because it reduced profit without any cash leaving the business.",
+            "Plant bought on credit and still unpaid at the year end would be shown as an investing outflow in 20X8.",
+            "Interest paid must always be shown under operating activities.",
+            "Had Ashcombe shown dividends paid under operating activities, as IAS 7 also allows, its net cash from operating activities would have been lower.",
+            "The direct method would give a different figure for cash generated from operations from the indirect method.",
+            "The tax charge of $250,000 is added back to profit before tax in working out cash generated from operations.",
+            "A bonus issue, had Ashcombe made one, would be shown as a financing inflow.",
+            "A bank overdraft repayable on demand that formed part of Ashcombe's cash management would be deducted within cash and cash equivalents."
           ],
           cols: ["Yes", "No"],
-          answer: [0, 1, 0, 0, 1, 1, 0, 0],
-          why: "Less inventory frees cash. A loss is a non-cash expense; only the proceeds are an investing flow. Paid interest (60) is below the charge (70) as the payable rose. Loans are financing. Tax paid (340) exceeds the charge (250). Cash fell from 360 to 295.",
+          answer: [0, 1, 1, 0, 1, 1, 1, 0],
+          why: "Depreciation is a non-cash expense. A purchase still unpaid is not a cash flow until it is paid. IAS 7 lets interest paid be operating or financing, and dividends paid financing or operating, where they would reduce the operating total. The two methods differ only in how they reach the same cash generated from operations. Tax is not added back: the indirect method starts from profit before tax and deducts tax paid. A bonus issue moves no cash. An overdraft of that kind is part of cash and cash equivalents.",
           rev: []
         },
         {
-          id: "mtq-g5-01-4", type: "mc", marks: 2, diff: 3,
-          stem: "Ashcombe's directors ask what net cash from operating activities would have been in 20X8 had interest paid been classified under financing activities instead, as IAS 7 also allows. What would it have been?",
-          options: ["$1,075,000", "$1,145,000", "$1,135,000", "$1,015,000"],
-          answer: 2,
-          wrong: { 0: "This is the figure with interest paid in operating activities; moving it changes the operating total.", 1: "This moves the finance cost of $70,000 instead of the $60,000 actually paid.", 3: "This deducts interest paid a second time instead of taking it out of operating activities." },
+          id: "mtq-g5-01-4", type: "mc", marks: 2, diff: 2,
+          stem: "Early in 20X9 Ashcombe sells a warehouse with a carrying amount of $420,000 for $500,000 in cash. How will the sale appear in its statement of cash flows for 20X9, prepared by the indirect method?",
+          options: ["Gain of $80,000 deducted in operating activities; proceeds of $500,000 an investing inflow", "Gain of $80,000 added in operating activities; proceeds of $500,000 an investing inflow", "Gain of $80,000 an investing inflow; nothing in operating activities", "Gain of $80,000 deducted in operating activities; $420,000 an investing inflow"],
+          answer: 0,
+          wrong: { 1: "The gain raised profit without any extra cash in operations, so it is deducted, not added.", 2: "The investing inflow is the whole cash received, and the gain must still be taken out of profit in operating activities.", 3: "The investing inflow is the cash actually received, $500,000, not the carrying amount." },
           steps: [
-            "Cash generated from operations = 1,475 (as before: finance costs are still added back).",
-            "Less income tax paid 340 = 1,135.",
-            "Interest paid of 60 now goes in financing, so it is not deducted here.",
-            "Net cash from operating activities = $1,135,000 (the earlier 1,075 + 60)."
+            "Gain = proceeds 500,000 - carrying amount 420,000 = $80,000, included in profit before tax.",
+            "The gain is not an operating cash flow, so it is deducted in working out cash generated from operations.",
+            "The whole cash received, $500,000, is shown as proceeds from sale under investing activities."
           ],
-          why: "Under IAS 7 interest paid may be operating or financing. Moving the 60 paid to financing raises the operating total by exactly that amount; the net change in cash is the same.",
+          why: "Under the indirect method a gain on disposal is reversed out of profit, and the full proceeds go in investing activities, so the sale is counted once, as cash received.",
           rev: []
         }
       ],
@@ -2112,10 +2111,10 @@
             { t: "Cash flows from financing activities", head: true },
             { t: "Proceeds from issue of shares", gap: { value: 650, dp: 0 } },
             { t: "Proceeds from issue of loan notes", gap: { value: 300, dp: 0 } },
-            { t: "Dividends paid (outflow)", gap: { value: 420, dp: 0 } },
+            { t: "Dividends paid (outflow, note 5)", v: 420 },
             { t: "Net cash from financing activities", gap: { value: 530, dp: 0 }, total: true },
             { t: "Net increase/(decrease) in cash and cash equivalents", gap: { value: 630, dp: 0, signed: true }, total: true },
-            { t: "Cash and cash equivalents at 1 April 20X8", gap: { value: 145, dp: 0 } },
+            { t: "Cash and cash equivalents at 1 April 20X8", v: 145 },
             { t: "Cash and cash equivalents at 31 March 20X9", v: 775, total: true }
           ],
           steps: [
@@ -2124,7 +2123,7 @@
             "Proceeds = carrying amount 260 + gain 50 = 310.",
             "Purchases = 6,450 - 5,200 - revaluation 400 + depreciation 610 + disposal 260 = 1,720. Net investing = 1,720 - 310 = 1,410 used.",
             "Shares: the bonus issue moves 250 from premium to capital, so cash raised = (2,000 + 550) - (1,500 + 400) = 650.",
-            "Loan notes issued = 900 - 600 = 300. Dividends = 3,500 + 930 - 4,010 = 420. Net financing = 650 + 300 - 420 = 530.",
+            "Loan notes issued = 900 - 600 = 300. Dividends paid 420 are given (check: 3,500 + 930 - 4,010 = 420). Net financing = 650 + 300 - 420 = 530.",
             "Net change = 1,510 - 1,410 + 530 = 630 increase; check: 775 - 145 = 630."
           ],
           why: "The gain is deducted because the whole proceeds go in investing. The revaluation and the bonus issue move no cash, so they come out of the PPE and share workings. The net change ties the opening and closing cash.",
@@ -2140,12 +2139,12 @@
             "IAS 7 would also allow dividends paid to be shown under operating activities.",
             "IAS 7 would also allow interest paid to be shown under financing activities.",
             "The rise in trade payables is deducted in working out cash generated from operations.",
-            "The new loan notes of $300,000 are a financing inflow.",
-            "Income tax paid equals the tax charge of $330,000 in profit or loss."
+            "The loan notes issued are shown under investing activities, as they paid for new property, plant and equipment.",
+            "Had Brackley's trade receivables risen instead of fallen, cash generated from operations would have been higher."
           ],
           cols: ["Yes", "No"],
-          answer: [1, 1, 0, 0, 0, 1, 0, 1],
-          why: "Bonus issues and revaluations move no cash, and the revaluation never passed through profit. IAS 7 lets dividends paid be operating or financing and interest paid operating or financing. More payables keep cash in the business. Tax paid was 280, not the charge.",
+          answer: [1, 1, 0, 0, 0, 1, 1, 1],
+          why: "Bonus issues and revaluations move no cash, and the revaluation never passed through profit. IAS 7 lets dividends paid be operating or financing and interest paid operating or financing. More payables keep cash in the business, while more receivables tie it up. Issuing loan notes is financing, whatever the money is spent on.",
           rev: []
         }
       ],
@@ -2187,8 +2186,8 @@
             { t: "(Increase)/decrease in trade receivables", gap: { value: -120, dp: 0, signed: true } },
             { t: "Increase/(decrease) in trade payables", gap: { value: -70, dp: 0, signed: true } },
             { t: "Cash generated from operations", gap: { value: 1810, dp: 0 }, total: true },
-            { t: "Interest paid", gap: { value: 130, dp: 0 } },
-            { t: "Income tax paid", gap: { value: 190, dp: 0 } },
+            { t: "Interest paid (deducted)", gap: { value: 130, dp: 0 } },
+            { t: "Income tax paid (deducted)", gap: { value: 190, dp: 0 } },
             { t: "Net cash from operating activities", gap: { value: 1490, dp: 0 }, total: true }
           ],
           steps: [
@@ -2230,33 +2229,33 @@
         },
         {
           id: "mtq-g5-03-3", type: "mc", marks: 2, diff: 3,
-          stem: "Suppose Carrick had sold the plant for $310,000 instead of $230,000, with everything else unchanged except the profit on the sale. What would cash generated from operations have been?",
-          options: ["$1,810,000", "$1,870,000", "$1,890,000", "$1,840,000"],
+          stem: "Suppose Carrick had sold the plant for $310,000 instead of $230,000, with everything else unchanged except the result on the sale. What would its profit before tax have been, and how would the sale be adjusted for in operating activities?",
+          options: ["Profit before tax $1,030,000; a gain of $30,000 deducted", "Profit before tax $1,030,000; a loss of $50,000 added back", "Profit before tax $950,000; a gain of $30,000 deducted", "Profit before tax $980,000; a gain of $30,000 deducted"],
           answer: 0,
-          wrong: { 1: "This adds the gain of $30,000 back instead of deducting it.", 2: "This still adds back the old loss of $50,000 though the sale now gives a gain.", 3: "This makes no adjustment for the gain at all." },
+          wrong: { 1: "At $310,000 the plant is sold for more than its carrying amount, so there is a gain, not a loss.", 2: "A better price changes the result on disposal, and so profit; it is not only an investing cash flow.", 3: "This adds the gain of $30,000 but forgets that the old loss no longer reduces profit." },
           steps: [
-            "A sale for 310 gives a gain of 310 - 280 = 30, so profit before tax rises by 80 to 1,030.",
-            "Cash generated = 1,030 + depreciation 770 - gain 30 - investment income 40 + finance costs 120 = 1,850.",
-            "Working capital as before: 1,850 + 150 - 120 - 70 = 1,810.",
-            "Unchanged at $1,810,000: the extra 80 of proceeds is an investing inflow."
+            "Carrying amount of the plant sold = cost 900 - accumulated depreciation 620 = 280.",
+            "Sale for 310 gives a gain of 310 - 280 = 30.",
+            "Profit rises by the whole extra 80 of proceeds (from a loss to a gain): 950 + 80 = 1,030.",
+            "In operating activities the gain of 30 is deducted; the 310 received is an investing inflow."
           ],
-          why: "Sale proceeds are investing cash flows, so a better price changes investing activities, not operating ones: the add-back for the loss or deduction for the gain removes its effect on profit.",
+          why: "The result on disposal is the price less the carrying amount, so each extra dollar of proceeds is an extra dollar of profit. The indirect method then deducts a gain (or adds back a loss), so only investing activities hold the cash from the sale.",
           rev: []
         },
         {
           id: "mtq-g5-03-4", type: "match", marks: 3, diff: 2,
-          stem: "Which of the following appear under investing activities in Carrick's statement of cash flows for the year ended 30 June 20X9?",
+          stem: "Which of the following transactions, had Carrick made them in the year, would change its cash and cash equivalents?",
           rows: [
-            "Purchase of property, plant and equipment",
-            "Proceeds from the sale of plant",
-            "Interest received",
-            "Loss on disposal of plant",
-            "Repayment of loan notes",
-            "Depreciation"
+            "Charging depreciation on its plant",
+            "Buying inventory on credit, still unpaid at the year end",
+            "Receiving cash from a trade receivable",
+            "Paying a dividend declared in the year",
+            "Making a bonus issue of shares",
+            "Revaluing a building upwards"
           ],
           cols: ["Yes", "No"],
-          answer: [0, 0, 0, 1, 1, 1],
-          why: "Investing activities hold buying and selling long-term assets and, as Carrick classifies it, interest received. The loss and depreciation are non-cash adjustments in operating activities; repaying loan notes is financing.",
+          answer: [1, 1, 0, 0, 1, 1],
+          why: "Only transactions that move money in or out of the bank change cash: collecting from a customer and paying a dividend do. Depreciation, a bonus issue and a revaluation are entries with no cash, and a credit purchase moves no cash until it is paid.",
           rev: []
         }
       ],
@@ -2327,11 +2326,16 @@
         },
         {
           id: "mtq-g5-04-2", type: "mc", marks: 2, diff: 2,
-          stem: "How is Dunmore's bank overdraft of $300,000 at 31 December 20X9 treated in its statement of cash flows?",
-          options: ["As a financing inflow of $300,000", "As an investing inflow of $300,000", "Left out, as it is a liability", "Within cash and cash equivalents"],
-          answer: 3,
-          wrong: { 0: "Borrowing is usually financing, but IAS 7 puts an overdraft repayable on demand and used in cash management into cash and cash equivalents.", 1: "Investing activities are about long-term assets, not bank borrowing.", 2: "It is not left out: it reduces the closing cash and cash equivalents to a negative 300." },
-          why: "IAS 7 includes a bank overdraft repayable on demand that forms part of the entity's cash management as a component of cash and cash equivalents, so it is deducted there.",
+          stem: "Suppose the $300,000 Dunmore owed the bank at 31 December 20X9 had instead been a short-term bank loan, taken out in 20X9, repayable in six months and not part of its cash management. How would its statement of cash flows for 20X9 have differed?",
+          options: ["Closing cash and cash equivalents nil, and a financing inflow of $300,000 from the loan", "No difference: the loan would still be deducted within cash and cash equivalents", "Closing cash and cash equivalents nil, and an operating inflow of $300,000 from the loan", "Closing cash and cash equivalents nil, with nothing shown for the loan"],
+          answer: 0,
+          wrong: { 1: "Only an overdraft repayable on demand and used in cash management is part of cash and cash equivalents; a loan of this kind is not.", 2: "Borrowing is a financing activity, not an operating one.", 3: "The loan brought in cash, so its proceeds must be shown as a cash flow." },
+          steps: [
+            "A loan repayable in six months and not used in cash management is not part of cash and cash equivalents.",
+            "Closing cash and cash equivalents would be the cash at bank alone: nil.",
+            "The $300,000 borrowed is shown as proceeds from a loan under financing activities."
+          ],
+          why: "IAS 7 includes in cash and cash equivalents only an overdraft repayable on demand that forms part of the entity's cash management. Other bank borrowing is a financing cash flow when it is taken out.",
           rev: []
         },
         {
@@ -2343,18 +2347,18 @@
             "Cash generated from operations would have been higher had accruals risen instead of fallen.",
             "IAS 7 would also allow dividends paid to be shown under operating activities.",
             "The depreciation of $380,000 is a cash outflow in the year.",
-            "Income tax paid was more than the tax charge for the year."
+            "Taking out the new bank loan increased cash but did not change profit for the year."
           ],
           cols: ["Yes", "No"],
           answer: [0, 1, 0, 0, 1, 0],
-          why: "More inventory ties up cash, and higher accruals would keep cash longer. The investing inflow is the proceeds of 170, not the gain. IAS 7 lets dividends paid be operating or financing. Depreciation moves no cash. Tax paid (95) exceeded the charge (60).",
+          why: "More inventory ties up cash, and higher accruals would keep cash longer. The investing inflow is the proceeds of 170, not the gain. IAS 7 lets dividends paid be operating or financing. Depreciation moves no cash. Borrowing brings in cash but is not income, so profit is unchanged.",
           rev: []
         }
       ],
       rev: []
     },
     {
-      id: "mtq-g5-05", area: "g", o: ["g5c", "g5d", "g5f", "g5g"],
+      id: "mtq-g5-05", area: "g", o: ["g5a", "g5c", "g5d", "g5f", "g5g"],
       scenario: "Elstow Ltd's statements of financial position at 30 September are below. Statement of profit or loss for the year ended 30 September 20X9, in $'000: revenue 7,200; cost of sales (4,680); operating expenses (1,760), including depreciation of 540 and a loss on disposal of 35; investment income (dividends received) 30; finance costs (110); profit before tax 680; income tax (170); profit for the year 510. Notes: (1) a building was revalued upwards by 250 during the year; (2) plant was sold for 180; (3) shares were issued for cash and loan notes were repaid at par; (4) dividends were paid in cash and nothing else passed through retained earnings; (5) no dividends were receivable at either year end; (6) Elstow shows interest paid under financing activities and dividends received under investing activities, choices IAS 7 allows.",
       table: {
         caption: "Elstow Ltd: statements of financial position at 30 September",
@@ -2388,7 +2392,7 @@
             { t: "(Increase)/decrease in trade receivables", gap: { value: -150, dp: 0, signed: true } },
             { t: "Increase/(decrease) in trade payables", gap: { value: 90, dp: 0, signed: true } },
             { t: "Cash generated from operations", gap: { value: 1335, dp: 0 }, total: true },
-            { t: "Income tax paid", gap: { value: 140, dp: 0 } },
+            { t: "Income tax paid (deducted)", gap: { value: 140, dp: 0 } },
             { t: "Net cash from operating activities", gap: { value: 1195, dp: 0 }, total: true }
           ],
           steps: [
@@ -2446,18 +2450,17 @@
           rev: []
         },
         {
-          id: "mtq-g5-05-4", type: "mc", marks: 2, diff: 3,
-          stem: "What would Elstow's net cash from operating activities have been had it shown both interest paid and dividends received under operating activities, with everything else the same?",
-          options: ["$1,105,000", "$1,075,000", "$1,225,000", "$1,345,000"],
-          answer: 0,
-          wrong: { 1: "This moves interest paid into operating activities but leaves dividends received in investing.", 2: "This moves dividends received but leaves interest paid in financing.", 3: "This adds interest paid instead of deducting it." },
+          id: "mtq-g5-05-4", type: "mc", marks: 2, diff: 2,
+          stem: "Elstow made a profit for the year of $510,000, yet its cash and cash equivalents fell by $165,000. Which of the following did NOT help to make the change in cash lower than profit?",
+          options: ["The rise in trade receivables", "The repayment of loan notes", "The upward revaluation of the building", "The purchases of property, plant and equipment"],
+          answer: 2,
+          wrong: { 0: "More receivables mean sales counted in profit but not yet received in cash, so it did help.", 1: "Repaying a loan uses cash but is not an expense, so it did help.", 3: "Buying non-current assets uses cash now while only depreciation reaches profit, so it did help." },
           steps: [
-            "Cash generated from operations with dividend income left in profit = 1,335 + 30 = 1,365.",
-            "Less interest paid 120 = 1,245.",
-            "Less income tax paid 140 = 1,105.",
-            "Check: Elstow's 1,195 - interest paid 120 + dividends received 30 = 1,105."
+            "Look for items that reduce cash more than profit, or raise profit more than cash.",
+            "Receivables, loan repayments and asset purchases all take cash without an equal charge against profit.",
+            "The revaluation went to the revaluation surplus: it changed neither profit nor cash."
           ],
-          why: "Moving a cash flow between sections changes each section's total by that amount: interest paid of 120 now reduces operating cash and dividends received of 30 now add to it.",
+          why: "Profit and cash differ because of timing (working capital), capital spending, financing flows and non-cash items in profit. A revaluation surplus is outside profit and moves no cash, so it explains none of the gap.",
           rev: []
         }
       ],
