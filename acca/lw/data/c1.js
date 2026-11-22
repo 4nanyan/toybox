@@ -6,7 +6,7 @@
       tldr: "A bill of lading is the carrier's document for goods sent by sea: a receipt, evidence of the carriage contract and a document of title.",
       icon: "book",
       points: [
-        { h: "What it is", t: "A **bill of lading** is a document the **carrier** (or its agent, such as the ship's master) issues to the **shipper** once it has the goods for carriage by sea. It describes the goods, the ship, the ports and the consignee." },
+        { h: "What it is", t: "A **bill of lading** is a document the **carrier** (or its agent) issues to the **shipper** once it has the goods for carriage by sea. It describes the goods, the ship, the ports and the consignee." },
         { h: "A receipt", t: "It records the **quantity and apparent condition** of the goods. A **clean** bill notes no defects; a **claused** bill notes damage or shortage, and buyers and banks usually refuse it." },
         { h: "Evidence of the contract", t: "The contract of carriage is usually made earlier, when the shipper books space, so the bill is **evidence of its terms**, not the contract itself. For a later holder who takes the bill, its terms govern the carriage." },
         { h: "A document of title", t: "Holding the bill gives the right to **take delivery** of the goods. Handing it on, with any endorsement needed, passes that right, so goods can be **sold while still at sea**." },
@@ -62,7 +62,7 @@
       icon: "money",
       points: [
         { h: "Credit transfer", t: "The payer (the **originator**) tells its bank to pay a sum to the payee (the **beneficiary**): money is 'pushed' from payer to payee. In a **debit transfer**, such as a direct debit, the payee starts it and 'pulls' the money." },
-        { h: "Payment orders", t: "Each instruction from one party to the next bank is a **payment order**: an unconditional instruction to place a fixed or determinable sum at the beneficiary's disposal. The party giving it is the **sender**; the bank getting it is the **receiving bank**." },
+        { h: "Payment orders", t: "Each instruction to the next bank is a **payment order**: an unconditional instruction to place a fixed or determinable sum at the beneficiary's disposal. The party giving it is the **sender**; the bank getting it is the **receiving bank**." },
         { h: "The banks in the chain", t: "The **originator's bank**, any **intermediary banks** and the **beneficiary's bank**. An intermediary bank receives one order and sends the next, so it is both a receiving bank and a sender." },
         { h: "No cash moves", t: "The originator's bank **debits** the originator's account, the banks **settle** between themselves, and the beneficiary's bank **credits** the beneficiary's account. It is all done by entries in accounts." },
         { h: "Messages and settlement", t: "Banks send the instructions over secure **messaging networks** (SWIFT is the best known) and settle the money separately, through accounts they hold with each other or through a **clearing system**." },
@@ -116,7 +116,7 @@
       tldr: "The Model Law sets the sender's duty to pay, each bank's duty to pass the order on in time, and a money-back rule if a transfer fails.",
       icon: "law",
       points: [
-        { h: "Scope", t: "UNCITRAL's **Model Law on International Credit Transfers** (1992) covers **credit transfers** where a sending bank and its receiving bank are in **different States**. It is a model for national law, and most of its rules may be **varied by agreement**." },
+        { h: "Scope", t: "UNCITRAL's **Model Law on International Credit Transfers** (1992) covers **credit transfers** where a sending bank and its receiving bank are in **different States**. States adopt it into their own law; most of its rules can be **varied by agreement**." },
         { h: "Who is bound", t: "A sender is bound by a payment order it issued, or one issued by a person with authority to bind it. Where an agreed, **commercially reasonable authentication** procedure was followed by the bank, the purported sender is generally bound." },
         { h: "Sender pays", t: "The sender must **pay the receiving bank** for an order once that bank **accepts** it, but payment is not due until the **execution date** begins." },
         { h: "Receiving bank's duty", t: "A receiving bank (other than the beneficiary's bank) that accepts an order must issue its **own order**, consistent with the one received, to the beneficiary's bank or a suitable intermediary, normally on the **day it receives** it." },
@@ -237,7 +237,7 @@
         { h: "Ordinary holder", t: "A holder that is **not protected** may face defences from the underlying deal that it **knew of** when it took the instrument, as well as other people's claims to it." },
         { h: "Signature needed", t: "No one is liable on an instrument **unless they signed it**. A person whose signature was **forged** is not liable; the forger is liable as if it had signed in its own name." },
         { h: "Primary liability", t: "The **maker** of a note and the **acceptor** of a bill must pay it according to its terms. The maker cannot exclude this. A drawee that has **not accepted** is not liable." },
-        { h: "On dishonour", t: "The **drawer** and each **endorser** must pay if the instrument is **dishonoured** by non-acceptance or non-payment, after any protest needed. An endorser may exclude this by 'without recourse'; a drawer may exclude liability for payment only if another party is or becomes liable." }
+        { h: "On dishonour", t: "The **drawer** and each **endorser** must pay if the instrument is **dishonoured** by non-acceptance or non-payment. An endorser may exclude this by 'without recourse'; a drawer may exclude liability for payment only if another party is liable." }
       ],
       visual: {
         kind: "compare", title: "Holder and protected holder",
@@ -347,7 +347,7 @@
         { h: "What it is", t: "A **letter of comfort** is a letter, usually from a **parent company** to a bank lending to its **subsidiary**, meant to reassure the lender, for example by stating the parent's **policy** of supporting the subsidiary." },
         { h: "A guarantee", t: "A **guarantee** is a binding promise to pay the borrower's debt if the borrower **fails to pay**. The lender can sue the guarantor for the debt." },
         { h: "Why parents prefer it", t: "A letter of comfort usually avoids a **binding liability** that the parent may have to disclose and that may limit its own borrowing; a lender may accept it for a higher rate or to win the business." },
-        { h: "Kleinwort Benson", t: "In **Kleinwort Benson v Malaysia Mining Corporation** (1989) a letter said it was the parent's 'policy' to ensure the subsidiary could meet its liabilities. This was a statement of **present policy**, not a promise, so the parent was not liable." },
+        { h: "Kleinwort Benson", t: "In **Kleinwort Benson v Malaysia Mining Corporation** (1989) a parent wrote that its 'policy' was to ensure the subsidiary could meet its liabilities. This stated **present policy**, not a promise, so the parent was not liable." },
         { h: "Wording decides", t: "Whether a letter binds depends on its **wording** and whether the parties **intended to create legal relations**. Clear words of promise, such as 'we will ensure that it repays you', make a binding contract more likely." },
         { h: "False when made", t: "If the policy stated was **untrue when the letter was written**, the lender may have a claim for that false statement, though not simply because the parent **later changes** its policy." },
         { h: "Moral force", t: "Even when it does not bind, a parent that ignores its letter of comfort risks its **reputation** with banks and its future borrowing." }
@@ -505,7 +505,7 @@
       options: [
         "The name of the ship",
         "The ports of loading and discharge",
-        "The price the buyer agreed to pay the seller",
+        "The price agreed for the goods",
         "The description and quantity of the goods"
       ],
       answer: 2,
@@ -531,7 +531,7 @@
       id: "c1a-13", o: "c1a", type: "mc", marks: 2, diff: 3,
       stem: "A carrier releases goods at the port to a person who has no original bill of lading. Why does the carrier take a risk?",
       options: [
-        "The holder of an original bill may claim the goods or their value from it",
+        "The true holder may sue it for the goods' value",
         "The contract of carriage is then treated as never having been made",
         "Title to the goods then passes to the carrier itself",
         "The buyer's bank must then refund the seller"
@@ -660,7 +660,7 @@
       id: "c1b-11", o: "c1b", type: "mc", marks: 2, diff: 2,
       stem: "Which of the following is NOT a credit transfer?",
       options: [
-        "A business paying its supplier by instructing its own bank",
+        "A business paying its supplier by giving an instruction to its own bank",
         "An employer paying wages straight into its staff's accounts",
         "A gym collecting monthly fees from members' accounts by direct debit",
         "A customer sending money abroad to a relative through her bank"
@@ -677,7 +677,7 @@
         "When the originator signs its instruction",
         "When the originator's bank debits the originator",
         "When the beneficiary withdraws the money",
-        "When the beneficiary's bank accepts the payment order for the beneficiary"
+        "When the beneficiary's bank accepts the order"
       ],
       answer: 3,
       wrong: { 0: "Signing the instruction only starts the transfer.", 1: "Debiting the payer is an early step; the money has not yet reached the beneficiary's bank.", 2: "The transfer is complete before the beneficiary uses the money." },
@@ -829,7 +829,7 @@
     },
     {
       id: "c1c-11", o: "c1c", type: "match", marks: 2, diff: 2,
-      stem: "Are the following statements about the Model Law true or false?",
+      stem: "Are the following statements about credit transfers under the Model Law true or false?",
       rows: [
         "A sender's payment to the receiving bank is not due until the execution date begins",
         "The beneficiary's bank must place the funds at the beneficiary's disposal once it accepts the order",
@@ -1108,9 +1108,9 @@
       stem: "Ferris Ltd makes a note payable to Glenmore Supplies for goods. Glenmore endorses the note to Hartwell Bank, which knows nothing of any dispute and takes it before it is due. The goods prove faulty and Ferris refuses to pay Hartwell. Which statement is correct?",
       options: [
         "Ferris need not pay, as the goods were faulty",
-        "Ferris need pay only the value of the goods actually worth having",
-        "Ferris must pay, as faulty goods are no defence against a protected holder",
-        "Hartwell can claim only from Glenmore, as Ferris never dealt with it"
+        "Ferris need pay only for the part of the goods that was worth having",
+        "Ferris must pay, as the fault is no defence against a protected holder",
+        "Hartwell can claim only from Glenmore, as Ferris never dealt with Hartwell"
       ],
       answer: 2,
       wrong: { 0: "The fault is a defence from the underlying sale, which cannot be raised against a protected holder.", 1: "A protected holder is entitled to the full amount of the note.", 3: "As maker, Ferris is liable to the holder of the note, whoever that is." },
@@ -1188,7 +1188,7 @@
       stem: "Jarrow Ltd draws a bill on Kestrel Ltd, which accepts it. The payee, Lister Ltd, endorses it to Morven Ltd. At maturity Kestrel refuses to pay when the bill is duly presented, and the dishonour is properly protested. From whom may Morven claim?",
       options: [
         "Only Kestrel, as acceptor",
-        "Only Lister, which transferred the bill to it",
+        "Only Lister, as the party that transferred the bill to it",
         "Kestrel, Lister or Jarrow, each being liable to it",
         "Only Jarrow, as drawer"
       ],
@@ -1389,7 +1389,7 @@
         "The buyer then loses the right to sue for faulty goods",
         "The issuing bank's promise is then cancelled",
         "It no longer needs to ship the goods",
-        "It then has a promise from a local bank it can claim against at home"
+        "It gains a promise from a bank at home"
       ],
       answer: 3,
       wrong: { 0: "The buyer's rights under the sale contract are unaffected by confirmation.", 1: "Confirmation adds a promise; the issuing bank remains bound.", 2: "The seller must still ship and present the documents." },
@@ -1478,7 +1478,7 @@
       options: [
         "Hallgarth is liable as guarantor for the whole debt",
         "Hallgarth is probably not liable, as the letter stated policy rather than a promise",
-        "Hallgarth is liable because any letter to a bank is a contract",
+        "Hallgarth is liable, because any written assurance given to a bank is a binding contract",
         "The bank can sue Hallgarth's directors personally for the debt"
       ],
       answer: 1,
@@ -1526,7 +1526,7 @@
     },
     {
       id: "c1g-11", o: "c1g", type: "match", marks: 2, diff: 2,
-      stem: "Are the following statements true or false?",
+      stem: "Are the following statements about guarantees and letters of comfort true or false?",
       rows: [
         "A guarantee gives the lender a legal claim against the guarantor if the borrower defaults",
         "In Kleinwort Benson v Malaysia Mining Corporation, the parent was held liable for the subsidiary's debt",
