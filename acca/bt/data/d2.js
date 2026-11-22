@@ -68,7 +68,7 @@
       answer: 1,
       wrong: { 0: "Formal groups are set up by the organisation for a task.", 2: "A project team is a formal group created for a task." },
       why: "Informal groups arise from social contact, friendships and shared interests rather than from the organisation's structure.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-02", o: "d2a", type: "mc", marks: 1, diff: 1,
@@ -122,7 +122,7 @@
       answer: 1,
       wrong: { 0: "A new, loosely knit group has little pressure to agree.", 2: "Open conflict means dissent is voiced, the opposite of groupthink." },
       why: "Janis linked groupthink to strong cohesion, insulation from outside views and a strong leader, which together make members put agreement before judgement.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-08", o: "d2a", type: "mc", marks: 2, diff: 2,
@@ -136,7 +136,7 @@
       answer: 2,
       wrong: { 0: "Groups are usually slower, as views must be heard and reconciled.", 1: "Clear personal accountability is an advantage of individual decisions.", 3: "Groups can take riskier decisions (the risky shift), so this is not always so." },
       why: "Taking part in a decision builds commitment to it. Groups also pool knowledge and check ideas, but they are slower and may shift towards risk.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-09", o: "d2a", type: "match", marks: 2, diff: 2,
@@ -215,7 +215,7 @@
       answer: 1,
       wrong: { 0: "Strong bonds usually raise morale.", 2: "A cohesive group can set and enforce its own norms, which may clash with management's.", 3: "Janis linked groupthink to high cohesion." },
       why: "Very cohesive groups tend to look inward and may dismiss outsiders' views; that insulation is one of the conditions for groupthink.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-15", o: "d2a", type: "match", marks: 2, diff: 2,
@@ -243,7 +243,7 @@
       answer: 2,
       wrong: { 0: "Uniqueness is the idiographic view.", 1: "Neither approach claims this; the idiographic view sees gradual development, not change with each job.", 3: "Norms influence behaviour, but neither approach says they alone decide personality." },
       why: "The nomothetic approach treats personality as fixed traits that can be measured and compared, as in personality tests used in selection.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

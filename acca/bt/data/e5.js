@@ -277,7 +277,7 @@
       answer: 1,
       wrong: { 0: "A board report is sent through official channels, so it is formal.", 2: "A job description is an official document, so it is formal." },
       why: "Informal communication happens outside the official channels, such as chat between colleagues and the grapevine.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "e5a-16", o: "e5a", type: "mc", marks: 2, diff: 2,
@@ -456,7 +456,7 @@
       answer: 1,
       wrong: { 0: "Specialist terms are the barrier of jargon.", 2: "A poor line is physical noise." },
       why: "Differences in status can make junior staff wary of telling senior managers bad news, so upward communication is filtered.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "e5c-16", o: "e5c", type: "mc", marks: 2, diff: 1,

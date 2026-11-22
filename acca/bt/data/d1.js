@@ -304,7 +304,7 @@
       answer: 1,
       wrong: { 0: "This describes management.", 2: "This describes supervision." },
       why: "Leadership is about influence: getting people to work willingly, with commitment, towards a goal. It rests on personal influence rather than on formal authority alone.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "d1a-03", o: "d1a", type: "match", marks: 2, diff: 2,
@@ -363,7 +363,7 @@
       answer: 2,
       wrong: { 0: "Charisma is personal, so an informal leader can have it too.", 1: "Expertise is personal, so an informal leader can have it too." },
       why: "Formal authority comes from a position in the structure. An informal leader influences others only through personal qualities such as charisma or expertise.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "d1a-09", o: "d1a", type: "match", marks: 2, diff: 1,
@@ -390,7 +390,7 @@
       answer: 1,
       wrong: { 0: "Short-term planning of a team's work is a core supervisory task.", 2: "Supervisors commonly train new staff on the job.", 3: "Supervisors usually handle minor discipline first." },
       why: "Choosing markets is a strategic decision for senior management. Supervisors deal with the day-to-day running of a team: scheduling, training and discipline.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "d1a-11", o: "d1a", type: "mc", marks: 1, diff: 1,
@@ -413,7 +413,7 @@
       answer: 3,
       wrong: { 0: "It is the other way round: his planning and control are strong, his influence on staff weak.", 1: "He runs a department with budgets and schedules, which is management above first-line level.", 2: "As head of the department he has formal authority over his staff." },
       why: "Planning, budgeting and control are management skills. Giving direction and winning willing commitment are leadership. Tomasz shows the first without the second.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "d1a-13", o: "d1a", type: "mc", marks: 1, diff: 2,
@@ -698,7 +698,7 @@
       answer: 3,
       wrong: { 0: "Fear of poor work is a common reason for holding back.", 1: "Wanting to keep enjoyable work is a common reason for holding back.", 2: "Lack of trust is a common reason for holding back." },
       why: "Freeing time for planning is a reason to delegate, not to hold back. Fear of poor work, lack of trust and a wish for control all make managers reluctant.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "d1c-11", o: "d1c", type: "mc", marks: 1, diff: 1,
@@ -721,7 +721,7 @@
       answer: 1,
       wrong: { 0: "It is the reverse: he has a duty but no rights to act.", 2: "Functional authority would let him impose rules on others, which he cannot do.", 3: "Nothing suggests staff follow him because they admire him." },
       why: "Kofi is held responsible for an outcome without the authority to act on it. Authority should match responsibility, or the person cannot do the job.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "d1c-13", o: "d1c", type: "mc", marks: 1, diff: 1,
