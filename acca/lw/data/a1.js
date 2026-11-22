@@ -178,7 +178,7 @@
         { h: "Statute and cases", t: "Legislation is a major source in common law systems too, and it **prevails over conflicting case law**. Judges interpret statutes and their interpretations become precedents." },
         { h: "Civil law", t: "Rooted in **Roman law** and built on **codes** setting out general principles, such as France's **Napoleonic Code** (1804) and Germany's civil code. Found across continental Europe, Latin America and much of Asia." },
         { h: "Judges in civil law", t: "Judges **apply the code** to the facts; earlier decisions guide but generally **do not bind**. Legal scholars' writings carry weight, and trials tend to be **inquisitorial**, with the judge leading the inquiry." },
-        { h: "Strengths and weaknesses", t: "Precedent gives **certainty** and grows case by case, but can be **rigid** and hard to search. Codes are **accessible and systematic**, but can be slow to meet new situations." }
+        { h: "Presumptions in reading statutes", t: "Unless the words clearly say otherwise, judges presume a statute does **not change the common law**, create **crimes without fault**, act **retrospectively**, **bind the Crown** or take **property** without compensation." }
       ],
       visual: {
         kind: "compare", title: "Two families of legal systems",
@@ -188,7 +188,9 @@
           { h: "Main source", cells: ["Case law and statute", "Written codes and statute"] },
           { h: "Past decisions", cells: ["Higher courts' ratios bind", "Guide, but generally do not bind"] },
           { h: "Trial style", cells: ["Adversarial: parties lead", "Inquisitorial: judge leads"] },
-          { h: "Examples", cells: ["England, USA, Australia, India", "France, Germany, most of Latin America"] }
+          { h: "Examples", cells: ["England, USA, Australia, India", "France, Germany, most of Latin America"] },
+          { h: "Strength", cells: ["Certainty; grows case by case", "Accessible and systematic"] },
+          { h: "Weakness", cells: ["Rigid and hard to search", "Slow to meet new situations"] }
         ]
       },
       terms: [
@@ -217,7 +219,8 @@
         { wrong: "Everything a judge says binds later courts.", right: "Only the ratio decidendi binds; obiter dicta persuade." },
         { wrong: "Common law countries have no legislation.", right: "Statute is a main source and prevails over conflicting case law." },
         { wrong: "Civil law judges are bound by earlier cases.", right: "Earlier decisions guide them, but the code is the main source." },
-        { wrong: "Overruling and reversing are the same.", right: "Reversing changes the decision in the same case on appeal; overruling sets aside a precedent in a later case." }
+        { wrong: "Overruling and reversing are the same.", right: "Reversing changes the decision in the same case on appeal; overruling sets aside a precedent in a later case." },
+        { wrong: "A presumption overrides what the statute says.", right: "It gives way to clear words or necessary implication; it only guides the reading of unclear ones." }
       ],
       check: {
         q: "From which tradition did civil law systems mainly develop?",
@@ -979,6 +982,70 @@
       wrong: { 1: "This reverses the two systems: codes lead in X, binding cases in Y.", 2: "Judges in both systems are bound by the law: codes in one, precedent and statute in the other.", 3: "Common law countries also have legislation, which prevails over case law." },
       why: "In a civil law system the code is the starting point; in a common law system, binding precedents and statute together make up the law.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "a1d-16", o: "a1d", type: "mc", marks: 1, diff: 1,
+      stem: "Unless a statute clearly says otherwise, judges presume that it does not apply ________.\nWhich word(s) correctly complete this sentence?",
+      options: ["to companies", "retrospectively", "in civil cases"],
+      answer: 1,
+      wrong: { 0: "No presumption keeps companies outside statutes; they are legal persons bound by the law.", 2: "Statutes govern civil matters as much as criminal ones." },
+      why: "The presumption against retrospective effect: a statute is read as applying only to events after it comes into force, unless it clearly provides otherwise.",
+      rev: []
+    },
+    {
+      id: "a1d-17", o: "a1d", type: "mc", marks: 1, diff: 2,
+      stem: "A new statute makes it an offence to sell a listed chemical without saying anything about the seller's state of mind. Which presumption may lead a court to require proof of fault?",
+      options: ["Against altering the common law", "Against binding the Crown", "Against liability without fault"],
+      answer: 2,
+      wrong: { 0: "This presumption protects existing common law rules; it is not the one about a guilty mind.", 1: "This presumption is about whether the state is bound, not about the accused's fault." },
+      why: "Judges presume Parliament does not intend criminal liability without fault (mens rea), as in Sweet v Parsley (1969), unless the statute says so expressly or by necessary implication.",
+      rev: []
+    },
+    {
+      id: "a1d-18", o: "a1d", type: "mc", marks: 1, diff: 2,
+      stem: "Which of the following is NOT a presumption judges apply when reading a statute?",
+      options: ["That it binds the Crown", "That it is not retrospective", "That it leaves the common law unchanged"],
+      answer: 0,
+      wrong: { 1: "Judges do presume a statute does not act retrospectively.", 2: "Judges do presume a statute does not alter the common law beyond what its words require." },
+      why: "The presumption runs the other way: a statute is presumed not to bind the Crown unless it says so or necessarily implies it.",
+      rev: []
+    },
+    {
+      id: "a1d-19", o: "a1d", type: "mc", marks: 2, diff: 2,
+      stem: "A statute passed in 2026 imposes a new levy on imported machinery. Hestia Imports receives a demand for the levy on machinery it imported in 2024. The statute does not say whether it covers earlier imports.\nHow is a court likely to read it?",
+      options: [
+        "As void, since Parliament may never pass a retrospective statute",
+        "As covering the 2024 imports, since the levy is now law",
+        "As not covering them: statutes are presumed not retrospective",
+        "As covering them only if Hestia was at fault"
+      ],
+      answer: 2,
+      wrong: { 0: "A presumption is not a ban: clear words can make a statute retrospective.", 1: "Being in force now does not reach back to past events without clear words.", 3: "Fault matters to the presumption about criminal liability, not to whether a levy reaches back." },
+      why: "Without clear words, a statute is presumed to apply only to events after it comes into force, so the 2024 imports fall outside the levy.",
+      rev: []
+    },
+    {
+      id: "a1d-20", o: "a1d", type: "match", marks: 2, diff: 2,
+      stem: "Are the following statements about how judges read statutes true or false?",
+      rows: [
+        "A presumption gives way where the statute's words clearly show a different intention",
+        "Judges presume that Parliament intends to change the common law as far as possible",
+        "Judges presume that a statute does not bind the Crown unless it says so or necessarily implies it",
+        "Judges presume that a statute may take a person's property without compensation"
+      ],
+      cols: ["True", "False"],
+      answer: [0, 1, 0, 1],
+      why: "Presumptions guide the reading of unclear words and yield to clear ones. Judges presume a statute does not alter the common law, does not bind the Crown and does not take property without compensation.",
+      rev: []
+    },
+    {
+      id: "a1d-21", o: "a1d", type: "mc", marks: 2, diff: 3,
+      stem: "Consider these statements.\n1. The presumption against criminal liability without fault may lead a court to require a guilty mind for an offence the statute describes without one.\n2. Presumptions bind Parliament, so no statute can create an offence of strict liability.\nWhich of the statements is/are correct?",
+      options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      answer: 0,
+      wrong: { 1: "Statement 2 is wrong: Parliament can rebut any presumption by clear words.", 2: "Statement 2 is wrong, as strict liability offences exist where a statute clearly creates them.", 3: "Statement 1 is right: silence on fault leads the court to read a fault element in." },
+      why: "Presumptions are rules of reading, not limits on Parliament. A statute silent on fault is read as needing it, but clear words or necessary implication can create strict liability.",
+      rev: []
     },
 
     // a1e: Sharia law
