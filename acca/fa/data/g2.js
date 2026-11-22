@@ -948,7 +948,7 @@
           answer: 2,
           wrong: { 0: "This uses sales of $312,000 without taking off sales returns of $4,200.", 1: "This adds sales returns to sales, as if they were income, instead of deducting them.", 3: "This deducts carriage inwards of $3,100 again, although it is already inside the $187,600." },
           why: "Revenue is sales less sales returns: $312,000 - $4,200 = $307,800. Gross profit = $307,800 - $187,600 = $120,200.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-g2-02-3", type: "match", marks: 2, diff: 1,
@@ -996,7 +996,7 @@
           rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "mtq-g2-03", area: "g", o: ["g2a", "g2b", "g2c", "g1b"],
@@ -1052,7 +1052,7 @@
             "Profit for the year = $944 - $192 = $752 (all figures $'000)."
           ],
           why: "Closing inventory is deducted from cost of sales; each expense is the cost of the year, so the prepayment comes out and the accruals go in. The debit left on the tax account is last year's under-provision, added to this year's charge. The dividend is not an expense.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-g2-03-2", type: "fill", marks: 5, diff: 2, unit: "$'000",
@@ -1087,7 +1087,7 @@
             "Current liabilities = $410 + $40 + $180 = $630 (all figures $'000)."
           ],
           why: "The closing allowance, not its increase, is deducted from receivables. The tax liability is only this year's estimate: the under-provision raises the expense, not the amount owed. Loan notes due after more than a year are non-current, but the unpaid interest on them is current.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-g2-03-3", type: "match", marks: 4, diff: 2,
@@ -1104,11 +1104,11 @@
           ],
           cols: ["Yes", "No"],
           answer: [0, 1, 0, 1, 0, 1, 0, 0],
-          why: "Last year's under-provision is added to this year's income tax expense, so it reduces profit for the year, though it is not an operating expense. The increase in the allowance, the interest owed, depreciation and the written-off debt are also charges of the year. A dividend is a distribution taken from retained earnings, the insurance for next year is a prepayment, and only the change in the allowance, not its balance, is charged.",
-          rev: []
+          why: "Last year's under-provision is added to the income tax expense, so it reduces profit, though it is not an operating expense. So do the increase in the allowance, the interest owed, depreciation and the written-off debt. A dividend is a distribution taken from retained earnings, the insurance for next year is a prepayment, and only the change in the allowance, not its balance, is charged.",
+          rev: ["fact"]
         }
       ],
-      rev: []
+      rev: ["fact"]
     }
   ]
 };
