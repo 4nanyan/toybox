@@ -12,7 +12,7 @@
         { h: "Directors", t: "Directors are agents of the **company**, not of its individual shareholders. The **board** acts for the company as a body, and a **managing director** can bind it in the usual run of business." },
         { h: "Other agents", t: "Estate agents, brokers, auctioneers, **commercial agents** who sell a firm's goods in a territory, and **del credere** agents, who for extra commission promise the principal that the buyers they find will pay." },
         { h: "Agent's duties", t: "Follow lawful **instructions**, use reasonable **care and skill**, act **personally** unless allowed to delegate, avoid **conflicts of interest** and **secret profits**, keep the principal's **confidences** and **account** for money received." },
-        { h: "Duties in the cases", t: "An agent who sold his own shares to his principal broke the no-conflict duty (**Armstrong v Jackson**, 1917); one who took a secret commission had to hand it over and could be dismissed (**Boston Deep Sea Fishing v Ansell**, 1888)." },
+        { h: "Duties in the cases", t: "An agent who sold his own shares to his principal broke the no-conflict duty (**Armstrong v Jackson**, 1917); one who took a secret commission had to repay it and was rightly dismissed (**Boston Deep Sea Fishing v Ansell**, 1888)." },
         { h: "Agent's rights", t: "Agreed **payment** (an agent may also act unpaid), an **indemnity** for expenses properly incurred, and a **lien** over the principal's goods it lawfully holds until it is paid what it is owed." }
       ],
       visual: {
@@ -115,7 +115,7 @@
     },
     d1c: {
       cap: "Agent's authority",
-      tldr: "Actual authority is given by the principal, expressly or by implication; apparent authority is what the principal leads a third party to believe.",
+      tldr: "Actual authority is given by the principal, in words or by implication; apparent authority is what the principal leads others to believe.",
       icon: "lock",
       points: [
         { h: "Actual authority", t: "The authority the principal **really gives** the agent, by agreement between them. A contract within it binds the principal, and the agent has done nothing wrong." },
@@ -236,9 +236,9 @@
     {
       id: "d1a-02", o: "d1a", type: "mc", marks: 1, diff: 2,
       stem: "A ________ agent promises the principal, in return for extra commission, that the buyers it finds will pay.\nWhich word(s) correctly complete this sentence?",
-      options: ["del credere", "commercial", "general"],
+      options: ["del credere", "commercial", "independent"],
       answer: 0,
-      wrong: { 1: "A commercial agent negotiates sales for a principal but gives no guarantee that buyers will pay.", 2: "A general agent has authority over a range of matters; it gives no guarantee of payment." },
+      wrong: { 1: "A commercial agent negotiates sales for a principal but gives no guarantee that buyers will pay.", 2: "An independent agent works for itself rather than as an employee; that alone gives no guarantee of payment." },
       why: "A del credere agent takes on the risk of the buyer's failure to pay, and is paid extra commission for doing so.",
       rev: []
     },
@@ -257,7 +257,7 @@
       options: [
         "A person who lends money to another",
         "A person who buys goods to resell for profit on its own account",
-        "A person authorised to act for another in dealings with third parties"
+        "A person authorised to deal with third parties for another"
       ],
       answer: 2,
       wrong: { 0: "A lender is a creditor, not an agent.", 1: "A trader buying and reselling on its own account acts for itself, not for a principal." },
@@ -303,7 +303,7 @@
         "The contract stands, as the price was fair",
         "Fenella has broken only her duty of confidentiality",
         "Gaskell may set the contract aside, as Fenella put herself in a conflict of interest",
-        "Gaskell must prove Fenella acted dishonestly before he has any remedy"
+        "Gaskell must first prove that Fenella acted dishonestly before he has any remedy against her"
       ],
       answer: 2,
       wrong: { 0: "The duty to avoid conflicts is strict; a fair price does not excuse an undisclosed conflict.", 1: "The breach is of the duty to avoid a conflict of interest, not of confidentiality.", 3: "The no-conflict rule applies without proof of dishonesty." },
@@ -353,7 +353,7 @@
       stem: "Which of the following is NOT a right an agent normally has against the principal?",
       options: [
         "Agreed payment for its work",
-        "An indemnity for expenses properly incurred",
+        "An indemnity for expenses it properly incurred in carrying out the agency",
         "A share of the principal's profit on every contract it makes",
         "A lien over the principal's goods it lawfully holds"
       ],
@@ -368,7 +368,7 @@
       options: [
         "Jolyon sells his own car to a neighbour",
         "Lucan lends $5,000 to a friend",
-        "Mirela buys stock from a wholesaler to resell in her own shop",
+        "Mirela buys stock from a wholesaler and resells it at a profit in her own shop",
         "Kerensa is engaged by a firm to find customers and sign them up in its name"
       ],
       answer: 3,
@@ -421,9 +421,9 @@
     {
       id: "d1b-04", o: "d1b", type: "mc", marks: 1, diff: 2,
       stem: "In which case did a railway company become an agent of necessity by feeding and stabling a horse it could not deliver?",
-      options: ["Springer v Great Western Railway", "Great Northern Railway v Swaffield", "Keighley Maxsted v Durant"],
+      options: ["Springer v Great Western Railway", "Great Northern Railway v Swaffield", "Freeman & Lockyer v Buckhurst Park Properties"],
       answer: 1,
-      wrong: { 0: "In Springer the railway could have contacted the owner, so there was no agency of necessity.", 2: "Keighley Maxsted v Durant concerns ratification by an undisclosed principal." },
+      wrong: { 0: "In Springer the railway could have contacted the owner, so there was no agency of necessity.", 2: "Freeman & Lockyer v Buckhurst Park Properties concerns a director's apparent authority." },
       why: "In Great Northern Railway v Swaffield the railway had to care for the horse when no one collected it, and could recover its costs as an agent of necessity.",
       rev: []
     },
@@ -453,7 +453,7 @@
       id: "d1b-07", o: "d1b", type: "mc", marks: 2, diff: 3,
       stem: "Without authority, Xavi accepts, in the name of Yelland Ltd, an offer from Zorn Supplies to sell a machine. The next day Zorn tells Yelland it withdraws the offer. A day later Yelland's board ratifies Xavi's acceptance. Which statement is correct?",
       options: [
-        "Zorn's withdrawal was effective, as it came before the ratification",
+        "Zorn's withdrawal was effective, as it reached Yelland before the board's ratification",
         "The ratification is invalid, as it had to be made on the same day",
         "Yelland may ratify only the price, not the whole contract",
         "Yelland can enforce the contract, as ratification relates back to Xavi's acceptance"
@@ -548,7 +548,7 @@
       stem: "Jasper, a junior manager of Kenning Ltd, tells Lomax Shipping that he has authority to sign a large charter for Kenning. Kenning has said and done nothing to suggest this. Can Lomax rely on an agency by estoppel?",
       options: [
         "Yes, as Lomax believed Jasper",
-        "No, as the representation came only from Jasper, not from Kenning",
+        "No, as Kenning made no representation",
         "Yes, as estoppel needs only reliance by the third party",
         "Yes, as any employee's statement binds the employer"
       ],
@@ -559,7 +559,7 @@
     },
     {
       id: "d1b-15", o: "d1b", type: "match", marks: 2, diff: 2,
-      stem: "Match each situation to the way the agency arose.",
+      stem: "Which way of creating an agency does each of these situations show?",
       rows: [
         "Miles signs a power of attorney appointing Nell to manage his affairs",
         "A ship's master, unable to reach the cargo owners, sells perishable cargo at a port to save its value",
@@ -592,10 +592,10 @@
     },
     {
       id: "d1c-03", o: "d1c", type: "mc", marks: 1, diff: 2,
-      stem: "True or false? A third party who knows that the principal has limited the agent's authority can still rely on apparent authority beyond that limit.",
+      stem: "True or false? A third party who knows that the principal has limited the agent's authority cannot rely on apparent authority beyond that limit.",
       options: ["True", "False"],
-      answer: 1,
-      wrong: { 0: "Apparent authority protects only a third party who does not know of the limit." },
+      answer: 0,
+      wrong: { 1: "Apparent authority protects only a third party who does not know of the limit." },
       why: "A third party who knows of the limit cannot say it relied on an appearance of wider authority.",
       rev: []
     },
@@ -633,7 +633,7 @@
         "Wilmot is not bound, as Xena exceeded her actual authority",
         "Wilmot is bound only to a 5% discount",
         "Wilmot is bound, as Xena had express authority to give 12%",
-        "Wilmot is bound, as Xena had apparent authority and Yeats did not know of the limit"
+        "Wilmot is bound, through Xena's apparent authority"
       ],
       answer: 3,
       wrong: { 0: "Lack of actual authority does not matter where apparent authority binds the principal.", 1: "The contract binds on the terms agreed; it is not rewritten at the secret limit.", 2: "Xena's express authority stopped at 5%." },
@@ -644,7 +644,7 @@
       id: "d1c-08", o: "d1c", type: "mc", marks: 2, diff: 2,
       stem: "Ashby Motors' price list, which customers are given, says that sales staff may not agree trade-in values above $3,000. Bryn, a salesman, agrees a $4,500 trade-in with Carys, who has read the list. Is Ashby bound by the $4,500 trade-in?",
       options: [
-        "No, as Carys knew of the limit on Bryn's authority",
+        "No, as Carys knew of the limit",
         "Yes, as sales staff usually agree trade-ins",
         "Yes, as Bryn is Ashby's employee",
         "Yes, as long as Bryn acted in good faith"
@@ -712,7 +712,7 @@
       options: [
         "Dafydd had express authority, as he is chairman",
         "Dafydd had implied actual authority, from the board's acceptance of his role",
-        "Dafydd had no authority, as he was never appointed",
+        "Dafydd had no authority at all, as he was never formally appointed to the role",
         "Dafydd had authority only as an agent of necessity"
       ],
       answer: 1,
@@ -727,7 +727,7 @@
         "Buying a new building for the branch",
         "Arranging delivery of the stationery to the branch",
         "Selling shares the bank owns",
-        "Appointing a new member of the bank's board"
+        "Appointing a new member of the bank's board of directors"
       ],
       answer: 1,
       wrong: { 0: "Buying a building goes far beyond buying stationery.", 2: "Selling the bank's investments has nothing to do with buying stationery.", 3: "Appointing directors is for the company, not a branch manager." },
@@ -761,7 +761,7 @@
     {
       id: "d1d-02", o: "d1d", type: "mc", marks: 1, diff: 2,
       stem: "When a third party discovers that the agent it contracted with was acting for an undisclosed principal, whom may it sue?",
-      options: ["Only the agent", "Only the principal", "The agent or the principal, at its election"],
+      options: ["Only the agent", "Only the principal, once it has been discovered", "The agent or the principal, at its election"],
       answer: 2,
       wrong: { 0: "Once the principal is discovered, the third party may choose to sue the principal.", 1: "The third party contracted with the agent and may still hold the agent liable." },
       why: "The third party may elect to sue the agent or the undisclosed principal, but once it clearly chooses one it cannot later sue the other.",
@@ -769,10 +769,10 @@
     },
     {
       id: "d1d-03", o: "d1d", type: "mc", marks: 1, diff: 2,
-      stem: "True or false? An agent who honestly but wrongly believes it has authority cannot be liable for breach of warranty of authority.",
+      stem: "True or false? An agent can be liable for breach of warranty of authority even if it honestly believed it had authority.",
       options: ["True", "False"],
-      answer: 1,
-      wrong: { 0: "Liability is strict: in Yonge v Toynbee a solicitor who did not know his authority had ended was liable." },
+      answer: 0,
+      wrong: { 1: "Liability is strict: in Yonge v Toynbee a solicitor who did not know his authority had ended was liable." },
       why: "Breach of warranty of authority does not depend on fault, so honesty is no defence.",
       rev: []
     },
@@ -831,7 +831,7 @@
         "Ansel may sue only Zelda, as it never knew of Beaumont",
         "Ansel may sue only Beaumont, as the real buyer",
         "Ansel may sue both and recover the price from each",
-        "Ansel may sue Zelda or Beaumont, but once it clearly elects one it cannot sue the other"
+        "Ansel may sue either, but must elect between them"
       ],
       answer: 3,
       wrong: { 0: "On discovering an undisclosed principal, the third party may choose to sue it.", 1: "Ansel contracted with Zelda and may still hold her liable.", 2: "Ansel can recover the price only once; it must elect between them." },
@@ -895,7 +895,7 @@
       stem: "The Dalton Theatre has banned Cressida, a critic, and would never sell her a ticket. She asks a friend to buy a first-night ticket in the friend's own name for her. The theatre refuses her entry. Which statement is correct?",
       options: [
         "Cressida can enforce the contract, as an undisclosed principal always can",
-        "Cressida cannot enforce the contract, as the theatre would never have dealt with her",
+        "Cressida cannot enforce it, as the theatre would never deal with her",
         "The friend is liable for breach of warranty of authority",
         "The theatre must admit Cressida but may charge her more"
       ],
@@ -910,7 +910,7 @@
       options: [
         "Ewart alone is liable to Gilmour",
         "Neither is liable, as Ewart lacked actual authority",
-        "Farrant is liable to Gilmour, and Ewart may be liable to Farrant for exceeding his authority",
+        "Farrant is liable to Gilmour; Ewart may owe Farrant for his breach",
         "Gilmour must sue Ewart first, and Farrant only if Ewart cannot pay"
       ],
       answer: 2,
@@ -920,7 +920,7 @@
     },
     {
       id: "d1d-15", o: "d1d", type: "match", marks: 2, diff: 2,
-      stem: "Match each situation to who is liable to the third party.",
+      stem: "In each of these cases, against whom does the third party have a claim on the contract?",
       rows: [
         "Jessop signs a contract for Kemble Ltd with no authority, and Kemble refuses to ratify",
         "Lorna buys goods in her own name for Mandeville Ltd, whose part the seller later discovers",

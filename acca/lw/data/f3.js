@@ -103,11 +103,11 @@
     },
     f3c: {
       cap: "Calling a meeting",
-      tldr: "Directors call general meetings; members with enough of the votes, or the court, can force one; 14 days' notice is usual, 21 for a public company's AGM.",
+      tldr: "Directors call general meetings; members with enough votes or the court can force one; notice is 14 days, 21 for a public AGM.",
       icon: "flag",
       points: [
         { h: "The board calls", t: "General meetings are normally called by the **directors**, acting as a board." },
-        { h: "Members can require one", t: "Members holding a minimum share of the paid-up voting capital, set by law (**5%** under the rules most texts use, **10%** under some laws), can require the directors to call a general meeting. The directors must call it within **21 days**, for a date within **28 days** of the notice." },
+        { h: "Members can require one", t: "Members with a minimum share of the paid-up voting capital (**5%**, or **10%** under some laws) can require the directors to call a general meeting. The directors must call it within **21 days**, for a date within **28 days** of the notice." },
         { h: "If the directors fail", t: "The members who made the request may **call the meeting themselves**. The company must repay their **reasonable expenses** and may recover them from the directors at fault." },
         { h: "The court", t: "If it is **impracticable** to call or hold a meeting in the normal way, the court may order one and set how it is run, even with a **quorum of one** (**Re El Sombrero Ltd**, 1958)." },
         { h: "Others", t: "A public company's directors must call a meeting if its **net assets fall to half or less** of its called-up share capital. A resigning **auditor** may require a meeting to explain the reasons." },
@@ -161,7 +161,7 @@
         { h: "One is not a meeting", t: "A single person cannot form a meeting of a company with more members (**Sharp v Dawes**, 1876): decisions he takes alone are invalid." },
         { h: "The chair", t: "Usually the chair of the board. The **chair** keeps order, makes sure the business is dealt with, puts resolutions to the vote, **declares the result** and may adjourn if disorder stops the meeting." },
         { h: "Show of hands", t: "Each member present has **one vote**, however many shares they hold. The chair's declaration of the result stands unless a poll is demanded." },
-        { h: "Poll", t: "Each member usually has **one vote per share**. Besides the chair, **members** may demand one: the law sets how many are needed (for example **five** members with votes, or members with **10%** of the voting rights). The poll result replaces the show of hands." },
+        { h: "Poll", t: "Each member usually has **one vote per share**. The chair or enough **members** (for example **five** with votes, or **10%** of the voting rights) may demand one. The poll result replaces the show of hands." },
         { h: "Proxies", t: "Every member entitled to vote may appoint a **proxy**, who **need not be a member**, to attend, speak and vote for them. The notice of the meeting must say so." },
         { h: "Minutes", t: "The company must keep **minutes** of general meetings for at least **ten years**. Minutes signed by the chair are **evidence** of what was decided." }
       ],

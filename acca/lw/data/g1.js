@@ -167,7 +167,7 @@
         { h: "Fixed charges first", t: "Holders of a **fixed charge** are paid from the sale of the **asset** the charge covers. If it raises less than the debt, the **shortfall** ranks as an unsecured debt." },
         { h: "Costs of the liquidation", t: "Next come the **costs and expenses** of the liquidation, including the liquidator's fees." },
         { h: "Preferential creditors", t: "Then **preferential** debts, mainly what is owed to **employees**: recent unpaid **wages** and **holiday pay** up to a legal limit. They rank equally with one another and come **before floating charges**." },
-        { h: "Floating charges", t: "Holders of a **floating charge** are paid from the assets the charge covers, after costs and preferential debts. Some laws first keep back a **share of those assets for unsecured creditors**; where none is kept back, as in the examples here, the charge holder takes the rest." },
+        { h: "Floating charges", t: "Holders of a **floating charge** are paid from the assets the charge covers, after costs and preferential debts. Some laws first keep back a **share for unsecured creditors**; the examples here assume none is kept back." },
         { h: "Unsecured creditors", t: "Trade suppliers and other **unsecured** creditors share what is left **in proportion** to their debts (pari passu). If assets fall short, each gets the same fraction." },
         { h: "Deferred debts", t: "Debts owed to members **as members**, such as **dividends declared but not paid**, come after all outside creditors." },
         { h: "Members last", t: "Members get their **capital** back, and any **surplus**, only once every debt is paid. **Preference shares** come before ordinary shares if the articles give them priority for capital." }
