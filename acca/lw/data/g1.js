@@ -167,7 +167,7 @@
         { h: "Fixed charges first", t: "Holders of a **fixed charge** are paid from the sale of the **asset** the charge covers. If it raises less than the debt, the **shortfall** ranks as an unsecured debt." },
         { h: "Costs of the liquidation", t: "Next come the **costs and expenses** of the liquidation, including the liquidator's fees." },
         { h: "Preferential creditors", t: "Then **preferential** debts, mainly what is owed to **employees**: recent unpaid **wages** and **holiday pay** up to a legal limit. They rank equally with one another and come **before floating charges**." },
-        { h: "Floating charges", t: "Holders of a **floating charge** are paid from the assets the charge covers, after costs and preferential debts." },
+        { h: "Floating charges", t: "Holders of a **floating charge** are paid from the assets the charge covers, after costs and preferential debts. Some laws first keep back a **share of those assets for unsecured creditors**; where none is kept back, as in the examples here, the charge holder takes the rest." },
         { h: "Unsecured creditors", t: "Trade suppliers and other **unsecured** creditors share what is left **in proportion** to their debts (pari passu). If assets fall short, each gets the same fraction." },
         { h: "Deferred debts", t: "Debts owed to members **as members**, such as **dividends declared but not paid**, come after all outside creditors." },
         { h: "Members last", t: "Members get their **capital** back, and any **surplus**, only once every debt is paid. **Preference shares** come before ordinary shares if the articles give them priority for capital." }
@@ -192,7 +192,7 @@
         { t: "Deferred debt", d: "A debt owed to members as members, such as an unpaid declared dividend, paid after outside creditors." }
       ],
       example: {
-        scenario: "Corley Ltd is in liquidation. Its factory, under a fixed charge to Bank A for $300,000, sells for $250,000. Other assets raise $120,000. Liquidation costs are $20,000, staff are owed $30,000 in preferential wages, Bank B's floating charge secures $50,000 and unsecured creditors are owed $100,000.",
+        scenario: "Corley Ltd is in liquidation. Its factory, under a fixed charge to Bank A for $300,000, sells for $250,000. Other assets raise $120,000. Liquidation costs are $20,000, staff are owed $30,000 in preferential wages, Bank B's floating charge secures $50,000 and unsecured creditors are owed $100,000. No share of the floating-charge assets is kept back for unsecured creditors.",
         steps: [
           "Bank A takes the $250,000 from the factory; its $50,000 shortfall becomes an unsecured debt.",
           "From the other $120,000: costs $20,000, leaving $100,000.",
@@ -371,7 +371,7 @@
       answer: 0,
       wrong: { 1: "An insolvent company is wound up through a creditors' voluntary or a compulsory liquidation.", 2: "Administration is a separate procedure; an MVL depends on the company being able to pay all its debts." },
       why: "An MVL rests on the directors' declaration that the company will pay its debts in full, so it is only for a solvent company.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1a-02", o: "g1a", type: "mc", marks: 1, diff: 1,
@@ -380,7 +380,7 @@
       answer: 1,
       wrong: { 0: "Five weeks is how soon before the resolution the declaration must be made, not the period for paying debts.", 2: "Three years is longer than the law allows." },
       why: "The declaration of solvency states that the debts will be paid in full within a stated period of no more than 12 months.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1a-03", o: "g1a", type: "mc", marks: 1, diff: 1,
@@ -389,7 +389,7 @@
       answer: 1,
       wrong: { 0: "In an MVL the members appoint the liquidator; the creditors expect to be paid in full." },
       why: "Because the company is solvent, the members control an MVL and appoint the liquidator.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1a-04", o: "g1a", type: "mc", marks: 1, diff: 1,
@@ -398,7 +398,7 @@
       answer: 2,
       wrong: { 0: "A winding-up order is made by the court in a compulsory liquidation.", 1: "A petition starts a compulsory liquidation, not a voluntary one." },
       why: "A voluntary liquidation starts when the members pass a special resolution to wind up the company.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1a-05", o: "g1a", type: "mr", marks: 1, diff: 2,
@@ -411,7 +411,7 @@
       answer: [0, 2],
       wrong: { 1: "Members' addresses have nothing to do with whether the company can pay its debts." },
       why: "After full inquiry, the directors state that the debts will be paid in full within no more than 12 months, supported by a statement of assets and liabilities.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1a-06", o: "g1a", type: "match", marks: 1, diff: 1,
@@ -420,7 +420,7 @@
       cols: ["The directors", "The members", "The creditors"],
       answer: [0, 1, 1],
       why: "The directors declare the company solvent; the members then pass the special resolution and appoint the liquidator.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1a-07", o: "g1a", type: "mc", marks: 2, diff: 2,
@@ -434,7 +434,7 @@
       answer: 0,
       wrong: { 1: "The declaration is the directors' own; the members' resolution does not protect them.", 2: "Nothing in the law requires the company to be revived and traded again.", 3: "The liquidation moves to creditor control; the directors do not become liquidators." },
       why: "A director who makes a declaration of solvency without reasonable grounds for the opinion in it commits an offence.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1a-08", o: "g1a", type: "mc", marks: 2, diff: 2,
@@ -448,7 +448,7 @@
       answer: 2,
       wrong: { 0: "The members' choice cannot keep an insolvent liquidation under their control.", 1: "Members are paid only after creditors, so assets cannot go to them first.", 3: "Members do not make declarations of solvency, and a new one cannot cure the shortfall." },
       why: "Once the company is found unable to pay its debts within the declared period, the creditors must take control, so the MVL becomes a CVL.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1a-09", o: "g1a", type: "mc", marks: 2, diff: 2,
@@ -462,7 +462,7 @@
       answer: 1,
       wrong: { 0: "12 months is the most the period for paying debts may be, not the timing of the declaration.", 2: "The declaration must come before the resolution, not after the appointment.", 3: "A declaration after the resolution is too late." },
       why: "The directors must make the declaration within the five weeks before the members pass the resolution to wind up, so that it reflects the company's current position.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1a-10", o: "g1a", type: "mc", marks: 2, diff: 2,
@@ -471,7 +471,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: the surplus goes to the members.", 1: "Statement 1 is also correct: the liquidator takes over from the directors.", 3: "Both statements are correct." },
       why: "The liquidator takes control from the directors, pays every debt and the costs, and then returns what is left to the members.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1a-11", o: "g1a", type: "match", marks: 2, diff: 2,
@@ -485,7 +485,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 1, 0],
       why: "An MVL is for solvent companies that are no longer needed. The directors, not the members, make the declaration, and the members' resolution, not a court order, begins it. Creditors are paid before members.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1a-12", o: "g1a", type: "mr", marks: 2, diff: 2,
@@ -500,7 +500,7 @@
       answer: [0, 2],
       wrong: { 1: "A company that cannot pay its debts cannot use an MVL.", 3: "In an MVL every creditor must be paid in full.", 4: "An insolvent company is wound up by the creditors or the court, not by an MVL." },
       why: "An MVL closes a solvent company that is no longer wanted, such as on the owners' retirement or the tidying up of a group.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1a-13", o: "g1a", type: "mc", marks: 2, diff: 1,
@@ -514,7 +514,7 @@
       answer: 2,
       wrong: { 0: "The declaration of solvency is the basis of every MVL.", 1: "The members' special resolution starts the MVL.", 3: "The members appoint the liquidator in an MVL." },
       why: "A petition to the court starts a compulsory liquidation. An MVL is voluntary and needs no court.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1a-14", o: "g1a", type: "match", marks: 2, diff: 2,
@@ -528,7 +528,7 @@
       cols: ["First", "Second", "Third", "Fourth"],
       answer: [1, 3, 0, 2],
       why: "The directors declare solvency first, the members then resolve to wind up, the liquidator realises the assets and pays the debts, and finally the company is dissolved.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // G1(a): creditors' voluntary liquidation
@@ -539,7 +539,7 @@
       answer: 2,
       wrong: { 0: "A solvent company's members would use a members' voluntary liquidation.", 1: "Being dormant says nothing about whether debts can be paid; the CVL depends on insolvency." },
       why: "A CVL is the voluntary winding up of a company that cannot pay its debts, so the creditors take control.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1b-02", o: "g1b", type: "mc", marks: 1, diff: 1,
@@ -548,7 +548,7 @@
       answer: 1,
       wrong: { 0: "A CVL is voluntary: it starts with the members' special resolution, without the court." },
       why: "Like an MVL, a CVL begins when the members pass a special resolution to wind up. Only compulsory liquidation needs a court order.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1b-03", o: "g1b", type: "mc", marks: 1, diff: 1,
@@ -557,7 +557,7 @@
       answer: 0,
       wrong: { 1: "The members' nominee gives way to the creditors' in an insolvent liquidation.", 2: "Directors do not choose the liquidator." },
       why: "The creditors' money is at stake in an insolvent liquidation, so their nominee normally becomes liquidator.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1b-04", o: "g1b", type: "mc", marks: 1, diff: 1,
@@ -566,7 +566,7 @@
       answer: 1,
       wrong: { 0: "Both kinds of voluntary liquidation start with the members' special resolution.", 2: "Both kinds have a liquidator." },
       why: "A CVL is used because the directors cannot declare that the company will pay its debts in full, so there is no declaration of solvency.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1b-05", o: "g1b", type: "mr", marks: 1, diff: 2,
@@ -579,7 +579,7 @@
       answer: [0, 2],
       wrong: { 1: "If the two nominees differ, the creditors' choice normally prevails." },
       why: "Creditors are told the company's position through the directors' statement of affairs and may form a committee to oversee the liquidator.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1b-06", o: "g1b", type: "match", marks: 1, diff: 1,
@@ -591,7 +591,7 @@
       cols: ["Members' voluntary", "Creditors' voluntary"],
       answer: [0, 1],
       why: "A solvent company is wound up by an MVL; an insolvent company wound up by its members' resolution goes through a CVL.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1b-07", o: "g1b", type: "mc", marks: 2, diff: 2,
@@ -605,7 +605,7 @@
       answer: 2,
       wrong: { 0: "Starting the liquidation does not give the members the final choice in a CVL.", 1: "Joint appointment is possible but is not the rule where the nominees differ.", 3: "The directors have no say in who becomes liquidator." },
       why: "In a CVL the creditors' nominee normally becomes liquidator. A member or creditor who objects may apply to the court.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1b-08", o: "g1b", type: "mc", marks: 2, diff: 2,
@@ -614,12 +614,12 @@
         "Because the creditors own the company's shares",
         "Because the court appoints them to run the company",
         "Because the members have no vote at any stage",
-        "Because the assets will not cover the debts, so it is their money at stake"
+        "Because it is their money that is at stake"
       ],
       answer: 3,
       wrong: { 0: "Creditors are owed money; the members own the shares.", 1: "A CVL involves no court appointment.", 2: "The members do vote: they pass the resolution that starts the CVL." },
       why: "In an insolvent company the members have little left to lose, while the creditors will not be paid in full, so the law gives the creditors control.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1b-09", o: "g1b", type: "mc", marks: 2, diff: 2,
@@ -628,7 +628,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: the liquidator takes over and the directors' powers end.", 2: "Only statement 1 is correct.", 3: "Statement 1 is correct: the resolution starts the liquidation." },
       why: "A CVL starts on the members' resolution. Once the liquidator takes office, the directors' management powers end.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1b-10", o: "g1b", type: "match", marks: 2, diff: 2,
@@ -642,7 +642,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 0, 1],
       why: "A CVL starts on the members' resolution; the directors report the company's affairs to the creditors, who may form a liquidation committee. The costs of the liquidation are paid before unsecured creditors.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1b-11", o: "g1b", type: "mr", marks: 2, diff: 2,
@@ -657,7 +657,7 @@
       answer: [1, 3],
       wrong: { 0: "Both kinds begin with the members' special resolution.", 2: "Neither is a court procedure; that is compulsory liquidation.", 4: "Members are always paid after creditors." },
       why: "The difference is solvency: an MVL rests on a declaration of solvency and is run by the members; a CVL has none, and the creditors control the choice of liquidator.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1b-12", o: "g1b", type: "mc", marks: 2, diff: 2,
@@ -671,21 +671,21 @@
       answer: 0,
       wrong: { 1: "A declaration without reasonable grounds is a criminal offence.", 2: "The period in a declaration of solvency may not be longer than 12 months.", 3: "Limited liability means members need not pay the company's debts." },
       why: "Without a proper declaration of solvency, a voluntary winding up must be a CVL, in which the creditors take control.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1b-13", o: "g1b", type: "mc", marks: 2, diff: 2,
       stem: "What is the main task of the liquidator in a creditors' voluntary liquidation?",
       options: [
         "To trade the company back to health for the members",
-        "To pay the members before the creditors",
-        "To collect and sell the assets and pay the debts in the legal order",
+        "To pay the members back before any of the creditors",
+        "To sell the assets and pay debts in the legal order",
         "To decide which creditors deserve to be paid"
       ],
       answer: 2,
       wrong: { 0: "Rescue is the aim of administration, not of a liquidation.", 1: "Members are paid last, after every creditor.", 3: "The liquidator applies the legal order of payment and has no free choice." },
       why: "A liquidator realises the company's assets, investigates its affairs and pays its debts in the order the law sets, before the company is dissolved.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1b-14", o: "g1b", type: "match", marks: 2, diff: 2,
@@ -699,7 +699,7 @@
       cols: ["MVL only", "CVL only", "Both"],
       answer: [2, 0, 1, 2],
       why: "Both kinds start with the members' special resolution and both have a liquidator who realises the assets. Only an MVL has a declaration of solvency; only in a CVL do the creditors choose the liquidator.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // G1(b): compulsory liquidation
@@ -710,7 +710,7 @@
       answer: 1,
       wrong: { 0: "A declaration of solvency belongs to a members' voluntary liquidation.", 2: "A members' resolution starts a voluntary liquidation; the court acts on a petition." },
       why: "In a compulsory liquidation the court winds up the company on a petition presented to it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1c-02", o: "g1c", type: "mc", marks: 1, diff: 2,
@@ -719,7 +719,7 @@
       answer: 0,
       wrong: { 1: "The start is backdated to the petition, so that assets cannot be moved away while the petition is pending." },
       why: "A compulsory liquidation is treated as starting on the date the petition was presented, not the date of the order.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1c-03", o: "g1c", type: "mc", marks: 1, diff: 1,
@@ -728,7 +728,7 @@
       answer: 1,
       wrong: { 0: "A company may lawfully have a single member.", 2: "A loss in one year is not a ground for winding up." },
       why: "Most petitions are brought by creditors on the ground that the company cannot pay its debts.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1c-04", o: "g1c", type: "mr", marks: 1, diff: 1,
@@ -737,20 +737,20 @@
       answer: [0, 2],
       wrong: { 1: "A customer who owes money is a debtor of the company, not a creditor, and has no standing to petition." },
       why: "The company (after a special resolution), its directors, its creditors and its members may petition.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1c-05", o: "g1c", type: "mc", marks: 1, diff: 2,
       stem: "In Ebrahimi v Westbourne Galleries (1973), the court wound up a company on the just and equitable ground. Why?",
       options: [
         "The company had not begun business within a year",
-        "A member of a company run like a partnership was removed from management",
+        "A quasi-partner was shut out of management",
         "The company could not pay a judgment debt"
       ],
       answer: 1,
       wrong: { 0: "Failing to start business is a separate ground, not the basis of this case.", 2: "An unpaid judgment shows inability to pay debts, a different ground." },
       why: "The company was run on mutual trust, like a partnership. Ebrahimi's exclusion from management made it just and equitable to wind it up.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1c-06", o: "g1c", type: "match", marks: 1, diff: 2,
@@ -762,7 +762,7 @@
       cols: ["Unable to pay its debts", "Just and equitable"],
       answer: [0, 1],
       why: "An unpaid formal demand shows inability to pay. Deadlock between members, as in Re Yenidje Tobacco (1916), makes it just and equitable to wind up.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1c-07", o: "g1c", type: "mc", marks: 2, diff: 2,
@@ -776,7 +776,7 @@
       answer: 3,
       wrong: { 0: "A creditor cannot simply seize assets; it must use legal process.", 1: "Only Medway's own members can pass a resolution to wind it up.", 2: "A liquidator in a compulsory liquidation is appointed through the court." },
       why: "An unpaid formal demand means Medway is treated as unable to pay its debts, so Quarry, as a creditor, may petition for a winding-up order.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1c-08", o: "g1c", type: "mc", marks: 2, diff: 2,
@@ -785,12 +785,12 @@
         "The directors carry on managing with full powers",
         "The company's debts are cancelled",
         "Every member becomes liable for the company's debts",
-        "Legal actions against the company stop unless the court allows them"
+        "Legal actions against it are stayed"
       ],
       answer: 3,
       wrong: { 0: "Control passes to the liquidator, and the directors' powers end.", 1: "Debts are not cancelled; they are paid as far as the assets allow.", 2: "Members of a limited company are liable only for any amount unpaid on their shares." },
       why: "On a winding-up order, proceedings against the company are stayed unless the court gives permission, so that creditors are treated in the legal order.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1c-09", o: "g1c", type: "mc", marks: 2, diff: 3,
@@ -804,7 +804,7 @@
       answer: 2,
       wrong: { 0: "The liquidation is backdated to the petition, so the sale falls within it.", 1: "A fair price does not by itself make the sale valid; the court must approve it.", 3: "The rule does not depend on what the buyer knew." },
       why: "Dispositions of a company's property after the petition is presented are void unless the court orders otherwise, which protects the assets for the creditors.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1c-10", o: "g1c", type: "mc", marks: 2, diff: 2,
@@ -813,7 +813,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: a creditor needs no agreement from the members.", 2: "Only statement 1 is correct.", 3: "Statement 1 is correct: a special resolution lets the company petition." },
       why: "The company itself may resolve by special resolution to be wound up by the court. A creditor petitions in its own right.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1c-11", o: "g1c", type: "match", marks: 2, diff: 2,
@@ -827,7 +827,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 0],
       why: "A provisional liquidator can protect assets before the hearing, and the order dismisses the staff. The court has a discretion and need not wind up. Lacking a trading certificate after a year is a ground.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1c-12", o: "g1c", type: "mr", marks: 2, diff: 2,
@@ -842,7 +842,7 @@
       answer: [1, 3],
       wrong: { 0: "A single loss-making year is not a ground.", 2: "A resignation is a normal event and gives no ground.", 4: "Share price movements are not a ground." },
       why: "Not starting business within a year, and the just and equitable ground, are among the grounds the court can act on.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1c-13", o: "g1c", type: "mc", marks: 2, diff: 3,
@@ -856,7 +856,7 @@
       answer: 1,
       wrong: { 0: "Marisco is solvent, so inability to pay is not available.", 2: "The just and equitable ground can apply to a solvent company.", 3: "Members (contributories) may petition." },
       why: "As in Re German Date Coffee (1882), where the purpose for which a company was formed has failed, it may be just and equitable to wind it up.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1c-14", o: "g1c", type: "match", marks: 2, diff: 2,
@@ -870,7 +870,7 @@
       cols: ["The creditor", "The court", "The liquidator", "The directors"],
       answer: [0, 1, 2, 3],
       why: "The creditor petitions, the court makes the order, the liquidator then takes control, and the directors must give a statement of the company's affairs.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // G1(c): order of payment
@@ -881,7 +881,7 @@
       answer: 1,
       wrong: { 0: "Floating charge holders are paid after costs and preferential creditors.", 2: "There is no deferred charge; deferred debts come near the end." },
       why: "A fixed charge attaches to a particular asset, so its holder takes the proceeds of that asset before anyone else.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1d-02", o: "g1d", type: "mc", marks: 1, diff: 1,
@@ -890,7 +890,7 @@
       answer: 0,
       wrong: { 1: "The law puts preferential debts, mainly employees' claims, ahead of floating charges." },
       why: "Preferential creditors are paid from the assets covered by a floating charge before the floating charge holder.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1d-03", o: "g1d", type: "mc", marks: 1, diff: 2,
@@ -899,7 +899,7 @@
       answer: 2,
       wrong: { 0: "The date of a debt does not give it priority among unsecured creditors.", 1: "Size gives no priority; each gets the same fraction." },
       why: "Unsecured creditors rank equally (pari passu): each receives the same proportion of what it is owed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1d-04", o: "g1d", type: "mc", marks: 1, diff: 1,
@@ -908,7 +908,7 @@
       answer: 2,
       wrong: { 0: "Floating charge holders are paid before unsecured creditors and members.", 1: "Unsecured creditors, and then deferred debts, come before the members." },
       why: "Members receive their capital and any surplus only after every creditor has been paid in full.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1d-05", o: "g1d", type: "mr", marks: 1, diff: 1,
@@ -917,7 +917,7 @@
       answer: [0, 2],
       wrong: { 1: "A trade supplier with no charge is an unsecured creditor." },
       why: "Preferential debts are mainly employees' claims: recent wages and holiday pay up to a legal limit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1d-06", o: "g1d", type: "match", marks: 1, diff: 1,
@@ -930,7 +930,7 @@
       cols: ["Fixed charge holder", "Floating charge holder", "Unsecured creditor"],
       answer: [0, 2, 1],
       why: "Security over a particular asset is a fixed charge; security over a changing class of assets is a floating charge; a supplier with no security is unsecured.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1d-07", o: "g1d", type: "mc", marks: 2, diff: 2,
@@ -944,7 +944,7 @@
       answer: 1,
       wrong: { 0: "Floating charge holders come after the costs and the preferential creditors.", 2: "Fixed charge holders are paid from their asset before preferential creditors.", 3: "Unsecured creditors come after both preferential creditors and floating charges." },
       why: "Fixed charge holders take their asset first; then come the liquidation costs, preferential creditors and floating charge holders, and then unsecured creditors.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1d-08", o: "g1d", type: "mc", marks: 2, diff: 2,
@@ -958,16 +958,16 @@
       answer: 3,
       wrong: { 0: "The debt survives; only the security has run out.", 1: "Preferential status is for employees' claims, not bank loans.", 2: "Members of a limited company are not liable for its debts." },
       why: "A secured creditor whose security raises less than the debt can prove for the shortfall as an unsecured creditor.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1d-09", o: "g1d", type: "mc", marks: 2, diff: 3,
-      stem: "After the fixed charge holders are paid, a liquidator holds $50,000. The costs of the liquidation are $10,000 and preferential creditors are owed $15,000. Alder Finance holds a floating charge securing $40,000. Unsecured creditors are owed $60,000.\nHow much does Alder Finance receive?",
+      stem: "After the fixed charge holders are paid, a liquidator holds $50,000. The costs of the liquidation are $10,000 and preferential creditors are owed $15,000. Alder Finance holds a floating charge securing $40,000. Unsecured creditors are owed $60,000. No share of the floating-charge assets is kept back for unsecured creditors.\nHow much does Alder Finance receive?",
       options: ["$25,000", "$35,000", "$40,000", "$50,000"],
       answer: 0,
       wrong: { 1: "This leaves out the liquidation costs, which come before the floating charge.", 2: "This pays the whole debt, ignoring the costs and preferential creditors ranked above it.", 3: "This pays Alder before the costs and the preferential creditors." },
       why: "$50,000 less costs of $10,000 and preferential debts of $15,000 leaves $25,000 for the floating charge holder, and nothing for unsecured creditors.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1d-10", o: "g1d", type: "mc", marks: 2, diff: 3,
@@ -976,7 +976,7 @@
       answer: 1,
       wrong: { 0: "This splits the money equally per creditor, not in proportion to the debts.", 2: "This pays all the money to Brindle, as if it ranked first.", 3: "This pays Brindle in full, which the money cannot cover." },
       why: "Unsecured creditors share pro rata: $30,000 / $120,000 is 25 cents in the dollar, so Brindle receives 25% of $40,000, which is $10,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1d-11", o: "g1d", type: "mc", marks: 2, diff: 2,
@@ -985,7 +985,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: preference shareholders are members and rank after every creditor.", 2: "Only statement 1 is correct.", 3: "Statement 1 is correct: members come last." },
       why: "All shareholders are members, so they are paid only after the creditors. A preference share may give priority over ordinary shares, never over creditors.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1d-12", o: "g1d", type: "match", marks: 2, diff: 2,
@@ -999,7 +999,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 0],
       why: "Debts owed to members as members are deferred; unsecured creditors share pro rata. The costs of the liquidation come before a floating charge, but a fixed charge holder takes its asset first.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1d-13", o: "g1d", type: "mr", marks: 2, diff: 2,
@@ -1014,7 +1014,7 @@
       answer: [1, 3],
       wrong: { 0: "Preferential creditors rank above unsecured creditors.", 2: "Deferred debts are paid before members' capital.", 4: "The costs of the liquidation are paid before floating charge holders." },
       why: "Preferential debts come before floating charges, and any shortfall on a fixed charge becomes an unsecured debt.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1d-14", o: "g1d", type: "mc", marks: 2, diff: 2,
@@ -1028,7 +1028,7 @@
       answer: 3,
       wrong: { 0: "A fixed charge holder takes the proceeds of its asset first.", 1: "The costs of the liquidation come before unsecured creditors.", 2: "Preferential creditors rank above unsecured creditors." },
       why: "Members get their capital back only after every creditor, including the unsecured ones, is paid.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1d-15", o: "g1d", type: "match", marks: 2, diff: 2,
@@ -1037,7 +1037,7 @@
       cols: ["First", "Second", "Third", "Fourth"],
       answer: [2, 0, 3, 1],
       why: "Once fixed charge holders have their assets, the costs of the liquidation come first, then preferential creditors, then floating charge holders, then unsecured creditors.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // G1(d): purpose of administration
@@ -1048,7 +1048,7 @@
       answer: 1,
       wrong: { 0: "A quick break-up sale is what administration tries to avoid.", 2: "Members come last; returning capital is not an aim of administration." },
       why: "Administration aims first to rescue the company itself, so that it survives as a going concern.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1e-02", o: "g1e", type: "mc", marks: 1, diff: 1,
@@ -1057,7 +1057,7 @@
       answer: 1,
       wrong: { 0: "A rescued company can return to its directors' control and carry on trading." },
       why: "If administration achieves its first aim, the company survives. Liquidation follows only if rescue fails.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1e-03", o: "g1e", type: "mc", marks: 1, diff: 2,
@@ -1066,7 +1066,7 @@
       answer: 0,
       wrong: { 1: "The administrator does not act for the appointing creditor alone.", 2: "Paying secured creditors is the third aim, not the second." },
       why: "The second aim looks to the creditors as a whole, often achieved by selling the business as a going concern.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1e-04", o: "g1e", type: "mr", marks: 1, diff: 1,
@@ -1079,7 +1079,7 @@
       answer: [0, 2],
       wrong: { 1: "In administration the administrator takes control; directors need consent to use their powers." },
       why: "Administration freezes creditors' claims while a rescue is tried, and a going-concern sale usually fetches more than a break-up.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1e-05", o: "g1e", type: "mc", marks: 1, diff: 1,
@@ -1088,7 +1088,7 @@
       answer: 0,
       wrong: { 1: "Directors stay in office but cannot use management powers without the administrator's consent.", 2: "Members have no management role in administration." },
       why: "The administrator takes over the management of the company's affairs, business and property.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1e-06", o: "g1e", type: "match", marks: 1, diff: 1,
@@ -1097,7 +1097,7 @@
       cols: ["Administration", "Liquidation"],
       answer: [1, 0],
       why: "Liquidation ends a company's life; administration aims first at rescue.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1e-07", o: "g1e", type: "mc", marks: 2, diff: 2,
@@ -1106,12 +1106,12 @@
         "Pay secured creditors; rescue the company; better result for creditors",
         "Better result for creditors; rescue the company; pay secured creditors",
         "Rescue the company; pay secured creditors; better result for creditors",
-        "Rescue the company; better result for creditors; pay secured or preferential creditors"
+        "Rescue the company; better result for creditors; pay secured creditors"
       ],
       answer: 3,
       wrong: { 0: "Paying secured creditors is the last aim, used only when the others cannot be achieved.", 1: "Rescue comes before a better result for the creditors.", 2: "A better result for creditors as a whole comes before paying secured creditors." },
       why: "The aims are a ladder: rescue first; if not reasonably practicable, a better result for the creditors as a whole; only then realising property for secured or preferential creditors.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1e-08", o: "g1e", type: "mc", marks: 2, diff: 2,
@@ -1125,7 +1125,7 @@
       answer: 1,
       wrong: { 0: "An MVL needs a solvent company and would close the business.", 2: "A CVL would close a business that has a future.", 3: "A petition could lead to a winding-up order and the end of the company." },
       why: "Administration protects a viable business with a moratorium while the administrator tries to rescue it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1e-09", o: "g1e", type: "mc", marks: 2, diff: 3,
@@ -1134,7 +1134,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: the creditors as a whole stay protected.", 1: "Statement 1 is also correct: the third aim is a last resort.", 3: "Both statements are correct." },
       why: "The third aim is a last resort, and even then the administrator must avoid needless harm to the creditors as a whole.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1e-10", o: "g1e", type: "match", marks: 2, diff: 2,
@@ -1148,7 +1148,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "Going-concern sales and the moratorium are the main benefits. If rescue fails, liquidation may follow, and administration is for companies in difficulty, not solvent ones.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1e-11", o: "g1e", type: "mr", marks: 2, diff: 2,
@@ -1163,7 +1163,7 @@
       answer: [0, 3],
       wrong: { 1: "The moratorium stops creditors enforcing security without consent.", 2: "Debts are not cancelled by administration.", 4: "The administrator, not the creditors, controls the company." },
       why: "A going-concern sale or rescue usually gives creditors more, and a surviving company remains a customer.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1e-12", o: "g1e", type: "mc", marks: 2, diff: 1,
@@ -1177,7 +1177,7 @@
       answer: 3,
       wrong: { 0: "Rescue is the first aim.", 1: "A better result for the creditors as a whole is the second aim.", 2: "Paying secured or preferential creditors is the third aim." },
       why: "Members never rank ahead of creditors, and returning their capital is not an aim of administration.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1e-13", o: "g1e", type: "mc", marks: 2, diff: 2,
@@ -1186,7 +1186,7 @@
       answer: 1,
       wrong: { 0: "The first aim is rescuing the company itself, which the administrator has ruled out.", 2: "The third aim is realising property only for secured or preferential creditors.", 3: "A better result for creditors as a whole is an aim of administration." },
       why: "When the company cannot be rescued, the administrator aims for a better result for the creditors as a whole, the second aim.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1e-14", o: "g1e", type: "match", marks: 2, diff: 2,
@@ -1199,7 +1199,7 @@
       cols: ["First aim", "Second aim", "Third aim"],
       answer: [0, 1, 2],
       why: "Survival of the company is rescue; a going-concern sale for creditors' benefit is the second aim; paying a secured creditor as the only option is the third.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // G1(e): appointment and moratorium
@@ -1210,7 +1210,7 @@
       answer: 2,
       wrong: { 0: "A company secretary is an officer of the company, not someone qualified to act in insolvency.", 1: "The company's own auditor is not the person the law requires." },
       why: "Only a qualified insolvency practitioner may act as an administrator.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1f-02", o: "g1f", type: "mc", marks: 1, diff: 1,
@@ -1219,7 +1219,7 @@
       answer: 0,
       wrong: { 1: "The law lets a qualifying floating charge holder appoint out of court by filing notice." },
       why: "A qualifying floating charge holder may appoint an administrator out of court, by filing the required notice at court.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1f-03", o: "g1f", type: "mc", marks: 1, diff: 1,
@@ -1228,7 +1228,7 @@
       answer: 1,
       wrong: { 0: "A poll is a way of voting at a meeting.", 2: "A petition starts a compulsory liquidation; it does not protect the company." },
       why: "The moratorium freezes enforcement and legal actions against the company while the administration lasts.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1f-04", o: "g1f", type: "mr", marks: 1, diff: 2,
@@ -1237,7 +1237,7 @@
       answer: [0, 2],
       wrong: { 1: "An unsecured creditor must apply to the court for an administration order." },
       why: "Out-of-court appointment is open to a qualifying floating charge holder and to the company or its directors.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1f-05", o: "g1f", type: "mc", marks: 1, diff: 1,
@@ -1246,7 +1246,7 @@
       answer: 1,
       wrong: { 0: "A customer who owes the company money is its debtor, not its creditor.", 2: "An auditor has no standing to apply for administration." },
       why: "The company, its directors or one or more creditors may apply to the court.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1f-06", o: "g1f", type: "match", marks: 1, diff: 2,
@@ -1259,7 +1259,7 @@
       cols: ["Needs consent", "Allowed without consent"],
       answer: [0, 0, 1],
       why: "The moratorium stops repossession and enforcement of security without consent. The administrator manages the business and may sell stock in the ordinary way.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1f-07", o: "g1f", type: "mc", marks: 2, diff: 2,
@@ -1273,21 +1273,21 @@
       answer: 2,
       wrong: { 0: "The moratorium stops legal proceedings, however genuine the claim.", 1: "Winding-up petitions are also frozen during administration.", 3: "Self-help would breach the moratorium and the law generally." },
       why: "During administration no legal proceedings may be started against the company without the administrator's consent or the court's permission.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1f-08", o: "g1f", type: "mc", marks: 2, diff: 2,
-      stem: "When will the court make an administration order?",
+      stem: "Coldwell Ltd is likely to become unable to pay its debts, and its directors apply to the court for an administration order.\nWhat else must the court be satisfied of before it makes the order?",
       options: [
-        "When the company is solvent and its members agree",
-        "Whenever the directors ask for one",
-        "When creditors holding 75% of the debts vote for it",
-        "When the company is or is likely to become unable to pay its debts, and the order is reasonably likely to achieve its purpose"
+        "That the members have first passed a special resolution for it",
+        "That the directors are willing to resign",
+        "That creditors holding 75% of the debts agree to it",
+        "That the order is reasonably likely to achieve its purpose"
       ],
       answer: 3,
-      wrong: { 0: "Administration is for companies in financial difficulty, not solvent ones.", 1: "A request is not enough; the court must be satisfied of the conditions.", 2: "No creditors' vote is required for the court to make the order." },
+      wrong: { 0: "The directors may apply themselves; no members' resolution is needed.", 1: "Directors stay in office in administration; their resignation is not a condition.", 2: "No creditors' vote is required for the court to make the order." },
       why: "The court must be satisfied both that the company is, or is likely to become, unable to pay its debts and that administration is reasonably likely to achieve its purpose.",
-      rev: []
+      rev: ['fact']
     },
     {
       id: "g1f-09", o: "g1f", type: "mc", marks: 2, diff: 2,
@@ -1296,7 +1296,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: directors stay in office, though the administrator may remove them.", 2: "Only statement 1 is correct.", 3: "Statement 1 is correct: an administrative receiver must vacate office." },
       why: "An administrator replaces any administrative receiver. Directors remain in office but need the administrator's consent to use management powers.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1f-10", o: "g1f", type: "match", marks: 2, diff: 2,
@@ -1310,7 +1310,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 0],
       why: "The administration must be disclosed on business documents. Employees are not automatically dismissed. The moratorium stops a winding up, and directors need consent to use management powers.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1f-11", o: "g1f", type: "mr", marks: 2, diff: 2,
@@ -1325,7 +1325,7 @@
       answer: [0, 2],
       wrong: { 1: "The moratorium freezes claims; it does not cancel them.", 3: "Creditors are paid later, if at all, according to the proposals or the legal order.", 4: "Shares are not cancelled by administration." },
       why: "The moratorium stops creditors enforcing security and taking legal action without the administrator's consent or the court's permission.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1f-12", o: "g1f", type: "mc", marks: 2, diff: 2,
@@ -1339,7 +1339,7 @@
       answer: 3,
       wrong: { 0: "A qualifying floating charge holder need not go through a hearing.", 1: "Seizing assets is not a route into administration.", 2: "The members' consent is not needed." },
       why: "A charge over the whole of the company's property is a qualifying floating charge, whose holder may appoint an administrator by filing notice at court.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1f-13", o: "g1f", type: "mc", marks: 2, diff: 2,
@@ -1353,7 +1353,7 @@
       answer: 2,
       wrong: { 0: "A qualifying floating charge holder may appoint out of court.", 1: "The company may appoint out of court.", 3: "The directors may appoint out of court." },
       why: "An unsecured creditor must apply to the court for an administration order; out-of-court appointment is for qualifying floating charge holders and the company or its directors.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1f-14", o: "g1f", type: "match", marks: 2, diff: 2,
@@ -1362,7 +1362,7 @@
       cols: ["Only by applying to the court", "May also appoint out of court"],
       answer: [0, 1, 1],
       why: "Unsecured creditors must apply to the court. A qualifying floating charge holder and the directors may appoint out of court by filing notice.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // G1(e): powers and duties of an administrator
@@ -1373,7 +1373,7 @@
       answer: 0,
       wrong: { 1: "An administrator is not employed by the company.", 2: "An administrator need hold no shares and does not act as one." },
       why: "In exercising the powers, the administrator acts as the company's agent.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1g-02", o: "g1g", type: "mc", marks: 1, diff: 1,
@@ -1382,7 +1382,7 @@
       answer: 0,
       wrong: { 1: "The law gives the administrator this power so that the board does not obstruct the administration." },
       why: "Among the administrator's powers is the power to remove any director and appoint new ones.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1g-03", o: "g1g", type: "mc", marks: 1, diff: 2,
@@ -1391,7 +1391,7 @@
       answer: 1,
       wrong: { 0: "The duty is owed to the creditors as a whole, not to profit for the members.", 2: "An administrator reports to creditors and the court; secrecy is no part of the duty." },
       why: "The law requires an administrator to act as quickly and efficiently as is reasonably practicable.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1g-04", o: "g1g", type: "mr", marks: 1, diff: 2,
@@ -1404,7 +1404,7 @@
       answer: [0, 2],
       wrong: { 1: "An administrator manages the company but has no power to cancel its shares." },
       why: "An administrator may call meetings and may deal with property under a floating charge as if it were not charged.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1g-05", o: "g1g", type: "mc", marks: 1, diff: 1,
@@ -1413,16 +1413,16 @@
       answer: 1,
       wrong: { 0: "Members receive the proposals but do not approve them.", 2: "Directors do not approve the administrator's plan." },
       why: "The administrator's proposals go to the creditors, who decide whether to approve them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1g-06", o: "g1g", type: "match", marks: 1, diff: 2,
-      stem: "Can the administrator sell each of the following without the court's permission?",
+      stem: "The charge holders do not consent. Can the administrator sell each of the following without the court's permission?",
       rows: ["Stock under a floating charge", "A machine under a fixed charge"],
       cols: ["Yes", "No"],
       answer: [0, 1],
       why: "Floating-charge property may be sold as if uncharged. Fixed-charge property needs the court's permission (or the charge holder's consent).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1g-07", o: "g1g", type: "mc", marks: 2, diff: 3,
@@ -1431,26 +1431,26 @@
         "The administrator may sell it freely, as a power of management",
         "The warehouse can never be sold while Wexford objects",
         "Wexford may sell the warehouse itself despite the moratorium",
-        "The court may permit the sale, with the proceeds applied to Wexford's debt"
+        "The court may permit the sale, the proceeds going to Wexford"
       ],
       answer: 3,
       wrong: { 0: "Fixed-charge property cannot be sold without the court's permission or the holder's consent.", 1: "The court may authorise the sale over the charge holder's objection.", 2: "The moratorium stops Wexford enforcing its security without consent." },
       why: "If the court thinks the sale will help achieve the purpose of administration, it may authorise it, and the net proceeds go towards the secured debt.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1g-08", o: "g1g", type: "mc", marks: 2, diff: 2,
       stem: "An administrator sells stock that was subject to a floating charge held by Merrow Bank.\nWhat happens to Merrow's position?",
       options: [
         "It loses its security altogether",
-        "It must apply to court to reclaim the stock",
-        "It has the same priority over the proceeds as it had over the stock",
+        "It must apply to the court to reclaim the stock",
+        "Its priority moves to the sale proceeds",
         "It becomes a preferential creditor"
       ],
       answer: 2,
       wrong: { 0: "The security is not lost; it moves to the proceeds.", 1: "The buyer keeps the stock; the bank's rights are over the money instead.", 3: "Preferential status belongs mainly to employees' claims, not to charge holders." },
       why: "Where floating-charge property is sold, the holder keeps the same priority over the property that now represents it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1g-09", o: "g1g", type: "mc", marks: 2, diff: 2,
@@ -1459,7 +1459,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: the administrator manages in line with the approved proposals, not the members' wishes.", 2: "Only statement 1 is correct.", 3: "Statement 1 is correct: taking control of the property is a duty." },
       why: "An administrator must take control of the company's property and then manage the company in line with the proposals the creditors approved.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1g-10", o: "g1g", type: "match", marks: 2, diff: 2,
@@ -1473,7 +1473,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 0, 1],
       why: "The administrator can demand a statement of affairs and ask the court for directions, and creditors can challenge unfair harm in court. As the company's agent, the administrator is not liable for its existing debts.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1g-11", o: "g1g", type: "mr", marks: 2, diff: 2,
@@ -1488,7 +1488,7 @@
       answer: [1, 3],
       wrong: { 0: "The duty is owed to the creditors as a whole, not to the directors.", 2: "Members never rank ahead of creditors.", 4: "The administrator pursues the aims in order; trading at any cost could harm creditors." },
       why: "An administrator must act for the creditors as a whole and take control of the company's property.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1g-12", o: "g1g", type: "mc", marks: 2, diff: 2,
@@ -1502,7 +1502,7 @@
       answer: 2,
       wrong: { 0: "Carrying on the business is a central power of management.", 1: "The administrator may bring and defend proceedings for the company.", 3: "The administrator may raise money for the company." },
       why: "Members of a limited company are not liable for its debts, and an administrator cannot change that. The other powers are part of managing the company.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1g-13", o: "g1g", type: "mc", marks: 2, diff: 3,
@@ -1511,12 +1511,12 @@
         "The proposals take effect anyway, without approval",
         "The creditors take over and appoint new directors",
         "The company is dissolved at once, with no liquidation",
-        "The administrator reports to the court, which may end the appointment"
+        "The court may end the administrator's appointment"
       ],
       answer: 3,
       wrong: { 0: "Proposals bind only once the creditors approve them.", 1: "Creditors have no power to appoint directors.", 2: "Dissolution needs its own procedure; it does not follow at once." },
       why: "If the creditors do not approve the proposals, the administrator reports to the court, which may end the appointment or make any other order it thinks fit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1g-14", o: "g1g", type: "match", marks: 2, diff: 2,
@@ -1530,13 +1530,13 @@
       cols: ["Power", "Duty"],
       answer: [1, 0, 1, 0],
       why: "The administrator must act for the creditors as a whole and take control of the property; removing directors and selling stock are things the administrator may do.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
     {
       id: "mtq-g1-01", area: "g", o: ["g1b", "g1d"],
-      scenario: "Thorncliffe Press Ltd, a printing firm, cannot pay its debts. Its directors cannot say that it will pay them within 12 months, and its members are thinking of winding it up themselves. Aldwych Bank holds a fixed charge over the printing press and a floating charge over the stock. The staff are owed two weeks' wages, trade suppliers are owed for paper and ink, and there will be costs of the liquidation.",
+      scenario: "Thorncliffe Press Ltd, a printing firm, cannot pay its debts. Its directors cannot say that it will pay them within 12 months, and its members are thinking of winding it up themselves. Aldwych Bank holds a fixed charge over the printing press and a floating charge over the stock. The staff are owed two weeks' wages, trade suppliers are owed for paper and ink, and there will be costs of the liquidation. No share of the floating-charge assets is kept back for unsecured creditors.",
       items: [
         {
           id: "mtq-g1-01-1", type: "mc", marks: 2, diff: 2,
@@ -1549,7 +1549,7 @@
           answer: 1,
           wrong: { 0: "An MVL needs a declaration of solvency, which the directors cannot make.", 2: "A compulsory liquidation needs a court order on a petition, not just a resolution." },
           why: "The members can pass a special resolution to wind up an insolvent company, which starts a creditors' voluntary liquidation.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-g1-01-2", type: "match", marks: 2, diff: 2,
@@ -1558,7 +1558,7 @@
           cols: ["First", "Second", "Third", "Fourth"],
           answer: [3, 1, 2, 0],
           why: "The costs of the liquidation come first, then preferential wages, then the floating charge holder, then unsecured trade suppliers.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-g1-01-3", type: "mr", marks: 2, diff: 2,
@@ -1573,10 +1573,10 @@
           answer: [0, 2],
           wrong: { 1: "Preferential wages rank above unsecured suppliers, whatever the size of the debts.", 3: "In a CVL the creditors' choice of liquidator normally prevails.", 4: "The liquidator takes over and the directors' powers end." },
           why: "A fixed charge holder takes the proceeds of its asset first, and members come last, after every creditor.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };

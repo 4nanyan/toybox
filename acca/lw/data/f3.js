@@ -57,7 +57,7 @@
       points: [
         { h: "Ordinary resolution", t: "Passed by a **simple majority** (more than half) of the votes cast. It is the default for any decision that does not need more, such as **appointing** or **removing a director** or **removing the auditor**." },
         { h: "Special resolution", t: "Needs at least **75% of the votes cast**. The notice must set out the resolution's **full text** and say it is proposed as a special resolution." },
-        { h: "Uses of a special resolution", t: "**Altering the articles**, **changing the name**, **reducing share capital**, **re-registering** as a public or private company and starting a **voluntary winding up**." },
+        { h: "Uses of a special resolution", t: "**Altering the articles**, **changing the name** (unless the articles allow another method), **reducing share capital**, **re-registering** as a public or private company and starting a **voluntary winding up**." },
         { h: "Votes cast", t: "Majorities at a meeting count only the votes **actually cast**: members who abstain or stay away are left out of the sum." },
         { h: "Written resolution", t: "Only a **private company** may pass one. It is sent to every eligible member and passes once members holding the required share of the **total voting rights** agree; unanimity is not needed." },
         { h: "Not by written resolution", t: "Removing a **director** or an **auditor** before the end of their term must be done at a **meeting**, so that the person can be heard." },
@@ -67,7 +67,7 @@
         kind: "compare", title: "Resolutions compared",
         cols: ["Ordinary", "Special", "Written (private only)"],
         rows: [
-          { h: "Majority", cells: ["Over 50% of votes cast", "At least 75% of votes cast", "50% or 75% of all eligible votes"] },
+          { h: "Majority", cells: ["Over 50% of votes cast", "At least 75% of votes cast", "Over 50% or 75% of all eligible votes"] },
           { h: "Used for", cells: ["Default; remove director or auditor", "Articles, name, capital, winding up", "Most decisions of a private company"] },
           { h: "Not for", cells: ["Decisions that need a special one", "Nothing beyond the law's list", "Removing a director or auditor"] }
         ]
@@ -79,7 +79,7 @@
         { t: "Special notice", d: "Notice of 28 days given to the company of an intention to propose a resolution to remove a director or auditor." }
       ],
       example: {
-        scenario: "At a general meeting of Thornbury Ltd, a resolution to change the company's name gets 330 votes for and 120 against; 50 votes abstain.",
+        scenario: "Thornbury Ltd's articles set no other way of changing its name. At a general meeting, a resolution to change the name gets 330 votes for and 120 against; 50 votes abstain.",
         steps: [
           "Changing the name needs a special resolution: at least 75% of the votes cast.",
           "Votes cast are 330 + 120 = 450; the 50 abstentions are not counted.",
@@ -103,11 +103,11 @@
     },
     f3c: {
       cap: "Calling a meeting",
-      tldr: "Directors call general meetings; members with 5% or the court can force one; 14 days' notice is usual, 21 for a public company's AGM.",
+      tldr: "Directors call general meetings; members with enough of the votes, or the court, can force one; 14 days' notice is usual, 21 for a public company's AGM.",
       icon: "flag",
       points: [
         { h: "The board calls", t: "General meetings are normally called by the **directors**, acting as a board." },
-        { h: "Members can require one", t: "Members holding at least **5%** of the paid-up voting capital can require the directors to call a general meeting. The directors must call it within **21 days**, for a date within **28 days** of the notice." },
+        { h: "Members can require one", t: "Members holding a minimum share of the paid-up voting capital, set by law (**5%** under the rules most texts use, **10%** under some laws), can require the directors to call a general meeting. The directors must call it within **21 days**, for a date within **28 days** of the notice." },
         { h: "If the directors fail", t: "The members who made the request may **call the meeting themselves**. The company must repay their **reasonable expenses** and may recover them from the directors at fault." },
         { h: "The court", t: "If it is **impracticable** to call or hold a meeting in the normal way, the court may order one and set how it is run, even with a **quorum of one** (**Re El Sombrero Ltd**, 1958)." },
         { h: "Others", t: "A public company's directors must call a meeting if its **net assets fall to half or less** of its called-up share capital. A resigning **auditor** may require a meeting to explain the reasons." },
@@ -117,7 +117,7 @@
       visual: {
         kind: "flow", title: "When members want a meeting",
         steps: [
-          { h: "Members with 5% ask", t: "A request to the directors stating the business" },
+          { h: "Members with enough votes ask", t: "A request to the directors stating the business" },
           { h: "Directors call it", t: "Within 21 days, for a date within 28 days of the notice" },
           { h: "Directors do nothing", t: "The members who asked may call it themselves" },
           { h: "Costs repaid", t: "The company pays their reasonable expenses" },
@@ -130,9 +130,9 @@
         { t: "Requisition", d: "A request by members holding enough of the voting capital that forces the directors to call a general meeting." }
       ],
       example: {
-        scenario: "Members holding 7% of the paid-up voting capital of Ferncastle Ltd ask the directors to call a meeting to remove the chair. Five weeks later, nothing has happened.",
+        scenario: "Members holding 12% of the paid-up voting capital of Ferncastle Ltd ask the directors to call a meeting to remove the chair. Five weeks later, nothing has happened.",
         steps: [
-          "7% is above the 5% needed, so the request is valid.",
+          "12% is above the minimum the law sets (5% or, under some laws, 10%), so the request is valid.",
           "The directors had 21 days to call the meeting, and that time has passed.",
           "The members who asked may now call the meeting themselves.",
           "Ferncastle must repay their reasonable costs and may claim them back from the directors at fault.",
@@ -141,7 +141,7 @@
         answer: "The members can hold the meeting without the board, at the company's expense."
       },
       traps: [
-        { wrong: "Only the directors can ever call a meeting.", right: "Members with 5%, and the court, can force one." },
+        { wrong: "Only the directors can ever call a meeting.", right: "Members with enough of the voting capital, and the court, can force one." },
         { wrong: "Members who call a meeting pay the costs.", right: "The company repays their reasonable expenses." },
         { wrong: "Every general meeting needs 21 days' notice.", right: "14 clear days is the rule; 21 applies to a public company's AGM." }
       ],
@@ -161,7 +161,7 @@
         { h: "One is not a meeting", t: "A single person cannot form a meeting of a company with more members (**Sharp v Dawes**, 1876): decisions he takes alone are invalid." },
         { h: "The chair", t: "Usually the chair of the board. The **chair** keeps order, makes sure the business is dealt with, puts resolutions to the vote, **declares the result** and may adjourn if disorder stops the meeting." },
         { h: "Show of hands", t: "Each member present has **one vote**, however many shares they hold. The chair's declaration of the result stands unless a poll is demanded." },
-        { h: "Poll", t: "Each member usually has **one vote per share**. The chair, at least **five** members with votes, or members with **10%** of the voting rights may demand one. The poll result replaces the show of hands." },
+        { h: "Poll", t: "Each member usually has **one vote per share**. Besides the chair, **members** may demand one: the law sets how many are needed (for example **five** members with votes, or members with **10%** of the voting rights). The poll result replaces the show of hands." },
         { h: "Proxies", t: "Every member entitled to vote may appoint a **proxy**, who **need not be a member**, to attend, speak and vote for them. The notice of the meeting must say so." },
         { h: "Minutes", t: "The company must keep **minutes** of general meetings for at least **ten years**. Minutes signed by the chair are **evidence** of what was decided." }
       ],
@@ -185,7 +185,7 @@
         scenario: "At a meeting of Gorsefield Ltd, a resolution is carried on a show of hands by 14 members to 6. Ula, who holds 30% of the voting shares, demands a poll. On the poll 2,400 shares vote for and 3,600 against.",
         steps: [
           "On a show of hands each member has one vote, so 14 to 6 carries the resolution.",
-          "Ula holds more than 10% of the voting rights, so her demand for a poll is valid.",
+          "Ula holds 30% of the voting rights, well above the share needed to demand a poll, so her demand is valid.",
           "On a poll the votes count by shares: 2,400 for, 3,600 against.",
           "The poll result replaces the show of hands."
         ],
@@ -213,7 +213,7 @@
       answer: 1,
       wrong: { 0: "A private company need not hold an AGM unless its articles require one.", 2: "Being dormant does not create a duty to hold an AGM; the duty depends on being a public company." },
       why: "The law requires every public company to hold an AGM each year, within six months of its financial year end. Private companies are free of this rule unless their articles impose it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3a-02", o: "f3a", type: "mc", marks: 1, diff: 1,
@@ -222,7 +222,7 @@
       answer: 1,
       wrong: { 0: "Only public companies must hold an AGM; a private company holds one only if its articles require it." },
       why: "A private company has no legal duty to hold an AGM. It may still choose to, or be bound to by its articles, and it can take most decisions by written resolution.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3a-03", o: "f3a", type: "mc", marks: 1, diff: 1,
@@ -231,7 +231,7 @@
       answer: 2,
       wrong: { 0: "Three months is too short; the law allows six.", 1: "Nine months is longer than the law allows." },
       why: "The AGM of a public company must be held within six months of the day after its financial year ends.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3a-04", o: "f3a", type: "mr", marks: 1, diff: 1,
@@ -244,7 +244,7 @@
       answer: [0, 2],
       wrong: { 1: "Day-to-day spending is management, which belongs to the board, not the members." },
       why: "The AGM is where the members receive the accounts and reports and appoint the auditor. Running the business from week to week is left to the directors.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3a-05", o: "f3a", type: "match", marks: 1, diff: 1,
@@ -257,7 +257,7 @@
       cols: ["Annual general meeting", "Other general meeting", "Board meeting"],
       answer: [2, 1, 0],
       why: "Directors decide at board meetings. A members' meeting called when needed is a general meeting other than the AGM. The yearly members' meeting that receives the accounts is the AGM.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3a-06", o: "f3a", type: "mc", marks: 1, diff: 1,
@@ -266,7 +266,7 @@
       answer: 1,
       wrong: { 0: "Employees have no vote at a general meeting unless they are also members.", 2: "The auditor may attend and speak on audit matters but does not vote." },
       why: "A general meeting is a meeting of the company's members, who vote on the decisions the law or the articles keep for them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3a-07", o: "f3a", type: "mc", marks: 2, diff: 2,
@@ -280,7 +280,7 @@
       answer: 3,
       wrong: { 0: "The six-month rule applies to public companies only.", 1: "Paying a dividend creates no duty to hold an AGM.", 2: "A private company may hold an AGM if it wishes; it just need not." },
       why: "A private company need not hold an AGM. If its articles are changed to require one, it must follow them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3a-08", o: "f3a", type: "mc", marks: 2, diff: 2,
@@ -289,7 +289,7 @@
       answer: 1,
       wrong: { 0: "This allows only three months; the law allows six.", 2: "This is nine months after the year end, too late.", 3: "This is a full year later, far beyond the six months allowed." },
       why: "A public company must hold its AGM within six months of its year end. Six months from 31 December 2026 ends on 30 June 2027.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3a-09", o: "f3a", type: "mc", marks: 2, diff: 2,
@@ -298,7 +298,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: directors call general meetings whenever needed, and members can force one.", 2: "Only statement 1 is correct; statement 2 is wrong.", 3: "Statement 1 is correct: the AGM is a general meeting of the members held yearly." },
       why: "The AGM is a general meeting held once a year. Other general meetings are usually called by the directors at any time, so a court order is only a last resort.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3a-10", o: "f3a", type: "match", marks: 2, diff: 2,
@@ -312,7 +312,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Any company may call a general meeting when business needs it, and the members vote there. A board meeting is a separate meeting of the directors, not a general meeting.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3a-11", o: "f3a", type: "mr", marks: 2, diff: 2,
@@ -327,7 +327,7 @@
       answer: [0, 2],
       wrong: { 1: "The six-month AGM rule applies to public companies only.", 3: "A private company may hold general meetings and must do so for some decisions, such as removing a director.", 4: "Board decisions are taken by the directors, not by the members in general meeting." },
       why: "Private companies have no duty to hold an AGM and may use written resolutions for most members' decisions, which saves the cost of meetings.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3a-12", o: "f3a", type: "mc", marks: 2, diff: 2,
@@ -341,7 +341,7 @@
       answer: 2,
       wrong: { 0: "Laying the accounts is a normal item of AGM business.", 1: "Re-electing retiring directors is usual AGM business.", 3: "Members commonly declare the final dividend, as the directors recommend, at the AGM." },
       why: "Pricing is part of managing the business, which the articles give to the board. The AGM deals with the members' yearly matters: accounts, auditor, directors and dividend.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3a-13", o: "f3a", type: "match", marks: 2, diff: 2,
@@ -355,7 +355,7 @@
       cols: ["Board of directors", "Members in general meeting"],
       answer: [0, 1, 0, 1],
       why: "The board runs the business and recommends dividends. Removing a director and changing the articles are decisions the law keeps for the members.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3a-14", o: "f3a", type: "mc", marks: 2, diff: 3,
@@ -369,7 +369,7 @@
       answer: 1,
       wrong: { 0: "Articles can be changed at any general meeting, not only the AGM.", 2: "Altering the articles needs a special resolution of the members, not a board decision.", 3: "The court is not needed: the board can call a meeting itself." },
       why: "Directors can call a general meeting whenever business needs it. The members then decide on the change by special resolution.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // F3(b): ordinary, special and written resolutions
@@ -380,7 +380,7 @@
       answer: 0,
       wrong: { 1: "75% is the majority for a special resolution.", 2: "Unanimity is not needed for an ordinary resolution." },
       why: "An ordinary resolution needs more than half of the votes cast, a simple majority.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3b-02", o: "f3b", type: "mc", marks: 1, diff: 1,
@@ -389,7 +389,7 @@
       answer: 2,
       wrong: { 0: "A bare majority passes only an ordinary resolution.", 1: "90% is a short-notice threshold, not the majority for a special resolution." },
       why: "A special resolution is passed by a majority of at least three quarters of the votes cast.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3b-03", o: "f3b", type: "mc", marks: 1, diff: 1,
@@ -398,16 +398,16 @@
       answer: 1,
       wrong: { 0: "The written resolution procedure is open to private companies only." },
       why: "Only a private company may pass members' resolutions in writing. A public company must hold a meeting.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3b-04", o: "f3b", type: "mr", marks: 1, diff: 1,
-      stem: "Which TWO of the following decisions need a special resolution?",
+      stem: "The articles set no other method for any of these. Which TWO of the following decisions need a special resolution?",
       options: ["Changing the company's name", "Appointing a director", "Altering the articles"],
       answer: [0, 2],
       wrong: { 1: "A director is appointed by ordinary resolution." },
       why: "Changing the name and altering the articles are major changes to the company's constitution, so the law requires a 75% majority.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3b-05", o: "f3b", type: "match", marks: 1, diff: 2,
@@ -416,7 +416,7 @@
       cols: ["Ordinary resolution", "Special resolution"],
       answer: [1, 0, 1],
       why: "Reducing capital and re-registering change the company's structure, so they need a special resolution. Removing a director needs only an ordinary resolution, after special notice.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3b-06", o: "f3b", type: "mc", marks: 1, diff: 2,
@@ -425,7 +425,7 @@
       answer: 1,
       wrong: { 0: "A special resolution needs at least 75% of the votes cast.", 2: "60% is more than half, enough for an ordinary resolution." },
       why: "60% is a simple majority, which passes an ordinary resolution, but it is below the 75% a special resolution needs.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3b-07", o: "f3b", type: "mc", marks: 2, diff: 2,
@@ -439,7 +439,7 @@
       answer: 2,
       wrong: { 0: "Abstentions are not votes cast, so they are left out of the sum.", 1: "The vote reaches 75% of the votes cast, so it passes as a special resolution.", 3: "A special resolution needs 75%, not every vote." },
       why: "Majorities at a meeting are counted on votes actually cast. 300 out of 400 is exactly 75%, which is enough for a special resolution.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3b-08", o: "f3b", type: "mc", marks: 2, diff: 3,
@@ -453,7 +453,7 @@
       answer: 3,
       wrong: { 0: "A written resolution counts all eligible voting rights, not only replies.", 1: "Silence is not agreement; members must signify agreement.", 2: "Unanimity is not needed for a written resolution." },
       why: "A written ordinary resolution needs a simple majority of the total voting rights of eligible members: more than 500 of the 1,000 votes. 450 is not enough.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3b-09", o: "f3b", type: "mc", marks: 2, diff: 2,
@@ -467,7 +467,7 @@
       answer: 1,
       wrong: { 0: "Altering the articles may be done by written special resolution.", 2: "A change of name may be made by written special resolution.", 3: "Members may approve such a contract by written resolution." },
       why: "Removing a director (or an auditor) before the term ends must be done at a meeting, so that the person can be heard. Other decisions may be taken in writing.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3b-10", o: "f3b", type: "match", marks: 2, diff: 2,
@@ -481,7 +481,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 1, 0],
       why: "A special resolution's text must appear in the notice. Only votes cast count, so abstentions count for neither side. A written resolution needs the usual majority, not unanimity. Removing a director needs 28 days' special notice.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3b-11", o: "f3b", type: "mc", marks: 2, diff: 2,
@@ -490,11 +490,11 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: removing an auditor early must be done at a meeting.", 2: "Only statement 1 is correct.", 3: "Statement 1 is correct: a written special resolution needs 75% of all eligible votes." },
       why: "Written resolutions use the meeting majorities but count every eligible vote. Removing a director or auditor before the term ends cannot be done in writing.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3b-12", o: "f3b", type: "mr", marks: 2, diff: 2,
-      stem: "Which TWO of the following may be done by ordinary resolution?",
+      stem: "The articles set no rule of their own for any of these. Which TWO of the following may be done by ordinary resolution?",
       options: [
         "Removing the auditor",
         "Reducing the share capital",
@@ -505,7 +505,7 @@
       answer: [0, 3],
       wrong: { 1: "A reduction of capital needs a special resolution.", 2: "A change of name needs a special resolution.", 4: "A voluntary winding up is started by special resolution." },
       why: "An ordinary resolution is the default. Removing an auditor (after special notice) and appointing a director need only a simple majority.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3b-13", o: "f3b", type: "match", marks: 2, diff: 2,
@@ -519,7 +519,7 @@
       cols: ["Ordinary resolution", "Special resolution"],
       answer: [1, 0, 1, 0],
       why: "Winding up voluntarily and re-registering are major changes needing 75%. Appointing a director and removing an auditor need a simple majority.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3b-14", o: "f3b", type: "mc", marks: 2, diff: 2,
@@ -533,7 +533,7 @@
       answer: 0,
       wrong: { 1: "A simple majority passes only an ordinary resolution; altering the articles needs a special one.", 2: "Special notice is for removing a director or auditor and does not lower the majority needed.", 3: "Articles may be altered by special resolution." },
       why: "Altering the articles requires a special resolution, passed by at least 75% of the votes cast. 70% falls short.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3b-15", o: "f3b", type: "mc", marks: 1, diff: 1,
@@ -542,7 +542,7 @@
       answer: 2,
       wrong: { 0: "14 days is the usual notice of a general meeting, not special notice.", 1: "21 days is the notice of a public company's AGM." },
       why: "Special notice of 28 days must be given to the company of a resolution to remove a director or auditor.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // F3(c): calling a meeting and notice
@@ -553,16 +553,16 @@
       answer: 2,
       wrong: { 0: "An auditor may require a meeting in limited cases but does not normally call them.", 1: "The secretary sends notices on the board's instructions but does not decide alone to call a meeting." },
       why: "The directors, acting as a board, have the power to call general meetings.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3c-02", o: "f3c", type: "mc", marks: 1, diff: 1,
-      stem: "Members holding at least ________ of the paid-up voting capital can require the directors to call a general meeting.\nWhich figure correctly completes this sentence?",
-      options: ["5%", "10%", "25%"],
-      answer: 0,
-      wrong: { 1: "10% is a threshold for demanding a poll, not for requiring a meeting.", 2: "25% is far more than the law requires." },
-      why: "Members with 5% of the paid-up voting capital can force the directors to call a general meeting.",
-      rev: []
+      stem: "Members holding the minimum share of the paid-up voting capital that the law sets can require ________ to call a general meeting.\nWhich words correctly complete this sentence?",
+      options: ["the auditor", "the directors", "the registrar"],
+      answer: 1,
+      wrong: { 0: "The auditor has no duty to call a meeting at the members' request.", 2: "The registrar of companies keeps the public register and does not call companies' meetings." },
+      why: "A valid members' request obliges the directors to call a general meeting within a set time; if they fail, the members who asked may call it themselves.",
+      rev: ['fact']
     },
     {
       id: "f3c-03", o: "f3c", type: "mc", marks: 1, diff: 1,
@@ -571,7 +571,7 @@
       answer: 0,
       wrong: { 1: "The law gives the requesting members this power, and the company repays their reasonable costs." },
       why: "Where directors fail to call a requested meeting in time, the members who asked may call it, and the company must repay their reasonable expenses.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3c-04", o: "f3c", type: "mc", marks: 1, diff: 1,
@@ -580,7 +580,7 @@
       answer: 1,
       wrong: { 0: "Seven days is less than the law requires.", 2: "28 days is the special notice period, not the notice of a meeting." },
       why: "A general meeting needs at least 14 clear days' notice. Only a public company's AGM needs 21.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3c-05", o: "f3c", type: "mr", marks: 1, diff: 1,
@@ -593,7 +593,7 @@
       answer: [0, 2],
       wrong: { 1: "How members will vote is not known in advance and is not part of the notice." },
       why: "Members need to know when and where the meeting is and what it will deal with, so they can decide whether to attend or send a proxy.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3c-06", o: "f3c", type: "match", marks: 1, diff: 2,
@@ -602,7 +602,7 @@
       cols: ["14 clear days", "21 clear days", "28 clear days"],
       answer: [1, 0],
       why: "A public company's AGM needs 21 clear days. Other general meetings, including all those of a private company, need 14.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3c-07", o: "f3c", type: "mc", marks: 2, diff: 3,
@@ -616,7 +616,7 @@
       answer: 2,
       wrong: { 0: "Directors cannot be removed before their term ends by written resolution.", 1: "Without a court order, one person cannot form a quorate meeting of a company with three members.", 3: "The court can step in where holding a meeting is impracticable." },
       why: "In Re El Sombrero Ltd (1958) the court ordered a meeting with a quorum of one where minority members blocked the quorum to stop the majority acting.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3c-08", o: "f3c", type: "mc", marks: 2, diff: 2,
@@ -630,7 +630,7 @@
       answer: 3,
       wrong: { 0: "75% is the majority for a special resolution, not for short notice.", 1: "Unanimity is needed for a public company's AGM, not for a private company's general meeting.", 2: "Short notice protects members, so members, not directors, must agree." },
       why: "A private company's general meeting may be held at short notice if a majority holding at least 90% of the voting shares agrees (95% for a public company).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3c-09", o: "f3c", type: "mc", marks: 2, diff: 2,
@@ -644,7 +644,7 @@
       answer: 3,
       wrong: { 0: "90% is the private company figure for other general meetings.", 1: "95% applies to a public company's other general meetings, not its AGM.", 2: "Neither the chair nor the auditor can waive members' notice." },
       why: "Because the AGM is the members' yearly chance to hold the board to account, short notice of a public company's AGM needs every member entitled to attend and vote to agree.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3c-10", o: "f3c", type: "mc", marks: 2, diff: 2,
@@ -653,7 +653,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: a serious loss of capital obliges the directors to call a meeting.", 1: "Statement 1 is also correct: the court has this power.", 3: "Both statements are correct." },
       why: "The court can order a meeting where it cannot otherwise be called or held. A public company that loses half its called-up capital in net assets must call a meeting to consider what to do.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3c-11", o: "f3c", type: "match", marks: 2, diff: 2,
@@ -667,36 +667,36 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Directors have 21 days to call a requested meeting; if they fail, the company repays the members' reasonable costs. Special notice goes to the company. Short notice needs agreement by members, not directors.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3c-12", o: "f3c", type: "mr", marks: 2, diff: 2,
       stem: "Apart from the directors, which TWO of the following can cause a general meeting to be held?",
       options: [
-        "Members holding 5% of the paid-up voting capital",
+        "Members holding enough of the paid-up voting capital",
         "A trade creditor owed money",
         "Any single member, however few shares they hold",
         "The court",
         "The company's bank"
       ],
       answer: [0, 3],
-      wrong: { 1: "Creditors are not members and have no power to call a general meeting.", 2: "A member needs 5% of the paid-up voting capital, alone or with others.", 4: "A lender is an outsider with no right to call a members' meeting." },
-      why: "Members with 5% of the paid-up voting capital can require a meeting, and the court can order one when it is impracticable to call it normally.",
-      rev: []
+      wrong: { 1: "Creditors are not members and have no power to call a general meeting.", 2: "A member needs the minimum share of the paid-up voting capital the law sets, alone or with others.", 4: "A lender is an outsider with no right to call a members' meeting." },
+      why: "Members with enough of the paid-up voting capital can require a meeting, and the court can order one when it is impracticable to call it normally.",
+      rev: ['solve', 'fact']
     },
     {
       id: "f3c-13", o: "f3c", type: "mc", marks: 2, diff: 2,
-      stem: "On 1 March, members of Rowntree Ltd holding 6% of the paid-up voting capital ask the directors to call a meeting. By 15 April the directors have done nothing.\nWhat may the members do?",
+      stem: "On 1 March, members of Rowntree Ltd holding 12% of the paid-up voting capital, more than the law requires, ask the directors to call a meeting. By 15 April the directors have done nothing.\nWhat may the members do?",
       options: [
-        "Call the meeting themselves, with reasonable costs repaid by the company",
+        "Call it themselves, the company repaying their costs",
         "Nothing until the next AGM, as only the board may call meetings",
-        "Nothing, as at least 10% of the capital is needed",
+        "Nothing, as the directors may refuse any members' request",
         "Only apply to the court, which alone may call the meeting"
       ],
       answer: 0,
-      wrong: { 1: "Members with 5% or more can force a meeting, so they need not wait.", 2: "5%, not 10%, is the threshold for requiring a meeting.", 3: "The law lets the requesting members call the meeting themselves; the court is not the only route." },
+      wrong: { 1: "Members with enough of the voting capital can force a meeting, so they need not wait.", 2: "A valid request binds the directors; they cannot simply refuse it.", 3: "The law lets the requesting members call the meeting themselves; the court is not the only route." },
       why: "The directors had 21 days to call the meeting and failed. The requesting members may call it, and the company must repay their reasonable expenses.",
-      rev: []
+      rev: ['fact']
     },
     {
       id: "f3c-14", o: "f3c", type: "mc", marks: 1, diff: 2,
@@ -705,7 +705,7 @@
       answer: 0,
       wrong: { 1: "The law gives a resigning auditor this right, so that members learn of any concerns behind the resignation." },
       why: "A resigning auditor who has matters to bring to the members' attention may require the directors to call a general meeting to consider them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // F3(d): running a meeting
@@ -716,7 +716,7 @@
       answer: 1,
       wrong: { 0: "A quorum of one applies only to a single-member company.", 2: "Three is more than the general rule requires." },
       why: "The general rule is a quorum of two qualifying persons, such as members, proxies or company representatives.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3d-02", o: "f3d", type: "mc", marks: 1, diff: 1,
@@ -725,7 +725,7 @@
       answer: 1,
       wrong: { 0: "A proxy need not be a member; any person may be appointed." },
       why: "A member may appoint anyone as proxy to attend, speak and vote on the member's behalf.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3d-03", o: "f3d", type: "mc", marks: 1, diff: 1,
@@ -734,7 +734,7 @@
       answer: 1,
       wrong: { 0: "On a show of hands each member present has one vote, whatever the shareholding.", 2: "Directors vote at board meetings; shares do not count there." },
       why: "A poll weighs votes by shareholding, usually one vote per share.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3d-04", o: "f3d", type: "mc", marks: 1, diff: 1,
@@ -743,7 +743,7 @@
       answer: 2,
       wrong: { 0: "Votes per share are counted on a poll.", 1: "Length of membership has no effect on voting." },
       why: "A show of hands gives one vote to each member present. It is quick but ignores the size of shareholdings.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3d-05", o: "f3d", type: "mr", marks: 1, diff: 1,
@@ -756,7 +756,7 @@
       answer: [0, 1],
       wrong: { 2: "Resolutions pass or fail on the members' votes, not on the chair's own decision." },
       why: "The chair runs the meeting, puts resolutions to the vote and declares the results; the members decide.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3d-06", o: "f3d", type: "match", marks: 1, diff: 1,
@@ -765,7 +765,7 @@
       cols: ["Show of hands", "Poll"],
       answer: [0, 1],
       why: "A show of hands counts heads; a poll counts shares.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3d-07", o: "f3d", type: "mc", marks: 2, diff: 2,
@@ -779,21 +779,21 @@
       answer: 3,
       wrong: { 0: "A meeting needs a quorum; one person cannot be a meeting of a 40-member company.", 1: "The size of his holding does not make one person a meeting.", 2: "The resolution was never validly passed; there is no time limit for objection that saves it." },
       why: "In Sharp v Dawes (1876) one person present was held not to be a meeting. With no quorum, no business can validly be done.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3d-08", o: "f3d", type: "mc", marks: 2, diff: 2,
-      stem: "Under the general rule, who may demand a poll at a general meeting?",
+      stem: "Which of the following is true of the right to demand a poll at a general meeting?",
       options: [
-        "Only the chair of the meeting",
-        "The chair, five or more voting members, or members with 10% of the voting rights",
-        "Only members who are also directors",
-        "Any member, but only before the meeting opens"
+        "Only the chair of the meeting may demand one",
+        "Members may demand one, not only the chair",
+        "Only members who are also directors may demand one",
+        "It must be demanded before the meeting opens"
       ],
       answer: 1,
       wrong: { 0: "Members also have a right to demand a poll; it is not the chair's alone.", 2: "The right belongs to members, whether or not they are directors.", 3: "A poll is demanded at the meeting, on or before the result of a show of hands is declared." },
-      why: "The law protects the right to demand a poll: the chair, at least five members with votes, or members holding 10% of the voting rights may demand one.",
-      rev: []
+      why: "The law protects members' right to demand a poll: besides the chair, a set number of members with votes, or members with a set share of the voting rights, may demand one.",
+      rev: ['fact']
     },
     {
       id: "f3d-09", o: "f3d", type: "mc", marks: 2, diff: 2,
@@ -802,12 +802,12 @@
         "It passes, as the show of hands came first",
         "It passes, as more members voted for it",
         "It must be voted on again at a new meeting",
-        "It fails, as the poll replaces the show of hands"
+        "It fails, as the poll result now decides"
       ],
       answer: 3,
       wrong: { 0: "Once a poll is validly demanded, the show of hands no longer decides.", 1: "The number of members counts only on a show of hands; the poll counts shares.", 2: "The poll settles the matter; no new meeting is needed." },
       why: "A valid poll decides the resolution, and on a poll votes count by shares: 3,000 for against 5,000 against.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3d-10", o: "f3d", type: "mc", marks: 2, diff: 2,
@@ -816,7 +816,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: minutes must be kept for at least ten years.", 2: "Only statement 1 is correct.", 3: "Statement 1 is correct: signed minutes are evidence of the proceedings." },
       why: "A company must keep minutes of general meetings for at least ten years, and minutes signed by the chair are evidence of the decisions taken.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3d-11", o: "f3d", type: "match", marks: 2, diff: 2,
@@ -830,7 +830,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 0, 1],
       why: "A proxy may attend, speak and vote, and the notice must state the right to appoint one. Appointing a proxy does not stop the member attending in person.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3d-12", o: "f3d", type: "mr", marks: 2, diff: 2,
@@ -845,7 +845,7 @@
       answer: [0, 3],
       wrong: { 1: "The quorum is a number of people present, not a voting majority.", 2: "Proxies are qualifying persons and count towards the quorum.", 4: "The general rule is two qualifying persons, unless the articles say otherwise." },
       why: "Business done without a quorum is invalid. A company with one member is the exception: one qualifying person is a quorum.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3d-13", o: "f3d", type: "mc", marks: 2, diff: 2,
@@ -859,7 +859,7 @@
       answer: 3,
       wrong: { 0: "Keeping order is a central part of the chair's role.", 1: "The chair may adjourn a meeting that cannot continue because of disorder.", 2: "The chair declares the result of each vote." },
       why: "A valid demand for a poll is a member's right that the chair must respect; the chair cannot override it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3d-14", o: "f3d", type: "match", marks: 2, diff: 1,
@@ -873,7 +873,7 @@
       cols: ["Proxy", "Quorum", "Poll", "Minutes"],
       answer: [0, 1, 2, 3],
       why: "A proxy acts for a member; the quorum is the minimum attendance; a poll counts votes by shares; minutes record the proceedings.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -885,15 +885,15 @@
           id: "mtq-f3-01-1", type: "mc", marks: 2, diff: 2,
           stem: "How can Pieter be removed as a director before his term ends?",
           options: [
-            "By a written resolution signed by Nadia alone",
-            "By a special resolution at a general meeting",
-            "By an ordinary resolution at a meeting, after 28 days' special notice",
-            "By a resolution of the other directors"
+            "By a written resolution signed by Nadia alone, as majority holder",
+            "Only by a special resolution at a general meeting",
+            "By ordinary resolution at a meeting, on special notice",
+            "By a resolution of the other directors at a board meeting"
           ],
           answer: 2,
-          wrong: { 0: "A director cannot be removed early by written resolution, as he must be able to be heard at a meeting.", 1: "A simple majority is enough; a special resolution is not needed.", 3: "Removing a director is a decision for the members, not the board." },
+          wrong: { 0: "A director cannot be removed early by written resolution, as he must be able to be heard at a meeting.", 1: "A simple majority is enough; a special resolution is not required.", 3: "Removing a director is a decision for the members, not the board." },
           why: "A director is removed by ordinary resolution at a general meeting, and special notice of 28 days must be given to the company.",
-          rev: []
+          rev: ['fact']
         },
         {
           id: "mtq-f3-01-2", type: "match", marks: 2, diff: 2,
@@ -907,7 +907,7 @@
           cols: ["Yes", "No"],
           answer: [0, 1, 0, 0],
           why: "770 of 1,000 votes is 77%, enough for a special resolution; Nadia's 520 (52%) is a simple majority but below 75%. On a show of hands each member present has one vote.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-f3-01-3", type: "mr", marks: 2, diff: 2,
@@ -922,10 +922,10 @@
           answer: [0, 2],
           wrong: { 1: "Together they hold 77%, below the 90% needed for short notice.", 3: "21 days applies to a public company's AGM; Quillon is private.", 4: "Every member entitled to attend must receive notice." },
           why: "A private company's general meeting needs 14 clear days' notice, which members holding 90% of the voting shares may agree to shorten.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['fact']
     }
   ]
 };
