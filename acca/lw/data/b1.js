@@ -226,8 +226,8 @@
         { h: "Any mode of transport", t: "**EXW, FCA, CPT, CIP, DAP, DPU, DDP**. The other four (**FAS, FOB, CFR, CIF**) are for **sea and inland waterway** transport only." },
         { h: "EXW: least for the seller", t: "The seller puts the goods at the buyer's disposal at its premises or another named place, **not loaded** and **not cleared for export**. Risk passes then; the buyer pays loading, export clearance and everything after." },
         { h: "F rules: buyer carries", t: "The **buyer** contracts and pays for **main carriage**; the seller clears for export. Risk passes: **FCA** on handover to the buyer's carrier (the seller loads at its own premises), **FAS** alongside the ship, **FOB** on board." },
-        { h: "C rules: two points", t: "The seller pays **carriage to the destination**, but risk passes at shipment: **on board** (CFR, CIF) or on handover to the **first carrier** (CPT, CIP). Only **CIF** (minimum cover, 110% of the price) and **CIP** (wider cover) add insurance." },
-        { h: "D rules: risk to the end", t: "The seller bears risk and cost to the named destination. **DAP**: ready for unloading; the buyer unloads. **DPU**: **unloaded** by the seller, the only such rule (it replaced DAT). **DDP**: as DAP, but **cleared for import, duties paid**." },
+        { h: "C rules: two points", t: "The seller pays **carriage to the destination**, but risk passes at shipment: **on board** (CFR, CIF) or on handover to the **first carrier** (CPT, CIP). Only **CIF** (minimum cover) and **CIP** (wider cover) add insurance, for at least **110%** of the price." },
+        { h: "D rules: risk to the end", t: "The seller bears risk and cost to the named destination. **DAP**: ready for unloading; the buyer unloads, unless the seller's contract of carriage covers unloading. **DPU**: **unloaded** by the seller, the only such rule (it replaced DAT). **DDP**: as DAP, but **cleared for import, duties paid**." },
         { h: "Customs", t: "The **seller** clears for **export** under every rule except **EXW**; the **buyer** clears for **import** and pays the duties under every rule except **DDP**. No rule obliges the buyer to insure." }
       ],
       visual: {
@@ -265,7 +265,7 @@
         { wrong: "Under CIF, risk stays with the seller until arrival.", right: "Risk passes on board at the port of shipment; the seller just pays freight and insurance." },
         { wrong: "FOB can be used for air freight.", right: "FOB, FAS, CFR and CIF are for sea and inland waterway only." },
         { wrong: "Incoterms apply automatically to export sales.", right: "They apply only if the contract incorporates them." },
-        { wrong: "Under DAP or DDP the seller unloads.", right: "Only DPU makes the seller unload; under DAP and DDP the buyer unloads." },
+        { wrong: "Under DAP or DDP the seller unloads.", right: "Only DPU makes the seller unload; under DAP and DDP the buyer unloads, unless the seller's contract of carriage covers it." },
         { wrong: "Under CPT risk passes at the destination.", right: "It passes on handover to the first carrier, though the seller pays carriage to the destination." },
         { wrong: "Under EXW the seller clears for export.", right: "EXW is the one rule where the buyer clears for export." }
       ],
@@ -295,7 +295,7 @@
       answer: 1,
       wrong: { 0: "Sales of stocks, shares and investment securities are expressly excluded.", 2: "Sales of money are expressly excluded." },
       why: "Looms are goods sold between businesses, an ordinary CISG sale. Shares are not goods for the CISG's purposes: it excludes sales of securities, negotiable instruments and money.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1a-03", o: "b1a", type: "mc", marks: 1, diff: 1,
@@ -317,7 +317,7 @@
       answer: 0,
       wrong: { 1: "A business sale of machine parts is an ordinary sale of goods within the CISG.", 2: "Steel bought to build a ship is ordinary goods; only the sale of a ship or vessel itself is excluded." },
       why: "Sales of ships, vessels, hovercraft or aircraft are among the sales the CISG lists as excluded, alongside sales by auction and of electricity.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1a-05", o: "b1a", type: "match", marks: 1, diff: 2,
@@ -454,7 +454,7 @@
       answer: 2,
       wrong: { 0: "The civil or commercial character of the parties is not taken into account.", 1: "Goods bought for personal, family or household use are excluded." },
       why: "The CISG ignores the civil or commercial character of the parties; it looks at their places of business and the kind of sale. Only consumer purchases are excluded, by their purpose.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // b1b: general rules
     {
@@ -473,7 +473,7 @@
       answer: 1,
       wrong: { 0: "Freedom of form: no writing is needed unless a state's Article 96 declaration applies.", 2: "No signature or other formality is required." },
       why: "Freedom of form: a contract need not be made or evidenced in writing and may be proved by any means, including witnesses, unless an Article 96 declaration applies.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1b-03", o: "b1b", type: "mc", marks: 1, diff: 2,
@@ -495,7 +495,7 @@
       answer: 2,
       wrong: { 0: "Parties are bound by any usage they have agreed to.", 1: "Practices the parties have established between themselves bind them." },
       why: "Parties are bound by agreed usages and their own practices. An unagreed usage binds only if they knew or ought to have known of it and it is widely known and regularly observed in their trade.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1b-05", o: "b1b", type: "match", marks: 1, diff: 3,
@@ -631,7 +631,7 @@
       answer: 0,
       wrong: { 1: "Freedom of form covers changes too; writing is needed only where the contract itself requires changes in writing.", 2: "The parties may change or end their contract themselves, without a court." },
       why: "Freedom of form extends to changes: mere agreement is enough to modify or terminate a contract, though a written clause requiring changes in writing must generally be respected.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // b1c: offers
     {
@@ -650,7 +650,7 @@
       answer: 2,
       wrong: { 0: "A proposal not addressed to specific persons is not an offer unless its maker clearly says so.", 1: "A general proposal is not an offer at all, so no period of being open arises." },
       why: "An offer must be addressed to one or more specific persons; general proposals are only invitations to make offers, unless the maker clearly indicates otherwise.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1c-03", o: "b1c", type: "mc", marks: 1, diff: 2,
@@ -668,7 +668,7 @@
       answer: 1,
       wrong: { 0: "An offer that indicates it is irrevocable cannot be revoked.", 2: "Reasonable reliance on an offer as irrevocable, and acting on it, makes it irrevocable." },
       why: "An offer cannot be revoked if it indicates that it is irrevocable, or if the offeree reasonably relied on it as irrevocable and acted in reliance. The means of sending it does not matter.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1c-05", o: "b1c", type: "match", marks: 1, diff: 2,
@@ -800,7 +800,7 @@
       answer: 0,
       wrong: { 1: "A reasonable time applies where an offer is not oral and fixes no time.", 2: "The CISG sets no fixed number of days for accepting an oral offer." },
       why: "The CISG provides that an oral offer must be accepted immediately unless the circumstances show that more time was intended.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // b1d: acceptance
     {
@@ -819,7 +819,7 @@
       answer: 2,
       wrong: { 0: "The CISG has no posting rule: acceptance takes effect on reaching the offeror.", 1: "Reaching the offeror is enough; the offeror need not have read it." },
       why: "A CISG acceptance becomes effective when the indication of assent reaches the offeror, within the time fixed or a reasonable time.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1d-03", o: "b1d", type: "mc", marks: 1, diff: 1,
@@ -837,7 +837,7 @@
       answer: 2,
       wrong: { 0: "A statement by the offeree indicating assent is an acceptance.", 1: "Conduct indicating assent, such as dispatching goods, can be an acceptance." },
       why: "A statement made by, or other conduct of, the offeree indicating assent is an acceptance. Silence or inactivity does not in itself amount to acceptance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1d-05", o: "b1d", type: "match", marks: 1, diff: 1,
@@ -969,7 +969,7 @@
       answer: 0,
       wrong: { 1: "A private decision is not an indication of assent and never reaches the offeror.", 2: "Silence or inactivity does not in itself amount to acceptance." },
       why: "Acceptance needs an indication of assent, by statement or conduct, that reaches the offeror, so an uncommunicated decision forms no contract.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // b1e: ICC Incoterms
     {
@@ -988,7 +988,7 @@
       answer: 1,
       wrong: { 0: "Fixing when risk passes is a core function of every Incoterms rule.", 2: "Incoterms allocate costs such as carriage between seller and buyer." },
       why: "Incoterms deal with delivery, costs, risk and duties such as customs clearance. Transfer of ownership is left to the contract and the applicable law.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1e-03", o: "b1e", type: "mc", marks: 1, diff: 1,
@@ -1006,7 +1006,7 @@
       answer: 0,
       wrong: { 1: "Under FOB the seller has no duty to insure; the buyer arranges carriage and any insurance.", 2: "Under FCA the seller hands the goods to the buyer's carrier and has no duty to insure." },
       why: "CIF and CIP are the only rules that oblige the seller to insure; CIP requires the higher level of cover.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1e-05", o: "b1e", type: "match", marks: 1, diff: 2,
@@ -1126,7 +1126,7 @@
       answer: 2,
       wrong: { 0: "Incoterms 2020 raised the minimum cover for CIP, while CIF kept the lower minimum.", 1: "It is the other way round: CIP needs the wider cover." },
       why: "Under Incoterms 2020, CIP requires wide cover (Institute Cargo Clauses (A)), while CIF requires only the minimum (Clauses (C)), unless the parties agree otherwise.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1e-16", o: "b1e", type: "mc", marks: 1, diff: 1,
@@ -1135,7 +1135,7 @@
       answer: 2,
       wrong: { 0: "The seller clears for export under every rule except EXW, the one exception.", 1: "The carrier only transports the goods; customs duties fall on a party to the sale." },
       why: "EXW puts the least on the seller: the goods are made available unloaded and not cleared, so the buyer handles export clearance, with the seller's help if asked.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1e-17", o: "b1e", type: "mc", marks: 1, diff: 1,
@@ -1144,7 +1144,7 @@
       answer: 2,
       wrong: { 0: "On board is the delivery point under FOB, the neighbouring F rule.", 1: "Unloading at the end of the voyage is a destination point, as under DPU." },
       why: "FAS means Free Alongside Ship: the seller delivers, and risk passes, when the goods are alongside the buyer's vessel at the port of shipment.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1e-18", o: "b1e", type: "mc", marks: 1, diff: 2,
@@ -1153,7 +1153,7 @@
       answer: 1,
       wrong: { 0: "The seller pays import duties only under DDP, not DAP.", 2: "The carrier is not a party to the sale and has no duty to pay duties." },
       why: "Under DAP the seller bears risk and cost to the named place, but the buyer clears the goods for import and pays the duties.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1e-19", o: "b1e", type: "mc", marks: 1, diff: 2,
@@ -1162,7 +1162,7 @@
       answer: 0,
       wrong: { 1: "Risk does not wait for the last leg of a journey with several carriers.", 2: "Risk at the destination is the D rules' pattern; CPT is a C rule." },
       why: "Under CPT the seller pays carriage to the named destination, but risk passes on handover to the first carrier: the C rules' two critical points.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1e-20", o: "b1e", type: "mc", marks: 1, diff: 1,
@@ -1171,7 +1171,7 @@
       answer: 2,
       wrong: { 0: "CIF adds insurance to CFR: the seller must insure.", 1: "Under FOB the buyer, not the seller, pays freight." },
       why: "CFR (Cost and Freight): the seller pays carriage to the port of destination, with risk passing on board at shipment, and has no duty to insure.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1e-21", o: "b1e", type: "mc", marks: 1, diff: 3,
@@ -1180,7 +1180,7 @@
       answer: 1,
       wrong: { 0: "Cover for the price alone is below the minimum, which adds 10%.", 2: "The minimum is the price plus 10%, not 20%; more cover is possible only if agreed." },
       why: "Under CIF (and CIP) the minimum insurance is the contract price plus 10%, that is 110%, in the currency of the contract.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1e-22", o: "b1e", type: "mc", marks: 1, diff: 2,
@@ -1189,7 +1189,7 @@
       answer: 0,
       wrong: { 1: "Under CPT risk passes on handover to the first carrier, not at the destination.", 2: "Under DDP the goods are also cleared for import with duties paid." },
       why: "DAP (Delivered at Place): delivery and risk pass at the named destination, on the arriving vehicle ready for unloading; the buyer clears for import.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1e-23", o: "b1e", type: "mc", marks: 1, diff: 2,
@@ -1198,7 +1198,7 @@
       answer: 2,
       wrong: { 0: "CPT is a C rule: the seller contracts and pays for carriage to the destination.", 1: "DAP is a D rule: the seller carries the goods to the named destination." },
       why: "Under the F rules (FCA, FAS, FOB) the buyer contracts for main carriage; under the C and D rules the seller does.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1e-24", o: "b1e", type: "mc", marks: 1, diff: 1,
@@ -1207,7 +1207,7 @@
       answer: 0,
       wrong: { 1: "Contracting for carriage is the seller's duty under the C and D rules, not FOB.", 2: "The port authority is not a party to the sale contract." },
       why: "FOB is an F rule: the buyer nominates the vessel and contracts and pays for carriage; the seller delivers on board and clears for export.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1e-25", o: "b1e", type: "mc", marks: 1, diff: 2,
@@ -1216,7 +1216,7 @@
       answer: 0,
       wrong: { 1: "Banks deal with payment, not delivery of the goods.", 2: "FCA delivery is to the carrier, and the seller clears for export before that." },
       why: "Under FCA away from the seller's premises, delivery is complete when the goods, ready for unloading on the seller's vehicle, are at the disposal of the buyer's carrier.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1e-26", o: "b1e", type: "mc", marks: 1, diff: 2,
@@ -1225,7 +1225,7 @@
       answer: 1,
       wrong: { 0: "Paying freight to the destination port does not keep the risk with the seller.", 2: "Any claim against the carrier is separate; between seller and buyer the risk is the buyer's." },
       why: "Under CFR the seller delivers, and risk passes, when the goods are on board at the port of shipment, so loss at sea falls on the buyer.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1e-27", o: "b1e", type: "mc", marks: 1, diff: 1,
@@ -1234,7 +1234,7 @@
       answer: 0,
       wrong: { 1: "CIP suits any mode of transport, including air.", 2: "DAP suits any mode of transport, including air." },
       why: "CFR is one of the four sea and inland waterway rules (FAS, FOB, CFR, CIF); the other seven suit any mode.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1e-28", o: "b1e", type: "mc", marks: 2, diff: 2,
@@ -1248,7 +1248,7 @@
       answer: 2,
       wrong: { 0: "Arrival ready for unloading is the DAP point; DPU goes one step further.", 1: "Risk at shipment is the C rules' pattern, not a D rule's.", 3: "Risk does not depend on fault: the seller bears accidental loss until delivery." },
       why: "Under DPU the seller delivers, and risk passes, only when the goods are unloaded and placed at the buyer's disposal at the named destination.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1e-29", o: "b1e", type: "match", marks: 2, diff: 2,
@@ -1262,7 +1262,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Under all D rules risk stays with the seller until delivery at the destination. DPU is the rule where the seller unloads, and only DDP puts import clearance and duties on the seller.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1e-30", o: "b1e", type: "mc", marks: 2, diff: 2,
@@ -1271,7 +1271,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: under FOB the seller clears for export; only EXW leaves it to the buyer.", 2: "Statement 1 is wrong, as the seller clears for export under FOB.", 3: "Statement 2 is right: FAS delivery is alongside the ship." },
       why: "The seller clears for export under every rule except EXW, so statement 1 is wrong. Under FAS the seller delivers, and risk passes, alongside the buyer's vessel.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1e-31", o: "b1e", type: "mr", marks: 2, diff: 2,
@@ -1280,7 +1280,7 @@
       answer: [0, 2],
       wrong: { 1: "Under FOB risk passes on board, but the buyer pays the freight.", 3: "Under CPT risk passes on handover to the first carrier, not on board a vessel.", 4: "Under DAP risk passes at the destination." },
       why: "CFR and CIF are the sea C rules: the seller pays freight to the destination port, yet risk passes when the goods are on board at shipment.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1e-32", o: "b1e", type: "match", marks: 2, diff: 3,
@@ -1289,7 +1289,7 @@
       cols: ["At the seller's warehouse", "Alongside the ship", "On handover to the first carrier", "Unloaded at the destination"],
       answer: [1, 2, 3, 0],
       why: "FAS delivers alongside the ship; CPT on handover to the first carrier; DPU once unloaded at the destination; EXW when the goods are at the buyer's disposal at the seller's premises.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1e-33", o: "b1e", type: "mc", marks: 2, diff: 2,
@@ -1303,7 +1303,7 @@
       answer: 3,
       wrong: { 0: "CIP is a C rule: the seller contracts for carriage to the destination.", 1: "CIP requires the seller to insure, at the higher level set in 2020.", 2: "The seller clears for export under every rule except EXW." },
       why: "Import clearance falls on the buyer under every rule except DDP. Under CIP the seller pays carriage and insurance and clears for export.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1e-34", o: "b1e", type: "mc", marks: 2, diff: 3,
@@ -1317,7 +1317,7 @@
       answer: 2,
       wrong: { 0: "EXW is the one exception to the seller's export clearance duty.", 1: "Where the goods leave from does not decide it; the chosen rule does.", 3: "The carrier has no clearance duty under the sale, and the cost is not the seller's." },
       why: "Under EXW the buyer carries out export clearance at its own risk and cost; the seller must help, at the buyer's request, with information and documents.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1e-35", o: "b1e", type: "mr", marks: 2, diff: 2,
@@ -1326,7 +1326,7 @@
       answer: [0, 2],
       wrong: { 1: "CPT is a C rule: the seller pays carriage to the destination.", 3: "DAP is a D rule: the seller carries the goods to the destination.", 4: "CIF is a C rule: the seller pays freight and insurance." },
       why: "Under the F rules (FCA, FAS, FOB) the buyer arranges main carriage; under the C and D rules the seller does.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1e-36", o: "b1e", type: "mc", marks: 2, diff: 3,
@@ -1340,16 +1340,16 @@
       answer: 3,
       wrong: { 0: "Paying carriage to the destination does not keep the risk with the seller under a C rule.", 1: "Loading on board is the CFR and CIF point; CPT uses the first carrier.", 2: "CPT suits any mode of transport, including a road and sea journey." },
       why: "Under CPT, unless agreed otherwise, risk passes when the goods are handed to the first carrier, here the road haulier, so the loss at sea is the buyer's.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1e-37", o: "b1e", type: "match", marks: 2, diff: 3,
-      stem: "Goods are sold 'DDP buyer's premises, Incoterms 2020', and the contract adds nothing on costs. Does the seller bear each of the following?",
+      stem: "Goods are sold 'DDP buyer's premises, Incoterms 2020'. The contract of sale adds nothing on costs, and the seller's contract of carriage ends with the goods on the arriving truck, not unloaded. Does the seller bear each of the following?",
       rows: ["Import duties and taxes", "Unloading at the buyer's premises", "Risk during the main carriage", "Export clearance"],
       cols: ["Yes", "No"],
       answer: [0, 1, 0, 0],
-      why: "DDP puts the most on the seller: risk and carriage to the destination, export and import clearance and the duties. The goods are delivered ready for unloading, so the buyer unloads.",
-      rev: []
+      why: "DDP puts the most on the seller: risk and carriage to the destination, export and import clearance and the duties. The goods are delivered ready for unloading, and the seller's carriage contract does not cover unloading, so the buyer unloads.",
+      rev: ['solve', 'fact']
     },
     {
       id: "b1e-38", o: "b1e", type: "mc", marks: 2, diff: 2,
@@ -1363,7 +1363,7 @@
       answer: 0,
       wrong: { 1: "This is true: under every C rule the seller pays carriage to the destination.", 2: "This is true: risk passes at shipment or on handover to the first carrier.", 3: "This is true: the seller clears for export under every rule except EXW." },
       why: "Only CIF and CIP oblige the seller to insure; CFR and CPT do not. All four C rules split the cost point (destination) from the risk point (shipment).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1e-39", o: "b1e", type: "mc", marks: 2, diff: 3,
@@ -1372,7 +1372,7 @@
       answer: 3,
       wrong: { 0: "FCA puts no insurance duty on either party.", 1: "Export licences come from the authorities, not the carrier; under FCA the seller obtains it.", 2: "A certificate of origin comes from the seller's side, not the buyer's carrier." },
       why: "Incoterms 2020 added this FCA option so a seller paid by letter of credit can obtain the on-board bill of lading the bank requires.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1e-40", o: "b1e", type: "match", marks: 2, diff: 2,
@@ -1385,7 +1385,7 @@
       cols: ["FAS", "CIF", "CPT", "FOB"],
       answer: [0, 1, 2],
       why: "FAS delivers alongside the ship, so loading is the buyer's. CIF adds minimum insurance to freight. CPT is the any-mode C rule without insurance. FOB would need delivery on board.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -1454,7 +1454,7 @@
           cols: ["Kestrel, the seller", "The buyer"],
           answer: [0, 0, 1, 1],
           why: "The seller clears for export under FOB, and CIP obliges it to insure. Under DPU the buyer clears for import. Under EXW the goods are made available unloaded, so Ostrova loads them.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b1-02-2", type: "mc", marks: 2, diff: 3,
@@ -1468,10 +1468,10 @@
           answer: 1,
           wrong: { 0: "Under CIP risk does not wait for arrival: the seller pays to the destination, but risk passes earlier.", 2: "Any claim against the carrier is separate; between the parties the risk is Moreau's.", 3: "Choosing the carrier is part of the seller's carriage duty; it does not keep the risk." },
           why: "Under CIP risk passed when Kestrel handed the goods to the first carrier, the road haulier. Moreau bears the loss but can claim on the cover Kestrel took out for it.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };

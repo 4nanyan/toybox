@@ -507,12 +507,12 @@
       id: "h1a-06", o: "h1a", type: "mc", marks: 1, diff: 2,
       stem: "Emrys Talbot overhears a stranger in a café say that a listed company might be taken over one day. He has no idea where the rumour came from, but he buys some of its shares.\nWhat is Emrys's position?",
       options: [
-        "He is an insider, as he dealt on a rumour",
         "He is not an insider: the rumour is not inside information",
+        "He is an insider, as he dealt on a rumour",
         "He is an insider only if the takeover happens"
       ],
-      answer: 1,
-      wrong: { 0: "Dealing on a rumour is not enough: the information must be inside information from an inside source.", 2: "What happens later does not turn a vague rumour into inside information." },
+      answer: 0,
+      wrong: { 1: "Dealing on a rumour is not enough: the information must be inside information from an inside source.", 2: "What happens later does not turn a vague rumour into inside information." },
       why: "An insider must have inside information, specific or precise and unpublished, knowing that it is inside information from an inside source. A vague rumour from an unknown stranger meets neither test.",
       rev: []
     },
@@ -639,9 +639,9 @@
     {
       id: "h1b-02", o: "h1b", type: "mc", marks: 1, diff: 1,
       stem: "Who can be liable under the market abuse regime?",
-      options: ["Individual insiders only", "Any person, including a company", "Listed companies only"],
-      answer: 1,
-      wrong: { 0: "Market abuse reaches further than insider dealing; it is not limited to insiders.", 2: "Individuals can be liable as well as companies." },
+      options: ["Any person, including a company", "Individual insiders only", "Companies whose shares are listed, only"],
+      answer: 0,
+      wrong: { 1: "Market abuse reaches further than insider dealing; it is not limited to insiders.", 2: "Individuals can be liable as well as companies." },
       why: "The market abuse regime applies to any person, so companies can be liable as well as individuals.",
       rev: []
     },
@@ -649,21 +649,21 @@
       id: "h1b-03", o: "h1b", type: "mc", marks: 1, diff: 2,
       stem: "Market abuse is judged mainly by ________.\nWhich words correctly complete this sentence?",
       options: [
-        "the person's dishonest intent",
         "the effect of the behaviour on the market",
+        "the person's dishonest intent",
         "whether a criminal court has convicted"
       ],
-      answer: 1,
-      wrong: { 0: "Dishonest intent need not be proved for market abuse.", 2: "The regime is civil; no criminal conviction is needed." },
+      answer: 0,
+      wrong: { 1: "Dishonest intent need not be proved for market abuse.", 2: "The regime is civil; no criminal conviction is needed." },
       why: "The market abuse regime looks at the effect of behaviour on the market. It is civil, so the regulator need not prove intent or meet the criminal standard of proof.",
       rev: []
     },
     {
       id: "h1b-04", o: "h1b", type: "mc", marks: 1, diff: 1,
       stem: "Which of the following is NOT a form of market abuse?",
-      options: ["Unlawful disclosure of inside information", "Wrongful trading", "Market manipulation"],
-      answer: 1,
-      wrong: { 0: "Unlawful disclosure of inside information is one of the three kinds of market abuse.", 2: "Market manipulation is one of the three kinds of market abuse." },
+      options: ["Unlawful disclosure of inside information", "Market manipulation", "Wrongful trading"],
+      answer: 2,
+      wrong: { 0: "Unlawful disclosure of inside information is one of the three kinds of market abuse.", 1: "Market manipulation is one of the three kinds of market abuse." },
       why: "Wrongful trading is a director's civil liability in an insolvency. Market abuse covers insider dealing, unlawful disclosure of inside information and market manipulation.",
       rev: []
     },
@@ -813,9 +813,9 @@
     {
       id: "h1c-02", o: "h1c", type: "mc", marks: 1, diff: 1,
       stem: "The proceeds of which crimes can be the subject of money laundering?",
-      options: ["Drug dealing only", "Any crime, tax evasion included", "Crimes involving more than a set sum"],
-      answer: 1,
-      wrong: { 0: "Money laundering is not limited to drug money.", 2: "There is no minimum amount; small sums are criminal property too." },
+      options: ["Drug dealing only", "Crimes involving more than a set sum", "Any crime, tax evasion included"],
+      answer: 2,
+      wrong: { 0: "Money laundering is not limited to drug money.", 1: "There is no minimum amount; small sums are criminal property too." },
       why: "Money laundering covers the proceeds of any criminal conduct, including fraud, theft and tax evasion.",
       rev: []
     },
@@ -833,11 +833,11 @@
       stem: "Which of the following is NOT an offence under anti-money-laundering law?",
       options: [
         "Acquiring property known to be criminal property",
-        "Refusing a large cash payment from a customer",
-        "Telling a suspect that a report about them has been made"
+        "Telling a suspect that a report about them has been made",
+        "Refusing a large cash payment from a customer"
       ],
-      answer: 1,
-      wrong: { 0: "Acquiring, using or possessing criminal property is a laundering offence.", 2: "Telling a suspect about a report in a way likely to prejudice an investigation is tipping off." },
+      answer: 2,
+      wrong: { 0: "Acquiring, using or possessing criminal property is a laundering offence.", 1: "Telling a suspect about a report in a way likely to prejudice an investigation is tipping off." },
       why: "Refusing a payment is not an offence; it may be a sensible response to a suspicion. Acquiring criminal property and tipping off are offences.",
       rev: []
     },
@@ -868,11 +868,11 @@
       stem: "An accountant has reported a suspicion of money laundering about a client. The client asks whether anything is wrong.\nWhat should the accountant do?",
       options: [
         "Tell the client, as a matter of courtesy",
-        "Not reveal the report, as that may be tipping off",
-        "Tell the client, as the report is already made"
+        "Tell the client, as the report is already made",
+        "Not reveal the report, as that may be tipping off"
       ],
-      answer: 1,
-      wrong: { 0: "Courtesy is no defence; revealing the report could prejudice an investigation.", 2: "Once a report is made, revealing it is exactly what tipping off covers." },
+      answer: 2,
+      wrong: { 0: "Courtesy is no defence; revealing the report could prejudice an investigation.", 1: "Once a report is made, revealing it is exactly what tipping off covers." },
       why: "Disclosing that a report has been made, in a way likely to prejudice an investigation, is tipping off. The accountant must not alert the client.",
       rev: []
     },
@@ -996,7 +996,7 @@
     {
       id: "h1d-02", o: "h1d", type: "mc", marks: 1, diff: 1,
       stem: "Who should approve a firm's anti-money-laundering policies and controls?",
-      options: ["The firm's senior management", "Each member of staff", "The firm's clients"],
+      options: ["The firm's senior management", "Each member of staff who handles client money", "The firm's clients"],
       answer: 0,
       wrong: { 1: "Staff must follow and be trained in the policies, but approval belongs to senior management.", 2: "Clients have no role in approving a firm's controls." },
       why: "Senior management approval shows commitment at the top and makes a named senior person responsible for the firm's compliance.",
@@ -1007,11 +1007,11 @@
       stem: "When should a firm update its written money laundering risk assessment?",
       options: [
         "Never, once it has been written",
-        "Whenever its business or risks change",
-        "Only when a regulator asks it to"
+        "Only when a regulator asks it to",
+        "Whenever its business or risks change"
       ],
-      answer: 1,
-      wrong: { 0: "Risks change with new customers, products and countries, so the assessment must be kept up to date.", 2: "Keeping the assessment current is the firm's own duty, not only a response to the regulator." },
+      answer: 2,
+      wrong: { 0: "Risks change with new customers, products and countries, so the assessment must be kept up to date.", 1: "Keeping the assessment current is the firm's own duty, not only a response to the regulator." },
       why: "A risk assessment is reviewed and updated whenever the business or the risks it faces change.",
       rev: []
     },
@@ -1020,11 +1020,11 @@
       stem: "Which of the following is NOT a factor a firm should consider in its money laundering risk assessment?",
       options: [
         "The countries its customers are based in",
-        "Its competitors' fee levels",
-        "The products and services it offers"
+        "The products and services it offers",
+        "Its competitors' fee levels"
       ],
-      answer: 1,
-      wrong: { 0: "Countries are a key risk factor.", 2: "Products and services are a key risk factor." },
+      answer: 2,
+      wrong: { 0: "Countries are a key risk factor.", 1: "Products and services are a key risk factor." },
       why: "What competitors charge says nothing about the firm's exposure to laundering. A risk assessment considers customers, countries, products and services, transactions and delivery channels.",
       rev: []
     },
@@ -1214,7 +1214,7 @@
     {
       id: "h1e-05", o: "h1e", type: "mc", marks: 1, diff: 2,
       stem: "A firm relies on customer due diligence carried out by another regulated firm, and the checks prove faulty.\nWho remains responsible for meeting the rules?",
-      options: ["Only the firm that did the checks", "The firm that relied on the checks", "The customer"],
+      options: ["Only the firm that did the checks", "The firm that relied on the checks", "The customer whose identity was checked"],
       answer: 1,
       wrong: { 0: "Reliance does not pass responsibility to the other firm.", 2: "The rules bind the firm, not its customer." },
       why: "A firm may rely on another regulated firm's CDD, but it keeps responsibility for any failure in it.",
@@ -1362,7 +1362,7 @@
     {
       id: "h1f-02", o: "h1f", type: "mc", marks: 1, diff: 1,
       stem: "To which activities do the bribery offences apply?",
-      options: ["Public functions only", "Private business only", "Both public functions and private business"],
+      options: ["Only the work of public officials and bodies", "Private business only", "Both public functions and private business"],
       answer: 2,
       wrong: { 0: "Bribery also covers private business, such as a payment to another company's buyer.", 1: "Bribery also covers public functions, such as those of officials." },
       why: "The Bribery Act 2010 covers public functions and private business activity alike.",
@@ -1562,7 +1562,7 @@
       options: [
         "Concealing company property from the liquidator",
         "Submitting a genuine claim as a creditor",
-        "Voting at a meeting of creditors"
+        "Voting, as a creditor, at a meeting of all creditors"
       ],
       answer: 0,
       wrong: { 1: "Making a genuine claim in the liquidation is lawful.", 2: "Voting as a creditor is a lawful right." },
@@ -1729,7 +1729,7 @@
     {
       id: "h1h-03", o: "h1h", type: "mc", marks: 1, diff: 2,
       stem: "Who can be liable for fraudulent trading?",
-      options: ["Directors only", "Any person knowingly a party to it", "Shadow directors only"],
+      options: ["Directors only", "Any person knowingly a party to it", "Directors and shadow directors only"],
       answer: 1,
       wrong: { 0: "Liability is not limited to directors.", 2: "Shadow directors can be liable, but so can anyone else knowingly a party." },
       why: "Liability for fraudulent trading extends to anyone knowingly a party to it, such as a manager or an outside lender.",

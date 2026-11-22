@@ -1757,7 +1757,7 @@
         "Present value = $62,500 x 0.794 = $49,625."
       ],
       why: "The perpetuity formula values the receipts one period before the first one, so a perpetuity starting in year 4 is valued at year 3 and discounted by the year 3 factor, not the year 4 factor.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "d4c-17", o: "d4c", type: "mc", marks: 2, diff: 2,

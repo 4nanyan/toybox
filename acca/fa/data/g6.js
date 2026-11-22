@@ -500,7 +500,7 @@
             "Margin = $59 / $295 = 20%: a 25% mark-up on cost is a margin of 25/125 of sales."
           ],
           why: "The payables control finds purchases: what was paid plus what is still owed at the end, less what was owed at the start. Goods the owner takes are drawings, so they leave cost of sales. A mark-up is on cost, a margin on sales.",
-          rev: ["fact"]
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-g6-01-2", type: "fill", marks: 5, diff: 2, unit: "$'000",

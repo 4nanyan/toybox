@@ -1316,7 +1316,7 @@
           answer: 2,
           wrong: { 0: "This is the whole unrealised profit. Farrow, the subsidiary, made the sale, so the non-controlling interest bears 25% of it.", 1: "This treats the 25% mark-up on cost as a margin on the selling price and charges all of it to the group.", 3: "This takes the group's 75% share, but of 25% of the selling price; a mark-up of 25% on cost is 25/125 of the selling price." },
           why: "Unrealised profit = $150,000 x 25/125 = $30,000. Farrow made the sale, so it reduces Farrow's post-acquisition profit, which is shared 75:25: consolidated retained earnings fall by 75% x $30,000 = $22,500.",
-          rev: ["fact"]
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-h1-05-4", type: "match", marks: 2, diff: 2,
@@ -1328,7 +1328,7 @@
           rev: ["solve", "fact"]
         }
       ],
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "mtq-h1-06", area: "h", o: ["h1c", "h1d"],

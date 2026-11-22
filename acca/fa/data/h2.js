@@ -618,7 +618,7 @@
             "NCI = $380 + $100 - $10 = $470."
           ],
           why: "Goodwill compares consideration plus the NCI at fair value with net assets at acquisition; with the NCI at fair value, impairment is shared 75:25.",
-          rev: ["fact"]
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-h2-02-2", type: "fill", marks: 5, diff: 3, unit: "$'000",
@@ -650,7 +650,7 @@
             "Consolidated retained earnings = $2,100 - $5 + $300 - $30 + $90 - $15 = $2,440."
           ],
           why: "The associate is one line: cost plus the group's share of its post-acquisition retained earnings, less impairment. Group retained earnings are the parent's own, less unrealised profit on its sales, plus its share of post-acquisition retained earnings, less its share of impairment. A mark-up of 20% on cost is a profit of 20/120 of the selling price.",
-          rev: ["fact"]
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-h2-02-3", type: "mc", marks: 2, diff: 2,
@@ -678,7 +678,7 @@
           rev: ["solve", "fact"]
         }
       ],
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "mtq-h2-03", area: "h", o: ["h2a", "h2b", "h1c", "h1d", "h1e"],
@@ -750,7 +750,7 @@
             "Dunmore was the seller, so the unrealised profit comes off Dunmore's own retained earnings and does not reduce the NCI."
           ],
           why: "Goodwill compares the consideration plus the NCI at fair value with the subsidiary's net assets at acquisition. Only retained earnings made since acquisition are shared between the group and the NCI, in the ratio of their holdings.",
-          rev: ["fact"]
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-h2-03-3", type: "match", marks: 3, diff: 2,
@@ -769,7 +769,7 @@
           rev: ["solve", "fact"]
         }
       ],
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     }
   ]
 };

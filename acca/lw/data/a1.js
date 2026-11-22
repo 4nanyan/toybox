@@ -315,7 +315,7 @@
       answer: 0,
       wrong: { 1: "No one is above the law: a minister cannot set it aside for reasons of policy.", 2: "The law binds the government at all times, not only while Parliament sits." },
       why: "The rule of law requires that everyone, including those in government, is subject to the same law, applied equally by independent courts.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1a-04", o: "a1a", type: "mc", marks: 1, diff: 1,
@@ -324,7 +324,7 @@
       answer: 1,
       wrong: { 0: "State ownership or control of some sectors is a defining feature of a mixed economy.", 2: "Private trading in markets is the other half of a mixed economy." },
       why: "A mixed economy combines private markets with state ownership or control of some sectors, and the state regulates how markets work, so a state with no role in the rules is not a mixed economy.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1a-05", o: "a1a", type: "mc", marks: 1, diff: 1,
@@ -487,7 +487,7 @@
       answer: 0,
       wrong: { 1: "Hobbes argued for a single, undivided sovereign power, the opposite of separating powers.", 2: "Adam Smith wrote on markets and the division of labour, not the division of state power." },
       why: "Montesquieu argued in the eighteenth century that if the legislative, executive and judicial powers were held by the same body, liberty would be at risk, so they should be separated.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1b-04", o: "a1b", type: "mc", marks: 1, diff: 2,
@@ -496,7 +496,7 @@
       answer: 2,
       wrong: { 0: "Security of tenure lets judges rule against the government without fear for their jobs.", 1: "Protected pay means a judge's income cannot be used to pressure them." },
       why: "Security of tenure and protected pay keep judges independent. Taking instructions from ministers would destroy that independence.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1b-05", o: "a1b", type: "mc", marks: 1, diff: 2,
@@ -660,7 +660,7 @@
       answer: 1,
       wrong: { 0: "A fine punishes; a victim is compensated through a civil claim for damages.", 2: "Shareholders may bear the cost of a fine indirectly; they never receive it." },
       why: "Criminal sanctions punish the offender on behalf of society, so fines go to the state. A victim seeks compensation through a civil claim for damages.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1c-04", o: "a1c", type: "mc", marks: 1, diff: 1,
@@ -669,7 +669,7 @@
       answer: 0,
       wrong: { 1: "Damages compensate the claimant and are the usual civil remedy.", 2: "An injunction orders a defendant to do or stop doing something; it is a civil remedy." },
       why: "Civil remedies put right a wrong: damages compensate the claimant and an injunction orders the defendant to act or stop. Imprisonment is a punishment in criminal cases.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1c-05", o: "a1c", type: "match", marks: 1, diff: 1,
@@ -776,7 +776,7 @@
       answer: 2,
       wrong: { 0: "A prosecution does not stop the victim's civil claim; the two are separate.", 1: "A civil claim does not stop the state prosecuting the offence." },
       why: "Criminal and civil proceedings are separate, so one act can be both an offence and a civil wrong: the state may prosecute and the victim may sue over the same events.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1c-14", o: "a1c", type: "match", marks: 2, diff: 2,
@@ -833,7 +833,7 @@
       answer: 1,
       wrong: { 0: "Binding precedent is the hallmark of common law; civil law judges start from the code.", 2: "Custom plays only a minor role; codes are the core of civil law systems." },
       why: "Civil law systems gather the law into comprehensive codes of general principles, which judges apply to the facts before them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1d-04", o: "a1d", type: "mc", marks: 1, diff: 1,
@@ -842,7 +842,7 @@
       answer: 1,
       wrong: { 0: "Under binding precedent lower courts must follow higher courts' decisions: a core common law feature.", 2: "Judge-made law is central to common law systems." },
       why: "Common law systems develop much of their law through judges' decisions, which bind lower courts under precedent. A comprehensive code is the hallmark of a civil law system.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1d-05", o: "a1d", type: "mc", marks: 1, diff: 2,
@@ -986,7 +986,7 @@
       answer: 1,
       wrong: { 0: "No presumption keeps companies outside statutes; they are legal persons bound by the law.", 2: "Statutes govern civil matters as much as criminal ones." },
       why: "The presumption against retrospective effect: a statute is read as applying only to events after it comes into force, unless it clearly provides otherwise.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1d-17", o: "a1d", type: "mc", marks: 1, diff: 2,
@@ -995,7 +995,7 @@
       answer: 2,
       wrong: { 0: "This presumption protects existing common law rules; it is not the one about a guilty mind.", 1: "This presumption is about whether the state is bound, not about the accused's fault." },
       why: "Judges presume Parliament does not intend criminal liability without fault (mens rea), as in Sweet v Parsley (1969), unless the statute says so expressly or by necessary implication.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1d-18", o: "a1d", type: "mc", marks: 1, diff: 2,
@@ -1004,7 +1004,7 @@
       answer: 0,
       wrong: { 1: "Judges do presume a statute does not act retrospectively.", 2: "Judges do presume a statute does not alter the common law beyond what its words require." },
       why: "The presumption runs the other way: a statute is presumed not to bind the Crown unless it says so or necessarily implies it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1d-19", o: "a1d", type: "mc", marks: 2, diff: 2,
@@ -1018,7 +1018,7 @@
       answer: 2,
       wrong: { 0: "A presumption is not a ban: clear words can make a statute retrospective.", 1: "Being in force now does not reach back to past events without clear words.", 3: "Fault matters to the presumption about criminal liability, not to whether a levy reaches back." },
       why: "Without clear words, a statute is presumed to apply only to events after it comes into force, so the 2024 imports fall outside the levy.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1d-20", o: "a1d", type: "match", marks: 2, diff: 2,
@@ -1032,7 +1032,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Presumptions guide the reading of unclear words and yield to clear ones. Judges presume a statute does not alter the common law, does not bind the Crown and does not take property without compensation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1d-21", o: "a1d", type: "mc", marks: 2, diff: 3,
@@ -1041,7 +1041,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: Parliament can rebut any presumption by clear words.", 2: "Statement 2 is wrong, as strict liability offences exist where a statute clearly creates them.", 3: "Statement 1 is right: silence on fault leads the court to read a fault element in." },
       why: "Presumptions are rules of reading, not limits on Parliament. A statute silent on fault is read as needing it, but clear words or necessary implication can create strict liability.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // a1e: Sharia law
@@ -1070,16 +1070,16 @@
       answer: 2,
       wrong: { 0: "Reasoning by analogy is qiyas, another secondary source.", 1: "The Prophet's sayings and practice are the Sunnah, a primary source." },
       why: "Ijma is the consensus of qualified jurists on a legal question; it is a secondary source, ranking after the Qur'an and Sunnah.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1e-04", o: "a1e", type: "mc", marks: 1, diff: 1,
-      stem: "Which of the following is NOT a primary source of Sharia?",
+      stem: "Which of the following sources of Sharia rests on human reasoning rather than on revelation?",
       options: ["The Qur'an", "The Sunnah", "Ijma"],
       answer: 2,
-      wrong: { 0: "The Qur'an is the first primary source of Sharia.", 1: "The Sunnah, the Prophet's sayings and practice, is a primary source." },
-      why: "The Qur'an and the Sunnah are the primary sources; ijma, the consensus of scholars, and qiyas are secondary sources derived from them.",
-      rev: []
+      wrong: { 0: "The Qur'an is held to be the revealed word of God, the first primary source.", 1: "The Sunnah, the Prophet's sayings and practice, is treated as inspired guidance and a primary source." },
+      why: "The Qur'an and the Sunnah are the revealed, primary sources; ijma, the consensus of qualified jurists, and qiyas are secondary sources worked out by human reasoning from them.",
+      rev: ['fact']
     },
     {
       id: "a1e-05", o: "a1e", type: "mc", marks: 1, diff: 2,
