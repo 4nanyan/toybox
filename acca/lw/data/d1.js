@@ -244,12 +244,12 @@
     },
     {
       id: "d1a-03", o: "d1a", type: "mc", marks: 1, diff: 1,
-      stem: "True or false? Company directors act as agents of the company's individual shareholders.",
-      options: ["True", "False"],
-      answer: 1,
-      wrong: { 0: "Directors are agents of the company, which is a person separate from its members." },
-      why: "The board and individual directors act for the company itself, not for each shareholder.",
-      rev: ['solve', 'fact']
+      stem: "For whom do the directors of a company act as agents?",
+      options: ["The company itself", "Each of the company's shareholders", "The company's largest creditor"],
+      answer: 0,
+      wrong: { 1: "Directors act for the company, a person separate from its members, not for individual shareholders.", 2: "Creditors deal with the company; the directors are not their agents." },
+      why: "The board and individual directors act for the company itself, which is a person separate from its members.",
+      rev: []
     },
     {
       id: "d1a-04", o: "d1a", type: "mc", marks: 1, diff: 1,
@@ -265,13 +265,13 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "d1a-05", o: "d1a", type: "mr", marks: 1, diff: 1,
-      stem: "Which TWO are duties an agent owes the principal?",
-      options: ["Not to make a secret profit", "To guarantee that every contract makes a profit", "To act with reasonable care and skill"],
-      answer: [0, 2],
-      wrong: { 1: "An agent must take care, but it does not promise that the principal's contracts will be profitable." },
-      why: "An agent owes duties of obedience, care and skill, and the fiduciary duties of loyalty, including not making a secret profit.",
-      rev: ['solve', 'fact']
+      id: "d1a-05", o: "d1a", type: "mc", marks: 1, diff: 1,
+      stem: "Which of the following is NOT a duty an agent owes the principal?",
+      options: ["Not to make a secret profit", "To act with reasonable care and skill", "To guarantee each deal is profitable"],
+      answer: 2,
+      wrong: { 0: "An agent owes fiduciary duties of loyalty, including not making a secret profit.", 1: "An agent must act with reasonable care and skill." },
+      why: "An agent owes duties of obedience, care and skill, and the fiduciary duties of loyalty, including not making a secret profit. It must take care, but does not promise that the principal's contracts will be profitable.",
+      rev: []
     },
     {
       id: "d1a-06", o: "d1a", type: "match", marks: 1, diff: 1,
@@ -411,12 +411,12 @@
     },
     {
       id: "d1b-03", o: "d1b", type: "mc", marks: 1, diff: 2,
-      stem: "True or false? Under the common-law rule, an undisclosed principal can ratify a contract that an agent made without authority.",
-      options: ["True", "False"],
+      stem: "Under the common-law rule, which principal can ratify a contract that an agent made without authority?",
+      options: ["Any principal who later learns of it", "Only a principal the agent claimed to act for", "Only a principal with a written agency agreement"],
       answer: 1,
-      wrong: { 0: "In Keighley Maxsted v Durant, a principal the agent had not disclosed was held unable to ratify." },
+      wrong: { 0: "In Keighley Maxsted v Durant, a principal the agent had not disclosed was held unable to ratify.", 2: "Ratification needs no written agency agreement; it can even be inferred from conduct." },
       why: "Only a principal the agent claimed to act for when contracting may ratify. An agent who appeared to act for itself leaves no principal to ratify.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "d1b-04", o: "d1b", type: "mc", marks: 1, diff: 2,
@@ -428,13 +428,13 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "d1b-05", o: "d1b", type: "mr", marks: 1, diff: 2,
-      stem: "Which TWO are needed for an agency of necessity?",
-      options: ["The owner of the goods cannot be contacted", "The person acts in good faith for the owner", "The person is paid for acting"],
-      answer: [0, 1],
-      wrong: { 2: "Payment is not a condition; the question is whether the emergency forced action." },
-      why: "Agency of necessity needs a real emergency, goods in the agent's hands, no way of reaching the owner, and action taken in good faith and reasonably for the owner.",
-      rev: ['solve', 'fact']
+      id: "d1b-05", o: "d1b", type: "mc", marks: 1, diff: 2,
+      stem: "Which of the following is NOT needed for an agency of necessity?",
+      options: ["The owner of the goods cannot be contacted", "The person is paid for acting", "The person acts in good faith for the owner"],
+      answer: 1,
+      wrong: { 0: "Being unable to reach the owner is one of the requirements.", 2: "Acting in good faith, for the owner's benefit, is one of the requirements." },
+      why: "Agency of necessity needs a real emergency, goods in the agent's hands, no way of reaching the owner, and action taken in good faith and reasonably for the owner. Payment is not a condition.",
+      rev: []
     },
     {
       id: "d1b-06", o: "d1b", type: "match", marks: 1, diff: 1,
@@ -592,12 +592,12 @@
     },
     {
       id: "d1c-03", o: "d1c", type: "mc", marks: 1, diff: 2,
-      stem: "True or false? A third party who knows that the principal has limited the agent's authority cannot rely on apparent authority beyond that limit.",
-      options: ["True", "False"],
-      answer: 0,
-      wrong: { 1: "Apparent authority protects only a third party who does not know of the limit." },
-      why: "A third party who knows of the limit cannot say it relied on an appearance of wider authority.",
-      rev: ['solve', 'fact']
+      stem: "Which of the following is NOT correct about apparent authority?",
+      options: ["It can arise from the principal's representation", "It protects a third party who knows of a limit", "It can bind the principal beyond actual authority"],
+      answer: 1,
+      wrong: { 0: "This is correct: apparent authority rests on the principal's representation to the third party.", 2: "This is correct: that is its purpose, binding the principal though the agent exceeded its actual authority." },
+      why: "A third party who knows the principal has limited the agent's authority cannot say it relied on an appearance of wider authority, so apparent authority does not protect it beyond that limit.",
+      rev: []
     },
     {
       id: "d1c-04", o: "d1c", type: "mc", marks: 1, diff: 2,
@@ -609,13 +609,13 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "d1c-05", o: "d1c", type: "mr", marks: 1, diff: 1,
-      stem: "Which TWO are kinds of actual authority?",
-      options: ["Express", "Implied", "Apparent"],
-      answer: [0, 1],
-      wrong: { 2: "Apparent authority is the appearance of authority to a third party, not authority actually given." },
-      why: "Actual authority is either given in words (express) or implied from the circumstances; apparent authority is a separate idea.",
-      rev: ['solve', 'fact']
+      id: "d1c-05", o: "d1c", type: "mc", marks: 1, diff: 1,
+      stem: "Which of the following is NOT a kind of actual authority?",
+      options: ["Apparent", "Express", "Implied"],
+      answer: 0,
+      wrong: { 1: "Authority given in words is express actual authority.", 2: "Authority implied from the circumstances is implied actual authority." },
+      why: "Actual authority is either given in words (express) or implied from the circumstances. Apparent authority is the appearance of authority to a third party, not authority actually given.",
+      rev: []
     },
     {
       id: "d1c-06", o: "d1c", type: "match", marks: 1, diff: 1,
@@ -769,12 +769,12 @@
     },
     {
       id: "d1d-03", o: "d1d", type: "mc", marks: 1, diff: 2,
-      stem: "True or false? An agent can be liable for breach of warranty of authority even if it honestly believed it had authority.",
-      options: ["True", "False"],
+      stem: "An agent honestly but wrongly believed it had authority. Which of the following is correct about its liability for breach of warranty of authority?",
+      options: ["It is liable, because liability is strict", "It is not liable, because it acted honestly", "It is liable only if the principal was negligent"],
       answer: 0,
-      wrong: { 1: "Liability is strict: in Yonge v Toynbee a solicitor who did not know his authority had ended was liable." },
-      why: "Breach of warranty of authority does not depend on fault, so honesty is no defence.",
-      rev: ['solve', 'fact']
+      wrong: { 1: "Honesty is no defence: in Yonge v Toynbee a solicitor who did not know his authority had ended was liable.", 2: "The principal's conduct does not matter; the agent's liability does not depend on anyone's fault." },
+      why: "Breach of warranty of authority does not depend on fault, so an honest belief in authority is no defence.",
+      rev: []
     },
     {
       id: "d1d-04", o: "d1d", type: "mc", marks: 1, diff: 2,
@@ -786,17 +786,13 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "d1d-05", o: "d1d", type: "mr", marks: 1, diff: 2,
-      stem: "Which TWO make an agent personally liable on a contract made for a principal?",
-      options: [
-        "The agent signs in its own name without saying it is an agent",
-        "The agent acts within authority for a named principal",
-        "The agent agrees with the third party to be personally liable"
-      ],
-      answer: [0, 2],
-      wrong: { 1: "Within authority for a named principal, the agent usually drops out." },
-      why: "An agent is liable where it appears to contract for itself or expressly takes on liability; otherwise, within authority, the principal alone is bound.",
-      rev: ['solve', 'fact']
+      id: "d1d-05", o: "d1d", type: "mc", marks: 1, diff: 2,
+      stem: "In which of the following cases is an agent NOT personally liable on a contract made for a principal?",
+      options: ["It signs in its own name without saying it is an agent", "It agrees with the third party to be personally liable", "It acts within authority for a named principal"],
+      answer: 2,
+      wrong: { 0: "An agent who appears to contract for itself is personally liable.", 1: "An agent who expressly takes on liability is bound by that promise." },
+      why: "An agent is liable where it appears to contract for itself or expressly takes on liability; otherwise, acting within authority for a named principal, the agent drops out and the principal alone is bound.",
+      rev: []
     },
     {
       id: "d1d-06", o: "d1d", type: "match", marks: 1, diff: 1,

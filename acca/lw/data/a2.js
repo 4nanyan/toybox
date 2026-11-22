@@ -253,21 +253,21 @@
     },
     {
       id: "a2a-03", o: "a2a", type: "mc", marks: 1, diff: 1,
-      stem: "Unless they have been harmonised by a convention or regional instrument, the rules for deciding which law applies to a cross-border dispute can differ from one country to another.\nIs this statement true or false?",
-      options: ["True", "False"],
+      stem: "Which of the following is correct about the rules that decide which country's law applies to a cross-border dispute?",
+      options: ["They are part of each country's own law and can differ", "They are set by the WTO and are the same in every state", "They apply only where both parties are from the same state"],
       answer: 0,
-      wrong: { 1: "Conflict rules are part of each country's own law, so where nothing harmonises them they can differ." },
+      wrong: { 1: "No world body sets them; each state has its own conflict rules unless a convention or regional instrument harmonises them.", 2: "Conflict rules matter precisely when a dispute crosses borders; a purely domestic case needs no choice of law." },
       why: "Conflict of laws rules are part of national law. Conventions and regional instruments harmonise them among the states that adopt them; elsewhere courts in different countries may reach different answers.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
-      id: "a2a-04", o: "a2a", type: "mr", marks: 1, diff: 1,
-      stem: "Which TWO of the following are questions a court must answer in a cross-border contract dispute?",
-      options: ["Whether it has jurisdiction to hear the case", "Which country's law governs the contract", "Which currency the parties keep their accounts in"],
-      answer: [0, 1],
-      wrong: { 2: "The currency of the parties' accounts is not a conflict of laws question." },
-      why: "A court must first decide whether it may hear the case and then which law governs the contract; later, the winner may need the judgment enforced abroad.",
-      rev: ['solve', 'fact']
+      id: "a2a-04", o: "a2a", type: "mc", marks: 1, diff: 1,
+      stem: "Which of the following is NOT a question a court must answer in a cross-border contract dispute?",
+      options: ["Whether it has jurisdiction to hear the case", "Which currency the parties keep accounts in", "Which country's law governs the contract"],
+      answer: 1,
+      wrong: { 0: "A court must first decide whether it may hear the case at all.", 2: "Once it has jurisdiction, the court must decide which law governs the contract." },
+      why: "A cross-border dispute raises three questions: whether the court has jurisdiction, which law governs, and whether a judgment can be enforced abroad. The currency of the parties' accounts is not one of them.",
+      rev: []
     },
     {
       id: "a2a-05", o: "a2a", type: "mc", marks: 1, diff: 2,
@@ -424,21 +424,21 @@
     },
     {
       id: "a2b-03", o: "a2b", type: "mc", marks: 1, diff: 1,
-      stem: "A convention binds only the states that have become parties to it.\nIs this statement true or false?",
-      options: ["True", "False"],
-      answer: 0,
-      wrong: { 1: "States that have not ratified or acceded are not bound by a convention." },
-      why: "A treaty rests on consent, so a convention binds only states that have ratified or acceded to it.",
-      rev: ['solve', 'fact']
+      stem: "Which states are bound by an international convention?",
+      options: ["Every state that took part in drafting it", "Every member state of the United Nations", "Only the states that have become parties"],
+      answer: 2,
+      wrong: { 0: "Taking part in the drafting does not bind a state; it must still ratify or accede.", 1: "Membership of the UN does not bind a state to a convention it has not joined." },
+      why: "A treaty rests on consent, so a convention binds only the states that have become parties to it, by ratification or accession.",
+      rev: []
     },
     {
-      id: "a2b-04", o: "a2b", type: "mr", marks: 1, diff: 1,
-      stem: "Which TWO statements about model laws are correct?",
-      options: ["They are not binding until a state enacts them", "A state adopting one may change its text", "They must be ratified like a treaty"],
-      answer: [0, 1],
-      wrong: { 2: "A model law is adopted by passing national legislation, not by ratification." },
-      why: "A model law is a template: it has force only when a state passes it as its own law, and the state may adapt it.",
-      rev: ['solve', 'fact']
+      id: "a2b-04", o: "a2b", type: "mc", marks: 1, diff: 1,
+      stem: "Which of the following is NOT correct about model laws?",
+      options: ["They must be ratified like a treaty", "They have no force until a state enacts them", "A state adopting one may change its text"],
+      answer: 0,
+      wrong: { 1: "This is correct: a model law is only a template until a state passes it as its own law.", 2: "This is correct: a state may adapt a model law's text when it enacts it." },
+      why: "A model law is a template, not a treaty: it has force only when a state passes it as national legislation, and the state may adapt the text. No ratification is involved.",
+      rev: []
     },
     {
       id: "a2b-05", o: "a2b", type: "mc", marks: 1, diff: 2,
@@ -597,21 +597,21 @@
     },
     {
       id: "a2c-03", o: "a2c", type: "mc", marks: 1, diff: 2,
-      stem: "The OECD Guidelines for Multinational Enterprises are recommendations rather than binding law.\nIs this statement true or false?",
-      options: ["True", "False"],
-      answer: 0,
-      wrong: { 1: "The Guidelines are recommendations from governments to businesses on responsible conduct, not binding law." },
-      why: "Most OECD instruments are soft law: they influence conduct through agreed standards and peer pressure rather than legal enforcement.",
-      rev: ['solve', 'fact']
+      stem: "What is the legal status of the OECD Guidelines for Multinational Enterprises?",
+      options: ["Binding law in every OECD member state", "A WTO agreement enforced by panels", "Recommendations, not binding law"],
+      answer: 2,
+      wrong: { 0: "The Guidelines are recommendations from governments to businesses; they do not bind as law.", 1: "They are an OECD instrument, not a WTO agreement, and no WTO dispute panel enforces them." },
+      why: "The Guidelines are soft law: recommendations from governments to businesses on responsible conduct, which work through agreed standards and peer pressure rather than legal enforcement.",
+      rev: []
     },
     {
-      id: "a2c-04", o: "a2c", type: "mr", marks: 1, diff: 1,
-      stem: "Which TWO of the following are WTO agreements?",
-      options: ["GATS, on trade in services", "TRIPS, on intellectual property", "The CISG, on international sales"],
-      answer: [0, 1],
-      wrong: { 2: "The CISG is a UN convention prepared by UNCITRAL, not a WTO agreement." },
+      id: "a2c-04", o: "a2c", type: "mc", marks: 1, diff: 1,
+      stem: "Which of the following is a WTO agreement?",
+      options: ["The CISG, on international sales", "TRIPS, on intellectual property", "Incoterms 2020, on delivery terms"],
+      answer: 1,
+      wrong: { 0: "The CISG is a UN convention prepared by UNCITRAL, not a WTO agreement.", 2: "Incoterms are rules published by the ICC, a private body, not a WTO agreement." },
       why: "The WTO's main agreements are the GATT (goods), GATS (services) and TRIPS (trade-related aspects of intellectual property).",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "a2c-05", o: "a2c", type: "mc", marks: 1, diff: 2,
@@ -764,21 +764,21 @@
     },
     {
       id: "a2d-03", o: "a2d", type: "mc", marks: 1, diff: 1,
-      stem: "The International Chamber of Commerce is a United Nations agency.\nIs this statement true or false?",
-      options: ["True", "False"],
+      stem: "Which of the following is NOT correct about the International Chamber of Commerce?",
+      options: ["It is a private organisation of businesses", "It is a United Nations agency", "It publishes the Incoterms rules"],
       answer: 1,
-      wrong: { 0: "The ICC is a private organisation representing businesses, not part of the UN." },
-      why: "The ICC, founded in 1919 and based in Paris, is a private business organisation; its rules apply when traders choose to adopt them.",
-      rev: ['solve', 'fact']
+      wrong: { 0: "This is correct: the ICC is a private organisation that represents businesses.", 2: "This is correct: the ICC publishes the Incoterms rules, now Incoterms 2020." },
+      why: "The ICC, founded in 1919 and based in Paris, is a private business organisation, not part of the UN; its rules, such as Incoterms, apply when traders choose to adopt them.",
+      rev: []
     },
     {
-      id: "a2d-04", o: "a2d", type: "mr", marks: 1, diff: 1,
-      stem: "Which TWO of the following were prepared by UNCITRAL?",
-      options: ["The CISG", "The Model Law on International Commercial Arbitration", "Incoterms 2020"],
-      answer: [0, 1],
-      wrong: { 2: "Incoterms are published by the ICC." },
-      why: "UNCITRAL prepared the CISG, adopted in 1980, and the Model Law on International Commercial Arbitration of 1985, among other texts.",
-      rev: ['solve', 'fact']
+      id: "a2d-04", o: "a2d", type: "mc", marks: 1, diff: 1,
+      stem: "Which of the following was NOT prepared by UNCITRAL?",
+      options: ["Incoterms 2020", "The CISG", "The Model Law on International Commercial Arbitration"],
+      answer: 0,
+      wrong: { 1: "UNCITRAL prepared the CISG, adopted in 1980.", 2: "UNCITRAL prepared the Model Law on International Commercial Arbitration in 1985." },
+      why: "Incoterms are published by the ICC, a private business organisation. UNCITRAL, a UN body, prepared the CISG (1980) and the Model Law on International Commercial Arbitration (1985), among other texts.",
+      rev: []
     },
     {
       id: "a2d-05", o: "a2d", type: "mc", marks: 1, diff: 2,

@@ -185,12 +185,12 @@
     },
     {
       id: "f2a-03", o: "f2a", type: "mc", marks: 1, diff: 2,
-      stem: "A company secretary has apparent authority to bind the company to contracts of an administrative nature.\nIs this statement true or false?",
-      options: ["True", "False"],
+      stem: "According to Panorama Developments v Fidelis Furnishing Fabrics, a company secretary has apparent authority to bind the company to which contracts?",
+      options: ["Contracts of an administrative nature", "Any contract that the board itself could make", "Only contracts the members have approved"],
       answer: 0,
-      wrong: { 1: "Panorama Developments v Fidelis Furnishing Fabrics recognised exactly this authority." },
+      wrong: { 1: "The secretary's apparent authority covers the administrative side only; trading contracts are for the directors.", 2: "No approval by the members was needed in Panorama: the authority comes from the secretary's role." },
       why: "In Panorama (1971) the court held that a secretary has apparent authority for contracts connected with the administrative side of the company, such as hiring cars.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "f2a-04", o: "f2a", type: "mc", marks: 1, diff: 2,
@@ -202,13 +202,13 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "f2a-05", o: "f2a", type: "mr", marks: 1, diff: 1,
-      stem: "Which TWO of the following are typical duties of a company secretary?",
-      options: ["Keeping the company's statutory registers", "Setting the company's sales targets", "Filing returns and documents with the registry"],
-      answer: [0, 2],
-      wrong: { 1: "Sales targets are a commercial matter for the directors and managers." },
-      why: "The secretary looks after the company's administration and compliance, which includes keeping registers and filing documents with the registry.",
-      rev: ['solve', 'fact']
+      id: "f2a-05", o: "f2a", type: "mc", marks: 1, diff: 1,
+      stem: "Which of the following is NOT a typical duty of a company secretary?",
+      options: ["Keeping the company's statutory registers", "Filing returns and documents with the registry", "Setting the company's sales targets"],
+      answer: 2,
+      wrong: { 0: "Keeping the statutory registers is a core part of the secretary's work.", 1: "Filing returns and documents with the registry is a core part of the secretary's work." },
+      why: "The secretary looks after the company's administration and compliance, such as registers and filings. Sales targets are a commercial matter for the directors and managers.",
+      rev: []
     },
     {
       id: "f2a-06", o: "f2a", type: "match", marks: 1, diff: 2,
@@ -356,12 +356,12 @@
     },
     {
       id: "f2b-03", o: "f2b", type: "mc", marks: 1, diff: 1,
-      stem: "An employee of a company may act as that company's auditor if suitably qualified.\nIs this statement true or false?",
-      options: ["True", "False"],
+      stem: "Tomas, a qualified accountant, is employed in a company's finance team. Can he act as the company's auditor?",
+      options: ["Yes, because he is suitably qualified", "No, as he lacks independence", "Yes, if the directors approve it"],
       answer: 1,
-      wrong: { 0: "An officer or employee lacks the independence an auditor must have." },
+      wrong: { 0: "Qualification is not enough: an auditor must also be independent of the company.", 2: "The directors cannot waive independence; an employee is barred whatever they approve." },
       why: "An auditor must be independent of the company. Its officers and employees cannot act as its auditor, whatever their qualifications.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "f2b-04", o: "f2b", type: "mc", marks: 1, diff: 2,
@@ -373,13 +373,13 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "f2b-05", o: "f2b", type: "mr", marks: 1, diff: 2,
-      stem: "Which TWO of the following are rights of a company's auditor?",
-      options: ["Access to the company's books and records at all times", "A vote on resolutions at general meetings", "Requiring information and explanations from officers"],
-      answer: [0, 2],
-      wrong: { 1: "The auditor may attend and speak on audit matters but does not vote as auditor." },
-      why: "An auditor may see the books, accounts and vouchers at all times and require information and explanations from officers and employees.",
-      rev: ['solve', 'fact']
+      id: "f2b-05", o: "f2b", type: "mc", marks: 1, diff: 2,
+      stem: "Which of the following is NOT a right of a company's auditor?",
+      options: ["A vote on resolutions at general meetings", "Access to the company's books at all times", "Requiring information and explanations from officers"],
+      answer: 0,
+      wrong: { 1: "An auditor may see the company's books, accounts and vouchers at all times.", 2: "An auditor may require information and explanations from officers and employees." },
+      why: "An auditor may see the books at all times and require information and explanations from officers. It may attend and speak at general meetings on audit matters, but has no vote as auditor.",
+      rev: []
     },
     {
       id: "f2b-06", o: "f2b", type: "match", marks: 1, diff: 2,
@@ -527,12 +527,12 @@
     },
     {
       id: "f2c-03", o: "f2c", type: "mc", marks: 1, diff: 1,
-      stem: "The directors of a company may remove its auditor by a board resolution.\nIs this statement true or false?",
-      options: ["True", "False"],
-      answer: 1,
-      wrong: { 0: "Removal belongs to the members, so that directors cannot silence an awkward auditor." },
-      why: "Only the members can remove an auditor, by ordinary resolution with special notice at a general meeting.",
-      rev: ['solve', 'fact']
+      stem: "Which of the following is NOT correct about removing a company's auditor?",
+      options: ["The members remove the auditor by ordinary resolution", "Special notice of the resolution is required", "The board may remove the auditor itself"],
+      answer: 2,
+      wrong: { 0: "This is correct: removal is by ordinary resolution of the members at a general meeting.", 1: "This is correct: a resolution to remove an auditor needs special notice." },
+      why: "Only the members can remove an auditor, by ordinary resolution with special notice at a general meeting, so that directors cannot silence an awkward auditor.",
+      rev: []
     },
     {
       id: "f2c-04", o: "f2c", type: "mc", marks: 1, diff: 2,
@@ -544,13 +544,13 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "f2c-05", o: "f2c", type: "mr", marks: 1, diff: 2,
-      stem: "Which TWO of the following are rights of an auditor whom the members propose to remove?",
-      options: ["To have written representations circulated to members", "To veto the resolution", "To attend and speak at the meeting"],
-      answer: [0, 2],
-      wrong: { 1: "The auditor can put their case, but the members decide by ordinary resolution." },
-      why: "The auditor may make written representations, which the company must circulate or have read out, and may attend and be heard at the meeting.",
-      rev: ['solve', 'fact']
+      id: "f2c-05", o: "f2c", type: "mc", marks: 1, diff: 2,
+      stem: "Which of the following is NOT a right of an auditor whom the members propose to remove?",
+      options: ["To have written representations circulated", "To veto the resolution", "To attend and speak at the meeting"],
+      answer: 1,
+      wrong: { 0: "The auditor may make written representations, which the company must circulate or have read out.", 2: "The auditor may attend the meeting and be heard." },
+      why: "The auditor can put their case, in writing and at the meeting, but the members decide by ordinary resolution; there is no veto.",
+      rev: []
     },
     {
       id: "f2c-06", o: "f2c", type: "match", marks: 1, diff: 2,

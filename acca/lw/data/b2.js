@@ -523,12 +523,12 @@
     },
     {
       id: "b2a-03", o: "b2a", type: "mc", marks: 1, diff: 2,
-      stem: "Under the CISG, where the contract fixes a period of time for delivery, the buyer may always choose the date of delivery within that period.\nIs this statement true or false?",
-      options: ["True", "False"],
+      stem: "Under the CISG, where the contract fixes a period of time for delivery, who chooses the date of delivery within that period?",
+      options: ["The buyer, whatever the circumstances of the contract", "The seller, unless the circumstances point to the buyer", "Neither: delivery is due on the last day of the period"],
       answer: 1,
-      wrong: { 0: "The buyer chooses the date only where the circumstances indicate that it is to do so." },
-      why: "Article 33(b): within a fixed period the seller may deliver at any time, unless the circumstances indicate that the buyer is to choose the date.",
-      rev: ['solve', 'fact']
+      wrong: { 0: "The buyer chooses only where the circumstances indicate that it is to do so.", 2: "Within the period the seller may deliver at any time, not only on the last day." },
+      why: "Article 33(b): where a period is fixed, the seller may deliver at any time within it, unless the circumstances indicate that the buyer is to choose the date.",
+      rev: []
     },
     {
       id: "b2a-04", o: "b2a", type: "mc", marks: 2, diff: 2,
@@ -554,13 +554,13 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "b2a-06", o: "b2a", type: "mr", marks: 1, diff: 1,
-      stem: "Which TWO of the following are duties of the seller under Article 30 of the CISG?",
-      options: ["Hand over the documents relating to the goods", "Pay import duties in the buyer's country", "Transfer the property in the goods"],
-      answer: [0, 2],
-      wrong: { 1: "Customs duties are shared out by the contract (often through an Incoterm), not by Article 30." },
-      why: "Article 30 requires the seller to deliver the goods, hand over any documents relating to them and transfer the property in them.",
-      rev: ['solve', 'fact']
+      id: "b2a-06", o: "b2a", type: "mc", marks: 1, diff: 1,
+      stem: "Which of the following is NOT a duty of the seller under Article 30 of the CISG?",
+      options: ["Hand over the documents relating to the goods", "Transfer the property in the goods", "Pay import duties in the buyer's country"],
+      answer: 2,
+      wrong: { 0: "Handing over the documents is one of the three Article 30 duties.", 1: "Transferring the property in the goods is one of the three Article 30 duties." },
+      why: "Article 30 requires the seller to deliver the goods, hand over any documents relating to them and transfer the property in them. Who pays import duties is left to the contract, often through an Incoterm.",
+      rev: []
     },
     {
       id: "b2a-07", o: "b2a", type: "mc", marks: 2, diff: 2,
@@ -672,12 +672,12 @@
     },
     {
       id: "b2b-02", o: "b2b", type: "mc", marks: 1, diff: 2,
-      stem: "Under the CISG, the seller is liable only for defects in the goods that are already apparent at the moment risk passes to the buyer.\nIs this statement true or false?",
-      options: ["True", "False"],
-      answer: 1,
-      wrong: { 0: "A defect that exists when risk passes counts even if it becomes apparent only later." },
+      stem: "Under Article 36 of the CISG, for which defects in the goods is the seller liable?",
+      options: ["Defects existing when risk passes, even if apparent later", "Only defects already apparent when risk passes to the buyer", "Only defects the buyer notices within 30 days of taking over the goods"],
+      answer: 0,
+      wrong: { 1: "A defect that exists when risk passes counts even if it becomes apparent only later.", 2: "The CISG sets no 30-day limit; the buyer must give notice within a reasonable time of discovering the defect." },
       why: "Article 36(1): the seller is liable for any lack of conformity existing when risk passes, even though it becomes apparent only after that time.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "b2b-03", o: "b2b", type: "mc", marks: 2, diff: 3,
@@ -721,13 +721,13 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "b2b-07", o: "b2b", type: "mr", marks: 1, diff: 1,
-      stem: "Which TWO of the following must a buyer's notice of lack of conformity do under the CISG?",
-      options: ["Specify the nature of the lack of conformity", "Be given within a reasonable time", "Be approved by a court"],
-      answer: [0, 1],
-      wrong: { 2: "Notice is given by the buyer to the seller; no court is involved." },
-      why: "Article 39(1): the buyer must give notice specifying the nature of the lack of conformity within a reasonable time after it discovered, or ought to have discovered, it.",
-      rev: ['solve', 'fact']
+      id: "b2b-07", o: "b2b", type: "mc", marks: 1, diff: 1,
+      stem: "Under Article 39 of the CISG, which of the following is NOT a requirement of a buyer's notice of lack of conformity?",
+      options: ["It must specify the nature of the lack of conformity", "It must be approved by a court", "It must be given within a reasonable time after discovery"],
+      answer: 1,
+      wrong: { 0: "Article 39(1) requires the notice to specify the nature of the lack of conformity.", 2: "Article 39(1) requires the notice within a reasonable time after the buyer discovered, or ought to have discovered, the defect." },
+      why: "Article 39(1): the buyer must give the seller notice specifying the nature of the lack of conformity within a reasonable time. Notice goes from buyer to seller; no court is involved.",
+      rev: []
     },
     {
       id: "b2b-08", o: "b2b", type: "mc", marks: 2, diff: 2,
@@ -758,12 +758,12 @@
     },
     {
       id: "b2b-11", o: "b2b", type: "mc", marks: 1, diff: 2,
-      stem: "Under the CISG, the seller is not liable under the default fitness and packaging rules for a defect that the buyer knew of, or could not have been unaware of, when the contract was made.\nIs this statement true or false?",
-      options: ["True", "False"],
-      answer: 0,
-      wrong: { 1: "Article 35(3) removes the seller's liability for defects the buyer knew of at the time of contracting." },
+      stem: "When the contract was made, a buyer knew that the goods had a defect making them unfit for their ordinary purpose. Under Article 35(3) of the CISG, what is the position?",
+      options: ["The seller is liable for the defect under the default rules", "The seller is liable only if the buyer gave notice in time", "The seller is not liable for it under Article 35(2)"],
+      answer: 2,
+      wrong: { 0: "Article 35(3) removes the seller's liability under the default rules for defects the buyer knew of when contracting.", 1: "Notice does not help here: the buyer's knowledge at the time of contracting excludes liability under Article 35(2)." },
       why: "Article 35(3): the seller is not liable under Article 35(2)(a) to (d) for any lack of conformity of which the buyer knew or could not have been unaware at the conclusion of the contract.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "b2b-12", o: "b2b", type: "mr", marks: 2, diff: 2,
@@ -825,12 +825,12 @@
     },
     {
       id: "b2c-02", o: "b2c", type: "mc", marks: 1, diff: 1,
-      stem: "Under the CISG, a court may grant a seller in breach a period of grace before the buyer can use its remedies.\nIs this statement true or false?",
-      options: ["True", "False"],
-      answer: 1,
-      wrong: { 0: "Article 45(3) forbids a court or arbitral tribunal to grant the seller a period of grace." },
+      stem: "Which of the following statements about a buyer's remedies under the CISG is NOT correct?",
+      options: ["A court may give the seller a period of grace", "The buyer may fix an additional period of reasonable length for performance", "The buyer may require the seller to perform its obligations"],
+      answer: 0,
+      wrong: { 1: "Article 47(1) lets the buyer fix an additional period of reasonable length.", 2: "Article 46(1) lets the buyer require the seller to perform." },
       why: "Article 45(3): no period of grace may be granted to the seller by a court or arbitral tribunal when the buyer resorts to a remedy for breach.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "b2c-03", o: "b2c", type: "mc", marks: 2, diff: 3,
@@ -851,13 +851,13 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "b2c-05", o: "b2c", type: "mr", marks: 1, diff: 1,
-      stem: "Which TWO of the following are remedies of a buyer under the CISG?",
-      options: ["Reducing the price", "Making the specification itself", "Fixing an additional period"],
-      answer: [0, 2],
-      wrong: { 1: "Making the specification is a seller's right where the buyer fails to specify." },
+      id: "b2c-05", o: "b2c", type: "mc", marks: 1, diff: 1,
+      stem: "Which of the following is NOT a remedy of a buyer under the CISG?",
+      options: ["Reducing the price for non-conforming goods", "Fixing an additional period for performance", "Making the specification itself"],
+      answer: 2,
+      wrong: { 0: "Price reduction under Article 50 is a buyer's remedy.", 1: "Fixing an additional period under Article 47 is a buyer's remedy." },
       why: "A buyer may require performance, fix an additional period, avoid, reduce the price and claim damages. Making a missing specification is the seller's right under Article 65.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "b2c-06", o: "b2c", type: "match", marks: 2, diff: 2,
@@ -893,12 +893,12 @@
     },
     {
       id: "b2c-09", o: "b2c", type: "mc", marks: 1, diff: 2,
-      stem: "Under the CISG, a buyer that uses a remedy such as price reduction keeps any right it has to claim damages.\nIs this statement true or false?",
-      options: ["True", "False"],
-      answer: 0,
-      wrong: { 1: "Article 45(2) keeps the right to damages alongside every other remedy." },
+      stem: "A buyer under the CISG reduces the price for non-conforming goods. What effect does this have on its right to claim damages?",
+      options: ["It loses the right to damages altogether", "It keeps any right to claim damages", "It may claim damages only with the court's leave"],
+      answer: 1,
+      wrong: { 0: "Article 45(2) keeps the right to damages alongside every other remedy.", 2: "No leave of the court is needed; the right to damages simply remains." },
       why: "Article 45(2): the buyer is not deprived of any right to claim damages by exercising its right to other remedies.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "b2c-10", o: "b2c", type: "mc", marks: 2, diff: 2,
@@ -978,12 +978,12 @@
     },
     {
       id: "b2d-02", o: "b2d", type: "mc", marks: 1, diff: 1,
-      stem: "Under the CISG, the buyer must pay the price on the date fixed even if the seller has made no request for payment.\nIs this statement true or false?",
-      options: ["True", "False"],
+      stem: "Under Article 59 of the CISG, when must the buyer pay the price?",
+      options: ["On the date fixed, without any request from the seller", "Only once the seller has sent a formal demand for payment", "Within 30 days of receiving the seller's invoice"],
       answer: 0,
-      wrong: { 1: "Article 59 requires payment on the due date without any request or formality from the seller." },
+      wrong: { 1: "Article 59 requires payment without the need for any request or formality from the seller.", 2: "The CISG sets no 30-day rule; the date is the one fixed by or determinable from the contract and the Convention." },
       why: "Article 59: the buyer must pay the price on the date fixed by or determinable from the contract and the Convention, without the need for any request or compliance with any formality by the seller.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "b2d-03", o: "b2d", type: "mc", marks: 2, diff: 2,
@@ -1013,13 +1013,13 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "b2d-06", o: "b2d", type: "mr", marks: 1, diff: 1,
-      stem: "Which TWO of the following form part of the buyer's duty to take delivery under the CISG?",
+      id: "b2d-06", o: "b2d", type: "mc", marks: 1, diff: 1,
+      stem: "Which of the following is NOT part of the buyer's duty to take delivery under Article 60 of the CISG?",
       options: ["Taking over the goods", "Arranging insurance for the seller", "Doing all acts reasonably expected to let the seller deliver"],
-      answer: [0, 2],
-      wrong: { 1: "Insuring the goods for the seller is not part of taking delivery." },
-      why: "Article 60: taking delivery consists in doing all the acts reasonably expected of the buyer to enable the seller to deliver, and taking over the goods.",
-      rev: ['solve', 'fact']
+      answer: 1,
+      wrong: { 0: "Taking over the goods is part of taking delivery under Article 60(b).", 2: "Doing the acts reasonably expected to enable the seller to deliver is part of taking delivery under Article 60(a)." },
+      why: "Article 60: taking delivery consists in doing all the acts reasonably expected of the buyer to enable the seller to deliver, and taking over the goods. Insuring the goods for the seller is not part of it.",
+      rev: []
     },
     {
       id: "b2d-07", o: "b2d", type: "match", marks: 2, diff: 2,
@@ -1126,12 +1126,12 @@
     },
     {
       id: "b2e-02", o: "b2e", type: "mc", marks: 1, diff: 1,
-      stem: "Under the CISG, a seller may reduce the price when the buyer pays late.\nIs this statement true or false?",
-      options: ["True", "False"],
-      answer: 1,
-      wrong: { 0: "Price reduction is a buyer's remedy for non-conforming goods; the seller has no such right." },
+      stem: "Which of the following is a remedy of the buyer, but not of the seller, under the CISG?",
+      options: ["Claiming damages", "Fixing an additional period", "Reducing the price"],
+      answer: 2,
+      wrong: { 0: "Both buyer and seller may claim damages.", 1: "Both buyer (Article 47) and seller (Article 63) may fix an additional period." },
       why: "The seller's remedies are requiring performance, fixing an additional period, avoidance, making a missing specification and damages (with interest on late sums). Price reduction under Article 50 belongs to the buyer.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "b2e-03", o: "b2e", type: "mc", marks: 2, diff: 2,
@@ -1152,13 +1152,13 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "b2e-05", o: "b2e", type: "mr", marks: 1, diff: 1,
-      stem: "Which TWO of the following are remedies of a seller under the CISG?",
-      options: ["Requiring the buyer to take delivery", "Claiming damages", "Demanding substitute goods"],
-      answer: [0, 1],
-      wrong: { 2: "Substitute goods are a buyer's remedy against a seller that delivers goods amounting to a fundamental breach." },
-      why: "Article 61: the seller may require performance, including taking delivery (Article 62), use the other rights in Articles 63 to 65 and claim damages under Articles 74 to 77.",
-      rev: ['solve', 'fact']
+      id: "b2e-05", o: "b2e", type: "mc", marks: 1, diff: 1,
+      stem: "A buyer under the CISG refuses to take delivery of conforming goods. Which of the following may the seller do?",
+      options: ["Demand that the buyer accept substitute goods instead", "Require the buyer to take delivery", "Claim a reduction in the price under Article 50"],
+      answer: 1,
+      wrong: { 0: "Substitute goods are a buyer's remedy against a seller whose goods amount to a fundamental breach.", 2: "Price reduction under Article 50 is a buyer's remedy, not a seller's." },
+      why: "Article 62: the seller may require the buyer to pay the price, take delivery or perform its other obligations. It may also claim damages under Articles 74 to 77.",
+      rev: []
     },
     {
       id: "b2e-06", o: "b2e", type: "match", marks: 2, diff: 3,
@@ -1194,12 +1194,12 @@
     },
     {
       id: "b2e-09", o: "b2e", type: "mc", marks: 1, diff: 2,
-      stem: "Under the CISG, no court or arbitral tribunal may grant the buyer a period of grace when the seller uses a remedy for breach.\nIs this statement true or false?",
-      options: ["True", "False"],
-      answer: 0,
-      wrong: { 1: "Article 61(3) expressly bars a period of grace for the buyer." },
+      stem: "A seller under the CISG resorts to a remedy against a buyer in breach. May a court grant the buyer a period of grace?",
+      options: ["Yes, if the buyer shows good reason for its delay", "Yes, but only for payment of the price", "No, the CISG bars it"],
+      answer: 2,
+      wrong: { 0: "Article 61(3) bars a period of grace whatever reason the buyer gives.", 1: "The bar applies to all the buyer's obligations, payment included." },
       why: "Article 61(3): no period of grace may be granted to the buyer by a court or arbitral tribunal when the seller resorts to a remedy for breach of contract. The same rule protects buyers against sellers.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "b2e-10", o: "b2e", type: "mc", marks: 2, diff: 1,
@@ -1274,12 +1274,12 @@
     },
     {
       id: "b2f-02", o: "b2f", type: "mc", marks: 1, diff: 2,
-      stem: "Under Article 25 of the CISG, whether a breach is fundamental depends only on the harm it causes, whether or not that result was foreseeable.\nIs this statement true or false?",
-      options: ["True", "False"],
+      stem: "Which of the following statements about a fundamental breach under Article 25 of the CISG is NOT correct?",
+      options: ["It must substantially deprive the other party of what it was entitled to expect", "It depends only on the harm caused, whether or not the result was foreseeable", "It is not fundamental if a reasonable person of the same kind would not have foreseen the result"],
       answer: 1,
-      wrong: { 0: "Article 25 also asks whether the party in breach, or a reasonable person of the same kind, would have foreseen the result." },
-      why: "A breach is not fundamental if the party in breach did not foresee the result and a reasonable person of the same kind in the same circumstances would not have foreseen it either.",
-      rev: ['solve', 'fact']
+      wrong: { 0: "Substantial deprivation of what the other party was entitled to expect is the core of Article 25.", 2: "Article 25 excludes a result that neither the party in breach nor a reasonable person of the same kind would have foreseen." },
+      why: "A breach is fundamental if it substantially deprives the other party of what it was entitled to expect, unless the party in breach did not foresee the result and a reasonable person of the same kind in the same circumstances would not have foreseen it either.",
+      rev: []
     },
     {
       id: "b2f-03", o: "b2f", type: "mc", marks: 2, diff: 2,
@@ -1300,13 +1300,13 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "b2f-05", o: "b2f", type: "mr", marks: 1, diff: 2,
-      stem: "Under Article 71 of the CISG, which TWO of the following may make it apparent that the other party will not perform a substantial part of its obligations, so that a party may suspend its own performance?",
-      options: ["A serious deficiency in its ability to perform or its creditworthiness", "Its conduct in preparing to perform or in performing", "A rise in the market price of the goods"],
-      answer: [0, 1],
-      wrong: { 2: "A change in market price is a normal business risk, not a sign the other party will not perform." },
-      why: "Article 71(1) lists two causes: a serious deficiency in the other party's ability to perform or in its creditworthiness, and its conduct in preparing to perform or in performing the contract.",
-      rev: ['solve', 'fact']
+      id: "b2f-05", o: "b2f", type: "mc", marks: 1, diff: 2,
+      stem: "Under Article 71 of the CISG, a party may suspend its performance if it becomes apparent that the other party will not perform a substantial part of its obligations as a result of certain matters. Which of the following is NOT one of them?",
+      options: ["A serious deficiency in the other party's ability to perform or creditworthiness", "The other party's conduct in preparing to perform or in performing", "A rise in the market price of the goods"],
+      answer: 2,
+      wrong: { 0: "Article 71(1)(a) names a serious deficiency in ability to perform or in creditworthiness.", 1: "Article 71(1)(b) names conduct in preparing to perform or in performing the contract." },
+      why: "Article 71(1) lists two causes: a serious deficiency in the other party's ability to perform or in its creditworthiness, and its conduct in preparing to perform or in performing. A change in market price is a normal business risk.",
+      rev: []
     },
     {
       id: "b2f-06", o: "b2f", type: "match", marks: 2, diff: 2,
@@ -1342,12 +1342,12 @@
     },
     {
       id: "b2f-09", o: "b2f", type: "mc", marks: 1, diff: 3,
-      stem: "A buyer that avoids an instalment contract for one delivery may also avoid it for deliveries already made if, because the deliveries depend on each other, they cannot be used for the purpose both parties had in mind when contracting.\nIs this statement true or false?",
-      options: ["True", "False"],
-      answer: 0,
-      wrong: { 1: "Article 73(3) allows exactly this where deliveries are interdependent." },
+      stem: "A buyer under an instalment contract avoids it for one delivery. When may it, at the same time, also avoid it for deliveries already made?",
+      options: ["Never: avoiding one delivery affects only that single delivery and no other", "Where, being interdependent, they cannot serve the purpose contemplated", "Only where the seller agrees in writing to take them back"],
+      answer: 1,
+      wrong: { 0: "Article 73(3) allows avoidance for past deliveries where the deliveries are interdependent.", 2: "The seller's agreement is not needed; the test is interdependence." },
       why: "Article 73(3): a buyer avoiding for any delivery may at the same time avoid for deliveries already made or still to come if, by reason of their interdependence, they could not be used for the purpose contemplated when the contract was made.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "b2f-10", o: "b2f", type: "mc", marks: 2, diff: 3,
@@ -1427,12 +1427,12 @@
     },
     {
       id: "b2g-02", o: "b2g", type: "mc", marks: 1, diff: 2,
-      stem: "Under the CISG, whether a loss was foreseeable, and so recoverable as damages, is judged at the time of the breach.\nIs this statement true or false?",
-      options: ["True", "False"],
-      answer: 1,
-      wrong: { 0: "Article 74 judges foreseeability at the time the contract was concluded." },
-      why: "Article 74: damages may not exceed the loss the party in breach foresaw or ought to have foreseen at the time of the conclusion of the contract, in the light of the facts it then knew or ought to have known.",
-      rev: ['solve', 'fact']
+      stem: "Which of the following statements about damages under Article 74 of the CISG is NOT correct?",
+      options: ["Foreseeability is judged at the time of the breach", "Damages include loss of profit suffered as a consequence of the breach", "Damages may not exceed the loss the party in breach foresaw or ought to have foreseen"],
+      answer: 0,
+      wrong: { 1: "Article 74 expressly includes loss of profit.", 2: "Article 74 caps damages at the loss foreseen or that ought to have been foreseen." },
+      why: "Article 74: damages, including loss of profit, may not exceed the loss the party in breach foresaw or ought to have foreseen at the time of the conclusion of the contract, not at the time of the breach.",
+      rev: []
     },
     {
       id: "b2g-03", o: "b2g", type: "mc", marks: 2, diff: 2,
@@ -1453,13 +1453,13 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "b2g-05", o: "b2g", type: "mr", marks: 1, diff: 1,
-      stem: "Which TWO statements about mitigation of loss under Article 77 of the CISG are correct?",
-      options: ["The injured party must take reasonable measures to reduce its loss", "Damages may be cut by the loss that should have been avoided", "An injured party that fails to mitigate loses all its damages"],
-      answer: [0, 1],
-      wrong: { 2: "Failure to mitigate reduces damages only by the avoidable amount; it does not remove them." },
-      why: "Article 77: a party relying on a breach must take reasonable measures to mitigate its loss; if it fails, the party in breach may claim a reduction equal to the amount by which the loss should have been mitigated.",
-      rev: ['solve', 'fact']
+      id: "b2g-05", o: "b2g", type: "mc", marks: 1, diff: 1,
+      stem: "Which of the following statements about mitigation of loss under Article 77 of the CISG is NOT correct?",
+      options: ["The injured party must take reasonable measures to reduce its loss", "An injured party that fails to mitigate loses all its damages", "Damages may be cut by the loss that should have been avoided"],
+      answer: 1,
+      wrong: { 0: "Article 77 requires reasonable measures to mitigate the loss.", 2: "Article 77 allows a reduction equal to the loss that should have been mitigated." },
+      why: "Article 77: a party relying on a breach must take reasonable measures to mitigate its loss; if it fails, the party in breach may claim a reduction equal to the amount by which the loss should have been mitigated. The damages are reduced, not lost.",
+      rev: []
     },
     {
       id: "b2g-06", o: "b2g", type: "match", marks: 2, diff: 2,
@@ -1495,12 +1495,12 @@
     },
     {
       id: "b2g-09", o: "b2g", type: "mc", marks: 1, diff: 2,
-      stem: "A seller is exempt under Article 79 of the CISG where a rise in the cost of its raw materials, which it could have foreseen when contracting, makes the sale unprofitable.\nIs this statement true or false?",
-      options: ["True", "False"],
-      answer: 1,
-      wrong: { 0: "A foreseeable rise in cost is not an impediment the seller could not reasonably have taken into account." },
+      stem: "A seller's raw material costs rise, as it could have foreseen when contracting, and the sale becomes unprofitable. Is the seller exempt under Article 79 of the CISG?",
+      options: ["No, as the rise was foreseeable", "Yes, because the rise in cost is beyond its control", "Yes, provided it gives the buyer notice within a reasonable time"],
+      answer: 0,
+      wrong: { 1: "Being beyond its control is not enough: the impediment must also be one it could not reasonably have taken into account.", 2: "Notice is required for an exemption, but it cannot create one where there is no qualifying impediment." },
       why: "Article 79 exempts only for an impediment beyond a party's control that it could not reasonably have taken into account at the time of contracting, or avoided or overcome. A foreseeable cost rise that merely removes profit does not qualify.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "b2g-10", o: "b2g", type: "mc", marks: 2, diff: 2,
@@ -1580,12 +1580,12 @@
     },
     {
       id: "b2h-02", o: "b2h", type: "mc", marks: 1, diff: 1,
-      stem: "Under the CISG, avoidance of the contract also ends any clause in it for the settlement of disputes, such as an arbitration clause.\nIs this statement true or false?",
-      options: ["True", "False"],
-      answer: 1,
-      wrong: { 0: "Article 81(1) keeps dispute-settlement clauses in force after avoidance." },
+      stem: "Under Article 81 of the CISG, what is the effect of avoiding the contract on an arbitration clause in it?",
+      options: ["The clause stays in force", "The clause ends with the rest of the contract", "The clause survives only if a court confirms it"],
+      answer: 0,
+      wrong: { 1: "Article 81(1) keeps dispute-settlement clauses in force after avoidance.", 2: "No court confirmation is needed; the clause survives by the Convention itself." },
       why: "Article 81(1): avoidance does not affect any provision of the contract for the settlement of disputes, or any other provision governing the parties' rights and obligations after avoidance.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "b2h-03", o: "b2h", type: "mc", marks: 2, diff: 2,
@@ -1606,13 +1606,13 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "b2h-05", o: "b2h", type: "mr", marks: 1, diff: 1,
-      stem: "Which TWO of the following survive the avoidance of a contract under the CISG?",
+      id: "b2h-05", o: "b2h", type: "mc", marks: 1, diff: 1,
+      stem: "Which of the following does NOT survive the avoidance of a contract under the CISG?",
       options: ["A clause for settling disputes", "The right to claim damages due", "The seller's duty to deliver"],
-      answer: [0, 1],
-      wrong: { 2: "Avoidance releases the seller from its duty to deliver." },
-      why: "Article 81(1): avoidance releases both parties from their obligations, but subject to any damages due, and it does not affect dispute-settlement provisions.",
-      rev: ['solve', 'fact']
+      answer: 2,
+      wrong: { 0: "Article 81(1) keeps dispute-settlement clauses in force.", 1: "Avoidance releases the parties subject to any damages that may be due." },
+      why: "Article 81(1): avoidance releases both parties from their obligations, so the seller no longer has to deliver, but subject to any damages due, and it does not affect dispute-settlement provisions.",
+      rev: []
     },
     {
       id: "b2h-06", o: "b2h", type: "match", marks: 2, diff: 3,
@@ -1648,12 +1648,12 @@
     },
     {
       id: "b2h-09", o: "b2h", type: "mc", marks: 1, diff: 2,
-      stem: "Under the CISG, a party holding goods for the other party that are likely to deteriorate rapidly must take reasonable measures to sell them.\nIs this statement true or false?",
-      options: ["True", "False"],
+      stem: "Under Article 88 of the CISG, a party holding goods for the other party finds that they are likely to deteriorate rapidly. What must it do?",
+      options: ["Take reasonable measures to sell them", "Keep them unchanged until the other party collects them", "Destroy them and claim their value as damages"],
       answer: 0,
-      wrong: { 1: "Article 88(2) requires reasonable measures to sell goods subject to rapid deterioration." },
+      wrong: { 1: "Keeping perishable goods would let them spoil; Article 88(2) requires steps to sell them.", 2: "The CISG requires a sale, not destruction, and the proceeds are accounted for to the other party." },
       why: "Article 88(2): if the goods are subject to rapid deterioration, or keeping them would involve unreasonable expense, the party bound to preserve them must take reasonable measures to sell them, giving notice to the extent possible.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "b2h-10", o: "b2h", type: "mc", marks: 2, diff: 2,
@@ -1733,12 +1733,12 @@
     },
     {
       id: "b2i-02", o: "b2i", type: "mc", marks: 1, diff: 1,
-      stem: "Under the CISG, risk passes to the buyer at the moment the property in the goods passes to it.\nIs this statement true or false?",
-      options: ["True", "False"],
+      stem: "Which of the following statements about the passing of risk under the CISG is NOT correct?",
+      options: ["With carriage and no particular place for handover, risk passes when the goods are handed to the first carrier", "Risk passes when the property in the goods passes to the buyer", "Goods must be clearly identified to the contract before risk passes"],
       answer: 1,
-      wrong: { 0: "The CISG links risk to delivery events, not to the transfer of property." },
-      why: "Articles 67 to 69 tie the passing of risk to events such as handover to the first carrier, the conclusion of the contract for goods in transit, or the buyer taking over the goods, not to ownership.",
-      rev: ['solve', 'fact']
+      wrong: { 0: "This is the rule in Article 67(1).", 2: "Article 67(2) requires the goods to be clearly identified to the contract before risk passes." },
+      why: "Articles 67 to 69 tie the passing of risk to events such as handover to the first carrier, the conclusion of the contract for goods in transit, or the buyer taking over the goods, not to the transfer of ownership.",
+      rev: []
     },
     {
       id: "b2i-03", o: "b2i", type: "mc", marks: 2, diff: 2,
@@ -1759,13 +1759,13 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "b2i-05", o: "b2i", type: "mr", marks: 1, diff: 1,
-      stem: "Which TWO of the following can identify goods to the contract, so that risk may pass under Article 67 of the CISG?",
-      options: ["Markings on the goods", "Shipping documents", "The buyer's payment of a deposit"],
-      answer: [0, 1],
-      wrong: { 2: "Paying a deposit does not mark out which goods belong to the contract." },
-      why: "Article 67(2): goods are identified to the contract by markings on them, by shipping documents, by notice given to the buyer or otherwise.",
-      rev: ['solve', 'fact']
+      id: "b2i-05", o: "b2i", type: "mc", marks: 1, diff: 1,
+      stem: "Under Article 67(2) of the CISG, which of the following does NOT identify goods to the contract so that risk may pass?",
+      options: ["Markings on the goods themselves", "A deposit paid by the buyer", "Shipping documents naming the buyer"],
+      answer: 1,
+      wrong: { 0: "Article 67(2) names markings on the goods.", 2: "Article 67(2) names shipping documents." },
+      why: "Article 67(2): goods are identified to the contract by markings on them, by shipping documents, by notice given to the buyer or otherwise. Paying a deposit does not mark out which goods belong to the contract.",
+      rev: []
     },
     {
       id: "b2i-06", o: "b2i", type: "match", marks: 2, diff: 2,
@@ -1796,12 +1796,12 @@
     },
     {
       id: "b2i-09", o: "b2i", type: "mc", marks: 1, diff: 2,
-      stem: "Under the CISG, if the seller has committed a fundamental breach, the passing of risk to the buyer does not take away the buyer's remedies for that breach.\nIs this statement true or false?",
-      options: ["True", "False"],
+      stem: "Risk has passed to a buyer under the CISG, but the seller had committed a fundamental breach. What is the effect on the buyer's remedies?",
+      options: ["They remain available", "They are lost once risk has passed", "They are limited to a reduction in the price"],
       answer: 0,
-      wrong: { 1: "Article 70 expressly keeps the buyer's remedies in this case." },
+      wrong: { 1: "Article 70 expressly keeps the buyer's remedies in this case.", 2: "All remedies for the breach remain, including avoidance." },
       why: "Article 70: if the seller has committed a fundamental breach, Articles 67, 68 and 69 do not impair the remedies available to the buyer on account of the breach, such as avoidance.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "b2i-10", o: "b2i", type: "mc", marks: 2, diff: 3,

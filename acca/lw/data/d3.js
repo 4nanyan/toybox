@@ -282,12 +282,12 @@
     },
     {
       id: "d3a-02", o: "d3a", type: "mc", marks: 1, diff: 1,
-      stem: "A registered company is a legal person separate from its members.\nIs this statement true or false?",
-      options: ["True", "False"],
+      stem: "What is the legal status of a company once it is registered?",
+      options: ["It is a legal person separate from its members", "It is the members acting together under a shared name", "It is a partnership of its members with limited liability"],
       answer: 0,
-      wrong: { 1: "Registration gives a company its own legal personality, distinct from its members." },
-      why: "On registration a company becomes a legal person able to own property, make contracts and be sued in its own name.",
-      rev: ['solve', 'fact']
+      wrong: { 1: "The company acts as itself, not as its members under another name.", 2: "A company is not a partnership; it has its own legal personality." },
+      why: "On registration a company becomes a legal person able to own property, make contracts and be sued in its own name, distinct from its members.",
+      rev: []
     },
     {
       id: "d3a-03", o: "d3a", type: "mc", marks: 1, diff: 1,
@@ -308,17 +308,13 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "d3a-05", o: "d3a", type: "mr", marks: 1, diff: 2,
-      stem: "Which TWO are drawbacks of trading through a company compared with trading as a sole trader?",
-      options: [
-        "Its accounts must be filed where the public can see them",
-        "Its members have unlimited liability for its debts",
-        "It must follow the formalities of company law"
-      ],
-      answer: [0, 2],
-      wrong: { 1: "Members usually have limited liability, which is an advantage of a company." },
-      why: "A company gains limited liability and continuity, but at the cost of publicity, such as filed accounts, and the formalities of company law.",
-      rev: ['solve', 'fact']
+      id: "d3a-05", o: "d3a", type: "mc", marks: 1, diff: 2,
+      stem: "Which of the following is NOT a drawback of trading through a company rather than as a sole trader?",
+      options: ["Its accounts must be filed where the public can see them", "It must follow the formalities of company law", "Its members have unlimited liability for its debts"],
+      answer: 2,
+      wrong: { 0: "Publicity of filed accounts is a drawback of incorporation.", 1: "The formalities of company law are a cost of incorporation." },
+      why: "A company gains limited liability and continuity, but at the cost of publicity, such as filed accounts, and the formalities of company law. Members usually have limited liability, which is an advantage.",
+      rev: []
     },
     {
       id: "d3a-06", o: "d3a", type: "match", marks: 1, diff: 2,
@@ -461,12 +457,12 @@
     },
     {
       id: "d3b-02", o: "d3b", type: "mc", marks: 1, diff: 1,
-      stem: "A limited company is itself liable for its debts only up to the amount of its share capital.\nIs this statement true or false?",
-      options: ["True", "False"],
+      stem: "A limited company has debts larger than its share capital. To what extent is the company itself liable for those debts?",
+      options: ["Only up to the amount of its share capital", "In full, from all its assets", "Only up to the amount unpaid on its shares"],
       answer: 1,
-      wrong: { 0: "Limited liability limits the members' liability, not the company's; the company owes its debts in full." },
+      wrong: { 0: "Limited liability limits the members' liability, not the company's.", 2: "The amount unpaid on shares limits what members must contribute, not what the company owes." },
       why: "The company must pay its debts from all its assets. It is the members' liability that is limited.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "d3b-03", o: "d3b", type: "mc", marks: 1, diff: 1,
@@ -487,17 +483,13 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "d3b-05", o: "d3b", type: "mr", marks: 1, diff: 2,
-      stem: "Which TWO steps help a lender protect itself when lending to a limited company?",
-      options: [
-        "Taking a charge over the company's assets",
-        "Taking a personal guarantee from a director",
-        "Relying on the members' limited liability"
-      ],
-      answer: [0, 1],
-      wrong: { 2: "Limited liability protects members, not creditors; it reduces what the lender can recover." },
-      why: "Security over assets gives the lender priority, and a personal guarantee gives it a claim against someone other than the company.",
-      rev: ['solve', 'fact']
+      id: "d3b-05", o: "d3b", type: "mc", marks: 1, diff: 2,
+      stem: "Which of the following does NOT help a lender protect itself when lending to a limited company?",
+      options: ["Taking a charge over the company's assets", "Relying on the members' limited liability", "Taking a personal guarantee from a director"],
+      answer: 1,
+      wrong: { 0: "Security over assets gives the lender priority over unsecured creditors.", 2: "A personal guarantee gives the lender a claim against someone other than the company." },
+      why: "Limited liability protects members, not creditors; it reduces what the lender can recover. Security over assets and a personal guarantee both protect the lender.",
+      rev: []
     },
     {
       id: "d3b-06", o: "d3b", type: "match", marks: 1, diff: 2,
@@ -637,12 +629,12 @@
     },
     {
       id: "d3c-02", o: "d3c", type: "mc", marks: 1, diff: 1,
-      stem: "Every public company is listed on a stock exchange.\nIs this statement true or false?",
-      options: ["True", "False"],
+      stem: "Which of the following statements about public and listed companies is NOT correct?",
+      options: ["A listed company must be a public company", "Every public company must be listed on a stock exchange", "A public company may choose to have no listing on any exchange"],
       answer: 1,
-      wrong: { 0: "Listing is a choice; many public companies have no listing." },
+      wrong: { 0: "Only a public company may offer its shares to the public, so a listed company must be public.", 2: "Listing is a choice; many public companies have no listing." },
       why: "A listed company must be public, but being public does not require a listing.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "d3c-03", o: "d3c", type: "mc", marks: 1, diff: 2,
@@ -663,17 +655,13 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "d3c-05", o: "d3c", type: "mr", marks: 1, diff: 2,
-      stem: "Which TWO are features of a public company?",
-      options: [
-        "It may offer its shares to the public",
-        "It must meet a minimum share capital set by law",
-        "It must be listed on a stock exchange"
-      ],
-      answer: [0, 1],
-      wrong: { 2: "Listing is optional for a public company." },
+      id: "d3c-05", o: "d3c", type: "mc", marks: 1, diff: 2,
+      stem: "Which of the following is NOT a feature of every public company?",
+      options: ["It may offer its shares to the public", "It must meet a minimum share capital set by law", "It is listed on a stock exchange"],
+      answer: 2,
+      wrong: { 0: "A public company may raise capital from the public.", 1: "A public company must have the minimum share capital the law sets." },
       why: "A public company may raise capital from the public and must have the minimum share capital the law sets. It may, but need not, be listed.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "d3c-06", o: "d3c", type: "match", marks: 1, diff: 2,
@@ -817,12 +805,12 @@
     },
     {
       id: "d3d-02", o: "d3d", type: "mc", marks: 1, diff: 1,
-      stem: "In Salomon v Salomon, the court held that a company controlled by one person is a separate legal person from that person.\nIs this statement true or false?",
-      options: ["True", "False"],
-      answer: 0,
-      wrong: { 1: "Salomon decided exactly that: a company is separate even when one person holds nearly all its shares." },
+      stem: "What did the court hold in Salomon v Salomon?",
+      options: ["A company controlled by one person acts as that person's agent", "A member holding nearly all the shares is liable for its debts", "A one-person company is still a separate legal person"],
+      answer: 2,
+      wrong: { 0: "The court rejected the argument that the company was Mr Salomon's agent.", 1: "Mr Salomon was not liable for the company's debts; his liability as a member was limited." },
       why: "Mr Salomon held almost all the shares, yet the company was a different person, so he could be its secured creditor.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "d3d-03", o: "d3d", type: "mc", marks: 1, diff: 2,
@@ -847,17 +835,13 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "d3d-05", o: "d3d", type: "mr", marks: 1, diff: 2,
-      stem: "Which TWO follow from a company's separate legal personality?",
-      options: [
-        "The company can own property in its own name",
-        "The company can sue and be sued in its own name",
-        "The members own the company's assets"
-      ],
-      answer: [0, 1],
-      wrong: { 2: "Members own shares; the company owns its assets." },
-      why: "As a legal person the company holds its own property and takes part in legal action in its own name.",
-      rev: ['solve', 'fact']
+      id: "d3d-05", o: "d3d", type: "mc", marks: 1, diff: 2,
+      stem: "Which of the following does NOT follow from a company's separate legal personality?",
+      options: ["The members own the company's assets", "The company can own property in its own name", "The company can sue and be sued in its own name"],
+      answer: 0,
+      wrong: { 1: "As a legal person the company holds its own property.", 2: "As a legal person the company takes part in legal action in its own name." },
+      why: "As a legal person the company holds its own property and sues and is sued in its own name. Members own shares; the company owns its assets.",
+      rev: []
     },
     {
       id: "d3d-06", o: "d3d", type: "match", marks: 1, diff: 2,
@@ -992,12 +976,12 @@
     // d3e: lifting the veil
     {
       id: "d3e-01", o: "d3e", type: "mc", marks: 1, diff: 1,
-      stem: "The courts will lift the veil whenever it seems fair to do so.\nIs this statement true or false?",
-      options: ["True", "False"],
-      answer: 1,
-      wrong: { 0: "The courts lift the veil only in narrow cases, chiefly evasion of an existing legal obligation." },
-      why: "Separate personality is the rule. The courts look behind it only in limited situations, as Prest v Petrodel made clear.",
-      rev: ['solve', 'fact']
+      stem: "When will the courts lift the veil of incorporation?",
+      options: ["Only in narrow cases, such as evading an existing obligation", "Whenever it seems fair and just to the court to do so", "Whenever one person holds nearly all of the company's shares"],
+      answer: 0,
+      wrong: { 1: "Fairness alone is not enough; separate personality is the rule.", 2: "Salomon shows that one-person control does not lift the veil." },
+      why: "Separate personality is the rule. The courts look behind it only in limited situations, chiefly evasion of an existing legal obligation, as Prest v Petrodel made clear.",
+      rev: []
     },
     {
       id: "d3e-02", o: "d3e", type: "mc", marks: 1, diff: 1,
@@ -1031,13 +1015,13 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "d3e-05", o: "d3e", type: "mr", marks: 1, diff: 2,
-      stem: "Which TWO cases are examples of the courts looking behind a company?",
-      options: ["Gilford Motor v Horne", "Daimler v Continental Tyre", "Salomon v Salomon"],
-      answer: [0, 1],
-      wrong: { 2: "Salomon upheld separate personality; it did not lift the veil." },
-      why: "Gilford Motor lifted the veil to stop evasion of a promise, and Daimler looked at who controlled a company to find enemy character.",
-      rev: ['solve', 'fact']
+      id: "d3e-05", o: "d3e", type: "mc", marks: 1, diff: 2,
+      stem: "Which of the following cases is NOT an example of the courts looking behind a company?",
+      options: ["Gilford Motor v Horne", "Salomon v Salomon", "Daimler v Continental Tyre"],
+      answer: 1,
+      wrong: { 0: "Gilford Motor lifted the veil to stop evasion of a promise not to compete.", 2: "Daimler looked at who controlled the company to find enemy character." },
+      why: "Salomon upheld separate personality. Gilford Motor lifted the veil to stop evasion of a promise, and Daimler looked at who controlled a company to find enemy character.",
+      rev: []
     },
     {
       id: "d3e-06", o: "d3e", type: "match", marks: 1, diff: 2,
