@@ -444,12 +444,12 @@
     },
     {
       id: "d4a-03", o: "d4a", type: "mc", marks: 1, diff: 1,
-      stem: "A solicitor who only drafts a new company's articles of association, acting in her professional capacity, is a promoter of that company.\nIs this statement true or false?",
-      options: ["True", "False"],
-      answer: 1,
-      wrong: { 0: "Acting only in a professional capacity does not make someone a promoter." },
-      why: "Professionals such as solicitors and accountants who act only in their professional capacity, for example by drafting documents, are not promoters.",
-      rev: ['solve', 'fact']
+      stem: "Ines, a solicitor, drafts the articles of association for a new company, acting only in her professional capacity.\nWhich of the following correctly describes Ines's position?",
+      options: ["She is not a promoter: she acts only professionally", "She is a promoter, as anyone who helps to form a company is one", "She is a promoter only if she is paid a fee for the work"],
+      answer: 0,
+      wrong: { 1: "Helping with formation is not enough; a promoter undertakes to form the company and set it going (Twycross v Grant).", 2: "Her role, not her fee, decides the point; paid professional work does not make her a promoter." },
+      why: "A promoter undertakes to form a company and takes the steps to set it going. Professionals such as solicitors who act only in their professional capacity, for example by drafting documents, are not promoters.",
+      rev: []
     },
     {
       id: "d4a-04", o: "d4a", type: "mc", marks: 1, diff: 2,
@@ -461,13 +461,13 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "d4a-05", o: "d4a", type: "mr", marks: 1, diff: 2,
-      stem: "Which TWO of the following are duties a promoter owes the company being formed?",
-      options: ["To disclose any personal interest in a deal with the company", "To guarantee the company's first loans", "Not to make a secret profit"],
-      answer: [0, 2],
-      wrong: { 1: "A promoter has no duty to guarantee the company's borrowing." },
-      why: "As a fiduciary, a promoter must disclose any interest in transactions with the company and must not keep a secret profit from forming it.",
-      rev: ['solve', 'fact']
+      id: "d4a-05", o: "d4a", type: "mc", marks: 1, diff: 2,
+      stem: "Which of the following is NOT a duty a promoter owes the company being formed?",
+      options: ["To disclose any personal interest in a deal with the company", "To account for any secret profit made from the formation", "To guarantee the company's first loans"],
+      answer: 2,
+      wrong: { 0: "Disclosing a personal interest in a deal with the company is one of a promoter's fiduciary duties.", 1: "As a fiduciary, a promoter must not keep a secret profit and must account for one." },
+      why: "A promoter is a fiduciary: it must disclose any interest in deals with the company and must not make a secret profit. It has no duty to guarantee the company's borrowing.",
+      rev: []
     },
     {
       id: "d4a-06", o: "d4a", type: "match", marks: 1, diff: 2,
@@ -606,12 +606,12 @@
     },
     {
       id: "d4b-02", o: "d4b", type: "mc", marks: 1, diff: 1,
-      stem: "Under the common-law rule, once registered, a company may ratify a contract that its promoter made in its name before registration.\nIs this statement true or false?",
-      options: ["True", "False"],
+      stem: "Under the common-law rule, what is the position of a contract that a promoter made in a company's name before the company was registered?",
+      options: ["The company may ratify it once it has been registered", "The company cannot ratify it but may make a new one", "The company is bound by it automatically from registration"],
       answer: 1,
-      wrong: { 0: "A company cannot ratify a contract made before it existed (Kelner v Baxter)." },
-      why: "Ratification needs a principal that existed when the contract was made. A company that did not then exist cannot ratify; it can only make a new contract.",
-      rev: ['solve', 'fact']
+      wrong: { 0: "Ratification needs a principal that existed when the contract was made (Kelner v Baxter).", 2: "Registration does not bind the company to a contract made before it existed." },
+      why: "Ratification needs a principal that existed when the contract was made. A company that did not then exist cannot ratify; it can only make a new contract, on the same terms if it wishes.",
+      rev: []
     },
     {
       id: "d4b-03", o: "d4b", type: "mc", marks: 1, diff: 1,
@@ -632,13 +632,13 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "d4b-05", o: "d4b", type: "mr", marks: 1, diff: 2,
-      stem: "Which TWO of the following reduce a promoter's risk of personal liability on contracts for a company not yet formed?",
-      options: ["Keeping the contract as an unsigned draft until the company exists", "Signing \"for and on behalf of\" the future company", "Buying a ready-made company and contracting through it"],
-      answer: [0, 2],
-      wrong: { 1: "These words do not exclude personal liability (Phonogram v Lane)." },
-      why: "If no contract is made until the company exists, or if an existing ready-made company makes it, there is no pre-incorporation contract for which the promoter could be liable.",
-      rev: ['solve', 'fact']
+      id: "d4b-05", o: "d4b", type: "mc", marks: 1, diff: 2,
+      stem: "Which of the following does NOT protect a promoter from personal liability on a contract for a company not yet formed?",
+      options: ["Keeping the contract as an unsigned draft until the company exists", "Buying a ready-made company and contracting through it", "Signing \"for and on behalf of\" the future company"],
+      answer: 2,
+      wrong: { 0: "If no contract is made until the company exists, there is nothing for the promoter to be liable on.", 1: "A ready-made company already exists and makes the contract itself, so no pre-incorporation contract arises." },
+      why: "Signing for the future company does not exclude personal liability (Phonogram v Lane). Leaving the contract unsigned until the company exists, or contracting through an existing ready-made company, avoids a pre-incorporation contract.",
+      rev: []
     },
     {
       id: "d4b-06", o: "d4b", type: "match", marks: 1, diff: 2,
@@ -786,12 +786,12 @@
     },
     {
       id: "d4c-03", o: "d4c", type: "mc", marks: 1, diff: 1,
-      stem: "A private company must have at least two directors.\nIs this statement true or false?",
-      options: ["True", "False"],
-      answer: 1,
-      wrong: { 0: "A private company needs only one director; a public company needs at least two." },
+      stem: "A private company must have at least ________.\nWhich words correctly complete this sentence?",
+      options: ["one director, who is a natural person", "two directors and a company secretary", "two directors, one of them a natural person"],
+      answer: 0,
+      wrong: { 1: "Two directors and a secretary are what a public company needs, not a private one.", 2: "Two directors is the public company minimum; a private company needs only one." },
       why: "A private company must have at least one director, who is a natural person; a public company must have at least two directors and a company secretary.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "d4c-04", o: "d4c", type: "mc", marks: 1, diff: 2,
@@ -803,13 +803,13 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "d4c-05", o: "d4c", type: "mr", marks: 1, diff: 2,
-      stem: "Which TWO of the following are filed with an application to register a company limited by shares?",
+      id: "d4c-05", o: "d4c", type: "mc", marks: 1, diff: 2,
+      stem: "Which of the following is NOT filed with an application to register a company limited by shares?",
       options: ["A statement of capital and initial shareholdings", "The first year's audited accounts", "A statement of proposed officers"],
-      answer: [0, 2],
-      wrong: { 1: "A new company has no accounts yet; accounts are filed after its first financial year." },
-      why: "The registration papers include the memorandum, the application, a statement of capital and initial shareholdings, a statement of proposed officers, a statement of compliance and, unless model articles are used, the articles.",
-      rev: ['solve', 'fact']
+      answer: 1,
+      wrong: { 0: "A statement of capital and initial shareholdings is part of the registration papers.", 2: "A statement of the proposed directors, and any secretary, must be filed." },
+      why: "A new company has no accounts yet. The registration papers include the memorandum, the application, a statement of capital and initial shareholdings, a statement of proposed officers, a statement of compliance and, unless model articles are used, the articles.",
+      rev: []
     },
     {
       id: "d4c-06", o: "d4c", type: "match", marks: 1, diff: 2,
@@ -957,12 +957,12 @@
     },
     {
       id: "d4d-03", o: "d4d", type: "mc", marks: 1, diff: 2,
-      stem: "An individual holding exactly 25% of a company's shares, with no other rights or influence, must be entered on its register of people with significant control.\nIs this statement true or false?",
-      options: ["True", "False"],
-      answer: 1,
-      wrong: { 0: "The test is more than 25%; exactly 25% alone does not qualify." },
-      why: "A person with significant control holds, directly or indirectly, more than 25% of the shares or votes, can appoint or remove a majority of the board, or otherwise has significant influence or control.",
-      rev: ['solve', 'fact']
+      stem: "Which of the following individuals must be entered on a company's register of people with significant control?",
+      options: ["Asha, who holds exactly 25% of the shares and nothing more", "Bram, who holds 15% of the shares and no other rights", "Cleo, who holds 26% of the voting rights"],
+      answer: 2,
+      wrong: { 0: "The test is more than 25%; exactly 25% with no other rights or influence does not qualify.", 1: "15% with no other rights or influence is below the threshold." },
+      why: "A person with significant control holds, directly or indirectly, more than 25% of the shares or votes, can appoint or remove a majority of the board, or otherwise has significant influence or control. Cleo's 26% of the votes is more than 25%.",
+      rev: []
     },
     {
       id: "d4d-04", o: "d4d", type: "mc", marks: 1, diff: 2,
@@ -974,13 +974,13 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "d4d-05", o: "d4d", type: "mr", marks: 1, diff: 2,
-      stem: "Which TWO of the following must a company keep?",
-      options: ["Minutes of its general meetings", "A list of its customers", "A register of its directors"],
-      answer: [0, 2],
-      wrong: { 1: "No law requires a company to keep a customer list as a statutory record." },
+      id: "d4d-05", o: "d4d", type: "mc", marks: 1, diff: 2,
+      stem: "Which of the following is NOT a record that a company must keep by law?",
+      options: ["Minutes of its general meetings", "A register of its directors", "A list of its customers"],
+      answer: 2,
+      wrong: { 0: "Minutes of general meetings must be kept as statutory records.", 1: "A register of directors is one of the statutory registers." },
       why: "Companies must keep statutory registers, including a register of directors, and records of resolutions and minutes of meetings. Customer lists are a business choice, not a legal requirement.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "d4d-06", o: "d4d", type: "match", marks: 1, diff: 2,
@@ -1128,12 +1128,12 @@
     },
     {
       id: "d4e-03", o: "d4e", type: "mc", marks: 1, diff: 2,
-      stem: "One member of a company can enforce the articles directly against another member.\nIs this statement true or false?",
-      options: ["True", "False"],
-      answer: 0,
-      wrong: { 1: "Members are bound to each other by the articles (Rayfield v Hands)." },
+      stem: "Dana and Eli are members of Farrow Ltd. Its articles require a member who wishes to sell shares to offer them first to the other members. Dana sells her shares to an outsider without first offering them to Eli.\nWhich of the following is correct?",
+      options: ["Only the company can enforce the articles against Dana", "Eli can enforce the articles directly against Dana", "Eli has no claim, as the articles bind only the company"],
+      answer: 1,
+      wrong: { 0: "Members are bound to each other by the articles, so Eli need not act through the company (Rayfield v Hands).", 2: "The articles bind the members among themselves as well as the company and each member." },
       why: "The constitution is a contract among the members as well as between the company and each member, so one member can enforce it against another (Rayfield v Hands).",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "d4e-04", o: "d4e", type: "mc", marks: 1, diff: 2,
@@ -1145,13 +1145,13 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "d4e-05", o: "d4e", type: "mr", marks: 1, diff: 2,
-      stem: "Which TWO of the following are bound by a company's articles of association?",
-      options: ["The company", "The company's members", "The company's suppliers"],
-      answer: [0, 1],
-      wrong: { 2: "Suppliers are outsiders; they are bound only by their own contracts with the company." },
-      why: "The constitution binds the company and its members, and the members among themselves. Outsiders such as suppliers are not parties to it.",
-      rev: ['solve', 'fact']
+      id: "d4e-05", o: "d4e", type: "mc", marks: 1, diff: 2,
+      stem: "Which of the following is NOT bound by a company's articles of association?",
+      options: ["The company's suppliers", "The company", "The company's members"],
+      answer: 0,
+      wrong: { 1: "The articles are a contract between the company and each member, so the company is bound.", 2: "Members are bound to the company and to each other by the articles." },
+      why: "The constitution binds the company and its members, and the members among themselves. Outsiders such as suppliers are not parties to it; they are bound only by their own contracts with the company.",
+      rev: []
     },
     {
       id: "d4e-06", o: "d4e", type: "match", marks: 1, diff: 2,
@@ -1299,12 +1299,12 @@
     },
     {
       id: "d4f-03", o: "d4f", type: "mc", marks: 1, diff: 2,
-      stem: "Under the model articles, members can declare a final dividend larger than the amount the directors recommend.\nIs this statement true or false?",
-      options: ["True", "False"],
-      answer: 1,
-      wrong: { 0: "The declared dividend must not exceed the directors' recommendation." },
+      stem: "Under the model articles, which of the following is correct about a final dividend?",
+      options: ["Members declare it, up to the amount the directors recommend", "Members may declare any amount, whatever the directors recommend", "Directors declare it and members must then approve it"],
+      answer: 0,
+      wrong: { 1: "The declared dividend must not exceed the directors' recommendation.", 2: "A final dividend is declared by the members by ordinary resolution, not by the directors." },
       why: "Members declare dividends by ordinary resolution under the model articles, but the dividend may not exceed the amount the directors have recommended.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "d4f-04", o: "d4f", type: "mc", marks: 1, diff: 2,
@@ -1316,13 +1316,13 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "d4f-05", o: "d4f", type: "mr", marks: 1, diff: 2,
-      stem: "Which TWO of the following topics do the model articles cover?",
-      options: ["Decision-making by directors", "The company's prices for its products", "Proxies at general meetings"],
-      answer: [0, 2],
-      wrong: { 1: "Prices are commercial decisions, not part of the articles." },
-      why: "The model articles cover directors' powers and decisions, appointing directors, shares and distributions, decision-making by shareholders (including proxies) and administrative matters.",
-      rev: ['solve', 'fact']
+      id: "d4f-05", o: "d4f", type: "mc", marks: 1, diff: 2,
+      stem: "Which of the following is NOT a topic the model articles cover?",
+      options: ["Decision-making by the directors", "Proxies at general meetings", "Pricing of the company's goods"],
+      answer: 2,
+      wrong: { 0: "Directors' powers and decision-making are a main part of the model articles.", 1: "The model articles deal with proxies under decision-making by shareholders." },
+      why: "The model articles cover directors' powers and decisions, appointing directors, shares and distributions, decision-making by shareholders (including proxies) and administrative matters. Prices are commercial decisions.",
+      rev: []
     },
     {
       id: "d4f-06", o: "d4f", type: "match", marks: 1, diff: 2,
@@ -1470,12 +1470,12 @@
     },
     {
       id: "d4g-03", o: "d4g", type: "mc", marks: 1, diff: 2,
-      stem: "A change to the articles is invalid if it disadvantages any one member.\nIs this statement true or false?",
-      options: ["True", "False"],
+      stem: "A company changes its articles by special resolution. The change is made in good faith for the benefit of the company as a whole, but it puts one member at a disadvantage.\nWhich of the following is correct?",
+      options: ["The change is invalid because it harms one member", "The change is valid despite that member's loss", "The change is valid only if that member agrees"],
       answer: 1,
-      wrong: { 0: "A change made in good faith for the company as a whole is valid even if some members lose." },
+      wrong: { 0: "Harm to one member does not make a good-faith change invalid (Allen v Gold Reefs).", 2: "No individual consent is needed; the special resolution binds every member." },
       why: "The test is whether the change is made bona fide for the benefit of the company as a whole (Allen v Gold Reefs), not whether every member gains.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "d4g-04", o: "d4g", type: "mc", marks: 1, diff: 2,
@@ -1487,13 +1487,13 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "d4g-05", o: "d4g", type: "mr", marks: 1, diff: 2,
-      stem: "Which TWO of the following limit a company's power to change its articles?",
-      options: ["The change must not conflict with the law", "The directors must approve the change", "The change must be made in good faith for the company as a whole"],
-      answer: [0, 2],
-      wrong: { 1: "Members change the articles; directors' approval is not required." },
-      why: "Articles cannot override the law, and a change must be made bona fide for the benefit of the company as a whole. The decision belongs to the members, not the board.",
-      rev: ['solve', 'fact']
+      id: "d4g-05", o: "d4g", type: "mc", marks: 1, diff: 2,
+      stem: "Which of the following is NOT a limit on a company's power to change its articles?",
+      options: ["The directors must approve the change", "The change must comply with the law", "The change must be made in good faith for the company as a whole"],
+      answer: 0,
+      wrong: { 1: "Articles cannot override the law, so a change must comply with it.", 2: "A change must be made bona fide for the benefit of the company as a whole (Allen v Gold Reefs)." },
+      why: "Articles cannot override the law, and a change must be made bona fide for the benefit of the company as a whole. The decision belongs to the members by special resolution, not the board.",
+      rev: []
     },
     {
       id: "d4g-06", o: "d4g", type: "match", marks: 1, diff: 2,
@@ -1641,12 +1641,12 @@
     },
     {
       id: "d4h-03", o: "d4h", type: "mc", marks: 1, diff: 1,
-      stem: "Changing a company's name creates a new company, so its existing debts are cancelled.\nIs this statement true or false?",
-      options: ["True", "False"],
-      answer: 1,
-      wrong: { 0: "A change of name does not affect the company's identity, rights or obligations." },
+      stem: "Garnet Ltd changes its name to Garnet Holdings Ltd.\nWhich of the following is correct?",
+      options: ["A new company is formed and the old one's debts end", "Contracts made under the old name must be made again", "It is the same company, with the same debts"],
+      answer: 2,
+      wrong: { 0: "A change of name does not change the company's identity, so its debts continue.", 1: "Contracts made under the old name stay in force; no new contract is needed." },
       why: "After a change of name it is the same company. Its rights and obligations, and any legal proceedings by or against it, continue.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "d4h-04", o: "d4h", type: "mc", marks: 1, diff: 2,
@@ -1658,13 +1658,13 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "d4h-05", o: "d4h", type: "mr", marks: 1, diff: 2,
-      stem: "Which TWO of the following names would the registrar refuse to register?",
-      options: ["A name the same as one already on the index", "A name containing an offensive word", "A name that includes a place name"],
-      answer: [0, 1],
-      wrong: { 2: "Place names are generally allowed unless they suggest something misleading or need approval." },
-      why: "Names that are the same as an existing name on the index, or that are offensive, cannot be registered. A place name alone is not a bar.",
-      rev: ['solve', 'fact']
+      id: "d4h-05", o: "d4h", type: "mc", marks: 1, diff: 2,
+      stem: "Which of the following is NOT a reason for the registrar to refuse a proposed company name?",
+      options: ["It includes a place name", "It is the same as a name already on the index", "It contains an offensive word"],
+      answer: 0,
+      wrong: { 1: "A name the same as one already on the index cannot be registered.", 2: "An offensive name cannot be registered." },
+      why: "Names that are the same as an existing name on the index, or that are offensive, cannot be registered. A place name alone is not a bar, unless it misleads or needs approval.",
+      rev: []
     },
     {
       id: "d4h-06", o: "d4h", type: "match", marks: 1, diff: 2,

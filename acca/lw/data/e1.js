@@ -339,12 +339,12 @@
     },
     {
       id: "e1a-03", o: "e1a", type: "mc", marks: 1, diff: 1,
-      stem: "A member of a company limited by shares can be required to pay the company only the amount still unpaid on their shares.\nIs this statement true or false?",
-      options: ["True", "False"],
+      stem: "Which of the following correctly states the liability of a member of a company limited by shares?",
+      options: ["Up to any amount still unpaid on their shares", "Up to the amount of the company's unpaid debts", "Up to the amount they guaranteed on joining"],
       answer: 0,
-      wrong: { 1: "Limited liability caps what a member must contribute at the amount unpaid on their shares." },
+      wrong: { 1: "Limited liability means a member does not answer for the company's debts beyond what is unpaid on their shares.", 2: "A guaranteed amount fixes members' liability in a company limited by guarantee, not by shares." },
       why: "In a company limited by shares, a member's liability is limited to any amount unpaid on their shares. Once shares are fully paid, nothing more is due.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "e1a-04", o: "e1a", type: "mc", marks: 1, diff: 1,
@@ -432,13 +432,13 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "e1a-12", o: "e1a", type: "mr", marks: 1, diff: 1,
-      stem: "Which TWO of the following are measures of a company's share capital?",
+      id: "e1a-12", o: "e1a", type: "mc", marks: 1, diff: 1,
+      stem: "Which of the following is NOT a measure of a company's share capital?",
       options: ["Called-up capital", "Loan capital", "Paid-up capital"],
-      answer: [0, 2],
-      wrong: { 1: "Loan capital is money borrowed, for example through debentures, not share capital." },
-      why: "Called-up and paid-up capital both measure share capital at nominal value. Loan capital is a debt owed to lenders.",
-      rev: ['solve', 'fact']
+      answer: 1,
+      wrong: { 0: "Called-up capital is the share capital members have been asked to pay.", 2: "Paid-up capital is the share capital members have actually paid." },
+      why: "Called-up and paid-up capital both measure share capital at nominal value. Loan capital is money borrowed, for example through debentures: a debt owed to lenders.",
+      rev: []
     },
     {
       id: "e1a-13", o: "e1a", type: "mc", marks: 2, diff: 2,
@@ -485,12 +485,12 @@
     },
     {
       id: "e1b-02", o: "e1b", type: "mc", marks: 1, diff: 1,
-      stem: "A company must pay its preference dividend every year, whether or not it has distributable profits.\nIs this statement true or false?",
-      options: ["True", "False"],
-      answer: 1,
-      wrong: { 0: "No dividend, preference or ordinary, may be paid without distributable profits." },
+      stem: "Which of the following is correct about the dividend on preference shares?",
+      options: ["It must be paid every year, profits or not", "It is paid before ordinary dividends, profits or not", "It may be paid only out of distributable profits"],
+      answer: 2,
+      wrong: { 0: "No dividend may be paid without distributable profits; preference shares give priority, not a guarantee.", 1: "Priority over ordinary shares does not allow a dividend to be paid without distributable profits." },
       why: "Dividends of any class may be paid only out of distributable profits and only once declared. Preference shares give priority, not a guaranteed annual payment.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "e1b-03", o: "e1b", type: "mc", marks: 1, diff: 1,
@@ -549,13 +549,13 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "e1b-08", o: "e1b", type: "mr", marks: 1, diff: 1,
-      stem: "Which TWO of the following are usual features of ordinary shares?",
-      options: ["A vote at general meetings", "A fixed rate of dividend", "A right to the residue in a winding up"],
-      answer: [0, 2],
-      wrong: { 1: "A fixed dividend rate is a feature of preference shares." },
-      why: "Ordinary shares normally carry votes and the right to whatever is left after creditors and other classes are paid. Their dividend varies with what is declared.",
-      rev: ['solve', 'fact']
+      id: "e1b-08", o: "e1b", type: "mc", marks: 1, diff: 1,
+      stem: "Which of the following is NOT a usual feature of ordinary shares?",
+      options: ["A fixed rate of dividend", "A vote at general meetings", "A right to the residue in a winding up"],
+      answer: 0,
+      wrong: { 1: "Ordinary shares normally carry votes at general meetings.", 2: "Ordinary shareholders take what is left after creditors and other classes are paid." },
+      why: "Ordinary shares normally carry votes and the right to whatever is left after creditors and other classes are paid. Their dividend varies with what is declared; a fixed rate belongs to preference shares.",
+      rev: []
     },
     {
       id: "e1b-09", o: "e1b", type: "mc", marks: 2, diff: 2,
@@ -605,12 +605,12 @@
     },
     {
       id: "e1b-13", o: "e1b", type: "mc", marks: 1, diff: 2,
-      stem: "Deferred (founders') shares are paid a dividend only after the other classes have been paid.\nIs this statement true or false?",
-      options: ["True", "False"],
-      answer: 0,
-      wrong: { 1: "Deferring their dividend until other classes are paid is what makes them deferred." },
+      stem: "Shares whose holders, often the founders, receive a dividend only after the other classes have been paid are ________.\nWhich words correctly complete this sentence?",
+      options: ["preference shares", "deferred shares", "redeemable shares"],
+      answer: 1,
+      wrong: { 0: "Preference shares are paid first, not last.", 2: "Redeemable shares are defined by being bought back, not by when their dividend is paid." },
       why: "Deferred shares rank last: their holders, often the founders, are paid only after the other classes have received their dividends.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "e1b-14", o: "e1b", type: "mr", marks: 2, diff: 2,
@@ -653,12 +653,12 @@
     },
     {
       id: "e1c-02", o: "e1c", type: "mc", marks: 1, diff: 2,
-      stem: "Issuing new ordinary shares that reduce the voting weight of existing preference shares is, in itself, a variation of the preference shareholders' class rights.\nIs this statement true or false?",
-      options: ["True", "False"],
-      answer: 1,
-      wrong: { 0: "White v Bristol Aeroplane held that such an issue affects the enjoyment of rights, not the rights themselves." },
+      stem: "Tamsin Ltd makes a bonus issue of new shares to its ordinary shareholders. Its preference shareholders' rights are unchanged, but their share of the votes falls.\nAccording to White v Bristol Aeroplane (1953), which of the following is correct?",
+      options: ["Their class rights have not been varied", "Their class rights have been varied and need class consent", "Their class rights are varied unless the board approves the issue"],
+      answer: 0,
+      wrong: { 1: "Dilution affects the enjoyment of the rights, not the rights themselves, so no class consent is needed.", 2: "Board approval is irrelevant: the issue leaves the class rights as they were, so there is no variation." },
       why: "In White v Bristol Aeroplane (1953) a bonus issue of new shares diluted the preference holders' votes but left their rights unchanged, so it was not a variation.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "e1c-03", o: "e1c", type: "mc", marks: 1, diff: 2,
@@ -755,12 +755,12 @@
     },
     {
       id: "e1c-11", o: "e1c", type: "mc", marks: 1, diff: 2,
-      stem: "Under the company law rules in this syllabus, a variation of class rights that the class has approved can still be challenged in court by qualifying holders of that class who did not consent.\nIs this statement true or false?",
-      options: ["True", "False"],
-      answer: 0,
-      wrong: { 1: "Class approval does not take away the dissenters' right to apply to the court." },
+      stem: "Under the company law rules in this syllabus, once a class has approved a variation of its rights, which of the following may apply to the court to have it cancelled?",
+      options: ["Any single member of the class who voted against", "The directors, if they oppose the variation", "Dissenting holders of at least 15% of the class"],
+      answer: 2,
+      wrong: { 0: "One member alone is not enough unless they hold at least 15% of the class.", 1: "The right to apply belongs to dissenting members of the class, not to the board." },
       why: "Dissenters holding at least 15% of the class may ask the court within 21 days to cancel an approved variation; the court cancels it if it unfairly prejudices the class.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "e1c-12", o: "e1c", type: "mc", marks: 2, diff: 2,
@@ -777,13 +777,13 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "e1c-13", o: "e1c", type: "mr", marks: 1, diff: 2,
-      stem: "Under the company law rules in this syllabus, where the articles set no other procedure, which TWO are ways a class may consent to a variation of its rights?",
-      options: ["A decision of the board", "Written consent of holders of three-quarters of the class", "A special resolution at a separate class meeting"],
-      answer: [1, 2],
-      wrong: { 0: "The board cannot consent for the class." },
-      why: "The class itself consents, either in writing by the holders of three-quarters of the class or by a special resolution passed at a separate meeting of the class.",
-      rev: ['solve', 'fact']
+      id: "e1c-13", o: "e1c", type: "mc", marks: 1, diff: 2,
+      stem: "Under the company law rules in this syllabus, where the articles set no other procedure, which of the following is NOT a way a class may consent to a variation of its rights?",
+      options: ["Written consent of holders of three-quarters of the class", "A decision of the board", "A special resolution at a separate class meeting"],
+      answer: 1,
+      wrong: { 0: "Written consent of three-quarters of the class is one of the two statutory routes.", 2: "A special resolution at a separate meeting of the class is the other statutory route." },
+      why: "The class itself consents, either in writing by the holders of three-quarters of the class or by a special resolution passed at a separate meeting of the class. The board cannot consent for it.",
+      rev: []
     },
     {
       id: "e1c-14", o: "e1c", type: "mc", marks: 2, diff: 1,
@@ -812,12 +812,12 @@
     },
     {
       id: "e1d-02", o: "e1d", type: "mc", marks: 1, diff: 2,
-      stem: "Pre-emption rights apply when a company issues new ordinary shares to the owner of a piece of land in exchange for that land.\nIs this statement true or false?",
-      options: ["True", "False"],
-      answer: 1,
-      wrong: { 0: "Pre-emption applies only to equity shares issued wholly for cash." },
+      stem: "Which of the following share issues is outside the pre-emption rules?",
+      options: ["Ordinary shares issued in exchange for land", "Ordinary shares issued for cash to a new investor", "Ordinary shares issued for cash to a director"],
+      answer: 0,
+      wrong: { 1: "An issue of equity shares wholly for cash attracts pre-emption, whoever the new investor is.", 2: "Being a director does not take a cash issue of equity shares outside pre-emption." },
       why: "Pre-emption covers equity shares issued wholly for cash. Shares issued for a non-cash consideration, such as land, fall outside it.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "e1d-03", o: "e1d", type: "mc", marks: 2, diff: 2,
@@ -908,12 +908,12 @@
     },
     {
       id: "e1d-11", o: "e1d", type: "mc", marks: 1, diff: 2,
-      stem: "Under the company law rules in this syllabus, shares issued under an employees' share scheme are normally outside the pre-emption rules.\nIs this statement true or false?",
-      options: ["True", "False"],
-      answer: 0,
-      wrong: { 1: "Employee share schemes are one of the standard exceptions to pre-emption." },
+      stem: "Under the company law rules in this syllabus, shares allotted under ________ are normally outside the pre-emption rules.\nWhich words correctly complete this sentence?",
+      options: ["a rights issue for cash", "an issue to the public for cash", "an employees' share scheme"],
+      answer: 2,
+      wrong: { 0: "A rights issue is the offer to existing members that pre-emption itself requires.", 1: "An issue of equity shares to the public for cash is subject to pre-emption." },
       why: "Pre-emption does not apply to shares allotted under an employees' share scheme, so a company can reward staff without first offering the shares to all members.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "e1d-12", o: "e1d", type: "mc", marks: 2, diff: 2,
@@ -930,13 +930,13 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "e1d-13", o: "e1d", type: "mr", marks: 1, diff: 1,
-      stem: "Where directors need authority to allot shares, which TWO can give it?",
+      id: "e1d-13", o: "e1d", type: "mc", marks: 1, diff: 1,
+      stem: "Where directors need authority to allot shares, which of the following does NOT give it?",
       options: ["The articles", "A board resolution alone", "An ordinary resolution of the members"],
-      answer: [0, 2],
-      wrong: { 1: "Directors cannot give themselves the authority they need." },
-      why: "Authority to allot comes from the members: either in the articles or by an ordinary resolution.",
-      rev: ['solve', 'fact']
+      answer: 1,
+      wrong: { 0: "The articles may give the directors authority to allot.", 2: "The members may give authority by ordinary resolution." },
+      why: "Authority to allot comes from the members: either in the articles or by an ordinary resolution. Directors cannot give themselves the authority they need.",
+      rev: []
     },
     {
       id: "e1d-14", o: "e1d", type: "mc", marks: 2, diff: 3,
@@ -974,12 +974,12 @@
     },
     {
       id: "e1e-02", o: "e1e", type: "mc", marks: 1, diff: 1,
-      stem: "A rights issue brings new cash into the company.\nIs this statement true or false?",
-      options: ["True", "False"],
-      answer: 0,
-      wrong: { 1: "Members pay cash for the shares they take up in a rights issue." },
+      stem: "Which of the following is correct about a rights issue?",
+      options: ["Members receive the new shares free of charge", "The new shares are offered to the public first", "Members pay cash for the shares they take up"],
+      answer: 2,
+      wrong: { 0: "Free shares describe a bonus issue, not a rights issue.", 1: "A rights issue is offered to existing members in proportion to their holdings." },
       why: "In a rights issue, members buy new shares for cash, so the company's cash and net assets rise.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "e1e-03", o: "e1e", type: "mc", marks: 1, diff: 1,
@@ -1076,12 +1076,12 @@
     },
     {
       id: "e1e-11", o: "e1e", type: "mc", marks: 1, diff: 2,
-      stem: "After a bonus issue, the reserves used become share capital that cannot be paid out as a dividend.\nIs this statement true or false?",
-      options: ["True", "False"],
-      answer: 0,
-      wrong: { 1: "Once capitalised, the amount is share capital, protected by the capital maintenance rules." },
+      stem: "After a bonus issue, which of the following is correct about the reserves used to pay up the new shares?",
+      options: ["They remain free to be paid as dividends later", "They become undistributable share capital", "They are returned to members in cash"],
+      answer: 1,
+      wrong: { 0: "Once capitalised, the amount is share capital, protected by the capital maintenance rules.", 2: "A bonus issue pays members in shares, not cash; the amount stays in the company as capital." },
       why: "A bonus issue converts reserves into share capital. Share capital cannot be distributed as dividends, so the amount is locked into the company.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "e1e-12", o: "e1e", type: "match", marks: 2, diff: 2,
@@ -1098,13 +1098,13 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "e1e-13", o: "e1e", type: "mr", marks: 1, diff: 2,
-      stem: "Which TWO are true of both rights issues and bonus issues?",
-      options: ["They bring cash into the company", "They are made to existing members in proportion to their holdings", "They increase issued share capital"],
-      answer: [1, 2],
-      wrong: { 0: "Only a rights issue brings in cash." },
+      id: "e1e-13", o: "e1e", type: "mc", marks: 1, diff: 2,
+      stem: "Which of the following is true of both rights issues and bonus issues?",
+      options: ["They raise new cash for the company", "They go to members pro rata to holdings", "They are open to outside investors as well"],
+      answer: 1,
+      wrong: { 0: "Only a rights issue brings in cash; a bonus issue is paid up from reserves.", 2: "Both go only to existing members, in proportion to their holdings." },
       why: "Both issues go to existing members pro rata and both add shares, so issued capital rises. Only a rights issue raises money.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "e1e-14", o: "e1e", type: "mc", marks: 2, diff: 2,
@@ -1133,12 +1133,12 @@
     },
     {
       id: "e1f-02", o: "e1f", type: "mc", marks: 1, diff: 2,
-      stem: "Ooregum Gold Mining v Roper (1892) decided that shares may be issued at a discount to nominal value if the company's shares are trading below nominal value.\nIs this statement true or false?",
-      options: ["True", "False"],
-      answer: 1,
-      wrong: { 0: "Ooregum's shares were trading below nominal value, and the issue at a discount was still not allowed." },
+      stem: "Ooregum Gold Mining v Roper (1892) decided which of the following?",
+      options: ["Shares may be issued at a discount if their market price is below nominal value", "Shares may be issued at a discount with the members' approval", "Shares may not be issued at a discount, even if their market price is lower"],
+      answer: 2,
+      wrong: { 0: "Ooregum's shares were trading below nominal value, and the discount was still unlawful.", 1: "Members' approval cannot authorise an issue at a discount; the rule protects creditors." },
       why: "In Ooregum the House of Lords held that shares may not be issued at a discount, even where their market price is below nominal value; the holders had to pay the full nominal value.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "e1f-03", o: "e1f", type: "mc", marks: 2, diff: 2,
@@ -1235,12 +1235,12 @@
     },
     {
       id: "e1f-11", o: "e1f", type: "mc", marks: 1, diff: 1,
-      stem: "Share premium is treated like share capital and is subject to the capital maintenance rules.\nIs this statement true or false?",
-      options: ["True", "False"],
-      answer: 0,
-      wrong: { 1: "Share premium is protected like share capital and cannot be freely returned to members." },
-      why: "The share premium account is part of the capital creditors rely on: it cannot be distributed and can be reduced only by the capital reduction procedure.",
-      rev: ['solve', 'fact']
+      stem: "Which of the following is correct about a company's share premium account?",
+      options: ["It may be paid out as a dividend once the shares are fully paid", "It is treated like share capital and protected", "It may be reduced by a simple board resolution"],
+      answer: 1,
+      wrong: { 0: "Share premium cannot be distributed; it is part of the capital creditors rely on.", 2: "Share premium can be reduced only by the capital reduction procedure, not by the board alone." },
+      why: "The share premium account is part of the capital creditors rely on: it is subject to the capital maintenance rules, cannot be distributed and can be reduced only by the capital reduction procedure.",
+      rev: []
     },
     {
       id: "e1f-12", o: "e1f", type: "mc", marks: 2, diff: 2,
@@ -1257,13 +1257,13 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "e1f-13", o: "e1f", type: "mr", marks: 1, diff: 2,
-      stem: "Halvard Ltd's $1 shares are trading at 80c. Which TWO prices could it lawfully set for a new issue of its $1 shares?",
-      options: ["$1.00", "90c", "$1.10"],
-      answer: [0, 2],
-      wrong: { 1: "90c is below the $1 nominal value, which is an unlawful discount." },
+      id: "e1f-13", o: "e1f", type: "mc", marks: 1, diff: 2,
+      stem: "Halvard Ltd's $1 shares are trading at 80c. Which of the following prices could it NOT lawfully set for a new issue of its $1 shares?",
+      options: ["90c", "$1.00", "$1.10"],
+      answer: 0,
+      wrong: { 1: "$1.00 is the nominal value, so the issue is at par and lawful.", 2: "$1.10 is above nominal value: a lawful issue at a premium." },
       why: "Shares may be issued at or above nominal value whatever the market price. $1.00 and $1.10 are lawful (the latter creating a premium); 90c is a discount.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "e1f-14", o: "e1f", type: "mc", marks: 1, diff: 1,
