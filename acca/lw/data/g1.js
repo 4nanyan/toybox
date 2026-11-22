@@ -167,8 +167,8 @@
       points: [
         { h: "Fixed charges first", t: "Holders of a **fixed charge** are paid from the sale of the **asset** the charge covers. If it raises less than the debt, the **shortfall** ranks as an unsecured debt." },
         { h: "Costs of the liquidation", t: "Next come the **costs and expenses** of the liquidation, including the liquidator's fees." },
-        { h: "Preferential creditors", t: "Then **preferential** debts, mainly what is owed to **employees**: recent unpaid **wages** and **holiday pay** up to a legal limit. They rank equally with one another and come **before floating charges**." },
-        { h: "Floating charges", t: "Holders of a **floating charge** are paid from the assets the charge covers, after costs and preferential debts. Some laws first keep back a **share for unsecured creditors**; the examples here assume none is kept back." },
+        { h: "Preferential creditors", t: "Then **preferential** debts, mainly what is owed to **employees**: unpaid **wages** for the last four months up to a set limit, and accrued **holiday pay**. Since December 2020 some **taxes owed to HMRC** (such as VAT and PAYE) rank as secondary preferential debts after them. All come **before floating charges**." },
+        { h: "Floating charges", t: "Holders of a **floating charge** are paid from the assets the charge covers, after costs and preferential debts. Under the **Insolvency Act 1986 s.176A** a **prescribed part** of those assets is first kept back for unsecured creditors; the examples here assume none is kept back." },
         { h: "Unsecured creditors", t: "Trade suppliers and other **unsecured** creditors share what is left **in proportion** to their debts (pari passu). If assets fall short, each gets the same fraction." },
         { h: "Deferred debts", t: "Debts owed to members **as members**, such as **dividends declared but not paid**, come after all outside creditors." },
         { h: "Members last", t: "Members get their **capital** back, and any **surplus**, only once every debt is paid. **Preference shares** come before ordinary shares if the articles give them priority for capital." }
@@ -390,7 +390,7 @@
       answer: 2,
       wrong: { 0: "The creditors choose the liquidator in a creditors' voluntary liquidation; in an MVL they expect to be paid in full and have no say.", 1: "The court is involved only in a compulsory liquidation." },
       why: "Because the company is solvent, the members control an MVL and appoint the liquidator.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1a-04", o: "g1a", type: "mc", marks: 1, diff: 1,
@@ -412,7 +412,7 @@
       answer: 2,
       wrong: { 0: "The statement that the debts will be paid in full within no more than 12 months is the heart of the declaration.", 1: "The declaration must include a statement of the company's assets and liabilities." },
       why: "Members' addresses say nothing about whether the company can pay its debts. After full inquiry, the directors state that the debts will be paid in full within no more than 12 months, with a statement of assets and liabilities.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1a-06", o: "g1a", type: "match", marks: 1, diff: 1,
@@ -553,7 +553,7 @@
       answer: 2,
       wrong: { 0: "A court order on a petition starts a compulsory liquidation; a CVL is voluntary.", 1: "The creditors choose the liquidator, but the decision to wind up is the members' resolution." },
       why: "Like an MVL, a CVL begins when the members pass a special resolution to wind up. Only a compulsory liquidation needs a court order.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1b-03", o: "g1b", type: "mc", marks: 1, diff: 1,
@@ -584,7 +584,7 @@
       answer: 2,
       wrong: { 0: "The directors must give the creditors a statement of the company's affairs.", 1: "The creditors may form a liquidation committee to oversee the liquidator." },
       why: "If the members and the creditors nominate different liquidators, the creditors' choice normally prevails, so the members' nominee is not always appointed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1b-06", o: "g1b", type: "match", marks: 1, diff: 1,
@@ -728,7 +728,7 @@
       answer: 2,
       wrong: { 0: "The start is backdated to the petition, so that assets cannot be moved away while the petition is pending.", 1: "The Official Receiver takes office on the order, but the liquidation counts from the petition." },
       why: "Under the Insolvency Act 1986 s.129, a compulsory liquidation is treated as starting when the petition was presented, not when the order is made.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1c-03", o: "g1c", type: "mc", marks: 1, diff: 1,
@@ -746,7 +746,7 @@
       answer: 2,
       wrong: { 0: "The company itself may petition after passing a special resolution.", 1: "A creditor may petition; it is the usual petitioner." },
       why: "A customer who owes money is a debtor of the company, not a creditor. Under s.124 the company, its directors, its creditors and its contributories may petition.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1c-05", o: "g1c", type: "mc", marks: 1, diff: 2,
@@ -899,7 +899,7 @@
       answer: 0,
       wrong: { 1: "Unsecured creditors are paid after the floating charge holder.", 2: "Dividends owed to members as members come after all outside creditors." },
       why: "Preferential debts, mainly employees' claims, are paid from the assets covered by a floating charge before the floating charge holder.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1d-03", o: "g1d", type: "mc", marks: 1, diff: 2,
@@ -930,7 +930,7 @@
       answer: 1,
       wrong: { 0: "Employees' recent unpaid wages, up to the legal limit, are preferential.", 2: "Accrued holiday pay owed to employees is preferential." },
       why: "A trade supplier with no charge is an unsecured creditor. Preferential debts are mainly employees' claims: recent wages and holiday pay up to a legal limit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1d-06", o: "g1d", type: "match", marks: 1, diff: 1,
@@ -1070,7 +1070,7 @@
       answer: 2,
       wrong: { 0: "Liquidation follows only if rescue fails.", 1: "Dissolution ends a company that has no future; a rescued company carries on." },
       why: "The first aim of administration is to rescue the company as a going concern, so the company itself survives and returns to its directors' control.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1e-03", o: "g1e", type: "mc", marks: 1, diff: 2,
@@ -1092,7 +1092,7 @@
       answer: 1,
       wrong: { 0: "The moratorium is a main reason: it holds off creditors while a rescue is tried.", 2: "A going-concern sale in administration usually fetches more than a break-up sale." },
       why: "In administration the administrator takes control and directors use their powers only with consent. The moratorium and a better sale price are the reasons to choose it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1e-05", o: "g1e", type: "mc", marks: 1, diff: 1,
@@ -1236,7 +1236,7 @@
       answer: 0,
       wrong: { 1: "A charge over one asset is not a qualifying floating charge.", 2: "A charge over the stock alone does not cover enough of the company's property." },
       why: "A qualifying floating charge covers the whole or substantially the whole of the company's property; its holder may then appoint an administrator by filing notice at court, without a hearing.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1f-03", o: "g1f", type: "mc", marks: 1, diff: 1,
@@ -1258,7 +1258,7 @@
       answer: 0,
       wrong: { 1: "An unsecured creditor must apply to the court for an administration order.", 2: "A single member has no power to appoint; the company itself or its directors may." },
       why: "Out-of-court appointment is open to a qualifying floating charge holder and to the company or its directors.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1f-05", o: "g1f", type: "mc", marks: 1, diff: 1,
@@ -1407,7 +1407,7 @@
       answer: 0,
       wrong: { 1: "Selling fixed-charge property without the holder's consent needs the court's permission.", 2: "The proceeds of fixed-charge property go to that charge holder." },
       why: "Among the administrator's powers is the power to remove any director and appoint new ones, so that the board cannot obstruct the administration.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1g-03", o: "g1g", type: "mc", marks: 1, diff: 2,
@@ -1429,7 +1429,7 @@
       answer: 0,
       wrong: { 1: "An administrator manages the company but has no power to cancel its shares.", 2: "The order of payment is set by law; even floating-charge holders keep their priority over the proceeds." },
       why: "An administrator may call meetings of members or creditors and apply to the court for directions.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1g-05", o: "g1g", type: "mc", marks: 1, diff: 1,
@@ -1568,7 +1568,7 @@
       answer: 1,
       wrong: { 0: "The declaration comes first, within the five weeks before the resolution, but it does not start the winding up.", 2: "No court filing starts a voluntary liquidation." },
       why: "Under the Insolvency Act 1986 s.86, a voluntary winding up commences when the resolution to wind up is passed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1a-16", o: "g1a", type: "mc", marks: 2, diff: 2,
@@ -1582,7 +1582,7 @@
       answer: 2,
       wrong: { 0: "The directors' declaration of solvency, made within the five weeks before the resolution, is what makes the liquidation an MVL.", 1: "A voluntary winding up starts with the members' special resolution.", 3: "The resolution must reach the Registrar of Companies within 15 days." },
       why: "In an MVL the creditors will be paid in full, so the members, not the creditors, appoint the liquidator. A creditors' decision on the liquidator belongs to a CVL.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1b-15", o: "g1b", type: "mc", marks: 2, diff: 2,
@@ -1591,7 +1591,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: the creditors' nominee normally becomes liquidator.", 2: "Only statement 1 is correct.", 3: "Statement 1 is correct: a voluntary winding up starts with the resolution." },
       why: "A voluntary winding up commences with the members' resolution (s.86). Where the nominations differ, the creditors' choice prevails (s.100), though a member or creditor may apply to the court.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1c-15", o: "g1c", type: "mc", marks: 1, diff: 2,
@@ -1600,7 +1600,7 @@
       answer: 1,
       wrong: { 0: "£700 is a close but wrong figure; the Insolvency Act 1986 s.123 sets £750.", 2: "£5,000 is the minimum for a bankruptcy petition against an individual, not for a company." },
       why: "Under the Insolvency Act 1986 s.123, a company owing a creditor more than £750 is deemed unable to pay its debts if a statutory demand is left unpaid, unsecured and uncompromised for three weeks.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1c-16", o: "g1c", type: "mc", marks: 2, diff: 2,
@@ -1614,7 +1614,7 @@
       answer: 2,
       wrong: { 0: "One week is too short; the law gives the company three weeks to pay.", 1: "Two weeks is too short; the period is three weeks.", 3: "One month is longer than the law requires." },
       why: "The debt is more than £750, and under the Insolvency Act 1986 s.123 the company is deemed unable to pay once three weeks pass without payment: 2 June plus 21 days is 23 June.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1c-17", o: "g1c", type: "mc", marks: 2, diff: 2,
@@ -1628,7 +1628,7 @@
       answer: 2,
       wrong: { 0: "A special resolution to be wound up by the court is a ground in s.122(1).", 1: "Not starting business within a year of incorporation is a ground in s.122(1).", 3: "The just and equitable ground is in s.122(1)(g)." },
       why: "Losses alone are not a ground. A loss-making company may still pay its debts; the court acts on the grounds in s.122(1), such as inability to pay debts or the just and equitable ground.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1c-18", o: "g1c", type: "mc", marks: 1, diff: 2,
@@ -1637,7 +1637,7 @@
       answer: 1,
       wrong: { 0: "The Registrar keeps the register and can strike off defunct companies, but the public-interest petition belongs to the Secretary of State.", 2: "An auditor is not among those who may petition." },
       why: "Under the Insolvency Act 1986 s.124A, the Secretary of State may petition where it is expedient in the public interest, for example after an investigation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1c-19", o: "g1c", type: "mc", marks: 2, diff: 3,
@@ -1646,7 +1646,7 @@
       answer: 2,
       wrong: { 0: "Statement 1 is wrong: the debt must be more than £750; statement 3 is also correct.", 1: "Statement 1 is wrong: £600 is below the £750 the law sets.", 3: "Statement 1 is wrong, so not all three are correct." },
       why: "A statutory demand shows inability to pay only for a debt of more than £750 (s.123). On the order, the Official Receiver becomes liquidator (s.136), and the order dismisses the employees.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1c-20", o: "g1c", type: "match", marks: 2, diff: 2,
@@ -1659,7 +1659,7 @@
       cols: ["Unable to pay its debts", "Just and equitable", "Business suspended for a whole year"],
       answer: [1, 0, 2],
       why: "Exclusion from a quasi-partnership fits the just and equitable ground (Ebrahimi v Westbourne Galleries). An unpaid statutory demand for over £750 shows inability to pay. Not trading for over a year is suspension of business.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1e-15", o: "g1e", type: "mc", marks: 1, diff: 2,
@@ -1668,7 +1668,7 @@
       answer: 1,
       wrong: { 0: "Six months is too short; the law sets one year.", 2: "Three years is not the automatic term; longer needs an extension." },
       why: "Under the Insolvency Act 1986 Schedule B1, an administrator's appointment ends automatically one year after it took effect, unless the court extends it or the creditors consent to an extension.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1f-15", o: "g1f", type: "mc", marks: 2, diff: 2,
@@ -1682,7 +1682,7 @@
       answer: 3,
       wrong: { 0: "Enforcing security needs the administrator's consent or the court's permission.", 1: "Repossessing hire-purchase goods needs the administrator's consent or the court's permission.", 2: "Starting legal proceedings needs the administrator's consent or the court's permission." },
       why: "The moratorium stops creditors acting against the company. Employees are not dismissed by administration; the administrator decides whom to keep while the business trades on.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1g-15", o: "g1g", type: "mc", marks: 1, diff: 2,
@@ -1691,7 +1691,7 @@
       answer: 0,
       wrong: { 1: "14 days is far shorter than the period the law allows.", 2: "Six months is too long; the creditors must see proposals within eight weeks." },
       why: "Under the Insolvency Act 1986 Schedule B1, the administrator sends the proposals as soon as reasonably practicable and in any event within eight weeks of the company entering administration.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1g-16", o: "g1g", type: "mc", marks: 2, diff: 2,
@@ -1705,7 +1705,7 @@
       answer: 3,
       wrong: { 0: "The administrator must act in the interests of the creditors as a whole.", 1: "Taking custody or control of the company's property is a duty on appointment.", 2: "Proposals must reach the creditors within eight weeks of the company entering administration." },
       why: "An administrator pursues the purpose of administration for the creditors as a whole; there is no duty to pay every unsecured creditor in full, which may be impossible.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -1764,12 +1764,12 @@
             "Fernhallow is deemed unable to pay its debts under the Insolvency Act 1986 s.123",
             "Fernhallow's winding up commenced on 9 May, when the order was made",
             "The sale of the van to Rhys's cousin is void unless the court orders otherwise",
-            "A statutory demand for £700 would have had the same effect"
+            "The demand would have had the same effect had the debt been only £700"
           ],
           cols: ["True", "False"],
           answer: [0, 1, 0, 1],
           why: "A debt over £750 left unpaid for three weeks after a statutory demand shows inability to pay (s.123). A compulsory winding up commences at the petition, 4 April (s.129), so the later sale is void unless the court validates it (s.127). £700 is below the £750 the law sets.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-g1-02-2", type: "mc", marks: 2, diff: 2,
@@ -1783,10 +1783,10 @@
           answer: 1,
           wrong: { 0: "A creditor may petition but does not itself become liquidator.", 2: "The directors' powers end on the order; a director does not run the liquidation.", 3: "The Registrar keeps the register of companies and has no role as liquidator." },
           why: "Under the Insolvency Act 1986 s.136, on a winding-up order the Official Receiver becomes liquidator and stays so until another person is appointed.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };

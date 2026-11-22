@@ -1413,7 +1413,7 @@
           answer: 0, fixed: true,
           wrong: { 1: "$1,500,000 is the called-up capital, 75 cents on 2 million A shares.", 2: "$2,000,000 is the issued A share capital at nominal value." },
           why: "Paid-up capital is what members have actually paid: 2,000,000 x 70 cents = $1,400,000. On the A shares, called-up capital is $1,500,000 and issued capital $2,000,000.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e1-03-2", type: "mr", marks: 2, diff: 2,
@@ -1451,10 +1451,10 @@
           answer: 3,
           wrong: { 0: "Fully paid shares bought out of distributable profits may be held in treasury rather than cancelled.", 1: "The company may not exercise any voting right on treasury shares.", 2: "Treasury shares may be sold for cash to anyone, subject to pre-emption where it applies." },
           why: "Section 726 Companies Act 2006: while a company holds shares in treasury it may not exercise any right in respect of them, including voting, and no dividend may be paid on them.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         }
       ],
-      rev: ['fact']
+      rev: ['solve', 'fact']
     }
   ]
 };
