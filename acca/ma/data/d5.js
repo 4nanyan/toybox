@@ -365,12 +365,12 @@
         "Flexed budget profit with actual profit",
         "Fixed budget profit with actual profit",
         "Fixed budget profit with flexed budget profit",
-        "Actual profit with last year's actual profit"
+        "Actual profit with the previous year's actual profit"
       ],
       answer: 2,
       wrong: { 0: "This gap is caused by prices and spending at the actual volume, not by volume.", 1: "This is the total variance, which mixes volume, price and spending.", 3: "Last year's result is not the budget, so it shows no budget variance." },
       why: "Both fixed and flexed budgets use budgeted prices and costs; the only difference is the number of units, so their profit gap is the sales volume variance.",
-      rev: ["solve", "fact"]
+      rev: ['fact']
     },
     {
       id: "d5a-14", o: "d5a", type: "mc", marks: 2, diff: 2,
@@ -558,14 +558,14 @@
       stem: "Rossett Ltd investigates every variance above 5% of its flexed budget. What is a weakness of using only this rule?",
       options: [
         "It may miss a large $ variance on a large budget line",
-        "It treats favourable and adverse variances alike",
+        "It treats favourable and adverse variances in the same way",
         "It is simple for managers to understand",
         "It needs the budget to be flexed first"
       ],
       answer: 0,
       wrong: { 1: "Looking at both directions is a strength, as favourable variances can matter too.", 2: "Being easy to understand is an advantage, not a weakness.", 3: "Flexing first is needed for any fair comparison, so it is not a weakness of the rule." },
       why: "A percentage limit ignores absolute size: 4% of a $2m cost is $80,000 and would not be looked at, so firms often add a $ limit and watch trends.",
-      rev: ["solve", "fact"]
+      rev: ['fact']
     },
     {
       id: "d5b-14", o: "d5b", type: "mc", marks: 2, diff: 2,
@@ -674,12 +674,12 @@
         "Managers will work harder to reduce those costs",
         "Costs across the organisation will fall",
         "Managers will feel it is unfair and may lose motivation",
-        "Reports will become shorter and more timely"
+        "Reports will become shorter and reach managers more quickly"
       ],
       answer: 2,
       wrong: { 0: "Effort cannot change a cost the manager has no influence over.", 1: "Costs set elsewhere will not fall because the wrong person is blamed.", 3: "Charging extra costs has no link to the length or timing of reports." },
       why: "Holding managers to account for what they cannot influence is seen as unfair and demotivates them, which is why the controllability principle is followed.",
-      rev: ["solve", "fact"]
+      rev: ['fact']
     },
     {
       id: "d5c-08", o: "d5c", type: "match", marks: 2, diff: 2,
@@ -708,7 +708,7 @@
       id: "d5c-10", o: "d5c", type: "mc", marks: 2, diff: 2,
       stem: "Which of these fixed costs is most likely to be controllable by a department manager?",
       options: [
-        "Depreciation on a building bought by the board",
+        "Depreciation on a building the board decided to buy",
         "The department's training budget, which she sets",
         "Business rates charged by the local council",
         "A share of the finance team's salaries"
@@ -716,7 +716,7 @@
       answer: 1,
       wrong: { 0: "The board decided on the building, so its depreciation is outside the manager's control.", 2: "Rates are set by the council, not the manager.", 3: "Finance salaries are set centrally and apportioned to departments." },
       why: "Discretionary fixed costs such as training are decided by the manager, so they are controllable even though they do not vary with output.",
-      rev: ["solve", "fact"]
+      rev: ['fact']
     },
     {
       id: "d5c-11", o: "d5c", type: "match", marks: 2, diff: 2,
@@ -822,12 +822,12 @@
         "Reporting only to managers who have overspent",
         "Leaving uncontrollable costs out of every report",
         "Highlighting only the significant differences from plan",
-        "Reporting actual results without a budget"
+        "Reporting actual results with no budget to compare them against"
       ],
       answer: 2,
       wrong: { 0: "Exception reporting is about which items are highlighted, not which managers get reports.", 1: "Uncontrollable costs are shown separately, not removed; that is a separate rule.", 3: "Exceptions are found by comparing actual with the budget." },
       why: "Exception reporting draws a manager's attention to the variances that are significant, so time is spent where action is needed.",
-      rev: ["solve", "fact"]
+      rev: ['fact']
     },
     {
       id: "d5d-04", o: "d5d", type: "mr", marks: 2, diff: 2,

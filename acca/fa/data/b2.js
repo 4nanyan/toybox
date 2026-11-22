@@ -110,7 +110,7 @@
       id: "b2a-05", o: "b2a", type: "mc", marks: 2, diff: 1,
       stem: "A perfectly faithful representation would have which three features?",
       options: [
-        "Timely, comparable and verifiable",
+        "Timely, comparable, verifiable and understandable",
         "Prudent, consistent and material",
         "Relevant, understandable and timely",
         "Complete, neutral and free from error"
@@ -118,7 +118,7 @@
       answer: 3,
       wrong: { 0: "These are enhancing characteristics.", 1: "These are accounting concepts, not the parts of faithful representation.", 2: "These mix a fundamental characteristic with enhancing ones." },
       why: "A faithful representation is complete (all needed information), neutral (without bias) and free from error (no errors or omissions in the description or process).",
-      rev: ["solve", "fact"]
+      rev: ["fact"]
     },
     {
       id: "b2a-06", o: "b2a", type: "match", marks: 2, diff: 2,
@@ -158,13 +158,13 @@
       options: [
         "As an entity-specific aspect of relevance",
         "As a fifth enhancing characteristic",
-        "As a fixed percentage of revenue",
+        "As a fixed percentage of revenue set by the IASB",
         "As part of verifiability"
       ],
       answer: 0,
       wrong: { 1: "There are only four enhancing characteristics; materiality is not one.", 2: "No fixed percentage is set; it depends on each entity.", 3: "Materiality is about influencing decisions, not about agreement among observers." },
       why: "Materiality depends on the nature or size of items in the context of each entity's report, so the Framework treats it as an entity-specific aspect of relevance.",
-      rev: ["solve", "fact"]
+      rev: ["fact"]
     },
     {
       id: "b2a-10", o: "b2a", type: "mc", marks: 2, diff: 2,

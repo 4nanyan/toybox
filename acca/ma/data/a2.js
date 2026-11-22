@@ -188,14 +188,14 @@
       stem: "A parcel firm holds the following data about its deliveries. Which item is machine-generated data?",
       options: [
         "A customer's written review of a delivery",
-        "The invoice raised for a delivery",
+        "The sales invoice raised to the customer for a delivery",
         "Positions sent automatically by a van's GPS tracker",
         "A driver's answers to a staff opinion survey"
       ],
       answer: 2,
       wrong: { 0: "A review is written by a person, so it is people data.", 1: "An invoice records a sale, so it is transaction data.", 3: "Survey answers come from people." },
       why: "A GPS tracker records and sends positions automatically, with no one keying them in, so the data comes from machines and sensors.",
-      rev: ['solve', 'fact']
+      rev: ['fact']
     },
     {
       id: "a2a-03", o: "a2a", type: "mc", marks: 2, diff: 2,
@@ -244,15 +244,15 @@
       id: "a2a-06", o: "a2a", type: "mc", marks: 2, diff: 2,
       stem: "Kiri Tane runs maintenance at Orwell Bottling. She wants to know when a filling machine is likely to break down, so that she can repair it before it fails and stops the line. Which data would best help her?",
       options: [
-        "Vibration and heat readings from sensors fitted to the machine",
+        "Vibration and heat readings from sensors on the machine",
         "The invoices for spare parts bought for it last year",
         "Comments about the company's drinks on social media",
-        "The sales ledger showing bottles sold to each customer"
+        "The sales ledger showing bottles sold to each customer this year"
       ],
       answer: 0,
       wrong: { 1: "Past invoices show what repairs cost, not the machine's condition now.", 2: "Social media shows opinions of the product, not the machine's condition.", 3: "Sales records show output sold, not how the machine is running." },
       why: "Sensors give continuous, real-time readings of the machine's condition, so rising vibration or heat can warn of a failure before it happens.",
-      rev: ['solve', 'fact']
+      rev: ['fact']
     },
     {
       id: "a2a-07", o: "a2a", type: "match", marks: 2, diff: 1,
@@ -344,7 +344,7 @@
       id: "a2a-14", o: "a2a", type: "mc", marks: 2, diff: 2,
       stem: "Which of the following is NOT data from machines and sensors?",
       options: [
-        "Fuel use recorded by a lorry's engine computer",
+        "Fuel use recorded on each trip by a lorry's engine computer",
         "Footfall counted by a camera at a shop door",
         "Hourly output from a counter on a packing line",
         "A credit note received from a supplier for damaged goods"
@@ -352,7 +352,7 @@
       answer: 3,
       wrong: { 0: "The engine computer records fuel use automatically, so it is machine data.", 1: "The camera counts people automatically, so it is sensor data.", 2: "The counter records output automatically, so it is machine data." },
       why: "A credit note is a document arising from a purchase and its adjustment, so it is transaction data. The other three are recorded automatically by equipment.",
-      rev: ['solve', 'fact']
+      rev: ['fact']
     },
     {
       id: "a2a-15", o: "a2a", type: "mc", marks: 2, diff: 2,
@@ -384,14 +384,14 @@
       stem: "Which of the following describes primary data?",
       options: [
         "Data collected specifically for the investigation in hand",
-        "Data taken from the organisation's own records",
+        "Data taken from the organisation's own accounting and sales records",
         "Data published by a government or trade body",
         "Data collected earlier for another purpose and reused"
       ],
       answer: 0,
       wrong: { 1: "This describes internal data, which may be primary or secondary.", 2: "Published data was collected for the publisher's purposes, so it is secondary to the user.", 3: "This is the definition of secondary data." },
       why: "Primary data is gathered for the specific purpose of the current investigation, for example by a survey, an interview or an observation designed for it.",
-      rev: ['solve', 'fact']
+      rev: ['fact']
     },
     {
       id: "a2b-03", o: "a2b", type: "mc", marks: 2, diff: 2,
@@ -478,15 +478,15 @@
       id: "a2b-09", o: "a2b", type: "mc", marks: 2, diff: 2,
       stem: "Stellan Foods, a regional bakery, plans to use national statistics on bread prices to set its own prices. What is the main limitation of these statistics for this purpose?",
       options: [
-        "They are national averages, so may not reflect its region or products",
+        "They are national averages, so may not fit its region or products",
         "They were collected for Stellan's own pricing decision",
-        "They are usually biased because government compiles them",
+        "They are usually biased, because a government department compiles them",
         "They can only be obtained by paying a research agency"
       ],
       answer: 0,
       wrong: { 1: "They were compiled for national purposes, which is why they may not fit Stellan.", 2: "Official statistics are generally reliable; the issue is fit, not bias.", 3: "Government statistics are usually published free of charge." },
       why: "Published statistics are often aggregated: an average across a country and many products can hide the prices in one region or for one type of bread.",
-      rev: ['solve', 'fact']
+      rev: ['fact']
     },
     {
       id: "a2b-10", o: "a2b", type: "mc", marks: 2, diff: 3,
@@ -530,14 +530,14 @@
       stem: "Which source would best help a furniture maker forecast changes in the price of the timber it buys?",
       options: [
         "Its own time sheets for the workshop",
-        "Customer reviews of its chairs online",
+        "Customer reviews of its chairs on retail websites",
         "A government producer price index for timber",
         "Its sales ledger for the past year"
       ],
       answer: 2,
       wrong: { 0: "Time sheets record labour hours, not material prices.", 1: "Reviews show customers' views of products, not timber prices.", 3: "The sales ledger records what customers owe, not input prices." },
       why: "Published price indices track how the prices of inputs change over time, so they are a cheap external secondary source for forecasting material costs.",
-      rev: ['solve', 'fact']
+      rev: ['fact']
     },
     {
       id: "a2b-14", o: "a2b", type: "mc", marks: 2, diff: 2,
@@ -546,12 +546,12 @@
         "It may have been collected using methods the user cannot check",
         "It can usually be obtained quickly",
         "It is collected for the purpose of the user's current investigation",
-        "It may need adjusting before it fits the user's problem"
+        "It may need adjusting before its categories and period fit the user's problem"
       ],
       answer: 2,
       wrong: { 0: "This is true: the user did not design the collection, so may not know how it was done.", 1: "This is true: it already exists, so it is quick to obtain.", 3: "This is true: its categories, period or area may differ from what the user needs." },
       why: "Secondary data was collected earlier for some other purpose; data collected for the current investigation is primary. So the statement that it is collected for the user's purpose is false.",
-      rev: ['solve', 'fact']
+      rev: ['fact']
     },
     {
       id: "a2b-15", o: "a2b", type: "mc", marks: 2, diff: 2,
@@ -633,12 +633,12 @@
         "Time lost when staff are swamped by more data than they can use",
         "The licence fee for data collection software",
         "The fee paid to a market research agency",
-        "Salaries of staff who enter data into the system"
+        "Salaries of staff who enter collected data into the costing system"
       ],
       answer: 0,
       wrong: { 1: "A software licence is spent on capturing data, so it is a direct cost.", 2: "A research fee is paid to collect data, so it is a direct cost.", 3: "Data entry wages are spent capturing data, so they are a direct cost." },
       why: "Information overload is a consequence of having too much data: the wasted time is an indirect cost, not money spent on capturing the data itself.",
-      rev: ['solve', 'fact']
+      rev: ['fact']
     },
     {
       id: "a2c-06", o: "a2c", type: "mr", marks: 2, diff: 2,

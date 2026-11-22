@@ -174,11 +174,11 @@
     {
       id: "d4a-01", o: "d4a", type: "mc", marks: 1, diff: 1,
       stem: "Motivation is the set of forces that lead a person to act and that determine the ________ of that action.\nWhich words correctly complete this sentence?",
-      options: ["legal and contractual terms", "direction, effort and persistence", "cost to the employer"],
+      options: ["legal, contractual and moral terms", "direction, effort and persistence", "cost to the employer"],
       answer: 1,
-      wrong: { 0: "Contract terms describe the employment relationship, not what drives a person to act.", 2: "Cost is an organisational measure, not part of the meaning of motivation." },
+      wrong: { 0: "Legal, contractual and moral terms are rules around an action, not what drives a person to act.", 2: "Cost is an organisational measure, not part of the meaning of motivation." },
       why: "Motivation explains what a person chooses to do (direction), how hard they try (effort) and how long they keep going (persistence).",
-      rev: ['solve', 'fact']
+      rev: ['fact']
     },
     {
       id: "d4a-02", o: "d4a", type: "mc", marks: 1, diff: 1,
@@ -301,13 +301,13 @@
       options: [
         "High levels of absence",
         "Poor timekeeping",
-        "A rising number of grievances",
+        "A rising number of grievances from staff",
         "Staff offering ideas for improvement"
       ],
       answer: 3,
       wrong: { 0: "Absence is a typical sign of low motivation.", 1: "Lateness is a typical sign of low motivation.", 2: "More grievances often point to dissatisfied, poorly motivated staff." },
       why: "Offering ideas shows interest and commitment, which are signs of good motivation, not low motivation.",
-      rev: ['solve', 'fact']
+      rev: ['fact']
     },
     {
       id: "d4a-14", o: "d4a", type: "mc", marks: 2, diff: 3,
@@ -329,13 +329,13 @@
       options: [
         "their lower-level needs have all been met",
         "they value the outcome and expect effort to achieve it",
-        "the manager sets close controls and penalties",
+        "the manager sets close controls and penalties for poor work",
         "hygiene factors such as pay are at a fair level"
       ],
       answer: 1,
       wrong: { 0: "This is Maslow's idea of moving up the hierarchy, not Vroom's.", 2: "This reflects Theory X management, not expectancy theory.", 3: "This is Herzberg's idea, and he said hygiene factors prevent dissatisfaction rather than motivate." },
       why: "Vroom: Force = Valence x Expectancy. Motivation is high only when the outcome is valued and the person believes effort will lead to it.",
-      rev: ['solve', 'fact']
+      rev: ['fact']
     },
 
     // d4b: Maslow, Herzberg, McGregor
@@ -642,12 +642,12 @@
         "Raise basic pay by 5%",
         "Improve the staff car park",
         "Introduce stricter supervision of output",
-        "Give the team more say in planning and checking its own work"
+        "Let the team plan and check its own work"
       ],
       answer: 3,
       wrong: { 0: "Pay is a hygiene factor and is already fair.", 1: "Facilities are a hygiene factor and are already good.", 2: "Closer control would reduce their say further and likely lower motivation." },
       why: "With hygiene factors in place, intrinsic rewards from enriched work, such as responsibility and control, are what motivate (Herzberg's job enrichment).",
-      rev: ['solve', 'fact']
+      rev: ['fact']
     },
     {
       id: "d4c-15", o: "d4c", type: "mc", marks: 2, diff: 3,

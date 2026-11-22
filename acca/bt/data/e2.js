@@ -63,11 +63,11 @@
     {
       id: "e2a-01", o: "e2a", type: "mc", marks: 1, diff: 1,
       stem: "The rate at which staff leave an organisation and must be replaced is known as ________. Which words correctly complete this sentence?",
-      options: ["absenteeism", "labour turnover", "presenteeism"],
+      options: ["absenteeism rate", "labour turnover", "presenteeism"],
       answer: 1,
-      wrong: { 0: "Absenteeism is staff being away from work, not leaving it.", 2: "Presenteeism is being at work while unwell or unproductive." },
+      wrong: { 0: "The absenteeism rate measures staff being away from work, not leaving it.", 2: "Presenteeism is being at work while unwell or unproductive." },
       why: "Labour turnover measures staff leaving and being replaced. A high rate in a team is a common sign of ineffectiveness and adds recruitment and training costs.",
-      rev: ['solve', 'fact']
+      rev: ['fact']
     },
     {
       id: "e2a-02", o: "e2a", type: "mc", marks: 1, diff: 1,
@@ -81,11 +81,11 @@
     {
       id: "e2a-03", o: "e2a", type: "mc", marks: 1, diff: 1,
       stem: "Which of the following is a likely cause, rather than a sign, of ineffective performance?",
-      options: ["Frequent lateness", "Lack of training for the job", "Rising customer complaints"],
+      options: ["Frequent lateness", "Lack of job training", "Rising customer complaints"],
       answer: 1,
       wrong: { 0: "Lateness is a visible sign that something is wrong.", 2: "Complaints show that performance is poor, so they are a sign." },
       why: "A person who has not been trained cannot do the job well, so lack of training is a cause. Lateness and complaints are signs that show the problem.",
-      rev: ['solve', 'fact']
+      rev: ['fact']
     },
     {
       id: "e2a-04", o: "e2a", type: "mc", marks: 1, diff: 1,
@@ -135,11 +135,11 @@
     {
       id: "e2a-09", o: "e2a", type: "mc", marks: 1, diff: 2,
       stem: "When one team member is ineffective, colleagues often take on extra work. This can lead to ________. Which words correctly complete this sentence?",
-      options: ["higher motivation across the team", "more stress and further ineffectiveness", "lower costs for the department"],
+      options: ["higher motivation and morale across the team", "more stress and further ineffectiveness", "lower costs for the department"],
       answer: 1,
       wrong: { 0: "Covering for others usually lowers morale rather than raising it.", 2: "Extra work and overtime usually raise costs." },
       why: "Picking up a colleague's work raises others' workload and stress, so their own effectiveness falls: a vicious circle that spreads through the team.",
-      rev: ['solve', 'fact']
+      rev: ['fact']
     },
     {
       id: "e2a-10", o: "e2a", type: "mc", marks: 2, diff: 2,
@@ -189,11 +189,11 @@
     {
       id: "e2a-15", o: "e2a", type: "mc", marks: 2, diff: 2,
       stem: "Mirela Dunn manages a payroll team of six at Ashgrove Council. Over three months, errors in pay runs have risen and two experienced staff have resigned. The remaining staff seem tired and quiet. What should Mirela do first?",
-      options: ["Discipline the staff who make the most errors", "Find out what is causing the errors and resignations", "Recruit two replacements and change nothing else", "Send the team on a general customer service course"],
+      options: ["Discipline the staff who make the most errors", "Find the cause of the errors and resignations", "Recruit two replacements and change nothing else", "Send the team on a general customer service course"],
       answer: 1,
       wrong: { 0: "Discipline treats a sign without knowing its cause and may make morale worse.", 2: "Replacing staff without finding the cause risks the new staff leaving too.", 3: "A course chosen before the cause is known may not address it." },
       why: "Errors, resignations and tired staff are signs. The cause (overload, systems, training or management) must be found first, so that action fixes it rather than the signs.",
-      rev: ['solve', 'fact']
+      rev: ['fact']
     },
     {
       id: "e2a-16", o: "e2a", type: "mc", marks: 2, diff: 1,
