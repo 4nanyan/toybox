@@ -1733,11 +1733,11 @@
     },
     {
       id: "b2i-02", o: "b2i", type: "mc", marks: 1, diff: 1,
-      stem: "Which of the following statements about the passing of risk under the CISG is NOT correct?",
-      options: ["With carriage and no particular place for handover, risk passes when the goods are handed to the first carrier", "Risk passes when the property in the goods passes to the buyer", "Goods must be clearly identified to the contract before risk passes"],
-      answer: 1,
-      wrong: { 0: "This is the rule in Article 67(1).", 2: "Article 67(2) requires the goods to be clearly identified to the contract before risk passes." },
-      why: "Articles 67 to 69 tie the passing of risk to events such as handover to the first carrier, the conclusion of the contract for goods in transit, or the buyer taking over the goods, not to the transfer of ownership.",
+      stem: "Under the CISG, what does the passing of risk from seller to buyer depend on?",
+      options: ["The transfer of the property in the goods to the buyer", "The buyer's payment of the full price to the seller", "Events such as handing the goods to the first carrier"],
+      answer: 2,
+      wrong: { 0: "The CISG links risk to delivery events, not to the transfer of property.", 1: "Payment of the price does not decide when risk passes." },
+      why: "Articles 67 to 69 tie the passing of risk to events such as handover to the first carrier, the conclusion of the contract for goods in transit, or the buyer taking over the goods, not to ownership or payment.",
       rev: []
     },
     {
