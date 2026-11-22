@@ -541,7 +541,7 @@
           ['e3', 'E3', 4, 'Capital maintenance and dividends'], ['f1', 'F1', 7, 'Company directors'], ['f2', 'F2', 3, 'Other company officers'], ['f3', 'F3', 4, 'Company meetings and resolutions'],
           ['g1', 'G1', 7, 'Insolvency and administration'], ['h1', 'H1', 8, 'Fraudulent and criminal behaviour']
         ];
-  const ACCA_LW_LIVE = [];
+  const ACCA_LW_LIVE = ['a1', 'a2', 'a3', 'b1', 'b2', 'c1', 'd1', 'd2', 'd3', 'd4', 'e1', 'e2', 'e3', 'f1', 'f2', 'f3', 'g1', 'h1'];
   const COURSES = [
     {
       id: 'japanese',

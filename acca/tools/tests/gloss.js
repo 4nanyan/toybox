@@ -31,13 +31,16 @@ const ok = (c, m) => { console.log(`${c ? 'ok  ' : 'FAIL'} ${m}`); if (!c) bad++
     return a.textTransform !== h.textTransform || a.display !== 'inline' || a.fontSize !== h.fontSize;
   }).map(g => g.textContent));
   ok(odd.length === 0, `marked terms look like the text around them ${JSON.stringify(odd.slice(0, 5))}`);
-  const first = page.locator('.lc .gl:visible').first();
-  if (await first.count()) {
-    await first.click(); await page.waitForTimeout(150);
+  // (the first term on the card in view: the deck's other cards sit beside it, off screen)
+  const at = await page.evaluate(() => { const g = [...document.querySelectorAll('.lc .gl')].map(e => e.getBoundingClientRect()).find(r => r.width && r.left >= 0 && r.right <= innerWidth && r.top >= 0 && r.bottom <= innerHeight); return g ? { x: g.left + g.width / 2, y: g.top + g.height / 2 } : null; });
+  // (the first card may name no term: then the first term of the deck, tapped where it is)
+  if (at || await page.locator('.lc .gl').count()) {
+    if (at) await page.mouse.click(at.x, at.y); else await page.locator('.lc .gl').first().dispatchEvent('click');
+    await page.waitForTimeout(150);
     ok(await page.locator('.gl-pop').isVisible(), 'a tap on a term opens its definition');
     await page.mouse.click(195, 140); await page.waitForTimeout(150);
     ok(!(await page.locator('.gl-pop').isVisible()), 'a tap elsewhere closes it');
-  } else ok(false, 'a visible term on the first lesson card');
+  } else ok(false, 'a term in the first lesson');
   await page.goto(U0 + `study/?set=${PART}`); await page.waitForSelector('.po-hero');
   await page.click('.po-row .po-head'); await page.click('.po-row [data-act="questions"]'); await page.waitForSelector('.aq'); await page.waitForTimeout(400);
   ok(await page.locator('.ac-opt .gl, .ac-seg .gl').count() === 0, 'answer choices carry no term buttons');
