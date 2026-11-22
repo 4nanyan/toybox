@@ -338,12 +338,12 @@
     },
     {
       id: "a3a-02", o: "a3a", type: "mc", marks: 1, diff: 1,
-      stem: "In negotiation, a neutral third party decides the dispute for the parties.\nIs this statement true or false?",
-      options: ["True", "False"],
+      stem: "Which of the following describes negotiation as a way of settling a dispute?",
+      options: ["A neutral third party decides the dispute", "The parties settle it between themselves", "A neutral helps the parties find terms"],
       answer: 1,
-      wrong: { 0: "Negotiation involves no third party: the parties, or their representatives, settle it themselves." },
-      why: "Negotiation is direct discussion between the parties. No outsider takes part, let alone decides.",
-      rev: ['solve', 'fact']
+      wrong: { 0: "That describes arbitration or litigation; negotiation involves no third party.", 2: "A neutral who helps the parties find terms is a mediator or conciliator; negotiation has no third party." },
+      why: "Negotiation is direct discussion between the parties, or their representatives. No outsider takes part, let alone decides.",
+      rev: []
     },
     {
       id: "a3a-03", o: "a3a", type: "mc", marks: 1, diff: 1,
@@ -355,13 +355,13 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "a3a-04", o: "a3a", type: "mr", marks: 1, diff: 2,
-      stem: "Which TWO of the following methods leave the final outcome to the agreement of the parties?",
-      options: ["Negotiation", "Arbitration", "Conciliation"],
-      answer: [0, 2],
-      wrong: { 1: "An arbitrator decides the dispute and the award binds the parties whether or not they like it." },
-      why: "In negotiation and conciliation nothing binds the parties until they agree terms; a conciliator's proposals can be rejected.",
-      rev: ['solve', 'fact']
+      id: "a3a-04", o: "a3a", type: "mc", marks: 1, diff: 2,
+      stem: "Which of the following methods does NOT leave the final outcome to the agreement of the parties?",
+      options: ["Negotiation", "Conciliation", "Arbitration"],
+      answer: 2,
+      wrong: { 0: "In negotiation nothing is settled until the parties agree terms.", 1: "A conciliator may propose terms, but the parties are free to reject them." },
+      why: "An arbitrator decides the dispute and the award binds the parties whether or not they accept it. In negotiation and conciliation nothing binds the parties until they agree terms.",
+      rev: []
     },
     {
       id: "a3a-05", o: "a3a", type: "match", marks: 1, diff: 1,
@@ -494,12 +494,12 @@
     },
     {
       id: "a3b-02", o: "a3b", type: "mc", marks: 1, diff: 1,
-      stem: "A failed mediation can add to the total time and cost of settling a dispute.\nIs this statement true or false?",
-      options: ["True", "False"],
+      stem: "Which of the following is a disadvantage of mediation?",
+      options: ["If it fails, it adds to the total time and cost", "The mediator may impose a decision on the parties", "The hearing must be held in public"],
       answer: 0,
-      wrong: { 1: "If mediation fails, the parties must still go to court or arbitration, having spent time and money on mediation." },
-      why: "Mediation binds no one unless terms are agreed, so a failed attempt is an extra step before another method.",
-      rev: ['solve', 'fact']
+      wrong: { 1: "A mediator has no power to decide; the parties settle only if they agree.", 2: "Mediation is held in private; privacy is one of its advantages." },
+      why: "Mediation binds no one unless terms are agreed, so a failed attempt is an extra step, with its own time and cost, before court or arbitration.",
+      rev: []
     },
     {
       id: "a3b-03", o: "a3b", type: "mc", marks: 1, diff: 1,
@@ -511,17 +511,13 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "a3b-04", o: "a3b", type: "mr", marks: 1, diff: 2,
-      stem: "Which TWO of the following are advantages of going to court rather than using mediation?",
-      options: [
-        "The judgment can be enforced by the state",
-        "The court can order witnesses to attend",
-        "The hearing is held in private"
-      ],
-      answer: [0, 1],
-      wrong: { 2: "Court hearings are usually public; privacy is an advantage of mediation." },
-      why: "Courts have the state's coercive powers: they can compel witnesses and documents, and their judgments are enforceable.",
-      rev: ['solve', 'fact']
+      id: "a3b-04", o: "a3b", type: "mc", marks: 1, diff: 2,
+      stem: "Which of the following is NOT an advantage of going to court rather than using mediation?",
+      options: ["The judgment can be enforced by the state", "The hearing is held in private", "The court can order witnesses to attend"],
+      answer: 1,
+      wrong: { 0: "This is an advantage: a court judgment is backed by the state's enforcement powers.", 2: "This is an advantage: a court can compel witnesses and documents; a mediator cannot." },
+      why: "Court hearings are usually public; privacy is an advantage of mediation. Courts have the state's coercive powers: they can compel witnesses and documents, and their judgments are enforceable.",
+      rev: []
     },
     {
       id: "a3b-05", o: "a3b", type: "match", marks: 1, diff: 2,
@@ -644,12 +640,12 @@
     },
     {
       id: "a3b-15", o: "a3b", type: "mc", marks: 1, diff: 1,
-      stem: "Arbitration always costs less than going to court.\nIs this statement true or false?",
-      options: ["True", "False"],
-      answer: 1,
-      wrong: { 0: "The parties pay the arbitrators and the venue, so a complex arbitration can cost as much as court, or more." },
-      why: "Arbitration is often cheaper, but not always: unlike judges, arbitrators must be paid by the parties.",
-      rev: ['solve', 'fact']
+      stem: "Which of the following is correct about the cost of arbitration compared with going to court?",
+      options: ["It always costs less than going to court", "It always costs more than going to court", "It is often cheaper, but not always"],
+      answer: 2,
+      wrong: { 0: "The parties pay the arbitrators and the venue, so a complex arbitration can cost as much as court, or more.", 1: "A simple arbitration, without the court's formal procedure, is often cheaper than litigation." },
+      why: "Arbitration is often cheaper, but not always: unlike judges, arbitrators and the venue must be paid for by the parties.",
+      rev: []
     },
     // a3c: international trade courts and arbitration bodies
     {
@@ -663,12 +659,12 @@
     },
     {
       id: "a3c-02", o: "a3c", type: "mc", marks: 1, diff: 1,
-      stem: "The ICC International Court of Arbitration is a court of a national state.\nIs this statement true or false?",
-      options: ["True", "False"],
-      answer: 1,
-      wrong: { 0: "Despite its name, it belongs to the International Chamber of Commerce, a private international business organisation." },
-      why: "The ICC Court is an arbitration institution, not a state court, and it does not itself decide disputes.",
-      rev: ['solve', 'fact']
+      stem: "Which of the following is NOT correct about the ICC International Court of Arbitration?",
+      options: ["It is a court of a national state", "It administers arbitrations under the ICC Rules", "It belongs to the International Chamber of Commerce"],
+      answer: 0,
+      wrong: { 1: "This is correct: it administers arbitrations under the ICC Rules, while the tribunal decides.", 2: "This is correct: despite its name, it is part of the ICC, a private business organisation." },
+      why: "The ICC Court is the arbitration institution of a private international business organisation, not a state court, and it does not itself decide disputes.",
+      rev: []
     },
     {
       id: "a3c-03", o: "a3c", type: "mc", marks: 1, diff: 1,
@@ -680,17 +676,13 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "a3c-04", o: "a3c", type: "mr", marks: 1, diff: 2,
-      stem: "Which TWO of the following are functions of the ICC International Court of Arbitration?",
-      options: [
-        "Confirming or appointing arbitrators",
-        "Hearing the evidence and deciding the dispute",
-        "Scrutinising draft awards before they are signed"
-      ],
-      answer: [0, 2],
-      wrong: { 1: "The arbitral tribunal hears the evidence and decides; the Court only administers." },
-      why: "The Court supervises the process, including forming the tribunal and approving the form of the award, but leaves the decision to the tribunal.",
-      rev: ['solve', 'fact']
+      id: "a3c-04", o: "a3c", type: "mc", marks: 1, diff: 2,
+      stem: "Which of the following is NOT a function of the ICC International Court of Arbitration?",
+      options: ["Confirming or appointing arbitrators", "Scrutinising draft awards before signature", "Deciding the dispute on its merits"],
+      answer: 2,
+      wrong: { 0: "The Court does confirm or appoint arbitrators when the tribunal is formed.", 1: "The Court does scrutinise draft awards and may approve their form." },
+      why: "The Court administers the arbitration: it forms the tribunal and scrutinises draft awards, but the arbitral tribunal hears the evidence and decides the dispute.",
+      rev: []
     },
     {
       id: "a3c-05", o: "a3c", type: "match", marks: 1, diff: 1,
@@ -816,12 +808,12 @@
     },
     {
       id: "a3c-15", o: "a3c", type: "mc", marks: 1, diff: 1,
-      stem: "Parties may agree to ICC arbitration even if neither of them is based in France.\nIs this statement true or false?",
-      options: ["True", "False"],
+      stem: "Two traders, one in Brazil and one in Japan, want to use ICC arbitration. Which of the following is correct?",
+      options: ["They may agree to it, wherever they are based", "They may not, since neither is based in France", "They may, but only with the French court's consent"],
       answer: 0,
-      wrong: { 1: "ICC arbitration is open to parties of any nationality and can be seated in many countries." },
-      why: "The ICC Court is in Paris, but it administers arbitrations worldwide for parties from every region.",
-      rev: ['solve', 'fact']
+      wrong: { 1: "ICC arbitration is open to parties of any nationality; the Court's seat in Paris does not limit who uses it.", 2: "No national court's consent is needed; the parties' agreement is enough." },
+      why: "The ICC Court is in Paris, but it administers arbitrations worldwide for parties from every region, and they can be seated in many countries.",
+      rev: []
     },
     // a3d: the UNCITRAL Model Law: scope, agreement, courts
     {
@@ -835,12 +827,12 @@
     },
     {
       id: "a3d-02", o: "a3d", type: "mc", marks: 1, diff: 2,
-      stem: "Under the Model Law, an arbitration clause in a contract is treated as an agreement independent of the other terms of the contract.\nIs this statement true or false?",
-      options: ["True", "False"],
-      answer: 0,
-      wrong: { 1: "The Model Law expressly treats the clause as independent, so the tribunal can rule even when the main contract is said to be void." },
-      why: "This is the separability rule: a finding that the contract is void does not automatically invalidate the arbitration clause.",
-      rev: ['solve', 'fact']
+      stem: "Under the Model Law, what is the effect on the arbitration clause of a finding that the main contract is void?",
+      options: ["The clause automatically falls with the contract", "The clause is not automatically invalid", "The clause can be enforced only by a court"],
+      answer: 1,
+      wrong: { 0: "The Model Law treats the clause as independent of the contract, so it does not fall automatically.", 2: "The clause gives the tribunal power to rule; it does not hand the dispute to a court." },
+      why: "This is separability: the Model Law treats an arbitration clause as an agreement independent of the other terms, so a finding that the contract is void does not automatically invalidate the clause.",
+      rev: []
     },
     {
       id: "a3d-03", o: "a3d", type: "mc", marks: 1, diff: 1,
@@ -856,17 +848,13 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "a3d-04", o: "a3d", type: "mr", marks: 1, diff: 2,
-      stem: "Which TWO of the following can be an arbitration agreement under the Model Law?",
-      options: [
-        "A clause in the main contract",
-        "A separate agreement made after a dispute arises",
-        "A notice one party sends without the other's assent"
-      ],
-      answer: [0, 1],
-      wrong: { 2: "An agreement needs both parties' assent; a one-sided notice is not an agreement." },
-      why: "The agreement may be a clause in a contract or a separate agreement, and may cover disputes that have already arisen or may arise.",
-      rev: ['solve', 'fact']
+      id: "a3d-04", o: "a3d", type: "mc", marks: 1, diff: 2,
+      stem: "Which of the following is NOT an arbitration agreement under the Model Law?",
+      options: ["A clause in the main contract", "A notice the other party never agreed to", "A separate agreement made after a dispute arises"],
+      answer: 1,
+      wrong: { 0: "An arbitration clause in the main contract is an arbitration agreement.", 2: "A separate agreement may cover disputes that have already arisen." },
+      why: "An arbitration agreement needs both parties' assent. It may be a clause in a contract or a separate agreement, and may cover disputes that have arisen or may arise.",
+      rev: []
     },
     {
       id: "a3d-05", o: "a3d", type: "match", marks: 1, diff: 2,
@@ -998,12 +986,12 @@
     },
     {
       id: "a3d-15", o: "a3d", type: "mc", marks: 1, diff: 1,
-      stem: "The UNCITRAL Model Law was written for international commercial arbitration.\nIs this statement true or false?",
-      options: ["True", "False"],
-      answer: 0,
-      wrong: { 1: "Its title and scope article both name international commercial arbitration." },
+      stem: "For which kind of arbitration was the UNCITRAL Model Law written?",
+      options: ["Disputes between states under treaties", "Consumer disputes within one state", "International commercial arbitration"],
+      answer: 2,
+      wrong: { 0: "The Model Law is about commercial arbitration, not disputes between states under treaties.", 1: "Its scope is international commercial arbitration; purely domestic consumer disputes are outside it." },
       why: "The Model Law governs international commercial arbitration, and 'commercial' is read widely to cover all trading relationships.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     // a3e: the tribunal, challenges, jurisdiction and proceedings
     {
@@ -1017,12 +1005,12 @@
     },
     {
       id: "a3e-02", o: "a3e", type: "mc", marks: 1, diff: 1,
-      stem: "Under the Model Law, an arbitral tribunal may rule on its own jurisdiction.\nIs this statement true or false?",
-      options: ["True", "False"],
-      answer: 0,
-      wrong: { 1: "The Model Law expressly gives the tribunal this power, including over objections to the arbitration agreement." },
-      why: "This is competence-competence: the tribunal decides first whether it has jurisdiction, subject to later review by the court.",
-      rev: ['solve', 'fact']
+      stem: "Which of the following is NOT correct about an arbitral tribunal's jurisdiction under the Model Law?",
+      options: ["The tribunal may rule on its own jurisdiction", "Only a court may rule on its jurisdiction", "A court may later review the tribunal's ruling"],
+      answer: 1,
+      wrong: { 0: "This is correct: the Model Law expressly gives the tribunal this power.", 2: "This is correct: a party may ask the court to review the tribunal's ruling on jurisdiction." },
+      why: "This is competence-competence: the tribunal decides first whether it has jurisdiction, including objections to the arbitration agreement, subject to later review by the court.",
+      rev: []
     },
     {
       id: "a3e-03", o: "a3e", type: "mc", marks: 1, diff: 2,
@@ -1038,17 +1026,13 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "a3e-04", o: "a3e", type: "mr", marks: 1, diff: 1,
-      stem: "A tribunal of three is to be formed and the parties have agreed no procedure. Which TWO statements describe the Model Law's default?",
-      options: [
-        "Each party appoints one arbitrator",
-        "The court appoints all three arbitrators",
-        "The two party-appointed arbitrators choose the third"
-      ],
-      answer: [0, 2],
-      wrong: { 1: "The court steps in only if a party or the two arbitrators fail to appoint in time." },
-      why: "Each party names one arbitrator, and the two appointees choose the presiding third; the court is a fallback.",
-      rev: ['solve', 'fact']
+      id: "a3e-04", o: "a3e", type: "mc", marks: 1, diff: 1,
+      stem: "A tribunal of three is to be formed and the parties have agreed no procedure. Which of the following is NOT part of the Model Law's default?",
+      options: ["Each party appoints one arbitrator", "The two appointees choose the third", "The court names all three at once"],
+      answer: 2,
+      wrong: { 0: "Under the default, each party does appoint one arbitrator.", 1: "Under the default, the two party-appointed arbitrators do choose the presiding third." },
+      why: "Each party names one arbitrator and the two appointees choose the third. The court steps in only if a party or the two arbitrators fail to appoint in time.",
+      rev: []
     },
     {
       id: "a3e-05", o: "a3e", type: "match", marks: 1, diff: 3,
@@ -1175,12 +1159,12 @@
     },
     {
       id: "a3e-15", o: "a3e", type: "mc", marks: 1, diff: 2,
-      stem: "Unless the parties agree otherwise, arbitral proceedings under the Model Law begin on the date the respondent receives the request to refer the dispute to arbitration.\nIs this statement true or false?",
-      options: ["True", "False"],
+      stem: "Unless the parties agree otherwise, when do arbitral proceedings begin under the Model Law?",
+      options: ["When the respondent receives the request", "When the tribunal holds its first hearing", "When the claimant sends the request"],
       answer: 0,
-      wrong: { 1: "The Model Law fixes the start at the respondent's receipt of the request, unless the parties agree otherwise." },
-      why: "Fixing the start date matters for time limits; the default is the date the respondent receives the request for arbitration.",
-      rev: ['solve', 'fact']
+      wrong: { 1: "The proceedings start well before any hearing, when the respondent receives the request.", 2: "Sending is not enough; the default start is the respondent's receipt of the request." },
+      why: "Fixing the start date matters for time limits; the default is the date the respondent receives the request to refer the dispute to arbitration.",
+      rev: []
     },
     // a3f: awards, setting aside and enforcement
     {
@@ -1194,12 +1178,12 @@
     },
     {
       id: "a3f-02", o: "a3f", type: "mc", marks: 1, diff: 2,
-      stem: "Under the Model Law, a court may set aside an award because the arbitrators made a mistake of law.\nIs this statement true or false?",
-      options: ["True", "False"],
-      answer: 1,
-      wrong: { 0: "The grounds for setting aside do not include errors of fact or law; the court does not review the merits." },
-      why: "Setting aside is limited to listed grounds about the agreement, notice and fairness, scope, the tribunal or procedure, arbitrability and public policy.",
-      rev: ['solve', 'fact']
+      stem: "Which of the following is NOT a ground on which a court may set aside an award under the Model Law?",
+      options: ["The award deals with a dispute outside the arbitration agreement", "A party was not given proper notice of the proceedings", "The arbitrators made a mistake of law"],
+      answer: 2,
+      wrong: { 0: "An award beyond the scope of the submission to arbitration is a listed ground.", 1: "Lack of proper notice, or being unable to present one's case, is a listed ground." },
+      why: "Setting aside is limited to listed grounds about the agreement, notice and fairness, scope, the tribunal or procedure, arbitrability and public policy. The court does not review errors of fact or law.",
+      rev: []
     },
     {
       id: "a3f-03", o: "a3f", type: "mc", marks: 1, diff: 2,
@@ -1211,17 +1195,13 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "a3f-04", o: "a3f", type: "mr", marks: 1, diff: 2,
-      stem: "Which TWO of the following are requirements for the form of an award under the Model Law?",
-      options: [
-        "It is in writing and signed",
-        "It is approved by a court before delivery",
-        "It states its date and the place of arbitration"
-      ],
-      answer: [0, 2],
-      wrong: { 1: "No court approval is needed before an award is delivered." },
-      why: "An award must be in writing, signed, reasoned unless agreed otherwise, and state its date and place; a signed copy goes to each party.",
-      rev: ['solve', 'fact']
+      id: "a3f-04", o: "a3f", type: "mc", marks: 1, diff: 2,
+      stem: "Which of the following is NOT a requirement for the form of an award under the Model Law?",
+      options: ["It is approved by a court before delivery", "It is in writing and signed", "It states its date and the place of arbitration"],
+      answer: 0,
+      wrong: { 1: "An award must be in writing and signed by the arbitrators.", 2: "An award must state its date and the place of arbitration." },
+      why: "An award must be in writing, signed, reasoned unless agreed otherwise, and state its date and place; a signed copy goes to each party. No court approval is needed.",
+      rev: []
     },
     {
       id: "a3f-05", o: "a3f", type: "match", marks: 1, diff: 3,
@@ -1350,12 +1330,12 @@
     },
     {
       id: "a3f-15", o: "a3f", type: "mc", marks: 1, diff: 1,
-      stem: "An award on agreed terms has the same status and effect as any other award on the merits.\nIs this statement true or false?",
-      options: ["True", "False"],
+      stem: "Under the Model Law, what status does an award on agreed terms have?",
+      options: ["The same effect as any other award", "That of a contract only, not an award", "That of a court judgment once registered"],
       answer: 0,
-      wrong: { 1: "The Model Law expressly gives an award on agreed terms the same status and effect as any other award." },
-      why: "Recording a settlement as an award lets the parties enforce it as an award, for example under the New York Convention.",
-      rev: ['solve', 'fact']
+      wrong: { 1: "Recording the settlement as an award gives it an award's status, not merely that of a contract.", 2: "No registration turns it into a judgment; it is an award, enforceable as one." },
+      why: "The Model Law gives an award on agreed terms the same status and effect as any other award on the merits, so the parties can enforce it as an award, for example under the New York Convention.",
+      rev: []
     }
   ],
   mtq: [

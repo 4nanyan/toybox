@@ -239,12 +239,12 @@
     },
     {
       id: "e3a-03", o: "e3a", type: "mc", marks: 1, diff: 1,
-      stem: "A company may pay a dividend out of its share premium account.\nIs this statement true or false?",
-      options: ["True", "False"],
-      answer: 1,
-      wrong: { 0: "Share premium is treated as capital and is not distributable." },
-      why: "The share premium account is an undistributable reserve. It can be used for limited purposes, such as paying up bonus shares, but not for dividends.",
-      rev: ['solve', 'fact']
+      stem: "Which of the following is NOT a permitted use of the share premium account?",
+      options: ["Paying a dividend to members", "Paying up bonus shares to be issued to members", "Writing off the expenses of issuing those shares"],
+      answer: 0,
+      wrong: { 1: "Share premium may be used to pay up bonus shares.", 2: "Share premium may be used to write off the expenses of the issue that created it." },
+      why: "The share premium account is an undistributable reserve. It can be used for limited purposes, such as paying up bonus shares or writing off issue expenses, but not for dividends.",
+      rev: []
     },
     {
       id: "e3a-04", o: "e3a", type: "mc", marks: 1, diff: 2,
@@ -256,13 +256,13 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "e3a-05", o: "e3a", type: "mr", marks: 1, diff: 2,
-      stem: "Which TWO of the following rules help to maintain a company's capital?",
-      options: ["Shares may not be issued below nominal value", "Dividends may be paid only from distributable profits", "Directors must hold at least one share each"],
-      answer: [0, 1],
-      wrong: { 2: "Company law has no general rule that directors must hold shares." },
-      why: "Banning discount issues ensures capital is really contributed (Ooregum Gold Mining v Roper), and restricting dividends to distributable profits stops capital being paid out.",
-      rev: ['solve', 'fact']
+      id: "e3a-05", o: "e3a", type: "mc", marks: 1, diff: 2,
+      stem: "Which of the following is NOT a rule that helps to maintain a company's capital?",
+      options: ["Shares may not be issued below their nominal value", "Each director must hold at least one share", "Dividends may be paid only from distributable profits"],
+      answer: 1,
+      wrong: { 0: "Banning discount issues ensures capital is really contributed (Ooregum Gold Mining v Roper).", 2: "Restricting dividends to distributable profits stops capital being paid out." },
+      why: "Company law has no general rule that directors must hold shares. Banning discount issues and restricting dividends to distributable profits both maintain capital.",
+      rev: []
     },
     {
       id: "e3a-06", o: "e3a", type: "match", marks: 1, diff: 2,
@@ -410,12 +410,12 @@
     },
     {
       id: "e3b-03", o: "e3b", type: "mc", marks: 1, diff: 2,
-      stem: "A public company may reduce its capital by special resolution supported by a solvency statement, without the court.\nIs this statement true or false?",
-      options: ["True", "False"],
-      answer: 1,
-      wrong: { 0: "The solvency statement route is open only to private companies." },
+      stem: "A public company wishes to reduce its share capital. Which procedure must it follow?",
+      options: ["A special resolution confirmed by the court", "A special resolution supported by a solvency statement from the directors", "An ordinary resolution filed with the Registrar of Companies"],
+      answer: 0,
+      wrong: { 1: "The solvency statement route is open only to private companies.", 2: "A reduction of capital needs a special resolution, not an ordinary one." },
       why: "A public company must have its special resolution to reduce capital confirmed by the court; only private companies may rely on a solvency statement instead.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "e3b-04", o: "e3b", type: "mc", marks: 1, diff: 2,
@@ -427,13 +427,13 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "e3b-05", o: "e3b", type: "mr", marks: 1, diff: 2,
-      stem: "Which TWO of the following are recognised reasons for a company to reduce its capital?",
-      options: ["To cancel capital that has been lost and is not backed by assets", "To pay a dividend larger than its profits", "To return capital the company no longer needs to its members"],
-      answer: [0, 2],
-      wrong: { 1: "Dividends must come from distributable profits; a reduction is not a way round that rule." },
-      why: "A company may reduce capital to cancel lost capital, to repay capital beyond its needs, or to cancel unpaid liability on shares, all subject to the procedure that protects creditors.",
-      rev: ['solve', 'fact']
+      id: "e3b-05", o: "e3b", type: "mc", marks: 1, diff: 2,
+      stem: "Which of the following is NOT a recognised reason for a company to reduce its capital?",
+      options: ["To cancel capital that has been lost and is not backed by assets", "To return capital the company no longer needs to its members", "To pay a dividend larger than its distributable profits"],
+      answer: 2,
+      wrong: { 0: "Cancelling lost capital is a recognised reason for a reduction.", 1: "Repaying capital beyond the company's needs is a recognised reason for a reduction." },
+      why: "A company may reduce capital to cancel lost capital, to repay capital beyond its needs, or to cancel unpaid liability on shares, all subject to the procedure that protects creditors. Dividends must come from distributable profits.",
+      rev: []
     },
     {
       id: "e3b-06", o: "e3b", type: "match", marks: 1, diff: 2,
@@ -580,12 +580,12 @@
     },
     {
       id: "e3c-03", o: "e3c", type: "mc", marks: 1, diff: 2,
-      stem: "A company that makes a realised profit this year may pay a dividend from it even if it still has larger accumulated realised losses from earlier years.\nIs this statement true or false?",
-      options: ["True", "False"],
+      stem: "A company makes a realised profit this year but has larger accumulated realised losses from earlier years. Which of the following is correct?",
+      options: ["It may pay a dividend up to this year's realised profit", "It may pay no dividend until past losses are made good", "It may pay a dividend if its directors believe it is solvent"],
       answer: 1,
-      wrong: { 0: "Profits and losses are accumulated, so past realised losses must be made good first." },
+      wrong: { 0: "Profits and losses are accumulated, so past realised losses must be made good first.", 2: "Solvency does not make a dividend lawful; it must come from distributable profits." },
       why: "Distributable profits are measured over the company's life: accumulated realised profits less accumulated realised losses. With larger past losses, there is nothing to distribute.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "e3c-04", o: "e3c", type: "mc", marks: 1, diff: 2,
@@ -597,13 +597,13 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "e3c-05", o: "e3c", type: "mr", marks: 1, diff: 2,
-      stem: "Which TWO of the following are undistributable reserves?",
-      options: ["The share premium account", "The capital redemption reserve", "Accumulated realised profits"],
-      answer: [0, 1],
-      wrong: { 2: "Accumulated realised profits, less realised losses, are what can be distributed." },
-      why: "Share premium and the capital redemption reserve are treated as capital, as is any excess of unrealised profits over unrealised losses. Realised profits are the distributable fund.",
-      rev: ['solve', 'fact']
+      id: "e3c-05", o: "e3c", type: "mc", marks: 1, diff: 2,
+      stem: "Which of the following is NOT an undistributable reserve?",
+      options: ["Accumulated realised profits", "The share premium account", "The capital redemption reserve"],
+      answer: 0,
+      wrong: { 1: "Share premium is treated as capital and is undistributable.", 2: "The capital redemption reserve is treated as capital and is undistributable." },
+      why: "Share premium and the capital redemption reserve are treated as capital, as is any excess of unrealised profits over unrealised losses. Accumulated realised profits, less realised losses, are the distributable fund.",
+      rev: []
     },
     {
       id: "e3c-06", o: "e3c", type: "match", marks: 1, diff: 2,
@@ -736,12 +736,12 @@
     },
     {
       id: "e3d-03", o: "e3d", type: "mc", marks: 1, diff: 2,
-      stem: "A member who knew the facts that made a dividend unlawful, but did not know the law, need not repay it.\nIs this statement true or false?",
-      options: ["True", "False"],
-      answer: 1,
-      wrong: { 0: "Ignorance of the law is no defence where the member knew the facts (It's a Wrap v Gula)." },
+      stem: "A member received a dividend knowing the facts that made it unlawful, but not knowing the law. Following It's a Wrap v Gula, which of the following is correct?",
+      options: ["The member need not repay, as it did not know the law", "The member must repay only if a director acted fraudulently", "The member must repay the dividend"],
+      answer: 2,
+      wrong: { 0: "Ignorance of the law is no defence where the member knew the facts.", 1: "The member's own knowledge of the facts decides; no fraud by a director is needed." },
       why: "In It's a Wrap v Gula, members who knew the facts that made the payments unlawful were liable to repay, even though they said they did not know the legal rules.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "e3d-04", o: "e3d", type: "mc", marks: 1, diff: 2,
@@ -753,13 +753,13 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "e3d-05", o: "e3d", type: "mr", marks: 1, diff: 2,
-      stem: "Which TWO of the following may be liable to the company for an unlawful dividend?",
-      options: ["A director who authorised it", "A member who received it knowing it was unlawful", "A member who had no reason to suspect anything"],
-      answer: [0, 1],
-      wrong: { 2: "A member who did not know and had no reasonable grounds to believe it was unlawful is not liable to repay under the rule." },
-      why: "Directors who authorise an unlawful dividend are liable, and members who knew or had reasonable grounds to believe it unlawful must repay. Innocent members are not caught.",
-      rev: ['solve', 'fact']
+      id: "e3d-05", o: "e3d", type: "mc", marks: 1, diff: 2,
+      stem: "Which of the following would NOT be liable to the company for an unlawful dividend?",
+      options: ["A director who authorised the unlawful dividend", "A member who received it knowing it was unlawful", "A member with no grounds to suspect anything"],
+      answer: 2,
+      wrong: { 0: "Directors who authorise an unlawful dividend are liable to the company.", 1: "A member who knew, or had reasonable grounds to believe, it was unlawful must repay." },
+      why: "Directors who authorise an unlawful dividend are liable, and members who knew or had reasonable grounds to believe it unlawful must repay. A member with no such knowledge or grounds is not caught.",
+      rev: []
     },
     {
       id: "e3d-06", o: "e3d", type: "match", marks: 1, diff: 2,
