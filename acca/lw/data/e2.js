@@ -314,9 +314,9 @@
     {
       id: "e2a-01", o: "e2a", type: "mc", marks: 1, diff: 1,
       stem: "A trading company has ________ power to borrow money for the purposes of its business.\nWhich word(s) correctly complete this sentence?",
-      options: ["no", "an implied", "only a court-granted"],
-      answer: 1,
-      wrong: { 0: "Borrowing is a normal part of trading, so the power exists.", 2: "No court permission is needed." },
+      options: ["an implied", "no", "only a court-granted"],
+      answer: 0,
+      wrong: { 1: "Borrowing is a normal part of trading, so the power exists.", 2: "No court permission is needed." },
       why: "General Auction Estate v Smith (1891): a trading company has an implied power to borrow for its business, even if its constitution says nothing about it.",
       rev: []
     },
@@ -342,7 +342,7 @@
       id: "e2a-04", o: "e2a", type: "mc", marks: 2, diff: 2,
       stem: "Thornfield Ltd, a building contractor, has articles that let the directors borrow up to $2m without the members' approval. The board wants to borrow $3m.\nWhat is needed?",
       options: [
-        "The members' approval for the borrowing above the limit",
+        "The members' approval above the limit",
         "Nothing, as a trading company may borrow without limit",
         "The court's approval",
         "The consent of Thornfield's existing creditors"
@@ -370,9 +370,9 @@
     {
       id: "e2a-06", o: "e2a", type: "mc", marks: 1, diff: 1,
       stem: "In most companies, the decision to borrow is taken by ________.\nWhich word(s) correctly complete this sentence?",
-      options: ["every member individually", "the directors", "the auditor"],
-      answer: 1,
-      wrong: { 0: "Members do not take management decisions such as borrowing one by one.", 2: "The auditor reports on the accounts and takes no management decisions." },
+      options: ["the directors", "every member individually", "the auditor"],
+      answer: 0,
+      wrong: { 1: "Members do not take management decisions such as borrowing one by one.", 2: "The auditor reports on the accounts and takes no management decisions." },
       why: "The articles usually give the directors the power to manage the business, which includes using the company's power to borrow.",
       rev: []
     },
@@ -445,7 +445,7 @@
       stem: "Before lending to Marchmont Ltd, a bank asks to see its articles and a copy of the board resolution approving the loan.\nWhat is the main reason?",
       options: [
         "To find out who Marchmont's shareholders are",
-        "To check the loan is within any limits on the company's or directors' power to borrow",
+        "To check limits on its power to borrow",
         "To make the directors personally liable for the loan",
         "To obtain a vote at Marchmont's general meetings"
       ],
@@ -472,9 +472,9 @@
     {
       id: "e2b-01", o: "e2b", type: "mc", marks: 1, diff: 1,
       stem: "A ________ is a document that records or creates a debt owed by a company.\nWhich word(s) correctly complete this sentence?",
-      options: ["share certificate", "debenture", "prospectus"],
-      answer: 1,
-      wrong: { 0: "A share certificate is evidence of share ownership.", 2: "A prospectus invites the public to buy securities; it does not record a debt." },
+      options: ["debenture", "share certificate", "prospectus"],
+      answer: 0,
+      wrong: { 1: "A share certificate is evidence of share ownership.", 2: "A prospectus invites the public to buy securities; it does not record a debt." },
       why: "A debenture is the document that records or creates a company's debt, whether or not it is secured by a charge.",
       rev: []
     },
@@ -490,7 +490,7 @@
     {
       id: "e2b-03", o: "e2b", type: "mc", marks: 1, diff: 1,
       stem: "What is a debenture trust deed mainly for?",
-      options: ["Recording who the company's members are", "Setting out the company's objects", "Appointing a trustee to act for many debenture holders"],
+      options: ["Recording who the company's members are", "Setting out the company's objects", "Appointing a trustee for the holders"],
       answer: 2,
       wrong: { 0: "Members are recorded in the register of members.", 1: "Objects, if any, are in the company's constitution." },
       why: "Where debentures are held by many people, a trust deed appoints a trustee to act for them as a group and sets out the terms of the loan.",
@@ -565,7 +565,7 @@
       stem: "Which of the following is NOT usually covered by a debenture trust deed?",
       options: [
         "The rate of interest",
-        "The voting rights of the ordinary shareholders",
+        "Shareholders' voting rights",
         "The date for repayment",
         "The security given for the loan"
       ],
@@ -577,7 +577,7 @@
     {
       id: "e2b-11", o: "e2b", type: "mc", marks: 1, diff: 1,
       stem: "Loan capital is best described as ________.\nWhich word(s) correctly complete this sentence?",
-      options: ["money members have paid for their shares", "money the company has borrowed for the longer term", "profits kept back in the business"],
+      options: ["money members have paid for their shares", "longer-term borrowing by the company", "profits kept back in the business"],
       answer: 1,
       wrong: { 0: "That is share capital.", 2: "Retained profits are a reserve, not borrowing." },
       why: "Loan capital is longer-term borrowing, such as debentures, owed to lenders. It is a debt, not part of the members' share capital.",
@@ -596,9 +596,9 @@
       id: "e2b-13", o: "e2b", type: "mc", marks: 2, diff: 2,
       stem: "Caradoc lent $50,000 to Wenlow Ltd under an unsecured debenture. Wenlow has missed an interest payment, saying it has made no profit this year.\nWhat is Caradoc's position?",
       options: [
-        "He must wait until Wenlow makes a profit",
+        "He must wait until Wenlow makes a profit again",
         "He may vote to remove the directors",
-        "He can only ask for shares instead",
+        "He can only ask to be given shares instead of interest",
         "He may sue for the unpaid interest as a creditor"
       ],
       answer: 3,
@@ -643,9 +643,9 @@
     {
       id: "e2c-03", o: "e2c", type: "mc", marks: 1, diff: 2,
       stem: "Which of the following may lawfully be issued at a discount to nominal value?",
-      options: ["Ordinary shares", "Debentures", "Preference shares"],
-      answer: 1,
-      wrong: { 0: "No shares may be issued at a discount.", 2: "Preference shares are shares, so the rule against discounts applies." },
+      options: ["Debentures", "Ordinary shares", "Preference shares"],
+      answer: 0,
+      wrong: { 1: "No shares may be issued at a discount.", 2: "Preference shares are shares, so the rule against discounts applies." },
       why: "The rule against issuing at a discount protects share capital. It does not apply to debentures, which are debts.",
       rev: []
     },
@@ -669,7 +669,7 @@
       options: [
         "Neither can insist on payment this year",
         "Both can insist on payment, as both have invested",
-        "Barnaby can insist on his interest; Imogen has no right to a dividend",
+        "Only Barnaby can insist on payment",
         "Imogen can insist on a dividend; Barnaby must wait for profits"
       ],
       answer: 2,
@@ -749,7 +749,7 @@
         "Secured debentures, because they carry priority",
         "Ordinary shares, because they normally carry votes",
         "Debenture stock, because it can be traded",
-        "Unsecured debentures, because they pay interest"
+        "Unsecured debentures, because they pay regular interest"
       ],
       answer: 1,
       wrong: { 0: "Priority in repayment gives no vote.", 2: "Being tradable gives no vote.", 3: "Interest gives income, not control." },
@@ -783,10 +783,10 @@
       id: "e2c-15", o: "e2c", type: "mc", marks: 2, diff: 3,
       stem: "Ventnor Ltd needs $1m. Its directors do not want to dilute the existing members' control, and they expect profits to swing widely from year to year.\nWhich statement about raising the money by debentures is correct?",
       options: [
-        "It avoids diluting control, but interest must be paid even in a poor year",
-        "It dilutes control, because debenture holders vote",
-        "It avoids diluting control, and interest can be skipped in a poor year",
-        "It dilutes control, but nothing need be paid until profits recover"
+        "Control is kept, but interest is owed even in a poor year",
+        "Control is diluted, because debenture holders vote",
+        "Control is kept, and interest may be skipped in a poor year",
+        "Control is diluted, but nothing is due until profits recover"
       ],
       answer: 0,
       wrong: { 1: "Debenture holders have no vote in general meetings.", 2: "Interest is a debt; it cannot be skipped like a dividend.", 3: "Debenture holders do not vote, and interest is owed whatever the profits." },
@@ -854,9 +854,9 @@
     {
       id: "e2d-06", o: "e2d", type: "mc", marks: 1, diff: 2,
       stem: "When a floating charge crystallises, it becomes ________ charge over the assets of its class then held by the company.\nWhich word(s) correctly complete this sentence?",
-      options: ["an unsecured", "a fixed", "a second floating"],
-      answer: 1,
-      wrong: { 0: "Crystallisation strengthens the security; it does not end it.", 2: "The charge stops floating; it does not become another floating charge." },
+      options: ["a fixed", "an unsecured", "a second floating"],
+      answer: 0,
+      wrong: { 1: "Crystallisation strengthens the security; it does not end it.", 2: "The charge stops floating; it does not become another floating charge." },
       why: "On crystallisation the charge fixes on the assets of the class held at that moment, and the company can no longer deal with them freely.",
       rev: []
     },
@@ -897,8 +897,8 @@
       stem: "Trevose Ltd has given its bank a floating charge over all its inventory. The charge has not crystallised. Verity, a customer, buys goods from Trevose's stock in the ordinary way.\nWhat is the position?",
       options: [
         "The bank can recover the goods from Verity",
-        "The sale is void without the bank's consent",
-        "Verity must pay the price to the bank",
+        "The sale is void unless the bank consents to it",
+        "Verity must pay the price to the bank, not to Trevose",
         "Verity takes the goods free of the bank's charge"
       ],
       answer: 3,
@@ -913,7 +913,7 @@
         "The company is wound up",
         "The company pays a dividend to its members",
         "The company stops carrying on business",
-        "A receiver is appointed under the charge"
+        "A receiver is appointed under the terms of the charge"
       ],
       answer: 1,
       wrong: { 0: "Winding up crystallises a floating charge.", 2: "Ceasing business crystallises a floating charge.", 3: "Appointing a receiver crystallises the charge." },
@@ -932,7 +932,7 @@
     {
       id: "e2d-13", o: "e2d", type: "mc", marks: 1, diff: 2,
       stem: "Which feature of a charge best shows that it is floating?",
-      options: ["The charge is over land", "The company may deal with the assets in the ordinary course", "The charge has been registered"],
+      options: ["The charge is over land", "The company may use and sell the assets", "The charge has been registered with the registrar"],
       answer: 1,
       wrong: { 0: "Land is usually the subject of a fixed charge.", 2: "Both fixed and floating charges are registered." },
       why: "The mark of a floating charge is the company's freedom to deal with the charged assets in the ordinary course of business until crystallisation.",
@@ -1017,7 +1017,7 @@
     {
       id: "e2e-05", o: "e2e", type: "mc", marks: 1, diff: 1,
       stem: "A negative pledge clause in a floating charge is a promise by the company ________.\nWhich word(s) correctly complete this sentence?",
-      options: ["to repay the loan early", "to pay a higher rate of interest", "not to create a later charge ranking ahead of it"],
+      options: ["to repay the loan early", "to pay a higher rate of interest if it borrows again", "not to create a later charge ranking ahead of it"],
       answer: 2,
       wrong: { 0: "The clause is about other charges, not early repayment.", 1: "The clause does not concern the interest rate." },
       why: "A negative pledge restricts the company from granting later charges with priority over the floating charge.",
@@ -1105,9 +1105,9 @@
       id: "e2e-13", o: "e2e", type: "mc", marks: 1, diff: 2,
       stem: "Why does a later fixed charge normally rank ahead of an earlier floating charge over the same asset?",
       options: [
-        "Fixed charge lenders always lend more",
-        "The floating charge left the company free to deal with the asset, including charging it",
-        "Floating charges are never registered"
+        "Fixed charge lenders always lend larger sums",
+        "The floating charge let the company charge the asset",
+        "Floating charges are never entered on the public register"
       ],
       answer: 1,
       wrong: { 0: "The size of a loan does not decide priority.", 2: "Floating charges must be registered just as fixed charges must." },
@@ -1121,7 +1121,7 @@
         "Quill first, as the later lender",
         "Equally, sharing in proportion to their debts",
         "Penrose first, as its charge was created first",
-        "Whichever lender appoints a receiver first"
+        "Whichever lender appoints a receiver first in time"
       ],
       answer: 2,
       wrong: { 0: "Between charges of the same kind, the later one does not win.", 1: "They do not share equally; the earlier ranks first.", 3: "Priority does not depend on who acts first." },
@@ -1133,9 +1133,9 @@
     {
       id: "e2f-01", o: "e2f", type: "mc", marks: 1, diff: 1,
       stem: "The main reason company charges are registered is to give ________ that the company's assets are subject to a charge.\nWhich word(s) correctly complete this sentence?",
-      options: ["the auditors evidence", "public notice", "the tax authority proof"],
-      answer: 1,
-      wrong: { 0: "Auditors are not the people registration is meant to inform.", 2: "Registration is not aimed at the tax authority." },
+      options: ["public notice", "the auditors evidence", "the tax authority proof"],
+      answer: 0,
+      wrong: { 1: "Auditors are not the people registration is meant to inform.", 2: "Registration is not aimed at the tax authority." },
       why: "Registration puts charges on a public record so that anyone thinking of lending to or dealing with the company can see what security already exists.",
       rev: []
     },
@@ -1165,9 +1165,9 @@
     {
       id: "e2f-04", o: "e2f", type: "mc", marks: 1, diff: 1,
       stem: "Who may deliver the particulars of a charge for registration?",
-      options: ["Only the company's auditor", "The company or the lender", "Only the court"],
-      answer: 1,
-      wrong: { 0: "The auditor has no role in registering charges.", 2: "The court is involved only for late registration." },
+      options: ["The company or the lender", "Only the company's auditor", "Only the court"],
+      answer: 0,
+      wrong: { 1: "The auditor has no role in registering charges.", 2: "The court is involved only for late registration." },
       why: "The company or the lender (or another interested person) may deliver the particulars. The lender usually makes sure it is done, as it has the most to lose.",
       rev: []
     },
@@ -1189,7 +1189,7 @@
     {
       id: "e2f-06", o: "e2f", type: "mc", marks: 1, diff: 2,
       stem: "A charge registered late with the court's permission ________.\nWhich word(s) correctly complete this sentence?",
-      options: ["ranks ahead of every earlier charge", "cancels all other charges", "usually does not defeat rights others gained in the meantime"],
+      options: ["ranks ahead of every charge created before it was registered", "cancels all other charges over the same assets", "usually does not defeat rights others gained in the meantime"],
       answer: 2,
       wrong: { 0: "Late registration does not give priority over earlier charges.", 1: "It has no effect on other valid charges." },
       why: "The court may extend the time for registration, but usually without prejudice to rights acquired by others over the assets before the charge is actually registered.",
@@ -1233,7 +1233,7 @@
       options: [
         "To see which assets are already charged",
         "To judge where its own charge would rank",
-        "To find out the names of the company's ordinary shareholders",
+        "To learn who its shareholders are",
         "To judge how much security is left for a new loan"
       ],
       answer: 2,
@@ -1255,7 +1255,7 @@
       stem: "Rivington Ltd has repaid in full a bank loan that was secured by a registered charge over its offices.\nWhat should happen to the public record?",
       options: [
         "The charge must stay on the register as active for ever",
-        "A statement can be filed so the register shows the charge is satisfied",
+        "A statement of satisfaction can be filed",
         "The bank must register a new charge over other assets",
         "The court must order the charge to be removed"
       ],
@@ -1267,7 +1267,7 @@
     {
       id: "e2f-13", o: "e2f", type: "mc", marks: 1, diff: 1,
       stem: "Who keeps the public register of company charges?",
-      options: ["The registrar of companies", "The company's auditor", "The lender"],
+      options: ["The registrar of companies", "The company's external auditor", "The lender"],
       answer: 0,
       wrong: { 1: "The auditor reports on the accounts; it keeps no public register.", 2: "Lenders keep their own records, not the public register." },
       why: "The registrar of companies records charges on each company's public file and issues a certificate of registration.",
@@ -1322,7 +1322,7 @@
           options: [
             "It is an unsecured creditor for its debt",
             "It ranks first over the lorries",
-            "Its debt is cancelled"
+            "Its debt is cancelled by the failure to register"
           ],
           answer: 0,
           wrong: { 1: "An unregistered charge is void against the liquidator.", 2: "The debt survives; only the security is lost." },

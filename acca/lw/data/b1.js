@@ -295,12 +295,12 @@
       id: "b1a-03", o: "b1a", type: "mc", marks: 1, diff: 1,
       stem: "A seller with its only place of business in Contracting State A sells machine parts to a buyer whose only place of business is in Contracting State B. Does the CISG apply?",
       options: [
-        "No, unless both firms share one nationality",
         "Yes, as both states are Contracting States",
+        "No, unless both firms share one nationality",
         "No, because only states can be parties to it"
       ],
-      answer: 1,
-      wrong: { 0: "Nationality is ignored.", 2: "States join the Convention, but it governs contracts between private parties." },
+      answer: 0,
+      wrong: { 1: "Nationality is ignored.", 2: "States join the Convention, but it governs contracts between private parties." },
       why: "Places of business in different Contracting States bring a sale of goods within the CISG.",
       rev: []
     },
@@ -405,12 +405,12 @@
       stem: "Which of the following sales is NOT excluded from the CISG?",
       options: [
         "A sale of a hovercraft",
-        "A sale of currency (money)",
         "A sale of raw cotton to a mill",
+        "A sale of currency (money)",
         "A sale ordered by law on execution"
       ],
-      answer: 2,
-      wrong: { 0: "Ships, vessels, hovercraft and aircraft are excluded.", 1: "Money is excluded.", 3: "Sales on execution or otherwise by authority of law are excluded." },
+      answer: 1,
+      wrong: { 0: "Ships, vessels, hovercraft and aircraft are excluded.", 2: "Money is excluded.", 3: "Sales on execution or otherwise by authority of law are excluded." },
       why: "Raw cotton sold to a mill is an ordinary commercial sale of goods, so the CISG can apply.",
       rev: []
     },
@@ -473,12 +473,12 @@
       id: "b1b-03", o: "b1b", type: "mc", marks: 1, diff: 2,
       stem: "A question about a matter the CISG governs is not expressly settled in it. How is it decided first?",
       options: [
-        "By the national law of the court hearing it",
         "By the Convention's general principles",
+        "By the national law of the court hearing it",
         "By whichever rule the seller prefers"
       ],
-      answer: 1,
-      wrong: { 0: "National law is used only if no general principle settles the question, and then the law chosen by private international law.", 2: "Neither party chooses the gap-filling rule." },
+      answer: 0,
+      wrong: { 1: "National law is used only if no general principle settles the question, and then the law chosen by private international law.", 2: "Neither party chooses the gap-filling rule." },
       why: "Gaps in matters the CISG governs are filled by its general principles; only failing those does the applicable national law step in.",
       rev: []
     },
@@ -653,9 +653,9 @@
     {
       id: "b1c-03", o: "b1c", type: "mc", marks: 1, diff: 2,
       stem: "A CISG proposal is sufficiently definite if it indicates the goods and fixes, or provides a way to determine, the ________.\nWhich words correctly complete this sentence?",
-      options: ["delivery date and place", "quantity and price", "method of payment"],
-      answer: 1,
-      wrong: { 0: "Delivery terms can be filled in by the CISG's own rules; they are not required.", 2: "Payment method is not part of the definiteness test." },
+      options: ["quantity and price", "delivery date and place", "method of payment"],
+      answer: 0,
+      wrong: { 1: "Delivery terms can be filled in by the CISG's own rules; they are not required.", 2: "Payment method is not part of the definiteness test." },
       why: "An offer is sufficiently definite if it indicates the goods and expressly or impliedly fixes or makes provision for determining the quantity and the price.",
       rev: []
     },
@@ -706,13 +706,13 @@
       id: "b1c-08", o: "b1c", type: "mc", marks: 2, diff: 2,
       stem: "On Monday, Marisol Duarte posts a written offer to a buyer abroad. On Tuesday she emails the buyer to withdraw it; the email arrives the same day. The letter arrives on Thursday.\nWhat is the position under the CISG?",
       options: [
-        "Still open until the buyer replies",
-        "Open: only revocation is possible",
         "Withdrawn: the email arrived first",
+        "Open: only revocation is possible",
+        "Still open until the buyer replies",
         "Void: email cannot cancel a letter"
       ],
-      answer: 2,
-      wrong: { 0: "The offer never took effect, so there is nothing for the buyer to reply to.", 1: "Before an offer arrives, it can be withdrawn; revocation concerns offers already effective.", 3: "Any means of communication may be used to withdraw an offer." },
+      answer: 0,
+      wrong: { 1: "Before an offer arrives, it can be withdrawn; revocation concerns offers already effective.", 2: "The offer never took effect, so there is nothing for the buyer to reply to.", 3: "Any means of communication may be used to withdraw an offer." },
       why: "An offer may be withdrawn if the withdrawal reaches the offeree before or at the same time as the offer.",
       rev: []
     },
@@ -865,9 +865,9 @@
     {
       id: "b1d-07", o: "b1d", type: "mc", marks: 1, diff: 3,
       stem: "An offer allows the buyer to accept by paying the price, without giving notice. When does the acceptance take effect under the CISG?",
-      options: ["When the offeror learns of it", "When the payment is made", "When the goods arrive"],
-      answer: 1,
-      wrong: { 0: "Where acceptance by an act without notice is allowed, the offeror need not learn of it first.", 2: "Arrival of the goods is later performance." },
+      options: ["When the payment is made", "When the offeror learns of it", "When the goods arrive"],
+      answer: 0,
+      wrong: { 1: "Where acceptance by an act without notice is allowed, the offeror need not learn of it first.", 2: "Arrival of the goods is later performance." },
       why: "Where the offer, practices or usage let the offeree accept by an act without notice, acceptance takes effect when the act is performed, within the time allowed.",
       rev: []
     },
@@ -941,13 +941,13 @@
       id: "b1d-13", o: "b1d", type: "mc", marks: 2, diff: 2,
       stem: "Oyelaran Ltd's offer said acceptance must reach it by 1 June. The buyer's acceptance, posted late, arrives on 4 June. That day Oyelaran telephones the buyer to say it treats the acceptance as effective.\nWhat is the position under the CISG?",
       options: [
-        "No contract: the acceptance was late",
-        "A contract only if the buyer confirms in writing",
         "A contract is formed",
+        "A contract only if the buyer confirms in writing",
+        "No contract: the acceptance was late",
         "A new offer that the buyer must accept"
       ],
-      answer: 2,
-      wrong: { 0: "A late acceptance can still work if the offeror promptly treats it as effective.", 1: "No written confirmation is required.", 3: "The late acceptance itself becomes effective; no new offer is needed." },
+      answer: 0,
+      wrong: { 1: "No written confirmation is required.", 2: "A late acceptance can still work if the offeror promptly treats it as effective.", 3: "The late acceptance itself becomes effective; no new offer is needed." },
       why: "A late acceptance is effective if the offeror without delay informs the offeree orally, or by notice, that it treats it as effective.",
       rev: []
     },
@@ -1022,9 +1022,9 @@
     {
       id: "b1e-06", o: "b1e", type: "mc", marks: 1, diff: 1,
       stem: "Under FOB, risk passes to the buyer when the goods are ________ at the named port of shipment.\nWhich words correctly complete this sentence?",
-      options: ["handed to the first carrier", "on board the vessel", "placed alongside the ship"],
-      answer: 1,
-      wrong: { 0: "Handover to the first carrier is the delivery point under CPT and CIP.", 2: "Alongside the ship is the delivery point under FAS." },
+      options: ["on board the vessel", "handed to the first carrier", "placed alongside the ship"],
+      answer: 0,
+      wrong: { 1: "Handover to the first carrier is the delivery point under CPT and CIP.", 2: "Alongside the ship is the delivery point under FAS." },
       why: "Free On Board: the seller delivers, and risk passes, when the goods are on board the vessel the buyer nominated.",
       rev: []
     },
@@ -1103,12 +1103,12 @@
       stem: "Brennan Tools sells drills 'FCA Brennan's factory, Incoterms 2020'. The buyer's nominated carrier collects the goods from the factory.\nWhich statement is correct?",
       options: [
         "The buyer loads the goods and clears them for export",
-        "Brennan pays main carriage to the buyer's country",
         "Brennan loads the goods and clears them for export",
+        "Brennan pays main carriage to the buyer's country",
         "Brennan must insure the goods in transit"
       ],
-      answer: 2,
-      wrong: { 0: "Where delivery is at the seller's premises under FCA, the seller loads and clears for export.", 1: "Under FCA the buyer arranges and pays main carriage.", 3: "FCA imposes no duty on the seller to insure." },
+      answer: 1,
+      wrong: { 0: "Where delivery is at the seller's premises under FCA, the seller loads and clears for export.", 2: "Under FCA the buyer arranges and pays main carriage.", 3: "FCA imposes no duty on the seller to insure." },
       why: "Under FCA at the seller's premises, delivery is made when the goods are loaded on the buyer's carrier's vehicle; the seller also clears them for export.",
       rev: []
     },

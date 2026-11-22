@@ -12,7 +12,7 @@
         { h: "Three offences", t: "An insider commits an offence by **dealing** in the securities, by **encouraging** another person to deal (whether or not they then deal), or by **disclosing** the information other than in the proper course of their job." },
         { h: "Knowledge needed", t: "The person must **know** that the information is inside information and that it came from an inside source. A vague rumour from a stranger differs from a tip from the finance director." },
         { h: "Defences", t: "An insider has a defence if they **did not expect to profit** because of the information, **believed on reasonable grounds** it had been made public widely enough, or **would have dealt anyway** without it." },
-        { h: "Individuals, not companies", t: "The crime of insider dealing is committed by **individuals**. A company that misuses information is caught instead by the civil **market abuse** regime." },
+        { h: "Selling counts too", t: "**Dealing** means **buying or selling**. An insider who sells to **avoid a loss** deals just as much as one who buys to make a profit." },
         { h: "Penalties", t: "As a crime, insider dealing is punished by **fines, imprisonment or both**, after proof **beyond reasonable doubt**." }
       ],
       visual: {
@@ -22,7 +22,7 @@
           { h: "An insider?", t: "Knows it is inside information from an inside source" },
           { h: "One of three acts?", t: "Deals, encourages another to deal, or discloses it" },
           { h: "Any defence?", t: "No profit expected, believed public, or would have dealt anyway" },
-          { h: "Offence", t: "A crime by an individual: fine, prison or both" }
+          { h: "Offence", t: "A crime: fine, prison or both" }
         ]
       },
       terms: [
@@ -48,7 +48,7 @@
         { wrong: "Only dealing itself is a crime.", right: "Encouraging another to deal and disclosing the information are offences too." },
         { wrong: "Only directors can be insiders.", right: "Employees, shareholders, professional advisers and those they tip off can all be insiders." },
         { wrong: "Encouraging is an offence only if the other person deals.", right: "The offence is complete when the encouragement is given, whether or not any dealing follows." },
-        { wrong: "A company can commit the crime of insider dealing.", right: "The crime is committed by individuals; companies are caught by the civil market abuse rules." }
+        { wrong: "Selling to avoid a loss is not dealing.", right: "Selling is dealing just as buying is; avoiding a loss is a benefit too." }
       ],
       check: {
         q: "Which of these is information that has already been announced to the market?",
@@ -75,7 +75,6 @@
         cols: ["Insider dealing", "Market abuse"],
         rows: [
           { h: "Kind of law", cells: ["Criminal", "Mainly civil and regulatory"] },
-          { h: "Who", cells: ["Individuals only", "Any person, companies included"] },
           { h: "Proof", cells: ["Beyond reasonable doubt", "Balance of probabilities"] },
           { h: "Mental element", cells: ["Knowledge must be shown", "Effect on the market is enough"] },
           { h: "Sanctions", cells: ["Fine, prison or both", "Fines, censure, injunction, restitution"] }
@@ -230,7 +229,7 @@
         { h: "What CDD is", t: "**Customer due diligence (CDD)** means **identifying** the customer and **verifying** that identity from reliable, independent documents or data, identifying the **beneficial owner**, and understanding the **purpose and nature** of the relationship." },
         { h: "When it is done", t: "CDD is done when a **business relationship** starts, for an **occasional transaction** above a set amount, whenever money laundering is **suspected**, and when the firm **doubts** identity information it already holds." },
         { h: "Ongoing monitoring", t: "CDD does not stop at the start: the firm **monitors** the relationship, checks that transactions fit what it knows of the customer, and keeps the information **up to date**." },
-        { h: "Simplified and enhanced", t: "**Simplified** due diligence may be used where the risk is shown to be **low**. **Enhanced** due diligence is needed where it is **high**: politically exposed persons, high-risk countries, and complex or unusually large transactions with no clear purpose." },
+        { h: "Simplified and enhanced", t: "**Simplified** due diligence may be used where the risk is shown to be **low**. **Enhanced** due diligence is needed where it is **high**: politically exposed persons and their family members and close associates, high-risk countries, and complex or unusually large transactions with no clear purpose." },
         { h: "If CDD fails", t: "A firm that **cannot complete** CDD must **not** start the relationship or carry out the transaction, must **end** an existing relationship, and must consider whether to make a **suspicion report**." },
         { h: "Relying on others", t: "A firm may **rely on another regulated firm** to carry out CDD, but it stays **responsible** for any failure. It must obtain the information at once and be able to get copies of the evidence **without delay**." },
         { h: "Record keeping", t: "CDD evidence and the records of transactions are kept for **at least five years** after the relationship ends or the occasional transaction is completed, so that the authorities can follow the trail." },
@@ -251,7 +250,7 @@
         { t: "Beneficial owner", d: "The individual who ultimately owns or controls a customer, or on whose behalf a transaction is carried out." },
         { t: "Enhanced due diligence", d: "Extra checks applied to customers or transactions that present a higher risk of money laundering." },
         { t: "Simplified due diligence", d: "Lighter checks allowed where a customer or product is shown to present a low risk." },
-        { t: "Politically exposed person", d: "A person who holds or has held a prominent public office, or a close family member or associate of such a person." },
+        { t: "Politically exposed person", d: "A person who holds or has held a prominent public function. Their family members and close associates are not PEPs themselves but receive the same enhanced checks." },
         { t: "Reliance", d: "Using CDD carried out by another regulated firm, while staying responsible for it." }
       ],
       example: {
@@ -344,8 +343,8 @@
         { h: "Winding up", t: "In a winding up, officers commit offences by **concealing or removing** company property, **destroying or falsifying** books, making **false statements** to the liquidator, or hiding assets in **anticipation** of the winding up." },
         { h: "Evasion and avoidance", t: "**Tax evasion** is illegal: hiding income or giving false information so as **not to pay tax that is due**. **Tax avoidance** uses the law to reduce tax and is not a crime, though it may be challenged." },
         { h: "Failing to prevent tax evasion", t: "A **relevant body** commits an offence when a person **associated** with it (an employee, agent or other service provider), acting in that role, **criminally facilitates** another's tax evasion and the body failed to prevent it." },
-        { h: "Failing to prevent fraud", t: "A relevant body also commits an offence when an associated person commits **fraud intending to benefit** the body or its clients. It does not apply where the **body itself** is the intended victim." },
-        { h: "To whom it applies", t: "These failure-to-prevent offences apply to **relevant bodies**: **companies and partnerships**. They do not apply to individuals, who are liable for their own fraud or evasion." },
+        { h: "Failing to prevent fraud", t: "A relevant body also commits an offence when an associated person commits **fraud intending to benefit** the body or its clients. Fraud aimed **against** the body itself is therefore not what this offence targets." },
+        { h: "To whom it applies", t: "These failure-to-prevent offences apply to **relevant bodies**, meaning organisations: **companies and partnerships**. They do not apply to individuals, who are liable for their own fraud or evasion." },
         { h: "The defence", t: "The body has a defence if it had **reasonable prevention procedures** in place, or if it was not reasonable to expect any. It need not have known of the offence to be liable." }
       ],
       visual: {
@@ -479,7 +478,7 @@
       stem: "A person who knowingly receives inside information from a company's director is a ________ insider.\nWhich word(s) correctly complete this sentence?",
       options: ["secondary", "corporate", "primary"],
       answer: 0,
-      wrong: { 1: "There is no category of corporate insider; the crime is committed by individuals.", 2: "Primary insiders get the information through their own link with the issuer, as director, employee, shareholder or adviser." },
+      wrong: { 1: "Insiders are classed as primary or secondary; there is no category of corporate insider.", 2: "Primary insiders get the information through their own link with the issuer, as director, employee, shareholder or adviser." },
       why: "A secondary insider is a person whose direct or indirect source of inside information is a primary insider, such as a director.",
       rev: []
     },
@@ -498,17 +497,17 @@
     },
     {
       id: "h1a-06", o: "h1a", type: "mc", marks: 1, diff: 2,
-      stem: "The criminal offence of insider dealing can be committed by a company.\nIs this statement true or false?",
+      stem: "Emrys Talbot overhears a stranger in a café say that a listed company might be taken over one day. He has no idea where the rumour came from, but he buys some of its shares.\nEmrys is an insider. Is this statement true or false?",
       options: ["True", "False"],
       answer: 1,
-      wrong: { 0: "The crime is committed by individuals; companies are dealt with under the civil market abuse regime." },
-      why: "Insider dealing as a crime is aimed at individuals. A company that misuses inside information falls within the civil market abuse rules instead.",
+      wrong: { 0: "A vague rumour is not specific or precise, and Emrys does not know that it came from an inside source." },
+      why: "An insider must have inside information, specific or precise and unpublished, knowing that it is inside information from an inside source. A vague rumour from an unknown stranger meets neither test.",
       rev: []
     },
     {
       id: "h1a-07", o: "h1a", type: "mc", marks: 1, diff: 2,
       stem: "Which of the following is a defence to a charge of insider dealing?",
-      options: ["The insider made only a small profit", "The insider gave the profit back later", "The insider would have dealt in the same way without the information"],
+      options: ["The insider made only a small profit from the deal", "The insider gave the profit back later", "The insider would have dealt the same way anyway"],
       answer: 2,
       wrong: { 0: "There is no minimum profit; the size of the gain is no defence.", 1: "Returning the profit afterwards does not undo an offence already committed." },
       why: "An insider has a defence if they would have done what they did even without the information, for example selling to meet a debt fixed before they learned the news.",
@@ -631,7 +630,7 @@
       options: ["True", "False"],
       answer: 0,
       wrong: { 1: "Market abuse can be committed by any person, companies included." },
-      why: "Unlike the crime of insider dealing, which is aimed at individuals, the market abuse regime applies to any person, including companies.",
+      why: "The market abuse regime applies to any person, so companies can be liable as well as individuals.",
       rev: []
     },
     {
@@ -735,12 +734,12 @@
       stem: "Corriemuir Investments Ltd buys large numbers of shares in Drysdale plc in the last minutes of trading on the day a fund it manages is valued, so that Drysdale's closing price is pushed up artificially.\nWhich statement is correct?",
       options: [
         "This is lawful, as the shares were genuinely bought",
-        "This is insider dealing, a crime committed by Corriemuir",
+        "This is insider dealing, a crime by Corriemuir",
         "This is unlawful disclosure of inside information",
-        "This is market manipulation, and the regulator can penalise Corriemuir"
+        "This is market manipulation, which can be penalised"
       ],
       answer: 3,
-      wrong: { 0: "Genuine trades are still manipulation if they secure a price at an artificial level.", 1: "No inside information is used, and the crime of insider dealing is committed by individuals.", 2: "Nothing is disclosed to anyone." },
+      wrong: { 0: "Genuine trades are still manipulation if they secure a price at an artificial level.", 1: "No inside information is used, so this is not insider dealing.", 2: "Nothing is disclosed to anyone." },
       why: "Trading to fix a price at an artificial level is market manipulation. The market abuse regime reaches companies, so the regulator can penalise Corriemuir.",
       rev: []
     },
@@ -764,11 +763,11 @@
       options: [
         "can be committed only by individuals",
         "must be proved beyond reasonable doubt",
-        "is judged by its effect, without proof of intent",
+        "can be shown without proof of intent",
         "applies only to the directors of the issuer"
       ],
       answer: 2,
-      wrong: { 0: "Market abuse reaches companies too; it is the crime that is limited to individuals.", 1: "That is the criminal standard; market abuse is civil.", 3: "Any person can commit market abuse." },
+      wrong: { 0: "Market abuse can be committed by any person, companies included.", 1: "That is the criminal standard; market abuse is civil.", 3: "Any person can commit market abuse." },
       why: "Market abuse is a civil regime judged on the effect of behaviour on the market, on the balance of probabilities, and it applies to any person, including companies.",
       rev: []
     },
@@ -1087,7 +1086,7 @@
         "The manager is right, as the client is valuable",
         "Esme should warn the client so it can explain",
         "Nothing need be done until the client is convicted",
-        "The suspicion should reach the nominated officer, whatever the fees"
+        "The suspicion should go to the nominated officer"
       ],
       answer: 3,
       wrong: { 0: "Fee income never overrides the duty to report a suspicion.", 1: "Warning the client could be tipping off.", 2: "A report is based on suspicion; no conviction is needed." },
@@ -1259,14 +1258,14 @@
       id: "h1e-12", o: "h1e", type: "mc", marks: 2, diff: 2,
       stem: "Gwendolyn Saye, a partner at Ravelston LLP, is asked to act for the wife of a defence minister in another country, who wants to buy a large house.\nWhat level of due diligence should Ravelston apply?",
       options: [
-        "Simplified, as she is not the minister herself",
-        "Standard only, as buying property is common",
+        "Simplified, as she holds no public office herself",
+        "Standard only, as buying a house is an ordinary purchase",
         "None, as property purchases are exempt",
-        "Enhanced, as she is a politically exposed person"
+        "Enhanced, as she is a PEP's family member"
       ],
       answer: 3,
-      wrong: { 0: "Close family members of a person in prominent public office are treated as politically exposed persons.", 1: "Her status raises the risk above standard.", 2: "Property purchases are not exempt; they are a common way to integrate laundered funds." },
-      why: "Politically exposed persons include those in prominent public office and their close family members and associates. They call for enhanced due diligence, such as checking the source of funds.",
+      wrong: { 0: "Family members of a politically exposed person receive the same enhanced checks as the person.", 1: "Her status raises the risk above standard.", 2: "Property purchases are not exempt; they are a common way to integrate laundered funds." },
+      why: "The minister is a politically exposed person (PEP). His wife is not a PEP herself, but a PEP's family members and close associates call for enhanced due diligence too, such as checking the source of funds.",
       rev: []
     },
     {
@@ -1372,7 +1371,7 @@
     {
       id: "h1f-07", o: "h1f", type: "mc", marks: 1, diff: 2,
       stem: "Which of the following is most likely to be a bribe?",
-      options: ["A modest working lunch with a client", "A costly holiday for a buyer just before a contract is awarded", "A company calendar sent to every customer"],
+      options: ["A modest working lunch with a client to discuss an order", "A luxury holiday for a buyer days before an award", "A company calendar sent to every customer at New Year"],
       answer: 1,
       wrong: { 0: "Reasonable, proportionate hospitality is normal business.", 2: "A small gift sent to all customers is not aimed at any decision." },
       why: "A lavish benefit given to a decision-maker just before a decision is likely to be meant to influence it improperly.",
@@ -1384,7 +1383,7 @@
       options: [
         "Only Leopold can be liable, as the board knew nothing",
         "Sutherfield is liable only if it paid the money itself",
-        "Leopold bribes a foreign official, and Sutherfield may be liable for failing to prevent it",
+        "Leopold bribes a foreign official; Sutherfield may be liable",
         "No offence is committed, as the official works for another state"
       ],
       answer: 2,
@@ -1434,8 +1433,8 @@
       id: "h1f-12", o: "h1f", type: "mc", marks: 2, diff: 2,
       stem: "Clementine Ashworth, a buyer for Morvane Hotels Ltd, tells a linen supplier she will choose its tender if it pays her daughter's school fees. The supplier refuses.\nWhich statement is correct?",
       options: [
-        "Clementine commits the offence of taking a bribe by requesting it",
-        "Clementine commits no offence, as nothing was paid",
+        "Clementine commits an offence by requesting a bribe",
+        "Clementine commits no offence, as nothing was ever paid",
         "Only the supplier could ever commit an offence here",
         "Morvane is liable for failing to prevent bribery"
       ],
@@ -1506,11 +1505,11 @@
     },
     {
       id: "h1g-03", o: "h1g", type: "mc", marks: 1, diff: 2,
-      stem: "The offence of failing to prevent the facilitation of tax evasion can be committed by a sole trader.\nIs this statement true or false?",
+      stem: "The corporate offence of failing to prevent the facilitation of tax evasion applies to relevant bodies. A sole trader is a relevant body.\nIs this statement true or false?",
       options: ["True", "False"],
       answer: 1,
-      wrong: { 0: "The offence applies to relevant bodies, companies and partnerships, not to individuals." },
-      why: "Failure-to-prevent offences apply to relevant bodies: companies and partnerships. An individual who helps evade tax is liable for their own offence.",
+      wrong: { 0: "A relevant body is an organisation, such as a company or partnership; a sole trader is an individual." },
+      why: "Relevant bodies are organisations: companies and partnerships. A sole trader is an individual, who is liable for their own offence if they help another evade tax.",
       rev: []
     },
     {
@@ -1573,12 +1572,12 @@
       rows: [
         "Tax avoidance is a criminal offence",
         "A relevant body can be liable without knowing of the facilitation",
-        "The failure-to-prevent fraud offence does not apply where the body itself is the intended victim",
-        "Partnerships fall outside the failure-to-prevent offences"
+        "A relevant body has a defence if it had reasonable prevention procedures",
+        "A relevant body is liable only if its directors approved the offence"
       ],
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
-      why: "Avoidance is lawful. The body needs no knowledge to be liable. The fraud offence covers fraud meant to benefit the body or its clients, not fraud against it. Partnerships are relevant bodies.",
+      why: "Avoidance is lawful. The body needs no knowledge to be liable, and so no approval by its directors either. Its defence is to show reasonable prevention procedures.",
       rev: []
     },
     {
@@ -1607,16 +1606,16 @@
     },
     {
       id: "h1g-12", o: "h1g", type: "mc", marks: 2, diff: 2,
-      stem: "Raffaella Quint, a sales manager at Dunmore Solar plc, a large company, knowingly tells customers that its panels qualify for a government grant when they do not, to boost Dunmore's sales. Dunmore has no anti-fraud procedures.\nWhich statement is correct?",
+      stem: "Raffaella Quint, a sales manager at Dunmore Solar plc, knowingly tells customers that its panels qualify for a government grant when they do not, to boost Dunmore's sales. Dunmore has no anti-fraud procedures. Assume that the offence of failing to prevent fraud applies to Dunmore.\nWhich statement is correct?",
       options: [
         "Only Raffaella can be liable, as Dunmore did not authorise her",
-        "Dunmore is not liable, as it is the victim",
+        "Dunmore is not liable, as its directors did not know",
         "No offence is committed, as the customers chose to buy",
-        "Dunmore may be liable for failing to prevent fraud meant to benefit it"
+        "Dunmore may be liable for failing to prevent the fraud"
       ],
       answer: 3,
-      wrong: { 0: "The corporate offence needs no authorisation by the company.", 1: "The fraud was meant to benefit Dunmore, not to harm it.", 2: "Customers who buy because of a false statement are deceived; their choice is no defence." },
-      why: "Raffaella commits fraud by false representation, intending to benefit Dunmore. With no reasonable procedures, Dunmore may be liable for failing to prevent fraud.",
+      wrong: { 0: "The corporate offence needs no authorisation by the company.", 1: "The corporate offence needs no knowledge by the directors.", 2: "Customers who buy because of a false statement are deceived; their choice is no defence." },
+      why: "Raffaella, an associated person, commits fraud by a false representation intended to benefit Dunmore. With no reasonable prevention procedures, Dunmore has no defence and may be liable for failing to prevent it.",
       rev: []
     },
     {
@@ -1637,10 +1636,10 @@
       id: "h1g-14", o: "h1g", type: "mc", marks: 2, diff: 3,
       stem: "The offences of failing to prevent the facilitation of tax evasion and failing to prevent fraud make a relevant body liable ________.\nWhich word(s) correctly complete this sentence?",
       options: [
-        "only if a director knew of the offence",
-        "only for offences its directors commit",
-        "only if the body itself evaded tax",
-        "even without knowledge, unless it had reasonable procedures"
+        "only if one of its directors knew of the offence",
+        "only for offences that its own directors commit",
+        "only if the body itself evaded the tax that was due",
+        "without knowing, unless it had reasonable procedures"
       ],
       answer: 3,
       wrong: { 0: "No knowledge is needed by anyone in the body other than the associate.", 1: "They cover offences by any associated person, employees and agents included.", 2: "The body is liable for failing to prevent another's evasion, not for its own." },
@@ -1735,7 +1734,7 @@
         "This is wrongful trading only, as she was careless",
         "There is no liability, as the company is a separate person",
         "This is wrongful trading, which is a crime",
-        "This is fraudulent trading, with civil and criminal liability"
+        "This is fraudulent trading, both civil and criminal"
       ],
       answer: 3,
       wrong: { 0: "Taking money for work she knew would never be done is dishonest, not careless.", 1: "Separate personality does not protect those knowingly party to fraudulent trading.", 2: "Wrongful trading is civil only." },
@@ -1767,12 +1766,12 @@
     },
     {
       id: "h1h-11", o: "h1h", type: "mr", marks: 2, diff: 2,
-      stem: "Which TWO must be shown for a director to be liable for wrongful trading?",
+      stem: "Which TWO must a liquidator show to obtain a wrongful trading order against a director?",
       options: [
         "The company has gone into insolvent liquidation",
         "The director intended to defraud creditors",
         "The director personally guaranteed the company's debts",
-        "Before then, the director knew or ought to have concluded it could not reasonably be avoided",
+        "Earlier, the director knew or ought to have concluded it was unavoidable",
         "The shareholders voted to carry on trading"
       ],
       answer: [0, 3],
@@ -1787,7 +1786,7 @@
         "They are not liable, as they acted honestly",
         "They are liable for fraudulent trading, as the debts grew",
         "They are liable only to creditors who sue them personally",
-        "They may be liable for wrongful trading, as they did not minimise creditors' loss"
+        "They may be liable for wrongful trading"
       ],
       answer: 3,
       wrong: { 0: "Honesty is no defence to wrongful trading.", 1: "Nothing shows intent to defraud, which fraudulent trading needs.", 2: "The claim is brought by the liquidator for the company's assets, not by single creditors." },
@@ -1812,10 +1811,10 @@
       id: "h1h-14", o: "h1h", type: "mc", marks: 2, diff: 2,
       stem: "The defence to a claim for wrongful trading is that the director ________.\nWhich word(s) correctly complete this sentence?",
       options: [
-        "did not intend to defraud anyone",
-        "took every step to minimise the potential loss to creditors",
+        "did not intend to defraud any of the creditors",
+        "took every step to minimise creditors' loss",
         "was not paid a salary by the company",
-        "relied on the bank to stop lending if needed"
+        "relied on the bank to stop lending when needed"
       ],
       answer: 1,
       wrong: { 0: "Wrongful trading needs no intent to defraud, so its absence is no defence.", 2: "Unpaid directors owe the same duty.", 3: "Directors cannot pass their judgement to the bank." },
@@ -1840,20 +1839,20 @@
   mtq: [
     {
       id: "mtq-h1-01", area: "h", o: ["h1a", "h1c", "h1h"],
-      scenario: "Ingrid Vessey is finance director of Quarrington Medical plc, a listed company. In May she learns at a board meeting that Quarrington will lose its main hospital contract; the news will be announced in two weeks. The next day she sells her own Quarrington shares and tells her brother, Rupert, why he should sell his, which he does. Quarrington then makes the announcement. Its results worsen, and by October the board accepts that the company cannot avoid insolvent liquidation, but it keeps ordering stock on credit in the hope of a rescue. Meanwhile a new customer, Alcott Trading, offers to pay for equipment in cash, well above the list price, and asks for the overpayment to be refunded to an account overseas.",
+      scenario: "Ingrid Vessey is finance director of Quarrington Medical plc, a listed company. In May she learns at a board meeting that Quarrington will lose its main hospital contract; the news will be announced in two weeks. The next day she sells her own Quarrington shares and tells her brother, Rupert, over dinner that the contract is lost; he sells his shares the next morning. Quarrington then makes the announcement. Its results worsen, and by October the board accepts that the company cannot avoid insolvent liquidation, but it keeps ordering stock on credit in the hope of a rescue. Meanwhile a new customer, Alcott Trading, offers to pay for equipment in cash, well above the list price, and asks for the overpayment to be refunded to an account overseas.",
       items: [
         {
           id: "mtq-h1-01-1", type: "match", marks: 2, diff: 2,
           stem: "Match each act to the insider dealing offence, if any, that it shows.",
           rows: [
             "Ingrid selling her shares the day after the board meeting",
-            "Ingrid telling Rupert why he should sell",
+            "Ingrid telling Rupert that the contract is lost",
             "Rupert selling his shares",
             "Quarrington announcing the loss of the contract"
           ],
-          cols: ["Dealing", "Encouraging another to deal", "No offence"],
+          cols: ["Dealing", "Disclosing", "No offence"],
           answer: [0, 1, 0, 2],
-          why: "Ingrid is a primary insider who deals and encourages Rupert to deal. Rupert, knowingly tipped off by her, is a secondary insider who deals. Announcing the news is how inside information should be made public.",
+          why: "Ingrid, a primary insider, deals and discloses the news outside the proper course of her job. Rupert, knowing it came from her, is a secondary insider who deals. Announcing the news is how inside information should be made public.",
           rev: []
         },
         {
@@ -1875,9 +1874,9 @@
           id: "mtq-h1-01-3", type: "mc", marks: 2, diff: 2,
           stem: "Which is the correct response to Alcott Trading's offer?",
           options: [
-            "Accept it, as cash is lawful payment",
-            "Treat it as a bribe, as the price is above list",
-            "Report the suspicion to the nominated officer and do not alert Alcott",
+            "Accept it, as cash is a lawful means of payment",
+            "Treat it as a bribe, as the price offered is above list",
+            "Report it to the nominated officer; do not alert Alcott",
             "Ask Alcott whether the money is criminal before deciding"
           ],
           answer: 2,
