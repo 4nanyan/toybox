@@ -15,7 +15,8 @@
   const PAPERS = [
     { id: 'bt', code: 'BT', name: 'Business and Technology', path: 'bt/' },
     { id: 'ma', code: 'MA', name: 'Management Accounting', path: 'ma/' },
-    { id: 'fa', code: 'FA', name: 'Financial Accounting', path: 'fa/' }
+    { id: 'fa', code: 'FA', name: 'Financial Accounting', path: 'fa/' },
+    { id: 'lw', code: 'LW', name: 'Corporate and Business Law', path: 'lw/' }
   ];
   const PAPER = (document.body && document.body.dataset.paper) || 'bt';
   // Review items of a paper: its parts' storage keys are acca-<paper>-<part>-v1

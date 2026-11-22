@@ -16,9 +16,10 @@ process.exit(total ? 1 : 0);
 
 function check(PAPER) {
 const U = PAPER.toUpperCase(), DATA = path.join(ROOT, PAPER, 'data');
-// The rules that differ between papers (FORMAT.md): BT is all words, with 1- and 2-mark questions and numbers only
-// in economics; MA is mostly calculation, every Section A question worth 2 marks, with tables and charts
-const MA = PAPER !== 'bt';
+// The rules that differ between papers (FORMAT.md): BT and LW are words, with 1- and 2-mark questions (and BT has
+// numbers only in economics); MA and FA are mostly calculation, every Section A question worth 2 marks, with tables
+// and charts
+const MA = !['bt', 'lw'].includes(PAPER);
 const ctx = { window: {} };
 vm.createContext(ctx);
 const run = f => vm.runInContext(fs.readFileSync(f, 'utf8'), ctx, { filename: f });
@@ -116,7 +117,8 @@ function checkQ(q, where, partId, inMtq) {
   } else err(where, `unknown type ${q.type}`);
   const live = Array.isArray(q.rev) && q.rev.includes('solve') && q.rev.includes('fact');
   if (!inMtq) {
-    if (!MA && q.type === 'num' && !/^a[45]/.test(q.o)) err(where, 'number entry only in economics (A4, A5): the exam has almost no calculations');
+    if (PAPER === 'bt' && q.type === 'num' && !/^a[45]/.test(q.o)) err(where, 'number entry only in economics (A4, A5): the exam has almost no calculations');
+    if (PAPER === 'lw' && q.type === 'num') err(where, 'no number entry: the law exam asks no calculations');
     stats.questions++; if (live) stats.live++;
     const bo = stats.byOutcome[q.o] = stats.byOutcome[q.o] || { all: 0, live: 0, m2: 0, types: {} };
     bo.all++; if (live) bo.live++; if (q.marks === 2) bo.m2++; bo.types[q.type] = 1;
@@ -202,7 +204,7 @@ for (const f of partFiles) {
       if (!checkQ(q, `${where}-${k + 1}`, id, true)) allLive = false; sum += q.marks || 0;
     });
     if (sum !== BT.meta.exam.mtqMarks) err(where, `items add up to ${sum}, not ${BT.meta.exam.mtqMarks}`);
-    if (!MA && !m.items.every(q => q.marks === 2)) warn(where, 'the exam builds a multi-task question from two 2-mark tasks');
+    if (PAPER === 'bt' && !m.items.every(q => q.marks === 2)) warn(where, 'the exam builds a multi-task question from two 2-mark tasks');
     stats.mtq++;
     if (allLive && Array.isArray(m.rev) && m.rev.includes('solve') && m.rev.includes('fact')) stats.mtqLive++;
   });
@@ -210,7 +212,7 @@ for (const f of partFiles) {
 
 // The exam's styles in each part: gap fill, True/False or Yes/No, statement pairs, a NOT/FALSE question; at most one
 // calculation per economics outcome
-for (const f of MA ? [] : partFiles) {
+for (const f of PAPER === 'bt' ? partFiles : []) {
   const id = f.replace('.js', ''), d = DATA_[id]; if (!d) continue;
   const qs = (d.questions || []).filter(q => !q.off && outcomes.has(q.o) && !outcomes.get(q.o).o.off);
   if (!qs.length) continue;
