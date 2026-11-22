@@ -642,7 +642,7 @@
     },
     {
       id: "d4b-06", o: "d4b", type: "match", marks: 1, diff: 2,
-      stem: "Match each case to the point it decided.",
+      stem: "Match each case to its ruling on contracts made before incorporation.",
       rows: ["Kelner v Baxter", "Phonogram v Lane"],
       cols: ["A company cannot ratify a contract made before it existed", "Signing for the future company does not exclude personal liability"],
       answer: [0, 1],

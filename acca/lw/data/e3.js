@@ -763,7 +763,7 @@
     },
     {
       id: "e3d-06", o: "e3d", type: "match", marks: 1, diff: 2,
-      stem: "Match each case to the point it decided.",
+      stem: "Match each case to what it decided about liability for unlawful dividends.",
       rows: ["Moxham v Grant", "Re Thomas Gerrard and Son"],
       cols: ["Directors may claim an indemnity from members who knew", "A negligent auditor may be liable for dividends paid as a result"],
       answer: [0, 1],
