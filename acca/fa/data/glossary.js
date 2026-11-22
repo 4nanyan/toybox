@@ -2,6 +2,7 @@
 // acca/tools/build_glossary.js from the terms of the lessons; definitions in plain English (FORMAT.md, "Glossary").
 // plain: 1 once a definition has been rewritten in plain English and reviewed. p: the part that first teaches it.
 // tap: 0 for an everyday word that is not marked in the text (it stays in the part's list of key terms).
+// kt, kd: the Korean term and a short Korean explanation, shown when the app's language is Korean.
 window.ACCA_FA_GLOSS = [
   {"t":"Financial reporting","d":"Turning the records of what a business buys, sells, pays and receives into financial statements that show people outside the business how it is doing.","p":"a1","plain":1,"kt":"재무보고","kd":"거래 기록을 재무제표로 만들어 외부에 기업의 상황을 알리는 것."},
   {"t":"Bookkeeping","d":"Writing down every day what the business buys, sells, pays and receives; the first step before financial statements can be made.","p":"a1","plain":1,"kt":"부기","kd":"매일의 매입·매출·지급·수취를 기록하는 일. 재무제표 작성의 첫 단계."},

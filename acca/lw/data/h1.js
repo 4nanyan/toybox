@@ -1187,7 +1187,7 @@
       answer: 1,
       wrong: { 0: "CDD is also needed on suspicion of laundering, on doubts about information held and for some occasional transactions, and the relationship is monitored throughout.", 2: "CDD applies to all customers; enhanced checks apply to high-risk ones." },
       why: "Under the Money Laundering Regulations 2017 (reg 27), CDD is done when a relationship starts, for occasional transactions above a set amount, whenever laundering is suspected, when the firm doubts identity information it holds, and at other times on a risk basis, with ongoing monitoring throughout.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "h1e-03", o: "h1e", type: "mc", marks: 1, diff: 1,

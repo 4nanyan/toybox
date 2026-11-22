@@ -2,6 +2,7 @@
 // acca/tools/build_glossary.js from the terms of the lessons; definitions in plain English (FORMAT.md, "Glossary").
 // plain: 1 once a definition has been rewritten in plain English and reviewed. p: the part that first teaches it.
 // tap: 0 for an everyday word that is not marked in the text (it stays in the part's list of key terms).
+// kt, kd: the Korean term and a short Korean explanation, shown when the app's language is Korean.
 window.ACCA_LW_GLOSS = [
   {"t":"Market economy","d":"A system where most things are owned by private people and firms, and prices come from what buyers want and sellers offer.","p":"a1","plain":1,"kt":"시장경제","kd":"대부분의 재산을 민간이 소유하고 수요와 공급으로 가격이 정해지는 체제."},
   {"t":"Command economy","d":"A system where the state owns most things and decides what is made and what it costs. Also called a planned economy.","p":"a1","plain":1,"kt":"계획경제(명령경제)","kd":"국가가 대부분을 소유하고 무엇을 얼마에 생산할지 정하는 체제."},

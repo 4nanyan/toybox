@@ -13,7 +13,7 @@ let fails = 0; const ok = (c, m) => { console.log((c ? 'ok   ' : 'FAIL ') + m); 
   ok((await page.locator('.mock-nav button').count()) === plan.n, 'every question in the strip');
   await page.evaluate(() => { const key = 'acca-' + document.body.dataset.paper + '-mock-v1', r = JSON.parse(localStorage.getItem(key)), D = window['ACCA_' + document.body.dataset.paper.toUpperCase() + '_DATA'], by = {};
     Object.values(D).forEach(d => { (d.questions || []).forEach(q => { by[q.id] = q; }); (d.mtq || []).forEach(m => { by[m.id] = m; }); });
-    const k = q => (q.type === 'num' ? String(q.answer.value) : q.answer);
+    const k = q => (q.type === 'num' ? String(q.answer.value) : q.type === 'fill' ? q.lines.map(l => (!l.gap ? null : l.gap.choose ? l.gap.answer : String(l.gap.value))) : q.answer);
     r.resps = r.items.map(it => (it.s === 'A' ? k(by[it.id]) : by[it.id].items.map(k))); localStorage.setItem(key, JSON.stringify(r)); });
   await page.reload(); await page.waitForSelector('.mock-nav');
   await page.locator('.mock-nav button').last().click(); page.once('dialog', d => d.accept()); await page.click('#end'); await page.waitForSelector('.res-card');

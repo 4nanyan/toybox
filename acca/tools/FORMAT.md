@@ -235,8 +235,8 @@ BT's shapes and marks apply (1- and 2-mark questions, the shape table above), wi
   UK statute and section where the exam does (Insolvency Act 1986 s.122, s.213 fraudulent trading, s.214 wrongful
   trading; the Company Directors Disqualification Act 1986; the Bribery Act 2010; the Money Laundering Regulations
   2017; the Economic Crime and Corporate Transparency Act 2023 and its failure-to-prevent-fraud offence), the
-  Registrar of Companies and the Secretary of State, and the exact figures the examiners test (a statutory demand of
-  £750 or more; 14 and 21 days' notice; ordinary, special and written resolutions and their majorities, votes cast
+  Registrar of Companies and the Secretary of State, and the exact figures the examiners test (a statutory demand for a debt of(
+  )more than £750; 14 and 21 days' notice; ordinary, special and written resolutions and their majorities, votes cast
   against votes entitled to be cast; 100% of members to re-register as unlimited; a compulsory winding-up starts at
   the petition). Law as it now stands; a contested point is not tested. Cases the guide names may be used (a case
   name and its point are facts); no case report, textbook or ACCA wording is copied.
