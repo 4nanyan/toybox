@@ -888,11 +888,340 @@
       stem: "Match each duty under the Model Law to the party that owes it.",
       rows: [
         "Issue a matching order to the next bank in time",
-        "Pay the receiving bank once it accepts the order",
+        "Pay its own bank for the first order once that bank accepts it",
         "Place the funds at the beneficiary's disposal"
       ],
-      cols: ["Sender", "Intermediary bank", "Beneficiary's bank"],
+      cols: ["Originator", "Intermediary bank", "Beneficiary's bank"],
       answer: [1, 0, 2],
-      why: "An intermediary, as a receiving bank, must pass on a matching order in time; a sender must pay for an accepted order; the beneficiary's bank must make the funds available to the beneficiary.",
+      why: "An intermediary, as a receiving bank, must pass on a matching order in time; the originator, as the first sender, must pay its bank for an accepted order; the beneficiary's bank must make the funds available to the beneficiary.",
+      rev: []
+    },
+    // c1d: international bills of exchange and promissory notes
+    {
+      id: "c1d-01", o: "c1d", type: "mc", marks: 1, diff: 1,
+      stem: "A promissory note is an unconditional ________ by the maker to pay a definite sum of money to the payee or to its order.\nWhich word correctly completes this sentence?",
+      options: ["order", "request", "promise"],
+      answer: 2,
+      wrong: { 0: "An unconditional order to pay is a bill of exchange, given by a drawer to a drawee.", 1: "A request is not binding; a note contains a firm promise." },
+      why: "A promissory note is the maker's own written, unconditional promise to pay; a bill of exchange is an order to someone else to pay.",
+      rev: []
+    },
+    {
+      id: "c1d-02", o: "c1d", type: "mc", marks: 1, diff: 1,
+      stem: "In a bill of exchange, the party that the bill orders to pay is the ________.\nWhich word correctly completes this sentence?",
+      options: ["drawer", "drawee", "payee"],
+      answer: 1,
+      wrong: { 0: "The drawer gives the order to pay.", 2: "The payee is the person who is to be paid." },
+      why: "The drawer orders the drawee to pay the payee. The drawee becomes liable only if it accepts the bill.",
+      rev: []
+    },
+    {
+      id: "c1d-03", o: "c1d", type: "mc", marks: 1, diff: 2,
+      stem: "True or false? The drawee of a bill of exchange is liable on the bill from the moment the bill is drawn on it.",
+      options: ["True", "False"],
+      answer: 1,
+      wrong: { 0: "A drawee is not bound by a bill until it accepts it." },
+      why: "Being named as drawee creates no liability on the bill. Only by signing to accept it does the drawee become the acceptor, liable to pay.",
+      rev: []
+    },
+    {
+      id: "c1d-04", o: "c1d", type: "mc", marks: 1, diff: 1,
+      stem: "An endorsement that consists only of the endorser's signature is ________.\nWhich word(s) correctly complete this sentence?",
+      options: ["an endorsement in blank", "a special endorsement", "an acceptance"],
+      answer: 0,
+      wrong: { 1: "A special endorsement names the endorsee.", 2: "Acceptance is the drawee's signature agreeing to pay a bill, not a transfer." },
+      why: "A signature alone on the back of an instrument is an endorsement in blank; the instrument can then pass by delivery alone.",
+      rev: []
+    },
+    {
+      id: "c1d-05", o: "c1d", type: "mr", marks: 1, diff: 1,
+      stem: "Which TWO are parties to a promissory note when it is made?",
+      options: ["The maker", "The drawee", "The payee"],
+      answer: [0, 2],
+      wrong: { 1: "There is no drawee on a note: the maker promises to pay itself." },
+      why: "A promissory note starts with two parties: the maker, who promises to pay, and the payee, who is to be paid.",
+      rev: []
+    },
+    {
+      id: "c1d-06", o: "c1d", type: "match", marks: 1, diff: 1,
+      stem: "Match each description to the instrument it describes.",
+      rows: ["An order by one party to another to pay", "A promise by one party to pay", "Signed first by a drawer"],
+      cols: ["Bill of exchange", "Promissory note"],
+      answer: [0, 1, 0],
+      why: "A bill of exchange is an order by the drawer to the drawee; a promissory note is the maker's own promise.",
+      rev: []
+    },
+    {
+      id: "c1d-07", o: "c1d", type: "mc", marks: 2, diff: 2,
+      stem: "Brask GmbH holds a note payable to 'Brask GmbH or order'. On the back Brask writes 'Pay Lorne Trading', signs it and hands the note to Lorne Trading. What is the effect?",
+      options: [
+        "An endorsement in blank, so anyone holding the note may now claim on it",
+        "An acceptance by Brask, making Brask the party primarily liable",
+        "A special endorsement and delivery, so Lorne Trading is now the holder",
+        "No effect, as a promissory note cannot be transferred"
+      ],
+      answer: 2,
+      wrong: { 0: "The endorsement names Lorne, so it is special, not in blank.", 1: "Acceptance is something a drawee does to a bill; Brask was the payee of a note.", 3: "A note payable to order passes by endorsement and delivery." },
+      why: "An endorsement naming the endorsee is a special endorsement. Together with delivery it transfers the note, and Lorne, as endorsee in possession, is the holder.",
+      rev: []
+    },
+    {
+      id: "c1d-08", o: "c1d", type: "mc", marks: 2, diff: 2,
+      stem: "Consider these statements about the UN Convention on International Bills of Exchange and International Promissory Notes.\n1. An instrument whose last endorsement is in blank may be transferred by delivery alone.\n2. The Convention applies to any bill drawn in one State and payable in another, whether or not the bill refers to the Convention.\nWhich of the statements is/are correct?",
+      options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      answer: 0,
+      wrong: { 1: "Statement 2 is wrong: the parties must choose the Convention by referring to it on the instrument.", 2: "Statement 2 is wrong: a bill that does not refer to the Convention is outside it.", 3: "Statement 1 is correct: a blank endorsement lets the instrument pass by delivery." },
+      why: "After an endorsement in blank, delivery alone transfers the instrument. The Convention applies only to an instrument whose heading and text refer to it.",
+      rev: []
+    },
+    {
+      id: "c1d-09", o: "c1d", type: "mr", marks: 2, diff: 2,
+      stem: "Which TWO of the following must a bill of exchange contain under the Convention?",
+      options: [
+        "A promise by the drawee to pay",
+        "An unconditional order to pay",
+        "The signature of the payee",
+        "A definite sum of money",
+        "A description of the goods supplied"
+      ],
+      answer: [1, 3],
+      wrong: { 0: "The drawee makes no promise until it accepts; the bill is the drawer's order.", 2: "The drawer signs the bill; the payee need not.", 4: "A bill is separate from the sale and need not describe any goods." },
+      why: "A bill of exchange is a written, unconditional order to pay a definite sum of money, dated and signed by the drawer.",
+      rev: []
+    },
+    {
+      id: "c1d-10", o: "c1d", type: "match", marks: 2, diff: 2,
+      stem: "Are the following statements about international bills and notes true or false?",
+      rows: [
+        "A bill may be payable on demand or at a definite time",
+        "A promissory note must be accepted by a drawee before the maker is liable",
+        "An instrument marked 'not negotiable' by its drawer may be transferred only for collection",
+        "An endorsement must be signed by the endorser"
+      ],
+      cols: ["True", "False"],
+      answer: [0, 1, 0, 0],
+      why: "Bills may be payable on demand or at a definite time. A note has no drawee; the maker is liable on its own promise. Words such as 'not negotiable' limit transfer to collection, and an endorsement must be signed.",
+      rev: []
+    },
+    {
+      id: "c1d-11", o: "c1d", type: "mc", marks: 2, diff: 3,
+      stem: "Which of the following is NOT a condition for the Convention to apply to an international bill of exchange?",
+      options: [
+        "The bill's heading and text refer to the Convention",
+        "The bill is approved by the central banks of both States",
+        "At least two of the listed places are shown, two of them in different States",
+        "The place where it was drawn or the place of payment is shown and is in a Contracting State"
+      ],
+      answer: 1,
+      wrong: { 0: "The parties choose the Convention by these words in the heading and the text.", 2: "This is what makes the bill international.", 3: "This links the bill to a State that is party to the Convention." },
+      why: "The Convention applies by the parties' choice on the face of the instrument. No approval by any authority is needed.",
+      rev: []
+    },
+    {
+      id: "c1d-12", o: "c1d", type: "mc", marks: 2, diff: 2,
+      stem: "Corrie Ltd, in one State, draws a bill on Halvard SA, in another, payable to Corrie's order. Halvard writes 'accepted' across the front and signs. What has Halvard become?",
+      options: ["The acceptor of the bill", "The payee of the bill", "The maker of the bill", "An endorser of the bill"],
+      answer: 0,
+      wrong: { 1: "Corrie, not Halvard, is to be paid.", 2: "A maker signs a promissory note; this is a bill.", 3: "An endorser transfers an instrument; Halvard has agreed to pay it." },
+      why: "A drawee who signs a bill to accept it becomes the acceptor and must pay the bill according to the terms of its acceptance.",
+      rev: []
+    },
+    {
+      id: "c1d-13", o: "c1d", type: "mc", marks: 2, diff: 1,
+      stem: "Consider these statements.\n1. A promissory note has three parties from the start: maker, drawee and payee.\n2. A bill of exchange is signed by the drawer and orders the drawee to pay.\nWhich of the statements is/are correct?",
+      options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      answer: 1,
+      wrong: { 0: "Statement 1 is wrong: a note has only a maker and a payee.", 2: "Statement 1 is wrong: there is no drawee on a note.", 3: "Statement 2 is correct: that is what a bill of exchange is." },
+      why: "A bill has three parties at the start (drawer, drawee, payee); a note has two (maker, payee), because the maker promises to pay itself.",
+      rev: []
+    },
+    {
+      id: "c1d-14", o: "c1d", type: "match", marks: 2, diff: 2,
+      stem: "Match each entry on an instrument to its effect.",
+      rows: [
+        "'Pay Odell Mills', with the endorser's signature",
+        "'Not negotiable', written by the drawer on the front",
+        "The endorser's signature alone on the back"
+      ],
+      cols: ["Endorsement in blank", "Special endorsement", "Bars transfer except for collection"],
+      answer: [1, 2, 0],
+      why: "Naming the endorsee makes a special endorsement; a bare signature is an endorsement in blank; words such as 'not negotiable' from the drawer limit transfer to collection.",
+      rev: []
+    },
+    // c1e: holders and liability on bills and notes
+    {
+      id: "c1e-01", o: "c1e", type: "mc", marks: 1, diff: 1,
+      stem: "Under the Convention, a person is not liable on an instrument unless that person has ________ it.\nWhich word(s) correctly complete this sentence?",
+      options: ["seen", "signed", "paid for"],
+      answer: 1,
+      wrong: { 0: "Seeing an instrument creates no liability.", 2: "Giving value for an instrument does not by itself make a person liable on it." },
+      why: "Liability on a bill or note comes from signing it, as drawer, maker, acceptor, endorser or guarantor.",
+      rev: []
+    },
+    {
+      id: "c1e-02", o: "c1e", type: "mc", marks: 1, diff: 2,
+      stem: "An endorser who writes '________' on an instrument excludes its liability to later holders if the instrument is dishonoured.\nWhich word(s) correctly complete this sentence?",
+      options: ["without recourse", "pay to bearer", "accepted"],
+      answer: 0,
+      wrong: { 1: "These words make the instrument payable to whoever holds it; they do not limit the endorser's liability.", 2: "'Accepted' is written by a drawee agreeing to pay a bill." },
+      why: "An endorser may exclude or limit its liability by an express stipulation such as 'without recourse'.",
+      rev: []
+    },
+    {
+      id: "c1e-03", o: "c1e", type: "mc", marks: 1, diff: 2,
+      stem: "True or false? Under the Convention, every holder is presumed to be a protected holder unless the contrary is proved.",
+      options: ["True", "False"],
+      answer: 0,
+      wrong: { 1: "The Convention does presume protected status; the party resisting payment must prove otherwise." },
+      why: "The presumption favours the holder: a party who says the holder is not protected must prove it.",
+      rev: []
+    },
+    {
+      id: "c1e-04", o: "c1e", type: "mc", marks: 1, diff: 1,
+      stem: "Who must pay a bill of exchange according to the terms of its acceptance?",
+      options: ["The payee", "The drawee who has not yet accepted", "The acceptor"],
+      answer: 2,
+      wrong: { 0: "The payee is the person to be paid, not the one who pays.", 1: "A drawee who has not accepted is not liable on the bill." },
+      why: "By accepting the bill the drawee becomes the acceptor and must pay it according to its acceptance.",
+      rev: []
+    },
+    {
+      id: "c1e-05", o: "c1e", type: "mr", marks: 1, diff: 2,
+      stem: "Which TWO parties must pay an instrument only if it is dishonoured, rather than paying it in the first place?",
+      options: ["The drawer of a bill", "The maker of a note", "An endorser"],
+      answer: [0, 2],
+      wrong: { 1: "The maker of a note must pay it according to its terms in the first place." },
+      why: "The drawer and endorsers are liable on dishonour by non-acceptance or non-payment; the maker, like an acceptor, is liable to pay in the first place.",
+      rev: []
+    },
+    {
+      id: "c1e-06", o: "c1e", type: "match", marks: 1, diff: 2,
+      stem: "Match each party to its power to exclude liability under the Convention.",
+      rows: ["Maker of a note", "Endorser"],
+      cols: ["May exclude liability by 'without recourse'", "May not exclude or limit its liability"],
+      answer: [1, 0],
+      why: "An endorser may write 'without recourse'. A maker's promise is the heart of a note, so the maker cannot exclude or limit its liability.",
+      rev: []
+    },
+    {
+      id: "c1e-07", o: "c1e", type: "mc", marks: 2, diff: 2,
+      stem: "Ferris Ltd makes a note payable to Glenmore Supplies for goods. Glenmore endorses the note to Hartwell Bank, which knows nothing of any dispute and takes it before it is due. The goods prove faulty and Ferris refuses to pay Hartwell. Which statement is correct?",
+      options: [
+        "Ferris need not pay, as the goods were faulty",
+        "Ferris need pay only the value of the goods actually worth having",
+        "Ferris must pay, as faulty goods are no defence against a protected holder",
+        "Hartwell can claim only from Glenmore, as Ferris never dealt with it"
+      ],
+      answer: 2,
+      wrong: { 0: "The fault is a defence from the underlying sale, which cannot be raised against a protected holder.", 1: "A protected holder is entitled to the full amount of the note.", 3: "As maker, Ferris is liable to the holder of the note, whoever that is." },
+      why: "Hartwell took a complete note in time and without knowledge of any defence, so it is a protected holder. Ferris cannot raise the sale dispute against it and must pay, then pursue Glenmore.",
+      rev: []
+    },
+    {
+      id: "c1e-08", o: "c1e", type: "mc", marks: 2, diff: 3,
+      stem: "Iona Traders makes a note payable to a supplier for goods, which prove defective. The supplier endorses the note to Ingram Finance, which knows of the dispute over the goods when it takes the note. Which statement is correct?",
+      options: [
+        "Ingram is a protected holder, as it holds the note",
+        "Ingram is not a holder at all, as it knew of the dispute",
+        "Ingram can enforce the note in full, as knowledge is irrelevant",
+        "Ingram is a holder but not protected, so Iona may raise the defect against it"
+      ],
+      answer: 3,
+      wrong: { 0: "A holder who knew of a defence when it took the instrument is not a protected holder.", 1: "Ingram is an endorsee in possession, so it is a holder; knowledge affects only whether it is protected.", 2: "Knowledge of the defence is exactly what lets Iona raise it." },
+      why: "A holder who knew of a defence when it took the instrument is not protected, and a party may raise against it a defence from the underlying deal that it knew of.",
+      rev: []
+    },
+    {
+      id: "c1e-09", o: "c1e", type: "mc", marks: 2, diff: 2,
+      stem: "Consider these statements.\n1. A person whose signature on a bill was forged is not liable on the bill.\n2. A protected holder can enforce an instrument against a party even where that party's signature was forged.\nWhich of the statements is/are correct?",
+      options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      answer: 0,
+      wrong: { 1: "Statement 2 is wrong: forgery is a defence even against a protected holder.", 2: "Statement 2 is wrong: a person who never signed is not liable, whoever holds the instrument.", 3: "Statement 1 is correct: liability needs the person's own signature." },
+      why: "No one is liable on an instrument without signing it, so the victim of a forged signature is not liable, even to a protected holder. The forger is liable instead.",
+      rev: []
+    },
+    {
+      id: "c1e-10", o: "c1e", type: "mr", marks: 2, diff: 2,
+      stem: "Which TWO of the following are conditions for being a protected holder?",
+      options: [
+        "It is a bank or other financial institution",
+        "When it took the instrument it knew of no defence against liability on it",
+        "It dealt directly with the maker or drawer",
+        "It took the instrument after the time for presenting it for payment had expired",
+        "When it took the instrument it did not know it had been dishonoured"
+      ],
+      answer: [1, 4],
+      wrong: { 0: "Anyone may be a protected holder; no particular kind of business is needed.", 2: "Protected holders are usually later holders who did not deal with the maker or drawer.", 3: "The instrument must be taken before the time for presentment has expired." },
+      why: "A protected holder took a complete instrument without knowledge of any defence, claim or dishonour, before the time for presentment expired, and without fraud or theft.",
+      rev: []
+    },
+    {
+      id: "c1e-11", o: "c1e", type: "match", marks: 2, diff: 3,
+      stem: "Are the following statements about liability under the Convention true or false?",
+      rows: [
+        "The drawer of a bill must pay it if it is dishonoured by non-acceptance or non-payment",
+        "A drawee that has not accepted a bill is liable to the holder",
+        "The maker of a note may exclude its liability by writing 'without recourse'",
+        "A drawer may exclude liability for payment only if another party is or becomes liable on the bill"
+      ],
+      cols: ["True", "False"],
+      answer: [0, 1, 1, 0],
+      why: "The drawer is liable on dishonour and may exclude liability for payment only where someone else is or becomes liable. An unaccepted drawee is not liable, and a maker cannot exclude its liability.",
+      rev: []
+    },
+    {
+      id: "c1e-12", o: "c1e", type: "mc", marks: 2, diff: 2,
+      stem: "Which of the following can a party NOT usually raise against a protected holder?",
+      options: [
+        "That its own signature was forged",
+        "That it lacked capacity to be bound",
+        "A defence arising from its own dealings with that holder",
+        "That the goods bought with the instrument were faulty"
+      ],
+      answer: 3,
+      wrong: { 0: "Forgery remains a defence: a person who never signed is not liable.", 1: "Incapacity remains a defence even against a protected holder.", 2: "Defences from a party's own dealings with that holder remain available." },
+      why: "A protected holder takes free of defences arising from the underlying transaction with other parties, such as faulty goods, but not of forgery, incapacity or its own dealings with the party.",
+      rev: []
+    },
+    {
+      id: "c1e-13", o: "c1e", type: "mc", marks: 2, diff: 3,
+      stem: "Jarrow Ltd draws a bill on Kestrel Ltd, which accepts it. The payee, Lister Ltd, endorses it to Morven Ltd. At maturity Kestrel refuses to pay when the bill is duly presented, and the dishonour is properly protested. From whom may Morven claim?",
+      options: [
+        "Only Kestrel, as acceptor",
+        "Only Lister, which transferred the bill to it",
+        "Kestrel, Lister or Jarrow, each being liable to it",
+        "Only Jarrow, as drawer"
+      ],
+      answer: 2,
+      wrong: { 0: "On dishonour, the drawer and endorsers also become liable.", 1: "The acceptor and drawer are liable too, not only the endorser.", 3: "The acceptor and endorser are liable as well as the drawer." },
+      why: "The acceptor must pay, and after dishonour and any necessary protest the drawer and every endorser are liable to the holder too.",
+      rev: []
+    },
+    {
+      id: "c1e-14", o: "c1e", type: "mc", marks: 2, diff: 2,
+      stem: "Which of the following holders is a protected holder?",
+      options: [
+        "Pryce Ltd, which took a note knowing it had already been dishonoured",
+        "Oriel Bank, which took a complete note before it was due, knowing of no defence or claim",
+        "Quarry Ltd, which took a note after the time for presenting it had run out",
+        "Rhona, who took a note knowing it had been stolen from its owner"
+      ],
+      answer: 1,
+      wrong: { 0: "Knowledge of dishonour stops a holder being protected.", 2: "A holder who takes the instrument after the time for presentment has expired is not protected.", 3: "Knowing of another person's valid claim to the instrument stops a holder being protected." },
+      why: "Oriel took a complete note in time, knowing of no defence, claim or dishonour, which are the conditions for protected status.",
+      rev: []
+    },
+    {
+      id: "c1e-15", o: "c1e", type: "match", marks: 2, diff: 3,
+      stem: "Match each party to its liability under the Convention.",
+      rows: [
+        "Maker of a note",
+        "Endorser who wrote 'without recourse'",
+        "Drawee who has not accepted the bill",
+        "Drawer who has not excluded liability"
+      ],
+      cols: ["Pays according to its terms", "Pays only if it is dishonoured", "Not liable on the instrument"],
+      answer: [0, 2, 2, 1],
+      why: "The maker pays according to the note's terms. An endorser who excluded recourse and a drawee who never accepted are not liable. The drawer is liable if the bill is dishonoured.",
       rev: []
     },
