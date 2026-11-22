@@ -228,15 +228,22 @@ BT's shapes and marks apply (1- and 2-mark questions, the shape table above), wi
 - No number entry (`check_paper.js` fails on `num`): the law exam asks no calculations.
 - Multi-task questions in any area: a short scenario (a contract, a company, a director's conduct) and tasks of 1 or 2
   marks adding up to 6 (most often three of 2 marks); ids `mtq-<part>-NN`, `area` the part's area.
-- Law as the Global study guide teaches it: general principles of common law and company law, the cases it names
-  (a case name and its point are facts and may be used; no case report or textbook wording is copied). The guide
-  frames company law on the UK model (it names the confirmation statement, the register of people with significant
-  control, pre-incorporation contracts, streamlined registration, the failure-to-prevent offences): teach those
-  concepts as the guide frames them, without citing a statute or section, and in the law as it now stands (where
-  the law changed and older texts differ, the current rule; a contested point is not tested). Fine details of one
-  country that the guide does not name (a named national body, a size threshold, a qualification rule) are left
-  out; where a rule differs between legal systems and the guide does not settle it, the stem states the rule it
-  uses or the item is dropped.
+- Law as ACCA's LW-GLO exam tests it (revised 2026-11-22 after reading ACCA's LW-GLO specimen, its answers and the
+  examiner's reports for 2020-21 to 2023-24): general principles of common law, the three legal systems (common, civil
+  and Sharia law come up in every exam), the CISG, Incoterms and UNCITRAL as the guide names them, and company and
+  insolvency law on the English model, which ACCA's own GLO items use by default. So, as ACCA's items do: name the
+  UK statute and section where the exam does (Insolvency Act 1986 s.122, s.213 fraudulent trading, s.214 wrongful
+  trading; the Company Directors Disqualification Act 1986; the Bribery Act 2010; the Money Laundering Regulations
+  2017; the Economic Crime and Corporate Transparency Act 2023 and its failure-to-prevent-fraud offence), the
+  Registrar of Companies and the Secretary of State, and the exact figures the examiners test (a statutory demand of
+  £750 or more; 14 and 21 days' notice; ordinary, special and written resolutions and their majorities, votes cast
+  against votes entitled to be cast; 100% of members to re-register as unlimited; a compulsory winding-up starts at
+  the petition). Law as it now stands; a contested point is not tested. Cases the guide names may be used (a case
+  name and its point are facts); no case report, textbook or ACCA wording is copied.
+- Shapes as ACCA's LW-GLO specimen sets them: a 1-mark question is one answer of 3 (no True/False pair, no TWO of 3:
+  `check_paper.js` warns on both); 2-mark questions as BT's; NOT questions are common in the exam (about a third of
+  the specimen; aim for a fifth); numbered statements ("1 and 3 only") are welcome. A multi-task question's tasks are
+  of 1, 2 or 4 marks (a 4-mark task is a grid of 2-4 rows), adding up to 6.
 - Lessons: a `visual` where a structure helps (the elements of a contract, a company's organs, the order of
   creditors in a liquidation); an `example` that applies a rule to facts step by step, for the outcomes that ask for
   application.

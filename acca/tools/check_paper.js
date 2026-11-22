@@ -50,7 +50,7 @@ BT.areas.forEach(a => a.parts.forEach(p => {
 }));
 
 const ids = new Set(), stems = [];
-const stats = { questions: 0, live: 0, mtq: 0, mtqLive: 0, byType: {}, byOutcome: {}, keyPos: [0, 0, 0, 0, 0, 0], longestKey: 0, mcCount: 0 };
+const stats = { lw1: 0, questions: 0, live: 0, mtq: 0, mtqLive: 0, byType: {}, byOutcome: {}, keyPos: [0, 0, 0, 0, 0, 0], longestKey: 0, mcCount: 0 };
 
 function checkQ(q, where, partId, inMtq) {
   if (!q || typeof q !== 'object') return err(where, 'not an object');
@@ -69,7 +69,11 @@ function checkQ(q, where, partId, inMtq) {
   // (MA and FA: a task of a multi-task question may be large, as the specimens set them: a statement to complete for up
   // to all but 4 of the question's marks; whole marks)
   const taskMax = BT.meta.exam.mtqMarks - 4;
-  if (MA ? (inMtq ? !(Number.isInteger(q.marks) && q.marks >= 1 && q.marks <= taskMax) : q.marks !== 2) : q.marks !== 1 && q.marks !== 2) err(where, MA ? `marks: 2 in Section A, 1-${taskMax} for a task` : 'marks must be 1 or 2');
+  // (LW: a 4-mark grid task, as two of the specimen's case studies have)
+  const lw4 = PAPER === 'lw' && inMtq && q.marks === 4 && q.type === 'match';
+  if (MA ? (inMtq ? !(Number.isInteger(q.marks) && q.marks >= 1 && q.marks <= taskMax) : q.marks !== 2) : q.marks !== 1 && q.marks !== 2 && !lw4) err(where, MA ? `marks: 2 in Section A, 1-${taskMax} for a task` : 'marks must be 1 or 2 (LW: a 4-mark grid task)');
+  // (LW's specimen: a 1-mark question is one answer of 3)
+  if (PAPER === 'lw' && !inMtq && q.marks === 1 && (q.type === 'mr' || (q.type === 'mc' && Array.isArray(q.options) && q.options.length === 2))) stats.lw1++;
   if (q.table != null) checkTable(q.table, where);
   if (q.chart != null) checkChart(q.chart, where);
   if (![1, 2, 3].includes(q.diff)) err(where, 'diff must be 1, 2 or 3');
@@ -327,6 +331,7 @@ const keyShare = stats.mcCount ? stats.longestKey / stats.mcCount : 0;
 if (stats.mcCount >= 20 && keyShare > 0.4) warn('mc', `the key is the longest option in ${(100 * keyShare).toFixed(0)}% of questions`);
 
 console.log(`outcomes ${outcomes.size}, with content ${filled.length}; parts with files: ${partFiles.join(' ') || 'none'}`);
+if (stats.lw1) warn('LW', `${stats.lw1} one-mark questions are True/False or TWO of 3: the specimen sets one answer of 3`);
 console.log(`questions ${stats.questions} (live ${stats.live}); mtq ${stats.mtq} (live ${stats.mtqLive}); types ${JSON.stringify(stats.byType)}`);
 console.log(`mc key positions ${stats.keyPos.slice(0, 4).join('/')}; key longest ${(100 * keyShare).toFixed(0)}%`);
 warns.slice(0, 60).forEach(w => console.log('warn  ' + w)); if (warns.length > 60) console.log(`warn  ... ${warns.length - 60} more`);
