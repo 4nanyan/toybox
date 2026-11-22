@@ -1079,7 +1079,7 @@
       answer: 2,
       wrong: { 0: "The Qur'an is held to be the revealed word of God, the first primary source.", 1: "The Sunnah, the Prophet's sayings and practice, is treated as inspired guidance and a primary source." },
       why: "The Qur'an and the Sunnah are the revealed, primary sources; ijma, the consensus of qualified jurists, and qiyas are secondary sources worked out by human reasoning from them.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "a1e-05", o: "a1e", type: "mc", marks: 1, diff: 2,

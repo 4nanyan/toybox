@@ -1478,10 +1478,10 @@
           cols: ["Yes", "No"],
           answer: [0, 0, 1, 1],
           why: "A floating charge crystallises when the company goes into liquidation, when it stops carrying on business, and when the lender intervenes under the debenture to take control of the assets. Until then the company may deal with the assets in the ordinary course of business, and a fall in profits alone changes nothing.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         }
       ],
-      rev: ['fact']
+      rev: ['solve', 'fact']
     }
   ]
 };

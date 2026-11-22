@@ -1133,7 +1133,7 @@
       answer: 0,
       wrong: { 1: "The articles also bind the company to each member, so a member can enforce membership rights against it.", 2: "No separate contract is needed; the right to vote is held as a member under the articles themselves." },
       why: "The articles bind the company to each member in matters of membership. The right to vote is a membership right, so a member can enforce it against the company (Pender v Lushington).",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "d4e-04", o: "d4e", type: "mc", marks: 1, diff: 2,
@@ -1901,7 +1901,7 @@
           cols: ["Yes", "No"],
           answer: [1, 0, 0, 1],
           why: "Under s.33 Companies Act 2006 the articles bind the company and its members, as members, only; an outsider such as Fenella cannot enforce them (Eley v Positive Life). The company can enforce them against a member (Hickman v Kent Sheep Breeders). Articles are changed by special resolution, 75% of votes cast (s.21).",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d4-02-2", type: "mc", marks: 2, diff: 3,
@@ -1918,7 +1918,7 @@
           rev: ['solve', 'fact']
         }
       ],
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "mtq-d4-03", area: "d", o: ["d4b", "d4c", "d4d"],

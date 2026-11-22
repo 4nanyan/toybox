@@ -2000,7 +2000,7 @@
             "Total = 123,516; NPV = 123,516 - 110,000 = $13,516, positive, so accept."
           ],
           why: "Each year's net cash flow is multiplied by its 10% discount factor and the outlay deducted. A positive NPV means the line earns more than the 10% cost of capital.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d4-03-3", type: "mc", marks: 2, diff: 2,
@@ -2009,10 +2009,10 @@
           answer: 1,
           wrong: { 0: "This uses the contribution in the table, leaving out the supervisor's salary and the lost rent that the net cash flows deduct.", 2: "This divides the outlay by the average yearly flow ($156,000 ÷ 4 = $39,000); with uneven flows a cumulative total is needed.", 3: "This is the discounted payback period, using present values." },
           why: "Cumulative relevant cash: year 1 $(76,000), year 2 $(32,000), year 3 $12,000. Payback = 2 + $32,000 ÷ $44,000 = 2.73, about 2.7 years.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         }
       ],
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "mtq-d4-04", area: "d", o: ["d4d", "d4e", "d4f"],
@@ -2048,7 +2048,7 @@
             "Total = 102,375; NPV = 102,375 - 107,000 = -$4,625, negative, so reject."
           ],
           why: "Each year's net cash flow is multiplied by its 8% discount factor and the year 0 outflow deducted. The NPV is negative, so the system earns less than the 8% cost of capital and would not add to shareholders' wealth.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d4-04-3", type: "mc", marks: 2, diff: 2,
@@ -2060,7 +2060,7 @@
           rev: ['solve', 'fact']
         }
       ],
-      rev: ['fact']
+      rev: ['solve', 'fact']
     }
   ]
 };

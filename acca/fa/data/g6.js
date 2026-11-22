@@ -534,7 +534,7 @@
             "Credit sales = $166 + $2 + $24 - $18 = $174."
           ],
           why: "The missing receipt is the figure that makes the bank summary reach its known closing balance. In the receivables control, credit sales are the balancing figure: what was collected, written off or still owed at the end, less what was owed at the start.",
-          rev: ["fact"]
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-g6-01-3", type: "mc", marks: 2, diff: 2,
@@ -562,7 +562,7 @@
           rev: ["solve", "fact"]
         }
       ],
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     }
   ]
 };
