@@ -1,6 +1,7 @@
-// ACCA exam prep: the question engine shared by the study, review and mock pages. Four kinds of question, the
+// ACCA exam prep: the question engine shared by the study, review and mock pages. Five kinds of question, the
 // kinds a computer-based ACCA exam uses (acca/tools/FORMAT.md): mc (one answer), mr (several answers, all or
-// nothing), match (a column for each row) and num (a number typed in). The exam's drop-down and gap-fill items
+// nothing), match (a column for each row), num (a number typed in) and fill (a statement or working with gaps to
+// complete: numbers typed in, or a choice such as Add / Less, part marks gap by gap; multi-task questions only). The exam's drop-down and gap-fill items
 // are drawn as mc, drag and drop as match, hot spot as mr. Pure parts (score, scoreMock, buildMock, rng) also run
 // in Node for the tests (acca/tools/test_score.js); render() needs a page.
 (() => {
@@ -20,9 +21,23 @@
   // % are allowed; anything else is no answer
   function parseNum(s) {
     if (typeof s === 'number') return Number.isFinite(s) ? s : NaN;
-    const t = String(s == null ? '' : s).trim().replace(/^[\u2212\u2013]/, '-').replace(/^([-+]?)\s*[$£€]/, '$1').replace(/%$/, '').replace(/,(?=\d{3}(\D|$))/g, '').trim();
+    // (an amount in brackets is negative, as accounts write it)
+    let t = String(s == null ? '' : s).trim();
+    const br = /^\((.*)\)$/.exec(t); if (br) t = '-' + br[1].trim();
+    t = t.replace(/^[\u2212\u2013]/, '-').replace(/^([-+]?)\s*[$£€]/, '$1').replace(/%$/, '').replace(/,(?=\d{3}(\D|$))/g, '').trim();
     return /^[-+]?(\d+\.?\d*|\.\d+)$/.test(t) ? Number(t) : NaN;
   }
+  // The gaps of a fill question (its lines with a gap, in order) and whether one gap's response is right. A number gap
+  // is right within half a unit of its last place, whatever its sign (a deduction may be typed with or without its
+  // minus or brackets: the line's label says which way it goes) unless the gap is signed: true
+  const gapsOf = q => (q.lines || []).map((l, i) => (l.gap ? i : -1)).filter(i => i >= 0);
+  function gapRight(g, r) {
+    if (r == null || r === '') return false;
+    if (Array.isArray(g.choose)) return r === g.answer;
+    const v = parseNum(r), tol = 0.5 * Math.pow(10, -(g.dp || 0)) + 1e-9;
+    return Number.isFinite(v) && (Math.abs(v - g.value) <= tol || (!g.signed && Math.abs(Math.abs(v) - Math.abs(g.value)) <= tol));
+  }
+  const fillGot = (q, r) => gapsOf(q).filter(i => gapRight(q.lines[i].gap, Array.isArray(r) ? r[i] : null)).length;
   // Is a response right? (mr: the same set, in any order; num: equal once rounded to the answer's places)
   function right(q, r) {
     if (!q || r == null) return false;
@@ -32,6 +47,7 @@
     // (within half a unit of the last place asked for: a typed 15.75 is right for 15.8 at one place, whatever binary
     // floating point makes of 15.75; the tiny margin absorbs that)
     if (q.type === 'num') { const v = parseNum(r); return Number.isFinite(v) && Math.abs(v - q.answer.value) <= 0.5 * Math.pow(10, -q.answer.dp) + 1e-9; }
+    if (q.type === 'fill') return fillGot(q, r) === gapsOf(q).length;
     return false;
   }
   const score = (q, r) => (right(q, r) ? q.marks : 0);
@@ -42,13 +58,14 @@
     if (right(q, r)) return q.marks;
     if (q.type === 'match' && Array.isArray(r)) return q.marks * q.answer.filter((c, i) => r[i] === c).length / q.answer.length;
     if (q.type === 'mr' && Array.isArray(r) && r.length <= q.answer.length) return q.marks * r.filter(i => q.answer.includes(i)).length / q.answer.length;
+    if (q.type === 'fill') return q.marks * fillGot(q, r) / gapsOf(q).length;
     return 0;
   }
   // Options shown in the order written: answers that only make sense in order (True / False, Yes / No, "1 only,
   // 2 only, Both, Neither") or an item marked fixed: true
   const ORDERED = /^(true|false|yes|no|neither|both|both 1 and 2|neither 1 nor 2|\d( and \d)?( only)?|\d, \d and \d only)$/i;
   const fixedOrder = q => !!q.fixed || (Array.isArray(q.options) && q.options.every(o => ORDERED.test(String(o).trim())));
-  const blank = (q, r) => r == null || (Array.isArray(r) ? (q.type === 'match' ? r.every(x => x == null) : !r.length) : String(r).trim() === '');
+  const blank = (q, r) => r == null || (Array.isArray(r) ? (q.type === 'match' ? r.every(x => x == null) : q.type === 'fill' ? r.every(x => x == null || x === '') : !r.length) : String(r).trim() === '');
 
   // A mock paper. bank: { questions: [{ q, area }], mtq: [{ m, area }], weight: { area: outcome count } },
   // plan: { otq2, otq1, mtq, mtqAreas }. Section A is shared out over the areas in proportion to their outcomes (largest
@@ -113,18 +130,22 @@
     if (q.type === 'mc') return q.options.length === 2 && q.options.every(o => TFW.test(o)) ? (/^(yes|no)$/i.test(q.options[0]) ? 'Yes or no?' : 'True or false?') : 'Choose ONE';
     if (q.type === 'mr') return `Choose ${['', 'ONE', 'TWO', 'THREE', 'FOUR', 'FIVE'][q.answer.length] || q.answer.length}`;
     if (q.type === 'match') return q.cols.length === 2 && q.cols.every(c => TFW.test(c)) ? 'Answer each row' : 'Match each row';
+    if (q.type === 'fill') return 'Fill in every gap';
     return 'Type the number';
   }
   // A response complete enough to check: every pick a multiple-response question asks for, every row of a grid
-  const ready = (q, r) => (q.type === 'mr' ? Array.isArray(r) && r.length === q.answer.length : q.type === 'match' ? Array.isArray(r) && r.every(x => x != null) : !blank(q, r));
+  const ready = (q, r) => (q.type === 'mr' ? Array.isArray(r) && r.length === q.answer.length : q.type === 'match' ? Array.isArray(r) && r.every(x => x != null)
+    : q.type === 'fill' ? Array.isArray(r) && gapsOf(q).every(i => r[i] != null && String(r[i]).trim() !== '') : !blank(q, r));
+  const gapKey = g => (Array.isArray(g.choose) ? g.choose[g.answer] : g.value.toLocaleString('en-GB', { minimumFractionDigits: g.dp || 0, maximumFractionDigits: g.dp || 0 }));
   // The right answer in words, for the feedback
   function keyText(q) {
     if (q.type === 'mc') return q.options[q.answer];
     if (q.type === 'mr') return q.answer.map(i => q.options[i]).join(' · ');
     if (q.type === 'match') return q.rows.map((r, i) => `${r} → ${q.cols[q.answer[i]]}`).join('\n');
+    if (q.type === 'fill') return gapsOf(q).map(i => `${q.lines[i].t} → ${gapKey(q.lines[i].gap)}`).join('\n');
     return q.answer.value.toFixed(q.answer.dp) + (q.answer.unit && !/^[$£€]$/.test(q.answer.unit) ? q.answer.unit : '');
   }
-  const api = { rng, shuffle, live, parseNum, right, score, partial, fixedOrder, blank, ready, task, keyText, share, buildMock, scoreMock };
+  const api = { rng, shuffle, live, parseNum, gapsOf, gapRight, right, score, partial, fixedOrder, blank, ready, task, keyText, share, buildMock, scoreMock };
   if (typeof module !== 'undefined' && module.exports) { module.exports = api; return; }
 
   // ---------- Drawing (pages only) ----------
@@ -136,7 +157,7 @@
   // in data-i whatever order they are shown in, so responses are always indexes into the data.
   function render(q, box, opts) {
     const o = opts || {}, rnd = o.rnd || Math.random;
-    let resp = o.value != null ? JSON.parse(JSON.stringify(o.value)) : q.type === 'mr' ? [] : q.type === 'match' ? q.rows.map(() => null) : q.type === 'num' ? '' : null;
+    let resp = o.value != null ? JSON.parse(JSON.stringify(o.value)) : q.type === 'mr' ? [] : q.type === 'match' ? q.rows.map(() => null) : q.type === 'fill' ? q.lines.map(() => null) : q.type === 'num' ? '' : null;
     let locked = false;
     const changed = () => { if (o.onChange) o.onChange(resp); };
     box.innerHTML = '';
@@ -248,12 +269,47 @@
         }
       };
     }
+    if (q.type === 'fill') {
+      // A statement or working as the exam sets it out: a line's label, then its figure (given), a box to type a number
+      // in, or a choice to tap (Add / Less, a heading). A heading line (head: true) has no figure; a total line (total:
+      // true) is ruled above. The amounts' unit ($ or $'000) heads the figures
+      const w = document.createElement('div'); w.className = 'ac-fill';
+      const base = `f-${q.id}`.replace(/[^a-zA-Z0-9-]/g, '');
+      w.innerHTML = `<table><thead><tr><th scope="col"><span class="sr">Line</span></th><th scope="col" class="n">${esc(q.unit || '')}</th></tr></thead><tbody>${q.lines.map((l, i) => {
+        const id = `${base}-${i}`, lab = `<th scope="row"${l.head ? ' colspan="2"' : ''}>${l.gap ? `<label for="${id}">${esc(l.t)}</label>` : esc(l.t)}</th>`;
+        if (l.head) return `<tr class="fl-head">${lab}</tr>`;
+        let cell;
+        if (!l.gap) cell = `<td class="n">${l.v == null ? '' : esc(typeof l.v === 'number' ? l.v.toLocaleString('en-GB', { maximumFractionDigits: 6 }) : l.v)}</td>`;
+        else if (Array.isArray(l.gap.choose)) cell = `<td class="fl-gap"><div class="ac-seg seg-${l.gap.choose.length > 2 ? 1 : 2}" role="group" aria-label="${esc(l.t)}" id="${id}">${l.gap.choose.map((c, k) => `<button type="button" data-l="${i}" data-c="${k}" aria-pressed="false">${esc(c)}</button>`).join('')}</div></td>`;
+        else cell = `<td class="fl-gap n"><input id="${id}" data-l="${i}" type="text" inputmode="decimal" autocomplete="off" spellcheck="false"></td>`;
+        return `<tr class="${l.total ? 'fl-total' : ''}" data-l="${i}">${lab}${cell}</tr>`;
+      }).join('')}</tbody></table>`;
+      const inputs = w.querySelectorAll('input');
+      inputs.forEach(inp => { const i = Number(inp.dataset.l); inp.value = resp[i] == null ? '' : resp[i]; inp.addEventListener('input', () => { if (!locked) { resp[i] = inp.value; changed(); } }); });
+      const sync = () => w.querySelectorAll('.ac-seg button').forEach(bt => { const on = resp[Number(bt.dataset.l)] === Number(bt.dataset.c); bt.classList.toggle('on', on); bt.setAttribute('aria-pressed', String(on)); });
+      w.addEventListener('click', e => { const bt = e.target.closest('.ac-seg button'); if (!bt || locked) return; resp[Number(bt.dataset.l)] = Number(bt.dataset.c); sync(); changed(); });
+      box.appendChild(w); sync();
+      const off = () => { locked = true; inputs.forEach(inp => { inp.blur(); inp.disabled = true; }); w.querySelectorAll('.ac-seg button').forEach(bt => { bt.disabled = true; }); };
+      return {
+        value: () => resp,
+        lock: off,
+        show() {
+          off();
+          gapsOf(q).forEach(i => {
+            const g = q.lines[i].gap, ok = gapRight(g, resp[i]), tr = w.querySelector(`tr[data-l="${i}"]`);
+            tr.classList.add(ok ? 'right' : 'wrong');
+            if (Array.isArray(g.choose)) tr.querySelectorAll('.ac-seg button').forEach(bt => { const c = Number(bt.dataset.c); if (c === g.answer) bt.classList.add('key'); else if (c === resp[i]) bt.classList.add('miss'); });
+            else if (!ok) { const k = document.createElement('span'); k.className = 'ac-key-note'; k.textContent = '→ ' + gapKey(g); tr.querySelector('.fl-gap').appendChild(k); }
+          });
+        }
+      };
+    }
     box.textContent = 'Unknown question type';
     return { value: () => null, lock() {}, show() {} };
   }
   // The why-panel after an answer: why the key is right (and the working for a number)
   function whyHtml(q) {
-    const steps = q.type === 'num' && q.steps ? `<ol class="ac-steps">${q.steps.map(s => `<li>${esc(s)}</li>`).join('')}</ol>` : '';
+    const steps = (q.type === 'num' || q.type === 'fill') && q.steps ? `<ol class="ac-steps">${q.steps.map(s => `<li>${esc(s)}</li>`).join('')}</ol>` : '';
     return `<p class="ac-why">${esc(q.why)}</p>${steps}`;
   }
   // The stem of a question. A long one is a case and an ask: the case in its own box, the last sentence (the ask) in

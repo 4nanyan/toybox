@@ -73,5 +73,11 @@ ok(E.fixedOrder({ options: ['True', 'False'] }) && E.fixedOrder({ options: ['1 o
 const pB = { items: [{ section: 'B', area: 'a', m: { o: ['a1a'], items: [grid, two] } }] };
 const sB = E.scoreMock(pB, [[[0, 1, 0, 0], [1, 2]]], 50);
 ok(sB.got === 2.5 && sB.max === 4 && sB.missed.includes('a1a'), 'a multi-task question with part marks');
+// fill: gap by gap; a number gap takes either sign unless signed; brackets read as minus; a choice by index
+const fi = { id: 'x-09', type: 'fill', marks: 4, lines: [{ t: 'Revenue', v: 500 }, { t: 'Cost of sales', gap: { value: -300, dp: 0 } }, { t: 'Add or less?', gap: { choose: ['Add', 'Less'], answer: 1 } }, { t: 'Gross profit', gap: { value: 200, dp: 0 }, total: true }, { t: 'Signed', gap: { value: -5, dp: 0, signed: true } }] };
+ok(E.right(fi, [null, '(300)', 1, '200', '-5']) && E.right(fi, [null, '300', 1, '200', '(5)']), 'fill right, sign free unless signed');
+ok(!E.right(fi, [null, '300', 1, '200', '5']) && E.partial(fi, [null, '300', 1, '200', '5']) === 3, 'fill signed gap; part marks per gap');
+ok(E.score(fi, [null, '300', 0, '200', '-5']) === 0 && !E.ready(fi, [null, '300', 1, '', '-5']) && E.ready(fi, [null, '300', 1, '200', '-5']), 'fill all or nothing in Section A; ready needs every gap');
+ok(E.parseNum('(1,250)') === -1250 && E.parseNum('( 7 )') === -7, 'brackets are minus');
 console.log(`${n - bad}/${n} passed`);
 process.exit(bad ? 1 : 0);

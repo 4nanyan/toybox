@@ -34,7 +34,7 @@
     </nav>`;
   }
   function info(b) {
-    const P = b.P, X = P.meta.exam, mocks = A.mocks();
+    const P = b.P, X = P.meta.exam, mocks = A.mocks().filter(m => m.kind !== 'B');
     let done = 0, all = 0;
     P.areas.forEach(a => a.parts.forEach(p => { all += p.outcomes.length; done += A.progress(p.storageKey).mastered.filter(id => p.outcomes.some(o => o.id === id)).length; }));
     // Ready to sit the exam: the whole syllabus learnt, the last three full mocks at READY % or more (a margin

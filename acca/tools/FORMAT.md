@@ -166,6 +166,33 @@ The MA rules above apply (2-mark questions in its shapes, numbers anywhere, ever
 - Lessons: a `visual` a `table`-like `compare` or `flow` where a layout helps (a T account, a statement); a worked
   `example` for every calculation outcome, one step per line.
 
+## Fill (a statement or working with gaps; MA and FA multi-task questions)
+
+The specimens' large tasks: a statement of profit or loss, a consolidated statement, a cash-flow statement, an
+operating statement or a working to complete, several gaps at part marks each. `type: 'fill'`, in a multi-task
+question of MA or FA only, marks 1 to (the question's marks − 4), whole marks:
+
+```js
+{ id: 'mtq-g5-03-2', type: 'fill', marks: 6, diff: 2, unit: "$'000",
+  stem: 'Complete the net cash from operating activities.',
+  lines: [
+    { t: 'Profit before tax', v: 1240 },                       // a figure given
+    { t: 'Adjustments', head: true },                          // a heading line, no figure
+    { t: 'Depreciation', gap: { value: 310, dp: 0 } },         // a number to type
+    { t: 'Increase in inventories', gap: { choose: ['Add', 'Deduct'], answer: 1 } },  // a choice
+    { t: 'Cash generated from operations', gap: { value: 1388, dp: 0 }, total: true }  // ruled above
+  ],
+  steps: ['working, one line a step'], why: '...', rev: [] }
+```
+
+- Each gap earns an equal share of the marks (Section B gives part marks); in practice the task is right only when
+  every gap is. Answers are independent: a later gap never takes an earlier gap's answer as given (ACCA's rule).
+- A number gap is right within half a unit of its last place, typed with or without a minus sign or brackets: the
+  label says which way a line goes. `signed: true` when the sign is what is tested (a decrease in cash).
+- Amounts in `$'000` where the specimen would use them (`unit`).
+- The blind solver answers a fill task with an array, one entry per gap in order (a number, or the choice's index).
+- MA and FA multi-task questions may also use Yes/No grids of up to 16 rows.
+
 ## Glossary (tap-to-define)
 
 Each paper has `data/glossary.js` (`window.ACCA_<PAPER>_GLOSS = [ { t, d, p, tap?, plain, kt, kd } ]`), written by
