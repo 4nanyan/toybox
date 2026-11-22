@@ -386,7 +386,7 @@
       answer: 2,
       wrong: { 0: "The members own the company; the articles usually leave management to the board.", 1: "The secretary carries out administration, not management of the business." },
       why: "Articles normally give the board of directors the power to manage the company's business and to use all its powers, subject to the articles themselves.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1a-02", o: "f1a", type: "mc", marks: 1, diff: 1,
@@ -395,7 +395,7 @@
       answer: 0,
       wrong: { 1: "Percival v Wright held that directors owe no duty to individual shareholders.", 2: "Directors must have regard to employees' interests, but the duty is owed to the company." },
       why: "Directors are agents of the company and owe their duties to the company itself, as Percival v Wright (1902) showed for individual shareholders.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1a-03", o: "f1a", type: "mc", marks: 1, diff: 1,
@@ -404,7 +404,7 @@
       answer: 0,
       wrong: { 1: "Acting as agents within their authority, directors bind the company, which is a separate legal person." },
       why: "Directors act as agents of the company. An agent acting within authority creates a contract between the principal, here the company, and the third party.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1a-04", o: "f1a", type: "mc", marks: 1, diff: 2,
@@ -413,7 +413,7 @@
       answer: 1,
       wrong: { 0: "An individual director has only the powers the board delegates to them.", 2: "Members do not vote on management decisions the articles give to the board." },
       why: "The board's powers are given to the directors as a body. Unless the articles or a delegation say otherwise, they act collectively by decisions at board meetings.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1a-05", o: "f1a", type: "mr", marks: 1, diff: 2,
@@ -422,7 +422,7 @@
       answer: [0, 2],
       wrong: { 1: "Where the articles give management to the board, an ordinary resolution cannot override its decisions." },
       why: "The members' control lies in their power to change who the directors are and to change the articles that give the board its powers.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1a-06", o: "f1a", type: "match", marks: 1, diff: 1,
@@ -431,7 +431,7 @@
       cols: ["Members", "Directors"],
       answer: [0, 1],
       why: "Members (shareholders) own the company; directors manage it. In a small company the same people may fill both roles, but the roles stay distinct.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1a-07", o: "f1a", type: "mc", marks: 1, diff: 2,
@@ -440,7 +440,7 @@
       answer: 1,
       wrong: { 0: "Some directors have contracts, but the position of trust comes from the office itself.", 2: "The word for a position of trust and good faith is fiduciary." },
       why: "A fiduciary is a person in a position of trust who must act in good faith for another. Directors stand in that position towards the company.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1a-08", o: "f1a", type: "mc", marks: 2, diff: 2,
@@ -454,7 +454,7 @@
       answer: 3,
       wrong: { 0: "Directors act for the company, a separate person, not for the members.", 1: "Directors must consider creditors when a company is in difficulty, but they are not their trustees.", 2: "The company, as a separate legal person, owns its own assets." },
       why: "A company can act only through people. Its directors act on its behalf as its agents and owe it fiduciary duties.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1a-09", o: "f1a", type: "mc", marks: 2, diff: 2,
@@ -463,7 +463,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: office as director and employment are separate.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct: articles usually allow delegation." },
       why: "The office of director is not employment; an executive director is an employee only through a service contract. Articles usually let the board delegate powers to a managing director or committee.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1a-10", o: "f1a", type: "match", marks: 2, diff: 2,
@@ -477,7 +477,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 0],
       why: "A company acts through people. Percival v Wright held that directors owe no duty to individual shareholders when buying their shares. Owners may also be directors, and executives usually have service contracts.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1a-11", o: "f1a", type: "mc", marks: 2, diff: 3,
@@ -491,7 +491,7 @@
       answer: 2,
       wrong: { 0: "Owning shares does not let members overrule powers the articles give to the board.", 1: "Whether directors hold shares does not change where the articles put management power.", 3: "Members keep the power to change the articles by special resolution and to remove directors." },
       why: "Where the articles give management to the board, the members cannot override its business decisions by ordinary resolution. Their remedies are to change the articles or remove and replace directors.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1a-12", o: "f1a", type: "mr", marks: 2, diff: 2,
@@ -506,7 +506,7 @@
       answer: [0, 2],
       wrong: { 1: "Acting as agent within authority, a director binds the company, not themself.", 3: "Members may also be directors, as is common in small companies.", 4: "Duties are owed to the company; customers are among the interests directors consider." },
       why: "Every company needs directors to act for it. They hold a position of trust and owe fiduciary duties to the company.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1a-13", o: "f1a", type: "mc", marks: 2, diff: 2,
@@ -520,7 +520,7 @@
       answer: 3,
       wrong: { 0: "Strategy is a core management function of the board.", 1: "Articles usually let the board appoint a managing director.", 2: "Articles commonly let the board pay interim dividends." },
       why: "Removing a director is a power of the members by ordinary resolution, which cannot be taken away. Strategy, delegation and interim dividends are usually for the board.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1a-14", o: "f1a", type: "match", marks: 2, diff: 2,
@@ -534,7 +534,7 @@
       cols: ["Board", "Members"],
       answer: [0, 1, 0, 1],
       why: "Day-to-day contracts and delegation to a managing director are management matters for the board. Changing the articles (special resolution) and removing a director (ordinary resolution) belong to the members.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1a-15", o: "f1a", type: "mc", marks: 2, diff: 3,
@@ -548,7 +548,7 @@
       answer: 3,
       wrong: { 0: "Percival v Wright held that the fiduciary duties are owed to the company, not to each member.", 1: "Directors may own and buy shares in their company.", 2: "Directors' duties are owed to the company; creditors' interests matter mainly near insolvency." },
       why: "In Percival v Wright (1902) directors who bought shares from members without disclosing takeover talks were not liable to them, because directors owe their duties to the company.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1b-01", o: "f1b", type: "mc", marks: 1, diff: 1,
@@ -557,7 +557,7 @@
       answer: 2,
       wrong: { 0: "A de facto director acts as a director without a valid appointment.", 1: "A shadow director is not appointed at all and directs the board from behind." },
       why: "De jure means 'in law': a de jure director holds office through a valid appointment.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1b-02", o: "f1b", type: "mc", marks: 1, diff: 1,
@@ -566,7 +566,7 @@
       answer: 0,
       wrong: { 1: "A shadow director is not on the board; the board follows their instructions.", 2: "A managing director runs the business day to day, the opposite of this role." },
       why: "A non-executive director gives independent judgement and oversight at board level without managing the business day to day.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1b-03", o: "f1b", type: "mc", marks: 1, diff: 1,
@@ -575,7 +575,7 @@
       answer: 0,
       wrong: { 1: "The law makes no distinction in the duties owed; the difference is in the role each plays." },
       why: "Executive and non-executive directors are all directors in law and owe the same general duties to the company.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1b-04", o: "f1b", type: "mc", marks: 1, diff: 2,
@@ -584,7 +584,7 @@
       answer: 1,
       wrong: { 0: "A de facto director acts openly as a director, not from behind the board.", 2: "An alternate director stands in for a named director at board meetings." },
       why: "A shadow director does not claim to be a director but controls the board, which is used to acting on their instructions.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1b-05", o: "f1b", type: "mr", marks: 1, diff: 2,
@@ -593,7 +593,7 @@
       answer: [0, 2],
       wrong: { 1: "Having no day-to-day role describes a non-executive director." },
       why: "An executive director works in the business, such as a finance or sales director, and is usually employed under a service contract.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1b-06", o: "f1b", type: "match", marks: 1, diff: 2,
@@ -606,7 +606,7 @@
       cols: ["De jure", "De facto", "Shadow"],
       answer: [0, 1, 2],
       why: "A de jure director is validly appointed; a de facto director acts as one without valid appointment; a shadow director controls the board from outside it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1b-07", o: "f1b", type: "mc", marks: 1, diff: 2,
@@ -615,7 +615,7 @@
       answer: 0,
       wrong: { 1: "A director is anyone occupying the position, by whatever name called.", 2: "Directors need not own shares, and shareholders are not directors by owning them." },
       why: "The law treats as a director anyone who occupies the position of director, whatever title is used, so the role decides it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1b-08", o: "f1b", type: "mc", marks: 2, diff: 2,
@@ -629,7 +629,7 @@
       answer: 3,
       wrong: { 0: "A company, not only an individual, can be a shadow director if the board is used to following its instructions.", 1: "A person whose instructions the board habitually follows is a shadow director, whether or not a shareholder.", 2: "Anyone, including a lender, can be a shadow director if the board is accustomed to act on their instructions." },
       why: "Advice given in a professional capacity does not make the adviser a shadow director, even if the board acts on it.",
-      rev: []
+      rev: ['fact']
     },
     {
       id: "f1b-09", o: "f1b", type: "mc", marks: 2, diff: 2,
@@ -638,7 +638,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: shadow directors are bound by directors' duties.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: a de facto director is treated as a director." },
       why: "The law treats a person who acts as a director as one, with the same duties. A shadow director is also bound by directors' duties and liabilities despite never being appointed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1b-10", o: "f1b", type: "match", marks: 2, diff: 2,
@@ -652,7 +652,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "NEDs give independent oversight. Title does not matter: anyone acting as director is one. A defective appointment can leave a de facto director. A shadow director is not on the board at all.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1b-11", o: "f1b", type: "mc", marks: 2, diff: 3,
@@ -661,7 +661,7 @@
       answer: 3,
       wrong: { 0: "Gideon acts openly as a director; a shadow director controls the board from behind.", 1: "He was never validly appointed, so he is not a de jure director.", 2: "Executive or non-executive describes the role of an appointed director, and Gideon was never appointed." },
       why: "A de facto director acts as a director and is held out as one without a valid appointment. Gideon does both, so the law treats him as a director.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1b-12", o: "f1b", type: "mr", marks: 2, diff: 2,
@@ -676,7 +676,7 @@
       answer: [0, 2],
       wrong: { 1: "Day-to-day management is for executive directors.", 3: "A NED's value lies in independent judgement, not in following the executives.", 4: "The secretary is a separate officer with an administrative role." },
       why: "Non-executive directors give oversight of the executives and an outside view on strategy and risk, without a management job.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1b-13", o: "f1b", type: "match", marks: 2, diff: 3,
@@ -690,7 +690,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 0, 1],
       why: "A shadow director is someone whose instructions the board is accustomed to follow. Ardal and Holdwell fit; a company can be a shadow director. The auditor advises professionally, and acting once on a complaint is not a habit of obedience.",
-      rev: []
+      rev: ['fact']
     },
     {
       id: "f1b-14", o: "f1b", type: "mc", marks: 2, diff: 2,
@@ -704,7 +704,7 @@
       answer: 0,
       wrong: { 1: "The point is to impose duties, not to grant voting rights.", 2: "The rules impose duties and liabilities; they give no right to fees.", 3: "Being treated as a director does not create employment." },
       why: "The law looks at what a person actually does. Treating shadow and de facto directors as directors prevents those who control or run a company from escaping duties by avoiding a formal appointment.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1b-15", o: "f1b", type: "mc", marks: 2, diff: 2,
@@ -718,7 +718,7 @@
       answer: 2,
       wrong: { 0: "The roles are reversed: Sorrel has the management job.", 1: "Sitting on the board does not make a director executive; a management role does.", 3: "Both are on the board, and owning shares has nothing to do with being a shadow director." },
       why: "Sorrel works in the business with a management role and a service contract: executive. Marcus gives oversight without managing: non-executive.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1c-01", o: "f1c", type: "mc", marks: 1, diff: 1,
@@ -727,7 +727,7 @@
       answer: 1,
       wrong: { 0: "A special resolution is not needed; a simple majority is enough.", 2: "No unanimous vote is needed; a simple majority of votes cast removes a director." },
       why: "A director can be removed by ordinary resolution, a simple majority, at a general meeting of which special notice has been given.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1c-02", o: "f1c", type: "mc", marks: 1, diff: 1,
@@ -736,7 +736,7 @@
       answer: 2,
       wrong: { 0: "Accounts come after the company starts trading and do not appoint directors.", 1: "A board can meet only once the company and its directors exist." },
       why: "The documents sent to the registry to form the company name its first directors, who take office when it is registered.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1c-03", o: "f1c", type: "mc", marks: 1, diff: 2,
@@ -745,7 +745,7 @@
       answer: 1,
       wrong: { 0: "The director's right to be heard at the meeting means removal needs a meeting." },
       why: "A director facing removal has the right to make representations and to be heard at the meeting, so the written resolution procedure cannot be used.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1c-04", o: "f1c", type: "mc", marks: 1, diff: 2,
@@ -754,7 +754,7 @@
       answer: 0,
       wrong: { 1: "Percival v Wright is about to whom directors owe their duties.", 2: "Turquand is about outsiders assuming internal procedures have been followed." },
       why: "In Bushell v Faith (1970) the director's shares carried three votes each on a resolution to remove him, which let him defeat it. The court upheld the clause.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1c-05", o: "f1c", type: "mr", marks: 1, diff: 1,
@@ -763,7 +763,7 @@
       answer: [0, 1],
       wrong: { 2: "Poor results may lead members to act, but do not by themselves end the office." },
       why: "A director leaves office by resigning, by removal, on retirement, death or disqualification, or on a ground in the articles. Falling profits are none of these.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1c-06", o: "f1c", type: "match", marks: 1, diff: 2,
@@ -772,7 +772,7 @@
       cols: ["Members", "Board"],
       answer: [0, 1],
       why: "Members usually appoint directors by ordinary resolution. Articles commonly also let the board appoint a director to fill a vacancy or add to its number.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1c-07", o: "f1c", type: "mc", marks: 1, diff: 2,
@@ -781,7 +781,7 @@
       answer: 1,
       wrong: { 0: "Removal is a serious step, so the law requires advance special notice.", 2: "The director's consent is not needed; that is the point of removal." },
       why: "Special notice gives the company and the director time to prepare: the director can make written representations and attend to be heard.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1c-08", o: "f1c", type: "mc", marks: 2, diff: 2,
@@ -795,7 +795,7 @@
       answer: 2,
       wrong: { 0: "The members' power to remove by ordinary resolution applies whatever the articles say.", 1: "Nothing in the law or the articles calls for unanimity.", 3: "Removal is the members' power; the board cannot take it away." },
       why: "Members can remove a director by ordinary resolution despite anything in the articles or any agreement. Articles cannot raise the majority, though weighted votes can affect the result.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1c-09", o: "f1c", type: "mc", marks: 2, diff: 2,
@@ -804,7 +804,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: removal is valid whatever the contract says.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct: contract rights survive removal." },
       why: "Members can remove a director whatever any agreement says, but removal does not take away the director's right to compensation or damages for breach of contract.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1c-10", o: "f1c", type: "match", marks: 2, diff: 2,
@@ -818,7 +818,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "The director may circulate representations and speak at the meeting. Removal does not need their agreement, and there is no right to buy shares.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1c-11", o: "f1c", type: "mc", marks: 2, diff: 3,
@@ -832,7 +832,7 @@
       answer: 3,
       wrong: { 0: "Bushell v Faith upheld such weighted voting clauses.", 1: "Votes are counted by shares and their voting rights, not by heads.", 2: "The board has no say in the members' vote." },
       why: "Bram's 100 shares carry 300 votes against the others' 200. Bushell v Faith (1970) upheld such clauses, so the ordinary resolution fails.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1c-12", o: "f1c", type: "mr", marks: 2, diff: 2,
@@ -847,7 +847,7 @@
       answer: [0, 2],
       wrong: { 1: "Fellow directors cannot remove a director unless the articles give them that power.", 3: "A complaint may prompt action but does not end the office.", 4: "Changing auditors has no effect on the directors." },
       why: "Directors leave by resignation, retirement (including by rotation), death, disqualification, removal by members, a ground set in the articles, or dissolution.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1c-13", o: "f1c", type: "mc", marks: 2, diff: 2,
@@ -861,7 +861,7 @@
       answer: 3,
       wrong: { 0: "Special notice is one of the safeguards, giving time to respond.", 1: "The director may have written representations circulated to members.", 2: "The director may speak at the meeting on the resolution." },
       why: "The procedure gives the director notice and a fair chance to put their case, but no veto: an ordinary resolution of the members decides.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1c-14", o: "f1c", type: "match", marks: 2, diff: 2,
@@ -875,7 +875,7 @@
       cols: ["Yes", "No"],
       answer: [0, 0, 1, 0],
       why: "Appointments and every way of leaving office must be notified so that outsiders can see who the directors are. A holiday changes nothing about who holds office.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1c-15", o: "f1c", type: "mc", marks: 2, diff: 3,
@@ -889,7 +889,7 @@
       answer: 2,
       wrong: { 0: "Members may remove a director whatever any agreement says.", 1: "Removal does not take away the right to damages for breach of the service contract.", 3: "Once removed she ceases to be a director at once." },
       why: "Removal by ordinary resolution overrides the contract term, but ending the contract early is a breach, so Imelda may claim damages for her lost contract.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1d-01", o: "f1d", type: "mc", marks: 1, diff: 1,
@@ -898,7 +898,7 @@
       answer: 0,
       wrong: { 1: "Disqualification may feel like punishment, but its aim is protection.", 2: "A disqualification order bars a person; it does not pay creditors." },
       why: "Disqualification keeps people whose conduct shows them unfit away from managing companies, protecting creditors, investors and the public.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1d-02", o: "f1d", type: "mc", marks: 1, diff: 1,
@@ -907,7 +907,7 @@
       answer: 2,
       wrong: { 0: "The members cannot override a court order.", 1: "The board has no power to set aside a disqualification." },
       why: "Only the court that controls disqualification can give leave for a disqualified person to take a role the order would otherwise bar.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1d-03", o: "f1d", type: "mc", marks: 1, diff: 2,
@@ -916,7 +916,7 @@
       answer: 1,
       wrong: { 0: "Serious incompetence can show unfitness, as Re Barings plc (No 5) shows." },
       why: "Unfitness covers dishonesty and also serious incompetence, such as a failure to understand or supervise the business.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1d-04", o: "f1d", type: "mc", marks: 1, diff: 2,
@@ -925,7 +925,7 @@
       answer: 1,
       wrong: { 0: "Re D'Jan is about a director's duty of care, not disqualification.", 2: "Regal (Hastings) is about directors profiting from their position." },
       why: "In Re Barings plc (No 5) (1999) senior managers who failed to supervise a trader whose losses ruined the bank were disqualified for incompetence, not dishonesty.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1d-05", o: "f1d", type: "mr", marks: 1, diff: 2,
@@ -934,7 +934,7 @@
       answer: [0, 1],
       wrong: { 2: "Breaking the order brings penalties, not rights to payment." },
       why: "Acting in breach of a disqualification is a crime, and the person can be made personally liable for the company's debts run up while they acted.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1d-06", o: "f1d", type: "match", marks: 1, diff: 2,
@@ -947,7 +947,7 @@
       cols: ["Yes", "No"],
       answer: [0, 0, 1],
       why: "Persistent filing default and fraud in a winding up are grounds. An honest loss is a normal business risk and does not by itself show unfitness.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1d-07", o: "f1d", type: "mc", marks: 1, diff: 2,
@@ -956,7 +956,7 @@
       answer: 2,
       wrong: { 0: "The bar is wider than the title: any part in management is caught.", 1: "Unpaid involvement in management is barred too." },
       why: "The order covers any part, direct or indirect, in promoting, forming or managing a company, so changing the title or working unpaid does not escape it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1d-08", o: "f1d", type: "mc", marks: 2, diff: 2,
@@ -970,7 +970,7 @@
       answer: 2,
       wrong: { 0: "A conviction connected with a company's promotion, formation or management is a ground.", 1: "Unfitness in an insolvent company is a main ground.", 3: "Persistent filing default is a ground." },
       why: "Disqualification follows misconduct or unfitness: crimes, fraud, filing default and unfit management. Losing a board vote is ordinary business, not misconduct.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1d-09", o: "f1d", type: "mc", marks: 2, diff: 2,
@@ -979,7 +979,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: any part in management is barred.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct: the court may give leave." },
       why: "The bar covers any direct or indirect part in management, whatever the title. The court can, however, give leave for a particular role.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1d-10", o: "f1d", type: "match", marks: 2, diff: 2,
@@ -993,7 +993,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 0],
       why: "Disqualification is ordered by a court for a set period, and only the court can give leave. Unfitness covers incompetence as well as dishonesty.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1d-11", o: "f1d", type: "mc", marks: 2, diff: 3,
@@ -1007,7 +1007,7 @@
       answer: 0,
       wrong: { 1: "Payment is irrelevant; taking part in management is enough.", 2: "The bar covers taking part in management, not only being a director.", 3: "A disqualification order bars the person from managing any company." },
       why: "A disqualified person may not take part, directly or indirectly, in managing any company without leave. Deciding contracts and attending board meetings is management, whatever the title.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1d-12", o: "f1d", type: "mr", marks: 2, diff: 2,
@@ -1022,7 +1022,7 @@
       answer: [0, 2],
       wrong: { 1: "Holding shares as an investor is not management.", 3: "Ordinary employment with no management role is not barred.", 4: "Voting as a shareholder is not managing the company." },
       why: "The order bars being a director and taking part in promoting, forming or managing a company. It does not stop investing or ordinary work.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1d-13", o: "f1d", type: "mc", marks: 2, diff: 2,
@@ -1036,7 +1036,7 @@
       answer: 1,
       wrong: { 0: "Disqualification bars a person; making them pay is a different remedy.", 2: "Disqualification does not affect who owns shares.", 3: "A liquidator controls the company's assets, not the director's." },
       why: "The aim is protection: preventing those whose conduct in a failed company shows them unfit from managing other companies and harming creditors.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1d-14", o: "f1d", type: "match", marks: 2, diff: 3,
@@ -1050,7 +1050,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 0, 1],
       why: "Being a director or taking part in forming a company is barred without leave. Investing in shares or doing a job with no management role is not.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1d-15", o: "f1d", type: "mc", marks: 2, diff: 3,
@@ -1064,7 +1064,7 @@
       answer: 3,
       wrong: { 0: "Unfitness in an insolvent company is a ground without any criminal conviction.", 1: "Disqualification is a court matter; the members' agreement is not needed.", 2: "Unfitness does not require personal gain or dishonesty." },
       why: "Petra was a director of an insolvent company, and her conduct, including poor records and persistent filing default, shows unfitness. A court may disqualify her.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1e-01", o: "f1e", type: "mc", marks: 1, diff: 1,
@@ -1073,7 +1073,7 @@
       answer: 1,
       wrong: { 0: "Express authority is actually given in words by the company.", 2: "Implied actual authority is really given, by implication from the role." },
       why: "Apparent (ostensible) authority arises from the company's representation to an outsider, who relies on it, even where no actual authority was given.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1e-02", o: "f1e", type: "mc", marks: 1, diff: 1,
@@ -1082,7 +1082,7 @@
       answer: 1,
       wrong: { 0: "Appointing a managing director carries the authority usual for that office.", 2: "Usual authority comes from the appointment; no written grant is needed." },
       why: "By appointing a managing director the board gives them, by implication, the authority usually held by someone in that position.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1e-03", o: "f1e", type: "mc", marks: 1, diff: 1,
@@ -1091,7 +1091,7 @@
       answer: 1,
       wrong: { 0: "Being a director gives no authority of one's own to bind the company." },
       why: "The board acts collectively. A single director binds the company only with authority the board has given or appears to have given.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1e-04", o: "f1e", type: "mc", marks: 1, diff: 2,
@@ -1100,7 +1100,7 @@
       answer: 0,
       wrong: { 1: "Bushell v Faith concerns weighted votes on removing a director.", 2: "Re Barings is about disqualification for incompetence." },
       why: "In Freeman & Lockyer (1964) the board let a director act as managing director, so he had apparent authority and the company was bound by his contract with architects.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1e-05", o: "f1e", type: "mr", marks: 1, diff: 2,
@@ -1109,7 +1109,7 @@
       answer: [0, 1],
       wrong: { 2: "An agent cannot create their own authority by claiming it; holding out must come from the company." },
       why: "A director binds the company with actual authority (express or implied) from the board, or with apparent authority where the company has represented that they have it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1e-06", o: "f1e", type: "match", marks: 1, diff: 2,
@@ -1118,7 +1118,7 @@
       cols: ["Express actual", "Apparent"],
       answer: [0, 1],
       why: "A resolution authorising a specific act gives express actual authority. A representation by the company to outsiders gives apparent authority.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1e-07", o: "f1e", type: "mc", marks: 1, diff: 2,
@@ -1127,7 +1127,7 @@
       answer: 0,
       wrong: { 1: "The rule concerns internal procedures for decisions, not forecasts.", 2: "The rule has nothing to do with tax filings." },
       why: "The indoor management rule lets outsiders assume that internal steps, such as a resolution needed under the articles, have been properly taken.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1e-08", o: "f1e", type: "mc", marks: 2, diff: 2,
@@ -1141,7 +1141,7 @@
       answer: 1,
       wrong: { 0: "The length of the articles does not matter.", 2: "A contract signed by the managing director is the normal case where the rule helps.", 3: "A company's regret does not take away the outsider's protection." },
       why: "The rule protects outsiders acting in good faith. One who knew, or should have suspected, that the internal procedure was not followed cannot rely on it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1e-09", o: "f1e", type: "mc", marks: 2, diff: 2,
@@ -1150,7 +1150,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: apparent authority comes from the company's holding out.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: that is the scope of usual authority." },
       why: "A managing director has implied authority for contracts normally made in running the business. Apparent authority depends on the principal's representation, not on the agent's own claims.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1e-10", o: "f1e", type: "match", marks: 2, diff: 2,
@@ -1164,7 +1164,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 0, 1],
       why: "The board has actual authority under the articles; Hely-Hutchinson shows conduct can create implied actual authority; apparent authority needs reliance. Under Turquand outsiders need not check internal records.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1e-11", o: "f1e", type: "mc", marks: 2, diff: 3,
@@ -1178,7 +1178,7 @@
       answer: 3,
       wrong: { 0: "Percival v Wright concerns to whom directors owe their duties.", 1: "Re D'Jan concerns the duty of care and skill.", 2: "Regal (Hastings) concerns profiting from a directorship." },
       why: "In Hely-Hutchinson v Brayhead (1968) a chairman acting as de facto chief executive with the board's acquiescence had implied actual authority, arising from that conduct, to give guarantees.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1e-12", o: "f1e", type: "mr", marks: 2, diff: 2,
@@ -1193,7 +1193,7 @@
       answer: [0, 2],
       wrong: { 1: "Apparent authority exists precisely where there may be no actual appointment.", 3: "No members' resolution is needed for an ordinary contract.", 4: "Whether the agent is paid is irrelevant to authority." },
       why: "Apparent authority arises where the company, usually through its board, represents that the agent has authority and the outsider relies on that when contracting.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1e-13", o: "f1e", type: "mc", marks: 2, diff: 2,
@@ -1207,7 +1207,7 @@
       answer: 1,
       wrong: { 0: "Being a director gives no authority of one's own to bind the company.", 2: "Fairness of the price does not create authority.", 3: "Apparent authority needs a representation by the company, not by the agent." },
       why: "Without actual or apparent authority Halvard cannot bind Ketley. As with any unauthorised act of an agent, the company may choose to ratify the contract afterwards.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1e-14", o: "f1e", type: "match", marks: 2, diff: 3,
@@ -1221,7 +1221,7 @@
       cols: ["Bound", "Not bound"],
       answer: [0, 1, 0, 1],
       why: "Furniture falls within a managing director's usual authority. An ordinary director has none of their own. Holding out gives apparent authority (Freeman & Lockyer). An outsider who knew of the refusal cannot rely on authority or Turquand.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1e-15", o: "f1e", type: "mc", marks: 2, diff: 3,
@@ -1235,7 +1235,7 @@
       answer: 3,
       wrong: { 0: "An internal requirement does not defeat an outsider acting in good faith under Turquand.", 1: "Outsiders need not inspect internal records unless put on inquiry.", 2: "No later approval by members is needed for the outsider to rely on the rule." },
       why: "Under Royal British Bank v Turquand an outsider who has no reason to suspect a problem may assume internal procedures, such as a board resolution, were followed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1f-01", o: "f1f", type: "mc", marks: 1, diff: 1,
@@ -1244,7 +1244,7 @@
       answer: 1,
       wrong: { 0: "A power may be used profitably and still for an improper purpose.", 2: "The duty concerns why a power is used, not how long it lasts." },
       why: "The duty to act within powers includes using powers only for their proper purposes, as Howard Smith v Ampol Petroleum showed for a share issue.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1f-02", o: "f1f", type: "mc", marks: 1, diff: 1,
@@ -1253,7 +1253,7 @@
       answer: 0,
       wrong: { 1: "The duty is to the members as a whole, not to one shareholder.", 2: "Acting for their own benefit is exactly what the duty forbids." },
       why: "The duty to promote the company's success is judged by the benefit of the members as a whole, while having regard to other interests such as employees and the environment.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1f-03", o: "f1f", type: "mc", marks: 1, diff: 2,
@@ -1262,7 +1262,7 @@
       answer: 0,
       wrong: { 1: "Regal (Hastings) v Gulliver held directors liable even though the company could not afford the opportunity." },
       why: "The no-profit rule is strict. In Regal (Hastings) v Gulliver (1942) directors acting in good faith still had to account for profits made through their position.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1f-04", o: "f1f", type: "mc", marks: 1, diff: 2,
@@ -1271,7 +1271,7 @@
       answer: 1,
       wrong: { 0: "The test also takes account of the greater skill this director actually has.", 2: "There is an objective minimum; lower skill does not lower the standard." },
       why: "The test has two parts: an objective minimum for anyone in the role, and a subjective part raising it for a director's own greater knowledge, skill and experience.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1f-05", o: "f1f", type: "mr", marks: 1, diff: 2,
@@ -1280,7 +1280,7 @@
       answer: [0, 1],
       wrong: { 2: "A director's personal interests are not a factor; putting them first may breach the duty." },
       why: "In promoting the company's success, directors must consider factors such as the long term, employees, suppliers and customers, the community and environment, reputation and fairness between members.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1f-06", o: "f1f", type: "match", marks: 1, diff: 2,
@@ -1289,7 +1289,7 @@
       cols: ["Care and skill", "Avoiding conflicts", "Proper purposes"],
       answer: [0, 1, 2],
       why: "Re D'Jan: signing a form unread was careless. IDC v Cooley: a director took a contract for himself. Howard Smith: shares were issued for an improper purpose.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1f-07", o: "f1f", type: "mc", marks: 1, diff: 2,
@@ -1298,7 +1298,7 @@
       answer: 0,
       wrong: { 1: "Executive directors commonly hold service contracts lawfully.", 2: "Directors may hold shares in their company." },
       why: "A director must not accept a benefit from a third party given because of the directorship or anything done as director, such as a secret commission.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1f-08", o: "f1f", type: "mc", marks: 2, diff: 2,
@@ -1312,7 +1312,7 @@
       answer: 2,
       wrong: { 0: "Exercising independent judgement is a general duty.", 1: "Avoiding conflicts of interest is a general duty.", 3: "Acting within powers is a general duty." },
       why: "Directors must act properly, in good faith and with care, but they do not guarantee results. A loss alone is not a breach of duty.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1f-09", o: "f1f", type: "mc", marks: 2, diff: 2,
@@ -1321,7 +1321,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: honesty does not cure an improper purpose.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct, as Howard Smith v Ampol Petroleum shows." },
       why: "Issuing shares to alter control rather than to raise capital was an improper purpose in Howard Smith v Ampol Petroleum, even though the directors believed it was for the company's good.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1f-10", o: "f1f", type: "match", marks: 2, diff: 2,
@@ -1335,7 +1335,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 0],
       why: "Interests in proposed transactions must be declared. The care test has an objective minimum as well as a subjective part. Account of profits is a remedy, and the duties are owed to the company.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1f-11", o: "f1f", type: "mc", marks: 2, diff: 3,
@@ -1349,7 +1349,7 @@
       answer: 3,
       wrong: { 0: "In Regal (Hastings) v Gulliver it did not matter that the company could not take the opportunity.", 1: "Good faith is no defence to the strict rule against profiting from the position.", 2: "The company need not have suffered a loss; the profit itself must be handed over." },
       why: "Ffion learned of the opportunity as a director. Under the duty to avoid conflicts, illustrated by Regal (Hastings) v Gulliver, she must account for the profit, unless the conflict was properly authorised.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1f-12", o: "f1f", type: "mr", marks: 2, diff: 2,
@@ -1364,7 +1364,7 @@
       answer: [0, 2],
       wrong: { 1: "Auditors have no claim arising from a director's breach of duty to the company.", 3: "Remedies are owed to the company, and none transfers a director's home to members.", 4: "Ending the company's existence is not a remedy for a director's breach." },
       why: "Civil remedies for breach of duty include an account of profits, compensation (damages), setting aside a contract and an injunction.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1f-13", o: "f1f", type: "mc", marks: 2, diff: 3,
@@ -1378,7 +1378,7 @@
       answer: 1,
       wrong: { 0: "Non-executives owe the same duty, and the test also takes account of Dorian's skill.", 2: "The test is not his own belief; it has an objective minimum and a subjective raising.", 3: "The objective part looks at the functions this director carries out, raised by his own skill." },
       why: "The test sets an objective minimum for a person in his position and raises it for the general knowledge, skill and experience he actually has. As an accountant, he should have spotted the error.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1f-14", o: "f1f", type: "match", marks: 2, diff: 2,
@@ -1392,7 +1392,7 @@
       cols: ["Independent judgement", "Benefits from third parties", "Care and skill", "Within powers"],
       answer: [0, 1, 2, 3],
       why: "Following an outsider's orders fails independent judgement; a bribe is a benefit from a third party; signing unread fails care and skill; using a share issue to keep control is an improper purpose.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1f-15", o: "f1f", type: "mc", marks: 2, diff: 2,
@@ -1406,7 +1406,7 @@
       answer: 3,
       wrong: { 0: "Percival v Wright concerns duties to individual shareholders.", 1: "Re D'Jan concerns care and skill.", 2: "Freeman & Lockyer concerns apparent authority, not conflicts." },
       why: "In IDC v Cooley (1972) a managing director who resigned on false grounds to take a contract offered to him personally had to account for his profit for breaching the duty to avoid conflicts.",
-      rev: []
+      rev: ['fact']
     },
     {
       id: "f1g-01", o: "f1g", type: "mc", marks: 1, diff: 1,
@@ -1415,7 +1415,7 @@
       answer: 1,
       wrong: { 0: "A fixed charge is security over property, not a sale to or from a director.", 2: "A pre-incorporation contract is made before a company exists." },
       why: "A deal in which a company buys from or sells to a director, or a connected person, a non-cash asset of substantial value is a substantial property transaction.",
-      rev: []
+      rev: ['fact']
     },
     {
       id: "f1g-02", o: "f1g", type: "mc", marks: 1, diff: 1,
@@ -1424,7 +1424,7 @@
       answer: 2,
       wrong: { 0: "The board includes the conflicted director, so its approval is not enough.", 1: "The auditor reports on the accounts and approves no transactions." },
       why: "Because a director is on both sides, the law gives the decision to the members, who can judge the deal independently.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1g-03", o: "f1g", type: "mc", marks: 1, diff: 2,
@@ -1433,7 +1433,7 @@
       answer: 1,
       wrong: { 0: "The deal is voidable at the company's choice, not automatically void." },
       why: "An unapproved substantial property transaction is voidable by the company, which may choose to keep it; the director must also account for gains and make good losses.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1g-04", o: "f1g", type: "mc", marks: 1, diff: 2,
@@ -1442,7 +1442,7 @@
       answer: 2,
       wrong: { 0: "Directors sign contracts for the company all the time.", 1: "The board, not the members, usually manages the company." },
       why: "In these deals the director's personal interest conflicts with the duty to the company, so the members, not the conflicted board, decide.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1g-05", o: "f1g", type: "mr", marks: 1, diff: 2,
@@ -1451,7 +1451,7 @@
       answer: [0, 1],
       wrong: { 2: "A passing acquaintance has no connection the law recognises." },
       why: "Connected persons include close family members and companies a director controls, so the controls cannot be dodged by dealing through them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1g-06", o: "f1g", type: "match", marks: 1, diff: 2,
@@ -1460,7 +1460,7 @@
       cols: ["Company can end it on reasonable notice", "Voidable by the company"],
       answer: [0, 1],
       why: "Without approval, the long-term guarantee in a service contract does not bind the company, which can end it on reasonable notice. An unapproved property deal is voidable.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1g-07", o: "f1g", type: "mc", marks: 1, diff: 2,
@@ -1469,7 +1469,7 @@
       answer: 0,
       wrong: { 1: "There is nothing to transfer; the duty is to disclose.", 2: "Hiding the interest would be a breach." },
       why: "Directors must declare the nature and extent of any direct or indirect interest in a proposed transaction or arrangement with the company.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1g-08", o: "f1g", type: "mc", marks: 2, diff: 2,
@@ -1483,7 +1483,7 @@
       answer: 3,
       wrong: { 0: "Loans to directors are controlled and need the members' approval.", 1: "Long guaranteed service contracts need the members' approval.", 2: "A substantial property transaction needs the members' approval." },
       why: "Members must approve loans, long guaranteed service contracts and substantial property deals. A small purchase on ordinary terms is not a substantial property transaction.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1g-09", o: "f1g", type: "mc", marks: 2, diff: 2,
@@ -1492,7 +1492,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: the rules cover connected persons such as a spouse.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct: the director must account for gains and indemnify losses." },
       why: "The controls extend to connected persons. Where the deal is not approved, the director is liable to account for any gain and to make good any loss.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1g-10", o: "f1g", type: "match", marks: 2, diff: 2,
@@ -1506,7 +1506,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 0],
       why: "Members must approve loss-of-office payments and long contracts, and may do so. Declaring an interest does not replace members' approval of a property deal. Small advances for business expenses are an exception for loans.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1g-11", o: "f1g", type: "mc", marks: 2, diff: 3,
@@ -1520,7 +1520,7 @@
       answer: 3,
       wrong: { 0: "Declaring an interest does not replace the members' approval.", 1: "The deal is voidable, not void, and Leopold is liable for his gain.", 2: "The company, not the auditor, may avoid the deal." },
       why: "This is a substantial property transaction needing members' approval. Without it, the sale is voidable by the company and Leopold must account for any gain and make good any loss.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1g-12", o: "f1g", type: "mr", marks: 2, diff: 2,
@@ -1535,7 +1535,7 @@
       answer: [0, 2],
       wrong: { 1: "An ordinary sale to an unconnected customer involves no director's interest.", 3: "Appointing an auditor is a members' decision but not a deal with a director.", 4: "A dividend to all members equally is not a deal with a director." },
       why: "Loans to directors and long service contracts benefit a director personally, so members must approve them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1g-13", o: "f1g", type: "mc", marks: 2, diff: 3,
@@ -1549,7 +1549,7 @@
       answer: 2,
       wrong: { 0: "Only the long-term guarantee fails; the contract itself, and past pay, stand.", 1: "Without approval, the guaranteed term does not bind the company.", 3: "The contract's terms do not affect whether she holds office." },
       why: "A long guaranteed term that the members have not approved does not bind the company. The contract is treated as one the company can end by reasonable notice.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1g-14", o: "f1g", type: "match", marks: 2, diff: 2,
@@ -1563,7 +1563,7 @@
       cols: ["Yes", "No"],
       answer: [0, 0, 1, 0],
       why: "A substantial deal with a connected person, security for a director's borrowing, and an extra loss-of-office payment all need members' approval. Ordinary purchases from outsiders do not.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1g-15", o: "f1g", type: "mc", marks: 2, diff: 2,
@@ -1577,7 +1577,7 @@
       answer: 0,
       wrong: { 1: "Resignation is not required; the safeguard is disclosure and members' approval.", 2: "Board approval alone is not enough for a substantial property deal with a connected person.", 3: "Auditors do not approve or sign company contracts." },
       why: "A company Harriet controls is a connected person, so buying a substantial asset from it is a substantial property transaction needing members' approval, and Harriet must declare her interest.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -1597,7 +1597,7 @@
           answer: 2,
           wrong: { 0: "Apparent authority does not need an appointment; it arises from the board's holding out.", 1: "A managing director usually has authority to buy equipment for the business.", 3: "The company is bound through apparent authority without ratification." },
           why: "As in Freeman & Lockyer v Buckhurst Park Properties, the board knowingly let Yolanda act as managing director. Buying machinery is within that usual role, and Sandrock relied on it, so Bellcourt is bound.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-f1-01-2", type: "mr", marks: 2, diff: 2,
@@ -1612,7 +1612,7 @@
           answer: [1, 3],
           wrong: { 0: "Regal (Hastings) v Gulliver shows the company's inability to take the opportunity is no defence.", 2: "The rule against profiting from the position applies even to directors acting in good faith.", 4: "Directors' duties are owed to the company, not to each member." },
           why: "Aurelio learned of the sawmill as a director, so exploiting it breached the duty to avoid conflicts. He must account for the profit, whatever the company's finances or his good faith.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-f1-01-3", type: "match", marks: 2, diff: 3,
@@ -1626,10 +1626,10 @@
           cols: ["Yes", "No"],
           answer: [0, 0, 1, 1],
           why: "Members can remove a director by ordinary resolution, with special notice, whatever the articles or his contract say. Because he has the right to be heard, a meeting is needed, and his claim for damages under the contract survives.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };
