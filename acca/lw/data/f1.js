@@ -629,7 +629,7 @@
       answer: 3,
       wrong: { 0: "A company, not only an individual, can be a shadow director if the board is used to following its instructions.", 1: "A person whose instructions the board habitually follows is a shadow director, whether or not a shareholder.", 2: "Anyone, including a lender, can be a shadow director if the board is accustomed to act on their instructions." },
       why: "Advice given in a professional capacity does not make the adviser a shadow director, even if the board acts on it.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "f1b-09", o: "f1b", type: "mc", marks: 2, diff: 2,
@@ -690,7 +690,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 0, 1],
       why: "A shadow director is someone whose instructions the board is accustomed to follow. Ardal and Holdwell fit; a company can be a shadow director. The auditor advises professionally, and acting once on a complaint is not a habit of obedience.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "f1b-14", o: "f1b", type: "mc", marks: 2, diff: 2,
@@ -1406,7 +1406,7 @@
       answer: 3,
       wrong: { 0: "Percival v Wright concerns duties to individual shareholders.", 1: "Re D'Jan concerns care and skill.", 2: "Freeman & Lockyer concerns apparent authority, not conflicts." },
       why: "In IDC v Cooley (1972) a managing director who resigned on false grounds to take a contract offered to him personally had to account for his profit for breaching the duty to avoid conflicts.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "f1g-01", o: "f1g", type: "mc", marks: 1, diff: 1,
@@ -1415,7 +1415,7 @@
       answer: 1,
       wrong: { 0: "A fixed charge is security over property, not a sale to or from a director.", 2: "A pre-incorporation contract is made before a company exists." },
       why: "A deal in which a company buys from or sells to a director, or a connected person, a non-cash asset of substantial value is a substantial property transaction.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "f1g-02", o: "f1g", type: "mc", marks: 1, diff: 1,

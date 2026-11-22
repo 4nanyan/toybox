@@ -606,7 +606,7 @@
       answer: 2,
       wrong: { 0: "Hely-Hutchinson v Brayhead was decided on implied actual authority.", 1: "Great Northern Railway v Swaffield concerns agency of necessity." },
       why: "In Freeman & Lockyer the board let the director act as managing director, which represented that he had that office's authority, so the company was bound to the architects.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "d1c-05", o: "d1c", type: "mr", marks: 1, diff: 1,

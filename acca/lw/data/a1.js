@@ -441,7 +441,7 @@
       answer: 1,
       wrong: { 0: "Privatisation moves ownership from the state to private owners, the opposite direction.", 2: "Decentralisation moves power to local or regional bodies; it does not transfer ownership to the state." },
       why: "Nationalisation transfers private industries into state ownership. It is a political decision that changes the economic system and needs new law to carry it out.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "a1a-15", o: "a1a", type: "match", marks: 2, diff: 2,
@@ -955,7 +955,7 @@
       answer: 3,
       wrong: { 0: "Distinguishing is the main way to avoid a precedent.", 1: "Decisions of lower courts do not bind higher courts.", 2: "A higher court can overrule a precedent." },
       why: "A binding ratio does not lose force with age. It can be avoided by distinguishing, because it came from a lower court, or by being overruled by a higher court.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "a1d-14", o: "a1d", type: "mc", marks: 1, diff: 1,
@@ -1171,7 +1171,7 @@
           answer: [0, 2],
           wrong: { 1: "That remark was not needed for the decision, so it is obiter dicta and only persuasive.", 3: "A precedent binds later cases on the same point whoever the parties are.", 4: "A precedent does not expire with age." },
           why: "A higher court's ratio binds lower courts in cases with the same material facts, unless the case can be distinguished. Remarks made in passing are obiter and persuade only.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-a1-01-3", type: "mc", marks: 1, diff: 1,
@@ -1192,7 +1192,7 @@
           rev: ['solve', 'fact']
         }
       ],
-      rev: ['fact']
+      rev: ['solve', 'fact']
     }
   ]
 };

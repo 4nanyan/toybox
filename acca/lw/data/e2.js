@@ -1184,7 +1184,7 @@
       answer: [0, 3],
       wrong: { 1: "Failure to register does not make the directors liable for the debt.", 2: "The debt survives; only the security fails.", 4: "The charge is void against other creditors, so it loses priority." },
       why: "An unregistered charge is void against a liquidator, an administrator and creditors, so in a liquidation the lender loses its security and proves for the debt as an unsecured creditor.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "e2f-06", o: "e2f", type: "mc", marks: 1, diff: 2,

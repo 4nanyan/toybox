@@ -502,7 +502,7 @@
       answer: 1,
       wrong: { 0: "A vague rumour is not specific or precise, and Emrys does not know that it came from an inside source." },
       why: "An insider must have inside information, specific or precise and unpublished, knowing that it is inside information from an inside source. A vague rumour from an unknown stranger meets neither test.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "h1a-07", o: "h1a", type: "mc", marks: 1, diff: 2,
@@ -1510,7 +1510,7 @@
       answer: 1,
       wrong: { 0: "A relevant body is an organisation, such as a company or partnership; a sole trader is an individual." },
       why: "Relevant bodies are organisations: companies and partnerships. A sole trader is an individual, who is liable for their own offence if they help another evade tax.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "h1g-04", o: "h1g", type: "mr", marks: 1, diff: 1,
@@ -1578,7 +1578,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "Avoidance is lawful. The body needs no knowledge to be liable, and so no approval by its directors either. Its defence is to show reasonable prevention procedures.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "h1g-10", o: "h1g", type: "mc", marks: 2, diff: 2,
@@ -1616,7 +1616,7 @@
       answer: 3,
       wrong: { 0: "The corporate offence needs no authorisation by the company.", 1: "The corporate offence needs no knowledge by the directors.", 2: "Customers who buy because of a false statement are deceived; their choice is no defence." },
       why: "Raffaella, an associated person, commits fraud by a false representation intended to benefit Dunmore. With no reasonable prevention procedures, Dunmore has no defence and may be liable for failing to prevent it.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "h1g-13", o: "h1g", type: "mc", marks: 2, diff: 1,
@@ -1777,7 +1777,7 @@
       answer: [0, 3],
       wrong: { 1: "Intent to defraud is the test for fraudulent trading.", 2: "A personal guarantee is a separate matter between the director and a lender.", 4: "A shareholder vote is not an element of the claim." },
       why: "Wrongful trading needs an insolvent liquidation and a time before it when the director knew or ought to have concluded that there was no reasonable prospect of avoiding it.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "h1h-12", o: "h1h", type: "mc", marks: 2, diff: 2,
@@ -1853,7 +1853,7 @@
           cols: ["Dealing", "Disclosing", "No offence"],
           answer: [0, 1, 0, 2],
           why: "Ingrid, a primary insider, deals and discloses the news outside the proper course of her job. Rupert, knowing it came from her, is a secondary insider who deals. Announcing the news is how inside information should be made public.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-h1-01-2", type: "mr", marks: 2, diff: 2,
@@ -1885,7 +1885,7 @@
           rev: ['solve', 'fact']
         }
       ],
-      rev: ['fact']
+      rev: ['solve', 'fact']
     }
   ]
 };
