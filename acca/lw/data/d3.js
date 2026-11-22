@@ -1168,6 +1168,47 @@
       wrong: { 0: "Adams v Cape rejected treating a group as a single economic unit in this way.", 1: "Using a structure to limit future liability is lawful; it is evasion of existing duties that is not.", 2: "Shareholders have limited liability and are further removed still." },
       why: "Adams v Cape Industries held that each company in a group is separate and that structuring a group to limit future liability is not a reason to pierce the veil.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "d3c-16", o: "d3c", type: "mc", marks: 1, diff: 2,
+      stem: "Which of the following is NOT a requirement for a public company?",
+      options: [
+        "Allotted share capital of at least £50,000",
+        "At least two directors",
+        "At least two members"
+      ],
+      answer: 2,
+      wrong: { 0: "A public company needs allotted shares of at least the authorised minimum, £50,000, before it may trade.", 1: "A public company must have at least two directors; a private company needs only one." },
+      why: "Under the Companies Act 2006 any company, public or private, may be formed and run with a single member. The £50,000 authorised minimum and the second director are extra requirements for a public company.",
+      rev: []
+    },
+    {
+      id: "d3d-16", o: "d3d", type: "mc", marks: 2, diff: 2,
+      stem: "Which of the following is NOT a consequence of a company's separate legal personality?",
+      options: [
+        "The company owns its property in its own name",
+        "The company can sue and be sued in its own name",
+        "The company continues to exist when its members die",
+        "The members own the company's assets in proportion to their shares"
+      ],
+      answer: 3,
+      wrong: { 0: "Because the company is a person, its assets belong to it, not to its members.", 1: "Being a legal person, the company is the proper party to its own legal actions.", 2: "Perpetual succession: a change of members does not affect the company's existence." },
+      why: "A member owns shares, not a share of the company's assets: the assets belong to the company itself (Macaura v Northern Assurance). Owning property, suing and perpetual succession all follow from separate personality.",
+      rev: []
+    },
+    {
+      id: "d3e-16", o: "d3e", type: "mc", marks: 2, diff: 3,
+      stem: "Which of the following is NOT a case in which the law may look behind the veil of incorporation?",
+      options: [
+        "A director is made to contribute for wrongful trading under s.214 Insolvency Act 1986",
+        "A sole shareholder runs the company as its paid managing director",
+        "A company is formed to evade a legal duty its owner already owes",
+        "A disqualified director takes part in managing a company"
+      ],
+      answer: 1,
+      wrong: { 0: "Section 214 makes directors personally contribute to the company's assets, a statutory lifting of the veil.", 2: "The courts lift the veil where a company is a facade to evade an existing obligation (Gilford Motor v Horne).", 3: "A disqualified person who manages a company is personally liable for its debts under the Company Directors Disqualification Act 1986 s.15." },
+      why: "Owning all the shares and also working for the company is lawful and keeps the veil intact: Salomon v Salomon, and Lee v Lee's Air Farming, where the sole owner was still the company's employee.",
+      rev: []
     }
   ],
   mtq: [
@@ -1219,6 +1260,99 @@
         }
       ],
       rev: ['solve', 'fact']
+    },
+    {
+      id: "mtq-d3-02", area: "d", o: ["d3b", "d3d", "d3e"],
+      scenario: "Tobias Renwick ran a catering business as a sole trader. He then formed Renwick Catering Ltd and sold the business to it. He holds 99 of its 100 shares, all fully paid, and his partner Esme holds the other one. Tobias is the sole director. He insured the company's delivery van against fire in his own name, and the van has now been destroyed by fire. Two years later the company goes into insolvent liquidation owing its suppliers $80,000. The liquidator finds that Tobias kept trading for six months after he knew there was no reasonable prospect of the company avoiding insolvent liquidation, and took no steps to cut the creditors' losses.",
+      items: [
+        {
+          id: "mtq-d3-02-1", type: "mc", marks: 2, diff: 2,
+          stem: "Can Tobias recover the value of the van under his fire policy?",
+          options: [
+            "Yes, because he holds 99% of the company's shares",
+            "Yes, because he is the company's sole director",
+            "No, because the van belongs to the company, not to him",
+            "No, because a van used in business cannot be insured"
+          ],
+          answer: 2,
+          wrong: { 0: "A shareholder, even of 99%, has no interest in the company's assets, only in its shares.", 1: "Being a director gives no property in the company's assets.", 3: "The company itself could insure its van; the problem is who took out the policy." },
+          why: "The van is the company's property, so Tobias has no insurable interest in it, whatever his shareholding (Macaura v Northern Assurance). The company was not a party to his policy.",
+          rev: []
+        },
+        {
+          id: "mtq-d3-02-2", type: "mr", marks: 2, diff: 2,
+          stem: "Which TWO statements about the $80,000 owed to the suppliers are correct?",
+          options: [
+            "As members, Tobias and Esme owe nothing more, as their shares are fully paid",
+            "The company itself is liable for the whole $80,000",
+            "Tobias and Esme share the debt in the ratio 99 to 1",
+            "Tobias is liable as a member because he holds more than 90% of the shares",
+            "The suppliers may sue Tobias as a member because the company is in effect his business"
+          ],
+          answer: [0, 1],
+          wrong: { 2: "Members of a limited company are not liable for its debts in any proportion once their shares are paid.", 3: "No shareholding, however large, makes a member liable for the company's debts.", 4: "A one-person company is still a separate person (Salomon v Salomon)." },
+          why: "The company is a separate legal person and owes its own debts. Limited liability means a member's liability ends with any amount unpaid on the shares, here nothing (Salomon v Salomon).",
+          rev: []
+        },
+        {
+          id: "mtq-d3-02-3", type: "mc", marks: 2, diff: 3,
+          stem: "What is the effect of the liquidator's finding about Tobias's trading?",
+          options: [
+            "Tobias is liable only if he intended to defraud the creditors",
+            "Only a creditor, not the liquidator, may take action against Tobias",
+            "Esme must also contribute, as a member of the company",
+            "The court may order Tobias to contribute to the company's assets"
+          ],
+          answer: 3,
+          wrong: { 0: "Intent to defraud is needed for fraudulent trading under s.213, the neighbouring rule; s.214 needs none.", 1: "An action for wrongful trading is brought by the liquidator (or an administrator).", 2: "Section 214 applies to directors, not to members as such, and Esme was not a director." },
+          why: "Wrongful trading, s.214 Insolvency Act 1986: a director who knew or ought to have concluded that insolvent liquidation could not reasonably be avoided, and did not take every step to minimise creditors' losses, may be ordered on the liquidator's application to contribute to the company's assets.",
+          rev: []
+        }
+      ],
+      rev: []
+    },
+    {
+      id: "mtq-d3-03", area: "d", o: ["d3a", "d3c", "d3d"],
+      scenario: "Hollis, Imre and Juno run a bakery as an ordinary partnership, owning its ovens and van between them. They plan to incorporate the business. Hollis wants a private limited company. Imre and Juno would prefer a public limited company, so that they can later raise money by offering shares to the public. They ask how the business forms they are considering differ.",
+      items: [
+        {
+          id: "mtq-d3-03-1", type: "match", marks: 4, diff: 2,
+          stem: "Match each statement to the one business form it describes.",
+          rows: [
+            "It must have at least two directors",
+            "It may not offer its shares to the public",
+            "Its owners are personally liable, jointly with each other, for all its debts",
+            "It needs allotted share capital of at least £50,000 before it may trade"
+          ],
+          cols: ["Ordinary partnership", "Private limited company", "Public limited company"],
+          answer: [2, 1, 0, 2],
+          why: "A public company needs two directors and a trading certificate showing allotted share capital of at least the £50,000 authorised minimum. A private company may not offer its shares to the public. Partners in an ordinary partnership are jointly liable without limit for the firm's debts.",
+          rev: []
+        },
+        {
+          id: "mtq-d3-03-2", type: "mc", marks: 1, diff: 1,
+          stem: "If they form a private company, how many members must it have at the least?",
+          options: ["One", "Two", "Three"],
+          answer: 0,
+          wrong: { 1: "Two is the minimum number of directors of a public company, not of members.", 2: "The minimum number of members does not depend on how many founders there are." },
+          why: "Under the Companies Act 2006 a private company, and also a public one, may be formed with a single member.",
+          rev: []
+        },
+        {
+          id: "mtq-d3-03-3", type: "mc", marks: 1, diff: 2,
+          stem: "Once the business has been sold to the new company, who owns the ovens and the van?",
+          options: [
+            "The three founders jointly",
+            "The members in proportion to their shares",
+            "The company"
+          ],
+          answer: 2,
+          wrong: { 0: "Joint ownership ended when the partners sold the assets to the company.", 1: "Members own shares in the company, not its assets." },
+          why: "A company is a legal person separate from its members and owns its own property; the founders now own shares (Macaura v Northern Assurance).",
+          rev: []
+        }
+      ],
+      rev: []
     }
   ]
 };

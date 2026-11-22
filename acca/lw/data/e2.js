@@ -1300,6 +1300,47 @@
       answer: [0, 1, 0, 1],
       why: "Lowther's registered charge is valid security. Mardale's unregistered charge is void against the liquidator, so it cannot enforce it and has no priority, but its debt remains and it proves as an unsecured creditor.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "e2a-15", o: "e2a", type: "mc", marks: 1, diff: 2,
+      stem: "Which of the following statements about a company's power to borrow is NOT correct?",
+      options: [
+        "A company may borrow only with an ordinary resolution of its members",
+        "A trading company has an implied power to borrow for its business",
+        "A public company may not borrow until it has a trading certificate"
+      ],
+      answer: 0,
+      wrong: { 1: "A trading company has an implied power to borrow for the purposes of its business.", 2: "Under s.761 Companies Act 2006 a public company may not do business or exercise any borrowing powers without a trading certificate." },
+      why: "Borrowing is a matter for the directors, who exercise the company's powers under the articles; no members' resolution is needed unless the articles say so.",
+      rev: []
+    },
+    {
+      id: "e2b-15", o: "e2b", type: "mc", marks: 2, diff: 2,
+      stem: "Which of the following is NOT a feature of a debenture?",
+      options: [
+        "It is a document that creates or records a debt of the company",
+        "It may be secured by a charge, or be unsecured",
+        "It may be issued at a discount to its nominal value",
+        "It makes its holder a member of the company"
+      ],
+      answer: 3,
+      wrong: { 0: "A debenture is the written record of a company's borrowing.", 1: "A debenture may carry a fixed or floating charge, or none.", 2: "Unlike shares, debentures may be issued at a discount." },
+      why: "A debenture holder is a creditor of the company, not a member: it has no vote and is owed its interest and capital as debts.",
+      rev: []
+    },
+    {
+      id: "e2f-16", o: "e2f", type: "mc", marks: 2, diff: 3,
+      stem: "Which of the following statements about registering a charge created by a company is NOT correct?",
+      options: [
+        "The period for delivery is 21 days beginning with the day after the charge is created",
+        "Any person interested in the charge may deliver it for registration",
+        "An unregistered charge is void against the company while it is a going concern",
+        "The court may extend the period for registration"
+      ],
+      answer: 2,
+      wrong: { 0: "Section 859A Companies Act 2006 sets 21 days beginning with the day after creation.", 1: "The company or any person interested in the charge may deliver it (s.859A).", 3: "Section 859F lets the court extend the period, for example where the omission was accidental." },
+      why: "Section 859H: a charge not registered in time is void against a liquidator, an administrator and creditors of the company. It stays valid against the company itself, and the money secured becomes payable at once.",
+      rev: []
     }
   ],
   mtq: [
@@ -1360,6 +1401,91 @@
         }
       ],
       rev: ['solve', 'fact']
+    },
+    {
+      id: "mtq-e2-02", area: "e", o: ["e2d", "e2f"],
+      scenario: "On 1 March Ravensholt Ltd borrows $200,000 from Sturridge Bank and on the same day signs a fixed charge over its warehouse to secure the loan. Sturridge's staff forget to deliver the charge for registration until 10 April, when the Registrar refuses it as out of time. Ravensholt is still trading, but its finances are weak.",
+      items: [
+        {
+          id: "mtq-e2-02-1", type: "match", marks: 4, diff: 2,
+          stem: "Are the following statements about Sturridge's charge true or false?",
+          rows: [
+            "The charge is void against a liquidator or creditor of Ravensholt",
+            "The $200,000 became repayable at once when the charge became void",
+            "Sturridge had 28 days after creation to deliver the charge",
+            "Only Ravensholt, and not Sturridge, could deliver the charge for registration"
+          ],
+          cols: ["True", "False"],
+          answer: [0, 0, 1, 1],
+          why: "Section 859A Companies Act 2006: the company or any person interested may deliver a charge within 21 days beginning with the day after creation. Section 859H: if not, it is void against a liquidator, administrator and creditors, and the money secured is immediately payable.",
+          rev: []
+        },
+        {
+          id: "mtq-e2-02-2", type: "mc", marks: 2, diff: 2,
+          stem: "Sturridge wants to save its security. What can it do?",
+          options: [
+            "Register the charge late on paying a penalty fee",
+            "Ask the Secretary of State to extend the period",
+            "Apply to the court to extend the period",
+            "Rely on the charge, since Ravensholt signed it"
+          ],
+          answer: 2,
+          wrong: { 0: "The Registrar cannot accept a late charge without a court order; no fee cures the delay.", 1: "The power to extend the period lies with the court, not the Secretary of State.", 3: "Signing the charge does not stop it being void against a liquidator and creditors." },
+          why: "Section 859F: the court may extend the period for delivery if the failure was accidental or due to inadvertence or another sufficient cause, or would not prejudice creditors or shareholders, or it is otherwise just and equitable.",
+          rev: []
+        }
+      ],
+      rev: []
+    },
+    {
+      id: "mtq-e2-03", area: "e", o: ["e2a", "e2c", "e2d"],
+      scenario: "Ulverby plc has just been registered as a public company and is waiting for its trading certificate. Once it has one, it plans to issue 6% debentures secured by a floating charge over all its assets to Vantage Pension Fund. The debenture will contain no clause about automatic crystallisation. Xanthe Moore will buy $10,000 of the debentures. Yusuf Darr already holds 5,000 of Ulverby's ordinary shares.",
+      items: [
+        {
+          id: "mtq-e2-03-1", type: "mc", marks: 2, diff: 2,
+          stem: "What is Ulverby's position on borrowing before its trading certificate is issued?",
+          options: [
+            "It may borrow only up to $50,000",
+            "It may not exercise any borrowing powers",
+            "It may borrow if its articles say so expressly",
+            "It may borrow with an ordinary resolution"
+          ],
+          answer: 1,
+          wrong: { 0: "The authorised minimum is the share capital needed for a trading certificate, not a borrowing limit.", 2: "An express power in the articles does not remove the need for a trading certificate.", 3: "No resolution of the members removes the statutory bar." },
+          why: "Section 761 Companies Act 2006: a company registered as public must not do business or exercise any borrowing powers until the Registrar has issued a trading certificate.",
+          rev: []
+        },
+        {
+          id: "mtq-e2-03-2", type: "mr", marks: 2, diff: 2,
+          stem: "Which TWO statements about Xanthe and Yusuf are correct?",
+          options: [
+            "Interest on Xanthe's debentures is a debt due even if Ulverby makes a loss",
+            "Xanthe will be entitled to vote at Ulverby's general meetings",
+            "Yusuf will be repaid before Xanthe if Ulverby is wound up",
+            "Xanthe's debentures may be issued at a discount, unlike Yusuf's shares",
+            "Interest on Xanthe's debentures may be paid only out of distributable profits"
+          ],
+          answer: [0, 3],
+          wrong: { 1: "A debenture holder is a creditor, not a member, and has no vote.", 2: "Members are repaid only after all creditors, including debenture holders.", 4: "That rule applies to dividends; interest is a debt payable out of capital if need be." },
+          why: "Debenture interest is a contractual debt, payable whether or not there are profits, and debentures may be issued at a discount. Shares may not be issued below nominal value, and members rank last in a winding up.",
+          rev: []
+        },
+        {
+          id: "mtq-e2-03-3", type: "match", marks: 2, diff: 2,
+          stem: "Would each of the following events crystallise Vantage's floating charge?",
+          rows: [
+            "Ulverby goes into liquidation",
+            "Vantage appoints a receiver under the debenture",
+            "Ulverby sells some stock in the ordinary course of business",
+            "Ulverby's profits fall for one year"
+          ],
+          cols: ["Yes", "No"],
+          answer: [0, 0, 1, 1],
+          why: "A floating charge crystallises on liquidation, on the appointment of a receiver and when the company stops trading. Until then the company may deal with the assets in the ordinary course of business, and a fall in profits alone changes nothing.",
+          rev: []
+        }
+      ],
+      rev: []
     }
   ]
 };

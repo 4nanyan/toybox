@@ -280,7 +280,7 @@
         if (l.head) return `<tr class="fl-head">${lab}</tr>`;
         let cell;
         if (!l.gap) cell = `<td class="n">${l.v == null ? '' : esc(typeof l.v === 'number' ? l.v.toLocaleString('en-GB', { maximumFractionDigits: 6 }) : l.v)}</td>`;
-        else if (Array.isArray(l.gap.choose)) cell = `<td class="fl-gap"><div class="ac-seg seg-${l.gap.choose.length > 2 ? 1 : 2}" role="group" aria-label="${esc(l.t)}" id="${id}">${l.gap.choose.map((c, k) => `<button type="button" data-l="${i}" data-c="${k}" aria-pressed="false">${esc(c)}</button>`).join('')}</div></td>`;
+        else if (Array.isArray(l.gap.choose)) cell = `<td class="fl-gap"><div class="ac-seg seg-${l.gap.choose.length > 2 || l.gap.choose.some(c => c.length > 5) ? 1 : 2}" role="group" aria-label="${esc(l.t)}" id="${id}">${l.gap.choose.map((c, k) => `<button type="button" data-l="${i}" data-c="${k}" aria-pressed="false">${esc(c)}</button>`).join('')}</div></td>`;
         else cell = `<td class="fl-gap n"><input id="${id}" data-l="${i}" type="text" inputmode="decimal" autocomplete="off" spellcheck="false"></td>`;
         return `<tr class="${l.total ? 'fl-total' : ''}" data-l="${i}">${lab}${cell}</tr>`;
       }).join('')}</tbody></table>`;

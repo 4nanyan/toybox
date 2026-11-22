@@ -2105,6 +2105,399 @@
       wrong: { 0: "Services are made and used at once, so there is no chance to inspect first.", 1: "Services are perishable: unused capacity is lost.", 2: "Services are heterogeneous: they vary with staff and circumstances." },
       why: "Services lack a physical product, so output is measured with composite units such as patient-days, and quality through customer measures such as complaints and surveys.",
       rev: ["solve", "fact"]
+    },
+    // f2a, f2b, f2h: more calculation, from sets of accounts (examiner's reports: RI, ROI and ROCE, working back, days)
+    {
+      id: "f2a-17", o: "f2a", type: "num", marks: 2, diff: 2,
+      stem: "Using Brantwood Ltd's accounts below, what is its return on capital employed (ROCE)? Give your answer as a percentage to one decimal place.",
+      table: { caption: "Brantwood Ltd: year just ended", head: ["Item", "$"], rows: [["Revenue", "4,200,000"], ["Cost of sales", "(2,730,000)"], ["Distribution and administration costs", "(966,000)"], ["Finance costs", "(84,000)"], ["Tax", "(84,000)"], ["Non-current assets", "3,250,000"], ["Current assets", "900,000"], ["Equity", "2,300,000"], ["Loan notes (repayable in 6 years)", "1,200,000"], ["Current liabilities", "650,000"]] },
+      answer: { value: 14.4, dp: 1, unit: "%" },
+      steps: [
+        "Operating profit = $4,200,000 − $2,730,000 − $966,000 = $504,000 (before finance costs and tax).",
+        "Capital employed = equity + loan notes = $2,300,000 + $1,200,000 = $3,500,000.",
+        "Check: total assets less current liabilities = $4,150,000 − $650,000 = $3,500,000.",
+        "ROCE = $504,000 ÷ $3,500,000 x 100% = 14.4%."
+      ],
+      why: "ROCE uses operating profit, before finance costs and tax, over capital employed: equity plus non-current liabilities, which equals total assets less current liabilities.",
+      rev: []
+    },
+    {
+      id: "f2a-18", o: "f2a", type: "mc", marks: 2, diff: 3,
+      stem: "Weldon Ltd's ROCE is 18% and its asset turnover is 1.5 times. What is its operating profit margin?",
+      options: ["8.3%", "12.0%", "16.5%", "27.0%"],
+      answer: 1,
+      wrong: {
+        0: "This divides asset turnover by ROCE, the relationship turned upside down.",
+        2: "This subtracts asset turnover from ROCE; the two are multiplied, not added.",
+        3: "This multiplies ROCE by asset turnover instead of dividing."
+      },
+      why: "ROCE = operating profit margin x asset turnover, so margin = ROCE ÷ asset turnover = 18% ÷ 1.5 = 12.0%.",
+      rev: []
+    },
+    {
+      id: "f2a-19", o: "f2a", type: "num", marks: 2, diff: 2,
+      stem: "Using Moorcroft Ltd's year-end figures below, what is its quick ratio? Give your answer to two decimal places.",
+      table: { caption: "Moorcroft Ltd: current assets and current liabilities", head: ["Item", "$"], rows: [["Inventory", "310,000"], ["Trade receivables", "245,000"], ["Cash at bank", "47,000"], ["Trade payables", "280,000"], ["Bank overdraft", "60,000"], ["Tax payable", "40,000"]] },
+      answer: { value: 0.77, dp: 2, unit: "" },
+      steps: [
+        "Quick assets = current assets less inventory = $245,000 + $47,000 = $292,000.",
+        "Current liabilities = $280,000 + $60,000 + $40,000 = $380,000.",
+        "Quick ratio = $292,000 ÷ $380,000 = 0.768, or 0.77 to two decimal places."
+      ],
+      why: "The quick (acid test) ratio leaves inventory out of current assets but keeps every current liability, the overdraft and tax payable included.",
+      rev: []
+    },
+    {
+      id: "f2a-20", o: "f2a", type: "num", marks: 2, diff: 2,
+      stem: "Using Larchfield Ltd's figures below, what is its gross profit margin? Give your answer as a percentage to one decimal place.",
+      table: { caption: "Larchfield Ltd: year just ended", head: ["Item", "$"], rows: [["Revenue", "920,000"], ["Opening inventory", "64,000"], ["Purchases", "610,000"], ["Closing inventory", "82,000"], ["Administration costs", "141,000"]] },
+      answer: { value: 35.7, dp: 1, unit: "%" },
+      steps: [
+        "Cost of sales = opening inventory + purchases − closing inventory = $64,000 + $610,000 − $82,000 = $592,000.",
+        "Gross profit = $920,000 − $592,000 = $328,000.",
+        "Gross profit margin = $328,000 ÷ $920,000 x 100% = 35.65%, or 35.7%.",
+        "Administration costs come below gross profit, so they are ignored."
+      ],
+      why: "Cost of sales is opening inventory plus purchases less closing inventory; gross profit margin is gross profit over revenue.",
+      rev: []
+    },
+    {
+      id: "f2a-21", o: "f2a", type: "mc", marks: 2, diff: 2,
+      stem: "Ellery Ltd has current assets of $400,000 and current liabilities of $200,000. It then pays $50,000 of its trade payables from its bank balance. What is its current ratio after the payment?",
+      options: ["1.75", "2.00", "2.33", "2.67"],
+      answer: 2,
+      wrong: {
+        0: "This reduces current assets by $50,000 but forgets that current liabilities fall by the same amount.",
+        1: "This assumes an equal fall in assets and liabilities leaves the ratio unchanged; it does so only when the ratio is 1.",
+        3: "This reduces current liabilities but leaves the cash paid in current assets."
+      },
+      why: "Both sides fall by $50,000: ($400,000 − $50,000) ÷ ($200,000 − $50,000) = $350,000 ÷ $150,000 = 2.33. A ratio above 1 rises when both sides fall by the same amount.",
+      rev: []
+    },
+    {
+      id: "f2a-22", o: "f2a", type: "num", marks: 2, diff: 3,
+      stem: "Byland Ltd earned a ROCE of 16% on capital employed of $3,750,000. Its revenue was $5,000,000 and its gross profit margin 30%. It has no other income. What were its distribution and administration costs? Give your answer to the nearest $.",
+      answer: { value: 900000, dp: 0, unit: "$" },
+      steps: [
+        "Operating profit = ROCE x capital employed = 16% x $3,750,000 = $600,000.",
+        "Gross profit = 30% x $5,000,000 = $1,500,000.",
+        "Distribution and administration costs = gross profit − operating profit = $1,500,000 − $600,000 = $900,000."
+      ],
+      why: "Working back: ROCE gives operating profit, the margin gives gross profit, and the gap between them is the costs below gross profit.",
+      rev: []
+    },
+    {
+      id: "f2a-23", o: "f2a", type: "mc", marks: 2, diff: 2,
+      stem: "Using Pennock Ltd's figures below, what is its ROCE?",
+      table: { caption: "Pennock Ltd: year just ended", head: ["Item", "$"], rows: [["Profit before interest and tax", "420,000"], ["Interest payable", "90,000"], ["Non-current assets", "2,600,000"], ["Current assets", "900,000"], ["Current liabilities", "500,000"]] },
+      options: ["11.0%", "12.0%", "14.0%", "16.2%"],
+      answer: 2,
+      wrong: {
+        0: "This uses profit after interest; ROCE takes profit before interest and tax.",
+        1: "This divides by total assets without deducting current liabilities.",
+        3: "This divides by non-current assets alone, leaving out net current assets."
+      },
+      why: "Capital employed = total assets less current liabilities = $3,500,000 − $500,000 = $3,000,000. ROCE = $420,000 ÷ $3,000,000 = 14.0%.",
+      rev: []
+    },
+    {
+      id: "f2a-24", o: "f2a", type: "num", marks: 2, diff: 3,
+      stem: "Sorrel Ltd's current liabilities are $250,000. Its current ratio is 1.6 and its quick ratio is 0.9. What is the value of its inventory? Give your answer to the nearest $.",
+      answer: { value: 175000, dp: 0, unit: "$" },
+      steps: [
+        "Current assets = 1.6 x $250,000 = $400,000.",
+        "Quick assets (current assets less inventory) = 0.9 x $250,000 = $225,000.",
+        "Inventory = $400,000 − $225,000 = $175,000."
+      ],
+      why: "The current and quick ratios share the same denominator and differ only by inventory, so inventory = (current ratio − quick ratio) x current liabilities.",
+      rev: []
+    },
+    {
+      id: "f2a-25", o: "f2a", type: "mc", marks: 2, diff: 2,
+      stem: "Kirtle Ltd's operating profit margin rose from 10% in Year 1 to 12% in Year 2, while its asset turnover fell from 2.0 times to 1.5 times. Which statement about its ROCE is correct?",
+      options: [
+        "ROCE rose, because the higher margin outweighed the fall in asset turnover",
+        "ROCE was unchanged, as the margin rose by as much as asset turnover fell",
+        "ROCE rose, because margin and asset turnover both improved",
+        "ROCE fell, because the fall in asset turnover outweighed the higher margin"
+      ],
+      answer: 3,
+      wrong: {
+        0: "ROCE = margin x asset turnover: 10% x 2.0 = 20% in Year 1 and 12% x 1.5 = 18% in Year 2, so it fell.",
+        1: "The changes cannot be compared as amounts; multiplied out, ROCE moves from 20% to 18%.",
+        2: "Asset turnover fell from 2.0 to 1.5 times, so it worsened."
+      },
+      why: "ROCE = operating profit margin x asset turnover: 10% x 2.0 = 20% in Year 1, 12% x 1.5 = 18% in Year 2. The 25% fall in turnover outweighs the 20% rise in margin.",
+      rev: []
+    },
+    {
+      id: "f2a-26", o: "f2a", type: "num", marks: 2, diff: 1,
+      stem: "Using Fairlie Ltd's statement of profit or loss below, what is its operating profit margin? Give your answer as a percentage to one decimal place.",
+      table: { caption: "Fairlie Ltd: statement of profit or loss (extract)", head: ["Item", "$"], rows: [["Revenue", "2,600,000"], ["Cost of sales", "(1,690,000)"], ["Distribution costs", "(286,000)"], ["Administration costs", "(312,000)"], ["Finance costs", "(52,000)"]] },
+      answer: { value: 12, dp: 1, unit: "%" },
+      steps: [
+        "Operating profit = $2,600,000 − $1,690,000 − $286,000 − $312,000 = $312,000.",
+        "Finance costs come below operating profit, so they are left out.",
+        "Operating profit margin = $312,000 ÷ $2,600,000 x 100% = 12.0%."
+      ],
+      why: "Operating profit margin is profit before finance costs and tax over revenue; distribution and administration costs are deducted, finance costs are not.",
+      rev: []
+    },
+    {
+      id: "f2b-16", o: "f2b", type: "num", marks: 2, diff: 2,
+      stem: "Using Garside Ltd's figures below, what is its receivables collection period? Give your answer in days to the nearest whole day.",
+      table: { caption: "Garside Ltd: year just ended", head: ["Item", "$"], rows: [["Revenue (cash and credit)", "2,920,000"], ["Cash sales included in revenue", "365,000"], ["Cost of sales", "1,898,000"], ["Trade receivables at the year end", "315,000"], ["Trade payables at the year end", "182,000"]] },
+      answer: { value: 45, dp: 0, unit: "days" },
+      steps: [
+        "Credit sales = $2,920,000 − $365,000 = $2,555,000.",
+        "Receivables collection period = trade receivables ÷ credit sales x 365.",
+        "= $315,000 ÷ $2,555,000 x 365 = 45.0 days."
+      ],
+      why: "Only credit sales create receivables, so cash sales are taken out of revenue before dividing. Using all revenue would give 39 days.",
+      rev: []
+    },
+    {
+      id: "f2b-17", o: "f2b", type: "mc", marks: 2, diff: 3,
+      stem: "Using Haddow Ltd's figures below, what is its payables payment period, to the nearest whole day? All purchases are on credit.",
+      table: { caption: "Haddow Ltd: year just ended", head: ["Item", "$"], rows: [["Revenue", "2,190,000"], ["Cost of sales", "1,460,000"], ["Opening inventory", "120,000"], ["Closing inventory", "220,000"], ["Trade payables at the year end", "192,000"]] },
+      options: ["32 days", "45 days", "48 days", "52 days"],
+      answer: 1,
+      wrong: {
+        0: "This divides by revenue; payables arise from purchases, which are at cost.",
+        2: "This divides by cost of sales; purchases can be worked out here, and they are higher because inventory rose.",
+        3: "This deducts the rise in inventory from cost of sales instead of adding it, giving purchases of $1,360,000."
+      },
+      why: "Purchases = cost of sales + closing inventory − opening inventory = $1,460,000 + $220,000 − $120,000 = $1,560,000. Payables period = $192,000 ÷ $1,560,000 x 365 = 44.9, or 45 days.",
+      rev: []
+    },
+    {
+      id: "f2b-18", o: "f2b", type: "num", marks: 2, diff: 1,
+      stem: "Using Inchmore Ltd's figures below, what is its inventory holding period? Give your answer in days to the nearest whole day.",
+      table: { caption: "Inchmore Ltd: year just ended", head: ["Item", "$"], rows: [["Revenue", "2,336,000"], ["Cost of sales", "1,460,000"], ["Inventory at the year end", "168,000"], ["Trade receivables at the year end", "256,000"]] },
+      answer: { value: 42, dp: 0, unit: "days" },
+      steps: [
+        "Inventory holding period = inventory ÷ cost of sales x 365.",
+        "= $168,000 ÷ $1,460,000 x 365 = 42.0 days."
+      ],
+      why: "Inventory is held at cost, so it is compared with cost of sales, not revenue. Dividing by revenue would give 26 days.",
+      rev: []
+    },
+    {
+      id: "f2b-19", o: "f2b", type: "num", marks: 2, diff: 3,
+      stem: "Jessop Ltd's credit sales are $1,825,000 a year and its trade receivables are $300,000. It wants to cut its receivables collection period to 40 days with sales unchanged. By how much must its trade receivables fall? Give your answer to the nearest $. Use a 365-day year.",
+      answer: { value: 100000, dp: 0, unit: "$" },
+      steps: [
+        "Credit sales a day = $1,825,000 ÷ 365 = $5,000.",
+        "Present period = $300,000 ÷ $5,000 = 60 days.",
+        "Receivables at 40 days = 40 x $5,000 = $200,000.",
+        "Fall needed = $300,000 − $200,000 = $100,000."
+      ],
+      why: "Working back from a target period: receivables = credit sales x days ÷ 365. The fall is the present balance less the target balance.",
+      rev: []
+    },
+    {
+      id: "f2b-20", o: "f2b", type: "num", marks: 2, diff: 2,
+      stem: "Using Kenmuir Ltd's figures below, what is its asset turnover? Give your answer in times to one decimal place.",
+      table: { caption: "Kenmuir Ltd: year just ended", head: ["Item", "$"], rows: [["Revenue", "6,800,000"], ["Non-current assets", "3,100,000"], ["Inventory", "420,000"], ["Trade receivables", "380,000"], ["Cash", "100,000"], ["Current liabilities", "600,000"]] },
+      answer: { value: 2, dp: 1, unit: "times" },
+      steps: [
+        "Total assets = $3,100,000 + $420,000 + $380,000 + $100,000 = $4,000,000.",
+        "Capital employed = total assets − current liabilities = $4,000,000 − $600,000 = $3,400,000.",
+        "Asset turnover = $6,800,000 ÷ $3,400,000 = 2.0 times."
+      ],
+      why: "Asset turnover is revenue over capital employed (total assets less current liabilities). Dividing by total assets would give 1.7 times.",
+      rev: []
+    },
+    {
+      id: "f2b-21", o: "f2b", type: "mc", marks: 2, diff: 3,
+      stem: "Lomond Ltd has capital employed of $2,400,000 and expects an operating profit margin of 12.5%. What revenue must it earn for a ROCE of 20%?",
+      options: ["$480,000", "$1,500,000", "$2,400,000", "$3,840,000"],
+      answer: 3,
+      wrong: {
+        0: "This is the operating profit needed (20% x $2,400,000), not the revenue.",
+        1: "This turns the asset turnover upside down: 12.5% ÷ 20% = 0.625 times.",
+        2: "This divides the operating profit needed by ROCE, which only gives capital employed back."
+      },
+      why: "Asset turnover needed = ROCE ÷ margin = 20% ÷ 12.5% = 1.6 times; revenue = 1.6 x $2,400,000 = $3,840,000. Check: 12.5% x $3,840,000 = $480,000 = 20% of capital employed.",
+      rev: []
+    },
+    {
+      id: "f2b-22", o: "f2b", type: "num", marks: 2, diff: 1,
+      stem: "Marwick Ltd's cost of sales for the year was $2,044,000 and its trade payables at the year end were $196,000. Purchases are not given, so use cost of sales in their place. What is its payables payment period? Give your answer in days to the nearest whole day.",
+      answer: { value: 35, dp: 0, unit: "days" },
+      steps: [
+        "Payables payment period = trade payables ÷ cost of sales x 365.",
+        "= $196,000 ÷ $2,044,000 x 365 = 35.0 days."
+      ],
+      why: "The payables period compares what is owed to suppliers with what is bought from them; cost of sales stands in for credit purchases when they are not given.",
+      rev: []
+    },
+    {
+      id: "f2b-23", o: "f2b", type: "mc", marks: 2, diff: 2,
+      stem: "Using Nethan Ltd's figures below, what is its gearing, measured as long-term debt ÷ (long-term debt + equity)?",
+      table: { caption: "Nethan Ltd: statement of financial position (extract)", head: ["Item", "$"], rows: [["Share capital", "800,000"], ["Retained earnings", "1,450,000"], ["Loan notes (repayable in 7 years)", "750,000"], ["Bank overdraft", "120,000"], ["Trade payables", "310,000"]] },
+      options: ["25.0%", "27.9%", "33.3%", "48.4%"],
+      answer: 0,
+      wrong: {
+        1: "This adds the overdraft to debt; it is a current liability, not long-term debt.",
+        2: "This is debt ÷ equity, not debt ÷ (debt + equity).",
+        3: "This leaves retained earnings out of equity, using share capital alone."
+      },
+      why: "Equity = $800,000 + $1,450,000 = $2,250,000. Gearing = $750,000 ÷ ($750,000 + $2,250,000) = 25.0%.",
+      rev: []
+    },
+    {
+      id: "f2b-24", o: "f2b", type: "num", marks: 2, diff: 3,
+      stem: "Orrin Ltd's cost of sales is $1,500,000 a year and its inventory holding period 73 days. Next year cost of sales will rise by 20%, and it plans to cut the holding period to 60 days. By how much will its year-end inventory fall? Give your answer to the nearest $. Use a 365-day year.",
+      answer: { value: 4110, dp: 0, unit: "$" },
+      steps: [
+        "Present inventory = $1,500,000 x 73 ÷ 365 = $300,000.",
+        "Next year's cost of sales = $1,500,000 x 1.2 = $1,800,000.",
+        "Next year's inventory = $1,800,000 x 60 ÷ 365 = $295,890.",
+        "Fall = $300,000 − $295,890 = $4,110 (to the nearest $)."
+      ],
+      why: "Inventory = cost of sales x holding period ÷ 365. The shorter period is applied to the higher cost of sales, so most of the cut is used up by growth.",
+      rev: []
+    },
+    {
+      id: "f2h-16", o: "f2h", type: "num", marks: 2, diff: 2,
+      stem: "Using the Retail division's figures below, what is its residual income for the manager's appraisal? Give your answer to the nearest $.",
+      table: { caption: "Retail division: year just ended", head: ["Item", "Figure"], rows: [["Revenue", "$2,400,000"], ["Variable costs", "$1,320,000"], ["Fixed costs controllable by the manager", "$540,000"], ["Head office costs apportioned", "$150,000"], ["Capital employed (net book value)", "$3,000,000"], ["Cost of capital", "12%"]] },
+      answer: { value: 180000, dp: 0, unit: "$" },
+      steps: [
+        "Controllable profit = $2,400,000 − $1,320,000 − $540,000 = $540,000 (apportioned head office costs left out).",
+        "Imputed interest = 12% x $3,000,000 = $360,000.",
+        "Residual income = $540,000 − $360,000 = $180,000."
+      ],
+      why: "A manager is judged on controllable profit, so apportioned head office costs are left out. Deducting them would give $30,000.",
+      rev: []
+    },
+    {
+      id: "f2h-17", o: "f2h", type: "num", marks: 2, diff: 3,
+      stem: "Purcell division has capital employed of $1,200,000 and a residual income of $96,000. The group's cost of capital is 10%. What is the division's return on investment? Give your answer as a percentage to one decimal place.",
+      answer: { value: 18, dp: 1, unit: "%" },
+      steps: [
+        "Imputed interest = 10% x $1,200,000 = $120,000.",
+        "Controllable profit = residual income + imputed interest = $96,000 + $120,000 = $216,000.",
+        "ROI = $216,000 ÷ $1,200,000 x 100% = 18.0%."
+      ],
+      why: "Working back from RI: add the imputed interest back to find profit, then divide by capital employed. Dividing RI alone by capital employed gives 8%, the ROI less the cost of capital.",
+      rev: []
+    },
+    {
+      id: "f2h-18", o: "f2h", type: "mc", marks: 2, diff: 3,
+      stem: "Quinlan division has an ROI of 15% and a residual income of $100,000. The group's cost of capital is 10%. What is the division's capital employed?",
+      options: ["$400,000", "$666,667", "$1,000,000", "$2,000,000"],
+      answer: 3,
+      wrong: {
+        0: "This divides RI by the sum of the two rates (25%); RI is the gap between them.",
+        1: "This divides RI by the ROI; RI is earned only on the return above the cost of capital.",
+        2: "This divides RI by the cost of capital alone."
+      },
+      why: "RI = (ROI − cost of capital) x capital employed, so capital employed = $100,000 ÷ (15% − 10%) = $2,000,000. Check: profit $300,000 − interest $200,000 = $100,000.",
+      rev: []
+    },
+    {
+      id: "f2h-19", o: "f2h", type: "num", marks: 2, diff: 3,
+      stem: "Redmire division earned a controllable profit of $480,000, giving an ROI of 16%. The group's cost of capital is 11%. What is the division's residual income? Give your answer to the nearest $.",
+      answer: { value: 150000, dp: 0, unit: "$" },
+      steps: [
+        "Capital employed = controllable profit ÷ ROI = $480,000 ÷ 16% = $3,000,000.",
+        "Imputed interest = 11% x $3,000,000 = $330,000.",
+        "Residual income = $480,000 − $330,000 = $150,000."
+      ],
+      why: "Working from ROI to RI: ROI gives capital employed, and the cost of capital on that capital is the imputed interest deducted from profit.",
+      rev: []
+    },
+    {
+      id: "f2h-20", o: "f2h", type: "mc", marks: 2, diff: 2,
+      stem: "Shiel division's capital employed is measured as non-current assets at net book value plus net current assets. Using the figures below, what is its residual income?",
+      table: { caption: "Shiel division: year just ended", head: ["Item", "Figure"], rows: [["Non-current assets at cost", "$2,500,000"], ["Accumulated depreciation", "$900,000"], ["Net current assets", "$400,000"], ["Controllable profit", "$300,000"], ["Cost of capital", "12%"]] },
+      options: ["−$48,000", "$60,000", "$108,000", "$264,000"],
+      answer: 1,
+      wrong: {
+        0: "This values non-current assets at cost ($2,900,000 in all) instead of net book value.",
+        2: "This leaves net current assets out of capital employed.",
+        3: "This charges 12% on the profit instead of on capital employed."
+      },
+      why: "Capital employed = $2,500,000 − $900,000 + $400,000 = $2,000,000. Imputed interest = 12% x $2,000,000 = $240,000. RI = $300,000 − $240,000 = $60,000.",
+      rev: []
+    },
+    {
+      id: "f2h-21", o: "f2h", type: "num", marks: 2, diff: 1,
+      stem: "Using the Leisure division's figures below, what is the ROI on which its manager should be judged? Give your answer as a percentage to one decimal place.",
+      table: { caption: "Leisure division: year just ended", head: ["Item", "$"], rows: [["Revenue", "1,800,000"], ["Costs controllable by the manager", "1,512,000"], ["Head office costs apportioned", "90,000"], ["Capital employed", "1,600,000"]] },
+      answer: { value: 18, dp: 1, unit: "%" },
+      steps: [
+        "Controllable profit = $1,800,000 − $1,512,000 = $288,000.",
+        "Apportioned head office costs are outside the manager's control, so they are left out.",
+        "ROI = $288,000 ÷ $1,600,000 x 100% = 18.0%."
+      ],
+      why: "A manager's ROI uses controllable profit. Deducting the apportioned head office costs would give 12.4%, which judges the manager on costs set elsewhere.",
+      rev: []
+    },
+    {
+      id: "f2h-22", o: "f2h", type: "num", marks: 2, diff: 2,
+      stem: "Tarrant division is judged on residual income, and the group's cost of capital is 13%. A project would add $450,000 to its capital employed. What is the lowest extra annual controllable profit the project must earn for the division's residual income not to fall? Give your answer to the nearest $.",
+      answer: { value: 58500, dp: 0, unit: "$" },
+      steps: [
+        "The project adds imputed interest of 13% x $450,000 = $58,500 a year.",
+        "RI does not fall if the extra profit is at least the extra interest: $58,500."
+      ],
+      why: "Residual income rises when a project's profit exceeds the cost of capital on the capital it adds, whatever the division's present ROI.",
+      rev: []
+    },
+    {
+      id: "f2h-23", o: "f2h", type: "mc", marks: 2, diff: 2,
+      stem: "Umber division's ROI is measured on the year-end net book value of its assets, which is $2,400,000 this year. Its profit after depreciation is $360,000 a year, and depreciation is $300,000 a year. If nothing else changes, what will its ROI be next year?",
+      options: ["13.3%", "15.0%", "17.1%", "20.0%"],
+      answer: 2,
+      wrong: {
+        0: "This adds a year's depreciation to net book value instead of deducting it.",
+        1: "This is this year's ROI, as if net book value did not fall.",
+        3: "This deducts two years' depreciation instead of one."
+      },
+      why: "Next year's net book value = $2,400,000 − $300,000 = $2,100,000. ROI = $360,000 ÷ $2,100,000 = 17.1%. ROI on net book value rises as assets age, which can discourage new investment.",
+      rev: []
+    },
+    {
+      id: "f2h-24", o: "f2h", type: "num", marks: 2, diff: 2,
+      stem: "Vardy division's capital employed is its non-current assets at net book value plus inventory and receivables, less trade payables. Using the figures below, what is its residual income? Give your answer to the nearest $.",
+      table: { caption: "Vardy division: year-end figures", head: ["Item", "Figure"], rows: [["Non-current assets (net book value)", "$1,850,000"], ["Inventory", "$240,000"], ["Trade receivables", "$310,000"], ["Trade payables", "$200,000"], ["Controllable profit", "$352,000"], ["Cost of capital", "9%"]] },
+      answer: { value: 154000, dp: 0, unit: "$" },
+      steps: [
+        "Capital employed = $1,850,000 + $240,000 + $310,000 − $200,000 = $2,200,000.",
+        "Imputed interest = 9% x $2,200,000 = $198,000.",
+        "Residual income = $352,000 − $198,000 = $154,000."
+      ],
+      why: "Residual income is controllable profit less imputed interest at the cost of capital on all the capital the division uses, working capital included.",
+      rev: []
+    },
+    {
+      id: "f2h-25", o: "f2h", type: "mc", marks: 2, diff: 2,
+      stem: "Wishaw division has capital employed of $2,500,000 and an ROI of 14%. The group's cost of capital is 10%. What is its residual income?",
+      options: ["$100,000", "$250,000", "$350,000", "$600,000"],
+      answer: 0,
+      wrong: {
+        1: "This is the imputed interest (10% x $2,500,000), not the residual income.",
+        2: "This is the controllable profit (14% x $2,500,000), before imputed interest.",
+        3: "This adds the two rates (24%) instead of taking the gap between them."
+      },
+      why: "Profit = 14% x $2,500,000 = $350,000; imputed interest = $250,000; RI = $100,000. In one step: (14% − 10%) x $2,500,000.",
+      rev: []
+    },
+    {
+      id: "f2h-26", o: "f2h", type: "num", marks: 2, diff: 3,
+      stem: "Yarrow division is offered a machine costing $400,000, with a four-year life and no residual value, depreciated on a straight-line basis. It would bring in net cash of $150,000 a year. The cost of capital is 12%, charged on the machine's opening net book value. What is the machine's residual income in its first year? Give your answer to the nearest $.",
+      answer: { value: 2000, dp: 0, unit: "$" },
+      steps: [
+        "Depreciation = $400,000 ÷ 4 = $100,000 a year.",
+        "Profit = $150,000 − $100,000 = $50,000.",
+        "Imputed interest = 12% x $400,000 = $48,000.",
+        "Residual income = $50,000 − $48,000 = $2,000."
+      ],
+      why: "Residual income starts from profit, so depreciation is deducted from the cash inflow first. Leaving it out would give $102,000.",
+      rev: []
     }
   ],
   mtq: [
@@ -2241,6 +2634,135 @@
         }
       ],
       rev: ["solve", "fact"]
+    },
+    {
+      id: "mtq-f2-03", area: "f", o: ["f2a", "f2b"],
+      scenario: "Penmore Kitchens Ltd designs, makes and fits kitchens for house builders, selling on credit terms of 45 days. Each kitchen is made to order, so the company has always kept only small stocks of boards and fittings, and it buys all its materials on credit. During the year just ended it issued further loan notes to replace its cutting machines, and the sales director has warned that several house builders have become slow to pay. The board must soon decide whether to renew its loan notes, and it wants to know whether the company's working capital is under control. The new finance director, Ines Calloway, is preparing a ratio analysis for the board meeting. She uses year-end balances, a 365-day year, and capital employed measured as equity plus non-current liabilities. Purchases are not shown separately in the accounts, so she will use cost of sales in their place when working out the payables payment period. The company's statement of profit or loss and statement of financial position for the year just ended are summarised below.",
+      table: { caption: "Penmore Kitchens Ltd: year just ended", head: ["Item", "$"], rows: [["Revenue (all on credit)", "4,380,000"], ["Cost of sales", "(2,847,000)"], ["Distribution and administration costs", "(1,007,400)"], ["Operating profit", "525,600"], ["Finance costs", "(72,000)"], ["Non-current assets (net book value)", "3,128,000"], ["Inventory", "312,000"], ["Trade receivables", "600,000"], ["Cash", "30,000"], ["Equity", "2,550,000"], ["Loan notes", "1,100,000"], ["Trade payables", "351,000"], ["Bank overdraft", "69,000"]] },
+      items: [
+        {
+          id: "mtq-f2-03-1", type: "fill", marks: 6, diff: 2, unit: "",
+          stem: "Complete Ines's table of ratios for the year just ended. Give percentages to one decimal place, asset turnover to two decimal places and the periods to the nearest whole day.",
+          lines: [
+            { t: "Penmore Kitchens Ltd: year just ended", head: true },
+            { t: "Return on capital employed (%)", gap: { value: 14.4, dp: 1 } },
+            { t: "Operating profit margin (%)", gap: { value: 12, dp: 1 } },
+            { t: "Asset turnover (times)", gap: { value: 1.2, dp: 2 } },
+            { t: "Receivables collection period (days)", gap: { value: 50, dp: 0 } },
+            { t: "Inventory holding period (days)", gap: { value: 40, dp: 0 } },
+            { t: "Payables payment period (days)", gap: { value: 45, dp: 0 } }
+          ],
+          steps: [
+            "Capital employed = equity + loan notes = $2,550,000 + $1,100,000 = $3,650,000.",
+            "ROCE = $525,600 ÷ $3,650,000 x 100% = 14.4%.",
+            "Operating profit margin = $525,600 ÷ $4,380,000 x 100% = 12.0%.",
+            "Asset turnover = $4,380,000 ÷ $3,650,000 = 1.20 times (check: 12.0% x 1.20 = 14.4%).",
+            "Receivables collection period = $600,000 ÷ $4,380,000 x 365 = 50 days.",
+            "Inventory holding period = $312,000 ÷ $2,847,000 x 365 = 40 days.",
+            "Payables payment period = $351,000 ÷ $2,847,000 x 365 = 45 days."
+          ],
+          why: "ROCE uses operating profit over equity plus non-current liabilities; it equals margin x asset turnover. Receivables go over credit sales, inventory and payables over cost of sales. Customers take 50 days against terms of 45.",
+          rev: []
+        },
+        {
+          id: "mtq-f2-03-2", type: "mc", marks: 2, diff: 2,
+          stem: "Last year Penmore's current ratio was 1.90 and its quick ratio 1.60. Which statement about its liquidity this year is correct?",
+          options: [
+            "The current ratio rose but the quick ratio fell, pointing to more inventory held",
+            "Both ratios rose, so the company is better able to pay its short-term debts",
+            "The current ratio fell but the quick ratio rose, pointing to faster collection from customers",
+            "Both ratios fell, so the company is less able to pay its short-term debts"
+          ],
+          answer: 0,
+          wrong: {
+            1: "The quick ratio fell, from 1.60 to 1.50.",
+            2: "The current ratio rose, from 1.90 to 2.24, and the quick ratio fell.",
+            3: "The current ratio rose, from 1.90 to 2.24."
+          },
+          why: "Current liabilities = $351,000 + $69,000 = $420,000. Current ratio = $942,000 ÷ $420,000 = 2.24; quick ratio = $630,000 ÷ $420,000 = 1.50. Only inventory separates the two, so its share of current assets has grown.",
+          rev: []
+        },
+        {
+          id: "mtq-f2-03-3", type: "match", marks: 2, diff: 2,
+          stem: "Ines also looks at Penmore's long-term finance. Is each of the following statements correct?",
+          rows: [
+            "Gearing, measured as debt ÷ (debt + equity), is above 25%.",
+            "Interest cover is more than 10 times.",
+            "The loan notes are less than half of equity.",
+            "The bank overdraft is part of capital employed."
+          ],
+          cols: ["Yes", "No"],
+          answer: [0, 1, 0, 1],
+          why: "Gearing = $1,100,000 ÷ $3,650,000 = 30.1%. Interest cover = $525,600 ÷ $72,000 = 7.3 times. Loan notes ÷ equity = 43.1%. The overdraft is a current liability, outside capital employed.",
+          rev: []
+        }
+      ],
+      rev: []
+    },
+    {
+      id: "mtq-f2-04", area: "f", o: ["f2h", "f2b"],
+      scenario: "Hexley Group runs its divisions as investment centres. Its Industrial Supplies division sells tools and fixings to building firms, all on credit, from its own warehouse. The divisional manager, Callum Reid, sets the division's prices and controls its fixed costs and its investment in non-current assets and working capital, but he has no say over head office costs, which are shared out to divisions by floor area. The group finance director, Priya Anand, judges each manager on return on investment (ROI) and residual income (RI), using controllable profit and capital employed made up of non-current assets at net book value plus inventory and receivables, less trade payables. The group's cost of capital is 12% a year. Callum has been offered a project to open a trade counter: it would add $750,000 to capital employed and $105,000 a year to controllable profit. Priya also wants efficiency figures for the division, using year-end balances and a 365-day year. The division's results for the year just ended are below.",
+      table: { caption: "Hexley Group, Industrial Supplies division: year just ended", head: ["Item", "$"], rows: [["Revenue (all on credit)", "6,570,000"], ["Cost of sales", "(4,380,000)"], ["Fixed costs controllable by the manager", "(1,350,000)"], ["Head office costs apportioned", "(240,000)"], ["Non-current assets (net book value)", "4,040,000"], ["Inventory", "540,000"], ["Trade receivables", "900,000"], ["Trade payables", "480,000"]] },
+      items: [
+        {
+          id: "mtq-f2-04-1", type: "fill", marks: 5, diff: 2, unit: "",
+          stem: "Complete Priya's figures for the division, before the project. Give ROI to one decimal place, residual income to the nearest $, asset turnover to two decimal places and the periods to the nearest whole day.",
+          lines: [
+            { t: "Industrial Supplies division: year just ended", head: true },
+            { t: "Return on investment (%)", gap: { value: 16.8, dp: 1 } },
+            { t: "Residual income ($)", gap: { value: 240000, dp: 0 } },
+            { t: "Asset turnover (times)", gap: { value: 1.31, dp: 2 } },
+            { t: "Receivables collection period (days)", gap: { value: 50, dp: 0 } },
+            { t: "Inventory holding period (days)", gap: { value: 45, dp: 0 } }
+          ],
+          steps: [
+            "Controllable profit = $6,570,000 − $4,380,000 − $1,350,000 = $840,000 (apportioned head office costs left out).",
+            "Capital employed = $4,040,000 + $540,000 + $900,000 − $480,000 = $5,000,000.",
+            "ROI = $840,000 ÷ $5,000,000 x 100% = 16.8%.",
+            "RI = $840,000 − 12% x $5,000,000 = $840,000 − $600,000 = $240,000.",
+            "Asset turnover = $6,570,000 ÷ $5,000,000 = 1.314, or 1.31 times.",
+            "Receivables collection period = $900,000 ÷ $6,570,000 x 365 = 50 days.",
+            "Inventory holding period = $540,000 ÷ $4,380,000 x 365 = 45 days."
+          ],
+          why: "The manager is judged on controllable profit, so apportioned head office costs are left out. RI deducts 12% of capital employed; receivables go over credit sales and inventory over cost of sales.",
+          rev: []
+        },
+        {
+          id: "mtq-f2-04-2", type: "match", marks: 3, diff: 3,
+          stem: "For the trade counter project, is each of the following statements correct?",
+          rows: [
+            "The project's own ROI is below the division's present ROI.",
+            "The project's own residual income is positive.",
+            "The division's ROI would rise if the project went ahead.",
+            "The division's residual income would rise by $15,000 a year.",
+            "A manager judged on ROI is likely to turn the project down.",
+            "The group would be better off if the project were turned down."
+          ],
+          cols: ["Yes", "No"],
+          answer: [0, 0, 1, 0, 0, 1],
+          why: "The project returns $105,000 ÷ $750,000 = 14%, below 16.8% but above 12%. ROI would fall to $945,000 ÷ $5,750,000 = 16.4%. RI rises by $105,000 − $90,000 = $15,000, so the group gains: ROI here works against goal congruence.",
+          rev: []
+        },
+        {
+          id: "mtq-f2-04-3", type: "mc", marks: 2, diff: 2,
+          stem: "Priya expects the division's ROI to rise next year even if its trading and its working capital stay exactly the same and it buys no new assets. Which is the most likely reason?",
+          options: [
+            "Its capital employed uses net book value, which falls as assets are depreciated",
+            "Residual income charges interest on capital employed at the cost of capital",
+            "Head office costs are deducted before working out the division's controllable profit",
+            "ROI is measured after imputed interest, which falls as the loan is repaid"
+          ],
+          answer: 0,
+          wrong: {
+            1: "This describes residual income; it does not explain a change in ROI.",
+            2: "Apportioned head office costs are left out of controllable profit, and they would not change ROI here.",
+            3: "ROI deducts no imputed interest; that is how residual income is worked out."
+          },
+          why: "With the same profit, a smaller denominator gives a higher ROI. Net book value falls each year by the depreciation charged, so ROI rises as assets age, which may make a manager slow to replace them.",
+          rev: []
+        }
+      ],
+      rev: []
     }
   ]
 };

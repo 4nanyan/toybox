@@ -582,6 +582,189 @@
         }
       ],
       rev: ['solve', 'fact']
+    },
+    {
+      id: "mtq-h2-02", area: "h", o: ["h2a", "h2b", "h1c", "h1d"],
+      scenario: "On 1 January 20X6 Ashcombe Co bought 75% of the shares of Brindle Co for $1,200,000 in cash, when Brindle's share capital was $800,000 and its retained earnings $300,000; the non-controlling interest was valued at its fair value of $380,000, and Brindle's assets were at fair value. Goodwill on Brindle has been impaired by $40,000 to date. On 1 January 20X7 Ashcombe bought 30% of Cowley Co for $450,000, which gives it two of the six seats on Cowley's board; the investment in Cowley has been impaired by $15,000, all in 20X8. During 20X8 Ashcombe sold goods to Brindle for $120,000 at cost plus 20%; a quarter of them were still in Brindle's inventory at 31 December 20X8. At that date Brindle owed Ashcombe $60,000 and Cowley owed Ashcombe $25,000. Cowley paid a dividend of $40,000 in 20X8.",
+      table: { caption: "Retained earnings and profit ($'000)", head: ["Item", "Ashcombe", "Brindle", "Cowley"], rows: [
+        ["Retained earnings at 31 December 20X8", 2100, 700, 500],
+        ["Retained earnings when Ashcombe bought its shares", "-", 300, 200],
+        ["Profit after tax for 20X8", 410, 160, 180]
+      ] },
+      items: [
+        {
+          id: "mtq-h2-02-1", type: "fill", marks: 5, diff: 2, unit: "$'000",
+          stem: "Complete these workings for Ashcombe's consolidated statement of financial position at 31 December 20X8.",
+          lines: [
+            { t: "Investment in associate", head: true },
+            { t: "Cost of 30% of Cowley", v: 450 },
+            { t: "Share of Cowley's post-acquisition retained earnings", gap: { value: 90, dp: 0 } },
+            { t: "Impairment of the investment ($15,000)", gap: { choose: ["Add", "Deduct"], answer: 1 } },
+            { t: "Investment in associate", gap: { value: 525, dp: 0 }, total: true },
+            { t: "Goodwill on Brindle", head: true },
+            { t: "Consideration", v: 1200 },
+            { t: "Non-controlling interest at acquisition", v: 380 },
+            { t: "Less net assets of Brindle at acquisition", gap: { value: 1100, dp: 0 } },
+            { t: "Goodwill at acquisition", gap: { value: 480, dp: 0 }, total: true },
+            { t: "Less impairment to date", v: 40 },
+            { t: "Goodwill at 31 December 20X8", gap: { value: 440, dp: 0 }, total: true },
+            { t: "Non-controlling interest", head: true },
+            { t: "At acquisition", v: 380 },
+            { t: "Share of Brindle's post-acquisition retained earnings", gap: { value: 100, dp: 0 } },
+            { t: "Less share of goodwill impairment", gap: { value: 10, dp: 0 } },
+            { t: "Non-controlling interest at 31 December 20X8", gap: { value: 470, dp: 0 }, total: true }
+          ],
+          steps: [
+            "All figures in $'000.",
+            "Cowley's post-acquisition retained earnings = $500 - $200 = $300; 30% = $90.",
+            "Investment in associate = $450 + $90 - $15 = $525.",
+            "Brindle's net assets at acquisition = share capital $800 + retained earnings $300 = $1,100.",
+            "Goodwill = $1,200 + $380 - $1,100 = $480; less impairment $40 = $440.",
+            "NCI share of post-acquisition retained earnings = 25% x ($700 - $300) = $100.",
+            "NCI share of impairment = 25% x $40 = $10 (the NCI is at fair value, so it bears its share).",
+            "NCI = $380 + $100 - $10 = $470."
+          ],
+          why: "Under the equity method the associate is one line: cost plus the group's share of its post-acquisition retained earnings, less impairment. Goodwill compares consideration plus the NCI at fair value with net assets at acquisition; with the NCI at fair value, impairment is shared 75:25.",
+          rev: []
+        },
+        {
+          id: "mtq-h2-02-2", type: "fill", marks: 5, diff: 3, unit: "$'000",
+          stem: "Complete the working for Ashcombe's consolidated retained earnings at 31 December 20X8.",
+          lines: [
+            { t: "Ashcombe's retained earnings", v: 2100 },
+            { t: "Unrealised profit in Brindle's inventory (deduct)", gap: { value: 5, dp: 0 } },
+            { t: "The unrealised profit is taken from the retained earnings of", gap: { choose: ["Ashcombe", "Brindle"], answer: 0 } },
+            { t: "Share of Brindle's post-acquisition retained earnings", gap: { value: 300, dp: 0 } },
+            { t: "Share of goodwill impairment (deduct)", gap: { value: 30, dp: 0 } },
+            { t: "Share of Cowley's post-acquisition retained earnings", gap: { value: 90, dp: 0 } },
+            { t: "Impairment of the investment in Cowley ($15,000)", gap: { choose: ["Add", "Deduct"], answer: 1 } },
+            { t: "Consolidated retained earnings", gap: { value: 2440, dp: 0 }, total: true }
+          ],
+          steps: [
+            "All figures in $'000.",
+            "Profit on the sale = $120 x 20/120 = $20; a quarter still held = $5 unrealised.",
+            "Ashcombe was the seller, so the $5 comes off Ashcombe's own retained earnings.",
+            "Brindle: 75% x ($700 - $300) = $300.",
+            "Goodwill impairment: 75% x $40 = $30.",
+            "Cowley: 30% x ($500 - $200) = $90, less impairment $15.",
+            "Consolidated retained earnings = $2,100 - $5 + $300 - $30 + $90 - $15 = $2,440."
+          ],
+          why: "Group retained earnings are the parent's own, less unrealised profit on its sales to the group, plus its share of each subsidiary's and associate's post-acquisition retained earnings, less its share of impairment. A mark-up of 20% on cost is a profit of 20/120 of the selling price.",
+          rev: []
+        },
+        {
+          id: "mtq-h2-02-3", type: "mc", marks: 2, diff: 2,
+          stem: "What is the share of profit of associate, net of the impairment loss of the year, in Ashcombe's consolidated statement of profit or loss for 20X8?",
+          options: ["$54,000", "$39,000", "$42,000", "$12,000"],
+          answer: 1,
+          wrong: { 0: "This is 30% of Cowley's profit after tax but leaves out the $15,000 impairment loss of 20X8.", 2: "This deducts Cowley's $40,000 dividend before taking 30%; the share is of the whole profit for the year.", 3: "This is the dividend Ashcombe received (30% of $40,000), which the share of profit replaces on consolidation." },
+          why: "Share of profit of associate = 30% x $180,000 = $54,000, less the impairment loss of the year of $15,000 = $39,000.",
+          rev: []
+        },
+        {
+          id: "mtq-h2-02-4", type: "match", marks: 3, diff: 2,
+          stem: "Is each of these included in Ashcombe's consolidated statement of financial position at 31 December 20X8?",
+          rows: [
+            "The $60,000 that Brindle owes Ashcombe",
+            "The $25,000 that Cowley owes Ashcombe",
+            "30% of Cowley's inventory, added line by line",
+            "All of Brindle's inventory, less the unrealised profit",
+            "The non-controlling interest in Brindle",
+            "A non-controlling interest for the 70% of Cowley held by others"
+          ],
+          cols: ["Yes", "No"],
+          answer: [1, 0, 1, 0, 0, 1],
+          why: "The amount Brindle owes is inside the group and cancelled. Cowley is outside the group, so its debt stays in receivables. An associate is one line, the investment, so none of its assets are added and no NCI is shown for it; a subsidiary is added in full with an NCI.",
+          rev: []
+        }
+      ],
+      rev: []
+    },
+    {
+      id: "mtq-h2-03", area: "h", o: ["h2a", "h2b", "h1e"],
+      scenario: "Dunmore Co has held 80% of Elkstone Co since 1 January 20X4, when Elkstone's retained earnings were $400,000. On 1 April 20X8 Dunmore bought 25% of Farrow Co for $600,000, which gives it one of four seats on Farrow's board. The statements of profit or loss for the year ended 31 December 20X8 are below. During 20X8 Dunmore sold goods to Elkstone for $200,000 at cost plus 25%, and $50,000 of them (at selling price) were in Elkstone's inventory at the year end. Farrow's profit accrues evenly over the year and Farrow paid no dividend. There is no impairment. At 31 December 20X8 Dunmore's retained earnings were $1,800,000 and Elkstone's $900,000.",
+      table: { caption: "Year ended 31 December 20X8 ($'000)", head: ["Item", "Dunmore", "Elkstone", "Farrow"], rows: [
+        ["Revenue", 3600, 1500, 900],
+        ["Cost of sales", "(2,160)", "(900)", "(540)"],
+        ["Operating expenses", "(720)", "(300)", "(180)"],
+        ["Income tax expense", "(180)", "(60)", "(36)"],
+        ["Profit for the year", 540, 240, 144]
+      ] },
+      items: [
+        {
+          id: "mtq-h2-03-1", type: "fill", marks: 7, diff: 3, unit: "$'000",
+          stem: "Complete Dunmore's consolidated statement of profit or loss for the year ended 31 December 20X8.",
+          lines: [
+            { t: "Revenue", gap: { value: 4900, dp: 0 } },
+            { t: "Cost of sales", gap: { value: 2870, dp: 0 } },
+            { t: "Gross profit", gap: { value: 2030, dp: 0 }, total: true },
+            { t: "Operating expenses", gap: { value: 1020, dp: 0 } },
+            { t: "Profit from operations", gap: { value: 1010, dp: 0 }, total: true },
+            { t: "Share of profit of associate", gap: { value: 27, dp: 0 } },
+            { t: "Profit before tax", gap: { value: 1037, dp: 0 }, total: true },
+            { t: "Income tax expense", gap: { value: 240, dp: 0 } },
+            { t: "Profit for the year", gap: { value: 797, dp: 0 }, total: true },
+            { t: "Profit attributable to", head: true },
+            { t: "Owners of Dunmore", gap: { value: 749, dp: 0 } },
+            { t: "Non-controlling interest", gap: { value: 48, dp: 0 } }
+          ],
+          steps: [
+            "All figures in $'000.",
+            "Revenue = $3,600 + $1,500 - $200 intra-group = $4,900.",
+            "Unrealised profit = $50 x 25/125 = $10.",
+            "Cost of sales = $2,160 + $900 - $200 + $10 = $2,870; gross profit = $4,900 - $2,870 = $2,030.",
+            "Operating expenses = $720 + $300 = $1,020; profit from operations = $2,030 - $1,020 = $1,010.",
+            "Share of profit of associate = 25% x $144 x 9/12 = $27; profit before tax = $1,037.",
+            "Income tax = $180 + $60 = $240 (Farrow's tax is inside its share of profit); profit for the year = $797.",
+            "NCI = 20% x Elkstone's $240 = $48 (Dunmore was the seller, so the unrealised profit is all the owners'); owners = $797 - $48 = $749."
+          ],
+          why: "A subsidiary's results are added line by line and intra-group sales cancelled, with the unrealised profit added to cost of sales. An associate is one line, the group's share of its profit after tax since it became an associate. The NCI shares only in the subsidiary's profit.",
+          rev: []
+        },
+        {
+          id: "mtq-h2-03-2", type: "fill", marks: 5, diff: 2, unit: "$'000",
+          stem: "Complete these workings for Dunmore's consolidated statement of financial position at 31 December 20X8.",
+          lines: [
+            { t: "Investment in associate", head: true },
+            { t: "Cost of 25% of Farrow", v: 600 },
+            { t: "Share of Farrow's profit since 1 April 20X8", gap: { value: 27, dp: 0 } },
+            { t: "Investment in associate", gap: { value: 627, dp: 0 }, total: true },
+            { t: "Consolidated retained earnings", head: true },
+            { t: "Dunmore's retained earnings", v: 1800 },
+            { t: "Unrealised profit in Elkstone's inventory (deduct)", gap: { value: 10, dp: 0 } },
+            { t: "Share of Elkstone's post-acquisition retained earnings", gap: { value: 400, dp: 0 } },
+            { t: "Share of Farrow's post-acquisition retained earnings", gap: { value: 27, dp: 0 } },
+            { t: "Consolidated retained earnings", gap: { value: 2217, dp: 0 }, total: true }
+          ],
+          steps: [
+            "All figures in $'000.",
+            "Farrow's profit for the nine months from 1 April = $144 x 9/12 = $108; 25% = $27, and with no dividend it all stays in retained earnings.",
+            "Investment in associate = $600 + $27 = $627.",
+            "Unrealised profit = $50 x 25/125 = $10, taken from Dunmore, the seller.",
+            "Elkstone: 80% x ($900 - $400) = $400.",
+            "Consolidated retained earnings = $1,800 - $10 + $400 + $27 = $2,217."
+          ],
+          why: "Only the associate's profit since the investment was bought is post-acquisition, so the share is time-apportioned. Group retained earnings take the parent's own, less unrealised profit on its sales, plus its share of the subsidiary's and the associate's post-acquisition retained earnings.",
+          rev: []
+        },
+        {
+          id: "mtq-h2-03-3", type: "match", marks: 3, diff: 2,
+          stem: "Is each of these included in Dunmore's consolidated statement of profit or loss for the year ended 31 December 20X8?",
+          rows: [
+            "Farrow's revenue, in full or as 25% of it",
+            "25% of Farrow's profit for April to December 20X8",
+            "The $200,000 of sales from Dunmore to Elkstone",
+            "Elkstone's revenue for the whole year",
+            "A share of Farrow's profit for January to March 20X8",
+            "The non-controlling interest's 20% share of Elkstone's profit"
+          ],
+          cols: ["Yes", "No"],
+          answer: [1, 0, 1, 0, 1, 0],
+          why: "An associate's revenue and costs are never added; only the group's share of its profit after tax since acquisition, so January to March is left out. Intra-group sales cancel, a subsidiary held all year is added in full, and the NCI's share of its profit is shown.",
+          rev: []
+        }
+      ],
+      rev: []
     }
   ]
 };

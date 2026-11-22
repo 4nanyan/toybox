@@ -1273,6 +1273,47 @@
       wrong: { 0: "Market value is the trading price, which changes.", 1: "Net asset value depends on the company's balance sheet." },
       why: "Par value and nominal value mean the same thing: the fixed face value of a share, which is the legal floor for its issue price.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "e1a-16", o: "e1a", type: "mc", marks: 1, diff: 2,
+      stem: "Which of the following does NOT form part of a company's called-up share capital?",
+      options: [
+        "Amounts called on shares and already paid",
+        "Amounts called on shares but not yet paid",
+        "Amounts on shares that have not yet been called"
+      ],
+      answer: 2,
+      wrong: { 0: "Called-up capital includes every amount called, so amounts called and paid are part of it.", 1: "A call that members have not yet paid is still called up; it is not yet paid up." },
+      why: "Called-up share capital is the part of the issued capital that the company has called on its members to pay, whether or not they have paid it. Amounts not yet called are uncalled capital.",
+      rev: []
+    },
+    {
+      id: "e1e-15", o: "e1e", type: "mc", marks: 2, diff: 2,
+      stem: "Which of the following statements about a bonus issue is NOT correct?",
+      options: [
+        "The members pay nothing for the new shares",
+        "It may be paid up out of the share premium account",
+        "Each member keeps the same share of the votes",
+        "It brings new cash into the company"
+      ],
+      answer: 3,
+      wrong: { 0: "Bonus shares are issued fully paid at no cost to the members.", 1: "Share premium may be used to pay up fully paid bonus shares.", 2: "Shares are issued in proportion to existing holdings, so each member's share stays the same." },
+      why: "A bonus issue turns reserves into share capital: no money is paid in, so the company's net assets do not change. It is a rights issue that raises new cash.",
+      rev: []
+    },
+    {
+      id: "e1f-15", o: "e1f", type: "mc", marks: 2, diff: 2,
+      stem: "Which of the following is NOT a permitted use of a company's share premium account?",
+      options: [
+        "Paying up new shares issued as fully paid bonus shares",
+        "Paying a cash dividend to the members",
+        "Writing off the expenses of the issue that created the premium",
+        "Writing off the commission paid on the issue that created the premium"
+      ],
+      answer: 1,
+      wrong: { 0: "Section 610 Companies Act 2006 allows share premium to pay up bonus shares.", 2: "Section 610 allows the expenses of the issue to be written off against it.", 3: "Section 610 allows commission on the issue to be written off against it." },
+      why: "Share premium is treated as share capital for the capital maintenance rules, so it is not a distributable profit and cannot fund a dividend. Section 610 lists its only permitted uses.",
+      rev: []
     }
   ],
   mtq: [
@@ -1325,6 +1366,95 @@
         }
       ],
       rev: ['solve', 'fact']
+    },
+    {
+      id: "mtq-e1-02", area: "e", o: ["e1d", "e1f"],
+      scenario: "Pellow Marine Ltd, a private company, has 100,000 ordinary shares of $1, its only class. Rosa Tregear holds 20,000 of them. The directors have authority to allot shares and no resolution has disapplied pre-emption rights. They plan two issues of new ordinary shares:\n1. 40,000 shares for cash at $1.50 each to Quill Capital, an outside investor.\n2. 10,000 shares to Morwenna Yates, who will pay for them by transferring a fishing boat to the company.",
+      items: [
+        {
+          id: "mtq-e1-02-1", type: "match", marks: 4, diff: 2,
+          stem: "Are the following statements about the planned issues true or false?",
+          rows: [
+            "Before issue 1, the shares must first be offered to the existing members in proportion to their holdings",
+            "Pre-emption rights apply to issue 2 in the same way as to issue 1",
+            "Any offer of shares to Rosa under her pre-emption rights must stay open for at least 14 days",
+            "Quill may be allotted the shares at $0.90 each if it pays at once"
+          ],
+          cols: ["True", "False"],
+          answer: [0, 1, 0, 1],
+          why: "Section 561 Companies Act 2006: equity shares allotted for cash are first offered to existing members pro rata, and s.562 keeps the offer open for at least 14 days. Pre-emption does not apply to shares paid for otherwise than in cash (s.565). Shares may not be allotted at a discount to nominal value (s.580).",
+          rev: []
+        },
+        {
+          id: "mtq-e1-02-2", type: "mc", marks: 2, diff: 2,
+          stem: "The directors want to issue the shares to Quill without first offering them to the members. How can the pre-emption rights be disapplied for this issue?",
+          options: [
+            "By a resolution of the board",
+            "By an ordinary resolution of the members",
+            "Only by the written consent of Rosa",
+            "By a special resolution of the members"
+          ],
+          answer: 3,
+          wrong: { 0: "The directors cannot disapply the members' statutory rights themselves.", 1: "An ordinary resolution gives directors authority to allot (s.551); disapplying pre-emption needs more.", 2: "Rosa's consent is not required; the members decide by special resolution." },
+          why: "Under ss.569 to 571 Companies Act 2006, pre-emption rights may be disapplied by the articles or by a special resolution of the members, at least 75% of the votes.",
+          rev: []
+        }
+      ],
+      rev: []
+    },
+    {
+      id: "mtq-e1-03", area: "e", o: ["e1a", "e1b", "e1c"],
+      scenario: "Thornbury plc has issued 2 million ordinary shares of $1. It has called up 75 cents on each share, and the members have paid 70 cents a share so far. It also has 500,000 preference shares of $1, fully paid. The board wants to cut the preference dividend from 7% to 5%. Holders of 80% in nominal value of the preference shares have agreed in writing. Holders of 16%, who did not agree, want to object. Thornbury has also bought back 100,000 of its ordinary shares out of distributable profits and holds them in treasury.",
+      items: [
+        {
+          id: "mtq-e1-03-1", type: "mc", marks: 1, diff: 2,
+          stem: "What is Thornbury's paid-up ordinary share capital?",
+          options: ["$1,400,000", "$1,500,000", "$2,000,000"],
+          answer: 0, fixed: true,
+          wrong: { 1: "$1,500,000 is the called-up capital, 75 cents on 2 million shares.", 2: "$2,000,000 is the issued capital at nominal value." },
+          why: "Paid-up capital is what members have actually paid: 2,000,000 x 70 cents = $1,400,000. Called-up capital is $1,500,000 and issued capital $2,000,000.",
+          rev: []
+        },
+        {
+          id: "mtq-e1-03-2", type: "mr", marks: 2, diff: 2,
+          stem: "If the articles say nothing on varying class rights, which TWO of the following can authorise the cut in the preference dividend?",
+          options: [
+            "Written consent of holders of at least three-quarters in nominal value of the preference shares",
+            "An ordinary resolution of all the members",
+            "A special resolution at a separate meeting of the preference shareholders",
+            "A board resolution with the support of the ordinary shareholders",
+            "A special resolution of the ordinary shareholders"
+          ],
+          answer: [0, 2],
+          wrong: { 1: "Class rights are changed with the consent of the class, not by the members as a whole.", 3: "The board cannot vary class rights.", 4: "The ordinary shareholders are a different class; the preference holders themselves must consent." },
+          why: "Section 630 Companies Act 2006: class rights may be varied with the written consent of holders of at least three-quarters in nominal value of the class, or a special resolution passed at a separate class meeting.",
+          rev: []
+        },
+        {
+          id: "mtq-e1-03-3", type: "mc", marks: 1, diff: 2,
+          stem: "Within what period after consent was given must the dissenting holders apply to the court to have the variation cancelled?",
+          options: ["14 days", "21 days", "28 days"],
+          answer: 1, fixed: true,
+          wrong: { 0: "14 days is the period a pre-emption offer must stay open.", 2: "No 28-day period applies to an objection to a variation." },
+          why: "Section 633: holders of at least 15% of the class who did not consent may apply to the court within 21 days of the consent or resolution; the variation then has no effect unless the court confirms it.",
+          rev: []
+        },
+        {
+          id: "mtq-e1-03-4", type: "mc", marks: 2, diff: 2,
+          stem: "Which statement about the 100,000 treasury shares is correct?",
+          options: [
+            "They must be cancelled as soon as they are bought",
+            "They keep their votes, which the board exercises",
+            "They may be resold only to existing members",
+            "While held, they carry no votes and no dividend"
+          ],
+          answer: 3,
+          wrong: { 0: "Shares bought out of distributable profits may be held in treasury rather than cancelled.", 1: "The company may not exercise any voting right on treasury shares.", 2: "Treasury shares may be sold for cash to anyone, subject to pre-emption where it applies." },
+          why: "Section 726 Companies Act 2006: while a company holds shares in treasury it may not exercise any right in respect of them, including voting, and no dividend may be paid on them.",
+          rev: []
+        }
+      ],
+      rev: []
     }
   ]
 };

@@ -943,12 +943,12 @@
         },
         {
           id: "mtq-g2-02-2", type: "mc", marks: 2, diff: 2,
-          stem: "Using your cost of sales, what is gross profit for the year?",
-          options: ["$124,400", "$118,700", "$120,200", "$123,300"],
+          stem: "Cost of sales for the year, including carriage inwards and after removing the goods taken for own use, is $187,600. What is gross profit for the year?",
+          options: ["$124,400", "$128,600", "$120,200", "$117,100"],
           answer: 2,
-          wrong: { 0: "This uses sales of $312,000 without taking off sales returns of $4,200.", 1: "This leaves the $1,500 of goods taken for own use in cost of sales.", 3: "This leaves carriage inwards out of cost of sales, as if it were an expense below gross profit." },
+          wrong: { 0: "This uses sales of $312,000 without taking off sales returns of $4,200.", 1: "This adds sales returns to sales, as if they were income, instead of deducting them.", 3: "This deducts carriage inwards of $3,100 again, although it is already inside the $187,600." },
           why: "Revenue is sales less sales returns: $312,000 - $4,200 = $307,800. Gross profit = $307,800 - $187,600 = $120,200.",
-          rev: ['solve', 'fact']
+          rev: []
         },
         {
           id: "mtq-g2-02-3", type: "match", marks: 2, diff: 1,
@@ -996,7 +996,119 @@
           rev: ['solve', 'fact']
         }
       ],
-      rev: ['solve', 'fact']
+      rev: []
+    },
+    {
+      id: "mtq-g2-03", area: "g", o: ["g2a", "g2b", "g2c", "g1b"],
+      scenario: "Corvane Ltd sells garden machinery. Extracts from its trial balance at 31 March 20X8 are below, in $'000. Still to be dealt with: (1) closing inventory was counted at $460,000; (2) buildings are depreciated at 2% a year on cost, charged to administrative expenses, and plant and equipment at 25% a year on the reducing balance, charged to cost of sales; (3) a debt of $20,000 is to be written off, and the allowance for receivables is then to be 5% of the remaining receivables, both charged to administrative expenses; (4) administrative expenses include insurance of $36,000 paid on 1 January 20X8 for the year to 31 December 20X8; (5) a delivery invoice of $15,000 for March 20X8 has not been recorded in distribution costs; (6) the loan notes were issued on 1 April 20X7 and are repayable in 20Y5; (7) income tax for the year is estimated at $180,000, and the income tax balance is what was left after last year's liability was settled. Trade payables are $410,000 and cash at bank $118,000. A dividend of $150,000 was paid during the year and recorded in retained earnings.",
+      table: { caption: "Corvane Ltd: trial balance extracts at 31 March 20X8 ($'000)", head: ["Account", "Debit $'000", "Credit $'000"], rows: [
+        ["Revenue", "", 5640],
+        ["Purchases", 3180, ""],
+        ["Inventory at 1 April 20X7", 410, ""],
+        ["Distribution costs", 520, ""],
+        ["Administrative expenses", 690, ""],
+        ["Buildings at cost", 2400, ""],
+        ["Buildings: accumulated depreciation at 1 April 20X7", "", 480],
+        ["Plant and equipment at cost", 1600, ""],
+        ["Plant and equipment: accumulated depreciation at 1 April 20X7", "", 640],
+        ["Trade receivables", 820, ""],
+        ["Allowance for receivables at 1 April 20X7", "", 30],
+        ["5% loan notes", "", 1000],
+        ["Loan note interest paid", 25, ""],
+        ["Income tax", 12, ""]
+      ] },
+      items: [
+        {
+          id: "mtq-g2-03-1", type: "fill", marks: 6, diff: 2, unit: "$'000",
+          stem: "Complete Corvane's statement of profit or loss for the year ended 31 March 20X8.",
+          lines: [
+            { t: "Revenue", v: 5640 },
+            { t: "Cost of sales", head: true },
+            { t: "Opening inventory", v: 410 },
+            { t: "Purchases", v: 3180 },
+            { t: "Depreciation of plant and equipment", gap: { value: 240, dp: 0 } },
+            { t: "Closing inventory ($460,000)", gap: { choose: ["Add", "Deduct"], answer: 1 } },
+            { t: "Cost of sales", gap: { value: 3370, dp: 0 }, total: true },
+            { t: "Gross profit", gap: { value: 2270, dp: 0 }, total: true },
+            { t: "Distribution costs", gap: { value: 535, dp: 0 } },
+            { t: "Administrative expenses", gap: { value: 741, dp: 0 } },
+            { t: "Profit from operations", gap: { value: 994, dp: 0 }, total: true },
+            { t: "Finance costs", gap: { value: 50, dp: 0 } },
+            { t: "Profit before tax", gap: { value: 944, dp: 0 }, total: true },
+            { t: "Income tax expense", gap: { value: 192, dp: 0 } },
+            { t: "Profit for the year", gap: { value: 752, dp: 0 }, total: true }
+          ],
+          steps: [
+            "Plant depreciation = 25% x ($1,600 - $640) = $240.",
+            "Cost of sales = $410 + $3,180 + $240 - closing inventory $460 = $3,370.",
+            "Gross profit = $5,640 - $3,370 = $2,270.",
+            "Distribution costs = $520 + $15 accrued = $535.",
+            "Irrecoverable debts = $20 written off + allowance increase ($800 x 5% = $40, less $30) $10 = $30.",
+            "Administrative expenses = $690 - insurance prepaid (9/12 x $36) $27 + buildings depreciation (2% x $2,400) $48 + $30 = $741.",
+            "Profit from operations = $2,270 - $535 - $741 = $994.",
+            "Finance costs = 5% x $1,000 for a full year = $50 (of which $25 is still owed).",
+            "Profit before tax = $994 - $50 = $944.",
+            "Income tax expense = $180 for the year + $12 under-provided last year = $192.",
+            "Profit for the year = $944 - $192 = $752 (all figures $'000)."
+          ],
+          why: "Closing inventory is deducted from cost of sales; each expense is the cost of the year, so the prepayment comes out and the accruals go in. The debit left on the tax account is last year's under-provision, added to this year's charge. The dividend is not an expense.",
+          rev: []
+        },
+        {
+          id: "mtq-g2-03-2", type: "fill", marks: 5, diff: 2, unit: "$'000",
+          stem: "Complete these figures for Corvane's statement of financial position at 31 March 20X8.",
+          lines: [
+            { t: "Non-current assets", head: true },
+            { t: "Buildings: carrying amount", gap: { value: 1872, dp: 0 } },
+            { t: "Plant and equipment: carrying amount", gap: { value: 720, dp: 0 } },
+            { t: "Current assets", head: true },
+            { t: "Inventory", gap: { value: 460, dp: 0 } },
+            { t: "Trade receivables, net of the allowance", gap: { value: 760, dp: 0 } },
+            { t: "Prepayment", gap: { value: 27, dp: 0 } },
+            { t: "Cash at bank", v: 118 },
+            { t: "Total current assets", gap: { value: 1365, dp: 0 }, total: true },
+            { t: "Non-current liabilities", head: true },
+            { t: "5% loan notes", gap: { value: 1000, dp: 0 } },
+            { t: "Current liabilities", head: true },
+            { t: "Trade payables", v: 410 },
+            { t: "Accruals", gap: { value: 40, dp: 0 } },
+            { t: "Income tax payable", gap: { value: 180, dp: 0 } },
+            { t: "Total current liabilities", gap: { value: 630, dp: 0 }, total: true }
+          ],
+          steps: [
+            "Buildings = $2,400 - ($480 + 2% x $2,400 = $48) = $1,872.",
+            "Plant = $1,600 - ($640 + 25% x $960 = $240) = $720.",
+            "Receivables = $820 - $20 written off = $800, less allowance 5% x $800 = $40: $760.",
+            "Prepayment = insurance for April to December 20X8 = 9/12 x $36 = $27.",
+            "Current assets = $460 + $760 + $27 + $118 = $1,365.",
+            "Loan notes repayable in 20Y5 are non-current: $1,000.",
+            "Accruals = delivery invoice $15 + loan note interest owed ($50 - $25 paid) $25 = $40.",
+            "Income tax payable = this year's estimate $180; last year's liability has already been settled.",
+            "Current liabilities = $410 + $40 + $180 = $630 (all figures $'000)."
+          ],
+          why: "The closing allowance, not its increase, is deducted from receivables. The tax liability is only this year's estimate: the under-provision raises the expense, not the amount owed. Loan notes due after more than a year are non-current, but the unpaid interest on them is current.",
+          rev: []
+        },
+        {
+          id: "mtq-g2-03-3", type: "match", marks: 4, diff: 2,
+          stem: "Is each of these amounts charged as an expense in Corvane's statement of profit or loss for the year ended 31 March 20X8?",
+          rows: [
+            "The $12,000 under-provided for last year's income tax",
+            "The $150,000 dividend paid in the year",
+            "The $10,000 increase in the allowance for receivables",
+            "The $27,000 of insurance for April to December 20X8",
+            "The $25,000 of loan note interest not yet paid",
+            "The $40,000 allowance for receivables at 31 March 20X8",
+            "The $48,000 depreciation of buildings",
+            "The $20,000 irrecoverable debt written off"
+          ],
+          cols: ["Yes", "No"],
+          answer: [0, 1, 0, 1, 0, 1, 0, 0],
+          why: "Last year's under-provision, the increase in the allowance, the interest owed, depreciation and the written-off debt are all charges of the year. A dividend is a distribution taken from retained earnings, the insurance for next year is a prepayment, and only the change in the allowance, not its balance, is charged.",
+          rev: []
+        }
+      ],
+      rev: []
     }
   ]
 };

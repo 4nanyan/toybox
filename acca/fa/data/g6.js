@@ -459,5 +459,105 @@
       rev: ["solve", "fact"]
     }
   ],
-  mtq: []
+  mtq: [
+    {
+      id: "mtq-g6-01", area: "g", o: ["g6a", "g6b"],
+      scenario: "Hollis Brant runs a delicatessen and keeps no double-entry records. For the year ended 30 September 20X8 she can give the balances below (in $'000) and her bank statements. She sells all goods at a mark-up of 25% on cost, some for cash and some on credit. During the year she paid $240,000 to suppliers from the bank, and she took goods costing $4,000 for her own use before the inventory count. A credit customer's debt of $2,000 was written off; there is no allowance for receivables. Takings banked were $85,000, and the bank paid rent of $12,000 and sundry expenses of $6,000. Every receipt from credit customers went into the bank.",
+      table: { caption: "Hollis Brant: balances ($'000)", head: ["Item", "1 October 20X7", "30 September 20X8"], rows: [
+        ["Inventory", 32, 38],
+        ["Trade receivables", 18, 24],
+        ["Trade payables", 21, 27],
+        ["Cash float in the till", 1, 2],
+        ["Cash at bank", 9, 2],
+        ["Shop equipment at carrying amount", 40, 36]
+      ] },
+      items: [
+        {
+          id: "mtq-g6-01-1", type: "fill", marks: 5, diff: 2, unit: "$'000",
+          stem: "Complete the working for Hollis's purchases, cost of sales and sales for the year ended 30 September 20X8.",
+          lines: [
+            { t: "Purchases", head: true },
+            { t: "Payments to suppliers", v: 240 },
+            { t: "Trade payables at 30 September 20X8 ($27,000)", gap: { choose: ["Add", "Deduct"], answer: 0 } },
+            { t: "Trade payables at 1 October 20X7 ($21,000)", gap: { choose: ["Add", "Deduct"], answer: 1 } },
+            { t: "Purchases", gap: { value: 246, dp: 0 }, total: true },
+            { t: "Cost of sales", head: true },
+            { t: "Goods taken for own use ($4,000)", gap: { choose: ["Add", "Deduct"], answer: 1 } },
+            { t: "Cost of sales", gap: { value: 236, dp: 0 }, total: true },
+            { t: "Gross profit at a mark-up of 25%", gap: { value: 59, dp: 0 } },
+            { t: "Sales", gap: { value: 295, dp: 0 }, total: true },
+            { t: "Gross profit margin", gap: { choose: ["20%", "25%", "33.3%"], answer: 0 } }
+          ],
+          steps: [
+            "All figures in $'000.",
+            "Purchases = payments $240 + closing payables $27 - opening payables $21 = $246.",
+            "Cost of sales = opening inventory $32 + purchases $246 - goods taken $4 - closing inventory $38 = $236.",
+            "Gross profit = 25% x $236 = $59.",
+            "Sales = $236 + $59 = $295 (check: $236 x 125% = $295).",
+            "Margin = $59 / $295 = 20%: a 25% mark-up on cost is a margin of 25/125 of sales."
+          ],
+          why: "The payables control finds purchases: what was paid plus what is still owed at the end, less what was owed at the start. Goods the owner takes are drawings, so they leave cost of sales. A mark-up is on cost, a margin on sales.",
+          rev: []
+        },
+        {
+          id: "mtq-g6-01-2", type: "fill", marks: 5, diff: 2, unit: "$'000",
+          stem: "Complete Hollis's bank summary to find the receipts from credit customers, then the working for her credit sales for the year.",
+          lines: [
+            { t: "Bank summary", head: true },
+            { t: "Balance at 1 October 20X7", v: 9 },
+            { t: "Takings banked", v: 85 },
+            { t: "Receipts from credit customers", gap: { value: 166, dp: 0 } },
+            { t: "Total receipts", gap: { value: 251, dp: 0 }, total: true },
+            { t: "Payments to suppliers", v: 240 },
+            { t: "Rent", v: 12 },
+            { t: "Sundry expenses", v: 6 },
+            { t: "Total payments", gap: { value: 258, dp: 0 }, total: true },
+            { t: "Balance at 30 September 20X8", v: 2, total: true },
+            { t: "Credit sales", head: true },
+            { t: "Receipts from credit customers", gap: { choose: ["Add", "Deduct"], answer: 0 } },
+            { t: "Irrecoverable debt written off ($2,000)", gap: { choose: ["Add", "Deduct"], answer: 0 } },
+            { t: "Trade receivables at 30 September 20X8 ($24,000)", gap: { choose: ["Add", "Deduct"], answer: 0 } },
+            { t: "Trade receivables at 1 October 20X7 ($18,000)", gap: { choose: ["Add", "Deduct"], answer: 1 } },
+            { t: "Credit sales", gap: { value: 174, dp: 0 }, total: true }
+          ],
+          steps: [
+            "All figures in $'000.",
+            "Total payments = $240 + $12 + $6 = $258.",
+            "Closing balance = opening + receipts - payments, so total receipts = $2 + $258 - $9 = $251.",
+            "Receipts from credit customers = $251 - $85 takings = $166.",
+            "Receivables control: opening $18 + credit sales = receipts $166 + written off $2 + closing $24.",
+            "Credit sales = $166 + $2 + $24 - $18 = $174."
+          ],
+          why: "The missing receipt is the figure that makes the bank summary reach its known closing balance. In the receivables control, credit sales are the balancing figure: what was collected, written off or still owed at the end, less what was owed at the start.",
+          rev: []
+        },
+        {
+          id: "mtq-g6-01-3", type: "mc", marks: 2, diff: 2,
+          stem: "What was Hollis's capital at 1 October 20X7?",
+          options: ["$121,000", "$39,000", "$78,000", "$79,000"],
+          answer: 3,
+          wrong: { 0: "This adds the trade payables of $21,000 as if they were an asset, instead of deducting them.", 1: "This leaves out the shop equipment of $40,000, a non-current asset.", 2: "This leaves out the cash float of $1,000 in the till." },
+          why: "By the accounting equation, capital equals net assets: inventory $32,000 + receivables $18,000 + float $1,000 + bank $9,000 + equipment $40,000 - payables $21,000 = $79,000.",
+          rev: []
+        },
+        {
+          id: "mtq-g6-01-4", type: "match", marks: 3, diff: 1,
+          stem: "Is each of these items recorded in Hollis's receivables control account?",
+          rows: [
+            "Credit sales",
+            "Cash sales",
+            "Cash received from credit customers",
+            "The irrecoverable debt written off",
+            "A change in an allowance for receivables",
+            "Payments to suppliers"
+          ],
+          cols: ["Yes", "No"],
+          answer: [0, 1, 0, 0, 1, 1],
+          why: "The receivables control records what credit customers owe: credit sales in, and receipts and debts written off out. Cash sales never create a receivable, an allowance is kept in its own account, and payments to suppliers belong in the payables control.",
+          rev: []
+        }
+      ],
+      rev: []
+    }
+  ]
 };
