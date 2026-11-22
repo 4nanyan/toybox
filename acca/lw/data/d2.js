@@ -1361,12 +1361,12 @@
           stem: "Was the LLP bound by Pieter's contract with Copeland?",
           options: [
             "No: Pieter broke the members' agreement",
-            "Yes: as its agent, Pieter bound it",
             "Only if Imogen or Kofi, as designated members, approved it",
-            "Yes, but Pieter alone must pay Copeland"
+            "Yes, but Pieter alone must pay Copeland",
+            "Yes: as its agent, Pieter bound it"
           ],
-          answer: 1,
-          wrong: { 0: "An internal limit does not protect the LLP against an outsider who knew nothing of it.", 2: "Designated members hold filing duties; their approval is not needed for a member to bind the LLP.", 3: "The contract is the LLP's, so the LLP, not Pieter, owes the price." },
+          answer: 3,
+          wrong: { 0: "An internal limit does not protect the LLP against an outsider who knew nothing of it.", 1: "Designated members hold filing duties; their approval is not needed for a member to bind the LLP.", 2: "The contract is the LLP's, so the LLP, not Pieter, owes the price." },
           why: "Every member is the LLP's agent. The LLP escapes a contract made without authority only if the other party knew of the lack of authority, and Copeland did not.",
           rev: []
         },
