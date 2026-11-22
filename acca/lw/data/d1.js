@@ -65,7 +65,7 @@
       points: [
         { h: "Agreement", t: "Most agencies come from **agreement**: **express** (spoken or written, sometimes by deed as a **power of attorney**) or **implied** from the parties' conduct or relationship. No payment is needed." },
         { h: "Ratification", t: "A principal may **adopt** a contract made in its name by someone who had **no authority**. Ratification **relates back**: the contract binds as if authorised from the start (**Bolton Partners v Lambert**, 1889)." },
-        { h: "Who can ratify", t: "Only the principal the agent **said it acted for**: an undisclosed principal cannot ratify (**Keighley Maxsted v Durant**, 1901). That principal must have **existed** and had **capacity** when the contract was made." },
+        { h: "Who can ratify", t: "Only the principal the agent **said it acted for**: under the common-law rule, an undisclosed principal cannot ratify (**Keighley Maxsted v Durant**, 1901). That principal must have **existed** and had **capacity** when the contract was made." },
         { h: "How to ratify", t: "Ratify the **whole** contract, within a **reasonable time**, by words or conduct, knowing the material facts. A contract the principal could not lawfully have made itself cannot be ratified." },
         { h: "Necessity", t: "Arises in a real **emergency** when a person holds another's goods, **cannot contact** the owner, and acts **in good faith** and reasonably for the owner (**Great Northern Railway v Swaffield**, 1874: feeding a stranded horse)." },
         { h: "Necessity is rare", t: "It fails if the owner could have been reached (**Springer v Great Western Railway**, 1921) or there was no real need to act (**Prager v Blatspiel**, 1924). Easy communication makes it rare today." },
@@ -177,9 +177,9 @@
         { h: "When the agent is liable", t: "The agent is personally liable if it **contracts in its own name** without saying it is an agent, **agrees** to be liable, **trade custom** makes it so, or it is really acting for **itself**." },
         { h: "Warranty of authority", t: "An agent who claims authority it does not have gives an implied **warranty of authority**. If the principal is not bound, the third party can sue the **agent**, even if it honestly believed it had authority (**Yonge v Toynbee**, 1910)." },
         { h: "No warranty claim", t: "There is no claim on the warranty if the third party **knew** the agent lacked authority, or if the principal **ratifies**, so that the principal is bound instead." },
-        { h: "Undisclosed principal", t: "If the agent hides that it acts for anyone, the third party may sue the **agent**. On discovering the principal it may **elect** to sue the principal instead; once it clearly chooses one, it cannot then sue the other." },
+        { h: "Undisclosed principal", t: "Under the common-law rule, if the agent hides that it acts for anyone, the third party may sue the **agent**. On discovering the principal it may **elect** to sue the principal instead; once it clearly chooses one, it cannot then sue the other." },
         { h: "Principal's right to sue", t: "An undisclosed principal can usually enforce the contract, but not if its terms exclude this or the third party's **choice of whom to deal with** mattered (**Said v Butt**, 1920)." },
-        { h: "No ratification", t: "An undisclosed principal **cannot ratify** a contract made without authority (**Keighley Maxsted v Durant**), so in that case the agent alone faces the third party." }
+        { h: "No ratification", t: "Under the common-law rule, an undisclosed principal **cannot ratify** a contract made without authority (**Keighley Maxsted v Durant**), so in that case the agent alone faces the third party." }
       ],
       visual: {
         kind: "compare", title: "Who answers to the third party",
@@ -231,7 +231,7 @@
       answer: 1,
       wrong: { 0: "The third party is the outsider the agent deals with for the principal.", 2: "A beneficiary is a person to be paid or to benefit, for example under a trust or a transfer; it is not an agency term." },
       why: "In agency the agent acts for the principal, whose legal position with third parties the agent can change.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1a-02", o: "d1a", type: "mc", marks: 1, diff: 2,
@@ -240,7 +240,7 @@
       answer: 0,
       wrong: { 1: "A commercial agent negotiates sales for a principal but gives no guarantee that buyers will pay.", 2: "An independent agent works for itself rather than as an employee; that alone gives no guarantee of payment." },
       why: "A del credere agent takes on the risk of the buyer's failure to pay, and is paid extra commission for doing so.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1a-03", o: "d1a", type: "mc", marks: 1, diff: 1,
@@ -249,7 +249,7 @@
       answer: 1,
       wrong: { 0: "Directors are agents of the company, which is a person separate from its members." },
       why: "The board and individual directors act for the company itself, not for each shareholder.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1a-04", o: "d1a", type: "mc", marks: 1, diff: 1,
@@ -262,7 +262,7 @@
       answer: 2,
       wrong: { 0: "A lender is a creditor, not an agent.", 1: "A trader buying and reselling on its own account acts for itself, not for a principal." },
       why: "An agent is authorised to act on behalf of a principal and can create legal relations between that principal and third parties.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1a-05", o: "d1a", type: "mr", marks: 1, diff: 1,
@@ -271,7 +271,7 @@
       answer: [0, 2],
       wrong: { 1: "An agent must take care, but it does not promise that the principal's contracts will be profitable." },
       why: "An agent owes duties of obedience, care and skill, and the fiduciary duties of loyalty, including not making a secret profit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1a-06", o: "d1a", type: "match", marks: 1, diff: 1,
@@ -280,7 +280,7 @@
       cols: ["The firm and the other partners", "The company"],
       answer: [1, 0, 1],
       why: "Partners are agents of the firm and of one another; the board and the managing director are agents of the company.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1a-07", o: "d1a", type: "mc", marks: 2, diff: 2,
@@ -294,7 +294,7 @@
       answer: 1,
       wrong: { 0: "A secret profit must be handed to the principal, whoever paid it.", 2: "An agent must account for a secret profit whether or not the principal lost anything.", 3: "Taking a secret commission breaks the agent's duty of loyalty, whatever the outcome of the sale." },
       why: "An agent must not make a secret profit from its position. As in Boston Deep Sea Fishing v Ansell, the principal can recover it and dismiss the agent.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1a-08", o: "d1a", type: "mc", marks: 2, diff: 2,
@@ -308,7 +308,7 @@
       answer: 2,
       wrong: { 0: "The duty to avoid conflicts is strict; a fair price does not excuse an undisclosed conflict.", 1: "The breach is of the duty to avoid a conflict of interest, not of confidentiality.", 3: "The no-conflict rule applies without proof of dishonesty." },
       why: "An agent must not let its own interest conflict with its duty. As in Armstrong v Jackson, a principal sold the agent's own property without disclosure may rescind.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1a-09", o: "d1a", type: "mc", marks: 2, diff: 2,
@@ -317,7 +317,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: an agent must act personally unless delegation is allowed.", 2: "Statement 1 is wrong: delegation needs the principal's consent or a recognised need.", 3: "Statement 2 is correct: an agent may recover expenses properly incurred." },
       why: "An agent is chosen for its own skill, so it must act personally. In return it is entitled to be indemnified for expenses properly incurred in the agency.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1a-10", o: "d1a", type: "mr", marks: 2, diff: 1,
@@ -332,7 +332,7 @@
       answer: [1, 3],
       wrong: { 0: "Individuals, partnerships and companies may all appoint agents.", 2: "An agent usually signs for and in the name of the principal.", 4: "A partner acting in the usual way of the firm's business binds the firm and the other partners." },
       why: "Agency can be unpaid, and its central effect is that the agent can create contracts binding the principal.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1a-11", o: "d1a", type: "match", marks: 2, diff: 2,
@@ -346,7 +346,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 0],
       why: "A managing director has the usual authority of that office, and partners bind the firm in its usual business. An agent within authority for a disclosed principal drops out, and an agent has a lien over goods it lawfully holds.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1a-12", o: "d1a", type: "mc", marks: 2, diff: 2,
@@ -360,7 +360,7 @@
       answer: 2,
       wrong: { 0: "An agent is entitled to the payment agreed, if any.", 1: "An agent may recover expenses properly incurred in the agency.", 3: "An agent may keep the principal's goods until it is paid what it is owed." },
       why: "An agent's rights are to agreed payment, an indemnity and a lien. It has no general right to share in the principal's profits unless that is what was agreed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1a-13", o: "d1a", type: "mc", marks: 2, diff: 1,
@@ -374,7 +374,7 @@
       answer: 3,
       wrong: { 0: "Jolyon sells on his own behalf; no one else's legal position is affected.", 1: "A loan creates a debt between lender and borrower, not agency.", 2: "Mirela buys and resells for herself, not for a principal." },
       why: "Kerensa is authorised to make contracts in the firm's name with third parties, so she is the firm's agent.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1a-14", o: "d1a", type: "match", marks: 2, diff: 2,
@@ -388,7 +388,7 @@
       cols: ["Auctioneer", "Del credere agent", "Commercial agent", "Broker"],
       answer: [2, 0, 3, 1],
       why: "A commercial agent has continuing authority to negotiate sales; an auctioneer sells to bidders; a broker brings parties together for commission; a del credere agent guarantees the buyers' payment.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // d1b: how an agency arises
     {
@@ -398,7 +398,7 @@
       answer: 2,
       wrong: { 0: "Rescinding sets a contract aside; it does the opposite of adopting it.", 1: "Assigning transfers rights under a contract to someone else." },
       why: "Ratification is the principal's later approval of an unauthorised contract, which then binds it as if authorised from the start.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1b-02", o: "d1b", type: "mc", marks: 1, diff: 1,
@@ -407,16 +407,16 @@
       answer: 0,
       wrong: { 1: "Agency of necessity arises from an emergency, not from a representation.", 2: "Ratification is the principal's later adoption of a contract." },
       why: "A principal who holds someone out as its agent, and is relied on, is estopped from denying the agency.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1b-03", o: "d1b", type: "mc", marks: 1, diff: 2,
-      stem: "True or false? An undisclosed principal can ratify a contract that an agent made without authority.",
+      stem: "True or false? Under the common-law rule, an undisclosed principal can ratify a contract that an agent made without authority.",
       options: ["True", "False"],
       answer: 1,
       wrong: { 0: "In Keighley Maxsted v Durant, a principal the agent had not disclosed was held unable to ratify." },
       why: "Only a principal the agent claimed to act for when contracting may ratify. An agent who appeared to act for itself leaves no principal to ratify.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1b-04", o: "d1b", type: "mc", marks: 1, diff: 2,
@@ -425,7 +425,7 @@
       answer: 1,
       wrong: { 0: "In Springer the railway could have contacted the owner, so there was no agency of necessity.", 2: "Freeman & Lockyer v Buckhurst Park Properties concerns a director's apparent authority." },
       why: "In Great Northern Railway v Swaffield the railway had to care for the horse when no one collected it, and could recover its costs as an agent of necessity.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1b-05", o: "d1b", type: "mr", marks: 1, diff: 2,
@@ -434,7 +434,7 @@
       answer: [0, 1],
       wrong: { 2: "Payment is not a condition; the question is whether the emergency forced action." },
       why: "Agency of necessity needs a real emergency, goods in the agent's hands, no way of reaching the owner, and action taken in good faith and reasonably for the owner.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1b-06", o: "d1b", type: "match", marks: 1, diff: 1,
@@ -447,7 +447,7 @@
       cols: ["Express agreement", "Ratification", "Estoppel"],
       answer: [0, 2, 1],
       why: "A written appointment is express agreement; holding someone out to a third party who relies on it is estoppel; adopting an unauthorised contract afterwards is ratification.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1b-07", o: "d1b", type: "mc", marks: 2, diff: 3,
@@ -461,7 +461,7 @@
       answer: 3,
       wrong: { 0: "Ratification relates back to the acceptance, so the offer had already been accepted when Zorn tried to withdraw.", 1: "Ratification must come within a reasonable time; two days is reasonable.", 2: "A principal must ratify the whole contract, not chosen parts." },
       why: "As in Bolton Partners v Lambert, ratification takes effect from the time of the agent's act, so a contract existed before the third party tried to withdraw.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1b-08", o: "d1b", type: "mc", marks: 2, diff: 2,
@@ -475,7 +475,7 @@
       answer: 0,
       wrong: { 1: "Perishable goods are not enough if the owner could be asked for instructions.", 2: "Ratification needs the principal's adoption of the act; Bligh objects.", 3: "Handing goods to a carrier is not a representation that it may sell them." },
       why: "As in Springer v Great Western Railway, an agency of necessity cannot arise where the owner could have been contacted for instructions.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1b-09", o: "d1b", type: "mc", marks: 2, diff: 2,
@@ -484,7 +484,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: ratification may be by words or conduct.", 2: "Statement 2 is wrong: no writing is needed for ratification.", 3: "Statement 1 is correct: a principal cannot pick and choose." },
       why: "A principal must adopt the whole contract or none of it. Ratification may be express or implied from conduct, such as accepting the benefit of the contract.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1b-10", o: "d1b", type: "mr", marks: 2, diff: 2,
@@ -499,7 +499,7 @@
       answer: [1, 3],
       wrong: { 0: "The third party's consent is not needed; the principal decides whether to ratify.", 2: "Payment of the agent has nothing to do with ratification.", 4: "No special form is needed for the contract or for ratification." },
       why: "Only a principal the agent named or identified may ratify, and that principal must have existed, with capacity, when the contract was made.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1b-11", o: "d1b", type: "match", marks: 2, diff: 2,
@@ -513,7 +513,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "Agency by agreement needs no particular form and may be implied. Necessity needs a real emergency and no way of contacting the owner, and apparent authority needs a representation by the principal.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1b-12", o: "d1b", type: "mc", marks: 2, diff: 2,
@@ -527,7 +527,7 @@
       answer: 2,
       wrong: { 0: "The representation must come from the principal.", 1: "The third party must have relied on the representation.", 3: "A third party who knows the truth cannot rely on the appearance of authority." },
       why: "Agency by estoppel arises precisely where there is no real agreement between principal and agent: what matters is the principal's representation and the third party's reliance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1b-13", o: "d1b", type: "mc", marks: 2, diff: 2,
@@ -541,7 +541,7 @@
       answer: 2,
       wrong: { 0: "Being unable to reach the owner is not enough without a real need to act.", 1: "Holding the goods is one condition, but there must also be an emergency.", 3: "Agency of necessity is imposed by law in an emergency; the owner's consent is not part of it." },
       why: "As in Prager v Blatspiel, an agency of necessity needs a real emergency that forces action to protect the owner's goods; acting for one's own convenience is not enough.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1b-14", o: "d1b", type: "mc", marks: 2, diff: 3,
@@ -555,7 +555,7 @@
       answer: 1,
       wrong: { 0: "The third party's belief is not enough unless the principal caused it.", 2: "Estoppel also needs a representation by the principal.", 3: "An employee's own claim does not bind the employer beyond the authority the employer gave or appeared to give." },
       why: "As in Armagas v Mundogas, apparent authority must rest on a representation by the principal; an agent cannot create it by its own claims.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1b-15", o: "d1b", type: "match", marks: 2, diff: 2,
@@ -569,7 +569,7 @@
       cols: ["Agreement", "Ratification", "Necessity", "Estoppel"],
       answer: [0, 2, 3, 1],
       why: "A power of attorney is express agreement; the master acts from necessity; Oakham, having held Pryor out, is estopped; Quayle's later approval is ratification.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // d1c: actual and apparent authority
     {
@@ -579,7 +579,7 @@
       answer: 1,
       wrong: { 0: "Express authority is given by the principal to the agent in words.", 2: "Implied actual authority is really given, by implication, between principal and agent." },
       why: "Apparent (or ostensible) authority rests on what the principal led the third party to believe.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1c-02", o: "d1c", type: "mc", marks: 1, diff: 1,
@@ -588,7 +588,7 @@
       answer: 0,
       wrong: { 1: "Apparent authority comes from the principal's representation to a third party.", 2: "Ratification is the principal's later adoption of an unauthorised act." },
       why: "Implied actual authority covers what is reasonably needed to carry out the express authority, and what is usual for the agent's position.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1c-03", o: "d1c", type: "mc", marks: 1, diff: 2,
@@ -597,16 +597,16 @@
       answer: 0,
       wrong: { 1: "Apparent authority protects only a third party who does not know of the limit." },
       why: "A third party who knows of the limit cannot say it relied on an appearance of wider authority.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1c-04", o: "d1c", type: "mc", marks: 1, diff: 2,
       stem: "In which case was a company bound, through apparent authority, by a director who acted as managing director with the board's knowledge though he was never appointed?",
-      options: ["Hely-Hutchinson v Brayhead", "Armstrong v Jackson", "Freeman & Lockyer v Buckhurst Park Properties"],
+      options: ["Hely-Hutchinson v Brayhead", "Great Northern Railway v Swaffield", "Freeman & Lockyer v Buckhurst Park"],
       answer: 2,
-      wrong: { 0: "Hely-Hutchinson v Brayhead was decided on implied actual authority.", 1: "Armstrong v Jackson concerns an agent's conflict of interest." },
+      wrong: { 0: "Hely-Hutchinson v Brayhead was decided on implied actual authority.", 1: "Great Northern Railway v Swaffield concerns agency of necessity." },
       why: "In Freeman & Lockyer the board let the director act as managing director, which represented that he had that office's authority, so the company was bound to the architects.",
-      rev: []
+      rev: ['fact']
     },
     {
       id: "d1c-05", o: "d1c", type: "mr", marks: 1, diff: 1,
@@ -615,7 +615,7 @@
       answer: [0, 1],
       wrong: { 2: "Apparent authority is the appearance of authority to a third party, not authority actually given." },
       why: "Actual authority is either given in words (express) or implied from the circumstances; apparent authority is a separate idea.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1c-06", o: "d1c", type: "match", marks: 1, diff: 1,
@@ -624,7 +624,7 @@
       cols: ["Express authority", "Implied authority"],
       answer: [1, 0],
       why: "Buying the chairs is what she was told to do in words. Arranging delivery is reasonably incidental to that, so it is implied.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1c-07", o: "d1c", type: "mc", marks: 2, diff: 2,
@@ -638,7 +638,7 @@
       answer: 3,
       wrong: { 0: "Lack of actual authority does not matter where apparent authority binds the principal.", 1: "The contract binds on the terms agreed; it is not rewritten at the secret limit.", 2: "Xena's express authority stopped at 5%." },
       why: "By appointing Xena to a post with usual authority up to 15%, Wilmot represented that she had it. Yeats, unaware of the secret limit, may rely on that apparent authority.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1c-08", o: "d1c", type: "mc", marks: 2, diff: 2,
@@ -652,7 +652,7 @@
       answer: 0,
       wrong: { 1: "Usual authority cannot help a third party who knows it has been cut down.", 2: "Being an employee gives no authority beyond what the employer gave or appeared to give.", 3: "The agent's good faith does not create authority the principal withheld." },
       why: "Bryn had no actual authority beyond $3,000, and Carys cannot rely on apparent authority because she knew of the limit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1c-09", o: "d1c", type: "mc", marks: 2, diff: 2,
@@ -661,7 +661,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: the representation must come from the principal.", 1: "Statement 1 is also correct, as Hely-Hutchinson v Brayhead shows.", 3: "Both statements are correct." },
       why: "In Hely-Hutchinson v Brayhead the board's acceptance of the chairman's role gave him implied actual authority. Apparent authority rests on the principal's own words or conduct.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1c-10", o: "d1c", type: "mr", marks: 2, diff: 2,
@@ -676,7 +676,7 @@
       answer: [1, 3],
       wrong: { 0: "A private agreement creates actual authority; apparent authority rests on what the third party is shown.", 2: "Apparent authority often arises for directors, as in Freeman & Lockyer.", 4: "Apparent authority binds the principal to the third party, not the agent." },
       why: "Apparent authority binds the principal to a third party who relied on the principal's representation, even if the agent lacked actual authority.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1c-11", o: "d1c", type: "match", marks: 2, diff: 2,
@@ -690,7 +690,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "Exceeding actual authority is a breach owed to the principal, and usual authority depends on the position. A secret limit does not bind an unaware third party, and express authority may be oral.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1c-12", o: "d1c", type: "mc", marks: 2, diff: 2,
@@ -704,7 +704,7 @@
       answer: 3,
       wrong: { 0: "Written instructions give express actual authority.", 1: "Spoken instructions also give express actual authority.", 2: "Accepting the agent's conduct over time may give implied actual authority." },
       why: "Actual authority is given by the principal. An agent's own statement to a third party gives neither actual nor apparent authority.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1c-13", o: "d1c", type: "mc", marks: 2, diff: 3,
@@ -718,7 +718,7 @@
       answer: 1,
       wrong: { 0: "The office of chairman alone gives no express authority to sign guarantees.", 2: "Formal appointment is not needed where the board's conduct gives implied authority.", 3: "There was no emergency, so agency of necessity has nothing to do with it." },
       why: "As in Hely-Hutchinson v Brayhead, a board that knowingly lets a director act as chief executive gives him, by implication, the actual authority of that role.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1c-14", o: "d1c", type: "mc", marks: 2, diff: 1,
@@ -732,7 +732,7 @@
       answer: 1,
       wrong: { 0: "Buying a building goes far beyond buying stationery.", 2: "Selling the bank's investments has nothing to do with buying stationery.", 3: "Appointing directors is for the company, not a branch manager." },
       why: "Implied authority covers what is reasonably incidental to the express task; arranging delivery is part of buying the stationery.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1c-15", o: "d1c", type: "match", marks: 2, diff: 3,
@@ -746,7 +746,7 @@
       cols: ["Express actual", "Implied actual", "Apparent only", "No authority"],
       answer: [2, 0, 3, 1],
       why: "Nevin's statement to the bank, after removing Osric's power, gives only apparent authority. Leonie's email gives express authority. Pippa has none. Mallory acts within the usual, implied authority of her post.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // d1d: liability of principal and agent
     {
@@ -756,7 +756,7 @@
       answer: 1,
       wrong: { 0: "The term used is warranty: an implied promise that the agent has the authority it claims.", 2: "Ratification by the principal would remove the claim, not create it." },
       why: "By acting as agent, a person impliedly promises that it has authority. If it does not and the principal is not bound, it is liable for breach of warranty of authority.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1d-02", o: "d1d", type: "mc", marks: 1, diff: 2,
@@ -765,7 +765,7 @@
       answer: 2,
       wrong: { 0: "Once the principal is discovered, the third party may choose to sue the principal.", 1: "The third party contracted with the agent and may still hold the agent liable." },
       why: "The third party may elect to sue the agent or the undisclosed principal, but once it clearly chooses one it cannot later sue the other.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1d-03", o: "d1d", type: "mc", marks: 1, diff: 2,
@@ -774,7 +774,7 @@
       answer: 0,
       wrong: { 1: "Liability is strict: in Yonge v Toynbee a solicitor who did not know his authority had ended was liable." },
       why: "Breach of warranty of authority does not depend on fault, so honesty is no defence.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1d-04", o: "d1d", type: "mc", marks: 1, diff: 2,
@@ -783,7 +783,7 @@
       answer: 1,
       wrong: { 0: "Said v Butt concerns when an undisclosed principal may enforce a contract.", 2: "Great Northern Railway v Swaffield concerns agency of necessity." },
       why: "In Yonge v Toynbee a solicitor went on acting after his client lost capacity, not knowing it, and was liable to the other side for breach of warranty of authority.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1d-05", o: "d1d", type: "mr", marks: 1, diff: 2,
@@ -796,7 +796,7 @@
       answer: [0, 2],
       wrong: { 1: "Within authority for a named principal, the agent usually drops out." },
       why: "An agent is liable where it appears to contract for itself or expressly takes on liability; otherwise, within authority, the principal alone is bound.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1d-06", o: "d1d", type: "match", marks: 1, diff: 1,
@@ -808,7 +808,7 @@
       cols: ["The principal", "The agent"],
       answer: [1, 0],
       why: "Within authority for a named principal, the principal is bound. Without authority and without ratification, the agent answers for breach of warranty of authority.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1d-07", o: "d1d", type: "mc", marks: 2, diff: 2,
@@ -822,11 +822,11 @@
       answer: 2,
       wrong: { 0: "Yewdale gave no authority, actual or apparent, and did not ratify, so it is not bound.", 1: "Honesty is no defence to breach of warranty of authority.", 3: "The directors made no contract with Xander and gave no warranty." },
       why: "Wynn claimed an authority he did not have, and the principal is not bound, so he is liable to Xander for breach of warranty of authority, whatever his honest belief.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1d-08", o: "d1d", type: "mc", marks: 2, diff: 2,
-      stem: "Zelda buys machinery from Ansel in her own name, never mentioning that she is buying for Beaumont Ltd. Ansel is not paid and later discovers Beaumont's part. Which statement is correct?",
+      stem: "Zelda buys machinery from Ansel in her own name, never mentioning that she is buying for Beaumont Ltd. Ansel is not paid and later discovers Beaumont's part. Under the common-law rule, which statement is correct?",
       options: [
         "Ansel may sue only Zelda, as it never knew of Beaumont",
         "Ansel may sue only Beaumont, as the real buyer",
@@ -836,16 +836,16 @@
       answer: 3,
       wrong: { 0: "On discovering an undisclosed principal, the third party may choose to sue it.", 1: "Ansel contracted with Zelda and may still hold her liable.", 2: "Ansel can recover the price only once; it must elect between them." },
       why: "With an undisclosed principal, the third party may sue the agent or, once it discovers it, the principal, but must elect between them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1d-09", o: "d1d", type: "mc", marks: 2, diff: 2,
-      stem: "Consider these statements about undisclosed principals.\n1. An undisclosed principal can generally enforce a contract that its agent made for it within authority.\n2. An undisclosed principal can ratify a contract that its agent made without authority.\nWhich of the statements is/are correct?",
+      stem: "Consider these statements about undisclosed principals under the common-law rule.\n1. An undisclosed principal can generally enforce a contract that its agent made for it within authority.\n2. An undisclosed principal can ratify a contract that its agent made without authority.\nWhich of the statements is/are correct?",
       options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: an undisclosed principal cannot ratify.", 2: "Statement 2 is wrong, as Keighley Maxsted v Durant shows.", 3: "Statement 1 is correct: an undisclosed principal can usually intervene." },
       why: "An undisclosed principal can usually enforce an authorised contract, unless its terms or the third party's choice of whom to deal with exclude it, but cannot ratify an unauthorised one.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1d-10", o: "d1d", type: "mr", marks: 2, diff: 2,
@@ -860,7 +860,7 @@
       answer: [1, 3],
       wrong: { 0: "Honest belief is no defence: liability is strict.", 2: "An unpaid agent gives the same warranty.", 4: "The form of the contract does not affect the warranty." },
       why: "A third party who knew the truth was not misled, and ratification binds the principal, so in either case there is no claim against the agent on the warranty.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1d-11", o: "d1d", type: "match", marks: 2, diff: 2,
@@ -874,7 +874,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "Within authority for a disclosed principal the agent drops out, though custom may make it liable. Apparent authority binds the principal, and against an undisclosed principal the third party must elect, recovering only once.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1d-12", o: "d1d", type: "mc", marks: 2, diff: 2,
@@ -888,11 +888,11 @@
       answer: 1,
       wrong: { 0: "An agent who appears to contract for itself is liable.", 2: "An agent may take on personal liability by agreement.", 3: "Lack of authority without ratification exposes the agent to a claim for breach of warranty." },
       why: "The normal result of an authorised contract for a named principal is that the principal is bound and the agent drops out.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1d-13", o: "d1d", type: "mc", marks: 2, diff: 3,
-      stem: "The Dalton Theatre has banned Cressida, a critic, and would never sell her a ticket. She asks a friend to buy a first-night ticket in the friend's own name for her. The theatre refuses her entry. Which statement is correct?",
+      stem: "The Dalton Theatre has banned Cressida, a critic, and would never sell her a ticket. She asks a friend to buy a first-night ticket in the friend's own name for her. The theatre refuses her entry. Under the common-law rule, which statement is correct?",
       options: [
         "Cressida can enforce the contract, as an undisclosed principal always can",
         "Cressida cannot enforce it, as the theatre would never deal with her",
@@ -902,7 +902,7 @@
       answer: 1,
       wrong: { 0: "An undisclosed principal cannot intervene where the third party's choice of whom to deal with mattered.", 2: "The friend had Cressida's authority and claimed none to the theatre.", 3: "There is no rule allowing entry at a higher price." },
       why: "As in Said v Butt, an undisclosed principal cannot enforce a contract where the third party would not have contracted with that person, and the agent knew it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1d-14", o: "d1d", type: "mc", marks: 2, diff: 2,
@@ -916,7 +916,7 @@
       answer: 2,
       wrong: { 0: "Apparent authority binds the principal to the third party.", 1: "Apparent authority is enough to bind Farrant to Gilmour.", 3: "Gilmour's contract is with Farrant; there is no rule that it must pursue Ewart first." },
       why: "Apparent authority binds the principal to a third party who relied on it. Between themselves, the agent who exceeded his actual authority may have to compensate the principal.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1d-15", o: "d1d", type: "match", marks: 2, diff: 2,
@@ -929,7 +929,7 @@
       cols: ["Principal only", "Agent only", "Agent or principal, at the third party's election"],
       answer: [1, 2, 0],
       why: "Without authority or ratification only the agent is liable. With an undisclosed principal the third party may elect. Within authority for a named principal only the principal is bound.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -941,15 +941,15 @@
           id: "mtq-d1-01-1", type: "mc", marks: 2, diff: 2,
           stem: "Is Nolan bound to Parrish Paper for the $12,000 order?",
           options: [
-            "No, as Olwen had actual authority only up to $5,000",
-            "Yes, as Olwen had apparent authority and Parrish did not know of the limit",
-            "Yes, but only for $5,000 of the paper",
-            "No, unless Nolan's board ratifies the order"
+            "No, as the board limited Olwen's actual authority to $5,000",
+            "Yes, through Olwen's apparent authority",
+            "Yes, but only for the first $5,000 of the paper she ordered",
+            "No, unless Nolan's board later ratifies the whole order"
           ],
           answer: 1,
           wrong: { 0: "Lack of actual authority does not matter where apparent authority binds Nolan.", 2: "The contract binds on its own terms; it is not cut down to the secret limit.", 3: "Ratification is not needed where Olwen had apparent authority." },
           why: "By appointing Olwen purchasing manager, Nolan presented her as having that post's usual authority, up to $20,000. Parrish did not know of the private limit, so Nolan is bound.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d1-01-2", type: "match", marks: 2, diff: 2,
@@ -963,11 +963,11 @@
           cols: ["True", "False"],
           answer: [1, 0, 1, 0],
           why: "Olwen had neither actual nor apparent authority for the press, so Nolan is not bound unless it ratifies, which it could do as the named principal. Olwen is liable on the warranty, and honesty is no defence.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d1-01-3", type: "mr", marks: 2, diff: 2,
-          stem: "Which TWO statements about the ink contract are correct?",
+          stem: "Under the common-law rule, which TWO statements about the ink contract are correct?",
           options: [
             "Stannard may sue Ruairi on the contract",
             "Nolan can never enforce the ink contract",
@@ -978,10 +978,10 @@
           answer: [0, 3],
           wrong: { 1: "An undisclosed principal can usually enforce an authorised contract.", 2: "Stannard must elect between them and can recover the price only once.", 4: "There was no emergency; Ruairi acted with Nolan's actual authority." },
           why: "Nolan is an undisclosed principal. Stannard may sue Ruairi, who contracted in his own name, or, once it discovers Nolan, elect to sue Nolan instead.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };
