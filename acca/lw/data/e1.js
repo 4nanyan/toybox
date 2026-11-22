@@ -1404,15 +1404,15 @@
     },
     {
       id: "mtq-e1-03", area: "e", o: ["e1a", "e1b", "e1c"],
-      scenario: "Thornbury plc has issued 2 million ordinary shares of $1. It has called up 75 cents on each share, and the members have paid 70 cents a share so far. It also has 500,000 preference shares of $1, fully paid. The board wants to cut the preference dividend from 7% to 5%. Holders of 80% in nominal value of the preference shares have agreed in writing. Holders of 16%, who did not agree, want to object. Thornbury has also bought back 100,000 of its ordinary shares out of distributable profits and holds them in treasury.",
+      scenario: "Thornbury plc has issued 2 million A ordinary shares of $1. It has called up 75 cents on each A share, and the members have paid 70 cents a share so far. It also has 600,000 B ordinary shares of $1 and 500,000 preference shares of $1, both fully paid. The board wants to cut the preference dividend from 7% to 5%. Holders of 80% in nominal value of the preference shares have agreed in writing. Holders of 16%, who did not agree, want to object. Thornbury has also bought back 100,000 of its fully paid B ordinary shares, paying for them out of distributable profits, and holds them in treasury.",
       items: [
         {
           id: "mtq-e1-03-1", type: "mc", marks: 1, diff: 2,
-          stem: "What is Thornbury's paid-up ordinary share capital?",
+          stem: "What is Thornbury's paid-up share capital on its A ordinary shares?",
           options: ["$1,400,000", "$1,500,000", "$2,000,000"],
           answer: 0, fixed: true,
-          wrong: { 1: "$1,500,000 is the called-up capital, 75 cents on 2 million shares.", 2: "$2,000,000 is the issued capital at nominal value." },
-          why: "Paid-up capital is what members have actually paid: 2,000,000 x 70 cents = $1,400,000. Called-up capital is $1,500,000 and issued capital $2,000,000.",
+          wrong: { 1: "$1,500,000 is the called-up capital, 75 cents on 2 million A shares.", 2: "$2,000,000 is the issued A share capital at nominal value." },
+          why: "Paid-up capital is what members have actually paid: 2,000,000 x 70 cents = $1,400,000. On the A shares, called-up capital is $1,500,000 and issued capital $2,000,000.",
           rev: []
         },
         {
@@ -1441,7 +1441,7 @@
         },
         {
           id: "mtq-e1-03-4", type: "mc", marks: 2, diff: 2,
-          stem: "Which statement about the 100,000 treasury shares is correct?",
+          stem: "Which statement about the 100,000 B ordinary shares held in treasury is correct?",
           options: [
             "They must be cancelled as soon as they are bought",
             "They keep their votes, which the board exercises",
@@ -1449,7 +1449,7 @@
             "While held, they carry no votes and no dividend"
           ],
           answer: 3,
-          wrong: { 0: "Shares bought out of distributable profits may be held in treasury rather than cancelled.", 1: "The company may not exercise any voting right on treasury shares.", 2: "Treasury shares may be sold for cash to anyone, subject to pre-emption where it applies." },
+          wrong: { 0: "Fully paid shares bought out of distributable profits may be held in treasury rather than cancelled.", 1: "The company may not exercise any voting right on treasury shares.", 2: "Treasury shares may be sold for cash to anyone, subject to pre-emption where it applies." },
           why: "Section 726 Companies Act 2006: while a company holds shares in treasury it may not exercise any right in respect of them, including voting, and no dividend may be paid on them.",
           rev: []
         }

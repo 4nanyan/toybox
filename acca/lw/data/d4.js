@@ -466,7 +466,7 @@
       options: ["To disclose any personal interest in a deal with the company", "To account for any secret profit made from the formation", "To guarantee the company's first loans"],
       answer: 2,
       wrong: { 0: "Disclosing a personal interest in a deal with the company is one of a promoter's fiduciary duties.", 1: "As a fiduciary, a promoter must not keep a secret profit and must account for one." },
-      why: "A promoter is a fiduciary: it must disclose any interest in deals with the company and must not make a secret profit. It has no duty to guarantee the company's borrowing.",
+      why: "A promoter is a fiduciary: they must disclose any interest in deals with the company and must not make a secret profit. They have no duty to guarantee the company's borrowing.",
       rev: []
     },
     {
@@ -1128,12 +1128,12 @@
     },
     {
       id: "d4e-03", o: "d4e", type: "mc", marks: 1, diff: 2,
-      stem: "Dana and Eli are members of Farrow Ltd. Its articles require a member who wishes to sell shares to offer them first to the other members. Dana sells her shares to an outsider without first offering them to Eli.\nWhich of the following is correct?",
-      options: ["Only the company can enforce the articles against Dana", "Eli can enforce the articles directly against Dana", "Eli has no claim, as the articles bind only the company"],
-      answer: 1,
-      wrong: { 0: "Members are bound to each other by the articles, so Eli need not act through the company (Rayfield v Hands).", 2: "The articles bind the members among themselves as well as the company and each member." },
-      why: "The constitution is a contract among the members as well as between the company and each member, so one member can enforce it against another (Rayfield v Hands).",
-      rev: []
+      stem: "Eli is a member of Farrow Ltd. Its articles give each member one vote per share at general meetings. At a general meeting the chair refuses to count Eli's votes.\nWhich of the following is correct?",
+      options: ["Eli can enforce his right to vote against the company", "Eli has no claim, as the articles bind only the members to each other", "Eli can enforce the right only under a separate contract with the company"],
+      answer: 0,
+      wrong: { 1: "The articles also bind the company to each member, so a member can enforce membership rights against it.", 2: "No separate contract is needed; the right to vote is held as a member under the articles themselves." },
+      why: "The articles bind the company to each member in matters of membership. The right to vote is a membership right, so a member can enforce it against the company (Pender v Lushington).",
+      rev: ['fact']
     },
     {
       id: "d4e-04", o: "d4e", type: "mc", marks: 1, diff: 2,
@@ -1894,13 +1894,13 @@
           stem: "Is each of the following statements about Quarrington's articles correct?",
           rows: [
             "Fenella can enforce article 1 against the company",
-            "Hana, as a member, can enforce article 2 against Ivo",
+            "Quarrington can enforce article 2 against Ivo",
             "Article 2 can be changed by a special resolution, passed by at least 75% of the votes cast",
             "Article 2 can be changed by an ordinary resolution if the board recommends it"
           ],
           cols: ["Yes", "No"],
           answer: [1, 0, 0, 1],
-          why: "Under s.33 Companies Act 2006 the articles bind the company and its members, as members, only; an outsider such as Fenella cannot enforce them (Eley v Positive Life). Members can enforce them against each other (Rayfield v Hands). Articles are changed by special resolution, 75% of votes cast (s.21).",
+          why: "Under s.33 Companies Act 2006 the articles bind the company and its members, as members, only; an outsider such as Fenella cannot enforce them (Eley v Positive Life). The company can enforce them against a member (Hickman v Kent Sheep Breeders). Articles are changed by special resolution, 75% of votes cast (s.21).",
           rev: []
         },
         {
