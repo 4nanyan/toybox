@@ -2119,7 +2119,7 @@
         "ROCE = $504,000 ÷ $3,500,000 x 100% = 14.4%."
       ],
       why: "ROCE uses operating profit, before finance costs and tax, over capital employed: equity plus non-current liabilities, which equals total assets less current liabilities.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2a-18", o: "f2a", type: "mc", marks: 2, diff: 3,
@@ -2132,7 +2132,7 @@
         3: "This multiplies ROCE by asset turnover instead of dividing."
       },
       why: "ROCE = operating profit margin x asset turnover, so margin = ROCE ÷ asset turnover = 18% ÷ 1.5 = 12.0%.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2a-19", o: "f2a", type: "num", marks: 2, diff: 2,
@@ -2145,7 +2145,7 @@
         "Quick ratio = $292,000 ÷ $380,000 = 0.768, or 0.77 to two decimal places."
       ],
       why: "The quick (acid test) ratio leaves inventory out of current assets but keeps every current liability, the overdraft and tax payable included.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2a-20", o: "f2a", type: "num", marks: 2, diff: 2,
@@ -2159,7 +2159,7 @@
         "Administration costs come below gross profit, so they are ignored."
       ],
       why: "Cost of sales is opening inventory plus purchases less closing inventory; gross profit margin is gross profit over revenue.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2a-21", o: "f2a", type: "mc", marks: 2, diff: 2,
@@ -2172,7 +2172,7 @@
         3: "This reduces current liabilities but leaves the cash paid in current assets."
       },
       why: "Both sides fall by $50,000: ($400,000 − $50,000) ÷ ($200,000 − $50,000) = $350,000 ÷ $150,000 = 2.33. A ratio above 1 rises when both sides fall by the same amount.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2a-22", o: "f2a", type: "num", marks: 2, diff: 3,
@@ -2184,7 +2184,7 @@
         "Distribution and administration costs = gross profit − operating profit = $1,500,000 − $600,000 = $900,000."
       ],
       why: "Working back: ROCE gives operating profit, the margin gives gross profit, and the gap between them is the costs below gross profit.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2a-23", o: "f2a", type: "mc", marks: 2, diff: 2,
@@ -2198,7 +2198,7 @@
         3: "This divides by non-current assets alone, leaving out net current assets."
       },
       why: "Capital employed = total assets less current liabilities = $3,500,000 − $500,000 = $3,000,000. ROCE = $420,000 ÷ $3,000,000 = 14.0%.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2a-24", o: "f2a", type: "num", marks: 2, diff: 3,
@@ -2210,7 +2210,7 @@
         "Inventory = $400,000 − $225,000 = $175,000."
       ],
       why: "The current and quick ratios share the same denominator and differ only by inventory, so inventory = (current ratio − quick ratio) x current liabilities.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2a-25", o: "f2a", type: "mc", marks: 2, diff: 2,
@@ -2228,7 +2228,7 @@
         2: "Asset turnover fell from 2.0 to 1.5 times, so it worsened."
       },
       why: "ROCE = operating profit margin x asset turnover: 10% x 2.0 = 20% in Year 1, 12% x 1.5 = 18% in Year 2. The 25% fall in turnover outweighs the 20% rise in margin.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2a-26", o: "f2a", type: "num", marks: 2, diff: 1,
@@ -2241,7 +2241,7 @@
         "Operating profit margin = $312,000 ÷ $2,600,000 x 100% = 12.0%."
       ],
       why: "Operating profit margin is profit before finance costs and tax over revenue; distribution and administration costs are deducted, finance costs are not.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2b-16", o: "f2b", type: "num", marks: 2, diff: 2,
@@ -2254,7 +2254,7 @@
         "= $315,000 ÷ $2,555,000 x 365 = 45.0 days."
       ],
       why: "Only credit sales create receivables, so cash sales are taken out of revenue before dividing. Using all revenue would give 39 days.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2b-17", o: "f2b", type: "mc", marks: 2, diff: 3,
@@ -2268,7 +2268,7 @@
         3: "This deducts the rise in inventory from cost of sales instead of adding it, giving purchases of $1,360,000."
       },
       why: "Purchases = cost of sales + closing inventory − opening inventory = $1,460,000 + $220,000 − $120,000 = $1,560,000. Payables period = $192,000 ÷ $1,560,000 x 365 = 44.9, or 45 days.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2b-18", o: "f2b", type: "num", marks: 2, diff: 1,
@@ -2280,7 +2280,7 @@
         "= $168,000 ÷ $1,460,000 x 365 = 42.0 days."
       ],
       why: "Inventory is held at cost, so it is compared with cost of sales, not revenue. Dividing by revenue would give 26 days.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2b-19", o: "f2b", type: "num", marks: 2, diff: 3,
@@ -2293,7 +2293,7 @@
         "Fall needed = $300,000 − $200,000 = $100,000."
       ],
       why: "Working back from a target period: receivables = credit sales x days ÷ 365. The fall is the present balance less the target balance.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2b-20", o: "f2b", type: "num", marks: 2, diff: 2,
@@ -2306,7 +2306,7 @@
         "Asset turnover = $6,800,000 ÷ $3,400,000 = 2.0 times."
       ],
       why: "Asset turnover is revenue over capital employed (total assets less current liabilities). Dividing by total assets would give 1.7 times.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2b-21", o: "f2b", type: "mc", marks: 2, diff: 3,
@@ -2319,7 +2319,7 @@
         2: "This divides the operating profit needed by ROCE, which only gives capital employed back."
       },
       why: "Asset turnover needed = ROCE ÷ margin = 20% ÷ 12.5% = 1.6 times; revenue = 1.6 x $2,400,000 = $3,840,000. Check: 12.5% x $3,840,000 = $480,000 = 20% of capital employed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2b-22", o: "f2b", type: "num", marks: 2, diff: 1,
@@ -2330,7 +2330,7 @@
         "= $196,000 ÷ $2,044,000 x 365 = 35.0 days."
       ],
       why: "The payables period compares what is owed to suppliers with what is bought from them; cost of sales stands in for credit purchases when they are not given.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2b-23", o: "f2b", type: "mc", marks: 2, diff: 2,
@@ -2344,7 +2344,7 @@
         3: "This leaves retained earnings out of equity, using share capital alone."
       },
       why: "Equity = $800,000 + $1,450,000 = $2,250,000. Gearing = $750,000 ÷ ($750,000 + $2,250,000) = 25.0%.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2b-24", o: "f2b", type: "num", marks: 2, diff: 3,
@@ -2357,7 +2357,7 @@
         "Fall = $300,000 − $295,890 = $4,110 (to the nearest $)."
       ],
       why: "Inventory = cost of sales x holding period ÷ 365. The shorter period is applied to the higher cost of sales, so most of the cut is used up by growth.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2h-16", o: "f2h", type: "num", marks: 2, diff: 2,
@@ -2370,7 +2370,7 @@
         "Residual income = $540,000 − $360,000 = $180,000."
       ],
       why: "A manager is judged on controllable profit, so apportioned head office costs are left out. Deducting them would give $30,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2h-17", o: "f2h", type: "num", marks: 2, diff: 3,
@@ -2382,7 +2382,7 @@
         "ROI = $216,000 ÷ $1,200,000 x 100% = 18.0%."
       ],
       why: "Working back from RI: add the imputed interest back to find profit, then divide by capital employed. Dividing RI alone by capital employed gives 8%, the ROI less the cost of capital.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2h-18", o: "f2h", type: "mc", marks: 2, diff: 3,
@@ -2395,7 +2395,7 @@
         2: "This divides RI by the cost of capital alone."
       },
       why: "RI = (ROI − cost of capital) x capital employed, so capital employed = $100,000 ÷ (15% − 10%) = $2,000,000. Check: profit $300,000 − interest $200,000 = $100,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2h-19", o: "f2h", type: "num", marks: 2, diff: 3,
@@ -2407,7 +2407,7 @@
         "Residual income = $480,000 − $330,000 = $150,000."
       ],
       why: "Working from ROI to RI: ROI gives capital employed, and the cost of capital on that capital is the imputed interest deducted from profit.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2h-20", o: "f2h", type: "mc", marks: 2, diff: 2,
@@ -2421,7 +2421,7 @@
         3: "This charges 12% on the profit instead of on capital employed."
       },
       why: "Capital employed = $2,500,000 − $900,000 + $400,000 = $2,000,000. Imputed interest = 12% x $2,000,000 = $240,000. RI = $300,000 − $240,000 = $60,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2h-21", o: "f2h", type: "num", marks: 2, diff: 1,
@@ -2434,7 +2434,7 @@
         "ROI = $288,000 ÷ $1,600,000 x 100% = 18.0%."
       ],
       why: "A manager's ROI uses controllable profit. Deducting the apportioned head office costs would give 12.4%, which judges the manager on costs set elsewhere.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2h-22", o: "f2h", type: "num", marks: 2, diff: 2,
@@ -2445,7 +2445,7 @@
         "RI does not fall if the extra profit is at least the extra interest: $58,500."
       ],
       why: "Residual income rises when a project's profit exceeds the cost of capital on the capital it adds, whatever the division's present ROI.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2h-23", o: "f2h", type: "mc", marks: 2, diff: 2,
@@ -2458,7 +2458,7 @@
         3: "This deducts two years' depreciation instead of one."
       },
       why: "Next year's net book value = $2,400,000 − $300,000 = $2,100,000. ROI = $360,000 ÷ $2,100,000 = 17.1%. ROI on net book value rises as assets age, which can discourage new investment.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2h-24", o: "f2h", type: "num", marks: 2, diff: 2,
@@ -2471,7 +2471,7 @@
         "Residual income = $352,000 − $198,000 = $154,000."
       ],
       why: "Residual income is controllable profit less imputed interest at the cost of capital on all the capital the division uses, working capital included.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2h-25", o: "f2h", type: "mc", marks: 2, diff: 2,
@@ -2484,7 +2484,7 @@
         3: "This adds the two rates (24%) instead of taking the gap between them."
       },
       why: "Profit = 14% x $2,500,000 = $350,000; imputed interest = $250,000; RI = $100,000. In one step: (14% − 10%) x $2,500,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2h-26", o: "f2h", type: "num", marks: 2, diff: 3,
@@ -2497,7 +2497,7 @@
         "Residual income = $50,000 − $48,000 = $2,000."
       ],
       why: "Residual income starts from profit, so depreciation is deducted from the cash inflow first. Leaving it out would give $102,000.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [
@@ -2662,7 +2662,7 @@
             "Payables payment period = $351,000 ÷ $2,847,000 x 365 = 45 days."
           ],
           why: "ROCE uses operating profit over equity plus non-current liabilities; it equals margin x asset turnover. Receivables go over credit sales, inventory and payables over cost of sales. Customers take 50 days against terms of 45.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-f2-03-2", type: "mc", marks: 2, diff: 2,
@@ -2680,7 +2680,7 @@
             3: "The current ratio rose, from 1.90 to 2.24."
           },
           why: "Current liabilities = $351,000 + $69,000 = $420,000. Current ratio = $942,000 ÷ $420,000 = 2.24; quick ratio = $630,000 ÷ $420,000 = 1.50. Only inventory separates the two, so its share of current assets has grown.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-f2-03-3", type: "match", marks: 2, diff: 2,
@@ -2694,10 +2694,10 @@
           cols: ["Yes", "No"],
           answer: [0, 1, 0, 1],
           why: "Gearing = $1,100,000 ÷ $3,650,000 = 30.1%. Interest cover = $525,600 ÷ $72,000 = 7.3 times. Loan notes ÷ equity = 43.1%. The overdraft is a current liability, outside capital employed.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "mtq-f2-04", area: "f", o: ["f2h", "f2b"],
@@ -2706,30 +2706,30 @@
       items: [
         {
           id: "mtq-f2-04-1", type: "fill", marks: 5, diff: 2, unit: "",
-          stem: "Complete Priya's figures for the division, before the project. Give ROI to one decimal place, residual income to the nearest $, asset turnover to two decimal places and the periods to the nearest whole day.",
+          stem: "Complete Priya's figures for the division, before the project. Purchases are not shown separately, so use cost of sales in their place for the payables payment period. Give residual income to the nearest $, asset turnover to two decimal places and the periods to the nearest whole day.",
           lines: [
             { t: "Industrial Supplies division: year just ended", head: true },
-            { t: "Return on investment (%)", gap: { value: 16.8, dp: 1 } },
             { t: "Residual income ($)", gap: { value: 240000, dp: 0 } },
             { t: "Asset turnover (times)", gap: { value: 1.31, dp: 2 } },
             { t: "Receivables collection period (days)", gap: { value: 50, dp: 0 } },
-            { t: "Inventory holding period (days)", gap: { value: 45, dp: 0 } }
+            { t: "Inventory holding period (days)", gap: { value: 45, dp: 0 } },
+            { t: "Payables payment period (days)", gap: { value: 40, dp: 0 } }
           ],
           steps: [
             "Controllable profit = $6,570,000 − $4,380,000 − $1,350,000 = $840,000 (apportioned head office costs left out).",
             "Capital employed = $4,040,000 + $540,000 + $900,000 − $480,000 = $5,000,000.",
-            "ROI = $840,000 ÷ $5,000,000 x 100% = 16.8%.",
             "RI = $840,000 − 12% x $5,000,000 = $840,000 − $600,000 = $240,000.",
             "Asset turnover = $6,570,000 ÷ $5,000,000 = 1.314, or 1.31 times.",
             "Receivables collection period = $900,000 ÷ $6,570,000 x 365 = 50 days.",
-            "Inventory holding period = $540,000 ÷ $4,380,000 x 365 = 45 days."
+            "Inventory holding period = $540,000 ÷ $4,380,000 x 365 = 45 days.",
+            "Payables payment period = $480,000 ÷ $4,380,000 x 365 = 40 days."
           ],
-          why: "The manager is judged on controllable profit, so apportioned head office costs are left out. RI deducts 12% of capital employed; receivables go over credit sales and inventory over cost of sales.",
-          rev: []
+          why: "The manager is judged on controllable profit, so apportioned head office costs are left out. RI deducts 12% of capital employed; receivables go over credit sales, inventory and payables over cost of sales.",
+          rev: ["fact"]
         },
         {
           id: "mtq-f2-04-2", type: "match", marks: 3, diff: 3,
-          stem: "For the trade counter project, is each of the following statements correct?",
+          stem: "Before the project, the division's ROI is 16.8%. For the trade counter project, is each of the following statements correct?",
           rows: [
             "The project's own ROI is below the division's present ROI.",
             "The project's own residual income is positive.",
@@ -2741,7 +2741,7 @@
           cols: ["Yes", "No"],
           answer: [0, 0, 1, 0, 0, 1],
           why: "The project returns $105,000 ÷ $750,000 = 14%, below 16.8% but above 12%. ROI would fall to $945,000 ÷ $5,750,000 = 16.4%. RI rises by $105,000 − $90,000 = $15,000, so the group gains: ROI here works against goal congruence.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-f2-04-3", type: "mc", marks: 2, diff: 2,
@@ -2759,10 +2759,10 @@
             3: "ROI deducts no imputed interest; that is how residual income is worked out."
           },
           why: "With the same profit, a smaller denominator gives a higher ROI. Net book value falls each year by the depreciation charged, so ROI rises as assets age, which may make a manager slow to replace them.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["fact"]
     }
   ]
 };
