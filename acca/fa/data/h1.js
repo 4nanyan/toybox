@@ -1157,7 +1157,7 @@
             "Total assets = 900 + 6,600 + 1,000 + 760 + 290 = 9,550. Equity = 2,000 + 5,004 + 676 = 7,680; plus payables 1,870 = 9,550, so the statement balances."
           ],
           why: "Goodwill is consideration plus the non-controlling interest less the fair value of net assets acquired. The subsidiary's assets are added in full, intra-group balances cancel once the cash in transit is put into cash, and the unrealised profit, made by the subsidiary, and the impairment under the fair value method are shared 80:20.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-h1-03-2", type: "mc", marks: 2, diff: 3,
@@ -1166,7 +1166,7 @@
           answer: 0,
           wrong: { 1: "This leaves out the $20,000 unrealised profit, which Brenton made and which reduces its net assets.", 2: "This leaves out the $300,000 fair value uplift on Brenton's land.", 3: "This also charges 20% of the goodwill impairment; under this method goodwill is the parent's alone, so its impairment falls only on the parent." },
           why: "Under the share-of-net-assets method the non-controlling interest is 20% of Brenton's net assets at fair value at the reporting date: 20% x (1,000,000 + 1,400,000 + 300,000 - 20,000) = 20% x $2,680,000 = $536,000.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-h1-03-3", type: "match", marks: 2, diff: 2,
@@ -1175,10 +1175,10 @@
           cols: ["Yes", "No"],
           answer: [0, 1, 0, 1],
           why: "Cash in transit is group cash. Brenton made the unrealised profit, so the non-controlling interest bears 20% of it. A subsidiary's assets are added in full. The investment is replaced by goodwill and never appears in the group statement.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "mtq-h1-04", area: "h", o: ["h1b", "h1c", "h1d"],
@@ -1223,7 +1223,7 @@
             "Total assets = 660 + 5,710 + 718 + 585 + 380 = 8,053. Equity = 2,240 + 1,340 + 2,466 + 1,012 = 7,058; plus payables 995 = 8,053, so the statement balances."
           ],
           why: "Only Dunmere's profit after 1 April is post-acquisition. Shares given as consideration are measured at fair value, split between share capital and share premium. The plant uplift is depreciated from acquisition and shared with the non-controlling interest; the unrealised profit, made by Corwen, falls on the group alone.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-h1-04-2", type: "mc", marks: 2, diff: 1,
@@ -1232,7 +1232,7 @@
           answer: 3,
           wrong: { 0: "Another investor holds most of the votes, so Corwen does not control Rendle; it may have significant influence.", 1: "30% with a minority of board seats gives significant influence, which makes Stoke an associate, not a subsidiary.", 2: "A small holding with no influence is a trade investment." },
           why: "A subsidiary is an entity the parent controls. The right to appoint most of the board gives Corwen power over Ulvery, even with under half of the votes.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-h1-04-3", type: "match", marks: 2, diff: 2,
@@ -1241,10 +1241,10 @@
           cols: ["Yes", "No"],
           answer: [1, 0, 1, 0],
           why: "Profit before 1 April is pre-acquisition and sits in the net assets acquired. The extra depreciation reduces Dunmere's post-acquisition profit, which is shared 60:40. Corwen made the unrealised profit, so the group bears it alone. Intra-group balances cancel on both sides.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "mtq-h1-05", area: "h", o: ["h1c", "h1d"],
@@ -1282,7 +1282,7 @@
             "Non-controlling interest = 900 + 185 - 50 = 1,035."
           ],
           why: "Under the fair value method the non-controlling interest starts at its fair value, takes its share of the subsidiary's post-acquisition profit, after the extra depreciation on the fair value uplift, and bears its share of the goodwill impairment.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-h1-05-2", type: "fill", marks: 5, diff: 2, unit: "$'000",
@@ -1307,16 +1307,16 @@
             "Check the whole statement: retained earnings 3,950 + 75% x 740 - 75% x 200 - 20 = 4,335; assets 1,100 + 8,640 + 2,685 = 12,425 = equity 3,000 + 1,800 + 4,335 + 1,035 + payables 2,255."
           ],
           why: "Unrealised profit on a mark-up of 20% on cost is 20/120 of the goods' transfer price. Cash in transit is moved into cash first; the intra-group receivable and payable then agree and both are removed.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-h1-05-3", type: "mc", marks: 2, diff: 3,
-          stem: "What are the consolidated retained earnings of the Elmstead group at 31 December 20X6?",
-          options: ["$4,380,000", "$4,335,000", "$4,285,000", "$4,340,000"],
-          answer: 1,
-          wrong: { 0: "This leaves out the $60,000 extra depreciation on the building's fair value uplift.", 2: "This charges all of the $200,000 impairment to the group; under the fair value method 25% falls on the non-controlling interest.", 3: "This charges only 75% of the unrealised profit, but Elmstead made the sale, so the group bears all of it." },
-          why: "Retained earnings = 3,950,000 + 75% x (1,800,000 - 1,000,000 - 60,000) - 75% x 200,000 impairment - 20,000 unrealised profit = 3,950,000 + 555,000 - 150,000 - 20,000 = $4,335,000.",
-          rev: []
+          stem: "In 20X7 Farrow sells goods to Elmstead for $150,000 at cost plus 25%, and at 31 December 20X7 Elmstead still holds all of them. By how much does the unrealised profit on these goods reduce the consolidated retained earnings at 31 December 20X7?",
+          options: ["$30,000", "$37,500", "$22,500", "$28,125"],
+          answer: 2,
+          wrong: { 0: "This is the whole unrealised profit. Farrow, the subsidiary, made the sale, so the non-controlling interest bears 25% of it.", 1: "This treats the 25% mark-up on cost as a margin on the selling price and charges all of it to the group.", 3: "This takes the group's 75% share, but of 25% of the selling price; a mark-up of 25% on cost is 25/125 of the selling price." },
+          why: "Unrealised profit = $150,000 x 25/125 = $30,000. Farrow made the sale, so it reduces Farrow's post-acquisition profit, which is shared 75:25: consolidated retained earnings fall by 75% x $30,000 = $22,500.",
+          rev: ["fact"]
         },
         {
           id: "mtq-h1-05-4", type: "match", marks: 2, diff: 2,
@@ -1325,10 +1325,10 @@
           cols: ["Yes", "No"],
           answer: [1, 0, 0, 1],
           why: "A subsidiary's share capital is cancelled against the investment in the goodwill working; the parent's shares, including those issued for the acquisition, are group equity. The extra depreciation lowers Farrow's post-acquisition profit, which the non-controlling interest shares; Elmstead's unrealised profit does not touch it.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["fact"]
     },
     {
       id: "mtq-h1-06", area: "h", o: ["h1c", "h1d"],
@@ -1371,7 +1371,7 @@
             "Total assets = 300 + 10,000 + 1,160 + 865 + 370 = 12,695. Equity = 4,000 + 1,800 + 4,156 + 1,064 = 11,020; plus payables 1,675 = 12,695, so the statement balances."
           ],
           why: "Hollins joined the group half way through the year, so half its profit is pre-acquisition and sits in the net assets acquired. The unrealised profit arose in Hollins, the seller, so it reduces Hollins' post-acquisition profit, which is shared 80:20.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-h1-06-2", type: "mc", marks: 2, diff: 3,
@@ -1380,7 +1380,7 @@
           answer: 0,
           wrong: { 1: "This leaves out the $40,000 unrealised profit, which must still be removed whichever company sold.", 2: "This takes 80% of Hollins' profit for the whole year, including the six months before acquisition.", 3: "This adds all of Hollins' post-acquisition profit; the group takes only its 80% share." },
           why: "With the parent as seller the unrealised profit falls on the group alone: 3,900,000 + 80% x 360,000 post-acquisition profit - 40,000 = 3,900,000 + 288,000 - 40,000 = $4,148,000.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-h1-06-3", type: "match", marks: 2, diff: 2,
@@ -1389,10 +1389,10 @@
           cols: ["Yes", "No"],
           answer: [0, 1, 1, 0],
           why: "The land is consolidated at its fair value at acquisition. Profit before 1 April is pre-acquisition. A balance between group companies cancels. The parent's shares issued as consideration are group share capital.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "mtq-h1-07", area: "h", o: ["h1e"],
@@ -1432,7 +1432,7 @@
             "Owners of Kestle = 890 - 48 = 842. Check: 730 + 70% x 160 (112) = 842."
           ],
           why: "Lanmore's results are added from 1 May only. Intra-group sales leave revenue and cost of sales; the unrealised profit raises cost of sales. Lanmore made that profit, and with the extra depreciation and, under the fair value method, the impairment it reduces the profit shared with the non-controlling interest.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-h1-07-2", type: "mc", marks: 2, diff: 3,
@@ -1441,7 +1441,7 @@
           answer: 2,
           wrong: { 0: "This leaves out the non-controlling interest's 30% share of the $25,000 goodwill impairment, which it bears under the fair value method.", 1: "This is 30% of Lanmore's eight months' profit with no adjustments for the extra depreciation or the impairment.", 3: "This is 30% of Lanmore's profit for the whole year, including the four months before acquisition." },
           why: "With the parent as seller the unrealised profit falls on the owners of Kestle only. Non-controlling interest = 30% x (220,000 - 20,000 extra depreciation - 25,000 impairment) = 30% x 175,000 = $52,500.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-h1-07-3", type: "match", marks: 2, diff: 2,
@@ -1450,10 +1450,10 @@
           cols: ["Yes", "No"],
           answer: [0, 1, 0, 1],
           why: "Equal amounts come out of revenue and cost of sales. Lanmore's results before 1 May are pre-acquisition, its tax included. Under the fair value method the impairment is shared. Lanmore, the seller, made the unrealised profit, so the non-controlling interest bears 30% of it.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "mtq-h1-08", area: "h", o: ["h1c", "h1e"],
@@ -1492,7 +1492,7 @@
             "Non-controlling interest = 40% x 220 = 88. Owners of Mabry = 1,160 - 88 = 1,072. Check: 960 - 20 + 60% x 220 (132) = 1,072."
           ],
           why: "Netherby's results are added from 1 October only, and only sales made after that date are intra-group. The unrealised profit raises cost of sales; Mabry made it, so the non-controlling interest's share is of Netherby's own post-acquisition profit, unadjusted.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-h1-08-2", type: "mc", marks: 2, diff: 3,
@@ -1501,7 +1501,7 @@
           answer: 3,
           wrong: { 0: "This leaves out the $100,000 fair value uplift on Netherby's land.", 1: "This uses Netherby's retained earnings at 31 March 20X9, after the acquisition, not at 1 October 20X8.", 2: "This uses Netherby's retained earnings at 1 April 20X8, the start of the year, not at the acquisition date." },
           why: "Retained earnings at acquisition = 1,600,000 - 440,000 x 6/12 = 1,380,000; net assets = 1,000,000 + 1,380,000 + 100,000 = 2,480,000. Goodwill = 2,000,000 + 40% x 2,480,000 (992,000) - 2,480,000 = $512,000.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-h1-08-3", type: "match", marks: 2, diff: 2,
@@ -1510,10 +1510,10 @@
           cols: ["Yes", "No"],
           answer: [0, 1, 0, 1],
           why: "The subsidiary's assets are consolidated at fair value. Its share capital and pre-acquisition retained earnings are part of the net assets acquired, cancelled in the goodwill working. The unrealised profit comes off the group's inventory.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     }
   ]
 };
