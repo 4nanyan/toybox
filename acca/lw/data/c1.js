@@ -289,11 +289,11 @@
         { h: "Why use one", t: "A distant seller wants to be sure of payment before the goods leave; the buyer wants to pay only once they are shipped. A **documentary credit** puts a **bank's promise** between them." },
         { h: "The parties", t: "The **applicant** (buyer) asks its **issuing bank** to open the credit for the **beneficiary** (seller). An **advising bank** in the seller's country passes it on; a **confirming bank** adds its own promise to pay." },
         { h: "The documents", t: "The credit lists the documents the seller must present, usually a **bill of lading**, a commercial **invoice** and an **insurance** document, sometimes a certificate of origin, within a set time." },
-        { h: "Autonomy", t: "The credit is **separate** from the sale contract. Banks deal in **documents, not goods**: the bank pays against complying documents even if the buyer complains about the goods, which it takes up with the seller." },
+        { h: "Autonomy", t: "The credit is **separate** from the sale contract. Banks deal in **documents, not goods** and pay against complying documents whatever the buyer says about the goods. The one narrow exception: the seller's **fraud**, such as knowingly false documents." },
         { h: "Strict compliance", t: "The bank checks the documents **on their face** and may refuse documents that do not comply with the credit (Equitable Trust Co of New York v Dawson Partners, 1927). It has no duty to inspect the goods." },
-        { h: "The bank's security", t: "The bank holds the **bill of lading**, a document of title, until the buyer pays it, so the goods back the bank's risk." },
-        { h: "Irrevocable", t: "Under the ICC's rules, **UCP 600**, which most credits adopt, a credit is **irrevocable** even if it does not say so: it cannot be changed or cancelled without the beneficiary's agreement." },
-        { h: "Fraud", t: "A narrow exception: a bank need not pay a seller who is shown to have acted **fraudulently**, for example by presenting documents it knows are false." }
+        { h: "Irrevocable or revocable", t: "An **irrevocable** credit cannot be amended or cancelled without the seller's (and any confirming bank's) agreement; under **UCP 600**, which most credits adopt, every credit is irrevocable, even if silent. A **revocable** one could be cancelled at will." },
+        { h: "Confirmed or unconfirmed", t: "**Confirmed**: a second bank, usually in the seller's country, adds its own promise to pay, so two banks are bound. **Unconfirmed**: the advising bank only checks the credit appears **genuine** and passes it on, promising no payment." },
+        { h: "Standby and revolving", t: "A **standby** credit works like a guarantee: the bank pays only on the applicant's **default**, against a statement saying so. A **revolving** credit **renews itself** for a series of shipments, up to a set amount each period." }
       ],
       visual: {
         kind: "flow", title: "A documentary credit, step by step",
@@ -303,7 +303,7 @@
           { h: "Credit advised", t: "A bank in the seller's country advises it, perhaps confirming it" },
           { h: "Goods shipped", t: "Seller ships and gets the bill of lading" },
           { h: "Documents paid", t: "Seller presents the documents; the bank checks them and pays" },
-          { h: "Buyer pays", t: "Buyer reimburses its bank and takes the documents to collect the goods" }
+          { h: "Buyer pays", t: "Buyer reimburses its bank, which holds the bill of lading until then" }
         ]
       },
       terms: [
@@ -330,7 +330,9 @@
         { wrong: "The bank inspects the goods before paying.", right: "The bank checks documents only, on their face." },
         { wrong: "The buyer can stop payment if the goods are poor.", right: "The credit is separate from the sale; the buyer sues the seller." },
         { wrong: "The advising bank must pay.", right: "Only a confirming bank adds its own promise to pay." },
-        { wrong: "The buyer can cancel the credit at will.", right: "Under UCP 600 a credit is irrevocable without the seller's agreement." }
+        { wrong: "The buyer can cancel the credit at will.", right: "Under UCP 600 a credit is irrevocable without the seller's agreement." },
+        { wrong: "An unconfirmed credit binds the advising bank.", right: "It only shows the credit appears genuine; only the issuing bank has promised to pay." },
+        { wrong: "A standby credit pays for each shipment.", right: "It is a back-up, drawn on only if the applicant defaults." }
       ],
       check: {
         q: "Under a letter of credit, what does the bank examine before it pays?",
@@ -1409,6 +1411,126 @@
       answer: [1, 3, 2, 0],
       why: "The buyer is the applicant; the bank opening the credit issues it; a bank adding its own promise confirms it; a bank passing it on without promise advises it.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "c1f-16", o: "c1f", type: "mc", marks: 1, diff: 1,
+      stem: "Where a credit is ________, the advising bank passes it on to the seller and checks that it appears genuine, but does not promise to pay.\nWhich word correctly completes this sentence?",
+      options: ["confirmed", "revolving", "unconfirmed"],
+      answer: 2,
+      wrong: { 0: "Confirming means adding the bank's own promise to pay, the opposite of this.", 1: "A revolving credit renews itself for further shipments; it says nothing about the advising bank." },
+      why: "In an unconfirmed credit the advising bank only checks the apparent authenticity of the credit and advises it, without any promise to pay; only the issuing bank is bound.",
+      rev: []
+    },
+    {
+      id: "c1f-17", o: "c1f", type: "mc", marks: 1, diff: 1,
+      stem: "Which kind of documentary credit renews itself for a series of shipments without a new credit being opened each time?",
+      options: ["A standby credit", "A revolving credit", "A confirmed credit"],
+      answer: 1,
+      wrong: { 0: "A standby credit is a back-up paid only on the applicant's default.", 2: "Confirmation adds a second bank's promise; it does not renew the credit." },
+      why: "A revolving credit is reinstated, up to a set amount per period or shipment, so buyer and seller trading regularly need not open a new credit each time.",
+      rev: []
+    },
+    {
+      id: "c1f-18", o: "c1f", type: "mc", marks: 1, diff: 2,
+      stem: "A ________ letter of credit is a back-up: the bank pays only if the applicant fails to pay or perform as agreed.\nWhich word correctly completes this sentence?",
+      options: ["standby", "revolving", "revocable"],
+      answer: 0,
+      wrong: { 1: "A revolving credit is meant to be drawn on for each shipment in a series.", 2: "A revocable credit can be cancelled by the issuing bank; it is not a back-up." },
+      why: "A standby credit works like a guarantee: the beneficiary draws on it by presenting a statement that the applicant has defaulted.",
+      rev: []
+    },
+    {
+      id: "c1f-19", o: "c1f", type: "mc", marks: 1, diff: 2,
+      stem: "Which of the following is NOT done by an advising bank that does not confirm the credit?",
+      options: ["Passing the credit on to the seller", "Checking the credit appears genuine", "Paying the seller on presentation"],
+      answer: 2,
+      wrong: { 0: "Advising the credit to the seller is exactly the advising bank's role.", 1: "By advising, the bank shows it is satisfied the credit appears authentic." },
+      why: "An advising bank that has not confirmed the credit gives no promise to pay; the seller looks to the issuing bank for payment.",
+      rev: []
+    },
+    {
+      id: "c1f-20", o: "c1f", type: "mc", marks: 1, diff: 2,
+      stem: "A credit subject to UCP 600 has been advised to the seller. May the issuing bank cancel it without the seller's agreement?",
+      options: ["Yes, at any time before shipment", "Yes, if the buyer asks it to", "No, the credit is irrevocable"],
+      answer: 2,
+      wrong: { 0: "That describes a revocable credit; UCP 600 treats every credit as irrevocable.", 1: "The buyer's request does not change the bank's irrevocable promise to the seller." },
+      why: "Under UCP 600 a credit is irrevocable even if it does not say so: it cannot be amended or cancelled without the agreement of the beneficiary.",
+      rev: []
+    },
+    {
+      id: "c1f-21", o: "c1f", type: "mc", marks: 2, diff: 2,
+      stem: "Sven Aldane's firm presents complying documents under an irrevocable credit issued by Harbin Bank and confirmed by Lisle Bank. Harbin Bank has just become insolvent.\nWhat may Sven's firm do?",
+      options: [
+        "Claim payment from Lisle Bank, which must pay",
+        "Only prove as a creditor in Harbin's insolvency",
+        "Claim from Lisle Bank, but only if the buyer agrees",
+        "Nothing: the credit ended when Harbin failed"
+      ],
+      answer: 0,
+      wrong: { 1: "The confirming bank's own promise means the seller is not left with the issuing bank alone.", 2: "The confirming bank's promise does not depend on the buyer's consent.", 3: "The credit does not end with the issuer's failure; the confirmation still binds Lisle Bank." },
+      why: "A confirming bank gives its own promise to pay against complying documents, so the seller is protected if the issuing bank cannot pay.",
+      rev: []
+    },
+    {
+      id: "c1f-22", o: "c1f", type: "match", marks: 2, diff: 2,
+      stem: "Are the following statements about letters of credit true or false?",
+      rows: [
+        "A standby credit is normally drawn on only if the applicant defaults",
+        "A revolving credit must be reopened by the applicant for each shipment",
+        "An advising bank that does not confirm a credit has no duty to pay the seller",
+        "Under UCP 600, a credit is revocable unless it states that it is irrevocable"
+      ],
+      cols: ["True", "False"],
+      answer: [0, 1, 0, 1],
+      why: "A standby credit is a back-up for default, and a revolving credit renews itself. An advising bank promises nothing unless it confirms. Under UCP 600 a credit is irrevocable even if silent.",
+      rev: []
+    },
+    {
+      id: "c1f-23", o: "c1f", type: "mc", marks: 2, diff: 2,
+      stem: "Which of the following is NOT true of a confirmed documentary credit?",
+      options: [
+        "The confirming bank adds its own promise to pay",
+        "The seller may claim payment from either bank",
+        "The confirming bank pays against complying documents",
+        "The confirming bank must first inspect the goods"
+      ],
+      answer: 3,
+      wrong: { 0: "This is true: confirmation is a second, independent promise to pay.", 1: "This is true: both the issuing and the confirming bank are bound to the seller.", 2: "This is true: like the issuing bank, it pays on documents that comply." },
+      why: "Every bank under a credit deals in documents, not goods: the confirming bank checks the documents on their face and never has to inspect the goods.",
+      rev: []
+    },
+    {
+      id: "c1f-24", o: "c1f", type: "mr", marks: 2, diff: 2,
+      stem: "Which TWO statements about standby and revolving letters of credit are correct?",
+      options: [
+        "A standby credit acts as security for the applicant's performance",
+        "A standby credit is paid only after the bank inspects the goods",
+        "A revolving credit is reinstated for further shipments up to a set limit",
+        "A revolving credit can be drawn on only once",
+        "A standby credit is the usual way to pay for each shipment"
+      ],
+      answer: [0, 2],
+      wrong: { 1: "Like any credit, a standby is paid against documents, here a statement of default.", 3: "Being reusable is the point of a revolving credit.", 4: "A standby is not meant to be drawn on if the applicant pays as agreed." },
+      why: "A standby credit backs the applicant's duty to pay or perform and is drawn on default. A revolving credit renews itself for a series of shipments up to a limit.",
+      rev: []
+    },
+    {
+      id: "c1f-25", o: "c1f", type: "mc", marks: 2, diff: 3,
+      stem: "Consider these statements about documentary credits.\n1. An unconfirmed credit gives the seller the advising bank's promise to pay.\n2. A revocable credit may be cancelled by the issuing bank without the seller's agreement.\nWhich of the statements is/are correct?",
+      options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      answer: 1,
+      wrong: { 0: "Statement 1 is wrong: an advising bank that does not confirm promises nothing.", 2: "Statement 1 is wrong, as only the issuing bank is bound under an unconfirmed credit.", 3: "Statement 2 is right: that is what makes a revocable credit weak security." },
+      why: "Without confirmation the advising bank only checks the credit appears genuine. A revocable credit, which UCP 600 does not provide for, can be cancelled at any time.",
+      rev: []
+    },
+    {
+      id: "c1f-26", o: "c1f", type: "mc", marks: 1, diff: 1,
+      stem: "Under an irrevocable credit that no other bank has confirmed, which bank has promised the seller to pay?",
+      options: ["The advising bank only", "The issuing bank only", "Both banks equally"],
+      answer: 1,
+      wrong: { 0: "The advising bank passes the credit on without any promise to pay.", 2: "Two banks are bound only when the credit is confirmed." },
+      why: "Without confirmation, the only bank bound to pay against complying documents is the issuing bank that opened the credit.",
+      rev: []
     },
     // c1g: letters of comfort
     {
