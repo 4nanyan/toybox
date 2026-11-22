@@ -892,6 +892,10 @@ differently shaped in MA and FA; LW as hard on applying law but easier on exact 
   at 320 px. Not tested: a real phone, Safari/iOS. Still open: difficulty against ACCA's specimen exam taken by the
   owner; MA and FA mocks draw Section B from a larger, harder pool now, so earlier mock scores are not comparable.
 
+- Option lengths (2026-11-22): 13 parts of BT, MA and FA had the key as the longest option in 31-64% of their mc
+  questions; 77 items were reworded (wrong options lengthened or keys shortened, keys unchanged) and solved blind
+  again, all in agreement. Every part of every paper is now at 25% or less; check_paper.js shows no warnings.
+
 ## Arcade (`arcade/`): the club game (rebuilt 2026-11-16, UTC)
 
 Owner, 2026-11-16: what had been built so far showed the idea and was a demo; rebuild all of it on that idea,

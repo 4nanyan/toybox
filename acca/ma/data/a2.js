@@ -195,7 +195,7 @@
       answer: 2,
       wrong: { 0: "A review is written by a person, so it is people data.", 1: "An invoice records a sale, so it is transaction data.", 3: "Survey answers come from people." },
       why: "A GPS tracker records and sends positions automatically, with no one keying them in, so the data comes from machines and sensors.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "a2a-03", o: "a2a", type: "mc", marks: 2, diff: 2,
@@ -252,7 +252,7 @@
       answer: 0,
       wrong: { 1: "Past invoices show what repairs cost, not the machine's condition now.", 2: "Social media shows opinions of the product, not the machine's condition.", 3: "Sales records show output sold, not how the machine is running." },
       why: "Sensors give continuous, real-time readings of the machine's condition, so rising vibration or heat can warn of a failure before it happens.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "a2a-07", o: "a2a", type: "match", marks: 2, diff: 1,
@@ -352,7 +352,7 @@
       answer: 3,
       wrong: { 0: "The engine computer records fuel use automatically, so it is machine data.", 1: "The camera counts people automatically, so it is sensor data.", 2: "The counter records output automatically, so it is machine data." },
       why: "A credit note is a document arising from a purchase and its adjustment, so it is transaction data. The other three are recorded automatically by equipment.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "a2a-15", o: "a2a", type: "mc", marks: 2, diff: 2,
@@ -391,7 +391,7 @@
       answer: 0,
       wrong: { 1: "This describes internal data, which may be primary or secondary.", 2: "Published data was collected for the publisher's purposes, so it is secondary to the user.", 3: "This is the definition of secondary data." },
       why: "Primary data is gathered for the specific purpose of the current investigation, for example by a survey, an interview or an observation designed for it.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "a2b-03", o: "a2b", type: "mc", marks: 2, diff: 2,
@@ -486,7 +486,7 @@
       answer: 0,
       wrong: { 1: "They were compiled for national purposes, which is why they may not fit Stellan.", 2: "Official statistics are generally reliable; the issue is fit, not bias.", 3: "Government statistics are usually published free of charge." },
       why: "Published statistics are often aggregated: an average across a country and many products can hide the prices in one region or for one type of bread.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "a2b-10", o: "a2b", type: "mc", marks: 2, diff: 3,
@@ -537,7 +537,7 @@
       answer: 2,
       wrong: { 0: "Time sheets record labour hours, not material prices.", 1: "Reviews show customers' views of products, not timber prices.", 3: "The sales ledger records what customers owe, not input prices." },
       why: "Published price indices track how the prices of inputs change over time, so they are a cheap external secondary source for forecasting material costs.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "a2b-14", o: "a2b", type: "mc", marks: 2, diff: 2,
@@ -551,7 +551,7 @@
       answer: 2,
       wrong: { 0: "This is true: the user did not design the collection, so may not know how it was done.", 1: "This is true: it already exists, so it is quick to obtain.", 3: "This is true: its categories, period or area may differ from what the user needs." },
       why: "Secondary data was collected earlier for some other purpose; data collected for the current investigation is primary. So the statement that it is collected for the user's purpose is false.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "a2b-15", o: "a2b", type: "mc", marks: 2, diff: 2,
@@ -638,7 +638,7 @@
       answer: 0,
       wrong: { 1: "A software licence is spent on capturing data, so it is a direct cost.", 2: "A research fee is paid to collect data, so it is a direct cost.", 3: "Data entry wages are spent capturing data, so they are a direct cost." },
       why: "Information overload is a consequence of having too much data: the wasted time is an indirect cost, not money spent on capturing the data itself.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "a2c-06", o: "a2c", type: "mr", marks: 2, diff: 2,

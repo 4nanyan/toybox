@@ -17,8 +17,9 @@ As of 2026-11-22 (UTC):
   the real exam: 45 objective test questions + 5 multi-task questions, 100 marks).
 - **Calibration** (2026-11-22): MA, FA and LW compared with ACCA's specimens and examiner's reports and strengthened
   (ROADMAP.md, "Calibration"); fill tasks for MA and FA Section B; LW format follows ACCA's LW-GLO items.
-- **Next**: a fix pass on the live BT and FA parts where check_paper.js warns that the key is too often the longest
-  option, with a second blind solve of the changed items. Then a paper chosen by the owner (the next Applied Skills
+- **Option lengths** (2026-11-22): every part of BT, MA, FA and LW has the key as the longest option in at most 25% of
+  its mc questions (77 items reworded, solved blind again, all in agreement); check_paper.js shows no warnings.
+- **Next**: a paper chosen by the owner (the next Applied Skills
   papers need their own question shapes: a marking-guide format for written answers).
 - **Not verified for any paper**: a real phone or Safari, and difficulty against the real exam (the owner sits
   ACCA's own specimen exam and compares).
