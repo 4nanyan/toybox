@@ -562,7 +562,7 @@
       answer: 1,
       wrong: { 0: "The auditor has no duty to call a meeting at the members' request.", 2: "The registrar of companies keeps the public register and does not call companies' meetings." },
       why: "A valid members' request obliges the directors to call a general meeting within a set time; if they fail, the members who asked may call it themselves.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "f3c-03", o: "f3c", type: "mc", marks: 1, diff: 1,
@@ -696,7 +696,7 @@
       answer: 0,
       wrong: { 1: "Members with enough of the voting capital can force a meeting, so they need not wait.", 2: "A valid request binds the directors; they cannot simply refuse it.", 3: "The law lets the requesting members call the meeting themselves; the court is not the only route." },
       why: "The directors had 21 days to call the meeting and failed. The requesting members may call it, and the company must repay their reasonable expenses.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "f3c-14", o: "f3c", type: "mc", marks: 1, diff: 2,
@@ -793,7 +793,7 @@
       answer: 1,
       wrong: { 0: "Members also have a right to demand a poll; it is not the chair's alone.", 2: "The right belongs to members, whether or not they are directors.", 3: "A poll is demanded at the meeting, on or before the result of a show of hands is declared." },
       why: "The law protects members' right to demand a poll: besides the chair, a set number of members with votes, or members with a set share of the voting rights, may demand one.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "f3d-09", o: "f3d", type: "mc", marks: 2, diff: 2,
@@ -893,7 +893,7 @@
           answer: 2,
           wrong: { 0: "A director cannot be removed early by written resolution, as he must be able to be heard at a meeting.", 1: "A simple majority is enough; a special resolution is not required.", 3: "Removing a director is a decision for the members, not the board." },
           why: "A director is removed by ordinary resolution at a general meeting, and special notice of 28 days must be given to the company.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-f3-01-2", type: "match", marks: 2, diff: 2,
@@ -925,7 +925,7 @@
           rev: ['solve', 'fact']
         }
       ],
-      rev: ['fact']
+      rev: ['solve', 'fact']
     }
   ]
 };

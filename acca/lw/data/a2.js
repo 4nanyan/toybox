@@ -258,7 +258,7 @@
       answer: 0,
       wrong: { 1: "Conflict rules are part of each country's own law, so where nothing harmonises them they can differ." },
       why: "Conflict of laws rules are part of national law. Conventions and regional instruments harmonise them among the states that adopt them; elsewhere courts in different countries may reach different answers.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "a2a-04", o: "a2a", type: "mr", marks: 1, diff: 1,
@@ -751,7 +751,7 @@
       answer: 1,
       wrong: { 0: "The WTO sets rules of trade between states, not private trade terms.", 2: "UNCTAD helps developing countries benefit from trade; it does not publish private trade terms." },
       why: "The ICC, a private organisation of businesses, publishes Incoterms, most recently Incoterms 2020.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "a2d-02", o: "a2d", type: "mc", marks: 1, diff: 2,

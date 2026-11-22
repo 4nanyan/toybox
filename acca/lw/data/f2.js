@@ -199,7 +199,7 @@
       answer: 2,
       wrong: { 0: "Caparo concerns the auditor's duty of care.", 1: "Freeman & Lockyer concerns a director held out as managing director, not a secretary." },
       why: "In Panorama (1971) the secretary hired cars saying they were to meet customers. Hiring cars was administrative, so the company was bound despite his fraud.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "f2a-05", o: "f2a", type: "mr", marks: 1, diff: 1,
@@ -263,7 +263,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "A secretary can bind the company on the administrative side and is an officer. The directors, not the members, fix the terms. The old 'mere servant' view was replaced by the modern view in Panorama.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "f2a-11", o: "f2a", type: "mc", marks: 2, diff: 3,
@@ -306,7 +306,7 @@
       answer: 2,
       wrong: { 0: "The secretary is an officer appointed by the directors, not an employee of members.", 1: "No such rule was laid down; the case is about apparent authority.", 3: "The directors, not the members, appoint the secretary; the case concerned authority." },
       why: "Panorama (1971) reflected the secretary's modern role as a senior officer and held they have apparent authority for the administrative side of the company's business.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "f2a-14", o: "f2a", type: "match", marks: 2, diff: 2,
@@ -434,7 +434,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 1, 0],
       why: "Auditors must be qualified. Pay is fixed by those who appoint the auditor, or as the members decide, not by the auditor. Directors prepare the accounts; the auditor reports on them, including on inadequate records.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "f2b-11", o: "f2b", type: "mc", marks: 2, diff: 3,
@@ -591,7 +591,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: compensation rights survive removal.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct: the auditor may put their case in writing." },
       why: "Removal does not deprive the auditor of compensation due under the appointment. The auditor may have written representations circulated, or read out, and may speak at the meeting.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "f2c-10", o: "f2c", type: "match", marks: 2, diff: 2,
@@ -605,7 +605,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 0],
       why: "Members may remove an auditor at any time. The statement of circumstances goes to members unless a court rules otherwise. An auditor facing removal may be heard, and representations not circulated may be read out.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "f2c-11", o: "f2c", type: "mc", marks: 2, diff: 3,

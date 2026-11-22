@@ -1287,7 +1287,7 @@
       answer: 3,
       wrong: { 0: "The directors may apply themselves; no members' resolution is needed.", 1: "Directors stay in office in administration; their resignation is not a condition.", 2: "No creditors' vote is required for the court to make the order." },
       why: "The court must be satisfied both that the company is, or is likely to become, unable to pay its debts and that administration is reasonably likely to achieve its purpose.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "g1f-09", o: "g1f", type: "mc", marks: 2, diff: 2,

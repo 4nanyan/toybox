@@ -897,7 +897,7 @@
     },
     {
       id: "d4c-13", o: "d4c", type: "match", marks: 2, diff: 2,
-      stem: "Are the following statements about company registration true or false?",
+      stem: "Under the company law rules in this syllabus, are the following statements about company registration true or false?",
       rows: [
         "A private company may start trading on the date of its certificate of incorporation",
         "A public company must have at least two directors",
@@ -907,7 +907,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 0],
       why: "A private company may trade once incorporated. A public company needs at least two directors. A company limited by shares that files no articles takes the model articles. Each subscriber agrees to take at least one share.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "d4c-14", o: "d4c", type: "mc", marks: 2, diff: 2,
@@ -1078,7 +1078,7 @@
       cols: ["True", "False"],
       answer: [1, 1, 0, 0],
       why: "Accounts are filed separately; the confirmation statement only confirms register details. Directors' residential addresses are kept private; a service address is public. Indirect holdings count for the PSC register. Failing to file is an offence.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "d4d-14", o: "d4d", type: "mc", marks: 2, diff: 2,
@@ -1655,7 +1655,7 @@
       answer: 0,
       wrong: { 1: "The length of a name is not a ground of objection.", 2: "Who chose the name does not matter; the test is whether it is likely to mislead." },
       why: "The objection protects goodwill: it lies against a company name similar enough to the objector's to mislead, and can lead to an order to change it.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "d4h-05", o: "d4h", type: "mr", marks: 1, diff: 2,
@@ -1790,7 +1790,7 @@
       answer: 2,
       wrong: { 0: "Plc is the ending for a public company, not a private one.", 1: "A private limited company's name must normally end with limited or ltd.", 3: "A name suggesting a link with the government needs official approval first." },
       why: "A private limited company's name must end with limited or ltd, must not use a public company's ending, and needs approval first if it suggests a link with the government.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

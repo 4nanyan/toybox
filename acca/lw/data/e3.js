@@ -442,7 +442,7 @@
       cols: ["Approval of the terms of the contract in advance", "A general authority, with limits, for the directors"],
       answer: [0, 1],
       why: "For an off-market purchase the members approve the terms of the particular contract in advance. For a market purchase, on a recognised exchange, they give the directors a general authority with limits.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "e3b-07", o: "e3b", type: "mc", marks: 1, diff: 2,
@@ -530,7 +530,7 @@
       cols: ["Creditors may object and must be paid, secured or consent", "The nominal value goes to a capital redemption reserve", "Net assets must stay at least equal to called-up capital plus undistributable reserves"],
       answer: [0, 1, 2],
       why: "On a court reduction, objecting creditors must be paid, secured or consent. A buy-back from profits moves the nominal value to the capital redemption reserve. A public company's dividend must also leave net assets at least equal to its called-up capital plus undistributable reserves.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "e3b-14", o: "e3b", type: "mc", marks: 2, diff: 3,
@@ -929,10 +929,10 @@
           answer: [0, 2],
           wrong: { 1: "Only a private company may use capital for a buy-back.", 3: "An off-market purchase needs the members' approval of the contract.", 4: "Shares bought back must be paid for when they are bought." },
           why: "A private deal outside a recognised exchange is an off-market purchase, whose terms the members approve in advance. Only fully paid shares may be bought, paid for at once, from distributable profits or a fresh issue.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         }
       ],
-      rev: ['fact']
+      rev: ['solve', 'fact']
     }
   ]
 };

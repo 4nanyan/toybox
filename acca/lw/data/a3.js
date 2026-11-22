@@ -1389,7 +1389,7 @@
           answer: 1,
           wrong: { 0: "The court decides only after the tribunal has rejected the challenge.", 2: "Waiting risks losing the objection; the challenge must be made within 15 days.", 3: "The written statement goes to the tribunal, not to the other party, and within 15 days." },
           why: "Failing an agreed procedure, the challenge is a written statement of reasons to the tribunal within 15 days; if rejected, the court may be asked within 30 days.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-a3-01-3", type: "mr", marks: 2, diff: 3,
@@ -1407,7 +1407,7 @@
           rev: ['solve', 'fact']
         }
       ],
-      rev: ['fact']
+      rev: ['solve', 'fact']
     }
   ]
 };

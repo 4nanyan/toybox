@@ -446,7 +446,7 @@
       answer: 1,
       wrong: { 0: "It is the other way round: a company must be registered.", 2: "It is the other way round: members usually have limited liability.", 3: "It is the other way round: a company has perpetual succession." },
       why: "Each partner is an agent of the firm. A member is not an agent of the company merely by owning shares; the company acts through its directors.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
 
     // d3b: limited liability
@@ -622,7 +622,7 @@
       answer: 1,
       wrong: { 0: "Limited liability caps loss; it does not promise any return.", 2: "Management belongs to the directors; limited liability gives no right to manage.", 3: "The company's assets belong to the company, not the members." },
       why: "Investors can buy shares knowing their risk is capped at the price of the shares, which makes it easier for companies to raise capital from many people.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
 
     // d3c: kinds of company
@@ -959,7 +959,7 @@
       answer: 2,
       wrong: { 0: "Tobias did not employ himself; the company, a separate person, employed him.", 1: "A director can also hold a contract of employment with the company.", 3: "His rights under the contract do not depend on how many shares he held." },
       why: "Because a company is a separate person, it can make a contract of employment with the person who controls it, as Lee v Lee's Air Farming shows. Tobias was the company's employee and can enforce his notice term.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "d3d-14", o: "d3d", type: "match", marks: 2, diff: 2,
@@ -972,7 +972,7 @@
       cols: ["The company's", "The members'"],
       answer: [0, 1, 0],
       why: "The company owns its property and owes its debts. The members own their shares, which are their property, not the company's.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "d3d-15", o: "d3d", type: "mc", marks: 2, diff: 2,
@@ -986,7 +986,7 @@
       answer: 3,
       wrong: { 0: "Company accounts are filed publicly; the veil is not about secrecy of accounts.", 1: "The veil concerns members' separation from the company, not directors' decisions.", 2: "The veil is not about keeping the members' names private." },
       why: "Separate personality draws a veil between the company and its members: the company's acts, assets and debts are its own, and outsiders deal with it.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
 
     // d3e: lifting the veil
@@ -1125,7 +1125,7 @@
       answer: 3,
       wrong: { 0: "Gilford Motor v Horne lifted the veil for this.", 1: "Jones v Lipman lifted the veil for this.", 2: "Fraudulent trading is a statutory ground." },
       why: "Forming a company to limit liability for future debts is the lawful purpose of incorporation recognised in Salomon, not a reason to lift the veil.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "d3e-13", o: "d3e", type: "mc", marks: 2, diff: 3,
@@ -1167,7 +1167,7 @@
       answer: 3,
       wrong: { 0: "Adams v Cape rejected treating a group as a single economic unit in this way.", 1: "Using a structure to limit future liability is lawful; it is evasion of existing duties that is not.", 2: "Shareholders have limited liability and are further removed still." },
       why: "Adams v Cape Industries held that each company in a group is separate and that structuring a group to limit future liability is not a reason to pierce the veil.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -1215,7 +1215,7 @@
           answer: 2,
           wrong: { 0: "A company used as a façade to evade its controller's existing promise does not shield her (Gilford Motor v Horne).", 1: "The veil is not lifted always; it is lifted where the company is used to evade an existing obligation.", 3: "Ashgrove's aim is to stop the trading, and it is not owed a debt by the company." },
           why: "Wilhelmina was under an existing obligation not to trade. If the company is used to evade it, the court may lift the veil and grant an injunction against both, as in Gilford Motor v Horne.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         }
       ],
       rev: ['solve', 'fact']

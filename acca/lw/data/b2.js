@@ -1144,12 +1144,12 @@
     },
     {
       id: "b2e-04", o: "b2e", type: "mc", marks: 2, diff: 2,
-      stem: "Valdés Leather agreed to make handbags for Okafor Boutiques, which was to choose the colours by 1 March. Okafor has chosen none. Valdés knows that Okafor's shops sell mainly black and brown bags. What may Valdés do?",
+      stem: "In a contract governed by the CISG, Valdés Leather (Spain) agreed to make handbags for Okafor Boutiques (Kenya), which was to choose the colours by 1 March. Okafor has chosen none. Valdés knows that Okafor's shops sell mainly black and brown bags. What may Valdés do?",
       options: ["Avoid the contract at once for that failure", "Choose any colours and keep the choice quiet", "Choose colours itself and notify Okafor", "Do nothing until Okafor makes its choice"],
       answer: 2,
       wrong: { 0: "A missing specification is not by itself a fundamental breach allowing immediate avoidance.", 1: "The seller must follow the buyer's known needs, tell the buyer what it has chosen and fix a reasonable time for a different choice.", 3: "The seller need not wait: it may make the specification itself." },
       why: "Article 65: if the buyer fails to make a required specification, the seller may make it in line with the buyer's known requirements, must tell the buyer the details and fix a reasonable time for a different one; without a reply, the seller's specification binds.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "b2e-05", o: "b2e", type: "mr", marks: 1, diff: 1,
