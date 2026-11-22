@@ -182,3 +182,23 @@ the terms it teaches ("Key terms") as a warm-up before its lessons.
   entry, a definition over 30 words or a bad `tap`.
 - After lessons gain or lose terms, run `build_glossary.js`: it keeps the definitions already written and adds new
   terms with their lesson definition and `plain: 0`.
+
+## LW (Corporate and Business Law, Global variant LW-GLO)
+
+The exam (ACCA's LW-GLO syllabus and study guide, September 2026 to June 2027, unchanged from the year before; read
+2026-11-22, UTC): 120 minutes, pass mark 50%. Section A: 25 objective test questions of 2 marks and 20 of 1 mark.
+Section B: 5 multi-task questions of 6 marks, not tied to areas. LW has country variants; the app teaches the Global
+one (owner's choice, 2026-11-22).
+
+BT's shapes and marks apply (1- and 2-mark questions, the shape table above), with these differences:
+
+- No number entry (`check_paper.js` fails on `num`): the law exam asks no calculations.
+- Multi-task questions in any area: a short scenario (a contract, a company, a director's conduct) and tasks of 1 or 2
+  marks adding up to 6 (most often three of 2 marks); ids `mtq-<part>-NN`, `area` the part's area.
+- Law as the Global study guide teaches it: general principles of common law and company law, the cases it names
+  (a case name and its point are facts and may be used; no case report or textbook wording is copied), no one
+  country's statutes unless the guide names them. Where a rule differs between legal systems and the guide does not
+  settle it, leave it out rather than pick one.
+- Lessons: a `visual` where a structure helps (the elements of a contract, a company's organs, the order of
+  creditors in a liquidation); an `example` that applies a rule to facts step by step, for the outcomes that ask for
+  application.
