@@ -9,10 +9,10 @@
         { h: "What the CISG is", t: "The **UN Convention on Contracts for the International Sale of Goods** (Vienna, 1980) gives one set of rules on forming sales contracts and on sellers' and buyers' rights and duties. More than 90 states are parties." },
         { h: "The basic test", t: "It applies to contracts for the **sale of goods** between parties whose **places of business are in different states**, where those states are **Contracting States**, or where private international law leads to the law of a Contracting State." },
         { h: "What does not count", t: "The parties' **nationality** is ignored, and so is whether they are traders or private persons. Different places of business are ignored if they did not appear from the contract, the dealings or information disclosed **before or at** its conclusion." },
-        { h: "More than one place of business", t: "Where a party has several, the relevant one is that with the **closest relationship** to the contract and its performance. A party with none is judged by its **habitual residence**." },
+        { h: "Several places of business", t: "Where a party has several, the relevant one is that with the **closest relationship** to the contract and its performance. A party with none is judged by its **habitual residence**." },
         { h: "Sales left out", t: "Goods bought for **personal, family or household use** (unless the seller neither knew nor ought to have known); sales by **auction**; on **execution** or by authority of law; **shares, securities, negotiable instruments or money**; **ships, vessels, hovercraft, aircraft**; **electricity**." },
         { h: "Goods to be made", t: "A contract for goods to be **manufactured** is a sale, unless the buyer supplies a **substantial part of the materials**. Contracts mainly for **labour or other services** are outside the Convention." },
-        { h: "Matters left out", t: "The CISG governs only **formation** and the parties' **rights and obligations**. It does not deal with the **validity** of the contract or of usages, the effect on **property** (ownership) in the goods, or liability for **death or personal injury** the goods cause." }
+        { h: "Matters left out", t: "The CISG governs only **formation** and the parties' **rights and obligations**. It leaves out the **validity** of the contract or of usages, the effect on **property** (ownership) in the goods, and liability for **death or personal injury** the goods cause." }
       ],
       visual: {
         kind: "flow", title: "Does the CISG apply?",
@@ -165,7 +165,7 @@
     },
     b1d: {
       cap: "Acceptance",
-      tldr: "A CISG acceptance takes effect when assent reaches the offeror; silence is not acceptance, and replies that materially change terms are counter-offers.",
+      tldr: "A CISG acceptance takes effect when assent reaches the offeror; silence is not acceptance; material changes make a counter-offer.",
       icon: "handshake",
       points: [
         { h: "What counts", t: "A **statement** by the offeree, or other **conduct**, indicating **assent** to the offer. **Silence or inactivity** does not in itself amount to acceptance." },
@@ -175,7 +175,7 @@
         { h: "Replies that change terms", t: "A reply that purports to accept but adds to, limits or otherwise modifies the offer is a **rejection** and a **counter-offer**." },
         { h: "Immaterial changes", t: "If the new terms **do not materially alter** the offer, the reply is an acceptance unless the offeror **objects without undue delay**. If it does not object, the contract is on the offer's terms **with the modifications**." },
         { h: "Material changes", t: "Terms on **price**, **payment**, **quality and quantity**, **place and time of delivery**, **extent of liability** or **settlement of disputes** are treated as material alterations." },
-        { h: "Late and withdrawn acceptances", t: "A late acceptance works if the offeror **promptly says so**. A delayed letter that would normally have arrived in time works unless the offeror **promptly** treats the offer as lapsed. An acceptance can be **withdrawn** if the withdrawal arrives first or together." }
+        { h: "Late and withdrawn acceptances", t: "A late acceptance works if the offeror **promptly says so**. A delayed letter that would normally have come in time works unless the offeror **promptly** treats the offer as lapsed. A withdrawal arriving first or together **withdraws** an acceptance." }
       ],
       visual: {
         kind: "compare", title: "What a reply does",
@@ -225,7 +225,7 @@
         { h: "What they cover", t: "Who must arrange **carriage** and **insurance**, deliver and take delivery, handle **export and import clearance**, who pays which **costs**, and **when risk** of loss or damage passes." },
         { h: "What they leave out", t: "They are not the whole contract. They do not deal with **ownership** passing, the **price** or how it is paid, **remedies for breach**, or which law governs." },
         { h: "Any mode of transport", t: "**EXW, FCA, CPT, CIP, DAP, DPU, DDP**. The other four (**FAS, FOB, CFR, CIF**) are for **sea and inland waterway** transport only." },
-        { h: "E and F rules", t: "**EXW**: goods at the buyer's disposal at the seller's premises, not loaded or export-cleared: least for the seller. **FCA**: to the buyer's carrier. **FAS**: alongside the ship. **FOB**: risk passes **on board** at the port of shipment." },
+        { h: "E and F rules", t: "**EXW**: goods at the buyer's disposal at the seller's premises, not loaded or cleared: least for the seller. **FCA**: to the buyer's carrier. **FAS**: alongside the ship. **FOB**: risk passes **on board** at the port of shipment." },
         { h: "C rules", t: "The seller pays carriage to the destination, but risk passes at **shipment** (CFR, CIF: on board) or on handover to the **first carrier** (CPT, CIP). Only **CIF and CIP** make the seller insure; CIP needs **higher cover**." },
         { h: "D rules", t: "Risk passes at the **destination**. **DAP**: ready for unloading. **DPU**: unloaded, the only rule where the seller unloads. **DDP**: cleared for **import** with duties paid: most for the seller." },
         { h: "Customs", t: "The **seller** clears for **export** under every rule except **EXW**; the **buyer** clears for **import** under every rule except **DDP**." }
