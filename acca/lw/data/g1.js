@@ -766,7 +766,7 @@
     },
     {
       id: "g1c-07", o: "g1c", type: "mc", marks: 2, diff: 2,
-      stem: "Sabine Holt runs Juno Supplies Ltd, which is owed a large sum by Medway Fittings Ltd. Juno serves a formal written demand, and three weeks pass without payment or any dispute of the debt.\nWhat may Juno now do?",
+      stem: "Sabine Holt runs Quarry Supplies Ltd, which is owed a large sum by Medway Fittings Ltd. Quarry serves a formal written demand, and three weeks pass without payment or any dispute of the debt.\nWhat may Quarry now do?",
       options: [
         "Take Medway's assets for itself",
         "Pass a resolution to wind Medway up",
@@ -775,7 +775,7 @@
       ],
       answer: 3,
       wrong: { 0: "A creditor cannot simply seize assets; it must use legal process.", 1: "Only Medway's own members can pass a resolution to wind it up.", 2: "A liquidator in a compulsory liquidation is appointed through the court." },
-      why: "An unpaid formal demand means Medway is treated as unable to pay its debts, so Juno, as a creditor, may petition for a winding-up order.",
+      why: "An unpaid formal demand means Medway is treated as unable to pay its debts, so Quarry, as a creditor, may petition for a winding-up order.",
       rev: []
     },
     {
@@ -1329,11 +1329,11 @@
     },
     {
       id: "g1f-12", o: "g1f", type: "mc", marks: 2, diff: 2,
-      stem: "Ravensby Bank holds a floating charge over the whole of Hollin Ltd's property. Hollin has failed to repay the loan on time.\nHow may Ravensby put Hollin into administration?",
+      stem: "Severn Bank holds a floating charge over the whole of Dunmore Ltd's property. Dunmore has failed to repay the loan on time.\nHow may Severn put Dunmore into administration?",
       options: [
         "Only by winning a court hearing",
-        "By seizing all Hollin's assets itself",
-        "Only with the consent of Hollin's members",
+        "By seizing all Dunmore's assets itself",
+        "Only with the consent of Dunmore's members",
         "By appointing an administrator out of court"
       ],
       answer: 3,
@@ -1426,21 +1426,21 @@
     },
     {
       id: "g1g-07", o: "g1g", type: "mc", marks: 2, diff: 3,
-      stem: "The administrator of Penrose Ltd wants to sell its warehouse, which is subject to Abbott Bank's fixed charge. Abbott objects.\nWhat is the position?",
+      stem: "The administrator of Calder Ltd wants to sell its warehouse, which is subject to Wexford Bank's fixed charge. Wexford objects.\nWhat is the position?",
       options: [
         "The administrator may sell it freely, as a power of management",
-        "The warehouse can never be sold while Abbott objects",
-        "Abbott may sell the warehouse itself despite the moratorium",
-        "The court may permit the sale, with the proceeds applied to Abbott's debt"
+        "The warehouse can never be sold while Wexford objects",
+        "Wexford may sell the warehouse itself despite the moratorium",
+        "The court may permit the sale, with the proceeds applied to Wexford's debt"
       ],
       answer: 3,
-      wrong: { 0: "Fixed-charge property cannot be sold without the court's permission or the holder's consent.", 1: "The court may authorise the sale over the charge holder's objection.", 2: "The moratorium stops Abbott enforcing its security without consent." },
+      wrong: { 0: "Fixed-charge property cannot be sold without the court's permission or the holder's consent.", 1: "The court may authorise the sale over the charge holder's objection.", 2: "The moratorium stops Wexford enforcing its security without consent." },
       why: "If the court thinks the sale will help achieve the purpose of administration, it may authorise it, and the net proceeds go towards the secured debt.",
       rev: []
     },
     {
       id: "g1g-08", o: "g1g", type: "mc", marks: 2, diff: 2,
-      stem: "An administrator sells stock that was subject to a floating charge held by Elmhurst Bank.\nWhat happens to Elmhurst's position?",
+      stem: "An administrator sells stock that was subject to a floating charge held by Merrow Bank.\nWhat happens to Merrow's position?",
       options: [
         "It loses its security altogether",
         "It must apply to court to reclaim the stock",
