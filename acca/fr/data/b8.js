@@ -719,7 +719,7 @@
             "Income tax expense = $56,000 + $4,000 + $8,000 = $68,000."
           ],
           why: "The expense is this year's estimate, plus last year's under-provision, plus the deferred tax movement that relates to items in profit or loss.",
-          rev: ["fact"]
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b8-01-3", type: "mc", marks: 2, diff: 2,
@@ -754,7 +754,7 @@
           rev: ["solve", "fact"]
         }
       ],
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     }
   ],
   cr: []

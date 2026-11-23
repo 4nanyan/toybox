@@ -762,9 +762,9 @@
             { p: 'Treating the claims differently follows the probability of the outflow: recognising the possible claim would understate profit and overstate liabilities', m: 1 }
           ],
           model: "The loan notes are a financial liability measured at amortised cost. They are first recognised at the net proceeds of $9,600,000, so the $400,000 issue costs are not an expense when paid but are spread over the life of the notes. Each year the finance cost is the effective interest rate of 7% on the opening carrying amount, presented in the financing category. The $500,000 paid is only the 5% coupon; the effective rate also covers the issue costs and the premium due on redemption, so the charge is higher than the cash paid. The difference is added to the liability, which builds up to the redemption amount by the time the notes are repaid and is shown as non-current until then. Under IAS 37 a provision is recognised when there is a present obligation from a past event, an outflow is probable and the amount can be estimated reliably. The first claim meets all three, so Corvane recognises a provision of $350,000 and charges it to administrative expenses. The second claim is only possible, so it is a contingent liability: nothing is recognised, but its nature and estimated effect of $200,000 are disclosed in the notes, because the chance of paying it is not remote.",
-          rev: ['fact'] }
+          rev: ['solve', 'fact'] }
       ],
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: 'cr-d1-02', area: 'd', o: ['d1a', 'd1b'],
@@ -914,9 +914,9 @@
             'Current tax payable = this year’s estimate 1,180 (the under-provision is an expense, already settled). Current liabilities = 3,460 + 1,212 + 1,180 + 420 = 6,272.'
           ],
           why: 'Assets are carried after this year’s depreciation (property at its new valuation), the loan notes at amortised cost, and the lease liability split into what is repaid in the next 12 months and what is left after them.',
-          rev: ['fact'] }
+          rev: ['solve', 'fact'] }
       ],
-      rev: ['fact']
+      rev: ['solve', 'fact']
     }
   ]
 };

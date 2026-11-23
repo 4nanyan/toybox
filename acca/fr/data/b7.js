@@ -488,7 +488,7 @@
       answer: 3,
       wrong: { 0: "The regulation creates no present obligation to buy engines: Corwen could still sell or withdraw the ferries.", 1: "An intention is not an obligation.", 2: "No breach has happened by the year end, so there is no obligation to pay penalties to provide for." },
       why: "An obligation that depends on the entity's future conduct is not a present obligation. Corwen could avoid the cost by selling or withdrawing the ferries, so there is no obligating event at the year end.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "b7a-14", o: "b7a", type: "mc", marks: 2, diff: 2,
@@ -670,7 +670,7 @@
       answer: 1,
       wrong: { 0: "This reverses the entry: it would release a provision and increase profit.", 2: "The expense goes through profit or loss, not straight to retained earnings.", 3: "The obligation is present and an outflow probable, and the amount can be estimated, so a provision is recognised." },
       why: "Recognising a provision for damages is an expense in profit or loss and a liability in the statement of financial position.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "b7b-15", o: "b7b", type: "mc", marks: 2, diff: 2,
@@ -857,7 +857,7 @@
       answer: 3,
       wrong: { 0: "A provision needs a probable outflow, and IAS 37 does not provide a fraction of a single claim.", 1: "A remote outflow is not disclosed as a contingent liability.", 2: "The outflow is far from probable, so no provision is made." },
       why: "Where the possibility of an outflow is remote, IAS 37 requires neither a provision nor disclosure.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "b7c-14", o: "b7c", type: "mc", marks: 2, diff: 2,
@@ -1058,7 +1058,7 @@
       answer: 0,
       wrong: { 1: "Fulfilling costs a net $30,000, less than the $40,000 penalty, so Lomond would fulfil.", 2: "This deducts the machine's carrying amount from the loss; the impairment is a separate write-off, not part of the provision.", 3: "This adds the machine's carrying amount; the machine is written off first as an impairment." },
       why: "First impair the dedicated machine ($20,000). Then provide the lower of the net cost of fulfilling ($350,000 - $320,000 = $30,000) and the penalty ($40,000): $30,000.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "b7e-01", o: "b7e", type: "num", marks: 2, diff: 2,
@@ -1078,7 +1078,7 @@
       answer: 0,
       wrong: { 1: "This depreciates only the $20m and leaves out both the capitalised removal cost and the unwinding of the discount.", 2: "This is the depreciation only; the unwinding of $150,000 is also a charge.", 3: "This charges the 6% unwinding on the whole cost of the rig instead of on the provision." },
       why: "Cost = $20m + $2.5m = $22.5m; depreciation = $2,250,000. Unwinding = $2,500,000 x 6% = $150,000, a finance cost. Total = $2,400,000.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "b7e-03", o: "b7e", type: "mc", marks: 2, diff: 2,
@@ -1563,10 +1563,10 @@
           answer: 0,
           wrong: { 1: "This also deducts the fire loss, a non-adjusting event on goods bought after the year end.", 2: "This ignores the selling costs, which reduce net realisable value.", 3: "This leaves out the extra $35,000 for the court case, which confirms an obligation at the year end." },
           why: "Inventory: NRV $118,000 - $8,000 = $110,000, write down $40,000. Court case: adjusting, increase the provision by $35,000. Fire: non-adjusting. Profit = $4,500,000 - $40,000 - $35,000 = $4,425,000.",
-          rev: ["fact"]
+          rev: ['solve', 'fact']
         }
       ],
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     }
   ],
   cr: []

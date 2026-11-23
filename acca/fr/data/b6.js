@@ -555,7 +555,7 @@
       answer: 3,
       wrong: { 0: "This is the whole gain; the part relating to the right kept is not recognised.", 1: "This is fair value less the lease liability, not a gain.", 2: "This is the gain on the rights kept (40%), the part that is held back." },
       why: "Total gain = $2,400,000 - $1,500,000 = $900,000. Rights transferred = (2,400 - 960) / 2,400 = 60%. Gain recognised = $900,000 x 60% = $540,000.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "b6c-05", o: "b6c", type: "mc", marks: 2, diff: 2,
@@ -729,7 +729,7 @@
           answer: 2,
           wrong: { 0: "This adds the interest for 20X8 but does not deduct the payment due on 31 December 20X8.", 1: "This deducts the whole of the next payment, including interest for 20X8 that is not yet owed.", 3: "This is the current part of the liability." },
           why: "A year later the liability = $99,373 x 1.08 - $30,000 = $77,323: what is still owed after the next payment is non-current. The current part is $99,373 - $77,323 = $22,050.",
-          rev: ["fact"]
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b6-01-4", type: "match", marks: 2, diff: 2,
@@ -755,7 +755,7 @@
           rev: ["solve", "fact"]
         }
       ],
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     }
   ],
   cr: []

@@ -930,7 +930,7 @@
           answer: 0,
           wrong: { 1: "The Advisory Council advises the Trustees and boards on strategy and priorities, not on applying a standard.", 2: "The Monitoring Board links the Trustees to capital market authorities; it does not answer technical questions.", 3: "The ISSB writes sustainability disclosure standards, not accounting standards." },
           why: "The Interpretations Committee considers questions on applying existing standards: it may develop an interpretation for the IASB to approve or publish an agenda decision explaining how the standard applies.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-a3-01-5", type: "mc", marks: 2, diff: 2,
@@ -942,7 +942,7 @@
           rev: ['solve', 'fact']
         }
       ],
-      rev: ['fact']
+      rev: ['solve', 'fact']
     }
   ],
   cr: []

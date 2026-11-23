@@ -581,7 +581,7 @@
         "Finance cost = $957,876 x 6% = $57,472.56, that is $57,473."
       ],
       why: "A loan at amortised cost is first measured at net proceeds, and the finance cost is the effective rate on the opening carrying amount, not the 5% coupon.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "b5c-04", o: "b5c", type: "mc", marks: 2, diff: 2,
@@ -590,7 +590,7 @@
       answer: 0,
       wrong: { 1: "This adds the finance cost but does not deduct the $20,000 coupon paid.", 2: "This charges interest at the coupon rate, so the balance does not move towards $500,000.", 3: "This charges 6% on the nominal $500,000 instead of on the $465,349 carrying amount." },
       why: "Finance cost = $465,349 x 6% = $27,921; coupon paid = $500,000 x 4% = $20,000. Closing = $465,349 + $27,921 - $20,000 = $473,270.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "b5c-05", o: "b5c", type: "mc", marks: 2, diff: 1,
@@ -611,7 +611,7 @@
         "Finance cost = $194,080 x 7% = $13,585.60, that is $13,586 (the dividend paid is $10,000)."
       ],
       why: "Redeemable preference shares are treated as a loan: the effective rate on net proceeds spreads the dividends, the issue costs and the premium on redemption over the term.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "b5c-07", o: "b5c", type: "mc", marks: 2, diff: 1,
@@ -671,7 +671,7 @@
         "Closing = $2,898,384 + $202,886.88 - $180,000 = $2,921,270.88, that is $2,921,271."
       ],
       why: "Amortised cost: opening balance, plus the finance cost at the effective rate, less the cash paid.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "b5c-13", o: "b5c", type: "mc", marks: 2, diff: 2,
@@ -741,7 +741,7 @@
         "The coupon paid is only $4,000,000 x 3% = $120,000; the difference adds to the liability."
       ],
       why: "The liability component is at amortised cost, with the finance cost at the market rate used to measure it, not the coupon.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "b5d-05", o: "b5d", type: "mc", marks: 2, diff: 2,
@@ -812,7 +812,7 @@
         "20X6 finance cost = $2,839,506 x 8% = $227,160.48, that is $227,160."
       ],
       why: "Each year's finance cost is the effective rate on the opening liability, which has grown by the excess of last year's finance cost over the coupon.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "b5d-12", o: "b5d", type: "mc", marks: 2, diff: 2,
@@ -872,7 +872,7 @@
         "Net credit to profit or loss = $5,250 - $500 = $4,750."
       ],
       why: "For FVTPL assets transaction costs are expensed and every change in fair value goes to profit or loss.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "b5e-04", o: "b5e", type: "num", marks: 2, diff: 2,
@@ -1160,7 +1160,7 @@
             "Total finance cost = $2,300,000 - $1,946,540 = $353,460."
           ],
           why: "Over the life of a loan at amortised cost the finance costs add up to all the payments less the net proceeds; the discount and costs are spread through the effective rate.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b5-01-5", type: "mc", marks: 2, diff: 2,
@@ -1172,7 +1172,7 @@
           rev: ['solve', 'fact']
         }
       ],
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "mtq-b5-02", area: "b", o: ["b5d", "b5e", "b5f"],
@@ -1199,7 +1199,7 @@
           answer: 2,
           wrong: { 0: "This adds the finance cost but does not deduct the $400,000 coupon paid.", 1: "This charges 8% on the nominal $8,000,000 instead of on the liability component.", 3: "This charges interest at the 5% coupon rate instead of the 8% rate for similar non-convertible debt." },
           why: "Liability at issue = $400,000 x 3.312 + $8,000,000 x 0.735 = $7,204,800. Finance cost = $7,204,800 x 8% = $576,384; less the coupon of $400,000, the closing liability is $7,381,184.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b5-02-3", type: "num", marks: 2, diff: 2,
@@ -1232,7 +1232,7 @@
           rev: ['solve', 'fact']
         }
       ],
-      rev: ['fact']
+      rev: ['solve', 'fact']
     }
   ]
 };

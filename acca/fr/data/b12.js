@@ -441,7 +441,7 @@
         "Difference in 20X2 = $640,000 - $600,000 = $40,000, a loss."
       ],
       why: "Each year's difference runs from the previous closing amount to the new one; the dinar strengthened in 20X2, so more dollars are owed.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "b12b-13", o: "b12b", type: "mc", marks: 2, diff: 1,

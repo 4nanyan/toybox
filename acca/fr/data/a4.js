@@ -31,15 +31,15 @@
         { t: "Non-controlling interest", d: "The equity in a subsidiary not owned, directly or indirectly, by the parent." }
       ],
       example: {
-        scenario: "Holt Co owns 80% of Brae Co. Brae has non-current assets of $900,000 and a bank loan of $400,000, and made a profit of $150,000, paying a dividend of $50,000. What does each set of statements show?",
+        scenario: "Halvorn Co owns 80% of Boskon Co. Boskon has non-current assets of $900,000 and a bank loan of $400,000, and made a profit of $150,000, paying a dividend of $50,000. What does each set of statements show?",
         steps: [
-          "Holt's own statement of financial position shows only its investment in Brae, at cost.",
-          "Holt's own statement of profit or loss shows dividend income of 80% x $50,000 = $40,000.",
-          "The consolidated statements add all $900,000 of Brae's non-current assets and its whole $400,000 loan.",
-          "They include all $150,000 of Brae's profit; 20% x $150,000 = $30,000 is shown as the NCI's share.",
+          "Halvorn's own statement of financial position shows only its investment in Boskon, at cost.",
+          "Halvorn's own statement of profit or loss shows dividend income of 80% x $50,000 = $40,000.",
+          "The consolidated statements add all $900,000 of Boskon's non-current assets and its whole $400,000 loan.",
+          "They include all $150,000 of Boskon's profit; 20% x $150,000 = $30,000 is shown as the NCI's share.",
           "The dividend moves cash within the group, so it does not appear as group income."
         ],
-        answer: "Only the consolidated statements show the assets, debt and profit of the business Holt's investors really own a stake in."
+        answer: "Only the consolidated statements show the assets, debt and profit of the business Halvorn's investors really own a stake in."
       },
       traps: [
         { wrong: "The group is a legal entity that keeps its own books.", right: "Only the companies are legal entities; the group statements are built from theirs." },
@@ -78,14 +78,14 @@
         { t: "Potential voting rights", d: "Rights to obtain votes, such as share options or convertible instruments." }
       ],
       example: {
-        scenario: "Kerran Co holds 42% of the votes of Lisle Co. No other shareholder holds more than 5%, and Kerran has the right under Lisle's articles to appoint five of its eight directors. Lisle's results flow to Kerran as dividends.",
+        scenario: "Karvel Co holds 42% of the votes of Lermano Co. No other shareholder holds more than 5%, and Karvel has the right under Lermano's articles to appoint five of its eight directors. Lermano's results flow to Karvel as dividends.",
         steps: [
           "Votes: 42% alone is less than half, so look for other rights.",
-          "Board: appointing five of eight directors lets Kerran direct Lisle's relevant activities, so Kerran has power.",
-          "Returns: Kerran's dividends and the value of its shares rise and fall with Lisle's results.",
-          "Link: by directing Lisle through the board, Kerran can affect those returns."
+          "Board: appointing five of eight directors lets Karvel direct Lermano's relevant activities, so Karvel has power.",
+          "Returns: Karvel's dividends and the value of its shares rise and fall with Lermano's results.",
+          "Link: by directing Lermano through the board, Karvel can affect those returns."
         ],
-        answer: "Kerran controls Lisle, which is a subsidiary with a 58% non-controlling interest."
+        answer: "Karvel controls Lermano, which is a subsidiary with a 58% non-controlling interest."
       },
       traps: [
         { wrong: "Control means owning more than half of the share capital.", right: "Control is about power over the investee; it can come from votes, board rights or contracts." },
@@ -123,14 +123,14 @@
         { t: "Separate financial statements", d: "A parent's own statements, in which its investments in subsidiaries are shown as investments, not consolidated." }
       ],
       example: {
-        scenario: "Mardale Co owns 90% of Nesbit Co, which owns 100% of Orrin Co. Nesbit has no listed shares or debt. Mardale publishes IFRS consolidated statements. Nesbit's other shareholders were told Nesbit will not consolidate and none objected.",
+        scenario: "Mertar Co owns 90% of Narvov Co, which owns 100% of Oldux Co. Narvov has no listed shares or debt. Mertar publishes IFRS consolidated statements. Narvov's other shareholders were told Narvov will not consolidate and none objected.",
         steps: [
-          "Nesbit is a parent (of Orrin), so it must consolidate unless exempt.",
+          "Narvov is a parent (of Oldux), so it must consolidate unless exempt.",
           "It is a partly owned subsidiary whose other owners were told and did not object.",
           "Its shares and debt are not traded publicly and it is not filing to list them.",
-          "Mardale, its parent, publishes IFRS consolidated statements for public use."
+          "Mertar, its parent, publishes IFRS consolidated statements for public use."
         ],
-        answer: "Nesbit meets every condition and may choose not to prepare consolidated statements; Mardale must still consolidate Nesbit and Orrin."
+        answer: "Narvov meets every condition and may choose not to prepare consolidated statements; Mertar must still consolidate Narvov and Oldux."
       },
       traps: [
         { wrong: "A subsidiary in a very different trade may be left out.", right: "Every subsidiary is consolidated, whatever its activities." },
@@ -166,12 +166,12 @@
         { t: "Uniform accounting policies", d: "The same accounting policies applied to like transactions across all group companies." }
       ],
       example: {
-        scenario: "Pentry Co measures investment property under the fair value model. Its subsidiary Rasen Co uses the cost model: its investment property is carried at $1,800,000 and has a fair value of $2,350,000. Pentry's own investment property is $4,000,000.",
+        scenario: "Pontano Co measures investment property under the fair value model. Its subsidiary Rospano Co uses the cost model: its investment property is carried at $1,800,000 and has a fair value of $2,350,000. Pontano's own investment property is $4,000,000.",
         steps: [
-          "Group policy is the fair value model, so Rasen's property is restated on consolidation.",
+          "Group policy is the fair value model, so Rospano's property is restated on consolidation.",
           "Adjustment = $2,350,000 − $1,800,000 = $550,000 increase.",
           "Consolidated investment property = $4,000,000 + $2,350,000 = $6,350,000.",
-          "Rasen's own statements still show $1,800,000 under the cost model."
+          "Rospano's own statements still show $1,800,000 under the cost model."
         ],
         answer: "The group shows $6,350,000, all at fair value, so the total is measured on one basis."
       },
@@ -211,12 +211,12 @@
         { t: "Cash in transit", d: "Cash sent by one group company before the year end and received by another after it." }
       ],
       example: {
-        scenario: "Quorn Co sold goods to its subsidiary Sallow Co for $60,000 at a mark-up of 25% on cost. Sallow holds $20,000 of them at the year end and owes Quorn $15,000. Revenue: Quorn $900,000, Sallow $400,000.",
+        scenario: "Quelmar Co sold goods to its subsidiary Serden Co for $60,000 at a mark-up of 25% on cost. Serden holds $20,000 of them at the year end and owes Quelmar $15,000. Revenue: Quelmar $900,000, Serden $400,000.",
         steps: [
           "Revenue = $900,000 + $400,000 − $60,000 = $1,240,000.",
           "Unrealised profit = $20,000 x 25/125 = $4,000, removed from inventory and profit.",
-          "Receivables and payables each fall by the $15,000 Sallow owes Quorn.",
-          "The same amounts come out whatever share of Sallow Quorn owns."
+          "Receivables and payables each fall by the $15,000 Serden owes Quelmar.",
+          "The same amounts come out whatever share of Serden Quelmar owns."
         ],
         answer: "Group revenue $1,240,000, inventory $4,000 lower, and the $15,000 balance cancelled."
       },
@@ -260,7 +260,7 @@
         { t: "Identifiable asset", d: "An asset that can be separated from the business or arises from contractual or legal rights." }
       ],
       example: {
-        scenario: "Ravel Co bought 800,000 of Sorrel Co's 1,000,000 shares. For every two shares bought it issued one of its own shares, worth $5.00 each, and it will pay $1.21 per share bought in two years' time. Its cost of capital is 10%. Legal fees were $90,000.",
+        scenario: "Rasteth Co bought 800,000 of Sostar Co's 1,000,000 shares. For every two shares bought it issued one of its own shares, worth $5.00 each, and it will pay $1.21 per share bought in two years' time. Its cost of capital is 10%. Legal fees were $90,000.",
         steps: [
           "Shares issued = 800,000 ÷ 2 = 400,000; at $5.00 = $2,000,000.",
           "Deferred cash = 800,000 x $1.21 = $968,000, due in two years.",
@@ -308,10 +308,10 @@
         { t: "Share of profit of associate", d: "The investor's percentage of the associate's profit after tax for the period it was held." }
       ],
       example: {
-        scenario: "Tamsin Co bought 30% of Ulla Co for $800,000 when Ulla's retained earnings were $500,000. At the reporting date they are $900,000. The investment is impaired by $40,000. Ulla's profit after tax for the year was $250,000.",
+        scenario: "Talbira Co bought 30% of Undari Co for $800,000 when Undari's retained earnings were $500,000. At the reporting date they are $900,000. The investment is impaired by $40,000. Undari's profit after tax for the year was $250,000.",
         steps: [
           "Post-acquisition retained earnings = $900,000 − $500,000 = $400,000.",
-          "Tamsin's share = 30% x $400,000 = $120,000.",
+          "Talbira's share = 30% x $400,000 = $120,000.",
           "Investment = $800,000 + $120,000 − $40,000 = $880,000.",
           "Share of profit for the year = 30% x $250,000 = $75,000, less this year's impairment if any."
         ],
@@ -323,7 +323,7 @@
         { wrong: "All unrealised profit on sales to an associate is removed.", right: "Only the investor's share is removed." },
         { wrong: "20% is a fixed line.", right: "It is a presumption: influence decides, not the percentage." }
       ],
-      check: { q: "Ivo Co holds 25% of Jett Co's votes and has a seat on its board. What is Jett?", options: ["A subsidiary", "An associate", "A simple investment"], answer: 1, why: "25% with a board seat gives significant influence but not control, so Jett is an associate." }
+      check: { q: "Iltan Co holds 25% of Jiltor Co's votes and has a seat on its board. What is Jiltor?", options: ["A subsidiary", "An associate", "A simple investment"], answer: 1, why: "25% with a board seat gives significant influence but not control, so Jiltor is an associate." }
     }
   },
   questions: [
@@ -334,7 +334,7 @@
       answer: 1,
       wrong: { 0: "Each company's own statements show its legal position; the group statements look through legal form.", 2: "Each subsidiary still prepares its own statements; group statements are extra.", 3: "All of a controlled subsidiary's assets are included, with the outside share shown as the non-controlling interest." },
       why: "Consolidation reports the economic substance of a group: companies under common control run as one business, so their statements are combined as if they were one entity.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4a-02", o: "a4a", type: "mc", marks: 2, diff: 1,
@@ -343,7 +343,7 @@
       answer: 2,
       wrong: { 0: "Tax is charged on each company separately; the group statements are not a tax computation.", 1: "Share ownership is how control usually arises, but the statements report the business it creates.", 3: "The legal structure is the separate companies, which is exactly what consolidation looks past." },
       why: "Separate companies under one parent's control act as one business, so group statements follow the economic substance over the legal form.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4a-03", o: "a4a", type: "match", marks: 2, diff: 1,
@@ -352,7 +352,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "Only the companies are legal entities; the group statements are built from their records. All of a controlled subsidiary's assets and liabilities are added. The parent's own statements show just an investment at cost.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4a-04", o: "a4a", type: "mr", marks: 2, diff: 2,
@@ -361,25 +361,25 @@
       answer: [0, 1],
       wrong: { 2: "Adding revenue line by line is what consolidation does, not the parent's own statements.", 3: "The non-controlling interest appears only in the group statements, and there it is equity.", 4: "Cancelling intra-group balances is a consolidation step; the parent's own statements keep them." },
       why: "The parent's own statements hide the subsidiaries' assets, debts and full profits behind one investment line and the dividends paid up. Consolidated statements reveal the resources the parent controls.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4a-05", o: "a4a", type: "mc", marks: 2, diff: 2,
-      stem: "Wendle Co owns 80% of Yarrow Co. For the year Yarrow made a profit after tax of $200,000 and paid a dividend of $50,000. What income from Yarrow appears in Wendle's own statement of profit or loss?",
+      stem: "Wildor Co owns 80% of Yindan Co. For the year Yindan made a profit after tax of $200,000 and paid a dividend of $50,000. What income from Yindan appears in Wildor's own statement of profit or loss?",
       options: ["$160,000", "$50,000", "$200,000", "$40,000"],
       answer: 3,
-      wrong: { 0: "This is 80% of Yarrow's profit, the parent's share that consolidation brings in, not income in Wendle's own statements.", 1: "This is Yarrow's whole dividend; 20% of it went to the other shareholders.", 2: "This is all of Yarrow's profit, which only the consolidated statements include." },
-      why: "In its own statements a parent shows only the dividends it receives: 80% x $50,000 = $40,000. Its share of Yarrow's profits appears only on consolidation.",
-      rev: []
+      wrong: { 0: "This is 80% of Yindan's profit, the parent's share that consolidation brings in, not income in Wildor's own statements.", 1: "This is Yindan's whole dividend; 20% of it went to the other shareholders.", 2: "This is all of Yindan's profit, which only the consolidated statements include." },
+      why: "In its own statements a parent shows only the dividends it receives: 80% x $50,000 = $40,000. Its share of Yindan's profits appears only on consolidation.",
+      rev: ['solve', 'fact']
     },
     {
       id: "a4a-06", o: "a4a", type: "mc", marks: 2, diff: 1,
-      stem: "Zenna Co owns 75% of the ordinary shares of Abbot Co. Abbot's property, plant and equipment is carried at $400,000, which is also its fair value. At what amount is Abbot's property, plant and equipment included in Zenna's consolidated statement of financial position?",
+      stem: "Zentett Co owns 75% of the ordinary shares of Arvelle Co. Arvelle's property, plant and equipment is carried at $400,000, which is also its fair value. At what amount is Arvelle's property, plant and equipment included in Zentett's consolidated statement of financial position?",
       options: ["$400,000", "$300,000", "$100,000", "Nil, as it is included in the investment"],
       answer: 0,
-      wrong: { 1: "This adds only Zenna's 75% share; a controlled subsidiary's assets are added in full.", 2: "This is the share owned by others, which is shown as the non-controlling interest, not as the asset figure.", 3: "On consolidation the investment is replaced by the subsidiary's assets and liabilities." },
-      why: "Zenna controls all of Abbot's assets, so they are added in full. The 25% owned by others appears as the non-controlling interest within equity.",
-      rev: []
+      wrong: { 1: "This adds only Zentett's 75% share; a controlled subsidiary's assets are added in full.", 2: "This is the share owned by others, which is shown as the non-controlling interest, not as the asset figure.", 3: "On consolidation the investment is replaced by the subsidiary's assets and liabilities." },
+      why: "Zentett controls all of Arvelle's assets, so they are added in full. The 25% owned by others appears as the non-controlling interest within equity.",
+      rev: ['solve', 'fact']
     },
     {
       id: "a4a-07", o: "a4a", type: "mc", marks: 2, diff: 2,
@@ -388,7 +388,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: each subsidiary is a legal entity and still reports for itself.", 2: "Statement 2 is wrong: consolidation does not replace a subsidiary's own statements.", 3: "Statement 1 is correct: the parent prepares both its own and the group's statements." },
       why: "The group is not a legal entity, so every company, parent and subsidiaries alike, keeps its own records and statements; the consolidated statements are an extra set built from them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4a-08", o: "a4a", type: "match", marks: 2, diff: 2,
@@ -397,18 +397,18 @@
       cols: ["Consolidated statements only", "Parent's own statements only", "Both"],
       answer: [0, 1, 0, 2],
       why: "Goodwill and the non-controlling interest arise only on consolidation. The investment at cost is replaced by the subsidiary's net assets on consolidation. The parent's own assets appear in both sets.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4a-09", o: "a4a", type: "num", marks: 2, diff: 1,
-      stem: "Bexley Co owns 70% of Corbin Co. Corbin's profit for the year was $120,000. In the consolidated statement of profit or loss, how much of Corbin's profit is attributable to the non-controlling interest? Give your answer to the nearest $.",
+      stem: "Bertira Co owns 70% of Cavrel Co. Cavrel's profit for the year was $120,000. In the consolidated statement of profit or loss, how much of Cavrel's profit is attributable to the non-controlling interest? Give your answer to the nearest $.",
       answer: { value: 36000, dp: 0, unit: "$" },
       steps: [
-        "The non-controlling interest owns 100% − 70% = 30% of Corbin.",
+        "The non-controlling interest owns 100% − 70% = 30% of Cavrel.",
         "Its share of profit = 30% x $120,000 = $36,000."
       ],
       why: "All of the subsidiary's profit is included in group profit, which is then split between the owners of the parent and the non-controlling interest.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4a-10", o: "a4a", type: "mc", marks: 2, diff: 2,
@@ -417,7 +417,7 @@
       answer: 0,
       wrong: { 1: "The group owes the outside shareholders nothing; they own part of its net assets, which makes them equity.", 2: "Assets are added in full; the outside share is shown in equity, not netted off.", 3: "A dividend declared would be a liability, but the interest itself remains equity." },
       why: "Under the single entity view the outside owners are owners of part of the group, so their share is equity, presented apart from the parent's owners' equity.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4a-11", o: "a4a", type: "mr", marks: 2, diff: 2,
@@ -426,7 +426,7 @@
       answer: [0, 1],
       wrong: { 2: "Each company remains a separate taxpayer; consolidation does not change who pays tax.", 3: "A dividend within the group moves cash from one part of the entity to another, so it is not group income.", 4: "Only the parent's share capital is group share capital; the subsidiary's is cancelled against the investment." },
       why: "One entity cannot sell to itself or lend to itself, so intra-group sales and loans are removed on consolidation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4a-12", o: "a4a", type: "mc", marks: 2, diff: 1,
@@ -435,25 +435,25 @@
       answer: 3,
       wrong: { 0: "Tax is assessed on each company's own results.", 1: "A subsidiary's lenders have a claim on that company alone, so they use its own statements.", 2: "Managers have internal information and are not the primary users of general purpose statements." },
       why: "General purpose consolidated statements serve those who provide resources to the parent, who need to see everything the parent controls.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4a-13", o: "a4a", type: "mc", marks: 2, diff: 2,
-      stem: "Which of the following is NOT included in Dunmore Co's consolidated statements for its 60% subsidiary Elwick Co?",
-      options: ["All of Elwick's trade payables", "All of Elwick's revenue for the period it was a subsidiary", "Elwick's share capital", "The share of Elwick's net assets owned by others"],
+      stem: "Which of the following is NOT included in Daskon Co's consolidated statements for its 60% subsidiary Ertar Co?",
+      options: ["All of Ertar's trade payables", "All of Ertar's revenue for the period it was a subsidiary", "Ertar's share capital", "The share of Ertar's net assets owned by others"],
       answer: 2,
       wrong: { 0: "All of a subsidiary's liabilities are consolidated, not 60%.", 1: "Income is added in full from the date control passes.", 3: "The outside owners' share is shown as the non-controlling interest within equity." },
       why: "Group share capital is the parent's alone. The subsidiary's share capital is part of its net assets at acquisition, cancelled against the investment in the goodwill working.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4a-14", o: "a4a", type: "mc", marks: 2, diff: 3,
-      stem: "Fenby Co's own statements show a profitable company with little debt. Its wholly owned subsidiary Garrow Co has borrowed heavily and is making losses. Why do Fenby's investors need the consolidated statements?",
-      options: ["They show the market value of Fenby's shares", "They show Garrow's debt and losses, which Fenby's own statements hide", "They show Fenby's own results more accurately", "They show the total tax that the group as a whole owes to each authority"],
+      stem: "Firvis Co's own statements show a profitable company with little debt. Its wholly owned subsidiary Gorvane Co has borrowed heavily and is making losses. Why do Firvis's investors need the consolidated statements?",
+      options: ["They show the market value of Firvis's shares", "They show Gorvane's debt and losses, which Firvis's own statements hide", "They show Firvis's own results more accurately", "They show the total tax that the group as a whole owes to each authority"],
       answer: 1,
-      wrong: { 0: "Neither set of statements reports the market value of the parent's shares.", 2: "Fenby's own results are the same in both; the group statements add Garrow's.", 3: "Tax is a liability of each company, and the group statements are not a tax computation." },
-      why: "Fenby controls Garrow's resources and bears its risks, so its investors need to see Garrow's borrowing and losses, which appear only when Garrow is consolidated line by line.",
-      rev: []
+      wrong: { 0: "Neither set of statements reports the market value of the parent's shares.", 2: "Firvis's own results are the same in both; the group statements add Gorvane's.", 3: "Tax is a liability of each company, and the group statements are not a tax computation." },
+      why: "Firvis controls Gorvane's resources and bears its risks, so its investors need to see Gorvane's borrowing and losses, which appear only when Gorvane is consolidated line by line.",
+      rev: ['solve', 'fact']
     }
 ,
     {
@@ -463,46 +463,46 @@
       answer: [0, 2],
       wrong: { 1: "A majority of shares often gives power, but control is defined by power, returns and the link between them, not by share capital.", 3: "One board seat may show significant influence; control needs power to direct the investee.", 4: "IFRS 10 sets no holding period; control exists from the date power is obtained." },
       why: "Control under IFRS 10 needs power over the investee, exposure or rights to variable returns, and the ability to use that power to affect the investor's returns.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4b-02", o: "a4b", type: "num", marks: 2, diff: 2,
-      stem: "Halsey Co's issued share capital is $900,000 in ordinary shares of $0.50 each. Ingham Co owns 1,260,000 of these shares. What percentage of Halsey is held by the non-controlling interest? Give your answer as a whole number.",
+      stem: "Hastano Co's issued share capital is $900,000 in ordinary shares of $0.50 each. Ilvett Co owns 1,260,000 of these shares. What percentage of Hastano is held by the non-controlling interest? Give your answer as a whole number.",
       answer: { value: 30, dp: 0, unit: "%" },
       steps: [
         "Shares in issue = $900,000 ÷ $0.50 = 1,800,000.",
-        "Ingham's holding = 1,260,000 ÷ 1,800,000 = 70%.",
+        "Ilvett's holding = 1,260,000 ÷ 1,800,000 = 70%.",
         "Non-controlling interest = 100% − 70% = 30%."
       ],
       why: "Holdings are worked in numbers of shares, so share capital is first divided by the nominal value per share.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4b-03", o: "a4b", type: "mc", marks: 2, diff: 2,
-      stem: "Jessop Co holds 40% of the voting shares of Kirkby Co. Under Kirkby's articles, Jessop may appoint or remove six of Kirkby's ten directors, and the board makes all of Kirkby's main operating and financing decisions. What is Kirkby to Jessop?",
-      options: ["A subsidiary, as Jessop can direct Kirkby's relevant activities", "A simple investment, as no shareholder has a majority", "An associate, as Jessop holds under half of the votes", "An associate until Jessop holds over 50% of the shares"],
+      stem: "Jankan Co holds 40% of the voting shares of Kerdura Co. Under Kerdura's articles, Jankan may appoint or remove six of Kerdura's ten directors, and the board makes all of Kerdura's main operating and financing decisions. What is Kerdura to Jankan?",
+      options: ["A subsidiary, as Jankan can direct Kerdura's relevant activities", "A simple investment, as no shareholder has a majority", "An associate, as Jankan holds under half of the votes", "An associate until Jankan holds over 50% of the shares"],
       answer: 0,
-      wrong: { 1: "Jessop's 40% and board rights go far beyond a passive holding.", 2: "The board rights give Jessop more than influence: it can direct Kirkby's main decisions.", 3: "Control does not wait for a share majority; power through the board is enough." },
-      why: "Power can come from rights other than a majority of votes. The right to appoint most of the board that directs Kirkby's relevant activities gives Jessop power, so Kirkby is a subsidiary.",
-      rev: []
+      wrong: { 1: "Jankan's 40% and board rights go far beyond a passive holding.", 2: "The board rights give Jankan more than influence: it can direct Kerdura's main decisions.", 3: "Control does not wait for a share majority; power through the board is enough." },
+      why: "Power can come from rights other than a majority of votes. The right to appoint most of the board that directs Kerdura's relevant activities gives Jankan power, so Kerdura is a subsidiary.",
+      rev: ['solve', 'fact']
     },
     {
       id: "a4b-04", o: "a4b", type: "mc", marks: 2, diff: 2,
-      stem: "Lindell Co has 100,000 voting A shares and 300,000 non-voting B shares in issue. Marrick Co holds 55,000 A shares and all of the B shares. What percentage of Lindell's voting rights does Marrick hold?",
+      stem: "Lordel Co has 100,000 voting A shares and 300,000 non-voting B shares in issue. Maspux Co holds 55,000 A shares and all of the B shares. What percentage of Lordel's voting rights does Maspux hold?",
       options: ["88.75%", "100%", "45%", "55%"],
       answer: 3,
-      wrong: { 0: "This adds the non-voting B shares: 355,000 ÷ 400,000. B shares carry no votes.", 1: "This is Marrick's share of the B shares, which carry no votes.", 2: "This is the share of the votes held by Lindell's other A shareholders." },
-      why: "Only voting shares count when judging power: 55,000 ÷ 100,000 = 55% of the votes, so Marrick normally controls Lindell.",
-      rev: []
+      wrong: { 0: "This adds the non-voting B shares: 355,000 ÷ 400,000. B shares carry no votes.", 1: "This is Maspux's share of the B shares, which carry no votes.", 2: "This is the share of the votes held by Lordel's other A shareholders." },
+      why: "Only voting shares count when judging power: 55,000 ÷ 100,000 = 55% of the votes, so Maspux normally controls Lordel.",
+      rev: ['solve', 'fact']
     },
     {
       id: "a4b-05", o: "a4b", type: "match", marks: 2, diff: 2,
-      stem: "How should Newsham Co account for each of the following holdings in its consolidated financial statements?",
-      rows: ["Ormond Co: 65% of the ordinary shares", "Pelham Co: 35% of the ordinary shares and two of seven board seats", "Quarrell Co: 8% of the ordinary shares, no board seat", "Selwyn Co: 45% of the ordinary shares and an agreement directing a further 10% of the votes"],
+      stem: "How should Nelvora Co account for each of the following holdings in its consolidated financial statements?",
+      rows: ["Olvar Co: 65% of the ordinary shares", "Porvura Co: 35% of the ordinary shares and two of seven board seats", "Quarvix Co: 8% of the ordinary shares, no board seat", "Solbar Co: 45% of the ordinary shares and an agreement directing a further 10% of the votes"],
       cols: ["Subsidiary", "Associate", "Simple investment"],
       answer: [0, 1, 2, 0],
       why: "A majority of the votes, directly or through an agreement, gives power and so control. 35% with board seats gives significant influence. A small holding with no influence is a simple investment.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4b-06", o: "a4b", type: "match", marks: 2, diff: 2,
@@ -511,34 +511,34 @@
       cols: ["True", "False"],
       answer: [0, 1, 1, 0],
       why: "Power can come from a contract, so shares are not essential. Only votes give power. With 50% each, neither investor can direct the investee alone. Substantive potential voting rights count.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4b-07", o: "a4b", type: "mr", marks: 2, diff: 2,
-      stem: "Thorpe Co holds 46% of the votes of Ullock Co. Which TWO of the following, taken alone, would give Thorpe power over Ullock?",
-      options: ["The right to appoint and remove most of Ullock's directors", "Buying 60% of Ullock's output under a normal supply contract", "A seat on Ullock's board, one of nine", "An agreement under which another shareholder votes its 8% as Thorpe directs", "Supplying Ullock with essential technical know-how"],
+      stem: "Tolvon Co holds 46% of the votes of Uspona Co. Which TWO of the following, taken alone, would give Tolvon power over Uspona?",
+      options: ["The right to appoint and remove most of Uspona's directors", "Buying 60% of Uspona's output under a normal supply contract", "A seat on Uspona's board, one of nine", "An agreement under which another shareholder votes its 8% as Tolvon directs", "Supplying Uspona with essential technical know-how"],
       answer: [0, 3],
-      wrong: { 1: "Being a large customer may make Ullock depend on Thorpe, but it gives no right to direct Ullock's activities.", 2: "One seat of nine lets Thorpe take part in decisions, not direct them.", 4: "Essential know-how is a sign of significant influence, not of power to direct." },
-      why: "Control of the board, or directing 46% + 8% = 54% of the votes, lets Thorpe direct Ullock's relevant activities, which is power under IFRS 10.",
-      rev: []
+      wrong: { 1: "Being a large customer may make Uspona depend on Tolvon, but it gives no right to direct Uspona's activities.", 2: "One seat of nine lets Tolvon take part in decisions, not direct them.", 4: "Essential know-how is a sign of significant influence, not of power to direct." },
+      why: "Control of the board, or directing 46% + 8% = 54% of the votes, lets Tolvon direct Uspona's relevant activities, which is power under IFRS 10.",
+      rev: ['solve', 'fact']
     },
     {
       id: "a4b-08", o: "a4b", type: "mc", marks: 2, diff: 2,
-      stem: "Vantry Co and Welby Co each hold 50% of the voting shares of Zennor Co. Neither has any other rights, and decisions need the agreement of both. How should Vantry treat Zennor?",
-      options: ["As a subsidiary, as Vantry holds half of the votes", "As a subsidiary of both Vantry and Welby", "As a simple investment, as Vantry has no influence", "Not as a subsidiary, as Vantry cannot direct Zennor alone"],
+      stem: "Vespeth Co and Wespane Co each hold 50% of the voting shares of Zaltel Co. Neither has any other rights, and decisions need the agreement of both. How should Vespeth treat Zaltel?",
+      options: ["As a subsidiary, as Vespeth holds half of the votes", "As a subsidiary of both Vespeth and Wespane", "As a simple investment, as Vespeth has no influence", "Not as a subsidiary, as Vespeth cannot direct Zaltel alone"],
       answer: 3,
-      wrong: { 0: "Half the votes is not more than half; Vantry cannot direct Zennor on its own.", 1: "Only one investor can control an investee; here neither does.", 2: "Vantry shares in every decision, so it is far from having no influence." },
-      why: "Control needs the power to direct the relevant activities. With 50% each and joint decisions, neither investor has that power alone, so Zennor is not Vantry's subsidiary.",
-      rev: []
+      wrong: { 0: "Half the votes is not more than half; Vespeth cannot direct Zaltel on its own.", 1: "Only one investor can control an investee; here neither does.", 2: "Vespeth shares in every decision, so it is far from having no influence." },
+      why: "Control needs the power to direct the relevant activities. With 50% each and joint decisions, neither investor has that power alone, so Zaltel is not Vespeth's subsidiary.",
+      rev: ['solve', 'fact']
     },
     {
       id: "a4b-09", o: "a4b", type: "mc", marks: 2, diff: 3,
-      stem: "Arbel Co holds 44% of the votes of Brisk Co. It also holds share options, exercisable now, for a further 12% of the votes at a price well below the current share price. What is Brisk to Arbel?",
-      options: ["An associate, as Arbel holds under half of the votes today", "A subsidiary, as the options can give Arbel a majority now", "A subsidiary only once the options have been exercised", "An associate, as options are never considered when judging control"],
+      stem: "Ardvin Co holds 44% of the votes of Brevan Co. It also holds share options, exercisable now, for a further 12% of the votes at a price well below the current share price. What is Brevan to Ardvin?",
+      options: ["An associate, as Ardvin holds under half of the votes today", "A subsidiary, as the options can give Ardvin a majority now", "A subsidiary only once the options have been exercised", "An associate, as options are never considered when judging control"],
       answer: 1,
-      wrong: { 0: "Votes held today are not the whole test; options that can and would be exercised now also count.", 2: "Substantive potential votes count before exercise: Arbel already has the ability to take a majority.", 3: "IFRS 10 does take into account potential voting rights that are substantive." },
-      why: "Options exercisable now on favourable terms are substantive potential voting rights. With them Arbel can command 56% of the votes, so it has power over Brisk, a subsidiary.",
-      rev: []
+      wrong: { 0: "Votes held today are not the whole test; options that can and would be exercised now also count.", 2: "Substantive potential votes count before exercise: Ardvin already has the ability to take a majority.", 3: "IFRS 10 does take into account potential voting rights that are substantive." },
+      why: "Options exercisable now on favourable terms are substantive potential voting rights. With them Ardvin can command 56% of the votes, so it has power over Brevan, a subsidiary.",
+      rev: ['solve', 'fact']
     },
     {
       id: "a4b-10", o: "a4b", type: "mc", marks: 2, diff: 2,
@@ -547,16 +547,16 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: fees that vary with performance are returns from the investee.", 1: "Statement 1 is also correct: returns vary with performance, so they can be losses.", 3: "Both describe variable returns as IFRS 10 uses the term." },
       why: "Variable returns are returns that change with the investee's performance: dividends, changes in value, fees and other benefits, which may be positive, negative or both.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4b-11", o: "a4b", type: "mc", marks: 2, diff: 1,
-      stem: "Calder Co holds 70% of the ordinary shares of Dalby Co and plans to sell the whole holding within the next year. How should Calder treat Dalby in its consolidated statements until the sale?",
+      stem: "Centett Co holds 70% of the ordinary shares of Dalmesk Co and plans to sell the whole holding within the next year. How should Centett treat Dalmesk in its consolidated statements until the sale?",
       options: ["As a simple investment at cost", "Left out of the group statements altogether", "As an associate, as control is temporary", "As a subsidiary, still consolidated"],
       answer: 3,
-      wrong: { 0: "Calder still controls Dalby, so it cannot be shown as a simple investment.", 1: "IFRS 10 has no exclusion for a subsidiary held for sale.", 2: "Calder has control, more than significant influence, until it sells." },
+      wrong: { 0: "Centett still controls Dalmesk, so it cannot be shown as a simple investment.", 1: "IFRS 10 has no exclusion for a subsidiary held for sale.", 2: "Centett has control, more than significant influence, until it sells." },
       why: "A subsidiary is consolidated until control is lost. One held for sale stays consolidated, presented under IFRS 5 as held for sale.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4b-12", o: "a4b", type: "mc", marks: 2, diff: 1,
@@ -565,25 +565,25 @@
       answer: 0,
       wrong: { 1: "Operating activities is a statement of cash flows term.", 2: "Principal activities describes what a business does, not what drives its returns for control.", 3: "This is not a term IFRS 10 uses." },
       why: "Power is the ability to direct the relevant activities: those that most affect the investee's returns, such as buying, selling, financing and appointing management.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4b-13", o: "a4b", type: "mc", marks: 2, diff: 3,
-      stem: "Which of the following would NOT on its own suggest that Fenwick Co has power over Garth Co?",
-      options: ["Fenwick holds 62% of Garth's voting shares", "Fenwick's staff run Garth's operations under a contract that lets Fenwick direct them", "Fenwick holds 70% of Garth's non-voting preference shares", "Fenwick can appoint and remove most of Garth's board"],
+      stem: "Which of the following would NOT on its own suggest that Felvarn Co has power over Gelbari Co?",
+      options: ["Felvarn holds 62% of Gelbari's voting shares", "Felvarn's staff run Gelbari's operations under a contract that lets Felvarn direct them", "Felvarn holds 70% of Gelbari's non-voting preference shares", "Felvarn can appoint and remove most of Gelbari's board"],
       answer: 2,
-      wrong: { 0: "A majority of the votes normally gives power.", 1: "A contract to direct the relevant activities gives power without shares.", 3: "Control of the board gives power over Garth's decisions." },
-      why: "Non-voting preference shares give their holder no say in how Garth is run, so they give no power, whatever share of that class is held.",
-      rev: []
+      wrong: { 0: "A majority of the votes normally gives power.", 1: "A contract to direct the relevant activities gives power without shares.", 3: "Control of the board gives power over Gelbari's decisions." },
+      why: "Non-voting preference shares give their holder no say in how Gelbari is run, so they give no power, whatever share of that class is held.",
+      rev: ['solve', 'fact']
     },
     {
       id: "a4b-14", o: "a4b", type: "mc", marks: 2, diff: 2,
-      stem: "Hythe Co's issued share capital is $2,000,000 in $0.25 ordinary shares. Kelso Co buys 5,200,000 of them. What percentage of Hythe does the non-controlling interest hold?",
+      stem: "Hirtent Co's issued share capital is $2,000,000 in $0.25 ordinary shares. Kortira Co buys 5,200,000 of them. What percentage of Hirtent does the non-controlling interest hold?",
       options: ["35%", "65%", "53.8%", "Nil"],
       answer: 0,
-      wrong: { 1: "This is Kelso's own holding: 5,200,000 ÷ 8,000,000.", 2: "This divides the other holders' 2,800,000 shares by Kelso's 5,200,000 instead of by all 8,000,000 shares.", 3: "This compares 5,200,000 shares with $2,000,000 as if each share were $1, but the shares are $0.25 each, so 8,000,000 are in issue." },
-      why: "Shares in issue = $2,000,000 ÷ $0.25 = 8,000,000. Kelso holds 5,200,000 ÷ 8,000,000 = 65%, so the non-controlling interest holds 35%.",
-      rev: []
+      wrong: { 1: "This is Kortira's own holding: 5,200,000 ÷ 8,000,000.", 2: "This divides the other holders' 2,800,000 shares by Kortira's 5,200,000 instead of by all 8,000,000 shares.", 3: "This compares 5,200,000 shares with $2,000,000 as if each share were $1, but the shares are $0.25 each, so 8,000,000 are in issue." },
+      why: "Shares in issue = $2,000,000 ÷ $0.25 = 8,000,000. Kortira holds 5,200,000 ÷ 8,000,000 = 65%, so the non-controlling interest holds 35%.",
+      rev: ['solve', 'fact']
     },
     {
       id: "a4c-01", o: "a4c", type: "mc", marks: 2, diff: 1,
@@ -592,43 +592,43 @@
       answer: 0,
       wrong: { 1: "A listed company with no subsidiaries has nothing to consolidate.", 2: "An associate is equity accounted; holding one does not by itself make a company a parent.", 3: "A subsidiary consolidates only if it is itself a parent of other companies." },
       why: "IFRS 10 requires a parent, an entity that controls one or more others, to present consolidated statements that include all its subsidiaries, unless it meets every exemption condition.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4c-02", o: "a4c", type: "mr", marks: 2, diff: 2,
-      stem: "Lomond Co is a wholly owned subsidiary of Mercer Co and the parent of Norbury Co. Which TWO of the following must be true for Lomond to be exempt from preparing consolidated financial statements?",
-      options: ["Lomond's shares and debt are not traded in a public market", "Norbury is in a different line of business from Lomond", "Mercer, or an intermediate parent, publishes IFRS consolidated statements for public use", "Norbury is small in relation to Lomond", "Lomond's directors disclose why they do not consolidate"],
+      stem: "Lirmeth Co is a wholly owned subsidiary of Mildix Co and the parent of Norvura Co. Which TWO of the following must be true for Lirmeth to be exempt from preparing consolidated financial statements?",
+      options: ["Lirmeth's shares and debt are not traded in a public market", "Norvura is in a different line of business from Lirmeth", "Mildix, or an intermediate parent, publishes IFRS consolidated statements for public use", "Norvura is small in relation to Lirmeth", "Lirmeth's directors disclose why they do not consolidate"],
       answer: [0, 2],
-      wrong: { 1: "Different activities never excuse consolidation.", 3: "Size is not one of the conditions; the exemption depends on Lomond's own position.", 4: "Disclosure cannot replace the conditions IFRS 10 sets." },
+      wrong: { 1: "Different activities never excuse consolidation.", 3: "Size is not one of the conditions; the exemption depends on Lirmeth's own position.", 4: "Disclosure cannot replace the conditions IFRS 10 sets." },
       why: "An intermediate parent is exempt only if it is wholly owned (or its other owners do not object), its instruments are not publicly traded or being listed, and a parent above it publishes IFRS consolidated statements.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4c-03", o: "a4c", type: "match", marks: 2, diff: 2,
       stem: "Each company below is an intermediate parent. Its own parent publishes IFRS consolidated statements, and none of its owners object to it not consolidating unless stated. Is each one exempt from preparing consolidated statements?",
-      rows: ["Oakhurst Co: wholly owned, no listed shares or debt", "Prestwick Co: wholly owned, its loan notes are traded on a stock exchange", "Redmire Co: 85% owned, its other shareholders were told and did not object", "Stanway Co: 70% owned, one of its other shareholders objects"],
+      rows: ["Olvarin Co: wholly owned, no listed shares or debt", "Pastari Co: wholly owned, its loan notes are traded on a stock exchange", "Rorten Co: 85% owned, its other shareholders were told and did not object", "Sondov Co: 70% owned, one of its other shareholders objects"],
       cols: ["Exempt", "Not exempt"],
       answer: [0, 1, 0, 1],
-      why: "Every condition must hold. Traded debt brings Prestwick into a public market. A partly owned parent qualifies only when its other owners have been told and none objects, which fails at Stanway.",
-      rev: []
+      why: "Every condition must hold. Traded debt brings Pastari into a public market. A partly owned parent qualifies only when its other owners have been told and none objects, which fails at Sondov.",
+      rev: ['solve', 'fact']
     },
     {
       id: "a4c-04", o: "a4c", type: "mc", marks: 2, diff: 2,
-      stem: "The directors of Tilbury Co want to leave its subsidiary Ulverby Co, which has large bank loans and recent losses, out of the group statements. Which describes the position under IFRS 10?",
-      options: ["Ulverby may be left out if its losses are material", "Ulverby may be left out if the reason is disclosed", "Ulverby must be consolidated while Tilbury controls it", "Ulverby may be shown at cost if its loans are secured"],
+      stem: "The directors of Tenkor Co want to leave its subsidiary Urtor Co, which has large bank loans and recent losses, out of the group statements. Which describes the position under IFRS 10?",
+      options: ["Urtor may be left out if its losses are material", "Urtor may be left out if the reason is disclosed", "Urtor must be consolidated while Tenkor controls it", "Urtor may be shown at cost if its loans are secured"],
       answer: 2,
       wrong: { 0: "Poor results are not a reason to exclude a subsidiary; showing them is the point of consolidation.", 1: "Disclosure cannot be used instead of consolidation.", 3: "Security on its loans changes nothing about control." },
       why: "Leaving out a loss-making, indebted subsidiary would hide its debts from the group's users, a form of off balance sheet finance. IFRS 10 requires every controlled subsidiary to be consolidated.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4c-05", o: "a4c", type: "mc", marks: 2, diff: 1,
-      stem: "Varne Co controls a bank, Wexcombe Co, although Varne itself builds houses. Which is correct?",
-      options: ["Wexcombe is left out because its activities differ", "Wexcombe is shown as an associate", "Wexcombe is consolidated in a separate column only", "Wexcombe is consolidated with the rest of the group"],
+      stem: "Vervane Co controls a bank, Wolteth Co, although Vervane itself builds houses. Which is correct?",
+      options: ["Wolteth is left out because its activities differ", "Wolteth is shown as an associate", "Wolteth is consolidated in a separate column only", "Wolteth is consolidated with the rest of the group"],
       answer: 3,
-      wrong: { 0: "IFRS 10 has no exclusion for dissimilar activities.", 1: "Varne controls Wexcombe, so it is a subsidiary, not an associate.", 2: "Consolidation adds a subsidiary's items line by line; segment information can explain its different activities." },
+      wrong: { 0: "IFRS 10 has no exclusion for dissimilar activities.", 1: "Vervane controls Wolteth, so it is a subsidiary, not an associate.", 2: "Consolidation adds a subsidiary's items line by line; segment information can explain its different activities." },
       why: "All subsidiaries are consolidated. Users learn about different activities from disclosures such as segment information, not from leaving a subsidiary out.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4c-06", o: "a4c", type: "mc", marks: 2, diff: 2,
@@ -637,16 +637,16 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: without a subsidiary there is nothing to consolidate, but IAS 28 still applies to the associate.", 1: "Statement 1 is also correct: the exemption covers only the group statements.", 3: "Both statements are correct." },
       why: "The exemption removes only the duty to consolidate; the company still reports for itself. An investor with an associate but no subsidiary is not a parent, yet must equity account the associate.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4c-07", o: "a4c", type: "mc", marks: 2, diff: 2,
-      stem: "Yelland Co is a wholly owned subsidiary of Zorba Co and the parent of Ansty Co. Nothing about Yelland is traded or being listed. Zorba publishes consolidated statements, but under local rules rather than IFRS. Is Yelland exempt from preparing IFRS consolidated statements?",
-      options: ["Yes, as it is wholly owned", "Yes, as nothing about it is traded", "No, as an intermediate parent can never be exempt", "No, as Zorba's statements do not comply with IFRS"],
+      stem: "Yeskis Co is a wholly owned subsidiary of Zordis Co and the parent of Ardira Co. Nothing about Yeskis is traded or being listed. Zordis publishes consolidated statements, but under local rules rather than IFRS. Is Yeskis exempt from preparing IFRS consolidated statements?",
+      options: ["Yes, as it is wholly owned", "Yes, as nothing about it is traded", "No, as an intermediate parent can never be exempt", "No, as Zordis's statements do not comply with IFRS"],
       answer: 3,
       wrong: { 0: "Being wholly owned is one condition, not all of them.", 1: "Not being traded is one condition; a parent must also publish IFRS group statements.", 2: "Intermediate parents are exactly the ones the exemption is for, when all conditions hold." },
-      why: "The exemption needs a parent above Yelland to publish consolidated statements that comply with IFRS and are available for public use. Zorba's local-rules statements do not meet that condition.",
-      rev: []
+      why: "The exemption needs a parent above Yeskis to publish consolidated statements that comply with IFRS and are available for public use. Zordis's local-rules statements do not meet that condition.",
+      rev: ['solve', 'fact']
     },
     {
       id: "a4c-08", o: "a4c", type: "mr", marks: 2, diff: 2,
@@ -655,7 +655,7 @@
       answer: [0, 1],
       wrong: { 2: "Consolidating, not excluding, brings the subsidiary's revenue into the group figures.", 3: "Excluding a subsidiary gives a less complete view, not a fuller one.", 4: "IFRS 10 requires all subsidiaries to be consolidated." },
       why: "Leaving a subsidiary out would hide its debts and lower apparent gearing: off balance sheet finance. That is why IFRS 10 allows no such exclusion.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4c-09", o: "a4c", type: "match", marks: 2, diff: 2,
@@ -664,7 +664,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Only loss of control ends consolidation, so restrictions and plans to sell do not exclude a subsidiary. The exemption conditions are cumulative, so a parent with listed shares can never use it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4c-10", o: "a4c", type: "mc", marks: 2, diff: 1,
@@ -673,16 +673,16 @@
       answer: 2,
       wrong: { 0: "A decision to sell leads to IFRS 5 presentation; consolidation continues until the sale.", 1: "Poor results do not affect whether the parent controls it.", 3: "Different activities never excuse consolidation." },
       why: "Consolidation follows control: a subsidiary is included from the date control is obtained to the date control is lost.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4c-11", o: "a4c", type: "mc", marks: 2, diff: 3,
-      stem: "Bricket Co is 90% owned by Cawdor Co, which publishes IFRS consolidated statements. Bricket owns 100% of Dinsdale Co. Bricket is preparing to issue shares on a public stock exchange next year and has filed its statements with the securities regulator. Is Bricket exempt from preparing consolidated statements?",
-      options: ["No, as it is filing its statements to issue shares publicly", "Yes, as Cawdor publishes IFRS group statements", "Yes, until its shares are actually traded", "No, as it owns 100% of Dinsdale"],
+      stem: "Bomban Co is 90% owned by Conketh Co, which publishes IFRS consolidated statements. Bomban owns 100% of Derdano Co. Bomban is preparing to issue shares on a public stock exchange next year and has filed its statements with the securities regulator. Is Bomban exempt from preparing consolidated statements?",
+      options: ["No, as it is filing its statements to issue shares publicly", "Yes, as Conketh publishes IFRS group statements", "Yes, until its shares are actually traded", "No, as it owns 100% of Derdano"],
       answer: 0,
-      wrong: { 1: "Cawdor's statements meet one condition, but Bricket fails another.", 2: "The exemption is lost once the entity files to issue instruments in a public market, before trading starts.", 3: "How much of Dinsdale it owns does not affect whether Bricket itself is exempt." },
+      wrong: { 1: "Conketh's statements meet one condition, but Bomban fails another.", 2: "The exemption is lost once the entity files to issue instruments in a public market, before trading starts.", 3: "How much of Derdano it owns does not affect whether Bomban itself is exempt." },
       why: "An entity filing, or in the process of filing, its statements with a regulator to issue instruments in a public market cannot use the exemption, whatever its parent publishes.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4c-12", o: "a4c", type: "mc", marks: 2, diff: 1,
@@ -691,25 +691,25 @@
       answer: 1,
       wrong: { 0: "Consolidated statements add the subsidiary line by line.", 2: "Interim statements cover part of a year, whatever the method.", 3: "Combined statements are not the term for a parent's own statements." },
       why: "A parent's separate financial statements show its investments in subsidiaries at cost, or as financial assets, alongside its own items.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4c-13", o: "a4c", type: "mc", marks: 2, diff: 2,
-      stem: "Which of the following does NOT affect whether Eskdale Co, an intermediate parent, may claim the exemption from preparing consolidated statements?",
+      stem: "Which of the following does NOT affect whether Eskis Co, an intermediate parent, may claim the exemption from preparing consolidated statements?",
       options: ["Whether its other owners have been told and object", "Whether its debt is traded in a public market", "Whether its subsidiaries are profitable", "Whether a parent above it publishes IFRS group statements"],
       answer: 2,
       wrong: { 0: "This is one of the conditions for a partly owned intermediate parent.", 1: "Publicly traded debt removes the exemption.", 3: "A higher parent's public IFRS group statements is one of the conditions." },
       why: "The exemption depends on the parent's ownership, its access to public markets and a higher parent's statements, never on how its subsidiaries perform.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4c-14", o: "a4c", type: "mc", marks: 2, diff: 3,
-      stem: "Farleigh Co is the ultimate parent of a group. Its shares are not listed, and all its owners agree that it need not consolidate. Must Farleigh present consolidated financial statements under IFRS 10?",
+      stem: "Fildane Co is the ultimate parent of a group. Its shares are not listed, and all its owners agree that it need not consolidate. Must Fildane present consolidated financial statements under IFRS 10?",
       options: ["No, as its owners agree", "No, as its shares are not listed", "Yes, but only if its shares are later listed", "Yes, as no parent above it publishes group statements"],
       answer: 3,
       wrong: { 0: "Owners' agreement is only one condition, and it applies to a parent that is itself a subsidiary.", 1: "Being unlisted is one condition; another fails.", 2: "Listing is not what triggers the duty: an unlisted ultimate parent must consolidate too." },
       why: "The exemption needs a parent above the entity to publish IFRS consolidated statements. An ultimate parent has none, so it must consolidate.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4d-01", o: "a4d", type: "mc", marks: 2, diff: 1,
@@ -718,46 +718,46 @@
       answer: 1,
       wrong: { 0: "Tax is assessed on each company; the reason is about the group statements making sense.", 2: "A subsidiary may keep its own policies in its own statements; adjustments are made on consolidation.", 3: "Auditors can audit any year end; the issue is comparability of the figures added." },
       why: "Consolidation adds figures line by line, so they must relate to the same period and be measured in the same way for the totals to mean anything.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4d-02", o: "a4d", type: "mc", marks: 2, diff: 2,
-      stem: "Gorton Co's subsidiary Hatton Co has a year end that differs from Gorton's. Under IFRS 10, what should normally happen?",
-      options: ["Hatton prepares extra statements to Gorton's reporting date", "Hatton's latest statements are used as they are", "Hatton changes its year end to match Gorton's", "Hatton is left out until the year ends agree"],
+      stem: "Galvorn Co's subsidiary Hirtix Co has a year end that differs from Galvorn's. Under IFRS 10, what should normally happen?",
+      options: ["Hirtix prepares extra statements to Galvorn's reporting date", "Hirtix's latest statements are used as they are", "Hirtix changes its year end to match Galvorn's", "Hirtix is left out until the year ends agree"],
       answer: 0,
       wrong: { 1: "Latest statements may be used only if extra ones are impracticable, and then they are adjusted.", 2: "IFRS 10 does not require a subsidiary to change its own year end.", 3: "A subsidiary is never left out because of its year end." },
       why: "For consolidation a subsidiary with another year end prepares additional financial information to the parent's reporting date, unless that is impracticable.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4d-03", o: "a4d", type: "num", marks: 2, diff: 2,
-      stem: "Islip Co measures all property, plant and equipment under the cost model. Its subsidiary Jarvis Co uses the revaluation model for its land, which cost $600,000 and is carried at $900,000. Islip's property, plant and equipment is $2,000,000 and Jarvis's is $1,500,000, including the land. The land was bought by Jarvis after it joined the group. What is property, plant and equipment in the consolidated statement of financial position? Give your answer to the nearest $.",
+      stem: "Intor Co measures all property, plant and equipment under the cost model. Its subsidiary Jormane Co uses the revaluation model for its land, which cost $600,000 and is carried at $900,000. Intor's property, plant and equipment is $2,000,000 and Jormane's is $1,500,000, including the land. The land was bought by Jormane after it joined the group. What is property, plant and equipment in the consolidated statement of financial position? Give your answer to the nearest $.",
       answer: { value: 3200000, dp: 0, unit: "$" },
       steps: [
-        "Group policy is the cost model, so Jarvis's land is brought back to cost on consolidation.",
+        "Group policy is the cost model, so Jormane's land is brought back to cost on consolidation.",
         "Adjustment = $900,000 − $600,000 = $300,000 decrease.",
         "Consolidated property, plant and equipment = $2,000,000 + $1,500,000 − $300,000 = $3,200,000."
       ],
-      why: "Group statements apply uniform accounting policies, so the revaluation in Jarvis's books is reversed on consolidation; Jarvis's own statements are not changed.",
-      rev: []
+      why: "Group statements apply uniform accounting policies, so the revaluation in Jormane's books is reversed on consolidation; Jormane's own statements are not changed.",
+      rev: ['solve', 'fact']
     },
     {
       id: "a4d-04", o: "a4d", type: "match", marks: 2, diff: 2,
-      stem: "Kemble Co's year ends on 31 December. Extra statements to that date are impracticable for each subsidiary below. May each subsidiary's own latest statements be used, adjusted for significant transactions since?",
-      rows: ["Lacey Co: year ends 31 October", "Moreton Co: year ends 31 August", "Nayland Co: year ends 30 September", "Orwell Co: year ends 31 July"],
+      stem: "Kordeth Co's year ends on 31 December. Extra statements to that date are impracticable for each subsidiary below. May each subsidiary's own latest statements be used, adjusted for significant transactions since?",
+      rows: ["Listix Co: year ends 31 October", "Mevrick Co: year ends 31 August", "Nonkel Co: year ends 30 September", "Ostrin Co: year ends 31 July"],
       cols: ["Yes", "No"],
       answer: [0, 1, 0, 1],
       why: "The gap between the subsidiary's and the parent's reporting dates may be no more than three months: two months and three months are allowed, four and five months are not.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4d-05", o: "a4d", type: "mc", marks: 2, diff: 2,
-      stem: "Paxton Co values inventory on a first in, first out basis. Its subsidiary Quinby Co uses weighted average cost: its closing inventory is $340,000, or $365,000 on a first in, first out basis. Paxton's inventory is $500,000. What is inventory in the consolidated statement of financial position?",
+      stem: "Pelvaro Co values inventory on a first in, first out basis. Its subsidiary Quindor Co uses weighted average cost: its closing inventory is $340,000, or $365,000 on a first in, first out basis. Pelvaro's inventory is $500,000. What is inventory in the consolidated statement of financial position?",
       options: ["$840,000", "$815,000", "$890,000", "$865,000"],
       answer: 3,
-      wrong: { 0: "This adds the figures as reported, without bringing Quinby to the group policy.", 1: "This makes the $25,000 adjustment the wrong way, reducing inventory.", 2: "This adds the $25,000 adjustment on top of Quinby's first in, first out figure, counting it twice." },
-      why: "Quinby's inventory is restated to the group's cost formula: $500,000 + $365,000 = $865,000.",
-      rev: []
+      wrong: { 0: "This adds the figures as reported, without bringing Quindor to the group policy.", 1: "This makes the $25,000 adjustment the wrong way, reducing inventory.", 2: "This adds the $25,000 adjustment on top of Quindor's first in, first out figure, counting it twice." },
+      why: "Quindor's inventory is restated to the group's cost formula: $500,000 + $365,000 = $865,000.",
+      rev: ['solve', 'fact']
     },
     {
       id: "a4d-06", o: "a4d", type: "mc", marks: 2, diff: 1,
@@ -766,7 +766,7 @@
       answer: 2,
       wrong: { 0: "The subsidiary may keep its own policy in its own statements.", 1: "The adjustment is required, not a matter of disclosure.", 3: "The parent's own statements do not include the subsidiary's items." },
       why: "IFRS 10 requires uniform policies in the consolidated statements, so adjustments are made to the subsidiary's figures when they are consolidated.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4d-07", o: "a4d", type: "mr", marks: 2, diff: 2,
@@ -775,28 +775,28 @@
       answer: [0, 2],
       wrong: { 1: "Useful lives are estimates that depend on how each asset is used, not a policy to make uniform.", 3: "The allowance is an estimate reflecting the subsidiary's own customers, not a different policy.", 4: "Different products are a matter of business, not accounting policy." },
       why: "The choice between the cost and the fair value or revaluation model is an accounting policy, so the group applies one model to like assets. Estimates such as useful lives and allowances reflect each company's facts.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4d-08", o: "a4d", type: "num", marks: 2, diff: 2,
-      stem: "Rendall Co uses the revaluation model for its buildings. Its subsidiary Stowell Co uses the cost model: a building it built after joining the group is carried at $700,000 and has a fair value of $950,000. Property, plant and equipment is $3,100,000 in Rendall's statements and $1,400,000 in Stowell's, including that building. All of Rendall's buildings are at fair value. What is property, plant and equipment in the consolidated statement of financial position? Give your answer to the nearest $.",
+      stem: "Rardan Co uses the revaluation model for its buildings. Its subsidiary Santira Co uses the cost model: a building it built after joining the group is carried at $700,000 and has a fair value of $950,000. Property, plant and equipment is $3,100,000 in Rardan's statements and $1,400,000 in Santira's, including that building. All of Rardan's buildings are at fair value. What is property, plant and equipment in the consolidated statement of financial position? Give your answer to the nearest $.",
       answer: { value: 4750000, dp: 0, unit: "$" },
       steps: [
-        "Group policy is the revaluation model, so Stowell's building is brought to fair value.",
+        "Group policy is the revaluation model, so Santira's building is brought to fair value.",
         "Adjustment = $950,000 − $700,000 = $250,000 increase.",
         "Consolidated property, plant and equipment = $3,100,000 + $1,400,000 + $250,000 = $4,750,000."
       ],
-      why: "A class of assets is measured on one model across the group, so Stowell's building is revalued on consolidation, with the gain going to the revaluation surplus.",
-      rev: []
+      why: "A class of assets is measured on one model across the group, so Santira's building is revalued on consolidation, with the gain going to the revaluation surplus.",
+      rev: ['solve', 'fact']
     },
     {
       id: "a4d-09", o: "a4d", type: "mc", marks: 2, diff: 3,
-      stem: "Thurlow Co's year ends on 31 December. Its subsidiary Upwey Co's year ends on 30 November, and extra statements are impracticable. On 15 December Upwey repaid a bank loan of $200,000. How is the repayment treated in the consolidated statements?",
-      options: ["It is ignored, as it falls after Upwey's year end", "It is adjusted for, as a significant transaction in the gap", "It is disclosed only, as an event after the reporting period", "It is adjusted for in Upwey's own statements to 30 November"],
+      stem: "Terdent Co's year ends on 31 December. Its subsidiary Uskan Co's year ends on 30 November, and extra statements are impracticable. On 15 December Uskan repaid a bank loan of $200,000. How is the repayment treated in the consolidated statements?",
+      options: ["It is ignored, as it falls after Uskan's year end", "It is adjusted for, as a significant transaction in the gap", "It is disclosed only, as an event after the reporting period", "It is adjusted for in Uskan's own statements to 30 November"],
       answer: 1,
-      wrong: { 0: "When different dates are used, significant transactions in the gap must be adjusted for.", 2: "For the group, 15 December falls within the reporting period, so it is not an event after it.", 3: "Upwey's own statements to 30 November are correct as they stand; the adjustment is made on consolidation." },
+      wrong: { 0: "When different dates are used, significant transactions in the gap must be adjusted for.", 2: "For the group, 15 December falls within the reporting period, so it is not an event after it.", 3: "Uskan's own statements to 30 November are correct as they stand; the adjustment is made on consolidation." },
       why: "When a subsidiary's latest statements are used, they are adjusted for the effects of significant transactions or events between its reporting date and the parent's.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4d-10", o: "a4d", type: "match", marks: 2, diff: 2,
@@ -805,7 +805,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 1, 0],
       why: "IFRS 10 keeps the length of periods and any gap consistent, limits the gap to three months, and requires uniform policies in the group statements, adjusting on consolidation rather than in the subsidiary's own books.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4d-11", o: "a4d", type: "mc", marks: 2, diff: 2,
@@ -814,16 +814,16 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: four months is beyond the three-month limit.", 2: "Statement 1 is wrong: the gap may be at most three months.", 3: "Statement 2 is correct: the latest figures are adjusted for significant transactions." },
       why: "A subsidiary's own latest statements may be used only where the gap is three months or less, and then adjusted for significant transactions or events in between.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4d-12", o: "a4d", type: "mc", marks: 2, diff: 3,
-      stem: "Vellow Co measures investment property under the fair value model. Its subsidiary Wardour Co uses the cost model: its investment property, bought after it joined the group, is carried at $1,560,000 and has a fair value of $1,820,000. Vellow's investment property is valued at $3,400,000. What is investment property in the consolidated statement of financial position?",
+      stem: "Vartura Co measures investment property under the fair value model. Its subsidiary Wonkira Co uses the cost model: its investment property, bought after it joined the group, is carried at $1,560,000 and has a fair value of $1,820,000. Vartura's investment property is valued at $3,400,000. What is investment property in the consolidated statement of financial position?",
       options: ["$4,960,000", "$5,220,000", "$5,480,000", "$3,660,000"],
       answer: 1,
-      wrong: { 0: "This adds Wardour's cost model figure without bringing it to the group's fair value model.", 2: "This adds the $260,000 uplift on top of Wardour's fair value, counting it twice.", 3: "This adds only the $260,000 uplift to Vellow's figure and leaves out Wardour's property." },
-      why: "On consolidation Wardour's property is measured on the group's fair value model: $3,400,000 + $1,820,000 = $5,220,000.",
-      rev: []
+      wrong: { 0: "This adds Wonkira's cost model figure without bringing it to the group's fair value model.", 2: "This adds the $260,000 uplift on top of Wonkira's fair value, counting it twice.", 3: "This adds only the $260,000 uplift to Vartura's figure and leaves out Wonkira's property." },
+      why: "On consolidation Wonkira's property is measured on the group's fair value model: $3,400,000 + $1,820,000 = $5,220,000.",
+      rev: ['solve', 'fact']
     },
     {
       id: "a4d-13", o: "a4d", type: "mc", marks: 2, diff: 2,
@@ -832,7 +832,7 @@
       answer: 3,
       wrong: { 0: "Extra statements to the parent's date are the normal approach.", 1: "A gap of two months is within the limit, with adjustments.", 2: "A gap of exactly three months is within the limit, with adjustments." },
       why: "IFRS 10 allows a subsidiary's own latest statements only where the gap is at most three months and significant transactions are adjusted for; six months unadjusted fails on both counts.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4d-14", o: "a4d", type: "mc", marks: 2, diff: 1,
@@ -841,7 +841,7 @@
       answer: 3,
       wrong: { 0: "Adding figures measured on different policies gives a meaningless total.", 1: "Mixed policies would make the totals incomparable.", 2: "Policies are chosen for faithful representation, not to maximise profit." },
       why: "Consolidated statements are prepared using uniform accounting policies for like transactions and events in similar circumstances.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4e-01", o: "a4e", type: "mc", marks: 2, diff: 1,
@@ -850,7 +850,7 @@
       answer: 1,
       wrong: { 0: "Whether the invoice is paid does not matter; a sale to an outsider on credit is still revenue.", 2: "The price is irrelevant: even at market price, a sale within the group is not group revenue.", 3: "No part of the sale is with an outsider, so all of it is removed." },
       why: "Group statements treat the companies as one entity. Moving goods between its parts earns nothing until they are sold outside the group.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4e-02", o: "a4e", type: "mr", marks: 2, diff: 1,
@@ -859,16 +859,16 @@
       answer: [0, 1],
       wrong: { 2: "Share capital is the parent's alone and is not affected by trading within the group.", 3: "Intra-group trading does not change what the land is worth.", 4: "Trading within the group does not change the parent's shares in issue." },
       why: "Intra-group sales appear as revenue in one company and as cost in another, and intra-group balances as a receivable and a payable. Left in, both sides are overstated.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4e-03", o: "a4e", type: "mc", marks: 2, diff: 2,
-      stem: "Pyrford Co owns 70% of Ripley Co. Revenue for the year was $1,500,000 for Pyrford and $700,000 for Ripley. During the year Ripley sold goods to Pyrford for $90,000. What is consolidated revenue?",
+      stem: "Poltira Co owns 70% of Ranteth Co. Revenue for the year was $1,500,000 for Poltira and $700,000 for Ranteth. During the year Ranteth sold goods to Poltira for $90,000. What is consolidated revenue?",
       options: ["$2,200,000", "$2,020,000", "$2,137,000", "$2,110,000"],
       answer: 3,
       wrong: { 0: "This leaves in the $90,000 of intra-group sales.", 1: "This removes the $90,000 twice.", 2: "This removes only 70% of the intra-group sales; they are removed in full." },
       why: "Consolidated revenue = $1,500,000 + $700,000 − $90,000 = $2,110,000. Eliminations are made in full, whatever the non-controlling interest.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4e-04", o: "a4e", type: "mc", marks: 2, diff: 2,
@@ -877,20 +877,20 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: unrealised profit depends on whether the goods are still held, not on payment.", 2: "Statement 2 is wrong: payment has nothing to do with whether the profit is realised.", 3: "Statement 1 is correct: all the subsidiary's figures were added, so the intra-group part is removed in full." },
       why: "All of a subsidiary's balances are consolidated, so the whole intra-group balance is cancelled. Profit is unrealised while the goods are still held inside the group, paid for or not.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4e-05", o: "a4e", type: "num", marks: 2, diff: 3,
-      stem: "At the year end Sherston Co's receivables of $260,000 include $30,000 due from its subsidiary Tetbury Co. Tetbury's payables include only $22,000 due to Sherston, because Tetbury sent Sherston $8,000 of cash on the last day of the year, received after it. Tetbury's receivables are $140,000. What are consolidated receivables? Give your answer to the nearest $.",
+      stem: "At the year end Sermis Co's receivables of $260,000 include $30,000 due from its subsidiary Telten Co. Telten's payables include only $22,000 due to Sermis, because Telten sent Sermis $8,000 of cash on the last day of the year, received after it. Telten's receivables are $140,000. What are consolidated receivables? Give your answer to the nearest $.",
       answer: { value: 370000, dp: 0, unit: "$" },
       steps: [
-        "Record the $8,000 cash in transit: Sherston's receivable from Tetbury falls to $22,000, matching Tetbury's payable.",
-        "Sherston's receivables after the cash in transit = $260,000 − $8,000 = $252,000.",
+        "Record the $8,000 cash in transit: debit cash $8,000, credit Sermis's receivable from Telten, which falls to $22,000 and matches Telten's payable.",
+        "Sermis's receivables after the cash in transit = $260,000 − $8,000 = $252,000; group cash rises by $8,000.",
         "Cancel the $22,000 intra-group balance: $252,000 − $22,000 = $230,000.",
         "Consolidated receivables = $230,000 + $140,000 = $370,000."
       ],
       why: "Cash in transit is recorded first so the intra-group balances agree, then the matching receivable and payable are cancelled. The $8,000 becomes group cash.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4e-06", o: "a4e", type: "match", marks: 2, diff: 2,
@@ -899,37 +899,37 @@
       cols: ["Removed", "Not removed"],
       answer: [0, 1, 0, 1],
       why: "Items between group companies cancel out. Amounts owed to, or paid to, people outside the group, including the non-controlling shareholders, are real transactions of the group.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4e-07", o: "a4e", type: "mc", marks: 2, diff: 2,
-      stem: "Upton Co owns 75% of Vange Co. During the year Upton sold goods to Vange at a mark-up of 25% on cost. At the year end Vange still holds $40,000 of these goods, at their transfer price. What unrealised profit is removed on consolidation?",
+      stem: "Unteth Co owns 75% of Velvan Co. During the year Unteth sold goods to Velvan at a mark-up of 25% on cost. At the year end Velvan still holds $40,000 of these goods, at their transfer price. What unrealised profit is removed on consolidation?",
       options: ["$6,000", "$10,000", "$8,000", "$40,000"],
       answer: 2,
-      wrong: { 0: "This removes only Upton's 75% share; unrealised profit on sales within the group is removed in full.", 1: "This takes 25% of the transfer price, treating the mark-up on cost as a margin on sales.", 3: "This is the transfer price of the goods, not the profit in it." },
+      wrong: { 0: "This removes only Unteth's 75% share; unrealised profit on sales within the group is removed in full.", 1: "This takes 25% of the transfer price, treating the mark-up on cost as a margin on sales.", 3: "This is the transfer price of the goods, not the profit in it." },
       why: "Unrealised profit = $40,000 x 25/125 = $8,000, removed in full from inventory and from the seller's profit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4e-08", o: "a4e", type: "num", marks: 2, diff: 2,
-      stem: "Wraxall Co lent its wholly owned subsidiary Yeadon Co $500,000 at 6% a year for the whole year. Finance costs for the year are $40,000 in Wraxall's statements and $55,000 in Yeadon's, which include the interest on the loan from Wraxall. What are consolidated finance costs? Give your answer to the nearest $.",
+      stem: "Waldent Co lent its wholly owned subsidiary Yinkon Co $500,000 at 6% a year for the whole year. Finance costs for the year are $40,000 in Waldent's statements and $55,000 in Yinkon's, which include the interest on the loan from Waldent. What are consolidated finance costs? Give your answer to the nearest $.",
       answer: { value: 65000, dp: 0, unit: "$" },
       steps: [
         "Intra-group interest = $500,000 x 6% = $30,000.",
         "Total finance costs = $40,000 + $55,000 = $95,000.",
         "Remove the intra-group interest: $95,000 − $30,000 = $65,000."
       ],
-      why: "The group cannot pay interest to itself: the $30,000 is removed from Yeadon's finance costs and from Wraxall's finance income.",
-      rev: []
+      why: "The group cannot pay interest to itself: the $30,000 is removed from Yinkon's finance costs and from Waldent's finance income.",
+      rev: ['solve', 'fact']
     },
     {
       id: "a4e-09", o: "a4e", type: "mc", marks: 2, diff: 2,
-      stem: "Alverston Co owns 80% of Bisley Co. Alverston's investment income of $95,000 includes its share of a $100,000 dividend paid by Bisley; the rest is interest from a bank. What is investment income in the consolidated statement of profit or loss?",
+      stem: "Albari Co owns 80% of Boltett Co. Albari's investment income of $95,000 includes its share of a $100,000 dividend paid by Boltett; the rest is interest from a bank. What is investment income in the consolidated statement of profit or loss?",
       options: ["$15,000", "$95,000", "$35,000", "Nil"],
       answer: 0,
-      wrong: { 1: "This leaves in the $80,000 dividend from Bisley, a transfer within the group.", 2: "This removes only the non-controlling interest's $20,000 instead of Alverston's $80,000.", 3: "The $15,000 of bank interest comes from outside the group and stays." },
-      why: "Alverston's share of the dividend, 80% x $100,000 = $80,000, is cash moving within the group, so it is removed: $95,000 − $80,000 = $15,000.",
-      rev: []
+      wrong: { 1: "This leaves in the $80,000 dividend from Boltett, a transfer within the group.", 2: "This removes only the non-controlling interest's $20,000 instead of Albari's $80,000.", 3: "The $15,000 of bank interest comes from outside the group and stays." },
+      why: "Albari's share of the dividend, 80% x $100,000 = $80,000, is cash moving within the group, so it is removed: $95,000 − $80,000 = $15,000.",
+      rev: ['solve', 'fact']
     },
     {
       id: "a4e-10", o: "a4e", type: "mc", marks: 2, diff: 1,
@@ -938,7 +938,7 @@
       answer: 2,
       wrong: { 0: "The group realises the profit only when the goods are sold to an outsider.", 1: "Deferred describes income received in advance, not profit within the group.", 3: "Contingent describes something that depends on a future event." },
       why: "From the group's view nothing has been sold until the goods leave it, so the profit on goods still held is unrealised and removed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4e-11", o: "a4e", type: "mc", marks: 2, diff: 2,
@@ -947,16 +947,16 @@
       answer: 1,
       wrong: { 0: "A charge between two group companies is income in one and an expense in the other, so it cancels.", 2: "A balance between group companies cancels against the matching payable.", 3: "Profit on an asset sold within the group is unrealised and removed." },
       why: "An associate is outside the group, so sales to it are real group revenue. Only the investor's share of any unrealised profit on them is removed, under the equity method.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4e-12", o: "a4e", type: "mr", marks: 2, diff: 3,
-      stem: "Caddon Co sent goods costing it $12,000 to its subsidiary Dorney Co on 30 December. Dorney received them on 4 January, after the year end, and has not recorded them. Which TWO adjustments are made before the intra-group balances are cancelled?",
-      options: ["Add the goods in transit to group inventory", "Increase Dorney's payable to Caddon", "Remove the goods from Caddon's revenue", "Decrease Caddon's receivable from Dorney", "Add the goods to Caddon's own inventory"],
+      stem: "Cinteth Co sent goods costing it $12,000 to its subsidiary Delbis Co on 30 December. Delbis received them on 4 January, after the year end, and has not recorded them. Which TWO adjustments are made before the intra-group balances are cancelled?",
+      options: ["Add the goods in transit to group inventory", "Increase Delbis's payable to Cinteth", "Remove the goods from Cinteth's revenue", "Decrease Cinteth's receivable from Delbis", "Add the goods to Cinteth's own inventory"],
       answer: [0, 1],
-      wrong: { 2: "Revenue is dealt with by removing all intra-group sales, not by adjusting for goods in transit.", 3: "Caddon's receivable is right; it is Dorney's records that are behind.", 4: "Caddon no longer holds the goods; they are on their way to Dorney." },
-      why: "Goods in transit are recorded as if received: group inventory goes up and Dorney's payable rises to match Caddon's receivable, so the two balances then cancel.",
-      rev: []
+      wrong: { 2: "Revenue is dealt with by removing all intra-group sales, not by adjusting for goods in transit.", 3: "Cinteth's receivable is right; it is Delbis's records that are behind.", 4: "Cinteth no longer holds the goods; they are on their way to Delbis." },
+      why: "Goods in transit are recorded as if received: group inventory goes up and Delbis's payable rises to match Cinteth's receivable, so the two balances then cancel.",
+      rev: ['solve', 'fact']
     },
     {
       id: "a4e-13", o: "a4e", type: "match", marks: 2, diff: 2,
@@ -965,16 +965,16 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Intra-group sales leave both revenue and costs. A dividend within the group is not income of the group. Unrealised profit is removed whichever company sold. An associate is outside the group, so its balances stay.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4e-14", o: "a4e", type: "mc", marks: 2, diff: 3,
-      stem: "Eldon Co sold goods to its subsidiary Frome Co at a gross margin of 30% on the selling price. At the year end Frome held $50,000 of these goods, at their transfer price. Inventory is $310,000 in Eldon's statements and $190,000 in Frome's. What is consolidated inventory?",
+      stem: "Endira Co sold goods to its subsidiary Fendrel Co at a gross margin of 30% on the selling price. At the year end Fendrel held $50,000 of these goods, at their transfer price. Inventory is $310,000 in Endira's statements and $190,000 in Fendrel's. What is consolidated inventory?",
       options: ["$488,462", "$450,000", "$485,000", "$500,000"],
       answer: 2,
       wrong: { 0: "This treats the 30% as a mark-up on cost: $50,000 x 30/130 = $11,538.", 1: "This removes the whole $50,000 of goods, not the profit in them.", 3: "This adds the two inventories without removing the unrealised profit." },
       why: "Unrealised profit = $50,000 x 30% = $15,000. Inventory = $310,000 + $190,000 − $15,000 = $485,000, so the goods are carried at their cost to the group.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4f-01", o: "a4f", type: "mc", marks: 2, diff: 1,
@@ -983,11 +983,11 @@
       answer: 0,
       wrong: { 1: "Fair value may be lower than carrying amount; the reason is measurement, not a higher figure.", 2: "The subsidiary's own books may stay at carrying amounts; the fair values are used on consolidation.", 3: "Goodwill is still calculated; fair values make it a true residual." },
       why: "On acquisition the group pays for the subsidiary's assets and liabilities as they are then worth. Using fair value records their cost to the group and leaves goodwill as only what is left over.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4f-02", o: "a4f", type: "num", marks: 2, diff: 2,
-      stem: "Gilmore Co bought 1,800,000 of the 2,400,000 shares of Hanbury Co. For every three Hanbury shares bought, it issued two of its own shares, worth $3.40 each at the acquisition date, and it also paid $1.50 in cash for each Hanbury share bought. What is the consideration for the acquisition? Give your answer to the nearest $.",
+      stem: "Gervix Co bought 1,800,000 of the 2,400,000 shares of Hortura Co. For every three Hortura shares bought, it issued two of its own shares, worth $3.40 each at the acquisition date, and it also paid $1.50 in cash for each Hortura share bought. What is the consideration for the acquisition? Give your answer to the nearest $.",
       answer: { value: 6780000, dp: 0, unit: "$" },
       steps: [
         "Shares issued = 1,800,000 x 2/3 = 1,200,000.",
@@ -996,7 +996,7 @@
         "Consideration = $4,080,000 + $2,700,000 = $6,780,000."
       ],
       why: "Consideration is measured at fair value at the acquisition date: cash at the amount paid and shares issued at their market price, not their nominal value.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4f-03", o: "a4f", type: "mr", marks: 2, diff: 2,
@@ -1005,29 +1005,29 @@
       answer: [0, 1],
       wrong: { 2: "IFRS 3 requires acquisition-related costs such as legal fees to be expensed.", 3: "Share issue costs are deducted from equity, not added to the consideration.", 4: "Valuers' fees are acquisition-related costs and are expensed." },
       why: "Consideration includes shares at market price and contingent consideration at its fair value at acquisition. Costs of making the acquisition are not part of what is given for the subsidiary.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4f-04", o: "a4f", type: "mc", marks: 2, diff: 2,
-      stem: "As part of the consideration for a subsidiary, Inchley Co will pay $2,420,000 in cash two years after the acquisition date. Inchley's cost of capital is 10% a year. At what amount is this deferred consideration measured at the acquisition date?",
+      stem: "As part of the consideration for a subsidiary, Irtar Co will pay $2,420,000 in cash two years after the acquisition date. Irtar's cost of capital is 10% a year. At what amount is this deferred consideration measured at the acquisition date?",
       options: ["$2,200,000", "$2,420,000", "$2,178,000", "$2,000,000"],
       answer: 3,
       wrong: { 0: "This discounts for only one year: $2,420,000 ÷ 1.10.", 1: "This is the amount payable, not its present value.", 2: "This takes 10% off once instead of discounting for two years." },
       why: "Deferred consideration is measured at its present value: $2,420,000 ÷ 1.10² = $2,420,000 ÷ 1.21 = $2,000,000. The discount unwinds as a finance cost afterwards.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4f-05", o: "a4f", type: "match", marks: 2, diff: 2,
-      stem: "When Jedburgh Co acquired Kilsyth Co, were the following included in Kilsyth's identifiable net assets at the acquisition date?",
-      rows: ["A customer list Kilsyth built up itself and never recorded, with a reliable fair value", "A provision for the cost of a reorganisation Jedburgh plans after the acquisition", "A claim against Kilsyth, a present obligation whose outflow is not probable, with a reliable fair value", "Losses Kilsyth is expected to make next year"],
+      stem: "When Jortona Co acquired Kolbar Co, were the following included in Kolbar's identifiable net assets at the acquisition date?",
+      rows: ["A customer list Kolbar built up itself and never recorded, with a reliable fair value", "A provision for the cost of a reorganisation Jortona plans after the acquisition", "A claim against Kolbar, a present obligation whose outflow is not probable, with a reliable fair value", "Losses Kolbar is expected to make next year"],
       cols: ["Included", "Not included"],
       answer: [0, 1, 0, 1],
-      why: "Identifiable intangibles and contingent liabilities that are present obligations with a reliable fair value are recognised, even if Kilsyth never recorded them. Planned reorganisations and future losses are not liabilities at acquisition.",
-      rev: []
+      why: "Identifiable intangibles and contingent liabilities that are present obligations with a reliable fair value are recognised, even if Kolbar never recorded them. Planned reorganisations and future losses are not liabilities at acquisition.",
+      rev: ['solve', 'fact']
     },
     {
       id: "a4f-06", o: "a4f", type: "num", marks: 2, diff: 3,
-      stem: "At the acquisition date Lanark Co's share capital was $500,000 and its retained earnings $1,200,000. Its plant was worth $150,000 more than its carrying amount, and it had an unrecorded brand with a fair value of $80,000. A legal claim, a present obligation not recognised by Lanark, had a fair value of $40,000. The acquirer plans a reorganisation costing $60,000. What is the fair value of Lanark's identifiable net assets at acquisition? Give your answer to the nearest $.",
+      stem: "At the acquisition date Lirtix Co's share capital was $500,000 and its retained earnings $1,200,000. Its plant was worth $150,000 more than its carrying amount, and it had an unrecorded brand with a fair value of $80,000. A legal claim, a present obligation not recognised by Lirtix, had a fair value of $40,000. The acquirer plans a reorganisation costing $60,000. What is the fair value of Lirtix's identifiable net assets at acquisition? Give your answer to the nearest $.",
       answer: { value: 1890000, dp: 0, unit: "$" },
       steps: [
         "Book net assets = $500,000 + $1,200,000 = $1,700,000.",
@@ -1037,7 +1037,7 @@
         "The planned reorganisation is not a liability at acquisition, so it is ignored."
       ],
       why: "IFRS 3 measures the subsidiary's identifiable assets and liabilities at fair value, including unrecorded intangibles and contingent liabilities that are present obligations, but not costs the acquirer only plans.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4f-07", o: "a4f", type: "mc", marks: 2, diff: 1,
@@ -1046,25 +1046,25 @@
       answer: 2,
       wrong: { 0: "Nominal value is recorded in share capital, but the consideration is the full market value.", 1: "Book value per share is not what the shares are worth to the former owners.", 3: "Issue costs are deducted from equity, not used to value the shares." },
       why: "Consideration is measured at fair value, and the fair value of quoted shares is their market price on the acquisition date. The excess over nominal value goes to share premium.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4f-08", o: "a4f", type: "mc", marks: 2, diff: 2,
-      stem: "Melrose Co paid $3,000,000 in cash for 80% of Nairn Co. It also paid $150,000 to lawyers and accountants for work on the purchase. How are these amounts treated?",
+      stem: "Mimbano Co paid $3,000,000 in cash for 80% of Nendent Co. It also paid $150,000 to lawyers and accountants for work on the purchase. How are these amounts treated?",
       options: ["Consideration $3,000,000; $150,000 expensed", "Consideration $3,150,000", "Consideration $3,000,000; $150,000 added to goodwill", "Consideration $2,850,000; $150,000 deducted"],
       answer: 0,
       wrong: { 1: "IFRS 3 does not allow acquisition-related costs to be added to the consideration.", 2: "Professional fees are not goodwill; they are an expense of the period.", 3: "The fees do not reduce what was paid for the shares." },
-      why: "Acquisition-related costs are expensed when incurred. The consideration is the $3,000,000 given to Nairn's former owners.",
-      rev: []
+      why: "Acquisition-related costs are expensed when incurred. The consideration is the $3,000,000 given to Nendent's former owners.",
+      rev: ['solve', 'fact']
     },
     {
       id: "a4f-09", o: "a4f", type: "mc", marks: 2, diff: 3,
-      stem: "Oban Co will pay Peebles Co's former owners a further $500,000 if Peebles' profits exceed a target in two years' time. At the acquisition date the fair value of this obligation is $320,000, and payment is judged less likely than not. At what amount is it included in the consideration?",
+      stem: "Oldane Co will pay Parvesk Co's former owners a further $500,000 if Parvesk's profits exceed a target in two years' time. At the acquisition date the fair value of this obligation is $320,000, and payment is judged less likely than not. At what amount is it included in the consideration?",
       options: ["$500,000", "Nil, as payment is not probable", "$160,000", "$320,000"],
       answer: 3,
       wrong: { 0: "This is the amount payable if the target is met, not its fair value.", 1: "Contingent consideration is included at fair value whether or not payment is probable.", 2: "This halves the fair value for no reason; the fair value already reflects the chance of payment." },
       why: "IFRS 3 includes contingent consideration at its fair value at the acquisition date. That fair value already reflects how likely payment is.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4f-10", o: "a4f", type: "mc", marks: 2, diff: 2,
@@ -1073,16 +1073,16 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: the adjustments are usually made only on consolidation.", 2: "Statement 2 is wrong: the subsidiary's own records need not change.", 3: "Statement 1 is correct: goodwill is the residual, so unrecognised value shifts into it." },
       why: "Goodwill is consideration plus the non-controlling interest, less net assets. Understated net assets would overstate goodwill. Fair value adjustments are made in the consolidation workings.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4f-11", o: "a4f", type: "mc", marks: 2, diff: 3,
-      stem: "When Rothes Co acquired Sanday Co on 1 January, Sanday's plant was worth $240,000 more than its carrying amount, with four years of remaining life. How much higher is the group's carrying amount of this plant than Sanday's own figure at 31 December, the end of the first year?",
+      stem: "When Riltona Co acquired Sevrand Co on 1 January, Sevrand's plant was worth $240,000 more than its carrying amount, with four years of remaining life. How much higher is the group's carrying amount of this plant than Sevrand's own figure at 31 December, the end of the first year?",
       options: ["$240,000", "$180,000", "$60,000", "$120,000"],
       answer: 1,
       wrong: { 0: "This ignores the extra depreciation the group charges on the uplift.", 2: "This is the year's extra depreciation, not the uplift left.", 3: "This charges two years of extra depreciation." },
       why: "The uplift is depreciated in the group statements over the remaining life: $240,000 ÷ 4 = $60,000 a year, leaving $240,000 − $60,000 = $180,000 at the year end.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4f-12", o: "a4f", type: "mr", marks: 2, diff: 2,
@@ -1091,7 +1091,7 @@
       answer: [0, 1],
       wrong: { 2: "Fair values are fixed at the acquisition date, not remeasured at the next year end.", 3: "All of the subsidiary's identifiable assets and liabilities are at fair value, not just the parent's share.", 4: "Identifiable intangibles the subsidiary never recorded are recognised at fair value." },
       why: "IFRS 3 measures net assets at fair value on the acquisition date, for the whole subsidiary. Uplifts on depreciable assets then raise the group's depreciation charge.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4f-13", o: "a4f", type: "mc", marks: 2, diff: 2,
@@ -1100,16 +1100,16 @@
       answer: 2,
       wrong: { 0: "A bought brand is an identifiable intangible asset.", 1: "Rights under a legal contract make an intangible identifiable.", 3: "IFRS 3 recognises such contingent liabilities at fair value, unlike IAS 37." },
       why: "An assembled workforce cannot be separated from the business and gives no legal rights over the staff, so it is not an identifiable asset. Its value is part of goodwill.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4f-14", o: "a4f", type: "mc", marks: 2, diff: 2,
-      stem: "Tarbert Co acquired 75% of Unst Co, paying $2,000,000 in cash now and agreeing to pay $1,331,000 in three years' time. Tarbert's cost of capital is 10% a year. What is the total consideration at the acquisition date?",
+      stem: "Tostari Co acquired 75% of Untent Co, paying $2,000,000 in cash now and agreeing to pay $1,331,000 in three years' time. Tostari's cost of capital is 10% a year. What is the total consideration at the acquisition date?",
       options: ["$3,331,000", "$3,210,000", "$3,000,000", "$3,100,000"],
       answer: 2,
       wrong: { 0: "This includes the deferred amount without discounting it.", 1: "This discounts the deferred amount for only one year: $1,331,000 ÷ 1.10 = $1,210,000.", 3: "This discounts for only two years: $1,331,000 ÷ 1.21 = $1,100,000." },
       why: "Deferred cash is measured at present value: $1,331,000 ÷ 1.10³ = $1,331,000 ÷ 1.331 = $1,000,000. Consideration = $2,000,000 + $1,000,000 = $3,000,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4g-01", o: "a4g", type: "mc", marks: 2, diff: 1,
@@ -1118,28 +1118,28 @@
       answer: 3,
       wrong: { 0: "Control makes a subsidiary, which is consolidated.", 1: "A majority of the votes normally gives control, not just influence.", 2: "Joint ownership is not the test IAS 28 uses." },
       why: "An associate is an entity over which the investor has significant influence: the power to take part in its financial and operating policy decisions without control or joint control.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4g-02", o: "a4g", type: "mr", marks: 2, diff: 2,
-      stem: "Which TWO of the following are evidence that Valdor Co has significant influence over Wenlock Co?",
-      options: ["Valdor has two members on Wenlock's board of eight", "Valdor and Wenlock regularly exchange senior managers", "Valdor buys goods from Wenlock at market prices now and then", "Valdor holds 9% of Wenlock's non-voting preference shares", "Valdor's directors once met Wenlock's chief executive"],
+      stem: "Which TWO of the following are evidence that Vistett Co has significant influence over Wistrel Co?",
+      options: ["Vistett has two members on Wistrel's board of eight", "Vistett and Wistrel regularly exchange senior managers", "Vistett buys goods from Wistrel at market prices now and then", "Vistett holds 9% of Wistrel's non-voting preference shares", "Vistett's directors once met Wistrel's chief executive"],
       answer: [0, 1],
-      wrong: { 2: "Occasional trading at market prices is ordinary business; only material transactions suggest influence.", 3: "Non-voting shares give no say in Wenlock's policies.", 4: "A single meeting gives no part in policy-making." },
+      wrong: { 2: "Occasional trading at market prices is ordinary business; only material transactions suggest influence.", 3: "Non-voting shares give no say in Wistrel's policies.", 4: "A single meeting gives no part in policy-making." },
       why: "IAS 28 gives board representation and an interchange of managerial personnel as signs of significant influence, along with taking part in policy-making, material transactions and essential technical information.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4g-03", o: "a4g", type: "num", marks: 2, diff: 2,
-      stem: "Arden Co bought 25% of the ordinary shares of Bowland Co for $1,200,000, giving it significant influence, when Bowland's retained earnings were $2,000,000. At the reporting date Bowland's retained earnings are $2,640,000. There has been no impairment. What is the investment in associate in Arden's consolidated statement of financial position? Give your answer to the nearest $.",
+      stem: "Astel Co bought 25% of the ordinary shares of Bispon Co for $1,200,000, giving it significant influence, when Bispon's retained earnings were $2,000,000. At the reporting date Bispon's retained earnings are $2,640,000. There has been no impairment. What is the investment in associate in Astel's consolidated statement of financial position? Give your answer to the nearest $.",
       answer: { value: 1360000, dp: 0, unit: "$" },
       steps: [
         "Post-acquisition retained earnings = $2,640,000 − $2,000,000 = $640,000.",
-        "Arden's share = 25% x $640,000 = $160,000.",
+        "Astel's share = 25% x $640,000 = $160,000.",
         "Investment in associate = $1,200,000 + $160,000 = $1,360,000."
       ],
       why: "Under the equity method the investment is cost plus the investor's share of the associate's post-acquisition retained profits, less any impairment.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4g-04", o: "a4g", type: "mc", marks: 2, diff: 2,
@@ -1148,16 +1148,16 @@
       answer: 0,
       wrong: { 1: "The method is the same whether the associate makes profits or losses.", 2: "Audit status has nothing to do with the accounting method.", 3: "The method is chosen to reflect influence, not to raise profit." },
       why: "Consolidation adds assets the parent controls. An investor with only significant influence controls none of them, so it shows one line for its share of the associate's net assets and one for its share of profit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4g-05", o: "a4g", type: "mc", marks: 2, diff: 2,
-      stem: "Corran Co bought 40% of Dunlin Co on 1 April 20X6, gaining significant influence. Dunlin's profit after tax for the year to 31 December 20X6 was $360,000, earned evenly. What is the share of profit of associate in Corran's consolidated statement of profit or loss for the year to 31 December 20X6?",
+      stem: "Cinkan Co bought 40% of Dirvent Co on 1 April 20X6, gaining significant influence. Dirvent's profit after tax for the year to 31 December 20X6 was $360,000, earned evenly. What is the share of profit of associate in Cinkan's consolidated statement of profit or loss for the year to 31 December 20X6?",
       options: ["$144,000", "$36,000", "$108,000", "$270,000"],
       answer: 2,
-      wrong: { 0: "This takes a full year, though Dunlin was an associate for only nine months.", 1: "This takes three months, the period before the acquisition.", 3: "This takes all of Dunlin's profit for nine months, not Corran's 40% share." },
+      wrong: { 0: "This takes a full year, though Dirvent was an associate for only nine months.", 1: "This takes three months, the period before the acquisition.", 3: "This takes all of Dirvent's profit for nine months, not Cinkan's 40% share." },
       why: "Share of profit = 40% x $360,000 x 9/12 = $108,000, as profit earned before 1 April belongs to the previous owners.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4g-06", o: "a4g", type: "match", marks: 2, diff: 2,
@@ -1166,29 +1166,29 @@
       cols: ["True", "False"],
       answer: [1, 1, 0, 1],
       why: "The equity method shows one investment line and one share of profit line. Dividends are already within the share of profit and reduce the investment. An associate is outside the group, so balances with it stay.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4g-07", o: "a4g", type: "mc", marks: 2, diff: 3,
-      stem: "Elmet Co owns 30% of its associate Fawley Co. During the year Elmet sold goods to Fawley at a profit of $70,000. At the year end Fawley still holds goods containing $50,000 of that profit. By how much is the unrealised profit adjustment in Elmet's consolidated statements?",
+      stem: "Estari Co owns 30% of its associate Fenkent Co. During the year Estari sold goods to Fenkent at a profit of $70,000. At the year end Fenkent still holds goods containing $50,000 of that profit. What is the unrealised profit adjustment in Estari's consolidated statements?",
       options: ["$50,000", "$15,000", "$35,000", "$21,000"],
       answer: 1,
-      wrong: { 0: "This removes all of the profit in the goods held; with an associate only the investor's share is removed.", 2: "This removes the other investors' 70% share instead of Elmet's 30%.", 3: "This takes 30% of all $70,000 of profit, though some of the goods have been sold on to outsiders." },
+      wrong: { 0: "This removes all of the profit in the goods held; with an associate only the investor's share is removed.", 2: "This removes the other investors' 70% share instead of Estari's 30%.", 3: "This takes 30% of all $70,000 of profit, though some of the goods have been sold on to outsiders." },
       why: "Only the investor's share of unrealised profit on trading with an associate is removed: 30% x $50,000 = $15,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4g-08", o: "a4g", type: "mc", marks: 2, diff: 1,
-      stem: "Goring Co holds 22% of the voting shares of Hurst Co. Nothing else is known. How is Hurst presumed to be treated?",
+      stem: "Garvona Co holds 22% of the voting shares of Helvon Co. Nothing else is known. How is Helvon presumed to be treated?",
       options: ["As a subsidiary", "As an associate", "As a simple investment", "As part of the parent's own business"],
       answer: 1,
-      wrong: { 0: "22% of the votes does not normally give power to direct Hurst.", 2: "A holding of 20% or more is presumed to give significant influence, unless shown otherwise.", 3: "Hurst is a separate company in which Goring holds shares." },
+      wrong: { 0: "22% of the votes does not normally give power to direct Helvon.", 2: "A holding of 20% or more is presumed to give significant influence, unless shown otherwise.", 3: "Helvon is a separate company in which Garvona holds shares." },
       why: "IAS 28 presumes significant influence where an investor holds 20% or more of the voting power, unless it can clearly be shown otherwise.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4g-09", o: "a4g", type: "num", marks: 2, diff: 3,
-      stem: "On the first day of the year Ickworth Co paid $500,000 for 40% of Jedmont Co, giving it significant influence. For the year Jedmont made a profit after tax of $200,000 and paid dividends of $50,000. There has been no impairment. What is the investment in associate at the year end? Give your answer to the nearest $.",
+      stem: "On the first day of the year Iltov Co paid $500,000 for 40% of Jinkis Co, giving it significant influence. For the year Jinkis made a profit after tax of $200,000 and paid dividends of $50,000. There has been no impairment. What is the investment in associate at the year end? Give your answer to the nearest $.",
       answer: { value: 560000, dp: 0, unit: "$" },
       steps: [
         "Share of profit = 40% x $200,000 = $80,000, added to the investment.",
@@ -1196,7 +1196,7 @@
         "Investment = $500,000 + $80,000 − $20,000 = $560,000."
       ],
       why: "Under the equity method the investment rises by the investor's share of profit and falls by the dividends it receives, which are a return of part of that profit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4g-10", o: "a4g", type: "mc", marks: 2, diff: 2,
@@ -1205,16 +1205,16 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: the 20% presumption can be rebutted if influence is clearly absent.", 2: "Statement 2 is wrong: 25% only raises a presumption.", 3: "Statement 1 is correct: influence decides, and the evidence can outweigh a holding below 20%." },
       why: "The 20% figure is a rebuttable presumption. What counts is whether the investor can take part in policy decisions, shown by board seats, policy-making and similar evidence.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4g-11", o: "a4g", type: "mc", marks: 2, diff: 2,
-      stem: "Kettle Co paid $900,000 for 35% of Linton Co. Since then Linton's retained earnings have grown by $300,000. The investment is now impaired by $45,000. What is the investment in associate?",
+      stem: "Kestrin Co paid $900,000 for 35% of Lestrow Co. Since then Lestrow's retained earnings have grown by $300,000. The investment is now impaired by $45,000. What is the investment in associate?",
       options: ["$1,005,000", "$915,000", "$1,155,000", "$960,000"],
       answer: 3,
-      wrong: { 0: "This leaves out the impairment.", 1: "This deducts the impairment twice.", 2: "This adds all of Linton's post-acquisition growth, not Kettle's 35% share, and still deducts the impairment." },
+      wrong: { 0: "This leaves out the impairment.", 1: "This deducts the impairment twice.", 2: "This adds all of Lestrow's post-acquisition growth, not Kestrin's 35% share, and still deducts the impairment." },
       why: "Investment = cost $900,000 + 35% x $300,000 ($105,000) − impairment $45,000 = $960,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4g-12", o: "a4g", type: "mr", marks: 2, diff: 2,
@@ -1223,7 +1223,7 @@
       answer: [0, 1],
       wrong: { 2: "Dividends received reduce the investment: they are paid out of profits already added.", 3: "An impairment reduces the carrying amount.", 4: "Unrealised profit is deducted, not added." },
       why: "The investment tracks the investor's share of the associate's net assets: profits and other gains such as revaluations add to it; dividends, impairment and unrealised profit reduce it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4g-13", o: "a4g", type: "mc", marks: 2, diff: 2,
@@ -1232,7 +1232,7 @@
       answer: 2,
       wrong: { 0: "The associate's revenue is not added, and equity-accounted results are excluded from the operating category.", 1: "The associate is an investment, not a source of finance for the group.", 3: "The share is already after the associate's tax, so it is not part of the group's tax charge." },
       why: "IFRS 18 places income and expenses from equity-accounted investments in the investing category: one line below operating profit and before profit before financing and income taxes.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4g-14", o: "a4g", type: "mc", marks: 2, diff: 3,
@@ -1241,82 +1241,82 @@
       answer: 2,
       wrong: { 0: "Initial measurement at cost is the starting point of the equity method.", 1: "Adding the share of post-acquisition profits is the core of the method.", 3: "The investor's share of unrealised profit is eliminated." },
       why: "There is no non-controlling interest for an associate: only the investor's share of its net assets and profit is brought in, so nothing belongs to outside owners.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4g-15", o: "a4g", type: "mc", marks: 2, diff: 2,
-      stem: "Morvah Co owns 30% of its associate Nanstallon Co, which made a profit after tax of $420,000 for the year. Nanstallon paid a dividend of $100,000, of which Morvah received its share. Morvah's investment income in its own statements includes that dividend. What income from Nanstallon appears in Morvah's consolidated statement of profit or loss?",
+      stem: "Maldix Co owns 30% of its associate Nambett Co, which made a profit after tax of $420,000 for the year. Nambett paid a dividend of $100,000, of which Maldix received its share. Maldix's investment income in its own statements includes that dividend. What income from Nambett appears in Maldix's consolidated statement of profit or loss?",
       options: ["Share of profit of $126,000 only", "Share of profit of $126,000 and dividend income of $30,000", "Dividend income of $30,000 only", "Share of profit of $96,000 only"],
       answer: 0,
       wrong: { 1: "This counts the dividend twice: it is part of the profit already shared.", 2: "This is the parent's own statements' treatment, not the equity method.", 3: "This deducts the dividend from the share of profit; dividends reduce the investment, not the profit shown." },
       why: "Share of profit = 30% x $420,000 = $126,000. The $30,000 dividend is removed from investment income, as it comes out of profit already counted, and it reduces the investment instead.",
-      rev: []
+      rev: ['solve', 'fact']
     },
   ],
   mtq: [
     {
       id: "mtq-a4-01", area: "a", o: ["a4b", "a4c", "a4d", "a4e"],
-      scenario: "Trevanion Co prepares statements to 31 December 20X7. It is wholly owned by Gwithian Co, which publishes consolidated statements under IFRS for public use. Trevanion's shares are not listed, but its loan notes are traded on a public stock exchange. Trevanion's holdings are shown below. Bellever Co's year ends on 30 September, and preparing extra statements to 31 December is impracticable. Ashdown Co values inventory at weighted average cost, while the group uses first in, first out: Ashdown's closing inventory is $420,000, or $445,000 on a first in, first out basis. During 20X7 Ashdown sold goods to Trevanion for $120,000 at a mark-up of 20% on cost, and Trevanion still holds $36,000 of them at transfer price. Closing inventory is $610,000 for Trevanion and $180,000 for Bellever.",
-      table: { caption: "Trevanion Co's holdings at 31 December 20X7", head: ["Company", "Voting shares held", "Other rights"], rows: [["Ashdown Co", "75%", "None"], ["Bellever Co", "40%", "Appoints 5 of the 9 directors"], ["Carnmore Co", "30%", "2 of the 10 directors"], ["Dozmary Co", "12%", "None"]] },
+      scenario: "Torvis Co prepares statements to 31 December 20X7. It is wholly owned by Gespel Co, which publishes consolidated statements under IFRS for public use. Torvis's shares are not listed, but its loan notes are traded on a public stock exchange. Torvis's holdings are shown below. Barmeth Co's year ends on 30 September, and preparing extra statements to 31 December is impracticable. Askona Co values inventory at weighted average cost, while the group uses first in, first out: Askona's closing inventory is $420,000, or $445,000 on a first in, first out basis. During 20X7 Askona sold goods to Torvis for $120,000 at a mark-up of 20% on cost, and Torvis still holds $36,000 of them at transfer price. Closing inventory is $610,000 for Torvis and $180,000 for Barmeth.",
+      table: { caption: "Torvis Co's holdings at 31 December 20X7", head: ["Company", "Voting shares held", "Other rights"], rows: [["Askona Co", "75%", "None"], ["Barmeth Co", "40%", "Appoints 5 of the 9 directors"], ["Celvel Co", "30%", "2 of the 10 directors"], ["Dorvane Co", "12%", "None"]] },
       items: [
         {
           id: "mtq-a4-01-1", type: "match", marks: 2, diff: 1,
-          stem: "How should each company be treated in Trevanion's consolidated statements?",
-          rows: ["Ashdown Co", "Bellever Co", "Carnmore Co", "Dozmary Co"],
+          stem: "How should each company be treated in Torvis's consolidated statements?",
+          rows: ["Askona Co", "Barmeth Co", "Celvel Co", "Dorvane Co"],
           cols: ["Subsidiary", "Associate", "Simple investment"],
           answer: [0, 0, 1, 2],
           why: "A majority of the votes, or the right to appoint most of the board, gives control. 30% with board seats gives significant influence. 12% with no other rights gives neither.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-a4-01-2", type: "mc", marks: 2, diff: 2,
-          stem: "Is Trevanion exempt from preparing consolidated financial statements?",
-          options: ["Yes, as Gwithian publishes IFRS consolidated statements", "No, as its loan notes are traded in a public market", "Yes, as its shares are not listed and it is wholly owned", "No, as a wholly owned subsidiary can never be exempt"],
+          stem: "Is Torvis exempt from preparing consolidated financial statements?",
+          options: ["Yes, as Gespel publishes IFRS consolidated statements", "No, as its loan notes are traded in a public market", "Yes, as its shares are not listed and it is wholly owned", "No, as a wholly owned subsidiary can never be exempt"],
           answer: 1,
-          wrong: { 0: "Gwithian's statements meet one condition, but every condition must be met.", 2: "Its debt, not just its shares, must be off public markets.", 3: "Wholly owned subsidiaries are exactly those the exemption is for, when all conditions hold." },
-          why: "A parent is exempt only if none of its debt or equity is traded in a public market. Trevanion's traded loan notes remove the exemption, so it must consolidate.",
-          rev: []
+          wrong: { 0: "Gespel's statements meet one condition, but every condition must be met.", 2: "Its debt, not just its shares, must be off public markets.", 3: "Wholly owned subsidiaries are exactly those the exemption is for, when all conditions hold." },
+          why: "A parent is exempt only if none of its debt or equity is traded in a public market. Torvis's traded loan notes remove the exemption, so it must consolidate.",
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-a4-01-3", type: "mc", marks: 2, diff: 2,
-          stem: "How should Bellever's results be brought into the consolidated statements for 20X7?",
-          options: ["Its statements to 30 September 20X7, without any adjustment for later events", "From its statements to 30 September 20X7, adjusted for significant transactions to 31 December", "Bellever is left out until its year end matches Trevanion's", "Bellever must change its own year end to 31 December"],
+          stem: "Barmeth is a subsidiary of Torvis. How should Barmeth's results be brought into the consolidated statements for 20X7?",
+          options: ["Its statements to 30 September 20X7, without any adjustment for later events", "From its statements to 30 September 20X7, adjusted for significant transactions to 31 December", "Barmeth is left out until its year end matches Torvis's", "Barmeth must change its own year end to 31 December"],
           answer: 1,
           wrong: { 0: "Where a different date is used, significant transactions in the gap must be adjusted for.", 2: "A subsidiary is never left out because of a different year end.", 3: "IFRS 10 does not require the subsidiary to change its own year end." },
           why: "Where extra statements are impracticable, the subsidiary's latest statements may be used if the gap is no more than three months, here three, adjusted for significant transactions in between.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-a4-01-4", type: "num", marks: 2, diff: 3,
-          stem: "What is inventory in Trevanion's consolidated statement of financial position at 31 December 20X7? Give your answer to the nearest $.",
+          stem: "Askona and Barmeth are subsidiaries of Torvis; Celvel and Dorvane are not. What is inventory in Torvis's consolidated statement of financial position at 31 December 20X7? Give your answer to the nearest $.",
           answer: { value: 1229000, dp: 0, unit: "$" },
           steps: [
-            "Ashdown's inventory at the group's policy = $445,000.",
-            "Unrealised profit in goods Trevanion holds = $36,000 x 20/120 = $6,000.",
+            "Askona's inventory at the group's policy = $445,000.",
+            "Unrealised profit in goods Torvis holds = $36,000 x 20/120 = $6,000.",
             "Inventory = $610,000 + $445,000 + $180,000 − $6,000 = $1,229,000."
           ],
-          why: "The group applies one cost formula, so Ashdown's inventory is restated, and profit on goods still held within the group is removed in full. Carnmore and Dozmary are not consolidated.",
-          rev: []
+          why: "The group applies one cost formula, so Askona's inventory is restated, and profit on goods still held within the group is removed in full. Celvel and Dorvane are not consolidated.",
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-a4-01-5", type: "mr", marks: 2, diff: 2,
-          stem: "Which TWO of the following are removed on consolidation?",
-          options: ["Ashdown's $120,000 of sales to Trevanion", "Trevanion's $80,000 of sales to Carnmore", "A $50,000 loan from Trevanion to Bellever", "A $10,000 dividend Trevanion received from Dozmary", "Ashdown's trade payables to outside suppliers"],
+          stem: "Askona and Barmeth are subsidiaries of Torvis, Celvel is an associate and Dorvane a simple investment. Which TWO of the following are removed on consolidation?",
+          options: ["Askona's $120,000 of sales to Torvis", "Torvis's $80,000 of sales to Celvel", "A $50,000 loan from Torvis to Barmeth", "A $10,000 dividend Torvis received from Dorvane", "Askona's trade payables to outside suppliers"],
           answer: [0, 2],
-          wrong: { 1: "Carnmore is an associate, outside the group, so the sales stay; only Trevanion's share of any unrealised profit is removed.", 3: "Dozmary is a simple investment outside the group, so the dividend is real investment income.", 4: "Amounts owed to outsiders are real liabilities of the group." },
+          wrong: { 1: "Celvel is an associate, outside the group, so the sales stay; only Torvis's share of any unrealised profit is removed.", 3: "Dorvane is a simple investment outside the group, so the dividend is real investment income.", 4: "Amounts owed to outsiders are real liabilities of the group." },
           why: "Sales and loans between the parent and its subsidiaries are transactions within one economic entity, so they cancel. Dealings with an associate or an investment are with outsiders.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "mtq-a4-02", area: "a", o: ["a4a", "a4f", "a4g"],
-      scenario: "On 1 January 20X8 Polwhele Co acquired 1,600,000 of the 2,000,000 $1 ordinary shares of Rosemullion Co. It issued one of its own shares for every two Rosemullion shares bought, when its share price was $6.00, and it will pay $2,662,000 in cash on 1 January 20Y1. Its cost of capital is 10% a year. It paid legal fees of $120,000 for the purchase. At acquisition Rosemullion's net assets had a carrying amount of $5,000,000; its plant was worth $300,000 more than its carrying amount, and it had an unrecorded brand with a fair value of $400,000. Polwhele plans to close one of Rosemullion's depots at a cost of $150,000. On the same day Polwhele paid $1,500,000 for 30% of Treloyhan Co, gaining significant influence. For 20X8 Treloyhan made a profit after tax of $600,000 and paid dividends of $200,000. Polwhele sold goods to Treloyhan in 20X8 at a profit of $40,000; Treloyhan still holds all of them.",
+      scenario: "On 1 January 20X8 Penkis Co acquired 1,600,000 of the 2,000,000 $1 ordinary shares of Rerdane Co. It issued one of its own shares for every two Rerdane shares bought, when its share price was $6.00, and it will pay $2,662,000 in cash on 1 January 20Y1. Its cost of capital is 10% a year. It paid legal fees of $120,000 for the purchase. At acquisition Rerdane's net assets had a carrying amount of $5,000,000; its plant was worth $300,000 more than its carrying amount, and it had an unrecorded brand with a fair value of $400,000. Penkis plans to close one of Rerdane's depots at a cost of $150,000. On the same day Penkis paid $1,500,000 for 30% of Teskor Co, gaining significant influence. For 20X8 Teskor made a profit after tax of $600,000 and paid dividends of $200,000. Penkis sold goods to Teskor in 20X8 at a profit of $40,000; Teskor still holds all of them.",
       items: [
         {
           id: "mtq-a4-02-1", type: "num", marks: 2, diff: 2,
-          stem: "What is the consideration for the acquisition of Rosemullion at 1 January 20X8? Give your answer to the nearest $.",
+          stem: "What is the consideration for the acquisition of Rerdane at 1 January 20X8? Give your answer to the nearest $.",
           answer: { value: 6800000, dp: 0, unit: "$" },
           steps: [
             "Shares issued = 1,600,000 ÷ 2 = 800,000; at $6.00 = $4,800,000.",
@@ -1325,50 +1325,50 @@
             "Consideration = $4,800,000 + $2,000,000 = $6,800,000."
           ],
           why: "Consideration is measured at fair value at the acquisition date: shares at market price and deferred cash at present value. Acquisition-related costs are expensed.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-a4-02-2", type: "mc", marks: 2, diff: 2,
-          stem: "What is the fair value of Rosemullion's identifiable net assets at 1 January 20X8?",
+          stem: "What is the fair value of Rerdane's identifiable net assets at 1 January 20X8?",
           options: ["$5,550,000", "$5,300,000", "$5,700,000", "$5,000,000"],
           answer: 2,
-          wrong: { 0: "This deducts the depot closure, which Polwhele only plans and which is not a liability at acquisition.", 1: "This leaves out the brand, an identifiable intangible recognised at fair value although Rosemullion never recorded it.", 3: "This uses carrying amounts, not fair values." },
+          wrong: { 0: "This deducts the depot closure, which Penkis only plans and which is not a liability at acquisition.", 1: "This leaves out the brand, an identifiable intangible recognised at fair value although Rerdane never recorded it.", 3: "This uses carrying amounts, not fair values." },
           why: "Net assets at fair value = $5,000,000 + plant uplift $300,000 + brand $400,000 = $5,700,000. Planned closure costs are not deducted.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-a4-02-3", type: "mc", marks: 2, diff: 1,
-          stem: "How are the $120,000 of legal fees treated in Polwhele's consolidated statements?",
+          stem: "How are the $120,000 of legal fees treated in Penkis's consolidated statements?",
           options: ["Added to the consideration", "Added to goodwill as a separate item", "Deducted from share premium", "Charged as an expense in profit or loss"],
           answer: 3,
           wrong: { 0: "IFRS 3 does not allow acquisition-related costs to be part of the consideration.", 1: "Goodwill is a residual of consideration, NCI and net assets; fees are not added to it.", 2: "Only the costs of issuing shares are deducted from equity; legal fees for the purchase are not." },
           why: "Acquisition-related costs, such as legal and advisory fees, are expensed in the period they are incurred.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-a4-02-4", type: "num", marks: 2, diff: 3,
-          stem: "What is the investment in associate in Polwhele's consolidated statement of financial position at 31 December 20X8? Give your answer to the nearest $.",
+          stem: "What is the investment in associate in Penkis's consolidated statement of financial position at 31 December 20X8? Penkis's share of the unrealised profit on its sales to Teskor is deducted from the investment, as Teskor holds the goods. Give your answer to the nearest $.",
           answer: { value: 1608000, dp: 0, unit: "$" },
           steps: [
             "Share of profit = 30% x $600,000 = $180,000.",
             "Dividend received = 30% x $200,000 = $60,000.",
-            "Unrealised profit, Polwhele's share = 30% x $40,000 = $12,000.",
+            "Unrealised profit, Penkis's share = 30% x $40,000 = $12,000.",
             "Investment = $1,500,000 + $180,000 − $60,000 − $12,000 = $1,608,000."
           ],
           why: "The equity method adds the investor's share of post-acquisition profit, deducts dividends received and removes the investor's share of unrealised profit on its sales to the associate.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-a4-02-5", type: "match", marks: 2, diff: 2,
-          stem: "Are these statements about Polwhele's consolidated statements for 20X8 true or false?",
-          rows: ["Rosemullion's plant is included in full, at its fair value at acquisition less depreciation", "Treloyhan's revenue is added to group revenue", "The $60,000 dividend from Treloyhan is shown as investment income", "20% of Rosemullion's net assets belongs to the non-controlling interest, shown in equity"],
+          stem: "Are these statements about Penkis's consolidated statements for 20X8 true or false?",
+          rows: ["Rerdane's plant is included in full, at its fair value at acquisition less depreciation", "Teskor's revenue is added to group revenue", "Penkis's share of Teskor's dividend is shown as investment income", "20% of Rerdane's net assets belongs to the non-controlling interest, shown in equity"],
           cols: ["True", "False"],
           answer: [0, 1, 1, 0],
           why: "A subsidiary's assets are added in full at their cost to the group, with the outside share in equity. An associate gives one line of share of profit; its dividends are already within that share.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   cr: []

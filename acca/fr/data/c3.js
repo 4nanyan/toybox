@@ -386,7 +386,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 0, 1],
       why: "Valuation policy changes capital employed and depreciation, and a ratio worked out on two different formulas cannot be compared as it stands. Common standards and a common year end help comparability.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     // c3b: changes in and differences between accounting policies
     {
@@ -955,7 +955,7 @@
             "ROCE = 4,000 / 24,300 x 100 = 16.46%, or 16.5% to one decimal place."
           ],
           why: "Reported ROCE is 3,700 / 30,000 = 12.3%; on Cranwell's cost basis it is 16.5%, close to Cranwell's 3,520 / 22,000 = 16.0%. The policy, not performance, made most of the gap.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c3-01-2", type: "mc", marks: 2, diff: 3,
@@ -990,7 +990,7 @@
           answer: [0, 2],
           wrong: { 1: "Brayford's revaluation raised its capital employed and its depreciation while Cranwell uses cost, so the reported ROCEs are not on the same basis and cannot show which is more efficient.", 3: "The surplus went to equity, not profit; the $300,000 of extra depreciation lowered Brayford's operating profit.", 4: "IFRS allows both models, so the reported ratios are not like for like." },
           why: "Cash generated from operations is 2,100 / 3,700 = 57% of Brayford's operating profit against 3,700 / 3,520 = 105% for Cranwell. Cranwell's EPS stayed at 20.0c as shares rose with profit.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c3-01-5", type: "match", marks: 2, diff: 2,
@@ -1007,7 +1007,7 @@
           rev: ['solve', 'fact']
         }
       ],
-      rev: ['fact']
+      rev: ['solve', 'fact']
     }
   ]
 };

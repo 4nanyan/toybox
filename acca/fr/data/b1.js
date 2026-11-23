@@ -35,7 +35,7 @@
         { t: "Capitalisation rate", d: "The weighted average interest rate on general borrowings, applied to spending on a qualifying asset." }
       ],
       example: {
-        scenario: "On 1 January Calloway Co took out a $6,000,000 loan at 8% a year to build a warehouse. Work ran from 1 March to 31 December, when the warehouse was complete. Until spent, part of the loan was invested and earned $30,000.",
+        scenario: "On 1 January Caskix Co took out a $6,000,000 loan at 8% a year to build a warehouse. Work ran from 1 March to 31 December, when the warehouse was complete. Until spent, part of the loan was invested, earning $30,000 between March and December.",
         steps: [
           "The warehouse takes a substantial time to build, so it is a qualifying asset.",
           "Capitalisation starts on 1 March, when work begins: 10 months to 31 December.",
@@ -82,7 +82,7 @@
         { t: "Major inspection", d: "A regular, required overhaul whose cost is treated as a separate part of an asset." }
       ],
       example: {
-        scenario: "Dellow Co replaces the engine of a ship for $900,000. The old engine cost $600,000 and has a carrying amount of $150,000. In the same year it spends $40,000 on routine servicing.",
+        scenario: "Dravell Co replaces the engine of a ship for $900,000. The old engine cost $600,000 and has a carrying amount of $150,000. In the same year it spends $40,000 on routine servicing.",
         steps: [
           "The new engine is a significant part that brings future benefits: add $900,000 to the ship.",
           "Derecognise the old engine's carrying amount of $150,000: a loss of $150,000 in profit or loss.",
@@ -128,7 +128,7 @@
         { t: "Excess depreciation", d: "The difference between depreciation on the revalued amount and depreciation on original cost." }
       ],
       example: {
-        scenario: "Ellery Co bought a building for $1,000,000 with a 50-year life. After 10 years, carried at $800,000, it was revalued to $1,200,000 with 40 years left. It was sold 5 years later for $1,300,000.",
+        scenario: "Erdano Co bought a building for $1,000,000 with a 50-year life. After 10 years, carried at $800,000, it was revalued to $1,200,000 with 40 years left. It was sold 5 years later for $1,300,000.",
         steps: [
           "Revaluation gain = $1,200,000 − $800,000 = $400,000, to other comprehensive income and the revaluation surplus.",
           "New depreciation = $1,200,000 ÷ 40 = $30,000 a year; on cost it was $1,000,000 ÷ 50 = $20,000.",
@@ -177,7 +177,7 @@
         { t: "Change in accounting estimate", d: "A change in a judgement such as useful life, applied from now on without restating earlier years." }
       ],
       example: {
-        scenario: "Fernside Co bought a machine on 1 January 20X1 for $250,000: life 10 years, residual value $10,000, straight-line. On 1 January 20X4 it decided the remaining life was 4 years, with no residual value.",
+        scenario: "Feldira Co bought a machine on 1 January 20X1 for $250,000: life 10 years, residual value $10,000, straight-line. On 1 January 20X4 it decided the remaining life was 4 years, with no residual value.",
         steps: [
           "Annual charge to 20X3 = ($250,000 − $10,000) ÷ 10 = $24,000.",
           "Carrying amount at 1 January 20X4 = $250,000 − 3 x $24,000 = $178,000.",
@@ -225,7 +225,7 @@
         { t: "Deemed cost", d: "An amount used as an asset's cost from a given date, such as fair value at a change of use." }
       ],
       example: {
-        scenario: "On 1 January Gattling Co bought an office block to let out, for $4,000,000 plus legal fees of $100,000. It uses the fair value model. At 31 December the block's fair value is $4,500,000. Its life is 40 years.",
+        scenario: "On 1 January Gendov Co bought an office block to let out, for $4,000,000 plus legal fees of $100,000. It uses the fair value model. At 31 December the block's fair value is $4,500,000. Its life is 40 years.",
         steps: [
           "The block is held to earn rent, so it is investment property.",
           "Initial cost = $4,000,000 + $100,000 = $4,100,000.",
@@ -247,7 +247,7 @@
   questions: [
     {
       id: "b1a-01", o: "b1a", type: "num", marks: 2, diff: 2,
-      stem: "Harcourt Co bought a machine. The costs it incurred are shown below. The sales tax is recoverable. At what amount is the machine first recognised? Give your answer to the nearest $.",
+      stem: "Hirmeth Co bought a machine. The costs it incurred are shown below. The sales tax is recoverable. At what amount is the machine first recognised? Give your answer to the nearest $.",
       table: { caption: "Costs of the new machine", head: ["Item", "$"], rows: [["List price", 500000], ["Trade discount given", "(50,000)"], ["Sales tax", 90000], ["Delivery to the factory", 12000], ["Installation", 20000], ["Testing before use", 5000], ["Training the operators", 8000], ["Share of general administration costs", 15000]] },
       answer: { value: 487000, dp: 0, unit: "$" },
       steps: [
@@ -257,20 +257,20 @@
         "Cost = $450,000 + $37,000 = $487,000."
       ],
       why: "IAS 16 cost is the purchase price net of trade discounts, plus costs of bringing the asset to working condition. Recoverable taxes, training and general overheads are not part of it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1a-02", o: "b1a", type: "mc", marks: 2, diff: 2,
-      stem: "Islington Co built a storage tank for its own use. It used materials costing $300,000, of which $25,000 were wasted when a pipe burst in an unusual accident. Labour was $180,000, directly attributable overheads $60,000 and a share of general administration $40,000. Islington would have charged a customer a profit of $50,000. What is the cost of the tank?",
+      stem: "Indett Co built a storage tank for its own use. It used materials costing $300,000, of which $25,000 were wasted when a pipe burst in an unusual accident. Labour was $180,000, directly attributable overheads $60,000 and a share of general administration $40,000. Indett would have charged a customer a profit of $50,000. What is the cost of the tank?",
       options: ["$515,000", "$540,000", "$555,000", "$565,000"],
       answer: 0,
       wrong: { 1: "This includes the $25,000 of abnormal waste, which is an expense.", 2: "This adds the $40,000 of general administration, which is not directly attributable.", 3: "This adds the $50,000 profit; an entity cannot make a profit from itself." },
       why: "A self-constructed asset costs its materials, labour and directly attributable overheads: $300,000 − $25,000 + $180,000 + $60,000 = $515,000. Abnormal waste, general overheads and internal profit are excluded.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1a-03", o: "b1a", type: "num", marks: 2, diff: 2,
-      stem: "On 1 April 20X5 Jessamy Co borrowed $5,000,000 at 9% a year to build a factory, a qualifying asset. Construction began on 1 June 20X5 and was still in progress at the year end, 31 December 20X5. Until it was spent, part of the loan was invested, earning $20,000 in the period of construction. What borrowing costs are capitalised for 20X5? Give your answer to the nearest $.",
+      stem: "On 1 April 20X5 Jaltona Co borrowed $5,000,000 at 9% a year to build a factory, a qualifying asset. Construction began on 1 June 20X5 and was still in progress at the year end, 31 December 20X5. Until it was spent, part of the loan was invested, earning $20,000 in the period of construction. What borrowing costs are capitalised for 20X5? Give your answer to the nearest $.",
       answer: { value: 242500, dp: 0, unit: "$" },
       steps: [
         "Capitalisation starts on 1 June, when work begins: 7 months to 31 December.",
@@ -278,26 +278,26 @@
         "Deduct the investment income on funds not yet spent: $262,500 − $20,000 = $242,500."
       ],
       why: "IAS 23 capitalises interest on a specific loan from the date spending, borrowing and work have all begun, less income earned on the borrowed funds not yet used. Interest for April and May is a finance cost.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1a-04", o: "b1a", type: "mc", marks: 2, diff: 3,
-      stem: "Kenwyn Co finances a qualifying asset from its general borrowings. It spent $3,000,000 on the asset on 1 January, and the asset was still under construction all year. Its general borrowings, unchanged during the year, were as below. What borrowing costs are capitalised for the year?",
+      stem: "Kordel Co finances a qualifying asset from its general borrowings. It spent $3,000,000 on the asset on 1 January, and the asset was still under construction all year. Its general borrowings, unchanged during the year, were as below. What borrowing costs are capitalised for the year?",
       table: { caption: "General borrowings", head: ["Loan", "Amount $", "Interest rate"], rows: [["Bank loan", 4000000, "6%"], ["Loan notes", 6000000, "9%"]] },
       options: ["$234,000", "$225,000", "$270,000", "$180,000"],
       answer: 0,
       wrong: { 1: "This uses the simple average of the two rates, 7.5%, instead of the weighted average.", 2: "This uses the higher rate, 9%, only.", 3: "This uses the lower rate, 6%, only." },
       why: "Capitalisation rate = ($240,000 + $540,000) ÷ $10,000,000 = 7.8%. Capitalised = $3,000,000 x 7.8% = $234,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1a-05", o: "b1a", type: "mc", marks: 2, diff: 3,
-      stem: "Lanyon Co borrowed $8,000,000 at 6% a year on 1 January to build a qualifying asset, and work began that day. Work stopped for three months in the middle of the year because of a strike, and no technical or administrative work was done in that time. The asset was not complete at the year end. What borrowing costs are capitalised for the year?",
+      stem: "Listona Co borrowed $8,000,000 at 6% a year on 1 January to build a qualifying asset, and work began that day. Work stopped for three months in the middle of the year because of a strike, and no technical or administrative work was done in that time. The asset was not complete at the year end. What borrowing costs are capitalised for the year?",
       options: ["$480,000", "$400,000", "$120,000", "$360,000"],
       answer: 3,
       wrong: { 0: "This capitalises the interest for the strike, when active work had stopped.", 1: "This capitalises ten months instead of nine.", 2: "This is the interest for the three months of the strike, which is expensed, not capitalised." },
       why: "Capitalisation is suspended during extended periods when active development stops: $8,000,000 x 6% x 9/12 = $360,000. The $120,000 for the strike is a finance cost.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1a-06", o: "b1a", type: "mr", marks: 2, diff: 1,
@@ -306,25 +306,25 @@
       answer: [0, 1],
       wrong: { 2: "Advertising is a selling cost, not a cost of the asset.", 3: "Initial operating losses are expenses; the asset was already ready for use.", 4: "Recoverable sales tax is reclaimed, so it is not part of what the asset cost." },
       why: "Professional fees for installation and non-recoverable purchase taxes are directly attributable costs of bringing the plant to working condition.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1a-07", o: "b1a", type: "match", marks: 2, diff: 2,
-      stem: "Mawgan Co has bought and set up a new production line. Is each cost included in the cost of the asset?",
+      stem: "Mispux Co has bought and set up a new production line. Is each cost included in the cost of the asset?",
       rows: ["Preparing the site and laying foundations", "A party to open the new production line", "Moving staff from another site to work on the line", "Salaries of the staff who built the line, for the time spent building it"],
       cols: ["Included", "Not included"],
       answer: [0, 1, 1, 0],
       why: "Site preparation and the staff costs of building the asset are directly attributable. Opening events and relocating staff are not needed to bring the asset to working condition.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1a-08", o: "b1a", type: "mc", marks: 2, diff: 3,
-      stem: "Nanpean Co built an offshore platform for $5,000,000. It is legally required to remove the platform in 10 years, at an expected cost of $2,000,000. The discount factor for 10 years at its rate of 8% is 0.463. At what amount is the platform first recognised?",
+      stem: "Nordett Co built an offshore platform for $5,000,000. It is legally required to remove the platform in 10 years, at an expected cost of $2,000,000. The discount factor for 10 years at its rate of 8% is 0.463. At what amount is the platform first recognised?",
       options: ["$7,000,000", "$5,926,000", "$5,000,000", "$4,074,000"],
       answer: 1,
       wrong: { 0: "This adds the removal cost without discounting it.", 2: "This leaves out the removal obligation, which forms part of cost.", 3: "This deducts the present value of the removal cost instead of adding it." },
       why: "The present value of an unavoidable removal cost is added to the asset and recognised as a provision: $2,000,000 x 0.463 = $926,000; cost = $5,000,000 + $926,000 = $5,926,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1a-09", o: "b1a", type: "mc", marks: 2, diff: 1,
@@ -333,7 +333,7 @@
       answer: 3,
       wrong: { 0: "The loan may run long after the asset is ready; the test is the asset, not the loan.", 1: "Capitalisation stops when the asset is ready, even if it is not yet used.", 2: "The year end is not a reason to stop; work in progress carries on capitalising." },
       why: "IAS 23 stops capitalisation when substantially all the activities needed to prepare the asset for use or sale are complete. Later interest is a finance cost.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1a-10", o: "b1a", type: "mc", marks: 2, diff: 2,
@@ -342,7 +342,7 @@
       answer: 0,
       wrong: { 1: "An asset ready for use when bought takes no time to prepare.", 2: "Goods produced routinely over short periods are not qualifying assets.", 3: "Financial assets are not qualifying assets." },
       why: "A qualifying asset necessarily takes a substantial period of time to get ready for its intended use or sale, as a power station does.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1a-11", o: "b1a", type: "mc", marks: 2, diff: 1,
@@ -351,11 +351,11 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: non-refundable duties are part of the purchase price.", 1: "Statement 1 is also correct: recoverable tax is reclaimed, so it is not a cost.", 3: "Both statements follow IAS 16." },
       why: "Cost includes import duties and non-refundable purchase taxes, because the entity bears them; taxes it can reclaim are not a cost of the asset.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1a-12", o: "b1a", type: "num", marks: 2, diff: 2,
-      stem: "Orrell Co bought a building for its own use for $2,000,000. It also paid legal fees of $40,000, a property transfer tax of $80,000 and $30,000 to clear the site. It spent $25,000 moving its staff in and $10,000 on an opening event. At what amount is the building first recognised? Give your answer to the nearest $.",
+      stem: "Olbor Co bought a building for its own use for $2,000,000. It also paid legal fees of $40,000, a property transfer tax of $80,000 and $30,000 to clear the site. It spent $25,000 moving its staff in and $10,000 on an opening event. At what amount is the building first recognised? Give your answer to the nearest $.",
       answer: { value: 2150000, dp: 0, unit: "$" },
       steps: [
         "Purchase price = $2,000,000.",
@@ -364,7 +364,7 @@
         "Cost = $2,000,000 + $150,000 = $2,150,000."
       ],
       why: "Professional fees, non-refundable taxes and site preparation are directly attributable costs. Relocation and opening events are not needed to make the building ready for use.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1a-13", o: "b1a", type: "mc", marks: 2, diff: 1,
@@ -373,7 +373,7 @@
       answer: 1,
       wrong: { 0: "IAS 23 allows no choice: such borrowing costs are capitalised.", 2: "Only borrowing costs not attributable to a qualifying asset are expensed.", 3: "Borrowing costs never go to other comprehensive income." },
       why: "IAS 23 requires borrowing costs directly attributable to the acquisition, construction or production of a qualifying asset to be capitalised as part of its cost.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1a-14", o: "b1a", type: "mc", marks: 2, diff: 2,
@@ -382,7 +382,7 @@
       answer: 3,
       wrong: { 0: "Materials used are a direct cost of the asset.", 1: "Labour spent on building the asset is directly attributable.", 2: "Equipment hired for the construction is a directly attributable cost." },
       why: "A company cannot make a profit by building for itself, so any internal profit is excluded from the cost of a self-constructed asset.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1a-15", o: "b1a", type: "match", marks: 2, diff: 2,
@@ -391,20 +391,20 @@
       cols: ["True", "False"],
       answer: [1, 0, 1, 0],
       why: "Capitalisation needs spending, borrowing costs and work all under way. Investment income on unspent specific funds is deducted. Temporary delays that are a necessary part of the process do not suspend capitalisation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1b-01", o: "b1b", type: "mc", marks: 2, diff: 1,
-      stem: "Pendine Co pays a contractor each month to service its delivery vans, replacing oil, filters and brake pads. How is this cost treated?",
+      stem: "Pombor Co pays a contractor each month to service its delivery vans, replacing oil, filters and brake pads. How is this cost treated?",
       options: ["Charged to profit or loss as incurred", "Held as a prepayment until the vans are sold", "Added to the cost of the vans", "Deducted from the revaluation surplus"],
       answer: 0,
       wrong: { 1: "The servicing is used up as the vans run; nothing is carried forward.", 2: "Routine servicing keeps the vans running as before; it brings no new benefits.", 3: "The vans are not revalued, and servicing is never charged to a surplus." },
       why: "IAS 16 treats day-to-day servicing, mostly labour, consumables and small parts, as an expense when incurred.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1b-02", o: "b1b", type: "num", marks: 2, diff: 2,
-      stem: "Quantock Co replaced the roof of its factory for $300,000. The old roof, accounted for as a separate part, had a carrying amount of $40,000 when it was removed. In the same year Quantock spent $15,000 repairing broken windows. What is the total charged to profit or loss for these items, before depreciation of the new roof? Give your answer to the nearest $.",
+      stem: "Quelbor Co replaced the roof of its factory for $300,000. The old roof, accounted for as a separate part, had a carrying amount of $40,000 when it was removed. In the same year Quelbor spent $15,000 repairing broken windows. What is the total charged to profit or loss for these items, before depreciation of the new roof? Give your answer to the nearest $.",
       answer: { value: 55000, dp: 0, unit: "$" },
       steps: [
         "The new roof replaces a significant part: capitalise $300,000.",
@@ -413,25 +413,25 @@
         "Total charged = $40,000 + $15,000 = $55,000."
       ],
       why: "A replaced part's carrying amount is derecognised when the new part is capitalised; repairs that only restore are expenses.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1b-03", o: "b1b", type: "mc", marks: 2, diff: 2,
-      stem: "Redruth Co's aircraft must have a major inspection every four years. The first inspection after purchase cost $800,000 and was completed on 1 January. What is the charge to profit or loss for the inspection in the year to 31 December?",
+      stem: "Rambor Co's aircraft must have a major inspection every four years. The first inspection after purchase cost $800,000 and was completed on 1 January. What is the charge to profit or loss for the inspection in the year to 31 December?",
       options: ["$800,000", "$200,000", "Nil", "$160,000"],
       answer: 1,
       wrong: { 0: "This expenses the inspection at once; IAS 16 capitalises it as a separate part.", 2: "The capitalised inspection is depreciated, so there is a charge.", 3: "This spreads the cost over five years; the next inspection is due in four." },
       why: "A major inspection is capitalised as a part of the aircraft and depreciated to the next inspection: $800,000 ÷ 4 = $200,000 a year.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1b-04", o: "b1b", type: "match", marks: 2, diff: 2,
-      stem: "Should each cost Saltash Co incurred on its hotel be added to the cost of the building or expensed?",
+      stem: "Should each cost Siskon Co incurred on its hotel be added to the cost of the building or expensed?",
       rows: ["A new wing adding 40 bedrooms", "Repainting the corridors", "Replacing the lifts, a separate part, at the end of their life", "Fixing a leaking pipe"],
       cols: ["Add to cost", "Expense"],
       answer: [0, 1, 0, 1],
       why: "More capacity and the replacement of a significant part bring future benefits and are capitalised. Repainting and fixing leaks only keep the hotel as it was.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1b-05", o: "b1b", type: "mr", marks: 2, diff: 2,
@@ -440,7 +440,7 @@
       answer: [0, 2],
       wrong: { 1: "Tyres are small parts replaced routinely, so this is day-to-day servicing.", 3: "Cleaning keeps the line working as before.", 4: "Repairing damage restores the car; it adds nothing new." },
       why: "Spending that raises capacity, or replaces a significant part with its own useful life, gives probable future benefits and is added to the asset's cost.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1b-06", o: "b1b", type: "mc", marks: 2, diff: 2,
@@ -449,16 +449,16 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: size does not decide; only future benefits do.", 2: "Statement 2 is wrong: a large repair that only restores the asset is an expense.", 3: "Statement 1 is correct: the old part must be removed when the new one is capitalised." },
       why: "Later spending is capitalised only if it meets the recognition test of probable future benefits and reliable cost. Replacing a part means derecognising the old one.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1b-07", o: "b1b", type: "mc", marks: 2, diff: 2,
-      stem: "Tregony Co spent $250,000 on new software controls for a printing press, extending its useful life by four years. How should the spending be treated?",
+      stem: "Toskor Co spent $250,000 on new software controls for a printing press, extending its useful life by four years. How should the spending be treated?",
       options: ["Added to the cost of the press", "Expensed, as the press already existed", "Shown as a separate intangible asset", "Held as a provision until the end of the press's life"],
       answer: 0,
       wrong: { 1: "Spending on an existing asset is capitalised if it brings new benefits, as here.", 2: "Controls built into the press are part of it, not a separate intangible.", 3: "A provision is a liability; this is spending already incurred." },
       why: "Extending an asset's useful life gives future economic benefits beyond those first expected, so the cost is added to the asset.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1b-08", o: "b1b", type: "mc", marks: 2, diff: 1,
@@ -467,36 +467,36 @@
       answer: 3,
       wrong: { 0: "Only significant parts and major inspections are capitalised separately.", 1: "Costs are never credited to a surplus.", 2: "Servicing does not change what the asset will be worth at the end of its life." },
       why: "Day-to-day servicing keeps the asset working; it creates no new future benefits, so it is an expense in profit or loss.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1b-09", o: "b1b", type: "num", marks: 2, diff: 2,
-      stem: "Ulverscombe Co's machine has a carrying amount of $500,000, which includes $30,000 for its motor, a separate part. The motor is replaced with a new one costing $120,000. What is the machine's carrying amount immediately after the replacement? Give your answer to the nearest $.",
+      stem: "Ulbor Co's machine has a carrying amount of $500,000, which includes $30,000 for its motor, a separate part. The motor is replaced with a new one costing $120,000. What is the machine's carrying amount immediately after the replacement? Give your answer to the nearest $.",
       answer: { value: 590000, dp: 0, unit: "$" },
       steps: [
         "Derecognise the old motor: $500,000 − $30,000 = $470,000.",
         "Add the new motor: $470,000 + $120,000 = $590,000."
       ],
       why: "The new part is capitalised and the carrying amount of the part it replaces is removed, so the asset is not carrying two motors.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1b-10", o: "b1b", type: "mc", marks: 2, diff: 3,
-      stem: "Vivian Co expects to overhaul its kilns in three years' time, at a cost of $600,000. It has no legal or other obligation to do so. What should it recognise now?",
+      stem: "Vespano Co expects to overhaul its kilns in three years' time, at a cost of $600,000. It has no legal or other obligation to do so. What should it recognise now?",
       options: ["A provision of $600,000", "A provision building up by $200,000 a year", "Nothing until the overhaul is carried out", "A reduction of $600,000 in the kilns' cost"],
       answer: 2,
-      wrong: { 0: "With no present obligation, there is no liability; Vivian could avoid the spending.", 1: "Building up a provision for future repairs is not allowed without an obligation.", 3: "The kilns' cost is unaffected by planned future work." },
+      wrong: { 0: "With no present obligation, there is no liability; Vespano could avoid the spending.", 1: "Building up a provision for future repairs is not allowed without an obligation.", 3: "The kilns' cost is unaffected by planned future work." },
       why: "There is no present obligation, so no provision. When the overhaul is done its cost is capitalised as a part of the kilns and depreciated to the next overhaul.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1b-11", o: "b1b", type: "mc", marks: 2, diff: 3,
-      stem: "Wendron Co capitalised a required inspection of its ship for $400,000, to be depreciated over four years to the next one. After three years an early inspection was carried out for $460,000. How much is written off for the earlier inspection?",
+      stem: "Weldano Co capitalised a required inspection of its ship for $400,000, to be depreciated over four years to the next one. After three years an early inspection was carried out for $460,000. How much is written off for the earlier inspection?",
       options: ["$300,000", "$400,000", "$100,000", "Nil"],
       answer: 2,
       wrong: { 0: "This is the depreciation already charged, not what is left.", 1: "This is the original cost; three years of it have already been depreciated.", 3: "The remaining carrying amount must be derecognised when a new inspection is capitalised." },
       why: "Carrying amount of the old inspection = $400,000 − 3 x $100,000 = $100,000, derecognised as a loss; the new $460,000 inspection is capitalised.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1b-12", o: "b1b", type: "match", marks: 2, diff: 2,
@@ -505,7 +505,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Later spending is capitalised only if probable future benefits flow and cost is reliable. An inspection is depreciated to the next one. Small routine parts are servicing. Added capacity brings new benefits, so it is capitalised.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1b-13", o: "b1b", type: "mc", marks: 2, diff: 2,
@@ -514,20 +514,20 @@
       answer: 2,
       wrong: { 0: "Extra floor space is new capacity, so it is capitalised.", 1: "A replaced significant part is capitalised, the old one derecognised.", 3: "A new lift is an addition that brings future benefits." },
       why: "Redecorating restores the building's appearance without adding capacity or replacing a part, so it is an expense.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1b-14", o: "b1b", type: "mc", marks: 2, diff: 3,
-      stem: "During the year Yealm Co spent $90,000 adding a mezzanine floor to its warehouse, $12,000 on routine maintenance and $70,000 replacing conveyor belts, a separate part whose old carrying amount was $8,000. What is the total charged to profit or loss for these items, before depreciation of the new items?",
+      stem: "During the year Yarmon Co spent $90,000 adding a mezzanine floor to its warehouse, $12,000 on routine maintenance and $70,000 replacing conveyor belts, a separate part whose old carrying amount was $8,000. What is the total charged to profit or loss for these items, before depreciation of the new items?",
       options: ["$12,000", "$20,000", "$82,000", "$90,000"],
       answer: 1,
       wrong: { 0: "This leaves out the $8,000 carrying amount of the old belts, which is derecognised.", 2: "This expenses the new belts; a replaced part is capitalised.", 3: "This expenses the mezzanine, which adds capacity and is capitalised." },
       why: "Maintenance of $12,000 is an expense and the old belts' $8,000 carrying amount is written off: $20,000. The mezzanine and new belts are capitalised.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1c-01", o: "b1c", type: "num", marks: 2, diff: 1,
-      stem: "Zelah Co bought land for $600,000. Two years later it adopted the revaluation model for land, and the land was valued at $950,000. There have been no earlier revaluations. What amount is recognised in other comprehensive income? Give your answer to the nearest $.",
+      stem: "Zordona Co bought land for $600,000. Two years later it adopted the revaluation model for land, and the land was valued at $950,000. There have been no earlier revaluations. What amount is recognised in other comprehensive income? Give your answer to the nearest $.",
       answer: { value: 350000, dp: 0, unit: "$" },
       steps: [
         "Land is not depreciated, so its carrying amount is still $600,000.",
@@ -535,49 +535,49 @@
         "No earlier loss is reversed, so all of it goes to other comprehensive income and the revaluation surplus."
       ],
       why: "A revaluation increase is recognised in other comprehensive income and built up in the revaluation surplus, unless it reverses a loss previously charged to profit or loss.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1c-02", o: "b1c", type: "mc", marks: 2, diff: 2,
-      stem: "Amble Co revalued a plot of land upwards by $200,000 two years ago, creating a revaluation surplus for it. This year the land's value fell by $260,000. How much of the fall is charged to profit or loss?",
+      stem: "Aldux Co revalued a plot of land upwards by $200,000 two years ago, creating a revaluation surplus for it. This year the land's value fell by $260,000. How much of the fall is charged to profit or loss?",
       options: ["$60,000", "$260,000", "Nil", "$200,000"],
       answer: 0,
       wrong: { 1: "This ignores the surplus of $200,000 held for the same land, which absorbs the first part of the loss.", 2: "The surplus covers only $200,000 of the $260,000 loss.", 3: "This is the part set against the surplus through other comprehensive income." },
       why: "A revaluation loss is first set against any surplus held for the same asset, through other comprehensive income: $200,000. The remaining $60,000 is charged to profit or loss.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1c-03", o: "b1c", type: "mc", marks: 2, diff: 3,
-      stem: "Last year Brora Co revalued a plot of land downwards by $100,000, charging the loss to profit or loss. This year the land's value rose by $150,000. How is this year's gain recognised?",
+      stem: "Last year Basten Co revalued a plot of land downwards by $100,000, charging the loss to profit or loss. This year the land's value rose by $150,000. How is this year's gain recognised?",
       options: ["$150,000 in other comprehensive income", "$150,000 in profit or loss", "$50,000 in profit or loss and $100,000 in other comprehensive income", "$100,000 in profit or loss and $50,000 in other comprehensive income"],
       answer: 3,
       wrong: { 0: "The part of the gain that reverses last year's loss in profit or loss is credited to profit or loss.", 1: "Only the reversal of the earlier loss goes to profit or loss; the rest builds the revaluation surplus.", 2: "This reverses the split: the earlier loss was $100,000, so that is the amount credited to profit or loss." },
       why: "A revaluation gain is credited to profit or loss to the extent it reverses a loss on the same asset charged there before: $100,000. The remaining $50,000 goes to other comprehensive income.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1c-04", o: "b1c", type: "num", marks: 2, diff: 2,
-      stem: "Callow Co bought a building for $2,000,000 with a 50-year life and no residual value. After 10 years it revalued the building to $2,400,000, with no change in its total life. What is the annual depreciation charge after the revaluation? Give your answer to the nearest $.",
+      stem: "Cespon Co bought a building for $2,000,000 with a 50-year life and no residual value. After 10 years it revalued the building to $2,400,000, with no change in its total life. What is the annual depreciation charge after the revaluation? Give your answer to the nearest $.",
       answer: { value: 60000, dp: 0, unit: "$" },
       steps: [
         "Remaining useful life = 50 − 10 = 40 years.",
         "Depreciation = $2,400,000 ÷ 40 = $60,000 a year."
       ],
       why: "After revaluation, depreciation is based on the revalued amount spread over the remaining useful life.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1c-05", o: "b1c", type: "mc", marks: 2, diff: 2,
-      stem: "Dunvegan Co bought a building for $3,000,000 with a 60-year life and no residual value. After 20 years it was revalued to $3,200,000. Dunvegan transfers excess depreciation each year. What is the annual transfer from the revaluation surplus to retained earnings?",
+      stem: "Dortari Co bought a building for $3,000,000 with a 60-year life and no residual value. After 20 years it was revalued to $3,200,000. Dortari transfers excess depreciation each year. What is the annual transfer from the revaluation surplus to retained earnings?",
       options: ["$50,000", "$80,000", "$30,000", "$5,000"],
       answer: 2,
       wrong: { 0: "This is depreciation on the original cost, not the excess.", 1: "This is the whole new depreciation charge on the revalued amount.", 3: "This spreads the $200,000 rise in value over 40 years; the surplus is $1,200,000, measured from the carrying amount." },
       why: "Carrying amount before = $3,000,000 − 20 x $50,000 = $2,000,000; new depreciation = $3,200,000 ÷ 40 = $80,000; excess = $80,000 − $50,000 = $30,000, transferred in equity.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1c-06", o: "b1c", type: "num", marks: 2, diff: 2,
-      stem: "Elgol Co revalued a building to $900,000 on 1 January 20X4, with 30 years of remaining life. It sold the building on 1 January 20X7 for $870,000. What is the gain on disposal recognised in profit or loss? Give your answer to the nearest $.",
+      stem: "Eldux Co revalued a building to $900,000 on 1 January 20X4, with 30 years of remaining life. It sold the building on 1 January 20X7 for $870,000. What is the gain on disposal recognised in profit or loss? Give your answer to the nearest $.",
       answer: { value: 60000, dp: 0, unit: "$" },
       steps: [
         "Depreciation = $900,000 ÷ 30 = $30,000 a year.",
@@ -585,7 +585,7 @@
         "Gain on disposal = $870,000 − $810,000 = $60,000."
       ],
       why: "A gain or loss on disposal is the proceeds less the carrying amount at the date of sale, recognised in profit or loss. The revaluation surplus does not form part of it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1c-07", o: "b1c", type: "mc", marks: 2, diff: 2,
@@ -594,7 +594,7 @@
       answer: 3,
       wrong: { 0: "IAS 16 does not allow the surplus to be reclassified to profit or loss.", 1: "Once the asset has gone, the surplus is realised and moves to retained earnings.", 2: "Each asset's surplus belongs to that asset; it is not offset against others." },
       why: "On disposal the surplus is realised. It is moved within equity, from revaluation surplus to retained earnings, without passing through profit or loss.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1c-08", o: "b1c", type: "mr", marks: 2, diff: 2,
@@ -603,7 +603,7 @@
       answer: [0, 1],
       wrong: { 2: "Assets whose values change little may be revalued every three to five years; yearly is needed only for volatile values.", 3: "Cherry-picking gains is what the class rule prevents; falls in value are recognised too.", 4: "Revalued assets are depreciated on their revalued amount." },
       why: "IAS 16 requires the whole class to be revalued, to stop selective revaluation, and keeps values up to date so the carrying amount is not materially different from fair value.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1c-09", o: "b1c", type: "match", marks: 2, diff: 2,
@@ -612,7 +612,7 @@
       cols: ["Profit or loss", "Other comprehensive income", "Within equity only"],
       answer: [1, 0, 0, 2],
       why: "Revaluation gains go to other comprehensive income; losses with no surplus to absorb them, and disposal gains, go to profit or loss. The excess depreciation transfer is a movement between reserves in equity.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1c-10", o: "b1c", type: "mc", marks: 2, diff: 2,
@@ -621,7 +621,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: the whole class of land and buildings must be revalued.", 2: "Statement 1 is wrong: revaluation is by class, not by single asset.", 3: "Statement 2 is correct: the surplus moves to retained earnings, never to profit or loss." },
       why: "IAS 16 requires the entire class to be revalued, and its revaluation gains are never reclassified to profit or loss, so they are presented as items that will not be reclassified.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1c-11", o: "b1c", type: "mc", marks: 2, diff: 1,
@@ -630,7 +630,7 @@
       answer: 0,
       wrong: { 1: "Retained earnings receives the surplus only as it is realised.", 2: "Share premium holds amounts paid for shares above their nominal value.", 3: "That reserve arises on buying back shares, not on revaluation." },
       why: "Revaluation gains go through other comprehensive income into the revaluation surplus, a separate reserve within equity.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1c-12", o: "b1c", type: "mc", marks: 2, diff: 2,
@@ -639,60 +639,60 @@
       answer: 2,
       wrong: { 0: "Under the revaluation model the asset is carried at fair value at the revaluation date, less later depreciation.", 1: "Depreciation follows the revalued amount over the remaining life.", 3: "IAS 16 allows the excess depreciation to be transferred each year." },
       why: "A revaluation loss may be absorbed only by surplus held for the same asset; any further loss goes to profit or loss.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1c-13", o: "b1c", type: "mc", marks: 2, diff: 3,
-      stem: "On 1 January 20X1 Hamble Co revalued a building, creating a surplus of $400,000. It transfers excess depreciation of $10,000 a year to retained earnings. There have been no other revaluations. What is the revaluation surplus for the building at 31 December 20X3?",
+      stem: "On 1 January 20X1 Heldan Co revalued a building, creating a surplus of $400,000. It transfers excess depreciation of $10,000 a year to retained earnings. There have been no other revaluations. What is the revaluation surplus for the building at 31 December 20X3?",
       options: ["$400,000", "$340,000", "$430,000", "$370,000"],
       answer: 3,
       wrong: { 0: "This ignores the three annual transfers to retained earnings.", 1: "This transfers $20,000 a year instead of $10,000.", 2: "This adds the transfers to the surplus instead of deducting them." },
       why: "Three years of transfers: $400,000 − 3 x $10,000 = $370,000. The transfers move realised surplus to retained earnings.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1c-14", o: "b1c", type: "num", marks: 2, diff: 2,
-      stem: "Inver Co's machine cost $500,000 and has accumulated depreciation of $150,000. Inver adopts the revaluation model for its class of machines, and the machine is valued at $480,000. There have been no earlier revaluations. What is the revaluation gain? Give your answer to the nearest $.",
+      stem: "Ispano Co's machine cost $500,000 and has accumulated depreciation of $150,000. Ispano adopts the revaluation model for its class of machines, and the machine is valued at $480,000. There have been no earlier revaluations. What is the revaluation gain? Give your answer to the nearest $.",
       answer: { value: 130000, dp: 0, unit: "$" },
       steps: [
         "Carrying amount = $500,000 − $150,000 = $350,000.",
         "Revaluation gain = $480,000 − $350,000 = $130,000, to other comprehensive income."
       ],
       why: "The gain is the revalued amount less the carrying amount at the revaluation date, not less the original cost.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1c-15", o: "b1c", type: "mc", marks: 2, diff: 3,
-      stem: "Jura Co bought land for $700,000 and later revalued it to $1,000,000. It has now sold the land for $1,050,000. What gain is recognised in profit or loss on the sale?",
+      stem: "Jaskent Co bought land for $700,000 and later revalued it to $1,000,000. It has now sold the land for $1,050,000. What gain is recognised in profit or loss on the sale?",
       options: ["$350,000", "$50,000", "$300,000", "Nil"],
       answer: 1,
       wrong: { 0: "This measures the gain from original cost and so releases the surplus through profit or loss.", 2: "This is the revaluation surplus, which moves to retained earnings, not profit or loss.", 3: "The sale price exceeds the carrying amount, so there is a gain." },
       why: "Gain on disposal = proceeds $1,050,000 − carrying amount $1,000,000 = $50,000. The $300,000 surplus moves directly to retained earnings.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1d-01", o: "b1d", type: "num", marks: 2, diff: 1,
-      stem: "Keswick Co bought a machine for $84,000. It expects to use it for six years and then sell it for $6,000. It uses the straight-line method. What is the annual depreciation charge? Give your answer to the nearest $.",
+      stem: "Kermura Co bought a machine for $84,000. It expects to use it for six years and then sell it for $6,000. It uses the straight-line method. What is the annual depreciation charge? Give your answer to the nearest $.",
       answer: { value: 13000, dp: 0, unit: "$" },
       steps: [
         "Depreciable amount = $84,000 − $6,000 = $78,000.",
         "Annual charge = $78,000 ÷ 6 = $13,000."
       ],
       why: "Straight-line depreciation spreads the depreciable amount, cost less residual value, evenly over the useful life.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1d-02", o: "b1d", type: "mc", marks: 2, diff: 2,
-      stem: "Lamorna Co bought a vehicle for $64,000 at the start of year 1 and depreciates it at 25% a year on the reducing balance. What is the depreciation charge for year 3?",
+      stem: "Lolvane Co bought a vehicle for $64,000 at the start of year 1 and depreciates it at 25% a year on the reducing balance. What is the depreciation charge for year 3?",
       options: ["$9,000", "$12,000", "$16,000", "$27,000"],
       answer: 0,
       wrong: { 1: "This is the charge for year 2.", 2: "This applies 25% to the original cost, as if the method were straight-line.", 3: "This is the carrying amount at the end of year 3, not the charge." },
       why: "Carrying amounts: $64,000, then $48,000 after year 1 and $36,000 after year 2. Year 3 charge = 25% x $36,000 = $9,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1d-03", o: "b1d", type: "num", marks: 2, diff: 2,
-      stem: "Mevagissey Co bought a press for $450,000. It expects the press to make 200,000 units over its life and then to have a residual value of $50,000. In the first year it made 36,000 units. Using the units of production method, what is the depreciation charge for the first year? Give your answer to the nearest $.",
+      stem: "Mostrel Co bought a press for $450,000. It expects the press to make 200,000 units over its life and then to have a residual value of $50,000. In the first year it made 36,000 units. Using the units of production method, what is the depreciation charge for the first year? Give your answer to the nearest $.",
       answer: { value: 72000, dp: 0, unit: "$" },
       steps: [
         "Depreciable amount = $450,000 − $50,000 = $400,000.",
@@ -700,20 +700,20 @@
         "First-year charge = 36,000 x $2 = $72,000."
       ],
       why: "The units of production method matches depreciation to the use of the asset: depreciable amount ÷ total expected units x units made.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1d-04", o: "b1d", type: "mc", marks: 2, diff: 3,
-      stem: "Newquay Co bought equipment for $120,000 on 1 January 20X1, with a 10-year life and no residual value, using the straight-line method. On 1 January 20X5 it decided that the equipment would last only three more years. What is the depreciation charge for 20X5?",
+      stem: "Nolvar Co bought equipment for $120,000 on 1 January 20X1, with a 10-year life and no residual value, using the straight-line method. On 1 January 20X5 it decided that the equipment would last only three more years. What is the depreciation charge for 20X5?",
       options: ["$12,000", "$17,143", "$24,000", "$40,000"],
       answer: 2,
       wrong: { 0: "This keeps the old charge, ignoring the change in useful life.", 1: "This spreads the original cost over a total life of seven years, as if the earlier years were restated.", 3: "This spreads the original cost over the three remaining years, ignoring depreciation already charged." },
       why: "Carrying amount at 1 January 20X5 = $120,000 − 4 x $12,000 = $72,000, spread over the remaining three years: $24,000. A change in estimate is applied from now on.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1d-05", o: "b1d", type: "num", marks: 2, diff: 2,
-      stem: "Otterham Co bought an aircraft for $30,000,000. Its significant parts are shown below, each depreciated straight-line with no residual value. What is the aircraft's depreciation charge for the first full year? Give your answer to the nearest $.",
+      stem: "Ormel Co bought an aircraft for $30,000,000. Its significant parts are shown below, each depreciated straight-line with no residual value. What is the aircraft's depreciation charge for the first full year? Give your answer to the nearest $.",
       table: { caption: "Parts of the aircraft", head: ["Part", "Cost $", "Useful life"], rows: [["Engines", 6000000, "5 years"], ["Cabin fittings", 4000000, "8 years"], ["Body", 20000000, "25 years"]] },
       answer: { value: 2500000, dp: 0, unit: "$" },
       steps: [
@@ -723,25 +723,25 @@
         "Total = $1,200,000 + $500,000 + $800,000 = $2,500,000."
       ],
       why: "IAS 16 depreciates each part whose cost is significant to the whole separately, over its own useful life.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1d-06", o: "b1d", type: "mc", marks: 2, diff: 1,
-      stem: "Padstow Co bought a property for $5,000,000, of which $1,000,000 is for the land. The building has a useful life of 40 years and no residual value. What is the annual depreciation charge?",
+      stem: "Pondan Co bought a property for $5,000,000, of which $1,000,000 is for the land. The building has a useful life of 40 years and no residual value. What is the annual depreciation charge?",
       options: ["$100,000", "$125,000", "$25,000", "Nil"],
       answer: 0,
       wrong: { 1: "This depreciates the land too, which usually has an unlimited life.", 2: "This depreciates the land and not the building.", 3: "The building has a limited life and must be depreciated." },
       why: "Land is normally not depreciated. The building is: ($5,000,000 − $1,000,000) ÷ 40 = $100,000 a year.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1d-07", o: "b1d", type: "mc", marks: 2, diff: 2,
-      stem: "Quethiock Co's year ends on 31 December. A machine costing $240,000, with a 10-year life and no residual value, was installed and ready for use on 1 October 20X6, but production on it started only on 1 January 20X7. Depreciation is straight-line, charged by month. What is the charge for 20X6?",
+      stem: "Questel Co's year ends on 31 December. A machine costing $240,000, with a 10-year life and no residual value, was installed and ready for use on 1 October 20X6, but production on it started only on 1 January 20X7. Depreciation is straight-line, charged by month. What is the charge for 20X6?",
       options: ["Nil", "$6,000", "$24,000", "$18,000"],
       answer: 1,
       wrong: { 0: "Depreciation starts when the asset is available for use, not when it is first used.", 2: "This charges a full year, though the machine was available for only three months.", 3: "This charges nine months, the period before the machine was ready." },
       why: "Depreciation begins when the asset is available for use: $240,000 ÷ 10 x 3/12 = $6,000 for October to December.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1d-08", o: "b1d", type: "match", marks: 2, diff: 2,
@@ -750,7 +750,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Depreciation continues while an asset is available for use. Useful life, residual value and method are reviewed each year, and changes are changes in estimate applied from now on.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1d-09", o: "b1d", type: "mr", marks: 2, diff: 2,
@@ -759,16 +759,16 @@
       answer: [0, 1],
       wrong: { 2: "Screws are not significant to the cost of the machine.", 3: "Land is usually not depreciated at all.", 4: "Paint is not a significant part; repainting is maintenance." },
       why: "Parts whose cost is significant to the whole asset, with lives that differ from the rest, are depreciated over their own lives.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1d-10", o: "b1d", type: "mc", marks: 2, diff: 2,
-      stem: "Rinsey Co changes the depreciation method of its fleet from straight-line to reducing balance because the vans' benefits are now used up faster. How is this change accounted for?",
+      stem: "Roskano Co changes the depreciation method of its fleet from straight-line to reducing balance because the vans' benefits are now used up faster. How is this change accounted for?",
       options: ["As a change in accounting policy, applied retrospectively", "As the correction of an error", "It is not allowed once a method is chosen", "As a change in accounting estimate, applied from now on"],
       answer: 3,
       wrong: { 0: "IAS 16 says a change in depreciation method is a change in estimate, not of policy.", 1: "The earlier method was reasonable at the time, so there is no error.", 2: "The method must be reviewed and changed when the pattern of use changes." },
       why: "A change in depreciation method reflects a new view of how benefits are used, so it is a change in estimate under IAS 8, applied prospectively.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1d-11", o: "b1d", type: "mc", marks: 2, diff: 2,
@@ -777,7 +777,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: the depreciable amount would be negative, so the charge is nil.", 1: "Statement 1 is also correct: availability, not first use, starts depreciation.", 3: "Both statements follow IAS 16." },
       why: "IAS 16 starts depreciation when the asset is ready for use, and charges none while the residual value is at least the carrying amount.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1d-12", o: "b1d", type: "mc", marks: 2, diff: 1,
@@ -786,7 +786,7 @@
       answer: 3,
       wrong: { 0: "Carrying amount is cost or valuation less accumulated depreciation and impairment.", 1: "Fair value is a market price, not cost less residual value.", 2: "Recoverable amount is the higher of fair value less costs of disposal and value in use." },
       why: "The depreciable amount is what is spread over the useful life: cost or revalued amount less residual value.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1d-13", o: "b1d", type: "mc", marks: 2, diff: 2,
@@ -795,11 +795,11 @@
       answer: 3,
       wrong: { 0: "Expected use is a key factor in the life of plant.", 1: "Physical wear and tear limits how long the plant can be used.", 2: "Technical obsolescence can end its useful life early." },
       why: "Useful life depends on how long the asset will give benefits: use, wear, obsolescence and legal limits. What it cost affects the depreciable amount, not the life.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1d-14", o: "b1d", type: "num", marks: 2, diff: 3,
-      stem: "Saltburn Co's building had a carrying amount at 1 January of $990,000 and was being depreciated at $20,000 a year on its cost. On 1 July it was revalued to $1,170,000, with 39 years of life remaining. The year ends on 31 December. What is the total depreciation charge for the building for the year? Give your answer to the nearest $.",
+      stem: "Saspura Co's building had a carrying amount at 1 January of $990,000 and was being depreciated at $20,000 a year on its cost. On 1 July it was revalued to $1,170,000, with 39 years of life remaining. The year ends on 31 December. What is the total depreciation charge for the building for the year? Give your answer to the nearest $.",
       answer: { value: 25000, dp: 0, unit: "$" },
       steps: [
         "January to June, on cost: $20,000 x 6/12 = $10,000.",
@@ -807,29 +807,29 @@
         "Total charge = $10,000 + $15,000 = $25,000."
       ],
       why: "Depreciation follows the carrying amount in each part of the year: on cost until the revaluation, then on the revalued amount over the remaining life.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1d-15", o: "b1d", type: "mc", marks: 2, diff: 3,
-      stem: "Tintagel Co bought a machine on 1 January 20X2 for $200,000, with a five-year life and a residual value of $20,000, depreciated straight-line. On 1 January 20X4 it revised the residual value to $8,000, with no change in total life. What is the charge for 20X4?",
+      stem: "Tirmis Co bought a machine on 1 January 20X2 for $200,000, with a five-year life and a residual value of $20,000, depreciated straight-line. On 1 January 20X4 it revised the residual value to $8,000, with no change in total life. What is the charge for 20X4?",
       options: ["$36,000", "$38,400", "$40,000", "$30,000"],
       answer: 2,
       wrong: { 0: "This keeps the old charge, ignoring the revised residual value.", 1: "This spreads the cost less the new residual value over five years, restating the earlier years.", 3: "This spreads the carrying amount less the new residual value over four years instead of the three that remain." },
       why: "Carrying amount at 1 January 20X4 = $200,000 − 2 x $36,000 = $128,000. New charge = ($128,000 − $8,000) ÷ 3 = $40,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1e-01", o: "b1e", type: "match", marks: 2, diff: 2,
-      stem: "How should Uffington Co classify each property in its own financial statements?",
+      stem: "How should Ulmora Co classify each property in its own financial statements?",
       rows: ["An office block let to unrelated tenants under operating leases", "Its own head office", "Flats it is building to sell to buyers in the ordinary course of its business", "Land held for its expected rise in value, with no use yet decided"],
       cols: ["Investment property", "Property, plant and equipment", "Inventory"],
       answer: [0, 1, 2, 0],
       why: "Property held for rent or capital growth is investment property, including land whose future use is undecided. Owner-occupied property is property, plant and equipment; property built for sale in the ordinary course of business is inventory.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1e-02", o: "b1e", type: "num", marks: 2, diff: 2,
-      stem: "On 1 January Vellan Co bought a building to let out for $2,500,000, paying legal fees of $50,000 and a property transfer tax of $100,000. It uses the fair value model. At 31 December the building's fair value is $2,900,000. What gain is recognised in profit or loss for the year? Give your answer to the nearest $.",
+      stem: "On 1 January Vormeth Co bought a building to let out for $2,500,000, paying legal fees of $50,000 and a property transfer tax of $100,000. It uses the fair value model. At 31 December the building's fair value is $2,900,000. What gain is recognised in profit or loss for the year? Give your answer to the nearest $.",
       answer: { value: 250000, dp: 0, unit: "$" },
       steps: [
         "Initial cost = $2,500,000 + $50,000 + $100,000 = $2,650,000.",
@@ -837,34 +837,34 @@
         "No depreciation is charged under the fair value model."
       ],
       why: "Investment property is first measured at cost, including transaction costs, then remeasured to fair value with gains and losses in profit or loss.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1e-03", o: "b1e", type: "mc", marks: 2, diff: 2,
-      stem: "Wadebridge Co bought an investment property for $6,000,000 on 1 January, of which $1,000,000 relates to the land. It uses the cost model. The building has a useful life of 50 years and no residual value. At 31 December the property's fair value is $6,400,000. At what amount is the property carried at 31 December?",
+      stem: "Wesmora Co bought an investment property for $6,000,000 on 1 January, of which $1,000,000 relates to the land. It uses the cost model. The building has a useful life of 50 years and no residual value. At 31 December the property's fair value is $6,400,000. At what amount is the property carried at 31 December?",
       options: ["$5,880,000", "$6,000,000", "$5,900,000", "$6,400,000"],
       answer: 2,
       wrong: { 0: "This depreciates the land as well as the building.", 1: "Under the cost model the building is depreciated.", 3: "This is the fair value model; under the cost model fair value is only disclosed." },
       why: "Under the cost model the building is depreciated as under IAS 16: $5,000,000 ÷ 50 = $100,000; carrying amount = $6,000,000 − $100,000 = $5,900,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1e-04", o: "b1e", type: "mc", marks: 2, diff: 3,
-      stem: "Yarcombe Co moved out of an office building on 30 June and let it to tenants. Yarcombe uses the cost model for property, plant and equipment and the fair value model for investment property. At 30 June the building's carrying amount was $700,000 and its fair value $1,000,000. How is the $300,000 difference recognised?",
+      stem: "Yoskona Co moved out of an office building on 30 June and let it to tenants. Yoskona uses the cost model for property, plant and equipment and the fair value model for investment property. At 30 June the building's carrying amount was $700,000 and its fair value $1,000,000. How is the $300,000 difference recognised?",
       options: ["In other comprehensive income, as a revaluation surplus", "In profit or loss, as a fair value gain", "Not recognised until the building is sold", "Deducted from the cost of the building"],
       answer: 0,
       wrong: { 1: "Only changes in fair value after the transfer go to profit or loss; the gain up to the date of change is an IAS 16 revaluation.", 2: "The building is carried at fair value from the transfer, so the difference is recognised now.", 3: "The building's value has risen, so nothing is deducted." },
       why: "When owner-occupied property becomes investment property at fair value, it is revalued under IAS 16 at the date of change: the gain goes to other comprehensive income.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1e-05", o: "b1e", type: "mc", marks: 2, diff: 3,
-      stem: "Zennick Co had carried a building as investment property under the fair value model. On 1 January it moved its own staff into the building, when its fair value was $1,500,000 and its remaining useful life 30 years. What is the depreciation charge for the year?",
+      stem: "Zelvux Co had carried a building as investment property under the fair value model. On 1 January it moved its own staff into the building, when its fair value was $1,500,000 and its remaining useful life 30 years. What is the depreciation charge for the year?",
       options: ["Nil, as the fair value model still applies", "$100,000, over the building's first 15 years", "Based on the building's original cost", "$50,000, based on the fair value at the change of use"],
       answer: 3,
       wrong: { 0: "Once owner-occupied, the building is IAS 16 property and is depreciated.", 1: "Depreciation is spread over the remaining 30 years from the deemed cost.", 2: "The fair value at the date of change becomes the deemed cost." },
       why: "On transfer from investment property at fair value to owner-occupation, the fair value at the date of change is the deemed cost: $1,500,000 ÷ 30 = $50,000 a year.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1e-06", o: "b1e", type: "mr", marks: 2, diff: 2,
@@ -873,7 +873,7 @@
       answer: [0, 1],
       wrong: { 2: "That is the IAS 16 revaluation model; IAS 40 takes changes to profit or loss.", 3: "The chosen model applies to all investment property.", 4: "Fair value is measured at every reporting date." },
       why: "Under the fair value model the property is remeasured at each reporting date, changes go to profit or loss, and depreciation is not charged.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1e-07", o: "b1e", type: "match", marks: 2, diff: 2,
@@ -882,16 +882,16 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "Investment property is first measured at cost including transaction costs. The cost model requires fair value to be disclosed. Owner-occupied property is IAS 16 property, and no depreciation is charged under the fair value model.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1e-08", o: "b1e", type: "mc", marks: 2, diff: 3,
-      stem: "Abberley Co owns a warehouse that it lets to its wholly owned subsidiary, which uses it to store its goods. How is the warehouse classified?",
-      options: ["Investment property in both Abberley's own and the group statements", "Property, plant and equipment in both sets of statements", "Investment property in Abberley's own statements; property, plant and equipment in the group statements", "Property, plant and equipment in Abberley's own statements; investment property in the group statements"],
+      stem: "Ankan Co owns a warehouse that it lets to its wholly owned subsidiary, which uses it to store its goods. How is the warehouse classified?",
+      options: ["Investment property in both Ankan's own and the group statements", "Property, plant and equipment in both sets of statements", "Investment property in Ankan's own statements; property, plant and equipment in the group statements", "Property, plant and equipment in Ankan's own statements; investment property in the group statements"],
       answer: 2,
-      wrong: { 0: "The group as one entity occupies the warehouse, so it is not investment property in the group statements.", 1: "For Abberley alone, the warehouse is let to another company to earn rent.", 3: "This reverses the classification in the two sets of statements." },
-      why: "For Abberley alone the warehouse earns rent, so it is investment property. The group uses it itself, so in the consolidated statements it is owner-occupied property, plant and equipment.",
-      rev: []
+      wrong: { 0: "The group as one entity occupies the warehouse, so it is not investment property in the group statements.", 1: "For Ankan alone, the warehouse is let to another company to earn rent.", 3: "This reverses the classification in the two sets of statements." },
+      why: "For Ankan alone the warehouse earns rent, so it is investment property. The group uses it itself, so in the consolidated statements it is owner-occupied property, plant and equipment.",
+      rev: ['solve', 'fact']
     },
     {
       id: "b1e-09", o: "b1e", type: "mc", marks: 2, diff: 1,
@@ -900,7 +900,7 @@
       answer: 0,
       wrong: { 1: "Its value may be higher or lower; the reason is how it earns its returns.", 2: "Investment property is often sold; some is held for capital growth.", 3: "Investment property is owned, or held under a lease, by the entity." },
       why: "Investment property earns rent or capital growth on its own, not by being used with other assets in the business, so its fair value says more to users than depreciation of its cost.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1e-10", o: "b1e", type: "mc", marks: 2, diff: 2,
@@ -909,7 +909,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: all changes in fair value go to profit or loss.", 1: "Statement 1 is also correct: one model applies to all investment property.", 3: "Both statements follow IAS 40." },
       why: "IAS 40 requires the chosen model to be applied to all investment property, and under the fair value model every gain or loss goes to profit or loss.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1e-11", o: "b1e", type: "mc", marks: 2, diff: 1,
@@ -918,20 +918,20 @@
       answer: 3,
       wrong: { 0: "Owner-occupied property is used in the business and falls under IAS 16.", 1: "This is not a category under IFRS.", 2: "Property held for sale in the ordinary course of business is inventory." },
       why: "IAS 40 defines investment property as property held to earn rentals, for capital appreciation, or both.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1e-12", o: "b1e", type: "mc", marks: 2, diff: 2,
-      stem: "Which of the following is NOT investment property for Bodinnick Co?",
+      stem: "Which of the following is NOT investment property for Bembor Co?",
       options: ["A shop it lets to a retailer", "Land it holds for a rise in value", "A hotel it runs, providing cleaning, meals and reception", "An empty building it plans to let"],
       answer: 2,
       wrong: { 0: "A shop let to a third party earns rentals.", 1: "Land held for capital appreciation is investment property.", 3: "A vacant building held to be let is investment property." },
       why: "Running a hotel means providing significant services to guests: the property is used in the business, so it is owner-occupied property, plant and equipment.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1e-13", o: "b1e", type: "num", marks: 2, diff: 3,
-      stem: "Carnon Co, a property developer, carried a completed building in inventory at $800,000. On 1 October it signed a lease to let the building to a tenant and from then on held it for rent. Its fair value that day was $1,100,000. Carnon uses the fair value model. What amount is recognised in profit or loss on the transfer? Give your answer to the nearest $.",
+      stem: "Cormis Co, a property developer, carried a completed building in inventory at $800,000. On 1 October it signed a lease to let the building to a tenant and from then on held it for rent. Its fair value that day was $1,100,000. Cormis uses the fair value model. What amount is recognised in profit or loss on the transfer? Give your answer to the nearest $.",
       answer: { value: 300000, dp: 0, unit: "$" },
       steps: [
         "The change of use moves the building from inventory to investment property at fair value.",
@@ -939,31 +939,31 @@
         "On a transfer from inventory, the difference goes to profit or loss."
       ],
       why: "IAS 40 recognises in profit or loss any difference between an inventory property's carrying amount and its fair value at the date it becomes investment property under the fair value model.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1e-14", o: "b1e", type: "mc", marks: 2, diff: 2,
-      stem: "Devoran Co uses the fair value model. Its investment property was valued at $4,200,000 last year and is now worth $3,900,000. How is the change treated?",
+      stem: "Dembeth Co uses the fair value model. Its investment property was valued at $4,200,000 last year and is now worth $3,900,000. How is the change treated?",
       options: ["A loss of $300,000 in other comprehensive income", "Depreciation of $300,000", "No entry, as the property is not sold", "A loss of $300,000 in profit or loss"],
       answer: 3,
       wrong: { 0: "IAS 40 fair value changes go to profit or loss, not other comprehensive income.", 1: "No depreciation is charged under the fair value model; the fall is a fair value loss.", 2: "The property is remeasured at every reporting date." },
       why: "Under the fair value model the property is remeasured to $3,900,000 and the $300,000 fall is a loss in profit or loss.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1e-15", o: "b1e", type: "mc", marks: 2, diff: 2,
-      stem: "Egloshayle Co has bought an office block to let. Which of the following is included in the block's initial cost under IAS 40?",
+      stem: "Eskux Co has bought an office block to let. Which of the following is included in the block's initial cost under IAS 40?",
       options: ["Losses made before the planned number of tenants moved in", "Rent-free periods given to the first tenants", "Start-up costs of the letting business", "Legal fees for the purchase"],
       answer: 3,
       wrong: { 0: "IAS 40 excludes operating losses incurred before the property reaches its planned occupancy.", 1: "Incentives to tenants are part of accounting for the leases, not the cost of the property.", 2: "Start-up costs are expensed unless needed to bring the property to working condition." },
       why: "Investment property is first measured at cost, which includes directly attributable transaction costs such as legal fees and property transfer taxes.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
     {
       id: "mtq-b1-01", area: "b", o: ["b1a", "b1c", "b1d", "b1e"],
-      scenario: "Wolverton Co prepares statements to 31 December 20X6. On 1 January 20X6 it borrowed $10,000,000 at 6% a year to build a factory. Construction ran from 1 March to 31 October 20X6, when the factory was complete and ready for use; it will be depreciated straight-line over 40 years from then. Until spent, part of the loan was invested, earning $40,000 during construction. On 1 January 20X6 Wolverton also revalued its office building, which had cost $2,500,000 ten years earlier with a 50-year life, to $2,800,000; its remaining life is unchanged, and Wolverton transfers excess depreciation to retained earnings. On the same day it bought a warehouse to let to tenants for $3,000,000 plus legal fees of $60,000; its fair value at 31 December 20X6 was $3,400,000, and Wolverton uses the fair value model.",
+      scenario: "Wilvura Co prepares statements to 31 December 20X6. On 1 January 20X6 it borrowed $10,000,000 at 6% a year to build a factory. Construction ran from 1 March to 31 October 20X6, when the factory was complete and ready for use; it will be depreciated straight-line over 40 years from then. Until spent, part of the loan was invested, earning $40,000 during construction. On 1 January 20X6 Wilvura also revalued its office building, which had cost $2,500,000 ten years earlier with a 50-year life, to $2,800,000; its remaining life is unchanged, and Wilvura transfers excess depreciation to retained earnings. On the same day it bought a warehouse to let to tenants for $3,000,000 plus legal fees of $60,000; its fair value at 31 December 20X6 was $3,400,000, and Wilvura uses the fair value model.",
       table: { caption: "Spending on the factory, excluding interest", head: ["Item", "$"], rows: [["Site clearance", 400000], ["Materials and contractors", 11000000], ["Architects' fees", 600000], ["Training staff to run the new lines", 150000], ["Opening ceremony", 50000]] },
       items: [
         {
@@ -976,7 +976,7 @@
             "Less investment income on unspent funds: $400,000 − $40,000 = $360,000."
           ],
           why: "IAS 23 capitalises interest on a specific loan from when work starts to when the asset is substantially complete, less income on funds not yet spent.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b1-01-2", type: "mr", marks: 2, diff: 1,
@@ -985,16 +985,16 @@
           answer: [0, 1],
           wrong: { 2: "Training concerns staff, not the condition of the factory, so it is an expense.", 3: "An opening ceremony is not needed to make the factory ready for use." },
           why: "Site preparation and professional fees are directly attributable costs of bringing the factory to working condition.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b1-01-3", type: "mc", marks: 2, diff: 3,
-          stem: "The factory's total cost, including capitalised interest, is $12,360,000. What is its depreciation charge for 20X6?",
-          options: ["$309,000", "$51,500", "$50,000", "$206,000"],
+          stem: "Which of the following gives the factory's depreciation charge for 20X6?",
+          options: ["Its cost excluding capitalised interest ÷ 40 x 2/12", "Its total cost, including capitalised interest, ÷ 40 x 2/12", "Its total cost, including capitalised interest, ÷ 40 x 12/12", "Its total cost, including capitalised interest, ÷ 40 x 10/12"],
           answer: 1,
-          wrong: { 0: "This charges a full year, though the factory was ready only on 31 October.", 2: "This leaves the capitalised interest out of the depreciable amount: $12,000,000 ÷ 40 x 2/12.", 3: "This depreciates from 1 March, when work started, not from when the factory was ready." },
-          why: "Depreciation starts when the asset is available for use: $12,360,000 ÷ 40 x 2/12 = $51,500 for November and December.",
-          rev: []
+          wrong: { 0: "Capitalised interest is part of the factory's cost, so it is depreciated with the rest.", 2: "This charges a full year, though the factory was ready only on 31 October.", 3: "This depreciates from 1 March, when work started, not from when the factory was ready for use." },
+          why: "The depreciable amount is the factory's whole cost, capitalised interest included, and depreciation starts when the asset is available for use: two months, November and December, of a 40-year life.",
+          rev: ['fact']
         },
         {
           id: "mtq-b1-01-4", type: "mc", marks: 2, diff: 3,
@@ -1003,19 +1003,19 @@
           answer: 2,
           wrong: { 0: "This ignores the transfer of excess depreciation for 20X6.", 1: "This deducts the whole new depreciation charge of $70,000 instead of the $20,000 excess.", 3: "This deducts the old depreciation charge of $50,000 instead of the $20,000 excess." },
           why: "Carrying amount before = $2,500,000 − 10 x $50,000 = $2,000,000; surplus = $800,000. New depreciation $2,800,000 ÷ 40 = $70,000; excess $20,000 is transferred: $780,000.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b1-01-5", type: "match", marks: 2, diff: 2,
-          stem: "Are these statements about the warehouse in Wolverton's statements for 20X6 true or false?",
+          stem: "Are these statements about the warehouse in Wilvura's statements for 20X6 true or false?",
           rows: ["It is first recognised at $3,060,000", "A gain of $340,000 is recognised in other comprehensive income", "It is carried at $3,400,000 at 31 December 20X6", "Depreciation is charged on the warehouse for 20X6"],
           cols: ["True", "False"],
           answer: [0, 1, 0, 1],
           why: "Investment property is first measured at cost with transaction costs, $3,060,000, then at fair value, $3,400,000. The $340,000 gain goes to profit or loss, and no depreciation is charged under the fair value model.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['fact']
     }
   ],
   cr: []

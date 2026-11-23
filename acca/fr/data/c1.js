@@ -376,7 +376,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "IFRS 5 separates discontinued operations so forecasts can start from the continuing business, and IAS 10 requires material non-adjusting events after the year end to be disclosed. Historical cost is what was paid, not current value, and nothing guarantees the future.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     // c1b: how financial statements can be shaped
     {
@@ -523,7 +523,7 @@
       answer: 2,
       wrong: { 0: "Delaying payments keeps cash in the bank at the year end.", 1: "The cash received raises the bank balance, though it should be shown as a loan.", 3: "Early collection turns receivables into cash at the year end, even if the discount costs more than it is worth." },
       why: "An impairment of goodwill reduces profit and assets but moves no cash, so the bank balance is unchanged. The other three each bring cash in, or keep it, at the year end.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-12", o: "c1b", type: "mc", marks: 2, diff: 2,

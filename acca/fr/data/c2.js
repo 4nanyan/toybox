@@ -397,7 +397,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: adding equity to the denominator makes it bigger, so debt ÷ (debt + equity) is the lower figure. Statement 1 is right.", 2: "Statement 2 is wrong: debt ÷ (debt + equity) is always below debt ÷ equity when both are positive.", 3: "Statement 1 is right: (profit ÷ revenue) x (revenue ÷ capital employed) = profit ÷ capital employed." },
       why: "Margin x turnover cancels revenue, leaving profit ÷ capital employed. With debt of 40 and equity of 60, debt ÷ equity is 66.7% but debt ÷ (debt + equity) only 40%: the second measure is always the lower.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     // c2b: interpreting ratios
     {
@@ -531,7 +531,7 @@
       answer: 3,
       wrong: { 0: "This is total growth: 11.7 ÷ 9.0, including the new subsidiary.", 1: "This removes the subsidiary but leaves the one-off costs charged: 9.6 ÷ 9.0.", 2: "This deducts the one-off costs a second time: (11.7 − 2.1 − 0.4) ÷ 9.0." },
       why: "Original business = 11.7 − 2.1 + 0.4 = $10.0m: the subsidiary's profit is taken out and the one-off costs, already deducted, are added back. Growth = (10.0 − 9.0) ÷ 9.0 x 100 = 11.1%.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-15", o: "c2b", type: "mc", marks: 2, diff: 2,
@@ -1151,10 +1151,10 @@
             { p: "A balanced conclusion: performance fell and liquidity is strained; recovery depends on the factory, renegotiating or ending the Brightway terms and passing on steel costs.", m: 1 }
           ],
           model: "Performance. Revenue rose by almost 22%, as the directors say, but the Brightway contract brought in $9.0m, more than the whole increase of $8.4m. Without it, revenue would have fallen slightly, from $38.4m to $37.8m, so the growth came from one low-price contract rather than from existing customers. The price of that growth shows in the margins. The gross profit margin fell from 34.1% to 28.0%. The Brightway contract earns only 15.0%, which explains much of the fall, but even without it the margin fell to 31.1%. This suggests that the sharp rise in steel prices has not been passed on to other customers. Gross profit was unchanged at $13.1m, so Hadlow did a great deal more work for no more gross profit. The operating margin fell from 16.0% to 12.0%, and operating profit fell by $530,000, as operating expenses also rose, perhaps from running the new factory and serving the contract. ROCE fell sharply from 18.2% to 12.4%, because of both the lower margin and the slower asset turnover (1.14 to 1.03 times). Part of this is timing: the $13.5m factory is in capital employed in full but only began production in October, so a full year of its output should lift turnover and ROCE in 20X6, provided it can be sold at a reasonable margin.\n\nPosition. Liquidity has clearly weakened. The current ratio fell from 2.13:1 to 1.41:1 and the quick ratio from 1.23:1 to 0.77:1, and a cash balance of $1.35m has become an overdraft of $1.95m. Working capital has absorbed cash. Receivables days rose from 40 to 60, mainly because Brightway takes 120 days to pay, though other customers have also slowed to about 46 days. Inventory days rose from 59 to 69, perhaps as the new factory's output built up. Hadlow seems to have answered by paying its own suppliers later: payables days rose from 44 to 74, which risks losing credit or supplies at a time when steel is scarce and dear. The factory cost $13.5m, but only $9.0m was raised as long-term debt; the rest came from cash and the overdraft, short-term money used for a long-term asset, and the $1.0m dividend was still paid. Gearing rose from 17.4% to 44.7%, or more if the overdraft is included, and interest cover fell from 20.5 to 6.7 times. That cover is still comfortable, but the trend is clearly towards more risk.\n\nConclusion. The directors' claim is not supported. Revenue grew, but operating profit and profit before tax (down from $5.85m to $4.78m) both fell, and the financial position is weaker. Hadlow should seek long-term finance for the factory to replace the overdraft, review whether the Brightway contract is worth renewing on its present terms, and pass on steel price rises. The bank will want cash flow forecasts showing how the overdraft will be cleared.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         }
       ],
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "cr-c2-02", area: "c", o: ["c2a", "c2b", "c2c"],
@@ -1242,10 +1242,10 @@
             { p: "Conclusion on the chairman's statement: Sorrel has improved the group's margins, but the original business is weakening and the group carries much more debt; 'transformed' overstates it until a full year is seen.", m: 1 }
           ],
           model: "Performance. Group revenue rose by about 39%, from $45.0m to $62.4m, but $14.4m of this is Sorrel's six months since acquisition. Pelling's own revenue grew by only 6.7%, so most of the growth was bought. The group's margins improved: the gross margin rose from 28.0% to 29.9% and the operating margin from 10.0% to 11.9%. This is entirely the effect of Sorrel, which earns a gross margin of 39.6% and an operating margin of 25.0%, far above Pelling's. Pelling's own business has weakened. Its gross margin fell from 28.0% to 27.0%, probably because energy costs rose and could not be passed on, and its operating margin fell from 10.0% to 9.2%, even after adding back the $0.6m of acquisition costs, which are one-off and should not be counted in the trend. Sorrel is clearly a valuable business: it earned $3.6m in six months, nearly as much as Pelling's own underlying profit for the whole year.\n\nThe return on capital does not yet show this. ROCE was roughly flat at about 10.5% (10.6% in 20X4) and net asset turnover fell from 1.06 to 0.88 times. This is because the year-end statement includes all of Sorrel's net assets and $8.2m of goodwill, but only six months of its revenue and profit, and because the acquisition costs reduced profit. With a full year of Sorrel and no acquisition costs, ROCE would be much higher, roughly 16% on these figures, so 20X5 understates the return on the deal.\n\nPosition. The acquisition was financed mainly by debt. Gearing rose from 26.9% to 69.4% and interest cover fell from 8.3 to 6.5 times. Only six months of interest on the new $20.0m loan notes is included; a full year adds about $0.6m, which would cut cover to about 4 times on the same profit. The group remains able to pay its interest, but its financial risk is much higher, and a fall in profit at Pelling would now matter more. Liquidity is tighter: the current ratio fell from 1.62:1 to 1.15:1, as $6.0m of cash went towards the purchase. Shareholders should also note that 20% of Sorrel's profits belong to the non-controlling interest.\n\nConclusion. The chairman is right that Sorrel has lifted the group's margins and promises a much better return over a full year. But 'transformed' overstates it: the original business is losing margin to rising energy costs and grew only slowly, and the group now carries far more debt. A fair judgement needs a full year of Sorrel's results.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         }
       ],
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "cr-c2-03", area: "c", o: ["c2a", "c2c", "c2e"],
@@ -1334,10 +1334,10 @@
             { p: "Further information: the likelihood of renewal, whether the two services are comparable (hot meals, days a week), and evidence of outcomes for users.", m: 1 }
           ],
           model: "Use of funds. Cresswell spends 91.1% of its expenditure on its meals service, against 81.1% at Meadowbank, so on this measure more of each dollar reaches older people. Meadowbank's costs of raising funds are higher, 15 cents for each dollar donated against Cresswell's 7 cents, but this spending supports a broad base of donations from many individuals that grew by 9% in the year, while Cresswell's donations grew by only 2%. Meadowbank's meals service itself costs less per meal, $2.84 against $2.93, probably because its 210 volunteers keep delivery costs down; but once fundraising and support costs are included, Cresswell is cheaper, at about $3.21 a meal against $3.51. Cresswell is also the larger service, delivering 1.22 million meals against 0.81 million.\n\nFinancial position and risk. The key difference is Cresswell's dependence on a single contract. Its grants from one local authority make up 64.3% of its income, and the contract ends in March 20X7 with no promise of renewal. If it is not renewed, Cresswell would lose $2.7m of its $4.2m income and would have to cut its service sharply, within the first year of the Foundation's grant; $500,000 a year could not fill that gap. It has little to fall back on: its unrestricted reserves cover only 1.3 months of spending, against Meadowbank's 5.0 months, and its current ratio of 0.85:1 suggests it could already struggle to pay its short-term debts. Its surplus of $280,000 is larger than Meadowbank's $150,000, but both are small, as is right for charities, and Cresswell's does not make up for these risks. Meadowbank's position is sound, with a current ratio of 1.56:1 and diversified income.\n\nQuality and need. Meadowbank's users rate its service more highly (92% against 81%), and its waiting list of 120 people shows a need that the Foundation's grant could meet straight away, while Cresswell has only 15 waiting.\n\nAdvice. The case for Cresswell is its efficiency and scale: more of its spending reaches the meals, it raises money cheaply and its total cost per meal is lower. The case for Meadowbank is its lower cost of the meals service itself, its users' higher satisfaction, its waiting list and its secure finances. Weighing them, the decisive point is the risk to Cresswell's main income in the first year of a three-year grant, so I advise the Foundation to support Meadowbank, where the grant can meet unmet need straight away, about 176,000 more meals a year at its present cost. A grant to Cresswell could be justified, but only if it were made conditional on the contract being renewed, or released year by year. Before deciding, it should ask whether the two services are alike (hot or cold meals, days a week), and for evidence of the outcomes each achieves for its users.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         }
       ],
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "cr-c2-04", area: "c", o: ["c2a", "c2b", "c2c", "c2e"],
@@ -1433,10 +1433,10 @@
             { p: "Balanced conclusion: margins and cash collection are better, but return on capital and financial risk are worse in the short term; the change will be proved by full-year and renewal results.", m: 1 }
           ],
           model: "Performance. Revenue fell by 12%, from $30.0m to $26.4m. Equipment sales fell by 40% as customers switched to renting, and the new rental line, which ran for only nine months, brought in $8.4m. The chief executive is right that margins are higher. The gross margin rose from 30.0% to 35.7% because rentals earn 50.0%, against 29.0% on equipment sales, which slipped slightly from 30.0%. The operating margin rose from 14.0% to 16.4%, and operating profit rose a little, from $4.2m to $4.32m.\n\nThe cost of the change is capital. Ferrand now owns a rental fleet with a carrying amount of $17.1m that earned only 0.49 times its value in revenue. Net asset turnover therefore halved, from 1.71 to 0.84 times, and ROCE fell from 23.9% to 13.8%, despite the better margin. Part of this is timing: the fleet is in capital employed in full but earned for only nine months. A full year of rentals would be about $11.2m, and contracts already signed promise $27.6m more over their terms, so revenue should now be more recurring and predictable and ROCE should recover in part. Even so, renting will probably always need more capital for each $1 of revenue than selling.\n\nWorking capital and cash. Collecting by direct debit has cut receivables days from 70 to 50, which supports the claim of fewer bad debts, and inventory days fell from 90 to 75 as fewer machines are held for sale. Payables days fell from 59 to 49. Liquidity remains strong, with a current ratio of 2.81:1. Operating cash flow of $7.87m was high, but part of it came from releasing inventory and receivables, which will not be repeated.\n\nFinancial position. The fleet cost $19.0m and was paid for largely by the new $12.5m loan. Gearing rose from 16.6% to 91.4% and interest cover fell from 16.8 to 4.8 times; profit before tax actually fell, from $3.95m to $3.42m, because of the higher interest. Ferrand is now much more exposed to a fall in profit or a rise in interest rates. The new model also brings new risks: gyms may cancel or fail, machines may wear out or go out of date faster than their depreciation assumes, and Ferrand bears the servicing costs. Shareholders should ask for the contracts' cancellation terms, the fleet's expected life and resale values, and renewal rates.\n\nConclusion. The chief executive's claims about margins and bad debts are supported, but 'a better business' is not yet proven. Return on capital has fallen and financial risk has risen sharply. The change will be justified only if full-year rental income, renewals and the life of the machines bear out the plan.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         }
       ],
-      rev: ['fact']
+      rev: ['solve', 'fact']
     }
   ]
 };

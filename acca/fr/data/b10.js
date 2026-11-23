@@ -495,7 +495,7 @@
       answer: 3,
       wrong: { 0: "This is the finance income for 20X5; the receivable has grown since.", 1: "This spreads the $315,000 discount straight-line, but interest compounds on the growing balance.", 2: "This is the total discount over two years, not one year's income." },
       why: "Revenue and the receivable start at $1,815,000 / 1.21 = $1,500,000. The receivable is $1,500,000 x 1.10 = $1,650,000 at 31 December 20X5, so finance income for 20X6 = 10% x $1,650,000 = $165,000.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     // b10b: over time or at a point in time; measuring progress
     {
@@ -1105,7 +1105,7 @@
       answer: 2,
       wrong: { 0: "This values the unsold goods at the price to the dealer; inventory is at cost.", 1: "Unsold goods on consignment are still Dacre's.", 3: "This is the cost of the goods sold, which is cost of sales." },
       why: "Unsold consigned goods stay in the consignor's inventory at cost: 40% x $280,000 = $112,000.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "b10e-06", o: "b10e", type: "mc", marks: 2, diff: 2,
@@ -1291,7 +1291,7 @@
       answer: 0,
       wrong: { 1: "This sets cost of sales equal to revenue, recognising no loss.", 2: "This charges every cost of the contract, past and future.", 3: "This matches costs with progress but leaves out the 70% of the loss still to come." },
       why: "Progress = $3,000,000 / $10,000,000 = 30%, so revenue = 30% x $9,000,000 = $2,700,000. The whole expected loss of $1,000,000 is recognised now, so cost of sales = $2,700,000 + $1,000,000 = $3,700,000.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "b10f-07", o: "b10f", type: "mc", marks: 2, diff: 2,
@@ -1420,7 +1420,7 @@
           answer: 2,
           wrong: { 0: "Neither the length of a contract nor a fixed price is one of the IFRS 15 tests.", 1: "Billing as work goes on does not show who controls the work.", 3: "That test fits services used up as they are given, such as cleaning; a warehouse is an asset that lasts, so the test that applies is control of the asset as it is built." },
           why: "The warehouse is built on the customer's land, so the customer controls it as it is created: one of the three over-time tests.",
-          rev: ["fact"]
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b10-01-2", type: "num", marks: 2, diff: 2,
@@ -1475,7 +1475,7 @@
           rev: ["solve", "fact"]
         }
       ],
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "mtq-b10-02", area: "b", o: ["b10a", "b10d", "b10e"],
