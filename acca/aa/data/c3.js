@@ -603,7 +603,7 @@
       options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: a three-way match is precise enough to catch a misstated invoice, so it is a direct control.", 2: "Statement 2 is wrong, so both cannot be right.", 3: "Statement 1 correctly describes indirect controls." },
-      why: "Direct controls address a risk at the assertion level, as a three-way match does. Indirect controls, such as the control environment, monitoring and general IT controls, support them.",
+      why: "Direct controls address a risk at the assertion level, as a three-way match does. Indirect controls, such as the control environment and monitoring, support them.",
       rev: []
     },
     {
@@ -1674,7 +1674,7 @@
       stem: "Wexcarran Co's internal auditors check a sample of assets in the register to the factory floor each year. This control mainly addresses which assertion?",
       options: ["Completeness", "Existence", "Classification", "Presentation"],
       answer: 1,
-      wrong: { 0: "Tracing from register to floor finds missing assets, not unrecorded ones; that would need floor to register.", 2: "Classification concerns the accounts used.", 3: "Presentation concerns how items are shown and described." },
+      wrong: { 0: "Register to floor tests whether recorded assets exist; completeness would need tracing from floor to register.", 2: "Classification concerns the accounts used.", 3: "Presentation concerns how items are shown and described." },
       why: "Starting from the register and finding each asset shows that the assets recorded really exist.",
       rev: []
     },

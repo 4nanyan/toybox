@@ -441,7 +441,7 @@
       stem: "In which situation would negative confirmation requests alone be most appropriate for receivables?",
       options: [
         "A few large balances with a history of disputes",
-        "Many small, similar balances, low assessed risk and effective controls",
+        "Many small, similar balances at low risk",
         "Balances with customers who rarely answer letters",
         "A new client whose credit control has not been tested"
       ],
@@ -499,7 +499,7 @@
         "Issue a disclaimer of opinion",
         "Send the request anyway without telling the client",
         "Drop the balance from the sample and choose another",
-        "Ask why, judge if the reason is valid, and do other procedures"
+        "Ask why and seek other evidence"
       ],
       answer: 3,
       wrong: { 0: "An opinion is considered only after the reasons and alternative evidence are assessed.", 1: "Confirmation requests are sent with the client's permission.", 2: "Swapping the balance hides the problem and leaves a large balance untested." },
@@ -535,7 +535,7 @@
       options: [
         "Confirm the balance with the customer",
         "Agree the original invoices to dispatch notes",
-        "Read the administrator's correspondence on the expected payout",
+        "Read the administrator's letters on payout",
         "Test the cut-off of sales to the customer"
       ],
       answer: 2,
@@ -613,7 +613,7 @@
       id: "d4a-15", o: "d4a", type: "mc", marks: 2, diff: 2,
       stem: "Kilvaro Co's receivables collection period rose from 42 to 71 days while sales were steady. What does this most suggest for the audit?",
       options: [
-        "A higher risk that receivables are overstated through doubtful debts",
+        "A higher risk of overstated receivables",
         "A higher risk that revenue is understated",
         "Lower risk, as customers are buying more on credit",
         "Payables are probably understated"
@@ -697,7 +697,7 @@
       stem: "Oxvelin Co uses perpetual inventory records with counts of different lines through the year, and no year-end count. What should the auditor do?",
       options: [
         "Insist on a full count at the year end",
-        "Attend one or more counts and test that differences are corrected",
+        "Attend some counts and test the records",
         "Rely on the records without attending any count",
         "Confirm inventory with suppliers"
       ],
@@ -722,7 +722,7 @@
         "Reviewing the client's count instructions",
         "Reviewing last year's count working papers",
         "Finding out which sites hold material inventory",
-        "Testing the final inventory listing to the count sheets"
+        "Testing the final listing to count sheets"
       ],
       answer: 3,
       wrong: { 0: "Instructions are reviewed in advance so weaknesses can be raised before the count.", 1: "Last year's problems help plan this year's attendance.", 2: "Knowing the sites lets the auditor decide where to attend." },
@@ -748,7 +748,7 @@
       stem: "The last goods received note at Ravelquin Co's year-end count was GRN 4517. At the final audit, the auditor finds that the invoice for GRN 4520, for goods received on 2 January, was recorded in December purchases and payables. The goods were not counted. What is the effect?",
       options: [
         "Inventory is understated and payables are correct",
-        "Purchases and payables are overstated; inventory is correct",
+        "Purchases and payables are overstated",
         "Inventory and payables are both overstated",
         "There is no effect, as the goods arrived soon after"
       ],
@@ -805,7 +805,7 @@
       stem: "Illness in the audit team, which could not have been foreseen, meant no one attended Varneck Co's year-end count. Inventory is material. What should the auditor do?",
       options: [
         "Issue a qualified opinion straight away",
-        "Make or observe test counts on a later date and test the movements since",
+        "Count on a later date and test movements",
         "Rely on the client's count sheets alone",
         "Obtain a written representation on inventory instead"
       ],
@@ -886,7 +886,7 @@
         "A written representation from Estravin's directors only",
         "A copy of the warehouse company's invoice for storage",
         "Estravin's own records of goods sent to the warehouse only",
-        "Confirmation of the quantities from the warehouse company, or an inspection"
+        "Confirmation from the holder, or inspection"
       ],
       answer: 3,
       wrong: { 0: "A representation cannot replace evidence of existence of material inventory.", 1: "A storage invoice shows a service was billed, not the quantities held.", 2: "The client's own records do not show what is held now." },
@@ -913,7 +913,7 @@
       options: [
         "Inventory is understated, as fewer units were made",
         "There is no risk, as overheads must be absorbed in full",
-        "Inventory is overstated, as each unit carries too much overhead",
+        "Inventory is overstated by excess overhead",
         "Cost of sales is overstated, as overheads were expensed"
       ],
       answer: 2,
@@ -1143,7 +1143,7 @@
       id: "d4d-11", o: "d4d", type: "mc", marks: 2, diff: 1,
       stem: "How should the auditor test Wendravi Co's year-end liability for payroll taxes owed to the tax authority?",
       options: [
-        "Agree it to the payment made to the tax authority after the year end",
+        "Agree it to the payment made after the year end",
         "Agree it to the payroll for the first month of next year",
         "Ask the payroll manager to confirm it",
         "Compare it with the liability at the start of the year"
@@ -1188,7 +1188,7 @@
         "Property is understated",
         "Repairs expense is overstated",
         "Payables are overstated",
-        "Repairs have been capitalised, overstating assets and profit"
+        "Repairs have been capitalised"
       ],
       answer: 3,
       wrong: { 0: "Capitalising repairs would raise property, not lower it.", 1: "The fall in the expense suggests it is understated.", 2: "Where the cost is recorded does not change the payable." },
@@ -1214,7 +1214,7 @@
       stem: "How should a bank confirmation letter for Belvarra Co be sent and returned?",
       options: [
         "Sent by the client, returned to the client",
-        "Sent by the auditor with the client's authority, returned to the auditor",
+        "Auditor sends it with consent; bank replies to auditor",
         "Sent by the auditor without telling the client, returned to the auditor",
         "Sent by the client, returned to the auditor"
       ],
@@ -1245,7 +1245,7 @@
         "Agree them to the cash book only",
         "Ask the payees to confirm them",
         "Add them to the bank balance without testing",
-        "Trace them to after-date bank statements and check their dates"
+        "Trace them to after-date bank statements"
       ],
       answer: 3,
       wrong: { 0: "The cash book is the client's own record; it does not show the cheques were real or sent.", 1: "Confirming each payee is impractical and unnecessary.", 2: "Reconciling items must be tested, as they could hide errors or fraud." },
@@ -1256,7 +1256,7 @@
       id: "d4e-04", o: "d4e", type: "mc", marks: 2, diff: 2,
       stem: "An outstanding lodgement of $46,000 on Elquora Co's year-end reconciliation was credited by the bank 22 days after the year end. What does this suggest?",
       options: [
-        "The money may not have been banked by the year end, overstating cash",
+        "Cash may be overstated at the year end",
         "Cash is understated by $46,000",
         "Nothing, as the money was eventually banked",
         "The bank made an error"
@@ -1493,7 +1493,7 @@
         "Repeat the valuation using the audit team",
         "Accept it, as surveyors are qualified",
         "Ask the directors to confirm the values in writing only",
-        "Assess the surveyor's competence, capabilities and objectivity"
+        "Assess the surveyor's competence and objectivity"
       ],
       answer: 3,
       wrong: { 0: "The audit team lacks the expertise; that is why a valuer is used.", 1: "Qualifications alone do not show the work is reliable or the valuer objective.", 2: "A representation does not test the valuation." },
@@ -1514,7 +1514,7 @@
       stem: "Xelvara Co has capitalised $400,000 of costs of developing a new product. Which procedure best tests whether the project meets the criteria for capitalisation?",
       options: [
         "Agreeing the costs to the asset register",
-        "Reviewing budgets, feasibility studies and evidence of a market for the product",
+        "Reviewing feasibility studies and market evidence",
         "Confirming the costs with the staff who worked on the project",
         "Recalculating amortisation since the year began"
       ],
@@ -1608,7 +1608,7 @@
       stem: "Under IAS 37, which of the following is needed before a provision is recognised?",
       options: [
         "A possible obligation and a remote outflow",
-        "A present obligation, a probable outflow and a reliable estimate",
+        "An obligation, a probable outflow, an estimate",
         "A future obligation and a board decision",
         "A legal claim of any size against the entity"
       ],
@@ -1665,7 +1665,7 @@
       options: [
         "Only whether interest has been paid on time",
         "Nothing, as the bank has taken no action",
-        "Whether the loan should be current, and the going concern effect",
+        "Its classification and going concern",
         "Reclassifying the loan as equity"
       ],
       answer: 2,
@@ -1695,7 +1695,7 @@
       id: "d4g-08", o: "d4g", type: "mc", marks: 2, diff: 2,
       stem: "Kelvanto Co sells appliances with a two-year warranty and has a warranty provision of $180,000. Which procedure best tests the amount?",
       options: [
-        "Compare the provision with claims actually made in past years and after the year end",
+        "Compare it with actual claims made",
         "Agree the provision to last year's figure",
         "Confirm the provision with customers",
         "Obtain the sales director's verbal assurance"
@@ -1738,7 +1738,7 @@
       stem: "Navrelle Co's year ends on 31 March. On 20 April the board decided to close a factory and announced it to staff. The draft financial statements include a restructuring provision at 31 March. What should the auditor conclude?",
       options: [
         "The provision is right, as the decision came before the report",
-        "No provision is allowed at 31 March, but the event may need disclosure",
+        "No provision at 31 March; disclose if material",
         "The provision should be doubled to be prudent",
         "The closure is a contingent asset"
       ],
@@ -1753,7 +1753,7 @@
       options: [
         "No provision is needed, as there is no legal obligation",
         "The refunds should be disclosed only",
-        "A provision may be needed, as the policy creates a constructive obligation",
+        "A provision may be needed for refunds",
         "The refunds are a contingent asset"
       ],
       answer: 2,
@@ -1792,7 +1792,7 @@
         "It replaces the need to contact the lawyers",
         "It proves the amount of each provision",
         "It is used only when the client has no claims",
-        "It supports management's statement that all known claims have been disclosed"
+        "It supports completeness of claims"
       ],
       answer: 3,
       wrong: { 0: "Representations do not replace evidence from the lawyers.", 1: "Amounts need evidence such as lawyers' views and settlements.", 2: "It is obtained whether or not claims exist." },
@@ -1954,7 +1954,7 @@
       stem: "The board minutes of Dolvarre Co show a $60,000 loan to a director at no interest. What should the auditor check?",
       options: [
         "That the loan is treated as directors' salary",
-        "That the loan is disclosed as a related party transaction and is lawful",
+        "Its disclosure and that it is lawful",
         "That the loan is written off",
         "That the loan is shown in share capital"
       ],
@@ -1978,7 +1978,7 @@
       options: [
         "Cash received on the bank statement",
         "Purchase invoices",
-        "Board and shareholder approval, and the transfer from reserves",
+        "Approval and the transfer from reserves",
         "Customer confirmations"
       ],
       answer: 2,
@@ -1993,7 +1993,7 @@
         "To replace testing of the payroll",
         "To confirm the directors agree with their pay levels",
         "To meet a legal duty to publish it",
-        "To support the completeness of the disclosure, as some benefits may not be recorded"
+        "To support completeness of the disclosure"
       ],
       answer: 3,
       wrong: { 0: "A representation supports but never replaces audit procedures.", 1: "Whether directors like their pay is not an audit matter.", 2: "Publishing the disclosure is the company's duty, not the purpose of a representation." },
@@ -2063,7 +2063,7 @@
           stem: "At the final audit, Imelda finds goods on GRN 7714 included in the count and in March purchases. What does this suggest?",
           options: [
             "Inventory and purchases are understated",
-            "Goods received after the count were counted and recorded early",
+            "Later goods were counted and recorded early",
             "Revenue is overstated",
             "Cut-off is correct, as the goods arrived soon after"
           ],
@@ -2126,7 +2126,7 @@
           id: "mtq-d4-02-4", type: "mc", marks: 2, diff: 3,
           stem: "What does note (4) most suggest?",
           options: [
-            "Cheques were written before the year end but held back, understating cash and payables",
+            "Cheques were held back after being recorded",
             "The bank was slow, so no action is needed",
             "Cash is overstated by $70,000",
             "Payables are overstated by $95,000"
@@ -2237,7 +2237,7 @@
     },
     {
       id: "cr-d4-02", area: "d", o: ["d4f", "d4g"],
-      scenario: "You are the audit senior of Ravelby Hart & Co, auditing Orvellan Co, a road haulage company, for the year ended 31 December 20X6. The final audit is about to begin.\n\nProperty, plant and equipment. On 1 July 20X6 Orvellan completed a new depot at a cost of $4.2m. The amount capitalised includes $180,000 of wages of Orvellan's own maintenance staff who worked on the building, and $70,000 of interest on the bank loan used to finance it. Orvellan runs a fleet of 140 lorries, depreciated straight line over eight years with no residual value. During the year it bought 25 new lorries for $3.0m and sold 18 old ones for $410,000, making a gain on disposal, as it has in each of the last four years.\n\nBank loan. On 1 March 20X6 Orvellan took out a bank loan of $3.5m at 6% a year to pay for the depot. The loan is repayable in seven equal annual instalments, the first on 1 March 20X7. The loan agreement requires interest cover of at least four times, tested on the annual financial statements, and is secured on the depot.\n\nLegal claim. In November 20X6 one of Orvellan's lorries crashed into a furniture shop, damaging the building and its stock. The shop owner has written to Orvellan claiming $650,000. The directors have made no provision, saying that the insurer will pay. The insurance policy carries an excess of $50,000 a claim, and the insurer has not yet confirmed that it accepts the claim. The finance director describes the matter as 'routine' and has not mentioned it in the notes.\n\nExtracts from the draft financial statements are below.",
+      scenario: "You are the audit senior of Ravelby Hart & Co, auditing Orvellan Co, a road haulage company, for the year ended 31 December 20X6. Orvellan carries goods for retailers and manufacturers from two depots. The final audit is about to begin, and materiality has been set at $90,000. Profit fell this year because fuel prices rose and a large customer moved its contract to a competitor.\n\nProperty, plant and equipment. On 1 July 20X6 Orvellan completed a new depot at a cost of $4.2m. The amount capitalised includes $180,000 of wages of Orvellan's own maintenance staff who worked on the building, and $70,000 of interest on the bank loan used to finance it. Orvellan runs a fleet of 140 lorries, depreciated straight line over eight years with no residual value. During the year it bought 25 new lorries for $3.0m and sold 18 old ones for $410,000, making a gain on disposal, as it has in each of the last four years.\n\nBank loan. On 1 March 20X6 Orvellan took out a bank loan of $3.5m at 6% a year to pay for the depot. The loan is repayable in seven equal annual instalments, the first on 1 March 20X7. The loan agreement requires interest cover of at least four times, tested on the annual financial statements, and is secured on the depot.\n\nLegal claim. In November 20X6 one of Orvellan's lorries crashed into a furniture shop, damaging the building and its stock. The shop owner has written to Orvellan claiming $650,000. The directors have made no provision, saying that the insurer will pay. The insurance policy carries an excess of $50,000 a claim, and the insurer has not yet confirmed that it accepts the claim. The finance director describes the matter as 'routine' and has not mentioned it in the notes.\n\nExtracts from the draft financial statements are below.",
       table: {
         caption: "Orvellan Co: draft extracts, years ended 31 December ($'000)",
         head: ["Item", "20X6 (draft)", "20X5 (actual)"],
@@ -2320,7 +2320,7 @@
     },
     {
       id: "cr-d4-03", area: "d", o: ["d4d", "d4e"],
-      scenario: "You are an audit senior at Coralind Voss, auditing Pelmaris Co for the year ended 30 June 20X6. Pelmaris is a wholesaler of office supplies, buying from about 600 suppliers and employing 410 staff in its warehouses, drivers' teams and head office. Your firm's data analytics software can import the client's full ledgers and payroll files.\n\nPayables and accruals. In March 20X6 Pelmaris moved to a new accounting system, and its purchase ledger balances were transferred from the old system. The finance team reports that some supplier statements no longer agree with the ledger, but has not had time to reconcile them. Purchases rose by about 6% in the year, yet trade payables and accruals both fell, as the table shows. The finance director says this is because 'we paid our suppliers faster this year'. Accruals include amounts for electricity, fuel and the year-end audit fee.\n\nBank and cash. Pelmaris has three bank accounts with one bank and an overdraft facility. The year-end bank reconciliation for the main account shows unpresented cheques of $420,000, many dated 29 and 30 June, and an outstanding lodgement of $160,000. Small amounts of cash are held at each of the four warehouses for drivers' expenses.\n\nPayroll. Staff are paid monthly by bank transfer through an in-house payroll system. All staff received a pay rise of 3% from 1 January 20X6. Warehouse staff worked large amounts of overtime during the busy period. Payroll taxes deducted in June are paid to the tax authority in July.\n\nExtracts from the draft financial statements are below.",
+      scenario: "You are an audit senior at Coralind Voss, auditing Pelmaris Co for the year ended 30 June 20X6. This is the second year your firm has audited Pelmaris; last year the audit found several purchase invoices recorded in the wrong period, and the finance team has since lost two experienced staff. Materiality has been set at $400,000. Pelmaris is a wholesaler of office supplies, buying from about 600 suppliers and employing 410 staff in its warehouses, drivers' teams and head office. Your firm's data analytics software can import the client's full ledgers and payroll files.\n\nPayables and accruals. In March 20X6 Pelmaris moved to a new accounting system, and its purchase ledger balances were transferred from the old system. The finance team reports that some supplier statements no longer agree with the ledger, but has not had time to reconcile them. Purchases rose by about 6% in the year, yet trade payables and accruals both fell, as the table shows. The finance director says this is because 'we paid our suppliers faster this year'. Accruals include amounts for electricity, fuel and the year-end audit fee.\n\nBank and cash. Pelmaris has three bank accounts with one bank and an overdraft facility. The year-end bank reconciliation for the main account shows unpresented cheques of $420,000, many dated 29 and 30 June, and an outstanding lodgement of $160,000. Small amounts of cash are held at each of the four warehouses for drivers' expenses.\n\nPayroll. Staff are paid monthly by bank transfer through an in-house payroll system. All staff received a pay rise of 3% from 1 January 20X6. Warehouse staff worked large amounts of overtime during the busy period. Payroll taxes deducted in June are paid to the tax authority in July.\n\nExtracts from the draft financial statements are below.",
       table: {
         caption: "Pelmaris Co: draft extracts, years ended 30 June ($'000)",
         head: ["Item", "20X6 (draft)", "20X5 (actual)"],
