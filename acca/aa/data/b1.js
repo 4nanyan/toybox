@@ -116,7 +116,7 @@
         { h: "Low fees", t: "**Lowballing** is quoting a very low fee to win the work. It is not banned, but it threatens **due care**: the firm must still give the audit enough time and skill, and be open about the basis of the fee." },
         { h: "Ask the client first", t: "The prospective auditor asks the client's **permission** to contact the outgoing auditor. If the client **refuses**, the firm should **decline** the appointment." },
         { h: "Professional clearance", t: "The prospective auditor writes to the outgoing auditor asking whether there are any **professional reasons** it should not accept. The outgoing auditor first asks the client's **permission** to reply." },
-        { h: "The reply", t: "With permission, the outgoing auditor **honestly** tells the new firm what it should know, such as disagreements or integrity doubts. If permission is refused it **says so**, and the new firm normally **declines**. If no reply comes, it writes again, setting a deadline." },
+        { h: "The reply", t: "With permission, the outgoing auditor **honestly** tells the new firm of matters such as disagreements or integrity doubts. If permission is refused it **says so**, and the new firm normally **declines**. With no reply, it writes again, setting a deadline." },
         { h: "After accepting", t: "The new auditor checks that the outgoing auditor's **removal or resignation** was proper and that its own **appointment is valid** (usually by the members), completes identity checks and sends an **engagement letter**." },
         { h: "No handover of files", t: "The outgoing auditor is **not required** to hand over its working papers, though it should give reasonable help, such as answering enquiries on opening balances." }
       ],
