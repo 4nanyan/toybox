@@ -32,16 +32,16 @@
         { t: "Control", d: "The ability to direct the use of an asset and obtain substantially all of its remaining benefits." }
       ],
       example: {
-        scenario: "On 1 October 20X5 Merrow Co sells equipment with 12 months of maintenance for $90,000. Sold separately, the equipment is $80,000 and the maintenance $20,000. The equipment is delivered on 1 October and maintenance runs from that date. The year ends on 31 December.",
+        scenario: "On 1 September 20X5 Merrow Co sells equipment with 12 months of maintenance for $120,000. Sold separately, the equipment is $105,000 and the maintenance $45,000. The equipment is delivered on 1 September and maintenance runs from that date. The year ends on 31 December.",
         steps: [
           "Contract: approved, terms clear, payment probable.",
           "Obligations: the equipment and the maintenance, each distinct.",
-          "Price: $90,000, a $10,000 discount on standalone prices of $100,000.",
-          "Allocate: equipment $90,000 x 80/100 = $72,000; maintenance $90,000 x 20/100 = $18,000.",
-          "Recognise: equipment at delivery, $72,000; maintenance over time, $18,000 x 3/12 = $4,500.",
-          "Revenue for 20X5 = $72,000 + $4,500 = $76,500; the other $13,500 is a contract liability if paid."
+          "Price: $120,000, a $30,000 discount on standalone prices of $150,000.",
+          "Allocate: equipment $120,000 x 105/150 = $84,000; maintenance $120,000 x 45/150 = $36,000.",
+          "Recognise: equipment at delivery, $84,000; maintenance over time, $36,000 x 4/12 = $12,000.",
+          "Revenue for 20X5 = $84,000 + $12,000 = $96,000; the other $24,000 is a contract liability if paid."
         ],
-        answer: "Merrow recognises $76,500 of revenue in 20X5 and $13,500 in 20X6."
+        answer: "Merrow recognises $96,000 of revenue in 20X5 and $24,000 in 20X6."
       },
       traps: [
         { wrong: "A contract must be in writing.", right: "It can be written, oral or implied by business practice." },
@@ -87,15 +87,15 @@
         { t: "Enforceable right to payment", d: "A right, under the contract or law, to be paid for work done to date if the customer ends the contract." }
       ],
       example: {
-        scenario: "Hesket Co is building a road for a council, on council land, for $6,000,000. Progress is measured by costs. At 31 December 20X4 costs were $1,350,000 of an expected $4,500,000. At 31 December 20X5 costs were $3,360,000 of an expected $4,800,000.",
+        scenario: "Hesket Co is building a road for a council, on council land, for $8,000,000. Progress is measured by costs. At 31 December 20X4 costs were $1,500,000 of an expected $6,000,000. At 31 December 20X5 costs were $3,900,000 of an expected $6,500,000.",
         steps: [
           "The council controls the road as it is built: satisfied over time.",
-          "Progress at 20X4: $1,350,000 / $4,500,000 = 30%; revenue $1,800,000.",
-          "Progress at 20X5: $3,360,000 / $4,800,000 = 70%; revenue to date $4,200,000.",
-          "Revenue for 20X5 = $4,200,000 - $1,800,000 = $2,400,000.",
-          "Profit to date = 70% x ($6,000,000 - $4,800,000) = $840,000; 20X4 had $450,000, so 20X5 has $390,000."
+          "Progress at 20X4: $1,500,000 / $6,000,000 = 25%; revenue $2,000,000.",
+          "Progress at 20X5: $3,900,000 / $6,500,000 = 60%; revenue to date $4,800,000.",
+          "Revenue for 20X5 = $4,800,000 - $2,000,000 = $2,800,000.",
+          "Profit to date = 60% x ($8,000,000 - $6,500,000) = $900,000; 20X4 had 25% x $2,000,000 = $500,000, so 20X5 has $400,000."
         ],
-        answer: "Hesket recognises revenue of $2,400,000 and profit of $390,000 in 20X5."
+        answer: "Hesket recognises revenue of $2,800,000 and profit of $400,000 in 20X5."
       },
       traps: [
         { wrong: "A contract over a year is satisfied over time.", right: "Length is not a test; one of the three IFRS 15 tests must be met." },
@@ -139,15 +139,15 @@
         { t: "Contract cost asset", d: "An asset recognised for costs of obtaining or fulfilling a contract, amortised as the goods or services transfer." }
       ],
       example: {
-        scenario: "Kirkby IT Co wins a 4-year outsourcing contract starting 1 July 20X5. It pays a $36,000 commission on signing, spends $12,000 on legal fees for its bid (payable win or lose), and $240,000 setting up systems used to deliver the service. All costs will be recovered. The year ends on 31 December.",
+        scenario: "Kirkby IT Co wins a 5-year outsourcing contract, with the service delivered evenly from 1 March 20X5. It pays a $30,000 commission on signing, spends $9,000 on legal fees for its bid (payable win or lose), and $270,000 setting up systems used to deliver the service. All costs will be recovered. The year ends on 31 December.",
         steps: [
-          "Commission: incremental to obtaining the contract: asset of $36,000.",
-          "Legal fees: incurred whether or not the contract was won: expense $12,000.",
-          "Set-up: relates directly, creates resources for future service, recoverable: asset of $240,000.",
-          "Amortise over the 48 months of service: ($36,000 + $240,000) x 6/48 = $34,500 for 20X5.",
-          "Contract cost assets at 31 December 20X5 = $276,000 - $34,500 = $241,500."
+          "Commission: incremental to obtaining the contract: asset of $30,000.",
+          "Legal fees: incurred whether or not the contract was won: expense $9,000.",
+          "Set-up: relates directly, creates resources for future service, recoverable: asset of $270,000.",
+          "Amortise over the 60 months of service: ($30,000 + $270,000) x 10/60 = $50,000 for 20X5.",
+          "Contract cost assets at 31 December 20X5 = $300,000 - $50,000 = $250,000."
         ],
-        answer: "20X5 expenses are $12,000 + $34,500 = $46,500; contract cost assets are $241,500."
+        answer: "20X5 expenses are $9,000 + $50,000 = $59,000; contract cost assets are $250,000."
       },
       traps: [
         { wrong: "Every cost of a bid is an asset.", right: "Only incremental costs; costs incurred win or lose are expensed." },
@@ -191,15 +191,15 @@
         { t: "Financing arrangement", d: "A deal that is in substance a loan secured on an asset: the asset stays, the cash is a liability and interest is charged." }
       ],
       example: {
-        scenario: "On 1 January 20X5 Glenrock Co sells maturing whisky with a carrying amount of $2,200,000 to a bank for $3,000,000. Glenrock must buy it back on 31 December 20X6 for $3,630,000, an interest rate of 10% a year.",
+        scenario: "On 1 January 20X5 Glenrock Co sells maturing whisky with a carrying amount of $2,800,000 to a bank for $4,000,000. Glenrock must buy it back on 31 December 20X6 for $4,840,000, an interest rate of 10% a year.",
         steps: [
           "Glenrock must repurchase at more than the selling price: a financing arrangement.",
-          "Keep the whisky in inventory at $2,200,000; no revenue.",
-          "Record the $3,000,000 received as a loan liability.",
-          "Finance cost for 20X5 = 10% x $3,000,000 = $300,000; liability $3,300,000.",
-          "Finance cost for 20X6 = 10% x $3,300,000 = $330,000; liability $3,630,000, then repaid."
+          "Keep the whisky in inventory at $2,800,000; no revenue.",
+          "Record the $4,000,000 received as a loan liability.",
+          "Finance cost for 20X5 = 10% x $4,000,000 = $400,000; liability $4,400,000.",
+          "Finance cost for 20X6 = 10% x $4,400,000 = $440,000; liability $4,840,000, then repaid."
         ],
-        answer: "No sale: a liability of $3,300,000 at 31 December 20X5 and a finance cost of $300,000 in 20X5."
+        answer: "No sale: a liability of $4,400,000 at 31 December 20X5 and a finance cost of $400,000 in 20X5."
       },
       traps: [
         { wrong: "Cash collected from the customer is revenue.", right: "An agent's revenue is only its commission, whatever cash it handles." },
@@ -243,14 +243,14 @@
         { t: "Consignee", d: "The dealer that holds and sells goods on consignment for the supplier." }
       ],
       example: {
-        scenario: "Penrith Mills Co sends cloth with a cost of $450,000 to a dealer on consignment. The dealer sells it at prices Penrith sets, pays Penrith $600,000 for the full quantity only as it sells it, and can return unsold cloth. By the year end the dealer has sold 70% of it.",
+        scenario: "Penrith Mills Co sends cloth with a cost of $320,000 to a dealer on consignment. The dealer sells it at prices Penrith sets, pays Penrith $480,000 for the full quantity only as it sells it, and can return unsold cloth. By the year end the dealer has sold 75% of it.",
         steps: [
           "Penrith keeps control: it sets prices and the dealer can return goods and need not pay until it sells.",
-          "Revenue only on the dealer's sales: 70% x $600,000 = $420,000.",
-          "Cost of sales: 70% x $450,000 = $315,000.",
-          "Unsold cloth stays in Penrith's inventory at cost: 30% x $450,000 = $135,000."
+          "Revenue only on the dealer's sales: 75% x $480,000 = $360,000.",
+          "Cost of sales: 75% x $320,000 = $240,000.",
+          "Unsold cloth stays in Penrith's inventory at cost: 25% x $320,000 = $80,000."
         ],
-        answer: "Penrith recognises revenue of $420,000 and keeps inventory of $135,000; the dealer recognises no inventory."
+        answer: "Penrith recognises revenue of $360,000 and keeps inventory of $80,000; the dealer recognises no inventory."
       },
       traps: [
         { wrong: "Billing the customer is enough for revenue.", right: "Bill-and-hold needs all four tests: control must have passed." },
@@ -295,15 +295,15 @@
         { t: "Progress billings", d: "Amounts invoiced to the customer as the work goes on, whether or not yet paid." }
       ],
       example: {
-        scenario: "Thursby Co's contract, satisfied over time with progress measured by costs, has a price of $10,000,000. At 31 December 20X5 (its first year) costs to date are $3,000,000 and further costs are estimated at $5,000,000. It has billed $3,200,000, of which $2,500,000 has been paid.",
+        scenario: "Thursby Co's contract, satisfied over time with progress measured by costs, has a price of $12,000,000. At 31 December 20X5 (its first year) costs to date are $4,500,000 and further costs are estimated at $4,500,000. It has billed $5,100,000, of which $4,350,000 has been paid.",
         steps: [
-          "Progress = $3,000,000 / $8,000,000 = 37.5%.",
-          "Revenue = 37.5% x $10,000,000 = $3,750,000; cost of sales = $3,000,000.",
-          "Profit = 37.5% x ($10,000,000 - $8,000,000) = $750,000.",
-          "Contract asset = $3,000,000 + $750,000 - $3,200,000 = $550,000.",
-          "Trade receivable = $3,200,000 - $2,500,000 = $700,000."
+          "Progress = $4,500,000 / $9,000,000 = 50%.",
+          "Revenue = 50% x $12,000,000 = $6,000,000; cost of sales = $4,500,000.",
+          "Profit = 50% x ($12,000,000 - $9,000,000) = $1,500,000.",
+          "Contract asset = $4,500,000 + $1,500,000 - $5,100,000 = $900,000.",
+          "Trade receivable = $5,100,000 - $4,350,000 = $750,000."
         ],
-        answer: "Profit or loss: revenue $3,750,000, cost of sales $3,000,000. Financial position: contract asset $550,000, receivable $700,000."
+        answer: "Profit or loss: revenue $6,000,000, cost of sales $4,500,000. Financial position: contract asset $900,000, receivable $750,000."
       },
       traps: [
         { wrong: "The contract asset is costs to date.", right: "Add profit recognised and deduct amounts billed." },
@@ -333,7 +333,7 @@
       answer: 2,
       wrong: { 0: "The obligations are found before the price, and allocation comes before recognition.", 1: "The contract must be identified first.", 3: "The price cannot be allocated before the obligations are known." },
       why: "IFRS 15: identify the contract, identify the performance obligations, determine the transaction price, allocate it to the obligations, and recognise revenue as each is satisfied.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10a-02", o: "b10a", type: "mr", marks: 2, diff: 2,
@@ -348,7 +348,7 @@
       answer: [1, 3],
       wrong: { 0: "A contract may be written, oral or implied by customary business practice.", 2: "Variable consideration is allowed and is estimated in step 3.", 4: "Delivery concerns step 5, not whether a contract exists." },
       why: "IFRS 15 requires approval and commitment, identifiable rights and payment terms, commercial substance, and probable collection of the consideration.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10a-03", o: "b10a", type: "num", marks: 2, diff: 2,
@@ -359,7 +359,7 @@
         "Handset share = $1,200 x 600/1,500 = $480."
       ],
       why: "IFRS 15 allocates the transaction price to each performance obligation in proportion to its standalone selling price, so the bundle discount is shared.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10a-04", o: "b10a", type: "mc", marks: 2, diff: 2,
@@ -368,7 +368,7 @@
       answer: 3,
       wrong: { 0: "This is the standalone price; the $16,000 bundle discount must be shared.", 1: "This puts the whole discount on the licence, as a residual.", 2: "This splits the price equally, ignoring standalone selling prices." },
       why: "Licence = $64,000 x 50,000 / 80,000 = $40,000, allocating the price by relative standalone selling prices.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10a-05", o: "b10a", type: "num", marks: 2, diff: 2,
@@ -379,7 +379,7 @@
         "Present value = $2,420,000 / 1.10^2 = $2,420,000 / 1.21 = $2,000,000."
       ],
       why: "When payment is deferred beyond a year, the transaction price is the present value; the rest is finance income recognised as the discount unwinds.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10a-06", o: "b10a", type: "mc", marks: 2, diff: 2,
@@ -393,7 +393,7 @@
       answer: 1,
       wrong: { 0: "Expected value suits many possible outcomes or many similar contracts, not a single yes-or-no bonus.", 2: "IFRS 15 estimates variable consideration; it is not ignored until received.", 3: "The bonus is included only if highly probable not to reverse." },
       why: "With only two possible outcomes, the most likely amount best predicts the consideration, subject to the constraint that a significant reversal must be highly improbable.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10a-07", o: "b10a", type: "num", marks: 2, diff: 2,
@@ -404,7 +404,7 @@
         "Revenue = 200 x $90 = $18,000."
       ],
       why: "A volume rebate is variable consideration. Revenue reflects the amount the entity expects to be entitled to, so the expected rebate is deducted now.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10a-08", o: "b10a", type: "mc", marks: 2, diff: 1,
@@ -413,7 +413,7 @@
       answer: 0,
       wrong: { 1: "This adds the tax again, counting it twice.", 2: "This is the tax, which is not Selby's revenue at all.", 3: "This includes the sales tax, which is collected on behalf of a third party." },
       why: "The transaction price excludes amounts collected on behalf of third parties, such as sales tax.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10a-09", o: "b10a", type: "match", marks: 2, diff: 2,
@@ -427,7 +427,7 @@
       cols: ["Separate performance obligation", "Not a separate performance obligation"],
       answer: [1, 0, 0, 1],
       why: "An assurance warranty only confirms the product works and is not a service sold; an extended warranty sold separately is. The machine is distinct. Internal checks transfer nothing to the customer.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10a-10", o: "b10a", type: "mc", marks: 2, diff: 1,
@@ -441,7 +441,7 @@
       answer: 0,
       wrong: { 1: "Signing creates the contract but does not transfer the asset.", 2: "An invoice may show a right to payment but is not control in itself.", 3: "Control can pass before or after payment." },
       why: "Control is the ability to direct the use of, and obtain substantially all of the remaining benefits from, the asset, including preventing others from doing so.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10a-11", o: "b10a", type: "num", marks: 2, diff: 3,
@@ -454,7 +454,7 @@
         "Revenue = $72,000 + $4,500 = $76,500."
       ],
       why: "The price is allocated by standalone selling prices; each obligation is then recognised as it is satisfied, the equipment at a point in time and the service over time.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10a-12", o: "b10a", type: "mc", marks: 2, diff: 1,
@@ -468,7 +468,7 @@
       answer: 3,
       wrong: { 0: "This is step 2.", 1: "This is step 4.", 2: "This is step 5." },
       why: "The five steps are the contract, the performance obligations, the transaction price, its allocation and recognition. Costs are dealt with separately.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10a-13", o: "b10a", type: "mc", marks: 2, diff: 2,
@@ -477,7 +477,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: it states the constraint on variable consideration.", 1: "Statement 1 is also correct: contracts can be oral or implied.", 3: "Both statements describe IFRS 15 correctly." },
       why: "IFRS 15 accepts written, oral and implied contracts, and constrains variable consideration to amounts highly probable not to reverse.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10a-14", o: "b10a", type: "mc", marks: 2, diff: 2,
@@ -486,16 +486,16 @@
       answer: 1,
       wrong: { 0: "Non-cash consideration is measured at its fair value, not the list price of the goods.", 2: "This adds the list price and the shares, counting the consideration twice.", 3: "Non-cash consideration is still revenue." },
       why: "Non-cash consideration is measured at fair value: 10,000 x $4.50 = $45,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10a-15", o: "b10a", type: "mc", marks: 2, diff: 3,
-      stem: "On 1 January 20X5 Wilby Co sold goods for $2,420,000 payable on 31 December 20X6, recognising revenue of $2,000,000 (discount rate 10%). What finance income does it recognise in the year to 31 December 20X6?",
-      options: ["$200,000", "$210,000", "$420,000", "$220,000"],
+      stem: "On 1 January 20X5 Wilby Co delivered goods to a customer, who will pay $1,815,000 on 31 December 20X6. The appropriate discount rate is 10% a year. What finance income does Wilby recognise in the year to 31 December 20X6?",
+      options: ["$150,000", "$157,500", "$315,000", "$165,000"],
       answer: 3,
-      wrong: { 0: "This is the finance income for 20X5; the receivable has grown since.", 1: "This spreads the $420,000 straight-line, but interest compounds on the growing balance.", 2: "This is the total discount over two years, not one year's income." },
-      why: "The receivable is $2,000,000 x 1.10 = $2,200,000 at 31 December 20X5; finance income for 20X6 = 10% x $2,200,000 = $220,000.",
-      rev: []
+      wrong: { 0: "This is the finance income for 20X5; the receivable has grown since.", 1: "This spreads the $315,000 discount straight-line, but interest compounds on the growing balance.", 2: "This is the total discount over two years, not one year's income." },
+      why: "Revenue and the receivable start at $1,815,000 / 1.21 = $1,500,000. The receivable is $1,500,000 x 1.10 = $1,650,000 at 31 December 20X5, so finance income for 20X6 = 10% x $1,650,000 = $165,000.",
+      rev: ["fact"]
     },
     // b10b: over time or at a point in time; measuring progress
     {
@@ -511,7 +511,7 @@
       answer: [1, 3],
       wrong: { 0: "The length of a contract is not one of the tests.", 2: "A deposit does not transfer control of anything.", 4: "The way progress is measured follows from over-time recognition; it is not a test for it." },
       why: "IFRS 15's tests are: the customer receives and consumes the benefit as the entity performs; the work creates or enhances an asset the customer controls; or the asset has no alternative use and there is a right to payment for work to date.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10b-02", o: "b10b", type: "mc", marks: 2, diff: 2,
@@ -525,7 +525,7 @@
       answer: 3,
       wrong: { 0: "A deposit is not a right to be paid for the work done at each point.", 1: "Contract length is not a test.", 2: "How progress is measured does not decide whether the obligation is over time." },
       why: "A machine to a unique design has no alternative use to Wraxall. With an enforceable right to payment for performance to date, the third over-time test is met.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10b-03", o: "b10b", type: "num", marks: 2, diff: 2,
@@ -536,7 +536,7 @@
         "Less revenue recognised in 20X4: $3,000,000 - $1,200,000 = $1,800,000."
       ],
       why: "Revenue is cumulative: the amount to date on the output measure, less what earlier years have already recognised.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10b-04", o: "b10b", type: "num", marks: 2, diff: 2,
@@ -548,7 +548,7 @@
         "Revenue = 40% x $12,000,000 = $4,800,000."
       ],
       why: "On an input method progress is costs to date as a share of total expected costs, applied to the price.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10b-05", o: "b10b", type: "mr", marks: 2, diff: 2,
@@ -563,7 +563,7 @@
       answer: [0, 2],
       wrong: { 1: "The entity's costs say nothing about whether the customer controls the goods.", 3: "Signing creates the contract but transfers nothing.", 4: "A deposit can be paid long before control passes." },
       why: "IFRS 15's indicators are a present right to payment, legal title, physical possession, the significant risks and rewards of ownership, and customer acceptance.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10b-06", o: "b10b", type: "mc", marks: 2, diff: 2,
@@ -577,7 +577,7 @@
       answer: 0,
       wrong: { 1: "Costs incurred still go to cost of sales; revenue covers them because they will be recovered.", 2: "No profit can be recognised until the outcome can be measured reasonably.", 3: "The costs are expected to be recovered, so there is no loss." },
       why: "When progress cannot be measured reasonably but costs will be recovered, IFRS 15 recognises revenue only to the extent of costs incurred, so no profit arises yet.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10b-07", o: "b10b", type: "mc", marks: 2, diff: 2,
@@ -586,7 +586,7 @@
       answer: 2,
       wrong: { 0: "This takes only 30% of the loss; an expected loss is recognised in full at once.", 1: "This is the 70% of the loss still to come, not the whole loss.", 3: "A loss is expected, so it cannot be ignored." },
       why: "The expected loss on the whole contract, $5,600,000 - $5,000,000 = $600,000, is recognised immediately, however far the work has gone.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10b-08", o: "b10b", type: "match", marks: 2, diff: 2,
@@ -600,7 +600,7 @@
       cols: ["Over time", "At a point in time"],
       answer: [0, 1, 0, 1],
       why: "Cleaning is consumed as performed and an extension on the customer's land is controlled by the customer as it is built. A standard car passes at delivery; a custom machine without a right to payment for work to date fails the third test.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10b-09", o: "b10b", type: "mc", marks: 2, diff: 1,
@@ -614,7 +614,7 @@
       answer: 2,
       wrong: { 0: "Milestones measure what is delivered to the customer: an output method.", 1: "Surveys of work performed are an output method.", 3: "Units delivered are an output method." },
       why: "Input methods measure the entity's efforts, such as costs incurred or labour hours used, against the total expected; output methods measure value transferred.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10b-10", o: "b10b", type: "num", marks: 2, diff: 3,
@@ -626,7 +626,7 @@
         "Revenue for 20X5 = $4,200,000 - $1,800,000 = $2,400,000."
       ],
       why: "Progress is remeasured with the latest cost estimate at each reporting date; this year's revenue is cumulative revenue less what was recognised before.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10b-11", o: "b10b", type: "mc", marks: 2, diff: 3,
@@ -640,7 +640,7 @@
       answer: 1,
       wrong: { 0: "Wasted materials transfer nothing to the customer, so they must not raise measured progress.", 2: "Wasted costs cannot be an asset; they create no resources for future performance.", 3: "The price is fixed by the contract; the entity's waste does not change it." },
       why: "An input method excludes costs that do not show progress, such as significant wasted materials, and those costs are expensed when incurred.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10b-12", o: "b10b", type: "mc", marks: 2, diff: 2,
@@ -649,7 +649,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: estimates are updated at each reporting date.", 1: "Statement 1 is also correct: IFRS 15 requires consistency.", 3: "Both statements describe IFRS 15 correctly." },
       why: "IFRS 15 requires a single method for each obligation, applied consistently to similar ones, and progress to be remeasured at the end of each reporting period.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10b-13", o: "b10b", type: "mc", marks: 2, diff: 3,
@@ -658,7 +658,7 @@
       answer: 3,
       wrong: { 0: "This is the profit to date at 60%, without deducting what 20X4 recognised.", 1: "This is the profit recognised in 20X4.", 2: "This is the total profit on the whole contract." },
       why: "Expected profit = $9,000,000 - $7,200,000 = $1,800,000. Profit to date: 60% = $1,080,000; less 25% = $450,000 in 20X4; 20X5 profit = $630,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10b-14", o: "b10b", type: "mc", marks: 2, diff: 2,
@@ -672,7 +672,7 @@
       answer: 1,
       wrong: { 0: "The customer already controls the work in progress, so waiting for go-live is wrong.", 2: "Payment timing does not decide when control passes.", 3: "Contract length is not a test." },
       why: "Work that creates or enhances an asset the customer controls as it is created is satisfied over time.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10b-15", o: "b10b", type: "num", marks: 2, diff: 3,
@@ -684,7 +684,7 @@
         "The whole loss is recognised now, so cost of sales = revenue $1,800,000 + loss $1,000,000 = $2,800,000."
       ],
       why: "An expected loss is recognised in full immediately: cost of sales is set so that revenue less cost of sales equals the whole expected loss.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // b10c: costs of obtaining and fulfilling a contract
     {
@@ -699,7 +699,7 @@
       answer: 0,
       wrong: { 1: "These fees are incurred win or lose, so they are not incremental.", 2: "Travel costs arise whether or not the contract is won.", 3: "A salary is paid regardless of any one contract." },
       why: "An incremental cost would not have arisen if the contract had not been obtained, such as a commission payable on signing.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10c-02", o: "b10c", type: "mr", marks: 2, diff: 2,
@@ -714,7 +714,7 @@
       answer: [1, 3],
       wrong: { 0: "A commission payable only on winning is incremental and is capitalised if recoverable.", 2: "Set-up costs that create resources for future service are costs to fulfil, capitalised if recoverable.", 4: "Recoverable costs that create resources for future performance are capitalised." },
       why: "Costs incurred whether or not the contract is obtained are expensed. Incremental costs of obtaining it and qualifying costs to fulfil it are capitalised.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10c-03", o: "b10c", type: "mc", marks: 2, diff: 2,
@@ -728,7 +728,7 @@
       answer: 2,
       wrong: { 0: "Capitalising is allowed but not required: the practical expedient lets the entity expense it.", 1: "A cost is never added to revenue.", 3: "A commission paid to the entity's own staff is a cost, not a reduction in what the customer pays." },
       why: "IFRS 15's practical expedient lets an entity expense incremental costs of obtaining a contract when the asset would be amortised over one year or less.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10c-04", o: "b10c", type: "num", marks: 2, diff: 2,
@@ -740,7 +740,7 @@
         "Carrying amount = $36,000 - $9,000 = $27,000."
       ],
       why: "The asset is amortised on a systematic basis that matches the transfer of the services, here evenly over the contract.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10c-05", o: "b10c", type: "match", marks: 2, diff: 2,
@@ -754,7 +754,7 @@
       cols: ["Asset", "Expense"],
       answer: [0, 1, 1, 0],
       why: "Costs that relate directly to the contract, create resources for future performance and will be recovered are assets. General administration and wasted resources are expensed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10c-06", o: "b10c", type: "mc", marks: 2, diff: 2,
@@ -768,7 +768,7 @@
       answer: 2,
       wrong: { 0: "IFRS 15's cost rules apply only to costs not covered by another standard.", 1: "The machine has a future benefit, so it is not expensed.", 3: "A purchase of equipment does not reduce revenue." },
       why: "Costs within the scope of another standard, such as IAS 16 for equipment, IAS 2 for inventory and IAS 38 for intangibles, follow that standard, not IFRS 15.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10c-07", o: "b10c", type: "mc", marks: 2, diff: 1,
@@ -782,7 +782,7 @@
       answer: 0,
       wrong: { 1: "No fixed period applies; the pattern of transfer decides.", 2: "Expensing at once is the expedient for periods of one year or less, not amortisation.", 3: "Amortising at the end would not match the cost with the revenue earned over time." },
       why: "IFRS 15 amortises the asset on a systematic basis that matches the transfer to the customer of the goods or services to which it relates.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10c-08", o: "b10c", type: "num", marks: 2, diff: 3,
@@ -795,7 +795,7 @@
         "Total expense = $30,000 + $12,000 = $42,000."
       ],
       why: "Set-up costs that create resources for future service are capitalised and amortised as the service is delivered; bid costs incurred regardless are expensed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10c-09", o: "b10c", type: "mc", marks: 2, diff: 3,
@@ -804,7 +804,7 @@
       answer: 3,
       wrong: { 0: "The asset is higher than the $50,000 still to be earned net of costs, so it must be impaired.", 1: "This writes off the whole asset, though $50,000 will still be recovered.", 2: "This is the recoverable amount, not the impairment loss." },
       why: "An impairment loss arises when the asset exceeds the remaining consideration less the costs still to be incurred: $80,000 - ($300,000 - $250,000) = $30,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10c-10", o: "b10c", type: "mc", marks: 2, diff: 3,
@@ -813,7 +813,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: a bonus based on overall sales is not caused by any one contract.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct: costs explicitly chargeable to the customer relate directly to the contract." },
       why: "A cost is incremental only if it would not exist without the specific contract. IFRS 15 lists costs explicitly chargeable to the customer among those relating directly to a contract.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10c-11", o: "b10c", type: "mc", marks: 2, diff: 2,
@@ -822,7 +822,7 @@
       answer: 0,
       wrong: { 1: "This includes every cost, though legal fees and general administration are expensed.", 2: "This leaves out the commission, which is an incremental cost of obtaining the contract.", 3: "This includes the legal fees, which arise win or lose and are expensed." },
       why: "Asset = commission $20,000 (incremental cost of obtaining) + set-up $50,000 (cost to fulfil) = $70,000. Bid fees and administration are expensed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10c-12", o: "b10c", type: "mr", marks: 2, diff: 2,
@@ -837,7 +837,7 @@
       answer: [0, 2],
       wrong: { 1: "How a cost is paid does not matter.", 3: "No minimum contract length applies.", 4: "Costs within another standard follow that standard, not IFRS 15." },
       why: "A cost to fulfil is capitalised if it relates directly to a contract, generates or enhances resources used in future performance, and is expected to be recovered, and no other standard applies.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10c-13", o: "b10c", type: "match", marks: 2, diff: 2,
@@ -851,7 +851,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 0],
       why: "Wasted resources are expensed; costs of obligations already satisfied relate to past performance, so they are expensed. Capitalised costs must be recoverable, and an asset is impaired when it exceeds what is left to earn.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10c-14", o: "b10c", type: "mc", marks: 2, diff: 2,
@@ -865,7 +865,7 @@
       answer: 3,
       wrong: { 0: "The cost arose before the outcome was known, so it is not caused by winning.", 1: "Pitch travel creates no resources for performing the contract.", 2: "A cost of selling is an expense, not a reduction in revenue." },
       why: "Costs incurred whether or not a contract is obtained are expensed, unless they are explicitly chargeable to the customer regardless of the outcome.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // b10d: principal or agent; repurchase agreements
     {
@@ -880,7 +880,7 @@
       answer: 1,
       wrong: { 0: "A commission is typical of an agent.", 2: "If another party fulfils the promise, the entity is likely an agent.", 3: "Never bearing inventory risk points to an agent." },
       why: "IFRS 15's indicators of a principal are primary responsibility for fulfilling the promise, inventory risk, and discretion in setting the price, all signs that it controls the goods.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10d-02", o: "b10d", type: "num", marks: 2, diff: 1,
@@ -891,7 +891,7 @@
         "Revenue = 8% x $500,000 = $40,000."
       ],
       why: "An agent recognises revenue for its fee or commission only, not the gross value of the goods or services it arranges.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10d-03", o: "b10d", type: "mc", marks: 2, diff: 2,
@@ -900,7 +900,7 @@
       answer: 0,
       wrong: { 1: "This is the gross amount collected; Quarry Lane never controls the goods.", 2: "This is what the sellers receive, not Quarry Lane's revenue.", 3: "This adds what was collected and paid, which has no meaning." },
       why: "Quarry Lane is an agent: it does not control the goods, set prices or bear inventory risk, so its revenue is the $300,000 it keeps.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10d-04", o: "b10d", type: "mr", marks: 2, diff: 2,
@@ -915,7 +915,7 @@
       answer: [0, 2],
       wrong: { 1: "Primary responsibility for fulfilment points to a principal.", 3: "Pricing discretion points to a principal.", 4: "Holding goods before sale means bearing inventory risk, a sign of a principal." },
       why: "An agent does not control the goods: it bears no inventory risk, is not primarily responsible for them, and is paid a commission.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10d-05", o: "b10d", type: "mc", marks: 2, diff: 2,
@@ -929,7 +929,7 @@
       answer: 3,
       wrong: { 0: "The customer never obtains control, as Redmire must take the goods back.", 1: "A lease arises when the repurchase price is below the original selling price.", 2: "There is no sale to provide against." },
       why: "With an obligation to repurchase at or above the selling price, IFRS 15 treats the deal as a financing arrangement: the asset stays, the cash is a liability and the difference is interest.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10d-06", o: "b10d", type: "num", marks: 2, diff: 2,
@@ -942,7 +942,7 @@
         "Liability at 31 December 20X5 = $3,300,000."
       ],
       why: "The cash received is a loan; interest at the implied rate is added to the liability each year until it reaches the repurchase price.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10d-07", o: "b10d", type: "mc", marks: 2, diff: 2,
@@ -956,7 +956,7 @@
       answer: 0,
       wrong: { 1: "A financing arrangement arises when the repurchase price is at or above the selling price.", 2: "Thornby's call option means the customer does not obtain control.", 3: "A right of return is held by the customer; here the seller holds the option." },
       why: "Under IFRS 15, a call option or forward to repurchase at less than the original selling price makes the arrangement a lease under IFRS 16.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10d-08", o: "b10d", type: "match", marks: 2, diff: 3,
@@ -970,7 +970,7 @@
       cols: ["Sale", "Financing arrangement", "Lease"],
       answer: [1, 2, 1, 0],
       why: "A forward or call option to repurchase at or above the selling price is a financing arrangement; below it, a lease. With no repurchase right or obligation, control passes and it is a sale.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10d-09", o: "b10d", type: "mc", marks: 2, diff: 1,
@@ -984,7 +984,7 @@
       answer: 2,
       wrong: { 0: "Reporting only the margin is for an agent, which Vinehall is not.", 1: "A sale of goods it controls is revenue.", 3: "A commission is how an agent reports; Vinehall controls the goods." },
       why: "Vinehall controls the goods: it bears inventory risk, sets the price and is primarily responsible. As principal it reports gross revenue and the cost in cost of sales.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10d-10", o: "b10d", type: "num", marks: 2, diff: 2,
@@ -995,7 +995,7 @@
         "Revenue = 15% x $600,000 = $90,000; the other $510,000 is owed to the manufacturer."
       ],
       why: "An agent recognises its commission as revenue; cash collected for the principal is a liability until passed on.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10d-11", o: "b10d", type: "mc", marks: 2, diff: 2,
@@ -1004,7 +1004,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: control before transfer makes the entity a principal.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: an agent reports its fee or commission." },
       why: "Control of the good or service before transfer is the IFRS 15 test of a principal. An agent arranges the sale and reports only its fee or commission.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10d-12", o: "b10d", type: "mc", marks: 2, diff: 3,
@@ -1013,7 +1013,7 @@
       answer: 0,
       wrong: { 1: "This spreads the $1,655,000 straight-line, but interest compounds.", 2: "This is the 20X7 finance cost, on a liability of $6,050,000.", 3: "This is the 20X5 finance cost; the liability has grown since." },
       why: "The liability is $5,000,000 x 1.10 = $5,500,000 at the end of 20X5, so the 20X6 finance cost is 10% x $5,500,000 = $550,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10d-13", o: "b10d", type: "mc", marks: 2, diff: 2,
@@ -1027,7 +1027,7 @@
       answer: 2,
       wrong: { 0: "No sale has taken place, so there is no revenue.", 1: "No gain arises, as the asset is not derecognised.", 3: "The premium is interest, charged as it accrues over the term." },
       why: "The deal is a secured loan. The asset stays in the statements, and the excess of the repurchase price over the cash received is charged as a finance cost over the period.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10d-14", o: "b10d", type: "mc", marks: 2, diff: 2,
@@ -1041,7 +1041,7 @@
       answer: 1,
       wrong: { 0: "The $420,000 is interest Askham will pay, not an amount owed to it.", 2: "The inventory has not been sold, so it is not removed and no gain arises.", 3: "The inventory stays at its carrying amount, and the liability starts at the cash received." },
       why: "As a financing arrangement, the inventory stays at $1,400,000 and the $2,000,000 received is a liability, growing to $2,420,000 as interest accrues.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // b10e: bill-and-hold and consignment
     {
@@ -1057,7 +1057,7 @@
       answer: [1, 3],
       wrong: { 0: "Payment is not one of the conditions.", 2: "Insurance does not show who controls the product.", 4: "No delivery deadline is set; the product must be ready for transfer." },
       why: "IFRS 15 requires a substantive reason, the product identified as the customer's, the product ready for physical transfer, and the entity unable to use it or direct it to another customer.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10e-02", o: "b10e", type: "mc", marks: 2, diff: 1,
@@ -1071,7 +1071,7 @@
       answer: 3,
       wrong: { 0: "On consignment the supplier keeps control after dispatch.", 1: "The dealer's invoice does not transfer the goods.", 2: "The year end does not move control." },
       why: "The supplier keeps control of consigned goods until the dealer sells them on, so revenue is recognised then.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10e-03", o: "b10e", type: "match", marks: 2, diff: 2,
@@ -1085,7 +1085,7 @@
       cols: ["Consignment", "Sale to the dealer"],
       answer: [0, 1, 0, 0],
       why: "The supplier's right to recall goods, the dealer's freedom to return them, and the supplier setting prices and bearing obsolescence show the supplier keeps control. An unconditional obligation to pay means the dealer has bought the car.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10e-04", o: "b10e", type: "num", marks: 2, diff: 2,
@@ -1096,16 +1096,16 @@
         "Revenue = 70% x $600,000 = $420,000."
       ],
       why: "A consignor recognises revenue only on the goods the consignee has sold to end customers.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10e-05", o: "b10e", type: "mc", marks: 2, diff: 2,
-      stem: "Dacre Co sent goods costing $450,000 to a dealer on consignment, at a price to the dealer of $600,000. At the year end the dealer has sold 70% of them. What inventory does Dacre show for these goods?",
-      options: ["$180,000", "Nil", "$135,000", "$315,000"],
+      stem: "Dacre Co sent goods costing $280,000 to a dealer on consignment, at a price to the dealer of $400,000. At the year end the dealer has sold 60% of them. What inventory does Dacre show for these goods?",
+      options: ["$160,000", "Nil", "$112,000", "$168,000"],
       answer: 2,
       wrong: { 0: "This values the unsold goods at the price to the dealer; inventory is at cost.", 1: "Unsold goods on consignment are still Dacre's.", 3: "This is the cost of the goods sold, which is cost of sales." },
-      why: "Unsold consigned goods stay in the consignor's inventory at cost: 30% x $450,000 = $135,000.",
-      rev: []
+      why: "Unsold consigned goods stay in the consignor's inventory at cost: 40% x $280,000 = $112,000.",
+      rev: ["fact"]
     },
     {
       id: "b10e-06", o: "b10e", type: "mc", marks: 2, diff: 2,
@@ -1119,7 +1119,7 @@
       answer: 1,
       wrong: { 0: "Physical delivery is not needed when all the bill-and-hold conditions are met.", 2: "Payment is not a condition for control passing.", 3: "Control of the fittings passes at one point, not in parts." },
       why: "All four bill-and-hold conditions are met: a substantive reason, goods identified as the customer's, ready for transfer, and not usable by Eamont. Control has passed, so revenue is recognised.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10e-07", o: "b10e", type: "mc", marks: 2, diff: 2,
@@ -1133,7 +1133,7 @@
       answer: 3,
       wrong: { 0: "Billing alone does not transfer control.", 1: "No provision can make revenue arise before control passes.", 2: "No part of the order has passed to the customer." },
       why: "The parts are not identified as the customer's and could be redirected to others, so the bill-and-hold conditions fail and control has not passed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10e-08", o: "b10e", type: "mc", marks: 2, diff: 3,
@@ -1147,7 +1147,7 @@
       answer: 1,
       wrong: { 0: "Control of the machine has already passed, so its revenue is not deferred.", 2: "Storage is a service the customer receives, not a deduction from the price.", 3: "With the conditions met, the machine's revenue is recognised before delivery." },
       why: "In a bill-and-hold arrangement the custodial service may be a separate performance obligation; part of the price is allocated to it and recognised over the storage period.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10e-09", o: "b10e", type: "mc", marks: 2, diff: 2,
@@ -1156,7 +1156,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: the consignor keeps control, so the goods are not the consignee's inventory.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct: an unconditional obligation to pay shows a sale." },
       why: "On consignment the supplier controls the goods, so the consignee does not recognise them. Where the dealer must pay on delivery whatever happens, control has passed and it is a sale.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10e-10", o: "b10e", type: "num", marks: 2, diff: 3,
@@ -1168,7 +1168,7 @@
         "Revenue = $200,000 + $2,500 = $202,500."
       ],
       why: "The machine's revenue is recognised when control passes under the bill-and-hold conditions; the custodial service is recognised over the storage period.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10e-11", o: "b10e", type: "mc", marks: 2, diff: 2,
@@ -1177,7 +1177,7 @@
       answer: 1,
       wrong: { 0: "This is the gross sale price, but Irton never controlled the goods.", 2: "This is the amount Irton passes to the supplier.", 3: "This adds the commission to the sale price, which has no meaning." },
       why: "As the goods were never under Irton's control, it acts as agent and recognises only its commission: 20% x $50,000 = $10,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10e-12", o: "b10e", type: "mc", marks: 2, diff: 1,
@@ -1191,7 +1191,7 @@
       answer: 1,
       wrong: { 0: "A substantive reason, such as the customer's request, is a condition.", 2: "The product must be ready for transfer.", 3: "The entity must be unable to use or redirect it." },
       why: "The four conditions are a substantive reason, separate identification, readiness for transfer, and inability to use or redirect the product. Payment is not among them.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10e-13", o: "b10e", type: "mr", marks: 2, diff: 2,
@@ -1206,7 +1206,7 @@
       answer: [0, 3],
       wrong: { 1: "Paying on delivery suggests the dealer has bought the goods.", 2: "An unconditional obligation to pay points to a sale.", 4: "Setting prices and bearing the losses are signs the dealer controls the goods." },
       why: "IFRS 15's consignment indicators are: the supplier controls the goods until a set event, can require their return or transfer, and the dealer has no unconditional obligation to pay.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10e-14", o: "b10e", type: "match", marks: 2, diff: 2,
@@ -1220,7 +1220,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Once the customer controls bill-and-hold goods they are not the seller's inventory, even in its warehouse, and revenue precedes delivery. Consigned goods stay in the consignor's inventory, and an agent consignee reports its commission only.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // b10f: statement extracts for contracts
     {
@@ -1233,7 +1233,7 @@
         "Revenue = 40% x $20,000,000 = $8,000,000."
       ],
       why: "Revenue to date is progress times the price; in the first year it is all this year's revenue.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10f-02", o: "b10f", type: "num", marks: 2, diff: 2,
@@ -1245,7 +1245,7 @@
         "Cost of sales for 20X5 = $5,400,000 - $1,800,000 = $3,600,000."
       ],
       why: "Cost of sales is cumulative too: the cost matched with progress to date, less the cost recognised in earlier years.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10f-03", o: "b10f", type: "num", marks: 2, diff: 2,
@@ -1257,7 +1257,7 @@
         "Contract asset = costs $3,000,000 + profit $750,000 - billed $3,200,000 = $550,000."
       ],
       why: "A contract asset is the work recognised (costs to date plus profit recognised) not yet billed to the customer.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10f-04", o: "b10f", type: "mc", marks: 2, diff: 2,
@@ -1271,7 +1271,7 @@
       answer: 2,
       wrong: { 0: "The figure is right, but billings exceed the work recognised, so it is a liability.", 1: "This is the work recognised, before deducting the amounts billed.", 3: "This is the unpaid part of the billings, the trade receivable." },
       why: "Costs $3,500,000 + profit $700,000 - billed $5,000,000 = -$800,000. Billing ahead of the work gives a contract liability of $800,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10f-05", o: "b10f", type: "num", marks: 2, diff: 1,
@@ -1282,16 +1282,16 @@
         "$4,500,000 - $3,800,000 = $700,000."
       ],
       why: "Once billed, the right to payment is unconditional: the unpaid amount is a trade receivable, separate from the contract asset.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10f-06", o: "b10f", type: "mc", marks: 2, diff: 3,
-      stem: "Patterdale Co's contract has a price of $6,000,000. In its first year costs to date are $2,100,000 and further costs are estimated at $4,900,000; progress is measured by costs. What cost of sales is shown for the year?",
-      options: ["$2,800,000", "$1,800,000", "$7,000,000", "$2,100,000"],
+      stem: "Patterdale Co's contract has a price of $9,000,000. In its first year costs to date are $3,000,000 and further costs are estimated at $7,000,000; progress is measured by costs. What cost of sales is shown for the year?",
+      options: ["$3,700,000", "$2,700,000", "$10,000,000", "$3,000,000"],
       answer: 0,
       wrong: { 1: "This sets cost of sales equal to revenue, recognising no loss.", 2: "This charges every cost of the contract, past and future.", 3: "This matches costs with progress but leaves out the 70% of the loss still to come." },
-      why: "Revenue = 30% x $6,000,000 = $1,800,000. The whole expected loss of $1,000,000 is recognised now, so cost of sales = $1,800,000 + $1,000,000 = $2,800,000.",
-      rev: []
+      why: "Progress = $3,000,000 / $10,000,000 = 30%, so revenue = 30% x $9,000,000 = $2,700,000. The whole expected loss of $1,000,000 is recognised now, so cost of sales = $2,700,000 + $1,000,000 = $3,700,000.",
+      rev: ["fact"]
     },
     {
       id: "b10f-07", o: "b10f", type: "mc", marks: 2, diff: 2,
@@ -1300,7 +1300,7 @@
       answer: 1,
       wrong: { 0: "This takes only 40% of the expected loss.", 2: "This is the part of the loss relating to work still to come.", 3: "This is the revenue recognised, not the profit or loss." },
       why: "Total expected costs exceed the price by $500,000; the whole expected loss is recognised immediately.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10f-08", o: "b10f", type: "match", marks: 2, diff: 1,
@@ -1314,7 +1314,7 @@
       cols: ["Statement of profit or loss", "Statement of financial position"],
       answer: [0, 1, 1, 0],
       why: "Revenue and losses are performance for the year, in profit or loss. A contract asset and trade receivables are rights to consideration at the reporting date.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10f-09", o: "b10f", type: "num", marks: 2, diff: 3,
@@ -1326,7 +1326,7 @@
         "20X5 profit = $1,920,000 - $900,000 = $1,020,000."
       ],
       why: "Profit is cumulative: progress to date times the latest expected profit, less the profit recognised in earlier years.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10f-10", o: "b10f", type: "mc", marks: 2, diff: 2,
@@ -1335,7 +1335,7 @@
       answer: 1,
       wrong: { 0: "This is revenue to date, without deducting last year's revenue.", 2: "This is the price still to be earned.", 3: "This adds last year's revenue instead of deducting it." },
       why: "Revenue to date on the output measure is $2,600,000; less $1,000,000 recognised last year gives $1,600,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10f-11", o: "b10f", type: "mc", marks: 2, diff: 2,
@@ -1349,7 +1349,7 @@
       answer: 3,
       wrong: { 0: "Contract assets are normally current assets.", 1: "Neither is measured at fair value under IFRS 15.", 2: "Contract assets arise on profitable contracts too." },
       why: "A receivable is an unconditional right to payment, needing only the passing of time. A contract asset is a right that still depends on something else, such as completing more work or billing.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10f-12", o: "b10f", type: "mc", marks: 2, diff: 2,
@@ -1358,7 +1358,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: billing makes the right unconditional.", 1: "Statement 1 is also correct: billing ahead of the work creates a liability.", 3: "Both statements describe IFRS 15 correctly." },
       why: "Billing ahead of the work recognised gives a contract liability; an unconditional right to payment, usually once billed, is a trade receivable.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10f-13", o: "b10f", type: "mc", marks: 2, diff: 2,
@@ -1372,7 +1372,7 @@
       answer: 1,
       wrong: { 0: "Control has not passed, so no revenue is recognised and nothing is yet receivable.", 2: "Cash received before performance is a liability, not an asset.", 3: "No revenue arises before delivery, and the goods are still inventory." },
       why: "Revenue is recognised on delivery. Until then the goods stay in inventory and the deposit is a contract liability, an obligation to deliver.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10f-14", o: "b10f", type: "num", marks: 2, diff: 3,
@@ -1384,7 +1384,7 @@
         "Contract asset = $4,000,000 + $1,000,000 - $4,600,000 = $400,000."
       ],
       why: "The contract asset uses cumulative figures: costs to date plus all profit recognised to date, less all amounts billed. Earlier years' profit is part of the $1,000,000, not added again.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b10f-15", o: "b10f", type: "mr", marks: 2, diff: 2,
@@ -1399,7 +1399,7 @@
       answer: [1, 2],
       wrong: { 0: "Revenue follows progress, not invoicing.", 3: "A liability is never shown in assets.", 4: "Amounts billed are deducted in the contract asset; cash received reduces receivables." },
       why: "Revenue is cumulative and follows progress, and a foreseen loss is recognised in full at once. Billings, not cash, are deducted to find the contract asset.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [
@@ -1412,15 +1412,15 @@
           id: "mtq-b10-01-1", type: "mc", marks: 2, diff: 1,
           stem: "Why is the warehouse contract satisfied over time?",
           options: [
-            "Because it lasts for more than one year",
-            "Because the customer has paid part of the price",
+            "Because it runs for more than one year at a fixed price",
+            "Because Alderbank bills the customer as the work progresses",
             "Because the customer controls the warehouse as it is built",
-            "Because Alderbank measures progress by costs"
+            "Because the customer receives and consumes the benefit of the work as Alderbank performs"
           ],
           answer: 2,
-          wrong: { 0: "Contract length is not one of the IFRS 15 tests.", 1: "Payment does not show who controls the work.", 3: "The method of measuring progress follows from over-time recognition; it is not a test." },
+          wrong: { 0: "Neither the length of a contract nor a fixed price is one of the IFRS 15 tests.", 1: "Billing as work goes on does not show who controls the work.", 3: "That test fits services used up as they are given, such as cleaning; a warehouse is an asset that lasts, so the test that applies is control of the asset as it is built." },
           why: "The warehouse is built on the customer's land, so the customer controls it as it is created: one of the three over-time tests.",
-          rev: []
+          rev: ["fact"]
         },
         {
           id: "mtq-b10-01-2", type: "num", marks: 2, diff: 2,
@@ -1432,7 +1432,7 @@
             "Revenue = 35% x 24,000 = 8,400."
           ],
           why: "On an input method, progress is costs to date over total expected costs, applied to the price.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-b10-01-3", type: "num", marks: 2, diff: 3,
@@ -1444,7 +1444,7 @@
             "Contract asset = costs 6,300 + profit 2,100 - billed 7,000 = 1,400."
           ],
           why: "The contract asset is costs to date plus profit recognised, less amounts billed; cash received affects only receivables.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-b10-01-4", type: "mc", marks: 2, diff: 2,
@@ -1458,7 +1458,7 @@
           answer: 3,
           wrong: { 0: "The legal fees arose whether or not the contract was won, so they are not incremental.", 1: "The commission is incremental and recoverable, and the contract runs beyond a year, so it is capitalised.", 2: "This reverses the rules: the incremental cost is the commission." },
           why: "Only incremental costs of obtaining a contract are capitalised. The commission was payable because the contract was signed; the bid fees were payable win or lose.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-b10-01-5", type: "mc", marks: 2, diff: 3,
@@ -1472,10 +1472,10 @@
           answer: 2,
           wrong: { 0: "This is the profit on the original estimates; the contract is now loss-making.", 1: "This takes only the 25.2% of the loss matching progress; the whole loss is recognised at once.", 3: "An expected loss cannot wait for completion." },
           why: "Total costs would be $6,300,000 + $18,700,000 = $25,000,000, an expected loss of $1,000,000 on the $24,000,000 price, recognised in full immediately.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["fact"]
     },
     {
       id: "mtq-b10-02", area: "b", o: ["b10a", "b10d", "b10e"],
@@ -1492,7 +1492,7 @@
             "Revenue = $120,000 + $3,750 = $123,750."
           ],
           why: "The price is allocated by relative standalone selling prices; the machine is recognised at a point in time and the servicing over time.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-b10-02-2", type: "mc", marks: 2, diff: 1,
@@ -1501,7 +1501,7 @@
           answer: 2,
           wrong: { 0: "This is the gross value of the sales, but Tremont never controls the parts.", 1: "This is the amount passed to the suppliers.", 3: "Tremont earns its commission, which is revenue." },
           why: "Tremont is an agent: it neither sets prices nor holds the parts. Its revenue is its commission, 12% x $900,000 = $108,000.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-b10-02-3", type: "num", marks: 2, diff: 2,
@@ -1513,7 +1513,7 @@
             "Liability at 31 December 20X6 = $2,750,000."
           ],
           why: "The cash received is a loan; interest at the implied 10% is added to the liability until it reaches the repurchase price.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-b10-02-4", type: "match", marks: 2, diff: 2,
@@ -1527,7 +1527,7 @@
           cols: ["True", "False"],
           answer: [1, 0, 0, 1],
           why: "The bank deal is a financing arrangement: no revenue, and the inventory stays. The held order meets the bill-and-hold conditions, so control has passed: revenue is recognised and the goods are no longer Tremont's inventory.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-b10-02-5", type: "mr", marks: 2, diff: 2,
@@ -1542,10 +1542,10 @@
           answer: [1, 2],
           wrong: { 0: "An unconditional obligation to pay means the dealer has bought the items.", 3: "Pricing freedom and bearing the price risk show that the dealer controls the items.", 4: "Title on delivery with no right of return points to a sale to the dealer." },
           why: "A supplier keeps control when it can require the return or transfer of the goods and the dealer has no unconditional obligation to pay until it sells them.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     }
   ]
 };
