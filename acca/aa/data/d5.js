@@ -116,7 +116,7 @@
       answer: 0,
       wrong: { 1: "Ageing receivables gives substantive evidence on valuation.", 2: "Casting a ledger is a substantive check of its arithmetic.", 3: "Selecting a sample supports later substantive work." },
       why: "Test data puts dummy transactions through the client's system to see whether controls, such as edit checks and limits, reject or process them correctly. Audit software is used mainly for substantive procedures.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5a-02", o: "d5a", type: "match", marks: 2, diff: 2,
@@ -130,7 +130,7 @@
       cols: ["Audit software", "Test data"],
       answer: [0, 1, 0, 1],
       why: "Audit software analyses the client's real records: searching for duplicates and recalculating. Test data enters made-up items, such as an excessive timesheet or an invalid code, to see if the system's controls catch them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5a-03", o: "d5a", type: "mr", marks: 2, diff: 2,
@@ -145,7 +145,7 @@
       answer: [0, 2],
       wrong: { 1: "Entering a dummy order is test data, a test of the credit control.", 3: "Posting confirmations is an external confirmation, not a software routine.", 4: "A discussion is an inquiry of management." },
       why: "Audit software works on a copy of the client's data: it can extract balances over their limits and re-age every balance to check the aged analysis used for the allowance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5a-04", o: "d5a", type: "mc", marks: 2, diff: 2,
@@ -159,7 +159,7 @@
       answer: 2,
       wrong: { 0: "A sample of 30 covers a small part of the year and may miss duplicates.", 1: "Inquiry alone is weak evidence and tests nothing.", 3: "One dummy invoice tests a control at one moment, not actual duplicates paid." },
       why: "Audit software can compare every payment in the year and list matches on supplier, amount and reference, so actual duplicate payments are found across the whole population.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5a-05", o: "d5a", type: "mc", marks: 2, diff: 2,
@@ -168,7 +168,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: dead test data runs outside normal processing.", 1: "Statement 1 is also correct: live test data goes through the real run.", 3: "Both describe the two kinds of test data correctly." },
       why: "Live test data is put through the client's actual processing, so it tests the real system but must be agreed and reversed. Dead test data is run separately, often on a copy of the programs, so it cannot affect the real records.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5a-06", o: "d5a", type: "mc", marks: 2, diff: 2,
@@ -182,7 +182,7 @@
       answer: 0,
       wrong: { 1: "Reading files is an issue for audit software, not the main risk of live test data.", 2: "Test data does not rely on a sample of real items.", 3: "Program changes matter, but the main risk of live data is corrupting records." },
       why: "Live test data runs through the client's normal processing, so dummy transactions can end up in real ledgers. The auditor agrees the test with the client beforehand and makes sure every dummy entry is reversed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5a-07", o: "d5a", type: "mc", marks: 2, diff: 1,
@@ -191,7 +191,7 @@
       answer: 1,
       wrong: { 0: "Recalculation checks the arithmetic of figures.", 2: "Reperformance repeats a control the client carried out.", 3: "Confirmation is evidence sent directly by a third party." },
       why: "Stratification splits a population into groups, here by value, so the high-value group can be tested in full and the rest sampled. Audit software can do this split quickly across the whole file.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5a-08", o: "d5a", type: "mc", marks: 2, diff: 2,
@@ -205,7 +205,7 @@
       answer: 3,
       wrong: { 0: "Cut-off is tested around the year end with despatch and invoice records.", 1: "Payroll casting is checked by recalculating the payroll.", 2: "The allowance is tested by ageing and after-date cash." },
       why: "Management can override controls by posting unusual journals. Testing journals with unusual features, such as odd timing, senior posters or rare accounts, is a standard response to the risk of management override.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5a-09", o: "d5a", type: "match", marks: 2, diff: 2,
@@ -219,7 +219,7 @@
       cols: ["Yes", "No"],
       answer: [0, 0, 1, 1],
       why: "Software can scan sequences and redo calculations on data. It cannot see an asset, which needs physical inspection, and it cannot make a judgement about an estimate: it can only supply data for the auditor to judge.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5a-10", o: "d5a", type: "num", marks: 2, diff: 2,
@@ -227,7 +227,7 @@
       answer: { value: 37.5, dp: 1, unit: "%" },
       steps: ["Value tested: $1,350,000", "Population value: $3,600,000", "Coverage = 1,350,000 / 3,600,000 × 100 = 37.5%"],
       why: "Coverage by value is the value tested divided by the population's total value. Testing the high-value stratum in full covers 37.5% of the value with only 45 of 2,400 items.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5a-11", o: "d5a", type: "mc", marks: 2, diff: 3,
@@ -236,7 +236,7 @@
       answer: 1,
       wrong: { 0: "Occurrence is tested from invoices back to despatch notes.", 2: "Accuracy is tested by checking prices and calculations on invoices.", 3: "Classification asks whether sales are posted to the right accounts." },
       why: "Starting from despatches and looking for the invoice finds goods sent out but never billed, so it tests that revenue is complete. The direction of the test, not the software, decides the assertion.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5a-12", o: "d5a", type: "mr", marks: 2, diff: 2,
@@ -251,7 +251,7 @@
       answer: [0, 2],
       wrong: { 1: "Extracting slow-moving lines from real data is audit software.", 3: "Recalculating tax on real invoices is audit software.", 4: "Sorting real balances is audit software." },
       why: "Test data is made-up input designed to see whether the system's controls reject it: an unknown employee number and an order over a set limit should both be refused.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5a-13", o: "d5a", type: "mc", marks: 2, diff: 1,
@@ -265,7 +265,7 @@
       answer: 2,
       wrong: { 0: "Software can select a sample from the client's data.", 1: "Software can add up a ledger or day book.", 3: "Software can match two files and list differences." },
       why: "Putting made-up transactions through the client's system to test its edit checks is test data. The other three analyse the client's real data, which is what audit software does.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5a-14", o: "d5a", type: "mc", marks: 2, diff: 2,
@@ -274,7 +274,7 @@
       answer: 2,
       wrong: { 0: "Existence is tested by inspecting the goods at the count.", 1: "Completeness asks whether all inventory held is recorded.", 3: "Rights asks whether the company owns the goods." },
       why: "Lines that have not sold for a year may be obsolete, so their net realisable value may be below cost. The list directs the auditor to items that may need writing down: valuation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5a-15", o: "d5a", type: "mc", marks: 2, diff: 3,
@@ -288,7 +288,7 @@
       answer: 1,
       wrong: { 0: "Ten payments give limited evidence over a whole year.", 2: "A supplier confirmation tests the balance owed, not matching before payment.", 3: "Inquiry alone does not show the matching was done." },
       why: "Data analytics can match all three documents for every purchase and list payments that lacked an order or a delivery, giving evidence on the whole population rather than a sample.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // d5b: benefits and challenges of automated tools
     {
@@ -304,7 +304,7 @@
       answer: [0, 2],
       wrong: { 1: "The auditor must still judge the results and investigate exceptions.", 3: "No audit technique guarantees finding fraud.", 4: "The client must give access to its data." },
       why: "Audit software can examine 100% of a population, lowering sampling risk, and once routines are written they can be run again in later years if the system does not change.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5b-02", o: "d5b", type: "match", marks: 2, diff: 2,
@@ -318,7 +318,7 @@
       cols: ["Benefit", "Challenge"],
       answer: [0, 1, 0, 1],
       why: "Testing within the system and speed with large volumes are benefits. A change of system can mean routines must be rewritten, and the need for IT specialists adds cost and training: both are challenges.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5b-03", o: "d5b", type: "mc", marks: 2, diff: 2,
@@ -332,7 +332,7 @@
       answer: 1,
       wrong: { 0: "Audit software can test the whole population.", 2: "Properly run, its results are valid audit evidence.", 3: "Software can help with cut-off by listing items near the year end." },
       why: "A bespoke system means no ready-made routines exist, so the first year needs time and money to design and test them. The cost may pay back if the system stays the same in later years.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5b-04", o: "d5b", type: "mc", marks: 2, diff: 2,
@@ -341,7 +341,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: the results still need sceptical review.", 2: "Statement 2 is wrong, so both cannot be right.", 3: "Statement 1 is correct: test data tests the system's own controls." },
       why: "Test data and similar tools test the programmed controls directly. Scepticism is still needed: exceptions must be investigated and the data's reliability questioned.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5b-05", o: "d5b", type: "mc", marks: 2, diff: 2,
@@ -355,7 +355,7 @@
       answer: 2,
       wrong: { 0: "A signature is weak evidence compared with the auditor's own check.", 1: "Analysis of an incomplete file could miss whole areas.", 3: "The auditor must never alter or delete client records." },
       why: "Results are only as reliable as the data. Reconciling the extract to the ledger's totals gives evidence that the population tested is complete and accurate.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5b-06", o: "d5b", type: "mc", marks: 2, diff: 1,
@@ -369,7 +369,7 @@
       answer: 3,
       wrong: { 0: "Data security is a real challenge for the firm.", 1: "Set-up cost is a common challenge.", 2: "Access and file formats are common challenges." },
       why: "Being able to examine every item is a benefit of data analytics, since it lowers sampling risk. Security, set-up cost and access are all challenges the firm must manage.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5b-07", o: "d5b", type: "mc", marks: 2, diff: 2,
@@ -383,7 +383,7 @@
       answer: 0,
       wrong: { 1: "No such legal rule exists.", 2: "Tools may be used on any client where they are cost-effective.", 3: "Small clients still carry audit risk." },
       why: "With paper records and few transactions, there is no data for software to read and testing by hand is quick, so the cost of automated tools would not be justified.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5b-08", o: "d5b", type: "mr", marks: 2, diff: 2,
@@ -398,7 +398,7 @@
       answer: [0, 1],
       wrong: { 2: "Live testing without the client's agreement could corrupt its records.", 3: "A busy day raises the risk of disrupting real processing.", 4: "Dummy sales left in the ledger would misstate the records." },
       why: "Live test data runs through real processing. Agreeing it in advance and reversing every dummy item stop the test from corrupting the client's records or disrupting its business.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5b-09", o: "d5b", type: "mc", marks: 2, diff: 2,
@@ -412,7 +412,7 @@
       answer: 1,
       wrong: { 0: "Exceptions show the routine did read the population.", 2: "The results are evidence once the exceptions are understood.", 3: "Many exceptions may be explained items, not errors." },
       why: "Testing every item can produce many exceptions, many of them false alarms. The auditor must plan time to investigate them, perhaps refining the routine, before drawing conclusions.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5b-10", o: "d5b", type: "match", marks: 2, diff: 2,
@@ -425,7 +425,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0],
       why: "The auditor runs its own analyses on the data, so it depends less on client staff, and time saved can go on judgement areas. Set-up costs are often recovered only over several years of reuse.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5b-11", o: "d5b", type: "mc", marks: 2, diff: 1,
@@ -434,7 +434,7 @@
       answer: 1,
       wrong: { 0: "The point is that the auditor does not depend on staff to produce the results.", 2: "The work is the auditor's own, not the responsibility of client staff.", 3: "The auditor is not reviewing the staff's work but producing its own." },
       why: "Running its own routines means the auditor produces the evidence itself rather than relying on reports prepared by the client, which makes the evidence more reliable.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5b-12", o: "d5b", type: "mc", marks: 2, diff: 2,
@@ -448,7 +448,7 @@
       answer: 2,
       wrong: { 0: "Sampling risk concerns conclusions from a sample, not data held.", 1: "Detection risk is about failing to find misstatements.", 3: "Self-review arises when the firm audits its own work." },
       why: "Holding a client's personal and financial data on the firm's devices risks a breach of confidentiality and of data protection law. Encryption, secure transfer and limited access reduce that risk.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5b-13", o: "d5b", type: "mc", marks: 2, diff: 3,
@@ -462,7 +462,7 @@
       answer: 3,
       wrong: { 0: "The auditor alone is responsible for the opinion.", 1: "Understanding the client is still needed to design routines and judge results.", 2: "Letting the client choose items would weaken the evidence." },
       why: "By analysing every item, analytics can show unusual patterns and outliers that a sample might miss, so the auditor can direct testing to where the risk of misstatement is highest.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5b-14", o: "d5b", type: "mc", marks: 2, diff: 2,
@@ -476,7 +476,7 @@
       answer: 0,
       wrong: { 1: "Software can still be used, with routines for each system.", 2: "Both parts of the year are in the financial statements.", 3: "The auditor may still run its own routines on each system." },
       why: "A system change means two sets of data in different formats, so routines may need rewriting, and the auditor must also check the transfer of balances. This raises the cost of using software.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5b-15", o: "d5b", type: "mr", marks: 2, diff: 2,
@@ -491,7 +491,7 @@
       answer: [0, 1],
       wrong: { 2: "Paper records cannot be read by software.", 3: "Without access the software cannot be used.", 4: "A one-off engagement gives no later years to spread set-up cost." },
       why: "Software pays off when there is a lot of computer data to test and when routines can be reused in later years because the system has not changed.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -512,7 +512,7 @@
           answer: [0, 2],
           wrong: { 1: "A dummy order is test data, not audit software.", 3: "Attending the count is physical observation and inspection.", 4: "Asking staff is an inquiry." },
           why: "Audit software analyses the copy of Quenby's real data: it can extract balances over their limits and list slow-moving lines, both useful for valuation.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d5-01-2", type: "mc", marks: 2, diff: 2,
@@ -526,21 +526,21 @@
           answer: 2,
           wrong: { 0: "No real balance is being tested.", 1: "No relationships between figures are being compared.", 3: "No third party is asked to confirm anything." },
           why: "Putting a made-up transaction through the system to see whether it is blocked tests whether the credit limit control operates: it is test data, a test of controls.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d5-01-3", type: "mc", marks: 2, diff: 2,
-          stem: "Before relying on the routines' results, what should the team do with the data files Quenby provides?",
+          stem: "The team agrees the receivables file Quenby provides to the general ledger and finds that the file's total is $36,500 lower than the ledger's receivables balance. What should the team do?",
           options: [
-            "Ask the finance director to confirm in writing that the files are complete",
-            "Agree the totals of the files to the receivables ledger and general ledger",
-            "Run the routines twice to check they give the same result",
-            "Test only the largest balances to save time"
+            "Run the routines anyway, since they test every item in the file",
+            "Add $36,500 to the allowance for receivables",
+            "Find out why the totals differ and obtain a complete file before relying on the results",
+            "Ask the finance director to change the general ledger so that it agrees with the file"
           ],
-          answer: 1,
-          wrong: { 0: "A written assurance is weaker than the auditor's own reconciliation.", 2: "Running a routine twice does not show the data is complete.", 3: "This does not test the file's completeness." },
-          why: "The results are only as good as the data. Reconciling the files' totals to the ledgers gives the auditor its own evidence that the population analysed is complete and accurate.",
-          rev: []
+          answer: 2,
+          wrong: { 0: "The routines test every item in the file, but the file is not the whole population, so balances could be missed.", 1: "A difference between the file and the ledger is not evidence that debts are doubtful.", 3: "The ledger is not changed to fit an extract whose completeness is in doubt." },
+          why: "Results are only as good as the data. A file that does not agree to the ledger may leave out balances, so the auditor finds the cause and obtains a complete extract before drawing conclusions from the routines.",
+          rev: ['fact']
         },
         {
           id: "mtq-d5-01-4", type: "match", marks: 2, diff: 2,
@@ -554,7 +554,7 @@
           cols: ["Yes", "No"],
           answer: [0, 0, 0, 1],
           why: "Existing routines can be reused because the system is unchanged, so set-up cost is already spent, and a large population makes testing every item worthwhile. A team new to the routines needs training or specialist help, which adds cost.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d5-01-5", type: "mc", marks: 2, diff: 3,
@@ -568,10 +568,10 @@
           answer: 3,
           wrong: { 0: "Software output does not replace work such as after-date cash testing and discussion.", 1: "Software cannot judge which debts will not be paid.", 2: "The allowance is a material estimate and is always audited." },
           why: "The routines can age balances and flag accounts over their limits, but whether the allowance is reasonable is a judgement: the auditor still reviews after-date cash, correspondence and the client's method.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['fact']
     }
   ]
 };

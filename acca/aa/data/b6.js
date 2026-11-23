@@ -1602,7 +1602,7 @@
     },
     {
       id: "b6g-04", o: "b6g", type: "mc", marks: 2, diff: 2,
-      stem: "Bramwell Cycles Co has a 31 December 2025 year end, and its auditor's report is dated 10 April 2026. Assuming no longer legal period applies, what is the earliest date on which the audit file may be destroyed?",
+      stem: "Bramwell Cycles Co has a 31 December 2025 year end, and its auditor's report is dated 10 April 2026. Assuming no longer legal period applies, until at least which date must the audit file be kept?",
       options: ["31 December 2030", "9 June 2031", "10 April 2031", "10 April 2029"],
       answer: 2,
       wrong: { 0: "This counts five years from the year end, not from the report date.", 1: "This counts from the assembly deadline, not from the report date.", 3: "This is only three years after the report." },

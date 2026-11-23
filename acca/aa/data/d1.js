@@ -206,9 +206,9 @@
     {
       id: "d1a-05", o: "d1a", type: "mr", marks: 2, diff: 2,
       stem: "Which TWO of the following are assertions about account balances at the period end?",
-      options: ["Existence", "Occurrence", "Cut-off", "Rights and obligations", "Accuracy"],
+      options: ["Existence", "Occurrence", "Cut-off", "Rights and obligations", "Authorisation"],
       answer: [0, 3],
-      wrong: { 1: "Occurrence is an assertion about transactions and events.", 2: "Cut-off is an assertion about transactions and events.", 4: "For balances the assertion is accuracy, valuation and allocation; accuracy alone is the transactions assertion." },
+      wrong: { 1: "Occurrence is an assertion about transactions and events.", 2: "Cut-off is an assertion about transactions and events.", 4: "Authorisation is a control objective, not a financial statement assertion." },
       why: "Balance assertions are existence, rights and obligations, completeness, accuracy valuation and allocation, classification and presentation.",
       rev: []
     },

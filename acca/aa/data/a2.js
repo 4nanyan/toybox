@@ -15,7 +15,8 @@
         { h: "Global standard setters", t: "The **IAASB** sets the International Standards on Auditing; the **IESBA** sets the international Code of Ethics. Both work within the **IFAC** structure, with public interest oversight." }
       ],
       visual: {
-        kind: "flow", title: "Layers of audit regulation",
+        kind: "flow",
+        title: "Layers of audit regulation",
         steps: [
           { h: "Company law", t: "Requires audit and sets eligibility, appointment, rights and duties" },
           { h: "Oversight body", t: "Independent public body that supervises the professional bodies" },
@@ -48,7 +49,11 @@
       ],
       check: {
         q: "Who is ineligible to be a company's auditor?",
-        options: ["A registered auditor with no links to the company", "An employee of the company", "A firm that audits the company's main supplier"],
+        options: [
+          "A registered auditor with no links to the company",
+          "An employee of the company",
+          "A firm that audits the company's main supplier"
+        ],
         answer: 1,
         why: "Law bars an officer or employee of the company, or their partner or employee, from being its auditor."
       }
@@ -67,12 +72,22 @@
         { h: "Why these rights", t: "Directors who dislike the auditor's findings might push it out quietly. The rights let the auditor **tell the shareholders** why it is leaving or being removed." }
       ],
       visual: {
-        kind: "compare", title: "Appointment, removal and resignation",
+        kind: "compare",
+        title: "Appointment, removal and resignation",
         cols: ["Who acts", "Auditor's rights"],
         rows: [
-          { h: "Appointment", cells: ["Shareholders; directors for first or casual vacancy", "Agree terms in an engagement letter"] },
-          { h: "Removal", cells: ["Shareholders, ordinary resolution with special notice", "Written representations; attend and speak"] },
-          { h: "Resignation", cells: ["The auditor, by written notice", "Statement of circumstances; requisition a meeting; speak"] }
+          {
+            h: "Appointment",
+            cells: ["Shareholders; directors for first or casual vacancy", "Agree terms in an engagement letter"]
+          },
+          {
+            h: "Removal",
+            cells: ["Shareholders, ordinary resolution with special notice", "Written representations; attend and speak"]
+          },
+          {
+            h: "Resignation",
+            cells: ["The auditor, by written notice", "Statement of circumstances; requisition a meeting; speak"]
+          }
         ]
       },
       terms: [
@@ -118,12 +133,19 @@
         { h: "Duty of care", t: "Auditors must do the work with **reasonable skill and care**, following the ISAs and ethical rules. Their duty is owed mainly to the **company and its shareholders as a body**." }
       ],
       visual: {
-        kind: "compare", title: "The auditor's rights and duties",
+        kind: "compare",
+        title: "The auditor's rights and duties",
         cols: ["Rights", "Duties"],
         rows: [
           { h: "Records", cells: ["Access to books and vouchers at all times", "Report if records are inadequate"] },
-          { h: "People", cells: ["Require information and explanations from officers", "Report if explanations were not received"] },
-          { h: "Meetings", cells: ["Notice, attendance and the right to speak", "Report to members on the statements"] }
+          {
+            h: "People",
+            cells: ["Require information and explanations from officers", "Report if explanations were not received"]
+          },
+          {
+            h: "Meetings",
+            cells: ["Notice, attendance and the right to speak", "Report to members on the statements"]
+          }
         ]
       },
       terms: [
@@ -167,11 +189,12 @@
         { h: "Management override", t: "Senior managers can **override controls**, so even good systems may not stop a fraud by those at the top." },
         { h: "Testing and sampling", t: "Auditors test **samples**, chosen by risk, rather than every item, so a misstatement may sit in items not tested." },
         { h: "Time and cost", t: "Users want reports **promptly** and at **reasonable cost**. The auditor cannot chase every possible matter without limit; this is a balance, not an excuse for poor work." },
-        { h: "Not a judge of future or efficiency", t: "The opinion speaks of the **statements**: it does not guarantee **future survival**, the **efficiency** of management or the absence of all fraud." },
+        { h: "Not about future or efficiency", t: "The opinion speaks of the **statements**: it does not guarantee **future survival**, the **efficiency** of management or the absence of all fraud." },
         { h: "The expectation gap", t: "The difference between what users **think** an audit does and what it **actually** does. It is narrowed by explaining responsibilities in the auditor's report." }
       ],
       visual: {
-        kind: "compare", title: "Why audit assurance is never absolute",
+        kind: "compare",
+        title: "Why audit assurance is never absolute",
         cols: ["Source", "Example"],
         rows: [
           { h: "Financial reporting", cells: ["Judgement and estimates", "Provision for a lawsuit"] },
@@ -207,7 +230,11 @@
       ],
       check: {
         q: "Which of these is an inherent limitation of an audit?",
-        options: ["The auditor must be independent", "Evidence is mostly persuasive, not conclusive", "The auditor reports to shareholders"],
+        options: [
+          "The auditor must be independent",
+          "Evidence is mostly persuasive, not conclusive",
+          "The auditor reports to shareholders"
+        ],
         answer: 1,
         why: "Because evidence persuades rather than proves, an audit gives reasonable, not absolute, assurance."
       }
@@ -226,7 +253,8 @@
         { h: "Using ISAs worldwide", t: "Common standards give **consistent audit quality** across borders, help **international investors** and groups, and let national bodies save effort by **building on** a shared base." }
       ],
       visual: {
-        kind: "flow", title: "How an ISA is made",
+        kind: "flow",
+        title: "How an ISA is made",
         steps: [
           { h: "Project", t: "IAASB agrees a need, researches it" },
           { h: "Exposure draft", t: "Proposed standard published for public comment" },
@@ -278,7 +306,8 @@
         { h: "Public interest", t: "Consistent quality supports **trust in financial reporting**. Quality management is not optional paperwork: it is how the firm earns that trust." }
       ],
       visual: {
-        kind: "cycle", title: "A risk-based system of quality management",
+        kind: "cycle",
+        title: "A risk-based system of quality management",
         steps: [
           { h: "Set objectives", t: "What good quality looks like in each area" },
           { h: "Identify risks", t: "What could stop the objectives being met" },
@@ -331,13 +360,23 @@
         { h: "Information and communication", t: "Quality information flows **both ways**: firm to staff (policies, changes) and staff to firm (concerns, without fear of reprisal)." }
       ],
       visual: {
-        kind: "compare", title: "ISQM 1 components in practice",
+        kind: "compare",
+        title: "ISQM 1 components in practice",
         cols: ["Component", "What it looks like"],
         rows: [
-          { h: "Governance and leadership", cells: ["Quality first; clear responsibility", "Partner pay not driven by fees alone"] },
+          {
+            h: "Governance and leadership",
+            cells: ["Quality first; clear responsibility", "Partner pay not driven by fees alone"]
+          },
           { h: "Ethical requirements", cells: ["Independence and other rules", "Annual independence confirmations"] },
-          { h: "Acceptance and continuance", cells: ["Right clients, right skills", "Integrity checks before accepting"] },
-          { h: "Engagement performance", cells: ["Direction, supervision, review", "Partner reviews key judgements"] },
+          {
+            h: "Acceptance and continuance",
+            cells: ["Right clients, right skills", "Integrity checks before accepting"]
+          },
+          {
+            h: "Engagement performance",
+            cells: ["Direction, supervision, review", "Partner reviews key judgements"]
+          },
           { h: "Resources", cells: ["People, technology, methodology", "Specialists for complex areas"] },
           { h: "Monitoring and remediation", cells: ["Inspect, find root causes, fix", "Cold file reviews"] }
         ]
@@ -386,7 +425,8 @@
         { h: "Consultation and EQR", t: "Difficult issues settled **without consulting**, or a **listed** client with no engagement quality review. Fix: required consultation, an **EQR** before signing." }
       ],
       visual: {
-        kind: "flow", title: "Answering a quality scenario",
+        kind: "flow",
+        title: "Answering a quality scenario",
         steps: [
           { h: "Spot", t: "Find the fact that breaks good practice" },
           { h: "Explain", t: "Why it puts the opinion or the firm at risk" },
@@ -417,7 +457,11 @@
       ],
       check: {
         q: "An audit junior has tested a complex area with no supervision. What is the best recommendation?",
-        options: ["Leave it, as the junior is qualified to read", "Assign the area to senior staff and review the work", "Remove the area from the audit"],
+        options: [
+          "Leave it, as the junior is qualified to read",
+          "Assign the area to senior staff and review the work",
+          "Remove the area from the audit"
+        ],
         answer: 1,
         why: "Complex areas need experienced staff, with direction, supervision and review, to reduce the risk of undetected misstatement."
       }
@@ -445,7 +489,7 @@
       stem: "Which of the following is NOT a role of a recognised supervisory body?",
       options: [
         "Monitoring the work of its registered auditors",
-        "Requiring members to undertake CPD",
+        "Requiring members to undertake continuing professional development",
         "Preparing the financial statements of audit clients",
         "Investigating and disciplining members"
       ],
@@ -457,7 +501,12 @@
     {
       id: "a2a-03", o: "a2a", type: "mc", marks: 2, diff: 1,
       stem: "The board that issues the International Standards on Auditing is the ________.\nWhich words correctly complete this sentence?",
-      options: ["International Accounting Standards Board", "International Ethics Standards Board for Accountants", "International Auditing and Assurance Standards Board", "Public Interest Oversight Board"],
+      options: [
+        "International Accounting Standards Board",
+        "International Ethics Standards Board for Accountants",
+        "International Auditing and Assurance Standards Board",
+        "Public Interest Oversight Board"
+      ],
       answer: 2,
       wrong: { 0: "The IASB issues IFRS, not auditing standards.", 1: "The IESBA issues the Code of Ethics.", 3: "The PIOB oversees standard setters; it does not write ISAs." },
       why: "The IAASB develops and issues the ISAs and other international assurance standards, under public interest oversight.",
@@ -467,7 +516,7 @@
       id: "a2a-04", o: "a2a", type: "mc", marks: 2, diff: 2,
       stem: "Why is external audit regulated?",
       options: [
-        "So that auditors can charge higher fees",
+        "So that auditors can charge higher fees for the work they carry out",
         "So that directors can choose the opinion they want",
         "So that companies can avoid publishing accounts",
         "So that users can rely on audits being competent and independent"
@@ -481,7 +530,12 @@
       id: "a2a-05", o: "a2a", type: "match", marks: 2, diff: 2,
       stem: "Match each body to what it does.",
       rows: ["IAASB", "IESBA", "A recognised supervisory body", "An independent oversight body"],
-      cols: ["Sets auditing standards", "Sets the ethics code", "Registers and monitors auditors", "Supervises the professional bodies"],
+      cols: [
+        "Sets auditing standards",
+        "Sets the ethics code",
+        "Registers and monitors auditors",
+        "Supervises the professional bodies"
+      ],
       answer: [0, 1, 2, 3],
       why: "The IAASB sets ISAs and the IESBA the Code of Ethics. Recognised supervisory bodies register and monitor auditors, and independent oversight bodies supervise them in turn.",
       rev: []
@@ -492,7 +546,7 @@
       options: [
         "Yes, but the shareholding creates an ethical threat she must deal with",
         "No, because any shareholder is barred by company law",
-        "Yes, and the shareholding raises no issue",
+        "Yes, and the shareholding raises no issue at all under any rules",
         "No, because she is not a director of the company"
       ],
       answer: 0,
@@ -536,7 +590,12 @@
     {
       id: "a2a-10", o: "a2a", type: "match", marks: 2, diff: 2,
       stem: "Are these true or false of a recognised supervisory body such as ACCA?",
-      rows: ["It may withdraw a member's practising certificate", "It requires members to keep their knowledge up to date", "It appoints auditors to companies", "It sets rules members must follow on ethics"],
+      rows: [
+        "It may withdraw a member's practising certificate",
+        "It requires members to keep their knowledge up to date",
+        "It appoints auditors to companies",
+        "It sets rules members must follow on ethics"
+      ],
       cols: ["True", "False"],
       answer: [0, 0, 1, 0],
       why: "Supervisory bodies can discipline members, including withdrawing certificates, require CPD and set ethical rules. Appointing a company's auditor is for its shareholders.",
@@ -546,13 +605,13 @@
       id: "a2a-11", o: "a2a", type: "mc", marks: 2, diff: 3,
       stem: "Which is the strongest reason why the employee of a company may not be its auditor?",
       options: [
-        "Employees are not allowed to read the accounting records",
         "An employee would lack the independence needed to give an objective opinion",
+        "Employees are not allowed to read the accounting records",
         "Employees are not allowed to belong to professional bodies",
-        "An employee is paid by the company, so the audit fee would be too low"
+        "An employee is paid by the company, so the audit fee would have to be too low"
       ],
-      answer: 1,
-      wrong: { 0: "Employees do read records as part of their work.", 2: "Employees may be members of professional bodies.", 3: "The concern is independence, not the size of the fee." },
+      answer: 0,
+      wrong: { 1: "Employees do read records as part of their work.", 2: "Employees may be members of professional bodies.", 3: "The concern is independence, not the size of the fee." },
       why: "An employee works under the directors and may have prepared the figures, so could not be seen as, or be, independent: self-review, self-interest and intimidation threats would all arise.",
       rev: []
     },
@@ -569,7 +628,7 @@
       id: "a2a-13", o: "a2a", type: "mc", marks: 2, diff: 2,
       stem: "A complaint is made that Wyvern & Co carried out an audit without proper evidence. Which body would normally investigate and, if needed, discipline the firm?",
       options: [
-        "The audited company's board",
+        "The audited company's board of directors",
         "The firm's recognised supervisory body",
         "The IAASB",
         "The company's largest customer"
@@ -600,7 +659,7 @@
       options: [
         "Sign it, as ACCA membership alone makes him eligible",
         "Sign it, but charge a lower fee",
-        "Sign it, as the company is small",
+        "Sign it, as the company is small and the audit is simple",
         "Decline, as he is not registered to act as an auditor"
       ],
       answer: 3,
@@ -638,7 +697,7 @@
       stem: "How do shareholders remove an auditor before the end of its term?",
       options: [
         "By ordinary resolution, with special notice",
-        "By special resolution, with no notice",
+        "By special resolution, with no notice to the auditor",
         "By a decision of the board",
         "By writing to the supervisory body"
       ],
@@ -667,8 +726,8 @@
       options: [
         "A copy of its audit working papers",
         "A statement of the circumstances connected with its resignation",
-        "A signed unmodified auditor's report",
-        "A letter of approval from the directors"
+        "A signed unmodified auditor's report for the current year",
+        "A letter from the directors approving the firm's decision to leave"
       ],
       answer: 1,
       wrong: { 0: "Working papers belong to the firm and are not deposited.", 2: "No report is issued on resignation.", 3: "The directors' approval is not needed to resign." },
@@ -694,7 +753,7 @@
       id: "a2b-07", o: "a2b", type: "mc", marks: 2, diff: 2,
       stem: "Why are the auditor's rights on removal and resignation important?",
       options: [
-        "They guarantee the auditor will keep the client",
+        "They guarantee the auditor will keep the client for as long as it wishes",
         "They allow the auditor to set the audit fee",
         "They let the auditor tell shareholders if directors are pushing it out",
         "They let the auditor audit the directors' tax returns"
@@ -730,7 +789,12 @@
     {
       id: "a2b-10", o: "a2b", type: "match", marks: 2, diff: 2,
       stem: "Who normally does each of the following?",
-      rows: ["Appoints the auditor at the general meeting", "Fills a casual vacancy", "Removes the auditor before the term ends", "Gives notice of resignation"],
+      rows: [
+        "Appoints the auditor at the general meeting",
+        "Fills a casual vacancy",
+        "Removes the auditor before the term ends",
+        "Gives notice of resignation"
+      ],
       cols: ["Shareholders", "Directors", "Auditor"],
       answer: [0, 1, 0, 2],
       why: "Shareholders appoint and remove; directors may fill a casual vacancy; the auditor gives written notice to resign.",
@@ -738,10 +802,15 @@
     },
     {
       id: "a2b-11", o: "a2b", type: "mc", marks: 2, diff: 2,
-      stem: "To whom is a resigning auditor's statement of circumstances intended to bring matters to the attention of?",
-      options: ["The tax authority", "The company's members and creditors", "Only the board", "The new auditor only"],
-      answer: 1,
-      wrong: { 0: "The statement is not addressed to the tax authority.", 2: "The point is to reach people beyond the board.", 3: "A new auditor will ask about it, but the statement is for members and creditors." },
+      stem: "A resigning auditor's statement of circumstances is meant to bring matters to the attention of which group?",
+      options: [
+        "The company's members and creditors",
+        "The tax authority and the company's bank",
+        "Only the board",
+        "The incoming auditor only, before it accepts"
+      ],
+      answer: 0,
+      wrong: { 1: "The statement is not addressed to the tax authority.", 2: "The point is to reach people beyond the board.", 3: "A new auditor will ask about it, but the statement is for members and creditors." },
       why: "The statement is for those relying on the company, its members and creditors, so they learn of any matter connected with the resignation the directors might prefer to hide.",
       rev: []
     },
@@ -817,13 +886,13 @@
       id: "a2c-02", o: "a2c", type: "mc", marks: 2, diff: 1,
       stem: "What is the auditor's main duty under company law?",
       options: [
-        "To prepare the financial statements",
-        "To report to members on whether the statements give a true and fair view",
+        "To prepare financial statements that comply with the reporting framework",
+        "To check the directors' private finances",
         "To make sure the company makes a profit",
-        "To check the directors' private finances"
+        "To report to members on whether the statements give a true and fair view"
       ],
-      answer: 1,
-      wrong: { 0: "Management prepares the statements.", 2: "Profitability is management's concern.", 3: "The directors' private affairs are outside the audit." },
+      answer: 3,
+      wrong: { 0: "Management prepares the statements.", 1: "The directors' private affairs are outside the audit.", 2: "Profitability is management's concern." },
       why: "The auditor's main statutory duty is to report to the members on whether the financial statements give a true and fair view and are prepared in line with the framework and law.",
       rev: []
     },
@@ -880,7 +949,7 @@
     },
     {
       id: "a2c-07", o: "a2c", type: "mc", marks: 2, diff: 3,
-      stem: "At Chalcot Paper Co, no inventory records were kept at one warehouse, and the auditor cannot verify its inventory, which is material. Which TWO matters will the auditor need to consider?\n1 Reporting that adequate accounting records were not kept.\n2 Modifying the opinion for lack of evidence.\nWhich of the statements is/are correct?",
+      stem: "At Chalcot Paper Co, no inventory records were kept at one warehouse, and the auditor cannot verify that warehouse's inventory, which is material. Consider these matters.\n1 Reporting that adequate accounting records were not kept.\n2 Modifying the opinion for lack of evidence.\nWhich of the matters will the auditor need to consider?",
       options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
       answer: 2,
       wrong: { 0: "Statement 2 is also relevant: material inventory could not be verified.", 1: "Statement 1 is also relevant: the records were inadequate.", 3: "Both matters arise." },
@@ -919,7 +988,12 @@
     {
       id: "a2c-10", o: "a2c", type: "match", marks: 2, diff: 2,
       stem: "Is each a right or a duty of the auditor?",
-      rows: ["Requiring explanations from officers", "Reporting to the members", "Attending general meetings", "Reading the other information"],
+      rows: [
+        "Requiring explanations from officers",
+        "Reporting to the members",
+        "Attending general meetings",
+        "Reading the other information"
+      ],
       cols: ["Right", "Duty"],
       answer: [0, 1, 0, 1],
       why: "Requiring explanations and attending meetings are rights that let the auditor work. Reporting to members and reading the other information are duties.",
@@ -929,7 +1003,7 @@
       id: "a2c-11", o: "a2c", type: "mc", marks: 2, diff: 2,
       stem: "Under the auditor's right to information, from whom may the auditor require information and explanations?",
       options: [
-        "Only the finance director",
+        "Only the finance director and the chief executive",
         "Officers and employees of the company",
         "Only the shareholders",
         "Only the company's bank"
@@ -943,7 +1017,7 @@
       id: "a2c-12", o: "a2c", type: "mc", marks: 2, diff: 3,
       stem: "The chairman's statement of Kelso Garden Co says revenue rose by 15%. The audited statements show a 5% rise. What should the auditor do?",
       options: [
-        "Nothing, as the chairman's statement is not audited",
+        "Nothing, as the chairman's statement is not covered by the audit opinion",
         "Correct the chairman's statement directly",
         "Ask management to correct it and, if they refuse, report the inconsistency",
         "Withdraw from the audit at once"
@@ -987,7 +1061,7 @@
       stem: "Why is the auditor given the right to attend and be heard at general meetings?",
       options: [
         "So it can explain matters about the audit directly to members",
-        "So it can vote on resolutions",
+        "So it can vote on resolutions put to the members at the meeting",
         "So it can appoint the chair",
         "So it can approve the dividend"
       ],
@@ -1026,7 +1100,7 @@
       stem: "Which limitation arises from the nature of financial reporting?",
       options: [
         "Many amounts depend on management's estimates and judgement",
-        "Auditors test only a sample of transactions",
+        "Auditors test only a sample of the transactions in the year",
         "Staff may collude to hide fraud",
         "The report must be issued by a deadline"
       ],
@@ -1105,12 +1179,12 @@
       stem: "How do auditors try to narrow the expectation gap?",
       options: [
         "By testing every transaction",
-        "By explaining their and management's responsibilities in the auditor's report",
-        "By refusing to audit small companies",
-        "By giving absolute assurance to listed companies"
+        "By giving absolute assurance to listed companies",
+        "By refusing to audit small companies, where users understand audit least",
+        "By explaining their and management's responsibilities in the auditor's report"
       ],
-      answer: 1,
-      wrong: { 0: "Testing everything is impractical and would not give absolute assurance.", 2: "Refusing small audits does not change users' expectations.", 3: "No audit gives absolute assurance." },
+      answer: 3,
+      wrong: { 0: "Testing everything is impractical and would not give absolute assurance.", 1: "No audit gives absolute assurance.", 2: "Refusing small audits does not change users' expectations." },
       why: "The auditor's report sets out the responsibilities of management and of the auditor, and what reasonable assurance means, to correct mistaken expectations.",
       rev: []
     },
@@ -1149,7 +1223,7 @@
         "Auditors are not allowed to inspect original documents",
         "Most evidence points towards, rather than proves, an assertion",
         "Clients may refuse to give the auditor any evidence",
-        "Auditors may only use evidence from the client"
+        "Auditors may only use evidence that the client itself provides to them"
       ],
       answer: 1,
       wrong: { 0: "Auditors may inspect originals.", 2: "Refusal is a scope limitation, not the general nature of evidence.", 3: "Auditors use external evidence too, such as confirmations." },
@@ -1162,7 +1236,7 @@
       options: [
         "The auditor cannot investigate every matter indefinitely",
         "The auditor cannot inspect assets",
-        "The auditor cannot use sampling",
+        "The auditor cannot use sampling for any balance in the statements",
         "The auditor cannot be paid by the client"
       ],
       answer: 0,
@@ -1190,7 +1264,7 @@
       stem: "The auditor of Tarrant Mills Co relies on the directors' written confirmation that all related party transactions have been disclosed. Why is this a limitation of the audit?",
       options: [
         "Written representations are not allowed by the ISAs",
-        "The directors are independent of the company",
+        "The directors are independent of the company and so may not be questioned",
         "Directors may withhold information the auditor cannot otherwise find",
         "The auditor must disclose the confirmation to the press"
       ],
@@ -1216,7 +1290,7 @@
         "It writes the ISAs",
         "It audits listed companies",
         "It oversees that standards are set through due process in the public interest",
-        "It sets IFRS"
+        "It sets International Financial Reporting Standards for listed companies worldwide"
       ],
       answer: 2,
       wrong: { 0: "The IAASB writes ISAs.", 1: "The PIOB does not audit companies.", 3: "IFRS are set by the IASB." },
@@ -1227,7 +1301,12 @@
       id: "a2e-03", o: "a2e", type: "match", marks: 2, diff: 2,
       stem: "Put the IAASB's due process in order: which stage comes at each step?",
       rows: ["First", "Second", "Third", "Last"],
-      cols: ["Agree and research a project", "Publish an exposure draft", "Review the comments received", "Approve the final standard"],
+      cols: [
+        "Agree and research a project",
+        "Publish an exposure draft",
+        "Review the comments received",
+        "Approve the final standard"
+      ],
       answer: [0, 1, 2, 3],
       why: "The IAASB agrees and researches a project, publishes an exposure draft, considers the comments and revises, then approves the final standard.",
       rev: []
@@ -1266,7 +1345,7 @@
       stem: "How do ISAs usually gain authority within a country?",
       options: [
         "Through adoption by law, a regulator or a national standard setter",
-        "Automatically, as soon as the IAASB issues them",
+        "Automatically, in every country, as soon as the IAASB issues them",
         "Only when every company agrees to them",
         "Through approval by the IASB"
       ],
@@ -1327,19 +1406,24 @@
       stem: "What is the main purpose of publishing an exposure draft for public comment?",
       options: [
         "To delay the standard",
-        "To test whether the proposal is practical and in the public interest",
-        "To let companies vote the standard down",
-        "To raise fees for the IAASB"
+        "To raise fees for the IAASB",
+        "To let companies vote the standard down if they think it will cost them more",
+        "To test whether the proposal is practical and in the public interest"
       ],
-      answer: 1,
-      wrong: { 0: "Delay is not the purpose.", 2: "Comments inform the board; they are not a vote.", 3: "Exposure drafts are free to comment on." },
+      answer: 3,
+      wrong: { 0: "Delay is not the purpose.", 1: "Exposure drafts are free to comment on.", 2: "Comments inform the board; they are not a vote." },
       why: "Consultation lets those who use and apply standards point out problems, improving their quality, practicality and acceptance.",
       rev: []
     },
     {
       id: "a2e-12", o: "a2e", type: "match", marks: 2, diff: 2,
       stem: "Are these statements about ISAs true or false?",
-      rows: ["ISAs are issued by the IAASB", "ISAs override national law", "ISAs apply to audits of historical financial information", "ISAs are developed through public consultation"],
+      rows: [
+        "ISAs are issued by the IAASB",
+        "ISAs override national law",
+        "ISAs apply to audits of historical financial information",
+        "ISAs are developed through public consultation"
+      ],
       cols: ["True", "False"],
       answer: [0, 1, 0, 0],
       why: "The IAASB issues ISAs through open due process for audits of historical financial information. They do not override national law.",
@@ -1351,7 +1435,7 @@
       options: [
         "It saves effort and keeps international consistency while meeting local law",
         "ISAs cannot be used without changes",
-        "Additions make the ISAs optional",
+        "Additions make the ISAs optional for auditors of small and medium-sized companies",
         "It lets local auditors ignore independence"
       ],
       answer: 0,
@@ -1377,7 +1461,7 @@
       id: "a2e-15", o: "a2e", type: "mc", marks: 2, diff: 3,
       stem: "Why does the IAASB's due process include oversight by a body outside the profession?",
       options: [
-        "So audit firms can write the standards they prefer",
+        "So that audit firms can write the standards they prefer to use",
         "So standards serve the public interest, not just the profession",
         "So standards can be issued without consultation",
         "So ISAs override national law"
@@ -1391,9 +1475,9 @@
     {
       id: "a2f-01", o: "a2f", type: "mc", marks: 2, diff: 1,
       stem: "Which standard deals with a firm's system of quality management?",
-      options: ["ISA 200", "ISQM 1", "ISA 700", "ISRE 2400"],
-      answer: 1,
-      wrong: { 0: "ISA 200 covers the overall objectives of the auditor.", 2: "ISA 700 covers forming an opinion and reporting.", 3: "ISRE 2400 covers reviews of historical financial statements." },
+      options: ["ISA 200", "ISRE 2400", "ISA 700", "ISQM 1"],
+      answer: 3,
+      wrong: { 0: "ISA 200 covers the overall objectives of the auditor.", 1: "ISRE 2400 covers reviews of historical financial statements.", 2: "ISA 700 covers forming an opinion and reporting." },
       why: "ISQM 1 sets out the firm's responsibilities for its system of quality management. ISQM 2 covers engagement quality reviews, and ISA 220 quality at the engagement level.",
       rev: []
     },
@@ -1430,7 +1514,11 @@
       id: "a2f-04", o: "a2f", type: "match", marks: 2, diff: 2,
       stem: "Match each standard to what it covers.",
       rows: ["ISQM 1", "ISQM 2", "ISA 220"],
-      cols: ["The firm's system of quality management", "Engagement quality reviews", "Quality management for an individual audit"],
+      cols: [
+        "The firm's system of quality management",
+        "Engagement quality reviews",
+        "Quality management for an individual audit"
+      ],
       answer: [0, 1, 2],
       why: "ISQM 1 covers the firm-wide system, ISQM 2 the appointment and work of engagement quality reviewers, and ISA 220 quality on each audit engagement.",
       rev: []
@@ -1472,7 +1560,7 @@
       stem: "Which of the following is the main reason audit quality matters?",
       options: [
         "Users rely on audit opinions to make decisions",
-        "Quality work always costs less",
+        "Quality work always costs the client less in fees",
         "Clients prefer longer audits",
         "It lets firms avoid ethical rules"
       ],
@@ -1524,7 +1612,7 @@
       stem: "Which is the LEAST appropriate response by a firm's leadership to show commitment to quality?",
       options: [
         "Rewarding partners mainly on fees from selling other services",
-        "Giving enough resources to complex audits",
+        "Giving enough experienced staff and time to complex audits",
         "Making quality part of staff appraisals",
         "Communicating that quality comes first"
       ],
@@ -1539,7 +1627,7 @@
       options: [
         "A risk that a client will not pay its fee",
         "A risk that could stop the firm achieving one of its quality objectives",
-        "The risk that the client's statements are misstated",
+        "The risk that a client's financial statements are materially misstated",
         "A risk the client faces in its industry"
       ],
       answer: 1,
@@ -1561,7 +1649,7 @@
       stem: "Harcourt Bell's annual evaluation finds that its system did not give reasonable assurance in the area of independence. What should follow?",
       options: [
         "Nothing until the regulator inspects",
-        "Close the firm",
+        "Close the firm's audit practice until the regulator inspects it",
         "Hide the finding from staff",
         "Take prompt action to remediate and communicate the conclusion"
       ],
@@ -1574,7 +1662,13 @@
     {
       id: "a2g-01", o: "a2g", type: "mr", marks: 2, diff: 1,
       stem: "Which TWO of the following are components of a system of quality management under ISQM 1?",
-      options: ["Acceptance and continuance", "Marketing and sales", "Monitoring and remediation", "Fee setting", "Client entertainment"],
+      options: [
+        "Acceptance and continuance",
+        "Marketing and sales",
+        "Monitoring and remediation",
+        "Fee setting",
+        "Client entertainment"
+      ],
       answer: [0, 2],
       wrong: { 1: "Marketing is not a quality component.", 3: "Fees are not a component, though fee pressure is a quality risk.", 4: "Entertainment is not a component." },
       why: "ISQM 1's eight components include acceptance and continuance of client relationships and the monitoring and remediation process, among others.",
@@ -1601,7 +1695,7 @@
         "The audit manager on the engagement",
         "Ellwood's finance director",
         "An objective, suitably experienced partner outside the engagement team",
-        "The audit senior who prepared most of the working papers"
+        "The audit senior who prepared most of the working papers on the file"
       ],
       answer: 2,
       wrong: { 0: "A member of the team cannot review its own judgements objectively.", 1: "A client officer cannot review the auditor's work.", 3: "The senior is part of the team." },
@@ -1611,7 +1705,12 @@
     {
       id: "a2g-04", o: "a2g", type: "match", marks: 2, diff: 2,
       stem: "Match each activity to the ISQM 1 component it belongs to.",
-      rows: ["Annual independence confirmations from staff", "Integrity checks on a prospective client", "Inspecting completed audit files", "Hiring a valuation specialist for a complex audit"],
+      rows: [
+        "Annual independence confirmations from staff",
+        "Integrity checks on a prospective client",
+        "Inspecting completed audit files",
+        "Hiring a valuation specialist for a complex audit"
+      ],
       cols: ["Relevant ethical requirements", "Acceptance and continuance", "Monitoring and remediation", "Resources"],
       answer: [0, 1, 2, 3],
       why: "Independence confirmations address ethics; checks on new clients are acceptance; file inspections are monitoring; specialists are resources.",
@@ -1634,9 +1733,9 @@
     {
       id: "a2g-06", o: "a2g", type: "mc", marks: 2, diff: 2,
       stem: "A review of a completed audit file after the auditor's report has been signed, to monitor quality, is called a ________.\nWhich words correctly complete this sentence?",
-      options: ["hot review", "cold review", "engagement quality review", "peer appraisal"],
-      answer: 1,
-      wrong: { 0: "A hot review takes place before the report is signed.", 2: "An EQR is done before the report is dated.", 3: "Appraisal assesses people, not files." },
+      options: ["cold review", "hot review", "engagement quality review", "peer appraisal"],
+      answer: 0,
+      wrong: { 1: "A hot review takes place before the report is signed.", 2: "An EQR is done before the report is dated.", 3: "Appraisal assesses people, not files." },
       why: "Cold reviews inspect completed engagements and are part of monitoring. Hot reviews and engagement quality reviews happen before signing.",
       rev: []
     },
@@ -1659,7 +1758,7 @@
       id: "a2g-08", o: "a2g", type: "mc", marks: 2, diff: 3,
       stem: "The audit manager and engagement partner of Bramley Seeds Co disagree about whether a provision is needed. What should happen before the auditor's report is dated?",
       options: [
-        "The partner's view prevails without discussion",
+        "The partner's view prevails without discussion, as the partner signs",
         "The report is issued and the matter settled next year",
         "The audit junior decides",
         "The difference is resolved under the firm's policies, consulting if needed"
@@ -1690,7 +1789,12 @@
     {
       id: "a2g-11", o: "a2g", type: "match", marks: 2, diff: 2,
       stem: "Is each a feature of direction, supervision or review on an audit?",
-      rows: ["Briefing the team on the client's risks", "Tracking progress against the budget", "Checking working papers support the conclusions", "Choosing the firm's office location"],
+      rows: [
+        "Briefing the team on the client's risks",
+        "Tracking progress against the budget",
+        "Checking working papers support the conclusions",
+        "Choosing the firm's office location"
+      ],
       cols: ["Yes", "No"],
       answer: [0, 0, 0, 1],
       why: "Briefing the team is direction, tracking progress is supervision and checking working papers is review. Office location has nothing to do with engagement performance.",
@@ -1701,7 +1805,7 @@
       stem: "Under the resources component, which of the following best supports audit quality?",
       options: [
         "Appraising and rewarding staff partly on the quality of their work",
-        "Rewarding staff only for finishing under budget",
+        "Rewarding staff only for finishing their audits under the time budget",
         "Assigning the cheapest staff to every audit",
         "Cutting training to reduce costs"
       ],
@@ -1729,7 +1833,7 @@
       id: "a2g-14", o: "a2g", type: "mc", marks: 2, diff: 3,
       stem: "The former engagement partner of Nantwich Oils Co wants to become its engagement quality reviewer straight away. What is the issue?",
       options: [
-        "None, as the partner knows the client well",
+        "None, as the partner already knows the client and its risks very well",
         "Only that the partner must be paid more",
         "The partner's objectivity may be impaired; a cooling-off period is needed",
         "The partner must first be employed by the client"
@@ -1800,7 +1904,11 @@
         "A new client accepted without integrity checks",
         "Staff told to record fewer hours than worked"
       ],
-      cols: ["Assign staff with industry experience or train them", "Perform acceptance procedures before agreeing to act", "Set realistic budgets and reward quality"],
+      cols: [
+        "Assign staff with industry experience or train them",
+        "Perform acceptance procedures before agreeing to act",
+        "Set realistic budgets and reward quality"
+      ],
       answer: [0, 1, 2],
       why: "Lack of experience needs suitable people; missing acceptance checks need acceptance procedures; pressure on hours needs realistic budgets and a culture that values quality.",
       rev: []
@@ -1812,7 +1920,7 @@
         "The report may be signed too slowly",
         "The client may be overcharged",
         "Significant judgements may not be reviewed before the opinion is given",
-        "The audit team may finish early"
+        "The audit team may finish the work early and leave the client too soon"
       ],
       answer: 2,
       wrong: { 0: "Speed is not the main risk.", 1: "Fees are not the quality risk here.", 3: "Finishing early is not a risk to quality." },
@@ -1823,9 +1931,9 @@
       id: "a2h-06", o: "a2h", type: "mc", marks: 2, diff: 3,
       stem: "At Fenwick Garth, partners' bonuses depend mainly on how many non-audit services they sell to audit clients. Which is the best recommendation?",
       options: [
-        "Link partner rewards to quality measures, not to selling non-audit services to audit clients",
+        "Link partner rewards to quality measures instead of sales to audit clients",
         "Raise the bonuses so partners sell more",
-        "Stop all non-audit services across the firm",
+        "Stop all non-audit services across the firm, for audit and non-audit clients",
         "Let audit clients set partner bonuses"
       ],
       answer: 0,
@@ -1855,7 +1963,7 @@
         "Allow the partner to decide alone in future",
         "Resolve differences of opinion before the report is dated, consulting if needed",
         "Stop testing goodwill",
-        "Ask the client to choose"
+        "Ask the client's board to choose which view on goodwill the firm adopts"
       ],
       answer: 1,
       wrong: { 0: "Overriding the team without resolving the difference is the weakness.", 2: "Goodwill impairment is often a significant risk.", 3: "The client cannot decide the audit conclusion." },
@@ -1868,7 +1976,7 @@
       options: [
         "Wait until the regulator inspects",
         "Inspect only files with unmodified opinions",
-        "Ask clients to rate the audit",
+        "Ask clients to rate each audit and act on any low scores they give",
         "Carry out cold reviews on a selection of completed audits and fix root causes"
       ],
       answer: 3,
@@ -1897,7 +2005,7 @@
         "Rotate the partner off the engagement under the ethics rules",
         "Add a second partner from the same team",
         "Nothing, as experience improves quality",
-        "Ask the client whether it wants a change"
+        "Ask the client's board whether it would like a change of partner"
       ],
       answer: 0,
       wrong: { 1: "Adding a partner does not remove the familiarity threat.", 2: "Long association creates familiarity and self-interest threats.", 3: "The firm must apply the rules, not the client's preference." },
@@ -1942,7 +2050,7 @@
       stem: "Callow Firth's audit methodology has not been updated for changes in the ISAs over five years. Which is the best recommendation?",
       options: [
         "Update the methodology and train staff on the changes",
-        "Let each team decide which ISAs to follow",
+        "Let each audit team decide which of the ISAs it wishes to follow",
         "Keep the old methodology until a complaint is made",
         "Ask clients to explain the new ISAs"
       ],
@@ -1975,8 +2083,8 @@
           id: "mtq-a2-01-2", type: "mc", marks: 2, diff: 2,
           stem: "Is the board's decision to dismiss Brenton Varley effective?",
           options: [
-            "Yes, as directors may change the auditor at any time",
-            "No, as only the shareholders can remove the auditor, by ordinary resolution with special notice",
+            "Yes, as directors may change the auditor at any time they think the fees are too high",
+            "No, only shareholders can remove it, by ordinary resolution with special notice",
             "Yes, once Felix's letter is sent to the supervisory body",
             "No, as an auditor can never be removed during its term"
           ],
@@ -2042,7 +2150,7 @@
             "Yes, as it is the firm's choice for every client",
             "Yes, as the review would add cost",
             "No, as an engagement quality review is required for audits of listed entities",
-            "No, as every audit must have one"
+            "No, as every audit, listed or not, must have an engagement quality review"
           ],
           answer: 2,
           wrong: { 0: "For listed audits the review is required, not a matter of choice.", 1: "Cost does not override the requirement.", 3: "Not every audit needs one; listed audits do." },
@@ -2069,9 +2177,9 @@
           stem: "What is the best recommendation about Damian's role on the Kilbride audit?",
           options: [
             "Keep Damian, as he knows Kilbride well",
-            "Keep Damian but ask Kilbride's chair to supervise him",
+            "Keep Damian but ask Kilbride's chair to supervise his work and approve the opinion",
             "Raise Damian's bonus so he is not tempted by fees",
-            "Replace Damian with a partner with no recent link to Kilbride, and stop linking pay to client fees"
+            "Replace Damian with a partner with no link to Kilbride, and end fee-based pay"
           ],
           answer: 3,
           wrong: { 0: "His recent role as finance director creates self-review and familiarity threats.", 1: "The client cannot supervise its own auditor.", 2: "A bonus tied to client fees is itself a self-interest threat." },
@@ -2081,7 +2189,11 @@
         {
           id: "mtq-a2-02-4", type: "match", marks: 2, diff: 2,
           stem: "Match each weakness to the ISQM 1 component it most concerns.",
-          rows: ["Damian's bonus based on client fees", "The decision to skip the review to save costs", "The trainee assigned to complex contracts"],
+          rows: [
+            "Damian's bonus based on client fees",
+            "The decision to skip the review to save costs",
+            "The trainee assigned to complex contracts"
+          ],
           cols: ["Governance and leadership", "Engagement performance", "Resources"],
           answer: [0, 1, 2],
           why: "Fee-based partner pay is a leadership and culture issue; skipping a required review concerns engagement performance; giving a complex area to an inexperienced trainee is a resources issue.",
@@ -2094,7 +2206,7 @@
             "Agree, as an unmodified opinion means there were no errors",
             "Explain that an audit gives reasonable assurance and collusive fraud may escape detection",
             "Agree, and refund the audit fee automatically",
-            "Explain that auditors never look for fraud"
+            "Explain that auditors never look for fraud and that fraud is entirely the directors' job"
           ],
           answer: 1,
           wrong: { 0: "An unmodified opinion allows immaterial errors and is not a guarantee.", 2: "Liability depends on whether the audit was negligent, not on the fraud alone.", 3: "Auditors do consider the risk of material misstatement due to fraud." },
@@ -2104,5 +2216,6 @@
       ],
       rev: []
     }
-  ]
+  ],
+  cr: []
 };
