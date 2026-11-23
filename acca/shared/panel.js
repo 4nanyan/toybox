@@ -40,18 +40,26 @@
     if (!plan || !plan.date) return `<div class="ap-card ap-plan"><h2>Your exam date</h2><p class="ap-plan-line">Pick the day you will sit ${esc(b.P.meta.paper)}: the app works out how many outcomes to learn a day, with two weeks left over for mock exams.</p>${form('')}</div>`;
     const exam = dayOf(plan.date), cut = cutOff(dayOf(plan.set), exam), left = all - done;
     const toCut = Math.round((cut - today) / DAY), toExam = Math.round((exam - today) / DAY);
-    let line, state = '';
+    let line, state = '', today_ = '';
     if (toExam < 0) { line = `The date (${esc(plan.date)}) has passed. Set the next one.`; state = 'past'; }
     else if (left <= 0) { line = `Every outcome is learnt. Until ${esc(plan.date)}: full mock exams and review.`; state = 'ok'; }
     else if (toCut <= 0) { line = `${left} outcome${left > 1 ? 's' : ''} still to learn, and the two weeks for mocks have begun: learn ${Math.ceil(left / Math.max(1, toExam))} a day and sit mocks alongside.`; state = 'behind'; }
     else {
+      // Today's share is fixed at the first look of the day (outcomes learnt today count against it, so it never
+      // shrinks under the learner): kept in the plan as { date, start, quota }
+      const todayIso = iso(today);
+      if (!plan.day || plan.day.date !== todayIso) { plan.day = { date: todayIso, start: done, quota: Math.ceil(left / toCut) }; A.put(PLAN, plan); }
+      const got = Math.max(0, done - plan.day.start), quota = plan.day.quota, togo = Math.max(0, quota - got);
       const span = Math.max(1, Math.round((cut - dayOf(plan.set)) / DAY)), gone = Math.min(span, Math.max(0, Math.round((today - dayOf(plan.set)) / DAY)));
       const target = Math.round((plan.done0 || 0) + (all - (plan.done0 || 0)) * gone / span);
       state = done >= target ? 'ok' : 'behind';
-      line = `Learn <b>${Math.ceil(left / toCut)} outcome${Math.ceil(left / toCut) > 1 ? 's' : ''} a day</b> to finish by ${esc(iso(cut))}, then mock exams. ${state === 'ok' ? `On track (${done} of ${all} learnt).` : `Behind the plan: ${target - done} to catch up (${done} of ${all} learnt).`}`;
+      line = `Learn <b>${quota} outcome${quota > 1 ? 's' : ''} a day</b> to finish by ${esc(iso(cut))}, then mock exams. ${state === 'ok' ? `On track (${done} of ${all} learnt).` : `Behind the plan: ${target - done} to catch up (${done} of ${all} learnt).`}`;
+      today_ = `<div class="ap-today${togo ? '' : ' done'}"><div class="ap-today-top"><b>Today</b><span>${togo ? `${togo} to go` : 'Done ✓'}</span></div>
+        <div class="ap-today-bar" role="progressbar" aria-label="Outcomes learnt today" aria-valuemin="0" aria-valuemax="${quota}" aria-valuenow="${Math.min(got, quota)}"><i style="width:${Math.min(100, Math.round(100 * got / quota))}%"></i></div>
+        <em>${got} of ${quota} learnt today</em></div>`;
     }
     return `<div class="ap-card ap-plan ${state}"><h2>Exam on ${esc(plan.date)} <span class="ap-met${state === 'ok' ? ' all' : ''}">${toExam >= 0 ? `${toExam} day${toExam === 1 ? '' : 's'}` : 'passed'}</span></h2>
-      <p class="ap-plan-line">${line}</p>
+      ${today_}<p class="ap-plan-line">${line}</p>
       <details class="ap-plan-edit"><summary>Change the date</summary>${form(plan.date)}<button type="button" class="btn-text" id="ap-plan-clear">Remove the date</button></details></div>`;
   }
   function bindPlan() {
