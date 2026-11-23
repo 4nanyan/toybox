@@ -124,7 +124,7 @@
         "Cost of 1,000 units = 1,000 x $22.50 = $22,500."
       ],
       why: "Cost of purchase is the price less trade discounts plus duties and transport in. Recoverable tax is not a cost, and storage of goods awaiting sale is an expense.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4a-02", o: "b4a", type: "mc", marks: 2, diff: 2,
@@ -133,7 +133,7 @@
       answer: 2,
       wrong: { 0: "Cost is higher than NRV, so the item must be written down.", 1: "This leaves out the $5 commission, a cost to sell.", 3: "This deducts the commission but not the $12 cost to complete." },
       why: "NRV = $100 - $12 - $5 = $83, below cost of $85, so the item is carried at $83.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4a-03", o: "b4a", type: "num", marks: 2, diff: 2,
@@ -147,7 +147,7 @@
         "Total = $12,000 + $6,500 + $9,500 = $28,000."
       ],
       why: "IAS 2 compares cost and NRV item by item (or by groups of similar items), so the loss on line B is not hidden by gains on the other lines.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4a-04", o: "b4a", type: "mr", marks: 2, diff: 1,
@@ -156,7 +156,7 @@
       answer: [0, 3],
       wrong: { 1: "Import duties are part of the cost of purchase.", 2: "Factory depreciation is a production overhead, part of the cost of conversion.", 4: "Production wages are direct labour, part of the cost of conversion." },
       why: "Abnormal waste is an expense of the period, and selling costs such as agents' commission are expenses; neither brings the inventory to its present location and condition.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4a-05", o: "b4a", type: "num", marks: 2, diff: 2,
@@ -169,7 +169,7 @@
         "The overhead not absorbed, 12,000 x $8 = $96,000, is an expense of the year."
       ],
       why: "Fixed production overhead is absorbed on normal capacity. Low output does not raise the cost per unit; the unallocated overhead is expensed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4a-06", o: "b4a", type: "mc", marks: 2, diff: 1,
@@ -178,7 +178,7 @@
       answer: 3,
       wrong: { 0: "FIFO is permitted for interchangeable items.", 1: "Weighted average cost is permitted for interchangeable items.", 2: "Specific identification is required for items that are not interchangeable." },
       why: "IAS 2 does not allow LIFO, which can leave inventory at old costs far from current prices.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4a-07", o: "b4a", type: "num", marks: 2, diff: 2,
@@ -191,7 +191,7 @@
         "Closing inventory = 400 x $13 = $5,200."
       ],
       why: "FIFO treats the items bought first as sold first, so closing inventory is valued at the most recent costs.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4a-08", o: "b4a", type: "mc", marks: 2, diff: 2,
@@ -200,7 +200,7 @@
       answer: 0,
       wrong: { 1: "This is the FIFO cost: 400 units at the latest price of $13.", 2: "This is LIFO, which IAS 2 does not allow: 200 at $10 and 200 at $12.", 3: "This values all 400 units at the opening price of $10." },
       why: "Total cost = $2,000 + $3,600 + $6,500 = $12,100 for 1,000 units, an average of $12.10. Closing inventory = 400 x $12.10 = $4,840.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4a-09", o: "b4a", type: "match", marks: 2, diff: 1,
@@ -209,7 +209,7 @@
       cols: ["Include", "Exclude"],
       answer: [0, 1, 0, 1],
       why: "Carriage inwards and factory supervision bring inventory to its present location and condition. Storing finished goods and advertising are expenses: they arise after production.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4a-10", o: "b4a", type: "mc", marks: 2, diff: 2,
@@ -218,7 +218,7 @@
       answer: 3,
       wrong: { 0: "This leaves out the selling costs that reduce NRV.", 1: "The sale after the year end gives evidence of NRV at the year end: an adjusting event.", 2: "This deducts the selling costs from cost instead of comparing cost with NRV." },
       why: "The sale is evidence of NRV at the year end: $38,000 - $1,500 = $36,500, below cost, so the jackets are written down to $36,500.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4a-11", o: "b4a", type: "num", marks: 2, diff: 3,
@@ -231,7 +231,7 @@
         "Total = $12,600 + $1,264 = $13,864."
       ],
       why: "Each group is carried at the lower of cost and NRV; for the damaged units NRV deducts both the cost to repair them and the commission to sell them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4a-12", o: "b4a", type: "mc", marks: 2, diff: 2,
@@ -240,7 +240,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: IAS 2 requires the reversal, capped at cost.", 1: "Statement 1 is also correct: the comparison is not made on total inventory.", 3: "Both statements describe IAS 2 correctly." },
       why: "IAS 2 compares cost and NRV item by item or by similar groups, and reverses a write-down when NRV recovers, limited to the original cost.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4a-13", o: "b4a", type: "mc", marks: 2, diff: 1,
@@ -249,7 +249,7 @@
       answer: 2,
       wrong: { 0: "FIFO is for large numbers of interchangeable items; each yacht is unique.", 1: "Averaging makes no sense for items that differ from one another.", 3: "LIFO is not permitted by IAS 2." },
       why: "Items that are not ordinarily interchangeable, such as goods made for a specific customer, are valued by specific identification of their own costs.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4a-14", o: "b4a", type: "num", marks: 2, diff: 3,
@@ -261,7 +261,7 @@
         "Inventory = 3,500 x $31 = $108,500."
       ],
       why: "In a period of abnormally high production the fixed overhead rate per unit is reduced so that inventory is not measured above cost.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4a-15", o: "b4a", type: "mc", marks: 2, diff: 2,
@@ -270,7 +270,7 @@
       answer: 1,
       wrong: { 0: "Storage that the production process needs is part of cost.", 2: "Import duties are part of the cost of purchase.", 3: "Fixed production overheads are absorbed on normal capacity." },
       why: "Taxes the entity can recover are not a cost to it, so they are left out of the cost of purchase.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4b-01", o: "b4b", type: "mc", marks: 2, diff: 1,
@@ -279,7 +279,7 @@
       answer: 1,
       wrong: { 0: "Cost less depreciation is used only when fair value cannot be measured reliably at first.", 2: "The lower of cost and NRV is the IAS 2 rule for inventories.", 3: "Costs to sell are deducted from fair value." },
       why: "IAS 41 measures biological assets at fair value less costs to sell, on first recognition and at each reporting date.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4b-02", o: "b4b", type: "num", marks: 2, diff: 2,
@@ -292,7 +292,7 @@
         "Gain = $15,200 - $14,000 = $1,200."
       ],
       why: "Fair value is the market price less transport to market; costs to sell are then deducted. The change in the year goes to profit or loss.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4b-03", o: "b4b", type: "mc", marks: 2, diff: 1,
@@ -301,7 +301,7 @@
       answer: 0,
       wrong: { 1: "IAS 41 does not use OCI for these gains.", 2: "A revaluation surplus belongs to the IAS 16 revaluation model.", 3: "IAS 41 recognises the gain as it arises, not on sale." },
       why: "IAS 41 recognises gains and losses on biological assets in profit or loss for the period in which they arise.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4b-04", o: "b4b", type: "match", marks: 2, diff: 2,
@@ -310,7 +310,7 @@
       cols: ["IAS 41", "IAS 16", "IAS 2"],
       answer: [0, 1, 0, 2],
       why: "Animals are IAS 41 biological assets. Fruit trees are bearer plants under IAS 16, but fruit growing on them is IAS 41 produce. Cheese is a product of processing after harvest: IAS 2.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4b-05", o: "b4b", type: "num", marks: 2, diff: 2,
@@ -322,7 +322,7 @@
         "Loss on first recognition = $20,000 - $19,000 = $1,000."
       ],
       why: "A biological asset is first recognised at fair value less costs to sell. As costs to sell are deducted, buying at fair value gives a loss in profit or loss at once.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4b-06", o: "b4b", type: "mc", marks: 2, diff: 2,
@@ -331,7 +331,7 @@
       answer: 2,
       wrong: { 0: "IAS 41 does not use the growing cost for produce.", 1: "Costs to sell are deducted, and the value is taken at harvest.", 3: "The lower of cost and NRV applies after harvest, under IAS 2." },
       why: "Produce is measured at fair value less costs to sell at the point of harvest; that amount becomes its cost for IAS 2.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4b-07", o: "b4b", type: "num", marks: 2, diff: 1,
@@ -342,7 +342,7 @@
         "Amount recognised = 120 x $770 = $92,400."
       ],
       why: "Harvested produce is measured at fair value less costs to sell at harvest, and that amount is its cost under IAS 2 from then on.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4b-08", o: "b4b", type: "mr", marks: 2, diff: 2,
@@ -351,7 +351,7 @@
       answer: [1, 3],
       wrong: { 0: "Bearer plants such as fruit trees are measured under IAS 16.", 2: "IAS 41 gains and losses are recognised in profit or loss.", 4: "Cost is used only when fair value cannot be measured reliably on first recognition." },
       why: "Costs to sell are deducted on first recognition, which can give a loss at once. Fair value is the price in the market less the cost of getting the asset there.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4b-09", o: "b4b", type: "mc", marks: 2, diff: 2,
@@ -360,7 +360,7 @@
       answer: 0,
       wrong: { 1: "Spreading over the asset's life is the IAS 20 approach for assets at cost, not for IAS 41 assets at fair value.", 2: "An unconditional grant is not held back until the animals are sold.", 3: "The herd is at fair value less costs to sell; the grant is not deducted from it." },
       why: "Under IAS 41 an unconditional grant for a biological asset at fair value less costs to sell is income when it becomes receivable; a conditional one when the conditions are met.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4b-10", o: "b4b", type: "mc", marks: 2, diff: 2,
@@ -369,11 +369,11 @@
       answer: 1,
       wrong: { 0: "The asset exists and has a cost, so it is recognised.", 2: "IAS 41 allows cost where fair value cannot be measured reliably.", 3: "A different breed's price is not a reliable fair value for this one." },
       why: "Where fair value cannot be measured reliably on first recognition, IAS 41 allows cost less accumulated depreciation and impairment until fair value becomes reliable.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4b-11", o: "b4b", type: "num", marks: 2, diff: 3,
-      stem: "Ashgrove Farm's herd and its fair values less costs to sell are shown. On 1 July 20X5 it bought 10 animals for $320 each, their fair value; costs to sell are $10 an animal. No animals were sold or died. What is the total net gain from the herd in profit or loss for 20X5? Give your answer to the nearest $.",
+      stem: "Ashgrove Farm's herd and its fair values less costs to sell are shown. On 1 July 20X5 it bought 10 animals for $320 each, their fair value; costs to sell are $10 an animal. No animals were sold or died. What is the total net gain from the herd in profit or loss for 20X5, including any gain or loss on first recognising the new animals? Give your answer to the nearest $.",
       table: { caption: "Ashgrove Farm: the herd", head: ["Date", "Animals", "Fair value less costs to sell per animal $"], rows: [["1 January 20X5", "50", "300"], ["31 December 20X5", "60", "340"]] },
       answer: { value: 2200, dp: 0, unit: "$" },
       steps: [
@@ -383,7 +383,7 @@
         "Net gain = $20,400 - $15,000 - $3,200 = $2,200."
       ],
       why: "The net gain is the change in the herd's fair value less costs to sell, after taking out what was paid for new animals; it includes the $100 loss on first recognition.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4b-12", o: "b4b", type: "mc", marks: 2, diff: 2,
@@ -392,7 +392,7 @@
       answer: 3,
       wrong: { 0: "This leaves out the costs to sell of $0.1 million.", 1: "This is the closing value, not the change in the year.", 2: "Trees grown to be sold as timber are not bearer plants: they are IAS 41 biological assets." },
       why: "Closing fair value less costs to sell = $2.4m - $0.1m = $2.3m; the gain is $2.3m - $2.0m = $0.3m, in profit or loss.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4b-13", o: "b4b", type: "match", marks: 2, diff: 2,
@@ -401,7 +401,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "Bearer plants follow IAS 16, but produce growing on them is IAS 41. Gains on first recognising produce go to profit or loss. Products of processing after harvest, such as wine, are IAS 2 inventory.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4b-14", o: "b4b", type: "mc", marks: 2, diff: 1,
@@ -410,7 +410,7 @@
       answer: 2,
       wrong: { 0: "Catching wild fish involves no management of their growth.", 1: "Harvesting a forest no one manages is not agricultural activity.", 3: "Water is not a living animal or plant." },
       why: "Agricultural activity is the management by an entity of the biological change of living animals or plants; a fish farm manages the growth of its salmon.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -429,7 +429,7 @@
             "Gain = $216,000 - $204,000 = $12,000."
           ],
           why: "The herd is measured at fair value less costs to sell at each reporting date; fair value is after transport to market, and the change goes to profit or loss.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b4-01-2", type: "mc", marks: 2, diff: 2,
@@ -438,7 +438,7 @@
           answer: 1,
           wrong: { 0: "This uses fair value at harvest without deducting costs to sell.", 2: "This uses the cost of producing the milk; IAS 41 uses fair value less costs to sell at harvest.", 3: "This values far more milk than the 30,000 litres in the tank." },
           why: "Milk is produce, measured at harvest at fair value less costs to sell: 30,000 x ($0.40 - $0.02) = $11,400, which is then its cost under IAS 2.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b4-01-3", type: "num", marks: 2, diff: 2,
@@ -450,7 +450,7 @@
             "Lower of cost and NRV = $16,500."
           ],
           why: "Cheese is a product of processing after harvest, so it is IAS 2 inventory at the lower of cost and net realisable value.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b4-01-4", type: "match", marks: 2, diff: 2,
@@ -459,7 +459,7 @@
           cols: ["IAS 41", "IAS 2", "IAS 16"],
           answer: [0, 1, 1, 2],
           why: "Living animals are IAS 41 biological assets. Once harvested, milk is IAS 2 inventory at its harvest value as cost; cheese is IAS 2 inventory. Machinery is property, plant and equipment.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b4-01-5", type: "mc", marks: 2, diff: 3,
@@ -468,10 +468,10 @@
           answer: 1,
           wrong: { 0: "This spreads the overhead over the low actual output of 30,000 kg, raising the cost per kg.", 2: "Unabsorbed overhead is an expense, not an addition to inventory.", 3: "Fixed production overhead is part of the cost of conversion and is absorbed on normal capacity." },
           why: "Fixed overhead is absorbed on normal capacity: $60,000 / 40,000 kg = $1.50 a kg. The 10,000 kg shortfall leaves $15,000 unabsorbed, an expense of the year.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };
