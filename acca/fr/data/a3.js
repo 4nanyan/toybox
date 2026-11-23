@@ -31,16 +31,7 @@
         { t: "National standards", d: "Accounting rules set by a country's own standard-setter for entities in that country, often called local GAAP." },
         { t: "IFRS for SMEs", d: "A simplified IFRS Accounting Standard for entities without public accountability." }
       ],
-      example: {
-        scenario: "Amberly Co is listed in its home country and wants a second listing abroad. It now reports under its home country's standards, which follow tax rules closely.",
-        steps: [
-          "Foreign investors would need to learn its home rules or rely on reconciliations to compare it with others.",
-          "Under IFRS, one set of statements can serve both markets, so investors compare it directly with peers.",
-          "Moving to IFRS costs Amberly systems changes and staff training.",
-          "If its home tax is based on its statements, it may need separate tax workings after the change."
-        ],
-        answer: "IFRS helps Amberly raise capital abroad at a lower reporting cost in the long run, at a one-off cost and some loss of fit with local tax rules."
-      },
+      example: { scenario: "Amberly Co is listed in its home country and wants a second listing abroad. It now reports under its home country's standards, which follow tax rules closely.", steps: ["Foreign investors would need to learn its home rules or rely on reconciliations to compare it with others.", "Under IFRS, one set of statements can serve both markets, so investors compare it directly with peers.", "Moving to IFRS costs Amberly systems changes and staff training.", "If its home tax is based on its statements, it may need separate tax workings after the change."], answer: "IFRS helps Amberly raise capital abroad at a lower reporting cost in the long run, at a one-off cost and some loss of fit with local tax rules." },
       traps: [
         { wrong: "Regulation guarantees that companies are profitable.", right: "It makes information reliable and comparable; it says nothing about profit." },
         { wrong: "Adopting IFRS means every country applies it identically.", right: "Enforcement, judgement and translation still differ." },
@@ -68,7 +59,8 @@
         { h: "Uneven in practice", t: "The same IFRS can be applied differently: **enforcement**, translation, judgement and local practice vary between countries." }
       ],
       visual: {
-        kind: "forces", title: "The parts of a regulatory system",
+        kind: "forces",
+        title: "The parts of a regulatory system",
         centre: { h: "Financial statements", t: "Prepared under IFRS Accounting Standards" },
         around: [
           { h: "Law", t: "Who must report, filing, dividends, adoption of IFRS" },
@@ -84,16 +76,7 @@
         { t: "Endorsement", d: "A country's or region's formal process for adopting an IFRS Accounting Standard into its own law." },
         { t: "Audit committee", d: "A committee of mainly independent non-executive directors that oversees financial reporting and the audit." }
       ],
-      example: {
-        scenario: "Veltris Co, listed in a country that requires IFRS for listed companies, capitalises costs that IAS 38 says are research. Its auditors object; the directors refuse to change.",
-        steps: [
-          "IFRS (IAS 38) says research must be expensed, but the IASB has no power to act.",
-          "The auditors can modify their opinion, warning users that the statements are misstated.",
-          "The audit committee should challenge the directors before the statements are approved.",
-          "The securities regulator can review the statements and order a correction, under national law."
-        ],
-        answer: "The standard defines the right answer; auditors, governance and the regulator make it stick."
-      },
+      example: { scenario: "Veltris Co, listed in a country that requires IFRS for listed companies, capitalises costs that IAS 38 says are research. Its auditors object; the directors refuse to change.", steps: ["IFRS (IAS 38) says research must be expensed, but the IASB has no power to act.", "The auditors can modify their opinion, warning users that the statements are misstated.", "The audit committee should challenge the directors before the statements are approved.", "The securities regulator can review the statements and order a correction, under national law."], answer: "The standard defines the right answer; auditors, governance and the regulator make it stick." },
       traps: [
         { wrong: "The IASB fines companies that misapply IFRS.", right: "It has no enforcement power; national bodies enforce." },
         { wrong: "IFRS sets how much dividend may be paid.", right: "Distributable profits are a matter of national company law." },
@@ -214,7 +197,7 @@
     },
     a3e: {
       cap: "The ISSB",
-      tldr: "The ISSB writes IFRS Sustainability Disclosure Standards: a global baseline of sustainability information for investors, starting with S1 and S2.",
+      tldr: "The ISSB writes IFRS Sustainability Disclosure Standards: a global baseline of sustainability information for investors.",
       icon: "leaf",
       points: [
         { h: "What it is", t: "The **International Sustainability Standards Board**, set up by the IFRS Foundation in 2021, sits alongside the IASB and develops IFRS **Sustainability Disclosure Standards**." },
@@ -230,7 +213,7 @@
         kind: "compare", title: "Two boards, one foundation",
         cols: ["IASB", "ISSB"],
         rows: [
-          { h: "Writes", cols: null, cells: ["IFRS Accounting Standards", "IFRS Sustainability Disclosure Standards"] },
+          { h: "Writes", cells: ["IFRS Accounting Standards", "IFRS Sustainability Disclosure Standards"] },
           { h: "First standards", cells: ["IAS and IFRS series", "IFRS S1 and IFRS S2"] },
           { h: "Users", cells: ["Investors, lenders, other creditors", "Investors, lenders, other creditors"] },
           { h: "Output", cells: ["Financial statements", "Sustainability-related financial disclosures"] }
@@ -268,7 +251,6 @@
     }
   },
   questions: [
-    // ---- a3a: why regulate; IFRS against national standards
     {
       id: "a3a-01", o: "a3a", type: "mr", marks: 2, diff: 1,
       stem: "Which TWO of the following are reasons why financial reporting needs to be regulated?",
@@ -281,7 +263,7 @@
     {
       id: "a3a-02", o: "a3a", type: "mc", marks: 2, diff: 1,
       stem: "Which of the following is an advantage of IFRS Accounting Standards over national standards for a group listed in several countries?",
-      options: ["Its statements can follow each country's tax rules", "One set of statements can serve every market it is listed in", "It no longer needs to have its statements audited", "It can choose any policy it likes for each country"],
+      options: ["Its statements can follow each country's tax rules", "One set of statements can serve every market it is listed in", "It no longer needs to have its statements audited", "It can choose whichever policy it likes in each separate country"],
       answer: 1,
       wrong: { 0: "IFRS is written for investors, not to follow local tax rules.", 2: "An audit is still required by law.", 3: "IFRS restricts policy choices; it does not free them." },
       why: "A single global set of standards lets a multinational prepare one set of statements accepted in many markets, cutting cost and making it easier to compare with peers.",
@@ -308,16 +290,16 @@
     {
       id: "a3a-05", o: "a3a", type: "mc", marks: 2, diff: 1,
       stem: "Regulating financial reporting reduces the ________ between a company's managers and outside users. Which words correctly complete this sentence?",
-      options: ["information asymmetry", "competition", "tax charge", "audit fee"],
-      answer: 0,
-      wrong: { 1: "Competition is between businesses, not between managers and users.", 2: "The tax charge is set by tax law.", 3: "The audit fee is unrelated to the gap regulation addresses." },
+      options: ["degree of market competition", "tax charge", "audit fee", "information asymmetry"],
+      answer: 3,
+      wrong: { 0: "Competition is between businesses, not between managers and users.", 1: "The tax charge is set by tax law.", 2: "The audit fee is unrelated to the gap regulation addresses." },
       why: "Managers know far more about the business than outsiders. Rules on what must be reported, and how, narrow this information asymmetry.",
       rev: []
     },
     {
       id: "a3a-06", o: "a3a", type: "mc", marks: 2, diff: 2,
       stem: "In Lestovia, company tax is charged on profit measured under the national accounting standards. The government proposes IFRS for all companies. Why might local companies object?",
-      options: ["IFRS profit would be ignored by investors", "IFRS would stop them reporting a profit", "IFRS has no rules on measuring profit", "Profit for tax might change, or need a second set of figures"],
+      options: ["IFRS profit would be ignored by investors in Lestovia's market", "IFRS would stop them reporting a profit", "IFRS has no rules on measuring profit", "Profit for tax might change, or need a second set of figures"],
       answer: 3,
       wrong: { 0: "Investors would find IFRS profit more comparable, not ignore it.", 1: "IFRS changes how profit is measured; it does not prevent profit.", 2: "IFRS sets detailed rules for measuring profit." },
       why: "Where tax follows the accounts, changing standards changes taxable profit unless tax law is rewritten, so companies may need separate tax figures.",
@@ -335,9 +317,9 @@
     {
       id: "a3a-08", o: "a3a", type: "mc", marks: 2, diff: 1,
       stem: "Which of the following is an advantage of national standards over IFRS Accounting Standards?",
-      options: ["They make cross-border comparison easier", "They can be tailored to local law and economic conditions", "They are accepted on every stock exchange in the world", "They cut reporting costs for multinational groups"],
-      answer: 1,
-      wrong: { 0: "Different national standards make cross-border comparison harder.", 2: "Many exchanges require IFRS or their own rules, not another country's.", 3: "Multinationals face higher costs with different standards in each country." },
+      options: ["They can be tailored to local law and economic conditions", "They make cross-border comparison easier", "They are accepted without question on every stock exchange", "They cut reporting costs for multinational groups"],
+      answer: 0,
+      wrong: { 1: "Different national standards make cross-border comparison harder.", 2: "Many exchanges require IFRS or their own rules, not another country's.", 3: "Multinationals face higher costs with different standards in each country." },
       why: "A country's own standard-setter can write rules that fit its legal system, tax and economy, which IFRS, written for global capital markets, may not.",
       rev: []
     },
@@ -362,9 +344,9 @@
     {
       id: "a3a-11", o: "a3a", type: "mc", marks: 2, diff: 2,
       stem: "Why does regulated financial reporting matter to a country's capital markets?",
-      options: ["It fixes the share prices of listed companies", "It tells investors which shares to buy", "Investors trust the figures, so capital can cost less", "It stops listed companies from failing"],
-      answer: 2,
-      wrong: { 0: "Prices are set by the market, not by reporting rules.", 1: "Reports inform decisions; they do not make them.", 3: "Companies can still fail; reports help users see the risk." },
+      options: ["It fixes the share prices at which listed companies trade", "It tells investors which shares to buy", "It stops listed companies from failing", "Investors trust the figures, so capital can cost less"],
+      answer: 3,
+      wrong: { 0: "Prices are set by the market, not by reporting rules.", 1: "Reports inform decisions; they do not make them.", 2: "Companies can still fail; reports help users see the risk." },
       why: "Reliable, comparable information lowers the risk investors face, so they provide capital more readily and at a lower cost.",
       rev: []
     },
@@ -380,7 +362,7 @@
     {
       id: "a3a-13", o: "a3a", type: "mc", marks: 2, diff: 2,
       stem: "What is the IFRS for SMEs Accounting Standard?",
-      options: ["A simpler standard for entities without public accountability", "A standard for listed companies with small market values", "The national standards of each country, renamed", "A standard for sustainability reporting by small entities"],
+      options: ["A simpler standard for entities without public accountability", "A standard for listed companies whose shares have a small market value", "The national standards of each country, renamed", "A standard for sustainability reporting by small entities"],
       answer: 0,
       wrong: { 1: "Listed companies have public accountability, so they are outside its scope.", 2: "It is one global standard issued by the IASB.", 3: "It is an accounting standard, not a sustainability standard." },
       why: "The IASB issues the IFRS for SMEs as a simplified standard for entities without public accountability, answering the criticism that full IFRS is too complex for small entities.",
@@ -395,7 +377,6 @@
       why: "If all five companies use the same standards, Tomas can compare their figures directly: comparability is the main gain.",
       rev: []
     },
-    // ---- a3b: why IFRS alone is not a full system
     {
       id: "a3b-01", o: "a3b", type: "mr", marks: 2, diff: 1,
       stem: "Which TWO of the following are parts of a country's regulatory system for financial reporting, besides the standards themselves?",
@@ -408,7 +389,7 @@
     {
       id: "a3b-02", o: "a3b", type: "mc", marks: 2, diff: 1,
       stem: "Why can the IASB not enforce its standards?",
-      options: ["It issues too few standards", "It has not finished its conceptual framework", "Its standards are only guidance", "It is an independent body with no legal powers"],
+      options: ["It issues too few standards", "It has not yet finished writing its conceptual framework", "Its standards are only guidance", "It is an independent body with no legal powers"],
       answer: 3,
       wrong: { 0: "The number of standards has nothing to do with enforcement.", 1: "The Framework was revised in 2018; enforcement is a separate matter.", 2: "Where adopted, the standards are requirements, enforced by national bodies." },
       why: "The IASB is an independent, private standard-setter. Whether and how its standards apply depends on national law, regulators and auditors.",
@@ -453,7 +434,7 @@
     {
       id: "a3b-07", o: "a3b", type: "mc", marks: 2, diff: 2,
       stem: "Which of the following is normally set by national company law rather than by IFRS Accounting Standards?",
-      options: ["How revenue from contracts is recognised", "How a lease liability is measured", "Which profits may be paid out as dividends", "How goodwill on acquisition is calculated"],
+      options: ["How revenue from contracts is recognised", "How a lease liability is measured", "Which profits may be paid out as dividends", "How goodwill arising on an acquisition is calculated"],
       answer: 2,
       wrong: { 0: "Revenue recognition is set by IFRS 15.", 1: "Lease liabilities are measured under IFRS 16.", 3: "Goodwill is calculated under IFRS 3." },
       why: "Rules on distributable profits, filing and publishing statements come from national company law; IFRS covers recognition, measurement and disclosure.",
@@ -471,7 +452,7 @@
     {
       id: "a3b-09", o: "a3b", type: "mc", marks: 2, diff: 1,
       stem: "Which of the following is NOT normally part of a country's regulatory system for financial reporting?",
-      options: ["Company law", "A securities regulator", "External audit", "Fines imposed by the IASB"],
+      options: ["Company law", "A national securities regulator", "External audit", "Fines imposed by the IASB"],
       answer: 3,
       wrong: { 0: "Company law sets who must report and how statements are filed.", 1: "Securities regulators oversee listed companies' reports.", 2: "External audit checks the statements independently." },
       why: "The IASB sets standards but cannot impose penalties. Law, regulators and auditors make up the rest of the system.",
@@ -480,7 +461,7 @@
     {
       id: "a3b-10", o: "a3b", type: "mc", marks: 2, diff: 2,
       stem: "The statements of Corvana Co, a listed company, are reviewed after publication and it is ordered to correct a misapplied standard. Which body is most likely to have done this?",
-      options: ["The IASB", "The national securities regulator", "The IFRS Advisory Council", "Corvana's own audit committee"],
+      options: ["The IASB", "The national securities regulator", "The IFRS Advisory Council", "The audit committee of Corvana's board"],
       answer: 1,
       wrong: { 0: "The IASB has no power to review or order corrections.", 2: "The Advisory Council advises the IFRS Foundation's boards.", 3: "An audit committee oversees reporting internally but cannot order a published correction." },
       why: "Securities regulators review listed companies' statements and can require corrections under national law; this is how IFRS is enforced.",
@@ -489,15 +470,14 @@
     {
       id: "a3b-11", o: "a3b", type: "mc", marks: 2, diff: 1,
       stem: "What is the role of the external auditor in the regulation of financial reporting?",
-      options: ["To prepare the financial statements", "To write the accounting standards", "To give an independent opinion on the statements", "To approve the dividend for the year"],
-      answer: 2,
-      wrong: { 0: "Management prepares the statements.", 1: "Standards are written by standard-setters.", 3: "Dividends are decided by directors and shareholders under company law." },
+      options: ["To prepare the financial statements for the directors", "To write the accounting standards", "To approve the dividend for the year", "To give an independent opinion on the statements"],
+      answer: 3,
+      wrong: { 0: "Management prepares the statements.", 1: "Standards are written by standard-setters.", 2: "Dividends are decided by directors and shareholders under company law." },
       why: "The auditor gives an independent opinion on whether the statements give a true and fair view, or present fairly, under the framework applied.",
       rev: []
     },
     {
-      id: "a3b-12", o: "a3b", type: "match", marks: 2, diff: 1,
-      stem: "Which body does each task?",
+      id: "a3b-12", o: "a3b", type: "match", marks: 2, diff: 1, stem: "Which body does each task?",
       rows: ["Writes IFRS Accounting Standards", "Makes IFRS compulsory for listed companies", "Gives an opinion on a company's statements"],
       cols: ["The IASB", "National law or regulator", "The external auditor"],
       answer: [0, 1, 2],
@@ -507,7 +487,7 @@
     {
       id: "a3b-13", o: "a3b", type: "mc", marks: 2, diff: 2,
       stem: "Why is corporate governance needed alongside accounting standards?",
-      options: ["Standards cannot stop judgement being misused on purpose", "Governance codes replace the need for standards", "Standards apply only to companies without boards", "Governance codes set the measurement of assets"],
+      options: ["Standards cannot stop judgement being misused on purpose", "Governance codes replace the need for any accounting standards", "Standards apply only to companies without boards", "Governance codes set the measurement of assets"],
       answer: 0,
       wrong: { 1: "Governance oversees reporting; it does not replace standards.", 2: "Standards apply to companies whatever their board structure.", 3: "Measurement is set by accounting standards." },
       why: "Standards need judgement, and managers can bend it. Boards, audit committees and governance codes oversee how statements are prepared.",
@@ -522,13 +502,12 @@
       why: "The auditor reports to shareholders; a material misstatement leads to a modified opinion, warning users that the statements are not fairly presented.",
       rev: []
     },
-    // ---- a3c: principles against rules
     {
       id: "a3c-01", o: "a3c", type: "mc", marks: 2, diff: 1,
       stem: "Which of the following best describes a principles-based system of accounting standards?",
-      options: ["Detailed rules for every type of transaction", "Bright-line tests that fix each treatment", "Broad principles from a framework, applied with judgement", "Standards that follow each country's tax law"],
-      answer: 2,
-      wrong: { 0: "Detailed rules for every case describe a rules-based system.", 1: "Bright lines are typical of rules-based standards.", 3: "Tax-led rules are a feature of some national systems, not of principles." },
+      options: ["Detailed rules written for every possible type of transaction", "Bright-line tests that fix each treatment", "Standards that follow each country's tax law", "Broad principles from a framework, applied with judgement"],
+      answer: 3,
+      wrong: { 0: "Detailed rules for every case describe a rules-based system.", 1: "Bright lines are typical of rules-based standards.", 2: "Tax-led rules are a feature of some national systems, not of principles." },
       why: "A principles-based system rests on a conceptual framework and broad principles that preparers apply to the substance of each transaction using judgement.",
       rev: []
     },
@@ -571,7 +550,7 @@
     {
       id: "a3c-06", o: "a3c", type: "mc", marks: 2, diff: 1,
       stem: "How are IFRS Accounting Standards usually described?",
-      options: ["Principles-based, with some detailed rules", "Purely rules-based, with no principles", "Purely principles-based, with no rules", "Based on each country's tax rules"],
+      options: ["Principles-based, with some detailed rules", "Purely rules-based, with no principles at all", "Purely principles-based, with no rules", "Based on each country's tax rules"],
       answer: 0,
       wrong: { 1: "IFRS rests on a conceptual framework and broad principles.", 2: "IFRS also contains detailed requirements and guidance.", 3: "IFRS is written for investors, not tax." },
       why: "IFRS is mainly principles-based, built on the Conceptual Framework, but many standards include detailed requirements to help apply the principles.",
@@ -589,7 +568,7 @@
     {
       id: "a3c-08", o: "a3c", type: "mc", marks: 2, diff: 2,
       stem: "Petra, finance director of Drewe Co, sets a lease term at 74% of an asset's life so it falls under a rule that shows debt only from 75%. Which weakness does this show?",
-      options: ["Principles need too much judgement", "Rules invite deals built around their thresholds", "Principles cannot deal with leases", "Rules are too short to apply"],
+      options: ["Principles-based standards need too much judgement", "Rules invite deals built around their thresholds", "Principles cannot deal with leases", "Rules are too short to apply"],
       answer: 1,
       wrong: { 0: "She is exploiting a rule, not a principle.", 2: "Principles deal with leases through control and substance.", 3: "Rules tend to be long, not short." },
       why: "A bright-line rule can be met to the letter by a deal designed to fall just outside it, hiding its substance.",
@@ -598,9 +577,9 @@
     {
       id: "a3c-09", o: "a3c", type: "mc", marks: 2, diff: 2,
       stem: "Can principles and rules work together in a system of accounting standards?",
-      options: ["No: a system must choose one or the other", "No: rules always override principles", "Yes: principles set the aim and rules help apply them", "Yes: but only for small entities"],
-      answer: 2,
-      wrong: { 0: "Most systems, including IFRS, mix the two.", 1: "Rules within IFRS serve its principles; they do not override them.", 3: "The mix applies to all entities." },
+      options: ["No: a system must choose one approach or the other entirely", "No: rules always override principles", "Yes: but only for small entities", "Yes: principles set the aim and rules help apply them"],
+      answer: 3,
+      wrong: { 0: "Most systems, including IFRS, mix the two.", 1: "Rules within IFRS serve its principles; they do not override them.", 2: "The mix applies to all entities." },
       why: "A framework of principles gives the purpose and consistency; rules and guidance within standards help preparers apply the principles consistently.",
       rev: []
     },
@@ -616,9 +595,9 @@
     {
       id: "a3c-11", o: "a3c", type: "mc", marks: 2, diff: 2,
       stem: "Which of the following is a disadvantage of principles-based standards?",
-      options: ["Deals are easily structured around them", "Different preparers may reach different answers", "They cannot deal with new transactions", "They need a very long rule book"],
-      answer: 1,
-      wrong: { 0: "Structuring is a weakness of rules.", 2: "Principles can be applied to new transactions.", 3: "Principles keep standards shorter." },
+      options: ["Different preparers may reach different answers", "Deals are easily structured around their wording", "They cannot deal with new transactions", "They need a very long rule book"],
+      answer: 0,
+      wrong: { 1: "Structuring is a weakness of rules.", 2: "Principles can be applied to new transactions.", 3: "Principles keep standards shorter." },
       why: "Applying broad principles needs judgement, so preparers can differ, which can reduce comparability and make enforcement harder.",
       rev: []
     },
@@ -634,7 +613,7 @@
     {
       id: "a3c-13", o: "a3c", type: "mc", marks: 2, diff: 2,
       stem: "Which of the following is an example of a principle rather than a rule?",
-      options: ["Show a lease as debt if its term is 75% of the asset's life", "Write off any asset costing under $500", "Recognise revenue when control of goods passes to the customer", "Treat a holding of over 50% of shares as a subsidiary"],
+      options: ["Show a lease as debt if its term is at least 75% of the asset's life", "Write off any asset costing under $500", "Recognise revenue when control of goods passes to the customer", "Treat a holding of over 50% of shares as a subsidiary"],
       answer: 2,
       wrong: { 0: "A fixed percentage is a bright-line rule.", 1: "A cost limit is a rule.", 3: "A share percentage alone is a rule; IFRS 10 instead uses the principle of control." },
       why: "IFRS 15's transfer of control is a principle: applying it needs judgement about the substance of each contract rather than meeting a number.",
@@ -649,7 +628,6 @@
       why: "Rules cover only what they foresee, so each new transaction or way round a rule calls for a further rule or exception, and the rule book grows.",
       rev: []
     },
-    // ---- a3d: how the IASB makes, revises and interprets standards
     {
       id: "a3d-01", o: "a3d", type: "mc", marks: 2, diff: 2,
       stem: "In which order does the IASB normally take a major new standard through due process?",
@@ -680,7 +658,7 @@
     {
       id: "a3d-04", o: "a3d", type: "mc", marks: 2, diff: 2,
       stem: "What is the role of the Monitoring Board in the IFRS Foundation's structure?",
-      options: ["It writes interpretations of standards", "It links the Trustees to public capital market authorities", "It enforces standards in each country", "It audits the IFRS Foundation's accounts"],
+      options: ["It writes interpretations of standards", "It links the Trustees to public capital market authorities", "It enforces IFRS Accounting Standards in every member country", "It audits the IFRS Foundation's accounts"],
       answer: 1,
       wrong: { 0: "Interpretations are developed by the Interpretations Committee.", 2: "Enforcement is national.", 3: "It is not the Foundation's auditor." },
       why: "The Monitoring Board, made up of capital market authorities, oversees the Trustees, giving public accountability to the standard-setting structure.",
@@ -707,9 +685,9 @@
     {
       id: "a3d-07", o: "a3d", type: "mc", marks: 2, diff: 1,
       stem: "What is the purpose of a post-implementation review?",
-      options: ["To check a draft before it is issued", "To decide whether a country adopts a standard", "To assess whether a standard works as intended", "To approve a new interpretation"],
-      answer: 2,
-      wrong: { 0: "Drafts are checked through the exposure draft stage.", 1: "Adoption is a national decision.", 3: "The IASB approves interpretations separately." },
+      options: ["To check a draft before it is issued", "To decide whether a country should adopt a standard", "To approve a new interpretation", "To assess whether a standard works as intended"],
+      answer: 3,
+      wrong: { 0: "Drafts are checked through the exposure draft stage.", 1: "Adoption is a national decision.", 2: "The IASB approves interpretations separately." },
       why: "After a major standard has been applied for some time, the IASB reviews whether it is working as intended and what problems have arisen.",
       rev: []
     },
@@ -743,7 +721,7 @@
     {
       id: "a3d-11", o: "a3d", type: "mc", marks: 2, diff: 1,
       stem: "Which of the following is NOT a stage of the IASB's due process?",
-      options: ["Publishing an exposure draft", "Redeliberating after comments", "Approval by each country's parliament", "Issuing a basis for conclusions"],
+      options: ["Publishing an exposure draft", "Redeliberating after comments are received", "Approval by each country's parliament", "Issuing a basis for conclusions"],
       answer: 2,
       wrong: { 0: "The exposure draft is a compulsory stage.", 1: "Comments are analysed and the proposals redeliberated.", 3: "Each standard comes with a basis for conclusions." },
       why: "Whether a country adopts a standard is decided under its own processes, outside the IASB's due process.",
@@ -752,9 +730,9 @@
     {
       id: "a3d-12", o: "a3d", type: "mc", marks: 2, diff: 2,
       stem: "Why does the IASB follow a public, consultative due process?",
-      options: ["It is required by every country's company law", "It makes standards legitimate and widely accepted", "It lets each company choose its standards", "It removes the need for later reviews"],
-      answer: 1,
-      wrong: { 0: "Due process is set by the IFRS Foundation, not national law.", 2: "Companies follow the standards their regulators require.", 3: "Post-implementation reviews are part of due process." },
+      options: ["It makes standards legitimate and widely accepted", "It is required by the company law of every country", "It lets each company choose its standards", "It removes the need for later reviews"],
+      answer: 0,
+      wrong: { 1: "Due process is set by the IFRS Foundation, not national law.", 2: "Companies follow the standards their regulators require.", 3: "Post-implementation reviews are part of due process." },
       why: "Consulting openly at each stage brings in evidence and views, so standards are better and gain the acceptance needed for countries to adopt them.",
       rev: []
     },
@@ -776,11 +754,10 @@
       why: "The IASB's annual improvements process bundles minor amendments to several standards into one exposure draft and one set of changes.",
       rev: []
     },
-    // ---- a3e: the ISSB
     {
       id: "a3e-01", o: "a3e", type: "mc", marks: 2, diff: 1,
       stem: "Why was the International Sustainability Standards Board (ISSB) set up?",
-      options: ["To audit companies' sustainability reports", "To replace the IASB's accounting standards", "To set a global baseline of sustainability disclosures", "To set carbon targets for each country"],
+      options: ["To audit companies' sustainability reports", "To replace the IASB's accounting standards", "To set a global baseline of sustainability disclosures", "To set binding carbon emission targets for each country"],
       answer: 2,
       wrong: { 0: "The ISSB writes standards; it does not audit.", 1: "It works alongside the IASB, not in its place.", 3: "Targets are a matter for governments, not the ISSB." },
       why: "The IFRS Foundation set up the ISSB in 2021 to develop IFRS Sustainability Disclosure Standards, a global baseline of sustainability information for capital markets.",
@@ -789,7 +766,7 @@
     {
       id: "a3e-02", o: "a3e", type: "mc", marks: 2, diff: 1,
       stem: "What are the ISSB's first two standards?",
-      options: ["IFRS 1 and IFRS 2", "IAS 1 and IAS 2", "IFRS S1 and IFRS S2", "SASB 1 and SASB 2"],
+      options: ["IFRS 1 and IFRS 2", "IAS 1 and IAS 2", "IFRS S1 and IFRS S2", "SASB S1 and SASB S2"],
       answer: 2,
       wrong: { 0: "IFRS 1 and IFRS 2 are accounting standards from the IASB.", 1: "IAS 1 and IAS 2 are older accounting standards.", 3: "SASB Standards are industry guides, not numbered this way." },
       why: "IFRS S1 sets general requirements for sustainability-related financial disclosures and IFRS S2 covers climate-related disclosures.",
@@ -807,7 +784,7 @@
     {
       id: "a3e-04", o: "a3e", type: "mc", marks: 2, diff: 2,
       stem: "Who are the primary users of disclosures under IFRS Sustainability Disclosure Standards?",
-      options: ["Environmental pressure groups", "Investors, lenders and other creditors", "Employees and local communities", "Governments setting climate policy"],
+      options: ["Environmental pressure groups", "Investors, lenders and other creditors", "Employees and local communities", "Governments setting national climate policy"],
       answer: 1,
       wrong: { 0: "Pressure groups may read them, but they are not the primary users.", 2: "Other stakeholders may benefit, but the standards are investor-focused.", 3: "Governments decide adoption but are not the primary users." },
       why: "Like financial statements, ISSB disclosures are aimed at the primary users of general purpose financial reports: existing and potential investors, lenders and other creditors.",
@@ -816,7 +793,7 @@
     {
       id: "a3e-05", o: "a3e", type: "mc", marks: 2, diff: 1,
       stem: "IFRS S2 requires disclosure of an entity's scope 1, scope 2 and scope 3 ________ emissions. Which words correctly complete this sentence?",
-      options: ["noise", "greenhouse gas", "waste water", "plastic"],
+      options: ["noise", "greenhouse gas", "waste water discharge", "plastic"],
       answer: 1,
       wrong: { 0: "Noise is not covered by IFRS S2.", 2: "Waste water is not the emissions measure in IFRS S2.", 3: "Plastic is not measured in scopes 1 to 3." },
       why: "IFRS S2 requires absolute gross greenhouse gas emissions for scopes 1, 2 and 3, with some relief for scope 3 in the first year.",
@@ -834,16 +811,16 @@
     {
       id: "a3e-07", o: "a3e", type: "mc", marks: 2, diff: 2,
       stem: "Which organisations were consolidated into the IFRS Foundation to support the ISSB?",
-      options: ["The Climate Disclosure Standards Board and the Value Reporting Foundation", "The Global Reporting Initiative and the IASB", "IOSCO and the World Bank", "IFAC and the US Financial Accounting Standards Board"],
-      answer: 0,
-      wrong: { 1: "The GRI remains separate, and the IASB was already part of the Foundation.", 2: "IOSCO supports the ISSB's standards but was not consolidated into it.", 3: "Neither was consolidated into the IFRS Foundation." },
+      options: ["The Global Reporting Initiative and the IASB", "IOSCO and the World Bank", "IFAC and the US Financial Accounting Standards Board", "The CDSB and the Value Reporting Foundation"],
+      answer: 3,
+      wrong: { 0: "The GRI remains separate, and the IASB was already part of the Foundation.", 1: "IOSCO supports the ISSB's standards but was not consolidated into it.", 2: "Neither was consolidated into the IFRS Foundation." },
       why: "The CDSB and the Value Reporting Foundation, which housed the SASB Standards and the Integrated Reporting Framework, were consolidated into the IFRS Foundation in 2022.",
       rev: []
     },
     {
       id: "a3e-08", o: "a3e", type: "mc", marks: 2, diff: 2,
       stem: "Under IFRS S1, which sustainability-related matters must an entity disclose?",
-      options: ["Every effect it has on the environment", "Risks and opportunities that could affect its prospects", "Only those required by its home country's law", "Only matters with a measurable cost this year"],
+      options: ["Every effect it has on the environment", "Risks and opportunities that could affect its prospects", "Only those matters its home country's law already requires", "Only matters with a measurable cost this year"],
       answer: 1,
       wrong: { 0: "S1 is investor-focused, not a full account of all impacts.", 2: "S1 sets its own requirements where adopted.", 3: "Matters over the short, medium and long term are included." },
       why: "IFRS S1 requires sustainability-related risks and opportunities that could reasonably be expected to affect the entity's cash flows, access to finance or cost of capital.",
@@ -870,9 +847,9 @@
     {
       id: "a3e-11", o: "a3e", type: "mc", marks: 2, diff: 2,
       stem: "When does IFRS S1 normally require sustainability-related financial disclosures to be reported?",
-      options: ["Five years after the financial statements", "At the same time as the financial statements", "Only when the government asks for them", "Before the year to which they relate"],
-      answer: 1,
-      wrong: { 0: "The disclosures must be timely and connected with the statements.", 2: "Where adopted, the standard sets the timing itself.", 3: "They report on the period just ended." },
+      options: ["At the same time as the financial statements", "Five years after the financial statements are issued", "Only when the government asks for them", "Before the year to which they relate"],
+      answer: 0,
+      wrong: { 1: "The disclosures must be timely and connected with the statements.", 2: "Where adopted, the standard sets the timing itself.", 3: "They report on the period just ended." },
       why: "IFRS S1 requires the disclosures for the same reporting entity and period, at the same time as the financial statements, with relief in the first year.",
       rev: []
     },
@@ -915,7 +892,8 @@
   ],
   mtq: [
     {
-      id: "mtq-a3-01", area: "a", o: ["a3a", "a3b", "a3c", "a3d", "a3e"],
+      id: "mtq-a3-01", area: "a",
+      o: ["a3a", "a3b", "a3c", "a3d", "a3e"],
       scenario: "Varnia, a mid-sized country, uses its own accounting standards, written by the Varnian Accounting Board. They contain many detailed rules with percentage thresholds and follow the tax code closely. Varnian companies increasingly raise capital abroad, and foreign investors complain that their statements are hard to compare. The finance minister proposes that all listed Varnian companies use IFRS Accounting Standards from 20X8, and that they also report sustainability information under the ISSB's standards. A member of parliament asks who would check that companies comply, and how Varnia could influence future standards.",
       items: [
         {
@@ -930,7 +908,7 @@
         {
           id: "mtq-a3-01-2", type: "mc", marks: 2, diff: 2,
           stem: "Who would make IFRS compulsory for listed Varnian companies and check that they comply?",
-          options: ["The IASB, through inspections", "The IFRS Interpretations Committee", "Varnian law, regulators and auditors", "The ISSB, through its due process"],
+          options: ["The IASB, through inspections", "The IFRS Interpretations Committee", "Varnian law, regulators and auditors", "The ISSB, through its own due process"],
           answer: 2,
           wrong: { 0: "The IASB has no power to require or inspect.", 1: "The Committee interprets standards; it does not enforce them.", 3: "The ISSB writes sustainability standards and enforces nothing." },
           why: "IFRS applies only through national law; securities regulators enforce it and auditors report on each company's statements.",
