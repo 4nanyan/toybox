@@ -550,11 +550,11 @@
     {
       id: "b6c-04", o: "b6c", type: "mc", marks: 2, diff: 2,
       stem: "Using the facts of a sale and leaseback by Dunmore Co (table), what gain does Dunmore recognise in profit or loss?",
-      table: { caption: "Dunmore Co: sale and leaseback of a building (a sale under IFRS 15)", head: ["Item", "$'000"], rows: [["Carrying amount of the building", 1000], ["Sale proceeds, equal to fair value", 1600], ["Present value of the leaseback payments", 400]] },
-      options: ["$600,000", "$1,200,000", "$150,000", "$450,000"],
+      table: { caption: "Dunmore Co: sale and leaseback of a building (a sale under IFRS 15)", head: ["Item", "$'000"], rows: [["Carrying amount of the building", 1500], ["Sale proceeds, equal to fair value", 2400], ["Present value of the leaseback payments", 960]] },
+      options: ["$900,000", "$1,440,000", "$360,000", "$540,000"],
       answer: 3,
-      wrong: { 0: "This is the whole gain; the part relating to the right kept is not recognised.", 1: "This is fair value less the lease liability, not a gain.", 2: "This is the gain on the rights kept (25%), the part that is held back." },
-      why: "Total gain $600,000 x (1,600 - 400) / 1,600 = $600,000 x 75% = $450,000 recognised.",
+      wrong: { 0: "This is the whole gain; the part relating to the right kept is not recognised.", 1: "This is fair value less the lease liability, not a gain.", 2: "This is the gain on the rights kept (40%), the part that is held back." },
+      why: "Total gain = $2,400,000 - $1,500,000 = $900,000. Rights transferred = (2,400 - 960) / 2,400 = 60%. Gain recognised = $900,000 x 60% = $540,000.",
       rev: []
     },
     {
@@ -724,11 +724,11 @@
         },
         {
           id: "mtq-b6-01-3", type: "mc", marks: 2, diff: 3,
-          stem: "What is the non-current lease liability for the packing machine at 31 December 20X7 (to the nearest $)?",
-          options: ["$99,373", "$69,373", "$77,323", "$22,050"],
+          stem: "After the payment on 31 December 20X7, the lease liability for the packing machine is $99,373. What part of it is non-current at 31 December 20X7 (to the nearest $)?",
+          options: ["$107,323", "$69,373", "$77,323", "$22,050"],
           answer: 2,
-          wrong: { 0: "This is the whole liability at 31 December 20X7, current and non-current together.", 1: "This deducts the whole of the next payment, including interest for 20X8 that is not yet owed.", 3: "This is the current part of the liability." },
-          why: "Liability at 31 December 20X7 = $119,790 + $9,583 - $30,000 = $99,373. A year later = $99,373 x 1.08 - $30,000 = $77,323: what is still owed after the next payment is non-current.",
+          wrong: { 0: "This adds the interest for 20X8 but does not deduct the payment due on 31 December 20X8.", 1: "This deducts the whole of the next payment, including interest for 20X8 that is not yet owed.", 3: "This is the current part of the liability." },
+          why: "A year later the liability = $99,373 x 1.08 - $30,000 = $77,323: what is still owed after the next payment is non-current. The current part is $99,373 - $77,323 = $22,050.",
           rev: []
         },
         {

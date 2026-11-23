@@ -85,14 +85,14 @@
         { t: "Virtually certain", d: "So likely that any doubt is negligible." }
       ],
       example: {
-        scenario: "On 1 January 20X2 Thorne Co is found liable for damage to a neighbour's land and must pay $500,000 on 31 December 20X4. The pre-tax discount rate is 6%; the 3-year discount factor is 0.840.",
+        scenario: "On 1 January 20X2 Thorne Co is found liable for damage to a neighbour's land. The court will set the damages, expected to be $600,000, payable on 31 December 20X4. The pre-tax discount rate is 5%; the 3-year discount factor is 0.864.",
         steps: [
-          "There is a present obligation from a past event, the outflow is certain in timing and the amount is known: provide.",
-          "Present value = $500,000 x 0.840 = $420,000. Dr expense, Cr provision $420,000.",
-          "Unwinding in 20X2 = $420,000 x 6% = $25,200. Dr finance cost, Cr provision.",
-          "Provision at 31 December 20X2 = $420,000 + $25,200 = $445,200."
+          "There is a present obligation from a past event and an outflow is probable; the amount can be estimated: provide.",
+          "Present value = $600,000 x 0.864 = $518,400. Dr expense, Cr provision $518,400.",
+          "Unwinding in 20X2 = $518,400 x 5% = $25,920. Dr finance cost, Cr provision.",
+          "Provision at 31 December 20X2 = $518,400 + $25,920 = $544,320."
         ],
-        answer: "20X2: expense $420,000, finance cost $25,200, provision $445,200."
+        answer: "20X2: expense $518,400, finance cost $25,920, provision $544,320."
       },
       traps: [
         { wrong: "Probable means almost certain.", right: "Probable means more likely than not, over 50%." },
@@ -177,7 +177,7 @@
         rows: [
           { h: "Cost", cells: ["Unavoidable costs less benefits", "Penalty or compensation"] },
           { h: "Provision", cells: ["If this is lower", "If this is lower"] },
-          { h: "Example", cells: ["Loss $60,000", "Penalty $45,000: provide this"] }
+          { h: "Example", cells: ["Loss $35,000", "Penalty $28,000: provide this"] }
         ]
       },
       terms: [
@@ -187,15 +187,15 @@
         { t: "Guarantee", d: "A promise to pay another party's debt if that party fails to pay." }
       ],
       example: {
-        scenario: "In 20X5 Marlow Co sold 10,000 heaters with a one-year warranty. Experience shows 5% need minor repairs costing $40 each and 2% need major repairs costing $200 each. Marlow also has a contract to supply goods for $200,000 that will cost $260,000 to make; it can cancel by paying a penalty of $45,000.",
+        scenario: "In 20X5 Marlow Co sold 10,000 heaters with a one-year warranty. Experience shows 5% need minor repairs costing $40 each and 2% need major repairs costing $200 each. Marlow also has a contract to supply goods for $150,000 that will cost $185,000 to make; it can cancel by paying a penalty of $28,000.",
         steps: [
           "Warranty: the sales are the obligating event; use expected value.",
           "Expected cost per heater = 5% x $40 + 2% x $200 = $2 + $4 = $6.",
           "Warranty provision = 10,000 x $6 = $60,000.",
-          "Contract: fulfilling it loses $260,000 - $200,000 = $60,000; leaving it costs $45,000.",
-          "The contract is onerous; provide the lower amount, $45,000."
+          "Contract: fulfilling it loses $185,000 - $150,000 = $35,000; leaving it costs $28,000.",
+          "The contract is onerous; provide the lower amount, $28,000."
         ],
-        answer: "Warranty provision $60,000 and onerous contract provision $45,000."
+        answer: "Warranty provision $60,000 and onerous contract provision $28,000."
       },
       traps: [
         { wrong: "A warranty provision waits for claims.", right: "The sale is the obligating event, so provide when the goods are sold." },
@@ -238,15 +238,15 @@
         { t: "Detailed formal plan", d: "A plan naming the business affected, locations, staff numbers, costs and timing of a restructuring." }
       ],
       example: {
-        scenario: "On 1 January 20X6 Kestrel Co installs an offshore platform costing $30m. A licence requires it to be removed in 10 years at an estimated cost of $8m. The discount rate is 8%; the 10-year discount factor is 0.463. Kestrel depreciates the platform straight-line.",
+        scenario: "On 1 January 20X6 Heron Co installs a wind turbine costing $10m. A licence requires it to be removed in 10 years at an estimated cost of $5m. The discount rate is 5%; the 10-year discount factor is 0.614. Heron depreciates the turbine straight-line.",
         steps: [
-          "The obligation arises on installation: provision = $8m x 0.463 = $3.704m.",
-          "Dr platform, Cr provision $3.704m: cost = $30m + $3.704m = $33.704m.",
-          "Depreciation 20X6 = $33.704m / 10 = $3.3704m.",
-          "Unwinding 20X6 = $3.704m x 8% = $0.2963m, a finance cost.",
-          "Provision at 31 December 20X6 = $3.704m + $0.2963m = $4.0003m."
+          "The obligation arises on installation: provision = $5m x 0.614 = $3.07m.",
+          "Dr turbine, Cr provision $3.07m: cost = $10m + $3.07m = $13.07m.",
+          "Depreciation 20X6 = $13.07m / 10 = $1.307m.",
+          "Unwinding 20X6 = $3.07m x 5% = $0.1535m, a finance cost.",
+          "Provision at 31 December 20X6 = $3.07m + $0.1535m = $3.2235m."
         ],
-        answer: "Profit or loss bears depreciation of $3.37m and a finance cost of $0.30m; the provision is $4.0m."
+        answer: "Profit or loss bears depreciation of $1.307m and a finance cost of $0.154m; the provision is $3.224m."
       },
       traps: [
         { wrong: "Decommissioning is provided over the asset's life.", right: "The full present value is provided at installation and added to the asset." },
@@ -293,14 +293,14 @@
         { t: "Date of authorisation", d: "The date the board approves the financial statements for issue." }
       ],
       example: {
-        scenario: "Ravel Co's year ended 31 March 20X7; draft profit is $2,400,000 and the statements are authorised on 20 June. In May, a customer owing $60,000 at 31 March went into liquidation with nothing to pay. Inventory that cost $90,000 was sold in April for $70,000. In May a fire destroyed a warehouse worth $300,000.",
+        scenario: "Dorne Co's year ended 30 June 20X7; draft profit is $1,800,000 and the statements are authorised on 15 September. In August a customer owing $40,000 at 30 June went into liquidation; the liquidator expects to pay 25% of the debt. Inventory that cost $50,000 was sold in July for $42,000, with no selling costs. In August a fire destroyed plant with a carrying amount of $250,000.",
         steps: [
-          "Customer: the debt was already bad at 31 March: adjusting. Write off $60,000.",
-          "Inventory: the sale shows its net realisable value at 31 March was $70,000: adjusting. Write down $20,000.",
-          "Fire: a new condition in May: non-adjusting. Disclose its nature and the $300,000 effect.",
-          "Adjusted profit = $2,400,000 - $60,000 - $20,000 = $2,320,000."
+          "Customer: the debt was already impaired at 30 June: adjusting. Write off 75% x $40,000 = $30,000.",
+          "Inventory: the sale shows its net realisable value at 30 June was $42,000: adjusting. Write down $8,000.",
+          "Fire: a new condition in August: non-adjusting. Disclose its nature and the $250,000 effect.",
+          "Adjusted profit = $1,800,000 - $30,000 - $8,000 = $1,762,000."
         ],
-        answer: "Profit becomes $2,320,000; the fire is disclosed in a note."
+        answer: "Profit becomes $1,762,000; the fire is disclosed in a note."
       },
       traps: [
         { wrong: "Every event after the year end is disclosed only.", right: "Events that show year-end conditions change the figures." },
@@ -478,16 +478,16 @@
     },
     {
       id: "b7a-13", o: "b7a", type: "mc", marks: 2, diff: 3,
-      stem: "A new law will require Corwen Co to fit smoke filters to its factories by 30 June 20X9. At its year end of 31 December 20X8 Corwen has not fitted them. Should Corwen provide for the cost of fitting the filters at 31 December 20X8?",
+      stem: "Corwen Co runs river ferries. A new regulation says that any ferry carrying passengers after 1 March 20X9 must have a low-emission engine. At its year end of 31 December 20X8 Corwen has replaced no engines; it could instead sell its older ferries or take them out of service. Should Corwen provide for the cost of new engines at 31 December 20X8?",
       options: [
-        "Yes, because the law has been enacted",
-        "Yes, because Corwen intends to comply",
-        "No, but it must provide now for any fines it may have to pay later",
+        "Yes, because the regulation has been passed",
+        "Yes, because Corwen intends to keep using the ferries",
+        "No, but it must provide now for penalties for running ferries with old engines after 1 March 20X9",
         "No, because Corwen could avoid the cost by its future actions"
       ],
       answer: 3,
-      wrong: { 0: "The law creates no present obligation to fit filters: Corwen could still change how it operates.", 1: "An intention is not an obligation.", 2: "No fines can arise before the deadline, so there is nothing to provide for yet." },
-      why: "An obligation that depends on the entity's future conduct is not a present obligation. Corwen could avoid the cost, for example by changing how it operates, so there is no obligating event yet.",
+      wrong: { 0: "The regulation creates no present obligation to buy engines: Corwen could still sell or withdraw the ferries.", 1: "An intention is not an obligation.", 2: "No breach has happened by the year end, so there is no obligation to pay penalties to provide for." },
+      why: "An obligation that depends on the entity's future conduct is not a present obligation. Corwen could avoid the cost by selling or withdrawing the ferries, so there is no obligating event at the year end.",
       rev: []
     },
     {
@@ -515,7 +515,7 @@
     },
     {
       id: "b7b-01", o: "b7b", type: "num", marks: 2, diff: 2,
-      stem: "On 1 January 20X2 Thurlow Co becomes liable to pay $500,000 on 31 December 20X4. The pre-tax discount rate is 6% and the 3-year discount factor is 0.840. What is the provision at 31 December 20X2? Give your answer to the nearest $.",
+      stem: "On 1 January 20X2 Thurlow Co becomes liable to pay $500,000 on 31 December 20X4. The pre-tax discount rate is 6% and the 3-year discount factor is 0.840. Using that factor to measure the provision at 1 January 20X2 and then unwinding the discount at 6%, what is the provision at 31 December 20X2? Give your answer to the nearest $.",
       answer: { value: 445200, dp: 0, unit: "$" },
       steps: [
         "Provision at 1 January 20X2 = $500,000 x 0.840 = $420,000.",
@@ -660,7 +660,7 @@
     },
     {
       id: "b7b-14", o: "b7b", type: "mc", marks: 2, diff: 1,
-      stem: "Sallow Co must pay $150,000 of damages agreed with a claimant, due in two months. Which entry does it make at its year end?",
+      stem: "Before its year end a court found Sallow Co liable to a claimant. The court will set the damages next year; Sallow's lawyers expect them to be about $150,000. Which entry does Sallow make at its year end?",
       options: [
         "Dr Provision $150,000, Cr Profit or loss $150,000",
         "Dr Profit or loss $150,000, Cr Provision $150,000",
@@ -668,7 +668,7 @@
         "No entry; disclose the damages in a note"
       ],
       answer: 1,
-      wrong: { 0: "This reverses the entry: it would release a provision and increase profit.", 2: "The expense goes through profit or loss, not straight to retained earnings.", 3: "The obligation is present and the outflow certain, so a provision is recognised." },
+      wrong: { 0: "This reverses the entry: it would release a provision and increase profit.", 2: "The expense goes through profit or loss, not straight to retained earnings.", 3: "The obligation is present and an outflow probable, and the amount can be estimated, so a provision is recognised." },
       why: "Recognising a provision for damages is an expense in profit or loss and a liability in the statement of financial position.",
       rev: []
     },
@@ -847,7 +847,7 @@
     },
     {
       id: "b7c-13", o: "b7c", type: "mc", marks: 2, diff: 2,
-      stem: "Bella Moreno, the financial controller of Calder Co, is told by the lawyers that a supplier's claim against Calder has a 10% chance of success. Which treatment should she apply?",
+      stem: "Bella Moreno, the financial controller of Calder Co, is told by the lawyers that a supplier's claim against Calder is very unlikely to succeed: they regard the chance of any payment as remote. Which treatment should she apply?",
       options: [
         "Provide for 10% of the claim",
         "Disclose the claim as a contingent liability",
@@ -855,8 +855,8 @@
         "Neither provide for nor disclose it"
       ],
       answer: 3,
-      wrong: { 0: "A provision needs a probable outflow, and IAS 37 does not provide a percentage of a single claim.", 1: "With only a 10% chance, the outflow is remote, so no disclosure is needed.", 2: "The outflow is far from probable, so no provision is made." },
-      why: "An outflow with only a 10% chance is treated as remote: it is neither provided for nor disclosed.",
+      wrong: { 0: "A provision needs a probable outflow, and IAS 37 does not provide a fraction of a single claim.", 1: "A remote outflow is not disclosed as a contingent liability.", 2: "The outflow is far from probable, so no provision is made." },
+      why: "Where the possibility of an outflow is remote, IAS 37 requires neither a provision nor disclosure.",
       rev: []
     },
     {
@@ -1053,7 +1053,7 @@
     },
     {
       id: "b7d-15", o: "b7d", type: "mc", marks: 2, diff: 3,
-      stem: "Lomond Co must deliver goods for $320,000 under a fixed-price contract. Costs to complete it are now $350,000. A machine used only for this contract has a carrying amount of $20,000 and no other use or value. Leaving the contract would cost a penalty of $40,000. After the machine is written off, what onerous contract provision is needed?",
+      stem: "Lomond Co must deliver goods for $320,000 under a fixed-price contract. A machine used only for this contract has a carrying amount of $20,000 and no other use or value. The other costs to complete the contract are now $350,000; they include no charge for the machine. Leaving the contract would cost a penalty of $40,000. After the machine is written off, what onerous contract provision is needed?",
       options: ["$30,000", "$40,000", "$10,000", "$50,000"],
       answer: 0,
       wrong: { 1: "Fulfilling costs a net $30,000, less than the $40,000 penalty, so Lomond would fulfil.", 2: "This deducts the machine's carrying amount from the loss; the impairment is a separate write-off, not part of the provision.", 3: "This adds the machine's carrying amount; the machine is written off first as an impairment." },
@@ -1073,11 +1073,11 @@
     },
     {
       id: "b7e-02", o: "b7e", type: "mc", marks: 2, diff: 3,
-      stem: "Using Kestrel Co's platform (cost $30m, decommissioning provision of $3.704m at 1 January 20X6, 10-year life, straight-line depreciation, 8% discount rate), what is the total charge to profit or loss for 20X6?",
-      options: ["$3,666,720", "$3,000,000", "$3,370,400", "$3,800,000"],
+      stem: "On 1 January 20X6 Linton Co installed a gas rig costing $20m. Its licence requires the rig to be removed after 10 years; the present value of the removal cost at 1 January 20X6, at a 6% discount rate, is $2.5m. The rig is depreciated straight-line over 10 years. What is the total charge to profit or loss for 20X6 for the rig and its removal?",
+      options: ["$2,400,000", "$2,000,000", "$2,250,000", "$3,600,000"],
       answer: 0,
-      wrong: { 1: "This depreciates only the $30m and leaves out the unwinding of the discount.", 2: "This is the depreciation only; the unwinding of $296,320 is also a charge.", 3: "This depreciates the $30m and spreads the undiscounted $8m evenly over 10 years, ignoring present value." },
-      why: "Depreciation = $33,704,000 / 10 = $3,370,400. Unwinding = $3,704,000 x 8% = $296,320. Total = $3,666,720.",
+      wrong: { 1: "This depreciates only the $20m and leaves out both the capitalised removal cost and the unwinding of the discount.", 2: "This is the depreciation only; the unwinding of $150,000 is also a charge.", 3: "This charges the 6% unwinding on the whole cost of the rig instead of on the provision." },
+      why: "Cost = $20m + $2.5m = $22.5m; depreciation = $2,250,000. Unwinding = $2,500,000 x 6% = $150,000, a finance cost. Total = $2,400,000.",
       rev: []
     },
     {
@@ -1267,7 +1267,7 @@
     },
     {
       id: "b7f-03", o: "b7f", type: "num", marks: 2, diff: 2,
-      stem: "Ravel Co's draft profit for the year ended 31 March 20X7 is $2,400,000; the statements are authorised on 20 June. In May a customer that owed $60,000 at 31 March went into liquidation, with nothing to be paid. In April inventory that cost $90,000 was sold for $70,000. In May a fire destroyed a warehouse with a carrying amount of $300,000. What is the adjusted profit? Give your answer to the nearest $.",
+      stem: "Ravel Co's draft profit for the year ended 31 March 20X7 is $2,400,000; the statements are authorised on 20 June. In May a customer that owed $60,000 at 31 March went into liquidation, with nothing to be paid. In April inventory that cost $90,000 was sold for $70,000, with no selling costs. In May a fire destroyed a warehouse with a carrying amount of $300,000. What is the adjusted profit? Give your answer to the nearest $.",
       answer: { value: 2320000, dp: 0, unit: "$" },
       steps: [
         "The liquidation shows the debt was bad at 31 March: adjusting, deduct $60,000.",
@@ -1468,7 +1468,7 @@
         },
         {
           id: "mtq-b7-01-3", type: "num", marks: 2, diff: 2,
-          stem: "What warranty provision should Brantwood make at 31 December 20X5 for the toasters sold in 20X5 (3)? Give your answer to the nearest $.",
+          stem: "What provision should Brantwood make at 31 December 20X5 for repairs and replacements under the one-year warranty on the toasters sold in 20X5 (3)? Leave out the free repairs after the warranty ends (5). Give your answer to the nearest $.",
           answer: { value: 38000, dp: 0, unit: "$" },
           steps: [
             "Repairs = 20,000 x 4% x $25 = $20,000.",
@@ -1558,11 +1558,11 @@
         },
         {
           id: "mtq-b7-02-5", type: "mc", marks: 2, diff: 3,
-          stem: "Laxton's draft profit is $4,500,000, before any depreciation of the plant and before matters (1), (3), (4) and (5). What is profit after accounting correctly for the decommissioning (depreciation and unwinding) and events (3) to (5)?",
-          options: ["$2,566,250", "$2,362,550", "$1,962,550", "$2,432,550"],
-          answer: 1,
-          wrong: { 0: "This leaves out the unwinding of $203,700, a finance cost.", 2: "This also deducts the $400,000 dividend, which is not an expense and is declared after the year end.", 3: "This leaves out the write-off of the $70,000 receivable." },
-          why: "$4,500,000 - depreciation $1,863,750 - unwinding $203,700 - bad debt $70,000 = $2,362,550.",
+          stem: "Laxton's draft profit of $4,500,000 already includes correct charges for the plant and for matters (1) to (5). Before the statements are authorised Laxton also learns that: inventory that cost $150,000 at 31 March 20X9 was sold in May 20X9 for $118,000, with selling costs of $8,000; a court case running at 31 March, provided at $90,000, was settled in May for $125,000; and in June a fire destroyed goods bought in April 20X9 for $60,000. What is the profit after accounting correctly for these three matters?",
+          options: ["$4,425,000", "$4,365,000", "$4,433,000", "$4,460,000"],
+          answer: 0,
+          wrong: { 1: "This also deducts the fire loss, a non-adjusting event on goods bought after the year end.", 2: "This ignores the selling costs, which reduce net realisable value.", 3: "This leaves out the extra $35,000 for the court case, which confirms an obligation at the year end." },
+          why: "Inventory: NRV $118,000 - $8,000 = $110,000, write down $40,000. Court case: adjusting, increase the provision by $35,000. Fire: non-adjusting. Profit = $4,500,000 - $40,000 - $35,000 = $4,425,000.",
           rev: []
         }
       ],

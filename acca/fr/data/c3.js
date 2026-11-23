@@ -380,12 +380,12 @@
       rows: [
         "One company carries its property at fair value, the other at cost",
         "Both companies prepare their statements under IFRS",
-        "One company leases most of its stores, the other owns them",
+        "One company publishes gearing as debt to equity, the other as debt to debt plus equity",
         "Both companies have a 31 March year end"
       ],
       cols: ["Yes", "No"],
       answer: [0, 1, 0, 1],
-      why: "Valuation policy changes capital employed and depreciation, and owning versus leasing changes the asset base and the costs. Common standards and a common year end help comparability.",
+      why: "Valuation policy changes capital employed and depreciation, and a ratio worked out on two different formulas cannot be compared as it stands. Common standards and a common year end help comparability.",
       rev: []
     },
     // c3b: changes in and differences between accounting policies
@@ -937,7 +937,7 @@
         head: ["Item", "Brayford Co", "Cranwell Co"],
         rows: [
           ["Revenue", "24,000", "22,000"],
-          ["Operating profit", "3,600", "3,520"],
+          ["Operating profit", "3,700", "3,520"],
           ["Capital employed (equity plus long-term debt)", "30,000", "22,000"],
           ["Long-term debt", "9,000", "8,800"],
           ["Equity", "21,000", "13,200"],
@@ -948,13 +948,13 @@
         {
           id: "mtq-c3-01-1", type: "num", marks: 2, diff: 2,
           stem: "What would Brayford's return on capital employed be under the cost model? Give your answer as a percentage to one decimal place.",
-          answer: { value: 16.0, dp: 1, unit: "%" },
+          answer: { value: 16.5, dp: 1, unit: "%" },
           steps: [
-            "Operating profit at cost = 3,600 + 300 = 3,900.",
+            "Operating profit at cost = 3,700 + 300 = 4,000.",
             "Capital employed at cost = 30,000 - 5,700 = 24,300.",
-            "ROCE = 3,900 / 24,300 x 100 = 16.05%, or 16.0% to one decimal place."
+            "ROCE = 4,000 / 24,300 x 100 = 16.46%, or 16.5% to one decimal place."
           ],
-          why: "Reported ROCE is 12.0%; on Cranwell's cost basis it is 16.0%, the same as Cranwell's 3,520 / 22,000. The policy, not performance, made the gap.",
+          why: "Reported ROCE is 3,700 / 30,000 = 12.3%; on Cranwell's cost basis it is 16.5%, close to Cranwell's 3,520 / 22,000 = 16.0%. The policy, not performance, made most of the gap.",
           rev: []
         },
         {
@@ -984,12 +984,12 @@
             "Brayford turns much less of its operating profit into cash than Cranwell does",
             "Brayford is clearly the less efficient company, as its reported ROCE is lower",
             "Cranwell's 20% rise in profit gave its shareholders no growth in earnings per share",
-            "Brayford's gearing is lower than Cranwell's only because of its revaluation",
+            "Brayford's revaluation raised its operating profit for the year",
             "The two companies' ratios can be compared as reported, since both follow IFRS"
           ],
           answer: [0, 2],
-          wrong: { 1: "On the same cost basis the two ROCEs are almost equal; the reported gap comes from the revaluation.", 3: "On the cost basis Brayford's gearing, 58.8%, is still below Cranwell's 66.7% (8,800 / 13,200), so the revaluation is not the only reason.", 4: "IFRS allows both models, so the reported ratios are not like for like." },
-          why: "Cash generated from operations is 2,100 / 3,600 = 58% of Brayford's operating profit against 3,700 / 3,520 = 105% for Cranwell. Cranwell's EPS stayed at 20.0c as shares rose with profit.",
+          wrong: { 1: "Brayford's revaluation raised its capital employed and its depreciation while Cranwell uses cost, so the reported ROCEs are not on the same basis and cannot show which is more efficient.", 3: "The surplus went to equity, not profit; the $300,000 of extra depreciation lowered Brayford's operating profit.", 4: "IFRS allows both models, so the reported ratios are not like for like." },
+          why: "Cash generated from operations is 2,100 / 3,700 = 57% of Brayford's operating profit against 3,700 / 3,520 = 105% for Cranwell. Cranwell's EPS stayed at 20.0c as shares rose with profit.",
           rev: []
         },
         {
