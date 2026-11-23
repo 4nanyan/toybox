@@ -215,8 +215,8 @@
       }
     },
     b10e: {
-      cap: "Bill-and-hold, consignment",
-      tldr: "Bill-and-hold is a sale once the customer controls goods the seller still holds; on consignment the seller keeps control until the dealer sells.",
+      cap: "Bill-and-hold",
+      tldr: "Bill-and-hold is a sale once the customer controls goods the seller holds; a consignor keeps control until the dealer sells.",
       icon: "lock",
       points: [
         { h: "Bill-and-hold", t: "The entity bills the customer but keeps the goods. Revenue is recognised only when the **customer has obtained control**, though the goods are not yet delivered." },
@@ -409,9 +409,9 @@
     {
       id: "b10a-08", o: "b10a", type: "mc", marks: 2, diff: 1,
       stem: "Selby Retail Co sells goods for $1,200 including sales tax of $200, which it passes to the tax authority. What is the transaction price?",
-      options: ["$1,200", "$1,400", "$200", "$1,000"],
-      answer: 3,
-      wrong: { 0: "This includes the sales tax, which is collected on behalf of a third party.", 1: "This adds the tax again, counting it twice.", 2: "This is the tax, which is not Selby's revenue at all." },
+      options: ["$1,000", "$1,400", "$200", "$1,200"],
+      answer: 0,
+      wrong: { 1: "This adds the tax again, counting it twice.", 2: "This is the tax, which is not Selby's revenue at all.", 3: "This includes the sales tax, which is collected on behalf of a third party." },
       why: "The transaction price excludes amounts collected on behalf of third parties, such as sales tax.",
       rev: []
     },
@@ -818,9 +818,9 @@
     {
       id: "b10c-11", o: "b10c", type: "mc", marks: 2, diff: 2,
       stem: "Nibthwaite Co won a contract. It paid a $20,000 commission on signing, $8,000 of bid legal fees payable win or lose, $50,000 of recoverable set-up costs that create resources for the future service, and $6,000 of general administration. What is the total contract cost asset before amortisation?",
-      options: ["$78,000", "$84,000", "$50,000", "$70,000"],
-      answer: 3,
-      wrong: { 0: "This includes the legal fees, which arise win or lose and are expensed.", 1: "This includes every cost, though legal fees and general administration are expensed.", 2: "This leaves out the commission, which is an incremental cost of obtaining the contract." },
+      options: ["$70,000", "$84,000", "$50,000", "$78,000"],
+      answer: 0,
+      wrong: { 1: "This includes every cost, though legal fees and general administration are expensed.", 2: "This leaves out the commission, which is an incremental cost of obtaining the contract.", 3: "This includes the legal fees, which arise win or lose and are expensed." },
       why: "Asset = commission $20,000 (incremental cost of obtaining) + set-up $50,000 (cost to fulfil) = $70,000. Bid fees and administration are expensed.",
       rev: []
     },
@@ -1009,9 +1009,9 @@
     {
       id: "b10d-12", o: "b10d", type: "mc", marks: 2, diff: 3,
       stem: "On 1 January 20X5 Yanwath Distillers Co sold maturing spirits to a bank for $5,000,000 and must buy them back on 31 December 20X7 for $6,655,000, an interest rate of 10% a year. What finance cost is charged in 20X6?",
-      options: ["$500,000", "$551,667", "$605,000", "$550,000"],
-      answer: 3,
-      wrong: { 0: "This is the 20X5 finance cost; the liability has grown since.", 1: "This spreads the $1,655,000 straight-line, but interest compounds.", 2: "This is the 20X7 finance cost, on a liability of $6,050,000." },
+      options: ["$550,000", "$551,667", "$605,000", "$500,000"],
+      answer: 0,
+      wrong: { 1: "This spreads the $1,655,000 straight-line, but interest compounds.", 2: "This is the 20X7 finance cost, on a liability of $6,050,000.", 3: "This is the 20X5 finance cost; the liability has grown since." },
       why: "The liability is $5,000,000 x 1.10 = $5,500,000 at the end of 20X5, so the 20X6 finance cost is 10% x $5,500,000 = $550,000.",
       rev: []
     },
@@ -1287,9 +1287,9 @@
     {
       id: "b10f-06", o: "b10f", type: "mc", marks: 2, diff: 3,
       stem: "Patterdale Co's contract has a price of $6,000,000. In its first year costs to date are $2,100,000 and further costs are estimated at $4,900,000; progress is measured by costs. What cost of sales is shown for the year?",
-      options: ["$2,100,000", "$1,800,000", "$7,000,000", "$2,800,000"],
-      answer: 3,
-      wrong: { 0: "This matches costs with progress but leaves out the 70% of the loss still to come.", 1: "This sets cost of sales equal to revenue, recognising no loss.", 2: "This charges every cost of the contract, past and future." },
+      options: ["$2,800,000", "$1,800,000", "$7,000,000", "$2,100,000"],
+      answer: 0,
+      wrong: { 1: "This sets cost of sales equal to revenue, recognising no loss.", 2: "This charges every cost of the contract, past and future.", 3: "This matches costs with progress but leaves out the 70% of the loss still to come." },
       why: "Revenue = 30% x $6,000,000 = $1,800,000. The whole expected loss of $1,000,000 is recognised now, so cost of sales = $1,800,000 + $1,000,000 = $2,800,000.",
       rev: []
     },

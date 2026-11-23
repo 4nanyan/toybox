@@ -63,7 +63,7 @@
         "To earn the highest possible surplus each year",
         "To pursue its charitable purposes with the funds it receives",
         "To pay a return to the people who give it money",
-        "To grow its reserves as fast as possible"
+        "To build up its reserves as fast as it possibly can each year"
       ],
       answer: 1,
       wrong: { 0: "A surplus is a means, not the aim; a large one may mean funds are not being used.", 2: "Donors do not receive a return; there are no owners to pay.", 3: "Reserves should be enough to keep going, not grown for their own sake." },
@@ -92,7 +92,7 @@
         "The library has no assets",
         "The library's statements are not audited",
         "The library does not aim to earn a return for owners",
-        "The library has no costs that can be measured"
+        "The library has no costs that can be measured in money"
       ],
       answer: 2,
       wrong: { 0: "A library has buildings, books and equipment.", 1: "Public bodies are normally audited; that is not the reason.", 3: "A library's costs can be measured and are central to judging it." },
@@ -102,9 +102,9 @@
     {
       id: "c4a-04", o: "c4a", type: "mc", marks: 2, diff: 1,
       stem: "In judging value for money, ________ means achieving the body's aims, such as better health or higher exam results. Which word correctly completes this sentence?",
-      options: ["economy", "efficiency", "equity", "effectiveness"],
+      options: ["economy", "efficiency", "accountability", "effectiveness"],
       answer: 3,
-      wrong: { 0: "Economy is about buying inputs at the lowest cost for the quality needed.", 1: "Efficiency relates outputs to inputs, such as cost per pupil.", 2: "Equity, fairness of access, is not one of the three Es of value for money." },
+      wrong: { 0: "Economy is about buying inputs at the lowest cost for the quality needed.", 1: "Efficiency relates outputs to inputs, such as cost per pupil.", 2: "Accountability, answering for the use of funds, matters but is not one of the three Es of value for money." },
       why: "Effectiveness asks whether outputs achieve the intended outcomes; economy and efficiency look at cost and productivity.",
       rev: []
     },
@@ -138,12 +138,12 @@
       stem: "Hope Rivers, a charity, reports a surplus equal to 40% of its income for the third year running, and its reserves now cover five years of spending. How might a donor read this?",
       options: [
         "The charity is performing well, as it is highly profitable",
-        "The charity should pay part of the surplus to its donors",
         "The charity may not be spending its funds on its purpose",
+        "The charity should pay part of the surplus to its donors",
         "The charity is at risk of failing for lack of funds"
       ],
-      answer: 2,
-      wrong: { 0: "Profit is not a charity's aim; a large surplus is not a sign of success in itself.", 1: "A charity does not return surpluses to donors.", 3: "Five years of reserves is the opposite of a funding risk." },
+      answer: 1,
+      wrong: { 0: "Profit is not a charity's aim; a large surplus is not a sign of success in itself.", 2: "A charity does not return surpluses to donors.", 3: "Five years of reserves is the opposite of a funding risk." },
       why: "Donors give so that money is spent on the cause. Large, repeated surpluses and high reserves suggest funds are being held, not used.",
       rev: []
     },
@@ -153,7 +153,7 @@
       options: [
         "Restricted funds can be used only for the purpose the givers stated",
         "Restricted funds must be returned to donors at the year end",
-        "Restricted funds are not shown in the financial statements",
+        "Restricted funds are left out of the financial statements until they are spent",
         "Restricted funds may be spent only after ten years"
       ],
       answer: 0,
@@ -174,7 +174,7 @@
       id: "c4a-10", o: "c4a", type: "mc", marks: 2, diff: 2,
       stem: "A city council's leisure department spent 12% less than its budget this year. Which further information is most needed before praising it?",
       options: [
-        "Whether its services kept their level and quality",
+        "Whether service levels held up",
         "Its return on capital employed",
         "Its earnings per share for the year",
         "Whether its assets were revalued"
@@ -201,11 +201,11 @@
       options: [
         "The share of its spending that goes on charitable activities",
         "The cost of each service it provides, such as per meal",
-        "Its price/earnings ratio",
-        "Its spending against the budget its trustees set"
+        "Its spending against the budget its trustees set",
+        "Its price/earnings ratio"
       ],
-      answer: 2,
-      wrong: { 0: "This shows how much of the money reaches the cause.", 1: "Cost per output measures efficiency.", 3: "Results against budget show control of funds." },
+      answer: 3,
+      wrong: { 0: "This shows how much of the money reaches the cause.", 1: "Cost per output measures efficiency.", 2: "Results against budget show control of funds." },
       why: "A charity has no shares or market price, so a price/earnings ratio cannot be calculated and would mean nothing.",
       rev: []
     },

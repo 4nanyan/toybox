@@ -10,7 +10,7 @@
         { h: "Match it to costs", t: "A grant goes to profit or loss on a **systematic basis** over the periods in which the costs it pays for are recognised. It is never credited straight to equity." },
         { h: "Grants for assets", t: "A grant towards a depreciable asset is either shown as **deferred income** and released over the asset's life, or **deducted from the asset's cost**, so that depreciation is lower. The profit effect is the same." },
         { h: "Current and non-current", t: "Under the deferred income method, the amount to be released in the next 12 months is a **current liability**; the rest of the balance is non-current." },
-        { h: "Grants for income", t: "A grant towards costs such as wages or training is recognised as those costs are incurred: shown as other income or **deducted from the related expense**." },
+        { h: "Grants for income", t: "A grant towards costs such as wages or training is recognised as those costs are incurred: shown as income in profit or loss or **deducted from the related expense**." },
         { h: "Costs already incurred", t: "A grant that compensates for costs or losses already incurred, with no future costs attached, is recognised in profit or loss **when it becomes receivable**." },
         { h: "Repaying a grant", t: "Income grant: set the repayment against any unreleased deferred income, and expense the rest at once. Asset grant: reduce deferred income or add to the asset's cost, and expense at once the **catch-up** depreciation or release." },
         { h: "Other forms", t: "A non-monetary grant, such as land, is measured at **fair value** or at a nominal amount. A forgivable loan is a grant once forgiveness is reasonably assured. Help that cannot be valued, such as free advice, is only disclosed." }
@@ -178,7 +178,7 @@
       ],
       answer: [0, 2],
       wrong: { 1: "IAS 20 never allows a grant to be credited directly to equity.", 3: "An asset grant is matched with the asset's depreciation over its life, not taken at once.", 4: "A revaluation surplus is for revaluation gains, not grants; grants go through profit or loss." },
-      why: "Asset grants are deferred income or deducted from cost; income grants are other income or deducted from the related expense. All pass through profit or loss over time.",
+      why: "Asset grants are deferred income or deducted from cost; income grants are shown as income or deducted from the related expense. All pass through profit or loss over time.",
       rev: []
     },
     {
@@ -229,11 +229,11 @@
       options: [
         "Deducting a grant for a machine from the machine's cost",
         "Showing a grant for a machine as deferred income",
-        "Showing a grant towards training costs as other income",
+        "Showing a grant towards training costs as income in profit or loss",
         "Crediting a grant for a machine directly to equity"
       ],
       answer: 3,
-      wrong: { 0: "This is the deduction method, one of the two IAS 20 allows for asset grants.", 1: "This is the deferred income method, the other allowed method for asset grants.", 2: "A grant related to income may be shown as other income or netted against the related expense." },
+      wrong: { 0: "This is the deduction method, one of the two IAS 20 allows for asset grants.", 1: "This is the deferred income method, the other allowed method for asset grants.", 2: "A grant related to income may be shown as income or netted against the related expense." },
       why: "IAS 20 requires grants to pass through profit or loss on a systematic basis; crediting a grant directly to equity is not allowed.",
       rev: []
     },
