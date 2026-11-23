@@ -1201,7 +1201,7 @@
         "Set and apply a policy on which services the auditor may provide"
       ],
       answer: 3,
-      wrong: { 0: "The committee should judge threats, not simply approve.", 1: "The committee sets policy within the law and ethics rules; it does not make law.", 2: "The firm assesses its own threats, but the committee oversees the policy." },
+      wrong: { 0: "The committee should judge threats, not simply approve.", 1: "A blanket ban goes beyond what is needed; the committee judges each service against the threats it creates.", 2: "The firm assesses its own threats, but the committee oversees the policy." },
       why: "The committee develops and applies a policy on non-audit services by the auditor, considering threats to independence and objectivity.",
       rev: []
     },
