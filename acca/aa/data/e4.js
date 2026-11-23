@@ -226,9 +226,9 @@
     {
       id: "e4a-03", o: "e4a", type: "mc", marks: 2, diff: 2,
       stem: "At the final review of Brayford Co, analytical procedures reveal a risk of material misstatement in payroll that was not identified at planning. What must the auditor do?",
-      options: ["Note it for next year's audit", "Revise the risk assessment and perform further procedures", "Sign the report, as payroll was already tested", "Ask management to sign a representation instead"],
-      answer: 1,
-      wrong: { 0: "A risk found now affects this year's opinion and must be dealt with now.", 2: "Earlier testing did not address the newly found risk.", 3: "A representation cannot replace the evidence needed." },
+      options: ["Revise the risk assessment and do more work", "Note it for next year's audit", "Sign the report, as payroll was already tested", "Ask management to sign a written representation on payroll instead"],
+      answer: 0,
+      wrong: { 1: "A risk found now affects this year's opinion and must be dealt with now.", 2: "Earlier testing did not address the newly found risk.", 3: "A representation cannot replace the evidence needed." },
       why: "ISA 520 says that if final analytical procedures identify a previously unrecognised risk, the auditor revises the risk assessment and modifies the planned procedures.",
       rev: []
     },
@@ -244,9 +244,9 @@
     {
       id: "e4a-05", o: "e4a", type: "mc", marks: 2, diff: 3,
       stem: "At the final review, the auditor of Cotterill Co concludes that evidence on a material inventory balance is not sufficient, and no further evidence can be obtained. The possible effect is not pervasive. What opinion follows?",
-      options: ["Unmodified", "Adverse", "Qualified, for an inability to obtain evidence", "Disclaimer of opinion"],
-      answer: 2,
-      wrong: { 0: "Without sufficient evidence on a material item, an unmodified opinion is not possible.", 1: "Adverse is for misstatement found, not missing evidence.", 3: "A disclaimer is for possible effects that are pervasive." },
+      options: ["Unmodified", "Adverse", "Disclaimer of opinion", "Qualified"],
+      answer: 3,
+      wrong: { 0: "Without sufficient evidence on a material item, an unmodified opinion is not possible.", 1: "Adverse is for misstatement found, not missing evidence.", 2: "A disclaimer is for possible effects that are pervasive." },
       why: "If sufficient appropriate evidence cannot be obtained, the opinion is modified. Material but not pervasive possible effects lead to a qualified opinion.",
       rev: []
     },
@@ -280,9 +280,9 @@
     {
       id: "e4a-09", o: "e4a", type: "mc", marks: 2, diff: 2,
       stem: "Gross margin at Pendlebury Co rose from 22% to 31% this year, while the business and its prices stayed much the same. Why does this matter at the final review?",
-      options: ["It shows the business is doing well", "It is a change the auditor did not expect, which may point to misstatement", "It means materiality must be halved", "It proves inventory has been counted correctly"],
-      answer: 1,
-      wrong: { 0: "An unexplained jump is a warning sign, not proof of good performance.", 2: "Materiality is not set by changes in margin.", 3: "A margin rise may point to overstated inventory, the opposite of proof." },
+      options: ["It shows the business is doing well", "It means materiality must be halved", "It proves inventory has been counted correctly at the year end", "It is unexpected and may point to misstatement"],
+      answer: 3,
+      wrong: { 0: "An unexplained jump is a warning sign, not proof of good performance.", 1: "Materiality is not set by changes in margin.", 2: "A margin rise may point to overstated inventory, the opposite of proof." },
       why: "Final analytical review looks for changes that do not fit the auditor's understanding. An unexplained margin rise may mean overstated inventory or understated costs.",
       rev: []
     },
@@ -307,18 +307,18 @@
     {
       id: "e4a-12", o: "e4a", type: "mc", marks: 2, diff: 1,
       stem: "The overall review is carried out ________.\nWhich words correctly complete this sentence?",
-      options: ["at the end of the audit, before the report is signed", "before the engagement is accepted", "after the report has been issued", "only if the client asks for it"],
-      answer: 0,
-      wrong: { 1: "Acceptance comes long before any evidence exists.", 2: "After the report it is too late to affect the opinion.", 3: "It is a requirement of the ISAs, not a client option." },
+      options: ["before the engagement is accepted", "at the end of the audit, before the report is signed", "after the report has been issued", "only if the client asks for it"],
+      answer: 1,
+      wrong: { 0: "Acceptance comes long before any evidence exists.", 2: "After the report it is too late to affect the opinion.", 3: "It is a requirement of the ISAs, not a client option." },
       why: "The overall review is a completion procedure, performed once fieldwork is done and before the auditor's report is signed.",
       rev: []
     },
     {
       id: "e4a-13", o: "e4a", type: "mc", marks: 2, diff: 3,
       stem: "Errors found in a sample of purchases at Wetherall Co suggest a control failed for six months. What should the overall review consider?",
-      options: ["Nothing, if the sample errors were corrected", "Whether more misstatements may exist, so the evidence may not be sufficient", "Only the errors in the sample", "Whether to lower the audit fee"],
-      answer: 1,
-      wrong: { 0: "Correcting the sample errors does not deal with others that may exist.", 2: "A control failure suggests errors beyond the sample.", 3: "The fee is irrelevant to the evidence." },
+      options: ["Whether other misstatements may exist", "Nothing more, provided the sample errors have been corrected", "Only the errors in the sample", "Whether to lower the audit fee"],
+      answer: 0,
+      wrong: { 1: "Correcting the sample errors does not deal with others that may exist.", 2: "A control failure suggests errors beyond the sample.", 3: "The fee is irrelevant to the evidence." },
       why: "Misstatements that point to a control failure may mean others remain undetected; the auditor considers whether more evidence is needed.",
       rev: []
     },
@@ -334,9 +334,484 @@
     {
       id: "e4a-15", o: "e4a", type: "mc", marks: 2, diff: 2,
       stem: "Which of the following BEST describes how the overall review reduces audit risk?",
-      options: ["It makes the client's controls stronger", "It lowers inherent risk", "It may catch misstatements or gaps in evidence missed in detailed testing", "It removes the need for materiality"],
+      options: ["It makes the client's internal controls stronger for the future", "It lowers inherent risk", "It may catch misstatements missed earlier", "It removes the need for materiality"],
       answer: 2,
       wrong: { 0: "Controls are the client's; the review does not change them.", 1: "Inherent risk belongs to the client's business and is not lowered by audit work.", 3: "Materiality is still needed to judge the findings." },
       why: "The review is a final check that lowers detection risk: it may reveal misstatements or gaps that detailed work did not, before the opinion is given.",
       rev: []
     },
+    // e4b: final review procedures
+    {
+      id: "e4b-01", o: "e4b", type: "mr", marks: 2, diff: 1,
+      stem: "Which TWO of the following are procedures in the final review of the financial statements?",
+      options: ["Completing a disclosure checklist", "Reading the other information in the annual report", "Attending the year end inventory count", "Sending confirmation requests to receivables", "Documenting the understanding of the entity's controls"],
+      answer: [0, 1],
+      wrong: { 2: "The count is fieldwork done at the year end, not a final review step.", 3: "Confirmations are substantive fieldwork.", 4: "Documenting controls is done at planning." },
+      why: "At completion the auditor checks disclosures, often with a checklist, and reads the other information for material inconsistencies.",
+      rev: []
+    },
+    {
+      id: "e4b-02", o: "e4b", type: "mc", marks: 2, diff: 2,
+      stem: "The chair's statement in Fallodon Co's annual report says profit doubled; the audited statements show a 10% rise. Management refuses to correct the chair's statement. What is the effect on the auditor's report?",
+      options: ["The Other Information section describes it", "A qualified opinion on the financial statements", "An adverse opinion", "No effect, as the chair's statement is not audited at all"],
+      answer: 0,
+      wrong: { 1: "The financial statements are correct, so the opinion is not modified.", 2: "There is no misstatement in the statements themselves.", 3: "The auditor must report a material misstatement of the other information." },
+      why: "Under ISA 720, an uncorrected material misstatement of the other information is described in the Other Information section; the opinion on the financial statements is unaffected.",
+      rev: []
+    },
+    {
+      id: "e4b-03", o: "e4b", type: "mc", marks: 2, diff: 2,
+      stem: "When must the engagement quality review for the audit of Haddington plc, a listed company, be completed?",
+      options: ["Within 60 days after the report", "Before the auditor's report is dated", "At the next year's planning meeting", "Only if the partner requests it"],
+      answer: 1,
+      wrong: { 0: "Sixty days is the file assembly period, not the quality review deadline.", 2: "The review must affect this year's report, so it comes first.", 3: "It is required for listed entity audits, not optional." },
+      why: "An engagement quality review is required for listed entities and must be completed before the auditor's report is dated.",
+      rev: []
+    },
+    {
+      id: "e4b-04", o: "e4b", type: "match", marks: 2, diff: 2,
+      stem: "Match each final review procedure to what it is mainly for.",
+      rows: ["Final analytical review", "Reading the other information", "Disclosure checklist"],
+      cols: ["Statements fit the auditor's understanding", "Material inconsistencies in the annual report", "Required disclosures included"],
+      answer: [0, 1, 2],
+      why: "Analytics test whether figures make sense; reading the other information finds inconsistencies with the statements; the checklist confirms required disclosures.",
+      rev: []
+    },
+    {
+      id: "e4b-05", o: "e4b", type: "mc", marks: 2, diff: 1,
+      stem: "At the final review, the auditor checks that accounting policies have been ________.\nWhich words correctly complete this sentence?",
+      options: ["chosen to maximise profit", "agreed with the tax authority", "applied consistently and properly disclosed", "copied from a competitor"],
+      answer: 2,
+      wrong: { 0: "Policies should be appropriate under the framework, not chosen to inflate profit.", 1: "The tax authority does not approve accounting policies.", 3: "Policies must suit the entity, not be copied." },
+      why: "The auditor checks that policies are appropriate under the framework, applied consistently and adequately disclosed.",
+      rev: []
+    },
+    {
+      id: "e4b-06", o: "e4b", type: "mc", marks: 2, diff: 2,
+      stem: "Consider these statements about the final review.\n1. The subsequent events review is brought up to the date of the auditor's report.\n2. The auditor checks that agreed audit adjustments have been made in the final statements.\nWhich of the statements is/are correct?",
+      options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      answer: 2,
+      wrong: { 0: "Statement 2 is also correct: adjustments must be put through.", 1: "Statement 1 is also correct: events up to the report date are covered.", 3: "Both are final review procedures." },
+      why: "The auditor covers events up to the report date and checks that the final statements include the adjustments agreed with management.",
+      rev: []
+    },
+    {
+      id: "e4b-07", o: "e4b", type: "mc", marks: 2, diff: 2,
+      stem: "Which of the following is a role of the other information in the annual report, as ISA 720 sees it?",
+      options: ["It is audited and given its own opinion", "It replaces the notes to the financial statements in the annual report", "It is prepared by the auditor", "The auditor reads it for material inconsistencies"],
+      answer: 3,
+      wrong: { 0: "The opinion does not cover the other information.", 1: "Notes are part of the financial statements; the other information is separate.", 2: "Management prepares the other information." },
+      why: "ISA 720 requires the auditor to read the other information and consider whether it is materially inconsistent with the statements or with knowledge from the audit.",
+      rev: []
+    },
+    {
+      id: "e4b-08", o: "e4b", type: "mr", marks: 2, diff: 2,
+      stem: "Which TWO checks would the auditor make on the final financial statements of Ainsty Co?",
+      options: ["They agree to the trial balance and audited figures", "They comply with the framework and law", "They match the budget prepared at the start of the year", "They show a higher profit than last year", "They have been approved by the bank"],
+      answer: [0, 1],
+      wrong: { 2: "Budgets are a basis for comparison, not a figure the statements must match.", 3: "Profit may rise or fall; the auditor checks fair presentation.", 4: "The bank does not approve the statements." },
+      why: "The auditor checks that final statements agree to the audited figures and records and comply with the framework and legal requirements.",
+      rev: []
+    },
+    {
+      id: "e4b-09", o: "e4b", type: "mc", marks: 2, diff: 2,
+      stem: "In what order are the working papers usually reviewed on an audit?",
+      options: ["Partner, then manager, then senior", "Client, then senior, then partner", "Senior, then manager, then engagement partner", "Only the partner reviews them"],
+      answer: 2,
+      wrong: { 0: "Review goes upward, from more junior to more senior.", 1: "The client does not review audit working papers.", 3: "The partner relies on earlier reviews by the senior and manager." },
+      why: "Work is reviewed by more experienced staff in turn: the senior reviews assistants, the manager reviews the file and the engagement partner gives final sign-off.",
+      rev: []
+    },
+    {
+      id: "e4b-10", o: "e4b", type: "mc", marks: 2, diff: 3,
+      stem: "The final analytical review of Mardon Co shows revenue up 3% but trade payables up 40%, with no change in supplier terms. Which of the following is the MOST likely concern?",
+      options: ["Payables may be misstated, or cash is short", "Revenue is understated", "Inventory is understated", "The ratios prove that the statements are correct and complete"],
+      answer: 0,
+      wrong: { 1: "The analytics do not point to understated revenue.", 2: "Higher payables would more likely link to more inventory, not less.", 3: "Analytics flag unexpected relationships; they prove nothing." },
+      why: "Payables rising far faster than activity, with unchanged terms, may mean misstatement or slower payment from cash strain, both of which need further work.",
+      rev: []
+    },
+    {
+      id: "e4b-11", o: "e4b", type: "mc", marks: 2, diff: 2,
+      stem: "Which of the following procedures is NOT part of the final review?",
+      options: ["Evaluating uncorrected misstatements", "Obtaining written representations", "Completing the going concern assessment", "Agreeing the audit strategy with the team"],
+      answer: 3,
+      wrong: { 0: "This is a completion procedure under ISA 450.", 1: "This is a completion procedure under ISA 580.", 2: "Going concern is concluded at completion." },
+      why: "The audit strategy is set and communicated at planning; the other three are completion procedures.",
+      rev: []
+    },
+    {
+      id: "e4b-12", o: "e4b", type: "match", marks: 2, diff: 2,
+      stem: "Are the following statements about reviews at the end of the audit true or false?",
+      rows: ["The engagement partner must review the file before dating the report", "An engagement quality reviewer is a member of the audit team", "Review notes must be cleared before the report is signed", "The client's finance director reviews the audit file"],
+      cols: ["True", "False"],
+      answer: [0, 1, 0, 1],
+      why: "The partner must be satisfied before dating the report, and review points must be resolved. The quality reviewer is independent of the team, and the client never reviews the auditor's file.",
+      rev: []
+    },
+    {
+      id: "e4b-13", o: "e4b", type: "mc", marks: 2, diff: 1,
+      stem: "The auditor uses a ________ to confirm the financial statements include every disclosure the framework and law require.\nWhich words correctly complete this sentence?",
+      options: ["sampling plan", "disclosure checklist", "bank confirmation", "engagement letter"],
+      answer: 1,
+      wrong: { 0: "A sampling plan selects items to test, not disclosures.", 2: "A bank confirmation gives evidence on bank balances.", 3: "The engagement letter sets the terms of the audit." },
+      why: "A disclosure checklist lists the required disclosures, helping the auditor confirm none is missing.",
+      rev: []
+    },
+    {
+      id: "e4b-14", o: "e4b", type: "mc", marks: 2, diff: 3,
+      stem: "At the final review of Stainmore Co the partner notices that a $2m legal claim mentioned in the board minutes is not disclosed in the notes. What should happen next?",
+      options: ["Sign the report, as the board minutes are not part of the statements at all", "Ask the client to remove it from the minutes", "Add it to the auditor's report as a key audit matter only", "Investigate the claim and require provision or disclosure"],
+      answer: 3,
+      wrong: { 0: "A material undisclosed claim may misstate the statements.", 1: "Altering minutes would be improper.", 2: "A key audit matter cannot replace a required disclosure." },
+      why: "The final review checks that disclosures are complete; an unexplained claim needs evidence on its likely outcome and then a provision or disclosure.",
+      rev: []
+    },
+    {
+      id: "e4b-15", o: "e4b", type: "mc", marks: 2, diff: 2,
+      stem: "Why does the auditor read the minutes of board meetings held after the year end as part of completing the audit?",
+      options: ["To check directors' attendance", "To find later events needing adjustment or disclosure", "To approve the directors' pay", "To test the payroll system and the directors' pay controls"],
+      answer: 1,
+      wrong: { 0: "Attendance is not the purpose.", 2: "The auditor does not approve directors' pay.", 3: "Minutes do not test payroll controls." },
+      why: "Minutes may reveal subsequent events, such as a lost customer or a claim, that must be adjusted for or disclosed before the report is signed.",
+      rev: []
+    },
+    // e4c: why uncorrected misstatements matter
+    {
+      id: "e4c-01", o: "e4c", type: "match", marks: 2, diff: 2,
+      stem: "Classify each misstatement found at Hebburn Co.",
+      rows: ["A purchase invoice of $8,000 was posted twice", "The auditor considers the inventory obsolescence allowance $50,000 too low", "Errors of $3,000 in a sample of 5% of expenses suggest $60,000 across the population"],
+      cols: ["Factual", "Judgemental", "Projected"],
+      answer: [0, 1, 2],
+      why: "A duplicate posting is beyond doubt, so factual. A disagreement over an allowance is judgemental. An error estimated from a sample is projected.",
+      rev: []
+    },
+    {
+      id: "e4c-02", o: "e4c", type: "mc", marks: 2, diff: 1,
+      stem: "Under ISA 450, which misstatements need NOT be accumulated by the auditor?",
+      options: ["Projected misstatements", "Misstatements below materiality", "Judgemental misstatements", "Clearly trivial misstatements"],
+      answer: 3,
+      wrong: { 0: "Projected misstatements are accumulated and evaluated.", 1: "Many misstatements below materiality can add up; they are accumulated.", 2: "Judgemental misstatements are accumulated too." },
+      why: "ISA 450 requires the auditor to accumulate all misstatements identified except those that are clearly trivial.",
+      rev: []
+    },
+    {
+      id: "e4c-03", o: "e4c", type: "mc", marks: 2, diff: 2,
+      stem: "Why must the auditor consider uncorrected misstatements in aggregate rather than only one by one?",
+      options: ["Each one must be reported separately to a regulator of auditors", "The total sets next year's fee", "Aggregation removes judgemental misstatements", "Small misstatements can add up to a material amount"],
+      answer: 3,
+      wrong: { 0: "Misstatements are not reported to regulators as a rule.", 1: "Fees do not depend on misstatements.", 2: "Judgemental misstatements are included in the aggregate." },
+      why: "Misstatements that are each immaterial may together make the statements materially misstated, so ISA 450 requires evaluation individually and in aggregate.",
+      rev: []
+    },
+    {
+      id: "e4c-04", o: "e4c", type: "mr", marks: 2, diff: 2,
+      stem: "Which TWO circumstances could make a small uncorrected misstatement material by its nature?",
+      options: ["It turns a reported profit into a loss", "It causes a breach of a loan covenant", "It is below the clearly trivial threshold and of no consequence", "It was found in a sample", "It relates to a routine expense account"],
+      answer: [0, 1],
+      wrong: { 2: "Clearly trivial items are by definition of no consequence.", 3: "How it was found does not make it material.", 4: "A routine account is not a qualitative reason for materiality." },
+      why: "Materiality has a qualitative side: changing profit into loss or causing a covenant breach could influence users even if the amount is small.",
+      rev: []
+    },
+    {
+      id: "e4c-05", o: "e4c", type: "mc", marks: 2, diff: 2,
+      stem: "Management of Ripponden Co refuses to correct misstatements the auditor has found. What must the auditor do under ISA 450?",
+      options: ["Correct them in the client's ledgers on management's behalf", "Ignore them if each is below materiality", "Understand management's reasons and take them into account", "Resign immediately"],
+      answer: 2,
+      wrong: { 0: "The auditor does not post the client's entries.", 1: "They must still be evaluated, alone and in aggregate.", 3: "Resignation is not the required first step." },
+      why: "ISA 450 requires the auditor to understand why management will not correct misstatements and to take that into account when evaluating whether the statements are materially misstated.",
+      rev: []
+    },
+    {
+      id: "e4c-06", o: "e4c", type: "mc", marks: 2, diff: 2,
+      stem: "The uncorrected misstatements at Darnall Co total close to materiality. What should the auditor consider?",
+      options: ["The risk that undetected errors push the total over", "Raising materiality so the total is safely below it", "Removing the smallest items from the list", "That no further action is ever needed while the total is below materiality"],
+      answer: 0,
+      wrong: { 1: "Materiality must not be raised just to avoid a problem.", 2: "Dropping items to stay under materiality is improper.", 3: "Approaching materiality is a warning that more work may be needed." },
+      why: "If the total approaches materiality, there may be more than an acceptably low risk that undetected misstatements push it over, so more procedures may be needed.",
+      rev: []
+    },
+    {
+      id: "e4c-07", o: "e4c", type: "mc", marks: 2, diff: 1,
+      stem: "A misstatement is a difference between a reported item and what the framework requires in its amount, classification, presentation or ________.\nWhich word correctly completes this sentence?",
+      options: ["disclosure", "audit fee", "tax charge", "budget"],
+      answer: 0,
+      wrong: { 1: "The fee is the auditor's, not an item in the definition.", 2: "The tax charge is an amount, not a separate category.", 3: "Budgets are not reported items." },
+      why: "ISA 450 defines a misstatement as a difference in the amount, classification, presentation or disclosure of an item from what the framework requires.",
+      rev: []
+    },
+    {
+      id: "e4c-08", o: "e4c", type: "mc", marks: 2, diff: 2,
+      stem: "Consider these statements.\n1. The auditor communicates uncorrected misstatements to those charged with governance.\n2. Uncorrected misstatements from prior periods are ignored in the current year.\nWhich of the statements is/are correct?",
+      options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      answer: 0,
+      wrong: { 1: "Statement 2 is wrong: prior period uncorrected misstatements are considered.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: ISA 450 requires the communication." },
+      why: "ISA 450 requires communication of uncorrected misstatements to those charged with governance and consideration of the effect of prior period ones on the current statements.",
+      rev: []
+    },
+    {
+      id: "e4c-09", o: "e4c", type: "mc", marks: 2, diff: 3,
+      stem: "A $12,000 misstatement at Elsdon Co arose because the finance director recorded a personal holiday as a business expense. Materiality is $150,000. How should the auditor view it?",
+      options: ["Ignore it, as it is far below materiality and has no effect on the opinion", "Weigh its nature: a possible fraud by a director", "Treat it as clearly trivial", "Correct it personally in the ledger"],
+      answer: 1,
+      wrong: { 0: "Size alone does not decide materiality where fraud by management is suspected.", 2: "A possible fraud by a director is not of clearly no consequence.", 3: "The auditor does not post entries for the client." },
+      why: "A misstatement from possible fraud by management is significant by nature: it raises questions about integrity and other evidence, whatever its size.",
+      rev: []
+    },
+    {
+      id: "e4c-10", o: "e4c", type: "match", marks: 2, diff: 2,
+      stem: "Are the following statements about uncorrected misstatements true or false?",
+      rows: ["Management is asked to correct all accumulated misstatements", "Materiality is reassessed before uncorrected misstatements are evaluated", "Only factual misstatements are reported to those charged with governance", "A misstatement may indicate a control failure and more errors"],
+      cols: ["True", "False"],
+      answer: [0, 0, 1, 0],
+      why: "ISA 450 asks for all accumulated misstatements to be corrected, reassesses materiality on actual figures, and treats errors as possible signs of more. All uncorrected misstatements, not only factual ones, are communicated.",
+      rev: []
+    },
+    {
+      id: "e4c-11", o: "e4c", type: "mc", marks: 2, diff: 2,
+      stem: "Why might the auditor still ask management to correct misstatements that are immaterial in total?",
+      options: ["Immaterial items always become material next year", "The auditor's fee depends on it", "The law forbids any uncorrected misstatement, however small it is", "It improves accuracy and stops errors building up"],
+      answer: 3,
+      wrong: { 0: "They may or may not; it is not automatic.", 1: "The fee does not depend on corrections.", 2: "No law requires statements free of every immaterial error." },
+      why: "ISA 450 asks for correction of all accumulated misstatements: correction improves accuracy and stops errors building up across periods.",
+      rev: []
+    },
+    {
+      id: "e4c-12", o: "e4c", type: "mc", marks: 2, diff: 2,
+      stem: "The auditor tested 20% of Kexby Co's sales invoices and found overstatements totalling $9,000. What is the projected misstatement for the whole population, assuming errors are spread evenly?",
+      options: ["$1,800", "$9,000", "$27,000", "$45,000"],
+      answer: 3,
+      wrong: { 0: "This takes 20% of the sample errors instead of scaling them up.", 1: "This is the error found in the sample only.", 2: "This scales up by three, not by five." },
+      why: "A 20% sample represents one fifth of the population, so the projected misstatement is 9,000 ÷ 20% = $45,000.",
+      rev: []
+    },
+    {
+      id: "e4c-13", o: "e4c", type: "mr", marks: 2, diff: 3,
+      stem: "Which TWO matters must the auditor document in relation to misstatements under ISA 450?",
+      options: ["The amount below which misstatements are clearly trivial", "Whether uncorrected misstatements are material, alone or in aggregate, and why", "The names of the client's staff who made each error", "The auditor's fee for the time spent on misstatements", "A copy of every corrected invoice"],
+      answer: [0, 1],
+      wrong: { 2: "Names of staff are not a documentation requirement.", 3: "Fees are not part of the audit evidence.", 4: "Copies of every invoice are not required." },
+      why: "ISA 450 requires documentation of the clearly trivial amount, all misstatements accumulated and whether corrected, and the conclusion on whether uncorrected ones are material, with the basis.",
+      rev: []
+    },
+    {
+      id: "e4c-14", o: "e4c", type: "mc", marks: 2, diff: 2,
+      stem: "Which of the following is a judgemental misstatement?",
+      options: ["A sales invoice omitted from the ledger", "An addition error in the payroll", "A depreciation charge based on an unrealistic life", "Errors projected over the population from a sample of receivables"],
+      answer: 2,
+      wrong: { 0: "An omitted invoice is a factual misstatement.", 1: "An arithmetic error is factual.", 3: "Errors projected from a sample are projected misstatements." },
+      why: "A judgemental misstatement arises when the auditor considers management's estimates or choice of policies unreasonable, such as an unrealistic useful life.",
+      rev: []
+    },
+    {
+      id: "e4c-15", o: "e4c", type: "mc", marks: 2, diff: 2,
+      stem: "Which of the following is the MAIN reason uncorrected misstatements matter to the auditor?",
+      options: ["They may make the statements materially misstated", "They increase the audit fee", "They must all be disclosed in the notes to the financial statements", "They are always caused by fraud"],
+      answer: 0,
+      wrong: { 1: "Fees are not the concern.", 2: "Uncorrected misstatements are not disclosed in the notes as such.", 3: "Most arise from error or disagreement, not fraud." },
+      why: "The opinion depends on whether the statements are free from material misstatement; uncorrected misstatements, alone or together, may mean they are not.",
+      rev: []
+    },
+    // e4d: evaluating uncorrected misstatements
+    {
+      id: "e4d-01", o: "e4d", type: "num", marks: 2, diff: 2,
+      stem: "Pendower Co's draft profit before tax is $3,200,000. Management will not correct the misstatements below. Calculate their total effect on profit before tax as a percentage of draft profit before tax. Give your answer to one decimal place.",
+      table: { caption: "Pendower Co: uncorrected misstatements", head: ["Misstatement", "$"], rows: [["Inventory overvalued", "110,000"], ["Accrual for electricity omitted", "75,000"], ["Projected overstatement of sales", "55,000"]] },
+      answer: { value: 7.5, dp: 1, unit: "%" },
+      steps: [
+        "Each item overstates profit: 110,000 + 75,000 + 55,000 = $240,000.",
+        "240,000 ÷ 3,200,000 x 100 = 7.5%."
+      ],
+      why: "All three overstate profit, so they add up. At 7.5% of profit before tax the total falls within the 5%-10% range, so the auditor must judge it, considering nature too.",
+      rev: []
+    },
+    {
+      id: "e4d-02", o: "e4d", type: "mc", marks: 2, diff: 1,
+      stem: "Halsted Co's profit before tax is $4.8m. Using the common guide of 5%-10% of profit before tax, what is the range for materiality?",
+      options: ["$24,000-$48,000", "$48,000-$96,000", "$240,000-$480,000", "$480,000-$960,000"],
+      answer: 2,
+      wrong: { 0: "This uses 0.5%-1%, the guide for revenue.", 1: "This uses 1%-2%, the guide for total assets.", 3: "This uses 10%-20%, double the guide." },
+      why: "5% of $4.8m is $240,000 and 10% is $480,000, so the guide gives a range of $240,000 to $480,000.",
+      rev: []
+    },
+    {
+      id: "e4d-03", o: "e4d", type: "mc", marks: 2, diff: 2,
+      stem: "Overall materiality for Cleator Co was set at $300,000. Uncorrected misstatements total $45,000, none is material by nature, and the risk of further undetected misstatement is low. What opinion should the auditor give?",
+      options: ["Qualified", "Adverse", "Disclaimer", "Unmodified"],
+      answer: 3,
+      wrong: { 0: "The total is well below materiality and harmless in nature.", 1: "Adverse needs material and pervasive misstatement.", 2: "There is no lack of evidence." },
+      why: "Uncorrected misstatements that are immaterial in total and in nature leave the statements free from material misstatement, so the opinion is unmodified.",
+      rev: []
+    },
+    {
+      id: "e4d-04", o: "e4d", type: "mc", marks: 2, diff: 2,
+      stem: "Draycote Co has profit before tax of $2.0m and total assets of $18m. Receivables include a $260,000 balance from a customer that went into liquidation before the year end, with nothing expected. Management will not write it off. Which is the BEST assessment?",
+      options: ["Immaterial: 1.4% of total assets", "Material: 13% of profit before tax", "Immaterial, as receivables are always estimates", "Pervasive, so an adverse opinion is required"],
+      answer: 1,
+      wrong: { 0: "At 13% of profit before tax it is material, whatever its share of assets.", 2: "A balance due from a customer in liquidation with nothing expected is a factual loss.", 3: "It is confined to receivables, so it is not pervasive." },
+      why: "260 ÷ 2,000 = 13% of profit before tax, above the 10% upper guide, so the misstatement is material; it affects only receivables.",
+      rev: []
+    },
+    {
+      id: "e4d-05", o: "e4d", type: "mc", marks: 2, diff: 2,
+      stem: "Continuing with Draycote Co, if management still refuses to write off the $260,000, what opinion will the auditor give?",
+      options: ["Qualified: except for the receivables", "Unmodified, with an emphasis of matter paragraph on the receivable", "Adverse", "Disclaimer"],
+      answer: 0,
+      wrong: { 1: "Emphasis of matter cannot deal with a misstatement.", 2: "The misstatement is material but not pervasive.", 3: "The auditor has the evidence; the problem is a misstatement." },
+      why: "A material misstatement confined to receivables is not pervasive, so the opinion is qualified 'except for', with a Basis for Qualified Opinion explaining the issue.",
+      rev: []
+    },
+    {
+      id: "e4d-06", o: "e4d", type: "mc", marks: 2, diff: 1,
+      stem: "Before evaluating uncorrected misstatements at the end of the audit, the auditor ________.\nWhich words correctly complete this sentence?",
+      options: ["doubles materiality to allow for errors", "reassesses materiality using the actual figures", "asks the bank to set materiality", "uses last year's materiality unchanged"],
+      answer: 1,
+      wrong: { 0: "Doubling materiality has no basis and would hide errors.", 2: "Materiality is the auditor's judgement, not the bank's.", 3: "Materiality is based on this year's actual results." },
+      why: "ISA 450 requires the auditor to reassess materiality on the entity's actual financial results before evaluating the effect of uncorrected misstatements.",
+      rev: []
+    },
+    {
+      id: "e4d-07", o: "e4d", type: "num", marks: 2, diff: 2,
+      stem: "Bewcastle Co has total assets of $25,000,000. Non-current assets are overstated because depreciation of $350,000 was not charged. What is the misstatement as a percentage of total assets? Give your answer to one decimal place.",
+      answer: { value: 1.4, dp: 1, unit: "%" },
+      steps: [
+        "Misstatement = $350,000 (assets and profit both overstated).",
+        "350,000 ÷ 25,000,000 x 100 = 1.4%."
+      ],
+      why: "Total assets are compared using the 1%-2% guide; 1.4% falls within it, so the auditor also considers the effect on profit before deciding.",
+      rev: []
+    },
+    {
+      id: "e4d-08", o: "e4d", type: "mr", marks: 2, diff: 2,
+      stem: "Maltby Co's profit before tax is $900,000. An uncorrected misstatement of $40,000 reduces profit. Which TWO facts would make the auditor treat it as material despite its size?",
+      options: ["Correcting it would breach a covenant that requires profit of at least $880,000", "It affects the bonus paid to the directors, which is based on profit", "It is a factual misstatement", "It was found during the final review", "It is less than 5% of profit before tax"],
+      answer: [0, 1],
+      wrong: { 2: "Being factual does not by itself make it material.", 3: "When it was found does not matter.", 4: "Being under 5% points to immaterial, not material." },
+      why: "Qualitative factors can make a small misstatement material: here it decides a covenant breach and directors' pay, both of which matter to users.",
+      rev: []
+    },
+    {
+      id: "e4d-09", o: "e4d", type: "match", marks: 2, diff: 3,
+      stem: "Profit before tax at Tanfield Co is $6.0m. For each separate uncorrected misstatement, is it material? (Use 5%-10% of profit before tax as the guide.)",
+      rows: ["Revenue overstated by $90,000", "Inventory overstated by $720,000", "Accrued expenses understated by $660,000"],
+      cols: ["Material", "Not material"],
+      answer: [1, 0, 0],
+      why: "$90,000 is 1.5% of profit, below 5%. $720,000 is 12% and $660,000 is 11%, both above 10%, so material.",
+      rev: []
+    },
+    {
+      id: "e4d-10", o: "e4d", type: "mc", marks: 2, diff: 3,
+      stem: "Uncorrected misstatements at Lymington Co overstate inventory, receivables, property and revenue, and together turn a reported profit of $2m into a loss of $3m. Which opinion is MOST likely?",
+      options: ["Unmodified", "Qualified", "Adverse", "Disclaimer"],
+      answer: 2,
+      wrong: { 0: "The misstatements are clearly material.", 1: "Effects across many areas that reverse the result are pervasive, not confined.", 3: "There is no lack of evidence; the misstatements are known." },
+      why: "Misstatements spread across many items that turn profit into a large loss affect the statements as a whole, so they are pervasive: an adverse opinion.",
+      rev: []
+    },
+    {
+      id: "e4d-11", o: "e4d", type: "mc", marks: 2, diff: 2,
+      stem: "Consider these statements about Ashby Parva Co, where overall materiality is $200,000.\n1. A single uncorrected misstatement of $230,000 in inventory is material.\n2. Five uncorrected misstatements of $50,000 each, all overstating profit, are immaterial because each is below $200,000.\nWhich of the statements is/are correct?",
+      options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      answer: 0,
+      wrong: { 1: "Statement 2 is wrong: together they total $250,000, above materiality.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: $230,000 exceeds materiality." },
+      why: "Misstatements are judged individually and in aggregate: $230,000 alone exceeds materiality, and five of $50,000 total $250,000, which also exceeds it.",
+      rev: []
+    },
+    {
+      id: "e4d-12", o: "e4d", type: "mc", marks: 2, diff: 2,
+      stem: "Revenue at Corbridge Co is $40m. Using the common guide of 0.5%-1% of revenue, which misstatement of revenue would be material?",
+      options: ["$60,000", "$120,000", "$180,000", "$450,000"],
+      answer: 3,
+      wrong: { 0: "This is 0.15% of revenue, well below the range.", 1: "This is 0.3% of revenue, below the range.", 2: "This is 0.45% of revenue, just below the range." },
+      why: "0.5%-1% of $40m is $200,000-$400,000. Only $450,000, 1.1% of revenue, is above the range and so material.",
+      rev: []
+    },
+    {
+      id: "e4d-13", o: "e4d", type: "mc", marks: 2, diff: 2,
+      stem: "An uncorrected misstatement at Felling Co is material and affects only the property figure. The directors refuse to adjust. What goes in the auditor's report?",
+      options: ["An unmodified opinion, with the matter described in the Key Audit Matters section", "A Disclaimer of Opinion", "A qualified opinion and a basis section quantifying it", "An Emphasis of Matter paragraph only"],
+      answer: 2,
+      wrong: { 0: "A material misstatement cannot be dealt with as a key audit matter alone.", 1: "The auditor has the evidence; the issue is misstatement.", 3: "An emphasis of matter is for matters properly presented, not misstatements." },
+      why: "A material, not pervasive misstatement leads to a qualified opinion; the basis section describes the matter and quantifies its effects where practicable.",
+      rev: []
+    },
+    {
+      id: "e4d-14", o: "e4d", type: "num", marks: 2, diff: 3,
+      stem: "Rokeby Co's draft profit before tax is $1,500,000. Uncorrected misstatements are: closing inventory overstated by $45,000; an accrual of $30,000 for legal fees omitted; and an expense of $20,000 recorded twice. Calculate the profit before tax after correcting all three, to the nearest $.",
+      answer: { value: 1445000, dp: 0, unit: "$" },
+      steps: [
+        "Inventory overstated: profit falls by $45,000.",
+        "Omitted accrual: expenses rise and profit falls by $30,000.",
+        "Expense recorded twice: profit rises by $20,000.",
+        "1,500,000 − 45,000 − 30,000 + 20,000 = $1,445,000."
+      ],
+      why: "Corrections can move profit both ways: overstated inventory and a missing accrual reduce profit, while removing a duplicated expense increases it.",
+      rev: []
+    },
+    {
+      id: "e4d-15", o: "e4d", type: "mc", marks: 2, diff: 2,
+      stem: "Which of the following is the LEAST relevant factor when deciding whether an uncorrected misstatement is material?",
+      options: ["Its size against profit before tax", "Whether it changes a profit into a loss", "Whether it affects a loan covenant", "The name of the employee who made the error"],
+      answer: 3,
+      wrong: { 0: "Size against a benchmark is the starting point.", 1: "Turning profit into loss is a key qualitative factor.", 2: "Covenant effects are a key qualitative factor." },
+      why: "Materiality depends on size and nature as users see them; who made an ordinary error does not affect users' decisions.",
+      rev: []
+    }
+  ],
+  mtq: [
+    {
+      id: "mtq-e4-01", area: "e", o: ["e4a", "e4b", "e4c", "e4d"],
+      scenario: "You are completing the audit of Ravenglass Co for the year ended 30 September 20X6. Draft profit before tax is $2,500,000 and total assets $30m. Overall materiality, reassessed on the final figures, is $150,000. The directors have refused to correct three misstatements: depreciation on new machinery, which the auditor believes is undercharged by $110,000 because management's 25-year useful life is unrealistic; a $45,000 sales invoice for goods dispatched in October 20X6 recorded in September; and a projected overstatement of $40,000 from errors in a sample of trade receivables. Each overstates profit and assets. The chair's statement in the annual report says 'revenue grew by 12%'; the audited figures show growth of 4%.",
+      items: [
+        {
+          id: "mtq-e4-01-1", type: "match", marks: 2, diff: 1,
+          stem: "Classify each of Ravenglass Co's uncorrected misstatements.",
+          rows: ["Undercharged depreciation of $110,000", "Sales invoice of $45,000 in the wrong period", "Overstatement of $40,000 from the receivables sample"],
+          cols: ["Factual", "Judgemental", "Projected"],
+          answer: [1, 0, 2],
+          why: "The depreciation gap comes from disagreeing with management's estimate of useful life, so it is judgemental. The cut-off error is beyond doubt, factual. The sample-based figure is projected.",
+          rev: []
+        },
+        {
+          id: "mtq-e4-01-2", type: "num", marks: 2, diff: 2,
+          stem: "Calculate the total of the uncorrected misstatements as a percentage of draft profit before tax. Give your answer to one decimal place.",
+          answer: { value: 7.8, dp: 1, unit: "%" },
+          steps: [
+            "Total = 110,000 + 45,000 + 40,000 = $195,000.",
+            "195,000 ÷ 2,500,000 x 100 = 7.8%."
+          ],
+          why: "All three overstate profit, so they are added; the total is then compared with profit before tax.",
+          rev: []
+        },
+        {
+          id: "mtq-e4-01-3", type: "mc", marks: 2, diff: 2,
+          stem: "If the directors still refuse to correct the misstatements, what opinion should the auditor give?",
+          options: ["Qualified, as the total is material", "Unmodified, as each is below $150,000", "Adverse, as the total exceeds materiality by a large amount", "Disclaimer, as the depreciation is a judgement"],
+          answer: 0,
+          wrong: { 1: "Misstatements are judged in aggregate too; $195,000 exceeds $150,000.", 2: "The misstatements are confined to a few items, so not pervasive.", 3: "A disagreement over a judgement is a misstatement, not a lack of evidence." },
+          why: "In aggregate the misstatements of $195,000 exceed materiality of $150,000. They affect particular items only, so the opinion is qualified 'except for'.",
+          rev: []
+        },
+        {
+          id: "mtq-e4-01-4", type: "mc", marks: 2, diff: 2,
+          stem: "The directors refuse to correct the chair's statement. How does this affect the auditor's report?",
+          options: ["The opinion is qualified", "The opinion is adverse", "The Other Information section describes the misstatement", "It has no effect, as the chair's statement is not audited"],
+          answer: 2,
+          wrong: { 0: "The financial statements show the right figure, so the opinion is not changed for this.", 1: "There is no pervasive misstatement in the statements.", 3: "The auditor must report a material misstatement of the other information." },
+          why: "Under ISA 720 an uncorrected material misstatement of the other information is described in the Other Information section; the opinion on the statements is not modified for it.",
+          rev: []
+        },
+        {
+          id: "mtq-e4-01-5", type: "mr", marks: 2, diff: 2,
+          stem: "Which TWO further procedures should be performed as part of completing the audit of Ravenglass Co?",
+          options: ["Obtain a written representation that the directors believe the uncorrected misstatements are immaterial, with a list attached", "Communicate the uncorrected misstatements and their effect on the opinion to those charged with governance", "Correct the ledgers for the three misstatements", "Raise materiality to $200,000 so no modification is needed", "Send new confirmation requests to every receivable"],
+          answer: [0, 1],
+          wrong: { 2: "The auditor does not post the client's corrections.", 3: "Materiality must not be raised to avoid a modification.", 4: "The receivables work is done; projecting the sample errors is the right response." },
+          why: "ISA 450 requires communication of uncorrected misstatements to those charged with governance and a written representation on management's view, with a summary attached.",
+          rev: []
+        }
+      ],
+      rev: []
+    }
+  ]
+};

@@ -122,7 +122,7 @@
       answer: 0,
       wrong: { 1: "Budgets are management's job and not part of the audit.", 2: "Next year's tax is not the purpose.", 3: "Dividends are the directors' decision." },
       why: "ISA 560 requires the auditor to obtain evidence that events between the year end and the report date that need adjustment or disclosure under IAS 10 are properly reflected.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-02", o: "e1a", type: "match", marks: 2, diff: 2,
@@ -136,7 +136,7 @@
       cols: ["Adjusting", "Non-adjusting"],
       answer: [0, 1, 0, 1],
       why: "A liquidation of a year-end debtor and a sale below cost give evidence of conditions at the year end, so they are adjusting. A fire and a share issue arise from conditions after the year end, so they are non-adjusting.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-03", o: "e1a", type: "mc", marks: 2, diff: 2,
@@ -150,7 +150,7 @@
       answer: 0,
       wrong: { 1: "This is the position after the report date.", 2: "Directors' assurances alone are not enough.", 3: "This period is when the active duty applies." },
       why: "Up to the report date, the auditor has an active duty to perform procedures designed to find all events that require adjustment or disclosure.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-04", o: "e1a", type: "mc", marks: 2, diff: 2,
@@ -164,7 +164,7 @@
       answer: 3,
       wrong: { 0: "The auditor must act on facts that come to light before issue.", 1: "Withdrawal is not the first step.", 2: "Management must be approached first." },
       why: "After the report date there is no duty to search, but if a fact becomes known that might have changed the report, the auditor discusses it with management and decides whether the statements need amending.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-05", o: "e1a", type: "mc", marks: 2, diff: 2,
@@ -173,7 +173,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: the active duty ends at the report date.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct." },
       why: "There is no duty to search after the report date. If the statements are amended, the auditor extends procedures to the new report date and gives a new report, dated no earlier than approval of the amended statements.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-06", o: "e1a", type: "mc", marks: 2, diff: 3,
@@ -187,7 +187,7 @@
       answer: 0,
       wrong: { 1: "A material misstatement cannot be cured by an Other Matter paragraph.", 2: "The statements are management's, not the auditor's.", 3: "Adjusting events must be reflected, whenever they occur." },
       why: "An unadjusted adjusting event is a misstatement. If it is material and management will not correct it, the auditor gives a qualified or, if pervasive, an adverse opinion.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-07", o: "e1a", type: "mc", marks: 2, diff: 3,
@@ -201,7 +201,7 @@
       answer: 1,
       wrong: { 0: "The auditor must act to stop reliance on a report now wrong.", 2: "Customers are not the people to notify.", 3: "Management must be told." },
       why: "ISA 560 requires the auditor to notify management and those charged with governance not to issue the statements to third parties before amendment. If they are issued anyway, the auditor acts to prevent reliance on the report.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-08", o: "e1a", type: "mc", marks: 2, diff: 3,
@@ -215,7 +215,7 @@
       answer: 0,
       wrong: { 1: "A disclaimer is for when evidence cannot be obtained.", 2: "The new report refers to the earlier one through the paragraph.", 3: "The new report carries a new date." },
       why: "The new report includes an Emphasis of Matter or Other Matter paragraph referring to the note that explains why the statements were amended and to the earlier report.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-09", o: "e1a", type: "mr", marks: 2, diff: 2,
@@ -230,7 +230,7 @@
       answer: [0, 2],
       wrong: { 1: "No such duty to search exists.", 3: "Only management can amend its statements.", 4: "A report on wrong statements cannot be relied on." },
       why: "After issue there is no duty to search. If a fact is found and management amends, the auditor reviews the steps taken to inform those who received the old statements and gives a new report.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-10", o: "e1a", type: "num", marks: 2, diff: 2,
@@ -238,7 +238,7 @@
       answer: { value: 12000, dp: 0, unit: "$" },
       steps: ["Net realisable value = $55,000 − $3,000 = $52,000", "Cost = $64,000", "Write-down = $64,000 − $52,000 = $12,000"],
       why: "A sale after the year end below cost is an adjusting event: it shows net realisable value at the year end. Inventory is held at the lower of cost and NRV.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-11", o: "e1a", type: "mc", marks: 2, diff: 2,
@@ -247,7 +247,7 @@
       answer: 3,
       wrong: { 0: "$7,200 is the amount expected to be recovered, not the loss.", 1: "This ignores the 20 cents per $ expected from the liquidator.", 2: "The liquidation is evidence of a year-end condition, so it is adjusting." },
       why: "The debt existed at the year end and the liquidation shows it was impaired, so it is an adjusting event. Recovery is 20% × $36,000 = $7,200, so the write-down is $36,000 − $7,200 = $28,800.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-12", o: "e1a", type: "mc", marks: 2, diff: 2,
@@ -261,7 +261,7 @@
       answer: 2,
       wrong: { 0: "The flood arose after the year end, so the year-end figure is not adjusted.", 1: "A material non-adjusting event must be disclosed.", 3: "The business can continue, so the going concern basis stays." },
       why: "The flood is a non-adjusting event because the condition arose after the year end. It is material, so IAS 10 requires disclosure of its nature and an estimate of its financial effect.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-13", o: "e1a", type: "mc", marks: 2, diff: 1,
@@ -275,7 +275,7 @@
       answer: 2,
       wrong: { 0: "The settlement confirms an obligation that existed at the year end.", 1: "A fraud affecting year-end figures shows they were wrong.", 3: "It settles the cost of a year-end asset." },
       why: "A fall in market value after the year end reflects conditions after that date, so it is non-adjusting. The others give evidence about conditions that existed at the year end.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-14", o: "e1a", type: "mc", marks: 2, diff: 2,
@@ -289,7 +289,7 @@
       answer: 1,
       wrong: { 0: "Dividend proposals do not date the report.", 2: "Fee payment has nothing to do with the report date.", 3: "Filing happens after the report." },
       why: "The report date must be no earlier than when the auditor has sufficient appropriate evidence, including evidence that the statements are complete and that those with authority have taken responsibility for them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-15", o: "e1a", type: "match", marks: 2, diff: 3,
@@ -302,7 +302,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0],
       why: "A dividend declared after the year end is not a year-end obligation, so it is disclosed. A ruling confirming a year-end obligation is adjusting. A decision to liquidate means the statements are not prepared on a going concern basis.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // e1b: procedures for reviewing subsequent events
     {
@@ -318,7 +318,7 @@
       answer: [0, 2],
       wrong: { 1: "The count tests existence at the year end, not later events.", 3: "Last year's file does not show events after this year end.", 4: "A bank confirmation tests balances at the year end." },
       why: "Subsequent events procedures look at the period after the year end: reading later minutes and asking about new commitments, borrowings or guarantees are two of the main ones.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-02", o: "e1b", type: "mc", marks: 2, diff: 1,
@@ -327,7 +327,7 @@
       answer: 2,
       wrong: { 0: "Classification asks whether items are in the right accounts.", 1: "Presentation is about how items are shown.", 3: "Cut-off is tested with despatch records around the year end." },
       why: "Cash received later shows the year-end balance was collectable; balances not paid may need an allowance, so the test is about valuation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-03", o: "e1b", type: "mc", marks: 2, diff: 2,
@@ -341,7 +341,7 @@
       answer: 0,
       wrong: { 1: "Existence is tested at the count.", 2: "Completeness of sales is tested from despatch records.", 3: "Materiality is set from the current statements." },
       why: "If goods sell after the year end for less than cost plus selling costs, their net realisable value was below cost at the year end and they must be written down.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-04", o: "e1b", type: "mc", marks: 2, diff: 2,
@@ -355,7 +355,7 @@
       answer: 2,
       wrong: { 0: "Events always happen; the point is how they are reflected.", 1: "This is not the representation ISA 560 requires.", 3: "No five-year promise is required." },
       why: "Management confirms in writing that all events after the date of the statements for which the framework requires adjustment or disclosure have been adjusted or disclosed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-05", o: "e1b", type: "mc", marks: 2, diff: 2,
@@ -369,7 +369,7 @@
       answer: 2,
       wrong: { 0: "Work done early would miss events up to the report date.", 1: "Planning is too early to cover the period.", 3: "The active duty ends at the report date." },
       why: "The review must cover the period up to the report date, so it is done as close as practicable to that date, with any gap updated by inquiry.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-06", o: "e1b", type: "match", marks: 2, diff: 2,
@@ -382,7 +382,7 @@
       cols: ["Poor trading since the year end", "The outcome of legal claims", "Liabilities missing at the year end"],
       answer: [0, 1, 2],
       why: "Management accounts show results since the year end. Lawyers' letters show how claims are going. Payments after the year end for goods or services received before it may point to unrecorded liabilities.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-07", o: "e1b", type: "mc", marks: 2, diff: 3,
@@ -396,7 +396,7 @@
       answer: 2,
       wrong: { 0: "The settlement confirms a year-end obligation, so it is adjusted, not only disclosed.", 1: "Adjusting events after the year end must be reflected.", 3: "An obligation existed at the year end." },
       why: "The accident happened before the year end, so the settlement is evidence of the obligation at that date: an adjusting event. The $150,000 shortfall is material, so the provision should be $200,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-08", o: "e1b", type: "mr", marks: 2, diff: 2,
@@ -411,7 +411,7 @@
       answer: [0, 2],
       wrong: { 1: "Next year's fee is not a subsequent event.", 3: "Holiday taken does not affect the statements.", 4: "A competitor's auditor is irrelevant." },
       why: "ISA 560's inquiries include whether assets have been destroyed and whether new commitments, borrowings or guarantees have been entered into, as these may need adjustment or disclosure.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-09", o: "e1b", type: "mc", marks: 2, diff: 1,
@@ -425,7 +425,7 @@
       answer: 3,
       wrong: { 0: "Interim statements show trading after the year end.", 1: "Lawyers' letters show the outcome of claims.", 2: "Later minutes show decisions and events." },
       why: "Observing the year-end count is a procedure on the existence of inventory at the year end. The others look at what happened between the year end and the report date.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-10", o: "e1b", type: "mc", marks: 2, diff: 2,
@@ -434,7 +434,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also a required procedure.", 1: "Statement 1 is also a required procedure.", 3: "Both are procedures ISA 560 describes." },
       why: "ISA 560 lists both: understanding management's own procedures for finding subsequent events and reading the latest interim statements, together with inquiries and reading minutes.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-11", o: "e1b", type: "mc", marks: 2, diff: 2,
@@ -448,7 +448,7 @@
       answer: 3,
       wrong: { 0: "The sales director's view is not independent or expert.", 1: "Press releases are not evidence on the claim's outcome.", 2: "Last year's file cannot show later developments." },
       why: "The lawyers handling the claim are best placed to assess it. Their letters and a direct inquiry give more reliable evidence than management's opinion.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-12", o: "e1b", type: "mc", marks: 2, diff: 1,
@@ -457,7 +457,7 @@
       answer: 1,
       wrong: { 0: "The AGM is usually after the report date.", 2: "After the report date the auditor only acts on facts that come to light.", 3: "The review does not run for a year." },
       why: "ISA 560's active duty to perform procedures runs up to the date of the auditor's report.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-13", o: "e1b", type: "mc", marks: 2, diff: 3,
@@ -471,7 +471,7 @@
       answer: 0,
       wrong: { 1: "Revenue earned before the year end is not affected.", 2: "A material event may need disclosure and may affect going concern.", 3: "The contract has already ended." },
       why: "Losing a major customer after the year end is non-adjusting, but it may be disclosed and could threaten going concern. The auditor reviews forecasts and discusses management's plans.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-14", o: "e1b", type: "mc", marks: 2, diff: 2,
@@ -485,36 +485,36 @@
       answer: 0,
       wrong: { 1: "The payment relates to purchases, not sales.", 2: "If goods were received and counted, inventory is right but the liability is missing.", 3: "The payment was made after the year end, so year-end cash is unaffected." },
       why: "Goods received before the year end create a liability at that date. If it was not recorded, payables are understated: after-date payments are a key test of completeness of liabilities.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-15", o: "e1b", type: "match", marks: 2, diff: 2,
-      stem: "Does each of the following give evidence about events between the year end and the report date of Stanway plc?",
+      stem: "Stanway plc's year end is 31 December and the auditor's report is due in March. Does each of the following give evidence about events between the year end and the report date?",
       rows: [
         "Reading the audit committee's minutes for February",
         "Agreeing the year-end bank balance to the bank confirmation",
         "Asking management about developments in a disputed claim",
-        "Reviewing the budget for the coming year"
+        "Recalculating the depreciation charge for the year"
       ],
       cols: ["Yes", "No"],
-      answer: [0, 1, 0, 0],
-      why: "February minutes, inquiries about claims and the latest budget all look at what has happened or is expected since the year end. The bank confirmation tests the balance at the year end itself.",
-      rev: []
+      answer: [0, 1, 0, 1],
+      why: "February minutes and inquiries about a claim look at what has happened since the year end. The bank confirmation tests the balance at the year end itself, and recalculating depreciation tests the year's charge, so neither covers later events.",
+      rev: ['fact']
     }
   ],
   mtq: [
     {
       id: "mtq-e1-01", area: "e", o: ["e1a", "e1b"],
-      scenario: "Ravensworth Engineering Ltd's year end is 30 September 20X5. The audit is near completion and the auditor's report is due to be signed on 10 December 20X5. Materiality is $50,000. The audit senior, Anya Drummond, has noted three matters. First, on 2 November a customer, Hollis Builders, which owed $120,000 at the year end, entered liquidation; the liquidator expects to pay nothing. Second, on 20 November a fire at one depot destroyed machinery with a carrying amount of $300,000; the machinery is insured for $180,000 and the business can continue. Third, the board minutes for October record a decision to buy a rival business for $2m.",
+      scenario: "Ravensworth Engineering Ltd's year end is 30 September 20X5. The audit is near completion and the auditor's report is due to be signed on 10 December 20X5. Materiality is $50,000. The audit senior, Anya Drummond, has noted five matters. First, on 2 November a customer, Hollis Builders, which owed $120,000 at the year end, entered liquidation; the liquidator expects to pay nothing. Second, on 20 November a fire at one depot destroyed machinery with a carrying amount of $300,000; the machinery is insured for $180,000 and the business can continue. Third, the board minutes for October record a decision to buy a rival business for $2m. Fourth, in October Ravensworth sold, for net proceeds of $40,000, finished goods that it held at the year end at their cost of $55,000. Fifth, on 1 December it issued 500,000 new shares for cash.",
       items: [
         {
           id: "mtq-e1-01-1", type: "match", marks: 2, diff: 2,
-          stem: "Classify each matter at Ravensworth.",
-          rows: ["Liquidation of Hollis Builders", "Fire at the depot", "Purchase of the rival business"],
+          stem: "Classify each of the third, fourth and fifth matters at Ravensworth.",
+          rows: ["Purchase of the rival business", "Sale of finished goods for $40,000", "Issue of new shares"],
           cols: ["Adjusting", "Non-adjusting"],
-          answer: [0, 1, 1],
-          why: "Hollis owed the money at the year end and its liquidation shows the debt was not recoverable: adjusting. The fire and the acquisition arise from conditions after the year end: non-adjusting.",
-          rev: []
+          answer: [1, 0, 1],
+          why: "The sale below cost shows that the goods' net realisable value at the year end was below cost: adjusting. The acquisition and the share issue arise from decisions after the year end: non-adjusting.",
+          rev: ['fact']
         },
         {
           id: "mtq-e1-01-2", type: "mc", marks: 2, diff: 2,
@@ -528,7 +528,7 @@
           answer: 3,
           wrong: { 0: "The liquidation is adjusting, so the figure is changed.", 1: "Nothing is expected from the liquidator, so the whole debt is lost.", 2: "$120,000 exceeds materiality of $50,000." },
           why: "The debt existed at 30 September and nothing will be recovered, so the full $120,000 is written off. It is above materiality, so it must be adjusted.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e1-01-3", type: "mc", marks: 2, diff: 2,
@@ -542,7 +542,7 @@
           answer: 2,
           wrong: { 0: "The fire was after the year end; the year-end carrying amount is not changed.", 1: "This is the uninsured loss, but the event is still non-adjusting.", 3: "The business can continue, so the going concern basis stays." },
           why: "The fire is a non-adjusting event. The uninsured loss of $120,000 is material, so the nature of the event and an estimate of its financial effect are disclosed.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e1-01-4", type: "mr", marks: 2, diff: 2,
@@ -557,7 +557,7 @@
           answer: [0, 2],
           wrong: { 1: "A count now does not address these events.", 3: "The year-end bank balance is not affected by these matters.", 4: "Last year's minutes cannot show events after this year end." },
           why: "The liquidator's letter shows how much, if anything, will be recovered. The insurance policy and the insurer's letters show the expected claim, so the uninsured loss in the disclosure can be checked.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e1-01-5", type: "mc", marks: 2, diff: 3,
@@ -571,10 +571,10 @@
           answer: 2,
           wrong: { 0: "Facts that come to light before issue must be acted on.", 1: "There is no duty to search after the report date; extending procedures follows only if the statements are amended.", 3: "Withdrawal is not the required response." },
           why: "After the report date there is no duty to search, but a fact that might have changed the report must be discussed with management, and the auditor decides whether the statements need amending.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['fact']
     }
   ]
 };

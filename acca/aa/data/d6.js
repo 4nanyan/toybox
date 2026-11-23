@@ -164,7 +164,7 @@
         { h: "Normal rule", t: "In an **unmodified** auditor's report, the auditor does **not refer** to the work of an auditor's expert or a service auditor, unless **law or regulation** requires it." },
         { h: "Why not", t: "A mention could suggest that **responsibility is shared** or that the auditor's opinion is qualified in some way. The auditor has **sole responsibility** for the opinion." },
         { h: "When the law requires it", t: "If law or regulation requires a reference, the report must say that the reference **does not reduce** the auditor's responsibility for the opinion." },
-        { h: "Modified opinions", t: "If mentioning the expert or service auditor helps users **understand a modification**, the auditor may refer to it, again saying it **does not reduce** the auditor's responsibility." },
+        { h: "Modified opinions", t: "If mentioning the expert or service auditor helps users **understand a modification**, the auditor may refer to it, usually in the **basis for opinion** section that explains the modification, again saying it **does not reduce** the auditor's responsibility." },
         { h: "Internal audit", t: "The use of the **internal audit function's** work is **not** mentioned in the auditor's report: the external auditor alone is responsible." }
       ],
       visual: {
@@ -217,7 +217,7 @@
       answer: 0,
       wrong: { 1: "The auditor keeps sole responsibility for the opinion.", 2: "Using an expert often adds cost; the reason is the evidence needed.", 3: "The engagement partner still directs and reviews the audit." },
       why: "An auditor's expert has skills in a field other than accounting or auditing, such as valuation or actuarial work, so the auditor can obtain sufficient appropriate evidence on figures it could not judge alone.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6a-02", o: "d6a", type: "mr", marks: 2, diff: 2,
@@ -232,7 +232,7 @@
       answer: [0, 2],
       wrong: { 1: "Bank reconciliations are within normal audit skills.", 3: "Casting is simple arithmetic.", 4: "Cut-off is tested with despatch and invoice records." },
       why: "Pension obligations need actuarial skills and specialised property needs valuation skills, both outside accounting and auditing. The other areas are routine audit work.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6a-03", o: "d6a", type: "match", marks: 2, diff: 2,
@@ -246,7 +246,7 @@
       cols: ["Auditor's expert", "Management's expert", "Internal audit function", "Service organisation"],
       answer: [0, 1, 2, 3],
       why: "An expert engaged by the audit firm is an auditor's expert; one engaged by the client to prepare figures is a management's expert. The client's in-house assurance team is internal audit, and an outsourced payroll provider is a service organisation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6a-04", o: "d6a", type: "mc", marks: 2, diff: 2,
@@ -255,7 +255,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: responsibility is never reduced.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct: an auditor's expert may be internal to the firm." },
       why: "An auditor's expert may be internal (in the firm or its network) or external. Either way, the auditor keeps sole responsibility for the opinion.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6a-05", o: "d6a", type: "mc", marks: 2, diff: 2,
@@ -269,7 +269,7 @@
       answer: 3,
       wrong: { 0: "The work used must still be evaluated and some reperformed.", 1: "Responsibility stays with the external auditor.", 2: "The figure is still audited; only the extent of work may change." },
       why: "Using suitable internal audit work is mainly about efficiency: the external auditor can do less of its own testing, while still evaluating the work and keeping sole responsibility.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6a-06", o: "d6a", type: "mc", marks: 2, diff: 2,
@@ -278,7 +278,7 @@
       answer: 1,
       wrong: { 0: "ISA 620 covers experts engaged by the auditor, not by the client.", 2: "The valuer is not part of the internal audit function.", 3: "A one-off valuation is not an outsourced part of the information system." },
       why: "A valuer engaged by the client is a management's expert. ISA 500 requires the auditor to evaluate that expert's competence, capabilities and objectivity and the work produced, as for any audit evidence.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6a-07", o: "d6a", type: "mc", marks: 2, diff: 1,
@@ -287,7 +287,7 @@
       answer: 3,
       wrong: { 0: "Tax and legal specialists can be auditor's experts.", 1: "Auditing as well as accounting is excluded.", 2: "Industry knowledge alone does not define an expert." },
       why: "ISA 620 defines expertise as skills, knowledge and experience in a particular field outside accounting and auditing, such as valuation, engineering, actuarial science or law.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6a-08", o: "d6a", type: "mc", marks: 2, diff: 1,
@@ -301,7 +301,7 @@
       answer: 1,
       wrong: { 0: "Specialist skills are a valid reason (ISA 620).", 2: "Efficiency from internal audit's work is valid (ISA 610).", 3: "Outsourced functions must be understood (ISA 402)." },
       why: "Liability for the opinion cannot be passed on: the auditor has sole responsibility. Skills, efficiency and outsourcing are the genuine reasons for using others' work.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6a-09", o: "d6a", type: "mc", marks: 2, diff: 2,
@@ -315,7 +315,7 @@
       answer: 0,
       wrong: { 1: "Cragside's directors remain responsible for its statements.", 2: "Only Cragside's auditor reports on Cragside.", 3: "Payroll is still Cragside's cost and must be audited." },
       why: "The bureau is a service organisation forming part of Cragside's information system. Its records and controls affect a material cost, so Tilda must understand them under ISA 402.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6a-10", o: "d6a", type: "mr", marks: 2, diff: 2,
@@ -330,7 +330,7 @@
       answer: [0, 2],
       wrong: { 1: "The finance director is management and his field is accounting.", 3: "Internal auditors are dealt with under ISA 610.", 4: "A valuer used by Fallow is a management's expert." },
       why: "An auditor's expert works for the auditor, either inside the firm, like a tax specialist, or engaged by it, like the engineer, in a field other than accounting or auditing.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6a-11", o: "d6a", type: "match", marks: 2, diff: 2,
@@ -343,7 +343,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1],
       why: "An auditor's expert may be external. A management's expert's work is client evidence evaluated under ISA 500. Internal audit's work may reduce, but never wholly replace, the external auditor's own work.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6a-12", o: "d6a", type: "mc", marks: 2, diff: 2,
@@ -357,7 +357,7 @@
       answer: 0,
       wrong: { 1: "Representations cannot replace evidence the auditor could obtain.", 2: "The auditor does not choose the valuation basis.", 3: "A disclaimer is a last resort if evidence cannot be obtained." },
       why: "Identifying and valuing specialist inventory needs expertise the team lacks, so using an auditor's expert is the way to obtain sufficient appropriate evidence on a material figure.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6a-13", o: "d6a", type: "mc", marks: 2, diff: 1,
@@ -366,7 +366,7 @@
       answer: 1,
       wrong: { 0: "External reporting is management's job, audited by the external auditor.", 2: "Tax may be reviewed, but it is not part of the definition.", 3: "Strategy is set by the board." },
       why: "Internal audit's role is to evaluate and improve governance, risk management and internal control. Its controls work is what the external auditor may use.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6a-14", o: "d6a", type: "mc", marks: 2, diff: 3,
@@ -380,7 +380,7 @@
       answer: 1,
       wrong: { 0: "They affect material figures, so they are within the audit.", 2: "The expert's work must be evaluated for adequacy.", 3: "ISA 620 allows experts where skills are needed." },
       why: "Reserve estimates need geological skills. ISA 620 allows an auditor's expert, but the auditor must check competence and objectivity and evaluate whether the work is adequate for audit purposes.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6a-15", o: "d6a", type: "mc", marks: 2, diff: 2,
@@ -389,7 +389,7 @@
       answer: 0,
       wrong: { 1: "ISA 500 is about audit evidence generally and management's experts.", 2: "ISA 610 covers internal auditors.", 3: "ISA 620 covers auditor's experts." },
       why: "ISA 402 sets out what the user auditor must consider when the client uses a service organisation, such as a payroll or bookkeeping provider.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // d6b: relying on experts and internal audit
     {
@@ -405,7 +405,7 @@
       answer: [0, 2],
       wrong: { 1: "The client's approval says nothing about the quality of the work.", 3: "The expert's field is not auditing, so an audit qualification is not needed.", 4: "Cost does not show the work will be reliable." },
       why: "ISA 620 requires the auditor to evaluate whether the expert has the necessary competence, capabilities and objectivity. These decide how far the work can be relied on.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6b-02", o: "d6b", type: "mc", marks: 2, diff: 2,
@@ -419,7 +419,7 @@
       answer: 0,
       wrong: { 1: "The family link says nothing about her valuation skills.", 2: "Confidentiality is agreed with any expert; it is not the issue raised.", 3: "Cost is not the threat created by the relationship." },
       why: "A close family relationship with the client's managing director threatens the expert's objectivity. The auditor should consider using another valuer.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6b-03", o: "d6b", type: "mr", marks: 2, diff: 2,
@@ -434,7 +434,7 @@
       answer: [0, 2],
       wrong: { 1: "The opinion is the auditor's decision alone.", 3: "Overall materiality is set by the auditor and need not be agreed with the expert.", 4: "The partner's fee is not part of the expert's terms." },
       why: "ISA 620 requires agreement, in writing where appropriate, on the work's nature, scope and objectives, roles and responsibilities, communication and reporting, and confidentiality.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6b-04", o: "d6b", type: "mc", marks: 2, diff: 2,
@@ -448,7 +448,7 @@
       answer: 3,
       wrong: { 0: "Agreeing figures does not test whether the valuation is reasonable.", 1: "The directors' view is not independent evidence.", 2: "Representations from the expert add little to the evidence." },
       why: "The auditor evaluates whether the expert's significant assumptions and methods are reasonable and whether the source data, here Gale's employee records, are relevant, complete and accurate.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6b-05", o: "d6b", type: "match", marks: 2, diff: 2,
@@ -461,7 +461,7 @@
       cols: ["Objectivity", "Competence", "Systematic and disciplined approach"],
       answer: [0, 1, 2],
       why: "Reporting to the audit committee is about organisational status, which supports objectivity. Qualifications and training show competence. A manual and review show a systematic and disciplined approach with quality control.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6b-06", o: "d6b", type: "mc", marks: 2, diff: 2,
@@ -475,7 +475,7 @@
       answer: 3,
       wrong: { 0: "The reporting line says nothing about the staff's skills.", 1: "All work used must be evaluated.", 2: "Direct assistance also depends on objectivity." },
       why: "If internal audit reports to, and is paid by, the director whose area it reviews, its status does not support objectivity. If objectivity is not adequately supported, its work should not be used.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6b-07", o: "d6b", type: "mc", marks: 2, diff: 3,
@@ -489,7 +489,7 @@
       answer: 2,
       wrong: { 0: "Test counts are routine procedures that can be directed and reviewed.", 1: "Matching documents involves little judgement.", 3: "Casting is mechanical and low risk." },
       why: "Direct assistance may not be used for procedures that involve significant judgement, such as assessing an estimate like a legal provision, or for areas of higher assessed risk.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6b-08", o: "d6b", type: "mc", marks: 2, diff: 2,
@@ -498,7 +498,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct.", 1: "Statement 1 is also correct: ISA 610 requires some reperformance.", 3: "Both statements reflect ISA 610." },
       why: "ISA 610 requires the external auditor to perform procedures on the work it uses, including reperformance of some of it, and to plan to use less of it where judgement and assessed risk are higher.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6b-09", o: "d6b", type: "mc", marks: 2, diff: 2,
@@ -512,7 +512,7 @@
       answer: 0,
       wrong: { 1: "Internal auditors are employees; charging is irrelevant.", 2: "Management's agreement does not show the work is sound.", 3: "Timing matters only in relation to the period covered." },
       why: "ISA 610 asks whether the work was properly planned, performed, supervised, reviewed and documented, whether sufficient evidence was obtained, and whether conclusions are appropriate.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6b-10", o: "d6b", type: "mr", marks: 2, diff: 2,
@@ -527,7 +527,7 @@
       answer: [0, 2],
       wrong: { 1: "Reporting lines relate to objectivity.", 3: "Freedom from operational duties relates to objectivity.", 4: "Budget approval shows resourcing, not the staff's own skills." },
       why: "Competence is about the staff's knowledge and skills: their qualifications, experience and training, and whether work is given to people able to do it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6b-11", o: "d6b", type: "mc", marks: 2, diff: 3,
@@ -541,7 +541,7 @@
       answer: 0,
       wrong: { 1: "Findings inconsistent with other evidence cannot simply be accepted.", 2: "The auditor does not substitute its own figure without evidence.", 3: "Withdrawal is far beyond what the issue needs." },
       why: "The valuation is not consistent with other evidence. If the expert's work is not adequate, ISA 620 requires the auditor to agree further work with the expert or perform further procedures.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6b-12", o: "d6b", type: "match", marks: 2, diff: 2,
@@ -554,7 +554,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0],
       why: "All of ISA 610's conditions must be met: competence cannot make up for a lack of supported objectivity. Where the work can be used it reduces the external auditor's procedures, but significant judgements stay with the external auditor.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6b-13", o: "d6b", type: "mc", marks: 2, diff: 2,
@@ -568,7 +568,7 @@
       answer: 3,
       wrong: { 0: "The auditor must evaluate source data used by its expert.", 1: "A verbal confirmation is weak evidence.", 2: "Client data must be tested before it is relied on." },
       why: "Where an expert uses source data that is significant to the work, the auditor evaluates its relevance, completeness and accuracy, for example by agreeing a sample of records to payroll and HR files.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6b-14", o: "d6b", type: "mc", marks: 2, diff: 2,
@@ -582,7 +582,7 @@
       answer: 2,
       wrong: { 0: "Reporting to the audit committee supports objectivity.", 1: "Competence can come from other qualifications and experience.", 3: "Work on the same area is exactly what may be used." },
       why: "ISA 610 makes three conditions: status and policies that support objectivity, competence, and a systematic and disciplined approach with quality control. Failing any one rules out use of the function's work.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6b-15", o: "d6b", type: "mc", marks: 2, diff: 3,
@@ -596,7 +596,7 @@
       answer: 1,
       wrong: { 0: "No trade union agreement is needed.", 2: "Fees are not a condition of direct assistance.", 3: "Internal auditors are employees and cannot be independent of Penhale." },
       why: "ISA 610 requires written agreement from an authorised representative that the internal auditors may follow the external auditor's instructions without intervention, and from the internal auditors that they will keep matters confidential.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // d6c: service organisations
     {
@@ -611,7 +611,7 @@
       answer: 2,
       wrong: { 0: "This describes a type 1 report.", 1: "The user auditor reports on the user entity's statements.", 3: "A type 2 report is about controls, not financial statements." },
       why: "A type 2 report adds the service auditor's tests of whether controls operated effectively throughout a specified period, which is what the user auditor needs to rely on them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6c-02", o: "d6c", type: "match", marks: 2, diff: 2,
@@ -624,7 +624,7 @@
       cols: ["Type 1", "Type 2"],
       answer: [0, 1, 1],
       why: "A type 1 report covers the description and design of controls at a date. Only a type 2 report tests their operation over a period, so only it can support the user auditor's reliance on them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6c-03", o: "d6c", type: "mr", marks: 2, diff: 2,
@@ -639,7 +639,7 @@
       answer: [0, 2],
       wrong: { 1: "Directors' assurances are not evidence of controls.", 3: "Other customers' views are informal and unreliable.", 4: "Payroll is Lowfield's expense and must be audited." },
       why: "ISA 402 allows the user auditor to obtain a type 1 or type 2 report, contact or visit the service organisation through the client, or use another auditor to perform procedures there.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6c-04", o: "d6c", type: "mc", marks: 2, diff: 2,
@@ -653,7 +653,7 @@
       answer: 0,
       wrong: { 1: "A type 1 report does not test whether controls operated.", 2: "The bureau's financial statements say nothing about its controls.", 3: "The contract sets out duties, not whether controls worked." },
       why: "Relying on controls needs evidence that they operated effectively during the period. A type 2 report tests operating effectiveness over a period, which should match Brightwater's year.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6c-05", o: "d6c", type: "mc", marks: 2, diff: 2,
@@ -667,7 +667,7 @@
       answer: 3,
       wrong: { 0: "Fees and location do not show the report is reliable.", 1: "A relationship with the user auditor is not the test.", 2: "The size of its client base is not the test." },
       why: "ISA 402 requires the user auditor to be satisfied about the service auditor's professional competence and independence from the service organisation, and that the report is adequate for its purpose.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6c-06", o: "d6c", type: "mc", marks: 2, diff: 2,
@@ -676,7 +676,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: type 1 covers design at a date.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct." },
       why: "A type 1 report tests nothing about operation over time. A type 2 report does, but only for its own period, so any gap between that period and the client's year needs other evidence.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6c-07", o: "d6c", type: "mc", marks: 2, diff: 2,
@@ -690,7 +690,7 @@
       answer: 0,
       wrong: { 1: "The bureau is not audited by Cobham's checks.", 2: "The user entity's own controls are relevant under ISA 402.", 3: "Some substantive work on a material cost is always needed." },
       why: "ISA 402 asks the auditor to understand the user entity's controls over the service. If Cobham's review is effective, testing it can give evidence over the bureau's processing.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6c-08", o: "d6c", type: "mr", marks: 2, diff: 2,
@@ -705,7 +705,7 @@
       answer: [0, 2],
       wrong: { 1: "Profitability does not affect the client's figures.", 3: "Location is not a factor ISA 402 names.", 4: "Dividends are irrelevant to the client's audit." },
       why: "The user auditor needs to know what the service is, how much it matters to the client's internal control, and what transactions it handles and how material they are.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6c-09", o: "d6c", type: "mc", marks: 2, diff: 3,
@@ -719,7 +719,7 @@
       answer: 3,
       wrong: { 0: "The report gives no evidence for the last three months.", 1: "The report is still useful for nine months.", 2: "The client's year end is not changed for the audit." },
       why: "The type 2 report gives evidence for its own period only. For the gap, the auditor can ask about changes in controls, test Harbury's own controls, or do more substantive work.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6c-10", o: "d6c", type: "mc", marks: 2, diff: 2,
@@ -733,7 +733,7 @@
       answer: 2,
       wrong: { 0: "A proof in total is a substantive analytical procedure.", 1: "Agreeing totals to the ledger is a test of detail.", 3: "Agreeing payments to the bank is a test of detail." },
       why: "A type 2 report is evidence about the operation of controls, used in assessing control risk. The other three test the wages figures directly, so they are substantive procedures.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6c-11", o: "d6c", type: "match", marks: 2, diff: 2,
@@ -747,7 +747,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "The service auditor reports on the service organisation's controls and the user auditor on the client's statements. Outsourcing can restrict access to records, but the client's directors remain responsible for its financial statements.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6c-12", o: "d6c", type: "mc", marks: 2, diff: 2,
@@ -761,7 +761,7 @@
       answer: 0,
       wrong: { 1: "Fee changes do not affect the client's figures.", 2: "Other clients' names are confidential and irrelevant.", 3: "Expansion plans do not affect the client's figures." },
       why: "Fraud, non-compliance with laws and uncorrected misstatements at the service organisation could affect the client's financial statements, so the auditor must ask about them and consider their effect.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6c-13", o: "d6c", type: "mc", marks: 2, diff: 1,
@@ -770,7 +770,7 @@
       answer: 0,
       wrong: { 1: "The service auditor reports on the service organisation's controls.", 2: "Internal auditors are the client's employees.", 3: "A component auditor audits part of a group." },
       why: "In ISA 402, the client is the user entity and its auditor the user auditor; the service auditor reports on controls at the service organisation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6c-14", o: "d6c", type: "mc", marks: 2, diff: 3,
@@ -784,7 +784,7 @@
       answer: 3,
       wrong: { 0: "Exceptions at the bureau affect Duxford's payroll.", 1: "The exceptions show the control did not operate effectively.", 2: "The report must reflect what was found." },
       why: "Exceptions show the leavers control did not operate effectively, so payments to people who had left may be overstated. The auditor reassesses control risk and does more substantive work.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6c-15", o: "d6c", type: "mc", marks: 2, diff: 2,
@@ -798,7 +798,7 @@
       answer: 0,
       wrong: { 1: "Directors remain responsible for the financial statements.", 2: "Ashby's own auditor still audits Ashby.", 3: "Outsourcing does not change the audit requirement." },
       why: "With records and controls held by a third party, the auditor may find it harder to obtain evidence directly, which is why ISA 402 requires an understanding of the provider and its controls.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // d6d: referring to others in the auditor's report
     {
@@ -813,7 +813,7 @@
       answer: 3,
       wrong: { 0: "Naming the expert is not permitted in this case.", 1: "Responsibility is never shared.", 2: "An Other Matter paragraph is not used to mention experts." },
       why: "An unmodified auditor's report does not refer to an auditor's expert unless law or regulation requires it, as a reference could suggest that responsibility for the opinion is shared.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6d-02", o: "d6d", type: "mc", marks: 2, diff: 2,
@@ -827,7 +827,7 @@
       answer: 3,
       wrong: { 0: "The auditor has sole responsibility for the opinion.", 1: "A required reference does not modify the opinion.", 2: "Directors' approval is not relevant to the report." },
       why: "Where law or regulation requires a reference to an auditor's expert, the report must state that the reference does not reduce the auditor's responsibility for the opinion.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6d-03", o: "d6d", type: "mc", marks: 2, diff: 2,
@@ -836,7 +836,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct.", 1: "Statement 1 is also correct.", 3: "Both reflect ISA 620." },
       why: "ISA 620 allows a reference where it is relevant to understanding a modification, and then requires the report to say the reference does not reduce the auditor's responsibility.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6d-04", o: "d6d", type: "mc", marks: 2, diff: 2,
@@ -850,7 +850,7 @@
       answer: 0,
       wrong: { 1: "Reports do not thank or credit internal audit.", 2: "The opinion is the external auditor's alone.", 3: "Emphasis of Matter draws attention to matters in the financial statements, not to audit methods." },
       why: "The external auditor has sole responsibility for the opinion and it is not reduced by using internal audit's work, so the report does not mention that work.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6d-05", o: "d6d", type: "mc", marks: 2, diff: 2,
@@ -864,7 +864,7 @@
       answer: 2,
       wrong: { 0: "Confidentiality is not the reason given by the ISAs.", 1: "ISA 620 permits experts.", 3: "The auditor alone decides the report's content." },
       why: "Users might read a reference as dividing responsibility or as a hint that the opinion is less certain, so ISA 620 permits one only when law requires it or it explains a modification.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6d-06", o: "d6d", type: "match", marks: 2, diff: 2,
@@ -878,7 +878,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 0, 1],
       why: "A reference is allowed where law requires it or where it helps explain a modified opinion, always stating responsibility is not reduced. A client's wish is not enough, and internal audit's work is not mentioned.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6d-07", o: "d6d", type: "mc", marks: 2, diff: 2,
@@ -892,7 +892,7 @@
       answer: 1,
       wrong: { 0: "Naming the service auditor is not permitted here.", 2: "This would wrongly suggest shared responsibility.", 3: "Payroll is within the scope of the audit." },
       why: "ISA 402 does not allow an unmodified report to refer to the service auditor's work unless law or regulation requires it; the user auditor is solely responsible.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6d-08", o: "d6d", type: "mr", marks: 2, diff: 2,
@@ -907,30 +907,30 @@
       answer: [0, 2],
       wrong: { 1: "Responsibility is never transferred.", 3: "Experts are not named in an unmodified report unless required.", 4: "A service auditor is mentioned only if law requires or a modification calls for it." },
       why: "References are exceptions, allowed where required by law or relevant to a modification, and they must state that the auditor's responsibility is not reduced.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6d-09", o: "d6d", type: "mc", marks: 2, diff: 3,
-      stem: "The auditor of Hexley Ltd qualifies the opinion because Hexley's property figure differs materially from its auditor's expert's valuation. The basis for opinion section names the expert. Which statement must also appear?",
+      stem: "Hexley Ltd's payroll is run by a bureau. The service auditor's type 2 report states that the bureau's controls over leavers did not operate for most of the year, and the auditor of Hexley, unable to obtain enough other evidence, qualifies the opinion on wages and salaries. Which statement about referring to the service auditor's report is correct?",
       options: [
-        "That naming the expert does not reduce the auditor's responsibility",
-        "That the expert takes part of the responsibility for the qualification",
-        "That the directors may appoint a different expert",
-        "That the expert's fee was paid by Hexley"
+        "It may be referred to if this helps users understand the qualification",
+        "It must be referred to, because it is the source of the modification",
+        "It may not be referred to, because the opinion is modified",
+        "It may be referred to only if Hexley's directors agree"
       ],
       answer: 0,
-      wrong: { 1: "The qualification is the auditor's decision alone.", 2: "This is not a required statement.", 3: "Fees are not disclosed in this way." },
-      why: "The reference helps users understand the modification, which ISA 620 allows, but the report must state that the reference does not reduce the auditor's responsibility for the opinion.",
-      rev: []
+      wrong: { 1: "ISA 402 permits a reference that helps explain a modification; it does not require one.", 2: "A modified opinion is exactly the case in which a reference may be made.", 3: "The content of the auditor's report is the auditor's decision, not the directors'." },
+      why: "ISA 402 allows the user auditor to refer to the service auditor's work where this is relevant to understanding a modified opinion. The report then states that the reference does not reduce the user auditor's responsibility.",
+      rev: ['fact']
     },
     {
-      id: "d6d-10", o: "d6d", type: "mc", marks: 2, diff: 1,
-      stem: "Where an auditor's report refers to an auditor's expert, it must state that the reference ________ the auditor's responsibility for the opinion.\nWhich words correctly complete this sentence?",
-      options: ["shares", "does not reduce", "transfers part of", "limits"],
+      id: "d6d-10", o: "d6d", type: "mc", marks: 2, diff: 2,
+      stem: "The auditor of Ormsby Ltd qualifies the opinion because the inventory figure differs materially from the valuation by its auditor's expert, and names the expert to explain the qualification. In which section of the auditor's report is the reference most likely to appear?",
+      options: ["Key Audit Matters", "Basis for Qualified Opinion", "Other Information", "Report on Other Legal and Regulatory Requirements"],
       answer: 1,
-      wrong: { 0: "Responsibility is not shared.", 2: "No part of the responsibility is transferred.", 3: "Responsibility is not limited." },
-      why: "ISA 620 requires any reference to state that it does not reduce the auditor's responsibility, so users do not think the expert shares it.",
-      rev: []
+      wrong: { 0: "Key audit matters are reported for listed entities, and a matter giving rise to a modification is not described there.", 2: "Other information is the rest of the annual report, which the auditor reads but does not audit.", 3: "That section covers duties set by local law, not the reason for the modification." },
+      why: "The Basis for Qualified Opinion section describes the matter that gives rise to the modification, so a reference that helps users understand it belongs there, together with the statement that it does not reduce the auditor's responsibility.",
+      rev: ['fact']
     },
     {
       id: "d6d-11", o: "d6d", type: "mc", marks: 2, diff: 2,
@@ -944,7 +944,7 @@
       answer: 2,
       wrong: { 0: "The auditor's responsibilities are a required section.", 1: "Key audit matters are required for listed entities.", 3: "The opinion is the report's core." },
       why: "Without a legal requirement, an unmodified report does not refer to an auditor's expert. The other items are normal parts of the auditor's report.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6d-12", o: "d6d", type: "mc", marks: 2, diff: 2,
@@ -958,7 +958,7 @@
       answer: 3,
       wrong: { 0: "Using an expert does not pass responsibility to the expert.", 1: "Responsibility is not shared.", 2: "Directors are responsible for the statements, but the opinion is the auditor's." },
       why: "The auditor has sole responsibility for the opinion expressed, and using an expert does not reduce it. The auditor may have its own claim against the expert, but that does not change its duty.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -978,7 +978,7 @@
           answer: 2,
           wrong: { 0: "Being engaged by the auditor is what makes Rowan an auditor's expert.", 1: "A first engagement is not in itself a threat.", 3: "Expertise outside accounting is the point of using an expert." },
           why: "A business relationship with the client, here fees for managing warehouses, threatens the expert's objectivity. ISA 620 requires the auditor to evaluate objectivity and consider another expert.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d6-01-2", type: "mr", marks: 2, diff: 2,
@@ -993,7 +993,7 @@
           answer: [0, 2],
           wrong: { 1: "Qualification does not remove the need to evaluate the work.", 3: "The finance director's approval is not evidence of reasonableness.", 4: "The fee says nothing about the valuation." },
           why: "ISA 620 requires the auditor to evaluate the expert's assumptions and methods and the relevance, completeness and accuracy of source data such as floor areas.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d6-01-3", type: "match", marks: 2, diff: 2,
@@ -1007,7 +1007,7 @@
           cols: ["Yes", "No"],
           answer: [0, 0, 0, 1],
           why: "The reporting line supports objectivity, qualifications show competence, and routine controls testing involves little judgement. ISA 610, however, requires the auditor to evaluate the work and reperform some of it.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d6-01-4", type: "mc", marks: 2, diff: 3,
@@ -1021,7 +1021,7 @@
           answer: 1,
           wrong: { 0: "A type 1 report does not test operation over a period.", 2: "The report is about controls, not the payroll figures.", 3: "Reliance needs a type 2 report covering the year." },
           why: "A type 1 report covers the description and design of controls at a date. It helps understanding, but reliance on controls needs a type 2 report, or other tests, covering Fernhill's year.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d6-01-5", type: "mc", marks: 2, diff: 2,
@@ -1035,10 +1035,10 @@
           answer: 3,
           wrong: { 0: "An unmodified report does not name an auditor's expert unless law requires it.", 1: "Internal audit's work is not mentioned in the report.", 2: "Responsibility is never shared." },
           why: "An unmodified report refers to neither the auditor's expert nor internal audit: the auditor alone is responsible for the opinion, and mentioning others could suggest otherwise.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };

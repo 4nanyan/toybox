@@ -9,11 +9,11 @@
         { h: "Different aims", t: "A **not-for-profit** body, such as a charity, club or public body, exists to deliver its **objectives**, not profit. Users want to know funds were **used for the purposes given** and spent with **value for money**." },
         { h: "Same audit method", t: "The **ISAs still apply**: understand the entity, assess risk, set materiality, gather evidence. The risks and the users differ, so the work is aimed differently." },
         { h: "Cash income", t: "Donations, collections and event takings are often in **cash** with no invoice or contract, so **completeness of income** is a key risk and theft is easy." },
-        { h: "Restricted funds", t: "Grants and gifts may carry **conditions** on how they are spent. Spending outside them breaches the terms, may mean **repayment**, and must be shown separately in the accounts." },
+        { h: "Restricted funds", t: "Grants and gifts may carry **conditions** on how they are spent. Spending outside them may mean **repayment**; restricted funds are shown separately. A grant kept only once a **condition** is met is not income until then." },
         { h: "Weak controls", t: "Few paid staff, **volunteers** and trustees without finance skills mean little **segregation of duties** and informal controls, so audits are often **mainly substantive**." },
         { h: "Compliance", t: "The body must keep within its **governing document** (constitution) and the law that governs charities and tax. Spending outside its **objects** is a serious breach." },
         { h: "Going concern", t: "Many depend on **donations and grants** that may stop. Check budgets, cash forecasts and **confirmation of future funding**." },
-        { h: "Materiality and reporting", t: "Materiality is often based on **total income or expenditure**, and may be set **lower** because of public interest. Some bodies need extra reports, such as on **regularity** or value for money." }
+        { h: "Materiality and reporting", t: "The ISAs set no percentage. In practice it is often **0.5% to 1%** of **total income or expenditure**, and may be set **lower** because of public interest. Some bodies need extra reports, such as on **regularity**." },
       ],
       visual: {
         kind: "compare", title: "Company audit and charity audit",
@@ -71,7 +71,7 @@
       answer: 0,
       wrong: { 1: "Earnings per share applies to listed companies with shareholders.", 2: "Tax is one concern, not the main one.", 3: "Charities do not pay dividends." },
       why: "Donors, funders and regulators of a not-for-profit body want to know their money was spent on the purposes they gave it for, and spent well, not what return it earned.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d7a-02", o: "d7a", type: "mr", marks: 2, diff: 2,
@@ -86,7 +86,7 @@
       answer: [0, 2],
       wrong: { 1: "Analysts' forecasts apply to listed companies.", 3: "Hedging is unusual for a small charity.", 4: "Goodwill arises on business combinations, rare here." },
       why: "With few paid staff, one volunteer may collect, count and bank cash, so duties are not segregated, and cash given with no paperwork may go unrecorded or be stolen.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d7a-03", o: "d7a", type: "mc", marks: 2, diff: 2,
@@ -100,7 +100,7 @@
       answer: 2,
       wrong: { 0: "The risk is income missing, not income recorded that did not happen.", 1: "The process concerns income, not spending.", 3: "The building is not affected by cash collection." },
       why: "With one person handling cash unsupervised and banking late, cash can be lost or taken before it is recorded, so recorded income may be incomplete.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d7a-04", o: "d7a", type: "mc", marks: 2, diff: 2,
@@ -114,7 +114,7 @@
       answer: 3,
       wrong: { 0: "Starting from the ledger cannot find cash that was never recorded.", 1: "Representations alone are weak on completeness.", 2: "Analytical review helps but is less direct than observing the count." },
       why: "Observing sealed tins opened and counted by two people, then tracing the count sheets to paying-in slips and the bank, tests that cash collected is all recorded.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d7a-05", o: "d7a", type: "match", marks: 2, diff: 2,
@@ -127,15 +127,15 @@
       cols: ["Completeness of income", "Misuse of restricted funds", "Going concern"],
       answer: [0, 1, 2],
       why: "Cash with no paperwork threatens completeness of income. A grant tied to one purpose is a restricted fund that could be spent elsewhere. Losing main funding casts doubt on whether the trust can continue.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d7a-06", o: "d7a", type: "num", marks: 2, diff: 1,
       stem: "The auditor of Brookfield Community Trust sets materiality at 1% of total income. Total income for the year is $2,450,000. What is materiality, to the nearest $?",
       answer: { value: 24500, dp: 0, unit: "$" },
       steps: ["Total income: $2,450,000", "Materiality = 1% × $2,450,000 = $24,500"],
-      why: "For a not-for-profit body, which does not aim at profit, materiality is usually based on total income or expenditure rather than profit before tax.",
-      rev: []
+      why: "ISA 320 sets no percentage, but for a not-for-profit body, which does not aim at profit, common practice is to base materiality on total income or expenditure rather than profit before tax.",
+      rev: ['solve', 'fact']
     },
     {
       id: "d7a-07", o: "d7a", type: "mc", marks: 2, diff: 2,
@@ -148,8 +148,8 @@
       ],
       answer: 1,
       wrong: { 0: "This applies 5% to 10% to the surplus, a profit-style benchmark.", 2: "This applies 5% to 10% to income, the range used for profit.", 3: "This uses expenditure, not the income benchmark stated." },
-      why: "0.5% × $4.8m = $24,000 and 1% × $4.8m = $48,000. Income is a suitable benchmark because a charity's surplus is not its aim and can be small or volatile.",
-      rev: []
+      why: "0.5% × $4.8m = $24,000 and 1% × $4.8m = $48,000. Income is a suitable benchmark because a charity's surplus is not its aim and can be small or volatile; the percentage range is common practice, not set by the ISAs.",
+      rev: ['solve', 'fact']
     },
     {
       id: "d7a-08", o: "d7a", type: "mc", marks: 2, diff: 2,
@@ -163,7 +163,7 @@
       answer: 3,
       wrong: { 0: "Charities do prepare financial statements.", 1: "Trustees often lack finance training.", 2: "Many charities have restricted funds." },
       why: "Donors, funders and the public are sensitive to any misuse of money given for good causes, so smaller misstatements can influence their decisions, which lowers materiality.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d7a-09", o: "d7a", type: "mc", marks: 2, diff: 2,
@@ -177,7 +177,7 @@
       answer: 0,
       wrong: { 1: "This shows receipt, not how the money was spent.", 2: "Depreciation does not show the grant's use.", 3: "A total comparison cannot show spending matched the grant's purpose." },
       why: "Reading the grant agreement shows its conditions; agreeing the spending charged to the grant to invoices shows it was on the youth programme. Unspent money should be shown as restricted.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d7a-10", o: "d7a", type: "mc", marks: 2, diff: 2,
@@ -186,7 +186,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: income, often cash, carries real risk.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct." },
       why: "Some not-for-profit bodies, especially public bodies and regulated charities, need extra reporting, such as on regularity or value for money. Their income, often in cash, carries a real completeness risk.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d7a-11", o: "d7a", type: "mc", marks: 2, diff: 2,
@@ -200,7 +200,7 @@
       answer: 0,
       wrong: { 1: "With one paid person there is little segregation to rely on.", 2: "The trustees' review is not a substitute for audit evidence.", 3: "Items below materiality can add up to a material misstatement." },
       why: "Controls in small bodies are often informal with little segregation of duties, so testing them would give little comfort. The auditor gathers evidence mainly through substantive procedures.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d7a-12", o: "d7a", type: "mr", marks: 2, diff: 2,
@@ -215,7 +215,7 @@
       answer: [0, 2],
       wrong: { 1: "Petty cash at the year end says nothing about future funding.", 3: "Depreciation does not show whether the trust can continue.", 4: "Volunteers' hours do not affect funding." },
       why: "Whether the trust can continue depends on future cash. A forecast shows whether it can meet its costs, and funders' letters show whether new grants are likely to replace the one ending.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d7a-13", o: "d7a", type: "mc", marks: 2, diff: 1,
@@ -229,7 +229,7 @@
       answer: 3,
       wrong: { 0: "Misuse of restricted funds is a common charity risk.", 1: "Cash donations are a classic completeness risk.", 2: "Acting outside its objects is a compliance risk." },
       why: "Earnings per share matters to listed companies with shareholders. A charity has no share price, so that pressure does not arise; its risks centre on income, restricted funds and compliance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d7a-14", o: "d7a", type: "mc", marks: 2, diff: 2,
@@ -238,7 +238,7 @@
       answer: 2,
       wrong: { 0: "Economy is getting inputs at the lowest cost for the quality.", 1: "Efficiency is the output gained from the inputs used.", 3: "Equity is not one of the three Es of value for money." },
       why: "Value for money has three parts: economy (low cost inputs), efficiency (output per input) and effectiveness (meeting the objectives). Not-for-profit bodies are often judged on them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d7a-15", o: "d7a", type: "match", marks: 2, diff: 2,
@@ -251,7 +251,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1],
       why: "The ISAs apply to any audit. Trustees govern a charity and are responsible for its statements, as directors are for a company. A charity's surplus is not its aim, so materiality is usually based on income or expenditure.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d7a-16", o: "d7a", type: "mc", marks: 2, diff: 2,
@@ -265,21 +265,21 @@
       answer: 1,
       wrong: { 0: "Spending outside the objects matters even if small, and $40,000 may be material.", 2: "The facts must be understood before any report outside the entity.", 3: "No opinion is reached before the matter is investigated." },
       why: "The spending may breach the governing document. The auditor first finds out whether it was authorised and whether it falls within the objects, then considers the effect on the statements and any reporting duty.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d7a-17", o: "d7a", type: "mc", marks: 2, diff: 3,
-      stem: "Meadow Lane Trust received a $50,000 grant that must be repaid if not spent on a playground by next June. At the year end none has been spent, but all $50,000 is shown as income. What is the main risk?",
+      stem: "Meadow Lane Trust received a $50,000 grant. The agreement says the trust is entitled to keep it only as it is spent on a new playground, and any amount unspent by next June must be repaid. At the year end none has been spent, work has not started and the trustees have not yet decided whether to build the playground. All $50,000 is shown as income. What is the main risk?",
       options: [
-        "Income overstated; a possible repayment left out",
+        "Income is overstated and a liability for the grant is left out",
         "Expenditure on the playground is understated by $50,000",
         "The playground's carrying amount is overstated",
         "Cash at bank is understated"
       ],
       answer: 0,
       wrong: { 1: "Nothing has been spent, so no expenditure is missing.", 2: "No playground asset has been recorded yet.", 3: "The cash has been received and is in the bank." },
-      why: "The grant's condition has not been met and repayment is possible, so recognising it all as income may overstate income and omit a liability. The auditor reads the terms and considers the accounting.",
-      rev: []
+      why: "The trust is entitled to the grant only as the condition is met, and with no decision to build there is no assurance it will be. Until then the $50,000 is a liability (deferred income or repayable), so showing it all as income overstates income and omits the liability. The auditor reads the agreement and the trustees' minutes.",
+      rev: ['fact']
     },
     {
       id: "d7a-18", o: "d7a", type: "mc", marks: 2, diff: 2,
@@ -288,7 +288,7 @@
       answer: 1,
       wrong: { 0: "This divides by total income instead of total expenditure.", 2: "This is the share spent on other costs, such as fundraising and support.", 3: "This divides total expenditure by charitable spending, the wrong way round." },
       why: "$1.2m / $1.6m = 75%. Comparing this ratio with prior years and similar charities can show unusual shifts in spending, such as costs misclassified as charitable activities.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -303,7 +303,7 @@
           answer: 1,
           wrong: { 0: "This is 1% of the cash collections only.", 2: "This is 10% of total income.", 3: "This is 1% of the grant only." },
           why: "1% × total income of $1,500,000 = $15,000. Income is a suitable base for a charity, whose aim is not a surplus.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d7-01-2", type: "mr", marks: 2, diff: 2,
@@ -318,7 +318,7 @@
           answer: [0, 2],
           wrong: { 1: "Starting from recorded items cannot find cash never recorded.", 3: "Representations are weak evidence of completeness.", 4: "Casting checks arithmetic, not whether all cash was recorded." },
           why: "Completeness is tested from the source: observing the count and tracing count sheets forward to the bank shows that cash collected reached the records.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d7-01-3", type: "mc", marks: 2, diff: 2,
@@ -332,7 +332,7 @@
           answer: 1,
           wrong: { 0: "Receipt is not the main risk; use of the money is.", 2: "A comparison does not show the money was spent on the engines.", 3: "Inquiry alone is weak evidence." },
           why: "The grant is a restricted fund. The auditor checks its conditions, agrees the $380,000 spent to engine invoices, and checks the $120,000 not yet spent is still shown as restricted.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d7-01-4", type: "match", marks: 2, diff: 2,
@@ -346,7 +346,7 @@
           cols: ["Yes", "No"],
           answer: [0, 0, 1, 0],
           why: "Unsupervised cash handling threatens completeness, and trustees without finance skills are less likely to spot errors. Buying engines with grant money is not itself a going concern risk; losing half the grant is.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d7-01-5", type: "mc", marks: 2, diff: 2,
@@ -360,10 +360,10 @@
           answer: 3,
           wrong: { 0: "Controls over the tins are weak, so they cannot be relied on.", 1: "Trustees lack finance skills and their review is not audit evidence.", 2: "Cash income is $600,000 and a key risk." },
           why: "With three staff, volunteers handling cash and little segregation of duties, controls give little assurance, so the auditor relies mainly on substantive procedures.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };
