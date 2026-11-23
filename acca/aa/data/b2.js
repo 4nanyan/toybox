@@ -359,7 +359,7 @@
       answer: 2,
       wrong: { 0: "An answer that conflicts with other evidence cannot simply be accepted.", 1: "The conflict must be resolved: it may also cast doubt on the director's other answers.", 3: "Recording a contradiction without following it up is not a critical assessment of evidence." },
       why: "Scepticism includes alertness to evidence that contradicts other evidence and doubts about the reliability of answers to enquiries. The auditor resolves the inconsistency, for example by reviewing the claims, and considers what it means for other evidence.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "b2b-05", o: "b2b", type: "mc", marks: 2, diff: 2,

@@ -300,7 +300,7 @@
       answer: 2,
       wrong: { 0: "A larger sample from the same ledger still could not find suppliers left out of it.", 1: "Control risk is the client's controls failing; the issue here is the auditor's choice of population.", 3: "Supplier statements are reliable, but testing the wrong population still leaves the omission undetected." },
       why: "A liability left out of the ledger cannot be selected from the ledger, so the procedure cannot meet its objective. Using an inappropriate population is a non-sampling risk; the population should be suppliers generally, such as the list of all suppliers or after-date payments.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "d3a-07", o: "d3a", type: "match", marks: 2, diff: 2,

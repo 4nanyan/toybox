@@ -212,7 +212,7 @@
       answer: 1,
       wrong: { 0: "The engagement letter is agreed at the start, not the test at the end.", 2: "Management accounts may help but are not the standard.", 3: "Employees' agreement has nothing to do with audit evidence." },
       why: "ISA 330 requires the auditor to conclude whether sufficient appropriate evidence has been obtained; the overall review is where that conclusion is reached.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4a-02", o: "e4a", type: "mr", marks: 2, diff: 2,
@@ -221,7 +221,7 @@
       answer: [0, 1],
       wrong: { 2: "Fees are not the purpose of the review.", 3: "The review complements detailed testing; it does not replace it.", 4: "The interim audit has already happened, and timetables are not the purpose." },
       why: "The overall review checks that the statements make sense as a whole and may reveal risks not recognised earlier, which then need more work.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4a-03", o: "e4a", type: "mc", marks: 2, diff: 2,
@@ -230,7 +230,7 @@
       answer: 0,
       wrong: { 1: "A risk found now affects this year's opinion and must be dealt with now.", 2: "Earlier testing did not address the newly found risk.", 3: "A representation cannot replace the evidence needed." },
       why: "ISA 520 says that if final analytical procedures identify a previously unrecognised risk, the auditor revises the risk assessment and modifies the planned procedures.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4a-04", o: "e4a", type: "mc", marks: 2, diff: 2,
@@ -239,7 +239,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: presentation and disclosure can mislead even if balances are right.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct: that is the review's purpose." },
       why: "Correct balances can still be presented or disclosed in a misleading way, so the auditor reviews the statements as a whole before forming the opinion.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4a-05", o: "e4a", type: "mc", marks: 2, diff: 3,
@@ -248,7 +248,7 @@
       answer: 3,
       wrong: { 0: "Without sufficient evidence on a material item, an unmodified opinion is not possible.", 1: "Adverse is for misstatement found, not missing evidence.", 2: "A disclaimer is for possible effects that are pervasive." },
       why: "If sufficient appropriate evidence cannot be obtained, the opinion is modified. Material but not pervasive possible effects lead to a qualified opinion.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4a-06", o: "e4a", type: "mc", marks: 2, diff: 1,
@@ -257,7 +257,7 @@
       answer: 1,
       wrong: { 0: "ISA 315 covers identifying and assessing risks.", 2: "ISA 530 covers audit sampling.", 3: "ISA 580 covers written representations." },
       why: "ISA 520 Analytical Procedures requires them near the end of the audit to help decide whether the statements are consistent with the auditor's understanding.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4a-07", o: "e4a", type: "match", marks: 2, diff: 2,
@@ -266,7 +266,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "The overall review is required on every audit, at the end, and checks the statements against the auditor's knowledge; it may reveal gaps that need more work.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4a-08", o: "e4a", type: "mc", marks: 2, diff: 2,
@@ -275,7 +275,7 @@
       answer: 2,
       wrong: { 0: "The senior reviews assistants' work but does not take responsibility for the report.", 1: "The finance director is client management, not part of the audit.", 3: "The audit committee oversees reporting but does not sign off the audit." },
       why: "ISA 220 makes the engagement partner responsible for being satisfied, through review, that the evidence supports the conclusions and the report before it is dated.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4a-09", o: "e4a", type: "mc", marks: 2, diff: 2,
@@ -284,7 +284,7 @@
       answer: 3,
       wrong: { 0: "An unexplained jump is a warning sign, not proof of good performance.", 1: "Materiality is not set by changes in margin.", 2: "A margin rise may point to overstated inventory, the opposite of proof." },
       why: "Final analytical review looks for changes that do not fit the auditor's understanding. An unexplained margin rise may mean overstated inventory or understated costs.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4a-10", o: "e4a", type: "mc", marks: 2, diff: 2,
@@ -293,7 +293,7 @@
       answer: 3,
       wrong: { 0: "This is the review's central purpose.", 1: "This is a purpose: the statements are seen as a whole.", 2: "This is a purpose: new risks lead to more work." },
       why: "Tests of controls are designed at planning and done at the interim audit; the overall review comes at completion.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4a-11", o: "e4a", type: "mr", marks: 2, diff: 3,
@@ -302,7 +302,7 @@
       answer: [0, 1],
       wrong: { 2: "Share price movements are not a review matter.", 3: "Staff satisfaction does not bear on the evidence.", 4: "Budget matters to the firm but not to whether the evidence is sufficient." },
       why: "File reviews check that work supports conclusions and that significant matters are resolved, so the evidence is sufficient before the report is signed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4a-12", o: "e4a", type: "mc", marks: 2, diff: 1,
@@ -311,7 +311,7 @@
       answer: 1,
       wrong: { 0: "Acceptance comes long before any evidence exists.", 2: "After the report it is too late to affect the opinion.", 3: "It is a requirement of the ISAs, not a client option." },
       why: "The overall review is a completion procedure, performed once fieldwork is done and before the auditor's report is signed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4a-13", o: "e4a", type: "mc", marks: 2, diff: 3,
@@ -320,7 +320,7 @@
       answer: 0,
       wrong: { 1: "Correcting the sample errors does not deal with others that may exist.", 2: "A control failure suggests errors beyond the sample.", 3: "The fee is irrelevant to the evidence." },
       why: "Misstatements that point to a control failure may mean others remain undetected; the auditor considers whether more evidence is needed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4a-14", o: "e4a", type: "match", marks: 2, diff: 2,
@@ -329,7 +329,7 @@
       cols: ["Proceed to the report", "Perform further procedures", "Modify the opinion"],
       answer: [0, 1, 2],
       why: "Sufficient evidence allows the report to proceed. A new risk calls for more procedures. If evidence cannot be obtained on a material matter, the opinion is modified.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4a-15", o: "e4a", type: "mc", marks: 2, diff: 2,
@@ -338,7 +338,7 @@
       answer: 2,
       wrong: { 0: "Controls are the client's; the review does not change them.", 1: "Inherent risk belongs to the client's business and is not lowered by audit work.", 3: "Materiality is still needed to judge the findings." },
       why: "The review is a final check that lowers detection risk: it may reveal misstatements or gaps that detailed work did not, before the opinion is given.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // e4b: final review procedures
     {
@@ -348,7 +348,7 @@
       answer: [0, 1],
       wrong: { 2: "The count is fieldwork done at the year end, not a final review step.", 3: "Confirmations are substantive fieldwork.", 4: "Documenting controls is done at planning." },
       why: "At completion the auditor checks disclosures, often with a checklist, and reads the other information for material inconsistencies.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4b-02", o: "e4b", type: "mc", marks: 2, diff: 2,
@@ -357,7 +357,7 @@
       answer: 0,
       wrong: { 1: "The opinion is not modified for a misstatement of the other information, and nothing has been concluded yet.", 2: "The report describes it only if a misstatement remains uncorrected after discussion with management.", 3: "ISA 720 requires the auditor to respond to a material inconsistency, even though the chair's statement is not audited." },
       why: "ISA 720 requires the auditor to discuss a material inconsistency with management, doing other procedures as needed, to conclude whether the statements or the other information are misstated before deciding how to report.",
-      rev: []
+      rev: ['fact']
     },
     {
       id: "e4b-03", o: "e4b", type: "mc", marks: 2, diff: 2,
@@ -366,7 +366,7 @@
       answer: 1,
       wrong: { 0: "Sixty days is the file assembly period, not the quality review deadline.", 2: "The review must affect this year's report, so it comes first.", 3: "It is required for listed entity audits, not optional." },
       why: "An engagement quality review is required for listed entities and must be completed before the auditor's report is dated.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4b-04", o: "e4b", type: "match", marks: 2, diff: 2,
@@ -375,7 +375,7 @@
       cols: ["Statements fit the auditor's understanding", "Material inconsistencies in the annual report", "Required disclosures included"],
       answer: [0, 1, 2],
       why: "Analytics test whether figures make sense; reading the other information finds inconsistencies with the statements; the checklist confirms required disclosures.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4b-05", o: "e4b", type: "mc", marks: 2, diff: 1,
@@ -384,7 +384,7 @@
       answer: 2,
       wrong: { 0: "Policies should be appropriate under the framework, not chosen to inflate profit.", 1: "The tax authority does not approve accounting policies.", 3: "Policies must suit the entity, not be copied." },
       why: "The auditor checks that policies are appropriate under the framework, applied consistently and adequately disclosed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4b-06", o: "e4b", type: "mc", marks: 2, diff: 2,
@@ -393,7 +393,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: adjustments must be put through.", 1: "Statement 1 is also correct: events up to the report date are covered.", 3: "Both are final review procedures." },
       why: "The auditor covers events up to the report date and checks that the final statements include the adjustments agreed with management.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4b-07", o: "e4b", type: "mc", marks: 2, diff: 2,
@@ -402,7 +402,7 @@
       answer: 3,
       wrong: { 0: "The opinion does not cover the other information.", 1: "Notes are part of the financial statements; the other information is separate.", 2: "Management prepares the other information." },
       why: "ISA 720 requires the auditor to read the other information and consider whether it is materially inconsistent with the statements or with knowledge from the audit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4b-08", o: "e4b", type: "mr", marks: 2, diff: 2,
@@ -411,7 +411,7 @@
       answer: [0, 1],
       wrong: { 2: "Budgets are a basis for comparison, not a figure the statements must match.", 3: "Profit may rise or fall; the auditor checks fair presentation.", 4: "The bank does not approve the statements." },
       why: "The auditor checks that final statements agree to the audited figures and records and comply with the framework and legal requirements.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4b-09", o: "e4b", type: "mc", marks: 2, diff: 2,
@@ -420,7 +420,7 @@
       answer: 2,
       wrong: { 0: "Review goes upward, from more junior to more senior.", 1: "The client does not review audit working papers.", 3: "The partner relies on earlier reviews by the senior and manager." },
       why: "Work is reviewed by more experienced staff in turn: the senior reviews assistants, the manager reviews the file and the engagement partner gives final sign-off.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4b-10", o: "e4b", type: "mc", marks: 2, diff: 3,
@@ -429,7 +429,7 @@
       answer: 0,
       wrong: { 1: "The analytics do not point to understated revenue.", 2: "Higher payables would more likely link to more inventory, not less.", 3: "Analytics flag unexpected relationships; they prove nothing." },
       why: "Payables rising far faster than activity, with unchanged terms, may mean misstatement or slower payment from cash strain, both of which need further work.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4b-11", o: "e4b", type: "mc", marks: 2, diff: 2,
@@ -438,7 +438,7 @@
       answer: 3,
       wrong: { 0: "This is a completion procedure under ISA 450.", 1: "This is a completion procedure under ISA 580.", 2: "Going concern is concluded at completion." },
       why: "The audit strategy is set and communicated at planning; the other three are completion procedures.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4b-12", o: "e4b", type: "match", marks: 2, diff: 2,
@@ -447,7 +447,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "The partner must be satisfied before dating the report, and review points must be resolved. The quality reviewer is independent of the team, and the client never reviews the auditor's file.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4b-13", o: "e4b", type: "mc", marks: 2, diff: 1,
@@ -456,7 +456,7 @@
       answer: 1,
       wrong: { 0: "A sampling plan selects items to test, not disclosures.", 2: "A bank confirmation gives evidence on bank balances.", 3: "The engagement letter sets the terms of the audit." },
       why: "A disclosure checklist lists the required disclosures, helping the auditor confirm none is missing.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4b-14", o: "e4b", type: "mc", marks: 2, diff: 3,
@@ -465,7 +465,7 @@
       answer: 3,
       wrong: { 0: "A material undisclosed claim may misstate the statements.", 1: "Altering minutes would be improper.", 2: "A key audit matter cannot replace a required disclosure." },
       why: "The final review checks that disclosures are complete; an unexplained claim needs evidence on its likely outcome and then a provision or disclosure.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4b-15", o: "e4b", type: "mc", marks: 2, diff: 2,
@@ -474,7 +474,7 @@
       answer: 1,
       wrong: { 0: "Attendance is not the purpose.", 2: "The auditor does not approve directors' pay.", 3: "Minutes do not test payroll controls." },
       why: "Minutes may reveal subsequent events, such as a lost customer or a claim, that must be adjusted for or disclosed before the report is signed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // e4c: why uncorrected misstatements matter
     {
@@ -484,7 +484,7 @@
       cols: ["Factual", "Judgemental", "Projected"],
       answer: [0, 1, 2],
       why: "A duplicate posting is beyond doubt, so factual. A disagreement over an allowance is judgemental. An error estimated from a sample is projected.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4c-02", o: "e4c", type: "mc", marks: 2, diff: 1,
@@ -493,7 +493,7 @@
       answer: 3,
       wrong: { 0: "Projected misstatements are accumulated and evaluated.", 1: "Many misstatements below materiality can add up; they are accumulated.", 2: "Judgemental misstatements are accumulated too." },
       why: "ISA 450 requires the auditor to accumulate all misstatements identified except those that are clearly trivial.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4c-03", o: "e4c", type: "mc", marks: 2, diff: 2,
@@ -502,7 +502,7 @@
       answer: 3,
       wrong: { 0: "Misstatements are not reported to regulators as a rule.", 1: "Fees do not depend on misstatements.", 2: "Judgemental misstatements are included in the aggregate." },
       why: "Misstatements that are each immaterial may together make the statements materially misstated, so ISA 450 requires evaluation individually and in aggregate.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4c-04", o: "e4c", type: "mr", marks: 2, diff: 2,
@@ -511,7 +511,7 @@
       answer: [0, 1],
       wrong: { 2: "Clearly trivial items are by definition of no consequence.", 3: "How it was found does not make it material.", 4: "A routine account is not a qualitative reason for materiality." },
       why: "Materiality has a qualitative side: changing profit into loss or causing a covenant breach could influence users even if the amount is small.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4c-05", o: "e4c", type: "mc", marks: 2, diff: 2,
@@ -520,7 +520,7 @@
       answer: 2,
       wrong: { 0: "The auditor does not post the client's entries.", 1: "They must still be evaluated, alone and in aggregate.", 3: "Resignation is not the required first step." },
       why: "ISA 450 requires the auditor to understand why management will not correct misstatements and to take that into account when evaluating whether the statements are materially misstated.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4c-06", o: "e4c", type: "mc", marks: 2, diff: 2,
@@ -529,7 +529,7 @@
       answer: 0,
       wrong: { 1: "Materiality must not be raised just to avoid a problem.", 2: "Dropping items to stay under materiality is improper.", 3: "Approaching materiality is a warning that more work may be needed." },
       why: "If the total approaches materiality, there may be more than an acceptably low risk that undetected misstatements push it over, so more procedures may be needed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4c-07", o: "e4c", type: "mc", marks: 2, diff: 1,
@@ -538,7 +538,7 @@
       answer: 0,
       wrong: { 1: "The fee is the auditor's, not an item in the definition.", 2: "The tax charge is an amount, not a separate category.", 3: "Budgets are not reported items." },
       why: "ISA 450 defines a misstatement as a difference in the amount, classification, presentation or disclosure of an item from what the framework requires.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4c-08", o: "e4c", type: "mc", marks: 2, diff: 2,
@@ -547,7 +547,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: prior period uncorrected misstatements are considered.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: ISA 450 requires the communication." },
       why: "ISA 450 requires communication of uncorrected misstatements to those charged with governance and consideration of the effect of prior period ones on the current statements.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4c-09", o: "e4c", type: "mc", marks: 2, diff: 3,
@@ -556,7 +556,7 @@
       answer: 1,
       wrong: { 0: "Size alone does not decide materiality where fraud by management is suspected.", 2: "A possible fraud by a director is not of clearly no consequence.", 3: "The auditor does not post entries for the client." },
       why: "A misstatement from possible fraud by management is significant by nature: it raises questions about integrity and other evidence, whatever its size.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4c-10", o: "e4c", type: "match", marks: 2, diff: 2,
@@ -565,7 +565,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 0],
       why: "ISA 450 asks for all accumulated misstatements to be corrected, reassesses materiality on actual figures, and treats errors as possible signs of more. All uncorrected misstatements, not only factual ones, are communicated.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4c-11", o: "e4c", type: "mc", marks: 2, diff: 2,
@@ -574,7 +574,7 @@
       answer: 3,
       wrong: { 0: "They may or may not; it is not automatic.", 1: "The fee does not depend on corrections.", 2: "No law requires statements free of every immaterial error." },
       why: "ISA 450 asks for correction of all accumulated misstatements: correction improves accuracy and stops errors building up across periods.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4c-12", o: "e4c", type: "mc", marks: 2, diff: 2,
@@ -583,7 +583,7 @@
       answer: 3,
       wrong: { 0: "This takes 20% of the sample errors instead of scaling them up.", 1: "This is the error found in the sample only.", 2: "This scales up by three, not by five." },
       why: "A 20% sample represents one fifth of the population, so the projected misstatement is 9,000 ÷ 20% = $45,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4c-13", o: "e4c", type: "mr", marks: 2, diff: 3,
@@ -592,7 +592,7 @@
       answer: [0, 1],
       wrong: { 2: "Names of staff are not a documentation requirement.", 3: "Fees are not part of the audit evidence.", 4: "Copies of every invoice are not required." },
       why: "ISA 450 requires documentation of the clearly trivial amount, all misstatements accumulated and whether corrected, and the conclusion on whether uncorrected ones are material, with the basis.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4c-14", o: "e4c", type: "mc", marks: 2, diff: 2,
@@ -601,7 +601,7 @@
       answer: 2,
       wrong: { 0: "An omitted invoice is a factual misstatement.", 1: "An arithmetic error is factual.", 3: "Errors projected from a sample are projected misstatements." },
       why: "A judgemental misstatement arises when the auditor considers management's estimates or choice of policies unreasonable, such as an unrealistic useful life.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4c-15", o: "e4c", type: "mc", marks: 2, diff: 2,
@@ -610,7 +610,7 @@
       answer: 0,
       wrong: { 1: "Fees are not the concern.", 2: "Uncorrected misstatements are not disclosed in the notes as such.", 3: "Most arise from error or disagreement, not fraud." },
       why: "The opinion depends on whether the statements are free from material misstatement; uncorrected misstatements, alone or together, may mean they are not.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // e4d: evaluating uncorrected misstatements
     {
@@ -623,7 +623,7 @@
         "240,000 ÷ 3,200,000 x 100 = 7.5%."
       ],
       why: "All three overstate profit, so they add up. At 7.5% of profit before tax the total falls within the 5%-10% range, so the auditor must judge it, considering nature too.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4d-02", o: "e4d", type: "mc", marks: 2, diff: 1,
@@ -632,7 +632,7 @@
       answer: 2,
       wrong: { 0: "This uses 0.5%-1%, the guide for revenue.", 1: "This uses 1%-2%, the guide for total assets.", 3: "This uses 10%-20%, double the guide." },
       why: "5% of $4.8m is $240,000 and 10% is $480,000, so the guide gives a range of $240,000 to $480,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4d-03", o: "e4d", type: "mc", marks: 2, diff: 2,
@@ -641,7 +641,7 @@
       answer: 3,
       wrong: { 0: "The total is well below materiality and harmless in nature.", 1: "Adverse needs material and pervasive misstatement.", 2: "There is no lack of evidence." },
       why: "Uncorrected misstatements that are immaterial in total and in nature leave the statements free from material misstatement, so the opinion is unmodified.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4d-04", o: "e4d", type: "mc", marks: 2, diff: 2,
@@ -650,7 +650,7 @@
       answer: 1,
       wrong: { 0: "At 13% of profit before tax it is material, whatever its share of assets.", 2: "A balance due from a customer in liquidation with nothing expected is a factual loss.", 3: "It is confined to receivables, so it is not pervasive." },
       why: "260 ÷ 2,000 = 13% of profit before tax, above the 10% upper guide, so the misstatement is material; it affects only receivables.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4d-05", o: "e4d", type: "mc", marks: 2, diff: 2,
@@ -659,7 +659,7 @@
       answer: 0,
       wrong: { 1: "Emphasis of matter cannot deal with a misstatement.", 2: "The misstatement is material but confined to payables and expenses, so not pervasive.", 3: "The auditor has the evidence; the problem is a misstatement." },
       why: "240 ÷ 2,000 = 12% of profit before tax, so material; it affects only payables and expenses, so not pervasive: a qualified 'except for' opinion, with a Basis for Qualified Opinion section.",
-      rev: []
+      rev: ['fact']
     },
     {
       id: "e4d-06", o: "e4d", type: "mc", marks: 2, diff: 1,
@@ -668,7 +668,7 @@
       answer: 1,
       wrong: { 0: "Doubling materiality has no basis and would hide errors.", 2: "Materiality is the auditor's judgement, not the bank's.", 3: "Materiality is based on this year's actual results." },
       why: "ISA 450 requires the auditor to reassess materiality on the entity's actual financial results before evaluating the effect of uncorrected misstatements.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4d-07", o: "e4d", type: "num", marks: 2, diff: 2,
@@ -679,7 +679,7 @@
         "350,000 ÷ 25,000,000 x 100 = 1.4%."
       ],
       why: "Total assets are compared using the 1%-2% guide; 1.4% falls within it, so the auditor also considers the effect on profit before deciding.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4d-08", o: "e4d", type: "mr", marks: 2, diff: 2,
@@ -688,7 +688,7 @@
       answer: [0, 1],
       wrong: { 2: "Being factual does not by itself make it material.", 3: "When it was found does not matter.", 4: "Being under 5% points to immaterial, not material." },
       why: "Qualitative factors can make a small misstatement material: here it decides a covenant breach and directors' pay, both of which matter to users.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4d-09", o: "e4d", type: "match", marks: 2, diff: 3,
@@ -697,7 +697,7 @@
       cols: ["Material", "Not material"],
       answer: [1, 0, 0],
       why: "$90,000 is 1.5% of profit, below 5%. $720,000 is 12% and $660,000 is 11%, both above 10%, so material.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4d-10", o: "e4d", type: "mc", marks: 2, diff: 3,
@@ -706,7 +706,7 @@
       answer: 2,
       wrong: { 0: "The misstatements are clearly material.", 1: "Effects across many areas that reverse the result are pervasive, not confined.", 3: "There is no lack of evidence; the misstatements are known." },
       why: "Misstatements spread across many items that turn profit into a large loss affect the statements as a whole, so they are pervasive: an adverse opinion.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4d-11", o: "e4d", type: "mc", marks: 2, diff: 2,
@@ -715,7 +715,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: together they total $250,000, above materiality.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: $230,000 exceeds materiality." },
       why: "Misstatements are judged individually and in aggregate: $230,000 alone exceeds materiality, and five of $50,000 total $250,000, which also exceeds it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4d-12", o: "e4d", type: "mc", marks: 2, diff: 2,
@@ -724,7 +724,7 @@
       answer: 3,
       wrong: { 0: "This is 0.15% of revenue, well below the range.", 1: "This is 0.3% of revenue, below the range.", 2: "This is 0.45% of revenue, just below the range." },
       why: "0.5%-1% of $40m is $200,000-$400,000. Only $450,000, 1.1% of revenue, is above the range and so material.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4d-13", o: "e4d", type: "mc", marks: 2, diff: 2,
@@ -733,7 +733,7 @@
       answer: 2,
       wrong: { 0: "A material misstatement cannot be dealt with as a key audit matter alone.", 1: "The auditor has the evidence; the issue is misstatement.", 3: "An emphasis of matter is for matters properly presented, not misstatements." },
       why: "A material, not pervasive misstatement leads to a qualified opinion; the basis section describes the matter and quantifies its effects where practicable.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4d-14", o: "e4d", type: "num", marks: 2, diff: 3,
@@ -746,7 +746,7 @@
         "1,500,000 − 45,000 − 30,000 + 20,000 = $1,445,000."
       ],
       why: "Corrections can move profit both ways: overstated inventory and a missing accrual reduce profit, while removing a duplicated expense increases it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4d-15", o: "e4d", type: "mc", marks: 2, diff: 2,
@@ -755,7 +755,7 @@
       answer: 3,
       wrong: { 0: "Size against a benchmark is the starting point.", 1: "Turning profit into loss is a key qualitative factor.", 2: "Covenant effects are a key qualitative factor." },
       why: "Materiality depends on size and nature as users see them; who made an ordinary error does not affect users' decisions.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -770,7 +770,7 @@
           cols: ["Factual", "Judgemental", "Projected"],
           answer: [1, 0, 2],
           why: "The depreciation gap comes from disagreeing with management's estimate of useful life, so it is judgemental. The cut-off error is beyond doubt, factual. The sample-based figure is projected.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e4-01-2", type: "num", marks: 2, diff: 2,
@@ -781,7 +781,7 @@
             "195,000 ÷ 2,500,000 x 100 = 7.8%."
           ],
           why: "All three overstate profit, so they are added; the total is then compared with profit before tax.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e4-01-3", type: "mc", marks: 2, diff: 2,
@@ -790,7 +790,7 @@
           answer: 0,
           wrong: { 1: "Misstatements are judged in aggregate too, and together these are material.", 2: "The misstatements are confined to a few items, so not pervasive.", 3: "A disagreement over a judgement is a misstatement, not a lack of evidence." },
           why: "Uncorrected misstatements are judged alone and in aggregate; together these are material. They affect particular items only, so they are not pervasive and the opinion is qualified 'except for'.",
-          rev: []
+          rev: ['fact']
         },
         {
           id: "mtq-e4-01-4", type: "mc", marks: 2, diff: 2,
@@ -799,7 +799,7 @@
           answer: 2,
           wrong: { 0: "The financial statements show the right figure, so the opinion is not changed for this.", 1: "There is no pervasive misstatement in the statements.", 3: "The auditor must report a material misstatement of the other information." },
           why: "Under ISA 720 an uncorrected material misstatement of the other information is described in the Other Information section; the opinion on the statements is not modified for it.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e4-01-5", type: "mr", marks: 2, diff: 2,
@@ -808,10 +808,10 @@
           answer: [0, 1],
           wrong: { 2: "The auditor does not post the client's corrections.", 3: "Materiality must not be raised to avoid a modification.", 4: "The receivables work is done; projecting the sample errors is the right response." },
           why: "ISA 450 requires communication of uncorrected misstatements to those charged with governance and a written representation on management's view, with a summary attached.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['fact']
     }
   ]
 };

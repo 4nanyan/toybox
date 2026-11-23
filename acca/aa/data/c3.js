@@ -1521,7 +1521,7 @@
       answer: 0,
       wrong: { 1: "Comparing cost with later selling prices tests net realisable value: a substantive procedure.", 2: "Comparing holding days with last year is a substantive analytical procedure.", 3: "Agreeing the write-down to the ledger tests the recorded figure: a substantive procedure." },
       why: "Inspecting reports from across the year for the controller's signature and approved write-downs gives evidence that the review of slow-moving lines operated throughout the period.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "c3g-01", o: "c3g", type: "mc", marks: 2, diff: 1,

@@ -560,7 +560,7 @@
       answer: [0, 2],
       wrong: { 1: "Credit limits are day-to-day management decisions.", 3: "No board can guarantee a dividend; it depends on profits and law.", 4: "Materiality is the auditor's own judgement." },
       why: "The principles expect the board to review and guide strategy and risk policy, and to ensure the integrity of the accounting and financial reporting systems, including an independent audit, alongside overseeing management.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "a3b-03", o: "a3b", type: "mc", marks: 2, diff: 2,
@@ -588,7 +588,7 @@
       answer: 2,
       wrong: { 0: "A profit bonus would tie the NED's reward to the results they oversee.", 1: "Share options are performance-related and could affect independent judgement.", 3: "An executive setting NEDs' pay would compromise their independence." },
       why: "Codes such as the UK Corporate Governance Code say NEDs' pay should reflect their time and responsibilities and should not include share options or other performance-related elements, which could affect their independence.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "a3b-05", o: "a3b", type: "match", marks: 2, diff: 2,
@@ -625,7 +625,7 @@
       answer: 1,
       wrong: { 0: "Independence can be affected by circumstances other than employment, such as long service.", 2: "Long service does not turn a NED into an executive; it affects whether they count as independent.", 3: "Knowledge is useful, but long service may make a NED too close to the executives." },
       why: "The code treats service of more than nine years as a circumstance likely to impair independence. If the board still considers her independent, it must explain why.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "a3b-08", o: "a3b", type: "mc", marks: 2, diff: 2,
@@ -827,7 +827,7 @@
       answer: 3,
       wrong: { 0: "A misstatement in the other information does not by itself make the financial statements misstated.", 1: "The statement is the directors'; the auditor must not take on their role.", 2: "The auditor reads the other information and must respond to a material misstatement in it." },
       why: "The governance statement is other information, which the auditor reads. If it appears materially misstated, the auditor discusses it with management; if not corrected, it is raised with those charged with governance and described in the auditor's report.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "a3c-09", o: "a3c", type: "mc", marks: 2, diff: 2,
@@ -921,7 +921,7 @@
       answer: 1,
       wrong: { 0: "The auditor has judged it not significant, so it does not need a written report to those charged with governance.", 2: "Other deficiencies that merit management's attention are communicated to management.", 3: "Control deficiencies are not reported in the auditor's report." },
       why: "ISA 265 requires significant deficiencies to go in writing to those charged with governance, and other deficiencies that merit management's attention to be communicated to management at a suitable level.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     // a3d
     {
@@ -936,7 +936,7 @@
       answer: 1,
       wrong: { 0: "A manager involved in the wrongdoing could block the concern.", 2: "Staff need to raise concerns in confidence, without fear of reprisal.", 3: "The auditor is not the company's channel for staff concerns." },
       why: "Good practice expects whistleblowing arrangements that let staff raise concerns in confidence, outside their line, with the board or audit committee reviewing them and their follow-up.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "a3d-02", o: "a3d", type: "mr", marks: 2, diff: 2,
@@ -951,7 +951,7 @@
       answer: [0, 2],
       wrong: { 1: "The chief executive is an executive, not an independent voice on the board.", 3: "The auditor has no governance role.", 4: "The role must be held by an independent non-executive." },
       why: "Codes such as the UK Code recommend a senior independent director, chosen from the independent NEDs, as a sounding board for the chair and a contact for shareholders, who leads the NEDs' annual appraisal of the chair.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "a3d-03", o: "a3d", type: "mc", marks: 2, diff: 2,
@@ -965,7 +965,7 @@
       answer: 1,
       wrong: { 0: "Executives setting their own terms is a self-interest conflict.", 2: "Approving pay is not the auditor's role and would threaten independence.", 3: "Revenue can be misstated too, and the bonus would still be short-term and unrecoverable." },
       why: "Pay should support long-term success. Deferring part of a bonus, with terms to withhold or recover it (malus and clawback) if results prove misstated, reduces the pressure to overstate profit.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "a3d-04", o: "a3d", type: "match", marks: 2, diff: 2,
@@ -1048,7 +1048,7 @@
       answer: 3,
       wrong: { 0: "The UK Code says the board chair should not be a member of the audit committee at all.", 1: "An executive would be overseeing his own reporting.", 2: "The committee exists to give focused, independent oversight that the full board cannot." },
       why: "Under the UK Code the audit committee is made up of independent NEDs and the board chair should not be a member, so the committee can oversee reporting independently of the board's leadership.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "a3d-10", o: "a3d", type: "match", marks: 2, diff: 2,
@@ -1062,19 +1062,19 @@
       cols: ["Weakness", "Good practice"],
       answer: [1, 1, 0, 1],
       why: "Split roles, a board at least half independent (excluding the chair) and annual evaluation are good practice. An executive on the remuneration committee undermines its independence.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "a3d-11", o: "a3d", type: "mc", marks: 2, diff: 3,
-      stem: "The chief executive of Tolland Mills Co retires next year and the board has no plan for replacing him. Which recommendation is the MOST specific and practical?",
+      stem: "The chief executive of Tolland Mills Co retires next year and the board has no plan for replacing him. Which recommendation best addresses this weakness?",
       options: [
-        "Improve governance generally",
+        "Ask the remuneration committee to agree a retirement bonus for him",
         "Have the nomination committee prepare a succession plan",
         "Ask shareholders to pick the next chief executive at the annual meeting",
         "Ask the chief executive to stay on indefinitely"
       ],
       answer: 1,
-      wrong: { 0: "Too vague to earn credit.", 2: "Impractical: the board appoints executives, on the nomination committee's lead.", 3: "This only delays the problem and keeps power with one person." },
+      wrong: { 0: "A bonus does nothing to find or prepare a successor.", 2: "Impractical: the board appoints executives, on the nomination committee's lead.", 3: "This only delays the problem and keeps power with one person." },
       why: "A specific, practical recommendation names the change: the nomination committee should keep a succession plan for the board and senior management, so key roles can be filled in an orderly way.",
       rev: ['fact']
     },
@@ -1090,7 +1090,7 @@
       answer: 2,
       wrong: { 0: "He does not manage the company, so this does not fit his role or fix the problem.", 1: "Directors cannot hand their duties to a deputy.", 3: "NEDs are expected to attend and to give enough time to oversee management." },
       why: "Codes expect NEDs to have enough time to meet their responsibilities. The board, through the nomination committee, should review his commitments and replace him if he cannot give the time needed.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "a3d-13", o: "a3d", type: "mr", marks: 2, diff: 3,
@@ -1133,7 +1133,7 @@
       answer: 2,
       wrong: { 0: "Longer notice raises the cost of removing a failing director.", 1: "An executive setting colleagues' terms is a conflict of interest.", 3: "Directors are entitled to fair contract terms; the aim is a reasonable limit." },
       why: "Long notice periods make it costly for shareholders to remove a poorly performing director. The UK Code recommends notice or contract periods of one year or less.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     // a3e
     {
@@ -1266,7 +1266,7 @@
       answer: 2,
       wrong: { 0: "The finance director is an executive whose reporting the committee oversees.", 1: "Shareholders need to see the committee's work to judge its oversight.", 3: "The committee answers for its own work; the auditor reports on the financial statements." },
       why: "The committee should report to the board on how it has carried out its duties, and the annual report should describe its work, such as significant reporting issues and how it assessed the auditor.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "a3e-11", o: "a3e", type: "match", marks: 2, diff: 2,
@@ -1390,7 +1390,7 @@
       answer: 1,
       wrong: { 0: "Directors stay responsible for the accounts and for control.", 2: "Directors must keep reviewing risks and controls.", 3: "Controls give reasonable assurance; they cannot guarantee results." },
       why: "Directors are responsible for safeguarding the company's assets and for reliable reporting. Internal control is how they meet those duties and help the business achieve its objectives.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "a3f-05", o: "a3f", type: "mc", marks: 2, diff: 2,
@@ -1487,7 +1487,7 @@
       answer: 1,
       wrong: { 0: "Listing risks is the identify step.", 2: "Judging likelihood and impact is the assess step.", 3: "Checking responses is the monitor step." },
       why: "In the identify, assess, respond and monitor cycle, the respond step chooses how to treat each assessed risk: accept, reduce, transfer or avoid it, within the risk appetite.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "a3f-13", o: "a3f", type: "mr", marks: 2, diff: 3,

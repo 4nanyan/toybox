@@ -718,7 +718,7 @@
       cols: ["Validly passed", "Not validly passed"],
       answer: [0, 0, 1, 1],
       why: "Appointing and removing an auditor need only an ordinary resolution, a simple majority of the votes cast, so 61% and 54% pass and 47% fails. Removal also needs special notice to the company; without it the resolution is not validly passed, whatever the vote.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "a2b-05", o: "a2b", type: "mc", marks: 2, diff: 2,
@@ -836,7 +836,7 @@
       answer: [0, 2],
       wrong: { 1: "The directors may fill a casual vacancy, so the company need not wait.", 3: "An auditor resigns by written notice; no shareholder approval is needed.", 4: "An auditor may resign at any time by written notice to the company." },
       why: "A resignation between meetings leaves a casual vacancy, which the directors may fill. The resigning auditor deposits a statement of the circumstances connected with its leaving or, as here, a statement that there are none.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "a2b-14", o: "a2b", type: "mc", marks: 2, diff: 3,
@@ -2043,7 +2043,7 @@
       answer: 2,
       wrong: { 0: "Acceptance concerns taking on clients.", 1: "Resources concern people, technology and methods.", 3: "Engagement performance is about how audits are run; the gap here is in how information moves through the firm." },
       why: "ISQM 1 expects quality information to flow both ways: from the firm to its people, such as changes in policy, and from staff to the firm, such as concerns about audits.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "a2h-15", o: "a2h", type: "mc", marks: 2, diff: 3,
@@ -2197,7 +2197,7 @@
           cols: ["Governance and leadership", "Relevant ethical requirements", "Resources"],
           answer: [0, 1, 2],
           why: "Decisions that put cost ahead of quality show a failure of governance and leadership; a former finance director auditing the company is an independence matter under relevant ethical requirements; not having enough experienced people for complex work is a resources issue.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-a2-02-5", type: "mc", marks: 2, diff: 2,
@@ -2214,7 +2214,7 @@
           rev: ['solve', 'fact']
         }
       ],
-      rev: ['fact']
+      rev: ['solve', 'fact']
     }
   ],
   cr: []

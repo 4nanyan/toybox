@@ -943,7 +943,7 @@
       answer: 3,
       wrong: { 0: "Enquiry alone is not sufficient.", 1: "Both records come from the owner's own figures, so a sale left out of one is left out of both.", 2: "A representation alone cannot prove completeness." },
       why: "With no till, there is no source record of each sale. Purchases are supported by supplier invoices, so a margin below what purchases and the usual mark-up imply, or below similar shops, points to unrecorded takings.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "d2d-10", o: "d2d", type: "mr", marks: 2, diff: 2,

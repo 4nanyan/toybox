@@ -599,7 +599,7 @@
       answer: 0,
       wrong: { 1: "Nothing in the owner's request restricts the auditor's access to information or people.", 2: "The bank's agreement does not make a basis chosen to impress it an acceptable framework.", 3: "The problem must be solved before acceptance, not left to the report." },
       why: "A basis chosen to give the best impression is not an acceptable financial reporting framework, so one of the preconditions for an audit is not present.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "b1b-14", o: "b1b", type: "mr", marks: 2, diff: 2,
@@ -817,7 +817,7 @@
       answer: 1,
       wrong: { 0: "Silence does not block the appointment; the firm first tries again and sets a deadline.", 2: "The working papers belong to the outgoing auditor, and they are not a substitute for clearance.", 3: "The first step is to try again for a reply, not to complain." },
       why: "If the outgoing auditor does not reply, the prospective auditor tries again, for example by recorded letter, stating that it will accept unless it hears within a set time. It may then accept, weighing the silence with its other acceptance checks.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "b1c-15", o: "b1c", type: "mc", marks: 2, diff: 2,

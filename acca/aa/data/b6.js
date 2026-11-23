@@ -1810,7 +1810,7 @@
           cols: ["Yes", "No"],
           answer: [0, 1, 0, 1],
           why: "Effective purchase controls allow less substantive testing, but material areas still need some substantive work. The overtime control failed, so it cannot be relied on and the deficiency is reported to management.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b6-01-5", type: "mc", marks: 2, diff: 2,
@@ -1827,7 +1827,7 @@
           rev: ['solve', 'fact']
         }
       ],
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "mtq-b6-02", area: "b", o: ["b6f", "b6g"],

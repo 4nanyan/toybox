@@ -836,7 +836,7 @@
           answer: 2,
           wrong: { 0: "Callum approves the payments himself, so asking him may alert him and will not resolve the matter.", 1: "A team member reports within the firm first; the firm decides, with legal advice, whether a report to an authority is required.", 3: "Possible bribery matters by nature, whatever the amount." },
           why: "A team member reports a suspicion within the firm, to the engagement partner (and to the money laundering reporting officer if money laundering is suspected). The firm then decides whether to tell governance above Callum, unless that would tip off, and whether to report to an authority.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b5-01-4", type: "mc", marks: 2, diff: 2,
@@ -864,10 +864,10 @@
           cols: ["True", "False"],
           answer: [0, 1, 0, 1],
           why: "Compliance is management's duty, not the auditor's. Under IAS 37 a fine that is possible but not probable is a contingent liability, disclosed but not provided for. The auditor seeks reasonable assurance about material misstatement, not every fraud.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         }
       ],
-      rev: ['fact']
+      rev: ['solve', 'fact']
     }
   ]
 };

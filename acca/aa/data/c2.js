@@ -367,7 +367,7 @@
       answer: 1,
       wrong: { 0: "A yes shows only that the control is said to exist; it is not evidence that it operated.", 2: "A second answer is still enquiry and gives no evidence that the control operated.", 3: "Describing the control again records it but does not test it." },
       why: "An ICQ answer comes from enquiry of client staff. To rely on the control the auditor needs tests of controls, such as inspecting orders over $2,000 for the manager's approval, across the period.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
 
     // c2b: deficiencies and significant deficiencies
