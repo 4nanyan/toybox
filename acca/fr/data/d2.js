@@ -378,7 +378,7 @@
         "Goodwill = consideration 1,900 + NCI 560 − net assets 2,000 = 460."
       ],
       why: "IFRS 3: goodwill is consideration plus the NCI at fair value, less the identifiable net assets at fair value at the acquisition date, so the plant uplift is part of the net assets acquired.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2a-02", o: "d2a", type: "mc", marks: 2, diff: 2,
@@ -387,7 +387,7 @@
       answer: 2,
       wrong: { 0: "This uses the NCI at fair value ($1,000,000), not the share-of-net-assets method Caltrix uses.", 1: "This takes the NCI as 25% of the carrying amount ($850,000) instead of the fair value of the net assets.", 3: "This leaves the NCI out of the working: $3,200,000 − $3,600,000." },
       why: "NCI = 25% × $3,600,000 = $900,000. Goodwill = $3,200,000 + $900,000 − $3,600,000 = $500,000. Both the NCI and the net assets use fair values.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2a-03", o: "d2a", type: "mc", marks: 2, diff: 1,
@@ -396,7 +396,7 @@
       answer: 1,
       wrong: { 0: "IFRS 3 does not allow acquisition-related costs to be part of consideration, so they never reach goodwill.", 2: "Only the costs of issuing shares are deducted from share premium; these are advisers' fees on the deal.", 3: "There is no asset to amortise: the fees are expensed as incurred." },
       why: "IFRS 3 treats acquisition-related costs, such as legal, valuation and advisory fees, as expenses of the period in which they are incurred.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2a-04", o: "d2a", type: "num", marks: 2, diff: 2,
@@ -407,7 +407,7 @@
         "Value at Galtrow's market price = 1,600,000 × $5.40 = $8,640,000 = 8,640 in $'000."
       ],
       why: "Shares given as consideration are measured at the parent's own share price on the acquisition date, not at nominal value and not at the subsidiary's share price.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2a-05", o: "d2a", type: "num", marks: 2, diff: 2,
@@ -418,7 +418,7 @@
         "Total consideration = 2,000 + 1,000 = 3,000."
       ],
       why: "Deferred consideration is measured at its present value at the acquisition date; the discount then unwinds as a finance cost until payment.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2a-06", o: "d2a", type: "mc", marks: 2, diff: 2,
@@ -427,7 +427,7 @@
       answer: 2,
       wrong: { 0: "IFRS 3 recognises contingent consideration at acquisition; it does not wait for the outcome.", 1: "The maximum ignores the chance that the target is missed and the time value of money.", 3: "IFRS 3 uses fair value, which reflects the probability, not a probable-or-nothing test." },
       why: "IFRS 3 measures contingent consideration at its acquisition-date fair value, which allows for both the likelihood and the timing of payment.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2a-07", o: "d2a", type: "mr", marks: 2, diff: 2,
@@ -436,16 +436,16 @@
       answer: [1, 3],
       wrong: { 0: "Shares are measured at fair value, their market price, not nominal value.", 2: "Acquisition-related costs are expensed under IFRS 3.", 4: "Deferred cash is discounted to its present value at acquisition." },
       why: "Consideration is measured at fair value at the acquisition date: shares at market price and deferred cash at present value.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2a-08", o: "d2a", type: "match", marks: 2, diff: 1,
       stem: "Are these statements about goodwill in consolidated financial statements true or false?",
-      rows: ["Goodwill is amortised over its useful life", "Goodwill is tested for impairment at least once a year", "An impairment of goodwill is reversed if the subsidiary recovers", "Goodwill appears in the parent's own statement of financial position"],
+      rows: ["Goodwill is amortised over its useful life", "Goodwill is shown as an intangible non-current asset of the group", "Goodwill is recalculated each year from the subsidiary's net assets at the reporting date", "Goodwill appears in the parent's own statement of financial position"],
       cols: ["True", "False"],
       answer: [1, 0, 1, 1],
-      why: "IFRS 3 and IAS 36: goodwill is not amortised but tested every year, and a goodwill impairment is never reversed. Goodwill arises only on consolidation; the parent's own statements show the investment.",
-      rev: []
+      why: "Goodwill is an intangible asset of the group, measured once, at the acquisition date, and then not amortised but tested for impairment. It arises only on consolidation; the parent's own statements show the investment.",
+      rev: ["fact"]
     },
     {
       id: "d2a-09", o: "d2a", type: "num", marks: 2, diff: 2,
@@ -456,7 +456,7 @@
         "Goodwill = 8,000 + 3,300 − 9,500 = 1,800."
       ],
       why: "With the NCI at fair value, a quoted share price for the shares the parent did not buy gives the NCI's value, and goodwill includes the NCI's share.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2a-10", o: "d2a", type: "mc", marks: 2, diff: 2,
@@ -465,7 +465,7 @@
       answer: 0,
       wrong: { 1: "This adds the $150,000 difference instead of taking it away; the share-of-net-assets method gives the lower goodwill.", 2: "This deducts the NCI's whole share of net assets, not just the difference between the two NCI figures.", 3: "This deducts the whole NCI fair value, leaving no NCI in the working at all." },
       why: "Only the NCI figure changes between the methods: goodwill falls by $900,000 − $750,000 = $150,000, the NCI's goodwill, to $1,950,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2a-11", o: "d2a", type: "mc", marks: 2, diff: 3,
@@ -474,7 +474,7 @@
       answer: 3,
       wrong: { 0: "This adds the whole year's profit to the net assets at acquisition, though only three months came before 1 April.", 1: "This uses retained earnings at 1 January, leaving out the three months' profit before acquisition.", 2: "This adds nine months' profit, the post-acquisition months, to the net assets at acquisition." },
       why: "Net assets at 1 April = $500,000 + $400,000 + $240,000 × 3/12 = $960,000. Goodwill = $1,000,000 + $260,000 − $960,000 = $300,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2a-12", o: "d2a", type: "num", marks: 2, diff: 3,
@@ -487,7 +487,7 @@
         "Goodwill = 1,950 + 210 − 2,100 = 60."
       ],
       why: "Share premium is part of the subsidiary's equity bought, and the NCI is 10% of the net assets at fair value, uplift included.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2a-13", o: "d2a", type: "mc", marks: 2, diff: 2,
@@ -496,7 +496,7 @@
       answer: 2,
       wrong: { 0: "This is correct: full goodwill includes the NCI's share.", 1: "This is correct: IFRS 3 lets the choice be made acquisition by acquisition.", 3: "This is correct: the NCI's share is of the identifiable net assets at fair value." },
       why: "With the NCI at fair value, goodwill includes the NCI's share, so an impairment is shared between the parent and the NCI by holdings.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2a-14", o: "d2a", type: "mc", marks: 2, diff: 1,
@@ -505,7 +505,7 @@
       answer: 1,
       wrong: { 0: "Market value of the shares is a measure of the whole company, not of what is left after the identifiable net assets.", 2: "That difference is a fair value adjustment, which is part of the net assets, not goodwill.", 3: "Paying more than nominal value for shares creates share premium for the issuer, not goodwill." },
       why: "IFRS 3 describes goodwill as an asset for future economic benefits from assets that are not individually identified and recognised, such as a skilled workforce or synergies.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2a-15", o: "d2a", type: "num", marks: 2, diff: 3,
@@ -518,7 +518,7 @@
         "Goodwill = 4,200 + 1,400 − 5,000 = 600."
       ],
       why: "Every element is at fair value at the acquisition date: deferred cash discounted, the NCI at share price, and the subsidiary's net assets including the uplift.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2b-01", o: "d2b", type: "num", marks: 2, diff: 1,
@@ -529,7 +529,7 @@
         "Consolidated retained earnings = 4,200 + 80% × 600 = 4,680."
       ],
       why: "Group retained earnings are the parent's own plus its share of the subsidiary's retained earnings since acquisition; the pre-acquisition $900,000 was bought, not earned by the group.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2b-02", o: "d2b", type: "mc", marks: 2, diff: 2,
@@ -538,7 +538,7 @@
       answer: 3,
       wrong: { 0: "This is the NCI at acquisition, without its share of the profits since.", 1: "This adds 30% of all Tennick's retained earnings, including the $900,000 before acquisition.", 2: "This is 30% of Tennick's net assets at the reporting date, the share-of-net-assets method, which Saxbury does not use." },
       why: "NCI = fair value at acquisition $700,000 + 30% × post-acquisition retained earnings ($1,400,000 − $900,000) = $700,000 + $150,000 = $850,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2b-03", o: "d2b", type: "mc", marks: 2, diff: 2,
@@ -547,7 +547,7 @@
       answer: 1,
       wrong: { 0: "This leaves out the impairment of $50,000.", 2: "This adds all of Sabrel's post-acquisition profit, not Umbrel's 25% share.", 3: "This deducts the impairment but leaves out the share of post-acquisition profit." },
       why: "Equity method (IAS 28): cost $1,200,000 + 25% × $800,000 − impairment $50,000 = $1,350,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2b-04", o: "d2b", type: "match", marks: 2, diff: 2,
@@ -556,7 +556,7 @@
       cols: ["Added line by line", "Within the investment in associate", "Cancelled on consolidation"],
       answer: [0, 1, 2, 2],
       why: "A subsidiary's assets and liabilities are added in full. An associate is one line under the equity method. The parent's investment and the subsidiary's share capital cancel in the goodwill working.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2b-05", o: "d2b", type: "num", marks: 2, diff: 2,
@@ -567,7 +567,7 @@
         "Group revaluation surplus = 300 + 75% × 160 = 420."
       ],
       why: "Other reserves are split like retained earnings: the surplus at acquisition is part of the net assets bought, and only the group's share of the rise since is added.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2b-06", o: "d2b", type: "mc", marks: 2, diff: 1,
@@ -576,7 +576,7 @@
       answer: 0,
       wrong: { 1: "This adds the subsidiary's share capital, which is cancelled in the goodwill working.", 2: "This adds the 400,000 new shares again, though they are already in the $2,000,000.", 3: "This adds 75% of the subsidiary's share capital; none of it is group share capital." },
       why: "Group share capital is the parent's only, including shares issued as consideration. The subsidiary's share capital is part of the net assets acquired.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2b-07", o: "d2b", type: "mr", marks: 2, diff: 2,
@@ -585,7 +585,7 @@
       answer: [0, 1],
       wrong: { 2: "Any goodwill on an associate stays inside the investment in associate.", 3: "An associate is not added line by line; it is one investment line.", 4: "Only the group's share is included; the rest belongs to the NCI." },
       why: "Each acquisition is worked separately, and the statement shows one non-controlling interest line within equity. The associate appears only as the investment in associate.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2b-08", o: "d2b", type: "num", marks: 2, diff: 2,
@@ -598,7 +598,7 @@
         "Total NCI = 450 + 1,060 = 1,510."
       ],
       why: "Each NCI is its value at acquisition plus its share of that subsidiary's post-acquisition profits; the statement shows the total as one line.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2b-09", o: "d2b", type: "mc", marks: 2, diff: 2,
@@ -607,7 +607,7 @@
       answer: 2,
       wrong: { 0: "This adds the uplift but none of the two years' extra depreciation of $100,000 a year.", 1: "This leaves out the fair value uplift altogether.", 3: "This adds only 80% of the remaining uplift; the subsidiary's assets are consolidated in full." },
       why: "PPE = $5,000,000 + $2,200,000 + uplift $400,000 − two years' extra depreciation ($400,000 ÷ 4 × 2 = $200,000) = $7,400,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2b-10", o: "d2b", type: "mc", marks: 2, diff: 3,
@@ -616,7 +616,7 @@
       answer: 1,
       wrong: { 0: "This takes 60% of the whole year's profit, though Ilvane was a subsidiary for only six months.", 2: "This takes only three months of profit as post-acquisition.", 3: "This adds 60% of all Ilvane's retained earnings, including those before acquisition." },
       why: "Post-acquisition profit = $360,000 × 6/12 = $180,000. Consolidated retained earnings = $2,500,000 + 60% × $180,000 = $2,608,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2b-11", o: "d2b", type: "num", marks: 2, diff: 2,
@@ -627,7 +627,7 @@
         "Investment in associate = 900 + 30% × 400 = 1,020."
       ],
       why: "Under the equity method the investment rises by the investor's share of profit and falls by the dividends it receives, so it follows the investor's share of post-acquisition retained earnings.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2b-12", o: "d2b", type: "match", marks: 2, diff: 2,
@@ -636,7 +636,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 1, 0],
       why: "Under IAS 28 the investor's share of post-acquisition profit goes to group reserves; dividends received reduce the investment; the NCI relates only to subsidiaries; goodwill on an associate is part of its carrying amount.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2b-13", o: "d2b", type: "mc", marks: 2, diff: 1,
@@ -645,7 +645,7 @@
       answer: 3,
       wrong: { 0: "Goodwill less impairment is shown as an intangible non-current asset.", 1: "The NCI is shown within equity.", 2: "An associate is shown as one non-current asset line." },
       why: "The subsidiary's retained earnings at acquisition are part of the net assets bought: they are used up in the goodwill working and do not appear in group equity.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2b-14", o: "d2b", type: "num", marks: 2, diff: 2,
@@ -656,7 +656,7 @@
         "NCI = 30% × 2,500 = 750."
       ],
       why: "With the share-of-net-assets method the NCI at any date is its percentage of the subsidiary's net assets at fair value at that date, adjustments included.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2b-15", o: "d2b", type: "mc", marks: 2, diff: 3,
@@ -665,7 +665,7 @@
       answer: 3,
       wrong: { 0: "This charges all the impairment to the group, but with the NCI at fair value the NCI bears 10%.", 1: "This leaves out the goodwill impairment.", 2: "This leaves out the group's share of the associate's post-acquisition profit." },
       why: "Consolidated retained earnings = $6,000,000 + 90% × $800,000 − 90% × $100,000 + 40% × $300,000 = $6,000,000 + $720,000 − $90,000 + $120,000 = $6,750,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2c-01", o: "d2c", type: "mc", marks: 2, diff: 2,
@@ -674,7 +674,7 @@
       answer: 3,
       wrong: { 0: "This includes all twelve months of Ravenor's revenue, though it was a subsidiary for only four.", 1: "This leaves in the $150,000 of intra-group sales.", 2: "This includes eight months of Ravenor's revenue, the months before acquisition." },
       why: "Ravenor is consolidated from 1 September: $2,400,000 × 4/12 = $800,000. Revenue = $8,000,000 + $800,000 − $150,000 = $8,650,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2c-02", o: "d2c", type: "num", marks: 2, diff: 2,
@@ -685,7 +685,7 @@
         "NCI share = 20% × 530 = 106."
       ],
       why: "The NCI takes its share of the subsidiary's profit after the consolidation adjustments that arise in the subsidiary, including goodwill impairment under the fair value method.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2c-03", o: "d2c", type: "mc", marks: 2, diff: 3,
@@ -694,7 +694,7 @@
       answer: 1,
       wrong: { 0: "This deducts the impairment, but with the NCI at its share of net assets the goodwill is the parent's only.", 2: "This leaves out the extra depreciation, which reduces the subsidiary's profit for the group.", 3: "This deducts the impairment instead of the extra depreciation." },
       why: "NCI = 30% × ($900,000 − $60,000) = $252,000. Under the share-of-net-assets method, goodwill impairment falls wholly on the parent's owners.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2c-04", o: "d2c", type: "mr", marks: 2, diff: 2,
@@ -703,7 +703,7 @@
       answer: [0, 2],
       wrong: { 1: "The share of profit of associate is shown as one line.", 3: "The year's goodwill impairment is charged as an operating expense.", 4: "IFRS 3 expenses acquisition costs, so they are charged in profit or loss." },
       why: "A dividend within the group is not income of the group, and profit before acquisition was bought as part of the net assets, not earned by the group.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2c-05", o: "d2c", type: "num", marks: 2, diff: 2,
@@ -714,7 +714,7 @@
         "Less the impairment of the year: 270 − 20 = 250. The dividend is not used: the share of profit replaces it."
       ],
       why: "IAS 28: the investor shows its share of the associate's profit after tax, less any impairment in the year; dividends received are removed from investment income.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2c-06", o: "d2c", type: "mc", marks: 2, diff: 2,
@@ -723,7 +723,7 @@
       answer: 1,
       wrong: { 0: "This is the NCI's share of profit only, leaving out its share of other comprehensive income.", 2: "This is the NCI's share of the revaluation gain only.", 3: "This is the parent's 75% share of total comprehensive income." },
       why: "Total comprehensive income of Abernel = $400,000 + $200,000 = $600,000; the NCI's 25% share is $150,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2c-07", o: "d2c", type: "match", marks: 2, diff: 2,
@@ -732,7 +732,7 @@
       cols: ["Operating expenses", "Investment income", "Finance costs", "Share of profit of associate"],
       answer: [2, 0, 3, 1],
       why: "Impairment is an operating expense; a dividend from an investment outside the group is investment income; the unwinding of a discount is a finance cost; an associate's result is one line of its own.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2c-08", o: "d2c", type: "num", marks: 2, diff: 3,
@@ -744,7 +744,7 @@
         "Owners of Bradmoor = 1,930 − 94 = 1,836."
       ],
       why: "The dividend is removed as intra-group, the parent bears all of the unrealised profit on its own sales, and the impairment is shared 80:20 because the NCI is at fair value.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2c-09", o: "d2c", type: "mc", marks: 2, diff: 3,
@@ -753,7 +753,7 @@
       answer: 2,
       wrong: { 0: "This deducts the unrealised profit, but removing it lowers closing inventory and so raises cost of sales.", 1: "This includes all twelve months of Elmvoss's cost of sales.", 3: "This leaves in the $300,000 of intra-group purchases." },
       why: "Cost of sales = $4,000,000 + $1,800,000 × 9/12 − $300,000 + $15,000 = $5,065,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2c-10", o: "d2c", type: "mc", marks: 2, diff: 1,
@@ -762,7 +762,7 @@
       answer: 2,
       wrong: { 0: "The NCI is not an expense; it is a share of the group's profit after tax.", 1: "Revenue is the group's sales to outsiders and has nothing to do with the NCI.", 3: "IFRS 10 requires profit and total comprehensive income to be split between owners and NCI." },
       why: "Profit for the year, and total comprehensive income, are shown as attributable to the owners of the parent and to the non-controlling interest.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2c-11", o: "d2c", type: "num", marks: 2, diff: 1,
@@ -773,7 +773,7 @@
         "Consolidated tax = 400 + 160 = 560."
       ],
       why: "Every line of a subsidiary bought in the year, down to tax, is included in full only for the months after acquisition.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2c-12", o: "d2c", type: "mc", marks: 2, diff: 2,
@@ -782,7 +782,7 @@
       answer: 0,
       wrong: { 1: "This keeps the associate's dividend, which the share of profit of associate replaces.", 2: "This keeps the subsidiary's dividend, which is intra-group.", 3: "This removes nothing." },
       why: "Dividends from a subsidiary are intra-group and those from an associate are replaced by the share of its profit; only income from investments outside the group remains.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2c-13", o: "d2c", type: "match", marks: 2, diff: 2,
@@ -791,7 +791,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Results count from the date of control, and deal costs are expensed. Unrealised profit made by the parent falls on the parent alone. An associate is one line, its share of profit.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2c-14", o: "d2c", type: "num", marks: 2, diff: 2,
@@ -802,7 +802,7 @@
         "Add the extra depreciation and the impairment: 1,380 + 25 + 40 = 1,445."
       ],
       why: "Consolidation adjustments that are expenses of the group are added to the line they belong to; the whole impairment is charged, whichever way the NCI is measured.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2c-15", o: "d2c", type: "mc", marks: 2, diff: 1,
@@ -811,7 +811,7 @@
       answer: 2,
       wrong: { 0: "Profit is split between owners and NCI on the face of the statement.", 1: "Total comprehensive income is split in the same way.", 3: "An associate's other comprehensive income is shown as a share, like its profit." },
       why: "Dividends paid are distributions to owners, shown in the statement of changes in equity, not income or expense.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2d-01", o: "d2d", type: "num", marks: 2, diff: 1,
@@ -822,7 +822,7 @@
         "Unrealised profit = $32,000 × 25% = $8,000."
       ],
       why: "Only goods still in the group carry unrealised profit, and a margin is a percentage of the selling price.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2d-02", o: "d2d", type: "mc", marks: 2, diff: 2,
@@ -831,7 +831,7 @@
       answer: 1,
       wrong: { 0: "This takes 20% of the $60,000 still held, treating the mark-up on cost as a margin on price.", 2: "This is the profit on all $240,000 of sales, though three quarters have been sold outside the group.", 3: "This takes 20% of all the sales, mixing both mistakes." },
       why: "Goods held = $240,000 × 1/4 = $60,000. With a 20% mark-up, profit is 20/120 of price: $60,000 × 20/120 = $10,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2d-03", o: "d2d", type: "num", marks: 2, diff: 3,
@@ -842,7 +842,7 @@
         "NCI = 500 + 30% × 570 = 500 + 171 = 671."
       ],
       why: "When the subsidiary is the seller, removing the unrealised profit cuts its post-acquisition profit, which the NCI shares.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2d-04", o: "d2d", type: "match", marks: 2, diff: 2,
@@ -851,7 +851,7 @@
       cols: ["Debit", "Credit", "No entry"],
       answer: [0, 1, 0],
       why: "Cr Inventory $20,000; Dr group retained earnings $15,000 and Dr NCI $5,000, because the profit removed was the subsidiary's and is shared by holdings.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2d-05", o: "d2d", type: "num", marks: 2, diff: 2,
@@ -863,7 +863,7 @@
         "Unrealised profit at 31 December 20X4 = 60 − 15 = 45."
       ],
       why: "The plant goes back to its carrying amount to the group; the extra depreciation on the profit element has already reversed part of the profit.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2d-06", o: "d2d", type: "mc", marks: 2, diff: 3,
@@ -872,7 +872,7 @@
       answer: 2,
       wrong: { 0: "This removes only Rushmere's $35,000 payable from receivables; Quenvar's whole $50,000 receivable must go once the cash in transit is added to cash.", 1: "This removes no intra-group balance.", 3: "This takes the $15,000 in transit off receivables as well as the $50,000; it belongs in cash." },
       why: "Bring in the cash in transit (cash up $15,000), so both balances are $50,000, then cancel: $400,000 − $50,000 + $220,000 = $570,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2d-07", o: "d2d", type: "mc", marks: 2, diff: 2,
@@ -881,7 +881,7 @@
       answer: 2,
       wrong: { 0: "A dividend is not a sale, and within the group it is not income at all.", 1: "The NCI's share of profit is based on the subsidiary's profit, not on dividends.", 3: "The dividend comes from a subsidiary, not an associate." },
       why: "A dividend from a subsidiary moves cash inside the group; the group's income is the subsidiary's profit, already consolidated line by line. The $40,000 paid to the NCI reduces the NCI.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2d-08", o: "d2d", type: "num", marks: 2, diff: 1,
@@ -892,7 +892,7 @@
         "Remove the intra-group sales: 9,500 − 400 = 9,100."
       ],
       why: "The group's revenue is its sales to outsiders, so sales between group companies are taken out (and the same amount from cost of sales).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2d-09", o: "d2d", type: "mc", marks: 2, diff: 2,
@@ -901,7 +901,7 @@
       answer: 0,
       wrong: { 1: "The whole $20,000 comes off inventory, but the NCI bears 25% because the subsidiary made the profit.", 2: "This is the NCI's share, not the group's.", 3: "The unrealised profit must be removed, and the group bears its 75% share." },
       why: "Warvost was the seller, so its post-acquisition profit falls by $20,000; the group's 75% share, $15,000, comes off consolidated retained earnings.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2d-10", o: "d2d", type: "mr", marks: 2, diff: 2,
@@ -910,7 +910,7 @@
       answer: [0, 1],
       wrong: { 2: "Items in transit are brought in first so the balances agree; they are always cancelled.", 3: "Unrealised profit is removed from whichever group company holds the goods.", 4: "The whole intra-group sale is removed from revenue, and from cost of sales." },
       why: "The group did not buy or sell the goods, so both revenue and cost of sales fall by the sale; the unrealised profit lowers closing inventory, which raises cost of sales.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2d-11", o: "d2d", type: "num", marks: 2, diff: 2,
@@ -921,7 +921,7 @@
         "Inventory = 700 + 450 − 36 = 1,114."
       ],
       why: "Inventory goes back to its cost to the group: the profit Varlune made on goods still held is removed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2d-12", o: "d2d", type: "mc", marks: 2, diff: 3,
@@ -930,7 +930,7 @@
       answer: 2,
       wrong: { 0: "This ignores the extra depreciation charged on the profit element since the transfer.", 1: "This allows for only one year of extra depreciation.", 3: "This is the two years of extra depreciation, not the profit still unrealised." },
       why: "Profit on transfer $100,000, less extra depreciation of $10,000 a year for two years = $80,000 still to remove.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2d-13", o: "d2d", type: "match", marks: 2, diff: 2,
@@ -939,7 +939,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "An associate is outside the group: its trading and balances stay, and only the investor's share of unrealised profit is removed. With a subsidiary, all of the unrealised profit is removed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2d-14", o: "d2d", type: "num", marks: 2, diff: 3,
@@ -950,7 +950,7 @@
         "Group share = 30% × $25,000 = $7,500."
       ],
       why: "IAS 28 removes only the investor's share of unrealised profit on trading with an associate.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2d-15", o: "d2d", type: "mc", marks: 2, diff: 2,
@@ -959,7 +959,7 @@
       answer: 0,
       wrong: { 1: "A loan inside the group is an asset of one company and a liability of the other: both cancel.", 2: "Interest within the group is income of one and expense of the other: both cancel.", 3: "A charge within the group is cancelled against the matching expense." },
       why: "A 5% holding is a simple investment outside the group, so sales to it are real sales to an outsider. Every balance and transaction between group companies is cancelled.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2e-01", o: "d2e", type: "num", marks: 2, diff: 2,
@@ -971,7 +971,7 @@
         "Net assets at fair value = 2,400 + 300 − 50 − 80 = 2,570."
       ],
       why: "IFRS 3 measures identifiable assets and liabilities at fair value, and recognises a contingent liability that is a present obligation with a reliable fair value, even if the subsidiary did not record it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2e-02", o: "d2e", type: "mc", marks: 2, diff: 2,
@@ -980,7 +980,7 @@
       answer: 0,
       wrong: { 1: "This ignores the extra depreciation of $30,000 a year since acquisition.", 2: "This is the extra depreciation charged so far, not the uplift left.", 3: "This allows for only one year of extra depreciation." },
       why: "Extra depreciation = $600,000 ÷ 20 = $30,000 a year; after three years $90,000 has been charged, leaving $510,000 of the uplift.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2e-03", o: "d2e", type: "mr", marks: 2, diff: 2,
@@ -989,7 +989,7 @@
       answer: [0, 2],
       wrong: { 1: "A plan of the buyer is not an obligation of the subsidiary at acquisition.", 3: "The subsidiary's own goodwill is not identifiable; it is replaced by the goodwill on acquisition.", 4: "Future operating losses are not a present obligation, so no liability is recognised." },
       why: "IFRS 3 recognises every identifiable asset, including intangibles never recorded, and contingent liabilities that are present obligations whose fair value can be measured reliably.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2e-04", o: "d2e", type: "num", marks: 2, diff: 3,
@@ -1002,7 +1002,7 @@
         "Adjusted post-acquisition retained earnings = 300 − 50 − 40 = 210."
       ],
       why: "Fair value uplifts are pre-acquisition, but their release afterwards, as the inventory is sold and the plant depreciated, reduces the profit earned since acquisition.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2e-05", o: "d2e", type: "mc", marks: 2, diff: 1,
@@ -1011,7 +1011,7 @@
       answer: 1,
       wrong: { 0: "The uplift is a pre-acquisition fair value adjustment, not a revaluation by the group.", 2: "It is not profit earned by the group; it is part of the net assets bought.", 3: "Goodwill does fall, but the land must also be shown at its fair value to the group." },
       why: "The subsidiary's land enters the group at fair value: the uplift is part of the net assets acquired, lowering goodwill, and is added to land in the consolidated statement of financial position.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2e-06", o: "d2e", type: "num", marks: 2, diff: 3,
@@ -1023,7 +1023,7 @@
         "PPE = 3,000 + 1,500 − 40 = 4,460."
       ],
       why: "A fair value below carrying amount reduces the asset and the depreciation charged on it; after a year two thirds of the write-down remains.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2e-07", o: "d2e", type: "match", marks: 2, diff: 2,
@@ -1032,7 +1032,7 @@
       cols: ["Goodwill higher", "Goodwill lower", "No effect"],
       answer: [1, 0, 1, 2],
       why: "Net assets at fair value are deducted in the goodwill working: more assets lower goodwill, an extra liability raises it. The buyer's own plan creates no liability at acquisition, so it has no effect.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2e-08", o: "d2e", type: "num", marks: 2, diff: 2,
@@ -1043,7 +1043,7 @@
         "NCI = 25% × 3,400 = 850."
       ],
       why: "The NCI's share of net assets is measured at fair value, so the fair value adjustments still in place are included.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2e-09", o: "d2e", type: "mc", marks: 2, diff: 2,
@@ -1052,7 +1052,7 @@
       answer: 3,
       wrong: { 0: "This leaves out the extra depreciation, which reduces Pendrick's profit for the group.", 1: "This is the parent's 60% share of the unadjusted profit.", 2: "This charges all the extra depreciation to the NCI; it is shared by holdings." },
       why: "NCI share of profit = 40% × ($700,000 − $50,000) = $260,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2e-10", o: "d2e", type: "mc", marks: 2, diff: 2,
@@ -1061,7 +1061,7 @@
       answer: 2,
       wrong: { 0: "The measurement period is longer than three months.", 1: "Six months is too short; IFRS 3 allows one year.", 3: "The measurement period may not exceed one year." },
       why: "The measurement period ends when the information is obtained and lasts at most one year from the acquisition date; it covers facts that existed at acquisition.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2e-11", o: "d2e", type: "num", marks: 2, diff: 3,
@@ -1072,7 +1072,7 @@
         "Goodwill = 4,000 + 1,000 − 4,000 = 1,000."
       ],
       why: "The customer list is an identifiable intangible, and the contingent liability a present obligation, so both are part of the net assets at fair value.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2e-12", o: "d2e", type: "match", marks: 2, diff: 2,
@@ -1081,7 +1081,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 0],
       why: "Adjustments are usually made only in the consolidation workings. Their release reduces post-acquisition profit, which the NCI shares either way. They form part of the net assets acquired.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2e-13", o: "d2e", type: "mc", marks: 2, diff: 2,
@@ -1090,7 +1090,7 @@
       answer: 1,
       wrong: { 0: "Expected future losses are not a present obligation, so no liability is recognised.", 2: "Statement 1 is wrong: future losses are not recognised.", 3: "Statement 2 is right: IFRS 3 recognises identifiable intangibles even if the subsidiary could not." },
       why: "IFRS 3 recognises identifiable intangibles the subsidiary never recorded, but not liabilities for future losses, which are not obligations at the acquisition date.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2e-14", o: "d2e", type: "num", marks: 2, diff: 2,
@@ -1101,7 +1101,7 @@
         "Consolidated depreciation = 500 + 300 + 50 = 850."
       ],
       why: "The group depreciates the subsidiary's buildings on their fair value at acquisition, so each year of the remaining life carries the extra charge.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2e-15", o: "d2e", type: "mc", marks: 2, diff: 3,
@@ -1110,18 +1110,18 @@
       answer: 1,
       wrong: { 0: "This allows for only one year of extra depreciation; 18 months have passed.", 2: "This allows for two full years of extra depreciation.", 3: "This ignores the extra depreciation since acquisition." },
       why: "Extra depreciation is $60,000 a year; from 1 July 20X3 to 31 December 20X4 is 18 months, $90,000, leaving $150,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2f-01", o: "d2f", type: "num", marks: 2, diff: 1,
-      stem: "Ulgrave Co owns 70% of Vessington Co and measures the NCI at fair value. Goodwill on Vessington is impaired by $120,000 this year. By how much does the impairment reduce consolidated retained earnings? Give your answer in $'000.",
-      answer: { value: 84, dp: 0, unit: "$'000" },
+      stem: "Ulgrave Co owns 75% of Vessington Co and measures the NCI at fair value. Goodwill on Vessington is impaired by $160,000 this year. By how much does the impairment reduce consolidated retained earnings? Give your answer in $'000.",
+      answer: { value: 120, dp: 0, unit: "$'000" },
       steps: [
         "With the NCI at fair value, the loss is shared by holdings.",
-        "Group share = 70% × 120 = 84; the NCI bears the other 36."
+        "Group share = 75% × 160 = 120; the NCI bears the other 40."
       ],
       why: "Full goodwill includes the NCI's share, so an impairment of it falls on the parent's owners and the NCI in proportion to their holdings.",
-      rev: []
+      rev: ["fact"]
     },
     {
       id: "d2f-02", o: "d2f", type: "mc", marks: 2, diff: 1,
@@ -1130,7 +1130,7 @@
       answer: 2,
       wrong: { 0: "Sharing the loss 70:30 applies when the NCI is at fair value.", 1: "This is the 30% share an NCI at fair value would bear.", 3: "The loss reduces group profit and so consolidated retained earnings." },
       why: "Under the share-of-net-assets method only the parent's goodwill is recognised, so the whole impairment falls on the parent's owners.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2f-03", o: "d2f", type: "num", marks: 2, diff: 2,
@@ -1142,7 +1142,7 @@
         "Goodwill now = 600 − 90 = 510."
       ],
       why: "The whole goodwill, including the NCI's share, is shown and written down by the full impairment; the split of the loss affects only equity.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2f-04", o: "d2f", type: "mc", marks: 2, diff: 2,
@@ -1151,7 +1151,7 @@
       answer: 1,
       wrong: { 0: "This leaves out the NCI's 25% share of the impairment.", 2: "This charges the whole $80,000 impairment to the NCI.", 3: "This adds the NCI's share of the impairment instead of deducting it." },
       why: "NCI = $900,000 + 25% × $400,000 − 25% × $80,000 = $900,000 + $100,000 − $20,000 = $980,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2f-05", o: "d2f", type: "mr", marks: 2, diff: 2,
@@ -1160,7 +1160,7 @@
       answer: [0, 2],
       wrong: { 1: "IAS 36 forbids reversing an impairment of goodwill.", 3: "No goodwill belongs to the NCI under that method, so the parent bears the whole loss.", 4: "It is an expense in profit or loss." },
       why: "IAS 36 requires an annual test of goodwill; with full goodwill, the NCI's share of goodwill is impaired along with the parent's.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2f-06", o: "d2f", type: "num", marks: 2, diff: 2,
@@ -1171,7 +1171,7 @@
         "NCI share = 20% × 390 = 78."
       ],
       why: "Under the fair value method the NCI shares the impairment, so its share of profit is based on the subsidiary's profit less the impairment.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2f-07", o: "d2f", type: "mc", marks: 2, diff: 2,
@@ -1180,7 +1180,7 @@
       answer: 3,
       wrong: { 0: "The carrying amount is already the investor's share, so the loss is not cut to 30%.", 1: "There is no NCI in an associate; the investor bears the whole loss.", 2: "The investment is written down to its recoverable amount and the loss is charged." },
       why: "The investment of $1,400,000 is written down to $1,250,000; the full $150,000 loss reduces the group's share of profit and retained earnings.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2f-08", o: "d2f", type: "match", marks: 2, diff: 3,
@@ -1189,7 +1189,7 @@
       cols: ["$0", "$40,000", "$60,000", "$100,000"],
       answer: [2, 1, 3, 0],
       why: "With full goodwill the $100,000 is shared 60:40. With the NCI at share of net assets the goodwill is the parent's only, so the parent bears it all and the NCI is unchanged.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2f-09", o: "d2f", type: "num", marks: 2, diff: 3,
@@ -1201,7 +1201,7 @@
         "Owners of Jessamy = 1,950 − 110 = 1,840."
       ],
       why: "The whole impairment is an expense of the group; with the NCI at fair value, the NCI's share of profit bears 20% of it, so the owners bear $40,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2f-10", o: "d2f", type: "mc", marks: 2, diff: 3,
@@ -1210,7 +1210,7 @@
       answer: 1,
       wrong: { 0: "This spreads the whole loss over every asset, but goodwill must be written off first.", 2: "This puts all of the remaining $80,000 on the plant; it is shared with the other intangibles.", 3: "The loss of $280,000 is more than the goodwill, so other assets must bear $80,000." },
       why: "IAS 36: loss = $1,000,000 − $720,000 = $280,000; goodwill takes $200,000, and the other $80,000 is shared pro rata: $80,000 × 600/800 = $60,000 off PPE, leaving $540,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2f-11", o: "d2f", type: "num", marks: 2, diff: 2,
@@ -1221,7 +1221,7 @@
         "NCI = 35% × 2,800 = 980."
       ],
       why: "With the NCI at share of net assets, the NCI is its percentage of the subsidiary's net assets at fair value; the impairment falls on the parent.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2f-12", o: "d2f", type: "match", marks: 2, diff: 2,
@@ -1230,7 +1230,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "Goodwill exists only on consolidation, so its impairment is charged in the group statements, shared with the NCI only under the fair value method. The parent's own investment is tested separately.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2f-13", o: "d2f", type: "mc", marks: 2, diff: 2,
@@ -1239,7 +1239,7 @@
       answer: 3,
       wrong: { 0: "This charges all the impairment to the group, though the NCI bears 30%.", 1: "This leaves out the impairment.", 2: "This deducts the NCI's 30% share of the impairment instead of the group's 70%." },
       why: "Consolidated retained earnings = $5,000,000 + 70% × $1,000,000 − 70% × $200,000 = $5,560,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2f-14", o: "d2f", type: "mc", marks: 2, diff: 2,
@@ -1248,7 +1248,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: the whole loss is charged in profit or loss, then split in the attribution of profit.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is right: the share-of-net-assets method recognises the parent's goodwill only." },
       why: "Partial goodwill is the parent's alone. With full goodwill, the full impairment is an expense, and the NCI's share is then taken out of the profit attributable to it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2f-15", o: "d2f", type: "num", marks: 2, diff: 2,
@@ -1260,7 +1260,7 @@
         "After a 20% impairment: 500 − 100 = 400."
       ],
       why: "Under this method goodwill is the parent's only; the impairment is deducted from it in full and charged to the parent's owners.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2g-01", o: "d2g", type: "num", marks: 2, diff: 2,
@@ -1272,7 +1272,7 @@
         "Negative after review: a gain of 200 in profit or loss."
       ],
       why: "When consideration plus the NCI is below the net assets at fair value and the figures survive reassessment, IFRS 3 recognises the excess as a gain.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2g-02", o: "d2g", type: "mc", marks: 2, diff: 1,
@@ -1281,7 +1281,7 @@
       answer: 3,
       wrong: { 0: "IFRS 3 does not allow negative goodwill to be shown as an asset or a deduction from assets.", 1: "The gain is attributed wholly to the owners of the parent.", 2: "The gain is recognised at once on the acquisition date, not spread." },
       why: "IFRS 3 recognises a bargain purchase gain in profit or loss on the acquisition date; it belongs to the acquirer, the parent.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2g-03", o: "d2g", type: "mr", marks: 2, diff: 2,
@@ -1290,7 +1290,7 @@
       answer: [0, 3],
       wrong: { 1: "Paying for goodwill makes goodwill positive, the opposite of a bargain.", 2: "The NCI method changes the size of goodwill but is not a reason for a low price.", 4: "Shares are measured at fair value, so the form of payment does not make the price low." },
       why: "A forced sale weakens the seller's position, and losses or costs expected after acquisition lower the price a buyer will pay without being recognised as liabilities.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2g-04", o: "d2g", type: "mc", marks: 2, diff: 2,
@@ -1299,7 +1299,7 @@
       answer: 0,
       wrong: { 1: "No approval is needed; the gain is a matter of measurement.", 2: "The gain is recognised on the acquisition date once the review is done, not later.", 3: "The NCI method is a policy choice; changing it is not the review IFRS 3 requires." },
       why: "Bargain purchases are rare, so IFRS 3 requires the acquirer to check again the identification and measurement of the net assets, the NCI and the consideration before recognising a gain.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2g-05", o: "d2g", type: "num", marks: 2, diff: 2,
@@ -1311,7 +1311,7 @@
         "Consolidated retained earnings = 3,000 + 160 + 150 = 3,310."
       ],
       why: "The bargain purchase gain is recognised in consolidated profit or loss and attributed entirely to the owners of the parent, so it goes in full to group retained earnings.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2g-06", o: "d2g", type: "mc", marks: 2, diff: 2,
@@ -1320,7 +1320,7 @@
       answer: 1,
       wrong: { 0: "The working is negative, so there is no goodwill asset.", 2: "This measures the NCI at 25% of net assets, but Wardle uses fair value.", 3: "This leaves the NCI out of the working." },
       why: "Working: $2,000,000 + $600,000 − $2,900,000 = ($300,000), a gain on a bargain purchase in profit or loss.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2g-07", o: "d2g", type: "match", marks: 2, diff: 2,
@@ -1329,7 +1329,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "IFRS 3 recognises the gain in profit or loss, after a reassessment, and attributes it to the acquirer; the NCI is not affected.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2g-08", o: "d2g", type: "num", marks: 2, diff: 3,
@@ -1341,7 +1341,7 @@
         "Working: 5,000 + 1,300 − 6,400 = (100): a gain of 100."
       ],
       why: "The fair value adjustments are made first; only if the working is still negative after them, and after review, is there a gain.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2g-09", o: "d2g", type: "mc", marks: 2, diff: 1,
@@ -1350,7 +1350,7 @@
       answer: 1,
       wrong: { 0: "Nominal value is not a measure of what the net assets are worth.", 2: "The comparison is with fair values, and it includes the NCI.", 3: "Later share price movements do not change the goodwill working." },
       why: "IFRS 3 compares consideration plus the NCI with the identifiable net assets at fair value at the acquisition date; a shortfall is a bargain purchase.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2g-10", o: "d2g", type: "num", marks: 2, diff: 3,
@@ -1361,16 +1361,16 @@
         "Consolidated profit for the year = 1,100 + 180 + 90 = 1,370."
       ],
       why: "The subsidiary's profit counts from acquisition, and the bargain purchase gain is income in profit or loss for the year of acquisition.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2g-11", o: "d2g", type: "mc", marks: 2, diff: 3,
-      stem: "Elmbridge Co's first goodwill working showed a gain on a bargain purchase of $200,000. On review it finds that the subsidiary's land, taken at $1,000,000, was in fact worth $750,000 at acquisition. What arises once the working is corrected?",
+      stem: "Elmbridge Co's first goodwill working showed a gain on a bargain purchase of $200,000. The NCI is measured at fair value, and that figure is confirmed. On review it finds that the subsidiary's land, taken at $1,000,000, was in fact worth $750,000 at acquisition. What arises once the working is corrected?",
       options: ["A gain of $450,000", "A gain of $200,000", "Goodwill of $250,000", "Goodwill of $50,000"],
       answer: 3,
       wrong: { 0: "This adds the $250,000 to the gain; a lower land value lowers the net assets and so reduces the gain.", 1: "This ignores the correction found on review.", 2: "This is the size of the correction, not the corrected result." },
-      why: "Net assets fall by $250,000, so the working moves from ($200,000) to +$50,000: goodwill of $50,000, and no gain.",
-      rev: []
+      why: "Net assets fall by $250,000 and, with the NCI at its confirmed fair value, nothing else changes, so the working moves from ($200,000) to +$50,000: goodwill of $50,000, and no gain.",
+      rev: ["solve", "fact"]
     },
     {
       id: "d2g-12", o: "d2g", type: "mc", marks: 2, diff: 2,
@@ -1379,7 +1379,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: the parent's own statements show the investment at cost; the gain is a group figure.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is right: that is why IFRS 3 requires a reassessment." },
       why: "A bargain is rare, so a negative working is first treated as a possible error. The gain arises only on consolidation, in group profit or loss.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2g-13", o: "d2g", type: "num", marks: 2, diff: 3,
@@ -1391,7 +1391,7 @@
         "Working: 1,500 + 720 − 2,400 = (180): a gain of 180."
       ],
       why: "Consideration is measured at fair value, with deferred cash discounted; the negative working that remains after review is a gain.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2h-01", o: "d2h", type: "num", marks: 2, diff: 1,
@@ -1402,7 +1402,7 @@
         "= 4,000 − 2,600 = 1,400."
       ],
       why: "The parent's own statements hold the subsidiary as an investment at cost, so its gain compares the proceeds with that cost.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2h-02", o: "d2h", type: "num", marks: 2, diff: 2,
@@ -1413,7 +1413,7 @@
         "Group gain = 4,000 − 3,100 = 900."
       ],
       why: "The group gives up its share of the subsidiary's net assets and goodwill; the NCI's part was never the group's, so it is deducted from what leaves.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2h-03", o: "d2h", type: "mc", marks: 2, diff: 2,
@@ -1422,7 +1422,7 @@
       answer: 1,
       wrong: { 0: "A gain on disposal of a subsidiary is in profit or loss, and a discontinued operation is one amount.", 2: "Its results up to disposal are still part of the group's profit for the year.", 3: "Results after disposal are not the group's, and a discontinued operation is not shown line by line." },
       why: "IFRS 5 shows a discontinued operation as a single amount on the face of the statement: its post-tax profit and the post-tax gain on disposal, analysed in the notes.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2h-04", o: "d2h", type: "mc", marks: 2, diff: 3,
@@ -1431,7 +1431,7 @@
       answer: 1,
       wrong: { 0: "This leaves the NCI out: the NCI's share of the net assets was not the group's to sell.", 2: "This leaves out the goodwill, which the group also gives up.", 3: "This leaves out both the goodwill and the NCI." },
       why: "Group gain = $6,000,000 − ($5,000,000 + $800,000 − $1,000,000) = $6,000,000 − $4,800,000 = $1,200,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2h-05", o: "d2h", type: "mr", marks: 2, diff: 2,
@@ -1440,7 +1440,7 @@
       answer: [0, 1],
       wrong: { 2: "The NCI shares only in profit up to the date of disposal.", 3: "The group gain is based on net assets, goodwill and NCI, not on cost.", 4: "Goodwill is given up with the subsidiary and is part of the disposal working." },
       why: "A subsidiary is consolidated until control is lost; after that, nothing of it remains in the group's statement of financial position.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2h-06", o: "d2h", type: "num", marks: 2, diff: 2,
@@ -1451,7 +1451,7 @@
         "NCI at disposal = 700 + 180 = 880."
       ],
       why: "The NCI at disposal is built the same way as at a year end: its value at acquisition plus its share of post-acquisition reserves to that date.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2h-07", o: "d2h", type: "mc", marks: 2, diff: 2,
@@ -1460,7 +1460,7 @@
       answer: 1,
       wrong: { 0: "Its three months' revenue is part of the discontinued operation, not of continuing operations.", 2: "This is the revenue after the sale, which is never the group's.", 3: "Revenue after disposal is not the group's, and none of it is continuing." },
       why: "A discontinued operation is shown as one amount below continuing operations; its revenue and expenses are analysed in the notes, not in the continuing lines.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2h-08", o: "d2h", type: "num", marks: 2, diff: 2,
@@ -1471,7 +1471,7 @@
         "Profit from discontinued operations = 240 + 350 = 590."
       ],
       why: "IFRS 5 combines the discontinued operation's post-tax profit for the period it was held with the gain on disposal into one amount.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2h-09", o: "d2h", type: "match", marks: 2, diff: 2,
@@ -1480,7 +1480,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "IFRS 5 defines discontinued operations by their size and re-presents comparatives. The gain is in profit or loss, and consolidation stops when control is lost.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2h-10", o: "d2h", type: "mc", marks: 2, diff: 3,
@@ -1489,7 +1489,7 @@
       answer: 3,
       wrong: { 0: "This uses goodwill before impairment; only the $750,000 left is given up.", 1: "This leaves out the NCI.", 2: "This leaves out the goodwill." },
       why: "Group gain = $3,000,000 − ($2,200,000 + $750,000 − $400,000) = $3,000,000 − $2,550,000 = $450,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2h-11", o: "d2h", type: "num", marks: 2, diff: 3,
@@ -1501,7 +1501,7 @@
         "Group gain = 3,500 − (2,300 + 400 − 460) = 3,500 − 2,240 = 1,260."
       ],
       why: "Net assets at the date of disposal include the profit earned to that date; the NCI's share of them is deducted along with adding the goodwill given up.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2h-12", o: "d2h", type: "mc", marks: 2, diff: 2,
@@ -1510,7 +1510,7 @@
       answer: 0,
       wrong: { 1: "This takes the NCI's share of the whole year's profit, though Ambrey left the group after four months.", 2: "This takes eight months, the months after the sale.", 3: "The NCI shares in Ambrey's profit up to the date of disposal." },
       why: "Ambrey's profit to disposal = $600,000 × 4/12 = $200,000; the NCI's 25% share is $50,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2h-13", o: "d2h", type: "mc", marks: 2, diff: 1,
@@ -1519,7 +1519,7 @@
       answer: 1,
       wrong: { 0: "With no holding left, nothing of the subsidiary remains to be measured.", 2: "No interest remains, so there is no associate.", 3: "Consolidation stops when control is lost, not at the year end." },
       why: "On loss of control the group derecognises the subsidiary's assets, liabilities, goodwill and NCI and recognises the proceeds, with the difference as the gain or loss.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2h-14", o: "d2h", type: "mc", marks: 2, diff: 2,
@@ -1528,7 +1528,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also right: the group compares the proceeds with what it carries.", 1: "Statement 1 is also right: the parent holds the investment at cost.", 3: "Both statements describe the two gains correctly." },
       why: "The two gains differ by the post-acquisition profits, less impairment, that the group has already counted in its reserves.",
-      rev: []
+      rev: ["solve", "fact"]
     },
   ],
   mtq: [
@@ -1548,7 +1548,7 @@
             "Goodwill = 2,700 + 620 − 2,300 = 1,020."
           ],
           why: "Goodwill is consideration plus the NCI at fair value, less the net assets at fair value at the acquisition date, including the plant uplift.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d2-01-2", type: "mc", marks: 2, diff: 3,
@@ -1557,7 +1557,7 @@
           answer: 0,
           wrong: { 1: "This leaves out the NCI's 20% share of the goodwill impairment.", 2: "This leaves out the unrealised profit, which Brontel made as seller and so is shared with the NCI.", 3: "This charges the whole impairment to the NCI." },
           why: "Brontel's adjusted post-acquisition retained earnings = 1,600 − 1,100 − 80 extra depreciation − 25 unrealised profit = 395. NCI = 620 + 20% × 395 − 20% × 120 = $675,000.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d2-01-3", type: "num", marks: 2, diff: 3,
@@ -1570,7 +1570,7 @@
             "Consolidated retained earnings = 5,000 + 80% × 395 (316) − 80% × 120 (96) = 5,220."
           ],
           why: "The parent's retained earnings plus its share of the subsidiary's adjusted post-acquisition profit, less its share of goodwill impairment under the fair value method.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d2-01-4", type: "match", marks: 2, diff: 2,
@@ -1579,7 +1579,7 @@
           cols: ["True", "False"],
           answer: [0, 0, 1, 1],
           why: "The NCI would be 20% × $2,300,000 = $460,000, lower than $620,000, so goodwill falls and belongs to the parent only. The subsidiary's assets are consolidated at fair value either way.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d2-01-5", type: "mc", marks: 2, diff: 2,
@@ -1588,10 +1588,10 @@
           answer: 2,
           wrong: { 0: "This adds the uplift but none of the extra depreciation since acquisition.", 1: "This leaves out the fair value uplift.", 3: "This allows for only one year of extra depreciation; two have passed." },
           why: "PPE = $4,000,000 + $1,800,000 + $200,000 uplift − two years' extra depreciation of $40,000 = $5,920,000.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "mtq-d2-02", area: "d", o: ["d2c", "d2d", "d2e", "d2f"],
@@ -1605,7 +1605,7 @@
           answer: 3,
           wrong: { 0: "This includes twelve months of Dentrix's revenue, though it was a subsidiary for nine.", 1: "This leaves in the $200,000 of intra-group sales.", 2: "This adds only 60% of Dentrix's post-acquisition revenue; each line is consolidated in full." },
           why: "Revenue = $6,000,000 + $2,400,000 × 9/12 − $200,000 = $7,600,000.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d2-02-2", type: "num", marks: 2, diff: 3,
@@ -1619,7 +1619,7 @@
             "Cost of sales = 4,480 + 8 + 30 = 4,518."
           ],
           why: "Intra-group purchases come out of cost of sales; the unrealised profit (lower closing inventory) and the extra depreciation on the uplift are added.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d2-02-3", type: "num", marks: 2, diff: 3,
@@ -1632,7 +1632,7 @@
             "NCI = 40% × 310 = 124."
           ],
           why: "The NCI shares the subsidiary's post-acquisition profit after the adjustments that arise in the subsidiary, including impairment under the fair value method.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d2-02-4", type: "mc", marks: 2, diff: 1,
@@ -1641,7 +1641,7 @@
           answer: 1,
           wrong: { 0: "This is the dividend Cardova received, which the share of profit replaces.", 2: "This is all of Elmaris's profit, not Cardova's 30% share.", 3: "This is the 70% belonging to Elmaris's other shareholders." },
           why: "Equity method: 30% × $300,000 = $90,000.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d2-02-5", type: "mr", marks: 2, diff: 2,
@@ -1650,10 +1650,10 @@
           answer: [0, 2],
           wrong: { 1: "A dividend is not a sale, and within the group it is not income.", 3: "A dividend paid out of post-acquisition profit does not change goodwill.", 4: "Dentrix is a subsidiary, not an associate." },
           why: "A dividend from a subsidiary moves cash within the group, so the parent's income is removed. The part paid to outside shareholders leaves the group and reduces the NCI.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   cr: [
@@ -1703,7 +1703,7 @@
             "Total equity = 10,000 + 6,400 + 14,138 + 4,712 = 35,250; plus liabilities 5,000 + 2,420 + 5,000 = 47,670, equal to total assets."
           ],
           why: "Assets are added in full at fair value after removing intra-group items; goodwill is net of impairment shared 80:20 under the fair value method; the associate is one line; the parent bears the unwinding of the discount and the unrealised profit on its sales to the associate.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "cr-d2-01-2", type: "fill", marks: 5, diff: 2, unit: "$'000",
@@ -1726,10 +1726,10 @@
             "Only the parent's goodwill is recognised, so the parent's owners bear any impairment."
           ],
           why: "The share-of-net-assets method values the NCI at its percentage of net assets at fair value, at acquisition and later, so goodwill is the parent's alone.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "cr-d2-02", area: "d", o: ["d2a", "d2c", "d2d", "d2e", "d2f"],
@@ -1741,17 +1741,17 @@
           stem: "Complete the consolidated statement of profit or loss of the Kelmont group for the year to 31 December 20X6, in the IFRS 18 layout.",
           lines: [
             { t: "Revenue", gap: { value: 29600, dp: 0 } },
-            { t: "Cost of sales", gap: { value: 18070, dp: 0 } },
+            { t: "Less cost of sales", gap: { value: 18070, dp: 0 } },
             { t: "Gross profit", gap: { value: 11530, dp: 0 }, total: true },
-            { t: "Distribution costs", gap: { value: 2000, dp: 0 } },
-            { t: "Administrative expenses", gap: { value: 2930, dp: 0 } },
+            { t: "Less distribution costs", gap: { value: 2000, dp: 0 } },
+            { t: "Less administrative expenses", gap: { value: 2930, dp: 0 } },
             { t: "Operating profit", gap: { value: 6600, dp: 0 }, total: true },
             { t: "Investment income", gap: { value: 90, dp: 0 } },
             { t: "Share of profit of associate", gap: { value: 180, dp: 0 } },
             { t: "Profit before financing and income taxes", gap: { value: 6870, dp: 0 }, total: true },
-            { t: "Finance costs", gap: { value: 645, dp: 0 } },
+            { t: "Less finance costs (financing category, including any unwinding of a discount)", gap: { value: 645, dp: 0 } },
             { t: "Profit before tax", gap: { value: 6225, dp: 0 }, total: true },
-            { t: "Income tax", gap: { value: 1850, dp: 0 } },
+            { t: "Less income tax", gap: { value: 1850, dp: 0 } },
             { t: "Profit for the year", gap: { value: 4375, dp: 0 }, total: true },
             { t: "Attributable to", head: true },
             { t: "Owners of Kelmont Co", gap: { value: 4255, dp: 0 } },
@@ -1765,13 +1765,13 @@
             "Distribution = 1,400 + 600 = 2,000; administrative = 2,200 + 480 + 250 impairment = 2,930; operating profit = 6,600.",
             "Investing category: investment income = 450 − 300 − 60 = 90; share of profit of associate = 30% × 600 = 180; profit before financing and income taxes = 6,870.",
             "Deferred consideration at present value = 3,630 ÷ 1.21 = 3,000; unwinding = 3,000 × 10% × 9/12 = 225.",
-            "Finance costs = 300 + 120 + 225 = 645; profit before tax = 6,225.",
+            "Finance costs = 300 + 120 + 225 unwinding of the discount on the deferred consideration (financing under IFRS 18) = 645; profit before tax = 6,225.",
             "Tax = 1,250 + 600 = 1,850; profit for the year = 4,375.",
             "NCI = 25% × (900 − 90 − 80 − 250) = 25% × 480 = 120 (Lanvery sold the goods; NCI at fair value bears impairment).",
             "Owners = 4,375 − 120 = 4,255. Check: 4,300 − 300 − 60 − 225 + 75% × 480 + 180 = 4,255."
           ],
           why: "Under IFRS 18 the associate's result and investment income sit in the investing category and the unwinding of the discount in financing. Intra-group sales and dividends are removed; Lanvery's adjustments, as seller and at fair value, are shared with the NCI.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "cr-d2-02-2", type: "fill", marks: 5, diff: 2, unit: "$'000",
@@ -1792,14 +1792,14 @@
             "Goodwill = 5,000 + 3,000 + 2,400 − 7,580 = 2,820; less impairment 250 = 2,570."
           ],
           why: "Consideration includes deferred cash at its present value; the net assets at acquisition include the three months' profit before 1 April and the plant uplift.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "cr-d2-03", area: "d", o: ["d2c", "d2d", "d2f", "d2h"],
-      scenario: "Nethris Co has two subsidiaries. It has owned 80% of Orvant Co for many years. A fair value uplift on Orvant's buildings at acquisition adds depreciation of $60,000 a year, and goodwill on Orvant (NCI at fair value) was impaired by $100,000 in 20X7; both are operating expenses. During 20X7 Nethris sold goods to Orvant for $800,000 at a margin of 25% on the selling price; Orvant still holds $200,000 of them. Orvant paid a dividend of $300,000 in 20X7. Nethris bought 70% of Pavlen Co on 1 January 20X3 for $4,200,000, when the NCI's fair value was $1,500,000 and Pavlen's net assets were $4,500,000 (no fair value adjustments); goodwill on Pavlen was never impaired. On 30 September 20X7 Nethris sold its whole holding in Pavlen for $6,000,000. Pavlen, a separate major line of business, had net assets of $6,000,000 on 1 January 20X7, paid no dividends, and earned its profit evenly. Nethris has put the proceeds in a suspense account, so no gain is in its statement below. Ignore tax on the disposal.",
+      scenario: "Nethris Co has two subsidiaries. It has owned 80% of Orvant Co for many years. A fair value uplift on Orvant's buildings at acquisition adds depreciation of $60,000 a year, and goodwill on Orvant (NCI at fair value) was impaired by $100,000 in 20X7; both are operating expenses. During 20X7 Nethris sold goods to Orvant for $800,000 at a margin of 25% on the selling price; Orvant still holds $200,000 of them. Orvant paid a dividend of $300,000 in 20X7, and Nethris recorded its share in investment income. Nethris bought 70% of Pavlen Co on 1 January 20X3 for $4,200,000, when the NCI's fair value was $1,500,000 and Pavlen's net assets were $4,500,000 (no fair value adjustments); goodwill on Pavlen was never impaired. On 30 September 20X7 Nethris sold its whole holding in Pavlen for $6,000,000. Pavlen, a separate major line of business, had net assets of $6,000,000 on 1 January 20X7, paid no dividends, and earned its profit evenly. Nethris has put the proceeds in a suspense account, so no gain is in its statement below. Ignore tax on the disposal.",
       table: { caption: "Statements of profit or loss for the year to 31 December 20X7 ($'000)", head: ["Item", "Nethris Co", "Orvant Co", "Pavlen Co (whole year)"], rows: [["Revenue", 18000, 7200, 4800], ["Cost of sales", "(11,000)", "(4,300)", "(3,000)"], ["Gross profit", 7000, 2900, 1800], ["Operating expenses", "(2,600)", "(1,100)", "(840)"], ["Operating profit", 4400, 1800, 960], ["Investment income", 330, "-", "-"], ["Profit before financing and income taxes", 4730, 1800, 960], ["Finance costs", "(400)", "(100)", "-"], ["Profit before tax", 4330, 1700, 960], ["Income tax", "(1,000)", "(400)", "(240)"], ["Profit for the year", 3330, 1300, 720]] },
       items: [
         {
@@ -1808,15 +1808,15 @@
           lines: [
             { t: "Continuing operations", head: true },
             { t: "Revenue", gap: { value: 24400, dp: 0 } },
-            { t: "Cost of sales", gap: { value: 14550, dp: 0 } },
+            { t: "Less cost of sales", gap: { value: 14550, dp: 0 } },
             { t: "Gross profit", gap: { value: 9850, dp: 0 }, total: true },
-            { t: "Operating expenses", gap: { value: 3860, dp: 0 } },
+            { t: "Less operating expenses", gap: { value: 3860, dp: 0 } },
             { t: "Operating profit", gap: { value: 5990, dp: 0 }, total: true },
             { t: "Investment income", gap: { value: 90, dp: 0 } },
             { t: "Profit before financing and income taxes", gap: { value: 6080, dp: 0 }, total: true },
-            { t: "Finance costs", gap: { value: 500, dp: 0 } },
+            { t: "Less finance costs", gap: { value: 500, dp: 0 } },
             { t: "Profit before tax", gap: { value: 5580, dp: 0 }, total: true },
-            { t: "Income tax", gap: { value: 1400, dp: 0 } },
+            { t: "Less income tax", gap: { value: 1400, dp: 0 } },
             { t: "Profit for the year from continuing operations", gap: { value: 4180, dp: 0 }, total: true },
             { t: "Discontinued operation", head: true },
             { t: "Profit for the year from the discontinued operation", gap: { value: 912, dp: 0 } },
@@ -1840,7 +1840,7 @@
             "Check: 3,330 − 240 − 50 + 80% × 1,140 + 70% × 540 + 372 = 4,702."
           ],
           why: "Pavlen is consolidated to the date of sale and, as a separate major line, shown as one amount: its profit to disposal plus the group gain. The NCI shares Orvant's adjusted profit and Pavlen's profit to disposal; the gain belongs to the parent.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "cr-d2-03-2", type: "write", marks: 5, diff: 2,
@@ -1849,15 +1849,16 @@
             { p: "Nethris's own gain compares the proceeds of $6,000,000 with the cost of its investment, $4,200,000", m: 1 },
             { p: "The group's gain compares the proceeds with what the group gives up: Pavlen's net assets at disposal plus goodwill, less the NCI", m: 1 },
             { p: "The difference is the group's 70% share of Pavlen's profits since 1 January 20X3 (70% × $2,040,000 = $1,428,000), already counted in group retained earnings, so counting it again would double count", m: 2 },
+            { p: "Pavlen is consolidated only up to 30 September 20X7, when control was lost; its assets, liabilities, goodwill and NCI then leave the group, giving a group gain of $372,000", m: 1 },
             { p: "Pavlen is a separate major line of business, so it is a discontinued operation under IFRS 5", m: 1 },
             { p: "Its nine months' profit and the gain are shown as one amount after continuing operations, and the comparatives are re-presented", m: 1 },
             { p: "This lets users judge the profit the remaining group can be expected to earn in future", m: 1 }
           ],
-          model: "In its own statements Nethris holds Pavlen as an investment at cost, $4,200,000, so its gain is the $6,000,000 proceeds less that cost: $1,800,000. The group instead carries Pavlen's net assets and goodwill, and the group's gain compares the proceeds with what leaves the group: net assets at disposal plus goodwill, less the non-controlling interest's share. Since acquisition Pavlen has earned $2,040,000, and the group's 70% share, $1,428,000, has already been included in consolidated profit year by year. Counting it again in the gain would count it twice, which is why the group gain is $1,428,000 lower. Pavlen is a separate major line of business, so IFRS 5 treats it as a discontinued operation. Its profit for the nine months to 30 September and the group's gain on the sale are shown as a single amount after the profit from continuing operations, with the comparatives re-presented. This separates the results that will not recur from those of the businesses Nethris keeps, so users can better judge the group's future profit.",
-          rev: []
+          model: "In its own statements Nethris holds Pavlen as an investment at cost, $4,200,000, so its gain is the $6,000,000 proceeds less that cost: $1,800,000. The group instead carries Pavlen's net assets and goodwill, and the group's gain compares the proceeds with what leaves the group: net assets at disposal of $6,540,000 plus goodwill of $1,200,000, less the non-controlling interest of $2,112,000, a gain of $372,000. Pavlen's results are consolidated up to 30 September 20X7, when control was lost, and its assets, liabilities, goodwill and NCI then leave the group. Since acquisition Pavlen has earned $2,040,000, and the group's 70% share, $1,428,000, has already been included in consolidated profit year by year. Counting it again in the gain would count it twice, which is why the group gain is $1,428,000 lower. Pavlen is a separate major line of business, so IFRS 5 treats it as a discontinued operation. Its profit for the nine months to 30 September and the group's gain on the sale are shown as a single amount after the profit from continuing operations, with the comparatives re-presented. This separates the results that will not recur from those of the businesses Nethris keeps, so users can better judge the group's future profit.",
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     }
   ]
 };
