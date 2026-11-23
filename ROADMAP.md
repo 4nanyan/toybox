@@ -905,6 +905,28 @@ differently shaped in MA and FA; LW as hard on applying law but easier on exact 
   questions; 77 items were reworded (wrong options lengthened or keys shortened, keys unchanged) and solved blind
   again, all in agreement. Every part of every paper is now at 25% or less; check_paper.js shows no warnings.
 
+**Financial Reporting (FR), the fifth paper and the first Applied Skills one (2026-11-24, UTC).** Source: ACCA's FR
+syllabus and study guide for September 2026 to June 2027 (no changes from the year before) and the September/December
+2025 examiner's report for the exam's shape; the specimen exam itself is behind ACCA's login. The exam: 180 minutes,
+pass mark 50%; Section A 15 objective test questions of 2 marks; Section B 3 cases of five 2-mark questions; Section C 2
+constructed-response questions of 20 marks (interpretation, area C; preparation, area D). IFRS 18 is examinable in FR
+from September 2025 (ACCA's technical article), so statements use its categories and subtotals, and IAS 7 as amended.
+- A new kind of task, `write` (FORMAT.md "Write"): Section C's written parts are answered in a box and marked by the
+  learner against a marking guide of points under a model answer; the mock's result updates as points are ticked, and
+  the mock page offers "Section C only". Figures in Section C use `fill`. The engine, check_paper.js and the review
+  tools take `cr` questions; AI marking (the learner's own key) can later tick the same guide.
+- Content: 22 parts, 94 outcomes, 94 lessons, 1,362 questions (882 mc, 148 TWO-of, 179 grids, 293 numbers), 28
+  Section B cases, 10 Section C questions (4 interpretation, 3 single entity, 3 group) with 18 fill and 6 write tasks.
+  Written by nine agents, solved blind part by part (keys agreed except for a handful of items, each examined: e.g. a
+  plant figure taken off twice, a loan note with no nominal value, items readable two ways), fact-checked with every
+  figure recomputed (rounded effective rates made exact, tasks made independent, a standard misnumbered, IAS 37's own
+  example rewritten, real place names replaced), changed items solved blind again (all agreed), then stamped.
+  Glossary: 349 terms in plain English, reviewed (25 definitions corrected).
+- Tested in headless Chromium: FR smoke and mock (the keys and a fully ticked guide score 100%; Section C counted),
+  gloss and underline tests, every lesson at 390 and 320 px and tablet size, every FR screen at 320 px without
+  sideways scroll, a written task drawn and marked at 390 px; smoke tests for BT, MA, FA, LW and mock tests for MA and
+  FA after the engine change. Not tested: a real phone, Safari/iOS, difficulty against ACCA's own specimen exam.
+
 ## Arcade (`arcade/`): the club game (rebuilt 2026-11-16, UTC)
 
 Owner, 2026-11-16: what had been built so far showed the idea and was a demo; rebuild all of it on that idea,
