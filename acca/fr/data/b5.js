@@ -322,7 +322,7 @@
     {
       id: "b5a-01", o: "b5a", type: "mc", marks: 2, diff: 1,
       stem: "How does IAS 32 define a financial instrument?",
-      options: ["Any asset or liability that can be sold for cash", "A contract giving rise to a financial asset of one entity and a financial liability or equity instrument of another", "Any share or loan traded on a stock exchange", "An asset measured at fair value"],
+      options: ["Any asset or liability that the holder could sell or settle for cash at short notice", "A contract that creates a financial asset and a matching liability or equity", "Any share or loan traded on a stock exchange", "An asset measured at fair value"],
       answer: 1,
       wrong: { 0: "Inventory and buildings can be sold for cash but are not financial instruments.", 2: "Instruments need not be traded; a trade receivable is one.", 3: "Many instruments are at amortised cost, and fair value is used for non-financial assets too." },
       why: "A financial instrument is a contract that creates a financial asset for one party and a financial liability or equity instrument for the other.",
@@ -349,7 +349,7 @@
     {
       id: "b5a-04", o: "b5a", type: "mc", marks: 2, diff: 2,
       stem: "Which of the following best explains why financial instruments need their own accounting standards?",
-      options: ["They are always the largest items in a company's statements", "Their values and risks can be large and hidden unless they are recognised and disclosed consistently", "They are never recorded at cost", "Tax law requires a separate standard"],
+      options: ["They are always the largest items in a company's statements", "Their risks can be large and hidden unless reported consistently", "They are never recorded at cost", "Tax law requires a separate standard"],
       answer: 1,
       wrong: { 0: "Size varies; many companies hold few instruments.", 2: "Many financial instruments are held at amortised cost.", 3: "Accounting standards are not set by tax law." },
       why: "Instruments such as derivatives can carry large risks for little or no initial cost. Rules on recognition, measurement, presentation and disclosure stop such risks being kept out of view.",
@@ -367,9 +367,9 @@
     {
       id: "b5a-06", o: "b5a", type: "mc", marks: 2, diff: 2,
       stem: "Which of the following is NOT a financial liability?",
-      options: ["Loan notes issued by the company", "A bank overdraft", "An obligation to repair goods sold under warranty", "Amounts owed to suppliers"],
-      answer: 2,
-      wrong: { 0: "Loan notes are a contractual obligation to pay cash.", 1: "An overdraft is a contractual obligation to repay the bank.", 3: "Trade payables are a contractual obligation to pay cash." },
+      options: ["Loan notes issued by the company", "A bank overdraft", "Amounts owed to suppliers for goods bought on credit", "An obligation to repair goods sold under warranty"],
+      answer: 3,
+      wrong: { 0: "Loan notes are a contractual obligation to pay cash.", 1: "An overdraft is a contractual obligation to repay the bank.", 2: "Trade payables are a contractual obligation to pay cash." },
       why: "A warranty is settled by providing repairs or replacement goods, not by delivering cash or another financial asset, so it is a provision, not a financial liability.",
       rev: []
     },
@@ -385,9 +385,9 @@
     {
       id: "b5a-08", o: "b5a", type: "mc", marks: 2, diff: 2,
       stem: "When should a financial asset or financial liability first be recognised?",
-      options: ["When cash first changes hands", "When the entity becomes a party to the contract's terms", "At the next reporting date", "When the instrument is first traded on a market"],
-      answer: 1,
-      wrong: { 0: "A trade receivable exists before any cash is received.", 2: "Recognition is not deferred to the reporting date.", 3: "Many instruments are never traded." },
+      options: ["When cash first changes hands", "When the instrument is first traded on a recognised market", "At the next reporting date", "When the entity becomes a party to the contract's terms"],
+      answer: 3,
+      wrong: { 0: "A trade receivable exists before any cash is received.", 1: "Many instruments are never traded.", 2: "Recognition is not deferred to the reporting date." },
       why: "IFRS 9 recognises an instrument when the entity becomes a party to its contractual provisions.",
       rev: []
     },
@@ -448,9 +448,9 @@
     {
       id: "b5b-03", o: "b5b", type: "mc", marks: 2, diff: 1,
       stem: "Where are the dividends on preference shares classified as a liability presented?",
-      options: ["As a deduction in the statement of changes in equity", "As a finance cost in profit or loss", "In other comprehensive income", "Added to the liability's carrying amount only"],
-      answer: 1,
-      wrong: { 0: "Only distributions on equity go through changes in equity.", 2: "Finance costs on liabilities are in profit or loss, not OCI.", 3: "The payment reduces the liability; the cost is charged to profit or loss." },
+      options: ["As a deduction in the statement of changes in equity", "Added to the liability's carrying amount only", "In other comprehensive income", "As a finance cost in profit or loss"],
+      answer: 3,
+      wrong: { 0: "Only distributions on equity go through changes in equity.", 1: "The payment reduces the liability; the cost is charged to profit or loss.", 2: "Finance costs on liabilities are in profit or loss, not OCI." },
       why: "Payments on an instrument classed as a liability are a cost of borrowing, so they are finance costs in profit or loss.",
       rev: []
     },
@@ -469,7 +469,7 @@
     {
       id: "b5b-05", o: "b5b", type: "mc", marks: 2, diff: 2,
       stem: "What decides whether IAS 32 classes an instrument as a financial liability rather than equity?",
-      options: ["Whether it is legally called a share", "Whether the issuer has a contractual obligation to deliver cash or another financial asset", "Whether it carries voting rights", "Whether its holders are paid every year"],
+      options: ["Whether it is legally called a share", "Whether the issuer must deliver cash or another financial asset", "Whether it carries voting rights at general meetings of the company", "Whether its holders are paid every year"],
       answer: 1,
       wrong: { 0: "Legal form does not decide it; redeemable shares are liabilities.", 2: "Votes do not decide it; non-voting shares can be equity.", 3: "Ordinary shareholders are often paid every year, yet their shares are equity because payment is not obligatory." },
       why: "IAS 32 classifies by substance: an obligation the issuer cannot avoid to deliver cash or another financial asset makes the instrument a liability.",
@@ -544,7 +544,7 @@
     {
       id: "b5b-13", o: "b5b", type: "mc", marks: 2, diff: 2,
       stem: "Which of the following is NOT an equity instrument of the company that issued it?",
-      options: ["Ordinary shares", "Irredeemable preference shares with discretionary dividends", "Preference shares the holder may require the company to redeem", "The equity component of a convertible loan note"],
+      options: ["Ordinary shares", "Irredeemable preference shares whose dividends are at the directors' discretion", "Preference shares the holder may require the company to redeem", "The equity component of a convertible loan note"],
       answer: 2,
       wrong: { 0: "Ordinary shares are a residual interest: equity.", 1: "There is no obligation to pay, so they are equity.", 3: "The conversion option is the equity part of a compound instrument." },
       why: "If the holder can demand redemption, the issuer cannot avoid paying cash, so the shares are a financial liability.",
@@ -566,9 +566,9 @@
     {
       id: "b5c-02", o: "b5c", type: "mc", marks: 2, diff: 1,
       stem: "Cleaver Co issues 100,000 ordinary shares of $1 each at $2.50 per share for cash. What is the journal?",
-      options: ["Dr Cash $250,000, Cr Share capital $250,000", "Dr Cash $250,000, Cr Share capital $100,000, Cr Share premium $150,000", "Dr Cash $250,000, Cr Share capital $150,000, Cr Share premium $100,000", "Dr Cash $250,000, Cr Share capital $100,000, Cr Profit or loss $150,000"],
-      answer: 1,
-      wrong: { 0: "Share capital takes only the nominal value; the excess is share premium.", 2: "This swaps the nominal value and the premium.", 3: "Amounts received from owners for shares are equity, never income." },
+      options: ["Dr Cash $250,000, Cr Share capital $250,000", "Dr Cash $250,000, Cr Share capital $100,000, Cr Profit or loss $150,000", "Dr Cash $250,000, Cr Share capital $150,000, Cr Share premium $100,000", "Dr Cash $250,000, Cr Share capital $100,000, Cr Share premium $150,000"],
+      answer: 3,
+      wrong: { 0: "Share capital takes only the nominal value; the excess is share premium.", 1: "Amounts received from owners for shares are equity, never income.", 2: "This swaps the nominal value and the premium." },
       why: "Share capital = 100,000 x $1 = $100,000; share premium = 100,000 x $1.50 = $150,000.",
       rev: []
     },
@@ -616,7 +616,7 @@
     {
       id: "b5c-07", o: "b5c", type: "mc", marks: 2, diff: 1,
       stem: "How are the costs of issuing new ordinary shares treated?",
-      options: ["As an expense in profit or loss", "Added to the cost of the company's assets", "Deducted from equity, usually from share premium", "Spread over five years in profit or loss"],
+      options: ["As an expense in profit or loss", "Added to the cost of the company's assets", "Deducted from equity, usually from share premium", "Spread evenly over five years in profit or loss as an expense"],
       answer: 2,
       wrong: { 0: "They are a cost of an equity transaction, not of earning profit.", 1: "They create no asset.", 3: "Equity instruments have no term over which to spread costs." },
       why: "Costs of an equity transaction are deducted from equity, usually from the share premium the issue created.",
@@ -703,7 +703,7 @@
     {
       id: "b5d-01", o: "b5d", type: "mc", marks: 2, diff: 1,
       stem: "How is the equity component of a convertible loan note measured when it is issued?",
-      options: ["At the nominal value of the shares it may convert into", "As the proceeds less the present value of the liability's cash flows", "At the present value of the coupons only", "It is not measured until conversion"],
+      options: ["At the nominal value of all the shares the notes may later convert into", "As the proceeds less the present value of the liability's cash flows", "At the present value of the coupons only", "It is not measured until conversion"],
       answer: 1,
       wrong: { 0: "The shares may never be issued; the option is valued as a residual.", 2: "The coupons are part of the liability component.", 3: "IAS 32 splits the instrument at issue." },
       why: "The liability is measured first, as the present value of its cash flows at the rate for similar non-convertible debt; equity is the residual.",
@@ -787,7 +787,7 @@
     {
       id: "b5d-09", o: "b5d", type: "mc", marks: 2, diff: 1,
       stem: "Which rate is used to discount the cash flows of a convertible loan note to find its liability component?",
-      options: ["The coupon rate on the convertible", "The issuer's expected dividend yield", "The rate on similar debt with no conversion right", "The central bank's base rate"],
+      options: ["The coupon rate on the convertible", "The issuer's expected dividend yield", "The rate on similar debt with no conversion right", "The central bank's base rate on the date of issue"],
       answer: 2,
       wrong: { 0: "The coupon is low because of the conversion right; using it would leave no equity part.", 1: "Dividends relate to equity, not to the cost of the debt.", 3: "The base rate ignores the issuer's own credit risk." },
       why: "The liability is valued as if it were plain debt, so the market rate for similar debt without the conversion option is used.",
@@ -826,7 +826,7 @@
     {
       id: "b5d-13", o: "b5d", type: "mc", marks: 2, diff: 2,
       stem: "At maturity, the holders of Selby Co's convertible loan notes choose to convert them into ordinary shares. How does Selby account for the conversion?",
-      options: ["The liability and equity component are moved to share capital and share premium, with no gain or loss", "The liability is paid in cash and the shares are issued at market value", "A gain equal to the equity component is recognised in profit or loss", "The equity component is cancelled and the liability is moved to share capital"],
+      options: ["Both parts move to share capital and premium; no gain or loss", "The liability is paid in cash and the shares are issued at market value", "A gain equal to the equity component is recognised in profit or loss", "The equity component is cancelled and the liability is moved to share capital"],
       answer: 0,
       wrong: { 1: "No cash is paid on conversion; the shares replace the debt.", 2: "Conversion is an exchange with owners, with no gain or loss.", 3: "The equity component also becomes part of the new shares' capital and premium." },
       why: "On conversion the carrying amount of the liability, together with the equity component, becomes the consideration for the shares: share capital at nominal value and the rest share premium.",
@@ -889,7 +889,7 @@
     {
       id: "b5e-05", o: "b5e", type: "mc", marks: 2, diff: 2,
       stem: "Edgton Co sells shares that it had elected to measure at fair value through OCI. What happens to the gains built up in OCI?",
-      options: ["They are reclassified to profit or loss on the sale", "They stay in equity and may be transferred to retained earnings", "They are reversed against the cost of the shares", "They are released to profit or loss over five years"],
+      options: ["They are reclassified to profit or loss on the sale", "They stay in equity and may be transferred to retained earnings", "They are reversed against the cost of the shares", "They are released to profit or loss evenly over the next five years"],
       answer: 1,
       wrong: { 0: "For elected equity investments, IFRS 9 forbids reclassifying to profit or loss.", 2: "The shares have been sold; there is nothing left to set the gains against.", 3: "No release to profit or loss is allowed at any time." },
       why: "Gains and losses on shares elected into FVOCI are never recycled; the cumulative amount may be moved within equity to retained earnings.",
@@ -906,8 +906,8 @@
     },
     {
       id: "b5e-07", o: "b5e", type: "mc", marks: 2, diff: 1,
-      stem: "Which TWO conditions must a financial asset meet to be measured at amortised cost?",
-      options: ["It is held to collect contractual cash flows, which are solely principal and interest", "It is quoted on a stock exchange and held for at least a year", "It is an equity investment held for the long term", "It was bought at a discount to its nominal value"],
+      stem: "Which of the following must be true for a financial asset to be measured at amortised cost?",
+      options: ["Held to collect cash flows that are solely principal and interest", "It is quoted on a stock exchange and the entity plans to hold it for a year", "It is an equity investment held for the long term", "It was bought at a discount to its nominal value"],
       answer: 0,
       wrong: { 1: "Being quoted and held for a year is not a test in IFRS 9.", 2: "Equity investments have no principal and interest cash flows, so they cannot be at amortised cost.", 3: "The price paid does not decide the category." },
       why: "IFRS 9 requires both a business model of holding the asset to collect its cash flows and cash flows that are solely payments of principal and interest.",
@@ -994,7 +994,7 @@
     {
       id: "b5f-01", o: "b5f", type: "mc", marks: 2, diff: 1,
       stem: "What decides whether factored receivables are removed from the seller's statement of financial position?",
-      options: ["Whether customers are told to pay the factor", "Whether the risks and rewards of the receivables have passed to the factor", "Whether the factor pays at least 80% in cash", "Whether the contract is legally called a sale"],
+      options: ["Whether customers are told to pay the factor directly", "Whether the risks and rewards have passed to the factor", "Whether the factor pays at least 80% of the debts in cash", "Whether the contract is legally described as a sale"],
       answer: 1,
       wrong: { 0: "Who collects the cash does not decide who bears the risks.", 2: "The size of the advance does not decide who bears the bad debts.", 3: "Legal form does not override the substance of the deal." },
       why: "Receivables are derecognised only when substantially all the risks and rewards, mainly the credit risk, pass to the factor.",
@@ -1041,7 +1041,7 @@
     {
       id: "b5f-06", o: "b5f", type: "mc", marks: 2, diff: 2,
       stem: "Ottery Co's contract is legally a sale of its receivables, but Ottery must repay the factor for any customer that does not pay. Which principle decides how Ottery accounts for it?",
-      options: ["Prudence", "Going concern", "Substance over form", "Materiality"],
+      options: ["Prudence", "The going concern basis", "Substance over form", "Materiality"],
       answer: 2,
       wrong: { 0: "Prudence is about caution in estimates, not about who bears the risks of a contract.", 1: "Going concern is about whether the business will continue.", 3: "Materiality is about the size of an item, not its nature." },
       why: "In substance Ottery has borrowed against its receivables, as it keeps the risk of bad debts, so it shows a loan rather than a sale.",
