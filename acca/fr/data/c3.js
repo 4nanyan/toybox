@@ -908,13 +908,13 @@
       id: "c3d-13", o: "c3d", type: "mc", marks: 2, diff: 2,
       stem: "Which profit figure is used as the numerator of basic earnings per share for a group?",
       options: [
-        "Profit before tax for the group",
+        "Operating profit for the group",
         "Profit for the year attributable to the parent's ordinary shareholders",
         "Profit for the year attributable to the group's non-controlling interest",
         "Total comprehensive income for the year"
       ],
       answer: 1,
-      wrong: { 0: "EPS uses profit after tax.", 2: "The non-controlling interest's share is not earned for the parent's shareholders.", 3: "EPS is based on profit, not other comprehensive income." },
+      wrong: { 0: "EPS uses profit after financing costs and tax, not operating profit.", 2: "The non-controlling interest's share is not earned for the parent's shareholders.", 3: "EPS is based on profit, not other comprehensive income." },
       why: "Basic EPS divides profit attributable to ordinary equity holders of the parent (after any preference dividends) by the weighted average number of ordinary shares.",
       rev: []
     },

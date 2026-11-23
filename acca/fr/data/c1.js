@@ -32,9 +32,9 @@
         { t: "Trend analysis", d: "Comparing the same figures or ratios over several years to see the direction of change." }
       ],
       example: {
-        scenario: "Morwenstow Co's profit before tax rose from $2.4m to $4.2m. The $4.2m includes a $1.5m gain on selling its old head office. Since the year end, it has lost a customer that gave it profit of about $0.4m a year.",
+        scenario: "Morwenstow Co's operating profit rose from $2.4m to $4.2m. The $4.2m includes a $1.5m gain on selling its old head office. Since the year end, it has lost a customer that gave it profit of about $0.4m a year.",
         steps: [
-          "Take out the one-off gain: $4.2m - $1.5m = $2.7m of underlying profit.",
+          "Take out the one-off gain: $4.2m - $1.5m = $2.7m of underlying operating profit.",
           "Underlying growth = ($2.7m - $2.4m) / $2.4m = 12.5%, not the 75% the headline suggests.",
           "The lost customer will reduce next year's profit by about $0.4m: $2.7m - $0.4m = $2.3m.",
           "Next year, the company will also pay rent on new offices, which the past figures do not show."
@@ -130,7 +130,7 @@
         { t: "Seasonal business", d: "A business whose sales rise and fall at the same times each year, such as garden or holiday trade." },
         { t: "Receivables collection period", d: "Trade receivables divided by credit sales, times 365: the average days customers take to pay." },
         { t: "Asset turnover", d: "Revenue divided by capital employed (or net assets): how much revenue each $1 of capital produces." },
-        { t: "Return on capital employed", d: "Profit from operations divided by equity plus long-term debt, as a percentage." }
+        { t: "Return on capital employed", d: "Operating profit divided by equity plus long-term debt, as a percentage." }
       ],
       example: {
         scenario: "Pendower Co sells garden furniture; its year ends at its quietest point. Credit sales were $7.3m. Year-end receivables were $0.4m, but the average of its month-end balances was $1.0m.",
@@ -328,7 +328,7 @@
     },
     {
       id: "c1a-10", o: "c1a", type: "mc", marks: 2, diff: 2,
-      stem: "Morvah Co's profit before tax for the year was $4.2m. This includes a one-off gain of $1.5m on selling its old head office. Which figure is the better starting point for forecasting next year's profit before tax?",
+      stem: "Morvah Co's operating profit for the year was $4.2m. This includes a one-off gain of $1.5m on selling its old head office. Which figure is the better starting point for forecasting next year's operating profit?",
       options: ["$4.2m", "$5.7m", "$1.5m", "$2.7m"],
       answer: 3,
       wrong: { 0: "This includes the one-off gain, which will not recur.", 1: "This adds the gain again instead of taking it out.", 2: "This is the one-off gain itself, not the profit from normal trading." },
