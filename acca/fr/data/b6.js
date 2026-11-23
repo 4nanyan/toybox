@@ -10,7 +10,7 @@
         { h: "The lease liability", t: "The **present value** of the lease payments not yet paid at the commencement date: fixed payments less incentives receivable, index-linked payments, residual value guarantees expected to be paid, and a purchase option reasonably certain to be used." },
         { h: "The discount rate", t: "The **rate implicit in the lease**; if that cannot be readily determined, the lessee's **incremental borrowing rate**." },
         { h: "The right-of-use asset", t: "The lease liability **plus** payments made at or before commencement, initial direct costs and estimated dismantling costs, **less** lease incentives received." },
-        { h: "Unwinding the liability", t: "Each year: opening balance **plus interest** at the discount rate **less payments**. Interest is a finance cost. With payments in advance, the payment comes off before interest is charged." },
+        { h: "Unwinding the liability", t: "Each year: opening balance **plus interest** at the discount rate **less payments**. Interest is a finance cost, in the **financing** category of profit or loss. With payments in advance, the payment comes off before interest is charged." },
         { h: "Depreciating the asset", t: "Over the **shorter** of the lease term and the useful life, unless ownership passes or a purchase option is reasonably certain: then over the useful life." },
         { h: "Current and non-current", t: "The liability is split. The **non-current** part is what will still be owed in a year's time; the rest is current." }
       ],
@@ -296,9 +296,9 @@
         "The part of the lease payment that reduces the liability",
         "Unwinding of the discount on the provision for removing the leased asset"
       ],
-      cols: ["Finance costs", "Operating costs", "Not in profit or loss"],
+      cols: ["Financing category", "Operating category", "Not in profit or loss"],
       answer: [0, 1, 2, 0],
-      why: "Interest and the unwinding of a discounted provision are finance costs. Depreciation is an operating cost. The capital part of a payment only reduces the liability in the statement of financial position.",
+      why: "Under IFRS 18, interest on the lease liability and the unwinding of a discounted provision are financing expenses. Depreciation is an operating expense. The capital part of a payment only reduces the liability in the statement of financial position.",
       rev: []
     },
     {
