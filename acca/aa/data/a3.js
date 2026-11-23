@@ -1,0 +1,1678 @@
+// ACCA AA part A3: Corporate governance and audit committees. Original content (see acca/tools/FORMAT.md).
+(window.ACCA_AA_DATA = window.ACCA_AA_DATA || {}).a3 = {
+  lessons: {
+    a3a: {
+      cap: "Why governance matters",
+      tldr: "Corporate governance is how companies are directed and controlled; it protects owners and others and shapes the audit.",
+      icon: "building",
+      points: [
+        { h: "What it is", t: "**Corporate governance** is the system by which companies are **directed and controlled**: who decides, who oversees them, and how they answer to owners and others." },
+        { h: "Why it exists", t: "It responds to the **agency problem**: when **ownership and control** are separated, owners need ways to make sure directors act in the company's interests, not their own." },
+        { h: "For shareholders", t: "Good governance protects their **investment**, gives them **reliable information** and a **voice** (votes on directors and auditors), and makes **misconduct** less likely." },
+        { h: "For other stakeholders", t: "Lenders, employees, suppliers and the public also gain from honest, well-run companies: **fewer collapses**, fairer dealing, sound **risk management**." },
+        { h: "For auditors", t: "Governance shapes the **control environment** the auditor assesses. Strong oversight lowers the risk of material misstatement; weak oversight raises it, including **fraud risk**." },
+        { h: "Those charged with governance", t: "The people who **oversee** the company's direction and reporting, usually the **board** and its **audit committee**. The auditor **communicates** key audit matters to them." },
+        { h: "Codes, not laws (often)", t: "Many countries set governance through **codes** for listed companies, applied on a **comply or explain** basis, alongside some rules in law." }
+      ],
+      visual: {
+        kind: "flow",
+        title: "Why governance is needed",
+        steps: [
+          { h: "Separation", t: "Owners do not run the company" },
+          { h: "Agency risk", t: "Directors may serve themselves" },
+          { h: "Governance", t: "Board structure, committees, disclosure, controls" },
+          { h: "Trust", t: "Owners and others can rely on the company" }
+        ]
+      },
+      terms: [
+        { t: "Corporate governance", d: "The system by which companies are directed and controlled." },
+        { t: "Those charged with governance", d: "The people responsible for overseeing a company's strategic direction and its accountability, including financial reporting." },
+        { t: "Comply or explain", d: "An approach where companies follow a governance code or explain publicly why they have not." },
+        { t: "Control environment", d: "The attitudes, awareness and actions of those charged with governance and management towards internal control." }
+      ],
+      example: {
+        scenario: "At Morrow Bay Hotels Co, a listed company, the founder is both chair and chief executive, and the board has no independent directors. The auditor is planning this year's audit.",
+        steps: [
+          "Governance: one person controls both running the company and leading the board that oversees it.",
+          "Shareholders: no independent voice challenges the founder.",
+          "Auditor: the control environment is weak, as no one oversees the top.",
+          "Effect: the auditor assesses a higher risk of management override and plans more scepticism."
+        ],
+        answer: "Weak governance at Morrow Bay matters to shareholders and raises audit risk, so the auditor responds in planning."
+      },
+      traps: [
+        { wrong: "Governance is only about the law.", right: "Much governance practice comes from codes applied on a comply or explain basis." },
+        { wrong: "Governance matters only to shareholders.", right: "Lenders, staff, suppliers and auditors all rely on it." },
+        { wrong: "The auditor is responsible for the company's governance.", right: "The board is; the auditor considers governance when assessing risk." },
+        { wrong: "Those charged with governance are the auditors.", right: "They are the board and its committees." }
+      ],
+      check: {
+        q: "What does corporate governance describe?",
+        options: ["How a company is directed and controlled", "How the audit is planned", "How taxes are calculated"],
+        answer: 0,
+        why: "Corporate governance is the system by which companies are directed and controlled."
+      }
+    },
+    a3b: {
+      cap: "Governance codes",
+      tldr: "International codes such as the OECD principles stress shareholder rights, disclosure and a board that oversees management.",
+      icon: "globe",
+      points: [
+        { h: "OECD principles", t: "The **G20/OECD Principles of Corporate Governance** set out what a good framework covers. They are **principles**, not rules, for governments and companies to build on." },
+        { h: "Their main themes", t: "An effective **framework**; **shareholder rights and fair treatment**; **institutional investors and markets**; **disclosure and transparency**; the **board's responsibilities**; **sustainability and resilience**." },
+        { h: "Shareholder rights", t: "Shareholders should be able to **vote** on key matters, such as electing directors and appointing auditors, and **minority** and foreign shareholders treated **fairly**." },
+        { h: "Disclosure", t: "Timely, accurate disclosure of **results, ownership, governance and risks**, with an **annual independent audit** by a competent, independent auditor." },
+        { h: "The board", t: "The board should act **in good faith**, oversee **strategy, risk and internal control**, and judge independently of management. Many codes also say:" },
+        { h: "Board structure", t: "Separate **chair** and **chief executive**; enough **independent non-executive directors** to challenge executives; **committees** for audit, pay and nominations; regular **re-election** and **evaluation**." },
+        { h: "Independent NEDs", t: "A non-executive is **unlikely to be independent** if, for example, they were **recently an employee**, have a **material business relationship** with the company, have **close family ties** to directors or **represent a major shareholder**." },
+        { h: "What matters to auditors", t: "Independent oversight of reporting, an **audit committee**, sound **internal control**, and **transparency** with the auditor all lower audit risk." }
+      ],
+      visual: {
+        kind: "compare",
+        title: "Good-practice board features",
+        cols: ["Feature", "Why it matters"],
+        rows: [
+          { h: "Chair and CEO split", cells: ["Different people", "No one person holds unchecked power"] },
+          { h: "Independent NEDs", cells: ["Enough to challenge executives", "Objective oversight of management"] },
+          {
+            h: "Audit committee",
+            cells: ["Independent NEDs, financial expertise", "Oversees reporting and the auditor"]
+          },
+          { h: "Remuneration committee", cells: ["Independent NEDs", "No one sets their own pay"] },
+          { h: "Nomination committee", cells: ["Majority independent", "Fair, open board appointments"] }
+        ]
+      },
+      terms: [
+        { t: "Non-executive director (NED)", d: "A board member who does not manage the company day to day and provides independent oversight." },
+        { t: "Independent non-executive director", d: "A non-executive with no relationships or circumstances likely to affect their judgement." },
+        { t: "Remuneration committee", d: "A board committee of independent non-executives that sets executive directors' pay." },
+        { t: "Nomination committee", d: "A board committee that leads the process for appointing new directors." }
+      ],
+      example: {
+        scenario: "Kestwick Brands Co proposes Lionel as an independent non-executive director. He retired as the company's sales director two years ago and still receives a performance bonus from it.",
+        steps: [
+          "Recent employment: he was an executive only two years ago.",
+          "Pay: a performance bonus links his rewards to the results he would oversee.",
+          "Test: codes treat both as likely to affect independence.",
+          "Conclusion: Lionel should not count as independent."
+        ],
+        answer: "Lionel may join as a non-executive, but not as an independent one."
+      },
+      traps: [
+        { wrong: "The OECD principles are binding law.", right: "They are principles for governments and companies to build on." },
+        { wrong: "Any non-executive is independent.", right: "Relationships such as recent employment or family ties can impair independence." },
+        { wrong: "The chief executive should chair the board.", right: "Codes recommend separate people in the two roles." },
+        { wrong: "Executives sit on the remuneration committee.", right: "It is made up of independent non-executives." }
+      ],
+      check: {
+        q: "Who should normally make up a remuneration committee?",
+        options: ["Executive directors", "Independent non-executive directors", "The external auditors"],
+        answer: 1,
+        why: "Independent non-executives set executive pay so that no director decides their own remuneration."
+      }
+    },
+    a3c: {
+      cap: "Directors and auditors",
+      tldr: "Directors must manage risk, run sound internal control and review it; auditors report deficiencies and key findings to governance.",
+      icon: "shield",
+      points: [
+        { h: "Directors' duties", t: "The **board** is responsible for **risk management** and **internal control**: setting risk appetite, making sure controls work, and reviewing their **effectiveness** at least once a year." },
+        { h: "Reporting on it", t: "Governance codes expect directors to **report to shareholders** on how they manage risk and review internal control, and on how they have applied the code." },
+        { h: "Reliable reporting", t: "Directors must make sure the company keeps **adequate records** and prepares financial statements that give a **true and fair view**." },
+        { h: "Auditor: communicate (ISA 260)", t: "The auditor tells **those charged with governance** about its **responsibilities**, the **planned scope and timing**, **significant findings** (difficulties, uncorrected misstatements, accounting judgements) and, for listed entities, **independence**." },
+        { h: "Auditor: deficiencies (ISA 265)", t: "The auditor reports **significant deficiencies** in internal control to those charged with governance **in writing**, and tells management of other deficiencies worth their attention." },
+        { h: "Not an opinion on controls", t: "In an audit of financial statements the auditor considers controls to **plan the audit**, but does **not** give an opinion on whether internal control is **effective**." },
+        { h: "Other reporting", t: "The auditor **reads** the governance statement as part of the other information, and in some countries **reviews** specific code statements. For listed entities, **key audit matters** are reported." }
+      ],
+      visual: {
+        kind: "compare",
+        title: "Who does what on control and governance",
+        cols: ["Directors", "Auditor"],
+        rows: [
+          { h: "Internal control", cells: ["Design, run and review it", "Assess it to plan the audit"] },
+          { h: "Deficiencies", cells: ["Fix them", "Report significant ones in writing"] },
+          {
+            h: "Reporting",
+            cells: ["Report to shareholders on risk and control", "Read governance statement; report inconsistencies"]
+          },
+          {
+            h: "Communication",
+            cells: ["Oversee the audit relationship", "Communicate scope, findings, independence"]
+          }
+        ]
+      },
+      terms: [
+        { t: "Significant deficiency", d: "A weakness in internal control that, in the auditor's judgement, is important enough to merit the attention of those charged with governance." },
+        { t: "Risk management", d: "How a company identifies, assesses and responds to the risks that could stop it achieving its objectives." },
+        { t: "Risk appetite", d: "The amount and type of risk a company is willing to accept in pursuing its objectives." },
+        { t: "Key audit matters", d: "The matters that, in the auditor's judgement, were most significant in the audit of a listed entity's statements, described in the auditor's report." }
+      ],
+      example: {
+        scenario: "During the audit of Brookfield Pharma Co, the auditor finds that one finance clerk can both set up new suppliers and approve payments to them. No compensating control exists.",
+        steps: [
+          "Directors: responsible for designing controls that separate these duties.",
+          "Auditor: judges this a significant deficiency, as fictitious suppliers could be paid.",
+          "Communication: report it in writing to the audit committee, with its effect.",
+          "Audit: plan more substantive testing of payments, as controls cannot be relied on.",
+          "Limit: the auditor does not give an opinion on internal control as a whole."
+        ],
+        answer: "The directors must fix the weakness; the auditor reports it in writing and adjusts the audit."
+      },
+      traps: [
+        { wrong: "The auditor is responsible for the company's internal control.", right: "The directors are; the auditor assesses it to plan the audit." },
+        { wrong: "Significant deficiencies can be mentioned orally.", right: "ISA 265 requires them in writing to those charged with governance." },
+        { wrong: "An audit gives an opinion on internal control.", right: "A financial statement audit does not, though controls are considered." },
+        { wrong: "Directors review controls only when something goes wrong.", right: "Codes expect a review at least annually." }
+      ],
+      check: {
+        q: "How must the auditor report significant deficiencies in internal control to those charged with governance?",
+        options: ["Orally, at the year-end meeting", "In writing", "Only in the auditor's report"],
+        answer: 1,
+        why: "ISA 265 requires significant deficiencies to be communicated in writing to those charged with governance on a timely basis."
+      }
+    },
+    a3d: {
+      cap: "Fixing weak governance",
+      tldr: "In a scenario, spot each governance weakness, explain why it matters and recommend the change good practice expects.",
+      icon: "target",
+      points: [
+        { h: "How to answer", t: "**Identify** the weakness from the facts, **explain** why it matters, then **recommend** the specific change. One mark for each is a common pattern." },
+        { h: "Concentrated power", t: "One person is **chair and chief executive**. Risk: no one challenges them. Fix: **split** the roles and appoint an **independent chair**." },
+        { h: "Too few independent NEDs", t: "The board is mostly executives, or NEDs are **not independent**. Risk: weak challenge. Fix: appoint enough **genuinely independent** NEDs." },
+        { h: "Pay", t: "Executives set **their own pay**, or bonuses reward **short-term** profit only. Risk: self-interest. Fix: a **remuneration committee** of independent NEDs; long-term measures." },
+        { h: "Audit oversight", t: "**No audit committee**, or the **finance director** sits on it. Risk: reporting and the auditor are not independently overseen. Fix: a committee of **independent NEDs**, one with **financial expertise**." },
+        { h: "No internal audit", t: "A large or complex company with **no internal audit** and no review of the need. Fix: the audit committee **considers each year** whether one is needed." },
+        { h: "Re-election and evaluation", t: "Directors **never stand for re-election** or the board **never evaluates** itself. Fix: regular re-election and a formal **annual evaluation**." }
+      ],
+      visual: {
+        kind: "flow",
+        title: "Answering a governance scenario",
+        steps: [
+          { h: "Spot", t: "The fact that breaks good practice" },
+          { h: "Explain", t: "Why it puts shareholders or reporting at risk" },
+          { h: "Recommend", t: "The change good practice expects" }
+        ]
+      },
+      terms: [
+        { t: "Executive director", d: "A director who is also an employee with management responsibilities in the company." },
+        { t: "Board evaluation", d: "A formal review of how well the board, its committees and its directors are performing." },
+        { t: "Internal audit function", d: "A function that assesses and helps improve a company's governance, risk management and internal control." }
+      ],
+      example: {
+        scenario: "Harlowe Engineering Co is listed. Its chief executive, Dominic, also chairs the board. Four of six directors are executives. Executive pay is set by Dominic and the finance director. The audit committee is the finance director and one NED.",
+        steps: [
+          "Weakness: CEO is chair. Fix: split the roles; appoint an independent chair.",
+          "Weakness: board dominated by executives. Fix: appoint more independent NEDs.",
+          "Weakness: executives set their own pay. Fix: a remuneration committee of independent NEDs.",
+          "Weakness: finance director on the audit committee, too few members. Fix: independent NEDs only, at least one with financial expertise."
+        ],
+        answer: "Four weaknesses, each explained with a specific recommendation."
+      },
+      traps: [
+        { wrong: "Just list the weaknesses.", right: "Explain the risk and give a specific recommendation for each." },
+        { wrong: "Recommend 'improve governance'.", right: "Say exactly what should change, such as splitting the chair and CEO roles." },
+        { wrong: "The finance director should sit on the audit committee.", right: "Executives may attend by invitation but should not be members." },
+        { wrong: "Any NED makes the board independent.", right: "NEDs must be independent, and there must be enough of them." }
+      ],
+      check: {
+        q: "The chief executive of a listed company also chairs its board. What should be recommended?",
+        options: [
+          "Split the roles and appoint an independent chair",
+          "Add a second chief executive",
+          "Ask the auditor to chair meetings"
+        ],
+        answer: 0,
+        why: "Separating the roles stops one person holding unchecked power, and an independent chair can lead the board's oversight."
+      }
+    },
+    a3e: {
+      cap: "Audit committees",
+      tldr: "An audit committee of independent NEDs oversees reporting, controls, internal audit and the external auditor; it helps, but has limits.",
+      icon: "people",
+      points: [
+        { h: "Make-up", t: "**Independent non-executive directors** (usually at least three in a listed company), at least one with **recent and relevant financial experience**. Executives may **attend by invitation** but are not members." },
+        { h: "Reporting", t: "**Monitors** the integrity of the financial statements and reviews **significant reporting judgements**." },
+        { h: "Control and risk", t: "**Reviews** internal financial controls and, unless a separate committee does it, **risk management** systems." },
+        { h: "Internal audit", t: "**Monitors and reviews** the internal audit function's work and resources; where there is none, considers **each year** whether one is needed." },
+        { h: "External auditor", t: "**Recommends** the auditor's **appointment, reappointment or removal** and fee; reviews its **independence, objectivity and effectiveness**; sets policy on **non-audit services**." },
+        { h: "Whistleblowing", t: "Reviews the arrangements for staff to raise concerns about **wrongdoing** in confidence, and their follow-up." },
+        { h: "Benefits", t: "Stronger **independence** of the external auditor, better **reporting**, an **independent channel** for auditors and internal audit, more **confidence** for investors, and less pressure on executives to oversee themselves." },
+        { h: "Limits", t: "**Cost** and NED time; members may **lack expertise** or real **independence**; it may be **dominated** by executives or the board; and smaller companies may find it **impractical**." }
+      ],
+      visual: {
+        kind: "forces",
+        title: "What the audit committee oversees",
+        centre: { h: "Audit committee", t: "Independent NEDs, one with financial expertise" },
+        around: [
+          { h: "Financial reporting", t: "Integrity of statements and key judgements" },
+          { h: "Controls and risk", t: "Internal financial controls and risk systems" },
+          { h: "Internal audit", t: "Its work, resources and need" },
+          { h: "External auditor", t: "Appointment, independence, non-audit services" }
+        ]
+      },
+      terms: [
+        { t: "Audit committee", d: "A board committee of independent non-executive directors that oversees financial reporting, internal control, internal audit and the external auditor." },
+        { t: "Whistleblowing", d: "Raising a concern about wrongdoing at work, through a protected channel." },
+        { t: "Non-audit services", d: "Services other than the audit that an audit firm provides to an audit client, such as tax advice." }
+      ],
+      example: {
+        scenario: "Selby Wharf Co's new audit committee has three independent NEDs, including a retired accountant. The finance director wants to give the external audit firm a large IT consultancy project.",
+        steps: [
+          "Make-up: independent NEDs, one with financial experience: good practice.",
+          "Role: the committee sets policy on non-audit services by the auditor.",
+          "Concern: a large IT project could create self-interest and self-review threats.",
+          "Action: the committee reviews the threat and approves only if it can be reduced to an acceptable level, or refuses."
+        ],
+        answer: "The committee, not the finance director, decides whether the auditor may take on the project."
+      },
+      traps: [
+        { wrong: "The finance director should be a member.", right: "Members are independent NEDs; the finance director may attend by invitation." },
+        { wrong: "The audit committee appoints the auditor.", right: "It recommends; shareholders appoint." },
+        { wrong: "An audit committee guarantees good reporting.", right: "It helps, but has limits such as members' time and expertise." },
+        { wrong: "Every small company needs one.", right: "Governance codes aim mainly at listed companies; small companies may find it impractical." }
+      ],
+      check: {
+        q: "Who should be members of an audit committee?",
+        options: [
+          "The finance director and chief executive",
+          "Independent non-executive directors",
+          "The external audit partner"
+        ],
+        answer: 1,
+        why: "Audit committees are made up of independent non-executives, with at least one having recent and relevant financial experience."
+      }
+    },
+    a3f: {
+      cap: "Control and risk",
+      tldr: "Internal control and risk management help a business meet its aims, protect assets, report reliably and obey the law, within limits.",
+      icon: "lock",
+      points: [
+        { h: "Why control matters", t: "Internal control helps a business **achieve its objectives**: efficient operations, **reliable financial reporting**, **compliance** with laws, and **safeguarding assets**." },
+        { h: "Five components", t: "The **control environment**, the **risk assessment process**, the process to **monitor** controls, the **information system and communication**, and **control activities**." },
+        { h: "Risk management", t: "**Identify** risks, **assess** their likelihood and impact, **respond** (accept, reduce, transfer or avoid), then **monitor** and report." },
+        { h: "Directors' role", t: "Directors are responsible for internal control and risk management: setting the **tone at the top**, deciding the **risk appetite**, and **reviewing** how well systems work." },
+        { h: "Benefits", t: "Fewer **errors** and **frauds**, **better decisions** from reliable information, **lower cost** of losses, and greater **confidence** from investors, lenders and auditors." },
+        { h: "Limits", t: "Controls give **reasonable, not absolute**, assurance: **human error**, **collusion**, **management override**, controls built for **routine** transactions only, and **cost** that must not exceed benefit." },
+        { h: "Why auditors care", t: "Strong controls can let the auditor **rely on them** and reduce substantive work; weak controls raise **control risk** and the auditor's response." }
+      ],
+      visual: {
+        kind: "cycle",
+        title: "The risk management cycle",
+        steps: [
+          { h: "Identify", t: "What could stop the business meeting its aims?" },
+          { h: "Assess", t: "How likely, and how big the impact?" },
+          { h: "Respond", t: "Accept, reduce, transfer or avoid" },
+          { h: "Monitor", t: "Check responses work; report to the board" }
+        ]
+      },
+      terms: [
+        { t: "Internal control", d: "The processes management designs and runs to give reasonable assurance about reliable reporting, efficient operations, compliance and safeguarding assets." },
+        { t: "Control activities", d: "Policies and procedures such as authorisation, segregation of duties, reconciliations and physical controls that address risks." },
+        { t: "Risk transfer", d: "Moving the impact of a risk to another party, for example by insurance." },
+        { t: "Tone at the top", d: "The attitude to control and ethics shown by the board and senior managers." }
+      ],
+      example: {
+        scenario: "Dunloe Wines Co stores $3m of wine in a bonded warehouse. The board fears theft, fire and errors in stock records.",
+        steps: [
+          "Identify: theft, fire, record errors.",
+          "Assess: fire is unlikely but very costly; theft and errors more likely.",
+          "Respond to fire: transfer the risk by insurance.",
+          "Respond to theft and errors: reduce them with access controls, CCTV and regular counts reconciled to records.",
+          "Monitor: the board reviews losses and count differences each quarter."
+        ],
+        answer: "Dunloe uses risk management to choose a response for each risk, backed by internal controls."
+      },
+      traps: [
+        { wrong: "Good controls stop all fraud.", right: "Collusion and management override can defeat them." },
+        { wrong: "Any control is worth having.", right: "A control's cost should not exceed its benefit." },
+        { wrong: "Risk management means avoiding every risk.", right: "Risks may be accepted, reduced, transferred or avoided." },
+        { wrong: "Internal control is the auditor's job.", right: "It is management's and the board's responsibility." }
+      ],
+      check: {
+        q: "A company buys insurance against fire at its warehouse. Which risk response is this?",
+        options: ["Avoid", "Transfer", "Accept"],
+        answer: 1,
+        why: "Insurance moves the financial impact of the risk to another party: risk transfer."
+      }
+    }
+  },
+  questions: [
+    // a3a
+    {
+      id: "a3a-01", o: "a3a", type: "mc", marks: 2, diff: 1,
+      stem: "Corporate governance is the system by which companies are ________.\nWhich words correctly complete this sentence?",
+      options: ["directed and controlled", "audited and taxed", "financed, valued and taxed", "listed and traded"],
+      answer: 0,
+      wrong: { 1: "Audit and tax are parts of a company's obligations, not the definition of governance.", 2: "Finance and valuation are not what governance describes.", 3: "Listing and trading relate to markets, not governance itself." },
+      why: "Corporate governance describes how companies are directed and controlled: who makes decisions, who oversees them and how they are held to account.",
+      rev: []
+    },
+    {
+      id: "a3a-02", o: "a3a", type: "mc", marks: 2, diff: 1,
+      stem: "Which problem does corporate governance mainly respond to?",
+      options: [
+        "The separation of ownership from control",
+        "The need for companies to pay tax",
+        "The cost of raising new share capital",
+        "Competition between companies in a market"
+      ],
+      answer: 0,
+      wrong: { 1: "Tax compliance is a legal duty, not the core problem governance addresses.", 2: "Good governance may lower the cost of capital, but that is a result, not the problem.", 3: "Competition is a market matter." },
+      why: "Where owners do not run the company, directors may act in their own interests. Governance gives owners ways to direct and oversee those who run it.",
+      rev: []
+    },
+    {
+      id: "a3a-03", o: "a3a", type: "mr", marks: 2, diff: 2,
+      stem: "Which TWO are ways good corporate governance benefits shareholders?",
+      options: [
+        "Reliable information about the company's results",
+        "A guarantee that the share price will rise",
+        "A vote on the appointment of directors",
+        "Freedom from any need for an audit",
+        "Protection from all business risk"
+      ],
+      answer: [0, 2],
+      wrong: { 1: "No governance arrangement can guarantee share price growth.", 3: "Good governance includes an independent audit.", 4: "Governance manages risk; it cannot remove it." },
+      why: "Governance gives shareholders reliable, transparent information and a voice, such as votes on directors and auditors, so they can hold the board to account.",
+      rev: []
+    },
+    {
+      id: "a3a-04", o: "a3a", type: "mc", marks: 2, diff: 2,
+      stem: "Why does an auditor care about a client's corporate governance?",
+      options: [
+        "It must design the client's governance structure",
+        "It is the only thing the auditor's report covers",
+        "It decides whether the auditor is paid its fee on time each year",
+        "It shapes the control environment and the risk of misstatement"
+      ],
+      answer: 3,
+      wrong: { 0: "Designing governance is the board's responsibility.", 1: "The auditor's report is about the financial statements.", 2: "Payment terms are unrelated to the assessment of governance." },
+      why: "Governance is part of the control environment. Strong independent oversight lowers the risk of material misstatement; weak oversight, such as one dominant executive, raises it.",
+      rev: []
+    },
+    {
+      id: "a3a-05", o: "a3a", type: "mc", marks: 2, diff: 1,
+      stem: "In most listed companies, who are those charged with governance?",
+      options: ["The external auditors", "The shareholders in general meeting", "The board of directors", "The finance staff"],
+      answer: 2,
+      wrong: { 0: "Auditors report to those charged with governance; they are not part of it.", 1: "Shareholders own the company; the board oversees it for them.", 3: "Finance staff are part of management." },
+      why: "Those charged with governance oversee the company's strategic direction and accountability, including reporting: usually the board, often acting through its audit committee.",
+      rev: []
+    },
+    {
+      id: "a3a-06", o: "a3a", type: "match", marks: 2, diff: 2,
+      stem: "Would each group normally benefit from good corporate governance at a company?",
+      rows: ["Its lenders", "Its employees", "Its shareholders", "Directors who want to hide poor results"],
+      cols: ["Yes", "No"],
+      answer: [0, 0, 0, 1],
+      why: "Lenders, staff and owners gain from honest, well-overseen companies. Directors wanting to hide results lose, as good governance makes concealment harder.",
+      rev: []
+    },
+    {
+      id: "a3a-07", o: "a3a", type: "mc", marks: 2, diff: 2,
+      stem: "A governance code applied on a 'comply or explain' basis means companies ________.\nWhich words correctly complete this sentence?",
+      options: [
+        "must follow every provision or face a fine",
+        "may ignore the code without saying so",
+        "are inspected by the auditor for compliance",
+        "follow the code or say why they have not"
+      ],
+      answer: 3,
+      wrong: { 0: "Comply or explain allows departures if they are explained.", 1: "Departures must be explained, not hidden.", 2: "The auditor does not enforce the code." },
+      why: "Under comply or explain, companies may depart from a provision but must explain the departure to shareholders, who judge whether it is acceptable.",
+      rev: []
+    },
+    {
+      id: "a3a-08", o: "a3a", type: "mc", marks: 2, diff: 2,
+      stem: "Consider these statements.\n1 Corporate governance is only of interest to shareholders.\n2 Weak governance can raise the risk of fraud.\nWhich of the statements is/are correct?",
+      options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      answer: 1,
+      wrong: { 0: "Statement 1 is wrong: lenders, staff, auditors and the public also care.", 2: "Statement 1 is wrong.", 3: "Statement 2 is correct." },
+      why: "Governance matters to many stakeholders. Weak oversight, such as one person holding all power, makes fraud and management override easier.",
+      rev: []
+    },
+    {
+      id: "a3a-09", o: "a3a", type: "mc", marks: 2, diff: 3,
+      stem: "At Penhallow Retail Co the founder is chair and chief executive and controls who sits on the board. How does this most affect the audit?",
+      options: [
+        "It lowers audit risk, as one person knows everything about the business",
+        "It means the auditor must take over the chair's role",
+        "It raises the risk of management override and calls for more scepticism",
+        "It has no effect, as governance is outside the audit"
+      ],
+      answer: 2,
+      wrong: { 0: "Concentrated power weakens oversight and raises risk.", 1: "The auditor cannot take a management or governance role.", 3: "Governance is part of the control environment the auditor assesses." },
+      why: "With no one to challenge the founder, the control environment is weaker and management override more likely. The auditor plans more scepticism and focused procedures.",
+      rev: []
+    },
+    {
+      id: "a3a-10", o: "a3a", type: "mc", marks: 2, diff: 2,
+      stem: "Which of the following is the LEAST likely result of good corporate governance?",
+      options: [
+        "More investor confidence",
+        "Fewer chances for directors to act in self-interest",
+        "Better oversight of financial reporting",
+        "No further need for internal controls"
+      ],
+      answer: 3,
+      wrong: { 0: "Investor confidence is a typical result.", 1: "Governance limits self-interest.", 2: "Oversight of reporting is a core aim." },
+      why: "Governance relies on internal control rather than replacing it. Directors remain responsible for sound controls and risk management.",
+      rev: []
+    },
+    {
+      id: "a3a-11", o: "a3a", type: "mr", marks: 2, diff: 2,
+      stem: "Which TWO features of a company's governance would reduce the auditor's assessed risk?",
+      options: [
+        "An active audit committee of independent directors",
+        "A chief executive who also chairs the board",
+        "Directors' bonuses based only on this year's profit",
+        "Independent oversight of the financial reporting process",
+        "No independent directors on the board"
+      ],
+      answer: [0, 3],
+      wrong: { 1: "Combining the roles weakens oversight.", 2: "Short-term profit bonuses add pressure to misstate.", 4: "No independent directors means little challenge." },
+      why: "Independent oversight of reporting, such as an active audit committee, strengthens the control environment and lowers the risk of material misstatement.",
+      rev: []
+    },
+    {
+      id: "a3a-12", o: "a3a", type: "mc", marks: 2, diff: 2,
+      stem: "To whom does the external auditor communicate significant audit findings?",
+      options: [
+        "Those charged with governance",
+        "The company's customers",
+        "The tax authority",
+        "The company's competitors, to keep the market fair"
+      ],
+      answer: 0,
+      wrong: { 1: "Customers are not entitled to audit findings.", 2: "The tax authority is not the audience for audit communications.", 3: "Competitors must never receive client information." },
+      why: "Under ISA 260 the auditor communicates its responsibilities, scope and timing, and significant findings to those charged with governance.",
+      rev: []
+    },
+    {
+      id: "a3a-13", o: "a3a", type: "match", marks: 2, diff: 2,
+      stem: "Are these statements true or false?",
+      rows: [
+        "Governance codes for listed companies are often applied on a comply or explain basis",
+        "The auditor is responsible for a company's governance",
+        "Good governance helps make the company's reporting reliable",
+        "Governance is relevant only to public sector bodies"
+      ],
+      cols: ["True", "False"],
+      answer: [0, 1, 0, 1],
+      why: "Many codes use comply or explain and good governance supports reliable reporting. The board, not the auditor, is responsible for governance, which applies to companies as well as public bodies.",
+      rev: []
+    },
+    {
+      id: "a3a-14", o: "a3a", type: "mc", marks: 2, diff: 3,
+      stem: "Which of the following best describes why governance matters more in a listed company than in a small owner-managed one?",
+      options: [
+        "Listed companies pay more tax and so need more careful oversight",
+        "Listed companies have many owners who do not run the business",
+        "Small companies are not allowed to have boards",
+        "Small companies never make mistakes in their accounts"
+      ],
+      answer: 1,
+      wrong: { 0: "Tax is not the reason.", 2: "Small companies do have boards.", 3: "Small companies can make mistakes." },
+      why: "In a listed company ownership is spread among many shareholders who rely on directors. In an owner-managed company the owners run it themselves, so the agency gap is small.",
+      rev: []
+    },
+    {
+      id: "a3a-15", o: "a3a", type: "mc", marks: 2, diff: 1,
+      stem: "Which of the following is a typical part of a company's governance arrangements?",
+      options: [
+        "A list of product prices agreed by the sales team",
+        "A marketing plan",
+        "A board committee that oversees audit",
+        "A staff canteen"
+      ],
+      answer: 2,
+      wrong: { 0: "Pricing is an operational matter.", 1: "Marketing is an operational matter.", 3: "Facilities are not governance." },
+      why: "Governance arrangements include the board's make-up and its committees, such as the audit committee, which oversees reporting and the external audit.",
+      rev: []
+    },
+    // a3b
+    {
+      id: "a3b-01", o: "a3b", type: "mc", marks: 2, diff: 1,
+      stem: "Which of the following is a recommendation of good-practice governance codes?",
+      options: [
+        "The chief executive should also chair the board",
+        "Executives should set their own pay, as they know the business best",
+        "The roles of chair and chief executive should be held by different people",
+        "Non-executive directors should run daily operations"
+      ],
+      answer: 2,
+      wrong: { 0: "Combining the roles concentrates power.", 1: "Pay should be set by independent non-executives.", 3: "Non-executives oversee; executives manage." },
+      why: "Codes recommend splitting the roles so that no one individual has unfettered powers of decision, and the chair can lead the board's oversight of management.",
+      rev: []
+    },
+    {
+      id: "a3b-02", o: "a3b", type: "mr", marks: 2, diff: 2,
+      stem: "Which TWO circumstances would usually stop a non-executive director being treated as independent?",
+      options: [
+        "Being an employee of the company until last year",
+        "Holding a degree in accounting",
+        "Having a close family member who is an executive director",
+        "Having worked in the same industry for another firm",
+        "Attending every board meeting"
+      ],
+      answer: [0, 2],
+      wrong: { 1: "Qualifications do not affect independence.", 3: "Industry experience elsewhere is useful and does not impair independence.", 4: "Good attendance is expected of all directors." },
+      why: "Recent employment and close family ties with directors are relationships likely to affect a non-executive's judgement, so codes do not treat such a person as independent.",
+      rev: []
+    },
+    {
+      id: "a3b-03", o: "a3b", type: "mc", marks: 2, diff: 2,
+      stem: "Which of these is a theme of the G20/OECD Principles of Corporate Governance?",
+      options: [
+        "Setting the prices of listed companies' products",
+        "Disclosure and transparency",
+        "Requiring all companies to be state-owned",
+        "Banning non-executive directors"
+      ],
+      answer: 1,
+      wrong: { 0: "Product pricing is not a governance principle.", 2: "The principles do not require state ownership.", 3: "The principles support independent board judgement." },
+      why: "The principles cover the framework, shareholder rights, investors and markets, disclosure and transparency, the board's responsibilities, and sustainability and resilience.",
+      rev: []
+    },
+    {
+      id: "a3b-04", o: "a3b", type: "mc", marks: 2, diff: 1,
+      stem: "Who should normally set the pay of executive directors?",
+      options: [
+        "The chief executive, after consulting the finance director",
+        "The external auditor, as an independent party",
+        "The finance director",
+        "A remuneration committee of independent non-executives"
+      ],
+      answer: 3,
+      wrong: { 0: "The chief executive would be setting pay for colleagues and, in effect, for themselves.", 1: "The auditor must not take on management decisions.", 2: "The finance director is an executive with an interest." },
+      why: "Codes recommend a remuneration committee of independent non-executive directors, so that no director is involved in deciding their own pay.",
+      rev: []
+    },
+    {
+      id: "a3b-05", o: "a3b", type: "match", marks: 2, diff: 2,
+      stem: "Match each board committee to its main role.",
+      rows: ["Audit committee", "Remuneration committee", "Nomination committee"],
+      cols: ["Oversees reporting and the external auditor", "Sets executive pay", "Leads board appointments"],
+      answer: [0, 1, 2],
+      why: "The audit committee oversees reporting, controls and auditors; the remuneration committee sets executive pay; the nomination committee leads the appointment of directors.",
+      rev: []
+    },
+    {
+      id: "a3b-06", o: "a3b", type: "mc", marks: 2, diff: 2,
+      stem: "Under the OECD principles, what should shareholders be able to vote on?",
+      options: [
+        "Each purchase the company makes",
+        "Daily pricing decisions",
+        "The election of board members",
+        "Staff holidays"
+      ],
+      answer: 2,
+      wrong: { 0: "Purchases are management decisions.", 1: "Pricing is operational.", 3: "Holidays are an HR matter." },
+      why: "The principles stress shareholders' basic rights, including to take part in and vote at general meetings on key matters such as electing directors and approving the auditor.",
+      rev: []
+    },
+    {
+      id: "a3b-07", o: "a3b", type: "mc", marks: 2, diff: 3,
+      stem: "Grace is proposed as an independent non-executive director of Holbeck Mining Co. She is a partner in the law firm that earns a large share of its fees from Holbeck. Which statement is correct?",
+      options: [
+        "She is independent, as she is not and has never been an employee of Holbeck",
+        "She is independent, provided she is a qualified lawyer",
+        "She is not independent, as only accountants can be NEDs",
+        "She is unlikely to be independent, given her firm's large fees from Holbeck"
+      ],
+      answer: 3,
+      wrong: { 0: "Independence can be affected by relationships other than employment.", 1: "A qualification does not remove the business relationship.", 2: "NEDs do not need to be accountants." },
+      why: "A material business relationship, such as being a partner in a significant adviser, is likely to affect a non-executive's judgement, so she should not be treated as independent.",
+      rev: []
+    },
+    {
+      id: "a3b-08", o: "a3b", type: "mc", marks: 2, diff: 2,
+      stem: "Consider these statements about the G20/OECD Principles.\n1 They are a binding international law.\n2 They are intended to help governments and companies improve governance frameworks.\nWhich of the statements is/are correct?",
+      options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      answer: 1,
+      wrong: { 0: "Statement 1 is wrong: the principles are not binding law.", 2: "Statement 1 is wrong.", 3: "Statement 2 is correct." },
+      why: "The principles are non-binding: they guide governments and companies in building and improving their own legal, regulatory and institutional frameworks.",
+      rev: []
+    },
+    {
+      id: "a3b-09", o: "a3b", type: "mr", marks: 2, diff: 2,
+      stem: "Which TWO are recommended by good-practice governance codes?",
+      options: [
+        "Regular re-election of directors by shareholders",
+        "Directors serving for life without review",
+        "A formal evaluation of the board's performance",
+        "One person holding all executive power",
+        "No disclosure of directors' pay"
+      ],
+      answer: [0, 2],
+      wrong: { 1: "Codes recommend regular re-election and review.", 3: "Codes seek to avoid concentrated power.", 4: "Codes require transparency about pay." },
+      why: "Codes recommend that directors stand for regular re-election and that the board evaluate its own performance formally and regularly.",
+      rev: []
+    },
+    {
+      id: "a3b-10", o: "a3b", type: "match", marks: 2, diff: 2,
+      stem: "Would each of the following usually stop a non-executive director being independent?",
+      rows: [
+        "Receiving a bonus linked to company profit",
+        "Representing the company's largest shareholder",
+        "Sitting on the board for one year",
+        "Living in the same town as the head office"
+      ],
+      cols: ["Yes", "No"],
+      answer: [0, 0, 1, 1],
+      why: "Performance-related pay and representing a major shareholder can affect a NED's judgement. A short time on the board or where they live does not.",
+      rev: []
+    },
+    {
+      id: "a3b-11", o: "a3b", type: "mc", marks: 2, diff: 2,
+      stem: "Why do governance codes call for enough independent non-executive directors on a board?",
+      options: [
+        "To replace the external auditor",
+        "To reduce the cost of running the board and its committees",
+        "To prepare the financial statements",
+        "To challenge executives objectively and protect shareholders"
+      ],
+      answer: 3,
+      wrong: { 0: "NEDs do not replace the external audit.", 1: "NEDs add cost; that is not the reason for them.", 2: "Executives and management prepare the statements." },
+      why: "Independent NEDs bring objective judgement and challenge to the board, which helps reduce the agency problem between shareholders and executives.",
+      rev: []
+    },
+    {
+      id: "a3b-12", o: "a3b", type: "mc", marks: 2, diff: 3,
+      stem: "Under the disclosure principle, which of the following should a listed company disclose?",
+      options: [
+        "Its detailed customer lists",
+        "Its material risks and governance arrangements",
+        "The home addresses and salaries of each member of staff",
+        "Its auditor's working papers"
+      ],
+      answer: 1,
+      wrong: { 0: "Customer lists are commercially confidential.", 2: "Personal data must be protected.", 3: "Working papers belong to the auditor and are confidential." },
+      why: "The OECD principles call for timely, accurate disclosure of material matters, including financial results, ownership, governance structures and foreseeable risks.",
+      rev: []
+    },
+    {
+      id: "a3b-13", o: "a3b", type: "mc", marks: 2, diff: 1,
+      stem: "A board member who does not manage the company day to day and provides oversight is a ________.\nWhich words correctly complete this sentence?",
+      options: ["chief executive", "finance director", "non-executive director", "company secretary or registrar"],
+      answer: 2,
+      wrong: { 0: "The chief executive leads management.", 1: "The finance director is an executive.", 3: "The company secretary handles administration and is not usually a director." },
+      why: "Non-executive directors sit on the board without managing the business, bringing outside judgement and oversight.",
+      rev: []
+    },
+    {
+      id: "a3b-14", o: "a3b", type: "mc", marks: 2, diff: 2,
+      stem: "Which of the following is the main reason codes recommend a nomination committee?",
+      options: [
+        "To set the audit fee",
+        "To approve each large sale before the contract is signed",
+        "To prepare the tax return",
+        "To make board appointments fair and open"
+      ],
+      answer: 3,
+      wrong: { 0: "Audit fees are overseen by the audit committee.", 1: "Sales are management decisions.", 2: "Tax returns are prepared by management or advisers." },
+      why: "A nomination committee, with a majority of independent NEDs, leads a formal and transparent process for appointing directors, so the board is not filled by friends of the chief executive.",
+      rev: []
+    },
+    {
+      id: "a3b-15", o: "a3b", type: "mc", marks: 2, diff: 3,
+      stem: "The board of Wraxall Foods Co has eight members: the chair, five executives and two NEDs, one of whom retired as an executive last year. What is the main weakness?",
+      options: [
+        "The board is too small for a listed company of this size and complexity",
+        "There are too few independent NEDs to challenge the executives",
+        "NEDs should not attend board meetings, only committee meetings",
+        "The chair should also be chief executive"
+      ],
+      answer: 1,
+      wrong: { 0: "Size alone is not the weakness here.", 2: "NEDs are expected to attend.", 3: "Codes recommend separate roles." },
+      why: "Only one NED might be independent, as the other was an executive last year. Executives dominate, so the board lacks enough independent challenge.",
+      rev: []
+    },
+    // a3c
+    {
+      id: "a3c-01", o: "a3c", type: "mc", marks: 2, diff: 1,
+      stem: "Who is responsible for a company's system of internal control?",
+      options: ["The external auditor", "The shareholders", "The tax authority", "The directors"],
+      answer: 3,
+      wrong: { 0: "The auditor assesses controls to plan the audit.", 1: "Shareholders do not run controls.", 2: "The tax authority has no such role." },
+      why: "The board is responsible for risk management and internal control, including reviewing their effectiveness.",
+      rev: []
+    },
+    {
+      id: "a3c-02", o: "a3c", type: "mc", marks: 2, diff: 2,
+      stem: "How often do governance codes expect directors to review the effectiveness of risk management and internal control?",
+      options: ["At least annually", "Every five years", "Only when the auditor asks", "Only after a fraud"],
+      answer: 0,
+      wrong: { 1: "Five years is too long.", 2: "The review is the board's own duty.", 3: "Reviews should be regular, not only reactive." },
+      why: "Codes expect the board to monitor risk management and internal control and to review their effectiveness at least once a year, reporting on it to shareholders.",
+      rev: []
+    },
+    {
+      id: "a3c-03", o: "a3c", type: "mc", marks: 2, diff: 1,
+      stem: "Under ISA 265, how must significant deficiencies in internal control be communicated to those charged with governance?",
+      options: ["Orally", "In writing", "Only in the auditor's report", "Only if management agrees"],
+      answer: 1,
+      wrong: { 0: "Oral communication is not enough for significant deficiencies.", 2: "They are reported to governance separately, not in the opinion.", 3: "Management's agreement is not needed." },
+      why: "ISA 265 requires the auditor to communicate significant deficiencies in internal control in writing to those charged with governance on a timely basis.",
+      rev: []
+    },
+    {
+      id: "a3c-04", o: "a3c", type: "mr", marks: 2, diff: 2,
+      stem: "Under ISA 260, which TWO matters does the auditor communicate to those charged with governance?",
+      options: [
+        "The planned scope and timing of the audit",
+        "The personal finances of the audit team",
+        "Significant findings, such as uncorrected misstatements",
+        "Other clients' audit findings",
+        "Draft budgets for the next five years"
+      ],
+      answer: [0, 2],
+      wrong: { 1: "Staff's personal finances are not communicated.", 3: "Other clients' information is confidential.", 4: "Budgets are management's documents." },
+      why: "ISA 260 covers the auditor's responsibilities, planned scope and timing, significant findings and, for listed entities, independence.",
+      rev: []
+    },
+    {
+      id: "a3c-05", o: "a3c", type: "mc", marks: 2, diff: 2,
+      stem: "Does an audit of financial statements include an opinion on the effectiveness of the company's internal control?",
+      options: [
+        "Yes, it is a key part of every audit opinion",
+        "Yes, but only for listed companies",
+        "No, controls are considered only to plan the audit",
+        "No, controls are never considered in an audit"
+      ],
+      answer: 2,
+      wrong: { 0: "The opinion is on the financial statements, not on controls.", 1: "Listed status does not add a controls opinion under the ISAs.", 3: "The auditor obtains an understanding of controls and may test them." },
+      why: "The auditor considers internal control relevant to the audit to design procedures, but does not express an opinion on its effectiveness in an ISA audit.",
+      rev: []
+    },
+    {
+      id: "a3c-06", o: "a3c", type: "match", marks: 2, diff: 2,
+      stem: "Who is responsible for each of the following?",
+      rows: [
+        "Designing internal control",
+        "Reporting significant deficiencies to the audit committee",
+        "Reviewing control effectiveness each year",
+        "Assessing control risk to plan procedures"
+      ],
+      cols: ["Directors", "External auditor"],
+      answer: [0, 1, 0, 1],
+      why: "Directors design and review controls. The auditor assesses control risk to plan the audit and reports significant deficiencies in writing.",
+      rev: []
+    },
+    {
+      id: "a3c-07", o: "a3c", type: "mc", marks: 2, diff: 2,
+      stem: "A significant deficiency in internal control is ________.\nWhich words correctly complete this sentence?",
+      options: [
+        "one that merits the attention of those charged with governance",
+        "any control the auditor decided not to test during the audit of the year",
+        "a fraud committed by a director",
+        "a deficiency that the client has already fixed"
+      ],
+      answer: 0,
+      wrong: { 1: "Not testing a control does not make it deficient.", 2: "A fraud may reveal a deficiency but is not its definition.", 3: "A fixed deficiency may no longer need reporting." },
+      why: "ISA 265 defines a significant deficiency as one, or a combination, that in the auditor's judgement is important enough to merit the attention of those charged with governance.",
+      rev: []
+    },
+    {
+      id: "a3c-08", o: "a3c", type: "mc", marks: 2, diff: 3,
+      stem: "During the audit of Calder Fibres Co, the auditor finds that one clerk can set up new suppliers and approve payments to them. What should the auditor do?",
+      options: [
+        "Qualify the opinion automatically",
+        "Fix the control by approving payments itself",
+        "Ignore it, as internal controls are a matter for the directors and not the auditor",
+        "Report it in writing to those charged with governance and adjust audit procedures"
+      ],
+      answer: 3,
+      wrong: { 0: "A control weakness alone does not mean the statements are misstated.", 1: "Taking on a management role would threaten independence.", 2: "The auditor must respond to control risks and report significant deficiencies." },
+      why: "Lack of segregation over suppliers and payments allows fictitious payments: a significant deficiency to report in writing. The auditor also does more substantive work on payments.",
+      rev: []
+    },
+    {
+      id: "a3c-09", o: "a3c", type: "mc", marks: 2, diff: 2,
+      stem: "Consider these statements.\n1 Directors are responsible for setting the company's risk appetite.\n2 The auditor reads the governance statement in the annual report as other information.\nWhich of the statements is/are correct?",
+      options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      answer: 2,
+      wrong: { 0: "Statement 2 is also correct.", 1: "Statement 1 is also correct.", 3: "Both statements are correct." },
+      why: "The board decides how much risk the company will take. The governance statement forms part of the other information, which the auditor reads for material inconsistency.",
+      rev: []
+    },
+    {
+      id: "a3c-10", o: "a3c", type: "mr", marks: 2, diff: 3,
+      stem: "Which TWO items would an auditor normally include in a written report on significant deficiencies?",
+      options: [
+        "A description of each deficiency and its possible effects",
+        "A guarantee that no other deficiencies exist",
+        "Enough information for those charged with governance to understand the matter",
+        "The audit opinion",
+        "The audit team's appraisal ratings"
+      ],
+      answer: [0, 2],
+      wrong: { 1: "The auditor reports what it found; it cannot guarantee there are no others.", 3: "The opinion is in the auditor's report, not the deficiency letter.", 4: "Staff appraisals are internal to the firm." },
+      why: "ISA 265 requires a description of the deficiencies and their potential effects, with enough information for those charged with governance and management to understand the context.",
+      rev: []
+    },
+    {
+      id: "a3c-11", o: "a3c", type: "mc", marks: 2, diff: 2,
+      stem: "What are key audit matters?",
+      options: [
+        "All misstatements found in the audit",
+        "Matters the client's directors want highlighted to shareholders in the annual report",
+        "The audit fee and timetable",
+        "The matters of most significance in the audit, in the report"
+      ],
+      answer: 3,
+      wrong: { 0: "Not every misstatement is a key audit matter.", 1: "The auditor, not the client, selects them.", 2: "Fees and timing are not key audit matters." },
+      why: "Key audit matters are those that, in the auditor's judgement, were of most significance in the audit. They are described in the auditor's report for listed entities.",
+      rev: []
+    },
+    {
+      id: "a3c-12", o: "a3c", type: "mc", marks: 2, diff: 2,
+      stem: "Which is the directors' responsibility rather than the auditor's?",
+      options: [
+        "Communicating significant findings to the audit committee",
+        "Keeping adequate accounting records",
+        "Reading the other information in the annual report",
+        "Reporting key audit matters"
+      ],
+      answer: 1,
+      wrong: { 0: "Communicating audit findings is the auditor's duty under ISA 260.", 2: "The auditor reads the other information.", 3: "Key audit matters are reported by the auditor." },
+      why: "Directors must make sure the company keeps adequate accounting records and prepares the financial statements. The auditor reports on them.",
+      rev: []
+    },
+    {
+      id: "a3c-13", o: "a3c", type: "match", marks: 2, diff: 2,
+      stem: "Are these statements about the auditor's communications with a client true or false?",
+      rows: [
+        "The auditor communicates independence matters to governance for listed entities",
+        "The auditor must design the company's risk management system",
+        "Other deficiencies may be reported to management at a suitable level",
+        "Significant deficiencies need not be reported if the directors object"
+      ],
+      cols: ["True", "False"],
+      answer: [0, 1, 0, 1],
+      why: "For listed entities the auditor confirms independence to those charged with governance, and other deficiencies go to management. The auditor never designs the client's systems, and directors cannot stop significant deficiencies being reported.",
+      rev: []
+    },
+    {
+      id: "a3c-14", o: "a3c", type: "mc", marks: 2, diff: 3,
+      stem: "Which of the following would be the LEAST appropriate matter for the auditor to raise with those charged with governance?",
+      options: [
+        "Uncorrected misstatements found during the audit",
+        "Significant difficulties met during the audit",
+        "The colour scheme of the annual report",
+        "Management's significant accounting judgements"
+      ],
+      answer: 2,
+      wrong: { 0: "Uncorrected misstatements are significant findings.", 1: "Significant difficulties should be communicated.", 3: "Qualitative aspects of accounting practices are communicated." },
+      why: "ISA 260 significant findings include uncorrected misstatements, difficulties and the quality of accounting practices. Presentation choices like colours are not audit matters.",
+      rev: []
+    },
+    {
+      id: "a3c-15", o: "a3c", type: "mc", marks: 2, diff: 2,
+      stem: "The board of Ingram Tiles Co has never reviewed whether its internal controls work. Which recommendation follows good practice?",
+      options: [
+        "Ask the external auditor to give a formal opinion on the controls instead of the board",
+        "Review the effectiveness of controls at least annually and report on it",
+        "Stop using internal controls to save cost",
+        "Review controls only if a fraud is discovered"
+      ],
+      answer: 1,
+      wrong: { 0: "The board cannot hand its responsibility to the auditor.", 2: "Removing controls raises risk.", 3: "Reviews should be regular, not only reactive." },
+      why: "Codes expect the board to review the effectiveness of risk management and internal control at least annually and to report on that review to shareholders.",
+      rev: []
+    },
+    // a3d
+    {
+      id: "a3d-01", o: "a3d", type: "mc", marks: 2, diff: 1,
+      stem: "At Brierley Sound Co, a listed company, the chief executive also chairs the board. What should be recommended?",
+      options: [
+        "Appoint a deputy chief executive",
+        "Let the finance director chair meetings instead",
+        "Split the roles, with an independent chair",
+        "Ask the auditor to attend all board meetings"
+      ],
+      answer: 2,
+      wrong: { 0: "A deputy does not separate running the company from leading the board.", 1: "The finance director is also an executive.", 3: "The auditor cannot take part in governance." },
+      why: "Separating the chair and chief executive roles prevents one person holding unchecked power. The chair should be independent on appointment.",
+      rev: []
+    },
+    {
+      id: "a3d-02", o: "a3d", type: "mr", marks: 2, diff: 2,
+      stem: "At Ridgeway Paints Co, the finance director and the chief executive are the two members of the audit committee. Which TWO changes are recommended?",
+      options: [
+        "Replace them with independent non-executive directors",
+        "Add the chief operating officer to the committee",
+        "Include at least one member with recent and relevant financial experience",
+        "Let the external auditor chair the committee",
+        "Abolish the committee"
+      ],
+      answer: [0, 2],
+      wrong: { 1: "Adding another executive makes it worse.", 3: "The auditor cannot sit on or chair the committee.", 4: "A listed company should have an audit committee." },
+      why: "An audit committee should consist of independent NEDs, at least one with recent and relevant financial experience. Executives may attend by invitation.",
+      rev: []
+    },
+    {
+      id: "a3d-03", o: "a3d", type: "mc", marks: 2, diff: 2,
+      stem: "At Lynton Freight Co, the executive directors decide their own bonuses each year. Why is this a weakness?",
+      options: [
+        "Bonuses are not allowed for directors of listed companies under any code",
+        "Bonuses must always be paid in shares",
+        "The auditor must set directors' bonuses",
+        "Executives may set rewards in their own interest rather than shareholders'"
+      ],
+      answer: 3,
+      wrong: { 0: "Directors may receive bonuses.", 1: "There is no rule that bonuses must be paid in shares.", 2: "The auditor has no such role." },
+      why: "Directors setting their own pay creates a self-interest conflict. A remuneration committee of independent NEDs should set executive pay.",
+      rev: []
+    },
+    {
+      id: "a3d-04", o: "a3d", type: "match", marks: 2, diff: 2,
+      stem: "Match each weakness at Corrie Sports Co to the recommended change.",
+      rows: [
+        "Directors have never stood for re-election",
+        "No one has assessed how well the board performs",
+        "The company has no internal audit and has never considered one"
+      ],
+      cols: [
+        "Put directors up for regular re-election",
+        "Carry out a formal board evaluation",
+        "Have the audit committee consider each year whether internal audit is needed"
+      ],
+      answer: [0, 1, 2],
+      why: "Codes recommend regular re-election, a formal and regular evaluation of the board, and an annual review of the need for internal audit where none exists.",
+      rev: []
+    },
+    {
+      id: "a3d-05", o: "a3d", type: "mc", marks: 2, diff: 2,
+      stem: "Halsey Cables Co's board has six executive directors and one non-executive. Which recommendation best addresses this?",
+      options: [
+        "Remove the non-executive director",
+        "Appoint more executive directors to balance the board",
+        "Appoint more independent non-executive directors",
+        "Let the shareholders run the board"
+      ],
+      answer: 2,
+      wrong: { 0: "That would remove the only outside view.", 1: "That would worsen the imbalance.", 3: "Shareholders elect the board; they do not run it." },
+      why: "Codes call for a balance of executives and independent non-executives so that the board can challenge management objectively.",
+      rev: []
+    },
+    {
+      id: "a3d-06", o: "a3d", type: "mc", marks: 2, diff: 3,
+      stem: "The only non-executive director of Fairholme Hotels Co is the chief executive's brother. Why is this a weakness?",
+      options: [
+        "NEDs may not be related to anyone who works in the company in any role",
+        "Family ties make him unlikely to be independent of the executives",
+        "He should be paid as an executive",
+        "NEDs must be accountants"
+      ],
+      answer: 1,
+      wrong: { 0: "The issue is ties to the company's directors, not any family at all.", 2: "Pay type does not solve the independence issue.", 3: "NEDs need not be accountants." },
+      why: "Close family ties with an executive are likely to affect his judgement, so he cannot provide the independent challenge a NED should.",
+      rev: []
+    },
+    {
+      id: "a3d-07", o: "a3d", type: "mc", marks: 2, diff: 2,
+      stem: "Consider these weaknesses at Selwyn Toys Co, a listed company.\n1 Executive bonuses are based only on this year's profit.\n2 The annual report gives no information about how the board manages risk.\nWhich of the weaknesses would good practice ask the company to address?",
+      options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      answer: 2,
+      wrong: { 0: "Weakness 2 should also be addressed: codes expect reporting on risk and control.", 1: "Weakness 1 should also be addressed: pay should support long-term success.", 3: "Both are departures from good practice." },
+      why: "Pay should be linked to long-term performance, not only one year's profit, and directors should report to shareholders on how risk and internal control are managed.",
+      rev: []
+    },
+    {
+      id: "a3d-08", o: "a3d", type: "mr", marks: 2, diff: 2,
+      stem: "Which TWO facts point to governance weaknesses at a listed company?",
+      options: [
+        "The remuneration committee has only independent NEDs",
+        "The chair was the chief executive until last month",
+        "The audit committee meets the external auditor without executives present",
+        "Board appointments are made by the chief executive alone",
+        "Directors stand for re-election regularly"
+      ],
+      answer: [1, 3],
+      wrong: { 0: "That is good practice.", 2: "Private meetings with the auditor are good practice.", 4: "Regular re-election is good practice." },
+      why: "A chair who was just the chief executive is not independent on appointment, and appointments made by one executive bypass a fair nomination process.",
+      rev: []
+    },
+    {
+      id: "a3d-09", o: "a3d", type: "mc", marks: 2, diff: 2,
+      stem: "Ellison Glass Co is large and complex but has no internal audit function. What should the audit committee do?",
+      options: [
+        "Consider each year whether an internal audit function is needed",
+        "Ask the external auditor to act as internal audit as well",
+        "Do nothing, as internal audit is optional",
+        "Abolish the audit committee"
+      ],
+      answer: 0,
+      wrong: { 1: "The external auditor acting as internal audit raises self-review threats and is restricted for many clients.", 2: "Even if optional, its need should be reviewed.", 3: "The committee is the body that should consider it." },
+      why: "Where there is no internal audit function, codes expect the audit committee to consider annually whether one is needed and to explain the decision.",
+      rev: []
+    },
+    {
+      id: "a3d-10", o: "a3d", type: "match", marks: 2, diff: 2,
+      stem: "Is each fact at Thornaby Steel Co a governance weakness?",
+      rows: [
+        "The chair and chief executive are different people",
+        "The finance director chairs the audit committee",
+        "The remuneration committee includes the chief executive",
+        "The board formally evaluates itself each year"
+      ],
+      cols: ["Weakness", "Good practice"],
+      answer: [1, 0, 0, 1],
+      why: "Split roles and annual evaluation are good practice. An executive chairing the audit committee, or sitting on the remuneration committee, undermines independence.",
+      rev: []
+    },
+    {
+      id: "a3d-11", o: "a3d", type: "mc", marks: 2, diff: 3,
+      stem: "Which recommendation is the MOST specific and practical for a board where executives set their own pay?",
+      options: [
+        "Improve governance generally",
+        "Set up a remuneration committee of independent NEDs",
+        "Ask shareholders to approve every pay slip at each monthly payroll run",
+        "Stop paying executives"
+      ],
+      answer: 1,
+      wrong: { 0: "Too vague to earn credit.", 2: "Impractical: shareholders do not approve individual payments.", 3: "Unrealistic and unnecessary." },
+      why: "A specific, practical recommendation names the change: a remuneration committee of independent non-executives, so no director sets their own pay.",
+      rev: []
+    },
+    {
+      id: "a3d-12", o: "a3d", type: "mc", marks: 2, diff: 2,
+      stem: "The chief executive of Ashby Fabrics Co appoints new directors himself, mainly old friends. What is the best recommendation?",
+      options: [
+        "Let the chair appoint friends instead",
+        "Appoint new directors only from among the company's own senior managers",
+        "Set up a nomination committee with a majority of independent NEDs",
+        "Ask the external auditor to choose directors"
+      ],
+      answer: 2,
+      wrong: { 0: "Moving the choice to another individual does not fix the process.", 1: "Restricting the pool does not ensure fair appointments.", 3: "Choosing directors would breach the auditor's independence." },
+      why: "A nomination committee with a majority of independent NEDs leads a formal, rigorous and transparent process for board appointments.",
+      rev: []
+    },
+    {
+      id: "a3d-13", o: "a3d", type: "mr", marks: 2, diff: 3,
+      stem: "The audit committee of Kenmore Steel Co meets once a year and has never met the external auditor without management present. Which TWO recommendations are most appropriate?",
+      options: [
+        "Meet often enough to cover its duties, such as around each reporting date",
+        "Stop meeting the auditor at all",
+        "Meet the auditor at least once a year without executives present",
+        "Let the finance director chair future meetings",
+        "Ask the auditor to report only to the chief executive"
+      ],
+      answer: [0, 2],
+      wrong: { 1: "The committee must oversee the auditor, which needs meetings.", 3: "Executives should not chair the committee.", 4: "The auditor should be able to speak freely to the committee." },
+      why: "The committee should meet often enough to do its job and should meet the external auditor without management present so that the auditor can raise concerns freely.",
+      rev: []
+    },
+    {
+      id: "a3d-14", o: "a3d", type: "mc", marks: 2, diff: 2,
+      stem: "Why should the finance director not be a member of the audit committee?",
+      options: [
+        "It would mean overseeing the reporting they are responsible for",
+        "The finance director is never qualified to judge accounting matters",
+        "Members must be shareholders",
+        "The finance director must chair the board instead"
+      ],
+      answer: 0,
+      wrong: { 1: "The issue is independence, not qualification.", 2: "Members need not be shareholders.", 3: "There is no such requirement." },
+      why: "The committee independently oversees financial reporting and the auditor. The finance director runs reporting, so membership would mean overseeing their own work.",
+      rev: []
+    },
+    {
+      id: "a3d-15", o: "a3d", type: "mc", marks: 2, diff: 3,
+      stem: "The annual report of Garnet Leisure Co, a listed company, does not say whether it has followed the governance code and gives no reasons. What is the weakness?",
+      options: [
+        "Listed companies must never depart from the code",
+        "The auditor should have written the statement",
+        "Governance codes do not apply to listed companies, only to state-owned ones",
+        "It fails to comply or explain, so shareholders cannot judge departures"
+      ],
+      answer: 3,
+      wrong: { 0: "Departures are allowed if explained.", 1: "The statement is the directors' responsibility.", 2: "Codes are aimed at listed companies." },
+      why: "Under comply or explain, the company must state how it applied the code and explain any departures. Silence leaves shareholders unable to judge its governance.",
+      rev: []
+    },
+    // a3e
+    {
+      id: "a3e-01", o: "a3e", type: "mc", marks: 2, diff: 1,
+      stem: "An audit committee should be made up of ________.\nWhich words correctly complete this sentence?",
+      options: [
+        "executive directors",
+        "independent non-executive directors",
+        "the external auditors",
+        "senior finance staff and internal auditors"
+      ],
+      answer: 1,
+      wrong: { 0: "Executives may attend by invitation but are not members.", 2: "The auditor reports to the committee; it is not a member.", 3: "Finance staff are management." },
+      why: "Audit committees consist of independent non-executive directors, at least one of whom has recent and relevant financial experience.",
+      rev: []
+    },
+    {
+      id: "a3e-02", o: "a3e", type: "mr", marks: 2, diff: 2,
+      stem: "Which TWO are normal duties of an audit committee?",
+      options: [
+        "Monitoring the integrity of the financial statements",
+        "Setting the chief executive's pay",
+        "Recommending the appointment of the external auditor",
+        "Approving daily sales orders",
+        "Preparing the tax computation"
+      ],
+      answer: [0, 2],
+      wrong: { 1: "Executive pay is for the remuneration committee.", 3: "Sales orders are management decisions.", 4: "Tax computations are prepared by management or advisers." },
+      why: "The audit committee monitors financial reporting and recommends the auditor's appointment, reappointment or removal, among its other oversight duties.",
+      rev: []
+    },
+    {
+      id: "a3e-03", o: "a3e", type: "mc", marks: 2, diff: 2,
+      stem: "Which of the following is a benefit of an audit committee to the external auditor?",
+      options: [
+        "The auditor no longer needs to gather evidence",
+        "The auditor can set its own fee without discussion with management",
+        "The auditor can join the board",
+        "The auditor has an independent channel to raise concerns"
+      ],
+      answer: 3,
+      wrong: { 0: "Evidence is still required for the opinion.", 1: "Fees are agreed with the client, overseen by the committee.", 2: "The auditor cannot be a director of its client." },
+      why: "The committee gives the auditor a channel, independent of executives, to raise matters such as disagreements with management, strengthening the auditor's independence.",
+      rev: []
+    },
+    {
+      id: "a3e-04", o: "a3e", type: "match", marks: 2, diff: 2,
+      stem: "Is each a benefit or a limitation of an audit committee?",
+      rows: [
+        "Stronger independence of the external auditor",
+        "Members may lack the time to probe deeply",
+        "More investor confidence in reporting",
+        "Members may lack financial expertise"
+      ],
+      cols: ["Benefit", "Limitation"],
+      answer: [0, 1, 0, 1],
+      why: "Independence and investor confidence are benefits. Limited time and expertise among members are common limitations.",
+      rev: []
+    },
+    {
+      id: "a3e-05", o: "a3e", type: "mc", marks: 2, diff: 2,
+      stem: "What should an audit committee do about the external auditor's non-audit services?",
+      options: [
+        "Approve every service the finance director requests",
+        "Ban the auditor from all other work for the company, whatever the threat",
+        "Leave decisions to the audit firm",
+        "Set and apply a policy on which services the auditor may provide"
+      ],
+      answer: 3,
+      wrong: { 0: "The committee should judge threats, not simply approve.", 1: "The committee sets policy within the law and ethics rules; it does not make law.", 2: "The firm assesses its own threats, but the committee oversees the policy." },
+      why: "The committee develops and applies a policy on non-audit services by the auditor, considering threats to independence and objectivity.",
+      rev: []
+    },
+    {
+      id: "a3e-06", o: "a3e", type: "mc", marks: 2, diff: 1,
+      stem: "At least one member of an audit committee should have ________.\nWhich words correctly complete this sentence?",
+      options: [
+        "recent and relevant financial experience",
+        "a large shareholding in the company",
+        "an executive role in the company's finance team",
+        "a role in the audit firm"
+      ],
+      answer: 0,
+      wrong: { 1: "A large shareholding may affect independence.", 2: "Members should be non-executives.", 3: "A role in the audit firm would break independence." },
+      why: "Codes require at least one member with recent and relevant financial experience so that the committee can challenge reporting judgements.",
+      rev: []
+    },
+    {
+      id: "a3e-07", o: "a3e", type: "mc", marks: 2, diff: 2,
+      stem: "Which body decides whether to appoint the external auditor recommended by the audit committee?",
+      options: ["The audit committee itself", "The finance director", "The shareholders", "The supervisory body"],
+      answer: 2,
+      wrong: { 0: "The committee recommends; it does not appoint.", 1: "The finance director has no power to appoint.", 3: "The supervisory body registers auditors, not appointments." },
+      why: "The committee recommends; the shareholders appoint the auditor by ordinary resolution.",
+      rev: []
+    },
+    {
+      id: "a3e-08", o: "a3e", type: "mr", marks: 2, diff: 3,
+      stem: "Which TWO are limitations of audit committees?",
+      options: [
+        "They cost money and take NEDs' time",
+        "They always lower the quality of reporting",
+        "Members may not be truly independent of the executives",
+        "They stop the auditor communicating with management",
+        "They replace the board's responsibility for the statements"
+      ],
+      answer: [0, 2],
+      wrong: { 1: "They usually improve reporting.", 3: "The auditor still communicates with management.", 4: "The whole board remains responsible." },
+      why: "Committees add cost and depend on members' time, expertise and real independence. They do not lift the board's collective responsibility.",
+      rev: []
+    },
+    {
+      id: "a3e-09", o: "a3e", type: "mc", marks: 2, diff: 2,
+      stem: "Consider these statements.\n1 The audit committee reviews the arrangements for staff to raise concerns in confidence.\n2 The audit committee monitors and reviews the internal audit function.\nWhich of the statements is/are correct?",
+      options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      answer: 2,
+      wrong: { 0: "Statement 2 is also correct.", 1: "Statement 1 is also correct.", 3: "Both are correct." },
+      why: "Audit committees review whistleblowing arrangements and monitor and review the effectiveness of internal audit.",
+      rev: []
+    },
+    {
+      id: "a3e-10", o: "a3e", type: "mc", marks: 2, diff: 3,
+      stem: "Hepworth Cars Co's finance director wants its audit firm to design a new accounting system. Who should decide whether the firm may do this?",
+      options: [
+        "The finance director, as the owner of the system and its budget",
+        "The audit committee, under its non-audit services policy",
+        "The audit junior, who knows the system",
+        "The company's largest customer"
+      ],
+      answer: 1,
+      wrong: { 0: "The finance director has an interest and is not independent of the decision.", 2: "A junior has no authority over this.", 3: "Customers have no role." },
+      why: "Designing systems the auditor will audit creates a self-review threat. The audit committee applies its policy on non-audit services and judges whether it is acceptable.",
+      rev: []
+    },
+    {
+      id: "a3e-11", o: "a3e", type: "match", marks: 2, diff: 2,
+      stem: "Is each a normal duty of the audit committee?",
+      rows: [
+        "Reviewing the external auditor's independence",
+        "Reviewing significant reporting judgements",
+        "Setting the price of the company's products",
+        "Reviewing internal financial controls"
+      ],
+      cols: ["Yes", "No"],
+      answer: [0, 0, 1, 0],
+      why: "Independence, reporting judgements and internal financial controls are core oversight duties. Product pricing is an executive decision.",
+      rev: []
+    },
+    {
+      id: "a3e-12", o: "a3e", type: "mc", marks: 2, diff: 2,
+      stem: "Why can an audit committee be impractical for a small owner-managed company?",
+      options: [
+        "Small companies may not have accounts",
+        "Small companies are banned from having committees",
+        "It needs independent NEDs the company may not have or afford",
+        "It would replace the shareholders as the company's decision makers"
+      ],
+      answer: 2,
+      wrong: { 0: "All companies keep accounts.", 1: "There is no ban.", 3: "A committee never replaces shareholders." },
+      why: "A committee needs independent NEDs with time and expertise. A small company may have none and the cost may outweigh the benefit where owners run the business.",
+      rev: []
+    },
+    {
+      id: "a3e-13", o: "a3e", type: "mc", marks: 2, diff: 2,
+      stem: "Which of these may attend audit committee meetings by invitation but should not be a member?",
+      options: [
+        "The finance director",
+        "An independent NED with financial experience",
+        "An independent NED from another industry",
+        "The committee chair"
+      ],
+      answer: 0,
+      wrong: { 1: "Such a NED is an ideal member.", 2: "Independent NEDs from other industries may be members.", 3: "The chair is a member, usually an independent NED." },
+      why: "Executives such as the finance director often attend to answer questions, but membership is for independent non-executives.",
+      rev: []
+    },
+    {
+      id: "a3e-14", o: "a3e", type: "mr", marks: 2, diff: 2,
+      stem: "Which TWO actions would the audit committee take when reviewing the external auditor's effectiveness?",
+      options: [
+        "Consider the auditor's findings and how management responded",
+        "Rewrite the auditor's working papers",
+        "Ask for the auditor's view on the quality of reporting judgements",
+        "Set the auditor's materiality level",
+        "Instruct the auditor which balances to skip"
+      ],
+      answer: [0, 2],
+      wrong: { 1: "The committee cannot alter the auditor's files.", 3: "Materiality is the auditor's judgement.", 4: "Directing the scope would threaten independence." },
+      why: "The committee assesses the audit's quality through the auditor's findings, management's responses and the auditor's views on reporting, without interfering in the auditor's judgement.",
+      rev: []
+    },
+    {
+      id: "a3e-15", o: "a3e", type: "mc", marks: 2, diff: 3,
+      stem: "The audit committee of Lowther Media Co has three NEDs, but all are close friends of the chief executive and none has a finance background. Which limitation does this show?",
+      options: [
+        "The committee is too large for a company of this size",
+        "Members may lack independence and expertise",
+        "The committee meets too often",
+        "The committee costs too little"
+      ],
+      answer: 1,
+      wrong: { 0: "Three members is a usual size.", 2: "Meeting frequency is not mentioned.", 3: "Low cost is not a limitation." },
+      why: "A committee's value depends on its members being independent and capable. Friends of the chief executive with no finance background may not challenge reporting effectively.",
+      rev: []
+    },
+    // a3f
+    {
+      id: "a3f-01", o: "a3f", type: "mr", marks: 2, diff: 1,
+      stem: "Which TWO are objectives of internal control?",
+      options: [
+        "Reliable financial reporting",
+        "Guaranteed profit growth",
+        "Safeguarding the company's assets",
+        "Removing the need for an audit",
+        "Removing all business risk"
+      ],
+      answer: [0, 2],
+      wrong: { 1: "Controls cannot guarantee growth.", 3: "An audit is still required.", 4: "Controls reduce, not remove, risk." },
+      why: "Internal control aims at reliable reporting, efficient operations, compliance with laws and safeguarding assets, giving reasonable assurance.",
+      rev: []
+    },
+    {
+      id: "a3f-02", o: "a3f", type: "mc", marks: 2, diff: 2,
+      stem: "Which of the following is a component of internal control?",
+      options: ["The control environment", "The audit fee", "The share price", "The tax return"],
+      answer: 0,
+      wrong: { 1: "The fee is not part of the client's control system.", 2: "The share price is a market measure.", 3: "A tax return is an output, not a component of control." },
+      why: "The five components are the control environment, the risk assessment process, the process to monitor controls, the information system and communication, and control activities.",
+      rev: []
+    },
+    {
+      id: "a3f-03", o: "a3f", type: "match", marks: 2, diff: 2,
+      stem: "Match each risk response to an example.",
+      rows: [
+        "Buying insurance against fire",
+        "Closing a loss-making overseas branch",
+        "Fitting CCTV to deter theft",
+        "Taking no action on a small, unlikely risk"
+      ],
+      cols: ["Transfer", "Avoid", "Reduce", "Accept"],
+      answer: [0, 1, 2, 3],
+      why: "Insurance transfers the impact; leaving the activity avoids the risk; CCTV reduces likelihood; doing nothing on a minor risk accepts it.",
+      rev: []
+    },
+    {
+      id: "a3f-04", o: "a3f", type: "mc", marks: 2, diff: 1,
+      stem: "Who is responsible for a company's risk management and internal control?",
+      options: ["The external auditor", "The company's customers", "The directors", "The tax authority"],
+      answer: 2,
+      wrong: { 0: "The auditor assesses controls for the audit.", 1: "Customers have no such role.", 3: "The tax authority has no such role." },
+      why: "Directors are responsible for risk management and internal control, setting the tone at the top and reviewing how well the systems work.",
+      rev: []
+    },
+    {
+      id: "a3f-05", o: "a3f", type: "mc", marks: 2, diff: 2,
+      stem: "Which of the following is an inherent limitation of internal control?",
+      options: [
+        "Controls can be defeated by collusion",
+        "Controls are designed by management",
+        "Controls are reviewed by the board",
+        "Controls are documented in writing"
+      ],
+      answer: 0,
+      wrong: { 1: "Design by management is normal, not a limitation.", 2: "Board review is good practice.", 3: "Documentation supports control." },
+      why: "Controls give reasonable assurance only: collusion, human error, management override and cost limits mean they can fail.",
+      rev: []
+    },
+    {
+      id: "a3f-06", o: "a3f", type: "mc", marks: 2, diff: 2,
+      stem: "The amount and type of risk a company is willing to accept in pursuing its objectives is its ________.\nWhich words correctly complete this sentence?",
+      options: ["risk appetite", "risk register", "control risk", "audit risk"],
+      answer: 0,
+      wrong: { 1: "A risk register lists risks; it does not set how much is acceptable.", 2: "Control risk is an audit term for controls failing to catch misstatement.", 3: "Audit risk is the risk of an inappropriate audit opinion." },
+      why: "The board sets the risk appetite: how much risk the company will take on. Risk responses are chosen to keep risks within it.",
+      rev: []
+    },
+    {
+      id: "a3f-07", o: "a3f", type: "mc", marks: 2, diff: 2,
+      stem: "Consider these statements.\n1 A control should not cost more than the benefit it brings.\n2 Strong internal controls remove all risk of fraud.\nWhich of the statements is/are correct?",
+      options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      answer: 0,
+      wrong: { 1: "Statement 2 is wrong: collusion and override can defeat controls.", 2: "Statement 2 is wrong.", 3: "Statement 1 is correct." },
+      why: "Cost-benefit is a limit on control design, and even strong controls give only reasonable assurance against fraud.",
+      rev: []
+    },
+    {
+      id: "a3f-08", o: "a3f", type: "mr", marks: 2, diff: 2,
+      stem: "Which TWO are control activities?",
+      options: [
+        "Segregation of duties between ordering and paying",
+        "The board's attitude to ethics",
+        "Monthly bank reconciliations reviewed by a manager",
+        "The company's mission statement",
+        "Choosing a risk appetite"
+      ],
+      answer: [0, 2],
+      wrong: { 1: "Attitude to ethics is part of the control environment.", 3: "A mission statement is not a control activity.", 4: "Setting risk appetite is part of risk management, not a control activity." },
+      why: "Control activities are specific procedures such as segregation of duties, authorisation, reconciliations and physical controls.",
+      rev: []
+    },
+    {
+      id: "a3f-09", o: "a3f", type: "mc", marks: 2, diff: 3,
+      stem: "At Wexcombe Tea Co, the managing director tells the finance team to post a large sales journal at the year end without the usual approval. Which limitation of internal control does this show?",
+      options: ["Human error", "Cost-benefit", "Management override", "Controls built only for routine items"],
+      answer: 2,
+      wrong: { 0: "The act is deliberate, not a mistake.", 1: "The control exists; cost is not the issue.", 3: "Approval exists for journals; it was bypassed." },
+      why: "A senior manager directing staff to bypass approval is management override: controls can fail when those at the top choose to ignore them.",
+      rev: []
+    },
+    {
+      id: "a3f-10", o: "a3f", type: "match", marks: 2, diff: 2,
+      stem: "Match each example to the component of internal control.",
+      rows: [
+        "The board sets a strict code of conduct and follows it",
+        "Internal audit tests controls during the year",
+        "Invoices are matched to orders before payment"
+      ],
+      cols: ["Control environment", "Monitoring of controls", "Control activities"],
+      answer: [0, 1, 2],
+      why: "Leadership's ethics form the control environment; testing controls during the year is monitoring; matching invoices to orders is a control activity.",
+      rev: []
+    },
+    {
+      id: "a3f-11", o: "a3f", type: "mc", marks: 2, diff: 2,
+      stem: "Why does the external auditor care about the strength of a client's internal control?",
+      options: [
+        "Strong controls may let the auditor rely on them and reduce substantive work",
+        "The auditor is paid more for weak controls",
+        "The auditor must design new controls wherever the existing ones are weak",
+        "Strong controls mean no audit is needed"
+      ],
+      answer: 0,
+      wrong: { 1: "Fees should reflect work needed, not reward weakness.", 2: "Designing controls is management's job.", 3: "An audit is still required." },
+      why: "Effective controls lower control risk, so the auditor may test and rely on them, reducing substantive procedures. Weak controls need more substantive work.",
+      rev: []
+    },
+    {
+      id: "a3f-12", o: "a3f", type: "mc", marks: 2, diff: 1,
+      stem: "Which of the following is the first step in the risk management process?",
+      options: ["Monitor responses", "Respond to risks", "Assess likelihood and impact", "Identify risks"],
+      answer: 3,
+      wrong: { 0: "Monitoring comes last.", 1: "Response comes after assessment.", 2: "Assessment comes after identification." },
+      why: "The cycle is identify, assess, respond, then monitor and report.",
+      rev: []
+    },
+    {
+      id: "a3f-13", o: "a3f", type: "mr", marks: 2, diff: 3,
+      stem: "Which TWO are benefits of sound internal control to a business?",
+      options: [
+        "Fewer losses from error and fraud",
+        "A guarantee that the auditor's opinion will be unmodified",
+        "More reliable information for management decisions",
+        "No further need for the board to review risks",
+        "No exposure to market risk"
+      ],
+      answer: [0, 2],
+      wrong: { 1: "The opinion depends on the statements; controls cannot guarantee it.", 3: "The board must keep reviewing risks.", 4: "Controls cannot remove market risk." },
+      why: "Good controls reduce losses from error and fraud and produce reliable information for decisions, though they give only reasonable assurance.",
+      rev: []
+    },
+    {
+      id: "a3f-14", o: "a3f", type: "mc", marks: 2, diff: 3,
+      stem: "Tregarth Boats Co's controls work well for routine sales but not for a one-off sale of a building. Which limitation does this show?",
+      options: [
+        "Controls are often designed for routine transactions",
+        "Collusion between staff",
+        "Management override",
+        "Human error by staff in a routine, well-understood process"
+      ],
+      answer: 0,
+      wrong: { 1: "No collusion is described.", 2: "No one bypassed the controls.", 3: "The issue is that the transaction is not routine." },
+      why: "Controls are usually designed for regular transactions, so unusual, one-off items may not be covered and need extra attention.",
+      rev: []
+    },
+    {
+      id: "a3f-15", o: "a3f", type: "mc", marks: 2, diff: 2,
+      stem: "The board's attitude to control and ethics, shown in what it does as well as says, is known as the ________.\nWhich words correctly complete this sentence?",
+      options: ["control activity", "risk register", "tone at the top", "audit trail"],
+      answer: 2,
+      wrong: { 0: "Control activities are specific procedures.", 1: "A risk register lists risks.", 3: "An audit trail is the record linking transactions to the accounts." },
+      why: "The tone at the top is a key part of the control environment: staff take their lead from what senior people do.",
+      rev: []
+    }
+  ],
+  mtq: [
+    {
+      id: "mtq-a3-01", area: "a", o: ["a3a", "a3b", "a3d"],
+      scenario: "Quarrington Foods Co is listed and has grown fast. Its founder, Elspeth Rourke, is both chair and chief executive. The board has seven members: Elspeth, four other executives and two non-executives. One non-executive, Marcus Lyle, retired as Quarrington's sales director 18 months ago and still receives a share of the sales bonus pool. The other, Priya Hollins, is a partner in the law firm that handles most of Quarrington's legal work. The executive directors agree their own pay at a board meeting each year. New directors are chosen by Elspeth. The annual report says nothing about which parts of the governance code the company follows.",
+      items: [
+        {
+          id: "mtq-a3-01-1", type: "mr", marks: 2, diff: 2,
+          stem: "Which TWO facts mean the non-executive directors are unlikely to be independent?",
+          options: [
+            "Marcus still shares in the sales bonus pool",
+            "The board has seven members",
+            "Priya's firm does most of Quarrington's legal work",
+            "Priya is a lawyer",
+            "Quarrington is listed"
+          ],
+          answer: [0, 2],
+          wrong: { 1: "Board size does not affect a NED's independence.", 3: "Being a lawyer is not the problem; the business relationship is.", 4: "Listing makes independence matter more but does not impair it." },
+          why: "Performance-related pay and recent employment affect Marcus's judgement; a material business relationship through her firm affects Priya's.",
+          rev: []
+        },
+        {
+          id: "mtq-a3-01-2", type: "mc", marks: 2, diff: 2,
+          stem: "What is the best recommendation about Elspeth's roles?",
+          options: [
+            "Keep both roles, as she founded the company and knows it best",
+            "Split the roles and appoint an independent chair",
+            "Make Marcus chief executive",
+            "Let the external auditor chair the board"
+          ],
+          answer: 1,
+          wrong: { 0: "Founding the company does not remove the risk of unchecked power.", 2: "Marcus is a former executive and not independent; the issue is splitting the roles.", 3: "The auditor cannot take part in governance." },
+          why: "Combining chair and chief executive concentrates power. Codes recommend separate people, with a chair independent on appointment.",
+          rev: []
+        },
+        {
+          id: "mtq-a3-01-3", type: "mc", marks: 2, diff: 2,
+          stem: "How should Quarrington's executive pay be set?",
+          options: [
+            "By the executives at a board meeting, as now",
+            "By Elspeth alone",
+            "By a remuneration committee of independent non-executives",
+            "By the shareholders voting on each director's salary each month"
+          ],
+          answer: 2,
+          wrong: { 0: "Executives setting their own pay is the weakness.", 1: "One executive deciding is no better.", 3: "Monthly votes are impractical." },
+          why: "Codes recommend a remuneration committee of independent NEDs so no director decides their own pay.",
+          rev: []
+        },
+        {
+          id: "mtq-a3-01-4", type: "mc", marks: 2, diff: 2,
+          stem: "What is the best recommendation about how new directors are chosen?",
+          options: [
+            "Let the finance director choose instead",
+            "Choose directors only from the existing staff",
+            "Ask Quarrington's largest customer to choose",
+            "Set up a nomination committee with a majority of independent NEDs"
+          ],
+          answer: 3,
+          wrong: { 0: "One executive choosing is still not a fair process.", 1: "Limiting candidates does not make the process independent.", 2: "Customers have no role in appointing directors." },
+          why: "A nomination committee led by independent NEDs runs a formal, transparent process, so appointments are not in one person's gift.",
+          rev: []
+        },
+        {
+          id: "mtq-a3-01-5", type: "match", marks: 2, diff: 3,
+          stem: "Are the following statements about Quarrington's annual report true or false?",
+          rows: [
+            "Quarrington should state how it has applied the code and explain any departures",
+            "Departures from the code are never allowed",
+            "Shareholders cannot judge governance properly without this information",
+            "The auditor should write the governance statement"
+          ],
+          cols: ["True", "False"],
+          answer: [0, 1, 0, 1],
+          why: "Under comply or explain, departures are allowed if explained, so shareholders can judge them. The statement is the directors', not the auditor's.",
+          rev: []
+        }
+      ],
+      rev: []
+    },
+    {
+      id: "mtq-a3-02", area: "a", o: ["a3c", "a3e", "a3f"],
+      scenario: "Haldane Logistics Co is a large listed company. Its audit committee has three members: the finance director, Oliver Brandt, and two independent non-executives, neither of whom has a finance background. The committee meets once a year and has never met the external auditor, Tullis & Co, without Oliver present. Haldane has no internal audit function. During this year's audit Tullis found that one payroll clerk can add new employees to the payroll and also approve the monthly payment run. Oliver has asked Tullis to design a new payroll system next year. He has also suggested that, since Tullis tests controls, the board no longer needs to review them.",
+      items: [
+        {
+          id: "mtq-a3-02-1", type: "mr", marks: 2, diff: 2,
+          stem: "Which TWO changes to the audit committee follow good practice?",
+          options: [
+            "Replace Oliver with an independent non-executive",
+            "Add the chief executive as a member",
+            "Include a member with recent and relevant financial experience",
+            "Let Tullis's partner chair the committee",
+            "Reduce meetings to once every two years"
+          ],
+          answer: [0, 2],
+          wrong: { 1: "Another executive would weaken independence.", 3: "The auditor cannot sit on its client's committee.", 4: "Fewer meetings would weaken oversight." },
+          why: "Members should be independent NEDs, at least one with recent and relevant financial experience. Executives may attend by invitation.",
+          rev: []
+        },
+        {
+          id: "mtq-a3-02-2", type: "mc", marks: 2, diff: 2,
+          stem: "How should Tullis report the payroll weakness?",
+          options: [
+            "In writing to those charged with governance, as a significant deficiency",
+            "Only orally to the payroll clerk",
+            "Only in the opinion paragraph of the auditor's report",
+            "It need not be reported, as payroll is not a material area for most companies"
+          ],
+          answer: 0,
+          wrong: { 1: "A significant deficiency must go in writing to those charged with governance.", 2: "Deficiencies are reported separately, not in the opinion.", 3: "Payroll is usually a large cost, and the risk of fictitious employees is significant." },
+          why: "Letting one person add employees and approve payment allows fictitious employees to be paid: a significant deficiency to report in writing under ISA 265.",
+          rev: []
+        },
+        {
+          id: "mtq-a3-02-3", type: "mc", marks: 2, diff: 3,
+          stem: "Who should decide whether Tullis may design the new payroll system?",
+          options: [
+            "Oliver, as finance director",
+            "The payroll clerk",
+            "The audit committee, under its policy on non-audit services",
+            "No one: Tullis may accept any work it is offered"
+          ],
+          answer: 2,
+          wrong: { 0: "Oliver is an executive with an interest in the decision.", 1: "The clerk has no authority over this.", 3: "Work that creates threats to independence needs assessment and oversight." },
+          why: "Designing a system the auditor will later audit creates a self-review threat. The audit committee applies its non-audit services policy to such requests.",
+          rev: []
+        },
+        {
+          id: "mtq-a3-02-4", type: "mc", marks: 2, diff: 2,
+          stem: "Is Oliver right that the board no longer needs to review controls?",
+          options: [
+            "Yes, as the auditor already gives a formal opinion on Haldane's controls",
+            "No, the board remains responsible and should review controls at least annually",
+            "Yes, if Tullis agrees",
+            "No, but only because Haldane is listed"
+          ],
+          answer: 1,
+          wrong: { 0: "An ISA audit gives no opinion on controls.", 2: "The auditor cannot take on the board's responsibility.", 3: "The responsibility applies to all boards; listing adds reporting expectations." },
+          why: "Directors are responsible for internal control and should review its effectiveness at least annually. The auditor considers controls only to plan its audit.",
+          rev: []
+        },
+        {
+          id: "mtq-a3-02-5", type: "match", marks: 2, diff: 2,
+          stem: "Are the following recommendations for Haldane appropriate?",
+          rows: [
+            "The audit committee should consider each year whether internal audit is needed",
+            "The committee should meet Tullis without executives present",
+            "Haldane should stop all payroll controls to save cost",
+            "The payroll duties should be split between two people"
+          ],
+          cols: ["Yes", "No"],
+          answer: [0, 0, 1, 0],
+          why: "Reviewing the need for internal audit, private meetings with the auditor and segregating payroll duties are good practice. Removing controls would raise risk.",
+          rev: []
+        }
+      ],
+      rev: []
+    }
+  ],
+  cr: []
+};
