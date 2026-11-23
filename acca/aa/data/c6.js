@@ -64,7 +64,7 @@
         { h: "Objectivity", t: "Outsiders are **not employees** and are less tied to managers, which can make them **more objective**." },
         { h: "Drawbacks: knowledge", t: "Provider staff may **lack knowledge** of the business and its culture, and **staff may change** from visit to visit, losing continuity." },
         { h: "Drawbacks: control and cost", t: "The company has **less control** over timing and staff; fees may **rise** over time, and there are **confidentiality** risks in giving data to outsiders." },
-        { h: "If it is the external auditor", t: "Buying internal audit from the **external audit firm** creates a **self-review threat**. For a **public interest entity**, the IESBA Code bars internal audit services that create one." },
+        { h: "If it is the external auditor", t: "Buying internal audit from the **external audit firm** creates a **self-review threat**. For a **public interest entity**, the current IESBA Code bars internal audit services that might create one." },
         { h: "Keep responsibility in-house", t: "Management must stay **responsible** for internal control and appoint a **competent person** to oversee the provider and act on its findings." }
       ],
       visual: {
@@ -278,7 +278,7 @@
       answer: [0, 3],
       wrong: { 1: "The auditor's report is the external auditor's.", 2: "Approving the budget is a management decision.", 4: "Setting prices is a management decision." },
       why: "Compliance reviews and tests of controls are core internal audit work. Approving budgets or setting prices would mean taking management decisions.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6a-02", o: "c6a", type: "mc", marks: 2, diff: 1,
@@ -287,7 +287,7 @@
       answer: 3,
       wrong: { 0: "Internal auditors test controls and recommend; they do not own them.", 1: "External auditors assess controls for their audit only.", 2: "Shareholders own the company but do not run its controls." },
       why: "Management, overseen by the board, is responsible for internal control. Internal audit monitors and advises, which keeps it independent of what it tests.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6a-03", o: "c6a", type: "mc", marks: 2, diff: 2,
@@ -301,7 +301,7 @@
       answer: 1,
       wrong: { 0: "Internal audit can review any area, including operations.", 2: "Fraud investigation is a common internal audit task.", 3: "Internal audit follows its own professional standards, not the ISAs." },
       why: "Being employed and paid by the organisation can weaken internal auditors' independence, especially if they report to managers whose areas they review.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6a-04", o: "c6a", type: "match", marks: 2, diff: 1,
@@ -315,7 +315,7 @@
       cols: ["Yes", "No"],
       answer: [0, 0, 1, 0],
       why: "Safeguarding assets, risk management and the reliability of information are within internal audit's scope. Dismissing staff is a management decision.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6a-05", o: "c6a", type: "mc", marks: 2, diff: 2,
@@ -324,7 +324,7 @@
       answer: 1,
       wrong: { 0: "Nothing in the facts concerns reporting lines or relationships.", 2: "Management override is about managers bypassing controls.", 3: "Self-review is about auditing one's own work." },
       why: "Two staff cannot visit 45 sites often, so coverage is limited by resources. A risk-based rotation helps make the best use of the time.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6a-06", o: "c6a", type: "mc", marks: 2, diff: 2,
@@ -333,7 +333,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: approving transactions is a management task and would compromise objectivity.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: internal audit advises, it cannot compel." },
       why: "Internal audit's role is advisory, so management may reject its advice. If auditors approved transactions they would take on management responsibilities and later review their own decisions.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6a-07", o: "c6a", type: "mc", marks: 2, diff: 3,
@@ -347,7 +347,7 @@
       answer: 3,
       wrong: { 0: "Scope is agreed with the audit committee under the charter, not set by one executive.", 1: "Secret work bypasses proper governance and the charter.", 2: "The external auditor does not take over internal audit's plan." },
       why: "A restriction on scope by management is a limit on internal audit's work and its independence. The audit committee, which oversees internal audit, must be told.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6a-08", o: "c6a", type: "mr", marks: 2, diff: 2,
@@ -362,7 +362,7 @@
       answer: [0, 2],
       wrong: { 1: "A wide charter scope is a strength, not a limit.", 3: "Reporting to the audit committee supports independence.", 4: "Unrestricted access is good practice, not a limitation." },
       why: "Budget cuts and gaps in skills limit what internal audit can cover and how well. The other features strengthen the function.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6a-09", o: "c6a", type: "mc", marks: 2, diff: 1,
@@ -371,7 +371,7 @@
       answer: 1,
       wrong: { 0: "Valuation is about the amount at which assets are recorded.", 2: "Classification is about which account an item goes in.", 3: "Depreciation is the allocation of an asset's cost." },
       why: "Safeguarding assets means protecting them from loss, theft or misuse, a core area of internal audit work.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6a-10", o: "c6a", type: "mc", marks: 2, diff: 2,
@@ -385,7 +385,7 @@
       answer: 3,
       wrong: { 0: "Recommending controls is part of the advisory role.", 1: "Testing controls is core internal audit work.", 2: "Fraud investigations are a common special assignment." },
       why: "Authorising refunds would make internal auditors part of the control they test, a management responsibility that impairs their objectivity.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6a-11", o: "c6a", type: "match", marks: 2, diff: 2,
@@ -399,7 +399,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 0, 1],
       why: "Ignored recommendations and a reporting line to audited managers limit effectiveness. A risk-based plan and private meetings with the committee are good practice.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6a-12", o: "c6a", type: "mc", marks: 2, diff: 3,
@@ -408,7 +408,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: internal audit can review operational and compliance areas.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: assurance on risk management is a key role." },
       why: "Internal audit gives assurance on risk management, control and governance. Its scope reaches beyond the financial statements into operations, compliance and value for money.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6a-13", o: "c6a", type: "mc", marks: 2, diff: 2,
@@ -417,7 +417,7 @@
       answer: 2,
       wrong: { 0: "Procurement concerns buying from suppliers.", 1: "Payroll concerns paying staff.", 3: "Inventory concerns stock." },
       why: "How the board is informed and oversees risk is a governance matter, which falls within internal audit's scope.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6a-14", o: "c6a", type: "mr", marks: 2, diff: 3,
@@ -432,7 +432,7 @@
       answer: [0, 2],
       wrong: { 1: "Operating a system internal audit later reviews creates a self-review threat.", 3: "Brief box-ticking visits give little real assurance.", 4: "The reporting line protects independence and must stay." },
       why: "Limited resources are best used by risk-based rotation. Operating payroll would be a management task and a self-review threat, so it should be declined.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6a-15", o: "c6a", type: "mc", marks: 2, diff: 1,
@@ -446,7 +446,7 @@
       answer: 1,
       wrong: { 0: "Preparing financial statements is management's duty.", 2: "Negotiating finance is a treasury management task.", 3: "Pay decisions belong to management." },
       why: "Special investigations, often into suspected fraud or theft, are carried out at the request of the board or audit committee.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // c6b: outsourcing
     {
@@ -462,7 +462,7 @@
       answer: [0, 2],
       wrong: { 1: "Outsiders usually know less about the company's culture.", 3: "The provider chooses its own staff, so control is reduced.", 4: "Provider staff often change, which is a drawback." },
       why: "An outside provider brings specialists on demand and removes the cost of building and keeping an in-house team.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6b-02", o: "c6b", type: "mr", marks: 2, diff: 1,
@@ -477,7 +477,7 @@
       answer: [0, 2],
       wrong: { 1: "Flexibility is an advantage.", 3: "Greater objectivity is an advantage.", 4: "Up-to-date practice is an advantage." },
       why: "Outsiders may lack knowledge of the business, and handing data to another firm raises confidentiality risk. The other three are benefits.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6b-03", o: "c6b", type: "mc", marks: 2, diff: 2,
@@ -486,11 +486,11 @@
       answer: 3,
       wrong: { 0: "Advocacy arises from promoting the client's position.", 1: "Intimidation arises from pressure on the auditor.", 2: "Familiarity can arise but the main threat is reviewing one's own work." },
       why: "The external audit team would rely on controls and figures the same firm reviewed as internal auditor, so it would be reviewing its own work.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6b-04", o: "c6b", type: "mc", marks: 2, diff: 3,
-      stem: "Under the IESBA Code, which of the following is correct about an audit firm giving internal audit services to a listed audit client?",
+      stem: "Under the current IESBA Code (with its 2022 rules on non-assurance services), which of the following is correct about an audit firm giving internal audit services to an audit client that is a listed company?",
       options: [
         "It may do so freely, as listed clients have audit committees",
         "It may do so if the internal audit fee is lower than the audit fee",
@@ -499,8 +499,8 @@
       ],
       answer: 2,
       wrong: { 0: "An audit committee does not remove the self-review threat.", 1: "Fee levels do not make a prohibited service acceptable.", 3: "Disclosure is not a safeguard that permits a prohibited service." },
-      why: "A listed company is a public interest entity. The Code bars a firm from providing non-assurance services, including internal audit, to such an audit client where they might create a self-review threat.",
-      rev: []
+      why: "A listed company is a public interest entity. The current Code bars a firm from providing a non-assurance service, including internal audit, to such an audit client if it might create a self-review threat; safeguards cannot make it acceptable.",
+      rev: ['solve', 'fact']
     },
     {
       id: "c6b-05", o: "c6b", type: "match", marks: 2, diff: 1,
@@ -514,7 +514,7 @@
       cols: ["Advantage", "Disadvantage"],
       answer: [0, 1, 1, 0],
       why: "Speed and specialist skills are advantages. Changing staff and rising fees are disadvantages.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6b-06", o: "c6b", type: "mc", marks: 2, diff: 2,
@@ -523,7 +523,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: management keeps responsibility for internal control.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct: outsiders are not employees tied to managers." },
       why: "Outsourcing moves the work, not the responsibility: management still owns internal control. Outsiders are not employees, which can make them more objective.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6b-07", o: "c6b", type: "mc", marks: 2, diff: 2,
@@ -537,7 +537,7 @@
       answer: 0,
       wrong: { 1: "A full team would cost far more than one review a year justifies.", 2: "Self-review gives no independent assurance.", 3: "Some monitoring is still needed to manage control risk." },
       why: "Outsourcing buys the skills for the occasional work needed without fixed staff costs, and an unrelated firm avoids a conflict with the external audit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6b-08", o: "c6b", type: "mc", marks: 2, diff: 2,
@@ -551,7 +551,7 @@
       answer: 0,
       wrong: { 1: "In-house staff are employees, so they are often less independent.", 2: "In-house staff need ongoing training.", 3: "A permanent team is paid whether or not it is busy." },
       why: "Knowledge of the business and its culture, and continuity of staff, are the main strengths of an in-house team.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6b-09", o: "c6b", type: "mr", marks: 2, diff: 3,
@@ -566,7 +566,7 @@
       answer: [0, 1],
       wrong: { 2: "Preparing the accounts adds a further self-review threat.", 3: "Full reliance deepens the self-review threat.", 4: "A savings-linked fee creates a self-interest threat." },
       why: "Separate teams reduce self-review, and management owning decisions stops the firm taking on management responsibility. For a non-public-interest client these safeguards can make the service acceptable.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6b-10", o: "c6b", type: "mc", marks: 2, diff: 1,
@@ -575,7 +575,7 @@
       answer: 1,
       wrong: { 0: "Insourcing is bringing work back in-house.", 2: "Delegating is passing tasks to one's own staff.", 3: "Subcontracting is a general term; the internal audit term is outsourcing." },
       why: "Outsourcing means engaging an external provider to carry out an activity instead of doing it with one's own staff.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6b-11", o: "c6b", type: "mc", marks: 2, diff: 2,
@@ -584,7 +584,7 @@
       answer: 2,
       wrong: { 0: "Objectivity is an advantage, not a drawback.", 1: "Confidentiality concerns data, not changing staff.", 3: "A conflict needs a competing interest, which the facts do not show." },
       why: "Changing provider staff lose knowledge between visits, so each visit starts again and work takes longer: a lack of continuity.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6b-12", o: "c6b", type: "match", marks: 2, diff: 2,
@@ -598,11 +598,11 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Specialists for one-off reviews and higher daily rates are both true. Management must still oversee the provider, and the provider, not the company, chooses its staff.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6b-13", o: "c6b", type: "mc", marks: 2, diff: 3,
-      stem: "When an audit firm gives internal audit services to a non-listed audit client, which of the following must the client do to avoid the firm assuming management responsibility?",
+      stem: "An audit firm gives internal audit services to a non-listed audit client. To avoid the firm assuming a management responsibility, the firm must be satisfied that the client does which of the following?",
       options: [
         "Let the firm decide which recommendations to implement",
         "Appoint a competent employee to be responsible for internal audit and its findings",
@@ -611,8 +611,8 @@
       ],
       answer: 1,
       wrong: { 0: "Deciding on implementation is a management responsibility.", 2: "A contingent fee creates a self-interest threat.", 3: "Setting policies is a management responsibility." },
-      why: "The Code requires the client to designate a competent person, preferably senior, who is responsible for internal audit, so that management, not the firm, makes the decisions.",
-      rev: []
+      why: "The Code requires the firm to be satisfied that the client designates a competent person, preferably in senior management, who is responsible for internal audit, so that management, not the firm, makes the decisions.",
+      rev: ['solve', 'fact']
     },
     {
       id: "c6b-14", o: "c6b", type: "mc", marks: 2, diff: 2,
@@ -626,7 +626,7 @@
       answer: 1,
       wrong: { 0: "Access to specialists is a common reason to outsource.", 2: "Avoiding the cost of a full team is a common reason.", 3: "Speed of set-up is a common reason." },
       why: "Deep knowledge of the culture is a strength of an in-house team, so wanting it argues against outsourcing.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6b-15", o: "c6b", type: "mc", marks: 2, diff: 2,
@@ -635,7 +635,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: the provider's availability affects timing.", 1: "Statement 1 is also correct: the work needs access to records.", 3: "Both statements are correct." },
       why: "The provider needs access to records to do its work, which creates confidentiality risk, and its timetable depends on its own staff availability.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // c6c: kinds of assignment
     {
@@ -649,7 +649,7 @@
       cols: ["Economy", "Efficiency", "Effectiveness"],
       answer: [0, 1, 2],
       why: "Price paid for inputs is economy; output per unit of input is efficiency; whether the target was met is effectiveness.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6c-02", o: "c6c", type: "mc", marks: 2, diff: 1,
@@ -658,7 +658,7 @@
       answer: 1,
       wrong: { 0: "Economy is about buying inputs at the lowest cost.", 2: "Effectiveness is about achieving objectives.", 3: "Equity is not one of the three Es of value for money." },
       why: "Efficiency is the relationship between inputs and outputs: the most output for the input, or the least input for the output.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6c-03", o: "c6c", type: "mc", marks: 2, diff: 2,
@@ -667,7 +667,7 @@
       answer: 3,
       wrong: { 0: "Value for money is about economy, efficiency and effectiveness.", 1: "Customer experience reviews service to customers.", 2: "Compliance reviews adherence to laws and policies; the focus here is system controls." },
       why: "Access rights, password control and backups are IT general controls, the subject of an IT audit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6c-04", o: "c6c", type: "mr", marks: 2, diff: 2,
@@ -682,7 +682,7 @@
       answer: [0, 2],
       wrong: { 1: "The opinion on the financial statements is the external auditor's.", 3: "Pay decisions are for management.", 4: "Tax returns are unrelated to the investigation." },
       why: "A fraud investigation finds out what happened, how much was lost and who was involved, and recommends controls to stop it happening again.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6c-05", o: "c6c", type: "mc", marks: 2, diff: 1,
@@ -691,7 +691,7 @@
       answer: 0,
       wrong: { 1: "Financial audits test records and financial controls.", 2: "Value for money looks at economy, efficiency and effectiveness.", 3: "IT audits look at system controls." },
       why: "Checking adherence to laws and regulations is a compliance audit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6c-06", o: "c6c", type: "mc", marks: 2, diff: 2,
@@ -705,7 +705,7 @@
       answer: 2,
       wrong: { 0: "Reperforming reconciliations belongs to a financial audit.", 1: "Password testing belongs to an IT audit.", 3: "Recalculating depreciation belongs to a financial audit." },
       why: "Customer experience reviews look at how customers are treated, for example through complaints analysis, surveys and mystery shopping.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6c-07", o: "c6c", type: "match", marks: 2, diff: 2,
@@ -719,7 +719,7 @@
       cols: ["Customer experience", "Compliance", "Financial", "IT"],
       answer: [0, 1, 2, 3],
       why: "Mystery shopping is customer experience; data protection is compliance with law; payroll recalculation is financial; software change control is IT.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6c-08", o: "c6c", type: "mc", marks: 2, diff: 2,
@@ -728,7 +728,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: it describes efficiency.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: it is the definition of economy." },
       why: "Economy is about the cost of inputs of suitable quality. More output for the same input is efficiency; effectiveness is achieving objectives.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6c-09", o: "c6c", type: "mc", marks: 2, diff: 3,
@@ -742,7 +742,7 @@
       answer: 1,
       wrong: { 0: "Missing the safe-roads target shows the work is not effective.", 2: "High output per crew-day is evidence of efficiency.", 3: "The missed target shows the work is not effective." },
       why: "Output per crew-day measures efficiency, which is high. Effectiveness asks whether objectives are met, and the target for safe roads was missed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6c-10", o: "c6c", type: "mr", marks: 2, diff: 2,
@@ -757,7 +757,7 @@
       answer: [0, 2],
       wrong: { 1: "Comparing prices is a value for money (economy) test.", 3: "Customer surveys belong to a customer experience review.", 4: "Cash counts belong to a financial audit." },
       why: "Removing leavers' access and controlling program changes are IT general controls, so testing them is IT audit work.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6c-11", o: "c6c", type: "mc", marks: 2, diff: 2,
@@ -771,7 +771,7 @@
       answer: 1,
       wrong: { 0: "Prevention and detection of fraud are management's and those charged with governance's responsibility.", 2: "No audit can guarantee to find every fraud.", 3: "Internal audit often carries out fraud investigations." },
       why: "Management and those charged with governance are responsible for preventing and detecting fraud. Internal audit helps by assessing fraud risk, testing controls and investigating.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6c-12", o: "c6c", type: "mc", marks: 2, diff: 1,
@@ -780,7 +780,7 @@
       answer: 3,
       wrong: { 0: "Customer experience looks at service, not ledger accuracy.", 1: "Compliance looks at laws and policies.", 2: "IT looks at system controls." },
       why: "Detailed testing of financial records and balances is a financial audit assignment.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6c-13", o: "c6c", type: "match", marks: 2, diff: 3,
@@ -794,7 +794,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 0, 1],
       why: "Cost per book and rent per square metre measure the cost of inputs: economy. Issues per staff member is efficiency; member ratings test effectiveness.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6c-14", o: "c6c", type: "mc", marks: 2, diff: 2,
@@ -808,7 +808,7 @@
       answer: 3,
       wrong: { 0: "Evidence gathering is central to an investigation.", 1: "Finding how controls failed is needed to recommend fixes.", 2: "Quantifying the loss is a key aim." },
       why: "Disciplinary decisions belong to management. Internal audit investigates, quantifies and recommends.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6c-15", o: "c6c", type: "mc", marks: 2, diff: 3,
@@ -817,7 +817,7 @@
       answer: 1,
       wrong: { 0: "A financial audit tests records and balances.", 2: "Compliance checks rules are followed, not satisfaction.", 3: "There is no suspicion of fraud." },
       why: "Query resolution times and customer satisfaction are the measures a customer experience review examines.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // c6d: operational audits
     {
@@ -832,7 +832,7 @@
       answer: 2,
       wrong: { 0: "That is the external auditor's role.", 1: "Preparing accounts is a management task.", 3: "Tax agreement is a tax function task." },
       why: "Operational audits review how a function or process works, aiming to improve its efficiency, effectiveness and control.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6d-02", o: "c6d", type: "mr", marks: 2, diff: 2,
@@ -847,7 +847,7 @@
       answer: [0, 2],
       wrong: { 1: "Depreciation is a financial audit matter, not procurement.", 3: "Campaign results belong to a marketing audit.", 4: "Holiday records belong to an HR review." },
       why: "A procurement audit checks how suppliers are chosen and whether prices are competitive: tendering and price comparison test both.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6d-03", o: "c6d", type: "match", marks: 2, diff: 1,
@@ -861,7 +861,7 @@
       cols: ["Treasury", "Human resources", "Procurement", "Marketing"],
       answer: [0, 1, 2, 3],
       why: "Borrowing limits are treasury; recruitment is HR; approved suppliers is procurement; campaign targets are marketing.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6d-04", o: "c6d", type: "mc", marks: 2, diff: 2,
@@ -875,7 +875,7 @@
       answer: 1,
       wrong: { 0: "One person dealing and settling is a lack of segregation.", 2: "Self-approval after the event is no control.", 3: "Missing limits is a deficiency." },
       why: "Segregating dealing from confirming, settling and recording stops one person committing the company to deals and hiding them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6d-05", o: "c6d", type: "mc", marks: 2, diff: 2,
@@ -884,7 +884,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: they also cover effectiveness, risk and policy compliance.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: policy compliance is a key focus." },
       why: "Operational audits check that policies are suitable and followed and that operations are efficient and effective, not only that costs are low.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6d-06", o: "c6d", type: "mc", marks: 2, diff: 3,
@@ -898,7 +898,7 @@
       answer: 2,
       wrong: { 0: "The cost can still be recorded correctly; the issue is value.", 1: "Nothing suggests an employment law issue.", 3: "Nothing suggests a tax effect." },
       why: "Without targets or measures, management cannot judge whether the campaign was effective or worth repeating: a value and effectiveness issue for the marketing function.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6d-07", o: "c6d", type: "mr", marks: 2, diff: 2,
@@ -913,7 +913,7 @@
       answer: [0, 2],
       wrong: { 1: "Bank reconciliations are a finance matter.", 3: "Supplier payments belong to purchases or treasury.", 4: "Complaints belong to a customer experience review." },
       why: "Leaving procedures and appraisals are HR processes, so weaknesses in them are HR operational audit findings.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6d-08", o: "c6d", type: "mc", marks: 2, diff: 1,
@@ -922,7 +922,7 @@
       answer: 0,
       wrong: { 1: "Budgeting is setting plans in money terms.", 2: "Forecasting predicts future results.", 3: "Reconciling agrees two sets of records." },
       why: "Benchmarking compares performance with others or with best practice, a common step in operational audits.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6d-09", o: "c6d", type: "mc", marks: 2, diff: 2,
@@ -936,21 +936,21 @@
       answer: 1,
       wrong: { 0: "Recommendations come after testing.", 2: "Testing follows understanding the objectives and the process.", 3: "The action plan comes at the end." },
       why: "Internal audit must first know what the function is meant to achieve before it can map the process, test controls and judge performance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6d-10", o: "c6d", type: "match", marks: 2, diff: 2,
       stem: "Is each of the following a valid aim of an operational audit of the purchasing department?",
       rows: [
         "Find out whether better prices could be obtained",
-        "Check that purchase orders are authorised within limits",
+        "Check that buyers follow the department's policy on authorisation limits for orders",
         "Express a true and fair opinion on payables",
         "Assess whether goods meet the required quality"
       ],
       cols: ["Yes", "No"],
       answer: [0, 0, 1, 0],
-      why: "Prices, authorisation and quality are operational aims for purchasing. A true and fair opinion is the external auditor's aim.",
-      rev: []
+      why: "Prices, whether the department's own policies are followed, and quality are operational aims for purchasing. A true and fair opinion is the external auditor's aim.",
+      rev: ['solve', 'fact']
     },
     {
       id: "c6d-11", o: "c6d", type: "mc", marks: 2, diff: 3,
@@ -964,7 +964,7 @@
       answer: 2,
       wrong: { 0: "A promise is not a control.", 1: "Cancelling every contract is disproportionate and impractical.", 3: "Moving the buyer does not fix the process for the next buyer." },
       why: "Declarations of interest bring conflicts to light and independent approval of tenders stops one person awarding large contracts alone: it fixes the cause.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6d-12", o: "c6d", type: "mc", marks: 2, diff: 2,
@@ -978,7 +978,7 @@
       answer: 0,
       wrong: { 1: "Closing balances are the focus of financial audits.", 2: "The annual report format is a reporting matter.", 3: "Voting rights are a company law matter." },
       why: "Operational audits examine how processes and functions operate and are controlled, looking for improvements.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6d-13", o: "c6d", type: "mc", marks: 2, diff: 2,
@@ -987,7 +987,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: management acts on findings; internal audit recommends.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: output per hour is an efficiency measure." },
       why: "Output per hour compared with other sites measures efficiency. Running the warehouse would be a management responsibility.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6d-14", o: "c6d", type: "mr", marks: 2, diff: 3,
@@ -1002,7 +1002,7 @@
       answer: [1, 3],
       wrong: { 0: "An approved list is a good control.", 2: "Regular forecasting and review is good practice.", 4: "Confirmations to an independent clerk are a good control." },
       why: "One person doing every step of a deal lacks segregation, and no approval for large borrowing leaves the company exposed to unauthorised commitments.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6d-15", o: "c6d", type: "mc", marks: 2, diff: 1,
@@ -1011,7 +1011,7 @@
       answer: 0,
       wrong: { 1: "The external fee is a matter for the audit committee and shareholders.", 2: "Dividends received by shareholders are outside the company.", 3: "The statutory opinion is the external auditor's." },
       why: "Marketing is a business function whose operations, controls and effectiveness internal audit can review in an operational audit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // c6e: reports and recommendations
     {
@@ -1025,7 +1025,7 @@
       cols: ["Terms of reference", "Executive summary", "Appendices"],
       answer: [0, 1, 2],
       why: "Terms of reference set the objectives and scope, the executive summary gives the main points, and appendices hold the detail.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6e-02", o: "c6e", type: "mc", marks: 2, diff: 1,
@@ -1039,7 +1039,7 @@
       answer: 1,
       wrong: { 0: "Shareholders receive the external auditor's report.", 2: "Customers do not receive internal audit reports.", 3: "Internal audit reports are private to the organisation." },
       why: "Internal audit reports to the management of the area reviewed and to those charged with governance, usually through the audit committee.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6e-03", o: "c6e", type: "mc", marks: 2, diff: 2,
@@ -1053,7 +1053,7 @@
       answer: 3,
       wrong: { 0: "Too vague: it does not say what to do or who does it.", 1: "Probably impractical and more than the problem needs.", 2: "Asking for care is not a control." },
       why: "A good recommendation is specific and practical: it says exactly what to do and who is responsible, and it addresses the risk of theft.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6e-04", o: "c6e", type: "mr", marks: 2, diff: 2,
@@ -1068,7 +1068,7 @@
       answer: [0, 2],
       wrong: { 1: "General advice is hard to act on; recommendations should fit the facts.", 3: "Recommendations belong in the body and action plan.", 4: "Linking to the implication explains why action is needed." },
       why: "Useful recommendations are specific, owned, dated and cost-effective, so management can act on them and the benefit outweighs the cost.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6e-05", o: "c6e", type: "mc", marks: 2, diff: 2,
@@ -1077,7 +1077,7 @@
       answer: 0,
       wrong: { 1: "The auditor's name is not the link between deficiency and recommendation.", 2: "The cost centre may be relevant but is not the standard element.", 3: "An account code is a detail, not a key element." },
       why: "Each finding explains the deficiency, what it could lead to (its implication), and what should be done about it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6e-06", o: "c6e", type: "mc", marks: 2, diff: 2,
@@ -1086,7 +1086,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: management's responses and an action plan are usually included.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: the summary serves busy readers." },
       why: "The executive summary gives senior readers the key points. Including management's responses and an action plan records what was agreed so internal audit can follow up.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6e-07", o: "c6e", type: "mc", marks: 2, diff: 2,
@@ -1100,7 +1100,7 @@
       answer: 1,
       wrong: { 0: "Supplier details do not affect sales cut-off.", 2: "Supplier bank details do not affect inventory value.", 3: "Overtime is a payroll matter." },
       why: "If anyone can change supplier bank details unchecked, a clerk or fraudster can redirect genuine payments to their own account.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6e-08", o: "c6e", type: "mc", marks: 2, diff: 3,
@@ -1114,7 +1114,7 @@
       answer: 2,
       wrong: { 0: "A reminder does not prevent fraudulent changes.", 1: "A yearly review by outsiders comes too late and is not the company's control.", 3: "Stopping bank transfers is impractical." },
       why: "Restricting changes to a supervisor and confirming them independently with the supplier prevents unauthorised changes, the cause of the risk.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6e-09", o: "c6e", type: "match", marks: 2, diff: 2,
@@ -1128,7 +1128,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Named owners and appendices for detail are good practice. Internal audit reports are private, and the summary gives key points only.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6e-10", o: "c6e", type: "mc", marks: 2, diff: 1,
@@ -1142,7 +1142,7 @@
       answer: 0,
       wrong: { 1: "The team list is not the action plan.", 2: "The external opinion is not part of internal audit reports.", 3: "Company history is not needed." },
       why: "The action plan turns recommendations into commitments: what will be done, by whom and by when, which internal audit follows up.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6e-11", o: "c6e", type: "mr", marks: 2, diff: 3,
@@ -1157,7 +1157,7 @@
       answer: [0, 4],
       wrong: { 1: "Stopping overtime is disproportionate and may be unlawful or unworkable.", 2: "A reminder is not a control.", 3: "Self-approval is no control at all." },
       why: "Prior approval prevents unauthorised overtime, and a manager's review of departmental reports detects unusual amounts.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6e-12", o: "c6e", type: "mc", marks: 2, diff: 2,
@@ -1171,7 +1171,7 @@
       answer: 2,
       wrong: { 0: "The overall conclusion belongs in the summary.", 1: "The main recommendations belong in the summary.", 3: "The key deficiencies belong in the summary." },
       why: "Full sample listings are detail for the appendices; the executive summary gives busy readers only the key points.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6e-13", o: "c6e", type: "mc", marks: 2, diff: 3,
@@ -1185,7 +1185,7 @@
       answer: 1,
       wrong: { 0: "True but vague: it does not say why or what it costs the company.", 2: "This is a suggestion, not an implication.", 3: "This is a recommendation, not an implication." },
       why: "A good implication explains the specific consequence: unapproved adjustments let theft be concealed, so losses go undetected.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6e-14", o: "c6e", type: "mc", marks: 2, diff: 2,
@@ -1194,7 +1194,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: fixing the cause prevents recurrence.", 1: "Statement 1 is also correct: follow-up is good practice.", 3: "Both statements are correct." },
       why: "Follow-up tells the audit committee whether risks remain open, and tackling the cause stops the same problem returning.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6e-15", o: "c6e", type: "mc", marks: 2, diff: 1,
@@ -1203,7 +1203,7 @@
       answer: 3,
       wrong: { 0: "Terms of reference state objectives and scope.", 1: "The summary gives only the key points.", 2: "Appendices hold supporting data, not the main findings." },
       why: "The body of the report sets out each finding in full: the deficiency, its implication and the recommendation.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -1224,7 +1224,7 @@
           answer: [0, 2],
           wrong: { 1: "Outsiders usually know less about the culture.", 3: "The provider controls its own staffing and timing.", 4: "Provider staff often change between visits." },
           why: "A provider can supply specialists for one-off work and saves the cost of building a team. Culture, timing and continuity are where in-house teams are stronger.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c6-01-2", type: "mc", marks: 2, diff: 2,
@@ -1238,7 +1238,7 @@
           answer: 2,
           wrong: { 0: "Nothing suggests a lack of skills.", 1: "For a non-public-interest client, the service may be given with safeguards.", 3: "Fee level is not the independence issue." },
           why: "As external auditor, Pykeward would later rely on controls and figures it reviewed as internal auditor. For a private client this is allowed only with safeguards, such as separate teams.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c6-01-3", type: "match", marks: 2, diff: 2,
@@ -1251,7 +1251,7 @@
           cols: ["Value for money", "Compliance", "Fraud investigation"],
           answer: [0, 1, 2],
           why: "A contract's cost, efficiency and results are value for money; following internal policy is compliance; a suspected theft calls for a fraud investigation.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c6-01-4", type: "mc", marks: 2, diff: 2,
@@ -1265,7 +1265,7 @@
           answer: 1,
           wrong: { 0: "Understanding controls does not make operating them appropriate.", 2: "A fee does not remove the threat.", 3: "Internal audit can review refunds; it should not approve them." },
           why: "Approving refunds would make the auditors part of a control they are about to review for compliance, a management responsibility and a self-review threat.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c6-01-5", type: "mc", marks: 2, diff: 3,
@@ -1279,10 +1279,10 @@
           answer: 3,
           wrong: { 0: "Too vague to act on.", 1: "Relying on staff reports does not prevent theft.", 2: "Disproportionate: it ends a line of business instead of fixing the control." },
           why: "Specific physical security and regular counts against records prevent theft and detect losses quickly; the recommendation is practical and names who is responsible.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };

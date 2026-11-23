@@ -174,7 +174,7 @@
       cols: ["Occurrence", "Cut-off", "Rights and obligations"],
       answer: [0, 1, 2],
       why: "Occurrence is about whether transactions happened; cut-off is about the period; rights and obligations is about ownership of assets and the entity's own liabilities.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1a-02", o: "d1a", type: "mc", marks: 2, diff: 1,
@@ -183,7 +183,7 @@
       answer: 1,
       wrong: { 0: "Completeness would need testing from the floor to the register.", 2: "Seeing a machine does not show who owns it.", 3: "Classification is about which account an item is in." },
       why: "Starting from the register and finding the asset tests whether recorded assets exist: the existence assertion.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1a-03", o: "d1a", type: "mc", marks: 2, diff: 2,
@@ -192,7 +192,7 @@
       answer: 2,
       wrong: { 0: "Existence is tested from the register to the asset.", 1: "Finding the asset in the register does not test its value.", 3: "Occurrence relates to transactions, not year-end assets." },
       why: "Starting from the physical asset and tracing it into the records checks that everything that exists is recorded: completeness.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1a-04", o: "d1a", type: "mc", marks: 2, diff: 1,
@@ -201,7 +201,7 @@
       answer: 3,
       wrong: { 0: "Cut-off concerns the period in which transactions are recorded.", 1: "Completeness would need a test from the source into the records.", 2: "Classification concerns the account used." },
       why: "Title deeds show who legally owns the property, so they address the rights and obligations assertion.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1a-05", o: "d1a", type: "mr", marks: 2, diff: 2,
@@ -210,7 +210,7 @@
       answer: [0, 3],
       wrong: { 1: "Occurrence is an assertion about transactions and events.", 2: "Cut-off is an assertion about transactions and events.", 4: "Authorisation is a control objective, not a financial statement assertion." },
       why: "Balance assertions are existence, rights and obligations, completeness, accuracy valuation and allocation, classification and presentation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1a-06", o: "d1a", type: "mc", marks: 2, diff: 2,
@@ -219,7 +219,7 @@
       answer: 1,
       wrong: { 0: "The purchase did happen, so occurrence holds.", 2: "Nothing suggests the wrong period.", 3: "Existence is a balance assertion, and the furniture exists." },
       why: "The transaction is real and in the right period but recorded in the wrong account: a failure of the classification assertion.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1a-07", o: "d1a", type: "mc", marks: 2, diff: 2,
@@ -228,7 +228,7 @@
       answer: 0,
       wrong: { 1: "Occurrence is tested from the ledger back to despatch notes.", 2: "Existence of receivables is usually tested by confirmation or after-date cash.", 3: "Rights are not tested by tracing despatch notes." },
       why: "Starting from evidence that goods went out and tracing into the ledger checks that every sale made was recorded: completeness.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1a-08", o: "d1a", type: "match", marks: 2, diff: 2,
@@ -242,7 +242,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 0, 1],
       why: "After-date payments and supplier statements reveal liabilities that were left out: completeness. Ledger to despatch notes tests occurrence, and register to asset tests existence.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1a-09", o: "d1a", type: "mc", marks: 2, diff: 3,
@@ -251,7 +251,7 @@
       answer: 2,
       wrong: { 0: "Post year-end prices do not show whether items exist.", 1: "The test does not search for unrecorded items.", 3: "Selling prices say nothing about ownership." },
       why: "Inventory is valued at the lower of cost and net realisable value. Comparing cost with later selling prices tests whether it is at an appropriate amount.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1a-10", o: "d1a", type: "mc", marks: 2, diff: 2,
@@ -260,7 +260,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: tracing from the source finds omissions.", 1: "Statement 1 is also correct: vouching from records finds items that should not be there.", 3: "Both statements describe directional testing correctly." },
       why: "Vouching from records to evidence tests for overstatement (occurrence, existence); tracing from source to records tests for understatement (completeness).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1a-11", o: "d1a", type: "mc", marks: 2, diff: 1,
@@ -269,7 +269,7 @@
       answer: 0,
       wrong: { 1: "Occurrence is whether the transaction happened.", 2: "Classification is whether it is in the right account.", 3: "Presentation is about grouping, description and disclosure." },
       why: "Accuracy is the assertion that amounts and other data for recorded transactions have been recorded appropriately.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1a-12", o: "d1a", type: "mc", marks: 2, diff: 3,
@@ -278,7 +278,7 @@
       answer: 2,
       wrong: { 0: "The goods are physically in Orvinth's warehouse, so they exist.", 1: "No movement of goods across the year end is described.", 3: "Too much is included, not too little." },
       why: "Inventory should include only goods the entity owns or controls. Consignment goods still belong to the supplier, so including them breaks the rights and obligations assertion.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1a-13", o: "d1a", type: "mc", marks: 2, diff: 2,
@@ -287,7 +287,7 @@
       answer: 3,
       wrong: { 0: "The loan exists.", 1: "The loan has been recorded.", 2: "The loan is the company's own obligation." },
       why: "A loan due within a year should be classified as current. Recording it with non-current loans is a classification failure; the unclear note also raises a presentation issue.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1a-14", o: "d1a", type: "mc", marks: 2, diff: 2,
@@ -296,16 +296,16 @@
       answer: 2,
       wrong: { 0: "Occurrence is a transactions assertion.", 1: "Cut-off is a transactions assertion.", 3: "Accuracy is a transactions assertion." },
       why: "Existence is an assertion about account balances at the period end. The matching transactions assertion is occurrence.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1a-15", o: "d1a", type: "mc", marks: 2, diff: 3,
-      stem: "Quenby Mills Co recorded $45,000 of goods received on 2 January as a December purchase and liability. Its year end is 31 December. Which assertion for purchases is affected?",
+      stem: "Quenby Mills Co ordered $45,000 of goods in December, but they were delivered and invoiced on 2 January. It recorded them as a December purchase and liability. Its year end is 31 December. Which assertion for purchases is affected?",
       options: ["Cut-off", "Completeness", "Classification", "Rights and obligations"],
       answer: 0,
       wrong: { 1: "The purchase is not missing; it is in the wrong period.", 2: "It is in the right account, purchases.", 3: "The liability will be the company's obligation in January." },
-      why: "A January delivery recorded in December puts the transaction in the wrong period, overstating the year's purchases and payables: cut-off.",
-      rev: []
+      why: "The purchase is real, but it took place in January. Recording it in December puts it in the wrong period, overstating the year's purchases and payables: cut-off.",
+      rev: ['solve', 'fact']
     },
     // d1b: procedures
     {
@@ -320,7 +320,7 @@
       cols: ["Recalculation", "Observation", "External confirmation", "Enquiry"],
       answer: [0, 1, 2, 3],
       why: "Recomputing figures is recalculation; watching a process is observation; a third party's direct written reply is external confirmation; asking people is enquiry.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1b-02", o: "d1b", type: "mc", marks: 2, diff: 1,
@@ -329,7 +329,7 @@
       answer: 2,
       wrong: { 0: "Recalculation checks the arithmetic of a document, not the whole procedure.", 1: "Inspection examines documents or assets.", 3: "Observation watches others perform a process." },
       why: "Reperformance is the auditor's independent execution of a procedure or control the entity performed, such as a bank reconciliation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1b-03", o: "d1b", type: "mc", marks: 2, diff: 2,
@@ -343,7 +343,7 @@
       answer: 1,
       wrong: { 0: "Observation does show how a process was performed while watched.", 2: "It can be used for any process, such as cash handling.", 3: "Seeing for oneself is generally more reliable than being told." },
       why: "Observation shows what happened while the auditor watched; staff may behave differently when observed, and it says nothing about other times.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1b-04", o: "d1b", type: "mr", marks: 2, diff: 1,
@@ -358,7 +358,7 @@
       answer: [0, 2],
       wrong: { 1: "Watching a process is observation.", 3: "Asking is enquiry.", 4: "Comparing ratios is an analytical procedure." },
       why: "Inspection covers examining records and documents, such as a lease, and physically examining tangible assets, such as vehicles.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1b-05", o: "d1b", type: "mc", marks: 2, diff: 2,
@@ -367,7 +367,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: management is not a third party.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: enquiry must be corroborated." },
       why: "Enquiry is used throughout the audit but must be backed by other procedures. An external confirmation comes from a third party outside the entity, not from management.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1b-06", o: "d1b", type: "mc", marks: 2, diff: 1,
@@ -376,7 +376,7 @@
       answer: 3,
       wrong: { 0: "No third party is involved.", 1: "Reperformance redoes a procedure or control.", 2: "Inspection examines documents or assets." },
       why: "Analytical procedures evaluate financial information through plausible relationships between financial and non-financial data, such as staff numbers and pay rates.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1b-07", o: "d1b", type: "mc", marks: 2, diff: 2,
@@ -385,7 +385,7 @@
       answer: 2,
       wrong: { 0: "Enquiry seeks information but is not a direct written third-party reply.", 1: "Inspection examines documents already held.", 3: "Recalculation checks arithmetic." },
       why: "A receivables circularisation asks third parties to reply in writing directly to the auditor: external confirmation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1b-08", o: "d1b", type: "match", marks: 2, diff: 2,
@@ -399,7 +399,7 @@
       cols: ["Yes", "No"],
       answer: [0, 0, 1, 1],
       why: "Casting a listing and recomputing interest check mathematical accuracy: recalculation. Watching is observation and asking is enquiry.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1b-09", o: "d1b", type: "mc", marks: 2, diff: 2,
@@ -413,7 +413,7 @@
       answer: 3,
       wrong: { 0: "That is recalculation.", 1: "That is observation.", 2: "That is enquiry." },
       why: "Reperformance means the auditor carries out the procedure or control again, independently, such as reperforming a credit check on a sample of orders.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1b-10", o: "d1b", type: "mc", marks: 2, diff: 3,
@@ -427,7 +427,7 @@
       answer: 0,
       wrong: { 1: "Counting items is inspection, and counting does not test valuation.", 2: "Sheets to shelves tests existence; shelves to sheets would test completeness.", 3: "Test-counting is not asking anyone." },
       why: "Physically examining items is inspection of tangible assets. Starting from the count sheets and finding the items tests that recorded inventory exists.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1b-11", o: "d1b", type: "mr", marks: 2, diff: 2,
@@ -442,7 +442,7 @@
       answer: [0, 2],
       wrong: { 1: "Recalculation uses the client's own figures.", 3: "Reperformance uses the client's own records.", 4: "Observation watches the client's staff." },
       why: "Banks and solicitors are third parties; their direct replies to the auditor are external confirmations.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1b-12", o: "d1b", type: "mc", marks: 2, diff: 1,
@@ -456,7 +456,7 @@
       answer: 0,
       wrong: { 1: "Reading minutes is inspection of a document.", 2: "Recomputing payroll is recalculation.", 3: "Counting cash is inspection of an asset." },
       why: "Enquiry is seeking information from knowledgeable people, such as asking the credit controller about doubtful debts.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1b-13", o: "d1b", type: "mc", marks: 2, diff: 3,
@@ -465,7 +465,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: inspecting the vehicle shows existence, not ownership.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct: substantive analytical procedures are a recognised test." },
       why: "Seeing an asset proves it exists; ownership needs documents such as registration or purchase invoices. Analytical procedures are used at planning, as substantive tests and at the end of the audit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1b-14", o: "d1b", type: "mc", marks: 2, diff: 2,
@@ -474,11 +474,11 @@
       answer: 1,
       wrong: { 0: "Observation watches a process.", 2: "Confirmation asks third parties, not the arithmetic.", 3: "Asking does not check the arithmetic." },
       why: "Recalculation, such as casting the schedule and recomputing each accrual, checks mathematical accuracy.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1b-15", o: "d1b", type: "mc", marks: 2, diff: 2,
-      stem: "Which of the following procedures is LEAST likely to give evidence on its own?",
+      stem: "Which of the following procedures is LEAST likely to give sufficient appropriate evidence on its own?",
       options: [
         "A bank confirmation letter",
         "Inspecting a signed contract",
@@ -488,7 +488,7 @@
       answer: 3,
       wrong: { 0: "A bank letter is strong, external, written evidence.", 1: "A signed contract is documentary evidence.", 2: "Recalculation is evidence the auditor generates directly." },
       why: "Enquiry of management alone is not sufficient evidence: the answer must be corroborated, for example by inspecting legal correspondence and board minutes.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // d1c: sufficient and appropriate evidence
     {
@@ -498,7 +498,7 @@
       cols: ["Quantity of evidence", "Quality of evidence"],
       answer: [0, 1],
       why: "Sufficiency is the quantity of evidence; appropriateness is its quality, meaning its relevance and reliability.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1c-02", o: "d1c", type: "mc", marks: 2, diff: 1,
@@ -512,7 +512,7 @@
       answer: 3,
       wrong: { 0: "A copy held by the client is less reliable than an original sent directly.", 1: "Oral internal evidence is the weakest form.", 2: "An internal printout depends on the client's controls." },
       why: "Written evidence from an independent third party, sent directly to the auditor, is the most reliable: external, documentary, original and obtained directly.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1c-03", o: "d1c", type: "mr", marks: 2, diff: 2,
@@ -527,7 +527,7 @@
       answer: [0, 2],
       wrong: { 1: "Effective controls reduce the substantive evidence needed.", 3: "High-quality evidence reduces the quantity needed.", 4: "A small, simple balance needs less evidence." },
       why: "Higher risk and lower materiality both mean smaller errors matter or are more likely, so more evidence is needed to reduce audit risk.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1c-04", o: "d1c", type: "mc", marks: 2, diff: 2,
@@ -536,7 +536,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: quantity does not compensate for poor quality.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct: good controls make internal records more trustworthy." },
       why: "More of a poor kind of evidence is still poor. Internal evidence is more reliable where the controls over its preparation and keeping are effective.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1c-05", o: "d1c", type: "mc", marks: 2, diff: 2,
@@ -550,7 +550,7 @@
       answer: 2,
       wrong: { 0: "A customer confirming a balance supports existence.", 1: "Confirming the debt is owed to the entity supports rights.", 3: "Agreeing the amount supports accuracy." },
       why: "A customer may agree it owes the amount but still be unable to pay. Recoverability needs other evidence, such as cash received after the year end.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1c-06", o: "d1c", type: "mc", marks: 2, diff: 1,
@@ -559,7 +559,7 @@
       answer: 1,
       wrong: { 0: "Sufficiency is about quantity.", 2: "Reliability is about how far evidence can be trusted.", 3: "Materiality is about the size or nature of misstatements." },
       why: "Relevance is about whether evidence addresses the purpose of the test: the right assertion and the right direction.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1c-07", o: "d1c", type: "match", marks: 2, diff: 2,
@@ -573,7 +573,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 0, 1],
       why: "Originals beat copies and the auditor's own work beats the client's. Oral internal assurance and client schedules are weaker than written external evidence.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1c-08", o: "d1c", type: "mc", marks: 2, diff: 3,
@@ -587,7 +587,7 @@
       answer: 1,
       wrong: { 0: "Ledger to invoices tests existence, not completeness.", 2: "A client listing does not show what was left out.", 3: "A written representation cannot replace other evidence that is available." },
       why: "Supplier statements come from outside and show what suppliers say is owed, including items missing from the ledger, so they test completeness.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1c-09", o: "d1c", type: "mc", marks: 2, diff: 2,
@@ -601,7 +601,7 @@
       answer: 2,
       wrong: { 0: "Cost does not affect reliability.", 1: "No evidence is certain; audit gives reasonable assurance.", 3: "Each piece of evidence covers particular assertions only." },
       why: "Evidence that passes through other people can be changed, mistaken or biased. Evidence the auditor gathers personally avoids that step.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1c-10", o: "d1c", type: "mr", marks: 2, diff: 2,
@@ -616,7 +616,7 @@
       answer: [0, 2],
       wrong: { 1: "Written evidence is more reliable than oral.", 3: "Evidence prepared by those being tested is less reliable.", 4: "Direct evidence is more reliable than inference." },
       why: "Independent external sources and original documents are both generally more reliable forms of evidence.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1c-11", o: "d1c", type: "mc", marks: 2, diff: 3,
@@ -630,7 +630,7 @@
       answer: 3,
       wrong: { 0: "Oral internal evidence is weaker than bank statements and conflicts with them.", 1: "Post year-end evidence is relevant to recoverability.", 2: "It is too early to modify the opinion before investigating." },
       why: "When evidence from different sources conflicts, the auditor must resolve it with more procedures, such as confirming with the customer, before reaching a conclusion.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1c-12", o: "d1c", type: "mc", marks: 2, diff: 2,
@@ -644,7 +644,7 @@
       answer: 1,
       wrong: { 0: "Aggressive accounting raises risk and the evidence needed.", 2: "Being close to materiality means less room for error.", 3: "Complex estimates raise risk." },
       why: "Evidence that controls work lowers the assessed risk of material misstatement, so less substantive evidence is needed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1c-13", o: "d1c", type: "mc", marks: 2, diff: 3,
@@ -653,7 +653,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: existence and completeness are tested in opposite directions.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct: corroboration strengthens evidence." },
       why: "Evidence must be relevant to the assertion; existence tests do not find unrecorded items. Agreement between independent sources raises assurance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1c-14", o: "d1c", type: "match", marks: 2, diff: 2,
@@ -667,7 +667,7 @@
       cols: ["Sufficiency", "Appropriateness"],
       answer: [0, 1, 1, 0],
       why: "Sample size and months checked concern how much evidence there is. Source and relevance to the assertion concern its quality.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1c-15", o: "d1c", type: "mc", marks: 2, diff: 2,
@@ -681,7 +681,7 @@
       answer: 1,
       wrong: { 0: "A direct third-party confirmation is the strongest evidence.", 2: "Bank statements originate from the bank, an external source.", 3: "Viewing the bank's own records directly is strong evidence." },
       why: "The reconciliation is prepared internally by the client and depends on its controls, so it is weaker than evidence that comes from the bank.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -699,7 +699,7 @@
           cols: ["Existence", "Completeness"],
           answer: [0, 1],
           why: "Starting from the records and finding the item tests existence; starting from the physical item and finding it in the records tests completeness.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d1-01-2", type: "mc", marks: 2, diff: 1,
@@ -708,7 +708,7 @@
           answer: 1,
           wrong: { 0: "Occurrence asks whether recorded sales happened at all.", 2: "Classification asks about the account, not the period.", 3: "Rights and obligations is a balance assertion about ownership." },
           why: "Checking that sales are recorded in the period in which goods left the warehouse tests cut-off.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d1-01-3", type: "mc", marks: 2, diff: 2,
@@ -717,7 +717,7 @@
           answer: 3,
           wrong: { 0: "Enquiry is not a direct written reply from a third party.", 1: "Inspection examines documents the client holds.", 2: "Reperformance redoes a procedure the entity performed." },
           why: "A direct written reply to the auditor from a third party is an external confirmation.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d1-01-4", type: "mr", marks: 2, diff: 2,
@@ -732,7 +732,7 @@
           answer: [0, 2],
           wrong: { 1: "A customer can confirm a debt it cannot pay.", 3: "Direct third-party replies are more reliable than client listings.", 4: "Later receipts are evidence about year-end recoverability." },
           why: "Confirmations support existence and rights; recoverability is better shown by cash received after the year end.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d1-01-5", type: "mc", marks: 2, diff: 3,
@@ -746,10 +746,10 @@
           answer: 0,
           wrong: { 1: "Management is a normal source of enquiry.", 2: "Inventory must be at the lower of cost and net realisable value.", 3: "Post year-end prices are good evidence of net realisable value." },
           why: "Enquiry of management is internal and oral, so it needs corroboration; comparing cost with later selling prices tests valuation directly.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };
