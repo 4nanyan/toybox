@@ -541,6 +541,16 @@
           ['e3', 'E3', 4, 'Capital maintenance and dividends'], ['f1', 'F1', 7, 'Company directors'], ['f2', 'F2', 3, 'Other company officers'], ['f3', 'F3', 4, 'Company meetings and resolutions'],
           ['g1', 'G1', 7, 'Insolvency and administration'], ['h1', 'H1', 8, 'Fraudulent and criminal behaviour']
         ];
+  // ACCA FR, the same way (acca/fr/data/outcomes.js)
+  const ACCA_FR_PARTS = [
+          ['a1', 'A1',5, 'The Conceptual Framework and useful information'], ['a2', 'A2',4, 'Recognition and measurement'], ['a3', 'A3',5, 'The regulatory framework'], ['a4', 'A4',7, 'Groups and consolidation: the principles'],
+          ['b1', 'B1',5, 'Property, plant and equipment'], ['b2', 'B2',3, 'Intangible assets'], ['b3', 'B3',4, 'Impairment of assets'], ['b4', 'B4',2, 'Inventories and agriculture'],
+          ['b5', 'B5',6, 'Financial instruments'], ['b6', 'B6',3, 'Leases'], ['b7', 'B7',6, 'Provisions and events after the reporting period'], ['b8', 'B8',3, 'Taxation'],
+          ['b9', 'B9',6, 'Reporting performance'], ['b10', 'B10',6, 'Revenue'], ['b11', 'B11',1, 'Government grants'], ['b12', 'B12',2, 'Foreign currency transactions'],
+          ['c1', 'C1',4, 'Limits of financial statements'], ['c2', 'C2',5, 'Ratios and interpretation'], ['c3', 'C3',4, 'Limits of interpretation'], ['c4', 'C4',1, 'Not-for-profit and public sector entities'],
+          ['d1', 'D1',4, 'Single entity financial statements'], ['d2', 'D2',8, 'Consolidated financial statements']
+        ];
+  const ACCA_FR_LIVE = [];
   const ACCA_LW_LIVE = ['a1', 'a2', 'a3', 'b1', 'b2', 'c1', 'd1', 'd2', 'd3', 'd4', 'e1', 'e2', 'e3', 'f1', 'f2', 'f3', 'g1', 'h1'];
   const COURSES = [
     {
@@ -927,6 +937,13 @@
             href: `acca/lw/study/?set=${id}`, soon: !ACCA_LW_LIVE.includes(id), title: { en: `${code} · ${title}` } })),
           name: { en: 'Corporate and Business Law (LW)', fr: 'Corporate and Business Law (LW)', 'zh-Hans': 'Corporate and Business Law (LW)', ja: 'Corporate and Business Law (LW)', ko: 'Corporate and Business Law (LW)', de: 'Corporate and Business Law (LW)' },
           desc: { en: 'Applied Skills · contracts, companies, directors, insolvency', fr: 'Compétences appliquées · contrats, sociétés, administrateurs, insolvabilité', 'zh-Hans': '应用技能 · 合同、公司、董事、破产', ja: '応用スキル · 契約、会社、取締役、倒産', ko: '응용 기술 · 계약, 회사, 이사, 도산', de: 'Angewandte Fähigkeiten · Verträge, Gesellschaften, Direktoren, Insolvenz' }
+        },
+        {
+          id: 'acca-fr', href: 'acca/fr/', group: 'papers',
+          parts: ACCA_FR_PARTS.map(([id, code, total, title], i) => ({ kind: 'outcomes', n: i + 1, total, storageKey: `acca-fr-${id}-v1`,
+            href: `acca/fr/study/?set=${id}`, soon: !ACCA_FR_LIVE.includes(id), title: { en: `${code} · ${title}` } })),
+          name: { en: 'Financial Reporting (FR)', fr: 'Financial Reporting (FR)', 'zh-Hans': 'Financial Reporting (FR)', ja: 'Financial Reporting (FR)', ko: 'Financial Reporting (FR)', de: 'Financial Reporting (FR)' },
+          desc: { en: 'Applied Skills · IFRS standards, groups, interpreting accounts', fr: 'Compétences appliquées · normes IFRS, groupes, analyse des comptes', 'zh-Hans': '应用技能 · 国际财务报告准则、集团、报表分析', ja: '応用スキル · IFRS基準、グループ、財務諸表分析', ko: '응용 기술 · IFRS 기준, 그룹, 재무제표 분석', de: 'Angewandte Fähigkeiten · IFRS-Standards, Konzerne, Abschlussanalyse' }
         }
       ]
     }

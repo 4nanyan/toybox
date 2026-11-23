@@ -193,6 +193,28 @@ question of MA or FA only, marks 1 to (the question's marks − 4), whole marks:
 - The blind solver answers a fill task with an array, one entry per gap in order (a number, or the choice's index).
 - MA and FA multi-task questions may also use Yes/No grids of up to 16 rows.
 
+## Write (a written answer; Section C of the Applied Skills papers)
+
+Section C of an Applied Skills paper is constructed-response questions: a scenario with data and tasks to complete
+(figures) and to write (discuss, explain, assess). A question is an object in the part file's `cr` array, shaped like
+a multi-task question: `{ id: 'cr-<part>-NN', area, o: [...], scenario, table?, items: [tasks], rev }`, task ids
+`cr-<part>-NN-k`, tasks adding up to the exam's `crMarks`. Figures use `fill` (see "Fill") or `num`; writing uses:
+
+```js
+{ id: 'cr-c2-01-3', type: 'write', marks: 13, diff: 2,
+  stem: 'Assess the performance and position of Lumen Co for the year, using the ratios above.',
+  guide: [ { p: 'Gross margin fell from 34% to 28%: lower selling prices to win the new contract', m: 1 },
+           { p: '...', m: 1 } ],          // the marking guide: points worth 1-4 marks; more points than marks is normal
+  model: 'A model answer in full sentences, the length a good candidate writes in the time (about 1.8 minutes a mark).',
+  rev: [] }
+```
+
+- The learner writes in a box, then compares with the model and ticks the guide's points the answer makes; the task
+  scores the ticked marks, up to its marks. (AI marking, when the learner turns it on, will tick the same guide.)
+- A guide's points are specific to the scenario (figures, causes, consequences), as ACCA's marking schemes are, and
+  credit each valid point once; the points add up to at least the task's marks.
+- Section C questions come from `exam.crAreas`; the mock and "Section C only" draw one per area.
+
 ## Glossary (tap-to-define)
 
 Each paper has `data/glossary.js` (`window.ACCA_<PAPER>_GLOSS = [ { t, d, p, tap?, plain } ]`), written by
@@ -241,3 +263,13 @@ BT's shapes and marks apply (1- and 2-mark questions, the shape table above), wi
 - Lessons: a `visual` where a structure helps (the elements of a contract, a company's organs, the order of
   creditors in a liquidation); an `example` that applies a rule to facts step by step, for the outcomes that ask for
   application.
+
+## FR (Financial Reporting)
+
+The exam (ACCA's FR syllabus and study guide, September 2026 to June 2027, unchanged from the year before; read
+2026-11-23, UTC): 180 minutes, 100 marks, pass mark 50%. Section A: 15 objective test questions of 2 marks. Section B:
+3 cases, each five objective test questions of 2 marks on one scenario (a multi-task question of 10 marks, tasks of 2
+marks: `check_paper.js` enforces it). Section C: 2 constructed-response questions of 20 marks, one on interpreting
+financial statements (area C) and one on preparing them, for a single entity or a group (area D). IFRS as examined
+(the standards ACCA lists as examinable for the session); MA and FA's calculation rules apply (2-mark Section A
+questions, `num` and number-option `mc`, tables in `table`).

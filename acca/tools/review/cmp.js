@@ -6,7 +6,7 @@
 const fs = require('fs'), path = require('path'); global.window = {};
 const [file, paper, ...parts] = process.argv.slice(2), sol = JSON.parse(fs.readFileSync(file, 'utf8')), all = [];
 parts.forEach(p => { require(path.join(__dirname, '..', '..', paper, 'data', p + '.js')); const d = window[`ACCA_${paper.toUpperCase()}_DATA`][p];
-  (d.questions || []).filter(q => !q.off).forEach(q => all.push(q)); (d.mtq || []).forEach(m => m.items.forEach(q => all.push(q))); });
+  (d.questions || []).filter(q => !q.off).forEach(q => all.push(q)); (d.mtq || []).forEach(m => m.items.forEach(q => all.push(q))); (d.cr || []).forEach(m => m.items.forEach(q => { if (q.type !== 'write') all.push(q); })); });
 let ok = 0, n = 0; const bad = [], flags = [];
 all.forEach(q => { const s = sol[q.id]; if (!s) return; n++;
   const k = q.answer; let same;

@@ -68,7 +68,11 @@ function checkQ(q, where, partId, inMtq) {
   }
   // (MA and FA: a task of a multi-task question may be large, as the specimens set them: a statement to complete for up
   // to all but 4 of the question's marks; whole marks)
-  const taskMax = BT.meta.exam.mtqMarks - 4;
+  // (inMtq === 'cr': a task of a Section C constructed-response question, worth up to the question's marks)
+  const inCr = inMtq === 'cr';
+  const taskMax = inCr ? BT.meta.exam.crMarks : BT.meta.exam.mtqMarks - 4;
+  // (FR's Section B cases are five objective test questions of 2 marks, as ACCA sets them)
+  if (PAPER === 'fr' && inMtq === true && q.marks !== 2) err(where, 'an FR Section B case question is worth 2 marks');
   // (LW: a 4-mark grid task, as two of the specimen's case studies have)
   const lw4 = PAPER === 'lw' && inMtq && q.marks === 4 && q.type === 'match';
   if (MA ? (inMtq ? !(Number.isInteger(q.marks) && q.marks >= 1 && q.marks <= taskMax) : q.marks !== 2) : q.marks !== 1 && q.marks !== 2 && !lw4) err(where, MA ? `marks: 2 in Section A, 1-${taskMax} for a task` : 'marks must be 1 or 2 (LW: a 4-mark grid task)');
@@ -78,7 +82,8 @@ function checkQ(q, where, partId, inMtq) {
   if (q.chart != null) checkChart(q.chart, where);
   if (![1, 2, 3].includes(q.diff)) err(where, 'diff must be 1, 2 or 3');
   if (!isStr(q.stem)) err(where, 'no stem');
-  if (!isStr(q.why)) err(where, 'no why'); else if (words(q.why).length > 70) warn(where, `why has ${words(q.why).length} words (60 aimed)`);
+  if (!isStr(q.why) && q.type !== 'write') err(where, 'no why');
+  else if (!isStr(q.why)) {} else if (words(q.why).length > 70) warn(where, `why has ${words(q.why).length} words (60 aimed)`);
   if (!Array.isArray(q.rev)) err(where, 'rev must be an array');
   [q.stem, q.why].concat(q.options || [], q.rows || [], q.cols || []).forEach(s => { if (typeof s === 'string' && BANNED.test(s)) err(where, `banned text: ${s.slice(0, 40)}`); });
   stats.byType[q.type] = (stats.byType[q.type] || 0) + 1;
@@ -125,7 +130,7 @@ function checkQ(q, where, partId, inMtq) {
     if (!Array.isArray(q.steps) || !q.steps.length) err(where, 'num needs steps');
   } else if (q.type === 'fill') {
     // A statement or working with gaps (FORMAT.md "Fill"): multi-task questions of MA and FA only
-    if (!MA || !inMtq) return err(where, 'fill only in a multi-task question of MA or FA');
+    if (!MA || !inMtq) return err(where, 'fill only in a multi-task or constructed-response question of MA, FA or FR');
     if (!Array.isArray(q.lines) || q.lines.length < 3 || q.lines.length > 30) return err(where, 'fill needs 3-30 lines');
     let gaps = 0;
     q.lines.forEach((l, k) => {
@@ -140,6 +145,14 @@ function checkQ(q, where, partId, inMtq) {
     if (gaps < 2) err(where, 'fill needs 2 or more gaps');
     if (gaps > q.marks * 4) warn(where, `${gaps} gaps for ${q.marks} marks: under a quarter mark a gap`);
     if (!Array.isArray(q.steps) || !q.steps.length) err(where, 'fill needs steps (the working)');
+  } else if (q.type === 'write') {
+    // A written answer (FORMAT.md "Write"): Section C only; a marking guide of points and a model answer
+    if (!inCr) return err(where, 'write only in a Section C constructed-response question');
+    if (!Array.isArray(q.guide) || q.guide.length < 2 || !q.guide.every(g => g && isStr(g.p) && Number.isInteger(g.m) && g.m >= 1 && g.m <= 4)) return err(where, 'write needs a guide: [{ p: point, m: 1-4 marks }], 2 or more');
+    const gm = q.guide.reduce((x, g) => x + g.m, 0);
+    if (gm < q.marks) err(where, `the guide's points add up to ${gm}, under the task's ${q.marks} marks`);
+    if (!isStr(q.model) || words(q.model).length < 40) err(where, 'write needs a model answer of 40 words or more');
+    [q.model].concat(q.guide.map(g => g.p)).forEach(t => { if (BANNED.test(t)) err(where, `banned text: ${t.slice(0, 40)}`); });
   } else err(where, `unknown type ${q.type}`);
   const live = Array.isArray(q.rev) && q.rev.includes('solve') && q.rev.includes('fact');
   if (!inMtq) {
@@ -233,6 +246,28 @@ for (const f of partFiles) {
     if (PAPER === 'bt' && !m.items.every(q => q.marks === 2)) warn(where, 'the exam builds a multi-task question from two 2-mark tasks');
     stats.mtq++;
     if (allLive && Array.isArray(m.rev) && m.rev.includes('solve') && m.rev.includes('fact')) stats.mtqLive++;
+  });
+  // Section C (Applied Skills): constructed-response questions, the shape of a multi-task question (FORMAT.md "Write")
+  (d.cr || []).forEach((m, i) => {
+    const where = m && m.id || `${f} cr#${i}`, X = BT.meta.exam;
+    if (!X.cr) return err(where, 'this paper has no Section C');
+    if (!m || !/^cr-[a-i]\d+[a-z]?-\d{2}$/.test(m.id)) return err(where, 'cr id cr-<part>-NN');
+    if (m.table != null) checkTable(m.table, where);
+    if (m.chart != null) checkChart(m.chart, where);
+    if (X.crAreas && !X.crAreas.includes(parts.get(id).area)) err(where, `Section C questions come from area ${X.crAreas.join(', ')}`);
+    if (ids.has(m.id)) err(where, 'id twice'); ids.add(m.id);
+    if (m.area !== parts.get(id).area) err(where, 'area');
+    if (!Array.isArray(m.o) || !m.o.length || !m.o.every(x => outcomes.has(x))) err(where, 'outcomes');
+    if (!isStr(m.scenario)) err(where, 'no scenario');
+    if (!Array.isArray(m.items) || m.items.length < 2) return err(where, 'two or more tasks');
+    let sum = 0, allLive = true;
+    m.items.forEach((q, k) => {
+      if (q.id !== `${m.id}-${k + 1}`) err(where, `item ${k + 1} id must be ${m.id}-${k + 1}`);
+      if (!checkQ(q, `${where}-${k + 1}`, id, 'cr')) allLive = false; sum += q.marks || 0;
+    });
+    if (sum !== X.crMarks) err(where, `tasks add up to ${sum}, not ${X.crMarks}`);
+    stats.cr = (stats.cr || 0) + 1;
+    if (allLive && Array.isArray(m.rev) && m.rev.includes('solve') && m.rev.includes('fact')) stats.crLive = (stats.crLive || 0) + 1;
   });
 }
 
