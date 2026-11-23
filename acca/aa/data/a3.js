@@ -62,9 +62,9 @@
         { h: "Their main themes", t: "An effective **framework**; **shareholder rights and fair treatment**; **institutional investors and markets**; **disclosure and transparency**; the **board's responsibilities**; **sustainability and resilience**." },
         { h: "Shareholder rights", t: "Shareholders should be able to **vote** on key matters, such as electing directors and appointing auditors, and **minority** and foreign shareholders treated **fairly**." },
         { h: "Disclosure", t: "Timely, accurate disclosure of **results, ownership, governance and risks**, with an **annual independent audit** by a competent, independent auditor." },
-        { h: "The board", t: "The board should act **in good faith**, review and guide **strategy and risk policy**, oversee **internal control**, make sure the **accounting and reporting systems** have integrity (including an independent audit), and judge independently of management. Many codes, such as the **UK Corporate Governance Code**, also say:" },
-        { h: "Board structure", t: "Separate **chair** and **chief executive**; at least **half the board, excluding the chair**, independent non-executive directors (UK Code); **committees** for audit, pay and nominations; regular **re-election** and **evaluation**." },
-        { h: "Independent NEDs", t: "A non-executive is **unlikely to be independent** if, for example, they were **recently an employee**, have a **material business relationship** with the company, have **close family ties** to directors, **represent a major shareholder**, share in **performance-related pay** or have **served more than nine years**. If the board still calls such a person independent, it must **explain why**. NEDs are paid a **fee**, not share options or bonuses." },
+        { h: "The board", t: "The board should act **in good faith**, guide **strategy and risk policy**, oversee **internal control**, ensure the **integrity of reporting** (including an independent audit) and judge independently of management. Codes such as the **UK Code** add:" },
+        { h: "Board structure", t: "Separate **chair** and **chief executive**; at least **half the board, excluding the chair**, independent NEDs (UK Code); **committees** for audit, pay and nominations; regular **re-election** and **evaluation**; NEDs paid a **fee**, not share options." },
+        { h: "Independent NEDs", t: "Unlikely to be **independent** if, for example, **recently employed** there, in a **material business relationship**, with **close family ties** to directors, **representing a major shareholder**, on **performance pay** or serving **over nine years**. A board that disagrees must **explain** why." },
         { h: "What matters to auditors", t: "Independent oversight of reporting, an **audit committee**, sound **internal control**, and **transparency** with the auditor all lower audit risk." }
       ],
       visual: {
@@ -122,7 +122,8 @@
         { h: "Auditor: communicate (ISA 260)", t: "The auditor tells **those charged with governance** about its **responsibilities**, the **planned scope and timing**, **significant findings** (difficulties, uncorrected misstatements, accounting judgements) and, for listed entities, **independence**." },
         { h: "Auditor: deficiencies (ISA 265)", t: "The auditor reports **significant deficiencies** in internal control to those charged with governance **in writing**, and tells management of other deficiencies worth their attention." },
         { h: "Not an opinion on controls", t: "In an audit of financial statements the auditor considers controls to **plan the audit**, but does **not** give an opinion on whether internal control is **effective**." },
-        { h: "Other reporting", t: "The auditor **reads** the governance statement as part of the other information, and in some countries **reviews** specific code statements. If it seems **materially misstated**, the auditor **discusses it with management**; if it is not corrected, the auditor tells those charged with governance and describes it in the report, but does **not modify the opinion** on the financial statements for it. For listed entities, **key audit matters** are reported." }
+        { h: "Other reporting", t: "The auditor **reads** the governance statement as part of the other information, and in some countries **reviews** specific code statements. For listed entities, **key audit matters** are reported." },
+        { h: "Misstated other information", t: "If the governance statement seems **materially misstated**, the auditor **discusses it with management**; if uncorrected, tells **those charged with governance** and describes it in the report. The opinion on the statements is **not modified** for it." }
       ],
       visual: {
         kind: "compare",
@@ -177,12 +178,13 @@
       icon: "target",
       points: [
         { h: "How to answer", t: "**Identify** the weakness from the facts, **explain** why it matters, then **recommend** the specific change. One mark for each is a common pattern." },
-        { h: "Concentrated power", t: "One person is **chair and chief executive**. Risk: no one challenges them. Fix: **split** the roles and appoint an **independent chair**. With **no senior independent director**, shareholders and directors have no one to turn to about the chair. Fix: appoint one of the independent NEDs as **senior independent director**, who also leads the NEDs' **yearly appraisal of the chair**." },
-        { h: "Board make-up", t: "The board is mostly executives, NEDs are **not independent**, or a NED is **overstretched** by other roles and misses meetings. Risk: weak challenge. Fix: enough **genuinely independent** NEDs (UK Code: at least half the board, excluding the chair), each with **enough time** for the role." },
-        { h: "Pay", t: "Executives set **their own pay**, bonuses reward **short-term** profit only and cannot be **recovered** if results prove misstated, or **notice periods** are long. Risk: self-interest and costly exits. Fix: a **remuneration committee** of independent NEDs; long-term measures, **deferral and clawback**; notice periods of **one year or less** (UK Code)." },
-        { h: "Audit oversight", t: "**No audit committee**, or the **finance director** or the **board chair** sits on it. Risk: reporting and the auditor are not independently overseen. Fix: a committee of **independent NEDs**, one with **financial expertise**, without the board chair." },
-        { h: "Internal audit and whistleblowing", t: "A large or complex company with **no internal audit** and no review of the need, or staff with **no confidential way** to raise concerns. Fix: the audit committee **considers each year** whether internal audit is needed; set up **whistleblowing arrangements** that the board or audit committee reviews." },
-        { h: "Re-election, evaluation, succession", t: "Directors **never stand for re-election**, the board **never evaluates** itself, or there is **no plan** for replacing key directors. Fix: regular re-election, a formal **annual evaluation**, and a **succession plan** kept by the nomination committee." }
+        { h: "Concentrated power", t: "One person is **chair and chief executive**. Risk: no one challenges them. Fix: **split** the roles and appoint an **independent chair**." },
+        { h: "No senior independent director", t: "No one else on the board hears concerns about the chair. Fix: appoint an **independent NED** as **senior independent director**, who also leads the NEDs' **yearly appraisal of the chair**." },
+        { h: "Board make-up", t: "Mostly executives, NEDs **not independent**, or a NED **overstretched** by other roles. Risk: weak challenge. Fix: enough **genuinely independent** NEDs (UK Code: half the board, excluding the chair), each with **enough time** for the role." },
+        { h: "Pay", t: "Executives set **their own pay**, bonuses reward **short-term** profit and cannot be **recovered**, or **notice periods** are long. Fix: a **remuneration committee** of independent NEDs; long-term measures, **deferral and clawback**; notice of **one year or less**." },
+        { h: "Audit oversight", t: "**No audit committee**, or the **finance director** or **board chair** sits on it. Risk: reporting and the auditor lack independent oversight. Fix: **independent NEDs** only, one with **financial expertise**." },
+        { h: "Internal audit and whistleblowing", t: "**No internal audit** in a large or complex company, or no **confidential way** for staff to raise concerns. Fix: the audit committee **considers each year** whether internal audit is needed; set up **whistleblowing arrangements** that are reviewed." },
+        { h: "Re-election, evaluation, succession", t: "Directors **never stand for re-election**, the board **never evaluates** itself, or no one plans for **replacing key directors**. Fix: regular re-election, a formal **annual evaluation** and a **succession plan** kept by the nomination committee." }
       ],
       visual: {
         kind: "flow",
@@ -230,13 +232,12 @@
       tldr: "An audit committee of independent NEDs oversees reporting, controls, internal audit and the external auditor; it helps, but has limits.",
       icon: "people",
       points: [
-        { h: "Make-up", t: "**Independent non-executive directors**: under the UK Code at least **three**, or **two** in a smaller company, at least one with **recent and relevant financial experience**. The **board chair** should not be a member. Executives may **attend by invitation** but are not members." },
+        { h: "Make-up", t: "**Independent NEDs**: under the UK Code at least **three** (**two** in smaller companies), one with **recent and relevant financial experience**. The **board chair** is not a member; executives may **attend by invitation**." },
         { h: "Reporting", t: "**Monitors** the integrity of the financial statements and reviews **significant reporting judgements**." },
         { h: "Control and risk", t: "**Reviews** internal financial controls and, unless a separate committee does it, **risk management** systems." },
         { h: "Internal audit", t: "**Monitors and reviews** the internal audit function's work and resources; where there is none, considers **each year** whether one is needed." },
         { h: "External auditor", t: "**Recommends** the auditor's **appointment, reappointment or removal** and fee; reviews its **independence, objectivity and effectiveness**; sets policy on **non-audit services**." },
-        { h: "Whistleblowing", t: "Reviews the arrangements for staff to raise concerns about **wrongdoing** in confidence, and their follow-up." },
-        { h: "Reporting on itself", t: "Reports to the **board** on how it has carried out its duties, and the **annual report** describes its work, so shareholders can judge its oversight." },
+        { h: "Whistleblowing and reporting", t: "Reviews the arrangements for staff to raise concerns about **wrongdoing** in confidence. Reports to the **board** on how it carried out its duties; the **annual report** describes its work." },
         { h: "Benefits", t: "Stronger **independence** of the external auditor, better **reporting**, an **independent channel** for auditors and internal audit, more **confidence** for investors, and less pressure on executives to oversee themselves." },
         { h: "Limits", t: "**Cost** and NED time; members may **lack expertise** or real **independence**; it may be **dominated** by executives or the board; and smaller companies may find it **impractical**." }
       ],
@@ -1042,7 +1043,7 @@
         "Keep him, as he was independent on appointment",
         "Let the finance director chair the committee",
         "Merge the audit committee into the full board",
-        "Have another independent NED chair the committee"
+        "Have another independent NED chair it"
       ],
       answer: 3,
       wrong: { 0: "The UK Code says the board chair should not be a member of the audit committee at all.", 1: "An executive would be overseeing his own reporting.", 2: "The committee exists to give focused, independent oversight that the full board cannot." },
@@ -1083,7 +1084,7 @@
       options: [
         "Reclassify him as an executive director",
         "Let him send a deputy to board meetings",
-        "Review whether he has enough time for the role",
+        "Review whether he has time for the role",
         "Keep him, as attendance is optional for NEDs"
       ],
       answer: 2,
