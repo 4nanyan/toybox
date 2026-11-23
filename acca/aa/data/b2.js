@@ -349,17 +349,17 @@
     },
     {
       id: "b2b-04", o: "b2b", type: "mc", marks: 2, diff: 2,
-      stem: "An audit senior says: 'We have audited this client for ten years and management has always been honest, so we can take their explanations at face value.' Which response is correct?",
+      stem: "At the audit of Larchmont Kilns Co, the sales director says no customer has complained about faulty kilns this year. The board minutes, however, record a discussion of several warranty claims. What does professional scepticism require?",
       options: [
-        "Agreed, as past experience reduces the need for scepticism",
-        "Agreed, but only for explanations given in writing",
-        "Disagreed: past honesty is no reason",
-        "Disagreed: the team must now assume management is dishonest"
+        "Accept the sales director's answer, as he is closest to the customers",
+        "Rely on the board minutes and disregard the sales director's answer",
+        "Investigate the inconsistency and consider its effect on other evidence",
+        "Note both in the file without taking any further action"
       ],
       answer: 2,
-      wrong: { 0: "The ISAs say a belief that management is honest does not relieve the need for scepticism.", 1: "Writing does not make an unsupported explanation sufficient.", 3: "Scepticism does not swing to assuming dishonesty." },
-      why: "Past experience of management's honesty and integrity does not relieve the auditor of maintaining professional scepticism or allow less persuasive evidence to be accepted.",
-      rev: []
+      wrong: { 0: "An answer that conflicts with other evidence cannot simply be accepted.", 1: "The conflict must be resolved: it may also cast doubt on the director's other answers.", 3: "Recording a contradiction without following it up is not a critical assessment of evidence." },
+      why: "Scepticism includes alertness to evidence that contradicts other evidence and doubts about the reliability of answers to enquiries. The auditor resolves the inconsistency, for example by reviewing the claims, and considers what it means for other evidence.",
+      rev: ['fact']
     },
     {
       id: "b2b-05", o: "b2b", type: "mc", marks: 2, diff: 2,

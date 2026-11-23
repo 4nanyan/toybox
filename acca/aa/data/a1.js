@@ -178,7 +178,7 @@
       icon: "layers",
       points: [
         { h: "What it is", t: "An engagement in which a practitioner gathers **sufficient appropriate evidence** to express a **conclusion** that raises the **confidence of intended users** (other than the responsible party) in information about a subject matter." },
-        { h: "1 Three parties", t: "The **practitioner** (independent, gives the conclusion), the **responsible party** (responsible for the subject matter, usually management) and the **intended users** (who rely on the report, such as shareholders)." },
+        { h: "1 Three parties", t: "The **practitioner** (independent, gives the conclusion), the **responsible party** (responsible for the subject matter, usually management) and the **intended users** (who rely on the report, such as shareholders). The responsible party may be **one** of the intended users, but **never the only one**." },
         { h: "2 Subject matter", t: "What is reported on: financial performance, emissions, internal control. It must be **identifiable** and able to be **measured consistently** against criteria, so evidence can be gathered on it." },
         { h: "3 Suitable criteria", t: "The **benchmarks** used to measure the subject matter, such as IFRS for financial statements. Suitable criteria are **relevant, complete, reliable, neutral and understandable**." },
         { h: "4 Evidence", t: "**Sufficient appropriate evidence** to support the conclusion, gathered with **scepticism**. Without enough evidence the practitioner cannot give the conclusion." },
@@ -219,7 +219,7 @@
         answer: "All five elements are present, so this can be run as an assurance engagement."
       },
       traps: [
-        { wrong: "The responsible party can be an intended user.", right: "The report is for users other than the responsible party." },
+        { wrong: "A report read only by the responsible party is still assurance.", right: "There must be intended users other than the responsible party; it may be one of them, but not the only one." },
         { wrong: "Any information can be assured.", right: "Without suitable criteria and an identifiable subject matter there is nothing to measure against." },
         { wrong: "An oral conclusion is enough.", right: "An assurance engagement ends in a written report." },
         { wrong: "The criteria are chosen by the practitioner afterwards.", right: "Criteria must be suitable and known so users can understand the conclusion." }
@@ -470,17 +470,17 @@
     },
     {
       id: "a1a-11", o: "a1a", type: "mc", marks: 2, diff: 2,
-      stem: "The managing director of Quillon Paints Co asks the audit partner, Rhiannon, to sign a letter stating that the accounts are 'completely accurate'. How should Rhiannon respond?",
+      stem: "The audit of Quillon Paints Co has found three uncorrected misstatements in different balances: $15,000, $12,000 and $18,000, all overstating profit. Overall materiality is $40,000. The managing director says no adjustment is needed because each is below materiality. How should the auditor view them?",
       options: [
-        "Sign the letter, as an unmodified opinion means the same thing",
-        "Sign it only if no misstatements were found",
-        "Ask the audit committee to approve the wording first",
-        "Decline: an audit gives reasonable, not absolute, assurance"
+        "None needs correcting, as each one is below materiality",
+        "Together they exceed materiality, so they may be material",
+        "Only the $18,000 item matters, as it is the largest",
+        "They are material only if any was caused by fraud"
       ],
-      answer: 3,
-      wrong: { 0: "An unmodified opinion says the statements are free from material misstatement, not that they are completely accurate.", 1: "Even with no misstatements found, testing uses samples and judgement, so complete accuracy cannot be confirmed.", 2: "Approval by the committee would not make the claim true." },
-      why: "Audit testing, judgement and the nature of evidence mean the auditor gives reasonable assurance about material misstatement, never a statement that the accounts are completely accurate.",
-      rev: []
+      answer: 1,
+      wrong: { 0: "Materiality is judged on misstatements alone and in aggregate, not only one by one.", 2: "The largest item alone is still below materiality; the issue is the total.", 3: "Errors can be material too; the test is the effect on users' decisions." },
+      why: "A misstatement is material if, alone or added to others, it could influence users. The three total $45,000 ($15,000 + $12,000 + $18,000), above the $40,000 materiality, so together they are material unless corrected.",
+      rev: ['fact']
     },
     {
       id: "a1a-12", o: "a1a", type: "mc", marks: 2, diff: 3,
@@ -555,17 +555,17 @@
     },
     {
       id: "a1b-02", o: "a1b", type: "mc", marks: 2, diff: 2,
-      stem: "Why did the arrival of limited liability companies increase the demand for audit?",
+      stem: "Why did limited liability make audited accounts matter more to a company's lenders and suppliers?",
       options: [
         "Directors became personally liable for company debts",
         "Shareholders took over the day-to-day running of the business",
         "Taxes on profits had to be calculated by the auditor",
-        "Creditors could recover their money only from the company's assets"
+        "They could recover their money only from the company's assets"
       ],
       answer: 3,
       wrong: { 0: "Limited liability protects members; it did not make directors liable for debts.", 1: "Growth separated ownership from management, the opposite.", 2: "Tax calculation is not the reason for an audit." },
       why: "With limited liability, members are not liable for the company's debts, so lenders and suppliers depend on the company's assets and on reliable accounts. This made an independent check of the accounts valuable and then legally required.",
-      rev: []
+      rev: ['fact']
     },
     {
       id: "a1b-03", o: "a1b", type: "mr", marks: 2, diff: 1,
@@ -617,12 +617,12 @@
         "A bank considering a loan",
         "A supplier deciding on credit terms",
         "A potential investor",
-        "The company's tax authority"
+        "Employees judging whether their jobs are secure"
       ],
       cols: ["Yes", "No"],
       answer: [0, 0, 0, 0],
-      why: "Audited statements are used by many groups beyond shareholders: lenders, suppliers, potential investors and tax authorities all draw on them for their own decisions.",
-      rev: []
+      why: "Audited statements are used by many groups beyond shareholders: lenders, suppliers, potential investors and employees all draw on them for their own decisions.",
+      rev: ['fact']
     },
     {
       id: "a1b-07", o: "a1b", type: "mc", marks: 2, diff: 2,
@@ -1002,15 +1002,15 @@
       id: "a1d-08", o: "a1d", type: "match", marks: 2, diff: 2,
       stem: "Are the following statements about assurance engagements true or false?",
       rows: [
-        "The intended users must be someone other than the responsible party",
+        "The criteria must be available to the intended users",
         "The practitioner may give an oral conclusion instead of a written report",
         "Evidence must be sufficient and appropriate",
         "Subject matter must be capable of consistent measurement"
       ],
       cols: ["True", "False"],
       answer: [0, 1, 0, 0],
-      why: "The report is for users other than the responsible party, and the engagement ends in a written report. Evidence must be sufficient and appropriate, and the subject matter measurable against criteria.",
-      rev: []
+      why: "Users must be able to see the criteria to understand the conclusion, and the engagement ends in a written report. Evidence must be sufficient and appropriate, and the subject matter measurable against criteria.",
+      rev: ['fact']
     },
     {
       id: "a1d-09", o: "a1d", type: "mc", marks: 2, diff: 1,
@@ -1018,7 +1018,7 @@
       options: ["The directors", "The audit firm's partners", "The finance staff", "The shareholders"],
       answer: 3,
       wrong: { 0: "The directors are the responsible party.", 1: "The partners form the practitioner side.", 2: "Finance staff work for the responsible party." },
-      why: "The auditor's report is addressed to the shareholders, the main intended users. Management is the responsible party and cannot be the intended user of its own assurance.",
+      why: "The auditor's report is addressed to the shareholders, the main intended users. Management is the responsible party; it may read the report too, but the report exists for users other than management.",
       rev: []
     },
     {
@@ -1525,19 +1525,18 @@
           rev: []
         },
         {
-          id: "mtq-a1-01-2", type: "mr", marks: 2, diff: 2,
-          stem: "Which TWO of Imogen's beliefs are wrong?",
+          id: "mtq-a1-01-2", type: "mc", marks: 2, diff: 2,
+          stem: "Imogen expects the audit to catch every error. What is Asher & Co's audit designed to find?",
           options: [
-            "The audit will catch every error in the accounts",
-            "Wendlebury's statements are prepared by its management",
-            "The auditor checks everything, so controls can be relaxed",
-            "The auditor gives an opinion on the financial statements",
-            "The audit is carried out under the ISAs"
+            "Every error, given three years' knowledge of the accounts",
+            "Misstatements that are material, alone or together",
+            "Only frauds committed by the five directors",
+            "Only the figures the directors ask it to check"
           ],
-          answer: [0, 2],
-          wrong: { 1: "This is correct: management prepares the statements.", 3: "This is correct: the audit ends in an opinion.", 4: "This is correct: audits follow the ISAs." },
-          why: "An audit gives reasonable assurance about material misstatement, not detection of every error, and auditors test samples rather than everything. Weaker controls would raise risk, not be covered by the audit.",
-          rev: []
+          answer: 1,
+          wrong: { 0: "Knowing the client well does not change the aim: the audit works to materiality and gives reasonable assurance.", 2: "The audit covers material misstatement from fraud or error, by anyone.", 3: "The auditor decides the scope of its work, not the directors." },
+          why: "The auditor seeks reasonable assurance that the statements as a whole are free from material misstatement, alone or in aggregate, from fraud or error. Small errors may go unfound, so the audit cannot catch every one.",
+          rev: ['fact']
         },
         {
           id: "mtq-a1-01-3", type: "mc", marks: 2, diff: 2,
