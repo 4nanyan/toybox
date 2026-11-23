@@ -122,7 +122,7 @@
       const at = document.getElementById('po-terms'), list = ok ? G.partList(part.id) : [];
       if (!at || !list.length) return;
       at.innerHTML = `<details class="po-terms"><summary>Key terms <span>${list.length}</span></summary>
-        <dl>${list.map(e => { const k = G.ko(e); return `<div><dt>${esc(e.t)}</dt><dd>${esc(e.d)}</dd>${k ? `<dd class="po-ko" lang="ko"><b>${esc(k.kt)}</b> ${esc(k.kd || '')}</dd>` : ''}</div>`; }).join('')}</dl></details>`;
+        <dl>${list.map(e => `<div><dt>${esc(e.t)}</dt><dd>${esc(e.d)}</dd></div>`).join('')}</dl></details>`;
     });
     window.scrollTo(0, 0);
     const nb = document.getElementById('po-next');

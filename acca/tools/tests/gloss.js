@@ -63,17 +63,6 @@ const ok = (c, m) => { console.log(`${c ? 'ok  ' : 'FAIL'} ${m}`); if (!c) bad++
   ok(await page.locator('#idk').isHidden(), 'the button goes once the question is answered');
   const prog = await page.evaluate(k => JSON.parse(localStorage.getItem(k) || '{}'), `acca-${PAPER}-${PART}-v1`);
   ok(Object.values(prog.st || {}).some(v => Array.isArray(v) && v[1] >= 1), 'it counts as a wrong answer');
-  // Korean as the app's language: the card and the part's list add the Korean term and explanation; English: none
-  ok(!(await page.locator('.po-ko').count()) && !(await page.locator('.gl-ko:visible').count()), 'no Korean when the app is in English');
-  await page.evaluate(() => localStorage.setItem('toybox-lang', 'ko'));
-  await page.goto(U0 + `study/?set=${PART}`); await page.waitForSelector('.po-hero'); await page.waitForSelector('.po-terms', { timeout: 5000 }).catch(() => {});
-  ok(await page.locator('.po-terms .po-ko').count() > 0, `in Korean, the key terms list gives Korean (${await page.locator('.po-terms .po-ko').count()})`);
-  await page.click('#po-next'); await page.waitForTimeout(800);
-  if (await page.locator('.lc .gl').count()) {
-    await page.locator('.lc .gl').first().dispatchEvent('click'); await page.waitForTimeout(150);
-    ok(await page.locator('.gl-pop .gl-ko').isVisible() && /\S/.test(await page.locator('.gl-pop .gl-ko b').textContent()), 'in Korean, the card gives the Korean term');
-  }
-  await page.evaluate(() => localStorage.removeItem('toybox-lang'));
   await page.goto(U0 + 'mock/'); await page.waitForSelector('#go'); await page.click('#go'); await page.waitForSelector('.mock-nav'); await page.waitForTimeout(400);
   ok(await page.locator('.gl').count() === 0, 'the mock marks nothing');
   ok(!errors.length, `no page errors ${JSON.stringify(errors)}`);

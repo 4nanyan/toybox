@@ -76,9 +76,7 @@ This repository is public. Never put personal or sensitive information in it:
   points, a picture drawn in the page, flip-card terms, a stepped example, traps, a quick check); questions may carry a
   table or a chart drawn from data; MA's pages offer the exam's formulae and tables (acca/shared/formulae.js). The study
   pages mark the paper's terms; a tap shows a plain-English definition (acca/shared/gloss.js, data/glossary.js, built
-  by acca/tools/build_glossary.js; FORMAT.md "Glossary"), and when the app's language is Korean also the Korean term
-  and a short Korean explanation (`kt`, `kd`; owner, 2026-11-22: Korean only, an exception to the rule of adding every
-  UI language together); the mock has no such help, like the exam. All
+  by acca/tools/build_glossary.js; FORMAT.md "Glossary"); the mock has no such help, like the exam. All
   content is original, written from the syllabus topics: ACCA forbids reproducing its questions and materials, so
   none is copied or closely paraphrased. Format and rules: acca/tools/FORMAT.md; how content is written, reviewed and released, the
   agents' briefs, the review tools (acca/tools/review/), the browser tests (acca/tools/tests/) and the current state
