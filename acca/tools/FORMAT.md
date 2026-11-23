@@ -195,7 +195,7 @@ question of MA or FA only, marks 1 to (the question's marks − 4), whole marks:
 
 ## Glossary (tap-to-define)
 
-Each paper has `data/glossary.js` (`window.ACCA_<PAPER>_GLOSS = [ { t, d, p, tap?, plain, kt, kd } ]`), written by
+Each paper has `data/glossary.js` (`window.ACCA_<PAPER>_GLOSS = [ { t, d, p, tap?, plain } ]`), written by
 `node acca/tools/build_glossary.js [paper]` from the `terms` of the live lessons: one entry per term, `p` the part that
 first teaches it. The study pages (not the mock, which stays like the exam) mark the first time a term appears in a
 lesson card, a question or an answer sheet; a tap shows `d` in a card at the foot of the screen. A part's page lists
@@ -207,12 +207,6 @@ the terms it teaches ("Key terms") as a warm-up before its lessons.
 - `tap: 0`: an everyday word whose ordinary meaning is all a reader needs (not marked in the text, still listed).
 - `plain: 1` once `d` has been rewritten and reviewed; `check_paper.js` warns while any is 0 and fails on a missing
   entry, a definition over 30 words or a bad `tap`.
-- `kt`, `kd` (owner, 2026-11-22: Korean only): the Korean term Korean practice uses (FA the K-IFRS term, MA the usual
-  cost and management accounting term, LW the usual legal term, BT the usual business-studies term; English kept where
-  Korean keeps it, proper names in English, nothing invented) and a short Korean explanation of at most 50 characters
-  saying exactly what `d` says. Shown under `d`, and in the Key terms list, only when the app's language is Korean
-  (`toybox-lang`, else the browser's). Written by one agent and reviewed by a second; `check_paper.js` warns on a
-  term without them and fails on one without the other or a `kd` over 50 characters.
 - After lessons gain or lose terms, run `build_glossary.js`: it keeps the definitions already written and adds new
   terms with their lesson definition and `plain: 0`.
 

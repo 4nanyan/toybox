@@ -33,7 +33,7 @@ papers.forEach(paper => {
       if (seen[k]) return;
       seen[k] = true;
       const prev = old[k];
-      list.push(prev ? Object.assign({ t: prev.t, d: prev.d, p: p.id }, prev.tap === 0 ? { tap: 0 } : {}, { plain: prev.plain ? 1 : 0 }, prev.kt ? { kt: prev.kt, kd: prev.kd } : {}) : { t: t.t.trim(), d: t.d.trim(), p: p.id, plain: 0 });
+      list.push(prev ? Object.assign({ t: prev.t, d: prev.d, p: p.id }, prev.tap === 0 ? { tap: 0 } : {}, { plain: prev.plain ? 1 : 0 }) : { t: t.t.trim(), d: t.d.trim(), p: p.id, plain: 0 });
     }));
   }));
   const body = list.map(e => '  ' + JSON.stringify(e)).join(',\n');
@@ -41,7 +41,6 @@ papers.forEach(paper => {
 // acca/tools/build_glossary.js from the terms of the lessons; definitions in plain English (FORMAT.md, "Glossary").
 // plain: 1 once a definition has been rewritten in plain English and reviewed. p: the part that first teaches it.
 // tap: 0 for an everyday word that is not marked in the text (it stays in the part's list of key terms).
-// kt, kd: the Korean term and a short Korean explanation, shown when the app's language is Korean.
 window.ACCA_${U}_GLOSS = [\n${body}\n];\n`);
   const todo = list.filter(e => !e.plain).length;
   console.log(`${paper}: ${list.length} terms, ${todo} still to rewrite in plain English`);

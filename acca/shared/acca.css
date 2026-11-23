@@ -340,9 +340,6 @@ acca-run, acca-term { display: inline; }
 .gl-pop[hidden] { display: none; }
 .gl-t { margin: 0 0 4px; font-weight: 800; font-size: 15px; color: var(--c); }
 .gl-d { margin: 0; font-size: 15px; line-height: 1.5; }
-.gl-ko { margin: 8px 0 0; padding-top: 8px; border-top: 1px solid var(--line); font-size: 14px; line-height: 1.5; color: var(--text-2); }
-.gl-ko[hidden] { display: none; }
-.gl-ko b, .po-ko b { color: var(--text); font-weight: 700; }
 .gl-x { position: absolute; top: 4px; right: 4px; width: 44px; height: 44px; border: 0; background: none; font-size: 22px; color: var(--text-2); cursor: pointer; }
 /* The terms a part teaches, on its page */
 .po-terms { margin: 0 0 18px; border-radius: 16px; background: var(--surface); box-shadow: inset 0 0 0 1px var(--line); }
@@ -352,5 +349,4 @@ acca-run, acca-term { display: inline; }
 .po-terms dl > div { padding: 10px 0; border-top: 1px solid var(--line); }
 .po-terms dt { font-weight: 700; }
 .po-terms dd { margin: 2px 0 0; color: var(--text-2); font-size: 14px; line-height: 1.45; }
-.po-terms dd.po-ko { margin-top: 4px; }
 .mk-b { width: 100%; margin: 12px 0 4px; min-height: 48px; }

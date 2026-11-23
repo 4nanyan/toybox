@@ -830,18 +830,11 @@ Safari/iOS.
 - 2026-11-23, owner's report: a grid question's rows (part of the question) showed term marks before it was answered.
   Terms are now never marked inside the answers (grid rows, options, fill lines, number boxes); gloss.js tests every
   kind in the first questions of a part.
+- 2026-11-23, owner: the glossary keeps the plain-English definitions only (an extra-language line tried for a day
+  was removed from the files, pages, checks and tests).
 - 2026-11-23, owner's report: on a filled colour block with white text (the last step of a flow picture, a revealed
   answer) the term's blue underline vanished. There it is now white; acca/tools/tests/underline.js checks every
   marked term in every lesson of a paper (BT had 97 hidden before; 0 in all four papers after).
-
-- Korean in the glossary (owner, 2026-11-22: the owner studies in Korean and asked for Korean only, accepting that
-  it sets aside the rule of adding every UI language together). Every term of the four papers (BT 648, MA 517, FA
-  429, LW 459) has a Korean term and a Korean explanation of at most 50 characters, shown under the English
-  definition and in the Key terms list when the app's language is Korean. Written by eight agents and reviewed by
-  eight more (about 90 terms and 40 explanations corrected: e.g. K-IFRS names, 부당해고 for unfair dismissal, 표현대리
-  for apparent authority, 매출조업도차이 for the sales volume variance, one explanation that gave the wrong ranking of a
-  charge). Tested in headless Chromium (gloss.js: the Korean line in Korean, none in English) for all four papers.
-  Not tested: a real phone, Safari/iOS.
 
 **Corporate and Business Law (LW), the fourth paper, Global variant (2026-11-22, UTC).** The owner chose LW-GLO.
 Source: ACCA's LW syllabus and study guide for September 2026 to June 2027 (no changes from the year before); the
