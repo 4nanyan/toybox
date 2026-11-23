@@ -175,7 +175,7 @@
       answer: [0, 2],
       wrong: { 1: "Seeing segregation gaps at a glance is a strength of flowcharts.", 3: "Standard questions are a feature of questionnaires.", 4: "Notes on complex systems become long and hard to follow." },
       why: "Narrative notes are a written description: easy to prepare and well suited to small, simple systems, but unwieldy for complex ones.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-02", o: "c2a", type: "mr", marks: 2, diff: 2,
@@ -190,7 +190,7 @@
       answer: [0, 3],
       wrong: { 1: "Showing the flow of documents is a flowchart's main strength.", 2: "Flowcharts usually show each department or person in its own column.", 4: "Length is not a known weakness; drawing time is." },
       why: "Flowcharts need skill to draw and can be time-consuming, and when the system changes a lot they may have to be redrawn.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-03", o: "c2a", type: "match", marks: 2, diff: 1,
@@ -203,7 +203,7 @@
       cols: ["Narrative notes", "Flowchart", "Internal control questionnaire"],
       answer: [2, 1, 0],
       why: "An ICQ is a set of yes or no questions; a flowchart is a diagram; narrative notes are a written description.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-04", o: "c2a", type: "mc", marks: 2, diff: 2,
@@ -217,7 +217,7 @@
       answer: 2,
       wrong: { 0: "Asking whether a specific control exists is an ICQ question.", 1: "This asks about one control, as an ICQ does.", 3: "This asks whether one control exists, as an ICQ does." },
       why: "An ICEQ asks whether a key control objective could be defeated, here whether bad credit risks could be supplied, rather than whether a particular control exists.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-05", o: "c2a", type: "mc", marks: 2, diff: 2,
@@ -226,7 +226,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: standard questions may not fit unusual systems.", 1: "Statement 1 is also correct: standard ICQs are quick to use.", 3: "Both statements are correct." },
       why: "Standard ICQs are quick to complete and help make sure no control is missed, but their general questions may not fit a system that is unusual or small.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-06", o: "c2a", type: "mc", marks: 2, diff: 1,
@@ -240,7 +240,7 @@
       answer: 0,
       wrong: { 1: "A signature is a form of enquiry and does not show what happens in practice.", 2: "Last year's record may be out of date.", 3: "The audit committee does not confirm the auditor's record." },
       why: "A walk-through follows a transaction through the system, confirming the record and that controls have been implemented.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-07", o: "c2a", type: "mc", marks: 2, diff: 1,
@@ -254,7 +254,7 @@
       answer: 3,
       wrong: { 0: "A detailed flowchart takes time that a very simple system does not need.", 1: "An ICEQ focuses on key objectives in larger systems; a short note is enough here.", 2: "Questionnaires for large companies would be mostly irrelevant." },
       why: "For a small, simple system narrative notes are quick to prepare and easy to follow.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-08", o: "c2a", type: "mc", marks: 2, diff: 2,
@@ -268,7 +268,7 @@
       answer: 3,
       wrong: { 0: "A no answer is exactly what points to a possible deficiency.", 1: "Standard questions help cover all the usual controls.", 2: "ICQs are easy for less experienced staff to use." },
       why: "Answers usually come from client staff, who may overstate controls; a yes shows only that a control is said to exist, so tests of controls are still needed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-09", o: "c2a", type: "mc", marks: 2, diff: 2,
@@ -282,7 +282,7 @@
       answer: 2,
       wrong: { 0: "A clear view of the flow is the main advantage.", 1: "Columns for each person show segregation problems.", 3: "Following the flow from start to end shows gaps in the record." },
       why: "Major changes to a system often mean a flowchart has to be redrawn, so being hard to amend is a disadvantage.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-10", o: "c2a", type: "match", marks: 2, diff: 2,
@@ -296,7 +296,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 0],
       why: "ICQs are phrased so a no shows a possible weakness, and flowcharts show who does what. Narrative notes suit simple systems, and records sit on the permanent file, updated yearly.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-11", o: "c2a", type: "mc", marks: 2, diff: 2,
@@ -310,7 +310,7 @@
       answer: 1,
       wrong: { 0: "An ICQ asks whether specific controls exist.", 2: "A narrative note describes the system in prose.", 3: "A walk-through follows a transaction; it is not a questionnaire." },
       why: "An ICEQ asks whether significant errors or frauds could occur, testing key control objectives rather than listing individual controls.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-12", o: "c2a", type: "mc", marks: 2, diff: 2,
@@ -324,7 +324,7 @@
       answer: 0,
       wrong: { 1: "Notes on a system this size would be long and hard to follow.", 2: "The understanding must be documented.", 3: "Last year's notes may not reflect this year's system." },
       why: "A flowchart shows documents passing between departments, making a complex system easy to follow and gaps in control easy to see.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-13", o: "c2a", type: "mr", marks: 2, diff: 2,
@@ -339,7 +339,7 @@
       answer: [0, 3],
       wrong: { 1: "Answers show what controls are said to exist, not that they worked.", 2: "Standard questions often fit unusual systems poorly.", 4: "One weakness of ICQs is that they can be completed without thought." },
       why: "Prepared in advance, ICQs are quick to complete and their standard questions help make sure all the usual controls are considered.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-14", o: "c2a", type: "mc", marks: 2, diff: 1,
@@ -353,21 +353,21 @@
       answer: 2,
       wrong: { 0: "The record is the auditor's working paper, not a service to the client.", 1: "The client keeps its own procedures; the auditor's record does not replace them.", 3: "Recording a system does not show its controls work." },
       why: "ISA 315 requires the auditor to document its understanding, which supports the assessment of risks and the design of further procedures.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-15", o: "c2a", type: "mc", marks: 2, diff: 2,
-      stem: "Which of the following is a typical internal control questionnaire question?",
+      stem: "At Hollin Brushes Co, the purchasing manager answers yes to the internal control questionnaire question 'Are orders over $2,000 approved by the buyer's manager?'. The auditor plans to rely on this control. What further work is needed?",
       options: [
-        "Can goods be paid for that were never received?",
-        "Describe each step of the sales process",
-        "Draw the route of the dispatch note",
-        "Are orders over $2,000 approved by the buyer's manager?"
+        "None, as the yes answer shows the control operated all year",
+        "Tests of the control on a sample of orders over $2,000 from across the year",
+        "A second questionnaire on the same control, answered by another member of staff",
+        "Narrative notes describing the same control"
       ],
-      answer: 3,
-      wrong: { 0: "Asking whether an objective could be defeated is an ICEQ question.", 1: "A description is the start of narrative notes.", 2: "Drawing the route of a document is flowcharting." },
-      why: "An ICQ asks whether a specific control exists, with a yes or no answer; a no points to a possible deficiency.",
-      rev: []
+      answer: 1,
+      wrong: { 0: "A yes shows only that the control is said to exist; it is not evidence that it operated.", 2: "A second answer is still enquiry and gives no evidence that the control operated.", 3: "Describing the control again records it but does not test it." },
+      why: "An ICQ answer comes from enquiry of client staff. To rely on the control the auditor needs tests of controls, such as inspecting orders over $2,000 for the manager's approval, across the period.",
+      rev: ['fact']
     },
 
     // c2b: deficiencies and significant deficiencies
@@ -383,7 +383,7 @@
       answer: 1,
       wrong: { 0: "A deficiency can exist before any misstatement occurs.", 2: "Not testing a control is the auditor's choice; it does not make the control deficient.", 3: "The auditor judges deficiencies; management's agreement is not needed." },
       why: "A deficiency exists when a control is designed, implemented or operated so it cannot prevent, or detect and correct, misstatements on a timely basis, or a necessary control is missing.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-02", o: "c2b", type: "mr", marks: 2, diff: 2,
@@ -398,7 +398,7 @@
       answer: [0, 2],
       wrong: { 1: "A tiny error caught by the client's own control shows the control working.", 3: "The auditor's choice of tests says nothing about the control.", 4: "Leave planning is not a control deficiency as such." },
       why: "Indicators include fraud of any size involving senior management and failure to remedy significant deficiencies communicated before.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-03", o: "c2b", type: "mc", marks: 2, diff: 1,
@@ -412,7 +412,7 @@
       answer: 3,
       wrong: { 0: "ISA 265 requires a written communication for significant deficiencies.", 1: "The auditor's report is about the statements, not control deficiencies.", 2: "Communication does not depend on management's consent." },
       why: "ISA 265 requires significant deficiencies to be communicated in writing to those charged with governance on a timely basis.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-04", o: "c2b", type: "mc", marks: 2, diff: 2,
@@ -421,7 +421,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: the audit gives no opinion on internal control.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct." },
       why: "ISA 265 requires the communication to explain that the audit aimed at an opinion on the statements, not on internal control, and that only deficiencies identified are reported.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-05", o: "c2b", type: "mc", marks: 2, diff: 3,
@@ -435,7 +435,7 @@
       answer: 2,
       wrong: { 0: "Unchecked authority over credit notes is a missing control.", 1: "The fraud risk and a senior person's involvement make it important enough for governance.", 3: "A control deficiency is reported under ISA 265, not in the auditor's opinion as such." },
       why: "A senior person able to reduce revenue unchecked, with signs of related-party benefit, is highly susceptible to fraud, so it merits the attention of those charged with governance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-06", o: "c2b", type: "mc", marks: 2, diff: 2,
@@ -449,7 +449,7 @@
       answer: 0,
       wrong: { 1: "A breach of policy is not enough: the small amount exposed makes it unlikely to be significant.", 2: "Petty cash may be small, but the control still exists to stop loss.", 3: "A small control weakness does not by itself lead to a modified opinion." },
       why: "Fewer counts mean losses could go undetected longer, so it is a deficiency; with only $250 exposed it is unlikely to merit the attention of those charged with governance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-07", o: "c2b", type: "match", marks: 2, diff: 2,
@@ -462,7 +462,7 @@
       cols: ["Credit controller checks credit before the first order is accepted", "Number count sheets and check that all are returned", "Changes need a written request, a call-back and approval"],
       answer: [2, 0, 1],
       why: "Bank detail changes need independent verification to stop payment fraud; credit checks before acceptance cut bad debts; numbered sheets make sure every count is recorded.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-08", o: "c2b", type: "match", marks: 2, diff: 2,
@@ -475,7 +475,7 @@
       cols: ["Paying for goods not received", "Sales going unrecorded", "Fictitious employees being paid"],
       answer: [2, 0, 1],
       why: "Unchecked payroll changes allow false employees; unmatched invoices may be paid for goods never received; gaps in dispatch notes may hide goods sent but not invoiced.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-09", o: "c2b", type: "mc", marks: 2, diff: 2,
@@ -489,7 +489,7 @@
       answer: 1,
       wrong: { 0: "Enquiry alone is not enough evidence that the control operated.", 2: "Reviewing a total is analytical work, not a test of the control.", 3: "A supplier confirmation tests the balance, not the matching control." },
       why: "Inspecting a sample across the year for evidence of matching and sign-off tests whether the control operated effectively.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-10", o: "c2b", type: "mc", marks: 2, diff: 2,
@@ -503,7 +503,7 @@
       answer: 2,
       wrong: { 0: "The exposure is a key factor in judging significance.", 1: "Susceptibility to loss or fraud is a factor ISA 265 names.", 3: "The cause and frequency of exceptions is a factor." },
       why: "Significance depends on the deficiency itself (likelihood, amounts, fraud risk, frequency), not on who on the team found it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-11", o: "c2b", type: "mc", marks: 2, diff: 1,
@@ -517,7 +517,7 @@
       answer: 3,
       wrong: { 0: "A material misstatement is an error in the statements, not a control weakness.", 1: "Key audit matters are reported in the auditor's report of listed entities.", 2: "Control risk is a part of audit risk, not a reported weakness." },
       why: "ISA 265 defines a significant deficiency as a deficiency, or combination of deficiencies, that merits the attention of those charged with governance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-12", o: "c2b", type: "mc", marks: 2, diff: 3,
@@ -531,7 +531,7 @@
       answer: 2,
       wrong: { 0: "ISA 265 requires a description and an explanation of potential effects.", 1: "The context that the audit gives no opinion on controls is required.", 3: "The communication must explain that it covers only deficiencies found." },
       why: "The audit gives no assurance on internal control, so the communication must not say controls are effective overall.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-13", o: "c2b", type: "match", marks: 2, diff: 2,
@@ -545,7 +545,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 0, 1],
       why: "Significant deficiencies go in writing; significance depends on what could happen, and deficiencies can combine. The auditor tests only the controls it relies on and reports those found.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-14", o: "c2b", type: "mc", marks: 2, diff: 3,
@@ -559,7 +559,7 @@
       answer: 3,
       wrong: { 0: "The duty does not depend on management's plans to fix it.", 1: "Significant deficiencies must be communicated in writing.", 2: "The communication goes to those charged with governance, not the shareholders." },
       why: "ISA 265 requires significant deficiencies to be communicated in writing to those charged with governance; management's request cannot override this.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-15", o: "c2b", type: "mr", marks: 2, diff: 2,
@@ -574,7 +574,7 @@
       answer: [0, 2],
       wrong: { 1: "Enquiry alone does not show the control operated.", 3: "A bank confirmation tests the balance, not the signing control.", 4: "Recalculating totals does not test authorisation." },
       why: "Inspecting cheques for two signatures, and checking those signatories are authorised, gives evidence that the control operated as designed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // c2c: limitations of internal control
@@ -591,7 +591,7 @@
       answer: [0, 2],
       wrong: { 1: "Materiality is part of the audit, not a limitation of the client's controls.", 3: "The audit fee has nothing to do with the client's controls.", 4: "Bank confirmations are audit evidence, not a feature of internal control." },
       why: "Any system of internal control is limited by human error, collusion, management override and cost-benefit choices.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-02", o: "c2c", type: "match", marks: 2, diff: 2,
@@ -605,7 +605,7 @@
       cols: ["Collusion", "Management override", "Human error", "Cost against benefit"],
       answer: [0, 1, 2, 3],
       why: "Two people acting together is collusion; a director overruling procedures is override; a keying slip is human error; choosing not to install a control on cost grounds is cost against benefit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-03", o: "c2c", type: "mc", marks: 2, diff: 1,
@@ -614,7 +614,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: only reasonable assurance is possible.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct." },
       why: "Inherent limitations mean internal control gives only reasonable assurance, and people acting together can get round segregation of duties.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-04", o: "c2c", type: "mc", marks: 2, diff: 2,
@@ -628,7 +628,7 @@
       answer: 0,
       wrong: { 1: "No keying mistake is described.", 2: "No two people are described working together.", 3: "No decision about cost is described." },
       why: "Controls are built around routine transactions, so a one-off sale may pass outside them; the auditor gives such transactions extra attention.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-05", o: "c2c", type: "mc", marks: 2, diff: 1,
@@ -637,7 +637,7 @@
       answer: 1,
       wrong: { 0: "No system can give absolute assurance.", 2: "Negative assurance is a form of review conclusion, not a feature of controls.", 3: "Full assurance means the same as absolute, which is not possible." },
       why: "Human error, collusion, override and cost-benefit choices mean internal control can only give reasonable assurance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-06", o: "c2c", type: "mc", marks: 2, diff: 2,
@@ -651,7 +651,7 @@
       answer: 3,
       wrong: { 0: "Small companies usually have few layers of approval.", 1: "Small companies rarely have internal audit at all.", 2: "No system covers every unusual transaction, whatever its size." },
       why: "With so few staff, incompatible duties often fall to the same person; owner review may compensate.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-07", o: "c2c", type: "mc", marks: 2, diff: 1,
@@ -665,7 +665,7 @@
       answer: 3,
       wrong: { 0: "Human error is an inherent limitation.", 1: "Management override is an inherent limitation.", 2: "Collusion is an inherent limitation." },
       why: "External testing is part of the audit, not a weakness of the client's controls; the others are limitations every system faces.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-08", o: "c2c", type: "mc", marks: 2, diff: 2,
@@ -679,7 +679,7 @@
       answer: 0,
       wrong: { 1: "No one is described working together to defeat controls.", 2: "No manager is described bypassing controls.", 3: "No faulty decision by a person is described." },
       why: "Controls designed for the old process no longer fit the new one; changes in systems or conditions can make controls inadequate.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-09", o: "c2c", type: "match", marks: 2, diff: 2,
@@ -693,7 +693,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 0, 1],
       why: "Override, collusion and cost-benefit choices limit every system. The auditor must still understand controls to assess risk, whatever their limitations.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-10", o: "c2c", type: "mc", marks: 2, diff: 2,
@@ -707,7 +707,7 @@
       answer: 1,
       wrong: { 0: "Controls can still be tested and relied on to reduce substantive work.", 2: "Designing client controls is management's job.", 3: "All the limitations, not just override, affect the reliance placed." },
       why: "Because controls give only reasonable assurance, ISA 330 requires some substantive procedures for every material class, balance and disclosure.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-11", o: "c2c", type: "mc", marks: 2, diff: 3,
@@ -721,7 +721,7 @@
       answer: 3,
       wrong: { 0: "Only one person was involved.", 1: "The control was applied; its cost was not the issue.", 2: "The manager applied the control rather than bypassing it." },
       why: "The control was followed, but the decision was based on a mistaken judgement; judgements in decision-making can be faulty.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-12", o: "c2c", type: "mr", marks: 2, diff: 2,
@@ -736,7 +736,7 @@
       answer: [0, 2],
       wrong: { 1: "Sole power over journals makes override easier.", 3: "Removing review leaves override undetected.", 4: "Profit-based bonuses raise the incentive to override controls." },
       why: "Independent oversight by an audit committee, and internal audit reporting to it rather than to management, make override harder to hide.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-13", o: "c2c", type: "mc", marks: 2, diff: 2,
@@ -745,7 +745,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: the owner can bypass controls.", 1: "Statement 1 is also correct: owner review is a common compensating control.", 3: "Both statements are correct." },
       why: "Owner review can compensate for few staff, but an owner who controls everything can also override controls, so both effects matter to the auditor.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-14", o: "c2c", type: "mc", marks: 2, diff: 2,
@@ -758,8 +758,8 @@
       ],
       answer: 2,
       wrong: { 0: "The payments were ordinary; the problem was the control being switched off.", 1: "No decision about the control's cost is described.", 3: "The control still fitted the process; it was deliberately disabled." },
-      why: "Programmed controls can be circumvented by people with access to change them, which is why access rights and change controls matter.",
-      rev: []
+      why: "Programmed controls can be circumvented by people with access to change them, which is why access rights and change controls matter. An IT administrator is not management, so this is not management override, which is in any case not among the options.",
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-15", o: "c2c", type: "mc", marks: 2, diff: 1,
@@ -773,7 +773,7 @@
       answer: 0,
       wrong: { 1: "Testing by the auditor does not limit the client's controls.", 2: "All entities have some internal control.", 3: "The limit comes from the nature of controls, not from law." },
       why: "Inherent limitations, including human error, faulty judgement, collusion, override and cost-benefit choices, prevent any system from giving absolute assurance.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -793,7 +793,7 @@
           answer: 0,
           wrong: { 1: "A system over three departments with five documents is too complex for a short note.", 2: "The understanding must be documented.", 3: "Last year's notes may not reflect the current system." },
           why: "A flowchart shows documents moving between the quay office, cold store and accounts, so gaps such as missing segregation are easy to see.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c2-01-2", type: "match", marks: 2, diff: 2,
@@ -807,7 +807,7 @@
           cols: ["Yes", "No"],
           answer: [0, 0, 1, 0],
           why: "Unreceipted cash, combined duties and unchecked bank details are deficiencies. The approval control over large invoices operated in every case tested.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c2-01-3", type: "mc", marks: 2, diff: 2,
@@ -821,7 +821,7 @@
           answer: 0,
           wrong: { 1: "A link to the bank alone does not make a deficiency significant.", 2: "The auditor raised it last year; the finance director did not.", 3: "When a deficiency is found does not decide its significance." },
           why: "Failure to remedy a significant deficiency communicated before is an indicator of a significant deficiency, and unchecked bank detail changes expose the company to payment fraud.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c2-01-4", type: "mr", marks: 2, diff: 2,
@@ -836,7 +836,7 @@
           answer: [0, 2],
           wrong: { 1: "A deputy doing the same combined tasks leaves the duties unsplit.", 3: "Authorising client transactions is a management task that would threaten the auditor's independence.", 4: "Yearly batch authorisation is too late to stop wrong payments." },
           why: "Splitting recording of receipts from authorising payment, with independent matching of invoices to goods received, restores segregation of duties.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c2-01-5", type: "mc", marks: 2, diff: 2,
@@ -850,10 +850,10 @@
           answer: 3,
           wrong: { 0: "Override is a manager bypassing controls, not staff working together.", 1: "He is not describing a decision about cost.", 2: "He is not describing unusual transactions." },
           why: "Staff working together against controls is collusion, which can defeat segregation of duties however well it is designed.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   cr: []
