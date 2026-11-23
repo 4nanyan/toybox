@@ -1,4 +1,4 @@
-// ACCA FR part B9: Reporting financial performance (IFRS 5, IAS 1 material items, IAS 8, IAS 33, IFRS S1). Original
+// ACCA FR part B9: Reporting financial performance (IFRS 5, IFRS 18 material items, IAS 8, IAS 33, IFRS S1). Original
 // content (see acca/tools/FORMAT.md).
 (window.ACCA_FR_DATA = window.ACCA_FR_DATA || {}).b9 = {
   lessons: {
@@ -59,16 +59,16 @@
     },
     b9b: {
       cap: "Material items",
-      tldr: "Material income and expense items are disclosed on their own, by nature and amount, in profit or loss or the notes; none is extraordinary.",
+      tldr: "Material income and expense items are disclosed on their own, by nature and amount, in the statement or in the notes, within profit or loss.",
       icon: "search",
       points: [
-        { h: "The rule", t: "When an item of income or expense is **material**, its nature and amount are disclosed **separately**, on the face of the statement of profit or loss or in the notes." },
+        { h: "The rule", t: "Under **IFRS 18**, when an item of income or expense is **material**, its nature and amount are presented **separately** in the statement of profit or loss or disclosed in the notes." },
         { h: "What material means", t: "Information is material if omitting, misstating or obscuring it could reasonably be expected to **influence the decisions** of the primary users of the financial statements." },
         { h: "Size and nature", t: "Materiality depends on **size or nature**. A small amount can be material because of what it is, such as a payment to a director." },
         { h: "Typical items", t: "Write-downs of **inventory** to net realisable value or of property, plant and equipment to recoverable amount, and their reversals; **restructuring** costs; disposals of assets and investments." },
-        { h: "More typical items", t: "**Discontinued operations**, settlements of **litigation** and other reversals of provisions." },
+        { h: "More typical items", t: "Settlements of **litigation** and other **reversals of provisions**." },
         { h: "Still in profit or loss", t: "These items stay in profit or loss for the period. They are shown apart so users see them, not moved to other comprehensive income or retained earnings." },
-        { h: "No extraordinary items", t: "IAS 1 forbids calling any item **extraordinary**, on the face of the statements or in the notes. Unusual items are disclosed, not set outside profit." }
+        { h: "Still in its category", t: "A material item stays in its IFRS 18 **category**: an inventory write-down or a gain on selling a factory is in the **operating** category, so it is part of operating profit." }
       ],
       visual: {
         kind: "compare", title: "Disclosed on its own or not?",
@@ -84,7 +84,7 @@
       terms: [
         { t: "Material", d: "Information is material if omitting, misstating or obscuring it could reasonably be expected to influence users' decisions." },
         { t: "Net realisable value", d: "The estimated selling price less the estimated costs to complete and sell." },
-        { t: "Extraordinary item", d: "A label for unusual income or expense that IAS 1 forbids in IFRS financial statements." },
+        { t: "Operating category", d: "The IFRS 18 category of the statement of profit or loss for income and expenses not classified in investing, financing, income taxes or discontinued operations." },
         { t: "Restructuring", d: "A programme planned and controlled by management that materially changes the scope or manner of a business." }
       ],
       example: {
@@ -99,15 +99,15 @@
       },
       traps: [
         { wrong: "Material items go to other comprehensive income.", right: "They stay in profit or loss; they are only shown apart." },
-        { wrong: "An unusual item can be shown as extraordinary.", right: "IAS 1 forbids extraordinary items anywhere in the statements." },
+        { wrong: "Showing an item apart takes it out of operating profit.", right: "It stays in its IFRS 18 category; it is only shown or disclosed apart." },
         { wrong: "Only large amounts can be material.", right: "Nature matters too: a small item can be material." },
         { wrong: "Separate disclosure must be on the face.", right: "It can be on the face or in the notes." }
       ],
       check: {
         q: "Where may the nature and amount of a material item of expense be disclosed?",
-        options: ["Only in the statement of changes in equity", "In the statement of profit or loss or in the notes", "As an extraordinary item below profit for the year"],
+        options: ["Only in the statement of changes in equity", "In the statement of profit or loss or in the notes", "In other comprehensive income, outside profit"],
         answer: 1,
-        why: "IAS 1 allows separate disclosure on the face or in the notes; extraordinary items are forbidden."
+        why: "IFRS 18 allows separate presentation in the statement or disclosure in the notes; the item stays in profit or loss."
       }
     },
     b9c: {
@@ -418,11 +418,11 @@
       options: [
         "Its revenue and expenses added line by line into each of the figures for continuing operations",
         "A single post-tax amount for its result and any remeasurement or disposal gain or loss",
-        "Its result shown below profit for the year as an extraordinary item",
+        "Its result shown in other comprehensive income, outside profit",
         "Nothing on the face: only a note listing the assets to be sold"
       ],
       answer: 1,
-      wrong: { 0: "Mixing the figures into continuing lines would hide exactly what IFRS 5 wants users to see.", 2: "IAS 1 forbids extraordinary items, and the result is part of profit for the year.", 3: "A single amount must appear on the face; the analysis may be in the notes." },
+      wrong: { 0: "Mixing the figures into continuing lines would hide exactly what IFRS 5 wants users to see.", 2: "The result is part of profit for the year, not other comprehensive income.", 3: "A single amount must appear on the face; the analysis may be in the notes." },
       why: "IFRS 5 requires one amount on the face: the post-tax profit or loss of the discontinued operation plus the post-tax gain or loss on remeasurement to fair value less costs to sell or on disposal.",
       rev: []
     },
@@ -531,10 +531,10 @@
       why: "Depreciation runs only to classification. The asset is then remeasured at the lower of carrying amount and fair value less costs to sell at each reporting date, with any further fall an impairment loss.",
       rev: []
     },
-    // b9b: material items disclosed separately (IAS 1)
+    // b9b: material items disclosed separately (IFRS 18)
     {
       id: "b9b-01", o: "b9b", type: "mr", marks: 2, diff: 1,
-      stem: "Which TWO of the following does IAS 1 give as examples of items whose nature and amount are disclosed separately when material?",
+      stem: "Which TWO of the following does IFRS 18 give as examples of items whose nature and amount are disclosed separately when material?",
       options: [
         "The depreciation charge for the year",
         "A write-down of inventory to net realisable value",
@@ -543,27 +543,27 @@
         "Monthly rent paid on the head office"
       ],
       answer: [1, 3],
-      wrong: { 0: "Depreciation is a routine expense presented in its usual line, not an IAS 1 example of separate disclosure.", 2: "Dividends are distributions to owners shown in equity, not income or expense.", 4: "Rent is a routine operating expense." },
-      why: "IAS 1 lists write-downs of inventory or property, plant and equipment, restructurings, disposals, discontinued operations, litigation settlements and reversals of provisions among items to disclose separately when material.",
+      wrong: { 0: "Depreciation is a routine expense presented in its usual line, not an IFRS 18 example of separate disclosure.", 2: "Dividends are distributions to owners shown in equity, not income or expense.", 4: "Rent is a routine operating expense." },
+      why: "IFRS 18 gives write-downs of inventory or property, plant and equipment, restructurings, disposals, litigation settlements and reversals of provisions as examples of items to show separately when material.",
       rev: []
     },
     {
       id: "b9b-02", o: "b9b", type: "mc", marks: 2, diff: 1,
-      stem: "How does IAS 1 allow an entity to present an item it regards as extraordinary?",
+      stem: "Ashgill Co is a manufacturer. Under IFRS 18, in which category of its statement of profit or loss is a material write-down of its inventory to net realisable value included?",
       options: [
-        "Below profit for the year, as an extraordinary item",
-        "In other comprehensive income, as an extraordinary item",
-        "In the notes only, labelled as extraordinary",
-        "Not as extraordinary at all, on the face or in the notes"
+        "The investing category",
+        "The financing category",
+        "The income taxes category",
+        "The operating category"
       ],
       answer: 3,
-      wrong: { 0: "Extraordinary items were removed from IFRS; they cannot appear below profit.", 1: "Other comprehensive income holds items another IFRS sends there, not extraordinary items.", 2: "The ban covers the notes as well as the face of the statements." },
-      why: "IAS 1 forbids presenting any item of income or expense as extraordinary, either in the statements or in the notes. A material unusual item is disclosed separately within profit or loss.",
+      wrong: { 0: "Investing covers income and expenses from assets that earn a return on their own, such as investment property, not trading inventory.", 1: "Financing covers income and expenses from raising finance, such as interest on borrowings.", 2: "Income taxes holds only the tax expense or income." },
+      why: "Inventory is used in the main business activities, so the write-down is in the operating category. Being material, its nature and amount are shown separately, but it still forms part of operating profit.",
       rev: []
     },
     {
       id: "b9b-03", o: "b9b", type: "mc", marks: 2, diff: 1,
-      stem: "Where does IAS 1 require the nature and amount of a material item of income or expense to be disclosed?",
+      stem: "Where does IFRS 18 require the nature and amount of a material item of income or expense to be disclosed?",
       options: [
         "Only on the face of the statement of profit or loss",
         "On the face of the statement of profit or loss or in the notes",
@@ -572,7 +572,7 @@
       ],
       answer: 1,
       wrong: { 0: "Disclosure in the notes is also allowed.", 2: "Income and expenses belong in profit or loss, not the statement of changes in equity.", 3: "The disclosure is part of the financial statements, not a separate report." },
-      why: "IAS 1 requires separate disclosure of the nature and amount of material items, and allows it either in the statement of profit or loss or in the notes.",
+      why: "IFRS 18 requires the nature and amount of material items to be shown separately, either presented in the statement of profit or loss or disclosed in the notes.",
       rev: []
     },
     {
@@ -600,7 +600,7 @@
       ],
       answer: 1,
       wrong: { 0: "A percentage is only a rule of thumb; IFRS defines materiality by its effect on users' decisions.", 2: "The entity's own judgement of materiality decides, not a request from the auditors.", 3: "Items from ordinary activities can be material too, and unusual items can be immaterial." },
-      why: "IAS 1 and the Conceptual Framework define information as material if omitting, misstating or obscuring it could reasonably be expected to influence the decisions primary users make on the basis of the statements.",
+      why: "IFRS Accounting Standards and the Conceptual Framework define information as material if omitting, misstating or obscuring it could reasonably be expected to influence the decisions primary users make on the basis of the statements.",
       rev: []
     },
     {
@@ -618,7 +618,7 @@
       options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: material items stay in profit or loss.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: the face of the statement is one of the two places allowed." },
-      why: "IAS 1 allows a material item on the face of the statement of profit or loss or in the notes. Other comprehensive income holds only items another IFRS sends there, not unusual expenses.",
+      why: "IFRS 18 allows a material item on the face of the statement of profit or loss or in the notes. Other comprehensive income holds only items another IFRS sends there, not unusual expenses.",
       rev: []
     },
     {
@@ -627,11 +627,11 @@
       options: [
         "It is immaterial, because it is under 1% of profit",
         "It may be material by its nature, whatever its size",
-        "It must be shown as an extraordinary item",
+        "It must be taken to other comprehensive income",
         "It must be charged directly to retained earnings"
       ],
       answer: 1,
-      wrong: { 0: "Size is not the only test; the nature of a payment to a director can make it material.", 2: "IAS 1 forbids extraordinary items.", 3: "An expense of the period belongs in profit or loss." },
+      wrong: { 0: "Size is not the only test; the nature of a payment to a director can make it material.", 2: "An expense of the period belongs in profit or loss, not other comprehensive income.", 3: "Retained earnings are not used for the period's expenses." },
       why: "Materiality depends on nature as well as size. A payment to a director's company for no service is the kind of item users would want to know about, whatever its amount.",
       rev: []
     },
@@ -646,7 +646,7 @@
       ],
       answer: 0,
       wrong: { 1: "The provision was a reasonable estimate when made; a later change in the outcome is not an error.", 2: "Releasing a provision is income in profit or loss, not other comprehensive income.", 3: "Share premium arises only on issuing shares." },
-      why: "A provision that is no longer needed is reversed through profit or loss in the period. A reversal of a provision is one of IAS 1's examples of an item disclosed separately when material.",
+      why: "A provision that is no longer needed is reversed through profit or loss in the period. A reversal of a provision is one of IFRS 18's examples of an item shown separately when material.",
       rev: []
     },
     {
@@ -659,8 +659,8 @@
         "Proceeds of $3.4 million credited to retained earnings"
       ],
       answer: 2,
-      wrong: { 0: "Selling a factory is not an ordinary sale of goods; IAS 1 reports the net gain, not gross revenue.", 1: "A disposal gain goes to profit or loss; a revaluation surplus is transferred within equity, not used for the gain.", 3: "The proceeds are not equity; only the gain is income." },
-      why: "Gains on disposal of non-current assets are reported net, proceeds less carrying amount, in profit or loss. A material disposal is one of IAS 1's examples for separate disclosure.",
+      wrong: { 0: "Selling a factory is not an ordinary sale of goods; gains on disposal are reported net, not as gross revenue.", 1: "A disposal gain goes to profit or loss; a revaluation surplus is transferred within equity, not used for the gain.", 3: "The proceeds are not equity; only the gain is income." },
+      why: "Gains on disposal of non-current assets are reported net, proceeds less carrying amount, in profit or loss. A material disposal is one of IFRS 18's examples for separate disclosure.",
       rev: []
     },
     {
@@ -675,12 +675,12 @@
       ],
       answer: [0, 2],
       wrong: { 1: "Material items remain in profit and in the earnings for basic EPS.", 3: "Disclosure does not change the tax charge.", 4: "They remain in profit for the year; they are only shown apart." },
-      why: "IAS 1 asks for separate disclosure so that users can understand the period's performance and judge how much of it is likely to recur.",
+      why: "IFRS 18 asks for separate disclosure so that users can understand the period's performance and judge how much of it is likely to recur.",
       rev: []
     },
     {
       id: "b9b-12", o: "b9b", type: "match", marks: 2, diff: 2,
-      stem: "Is each statement about the presentation of income and expenses under IAS 1 true or false?",
+      stem: "Is each statement about the presentation of income and expenses under IFRS 18 true or false?",
       rows: [
         "Restructuring costs, when material, are disclosed separately",
         "An item can be material because of its nature even if small",
@@ -689,7 +689,7 @@
       ],
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
-      why: "Restructurings are an IAS 1 example and nature alone can make an item material. Nothing is shown outside profit as extraordinary, and reversals of write-downs are also listed for separate disclosure.",
+      why: "Restructurings are an IFRS 18 example and nature alone can make an item material. Unusual items stay within profit or loss, and reversals of write-downs are also examples for separate disclosure.",
       rev: []
     },
     {
@@ -702,22 +702,22 @@
         "$600,000, the impairment write-down"
       ],
       answer: 3,
-      wrong: { 0: "Routine repairs are a normal expense and are not added to the write-down.", 1: "Small routine repairs are not a material item; the write-down is.", 2: "A write-down of 30% of profit is material, and IAS 1 lists such write-downs." },
-      why: "A write-down of property, plant and equipment to recoverable amount is an IAS 1 example; $0.6 million against $2.0 million of profit is material. Routine repairs stay in their usual expense line.",
+      wrong: { 0: "Routine repairs are a normal expense and are not added to the write-down.", 1: "Small routine repairs are not a material item; the write-down is.", 2: "A write-down of 30% of profit is material, and IFRS 18 gives such write-downs as an example." },
+      why: "A write-down of property, plant and equipment to recoverable amount is an IFRS 18 example; $0.6 million against $2.0 million of profit is material. Routine repairs stay in their usual expense line.",
       rev: []
     },
     {
       id: "b9b-14", o: "b9b", type: "mc", marks: 2, diff: 2,
-      stem: "Which of the following is NOT one of the circumstances IAS 1 lists as giving rise to separate disclosure of income and expense?",
+      stem: "Which of the following is NOT one of the circumstances IFRS 18 gives as examples of giving rise to separate disclosure of income and expense?",
       options: [
         "Restructuring of the entity's activities",
         "Disposals of investments",
-        "Discontinued operations",
+        "Settlements of litigation",
         "An increase in the price of a main raw material"
       ],
       answer: 3,
-      wrong: { 0: "Restructuring is listed by IAS 1.", 1: "Disposals of investments are listed by IAS 1.", 2: "Discontinued operations are listed by IAS 1." },
-      why: "IAS 1 lists write-downs and reversals, restructurings, disposals of property, plant and equipment and of investments, discontinued operations, litigation settlements and other reversals of provisions. A rise in a material price is an ordinary cost.",
+      wrong: { 0: "Restructuring is one of the IFRS 18 examples.", 1: "Disposals of investments are one of the IFRS 18 examples.", 2: "Litigation settlements are one of the IFRS 18 examples." },
+      why: "IFRS 18's examples are write-downs and reversals, restructurings, disposals of property, plant and equipment and of investments, litigation settlements and other reversals of provisions. A rise in a material price is an ordinary cost.",
       rev: []
     },
     // b9c: accounting policies, estimates and errors (IAS 8)
