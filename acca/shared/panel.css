@@ -65,3 +65,11 @@
 .ap-plan-edit summary { font-size: 13px; font-weight: 700; color: var(--c); cursor: pointer; min-height: 32px; display: flex; align-items: center; }
 .ap-plan-edit[open] summary { margin-bottom: 8px; }
 .ap-plan-edit .btn-text { margin-top: 8px; font-size: 13px; }
+.ap-today { margin: 0 0 12px; padding: 12px 14px; border-radius: 14px; background: rgba(var(--c-rgb), 0.07); }
+.ap-today-top { display: flex; justify-content: space-between; align-items: baseline; font-size: 15px; }
+.ap-today-top span { font-weight: 800; color: var(--c); }
+.ap-today.done .ap-today-top span { color: var(--good); }
+.ap-today-bar { height: 8px; margin: 8px 0 6px; border-radius: 4px; background: rgba(var(--c-rgb), 0.12); overflow: hidden; }
+.ap-today-bar i { display: block; height: 100%; border-radius: 4px; background: var(--c); transition: width 0.3s; }
+.ap-today.done .ap-today-bar i { background: var(--good); }
+.ap-today em { font-style: normal; font-size: 13px; color: var(--text-2); }
