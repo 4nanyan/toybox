@@ -138,15 +138,15 @@
         { t: "Coupon", d: "The interest rate stated on a loan note and paid on its nominal value." }
       ],
       example: {
-        scenario: "On 1 January 20X1 Bramley Co issues $1,000,000 of 5% loan notes at par, with issue costs of $42,000. Interest is paid each 31 December and the notes are redeemed at par after five years. The effective interest rate is 6%.",
+        scenario: "On 1 January 20X1 Bramley Co issues $1,000,000 of 4% loan notes at a discount, receiving net proceeds of $930,698 after issue costs. Interest is paid each 31 December and the notes are redeemed at par after four years. The effective interest rate is 6%.",
         steps: [
-          "Opening balance = $1,000,000 - $42,000 = $958,000.",
-          "Finance cost for 20X1 = $958,000 x 6% = $57,480, charged to profit or loss.",
-          "Cash paid = $1,000,000 x 5% = $50,000.",
-          "Closing balance = $958,000 + $57,480 - $50,000 = $965,480.",
-          "Over five years the finance costs total 5 x $50,000 + $1,000,000 - $958,000 = $292,000."
+          "Opening balance = the net proceeds = $930,698.",
+          "Finance cost for 20X1 = $930,698 x 6% = $55,842, charged to profit or loss.",
+          "Cash paid = $1,000,000 x 4% = $40,000.",
+          "Closing balance = $930,698 + $55,842 - $40,000 = $946,540.",
+          "Over four years the finance costs total 4 x $40,000 + $1,000,000 - $930,698 = $229,302."
         ],
-        answer: "The liability starts at $958,000, the 20X1 finance cost is $57,480 and the loan stands at $965,480 at 31 December 20X1."
+        answer: "The liability starts at $930,698, the 20X1 finance cost is $55,842 and the loan stands at $946,540 at 31 December 20X1."
       },
       traps: [
         { wrong: "The finance cost is the coupon paid.", right: "It is the effective rate on the opening balance; the coupon is only the cash." },
@@ -326,7 +326,7 @@
       answer: 1,
       wrong: { 0: "Inventory and buildings can be sold for cash but are not financial instruments.", 2: "Instruments need not be traded; a trade receivable is one.", 3: "Many instruments are at amortised cost, and fair value is used for non-financial assets too." },
       why: "A financial instrument is a contract that creates a financial asset for one party and a financial liability or equity instrument for the other.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5a-02", o: "b5a", type: "mr", marks: 2, diff: 1,
@@ -335,7 +335,7 @@
       answer: [0, 3],
       wrong: { 1: "A prepayment will be received as a service, not as cash.", 2: "Inventory is a physical asset, not a contractual right to cash.", 4: "Vans are property, plant and equipment, not a contract." },
       why: "A trade receivable is a contractual right to receive cash, and shares in another entity are an equity instrument of that entity; both are financial assets.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5a-03", o: "b5a", type: "match", marks: 2, diff: 2,
@@ -344,7 +344,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 1, 0],
       why: "Payables and the bank loan are contractual obligations to pay cash. Income tax arises from law, not contract, and customer deposits are settled by delivering goods.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5a-04", o: "b5a", type: "mc", marks: 2, diff: 2,
@@ -353,7 +353,7 @@
       answer: 1,
       wrong: { 0: "Size varies; many companies hold few instruments.", 2: "Many financial instruments are held at amortised cost.", 3: "Accounting standards are not set by tax law." },
       why: "Instruments such as derivatives can carry large risks for little or no initial cost. Rules on recognition, measurement, presentation and disclosure stop such risks being kept out of view.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5a-05", o: "b5a", type: "match", marks: 2, diff: 2,
@@ -362,7 +362,7 @@
       cols: ["IAS 32", "IFRS 9", "IFRS 7"],
       answer: [0, 1, 2],
       why: "IAS 32 covers presentation, including the liability or equity split; IFRS 9 covers recognition and measurement; IFRS 7 covers disclosures.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5a-06", o: "b5a", type: "mc", marks: 2, diff: 2,
@@ -371,7 +371,7 @@
       answer: 3,
       wrong: { 0: "Loan notes are a contractual obligation to pay cash.", 1: "An overdraft is a contractual obligation to repay the bank.", 2: "Trade payables are a contractual obligation to pay cash." },
       why: "A warranty is settled by providing repairs or replacement goods, not by delivering cash or another financial asset, so it is a provision, not a financial liability.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5a-07", o: "b5a", type: "mc", marks: 2, diff: 1,
@@ -380,7 +380,7 @@
       answer: 0,
       wrong: { 1: "Statement 1 is correct and statement 2 is not.", 2: "A prepayment brings a service, not cash, so statement 2 is wrong.", 3: "Statement 1 is correct: cash is named as a financial asset." },
       why: "Cash is a financial asset. A prepayment gives a right to receive a service, not cash or another financial asset.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5a-08", o: "b5a", type: "mc", marks: 2, diff: 2,
@@ -389,7 +389,7 @@
       answer: 3,
       wrong: { 0: "A trade receivable exists before any cash is received.", 1: "Many instruments are never traded.", 2: "Recognition is not deferred to the reporting date." },
       why: "IFRS 9 recognises an instrument when the entity becomes a party to its contractual provisions.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5a-09", o: "b5a", type: "mc", marks: 2, diff: 1,
@@ -398,7 +398,7 @@
       answer: 1,
       wrong: { 0: "Equity need not give control; a single ordinary share is equity.", 2: "Security relates to lenders, who hold liabilities.", 3: "Preference shares may be liabilities; equity is defined by being residual." },
       why: "Equity is what is left for the owners after all liabilities: a residual interest.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5a-10", o: "b5a", type: "mr", marks: 2, diff: 2,
@@ -407,7 +407,7 @@
       answer: [1, 3],
       wrong: { 0: "A loan made is a contractual right to receive cash: a financial asset.", 2: "Shares held are an equity instrument of another entity: a financial asset.", 4: "An overdraft is a contractual obligation to pay cash: a financial liability." },
       why: "Income tax is imposed by law, not by contract, and inventory is a physical asset; neither is a financial instrument.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5a-11", o: "b5a", type: "mc", marks: 2, diff: 2,
@@ -416,7 +416,7 @@
       answer: 0,
       wrong: { 1: "Linmouth must repay the cash, so it has a liability, not equity.", 2: "The loan is repaid in cash, not in goods or services.", 3: "A loan is a contract to pay cash, whether or not goods are traded." },
       why: "Harrowby has a contractual right to receive cash and Linmouth a contractual obligation to pay it, so the one contract is a financial asset and a financial liability.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5a-12", o: "b5a", type: "match", marks: 2, diff: 2,
@@ -425,7 +425,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Financial assets and liabilities arise from contracts to receive or pay cash. A legal obligation such as tax is not one. Issued ordinary shares are equity. PPE is a physical asset.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5b-01", o: "b5b", type: "mc", marks: 2, diff: 1,
@@ -434,7 +434,7 @@
       answer: 1,
       wrong: { 0: "The obligation to redeem for cash makes them a liability, whatever their name.", 2: "There is no conversion option, so there is no equity component.", 3: "The issuer owes the money; it is not an asset of the issuer." },
       why: "IAS 32 looks at substance: a contractual obligation to pay cash in 20X9 makes the shares a financial liability, non-current until within a year of redemption.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5b-02", o: "b5b", type: "match", marks: 2, diff: 2,
@@ -443,7 +443,7 @@
       cols: ["Equity", "Liability", "Liability and equity"],
       answer: [0, 1, 0, 2],
       why: "Ordinary and discretionary irredeemable shares carry no obligation to pay: equity. A holder's right to redeem creates an obligation: liability. A convertible has both parts.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5b-03", o: "b5b", type: "mc", marks: 2, diff: 1,
@@ -452,7 +452,7 @@
       answer: 3,
       wrong: { 0: "Only distributions on equity go through changes in equity.", 1: "The payment reduces the liability; the cost is charged to profit or loss.", 2: "Finance costs on liabilities are in profit or loss, not OCI." },
       why: "Payments on an instrument classed as a liability are a cost of borrowing, so they are finance costs in profit or loss.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5b-04", o: "b5b", type: "num", marks: 2, diff: 2,
@@ -464,7 +464,7 @@
         "The ordinary dividend of $300,000 is a distribution of equity, not a finance cost."
       ],
       why: "Dividends on redeemable preference shares are finance costs; ordinary dividends go through the statement of changes in equity.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5b-05", o: "b5b", type: "mc", marks: 2, diff: 2,
@@ -473,7 +473,7 @@
       answer: 1,
       wrong: { 0: "Legal form does not decide it; redeemable shares are liabilities.", 2: "Votes do not decide it; non-voting shares can be equity.", 3: "Ordinary shareholders are often paid every year, yet their shares are equity because payment is not obligatory." },
       why: "IAS 32 classifies by substance: an obligation the issuer cannot avoid to deliver cash or another financial asset makes the instrument a liability.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5b-06", o: "b5b", type: "mr", marks: 2, diff: 2,
@@ -482,7 +482,7 @@
       answer: [0, 3],
       wrong: { 1: "Discretionary dividends create no obligation, which points to equity.", 2: "Voting rights do not decide the classification.", 4: "The legal description does not override the substance." },
       why: "Both a fixed redemption date and a holder's right to redemption leave the issuer unable to avoid paying cash, which is the mark of a liability.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5b-07", o: "b5b", type: "mc", marks: 2, diff: 2,
@@ -491,7 +491,7 @@
       answer: 3,
       wrong: { 0: "Hartwell need never repay the shares or pay a dividend, so there is no liability.", 1: "A dividend on equity is a distribution, not a finance cost.", 2: "With no obligation to pay, the shares are not a liability." },
       why: "With no obligation to redeem and dividends at the directors' discretion, the shares are equity, and their dividends are distributions shown in the statement of changes in equity.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5b-08", o: "b5b", type: "mc", marks: 2, diff: 2,
@@ -500,7 +500,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: legal form does not decide the classification.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct: substance decides." },
       why: "IAS 32 classifies by the substance of the contract, not its legal form; an obligation to pay cash makes a liability.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5b-09", o: "b5b", type: "num", marks: 2, diff: 2,
@@ -512,7 +512,7 @@
         "Equity = 500 + 100 + 340 = 940."
       ],
       why: "Redeemable preference shares oblige Kimber to pay cash, so they are a liability; equity is the ordinary shares, share premium and retained earnings.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5b-10", o: "b5b", type: "mc", marks: 2, diff: 1,
@@ -521,7 +521,7 @@
       answer: 0,
       wrong: { 1: "They are a liability, so they are not part of share capital in equity.", 2: "They are not due within twelve months.", 3: "Equity holds no part of them, as there is no conversion option." },
       why: "They are a financial liability due in more than a year, so they are a non-current liability.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5b-11", o: "b5b", type: "match", marks: 2, diff: 2,
@@ -530,7 +530,7 @@
       cols: ["Finance cost in profit or loss", "Statement of changes in equity"],
       answer: [0, 0, 1, 1],
       why: "Payments on liabilities (loan notes and redeemable preference shares) are finance costs. Payments on equity (ordinary and discretionary irredeemable shares) are distributions in changes in equity.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5b-12", o: "b5b", type: "mc", marks: 2, diff: 2,
@@ -539,7 +539,7 @@
       answer: 1,
       wrong: { 0: "Moving an item from equity to debt raises gearing, and the dividends become a charge.", 2: "The preference dividends become finance costs, so profit before tax falls.", 3: "Both the debt and the finance cost increase." },
       why: "As a liability the shares add to debt, raising gearing, and their dividends become finance costs in profit or loss, lowering profit before tax.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5b-13", o: "b5b", type: "mc", marks: 2, diff: 2,
@@ -548,7 +548,7 @@
       answer: 2,
       wrong: { 0: "Ordinary shares are a residual interest: equity.", 1: "There is no obligation to pay, so they are equity.", 3: "The conversion option is the equity part of a compound instrument." },
       why: "If the holder can demand redemption, the issuer cannot avoid paying cash, so the shares are a financial liability.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5c-01", o: "b5c", type: "num", marks: 2, diff: 2,
@@ -561,7 +561,7 @@
         "Issue costs are deducted from share premium: $520,000 - $15,000 = $505,000."
       ],
       why: "Share capital takes the nominal value and share premium the excess. Costs of issuing equity are deducted from equity, here share premium, not charged to profit or loss.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5c-02", o: "b5c", type: "mc", marks: 2, diff: 1,
@@ -570,27 +570,27 @@
       answer: 3,
       wrong: { 0: "Share capital takes only the nominal value; the excess is share premium.", 1: "Amounts received from owners for shares are equity, never income.", 2: "This swaps the nominal value and the premium." },
       why: "Share capital = 100,000 x $1 = $100,000; share premium = 100,000 x $1.50 = $150,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5c-03", o: "b5c", type: "num", marks: 2, diff: 2,
-      stem: "On 1 January 20X1 Digby Co issues $1,000,000 of 5% loan notes at par, with issue costs of $42,000. Interest is paid each 31 December and the notes are redeemable at par after five years. The effective interest rate is 6%. What is the finance cost for 20X1? Give your answer to the nearest $.",
-      answer: { value: 57480, dp: 0, unit: "$" },
+      stem: "On 1 January 20X1 Digby Co issues $1,000,000 of 5% loan notes at par, with issue costs of $42,124. Interest is paid each 31 December and the notes are redeemable at par after five years. The effective interest rate is 6%. What is the finance cost for 20X1? Give your answer to the nearest $.",
+      answer: { value: 57473, dp: 0, unit: "$" },
       steps: [
-        "Opening carrying amount = $1,000,000 - $42,000 = $958,000.",
-        "Finance cost = $958,000 x 6% = $57,480."
+        "Opening carrying amount = $1,000,000 - $42,124 = $957,876.",
+        "Finance cost = $957,876 x 6% = $57,472.56, that is $57,473."
       ],
       why: "A loan at amortised cost is first measured at net proceeds, and the finance cost is the effective rate on the opening carrying amount, not the 5% coupon.",
-      rev: []
+      rev: ['fact']
     },
     {
       id: "b5c-04", o: "b5c", type: "mc", marks: 2, diff: 2,
-      stem: "On 1 January 20X2 Elstow Co issues loan notes with a nominal value of $500,000 for net proceeds of $465,000. They carry a 4% coupon paid each 31 December and are redeemed at par after four years. The effective interest rate is 6%. What is the carrying amount of the loan notes at 31 December 20X2?",
-      options: ["$472,900", "$492,900", "$465,000", "$475,000"],
+      stem: "On 1 January 20X2 Elstow Co issues loan notes with a nominal value of $500,000 for net proceeds of $465,349. They carry a 4% coupon paid each 31 December and are redeemed at par after four years. The effective interest rate is 6%. What is the carrying amount of the loan notes at 31 December 20X2?",
+      options: ["$473,270", "$493,270", "$465,349", "$475,349"],
       answer: 0,
-      wrong: { 1: "This adds the finance cost but does not deduct the $20,000 coupon paid.", 2: "This charges interest at the coupon rate, so the balance does not move towards $500,000.", 3: "This charges 6% on the nominal $500,000 instead of on the $465,000 carrying amount." },
-      why: "Finance cost = $465,000 x 6% = $27,900; coupon paid = $500,000 x 4% = $20,000. Closing = $465,000 + $27,900 - $20,000 = $472,900.",
-      rev: []
+      wrong: { 1: "This adds the finance cost but does not deduct the $20,000 coupon paid.", 2: "This charges interest at the coupon rate, so the balance does not move towards $500,000.", 3: "This charges 6% on the nominal $500,000 instead of on the $465,349 carrying amount." },
+      why: "Finance cost = $465,349 x 6% = $27,921; coupon paid = $500,000 x 4% = $20,000. Closing = $465,349 + $27,921 - $20,000 = $473,270.",
+      rev: ['fact']
     },
     {
       id: "b5c-05", o: "b5c", type: "mc", marks: 2, diff: 1,
@@ -599,19 +599,19 @@
       answer: 2,
       wrong: { 0: "The nominal value ignores any discount and issue costs.", 1: "The redemption amount is what the liability grows to, not where it starts.", 3: "Transaction costs reduce the net amount the issuer receives, so they are deducted for a liability." },
       why: "IFRS 9 first measures such a liability at fair value less directly attributable transaction costs: in practice the net proceeds.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5c-06", o: "b5c", type: "num", marks: 2, diff: 3,
-      stem: "On 1 January 20X3 Felling Co issues 200,000 $1 preference shares at par, with issue costs of $6,000. They pay a 5% dividend each 31 December and must be redeemed at $1.05 per share after four years. The effective interest rate is 7%. What finance cost is charged in profit or loss for 20X3? Give your answer to the nearest $.",
-      answer: { value: 13580, dp: 0, unit: "$" },
+      stem: "On 1 January 20X3 Felling Co issues 200,000 $1 preference shares at par, with issue costs of $5,920. They pay a 5% dividend each 31 December and must be redeemed at $1.05 per share after four years. The effective interest rate is 7%. What finance cost is charged in profit or loss for 20X3? Give your answer to the nearest $.",
+      answer: { value: 13586, dp: 0, unit: "$" },
       steps: [
         "The shares must be redeemed for cash, so they are a liability at amortised cost.",
-        "Opening carrying amount = $200,000 - $6,000 = $194,000.",
-        "Finance cost = $194,000 x 7% = $13,580 (the dividend paid is $10,000)."
+        "Opening carrying amount = $200,000 - $5,920 = $194,080.",
+        "Finance cost = $194,080 x 7% = $13,585.60, that is $13,586 (the dividend paid is $10,000)."
       ],
       why: "Redeemable preference shares are treated as a loan: the effective rate on net proceeds spreads the dividends, the issue costs and the premium on redemption over the term.",
-      rev: []
+      rev: ['fact']
     },
     {
       id: "b5c-07", o: "b5c", type: "mc", marks: 2, diff: 1,
@@ -620,7 +620,7 @@
       answer: 2,
       wrong: { 0: "They are a cost of an equity transaction, not of earning profit.", 1: "They create no asset.", 3: "Equity instruments have no term over which to spread costs." },
       why: "Costs of an equity transaction are deducted from equity, usually from the share premium the issue created.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5c-08", o: "b5c", type: "match", marks: 2, diff: 2,
@@ -629,7 +629,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Issue costs are deducted from the liability and spread through the effective rate, so the finance cost differs from the coupon and the balance builds to the redemption amount by maturity.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5c-09", o: "b5c", type: "num", marks: 2, diff: 2,
@@ -640,7 +640,7 @@
         "20X5: finance cost = $672,000 x 5% = $33,600."
       ],
       why: "With no coupon, the whole finance cost is added to the liability, which grows each year at the effective rate towards the $740,880 repayment.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5c-10", o: "b5c", type: "mc", marks: 2, diff: 2,
@@ -649,7 +649,7 @@
       answer: 1,
       wrong: { 0: "This counts only the coupons; the issue costs are also spread through the effective rate.", 2: "This deducts the issue costs instead of adding them.", 3: "This adds the issue costs twice." },
       why: "Total finance cost = all payments less net proceeds = (4 x $48,000 + $800,000) - $780,000 = $212,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5c-11", o: "b5c", type: "mc", marks: 2, diff: 2,
@@ -658,20 +658,20 @@
       answer: 0,
       wrong: { 1: "Statement 2 confuses the coupon paid with the finance cost.", 2: "They differ whenever there are issue costs, a discount or a premium.", 3: "Statement 1 is how IFRS 9 measures the finance cost." },
       why: "The effective rate on the opening balance gives the finance cost; the cash paid reduces the liability.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5c-12", o: "b5c", type: "num", marks: 2, diff: 3,
-      stem: "On 1 January 20X4 Ingleby Co issues $3,000,000 of 6% loan notes at par, with issue costs of $101,600. Interest is paid each 31 December and the notes are redeemable at par after four years. The effective interest rate is 7%. What is the carrying amount of the loan notes at 31 December 20X4? Give your answer to the nearest $.",
-      answer: { value: 2921288, dp: 0, unit: "$" },
+      stem: "On 1 January 20X4 Ingleby Co issues $3,000,000 of 6% loan notes at par, with issue costs of $101,616. Interest is paid each 31 December and the notes are redeemable at par after four years. The effective interest rate is 7%. What is the carrying amount of the loan notes at 31 December 20X4? Give your answer to the nearest $.",
+      answer: { value: 2921271, dp: 0, unit: "$" },
       steps: [
-        "Opening = $3,000,000 - $101,600 = $2,898,400.",
-        "Finance cost = $2,898,400 x 7% = $202,888.",
+        "Opening = $3,000,000 - $101,616 = $2,898,384.",
+        "Finance cost = $2,898,384 x 7% = $202,886.88.",
         "Coupon paid = $3,000,000 x 6% = $180,000.",
-        "Closing = $2,898,400 + $202,888 - $180,000 = $2,921,288."
+        "Closing = $2,898,384 + $202,886.88 - $180,000 = $2,921,270.88, that is $2,921,271."
       ],
       why: "Amortised cost: opening balance, plus the finance cost at the effective rate, less the cash paid.",
-      rev: []
+      rev: ['fact']
     },
     {
       id: "b5c-13", o: "b5c", type: "mc", marks: 2, diff: 2,
@@ -680,7 +680,7 @@
       answer: 2,
       wrong: { 0: "This counts only the dividends and leaves out the $50,000 premium on redemption.", 1: "This counts only the premium on redemption.", 3: "This takes 4% of the redemption amount of $550,000 over four years and leaves out the premium." },
       why: "Total finance cost = dividends (4 x $20,000 = $80,000) + premium on redemption ($550,000 - $500,000 = $50,000) = $130,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5c-14", o: "b5c", type: "mc", marks: 2, diff: 2,
@@ -689,7 +689,7 @@
       answer: 3,
       wrong: { 0: "This is the whole cash received, including the nominal value.", 1: "This is the nominal value of the new shares, which goes to share capital.", 2: "This applies the $0.50 premium to all 2,000,000 existing shares instead of the 500,000 new ones." },
       why: "New shares = 2,000,000 / 4 = 500,000. Premium = 500,000 x ($1.50 - $1.00) = $250,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5c-15", o: "b5c", type: "mr", marks: 2, diff: 2,
@@ -698,7 +698,7 @@
       answer: [0, 2],
       wrong: { 1: "Interest is a finance cost over the life of the loan, not a cost of raising it.", 3: "General running costs are not directly due to this loan.", 4: "The coupon is a payment on the loan, part of the amortised cost table." },
       why: "Transaction costs are the extra costs directly due to raising the loan, such as arrangement and legal fees; they reduce the initial carrying amount.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5d-01", o: "b5d", type: "mc", marks: 2, diff: 1,
@@ -707,7 +707,7 @@
       answer: 1,
       wrong: { 0: "The shares may never be issued; the option is valued as a residual.", 2: "The coupons are part of the liability component.", 3: "IAS 32 splits the instrument at issue." },
       why: "The liability is measured first, as the present value of its cash flows at the rate for similar non-convertible debt; equity is the residual.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5d-02", o: "b5d", type: "num", marks: 2, diff: 2,
@@ -721,7 +721,7 @@
         "Liability component = $257,700 + $1,588,000 = $1,845,700."
       ],
       why: "The liability is the present value of all its cash flows, interest and repayment, at the market rate for debt without the conversion right.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5d-03", o: "b5d", type: "mc", marks: 2, diff: 2,
@@ -730,18 +730,18 @@
       answer: 1,
       wrong: { 0: "This discounts only the repayment and leaves out the interest payments.", 2: "This is the liability component, not the equity component.", 3: "The conversion option is equity and must be split out." },
       why: "Liability = $240,000 x 3.239 + $4,000,000 x 0.708 = $777,360 + $2,832,000 = $3,609,360. Equity = $4,000,000 - $3,609,360 = $390,640.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5d-04", o: "b5d", type: "num", marks: 2, diff: 2,
-      stem: "On 1 January 20X1 Ockley Co issued 4% convertible loan notes with a nominal value of $5,000,000. The liability component was measured at $4,604,800, using the 7% rate for similar non-convertible debt. What is the finance cost for 20X1? Give your answer to the nearest $.",
-      answer: { value: 322336, dp: 0, unit: "$" },
+      stem: "On 1 January 20X1 Ockley Co issued 3% convertible loan notes with a nominal value of $4,000,000 at par, with interest paid each 31 December and redemption at par on 31 December 20X4. The liability component was measured at $3,458,046, using the 7% rate for similar non-convertible debt. What is the finance cost for 20X1? Give your answer to the nearest $.",
+      answer: { value: 242063, dp: 0, unit: "$" },
       steps: [
-        "Finance cost = opening liability x market rate = $4,604,800 x 7% = $322,336.",
-        "The coupon paid is only $5,000,000 x 4% = $200,000; the difference adds to the liability."
+        "Finance cost = opening liability x market rate = $3,458,046 x 7% = $242,063.22, that is $242,063.",
+        "The coupon paid is only $4,000,000 x 3% = $120,000; the difference adds to the liability."
       ],
       why: "The liability component is at amortised cost, with the finance cost at the market rate used to measure it, not the coupon.",
-      rev: []
+      rev: ['fact']
     },
     {
       id: "b5d-05", o: "b5d", type: "mc", marks: 2, diff: 2,
@@ -750,7 +750,7 @@
       answer: 2,
       wrong: { 0: "This adds the finance cost but does not deduct the $100,000 coupon paid.", 1: "This leaves the liability at its starting amount, as if interest were charged only at the coupon rate.", 3: "This charges 8% on the nominal $2,000,000 instead of on the liability of $1,850,000." },
       why: "Finance cost = $1,850,000 x 8% = $148,000; coupon paid $100,000. Closing liability = $1,850,000 + $148,000 - $100,000 = $1,898,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5d-06", o: "b5d", type: "mc", marks: 2, diff: 1,
@@ -759,7 +759,7 @@
       answer: 2,
       wrong: { 0: "Equity instruments of the issuer are not remeasured.", 1: "The equity component is not an expense; the finance cost is charged on the liability.", 3: "The liability grows by the finance cost less the coupon, not by the equity component." },
       why: "Once measured at issue, the equity component is not remeasured; on conversion it moves within equity.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5d-07", o: "b5d", type: "match", marks: 2, diff: 2,
@@ -768,7 +768,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 1, 0],
       why: "The liability is discounted at the rate for non-convertible debt, which is higher than the coupon, so the finance cost exceeds the cash paid. Conversion is a move within equity, with no gain or loss. Equity is the residual.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5d-08", o: "b5d", type: "num", marks: 2, diff: 2,
@@ -782,7 +782,7 @@
         "Equity = $1,200,000 - $1,133,988 = $66,012."
       ],
       why: "The equity component is the residual after measuring the liability at the present value of its cash flows at the rate for non-convertible debt.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5d-09", o: "b5d", type: "mc", marks: 2, diff: 1,
@@ -791,7 +791,7 @@
       answer: 2,
       wrong: { 0: "The coupon is low because of the conversion right; using it would leave no equity part.", 1: "Dividends relate to equity, not to the cost of the debt.", 3: "The base rate ignores the issuer's own credit risk." },
       why: "The liability is valued as if it were plain debt, so the market rate for similar debt without the conversion option is used.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5d-10", o: "b5d", type: "mr", marks: 2, diff: 2,
@@ -800,19 +800,19 @@
       answer: [1, 2],
       wrong: { 0: "The finance cost is the market rate on the liability, higher than the coupon.", 3: "IAS 32 requires the proceeds to be split between liability and equity.", 4: "Equity components are never recycled to profit or loss." },
       why: "With a finance cost above the coupon, the liability builds up to the amount repayable. The conversion option is presented in equity.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5d-11", o: "b5d", type: "num", marks: 2, diff: 3,
-      stem: "On 1 January 20X5 Rawdon Co issues $3,000,000 of 5% convertible loan notes at par, redeemable at par after three years, with interest paid each 31 December. The liability component at issue is $2,768,550, at an effective rate of 8%. What is the finance cost for 20X6? Give your answer to the nearest $.",
-      answer: { value: 227203, dp: 0, unit: "$" },
+      stem: "On 1 January 20X5 Rawdon Co issues $3,000,000 of 5% convertible loan notes at par, redeemable at par after three years, with interest paid each 31 December. The liability component at issue is $2,768,061, at an effective rate of 8%. What is the finance cost for 20X6? Give your answer to the nearest $.",
+      answer: { value: 227160, dp: 0, unit: "$" },
       steps: [
-        "20X5 finance cost = $2,768,550 x 8% = $221,484.",
-        "Closing 20X5 = $2,768,550 + $221,484 - $150,000 = $2,840,034.",
-        "20X6 finance cost = $2,840,034 x 8% = $227,202.72, that is $227,203."
+        "20X5 finance cost = $2,768,061 x 8% = $221,445 (to the nearest $).",
+        "Closing 20X5 = $2,768,061 + $221,445 - $150,000 = $2,839,506.",
+        "20X6 finance cost = $2,839,506 x 8% = $227,160.48, that is $227,160."
       ],
       why: "Each year's finance cost is the effective rate on the opening liability, which has grown by the excess of last year's finance cost over the coupon.",
-      rev: []
+      rev: ['fact']
     },
     {
       id: "b5d-12", o: "b5d", type: "mc", marks: 2, diff: 2,
@@ -821,7 +821,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: the finance cost is at the market rate, above the coupon.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct: the conversion option is equity." },
       why: "The liability bears interest at the rate for non-convertible debt, higher than the coupon, and the option is shown in equity.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5d-13", o: "b5d", type: "mc", marks: 2, diff: 2,
@@ -830,7 +830,7 @@
       answer: 0,
       wrong: { 1: "No cash is paid on conversion; the shares replace the debt.", 2: "Conversion is an exchange with owners, with no gain or loss.", 3: "The equity component also becomes part of the new shares' capital and premium." },
       why: "On conversion the carrying amount of the liability, together with the equity component, becomes the consideration for the shares: share capital at nominal value and the rest share premium.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5d-14", o: "b5d", type: "num", marks: 2, diff: 2,
@@ -841,7 +841,7 @@
         "Total finance cost = $6,720,000 - $5,681,520 = $1,038,480."
       ],
       why: "Over its life the liability builds from its amount at issue to the cash paid out, so the finance costs total all payments less the liability component at issue.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5e-01", o: "b5e", type: "mc", marks: 2, diff: 1,
@@ -850,7 +850,7 @@
       answer: 0,
       wrong: { 1: "Amortised cost needs a hold-to-collect business model and plain principal and interest cash flows.", 2: "FVOCI needs those cash flows and a collect-and-sell model, or an election for shares.", 3: "IFRS 9 has no cost category for financial assets." },
       why: "FVTPL is the residual category: any asset not at amortised cost or FVOCI is measured at fair value with changes in profit or loss.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5e-02", o: "b5e", type: "match", marks: 2, diff: 2,
@@ -859,20 +859,20 @@
       cols: ["Amortised cost", "FVOCI", "FVTPL"],
       answer: [0, 2, 1, 1],
       why: "Hold-to-collect debt with plain cash flows is at amortised cost. Trading shares are FVTPL. Long-term shares may be elected into FVOCI. Debt held to collect and sell is FVOCI.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5e-03", o: "b5e", type: "num", marks: 2, diff: 2,
-      stem: "On 1 October Bexwell Co buys 20,000 shares in a listed company at $3.50 each, to sell in the short term, paying a broker's fee of $700. At its year end, 31 December, the shares trade at $3.90. What is the net amount credited to profit or loss for the year from this investment? Give your answer to the nearest $.",
-      answer: { value: 7300, dp: 0, unit: "$" },
+      stem: "On 1 October Bexwell Co buys 15,000 shares in a listed company at $4.20 each, to sell in the short term, paying a broker's fee of $500. At its year end, 31 December, the shares trade at $4.55. What is the net amount credited to profit or loss for the year from this investment? Give your answer to the nearest $.",
+      answer: { value: 4750, dp: 0, unit: "$" },
       steps: [
-        "Held for trading, so FVTPL: first recognised at fair value, 20,000 x $3.50 = $70,000.",
-        "The broker's fee of $700 is an expense.",
-        "Year-end value = 20,000 x $3.90 = $78,000: a gain of $8,000.",
-        "Net credit to profit or loss = $8,000 - $700 = $7,300."
+        "Held for trading, so FVTPL: first recognised at fair value, 15,000 x $4.20 = $63,000.",
+        "The broker's fee of $500 is an expense.",
+        "Year-end value = 15,000 x $4.55 = $68,250: a gain of $5,250.",
+        "Net credit to profit or loss = $5,250 - $500 = $4,750."
       ],
       why: "For FVTPL assets transaction costs are expensed and every change in fair value goes to profit or loss.",
-      rev: []
+      rev: ['fact']
     },
     {
       id: "b5e-04", o: "b5e", type: "num", marks: 2, diff: 2,
@@ -884,7 +884,7 @@
         "Gain in OCI = $135,000 - $121,800 = $13,200."
       ],
       why: "For assets at FVOCI transaction costs are added to the initial amount, and fair value changes go to other comprehensive income.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5e-05", o: "b5e", type: "mc", marks: 2, diff: 2,
@@ -893,7 +893,7 @@
       answer: 1,
       wrong: { 0: "For elected equity investments, IFRS 9 forbids reclassifying to profit or loss.", 2: "The shares have been sold; there is nothing left to set the gains against.", 3: "No release to profit or loss is allowed at any time." },
       why: "Gains and losses on shares elected into FVOCI are never recycled; the cumulative amount may be moved within equity to retained earnings.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5e-06", o: "b5e", type: "mc", marks: 2, diff: 2,
@@ -902,7 +902,7 @@
       answer: 0,
       wrong: { 1: "This is only the coupon received; the discount is also earned through the effective rate.", 2: "This takes 6% of the nominal value instead of the carrying amount.", 3: "This spreads the discount of $2,673 evenly over three years instead of using the effective rate." },
       why: "At amortised cost, interest income = carrying amount x effective rate = $47,327 x 6% = $2,839.62, about $2,840.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5e-07", o: "b5e", type: "mc", marks: 2, diff: 1,
@@ -911,7 +911,7 @@
       answer: 0,
       wrong: { 1: "Being quoted and held for a year is not a test in IFRS 9.", 2: "Equity investments have no principal and interest cash flows, so they cannot be at amortised cost.", 3: "The price paid does not decide the category." },
       why: "IFRS 9 requires both a business model of holding the asset to collect its cash flows and cash flows that are solely payments of principal and interest.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5e-08", o: "b5e", type: "num", marks: 2, diff: 3,
@@ -923,7 +923,7 @@
         "Closing = $189,107 + $9,455.35 - $6,000 = $192,562.35, that is $192,562."
       ],
       why: "At amortised cost the asset grows by interest at the effective rate and falls by the cash received, moving towards the $200,000 to be repaid.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5e-09", o: "b5e", type: "mc", marks: 2, diff: 1,
@@ -932,7 +932,7 @@
       answer: 3,
       wrong: { 0: "Costs are added only for assets at amortised cost or FVOCI.", 1: "OCI does not hold transaction costs.", 2: "Share premium arises when a company issues its own shares, not when it buys others' shares." },
       why: "An FVTPL asset is first recognised at fair value; its transaction costs are an expense at once.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5e-10", o: "b5e", type: "mr", marks: 2, diff: 2,
@@ -941,7 +941,7 @@
       answer: [0, 2],
       wrong: { 1: "The election is only for equity investments not held for trading.", 3: "All gains and losses on FVTPL assets go to profit or loss.", 4: "The election is irrevocable once made on first recognition." },
       why: "Dividends are income in profit or loss even when value changes go to OCI, and a collect-and-sell model for plain debt gives FVOCI.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5e-11", o: "b5e", type: "mc", marks: 2, diff: 2,
@@ -950,7 +950,7 @@
       answer: 1,
       wrong: { 0: "Only changes in fair value go to OCI under the election.", 2: "A normal dividend is a return on the investment, not a recovery of its cost.", 3: "Income is recognised in profit or loss before reaching retained earnings." },
       why: "Under the FVOCI election, dividends that are a return on the investment are still recognised in profit or loss.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5e-12", o: "b5e", type: "num", marks: 2, diff: 2,
@@ -962,7 +962,7 @@
         "Loss in OCI = $100,000 - $97,600 = $2,400."
       ],
       why: "Debt at FVOCI earns interest at the effective rate in profit or loss; the difference between amortised cost and fair value goes to OCI.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5e-13", o: "b5e", type: "mc", marks: 2, diff: 2,
@@ -971,7 +971,7 @@
       answer: 3,
       wrong: { 0: "The election is only for equity investments not held for trading.", 1: "Shares have no principal and interest cash flows, so amortised cost is not available.", 2: "IFRS 9 has no cost category for shares." },
       why: "Shares held for trading must be measured at fair value through profit or loss.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5e-14", o: "b5e", type: "match", marks: 2, diff: 2,
@@ -980,7 +980,7 @@
       cols: ["Profit or loss", "Other comprehensive income"],
       answer: [0, 1, 0, 0],
       why: "Trading shares are FVTPL, so both value changes and buying costs go to profit or loss. Elected shares take value changes to OCI. Interest income is in profit or loss.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5e-15", o: "b5e", type: "mc", marks: 2, diff: 2,
@@ -989,7 +989,7 @@
       answer: 2,
       wrong: { 0: "This measures from the original cost, but $5,000 of gain was already recognised last year.", 1: "This is last year's gain, not this year's.", 3: "The rise since the last year end is a gain in profit or loss this year." },
       why: "FVTPL gains are recognised as they arise: this year's gain is 10,000 x ($4.80 - $4.50) = $3,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5f-01", o: "b5f", type: "mc", marks: 2, diff: 1,
@@ -998,7 +998,7 @@
       answer: 1,
       wrong: { 0: "Who collects the cash does not decide who bears the risks.", 2: "The size of the advance does not decide who bears the bad debts.", 3: "Legal form does not override the substance of the deal." },
       why: "Receivables are derecognised only when substantially all the risks and rewards, mainly the credit risk, pass to the factor.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5f-02", o: "b5f", type: "match", marks: 2, diff: 2,
@@ -1007,7 +1007,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 1, 0],
       why: "Where the factor bears the credit risk the receivables are sold and removed. Where the seller must take back unpaid debts or refund bad debts, it keeps the risk and the receivables stay.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5f-03", o: "b5f", type: "mc", marks: 2, diff: 2,
@@ -1016,7 +1016,7 @@
       answer: 1,
       wrong: { 0: "Without recourse the risks have passed, so this is a sale, not a loan.", 2: "This leaves $12,000 of receivables that Larwood no longer owns.", 3: "Revenue was recognised when the goods were sold; selling the debt is not a second sale." },
       why: "The receivables are derecognised in full; the $12,000 Larwood gives up is an expense.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5f-04", o: "b5f", type: "mc", marks: 2, diff: 2,
@@ -1025,7 +1025,7 @@
       answer: 3,
       wrong: { 0: "With recourse Moxley keeps the risks, so the receivables are not reduced.", 1: "This treats the deal as a sale; Moxley still bears the bad debts.", 2: "The advance is borrowing, not income." },
       why: "Moxley keeps the credit risk, so the receivables stay and the cash advanced is a financial liability.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5f-05", o: "b5f", type: "num", marks: 2, diff: 2,
@@ -1036,7 +1036,7 @@
         "Liability = 85% x $150,000 = $127,500."
       ],
       why: "Because Norbury still bears the credit risk, the cash received is borrowing, shown as a financial liability.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5f-06", o: "b5f", type: "mc", marks: 2, diff: 2,
@@ -1045,7 +1045,7 @@
       answer: 2,
       wrong: { 0: "Prudence is about caution in estimates, not about who bears the risks of a contract.", 1: "Going concern is about whether the business will continue.", 3: "Materiality is about the size of an item, not its nature." },
       why: "In substance Ottery has borrowed against its receivables, as it keeps the risk of bad debts, so it shows a loan rather than a sale.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5f-07", o: "b5f", type: "num", marks: 2, diff: 1,
@@ -1056,7 +1056,7 @@
         "Expense = $320,000 - $300,800 = $19,200."
       ],
       why: "Without recourse the receivables are derecognised; the difference between their carrying amount and the cash received is an expense.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5f-08", o: "b5f", type: "mc", marks: 2, diff: 1,
@@ -1065,7 +1065,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: the cash is a loan, not revenue.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: the risks have passed." },
       why: "Without recourse the risks pass and the receivables are derecognised; with recourse the cash is borrowing.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5f-09", o: "b5f", type: "mr", marks: 2, diff: 2,
@@ -1074,7 +1074,7 @@
       answer: [0, 2],
       wrong: { 1: "If the factor bears the bad debts, credit risk has passed to it.", 3: "A fixed fee leaves the factor bearing the timing and credit risks.", 4: "Who collects does not decide who bears the risk." },
       why: "A right to return unpaid debts leaves credit risk with the seller, and paying interest until customers pay leaves it with the slow-payment risk.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5f-10", o: "b5f", type: "mc", marks: 2, diff: 2,
@@ -1083,7 +1083,7 @@
       answer: 0,
       wrong: { 1: "Correcting puts the receivables back, so they rise.", 2: "Factoring does not change revenue, and a loan is added.", 3: "Cash is the same, but the receivables and the loan both return to the statements." },
       why: "The receivables are reinstated and the cash received becomes a loan from the factor, adding to debt and so to gearing.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5f-11", o: "b5f", type: "num", marks: 2, diff: 2,
@@ -1094,7 +1094,7 @@
         "With recourse the advance is a loan, so the interest is a finance cost."
       ],
       why: "Under a with-recourse deal the factor's charges for the time the money is outstanding are finance costs on the loan.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5f-12", o: "b5f", type: "match", marks: 2, diff: 2,
@@ -1103,7 +1103,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 1, 0],
       why: "With recourse the seller keeps the receivables and records the advance as a liability. Without recourse the receivables are sold. Substance, not legal form, decides.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5f-13", o: "b5f", type: "mc", marks: 2, diff: 2,
@@ -1112,7 +1112,7 @@
       answer: 3,
       wrong: { 0: "The factor bears the bad debts, so this is not a loan.", 1: "The risks have passed, so the receivables cannot stay.", 2: "No liability arises: Ashbourne need repay nothing." },
       why: "With no recourse, credit risk has passed to the factor, so the receivables are derecognised; the amount still to come from the factor is a receivable from the factor.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -1127,7 +1127,7 @@
           cols: ["Financial asset", "Financial liability", "Neither"],
           answer: [0, 2, 2, 1],
           why: "Receivables are a contractual right to cash and payables a contractual obligation to pay it. Income tax is imposed by law, and prepaid rent brings a service, so neither is financial.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b5-01-2", type: "mc", marks: 2, diff: 2,
@@ -1136,7 +1136,7 @@
           answer: 1,
           wrong: { 0: "Talbridge must redeem the shares for cash, so they are not equity.", 2: "The shares are a liability, and a dividend on equity would not be a finance cost.", 3: "Payments on a liability are finance costs, not distributions." },
           why: "Redemption for cash in 20Y1 is an obligation Talbridge cannot avoid, so the shares are a financial liability and their dividend of $30,000 is a finance cost.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b5-01-3", type: "num", marks: 2, diff: 2,
@@ -1148,18 +1148,19 @@
             "Premium = $2,200,000 - $500,000 - issue costs $30,000 = $1,670,000."
           ],
           why: "The excess over nominal value is share premium, and the costs of issuing equity are deducted from it.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b5-01-4", type: "num", marks: 2, diff: 2,
-          stem: "What is the finance cost on the loan notes for 20X7? Give your answer to the nearest $.",
-          answer: { value: 116792, dp: 0, unit: "$" },
+          stem: "What is the total finance cost on the loan notes charged in profit or loss over their three-year life? Give your answer to the nearest $.",
+          answer: { value: 353460, dp: 0, unit: "$" },
           steps: [
-            "Opening carrying amount = net proceeds = $1,946,540.",
-            "Finance cost = $1,946,540 x 6% = $116,792.40, that is $116,792."
+            "Total cash paid = 3 x ($2,000,000 x 5% = $100,000) + $2,000,000 = $2,300,000.",
+            "Net proceeds received = $1,946,540.",
+            "Total finance cost = $2,300,000 - $1,946,540 = $353,460."
           ],
-          why: "Loan notes at amortised cost bear a finance cost at the effective rate on their carrying amount, not the 5% coupon.",
-          rev: []
+          why: "Over the life of a loan at amortised cost the finance costs add up to all the payments less the net proceeds; the discount and costs are spread through the effective rate.",
+          rev: ['fact']
         },
         {
           id: "mtq-b5-01-5", type: "mc", marks: 2, diff: 2,
@@ -1168,10 +1169,10 @@
           answer: 3,
           wrong: { 0: "This is the nominal value; the notes reach it only at redemption.", 1: "This leaves the notes at their net proceeds, ignoring the finance cost and the coupon.", 2: "This adds the finance cost but does not deduct the $100,000 coupon paid." },
           why: "Opening $1,946,540 + finance cost at 6% $116,792 - coupon $100,000 = $1,963,332.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['fact']
     },
     {
       id: "mtq-b5-02", area: "b", o: ["b5d", "b5e", "b5f"],
@@ -1189,16 +1190,16 @@
             "Equity component = $8,000,000 - $7,204,800 = $795,200."
           ],
           why: "The liability is the present value of the cash flows at the rate for non-convertible debt; the equity component is the rest of the proceeds.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b5-02-2", type: "mc", marks: 2, diff: 2,
-          stem: "What finance cost on the convertible loan notes is charged in profit or loss for 20X5?",
-          options: ["$400,000", "$640,000", "$576,384", "$976,384"],
+          stem: "What is the carrying amount of the liability component of the convertible loan notes at 31 December 20X5?",
+          options: ["$7,781,184", "$7,444,800", "$7,381,184", "$7,165,040"],
           answer: 2,
-          wrong: { 0: "This is the coupon paid, not the finance cost at the market rate.", 1: "This charges 8% on the nominal $8,000,000 instead of on the liability component.", 3: "This adds the coupon to the finance cost; the coupon is the cash paid, part of the same cost." },
-          why: "Finance cost = liability component $7,204,800 x 8% = $576,384.",
-          rev: []
+          wrong: { 0: "This adds the finance cost but does not deduct the $400,000 coupon paid.", 1: "This charges 8% on the nominal $8,000,000 instead of on the liability component.", 3: "This charges interest at the 5% coupon rate instead of the 8% rate for similar non-convertible debt." },
+          why: "Liability at issue = $400,000 x 3.312 + $8,000,000 x 0.735 = $7,204,800. Finance cost = $7,204,800 x 8% = $576,384; less the coupon of $400,000, the closing liability is $7,381,184.",
+          rev: ['fact']
         },
         {
           id: "mtq-b5-02-3", type: "num", marks: 2, diff: 2,
@@ -1210,7 +1211,7 @@
             "Gain in OCI = $365,000 - $324,000 = $41,000."
           ],
           why: "Shares under the FVOCI election are first measured including transaction costs, and later changes in fair value go to OCI.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b5-02-4", type: "match", marks: 2, diff: 2,
@@ -1219,7 +1220,7 @@
           cols: ["Profit or loss", "Other comprehensive income", "Directly in equity"],
           answer: [0, 1, 0, 2],
           why: "Dividends are income in profit or loss even under the OCI election; value changes on elected shares go to OCI. Finance costs are in profit or loss. The equity component is credited straight to equity at issue.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b5-02-5", type: "mc", marks: 2, diff: 2,
@@ -1228,10 +1229,10 @@
           answer: 1,
           wrong: { 0: "This treats the deal as a sale; Quenby keeps the credit risk.", 2: "The receivables stay in full, as Quenby still bears the bad debts.", 3: "The advance is borrowing, not income." },
           why: "Quenby must refund uncollected debts, so it keeps the risks: the receivables of $600,000 stay and the advance of 80% x $600,000 = $480,000 is a loan.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['fact']
     }
   ]
 };

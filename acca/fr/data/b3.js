@@ -223,7 +223,7 @@
       answer: 2,
       wrong: { 0: "Physical damage is an internal indication.", 1: "Plans to stop using an asset are an internal indication.", 3: "Evidence from internal reporting is an internal indication." },
       why: "IAS 36 lists a significant fall in market value, more than the passage of time or normal use would explain, among the external sources of information.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3a-02", o: "b3a", type: "mr", marks: 2, diff: 1,
@@ -232,7 +232,7 @@
       answer: [1, 3],
       wrong: { 0: "Market interest rates come from outside the entity: an external indication.", 2: "A change in the legal environment is an external indication.", 4: "Market capitalisation is set by investors outside the entity: an external indication." },
       why: "Internal indications come from within the entity: obsolescence or physical damage, adverse changes in how the asset is used (such as an early disposal) and internal reports of poor performance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3a-03", o: "b3a", type: "match", marks: 2, diff: 2,
@@ -241,7 +241,7 @@
       cols: ["External indication", "Internal indication", "Not an indication"],
       answer: [0, 1, 2, 1],
       why: "A rival's new technology is an adverse market change outside Rowan. An idle machine and poor internal results are internal signs. A rising share price points to higher, not lower, value.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3a-04", o: "b3a", type: "mc", marks: 2, diff: 1,
@@ -250,7 +250,7 @@
       answer: 1,
       wrong: { 0: "A depreciated tangible asset is tested only when there is an indication.", 2: "Vehicles are tested only when there is an indication.", 3: "An intangible with a finite life that is in use is tested only when there is an indication." },
       why: "IAS 36 requires an annual test of intangible assets with indefinite useful lives (and of goodwill and intangibles not yet available for use), as they are not amortised.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3a-05", o: "b3a", type: "mc", marks: 2, diff: 2,
@@ -259,7 +259,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: a full estimate is needed only where there is an indication, apart from goodwill and some intangibles.", 2: "Statement 1 is wrong: IAS 36 asks for a review for indications each year, not an estimate for every asset.", 3: "Statement 2 is correct: an indication triggers the estimate of recoverable amount." },
       why: "Each year the entity looks for indications. Only where one exists (or for goodwill and certain intangibles) is recoverable amount estimated.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3a-06", o: "b3a", type: "mc", marks: 2, diff: 2,
@@ -268,7 +268,7 @@
       answer: 3,
       wrong: { 0: "Depreciation depends on cost, life and residual value, not on interest rates.", 1: "Higher rates do not raise an asset's sale price; if anything they lower it.", 2: "Finance costs affect profit, but impairment is about the value of the asset." },
       why: "Value in use discounts future cash flows. A higher market rate raises the discount rate, which lowers the present value and may take recoverable amount below carrying amount.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3a-07", o: "b3a", type: "mc", marks: 2, diff: 2,
@@ -277,7 +277,7 @@
       answer: 2,
       wrong: { 0: "IAS 36 names net assets above market capitalisation as an external indication.", 1: "An indication triggers a test; it does not fix the size of a loss.", 3: "IAS 36 requires a test when an indication exists, not a delay." },
       why: "Market capitalisation is 30m x $1.50 = $45m, below net assets of $54m. That is an external indication, so recoverable amounts must be estimated; a loss arises only if they are below carrying amounts.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3a-08", o: "b3a", type: "match", marks: 2, diff: 2,
@@ -286,7 +286,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 1, 0],
       why: "Goodwill is tested annually. Normal wear is covered by depreciation; the sign is a fall significantly beyond it. An indication triggers a test, not a loss. Restructuring plans are an internal indication.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3a-09", o: "b3a", type: "mc", marks: 2, diff: 2,
@@ -295,7 +295,7 @@
       answer: 2,
       wrong: { 0: "Physical damage is an internal indication.", 1: "An adverse market change is an external indication.", 3: "An early disposal is an adverse change in use: an internal indication." },
       why: "A rise in the price of similar assets suggests the press is worth more, not less, so it is not a sign of impairment.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3a-10", o: "b3a", type: "mr", marks: 2, diff: 2,
@@ -304,7 +304,7 @@
       answer: [0, 2],
       wrong: { 1: "A depreciated tangible asset is tested only when there is an indication.", 3: "A finite-life intangible in use is tested only when there is an indication.", 4: "Investment property at fair value is outside IAS 36: it is remeasured to fair value each year anyway." },
       why: "IAS 36 requires an annual test of goodwill, of intangible assets with indefinite lives and of intangible assets not yet available for use, such as development of a product not yet launched.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3a-11", o: "b3a", type: "mc", marks: 2, diff: 3,
@@ -313,7 +313,7 @@
       answer: 2,
       wrong: { 0: "A fall in sales does not fix the loss; the loss is carrying amount less recoverable amount.", 1: "Changing depreciation does not replace the impairment test when an indication exists.", 3: "IAS 36 looks forward: the indication exists now, so the test is needed now." },
       why: "An adverse change in technology and the market is an indication of impairment, so Wenlow must estimate the line's recoverable amount and compare it with $3.2 million.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3a-12", o: "b3a", type: "mc", marks: 2, diff: 1,
@@ -322,7 +322,7 @@
       answer: 0,
       wrong: { 1: "Revaluation is a separate policy; the review for indications applies to all assets in scope.", 2: "IAS 36 sets no three-year cycle; the review is every reporting date.", 3: "The duty is the entity's own and is set by IAS 36, not by the auditors." },
       why: "IAS 36 requires the review for indications at the end of each reporting period.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3a-13", o: "b3a", type: "mc", marks: 2, diff: 2,
@@ -331,7 +331,7 @@
       answer: 1,
       wrong: { 0: "Interest rates are set in the market: an external source.", 2: "A rival's launch is an external market change.", 3: "The share price is set by investors: an external source." },
       why: "IAS 36 treats evidence from internal reports that an asset's economic performance is, or will be, worse than expected as an internal indication.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-01", o: "b3b", type: "num", marks: 2, diff: 1,
@@ -345,7 +345,7 @@
         "Impairment loss = $480,000 - $436,000 = $44,000."
       ],
       why: "The loss is the carrying amount less the recoverable amount, which is the higher of fair value less costs of disposal and value in use.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-02", o: "b3b", type: "mc", marks: 2, diff: 2,
@@ -354,7 +354,7 @@
       answer: 2,
       wrong: { 0: "This uses the fair value of $780,000 without deducting the costs of disposal.", 1: "This uses value in use, the lower of the two measures; recoverable amount is the higher.", 3: "This deducts the disposal costs from value in use as well ($720,000); value in use is a separate measure." },
       why: "Fair value less costs of disposal = $760,000, above value in use of $740,000, so recoverable amount is $760,000 and the loss is $900,000 - $760,000 = $140,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-03", o: "b3b", type: "mc", marks: 2, diff: 1,
@@ -363,7 +363,7 @@
       answer: 1,
       wrong: { 0: "Recoverable amount is the higher: a business would choose the better of selling and keeping the asset.", 2: "Carrying amount is what recoverable amount is compared with, not part of it.", 3: "Value in use counts too: the higher of the two is taken." },
       why: "Recoverable amount is the higher of fair value less costs of disposal and value in use.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-04", o: "b3b", type: "num", marks: 2, diff: 2,
@@ -379,7 +379,7 @@
         "Impairment loss = $110,000 - $101,020 = $8,980."
       ],
       why: "Value in use is the present value of the asset's future cash flows. It is higher than fair value less costs of disposal, so it is the recoverable amount.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-05", o: "b3b", type: "mc", marks: 2, diff: 1,
@@ -388,7 +388,7 @@
       answer: 3,
       wrong: { 0: "OCI is used only to the extent a revalued asset has a revaluation surplus.", 1: "The loss passes through profit or loss; it is not taken straight to reserves.", 2: "The asset itself is written down; no liability is created." },
       why: "Under the cost model an impairment loss is an expense: Dr profit or loss, Cr the asset.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-06", o: "b3b", type: "num", marks: 2, diff: 2,
@@ -400,7 +400,7 @@
         "Charged to profit or loss: $500,000 - $300,000 = $200,000."
       ],
       why: "A loss on a revalued asset is a revaluation decrease: it uses up that asset's revaluation surplus first, and only the excess is an expense.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-07", o: "b3b", type: "mc", marks: 2, diff: 2,
@@ -409,7 +409,7 @@
       answer: 3,
       wrong: { 0: "This ignores the surplus that a revalued asset's loss is set against first.", 1: "Only $180,000 of surplus exists to absorb the loss; the rest must be an expense.", 2: "This reverses the split: the surplus of $180,000 is used first." },
       why: "Loss = $1,500,000 - $1,260,000 = $240,000. The first $180,000 reduces the revaluation surplus through OCI; the remaining $60,000 is charged to profit or loss.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-08", o: "b3b", type: "num", marks: 2, diff: 2,
@@ -422,7 +422,7 @@
         "Depreciation for 20X4 = $350,000 / 7 = $50,000."
       ],
       why: "After an impairment, depreciation is based on the new carrying amount spread over the remaining useful life.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-09", o: "b3b", type: "match", marks: 2, diff: 2,
@@ -431,7 +431,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "Goodwill is not amortised. It is tested every year within the cash-generating units that benefit from it, and any impairment is an expense in profit or loss.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-10", o: "b3b", type: "mc", marks: 2, diff: 2,
@@ -440,7 +440,7 @@
       answer: 3,
       wrong: { 0: "This deducts only this year's impairment and leaves out last year's.", 1: "This takes 20% of the reduced balance of $225,000; both impairments are given as shares of the original goodwill.", 2: "This deducts only last year's impairment." },
       why: "Impairments are never reversed and they add up: 10% + 20% = 30% of $250,000 = $75,000, leaving $175,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-11", o: "b3b", type: "mr", marks: 2, diff: 3,
@@ -449,7 +449,7 @@
       answer: [1, 3],
       wrong: { 0: "Future cash flows from improving or enhancing the asset are left out.", 2: "Financing cash flows are left out; the discount rate deals with the time value of money.", 4: "IAS 36 uses a pre-tax rate reflecting the risks of the asset, not the entity's borrowing rate after tax." },
       why: "Value in use is the present value of the cash flows from the asset as it is now, discounted at a pre-tax rate that reflects the time value of money and the asset's own risks.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-12", o: "b3b", type: "num", marks: 2, diff: 1,
@@ -462,7 +462,7 @@
         "Recoverable amount = the higher = $60,000."
       ],
       why: "Legal and removal costs are direct costs of disposal, so they are deducted from fair value. Recoverable amount is then the higher of that and value in use.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-13", o: "b3b", type: "mc", marks: 2, diff: 2,
@@ -471,7 +471,7 @@
       answer: 1,
       wrong: { 0: "IAS 36 excludes finance costs from costs of disposal.", 2: "Income tax expense is excluded from costs of disposal.", 3: "Termination benefits and reorganisation costs after a sale are not costs of disposal." },
       why: "Costs of disposal are the direct extra costs of selling the asset, such as legal costs, transfer taxes and removal costs.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-14", o: "b3b", type: "mc", marks: 2, diff: 2,
@@ -480,7 +480,7 @@
       answer: 3,
       wrong: { 0: "This compares carrying amount with fair value less costs of disposal ($298,000), ignoring the higher value in use.", 1: "This compares carrying amount with fair value alone.", 2: "The costs of disposal are part of one measure, not a loss in themselves." },
       why: "Recoverable amount is the higher of $298,000 and $352,000, so $352,000. It is above the carrying amount of $340,000, so there is no impairment.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-15", o: "b3b", type: "mc", marks: 2, diff: 1,
@@ -489,7 +489,7 @@
       answer: 1,
       wrong: { 0: "Fair value is one input to recoverable amount, not what it is compared with.", 2: "Value in use is one of the two measures that make up recoverable amount.", 3: "Original cost ignores the depreciation already charged." },
       why: "IAS 36 compares the carrying amount with the recoverable amount; any excess is the impairment loss.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-01", o: "b3c", type: "mc", marks: 2, diff: 1,
@@ -498,7 +498,7 @@
       answer: 2,
       wrong: { 0: "The unit is set by how cash inflows arise, not by the directors' choice.", 1: "A company is usually made up of several units, each with independent cash inflows.", 3: "How assets are financed has nothing to do with the cash they bring in." },
       why: "IAS 36 defines a cash-generating unit as the smallest identifiable group of assets that generates cash inflows largely independent of those from other assets or groups.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-02", o: "b3c", type: "mc", marks: 2, diff: 1,
@@ -507,7 +507,7 @@
       answer: 0,
       wrong: { 1: "An asset that is obviously impaired is written down before goodwill.", 2: "IAS 36 sets an order; a flat pro rata share ignores goodwill's priority.", 3: "Size does not decide the order; goodwill comes before the other assets." },
       why: "Any asset that is specifically impaired is written down first; goodwill next; any loss left is spread over the other assets in proportion to their carrying amounts.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-03", o: "b3c", type: "num", marks: 2, diff: 2,
@@ -522,7 +522,7 @@
         "Building after = 400 - 100 = 300."
       ],
       why: "Goodwill takes the loss first; the rest is shared pro rata over the assets that can be impaired. Inventory already at the lower of cost and NRV is not written down.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-04", o: "b3c", type: "num", marks: 2, diff: 3,
@@ -538,7 +538,7 @@
         "Plant after = 340 - 40 - 60 = 240."
       ],
       why: "An asset that is obviously impaired is written off first, then goodwill, then the remaining loss is spread pro rata over the other assets that can be impaired.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-05", o: "b3c", type: "mc", marks: 2, diff: 1,
@@ -547,7 +547,7 @@
       answer: 1,
       wrong: { 0: "The unit is used because single values cannot be found, not to shrink losses.", 2: "Depreciation is still charged asset by asset.", 3: "Goodwill is not amortised under IFRS." },
       why: "Value in use needs cash flows. Where an asset's cash inflows depend on other assets, its recoverable amount is found for the smallest group that does earn independent cash inflows.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-06", o: "b3c", type: "num", marks: 2, diff: 3,
@@ -563,7 +563,7 @@
         "Building after = $360,000 - $72,000 - $3,000 = $285,000."
       ],
       why: "No asset may go below the highest of its fair value less costs of disposal, value in use and zero; the part of the loss it cannot take is spread over the other assets.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-07", o: "b3c", type: "mc", marks: 2, diff: 2,
@@ -572,7 +572,7 @@
       answer: 0,
       wrong: { 1: "This spreads the $50,000 loss pro rata over all assets, goodwill included ($6,000 to goodwill); goodwill takes the loss first.", 2: "This puts the loss on the other assets; goodwill is reduced first.", 3: "Goodwill is reduced only by the loss, $50,000, not written off in full." },
       why: "Loss = $1,000,000 - $950,000 = $50,000, less than the goodwill, so it all goes to goodwill: $120,000 - $50,000 = $70,000.",
-      rev: []
+      rev: ['fact']
     },
     {
       id: "b3c-08", o: "b3c", type: "match", marks: 2, diff: 2,
@@ -581,7 +581,7 @@
       cols: ["Yes", "No"],
       answer: [0, 0, 1, 0],
       why: "The destroyed machine is written off first, then goodwill, leaving $350,000 to share pro rata. Cash is already at its value and is not reduced; the building takes its share.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-09", o: "b3c", type: "mr", marks: 2, diff: 2,
@@ -590,7 +590,7 @@
       answer: [0, 2],
       wrong: { 1: "The share is in proportion to carrying amounts, not equal.", 3: "Receivables are already at recoverable amount and are not reduced.", 4: "Goodwill takes the loss until it reaches nil; there is no limit of half." },
       why: "After specifically damaged assets, the loss reduces goodwill, then the other assets pro rata, but never below each asset's own floor.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-10", o: "b3c", type: "num", marks: 2, diff: 2,
@@ -605,7 +605,7 @@
         "Plant after = 300 - 60 = 240."
       ],
       why: "Goodwill takes the loss first; the remaining 160 is shared in proportion to the carrying amounts of the patent, plant and property.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-11", o: "b3c", type: "mc", marks: 2, diff: 2,
@@ -614,7 +614,7 @@
       answer: 3,
       wrong: { 0: "This spreads the $180,000 loss pro rata over all assets, goodwill included.", 1: "This spreads the whole $180,000 over the brand and PPE without taking goodwill first.", 2: "The brand must take its share of the loss left after goodwill." },
       why: "Loss = $600,000 - $420,000 = $180,000. Goodwill takes $60,000; the $120,000 left is shared $90,000 : $450,000, so the brand takes $20,000 and falls to $70,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-12", o: "b3c", type: "mc", marks: 2, diff: 2,
@@ -623,7 +623,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: the share is in proportion to carrying amounts, not equal.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: goodwill comes first when nothing is specifically damaged." },
       why: "IAS 36 puts the loss on goodwill first and then on the other assets pro rata to their carrying amounts.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-13", o: "b3c", type: "mc", marks: 2, diff: 2,
@@ -632,7 +632,7 @@
       answer: 0,
       wrong: { 1: "Kitchen equipment earns no cash on its own; it earns with the rest of the restaurant.", 2: "Each restaurant's inflows are largely independent, so the chain is larger than the smallest unit.", 3: "Grouping like assets across sites ignores where the cash inflows arise." },
       why: "The smallest group of assets with largely independent cash inflows is the single restaurant, so that is the unit the equipment is tested in.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-14", o: "b3c", type: "num", marks: 2, diff: 2,
@@ -645,7 +645,7 @@
         "Other assets after = $1,100,000 - $70,000 = $1,030,000, that is $1,030 thousand."
       ],
       why: "Once goodwill is used up, the rest of the loss falls on the other assets, which then carry the whole recoverable amount of the unit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3d-01", o: "b3d", type: "mc", marks: 2, diff: 1,
@@ -654,7 +654,7 @@
       answer: 3,
       wrong: { 0: "A later rise in the unit's value would be internally generated goodwill, which may not be recognised.", 1: "Even if the cause goes away, IAS 36 forbids reversing goodwill impairments.", 2: "There is no waiting period that allows a reversal of goodwill." },
       why: "IAS 36 prohibits the reversal of an impairment loss on goodwill: any increase would be internally generated goodwill.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3d-02", o: "b3d", type: "num", marks: 2, diff: 3,
@@ -668,7 +668,7 @@
         "Reversal = $300,000 - $240,000 = $60,000."
       ],
       why: "A reversal may not take the asset above the depreciated carrying amount it would have had without the impairment.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3d-03", o: "b3d", type: "mc", marks: 2, diff: 3,
@@ -677,7 +677,7 @@
       answer: 1,
       wrong: { 0: "This takes the asset to its recoverable amount and ignores the cap.", 2: "This reverses the whole original loss, ignoring the extra depreciation since.", 3: "Reversals are allowed for assets other than goodwill." },
       why: "Carrying amount = $560,000 - 2 x $80,000 = $400,000. Without the loss it would be $800,000 - 3 x $100,000 = $500,000, the cap. Reversal = $500,000 - $400,000 = $100,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3d-04", o: "b3d", type: "mc", marks: 2, diff: 1,
@@ -686,7 +686,7 @@
       answer: 0,
       wrong: { 1: "OCI is used for reversals on revalued assets.", 2: "An asset under the cost model has no revaluation surplus.", 3: "A reversal is a change in estimate this year, not a prior period adjustment." },
       why: "Under the cost model the original loss was an expense, so its reversal is income in profit or loss.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3d-05", o: "b3d", type: "mc", marks: 2, diff: 2,
@@ -695,7 +695,7 @@
       answer: 2,
       wrong: { 0: "Only the part that reverses a loss once charged to profit or loss is income.", 1: "A part that reverses an earlier expense goes back through profit or loss.", 3: "This reverses the order: profit or loss is credited first, up to the earlier expense." },
       why: "A reversal on a revalued asset is a revaluation increase: it goes to the revaluation surplus, except that it is credited to profit or loss to the extent it reverses a loss charged there before.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3d-06", o: "b3d", type: "num", marks: 2, diff: 2,
@@ -707,7 +707,7 @@
         "The remaining $70,000 goes to the revaluation surplus through OCI."
       ],
       why: "The part of a reversal that undoes an earlier expense is income; the rest is a revaluation increase in OCI.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3d-07", o: "b3d", type: "match", marks: 2, diff: 2,
@@ -716,7 +716,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "The cap is the depreciated carrying amount without the loss. Depreciation then follows the new carrying amount. Signs of a reversal are sought each reporting date. Goodwill never takes a reversal.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3d-08", o: "b3d", type: "num", marks: 2, diff: 3,
@@ -730,7 +730,7 @@
         "Remaining life = 12 - 5 = 7 years, so 20X6 depreciation = $140,000 / 7 = $20,000."
       ],
       why: "The reversal is capped at the depreciated carrying amount without the loss, and depreciation is then based on the new carrying amount over the remaining life.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3d-09", o: "b3d", type: "mc", marks: 2, diff: 2,
@@ -739,7 +739,7 @@
       answer: 0,
       wrong: { 1: "A sign that the loss has decreased requires a fresh estimate of recoverable amount.", 2: "The reversal is limited by recoverable amount and by the depreciated amount without the loss.", 3: "A cost-model asset is not revalued; a reversal under the cost model goes to profit or loss." },
       why: "The recovery is a sign that the loss may have decreased, so Kestle estimates recoverable amount and reverses the loss, within the cap, as income.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3d-10", o: "b3d", type: "mc", marks: 2, diff: 2,
@@ -748,7 +748,7 @@
       answer: 1,
       wrong: { 0: "This is correct: assets other than goodwill may have losses reversed.", 2: "This is correct: the original loss was an expense.", 3: "This is correct: IAS 36 forbids it." },
       why: "The cap is the depreciated carrying amount without the impairment; any increase above it would be a revaluation, not a reversal.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3d-11", o: "b3d", type: "mr", marks: 2, diff: 3,
@@ -757,7 +757,7 @@
       answer: [0, 2],
       wrong: { 1: "Goodwill impairments are never reversed.", 3: "Under the cost model a reversal goes to profit or loss.", 4: "The caps on each asset may stop the unit reaching its recoverable amount." },
       why: "A reversal on a unit is allocated pro rata to its assets other than goodwill, and no asset may exceed its depreciated carrying amount had no loss been recognised.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3d-12", o: "b3d", type: "mc", marks: 2, diff: 1,
@@ -766,7 +766,7 @@
       answer: 0,
       wrong: { 1: "The cap is based on the asset's normal accounting without the loss, not on a revaluation.", 2: "Tax plays no part in the cap.", 3: "Goodwill is a separate asset and never takes a reversal." },
       why: "The cap is the carrying amount the asset would have had, after normal depreciation or amortisation, if no impairment had been recognised.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3d-13", o: "b3d", type: "num", marks: 2, diff: 2,
@@ -778,7 +778,7 @@
         "Carrying amount after the reversal = $600,000 (a reversal of $150,000 in profit or loss)."
       ],
       why: "Under the cost model a reversal cannot take the land above the amount it would have had with no impairment, here its cost.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -794,7 +794,7 @@
           answer: [0, 2],
           wrong: { 1: "A dividend says nothing about the value of the assets.", 3: "Faster inventory turnover is a sign of better, not worse, performance.", 4: "Falling rates lower the discount rate and raise value in use: not a sign of impairment." },
           why: "An adverse change in the market is an external indication; physical damage is an internal indication.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b3-01-2", type: "num", marks: 2, diff: 2,
@@ -807,16 +807,16 @@
             "Impairment loss = 2,040 - 1,500 = 540."
           ],
           why: "A unit's loss is its carrying amount less its recoverable amount, the higher of fair value less costs of disposal and value in use.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b3-01-3", type: "mc", marks: 2, diff: 3,
-          stem: "What is the carrying amount of the building after the impairment loss is allocated?",
-          options: ["$800,000", "$825,000", "$850,000", "$760,000"],
+          stem: "The impairment loss on the Lakeside unit is $540,000. What is the carrying amount of the building after the loss is allocated?",
+          options: ["$800,000", "$725,000", "$850,000", "$760,000"],
           answer: 2,
-          wrong: { 0: "This skips the destroyed filling line and shares the loss after goodwill over all the building and plant.", 1: "This uses fair value less costs of disposal ($1,460,000) as the recoverable amount; value in use is higher.", 3: "This charges the whole loss left after goodwill and the filling line to the building alone." },
+          wrong: { 0: "This skips the destroyed filling line and shares the loss after goodwill over all the building and plant.", 1: "This writes off the filling line but then shares the rest over the building and plant without reducing goodwill first.", 3: "This charges the whole loss left after goodwill and the filling line to the building alone." },
           why: "Loss 540: filling line 100, goodwill 200, leaving 240 for the building (1,000) and the rest of the plant (600). Building's share = 240 x 1,000/1,600 = 150, so it falls to 850.",
-          rev: []
+          rev: ['fact']
         },
         {
           id: "mtq-b3-01-4", type: "match", marks: 2, diff: 2,
@@ -825,7 +825,7 @@
           cols: ["True", "False"],
           answer: [0, 1, 0, 0],
           why: "Goodwill is tested annually. Inventory is already at the lower of cost and NRV, so it is not reduced. Under the cost model the loss is an expense. An obviously impaired asset is written down first.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b3-01-5", type: "mc", marks: 2, diff: 3,
@@ -834,10 +834,10 @@
           answer: 1,
           wrong: { 0: "This raises the machine to its recoverable amount of $200,000 and ignores the cap.", 2: "This reverses the whole original loss, ignoring the depreciation since.", 3: "Reversals are allowed for assets other than goodwill and are credited to profit or loss." },
           why: "After the loss, depreciation is $270,000 / 6 = $45,000 a year, so the carrying amount is $270,000 - 3 x $45,000 = $135,000. Without the loss it would be $480,000 - 5 x $60,000 = $180,000. Reversal = $180,000 - $135,000 = $45,000.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['fact']
     }
   ]
 };

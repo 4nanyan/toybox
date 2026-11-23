@@ -11,8 +11,8 @@
         { h: "Discontinued operation", t: "A **component** disposed of or held for sale that is a separate major line of business or geographical area, part of one plan to dispose of one, or a subsidiary bought only to resell." },
         { h: "Held for sale", t: "Available for **immediate sale** in its present condition, and the sale **highly probable**: management committed, a buyer search begun, a reasonable asking price, completion expected within **12 months**." },
         { h: "Measure it", t: "First bring the carrying amount up to date (depreciation to the date of classification). Then hold the asset at the **lower** of carrying amount and **fair value less costs to sell**; a write-down is an impairment loss." },
-        { h: "Stop depreciating", t: "An asset held for sale is **not depreciated**. It is shown on its own line in the statement of financial position, normally in current assets; a disposal group's liabilities are shown on their own too." },
-        { h: "One line in profit", t: "The face of the statement of profit or loss shows one figure: the **post-tax** result of the discontinued operation plus the post-tax loss or gain on remeasurement or disposal. Comparatives are re-presented." },
+        { h: "Stop depreciating", t: "An asset held for sale is **not depreciated**. It is shown on its own line in the statement of financial position, separately from other assets; a disposal group's liabilities are shown separately from other liabilities." },
+        { h: "One line in profit", t: "The face of the statement of profit or loss shows one figure, after profit from continuing operations (IFRS 18's **discontinued operations** category): the **post-tax** result of the discontinued operation plus the post-tax loss or gain on remeasurement or disposal. Comparatives are re-presented." },
         { h: "Abandoned is not sold", t: "An asset to be **abandoned** is not held for sale, because it will not be recovered by sale. A component that is closed can still be a discontinued operation once it has closed." }
       ],
       visual: {
@@ -33,15 +33,15 @@
         { t: "Component of an entity", d: "Operations and cash flows that can be clearly told apart from the rest of the entity, for operating and for reporting purposes." }
       ],
       example: {
-        scenario: "Whinmoor Co bought a machine for $500,000 on 1 January 20X3 and depreciates it at 10% a year on cost. On 1 October 20X6 the machine meets the criteria to be held for sale; its fair value is $280,000 and selling it will cost $6,000. The year ends on 31 December.",
+        scenario: "Whinmoor Co bought a machine for $600,000 on 1 January 20X2 and depreciates it at 10% a year on cost. On 1 April 20X6 the machine meets the criteria to be held for sale; its fair value is $330,000 and selling it will cost $8,000. The year ends on 31 December.",
         steps: [
-          "Carrying amount at 1 January 20X6: $500,000 - 3 years x $50,000 = $350,000.",
-          "Depreciate to the date of classification: $50,000 x 9/12 = $37,500, leaving $312,500.",
-          "Fair value less costs to sell: $280,000 - $6,000 = $274,000.",
-          "The lower of $312,500 and $274,000 is $274,000: an impairment loss of $38,500.",
-          "No depreciation from 1 October; the machine is shown as held for sale at $274,000."
+          "Carrying amount at 1 January 20X6: $600,000 - 4 years x $60,000 = $360,000.",
+          "Depreciate to the date of classification: $60,000 x 3/12 = $15,000, leaving $345,000.",
+          "Fair value less costs to sell: $330,000 - $8,000 = $322,000.",
+          "The lower of $345,000 and $322,000 is $322,000: an impairment loss of $23,000.",
+          "No depreciation from 1 April; the machine is shown as held for sale at $322,000."
         ],
-        answer: "Profit or loss bears $37,500 of depreciation and a $38,500 impairment loss; the asset is carried at $274,000."
+        answer: "Profit or loss bears $15,000 of depreciation and a $23,000 impairment loss; the asset is carried at $322,000."
       },
       traps: [
         { wrong: "Keep depreciating until the sale.", right: "Depreciation stops on classification as held for sale." },
@@ -143,15 +143,15 @@
         { t: "Prospective application", d: "Applying a change from its date onwards, to the current and future periods only." }
       ],
       example: {
-        scenario: "Tolland Co bought plant for $180,000 on 1 January 20X2, with a 10-year life and no residual value. On 1 January 20X6 it decides the plant will last only 3 more years and will then be sold for $12,000.",
+        scenario: "Tolland Co bought plant for $240,000 on 1 January 20X1, with a 12-year life and no residual value. On 1 January 20X6 it decides the plant will last only 4 more years and will then be sold for $20,000.",
         steps: [
           "This is a change in an accounting estimate: apply it prospectively.",
-          "Carrying amount at 1 January 20X6: $180,000 - 4 x $18,000 = $108,000.",
-          "Depreciable amount from now: $108,000 - $12,000 = $96,000.",
-          "Spread over the 3 remaining years: $96,000 / 3 = $32,000 a year.",
-          "Earlier years' depreciation of $18,000 a year is left as it was."
+          "Carrying amount at 1 January 20X6: $240,000 - 5 x $20,000 = $140,000.",
+          "Depreciable amount from now: $140,000 - $20,000 = $120,000.",
+          "Spread over the 4 remaining years: $120,000 / 4 = $30,000 a year.",
+          "Earlier years' depreciation of $20,000 a year is left as it was."
         ],
-        answer: "Depreciation for 20X6 is $32,000; no comparative figure is restated."
+        answer: "Depreciation for 20X6 is $30,000; no comparative figure is restated."
       },
       traps: [
         { wrong: "A change in useful life is restated back.", right: "It is a change in an estimate: prospective only." },
@@ -196,16 +196,16 @@
         { t: "Bonus fraction", d: "The factor applied to shares in issue before a bonus or rights issue: shares after / shares before, or cum-rights price / TERP." }
       ],
       example: {
-        scenario: "Garside Co had 8,000,000 ordinary shares on 1 January 20X6. On 1 October 20X6 it made a 1 for 4 rights issue at $2.00 when the share price was $3.00. Earnings for 20X6 were $4,000,000; last year's EPS was 50.0c.",
+        scenario: "Garside Co had 6,000,000 ordinary shares on 1 January 20X6. On 1 July 20X6 it made a 1 for 5 rights issue at $1.50 when the share price was $2.40. Earnings for 20X6 were $3,400,000; last year's EPS was 48.0c.",
         steps: [
-          "TERP = (4 x $3.00 + 1 x $2.00) / 5 = $14.00 / 5 = $2.80.",
-          "Bonus factor = cum-rights price / TERP = $3.00 / $2.80.",
-          "1 Jan - 30 Sep: 8,000,000 x 9/12 x 3.00/2.80 = 6,428,571.",
-          "1 Oct - 31 Dec: 10,000,000 x 3/12 = 2,500,000. Weighted average = 8,928,571.",
-          "Basic EPS = $4,000,000 / 8,928,571 = 44.8c.",
-          "Restated 20X5 EPS = 50.0c x 2.80/3.00 = 46.7c."
+          "TERP = (5 x $2.40 + 1 x $1.50) / 6 = $13.50 / 6 = $2.25.",
+          "Bonus factor = cum-rights price / TERP = $2.40 / $2.25.",
+          "1 Jan - 30 Jun: 6,000,000 x 6/12 x 2.40/2.25 = 3,200,000.",
+          "1 Jul - 31 Dec: 7,200,000 x 6/12 = 3,600,000. Weighted average = 6,800,000.",
+          "Basic EPS = $3,400,000 / 6,800,000 = 50.0c.",
+          "Restated 20X5 EPS = 48.0c x 2.25/2.40 = 45.0c."
         ],
-        answer: "Basic EPS for 20X6 is 44.8c, compared with a restated 46.7c for 20X5."
+        answer: "Basic EPS for 20X6 is 50.0c, compared with a restated 45.0c for 20X5."
       },
       traps: [
         { wrong: "Time-weight a bonus issue from its date.", right: "Bonus shares count as if in issue from the start of the earliest period shown." },
@@ -251,16 +251,16 @@
         { t: "Average market price", d: "The average price of the ordinary shares over the period, used to find the shares issued for nothing under options." }
       ],
       example: {
-        scenario: "Pendry Co's basic EPS is $5,000,000 / 10,000,000 shares = 50.0c. It has $4,000,000 of 8% convertible loan notes, outstanding all year, convertible into 25 shares per $100. The finance cost in profit or loss is $320,000 and tax is 25%.",
+        scenario: "Pendry Co's basic EPS is $6,000,000 / 15,000,000 shares = 40.0c. It has $5,000,000 of 6% convertible loan notes, outstanding all year, convertible into 20 shares per $100. The finance cost in profit or loss is $300,000 and tax is 20%.",
         steps: [
-          "Earnings saved = $320,000 x (1 - 0.25) = $240,000.",
-          "Extra shares = $4,000,000 / $100 x 25 = 1,000,000.",
-          "Earnings per extra share = $240,000 / 1,000,000 = 24c, below 50.0c, so the notes are dilutive.",
-          "Diluted earnings = $5,000,000 + $240,000 = $5,240,000.",
-          "Diluted shares = 10,000,000 + 1,000,000 = 11,000,000.",
-          "Diluted EPS = $5,240,000 / 11,000,000 = 47.6c."
+          "Earnings saved = $300,000 x (1 - 0.20) = $240,000.",
+          "Extra shares = $5,000,000 / $100 x 20 = 1,000,000.",
+          "Earnings per extra share = $240,000 / 1,000,000 = 24c, below 40.0c, so the notes are dilutive.",
+          "Diluted earnings = $6,000,000 + $240,000 = $6,240,000.",
+          "Diluted shares = 15,000,000 + 1,000,000 = 16,000,000.",
+          "Diluted EPS = $6,240,000 / 16,000,000 = 39.0c."
         ],
-        answer: "Diluted EPS is 47.6c, against basic EPS of 50.0c."
+        answer: "Diluted EPS is 39.0c, against basic EPS of 40.0c."
       },
       traps: [
         { wrong: "Add back the interest before tax.", right: "Tax relief on the interest is lost too: add back the after-tax finance cost." },
@@ -345,7 +345,7 @@
       answer: 1,
       wrong: { 0: "One gym out of 40 is not a separate major line of business or area of operations.", 2: "A computer system is an asset, not a component with its own operations and cash flows.", 3: "Selling a few assets used by a business is not disposing of a major line of business." },
       why: "A discontinued operation is a component that is a separate major line of business or geographical area. The hotel division is one of Kestrel's three major lines.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9a-02", o: "b9a", type: "mr", marks: 2, diff: 1,
@@ -360,7 +360,7 @@
       answer: [1, 2],
       wrong: { 0: "A binding agreement is not needed; an active programme to find a buyer is enough.", 3: "The asset's depreciation to date does not matter to the classification.", 4: "A sale at a loss is still a sale; any loss is recognised as an impairment." },
       why: "IFRS 5 requires the asset to be available for immediate sale in its present condition and the sale to be highly probable, which includes completion expected within 12 months.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9a-03", o: "b9a", type: "num", marks: 2, diff: 2,
@@ -373,7 +373,7 @@
         "Impairment loss = $312,500 - $274,000 = $38,500."
       ],
       why: "The carrying amount is updated for depreciation to the date of classification, then compared with fair value less costs to sell; the shortfall is an impairment loss in profit or loss.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9a-04", o: "b9a", type: "mc", marks: 2, diff: 2,
@@ -382,7 +382,7 @@
       answer: 3,
       wrong: { 0: "This depreciates the plant for the whole year, but depreciation stops on classification.", 1: "This is fair value less costs to sell, which is higher than the carrying amount; IFRS 5 takes the lower.", 2: "This is fair value without deducting the selling costs, and it is also above the carrying amount." },
       why: "Depreciation to 1 July of $15,000 leaves $225,000. That is lower than fair value less costs to sell of $226,000, so the plant stays at $225,000 and is no longer depreciated.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9a-05", o: "b9a", type: "mc", marks: 2, diff: 1,
@@ -390,13 +390,13 @@
       options: [
         "Within property, plant and equipment, with a note",
         "Netted off against the liabilities it relates to",
-        "On its own line, normally within current assets",
+        "On its own line, separately from other assets",
         "Within non-current assets until it is sold"
       ],
       answer: 2,
-      wrong: { 0: "IFRS 5 requires the asset to be shown separately, not left in property, plant and equipment.", 1: "Assets and liabilities of a disposal group are each shown separately and not offset.", 3: "Its value will be recovered through a sale within a year, so it is normally presented in current assets." },
-      why: "IFRS 5 requires an asset held for sale to be presented separately from other assets; as it will be recovered by a sale within 12 months it is normally shown in current assets.",
-      rev: []
+      wrong: { 0: "IFRS 5 requires the asset to be shown separately, not left in property, plant and equipment.", 1: "Assets and liabilities of a disposal group are each shown separately and not offset.", 3: "Its carrying amount will be recovered by a sale, not by use, so it is not left among the non-current assets in use." },
+      why: "IFRS 5 requires a non-current asset held for sale to be presented separately from the other assets in the statement of financial position.",
+      rev: ["solve", "fact"]
     },
     {
       id: "b9a-06", o: "b9a", type: "match", marks: 2, diff: 2,
@@ -410,7 +410,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Depreciation stops on classification, and a write-down is an impairment loss. An asset to be scrapped is abandoned, not sold. A disposal group's assets and liabilities are presented separately, not offset.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9a-07", o: "b9a", type: "mc", marks: 2, diff: 1,
@@ -424,7 +424,7 @@
       answer: 1,
       wrong: { 0: "Mixing the figures into continuing lines would hide exactly what IFRS 5 wants users to see.", 2: "The result is part of profit for the year, not other comprehensive income.", 3: "A single amount must appear on the face; the analysis may be in the notes." },
       why: "IFRS 5 requires one amount on the face: the post-tax profit or loss of the discontinued operation plus the post-tax gain or loss on remeasurement to fair value less costs to sell or on disposal.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9a-08", o: "b9a", type: "num", marks: 2, diff: 2,
@@ -436,7 +436,7 @@
         "Add the write-down on remeasurement: $360,000 + $140,000 = $500,000."
       ],
       why: "The single line combines the post-tax result of the discontinued operation with the post-tax loss on measuring it at fair value less costs to sell.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9a-09", o: "b9a", type: "mc", marks: 2, diff: 2,
@@ -450,7 +450,7 @@
       answer: 1,
       wrong: { 0: "Leaving 20X6 unchanged would make the two years incomparable.", 2: "The 20X6 result was profit for that year; it is not moved into equity.", 3: "Re-presentation applies whatever the division's result was." },
       why: "IFRS 5 requires the comparatives to be re-presented so that the discontinued operation's result for the prior period is also shown in the discontinued line, keeping the two years comparable.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9a-10", o: "b9a", type: "mc", marks: 2, diff: 2,
@@ -459,7 +459,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: a component classified as held for sale is already a discontinued operation.", 2: "Statement 2 is wrong, because a component can be discontinued while it is still held for sale.", 3: "Statement 1 is right: a subsidiary bought only to resell is one of the IFRS 5 cases." },
       why: "A discontinued operation is a component that has been disposed of or is classified as held for sale, so a sale need not be complete. A subsidiary acquired exclusively for resale is specifically included.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9a-11", o: "b9a", type: "mc", marks: 2, diff: 1,
@@ -473,7 +473,7 @@
       answer: 0,
       wrong: { 1: "The result stays within profit for the year; it is only shown on its own line.", 2: "Comparatives are still required, and are re-presented.", 3: "Tax is part of the post-tax figure, but showing tax saved is not the purpose." },
       why: "Separating the results of operations that will not continue helps users judge the future performance of the continuing business, which is the base for forecasts.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9a-12", o: "b9a", type: "mr", marks: 2, diff: 3,
@@ -488,7 +488,7 @@
       answer: [0, 4],
       wrong: { 1: "An active programme to find a buyer is enough; a buyer need not be found yet.", 2: "The plan must be approved, but it can be approved at any time before the reporting date.", 3: "Completion within 12 months of classification meets the criterion." },
       why: "The asset must be marketed at a price reasonable in relation to its fair value and be available for immediate sale in its present condition. An excessive price and the need for major repairs both fail.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9a-13", o: "b9a", type: "mc", marks: 2, diff: 3,
@@ -502,7 +502,7 @@
       answer: 1,
       wrong: { 0: "This compares fair value less costs with the old carrying amount; the revaluation gain goes to other comprehensive income, not profit.", 2: "A revaluation gain under IAS 16 goes to other comprehensive income, not to profit or loss.", 3: "The selling costs reduce the asset below its revalued amount, which is a loss in profit or loss." },
       why: "The offices are first revalued to $900,000 under IAS 16, with the $100,000 gain in other comprehensive income. They are then held at the lower of $900,000 and $880,000, so the $20,000 selling costs are a loss in profit or loss.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9a-14", o: "b9a", type: "mc", marks: 2, diff: 2,
@@ -515,8 +515,8 @@
       ],
       answer: 2,
       wrong: { 0: "The criteria must be met at the reporting date; meeting them later is not enough.", 1: "The warehouse is not held for sale at the year end, so IFRS 5 measurement does not apply yet.", 3: "An asset to be sold still has value; nothing is written off." },
-      why: "If the criteria are met only after the reporting period, the asset is not classified as held for sale in those statements. IFRS 5 requires the plan to be disclosed if it is met before authorisation.",
-      rev: []
+      why: "If the criteria are met only after the reporting period, the asset is not classified as held for sale in those statements. IFRS 5 requires the plan to be disclosed in the notes when the criteria are met after the reporting date but before the statements are authorised.",
+      rev: ["solve", "fact"]
     },
     {
       id: "b9a-15", o: "b9a", type: "num", marks: 2, diff: 3,
@@ -529,7 +529,7 @@
         "Total charge = $12,000 + $48,000 + $15,000 = $75,000."
       ],
       why: "Depreciation runs only to classification. The asset is then remeasured at the lower of carrying amount and fair value less costs to sell at each reporting date, with any further fall an impairment loss.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // b9b: material items disclosed separately (IFRS 18)
     {
@@ -545,7 +545,7 @@
       answer: [1, 3],
       wrong: { 0: "Depreciation is a routine expense presented in its usual line, not an IFRS 18 example of separate disclosure.", 2: "Dividends are distributions to owners shown in equity, not income or expense.", 4: "Rent is a routine operating expense." },
       why: "IFRS 18 gives write-downs of inventory or property, plant and equipment, restructurings, disposals, litigation settlements and reversals of provisions as examples of items to show separately when material.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9b-02", o: "b9b", type: "mc", marks: 2, diff: 1,
@@ -559,7 +559,7 @@
       answer: 3,
       wrong: { 0: "Investing covers income and expenses from assets that earn a return on their own, such as investment property, not trading inventory.", 1: "Financing covers income and expenses from raising finance, such as interest on borrowings.", 2: "Income taxes holds only the tax expense or income." },
       why: "Inventory is used in the main business activities, so the write-down is in the operating category. Being material, its nature and amount are shown separately, but it still forms part of operating profit.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9b-03", o: "b9b", type: "mc", marks: 2, diff: 1,
@@ -573,7 +573,7 @@
       answer: 1,
       wrong: { 0: "Disclosure in the notes is also allowed.", 2: "Income and expenses belong in profit or loss, not the statement of changes in equity.", 3: "The disclosure is part of the financial statements, not a separate report." },
       why: "IFRS 18 requires the nature and amount of material items to be shown separately, either presented in the statement of profit or loss or disclosed in the notes.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9b-04", o: "b9b", type: "match", marks: 2, diff: 2,
@@ -587,7 +587,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 0, 0],
       why: "Restructuring costs, a disposal gain and an impairment write-down of this size against $5 million of profit are material items to disclose separately. Recurring salaries are a normal expense shown in their usual line.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9b-05", o: "b9b", type: "mc", marks: 2, diff: 1,
@@ -601,7 +601,7 @@
       answer: 1,
       wrong: { 0: "A percentage is only a rule of thumb; IFRS defines materiality by its effect on users' decisions.", 2: "The entity's own judgement of materiality decides, not a request from the auditors.", 3: "Items from ordinary activities can be material too, and unusual items can be immaterial." },
       why: "IFRS Accounting Standards and the Conceptual Framework define information as material if omitting, misstating or obscuring it could reasonably be expected to influence the decisions primary users make on the basis of the statements.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9b-06", o: "b9b", type: "mc", marks: 2, diff: 2,
@@ -610,7 +610,7 @@
       answer: 2,
       wrong: { 0: "This is the new carrying amount of the inventory, not the write-down.", 1: "This is the original cost; only the fall in value is an expense.", 3: "This adds cost and net realisable value, which has no meaning." },
       why: "Inventory is held at the lower of cost and net realisable value, so the write-down is $900,000 - $620,000 = $280,000, an expense whose nature and amount are disclosed when material.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9b-07", o: "b9b", type: "mc", marks: 2, diff: 2,
@@ -619,7 +619,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: material items stay in profit or loss.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: the face of the statement is one of the two places allowed." },
       why: "IFRS 18 allows a material item on the face of the statement of profit or loss or in the notes. Other comprehensive income holds only items another IFRS sends there, not unusual expenses.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9b-08", o: "b9b", type: "mc", marks: 2, diff: 2,
@@ -633,7 +633,7 @@
       answer: 1,
       wrong: { 0: "Size is not the only test; the nature of a payment to a director can make it material.", 2: "An expense of the period belongs in profit or loss, not other comprehensive income.", 3: "Retained earnings are not used for the period's expenses." },
       why: "Materiality depends on nature as well as size. A payment to a director's company for no service is the kind of item users would want to know about, whatever its amount.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9b-09", o: "b9b", type: "mc", marks: 2, diff: 2,
@@ -647,7 +647,7 @@
       answer: 0,
       wrong: { 1: "The provision was a reasonable estimate when made; a later change in the outcome is not an error.", 2: "Releasing a provision is income in profit or loss, not other comprehensive income.", 3: "Share premium arises only on issuing shares." },
       why: "A provision that is no longer needed is reversed through profit or loss in the period. A reversal of a provision is one of IFRS 18's examples of an item shown separately when material.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9b-10", o: "b9b", type: "mc", marks: 2, diff: 2,
@@ -661,7 +661,7 @@
       answer: 2,
       wrong: { 0: "Selling a factory is not an ordinary sale of goods; gains on disposal are reported net, not as gross revenue.", 1: "A disposal gain goes to profit or loss; a revaluation surplus is transferred within equity, not used for the gain.", 3: "The proceeds are not equity; only the gain is income." },
       why: "Gains on disposal of non-current assets are reported net, proceeds less carrying amount, in profit or loss. A material disposal is one of IFRS 18's examples for separate disclosure.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9b-11", o: "b9b", type: "mr", marks: 2, diff: 1,
@@ -676,7 +676,7 @@
       answer: [0, 2],
       wrong: { 1: "Material items remain in profit and in the earnings for basic EPS.", 3: "Disclosure does not change the tax charge.", 4: "They remain in profit for the year; they are only shown apart." },
       why: "IFRS 18 asks for separate disclosure so that users can understand the period's performance and judge how much of it is likely to recur.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9b-12", o: "b9b", type: "match", marks: 2, diff: 2,
@@ -690,7 +690,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "Restructurings are an IFRS 18 example and nature alone can make an item material. Unusual items stay within profit or loss, and reversals of write-downs are also examples for separate disclosure.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9b-13", o: "b9b", type: "mc", marks: 2, diff: 3,
@@ -704,7 +704,7 @@
       answer: 3,
       wrong: { 0: "Routine repairs are a normal expense and are not added to the write-down.", 1: "Small routine repairs are not a material item; the write-down is.", 2: "A write-down of 30% of profit is material, and IFRS 18 gives such write-downs as an example." },
       why: "A write-down of property, plant and equipment to recoverable amount is an IFRS 18 example; $0.6 million against $2.0 million of profit is material. Routine repairs stay in their usual expense line.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9b-14", o: "b9b", type: "mc", marks: 2, diff: 2,
@@ -718,7 +718,7 @@
       answer: 3,
       wrong: { 0: "Restructuring is one of the IFRS 18 examples.", 1: "Disposals of investments are one of the IFRS 18 examples.", 2: "Litigation settlements are one of the IFRS 18 examples." },
       why: "IFRS 18's examples are write-downs and reversals, restructurings, disposals of property, plant and equipment and of investments, litigation settlements and other reversals of provisions. A rise in a material price is an ordinary cost.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // b9c: accounting policies, estimates and errors (IAS 8)
     {
@@ -733,7 +733,7 @@
       answer: 1,
       wrong: { 0: "Preference alone is not enough; consistency is required unless one of the two conditions applies.", 2: "The effect on profit is no reason to change a policy.", 3: "A voluntary change is also allowed if it gives reliable and more relevant information." },
       why: "IAS 8 permits a change in policy only if it is required by an IFRS or results in reliable and more relevant information about the entity's position, performance or cash flows.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9c-02", o: "b9c", type: "match", marks: 2, diff: 2,
@@ -747,7 +747,7 @@
       cols: ["Change in accounting policy", "Change in accounting estimate"],
       answer: [0, 1, 1, 0],
       why: "A cost formula and a measurement basis are accounting policies. A useful life is an estimate, and IAS 16 treats a change of depreciation method as a change in estimate because it reflects a new view of how benefits are consumed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9c-03", o: "b9c", type: "num", marks: 2, diff: 2,
@@ -760,7 +760,7 @@
         "Depreciation for 20X6 = $96,000 / 3 = $32,000."
       ],
       why: "Revised life and residual value are changes in accounting estimates, applied prospectively: the carrying amount at the date of change is spread over the remaining life.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9c-04", o: "b9c", type: "mc", marks: 2, diff: 1,
@@ -774,7 +774,7 @@
       answer: 2,
       wrong: { 0: "Restatement is for changes of policy and errors, not estimates.", 1: "Opening retained earnings are adjusted only for retrospective changes.", 3: "The new estimate does change the figures from the date of change." },
       why: "A change in estimate reflects new information, so IAS 8 recognises its effect prospectively, in the current period and any future periods affected.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9c-05", o: "b9c", type: "num", marks: 2, diff: 2,
@@ -787,7 +787,7 @@
         "Restated retained earnings = $400,000 + $48,000 = $448,000."
       ],
       why: "A material prior period error is corrected retrospectively: the comparatives and the opening retained earnings of the current period are restated as if the error had never happened.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9c-06", o: "b9c", type: "mc", marks: 2, diff: 1,
@@ -801,7 +801,7 @@
       answer: 3,
       wrong: { 0: "Putting the correction in the current year would distort two periods.", 1: "Errors are not corrected through other comprehensive income.", 2: "A material error must be corrected in the figures, not only disclosed." },
       why: "IAS 8 requires retrospective restatement: the amounts for the prior periods presented are restated, and if the error is older, the opening balances of the earliest period presented.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9c-07", o: "b9c", type: "mc", marks: 2, diff: 2,
@@ -815,7 +815,7 @@
       answer: 2,
       wrong: { 0: "A change required by a new IFRS is a change in policy, following the IFRS's transition rules.", 1: "The cost formula is an accounting policy, so changing it is a change in policy.", 3: "The measurement model for investment property is a policy choice in IAS 40." },
       why: "IAS 8 says that applying a policy to transactions that did not occur before, or that differ in substance, is not a change in accounting policy.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9c-08", o: "b9c", type: "mc", marks: 2, diff: 2,
@@ -829,7 +829,7 @@
       answer: 3,
       wrong: { 0: "Weighted average gives lower inventory, so past profits fall, not rise.", 1: "A change in policy is applied retrospectively, not through the current year's profit.", 2: "Prospective application is for changes in estimates, not policies." },
       why: "A change in policy is applied retrospectively. Lower closing inventory at 31 December 20X5 means lower profits up to that date, so opening retained earnings fall by $18,000 and comparatives are restated.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9c-09", o: "b9c", type: "mr", marks: 2, diff: 1,
@@ -844,7 +844,7 @@
       answer: [0, 2],
       wrong: { 1: "A cost formula is an accounting policy.", 3: "A measurement basis is an accounting policy.", 4: "A choice of presentation is an accounting policy." },
       why: "Accounting estimates are monetary amounts subject to measurement uncertainty, such as useful lives and expected credit losses. Cost formulas, measurement bases and presentation choices are policies.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9c-10", o: "b9c", type: "mc", marks: 2, diff: 2,
@@ -858,7 +858,7 @@
       answer: 1,
       wrong: { 0: "Fraud is a prior period error, not new information about an estimate.", 2: "Correcting an error through current profit is not allowed.", 3: "No policy has changed, and policy changes are retrospective anyway." },
       why: "IAS 8 includes fraud among prior period errors. A material error is corrected retrospectively by restating the earliest period presented and its opening balances.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9c-11", o: "b9c", type: "num", marks: 2, diff: 2,
@@ -869,7 +869,7 @@
         "Depreciation for 20X6 = 25% x $64,000 = $16,000."
       ],
       why: "Because the change is prospective, the new rate is applied to the carrying amount at the date of change; earlier years are not restated.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9c-12", o: "b9c", type: "mc", marks: 2, diff: 2,
@@ -878,7 +878,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: a change in estimate is prospective.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct: errors are corrected retrospectively." },
       why: "Changes in estimates are prospective and do not restate comparatives. A material prior period error is corrected retrospectively, through the opening balances of the earliest period shown.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9c-13", o: "b9c", type: "match", marks: 2, diff: 3,
@@ -892,7 +892,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "Adopting the revaluation model is dealt with as a revaluation under IAS 16, not retrospectively. New IFRSs carry their own transition rules. IAS 8 treats a change that is hard to classify as an estimate, and estimates never restate earlier years.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9c-14", o: "b9c", type: "mc", marks: 2, diff: 2,
@@ -906,7 +906,7 @@
       answer: 0,
       wrong: { 1: "Opening retained earnings change only for policy changes and errors.", 2: "Estimates are not restated back.", 3: "Provisions are charged to profit or loss." },
       why: "The provision rate is an accounting estimate revised for new information. The change is recognised prospectively, in profit or loss for the period of change.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9c-15", o: "b9c", type: "mc", marks: 2, diff: 3,
@@ -920,7 +920,7 @@
       answer: 2,
       wrong: { 0: "Overstated closing inventory overstated profit, so correcting it lowers profit.", 1: "A prior period error is corrected in the period it belongs to, not in the current year.", 3: "The error affects 20X5 profit once; it does not double." },
       why: "Overstated closing inventory understates cost of sales and overstates profit. Restating 20X5 removes the $30,000, so the restated 20X5 profit is $30,000 lower.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // b9d: basic earnings per share (IAS 33)
     {
@@ -932,7 +932,7 @@
         "Basic EPS = $2,250,000 / 5,000,000 = $0.45 = 45.0 cents."
       ],
       why: "Basic EPS uses the profit attributable to ordinary shareholders, which is after dividends on irredeemable preference shares that are equity.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9d-02", o: "b9d", type: "mc", marks: 2, diff: 2,
@@ -941,7 +941,7 @@
       answer: 1,
       wrong: { 0: "This leaves in the irredeemable preference dividends, which are not available to ordinary shareholders.", 2: "This leaves in the non-controlling interest's share, which belongs to other owners.", 3: "This also deducts ordinary dividends, but EPS measures earnings before ordinary dividends." },
       why: "Earnings = profit attributable to owners of the parent ($3,000,000 - $400,000) less irredeemable preference dividends ($200,000) = $2,400,000. Ordinary dividends are a distribution of those earnings.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9d-03", o: "b9d", type: "num", marks: 2, diff: 2,
@@ -952,7 +952,7 @@
         "Basic EPS = $3,000,000 / 7,500,000 = $0.40 = 40.0 cents."
       ],
       why: "Shares issued at full market price bring in resources from the issue date, so they are time-weighted for the nine months they were in issue.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9d-04", o: "b9d", type: "mc", marks: 2, diff: 2,
@@ -961,7 +961,7 @@
       answer: 2,
       wrong: { 0: "This time-weights the bonus shares from 1 July (4,500,000 shares), but bonus shares count as if in issue all year.", 1: "This ignores the bonus issue and uses 4,000,000 shares.", 3: "This adds the 1,000,000 bonus shares twice (5,500,000 shares)." },
       why: "A bonus issue brings in no resources, so the 5,000,000 shares after it are treated as in issue all year: $1,500,000 / 5,000,000 = 30.0c.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9d-05", o: "b9d", type: "num", marks: 2, diff: 2,
@@ -972,7 +972,7 @@
         "Restated EPS = 36.0c x 5/6 = 30.0 cents."
       ],
       why: "Bonus shares are treated as if always in issue, so last year's EPS is restated by the inverse of the bonus fraction to stay comparable.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9d-06", o: "b9d", type: "num", marks: 2, diff: 2,
@@ -984,7 +984,7 @@
         "TERP = $14.00 / 5 = $2.80."
       ],
       why: "The theoretical ex-rights price is the total value of the shares before the issue plus the cash raised, divided by the number of shares after it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9d-07", o: "b9d", type: "num", marks: 2, diff: 3,
@@ -998,7 +998,7 @@
         "Basic EPS = $4,000,000 / 8,928,571 = 44.8 cents."
       ],
       why: "The shares in issue before a rights issue are multiplied by the bonus factor (cum-rights price / TERP) for the bonus element, then all shares are time-weighted.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9d-08", o: "b9d", type: "mc", marks: 2, diff: 3,
@@ -1007,7 +1007,7 @@
       answer: 0,
       wrong: { 1: "This multiplies by 3.00/2.80, which raises EPS; the comparative must fall for the bonus element.", 2: "This leaves 20X5 unrestated, though the rights issue had a bonus element.", 3: "This restates as if it were a 1 for 4 bonus issue (x 4/5), ignoring that most of the issue was paid for." },
       why: "The prior year EPS is multiplied by the inverse of the bonus factor: 50.0c x 2.80 / 3.00 = 46.7c.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9d-09", o: "b9d", type: "mc", marks: 2, diff: 2,
@@ -1021,7 +1021,7 @@
       answer: 2,
       wrong: { 0: "Deducting them again would count the cost twice.", 1: "They are a real cost to ordinary shareholders, so they are not added back.", 3: "Dividends affect earnings, not the share count." },
       why: "Redeemable preference shares are liabilities, so their dividends are already in finance costs and in profit after tax. Only dividends on irredeemable preference shares classed as equity are deducted.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9d-10", o: "b9d", type: "mr", marks: 2, diff: 2,
@@ -1036,7 +1036,7 @@
       answer: [0, 2],
       wrong: { 1: "A full-price issue brings in resources and is time-weighted from the issue date.", 3: "Shares issued for a subsidiary bring in resources and count from the acquisition date.", 4: "Converted shares count from the date of conversion, when the interest stops." },
       why: "A bonus issue and a share split change the number of shares without any change in resources, so they are treated as if they had always happened, and comparatives are restated.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9d-11", o: "b9d", type: "match", marks: 2, diff: 2,
@@ -1050,7 +1050,7 @@
       cols: ["As if in issue all year", "From the date of issue"],
       answer: [0, 1, 0, 1],
       why: "Changes in the number of shares without a change in resources, such as bonus issues and consolidations, apply to the whole period. Issues that bring in cash or other resources are weighted from their date.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9d-12", o: "b9d", type: "num", marks: 2, diff: 3,
@@ -1064,7 +1064,7 @@
         "Weighted average = 4,125,000 + 1,500,000 = 5,625,000."
       ],
       why: "The full-price issue is time-weighted from 1 April; the bonus issue applies to all shares from the start of the year, so earlier periods are multiplied by the bonus fraction.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9d-13", o: "b9d", type: "mc", marks: 2, diff: 2,
@@ -1078,7 +1078,7 @@
       answer: 3,
       wrong: { 0: "Following one company's trend is EPS's main use.", 1: "Earnings depend on accounting policies, so this is untrue and not a limitation in any case.", 2: "Profit attributable to ordinary shareholders is exactly what EPS measures." },
       why: "Companies have different numbers of shares, capital structures and policies, so EPS of one company says little against another's. It is most useful for one company's trend and in the P/E ratio.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9d-14", o: "b9d", type: "mc", marks: 2, diff: 2,
@@ -1087,7 +1087,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: a full-price issue brings in resources, so there is no restatement.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: the bonus factor applies to the shares before the rights issue." },
       why: "A rights issue below market contains a bonus element, applied to shares before the issue and to the comparative. An issue at full market price is only time-weighted, with no restatement.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9d-15", o: "b9d", type: "num", marks: 2, diff: 2,
@@ -1098,7 +1098,7 @@
         "Bonus factor = $5.00 / $4.50 = 1.111."
       ],
       why: "The bonus factor measures the bonus element of the rights issue: the share price before the issue divided by the theoretical price after it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // b9e: diluted earnings per share
     {
@@ -1113,7 +1113,7 @@
       answer: 2,
       wrong: { 0: "Diluted EPS uses this year's earnings; it is not a forecast.", 1: "Preference dividends are deducted in both basic and diluted EPS.", 3: "Last year's issues are already in the weighted average for basic EPS." },
       why: "Convertible instruments and options in issue now could create more shares later. Diluted EPS warns existing shareholders of that possible dilution of their earnings.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9e-02", o: "b9e", type: "num", marks: 2, diff: 2,
@@ -1125,7 +1125,7 @@
         "Diluted EPS = $5,240,000 / 11,000,000 = 47.636 cents = 47.6 cents."
       ],
       why: "On conversion the finance cost would stop, net of the tax relief lost, and the maximum number of new shares would be issued. Both adjust basic EPS.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9e-03", o: "b9e", type: "num", marks: 2, diff: 2,
@@ -1137,7 +1137,7 @@
         "Diluted EPS = $2,000,000 / 8,200,000 = 24.39 cents = 24.4 cents."
       ],
       why: "Only the shares deemed issued for nothing dilute EPS; earnings are not adjusted for options.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9e-04", o: "b9e", type: "mc", marks: 2, diff: 2,
@@ -1146,7 +1146,7 @@
       answer: 3,
       wrong: { 0: "This is the number of shares the exercise cash would buy at market price, the part that does not dilute.", 1: "This adds every option share, ignoring the cash received on exercise.", 2: "This divides the $1 discount by the exercise price instead of the market price." },
       why: "Shares for no consideration = 600,000 x ($5.00 - $4.00) / $5.00 = 120,000. The rest are treated as issued at market price, which does not dilute.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9e-05", o: "b9e", type: "mc", marks: 2, diff: 2,
@@ -1160,7 +1160,7 @@
       answer: 0,
       wrong: { 1: "Holders would not exercise above market price; including them would raise EPS.", 2: "Shares bought at market price do not dilute; there are no shares for nothing here.", 3: "Earnings are never adjusted for the exercise cash of options." },
       why: "With the exercise price above the average market price, no shares would be issued for nothing; the options are anti-dilutive and IAS 33 leaves them out.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9e-06", o: "b9e", type: "mr", marks: 2, diff: 1,
@@ -1175,7 +1175,7 @@
       answer: [0, 3],
       wrong: { 1: "Bonus shares are actual shares, already in basic EPS.", 2: "Loan notes that cannot convert can never become shares.", 4: "Preference shares without conversion rights can never become ordinary shares." },
       why: "A potential ordinary share is an instrument that may entitle its holder to ordinary shares, such as convertible debt and options or warrants.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9e-07", o: "b9e", type: "num", marks: 2, diff: 3,
@@ -1188,7 +1188,7 @@
         "Diluted EPS = $1,848,000 / 6,400,000 = 28.875 cents = 28.9 cents."
       ],
       why: "Potential shares issued in the year count from their issue date, and the finance cost saved is that of the period they were outstanding, net of tax.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9e-08", o: "b9e", type: "mc", marks: 2, diff: 2,
@@ -1202,7 +1202,7 @@
       answer: 1,
       wrong: { 0: "IAS 33 takes the terms most favourable to the holder, not the earliest.", 2: "Averaging the rates is not an IAS 33 method.", 3: "Potential shares are included even if they cannot yet be converted." },
       why: "IAS 33 uses the most advantageous conversion rate from the holder's standpoint, so the maximum number of shares is assumed, giving the strongest warning of dilution.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9e-09", o: "b9e", type: "match", marks: 2, diff: 2,
@@ -1216,7 +1216,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "IAS 33 requires equal prominence, and assumes the option cash buys shares at the average market price. The finance cost is added back net of tax, and diluted EPS is a warning based on this year's earnings, not a forecast.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9e-10", o: "b9e", type: "num", marks: 2, diff: 3,
@@ -1230,7 +1230,7 @@
         "Diluted EPS = $3,900,000 / 14,000,000 = 27.857 cents = 27.9 cents."
       ],
       why: "Each dilutive instrument adjusts EPS: options add shares only, convertible debt adds its after-tax finance cost to earnings and its shares to the denominator.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9e-11", o: "b9e", type: "mc", marks: 2, diff: 2,
@@ -1244,7 +1244,7 @@
       answer: 3,
       wrong: { 0: "Convertible debt is exactly what diluted EPS takes into account.", 1: "Comparing it with basic EPS shows the possible dilution, which is its purpose.", 2: "IAS 33 requires it on the face, with equal prominence to basic EPS." },
       why: "Diluted EPS restates this year's EPS for possible future shares, but future earnings and conversions may differ: it is a warning, not a forecast.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9e-12", o: "b9e", type: "mc", marks: 2, diff: 2,
@@ -1253,7 +1253,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: conversion saves the after-tax finance cost.", 1: "Statement 1 is also correct: options carry no finance cost to add back.", 3: "Both statements describe IAS 33 correctly." },
       why: "Options change only the number of shares. Convertible debt changes both: the after-tax finance cost saved is added to earnings and the shares on conversion to the denominator.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9e-13", o: "b9e", type: "mc", marks: 2, diff: 3,
@@ -1262,7 +1262,7 @@
       answer: 0,
       wrong: { 1: "This includes the notes, but they would raise EPS: $2,300,000 / 11,000,000.", 2: "This adds the shares without adding back the finance cost saved.", 3: "This adds back the finance cost without adding the shares." },
       why: "The notes add 30c of earnings per extra share, above basic EPS of 20.0c, so including them would raise EPS. They are anti-dilutive and ignored; diluted EPS equals basic EPS.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9e-14", o: "b9e", type: "mc", marks: 2, diff: 3,
@@ -1271,7 +1271,7 @@
       answer: 1,
       wrong: { 0: "This counts the 100,000 free shares for the whole year, though the options existed for only six months.", 2: "This takes half of all 400,000 option shares instead of the free shares.", 3: "This adds every option share for the whole year." },
       why: "Free shares = 400,000 x ($4.00 - $3.00) / $4.00 = 100,000, time-weighted for 6 months = 50,000. Diluted shares = 5,000,000 + 50,000 = 5,050,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9e-15", o: "b9e", type: "mr", marks: 2, diff: 2,
@@ -1286,7 +1286,7 @@
       answer: [0, 2],
       wrong: { 1: "Options below market price create free shares and dilute EPS.", 3: "Adding earnings at a lower rate per share than basic EPS lowers EPS: dilutive.", 4: "The issue date changes the weighting, not whether the debt dilutes." },
       why: "An instrument is anti-dilutive when including it would raise EPS: options that would not create free shares, or convertibles adding more earnings per extra share than basic EPS.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // b9f: IFRS S1 sustainability-related financial disclosures
     {
@@ -1301,7 +1301,7 @@
       answer: 1,
       wrong: { 0: "S1 asks for disclosure, not for any change in the entity's emissions.", 2: "S1 is aimed at investors, lenders and other creditors, not the public at large.", 3: "S1 disclosures sit alongside the financial statements; they replace nothing." },
       why: "IFRS S1 requires information about sustainability-related risks and opportunities that is useful to primary users of general purpose financial reports when making decisions about providing resources.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9f-02", o: "b9f", type: "mr", marks: 2, diff: 1,
@@ -1316,7 +1316,7 @@
       answer: [0, 2],
       wrong: { 1: "Stakeholder engagement is not one of the four core content areas.", 3: "Carbon offsetting is not a core area; S1 covers all topics, not one action.", 4: "Community investment is not a core content area." },
       why: "IFRS S1's four core content areas are governance, strategy, risk management, and metrics and targets.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9f-03", o: "b9f", type: "mc", marks: 2, diff: 1,
@@ -1330,7 +1330,7 @@
       answer: 2,
       wrong: { 0: "These groups may read the reports, but they are not S1's primary users.", 1: "Regulators are not the users S1 is written for.", 3: "Campaign groups are not primary users of general purpose financial reports." },
       why: "IFRS S1 serves the primary users of general purpose financial reports, the same users as the financial statements: investors, lenders and other creditors.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9f-04", o: "b9f", type: "mc", marks: 2, diff: 2,
@@ -1344,7 +1344,7 @@
       answer: 3,
       wrong: { 0: "S1 is a financial disclosure: it covers matters that affect the entity's prospects, and only material information.", 1: "S1 covers the short, medium and long term, not only the next year.", 2: "S1 sets its own scope; local law decides only whether S1 is required." },
       why: "IFRS S1 asks for information about risks and opportunities that could reasonably be expected to affect the entity's cash flows, access to finance or cost of capital over the short, medium or long term.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9f-05", o: "b9f", type: "mc", marks: 2, diff: 2,
@@ -1358,7 +1358,7 @@
       answer: 0,
       wrong: { 1: "S1 uses the same reporting period as the financial statements.", 2: "S1 requires them at the same time, apart from first-year relief.", 3: "The reporting entity is the same as for the financial statements, so a group reports as a group." },
       why: "IFRS S1 requires the disclosures for the same reporting entity and period as the related financial statements, reported at the same time, so the two can be read together.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9f-06", o: "b9f", type: "match", marks: 2, diff: 2,
@@ -1372,7 +1372,7 @@
       cols: ["Governance", "Strategy", "Risk management", "Metrics and targets"],
       answer: [0, 1, 2, 3],
       why: "Governance covers oversight; strategy covers the effect on the business model and plans; risk management covers the processes for identifying and monitoring risks; metrics and targets cover measured performance and goals.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9f-07", o: "b9f", type: "mc", marks: 2, diff: 1,
@@ -1386,7 +1386,7 @@
       answer: 2,
       wrong: { 0: "The IASB issues IFRS Accounting Standards, not the sustainability standards.", 1: "GRI is a separate body with its own impact-based standards.", 3: "IFAC represents the accountancy profession; it does not issue IFRS S1." },
       why: "IFRS S1 was issued in June 2023 by the ISSB, the IFRS Foundation's sustainability standard-setting board, alongside IFRS S2.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9f-08", o: "b9f", type: "mc", marks: 2, diff: 1,
@@ -1400,7 +1400,7 @@
       answer: 1,
       wrong: { 0: "This reverses them: S2 is the climate standard.", 2: "Both standards are in force and are applied together.", 3: "Neither standard is split by listing status." },
       why: "IFRS S1 sets the general requirements for sustainability-related financial disclosures; IFRS S2 sets the specific requirements for climate-related risks and opportunities.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9f-09", o: "b9f", type: "mc", marks: 2, diff: 2,
@@ -1409,7 +1409,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: primary users are investors, lenders and other creditors.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: S1 looks across the value chain." },
       why: "IFRS S1 considers risks and opportunities arising across the value chain, such as suppliers and customers. Its primary users are investors, lenders and other creditors, not society at large.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9f-10", o: "b9f", type: "mc", marks: 2, diff: 2,
@@ -1423,7 +1423,7 @@
       answer: 1,
       wrong: { 0: "Public interest is not the test; the effect on primary users' decisions is.", 2: "No fixed percentage defines materiality in S1.", 3: "Regulators decide whether S1 applies, not what is material under it." },
       why: "IFRS S1 uses the same idea of materiality as IFRS Accounting Standards: information whose omission, misstatement or obscuring could reasonably be expected to influence primary users' decisions.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9f-11", o: "b9f", type: "mc", marks: 2, diff: 2,
@@ -1437,7 +1437,7 @@
       answer: 1,
       wrong: { 0: "Where it is published is a separate matter from connection.", 2: "Connection concerns how disclosures relate to each other and to the statements, not sharing with suppliers.", 3: "S1 asks for explanations of links, not one combined figure." },
       why: "IFRS S1 requires users to be able to see the connections between sustainability-related risks and opportunities and the financial statements, with data and assumptions consistent with them as far as possible.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9f-12", o: "b9f", type: "mr", marks: 2, diff: 2,
@@ -1452,7 +1452,7 @@
       answer: [0, 2],
       wrong: { 1: "Each jurisdiction decides whether to adopt or require S1.", 3: "S1 sets disclosure requirements; assurance is a matter for jurisdictions, not S1.", 4: "S1 disclosures may be placed in the management commentary; they do not replace it." },
       why: "IFRS S1 requires comparative information, and an entity may describe its disclosures as complying only with an explicit and unreserved statement that all requirements have been met.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9f-13", o: "b9f", type: "mc", marks: 2, diff: 3,
@@ -1466,7 +1466,7 @@
       answer: 0,
       wrong: { 1: "S1 allows the entity to consider GRI standards, but does not require them.", 2: "Tax guidance is not a source S1 names.", 3: "The board's views alone are not enough; S1 names sources to consider." },
       why: "IFRS S1 requires an entity to refer to and consider the applicability of the disclosure topics in the industry-based SASB Standards; other sources, such as GRI, may be considered.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b9f-14", o: "b9f", type: "match", marks: 2, diff: 2,
@@ -1480,7 +1480,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "S1 is effective from 1 January 2024, and its transition relief allows climate-only reporting in the first year. It uses the same period as the financial statements and asks only for material information.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [
@@ -1498,7 +1498,7 @@
             "TERP = $8.80 / 4 = $2.20."
           ],
           why: "TERP is the value of the old shares plus the cash raised, divided by the shares after the issue.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-b9-01-2", type: "num", marks: 2, diff: 3,
@@ -1512,7 +1512,7 @@
             "Weighted average = 22,909,091; basic EPS = $6,300,000 / 22,909,091 = 27.5 cents."
           ],
           why: "Earnings are after irredeemable preference dividends. Shares before the rights issue carry the bonus factor and every period is time-weighted.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-b9-01-3", type: "mc", marks: 2, diff: 2,
@@ -1521,7 +1521,7 @@
           answer: 2,
           wrong: { 0: "This multiplies by 2.40/2.20, which raises the comparative; it must fall.", 1: "This leaves 20X6 unrestated, though the rights issue had a bonus element.", 3: "This restates as if it were a 1 for 3 bonus issue (x 3/4), ignoring the cash paid for the new shares." },
           why: "The comparative is multiplied by TERP / cum-rights price: 31.2c x 2.20 / 2.40 = 28.6c.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-b9-01-4", type: "mc", marks: 2, diff: 2,
@@ -1530,7 +1530,7 @@
           answer: 1,
           wrong: { 0: "This adds back the whole $350,000 finance cost, ignoring the tax relief that would be lost.", 2: "This makes no adjustment for the finance cost saved on conversion.", 3: "This starts from profit before the preference dividends, which are not available to ordinary shareholders." },
           why: "Diluted earnings = basic earnings $6,300,000 + finance cost saved after tax $350,000 x 0.80 = $280,000, giving $6,580,000. The options do not change earnings.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-b9-01-5", type: "match", marks: 2, diff: 2,
@@ -1544,14 +1544,14 @@
           cols: ["True", "False"],
           answer: [0, 0, 0, 1],
           why: "Free shares = 3,000,000 x ($2.50 - $1.50) / $2.50 = 1,200,000; the notes give $5,000,000 / $100 x 30 = 1,500,000 shares. Above the market price the options are anti-dilutive. Diluted EPS is on the face with equal prominence.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "mtq-b9-02", area: "b", o: ["b9a", "b9b", "b9c"],
-      scenario: "Holloway Co prepares its statements to 31 December 20X6; they will be authorised in March 20X7. On 1 September 20X6 the board approved a plan to sell the plastics division, a separate major line of business. From that date the division was actively marketed at a reasonable price and a sale is expected by mid 20X7. The division made a loss after tax of $1,250,000 in 20X6. On classification its net assets had a carrying amount of $8,400,000 and a fair value less costs to sell of $7,700,000; the write-down has no tax effect. Separately, Holloway bought factory equipment for $2,400,000 on 1 January 20X3, depreciated over 8 years with no residual value; on 1 January 20X6 it decided the equipment had only 3 more years of use. In 20X6 it also found that closing inventory at 31 December 20X5 had been overstated by $180,000 in a material counting error, and it wrote down obsolete stock by $900,000 against a profit before tax of $4,000,000.",
+      scenario: "Holloway Co prepares its statements to 31 December 20X6; they will be authorised in March 20X7. On 1 September 20X6 the board approved a plan to sell the plastics division, a separate major line of business. From that date the division was actively marketed at a reasonable price and a sale is expected by mid 20X7. The division's own loss after tax for 20X6, before any write-down on classification, was $1,250,000. On classification its net assets had a carrying amount of $8,400,000 and a fair value less costs to sell of $7,700,000; the write-down has no tax effect. Separately, Holloway bought factory equipment for $2,400,000 on 1 January 20X3, depreciated over 8 years with no residual value; on 1 January 20X6 it decided the equipment had only 3 more years of use. In 20X6 it also found that closing inventory at 31 December 20X5 had been overstated by $180,000 in a material counting error. From 1 January 20X6 it changed the cost formula for its raw materials from FIFO to weighted average, to give more relevant information, and, on new collection data, it raised its allowance for expected credit losses on receivables from 3% to 4%.",
       items: [
         {
           id: "mtq-b9-02-1", type: "num", marks: 2, diff: 2,
@@ -1563,21 +1563,21 @@
             "Total loss from the discontinued operation = $1,250,000 + $700,000 = $1,950,000."
           ],
           why: "IFRS 5 shows one amount: the post-tax result of the discontinued operation plus the post-tax loss on remeasuring it to fair value less costs to sell.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-b9-02-2", type: "mc", marks: 2, diff: 2,
           stem: "How are the plastics division's assets presented in the statement of financial position at 31 December 20X6?",
           options: [
             "Within property, plant and equipment and inventory, at $8,400,000",
-            "On their own line as held for sale, within current assets",
+            "On their own line as held for sale, separately from other assets",
             "Netted against the division's liabilities in one figure",
             "Left out, because the division is being sold"
           ],
           answer: 1,
           wrong: { 0: "Assets held for sale are shown separately, and are written down to fair value less costs to sell.", 2: "The assets and liabilities of a disposal group are shown separately and not offset.", 3: "The division is still owned at the year end, so its assets remain in the statement." },
-          why: "IFRS 5 presents the assets of a disposal group held for sale on their own line, normally within current assets, and its liabilities on their own line too.",
-          rev: []
+          why: "IFRS 5 presents the assets of a disposal group held for sale on their own line, separately from other assets, and its liabilities separately from other liabilities.",
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-b9-02-3", type: "num", marks: 2, diff: 2,
@@ -1589,7 +1589,7 @@
             "Depreciation for 20X6 = $1,500,000 / 3 = $500,000."
           ],
           why: "A revised useful life is a change in accounting estimate, applied prospectively: the carrying amount at the date of change is spread over the remaining life.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-b9-02-4", type: "mc", marks: 2, diff: 2,
@@ -1603,7 +1603,7 @@
           answer: 2,
           wrong: { 0: "A material prior period error is not corrected through the current year's profit.", 1: "A material error must be corrected in the figures.", 3: "Overstated inventory overstated past profit, so retained earnings fall, not rise." },
           why: "IAS 8 corrects a material prior period error retrospectively. Overstated closing inventory overstated 20X5 profit, so 20X5 is restated and opening retained earnings fall by $180,000.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-b9-02-5", type: "match", marks: 2, diff: 2,
@@ -1612,15 +1612,15 @@
             "The revised useful life of the factory equipment",
             "The overstatement of inventory at 31 December 20X5",
             "Moving from FIFO to weighted average cost for raw materials",
-            "Raising the allowance for receivables from 3% to 4%"
+            "Raising the allowance for expected credit losses from 3% to 4%"
           ],
           cols: ["Change in accounting policy", "Change in accounting estimate", "Prior period error"],
           answer: [1, 2, 0, 1],
           why: "Useful lives and credit loss allowances are estimates, revised prospectively. A counting mistake is a prior period error. A cost formula is an accounting policy, so changing it is a change in policy.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     }
   ]
 };
