@@ -73,3 +73,4 @@
 .ap-today-bar i { display: block; height: 100%; border-radius: 4px; background: var(--c); transition: width 0.3s; }
 .ap-today.done .ap-today-bar i { background: var(--good); }
 .ap-today em { font-style: normal; font-size: 13px; color: var(--text-2); }
+.ap-pass { display: block; margin-top: 10px; font-size: 13px; color: var(--text-2); }

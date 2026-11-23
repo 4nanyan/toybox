@@ -34,10 +34,14 @@
   const iso = d => new Date(d.getTime() - d.getTimezoneOffset() * 6e4).toISOString().slice(0, 10);
   const dayOf = s => { const [y, m, d] = s.split('-').map(Number); return new Date(y, m - 1, d); };
   const cutOff = (from, exam) => { const left = Math.round((exam - from) / DAY); return new Date(exam.getTime() - (left >= 42 ? 14 : Math.floor(left / 3)) * DAY); };
+  const passBtn = b => `<button type="button" class="btn-text ap-pass" id="ap-pass">I passed ${esc(b.P.meta.paper)}</button>`;
   function planCard(b, done, all) {
+    // (a paper passed: no plan, no review; one switch back)
+    const won = A.passed();
+    if (won) return `<div class="ap-card ap-plan ok"><h2>Passed <span class="ap-met all">${esc(won)}</span></h2><p class="ap-plan-line">${esc(b.P.meta.paper)} is off your review list, so its outcomes no longer come back.</p><button type="button" class="btn-text" id="ap-unpass">Put it back in the review</button></div>`;
     const plan = A.get(PLAN), today = dayOf(iso(new Date()));
     const form = (v) => `<form class="ap-plan-form" id="ap-plan-form"><label for="ap-plan-date">Exam date</label><input type="date" id="ap-plan-date" min="${iso(new Date(today.getTime() + DAY))}" value="${v || ''}" required><button type="submit" class="btn-solid">Set</button></form>`;
-    if (!plan || !plan.date) return `<div class="ap-card ap-plan"><h2>Your exam date</h2><p class="ap-plan-line">Pick the day you will sit ${esc(b.P.meta.paper)}: the app works out how many outcomes to learn a day, with two weeks left over for mock exams.</p>${form('')}</div>`;
+    if (!plan || !plan.date) return `<div class="ap-card ap-plan"><h2>Your exam date</h2><p class="ap-plan-line">Pick the day you will sit ${esc(b.P.meta.paper)}: the app works out how many outcomes to learn a day, with two weeks left over for mock exams.</p>${form('')}${passBtn(b)}</div>`;
     const exam = dayOf(plan.date), cut = cutOff(dayOf(plan.set), exam), left = all - done;
     const toCut = Math.round((cut - today) / DAY), toExam = Math.round((exam - today) / DAY);
     let line, state = '', today_ = '';
@@ -60,7 +64,8 @@
     }
     return `<div class="ap-card ap-plan ${state}"><h2>Exam on ${esc(plan.date)} <span class="ap-met${state === 'ok' ? ' all' : ''}">${toExam >= 0 ? `${toExam} day${toExam === 1 ? '' : 's'}` : 'passed'}</span></h2>
       ${today_}<p class="ap-plan-line">${line}</p>
-      <details class="ap-plan-edit"><summary>Change the date</summary>${form(plan.date)}<button type="button" class="btn-text" id="ap-plan-clear">Remove the date</button></details></div>`;
+      <details class="ap-plan-edit"><summary>Change the date</summary>${form(plan.date)}<button type="button" class="btn-text" id="ap-plan-clear">Remove the date</button></details>
+      ${passBtn(b)}</div>`;
   }
   function bindPlan() {
     const f = document.getElementById('ap-plan-form');
@@ -69,6 +74,9 @@
       A.put(PLAN, { date: v, set: iso(new Date()), done0: learnt(bank)[0] }); place();
     };
     const c = document.getElementById('ap-plan-clear'); if (c) c.onclick = () => { A.put(PLAN, null); place(); };
+    const ps = document.getElementById('ap-pass');
+    if (ps) ps.onclick = () => { if (confirm(`Mark ${bank.P.meta.paper} as passed? Its outcomes leave your review. You can undo this.`)) { A.setPassed(true); A.put(PLAN, null); place(); } };
+    const up = document.getElementById('ap-unpass'); if (up) up.onclick = () => { A.setPassed(false); location.reload(); };
   }
   const icon = d => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
   function actions(b) {

@@ -1400,7 +1400,14 @@
     const R = window.ToyboxReview;
     if (!R) return;
     dropOldSentences();
-    const parts = reviewParts();
+    // Parts the learner has taken out of the review (an exam passed: acca/shared/acca.js writes their key prefixes to
+    // toybox-review-skip-v1): their items leave the review and are not seeded again until the prefix is taken out
+    let skip = [];
+    try { const v = JSON.parse(localStorage.getItem('toybox-review-skip-v1') || '[]'); if (Array.isArray(v)) skip = v.filter(x => typeof x === 'string' && x); } catch (e) {}
+    const skipped = k => skip.some(p => k.startsWith(p));
+    const gone = R.ids().filter(id => skipped(id.slice(0, id.indexOf('|'))));
+    if (gone.length) R.remove(gone);
+    const parts = reviewParts().filter(k => !skipped(k));
     const want = new Set(parts.flatMap(k => masteredOf(k).map(key => `${k}|${key}`)));
     R.seed([...want]);
     const known = new Set(parts);
