@@ -311,7 +311,7 @@
       answer: 0,
       wrong: { 1: "The basis concerns survival, not profit: a loss-making business can still be a going concern.", 2: "Access to finance may support the assumption but is not what the basis means.", 3: "Current liabilities are normal; the basis assumes they are paid in the normal course." },
       why: "The going concern basis treats the entity as continuing in business for the foreseeable future, with neither the intention nor the need to liquidate or stop trading.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-02", o: "e2a", type: "mc", marks: 2, diff: 1,
@@ -320,7 +320,7 @@
       answer: 3,
       wrong: { 0: "An expected loss is a sign to weigh, not a reason to abandon the basis.", 1: "A covenant breach may cast doubt, but the basis is still used if the entity can carry on.", 2: "Not paying a dividend may be a warning sign, but it does not by itself rule out the basis." },
       why: "The basis is used unless management intends to liquidate the entity or cease trading, or has no realistic alternative but to do so.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-03", o: "e2a", type: "mr", marks: 2, diff: 2,
@@ -329,7 +329,7 @@
       answer: [0, 1],
       wrong: { 2: "Prudence still applies: inventory is not written up above cost; a forced sale usually lowers its value.", 3: "Assets are valued at realisable amounts, not depreciated over a longer or shorter life.", 4: "Closure costs such as redundancy are provided for, not removed, on a break-up basis." },
       why: "On a break-up basis assets are valued at what can be realised, often in a forced sale, and liabilities fall due now, so long-term debt becomes current.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-04", o: "e2a", type: "mc", marks: 2, diff: 2,
@@ -338,7 +338,7 @@
       answer: 1,
       wrong: { 0: "A wrong basis can come from error or over-optimism, not only fraud.", 2: "The basis drives measurement and classification, not just the notes.", 3: "Reporting to regulators is not why the effect is pervasive." },
       why: "The basis decides how assets are valued and how liabilities are classified, so an inappropriate basis affects the financial statements as a whole.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-05", o: "e2a", type: "match", marks: 2, diff: 1,
@@ -347,7 +347,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 1, 0],
       why: "The basis assumes assets are recovered through use in the normal course. A loss does not rule it out. The auditor considers going concern on every audit, because a wrong basis would misstate the statements as a whole.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-06", o: "e2a", type: "mc", marks: 2, diff: 2,
@@ -356,7 +356,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: going concern is considered at planning and during the audit as well.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: ISA 570 applies to every audit." },
       why: "ISA 570 applies to every audit. The auditor considers going concern when assessing risk at planning, stays alert during fieldwork and evaluates it again at completion.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-07", o: "e2a", type: "mc", marks: 2, diff: 2,
@@ -365,7 +365,7 @@
       answer: 2,
       wrong: { 0: "A forced-sale value applies on a break-up basis, not where the business will keep using the asset.", 1: "No standard averages the two measures.", 3: "The asset is in use and earning income; it is not written off." },
       why: "On the going concern basis the factory is expected to be used in the business, so it stays at depreciated cost unless impaired.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-08", o: "e2a", type: "mc", marks: 2, diff: 1,
@@ -374,7 +374,7 @@
       answer: 1,
       wrong: { 0: "Six months is too short for the framework's requirement.", 2: "The period runs from the end of the reporting period, not a board meeting.", 3: "A loan date may fall inside or outside the period; it does not set it." },
       why: "IFRS asks management to consider all available information about the future for at least, but not limited to, twelve months from the end of the reporting period.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-09", o: "e2a", type: "mr", marks: 2, diff: 2,
@@ -383,7 +383,7 @@
       answer: [0, 1],
       wrong: { 2: "The auditor does not forecast profit for users.", 3: "The auditor evaluates management's assessment but does not approve its plans.", 4: "The auditor has no duty to pay the entity's debts." },
       why: "Users rely on the statements assuming the entity will continue; an undisclosed doubt about its survival would mislead their decisions to lend, supply or invest.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-10", o: "e2a", type: "mc", marks: 2, diff: 3,
@@ -392,7 +392,7 @@
       answer: 0,
       wrong: { 1: "The basis looks ahead from the year end; a decision to close within the period rules it out.", 2: "Disclosure cannot cure a basis that is wrong when management intends to stop trading.", 3: "IFRS sets the basis by management's intentions and realistic alternatives, not free choice." },
       why: "Where management intends to cease trading, the going concern basis is not appropriate; the statements need another basis, disclosed as such.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-11", o: "e2a", type: "mc", marks: 2, diff: 2,
@@ -401,7 +401,7 @@
       answer: 3,
       wrong: { 0: "If the business is ending, the lender will expect repayment now, not in five years.", 1: "The loan is a present obligation, not a contingency.", 2: "Liabilities are not offset against assets in this way." },
       why: "When the entity will not carry on, its debts fall due in the short term, so long-term loans are reclassified as current.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-12", o: "e2a", type: "match", marks: 2, diff: 2,
@@ -410,7 +410,7 @@
       cols: ["Going concern basis", "Break-up basis"],
       answer: [0, 1, 1],
       why: "Plant at depreciated cost assumes continued use, so it belongs to the going concern basis. Closure costs and forced-sale values arise only when the business will stop, the break-up basis.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-13", o: "e2a", type: "mc", marks: 2, diff: 2,
@@ -419,7 +419,7 @@
       answer: 1,
       wrong: { 0: "The report is the end of the process, far too late to plan the work.", 2: "Written representations come at completion.", 3: "The auditor must consider going concern whether or not management raises it." },
       why: "ISA 570 requires the auditor, when performing risk assessment procedures, to consider whether events or conditions exist that may cast significant doubt on going concern, then remain alert throughout.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-14", o: "e2a", type: "mc", marks: 2, diff: 1,
@@ -428,7 +428,7 @@
       answer: 3,
       wrong: { 0: "This is a reason: the basis affects measurement throughout.", 1: "This is a reason: users rely on the statements.", 2: "This is a reason: ISA 570 requires a conclusion on the basis." },
       why: "The auditor concludes on management's use of the basis but cannot predict the future, so the audit gives no guarantee of survival.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-15", o: "e2a", type: "mc", marks: 2, diff: 3,
@@ -437,7 +437,7 @@
       answer: 1,
       wrong: { 0: "Prudence does not replace the going concern basis where the business will carry on.", 2: "No part of the statements moves to sale values just because of prudence.", 3: "Many assets are at cost, not fair value; the basis concerns use in the business." },
       why: "Forced-sale values belong to a break-up basis. For a going concern, assets are carried on the footing that they will be used to earn income in the normal course.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // e2b: who is responsible
     {
@@ -447,7 +447,7 @@
       answer: 0,
       wrong: { 1: "Management prepares the assessment; the auditor evaluates it.", 2: "The auditor cannot predict the future, so gives no guarantee.", 3: "The auditor judges whether plans are feasible but does not approve them." },
       why: "The auditor must obtain sufficient appropriate evidence on whether management's use of the going concern basis is appropriate and conclude whether a material uncertainty exists.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2b-02", o: "e2b", type: "match", marks: 2, diff: 1,
@@ -456,7 +456,7 @@
       cols: ["Management", "Auditor"],
       answer: [0, 0, 1, 1],
       why: "Management makes the assessment and the disclosures. The auditor evaluates them, concludes on the basis and any uncertainty, and asks for a longer assessment when needed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2b-03", o: "e2b", type: "mc", marks: 2, diff: 2,
@@ -465,7 +465,7 @@
       answer: 3,
       wrong: { 0: "Eight months is below the twelve months IFRS asks for.", 1: "The auditor does not make the assessment; that would threaten objectivity and is management's job.", 2: "The first step is to ask management to extend; a modification comes only if it refuses and evidence is lacking." },
       why: "Where management's assessment covers less than twelve months from the end of the reporting period, ISA 570 requires the auditor to ask management to extend it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2b-04", o: "e2b", type: "mc", marks: 2, diff: 2,
@@ -474,7 +474,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: the auditor cannot predict the future.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct: ISA 570 requires that enquiry." },
       why: "No mention of going concern is not a guarantee: future events may change things. ISA 570 requires the auditor to enquire about known events or conditions beyond the assessment period.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2b-05", o: "e2b", type: "mr", marks: 2, diff: 2,
@@ -483,7 +483,7 @@
       answer: [0, 2],
       wrong: { 1: "The auditor concludes for the report; management makes its own assessment for the statements.", 3: "The auditor writes that section of the auditor's report.", 4: "Gathering audit evidence is the auditor's job." },
       why: "Management assesses the entity's ability to carry on and makes the disclosures in the financial statements; the auditor evaluates them and reports.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2b-06", o: "e2b", type: "mc", marks: 2, diff: 2,
@@ -492,7 +492,7 @@
       answer: 0,
       wrong: { 1: "The auditor does not make management's assessment.", 2: "A lack of formal assessment does not by itself require a modification; the auditor seeks other evidence first.", 3: "ISA 570 applies to every audit, whatever the size." },
       why: "In a small entity the auditor may discuss management's basis for the assumption and its plans, and corroborate them, rather than expecting a detailed formal assessment.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2b-07", o: "e2b", type: "mc", marks: 2, diff: 1,
@@ -501,7 +501,7 @@
       answer: 0,
       wrong: { 1: "The evaluation looks at least as far ahead as management's assessment, which runs at least twelve months from the year end.", 2: "Five years is not required; it would rarely be supportable.", 3: "The audit committee does not set the period." },
       why: "ISA 570 requires the auditor's evaluation to cover the same period as that used by management, extended where that is less than twelve months.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2b-08", o: "e2b", type: "mc", marks: 2, diff: 2,
@@ -510,7 +510,7 @@
       answer: 1,
       wrong: { 0: "Reviewing forecasts is a key going concern procedure.", 2: "Going concern is within the audit under ISA 570.", 3: "Sampling is not the reason; the future itself is uncertain." },
       why: "Going concern judgements are about the future. Events after the report may cause failure, so the absence of a reference to uncertainty cannot guarantee survival.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2b-09", o: "e2b", type: "match", marks: 2, diff: 2,
@@ -519,7 +519,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 0],
       why: "Management assesses whether the basis is appropriate, looking at least twelve months ahead. The auditor never makes the assessment for management but does communicate significant doubts to those charged with governance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2b-10", o: "e2b", type: "mc", marks: 2, diff: 3,
@@ -528,7 +528,7 @@
       answer: 0,
       wrong: { 1: "Doubt about going concern is no reason to resign; the auditor must complete the work.", 2: "Confidentiality forbids telling the bank without consent or legal duty.", 3: "The auditor must first gather evidence to conclude whether a material uncertainty exists." },
       why: "When doubt is identified, ISA 570 requires additional procedures, including evaluating management's plans and their feasibility, to conclude whether a material uncertainty exists.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2b-11", o: "e2b", type: "mc", marks: 2, diff: 2,
@@ -537,7 +537,7 @@
       answer: 0,
       wrong: { 1: "That conclusion is the auditor's.", 2: "Testing the forecast is an audit procedure.", 3: "The auditor decides what goes in the auditor's report." },
       why: "Those charged with governance oversee the financial reporting process, including management's going concern assessment; the auditor tests and reports on it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2b-12", o: "e2b", type: "mc", marks: 2, diff: 2,
@@ -546,7 +546,7 @@
       answer: 1,
       wrong: { 0: "A refusal is not a crime.", 2: "The auditor must not take on management's responsibility.", 3: "The fee is not the issue." },
       why: "If management will not extend its assessment, the auditor considers the implications for the report: the lack of evidence may require a qualified opinion or a disclaimer.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2b-13", o: "e2b", type: "mr", marks: 2, diff: 2,
@@ -555,7 +555,7 @@
       answer: [0, 1],
       wrong: { 2: "The note is management's disclosure.", 3: "Going concern looks ahead at least twelve months from the year end.", 4: "ISA 570 applies to every audit." },
       why: "The auditor remains alert to events and conditions throughout the audit and must conclude on the basis and on whether a material uncertainty exists.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2b-14", o: "e2b", type: "mc", marks: 2, diff: 3,
@@ -564,7 +564,7 @@
       answer: 1,
       wrong: { 0: "The auditor must enquire about known events beyond the period.", 2: "The loan is correctly classified; no restatement follows from its due date.", 3: "It is not an event after the reporting period; it is a known future repayment." },
       why: "ISA 570 requires the auditor to enquire about events or conditions beyond management's assessment period that may cast significant doubt, such as a large loan falling due soon after it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // e2c: signs of going concern doubt
     {
@@ -574,7 +574,7 @@
       answer: [0, 2],
       wrong: { 1: "Losing key management is an operating indicator.", 3: "Labour difficulties are an operating indicator.", 4: "A strong new competitor is an operating indicator." },
       why: "Net current liabilities and suppliers withdrawing credit concern the entity's finances and cash, so they are financial indicators; the others are operating ones.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2c-02", o: "e2c", type: "match", marks: 2, diff: 1,
@@ -583,7 +583,7 @@
       cols: ["Financial", "Operating", "Other"],
       answer: [0, 1, 2, 0],
       why: "Covenant breaches and negative cash flows are financial. Losing a franchise or licence affects how the business runs, so ISA 570 treats it as operating. Pending legal proceedings fall under other indicators.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2c-03", o: "e2c", type: "mc", marks: 2, diff: 2,
@@ -592,7 +592,7 @@
       answer: 2,
       wrong: { 0: "Overdrafts usually carry interest; this is not the concern.", 1: "Warehouses are depreciated over their useful life.", 3: "The warehouse is a non-current asset, not an expense." },
       why: "Financing long-term assets with short-term borrowing is a financial indicator: if the bank withdraws the overdraft, the entity cannot repay from an asset that yields cash slowly.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2c-04", o: "e2c", type: "num", marks: 2, diff: 1,
@@ -604,7 +604,7 @@
         "Current ratio = 2,550,000 ÷ 3,000,000 = 0.85:1."
       ],
       why: "A current ratio below 1 means net current liabilities: short-term debts exceed short-term assets, a financial indicator that may cast doubt on going concern.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2c-05", o: "e2c", type: "mc", marks: 2, diff: 2,
@@ -613,7 +613,7 @@
       answer: 1,
       wrong: { 0: "It does not arise from finances, though it may affect them later.", 2: "Other indicators are matters such as legal claims or changes in law.", 3: "Loss of key management without replacement is a recognised indicator." },
       why: "Loss of key management without replacement affects the entity's ability to run its business, so it is an operating indicator of going concern doubt.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2c-06", o: "e2c", type: "mr", marks: 2, diff: 2,
@@ -622,7 +622,7 @@
       answer: [0, 1],
       wrong: { 2: "Losing key management is an indicator only where they are not replaced; here a successor is in post.", 3: "Renewal of the overdraft is a mitigating factor: finance is secure.", 4: "The line of business is not itself an indicator." },
       why: "A strong new competitor is an operating indicator, and heavy operating losses with negative operating cash flow are financial indicators. Renewed bank finance tends to lessen, not raise, the doubt.",
-      rev: []
+      rev: ['fact']
     },
     {
       id: "e2c-07", o: "e2c", type: "mc", marks: 2, diff: 2,
@@ -631,7 +631,7 @@
       answer: 2,
       wrong: { 0: "Losing a key customer is an operating indicator and may also leave a bad debt.", 1: "A loan near maturity with no prospect of renewal is a financial indicator.", 3: "Failing to pay creditors on time, including the tax authority, is a financial indicator." },
       why: "A higher dividend after a profitable year suggests strength; arrears or stopping of dividends would be the warning sign.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2c-08", o: "e2c", type: "mc", marks: 2, diff: 3,
@@ -640,7 +640,7 @@
       answer: 3,
       wrong: { 0: "Interest cover is 1.1 ÷ 0.5 = 2.2 times, not 4.5.", 1: "2.2 times is below the required 3 times, so the covenant is breached.", 2: "Interest cover matters to lenders, not the fee." },
       why: "Interest cover = 1.1 ÷ 0.5 = 2.2 times, below the covenant's 3 times. A breach may let the bank demand immediate repayment, a financial indicator.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2c-09", o: "e2c", type: "match", marks: 2, diff: 2,
@@ -649,7 +649,7 @@
       cols: ["Yes", "No"],
       answer: [0, 0, 1, 0],
       why: "Adverse changes in law and uninsured catastrophes are other indicators; net current liabilities is financial. A long signed contract is a mitigating factor that supports going concern.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2c-10", o: "e2c", type: "mc", marks: 2, diff: 2,
@@ -658,7 +658,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: an indicator must be weighed with other evidence.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct: mitigating factors count." },
       why: "An indicator is not proof of a material uncertainty. Its significance is often lessened by other factors, such as new finance, asset sales or new customers.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2c-11", o: "e2c", type: "mc", marks: 2, diff: 1,
@@ -667,7 +667,7 @@
       answer: 2,
       wrong: { 0: "Suppliers give more credit, not less, to customers they expect to thrive.", 1: "Withdrawn credit is not a price negotiation.", 3: "Supplier terms say nothing directly about inventory values." },
       why: "Moving from credit to cash on delivery shows suppliers fear non-payment, and it drains Mardale's cash faster: a financial indicator.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2c-12", o: "e2c", type: "mc", marks: 2, diff: 2,
@@ -676,7 +676,7 @@
       answer: 2,
       wrong: { 0: "Lack of finance is a financial indicator.", 1: "Shortage of important supplies is an operating indicator.", 3: "Operating losses are a financial indicator." },
       why: "Breach of capital or other statutory requirements falls among the other indicators, with pending legal claims, changes in law and uninsured catastrophes.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2c-13", o: "e2c", type: "mr", marks: 2, diff: 3,
@@ -685,7 +685,7 @@
       answer: [1, 2],
       wrong: { 0: "Growth is favourable, not a warning sign.", 3: "An award may help sales; it is not a warning.", 4: "The timing is part of the loan indicator, not a separate one." },
       why: "A loan due soon that the bank will not renew is a financial indicator; a likely claim larger than net assets is an other indicator the entity could not meet.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2c-14", o: "e2c", type: "mc", marks: 2, diff: 2,
@@ -694,7 +694,7 @@
       answer: 0,
       wrong: { 1: "A collapse in liquidity and longer supplier delays signal stress, not better management.", 2: "The quick ratio excludes inventory, so a write-down would not explain the fall.", 3: "Repaying a long-term loan would not lengthen supplier payment periods." },
       why: "Fewer liquid assets against current liabilities and much slower payment of suppliers suggest Kilverstone cannot pay debts when due, a financial indicator.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2c-15", o: "e2c", type: "mc", marks: 2, diff: 3,
@@ -703,7 +703,7 @@
       answer: 3,
       wrong: { 0: "No headroom on borrowing is a financial indicator.", 1: "Losing a principal supplier is an operating indicator.", 2: "Stopping dividends is a financial indicator." },
       why: "A written promise of finance from a parent able to give it lessens doubt about going concern, so it mitigates the other indicators.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // e2d: going concern procedures
     {
@@ -713,7 +713,7 @@
       answer: [0, 1],
       wrong: { 2: "The year end balance is a historical fact; it does not test the forecast.", 3: "The count gives evidence on existence of inventory, not the forecast.", 4: "Last year's purchases do not test assumptions about the future." },
       why: "Past accuracy of forecasting and agreement of assumptions with orders and post year end results both test whether the forecast can be relied on.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2d-02", o: "e2d", type: "mc", marks: 2, diff: 2,
@@ -722,7 +722,7 @@
       answer: 0,
       wrong: { 1: "Oral evidence from management is the least reliable here.", 2: "Minutes show management's view, not the bank's decision.", 3: "A representation is management's own statement and cannot replace evidence from the bank." },
       why: "Evidence from an independent third party, the bank, in writing, is more reliable than management's own statements about whether the loan will be renewed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2d-03", o: "e2d", type: "mc", marks: 2, diff: 2,
@@ -731,7 +731,7 @@
       answer: 2,
       wrong: { 0: "The rate is read from the agreement; covenants concern limits on ratios.", 1: "A loan is a liability; recalculating covenants does not test that.", 3: "Covenant tests do not measure fair value." },
       why: "A covenant breach may make the loan repayable on demand, a significant going concern risk, so the auditor checks compliance at the year end and in the forecast period.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2d-04", o: "e2d", type: "match", marks: 2, diff: 2,
@@ -740,7 +740,7 @@
       cols: ["Yes", "No"],
       answer: [0, 0, 1, 0],
       why: "Results since the year end, legal claims and the parent's support and ability to pay all bear on survival. Depreciation rates on furniture do not.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2d-05", o: "e2d", type: "mc", marks: 2, diff: 2,
@@ -749,7 +749,7 @@
       answer: 1,
       wrong: { 0: "Hesketh's own signature adds nothing to the parent's promise.", 2: "The address matters little; the parent's ability to pay matters most.", 3: "The fee is irrelevant to going concern evidence." },
       why: "A promise of support is worthless if the supporter cannot afford it, so the auditor checks the parent's own position, for example from its financial statements or forecasts.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2d-06", o: "e2d", type: "mc", marks: 2, diff: 1,
@@ -758,7 +758,7 @@
       answer: 3,
       wrong: { 0: "Fee approval does not bear on going concern.", 1: "Attendance is a governance matter, not a going concern one.", 2: "Share numbers are checked elsewhere." },
       why: "Minutes may reveal problems such as lost customers, finance difficulties or legal claims, and management's plans, which the auditor must consider.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2d-07", o: "e2d", type: "mr", marks: 2, diff: 2,
@@ -767,7 +767,7 @@
       answer: [0, 1],
       wrong: { 2: "Original cost does not show whether a sale is achievable now.", 3: "Depreciation does not bear on the feasibility of a sale.", 4: "Existence is a balance-sheet test, not a test of the plan." },
       why: "A plan is feasible only if a buyer is likely to pay and the entity is free to sell; a charge held by a lender could block or absorb the proceeds.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2d-08", o: "e2d", type: "mc", marks: 2, diff: 2,
@@ -776,7 +776,7 @@
       answer: 3,
       wrong: { 0: "Representations cannot replace other evidence that is available.", 1: "Responsibility stays with management; that is part of the point.", 2: "ISA 570 asks for them wherever doubts exist, listed or not." },
       why: "ISA 570 requires written representations on plans for future action and their feasibility when doubts exist; they support, not replace, other audit evidence.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2d-09", o: "e2d", type: "mc", marks: 2, diff: 3,
@@ -785,7 +785,7 @@
       answer: 2,
       wrong: { 0: "A forecast must be based on supportable assumptions, not targets.", 1: "The auditor must test the reasonableness of management's assumptions.", 3: "Assuming faster payment than reality brings cash in earlier, which overstates inflows." },
       why: "Assuming payment in 30 days when customers actually take 64 days brings cash in sooner than is likely, so the forecast flatters the cash position.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2d-10", o: "e2d", type: "mc", marks: 2, diff: 1,
@@ -794,7 +794,7 @@
       answer: 3,
       wrong: { 0: "Checking the forecast's arithmetic is a standard going concern procedure.", 1: "Repayment dates show when finance must be repaid or renewed.", 2: "The auditor must judge whether disclosures are adequate." },
       why: "Supplier confirmations test the completeness of payables at the year end, not whether the entity can carry on.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2d-11", o: "e2d", type: "mc", marks: 2, diff: 2,
@@ -803,7 +803,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: legal claims can threaten survival.", 1: "Statement 1 is also correct: actual receipts test forecast inflows.", 3: "Both statements describe useful going concern procedures." },
       why: "Post year end receipts show whether inflows are coming as forecast, and lawyers' views show whether a claim could bring an outflow the entity could not meet.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2d-12", o: "e2d", type: "mc", marks: 2, diff: 2,
@@ -812,7 +812,7 @@
       answer: 0,
       wrong: { 1: "Petty cash is trivial to going concern.", 2: "Last year's interest is history, not evidence on future facilities.", 3: "The year end balance does not show whether the facility will remain available." },
       why: "Staying within the limit matters only if the facility stays available; the auditor checks the limit and whether it is due for renewal within the forecast period.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2d-13", o: "e2d", type: "match", marks: 2, diff: 2,
@@ -821,7 +821,7 @@
       cols: ["Review the order book and post year end sales", "Review the loan agreement and covenant calculations", "Enquire of the company's lawyers"],
       answer: [0, 1, 2],
       why: "Orders and sales after the year end show whether revenue is holding up; the loan agreement shows if covenants allow the bank to call in the loan; lawyers can assess the claim.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2d-14", o: "e2d", type: "mc", marks: 2, diff: 3,
@@ -830,7 +830,7 @@
       answer: 3,
       wrong: { 0: "Past accuracy is a key guide to the reliability of a new forecast.", 1: "The forecast missed by $1.5m last year, which shows it was unreliable.", 2: "The auditor does not prepare management's forecast." },
       why: "A poor record of forecasting means the auditor must apply more scepticism and seek stronger evidence for each key assumption.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2d-15", o: "e2d", type: "mc", marks: 2, diff: 2,
@@ -839,7 +839,7 @@
       answer: 2,
       wrong: { 0: "The bank letter confirms the balance, not the ability to repay.", 1: "The accrual tests a year end figure, not future repayment.", 3: "Classification is a presentation test, not evidence of ability to repay." },
       why: "Whether the repayment can be met depends on the cash available then or on refinancing, which the forecast and bank correspondence show.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // e2e: going concern disclosures
     {
@@ -849,7 +849,7 @@
       answer: [0, 1],
       wrong: { 2: "The auditor's views are in the auditor's report, not the notes.", 3: "Break-up values are not required where the going concern basis is still used.", 4: "No one can guarantee survival; the note discloses uncertainty." },
       why: "The disclosure describes the events or conditions and management's plans, and states clearly that a material uncertainty exists that may cast significant doubt.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2e-02", o: "e2e", type: "mc", marks: 2, diff: 1,
@@ -858,7 +858,7 @@
       answer: 2,
       wrong: { 0: "The requirement applies to all entities using IFRS.", 1: "A loss alone does not require disclosure of a material uncertainty.", 3: "The requirement comes from the framework, not the auditor's request." },
       why: "The framework requires disclosure when management is aware of material uncertainties related to events or conditions that may cast significant doubt on the ability to carry on.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2e-03", o: "e2e", type: "mc", marks: 2, diff: 2,
@@ -867,7 +867,7 @@
       answer: 3,
       wrong: { 0: "The rate may be disclosed elsewhere; it is not the key going concern disclosure.", 1: "Individuals at the bank are not disclosed.", 2: "The auditor's views go in the auditor's report." },
       why: "The note gives the event and the plan but not the required clear statement that a material uncertainty exists, so the disclosure is inadequate.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2e-04", o: "e2e", type: "match", marks: 2, diff: 2,
@@ -876,7 +876,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 0],
       why: "The going concern basis can still be used despite a material uncertainty, with disclosure of the events, plans and a clear statement. Close calls may need disclosure of judgements; another basis must be disclosed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2e-05", o: "e2e", type: "mc", marks: 2, diff: 2,
@@ -885,7 +885,7 @@
       answer: 0,
       wrong: { 1: "Disclosure is required by the framework, not a free choice.", 2: "The basis is still appropriate; only the disclosure is missing.", 3: "The auditor's report cannot make up for missing disclosure in the statements." },
       why: "Omitting a required material uncertainty disclosure is a misstatement in the financial statements, which affects the auditor's opinion.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2e-06", o: "e2e", type: "mc", marks: 2, diff: 2,
@@ -894,7 +894,7 @@
       answer: 2,
       wrong: { 0: "Even without a material uncertainty, the framework may require disclosure of significant judgements.", 1: "Stating that a material uncertainty exists would be wrong here.", 3: "The entity is a going concern, so no break-up figures are needed." },
       why: "In a close call, the framework may require disclosure of the events or conditions and the judgements management made in concluding no material uncertainty exists.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2e-07", o: "e2e", type: "mc", marks: 2, diff: 1,
@@ -903,7 +903,7 @@
       answer: 0,
       wrong: { 1: "The audit fee is not the point of the disclosure.", 2: "Revenue growth is not what the disclosure addresses.", 3: "Share issues may be a plan, not the consequence disclosed." },
       why: "The disclosure tells users that, because of the uncertainty, the entity may be unable to realise its assets and discharge its liabilities in the normal course of business.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2e-08", o: "e2e", type: "mr", marks: 2, diff: 2,
@@ -912,7 +912,7 @@
       answer: [0, 1],
       wrong: { 2: "Who typed the note does not affect its adequacy.", 3: "Notes follow the primary statements; position is not the test.", 4: "The bank has no role in approving the entity's disclosures." },
       why: "Adequate disclosure must be consistent with the audit evidence and contain the required elements, including the clear statement of material uncertainty.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2e-09", o: "e2e", type: "mc", marks: 2, diff: 3,
@@ -921,7 +921,7 @@
       answer: 0,
       wrong: { 1: "The statements themselves must disclose the basis.", 2: "The closure date alone does not tell users how figures were measured.", 3: "There is no uncertainty to disclose: closure has been decided." },
       why: "When the going concern basis is not used, the framework requires disclosure of that fact, the basis on which the statements are prepared and the reason.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2e-10", o: "e2e", type: "mc", marks: 2, diff: 2,
@@ -930,7 +930,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: adequate disclosure leads to an unmodified opinion.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct: plans are part of the disclosure." },
       why: "If a material uncertainty is adequately disclosed, the statements are not misstated and the opinion is unmodified; management's plans form part of that disclosure.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2e-11", o: "e2e", type: "mc", marks: 2, diff: 2,
@@ -939,7 +939,7 @@
       answer: 2,
       wrong: { 0: "The auditor evaluates the disclosures but does not make them.", 1: "The bank is a user, not a preparer, of the statements.", 3: "The audit firm has no role in preparing client disclosures." },
       why: "Management prepares the financial statements, including the going concern disclosures; the auditor evaluates whether they are adequate.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2e-12", o: "e2e", type: "match", marks: 2, diff: 2,
@@ -948,7 +948,7 @@
       cols: ["Adequate", "Not adequate"],
       answer: [0, 1, 1],
       why: "Only the first gives the events, the plans and the clear statement that a material uncertainty exists; confidence alone, or no clear statement, is inadequate.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2e-13", o: "e2e", type: "mc", marks: 2, diff: 2,
@@ -957,7 +957,7 @@
       answer: 3,
       wrong: { 0: "The expiring facility is an event or condition causing the doubt.", 1: "Management's plans are a required part of the disclosure.", 2: "The clear statement of uncertainty is required." },
       why: "The note covers the events or conditions, management's plans and the clear statement of uncertainty; office locations have nothing to do with going concern.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2e-14", o: "e2e", type: "mc", marks: 2, diff: 3,
@@ -966,7 +966,7 @@
       answer: 1,
       wrong: { 0: "Adequacy depends on content and clarity, not on being first.", 2: "The disclosure belongs in the financial statements.", 3: "No framework requires repetition on every page." },
       why: "A complete and clear note is adequate wherever it sits; the Material Uncertainty Related to Going Concern section of the auditor's report then points users to it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // e2f: going concern and the auditor's report
     {
@@ -976,7 +976,7 @@
       answer: 3,
       wrong: { 0: "There is no misstatement, so no qualification.", 1: "An adverse opinion is for material and pervasive misstatement.", 2: "A disclaimer is for an inability to obtain evidence that is material and pervasive." },
       why: "Adequate disclosure means the statements are not misstated, so the opinion is unmodified, and a separate section draws attention to the uncertainty.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2f-02", o: "e2f", type: "mc", marks: 2, diff: 2,
@@ -985,7 +985,7 @@
       answer: 2,
       wrong: { 0: "The statements are misstated, so the opinion cannot be unmodified.", 1: "A wrong basis affects the statements as a whole, so it is pervasive, not just material.", 3: "The auditor has evidence; the problem is misstatement, not a lack of evidence." },
       why: "Using the going concern basis when it is inappropriate is a material and pervasive misstatement, which requires an adverse opinion.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2f-03", o: "e2f", type: "match", marks: 2, diff: 2,
@@ -994,7 +994,7 @@
       cols: ["Unmodified", "Qualified", "Adverse"],
       answer: [0, 0, 1, 2],
       why: "No uncertainty or adequate disclosure leaves the opinion unmodified. Inadequate disclosure is a misstatement: qualified if not pervasive. A wrong basis is pervasive: adverse.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2f-04", o: "e2f", type: "mr", marks: 2, diff: 2,
@@ -1003,7 +1003,7 @@
       answer: [0, 1],
       wrong: { 2: "Under ISA 570 (Revised) it is a separate section with its own heading, not an emphasis of matter paragraph.", 3: "The opinion stays; the section is added to the report.", 4: "If the uncertainty is not adequately disclosed, the opinion is modified instead." },
       why: "The section refers users to the disclosure note and says the opinion is not modified; it applies only where the uncertainty is adequately disclosed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2f-05", o: "e2f", type: "mc", marks: 2, diff: 2,
@@ -1012,7 +1012,7 @@
       answer: 3,
       wrong: { 0: "That section applies only where the uncertainty is adequately disclosed.", 1: "The auditor has evidence; the issue is a misstatement, not a limitation.", 2: "Adverse is for a misstatement that is also pervasive." },
       why: "Failing to disclose a material uncertainty is a material misstatement. Not pervasive, so a qualified opinion, with the basis for qualified opinion stating the uncertainty exists and is not disclosed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2f-06", o: "e2f", type: "mc", marks: 2, diff: 3,
@@ -1021,7 +1021,7 @@
       answer: 3,
       wrong: { 0: "Adverse is for a misstatement found, not for missing evidence.", 1: "A qualification is for effects that are material but not pervasive.", 2: "A lack of evidence cannot be dealt with by emphasis of matter." },
       why: "Management's refusal limits the evidence. Where the possible effects are material and pervasive, the auditor cannot form an opinion and disclaims.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2f-07", o: "e2f", type: "mc", marks: 2, diff: 1,
@@ -1030,7 +1030,7 @@
       answer: 1,
       wrong: { 0: "The opinion comes first in the auditor's report.", 2: "It is a separate section, not part of the description of responsibilities.", 3: "It is part of the auditor's report, not the directors' report." },
       why: "As in the illustrative reports in ISA 570 (Revised), and as ACCA teaches, the separate section comes directly after the Basis for Opinion section, near the opinion so users see it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2f-08", o: "e2f", type: "mc", marks: 2, diff: 2,
@@ -1039,7 +1039,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: adequate disclosure leads to an unmodified opinion.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct for the usual case." },
       why: "With no material uncertainty the report needs no going concern section. With adequate disclosure the opinion stays unmodified and a separate section is added.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2f-09", o: "e2f", type: "mc", marks: 2, diff: 2,
@@ -1048,7 +1048,7 @@
       answer: 0,
       wrong: { 1: "A qualified opinion fits a material misstatement that is not pervasive.", 2: "That section needs adequate disclosure; here it is inadequate.", 3: "The problem is misstatement, not a lack of evidence." },
       why: "Inadequate disclosure of a material uncertainty is a misstatement; where it is material and pervasive, the opinion is adverse.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2f-10", o: "e2f", type: "mr", marks: 2, diff: 2,
@@ -1057,7 +1057,7 @@
       answer: [0, 1],
       wrong: { 2: "The auditor does not forecast profit.", 3: "The firm's budgets are not communicated to the client.", 4: "Confidentiality forbids naming other clients." },
       why: "ISA 570 requires the auditor to tell those charged with governance whether the events constitute a material uncertainty, whether the basis is appropriate and whether disclosures are adequate.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2f-11", o: "e2f", type: "mc", marks: 2, diff: 2,
@@ -1066,7 +1066,7 @@
       answer: 3,
       wrong: { 0: "This is the usual outcome when no doubt remains.", 1: "This follows adequate disclosure of a material uncertainty.", 2: "This follows use of an inappropriate basis." },
       why: "An undisclosed material uncertainty is a misstatement, so the opinion must be modified; it cannot be unmodified.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2f-12", o: "e2f", type: "mc", marks: 2, diff: 3,
@@ -1075,7 +1075,7 @@
       answer: 0,
       wrong: { 1: "The basis used is appropriate, so the statements are not misstated.", 2: "The auditor can obtain evidence on a break-up basis.", 3: "There is no misstatement to qualify." },
       why: "Where an alternative basis is appropriate and properly disclosed, the opinion can be unmodified; an emphasis of matter may draw users' attention to the basis.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2f-13", o: "e2f", type: "match", marks: 2, diff: 3,
@@ -1084,7 +1084,7 @@
       cols: ["Material Uncertainty Related to Going Concern section", "Basis for modified opinion section"],
       answer: [0, 1, 1],
       why: "Adequate disclosure is pointed out in the separate material uncertainty section, with the opinion unmodified. Inadequate disclosure and a wrong basis are misstatements, explained in the basis for the qualified or adverse opinion.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2f-14", o: "e2f", type: "mc", marks: 2, diff: 2,
@@ -1093,7 +1093,7 @@
       answer: 3,
       wrong: { 0: "Adequate disclosure gives an unmodified opinion.", 1: "No uncertainty gives an unmodified opinion.", 2: "A wrong basis gives an adverse opinion." },
       why: "A qualified opinion fits a material misstatement that is not pervasive, such as inadequate disclosure of a material uncertainty that does not affect the statements as a whole.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2f-15", o: "e2f", type: "mc", marks: 2, diff: 2,
@@ -1102,7 +1102,7 @@
       answer: 2,
       wrong: { 0: "A key audit matter section cannot replace the required material uncertainty section.", 1: "Listing makes key audit matters required but does not change where a material uncertainty goes.", 3: "Other Matter paragraphs cover matters not disclosed in the statements." },
       why: "A material uncertainty related to going concern is reported in its own section under ISA 570; it is not described as a key audit matter in the Key Audit Matters section.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -1117,7 +1117,7 @@
           answer: 3,
           wrong: { 0: "Net current liabilities is a financial indicator.", 1: "A loan due with no agreed renewal is a financial indicator.", 2: "Loss of supplier credit is a financial indicator." },
           why: "Loss of key management without replacement affects how the business is run, so it is an operating indicator.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e2-01-2", type: "mr", marks: 2, diff: 2,
@@ -1126,7 +1126,7 @@
           answer: [0, 1],
           wrong: { 2: "Recruitment activity is not a threat to cash in itself.", 3: "The line of business is not an indicator.", 4: "A first loss is a sign to weigh but less direct than the loan and lost sales." },
           why: "Without renewal Corvane must find $5m within four months, and losing 30% of sales cuts the cash inflows it would need to pay its debts.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e2-01-3", type: "mc", marks: 2, diff: 2,
@@ -1135,7 +1135,7 @@
           answer: 1,
           wrong: { 0: "Nine months from the year end falls short of the twelve months IFRS requires.", 2: "The period runs from the end of the reporting period, not from the loan's due date.", 3: "Two years would cover the period, but it is not the earliest date that does." },
           why: "IFRS asks management to look at least twelve months from the end of the reporting period: twelve months from 31 March 20X6 is 31 March 20X7.",
-          rev: []
+          rev: ['fact']
         },
         {
           id: "mtq-e2-01-4", type: "match", marks: 2, diff: 2,
@@ -1144,7 +1144,7 @@
           cols: ["True", "False"],
           answer: [0, 1, 0, 1],
           why: "Management makes the disclosure. The auditor cannot guarantee survival and must enquire about events beyond the assessment period. One loss is a sign to weigh, not proof.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e2-01-5", type: "mc", marks: 2, diff: 3,
@@ -1153,10 +1153,10 @@
           answer: 0,
           wrong: { 1: "On a break-up basis long-term debts fall due now.", 2: "The loan is a present obligation, not a contingency.", 3: "The loan remains owed and must be shown." },
           why: "On a break-up basis liabilities fall due immediately; the loan is already due within four months, so it is current in any case.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['fact']
     },
     {
       id: "mtq-e2-02", area: "e", o: ["e2d", "e2e", "e2f"],
@@ -1169,7 +1169,7 @@
           answer: [0, 1],
           wrong: { 2: "The year end overdraft balance does not test future revenue.", 3: "Depreciation does not bear on revenue growth.", 4: "The facility limit is relevant to finance, not to revenue growth." },
           why: "Orders and recent sales show whether 15% growth is happening, and last year's 12% forecast against 2% actual shows how optimistic management's forecasts have been.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e2-02-2", type: "mc", marks: 2, diff: 2,
@@ -1178,7 +1178,7 @@
           answer: 2,
           wrong: { 0: "A representation is management's own statement and cannot replace third-party evidence.", 1: "Minutes show the directors' intentions, not the bank's decision.", 3: "The forecast is management's assumption, the very thing being tested." },
           why: "Written evidence from the lender itself, an independent third party, is the most reliable evidence that the loan will be provided.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e2-02-3", type: "mc", marks: 2, diff: 2,
@@ -1187,7 +1187,7 @@
           answer: 3,
           wrong: { 0: "A material uncertainty is a doubt, not a decision or need to stop trading, so the going concern basis can still be used.", 1: "The basis applies to the statements as a whole, not to selected balances.", 2: "The basis must change if the entity is no longer a going concern; it is not fixed." },
           why: "The going concern basis is set aside only if management intends to liquidate or stop trading, or has no realistic alternative. Where it is still appropriate, a material uncertainty is dealt with by clear disclosure.",
-          rev: []
+          rev: ['fact']
         },
         {
           id: "mtq-e2-02-4", type: "mc", marks: 2, diff: 2,
@@ -1196,19 +1196,19 @@
           answer: 2,
           wrong: { 0: "ISA 570 (Revised) requires the separate section; an emphasis of matter paragraph is not used for this.", 1: "With adequate disclosure there is no misstatement to qualify.", 3: "The basis is appropriate and the note adequate, so there is no ground for an adverse opinion." },
           why: "With adequate disclosure the opinion is unmodified, and ISA 570 (Revised) requires a separate section headed Material Uncertainty Related to Going Concern that refers to the note; the directors cannot choose a different form.",
-          rev: []
+          rev: ['fact']
         },
         {
           id: "mtq-e2-02-5", type: "match", marks: 2, diff: 3,
           stem: "Suppose events at Ludgrove Co had turned out differently. Match each case to the auditor's opinion.",
-          rows: ["Ashfell Bank signs the $2m loan, and the auditor agrees no material uncertainty remains", "The directors will not extend their forecast beyond March 20X7 and no other evidence exists; possible effects material but not pervasive", "The directors refuse to provide any forecast and no other evidence exists; possible effects material and pervasive"],
+          rows: ["Ashfell Bank signs the $2m loan, and the auditor agrees no material uncertainty remains", "The forecast covers only the six months to March 20X7, the directors refuse to extend it and no other evidence exists; possible effects material but not pervasive", "The directors refuse to provide any forecast and no other evidence exists; possible effects material and pervasive"],
           cols: ["Unmodified", "Qualified", "Disclaimer"],
           answer: [0, 1, 2],
           why: "With the doubt resolved the opinion is unmodified. A refusal to extend or provide the assessment limits the evidence: qualified if the possible effects are material but not pervasive, a disclaimer if pervasive.",
-          rev: []
+          rev: ['fact']
         }
       ],
-      rev: []
+      rev: ['fact']
     }
   ],
   cr: [
@@ -1245,7 +1245,7 @@
             { p: "Auditor: cannot predict the future, so the report is no guarantee that the company will continue.", m: 1 }
           ],
           model: "The directors of Tidewell are responsible for assessing whether the company can continue as a going concern and so whether the going concern basis of preparation is appropriate. IFRS requires that assessment to look at least twelve months ahead from the year end of 30 June 20X6, using all information available. Where events or conditions cast significant doubt and a material uncertainty exists, the directors must disclose it clearly in the financial statements. The auditor's responsibility under ISA 570 is to obtain sufficient appropriate evidence about whether the directors' use of the going concern basis is appropriate and to conclude whether a material uncertainty exists, then report accordingly. The auditor evaluates the directors' assessment over the same period, asks them to extend it if it covers less than twelve months, and enquires about events beyond it. The auditor cannot predict future events, so an auditor's report with no reference to going concern is not a guarantee that Tidewell will survive.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-e2-01-2", type: "write", marks: 6, diff: 2,
@@ -1265,7 +1265,7 @@
             { p: "No dividend proposed after $0.8m last year: suggests the directors are short of cash.", m: 1 }
           ],
           model: "Tidewell has lost Spokeway, which took 40% of its output, and faces two cheaper rival brands. Revenue has fallen by 27% to $21.6m and price cuts will keep squeezing margins, so future cash inflows are likely to fall further. Gross margin dropped from 27.0% to 18.1%, and the company made a loss before interest of $650,000 against a profit of $3.1m last year, so it is not covering its costs. Operating cash flow was negative at $1.45m, so the business is using cash rather than generating it. Current assets of $7.3m are below current liabilities of $8.1m, giving a current ratio of 0.90, so short-term debts cannot be met from current assets; this also breaches the covenant of 1.2 times. Interest is not covered at all, against a covenant of 2.5 times; both breaches may let the bank demand repayment of the whole $6.0m loan. The overdraft of $2.75m is close to its $3.0m limit, repayable on demand and due for review in September, so the bank could withdraw it, and the $1.5m instalment due on 31 October may not be payable. The main battery supplier has failed and its replacement charges 18% more and demands payment in advance, which raises costs and the cash needed. Payroll taxes were paid late, showing Tidewell cannot pay its debts as they fall due. Finally, the uninsured $1.2m legal claim may succeed, an outflow the company could not easily fund.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-e2-01-3", type: "write", marks: 6, diff: 2,
@@ -1288,7 +1288,7 @@
             { p: "Review the going concern disclosures for adequacy against the evidence obtained.", m: 1 }
           ],
           model: "I would obtain the directors' cash flow forecast for the year to 30 June 20X7, recalculate it to check its arithmetic, and discuss the key assumptions with the directors. The 12% revenue growth looks optimistic after a 27% fall, so I would compare it with the order book, sales since the year end and the loss of Spokeway, and I would compare last year's forecast with the actual results to judge how reliable the directors' forecasts are. I would check that the forecast includes the new supplier's higher prices and payment in advance. I would inspect correspondence with the bank about the further $2.0m loan and the September overdraft review, seeking a written offer or agreement, and I would review the loan agreement, recalculate both covenants and ask whether the bank has been told of the breaches or has waived them. I would review post year end management accounts and bank statements against the forecast and check that the $1.5m instalment due on 31 October can be met. I would ask Tidewell's lawyers about the $1.2m claim, its likely outcome and timing. I would read board minutes since the year end for finance talks or new problems, and review the launch plan for the folding bicycle to judge whether it is feasible. Finally, I would obtain written representations on the directors' plans and their feasibility, and review the going concern disclosures for adequacy.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-e2-01-4", type: "write", marks: 4, diff: 3,
@@ -1302,10 +1302,10 @@
             { p: "If the auditor judged the omission pervasive, the opinion would be adverse instead.", m: 1 }
           ],
           model: "The auditor should first discuss the matter with the directors and those charged with governance, explain that the framework requires a material uncertainty to be disclosed, and set out the effect on the auditor's report if they refuse. If they still refuse, the financial statements are materially misstated because a required disclosure is missing. As the effect is judged material but not pervasive, the auditor will give a qualified opinion, stating that except for the omission the financial statements give a true and fair view. The Basis for Qualified Opinion section will explain that a material uncertainty exists that may cast significant doubt on Tidewell's ability to continue as a going concern, and that the financial statements do not adequately disclose it. The separate Material Uncertainty Related to Going Concern section is not used, because it applies only where disclosure is adequate. Had the omission been judged pervasive, the opinion would have been adverse.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };
