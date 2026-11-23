@@ -2,7 +2,7 @@
   lessons: {
     d2a: {
       cap: "Goodwill",
-      tldr: "Goodwill is consideration plus the NCI, less the subsidiary's net assets at fair value; it is tested for impairment each year, never amortised.",
+      tldr: "Goodwill is consideration plus NCI, less the subsidiary's net assets at fair value; tested for impairment yearly, never amortised.",
       icon: "coins",
       points: [
         { h: "The working", t: "Goodwill = **consideration transferred** + **non-controlling interest (NCI)** − the subsidiary's **identifiable net assets at fair value**, all at the acquisition date (IFRS 3)." },
@@ -51,7 +51,7 @@
     },
     d2b: {
       cap: "The group SFP",
-      tldr: "The group SFP adds the subsidiaries line by line, shows goodwill and one line for the associate, and splits the subsidiaries' equity between group and NCI.",
+      tldr: "The group SFP adds subsidiaries line by line, shows goodwill and one associate line, and splits post-acquisition equity with the NCI.",
       icon: "layers",
       points: [
         { h: "Add line by line", t: "Add **100%** of each subsidiary's assets and liabilities to the parent's, at fair value, after removing intra-group balances and unrealised profit." },
@@ -97,7 +97,7 @@
     },
     d2c: {
       cap: "The group SPLOCI",
-      tldr: "The group SPLOCI adds the subsidiaries' income and expenses from the date of control, and splits profit and comprehensive income between owners and NCI.",
+      tldr: "The group SPLOCI adds subsidiaries' results from the date of control and splits profit and comprehensive income between owners and NCI.",
       icon: "chart",
       points: [
         { h: "Add line by line", t: "Revenue to tax: parent's + 100% of each subsidiary's for the period it was a subsidiary, less intra-group items and plus consolidation adjustments." },
@@ -190,7 +190,7 @@
     },
     d2e: {
       cap: "Fair value adjustments",
-      tldr: "The subsidiary's net assets enter the group at fair value, including items it never recorded; the uplifts then depreciate or reverse in the group.",
+      tldr: "The subsidiary's net assets enter at fair value, even items it never recorded; the uplifts then depreciate or reverse in the group.",
       icon: "scale",
       points: [
         { h: "Fair value at acquisition", t: "IFRS 3 measures the subsidiary's **identifiable** assets and liabilities at **fair value** at the acquisition date. The difference from carrying amount is a fair value adjustment." },
@@ -236,7 +236,7 @@
     },
     d2f: {
       cap: "Goodwill impairment",
-      tldr: "Impaired goodwill is written down; with the NCI at fair value the loss is shared by holdings, with the NCI at share of net assets the parent bears it all.",
+      tldr: "Goodwill impairment is shared by holdings with the NCI at fair value; with the NCI at share of net assets the parent bears it all.",
       icon: "warning",
       points: [
         { h: "Annual test", t: "IAS 36 requires goodwill to be tested for impairment **every year**, as part of the cash-generating unit it belongs to." },
@@ -281,7 +281,7 @@
     },
     d2g: {
       cap: "Bargain purchase",
-      tldr: "If consideration plus NCI is below the net assets at fair value, check the figures again, then take the gain to profit or loss for the parent.",
+      tldr: "If consideration plus NCI is below net assets at fair value, check the figures again, then take the gain to profit or loss.",
       icon: "money",
       points: [
         { h: "Negative goodwill", t: "A **bargain purchase** arises when consideration + NCI is **less than** the identifiable net assets at fair value." },
@@ -289,7 +289,7 @@
         { h: "Check first", t: "It is rare, so IFRS 3 requires a **reassessment**: are all assets and liabilities identified, and the net assets, the NCI and the consideration measured correctly?" },
         { h: "Then a gain", t: "Any excess left is a **gain in profit or loss** on the acquisition date, never shown as a negative asset." },
         { h: "Belongs to the parent", t: "The gain is attributed wholly to the **owners of the parent**, so it goes to group retained earnings; the NCI gets none of it." },
-        { h: "Not in the parent's own books", t: "The parent's own statements carry the investment at cost; the gain appears only in the consolidated statements." }
+        { h: "Group statements only", t: "The parent's own statements carry the investment at cost; the gain appears only in the consolidated statements." }
       ],
       visual: {
         kind: "flow", title: "Handling a bargain purchase",
@@ -323,7 +323,7 @@
     },
     d2h: {
       cap: "Selling a subsidiary",
-      tldr: "On selling a whole holding the group removes the subsidiary's net assets, goodwill and NCI; the group gain differs from the parent's own gain.",
+      tldr: "Selling a whole holding removes the subsidiary's net assets, goodwill and NCI; the group gain differs from the parent's own gain.",
       icon: "flag",
       points: [
         { h: "Parent's own statements", t: "Gain = **proceeds − carrying amount of the investment** (usually its cost)." },
