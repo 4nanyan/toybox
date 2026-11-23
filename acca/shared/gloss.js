@@ -2,7 +2,8 @@
 // paper's terms in it (acca/<paper>/data/glossary.js, plain-English definitions) become small buttons; a tap shows
 // the term and its definition in a card at the foot of the screen, so a learner never leaves the page for a
 // dictionary. Only the first time a term appears in a card, a question or an answer sheet is it marked (in a question
-// only once it has been answered: a definition could give the answer away), and never
+// only once it has been answered: a definition could give the answer away), never in the answers themselves (a grid's
+// rows, a statement's lines: they are part of the question), and never
 // inside a button, a link or a form control (an answer choice stays one tap target). The mock page does not load
 // this file: there the screen is the exam's, with no help. When the app's language is Korean, the card also gives the
 // Korean term and a short Korean explanation under the English one (owner, 2026-11-22: Korean only; the English term
@@ -10,7 +11,7 @@
 (() => {
   'use strict';
   let byKey = null, re = null, pop = null, openBtn = null;
-  const SKIP = 'button, a, input, label, select, textarea, svg, h1, h2, h3, .aq:not(.answered) .aq-stem, .lc-q, .gl, .gl-pop, .lc-term, .lc-goal, .lc-ref, .ac-key, .po-terms';
+  const SKIP = 'button, a, input, label, select, textarea, svg, h1, h2, h3, .aq:not(.answered) .aq-stem, .ac-match, .ac-fill, .ac-opts, .ac-num, .lc-q, .gl, .gl-pop, .lc-term, .lc-goal, .lc-ref, .ac-key, .po-terms';
   const SCOPE = '.lc, .aq-stem, .answer-sheet';
   const seen = new WeakMap();
   const escRe = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');

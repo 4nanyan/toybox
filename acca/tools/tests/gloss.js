@@ -7,7 +7,7 @@ const { open, ORIGIN } = require('./site.js');
 const PAPER = process.argv[2] || 'fa', U = PAPER.toUpperCase();
 const ctx = vm.createContext({ window: {} });
 vm.runInContext(fs.readFileSync(path.join(__dirname, '..', '..', PAPER, 'data', 'outcomes.js'), 'utf8'), ctx);
-const PART = ctx.window[`ACCA_${U}`].meta.content[0];
+const PART = process.argv[3] || ctx.window[`ACCA_${U}`].meta.content[0];
 let bad = 0;
 const ok = (c, m) => { console.log(`${c ? 'ok  ' : 'FAIL'} ${m}`); if (!c) bad++; };
 (async () => {
@@ -45,6 +45,18 @@ const ok = (c, m) => { console.log(`${c ? 'ok  ' : 'FAIL'} ${m}`); if (!c) bad++
   await page.click('.po-row .po-head'); await page.click('.po-row [data-act="questions"]'); await page.waitForSelector('.aq'); await page.waitForTimeout(400);
   ok(await page.locator('.ac-opt .gl, .ac-seg .gl').count() === 0, 'answer choices carry no term buttons');
   ok(await page.locator('.aq-stem .gl').count() === 0, 'a question marks no terms before it is answered');
+  // nor its answers (a grid's rows), in any question of the part: walk the questions with "I don't know"
+  let inAns = 0;
+  for (let k = 0; k < 6; k++) {
+    await page.waitForSelector('.aq'); await page.waitForTimeout(300);
+    inAns += await page.locator('.ac-match .gl, .ac-fill .gl, .ac-opts .gl, .ac-num .gl').count();
+    if (k === 5) break;
+    await page.click('#idk'); await page.waitForSelector('#sheet.up'); await page.waitForTimeout(200);
+    const nx = page.locator('#next'); if (!(await nx.count())) break; await nx.click(); await page.waitForTimeout(300);
+  }
+  ok(inAns === 0, `no term marked in the answers of a question (${inAns})`);
+  await page.goto(U0 + `study/?set=${PART}`); await page.waitForSelector('.po-hero');
+  await page.click('.po-row .po-head'); await page.click('.po-row [data-act="questions"]'); await page.waitForSelector('.aq'); await page.waitForTimeout(400);
   // "I don't know": counts as wrong, shows the answer, and then the question's terms are marked
   await page.click('#idk'); await page.waitForSelector('#sheet.up'); await page.waitForTimeout(300);
   ok(/Here is the answer/.test(await page.locator('.aq-verdict').textContent()), '"I don\'t know" shows the answer as not known');

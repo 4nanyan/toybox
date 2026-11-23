@@ -827,6 +827,9 @@ Safari/iOS.
   mixed, review) have an "I don't know" button: it counts as a wrong answer at once and shows the answer, so a lucky
   guess never passes for knowing an outcome. The mock has no such button: the exam takes no marks off a wrong answer,
   so there a guess is always worth making.
+- 2026-11-23, owner's report: a grid question's rows (part of the question) showed term marks before it was answered.
+  Terms are now never marked inside the answers (grid rows, options, fill lines, number boxes); gloss.js tests every
+  kind in the first questions of a part.
 
 - Korean in the glossary (owner, 2026-11-22: the owner studies in Korean and asked for Korean only, accepting that
   it sets aside the rule of adding every UI language together). Every term of the four papers (BT 648, MA 517, FA
