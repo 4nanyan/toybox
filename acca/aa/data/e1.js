@@ -499,7 +499,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 0, 1],
       why: "February minutes and inquiries about a claim look at what has happened since the year end. The bank confirmation tests the balance at the year end itself, and recalculating depreciation tests the year's charge, so neither covers later events.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -514,7 +514,7 @@
           cols: ["Adjusting", "Non-adjusting"],
           answer: [1, 0, 1],
           why: "The sale below cost shows that the goods' net realisable value at the year end was below cost: adjusting. The acquisition and the share issue arise from decisions after the year end: non-adjusting.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e1-01-2", type: "mc", marks: 2, diff: 2,
@@ -574,7 +574,7 @@
           rev: ['solve', 'fact']
         }
       ],
-      rev: ['fact']
+      rev: ['solve', 'fact']
     }
   ]
 };
