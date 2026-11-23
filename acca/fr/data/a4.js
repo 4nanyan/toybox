@@ -1226,12 +1226,12 @@
       rev: []
     },
     {
-      id: "a4g-13", o: "a4g", type: "mc", marks: 2, diff: 1,
-      stem: "Where does the share of profit of an associate appear in the consolidated statement of profit or loss?",
-      options: ["Within revenue", "Within cost of sales", "Within income tax expense", "As one line before profit before tax"],
-      answer: 3,
-      wrong: { 0: "The associate's revenue is not added; only the investor's share of its profit appears.", 1: "None of the associate's costs are added line by line.", 2: "The share is already after the associate's tax, so it is not part of the group's tax charge." },
-      why: "Under the equity method the investor's share of the associate's profit after tax is shown as a single line, before the group's profit before tax.",
+      id: "a4g-13", o: "a4g", type: "mc", marks: 2, diff: 2,
+      stem: "Under IFRS 18, where does the share of profit of an associate appear in the consolidated statement of profit or loss?",
+      options: ["Within revenue, in the operating category", "In the financing category, after finance costs", "In the investing category, below operating profit", "Within income tax expense"],
+      answer: 2,
+      wrong: { 0: "The associate's revenue is not added, and equity-accounted results are excluded from the operating category.", 1: "The associate is an investment, not a source of finance for the group.", 3: "The share is already after the associate's tax, so it is not part of the group's tax charge." },
+      why: "IFRS 18 places income and expenses from equity-accounted investments in the investing category: one line below operating profit and before profit before financing and income taxes.",
       rev: []
     },
     {
