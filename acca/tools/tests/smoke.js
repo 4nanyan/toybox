@@ -8,7 +8,7 @@ const PAPER = process.argv[2] || 'bt', U = PAPER.toUpperCase();
 const REPO = path.join(__dirname, '..', '..', '..'), D = path.join(REPO, 'acca', PAPER, 'data');
 const OUT = fs.mkdtempSync(path.join(os.tmpdir(), 'acca-smoke-')), SHOTS = OUT;
 const parts = fs.readdirSync(D).filter(f => /^[a-i]\d+[a-z]?\.js$/.test(f)).map(f => f.replace('.js', ''));
-const STAMP = `\n;Object.values(window.ACCA_${U}_DATA).forEach(d=>{(d.questions||[]).forEach(q=>q.rev=['solve','fact']);(d.mtq||[]).forEach(m=>{m.rev=['solve','fact'];m.items.forEach(q=>q.rev=['solve','fact'])})});\n`;
+const STAMP = `\n;Object.values(window.ACCA_${U}_DATA).forEach(d=>{(d.questions||[]).forEach(q=>q.rev=['solve','fact']);(d.mtq||[]).concat(d.cr||[]).forEach(m=>{m.rev=['solve','fact'];m.items.forEach(q=>q.rev=['solve','fact'])})});\n`;
 const overrides = {};
 parts.forEach(p => { fs.writeFileSync(`${OUT}/${p}.js`, fs.readFileSync(`${D}/${p}.js`, 'utf8') + STAMP); overrides[`acca/${PAPER}/data/${p}.js`] = `${OUT}/${p}.js`; });
 fs.writeFileSync(`${OUT}/outcomes.js`, fs.readFileSync(`${D}/outcomes.js`, 'utf8').replace(/content: \[[^\]]*\]/, `content: ${JSON.stringify(parts)}`));
@@ -88,8 +88,8 @@ async function answer(page, bad) {
   await page.screenshot({ path: SHOTS + '/mock.png', fullPage: true });
   await page.evaluate(() => {
     const run = JSON.parse(localStorage.getItem('acca-' + document.body.dataset.paper + '-mock-v1')), D = window['ACCA_' + document.body.dataset.paper.toUpperCase() + '_DATA'], find = {};
-    Object.values(D).forEach(d => { (d.questions || []).forEach(q => { find[q.id] = q; }); (d.mtq || []).forEach(m => { find[m.id] = m; }); });
-    const key = q => (q.type === 'num' ? String(q.answer.value) : q.type === 'fill' ? q.lines.map(l => (!l.gap ? null : l.gap.choose ? l.gap.answer : String(l.gap.value))) : q.answer);
+    Object.values(D).forEach(d => { (d.questions || []).forEach(q => { find[q.id] = q; }); (d.mtq || []).concat(d.cr || []).forEach(m => { find[m.id] = m; }); });
+    const key = q => (q.type === 'num' ? String(q.answer.value) : q.type === 'write' ? { text: 'answer', ticks: q.guide.map((_, i) => i) } : q.type === 'fill' ? q.lines.map(l => (!l.gap ? null : l.gap.choose ? l.gap.answer : String(l.gap.value))) : q.answer);
     run.resps = run.items.map(it => (it.s === 'A' ? key(find[it.id]) : find[it.id].items.map(key)));
     localStorage.setItem('acca-' + document.body.dataset.paper + '-mock-v1', JSON.stringify(run));
   });

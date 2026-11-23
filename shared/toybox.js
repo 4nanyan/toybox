@@ -550,7 +550,7 @@
           ['c1', 'C1',4, 'Limits of financial statements'], ['c2', 'C2',5, 'Ratios and interpretation'], ['c3', 'C3',4, 'Limits of interpretation'], ['c4', 'C4',1, 'Not-for-profit and public sector entities'],
           ['d1', 'D1',4, 'Single entity financial statements'], ['d2', 'D2',8, 'Consolidated financial statements']
         ];
-  const ACCA_FR_LIVE = [];
+  const ACCA_FR_LIVE = ['a1', 'a2', 'a3', 'a4', 'b1', 'b2', 'b3', 'b4', 'b5', 'b6', 'b7', 'b8', 'b9', 'b10', 'b11', 'b12', 'c1', 'c2', 'c3', 'c4', 'd1', 'd2'];
   const ACCA_LW_LIVE = ['a1', 'a2', 'a3', 'b1', 'b2', 'c1', 'd1', 'd2', 'd3', 'd4', 'e1', 'e2', 'e3', 'f1', 'f2', 'f3', 'g1', 'h1'];
   const COURSES = [
     {
