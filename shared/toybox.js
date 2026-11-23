@@ -550,6 +550,17 @@
           ['c1', 'C1',4, 'Limits of financial statements'], ['c2', 'C2',5, 'Ratios and interpretation'], ['c3', 'C3',4, 'Limits of interpretation'], ['c4', 'C4',1, 'Not-for-profit and public sector entities'],
           ['d1', 'D1',4, 'Single entity financial statements'], ['d2', 'D2',8, 'Consolidated financial statements']
         ];
+  // ACCA AA, the same way (acca/aa/data/outcomes.js)
+  const ACCA_AA_PARTS = [
+          ['a1', 'A1', 6, 'Audit and other assurance work'], ['a2', 'A2', 8, 'Regulating external audit'], ['a3', 'A3', 6, 'Corporate governance and audit committees'], ['a4', 'A4', 5, 'Professional ethics'],
+          ['b1', 'B1', 4, 'Taking on an audit client'], ['b2', 'B2', 2, 'Scepticism and judgement'], ['b3', 'B3', 4, 'Audit risk and materiality'], ['b4', 'B4', 3, 'Understanding the client'],
+          ['b5', 'B5', 3, 'Fraud, laws and regulations'], ['b6', 'B6', 7, 'Audit planning and documentation'], ['c1', 'C1', 3, 'The five parts of internal control'], ['c2', 'C2', 3, 'Recording and evaluating controls'],
+          ['c3', 'C3', 7, 'Tests of controls in each system'], ['c4', 'C4', 3, 'Reporting control weaknesses'], ['c5', 'C5', 3, 'Internal audit and external audit'], ['c6', 'C6', 5, 'What internal audit does'],
+          ['d1', 'D1', 3, 'Assertions and audit evidence'], ['d2', 'D2', 5, 'Substantive procedures'], ['d3', 'D3', 4, 'Audit sampling'], ['d4', 'D4', 8, 'Auditing the figures in the accounts'],
+          ['d5', 'D5', 2, 'Data analytics and audit software'], ['d6', 'D6', 4, 'Relying on the work of others'], ['d7', 'D7', 1, 'Auditing not-for-profit organisations'], ['e1', 'E1', 2, 'Events after the year end'],
+          ['e2', 'E2', 6, 'Going concern'], ['e3', 'E3', 3, 'Written representations'], ['e4', 'E4', 4, 'Final review and uncorrected misstatements'], ['e5', 'E5', 5, 'The auditor’s report']
+        ];
+  const ACCA_AA_LIVE = [];
   const ACCA_FR_LIVE = ['a1', 'a2', 'a3', 'a4', 'b1', 'b2', 'b3', 'b4', 'b5', 'b6', 'b7', 'b8', 'b9', 'b10', 'b11', 'b12', 'c1', 'c2', 'c3', 'c4', 'd1', 'd2'];
   const ACCA_LW_LIVE = ['a1', 'a2', 'a3', 'b1', 'b2', 'c1', 'd1', 'd2', 'd3', 'd4', 'e1', 'e2', 'e3', 'f1', 'f2', 'f3', 'g1', 'h1'];
   const COURSES = [
@@ -944,6 +955,13 @@
             href: `acca/fr/study/?set=${id}`, soon: !ACCA_FR_LIVE.includes(id), title: { en: `${code} · ${title}` } })),
           name: { en: 'Financial Reporting (FR)', fr: 'Financial Reporting (FR)', 'zh-Hans': 'Financial Reporting (FR)', ja: 'Financial Reporting (FR)', ko: 'Financial Reporting (FR)', de: 'Financial Reporting (FR)' },
           desc: { en: 'Applied Skills · IFRS standards, groups, interpreting accounts', fr: 'Compétences appliquées · normes IFRS, groupes, analyse des comptes', 'zh-Hans': '应用技能 · 国际财务报告准则、集团、报表分析', ja: '応用スキル · IFRS基準、グループ、財務諸表分析', ko: '응용 기술 · IFRS 기준, 그룹, 재무제표 분석', de: 'Angewandte Fähigkeiten · IFRS-Standards, Konzerne, Abschlussanalyse' }
+        },
+        {
+          id: 'acca-aa', href: 'acca/aa/', group: 'papers',
+          parts: ACCA_AA_PARTS.map(([id, code, total, title], i) => ({ kind: 'outcomes', n: i + 1, total, storageKey: `acca-aa-${id}-v1`,
+            href: `acca/aa/study/?set=${id}`, soon: !ACCA_AA_LIVE.includes(id), title: { en: `${code} · ${title}` } })),
+          name: { en: 'Audit and Assurance (AA)', fr: 'Audit and Assurance (AA)', 'zh-Hans': 'Audit and Assurance (AA)', ja: 'Audit and Assurance (AA)', ko: 'Audit and Assurance (AA)', de: 'Audit and Assurance (AA)' },
+          desc: { en: 'Applied Skills · audit planning, internal control, evidence, reporting', fr: 'Compétences appliquées · planification, contrôle interne, éléments probants, rapport', 'zh-Hans': '应用技能 · 审计计划、内部控制、审计证据、审计报告', ja: '応用スキル · 監査計画、内部統制、監査証拠、監査報告', ko: '응용 기술 · 감사 계획, 내부통제, 감사 증거, 감사 보고', de: 'Angewandte Fähigkeiten · Prüfungsplanung, internes Kontrollsystem, Prüfungsnachweise, Bestätigungsvermerk' }
         }
       ]
     }

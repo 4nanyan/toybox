@@ -274,3 +274,18 @@ financial statements (area C) and one on preparing them, for a single entity or 
 (the standards ACCA lists as examinable for the session; IFRS 18 is examinable in FR from September 2025, per ACCA's
 technical article, so statements use its categories and subtotals and IAS 7 as amended with it); MA and FA's calculation rules apply (2-mark Section A
 questions, `num` and number-option `mc`, tables in `table`).
+
+## AA (Audit and Assurance)
+
+The exam (ACCA's AA syllabus and study guide, September 2026 to June 2027, unchanged from the year before; read
+2026-11-23, UTC; AA has one version, set on the International Standards on Auditing): 180 minutes, 100 marks, pass
+mark 50%. ACCA's Section A: 3 objective test cases of 10 marks, each five 2-mark questions on one scenario (the engine's
+`mtq`, shown as Section A: `exam.sections`). ACCA's Section B: one constructed-response question of 30 marks and two of
+20 (`cr`, `crMarksList: [30, 20, 20]`), mostly on planning and risk, internal control and evidence, and also ethics,
+going concern and reporting. No standalone single questions in the real exam; the app's per-outcome questions are for
+practice (2 marks, BT's word shapes, a few calculations: materiality, sample sizes, ratios used in analytical review).
+- Section B tasks are mostly `write` (explain audit risks and the auditor's responses; identify control deficiencies,
+  their implications and recommendations, and tests of controls; describe substantive procedures; ethical threats and
+  safeguards; going concern indicators; the auditor's report and its modifications), with marking guides that credit
+  points as ACCA's do (e.g. 1 mark a well-described procedure; half for the risk and half for the response).
+- ISAs as ACCA examines them; no ISA paragraph numbers needed; current IESBA Code for ethics.

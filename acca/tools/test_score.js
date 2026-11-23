@@ -79,5 +79,10 @@ ok(E.right(fi, [null, '(300)', 1, '200', '-5']) && E.right(fi, [null, '300', 1, 
 ok(!E.right(fi, [null, '300', 1, '200', '5']) && E.partial(fi, [null, '300', 1, '200', '5']) === 3, 'fill signed gap; part marks per gap');
 ok(E.score(fi, [null, '300', 0, '200', '-5']) === 0 && !E.ready(fi, [null, '300', 1, '', '-5']) && E.ready(fi, [null, '300', 1, '200', '-5']), 'fill all or nothing in Section A; ready needs every gap');
 ok(E.parseNum('(1,250)') === -1250 && E.parseNum('( 7 )') === -7, 'brackets are minus');
+// Section C at different marks (AA: 30, 20, 20): one of each size, from different areas where it can
+const crq = (id, area, marks) => ({ m: { id, items: [{ id: id + '-1', type: 'write', marks, guide: [{ p: 'x', m: marks }], model: 'm' }] }, area });
+const crBank = { questions: [], mtq: [], weight: {}, cr: [crq('c30a', 'b', 30), crq('c20a', 'c', 20), crq('c20b', 'd', 20), crq('c20c', 'c', 20)] };
+const crP = E.buildMock(crBank, { otq2: 0, otq1: 0, mtq: 0, cr: 3, crMarksList: [30, 20, 20] }, 7);
+ok(crP && crP.items.length === 3 && crP.items.map(it => it.m.items[0].marks).sort().join() === '20,20,30' && new Set(crP.items.map(it => it.m.id)).size === 3, 'constructed-response questions of 30, 20 and 20 marks');
 console.log(`${n - bad}/${n} passed`);
 process.exit(bad ? 1 : 0);

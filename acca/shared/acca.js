@@ -17,7 +17,8 @@
     { id: 'ma', code: 'MA', name: 'Management Accounting', path: 'ma/' },
     { id: 'fa', code: 'FA', name: 'Financial Accounting', path: 'fa/' },
     { id: 'lw', code: 'LW', name: 'Corporate and Business Law', path: 'lw/' },
-    { id: 'fr', code: 'FR', name: 'Financial Reporting', path: 'fr/' }
+    { id: 'fr', code: 'FR', name: 'Financial Reporting', path: 'fr/' },
+    { id: 'aa', code: 'AA', name: 'Audit and Assurance', path: 'aa/' }
   ];
   const PAPER = (document.body && document.body.dataset.paper) || 'bt';
   // Review items of a paper: its parts' storage keys are acca-<paper>-<part>-v1
@@ -79,21 +80,27 @@
     b.P.areas.forEach(a => { if (a.parts.length && a.parts.every(p => b.part[p.id].has)) w[a.id] = a.parts.reduce((s, p) => s + p.outcomes.length, 0); });
     return w;
   }
+  // The marks of each constructed-response question the exam sets, and the exam's total; the name ACCA gives each of
+  // the engine's sections (AA calls its cases Section A and its constructed-response questions Section B: exam.sections)
+  const crMarksOf = X => (Array.isArray(X.crMarksList) ? X.crMarksList.slice() : Array.from({ length: X.cr || 0 }, () => X.crMarks || 0));
+  const examMarksOf = X => X.otq2 * 2 + X.otq1 + X.mtq * X.mtqMarks + crMarksOf(X).reduce((s, m) => s + m, 0);
+  const secName = (X, s) => (X.sections && X.sections[s]) || s;
   // The plan of a mock: the exam itself once every area is in; before that a smaller paper over the areas that
   // are, each area counting for an equal share (the outcomes of the areas not yet written are not known here), at
   // the exam's pace (minutes per mark). Section B: one multi-task question per area that has them in the exam
   // (exam.mtqAreas; every area when not named: BT)
   function mockPlan(b) {
     const P = b.P, X = P.meta.exam, w = mockWeight(b), areas = Object.keys(w), mtqAreas = X.mtqAreas || P.areas.map(a => a.id);
-    // (Section C, Applied Skills: exam.cr constructed-response questions of exam.crMarks, one from each of exam.crAreas)
-    const crAreas = X.crAreas || [], crMarks = X.crMarks || 0;
-    const examMarks = X.otq2 * 2 + X.otq1 + X.mtq * X.mtqMarks + (X.cr || 0) * crMarks;
-    if (areas.length === P.areas.length) return { full: true, otq2: X.otq2, otq1: X.otq1, mtq: X.mtq, cr: X.cr || 0, minutes: X.minutes, weight: w, mtqAreas, crAreas };
+    // (Section C, Applied Skills: exam.cr constructed-response questions of exam.crMarks, one from each of exam.crAreas;
+    // or of the marks in exam.crMarksList when they differ, as AA's 30 + 20 + 20)
+    const crAreas = X.crAreas || [], crList = crMarksOf(X);
+    const examMarks = X.otq2 * 2 + X.otq1 + X.mtq * X.mtqMarks + crList.reduce((s, m) => s + m, 0);
+    if (areas.length === P.areas.length) return { full: true, otq2: X.otq2, otq1: X.otq1, mtq: X.mtq, cr: X.cr || 0, crMarksList: crList, minutes: X.minutes, weight: w, mtqAreas, crAreas };
     const share = areas.length / P.areas.length;
     const otq2 = X.otq2 ? Math.max(1, Math.round(X.otq2 * share)) : 0, otq1 = X.otq1 ? Math.max(1, Math.round(X.otq1 * share)) : 0;
     const mtq = Math.min(X.mtq, areas.filter(a => mtqAreas.includes(a)).length), cr = Math.min(X.cr || 0, areas.filter(a => crAreas.includes(a)).length);
-    const marks = otq2 * 2 + otq1 + mtq * X.mtqMarks + cr * crMarks;
-    return { full: false, otq2, otq1, mtq, cr, minutes: Math.round(X.minutes * marks / examMarks), weight: w, mtqAreas, crAreas };
+    const crPart = crList.slice(0, cr), marks = otq2 * 2 + otq1 + mtq * X.mtqMarks + crPart.reduce((s, m) => s + m, 0);
+    return { full: false, otq2, otq1, mtq, cr, crMarksList: crPart, minutes: Math.round(X.minutes * marks / examMarks), weight: w, mtqAreas, crAreas };
   }
   // (the keys of BT keep the names they had before there was a second paper)
   const MOCKS = `acca-${PAPER}-mocks-v1`, RUN = `acca-${PAPER}-mock-v1`;
@@ -162,5 +169,5 @@
     else { delete p[paper]; skip = skip.filter(x => x !== prefix); }
     put(PASSED, p); put(SKIP, skip);
   }
-  window.Acca = { passed, setPassed, gloss, sound, DATA_V, GROUP, PAPERS, PAPER, isPaper, isMine, isBt, get, put, progress, saveProgress, bank, mockWeight, mockPlan, mocks, addMock, replaceLastMock, MOCKS, RUN };
+  window.Acca = { crMarksOf, examMarksOf, secName, passed, setPassed, gloss, sound, DATA_V, GROUP, PAPERS, PAPER, isPaper, isMine, isBt, get, put, progress, saveProgress, bank, mockWeight, mockPlan, mocks, addMock, replaceLastMock, MOCKS, RUN };
 })();
