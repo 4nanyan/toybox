@@ -30,13 +30,13 @@
         { t: "Over-provision", d: "The amount by which the liability provided for an earlier year exceeds the tax finally agreed for it." }
       ],
       example: {
-        scenario: "At 31 December 20X4 Calloway Co provided $85,000 for its 20X4 tax. In 20X5 it agreed and paid $91,000 for 20X4. Its estimate of tax on 20X5 profit is $120,000.",
+        scenario: "At 31 December 20X4 Hartop Co provided $60,000 for its 20X4 tax. In 20X5 it agreed and paid $64,500 for 20X4. Its estimate of tax on 20X5 profit is $98,000.",
         steps: [
-          "Paid $91,000 against a liability of $85,000: a debit balance of $6,000 is left, an under-provision.",
-          "Tax charge for 20X5 = $120,000 + $6,000 = $126,000.",
-          "Current tax liability at 31 December 20X5 = this year's estimate = $120,000."
+          "Paid $64,500 against a liability of $60,000: a debit balance of $4,500 is left, an under-provision.",
+          "Tax charge for 20X5 = $98,000 + $4,500 = $102,500.",
+          "Current tax liability at 31 December 20X5 = this year's estimate = $98,000."
         ],
-        answer: "Profit or loss: income tax expense $126,000. Statement of financial position: current tax liability $120,000."
+        answer: "Profit or loss: income tax expense $102,500. Statement of financial position: current tax liability $98,000."
       },
       traps: [
         { wrong: "An under-provision is added to the liability.", right: "Last year's tax is already paid; the under-provision only changes this year's charge." },
@@ -81,14 +81,14 @@
         { t: "Capital allowances", d: "Tax depreciation: the deductions tax law gives for the cost of non-current assets." }
       ],
       example: {
-        scenario: "Danby Co bought a machine for $100,000. After two years its carrying amount is $70,000 (depreciation $15,000 a year), while tax allowances of $64,000 have been claimed.",
+        scenario: "Bramley Co bought a machine for $80,000. After two years its carrying amount is $60,000 (depreciation $10,000 a year), while tax allowances of $44,000 have been claimed.",
         steps: [
-          "Tax base = cost less allowances claimed = $100,000 - $64,000 = $36,000.",
-          "Temporary difference = carrying amount $70,000 - tax base $36,000 = $34,000.",
+          "Tax base = cost less allowances claimed = $80,000 - $44,000 = $36,000.",
+          "Temporary difference = carrying amount $60,000 - tax base $36,000 = $24,000.",
           "The asset's carrying amount is above its tax base, so the difference is taxable.",
           "Future depreciation will exceed future allowances, so taxable profit will be higher than accounting profit later."
         ],
-        answer: "A taxable temporary difference of $34,000, giving a deferred tax liability."
+        answer: "A taxable temporary difference of $24,000, giving a deferred tax liability."
       },
       traps: [
         { wrong: "Every difference between the two profits gives deferred tax.", right: "Permanent differences never reverse and give none." },
@@ -131,15 +131,15 @@
         { t: "Substantively enacted", d: "A tax rate or law that is certain to apply because the remaining steps to enact it will not change it." }
       ],
       example: {
-        scenario: "At 31 December 20X6 Esk Co's taxable temporary differences are $160,000, of which $40,000 arose this year on revaluing land (gain in OCI). The deferred tax liability at 1 January 20X6 was $22,000. The tax rate is 25%.",
+        scenario: "At 31 December 20X6 Esk Co's taxable temporary differences are $240,000, of which $60,000 arose this year on revaluing land (gain in OCI). The deferred tax liability at 1 January 20X6 was $30,000. The tax rate is 20%.",
         steps: [
-          "Closing liability = $160,000 x 25% = $40,000.",
-          "Increase in the year = $40,000 - $22,000 = $18,000.",
-          "Deferred tax on the revaluation = $40,000 x 25% = $10,000: Dr OCI (revaluation surplus).",
-          "Rest of the increase = $18,000 - $10,000 = $8,000: Dr income tax expense in profit or loss.",
+          "Closing liability = $240,000 x 20% = $48,000.",
+          "Increase in the year = $48,000 - $30,000 = $18,000.",
+          "Deferred tax on the revaluation = $60,000 x 20% = $12,000: Dr OCI (revaluation surplus).",
+          "Rest of the increase = $18,000 - $12,000 = $6,000: Dr income tax expense in profit or loss.",
           "Cr deferred tax liability $18,000."
         ],
-        answer: "Deferred tax liability $40,000; charge to profit or loss $8,000; charge to OCI $10,000."
+        answer: "Deferred tax liability $48,000; charge to profit or loss $6,000; charge to OCI $12,000."
       },
       traps: [
         { wrong: "The closing balance is the charge.", right: "Only the movement in the year is charged." },
@@ -710,13 +710,12 @@
           rev: []
         },
         {
-          id: "mtq-b8-01-2", type: "num", marks: 2, diff: 3,
-          stem: "What is the income tax expense in profit or loss for 20X6? Give your answer to the nearest $.",
+          id: "mtq-b8-01-2", type: "num", marks: 2, diff: 2,
+          stem: "The deferred tax charged in profit or loss for 20X6 is $8,000. What is the income tax expense in profit or loss for 20X6? Give your answer to the nearest $.",
           answer: { value: 68000, dp: 0, unit: "$" },
           steps: [
             "Under-provision for 20X5 = $52,000 - $48,000 = $4,000.",
-            "Closing deferred tax liability = $160,000 x 25% = $40,000; increase = $40,000 - $22,000 = $18,000.",
-            "Deferred tax on the revaluation = $40,000 x 25% = $10,000, to OCI; to profit or loss = $18,000 - $10,000 = $8,000.",
+            "Deferred tax in profit or loss = $8,000 (given); the deferred tax on the revaluation goes to OCI.",
             "Income tax expense = $56,000 + $4,000 + $8,000 = $68,000."
           ],
           why: "The expense is this year's estimate, plus last year's under-provision, plus the deferred tax movement that relates to items in profit or loss.",
