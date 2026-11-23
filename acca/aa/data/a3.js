@@ -346,7 +346,7 @@
       answer: 0,
       wrong: { 1: "Audit and tax are parts of a company's obligations, not the definition of governance.", 2: "Finance and valuation are not what governance describes.", 3: "Listing and trading relate to markets, not governance itself." },
       why: "Corporate governance describes how companies are directed and controlled: who makes decisions, who oversees them and how they are held to account.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3a-02", o: "a3a", type: "mc", marks: 2, diff: 1,
@@ -360,7 +360,7 @@
       answer: 0,
       wrong: { 1: "Tax compliance is a legal duty, not the core problem governance addresses.", 2: "Good governance may lower the cost of capital, but that is a result, not the problem.", 3: "Competition is a market matter." },
       why: "Where owners do not run the company, directors may act in their own interests. Governance gives owners ways to direct and oversee those who run it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3a-03", o: "a3a", type: "mr", marks: 2, diff: 2,
@@ -375,7 +375,7 @@
       answer: [0, 2],
       wrong: { 1: "No governance arrangement can guarantee share price growth.", 3: "Good governance includes an independent audit.", 4: "Governance manages risk; it cannot remove it." },
       why: "Governance gives shareholders reliable, transparent information and a voice, such as votes on directors and auditors, so they can hold the board to account.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3a-04", o: "a3a", type: "mc", marks: 2, diff: 2,
@@ -389,7 +389,7 @@
       answer: 3,
       wrong: { 0: "Designing governance is the board's responsibility.", 1: "The auditor's report is about the financial statements.", 2: "Payment terms are unrelated to the assessment of governance." },
       why: "Governance is part of the control environment. Strong independent oversight lowers the risk of material misstatement; weak oversight, such as one dominant executive, raises it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3a-05", o: "a3a", type: "mc", marks: 2, diff: 1,
@@ -398,7 +398,7 @@
       answer: 2,
       wrong: { 0: "Auditors report to those charged with governance; they are not part of it.", 1: "Shareholders own the company; the board oversees it for them.", 3: "Finance staff are part of management." },
       why: "Those charged with governance oversee the company's strategic direction and accountability, including reporting: usually the board, often acting through its audit committee.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3a-06", o: "a3a", type: "match", marks: 2, diff: 2,
@@ -407,7 +407,7 @@
       cols: ["Yes", "No"],
       answer: [0, 0, 0, 1],
       why: "Lenders, staff and owners gain from honest, well-overseen companies. Directors wanting to hide results lose, as good governance makes concealment harder.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3a-07", o: "a3a", type: "mc", marks: 2, diff: 2,
@@ -421,7 +421,7 @@
       answer: 3,
       wrong: { 0: "Comply or explain allows departures if they are explained.", 1: "Departures must be explained, not hidden.", 2: "The auditor does not enforce the code." },
       why: "Under comply or explain, companies may depart from a provision but must explain the departure to shareholders, who judge whether it is acceptable.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3a-08", o: "a3a", type: "mc", marks: 2, diff: 2,
@@ -430,7 +430,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: lenders, staff, auditors and the public also care.", 2: "Statement 1 is wrong.", 3: "Statement 2 is correct." },
       why: "Governance matters to many stakeholders. Weak oversight, such as one person holding all power, makes fraud and management override easier.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3a-09", o: "a3a", type: "mc", marks: 2, diff: 3,
@@ -444,7 +444,7 @@
       answer: 2,
       wrong: { 0: "Concentrated power weakens oversight and raises risk.", 1: "The auditor cannot take a management or governance role.", 3: "Governance is part of the control environment the auditor assesses." },
       why: "With no one to challenge the founder, the control environment is weaker and management override more likely. The auditor plans more scepticism and focused procedures.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3a-10", o: "a3a", type: "mc", marks: 2, diff: 2,
@@ -458,7 +458,7 @@
       answer: 3,
       wrong: { 0: "Investor confidence is a typical result.", 1: "Governance limits self-interest.", 2: "Oversight of reporting is a core aim." },
       why: "Governance relies on internal control rather than replacing it. Directors remain responsible for sound controls and risk management.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3a-11", o: "a3a", type: "mr", marks: 2, diff: 2,
@@ -473,7 +473,7 @@
       answer: [0, 3],
       wrong: { 1: "Combining the roles weakens oversight.", 2: "Short-term profit bonuses add pressure to misstate.", 4: "No independent directors means little challenge." },
       why: "Independent oversight of reporting, such as an active audit committee, strengthens the control environment and lowers the risk of material misstatement.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3a-12", o: "a3a", type: "mc", marks: 2, diff: 2,
@@ -487,7 +487,7 @@
       answer: 0,
       wrong: { 1: "Customers are not entitled to audit findings.", 2: "The tax authority is not the audience for audit communications.", 3: "Competitors must never receive client information." },
       why: "Under ISA 260 the auditor communicates its responsibilities, scope and timing, and significant findings to those charged with governance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3a-13", o: "a3a", type: "match", marks: 2, diff: 2,
@@ -501,7 +501,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Many codes use comply or explain and good governance supports reliable reporting. The board, not the auditor, is responsible for governance, which applies to companies as well as public bodies.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3a-14", o: "a3a", type: "mc", marks: 2, diff: 3,
@@ -515,7 +515,7 @@
       answer: 1,
       wrong: { 0: "Tax is not the reason.", 2: "Small companies do have boards.", 3: "Small companies can make mistakes." },
       why: "In a listed company ownership is spread among many shareholders who rely on directors. In an owner-managed company the owners run it themselves, so the agency gap is small.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3a-15", o: "a3a", type: "mc", marks: 2, diff: 1,
@@ -529,7 +529,7 @@
       answer: 2,
       wrong: { 0: "Pricing is an operational matter.", 1: "Marketing is an operational matter.", 3: "Facilities are not governance." },
       why: "Governance arrangements include the board's make-up and its committees, such as the audit committee, which oversees reporting and the external audit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // a3b
     {
@@ -544,7 +544,7 @@
       answer: 2,
       wrong: { 0: "Combining the roles concentrates power.", 1: "Pay should be set by independent non-executives.", 3: "Non-executives oversee; executives manage." },
       why: "Codes recommend splitting the roles so that no one individual has unfettered powers of decision, and the chair can lead the board's oversight of management.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3b-02", o: "a3b", type: "mr", marks: 2, diff: 2,
@@ -573,7 +573,7 @@
       answer: 1,
       wrong: { 0: "Product pricing is not a governance principle.", 2: "The principles do not require state ownership.", 3: "The principles support independent board judgement." },
       why: "The principles cover the framework, shareholder rights, investors and markets, disclosure and transparency, the board's responsibilities, and sustainability and resilience.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3b-04", o: "a3b", type: "mc", marks: 2, diff: 1,
@@ -596,7 +596,7 @@
       cols: ["Oversees reporting and the external auditor", "Sets executive pay", "Leads board appointments"],
       answer: [0, 1, 2],
       why: "The audit committee oversees reporting, controls and auditors; the remuneration committee sets executive pay; the nomination committee leads the appointment of directors.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3b-06", o: "a3b", type: "mc", marks: 2, diff: 2,
@@ -610,7 +610,7 @@
       answer: 2,
       wrong: { 0: "Purchases are management decisions.", 1: "Pricing is operational.", 3: "Holidays are an HR matter." },
       why: "The principles stress shareholders' basic rights, including to take part in and vote at general meetings on key matters such as electing directors and approving the auditor.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3b-07", o: "a3b", type: "mc", marks: 2, diff: 3,
@@ -633,7 +633,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: the principles are not binding law.", 2: "Statement 1 is wrong.", 3: "Statement 2 is correct." },
       why: "The principles are non-binding: they guide governments and companies in building and improving their own legal, regulatory and institutional frameworks.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3b-09", o: "a3b", type: "mr", marks: 2, diff: 2,
@@ -648,7 +648,7 @@
       answer: [0, 2],
       wrong: { 1: "Codes recommend regular re-election and review.", 3: "Codes seek to avoid concentrated power.", 4: "Codes require transparency about pay." },
       why: "Codes recommend that directors stand for regular re-election and that the board evaluate its own performance formally and regularly.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3b-10", o: "a3b", type: "match", marks: 2, diff: 2,
@@ -662,7 +662,7 @@
       cols: ["Yes", "No"],
       answer: [0, 0, 1, 1],
       why: "Performance-related pay and representing a major shareholder can affect a NED's judgement. A short time on the board or where they live does not.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3b-11", o: "a3b", type: "mc", marks: 2, diff: 2,
@@ -676,7 +676,7 @@
       answer: 3,
       wrong: { 0: "NEDs do not replace the external audit.", 1: "NEDs add cost; that is not the reason for them.", 2: "Executives and management prepare the statements." },
       why: "Independent NEDs bring objective judgement and challenge to the board, which helps reduce the agency problem between shareholders and executives.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3b-12", o: "a3b", type: "mc", marks: 2, diff: 3,
@@ -690,7 +690,7 @@
       answer: 1,
       wrong: { 0: "Customer lists are commercially confidential.", 2: "Personal data must be protected.", 3: "Working papers belong to the auditor and are confidential." },
       why: "The OECD principles call for timely, accurate disclosure of material matters, including financial results, ownership, governance structures and foreseeable risks.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3b-13", o: "a3b", type: "mc", marks: 2, diff: 1,
@@ -699,7 +699,7 @@
       answer: 2,
       wrong: { 0: "The chief executive leads management.", 1: "The finance director is an executive.", 3: "The company secretary handles administration and is not usually a director." },
       why: "Non-executive directors sit on the board without managing the business, bringing outside judgement and oversight.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3b-14", o: "a3b", type: "mc", marks: 2, diff: 2,
@@ -713,7 +713,7 @@
       answer: 3,
       wrong: { 0: "Audit fees are overseen by the audit committee.", 1: "Sales are management decisions.", 2: "Tax returns are prepared by management or advisers." },
       why: "A nomination committee, with a majority of independent NEDs, leads a formal and transparent process for appointing directors, so the board is not filled by friends of the chief executive.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3b-15", o: "a3b", type: "mc", marks: 2, diff: 3,
@@ -727,7 +727,7 @@
       answer: 1,
       wrong: { 0: "Size alone is not the weakness here.", 2: "NEDs are expected to attend.", 3: "Codes recommend separate roles." },
       why: "Only one NED might be independent, as the other was an executive last year. Executives dominate, so the board lacks enough independent challenge.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // a3c
     {
@@ -737,7 +737,7 @@
       answer: 3,
       wrong: { 0: "The auditor assesses controls to plan the audit.", 1: "Shareholders do not run controls.", 2: "The tax authority has no such role." },
       why: "The board is responsible for risk management and internal control, including reviewing their effectiveness.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3c-02", o: "a3c", type: "mc", marks: 2, diff: 2,
@@ -746,7 +746,7 @@
       answer: 0,
       wrong: { 1: "Five years is too long.", 2: "The review is the board's own duty.", 3: "Reviews should be regular, not only reactive." },
       why: "Codes expect the board to monitor risk management and internal control and to review their effectiveness at least once a year, reporting on it to shareholders.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3c-03", o: "a3c", type: "mc", marks: 2, diff: 1,
@@ -755,7 +755,7 @@
       answer: 1,
       wrong: { 0: "Oral communication is not enough for significant deficiencies.", 2: "They are reported to governance separately, not in the opinion.", 3: "Management's agreement is not needed." },
       why: "ISA 265 requires the auditor to communicate significant deficiencies in internal control in writing to those charged with governance on a timely basis.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3c-04", o: "a3c", type: "mr", marks: 2, diff: 2,
@@ -770,7 +770,7 @@
       answer: [0, 2],
       wrong: { 1: "Staff's personal finances are not communicated.", 3: "Other clients' information is confidential.", 4: "Budgets are management's documents." },
       why: "ISA 260 covers the auditor's responsibilities, planned scope and timing, significant findings and, for listed entities, independence.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3c-05", o: "a3c", type: "mc", marks: 2, diff: 2,
@@ -784,7 +784,7 @@
       answer: 2,
       wrong: { 0: "The opinion is on the financial statements, not on controls.", 1: "Listed status does not add a controls opinion under the ISAs.", 3: "The auditor obtains an understanding of controls and may test them." },
       why: "The auditor considers internal control relevant to the audit to design procedures, but does not express an opinion on its effectiveness in an ISA audit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3c-06", o: "a3c", type: "match", marks: 2, diff: 2,
@@ -798,7 +798,7 @@
       cols: ["Directors", "External auditor"],
       answer: [0, 1, 0, 1],
       why: "Directors design and review controls. The auditor assesses control risk to plan the audit and reports significant deficiencies in writing.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3c-07", o: "a3c", type: "mc", marks: 2, diff: 2,
@@ -812,7 +812,7 @@
       answer: 0,
       wrong: { 1: "Not testing a control does not make it deficient.", 2: "A fraud may reveal a deficiency but is not its definition.", 3: "A fixed deficiency may no longer need reporting." },
       why: "ISA 265 defines a significant deficiency as one, or a combination, that in the auditor's judgement is important enough to merit the attention of those charged with governance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3c-08", o: "a3c", type: "mc", marks: 2, diff: 3,
@@ -835,7 +835,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct.", 1: "Statement 1 is also correct.", 3: "Both statements are correct." },
       why: "The board decides how much risk the company will take. The governance statement forms part of the other information, which the auditor reads for material inconsistency.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3c-10", o: "a3c", type: "mr", marks: 2, diff: 3,
@@ -850,7 +850,7 @@
       answer: [0, 2],
       wrong: { 1: "The auditor reports what it found; it cannot guarantee there are no others.", 3: "The opinion is in the auditor's report, not the deficiency letter.", 4: "Staff appraisals are internal to the firm." },
       why: "ISA 265 requires a description of the deficiencies and their potential effects, with enough information for those charged with governance and management to understand the context.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3c-11", o: "a3c", type: "mc", marks: 2, diff: 2,
@@ -864,7 +864,7 @@
       answer: 3,
       wrong: { 0: "Not every misstatement is a key audit matter.", 1: "The auditor, not the client, selects them.", 2: "Fees and timing are not key audit matters." },
       why: "Key audit matters are those that, in the auditor's judgement, were of most significance in the audit. They are described in the auditor's report for listed entities.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3c-12", o: "a3c", type: "mc", marks: 2, diff: 2,
@@ -878,7 +878,7 @@
       answer: 1,
       wrong: { 0: "Communicating audit findings is the auditor's duty under ISA 260.", 2: "The auditor reads the other information.", 3: "Key audit matters are reported by the auditor." },
       why: "Directors must make sure the company keeps adequate accounting records and prepares the financial statements. The auditor reports on them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3c-13", o: "a3c", type: "match", marks: 2, diff: 2,
@@ -892,7 +892,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "For listed entities the auditor confirms independence to those charged with governance, and other deficiencies go to management. The auditor never designs the client's systems, and directors cannot stop significant deficiencies being reported.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3c-14", o: "a3c", type: "mc", marks: 2, diff: 3,
@@ -906,7 +906,7 @@
       answer: 2,
       wrong: { 0: "Uncorrected misstatements are significant findings.", 1: "Significant difficulties should be communicated.", 3: "Qualitative aspects of accounting practices are communicated." },
       why: "ISA 260 significant findings include uncorrected misstatements, difficulties and the quality of accounting practices. Presentation choices like colours are not audit matters.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3c-15", o: "a3c", type: "mc", marks: 2, diff: 2,
@@ -928,7 +928,7 @@
       stem: "Staff at Brierley Sound Co, a listed company, can raise concerns about wrongdoing only through their own line managers. What should be recommended?",
       options: [
         "Let line managers decide which concerns reach the board",
-        "Set up a confidential channel, reviewed by the board or audit committee",
+        "Set up a confidential channel that the board reviews",
         "Ask staff to raise concerns in public at the annual meeting",
         "Ask staff to take every concern to the external auditor"
       ],
@@ -948,7 +948,7 @@
         "Appoint the finance director as senior independent director"
       ],
       answer: [0, 2],
-      wrong: { 1: "The chief executive is an executive and not independent of the chair's board.", 3: "The auditor has no governance role.", 4: "The role must be held by an independent non-executive." },
+      wrong: { 1: "The chief executive is an executive, not an independent voice on the board.", 3: "The auditor has no governance role.", 4: "The role must be held by an independent non-executive." },
       why: "Codes such as the UK Code recommend a senior independent director, chosen from the independent NEDs, as a sounding board for the chair and a contact for shareholders, who leads the NEDs' annual appraisal of the chair.",
       rev: ['fact']
     },
@@ -981,7 +981,7 @@
       ],
       answer: [0, 1, 2],
       why: "Codes recommend regular re-election, a formal and regular evaluation of the board, and an annual review of the need for internal audit where none exists.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3d-05", o: "a3d", type: "mc", marks: 2, diff: 2,
@@ -995,7 +995,7 @@
       answer: 2,
       wrong: { 0: "That would remove the only outside view.", 1: "That would worsen the imbalance.", 3: "Shareholders elect the board; they do not run it." },
       why: "Codes call for a balance of executives and independent non-executives so that the board can challenge management objectively.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3d-06", o: "a3d", type: "mc", marks: 2, diff: 3,
@@ -1009,7 +1009,7 @@
       answer: 1,
       wrong: { 0: "The issue is ties to the company's directors, not any family at all.", 2: "Pay type does not solve the independence issue.", 3: "NEDs need not be accountants." },
       why: "Close family ties with an executive are likely to affect his judgement, so he cannot provide the independent challenge a NED should.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3d-07", o: "a3d", type: "mc", marks: 2, diff: 2,
@@ -1018,7 +1018,7 @@
       answer: 2,
       wrong: { 0: "Weakness 2 should also be addressed: codes expect reporting on risk and control.", 1: "Weakness 1 should also be addressed: pay should support long-term success.", 3: "Both are departures from good practice." },
       why: "Pay should be linked to long-term performance, not only one year's profit, and directors should report to shareholders on how risk and internal control are managed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3d-08", o: "a3d", type: "mr", marks: 2, diff: 2,
@@ -1033,7 +1033,7 @@
       answer: [1, 3],
       wrong: { 0: "That is good practice.", 2: "Private meetings with the auditor are good practice.", 4: "Regular re-election is good practice." },
       why: "A chair who was just the chief executive is not independent on appointment, and appointments made by one executive bypass a fair nomination process.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3d-09", o: "a3d", type: "mc", marks: 2, diff: 2,
@@ -1061,7 +1061,7 @@
       cols: ["Weakness", "Good practice"],
       answer: [1, 1, 0, 1],
       why: "Split roles, a board at least half independent (excluding the chair) and annual evaluation are good practice. An executive on the remuneration committee undermines its independence.",
-      rev: []
+      rev: ['fact']
     },
     {
       id: "a3d-11", o: "a3d", type: "mc", marks: 2, diff: 3,
@@ -1104,7 +1104,7 @@
       answer: [0, 2],
       wrong: { 1: "The committee must oversee the auditor, which needs meetings.", 3: "Executives should not chair the committee.", 4: "The auditor should be able to speak freely to the committee." },
       why: "The committee should meet often enough to do its job and should meet the external auditor without management present so that the auditor can raise concerns freely.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3d-14", o: "a3d", type: "mc", marks: 2, diff: 2,
@@ -1118,7 +1118,7 @@
       answer: 0,
       wrong: { 1: "The issue is independence, not qualification.", 2: "Members need not be shareholders.", 3: "There is no such requirement." },
       why: "The committee independently oversees financial reporting and the auditor. The finance director runs reporting, so membership would mean overseeing their own work.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3d-15", o: "a3d", type: "mc", marks: 2, diff: 2,
@@ -1147,7 +1147,7 @@
       answer: 1,
       wrong: { 0: "Executives may attend by invitation but are not members.", 2: "The auditor reports to the committee; it is not a member.", 3: "Finance staff are management." },
       why: "Audit committees consist of independent non-executive directors, at least one of whom has recent and relevant financial experience.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3e-02", o: "a3e", type: "mr", marks: 2, diff: 2,
@@ -1162,7 +1162,7 @@
       answer: [0, 2],
       wrong: { 1: "Executive pay is for the remuneration committee.", 3: "Sales orders are management decisions.", 4: "Tax computations are prepared by management or advisers." },
       why: "The audit committee monitors financial reporting and recommends the auditor's appointment, reappointment or removal, among its other oversight duties.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3e-03", o: "a3e", type: "mc", marks: 2, diff: 2,
@@ -1176,7 +1176,7 @@
       answer: 3,
       wrong: { 0: "Evidence is still required for the opinion.", 1: "Fees are agreed with the client, overseen by the committee.", 2: "The auditor cannot be a director of its client." },
       why: "The committee gives the auditor a channel, independent of executives, to raise matters such as disagreements with management, strengthening the auditor's independence.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3e-04", o: "a3e", type: "match", marks: 2, diff: 2,
@@ -1190,7 +1190,7 @@
       cols: ["Benefit", "Limitation"],
       answer: [0, 1, 0, 1],
       why: "Independence and investor confidence are benefits. Limited time and expertise among members are common limitations.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3e-05", o: "a3e", type: "mc", marks: 2, diff: 2,
@@ -1204,7 +1204,7 @@
       answer: 3,
       wrong: { 0: "The committee should judge threats, not simply approve.", 1: "A blanket ban goes beyond what is needed; the committee judges each service against the threats it creates.", 2: "The firm assesses its own threats, but the committee oversees the policy." },
       why: "The committee develops and applies a policy on non-audit services by the auditor, considering threats to independence and objectivity.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3e-06", o: "a3e", type: "mc", marks: 2, diff: 1,
@@ -1218,7 +1218,7 @@
       answer: 0,
       wrong: { 1: "A large shareholding may affect independence.", 2: "Members should be non-executives.", 3: "A role in the audit firm would break independence." },
       why: "Codes require at least one member with recent and relevant financial experience so that the committee can challenge reporting judgements.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3e-07", o: "a3e", type: "mc", marks: 2, diff: 2,
@@ -1227,7 +1227,7 @@
       answer: 2,
       wrong: { 0: "The committee recommends; it does not appoint.", 1: "The finance director has no power to appoint.", 3: "The supervisory body registers auditors, not appointments." },
       why: "The committee recommends; the shareholders appoint the auditor by ordinary resolution.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3e-08", o: "a3e", type: "mr", marks: 2, diff: 3,
@@ -1242,7 +1242,7 @@
       answer: [0, 2],
       wrong: { 1: "They usually improve reporting.", 3: "The auditor still communicates with management.", 4: "The whole board remains responsible." },
       why: "Committees add cost and depend on members' time, expertise and real independence. They do not lift the board's collective responsibility.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3e-09", o: "a3e", type: "mc", marks: 2, diff: 2,
@@ -1251,7 +1251,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct.", 1: "Statement 1 is also correct.", 3: "Both are correct." },
       why: "Audit committees review whistleblowing arrangements and monitor and review the effectiveness of internal audit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3e-10", o: "a3e", type: "mc", marks: 2, diff: 3,
@@ -1279,7 +1279,7 @@
       cols: ["Yes", "No"],
       answer: [0, 0, 1, 0],
       why: "Independence, reporting judgements and internal financial controls are core oversight duties. Product pricing is an executive decision.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3e-12", o: "a3e", type: "mc", marks: 2, diff: 2,
@@ -1293,7 +1293,7 @@
       answer: 2,
       wrong: { 0: "All companies keep accounts.", 1: "There is no ban.", 3: "A committee never replaces shareholders." },
       why: "A committee needs independent NEDs with time and expertise. A small company may have none and the cost may outweigh the benefit where owners run the business.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3e-13", o: "a3e", type: "mc", marks: 2, diff: 2,
@@ -1307,7 +1307,7 @@
       answer: 0,
       wrong: { 1: "Such a NED is an ideal member.", 2: "Independent NEDs from other industries may be members.", 3: "The chair is a member, usually an independent NED." },
       why: "Executives such as the finance director often attend to answer questions, but membership is for independent non-executives.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3e-14", o: "a3e", type: "mr", marks: 2, diff: 2,
@@ -1322,7 +1322,7 @@
       answer: [0, 2],
       wrong: { 1: "The committee cannot alter the auditor's files.", 3: "Materiality is the auditor's judgement.", 4: "Directing the scope would threaten independence." },
       why: "The committee assesses the audit's quality through the auditor's findings, management's responses and the auditor's views on reporting, without interfering in the auditor's judgement.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3e-15", o: "a3e", type: "mc", marks: 2, diff: 3,
@@ -1336,7 +1336,7 @@
       answer: 1,
       wrong: { 0: "Three members is a usual size.", 2: "Meeting frequency is not mentioned.", 3: "Low cost is not a limitation." },
       why: "A committee's value depends on its members being independent and capable. Friends of the chief executive with no finance background may not challenge reporting effectively.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // a3f
     {
@@ -1352,7 +1352,7 @@
       answer: [0, 2],
       wrong: { 1: "Controls cannot guarantee growth.", 3: "An audit is still required.", 4: "Controls reduce, not remove, risk." },
       why: "Internal control aims at reliable reporting, efficient operations, compliance with laws and safeguarding assets, giving reasonable assurance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3f-02", o: "a3f", type: "mc", marks: 2, diff: 2,
@@ -1361,7 +1361,7 @@
       answer: 0,
       wrong: { 1: "The fee is not part of the client's control system.", 2: "The share price is a market measure.", 3: "A tax return is an output, not a component of control." },
       why: "The five components are the control environment, the risk assessment process, the process to monitor controls, the information system and communication, and control activities.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3f-03", o: "a3f", type: "match", marks: 2, diff: 2,
@@ -1375,7 +1375,7 @@
       cols: ["Transfer", "Avoid", "Reduce", "Accept"],
       answer: [0, 1, 2, 3],
       why: "Insurance transfers the impact; leaving the activity avoids the risk; CCTV reduces likelihood; doing nothing on a minor risk accepts it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3f-04", o: "a3f", type: "mc", marks: 2, diff: 1,
@@ -1403,7 +1403,7 @@
       answer: 0,
       wrong: { 1: "Design by management is normal, not a limitation.", 2: "Board review is good practice.", 3: "Documentation supports control." },
       why: "Controls give reasonable assurance only: collusion, human error, management override and cost limits mean they can fail.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3f-06", o: "a3f", type: "mc", marks: 2, diff: 2,
@@ -1412,7 +1412,7 @@
       answer: 0,
       wrong: { 1: "A risk register lists risks; it does not set how much is acceptable.", 2: "Control risk is an audit term for controls failing to catch misstatement.", 3: "Audit risk is the risk of an inappropriate audit opinion." },
       why: "The board sets the risk appetite: how much risk the company will take on. Risk responses are chosen to keep risks within it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3f-07", o: "a3f", type: "mc", marks: 2, diff: 2,
@@ -1421,7 +1421,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: collusion and override can defeat controls.", 2: "Statement 2 is wrong.", 3: "Statement 1 is correct." },
       why: "Cost-benefit is a limit on control design, and even strong controls give only reasonable assurance against fraud.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3f-08", o: "a3f", type: "mr", marks: 2, diff: 2,
@@ -1436,7 +1436,7 @@
       answer: [0, 2],
       wrong: { 1: "Attitude to ethics is part of the control environment.", 3: "A mission statement is not a control activity.", 4: "Setting risk appetite is part of risk management, not a control activity." },
       why: "Control activities are specific procedures such as segregation of duties, authorisation, reconciliations and physical controls.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3f-09", o: "a3f", type: "mc", marks: 2, diff: 3,
@@ -1445,7 +1445,7 @@
       answer: 2,
       wrong: { 0: "The act is deliberate, not a mistake.", 1: "The control exists; cost is not the issue.", 3: "Approval exists for journals; it was bypassed." },
       why: "A senior manager directing staff to bypass approval is management override: controls can fail when those at the top choose to ignore them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3f-10", o: "a3f", type: "match", marks: 2, diff: 2,
@@ -1458,7 +1458,7 @@
       cols: ["Control environment", "Monitoring of controls", "Control activities"],
       answer: [0, 1, 2],
       why: "Leadership's ethics form the control environment; testing controls during the year is monitoring; matching invoices to orders is a control activity.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3f-11", o: "a3f", type: "mc", marks: 2, diff: 2,
@@ -1472,7 +1472,7 @@
       answer: 0,
       wrong: { 1: "Fees should reflect work needed, not reward weakness.", 2: "Designing controls is management's job.", 3: "An audit is still required." },
       why: "Effective controls lower control risk, so the auditor may test and rely on them, reducing substantive procedures. Weak controls need more substantive work.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3f-12", o: "a3f", type: "mc", marks: 2, diff: 1,
@@ -1501,7 +1501,7 @@
       answer: [0, 2],
       wrong: { 1: "The opinion depends on the statements; controls cannot guarantee it.", 3: "The board must keep reviewing risks.", 4: "Controls cannot remove market risk." },
       why: "Good controls reduce losses from error and fraud and produce reliable information for decisions, though they give only reasonable assurance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3f-14", o: "a3f", type: "mc", marks: 2, diff: 3,
@@ -1515,7 +1515,7 @@
       answer: 0,
       wrong: { 1: "No collusion is described.", 2: "No one bypassed the controls.", 3: "The issue is that the transaction is not routine." },
       why: "Controls are usually designed for regular transactions, so unusual, one-off items may not be covered and need extra attention.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3f-15", o: "a3f", type: "mc", marks: 2, diff: 2,
@@ -1524,7 +1524,7 @@
       answer: 2,
       wrong: { 0: "Control activities are specific procedures.", 1: "A risk register lists risks.", 3: "An audit trail is the record linking transactions to the accounts." },
       why: "The tone at the top is a key part of the control environment: staff take their lead from what senior people do.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -1545,7 +1545,7 @@
           answer: [0, 2],
           wrong: { 1: "Board size does not affect a NED's independence.", 3: "Being a lawyer is not the problem; the business relationship is.", 4: "Listing makes independence matter more but does not impair it." },
           why: "Performance-related pay and recent employment affect Marcus's judgement; a material business relationship through her firm affects Priya's.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-a3-01-2", type: "mc", marks: 2, diff: 2,
@@ -1559,7 +1559,7 @@
           answer: 1,
           wrong: { 0: "Founding the company does not remove the risk of unchecked power.", 2: "Marcus is a former executive and not independent; the issue is splitting the roles.", 3: "The auditor cannot take part in governance." },
           why: "Combining chair and chief executive concentrates power. Codes recommend separate people, with a chair independent on appointment.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-a3-01-3", type: "mc", marks: 2, diff: 2,
@@ -1573,7 +1573,7 @@
           answer: 2,
           wrong: { 0: "Executives setting their own pay is the weakness.", 1: "One executive deciding is no better.", 3: "Monthly votes are impractical." },
           why: "Codes recommend a remuneration committee of independent NEDs so no director decides their own pay.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-a3-01-4", type: "mc", marks: 2, diff: 2,
@@ -1587,7 +1587,7 @@
           answer: 3,
           wrong: { 0: "One executive choosing is still not a fair process.", 1: "Limiting candidates does not make the process independent.", 2: "Customers have no role in appointing directors." },
           why: "A nomination committee led by independent NEDs runs a formal, transparent process, so appointments are not in one person's gift.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-a3-01-5", type: "match", marks: 2, diff: 3,
@@ -1601,10 +1601,10 @@
           cols: ["True", "False"],
           answer: [0, 1, 0, 1],
           why: "Under comply or explain, departures are allowed if explained, so shareholders can judge them. The statement is the directors', not the auditor's.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "mtq-a3-02", area: "a", o: ["a3c", "a3e", "a3f"],
@@ -1623,7 +1623,7 @@
           answer: [0, 2],
           wrong: { 1: "Another executive would weaken independence.", 3: "The auditor cannot sit on its client's committee.", 4: "Fewer meetings would weaken oversight." },
           why: "Members should be independent NEDs, at least one with recent and relevant financial experience. Executives may attend by invitation.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-a3-02-2", type: "mc", marks: 2, diff: 2,
@@ -1637,7 +1637,7 @@
           answer: 0,
           wrong: { 1: "A significant deficiency must go in writing to those charged with governance.", 2: "Deficiencies are reported separately, not in the opinion.", 3: "Payroll is usually a large cost, and the risk of fictitious employees is significant." },
           why: "Letting one person add employees and approve payment allows fictitious employees to be paid: a significant deficiency to report in writing under ISA 265.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-a3-02-3", type: "mc", marks: 2, diff: 3,
@@ -1651,7 +1651,7 @@
           answer: 2,
           wrong: { 0: "Oliver is an executive with an interest in the decision.", 1: "The clerk has no authority over this.", 3: "Work that creates threats to independence needs assessment and oversight." },
           why: "Designing a system the auditor will later audit creates a self-review threat. The audit committee applies its non-audit services policy to such requests.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-a3-02-4", type: "mc", marks: 2, diff: 2,
@@ -1665,7 +1665,7 @@
           answer: 1,
           wrong: { 0: "An ISA audit gives no opinion on controls.", 2: "The auditor cannot take on the board's responsibility.", 3: "The responsibility applies to all boards; listing adds reporting expectations." },
           why: "Directors are responsible for internal control and should review its effectiveness at least annually. The auditor considers controls only to plan its audit.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-a3-02-5", type: "match", marks: 2, diff: 2,
@@ -1679,10 +1679,10 @@
           cols: ["Yes", "No"],
           answer: [0, 0, 1, 0],
           why: "Reviewing the need for internal audit, private meetings with the auditor and segregating payroll duties are good practice. Removing controls would raise risk.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   cr: []
