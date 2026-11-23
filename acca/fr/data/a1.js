@@ -206,7 +206,7 @@
         { h: "Retrospective application", t: "A voluntary change is applied as if the new policy had **always** applied: the opening balance of equity of the earliest period presented and the comparatives are restated." },
         { h: "Estimates go forward", t: "A **change in an accounting estimate**, such as a useful life or a depreciation method, is applied **prospectively**: in the current and future periods only." },
         { h: "Errors go back too", t: "A material **prior period error** is corrected retrospectively, by restating the comparatives and opening balances, as if it had never happened." },
-        { h: "Limits", t: "Retrospective application is skipped only when **impracticable**. The first adoption of the revaluation model under IAS 86 or IAS 38 is treated as a revaluation, not under IAS 8." }
+        { h: "Limits", t: "Retrospective application is skipped only when **impracticable**. The first adoption of the revaluation model under IAS 16 or IAS 38 is treated as a revaluation, not under IAS 8." }
       ],
       visual: {
         kind: "compare", title: "IAS 8: back or forward?",
@@ -240,7 +240,7 @@
       },
       traps: [
         { wrong: "A new policy affects only the year of change.", right: "It is applied retrospectively: comparatives and opening equity are restated." },
-        { wrong: "Changing a depreciation method is a change of policy.", right: "IAS 86 treats it as a change in estimate, applied prospectively." },
+        { wrong: "Changing a depreciation method is a change of policy.", right: "IAS 16 treats it as a change in estimate, applied prospectively." },
         { wrong: "Consistency and comparability mean the same.", right: "Consistency is a means; comparability is the goal." },
         { wrong: "Any policy can be changed if it raises profit.", right: "Only if a standard requires it or it gives reliable and more relevant information." }
       ],
@@ -601,7 +601,7 @@
       options: ["Structuring borrowing so the debt is off the statement of financial position", "Recognising revenue before the performance obligation is met", "Depreciating assets over their expected useful lives", "Over-providing in a good year and releasing it in a bad year"],
       answer: 2,
       wrong: { 0: "Off-balance-sheet finance hides debt and is a classic technique.", 1: "Early revenue recognition overstates performance.", 3: "Profit smoothing through provisions misstates each year's results." },
-      why: "Depreciating over expected useful lives is what IAS 86 requires. The other three distort the picture while appearing to follow the rules.",
+      why: "Depreciating over expected useful lives is what IAS 16 requires. The other three distort the picture while appearing to follow the rules.",
       rev: []
     },
     {
@@ -813,11 +813,11 @@
     },
     {
       id: "a1e-04", o: "a1e", type: "match", marks: 2, diff: 2,
-      stem: "Under IAS 8 and IAS 86, is each change a change of accounting policy or a change in accounting estimate?",
+      stem: "Under IAS 8 and IAS 16, is each change a change of accounting policy or a change in accounting estimate?",
       rows: ["Changing the inventory cost formula from FIFO to weighted average", "Revising the useful life of a fleet of vans", "Changing depreciation from straight line to reducing balance", "Moving investment property from the cost model to the fair value model"],
       cols: ["Accounting policy", "Accounting estimate"],
       answer: [0, 1, 1, 0],
-      why: "Cost formulas and the IAS 40 model are policies, so a change is retrospective. IAS 86 treats a change in useful life or in depreciation method as a change in estimate, applied prospectively.",
+      why: "Cost formulas and the IAS 40 model are policies, so a change is retrospective. IAS 16 treats a change in useful life or in depreciation method as a change in estimate, applied prospectively.",
       rev: []
     },
     {
@@ -884,10 +884,10 @@
     {
       id: "a1e-12", o: "a1e", type: "mc", marks: 2, diff: 3,
       stem: "Selby Co adopts the revaluation model for its land for the first time. How does IAS 8 apply to this change?",
-      options: ["It is treated as a revaluation under IAS 86, not restated", "It is a change of estimate, applied prospectively", "It is applied retrospectively and the comparatives restated", "It is a prior period error, corrected retrospectively"],
+      options: ["It is treated as a revaluation under IAS 16, not restated", "It is a change of estimate, applied prospectively", "It is applied retrospectively and the comparatives restated", "It is a prior period error, corrected retrospectively"],
       answer: 0,
-      wrong: { 1: "The revaluation model is a policy choice, not an estimate.", 2: "IAS 8 excludes the first adoption of revaluation; it is dealt with by IAS 86.", 3: "Nothing was wrong with the earlier statements." },
-      why: "IAS 8 says the initial application of a policy to revalue assets under IAS 86 or IAS 38 is a change of policy dealt with as a revaluation under those standards, not retrospectively.",
+      wrong: { 1: "The revaluation model is a policy choice, not an estimate.", 2: "IAS 8 excludes the first adoption of revaluation; it is dealt with by IAS 16.", 3: "Nothing was wrong with the earlier statements." },
+      why: "IAS 8 says the initial application of a policy to revalue assets under IAS 16 or IAS 38 is a change of policy dealt with as a revaluation under those standards, not retrospectively.",
       rev: []
     },
     {

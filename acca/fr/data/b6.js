@@ -178,7 +178,7 @@
       answer: [0, 2],
       wrong: { 1: "Initial direct costs are added to the right-of-use asset, not the liability.", 3: "A payment already made is not owed; it is added to the right-of-use asset.", 4: "Dismantling costs are a provision under IAS 37 added to the right-of-use asset, not part of the lease liability." },
       why: "The lease liability is the present value of payments still to be made: fixed payments less incentives receivable, index-linked payments, expected residual value guarantee payments and a purchase option reasonably certain to be exercised.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b6a-02", o: "b6a", type: "num", marks: 2, diff: 1,
@@ -189,7 +189,7 @@
         "Lease liability = $50,000 x 3.170 = $158,500."
       ],
       why: "The liability is the present value of the payments not yet made, discounted at the rate implicit in the lease.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b6a-03", o: "b6a", type: "mc", marks: 2, diff: 2,
@@ -199,7 +199,7 @@
       answer: 3,
       wrong: { 0: "This leaves out the legal fees, which are initial direct costs added to the asset.", 1: "This adds the incentive received instead of deducting it.", 2: "This leaves out the payment made on the commencement date, which is part of the asset's cost." },
       why: "Right-of-use asset = lease liability $240,000 + payment at commencement $60,000 + initial direct costs $4,000 - incentive received $10,000 = $294,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b6a-04", o: "b6a", type: "num", marks: 2, diff: 2,
@@ -211,7 +211,7 @@
         "Liability at 31 December 20X5 = $231,080 - $60,000 = $171,080."
       ],
       why: "With payments in arrears, interest is charged on the full opening balance and the year's payment then reduces the liability.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b6a-05", o: "b6a", type: "mc", marks: 2, diff: 3,
@@ -220,7 +220,7 @@
       answer: 3,
       wrong: { 0: "This deducts the payment due on 1 January 20X4, which has not yet been made at the year end.", 1: "This leaves out the interest of $9,484 for 20X3.", 2: "This puts the first payment, already made, into the liability and then deducts a payment at the year end, as if payments were in arrears." },
       why: "The first payment was made at commencement, so the liability starts at $135,480. Interest for 20X3 = $135,480 x 7% = $9,484, giving $144,964; the next payment falls on 1 January 20X4.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b6a-06", o: "b6a", type: "mc", marks: 2, diff: 2,
@@ -229,7 +229,7 @@
       answer: 0,
       wrong: { 1: "This uses only the non-cancellable 4 years; an extension the lessee is reasonably certain to exercise is part of the lease term.", 2: "This includes the second option, which Fenner is not reasonably certain to exercise.", 3: "The useful life is used only when ownership passes or a purchase option is reasonably certain." },
       why: "The lease term is 4 + 2 = 6 years, shorter than the useful life, so depreciation = $180,000 / 6 = $30,000 a year.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b6a-07", o: "b6a", type: "match", marks: 2, diff: 2,
@@ -243,7 +243,7 @@
       cols: ["Yes", "No"],
       answer: [0, 0, 1, 1],
       why: "Initial direct costs and the present value of dismantling costs provided for under IAS 37 are part of the asset's cost. Training and maintenance are running costs, expensed as they arise.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b6a-08", o: "b6a", type: "mc", marks: 2, diff: 1,
@@ -252,7 +252,7 @@
       answer: 1,
       wrong: { 0: "The lessee does not know, and IFRS 16 does not use, the lessor's cost of capital.", 2: "A risk-free rate ignores the lessee's own credit risk; IFRS 16 uses the rate the lessee would pay to borrow.", 3: "Return on capital employed is a performance ratio, not a borrowing rate." },
       why: "IFRS 16 uses the rate implicit in the lease and, if that cannot be readily determined, the rate the lessee would pay to borrow over a similar term with similar security.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b6a-09", o: "b6a", type: "mc", marks: 2, diff: 2,
@@ -261,7 +261,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is false: the asset starts from the lease liability, a present value.", 2: "Statement 1 is false: the payments are discounted.", 3: "Statement 2 is true: the effective interest method charges a constant rate on the balance." },
       why: "The asset is based on the liability, which is the present value of the payments. The liability then carries interest at a constant periodic rate on the balance outstanding.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b6a-10", o: "b6a", type: "mr", marks: 2, diff: 2,
@@ -276,7 +276,7 @@
       answer: [0, 1],
       wrong: { 2: "The part of the liability that will be paid off in the next 12 months is current.", 3: "Payments reduce the liability; profit or loss bears depreciation and interest.", 4: "The asset is normally carried at cost less depreciation; there is no rule to remeasure it to fair value each year." },
       why: "The liability is unwound at a constant rate on the balance outstanding, and the asset is depreciated over the shorter of lease term and useful life when ownership does not pass.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b6a-11", o: "b6a", type: "mc", marks: 2, diff: 2,
@@ -285,7 +285,7 @@
       answer: 0,
       wrong: { 1: "This expenses the lease payment; under IFRS 16 the charge is depreciation plus interest.", 2: "This depreciates the asset over its 7-year useful life instead of the 5-year lease term.", 3: "This charges interest on the right-of-use asset ($120,000) instead of on the liability ($115,000)." },
       why: "Asset = $115,000 + $5,000 = $120,000, depreciated over 5 years = $24,000. Interest = $115,000 x 8% = $9,200. Total = $33,200.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b6a-12", o: "b6a", type: "match", marks: 2, diff: 2,
@@ -299,7 +299,7 @@
       cols: ["Financing category", "Operating category", "Not in profit or loss"],
       answer: [0, 1, 2, 0],
       why: "Under IFRS 18, interest on the lease liability and the unwinding of a discounted provision are financing expenses. Depreciation is an operating expense. The capital part of a payment only reduces the liability in the statement of financial position.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b6a-13", o: "b6a", type: "mc", marks: 2, diff: 2,
@@ -313,7 +313,7 @@
       answer: 2,
       wrong: { 0: "Payments linked to an index or rate are included, measured at the index at commencement.", 1: "Fixed payments are the core of the lease liability.", 3: "The amount expected to be payable under a residual value guarantee is included." },
       why: "Variable payments that depend on the lessee's future sales or use are not lease payments: they are expensed when they arise. Only index- or rate-linked variable payments are included.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b6a-14", o: "b6a", type: "mc", marks: 2, diff: 3,
@@ -322,7 +322,7 @@
       answer: 3,
       wrong: { 0: "The next payment includes $12,435 of interest for 20X2, which is not yet a liability at 31 December 20X1.", 1: "This is the non-current part: what will still be owed after the 20X2 payment.", 2: "This is the whole liability, current and non-current together." },
       why: "Liability at 31 December 20X2 = $124,350 x 1.10 - $50,000 = $86,785, the non-current part. Current = $124,350 - $86,785 = $37,565.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b6a-15", o: "b6a", type: "mc", marks: 2, diff: 2,
@@ -331,7 +331,7 @@
       answer: 0,
       wrong: { 1: "Only the amount Kirkby expects to pay under the guarantee is included, not the whole guaranteed value.", 2: "This is the value Kirkby expects the lessor to recover by selling the lorry, not an amount Kirkby pays.", 3: "IFRS 16 includes the amount expected to be payable from the start; it does not wait for the end of the lease." },
       why: "Lease payments include amounts the lessee expects to pay under a residual value guarantee: the $30,000 guaranteed less the $22,000 expected value = $8,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b6b-01", o: "b6b", type: "mc", marks: 2, diff: 1,
@@ -345,7 +345,7 @@
       answer: 1,
       wrong: { 0: "The test is applied at the commencement date, not to the time left at the reporting date.", 2: "A lease with a purchase option is never short-term, whatever its length.", 3: "A cancellation right does not by itself make the lease term 12 months or less." },
       why: "A short-term lease has a lease term of 12 months or less at the commencement date and contains no purchase option.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b6b-02", o: "b6b", type: "mr", marks: 2, diff: 1,
@@ -354,7 +354,7 @@
       answer: [0, 3],
       wrong: { 1: "A vehicle is not low value when new; IFRS 16 rules cars and vans out.", 2: "A floor of a building is a high-value asset.", 4: "A forklift truck costs far more than a typical low-value asset when new." },
       why: "Low value is judged on the asset's value when new: small items such as laptops, tablets, phones and small office furniture qualify; vehicles and property do not.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b6b-03", o: "b6b", type: "num", marks: 2, diff: 2,
@@ -366,7 +366,7 @@
         "October to December = 3 x $3,600 = $10,800 (accrued, as nothing has been paid)."
       ],
       why: "Under the exemption the total payments are expensed on a straight-line basis over the lease term, rent-free months included.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b6b-04", o: "b6b", type: "mc", marks: 2, diff: 2,
@@ -375,7 +375,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also true: low-value leases are chosen one at a time.", 1: "Statement 1 is also true: short-term leases are chosen by class of asset.", 3: "Both statements describe how IFRS 16 sets the two choices." },
       why: "IFRS 16 makes the short-term election by class of underlying asset and the low-value election on a lease-by-lease basis.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b6b-05", o: "b6b", type: "mc", marks: 2, diff: 2,
@@ -389,7 +389,7 @@
       answer: 2,
       wrong: { 0: "A lease with a purchase option cannot be short-term, however short it is.", 1: "The exemption is not available at all when there is a purchase option.", 3: "IFRS 16 has no operating lease model for lessees." },
       why: "The purchase option rules out the short-term exemption, and a machine is not a low-value asset, so the full model applies.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b6b-06", o: "b6b", type: "match", marks: 2, diff: 2,
@@ -403,7 +403,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 1, 0],
       why: "The test is made at commencement: 12 months or less and no purchase option. The van lease was 2 years at commencement; the machine lease has a purchase option.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b6b-07", o: "b6b", type: "mc", marks: 2, diff: 2,
@@ -417,7 +417,7 @@
       answer: 0,
       wrong: { 1: "An old asset of a type that is costly when new, such as a used car, does not qualify.", 2: "The test is absolute: it does not depend on the lessee's size or materiality.", 3: "IFRS 16 looks at the underlying asset, not the total paid under the lease." },
       why: "The low-value test looks at the underlying asset as if it were new, regardless of its age and of the lessee's size.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b6b-08", o: "b6b", type: "mc", marks: 2, diff: 2,
@@ -431,7 +431,7 @@
       answer: 3,
       wrong: { 0: "True: the exemption keeps the lease off the statement of financial position.", 1: "True: straight-line is the normal basis, unless another systematic basis better shows the benefit.", 2: "True: spreading the total evenly gives an accrual or prepayment when cash is paid unevenly." },
       why: "Under the exemptions neither a right-of-use asset nor a lease liability is recognised; only accruals or prepayments arise.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b6b-09", o: "b6b", type: "mc", marks: 2, diff: 3,
@@ -440,7 +440,7 @@
       answer: 0,
       wrong: { 1: "Quarry has paid more than the expense so far, so the difference is an asset, not an accrual.", 2: "This treats the $9,000 paid as wholly relating to later months; $6,000 is the expense for November and December.", 3: "Under the exemption no lease liability is recognised; the later payment is not yet owed." },
       why: "Expense = $27,000 / 9 x 2 months = $6,000. Paid $9,000, so $3,000 is a prepayment.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b6b-10", o: "b6b", type: "mc", marks: 2, diff: 2,
@@ -449,7 +449,7 @@
       answer: 3,
       wrong: { 0: "This is the cash paid on 1 July, half of which covers the first half of 20X6.", 1: "This is six months' cost of one tablet, not four.", 2: "This is the total paid over the 3 years, which is spread over the lease term." },
       why: "Annual cost = 4 x $1,200 = $4,800; six months of 20X5 = $2,400. The other $2,400 paid is a prepayment.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b6b-11", o: "b6b", type: "mc", marks: 2, diff: 1,
@@ -463,7 +463,7 @@
       answer: 1,
       wrong: { 0: "They are leases; IFRS 16 simply allows simpler accounting for them.", 2: "The exemptions are for lessees and do not depend on what lessors do.", 3: "The payments are still an expense in profit or loss." },
       why: "The exemptions are a cost-benefit relief: the information from capitalising tiny or short leases would not justify the effort.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b6b-12", o: "b6b", type: "mr", marks: 2, diff: 1,
@@ -478,7 +478,7 @@
       answer: [0, 1],
       wrong: { 2: "No lease liability is recognised, so there is no interest on it.", 3: "No asset is recognised, so nothing is depreciated.", 4: "The exemption means no lease liability is recognised." },
       why: "Under the exemption the lease stays off the statement of financial position and the payments are an expense spread over the lease term.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b6b-13", o: "b6b", type: "mc", marks: 2, diff: 2,
@@ -492,7 +492,7 @@
       answer: 2,
       wrong: { 0: "Low value is judged on the asset, not on materiality to the lessee; a car does not qualify.", 1: "Short-term means 12 months or less, not 5 years.", 3: "Any lessee may use the exemptions; size is not a condition." },
       why: "The lease is 3 years, so not short-term, and a car is not of low value when new, so Harrow must use the full model.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b6b-14", o: "b6b", type: "match", marks: 2, diff: 2,
@@ -506,7 +506,7 @@
       cols: ["Right-of-use asset and lease liability", "Expense in profit or loss only"],
       answer: [0, 1, 1, 0],
       why: "The scaffolding lease is short-term and office chairs are low-value assets, so both are expensed. The factory and the car qualify for neither exemption.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b6b-15", o: "b6b", type: "mc", marks: 2, diff: 1,
@@ -515,7 +515,7 @@
       answer: 2,
       wrong: { 0: "Expensing as cash is paid ignores the accruals basis.", 1: "Reducing balance is a depreciation method, not the default for lease expenses.", 3: "Sum of the digits allocates interest; it is not the IFRS 16 basis for exempt leases." },
       why: "IFRS 16 requires exempt lease payments to be expensed on a straight-line basis, or another systematic basis if it is more representative.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b6c-01", o: "b6c", type: "mc", marks: 2, diff: 1,
@@ -524,7 +524,7 @@
       answer: 0,
       wrong: { 1: "IAS 16 covers the asset itself, not whether control has passed in a sale.", 2: "IFRS 9 deals with the proceeds only if the transfer is not a sale.", 3: "IAS 37 deals with provisions, not the sale of assets." },
       why: "IFRS 16 sends the seller-lessee to the IFRS 15 rules on when a performance obligation is satisfied: whether control of the asset has passed to the buyer.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b6c-02", o: "b6c", type: "num", marks: 2, diff: 2,
@@ -536,7 +536,7 @@
         "Gain recognised = $1,200,000 x 60% = $720,000, that is $720k."
       ],
       why: "In a sale and leaseback at fair value, the seller-lessee recognises only the gain on the rights transferred to the buyer-lessor.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b6c-03", o: "b6c", type: "mc", marks: 2, diff: 2,
@@ -545,7 +545,7 @@
       answer: 0,
       wrong: { 1: "This is the lease liability; the asset is a share of the old carrying amount.", 2: "This is the share of the carrying amount that relates to the rights sold, not those kept.", 3: "The building is derecognised; only the share relating to the right of use is kept." },
       why: "Right-of-use asset = carrying amount x present value of payments / fair value = $1,000,000 x 400,000 / 1,600,000 = $250,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b6c-04", o: "b6c", type: "mc", marks: 2, diff: 2,
@@ -555,7 +555,7 @@
       answer: 3,
       wrong: { 0: "This is the whole gain; the part relating to the right kept is not recognised.", 1: "This is fair value less the lease liability, not a gain.", 2: "This is the gain on the rights kept (40%), the part that is held back." },
       why: "Total gain = $2,400,000 - $1,500,000 = $900,000. Rights transferred = (2,400 - 960) / 2,400 = 60%. Gain recognised = $900,000 x 60% = $540,000.",
-      rev: []
+      rev: ["fact"]
     },
     {
       id: "b6c-05", o: "b6c", type: "mc", marks: 2, diff: 2,
@@ -569,7 +569,7 @@
       answer: 1,
       wrong: { 0: "A repurchase right means control has not passed, so there is no sale and no gain.", 2: "Without a sale there is nothing to derecognise and no separate leaseback.", 3: "The cash must be repaid in substance, so it is a liability under IFRS 9, not income." },
       why: "The repurchase right stops control passing, so under IFRS 15 there is no sale: Eldon keeps the factory and treats the proceeds as a financial liability, a secured loan.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b6c-06", o: "b6c", type: "match", marks: 2, diff: 2,
@@ -578,7 +578,7 @@
       cols: ["Debit", "Credit"],
       answer: [0, 0, 1, 1],
       why: "Debit cash received and the right-of-use asset; credit the asset sold at its carrying amount, the lease liability and the gain on the rights transferred.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b6c-07", o: "b6c", type: "mc", marks: 2, diff: 2,
@@ -587,7 +587,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is false: only the gain on the rights transferred is recognised.", 2: "Statement 1 is false: part of the gain is held back in the right-of-use asset.", 3: "Statement 2 is true: this is how IFRS 16 measures the asset." },
       why: "IFRS 16 measures the right-of-use asset at the proportion of the previous carrying amount relating to the right kept, and recognises only the gain on the rights transferred.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b6c-08", o: "b6c", type: "mr", marks: 2, diff: 2,
@@ -602,7 +602,7 @@
       answer: [0, 1],
       wrong: { 2: "With no sale, there is no separate leaseback, so no right-of-use asset arises.", 3: "No sale means no gain.", 4: "Control has not passed, so the asset is not removed." },
       why: "If the transfer is not a sale, the asset stays in the seller's books and the proceeds are a financial liability under IFRS 9.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b6c-09", o: "b6c", type: "num", marks: 2, diff: 3,
@@ -614,7 +614,7 @@
         "Depreciation = $1,440,000 / 10 = $144,000, that is $144k."
       ],
       why: "The right-of-use asset is the retained share of the old carrying amount, then depreciated like any right-of-use asset over the shorter of lease term and useful life.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b6c-10", o: "b6c", type: "mc", marks: 2, diff: 1,
@@ -628,7 +628,7 @@
       answer: 0,
       wrong: { 1: "The fair value is the cash received for the asset, not the obligation under the leaseback.", 2: "The carrying amount is what is derecognised, not the liability.", 3: "The liability is discounted, as for any lease." },
       why: "The leaseback is accounted for as a lease: the liability is the present value of the lease payments.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b6c-11", o: "b6c", type: "mc", marks: 2, diff: 2,
@@ -637,7 +637,7 @@
       answer: 3,
       wrong: { 0: "This leaves out the interest of $120,000.", 1: "This deducts the payment before charging interest, as if it were paid in advance.", 2: "This leaves out the payment made on 31 December." },
       why: "Liability = $2,000,000 + interest $120,000 - payment $250,000 = $1,870,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b6c-12", o: "b6c", type: "mc", marks: 2, diff: 2,
@@ -651,7 +651,7 @@
       answer: 2,
       wrong: { 0: "True: a repurchase right usually keeps control with the seller.", 1: "True: the seller removes the asset and records a right-of-use asset for the part it keeps.", 3: "True: the gain on the rights kept is held back in the right-of-use asset." },
       why: "If the transfer is not a sale, the seller keeps the original asset and records a financial liability; no right-of-use asset arises.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b6c-13", o: "b6c", type: "match", marks: 2, diff: 3,
@@ -665,7 +665,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 0],
       why: "Liability = $4m. Right-of-use asset = $9m x 4/12 = $3m. Gain = ($12m - $9m) x 8/12 = $2m, not $3m. The hotel's $9m carrying amount is removed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b6c-14", o: "b6c", type: "mc", marks: 2, diff: 2,
@@ -679,7 +679,7 @@
       answer: 2,
       wrong: { 0: "There is no sale, so no gain arises.", 1: "Only a sale gives rise to a gain on the rights transferred.", 3: "The proceeds are a liability; finance costs, not income, arise on it later." },
       why: "Without a sale nothing is derecognised: Ingham records cash and a financial liability, so there is no effect on profit on the day. Interest is charged on the liability afterwards.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b6c-15", o: "b6c", type: "mc", marks: 2, diff: 2,
@@ -693,7 +693,7 @@
       answer: 1,
       wrong: { 0: "The lease payments are a liability; they do not explain why part of the gain is held back.", 2: "The rule applies even when the sale is at fair value.", 3: "What the buyer does later does not affect the seller's gain." },
       why: "The seller-lessee keeps the use of the asset for the lease term, so it has sold only part of the asset: only the gain on that part is earned.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [
@@ -708,7 +708,7 @@
           answer: 1,
           wrong: { 0: "This is the lease liability only; the legal fees are added to the asset.", 2: "This is the total of the payments, undiscounted, which IFRS 16 does not use.", 3: "This deducts the legal fees instead of adding them." },
           why: "Lease liability = $30,000 x 3.993 = $119,790. Asset = $119,790 + legal fees $2,210 = $122,000.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-b6-01-2", type: "num", marks: 2, diff: 2,
@@ -720,7 +720,7 @@
             "Finance cost = $119,790 x 8% = $9,583.20, that is $9,583."
           ],
           why: "Interest is the rate implicit in the lease applied to the liability outstanding; the legal fees are not part of the liability.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-b6-01-3", type: "mc", marks: 2, diff: 3,
@@ -729,7 +729,7 @@
           answer: 2,
           wrong: { 0: "This adds the interest for 20X8 but does not deduct the payment due on 31 December 20X8.", 1: "This deducts the whole of the next payment, including interest for 20X8 that is not yet owed.", 3: "This is the current part of the liability." },
           why: "A year later the liability = $99,373 x 1.08 - $30,000 = $77,323: what is still owed after the next payment is non-current. The current part is $99,373 - $77,323 = $22,050.",
-          rev: []
+          rev: ["fact"]
         },
         {
           id: "mtq-b6-01-4", type: "match", marks: 2, diff: 2,
@@ -743,7 +743,7 @@
           cols: ["Yes", "No"],
           answer: [0, 0, 1, 1],
           why: "The crane lease is short-term and tablets are low-value assets. A van is never low value and its lease is over 12 months; a purchase option rules out the short-term exemption for the forklift.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-b6-01-5", type: "mc", marks: 2, diff: 2,
@@ -752,10 +752,10 @@
           answer: 3,
           wrong: { 0: "This is the whole gain; the part relating to the right of use kept is not recognised.", 1: "This is the gain on the rights kept (30%), which is held back.", 2: "This is the right-of-use asset ($1,800,000 x 900/3,000), not the gain." },
           why: "Total gain = $3,000,000 - $1,800,000 = $1,200,000. Rights transferred = (3,000 - 900) / 3,000 = 70%. Gain recognised = $840,000.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["fact"]
     }
   ],
   cr: []

@@ -165,7 +165,7 @@
         "Income tax expense for 20X5 = $120,000 + $6,000 = $126,000."
       ],
       why: "The under-provision for the earlier year is a change in estimate, added to the current year's estimate in profit or loss.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b8a-02", o: "b8a", type: "mc", marks: 2, diff: 2,
@@ -174,7 +174,7 @@
       answer: 2,
       wrong: { 0: "This deducts the over-provision from the liability; it reduces the tax charge, not the amount owed for 20X7.", 1: "This adds the $12,000 over-provision instead of leaving it out of the liability.", 3: "This adds last year's settled amount, which has already been paid." },
       why: "The 20X6 tax has been settled, so the only liability is the estimate for 20X7: $210,000. The $12,000 over-provision reduces the 20X7 tax charge.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b8a-03", o: "b8a", type: "mc", marks: 2, diff: 2,
@@ -183,7 +183,7 @@
       answer: 1,
       wrong: { 0: "This adds the credit balance; a credit is an over-provision, which reduces the charge.", 2: "This ignores last year's over-provision.", 3: "This is the over-provision only." },
       why: "A credit balance means last year's provision exceeded the tax paid: an over-provision. Expense = $64,000 - $5,000 = $59,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b8a-04", o: "b8a", type: "match", marks: 2, diff: 2,
@@ -197,7 +197,7 @@
       cols: ["Increases the tax charge in profit or loss", "Reduces the tax charge in profit or loss", "Charged in other comprehensive income"],
       answer: [0, 0, 1, 2],
       why: "The year's estimate and an under-provision increase the tax expense; an over-provision reduces it. Tax follows the item it relates to, so tax on an OCI gain goes to OCI.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b8a-05", o: "b8a", type: "mc", marks: 2, diff: 1,
@@ -211,7 +211,7 @@
       answer: 0,
       wrong: { 1: "An over-provision leaves a credit balance: less was paid than provided.", 2: "The tax has been settled; the balance is not an amount still owed.", 3: "The balance relates to last year's tax, not this year's." },
       why: "Paying more than the liability provided leaves a debit balance: an under-provision, which is added to this year's tax charge.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b8a-06", o: "b8a", type: "mc", marks: 2, diff: 2,
@@ -220,7 +220,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is false: an under-provision is a change in estimate, taken to this year's profit or loss.", 2: "Statement 1 is false: earlier years are not restated for a change in estimate.", 3: "Statement 2 is true: last year's tax has been settled." },
       why: "An under- or over-provision is a change in an accounting estimate, recognised in the current year. The liability is the tax owed for the current year.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b8a-07", o: "b8a", type: "num", marks: 2, diff: 2,
@@ -231,7 +231,7 @@
         "Tax paid = $70,000 + $95,000 - $82,000 = $83,000."
       ],
       why: "The tax account starts with the opening liability, adds the charge for the year (under-provision included) and is left with the closing liability; the rest was paid.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b8a-08", o: "b8a", type: "mc", marks: 2, diff: 1,
@@ -240,7 +240,7 @@
       answer: 1,
       wrong: { 0: "The estimate is the liability provided; the difference is with the amount later agreed.", 2: "Deferred tax is a separate balance and does not create an under-provision.", 3: "Tax in OCI is about where tax is shown, not about settling an estimate." },
       why: "The liability is an estimate; when the tax authority agrees a higher figure, the excess is an under-provision.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b8a-09", o: "b8a", type: "mc", marks: 2, diff: 1,
@@ -254,7 +254,7 @@
       answer: 3,
       wrong: { 0: "Discounting relates to deferred tax and does not create differences on current tax.", 1: "A rate change may cause a difference, but the reason is that the year-end figure is an estimate.", 2: "Instalments reduce the liability; they do not cause it to be wrong." },
       why: "The tax for a year is agreed with the tax authority after the year end, so the amount provided is an estimate that usually differs from the final figure.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b8a-10", o: "b8a", type: "mr", marks: 2, diff: 2,
@@ -269,7 +269,7 @@
       answer: [0, 1],
       wrong: { 2: "Last year's tax is settled; the under-provision changes the charge, not the liability.", 3: "Current tax is in profit or loss unless it relates to an item in OCI or equity.", 4: "Taxable profit differs from accounting profit, so the charge is not simply profit times the rate." },
       why: "An over-provision is a credit to this year's tax charge, and unpaid tax for the current year is a liability under IAS 12.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b8a-11", o: "b8a", type: "mc", marks: 2, diff: 2,
@@ -278,7 +278,7 @@
       answer: 3,
       wrong: { 0: "This ignores the $120,000 already paid for this year.", 1: "This adds the instalments to the estimate instead of deducting them.", 2: "This is the amount paid, not the amount still owed." },
       why: "The liability is the tax for the year still unpaid: $180,000 - $120,000 = $60,000. The tax charge is the full $180,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b8a-12", o: "b8a", type: "mc", marks: 2, diff: 2,
@@ -292,7 +292,7 @@
       answer: 3,
       wrong: { 0: "True: more was paid than was provided.", 1: "True: IFRS 18 places income tax expense in the income taxes category, after the financing category.", 2: "True: tax follows the item it relates to." },
       why: "An over-provision means too much was charged last year, so it is deducted from, not added to, this year's tax charge.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b8a-13", o: "b8a", type: "mc", marks: 2, diff: 1,
@@ -306,7 +306,7 @@
       answer: 0,
       wrong: { 1: "Current tax is normally paid within a year, so it is current.", 2: "Tax owed is a liability, not part of equity.", 3: "Tax is not netted against assets." },
       why: "Tax on the year's profit is normally payable within twelve months, so the liability is shown in current liabilities.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b8a-14", o: "b8a", type: "match", marks: 2, diff: 2,
@@ -320,7 +320,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "Under- and over-provisions adjust the current year's charge as changes in estimate. Earlier years are not restated, and last year's tax, already paid, is not in the liability.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b8a-15", o: "b8a", type: "mc", marks: 2, diff: 2,
@@ -334,7 +334,7 @@
       answer: 3,
       wrong: { 0: "This deducts the debit balance; a debit is an under-provision, added to the charge.", 1: "The under-provision changes the charge only; the liability is this year's estimate.", 2: "This puts the under-provision in the liability instead of the charge." },
       why: "The $3,000 debit is an under-provision: expense = $47,000 + $3,000 = $50,000. Liability = this year's estimate, $47,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b8b-01", o: "b8b", type: "mc", marks: 2, diff: 1,
@@ -348,7 +348,7 @@
       answer: 2,
       wrong: { 0: "Profit differences include permanent differences; IAS 12 measures temporary differences on the balance sheet.", 1: "Charged less paid gives the change in the current tax liability.", 3: "That would be a year-on-year change in the current tax charge." },
       why: "IAS 12 works from the statement of financial position: a temporary difference is the gap between an item's carrying amount and its tax base.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b8b-02", o: "b8b", type: "mc", marks: 2, diff: 2,
@@ -362,7 +362,7 @@
       answer: 1,
       wrong: { 0: "The carrying amount is the accounting figure compared with the tax base.", 2: "Fair value is not a tax measure.", 3: "Tax payable on a sale depends on the tax base but is not the tax base." },
       why: "An asset's tax base is the amount deductible for tax against the taxable benefits it brings when recovered, such as cost less tax allowances already claimed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b8b-03", o: "b8b", type: "num", marks: 2, diff: 2,
@@ -373,7 +373,7 @@
         "Temporary difference = $70,000 - $36,000 = $34,000 (taxable)."
       ],
       why: "The tax base of the machine is its cost less the allowances already claimed; the temporary difference is the carrying amount less that tax base.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b8b-04", o: "b8b", type: "match", marks: 2, diff: 2,
@@ -387,7 +387,7 @@
       cols: ["Taxable temporary", "Deductible temporary", "Permanent"],
       answer: [0, 1, 2, 0],
       why: "Accelerated allowances and an untaxed revaluation put the asset above its tax base: taxable. The provision has a nil tax base: deductible. A fine never reverses: permanent.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b8b-05", o: "b8b", type: "mc", marks: 2, diff: 1,
@@ -396,7 +396,7 @@
       answer: 0,
       wrong: { 1: "A deferred tax asset comes from a deductible temporary difference.", 2: "Current tax is the tax on this year's taxable profit.", 3: "Temporary differences reverse, so deferred tax is recognised on them." },
       why: "A taxable temporary difference means more tax will be payable when it reverses, so a deferred tax liability is recognised now.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b8b-06", o: "b8b", type: "mr", marks: 2, diff: 2,
@@ -411,7 +411,7 @@
       answer: [0, 3],
       wrong: { 1: "The receivable has a nil tax base and a positive carrying amount: a taxable difference.", 2: "Accelerated allowances make the asset's carrying amount exceed its tax base: taxable.", 4: "Costs that are never deductible are a permanent difference." },
       why: "A liability deductible only when paid has a nil tax base, so its carrying amount gives a deductible temporary difference that reduces tax later.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b8b-07", o: "b8b", type: "mc", marks: 2, diff: 2,
@@ -420,7 +420,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is false: permanent differences never reverse, so no deferred tax arises.", 2: "Statement 1 is false: only temporary differences give deferred tax.", 3: "Statement 2 is true: reversal is what makes a difference temporary." },
       why: "Deferred tax is recognised because temporary differences reverse and change future tax. Permanent differences never reverse.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b8b-08", o: "b8b", type: "mc", marks: 2, diff: 2,
@@ -434,7 +434,7 @@
       answer: 3,
       wrong: { 0: "The receivable will be taxed later, increasing future tax: the difference is taxable.", 1: "The interest is taxable later, but the timing creates a temporary difference now.", 2: "The difference reverses when the cash is received, so it is not permanent." },
       why: "The receivable's tax base is nil and its carrying amount $5,000: a taxable temporary difference, as the interest will be taxed when received.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b8b-09", o: "b8b", type: "mc", marks: 2, diff: 2,
@@ -443,7 +443,7 @@
       answer: 1,
       wrong: { 0: "The whole provision will be deductible later, so it is deducted in finding the tax base.", 2: "The tax rate is applied to the difference, not to find the tax base.", 3: "Payments in the year have already been deducted; the tax base is of the year-end liability." },
       why: "A liability's tax base is its carrying amount less amounts deductible in future: $40,000 - $40,000 = $0, giving a deductible temporary difference of $40,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b8b-10", o: "b8b", type: "mc", marks: 2, diff: 2,
@@ -457,7 +457,7 @@
       answer: 0,
       wrong: { 1: "Taxable profit can be higher or lower than accounting profit.", 2: "Deferred tax is part of the income tax expense.", 3: "A company's own rate would still be applied to its profit; the gap comes from what is taxed and when." },
       why: "Some items are never taxable or deductible (permanent differences) and others are taxed in different periods (temporary differences), so taxable profit differs from accounting profit.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b8b-11", o: "b8b", type: "mc", marks: 2, diff: 1,
@@ -466,7 +466,7 @@
       answer: 1,
       wrong: { 0: "Permanent differences never reverse, so they give no deferred tax.", 2: "Permanent differences are left out.", 3: "Materiality affects any figure; IAS 12 recognises deferred tax on temporary differences." },
       why: "IAS 12 recognises deferred tax on temporary differences between carrying amounts and tax bases, because they reverse and change future tax.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b8b-12", o: "b8b", type: "mc", marks: 2, diff: 2,
@@ -480,7 +480,7 @@
       answer: 2,
       wrong: { 0: "Accelerated allowances make the carrying amount exceed the tax base.", 1: "The provision's tax base is nil, so a deductible temporary difference arises.", 3: "The revaluation raises the carrying amount above the tax base." },
       why: "An expense that is never deductible is a permanent difference: it changes this year's taxable profit but never reverses.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b8b-13", o: "b8b", type: "match", marks: 2, diff: 2,
@@ -494,7 +494,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Assets above their tax base and accelerated allowances give taxable differences and liabilities. Liabilities deductible when paid give deductible differences. Permanent differences never reverse.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b8b-14", o: "b8b", type: "mc", marks: 2, diff: 2,
@@ -508,7 +508,7 @@
       answer: 2,
       wrong: { 0: "The expected selling price is not what creates the difference.", 1: "Although depreciation is replaced by allowances, the point is the timing of the deductions.", 3: "Allowances are not repaid; they are used up sooner." },
       why: "Large early allowances reduce taxable profit now; later the allowances left are smaller than depreciation, so taxable profit is higher. The tax deferred is a liability.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b8b-15", o: "b8b", type: "mc", marks: 2, diff: 2,
@@ -522,7 +522,7 @@
       answer: 0,
       wrong: { 1: "The carrying amount rises above the tax base, so more tax is due later: taxable.", 2: "The gain will be taxed on sale, so it reverses and is not permanent.", 3: "IAS 12 recognises the difference now, even though tax is paid only on sale." },
       why: "The revaluation raises the carrying amount above an unchanged tax base, creating a taxable temporary difference of $200,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b8c-01", o: "b8c", type: "num", marks: 2, diff: 1,
@@ -533,7 +533,7 @@
         "Deferred tax liability = $160,000 x 25% = $40,000."
       ],
       why: "Deferred tax is the temporary difference times the tax rate expected to apply when it reverses.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b8c-02", o: "b8c", type: "mc", marks: 2, diff: 2,
@@ -542,7 +542,7 @@
       answer: 1,
       wrong: { 0: "This is the closing liability, not the movement in the year.", 2: "This is the opening liability.", 3: "This adds the opening and closing balances." },
       why: "Closing liability = $180,000 x 20% = $36,000. Charge = $36,000 - $32,000 = $4,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b8c-03", o: "b8c", type: "mc", marks: 2, diff: 3,
@@ -551,7 +551,7 @@
       answer: 3,
       wrong: { 0: "This charges the whole increase to profit or loss, including the part on the revaluation.", 1: "This is the deferred tax on the revaluation, which goes to OCI.", 2: "This is the closing liability, not the movement." },
       why: "Closing liability = $400,000 x 25% = $100,000; increase $50,000. Revaluation part = $120,000 x 25% = $30,000 to OCI. Profit or loss = $20,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b8c-04", o: "b8c", type: "num", marks: 2, diff: 2,
@@ -563,7 +563,7 @@
         "Income tax expense = $94,000 + $6,000 = $100,000."
       ],
       why: "The tax expense is current tax (with any under- or over-provision) plus the movement in deferred tax charged to profit or loss.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b8c-05", o: "b8c", type: "mc", marks: 2, diff: 2,
@@ -577,7 +577,7 @@
       answer: 2,
       wrong: { 0: "Deferred tax is remeasured at the current enacted rates; the historic rate is not kept.", 1: "Expected rates not yet enacted or substantively enacted are not used.", 3: "IAS 12 uses rates for the future, not an average of the past." },
       why: "IAS 12 measures deferred tax at the rates expected to apply when the asset is recovered or the liability settled, based on rates enacted or substantively enacted by the reporting date.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b8c-06", o: "b8c", type: "mc", marks: 2, diff: 1,
@@ -586,7 +586,7 @@
       answer: 3,
       wrong: { 0: "IAS 12 forbids discounting deferred tax.", 1: "Deferred tax is remeasured for rate changes, but it is not revalued to fair value.", 2: "Deferred tax is not amortised; the balance follows the temporary differences." },
       why: "IAS 12 prohibits discounting deferred tax, because the timing of each reversal would be impractical to schedule reliably.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b8c-07", o: "b8c", type: "match", marks: 2, diff: 2,
@@ -595,7 +595,7 @@
       cols: ["Debit", "Credit", "No entry"],
       answer: [0, 1, 2, 2],
       why: "Accelerated allowances relate to items in profit or loss: Dr income tax expense, Cr deferred tax liability. Current tax and the revaluation surplus are not affected.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b8c-08", o: "b8c", type: "mr", marks: 2, diff: 2,
@@ -610,7 +610,7 @@
       answer: [0, 1],
       wrong: { 2: "Recognition depends on probable future taxable profits.", 3: "Deferred tax is shown as non-current.", 4: "Offset needs a legally enforceable right and the same tax authority." },
       why: "A deferred tax asset arises from deductible differences and unused losses or credits, and is recognised only to the extent future taxable profit is probable.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b8c-09", o: "b8c", type: "mc", marks: 2, diff: 3,
@@ -619,7 +619,7 @@
       answer: 1,
       wrong: { 0: "The liability falls, so the entry is a credit to the tax expense, not a charge.", 2: "The liability must be remeasured at the new enacted rate.", 3: "This is the new liability, not the movement." },
       why: "Opening liability = $200,000 x 30% = $60,000; closing = $200,000 x 25% = $50,000. The $10,000 fall is a credit in profit or loss.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b8c-10", o: "b8c", type: "num", marks: 2, diff: 3,
@@ -631,7 +631,7 @@
         "Net liability = $37,500 - $10,000 = $27,500."
       ],
       why: "Taxable differences give a liability and deductible ones an asset; with a legal right of set-off against the same tax authority they are shown net.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b8c-11", o: "b8c", type: "mc", marks: 2, diff: 2,
@@ -640,7 +640,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is false: deferred tax is never discounted.", 2: "Statement 2 is false: IAS 12 forbids discounting.", 3: "Statement 1 is true: tax follows the item into OCI." },
       why: "Tax is recognised where the item it relates to is recognised, so deferred tax on a revaluation goes to OCI. IAS 12 does not allow deferred tax to be discounted.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b8c-12", o: "b8c", type: "mc", marks: 2, diff: 2,
@@ -654,7 +654,7 @@
       answer: 3,
       wrong: { 0: "True: only the change in the balance is recognised.", 1: "True: deferred tax is never classified as current.", 2: "True: the balance is measured on the temporary differences at the year end." },
       why: "Only the movement in the deferred tax balance is recognised each year; charging the whole balance would count earlier years again.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b8c-13", o: "b8c", type: "mc", marks: 2, diff: 2,
@@ -668,7 +668,7 @@
       answer: 1,
       wrong: { 0: "A fall in the liability is a credit, which reduces the expense.", 2: "Only the movement of $7,000 is recognised, not the closing balance.", 3: "Movements in deferred tax are part of the income tax expense." },
       why: "The liability falls by $7,000: Dr deferred tax liability, Cr income tax expense, which reduces the tax charge.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b8c-14", o: "b8c", type: "mc", marks: 2, diff: 3,
@@ -678,7 +678,7 @@
       answer: 2,
       wrong: { 0: "This is the closing liability, not the movement.", 1: "This takes 25% of the rise in carrying amount and ignores the rise in tax base.", 3: "This takes 25% of the rise in tax base only." },
       why: "Opening liability = ($800,000 - $560,000) x 25% = $60,000. Closing = ($900,000 - $580,000) x 25% = $80,000. Charge = $20,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b8c-15", o: "b8c", type: "mc", marks: 2, diff: 1,
@@ -692,7 +692,7 @@
       answer: 0,
       wrong: { 1: "Deferred tax may not be classified as current.", 2: "Deferred tax is a liability, not a reserve.", 3: "Deferred tax is shown separately, not netted against assets." },
       why: "Where assets and liabilities are split into current and non-current, deferred tax balances are never classified as current.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [
@@ -707,7 +707,7 @@
           answer: 1,
           wrong: { 0: "This adds last year's under-provision, which changes the charge, not the amount owed.", 2: "This deducts the under-provision from this year's estimate.", 3: "This adds the closing deferred tax liability, which is shown separately as non-current." },
           why: "The 20X5 tax has been paid, so the only current tax owed is the 20X6 estimate of $56,000.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-b8-01-2", type: "num", marks: 2, diff: 2,
@@ -719,7 +719,7 @@
             "Income tax expense = $56,000 + $4,000 + $8,000 = $68,000."
           ],
           why: "The expense is this year's estimate, plus last year's under-provision, plus the deferred tax movement that relates to items in profit or loss.",
-          rev: []
+          rev: ["fact"]
         },
         {
           id: "mtq-b8-01-3", type: "mc", marks: 2, diff: 2,
@@ -728,7 +728,7 @@
           answer: 2,
           wrong: { 0: "This leaves out the revaluation; deferred tax is recognised on it even though the gain is in OCI.", 1: "This is the increase in the year, not the closing balance.", 3: "This is the deferred tax on the revaluation only." },
           why: "All taxable temporary differences carry deferred tax: $160,000 x 25% = $40,000.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-b8-01-4", type: "match", marks: 2, diff: 2,
@@ -742,7 +742,7 @@
           cols: ["Profit or loss", "Other comprehensive income"],
           answer: [0, 1, 0, 1],
           why: "The under-provision and deferred tax on plant go to profit or loss. The revaluation gain is in OCI, and the deferred tax on it follows it there.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-b8-01-5", type: "mc", marks: 2, diff: 1,
@@ -751,10 +751,10 @@
           answer: 0,
           wrong: { 1: "This is the liability provided for 20X5; the amount agreed and paid was higher.", 2: "This is the 20X6 estimate, which is unpaid at the year end.", 3: "This adds the under-provision to the 20X6 estimate, which is the current tax charge, not the cash paid." },
           why: "The only tax paid in 20X6 was the 20X5 tax, settled at $52,000; the 20X6 tax is still owed.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["fact"]
     }
   ],
   cr: []

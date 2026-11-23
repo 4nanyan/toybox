@@ -74,7 +74,7 @@
       answer: 3,
       wrong: { 0: "Cash received is not the test: a grant may be recognised before payment, and cash received with doubtful conditions is not yet income.", 1: "Approval alone does not show that the entity will meet the conditions.", 2: "IAS 20 needs reasonable assurance, not that every condition has already been met." },
       why: "IAS 20 recognises a grant only when there is reasonable assurance both that the entity will comply with the conditions and that the grant will be received.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b11a-02", o: "b11a", type: "num", marks: 2, diff: 2,
@@ -85,7 +85,7 @@
         "The machine was held for 6 months of the year: $25,000 x 6/12 = $12,500."
       ],
       why: "An asset grant shown as deferred income is released on the same basis as the asset is depreciated, time-apportioned in the year of purchase.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b11a-03", o: "b11a", type: "mc", marks: 2, diff: 2,
@@ -99,7 +99,7 @@
       answer: 1,
       wrong: { 0: "The balance is $60,000 in total; showing all of it as non-current and $15,000 more as current counts next year's release twice.", 2: "The $60,000 balance is not split: next year's release of $15,000 is a current liability.", 3: "The $15,000 to be released next year is still deferred income; it is current, not left out." },
       why: "Two years' release ($15,000 a year) leaves $90,000 - $30,000 = $60,000. Next year's $15,000 is current; the other $45,000 is non-current.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b11a-04", o: "b11a", type: "num", marks: 2, diff: 2,
@@ -111,7 +111,7 @@
         "Two years have passed: carrying amount = $400,000 - $200,000 = $200,000."
       ],
       why: "Under the deduction method the grant reduces the asset's cost, so depreciation is charged on the net cost and no deferred income appears.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b11a-05", o: "b11a", type: "mc", marks: 2, diff: 2,
@@ -120,7 +120,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is false: deducting the grant lowers the asset's carrying amount.", 2: "Statement 2 is false: the deduction method gives the lower carrying amount.", 3: "Statement 1 is true: both methods charge depreciation less grant over the same life." },
       why: "Both methods charge cost less grant over the asset's life, so profit is the same. Only the deduction method nets the grant against the asset, lowering its carrying amount.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b11a-06", o: "b11a", type: "num", marks: 2, diff: 2,
@@ -131,7 +131,7 @@
         "Three months fall in 20X1: $60,000 x 3/36 = $5,000."
       ],
       why: "A grant related to income is recognised over the periods in which the costs it pays for are incurred; the rest is deferred income.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b11a-07", o: "b11a", type: "num", marks: 2, diff: 3,
@@ -143,7 +143,7 @@
         "Expense = repayment $150,000 - deferred income $105,000 = $45,000."
       ],
       why: "On repayment, the unreleased deferred income is cancelled first; the rest, equal to the income already released, is an expense at once.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b11a-08", o: "b11a", type: "mc", marks: 2, diff: 3,
@@ -152,7 +152,7 @@
       answer: 2,
       wrong: { 0: "This expenses the whole repayment; IAS 20 adds it back to the asset and expenses only the missed depreciation.", 1: "This is the part of the grant still to be used up over the remaining four years, not the catch-up for the past two.", 3: "Adding the whole repayment to the asset leaves out the depreciation that would have been charged on it over the two years." },
       why: "Without the grant, two more years' depreciation of $120,000 / 6 = $20,000 each would have been charged: $40,000 is expensed at once, leaving the plant at $400,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b11a-09", o: "b11a", type: "num", marks: 2, diff: 2,
@@ -164,7 +164,7 @@
         "Total = $40,000 + $18,000 = $58,000."
       ],
       why: "A grant for costs already incurred, with no future costs attached, is income when receivable; an asset grant is released over the asset's life.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b11a-10", o: "b11a", type: "mr", marks: 2, diff: 1,
@@ -179,7 +179,7 @@
       answer: [0, 2],
       wrong: { 1: "IAS 20 never allows a grant to be credited directly to equity.", 3: "An asset grant is matched with the asset's depreciation over its life, not taken at once.", 4: "A revaluation surplus is for revaluation gains, not grants; grants go through profit or loss." },
       why: "Asset grants are deferred income or deducted from cost; income grants are shown as income or deducted from the related expense. All pass through profit or loss over time.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b11a-11", o: "b11a", type: "mc", marks: 2, diff: 2,
@@ -193,7 +193,7 @@
       answer: 1,
       wrong: { 0: "Land has a value that can be measured, so the grant is recognised, not only disclosed.", 2: "The government's own historical cost is not a basis IAS 20 uses.", 3: "Fair value may be used, but a grant is never credited to equity." },
       why: "A non-monetary grant is usually measured at the fair value of the asset received; IAS 20 also allows both the asset and the grant to be recorded at a nominal amount.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b11a-12", o: "b11a", type: "mc", marks: 2, diff: 3,
@@ -207,7 +207,7 @@
       answer: 2,
       wrong: { 0: "The whole $300,000 is now owed, not only the unreleased part.", 1: "The grant is repayable now: a present obligation is a liability, whether or not it has been paid.", 3: "The unreleased deferred income is cancelled against the repayment, not kept and charged again." },
       why: "Two years have been released ($150,000), leaving $150,000 deferred. The repayment is set first against that balance; the other $150,000 is an expense at once.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b11a-13", o: "b11a", type: "match", marks: 2, diff: 2,
@@ -221,7 +221,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "Help that cannot be valued is only disclosed. Compensation for past costs is income when receivable. A forgivable loan becomes a grant once forgiveness is reasonably assured. Release follows the related costs, not the cash.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b11a-14", o: "b11a", type: "mc", marks: 2, diff: 1,
@@ -235,7 +235,7 @@
       answer: 3,
       wrong: { 0: "This is the deduction method, one of the two IAS 20 allows for asset grants.", 1: "This is the deferred income method, the other allowed method for asset grants.", 2: "A grant related to income may be shown as income or netted against the related expense." },
       why: "IAS 20 requires grants to pass through profit or loss on a systematic basis; crediting a grant directly to equity is not allowed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b11a-15", o: "b11a", type: "mc", marks: 2, diff: 2,
@@ -244,7 +244,7 @@
       answer: 1,
       wrong: { 0: "This is the depreciation alone, with no grant released.", 2: "This uses a full year of depreciation and release, but the machine was held for only six months.", 3: "This adds the grant release to the depreciation instead of deducting it." },
       why: "Depreciation = $360,000 / 6 x 6/12 = $30,000. Grant $108,000 released = $108,000 / 6 x 6/12 = $9,000. Net charge = $30,000 - $9,000 = $21,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b11a-16", o: "b11a", type: "num", marks: 2, diff: 3,
@@ -257,7 +257,7 @@
         "Non-current = $58,500 - $18,000 = $40,500."
       ],
       why: "The deferred income balance is split: the amount to be released in the next 12 months is current, the rest non-current.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b11a-17", o: "b11a", type: "mc", marks: 2, diff: 1,
@@ -271,7 +271,7 @@
       answer: 1,
       wrong: { 0: "The grant pays for an asset used over many years, so it is matched with the depreciation, not taken at once.", 2: "Completion does not change the matching: the cost is used up over the building's life.", 3: "Grants are recognised in profit or loss, not other comprehensive income." },
       why: "IAS 20 matches a grant with the costs it compensates; for a depreciable asset that cost is the depreciation charged over its useful life.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -289,7 +289,7 @@
             "Six months held (1 October to 31 March): $24,000 x 6/12 = $12,000."
           ],
           why: "An asset grant shown as deferred income is released over the asset's life, time-apportioned from the date the asset is bought.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b11-01-2", type: "mc", marks: 2, diff: 2,
@@ -303,7 +303,7 @@
           answer: 0,
           wrong: { 1: "This shows the whole $228,000 balance as non-current and next year's $24,000 again as current, counting it twice.", 2: "Next year's release is a full year, $24,000, not the six months released this year.", 3: "The balance must be split: next year's release is a current liability." },
           why: "Balance = $240,000 - $12,000 = $228,000. The release for the next 12 months, $24,000, is current; $204,000 is non-current.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b11-01-3", type: "num", marks: 2, diff: 1,
@@ -314,7 +314,7 @@
             "Three months (January to March) fall in the year: $50,000 x 3/12 = $12,500."
           ],
           why: "A grant related to income is matched with the costs it pays for; the $37,500 for wages not yet incurred stays as deferred income.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b11-01-4", type: "num", marks: 2, diff: 3,
@@ -326,7 +326,7 @@
             "Expense = $90,000 - $60,000 = $30,000."
           ],
           why: "Repaying an asset grant shown as deferred income uses up the unreleased balance first; the excess, the income already released, is expensed at once.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b11-01-5", type: "match", marks: 2, diff: 3,
@@ -340,10 +340,10 @@
           cols: ["Yes", "No"],
           answer: [0, 1, 0, 1],
           why: "Net cost $960,000 less six months' depreciation of $48,000 gives $912,000. Profit is the same under both methods, and no deferred income arises; $60,000 is the depreciation on the gross cost.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };

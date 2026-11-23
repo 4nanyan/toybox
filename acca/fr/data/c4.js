@@ -68,7 +68,7 @@
       answer: 1,
       wrong: { 0: "A surplus is a means, not the aim; a large one may mean funds are not being used.", 2: "Donors do not receive a return; there are no owners to pay.", 3: "Reserves should be enough to keep going, not grown for their own sake." },
       why: "A charity exists to deliver its purposes. Its statements are read to see how well it raised and used funds for them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4a-02", o: "c4a", type: "mr", marks: 2, diff: 1,
@@ -83,7 +83,7 @@
       answer: [0, 2],
       wrong: { 1: "A charity has no shareholders.", 3: "A charity issues no shares, so it has no earnings per share.", 4: "A charity pays no dividends." },
       why: "Donors, funders, beneficiaries and regulators use a charity's statements to see whether money is raised and spent well and as intended.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4a-03", o: "c4a", type: "mc", marks: 2, diff: 2,
@@ -97,7 +97,7 @@
       answer: 2,
       wrong: { 0: "A library has buildings, books and equipment.", 1: "Public bodies are normally audited; that is not the reason.", 3: "A library's costs can be measured and are central to judging it." },
       why: "ROCE measures the return on capital for its providers. A public service aims to serve users within a budget, so value for money and service outcomes are better guides.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4a-04", o: "c4a", type: "mc", marks: 2, diff: 1,
@@ -106,7 +106,7 @@
       answer: 3,
       wrong: { 0: "Economy is about buying inputs at the lowest cost for the quality needed.", 1: "Efficiency relates outputs to inputs, such as cost per pupil.", 2: "Accountability, answering for the use of funds, matters but is not one of the three Es of value for money." },
       why: "Effectiveness asks whether outputs achieve the intended outcomes; economy and efficiency look at cost and productivity.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4a-05", o: "c4a", type: "match", marks: 2, diff: 2,
@@ -120,7 +120,7 @@
       cols: ["Economy", "Efficiency", "Effectiveness"],
       answer: [0, 1, 2, 1],
       why: "The price of an input is economy. Cost or journeys per hour relate outputs to inputs: efficiency. Getting residents to work is the service's aim: effectiveness.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4a-06", o: "c4a", type: "num", marks: 2, diff: 1,
@@ -131,7 +131,7 @@
         "Charitable activities / total = $3,400,000 / $4,000,000 x 100 = 85%."
       ],
       why: "The share spent on the cause shows how much of each $1 reaches the charity's purpose; donors and regulators compare it over time and with similar charities.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4a-07", o: "c4a", type: "mc", marks: 2, diff: 2,
@@ -145,7 +145,7 @@
       answer: 1,
       wrong: { 0: "Profit is not a charity's aim; a large surplus is not a sign of success in itself.", 2: "A charity does not return surpluses to donors.", 3: "Five years of reserves is the opposite of a funding risk." },
       why: "Donors give so that money is spent on the cause. Large, repeated surpluses and high reserves suggest funds are being held, not used.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4a-08", o: "c4a", type: "mc", marks: 2, diff: 2,
@@ -159,7 +159,7 @@
       answer: 0,
       wrong: { 1: "They are kept for their purpose, not returned at the year end.", 2: "Restricted funds are shown, usually separately from unrestricted funds.", 3: "There is no fixed waiting period; they can be spent on their purpose at any time." },
       why: "Only the $1m of unrestricted funds is free for general costs such as wages; the $4m can go only on the clinic.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4a-09", o: "c4a", type: "mc", marks: 2, diff: 2,
@@ -168,7 +168,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also true: outcomes for service users are central, and a public body has no EPS.", 1: "Statement 1 is also true: spending against budget is a key measure of accountability.", 3: "Both statements are true." },
       why: "Public bodies are accountable to taxpayers through budgets, and their aims are services, so non-financial outcome measures are essential.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4a-10", o: "c4a", type: "mc", marks: 2, diff: 2,
@@ -182,7 +182,7 @@
       answer: 0,
       wrong: { 1: "ROCE is of little meaning for a public service with no owners.", 2: "A council department has no shares and no EPS.", 3: "A revaluation does not explain spending against budget." },
       why: "Underspending is good economy only if services held up. Cutting opening hours or quality would save money but fail on effectiveness.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4a-11", o: "c4a", type: "num", marks: 2, diff: 2,
@@ -193,7 +193,7 @@
         "= $1,260,000 / 84,000 = $15."
       ],
       why: "Cost per output is a measure of efficiency; it is compared over time and with similar charities, alongside measures of whether hunger was reduced.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4a-12", o: "c4a", type: "mc", marks: 2, diff: 1,
@@ -207,7 +207,7 @@
       answer: 3,
       wrong: { 0: "This shows how much of the money reaches the cause.", 1: "Cost per output measures efficiency.", 2: "Results against budget show control of funds." },
       why: "A charity has no shares or market price, so a price/earnings ratio cannot be calculated and would mean nothing.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4a-13", o: "c4a", type: "mr", marks: 2, diff: 2,
@@ -222,7 +222,7 @@
       answer: [0, 2],
       wrong: { 1: "The price paid for an input measures economy.", 3: "Cost per pupil relates cost to output: efficiency.", 4: "Pupils per teacher relates output to an input: efficiency." },
       why: "Effectiveness asks whether the school achieves its aims: pupils learning and moving on to work or study.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4a-14", o: "c4a", type: "mc", marks: 2, diff: 2,
@@ -236,7 +236,7 @@
       answer: 0,
       wrong: { 1: "A hospice charity has no shares or EPS.", 2: "The end of a future grant does not change this year's restricted funds.", 3: "Grant funding has no bearing on the depreciation method." },
       why: "A not-for-profit body relies on continued funding to operate; dependence on one grant that may end is a major risk to its future.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4a-15", o: "c4a", type: "match", marks: 2, diff: 2,
@@ -250,7 +250,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "IPSAS are based on IFRS, and differing frameworks hamper comparison. A charity keeps its surplus for its purposes; low costs say nothing alone about meeting the aims.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -281,7 +281,7 @@
             "Charitable activities / total = 3,024 / 3,600 x 100 = 84%."
           ],
           why: "In 20X7 the share was 2,800 / 3,200 = 87.5%: more of each $1 now goes on fundraising.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c4-01-2", type: "num", marks: 2, diff: 2,
@@ -292,7 +292,7 @@
             "= $3,024,000 / 180,000 = $16.80."
           ],
           why: "In 20X7 the figure was $2,800,000 / 175,000 = $16.00: each meal cost 5% more, a fall in efficiency unless quality or food prices explain it.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c4-01-3", type: "mc", marks: 2, diff: 2,
@@ -300,13 +300,13 @@
           options: [
             "Each $1 spent on fundraising raised $5.70 of donations in 20X8, against $7.33 in 20X7",
             "Each $1 spent on fundraising raised $7.33 of donations in 20X8, against $5.70 in 20X7",
-            "Each $1 spent on fundraising raised $8.77 of income in 20X8, against $11.67 in 20X7",
+            "Each $1 spent on fundraising raised $8.77 of donations in 20X8, against $11.67 in 20X7",
             "Fundraising became more efficient, as donations rose by $400,000"
           ],
           answer: 0,
           wrong: { 1: "This swaps the two years: the return on fundraising fell, not rose.", 2: "This divides all income, including the grant and shop income, by fundraising costs; fundraising raised donations.", 3: "Donations rose, but fundraising costs rose by more in proportion, so each $1 raised less." },
           why: "Donations / fundraising costs: 2,600 / 456 = $5.70 in 20X8 and 2,200 / 300 = $7.33 in 20X7. Fundraising brought in more money, but less for each $1 spent.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c4-01-4", type: "match", marks: 2, diff: 2,
@@ -320,7 +320,7 @@
           cols: ["Economy", "Efficiency", "Effectiveness"],
           answer: [0, 1, 2, 1],
           why: "The price of food bought is economy; cost or meals per hour relate output to input: efficiency; clients eating better is the charity's aim: effectiveness.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c4-01-5", type: "mr", marks: 2, diff: 2,
@@ -335,10 +335,10 @@
           answer: [0, 2],
           wrong: { 1: "A charity does not aim for a return on capital; a surplus is kept for its purposes.", 3: "Growth of the surplus is not the aim; spending well on the cause is.", 4: "Donors receive no share of surpluses; a gift is not an investment." },
           why: "Restricted funds limit what the grant can pay for, and the financial statements need non-financial outcome measures beside them to judge effectiveness.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['fact']
     }
   ]
 };
