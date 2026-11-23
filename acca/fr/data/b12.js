@@ -433,12 +433,12 @@
     },
     {
       id: "b12b-12", o: "b12b", type: "num", marks: 2, diff: 3,
-      stem: "Ilfracombe Co (functional currency $) borrowed D 2,400,000 on 1 January 20X1, when D 4.0 = $1. At 31 December 20X1, D 4.8 = $1, and at 31 December 20X2, D 4.5 = $1. What is the size of the exchange difference on the loan recognised in profit or loss for 20X2? Give your answer to the nearest $.",
-      answer: { value: 33333, dp: 0, unit: "$" },
+      stem: "Ilfracombe Co (functional currency $) borrowed D 2,880,000 on 1 January 20X1, when D 4.0 = $1. At 31 December 20X1, D 4.8 = $1, and at 31 December 20X2, D 4.5 = $1. What is the size of the exchange difference on the loan recognised in profit or loss for 20X2? Give your answer to the nearest $.",
+      answer: { value: 40000, dp: 0, unit: "$" },
       steps: [
-        "Loan at 31 December 20X1: D 2,400,000 / 4.8 = $500,000.",
-        "Loan at 31 December 20X2: D 2,400,000 / 4.5 = $533,333.33.",
-        "Difference in 20X2 = $533,333.33 - $500,000 = $33,333.33, a loss: $33,333 to the nearest $."
+        "Loan at 31 December 20X1: D 2,880,000 / 4.8 = $600,000.",
+        "Loan at 31 December 20X2: D 2,880,000 / 4.5 = $640,000.",
+        "Difference in 20X2 = $640,000 - $600,000 = $40,000, a loss."
       ],
       why: "Each year's difference runs from the previous closing amount to the new one; the dinar strengthened in 20X2, so more dollars are owed.",
       rev: []

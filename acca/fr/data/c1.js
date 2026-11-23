@@ -368,14 +368,14 @@
       id: "c1a-13", o: "c1a", type: "match", marks: 2, diff: 2,
       stem: "Are the following statements about using financial statements to predict future performance true or false?",
       rows: [
-        "A trend in profit over five years is a more reliable guide than a single year's profit.",
+        "Showing discontinued operations apart from continuing ones helps users see the profit of the business that will carry on.",
         "Material events after the reporting period may be disclosed in the notes, helping users look ahead.",
         "Historical cost figures show the current value of a company's assets.",
         "A company's past profits guarantee its future profits if its policies stay the same."
       ],
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
-      why: "Several years smooth out one-offs, and IAS 10 requires material non-adjusting events after the year end to be disclosed. Historical cost is what was paid, not current value, and nothing guarantees the future.",
+      why: "IFRS 5 separates discontinued operations so forecasts can start from the continuing business, and IAS 10 requires material non-adjusting events after the year end to be disclosed. Historical cost is what was paid, not current value, and nothing guarantees the future.",
       rev: []
     },
     // c1b: how financial statements can be shaped
@@ -513,7 +513,7 @@
     },
     {
       id: "c1b-11", o: "c1b", type: "mc", marks: 2, diff: 2,
-      stem: "Which of the following would NOT improve a company's reported year-end liquidity?",
+      stem: "Which of the following would NOT raise a company's bank balance at the year end?",
       options: [
         "Delaying payments to suppliers until after the year end",
         "Selling inventory to a bank with a promise to buy it back",
@@ -521,8 +521,8 @@
         "Collecting customer debts early by offering a large discount"
       ],
       answer: 2,
-      wrong: { 0: "Delaying payments keeps cash in the bank at the year end.", 1: "The cash received raises the bank balance, though it should be shown as a loan.", 3: "Early collection turns receivables into cash at the year end." },
-      why: "An impairment of goodwill reduces profit and assets but moves no cash and changes no current asset or liability, so liquidity is unaffected.",
+      wrong: { 0: "Delaying payments keeps cash in the bank at the year end.", 1: "The cash received raises the bank balance, though it should be shown as a loan.", 3: "Early collection turns receivables into cash at the year end, even if the discount costs more than it is worth." },
+      why: "An impairment of goodwill reduces profit and assets but moves no cash, so the bank balance is unchanged. The other three each bring cash in, or keep it, at the year end.",
       rev: []
     },
     {

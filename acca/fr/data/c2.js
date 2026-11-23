@@ -1114,50 +1114,47 @@
         },
         {
           id: "cr-c2-01-3", type: "write", marks: 13, diff: 2,
-          stem: "Using the ratios below and the information in the scenario, assess the performance and financial position of Hadlow Co for the year ended 31 December 20X5 compared with 20X4, and comment on the directors' claim.",
+          stem: "Using your answers to tasks 1 and 2, the ratios below and the information in the scenario, assess the performance and financial position of Hadlow Co for the year ended 31 December 20X5 compared with 20X4, and comment on the directors' claim.",
           table: {
             caption: "Hadlow Co: ratios",
             head: ["Ratio", "20X5", "20X4"],
             rows: [
-              ["Return on capital employed", "12.4%", "18.2%"],
+              ["Return on capital employed", "Your answer to task 1", "18.2%"],
               ["Gross profit margin", "28.0%", "34.1%"],
-              ["Gross profit margin: Brightway contract", "15.0%", "–"],
-              ["Gross profit margin excluding Brightway", "31.1%", "–"],
               ["Operating profit margin", "12.0%", "16.0%"],
               ["Net asset turnover", "1.03 times", "1.14 times"],
-              ["Current ratio", "1.41:1", "2.13:1"],
+              ["Current ratio", "Your answer to task 1", "2.13:1"],
               ["Quick ratio", "0.77:1", "1.23:1"],
               ["Inventory holding period", "69 days", "59 days"],
-              ["Receivables collection period", "60 days", "40 days"],
-              ["Receivables collection period excluding Brightway", "46 days", "–"],
+              ["Receivables collection period", "Your answer to task 1", "40 days"],
               ["Payables payment period", "74 days", "44 days"],
-              ["Gearing (debt ÷ equity)", "44.7%", "17.4%"],
+              ["Gearing (debt ÷ equity)", "Your answer to task 1", "17.4%"],
               ["Interest cover", "6.7 times", "20.5 times"]
             ]
           },
           guide: [
             { p: "Revenue grew by about 22%, but the Brightway contract added $9.0m, more than the whole $8.4m increase: without it revenue fell slightly ($37.8m against $38.4m), so the growth was bought, not earned from existing customers.", m: 2 },
-            { p: "Gross margin fell from 34.1% to 28.0%; Brightway's low prices (a 15% margin) explain part of the fall.", m: 1 },
-            { p: "Even without Brightway the margin fell to about 31%: steel price rises do not seem to have been passed on to customers.", m: 1 },
+            { p: "Gross margin fell from 34.1% to 28.0%: notes that the Brightway contract earns a much lower margin (own task 2 figure) and explains part of the fall.", m: 1 },
+            { p: "Notes that even without Brightway the margin is below 20X4's (own task 2 figure), and links it to steel price rises not passed on to customers.", m: 1 },
             { p: "Gross profit was unchanged at $13.1m on $8.4m more revenue: the contract added volume and work but no extra gross profit overall.", m: 1 },
             { p: "Operating margin fell from 16.0% to 12.0% and operating profit fell by $530,000 (about 9%); operating expenses rose, possibly from running the new factory and serving the contract.", m: 1 },
-            { p: "ROCE fell sharply from 18.2%, from both the lower margin and the lower net asset turnover (1.14 to 1.03 times).", m: 1 },
+            { p: "Notes the sharp fall in ROCE from 18.2% (own task 1 figure) and explains it by both the lower margin and the lower net asset turnover (1.14 to 1.03 times).", m: 1 },
             { p: "The $13.5m factory is fully in capital employed but produced only from October, so ROCE and asset turnover should recover when it works a full year.", m: 1 },
-            { p: "Liquidity has weakened: the current ratio fell from 2.13:1 and the quick ratio from 1.23:1 to 0.77:1; cash of $1.35m became an overdraft of $1.95m.", m: 1 },
-            { p: "Receivables days rose from 40 to about 60, mainly because of Brightway's 120-day terms; other customers also pay a little more slowly (about 46 days) than before.", m: 1 },
+            { p: "Liquidity has weakened: notes the fall in the current ratio from 2.13:1 (own task 1 figure) and in the quick ratio from 1.23:1 to 0.77:1; cash of $1.35m became an overdraft of $1.95m.", m: 1 },
+            { p: "Notes the rise in receivables days from 40 (own task 1 figure) and explains it mainly by Brightway's 120-day terms; other customers pay about as before or a little more slowly (own task 2 figure).", m: 1 },
             { p: "Inventory days rose from 59 to 69: stock built up, perhaps from the new factory's output or slow-moving lines, tying up more cash.", m: 1 },
             { p: "Payables days rose from 44 to 74: Hadlow appears to be paying suppliers late to fund its working capital, which risks supply and credit terms, especially for steel.", m: 1 },
             { p: "The factory cost $13.5m but only $9.0m was borrowed long-term; the rest came from cash and the overdraft, short-term finance used for a long-term asset.", m: 1 },
-            { p: "Gearing rose from 17.4% to about 45% (higher if the overdraft is counted) and interest cover fell from 20.5 to 6.7 times: still safe, but the risk has grown.", m: 1 },
+            { p: "Notes the rise in gearing from 17.4% (own task 1 figure; higher if the overdraft is counted), from the $9.0m of new loan notes, and the fall in interest cover from 20.5 to 6.7 times: still safe, but the risk has grown.", m: 1 },
             { p: "Keeping the $1.0m dividend while the bank account went into overdraft added to the cash strain.", m: 1 },
             { p: "The directors' claim is not supported: operating profit and profit before tax ($5.85m to $4.78m) fell, and the position is weaker.", m: 1 },
             { p: "A balanced conclusion: performance fell and liquidity is strained; recovery depends on the factory, renegotiating or ending the Brightway terms and passing on steel costs.", m: 1 }
           ],
           model: "Performance. Revenue rose by almost 22%, as the directors say, but the Brightway contract brought in $9.0m, more than the whole increase of $8.4m. Without it, revenue would have fallen slightly, from $38.4m to $37.8m, so the growth came from one low-price contract rather than from existing customers. The price of that growth shows in the margins. The gross profit margin fell from 34.1% to 28.0%. The Brightway contract earns only 15.0%, which explains much of the fall, but even without it the margin fell to 31.1%. This suggests that the sharp rise in steel prices has not been passed on to other customers. Gross profit was unchanged at $13.1m, so Hadlow did a great deal more work for no more gross profit. The operating margin fell from 16.0% to 12.0%, and operating profit fell by $530,000, as operating expenses also rose, perhaps from running the new factory and serving the contract. ROCE fell sharply from 18.2% to 12.4%, because of both the lower margin and the slower asset turnover (1.14 to 1.03 times). Part of this is timing: the $13.5m factory is in capital employed in full but only began production in October, so a full year of its output should lift turnover and ROCE in 20X6, provided it can be sold at a reasonable margin.\n\nPosition. Liquidity has clearly weakened. The current ratio fell from 2.13:1 to 1.41:1 and the quick ratio from 1.23:1 to 0.77:1, and a cash balance of $1.35m has become an overdraft of $1.95m. Working capital has absorbed cash. Receivables days rose from 40 to 60, mainly because Brightway takes 120 days to pay, though other customers have also slowed to about 46 days. Inventory days rose from 59 to 69, perhaps as the new factory's output built up. Hadlow seems to have answered by paying its own suppliers later: payables days rose from 44 to 74, which risks losing credit or supplies at a time when steel is scarce and dear. The factory cost $13.5m, but only $9.0m was raised as long-term debt; the rest came from cash and the overdraft, short-term money used for a long-term asset, and the $1.0m dividend was still paid. Gearing rose from 17.4% to 44.7%, or more if the overdraft is included, and interest cover fell from 20.5 to 6.7 times. That cover is still comfortable, but the trend is clearly towards more risk.\n\nConclusion. The directors' claim is not supported. Revenue grew, but operating profit and profit before tax (down from $5.85m to $4.78m) both fell, and the financial position is weaker. Hadlow should seek long-term finance for the factory to replace the overdraft, review whether the Brightway contract is worth renewing on its present terms, and pass on steel price rises. The bank will want cash flow forecasts showing how the overdraft will be cleared.",
-          rev: ['solve', 'fact']
+          rev: ['fact']
         }
       ],
-      rev: ['solve', 'fact']
+      rev: ['fact']
     },
     {
       id: "cr-c2-02", area: "c", o: ["c2a", "c2b", "c2c"],
@@ -1215,40 +1212,40 @@
         },
         {
           id: "cr-c2-02-3", type: "write", marks: 12, diff: 3,
-          stem: "Using the ratios below and the information in the scenario, assess the performance and financial position of the Pelling Group for 20X5 compared with 20X4, and comment on the chairman's statement.",
+          stem: "Using your answers to tasks 1 and 2, the ratios below and the information in the scenario, assess the performance and financial position of the Pelling Group for 20X5 compared with 20X4, and comment on the chairman's statement.",
           table: {
             caption: "Pelling Group: ratios",
             head: ["Ratio", "Group 20X5", "Sorrel (6 months)", "Pelling alone 20X5", "Pelling 20X4"],
             rows: [
-              ["Revenue growth on 20X4", "38.7%", "–", "6.7%", "–"],
-              ["Gross profit margin", "29.9%", "39.6%", "27.0%", "28.0%"],
-              ["Operating profit margin", "11.9%", "25.0%", "9.2% (before the $0.6m acquisition costs)", "10.0%"],
-              ["Return on capital employed", "10.5%", "–", "–", "10.6%"],
-              ["Net asset turnover", "0.88 times", "–", "–", "1.06 times"],
-              ["Gearing (debt ÷ equity)", "69.4%", "–", "–", "26.9%"],
+              ["Revenue growth on 20X4", "38.7%", "–", "Your answer to task 2", "–"],
+              ["Gross profit margin", "Your answer to task 1", "39.6%", "Your answer to task 2", "28.0%"],
+              ["Operating profit margin", "Your answer to task 1", "25.0%", "Your answer to task 2 (before the $0.6m acquisition costs)", "10.0%"],
+              ["Return on capital employed", "Your answer to task 1", "–", "–", "10.6%"],
+              ["Net asset turnover", "Your answer to task 1", "–", "–", "1.06 times"],
+              ["Gearing (debt ÷ equity)", "Your answer to task 1", "–", "–", "26.9%"],
               ["Interest cover", "6.5 times", "–", "–", "8.3 times"],
               ["Current ratio", "1.15:1", "–", "–", "1.62:1"]
             ]
           },
           guide: [
-            { p: "Group revenue rose by about 39%, but Sorrel's six months ($14.4m) explain most of it: Pelling's own revenue grew by only 6.7%.", m: 2 },
-            { p: "Group gross margin rose from 28.0% to 29.9% only because Sorrel earns 39.6%; Pelling's own margin fell to 27.0%, probably from the rise in energy costs.", m: 2 },
-            { p: "Group operating margin rose from 10.0% to 11.9%, again from Sorrel's 25.0%; Pelling's own margin, even before the one-off $0.6m acquisition costs, fell from 10.0% to 9.2%.", m: 2 },
+            { p: "Group revenue rose by about 39%, but Sorrel's six months ($14.4m) explain most of it: Pelling's own revenue grew only slowly (own task 2 figure).", m: 2 },
+            { p: "Notes that the group gross margin rose above 28.0% (own task 1 figure) only because Sorrel earns 39.6%, while Pelling's own margin fell (own task 2 figure), and gives the rise in energy costs as the likely cause.", m: 2 },
+            { p: "Notes that the group operating margin rose above 10.0% (own task 1 figure), again from Sorrel's 25.0%, while Pelling's own margin, even before the one-off $0.6m acquisition costs, fell below 10.0% (own task 2 figure).", m: 2 },
             { p: "The $0.6m acquisition costs are one-off and should be ignored when judging the trend.", m: 1 },
             { p: "Sorrel is a high-margin business: on these figures it earned $3.6m in six months, almost as much as Pelling's own profit for the year.", m: 1 },
-            { p: "ROCE was roughly flat (10.6% to about 10.5%) and asset turnover fell (1.06 to 0.88 times), because the closing figures include all of Sorrel's net assets and the $8.2m goodwill but only six months of its results.", m: 2 },
+            { p: "Notes that ROCE barely moved from 10.6% and asset turnover fell from 1.06 times (own task 1 figures), and explains it: the closing figures include all of Sorrel's net assets and the $8.2m goodwill but only six months of its results.", m: 2 },
             { p: "With a full year of Sorrel's profit and no acquisition costs, ROCE would be much higher (roughly 16% on these figures), so 20X5 understates the deal's return.", m: 1 },
-            { p: "Gearing rose sharply, from 26.9% to about 69%, because of the $20.0m of loan notes; interest cover fell from 8.3 to 6.5 times.", m: 1 },
+            { p: "Notes the sharp rise in gearing from 26.9% (own task 1 figure), caused by the $20.0m of loan notes; interest cover fell from 8.3 to 6.5 times.", m: 1 },
             { p: "Only six months' interest on the new notes is in 20X5; a full year adds about $0.6m more, cutting cover to about 4 times on the same profit (about 6.7 times if a full year of Sorrel's profit is also counted), so financial risk has risen.", m: 1 },
             { p: "The current ratio fell from 1.62:1 to 1.15:1, as $6.0m of cash went into the purchase; liquidity is tighter but not yet a concern.", m: 1 },
             { p: "20% of Sorrel's profits belong to the non-controlling interest, so Pelling's owners gain only 80% of Sorrel's results.", m: 1 },
             { p: "Conclusion on the chairman's statement: Sorrel has improved the group's margins, but the original business is weakening and the group carries much more debt; 'transformed' overstates it until a full year is seen.", m: 1 }
           ],
           model: "Performance. Group revenue rose by about 39%, from $45.0m to $62.4m, but $14.4m of this is Sorrel's six months since acquisition. Pelling's own revenue grew by only 6.7%, so most of the growth was bought. The group's margins improved: the gross margin rose from 28.0% to 29.9% and the operating margin from 10.0% to 11.9%. This is entirely the effect of Sorrel, which earns a gross margin of 39.6% and an operating margin of 25.0%, far above Pelling's. Pelling's own business has weakened. Its gross margin fell from 28.0% to 27.0%, probably because energy costs rose and could not be passed on, and its operating margin fell from 10.0% to 9.2%, even after adding back the $0.6m of acquisition costs, which are one-off and should not be counted in the trend. Sorrel is clearly a valuable business: it earned $3.6m in six months, nearly as much as Pelling's own underlying profit for the whole year.\n\nThe return on capital does not yet show this. ROCE was roughly flat at about 10.5% (10.6% in 20X4) and net asset turnover fell from 1.06 to 0.88 times. This is because the year-end statement includes all of Sorrel's net assets and $8.2m of goodwill, but only six months of its revenue and profit, and because the acquisition costs reduced profit. With a full year of Sorrel and no acquisition costs, ROCE would be much higher, roughly 16% on these figures, so 20X5 understates the return on the deal.\n\nPosition. The acquisition was financed mainly by debt. Gearing rose from 26.9% to 69.4% and interest cover fell from 8.3 to 6.5 times. Only six months of interest on the new $20.0m loan notes is included; a full year adds about $0.6m, which would cut cover to about 4 times on the same profit. The group remains able to pay its interest, but its financial risk is much higher, and a fall in profit at Pelling would now matter more. Liquidity is tighter: the current ratio fell from 1.62:1 to 1.15:1, as $6.0m of cash went towards the purchase. Shareholders should also note that 20% of Sorrel's profits belong to the non-controlling interest.\n\nConclusion. The chairman is right that Sorrel has lifted the group's margins and promises a much better return over a full year. But 'transformed' overstates it: the original business is losing margin to rising energy costs and grew only slowly, and the group now carries far more debt. A fair judgement needs a full year of Sorrel's results.",
-          rev: ['solve', 'fact']
+          rev: ['fact']
         }
       ],
-      rev: ['solve', 'fact']
+      rev: ['fact']
     },
     {
       id: "cr-c2-03", area: "c", o: ["c2a", "c2c", "c2e"],
@@ -1310,16 +1307,11 @@
         },
         {
           id: "cr-c2-03-3", type: "write", marks: 11, diff: 2,
-          stem: "Using the figures below and the information in the scenario, compare the performance and financial position of the two charities and advise the Ashlar Foundation which one to support.",
+          stem: "Using your answers to tasks 1 and 2, the figures below and the information in the scenario, compare the performance and financial position of the two charities and advise the Ashlar Foundation which one to support.",
           table: {
             caption: "Measures for the year ended 31 March 20X6",
             head: ["Measure", "Meadowbank", "Cresswell"],
             rows: [
-              ["Charitable activities as a percentage of total expenditure", "81.1%", "91.1%"],
-              ["Cost of raising funds per $1 of donations", "$0.15", "$0.07"],
-              ["Cost of charitable activities per meal delivered", "$2.84", "$2.93"],
-              ["Reserves cover (months of total expenditure)", "5.0", "1.3"],
-              ["Grants as a percentage of total income", "20.0%", "64.3%"],
               ["Current ratio", "1.56:1", "0.85:1"],
               ["Surplus for the year ($'000)", "150", "280"],
               ["People on the waiting list for meals", "120", "15"],
@@ -1327,25 +1319,25 @@
             ]
           },
           guide: [
-            { p: "Cresswell spends a larger share of its money on the meals (91.1% against 81.1%), so more of each $ reaches older people.", m: 1 },
-            { p: "Meadowbank's fundraising costs are higher (15c against 7c per $ donated), but they bring in donations from many people that are growing by 9% a year: money spent building a lasting income.", m: 2 },
-            { p: "Meadowbank's meals service costs less per meal ($2.84 against $2.93), helped by its 210 volunteers.", m: 1 },
+            { p: "Notes that Cresswell spends a larger share of its money on the meals (own task 1 figures), so more of each $ reaches older people.", m: 1 },
+            { p: "Notes that Meadowbank's fundraising costs per $ donated are higher (own task 1 figures), but they bring in donations from many people that are growing by 9% a year: money spent building a lasting income.", m: 2 },
+            { p: "Notes that Meadowbank's meals service costs a little less per meal (own task 1 figures), and links it to its 210 volunteers.", m: 1 },
             { p: "On total expenditure per meal Cresswell is cheaper (about $3.21 against $3.51), as Meadowbank's fundraising and support costs are higher.", m: 1 },
             { p: "Cresswell is larger, delivering 50% more meals (1.22 million against 0.81 million), so it has the capacity to use a grant at scale.", m: 1 },
-            { p: "Cresswell depends on one contract for 64.3% of its income, which ends in March 20X7 with no promise of renewal: losing it would cut its income by $2.7m and its service sharply.", m: 2 },
-            { p: "Cresswell holds only 1.3 months of spending in reserves against Meadowbank's 5.0, so it has little to fall back on.", m: 1 },
+            { p: "Cresswell depends on one contract for about two-thirds of its income (own task 2 figure), which ends in March 20X7 with no promise of renewal: losing it would cut its income by $2.7m and its service sharply.", m: 2 },
+            { p: "Notes that Cresswell's reserves cover far fewer months of spending than Meadowbank's (own task 2 figures), so it has little to fall back on.", m: 1 },
             { p: "Cresswell's current ratio of 0.85:1 shows it may struggle to pay its short-term debts; Meadowbank's 1.56:1 is comfortable.", m: 1 },
             { p: "Both surpluses are small, as expected for a charity; Cresswell's larger one ($280,000 against $150,000) shows it covers its costs now, but does not offset its risks.", m: 1 },
-            { p: "Quality and need favour Meadowbank: 92% of users rate it well against 81%, and its waiting list of 120 (against 15) shows need a grant could meet at once (about 176,000 meals a year at $2.84).", m: 1 },
+            { p: "Quality and need favour Meadowbank: 92% of users rate it well against 81%, and its waiting list of 120 (against 15) shows need a grant could meet at once (some 176,000 meals a year at its cost per meal).", m: 1 },
             { p: "$500,000 a year could not replace a lost $2.7m contract, so a grant to Cresswell could be wasted if the service shrinks within the grant's three years.", m: 1 },
             { p: "A clear recommendation that weighs the evidence on both sides. Credit either choice when it is argued: Meadowbank (lower cost per meal served, better quality, unmet need, secure finances) or Cresswell (more of each $ on meals, lower fundraising and total cost per meal, scale), provided the main risk of the choice is addressed, for example a grant to Cresswell conditional on the contract's renewal.", m: 2 },
             { p: "Further information: the likelihood of renewal, whether the two services are comparable (hot meals, days a week), and evidence of outcomes for users.", m: 1 }
           ],
           model: "Use of funds. Cresswell spends 91.1% of its expenditure on its meals service, against 81.1% at Meadowbank, so on this measure more of each dollar reaches older people. Meadowbank's costs of raising funds are higher, 15 cents for each dollar donated against Cresswell's 7 cents, but this spending supports a broad base of donations from many individuals that grew by 9% in the year, while Cresswell's donations grew by only 2%. Meadowbank's meals service itself costs less per meal, $2.84 against $2.93, probably because its 210 volunteers keep delivery costs down; but once fundraising and support costs are included, Cresswell is cheaper, at about $3.21 a meal against $3.51. Cresswell is also the larger service, delivering 1.22 million meals against 0.81 million.\n\nFinancial position and risk. The key difference is Cresswell's dependence on a single contract. Its grants from one local authority make up 64.3% of its income, and the contract ends in March 20X7 with no promise of renewal. If it is not renewed, Cresswell would lose $2.7m of its $4.2m income and would have to cut its service sharply, within the first year of the Foundation's grant; $500,000 a year could not fill that gap. It has little to fall back on: its unrestricted reserves cover only 1.3 months of spending, against Meadowbank's 5.0 months, and its current ratio of 0.85:1 suggests it could already struggle to pay its short-term debts. Its surplus of $280,000 is larger than Meadowbank's $150,000, but both are small, as is right for charities, and Cresswell's does not make up for these risks. Meadowbank's position is sound, with a current ratio of 1.56:1 and diversified income.\n\nQuality and need. Meadowbank's users rate its service more highly (92% against 81%), and its waiting list of 120 people shows a need that the Foundation's grant could meet straight away, while Cresswell has only 15 waiting.\n\nAdvice. The case for Cresswell is its efficiency and scale: more of its spending reaches the meals, it raises money cheaply and its total cost per meal is lower. The case for Meadowbank is its lower cost of the meals service itself, its users' higher satisfaction, its waiting list and its secure finances. Weighing them, the decisive point is the risk to Cresswell's main income in the first year of a three-year grant, so I advise the Foundation to support Meadowbank, where the grant can meet unmet need straight away, about 176,000 more meals a year at its present cost. A grant to Cresswell could be justified, but only if it were made conditional on the contract being renewed, or released year by year. Before deciding, it should ask whether the two services are alike (hot or cold meals, days a week), and for evidence of the outcomes each achieves for its users.",
-          rev: ['solve', 'fact']
+          rev: ['fact']
         }
       ],
-      rev: ['solve', 'fact']
+      rev: ['fact']
     },
     {
       id: "cr-c2-04", area: "c", o: ["c2a", "c2b", "c2c", "c2e"],
@@ -1410,45 +1402,41 @@
         },
         {
           id: "cr-c2-04-3", type: "write", marks: 12, diff: 3,
-          stem: "Using the ratios below and the information in the scenario, assess Ferrand Co's performance and financial position for 20X6 compared with 20X5, and comment on the chief executive's statement.",
+          stem: "Using your answers to tasks 1 and 2, the ratios below and the information in the scenario, assess Ferrand Co's performance and financial position for 20X6 compared with 20X5, and comment on the chief executive's statement.",
           table: {
             caption: "Ferrand Co: ratios",
             head: ["Ratio", "20X6", "20X5"],
             rows: [
               ["Gross profit margin (all revenue)", "35.7%", "30.0%"],
-              ["Gross profit margin: equipment sales", "29.0%", "30.0%"],
-              ["Gross profit margin: rentals", "50.0%", "–"],
-              ["Rentals as a percentage of total revenue", "31.8%", "–"],
-              ["Rental revenue ÷ rental fleet carrying amount", "0.49 times", "–"],
               ["Operating profit margin", "16.4%", "14.0%"],
-              ["Return on capital employed", "13.8%", "23.9%"],
-              ["Net asset turnover", "0.84 times", "1.71 times"],
+              ["Return on capital employed", "Your answer to task 1", "23.9%"],
+              ["Net asset turnover", "Your answer to task 1", "1.71 times"],
               ["Receivables collection period", "50 days", "70 days"],
               ["Inventory holding period", "75 days", "90 days"],
               ["Payables payment period", "49 days", "59 days"],
               ["Current ratio", "2.81:1", "3.14:1"],
-              ["Gearing (debt ÷ equity)", "91.4%", "16.6%"],
-              ["Interest cover", "4.8 times", "16.8 times"]
+              ["Gearing (debt ÷ equity)", "Your answer to task 1", "16.6%"],
+              ["Interest cover", "Your answer to task 1", "16.8 times"]
             ]
           },
           guide: [
             { p: "Revenue fell by 12% (from $30.0m to $26.4m): equipment sales fell by 40% as customers moved to renting, and rentals ran for only nine months.", m: 2 },
-            { p: "The overall gross margin rose from 30.0% to 35.7% because rentals earn 50.0%; the equipment margin itself slipped to 29.0%.", m: 1 },
+            { p: "The overall gross margin rose from 30.0% to 35.7%: explains it by the much higher rental margin, while the equipment margin itself slipped slightly (own task 2 figures).", m: 1 },
             { p: "Operating margin rose from 14.0% to 16.4% and operating profit rose slightly ($4.2m to $4.32m): the 'higher margins' claim is true.", m: 1 },
-            { p: "ROCE fell from 23.9% to about 13.8% because net asset turnover halved (1.71 to 0.84 times): the rental model needs far more capital for each $1 of revenue (the fleet earns about 0.49 times its carrying amount).", m: 2 },
+            { p: "Notes the sharp fall in ROCE from 23.9% and in net asset turnover from 1.71 times (own task 1 figures), and explains it: the rental model needs far more capital for each $1 of revenue, as the fleet earns well under its carrying amount in a year (own task 2 figure).", m: 2 },
             { p: "Rentals ran for nine months only, so a full year (about $11.2m) and the $27.6m of contracted future income give recurring, predictable revenue that should lift turnover and ROCE.", m: 1 },
             { p: "Receivables days fell from 70 to 50 with direct debit collection, which supports the 'fewer bad debts' claim; inventory days also fell (90 to 75) as fewer machines are held for sale.", m: 1 },
             { p: "Payables days fell from 59 to 49 and liquidity remains strong (current ratio 2.81:1); operating cash of $7.87m was high, partly from one-off releases of working capital.", m: 1 },
-            { p: "The fleet was financed largely by debt: gearing rose from 16.6% to about 91% and interest cover fell from 16.8 to 4.8 times; profit before tax fell from $3.95m to $3.42m.", m: 2 },
+            { p: "The fleet was financed largely by debt: notes the steep rise in gearing from 16.6% and the fall in interest cover from 16.8 times (own task 1 figures); profit before tax fell from $3.95m to $3.42m.", m: 2 },
             { p: "Risks of the new model: gyms may end contracts or fail, machines may wear out or date faster than their depreciation assumes, and servicing costs fall on Ferrand.", m: 1 },
             { p: "Other information needed: contract cancellation terms, the fleet's expected life and resale values, and rental demand and renewal rates.", m: 1 },
             { p: "Balanced conclusion: margins and cash collection are better, but return on capital and financial risk are worse in the short term; the change will be proved by full-year and renewal results.", m: 1 }
           ],
           model: "Performance. Revenue fell by 12%, from $30.0m to $26.4m. Equipment sales fell by 40% as customers switched to renting, and the new rental line, which ran for only nine months, brought in $8.4m. The chief executive is right that margins are higher. The gross margin rose from 30.0% to 35.7% because rentals earn 50.0%, against 29.0% on equipment sales, which slipped slightly from 30.0%. The operating margin rose from 14.0% to 16.4%, and operating profit rose a little, from $4.2m to $4.32m.\n\nThe cost of the change is capital. Ferrand now owns a rental fleet with a carrying amount of $17.1m that earned only 0.49 times its value in revenue. Net asset turnover therefore halved, from 1.71 to 0.84 times, and ROCE fell from 23.9% to 13.8%, despite the better margin. Part of this is timing: the fleet is in capital employed in full but earned for only nine months. A full year of rentals would be about $11.2m, and contracts already signed promise $27.6m more over their terms, so revenue should now be more recurring and predictable and ROCE should recover in part. Even so, renting will probably always need more capital for each $1 of revenue than selling.\n\nWorking capital and cash. Collecting by direct debit has cut receivables days from 70 to 50, which supports the claim of fewer bad debts, and inventory days fell from 90 to 75 as fewer machines are held for sale. Payables days fell from 59 to 49. Liquidity remains strong, with a current ratio of 2.81:1. Operating cash flow of $7.87m was high, but part of it came from releasing inventory and receivables, which will not be repeated.\n\nFinancial position. The fleet cost $19.0m and was paid for largely by the new $12.5m loan. Gearing rose from 16.6% to 91.4% and interest cover fell from 16.8 to 4.8 times; profit before tax actually fell, from $3.95m to $3.42m, because of the higher interest. Ferrand is now much more exposed to a fall in profit or a rise in interest rates. The new model also brings new risks: gyms may cancel or fail, machines may wear out or go out of date faster than their depreciation assumes, and Ferrand bears the servicing costs. Shareholders should ask for the contracts' cancellation terms, the fleet's expected life and resale values, and renewal rates.\n\nConclusion. The chief executive's claims about margins and bad debts are supported, but 'a better business' is not yet proven. Return on capital has fallen and financial risk has risen sharply. The change will be justified only if full-year rental income, renewals and the life of the machines bear out the plan.",
-          rev: ['solve', 'fact']
+          rev: ['fact']
         }
       ],
-      rev: ['solve', 'fact']
+      rev: ['fact']
     }
   ]
 };
