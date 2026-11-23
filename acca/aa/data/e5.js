@@ -994,3 +994,150 @@
       rev: []
     }
   ],
+  cr: [
+    {
+      id: "cr-e5-01", area: "e", o: ["e5c", "e5d", "e5e"],
+      scenario: "You are an audit manager at Haverton Lyle & Co, auditing Quarrendon Co, a maker of kitchen units, for the year ended 31 March 20X7. Quarrendon is not listed. The draft financial statements show revenue of $52.0m, profit before tax of $6.4m and total assets of $38.0m. The audit is nearly complete and the audit senior has left three matters for you to review. Development of a new range: during the year Quarrendon spent $1.15m on a new range of modular units. From April to September 20X6 it spent $0.70m testing different materials and joints to find out which might be strong enough for the range. In October 20X6 the board approved a final design, supported by a costed business plan showing the range will be profitable, and the remaining $0.45m was spent building and testing prototypes of that design. The finance director has capitalised the whole $1.15m as an intangible asset; no amortisation has been charged, as sales of the range begin in July 20X7. Inventory at Leaholme: the audit team attended the year end inventory counts at three of Quarrendon's four warehouses. The fourth, at Leaholme, was flooded on 29 March 20X7 and could not be counted. Inventory damaged by the flood has been written off. The directors have included the remaining Leaholme inventory at $0.78m, taken from the perpetual inventory records; during the year internal audit found differences of up to 15% between those records and physical counts. Legal claim: in February 20X7 a competitor, Brightline Co, started legal action claiming $3.2m, saying the new range copies its patented hinge design. Quarrendon's lawyers think it possible, but not probable, that the claim will succeed. The directors have disclosed the claim as a contingent liability in note 24 and have made no provision. The audit engagement partner believes the claim is so large that users need to have their attention drawn to it.",
+      table: {
+        caption: "Quarrendon Co: draft figures, year ended 31 March 20X7",
+        head: ["Item", "$m"],
+        rows: [["Revenue", "52.0"], ["Profit before tax", "6.4"], ["Total assets", "38.0"], ["Development costs capitalised", "1.15"], ["Leaholme inventory (from perpetual records)", "0.78"], ["Brightline claim", "3.2"]]
+      },
+      items: [
+        {
+          id: "cr-e5-01-1", type: "write", marks: 7, diff: 2,
+          stem: "For the development costs: discuss the issue, including an assessment of materiality; describe the audit procedures you should perform; and describe the impact on the auditor's report if the issue remains unresolved.",
+          guide: [
+            { p: "Under IAS 38, research costs must be expensed; development costs are capitalised only when all the criteria are met (technical feasibility, intention and ability to complete and use or sell, probable future benefits, resources, reliable measurement).", m: 1 },
+            { p: "The $0.70m spent testing materials before a design was chosen is research and should have been expensed.", m: 1 },
+            { p: "The $0.45m spent on prototypes after the design and business plan were approved appears to meet the criteria and can be capitalised.", m: 1 },
+            { p: "Intangible assets and profit are overstated by $0.70m: 10.9% of profit before tax and 1.8% of total assets, so material.", m: 1 },
+            { p: "No amortisation is correct as the range is not yet available for use; amortisation should begin from July 20X7.", m: 1 },
+            { p: "Procedure: obtain a breakdown of the $1.15m and agree a sample of costs to invoices and timesheets, checking the date each was incurred against the October approval.", m: 1 },
+            { p: "Procedure: read the board minutes approving the design and review the business plan for evidence of feasibility, resources and future profits.", m: 1 },
+            { p: "Procedure: discuss with the finance director why the April-September costs were capitalised and request that the $0.70m be expensed.", m: 1 },
+            { p: "Procedure: review orders or market research for the range to support probable future economic benefits.", m: 1 },
+            { p: "Report: if not adjusted, the misstatement is material but confined to intangible assets and profit, so not pervasive: a qualified 'except for' opinion.", m: 1 },
+            { p: "Report: a Basis for Qualified Opinion section, placed after the opinion, describes the matter and quantifies the $0.70m overstatement.", m: 1 }
+          ],
+          model: "IAS 38 requires research costs to be expensed, while development costs are capitalised only once all its criteria are met, including technical feasibility, the intention and ability to complete and sell the product, probable future economic benefits and adequate resources. The $0.70m spent from April to September 20X6 testing materials, before any design was chosen, is research and should have been expensed. The $0.45m spent on prototypes after the board approved a design supported by a business plan appears to meet the criteria and can be capitalised. Intangible assets and profit are therefore overstated by $0.70m, which is 10.9% of profit before tax and 1.8% of total assets, so the misstatement is material. Not amortising the asset is correct, as the range is not yet available for use; amortisation should begin in July 20X7. I would obtain an analysis of the $1.15m and agree a sample of costs to invoices and timesheets, checking when each was incurred against the October approval date. I would read the board minutes approving the design and review the business plan and any orders for evidence of feasibility, resources and future profits, and I would ask the finance director to expense the $0.70m. If the directors refuse, the misstatement is material but confined to intangible assets and profit, so not pervasive. The opinion would be qualified 'except for', with a Basis for Qualified Opinion section describing the matter and quantifying the $0.70m overstatement.",
+          rev: []
+        },
+        {
+          id: "cr-e5-01-2", type: "write", marks: 7, diff: 3,
+          stem: "For the inventory at Leaholme: discuss the issue, including an assessment of materiality; describe the audit procedures you should perform; and describe the impact on the auditor's report if the issue remains unresolved.",
+          guide: [
+            { p: "No count took place at Leaholme, so the auditor has no direct evidence of the existence and condition of $0.78m of inventory.", m: 1 },
+            { p: "The perpetual records cannot be relied on alone: internal audit found differences of up to 15%, so the figure could be misstated by about $0.12m or more.", m: 1 },
+            { p: "$0.78m is 12.2% of profit before tax and 2.1% of total assets, so the inventory is material.", m: 1 },
+            { p: "Valuation risk: inventory affected by the flood may be damaged or worth less than cost; check the write-off was complete.", m: 1 },
+            { p: "Procedure: perform a count at Leaholme now and reconcile it back to 31 March, using goods received and dispatched records since the year end.", m: 1 },
+            { p: "Procedure: review sales after the year end of Leaholme inventory, agreeing to invoices and cash received, for evidence of existence and net realisable value.", m: 1 },
+            { p: "Procedure: inspect the insurance claim and any loss adjuster's report for the quantities and condition of inventory at the date of the flood.", m: 1 },
+            { p: "Procedure: compare the Leaholme figure with prior counts and the levels at the other sites, and review internal audit's findings on the records.", m: 1 },
+            { p: "Procedure: obtain a written representation on the Leaholme inventory, as support only.", m: 1 },
+            { p: "Report: if no sufficient appropriate evidence can be obtained, this is an inability to obtain evidence; the possible effect is material but not pervasive, so a qualified opinion 'except for the possible effects'.", m: 1 },
+            { p: "Report: the Basis for Qualified Opinion section explains that the auditor could not obtain evidence on inventory of $0.78m at Leaholme.", m: 1 }
+          ],
+          model: "Because the flood prevented a count at Leaholme, the auditor has no direct evidence of the existence or condition of $0.78m of inventory. The figure comes from perpetual records that internal audit found to differ from physical counts by up to 15%, so it could be wrong by more than $0.1m. The inventory is 12.2% of profit before tax and 2.1% of total assets, so it is material. There is also a valuation risk, as some stock may have been damaged by the flood beyond what has been written off. I would ask for a count at Leaholme now and reconcile it back to 31 March using records of goods received and dispatched since the year end. I would review sales of Leaholme inventory after the year end, agreeing them to invoices and cash received, which supports both existence and net realisable value. I would inspect the insurance claim and any loss adjuster's report for the quantities and condition of goods at the time of the flood, and compare the figure with earlier counts and stock levels at the other sites. A written representation on the inventory would support, but not replace, this evidence. If sufficient appropriate evidence cannot be obtained, the auditor is unable to obtain evidence on a material balance. The possible effect is material but not pervasive, so the opinion would be qualified 'except for the possible effects', with a Basis for Qualified Opinion section explaining that evidence over the $0.78m could not be obtained.",
+          rev: []
+        },
+        {
+          id: "cr-e5-01-3", type: "write", marks: 6, diff: 2,
+          stem: "For the legal claim: discuss the issue, including an assessment of materiality; describe the audit procedures you should perform; and describe the impact on the auditor's report, assuming the auditor agrees with the treatment and disclosure.",
+          guide: [
+            { p: "Under IAS 37 a claim that is possible but not probable is a contingent liability: no provision, but disclosure of its nature and estimated effect.", m: 1 },
+            { p: "The treatment appears correct if the lawyers' view is supported; if success became probable, a provision would be needed.", m: 1 },
+            { p: "$3.2m is 50% of profit before tax and 8.4% of total assets, so very material.", m: 1 },
+            { p: "Procedure: with the directors' permission, write to Quarrendon's lawyers asking for their assessment of the likely outcome and the possible amount.", m: 1 },
+            { p: "Procedure: read correspondence with Brightline and its lawyers, and board minutes, for the latest position and any offer to settle.", m: 1 },
+            { p: "Procedure: review note 24 against IAS 37 for adequate disclosure of the nature, estimated effect and uncertainties, and obtain a written representation that all claims are disclosed.", m: 1 },
+            { p: "Report: the treatment and disclosure are appropriate, so there is no misstatement and the opinion is unmodified.", m: 1 },
+            { p: "Report: as the claim is fundamental to users' understanding, an Emphasis of Matter paragraph is added, with its own heading, referring to note 24.", m: 1 },
+            { p: "Report: the paragraph states that the opinion is not modified in respect of this matter; Quarrendon is not listed, so key audit matters are not required.", m: 1 }
+          ],
+          model: "As the lawyers think success is possible but not probable, IAS 37 treats the claim as a contingent liability: no provision is made, but its nature, an estimate of its financial effect and the uncertainties must be disclosed. The directors' treatment therefore appears correct, provided the lawyers' view is supported; if success became probable a provision would be needed. The claim of $3.2m is 50% of profit before tax and 8.4% of total assets, so it is highly material. With the directors' permission I would write to Quarrendon's lawyers for their view of the likely outcome and amount, and read correspondence with Brightline and the board minutes for the latest position or any settlement offer. I would check note 24 against IAS 37's disclosure requirements and obtain a written representation that all known claims have been disclosed. As the treatment and disclosure are appropriate, the opinion would be unmodified. Because the partner judges the claim fundamental to users' understanding, an Emphasis of Matter paragraph would be included under its own heading, referring to note 24 and stating that the opinion is not modified in respect of the matter. Quarrendon is not listed, so no key audit matters section is required.",
+          rev: []
+        }
+      ],
+      rev: []
+    },
+    {
+      id: "cr-e5-02", area: "e", o: ["e5a", "e5c", "e5d", "e5e"],
+      scenario: "You are an audit manager at Corran Whitby & Co, finishing the audit of Ambergate plc, a listed chain of home furnishing stores, for the year ended 30 June 20X7. The draft financial statements show revenue of $210m, profit before tax of $18.0m and total assets of $160m. The auditor's report is due to be signed on 22 September 20X7. Store fit-outs: on 1 July 20X6 the directors increased the useful life of store fit-outs (shelving, lighting and displays) from five to ten years, saying 'the fit-outs last longer than we thought'. This reduced the depreciation charge for the year by $2.4m. The audit team found that Ambergate has refitted every store roughly every five or six years for the past decade, and its budget for 20X8 includes refits of 30 stores whose fit-outs are only four or five years old. Fire at the distribution centre: on 16 August 20X7 a fire destroyed Ambergate's main distribution centre, which had a carrying amount of $22m at the year end. The building was insured, but the insurers have not yet said how much they will pay, and deliveries to stores are now running from a temporary site at higher cost. The directors have disclosed the fire as a non-adjusting event in note 31, with an estimate of its financial effect. The audit team agrees that the disclosure is adequate. Customer confirmation: Ambergate's largest trade customer, Halloway Hotels, owed $5.1m at the year end for furniture supplied under a contract. The directors refused to let the auditor send a confirmation request to Halloway, saying the relationship is 'at a delicate stage'. The audit team has not yet been able to obtain other evidence on the balance.",
+      table: {
+        caption: "Ambergate plc: draft figures, year ended 30 June 20X7",
+        head: ["Item", "$m"],
+        rows: [["Revenue", "210.0"], ["Profit before tax", "18.0"], ["Total assets", "160.0"], ["Reduction in depreciation from the change in useful life", "2.4"], ["Carrying amount of the distribution centre at 30 June 20X7", "22.0"], ["Receivable from Halloway Hotels", "5.1"]]
+      },
+      items: [
+        {
+          id: "cr-e5-02-1", type: "write", marks: 5, diff: 1,
+          stem: "Explain what key audit matters are, how the auditor of Ambergate plc decides which matters are key audit matters, and what the description of each key audit matter in the auditor's report should include.",
+          guide: [
+            { p: "Key audit matters are those matters that, in the auditor's professional judgement, were of most significance in the audit of the current period's statements.", m: 1 },
+            { p: "They must be communicated in the report of a listed entity such as Ambergate, in a separate Key Audit Matters section (ISA 701).", m: 1 },
+            { p: "They are selected from the matters communicated to those charged with governance.", m: 1 },
+            { p: "The auditor considers areas of higher assessed risk of material misstatement or significant risks.", m: 1 },
+            { p: "The auditor considers significant judgements, including accounting estimates with high estimation uncertainty, such as the useful life of fit-outs.", m: 1 },
+            { p: "The auditor considers the effect of significant events or transactions in the period, such as the fire.", m: 1 },
+            { p: "Each description explains why the matter was considered one of most significance and how it was addressed in the audit.", m: 1 },
+            { p: "Each description refers to the related disclosure in the financial statements, where there is one.", m: 1 },
+            { p: "Key audit matters are not a substitute for a modified opinion or for required disclosures, and are not separate opinions on individual matters.", m: 1 }
+          ],
+          model: "Key audit matters are the matters that, in the auditor's professional judgement, were of most significance in the audit of the current period's financial statements. ISA 701 requires them to be communicated in a separate Key Audit Matters section of the report of a listed entity such as Ambergate. The auditor selects them from the matters communicated to those charged with governance, considering areas of higher assessed risk of material misstatement or significant risks; areas of significant auditor judgement about areas of significant management judgement, including estimates with high uncertainty, such as the useful life of the fit-outs; and the effect on the audit of significant events or transactions in the period. Each key audit matter is described under its own heading, explaining why it was one of the most significant matters and how the audit addressed it, with a reference to any related disclosure in the statements. Key audit matters are not a substitute for a modified opinion or for disclosures the framework requires, and they are not a separate opinion on individual matters.",
+          rev: []
+        },
+        {
+          id: "cr-e5-02-2", type: "write", marks: 6, diff: 2,
+          stem: "For the store fit-outs: discuss the issue, including an assessment of materiality; describe the audit procedures you should perform; and describe the impact on the auditor's report if the issue remains unresolved.",
+          guide: [
+            { p: "Under IAS 16 useful lives must be reviewed each year and should reflect the period the assets are expected to be used; a change is a change in accounting estimate, applied from the date of change.", m: 1 },
+            { p: "The ten-year life is not supported: stores are refitted every five or six years and the 20X8 budget plans refits of fit-outs only four or five years old.", m: 1 },
+            { p: "Depreciation is understated and property, plant and equipment and profit overstated by up to $2.4m: 13.3% of profit before tax and 1.5% of total assets, so material.", m: 1 },
+            { p: "There is a risk the change was made to boost profit, so professional scepticism is needed.", m: 1 },
+            { p: "Procedure: discuss with the directors the evidence for the longer life and obtain any technical or surveyor reports supporting it.", m: 1 },
+            { p: "Procedure: review the history of refits and the 20X8 budget and board minutes, comparing actual fit-out lives with the new estimate.", m: 1 },
+            { p: "Procedure: recalculate depreciation on a five- or six-year life to quantify the misstatement, and check disclosure of the change in estimate.", m: 1 },
+            { p: "Procedure: compare the useful lives used by similar retailers.", m: 1 },
+            { p: "Report: if the directors will not revert to a supportable life, the misstatement is material but confined to non-current assets and depreciation, so not pervasive: a qualified 'except for' opinion.", m: 1 },
+            { p: "Report: a Basis for Qualified Opinion section describes the misstatement and quantifies it; as Ambergate is listed, this matter is explained there rather than as a key audit matter.", m: 1 }
+          ],
+          model: "IAS 16 requires useful lives to be reviewed each year so that they reflect the period over which the assets are expected to be used; a change is a change in accounting estimate applied from the date of change. The directors' new ten-year life is not supported by the evidence: Ambergate has refitted stores every five or six years, and its 20X8 budget plans refits of fit-outs only four or five years old. Depreciation is therefore understated, and both property, plant and equipment and profit overstated, by up to $2.4m, which is 13.3% of profit before tax and 1.5% of total assets, so the matter is material. As the change boosts profit, the team should apply professional scepticism. I would discuss the basis for the change with the directors and obtain any technical evidence they hold, review the history of refits, the 20X8 budget and board minutes, and compare the new life with that used by similar retailers. I would recalculate depreciation on a five- or six-year life to quantify the misstatement and check how the change has been disclosed. If the directors refuse to revert to a supportable life, the misstatement is material but confined to non-current assets and the depreciation charge, so it is not pervasive. The opinion would be qualified 'except for', with a Basis for Qualified Opinion section describing and quantifying the misstatement.",
+          rev: []
+        },
+        {
+          id: "cr-e5-02-3", type: "write", marks: 5, diff: 2,
+          stem: "For the fire at the distribution centre: discuss the issue, describe the audit procedures you should perform, and describe the impact on the auditor's report.",
+          guide: [
+            { p: "The fire happened after the year end and gives no evidence of conditions at 30 June, so under IAS 10 it is a non-adjusting event: no change to the figures, but disclosure of its nature and estimated effect.", m: 1 },
+            { p: "The centre's carrying amount of $22m is 13.8% of total assets and the loss could be large against profit of $18.0m, so it is material.", m: 1 },
+            { p: "Consider whether the fire, the uncertain insurance and higher costs cast doubt on going concern; if not, no further effect.", m: 1 },
+            { p: "Procedure: inspect the insurance policy and correspondence with the insurers to assess the likely recovery.", m: 1 },
+            { p: "Procedure: review board minutes and post year end management accounts for the effect on operations and costs of the temporary site.", m: 1 },
+            { p: "Procedure: check note 31 against IAS 10 and obtain a written representation that all subsequent events have been disclosed.", m: 1 },
+            { p: "Report: as the event is properly disclosed, the opinion is not modified for it.", m: 1 },
+            { p: "Report: if the auditor judges it fundamental to users' understanding and has not made it a key audit matter, an Emphasis of Matter paragraph refers to note 31 and states the opinion is not modified; if it is a key audit matter, it is described in that section instead.", m: 1 }
+          ],
+          model: "The fire took place after the year end and does not give evidence of conditions at 30 June 20X7, so under IAS 10 it is a non-adjusting event: the figures are not changed, but its nature and an estimate of its financial effect must be disclosed. The distribution centre's carrying amount of $22m is 13.8% of total assets, and the loss could be large against profit of $18.0m, so the matter is material. The auditor should also consider whether the fire, together with the uncertain insurance recovery and higher delivery costs, casts doubt on going concern. I would inspect the insurance policy and correspondence with the insurers to judge the likely recovery, review board minutes and management accounts since the year end for the effect on operations and costs, check note 31 against IAS 10, and obtain a written representation that all subsequent events have been disclosed. As the event is properly disclosed, the opinion is not modified. If the auditor judges the fire fundamental to users' understanding, it should be highlighted: as Ambergate is listed, it would be described in the Key Audit Matters section if chosen as one; otherwise an Emphasis of Matter paragraph would refer to note 31 and state that the opinion is not modified.",
+          rev: []
+        },
+        {
+          id: "cr-e5-02-4", type: "write", marks: 4, diff: 3,
+          stem: "For the Halloway Hotels receivable: explain the issue, including materiality, the alternative procedures the auditor should attempt, and the impact on the auditor's report if no sufficient appropriate evidence can be obtained.",
+          guide: [
+            { p: "The refusal is a limitation imposed by management: the auditor considers whether the reason is valid and whether it suggests a risk such as fraud or a dispute.", m: 1 },
+            { p: "$5.1m is 28.3% of profit before tax and 3.2% of total assets, so the balance is material.", m: 1 },
+            { p: "Alternative procedure: agree cash received from Halloway after the year end to bank statements and remittances.", m: 1 },
+            { p: "Alternative procedure: agree the balance to the contract, sales invoices and signed delivery notes for the furniture supplied.", m: 1 },
+            { p: "Communicate the refusal to those charged with governance, the audit committee.", m: 1 },
+            { p: "Report: if no other evidence is obtained, the possible effect is material but not pervasive: a qualified opinion 'except for the possible effects', with a Basis for Qualified Opinion section explaining the limitation.", m: 1 }
+          ],
+          model: "The directors' refusal to allow a confirmation is a limitation imposed by management. The auditor must consider whether the reason given is valid and whether it points to a risk such as a dispute or fraud. The receivable of $5.1m is 28.3% of profit before tax and 3.2% of total assets, so it is material. The auditor should attempt alternative procedures: agreeing cash received from Halloway after the year end to bank statements and remittance advices, and agreeing the balance to the contract, sales invoices and signed delivery notes. The refusal should be communicated to the audit committee. If sufficient appropriate evidence still cannot be obtained, the possible effect is material but confined to receivables, so not pervasive. The opinion would be qualified 'except for the possible effects', with a Basis for Qualified Opinion section explaining that the auditor could not obtain evidence about the $5.1m balance.",
+          rev: []
+        }
+      ],
+      rev: []
+    }
+  ]
+};

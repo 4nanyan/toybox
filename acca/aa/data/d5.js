@@ -540,7 +540,7 @@
           answer: 2,
           wrong: { 0: "The routines test every item in the file, but the file is not the whole population, so balances could be missed.", 1: "A difference between the file and the ledger is not evidence that debts are doubtful.", 3: "The ledger is not changed to fit an extract whose completeness is in doubt." },
           why: "Results are only as good as the data. A file that does not agree to the ledger may leave out balances, so the auditor finds the cause and obtains a complete extract before drawing conclusions from the routines.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d5-01-4", type: "match", marks: 2, diff: 2,
@@ -571,7 +571,7 @@
           rev: ['solve', 'fact']
         }
       ],
-      rev: ['fact']
+      rev: ['solve', 'fact']
     }
   ]
 };

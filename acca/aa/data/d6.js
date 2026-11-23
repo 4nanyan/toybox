@@ -921,7 +921,7 @@
       answer: 0,
       wrong: { 1: "ISA 402 permits a reference that helps explain a modification; it does not require one.", 2: "A modified opinion is exactly the case in which a reference may be made.", 3: "The content of the auditor's report is the auditor's decision, not the directors'." },
       why: "ISA 402 allows the user auditor to refer to the service auditor's work where this is relevant to understanding a modified opinion. The report then states that the reference does not reduce the user auditor's responsibility.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "d6d-10", o: "d6d", type: "mc", marks: 2, diff: 2,
@@ -930,7 +930,7 @@
       answer: 1,
       wrong: { 0: "Key audit matters are reported for listed entities, and a matter giving rise to a modification is not described there.", 2: "Other information is the rest of the annual report, which the auditor reads but does not audit.", 3: "That section covers duties set by local law, not the reason for the modification." },
       why: "The Basis for Qualified Opinion section describes the matter that gives rise to the modification, so a reference that helps users understand it belongs there, together with the statement that it does not reduce the auditor's responsibility.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "d6d-11", o: "d6d", type: "mc", marks: 2, diff: 2,

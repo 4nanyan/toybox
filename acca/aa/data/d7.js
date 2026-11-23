@@ -279,7 +279,7 @@
       answer: 0,
       wrong: { 1: "Nothing has been spent, so no expenditure is missing.", 2: "No playground asset has been recorded yet.", 3: "The cash has been received and is in the bank." },
       why: "The trust is entitled to the grant only as the condition is met, and with no decision to build there is no assurance it will be. Until then the $50,000 is a liability (deferred income or repayable), so showing it all as income overstates income and omits the liability. The auditor reads the agreement and the trustees' minutes.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "d7a-18", o: "d7a", type: "mc", marks: 2, diff: 2,
