@@ -71,7 +71,7 @@
         kind: "compare", title: "The five components of internal control",
         cols: ["Kind", "Example"],
         rows: [
-          { h: "Control environment", cols: null, cells: ["Indirect", "Board enforces a code of conduct"] },
+          { h: "Control environment", cells: ["Indirect", "Board enforces a code of conduct"] },
           { h: "Risk assessment process", cells: ["Indirect", "Finance team reviews new reporting risks"] },
           { h: "Monitoring of controls", cells: ["Indirect", "Internal audit tests branch controls"] },
           { h: "Information system and communication", cells: ["Mostly direct", "Ledgers, journals, policy manuals"] },
