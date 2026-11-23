@@ -109,9 +109,19 @@
       if (pool.length) mt.push({ m: pool[Math.floor(rnd() * pool.length)].m, area, section: 'B' });
     }
     if (mt.length < plan.mtq) return null;
-    // Section C (Applied Skills): the constructed-response questions, one per area named in plan.crAreas
-    const cr = [];
-    for (const area of shuffle((plan.crAreas || []).filter(a => (bank.cr || []).some(x => x.area === a)), rnd)) {
+    // Section C (Applied Skills): the constructed-response questions, one per area named in plan.crAreas; or, when the
+    // exam sets them at different marks (plan.crMarksList, e.g. 30, 20, 20), one of each size, from different areas
+    // where it can
+    const cr = [], total = m => m.items.reduce((s, q) => s + q.marks, 0);
+    if (Array.isArray(plan.crMarksList) && new Set(plan.crMarksList).size > 1) {
+      const used = new Set(), areasUsed = new Set();
+      for (const want of plan.crMarksList.slice(0, plan.cr || 0)) {
+        const pool = shuffle((bank.cr || []).filter(x => total(x.m) === want && !used.has(x.m.id)), rnd);
+        const x = pool.find(y => !areasUsed.has(y.area)) || pool[0];
+        if (!x) break;
+        used.add(x.m.id); areasUsed.add(x.area); cr.push({ m: x.m, area: x.area, section: 'C' });
+      }
+    } else for (const area of shuffle((plan.crAreas || []).filter(a => (bank.cr || []).some(x => x.area === a)), rnd)) {
       if (cr.length >= (plan.cr || 0)) break;
       const pool = bank.cr.filter(x => x.area === area);
       cr.push({ m: pool[Math.floor(rnd() * pool.length)].m, area, section: 'C' });

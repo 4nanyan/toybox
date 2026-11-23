@@ -70,9 +70,9 @@ function checkQ(q, where, partId, inMtq) {
   // to all but 4 of the question's marks; whole marks)
   // (inMtq === 'cr': a task of a Section C constructed-response question, worth up to the question's marks)
   const inCr = inMtq === 'cr';
-  const taskMax = inCr ? BT.meta.exam.crMarks : BT.meta.exam.mtqMarks - 4;
+  const taskMax = inCr ? Math.max(...(BT.meta.exam.crMarksList || [BT.meta.exam.crMarks])) : BT.meta.exam.mtqMarks - 4;
   // (FR's Section B cases are five objective test questions of 2 marks, as ACCA sets them)
-  if (PAPER === 'fr' && inMtq === true && q.marks !== 2) err(where, 'an FR Section B case question is worth 2 marks');
+  if (BT.meta.exam.mtqTaskMarks && inMtq === true && q.marks !== BT.meta.exam.mtqTaskMarks) err(where, `a case question is worth ${BT.meta.exam.mtqTaskMarks} marks`);
   // (LW: a 4-mark grid task, as two of the specimen's case studies have)
   const lw4 = PAPER === 'lw' && inMtq && q.marks === 4 && q.type === 'match';
   if (MA ? (inMtq ? !(Number.isInteger(q.marks) && q.marks >= 1 && q.marks <= taskMax) : q.marks !== 2) : q.marks !== 1 && q.marks !== 2 && !lw4) err(where, MA ? `marks: 2 in Section A, 1-${taskMax} for a task` : 'marks must be 1 or 2 (LW: a 4-mark grid task)');
@@ -265,7 +265,8 @@ for (const f of partFiles) {
       if (q.id !== `${m.id}-${k + 1}`) err(where, `item ${k + 1} id must be ${m.id}-${k + 1}`);
       if (!checkQ(q, `${where}-${k + 1}`, id, 'cr')) allLive = false; sum += q.marks || 0;
     });
-    if (sum !== X.crMarks) err(where, `tasks add up to ${sum}, not ${X.crMarks}`);
+    const allowed = Array.isArray(X.crMarksList) ? X.crMarksList : [X.crMarks];
+    if (!allowed.includes(sum)) err(where, `tasks add up to ${sum}, not ${allowed.join(' or ')}`);
     stats.cr = (stats.cr || 0) + 1;
     if (allLive && Array.isArray(m.rev) && m.rev.includes('solve') && m.rev.includes('fact')) stats.crLive = (stats.crLive || 0) + 1;
   });

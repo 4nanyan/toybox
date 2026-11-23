@@ -37,8 +37,9 @@
   }
 
   function intro() {
-    const plan = A.mockPlan(b), X = b.P.meta.exam, marks = plan.otq2 * 2 + plan.otq1 + plan.mtq * X.mtqMarks + (plan.cr || 0) * (X.crMarks || 0);
-    const examMarks = X.otq2 * 2 + X.otq1 + X.mtq * X.mtqMarks + (X.cr || 0) * (X.crMarks || 0);
+    const plan = A.mockPlan(b), X = b.P.meta.exam, marks = plan.otq2 * 2 + plan.otq1 + plan.mtq * X.mtqMarks + (plan.crMarksList || []).reduce((s, m) => s + m, 0);
+    const examMarks = A.examMarksOf(X), sn = s => A.secName(X, s), crList = A.crMarksOf(X), crSum = crList.reduce((s, m) => s + m, 0);
+    const crSizes = list => (new Set(list).size > 1 ? `of ${list.join(', ')} marks` : `of ${list[0]} marks`);
     const areas = Object.keys(plan.weight).map(a => a.toUpperCase()).join(', ');
     const rule = (pic, t) => `<li>${svg(PIC[pic])}<span>${t}</span></li>`;
     page.innerHTML = `<section class="po-hero">
@@ -48,14 +49,14 @@
       </section>
       <ul class="mk-rules">
         ${rule('list', `Section A: ${plan.otq2 + plan.otq1} objective test questions (${plan.otq1 ? `${plan.otq2} of 2 marks, ${plan.otq1} of 1 mark` : '2 marks each'})`)}
-        ${plan.mtq ? rule('layers', `Section B: ${plan.mtq} ${X.cr ? 'case' : 'multi-task question'}${plan.mtq > 1 ? 's' : ''} of ${X.mtqMarks} marks`) : ''}
-        ${plan.cr ? rule('list', `Section C: ${plan.cr} constructed-response question${plan.cr > 1 ? 's' : ''} of ${X.crMarks} marks: figures to complete and answers to write, which you mark yourself against the marking guide after you submit`) : ''}
+        ${plan.mtq ? rule('layers', `Section ${sn('B')}: ${plan.mtq} ${X.cr ? 'case' : 'multi-task question'}${plan.mtq > 1 ? 's' : ''} of ${X.mtqMarks} marks`) : ''}
+        ${plan.cr ? rule('list', `Section ${sn('C')}: ${plan.cr} constructed-response question${plan.cr > 1 ? 's' : ''} ${crSizes(plan.crMarksList)}: figures to complete and answers to write, which you mark yourself against the marking guide after you submit`) : ''}
         ${rule('target', `Pass mark ${X.passMark}%`)}
         ${rule('eye', 'No answers are shown until you submit. You can move between questions and flag them.')}
         ${rule('clock', 'Leaving the page keeps your answers, and the clock runs on.')}
       </ul>
-      ${b.mtq.length && X.mtq ? `<button type="button" class="btn-soft mk-b" id="go-b">Section B only: ${Math.min(X.mtq, b.mtq.length)} multi-task question${Math.min(X.mtq, b.mtq.length) > 1 ? 's' : ''}, ${Math.round(X.minutes * X.mtqMarks / examMarks) * Math.min(X.mtq, b.mtq.length)} minutes</button>` : ''}
-      ${(b.cr || []).length && X.cr ? `<button type="button" class="btn-soft mk-b" id="go-c">Section C only: ${Math.min(X.cr, b.cr.length)} constructed-response question${Math.min(X.cr, b.cr.length) > 1 ? 's' : ''}, ${Math.round(X.minutes * X.crMarks / examMarks) * Math.min(X.cr, b.cr.length)} minutes</button>` : ''}
+      ${b.mtq.length && X.mtq ? `<button type="button" class="btn-soft mk-b" id="go-b">Section ${sn('B')} only: ${Math.min(X.mtq, b.mtq.length)} multi-task question${Math.min(X.mtq, b.mtq.length) > 1 ? 's' : ''}, ${Math.round(X.minutes * X.mtqMarks / examMarks) * Math.min(X.mtq, b.mtq.length)} minutes</button>` : ''}
+      ${(b.cr || []).length && X.cr ? `<button type="button" class="btn-soft mk-b" id="go-c">Section ${sn('C')} only: ${Math.min(X.cr, b.cr.length)} constructed-response question${Math.min(X.cr, b.cr.length) > 1 ? 's' : ''}, ${Math.round(X.minutes * crSum / examMarks)} minutes</button>` : ''}
       ${plan.full ? '' : `<p class="note-box">The full exam needs every area. Until they are all in, this paper covers area ${areas} at the exam's pace (${X.minutes} minutes for ${examMarks} marks)${plan.mtq < X.mtq ? `; Section B's multi-task questions come from area ${(X.mtqAreas || []).map(a => a.toUpperCase()).join(', ')}` : ''}.</p>`}`;
     document.getElementById('go').onclick = () => {
       const seed = (Date.now() ^ Math.floor(Math.random() * 1e9)) >>> 0;
@@ -80,11 +81,14 @@
     // Section C by itself, the same way: the exam's constructed-response questions, one from each area that has one
     const gc = document.getElementById('go-c');
     if (gc) gc.onclick = () => {
-      const seed = (Date.now() ^ Math.floor(Math.random() * 1e9)) >>> 0, rnd = E.rng(seed), seen = new Set(), pick = [];
-      E.shuffle(b.cr, rnd).forEach(x => { if (pick.length < X.cr && !seen.has(x.area)) { seen.add(x.area); pick.push(x); } });
-      E.shuffle(b.cr, rnd).forEach(x => { if (pick.length < X.cr && !pick.includes(x)) pick.push(x); });
-      paper = { seed, plan: { otq2: 0, otq1: 0, mtq: 0, cr: pick.length }, items: pick.map(x => ({ m: x.m, area: x.area, section: 'C' })) };
-      run = { kind: 'C', seed, plan: paper.plan, full: false, start: Date.now(), minutes: Math.round(X.minutes * X.crMarks / examMarks) * pick.length, items: paper.items.map(it => ({ s: 'C', id: it.m.id })), resps: paper.items.map(() => null), flags: [], cur: 0 };
+      const seed = (Date.now() ^ Math.floor(Math.random() * 1e9)) >>> 0, rnd = E.rng(seed);
+      // (the exam's own mix: one of each size where the sizes differ, else one per area)
+      const built = E.buildMock({ questions: [], mtq: [], cr: b.cr, weight: {} }, { otq2: 0, otq1: 0, mtq: 0, cr: X.cr, crMarksList: crList, crAreas: X.crAreas }, seed);
+      let pick = built ? built.items : [];
+      if (!pick.length) { const seen = new Set(), p = []; E.shuffle(b.cr, rnd).forEach(x => { if (p.length < X.cr && !seen.has(x.area)) { seen.add(x.area); p.push(x); } }); pick = p.map(x => ({ m: x.m, area: x.area, section: 'C' })); }
+      const marksC = pick.reduce((s, it) => s + it.m.items.reduce((t, q) => t + q.marks, 0), 0);
+      paper = { seed, plan: { otq2: 0, otq1: 0, mtq: 0, cr: pick.length }, items: pick };
+      run = { kind: 'C', seed, plan: paper.plan, full: false, start: Date.now(), minutes: Math.round(X.minutes * marksC / examMarks), items: paper.items.map(it => ({ s: 'C', id: it.m.id })), resps: paper.items.map(() => null), flags: [], cur: 0 };
       save(); exam();
     };
   }
@@ -93,7 +97,7 @@
   const mmss = ms => { const s = Math.max(0, Math.ceil(ms / 1000)); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`; };
 
   function exam() {
-    title.textContent = run.kind === 'B' ? 'Section B practice' : run.kind === 'C' ? 'Section C practice' : run.full ? 'Mock exam' : 'Mini mock';
+    title.textContent = run.kind === 'B' ? `Section ${A.secName(b.P.meta.exam, 'B')} practice` : run.kind === 'C' ? `Section ${A.secName(b.P.meta.exam, 'C')} practice` : run.full ? 'Mock exam' : 'Mini mock';
     timeEl.hidden = false;
     clearInterval(tick);
     const t = () => { const l = left(); timeEl.textContent = mmss(l); timeEl.classList.toggle('low', l < 5 * 60000); if (l <= 0) submit(true); };
@@ -112,13 +116,13 @@
     shown = i;
     run.cur = i; save();
     const it = paper.items[i], n = paper.items.length;
-    sub.textContent = `Question ${i + 1} of ${n} · Section ${it.section}`;
+    sub.textContent = `Question ${i + 1} of ${n} · Section ${A.secName(b.P.meta.exam, it.section)}`;
     const nav = paper.items.map((_, k) => `<button type="button" data-k="${k}" class="${k === i ? 'cur' : ''} ${isDone(k) ? 'done' : ''} ${run.flags.includes(k) ? 'flag' : ''}" aria-label="Question ${k + 1}${isDone(k) ? ', answered' : ''}${run.flags.includes(k) ? ', flagged' : ''}">${k + 1}</button>`).join('');
     const marks = it.section === 'A' ? it.q.marks : it.m.items.reduce((s, q) => s + q.marks, 0);
     const mk = m => `${m} mark${m > 1 ? 's' : ''}`, flagged = run.flags.includes(i);
     const ask = (q, k) => `${E.stemHtml(q)}<p class="aq-task">${esc(E.task(q))}</p><div id="a${k}"></div>`;
     page.innerHTML = `<nav class="mock-nav" aria-label="Questions">${nav}</nav>
-      <section class="mock-q"><div class="aq-top"><span class="chip ref">Section ${it.section}</span><span class="chip">${mk(marks)}</span><span class="aq-of">${i + 1} / ${n}</span></div>
+      <section class="mock-q"><div class="aq-top"><span class="chip ref">Section ${A.secName(b.P.meta.exam, it.section)}</span><span class="chip">${mk(marks)}</span><span class="aq-of">${i + 1} / ${n}</span></div>
       ${it.section === 'A' ? ask(it.q, 0)
         : `<div class="aq-stem"><p class="aq-case">${esc(it.m.scenario)}</p>${E.figHtml(it.m)}</div>${it.m.items.map((q, k) => `<div class="mtq-part"><div class="aq-top"><span class="chip">Part ${k + 1} of ${it.m.items.length}</span><span class="chip">${mk(q.marks)}</span></div>${ask(q, k)}</div>`).join('')}`}
       </section>
@@ -180,7 +184,7 @@
       ${writes ? '<div class="note-box mk-mark"><p>Your written answers count once you mark them: open the answers and tick each point of the marking guide your answer makes. The score updates as you tick.</p><button type="button" class="btn-solid" id="mark-now">Mark my written answers</button></div>' : ''}
       <section class="res-card ${res.pass ? 'pass' : ''}" id="res-card">${head(res)}</section>
       <h2 class="sec-h">By section</h2>
-      <div class="res-bars" id="res-sec">${['A', 'B', 'C'].filter(s => res.section[s] && res.section[s][1]).map(s => bar(`Section ${s}`, res.section[s][0], res.section[s][1])).join('')}</div>
+      <div class="res-bars" id="res-sec">${['A', 'B', 'C'].filter(s => res.section[s] && res.section[s][1]).map(s => bar(`Section ${A.secName(X, s)}`, res.section[s][0], res.section[s][1])).join('')}</div>
       <h2 class="sec-h">By area</h2>
       <div class="res-bars" id="res-area">${Object.keys(res.area).sort().map(a => bar(`Area ${a.toUpperCase()}`, res.area[a][0], res.area[a][1])).join('')}</div>
       <p class="res-key">The tick on each bar is the pass mark (${X.passMark}%).</p>
@@ -191,7 +195,7 @@
     const remark = () => {
       const r2 = E.scoreMock(done.paper, done.resps, X.passMark);
       const card = document.getElementById('res-card'); card.className = `res-card ${r2.pass ? 'pass' : ''}`; card.innerHTML = head(r2);
-      document.getElementById('res-sec').innerHTML = ['A', 'B', 'C'].filter(s => r2.section[s] && r2.section[s][1]).map(s => bar(`Section ${s}`, r2.section[s][0], r2.section[s][1])).join('');
+      document.getElementById('res-sec').innerHTML = ['A', 'B', 'C'].filter(s => r2.section[s] && r2.section[s][1]).map(s => bar(`Section ${A.secName(X, s)}`, r2.section[s][0], r2.section[s][1])).join('');
       document.getElementById('res-area').innerHTML = Object.keys(r2.area).sort().map(a => bar(`Area ${a.toUpperCase()}`, r2.area[a][0], r2.area[a][1])).join('');
       if (done.rec) { Object.assign(done.rec, { pct: r2.pct, got: r2.got, max: r2.max, area: r2.area, section: r2.section }); A.replaceLastMock(done.rec); }
     };

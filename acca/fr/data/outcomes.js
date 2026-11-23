@@ -26,7 +26,7 @@ window.ACCA_FR = {
     // report's two questions were one on interpretation, one on preparing statements); Sections A and B may come from
     // any area; pass mark 50%. The engine has no constructed-response question yet: cr and crMarks record the
     // Section C questions, and a mock that leaves them out is marked out of 60
-    exam: { minutes: 180, passMark: 50, otq2: 15, otq1: 0, mtq: 3, mtqMarks: 10, cr: 2, crMarks: 20, crAreas: ['c', 'd'] }
+    exam: { minutes: 180, passMark: 50, otq2: 15, otq1: 0, mtq: 3, mtqMarks: 10, cr: 2, crMarks: 20, crAreas: ['c', 'd'], mtqTaskMarks: 2 }
   },
   areas: [
     {
