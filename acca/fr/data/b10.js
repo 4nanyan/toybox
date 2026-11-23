@@ -434,7 +434,7 @@
       stem: "Under IFRS 15, when has a customer obtained control of an asset?",
       options: [
         "When it can direct the asset's use and obtain substantially all its remaining benefits",
-        "When it has signed the contract",
+        "When it has signed a contract that names it as the buyer of the asset at an agreed price",
         "When the seller has issued an invoice",
         "When it has paid in full"
       ],
@@ -667,7 +667,7 @@
         "Revenue is recognised only when the system goes live",
         "Revenue is recognised over time, because the customer controls the work as it is created",
         "Revenue is recognised when the customer pays the final bill",
-        "Revenue is recognised over time only if the contract lasts over a year"
+        "Revenue is recognised over time, but only if the contract is expected to last for more than one year"
       ],
       answer: 1,
       wrong: { 0: "The customer already controls the work in progress, so waiting for go-live is wrong.", 2: "Payment timing does not decide when control passes.", 3: "Contract length is not a test." },
@@ -720,7 +720,7 @@
       id: "b10c-03", o: "b10c", type: "mc", marks: 2, diff: 2,
       stem: "Hawkshead Co pays a $5,000 commission on signing a 6-month contract. What does IFRS 15 allow?",
       options: [
-        "The commission must be capitalised and amortised over 6 months",
+        "The commission must be capitalised and amortised over the 6 months of the contract, as it is incremental",
         "The commission must be added to the contract's revenue",
         "The commission may be expensed when incurred, because the amortisation period is one year or less",
         "The commission must be deducted from the transaction price"
@@ -775,7 +775,7 @@
       stem: "How is a contract cost asset amortised?",
       options: [
         "On a systematic basis consistent with the transfer of the related goods or services",
-        "Always over five years",
+        "Always over five years, or over the contract term if that is shorter than five years",
         "In full in the year the contract is signed",
         "Only when the contract ends"
       ],
@@ -857,7 +857,7 @@
       id: "b10c-14", o: "b10c", type: "mc", marks: 2, diff: 2,
       stem: "Ormside Co pays $3,000 for staff to travel to a client's offices to pitch for a contract, which it then wins. How is the $3,000 treated?",
       options: [
-        "Capitalised as an incremental cost of obtaining the contract",
+        "Capitalised as an incremental cost of obtaining the contract, because the contract was won",
         "Capitalised as a cost to fulfil the contract",
         "Deducted from the revenue on the contract",
         "Expensed, because it would have been incurred even if the contract had been lost"
@@ -923,7 +923,7 @@
       options: [
         "As a sale, with revenue for the price received",
         "As a lease under IFRS 16",
-        "As a sale, with a provision for the repurchase",
+        "As a sale, with a provision for the expected cost of buying the inventory back next year",
         "As a financing arrangement: the inventory stays and the cash is a liability"
       ],
       answer: 3,
@@ -1020,7 +1020,7 @@
       stem: "In a sale and repurchase treated as a financing arrangement, what does the seller show in the statement of profit or loss over the term?",
       options: [
         "Revenue for the sale price and a cost for the asset",
-        "A gain on sale of the difference between price and carrying amount",
+        "A gain on sale for the difference between the sale price and the asset's carrying amount, recognised at once",
         "A finance cost for the difference between the repurchase price and the cash received",
         "Nothing until the asset is bought back"
       ],
@@ -1142,7 +1142,7 @@
         "Recognise the whole price when storage ends",
         "Consider whether storage is a separate obligation and allocate part of the price to it",
         "Treat the storage cost as a reduction of revenue",
-        "Recognise no revenue for the machine until it is delivered"
+        "Recognise no revenue for the machine until it is delivered at the end of the storage period"
       ],
       answer: 1,
       wrong: { 0: "Control of the machine has already passed, so its revenue is not deferred.", 2: "Storage is a service the customer receives, not a deduction from the price.", 3: "With the conditions met, the machine's revenue is recognised before delivery." },
@@ -1450,7 +1450,7 @@
           id: "mtq-b10-01-4", type: "mc", marks: 2, diff: 2,
           stem: "How are the commission and the bid legal fees treated in 20X5?",
           options: [
-            "Both are capitalised as contract cost assets",
+            "Both are capitalised as contract cost assets, as both were spent to win the contract",
             "Both are expensed when incurred",
             "The commission is expensed; the legal fees are capitalised",
             "The commission is capitalised and amortised with progress; the legal fees are expensed"
