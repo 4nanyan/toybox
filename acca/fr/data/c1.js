@@ -221,7 +221,7 @@
       answer: 1,
       wrong: { 0: "The accruals basis gives a better measure of performance; it is not why the past is a weak forecast.", 2: "Audited statements contain many estimates; an audit does not make them forward-looking.", 3: "Consolidated statements include the whole group." },
       why: "Financial statements are historical: they record what has happened, while users want to judge future profits and cash flows, which depend on changing conditions.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-02", o: "c1a", type: "mr", marks: 2, diff: 2,
@@ -236,7 +236,7 @@
       answer: [0, 2],
       wrong: { 1: "Preparing statements under IFRS does not make them less useful as a starting point.", 3: "An unmodified opinion means the past is fairly shown; it does not weaken the figures as a base.", 4: "Consistent policies help comparison; they do not make the figures less useful." },
       why: "A one-off gain will not recur, and losing a major customer changes next year's revenue: both mean 20X7's profit will not simply repeat.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-03", o: "c1a", type: "mc", marks: 2, diff: 2,
@@ -250,7 +250,7 @@
       answer: 1,
       wrong: { 0: "The losses are still shown, on a separate line, not removed.", 2: "The division has gone; there are no assets of it to restate for next year.", 3: "Discontinued operations are a single amount in profit or loss, not in other comprehensive income." },
       why: "IFRS 5 shows discontinued operations apart from continuing ones, so users can base forecasts on the part of the business that will still exist.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-04", o: "c1a", type: "mc", marks: 2, diff: 2,
@@ -264,7 +264,7 @@
       answer: 2,
       wrong: { 0: "Revenue and most costs are at current prices; it is depreciation and assets that are at old prices.", 1: "Companies with older assets are affected more, so the effect is not even.", 3: "Under historical cost, capital employed is at old cost, not current value." },
       why: "Old asset costs mean low depreciation (higher profit) and low capital employed, so ROCE looks higher than a business replacing its assets today would earn.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-05", o: "c1a", type: "match", marks: 2, diff: 2,
@@ -278,7 +278,7 @@
       cols: ["Overstates next year", "Understates next year"],
       answer: [0, 1, 0, 1],
       why: "A one-off gain and an ended contract will not recur, so this year's profit is too high a base. New capacity and a one-off cost mean next year should be better than this year shows.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-06", o: "c1a", type: "mc", marks: 2, diff: 1,
@@ -287,7 +287,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is false: historical cost is the original cost, not today's replacement cost.", 2: "Statement 1 is false, as historical cost shows the original price paid.", 3: "Statement 2 is true: trends help but changes in conditions can break them." },
       why: "Historical cost records what was paid when the asset was acquired. Trend analysis is useful but only as a starting point, since conditions change.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-07", o: "c1a", type: "mc", marks: 2, diff: 1,
@@ -296,7 +296,7 @@
       answer: 0,
       wrong: { 1: "Financial statements do not report future events; users must form their own view of those.", 2: "A forecast predicts the future; published statements report the past.", 3: "Budgets are internal plans for the future, not published financial statements." },
       why: "Financial statements are historical records of past performance and position, which is why they are a limited guide to the future.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-08", o: "c1a", type: "mc", marks: 2, diff: 2,
@@ -310,7 +310,7 @@
       answer: 0,
       wrong: { 1: "Only three months were included in 20X6; a full year in 20X7 adds about nine more months of revenue.", 2: "Acquisition costs are expensed in the year of the deal and do not reduce revenue.", 3: "The subsidiary's results are included in every later year, for the full year." },
       why: "A subsidiary is consolidated from the date control is gained. Twelve months in 20X7 instead of three will lift revenue without the existing business growing.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-09", o: "c1a", type: "mc", marks: 2, diff: 1,
@@ -324,7 +324,7 @@
       answer: 2,
       wrong: { 0: "New competition may lower future sales or margins, so the past may not repeat.", 1: "Higher interest rates will raise future finance costs above past levels.", 3: "Closing a factory changes the size of the business, so future results will differ." },
       why: "An audit gives assurance that the past is fairly shown. It is not a change in conditions, so it does not make past results less useful as a guide.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-10", o: "c1a", type: "mc", marks: 2, diff: 2,
@@ -333,7 +333,7 @@
       answer: 3,
       wrong: { 0: "This includes the one-off gain, which will not recur.", 1: "This adds the gain again instead of taking it out.", 2: "This is the one-off gain itself, not the profit from normal trading." },
       why: "Underlying profit, with the non-recurring gain removed, is $4.2m - $1.5m = $2.7m: the profit the business earned from its normal activities.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-11", o: "c1a", type: "mr", marks: 2, diff: 2,
@@ -348,7 +348,7 @@
       answer: [0, 2],
       wrong: { 1: "This is a measurement rule; it does not separate what will recur from what will not.", 3: "This is how transactions are first recorded; it does not help users look ahead.", 4: "This is a presentation choice for grants, with no bearing on forecasting." },
       why: "Separating discontinued operations and material one-off items lets users see which results come from activities that will continue.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-12", o: "c1a", type: "mc", marks: 2, diff: 2,
@@ -362,7 +362,7 @@
       answer: 2,
       wrong: { 0: "Being audited does not protect a ratio from a change in conditions.", 1: "Pelynt is a borrower: higher rates raise its finance costs, not its income.", 3: "Interest cover is profit divided by finance costs, which rise with the rate on a variable loan." },
       why: "Last year's interest cover reflects last year's rates. With higher rates on a variable loan, finance costs rise and cover is likely to fall.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-13", o: "c1a", type: "match", marks: 2, diff: 2,
@@ -376,7 +376,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "IFRS 5 separates discontinued operations so forecasts can start from the continuing business, and IAS 10 requires material non-adjusting events after the year end to be disclosed. Historical cost is what was paid, not current value, and nothing guarantees the future.",
-      rev: []
+      rev: ['fact']
     },
     // c1b: how financial statements can be shaped
     {
@@ -391,7 +391,7 @@
       answer: 0,
       wrong: { 1: "A properly applied change of policy under IAS 8 is not window dressing.", 2: "Correcting an error is required by IAS 8; it does not flatter the figures.", 3: "The term is about the figures, not the design of the report." },
       why: "Window dressing means timing or arranging transactions near the reporting date, often reversed afterwards, to improve the look of the year-end position.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-02", o: "c1b", type: "mr", marks: 2, diff: 2,
@@ -406,7 +406,7 @@
       answer: [0, 3],
       wrong: { 1: "A policy applied consistently every year is not a year-end arrangement.", 2: "Disclosing a contingent liability is required by IAS 37 and gives more information, not less.", 4: "Writing down inventory follows IAS 2 and lowers profit; it is not flattering." },
       why: "Holding back supplier payments and pushing collections just before the year end are timing moves that make cash and working capital look better on one day.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-03", o: "c1b", type: "mc", marks: 2, diff: 3,
@@ -420,7 +420,7 @@
       answer: 2,
       wrong: { 0: "Treleigh must buy the goods back, so control has not passed: it is not a sale.", 1: "A note does not cure recording a financing deal as revenue.", 3: "The inventory stays with Treleigh, and the liability starts at the $2.5m received." },
       why: "With an obligation to repurchase at more than the sale price, the deal is a financing arrangement: the cash is a loan, the inventory stays, and the $0.15m difference is interest.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-04", o: "c1b", type: "mc", marks: 2, diff: 1,
@@ -434,7 +434,7 @@
       answer: 1,
       wrong: { 0: "Longer lives lower depreciation, so both profit and carrying amount rise.", 2: "Lower depreciation leaves a higher carrying amount, not a lower one.", 3: "A change of useful life changes the depreciation charged from now on." },
       why: "Spreading cost over more years lowers each year's depreciation: profit and the carrying amount both rise. With no real change in use, this shapes the figures.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-05", o: "c1b", type: "match", marks: 2, diff: 2,
@@ -448,7 +448,7 @@
       cols: ["Raises profit", "Lowers profit"],
       answer: [0, 0, 1, 1],
       why: "Longer lives cut depreciation and a smaller allowance cuts the expense, raising profit. A bigger provision or inventory write-down is an extra expense, lowering profit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-06", o: "c1b", type: "mc", marks: 2, diff: 2,
@@ -462,7 +462,7 @@
       answer: 3,
       wrong: { 0: "A revaluation gain on property in use goes to other comprehensive income and the revaluation surplus, not profit or loss.", 1: "A revaluation changes no cash and repays no debt.", 2: "A higher capital employed and higher depreciation lower ROCE." },
       why: "The revaluation surplus increases equity while debt is unchanged, so debt to equity falls, helping the company stay within its covenant.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-07", o: "c1b", type: "mc", marks: 2, diff: 2,
@@ -471,7 +471,7 @@
       answer: 1,
       wrong: { 0: "This is the ratio before the payment.", 2: "This reduces current assets by $100,000 but forgets that current liabilities also fall.", 3: "This reduces current liabilities but forgets that the cash paid out also reduces current assets." },
       why: "After paying, current assets are $500,000 and current liabilities $300,000: $500,000 / $300,000 = 1.67:1. Paying debts raises a ratio above 1:1 without any real gain.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-08", o: "c1b", type: "mc", marks: 2, diff: 2,
@@ -480,7 +480,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is false: with recourse the risk stays with the company, so the receivables stay and the cash received is a liability.", 2: "Statement 2 is false: the receivables are not derecognised when their risk is kept.", 3: "Statement 1 is true: lessees recognise a right-of-use asset and a lease liability for most leases." },
       why: "IFRS 16 puts most lease debt on the statement of financial position. Factoring with recourse leaves the risks with the seller, so the receivables stay and a loan is shown.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-09", o: "c1b", type: "mr", marks: 2, diff: 2,
@@ -495,7 +495,7 @@
       answer: [0, 2],
       wrong: { 1: "Following IFRS is a duty, not a reason to flatter the figures.", 3: "An audit is a check on the figures, which works against shaping them.", 4: "A filing deadline does not reward a better-looking result." },
       why: "Profit-linked pay and a coming share issue both reward a higher profit or a stronger position, so they create pressure to shape the figures.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-10", o: "c1b", type: "mc", marks: 2, diff: 3,
@@ -509,7 +509,7 @@
       answer: 0,
       wrong: { 1: "Amortisation starts when the product is available for use and spreads the cost; profit is higher now.", 2: "Whether the criteria are met is a judgement, so similar projects can be treated differently.", 3: "The competitor has expensed its costs, so its retained earnings and equity are lower." },
       why: "Capitalising moves the cost from this year's profit to later years' amortisation. Because the IAS 38 criteria need judgement, it can be used to shape profit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-11", o: "c1b", type: "mc", marks: 2, diff: 2,
@@ -523,7 +523,7 @@
       answer: 2,
       wrong: { 0: "Delaying payments keeps cash in the bank at the year end.", 1: "The cash received raises the bank balance, though it should be shown as a loan.", 3: "Early collection turns receivables into cash at the year end, even if the discount costs more than it is worth." },
       why: "An impairment of goodwill reduces profit and assets but moves no cash, so the bank balance is unchanged. The other three each bring cash in, or keep it, at the year end.",
-      rev: []
+      rev: ['fact']
     },
     {
       id: "c1b-12", o: "c1b", type: "mc", marks: 2, diff: 2,
@@ -537,7 +537,7 @@
       answer: 3,
       wrong: { 0: "Setting up a provision is an expense, so this year's profit falls, not rises.", 1: "Creating and releasing provisions moves profit between years.", 2: "Releasing the excess provisions credits profit in later years." },
       why: "A 'big bath' charges excess costs in a year that can be blamed on others, then releases them to boost later profit. IAS 37 limits this by requiring a present obligation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-13", o: "c1b", type: "match", marks: 2, diff: 3,
@@ -551,7 +551,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 1, 0],
       why: "Estimates and timing still leave room for judgement. A revaluation surplus raises equity, so debt to equity falls. IAS 37 needs a present obligation for a provision. Reporting substance over form runs through IFRS.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // c1c: year-end figures that are not typical of the year
     {
@@ -566,7 +566,7 @@
       answer: 3,
       wrong: { 0: "Balances are highest during the busy season, not in the quietest month.", 1: "In a seasonal business the quietest month is far from average.", 2: "Inventory may start to be built up later, but at the low point both are usually below average." },
       why: "At the quietest point, few recent sales mean low receivables and stock has been run down: working-capital ratios on year-end figures will not be typical.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c-02", o: "c1c", type: "num", marks: 2, diff: 2,
@@ -577,7 +577,7 @@
         "= $0.4m / $7.3m x 365 = 20 days."
       ],
       why: "The ratio uses the year-end balance. In a seasonal business that balance is at its low point, so 20 days understates how long customers usually take to pay.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c-03", o: "c1c", type: "mc", marks: 2, diff: 2,
@@ -591,7 +591,7 @@
       answer: 0,
       wrong: { 1: "The line has earned almost nothing in two days.", 2: "Cash, a current asset, was spent, so the current ratio falls.", 3: "Capital employed and cash change at once, whatever the depreciation." },
       why: "The asset is in the year-end statement of financial position but contributed nothing to the year's revenue or profit, so the returns on assets look worse than normal.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c-04", o: "c1c", type: "num", marks: 2, diff: 2,
@@ -602,7 +602,7 @@
         "ROCE = $1.86m / $15m x 100 = 12.4%."
       ],
       why: "Year-end capital employed includes the new plant, though it earned no profit in the year. On $12m, ROCE would have been 15.5%: the timing makes the ratio untypical.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c-05", o: "c1c", type: "mc", marks: 2, diff: 2,
@@ -616,7 +616,7 @@
       answer: 2,
       wrong: { 0: "A subsidiary is consolidated from the date control is gained, in full.", 1: "Only results from the acquisition date are included.", 3: "Goodwill is tested for impairment, not written off on acquisition." },
       why: "The consolidated statement of financial position includes all of the subsidiary's assets and liabilities, but profit only from acquisition: ROCE and asset turnover will look low.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c-06", o: "c1c", type: "mr", marks: 2, diff: 1,
@@ -631,7 +631,7 @@
       answer: [0, 2],
       wrong: { 1: "Consistent policies help comparison; they do not distort the year end.", 3: "An audit checks the figures; it does not make the balances untypical.", 4: "Steady trade means the year-end balances are likely to be close to average." },
       why: "Seasonal trade and large transactions close to the year end, such as a share issue, mean the balances on one day differ from the rest of the year.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c-07", o: "c1c", type: "match", marks: 2, diff: 3,
@@ -645,7 +645,7 @@
       cols: ["Increase", "Decrease", "No effect"],
       answer: [2, 0, 1, 1],
       why: "Collecting a receivable swaps one current asset for another. With a ratio above 1:1, paying a payable raises it and buying inventory on credit lowers it. Spending cash on a machine cuts current assets alone.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c-08", o: "c1c", type: "mc", marks: 2, diff: 2,
@@ -659,7 +659,7 @@
       answer: 1,
       wrong: { 0: "Write-downs would lower month-end figures too; they do not explain the gap with the year end.", 2: "The average is higher than the year-end figure, so inventory is higher at other times of the year.", 3: "Cost of sales is the same in both calculations, so it cannot explain the gap." },
       why: "Both ratios use the same cost of sales; only the inventory differs. A year-end balance a third of the average points to a seasonal low at the reporting date.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c-09", o: "c1c", type: "mc", marks: 2, diff: 1,
@@ -668,7 +668,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also true: averages smooth out a seasonal low or peak.", 1: "Statement 1 is also true: many seasonal businesses pick their quietest month.", 3: "Both statements are true." },
       why: "A quiet-month year end is common and makes working capital look small; averages of monthly or quarterly balances give a more representative picture.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c-10", o: "c1c", type: "num", marks: 2, diff: 2,
@@ -679,7 +679,7 @@
         "Asset turnover = revenue / capital employed = $9.0m / $7.5m = 1.20 times."
       ],
       why: "The new equipment is in year-end capital employed but produced no revenue in the year, so asset turnover falls from 1.50 to 1.20 without any real loss of efficiency.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c-11", o: "c1c", type: "mc", marks: 2, diff: 2,
@@ -693,7 +693,7 @@
       answer: 0,
       wrong: { 1: "Extra cash raises current assets, so the current ratio improves.", 2: "More equity lowers gearing, which looks better.", 3: "The share issue does not change receivables or sales." },
       why: "Capital employed rises by the issue, but the new funds have earned no profit yet, so ROCE falls until the cash is put to work.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c-12", o: "c1c", type: "mc", marks: 2, diff: 2,
@@ -707,7 +707,7 @@
       answer: 1,
       wrong: { 0: "Working-capital ratios still matter; they need better data, not to be dropped.", 2: "Comparing distorted ratios with an average gives a distorted answer.", 3: "Doubling is an arbitrary guess, not a measure of the real pattern." },
       why: "Average balances across the year remove the effect of the seasonal low at the reporting date, giving ratios that reflect normal trading.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c-13", o: "c1c", type: "mc", marks: 2, diff: 1,
@@ -721,7 +721,7 @@
       answer: 1,
       wrong: { 0: "The asset swells capital employed before it earns any profit.", 2: "Working capital is at its lowest at a quiet-season year end.", 3: "The loan adds cash and debt at the year end that were not there during the year." },
       why: "With steady trade and no large deals near the reporting date, the year-end balances are likely to be close to the year's average.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // c1d: how consolidated figures can hide what happens in each company
     {
@@ -736,7 +736,7 @@
       answer: 2,
       wrong: { 0: "Every subsidiary is consolidated, profitable or not.", 1: "Consolidation adds results line by line; it does not leave each company in the notes.", 3: "The parent's results are part of the group figures." },
       why: "Consolidation presents the group as a single entity, so profits of strong companies can offset a weak one in the totals.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1d-02", o: "c1d", type: "mr", marks: 2, diff: 2,
@@ -751,7 +751,7 @@
       answer: [0, 2],
       wrong: { 1: "Total group revenue is exactly what the consolidated statement shows.", 3: "The non-controlling interest is shown in the consolidated statements.", 4: "Group profit for the year is reported in the consolidated statement." },
       why: "Consolidated figures are totals: they show the group's revenue, profit and non-controlling interest, but not how debt or cash is spread among the companies.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1d-03", o: "c1d", type: "mc", marks: 2, diff: 2,
@@ -765,7 +765,7 @@
       answer: 0,
       wrong: { 1: "As a subsidiary, Hayle is included in the consolidated statements, but merged into the totals.", 2: "Consolidated statements are audited too.", 3: "Consolidated statements combine figures; they do not show each company in a column." },
       why: "Without a guarantee, the bank lends to Hayle alone. The group's strength does not protect it if Hayle cannot pay.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1d-04", o: "c1d", type: "mc", marks: 2, diff: 2,
@@ -779,7 +779,7 @@
       answer: 3,
       wrong: { 0: "Intra-group sales are removed on consolidation; only sales outside the group count.", 1: "A subsidiary's revenue is consolidated in full, but intra-group sales are removed, not scaled by holding.", 2: "Intra-group revenue is eliminated, not reclassified." },
       why: "Sales between group companies are eliminated. Zennor's own growth mostly reflects trade within the group and adds little to group revenue.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1d-05", o: "c1d", type: "mc", marks: 2, diff: 2,
@@ -793,7 +793,7 @@
       answer: 1,
       wrong: { 0: "Ratios can be calculated from consolidated figures as from any statements.", 2: "Industry averages may include group companies; the issue is the mix of industries.", 3: "The non-controlling interest is part of group equity; it does not make ratios meaningless." },
       why: "Hotels, shipping and software have very different margins, asset bases and working capital; their blend matches no single industry.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1d-06", o: "c1d", type: "match", marks: 2, diff: 2,
@@ -807,7 +807,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Consolidation treats the group as one entity and removes intra-group sales. Each company is a separate legal person, so creditors of a subsidiary have no automatic claim on the parent; transfer prices shift profit between companies.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1d-07", o: "c1d", type: "num", marks: 2, diff: 2,
@@ -818,7 +818,7 @@
         "Organic growth = ($54m - $50m) / $50m x 100 = 8%."
       ],
       why: "Reported growth of 24% mixes the acquisition with the existing business. Taking out the subsidiary's revenue shows the growth of the companies held in both years.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1d-08", o: "c1d", type: "mc", marks: 2, diff: 3,
@@ -832,7 +832,7 @@
       answer: 2,
       wrong: { 0: "The fee is income of the parent and an expense of the subsidiaries: it cancels on consolidation.", 1: "The fee is eliminated, not counted twice.", 3: "The fee is an expense for the subsidiaries, so their profit falls." },
       why: "Intra-group charges move profit from the subsidiaries to the parent. They are eliminated in the group, so only the individual statements are distorted.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1d-09", o: "c1d", type: "mc", marks: 2, diff: 2,
@@ -841,7 +841,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is false: goodwill cannot be sold separately from the business.", 2: "Statement 1 is false: goodwill is not a separable asset.", 3: "Statement 2 is true: profit for the year is split between the parent's owners and the non-controlling interest." },
       why: "Goodwill exists only as part of the acquired business and cannot be sold on its own. Group profit for the year is shown in full, then split between the owners of the parent and the non-controlling interest.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1d-10", o: "c1d", type: "mc", marks: 2, diff: 3,
@@ -855,7 +855,7 @@
       answer: 0,
       wrong: { 1: "The parent can pay dividends only from its own distributable profits, not the group's.", 2: "Group retained earnings include the parent's share of subsidiaries' post-acquisition profits.", 3: "Subsidiaries can pay dividends to the parent, which then raise its own profits." },
       why: "The group is not a legal entity. Until subsidiaries pay dividends up to the parent, their profits do not give the parent profits it can distribute.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1d-11", o: "c1d", type: "mr", marks: 2, diff: 2,
@@ -870,7 +870,7 @@
       answer: [0, 2],
       wrong: { 1: "This is another consolidated statement; it adds totals, not a breakdown.", 3: "This total is already on the face of the consolidated statement.", 4: "Earnings per share is a group-level figure; it does not show the parts." },
       why: "A breakdown by business and each subsidiary's own statements show which parts earn the profit and where the debt and cash sit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1d-12", o: "c1d", type: "mc", marks: 2, diff: 2,
@@ -884,7 +884,7 @@
       answer: 3,
       wrong: { 0: "One subsidiary's losses are netted against other companies' profits.", 1: "Consolidated borrowing is a total; it does not show which company owes it.", 2: "Intra-group sales are eliminated, so they cannot be seen." },
       why: "Consolidated statements show the group's total external borrowing; it is the split between companies, and dealings inside the group, that they hide.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1d-13", o: "c1d", type: "mc", marks: 2, diff: 2,
@@ -898,7 +898,7 @@
       answer: 2,
       wrong: { 0: "A change of auditor does not change revenue.", 1: "Dividends are paid from profit; they do not affect revenue.", 3: "A revaluation changes assets and equity, not revenue." },
       why: "A subsidiary bought in the year adds its post-acquisition revenue; growth from the existing business may be much smaller.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -929,7 +929,7 @@
             "= $0.60m / $14.60m x 365 = 15 days."
           ],
           why: "The ratio on the year-end balance uses the quietest month's receivables; on the average balance it would be 45 days.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c1-01-2", type: "mc", marks: 2, diff: 2,
@@ -938,7 +938,7 @@
           answer: 2,
           wrong: { 0: "This uses the year-end inventory, which is at its seasonal low.", 1: "This uses the year-end inventory and divides by revenue instead of cost of sales.", 3: "This is the inventory turnover, 7.3 times a year, read as a number of days." },
           why: "Inventory holding period = average inventory / cost of sales x 365 = $1.50m / $10.95m x 365 = 50 days.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c1-01-3", type: "num", marks: 2, diff: 2,
@@ -949,7 +949,7 @@
             "ROCE = $2.20m / $12.00m x 100 = 18.33%, or 18.3% to one decimal place."
           ],
           why: "The warehouse was bought six days before the year end and earned nothing in the year; leaving it out shows the return on the capital that produced the year's profit.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c1-01-4", type: "mr", marks: 2, diff: 2,
@@ -964,7 +964,7 @@
           answer: [0, 3],
           wrong: { 1: "Capital employed includes a $4.0m warehouse that earned no profit in the year, so ROCE is understated.", 2: "One-off items, the new warehouse and changes in trade mean next year's profit need not repeat.", 4: "A ratio on one day's balances is not an average; at the quietest month it is untypical." },
           why: "Year-end receivables and inventory are at their seasonal low, flattering the days ratios. The warehouse will be depreciated once in use, raising next year's costs.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c1-01-5", type: "match", marks: 2, diff: 2,
@@ -978,10 +978,10 @@
           cols: ["Better than normal", "Worse than normal"],
           answer: [0, 1, 0, 1],
           why: "The land gain raises profit once and the year-end low flatters the days ratios. The restructuring cost lowers profit once, and the idle warehouse lowers ROCE and asset turnover.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };

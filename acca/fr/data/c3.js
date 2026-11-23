@@ -226,7 +226,7 @@
       answer: 0,
       wrong: { 1: "Most ratios are calculated from published statements.", 2: "Window dressing may distort some ratios, but not always.", 3: "Investors, lenders and other users all use ratios." },
       why: "A ratio is an indicator: it points to an area to investigate. The causes behind it need further information about the business.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3a-02", o: "c3a", type: "mr", marks: 2, diff: 2,
@@ -241,7 +241,7 @@
       answer: [0, 2],
       wrong: { 1: "Being widely available is a strength, not a limitation (and not every industry has one).", 3: "Audited figures make the company's ratios more reliable, not less.", 4: "Ease of reading is not a limitation of the comparison." },
       why: "An average blends many businesses of different size, mix and policy, so a gap from it may reflect those differences rather than performance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3a-03", o: "c3a", type: "mc", marks: 2, diff: 2,
@@ -255,7 +255,7 @@
       answer: 1,
       wrong: { 0: "ROCE can be compared between companies if calculated the same way.", 2: "This is a symptom of the problem, not the problem: the formulas differ in several ways.", 3: "Long-term debt is commonly part of capital employed; the issue is consistency." },
       why: "Ratios have no single required formula. Comparing ratios built on different profits and different capital gives a misleading result.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3a-04", o: "c3a", type: "mc", marks: 2, diff: 2,
@@ -269,7 +269,7 @@
       answer: 3,
       wrong: { 0: "Much of the revenue rise may be price inflation, not more output from the assets.", 1: "The assets are at historical cost, so they have not been revalued.", 2: "Rising revenue over static assets raises asset turnover; it does not show a fall." },
       why: "Inflation lifts revenue while historical cost holds assets at old prices, so asset turnover can rise without any real gain in efficiency.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3a-05", o: "c3a", type: "match", marks: 2, diff: 2,
@@ -283,7 +283,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Year-end balances are one day's figures, and different year ends catch different points of a season. Companies in one industry differ in size, strategy and policy, and non-financial factors matter too.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3a-06", o: "c3a", type: "mc", marks: 2, diff: 1,
@@ -292,7 +292,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is false: a ratio shows a change, not its cause.", 2: "Statement 2 is false: the reason needs further information.", 3: "Statement 1 is true: a ratio alone has little meaning." },
       why: "Ratios gain meaning from comparison, but a change in a ratio is a symptom: its cause must be found from other information.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3a-07", o: "c3a", type: "mc", marks: 2, diff: 2,
@@ -306,7 +306,7 @@
       answer: 1,
       wrong: { 0: "A higher ratio from piling up stock with flat sales is not better working-capital management.", 2: "Current assets can grow without profit rising, for example by buying stock.", 3: "Higher payables would lower the current ratio, not raise it." },
       why: "A higher current ratio is not always better. Inventory doubling with flat sales suggests slow-moving stock, which ties up cash and may need writing down.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3a-08", o: "c3a", type: "mr", marks: 2, diff: 2,
@@ -321,7 +321,7 @@
       answer: [0, 2],
       wrong: { 1: "The gross margin is a financial ratio.", 3: "The receivables collection period is a financial ratio.", 4: "ROCE is a financial ratio." },
       why: "Customer satisfaction and sales per square metre (a physical measure of space) add information about the business that the financial ratios do not show.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3a-09", o: "c3a", type: "mc", marks: 2, diff: 1,
@@ -335,7 +335,7 @@
       answer: 2,
       wrong: { 0: "Past figures are a weak guide to the future: a real limitation.", 1: "Different policies make comparisons unreliable: a real limitation.", 3: "Untypical year-end balances distort ratios: a real limitation." },
       why: "Expressing figures as ratios lets businesses of different size be compared: that is a strength of ratio analysis, not a limitation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3a-10", o: "c3a", type: "mc", marks: 2, diff: 2,
@@ -349,7 +349,7 @@
       answer: 1,
       wrong: { 0: "Margins are built from a whole year's income and costs, so the year end matters less.", 2: "These are based on a full year's profit, not year-end balances.", 3: "These come from a full year's figures in profit or loss." },
       why: "Working-capital ratios depend on balances on one day: Conwy's are taken at a low point, Bala's at a peak, so they cannot be compared directly.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3a-11", o: "c3a", type: "mc", marks: 2, diff: 2,
@@ -363,7 +363,7 @@
       answer: 2,
       wrong: { 0: "Dividends are paid from profit after tax and do not affect gross margin.", 1: "The number of shareholders has no effect on margins.", 3: "The audit date does not change how margins are earned or calculated." },
       why: "Gross margin depends on what is sold and which costs are put in cost of sales; both can differ from the industry without any difference in efficiency.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3a-12", o: "c3a", type: "mc", marks: 2, diff: 1,
@@ -372,7 +372,7 @@
       answer: 2,
       wrong: { 0: "Being audited makes figures more reliable; it is not why they are a weak guide to the future.", 1: "Some figures are estimates, but the contrast with the future is that they are past figures.", 3: "Published statements are final, not provisional; the problem is that they describe the past." },
       why: "Ratios are calculated from historical financial statements; past performance and position may not continue.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3a-13", o: "c3a", type: "match", marks: 2, diff: 3,
@@ -386,7 +386,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 0, 1],
       why: "Valuation policy changes capital employed and depreciation, and a ratio worked out on two different formulas cannot be compared as it stands. Common standards and a common year end help comparability.",
-      rev: []
+      rev: ['fact']
     },
     // c3b: changes in and differences between accounting policies
     {
@@ -401,7 +401,7 @@
       answer: 1,
       wrong: { 0: "Applying it only to the future is how a change of estimate is treated, not a change of policy.", 2: "The effect is not a profit or loss item for the year; earlier figures are restated.", 3: "A note alone would leave the years on different bases." },
       why: "A change of policy is applied retrospectively: opening equity and comparatives are restated, so the current and prior year are on the same basis.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3b-02", o: "c3b", type: "num", marks: 2, diff: 2,
@@ -413,7 +413,7 @@
         "ROCE = $3.1m / $18.8m x 100 = 16.49%, or 16.5% to one decimal place."
       ],
       why: "Revaluing raises capital employed and depreciation together, so ROCE falls from 22.0% at cost to 16.5% without any change in the business.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3b-03", o: "c3b", type: "match", marks: 2, diff: 2,
@@ -427,7 +427,7 @@
       cols: ["Higher", "Lower"],
       answer: [1, 1, 0, 1],
       why: "The surplus raises equity and capital employed, lowering gearing. Depreciation on the higher amount lowers operating profit, so margin and ROCE fall.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3b-04", o: "c3b", type: "mc", marks: 2, diff: 2,
@@ -441,7 +441,7 @@
       answer: 2,
       wrong: { 0: "Expensing reduces Taff's profit and leaves no asset, so its figures look lower.", 1: "Following the same standard with different judgements gives different results.", 3: "Capitalising raises Glyn's equity, so its gearing looks lower, not higher." },
       why: "Capitalising moves cost from this year's profit into an asset amortised later, so Glyn shows more profit and net assets now for the same spending.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3b-05", o: "c3b", type: "num", marks: 2, diff: 3,
@@ -453,7 +453,7 @@
         "In $'000: 4,100."
       ],
       why: "To put Usk on the competitor's basis, the year's capitalised spending becomes an expense and the amortisation of earlier capitalised costs is removed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3b-06", o: "c3b", type: "mc", marks: 2, diff: 2,
@@ -467,7 +467,7 @@
       answer: 1,
       wrong: { 0: "Weighted average mixes in older, cheaper costs, so Flint's closing inventory is lower.", 2: "Higher closing inventory means a lower cost of sales, so profit is higher, not lower.", 3: "The cost formula changes how cost is split between sales and closing stock, so profit differs." },
       why: "Under FIFO the latest, dearest purchases remain in closing inventory, so cost of sales is lower and profit higher than under weighted average.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3b-07", o: "c3b", type: "mc", marks: 2, diff: 3,
@@ -476,7 +476,7 @@
       answer: 3,
       wrong: { 0: "This is the FIFO closing inventory itself (80 x $14), not the difference.", 1: "This is the weighted average closing inventory (80 x $12), not the difference.", 2: "This multiplies the 80 units by the $4 rise in price, but the average cost is only $2 below the latest price." },
       why: "FIFO: 80 units at $14 = $1,120. Weighted average cost = $2,400 / 200 = $12; 80 x $12 = $960. Difference = $160.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3b-08", o: "c3b", type: "mc", marks: 2, diff: 2,
@@ -485,7 +485,7 @@
       answer: 0,
       wrong: { 1: "Statement 1 is true and statement 2 false: estimates are changed prospectively.", 2: "Statement 2 is false: a change of estimate affects only the current and future periods.", 3: "Statement 1 is true: IAS 8 requires retrospective application of a new policy." },
       why: "IAS 8 restates comparatives for a change of policy, but a change of estimate is applied from now on, which breaks the trend for a user comparing years.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3b-09", o: "c3b", type: "mr", marks: 2, diff: 2,
@@ -500,7 +500,7 @@
       answer: [0, 2],
       wrong: { 1: "The layout of a report does not change profit; the policies behind it do.", 3: "The number of shareholders does not affect profit margins.", 4: "The size of the audit firm does not change the figures." },
       why: "The revaluation model and shorter useful lives both raise depreciation, so margins differ even if the businesses perform the same.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3b-10", o: "c3b", type: "mc", marks: 2, diff: 2,
@@ -514,7 +514,7 @@
       answer: 0,
       wrong: { 1: "A shorter life means a higher depreciation charge, so Rhondda's profit and net assets are lower.", 2: "The useful life is an estimate, and different estimates give different charges.", 3: "Lower depreciation leaves a higher carrying amount, so Cynon's net assets are higher too." },
       why: "Over 8 years, Cynon's annual depreciation is half of Rhondda's, so its profit and carrying amounts are higher: the estimate, not performance, makes the difference.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3b-11", o: "c3b", type: "mc", marks: 2, diff: 2,
@@ -528,7 +528,7 @@
       answer: 1,
       wrong: { 0: "The disclosure is for users of the statements, not for the auditors' approval.", 2: "Disclosure is in addition to restating the comparatives, not instead of it.", 3: "Tax rules are separate from IAS 8 disclosure." },
       why: "Disclosing the nature and effect of the change lets users separate the effect of the new policy from real changes in performance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3b-12", o: "c3b", type: "num", marks: 2, diff: 2,
@@ -539,7 +539,7 @@
         "Gearing = $7,200,000 / $16,000,000 x 100 = 45%."
       ],
       why: "The revaluation surplus raises equity while debt is unchanged, so gearing falls from 60% to 45% with no change in borrowing.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3b-13", o: "c3b", type: "mc", marks: 2, diff: 2,
@@ -553,7 +553,7 @@
       answer: 3,
       wrong: { 0: "Capitalising and expensing give different profits and assets.", 1: "Different cost formulas give different inventory and profit when prices change.", 2: "Fair value and cost give different capital employed and depreciation." },
       why: "Comparisons are hardest when policies or estimates differ; the same policies and similar estimates make the figures more comparable.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3b-14", o: "c3b", type: "mc", marks: 2, diff: 3,
@@ -567,7 +567,7 @@
       answer: 3,
       wrong: { 0: "The analyst has no fair values for Penarth's property; adjusting Barry to cost uses figures in its own notes.", 1: "Both follow IFRS, but different allowed policies make the ratios differ.", 2: "This is only half the adjustment: the extra depreciation also lowers Barry's profit." },
       why: "Restating Barry to cost needs both effects reversed: the surplus out of capital employed and the extra depreciation added back to profit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // c3c: what the statement of cash flows shows beside the statement of profit or loss
     {
@@ -582,7 +582,7 @@
       answer: 0,
       wrong: { 1: "Share issues raise cash but are not income, so they are not in profit.", 2: "Depreciation is a non-cash expense: it is in profit, not in cash flows.", 3: "Dividends are a distribution of profit, not an expense in arriving at it." },
       why: "Profit counts income when earned and expenses when incurred. Credit sales, inventory build-up and asset purchases can use cash that profit does not show.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3c-02", o: "c3c", type: "mr", marks: 2, diff: 2,
@@ -597,7 +597,7 @@
       answer: [0, 2],
       wrong: { 1: "The gross margin is calculated from the statement of profit or loss.", 3: "Depreciation is an expense in profit or loss; it is only added back in the cash flow.", 4: "Earnings per share is based on profit." },
       why: "The statement of cash flows sets investing outflows beside the financing and operating cash that paid for them, and shows operating cash beside dividends paid.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3c-03", o: "c3c", type: "mc", marks: 2, diff: 2,
@@ -611,7 +611,7 @@
       answer: 2,
       wrong: { 0: "Depreciation is added back in the cash flow; its size does not explain the gap.", 1: "Rising profit that does not become cash is a sign of poor quality profit.", 3: "Investing cash flows are separate from cash generated from operations." },
       why: "Receivables growing faster than revenue keep profit in unpaid debts. Comparing operating cash with profit reveals this quality-of-profit problem.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3c-04", o: "c3c", type: "num", marks: 2, diff: 1,
@@ -622,7 +622,7 @@
         "= $3,150,000 / $4,500,000 x 100 = 70%."
       ],
       why: "The ratio shows how much of operating profit came in as cash; 70% means $1.35m of profit is tied up, often in working capital.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3c-05", o: "c3c", type: "mc", marks: 2, diff: 2,
@@ -636,7 +636,7 @@
       answer: 1,
       wrong: { 0: "The company is profitable; the problem is cash, not losses.", 2: "Loan repayments are financing, not operating, cash flows.", 3: "Depreciation moves no cash, so it cannot make operating cash negative." },
       why: "Fast growth needs more inventory and gives more receivables before cash comes in: the signs of overtrading, which profit alone does not show.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3c-06", o: "c3c", type: "match", marks: 2, diff: 2,
@@ -650,7 +650,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Cash involves little judgement but timing can be managed. A disposal gain is deducted from operating cash; the proceeds are investing. Margins come from profit or loss.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3c-07", o: "c3c", type: "mc", marks: 2, diff: 1,
@@ -664,7 +664,7 @@
       answer: 3,
       wrong: { 0: "Cash paid for equipment is an investing cash flow.", 1: "Cash from a share issue is a financing cash flow.", 2: "Dividends paid are a cash flow, usually in financing." },
       why: "The accruals basis matches income and costs to the period in which they arise, showing performance and margins, which cash flows cannot.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3c-08", o: "c3c", type: "mc", marks: 2, diff: 2,
@@ -673,7 +673,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also true: estimates change profit but not cash.", 1: "Statement 1 is also true: disposal proceeds are a cash inflow whatever the profit.", 3: "Both statements are true." },
       why: "Each statement can mislead alone: cash can be raised by selling assets, and profit can be raised by estimates. Reading them together guards against both.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3c-09", o: "c3c", type: "mc", marks: 2, diff: 2,
@@ -687,7 +687,7 @@
       answer: 1,
       wrong: { 0: "Operating activities used $1m of cash; trading did not generate it.", 2: "Investing was a net outflow, so assets were not sold on balance.", 3: "Financing was a $3.5m inflow, so borrowing or equity rose." },
       why: "-$1m - $0.5m + $3.5m = +$2m: all of the rise and more came from financing. A business that cannot fund itself from operations is a higher lending risk.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3c-10", o: "c3c", type: "mc", marks: 2, diff: 2,
@@ -701,7 +701,7 @@
       answer: 3,
       wrong: { 0: "The gain is not operating cash, so it is deducted, and the proceeds must be shown.", 1: "A gain on disposal is not a financing item; it is reversed out of profit.", 2: "The cash received is the whole $3.0m, shown in investing; the gain is not cash." },
       why: "The gain raised profit without operating cash, so it is deducted under the indirect method; the full proceeds are an investing inflow. Profit and cash tell different stories about the sale.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3c-11", o: "c3c", type: "mr", marks: 2, diff: 2,
@@ -716,7 +716,7 @@
       answer: [0, 2],
       wrong: { 1: "Depreciation moves no cash, so the method does not affect cash flows.", 3: "Dividends paid are shown, usually in financing activities.", 4: "Loans raised are shown as financing inflows." },
       why: "One year's cash can be flattered by timing, and a strong cash year may only reflect deferred investment that will have to be made later.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3c-12", o: "c3c", type: "mc", marks: 2, diff: 1,
@@ -730,7 +730,7 @@
       answer: 3,
       wrong: { 0: "Cash involves fewer estimates: an advantage.", 1: "Financing cash flows show where funds came from: an advantage.", 2: "Cash flows do not depend on accounting policy choices: an advantage." },
       why: "Profit on sales, and margins, come from the statement of profit or loss. The statement of cash flows shows cash, not profit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3c-13", o: "c3c", type: "num", marks: 2, diff: 2,
@@ -743,7 +743,7 @@
         "Add the rise in payables: 1,200 + 200 = 1,400."
       ],
       why: "Profit of $2.0m produced only $1.4m of cash because $1.4m went into receivables and inventory, partly offset by more credit taken from suppliers.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // c3d: earnings per share as a measure
     {
@@ -758,7 +758,7 @@
       answer: 1,
       wrong: { 0: "EPS is based on profit, not cash.", 2: "EPS uses profit after tax.", 3: "EPS uses profit attributable to the parent's ordinary shareholders only." },
       why: "Profit can grow just because more capital has been raised. Dividing by the weighted average number of shares shows whether each share's earnings have grown.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3d-02", o: "c3d", type: "num", marks: 2, diff: 2,
@@ -769,7 +769,7 @@
         "EPS = $4.2m / 15m = $0.28 = 28.0 cents."
       ],
       why: "EPS fell from 30.0c to 28.0c although profit rose by 40%: the new shares grew faster than the profit they helped earn.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3d-03", o: "c3d", type: "mc", marks: 2, diff: 2,
@@ -783,7 +783,7 @@
       answer: 3,
       wrong: { 0: "This is the growth in total profit, not in earnings per share.", 1: "EPS went down, from 30.0c to 28.0c, not up.", 2: "This is the fall in cents (2.0c), not as a percentage of last year's EPS." },
       why: "Change = (28.0 - 30.0) / 30.0 = -6.7%. Shareholders' earnings per share fell despite the profit rise.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3d-04", o: "c3d", type: "mc", marks: 2, diff: 1,
@@ -797,7 +797,7 @@
       answer: 0,
       wrong: { 1: "Dividend payout is measured by dividend cover, not the P/E ratio.", 2: "A high EPS for a given price gives a low P/E, not a high one.", 3: "The P/E ratio does not measure debt." },
       why: "P/E = share price / EPS. Investors pay many times current earnings when they expect those earnings to grow, or see the company as low risk.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3d-05", o: "c3d", type: "num", marks: 2, diff: 1,
@@ -808,7 +808,7 @@
         "= 420c / 28.0c = 15.0."
       ],
       why: "The market price is 15 times the latest earnings per share; investors compare this with similar companies to judge expectations.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3d-06", o: "c3d", type: "mr", marks: 2, diff: 2,
@@ -823,7 +823,7 @@
       answer: [0, 2],
       wrong: { 1: "EPS is profit divided by the number of shares, so it takes shares into account.", 3: "A weighted average number of shares is used when shares are issued in the year.", 4: "Listed companies must present EPS under IAS 33." },
       why: "The level of EPS depends on each company's share history, so levels are not comparable; and every policy or estimate in profit flows into EPS.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3d-07", o: "c3d", type: "mc", marks: 2, diff: 2,
@@ -837,7 +837,7 @@
       answer: 2,
       wrong: { 0: "Last year's EPS is the comparative figure, not diluted EPS.", 1: "Cash paid per share is the dividend per share.", 3: "Dilution can only lower EPS or leave it unchanged." },
       why: "Diluted EPS shows the effect of shares that may be issued in future under options or convertible debt, so investors can see the risk of their share of earnings falling.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3d-08", o: "c3d", type: "mc", marks: 2, diff: 2,
@@ -851,7 +851,7 @@
       answer: 1,
       wrong: { 0: "A bonus issue raises no cash.", 2: "Last year's profit does not change; only the share number used is adjusted.", 3: "A bonus issue is not a dividend; it moves amounts within equity." },
       why: "A bonus issue increases the number of shares with no new resources. Restating last year's EPS for it keeps the trend comparable.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3d-09", o: "c3d", type: "match", marks: 2, diff: 2,
@@ -865,7 +865,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "EPS uses profit for the parent's ordinary shareholders. Levels between companies depend on share numbers. Fewer shares raise EPS on the same profit. EPS is profit-based, not cash.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3d-10", o: "c3d", type: "mc", marks: 2, diff: 2,
@@ -879,7 +879,7 @@
       answer: 3,
       wrong: { 0: "The same profit spread over fewer shares gives a higher EPS.", 1: "EPS depends on the number of shares as well as profit.", 2: "Profit was flat, so trading did not improve; only the share number fell." },
       why: "Same profit / 80% of the shares = EPS up by a quarter. A rising EPS can come from fewer shares, not better performance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3d-11", o: "c3d", type: "mc", marks: 2, diff: 2,
@@ -888,7 +888,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is false: EPS measures earnings, not their risk.", 2: "Statement 2 is false: two companies can have the same EPS with very different risk.", 3: "Statement 1 is true: share numbers make EPS levels hard to compare between companies." },
       why: "EPS levels depend on each company's number of shares, so trends are more meaningful. EPS says nothing about how risky or certain the earnings are.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3d-12", o: "c3d", type: "mc", marks: 2, diff: 1,
@@ -902,7 +902,7 @@
       answer: 3,
       wrong: { 0: "Linking profit to each share is EPS's main purpose.", 1: "P/E is share price divided by EPS.", 2: "Using the weighted average number of shares lets the trend allow for issues." },
       why: "EPS is profit, not cash, and not all profit is paid out: the cash each share receives is the dividend per share.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3d-13", o: "c3d", type: "mc", marks: 2, diff: 2,
@@ -916,7 +916,7 @@
       answer: 1,
       wrong: { 0: "EPS uses profit after financing costs and tax, not operating profit.", 2: "The non-controlling interest's share is not earned for the parent's shareholders.", 3: "EPS is based on profit, not other comprehensive income." },
       why: "Basic EPS divides profit attributable to ordinary equity holders of the parent (after any preference dividends) by the weighted average number of ordinary shares.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3d-14", o: "c3d", type: "mc", marks: 2, diff: 3,
@@ -925,7 +925,7 @@
       answer: 3,
       wrong: { 0: "This is last year's EPS unrestated, which is not comparable with this year's.", 1: "This multiplies by 5/4 instead of 4/5: more shares mean a lower EPS.", 2: "This uses 3/4, treating the issue as 1 for every 3 held." },
       why: "A 1 for 4 bonus issue turns 4 shares into 5, so last year's EPS is restated as 40c x 4/5 = 32c.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -955,7 +955,7 @@
             "ROCE = 4,000 / 24,300 x 100 = 16.46%, or 16.5% to one decimal place."
           ],
           why: "Reported ROCE is 3,700 / 30,000 = 12.3%; on Cranwell's cost basis it is 16.5%, close to Cranwell's 3,520 / 22,000 = 16.0%. The policy, not performance, made most of the gap.",
-          rev: []
+          rev: ['fact']
         },
         {
           id: "mtq-c3-01-2", type: "mc", marks: 2, diff: 3,
@@ -964,7 +964,7 @@
           answer: 1,
           wrong: { 0: "This is the reported gearing, with the revaluation still in equity.", 2: "This divides debt by capital employed at cost (24,300), a different definition from the one asked.", 3: "This removes the whole $6,000,000 surplus, but the extra depreciation has already reduced equity by $300,000." },
           why: "Equity at cost = 21,000 - 5,700 = 15,300. Gearing = 9,000 / 15,300 = 58.8%: the revaluation made Brayford look much less geared than it is on Cranwell's basis.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c3-01-3", type: "num", marks: 2, diff: 2,
@@ -975,7 +975,7 @@
             "EPS = $2,400,000 / 12,000,000 = $0.20 = 20.0 cents."
           ],
           why: "20X7 EPS was $2,000,000 / 10,000,000 = 20.0c. Profit rose by 20% but so did the shares, so each share earned the same.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c3-01-4", type: "mr", marks: 2, diff: 2,
@@ -990,7 +990,7 @@
           answer: [0, 2],
           wrong: { 1: "Brayford's revaluation raised its capital employed and its depreciation while Cranwell uses cost, so the reported ROCEs are not on the same basis and cannot show which is more efficient.", 3: "The surplus went to equity, not profit; the $300,000 of extra depreciation lowered Brayford's operating profit.", 4: "IFRS allows both models, so the reported ratios are not like for like." },
           why: "Cash generated from operations is 2,100 / 3,700 = 57% of Brayford's operating profit against 3,700 / 3,520 = 105% for Cranwell. Cranwell's EPS stayed at 20.0c as shares rose with profit.",
-          rev: []
+          rev: ['fact']
         },
         {
           id: "mtq-c3-01-5", type: "match", marks: 2, diff: 2,
@@ -1004,10 +1004,10 @@
           cols: ["Yes", "No"],
           answer: [0, 1, 1, 0],
           why: "Ratios need non-financial context and more than one year. EPS levels depend on each company's share numbers, so they are not compared directly, and a revaluation moves no cash.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['fact']
     }
   ]
 };

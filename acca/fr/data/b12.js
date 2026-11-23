@@ -126,7 +126,7 @@
       answer: 2,
       wrong: { 0: "That is the presentation currency, which the entity may choose.", 1: "Registration alone does not decide it; the economic environment does, which may use another currency.", 3: "The currency of a share listing is not an indicator in IAS 21." },
       why: "The functional currency is the currency of the primary economic environment in which the entity operates, normally the one in which it mainly generates and spends cash.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b12a-02", o: "b12a", type: "mr", marks: 2, diff: 2,
@@ -141,7 +141,7 @@
       answer: [0, 2],
       wrong: { 1: "The currency of finance is a secondary indicator, used when the primary ones are mixed.", 3: "The currency in which receipts are kept is also a secondary indicator.", 4: "A listing's currency is not one of IAS 21's indicators." },
       why: "IAS 21's primary indicators are the currency that mainly influences sales prices (and the country whose competition and rules set them) and the currency that mainly influences costs.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b12a-03", o: "b12a", type: "mc", marks: 2, diff: 2,
@@ -155,7 +155,7 @@
       answer: 3,
       wrong: { 0: "Registration does not decide the functional currency; the economic environment does.", 1: "Finance is only a secondary indicator, and here the primary indicators clearly point to the dollar.", 2: "That is the presentation currency; the functional currency is not a choice." },
       why: "Sales prices and the main costs are in dollars, both primary indicators, so the dollar is the currency of Halberd's primary economic environment.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b12a-04", o: "b12a", type: "mc", marks: 2, diff: 1,
@@ -169,7 +169,7 @@
       answer: 1,
       wrong: { 0: "That describes the functional currency, decided by the economic environment.", 2: "The currency of sales is an indicator of the functional currency, not the presentation currency.", 3: "A supplier's currency is at most a sign of a cost currency; it does not set the presentation currency." },
       why: "IAS 21 lets an entity present its financial statements in any currency; that chosen currency is its presentation currency.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b12a-05", o: "b12a", type: "match", marks: 2, diff: 2,
@@ -183,7 +183,7 @@
       cols: ["Primary indicator", "Secondary indicator"],
       answer: [0, 1, 0, 1],
       why: "Prices (and the country whose competition and rules set them) and the main costs are primary indicators. The currency of finance raised and of receipts kept are secondary indicators.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b12a-06", o: "b12a", type: "mc", marks: 2, diff: 2,
@@ -192,7 +192,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is false: the functional currency is decided by the economic environment, not chosen.", 2: "Statement 2 is false: consistency does not make the functional currency a choice.", 3: "Statement 1 is true: any presentation currency may be used." },
       why: "The presentation currency is a free choice, but the functional currency follows the facts of the entity's primary economic environment.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b12a-07", o: "b12a", type: "mc", marks: 2, diff: 2,
@@ -206,7 +206,7 @@
       answer: 0,
       wrong: { 1: "Non-monetary items such as plant are not restated; only monetary items are retranslated.", 2: "The number of foreign currency units owed is fixed; only the exchange rate has moved.", 3: "The transaction is recorded at the actual spot rate on the day, not an estimate." },
       why: "A payable is a monetary item: a fixed number of currency units to be paid. When the rate moves, the functional currency cost of settling it changes, so it is retranslated at the closing rate.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b12a-08", o: "b12a", type: "mc", marks: 2, diff: 1,
@@ -220,7 +220,7 @@
       answer: 2,
       wrong: { 0: "The closing rate is used later, to retranslate monetary items at the reporting date.", 1: "An average rate for a short period may be used if rates are stable, but not last year's average.", 3: "The settlement rate is used when the item is settled, not to record the transaction first." },
       why: "IAS 21 records a transaction on initial recognition at the spot rate between the functional and the foreign currency on the date of the transaction.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b12a-09", o: "b12a", type: "mc", marks: 2, diff: 2,
@@ -234,7 +234,7 @@
       answer: 2,
       wrong: { 0: "The sale is in dollars, Inver's functional currency; the customer's location does not matter.", 1: "The loan is in dollars, so no foreign currency is involved.", 3: "The dividend is paid in dollars, the functional currency." },
       why: "A foreign currency transaction is one denominated in a currency other than the functional currency. Where the other party is based is irrelevant.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b12a-10", o: "b12a", type: "mr", marks: 2, diff: 2,
@@ -249,7 +249,7 @@
       answer: [0, 2],
       wrong: { 1: "Inventory gives no right to a fixed number of currency units: it is non-monetary.", 3: "A prepayment will be used up as a service, not repaid in cash: it is non-monetary.", 4: "Equipment is a non-monetary asset." },
       why: "Monetary items are rights to receive, or duties to pay, a fixed or determinable number of currency units: receivables, payables, loans and cash.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b12a-11", o: "b12a", type: "mc", marks: 2, diff: 3,
@@ -263,7 +263,7 @@
       answer: 3,
       wrong: { 0: "A functional currency changes when the underlying circumstances change, as here.", 1: "IAS 21 applies a change of functional currency prospectively, not retrospectively.", 2: "The presentation currency is a separate choice; the facts have changed the functional currency itself." },
       why: "The functional currency reflects the underlying circumstances; when they change, the new functional currency is used from the date of change, translating all items at the rate on that date.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b12a-12", o: "b12a", type: "match", marks: 2, diff: 2,
@@ -277,7 +277,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "The functional currency follows the economic environment, which may not be local. An average rate is a practical shortcut for stable rates. Any non-functional currency is foreign. Retranslation at the year end also creates differences.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b12a-13", o: "b12a", type: "mc", marks: 2, diff: 2,
@@ -291,7 +291,7 @@
       answer: 1,
       wrong: { 0: "Cash is the clearest monetary item.", 2: "A payable is a fixed number of currency units to pay: monetary.", 3: "Interest owed is an amount to be paid in currency: monetary." },
       why: "A non-refundable deposit will be settled by receiving a machine, not cash, so it is non-monetary and is not retranslated.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b12a-14", o: "b12a", type: "mc", marks: 2, diff: 2,
@@ -300,7 +300,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also true: results are translated when the presentation currency differs.", 1: "Statement 1 is also true: finance currency is a secondary indicator.", 3: "Both statements are true under IAS 21." },
       why: "IAS 21 lists finance currency among the secondary indicators, and an entity presenting in a different currency translates its results into that currency.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // b12b: translating transactions and items at the reporting date
     {
@@ -313,7 +313,7 @@
         "Exchange difference = $90,000 - $80,000 = $10,000 (a gain: less is owed in $)."
       ],
       why: "The payable is a monetary item, retranslated at the closing rate; the difference goes to profit or loss.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b12b-02", o: "b12b", type: "mc", marks: 2, diff: 2,
@@ -327,7 +327,7 @@
       answer: 2,
       wrong: { 0: "The dinar strengthened, so the D 250,000 received is worth more dollars: a gain, not a loss.", 1: "Exchange differences on settling monetary items go to profit or loss.", 3: "The sale is recorded at the spot rate on the sale date; settlement at another rate gives a difference." },
       why: "Receivable recorded: D 250,000 / 2.5 = $100,000. Cash received: D 250,000 / 2.0 = $125,000. The $25,000 gain on settlement goes to profit or loss.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b12b-03", o: "b12b", type: "mc", marks: 2, diff: 2,
@@ -336,7 +336,7 @@
       answer: 3,
       wrong: { 0: "This retranslates the machine at the closing rate; plant at cost is non-monetary and is not retranslated.", 1: "This leaves out the year's depreciation of $30,000.", 2: "This is the cost retranslated at the closing rate, with no depreciation." },
       why: "Cost = D 900,000 / 3.0 = $300,000 at the historical rate, never retranslated. Depreciation $30,000 leaves $270,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b12b-04", o: "b12b", type: "num", marks: 2, diff: 2,
@@ -348,7 +348,7 @@
         "The $40,000 increase is an exchange loss in profit or loss."
       ],
       why: "A foreign currency loan is a monetary item, retranslated at the closing rate at each reporting date.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b12b-05", o: "b12b", type: "mc", marks: 2, diff: 3,
@@ -357,7 +357,7 @@
       answer: 1,
       wrong: { 0: "This is cost at the historical rate, but net realisable value is lower.", 2: "This retranslates the cost at the closing rate; cost stays at the historical rate.", 3: "This translates net realisable value at the historical rate instead of the closing rate." },
       why: "Compare cost at the historical rate (D 48,000 / 4.0 = $12,000) with net realisable value at the closing rate (D 44,000 / 4.4 = $10,000), and carry the lower: $10,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b12b-06", o: "b12b", type: "match", marks: 2, diff: 1,
@@ -371,7 +371,7 @@
       cols: ["Closing rate", "Historical rate"],
       answer: [0, 1, 0, 1],
       why: "Payables and loans are monetary and use the closing rate. Vans and inventory held at cost are non-monetary and stay at the historical rate.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b12b-07", o: "b12b", type: "num", marks: 2, diff: 3,
@@ -384,7 +384,7 @@
         "Total loss = $20,000 + $25,000 = $45,000."
       ],
       why: "Differences on the part settled and on the part retranslated at the closing rate both go to profit or loss in the year.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b12b-08", o: "b12b", type: "mc", marks: 2, diff: 2,
@@ -393,7 +393,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is false: equipment at cost is non-monetary and stays at the historical rate.", 2: "Statement 2 is false: only monetary items are retranslated at the closing rate.", 3: "Statement 1 is true: retranslation differences go to profit or loss at once." },
       why: "IAS 21 retranslates monetary items such as loans at the closing rate, taking the difference to profit or loss; non-monetary items at cost are left at the historical rate.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b12b-09", o: "b12b", type: "num", marks: 2, diff: 3,
@@ -405,7 +405,7 @@
         "Difference in 20X2 = $64,000 - $62,500 = $1,500 (a loss)."
       ],
       why: "The receivable was retranslated to $64,000 at the 20X1 year end; the 20X2 difference is measured from that amount, not from the original $60,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b12b-10", o: "b12b", type: "mc", marks: 2, diff: 3,
@@ -414,7 +414,7 @@
       answer: 3,
       wrong: { 0: "This translates the new fair value at the historical rate; it uses the rate when fair value was measured.", 1: "This retranslates the original cost at the closing rate, ignoring the fair value change.", 2: "This is the original cost; under the fair value model the property is remeasured." },
       why: "A non-monetary item at fair value is translated at the rate on the date the fair value is measured: D 1,800,000 / 7.5 = $240,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b12b-11", o: "b12b", type: "mr", marks: 2, diff: 2,
@@ -429,7 +429,7 @@
       answer: [0, 2],
       wrong: { 1: "Differences on monetary items of a single entity go to profit or loss, not other comprehensive income.", 3: "The loan is retranslated at each year end and the difference recognised at once.", 4: "Inventory at cost is non-monetary and stays at the historical rate (compared with net realisable value at the closing rate)." },
       why: "Monetary items create differences in profit or loss on settlement and on retranslation; non-monetary items at cost are not retranslated, so give no difference.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b12b-12", o: "b12b", type: "num", marks: 2, diff: 3,
@@ -441,7 +441,7 @@
         "Difference in 20X2 = $640,000 - $600,000 = $40,000, a loss."
       ],
       why: "Each year's difference runs from the previous closing amount to the new one; the dinar strengthened in 20X2, so more dollars are owed.",
-      rev: []
+      rev: ['fact']
     },
     {
       id: "b12b-13", o: "b12b", type: "mc", marks: 2, diff: 1,
@@ -455,7 +455,7 @@
       answer: 1,
       wrong: { 0: "Disclosure does not make it acceptable: the average must be a fair stand-in for the actual rates.", 2: "Cash purchases are recorded at the spot rate on the day in any case; the shortcut is for many transactions in a period.", 3: "The presentation currency has nothing to do with how transactions are recorded." },
       why: "IAS 21 allows an average rate for a week or month as a practical stand-in for the spot rate, but not if rates fluctuate significantly in that period.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b12b-14", o: "b12b", type: "mc", marks: 2, diff: 3,
@@ -469,7 +469,7 @@
       answer: 1,
       wrong: { 0: "The deposit will be settled by delivery of a machine, not cash: it is non-monetary and not retranslated.", 2: "Being non-monetary, the deposit is not retranslated at all, so there is no gain anywhere.", 3: "The cash has been paid: the deposit is a prepayment, an asset now." },
       why: "A non-refundable deposit is a non-monetary prepayment, kept at the historical rate: D 50,000 / 5.0 = $10,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b12b-15", o: "b12b", type: "match", marks: 2, diff: 2,
@@ -483,7 +483,7 @@
       cols: ["Gain", "Loss"],
       answer: [0, 1, 1, 0],
       why: "A weaker dinar makes dinar amounts worth fewer dollars: a gain on what is owed, a loss on what is due. A stronger dinar does the reverse.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -514,7 +514,7 @@
           answer: 1,
           wrong: { 0: "The dinar loan is a secondary indicator, and points to the dinar, not the dollar.", 2: "The presentation currency is a choice and does not decide the functional currency.", 3: "Where the other parties are based is not an indicator; the currency of prices and costs is." },
           why: "IAS 21's primary indicators are the currency that mainly influences sales prices and the one that mainly influences costs: both are the dollar.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b12-01-2", type: "num", marks: 2, diff: 2,
@@ -526,7 +526,7 @@
             "Difference = $80,000 - $75,000 = $5,000, a gain."
           ],
           why: "The payable is recorded at the spot rate on the purchase date; paying it at a different rate gives a difference in profit or loss.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b12-01-3", type: "mc", marks: 2, diff: 2,
@@ -540,7 +540,7 @@
           answer: 3,
           wrong: { 0: "The receivable is monetary and must be retranslated at the closing rate.", 1: "The dinar weakened, so the receivable is worth fewer dollars: a loss, not a gain.", 2: "This multiplies by the rate instead of dividing: dollars = dinars / rate." },
           why: "Recorded: D 420,000 / 3.5 = $120,000. Closing: D 420,000 / 4.0 = $105,000. The fall of $15,000 is a loss in profit or loss.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b12-01-4", type: "num", marks: 2, diff: 2,
@@ -552,7 +552,7 @@
             "The $125,000 fall is an exchange gain in profit or loss."
           ],
           why: "A loan is a monetary item and is shown at the closing rate at the reporting date.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b12-01-5", type: "match", marks: 2, diff: 2,
@@ -566,10 +566,10 @@
           cols: ["Yes", "No"],
           answer: [0, 0, 1, 1],
           why: "Inventory is non-monetary: half of the $80,000 cost stays at $40,000, as net realisable value is higher. Differences on monetary items such as the loan and the receivable go to profit or loss at the year end, without waiting for cash.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };
