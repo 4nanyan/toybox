@@ -1563,7 +1563,7 @@
             "Total loss from the discontinued operation = $1,250,000 + $700,000 = $1,950,000."
           ],
           why: "IFRS 5 shows one amount: the post-tax result of the discontinued operation plus the post-tax loss on remeasuring it to fair value less costs to sell.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b9-02-2", type: "mc", marks: 2, diff: 2,
@@ -1577,7 +1577,7 @@
           answer: 1,
           wrong: { 0: "Assets held for sale are shown separately, and are written down to fair value less costs to sell.", 2: "The assets and liabilities of a disposal group are shown separately and not offset.", 3: "The division is still owned at the year end, so its assets remain in the statement." },
           why: "IFRS 5 presents the assets of a disposal group held for sale on their own line, separately from other assets, and its liabilities separately from other liabilities.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b9-02-3", type: "num", marks: 2, diff: 2,
@@ -1589,7 +1589,7 @@
             "Depreciation for 20X6 = $1,500,000 / 3 = $500,000."
           ],
           why: "A revised useful life is a change in accounting estimate, applied prospectively: the carrying amount at the date of change is spread over the remaining life.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b9-02-4", type: "mc", marks: 2, diff: 2,
@@ -1603,7 +1603,7 @@
           answer: 2,
           wrong: { 0: "A material prior period error is not corrected through the current year's profit.", 1: "A material error must be corrected in the figures.", 3: "Overstated inventory overstated past profit, so retained earnings fall, not rise." },
           why: "IAS 8 corrects a material prior period error retrospectively. Overstated closing inventory overstated 20X5 profit, so 20X5 is restated and opening retained earnings fall by $180,000.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b9-02-5", type: "match", marks: 2, diff: 2,
@@ -1617,10 +1617,10 @@
           cols: ["Change in accounting policy", "Change in accounting estimate", "Prior period error"],
           answer: [1, 2, 0, 1],
           why: "Useful lives and credit loss allowances are estimates, revised prospectively. A counting mistake is a prior period error. A cost formula is an accounting policy, so changing it is a change in policy.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         }
       ],
-      rev: ['fact']
+      rev: ['solve', 'fact']
     }
   ]
 };

@@ -306,7 +306,7 @@
           answer: 0,
           wrong: { 1: "This swaps the two years: the return on fundraising fell, not rose.", 2: "This divides all income, including the grant and shop income, by fundraising costs; fundraising raised donations.", 3: "Donations rose, but fundraising costs rose by more in proportion, so each $1 raised less." },
           why: "Donations / fundraising costs: 2,600 / 456 = $5.70 in 20X8 and 2,200 / 300 = $7.33 in 20X7. Fundraising brought in more money, but less for each $1 spent.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c4-01-4", type: "match", marks: 2, diff: 2,
@@ -338,7 +338,7 @@
           rev: ['solve', 'fact']
         }
       ],
-      rev: ['fact']
+      rev: ['solve', 'fact']
     }
   ]
 };

@@ -445,7 +445,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 1, 1],
       why: "Goodwill is an intangible asset of the group, measured once, at the acquisition date, and then not amortised but tested for impairment. It arises only on consolidation; the parent's own statements show the investment.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-09", o: "d2a", type: "num", marks: 2, diff: 2,
@@ -1121,7 +1121,7 @@
         "Group share = 75% × 160 = 120; the NCI bears the other 40."
       ],
       why: "Full goodwill includes the NCI's share, so an impairment of it falls on the parent's owners and the NCI in proportion to their holdings.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "d2f-02", o: "d2f", type: "mc", marks: 2, diff: 1,

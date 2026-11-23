@@ -355,7 +355,7 @@
       answer: { value: 57600, dp: 0, unit: "$" },
       steps: ["A large population of items: measure the provision at its expected value.", "Expected cost per boiler = 12% x $60 + 3% x $400 = $7.20 + $12.00 = $19.20.", "Provision = 3,000 x $19.20 = $57,600."],
       why: "IAS 37 measures a provision for a large population at its expected value, weighting every possible outcome by its probability.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "a2b-02", o: "a2b", type: "mc", marks: 2, diff: 2,
@@ -506,7 +506,7 @@
       answer: 3,
       wrong: { 0: "This chooses Market X for its higher price, but the market is chosen on the net amount received: X $56, Y $57.", 1: "This is Market Y's net amount after transaction costs, which are not part of fair value.", 2: "This deducts transaction costs and leaves transport in; it should be the other way round." },
       why: "With no principal market, the most advantageous market is chosen on net amounts: X $64 - $5 - $3 = $56, Y $60 - $1 - $2 = $57. Fair value is Y's price less transport only: $60 - $2 = $58, so $29,000.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "a2c-03", o: "a2c", type: "mc", marks: 2, diff: 2,
@@ -633,7 +633,7 @@
       answer: { value: 20400, dp: 0, unit: "$" },
       steps: ["Physical capital maintenance keeps the operating capacity: 1,200 units.", "Capital to maintain = 1,200 x $58 = $69,600.", "Profit = $90,000 - $69,600 = $20,400."],
       why: "Under physical capital maintenance, profit is earned only after the operating capacity is kept intact at current cost; the $9,600 rise in the units' price is a holding gain kept in equity.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "a2d-02", o: "a2d", type: "mc", marks: 2, diff: 2,
@@ -642,7 +642,7 @@
       answer: 3,
       wrong: { 0: "This is profit in nominal terms, keeping only the $40,000 in money.", 1: "This is profit under physical capital maintenance, using the units' specific price.", 2: "This adds the $2,000 inflation adjustment instead of deducting it." },
       why: "Real financial capital = $40,000 x 1.05 = $42,000 in end-of-year dollars. Profit = $58,000 - $42,000 = $16,000.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "a2d-03", o: "a2d", type: "num", marks: 2, diff: 2,
@@ -786,7 +786,7 @@
           answer: { value: 37300, dp: 0, unit: "$" },
           steps: ["North is the principal market, so fair value is measured there, even though South offers a higher price.", "Fair value deducts transport costs but not transaction costs: $41,000 - $1,200 = $39,800.", "Costs of disposal, the transaction costs of selling, are then deducted: $39,800 - $2,500 = $37,300."],
           why: "IFRS 13 fair value excludes transaction costs, but IAS 36 deducts the costs of disposal from fair value to give fair value less costs of disposal.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-a2-01-3", type: "mc", marks: 2, diff: 2,
@@ -804,7 +804,7 @@
           answer: 0,
           wrong: { 1: "The provision is not netted against the refund in the statement of financial position.", 2: "A virtually certain refund is recognised as an asset, not only disclosed.", 3: "The refund is recognised separately, so the provision must stay at the full expected cost." },
           why: "Expected cost = 5,000 x (6% x $40 + 2% x $250) = $12,000 + $25,000 = $37,000, provided in full. The virtually certain refund of the major repairs, $25,000, is a separate asset.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-a2-01-5", type: "mr", marks: 2, diff: 2,
@@ -816,7 +816,7 @@
           rev: ['solve', 'fact']
         }
       ],
-      rev: ['fact']
+      rev: ['solve', 'fact']
     }
   ],
   cr: []

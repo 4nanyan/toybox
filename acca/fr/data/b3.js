@@ -572,7 +572,7 @@
       answer: 0,
       wrong: { 1: "This spreads the $50,000 loss pro rata over all assets, goodwill included ($6,000 to goodwill); goodwill takes the loss first.", 2: "This puts the loss on the other assets; goodwill is reduced first.", 3: "Goodwill is reduced only by the loss, $50,000, not written off in full." },
       why: "Loss = $1,000,000 - $950,000 = $50,000, less than the goodwill, so it all goes to goodwill: $120,000 - $50,000 = $70,000.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-08", o: "b3c", type: "match", marks: 2, diff: 2,
@@ -816,7 +816,7 @@
           answer: 2,
           wrong: { 0: "This skips the destroyed filling line and shares the loss after goodwill over all the building and plant.", 1: "This writes off the filling line but then shares the rest over the building and plant without reducing goodwill first.", 3: "This charges the whole loss left after goodwill and the filling line to the building alone." },
           why: "Loss 540: filling line 100, goodwill 200, leaving 240 for the building (1,000) and the rest of the plant (600). Building's share = 240 x 1,000/1,600 = 150, so it falls to 850.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b3-01-4", type: "match", marks: 2, diff: 2,
@@ -837,7 +837,7 @@
           rev: ['solve', 'fact']
         }
       ],
-      rev: ['fact']
+      rev: ['solve', 'fact']
     }
   ]
 };

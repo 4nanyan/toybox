@@ -800,7 +800,7 @@
       answer: 1,
       wrong: { 0: "This adjusts only for the fall in closing inventory ($14,000), forgetting that higher opening inventory raises cost of sales by $11,000.", 2: "This treats the higher opening inventory as raising profit, but a higher opening inventory raises cost of sales.", 3: "This adjusts only for the higher opening inventory and ignores the fall in closing inventory." },
       why: "Higher opening inventory raises 20X5 cost of sales by $11,000; lower closing inventory raises it by $14,000. Profit falls by $25,000: $710,000 - $25,000 = $685,000.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "a1e-03", o: "a1e", type: "mc", marks: 2, diff: 2,
@@ -835,7 +835,7 @@
       answer: 2,
       wrong: { 0: "This compares fair value with the original cost and forgets that depreciation charged under the cost model is reversed.", 1: "This adds back only one year of depreciation; 20X3 and 20X4 both fall before 1 January 20X5.", 3: "This adds back three years of depreciation, but 20X5 is restated in its own year, not in opening retained earnings." },
       why: "Depreciation was $1,500,000 / 50 = $30,000 a year. At 31 December 20X4 the cost model gave $1,500,000 - $60,000 = $1,440,000 against a fair value of $1,720,000, so opening retained earnings rise by $280,000.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "a1e-07", o: "a1e", type: "num", marks: 2, diff: 2,
@@ -964,7 +964,7 @@
           answer: 2,
           wrong: { 0: "This is only the effect on 20X5 profit; the cumulative effect of earlier years is also in retained earnings.", 1: "This is the effect on retained earnings at 1 January 20X5, before 20X5's own effect.", 3: "This adds the opening and closing differences, but the opening difference reverses through 20X5 cost of sales." },
           why: "Retained earnings at a date carry the cumulative effect of the policy up to that date, which equals the difference in inventory then: $640,000 - $612,000 = $28,000.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-a1-01-5", type: "mr", marks: 2, diff: 2,
@@ -976,7 +976,7 @@
           rev: ['solve', 'fact']
         }
       ],
-      rev: ['fact']
+      rev: ['solve', 'fact']
     }
   ],
   cr: []
