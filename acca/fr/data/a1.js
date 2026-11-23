@@ -260,7 +260,7 @@
       answer: 2,
       wrong: { 0: "This is one of the Framework's stated purposes, so it cannot be the answer.", 1: "The Framework does help preparers where no standard applies or a choice is allowed.", 3: "Helping all parties understand and interpret standards is a stated purpose." },
       why: "The Framework is not a standard and nothing in it overrides a standard. Its purposes are to help the IASB, preparers and all other parties.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1a-02", o: "a1a", type: "mr", marks: 2, diff: 2,
@@ -269,7 +269,7 @@
       answer: [0, 2],
       wrong: { 1: "The need for an audit comes from law, not from how standards are written.", 3: "Rules can still be issued; they are simply written ad hoc.", 4: "Having no framework says nothing about a particular measurement basis." },
       why: "Without agreed concepts, each rule is written to fight the problem of the moment, so rules can contradict each other and lobby groups can more easily bend them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1a-03", o: "a1a", type: "match", marks: 2, diff: 1,
@@ -278,7 +278,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "The Framework is not a standard and does not override one. IAS 8 points preparers to it when no standard applies. A revised Framework changes standards only when the IASB amends them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1a-04", o: "a1a", type: "mc", marks: 2, diff: 1,
@@ -287,7 +287,7 @@
       answer: 0,
       wrong: { 1: "Management can obtain information internally, so it does not need to rely on general purpose reports.", 2: "These parties may use the reports, but the Framework does not name them as primary users.", 3: "Governments and regulators may find the reports useful but are not the primary users." },
       why: "The primary users are existing and potential investors, lenders and other creditors, who cannot require entities to report to them directly.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1a-05", o: "a1a", type: "mc", marks: 2, diff: 2,
@@ -296,7 +296,7 @@
       answer: 3,
       wrong: { 0: "The Framework says these reports do not and cannot provide all the information users need.", 1: "Management is interested in the information but does not need to rely on these reports.", 2: "Neither statement is correct." },
       why: "General purpose reports meet only part of users' needs: users also look at other sources. Management can get information internally, so it is not a primary user.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1a-06", o: "a1a", type: "mc", marks: 2, diff: 1,
@@ -305,7 +305,7 @@
       answer: 3,
       wrong: { 0: "Prudence is caution under uncertainty that supports neutrality, not the underlying assumption.", 1: "Consistency helps comparability; it is not the underlying assumption.", 2: "Historical cost is one measurement basis among several, not an assumption." },
       why: "Financial statements are normally prepared on the assumption that the entity is a going concern and will continue in operation for the foreseeable future.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1a-07", o: "a1a", type: "mr", marks: 2, diff: 1,
@@ -314,7 +314,7 @@
       answer: [0, 2],
       wrong: { 1: "The tax charge is set under tax law, not by the primary users.", 3: "Staff pay is decided by management.", 4: "The budget is a management decision made from internal information." },
       why: "The primary users decide whether to provide resources to the entity: buying, selling or holding equity and debt, and providing or settling loans and other credit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1a-08", o: "a1a", type: "mc", marks: 2, diff: 1,
@@ -323,7 +323,7 @@
       answer: 0,
       wrong: { 1: "The Framework says these reports are not designed to show the value of the entity.", 2: "Management uses internal information; the objective concerns external primary users.", 3: "Legal and tax compliance is not the objective of general purpose reporting." },
       why: "The objective is to provide financial information about the entity that is useful to existing and potential investors, lenders and other creditors in decisions about providing resources to it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1a-09", o: "a1a", type: "mc", marks: 2, diff: 2,
@@ -332,7 +332,7 @@
       answer: 0,
       wrong: { 1: "A standard that conflicts with the Framework still applies; the IASB need not withdraw it.", 2: "The Framework is written for general purpose reporting by any entity, not only listed ones.", 3: "The Framework has no legal force over national law." },
       why: "To meet the objective of financial reporting, the IASB may sometimes set a requirement that departs from an aspect of the Framework; it then explains the departure in the basis for conclusions.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1a-10", o: "a1a", type: "mc", marks: 2, diff: 2,
@@ -341,7 +341,7 @@
       answer: 0,
       wrong: { 1: "Industry practice may be considered only after IFRS and the Framework, and only if it does not conflict with them.", 2: "Other standard-setters' rules come later in the order and must not conflict with IFRS or the Framework.", 3: "Tax treatment is not a source in the IAS 8 order." },
       why: "IAS 8 sets an order: standards dealing with similar and related issues first, then the Framework's definitions and concepts, then other standard-setters and industry practice.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1a-11", o: "a1a", type: "match", marks: 2, diff: 2,
@@ -350,7 +350,7 @@
       cols: ["Benefit", "Limitation"],
       answer: [0, 1, 0, 1],
       why: "Agreed concepts give consistent standards and resist lobbying. But concepts are general, so they may not resolve a detailed problem, and one framework may not fit every user's needs.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1a-12", o: "a1a", type: "mc", marks: 2, diff: 1,
@@ -359,7 +359,7 @@
       answer: 3,
       wrong: { 0: "The objective is set out in the Framework's first chapter.", 1: "The qualitative characteristics are a chapter of the Framework.", 2: "The Framework defines assets, liabilities, equity, income and expenses." },
       why: "The Framework gives concepts. Detailed requirements, such as how a lease liability is measured, are set by standards (here IFRS 16).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1a-13", o: "a1a", type: "mc", marks: 2, diff: 2,
@@ -368,7 +368,7 @@
       answer: 2,
       wrong: { 0: "A reporting entity need not be a registered company.", 1: "A group of entities can be a reporting entity, so it need not be one legal entity.", 3: "Listing is not part of the definition." },
       why: "A reporting entity is one that is required, or chooses, to prepare financial statements. It can be a single entity, a portion of an entity or more than one entity, and need not be a legal entity.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1a-14", o: "a1a", type: "mc", marks: 2, diff: 2,
@@ -377,7 +377,7 @@
       answer: 1,
       wrong: { 0: "A principles-based approach rests on agreed concepts, the opposite of what she describes.", 2: "This is the approach she wants instead.", 3: "Prudence is a concept about caution under uncertainty, not a way of setting standards." },
       why: "Solving problems one at a time as they arise, with no agreed concepts behind the rules, is the ad hoc or fire-fighting approach a framework is meant to replace.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1a-15", o: "a1a", type: "mr", marks: 2, diff: 2,
@@ -386,7 +386,7 @@
       answer: [0, 2],
       wrong: { 1: "Consistency between standards is a benefit of a framework, not a drawback.", 3: "A framework makes it harder, not easier, for lobby groups to bend standards.", 4: "Principles need more judgement, not less." },
       why: "Critics say a framework's broad concepts cannot settle every detailed problem, and that a single framework cannot suit every type of entity and user.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1b-01", o: "a1b", type: "mc", marks: 2, diff: 1,
@@ -395,7 +395,7 @@
       answer: 2,
       wrong: { 0: "Confirmatory value is about confirming or changing earlier evaluations.", 1: "Verifiability is an enhancing characteristic, not a kind of value.", 3: "Comparability concerns similarities and differences between items." },
       why: "Relevant information has predictive value, confirmatory value or both. Predictive value means it can be used as an input to predict outcomes; it need not be a forecast itself.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1b-02", o: "a1b", type: "match", marks: 2, diff: 1,
@@ -404,7 +404,7 @@
       cols: ["Fundamental", "Enhancing"],
       answer: [0, 1, 0, 1],
       why: "The two fundamental characteristics are relevance and faithful representation. Comparability, verifiability, timeliness and understandability are enhancing.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1b-03", o: "a1b", type: "mr", marks: 2, diff: 1,
@@ -413,7 +413,7 @@
       answer: [0, 2],
       wrong: { 1: "Timeliness is an enhancing characteristic.", 3: "Materiality is an aspect of relevance.", 4: "Comparability is an enhancing characteristic." },
       why: "A perfectly faithful depiction is complete, neutral and free from error.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1b-04", o: "a1b", type: "mc", marks: 2, diff: 2,
@@ -422,7 +422,7 @@
       answer: 3,
       wrong: { 0: "The Framework says the IASB cannot set a uniform quantitative threshold.", 1: "Materiality is part of relevance, not a separate fundamental characteristic.", 2: "Material items may be disclosed in the notes; they need not appear on the face." },
       why: "Information is material if omitting, misstating or obscuring it could reasonably be expected to influence primary users. It depends on the entity and on the size, nature or both of the item.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1b-05", o: "a1b", type: "mc", marks: 2, diff: 1,
@@ -431,7 +431,7 @@
       answer: 0,
       wrong: { 1: "Timeliness concerns when information is available, not caution.", 2: "Understandability concerns clear presentation.", 3: "Prudence is linked to faithful representation, not relevance." },
       why: "The 2018 Framework says neutrality is supported by prudence: assets and income are not overstated and liabilities and expenses not understated, without deliberate understatement either.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1b-06", o: "a1b", type: "mc", marks: 2, diff: 2,
@@ -440,7 +440,7 @@
       answer: 3,
       wrong: { 0: "Deliberate understatement is bias and breaks neutrality, which prudence supports.", 1: "Free from error means no errors or omissions in the description and the process, not perfect accuracy.", 2: "Neither statement is correct." },
       why: "Prudence does not permit deliberate understatement. An estimate can be free from error if it is described as an estimate and the process was applied without error.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1b-07", o: "a1b", type: "mc", marks: 2, diff: 3,
@@ -449,7 +449,7 @@
       answer: 2,
       wrong: { 0: "Selling a factory is not revenue, and the legal sale has no substance as a sale.", 1: "There is no disposal: Bramley keeps control of the factory.", 3: "The cash must be repaid if the factory is bought back; it is not income." },
       why: "Faithful representation reports substance over form. Bramley keeps control, so no sale has occurred: the factory stays as an asset and the $6m is a financial liability.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1b-08", o: "a1b", type: "mc", marks: 2, diff: 1,
@@ -458,7 +458,7 @@
       answer: 1,
       wrong: { 0: "Materiality is an aspect of relevance, not the pervasive constraint.", 2: "Prudence supports neutrality; it is not a constraint.", 3: "Timeliness is an enhancing characteristic." },
       why: "Cost is the pervasive constraint: the benefits of reporting information must justify the costs of providing and using it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1b-09", o: "a1b", type: "match", marks: 2, diff: 2,
@@ -467,7 +467,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 0],
       why: "Past information has confirmatory value. A clearly described estimate can be faithful. Very high measurement uncertainty can reduce relevance. Completeness includes the descriptions and explanations needed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1b-10", o: "a1b", type: "mc", marks: 2, diff: 2,
@@ -476,7 +476,7 @@
       answer: 0,
       wrong: { 1: "A forecast is used to predict, so it relates to predictive value.", 2: "A planned price is a plan, not feedback on earlier evaluations.", 3: "Authorised shares do not confirm or change earlier evaluations." },
       why: "Information has confirmatory value if it gives feedback on, so confirms or changes, earlier evaluations. Actual results set against an earlier forecast do exactly that.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1b-11", o: "a1b", type: "mr", marks: 2, diff: 2,
@@ -485,7 +485,7 @@
       answer: [0, 2],
       wrong: { 1: "Deliberate understatement is bias, so it is not neutral.", 3: "Leaving out uncertain items makes information incomplete, not neutral.", 4: "Speed of publication is timeliness." },
       why: "A neutral depiction is without bias in the selection or presentation of information: it is not slanted, weighted or emphasised to change how users receive it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1b-12", o: "a1b", type: "mc", marks: 2, diff: 1,
@@ -494,7 +494,7 @@
       answer: 3,
       wrong: { 0: "Comparability is an enhancing characteristic.", 1: "Verifiability is an enhancing characteristic.", 2: "Understandability is an enhancing characteristic." },
       why: "The enhancing characteristics are comparability, verifiability, timeliness and understandability. Materiality is an entity-specific aspect of relevance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1b-13", o: "a1b", type: "mc", marks: 2, diff: 2,
@@ -503,7 +503,7 @@
       answer: 1,
       wrong: { 0: "Information must first be relevant and faithful; enhancing characteristics cannot replace that.", 2: "They may be traded against each other and are limited by cost.", 3: "The fundamental characteristics come first." },
       why: "Enhancing characteristics improve information that is already relevant and faithfully represented. They cannot make information useful if it fails either fundamental characteristic.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1b-14", o: "a1b", type: "mc", marks: 2, diff: 1,
@@ -512,7 +512,7 @@
       answer: 1,
       wrong: { 0: "Faithful representation shows substance, not merely legal form.", 2: "It is a quality of the information, not the auditor's preference.", 3: "Faithful representation does not require any particular measurement basis." },
       why: "Faithful representation depicts the substance of an economic phenomenon, and a perfectly faithful depiction is complete, neutral and free from error.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1b-15", o: "a1b", type: "mc", marks: 2, diff: 3,
@@ -521,7 +521,7 @@
       answer: 0,
       wrong: { 1: "No IFRS sets a fixed amount at which an item becomes material.", 2: "The IASB sets no percentage threshold; materiality is entity-specific.", 3: "Related party payments are often material because of their nature." },
       why: "Materiality is judged by size, nature or both. A small payment to a director's company could influence users because of what it is, so its omission may be material.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1c-01", o: "a1c", type: "mc", marks: 2, diff: 1,
@@ -530,7 +530,7 @@
       answer: 1,
       wrong: { 0: "IFRS uses several measurement bases; fair value is not required for all assets.", 2: "Tax rules do not decide fair presentation under IFRS.", 3: "Choosing the lowest profit is bias, not fair presentation." },
       why: "IAS 8 presumes that applying IFRS Accounting Standards, with additional disclosure when necessary, results in financial statements that achieve a fair presentation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1c-02", o: "a1c", type: "mc", marks: 2, diff: 2,
@@ -539,7 +539,7 @@
       answer: 2,
       wrong: { 0: "IAS 8 says inappropriate policies are not rectified by disclosure.", 1: "An auditor's agreement does not change IFRS requirements.", 3: "Consistency does not make a non-compliant policy acceptable." },
       why: "IAS 8 states that inappropriate accounting policies are not rectified either by disclosing the policies used or by notes or explanatory material.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1c-03", o: "a1c", type: "mc", marks: 2, diff: 2,
@@ -548,7 +548,7 @@
       answer: 0,
       wrong: { 1: "A departure is allowed only in extremely rare cases where compliance would be so misleading that it conflicts with the objective of financial statements.", 2: "Statement 2 is wrong: management's preference is not enough.", 3: "Statement 1 is correct under IAS 8." },
       why: "A statement of compliance needs compliance with all requirements. The override is for extremely rare cases, not for management's preferences.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1c-04", o: "a1c", type: "mr", marks: 2, diff: 2,
@@ -557,7 +557,7 @@
       answer: [0, 2],
       wrong: { 1: "IAS 8 does not require the names of approving directors for an override.", 3: "Audit fees are not part of the override disclosures.", 4: "A second full set of statements is not required." },
       why: "IAS 8 requires disclosure of the standard departed from, the nature of the departure, the treatment the standard would need, why it would mislead, the treatment adopted and its financial effect for each period presented.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1c-05", o: "a1c", type: "match", marks: 2, diff: 2,
@@ -566,7 +566,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Extra disclosure is required where a standard's requirements alone are not enough. Where the regulatory framework prohibits departure, the entity complies and discloses instead. Substance is reported. A departure is never justified by its effect on profit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1c-06", o: "a1c", type: "mc", marks: 2, diff: 3,
@@ -575,7 +575,7 @@
       answer: 2,
       wrong: { 0: "This follows the legal form; the bank never gains control.", 1: "There is no sale, so no revenue; the obligation is the full amount to be repaid.", 3: "Glenmara keeps control, so the wine stays in inventory." },
       why: "A repurchase at more than the selling price is a financing arrangement under IFRS 15: the wine stays in inventory and the $3.5m is a loan, the $0.7m difference being interest.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1c-07", o: "a1c", type: "mr", marks: 2, diff: 2,
@@ -584,7 +584,7 @@
       answer: [0, 2],
       wrong: { 1: "IFRS allows several measurement bases, including fair value and revaluation.", 3: "IFRS requires a great deal of judgement.", 4: "Auditors do report on whether statements comply with the framework used." },
       why: "Standards are written for known transactions, and their wording can be exploited by structuring deals around it. Fair presentation therefore needs substance and judgement, not only compliance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1c-08", o: "a1c", type: "mc", marks: 2, diff: 1,
@@ -593,7 +593,7 @@
       answer: 0,
       wrong: { 1: "Neutral presentation is free from bias, the opposite of what is described.", 2: "Materiality concerns whether information could influence decisions.", 3: "Fair presentation is the opposite: showing substance faithfully." },
       why: "Creative accounting uses the wording of rules, or gaps in them, to show what management wants rather than economic reality.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1c-09", o: "a1c", type: "mc", marks: 2, diff: 1,
@@ -602,7 +602,7 @@
       answer: 2,
       wrong: { 0: "Off-balance-sheet finance hides debt and is a classic technique.", 1: "Early revenue recognition overstates performance.", 3: "Profit smoothing through provisions misstates each year's results." },
       why: "Depreciating over expected useful lives is what IAS 16 requires. The other three distort the picture while appearing to follow the rules.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1c-10", o: "a1c", type: "mc", marks: 2, diff: 3,
@@ -611,7 +611,7 @@
       answer: 1,
       wrong: { 0: "IFRS 10 control does not need shares; leaving Vantor out hides the debt.", 2: "Disclosure alone leaves $20m of group debt off the statements.", 3: "Lumio has control, not just significant influence." },
       why: "Under IFRS 10, control is power over the investee, exposure to its variable returns and the ability to use the power to affect them. Lumio has all three, so Vantor is a subsidiary.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1c-11", o: "a1c", type: "mc", marks: 2, diff: 2,
@@ -620,7 +620,7 @@
       answer: 2,
       wrong: { 0: "The effect on profit is no reason to depart from a standard.", 1: "Agreement between directors and auditors does not create a right to depart.", 3: "Inconsistent application is an error to correct, not a reason to depart." },
       why: "The override applies only in extremely rare circumstances where compliance would be so misleading that it conflicts with the objective of financial statements, and the relevant regulatory framework requires or does not prohibit departure.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1c-12", o: "a1c", type: "mc", marks: 2, diff: 2,
@@ -629,7 +629,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: fair presentation includes choosing policies under the IAS 8 rules.", 1: "Statement 1 is also correct: extra disclosure is part of fair presentation.", 3: "Both statements are correct." },
       why: "IAS 8 says fair presentation requires selecting and applying policies under IAS 8, presenting information that is relevant and reliable, and giving extra disclosures where specific requirements are not enough.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1c-13", o: "a1c", type: "mc", marks: 2, diff: 2,
@@ -638,7 +638,7 @@
       answer: 0,
       wrong: { 1: "The statements can still be published on time.", 2: "The year-end balances can be checked; the problem is what they show.", 3: "The figures may be clear but still misleading." },
       why: "This is window dressing: the year-end position does not depict the entity's normal borrowing, so the statements are not a faithful representation of its substance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1c-14", o: "a1c", type: "match", marks: 2, diff: 3,
@@ -647,7 +647,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 1, 0],
       why: "Where form and substance agree, as in an ordinary sale or a loan, form is fine. A sale with a duty to repurchase is financing, and a lease over the whole life gives a right-of-use asset and a lease liability under IFRS 16.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1d-01", o: "a1d", type: "mc", marks: 2, diff: 1,
@@ -656,7 +656,7 @@
       answer: 1,
       wrong: { 0: "The Framework assumes reasonable knowledge and diligent review.", 2: "Users need reasonable knowledge, not professional qualifications.", 3: "Directors are not the primary users." },
       why: "Financial reports are prepared for users who have a reasonable knowledge of business and economic activities and who review and analyse the information diligently.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1d-02", o: "a1d", type: "mc", marks: 2, diff: 2,
@@ -665,7 +665,7 @@
       answer: 3,
       wrong: { 0: "Leaving them out harms completeness, a part of faithful representation.", 1: "Primary users cannot demand information directly; that is why general purpose reports exist.", 2: "Indirect verification is also acceptable." },
       why: "Excluding complex information might make reports easier to understand, but they would be incomplete and potentially misleading. Users may need an adviser for such matters.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1d-03", o: "a1d", type: "match", marks: 2, diff: 1,
@@ -674,7 +674,7 @@
       cols: ["Direct", "Indirect"],
       answer: [0, 1, 0, 1],
       why: "Direct verification observes the item itself. Indirect verification checks the inputs to a model or formula and recalculates the output with the same method.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1d-04", o: "a1d", type: "mc", marks: 2, diff: 2,
@@ -683,7 +683,7 @@
       answer: 2,
       wrong: { 0: "The Framework says consensus is enough; complete agreement is not needed.", 1: "Verifiability concerns independent observers generally, not one auditor.", 3: "Quantified information need not be a single point estimate." },
       why: "Verifiability means observers could reach consensus, although not necessarily complete agreement, that the depiction is faithful. A range with probabilities can also be verified.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1d-05", o: "a1d", type: "mr", marks: 2, diff: 1,
@@ -692,7 +692,7 @@
       answer: [0, 2],
       wrong: { 1: "Leaving out complex items makes reports incomplete.", 3: "Users are assumed to have reasonable business knowledge.", 4: "Rounding is a presentation choice; round figures alone do not create understanding." },
       why: "The Framework says classifying, characterising and presenting information clearly and concisely makes it understandable.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1d-06", o: "a1d", type: "mc", marks: 2, diff: 2,
@@ -701,7 +701,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: a range of amounts and their probabilities can be verified.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct: some explanations and forecasts can be checked only later." },
       why: "Verifiable information need not be a single figure. Forward-looking information may be verifiable only later, so disclosing its assumptions and methods helps users.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1d-07", o: "a1d", type: "mc", marks: 2, diff: 1,
@@ -710,7 +710,7 @@
       answer: 0,
       wrong: { 1: "Counting items is direct observation.", 2: "Inspecting the asset itself is direct verification.", 3: "Counting cash is the Framework's own example of direct verification." },
       why: "Indirect verification checks the inputs to a formula, here the loan balance and interest rate, and recalculates the output with the same method.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1d-08", o: "a1d", type: "mc", marks: 2, diff: 2,
@@ -719,7 +719,7 @@
       answer: 0,
       wrong: { 1: "Technical terms may be needed; users have reasonable knowledge.", 2: "Concise presentation helps, but completeness can need length.", 3: "Complex information must still be reported." },
       why: "The Framework accepts that even well-informed, diligent users may sometimes need an adviser to understand information about complex economic phenomena.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1d-09", o: "a1d", type: "match", marks: 2, diff: 2,
@@ -728,7 +728,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "Users have reasonable knowledge, so technical terms are allowed. Classifying clearly aids understanding. Verifiability needs consensus, not complete agreement, and a range can be verified.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1d-10", o: "a1d", type: "mc", marks: 2, diff: 1,
@@ -737,7 +737,7 @@
       answer: 3,
       wrong: { 0: "Grouping similar items is classifying clearly.", 1: "Explanation helps users understand.", 2: "Removing clutter makes presentation more concise." },
       why: "Leaving out a complex item would make the report incomplete and possibly misleading; understandability is achieved by classifying and presenting clearly, not by omission.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1d-11", o: "a1d", type: "mc", marks: 2, diff: 2,
@@ -746,7 +746,7 @@
       answer: 1,
       wrong: { 0: "That is timeliness.", 2: "That is comparability.", 3: "Board approval is not what verifiability means." },
       why: "Verifiability helps assure users that information faithfully represents the economic phenomena it purports to represent.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1d-12", o: "a1d", type: "mr", marks: 2, diff: 2,
@@ -755,7 +755,7 @@
       answer: [0, 2],
       wrong: { 1: "Value in use rests on forecast cash flows and a discount rate, so it is verified indirectly at best.", 3: "A model's output is checked indirectly, through its inputs.", 4: "A useful life is a judgement about the future." },
       why: "A bank balance and the units held can be observed or confirmed directly. Model outputs, forecasts and judgements can only be checked indirectly.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1d-13", o: "a1d", type: "mc", marks: 2, diff: 1,
@@ -764,7 +764,7 @@
       answer: 3,
       wrong: { 0: "Timeliness concerns when the report is available.", 1: "Comparability concerns similarities and differences between items.", 2: "Verifiability concerns whether figures can be checked." },
       why: "Understandability depends on classifying, characterising and presenting information clearly and concisely; jargon and unstructured notes work against it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1d-14", o: "a1d", type: "mc", marks: 2, diff: 2,
@@ -773,7 +773,7 @@
       answer: 1,
       wrong: { 0: "Depreciation cannot be observed directly.", 2: "Timeliness is about when information is available.", 3: "Materiality is about whether the item could influence users." },
       why: "Checking the inputs to a formula and recalculating the output with the same method is indirect verification.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1e-01", o: "a1e", type: "num", marks: 2, diff: 2,
@@ -786,7 +786,7 @@
       answer: { value: 17000, dp: 0, unit: "$" },
       steps: ["A change of cost formula is a change of accounting policy, applied retrospectively.", "The opening balance of equity of the earliest period presented (1 January 20X5) is restated.", "Profit up to 31 December 20X4 falls by the fall in closing inventory at that date.", "Reduction = $268,000 - $251,000 = $17,000."],
       why: "Retrospective application adjusts the opening retained earnings of the earliest period presented for the cumulative effect of the new policy on earlier periods.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1e-02", o: "a1e", type: "mc", marks: 2, diff: 3,
@@ -800,7 +800,7 @@
       answer: 1,
       wrong: { 0: "This adjusts only for the fall in closing inventory ($14,000), forgetting that higher opening inventory raises cost of sales by $11,000.", 2: "This treats the higher opening inventory as raising profit, but a higher opening inventory raises cost of sales.", 3: "This adjusts only for the higher opening inventory and ignores the fall in closing inventory." },
       why: "Higher opening inventory raises 20X5 cost of sales by $11,000; lower closing inventory raises it by $14,000. Profit falls by $25,000: $710,000 - $25,000 = $685,000.",
-      rev: []
+      rev: ['fact']
     },
     {
       id: "a1e-03", o: "a1e", type: "mc", marks: 2, diff: 2,
@@ -809,7 +809,7 @@
       answer: 2,
       wrong: { 0: "This keeps the old charge; a change in estimate takes effect from the date of change.", 1: "This spreads the original cost over three years, ignoring four years of depreciation already charged.", 3: "This spreads the remaining carrying amount over four years instead of three." },
       why: "A change in useful life is a change in estimate, applied prospectively. Carrying amount = $120,000 - 4 x $12,000 = $72,000; over three years = $24,000 a year.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1e-04", o: "a1e", type: "match", marks: 2, diff: 2,
@@ -818,7 +818,7 @@
       cols: ["Accounting policy", "Accounting estimate"],
       answer: [0, 1, 1, 0],
       why: "Cost formulas and the IAS 40 model are policies, so a change is retrospective. IAS 16 treats a change in useful life or in depreciation method as a change in estimate, applied prospectively.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1e-05", o: "a1e", type: "num", marks: 2, diff: 3,
@@ -826,7 +826,7 @@
       answer: { value: 200000, dp: 0, unit: "$" },
       steps: ["Under the cost model 20X5 had depreciation of $2,000,000 / 40 = $50,000.", "Under the fair value model there is no depreciation, so add back $50,000.", "The fair value gain for 20X5 = $2,450,000 - $2,300,000 = $150,000, recognised in profit.", "Restated profit is higher by $50,000 + $150,000 = $200,000."],
       why: "Moving from the cost to the fair value model under IAS 40 is a change of policy applied retrospectively: depreciation is removed and fair value changes go to profit or loss.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1e-06", o: "a1e", type: "mc", marks: 2, diff: 3,
@@ -835,7 +835,7 @@
       answer: 2,
       wrong: { 0: "This compares fair value with the original cost and forgets that depreciation charged under the cost model is reversed.", 1: "This adds back only one year of depreciation; 20X3 and 20X4 both fall before 1 January 20X5.", 3: "This adds back three years of depreciation, but 20X5 is restated in its own year, not in opening retained earnings." },
       why: "Depreciation was $1,500,000 / 50 = $30,000 a year. At 31 December 20X4 the cost model gave $1,500,000 - $60,000 = $1,440,000 against a fair value of $1,720,000, so opening retained earnings rise by $280,000.",
-      rev: []
+      rev: ['fact']
     },
     {
       id: "a1e-07", o: "a1e", type: "num", marks: 2, diff: 2,
@@ -843,7 +843,7 @@
       answer: { value: 474000, dp: 0, unit: "$" },
       steps: ["A material prior period error is corrected retrospectively by restating the comparatives.", "Overstated closing inventory understated 20X5 cost of sales by $36,000.", "Restated 20X5 profit = $510,000 - $36,000 = $474,000."],
       why: "IAS 8 corrects material prior period errors retrospectively, restating the comparative amounts for the period in which the error occurred.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1e-08", o: "a1e", type: "mc", marks: 2, diff: 1,
@@ -852,7 +852,7 @@
       answer: 2,
       wrong: { 0: "The effect on profit is no ground for changing a policy.", 1: "Ease of application is not a ground in IAS 8.", 3: "Other entities' choices do not justify a change on their own." },
       why: "IAS 8 allows a change only if a standard requires it or if the change results in reliable and more relevant information about the entity's position, performance or cash flows.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1e-09", o: "a1e", type: "mc", marks: 2, diff: 2,
@@ -861,7 +861,7 @@
       answer: 3,
       wrong: { 0: "Consistency helps achieve comparability but is not the same thing.", 1: "Comparability is not uniformity: unlike things must look different.", 2: "Neither statement is correct." },
       why: "Consistency means using the same methods; comparability is the goal it serves. Comparability is not uniformity: like things should look alike and different things different.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1e-10", o: "a1e", type: "mr", marks: 2, diff: 2,
@@ -870,7 +870,7 @@
       answer: [0, 3],
       wrong: { 1: "A new cost formula is a change of policy.", 2: "Changing the IAS 40 model is a change of policy.", 4: "A voluntary change of measurement basis is a change of policy." },
       why: "IAS 8 excludes a policy for transactions that differ in substance from those before, and a new policy for transactions that did not occur before or were immaterial.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1e-11", o: "a1e", type: "mc", marks: 2, diff: 1,
@@ -879,7 +879,7 @@
       answer: 1,
       wrong: { 0: "Verifiability concerns whether information can be checked.", 2: "Relevance is wider: timeliness enhances relevant information.", 3: "Consistency is using the same methods over time." },
       why: "Timeliness means having information available to decision-makers in time to be capable of influencing their decisions.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1e-12", o: "a1e", type: "mc", marks: 2, diff: 3,
@@ -888,7 +888,7 @@
       answer: 0,
       wrong: { 1: "The revaluation model is a policy choice, not an estimate.", 2: "IAS 8 excludes the first adoption of revaluation; it is dealt with by IAS 16.", 3: "Nothing was wrong with the earlier statements." },
       why: "IAS 8 says the initial application of a policy to revalue assets under IAS 16 or IAS 38 is a change of policy dealt with as a revaluation under those standards, not retrospectively.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1e-13", o: "a1e", type: "match", marks: 2, diff: 2,
@@ -897,7 +897,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 0],
       why: "Older information is usually less useful but can stay useful for trends. Comparability needs two or more items. Restated comparatives use the same policy for both years. Consistency is a means to comparability.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1e-14", o: "a1e", type: "num", marks: 2, diff: 2,
@@ -905,7 +905,7 @@
       answer: { value: 15000, dp: 0, unit: "$" },
       steps: ["Opening inventory for 20X5 is the same under both formulas, so it has no effect.", "Closing inventory rises by $201,000 - $186,000 = $15,000.", "Higher closing inventory lowers cost of sales, so 20X5 profit rises by $15,000."],
       why: "Under retrospective application the new formula is applied to both opening and closing inventory. Only closing inventory differs, so profit rises by the increase in closing inventory.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1e-15", o: "a1e", type: "mc", marks: 2, diff: 2,
@@ -914,7 +914,7 @@
       answer: 1,
       wrong: { 0: "The direction of the effect is irrelevant.", 2: "A change of auditor has no bearing on how a policy change is applied.", 3: "Audited comparatives are still restated." },
       why: "Retrospective application is required except to the extent that it is impracticable to determine the period-specific or cumulative effects of the change.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -938,7 +938,7 @@
           answer: 1,
           wrong: { 0: "The Framework says general purpose reports are not designed to show the value of the entity.", 2: "Even fair values of individual assets do not add up to the value of the entity.", 3: "Listing makes no difference to the objective." },
           why: "General purpose financial reports give information that helps users estimate the value of the entity, but they are not designed to show that value.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-a1-01-2", type: "mc", marks: 2, diff: 2,
@@ -947,7 +947,7 @@
           answer: 0,
           wrong: { 1: "Prudence concerns caution in judgements, not whether an item should be disclosed.", 2: "Timeliness concerns when information is available.", 3: "The payment can be checked; that does not decide whether it is disclosed." },
           why: "Materiality is judged by size, nature or both. A small related party payment may influence users because of its nature, so it can be material.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-a1-01-3", type: "num", marks: 2, diff: 2,
@@ -955,7 +955,7 @@
           answer: { value: 15, dp: 0, unit: "$'000" },
           steps: ["The change is applied retrospectively to the earliest period presented, 20X5.", "Retained earnings at 1 January 20X5 reflect inventory at 31 December 20X4.", "Reduction = $590,000 - $575,000 = $15,000, so 15 in $'000."],
           why: "A voluntary change of policy adjusts the opening balance of equity of the earliest period presented for its cumulative effect on earlier periods.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-a1-01-4", type: "mc", marks: 2, diff: 3,
@@ -964,7 +964,7 @@
           answer: 2,
           wrong: { 0: "This is only the effect on 20X5 profit; the cumulative effect of earlier years is also in retained earnings.", 1: "This is the effect on retained earnings at 1 January 20X5, before 20X5's own effect.", 3: "This adds the opening and closing differences, but the opening difference reverses through 20X5 cost of sales." },
           why: "Retained earnings at a date carry the cumulative effect of the policy up to that date, which equals the difference in inventory then: $640,000 - $612,000 = $28,000.",
-          rev: []
+          rev: ['fact']
         },
         {
           id: "mtq-a1-01-5", type: "mr", marks: 2, diff: 2,
@@ -973,10 +973,10 @@
           answer: [0, 1],
           wrong: { 2: "Disclosure does not rectify an inappropriate treatment.", 3: "There is no sale, so no revenue at all.", 4: "Harrowgate keeps control of the goods, so they remain its inventory." },
           why: "A sale with a duty to buy back at a higher price is a financing arrangement under IFRS 15. Faithful representation keeps the goods in inventory and shows the cash received as a liability.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['fact']
     }
   ],
   cr: []
