@@ -380,7 +380,7 @@
       answer: 2,
       wrong: { 0: "No audit can guarantee finding fraud; planning only helps reduce audit risk.", 1: "Planning is continuous and the plan is updated when new facts arise.", 3: "The auditor, not the client, decides the scope and focus of testing." },
       why: "ISA 300 lists benefits of planning: proper attention to important areas, timely identification of problems, a well-organised audit, a suitable team and effective direction and review.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6a-02", o: "b6a", type: "mr", marks: 2, diff: 1,
@@ -395,7 +395,7 @@
       answer: [0, 2],
       wrong: { 1: "Audit risk can only be reduced to an acceptably low level, never to zero.", 3: "Risk assessment is required on every audit, new or repeat.", 4: "Planning helps control cost but does not fix the fee." },
       why: "ISA 300 says planning helps identify and resolve problems in time and helps the partner select and assign team members with suitable capabilities.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6a-03", o: "b6a", type: "mc", marks: 2, diff: 1,
@@ -404,7 +404,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: planning is not a discrete phase.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct: planning is continuous and iterative." },
       why: "ISA 300 describes planning as a continual and iterative process that starts after the previous audit and continues until the current one is complete.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6a-04", o: "b6a", type: "match", marks: 2, diff: 2,
@@ -418,7 +418,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 0],
       why: "Every audit is planned, with the extent scaled to the entity. The partner and key team members are involved, and the engagement team discussion of susceptibility to material misstatement takes place during planning.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6a-05", o: "b6a", type: "mc", marks: 2, diff: 2,
@@ -432,7 +432,7 @@
       answer: 2,
       wrong: { 0: "ISA 300 applies to every audit; only its extent varies.", 1: "Re-signing an old plan skips updating the understanding, risks and materiality for this year.", 3: "Planning is the auditor's duty, not something the client chooses." },
       why: "ISA 300 requires every audit to be planned. For a small, unchanged client the strategy and plan can be brief, but they must reflect this year's facts and risks.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6a-06", o: "b6a", type: "mc", marks: 2, diff: 2,
@@ -446,7 +446,7 @@
       answer: 1,
       wrong: { 0: "A well-organised and managed audit is a benefit ISA 300 names.", 2: "Planning helps the partner direct and supervise the team.", 3: "Coordinating experts and other auditors is a planning benefit." },
       why: "Planning makes the audit effective; it cannot decide the outcome. The opinion depends on the evidence, which may show material misstatement and lead to a modified report.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6a-07", o: "b6a", type: "mc", marks: 2, diff: 1,
@@ -455,7 +455,7 @@
       answer: 3,
       wrong: { 0: "Appointing and dismissing staff is a firm's personnel matter, not a planning benefit.", 1: "Pay and appraisal are human resources matters outside ISA 300.", 2: "Recruitment and training belong to the firm's quality management, not to planning one audit." },
       why: "ISA 300 says planning assists the proper direction and supervision of team members and the review of their work.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6a-08", o: "b6a", type: "mc", marks: 2, diff: 2,
@@ -469,7 +469,7 @@
       answer: 0,
       wrong: { 1: "The fee does not decide when an expert is available.", 2: "Written representations are obtained near the end of the audit and do not involve experts.", 3: "A lower materiality would increase work, not book the valuer earlier." },
       why: "Planning decides the resources needed, including experts, and when they will be used, so the valuer would have been arranged before fieldwork.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6a-09", o: "b6a", type: "mr", marks: 2, diff: 2,
@@ -484,7 +484,7 @@
       answer: [0, 2],
       wrong: { 1: "Poor planning raises detection risk, as work may miss misstatements.", 3: "Inherent risk belongs to the client's business; the auditor's planning does not change it.", 4: "The directors are always responsible for the financial statements." },
       why: "Without planning, effort is spread without regard to risk: low-risk areas are over-audited and risky areas under-audited, so the audit is both inefficient and less effective.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6a-10", o: "b6a", type: "mc", marks: 2, diff: 1,
@@ -498,7 +498,7 @@
       answer: 2,
       wrong: { 0: "The client's staff do not plan the audit, and a junior lacks the experience to lead it.", 1: "The audit committee oversees the auditor but does not plan the audit.", 3: "Planning needs experienced judgement, so seniors must take part." },
       why: "ISA 300 requires the engagement partner and other key members of the team to be involved in planning, drawing on their experience.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6a-11", o: "b6a", type: "mc", marks: 2, diff: 2,
@@ -512,7 +512,7 @@
       answer: 1,
       wrong: { 0: "Planning is continuous; new facts must be reflected.", 2: "ISA 300 requires significant changes, and the reasons, to be documented.", 3: "There is no reason to stop; the auditor replans and continues." },
       why: "Losing a major customer may raise going concern and other risks. ISA 300 requires the strategy and plan to be updated and significant changes documented with the reasons.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6a-12", o: "b6a", type: "mc", marks: 2, diff: 2,
@@ -521,7 +521,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: focusing on risk avoids wasted time.", 1: "Statement 1 is also correct: it is ISA 300's objective.", 3: "Both statements are correct." },
       why: "Planning makes the audit effective (the right evidence) and efficient (no wasted effort), which also keeps cost under control.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6a-13", o: "b6a", type: "match", marks: 2, diff: 2,
@@ -534,11 +534,11 @@
       cols: ["Choosing the team", "Setting the timetable", "Focusing on risk areas"],
       answer: [0, 1, 2],
       why: "Planning matches skills to the client (team), sets deadlines and reporting dates (timetable) and directs effort to areas with higher risk of material misstatement.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6a-14", o: "b6a", type: "mc", marks: 2, diff: 3,
-      stem: "Ollerton Print Co has the same auditor as last year. Which planning activity should the auditor carry out first for this year's audit?",
+      stem: "Ollerton Print Co has the same auditor as last year, and the terms of engagement and independence have already been confirmed for this year. Which of the following should the auditor carry out first?",
       options: [
         "Agreeing samples of year-end receivables",
         "Signing the auditor's report",
@@ -547,8 +547,8 @@
       ],
       answer: 3,
       wrong: { 0: "Testing year-end balances comes after planning and the year end.", 1: "The report is signed at the very end of the audit.", 2: "Tests of controls are further audit procedures chosen after the risks are assessed." },
-      why: "Planning starts by updating the auditor's understanding of the entity and assessing risks; the strategy, plan and further procedures follow from that.",
-      rev: []
+      why: "Once the preliminary engagement activities (continuance, ethics and terms) are done, planning updates the auditor's understanding of the entity and assesses risks; the strategy, plan and further procedures follow from that.",
+      rev: ['solve', 'fact']
     },
     {
       id: "b6a-15", o: "b6a", type: "mc", marks: 2, diff: 3,
@@ -562,7 +562,7 @@
       answer: 2,
       wrong: { 0: "Several people may plan, but iterative refers to revisiting the plan.", 1: "Each year's plan reflects that year's risks; it is not a copy.", 3: "The client does not review the auditor's plan." },
       why: "Unexpected events, changed conditions or evidence found during the audit can lead the auditor to revise the strategy and plan, so planning loops back on itself.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // b6b: strategy and plan
@@ -578,7 +578,7 @@
       cols: ["Overall audit strategy", "Audit plan"],
       answer: [0, 1, 0, 1],
       why: "The strategy sets scope, timing and direction, including materiality and reporting dates. The plan sets the nature, timing and extent of procedures, including tests and sample sizes.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6b-02", o: "b6b", type: "mc", marks: 2, diff: 1,
@@ -592,7 +592,7 @@
       answer: 3,
       wrong: { 0: "The reporting framework is part of the engagement's characteristics in the strategy.", 1: "Resources, including specialists, are decided in the strategy.", 2: "Reporting deadlines are part of the strategy's reporting objectives and timing." },
       why: "ISA 300: the audit plan includes the nature, timing and extent of risk assessment procedures and of further audit procedures at assertion level.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6b-03", o: "b6b", type: "mr", marks: 2, diff: 2,
@@ -607,7 +607,7 @@
       answer: [1, 3],
       wrong: { 0: "Detailed test steps belong in the audit plan.", 2: "Results of tests are recorded in working papers, not set in the strategy.", 4: "A client list is audit evidence or a population to test, not a resource decision." },
       why: "The strategy decides the nature, timing and extent of resources: which specialists, how many hours and how resources are managed and supervised.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6b-04", o: "b6b", type: "mc", marks: 2, diff: 2,
@@ -616,7 +616,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: the two are interrelated.", 1: "Statement 1 is also correct: the strategy guides the plan.", 3: "Both statements are correct." },
       why: "The strategy guides the development of the plan, but the two are closely interrelated, so a change in one may lead to a change in the other.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6b-05", o: "b6b", type: "mc", marks: 2, diff: 1,
@@ -625,7 +625,7 @@
       answer: 1,
       wrong: { 0: "The strategy is the high-level document; the plan adds detail.", 2: "The strategy sets the scope; the plan works within it.", 3: "The strategy is normally set first, and both are updated." },
       why: "The audit plan is more detailed than the strategy: it sets out each procedure to be performed by the team.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6b-06", o: "b6b", type: "mc", marks: 2, diff: 2,
@@ -639,7 +639,7 @@
       answer: 0,
       wrong: { 1: "Sample sizes are in the audit plan, not the strategy.", 2: "Representations are obtained near completion and are not a strategy heading.", 3: "The report's wording depends on the findings, not on planning headings." },
       why: "The strategy identifies the characteristics of the engagement that define its scope, such as the locations and components to be included.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6b-07", o: "b6b", type: "mc", marks: 2, diff: 2,
@@ -653,7 +653,7 @@
       answer: 1,
       wrong: { 0: "Preliminary higher-risk areas are significant factors directing the team's effort.", 2: "Materiality is set in the strategy.", 3: "Key dates for communications are part of the strategy's reporting and timing." },
       why: "Selecting specific items to test is detailed work at assertion level, recorded in the audit plan and working papers, not in the strategy.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6b-08", o: "b6b", type: "mc", marks: 2, diff: 2,
@@ -667,7 +667,7 @@
       answer: 3,
       wrong: { 0: "The record of the change and its reasons must be kept, not wiped out.", 1: "ISA 300 requires the changes to be documented.", 2: "The plan is the auditor's own document; the client does not approve it." },
       why: "ISA 300 requires documentation of significant changes made during the audit to the strategy or plan, and the reasons for those changes.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6b-09", o: "b6b", type: "match", marks: 2, diff: 3,
@@ -681,7 +681,7 @@
       cols: ["Scope", "Reporting and timing", "Significant factors", "Resources"],
       answer: [3, 0, 2, 1],
       why: "The framework defines scope; the report deadline is a reporting and timing matter; higher-risk areas are significant factors directing effort; an expert is a resource.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6b-10", o: "b6b", type: "mc", marks: 2, diff: 1,
@@ -695,7 +695,7 @@
       answer: 0,
       wrong: { 1: "Results are recorded in working papers.", 2: "The terms of engagement are in the engagement letter.", 3: "The opinion is given in the auditor's report." },
       why: "ISA 300: the overall audit strategy sets the scope, timing and direction of the audit and guides the development of the audit plan.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6b-11", o: "b6b", type: "mr", marks: 2, diff: 2,
@@ -710,7 +710,7 @@
       answer: [0, 3],
       wrong: { 1: "Overall materiality is set in the strategy.", 2: "The reporting timetable is part of the strategy.", 4: "Engagement terms are agreed before planning, in the engagement letter." },
       why: "ISA 300 says the audit plan describes the planned risk assessment procedures, the planned further audit procedures at assertion level and other procedures required by the ISAs.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6b-12", o: "b6b", type: "mc", marks: 2, diff: 2,
@@ -724,7 +724,7 @@
       answer: 2,
       wrong: { 0: "Year-end testing is part of the further audit procedures that follow planning.", 1: "A bank confirmation is year-end evidence, gathered after planning.", 3: "The report to management follows the testing of controls." },
       why: "Preliminary engagement activities come at the start: continuance procedures, compliance with ethics including independence, and agreeing the terms of engagement.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6b-13", o: "b6b", type: "mc", marks: 2, diff: 3,
@@ -733,7 +733,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: an audit plan is still required.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: a brief memo can serve as the strategy." },
       why: "ISA 300 accepts that for a small entity the strategy can be a brief memorandum, but the auditor still needs an audit plan setting out the procedures.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6b-14", o: "b6b", type: "mc", marks: 2, diff: 2,
@@ -747,7 +747,7 @@
       answer: 3,
       wrong: { 0: "The engagement letter sets the terms of the audit, not where staff are sent.", 1: "Internal control is the client's, not part of the auditor's planning.", 2: "Representations are obtained at the end of the audit." },
       why: "Deciding where and when team members are deployed, such as attendance at inventory counts, is a resource decision in the overall audit strategy.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6b-15", o: "b6b", type: "mc", marks: 2, diff: 3,
@@ -761,7 +761,7 @@
       answer: 1,
       wrong: { 0: "This reverses the two documents' roles.", 2: "ISA 300 requires both, with different content.", 3: "Both are the auditor's own documents, not shared with the client as such." },
       why: "ISA 300: the strategy sets the scope, timing and direction of the audit; the plan sets out the nature, timing and extent of the procedures to carry that strategy out.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // b6c: interim and final
@@ -777,7 +777,7 @@
       cols: ["Interim audit", "Final audit"],
       answer: [0, 1, 1, 0],
       why: "Systems and tests of controls on transactions to date suit the interim visit. Subsequent events and written representations need the year end to have passed and belong to the final audit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6c-02", o: "b6c", type: "mc", marks: 2, diff: 1,
@@ -791,7 +791,7 @@
       answer: 0,
       wrong: { 1: "Work after the report is signed is not an interim audit.", 2: "Draft statements are prepared after the year end, for the final audit.", 3: "Work before acceptance is acceptance work, not an audit visit." },
       why: "An interim audit is a visit during the year, before the year end, concentrating on systems, controls and transactions to date.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6c-03", o: "b6c", type: "mc", marks: 2, diff: 1,
@@ -805,7 +805,7 @@
       answer: 3,
       wrong: { 0: "Systems can be documented during the year at an interim visit.", 1: "Walk-throughs are usually done at the interim visit.", 2: "Controls over sales orders can be tested on transactions to date." },
       why: "The final financial statements exist only after the year end, so agreeing them to the accounting records is final audit work.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6c-04", o: "b6c", type: "mc", marks: 2, diff: 2,
@@ -814,7 +814,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: an interim audit is a choice, not a requirement.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct: one visit is common for small entities." },
       why: "Interim audits are common for larger entities with tight deadlines. The ISAs do not require one, and many small audits have only a final visit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6c-05", o: "b6c", type: "mr", marks: 2, diff: 2,
@@ -829,7 +829,7 @@
       answer: [0, 3],
       wrong: { 1: "Year-end balances and completion work are still needed.", 2: "The report covers the full year and is signed after the final audit.", 4: "The client must still close its books and prepare statements." },
       why: "Moving systems and transaction work forward eases the final audit, and early discovery of problems gives time to resolve them before the reporting deadline.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6c-06", o: "b6c", type: "mc", marks: 2, diff: 2,
@@ -843,7 +843,7 @@
       answer: 2,
       wrong: { 0: "An inventory count is still needed at or near the year end.", 1: "The audit must be finished before publication.", 3: "The opinion is on the full year's statements." },
       why: "With little time after the year end, doing systems, controls and transaction work before the year end leaves only balances and completion for the final visit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6c-07", o: "b6c", type: "mc", marks: 2, diff: 2,
@@ -857,7 +857,7 @@
       answer: 2,
       wrong: { 0: "Tests of controls on transactions so far are typical interim work.", 1: "System notes are usually updated at the interim.", 3: "Additions made so far can be vouched at the interim." },
       why: "Events after the reporting period happen after the year end, up to the date of the auditor's report, so they can only be reviewed at the final audit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6c-08", o: "b6c", type: "mc", marks: 2, diff: 1,
@@ -866,7 +866,7 @@
       answer: 2,
       wrong: { 0: "The interim audit happens before the year end and focuses on systems.", 1: "A continuous audit spreads visits through the year; it is not the year-end visit.", 3: "Preliminary work comes at the start of the engagement." },
       why: "The final audit, after the year end, tests year-end balances and disclosures and completes the audit with subsequent events, going concern and representations.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6c-09", o: "b6c", type: "match", marks: 2, diff: 2,
@@ -880,7 +880,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 0],
       why: "Interim work is before and final work after the year end. Risk assessment continues throughout the audit, and the going concern review is part of the final audit's completion work.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6c-10", o: "b6c", type: "mc", marks: 2, diff: 2,
@@ -894,7 +894,7 @@
       answer: 1,
       wrong: { 0: "This reverses the visits: subsequent events are final work and walk-throughs interim.", 2: "Representations are obtained at the final audit; systems notes are updated at the interim.", 3: "The report is signed after the final audit, never at the interim." },
       why: "The interim visit focuses on systems and controls; the final visit on year-end balances and completion.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6c-11", o: "b6c", type: "mc", marks: 2, diff: 1,
@@ -908,7 +908,7 @@
       answer: 3,
       wrong: { 0: "The interim audit gives no evidence on year-end balances.", 1: "The report covers the full year and cannot be signed before it ends.", 2: "The engagement letter is signed at the start of the engagement." },
       why: "The auditor dates the report no earlier than the date on which sufficient appropriate evidence for the opinion has been obtained, which is at the end of the final audit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6c-12", o: "b6c", type: "mc", marks: 2, diff: 2,
@@ -917,7 +917,7 @@
       answer: 0,
       wrong: { 1: "Cut-off looks at transactions on both sides of the year end, which have not happened at the interim.", 2: "Acceptance comes before any audit work.", 3: "Planning decides on the test; it does not perform it." },
       why: "Cut-off testing examines transactions just before and after the year end, so it can only be done once the year end has passed, at the final audit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6c-13", o: "b6c", type: "mc", marks: 2, diff: 2,
@@ -931,7 +931,7 @@
       answer: 0,
       wrong: { 1: "Year-end balances do not yet exist in March.", 2: "That meeting is held after the year end, near completion.", 3: "The 30 June reconciliation is prepared after the year end." },
       why: "March is an interim visit, so controls over transactions already made, from July to February, can be tested.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6c-14", o: "b6c", type: "mc", marks: 2, diff: 3,
@@ -945,7 +945,7 @@
       answer: 2,
       wrong: { 0: "Neither visit is limited to one month; the final audit covers the full year's statements.", 1: "Only the final audit leads to the opinion.", 3: "The auditor performs both visits." },
       why: "The interim visit looks at systems, controls and transactions to date; the final visit tests year-end balances, disclosures and completion matters and leads to the opinion.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6c-15", o: "b6c", type: "mr", marks: 2, diff: 2,
@@ -960,7 +960,7 @@
       answer: [1, 3],
       wrong: { 0: "Walk-throughs are normally interim work.", 2: "Tests of controls on transactions to date suit the interim visit.", 4: "Recording systems is usually done at the interim visit." },
       why: "The final audit includes the overall analytical review of the draft statements and the going concern review, which need year-end information.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // b6d: the interim visit
@@ -977,7 +977,7 @@
       answer: [0, 2],
       wrong: { 1: "Representations are dated near the auditor's report, at the final audit.", 3: "Subsequent events follow the year end.", 4: "The final statements and trial balance exist only after the year end." },
       why: "Interim work concentrates on systems and controls: walk-throughs confirm the record of the system and tests of controls cover transactions from the start of the year.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6d-02", o: "b6d", type: "mc", marks: 2, diff: 1,
@@ -991,7 +991,7 @@
       answer: 1,
       wrong: { 0: "A control deficiency alone does not lead to a modified opinion.", 2: "A report to management is private to the client.", 3: "A deficiency usually leads to more testing, not less." },
       why: "Reporting deficiencies early gives management time to put the weaknesses right before the year end, which helps both the client and the final audit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6d-03", o: "b6d", type: "mc", marks: 2, diff: 2,
@@ -1005,7 +1005,7 @@
       answer: 3,
       wrong: { 0: "The auditor does not give an opinion on management accounts.", 1: "Analytical review is not a test of controls.", 2: "A final analytical review of the draft statements is still required." },
       why: "Analytical procedures at the interim highlight unusual changes, such as a falling margin, which may point to misstatement of inventory, cost of sales or revenue, to be addressed in the final plan.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6d-04", o: "b6d", type: "match", marks: 2, diff: 2,
@@ -1019,7 +1019,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 0, 1],
       why: "Walk-throughs and tests of controls on transactions to date suit the interim. Written representations and the final analytical review need the draft statements, after the year end.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6d-05", o: "b6d", type: "mc", marks: 2, diff: 2,
@@ -1033,7 +1033,7 @@
       answer: 2,
       wrong: { 0: "Operating effectiveness over a period needs tests of controls on a sample.", 1: "Balances are tested substantively at the final audit.", 3: "One or two transactions cannot prove there are no deficiencies." },
       why: "Following a transaction through the system confirms the auditor's understanding of it and that the controls described have been implemented.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6d-06", o: "b6d", type: "mc", marks: 2, diff: 3,
@@ -1047,7 +1047,7 @@
       answer: 0,
       wrong: { 1: "Disputed balances raise risk, which calls for year-end confirmation.", 2: "A long deadline removes the need to move work forward.", 3: "High risk calls for work closer to, or at, the year end." },
       why: "Early confirmation relies on good controls to make the movements between the confirmation date and the year end reliable, so the balance can be rolled forward.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6d-07", o: "b6d", type: "mc", marks: 2, diff: 1,
@@ -1061,7 +1061,7 @@
       answer: 1,
       wrong: { 0: "Updating the understanding is a main purpose of the interim.", 2: "Tests of controls are usually done at the interim.", 3: "Flagging risks for the final audit is a key benefit." },
       why: "The opinion covers the whole year and needs year-end evidence, so it is formed after the final audit, never at the interim.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6d-08", o: "b6d", type: "mc", marks: 2, diff: 2,
@@ -1070,7 +1070,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct.", 1: "Statement 1 is also correct: transactions so far can be tested substantively.", 3: "Both statements are correct." },
       why: "Interim work includes updating the understanding of the entity and some substantive tests of transactions so far, such as additions or payroll.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6d-09", o: "b6d", type: "mc", marks: 2, diff: 3,
@@ -1084,7 +1084,7 @@
       answer: 3,
       wrong: { 0: "The new system processed transactions for half the year and holds the year-end data.", 1: "The old system processed transactions for half the year too.", 2: "Systems and controls still need to be understood, and reliance needs tests of controls." },
       why: "Each system operated for part of the year, so the auditor must understand both, including the transfer of data between them, and plan tests covering the full year.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6d-10", o: "b6d", type: "mr", marks: 2, diff: 2,
@@ -1099,7 +1099,7 @@
       answer: [1, 3],
       wrong: { 0: "Inherent risk depends on the business, not on audit timing.", 2: "Records must be kept regardless of the audit.", 4: "No audit can guarantee the statements are correct." },
       why: "Deficiencies are reported in time to fix them, and with work moved forward the final audit is shorter, so staff are less tied up after the year end.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6d-11", o: "b6d", type: "mc", marks: 2, diff: 1,
@@ -1113,7 +1113,7 @@
       answer: 2,
       wrong: { 0: "The auditor's report gives the opinion on the full year's statements.", 1: "The engagement letter sets the terms of the audit.", 3: "Representations are written by management to the auditor." },
       why: "A report to management, sometimes called a management letter, sets out deficiencies, their possible effects and recommendations.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6d-12", o: "b6d", type: "mc", marks: 2, diff: 2,
@@ -1127,7 +1127,7 @@
       answer: 0,
       wrong: { 1: "The year-end count takes place at the year end.", 2: "Year-end cut-off needs transactions on both sides of the year end.", 3: "Receipts after the year end have not yet happened." },
       why: "Transactions already made, such as additions so far, can be vouched early; balances and cut-off around the year end must wait.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6d-13", o: "b6d", type: "match", marks: 2, diff: 2,
@@ -1140,7 +1140,7 @@
       cols: ["Understanding the entity", "Testing controls", "Substantive testing"],
       answer: [0, 1, 2],
       why: "Systems notes record the understanding; checking approval tests a control; vouching additions to invoices tests the amounts directly, which is substantive.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6d-14", o: "b6d", type: "mc", marks: 2, diff: 2,
@@ -1154,7 +1154,7 @@
       answer: 3,
       wrong: { 0: "The auditor must judge whether the treatment follows the framework, not just accept it.", 1: "Preparing the statements is management's job; doing it would threaten independence.", 2: "Accounting policies are part of the final audit." },
       why: "Raising accounting issues at the interim gives time to resolve them before the final audit and the reporting deadline.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6d-15", o: "b6d", type: "num", marks: 2, diff: 2,
@@ -1162,7 +1162,7 @@
       answer: { value: 48, dp: 0, unit: "days" },
       steps: ["Receivables collection period = receivables ÷ revenue x 365", "= 480,000 ÷ 3,650,000 x 365", "= 48 days"],
       why: "Receivables days compare receivables with credit sales. A rise against last year would point to a recoverability risk to plan for at the final audit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // b6e: from interim to final
@@ -1178,7 +1178,7 @@
       answer: 1,
       wrong: { 0: "Material areas always need some substantive procedures.", 2: "Effective controls lower control risk, so less substantive work is needed.", 3: "Only the period after the interim needs further evidence, not a full retest." },
       why: "Effective controls reduce control risk, so the auditor can rely on them and perform less substantive testing, for example with smaller samples.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6e-02", o: "b6e", type: "mc", marks: 2, diff: 1,
@@ -1192,7 +1192,7 @@
       answer: 2,
       wrong: { 0: "A failed control raises the risk, so testing should rise.", 1: "A control that failed cannot be relied on.", 3: "Receivables are material and the risk is higher, so they stay in the plan." },
       why: "Without credit checks, bad debts are more likely. Control risk is high, so the auditor extends substantive work on recoverability, such as reviewing after-date cash and the allowance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6e-03", o: "b6e", type: "mr", marks: 2, diff: 2,
@@ -1207,7 +1207,7 @@
       answer: [0, 2],
       wrong: { 1: "ISA 330 requires evidence about changes in the remaining period.", 3: "Last year's tests say nothing about this year's later months.", 4: "A confirmation by the client alone is not enough evidence." },
       why: "For controls tested at an interim date, the auditor obtains evidence about significant changes after the interim and decides what further evidence the remaining period needs.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6e-04", o: "b6e", type: "mc", marks: 2, diff: 2,
@@ -1216,7 +1216,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: each material area needs some substantive procedures.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct: the intervening period must be covered." },
       why: "ISA 330 requires substantive procedures for each material class, balance and disclosure whatever the control risk, and work done before the year end must be linked to the year end.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6e-05", o: "b6e", type: "match", marks: 2, diff: 2,
@@ -1230,16 +1230,16 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 0],
       why: "Substantive work on material areas is always required. Deficiencies and misstatements found at the interim can raise the assessed risk and change the plan, often with larger samples.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6e-06", o: "b6e", type: "mc", marks: 2, diff: 1,
       stem: "Tests of controls at an interim visit give evidence of how the controls operated only up to ________.\nWhich words correctly complete this sentence?",
       options: ["the year end", "the date of the tests", "the date of the auditor's report", "the end of the next year"],
       answer: 1,
-      wrong: { 0: "The months between the tests and the year end are not covered.", 2: "Even less is covered than the period to the report date.", 3: "Tests cannot give evidence about periods that have not happened." },
+      wrong: { 0: "The months between the tests and the year end are not covered.", 2: "The tests do not even reach the year end, let alone the report date.", 3: "Tests cannot give evidence about periods that have not happened." },
       why: "A test of controls covers the transactions tested. For the remaining period to the year end, further evidence is needed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6e-07", o: "b6e", type: "mc", marks: 2, diff: 2,
@@ -1253,7 +1253,7 @@
       answer: 2,
       wrong: { 0: "Larger samples are a normal response to higher risk.", 1: "Testing at or near the year end gives better evidence when controls are weak.", 3: "Significant deficiencies must be reported in writing to those charged with governance." },
       why: "A deficiency increases control risk, so the auditor needs more, not less, substantive evidence; reducing samples would raise detection risk.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6e-08", o: "b6e", type: "mc", marks: 2, diff: 3,
@@ -1267,7 +1267,7 @@
       answer: 3,
       wrong: { 0: "The calendar position of the year end does not affect reliance.", 1: "The report's form is decided at the end, not in setting roll-forward work.", 2: "Staff numbers may affect controls but not, as such, the roll-forward needed." },
       why: "ISA 330 says the longer the remaining period, the more further evidence the auditor needs; reliance placed on the controls and changes to them also matter.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6e-09", o: "b6e", type: "mc", marks: 2, diff: 3,
@@ -1281,7 +1281,7 @@
       answer: 1,
       wrong: { 0: "An error shows a control failed; its cause matters even when it is small.", 2: "Correcting client records is management's job and would threaten independence.", 3: "The opinion is formed at the end, and an uncorrected immaterial error would not modify it." },
       why: "A misstatement found at the interim may signal a control deficiency affecting other items, so the auditor reassesses the risk and extends final testing as needed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6e-10", o: "b6e", type: "mr", marks: 2, diff: 2,
@@ -1296,7 +1296,7 @@
       answer: [0, 2],
       wrong: { 1: "Ineffective controls cannot be relied on.", 3: "With weak controls, external confirmations become more, not less, useful.", 4: "Deficiencies should be communicated to management." },
       why: "With control risk high, the auditor gathers more substantive evidence, with larger samples and work timed closer to the year end.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6e-11", o: "b6e", type: "match", marks: 2, diff: 2,
@@ -1309,7 +1309,7 @@
       cols: ["Reduce substantive work", "Increase substantive work"],
       answer: [0, 1, 1],
       why: "An effective control allows reliance and less substantive work. Missing goods received notes and unreviewed reconciliations are deficiencies, so more substantive work follows.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6e-12", o: "b6e", type: "mc", marks: 2, diff: 2,
@@ -1323,7 +1323,7 @@
       answer: 3,
       wrong: { 0: "A second full confirmation would make the early work pointless.", 1: "The balance changes between the two dates and must be rolled forward.", 2: "A directors' sign-off is not evidence of the movement." },
       why: "Substantive work before the year end needs further procedures for the intervening period, such as testing the movements and cut-off, to give evidence at the year end.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6e-13", o: "b6e", type: "mc", marks: 2, diff: 3,
@@ -1337,7 +1337,7 @@
       answer: 1,
       wrong: { 0: "A change in controls means the earlier evidence does not cover the later period.", 2: "The earlier tests still give evidence for the months they covered.", 3: "A change in controls is normal and no reason to resign." },
       why: "Evidence from the interim tests covers the old controls. The new controls must be understood and, if reliance is planned, tested; otherwise more substantive work covers the later months.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6e-14", o: "b6e", type: "mc", marks: 2, diff: 2,
@@ -1346,7 +1346,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: the strategy is updated as needed.", 1: "Statement 1 is also correct: materiality is revised for new information.", 3: "Both statements are correct." },
       why: "ISA 320 requires materiality to be revised for new information, and ISA 300 requires the strategy and plan to be updated during the audit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6e-15", o: "b6e", type: "mc", marks: 2, diff: 2,
@@ -1360,7 +1360,7 @@
       answer: 3,
       wrong: { 0: "A final audit is always needed for the year-end balances and completion.", 1: "Management is always responsible for the statements; reliance does not shift this.", 2: "The opinion still depends on the year-end evidence." },
       why: "Evidence that controls work lowers control risk, so the auditor can accept higher detection risk and do less substantive testing of the related balances.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // b6f: working papers
@@ -1377,7 +1377,7 @@
       answer: [0, 2],
       wrong: { 1: "Working papers are the auditor's record, never a substitute for the client's records.", 3: "Documentation is private to the audit firm.", 4: "Documentation records evidence; it cannot prove fraud is absent." },
       why: "ISA 230 says documentation gives evidence of the basis for the auditor's conclusion on the overall objective and that the audit was planned and performed under the ISAs and the law.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6f-02", o: "b6f", type: "mc", marks: 2, diff: 1,
@@ -1391,21 +1391,21 @@
       answer: 0,
       wrong: { 1: "The test is set for an auditor, not for the client.", 2: "The test assumes audit experience and knowledge.", 3: "The person who did the work knows it already; the test is about an outsider." },
       why: "ISA 230's test is an experienced auditor with no previous connection with the audit, who should understand the nature, timing and extent of work, the results and significant judgements.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6f-03", o: "b6f", type: "match", marks: 2, diff: 1,
       stem: "Would each document normally be kept on the permanent audit file or the current audit file?",
       rows: [
-        "The engagement letter",
+        "The standing engagement letter, which covers each year's audit until it is revised",
         "The bank confirmation at this year end",
         "A copy of the company's constitution",
         "The audit strategy for this year"
       ],
       cols: ["Permanent file", "Current file"],
       answer: [0, 1, 0, 1],
-      why: "The engagement letter and constitution stay relevant for years, so they go on the permanent file. This year's bank confirmation and strategy belong to the current file.",
-      rev: []
+      why: "A standing engagement letter and the constitution stay relevant for years, so they go on the permanent file. This year's bank confirmation and strategy belong to the current file.",
+      rev: ['solve', 'fact']
     },
     {
       id: "b6f-04", o: "b6f", type: "mc", marks: 2, diff: 2,
@@ -1419,7 +1419,7 @@
       answer: 2,
       wrong: { 0: "The total value describes the population, not the items tested.", 1: "A person's name does not identify the items tested.", 3: "Copying the whole population is unnecessary; only the items tested need identifying." },
       why: "ISA 230 requires the identifying characteristics of the specific items tested, such as invoice numbers, so the work could be repeated or checked.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6f-05", o: "b6f", type: "mr", marks: 2, diff: 1,
@@ -1434,7 +1434,7 @@
       answer: [0, 2],
       wrong: { 1: "The ISA need not be copied; the work and its objective must be recorded.", 3: "Only the items tested need identifying, not the whole population.", 4: "Working papers are the auditor's; the client does not sign them." },
       why: "ISA 230 requires the working papers to record who performed the work and when it was completed, and who reviewed it and the date and extent of review.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6f-06", o: "b6f", type: "mc", marks: 2, diff: 2,
@@ -1443,7 +1443,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: superseded drafts need not be kept.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: documentation may be paper or electronic." },
       why: "ISA 230 allows documentation on paper or electronic media, and does not require superseded drafts, preliminary notes or duplicates to be kept.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6f-07", o: "b6f", type: "mc", marks: 2, diff: 1,
@@ -1457,7 +1457,7 @@
       answer: 1,
       wrong: { 0: "ISA 230 names assisting the team to plan and perform the audit.", 2: "Documentation lets supervisors direct, supervise and review the work.", 3: "Documentation allows internal and external quality reviews." },
       why: "Working papers are the auditor's record of the audit. The client must keep its own accounting records; working papers cannot replace them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6f-08", o: "b6f", type: "mc", marks: 2, diff: 2,
@@ -1471,7 +1471,7 @@
       answer: 2,
       wrong: { 0: "The client does not approve the auditor's working papers.", 1: "The engagement letter belongs on the permanent file, not each working paper.", 3: "Fees are not recorded on working papers." },
       why: "A working paper should end with a conclusion stating whether the work met its objective; without it the reviewer cannot see what the evidence shows.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6f-09", o: "b6f", type: "mc", marks: 2, diff: 2,
@@ -1485,7 +1485,7 @@
       answer: 3,
       wrong: { 0: "Significant discussions must be documented even when oral.", 1: "The discussion itself, its date and the people involved must also be recorded.", 2: "ISA 230 does not require recordings, only a record of the key facts." },
       why: "ISA 230 requires discussions of significant matters with management and others to be documented, including the nature of the matters, when and with whom they took place.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6f-10", o: "b6f", type: "match", marks: 2, diff: 2,
@@ -1499,7 +1499,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "ISA 230 sets the experienced auditor test and requires departures to be explained. It requires significant, not trivial, matters, and oral explanations alone do not support work.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6f-11", o: "b6f", type: "mc", marks: 2, diff: 1,
@@ -1508,7 +1508,7 @@
       answer: 2,
       wrong: { 0: "The current file holds this year's work only.", 1: "There is no separate interim file for long-term documents.", 3: "Review notes are part of the current file." },
       why: "The permanent file holds matters of continuing importance from year to year, such as constitutions, leases and loan agreements.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6f-12", o: "b6f", type: "mc", marks: 2, diff: 2,
@@ -1522,7 +1522,7 @@
       answer: 1,
       wrong: { 0: "Working papers are not a contact list for the client.", 2: "Time records are kept separately, not through review sign-offs.", 3: "Pay is not the reason for review sign-offs." },
       why: "ISA 230 requires the reviewer and the date and extent of review to be recorded, evidencing the review that ISA 220 and quality management require.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6f-13", o: "b6f", type: "mc", marks: 2, diff: 3,
@@ -1536,7 +1536,7 @@
       answer: 3,
       wrong: { 0: "Removing inconsistent evidence would hide how the conclusion was reached.", 1: "The partner's satisfaction must rest on documented work.", 2: "The auditor deals with the inconsistency; it does not ask the client to remove evidence." },
       why: "ISA 230 requires the auditor to document how it addressed information inconsistent with its final conclusion on a significant matter.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6f-14", o: "b6f", type: "mc", marks: 2, diff: 2,
@@ -1550,7 +1550,7 @@
       answer: 0,
       wrong: { 1: "The client does not approve the auditor's objectives.", 2: "Working papers are confidential and not published.", 3: "Fees are not set by individual objectives." },
       why: "Stating the objective, such as testing the existence of receivables, lets the reviewer judge whether the work done and the conclusion fit what was being tested.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6f-15", o: "b6f", type: "mc", marks: 2, diff: 2,
@@ -1564,7 +1564,7 @@
       answer: 2,
       wrong: { 0: "This year's representation letter belongs to the current file.", 1: "This year's tests are current file work.", 3: "Materiality for this year is in the current file." },
       why: "A long-term loan agreement stays relevant over several years, so it is kept on the permanent file; the others are this year's work.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // b6g: keeping files safe
@@ -1580,7 +1580,7 @@
       answer: 1,
       wrong: { 0: "The period is five years, and it runs from the report date.", 2: "The period runs from the date of the auditor's report, not the year end.", 3: "ISQM 1 does not count from the engagement letter." },
       why: "ISQM 1 says the retention period is ordinarily no shorter than five years from the date of the auditor's report, or the later group auditor's report.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6g-02", o: "b6g", type: "mc", marks: 2, diff: 1,
@@ -1589,7 +1589,7 @@
       answer: 2,
       wrong: { 0: "14 days is far shorter than the limit ISQM 1 sets.", 1: "30 days is not the period set; the limit is longer.", 3: "A year would leave the file open far too long." },
       why: "ISQM 1 says an appropriate time limit for assembling the final audit file is ordinarily not more than 60 days after the date of the auditor's report.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6g-03", o: "b6g", type: "mc", marks: 2, diff: 2,
@@ -1598,7 +1598,7 @@
       answer: 1,
       wrong: { 0: "10 May is only 30 days after the report.", 2: "30 June is more than 60 days after the report.", 3: "A year after the report is far beyond the 60-day limit." },
       why: "60 days after 10 April: 20 days remain in April, 31 in May (51), and 9 in June (60), so 9 June 2026.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6g-04", o: "b6g", type: "mc", marks: 2, diff: 2,
@@ -1607,7 +1607,7 @@
       answer: 2,
       wrong: { 0: "This counts five years from the year end, not from the report date.", 1: "This counts from the assembly deadline, not from the report date.", 3: "This is only three years after the report." },
       why: "The retention period is ordinarily at least five years from the date of the auditor's report: 10 April 2026 plus five years is 10 April 2031.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6g-05", o: "b6g", type: "mr", marks: 2, diff: 1,
@@ -1622,7 +1622,7 @@
       answer: [0, 2],
       wrong: { 1: "Personal email accounts lie outside the firm's controls and risk confidentiality.", 3: "A shared login removes accountability and access control.", 4: "Unlocked laptops risk unauthorised access." },
       why: "Restricting access protects confidentiality and integrity; secure back-ups protect accessibility and retrievability.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6g-06", o: "b6g", type: "mc", marks: 2, diff: 2,
@@ -1631,7 +1631,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: working papers are the firm's property.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct: extracts may be shared at the firm's discretion." },
       why: "Working papers are the property of the audit firm. It may share parts with the client if this does not harm the validity of the work or its independence.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6g-07", o: "b6g", type: "mc", marks: 2, diff: 3,
@@ -1645,7 +1645,7 @@
       answer: 2,
       wrong: { 0: "Additions after assembly are allowed if properly documented.", 1: "Nothing may be deleted after assembly.", 3: "The working papers are the firm's; the client's consent is not needed." },
       why: "ISA 230 allows documentation to be added after assembly if the auditor records the specific reasons, when and by whom it was made and reviewed; nothing may be deleted.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6g-08", o: "b6g", type: "match", marks: 2, diff: 2,
@@ -1659,7 +1659,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Files must be retrievable, may not be deleted after assembly, and are kept at least five years from the report date, or longer where the law requires.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6g-09", o: "b6g", type: "mc", marks: 2, diff: 2,
@@ -1673,7 +1673,7 @@
       answer: 3,
       wrong: { 0: "Locking signed-off work protects its integrity.", 1: "Encryption protects confidentiality if a laptop is lost.", 2: "Locked storage protects paper files." },
       why: "The working papers are the auditor's independent record. Letting client staff change them would destroy their integrity and threaten independence.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6g-10", o: "b6g", type: "mc", marks: 2, diff: 3,
@@ -1682,7 +1682,7 @@
       answer: 2,
       wrong: { 0: "Where the group auditor's report is later, its date applies.", 1: "The period never runs from the year end.", 3: "Assembly date is not the starting point." },
       why: "ISQM 1: the period is ordinarily no shorter than five years from the auditor's report or, if later, the group auditor's report.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6g-11", o: "b6g", type: "mc", marks: 2, diff: 2,
@@ -1696,7 +1696,7 @@
       answer: 1,
       wrong: { 0: "Confidentiality forbids release without authority.", 2: "The retention period still applies after the engagement ends.", 3: "Sending them to the client does not remove the need for consent and is not required." },
       why: "Client information is confidential. It may be disclosed only with the client's permission or where there is a legal or professional duty or right to do so.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6g-12", o: "b6g", type: "mr", marks: 2, diff: 2,
@@ -1711,7 +1711,7 @@
       answer: [0, 2],
       wrong: { 1: "Documentation is private, not public.", 3: "Files must be retained, not destroyed quickly.", 4: "The firm owns its working papers." },
       why: "ISQM 1 requires policies that maintain the confidentiality, safe custody, integrity, accessibility and retrievability of engagement documentation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6g-13", o: "b6g", type: "mc", marks: 2, diff: 2,
@@ -1725,7 +1725,7 @@
       answer: 0,
       wrong: { 1: "The file is not assembled for the client's review.", 2: "Billing is unrelated to file assembly.", 3: "The report is valid when signed; assembly is administrative." },
       why: "Assembling the file within a time limit closes the record while the work is fresh and stops it being changed later without proper records.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6g-14", o: "b6g", type: "mc", marks: 2, diff: 1,
@@ -1734,7 +1734,7 @@
       answer: 3,
       wrong: { 0: "Objectivity concerns bias in judgement, not the loss of files.", 1: "Independence concerns relationships with the client.", 2: "Competence concerns skill and knowledge." },
       why: "Unprotected client information in the wrong hands breaches confidentiality; encryption is the safeguard that would have protected it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6g-15", o: "b6g", type: "match", marks: 2, diff: 2,
@@ -1747,7 +1747,7 @@
       cols: ["Confidentiality", "Integrity", "Retrievability"],
       answer: [0, 1, 2],
       why: "Encryption keeps information private; locking signed-off work stops unrecorded changes; back-ups make sure files can still be found and read.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -1767,7 +1767,7 @@
           answer: 1,
           wrong: { 0: "Sample sizes are part of the nature and extent of procedures in the audit plan.", 2: "Detailed test steps belong in the audit plan.", 3: "The items selected are recorded in the plan and working papers." },
           why: "When and how resources are deployed, such as interim and final visits, is part of the nature, timing and extent of resources set in the overall audit strategy.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b6-01-2", type: "mc", marks: 2, diff: 1,
@@ -1781,7 +1781,7 @@
           answer: 0,
           wrong: { 1: "Skilled staff carry out tests of controls; they do not remove the need for them.", 2: "Inherent risk belongs to the client's business and is not changed by staffing.", 3: "The firm, not the client, selects the team." },
           why: "ISA 300 says planning helps the partner select team members with appropriate capabilities and competence and assign work to them; the new payroll system called for such skills.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b6-01-3", type: "mr", marks: 2, diff: 2,
@@ -1796,7 +1796,7 @@
           answer: [0, 2],
           wrong: { 1: "The 31 March count takes place at the year end, after the interim.", 3: "Events after the reporting period cannot be reviewed before the year end.", 4: "Representations relate to the final statements and are obtained at completion." },
           why: "A walk-through confirms the understanding of the new system, and additions made so far can be tested substantively before the year end.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b6-01-4", type: "match", marks: 2, diff: 2,
@@ -1804,13 +1804,13 @@
           rows: [
             "Substantive testing of purchases can be reduced",
             "The payroll overtime control can be relied on",
-            "Evidence on purchase controls for December to March is needed to rely on them for the whole year",
+            "The overtime deficiency should be reported to Wrenfield's management",
             "No substantive testing of purchases is needed at all"
           ],
           cols: ["Yes", "No"],
           answer: [0, 1, 0, 1],
-          why: "Effective purchase controls allow less substantive testing, but evidence must cover the rest of the year and material areas still need some substantive work. The overtime control failed and cannot be relied on.",
-          rev: []
+          why: "Effective purchase controls allow less substantive testing, but material areas still need some substantive work. The overtime control failed, so it cannot be relied on and the deficiency is reported to management.",
+          rev: ['fact']
         },
         {
           id: "mtq-b6-01-5", type: "mc", marks: 2, diff: 2,
@@ -1824,10 +1824,10 @@
           answer: 3,
           wrong: { 0: "Overtime already paid can be tested at the interim.", 1: "System notes can be updated during the year.", 2: "Takings for months already passed can be tested at the interim." },
           why: "Cut-off of year-end payables needs transactions either side of 31 March, which exist only after the year end.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['fact']
     },
     {
       id: "mtq-b6-02", area: "b", o: ["b6f", "b6g"],
@@ -1846,7 +1846,7 @@
           answer: [0, 2],
           wrong: { 1: "The client does not approve the auditor's working papers.", 3: "Only the items tested need to be identified, not the whole population.", 4: "The preparer, R. Sato, and the date are already shown." },
           why: "ISA 230 requires the identifying characteristics of the items tested and a record of who reviewed the work, when and to what extent.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b6-02-2", type: "mc", marks: 2, diff: 2,
@@ -1855,7 +1855,7 @@
           answer: 2,
           wrong: { 0: "14 June is only 30 days after the report.", 1: "30 June is 46 days after the report, short of the 60-day limit.", 3: "A year later is well beyond the time limit." },
           why: "Ordinarily within 60 days of the report: 16 days remain in May, 30 in June (46) and 14 in July (60), giving 14 July 2026.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b6-02-3", type: "mc", marks: 2, diff: 1,
@@ -1869,7 +1869,7 @@
           answer: 0,
           wrong: { 1: "Although signed this year, the lease matters for ten years of audits.", 2: "Key contracts are kept on the audit file as evidence and for future audits.", 3: "Client documents are not kept on marketing files." },
           why: "Documents of continuing importance, such as long leases, loan agreements and the constitution, are kept on the permanent file.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b6-02-4", type: "match", marks: 2, diff: 2,
@@ -1883,7 +1883,7 @@
           cols: ["Yes", "No"],
           answer: [0, 1, 0, 1],
           why: "Working papers are the firm's property and are no substitute for the client's records. Encryption protects confidentiality, and nothing may be deleted after assembly; changes must be recorded.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b6-02-5", type: "mc", marks: 2, diff: 2,
@@ -1892,10 +1892,10 @@
           answer: 1,
           wrong: { 0: "The period runs from the report date, not a year end.", 2: "The period runs from the report date, not the assembly deadline.", 3: "That is only two years after the report." },
           why: "Audit documentation is ordinarily kept for no shorter than five years from the date of the auditor's report: 15 May 2026 plus five years.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   cr: []

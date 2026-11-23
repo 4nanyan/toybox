@@ -175,7 +175,7 @@
       answer: 1,
       wrong: { 0: "A financial statement audit gives no opinion on the effectiveness of internal control.", 2: "Management and those charged with governance stay responsible for internal control.", 3: "The fee is not the purpose of the understanding." },
       why: "The understanding helps the auditor identify and assess risks of material misstatement and design the nature, timing and extent of further audit procedures.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-02", o: "c1a", type: "mr", marks: 2, diff: 1,
@@ -190,7 +190,7 @@
       answer: [0, 2],
       wrong: { 1: "No control can guarantee profits.", 3: "Internal control gives reasonable, not absolute, assurance.", 4: "A lower fee may follow, but it is not an objective of internal control." },
       why: "Internal control gives reasonable assurance about reliable financial reporting, effective and efficient operations and compliance with applicable laws and regulations.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-03", o: "c1a", type: "mc", marks: 2, diff: 2,
@@ -199,7 +199,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: operating effectiveness needs tests of controls over the period.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: the understanding is always required." },
       why: "ISA 315 requires the understanding on every audit to assess risk. Evaluating design and implementation is not evidence that the control operated effectively throughout the period.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-04", o: "c1a", type: "mc", marks: 2, diff: 2,
@@ -213,7 +213,7 @@
       answer: 3,
       wrong: { 0: "Observation is a valid way to see a control in use.", 1: "A walk-through shows the control applied to a real transaction.", 2: "Inspection of evidence shows the control was performed." },
       why: "Enquiry alone is not sufficient to evaluate design or determine implementation; it must be combined with observation, inspection or a walk-through.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-05", o: "c1a", type: "match", marks: 2, diff: 2,
@@ -227,7 +227,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 0],
       why: "Management designs internal control. Only controls bearing on financial reporting matter to the audit. The understanding guides the choice of tests, and a walk-through can confirm implementation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-06", o: "c1a", type: "mc", marks: 2, diff: 2,
@@ -241,7 +241,7 @@
       answer: 1,
       wrong: { 0: "Credit notes reduce revenue and receivables, so their approval bears on the statements.", 2: "The payroll reconciliation helps make staff costs complete and accurate.", 3: "Access controls protect the integrity of ledger data." },
       why: "Route planning concerns operational efficiency. Controls of that kind are usually not relevant to the audit unless they affect amounts in the financial statements.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-07", o: "c1a", type: "mc", marks: 2, diff: 1,
@@ -250,7 +250,7 @@
       answer: 2,
       wrong: { 0: "Inherent limitations mean no system gives absolute assurance.", 1: "Limited assurance is the term for review engagements, not internal control.", 3: "Negative assurance is a form of review conclusion, not a feature of controls." },
       why: "Internal control can give only reasonable assurance because of inherent limitations such as human error, collusion and management override.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-08", o: "c1a", type: "mc", marks: 2, diff: 1,
@@ -264,7 +264,7 @@
       answer: 0,
       wrong: { 1: "Designing the client's controls would make the auditor review its own work.", 2: "Shareholders own the entity but do not run its controls.", 3: "Tax authorities regulate tax, not the entity's controls." },
       why: "Internal control is the process designed, implemented and maintained by those charged with governance, management and other personnel.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-09", o: "c1a", type: "mr", marks: 2, diff: 2,
@@ -279,7 +279,7 @@
       answer: [1, 3],
       wrong: { 0: "The audit opinion is on the financial statements, not on controls.", 2: "Each material area still needs substantive procedures.", 4: "Preventing fraud stays with management and those charged with governance." },
       why: "ISA 315 says the understanding helps identify the types of potential misstatement and the factors affecting risk, and design further audit procedures.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-10", o: "c1a", type: "mc", marks: 2, diff: 3,
@@ -293,7 +293,7 @@
       answer: 3,
       wrong: { 0: "Card sales leave little in receivables; revenue itself needs evidence.", 1: "Enquiry alone does not give enough evidence about controls.", 2: "The auditor must understand the IT system and may need specialists." },
       why: "Where transactions are processed automatically with no paper trail, substantive procedures alone may not give sufficient appropriate evidence, so the auditor must test the relevant controls.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-11", o: "c1a", type: "mc", marks: 2, diff: 2,
@@ -307,7 +307,7 @@
       answer: 2,
       wrong: { 0: "That is testing operating effectiveness, not evaluating design.", 1: "Management's preference says nothing about design.", 3: "Cost matters to management, not to the auditor's evaluation of design." },
       why: "Evaluating design means judging whether the control, alone or with others, is capable of preventing, or detecting and correcting, material misstatements.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-12", o: "c1a", type: "mc", marks: 2, diff: 2,
@@ -316,7 +316,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct.", 1: "Statement 1 is also correct: testing a poorly designed control is pointless.", 3: "Both statements are correct." },
       why: "There is no point testing a control that could not work, so the auditor goes substantive. Weak controls mean control risk is assessed as high.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-13", o: "c1a", type: "match", marks: 2, diff: 3,
@@ -329,7 +329,7 @@
       cols: ["Design", "Implementation", "Operating effectiveness"],
       answer: [0, 1, 2],
       why: "The manual shows what the control is meant to do (design); one walk-through shows it is in use (implementation); a sample across the year tests that it worked consistently (operating effectiveness).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-14", o: "c1a", type: "mc", marks: 2, diff: 1,
@@ -338,7 +338,7 @@
       answer: 1,
       wrong: { 0: "The risk that the auditor's procedures miss a misstatement is detection risk.", 2: "The audit committee is part of governance, but control risk covers the whole system.", 3: "Tax authorities are not part of the entity's controls." },
       why: "Control risk relates to the entity's internal control; detection risk relates to the auditor's procedures.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-15", o: "c1a", type: "mr", marks: 2, diff: 3,
@@ -353,7 +353,7 @@
       answer: [0, 2],
       wrong: { 1: "A control that is poorly designed cannot be relied on, however big the sample.", 3: "The opinion depends on misstatement in the statements, not on weak controls as such.", 4: "Designing client controls is management's job and would threaten independence." },
       why: "Poor design means no reliance, so the auditor relies on substantive work, and deficiencies found are communicated to management and, if significant, to those charged with governance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // c1b: control environment, risk assessment process, monitoring
@@ -369,7 +369,7 @@
       answer: 2,
       wrong: { 0: "Matching documents is a control activity (verification).", 1: "A reconciliation is a control activity.", 3: "A sequence check is an application control within control activities." },
       why: "The control environment includes the oversight given by those charged with governance, independent of management.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-02", o: "c1b", type: "match", marks: 2, diff: 2,
@@ -382,7 +382,7 @@
       cols: ["Control environment", "Risk assessment process", "Monitoring of controls"],
       answer: [2, 0, 1],
       why: "Internal audit reviews are separate evaluations within monitoring; an enforced code of conduct shows commitment to integrity in the control environment; assessing a new business risk is the risk assessment process.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-03", o: "c1b", type: "mr", marks: 2, diff: 2,
@@ -397,7 +397,7 @@
       answer: [1, 3],
       wrong: { 0: "Override by management is a sign of a weak environment.", 2: "A board that does not challenge gives no independent oversight.", 4: "This shows a lack of commitment to competence." },
       why: "A strong control environment includes integrity and ethical values that are communicated and enforced, and a clear structure with authority and responsibility assigned.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-04", o: "c1b", type: "mc", marks: 2, diff: 2,
@@ -406,7 +406,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: the environment is a foundation, not a direct control.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct." },
       why: "A strong environment supports other controls but does not by itself prevent or detect misstatement. A weak one, such as management override, can undermine every other control.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-05", o: "c1b", type: "mc", marks: 2, diff: 2,
@@ -420,7 +420,7 @@
       answer: 3,
       wrong: { 0: "Nothing is said about how transactions are recorded.", 1: "No approval, reconciliation or segregation weakness is described.", 2: "Nothing is said about reviews of controls." },
       why: "Domination by one person and a board that gives no independent oversight are weaknesses in the control environment, raising the risk of management override.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-06", o: "c1b", type: "mc", marks: 2, diff: 1,
@@ -429,7 +429,7 @@
       answer: 0,
       wrong: { 1: "Budgets are set by management's planning, not by the control environment.", 2: "Prices are commercial decisions.", 3: "A timetable is an operational matter." },
       why: "The control environment reflects the attitudes and actions of management and those charged with governance and is often called the tone at the top.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-07", o: "c1b", type: "mc", marks: 2, diff: 1,
@@ -443,7 +443,7 @@
       answer: 2,
       wrong: { 0: "That is the auditor's own risk assessment, not the entity's process.", 1: "Testing controls is part of monitoring.", 3: "Matching documents is a control activity." },
       why: "The entity's risk assessment process identifies business risks relevant to financial reporting, assesses their significance and likelihood, and decides how to address them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-08", o: "c1b", type: "mc", marks: 2, diff: 3,
@@ -457,7 +457,7 @@
       answer: 1,
       wrong: { 0: "The auditor must respond to the risk and to what it says about the process.", 2: "One missed risk is not, on its own, a reason to resign.", 3: "Adding the risk to a list does not address the weakness in the process." },
       why: "ISA 315 asks the auditor to understand why the process failed to identify such a risk and to consider whether this indicates a significant deficiency in internal control.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-09", o: "c1b", type: "mc", marks: 2, diff: 2,
@@ -471,7 +471,7 @@
       answer: 1,
       wrong: { 0: "A daily review built into normal work is ongoing monitoring, not a separate evaluation.", 2: "Approving a budget is a management activity, not monitoring of controls.", 3: "Matching documents is a control activity." },
       why: "Separate evaluations, such as internal audit reviews, are carried out periodically; ongoing monitoring is built into normal management activity.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-10", o: "c1b", type: "match", marks: 2, diff: 2,
@@ -485,7 +485,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 0],
       why: "Monitoring is the entity's own process. It uses internal and outside information, such as complaints, includes ongoing and separate checks, and leads to timely correction of deficiencies.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-11", o: "c1b", type: "mc", marks: 2, diff: 1,
@@ -499,7 +499,7 @@
       answer: 2,
       wrong: { 0: "Integrity and ethical values are at the heart of the control environment.", 1: "How authority and responsibility are assigned is part of it.", 3: "Attracting, developing and keeping competent people is part of it." },
       why: "Matching documents is a verification, which is a control activity, not part of the control environment.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-12", o: "c1b", type: "mr", marks: 2, diff: 2,
@@ -514,7 +514,7 @@
       answer: [1, 4],
       wrong: { 0: "A reconciliation is a control activity.", 2: "A sequence check is an application control.", 3: "Back-ups are general IT controls." },
       why: "ISA 315's control environment includes commitment to competence and holding individuals accountable for their internal control responsibilities.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-13", o: "c1b", type: "mc", marks: 2, diff: 3,
@@ -528,7 +528,7 @@
       answer: 3,
       wrong: { 0: "There is no general legal requirement for a formal process in a small entity.", 1: "The auditor must still understand how the entity deals with risk.", 2: "Preparing the client's risk register would be a management task." },
       why: "In a small entity the process may be informal. The auditor discusses with management how it identifies business risks relevant to reporting and responds to them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-14", o: "c1b", type: "match", marks: 2, diff: 3,
@@ -542,7 +542,7 @@
       cols: ["Direct", "Indirect"],
       answer: [1, 0, 1, 1],
       why: "ISA 315 treats the control environment, the risk assessment process and monitoring as mostly indirect: they shape how well other controls work. Control activities act directly on misstatements.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-15", o: "c1b", type: "mc", marks: 2, diff: 2,
@@ -556,7 +556,7 @@
       answer: 0,
       wrong: { 1: "Nothing is said about the board's oversight.", 2: "Internal audit is part of monitoring, not this element.", 3: "Segregation is a control activity, not part of the control environment." },
       why: "How the entity attracts, develops and keeps competent individuals is part of the control environment; unskilled, untrained, short-stay staff show it is weak.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // c1c: information system, communication and control activities
@@ -572,7 +572,7 @@
       cols: ["Authorisation", "Reconciliation", "Physical control", "Segregation of duties"],
       answer: [0, 1, 2, 3],
       why: "Approval before ordering is authorisation; agreeing two records is a reconciliation; locked storage is physical; splitting ordering from paying is segregation of duties.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c-02", o: "c1c", type: "mc", marks: 2, diff: 1,
@@ -586,7 +586,7 @@
       answer: 1,
       wrong: { 0: "Location does not split the key duties.", 2: "Checking arithmetic is a verification, not segregation.", 3: "Separate reporting lines do not of themselves split authorising, recording and custody." },
       why: "Segregation separates authorising transactions, recording them and having custody of the related assets, so one person cannot both make and hide an error or fraud.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c-03", o: "c1c", type: "mr", marks: 2, diff: 2,
@@ -601,7 +601,7 @@
       answer: [1, 3],
       wrong: { 0: "Network access security is a general IT control.", 2: "Back-ups cover the whole IT environment, so they are general IT controls.", 4: "Program change management is a general IT control." },
       why: "Application controls work within one process on its data, such as input validation (check digits) and completeness checks (sequence checks).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c-04", o: "c1c", type: "match", marks: 2, diff: 2,
@@ -615,7 +615,7 @@
       cols: ["General IT control", "Application control"],
       answer: [0, 1, 0, 1],
       why: "Password rules and change management protect the whole IT environment (general). A range check and batch totals work on the data of one application.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c-05", o: "c1c", type: "mc", marks: 2, diff: 2,
@@ -629,7 +629,7 @@
       answer: 2,
       wrong: { 0: "Approval before the event prevents an unauthorised purchase.", 1: "A credit check before the order prevents sales to poor credit risks.", 3: "Restricting access prevents unauthorised payments." },
       why: "A reconciliation finds differences after transactions have been recorded, so it detects errors rather than preventing them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c-06", o: "c1c", type: "mc", marks: 2, diff: 2,
@@ -643,7 +643,7 @@
       answer: 3,
       wrong: { 0: "No transaction is described as needing approval in advance.", 1: "The problem is not access to the cash but who does what.", 2: "Comparison of records would help, but the core gap is one person doing every task." },
       why: "With custody and recording in one person's hands, cash could be taken and the records changed to hide it, so segregation of duties is missing.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c-07", o: "c1c", type: "mc", marks: 2, diff: 3,
@@ -652,16 +652,16 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: external communication is included.", 1: "Statement 1 is also correct: the reporting process is part of the information system.", 3: "Both statements are correct." },
       why: "ISA 315 includes the financial reporting process in the information system, and communication covers internal roles as well as communication with external parties such as regulators.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c-08", o: "c1c", type: "mc", marks: 2, diff: 2,
-      stem: "Comparing the quantity on a supplier's invoice with the goods received note is an example of ________.\nWhich word correctly completes this sentence?",
+      stem: "Among the types of control activity described in ISA 315, comparing the quantity on a supplier's invoice with the goods received note is an example of ________.\nWhich word correctly completes this sentence?",
       options: ["authorisation", "verification", "monitoring", "risk assessment"],
       answer: 1,
       wrong: { 0: "Authorisation is approval before a transaction takes place.", 2: "Monitoring checks whether controls are working over time.", 3: "Risk assessment identifies business risks, not document differences." },
-      why: "A verification compares two or more items with each other, or with a policy, and follows up differences.",
-      rev: []
+      why: "ISA 315 describes verifications as comparing two or more items with each other, or an item with a policy, and following up differences; matching an invoice to a goods received note is the classic case.",
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c-09", o: "c1c", type: "mc", marks: 2, diff: 2,
@@ -675,7 +675,7 @@
       answer: 0,
       wrong: { 1: "A code of ethics is part of the control environment.", 2: "Internal audit reviews are monitoring of controls.", 3: "Assessing business risks is the risk assessment process." },
       why: "The information system covers how transactions are recorded and processed, including standard and non-standard journal entries posted to the general ledger.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c-10", o: "c1c", type: "mc", marks: 2, diff: 1,
@@ -689,7 +689,7 @@
       answer: 2,
       wrong: { 0: "Approval of transactions is a control activity.", 1: "A reconciliation is a control activity.", 3: "A physical control is a control activity." },
       why: "A code of conduct shows the entity's commitment to integrity and ethical values, which is part of the control environment.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c-11", o: "c1c", type: "mc", marks: 2, diff: 2,
@@ -703,7 +703,7 @@
       answer: 0,
       wrong: { 1: "Filing deadlines are not affected by who adds staff to the payroll.", 2: "Payroll does not affect revenue.", 3: "Payroll duties give no access to inventory." },
       why: "One person who can add employees and approve payments could add a fictitious employee and pay them, so the duties should be split.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c-12", o: "c1c", type: "match", marks: 2, diff: 2,
@@ -717,7 +717,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 0],
       why: "Physical and logical controls restrict access to assets and data. Authorisation is approval before the transaction, not recording. Reconciliations detect differences after the event.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c-13", o: "c1c", type: "mc", marks: 2, diff: 1,
@@ -731,7 +731,7 @@
       answer: 1,
       wrong: { 0: "A cash count is a physical control activity.", 2: "A check digit is an application control.", 3: "Locked storage is a physical control." },
       why: "Communication makes roles and responsibilities over financial reporting clear, for example through policy and procedure manuals.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c-14", o: "c1c", type: "mr", marks: 2, diff: 2,
@@ -746,7 +746,7 @@
       answer: [1, 3],
       wrong: { 0: "Credit limits address recoverability, not completeness of invoicing.", 2: "Locks protect inventory but do not show every dispatch was invoiced.", 4: "An ethics review is part of the control environment and does not test invoicing." },
       why: "Accounting for every dispatch note in sequence and matching each to an invoice shows that every dispatch was billed, supporting completeness of revenue.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c-15", o: "c1c", type: "mc", marks: 2, diff: 3,
@@ -760,7 +760,7 @@
       answer: 3,
       wrong: { 0: "Swapping duties still leaves one person doing incompatible tasks at a time.", 1: "The auditor is not part of the client's controls and must not take on management tasks.", 2: "A year-end check comes too late and is between the same two people." },
       why: "In a small entity, review and approval by an owner who is not involved in the recording is a common compensating control for limited segregation.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -780,7 +780,7 @@
           cols: ["Control environment", "Risk assessment process", "Monitoring of controls", "Control activities"],
           answer: [0, 2, 1, 3],
           why: "An enforced code shows integrity in the control environment; internal audit reviews are monitoring; assessing reporting risks is the risk assessment process; the credit limit check is a control activity.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c1-01-2", type: "mr", marks: 2, diff: 2,
@@ -795,7 +795,7 @@
           answer: [0, 2],
           wrong: { 1: "Invoice numbering is an application control, not the control environment.", 3: "Passwords are a general IT control.", 4: "This is a weakness in control activities, not a strength of the environment." },
           why: "Independent oversight by the board and ethical values that are enforced are elements of a strong control environment.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c1-01-3", type: "match", marks: 2, diff: 2,
@@ -808,7 +808,7 @@
           cols: ["General IT control", "Application control"],
           answer: [1, 1, 0],
           why: "The credit limit check and automatic numbering work on the sales application's data. Personal passwords control access to the IT environment, a general IT control.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c1-01-4", type: "mc", marks: 2, diff: 2,
@@ -822,7 +822,7 @@
           answer: 2,
           wrong: { 0: "Purchases duties do not affect revenue cut-off.", 1: "Credit limits relate to sales, which are separately controlled.", 3: "Password sharing is not linked to the buyer's duties." },
           why: "One person who orders, records and approves payment could create and pay false or inflated invoices, for example to a supplier they control, because segregation of duties is missing.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c1-01-5", type: "mc", marks: 2, diff: 3,
@@ -836,10 +836,10 @@
           answer: 3,
           wrong: { 0: "Enquiry alone is not enough to show implementation.", 1: "Last year's file does not show the control is in place now.", 2: "Internal audit's opinion is a form of enquiry and is not enough alone." },
           why: "Implementation is confirmed by observation, inspection or re-performing the control, here by watching the system reject an over-limit order, not by enquiry alone.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   cr: []

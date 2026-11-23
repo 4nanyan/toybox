@@ -801,3 +801,196 @@
       why: "Pervasive effects are not confined to particular items, or are a substantial part of the statements, or concern disclosures fundamental to users' understanding.",
       rev: []
     },
+    // e5e: key audit matters, emphasis of matter and other matter
+    {
+      id: "e5e-01", o: "e5e", type: "mc", marks: 2, diff: 1,
+      stem: "Key audit matters are those matters that, in the auditor's professional judgement, were of most significance in the audit of the financial statements of ________.\nWhich words correctly complete this sentence?",
+      options: ["the current period", "the next period", "all past periods", "the parent company only"],
+      answer: 0,
+      wrong: { 1: "The auditor reports on the period audited, not the next one.", 2: "Key audit matters relate to this audit, not earlier ones.", 3: "Key audit matters apply to whatever statements are audited." },
+      why: "ISA 701 defines key audit matters as those of most significance in the audit of the current period's financial statements.",
+      rev: []
+    },
+    {
+      id: "e5e-02", o: "e5e", type: "mr", marks: 2, diff: 2,
+      stem: "Which TWO must each key audit matter description in the auditor's report include?",
+      options: ["Why the matter was considered one of most significance", "How the matter was addressed in the audit", "A separate opinion on the matter", "The audit fee for the work on it", "A statement that the opinion is modified"],
+      answer: [0, 1],
+      wrong: { 2: "Key audit matters do not give separate opinions on items.", 3: "Fees are not disclosed in key audit matters.", 4: "Key audit matters do not modify the opinion." },
+      why: "ISA 701 requires each description to say why the matter was among the most significant and how the audit addressed it, with a reference to any related disclosure.",
+      rev: []
+    },
+    {
+      id: "e5e-03", o: "e5e", type: "mc", marks: 2, diff: 2,
+      stem: "For which entities must the auditor communicate key audit matters in the auditor's report?",
+      options: ["All companies, whatever their size", "Listed entities, and others where law requires or the auditor decides to", "Charities only", "Only companies with going concern doubts"],
+      answer: 1,
+      wrong: { 0: "They are not required for every entity.", 2: "Charities are not singled out.", 3: "Going concern has its own section, not a rule for key audit matters." },
+      why: "ISA 701 applies to audits of listed entities, and to others where law or regulation requires it or the auditor chooses to communicate key audit matters.",
+      rev: []
+    },
+    {
+      id: "e5e-04", o: "e5e", type: "mc", marks: 2, diff: 2,
+      stem: "A major lawsuit against Wraysbury Co is properly disclosed and fundamental to users' understanding. Wraysbury is not listed and the auditor does not report key audit matters. What should the auditor add?",
+      options: ["An Other Matter paragraph", "A qualified opinion", "An Emphasis of Matter paragraph referring to the note", "A disclaimer"],
+      answer: 2,
+      wrong: { 0: "Other matter paragraphs are for matters not disclosed in the statements.", 1: "The matter is properly disclosed, so there is no misstatement.", 3: "There is no lack of evidence." },
+      why: "An emphasis of matter draws attention to a matter properly disclosed that is fundamental to users' understanding, saying the opinion is not modified.",
+      rev: []
+    },
+    {
+      id: "e5e-05", o: "e5e", type: "match", marks: 2, diff: 2,
+      stem: "Which paragraph, if any, suits each matter? Assume none needs a modified opinion and no key audit matters are reported.",
+      rows: ["A fire after the year end destroyed a factory, properly disclosed and fundamental", "The prior year statements were audited by another firm", "The report is restricted to use by a specific lender"],
+      cols: ["Emphasis of Matter", "Other Matter"],
+      answer: [0, 1, 1],
+      why: "A disclosed, fundamental event suits an emphasis of matter. A predecessor auditor and a restriction on use are not disclosed in the statements but relevant to the audit or report: other matter.",
+      rev: []
+    },
+    {
+      id: "e5e-06", o: "e5e", type: "mc", marks: 2, diff: 3,
+      stem: "The auditor of Clayhanger plc, a listed company, has a matter that would suit an emphasis of matter paragraph, but it has already been chosen as a key audit matter. What should the auditor do?",
+      options: ["Include it in both sections", "Report it only as a key audit matter", "Report it only as an emphasis of matter", "Qualify the opinion"],
+      answer: 1,
+      wrong: { 0: "ISA 706 does not use an emphasis of matter for a matter already a key audit matter.", 2: "Where ISA 701 applies and it is a key audit matter, it is reported as one.", 3: "There is no misstatement or missing evidence." },
+      why: "ISA 706 uses an emphasis of matter only for matters not determined to be key audit matters; a key audit matter is reported in that section instead.",
+      rev: []
+    },
+    {
+      id: "e5e-07", o: "e5e", type: "mc", marks: 2, diff: 2,
+      stem: "Consider these statements.\n1. A key audit matter can be used instead of qualifying the opinion.\n2. An Emphasis of Matter paragraph states that the opinion is not modified in respect of the matter.\nWhich of the statements is/are correct?",
+      options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      answer: 1,
+      wrong: { 0: "Statement 1 is wrong: a key audit matter is never a substitute for a modification.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct: the paragraph must say so." },
+      why: "ISA 701 forbids using a key audit matter in place of a modified opinion. ISA 706 requires an emphasis of matter to state that the opinion is not modified.",
+      rev: []
+    },
+    {
+      id: "e5e-08", o: "e5e", type: "mr", marks: 2, diff: 2,
+      stem: "Which TWO factors does ISA 701 ask the auditor to consider when deciding which matters were of most significance?",
+      options: ["Areas of higher assessed risk of material misstatement or significant risks", "Significant judgements on estimates with high estimation uncertainty", "Which matters the directors would like mentioned", "The length of the report", "Matters that were not discussed with those charged with governance"],
+      answer: [0, 1],
+      wrong: { 2: "The choice is the auditor's judgement, not the directors' preference.", 3: "Length is not a factor in choosing key audit matters.", 4: "Key audit matters come from matters communicated to those charged with governance." },
+      why: "ISA 701 points to higher or significant risks, significant judgements about uncertain estimates, and the effect of significant events, among matters communicated to those charged with governance.",
+      rev: []
+    },
+    {
+      id: "e5e-09", o: "e5e", type: "mc", marks: 2, diff: 2,
+      stem: "Which of the following would MOST likely be a key audit matter for Brantwood plc, a listed company?",
+      options: ["The valuation of goodwill, based on uncertain forecasts", "Petty cash of $500", "The arithmetic of the payroll", "The address of head office"],
+      answer: 0,
+      wrong: { 1: "Petty cash of $500 is trivial.", 2: "Routine arithmetic is low risk and needs little judgement.", 3: "An address is not an audit matter." },
+      why: "Goodwill valuation depends on uncertain forecasts and significant judgement, the kind of area ISA 701 points to as most significant.",
+      rev: []
+    },
+    {
+      id: "e5e-10", o: "e5e", type: "mc", marks: 2, diff: 1,
+      stem: "An Other Matter paragraph refers to a matter that is ________ in the financial statements.\nWhich words correctly complete this sentence?",
+      options: ["properly disclosed", "materially misstated", "not presented or disclosed", "pervasively misstated"],
+      answer: 2,
+      wrong: { 0: "A matter properly disclosed suits an emphasis of matter.", 1: "A misstatement requires a modified opinion.", 3: "A pervasive misstatement requires an adverse opinion." },
+      why: "ISA 706: an other matter paragraph covers a matter not presented or disclosed in the statements that is relevant to understanding the audit, the auditor's responsibilities or the report.",
+      rev: []
+    },
+    {
+      id: "e5e-11", o: "e5e", type: "mc", marks: 2, diff: 3,
+      stem: "Harrowgate Co adopted a new accounting standard early, with a pervasive effect on its statements, and disclosed this fully. The auditor agrees the treatment is appropriate. Harrowgate is not listed. What may the auditor include?",
+      options: ["A qualified opinion", "An Other Matter paragraph", "An adverse opinion", "An Emphasis of Matter paragraph"],
+      answer: 3,
+      wrong: { 0: "The treatment is appropriate and disclosed, so there is no misstatement.", 1: "The matter is disclosed in the statements, so other matter does not fit.", 2: "There is no misstatement." },
+      why: "ISA 706 gives early adoption of a new standard with a pervasive effect as an example where an emphasis of matter may be needed, drawing attention to the disclosed matter.",
+      rev: []
+    },
+    {
+      id: "e5e-12", o: "e5e", type: "match", marks: 2, diff: 2,
+      stem: "Are the following statements about added paragraphs true or false?",
+      rows: ["An emphasis of matter has its own heading in the report", "An other matter paragraph may cover information management must disclose but has not", "Key audit matters are chosen from matters communicated to those charged with governance", "An emphasis of matter refers to the note where the matter is disclosed"],
+      cols: ["True", "False"],
+      answer: [0, 1, 0, 0],
+      why: "Emphasis of matter has its own heading and refers to the note; key audit matters come from matters communicated to those charged with governance. Missing required disclosure is a misstatement, not an other matter.",
+      rev: []
+    },
+    {
+      id: "e5e-13", o: "e5e", type: "mc", marks: 2, diff: 2,
+      stem: "Which of the following is NOT a purpose of communicating key audit matters?",
+      options: ["Making the audit more transparent to users", "Helping users understand the areas of significant judgement", "Giving a separate opinion on each matter", "Pointing users to related disclosures"],
+      answer: 2,
+      wrong: { 0: "Transparency about the audit is a main aim.", 1: "Helping users see judgements is an aim.", 3: "Each key audit matter refers to related disclosures." },
+      why: "ISA 701 states that key audit matters are not separate opinions on individual matters; they add transparency about the audit performed.",
+      rev: []
+    },
+    {
+      id: "e5e-14", o: "e5e", type: "mc", marks: 2, diff: 2,
+      stem: "The prior year statements of Withernsea Co were not audited. Where does the auditor of the current year say so?",
+      options: ["In the Opinion section, as a qualification", "In an Emphasis of Matter paragraph", "In a Key Audit Matters section", "In an Other Matter paragraph"],
+      answer: 3,
+      wrong: { 0: "The fact alone does not modify the opinion.", 1: "It is not a matter disclosed in the statements.", 2: "It is not a matter of most significance in this audit." },
+      why: "ISA 710 requires the auditor to state in an other matter paragraph that the corresponding figures are unaudited, as this is relevant to users' understanding of the audit.",
+      rev: []
+    },
+    {
+      id: "e5e-15", o: "e5e", type: "mc", marks: 2, diff: 3,
+      stem: "The auditor of Ingleby plc, a listed company, disclaims an opinion. Which of the following should the report include?",
+      options: ["A Key Audit Matters section", "No Key Audit Matters section", "An Emphasis of Matter on every risk", "An unmodified opinion on the notes"],
+      answer: 1,
+      wrong: { 0: "Key audit matters are not reported with a disclaimer, unless law requires.", 2: "Emphasis of matter does not apply to risks in general.", 3: "No opinion is expressed on any part of the statements." },
+      why: "ISA 705 states that when the auditor disclaims an opinion, the report shall not include a Key Audit Matters section, unless law or regulation requires it.",
+      rev: []
+    }
+  ],
+  mtq: [
+    {
+      id: "mtq-e5-01", area: "e", o: ["e5a", "e5c", "e5d", "e5e"],
+      scenario: "You are the audit manager on Fenmarsh plc, a listed retailer, for the year ended 31 January 20X7. Draft profit before tax is $5.0m and total assets $48m. A customer that owes Fenmarsh $650,000 went into administration in December 20X6; the administrator has said unsecured creditors will receive nothing. The directors refuse to write the balance off. The audit team spent much of its time on the impairment review of goodwill of $9m, which rests on uncertain forecasts; the team agrees with management's conclusion and the disclosures. The prior year's statements were audited by another firm, which gave an unmodified opinion.",
+      items: [
+        {
+          id: "mtq-e5-01-1", type: "num", marks: 2, diff: 1,
+          stem: "Calculate the unadjusted receivable as a percentage of draft profit before tax. Give your answer to one decimal place.",
+          answer: { value: 13, dp: 1, unit: "%" },
+          steps: [
+            "Overstatement of receivables and profit = $650,000.",
+            "650,000 ÷ 5,000,000 x 100 = 13.0%."
+          ],
+          why: "The balance will not be recovered, so not writing it off overstates profit and assets by $650,000, which is then compared with profit before tax.",
+          rev: []
+        },
+        {
+          id: "mtq-e5-01-2", type: "mc", marks: 2, diff: 2,
+          stem: "If the directors still refuse to write off the receivable, what opinion should the auditor give?",
+          options: ["Unmodified with an emphasis of matter", "Qualified", "Adverse", "Disclaimer"],
+          answer: 1,
+          wrong: { 0: "An emphasis of matter cannot deal with a misstatement.", 2: "The misstatement is confined to receivables, so not pervasive.", 3: "The auditor has the evidence: the administrator's letter." },
+          why: "At 13% of profit before tax the misstatement is material, but it affects only receivables and profit, so it is not pervasive: a qualified opinion.",
+          rev: []
+        },
+        {
+          id: "mtq-e5-01-3", type: "mc", marks: 2, diff: 2,
+          stem: "How should the goodwill impairment review be dealt with in the auditor's report?",
+          options: ["As a key audit matter", "As a qualification", "As an Other Matter paragraph", "It should not be mentioned"],
+          answer: 0,
+          wrong: { 1: "The team agrees with the treatment, so there is no misstatement.", 2: "Other matter paragraphs are for matters not disclosed in the statements.", 3: "As a listed entity Fenmarsh's report must include key audit matters, and this was a main focus." },
+          why: "Goodwill impairment with uncertain forecasts took much audit effort and significant judgement; Fenmarsh is listed, so it is reported as a key audit matter.",
+          rev: []
+        },
+        {
+          id: "mtq-e5-01-4", type: "mc", marks: 2, diff: 2,
+          stem: "How should the fact that the prior year was audited by another firm be reported?",
+          options: ["In an Emphasis of Matter paragraph", "In the Basis for Opinion as a limitation", "In an Other Matter paragraph", "As a key audit matter"],
+          answer: 2,
+          wrong: { 0: "The predecessor audit is not a matter disclosed in the statements.", 1: "The prior audit is not a limitation on this year's evidence.", 3: "It is not a matter of most significance in this year's audit." },
+          why: "Where the corresponding figures were audited by a predecessor, the auditor may say so in an other matter paragraph, as it helps users understand the audit.",
+          rev: []
+        },
+        {
+          id: "mtq-e5-01-5", type: "match", marks: 2, diff: 3,
+          stem: "If the opinion is qualified for the receivable, are the following true of Fenmarsh plc's auditor's report?",
+          rows: ["The opinion is headed 'Qualified Opinion'", "The Key Audit Matters section is left out", "The basis section quantifies the $650,000 effect", "The engagement partner is named"],
+          cols: ["True", "False"],
+          answer: [0, 1, 0, 0],
+          why: "A qualified report retitles the opinion, quantifies the misstatement in its basis section and, for a listed entity, still includes key audit matters and names the partner.",
+          rev: []
+        }
+      ],
+      rev: []
+    }
+  ],
