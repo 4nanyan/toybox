@@ -3,7 +3,7 @@
   lessons: {
     a2a: {
       cap: "When items go in",
-      tldr: "An item is recognised when it meets an element's definition and showing it gives relevant, faithful information; it leaves when control or obligation ends.",
+      tldr: "Recognise an item meeting a definition when that gives relevant, faithful information; derecognise it when control or the obligation ends.",
       icon: "layers",
       points: [
         { h: "What recognition is", t: "Capturing an item for inclusion in the statement of financial position or the statement(s) of financial performance: depicting it in **words and a monetary amount** and including it in a total." },
@@ -72,10 +72,14 @@
         { h: "Onerous contracts", t: "Where unavoidable costs exceed the benefits, provide for the **lower** of the net cost of fulfilling the contract and the penalty for leaving it." }
       ],
       visual: {
-        kind: "compare", title: "Provision, disclosure or nothing",
-        cols: ["Outflow", "Liability side", "Inflow, asset side"],
+        kind: "compare",
+        title: "Provision, disclosure or nothing",
+        cols: ["Outflow (liability)", "Inflow (asset)"],
         rows: [
-          { h: "Virtually certain", cells: ["Recognise a liability", "Recognise the asset"] .concat([]).slice(0, 0).concat(["Virtually certain", "Recognise a liability", "Recognise the asset"]) }
+          { h: "Virtually certain", cells: ["Recognise a provision", "Recognise the asset"] },
+          { h: "Probable", cells: ["Recognise a provision", "Disclose a contingent asset"] },
+          { h: "Possible", cells: ["Disclose a contingent liability", "Say nothing"] },
+          { h: "Remote", cells: ["Say nothing", "Say nothing"] }
         ]
       },
       terms: [
@@ -86,16 +90,7 @@
         { t: "Expected value", d: "The probability-weighted average of possible outcomes, used to measure a provision for a large population of items." },
         { t: "Onerous contract", d: "A contract whose unavoidable costs of meeting the obligations exceed the economic benefits expected under it." }
       ],
-      example: {
-        scenario: "Brecon Co sold 2,000 heaters this year with a one-year warranty. Past records: 10% need a minor repair costing $50, 4% need a major repair costing $300, the rest need nothing.",
-        steps: [
-          "Past event: the sales. Present obligation: the legal duty to repair under the warranty.",
-          "An outflow is probable across the whole population, and records allow a reliable estimate: recognise a provision.",
-          "For a large population, use the expected value: per heater = 10% x $50 + 4% x $300 = $5 + $12 = $17.",
-          "Provision = 2,000 x $17 = $34,000."
-        ],
-        answer: "Brecon recognises a warranty provision of $34,000 and an expense of the same amount."
-      },
+      example: { scenario: "Brecon Co sold 2,000 heaters this year with a one-year warranty. Past records: 10% need a minor repair costing $50, 4% need a major repair costing $300, the rest need nothing.", steps: ["Past event: the sales. Present obligation: the legal duty to repair under the warranty.", "An outflow is probable across the whole population, and records allow a reliable estimate: recognise a provision.", "For a large population, use the expected value: per heater = 10% x $50 + 4% x $300 = $5 + $12 = $17.", "Provision = 2,000 x $17 = $34,000."], answer: "Brecon recognises a warranty provision of $34,000 and an expense of the same amount." },
       traps: [
         { wrong: "A board decision to restructure creates a provision.", right: "Only a detailed formal plan that has been announced or started creates a constructive obligation." },
         { wrong: "A probable contingent asset is recognised.", right: "It is only disclosed; recognition needs virtual certainty." },
@@ -124,7 +119,8 @@
         { h: "Current cost", t: "The cost of an **equivalent** asset at the measurement date, including transaction costs then: an **entry** price, adjusted for the age and condition of the asset held." }
       ],
       visual: {
-        kind: "compare", title: "Four ways to put a figure on an asset",
+        kind: "compare",
+        title: "Four ways to put a figure on an asset",
         cols: ["Basis", "Entry or exit", "View"],
         rows: [
           { h: "Historical cost", cells: ["Price paid plus transaction costs", "Entry, past date", "The entity's own"] },
@@ -143,16 +139,7 @@
         { t: "Current cost", d: "The cost of an equivalent asset at the measurement date, including the transaction costs that would be incurred then." },
         { t: "Highest and best use", d: "The use of a non-financial asset by market participants that would maximise its value and is possible, permissible and feasible." }
       ],
-      example: {
-        scenario: "Corley Co holds 1,000 units of a commodity. No market is its principal market. Market A: price $98 a unit, transaction costs $6, transport to market $4. Market B: price $103, transaction costs $11, transport $3.",
-        steps: [
-          "With no principal market, find the most advantageous market by the net amount received.",
-          "Market A: $98 - $6 - $4 = $88 a unit. Market B: $103 - $11 - $3 = $89 a unit. Market B is most advantageous.",
-          "Fair value is the price in that market less transport costs, but not transaction costs: $103 - $3 = $100 a unit.",
-          "Fair value of the holding = 1,000 x $100 = $100,000."
-        ],
-        answer: "Fair value is $100,000. Transaction costs chose the market but are not deducted in measuring fair value."
-      },
+      example: { scenario: "Corley Co holds 1,000 units of a commodity. No market is its principal market. Market A: price $98 a unit, transaction costs $6, transport to market $4. Market B: price $103, transaction costs $11, transport $3.", steps: ["With no principal market, find the most advantageous market by the net amount received.", "Market A: $98 - $6 - $4 = $88 a unit. Market B: $103 - $11 - $3 = $89 a unit. Market B is most advantageous.", "Fair value is the price in that market less transport costs, but not transaction costs: $103 - $3 = $100 a unit.", "Fair value of the holding = 1,000 x $100 = $100,000."], answer: "Fair value is $100,000. Transaction costs chose the market but are not deducted in measuring fair value." },
       traps: [
         { wrong: "Fair value deducts the costs of selling.", right: "Transaction costs are excluded from fair value; only transport costs are deducted." },
         { wrong: "Always use the market with the best price.", right: "If there is a principal market, use it, even if another market looks better." },
@@ -222,7 +209,6 @@
     }
   },
   questions: [
-    // ---- a2a: recognition and the elements
     {
       id: "a2a-01", o: "a2a", type: "mc", marks: 2, diff: 1,
       stem: "How does the 2018 Conceptual Framework define an asset?",
@@ -235,7 +221,7 @@
     {
       id: "a2a-02", o: "a2a", type: "mc", marks: 2, diff: 1,
       stem: "Which is the Conceptual Framework's definition of a liability?",
-      options: ["An amount the entity expects to pay at some time in the future", "A present obligation to transfer an economic resource as a result of past events", "A legal debt owed to a supplier, lender or tax authority", "A future cost the directors have decided the entity will incur"],
+      options: ["An amount the entity expects to pay to another party at some time in the future", "A present obligation to transfer an economic resource as a result of past events", "A legal debt owed to a supplier, lender or tax authority", "A future cost the directors have decided the entity will incur"],
       answer: 1,
       wrong: { 0: "An expected payment is not a liability without a present obligation from a past event.", 2: "Obligations need not be legal; constructive obligations count too.", 3: "A decision about future costs creates no present obligation." },
       why: "A liability is a present obligation of the entity to transfer an economic resource as a result of past events. The obligation can be legal or constructive.",
@@ -244,7 +230,7 @@
     {
       id: "a2a-03", o: "a2a", type: "mc", marks: 2, diff: 2,
       stem: "Under the 2018 Conceptual Framework, an item that meets the definition of an element is recognised when ________. Which words correctly complete this sentence?",
-      options: ["future benefits are probable and its cost can be measured reliably", "the directors decide that it is material to the statements", "recognition gives relevant information and a faithful representation", "it has been approved by the entity's auditor"],
+      options: ["an inflow of benefits is probable and its cost can be measured reliably", "the directors decide that it is material to the statements", "recognition gives relevant information and a faithful representation", "it has been approved by the entity's auditor"],
       answer: 2,
       wrong: { 0: "This was the recognition test of the earlier framework, replaced in 2018.", 1: "Materiality affects presentation, but recognition rests on relevance and faithful representation.", 3: "The auditor does not decide recognition." },
       why: "The 2018 Framework recognises an item meeting a definition only if recognition provides users with relevant information and a faithful representation, subject to the cost constraint.",
@@ -271,9 +257,9 @@
     {
       id: "a2a-06", o: "a2a", type: "mc", marks: 2, diff: 1,
       stem: "________ is the removal of all or part of a recognised asset or liability from an entity's statement of financial position. Which word correctly completes this sentence?",
-      options: ["Impairment", "Depreciation", "Derecognition", "Disclosure"],
+      options: ["Impairment", "Depreciation", "Derecognition", "Reclassification"],
       answer: 2,
-      wrong: { 0: "Impairment reduces an asset's carrying amount; the asset stays recognised.", 1: "Depreciation allocates cost over a life; it does not remove the asset.", 3: "Disclosure is information given in the notes." },
+      wrong: { 0: "Impairment reduces an asset's carrying amount; the asset stays recognised.", 1: "Depreciation allocates cost over a life; it does not remove the asset.", 3: "Reclassification moves an item between headings; it stays recognised." },
       why: "Derecognition is the removal of all or part of a recognised asset or liability, normally when control of the asset is lost or the obligation ends.",
       rev: []
     },
@@ -289,7 +275,7 @@
     {
       id: "a2a-08", o: "a2a", type: "mc", marks: 2, diff: 2,
       stem: "Which of the following is NOT income under the Conceptual Framework?",
-      options: ["Interest earned on a bank deposit", "A gain on the sale of a machine", "Revenue from the sale of goods", "Cash received from an issue of new shares"],
+      options: ["Interest earned on a bank deposit", "A gain made on the sale of an old delivery van", "Revenue from the sale of goods", "Cash received from an issue of new shares"],
       answer: 3,
       wrong: { 0: "Interest increases assets and equity without a contribution from owners, so it is income.", 1: "A gain increases equity, so it is income.", 2: "Revenue is income from ordinary activities." },
       why: "Income is increases in assets or decreases in liabilities that increase equity, other than contributions from holders of equity claims. A share issue is a contribution from owners.",
@@ -307,7 +293,7 @@
     {
       id: "a2a-10", o: "a2a", type: "mc", marks: 2, diff: 2,
       stem: "Mira, managing director of Ostlake Co, says its highly trained engineers are its most valuable asset and should appear in the statement of financial position. Why are they not recognised as an asset?",
-      options: ["Their value is lower than their wage cost", "Ostlake does not control its employees' future service", "Employees are not paid in advance", "Training costs are always immaterial"],
+      options: ["Their value to Ostlake is lower than the wages it pays them", "Ostlake does not control its employees' future service", "Employees are not paid in advance", "Training costs are always immaterial"],
       answer: 1,
       wrong: { 0: "Value against cost is not the test; there is no controlled resource.", 2: "Timing of pay does not decide whether an asset exists.", 3: "Training costs can be large; they are expensed because there is no asset." },
       why: "An asset needs a resource the entity controls. Staff can leave at any time, so the entity cannot control the benefits from their skills, and training costs are expensed.",
@@ -316,7 +302,7 @@
     {
       id: "a2a-11", o: "a2a", type: "mc", marks: 2, diff: 3,
       stem: "Which statement about measurement uncertainty and recognition is correct?",
-      options: ["Any measurement uncertainty prevents recognition", "Measurement uncertainty never affects recognition", "Uncertainty matters only for liabilities, not assets", "It may be so high that recognising the item would not be faithful"],
+      options: ["Any measurement uncertainty prevents recognition", "Measurement uncertainty never affects whether an item is recognised", "Uncertainty matters only for liabilities, not assets", "It may be so high that recognising the item would not be faithful"],
       answer: 3,
       wrong: { 0: "Many recognised items are estimates; reasonable estimates are an essential part of reporting.", 1: "Extremely high uncertainty can make recognition inappropriate.", 2: "It matters for assets and liabilities alike." },
       why: "Estimates are normal, but where the uncertainty is so high that no estimate would be a faithful representation, recognition may not be appropriate.",
@@ -352,23 +338,22 @@
     {
       id: "a2a-15", o: "a2a", type: "mc", marks: 2, diff: 1,
       stem: "How does the Conceptual Framework define equity?",
-      options: ["Share capital plus share premium", "Total assets of the entity", "The residual interest in assets after deducting all liabilities", "The amount the owners could sell their shares for"],
+      options: ["Share capital plus share premium", "Total assets of the entity", "The residual interest in assets after deducting all liabilities", "The amount the owners could get by selling all their shares today"],
       answer: 2,
       wrong: { 0: "These are parts of equity; reserves such as retained earnings are also included.", 1: "Liabilities must be deducted.", 3: "The market value of shares is not equity in the statements." },
       why: "Equity is the residual interest in the assets of the entity after deducting all its liabilities.",
       rev: []
     },
-    // ---- a2b: deciding what to recognise
     {
       id: "a2b-01", o: "a2b", type: "num", marks: 2, diff: 2,
       stem: "Kenmore Co sold 2,000 boilers this year with a one-year warranty. Its records show the outcomes below. What warranty provision should Kenmore recognise at the year end? Give your answer to the nearest $.",
-      table: { caption: "Expected warranty outcomes", head: ["Outcome", "Share of boilers", "Cost per boiler $"], rows: [["No fault", "86%", 0], ["Minor repair", "10%", 50], ["Major repair", "4%", 300]] },
+      table: {
+        caption: "Expected warranty outcomes",
+        head: ["Outcome", "Share of boilers", "Cost per boiler $"],
+        rows: [["No fault", "86%", 0], ["Minor repair", "10%", 50], ["Major repair", "4%", 300]]
+      },
       answer: { value: 34000, dp: 0, unit: "$" },
-      steps: [
-        "A large population of items: measure the provision at its expected value.",
-        "Expected cost per boiler = 10% x $50 + 4% x $300 = $5 + $12 = $17.",
-        "Provision = 2,000 x $17 = $34,000."
-      ],
+      steps: ["A large population of items: measure the provision at its expected value.", "Expected cost per boiler = 10% x $50 + 4% x $300 = $5 + $12 = $17.", "Provision = 2,000 x $17 = $34,000."],
       why: "IAS 37 measures a provision for a large population at its expected value, weighting every possible outcome by its probability.",
       rev: []
     },
@@ -411,7 +396,7 @@
     {
       id: "a2b-06", o: "a2b", type: "mc", marks: 2, diff: 1,
       stem: "Walbrook Co expects its loss-making division to lose $600,000 next year. What should it recognise this year?",
-      options: ["A provision of $600,000", "A contingent liability note", "A provision for half of the loss", "No provision for the future losses"],
+      options: ["A provision of $600,000", "A note disclosing a contingent liability", "A provision for half of the loss", "No provision for the future losses"],
       answer: 3,
       wrong: { 0: "Future operating losses are not a present obligation from a past event.", 1: "There is no possible obligation from a past event either.", 2: "No part of the loss is a present obligation." },
       why: "IAS 37 forbids provisions for future operating losses: they arise from future events. The expected losses may indicate that the division's assets are impaired.",
@@ -420,7 +405,7 @@
     {
       id: "a2b-07", o: "a2b", type: "mc", marks: 2, diff: 2,
       stem: "Maltby Co has polluted land in a country with no clean-up law. It publishes an environmental policy promising to clean up all land it contaminates and has always kept such promises. What should Maltby do?",
-      options: ["Recognise a provision for the clean-up", "Disclose a contingent liability only", "Do nothing until a law is passed", "Treat the cost as a future expense"],
+      options: ["Recognise a provision for the clean-up", "Disclose a contingent liability only", "Do nothing until a law is passed", "Treat the cost as an expense of a future period"],
       answer: 0,
       wrong: { 1: "There is a present obligation and a probable outflow, so disclosure is not enough.", 2: "A constructive obligation exists without any law.", 3: "The obligation already exists from past pollution." },
       why: "The published policy and past practice create a valid expectation, so there is a constructive obligation from the past contamination: a provision is required if the cost can be estimated.",
@@ -430,12 +415,7 @@
       id: "a2b-08", o: "a2b", type: "num", marks: 2, diff: 3,
       stem: "On 1 January Sandal Co completes an offshore platform costing $15,000,000. It must remove the platform in 10 years at an estimated cost of $4,000,000. The discount rate is 8%, and the 10-year discount factor is 0.463. What is the platform's initial carrying amount? Give your answer in $'000.",
       answer: { value: 16852, dp: 0, unit: "$'000" },
-      steps: [
-        "The obligation to remove the platform arises when it is built: recognise a provision at present value.",
-        "Provision = $4,000,000 x 0.463 = $1,852,000.",
-        "The same amount is added to the cost of the asset.",
-        "Carrying amount = $15,000,000 + $1,852,000 = $16,852,000, so 16,852 in $'000."
-      ],
+      steps: ["The obligation to remove the platform arises when it is built: recognise a provision at present value.", "Provision = $4,000,000 x 0.463 = $1,852,000.", "The same amount is added to the cost of the asset.", "Carrying amount = $15,000,000 + $1,852,000 = $16,852,000, so 16,852 in $'000."],
       why: "IAS 37 and IAS 16: a decommissioning obligation is recognised at its present value and included in the cost of the asset, which is then depreciated.",
       rev: []
     },
@@ -452,11 +432,7 @@
       id: "a2b-10", o: "a2b", type: "num", marks: 2, diff: 2,
       stem: "Pinlow Co spends $30,000 a month from 1 January to 31 December on a new product. The project met all the IAS 38 criteria for development on 1 September. What amount is capitalised as an intangible asset at 31 December? Give your answer to the nearest $.",
       answer: { value: 120000, dp: 0, unit: "$" },
-      steps: [
-        "Costs before the criteria are met are expensed and cannot be reinstated later.",
-        "Costs from 1 September to 31 December are capitalised: 4 months.",
-        "Capitalised = 4 x $30,000 = $120,000."
-      ],
+      steps: ["Costs before the criteria are met are expensed and cannot be reinstated later.", "Costs from 1 September to 31 December are capitalised: 4 months.", "Capitalised = 4 x $30,000 = $120,000."],
       why: "IAS 38 capitalises development costs only from the date all the criteria are met. Earlier spending stays in profit or loss.",
       rev: []
     },
@@ -505,25 +481,27 @@
       why: "Kelso controls a right to nine months of future cover from a past payment: an asset of 9/12 x $60,000 = $45,000. The other $15,000 is an expense.",
       rev: []
     },
-    // ---- a2c: measurement bases
     {
       id: "a2c-01", o: "a2c", type: "num", marks: 2, diff: 2,
       stem: "Hexley Co holds 1,000 units of a metal. Market A is its principal market. What is the fair value of the holding under IFRS 13? Give your answer to the nearest $.",
-      table: { caption: "Markets for the metal, per unit", head: ["Market", "Price $", "Transaction costs $", "Transport costs $"], rows: [["Market A (principal)", 98, 6, 4], ["Market B", 103, 11, 3]] },
+      table: {
+        caption: "Markets for the metal, per unit",
+        head: ["Market", "Price $", "Transaction costs $", "Transport costs $"],
+        rows: [["Market A (principal)", 98, 6, 4], ["Market B", 103, 11, 3]]
+      },
       answer: { value: 94000, dp: 0, unit: "$" },
-      steps: [
-        "There is a principal market, so fair value is measured in Market A, whatever Market B offers.",
-        "Deduct transport costs, as location is a feature of the asset; do not deduct transaction costs.",
-        "Fair value per unit = $98 - $4 = $94.",
-        "Fair value of the holding = 1,000 x $94 = $94,000."
-      ],
+      steps: ["There is a principal market, so fair value is measured in Market A, whatever Market B offers.", "Deduct transport costs, as location is a feature of the asset; do not deduct transaction costs.", "Fair value per unit = $98 - $4 = $94.", "Fair value of the holding = 1,000 x $94 = $94,000."],
       why: "IFRS 13 measures fair value in the principal market. Transaction costs are not part of fair value, but transport costs to that market are deducted.",
       rev: []
     },
     {
       id: "a2c-02", o: "a2c", type: "mc", marks: 2, diff: 3,
       stem: "Corley Co holds 1,000 units of a commodity and has no principal market. What is the fair value of the holding under IFRS 13?",
-      table: { caption: "Markets for the commodity, per unit", head: ["Market", "Price $", "Transaction costs $", "Transport costs $"], rows: [["Market A", 98, 6, 4], ["Market B", 103, 11, 3]] },
+      table: {
+        caption: "Markets for the commodity, per unit",
+        head: ["Market", "Price $", "Transaction costs $", "Transport costs $"],
+        rows: [["Market A", 98, 6, 4], ["Market B", 103, 11, 3]]
+      },
       options: ["$89,000", "$94,000", "$92,000", "$100,000"],
       answer: 3,
       wrong: { 0: "This is Market B's net amount after transaction costs, which are not part of fair value.", 1: "This uses Market A, but Market B gives the better net amount ($89 against $88).", 2: "This deducts transaction costs and leaves transport in; it should be the other way round." },
@@ -533,7 +511,11 @@
     {
       id: "a2c-03", o: "a2c", type: "mc", marks: 2, diff: 2,
       stem: "Dunmore Co expects a machine to produce the cash flows below and then be sold at the end of year 3. What is the machine's value in use?",
-      table: { caption: "Expected cash flows ($'000) and 10% discount factors", head: ["Year", "From use", "From disposal", "Discount factor"], rows: [[1, 420, 0, 0.909], [2, 400, 0, 0.826], [3, 420, 80, 0.751]] },
+      table: {
+        caption: "Expected cash flows ($'000) and 10% discount factors",
+        head: ["Year", "From use", "From disposal", "Discount factor"],
+        rows: [[1, 420, 0, 0.909], [2, 400, 0, 0.826], [3, 420, 80, 0.751]]
+      },
       options: ["$1,320,000", "$1,028,000", "$1,088,000", "$1,197,000"],
       answer: 2,
       wrong: { 0: "This adds the cash flows without discounting them.", 1: "This leaves out the disposal proceeds, which value in use includes.", 3: "This discounts each year's cash flow one year too few." },
@@ -553,11 +535,7 @@
       id: "a2c-05", o: "a2c", type: "num", marks: 2, diff: 2,
       stem: "Lowther Co owns a machine two years into a five-year life with no residual value. An equivalent new machine now costs $50,000. What is the current cost of Lowther's machine? Give your answer to the nearest $.",
       answer: { value: 30000, dp: 0, unit: "$" },
-      steps: [
-        "Current cost starts from the cost of an equivalent new asset today: $50,000.",
-        "It is adjusted for the age of the asset held: 3 of 5 years remain.",
-        "Current cost = $50,000 x 3/5 = $30,000."
-      ],
+      steps: ["Current cost starts from the cost of an equivalent new asset today: $50,000.", "It is adjusted for the age of the asset held: 3 of 5 years remain.", "Current cost = $50,000 x 3/5 = $30,000."],
       why: "Current cost is the cost of an equivalent asset at the measurement date, reduced for the part of its service potential already used.",
       rev: []
     },
@@ -574,11 +552,7 @@
       id: "a2c-07", o: "a2c", type: "num", marks: 2, diff: 2,
       stem: "Selwyn Co expects to pay $600,000 in two years' time to settle an obligation. The discount rate is 8% and the two-year discount factor is 0.857. What is the liability's fulfilment value? Give your answer in $'000.",
       answer: { value: 514, dp: 0, unit: "$'000" },
-      steps: [
-        "Fulfilment value is the present value of the cash the entity expects to pay.",
-        "Fulfilment value = $600,000 x 0.857 = $514,200.",
-        "In $'000 to the nearest whole number: 514."
-      ],
+      steps: ["Fulfilment value is the present value of the cash the entity expects to pay.", "Fulfilment value = $600,000 x 0.857 = $514,200.", "In $'000 to the nearest whole number: 514."],
       why: "Fulfilment value, the liability side of value in use, is the present value of the cash an entity expects to be obliged to transfer as it fulfils the liability.",
       rev: []
     },
@@ -631,11 +605,7 @@
       id: "a2c-13", o: "a2c", type: "num", marks: 2, diff: 1,
       stem: "Moffat Co holds 5,000 listed shares bought for $3.00 each plus a broker's fee of $300. At the year end their quoted price in an active market is $3.40 and selling them would cost a fee of $250. What is the fair value of the holding? Give your answer to the nearest $.",
       answer: { value: 17000, dp: 0, unit: "$" },
-      steps: [
-        "Fair value of shares with a quoted price in an active market is that price times the number held (Level 1).",
-        "Transaction costs of selling are not deducted.",
-        "Fair value = 5,000 x $3.40 = $17,000."
-      ],
+      steps: ["Fair value of shares with a quoted price in an active market is that price times the number held (Level 1).", "Transaction costs of selling are not deducted.", "Fair value = 5,000 x $3.40 = $17,000."],
       why: "IFRS 13 fair value is the exit price in the market, with no deduction for the costs of selling; the purchase price and fee are historical cost, not fair value.",
       rev: []
     },
@@ -657,16 +627,11 @@
       why: "Historical cost is a past entry price; fair value a market exit price; value in use an entity-specific present value; current cost a current entry price.",
       rev: []
     },
-    // ---- a2d: historical cost against current values
     {
       id: "a2d-01", o: "a2d", type: "num", marks: 2, diff: 2,
       stem: "Quill starts a business with $50,000 cash and buys 1,000 units at $50 each. She sells them all for $80,000 cash. General prices rose 10% in the year and the units now cost $62 each to replace. What is her profit under physical capital maintenance? Give your answer to the nearest $.",
       answer: { value: 18000, dp: 0, unit: "$" },
-      steps: [
-        "Physical capital maintenance keeps the operating capacity: 1,000 units.",
-        "Capital to maintain = 1,000 x $62 = $62,000.",
-        "Profit = $80,000 - $62,000 = $18,000."
-      ],
+      steps: ["Physical capital maintenance keeps the operating capacity: 1,000 units.", "Capital to maintain = 1,000 x $62 = $62,000.", "Profit = $80,000 - $62,000 = $18,000."],
       why: "Under physical capital maintenance, profit is earned only after the operating capacity is kept intact at current cost; the $12,000 rise in the units' price is a holding gain kept in equity.",
       rev: []
     },
@@ -683,11 +648,7 @@
       id: "a2d-03", o: "a2d", type: "num", marks: 2, diff: 2,
       stem: "Carrick Co bought land for $200,000 when the general price index stood at 120. The index is now 150. What is the land's cost restated under current purchasing power (CPP) accounting? Give your answer to the nearest $.",
       answer: { value: 250000, dp: 0, unit: "$" },
-      steps: [
-        "CPP restates historical cost with a general price index.",
-        "Restated cost = $200,000 x 150 / 120.",
-        "Restated cost = $250,000."
-      ],
+      steps: ["CPP restates historical cost with a general price index.", "Restated cost = $200,000 x 150 / 120.", "Restated cost = $250,000."],
       why: "CPP expresses historical amounts in dollars of current purchasing power using the general index, not the land's own price.",
       rev: []
     },
@@ -704,11 +665,7 @@
       id: "a2d-05", o: "a2d", type: "num", marks: 2, diff: 2,
       stem: "Bexley Co bought goods for $40,000 and sold them for $70,000. When they were sold, the same goods cost $48,000 to replace. What is the current cost operating profit on the sale? Give your answer to the nearest $.",
       answer: { value: 22000, dp: 0, unit: "$" },
-      steps: [
-        "Historical cost profit = $70,000 - $40,000 = $30,000.",
-        "Cost of sales adjustment = $48,000 - $40,000 = $8,000, a holding gain.",
-        "Current cost operating profit = $70,000 - $48,000 = $22,000."
-      ],
+      steps: ["Historical cost profit = $70,000 - $40,000 = $30,000.", "Cost of sales adjustment = $48,000 - $40,000 = $8,000, a holding gain.", "Current cost operating profit = $70,000 - $48,000 = $22,000."],
       why: "Current cost accounting charges cost of sales at replacement cost when sold, so the $8,000 holding gain is taken out of operating profit.",
       rev: []
     },
@@ -778,7 +735,7 @@
     {
       id: "a2d-13", o: "a2d", type: "mc", marks: 2, diff: 2,
       stem: "Ines, a shareholder of Torrin Co, warns that paying out all historical cost profit as dividends during high inflation would shrink the business. Why is she right?",
-      options: ["Dividends are an expense that lowers profit", "Historical cost profit includes gains needed to replace assets", "Inflation makes the share capital fall in value", "Inflation always makes historical cost profit a loss"],
+      options: ["Dividends are an expense that lowers profit", "Historical cost profit includes gains needed to replace assets", "Inflation makes the company's share capital fall in value each year", "Inflation always makes historical cost profit a loss"],
       answer: 1,
       wrong: { 0: "Dividends are distributions to owners, not expenses.", 2: "Share capital is a fixed nominal amount in the statements.", 3: "Historical cost profit tends to be overstated, not turned into a loss." },
       why: "Historical cost profit includes holding gains on inventory and assets. Paying them out leaves too little to replace those assets at current prices, eroding operating capacity.",
@@ -787,7 +744,7 @@
     {
       id: "a2d-14", o: "a2d", type: "mc", marks: 2, diff: 1,
       stem: "Which of the following is a drawback of current value accounting compared with historical cost?",
-      options: ["It ignores changes in prices", "It understates assets when prices rise", "It can be subjective and costly to apply", "It is based only on past transactions"],
+      options: ["It ignores changes in prices", "It understates assets whenever prices rise", "It can be subjective and costly to apply", "It is based only on past transactions"],
       answer: 2,
       wrong: { 0: "Current values reflect price changes; that is their purpose.", 1: "Understated assets are a weakness of historical cost.", 3: "That describes historical cost." },
       why: "Current values need estimates, valuations and frequent updating, so they can be subjective, harder to verify and more costly than historical cost.",
@@ -805,9 +762,14 @@
   ],
   mtq: [
     {
-      id: "mtq-a2-01", area: "a", o: ["a2a", "a2b", "a2c", "a2d"],
+      id: "mtq-a2-01", area: "a",
+      o: ["a2a", "a2b", "a2c", "a2d"],
       scenario: "Corrin Co prepares financial statements to 31 December 20X6. The finance director is reviewing several items. Corrin plans to sell a machine it no longer needs; the markets for it are shown below, and North is Corrin's principal market. A division is expected to produce net cash inflows of $250,000, $260,000 and $270,000 in the next three years and then be sold for $40,000 at the end of year 3; the discount rate is 8% (factors 0.926, 0.857 and 0.794). Corrin sold 5,000 washing machines in 20X6 with a one-year warranty: 6% are expected to need a minor repair costing $40 each and 2% a major repair costing $250 each. A shareholder has also asked why the statements use historical cost for most assets.",
-      table: { caption: "Markets for the surplus machine", head: ["Market", "Price $", "Transaction costs $", "Transport costs $"], rows: [["North (principal)", 41000, 2500, 1200], ["South", 43000, 4000, 900]] },
+      table: {
+        caption: "Markets for the surplus machine",
+        head: ["Market", "Price $", "Transaction costs $", "Transport costs $"],
+        rows: [["North (principal)", 41000, 2500, 1200], ["South", 43000, 4000, 900]]
+      },
       items: [
         {
           id: "mtq-a2-01-1", type: "match", marks: 2, diff: 2,
@@ -822,11 +784,7 @@
           id: "mtq-a2-01-2", type: "num", marks: 2, diff: 2,
           stem: "What is the fair value of the surplus machine under IFRS 13? Give your answer to the nearest $.",
           answer: { value: 39800, dp: 0, unit: "$" },
-          steps: [
-            "North is the principal market, so fair value is measured there.",
-            "Deduct transport costs but not transaction costs.",
-            "Fair value = $41,000 - $1,200 = $39,800."
-          ],
+          steps: ["North is the principal market, so fair value is measured there.", "Deduct transport costs but not transaction costs.", "Fair value = $41,000 - $1,200 = $39,800."],
           why: "IFRS 13 uses the principal market even if another market looks better, and excludes transaction costs from fair value.",
           rev: []
         },
