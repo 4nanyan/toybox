@@ -271,5 +271,6 @@ The exam (ACCA's FR syllabus and study guide, September 2026 to June 2027, uncha
 3 cases, each five objective test questions of 2 marks on one scenario (a multi-task question of 10 marks, tasks of 2
 marks: `check_paper.js` enforces it). Section C: 2 constructed-response questions of 20 marks, one on interpreting
 financial statements (area C) and one on preparing them, for a single entity or a group (area D). IFRS as examined
-(the standards ACCA lists as examinable for the session); MA and FA's calculation rules apply (2-mark Section A
+(the standards ACCA lists as examinable for the session; IFRS 18 is examinable in FR from September 2025, per ACCA's
+technical article, so statements use its categories and subtotals and IAS 7 as amended with it); MA and FA's calculation rules apply (2-mark Section A
 questions, `num` and number-option `mc`, tables in `table`).
