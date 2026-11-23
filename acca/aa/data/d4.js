@@ -2032,7 +2032,7 @@
           cols: ["Existence", "Completeness"],
           answer: [0, 1, 1, 0],
           why: "Starting from the count sheets and finding the goods tests existence, whatever the lines' value. Starting from the goods, in the yard or in a back store that could be missed, and finding them on the sheets tests completeness.",
-          rev: ["fact"]
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d4-01-3", type: "mc", marks: 2, diff: 2,
@@ -2073,7 +2073,7 @@
           rev: ["solve", "fact"]
         }
       ],
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "mtq-d4-02", area: "d", o: ["d4a", "d4d", "d4e"],

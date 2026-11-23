@@ -249,7 +249,7 @@
       answer: 0,
       wrong: { 1: "A misstatement shows that controls did not work; it does not prove that none existed.", 2: "Correcting the figure does not remove the weakness that let it through.", 3: "ISA 450 deals with the misstatement itself; the control failure behind it is weighed under ISA 265." },
       why: "ISA 265 lists, among the indicators of significant deficiencies, a misstatement found by the auditor that the entity's controls did not prevent, or detect and correct. The auditor judges whether it is significant and, if so, reports it in writing.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "c4a-08", o: "c4a", type: "mc", marks: 2, diff: 1,

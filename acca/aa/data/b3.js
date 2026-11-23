@@ -1024,7 +1024,7 @@
           answer: [0, 1],
           wrong: { 2: "A bank confirmation supports the loan balance, but not whether profit, which the covenant tests, is overstated.", 3: "Recalculating the bonus checks its arithmetic, not whether the profit it is based on is overstated.", 4: "Tracing recorded invoices tests whether expenses are overstated; the pressure is to understate them." },
           why: "Both the bonus and the covenant give management a reason to overstate profit. Cut-off testing and a review of journals and estimates near the year end target the ways it could be done.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b3-01-4", type: "mc", marks: 2, diff: 2,
@@ -1055,7 +1055,7 @@
           rev: ['solve', 'fact']
         }
       ],
-      rev: ['fact']
+      rev: ['solve', 'fact']
     }
   ],
   cr: [

@@ -480,7 +480,7 @@
       answer: 1,
       wrong: { 0: "Materiality is judged on misstatements alone and in aggregate, not only one by one.", 2: "The largest item alone is still below materiality; the issue is the total.", 3: "Errors can be material too; the test is the effect on users' decisions." },
       why: "A misstatement is material if, alone or added to others, it could influence users. The three total $45,000 ($15,000 + $12,000 + $18,000), above the $40,000 materiality, so together they are material unless corrected.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "a1a-12", o: "a1a", type: "mc", marks: 2, diff: 3,
@@ -565,7 +565,7 @@
       answer: 3,
       wrong: { 0: "Limited liability protects members; it did not make directors liable for debts.", 1: "Growth separated ownership from management, the opposite.", 2: "Tax calculation is not the reason for an audit." },
       why: "With limited liability, members are not liable for the company's debts, so lenders and suppliers depend on the company's assets and on reliable accounts. This made an independent check of the accounts valuable and then legally required.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "a1b-03", o: "a1b", type: "mr", marks: 2, diff: 1,
@@ -617,11 +617,11 @@
         "A bank considering a loan",
         "A supplier deciding on credit terms",
         "A potential investor",
-        "Employees judging whether their jobs are secure"
+        "A shopper buying a kettle in one of the company's stores"
       ],
       cols: ["Yes", "No"],
-      answer: [0, 0, 0, 0],
-      why: "Audited statements are used by many groups beyond shareholders: lenders, suppliers, potential investors and employees all draw on them for their own decisions.",
+      answer: [0, 0, 0, 1],
+      why: "Audited statements are used by many groups beyond shareholders: lenders, suppliers and potential investors all draw on them for decisions that depend on the company's finances. A shopper making a small one-off purchase has no such decision to make and does not normally look at them.",
       rev: ['fact']
     },
     {
@@ -1010,7 +1010,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 0],
       why: "Users must be able to see the criteria to understand the conclusion, and the engagement ends in a written report. Evidence must be sufficient and appropriate, and the subject matter measurable against criteria.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "a1d-09", o: "a1d", type: "mc", marks: 2, diff: 1,
@@ -1536,7 +1536,7 @@
           answer: 1,
           wrong: { 0: "Knowing the client well does not change the aim: the audit works to materiality and gives reasonable assurance.", 2: "The audit covers material misstatement from fraud or error, by anyone.", 3: "The auditor decides the scope of its work, not the directors." },
           why: "The auditor seeks reasonable assurance that the statements as a whole are free from material misstatement, alone or in aggregate, from fraud or error. Small errors may go unfound, so the audit cannot catch every one.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-a1-01-3", type: "mc", marks: 2, diff: 2,
@@ -1576,7 +1576,7 @@
           rev: ['solve', 'fact']
         }
       ],
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "mtq-a1-02", area: "a", o: ["a1d", "a1e", "a1f"],

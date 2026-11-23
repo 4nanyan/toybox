@@ -692,7 +692,7 @@
       answer: [1, 3],
       wrong: { 0: "Cutting work would harm audit quality and breach due care.", 2: "Resignation is not required now; the firm must stop being the auditor only if fees stay above 15% for five years in a row.", 4: "The Code does not require all non-audit work to stop; the threat is addressed by disclosure and an outside review." },
       why: "For a public interest entity, fees above 15% for two consecutive years require disclosure to those charged with governance and a pre-issuance review of the audit by a professional accountant who is not a member of the firm. The fee dependence is also disclosed publicly.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "a4c-08", o: "a4c", type: "num", marks: 2, diff: 2,
