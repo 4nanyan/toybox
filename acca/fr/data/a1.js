@@ -627,7 +627,7 @@
       stem: "Consider these statements about fair presentation under IAS 8.\n1. Additional disclosure is needed when the requirements of a standard are not enough for users to understand an effect.\n2. Fair presentation requires an entity to select and apply its accounting policies under the IAS 8 rules on policies.\nWhich is correct?",
       options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
       answer: 2,
-      wrong: { 0: "Statement 2 is also correct: Statement 2 is also correct: fair presentation includes choosing policies under the IAS 8 rules.", 1: "Statement 1 is also correct: extra disclosure is part of fair presentation.", 3: "Both statements are correct." },
+      wrong: { 0: "Statement 2 is also correct: fair presentation includes choosing policies under the IAS 8 rules.", 1: "Statement 1 is also correct: extra disclosure is part of fair presentation.", 3: "Both statements are correct." },
       why: "IAS 8 says fair presentation requires selecting and applying policies under IAS 8, presenting information that is relevant and reliable, and giving extra disclosures where specific requirements are not enough.",
       rev: []
     },
@@ -790,16 +790,16 @@
     },
     {
       id: "a1e-02", o: "a1e", type: "mc", marks: 2, diff: 3,
-      stem: "Using the same facts, Lisle Co's profit for 20X5 was first reported as $940,000 under FIFO. What is the restated profit for 20X5 shown as the comparative in the 20X6 statements?",
+      stem: "In 20X6 Tarrant Co changes its inventory cost formula from FIFO to weighted average, giving more relevant information. Its 20X6 statements show 20X5 comparatives. Profit for 20X5 was first reported as $710,000 under FIFO. What is the restated profit for 20X5? Ignore tax.",
       table: {
         caption: "Inventory at each date",
         head: ["Date", "FIFO $", "Weighted average $"],
-        rows: [["31 December 20X4", 268000, 251000], ["31 December 20X5", 312000, 284000]]
+        rows: [["31 December 20X4", 194000, 205000], ["31 December 20X5", 236000, 222000]]
       },
-      options: ["$912,000", "$929,000", "$895,000", "$923,000"],
+      options: ["$696,000", "$685,000", "$707,000", "$699,000"],
       answer: 1,
-      wrong: { 0: "This takes off only the fall in closing inventory ($28,000), forgetting that lower opening inventory lowers cost of sales by $17,000.", 2: "This adds the two falls together ($17,000 + $28,000), but the opening adjustment raises profit.", 3: "This deducts the opening adjustment, which belongs in 20X4's retained earnings, not 20X5's profit." },
-      why: "Lower opening inventory cuts 20X5 cost of sales by $17,000; lower closing inventory raises it by $28,000. Net fall $11,000, so restated profit = $940,000 - $11,000 = $929,000.",
+      wrong: { 0: "This adjusts only for the fall in closing inventory ($14,000), forgetting that higher opening inventory raises cost of sales by $11,000.", 2: "This treats the higher opening inventory as raising profit, but a higher opening inventory raises cost of sales.", 3: "This adjusts only for the higher opening inventory and ignores the fall in closing inventory." },
+      why: "Higher opening inventory raises 20X5 cost of sales by $11,000; lower closing inventory raises it by $14,000. Profit falls by $25,000: $710,000 - $25,000 = $685,000.",
       rev: []
     },
     {
@@ -830,11 +830,11 @@
     },
     {
       id: "a1e-06", o: "a1e", type: "mc", marks: 2, diff: 3,
-      stem: "Using the facts of Hollin Co above, by how much do retained earnings at 1 January 20X5 increase on restatement?",
-      options: ["$300,000", "$250,000", "$350,000", "$400,000"],
+      stem: "Corbel Co bought an investment property on 1 January 20X3 for $1,500,000 and used the cost model, depreciating it over 50 years. In 20X6 it changes to the fair value model and restates 20X5. The property's fair value was $1,720,000 at 31 December 20X4. By how much do retained earnings at 1 January 20X5 increase on restatement? Ignore tax.",
+      options: ["$220,000", "$250,000", "$280,000", "$310,000"],
       answer: 2,
-      wrong: { 0: "This takes only the fair value gain for 20X4 and forgets to add back the $50,000 depreciation charged under the cost model.", 1: "This deducts the 20X4 depreciation instead of adding it back.", 3: "This adds back two years of depreciation; only 20X4 falls before 1 January 20X5." },
-      why: "At 31 December 20X4 the cost model gave $2,000,000 - $50,000 = $1,950,000; fair value was $2,300,000. Opening retained earnings rise by $350,000: a $300,000 gain plus $50,000 depreciation removed.",
+      wrong: { 0: "This compares fair value with the original cost and forgets that depreciation charged under the cost model is reversed.", 1: "This adds back only one year of depreciation; 20X3 and 20X4 both fall before 1 January 20X5.", 3: "This adds back three years of depreciation, but 20X5 is restated in its own year, not in opening retained earnings." },
+      why: "Depreciation was $1,500,000 / 50 = $30,000 a year. At 31 December 20X4 the cost model gave $1,500,000 - $60,000 = $1,440,000 against a fair value of $1,720,000, so opening retained earnings rise by $280,000.",
       rev: []
     },
     {
@@ -923,12 +923,11 @@
       o: ["a1a", "a1b", "a1c", "a1e"],
       scenario: "Harrowgate Co prepares its financial statements to 31 December under IFRS Accounting Standards. At a board meeting in January 20X7 the directors discuss four matters. First, the chief executive wants the statements to 'show what the company is worth'. Second, a director asks whether a small payment to a company owned by her husband needs to be disclosed. Third, the finance director proposes to change the inventory cost formula from FIFO to weighted average for 20X6, saying it gives more relevant information; 20X5 will be shown as comparatives. Fourth, the sales director wants to report a year-end 'sale' of goods to a finance house, which Harrowgate must buy back next year at a higher price, as revenue.",
       table: {
-        caption: "Inventory and profit (FIFO unless stated)",
-        head: ["Item", "20X5 $'000", "20X4 $'000"],
+        caption: "Closing inventory under each cost formula",
+        head: ["Formula", "20X5 $'000", "20X4 $'000"],
         rows: [
-          ["Closing inventory, FIFO", 640, 590],
-          ["Closing inventory, weighted average", 612, 575],
-          ["Profit for the year as first reported", 3150, 2880]
+          ["FIFO", 640, 590],
+          ["Weighted average", 612, 575]
         ]
       },
       items: [
@@ -960,11 +959,11 @@
         },
         {
           id: "mtq-a1-01-4", type: "mc", marks: 2, diff: 3,
-          stem: "What is the restated profit for 20X5?",
-          options: ["$3,122,000", "$3,137,000", "$3,107,000", "$3,135,000"],
-          answer: 1,
-          wrong: { 0: "This deducts the full fall in closing inventory ($28,000) and forgets that opening inventory also fell by $15,000.", 2: "This deducts both falls ($28,000 + $15,000), but the fall in opening inventory raises profit.", 3: "This deducts the opening adjustment, which belongs to retained earnings before 20X5." },
-          why: "Closing inventory falls by $28,000, raising cost of sales; opening inventory falls by $15,000, lowering it. Net fall $13,000: $3,150,000 - $13,000 = $3,137,000.",
+          stem: "By how much are retained earnings at 31 December 20X5, shown as the comparative in the 20X6 statements, reduced by the change of cost formula?",
+          options: ["$13,000", "$15,000", "$28,000", "$43,000"],
+          answer: 2,
+          wrong: { 0: "This is only the effect on 20X5 profit; the cumulative effect of earlier years is also in retained earnings.", 1: "This is the effect on retained earnings at 1 January 20X5, before 20X5's own effect.", 3: "This adds the opening and closing differences, but the opening difference reverses through 20X5 cost of sales." },
+          why: "Retained earnings at a date carry the cumulative effect of the policy up to that date, which equals the difference in inventory then: $640,000 - $612,000 = $28,000.",
           rev: []
         },
         {
