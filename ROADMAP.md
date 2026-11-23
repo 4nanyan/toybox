@@ -832,6 +832,11 @@ Safari/iOS.
   kind in the first questions of a part.
 - 2026-11-23, owner: the glossary keeps the plain-English definitions only (an extra-language line tried for a day
   was removed from the files, pages, checks and tests).
+- Exam date (2026-11-23, owner's ask): each paper's page has a card under the practice buttons where the learner
+  picks the day they will sit the exam (kept on this device only, `acca-<paper>-plan-v1`). It shows how many outcomes
+  to learn a day to finish 14 days before the exam (a third of the time when less than six weeks are left), the rest
+  left for mock exams and review; and whether progress is on or behind a straight line from the day the date was set.
+  The 14 days are common revision practice, not a measured optimum. Tested in headless Chromium (set, behind, clear).
 - 2026-11-23, owner's report: on a filled colour block with white text (the last step of a flow picture, a revealed
   answer) the term's blue underline vanished. There it is now white; acca/tools/tests/underline.js checks every
   marked term in every lesson of a paper (BT had 97 hidden before; 0 in all four papers after).

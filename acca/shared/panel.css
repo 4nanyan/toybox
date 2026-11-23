@@ -52,3 +52,16 @@
 .step + .ap-area.soon { margin-top: 10px; }
 .steps .step.ap-last::before { display: none; }
 .steps > li.step[hidden] { display: none; }
+
+/* The exam date and the pace to it */
+.ap-plan-line { margin: 0 0 12px; font-size: 14px; line-height: 1.5; color: var(--text-2); }
+.ap-plan-line b { color: var(--text); }
+.ap-plan.ok .ap-plan-line { color: var(--text); }
+.ap-plan.behind { box-shadow: var(--shadow-1), inset 3px 0 0 var(--bad); }
+.ap-plan-form { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.ap-plan-form label { font-size: 13px; font-weight: 700; color: var(--text-2); flex-basis: 100%; }
+.ap-plan-form input { flex: 1 1 10em; min-width: 0; min-height: 44px; padding: 0 12px; border-radius: 12px; border: 2px solid var(--line-strong); background: var(--bg); color: var(--text); font: inherit; font-size: 16px; }
+.ap-plan-form .btn-solid { min-height: 44px; padding: 0 18px; border-radius: 12px; }
+.ap-plan-edit summary { font-size: 13px; font-weight: 700; color: var(--c); cursor: pointer; min-height: 32px; display: flex; align-items: center; }
+.ap-plan-edit[open] summary { margin-bottom: 8px; }
+.ap-plan-edit .btn-text { margin-top: 8px; font-size: 13px; }

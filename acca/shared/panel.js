@@ -19,8 +19,48 @@
     if (!side || !bank) return;
     document.querySelectorAll('#app .acca-panel, #app .acca-info').forEach(x => x.remove());
     side.insertAdjacentHTML('beforeend', actions(bank));
+    // (the exam date and the pace to it sit right under the practice buttons: it is read every day)
+    side.insertAdjacentHTML('beforeend', `<div class="acca-panel">${planCard(bank, ...learnt(bank))}</div>`);
     (wide.matches || !main ? side : main).insertAdjacentHTML('beforeend', info(bank));
     if (main) group(main, bank);
+    bindPlan();
+  }
+  // The exam date the learner aims at (kept on this device only): new outcomes are to be learnt by a cut-off before
+  // it, the rest left for mock exams and review. The cut-off is 14 days before the exam (a third of the time when
+  // less than six weeks are left): a common practice for exam revision, not a measured optimum. The pace is the
+  // outcomes still to learn over the days to the cut-off; on track means at or above a straight line from the day
+  // the date was set to the cut-off
+  const PLAN = `acca-${A.PAPER}-plan-v1`, DAY = 864e5;
+  const iso = d => new Date(d.getTime() - d.getTimezoneOffset() * 6e4).toISOString().slice(0, 10);
+  const dayOf = s => { const [y, m, d] = s.split('-').map(Number); return new Date(y, m - 1, d); };
+  const cutOff = (from, exam) => { const left = Math.round((exam - from) / DAY); return new Date(exam.getTime() - (left >= 42 ? 14 : Math.floor(left / 3)) * DAY); };
+  function planCard(b, done, all) {
+    const plan = A.get(PLAN), today = dayOf(iso(new Date()));
+    const form = (v) => `<form class="ap-plan-form" id="ap-plan-form"><label for="ap-plan-date">Exam date</label><input type="date" id="ap-plan-date" min="${iso(new Date(today.getTime() + DAY))}" value="${v || ''}" required><button type="submit" class="btn-solid">Set</button></form>`;
+    if (!plan || !plan.date) return `<div class="ap-card ap-plan"><h2>Your exam date</h2><p class="ap-plan-line">Pick the day you will sit ${esc(b.P.meta.paper)}: the app works out how many outcomes to learn a day, with two weeks left over for mock exams.</p>${form('')}</div>`;
+    const exam = dayOf(plan.date), cut = cutOff(dayOf(plan.set), exam), left = all - done;
+    const toCut = Math.round((cut - today) / DAY), toExam = Math.round((exam - today) / DAY);
+    let line, state = '';
+    if (toExam < 0) { line = `The date (${esc(plan.date)}) has passed. Set the next one.`; state = 'past'; }
+    else if (left <= 0) { line = `Every outcome is learnt. Until ${esc(plan.date)}: full mock exams and review.`; state = 'ok'; }
+    else if (toCut <= 0) { line = `${left} outcome${left > 1 ? 's' : ''} still to learn, and the two weeks for mocks have begun: learn ${Math.ceil(left / Math.max(1, toExam))} a day and sit mocks alongside.`; state = 'behind'; }
+    else {
+      const span = Math.max(1, Math.round((cut - dayOf(plan.set)) / DAY)), gone = Math.min(span, Math.max(0, Math.round((today - dayOf(plan.set)) / DAY)));
+      const target = Math.round((plan.done0 || 0) + (all - (plan.done0 || 0)) * gone / span);
+      state = done >= target ? 'ok' : 'behind';
+      line = `Learn <b>${Math.ceil(left / toCut)} outcome${Math.ceil(left / toCut) > 1 ? 's' : ''} a day</b> to finish by ${esc(iso(cut))}, then mock exams. ${state === 'ok' ? `On track (${done} of ${all} learnt).` : `Behind the plan: ${target - done} to catch up (${done} of ${all} learnt).`}`;
+    }
+    return `<div class="ap-card ap-plan ${state}"><h2>Exam on ${esc(plan.date)} <span class="ap-met${state === 'ok' ? ' all' : ''}">${toExam >= 0 ? `${toExam} day${toExam === 1 ? '' : 's'}` : 'passed'}</span></h2>
+      <p class="ap-plan-line">${line}</p>
+      <details class="ap-plan-edit"><summary>Change the date</summary>${form(plan.date)}<button type="button" class="btn-text" id="ap-plan-clear">Remove the date</button></details></div>`;
+  }
+  function bindPlan() {
+    const f = document.getElementById('ap-plan-form');
+    if (f) f.onsubmit = e => {
+      e.preventDefault(); const v = document.getElementById('ap-plan-date').value; if (!/^\d{4}-\d{2}-\d{2}$/.test(v)) return;
+      A.put(PLAN, { date: v, set: iso(new Date()), done0: learnt(bank)[0] }); place();
+    };
+    const c = document.getElementById('ap-plan-clear'); if (c) c.onclick = () => { A.put(PLAN, null); place(); };
   }
   const icon = d => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
   function actions(b) {
@@ -33,6 +73,8 @@
       ${act('mock/', '<circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/>', plan.full ? 'Mock exam' : 'Mini mock', `${marks} marks · ${plan.minutes} min`)}
     </nav>`;
   }
+  // Outcomes learnt and in all
+  function learnt(b) { let done = 0, all = 0; b.P.areas.forEach(a => a.parts.forEach(p => { all += p.outcomes.length; done += A.progress(p.storageKey).mastered.filter(id => p.outcomes.some(o => o.id === id)).length; })); return [done, all]; }
   function info(b) {
     const P = b.P, X = P.meta.exam, mocks = A.mocks().filter(m => m.kind !== 'B');
     let done = 0, all = 0;
