@@ -116,7 +116,7 @@
         { h: "Low fees", t: "**Lowballing** is quoting a very low fee to win the work. It is not banned, but it threatens **due care**: the firm must still give the audit enough time and skill, and be open about the basis of the fee." },
         { h: "Ask the client first", t: "The prospective auditor asks the client's **permission** to contact the outgoing auditor. If the client **refuses**, the firm should **decline** the appointment." },
         { h: "Professional clearance", t: "The prospective auditor writes to the outgoing auditor asking whether there are any **professional reasons** it should not accept. The outgoing auditor first asks the client's **permission** to reply." },
-        { h: "The reply", t: "With permission, the outgoing auditor tells the new firm **honestly** of any matters it should know, such as disagreements or doubts about integrity. If permission is refused, it **says so**, and the new firm weighs this carefully." },
+        { h: "The reply", t: "With permission, the outgoing auditor tells the new firm **honestly** of any matters it should know, such as disagreements or doubts about integrity. If permission is refused, it **says so**, and the new firm would normally **decline**. If no reply comes, the new firm writes again, saying it will accept unless it hears by a set date." },
         { h: "After accepting", t: "The new auditor checks that the outgoing auditor's **removal or resignation** was proper and that its own **appointment is valid** (usually by the members), completes identity checks and sends an **engagement letter**." },
         { h: "No handover of files", t: "The outgoing auditor is **not required** to hand over its working papers, though it should give reasonable help, such as answering enquiries on opening balances." }
       ],
@@ -591,13 +591,13 @@
       id: "b1b-13", o: "b1b", type: "mc", marks: 2, diff: 2,
       stem: "The owner of Grindwell Bikes Co wants its financial statements prepared 'on whatever basis looks best to the bank'. What follows for the audit?",
       options: [
-        "A precondition is missing",
-        "The auditor may pick the basis that suits the bank",
-        "The audit can proceed if the bank agrees",
-        "The auditor should simply qualify the opinion"
+        "The framework precondition is not met, so the firm should not accept unless it is put right",
+        "The access precondition is not met, so the firm should not accept unless it is put right",
+        "The preconditions are met, provided the bank agrees to the basis",
+        "The preconditions are met, but the opinion will need to be modified"
       ],
       answer: 0,
-      wrong: { 1: "The auditor does not choose the client's framework to suit a user.", 2: "The bank's agreement does not make a self-serving basis acceptable.", 3: "The problem must be solved before acceptance, not left to the report." },
+      wrong: { 1: "Nothing in the owner's request restricts the auditor's access to information or people.", 2: "The bank's agreement does not make a basis chosen to impress it an acceptable framework.", 3: "The problem must be solved before acceptance, not left to the report." },
       why: "A basis chosen to give the best impression is not an acceptable financial reporting framework, so one of the preconditions for an audit is not present.",
       rev: []
     },
@@ -684,7 +684,7 @@
       ],
       answer: 2,
       wrong: { 0: "Replying in detail without permission would breach confidentiality.", 1: "Silence leaves the new firm without the warning it needs.", 3: "Refusing permission is not misconduct for ACCA to act on." },
-      why: "The outgoing auditor tells the prospective auditor that permission has been refused, without giving details, so the new firm can weigh that refusal in its decision.",
+      why: "The outgoing auditor tells the prospective auditor that permission has been refused, without giving details. The refusal is a serious warning, and the new firm would normally decline.",
       rev: []
     },
     {
@@ -770,16 +770,16 @@
     },
     {
       id: "b1c-11", o: "b1c", type: "mc", marks: 2, diff: 3,
-      stem: "Hollimer Marsh LLP receives a clearance reply saying the outgoing auditor resigned because the directors of Tarvelle Croft Co would not let it see the board minutes. What should Hollimer Marsh do?",
+      stem: "Hollimer Marsh LLP receives a clearance reply saying the outgoing auditor resigned because the directors of Tarvelle Croft Co would not let it see the board minutes. Tarvelle Croft's directors now say they will give the new auditor full access. Which response by Hollimer Marsh is appropriate?",
       options: [
         "Accept, as the problem was with the old auditor",
         "Accept, and plan to qualify the opinion",
-        "Accept only if full access is assured",
+        "Accept only if enquiries satisfy it that full access will be given",
         "Ignore the reply, as it may be biased"
       ],
       answer: 2,
       wrong: { 0: "The restriction was imposed by the client, so it is likely to recur.", 1: "Knowingly accepting a restricted audit is not acceptable.", 3: "The reply is exactly the information the clearance process seeks." },
-      why: "A past refusal of access to key records raises doubts about management's integrity and the preconditions for an audit. The firm should accept only if satisfied it will have unrestricted access.",
+      why: "A past refusal of access to key records raises doubts about management's integrity and the preconditions for an audit. The directors' promise is not enough on its own: the firm accepts only if satisfied it will have unrestricted access, and declines if not.",
       rev: []
     },
     {
@@ -806,18 +806,18 @@
       rev: []
     },
     {
-      id: "b1c-14", o: "b1c", type: "mc", marks: 2, diff: 1,
-      stem: "Which of the following would NOT appear in an audit firm's tender proposal?",
+      id: "b1c-14", o: "b1c", type: "mc", marks: 2, diff: 2,
+      stem: "With the client's permission, Gaskell Thorne LLP wrote to the outgoing auditor of Wendle Stoves Co asking whether there is any professional reason it should not accept the audit. Several weeks later it has had no reply. What should Gaskell Thorne do?",
       options: [
-        "The proposed timetable",
-        "The firm's experience in the industry",
-        "The audit opinion the firm expects to give",
-        "The basis on which the proposed fee is calculated"
+        "Decline, as clearance can only be given in a written reply",
+        "Write again, saying it will accept unless it hears by a set date",
+        "Ask Wendle Stoves to send it the outgoing auditor's working papers",
+        "Report the outgoing auditor to ACCA before taking any other step"
       ],
-      answer: 2,
-      wrong: { 0: "A timetable is a normal part of a proposal.", 1: "Industry experience is a normal part of a proposal.", 3: "The fee basis is a normal part of a proposal." },
-      why: "An opinion depends on evidence not yet gathered, so no firm can state it in advance; doing so would compromise objectivity.",
-      rev: []
+      answer: 1,
+      wrong: { 0: "Silence does not block the appointment; the firm first tries again and sets a deadline.", 2: "The working papers belong to the outgoing auditor, and they are not a substitute for clearance.", 3: "The first step is to try again for a reply, not to complain." },
+      why: "If the outgoing auditor does not reply, the prospective auditor tries again, for example by recorded letter, stating that it will accept unless it hears within a set time. It may then accept, weighing the silence with its other acceptance checks.",
+      rev: ['fact']
     },
     {
       id: "b1c-15", o: "b1c", type: "mc", marks: 2, diff: 2,
@@ -1080,11 +1080,11 @@
           id: "mtq-b1-01-3", type: "mc", marks: 2, diff: 2,
           stem: "What is the effect of the managing director's refusal to let the auditors see the board minutes?",
           options: [
-        "A precondition is missing, so do not accept",
-        "None, as board minutes are not audit evidence",
-        "The firm can accept and rely on written representations instead",
-        "The firm can accept and mention the matter in the engagement letter"
-      ],
+            "A precondition is missing, so do not accept",
+            "None, as board minutes are not audit evidence",
+            "The firm can accept and rely on written representations instead",
+            "The firm can accept and mention the matter in the engagement letter"
+          ],
           answer: 0,
           wrong: { 1: "Board minutes are a key source of evidence on significant decisions and events.", 2: "Representations cannot replace access to records the auditor needs.", 3: "Recording the restriction does not make the audit possible." },
           why: "Management must give the auditor access to all relevant information. Restricting access to board minutes breaks that precondition, so the firm should not accept unless it is put right.",
