@@ -66,6 +66,7 @@
         { h: "Non-monetary at fair value", t: "An item measured at fair value, such as investment property under the fair value model, is translated at the rate on the date the **fair value was measured**." },
         { h: "Inventory", t: "Compare cost at the historical rate with **net realisable value at the closing rate**, and carry the lower." },
         { h: "Exchange differences", t: "Differences on **settling** a monetary item, or on retranslating one at the year end, go to **profit or loss**, even before any cash moves." },
+        { h: "Which IFRS 18 category", t: "An exchange difference goes in the same category of the statement of profit or loss as the item behind it: a trade payable's in **operating**, a loan's in **financing**." },
         { h: "Which way?", t: "For a $ entity, a dinar payable falls in $ when the dinar weakens (a gain) and rises when it strengthens (a loss); a receivable moves the other way." }
       ],
       visual: {

@@ -62,7 +62,7 @@
         { h: "Best estimate", t: "What the entity would rationally pay to settle the obligation, or transfer it, at the reporting date." },
         { h: "One obligation", t: "For a single obligation such as a court case, the **most likely outcome** is usually the best estimate." },
         { h: "Many items", t: "For a large population, such as warranties, use the **expected value**: each outcome times its probability. With a range of equally likely amounts, use the **midpoint**." },
-        { h: "Discounting", t: "If the time value of money is material, provide the **present value** at a pre-tax rate. Each year the discount **unwinds**: a finance cost that increases the provision." },
+        { h: "Discounting", t: "If the time value of money is material, provide the **present value** at a pre-tax rate. Each year the discount **unwinds**: a finance cost (financing category) that increases the provision." },
         { h: "Recording", t: "Normally Dr expense, Cr provision. A provision is used **only** for the spending it was made for and reviewed at each reporting date." },
         { h: "Reimbursements", t: "An amount expected from an insurer is a **separate asset**, only when **virtually certain**, and never more than the provision. Profit or loss may show the net expense." },
         { h: "What to ignore", t: "Gains on the expected disposal of assets are not deducted. Future events, such as new technology, count only if there is objective evidence they will happen." }
@@ -216,7 +216,7 @@
       points: [
         { h: "Environmental damage", t: "Provide for cleaning up damage already done only if there is a **legal** obligation (a law in force or virtually certain) or a **constructive** one (a published policy the entity keeps)." },
         { h: "Decommissioning", t: "When installing an asset creates a duty to remove it, the obligation arises **at once**. Provide the **present value** of the cost." },
-        { h: "Dr asset, not expense", t: "The decommissioning provision is **added to the cost of the asset** and depreciated with it. The discount unwinds as a **finance cost**." },
+        { h: "Dr asset, not expense", t: "The decommissioning provision is **added to the cost of the asset** and depreciated with it. The discount unwinds as a **finance cost** in the financing category." },
         { h: "Damage as you go", t: "Damage caused later by production (such as extra land disturbed) is provided as it arises and charged to profit or loss." },
         { h: "Restructuring", t: "A sale or closure of a line of business, closing a location, or a basic change in management structure." },
         { h: "When to provide", t: "Only with a **detailed formal plan** and a **valid expectation** in those affected: implementation has begun or the main features have been **announced**. A board decision alone is not enough." },
@@ -1086,7 +1086,7 @@
       options: ["As part of depreciation", "As a finance cost", "In other comprehensive income", "As an addition to the asset's cost each year"],
       answer: 1,
       wrong: { 0: "Depreciation spreads the asset's cost; the unwinding is a separate charge.", 2: "The unwinding goes through profit or loss, not other comprehensive income.", 3: "Only the initial present value (and later changes in estimate) adjust the asset; the unwinding is expensed." },
-      why: "As the settlement date gets closer the provision grows; IAS 37 treats that increase as a borrowing cost, so it is a finance cost.",
+      why: "As the settlement date gets closer the provision grows; IAS 37 treats that increase as a borrowing cost, so it is a finance cost, in the financing category under IFRS 18.",
       rev: []
     },
     {
