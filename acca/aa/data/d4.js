@@ -666,7 +666,7 @@
     },
     {
       id: "d4b-04", o: "d4b", type: "mc", marks: 2, diff: 2,
-      stem: "During Moravex Co's count, the auditor sees a lorry being loaded with goods from an area already counted. What is the main risk?",
+      stem: "Moravex Co counts its inventory on the last day of its year. During the count, the auditor sees a lorry being loaded with goods from an area already counted, for a customer order that will be invoiced as this year's sale. What is the main risk?",
       options: [
         "Inventory may be overstated, as dispatched goods were counted",
         "Inventory may be understated, as goods were counted twice",
@@ -1127,7 +1127,7 @@
     },
     {
       id: "d4d-10", o: "d4d", type: "mc", marks: 2, diff: 2,
-      stem: "A goods received note at Velquora Co dated 29 December shows materials received; the supplier's invoice was posted on 8 January and no accrual was made. What is the effect at the year end?",
+      stem: "A goods received note at Velquora Co dated 29 December shows materials received, and the materials were included in the year-end inventory count. The supplier's invoice was posted on 8 January and no accrual was made. What is the effect at the year end?",
       options: [
         "Payables and purchases are understated",
         "Payables and purchases are overstated",
@@ -1135,7 +1135,7 @@
         "There is no effect, as the invoice was posted"
       ],
       answer: 0,
-      wrong: { 1: "Leaving a liability out understates it.", 2: "If the materials were counted, inventory is right; the missing item is the liability.", 3: "Posting in January puts it in the wrong period." },
+      wrong: { 1: "Leaving a liability out understates it.", 2: "The materials were counted, so inventory is right; the missing item is the liability.", 3: "Posting in January puts it in the wrong period." },
       why: "The materials were received before the year end, so the liability existed then. Without an accrual, payables and purchases (and so cost of sales) are understated and profit overstated.",
       rev: []
     },
@@ -1214,7 +1214,7 @@
       stem: "How should a bank confirmation letter for Belvarra Co be sent and returned?",
       options: [
         "Sent by the client, returned to the client",
-        "Auditor sends it with consent; bank replies to auditor",
+        "Sent by the auditor with consent, returned to the auditor",
         "Sent by the auditor without telling the client, returned to the auditor",
         "Sent by the client, returned to the auditor"
       ],
@@ -1608,7 +1608,7 @@
       stem: "Under IAS 37, which of the following is needed before a provision is recognised?",
       options: [
         "A possible obligation and a remote outflow",
-        "An obligation, a probable outflow, an estimate",
+        "Present obligation, probable outflow, estimate",
         "A future obligation and a board decision",
         "A legal claim of any size against the entity"
       ],
@@ -2026,12 +2026,12 @@
           rows: [
             "Choosing items from the count sheets and finding them in the yard",
             "Choosing pallets in the yard and finding them on the count sheets",
-            "Picking boxes at random from the racks and tracing them to the sheets",
+            "Checking that goods in a back store, away from the main yard, appear on the sheets",
             "Recounting lines with the highest value on the sheets"
           ],
           cols: ["Existence", "Completeness"],
           answer: [0, 1, 1, 0],
-          why: "Starting from the count sheets and finding the goods tests existence, whatever the lines' value. Starting from the goods, chosen in the yard or on the racks, and finding them on the sheets tests completeness.",
+          why: "Starting from the count sheets and finding the goods tests existence, whatever the lines' value. Starting from the goods, in the yard or in a back store that could be missed, and finding them on the sheets tests completeness.",
           rev: []
         },
         {
@@ -2039,7 +2039,7 @@
           stem: "By how much should the discontinued tiles be written down?",
           options: ["Nil", "$1,500", "$3,000", "$4,500"],
           answer: 1,
-          wrong: { 0: "NRV of $13.50 a box is below cost of $14, so a write-down is needed.", 2: "This ignores the commission and treats NRV as $13 a box.", 3: "This deducts the commission from cost as well as from the price." },
+          wrong: { 0: "NRV of $13.50 a box is below cost of $14, so a write-down is needed.", 2: "This takes NRV as $13 a box, deducting $2 rather than 10% of $15 ($1.50).", 3: "This is the whole commission, 3,000 x $1.50, not the shortfall of NRV below cost." },
           why: "NRV = $15 − 10% x $15 = $13.50 a box, below cost of $14. Write-down = 3,000 x ($14 − $13.50) = $1,500; the tiles are stated at $40,500.",
           rev: []
         },

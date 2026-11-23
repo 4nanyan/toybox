@@ -9,7 +9,7 @@
         { h: "Two layers", t: "Controls in a computer system come in two layers: **general IT controls** over the whole IT environment, and **application controls** over one system's transactions, such as sales or payroll." },
         { h: "General controls", t: "They cover **developing and changing programs** (testing, approval), **access** (passwords, access rights, locked server rooms), **back-up and recovery**, running the computer operations and **segregating IT duties**." },
         { h: "Why general controls matter", t: "Application controls only work if the programs are the ones that were tested and only authorised people can use them. **Weak general controls** can undermine every application control." },
-        { h: "Input controls", t: "Validation checks stop bad data getting in: **format** checks, **range** or limit checks, **existence** checks against master files, **check digits**, and **completeness** checks that every field is filled in." },
+        { h: "Input controls", t: "Validation checks stop bad data getting in: **format** checks, **range** or limit checks, **existence** checks against master files, **check digits**, and **missing data** checks that every required field is filled in." },
         { h: "Batch and sequence checks", t: "**Batch totals** (a total of values) and **hash totals** (a total of a field with no meaning, such as account codes) prove a batch was input in full; **sequence checks** find missing or repeated document numbers." },
         { h: "Processing and output", t: "**Run-to-run** and control totals prove a file was updated completely. Output controls: **exception reports** reviewed and acted on, output checked against input totals, and reports sent only to the right people." },
         { h: "Master file data", t: "Standing data, such as prices, pay rates and supplier bank details, is used again and again. Changes need **authorisation**, and a **report of changes** should be reviewed by someone independent." }
@@ -396,7 +396,7 @@
       answer: 1,
       wrong: { 0: "A range check validates input in one application, so it is an application control.", 2: "A batch total checks the completeness of one batch of input: an application control.", 3: "A check digit validates a field as it is input: an application control." },
       why: "Back-up and recovery protect the data of every application in the IT environment, so they are general IT controls.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3a-02", o: "c3a", type: "mc", marks: 2, diff: 1,
@@ -405,7 +405,7 @@
       answer: 2,
       wrong: { 0: "Disaster recovery protects the whole IT environment: a general control.", 1: "Program change controls are general controls over systems development and maintenance.", 3: "Staff training supports the IT environment generally; it does not check transactions." },
       why: "A format check is a validation check made as data is entered into one application, so it is an input application control.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3a-03", o: "c3a", type: "match", marks: 2, diff: 2,
@@ -414,7 +414,7 @@
       cols: ["General control", "Application control"],
       answer: [0, 1, 0, 1],
       why: "Anti-virus protection and testing new software protect the IT environment as a whole. A sequence check and an exception report work on the transactions of one system, so they are application controls.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3a-04", o: "c3a", type: "mc", marks: 2, diff: 1,
@@ -423,16 +423,16 @@
       answer: 0,
       wrong: { 1: "A hash total adds up a field across a batch; it does not test a single code.", 2: "A range check tests whether a value lies within limits, not whether a code is valid.", 3: "A control total adds up the values in a batch to prove completeness." },
       why: "A check digit is derived from the other digits by a formula; when a code is mistyped the digit no longer fits, and the system rejects it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3a-05", o: "c3a", type: "mc", marks: 2, diff: 2,
       stem: "Before a batch of supplier invoices is input, a clerk adds up the supplier account numbers on them. The system adds up the same field after input, and the two totals are compared. The figure has no meaning in itself. What is this control?",
-      options: ["A sequence check", "A completeness check", "A hash total", "An existence check"],
+      options: ["A sequence check", "A missing data check", "A hash total", "An existence check"],
       answer: 2,
-      wrong: { 0: "A sequence check looks for gaps or repeats in document numbers.", 1: "A completeness check makes sure every required field of a record is filled in.", 3: "An existence check compares a code with the master file to see that it exists." },
+      wrong: { 0: "A sequence check looks for gaps or repeats in document numbers.", 1: "A missing data check makes sure every required field of a record is filled in.", 3: "An existence check compares a code with the master file to see that it exists." },
       why: "A hash total is a total of a field with no meaning, such as account numbers; agreeing it before and after input shows every item was input correctly.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3a-06", o: "c3a", type: "mr", marks: 2, diff: 2,
@@ -447,7 +447,7 @@
       answer: [0, 2],
       wrong: { 1: "A range check validates transaction data as it is input, not standing data.", 3: "Batch totals control the input of transactions, not master file data.", 4: "Back-ups are a general control protecting all data, not a control over changes to standing data." },
       why: "Standing data such as bank details and prices is used for many transactions, so changes must be authorised and a report of changes reviewed by someone independent.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3a-07", o: "c3a", type: "mc", marks: 2, diff: 2,
@@ -456,7 +456,7 @@
       answer: 3,
       wrong: { 0: "Nothing is said about how pay data is entered; the weakness is in how programs are changed.", 1: "Output controls concern the review and distribution of reports, which is not described.", 2: "Processing controls check that a run is complete and accurate, which is not described." },
       why: "Developing and changing programs is an area of general IT controls: changes should be tested and approved by someone independent before they go live.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3a-08", o: "c3a", type: "mc", marks: 2, diff: 2,
@@ -465,7 +465,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: many application controls, such as validation checks, are automated.", 2: "Statement 2 is wrong, as application controls may be automated or manual.", 3: "Statement 1 is right: general controls support every application in the environment." },
       why: "General controls cover the whole IT environment. Application controls may be automated, such as a check digit, or manual, such as a clerk reviewing an exception report.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3a-09", o: "c3a", type: "mc", marks: 2, diff: 2,
@@ -474,21 +474,21 @@
       answer: 2,
       wrong: { 0: "Physical security of the IT environment is a general control.", 1: "Back-up and recovery is a general control.", 3: "Segregating IT duties is a general control." },
       why: "Reviewing an exception report of credit notes checks the transactions of the sales system, so it is an application control, not a general control.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3a-10", o: "c3a", type: "match", marks: 2, diff: 2,
       stem: "Are the following statements about IT controls true or false?",
       rows: [
         "If general controls are weak, the auditor may be unable to rely on application controls",
-        "A completeness check ensures every required field of a record has been filled in",
+        "A check that rejects any record with a required field left blank is an input control",
         "A range check proves that an input figure is correct",
         "Back-up and recovery procedures are application controls"
       ],
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
-      why: "Application controls depend on sound general controls. A completeness check looks for empty fields. A range check only proves a figure is within limits, and back-ups are general controls.",
-      rev: []
+      why: "Application controls depend on sound general controls. A check for blank fields validates data as it is input. A range check only proves a figure is within limits, and back-ups are general controls.",
+      rev: ["solve", "fact"]
     },
     {
       id: "c3a-11", o: "c3a", type: "mc", marks: 2, diff: 1,
@@ -497,7 +497,7 @@
       answer: 1,
       wrong: { 0: "An existence check compares a code with a master file; it does not test quantities.", 2: "A check digit validates a code, not a quantity.", 3: "A sequence check looks for gaps in document numbers." },
       why: "A range or limit check rejects a value outside set limits, here any quantity above 500 units.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3a-12", o: "c3a", type: "mc", marks: 2, diff: 1,
@@ -506,7 +506,7 @@
       answer: 3,
       wrong: { 0: "A format check tests the type of characters entered, not whether the code is on file.", 1: "A hash total is a batch total of a meaningless field.", 2: "A range check tests whether a value lies between limits." },
       why: "An existence check compares the code entered with the master file and rejects any code that does not exist on it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3a-13", o: "c3a", type: "mc", marks: 2, diff: 2,
@@ -515,7 +515,7 @@
       answer: 2,
       wrong: { 0: "Input controls work as data is entered, before processing.", 1: "Access controls restrict who can use the system.", 3: "The check works on one application's update run, so it is an application control." },
       why: "Run-to-run control totals show that a file was updated completely and accurately during processing, so they are processing controls.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3a-14", o: "c3a", type: "mr", marks: 2, diff: 2,
@@ -530,7 +530,7 @@
       answer: [0, 2],
       wrong: { 1: "Batch totals prove input is complete; they do not stop unauthorised users.", 3: "A range check catches unusual hours but not who made the entry.", 4: "Back-ups help recovery after loss, not prevention of unauthorised changes." },
       why: "Access controls, unique passwords and rights limited to what each job needs, stop people without authority from changing data.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3a-15", o: "c3a", type: "mc", marks: 2, diff: 3,
@@ -544,7 +544,7 @@
       answer: 1,
       wrong: { 0: "Testing new programs is a general control over systems development.", 2: "A check digit is an input validation check.", 3: "Fire detection protects the IT environment: a general control." },
       why: "Output controls check that output is complete and reasonable before it is used, for example by agreeing report totals with input totals, and limit who receives it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3b-01", o: "c3b", type: "mc", marks: 2, diff: 1,
@@ -558,7 +558,7 @@
       answer: 2,
       wrong: { 0: "Testing balances for misstatement is the job of substantive procedures.", 1: "Design and implementation are assessed in obtaining an understanding, for example by a walkthrough.", 3: "Whether a system is computerised is part of understanding it, not what a test of controls evaluates." },
       why: "Under ISA 330, tests of controls evaluate the operating effectiveness of controls in preventing, or detecting and correcting, material misstatements at the assertion level.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3b-02", o: "c3b", type: "mc", marks: 2, diff: 1,
@@ -572,7 +572,7 @@
       answer: 3,
       wrong: { 0: "A confirmation gives evidence about the balance itself: a substantive procedure.", 1: "Recalculating a figure tests its accuracy: a substantive procedure.", 2: "Vouching additions to invoices tests the existence and cost of assets: a substantive procedure." },
       why: "Looking for the signature that shows an order was authorised gives evidence that the authorisation control operated, so it is a test of controls.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3b-03", o: "c3b", type: "match", marks: 2, diff: 2,
@@ -586,7 +586,7 @@
       cols: ["Test of controls", "Substantive procedure"],
       answer: [0, 1, 0, 1],
       why: "Observing post opening and inspecting for a review signature give evidence that controls operated. Agreeing a balance to a confirmation and recalculating an accrual test the figures themselves.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3b-04", o: "c3b", type: "mc", marks: 2, diff: 1,
@@ -595,7 +595,7 @@
       answer: 3,
       wrong: { 0: "A control activity is the check itself, such as a credit check; this sentence states the aim.", 1: "A test of controls is done by the auditor to see whether a control worked.", 2: "A substantive procedure tests a figure in the financial statements." },
       why: "A control objective states what the system must achieve to stop a misstatement; a credit check would be the control activity that meets it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3b-05", o: "c3b", type: "mc", marks: 2, diff: 3,
@@ -604,7 +604,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: a three-way match is precise enough to catch a misstated invoice, so it is a direct control.", 2: "Statement 2 is wrong, so both cannot be right.", 3: "Statement 1 correctly describes indirect controls." },
       why: "Direct controls address a risk at the assertion level, as a three-way match does. Indirect controls, such as the control environment and monitoring, support them.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3b-06", o: "c3b", type: "mc", marks: 2, diff: 2,
@@ -618,7 +618,7 @@
       answer: 3,
       wrong: { 0: "Matching dispatch notes to invoices catches unbilled sales: a direct control.", 1: "Authorising each credit note prevents invalid credits: a direct control.", 2: "A check digit stops a wrong account code: a direct control." },
       why: "A code of conduct is part of the control environment. It supports other controls but cannot by itself prevent or catch a specific misstatement, so it is indirect.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3b-07", o: "c3b", type: "mr", marks: 2, diff: 2,
@@ -633,7 +633,7 @@
       answer: [1, 3],
       wrong: { 0: "Oral answers from staff are among the least reliable evidence.", 2: "Enquiry is used, but it must be supported by other procedures.", 4: "Staff saying a control works does not show that it did." },
       why: "ISA 330 says enquiry alone is not sufficient to test operating effectiveness; it is combined with inspection, observation or reperformance.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3b-08", o: "c3b", type: "num", marks: 2, diff: 1,
@@ -641,7 +641,7 @@
       answer: { value: 2.5, dp: 1, unit: "%" },
       steps: ["Deviation rate = deviations ÷ sample size x 100.", "2 ÷ 80 x 100 = 2.5%."],
       why: "The deviation rate is the share of items tested in which the control was not carried out; it is compared with the rate the auditor can tolerate.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3b-09", o: "c3b", type: "mc", marks: 2, diff: 2,
@@ -655,7 +655,7 @@
       answer: 1,
       wrong: { 0: "A 10% deviation rate is far above the 3% tolerable rate, so reliance is not justified.", 2: "A deviation is a failure of a control, not a misstatement to be adjusted.", 3: "Retesting the same items cannot change the result; a wider or different response is needed." },
       why: "Six in 60 is 10%, above the tolerable rate, so the control did not operate effectively. The auditor cannot rely on it, increases substantive procedures and reports the deficiency.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3b-10", o: "c3b", type: "mc", marks: 2, diff: 1,
@@ -664,7 +664,7 @@
       answer: 3,
       wrong: { 0: "A dual-purpose test gives evidence on a control and a figure from the same items.", 1: "Analytical procedures compare figures and relationships, not documents in a system.", 2: "A few transactions cannot show that controls worked throughout the year." },
       why: "A walkthrough confirms the auditor's understanding of a system and that its controls have been implemented; it does not test operating effectiveness over the period.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3b-11", o: "c3b", type: "mc", marks: 2, diff: 2,
@@ -678,7 +678,7 @@
       answer: 2,
       wrong: { 0: "The auditor decides its own approach; the directors cannot require tests of controls.", 1: "The auditor tests only the controls it intends to rely on or must test.", 3: "The requirement applies to every audit under ISA 330, listed or not." },
       why: "ISA 330 requires tests of controls when the risk assessment assumes controls operate effectively, or when substantive procedures alone cannot provide sufficient appropriate evidence.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3b-12", o: "c3b", type: "mc", marks: 2, diff: 3,
@@ -692,7 +692,7 @@
       answer: 1,
       wrong: { 0: "Evidence about eight months does not cover the remaining four months of the period of reliance.", 2: "A representation alone is not enough evidence that controls kept working.", 3: "There is no reason to drop reliance; the auditor needs evidence for the rest of the period." },
       why: "When controls are tested at an interim date, the auditor obtains evidence about significant changes in the remaining period and decides what further evidence about those months is needed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3b-13", o: "c3b", type: "match", marks: 2, diff: 1,
@@ -701,7 +701,7 @@
       cols: ["Observation", "Inspection", "Reperformance"],
       answer: [0, 1, 2],
       why: "Watching a control being done is observation; examining documents for evidence of it is inspection; doing the control again independently is reperformance.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3b-14", o: "c3b", type: "mc", marks: 2, diff: 2,
@@ -715,7 +715,7 @@
       answer: 2,
       wrong: { 0: "Reperformance is generated by the auditor itself and is highly reliable.", 1: "Documentary evidence from the whole year is more reliable than a spoken answer.", 3: "Test data shows directly how the system's controls respond." },
       why: "Enquiry of the person who performs a control is oral evidence from inside the client and may be biased or mistaken, so on its own it is the least reliable.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3b-15", o: "c3b", type: "mc", marks: 2, diff: 2,
@@ -729,7 +729,7 @@
       answer: 1,
       wrong: { 0: "Substantive procedures are always needed for each material class of transactions, balance and disclosure.", 2: "An audit of financial statements does not report on the effectiveness of controls.", 3: "Effective controls lower control risk, so substantive samples can be smaller, not larger." },
       why: "Effective controls lower the risk of material misstatement, so less substantive evidence is needed; but ISA 330 still requires substantive procedures for each material area.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3c-01", o: "c3c", type: "mc", marks: 2, diff: 1,
@@ -743,7 +743,7 @@
       answer: 3,
       wrong: { 0: "Credit checks address the risk of selling to customers who will not pay.", 1: "Customers rarely complain about not being billed, so statements do not reveal unbilled dispatches.", 2: "A price list ensures invoices use the right prices, not that every dispatch is invoiced." },
       why: "Starting from a complete, numbered set of dispatch notes and matching each to an invoice shows that every dispatch has been billed: a completeness control.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3c-02", o: "c3c", type: "mc", marks: 2, diff: 1,
@@ -757,7 +757,7 @@
       answer: 0,
       wrong: { 1: "Numbering invoices helps completeness of recording, not the quality of customers.", 2: "The reconciliation checks the accuracy of the ledger, not whether customers can pay.", 3: "Matching dispatches with orders shows goods were ordered, not that the customer is creditworthy." },
       why: "Credit checks and limits, set by someone independent of sales and checked before acceptance, stop orders from customers who are a poor credit risk.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3c-03", o: "c3c", type: "mr", marks: 2, diff: 2,
@@ -772,7 +772,7 @@
       answer: [1, 3],
       wrong: { 0: "Confirmations test the existence of receivables: a substantive procedure.", 2: "Recalculating the allowance tests valuation: a substantive procedure.", 4: "After-date cash testing is a substantive procedure on existence and valuation." },
       why: "Test data shows whether the automated block works, and inspecting released orders for approval shows that overrides were authorised: both give evidence that the control operated.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3c-04", o: "c3c", type: "match", marks: 2, diff: 2,
@@ -781,7 +781,7 @@
       cols: ["Price file changes authorised and reviewed", "Credit notes authorised by a manager", "Customer statements sent each month", "Dispatch notes matched to invoices"],
       answer: [3, 0, 1, 2],
       why: "Matching dispatches to invoices finds unbilled goods; controlled price files keep prices right; authorised credit notes stop false credits; customers who receive statements query wrong balances.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3c-05", o: "c3c", type: "num", marks: 2, diff: 1,
@@ -789,7 +789,7 @@
       answer: { value: 4, dp: 0, unit: "invoices" },
       steps: ["Numbers in the range = 7240 − 7001 + 1 = 240.", "Missing = 240 − 236 = 4."],
       why: "A sequence check counts the numbers in the range, including both ends, and compares them with the documents found; gaps should be explained, for example as cancelled invoices.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3c-06", o: "c3c", type: "mc", marks: 2, diff: 2,
@@ -803,7 +803,7 @@
       answer: 2,
       wrong: { 0: "Recording a reason does not stop clerks overriding the control to win sales.", 1: "Removing limits increases the risk of irrecoverable debts.", 3: "Circularisation is an audit procedure, not a control the company can introduce." },
       why: "Changing limits should be segregated from selling: the credit controller alone changes them, and a report of changes is reviewed, so limits cannot be raised to push through risky sales.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3c-07", o: "c3c", type: "mc", marks: 2, diff: 2,
@@ -812,7 +812,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: the reconciliation finds differences between the ledger and the control account.", 1: "Statement 1 is also correct: customers query balances that look wrong.", 3: "Both statements describe valid sales controls." },
       why: "Customers who receive statements query wrong balances, and reconciling the ledger to the control account finds posting errors; both are controls over recording receivables.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3c-08", o: "c3c", type: "mc", marks: 2, diff: 1,
@@ -826,7 +826,7 @@
       answer: 2,
       wrong: { 0: "Selling only to good credit risks is a sales objective.", 1: "Recording sales in the right period (cut-off) is a sales objective.", 3: "Controlling credit notes is part of the sales system." },
       why: "Matching supplier invoices with goods received notes belongs to the purchases system, not to sales.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3c-09", o: "c3c", type: "mc", marks: 2, diff: 2,
@@ -840,7 +840,7 @@
       answer: 3,
       wrong: { 0: "Recalculating invoice totals tests accuracy of the figures: substantive.", 1: "After-date cash testing is a substantive procedure on receivables.", 2: "Comparing revenue with last year is a substantive analytical procedure." },
       why: "Inspecting the change reports for signs of review gives evidence that the control over price changes operated during the year.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3c-10", o: "c3c", type: "mr", marks: 2, diff: 2,
@@ -855,7 +855,7 @@
       answer: [0, 2],
       wrong: { 1: "A change report controls standing data, not whether orders are met.", 3: "Credit checks decide whether to accept an order, not whether it is fulfilled.", 4: "An aged receivables report helps collect debts after invoicing." },
       why: "Numbered orders show none are lost, and matching orders to dispatches with follow-up of outstanding ones shows each accepted order is met.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3c-11", o: "c3c", type: "mc", marks: 2, diff: 2,
@@ -869,7 +869,7 @@
       answer: 1,
       wrong: { 0: "Valuation of receivables is addressed by credit control and aged debt review.", 2: "Cut-off is addressed by dating dispatch notes and invoices.", 3: "Banking receipts belongs to the cash system." },
       why: "Releasing goods only against an approved dispatch note for an accepted order stops goods leaving without authority.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3c-12", o: "c3c", type: "match", marks: 2, diff: 2,
@@ -883,7 +883,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Segregation and aged debt review are sound controls. Small credit notes can still hide theft, so all need authorisation. A test of controls gives evidence about the control, not direct evidence of a balance.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3c-13", o: "c3c", type: "mc", marks: 2, diff: 2,
@@ -897,7 +897,7 @@
       answer: 3,
       wrong: { 0: "The weakness is in invoicing, not in credit control.", 1: "Purchases are a different system.", 2: "Payroll is a different system." },
       why: "Without numbered dispatch notes, missing invoices cannot be found, and unchecked manual invoices may contain errors, so revenue and receivables may be understated or misstated.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3c-14", o: "c3c", type: "mc", marks: 2, diff: 3,
@@ -911,7 +911,7 @@
       answer: 2,
       wrong: { 0: "Starting from invoices cannot find dispatches that were never invoiced.", 1: "Balances do not show dispatches that were never recorded.", 3: "Cash receipts relate to collection, not to invoicing." },
       why: "Completeness is tested in the direction from the source of the transaction: picking dispatch notes and tracing each to an invoice shows whether any dispatch was missed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3c-15", o: "c3c", type: "mc", marks: 2, diff: 2,
@@ -925,7 +925,7 @@
       answer: 0,
       wrong: { 1: "Agreeing revenue to orders is a substantive test of occurrence.", 2: "Comparing margins is a substantive analytical procedure.", 3: "Confirmations test receivables balances substantively." },
       why: "Inspecting for evidence that dispatch notes are dated and that the client checked the last dispatches against invoices tests the cut-off control itself.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3d-01", o: "c3d", type: "mc", marks: 2, diff: 1,
@@ -939,7 +939,7 @@
       answer: 1,
       wrong: { 0: "Paying promptly depends on payment scheduling, not matching.", 2: "The approved list is checked when the order is placed.", 3: "Accruals come from unmatched GRNs at the year end, not from matching each invoice." },
       why: "The three-way match shows that an invoice is for goods the business ordered, that arrived, at the agreed price and quantity, so only valid liabilities are recorded and paid.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3d-02", o: "c3d", type: "mc", marks: 2, diff: 1,
@@ -953,7 +953,7 @@
       answer: 2,
       wrong: { 0: "Statement reconciliations check the payables ledger after purchases are made.", 1: "Numbered GRNs help record all goods received, not decide whether to buy.", 3: "Stamping invoices stops paying twice, not unnecessary buying." },
       why: "Authorisation of orders by a manager with authority, within limits, means goods are bought only when there is a genuine business need.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3d-03", o: "c3d", type: "mr", marks: 2, diff: 2,
@@ -968,7 +968,7 @@
       answer: [0, 2],
       wrong: { 1: "When the auditor reconciles supplier statements itself, it is a substantive procedure on payables.", 3: "After-date payment testing is a substantive procedure for completeness.", 4: "Recalculating an accrual tests a figure: substantive." },
       why: "Inspecting GRNs for evidence of matching and reviewing the client's handling of sequence gaps give evidence that the controls over recording receipts operated.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3d-04", o: "c3d", type: "match", marks: 2, diff: 2,
@@ -977,7 +977,7 @@
       cols: ["Approved supplier list", "Unmatched GRNs reviewed and accrued", "Invoices marked 'paid' when paid", "Independent set-up of new suppliers"],
       answer: [2, 1, 3, 0],
       why: "Marking invoices paid stops duplicates; reviewing unmatched GRNs captures unrecorded liabilities; independent supplier set-up stops fictitious suppliers; an approved list keeps buying to vetted suppliers.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3d-05", o: "c3d", type: "mc", marks: 2, diff: 2,
@@ -991,7 +991,7 @@
       answer: 1,
       wrong: { 0: "Three quotes for every small order is costly and does not stop fictitious suppliers.", 2: "Paying in cash on delivery adds risk and does not control who suppliers are.", 3: "The director placing every order is impractical and removes segregation." },
       why: "An approved supplier list, maintained by someone independent of buying, keeps buying to vetted suppliers and stops buyers setting up fictitious ones.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3d-06", o: "c3d", type: "mc", marks: 2, diff: 2,
@@ -1000,7 +1000,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also right: reconciling to supplier statements reveals invoices not yet recorded.", 1: "Statement 1 is also right: independent set-up prevents fictitious suppliers.", 3: "Both are sound purchases controls." },
       why: "Independent supplier set-up guards against fictitious suppliers, and reconciling supplier statements to the ledger reveals unrecorded invoices, supporting completeness.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3d-07", o: "c3d", type: "mc", marks: 2, diff: 2,
@@ -1014,7 +1014,7 @@
       answer: 3,
       wrong: { 0: "Inspecting for authorisation gives evidence the control operated.", 1: "Inspecting for evidence of matching tests the three-way match.", 2: "Test data tests whether the system rejects unmatched invoices." },
       why: "Agreeing balances to supplier statements tests the figure for payables, so it is a substantive procedure, not a test of controls.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3d-08", o: "c3d", type: "mc", marks: 2, diff: 2,
@@ -1028,7 +1028,7 @@
       answer: 0,
       wrong: { 1: "Order authorisation controls whether to buy, not whether liabilities are recorded.", 2: "Payment authorisation controls cash out, not completeness of liabilities.", 3: "An approved list controls who is used, not recording." },
       why: "Goods received but not yet invoiced are a liability; reviewing unmatched GRNs at the period end and accruing them makes payables complete.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3d-09", o: "c3d", type: "mr", marks: 2, diff: 2,
@@ -1043,7 +1043,7 @@
       answer: [2, 3],
       wrong: { 0: "Credit checks belong to the sales system.", 1: "Back-ups are a general IT control, not a payment control.", 4: "A range check on sales is an application control in the sales system." },
       why: "A second authoriser reviews payments against approved invoices before release, and marking invoices 'paid' stops the same invoice being paid again.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3d-10", o: "c3d", type: "mc", marks: 2, diff: 1,
@@ -1057,7 +1057,7 @@
       answer: 1,
       wrong: { 0: "The reconciliation checks ledger accuracy, not the goods.", 2: "Numbering orders helps track them, not check what arrives.", 3: "Payment approval happens later and does not check the goods." },
       why: "Checking goods on arrival and recording what came in, and its condition, on a GRN means faulty or short deliveries are found before the invoice is paid.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3d-11", o: "c3d", type: "match", marks: 2, diff: 2,
@@ -1071,7 +1071,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "Only a GRN shows goods arrived. Unmatched GRNs point to liabilities not yet recorded, and segregation reduces fraud. Paid invoices are already recorded, so they cannot show what is missing.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3d-12", o: "c3d", type: "mc", marks: 2, diff: 2,
@@ -1085,7 +1085,7 @@
       answer: 2,
       wrong: { 0: "Customer credit belongs to the sales system.", 1: "Inventory valuation is not affected by these duties.", 3: "Revenue cut-off is a sales matter." },
       why: "One person can create a supplier, post a false invoice and include it in a payment the director signs blindly, so cash could be paid to a fictitious supplier.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3d-13", o: "c3d", type: "mc", marks: 2, diff: 2,
@@ -1099,7 +1099,7 @@
       answer: 0,
       wrong: { 1: "The auditor reconciling the year-end figure itself is a substantive procedure.", 2: "Agreeing to supplier statements is a substantive procedure.", 3: "Comparing purchases with last year is a substantive analytical procedure." },
       why: "Inspecting the client's reconciliations from across the year for evidence of preparation and review shows whether the control operated throughout the period.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3d-14", o: "c3d", type: "mc", marks: 2, diff: 3,
@@ -1113,7 +1113,7 @@
       answer: 1,
       wrong: { 0: "The count must be compared with the sample size: 4 in 50 is 8%.", 2: "4% wrongly treats the four deviations as a percentage without dividing by the sample of 50.", 3: "The auditor does not require transactions to be cancelled; it changes its audit approach." },
       why: "4 ÷ 50 = 8%, above the tolerable 5%, so the control did not operate effectively; the auditor increases substantive work on purchases and reports the deficiency.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3d-15", o: "c3d", type: "mc", marks: 2, diff: 2,
@@ -1122,7 +1122,7 @@
       answer: 1,
       wrong: { 0: "Existence is about recorded liabilities that are not real; here real liabilities are missing.", 2: "Rights and obligations concern whether the entity owes the amounts recorded.", 3: "Occurrence is an assertion about transactions, not the risk of omission here." },
       why: "Goods received create a liability whether or not the invoice has arrived; leaving it out understates payables, a risk to completeness.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3e-01", o: "c3e", type: "mc", marks: 2, diff: 1,
@@ -1136,7 +1136,7 @@
       answer: 1,
       wrong: { 0: "Overtime approval controls hours worked, not whether employees exist.", 2: "A range check catches unusual hours, not made-up employees.", 3: "The tax reconciliation controls deductions, not the existence of employees." },
       why: "If only HR, independent of payroll, can authorise joiners, payroll staff cannot add made-up employees and collect their pay.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3e-02", o: "c3e", type: "mc", marks: 2, diff: 1,
@@ -1150,7 +1150,7 @@
       answer: 3,
       wrong: { 0: "Recalculating pay tests the accuracy of the figures: substantive.", 1: "A proof in total is a substantive analytical procedure.", 2: "Agreeing the liability to payment is a substantive procedure." },
       why: "Looking for the HR manager's authorisation on joiner forms gives evidence that the control over adding employees operated.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3e-03", o: "c3e", type: "mr", marks: 2, diff: 2,
@@ -1165,7 +1165,7 @@
       answer: [0, 2],
       wrong: { 1: "Sending payslips home does not check hours.", 3: "Authorised rates control the rate, not the hours worked.", 4: "The licence has no effect on overtime claims." },
       why: "Prior authorisation by a supervisor and review of unusually high overtime on an exception report stop or catch claims for hours not worked.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3e-04", o: "c3e", type: "match", marks: 2, diff: 2,
@@ -1174,7 +1174,7 @@
       cols: ["Supervised clocking in", "Leavers removed promptly on HR notice", "Authorised rate changes with a change report reviewed", "Monthly reconciliation of tax deducted with tax paid"],
       answer: [1, 2, 3, 0],
       why: "Prompt removal of leavers on HR notice stops ghost pay; controlled rate changes stop unauthorised rates; reconciling deductions to payments shows tax is paid; supervision stops staff clocking in for others.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3e-05", o: "c3e", type: "mc", marks: 2, diff: 2,
@@ -1188,7 +1188,7 @@
       answer: 0,
       wrong: { 1: "A note of calls does not make removal prompt or independently authorised.", 2: "Paying leavers wastes cash and invites fraud.", 3: "Department heads processing leavers removes segregation from payroll." },
       why: "A formal, HR-authorised leaver form, actioned promptly, means leavers stop being paid on time and cannot be kept on as ghost employees.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3e-06", o: "c3e", type: "mc", marks: 2, diff: 2,
@@ -1197,7 +1197,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: observing clocking in tests a control.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is right: a comparison with last month is a useful review control." },
       why: "Observing clocking in gives evidence that the timekeeping control operates, so it is a test of controls. Comparing payrolls month to month is a sound management review.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3e-07", o: "c3e", type: "mc", marks: 2, diff: 1,
@@ -1211,7 +1211,7 @@
       answer: 3,
       wrong: { 0: "Paying only for work done is a payroll objective.", 1: "Correct deductions, paid on time, are a payroll objective.", 2: "Authorised rates are a payroll objective." },
       why: "Pay policy is a business decision. The control objectives concern paying genuine employees, at authorised rates, for work done, with correct deductions.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3e-08", o: "c3e", type: "mc", marks: 2, diff: 2,
@@ -1225,7 +1225,7 @@
       answer: 1,
       wrong: { 0: "Recalculating net pay is substantive.", 2: "Comparing average pay is a substantive analytical procedure.", 3: "Agreeing the total to the bank is substantive evidence of payment." },
       why: "Inspecting the change report for review and agreeing changes to authorised forms gives evidence that rate changes were controlled.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3e-09", o: "c3e", type: "mc", marks: 2, diff: 2,
@@ -1239,7 +1239,7 @@
       answer: 2,
       wrong: { 0: "Making up packets early leaves cash at risk for longer.", 1: "Unclaimed packets should be returned and recorded, not left with one person.", 3: "A flat amount ignores hours worked and does not stop theft." },
       why: "Two people distributing cash, with proof of identity and a signature, makes it hard for anyone to collect pay for a person who is not there.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3e-10", o: "c3e", type: "mr", marks: 2, diff: 2,
@@ -1254,7 +1254,7 @@
       answer: [0, 2],
       wrong: { 1: "Recalculation tests the figures: substantive.", 3: "Agreeing the liability to later payment is substantive.", 4: "Comparison with budget is a substantive analytical procedure when the auditor does it." },
       why: "A signature on the payroll and evidence of a second person releasing the payment show that authorisation controls operated.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3e-11", o: "c3e", type: "match", marks: 2, diff: 2,
@@ -1268,7 +1268,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "Segregating HR from payroll and exception reports are sound controls. Observation covers only the day observed, and fictitious employees can be paid by transfer as easily as in cash.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3e-12", o: "c3e", type: "mc", marks: 2, diff: 1,
@@ -1282,7 +1282,7 @@
       answer: 0,
       wrong: { 1: "Supervising clocking in has no effect on paying over deductions.", 2: "Rates are controlled by HR authorisation.", 3: "Coding of payroll costs is a recording control." },
       why: "Supervision stops one worker recording hours for another, so pay is based only on hours worked.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3e-13", o: "c3e", type: "mc", marks: 2, diff: 2,
@@ -1296,7 +1296,7 @@
       answer: 2,
       wrong: { 0: "Real employees are controlled by HR authorisation of joiners.", 1: "Overtime is controlled by supervisor approval.", 3: "Rates are controlled by authorised changes." },
       why: "Reconciling deductions to payments shows that tax deducted has been paid over or is recorded as owing, so the liability is complete and penalties are avoided.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3e-14", o: "c3e", type: "mc", marks: 2, diff: 2,
@@ -1310,7 +1310,7 @@
       answer: 3,
       wrong: { 0: "Checking his own work gives no independent review.", 1: "Changing provider every year is costly and does not give review.", 2: "Running payroll less often breaks employment terms and adds no control." },
       why: "An independent review before payment, supported by an exception report and comparison with the prior month, would catch errors or fraud by the person who prepares the payroll.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3e-15", o: "c3e", type: "mc", marks: 2, diff: 3,
@@ -1324,7 +1324,7 @@
       answer: 2,
       wrong: { 0: "Agreeing pay to contracts tests the accuracy of the expense.", 1: "Recalculating deductions tests the figures.", 3: "Agreeing net pay to the bank tests the amount paid." },
       why: "A supervisor's approval on a timesheet is evidence that a control operated, so inspecting for it is a test of controls; the other procedures test amounts.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3f-01", o: "c3f", type: "mc", marks: 2, diff: 1,
@@ -1338,7 +1338,7 @@
       answer: 2,
       wrong: { 0: "A slow-moving review addresses valuation.", 1: "Reviewing standard costs addresses valuation.", 3: "Recording the last GRN supports cut-off." },
       why: "Physical security, locked stores and restricted access, safeguards inventory against theft.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3f-02", o: "c3f", type: "mc", marks: 2, diff: 1,
@@ -1352,7 +1352,7 @@
       answer: 0,
       wrong: { 1: "Test counting is a substantive procedure on quantities.", 2: "Comparing inventory days is a substantive analytical procedure.", 3: "Agreeing cost to invoices tests valuation substantively." },
       why: "Observing the key card system and visitor sign-in gives evidence that access controls are in operation.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3f-03", o: "c3f", type: "mr", marks: 2, diff: 2,
@@ -1367,7 +1367,7 @@
       answer: [0, 2],
       wrong: { 1: "Counters should be independent of custody, or losses can be hidden.", 3: "Giving counters the record quantities undermines the count.", 4: "Valuable lines should be counted more often, not less." },
       why: "Full coverage on a rota, and independent investigation and authorisation of differences, make the perpetual records accurate enough to rely on.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3f-04", o: "c3f", type: "match", marks: 2, diff: 2,
@@ -1376,7 +1376,7 @@
       cols: ["Counts by staff independent of stores", "Counted items tagged or marked", "Damaged items noted on count sheets for review", "Last GRN number recorded and later goods kept apart"],
       answer: [2, 3, 0, 1],
       why: "Noting damaged items lets them be written down; recording the last GRN keeps cut-off; independent counters stop hidden losses; marking counted items prevents double counting.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3f-05", o: "c3f", type: "mc", marks: 2, diff: 2,
@@ -1385,7 +1385,7 @@
       answer: 3,
       wrong: { 0: "Existence is supported by counts and physical security.", 1: "Completeness is supported by cut-off and recording controls.", 2: "Rights and obligations concern ownership of the goods." },
       why: "Slow-moving items may be worth less than cost; reviewing them and authorising write-downs keeps inventory at the lower of cost and net realisable value.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3f-06", o: "c3f", type: "mc", marks: 2, diff: 2,
@@ -1394,7 +1394,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: movements during a count must be stopped or controlled.", 2: "Statement 2 is wrong, so both cannot be right.", 3: "Statement 1 is right: independent counters cannot hide losses." },
       why: "Counters independent of custody give an honest count, and movements during the count must be stopped or kept apart, or items may be missed or counted twice.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3f-07", o: "c3f", type: "mc", marks: 2, diff: 2,
@@ -1408,7 +1408,7 @@
       answer: 3,
       wrong: { 0: "Numbered, returned sheets show no count is lost.", 1: "Marking areas stops double counting or missed areas.", 2: "Working in pairs gives a check on each count." },
       why: "Counts should be blind: telling counters the record quantity tempts them to agree with it rather than count.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3f-08", o: "c3f", type: "mc", marks: 2, diff: 1,
@@ -1422,7 +1422,7 @@
       answer: 1,
       wrong: { 0: "Watching teams says nothing about the cost or net realisable value of items.", 2: "No figures are being compared.", 3: "No third party is giving evidence." },
       why: "Observing whether the count instructions are followed gives evidence that the client's count controls operate, so the count result can be relied on.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3f-09", o: "c3f", type: "mc", marks: 2, diff: 2,
@@ -1436,7 +1436,7 @@
       answer: 0,
       wrong: { 1: "Revenue cut-off is not affected by who counts inventory.", 2: "Payables depend on recording purchases, not on counts.", 3: "Depreciation relates to non-current assets." },
       why: "Staff with custody who also count and adjust the records can write off goods they have taken, so losses go unnoticed and the records cannot be relied on.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3f-10", o: "c3f", type: "mr", marks: 2, diff: 2,
@@ -1451,7 +1451,7 @@
       answer: [0, 3],
       wrong: { 1: "Test counting by the auditor is a substantive procedure on quantities.", 2: "A third-party confirmation is substantive evidence of existence.", 4: "Comparing cost with invoices tests valuation substantively." },
       why: "Checking that the rota covered every line and that differences were investigated and authorised gives evidence that the counting controls operated.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3f-11", o: "c3f", type: "match", marks: 2, diff: 2,
@@ -1465,7 +1465,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 1, 0],
       why: "Blind counts and recorded document numbers are sound controls. To rely on perpetual records the auditor must test the controls, and correct quantities can still be valued above net realisable value.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3f-12", o: "c3f", type: "mc", marks: 2, diff: 3,
@@ -1479,7 +1479,7 @@
       answer: 2,
       wrong: { 0: "A written representation cannot replace evidence that the records are reliable.", 1: "The age of the records is not the test; their reliability is.", 3: "If every line were counted there would be no need to rely on the records." },
       why: "The perpetual records can stand in for a full count only if the auditor has evidence, from tests of controls such as attending some counts, that counting and recording work.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3f-13", o: "c3f", type: "mc", marks: 2, diff: 2,
@@ -1493,7 +1493,7 @@
       answer: 2,
       wrong: { 0: "Valuation is addressed by slow-moving reviews and cost checks.", 1: "Theft is addressed by physical security.", 3: "Slow-moving items are noted by counters and in aged reports." },
       why: "Recording the last documents and separating later goods gives cut-off: goods counted match the purchases and sales recorded before the year end.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3f-14", o: "c3f", type: "mc", marks: 2, diff: 2,
@@ -1507,21 +1507,21 @@
       answer: 3,
       wrong: { 0: "Counting checks quantities, not cost.", 1: "Physical security protects goods, not their cost.", 2: "Numbering count sheets controls the count, not cost." },
       why: "Standard costs become out of date as prices change; comparing them with actual costs and approving updates keeps the valuation reasonable.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3f-15", o: "c3f", type: "mc", marks: 2, diff: 1,
-      stem: "Which control best reduces the risk that damaged goods are valued at full cost?",
+      stem: "Each month Kilnworth Co's financial controller reviews a report of inventory lines with no movement for six months, and signs to approve any write-downs. Which is a test of this control?",
       options: [
-        "Counters note damaged items on count sheets for review",
-        "Goods are counted by staff working in pairs at every location",
-        "The warehouse is locked at night",
-        "Count sheets are signed by the counters"
+        "Inspect a sample of the monthly reports for the controller's signature and approved write-downs",
+        "Compare the cost of a sample of lines with their selling prices after the year end",
+        "Compare inventory holding days with last year",
+        "Agree the total year-end write-down to the general ledger"
       ],
       answer: 0,
-      wrong: { 1: "Counting in pairs improves accuracy of quantities only.", 2: "Locking the warehouse protects against theft.", 3: "Signing sheets shows who counted, not the condition of goods." },
-      why: "Recording the condition of items at the count lets management review them and write them down to net realisable value.",
-      rev: []
+      wrong: { 1: "Comparing cost with later selling prices tests net realisable value: a substantive procedure.", 2: "Comparing holding days with last year is a substantive analytical procedure.", 3: "Agreeing the write-down to the ledger tests the recorded figure: a substantive procedure." },
+      why: "Inspecting reports from across the year for the controller's signature and approved write-downs gives evidence that the review of slow-moving lines operated throughout the period.",
+      rev: ["fact"]
     },
     {
       id: "c3g-01", o: "c3g", type: "mc", marks: 2, diff: 1,
@@ -1535,7 +1535,7 @@
       answer: 1,
       wrong: { 0: "A reconciliation may find a problem weeks later but does not protect receipts on arrival.", 2: "Signatories control payments, not receipts.", 3: "Imprest controls petty cash." },
       why: "Having two people open the post and list receipts at once means no one person can take a cheque before it is recorded.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3g-02", o: "c3g", type: "mc", marks: 2, diff: 1,
@@ -1549,7 +1549,7 @@
       answer: 3,
       wrong: { 0: "A bank confirmation is substantive evidence of the balance.", 1: "Counting cash is a substantive procedure.", 2: "Agreeing a balance to the trial balance tests the figure." },
       why: "Evidence across the year that reconciliations were prepared, reviewed and their items followed up shows that the control operated.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3g-03", o: "c3g", type: "mr", marks: 2, diff: 2,
@@ -1564,7 +1564,7 @@
       answer: [0, 2],
       wrong: { 1: "Large payments should go through the bank with proper authorisation.", 3: "The client should count it itself from time to time; the auditor's count is not a control.", 4: "Every payment needs a voucher, or small thefts go unnoticed." },
       why: "An imprest system limits the cash at risk and makes every payment evidenced by a voucher, and locked storage with one custodian makes responsibility clear.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3g-04", o: "c3g", type: "match", marks: 2, diff: 2,
@@ -1573,7 +1573,7 @@
       cols: ["Monthly bank reconciliation, reviewed", "Daily banking of receipts", "Physical verification of assets", "Two authorisers for online payments"],
       answer: [3, 1, 0, 2],
       why: "Dual authorisation checks each payee; daily banking limits cash on site; a reviewed bank reconciliation finds cash book errors; physically checking assets finds ones that are gone.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3g-05", o: "c3g", type: "mc", marks: 2, diff: 2,
@@ -1587,7 +1587,7 @@
       answer: 0,
       wrong: { 1: "Printing a list after payment does not stop a wrong payment.", 2: "Cash payments are less secure.", 3: "Changing the password does not stop the assistant acting alone." },
       why: "Dual authorisation means one person cannot alone make a payment; the second person checks it against approved invoices before release.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3g-06", o: "c3g", type: "mc", marks: 2, diff: 2,
@@ -1596,7 +1596,7 @@
       answer: 3,
       wrong: { 0: "Statement 1 is wrong: receipts should be banked promptly, ideally daily.", 1: "Statement 2 is wrong: the reconciliation should be reviewed by someone independent.", 2: "Both statements describe weaknesses, not controls." },
       why: "Weekly banking leaves cash at risk and delays finding missing receipts, and the person keeping the cash book should not be the only one checking it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3g-07", o: "c3g", type: "mc", marks: 2, diff: 2,
@@ -1610,7 +1610,7 @@
       answer: 3,
       wrong: { 0: "A detailed register is a key control.", 1: "Independent physical checks confirm assets exist.", 2: "Board approval of large spending is a key control." },
       why: "Depreciation policies and useful lives should be set and reviewed centrally by a senior accountant, not left to each manager, or they will be inconsistent and open to manipulation.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3g-08", o: "c3g", type: "mc", marks: 2, diff: 1,
@@ -1624,7 +1624,7 @@
       answer: 0,
       wrong: { 1: "Recalculating depreciation is substantive.", 2: "The auditor inspecting assets is substantive evidence of existence.", 3: "Vouching additions to invoices tests cost: substantive." },
       why: "Finding the board's approval in the minutes for large additions gives evidence that the authorisation control operated.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3g-09", o: "c3g", type: "mc", marks: 2, diff: 2,
@@ -1638,7 +1638,7 @@
       answer: 2,
       wrong: { 0: "Inventory valuation is unrelated to these duties.", 1: "Payroll fraud needs access to payroll.", 3: "Capitalising repairs is an accounting misstatement, not linked to handling cash." },
       why: "A person who both handles receipts and posts the ledger can steal a receipt and cover it with later receipts from other customers: teeming and lading.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3g-10", o: "c3g", type: "mr", marks: 2, diff: 2,
@@ -1653,7 +1653,7 @@
       answer: [0, 2],
       wrong: { 1: "A bank confirmation is substantive evidence of the balance.", 3: "A cash count is substantive.", 4: "Reviewing the cash book after the year end is substantive." },
       why: "Watching the post being opened and inspecting remittance lists for both signatures give evidence that the two-person control operated.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3g-11", o: "c3g", type: "match", marks: 2, diff: 2,
@@ -1667,7 +1667,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 1, 0],
       why: "Reconciling the register and a capitalisation policy are sound controls. Disposals need authorisation, as assets could be sold cheaply or stolen, and the auditor inspecting assets is a substantive procedure.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3g-12", o: "c3g", type: "mc", marks: 2, diff: 1,
@@ -1676,7 +1676,7 @@
       answer: 1,
       wrong: { 0: "Register to floor tests whether recorded assets exist; completeness would need tracing from floor to register.", 2: "Classification concerns the accounts used.", 3: "Presentation concerns how items are shown and described." },
       why: "Starting from the register and finding each asset shows that the assets recorded really exist.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3g-13", o: "c3g", type: "mc", marks: 2, diff: 2,
@@ -1690,7 +1690,7 @@
       answer: 3,
       wrong: { 0: "Approving the purchase does not control its later disposal.", 1: "Reviewing rates affects depreciation, not disposals.", 2: "Insurance protects value but does not record disposals." },
       why: "Authorising each disposal and updating the register means the asset is removed, the proceeds are checked and the gain or loss is calculated correctly.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3g-14", o: "c3g", type: "mc", marks: 2, diff: 2,
@@ -1704,7 +1704,7 @@
       answer: 0,
       wrong: { 1: "Security protects assets from theft, not from misclassification.", 2: "The bank reconciliation checks cash, not coding.", 3: "Opening post controls receipts." },
       why: "A clear policy and senior review of coding make sure spending that creates an asset is capitalised and repairs are expensed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3g-15", o: "c3g", type: "mc", marks: 2, diff: 1,
@@ -1713,7 +1713,7 @@
       answer: 1,
       wrong: { 0: "Perpetual describes inventory records updated continuously.", 2: "Accruals is an accounting basis, not a cash control.", 3: "Batch describes a way of processing transactions." },
       why: "Under an imprest system, cash plus vouchers always equals the fixed float, so a shortfall shows at once.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [
@@ -1734,7 +1734,7 @@
           answer: [0, 2],
           wrong: { 1: "Unrestricted price changes are a deficiency: prices could be wrong or set to favour a customer.", 3: "A year-end-only reconciliation leaves errors undetected for most of the year.", 4: "Typing in orders is simply how input happens; it is not a control." },
           why: "The automated credit block with release by an independent credit controller, and invoices raised from every numbered dispatch note, are controls over credit risk and completeness.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-c3-01-2", type: "mc", marks: 2, diff: 2,
@@ -1748,7 +1748,7 @@
           answer: 1,
           wrong: { 0: "Confirmations are a substantive procedure on the existence of receivables.", 2: "Reviewing old balances is a substantive procedure on valuation.", 3: "Recalculating the allowance is substantive." },
           why: "Test data shows directly whether the automated control holds orders over the limit, so it tests the control's operation.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-c3-01-3", type: "mc", marks: 2, diff: 2,
@@ -1762,7 +1762,7 @@
           answer: 3,
           wrong: { 0: "An email after the event does not stop unauthorised changes being made.", 1: "Manual pricing would add errors and remove the benefit of the system.", 2: "A yearly printout does not control changes during the year." },
           why: "Restricting changes to an authorised senior person by access rights, and reviewing a report of changes, stops wrong or favourable prices being set without approval.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-c3-01-4", type: "match", marks: 2, diff: 2,
@@ -1771,7 +1771,7 @@
           cols: ["General IT control", "Application control"],
           answer: [0, 1, 1, 0],
           why: "Back-ups and testing of upgrades protect the IT environment as a whole; the credit hold and invoicing from dispatch notes control the transactions of the sales application.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-c3-01-5", type: "mc", marks: 2, diff: 2,
@@ -1780,10 +1780,10 @@
           answer: 0,
           wrong: { 1: "Statement 2 is wrong: a single year-end reconciliation gives no control during the year.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: errors may sit undetected until the year end." },
           why: "A reconciliation done once a year cannot prevent or catch errors as they happen, so the auditor cannot rely on it for the year and should recommend monthly reconciliation with review.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "mtq-c3-02", area: "c", o: ["c3b", "c3d", "c3e"],
@@ -1802,7 +1802,7 @@
           answer: [1, 2],
           wrong: { 0: "Approval of large orders by a director is a strength.", 3: "A manager's signature on timesheets is a strength over hours worked.", 4: "The three-way match is a strength." },
           why: "Without a review of unmatched GRNs, liabilities can be left out; and setting up staff from informal emails, with no independent authorisation, lets fictitious employees be added.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-c3-02-2", type: "mc", marks: 2, diff: 2,
@@ -1816,7 +1816,7 @@
           answer: 1,
           wrong: { 0: "Unmatched GRNs relate to purchases, not sales.", 2: "Missing purchase invoices do not cause a write-down of inventory.", 3: "Payroll is not affected by goods received." },
           why: "Goods received before the year end but not invoiced create a liability; if no accrual is made, payables and purchases are understated.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-c3-02-3", type: "mc", marks: 2, diff: 1,
@@ -1830,7 +1830,7 @@
           answer: 0,
           wrong: { 1: "Agreeing purchases to invoices tests the figures: substantive.", 2: "Comparing purchases by store is a substantive analytical procedure.", 3: "Supplier statements are substantive evidence about payables." },
           why: "Inspecting large orders for the director's approval gives evidence that the authorisation control operated.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-c3-02-4", type: "match", marks: 2, diff: 2,
@@ -1844,7 +1844,7 @@
           cols: ["Test of controls", "Substantive procedure"],
           answer: [0, 1, 0, 1],
           why: "Signatures on timesheets and payment runs are evidence that controls operated; recalculating pay and agreeing payables to statements test the amounts.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-c3-02-5", type: "mc", marks: 2, diff: 2,
@@ -1858,10 +1858,10 @@
           answer: 2,
           wrong: { 0: "A phone call still relies on the same informal request, with no independent authorisation.", 1: "Store managers setting up staff would remove segregation from payroll.", 3: "Cash pay adds risk and does not authorise joiners." },
           why: "A standard form authorised by someone independent of the stores and payroll, and a reviewed report of new employees, stops fictitious staff being added.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   cr: [
@@ -1902,7 +1902,7 @@
             { p: "Recommendation: receipts are posted to the ledger by someone who does not handle cash, and the bank reconciliation is prepared by someone other than the cashier.", m: 1 }
           ],
           model: "1 Deficiency: sales staff can override the credit limit block with a shared password. Implication: goods can be sold to customers who are already over their limits and may not pay, raising irrecoverable debts and overstating receivables; because the password is shared, no one can tell who made an override. Recommendation: only the credit controller should be able to release blocked orders, using a personal log-in, and the system should print a weekly report of releases for the financial controller to review.\n\n2 Deficiency: new customers are set up by the sales staff who take their first order, with a $15,000 limit and no credit check. Implication: staff who are rewarded for sales are deciding whether to give credit, so customers who cannot pay may be accepted, leading to irrecoverable debts. Recommendation: new customer accounts should be set up only by the credit controller, after a credit check such as a credit agency report, with a limit based on the result.\n\n3 Deficiency: 48 GDNs, some from December, have not been matched with orders, so the goods they cover have not been invoiced. Implication: goods have been dispatched without billing, so revenue and receivables are understated and the cash may never be collected. Recommendation: a senior accounts clerk should review unmatched GDNs weekly, find the customer and raise an invoice at once; goods should leave the warehouse only against an accepted order on the system.\n\n4 Deficiency: the sales manager changes the price file without anyone reviewing the changes. Implication: an error, or a price set low to favour a customer, would be used on every invoice, misstating revenue. Recommendation: price changes should be authorised in writing by the sales director, and a monthly system report of changes should be checked to the authorisations by someone outside sales.\n\n5 Deficiency: sales staff can issue unnumbered credit notes of up to $2,000 without approval. Implication: credit notes could be raised wrongly, or to hide the theft of a customer's payment, understating revenue and receivables, and missing notes cannot be identified. Recommendation: the system should number all credit notes; each should be approved by the sales manager and matched to a record of the goods returned, and the sequence reviewed monthly.\n\n6 Deficiency: the cashier handles cheques, posts receipts to the receivables ledger and prepares the bank reconciliation. Implication: the cashier could steal cheques and hide the theft by teeming and lading, posting later receipts to the account of the customer whose cheque was taken. Recommendation: receipts should be posted to the ledger by an accounts clerk who does not handle cash, and the bank reconciliation should be prepared by someone other than the cashier before the financial controller reviews it.\n\nOther deficiencies that could be given: the receptionist opens the post alone (two people should open it and list cheques); cheques are banked only twice a week (they should be banked daily); and overdue debts are not chased until 120 days (they should be chased as soon as they pass their terms).",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "cr-c3-01-2", type: "write", marks: 6, diff: 2,
@@ -1919,7 +1919,7 @@
             { p: "(iii) Trace a sample of signed GDNs to the related invoice to confirm that the GDN led to an invoice.", m: 1 }
           ],
           model: "(i) Receivables reconciliation. I would inspect a sample of the monthly reconciliations from across the year to see that each was prepared by Ruth Abaye and signed and dated by the financial controller as evidence of review. I would also reperform a sample of them, agreeing the ledger total and the control account balance, and check that any reconciling items were investigated and cleared in the following month.\n\n(ii) Bank reconciliation. I would inspect a sample of bank reconciliations for the financial controller's signature and a date shortly after the month end. I would reperform a sample, agreeing the balances to the cash book and the bank statement, and check that reconciling items, such as uncleared lodgements, cleared soon afterwards and were not carried forward for months.\n\n(iii) GDNs. I would inspect the sequence of GDN numbers on the system for gaps and ask about any missing or cancelled numbers, inspecting the cancelled GDNs. I would also select a sample of GDNs and inspect each for the signature of the courier or driver, and observe a collection at the warehouse to see that the signature is obtained before the goods leave.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "cr-c3-01-3", type: "write", marks: 6, diff: 2,
@@ -1932,13 +1932,14 @@
             { p: "ISA 330 requires substantive procedures for each material class of transactions, account balance and disclosure, whatever the assessed risk; receivables will be material.", m: 1 },
             { p: "Controls have inherent limitations, such as human error, collusion and management override, so effective controls reduce but do not remove the risk of material misstatement.", m: 1 },
             { p: "The auditor's risk assessment is a judgement and may understate the risk, so some substantive evidence is always needed.", m: 1 },
+            { p: "Tests of controls cover only a sample of items, often only up to the interim date, so they give no direct evidence about items not tested or the rest of the period.", m: 1 },
             { p: "Some assertions, such as the valuation (recoverability) of receivables at the year end, are best tested by substantive work such as after-date cash testing and reviewing old debts.", m: 1 }
           ],
           model: "A test of controls is an audit procedure designed to evaluate whether a control operated effectively throughout the period in preventing, or detecting and correcting, material misstatements. At Mardenshaw, an example is inspecting a sample of the monthly receivables reconciliations for the financial controller's signature, or using test data to check that the system blocks orders over a customer's credit limit. A substantive procedure is designed to detect material misstatement in the figures themselves, at the assertion level, through tests of detail or substantive analytical procedures. An example is sending confirmation requests to a sample of customers with year-end balances, or agreeing balances to cash received after the year end.\n\nEven if the controls prove effective, substantive procedures are still needed. ISA 330 requires the auditor to design and perform substantive procedures for each material class of transactions, account balance and disclosure, and receivables are material to Mardenshaw. Internal controls have inherent limitations: they can fail through human error or misunderstanding, be bypassed by collusion, or be overridden by management, so effective controls reduce but never remove the risk. The auditor's assessment of risk is also a judgement that may be wrong. Finally, controls give little evidence about some assertions at the year end, such as whether receivables will actually be collected, which the auditor must test directly by reviewing old debts and cash received after the year end.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "cr-c3-02", area: "c", o: ["c3a", "c3e", "c3f"],
@@ -1965,27 +1966,30 @@
             { p: "Damaged returned cabinets are put back into inventory at full cost, so inventory may be valued above net realisable value and damaged goods may be sold to customers.", m: 1 },
             { p: "Recommendation: returns are inspected on arrival, kept apart, and written down to net realisable value or scrapped with the financial controller's approval.", m: 1 },
             { p: "Standard costs are two years old while timber has risen by 18%, so inventory may be undervalued at cost and the cost of sales and margins misstated, harming pricing decisions too.", m: 1 },
-            { p: "Recommendation: standard costs are reviewed at least once a year against actual costs, and updates approved by the financial controller.", m: 1 }
+            { p: "Recommendation: standard costs are reviewed at least once a year against actual costs, and updates approved by the financial controller.", m: 1 },
+            { p: "The HR manager both authorises joiners and leavers and sets and changes pay rates, with no independent check of her changes, so she could add a fictitious employee or raise a rate unnoticed.", m: 1 },
+            { p: "Recommendation: pay rate changes and joiners are approved by a second senior person, such as the finance director, who also reviews a report of standing data changes each month.", m: 1 }
           ],
-          model: "1 Night shift clocking is unsupervised. Workers could swipe in colleagues who are absent and be paid for hours not worked, overstating wages. Ulverdine should supervise the gate on every shift, for example with a night supervisor or CCTV, and the shift manager should check attendance.\n\n2 Overtime is written on a sheet by the workers and paid without approval. Workers could claim hours they did not work. Overtime should be authorised in advance by the supervisor, who should sign the weekly overtime record before payroll processes it.\n\n3 The exception report of pay above $1,200 is filed without review. Unusually high payments, whether errors or fraud, are not investigated. The finance director should review the report each week before payment, investigate items and sign it.\n\n4 The payroll staff share one log-in, and the password has never been changed. Changes cannot be traced to anyone, and anyone who learns the password could change rates or add employees. Each user should have a personal log-in with access limited to their role, and passwords should be changed regularly.\n\n5 Software updates are installed as soon as they arrive, without testing. An update could change the pay calculations or remove controls without anyone knowing. Updates should be tested on a copy of the system and approved by the finance or IT manager before they go live.\n\n6 The raw materials store is open to anyone, and requisitions are often skipped. Materials could be stolen or used without a record, so inventory and cost of sales are misstated. The store should be locked, and materials issued only by stores staff against authorised requisitions.\n\n7 Raw materials are counted only at the year end, by the storekeepers. Losses are found only once a year, and the people who look after the materials could hide them. Raw materials should be added to the continuous counting rota and counted by the finance team.\n\n8 Damaged cabinets returned by customers are put back into inventory at full cost. Inventory may be valued above net realisable value, and damaged goods may be sent to other customers. Returns should be inspected, kept apart and written down or scrapped with the financial controller's approval.\n\nA further deficiency is that the standard costs have not been updated for two years despite an 18% rise in timber prices, so inventory and margins are misstated; standards should be reviewed against actual costs at least once a year.",
-          rev: []
+          model: "1 Night shift clocking is unsupervised. Workers could swipe in colleagues who are absent and be paid for hours not worked, overstating wages. Ulverdine should supervise the gate on every shift, for example with a night supervisor or CCTV, and the shift manager should check attendance.\n\n2 Overtime is written on a sheet by the workers and paid without approval. Workers could claim hours they did not work. Overtime should be authorised in advance by the supervisor, who should sign the weekly overtime record before payroll processes it.\n\n3 The exception report of pay above $1,200 is filed without review. Unusually high payments, whether errors or fraud, are not investigated. The finance director should review the report each week before payment, investigate items and sign it.\n\n4 The payroll staff share one log-in, and the password has never been changed. Changes cannot be traced to anyone, and anyone who learns the password could change rates or add employees. Each user should have a personal log-in with access limited to their role, and passwords should be changed regularly.\n\n5 Software updates are installed as soon as they arrive, without testing. An update could change the pay calculations or remove controls without anyone knowing. Updates should be tested on a copy of the system and approved by the finance or IT manager before they go live.\n\n6 The raw materials store is open to anyone, and requisitions are often skipped. Materials could be stolen or used without a record, so inventory and cost of sales are misstated. The store should be locked, and materials issued only by stores staff against authorised requisitions.\n\n7 Raw materials are counted only at the year end, by the storekeepers. Losses are found only once a year, and the people who look after the materials could hide them. Raw materials should be added to the continuous counting rota and counted by the finance team.\n\n8 Damaged cabinets returned by customers are put back into inventory at full cost. Inventory may be valued above net realisable value, and damaged goods may be sent to other customers. Returns should be inspected, kept apart and written down or scrapped with the financial controller's approval.\n\nA further deficiency is that the standard costs have not been updated for two years despite an 18% rise in timber prices, so inventory and margins are misstated; standards should be reviewed against actual costs at least once a year. A candidate could also note that Petra Okonkwo both authorises joiners and sets pay rates with no independent check, so a second senior person should approve her changes.",
+          rev: ["solve", "fact"]
         },
         {
           id: "cr-c3-02-2", type: "write", marks: 6, diff: 2,
           stem: "Describe TWO tests of controls the auditor should perform on each of the following strengths: (i) joiners, leavers and pay rates authorised by the human resources manager; (ii) the finance director's review of the weekly payroll summary; (iii) the continuous counting of finished goods.",
           guide: [
             { p: "(i) Select a sample of joiners and leavers during the year from the payroll records and inspect the standard forms for Petra Okonkwo's signature, dated before the change.", m: 1 },
-            { p: "(i) Select a sample of pay rate changes from the software's change history and agree them to forms authorised by the HR manager.", m: 1 },
+            { p: "(i) Select a sample of pay rate changes from the software's change history, or a sample of employees' current rates, and agree them to forms authorised by the HR manager.", m: 1 },
             { p: "(i) Agree a sample of leavers' last pay dates to the leaver forms to see they were removed promptly.", m: 1 },
             { p: "(ii) Inspect a sample of weekly payroll summaries for the finance director's signature and evidence that changes were explained.", m: 1 },
             { p: "(ii) Inspect the bank payment records to confirm that each transfer was made after the date of the director's signature.", m: 1 },
+            { p: "(ii) Reperform the comparison for a sample of weeks and check that significant changes were explained and the explanations are reasonable.", m: 1 },
             { p: "(ii) Discuss with the finance director what the review covers and how queries are resolved, and inspect evidence of queries raised.", m: 1 },
             { p: "(iii) Inspect the counting rota and count records to confirm every finished goods line was counted three times during the year.", m: 1 },
             { p: "(iii) Inspect a sample of count differences for evidence of investigation, and adjustments over $500 for the financial controller's approval.", m: 1 },
             { p: "(iii) Attend one or more continuous counts and observe that the finance team counts independently and follows instructions.", m: 1 }
           ],
           model: "(i) From the payroll records I would select a sample of joiners, leavers and pay rate changes made during the year. For each joiner and leaver I would inspect the standard form for Petra Okonkwo's signature, dated before the change was made, and for rate changes I would agree the change in the software's history to a form authorised by her. I would also compare leavers' last pay dates with their leaving dates to see they were removed promptly.\n\n(ii) I would inspect a sample of weekly payroll summaries for the finance director's signature and his explanations of changes from the previous week. I would then compare the date of each signature with the date of the bank transfer to confirm that pay was released only after the review.\n\n(iii) I would inspect the counting rota and count records to confirm that every finished goods line was counted three times in the year. I would select a sample of count differences and inspect the evidence that they were investigated, and check that adjustments over $500 were approved by the financial controller. I would also attend a continuous count to observe the finance team counting and following the count instructions.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "cr-c3-02-3", type: "write", marks: 8, diff: 2,
@@ -1997,17 +2001,19 @@
             { p: "General: physical security of the hardware, such as a locked server room, and anti-virus and firewall protection.", m: 1 },
             { p: "General: a disaster recovery plan so that staff can still be paid if the system fails.", m: 1 },
             { p: "General: training for payroll staff on the new software, and support agreed with the supplier.", m: 1 },
+            { p: "General: controls over bringing in the new software, such as parallel running with the old system and checks that standing data was transferred completely and accurately.", m: 1 },
             { p: "Application: validation checks on input, such as range checks on hours (for example over 60 a week rejected) and existence checks on employee numbers.", m: 1 },
             { p: "Application: batch or control totals of hours from the clocking system agreed to the hours processed.", m: 1 },
             { p: "Application: exception reports (high pay, duplicate bank accounts, employees with no hours) reviewed before payment.", m: 1 },
             { p: "Application: a report of changes to standing data (rates, bank details, joiners and leavers) checked by HR to the authorised forms.", m: 1 },
+            { p: "Application: processing controls, such as run-to-run totals and checks of the system's tax and deduction calculations on a sample of employees.", m: 1 },
             { p: "Application: output checks, such as the payroll total compared with the previous week and payslips sent only to the employee.", m: 1 }
           ],
           model: "General IT controls. First, each user should have a personal user name and a strong password, changed regularly, with access rights limited to what their job needs, so that only authorised staff can change payroll data and every change can be traced. Second, updates and program changes should be tested on a copy of the system and approved by a manager before they are installed, so that pay calculations are not altered by mistake. Third, payroll data should be backed up regularly and the back-ups kept off site, with recovery tested, so that pay records can be restored after a failure. Fourth, the hardware should be physically secure, for example in a locked room, and protected by anti-virus software and a firewall. A disaster recovery plan and training for staff on the new software would also help.\n\nApplication controls. First, the software should validate input, for example rejecting more than 60 hours in a week (a range check) and employee numbers not on the master file (an existence check). Second, total hours transferred from the clocking system should be agreed with the hours processed, as a control total. Third, exception reports, such as pay above $1,200, two employees paid into one bank account or employees paid with no hours recorded, should be reviewed before payment. Fourth, a report of all changes to standing data, such as new employees, pay rates and bank details, should be printed each week and checked by HR to the authorised forms.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     }
   ]
 };
