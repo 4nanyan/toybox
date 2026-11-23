@@ -178,7 +178,7 @@
       icon: "layers",
       points: [
         { h: "What it is", t: "An engagement in which a practitioner gathers **sufficient appropriate evidence** to express a **conclusion** that raises the **confidence of intended users** (other than the responsible party) in information about a subject matter." },
-        { h: "1 Three parties", t: "The **practitioner** (independent, gives the conclusion), the **responsible party** (responsible for the subject matter, usually management) and the **intended users** (who rely on the report, such as shareholders). The responsible party may be **one** of the intended users, but **never the only one**." },
+        { h: "1 Three parties", t: "The **practitioner** (independent, gives the conclusion), the **responsible party** (usually management) and the **intended users** (who rely on the report). The responsible party may be **one** of the users, **never the only one**." },
         { h: "2 Subject matter", t: "What is reported on: financial performance, emissions, internal control. It must be **identifiable** and able to be **measured consistently** against criteria, so evidence can be gathered on it." },
         { h: "3 Suitable criteria", t: "The **benchmarks** used to measure the subject matter, such as IFRS for financial statements. Suitable criteria are **relevant, complete, reliable, neutral and understandable**." },
         { h: "4 Evidence", t: "**Sufficient appropriate evidence** to support the conclusion, gathered with **scepticism**. Without enough evidence the practitioner cannot give the conclusion." },
@@ -473,7 +473,7 @@
       stem: "The audit of Quillon Paints Co has found three uncorrected misstatements in different balances: $15,000, $12,000 and $18,000, all overstating profit. Overall materiality is $40,000. The managing director says no adjustment is needed because each is below materiality. How should the auditor view them?",
       options: [
         "None needs correcting, as each one is below materiality",
-        "Together they exceed materiality, so they may be material",
+        "Together they exceed materiality, so may be material",
         "Only the $18,000 item matters, as it is the largest",
         "They are material only if any was caused by fraud"
       ],

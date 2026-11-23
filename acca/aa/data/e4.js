@@ -352,11 +352,11 @@
     },
     {
       id: "e4b-02", o: "e4b", type: "mc", marks: 2, diff: 2,
-      stem: "The chair's statement in Fallodon Co's annual report says profit doubled; the audited statements show a 10% rise. Management refuses to correct the chair's statement. What is the effect on the auditor's report?",
-      options: ["The Other Information section describes it", "A qualified opinion on the financial statements", "An adverse opinion", "No effect, as the chair's statement is not audited at all"],
+      stem: "Reading Fallodon Co's annual report, the auditor finds that the chair's statement says profit doubled, while the audited statements show a 10% rise. What should the auditor do FIRST?",
+      options: ["Discuss it with management to decide which needs correcting", "Qualify the opinion on the financial statements", "Describe it at once in the Other Information section", "Ignore it, as the chair's statement is not audited"],
       answer: 0,
-      wrong: { 1: "The financial statements are correct, so the opinion is not modified.", 2: "There is no misstatement in the statements themselves.", 3: "The auditor must report a material misstatement of the other information." },
-      why: "Under ISA 720, an uncorrected material misstatement of the other information is described in the Other Information section; the opinion on the financial statements is unaffected.",
+      wrong: { 1: "The opinion is not modified for a misstatement of the other information, and nothing has been concluded yet.", 2: "The report describes it only if a misstatement remains uncorrected after discussion with management.", 3: "ISA 720 requires the auditor to respond to a material inconsistency, even though the chair's statement is not audited." },
+      why: "ISA 720 requires the auditor to discuss a material inconsistency with management, doing other procedures as needed, to conclude whether the statements or the other information are misstated before deciding how to report.",
       rev: []
     },
     {
@@ -397,7 +397,7 @@
     },
     {
       id: "e4b-07", o: "e4b", type: "mc", marks: 2, diff: 2,
-      stem: "Which of the following is a role of the other information in the annual report, as ISA 720 sees it?",
+      stem: "Under ISA 720, which of the following is true of the other information in the annual report?",
       options: ["It is audited and given its own opinion", "It replaces the notes to the financial statements in the annual report", "It is prepared by the auditor", "The auditor reads it for material inconsistencies"],
       answer: 3,
       wrong: { 0: "The opinion does not cover the other information.", 1: "Notes are part of the financial statements; the other information is separate.", 2: "Management prepares the other information." },
@@ -654,11 +654,11 @@
     },
     {
       id: "e4d-05", o: "e4d", type: "mc", marks: 2, diff: 2,
-      stem: "Continuing with Draycote Co, if management still refuses to write off the $260,000, what opinion will the auditor give?",
-      options: ["Qualified: except for the receivables", "Unmodified, with an emphasis of matter paragraph on the receivable", "Adverse", "Disclaimer"],
+      stem: "Ulpha Co's profit before tax is $2.0m and its total assets $18m. The directors refuse to accrue $240,000 for goods received and used before the year end. Nothing else is wrong. What opinion will the auditor give?",
+      options: ["Qualified: except for the omitted accrual", "Unmodified, with an emphasis of matter paragraph on the accrual", "Adverse", "Disclaimer"],
       answer: 0,
-      wrong: { 1: "Emphasis of matter cannot deal with a misstatement.", 2: "The misstatement is material but not pervasive.", 3: "The auditor has the evidence; the problem is a misstatement." },
-      why: "A material misstatement confined to receivables is not pervasive, so the opinion is qualified 'except for', with a Basis for Qualified Opinion explaining the issue.",
+      wrong: { 1: "Emphasis of matter cannot deal with a misstatement.", 2: "The misstatement is material but confined to payables and expenses, so not pervasive.", 3: "The auditor has the evidence; the problem is a misstatement." },
+      why: "240 ÷ 2,000 = 12% of profit before tax, so material; it affects only payables and expenses, so not pervasive: a qualified 'except for' opinion, with a Basis for Qualified Opinion section.",
       rev: []
     },
     {
@@ -683,7 +683,7 @@
     },
     {
       id: "e4d-08", o: "e4d", type: "mr", marks: 2, diff: 2,
-      stem: "Maltby Co's profit before tax is $900,000. An uncorrected misstatement of $40,000 reduces profit. Which TWO facts would make the auditor treat it as material despite its size?",
+      stem: "Maltby Co's profit before tax is $900,000. An uncorrected misstatement overstates profit by $40,000. Which TWO facts would make the auditor treat it as material despite its size?",
       options: ["Correcting it would breach a covenant that requires profit of at least $880,000", "It affects the bonus paid to the directors, which is based on profit", "It is a factual misstatement", "It was found during the final review", "It is less than 5% of profit before tax"],
       answer: [0, 1],
       wrong: { 2: "Being factual does not by itself make it material.", 3: "When it was found does not matter.", 4: "Being under 5% points to immaterial, not material." },
@@ -785,11 +785,11 @@
         },
         {
           id: "mtq-e4-01-3", type: "mc", marks: 2, diff: 2,
-          stem: "If the directors still refuse to correct the misstatements, what opinion should the auditor give?",
+          stem: "The auditor concludes that the three misstatements together are material but confined to non-current assets, revenue and receivables. If the directors still refuse to correct them, what opinion should the auditor give?",
           options: ["Qualified, as the total is material", "Unmodified, as each is below $150,000", "Adverse, as the total exceeds materiality by a large amount", "Disclaimer, as the depreciation is a judgement"],
           answer: 0,
-          wrong: { 1: "Misstatements are judged in aggregate too; $195,000 exceeds $150,000.", 2: "The misstatements are confined to a few items, so not pervasive.", 3: "A disagreement over a judgement is a misstatement, not a lack of evidence." },
-          why: "In aggregate the misstatements of $195,000 exceed materiality of $150,000. They affect particular items only, so the opinion is qualified 'except for'.",
+          wrong: { 1: "Misstatements are judged in aggregate too, and together these are material.", 2: "The misstatements are confined to a few items, so not pervasive.", 3: "A disagreement over a judgement is a misstatement, not a lack of evidence." },
+          why: "Uncorrected misstatements are judged alone and in aggregate; together these are material. They affect particular items only, so they are not pervasive and the opinion is qualified 'except for'.",
           rev: []
         },
         {

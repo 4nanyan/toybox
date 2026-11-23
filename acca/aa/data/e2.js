@@ -56,7 +56,7 @@
       tldr: "Management assesses going concern and discloses doubts; the auditor tests and concludes on it, but cannot promise survival.",
       icon: "people",
       points: [
-        { h: "Management assesses", t: "**Management** must assess whether the entity can carry on as a going concern and decide whether the basis is right. IFRS asks it to look **at least twelve months** from the end of the reporting period." },
+        { h: "Management assesses", t: "**Management** must assess whether the entity can carry on as a going concern and so whether the going concern basis is appropriate. IFRS asks it to look **at least twelve months** from the end of the reporting period." },
         { h: "Management discloses", t: "Management must **disclose** any material uncertainties about events or conditions that may cast significant doubt on the entity's ability to carry on." },
         { h: "Auditor's first duty", t: "The **auditor** must obtain **sufficient appropriate evidence** on whether management's use of the going concern basis is **appropriate**." },
         { h: "Auditor's second duty", t: "The auditor must also **conclude** whether a **material uncertainty** exists about the entity's ability to carry on, and report as the ISAs require." },
@@ -70,7 +70,7 @@
         cols: ["Management", "Auditor"],
         rows: [
           { h: "Assessment", cells: ["Makes it, at least twelve months", "Evaluates it, same period"] },
-          { h: "Basis", cells: ["Chooses going concern or not", "Concludes whether basis is appropriate"] },
+          { h: "Basis", cells: ["Uses it unless it intends, or has, to stop", "Concludes whether basis is appropriate"] },
           { h: "Uncertainty", cells: ["Discloses any material uncertainty", "Concludes whether one exists"] },
           { h: "Report", cells: ["Approves financial statements", "Reports on them under ISA 570"] }
         ]
@@ -515,10 +515,10 @@
     {
       id: "e2b-09", o: "e2b", type: "match", marks: 2, diff: 2,
       stem: "Are the following statements about responsibilities for going concern true or false?",
-      rows: ["Management chooses whether the going concern basis is used", "The auditor must perform the going concern assessment if management does not", "The auditor reports events that cast significant doubt to those charged with governance", "Management's assessment should look at least twelve months beyond the year end"],
+      rows: ["Management assesses whether the going concern basis is appropriate for its financial statements", "The auditor must perform the going concern assessment if management does not", "The auditor reports events that cast significant doubt to those charged with governance", "Management's assessment should look at least twelve months beyond the year end"],
       cols: ["True", "False"],
       answer: [0, 1, 0, 0],
-      why: "Management decides the basis and assesses going concern for at least twelve months. The auditor never makes the assessment for management but does communicate significant doubts to those charged with governance.",
+      why: "Management assesses whether the basis is appropriate, looking at least twelve months ahead. The auditor never makes the assessment for management but does communicate significant doubts to those charged with governance.",
       rev: []
     },
     {
@@ -579,10 +579,10 @@
     {
       id: "e2c-02", o: "e2c", type: "match", marks: 2, diff: 1,
       stem: "Classify each going concern indicator.",
-      rows: ["Breach of a loan covenant", "Loss of the licence needed to trade", "A legal claim the entity could not pay if lost", "Persistent negative operating cash flows"],
+      rows: ["Breach of a loan covenant", "Loss of the franchise licence for its main product", "A legal claim the entity could not pay if lost", "Persistent negative operating cash flows"],
       cols: ["Financial", "Operating", "Other"],
       answer: [0, 1, 2, 0],
-      why: "Covenant breaches and negative cash flows are financial. Losing a licence affects how the business runs, so it is operating. Pending legal proceedings fall under other indicators.",
+      why: "Covenant breaches and negative cash flows are financial. Losing a franchise or licence affects how the business runs, so ISA 570 treats it as operating. Pending legal proceedings fall under other indicators.",
       rev: []
     },
     {
@@ -617,11 +617,11 @@
     },
     {
       id: "e2c-06", o: "e2c", type: "mr", marks: 2, diff: 2,
-      stem: "Selbourne Co sells software. In the year: its main product's patent expired and a rival launched a cheaper copy; revenue fell 8%; it moved head office to a cheaper building; and the bank renewed its overdraft for two more years. Which TWO facts are going concern indicators?",
-      options: ["The patent expired and a rival launched a cheaper copy", "Revenue fell 8%", "It moved head office to a cheaper building", "The bank renewed its overdraft for two more years", "It sells software"],
+      stem: "Selbourne Co sells software. In the year: its main product's patent expired and a strong rival launched a cheaper copy; it made a heavy operating loss and its operating cash flow was negative; it replaced its retiring sales director with an experienced successor; and the bank renewed its overdraft for two more years. Which TWO facts are going concern indicators?",
+      options: ["The patent expired and a strong rival launched a cheaper copy", "A heavy operating loss and negative operating cash flow", "The retiring sales director was replaced by an experienced successor", "The bank renewed its overdraft for two more years", "It sells software"],
       answer: [0, 1],
-      wrong: { 2: "Cutting costs by moving is a response to trouble, not a sign of it in itself.", 3: "Renewal of the overdraft is a mitigating factor: finance is secure.", 4: "The line of business is not itself an indicator." },
-      why: "A strong new competitor is an operating indicator, and falling revenue weakens cash flows. Renewed bank finance tends to lessen, not raise, the doubt.",
+      wrong: { 2: "Losing key management is an indicator only where they are not replaced; here a successor is in post.", 3: "Renewal of the overdraft is a mitigating factor: finance is secure.", 4: "The line of business is not itself an indicator." },
+      why: "A strong new competitor is an operating indicator, and heavy operating losses with negative operating cash flow are financial indicators. Renewed bank finance tends to lessen, not raise, the doubt.",
       rev: []
     },
     {
@@ -998,10 +998,10 @@
     },
     {
       id: "e2f-04", o: "e2f", type: "mr", marks: 2, diff: 2,
-      stem: "Which TWO statements about the Material Uncertainty Related to Going Concern section of the auditor's report are correct?",
+      stem: "Under ISA 570 (Revised) Going Concern, which TWO statements about the Material Uncertainty Related to Going Concern section of the auditor's report are correct?",
       options: ["It draws attention to the note that discloses the uncertainty", "It states that the auditor's opinion is not modified in respect of the matter", "It is a form of emphasis of matter paragraph", "It replaces the opinion paragraph", "It is used when the uncertainty is not disclosed"],
       answer: [0, 1],
-      wrong: { 2: "Since ISA 570 was revised, it is a separate section, not an emphasis of matter paragraph.", 3: "The opinion stays; the section is added to the report.", 4: "If the uncertainty is not adequately disclosed, the opinion is modified instead." },
+      wrong: { 2: "Under ISA 570 (Revised) it is a separate section with its own heading, not an emphasis of matter paragraph.", 3: "The opinion stays; the section is added to the report.", 4: "If the uncertainty is not adequately disclosed, the opinion is modified instead." },
       why: "The section refers users to the disclosure note and says the opinion is not modified; it applies only where the uncertainty is adequately disclosed.",
       rev: []
     },
@@ -1029,7 +1029,7 @@
       options: ["before the opinion section", "after the Basis for Opinion section", "inside the auditor's responsibilities section", "in the directors' report"],
       answer: 1,
       wrong: { 0: "The opinion comes first in the auditor's report.", 2: "It is a separate section, not part of the description of responsibilities.", 3: "It is part of the auditor's report, not the directors' report." },
-      why: "ISA 570 puts the separate section in the auditor's report after the Basis for Opinion section, near the opinion so users see it.",
+      why: "As in the illustrative reports in ISA 570 (Revised), and as ACCA teaches, the separate section comes directly after the Basis for Opinion section, near the opinion so users see it.",
       rev: []
     },
     {
@@ -1130,11 +1130,11 @@
         },
         {
           id: "mtq-e2-01-3", type: "mc", marks: 2, diff: 2,
-          stem: "How should the auditor respond to the directors' suggestion about the length of their assessment?",
-          options: ["Agree and extend the assessment to twelve months", "Accept the nine months, as the directors chose it", "Ask the directors to extend their assessment", "Resign, as the directors are not cooperating"],
-          answer: 2,
-          wrong: { 0: "The auditor must not make management's assessment.", 1: "Nine months is shorter than the twelve months IFRS requires.", 3: "Resignation is not the first response to a short assessment." },
-          why: "The assessment covers only nine months from the year end, so ISA 570 requires the auditor to ask management to extend it; the assessment remains management's responsibility.",
+          stem: "The directors' assessment runs to 31 December 20X6. Under IFRS, what is the EARLIEST date to which it could run and still cover the minimum period?",
+          options: ["31 December 20X6, as the directors chose", "31 March 20X7", "31 July 20X7", "31 March 20X8"],
+          answer: 1,
+          wrong: { 0: "Nine months from the year end falls short of the twelve months IFRS requires.", 2: "The period runs from the end of the reporting period, not from the loan's due date.", 3: "Two years would cover the period, but it is not the earliest date that does." },
+          why: "IFRS asks management to look at least twelve months from the end of the reporting period: twelve months from 31 March 20X6 is 31 March 20X7.",
           rev: []
         },
         {
@@ -1182,29 +1182,29 @@
         },
         {
           id: "mtq-e2-02-3", type: "mc", marks: 2, diff: 2,
-          stem: "What does Ludgrove Co's draft going concern note need, to be adequate?",
-          options: ["The auditor's view of the forecast", "A full set of break-up values", "The names of the bank officers dealing with the new loan", "A clear statement that a material uncertainty exists"],
+          stem: "A director of Ludgrove Co suggests that, because a material uncertainty exists, the financial statements should now be prepared on a break-up basis. Which response is MOST appropriate?",
+          options: ["Agree, as a material uncertainty rules out the going concern basis", "Agree, but only for the overdraft and the planned loan", "Disagree, as the basis can never change once it has been used", "Disagree: the going concern basis remains appropriate, with the uncertainty adequately disclosed"],
           answer: 3,
-          wrong: { 0: "The auditor's views belong in the auditor's report.", 1: "The going concern basis is still used, so break-up values are not needed.", 2: "Individual bank staff are not disclosed." },
-          why: "The note describes the events and the plan but gives only the directors' confidence; it must state clearly that a material uncertainty exists.",
+          wrong: { 0: "A material uncertainty is a doubt, not a decision or need to stop trading, so the going concern basis can still be used.", 1: "The basis applies to the statements as a whole, not to selected balances.", 2: "The basis must change if the entity is no longer a going concern; it is not fixed." },
+          why: "The going concern basis is set aside only if management intends to liquidate or stop trading, or has no realistic alternative. Where it is still appropriate, a material uncertainty is dealt with by clear disclosure.",
           rev: []
         },
         {
           id: "mtq-e2-02-4", type: "mc", marks: 2, diff: 2,
-          stem: "If the directors amend the note so that it is adequate, what will the auditor's report contain?",
-          options: ["A qualified opinion", "Unmodified, with a material uncertainty section", "An adverse opinion", "An unmodified opinion and an Other Matter paragraph"],
-          answer: 1,
-          wrong: { 0: "With adequate disclosure there is no misstatement to qualify.", 2: "The basis is appropriate, so no adverse opinion.", 3: "An Other Matter paragraph covers matters not disclosed in the statements." },
-          why: "Adequate disclosure of a material uncertainty leaves the opinion unmodified, with a separate section referring to the note and stating the opinion is not modified.",
+          stem: "The directors amend the note so that it is adequate. They then ask that the auditor's report refer to the matter in an emphasis of matter paragraph, which they think sounds less alarming. How should the auditor respond?",
+          options: ["Agree, as an emphasis of matter paragraph has the same effect", "Agree, provided the opinion is qualified", "Refuse: the matter is reported in a Material Uncertainty Related to Going Concern section", "Refuse, and give an adverse opinion instead"],
+          answer: 2,
+          wrong: { 0: "ISA 570 (Revised) requires the separate section; an emphasis of matter paragraph is not used for this.", 1: "With adequate disclosure there is no misstatement to qualify.", 3: "The basis is appropriate and the note adequate, so there is no ground for an adverse opinion." },
+          why: "With adequate disclosure the opinion is unmodified, and ISA 570 (Revised) requires a separate section headed Material Uncertainty Related to Going Concern that refers to the note; the directors cannot choose a different form.",
           rev: []
         },
         {
           id: "mtq-e2-02-5", type: "match", marks: 2, diff: 3,
-          stem: "Match each possible outcome at Ludgrove Co to the auditor's opinion.",
-          rows: ["The note stays inadequate; effect material but not pervasive", "The note stays inadequate; effect material and pervasive", "The bank refuses the loan and Ludgrove must close, yet the going concern basis is kept"],
-          cols: ["Qualified", "Adverse", "Disclaimer"],
-          answer: [0, 1, 1],
-          why: "Inadequate disclosure is a misstatement: qualified if not pervasive, adverse if pervasive. A wrong basis is a pervasive misstatement, so adverse; a disclaimer is for lack of evidence.",
+          stem: "Suppose events at Ludgrove Co had turned out differently. Match each case to the auditor's opinion.",
+          rows: ["Ashfell Bank signs the $2m loan, and the auditor agrees no material uncertainty remains", "The directors will not extend their forecast beyond March 20X7 and no other evidence exists; possible effects material but not pervasive", "The directors refuse to provide any forecast and no other evidence exists; possible effects material and pervasive"],
+          cols: ["Unmodified", "Qualified", "Disclaimer"],
+          answer: [0, 1, 2],
+          why: "With the doubt resolved the opinion is unmodified. A refusal to extend or provide the assessment limits the evidence: qualified if the possible effects are material but not pervasive, a disclaimer if pervasive.",
           rev: []
         }
       ],
@@ -1237,9 +1237,11 @@
             { p: "Directors: assess whether Tidewell can continue as a going concern and whether the going concern basis is appropriate.", m: 1 },
             { p: "Directors: the assessment should cover at least twelve months from the year end (30 June 20X6), as IFRS requires.", m: 1 },
             { p: "Directors: disclose in the financial statements any material uncertainty that may cast significant doubt on the ability to carry on.", m: 1 },
+            { p: "Directors: if they conclude Tidewell is not a going concern, use another basis and disclose that fact, the basis and the reason.", m: 1 },
             { p: "Auditor: obtain sufficient appropriate evidence on whether the directors' use of the going concern basis is appropriate.", m: 1 },
             { p: "Auditor: conclude whether a material uncertainty exists and whether disclosures are adequate, and report as ISA 570 requires.", m: 1 },
             { p: "Auditor: evaluate the directors' assessment over the same period and ask them to extend it if it is under twelve months; ask about events beyond it.", m: 1 },
+            { p: "Auditor: remain alert throughout the audit for events or conditions that may cast doubt, and tell those charged with governance of any found.", m: 1 },
             { p: "Auditor: cannot predict the future, so the report is no guarantee that the company will continue.", m: 1 }
           ],
           model: "The directors of Tidewell are responsible for assessing whether the company can continue as a going concern and so whether the going concern basis of preparation is appropriate. IFRS requires that assessment to look at least twelve months ahead from the year end of 30 June 20X6, using all information available. Where events or conditions cast significant doubt and a material uncertainty exists, the directors must disclose it clearly in the financial statements. The auditor's responsibility under ISA 570 is to obtain sufficient appropriate evidence about whether the directors' use of the going concern basis is appropriate and to conclude whether a material uncertainty exists, then report accordingly. The auditor evaluates the directors' assessment over the same period, asks them to extend it if it covers less than twelve months, and enquires about events beyond it. The auditor cannot predict future events, so an auditor's report with no reference to going concern is not a guarantee that Tidewell will survive.",
@@ -1259,7 +1261,7 @@
             { p: "Loss of main battery supplier; the new supplier costs 18% more and demands payment in advance, increasing costs and cash needed.", m: 1 },
             { p: "Late payment of payroll taxes and a penalty: shows Tidewell cannot pay creditors when due, and the tax authority may take action.", m: 1 },
             { p: "Uninsured legal claim of $1.2m that may succeed: an outflow Tidewell could not easily fund.", m: 1 },
-            { p: "Forecast relies on a further $2.0m bank loan not yet agreed and on 12% growth despite a 27% fall: without it, finance for the new product may be unavailable.", m: 1 },
+            { p: "Forecast relies on a further $2.0m bank loan not yet agreed, an unproven January launch and 12% growth despite a 27% fall: without the loan, finance for the new product may be unavailable.", m: 1 },
             { p: "No dividend proposed after $0.8m last year: suggests the directors are short of cash.", m: 1 }
           ],
           model: "Tidewell has lost Spokeway, which took 40% of its output, and faces two cheaper rival brands. Revenue has fallen by 27% to $21.6m and price cuts will keep squeezing margins, so future cash inflows are likely to fall further. Gross margin dropped from 27.0% to 18.1%, and the company made a loss before interest of $650,000 against a profit of $3.1m last year, so it is not covering its costs. Operating cash flow was negative at $1.45m, so the business is using cash rather than generating it. Current assets of $7.3m are below current liabilities of $8.1m, giving a current ratio of 0.90, so short-term debts cannot be met from current assets; this also breaches the covenant of 1.2 times. Interest is not covered at all, against a covenant of 2.5 times; both breaches may let the bank demand repayment of the whole $6.0m loan. The overdraft of $2.75m is close to its $3.0m limit, repayable on demand and due for review in September, so the bank could withdraw it, and the $1.5m instalment due on 31 October may not be payable. The main battery supplier has failed and its replacement charges 18% more and demands payment in advance, which raises costs and the cash needed. Payroll taxes were paid late, showing Tidewell cannot pay its debts as they fall due. Finally, the uninsured $1.2m legal claim may succeed, an outflow the company could not easily fund.",
@@ -1278,6 +1280,8 @@
             { p: "Enquire of Tidewell's lawyers about the $1.2m claim, its likely outcome and timing, and read correspondence with the insurer.", m: 1 },
             { p: "Review board minutes after the year end for plans, finance talks and further problems such as lost customers.", m: 1 },
             { p: "Check the launch plan for the folding bicycle: costs, timetable and any customer orders, to judge whether it is feasible.", m: 1 },
+            { p: "Perform sensitivity analysis on the key assumptions (growth, margin, timing of the $2.0m loan) to see how much headroom remains under the $3.0m overdraft limit.", m: 1 },
+            { p: "Discuss the directors' other plans to deal with the doubts, such as cost cuts or asset sales, and assess whether they are feasible.", m: 1 },
             { p: "Check the new battery supplier's terms (18% higher, payment in advance) are reflected in the forecast.", m: 1 },
             { p: "Review correspondence with the tax authority about the late payments and penalty, and any further action threatened.", m: 1 },
             { p: "Obtain a written representation on the directors' plans for future action and their feasibility.", m: 1 },

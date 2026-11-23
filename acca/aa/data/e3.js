@@ -122,8 +122,8 @@
         cols: ["Kind", "Examples"],
         rows: [
           { h: "Required by ISA 580", cells: ["Always", "Responsibility for statements, access, all transactions"] },
-          { h: "Required by other ISAs", cells: ["Always, by topic", "Fraud, laws, related parties, later events"] },
-          { h: "More by topic", cells: ["When relevant", "Uncorrected misstatements, claims, estimates, plans"] },
+          { h: "Required by other ISAs", cells: ["Always, by topic", "Fraud, laws, related parties, later events, claims"] },
+          { h: "More by topic", cells: ["When relevant", "Uncorrected misstatements, estimates, going concern plans"] },
           { h: "Specific", cells: ["As needed", "Intentions, such as keeping an asset"] }
         ]
       },
@@ -350,10 +350,10 @@
     {
       id: "e3b-07", o: "e3b", type: "match", marks: 2, diff: 2,
       stem: "Are the following statements about written representations true or false?",
-      rows: ["They can reduce the other audit work needed on a matter", "They are audit evidence", "A refusal to give one may lead the auditor to reconsider management's integrity", "They are more reliable than a confirmation from a bank"],
+      rows: ["They can replace other audit evidence the auditor could expect to be available", "They are audit evidence", "A refusal to give one may lead the auditor to reconsider management's integrity", "They are more reliable than a confirmation from a bank"],
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
-      why: "Representations are evidence but do not reduce the other work needed. A refusal raises questions about integrity. External confirmations are more reliable than management's statements.",
+      why: "Representations are evidence but cannot replace other evidence that should be available. A refusal raises questions about integrity. External confirmations are more reliable than management's statements.",
       rev: []
     },
     {
@@ -421,11 +421,11 @@
     },
     {
       id: "e3b-15", o: "e3b", type: "match", marks: 2, diff: 2,
-      stem: "For each matter at Ruddington Co, would a written representation be a main source of evidence or only support for stronger evidence?",
+      stem: "For each matter at Ruddington Co, would a written representation be one of the auditor's key pieces of evidence, corroborated where possible, or only support for stronger evidence that is available?",
       rows: ["The directors' intention not to sell a subsidiary", "The existence of trade receivables", "The completeness of related party disclosures, where no other record exists"],
-      cols: ["Main source", "Support only"],
+      cols: ["Key evidence", "Support only"],
       answer: [0, 1, 0],
-      why: "Intentions and matters only management knows rely heavily on representations. Receivables can be tested by confirmation and after-date cash, so a representation only supports that evidence.",
+      why: "Intentions and matters only management knows rely heavily on representations, though never on them alone. Receivables can be tested by confirmation and after-date cash, so a representation only supports that evidence.",
       rev: []
     },
     // e3c: when representations are required and what they cover
@@ -608,11 +608,11 @@
         },
         {
           id: "mtq-e3-01-5", type: "mc", marks: 2, diff: 3,
-          stem: "Suppose management refused to confirm that it had provided all relevant information and access. What would the auditor's report contain?",
-          options: ["A qualified opinion", "A disclaimer of opinion", "An adverse opinion", "An unmodified opinion with an Other Matter paragraph"],
-          answer: 1,
-          wrong: { 0: "Refusal of a required representation on responsibilities cannot be confined to one area.", 2: "Adverse is for misstatement, not missing evidence.", 3: "An unmodified opinion is impossible without the required representations." },
-          why: "ISA 580 requires a disclaimer of opinion if management does not provide the representations on its responsibilities, including providing information and access.",
+          stem: "Which evidence would BEST support the representation that the directors intend to keep the supplier shareholding for at least five years?",
+          options: ["Board minutes recording a decision to hold the shares long term", "A confirmation from the supplier of the number of shares Quillbury holds", "The share certificate held by Quillbury", "The dividend received from the supplier in the year"],
+          answer: 0,
+          wrong: { 1: "The supplier can confirm the holding, not the directors' intention to keep it.", 2: "The certificate shows ownership, not how long the shares will be held.", 3: "A dividend shows income received, not the directors' plans." },
+          why: "An intention is known mainly from management, so the auditor looks for records consistent with it, such as board minutes; ownership evidence does not show intention.",
           rev: []
         }
       ],
