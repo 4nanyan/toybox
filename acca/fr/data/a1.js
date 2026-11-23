@@ -643,7 +643,7 @@
     {
       id: "a1c-14", o: "a1c", type: "match", marks: 2, diff: 3,
       stem: "For each arrangement, would reporting it by its legal form alone give a faithful picture?",
-      rows: ["A sale of goods to a customer who takes control on delivery", "A 'sale' of land with a duty to buy it back at a higher price", "Equipment leased for its whole useful life, shown only as rent", "A loan from a bank shown as a current liability"],
+      rows: ["A sale of goods to a customer who takes control on delivery", "A 'sale' of land with a duty to buy it back at a higher price", "Equipment leased for its whole useful life, shown only as rent", "A bank loan shown as a liability"],
       cols: ["Yes", "No"],
       answer: [0, 1, 1, 0],
       why: "Where form and substance agree, as in an ordinary sale or a loan, form is fine. A sale with a duty to repurchase is financing, and a lease over the whole life gives a right-of-use asset and a lease liability under IFRS 16.",
