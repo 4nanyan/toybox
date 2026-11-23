@@ -295,10 +295,10 @@
         "Sampling risk, because the sample may be too small",
         "Control risk, because the ledger may be unreliable",
         "Non-sampling risk, as omitted items cannot be chosen",
-        "Detection risk is removed, because supplier statements are external"
+        "No added risk, as supplier statements are external evidence"
       ],
       answer: 2,
-      wrong: { 0: "A larger sample from the same ledger still could not find suppliers left out of it.", 1: "Control risk is the client's controls failing; the issue here is the auditor's choice of population.", 3: "External evidence is reliable, but testing the wrong population leaves the omission undetected." },
+      wrong: { 0: "A larger sample from the same ledger still could not find suppliers left out of it.", 1: "Control risk is the client's controls failing; the issue here is the auditor's choice of population.", 3: "Supplier statements are reliable, but testing the wrong population still leaves the omission undetected." },
       why: "A liability left out of the ledger cannot be selected from the ledger, so the procedure cannot meet its objective. Using an inappropriate population is a non-sampling risk; the population should be suppliers generally, such as the list of all suppliers or after-date payments.",
       rev: []
     },
@@ -596,14 +596,14 @@
       id: "d3b-13", o: "d3b", type: "match", marks: 2, diff: 2,
       stem: "Are the following statements about statistical sampling true or false?",
       rows: [
-        "Items must be chosen at random",
+        "Items are chosen by a random-based method, such as random numbers or a random start",
         "Haphazard selection is acceptable",
         "Results are evaluated using probability theory",
         "Professional judgement plays no part"
       ],
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
-      why: "Statistical sampling needs random selection and probability-based evaluation. Haphazard selection is not random enough, and judgement is still needed, for example in setting tolerable misstatement and deciding how to respond to errors.",
+      why: "Statistical sampling needs random-based selection (random, systematic with a random start, or monetary unit) and probability-based evaluation. Haphazard selection is not random enough, and judgement is still needed, for example in setting tolerable misstatement and deciding how to respond to errors.",
       rev: []
     },
     {
@@ -886,13 +886,13 @@
       stem: "Lindcrest Co's receivables were stratified. All six balances over $200,000 were tested, revealing an actual misstatement of $4,000. The rest of the population is $900,000; a sample worth $100,000 from it held errors of $1,500. What is the total projected misstatement?",
       options: ["$13,500", "$17,500", "$5,500", "$49,500"],
       answer: 1,
-      wrong: { 0: "This leaves out the $4,000 actual error in the balances tested 100%.", 2: "This adds the errors found without projecting the sampled stratum.", 3: "This wrongly projects the $4,000 as if the large balances were sampled too." },
+      wrong: { 0: "This leaves out the $4,000 actual error in the balances tested 100%.", 2: "This adds the errors found without projecting the sampled stratum.", 3: "This projects both errors over the $900,000, as if the $4,000 came from the sample." },
       why: "Errors in items tested 100% are actual and added as they are ($4,000). The sampled stratum is projected: $1,500 ÷ $100,000 = 1.5%; 1.5% x $900,000 = $13,500. Total = $17,500.",
       rev: []
     },
     {
       id: "d3d-08", o: "d3d", type: "mc", marks: 2, diff: 2,
-      stem: "Consider these statements about evaluating a sample.\n1. In a test of controls, the deviation rate in the sample is used as the projected rate for the population.\n2. An anomaly need not be corrected, because it is not representative.\nWhich of the statements is/are correct?",
+      stem: "Consider these statements about evaluating a sample.\n1. In a test of controls, the deviation rate in the sample is used as the projected rate for the population.\n2. Once a misstatement is proved to be an anomaly, it can be left out of the misstatements recorded and need not be corrected.\nWhich of the statements is/are correct?",
       options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: an anomaly is still a misstatement and is corrected or recorded.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: no separate projection is needed for a test of controls." },

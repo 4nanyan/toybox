@@ -177,7 +177,7 @@
       answer: [1, 3],
       wrong: { 0: "Confirmations are substantive procedures giving evidence about balances.", 2: "Re-performance is used in tests of controls and substantive work, not named as a risk assessment procedure.", 4: "Recalculation is a substantive procedure." },
       why: "ISA 315 names three kinds of risk assessment procedure: inquiries of management and others, analytical procedures, and observation and inspection.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4a-02", o: "b4a", type: "mc", marks: 2, diff: 1,
@@ -191,7 +191,7 @@
       answer: 1,
       wrong: { 0: "Structure, ownership and governance are required, not least to identify related parties.", 2: "The reporting framework and accounting policies are required.", 3: "Performance measures are required, as pressure to meet them can lead to misstatement." },
       why: "ISA 315 covers the entity, its environment, its reporting framework and its performance measures. Shareholders' private investments are outside the entity and not needed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4a-03", o: "b4a", type: "mc", marks: 2, diff: 1,
@@ -205,7 +205,7 @@
       answer: 3,
       wrong: { 0: "Advice may follow, but it is not the purpose under ISA 315.", 1: "The fee is agreed at acceptance and is not the purpose of the understanding.", 2: "Risk assessment alone does not give sufficient appropriate evidence for the opinion." },
       why: "The understanding is the basis for identifying and assessing risks of material misstatement and for designing further audit procedures that respond to them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4a-04", o: "b4a", type: "match", marks: 2, diff: 2,
@@ -219,7 +219,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "The understanding is refreshed every year and through the audit. ISA 315 requires a team discussion and encourages inquiries beyond finance. Prior year knowledge may be used only after checking it is still relevant.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4a-05", o: "b4a", type: "mc", marks: 2, diff: 1,
@@ -228,7 +228,7 @@
       answer: 2,
       wrong: { 0: "Inspection means examining records, documents or assets, not watching a process.", 1: "Inquiry means asking people for information.", 3: "Recalculation checks the arithmetic of documents or records." },
       why: "Observation is watching a process or procedure being carried out by others, here the receipt of goods.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4a-06", o: "b4a", type: "mc", marks: 2, diff: 2,
@@ -242,7 +242,7 @@
       answer: 3,
       wrong: { 0: "Budgets matter to the firm but are not the required discussion.", 1: "The report's wording is decided at the end of the audit.", 2: "Acceptance is decided before the engagement, not in the planning discussion." },
       why: "ISA 315 requires a discussion among key team members of how the entity's financial statements are open to material misstatement, including through fraud.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4a-07", o: "b4a", type: "mc", marks: 2, diff: 2,
@@ -256,7 +256,7 @@
       answer: 2,
       wrong: { 0: "The direction of the effect matters, but so do the reasons and whether the policy fits the framework.", 1: "Bonuses may raise a risk, but the understanding must cover the reasons and appropriateness of the change.", 3: "Last year's records are not the point; the change must be understood and evaluated." },
       why: "ISA 315 requires an understanding of the entity's accounting policies and the reasons for any changes, and whether they are appropriate and consistent with the framework.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4a-08", o: "b4a", type: "mr", marks: 2, diff: 2,
@@ -271,7 +271,7 @@
       answer: [1, 3],
       wrong: { 0: "The team's experience concerns the audit firm, not the entity's environment.", 2: "Sample sizes are part of the auditor's response, not the entity's environment.", 4: "The firm's fees do not describe the entity's environment." },
       why: "ISA 315 requires an understanding of industry factors, such as competition, and regulatory factors, such as product rules, as they affect risks of misstatement.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4a-09", o: "b4a", type: "mc", marks: 2, diff: 2,
@@ -285,7 +285,7 @@
       answer: 0,
       wrong: { 1: "Design does not affect how transactions are recorded.", 2: "Browsing without buying creates no transactions.", 3: "Directors' views do not show how sales are recorded." },
       why: "Understanding the business model includes how the entity uses IT. Where all sales pass through IT, the auditor must understand how they are captured and recorded to assess the risks.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4a-10", o: "b4a", type: "mc", marks: 2, diff: 2,
@@ -299,7 +299,7 @@
       answer: 3,
       wrong: { 0: "Motivation is not an audit matter; the pressure it creates is.", 1: "A target creates pressure, so it is a reason for more scepticism, not reliance.", 2: "Targets make revenue riskier, not easier to audit." },
       why: "ISA 315 requires an understanding of the measures used to judge performance, because pressure to meet them can lead management to misstate results.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4a-11", o: "b4a", type: "mc", marks: 2, diff: 2,
@@ -308,7 +308,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: risk assessment finds risks; further procedures provide the evidence.", 2: "Statement 2 is wrong.", 3: "Statement 1 is correct: ISA 315 expects inquiries of internal audit where it exists." },
       why: "Inquiries of internal audit are a useful risk assessment procedure. But risk assessment procedures do not by themselves give enough evidence; tests of controls and substantive procedures do.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4a-12", o: "b4a", type: "mc", marks: 2, diff: 2,
@@ -322,7 +322,7 @@
       answer: 0,
       wrong: { 1: "Marketing material shows how the client presents itself, not past audit issues.", 2: "Trade press covers the industry, not this client's past audits.", 3: "A budget looks forward and says nothing about past audit findings." },
       why: "The predecessor's working papers record the risks, misstatements and issues found in earlier audits, and may be reviewed with the client's permission.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4a-13", o: "b4a", type: "mc", marks: 2, diff: 2,
@@ -336,7 +336,7 @@
       answer: 1,
       wrong: { 0: "Dividends per shareholder are not part of the risk assessment.", 2: "Board appointments are the members' matter, not the auditor's.", 3: "Directors' personal tax is outside the audit of the entity." },
       why: "Ownership and governance show who controls the entity, so who its related parties are, and whether those charged with governance oversee management effectively.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4a-14", o: "b4a", type: "match", marks: 2, diff: 2,
@@ -350,7 +350,7 @@
       cols: ["Reporting framework", "Ownership and governance", "Performance measures", "Industry and regulation"],
       answer: [1, 3, 0, 2],
       why: "Board control is ownership and governance; a price cap is a regulatory factor; IFRS and a policy change concern the reporting framework; a reward for sales growth is a performance measure.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4a-15", o: "b4a", type: "mc", marks: 2, diff: 3,
@@ -364,7 +364,7 @@
       answer: 1,
       wrong: { 0: "Board minutes are a key source of information about the client.", 2: "Industry statistics are a normal public source.", 3: "A tour of the premises helps the auditor understand operations." },
       why: "Information gained from auditing another client is confidential to that client under the IESBA Code and may not be used for Thornaby's audit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // b4b: analytical procedures
@@ -380,7 +380,7 @@
       answer: 2,
       wrong: { 0: "That is recalculation.", 1: "That is inquiry; analytical procedures study relationships in the data.", 3: "That is external confirmation." },
       why: "ISA 520 describes analytical procedures as evaluating financial information through plausible relationships among financial and non-financial data, and investigating what does not fit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4b-02", o: "b4b", type: "match", marks: 2, diff: 1,
@@ -393,7 +393,7 @@
       cols: ["Required", "Optional"],
       answer: [0, 1, 0],
       why: "ISA 315 requires analytical procedures for risk assessment, and ISA 520 requires them in the overall review. As substantive procedures they are a choice, used where suitable.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4b-03", o: "b4b", type: "mc", marks: 2, diff: 1,
@@ -407,7 +407,7 @@
       answer: 0,
       wrong: { 1: "Planning procedures use rough data and find risks; they do not give the evidence for the opinion.", 2: "No procedure shows statements free from all error.", 3: "Analytical procedures do not replace tests of controls where the auditor plans to rely on controls." },
       why: "At planning, analytical procedures help identify unusual changes, or a lack of expected change, that point to areas where the statements may be misstated.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4b-04", o: "b4b", type: "mr", marks: 2, diff: 1,
@@ -422,7 +422,7 @@
       answer: [1, 3],
       wrong: { 0: "This is external confirmation.", 2: "This is inspection, often as a test of controls.", 4: "This is a test count, a form of inspection." },
       why: "Comparing a ratio with the prior year and building an expectation of payroll from staff and pay data both study relationships in the data, so both are analytical procedures.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4b-05", o: "b4b", type: "mc", marks: 2, diff: 2,
@@ -436,7 +436,7 @@
       answer: 1,
       wrong: { 0: "Both gross margin and the budget are financial data.", 2: "The current ratio uses only financial figures.", 3: "Costs and revenue are both financial data." },
       why: "Floor space is non-financial data. Relating revenue to it lets the auditor build an expectation and compare shops or years.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4b-06", o: "b4b", type: "mc", marks: 2, diff: 2,
@@ -450,7 +450,7 @@
       answer: 2,
       wrong: { 0: "Better management is possible, but the auditor cannot assume it without evidence.", 1: "A lack of expected change is itself a warning sign.", 3: "The auditor cannot dismiss independent data that does not fit the client's figures." },
       why: "Where an expected change does not appear, the figures may be misstated, for example by overstated revenue or inventory. The auditor investigates and corroborates.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4b-07", o: "b4b", type: "mc", marks: 2, diff: 2,
@@ -464,7 +464,7 @@
       answer: 1,
       wrong: { 0: "An explanation alone is not sufficient evidence.", 2: "A change can point to a material misstatement well below twice materiality.", 3: "There is no reason to report an unexplained change to shareholders." },
       why: "ISA 520 requires the auditor to investigate fluctuations that do not fit, by inquiring of management and getting evidence that supports the answer, such as invoices showing capital items charged to repairs.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4b-08", o: "b4b", type: "mc", marks: 2, diff: 1,
@@ -473,7 +473,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: units sold or staff numbers are often used.", 1: "Statement 1 is also correct: final figures are not available at planning.", 3: "Both statements are correct." },
       why: "At planning the final figures do not yet exist, so draft or management figures are used. Relationships with non-financial data are a valuable part of analytical procedures.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4b-09", o: "b4b", type: "mr", marks: 2, diff: 3,
@@ -488,7 +488,7 @@
       answer: [0, 3],
       wrong: { 1: "Speed of production says nothing about reliability, and data from those under pressure is less reliable.", 2: "Totals for the whole company are less precise than data broken down by month or location.", 4: "Management's own expectation is not independent evidence." },
       why: "ISA 520 asks the auditor to consider the reliability of the data, including its source and the controls over its preparation. Independent sources and tested controls increase reliability.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4b-10", o: "b4b", type: "mc", marks: 2, diff: 2,
@@ -502,7 +502,7 @@
       answer: 2,
       wrong: { 0: "A budget gives an expectation even for a new business.", 1: "Industry data gives a benchmark where there is no history.", 3: "Monthly figures and units sold can be compared within the period." },
       why: "A business with no prior year has no comparatives, so a year-on-year comparison is not possible. Budgets, industry data and non-financial relationships still work.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4b-11", o: "b4b", type: "mc", marks: 2, diff: 2,
@@ -516,7 +516,7 @@
       answer: 3,
       wrong: { 0: "Planning next year's audit is a separate process.", 1: "Materiality is set at planning and revised as needed, not by the overall review.", 2: "Continuance is decided separately under the firm's quality management." },
       why: "ISA 520 requires analytical procedures near the end to help the auditor form an overall conclusion on whether the statements are consistent with its understanding.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4b-12", o: "b4b", type: "mc", marks: 2, diff: 2,
@@ -530,7 +530,7 @@
       answer: 0,
       wrong: { 1: "Matching the industry does not prove figures are right.", 2: "Industry and prior year comparisons are used together.", 3: "Industry averages do not set accounting policies." },
       why: "Industry data gives an outside benchmark. A client that differs sharply from its peers, without a clear reason, may have misstated figures.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4b-13", o: "b4b", type: "match", marks: 2, diff: 3,
@@ -544,7 +544,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "Where the response to a significant risk is substantive only, it must include tests of details. Non-financial data and unexpected stability are both useful signals. Planning procedures can be broad; substantive ones must be precise.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4b-14", o: "b4b", type: "mc", marks: 2, diff: 2,
@@ -558,7 +558,7 @@
       answer: 3,
       wrong: { 0: "The ledger cannot be its own expectation.", 1: "This drops a zero: 120 x $30,000 = $3,600,000.", 2: "120 x $30,000 is $3.6m, not $4.1m." },
       why: "An expectation of 120 x $30,000 = $3.6m differs from the ledger by $0.5m, so the auditor asks why, for example overtime or bonuses, and corroborates the answer.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4b-15", o: "b4b", type: "mc", marks: 2, diff: 2,
@@ -572,7 +572,7 @@
       answer: 2,
       wrong: { 0: "Non-financial data is often used.", 1: "ISA 315 requires them at planning.", 3: "Any suitably skilled team member may perform them." },
       why: "An analytical procedure flags a relationship that does not fit; the cause must then be found and supported with other evidence.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // b4c: ratios and risk
@@ -582,7 +582,7 @@
       answer: { value: 49, dp: 0, unit: "days" },
       steps: ["Receivables days = trade receivables ÷ credit sales x 365.", "$1,460,000 ÷ $10,950,000 x 365 = 48.7, so 49 days."],
       why: "Receivables days compare the year-end balance with credit sales to show how long customers take to pay.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4c-02", o: "b4c", type: "num", marks: 2, diff: 1,
@@ -590,7 +590,7 @@
       answer: { value: 30, dp: 1, unit: "%" },
       steps: ["Gross profit = $8,000,000 − $5,600,000 = $2,400,000.", "Gross margin = $2,400,000 ÷ $8,000,000 x 100 = 30.0%."],
       why: "Gross margin is gross profit as a percentage of revenue.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4c-03", o: "b4c", type: "num", marks: 2, diff: 1,
@@ -598,7 +598,7 @@
       answer: { value: 50, dp: 0, unit: "days" },
       steps: ["Inventory days = inventory ÷ cost of sales x 365.", "$900,000 ÷ $6,570,000 x 365 = 50.0, so 50 days."],
       why: "Inventory is held at cost, so it is compared with cost of sales.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4c-04", o: "b4c", type: "mc", marks: 2, diff: 2,
@@ -612,7 +612,7 @@
       answer: 1,
       wrong: { 0: "Receivables days say nothing about payables.", 2: "Inventory is tested by inventory days, not receivables days.", 3: "Late recording would usually lower receivables, not raise the collection period." },
       why: "With unchanged terms, slower collection suggests some debts may be irrecoverable, so receivables may be overstated (valuation). Fictitious sales are another possibility.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4c-05", o: "b4c", type: "mc", marks: 2, diff: 2,
@@ -626,7 +626,7 @@
       answer: 2,
       wrong: { 0: "Customer payment is shown by receivables days.", 1: "Paying suppliers is shown by payables days.", 3: "Slower inventory turnover with falling volumes does not suggest early revenue." },
       why: "Goods held much longer while sales fall suggests slow-moving or obsolete lines, which IAS 2 requires to be written down to net realisable value.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4c-06", o: "b4c", type: "mc", marks: 2, diff: 2,
@@ -640,7 +640,7 @@
       answer: 0,
       wrong: { 1: "Understated revenue would lower the margin, not raise it.", 2: "Understated closing inventory raises cost of sales and lowers the margin.", 3: "Overstated cost of sales would lower the margin." },
       why: "With prices and costs unchanged, a higher margin is unexpected. It could come from overstated sales or closing inventory, or costs left out of cost of sales.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4c-07", o: "b4c", type: "mc", marks: 2, diff: 2,
@@ -654,7 +654,7 @@
       answer: 3,
       wrong: { 0: "Double-counted invoices would raise payables days, not lower them.", 1: "Receivables are not measured by payables days.", 2: "Nothing in the ratio points to cash." },
       why: "If Fennick pays as before, a lower payables balance suggests purchase invoices are missing at the year end, a completeness risk over payables.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4c-08", o: "b4c", type: "num", marks: 2, diff: 1,
@@ -662,7 +662,7 @@
       answer: { value: 46, dp: 0, unit: "days" },
       steps: ["Payables days = trade payables ÷ purchases x 365.", "$730,000 ÷ $5,840,000 x 365 = 45.6, so 46 days."],
       why: "Payables days compare the year-end balance with purchases to show how long the entity takes to pay.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4c-09", o: "b4c", type: "num", marks: 2, diff: 1,
@@ -670,7 +670,7 @@
       answer: { value: 1.5, dp: 2, unit: ": 1" },
       steps: ["Current ratio = current assets ÷ current liabilities.", "$3,300,000 ÷ $2,200,000 = 1.50."],
       why: "The current ratio measures the ability to meet short-term debts from current assets.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4c-10", o: "b4c", type: "mc", marks: 2, diff: 2,
@@ -684,7 +684,7 @@
       answer: 3,
       wrong: { 0: "Nothing in the ratios points to a count error.", 1: "An overdraft repayable on demand is current; misclassification is not suggested here.", 2: "The liquidity ratios do not suggest understated revenue." },
       why: "Sharply weaker liquidity and an overdraft at its limit may cast doubt on the ability to pay debts as they fall due. ISA 570 requires the auditor to consider going concern.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4c-11", o: "b4c", type: "match", marks: 2, diff: 2,
@@ -698,7 +698,7 @@
       cols: ["Completeness of payables", "Going concern", "Valuation of receivables", "Valuation of inventory"],
       answer: [2, 3, 0, 1],
       why: "Slower collection points to bad debts; slower turnover to obsolete inventory; a lower payables period to missing liabilities; profit that does not cover interest to going concern doubt.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4c-12", o: "b4c", type: "mc", marks: 2, diff: 3,
@@ -712,7 +712,7 @@
       answer: 2,
       wrong: { 0: "Faster payment would make receivables grow more slowly than revenue.", 1: "An inventory write-down does not affect receivables.", 3: "Paying suppliers late does not explain higher receivables." },
       why: "Receivables growing three times as fast as revenue may mean sales recorded that did not happen or belong to next year, or debts that are not being collected.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4c-13", o: "b4c", type: "mr", marks: 2, diff: 3,
@@ -727,7 +727,7 @@
       answer: [0, 3],
       wrong: { 1: "Double-counted sales would be a misstatement, and would raise the margin.", 2: "Unrecorded purchases are a misstatement and would raise the margin.", 4: "Overstated closing inventory is a misstatement and lowers cost of sales, raising the margin." },
       why: "Higher input costs not recovered in prices, and a change of sales mix towards cheaper lines, both genuinely lower the margin.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4c-14", o: "b4c", type: "mc", marks: 2, diff: 3,
@@ -736,7 +736,7 @@
       answer: 1,
       wrong: { 0: "This divides by total revenue; cash sales create no receivables and must be left out.", 2: "This divides by cash sales instead of credit sales.", 3: "This multiplies by 12 instead of 365, giving months, not days." },
       why: "Credit sales = $9,125,000 − $1,825,000 = $7,300,000. Receivables days = $1,200,000 ÷ $7,300,000 x 365 = 60 days.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4c-15", o: "b4c", type: "mc", marks: 2, diff: 2,
@@ -750,7 +750,7 @@
       answer: 2,
       wrong: { 0: "Machinery disposals produce gains or losses, not revenue, and nothing suggests sales.", 1: "Nothing suggests the machines are unpaid.", 3: "A charge that falls while assets grow points to understatement, not overstatement." },
       why: "More assets should mean more depreciation. A fall suggests changed useful lives, new assets left out, or errors, so depreciation may be understated and the carrying amount overstated.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -775,7 +775,7 @@
           answer: { value: 35, dp: 1, unit: "%" },
           steps: ["Gross profit = 14,600 − 9,490 = 5,110.", "Gross margin = 5,110 ÷ 14,600 x 100 = 35.0%."],
           why: "Gross margin is gross profit over revenue; it rose from 32.0% in 20X5.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b4-01-2", type: "num", marks: 2, diff: 1,
@@ -783,7 +783,7 @@
           answer: { value: 80, dp: 0, unit: "days" },
           steps: ["Inventory days = inventory ÷ cost of sales x 365.", "2,080 ÷ 9,490 x 365 = 80.0, so 80 days."],
           why: "Inventory days rose from about 50 in 20X5 to 80, pointing to slow-moving goods.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b4-01-3", type: "mc", marks: 2, diff: 2,
@@ -797,7 +797,7 @@
           answer: 0,
           wrong: { 1: "Payables days fell, and the ratio concerns receivables.", 2: "Revenue grew, and slow collection does not suggest understated sales.", 3: "Slower collection does not point to understated inventory." },
           why: "With 30-day terms, 50 days means customers pay late; with no credit controller since June, overdue debts may not be chased and some may be irrecoverable.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b4-01-4", type: "mr", marks: 2, diff: 2,
@@ -812,7 +812,7 @@
           answer: [0, 2],
           wrong: { 1: "Supplier confirmations test payables, not the value of inventory.", 3: "Depreciation of equipment does not address the value of goods held.", 4: "Ownership changes are not linked to the inventory risk." },
           why: "The cancelled order and the rise in inventory days suggest the new range may be worth less than cost. Inquiry and an aged report show how much is at risk and plan the work on net realisable value.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b4-01-5", type: "match", marks: 2, diff: 2,
@@ -826,10 +826,10 @@
           cols: ["True", "False"],
           answer: [1, 0, 0, 1],
           why: "An unexpected margin rise may mean overstated revenue or inventory, and a falling payables period may mean missing invoices. Planning analytical procedures are required, and explanations must be corroborated.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };

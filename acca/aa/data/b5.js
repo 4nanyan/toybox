@@ -138,9 +138,9 @@
         { t: "Money laundering reporting officer", d: "The person in a firm who receives reports of suspected money laundering and decides whether to report them on." }
       ],
       example: {
-        scenario: "Gallowbrook Co runs a chemical plant under a licence from an environmental regulator. During the audit, the team finds a letter from the regulator saying the plant broke its discharge limits and may be fined $350,000. Materiality is $200,000. No provision has been made.",
+        scenario: "Gallowbrook Co runs a chemical plant under a licence from an environmental regulator. During the audit, the team finds a letter from the regulator saying the plant broke its discharge limits and that it intends to fine Gallowbrook $350,000. Materiality is $200,000. No provision has been made.",
         steps: [
-          "The licence is an 'other' law fundamental to the business, so the auditor inspects correspondence with the regulator and found this letter.",
+          "The licence is an 'other' law fundamental to the business, so the auditor inspects correspondence with the regulator, which is how this letter came to light.",
           "Understand the breach and its effect: a fine is likely, and losing the licence could threaten going concern.",
           "Discuss with management and those charged with governance, and ask for a provision or disclosure under IAS 37.",
           "Consider whether the law requires a report to an authority, taking legal advice.",
@@ -176,7 +176,7 @@
       answer: 1,
       wrong: { 0: "A fraud risk calls for more scepticism, not more reliance on management.", 2: "Smaller samples raise detection risk when risk is higher.", 3: "Raising materiality would reduce work at a time when more is needed." },
       why: "ISA 240 and ISA 330 call for overall responses: more experienced and skilled staff, closer supervision, unpredictability in the procedures, and a review of the accounting policies chosen.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5a-02", o: "b5a", type: "mr", marks: 2, diff: 2,
@@ -191,7 +191,7 @@
       answer: [1, 3],
       wrong: { 0: "Confirmations may help with receivables but are not required for every customer to address override.", 2: "Count attendance is not one of the required responses to override.", 4: "Raising materiality is never a response to a higher risk." },
       why: "ISA 240 requires the auditor to test journal entries, review estimates for bias and evaluate the business reason for significant unusual transactions, whatever its assessment of controls.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5a-03", o: "b5a", type: "mc", marks: 2, diff: 2,
@@ -205,7 +205,7 @@
       answer: 2,
       wrong: { 0: "The presumption applies to all entities, not only listed ones.", 1: "That is true of management override, not of revenue recognition.", 3: "The presumption applies whatever the strength of controls." },
       why: "The auditor presumes a risk of fraud in revenue recognition. If it concludes the presumption does not apply, for example for a simple single revenue stream, it must document why.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5a-04", o: "b5a", type: "match", marks: 2, diff: 2,
@@ -219,7 +219,7 @@
       cols: ["Incentive or pressure", "Opportunity", "Attitude or rationalisation"],
       answer: [0, 1, 2, 0],
       why: "Targets and covenants create pressure; a lack of review creates opportunity; a dismissive view of the rules shows an attitude that could justify fraud.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5a-05", o: "b5a", type: "mc", marks: 2, diff: 1,
@@ -233,7 +233,7 @@
       answer: 0,
       wrong: { 1: "Advance notice lets anyone hiding a fraud prepare.", 2: "Repeating the same tests is predictable.", 3: "Testing only large items is exactly what a fraudster would expect." },
       why: "Unpredictable procedures, such as surprise visits, unusual items or different timing, make it harder for someone hiding a fraud to anticipate the audit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5a-06", o: "b5a", type: "mc", marks: 2, diff: 2,
@@ -247,7 +247,7 @@
       answer: 2,
       wrong: { 0: "A fraud may point to others, so the plan and the evidence must be reassessed.", 1: "Withdrawal is considered only in exceptional circumstances.", 3: "Management's conclusions must be evaluated with professional scepticism." },
       why: "ISA 240 requires the auditor to consider what a fraud means for the rest of the audit, including how far it can rely on representations and other evidence.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5a-07", o: "b5a", type: "mr", marks: 2, diff: 1,
@@ -262,7 +262,7 @@
       answer: [1, 3],
       wrong: { 0: "Errors are unintentional, so they are not fraud.", 2: "Customers' breaches of law are not the entity's fraud, and laws are dealt with in ISA 250.", 4: "A poor decision is not a misstatement or a fraud." },
       why: "ISA 240 covers fraudulent financial reporting, which misleads users of the statements, and misappropriation of assets, which is theft hidden in the records.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5a-08", o: "b5a", type: "mc", marks: 2, diff: 2,
@@ -271,7 +271,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct under ISA 240.", 1: "Statement 1 is also correct: pervasive risks need overall responses.", 3: "Both statements are correct." },
       why: "ISA 240 requires overall responses to fraud risks at the statement level and requires assessed fraud risks to be treated as significant risks, with specific responses.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5a-09", o: "b5a", type: "mc", marks: 2, diff: 2,
@@ -285,7 +285,7 @@
       answer: 2,
       wrong: { 0: "Fraud can involve overriding controls, so reliance on controls is weaker.", 1: "Moving work earlier leaves more time for manipulation before the year end.", 3: "The risk is over receivables, so work there must increase." },
       why: "A higher risk lowers acceptable detection risk: more substantive work, larger samples, external evidence such as confirmations, and work at or near the year end.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5a-10", o: "b5a", type: "mc", marks: 2, diff: 2,
@@ -299,7 +299,7 @@
       answer: 0,
       wrong: { 1: "Management makes the estimates, but the auditor must evaluate them, especially under pressure.", 2: "Payroll controls do not address bias in provisions and useful lives.", 3: "Supplier confirmations do not test the estimates." },
       why: "Pressure plus changes that all raise profit suggest management bias. ISA 240 requires a review of estimates for bias, including a look back at how past estimates turned out.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5a-11", o: "b5a", type: "mc", marks: 2, diff: 2,
@@ -313,7 +313,7 @@
       answer: 3,
       wrong: { 0: "Frauds are not always larger; the difference is concealment.", 1: "The auditor must plan to obtain reasonable assurance about fraud as well as error.", 2: "Controls do not always find errors." },
       why: "Fraud involves deliberate efforts to hide it, such as forged documents, collusion or false explanations, which make it harder to detect than unintentional error.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5a-12", o: "b5a", type: "match", marks: 2, diff: 2,
@@ -327,7 +327,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "An audit gives reasonable, not absolute, assurance. Management can override controls, so its fraud is harder to find. Scepticism does not depend on past honesty. A suspected fraud leads to more work and reporting, not an end to the audit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5a-13", o: "b5a", type: "mc", marks: 2, diff: 2,
@@ -341,7 +341,7 @@
       answer: 1,
       wrong: { 0: "Recalculation checks arithmetic, not whether employees are real.", 2: "A fictitious employee may cause too small a change to show in totals.", 3: "Payments to a ghost employee would still agree to the bank." },
       why: "To test for ghost employees, the auditor checks that people paid are real: HR files, contracts, identity and tax records, or meeting staff in person.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5a-14", o: "b5a", type: "mc", marks: 2, diff: 1,
@@ -355,7 +355,7 @@
       answer: 0,
       wrong: { 1: "The discussion sets aside beliefs about management's honesty.", 2: "Fees and budgets are not the purpose of the fraud discussion.", 3: "Staffing details are not the purpose of the discussion." },
       why: "ISA 240 requires the team to discuss how and where the entity's statements may be open to material misstatement from fraud, setting aside any belief that management is honest.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5a-15", o: "b5a", type: "mr", marks: 2, diff: 2,
@@ -370,7 +370,7 @@
       answer: [1, 3],
       wrong: { 0: "A stable, experienced team does not itself create an opportunity.", 2: "Regular internal audit visits reduce opportunity.", 4: "Active oversight reduces opportunity." },
       why: "Cash and small, valuable goods are easy to steal and hide, giving opportunity, one side of the fraud triangle.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // b5b: responsibilities for fraud and error
@@ -386,7 +386,7 @@
       answer: 1,
       wrong: { 0: "The external auditor's duty is reasonable assurance on material misstatement, not prevention.", 2: "Internal audit helps but does not hold the primary responsibility.", 3: "Shareholders own the company but do not run its controls." },
       why: "ISA 240 places the primary responsibility for preventing and detecting fraud on those charged with governance and on management.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5b-02", o: "b5b", type: "mc", marks: 2, diff: 1,
@@ -400,7 +400,7 @@
       answer: 2,
       wrong: { 0: "Designing controls is management's job; doing it would threaten independence.", 1: "The auditor is concerned with material misstatement, not every fraud.", 3: "An audit gives reasonable, not absolute, assurance." },
       why: "The auditor must obtain reasonable assurance that the statements as a whole are free from material misstatement, whether caused by fraud or error.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5b-03", o: "b5b", type: "mc", marks: 2, diff: 2,
@@ -414,7 +414,7 @@
       answer: 3,
       wrong: { 0: "Reporting only to the person involved would not deal with the fraud.", 1: "Shareholders are not the first point of report.", 2: "The finance team reports to management and lacks the authority to act on a director." },
       why: "Where fraud involves management, ISA 240 requires the auditor to communicate it to those charged with governance, who oversee management.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5b-04", o: "b5b", type: "mc", marks: 2, diff: 2,
@@ -428,7 +428,7 @@
       answer: 3,
       wrong: { 0: "Confidentiality can be overridden by law or regulation.", 1: "A legal or regulatory duty, or the public interest, is needed, not just any fraud.", 2: "A legal duty to report does not depend on the client's agreement." },
       why: "ISA 240 and the IESBA Code allow, and law may require, a report to an authority; such a duty overrides confidentiality. The auditor may take legal advice first.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5b-05", o: "b5b", type: "mr", marks: 2, diff: 2,
@@ -443,7 +443,7 @@
       answer: [1, 3],
       wrong: { 0: "The opinion on the statements is the external auditor's.", 2: "The responsibility stays with management and the board.", 4: "No one can guarantee that fraud will not happen." },
       why: "Internal audit helps management by assessing controls against fraud and investigating suspected frauds, reporting to the audit committee. It does not take over management's responsibility.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5b-06", o: "b5b", type: "match", marks: 2, diff: 2,
@@ -457,7 +457,7 @@
       cols: ["Management", "External auditor", "Internal audit"],
       answer: [0, 1, 2, 0],
       why: "Management runs the controls and gives written representations; the external auditor seeks reasonable assurance; internal audit may investigate frauds at the audit committee's request.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5b-07", o: "b5b", type: "mc", marks: 2, diff: 2,
@@ -471,7 +471,7 @@
       answer: 1,
       wrong: { 0: "Management acknowledges its own responsibility, not the auditor's.", 2: "Management cannot limit the auditor's legal duties to report.", 3: "Management cannot make such an absolute claim, and it is not required." },
       why: "Management confirms its responsibility for controls against fraud and that it has disclosed its fraud risk assessment and its knowledge of any fraud or suspected fraud.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5b-08", o: "b5b", type: "mc", marks: 2, diff: 1,
@@ -480,7 +480,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: prevention is management's responsibility.", 2: "Statement 1 is wrong.", 3: "Statement 2 is correct: inherent limitations mean a fraud can be missed." },
       why: "Prevention belongs to management and governance. Because of an audit's inherent limitations, especially concealment, a material fraud may go undetected even in a properly performed audit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5b-09", o: "b5b", type: "mc", marks: 2, diff: 2,
@@ -494,7 +494,7 @@
       answer: 2,
       wrong: { 0: "There is no legal duty here that requires going round the company.", 1: "An immaterial theft is not reported in the auditor's report.", 3: "Fraud found must be communicated even if immaterial." },
       why: "ISA 240 requires fraud found to be communicated promptly to the appropriate level of management. Governance must be told where management or key staff are involved, or the fraud is material.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5b-10", o: "b5b", type: "mc", marks: 2, diff: 3,
@@ -508,7 +508,7 @@
       answer: 3,
       wrong: { 0: "A small fraud is reported, not a reason to withdraw.", 1: "A request to investigate is a separate engagement, not a reason to withdraw.", 2: "A fee change is not a reason under ISA 240." },
       why: "ISA 240 envisages withdrawal, where the law allows it, only in exceptional cases, such as management failing to act on a fraud, so that the auditor can no longer continue.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5b-11", o: "b5b", type: "mc", marks: 2, diff: 2,
@@ -522,11 +522,11 @@
       answer: 3,
       wrong: { 0: "Auditors must consider fraud when planning and performing the audit.", 1: "Many frauds are material; size is not the reason.", 2: "Auditors also perform substantive procedures." },
       why: "Inherent limitations, such as forgery, collusion and management override, mean some material frauds may not be found even when the audit follows the ISAs.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5b-12", o: "b5b", type: "match", marks: 2, diff: 2,
-      stem: "Are the following statements about the auditor and fraud true or false?",
+      stem: "Under ISA 240, are these statements about the external auditor's duties regarding fraud true or false?",
       rows: [
         "The auditor must ask management how it identifies fraud risks",
         "The auditor must ask internal audit whether it knows of any fraud",
@@ -536,7 +536,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "ISA 240 requires inquiries of management and internal audit. Testing every transaction is not required. Confidentiality is overridden only where law, regulation or the public interest calls for it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5b-13", o: "b5b", type: "mc", marks: 2, diff: 2,
@@ -550,7 +550,7 @@
       answer: 0,
       wrong: { 1: "Telling only the person involved would not deal with the fraud.", 2: "Fraud is management's responsibility, not the external auditor's, and internal audit reports within the entity.", 3: "Shareholders are not internal audit's reporting line." },
       why: "Internal audit reports to the audit committee or board, which oversees management and can act on the fraud, for example by disciplinary or legal action.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5b-14", o: "b5b", type: "mc", marks: 2, diff: 1,
@@ -564,7 +564,7 @@
       answer: 3,
       wrong: { 0: "Errors can be large, and frauds small.", 1: "Either may be found by anyone.", 2: "Both can affect amounts and disclosures." },
       why: "The difference is intent: error is an unintentional misstatement, including an omission, while fraud is intentional and involves deception.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5b-15", o: "b5b", type: "mc", marks: 2, diff: 2,
@@ -578,7 +578,7 @@
       answer: 0,
       wrong: { 1: "Preparing journals is a task for staff, under management.", 2: "The opinion is the external auditor's.", 3: "Counting inventory is an operational task." },
       why: "Those charged with governance oversee management's processes for identifying and responding to fraud risks, and the risk that management overrides controls.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // b5c: laws and regulations
@@ -594,7 +594,7 @@
       cols: ["Direct effect on material amounts", "Other laws and regulations"],
       answer: [0, 0, 1, 1],
       why: "Tax and pension law determine amounts in the statements, so they have a direct effect. A licence and safety rules are fundamental to operations but do not set amounts.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5c-02", o: "b5c", type: "mc", marks: 2, diff: 2,
@@ -608,7 +608,7 @@
       answer: 1,
       wrong: { 0: "The auditor is not a lawyer and gives no legal opinion.", 2: "Written representations cannot replace evidence that can be obtained.", 3: "Inquiry alone is the approach for other laws, not direct-effect ones." },
       why: "ISA 250 requires sufficient appropriate evidence about compliance with laws that directly determine material amounts and disclosures, such as tax.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5c-03", o: "b5c", type: "mr", marks: 2, diff: 2,
@@ -623,7 +623,7 @@
       answer: [1, 3],
       wrong: { 0: "Testing every law is not required or possible.", 2: "Breaches are reported to governance and, where required, authorities, not to shareholders in general.", 4: "The auditor does not give opinions on licence renewal." },
       why: "For other laws, the auditor performs specific procedures: inquiries of management and governance about compliance, and inspection of correspondence with the relevant authorities.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5c-04", o: "b5c", type: "mc", marks: 2, diff: 1,
@@ -637,7 +637,7 @@
       answer: 2,
       wrong: { 0: "The auditor is not responsible for preventing non-compliance.", 1: "The regulator enforces the law; the entity must comply.", 3: "Lawyers advise, but the duty to comply is the entity's." },
       why: "ISA 250 puts the responsibility for ensuring compliance on management, overseen by those charged with governance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5c-05", o: "b5c", type: "mc", marks: 2, diff: 2,
@@ -651,7 +651,7 @@
       answer: 1,
       wrong: { 0: "The auditor first gathers information; whether to report outside comes later.", 2: "The opinion depends on the effect on the statements, which must first be judged.", 3: "Resignation is a last resort, not a first step." },
       why: "ISA 250 requires the auditor to understand the act and its circumstances and obtain information to evaluate its effect on the statements, before discussing and reporting it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5c-06", o: "b5c", type: "mc", marks: 2, diff: 2,
@@ -665,7 +665,7 @@
       answer: 2,
       wrong: { 0: "Raising it with the client could amount to tipping off.", 1: "Warning the customer would be tipping off, an offence.", 3: "Suspicions arising in the course of the audit must be reported, whoever is involved." },
       why: "Suspected money laundering is reported internally to the money laundering reporting officer. Telling the client or the customer risks tipping off, which is an offence.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5c-07", o: "b5c", type: "mc", marks: 2, diff: 2,
@@ -674,7 +674,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: an audit cannot detect all non-compliance.", 2: "Statement 1 is wrong.", 3: "Statement 2 is correct under ISA 250." },
       why: "Many breaches have no effect on the statements and fall outside an audit's reach. ISA 250 requires the auditor to tell governance of breaches it finds, unless clearly inconsequential.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5c-08", o: "b5c", type: "mc", marks: 2, diff: 3,
@@ -688,7 +688,7 @@
       answer: 3,
       wrong: { 0: "Reporting only to those involved would not lead to action.", 1: "The auditor cannot wait for an admission before acting.", 2: "A direct letter to shareholders is not the route ISA 250 sets out." },
       why: "Where those charged with governance may be involved, ISA 250 requires communication to the next higher level of authority, such as an audit committee, or, if none exists, legal advice.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5c-09", o: "b5c", type: "mc", marks: 2, diff: 2,
@@ -702,7 +702,7 @@
       answer: 3,
       wrong: { 0: "A probable fine is a liability under IAS 37 whether or not paid.", 1: "An emphasis of matter cannot cure a material misstatement.", 2: "The fine is known, so evidence is not lacking." },
       why: "Under IAS 37 a probable fine for a past breach needs a provision. Leaving out a material liability is a misstatement, leading to a qualified (or, if pervasive, adverse) opinion.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5c-10", o: "b5c", type: "match", marks: 2, diff: 2,
@@ -716,7 +716,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 0],
       why: "A legal duty, or the public interest under NOCLAR, can require or permit a report to an authority, overriding confidentiality. Legal advice helps the auditor decide.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5c-11", o: "b5c", type: "mc", marks: 2, diff: 2,
@@ -730,7 +730,7 @@
       answer: 1,
       wrong: { 0: "Management cannot confirm the auditor's work, and testing every law is not required.", 2: "No one can promise future compliance.", 3: "Regulators do not approve financial statements in this way." },
       why: "ISA 250 requires management to confirm that it has disclosed all known actual or possible non-compliance whose effects should be considered in preparing the statements.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5c-12", o: "b5c", type: "mc", marks: 2, diff: 2,
@@ -744,7 +744,7 @@
       answer: 0,
       wrong: { 1: "Management cannot limit the evidence the auditor needs without consequence.", 2: "The breach is not proved; the problem is a lack of evidence.", 3: "An other matter paragraph does not deal with a limitation on scope." },
       why: "When management prevents the auditor obtaining evidence, the auditor cannot conclude; this is a limitation that leads to a qualified opinion or, if possibly pervasive, a disclaimer.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5c-13", o: "b5c", type: "mr", marks: 2, diff: 2,
@@ -759,7 +759,7 @@
       answer: [1, 3],
       wrong: { 0: "A normal dividend is not an indicator of a breach.", 2: "Paying tax on time indicates compliance.", 4: "A change of bank for better rates is a normal business decision." },
       why: "ISA 250 lists indicators such as regulatory investigations and payments for unspecified services, which could hide bribes or other breaches.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5c-14", o: "b5c", type: "mc", marks: 2, diff: 2,
@@ -773,7 +773,7 @@
       answer: 0,
       wrong: { 1: "The fee is not a matter for the statements.", 2: "The count date is not affected by a licence threat.", 3: "A licence threat does not by itself change the benchmark." },
       why: "Without its licence the entity might not be able to trade, so a threat to it raises doubt about going concern, which the auditor must assess under ISA 570.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5c-15", o: "b5c", type: "mc", marks: 2, diff: 1,
@@ -787,7 +787,7 @@
       answer: 0,
       wrong: { 1: "This is required for direct-effect laws.", 2: "This is required for other laws.", 3: "The auditor must evaluate the effect of any breach found." },
       why: "Preventing non-compliance is management's responsibility. The auditor obtains evidence, performs specific procedures and evaluates effects.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -807,7 +807,7 @@
           answer: 1,
           wrong: { 0: "The permit is fundamental to operations but does not set amounts in the statements.", 2: "A breach could lead to fines or loss of the permit, so it is relevant.", 3: "The permit is not a direct-effect law, and reporting comes only after evaluation." },
           why: "An operating permit is an 'other' law fundamental to the business. ISA 250 requires inquiry of management and governance and inspection of correspondence with the regulator.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b5-01-2", type: "mr", marks: 2, diff: 2,
@@ -822,21 +822,21 @@
           answer: [1, 3],
           wrong: { 0: "The letter concerns compliance, not an opportunity for fraud.", 2: "A bonus is an incentive or pressure, not an opportunity.", 4: "Who issued the permit gives no opportunity for fraud." },
           why: "Unchecked cash handling and a director approving payments with no other review are weaknesses that give opportunity; the bonus is the incentive side of the triangle.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b5-01-3", type: "mc", marks: 2, diff: 2,
           stem: "The team suspects that the 'facilitation' payments may be bribes. What should the team member who noticed them do?",
           options: [
             "Ask Callum Reyes to explain each payment in writing",
-            "Write to the consultant to ask what the payments were for",
-            "Report it under the firm's procedures and to those charged with governance",
+            "Report the payments straight to the police, without telling anyone at the firm",
+            "Report the suspicion to the engagement partner under the firm's procedures",
             "Ignore the payments, as each one of them is well below materiality for the audit"
           ],
           answer: 2,
-          wrong: { 0: "Callum approves the payments himself, so asking him alone may tip off and will not resolve the matter.", 1: "Contacting the consultant could alert those involved.", 3: "Possible bribery matters by nature, whatever the amount." },
-          why: "Suspected non-compliance involving a director is reported through the firm's procedures (including the money laundering reporting officer where relevant) and to governance above the person involved, with legal advice on any outside report.",
-          rev: []
+          wrong: { 0: "Callum approves the payments himself, so asking him may alert him and will not resolve the matter.", 1: "A team member reports within the firm first; the firm decides, with legal advice, whether a report to an authority is required.", 3: "Possible bribery matters by nature, whatever the amount." },
+          why: "A team member reports a suspicion within the firm, to the engagement partner (and to the money laundering reporting officer if money laundering is suspected). The firm then decides whether to tell governance above Callum, unless that would tip off, and whether to report to an authority.",
+          rev: ['fact']
         },
         {
           id: "mtq-b5-01-4", type: "mc", marks: 2, diff: 2,
@@ -850,24 +850,24 @@
           answer: 2,
           wrong: { 0: "There is no head office check, so the controls cannot be relied on.", 1: "Cash sales with no checks are a fraud risk, so work should rise, not fall.", 3: "Management's responsibility does not remove the auditor's duty to respond to fraud risk." },
           why: "Fraud risks are significant risks. The auditor responds with experienced staff and supervision, unpredictable cash checks, tests of journals and more substantive work.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b5-01-5", type: "match", marks: 2, diff: 2,
-          stem: "Are the following statements about responsibilities at Wendmoor true or false?",
+          stem: "Are the following statements about Wendmoor true or false?",
           rows: [
             "Wendmoor's management must ensure it complies with its permit",
             "The auditor must make sure Wendmoor stops storing excess waste",
-            "A probable fine above materiality needs a provision in the statements",
+            "While a material fine is only possible, it needs disclosure, not a provision",
             "The auditor must find every fraud at the depots, however small"
           ],
           cols: ["True", "False"],
           answer: [0, 1, 0, 1],
-          why: "Compliance is management's duty, not the auditor's. A probable fine needs a provision under IAS 37. The auditor seeks reasonable assurance about material misstatement, not every fraud.",
-          rev: []
+          why: "Compliance is management's duty, not the auditor's. Under IAS 37 a fine that is possible but not probable is a contingent liability, disclosed but not provided for. The auditor seeks reasonable assurance about material misstatement, not every fraud.",
+          rev: ['fact']
         }
       ],
-      rev: []
+      rev: ['fact']
     }
   ]
 };

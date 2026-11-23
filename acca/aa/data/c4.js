@@ -9,6 +9,7 @@
         { h: "What a deficiency is", t: "A **deficiency in internal control** exists when a control is designed, put in place or operated so that it cannot prevent, or detect and correct, misstatements in time, or when a **needed control is missing**." },
         { h: "Significant deficiency", t: "A **significant deficiency** is one, or a group of them, that in the auditor's **professional judgement** is important enough to deserve the attention of **those charged with governance** (TCWG)." },
         { h: "Judging significance", t: "Factors include how **likely** it is to lead to a **material misstatement**, the **amounts exposed**, how open the asset is to **fraud**, how **subjective** the area is, and how important the control is." },
+        { h: "Warning signs", t: "Signs of a significant deficiency include **fraud by senior management**, a **misstatement the auditor found that the controls missed**, and **deficiencies reported before but not fixed**." },
         { h: "In writing to TCWG", t: "Under **ISA 265**, significant deficiencies must be reported **in writing** to TCWG on a **timely basis**, often after the interim audit and again at the end, not only when the audit is finished." },
         { h: "To management too", t: "Management at the right level is also told of significant deficiencies, unless that would be **inappropriate** (for example if management may be involved in fraud), and of **other deficiencies** important enough to merit their attention, in writing or orally." },
         { h: "What the letter explains", t: "The written report describes each deficiency and its **possible effects**, and explains that the audit aimed to give an **opinion on the financial statements**, not on the controls, so it reports **only what the audit found**." },
@@ -173,7 +174,7 @@
       answer: 1,
       wrong: { 0: "Significant deficiencies must be reported in writing, and to those charged with governance.", 2: "The auditor's report gives an opinion on the financial statements; it does not list control deficiencies.", 3: "The duty to report significant deficiencies applies whether or not management asks." },
       why: "ISA 265 requires the auditor to communicate significant deficiencies identified during the audit in writing to those charged with governance on a timely basis.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4a-02", o: "c4a", type: "mc", marks: 2, diff: 1,
@@ -182,7 +183,7 @@
       answer: 2,
       wrong: { 0: "A material misstatement is an error in the financial statements, not a weakness in a control.", 1: "Key audit matters are reported in the auditor's report of listed entities; they are not control deficiencies.", 3: "A material uncertainty relates to going concern." },
       why: "ISA 265 defines a significant deficiency by its importance: one the auditor judges worth the attention of those charged with governance.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4a-03", o: "c4a", type: "mr", marks: 2, diff: 2,
@@ -197,7 +198,7 @@
       answer: [0, 2],
       wrong: { 1: "The audit gives no opinion on the effectiveness of internal control, and the letter says so.", 3: "Misstatements are dealt with under ISA 450, not in the deficiency letter.", 4: "The letter is about controls, not about blaming individuals." },
       why: "The letter describes each significant deficiency and its potential effects, and explains that the audit's purpose was an opinion on the financial statements, so the matters reported are only those found.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4a-04", o: "c4a", type: "mc", marks: 2, diff: 2,
@@ -211,7 +212,7 @@
       answer: 2,
       wrong: { 0: "Deficiencies are reported to the client's management and governance, not to the members.", 1: "ISA 265 also requires other deficiencies of sufficient importance to be communicated to management.", 3: "Control deficiencies alone never modify the opinion." },
       why: "Other deficiencies that merit management's attention are communicated to management at the right level; this may be in writing or, where suitable, orally and documented.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4a-05", o: "c4a", type: "match", marks: 2, diff: 2,
@@ -225,7 +226,7 @@
       cols: ["Yes", "No"],
       answer: [0, 0, 1, 0],
       why: "Likelihood of material misstatement, the amounts exposed and how open the assets are to fraud all bear on significance. The audit fee has nothing to do with it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4a-06", o: "c4a", type: "mc", marks: 2, diff: 2,
@@ -234,21 +235,21 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: the audit is not designed to find every deficiency.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct: timely reporting often follows the interim visit." },
       why: "The auditor reports the deficiencies it finds while gaining an understanding and testing controls; it does not search for all of them. Reporting after the interim visit lets weaknesses be fixed earlier.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4a-07", o: "c4a", type: "mc", marks: 2, diff: 3,
-      stem: "The auditor of Stannerby Co finds that the finance director has been overriding the approval of supplier payments, which raises doubts about his integrity. To whom should the significant deficiency be reported?",
+      stem: "The auditor of Stannerby Co, with materiality of $400,000, finds a $640,000 overstatement of revenue that the company's controls did not prevent, or detect and correct. Management has agreed to correct it. How should the auditor treat the control failure under ISA 265?",
       options: [
-        "To the finance director, who should be asked to inform the board",
-        "To the audit committee directly",
-        "To the finance team, so they can stop the override",
-        "To no one until the end of the audit"
+        "As an indicator that there may be a significant deficiency in the controls over revenue",
+        "As proof that no controls over revenue were ever put in place",
+        "As no longer relevant, because management will correct the misstatement",
+        "As a matter for ISA 450 only, as it concerns a misstatement"
       ],
-      answer: 1,
-      wrong: { 0: "Reporting through the person involved would be inappropriate when his integrity is in doubt.", 2: "Junior staff are not the right level and cannot act against a director.", 3: "Significant deficiencies must be communicated on a timely basis." },
-      why: "Management is normally told too, but ISA 265 allows that this may be inappropriate where management's integrity is in question; the matter goes straight to those charged with governance.",
-      rev: []
+      answer: 0,
+      wrong: { 1: "A misstatement shows that controls did not work; it does not prove that none existed.", 2: "Correcting the figure does not remove the weakness that let it through.", 3: "ISA 450 deals with the misstatement itself; the control failure behind it is weighed under ISA 265." },
+      why: "ISA 265 lists, among the indicators of significant deficiencies, a misstatement found by the auditor that the entity's controls did not prevent, or detect and correct. The auditor judges whether it is significant and, if so, reports it in writing.",
+      rev: ["fact"]
     },
     {
       id: "c4a-08", o: "c4a", type: "mc", marks: 2, diff: 1,
@@ -262,7 +263,7 @@
       answer: 3,
       wrong: { 0: "Waiting until after signing could delay action; the standard asks for timely communication.", 1: "ISA 265 sets no fixed number of days.", 2: "The report goes to the client's governance, not to the AGM." },
       why: "ISA 265 requires timely communication; this is often after the interim audit and at the end of the audit, and an urgent matter may be raised at once.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4a-09", o: "c4a", type: "mc", marks: 2, diff: 2,
@@ -276,7 +277,7 @@
       answer: 2,
       wrong: { 0: "Helping management put weaknesses right is a main purpose.", 1: "Informing those charged with governance is what ISA 265 requires.", 3: "The letter is evidence that the communication was made." },
       why: "The report goes to the client, not the shareholders, and it gives no assurance on internal control: it lists the deficiencies the audit happened to find.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4a-10", o: "c4a", type: "mr", marks: 2, diff: 2,
@@ -291,7 +292,7 @@
       answer: [0, 3],
       wrong: { 1: "Working papers still record the deficiency and its effect on the audit.", 2: "The auditor still assesses the area next year and checks the response was carried out.", 4: "The report stays private to the client." },
       why: "Management's response records agreement and a timetable for action, which the auditor can then follow up at the next audit.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4a-11", o: "c4a", type: "mc", marks: 2, diff: 2,
@@ -305,7 +306,7 @@
       answer: 2,
       wrong: { 0: "The report is not filed with a regulator.", 1: "The report on deficiencies never replaces the auditor's report.", 3: "The firm wants management to act; the note only limits who may rely on it." },
       why: "The report is prepared for the client; making clear it is not for third parties, and that the firm accepts no responsibility to them, limits the firm's exposure.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4a-12", o: "c4a", type: "match", marks: 2, diff: 2,
@@ -319,7 +320,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "A missing or ineffective control is a deficiency whether or not an error has happened. Significant ones are reported in writing, and management is told as well as those charged with governance.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4a-13", o: "c4a", type: "mc", marks: 2, diff: 3,
@@ -333,7 +334,7 @@
       answer: 1,
       wrong: { 0: "A significant deficiency still present is reported again in the current year.", 2: "Not acting on a recommendation is not, by itself, a reason to resign.", 3: "The opinion is about the financial statements, not the controls." },
       why: "A significant deficiency that remains is communicated again in the current year's written communication; the auditor may repeat or refer to the earlier description.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4a-14", o: "c4a", type: "mc", marks: 2, diff: 2,
@@ -347,7 +348,7 @@
       answer: 3,
       wrong: { 0: "Deficiencies alone are not a reason to qualify.", 1: "An adverse opinion is for material and pervasive misstatement of the financial statements.", 2: "A disclaimer needs an inability to obtain evidence; here there is enough evidence from other work." },
       why: "The opinion is modified only if the financial statements are materially misstated or enough evidence cannot be obtained. Weak controls usually mean more substantive work, not a modified opinion.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4a-15", o: "c4a", type: "mc", marks: 2, diff: 1,
@@ -361,7 +362,7 @@
       answer: 1,
       wrong: { 0: "Cost alone does not make a working control deficient.", 2: "A plan to automate a working control is not a deficiency.", 3: "Seniority does not matter if the control works." },
       why: "A deficiency exists when a control cannot prevent, or detect and correct, misstatements on time, or when a needed control is missing altogether.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4b-01", o: "c4b", type: "mc", marks: 2, diff: 1,
@@ -375,7 +376,7 @@
       answer: 2,
       wrong: { 0: "'Be more careful' is not a control that can be put in place or tested.", 1: "Refusing credit to everyone would lose business; credit checks are the practical answer.", 3: "A confirmation is an audit procedure, not a control for the company." },
       why: "A good recommendation is specific and practical: an independent credit controller checks and approves new customers, with a limit, before orders are accepted.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4b-02", o: "c4b", type: "mc", marks: 2, diff: 2,
@@ -389,7 +390,7 @@
       answer: 1,
       wrong: { 0: "This only restates the deficiency.", 2: "The implication concerns the business and its financial statements, not the auditor's time.", 3: "This is the recommendation, not the implication." },
       why: "The implication is the consequence: without a match, invoices for goods not received, or not received in full, can be paid and recorded as purchases.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4b-03", o: "c4b", type: "mr", marks: 2, diff: 1,
@@ -404,7 +405,7 @@
       answer: [0, 2],
       wrong: { 1: "General wording, such as 'improve controls', cannot be acted on.", 3: "New software is only sometimes the right answer.", 4: "More staff is often impractical, especially for a small client." },
       why: "Recommendations should be specific, naming who does what and when, and practical: they should cost no more than the risk they address.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4b-04", o: "c4b", type: "match", marks: 2, diff: 1,
@@ -417,7 +418,7 @@
       cols: ["Deficiency", "Implication", "Recommendation"],
       answer: [1, 2, 0],
       why: "The deficiency states what is wrong (the clerk can change limits); the implication its effect (sales to bad payers); the recommendation the fix (limits changed only by the credit controller, with review).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4b-05", o: "c4b", type: "mc", marks: 2, diff: 2,
@@ -431,7 +432,7 @@
       answer: 2,
       wrong: { 0: "An owner's monthly review is cheap and effective in a small business.", 1: "Two of three staff opening the post is achievable.", 3: "Checking invoices to delivery notes needs no extra staff." },
       why: "Recommendations must suit the client's size. An internal audit department would cost far more than the risk in a three-person office, so it is impractical.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4b-06", o: "c4b", type: "mc", marks: 2, diff: 1,
@@ -445,7 +446,7 @@
       answer: 1,
       wrong: { 0: "Bank fees are not affected by internal reviews.", 2: "Review does not affect preparation time.", 3: "A bank confirmation can still be obtained." },
       why: "Without review, mistakes or a manipulated reconciliation hiding missing cash may go unnoticed, so cash could be misstated or lost.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4b-07", o: "c4b", type: "mc", marks: 2, diff: 1,
@@ -454,7 +455,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: a recommendation proposes a control that fixes the weakness.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: the implication is the consequence of the weakness." },
       why: "The implication explains the effect of the weakness; the recommendation gives a specific control that would remove its cause, not a rewording of it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4b-08", o: "c4b", type: "mc", marks: 2, diff: 1,
@@ -468,7 +469,7 @@
       answer: 2,
       wrong: { 0: "Abolishing petty cash this way is impractical for small office costs.", 1: "A reminder is not a control.", 3: "The auditor's counts are not a client control." },
       why: "Locked storage with one responsible custodian protects the cash and makes it clear who is accountable for any shortfall.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4b-09", o: "c4b", type: "mc", marks: 2, diff: 2,
@@ -482,7 +483,7 @@
       answer: 1,
       wrong: { 0: "This is vague: it does not say what is wrong.", 2: "This is vague and does not identify a weakness.", 3: "This blames people rather than describing a control weakness." },
       why: "A good deficiency is specific and factual, saying exactly which control is missing or not working, so the implication and recommendation can follow from it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4b-10", o: "c4b", type: "mr", marks: 2, diff: 2,
@@ -497,7 +498,7 @@
       answer: [0, 2],
       wrong: { 1: "Revenue is not affected by a lack of asset checks.", 3: "Payables are not affected by asset verification.", 4: "Share capital is not affected." },
       why: "Without physical checks, assets that have been scrapped, lost or stolen stay in the register, overstating assets and depreciation, and losses are never found.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4b-11", o: "c4b", type: "mc", marks: 2, diff: 2,
@@ -511,7 +512,7 @@
       answer: 1,
       wrong: { 0: "Late tax payment is a different weakness.", 2: "Wrong rates relate to control over rate changes.", 3: "Recording overtime relates to timekeeping." },
       why: "If one person can set up employees and process pay, a made-up employee can be added and paid into an account the clerk controls.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4b-12", o: "c4b", type: "match", marks: 2, diff: 2,
@@ -524,7 +525,7 @@
       cols: ["Counts by staff independent of the stores", "Changes approved by a senior manager and a change report reviewed", "Credit notes authorised by the sales manager and numbered"],
       answer: [2, 1, 0],
       why: "Each recommendation deals with the cause: authorised, numbered credit notes; approved bank detail changes with a reviewed report; and counts by staff who do not look after the stock.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4b-13", o: "c4b", type: "mc", marks: 2, diff: 2,
@@ -538,7 +539,7 @@
       answer: 1,
       wrong: { 0: "What competitors do does not decide whether a control suits this client.", 2: "The recommendation is for the client's benefit, not the fee.", 3: "ISAs set rules for auditors, not the controls a client must have." },
       why: "A practical recommendation weighs the cost of the control against the risk it reduces, so that the client will actually put it in place.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4b-14", o: "c4b", type: "mc", marks: 2, diff: 2,
@@ -552,7 +553,7 @@
       answer: 0,
       wrong: { 1: "This restates the deficiency.", 2: "This is the recommendation.", 3: "Accepting orders does not change the inventory recorded." },
       why: "Implications may be for the business as well as the financial statements: accepting orders that cannot be filled damages customer goodwill and future sales.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4b-15", o: "c4b", type: "mc", marks: 2, diff: 2,
@@ -566,7 +567,7 @@
       answer: 3,
       wrong: { 0: "Authorisation by a manager directly addresses the weakness.", 1: "Numbering and reviewing the sequence shows all credit notes are accounted for.", 2: "Matching to returns shows each credit note is genuine." },
       why: "Refusing all credit notes is impractical: genuine returns and errors need them. The weakness is fixed by authorising, numbering and supporting each one.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4c-01", o: "c4c", type: "mc", marks: 2, diff: 1,
@@ -580,7 +581,7 @@
       answer: 2,
       wrong: { 0: "Those who prepare the statements are management or staff; governance oversees them.", 1: "Shareholders own the company but do not oversee it day to day.", 3: "A regulator is outside the entity." },
       why: "Those charged with governance oversee strategic direction and accountability, including the financial reporting process: usually the board or its audit committee.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4c-02", o: "c4c", type: "mr", marks: 2, diff: 2,
@@ -595,7 +596,7 @@
       answer: [0, 2],
       wrong: { 1: "Detail of the items to be tested would make procedures predictable and less effective.", 3: "The auditor does not report on the competence of directors.", 4: "Other clients' fees are confidential and irrelevant." },
       why: "ISA 260 requires communication of the auditor's responsibilities, an overview of planned scope and timing, significant findings and, for listed entities, independence.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4c-03", o: "c4c", type: "mc", marks: 2, diff: 1,
@@ -609,7 +610,7 @@
       answer: 2,
       wrong: { 0: "The communication supplements the auditor's report; it never replaces it.", 1: "The audit does not shift responsibilities; each party keeps its own.", 3: "Fees are agreed in the engagement process, not the aim of ISA 260." },
       why: "ISA 260 seeks a two-way exchange: the auditor shares its approach and findings, and those charged with governance share knowledge that helps the audit and their oversight.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4c-04", o: "c4c", type: "match", marks: 2, diff: 2,
@@ -623,7 +624,7 @@
       cols: ["Yes", "No"],
       answer: [0, 0, 0, 1],
       why: "Significant difficulties and requested representations are significant findings under ISA 260, and ISA 450 requires uncorrected misstatements to be communicated. Other clients' affairs are confidential.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4c-05", o: "c4c", type: "mc", marks: 2, diff: 2,
@@ -637,7 +638,7 @@
       answer: 3,
       wrong: { 0: "ISA 260 requires an independence statement for listed entities.", 1: "Fees are part of it, but the statement covers compliance, relationships and safeguards.", 2: "A list of partners is not what the standard asks for." },
       why: "For listed entities the auditor confirms that the team and firm have complied with relevant ethical requirements on independence, and sets out relationships that may bear on it and the safeguards applied.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4c-06", o: "c4c", type: "mc", marks: 2, diff: 2,
@@ -646,7 +647,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: management keeps its responsibilities.", 2: "Statement 1 is wrong, so both cannot be right.", 3: "Statement 2 correctly describes the form of communication." },
       why: "The audit and its communications do not relieve management or those charged with governance of their responsibilities. Significant findings go in writing where talking about them would not be enough.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4c-07", o: "c4c", type: "mc", marks: 2, diff: 2,
@@ -660,7 +661,7 @@
       answer: 0,
       wrong: { 1: "A serious restriction must go to those charged with governance.", 2: "It is a restriction on the audit, not an independence threat.", 3: "It is raised with those charged with governance first." },
       why: "Significant difficulties, such as delays by management or refusal of information, are significant findings that the auditor communicates to those charged with governance.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4c-08", o: "c4c", type: "mc", marks: 2, diff: 2,
@@ -674,7 +675,7 @@
       answer: 2,
       wrong: { 0: "An overview of scope and timing is required.", 1: "Views on accounting estimates are significant findings.", 3: "Circumstances affecting the report are significant findings." },
       why: "An audit gives reasonable, not absolute, assurance, so no auditor can promise to detect all fraud; the other matters are required communications.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4c-09", o: "c4c", type: "mc", marks: 2, diff: 2,
@@ -688,7 +689,7 @@
       answer: 2,
       wrong: { 0: "Scope and timing describe the plan, not views on accounting practice.", 1: "The terms of engagement are agreed before the audit starts.", 3: "Independence is a separate matter." },
       why: "The auditor's views on significant qualitative aspects of accounting practices, including policies, estimates and disclosures, are among the significant findings ISA 260 requires.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4c-10", o: "c4c", type: "mr", marks: 2, diff: 2,
@@ -703,7 +704,7 @@
       answer: [0, 2],
       wrong: { 1: "The opinion is the auditor's alone.", 3: "Detailed tests are kept from management so they stay unpredictable.", 4: "The engagement letter is still needed." },
       why: "Sharing an overview of scope and timing helps those charged with governance understand the audit and its risks, and invites them to share matters the auditor should consider.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4c-11", o: "c4c", type: "mc", marks: 2, diff: 1,
@@ -717,7 +718,7 @@
       answer: 2,
       wrong: { 0: "Planning matters after the report would be useless.", 1: "The duty does not depend on a request from shareholders.", 3: "Waiting a year would not be timely." },
       why: "ISA 260 requires timely communication: planning matters early in the engagement, and other matters, such as significant difficulties, as soon as practicable.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4c-12", o: "c4c", type: "match", marks: 2, diff: 2,
@@ -731,7 +732,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Oral communications are documented, and in listed companies the audit committee usually acts for the board. Detailed procedures are not shared, and the communication is meant to be two-way.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4c-13", o: "c4c", type: "mc", marks: 2, diff: 3,
@@ -745,7 +746,7 @@
       answer: 1,
       wrong: { 0: "Where all those charged with governance manage the entity, matters need not be communicated again to the same person.", 2: "The members' meeting is not the route for these matters.", 3: "A small company need not have an audit committee." },
       why: "When everyone charged with governance is also involved in managing the entity, matters already communicated to them as management need not be communicated again in their governance role.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4c-14", o: "c4c", type: "mc", marks: 2, diff: 3,
@@ -759,7 +760,7 @@
       answer: 3,
       wrong: { 0: "Inadequate two-way communication must be evaluated and acted on.", 1: "Not replying is not a crime to report.", 2: "Leaving needs proper steps, and would not be done without telling the client." },
       why: "If the two-way communication is not adequate, the auditor evaluates its effect on the risk assessment and its ability to obtain evidence, and may modify the opinion, take legal advice or withdraw.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4c-15", o: "c4c", type: "mc", marks: 2, diff: 1,
@@ -773,7 +774,7 @@
       answer: 2,
       wrong: { 0: "Oral communications must still be documented.", 1: "The time alone does not show what was communicated.", 3: "The record covers the communication, not private views." },
       why: "ISA 260 requires matters communicated orally to be included in the audit documentation, recording when and to whom they were communicated.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [
@@ -794,7 +795,7 @@
           answer: [0, 2],
           wrong: { 1: "Cash takings are small, so the unsigned sheets are unlikely to lead to a material misstatement.", 3: "The chair's question is not a control deficiency.", 4: "Card payments are not a weakness; they reduce cash risk." },
           why: "Unapproved refunds already exceed materiality, and override by a director to benefit a related party points to fraud risk and a weak control environment; both merit the audit committee's attention.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-c4-01-2", type: "mc", marks: 2, diff: 2,
@@ -808,7 +809,7 @@
           answer: 1,
           wrong: { 0: "Reporting through the person involved would be inappropriate when her conduct is in question.", 2: "Club managers are not the right level and have no authority over the director.", 3: "Deficiencies are reported to the client's governance, not to shareholders." },
           why: "Communicating to management may be inappropriate when management's integrity is in doubt, so the matter goes straight to those charged with governance, the audit committee.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-c4-01-3", type: "mc", marks: 2, diff: 1,
@@ -822,7 +823,7 @@
           answer: 3,
           wrong: { 0: "Significant deficiencies must be in writing and timely.", 1: "The auditor's report does not set out control deficiencies.", 2: "They are reported whatever the opinion." },
           why: "ISA 265 requires significant deficiencies to be reported in writing to those charged with governance on a timely basis; reporting after the interim audit lets the company act sooner.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-c4-01-4", type: "match", marks: 2, diff: 1,
@@ -835,7 +836,7 @@
           cols: ["Deficiency", "Implication", "Recommendation"],
           answer: [2, 0, 1],
           why: "The deficiency states the weakness (no approval), the implication its effect (invalid refunds and lost cash) and the recommendation a practical control (approval checked to cancellations).",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-c4-01-5", type: "mc", marks: 2, diff: 2,
@@ -849,10 +850,10 @@
           answer: 0,
           wrong: { 1: "Detailed samples would make tests predictable and are not shared.", 2: "An audit gives reasonable assurance and cannot guarantee that fraud is absent.", 3: "Staff salaries are not a matter for the client." },
           why: "For listed entities ISA 260 requires a written statement that the firm and team have complied with independence requirements, with relationships that bear on independence and the safeguards applied.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   cr: [
@@ -873,7 +874,7 @@
             { p: "The letter explains each deficiency and its possible effects, and that the audit aims at an opinion on the financial statements, so it reports only the deficiencies the audit found.", m: 1 }
           ],
           model: "A deficiency in internal control exists when a control is designed, put in place or operated in a way that means it cannot prevent, or detect and correct, misstatements on a timely basis, or when a control that is needed is missing. A significant deficiency is a deficiency, or a combination of deficiencies, that in the auditor's professional judgement is important enough to merit the attention of those charged with governance. In judging this, the auditor considers how likely the weakness is to lead to a material misstatement, the amounts exposed and the risk of fraud; the weakness that allowed $186,000 to be paid to a fraudster is an obvious example. Under ISA 265 the auditor must report significant deficiencies in writing to those charged with governance, which at Greymarch is the audit committee, on a timely basis, so we will report now, after the interim audit, rather than at the end. Management will also be told, and less serious deficiencies will be raised with management. The letter will describe each deficiency and its possible effects, and explain that our audit is designed to give an opinion on the financial statements, so it reports only the deficiencies we found.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "cr-c4-01-2", type: "write", marks: 12, diff: 2,
@@ -905,7 +906,7 @@
             { p: "Recommendation: each invoice is approved for posting only after a three-way match, and stamped or flagged once paid.", m: 1 }
           ],
           model: "1 Deficiency: any of the four accounts clerks can set up a supplier or change its bank details when a depot manager asks, without checking with the supplier. Implication: payments can be diverted to a fraudster's account, as happened when $186,000 was paid away in September, or to a fictitious supplier. Recommendation: only one authorised person should change supplier details, and only after phoning the supplier on a number already on file to confirm the change; the financial controller should review a weekly report of all changes.\n\n2 Deficiency: the payments clerk prepares the payment list and releases it with the finance director's log-in. Implication: there is no independent authorisation, so the clerk could make any payment, even to herself, and the bank's records would wrongly show the director as approving it. Recommendation: the director should keep his log-in private and change his password now; payments should be released by a second authorised person, with a named deputy when he is away, after checking the list against approved invoices.\n\n3 Deficiency: goods are not counted on arrival or recorded on a goods received note, and invoices are posted without being matched to anything. Implication: Greymarch may pay for goods that were short, faulty or never delivered, overstating purchases and losing cash, and liabilities for goods received may be missed at the year end. Recommendation: yard staff should count and inspect goods and record them on a numbered GRN; the accounts clerk should post an invoice only after matching it with the order and GRN, and unmatched GRNs should be accrued at the month end.\n\n4 Deficiency: the yard gates stay open in working hours and customers' drivers load their own vehicles. Implication: goods can leave without being invoiced, so inventory is lost or overstated and revenue is not collected. Recommendation: the gate should be controlled, with yard staff loading goods and checking each load against the dispatch note before the vehicle leaves.\n\nOther points could be made on the lack of purchase orders (orders should be authorised, numbered and placed with approved suppliers), counting only at the year end (counts on a rota through the year by independent staff) and supplier statements not being reconciled (major suppliers reconciled monthly and reviewed).",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "cr-c4-01-3", type: "write", marks: 4, diff: 2,
@@ -918,13 +919,14 @@
             { p: "Significant matters discussed with management, and the written representations the auditor is requesting.", m: 1 },
             { p: "Uncorrected misstatements and their effect, with a request that they be corrected (ISA 450).", m: 1 },
             { p: "Circumstances that affect the form and content of the auditor's report, such as a modification or an emphasis of matter.", m: 1 },
-            { p: "Matters of independence: required in writing for listed entities and useful for the committee to know in any case.", m: 1 }
+            { p: "Matters of independence: required in writing for listed entities and useful for the committee to know in any case.", m: 1 },
+            { p: "Fraud or suspected fraud found, such as the $186,000 payment diversion, and any non-compliance with laws and regulations.", m: 1 }
           ],
           model: "First, the auditor will explain its responsibilities: it forms and expresses an opinion on the financial statements prepared by management, and the audit does not relieve management or the committee of their own responsibilities. Second, it will give an overview of the planned scope and timing of the audit, including the significant risks it has identified, such as the risk of fraud in supplier payments, without detail that would make its tests predictable. Third, it will report significant findings, including its views on Greymarch's accounting policies, estimates such as the valuation of inventory, and disclosures, and any significant difficulties it met, for example if information was provided late. Fourth, it will tell the committee about uncorrected misstatements and ask for them to be corrected, set out the written representations it is requesting, and explain any circumstances that will affect the form of its report, such as a modified opinion.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     }
   ]
 };

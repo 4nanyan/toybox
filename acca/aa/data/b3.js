@@ -229,7 +229,7 @@
       answer: 1,
       wrong: { 0: "That is the firm's own business or engagement risk, not audit risk.", 2: "An audit looks for material misstatement, not every fraud by employees.", 3: "That is control risk, only one part of audit risk." },
       why: "ISA 200 defines audit risk as the risk of giving an inappropriate opinion when the financial statements are materially misstated. It is a function of the risk of material misstatement and detection risk.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3a-02", o: "b3a", type: "match", marks: 2, diff: 2,
@@ -243,7 +243,7 @@
       cols: ["Inherent risk", "Control risk", "Detection risk"],
       answer: [0, 1, 2, 1],
       why: "Fast-changing fashion stock is open to misstatement before any controls (inherent). No segregation and no review are control failures (control). An undersized sample is the auditor's own risk (detection).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3a-03", o: "b3a", type: "mc", marks: 2, diff: 1,
@@ -257,7 +257,7 @@
       answer: 2,
       wrong: { 0: "Higher detection risk on top of a high risk of misstatement would make audit risk too high.", 1: "Detection risk is set in response to the risk of material misstatement: the two are inversely linked.", 3: "Testing controls affects the assessment of control risk; detection risk can never be removed." },
       why: "To keep audit risk acceptably low, the higher the risk of material misstatement, the lower detection risk must be. The auditor lowers it with more, more reliable and later substantive procedures.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3a-04", o: "b3a", type: "mr", marks: 2, diff: 2,
@@ -272,7 +272,7 @@
       answer: [1, 4],
       wrong: { 0: "Sample size affects detection risk, which belongs to the auditor.", 2: "A missing segregation of duties is a control weakness, so it raises control risk.", 3: "Timing of procedures is part of the auditor's response and affects detection risk." },
       why: "ISA 315 lists complexity, subjectivity, change, uncertainty and susceptibility to misstatement from management bias or fraud as inherent risk factors: they make an item open to misstatement before controls.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3a-05", o: "b3a", type: "mc", marks: 2, diff: 2,
@@ -281,7 +281,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: controls have inherent limitations, such as human error, collusion and override, so control risk is never nil.", 2: "Statement 1 is wrong, as control risk can never be nil.", 3: "Statement 2 is correct: both risks arise from the entity and its control system." },
       why: "Inherent and control risk make up the risk of material misstatement, which belongs to the entity. Control risk always remains to some degree because of the inherent limitations of internal control.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3a-06", o: "b3a", type: "mc", marks: 2, diff: 1,
@@ -290,7 +290,7 @@
       answer: 3,
       wrong: { 0: "Both of these are the auditor's risks; sampling risk is part of detection risk.", 1: "Detection risk is the auditor's risk and is not part of the risk of material misstatement.", 2: "Detection risk is not part of the risk of material misstatement." },
       why: "The risk of material misstatement is the entity's risk before the audit: inherent risk combined with control risk. Detection risk is the separate risk the auditor sets by its procedures.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3a-07", o: "b3a", type: "match", marks: 2, diff: 2,
@@ -304,7 +304,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 0],
       why: "Audit procedures have limits, so detection risk remains. Without tests of controls the auditor cannot rely on them: the risk of material misstatement is taken as equal to inherent risk, not lowered. Sampling risk is part of detection risk, and inherent risk is assessed before controls.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3a-08", o: "b3a", type: "mc", marks: 2, diff: 2,
@@ -313,7 +313,7 @@
       answer: 0,
       wrong: { 1: "The fact concerns the nature of the item, not a failure of the client's controls.", 2: "Detection risk is set by the auditor's procedures, not by the client's transactions.", 3: "Sampling risk is part of detection risk and arises from the auditor's sampling." },
       why: "New, complex instruments valued with a model are open to misstatement before any controls: complexity, change and estimation uncertainty are inherent risk factors.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3a-09", o: "b3a", type: "mc", marks: 2, diff: 1,
@@ -327,7 +327,7 @@
       answer: 0,
       wrong: { 1: "That describes inherent risk.", 2: "That describes control risk.", 3: "That is a business risk of the client." },
       why: "Detection risk is the auditor's own risk: that procedures designed to bring audit risk down do not find a misstatement that exists and could be material.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3a-10", o: "b3a", type: "mc", marks: 2, diff: 2,
@@ -341,7 +341,7 @@
       answer: 3,
       wrong: { 0: "A sample that is not representative of its population is sampling risk.", 1: "A weak credit control process is control risk.", 2: "Complex contracts raise inherent risk." },
       why: "Non-sampling risk is the part of detection risk that arises for any reason other than sampling, such as using an unsuitable procedure or misreading evidence.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3a-11", o: "b3a", type: "mc", marks: 2, diff: 2,
@@ -355,7 +355,7 @@
       answer: 2,
       wrong: { 0: "A recommendation may improve future controls but is not audit evidence and does not change this year's detection risk.", 1: "Raising materiality would mean less work, so more detection risk.", 3: "Relying more on client-produced data without testing it raises detection risk." },
       why: "Detection risk is lowered by changing the nature, timing or extent of substantive procedures. A larger confirmation sample gives more evidence from an external source.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3a-12", o: "b3a", type: "mr", marks: 2, diff: 2,
@@ -370,7 +370,7 @@
       answer: [0, 2],
       wrong: { 1: "Perishable inventory raises inherent risk over its valuation.", 3: "The auditor's sample size affects detection risk.", 4: "Complex contracts raise inherent risk over revenue." },
       why: "Control risk rises when the entity's controls would fail to prevent or catch misstatements: a person approving her own journals and orders accepted without credit checks are both control weaknesses.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3a-13", o: "b3a", type: "mc", marks: 2, diff: 2,
@@ -384,7 +384,7 @@
       answer: 2,
       wrong: { 0: "Some risks, such as a dominant and dishonest director, affect the statements as a whole.", 1: "Most risks relate to particular balances, transactions or disclosures, so they are assessed at assertion level too.", 3: "Disclosures are assessed as well as balances and classes of transactions." },
       why: "ISA 315 asks for risks to be assessed at the financial statement level, which calls for overall responses, and at the assertion level for classes of transactions, balances and disclosures.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3a-14", o: "b3a", type: "mc", marks: 2, diff: 1,
@@ -393,7 +393,7 @@
       answer: 1,
       wrong: { 0: "A business risk threatens the entity's objectives; it is not defined by the inherent risk spectrum.", 2: "A control deficiency is a weakness in a control, not a level of inherent risk.", 3: "Detection risk is the auditor's risk of not finding a misstatement." },
       why: "Under ISA 315 a significant risk is one assessed near the top of the inherent risk spectrum, or one another ISA requires to be treated as such. It needs a specific response.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3a-15", o: "b3a", type: "mc", marks: 2, diff: 3,
@@ -407,7 +407,7 @@
       answer: 1,
       wrong: { 0: "A weak, pressured finance director could affect many balances, so one test of details is not enough.", 2: "The risk is pervasive, not limited to payroll.", 3: "Pressure to report higher profit could misstate the statements, so it is an audit risk that needs a response." },
       why: "A risk tied to management's competence and pressure affects the statements as a whole. ISA 330 calls for overall responses: more experienced staff, closer supervision, more scepticism and unpredictable procedures.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // b3b: identifying audit risks and responses
@@ -423,7 +423,7 @@
       answer: 2,
       wrong: { 0: "The system is for Corvane's own use, so it brings no revenue.", 1: "Nothing suggests the salaries are unpaid; the issue is where they are recorded.", 3: "Capitalising research costs would overstate, not understate, intangible assets." },
       why: "IAS 38 allows development costs to be capitalised only when all its criteria are met. Capitalising costs that fail them overstates intangible assets and understates expenses.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-02", o: "b3b", type: "mc", marks: 2, diff: 2,
@@ -437,22 +437,22 @@
       answer: 3,
       wrong: { 0: "Client documents alone, with no attendance, are weak evidence for a material balance.", 1: "Written representations cannot replace evidence the auditor can obtain by attending.", 2: "Sites should be chosen by risk and size, not by convenience." },
       why: "ISA 501 requires attendance at the count where inventory is material. With many sites, the auditor reviews instructions and attends those with material or higher-risk inventory, perhaps visiting others unannounced.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-03", o: "b3b", type: "mr", marks: 2, diff: 2,
       stem: "Marrowby Co has revalued its land and buildings this year, using an independent valuer. Which TWO are appropriate auditor responses?",
       options: [
-        "Agree that this year's depreciation is based on the old carrying amount",
+        "Agree that depreciation after the revaluation is based on the old carrying amount",
         "Assess the valuer's competence, capabilities and objectivity",
         "Agree that the revaluation surplus is taken to profit for the year",
         "Confirm the properties' fair values directly with the client's bank",
         "Agree that the surplus is recorded in other comprehensive income and the revaluation surplus"
       ],
       answer: [1, 4],
-      wrong: { 0: "After a revaluation, depreciation is based on the revalued amount.", 2: "Under IAS 16 a revaluation gain normally goes to other comprehensive income, not profit.", 3: "A bank is not an independent source of property valuations." },
+      wrong: { 0: "From the date of the revaluation, depreciation is based on the revalued amount.", 2: "Under IAS 16 a revaluation gain normally goes to other comprehensive income, not profit.", 3: "A bank is not an independent source of property valuations." },
       why: "The auditor must judge whether it can rely on the valuer, as management's expert, and check that IAS 16 is applied: the surplus goes through other comprehensive income to the revaluation surplus.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-04", o: "b3b", type: "mc", marks: 2, diff: 1,
@@ -466,7 +466,7 @@
       answer: 0,
       wrong: { 1: "The bonus rewards high revenue this year, so the pressure is to overstate, not understate.", 2: "A revenue bonus gives no reason to collect cash early.", 3: "Nothing suggests the bonus is paid twice." },
       why: "A bonus tied to revenue gives an incentive to make revenue look higher. The risk is over the occurrence and cut-off of sales near the year end.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-05", o: "b3b", type: "match", marks: 2, diff: 2,
@@ -485,7 +485,7 @@
       ],
       answer: [2, 3, 0, 1],
       why: "Each response targets the assertion at risk: the valuation of the receivable, the accuracy of payroll data moved to the new system, the completeness of provisions, and inventory at the lower of cost and net realisable value.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-06", o: "b3b", type: "mc", marks: 2, diff: 2,
@@ -499,7 +499,7 @@
       answer: 0,
       wrong: { 1: "The fee is a commercial matter for the firm, not an audit risk in the financial statements.", 2: "This is not a risk of misstatement in the financial statements.", 3: "Nothing suggests closing inventory is understated, and next year's count does not test this year." },
       why: "In a first-year audit, ISA 510 requires evidence that opening balances are free from material misstatement, for example by reviewing the predecessor's files or testing the balances directly.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-07", o: "b3b", type: "mc", marks: 2, diff: 3,
@@ -513,7 +513,7 @@
       answer: 2,
       wrong: { 0: "A breach does not cancel the debt; the amount owed is unchanged.", 1: "Nothing suggests interest has been double-counted.", 3: "No security deposits are mentioned." },
       why: "If a covenant is breached at the year end and the lender can demand repayment, IAS 1 requires the loan to be classified as current. A breach also raises going concern questions.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-08", o: "b3b", type: "mr", marks: 2, diff: 2,
@@ -528,7 +528,7 @@
       answer: [2, 4],
       wrong: { 0: "Lost market share is a business risk; it becomes an audit risk only if it causes a misstatement.", 1: "Staff turnover is a business risk unless it leads to errors in the records.", 3: "A future rise in rates does not itself misstate this year's statements." },
       why: "An audit risk is a risk of material misstatement in the financial statements. A profit-linked bonus and falling selling prices both threaten particular balances: profit and inventory.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-09", o: "b3b", type: "mc", marks: 2, diff: 2,
@@ -542,7 +542,7 @@
       answer: 1,
       wrong: { 0: "Smaller samples would raise detection risk at a time when errors are more likely.", 2: "Untested figures give no audit evidence.", 3: "The review of subsequent events is required and is still needed under time pressure." },
       why: "A tight deadline leaves less time for the client to prepare accurate figures and for the audit, so detection risk rises. Doing more at the interim visit and agreeing a timetable keeps the work complete.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-10", o: "b3b", type: "mc", marks: 2, diff: 2,
@@ -556,7 +556,7 @@
       answer: 2,
       wrong: { 0: "Longer lives lower the depreciation charge, so the risk runs the other way.", 1: "A change in useful lives does not affect revenue.", 3: "The change concerns valuation, not existence." },
       why: "Doubling useful lives halves the yearly charge. If the new lives are not supported, depreciation is understated and the carrying amount of the machinery is overstated.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-11", o: "b3b", type: "mc", marks: 2, diff: 2,
@@ -570,21 +570,21 @@
       answer: 3,
       wrong: { 0: "Bank confirmation tests cash, not the completeness of payables.", 1: "That tests sales cut-off, not purchases.", 2: "Depreciation is not linked to the risk over unrecorded purchases." },
       why: "Goods received before the year end but not yet invoiced may be left out, understating purchases and payables (completeness, cut-off). Testing goods received notes around the year end to the ledger addresses it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-12", o: "b3b", type: "match", marks: 2, diff: 2,
-      stem: "Does each fact about Elverhay Co raise an audit risk over the existence or valuation of its inventory?",
+      stem: "For each fact about Elverhay Co, does the fact raise an audit risk that inventory is misstated as to existence or valuation?",
       rows: [
         "Part of the inventory is held by a third-party warehouse",
         "Some lines have not sold for eight months",
-        "Inventory is counted on the last day of the year",
-        "The new season's goods sold above cost after the year end"
+        "All inventory is counted on the last day of the year, with the auditor attending",
+        "Every line of the new season's goods has sold above cost since the year end"
       ],
       cols: ["Yes", "No"],
       answer: [0, 0, 1, 1],
-      why: "Goods held by a third party are not seen by the client, a risk to existence. Slow-moving goods may be worth less than cost. A year-end count is normal practice and sales above cost support the valuation, so neither raises a risk.",
-      rev: []
+      why: "Goods held by a third party are not seen by the client, a risk to existence. Slow-moving goods may be worth less than cost. A year-end count attended by the auditor supports existence, and sales above cost since the year end support the valuation, so neither raises a risk.",
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-13", o: "b3b", type: "mc", marks: 2, diff: 2,
@@ -598,7 +598,7 @@
       answer: 1,
       wrong: { 0: "The transactions are purchases, and nothing points to overstated revenue.", 2: "Nothing suggests the goods were left out of the count.", 3: "The prices were below market, not above it." },
       why: "A company owned by a director is a related party. Related party transactions must be disclosed and are material by nature, and they are easily hidden, so completeness of disclosure is at risk.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-14", o: "b3b", type: "mc", marks: 2, diff: 3,
@@ -612,7 +612,7 @@
       answer: 2,
       wrong: { 0: "IAS 21 requires monetary items, such as payables, to be retranslated at the closing rate.", 1: "Exchange differences on monetary items go to profit or loss.", 3: "Inventory is a non-monetary item and stays at the historical rate." },
       why: "Under IAS 21, unpaid foreign currency payables are monetary items retranslated at the year-end rate, with differences in profit or loss. Retranslating a sample tests their accuracy and valuation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-15", o: "b3b", type: "mc", marks: 2, diff: 1,
@@ -621,13 +621,13 @@
       answer: 0,
       wrong: { 1: "Statement 1 is correct, and statement 2 is not: an audit response is the auditor's own procedure.", 2: "Statement 2 is wrong: recommendations help the client but give no evidence about this year's figures.", 3: "Statement 1 is correct." },
       why: "An audit risk is a risk that the statements are materially misstated. The response is the audit work that will obtain evidence about it, not advice to the client.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // b3c: materiality and performance materiality
     {
       id: "b3c-01", o: "b3c", type: "mc", marks: 2, diff: 1,
-      stem: "When is a misstatement material?",
+      stem: "According to ISA 320, in what circumstances is a misstatement treated as material?",
       options: [
         "When it exceeds 5% of profit before tax, whatever its nature or the circumstances",
         "When it could reasonably be expected to influence users' economic decisions",
@@ -637,7 +637,7 @@
       answer: 1,
       wrong: { 0: "A percentage is only a starting point; materiality is a matter of judgement.", 2: "Materiality is judged by the auditor with users in mind, not by management's view.", 3: "Fraud can make a small amount material, but an error can also be material." },
       why: "ISA 320 treats a misstatement as material if, alone or with others, it could reasonably be expected to influence the economic decisions users make on the basis of the financial statements.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-02", o: "b3c", type: "mc", marks: 2, diff: 2,
@@ -651,7 +651,7 @@
       answer: 2,
       wrong: { 0: "Performance materiality is a planning tool, not a reporting threshold.", 1: "That describes the clearly trivial threshold.", 3: "It is used alongside overall materiality, not instead of it." },
       why: "Performance materiality is set below overall materiality to leave a margin for misstatements the audit does not find and for small errors adding up, so the total stays below materiality.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-03", o: "b3c", type: "mr", marks: 2, diff: 2,
@@ -666,7 +666,7 @@
       answer: [0, 3],
       wrong: { 1: "A rounding difference does not matter to users.", 2: "A small petty cash error has no special interest for users.", 4: "Moving a small amount between expenses changes no total users rely on." },
       why: "Some items matter to users whatever their size: directors' pay is of particular interest, and an error that changes a profit into a loss changes how users read the results.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-04", o: "b3c", type: "mc", marks: 2, diff: 1,
@@ -675,7 +675,7 @@
       answer: 3,
       wrong: { 0: "Setting it equal would leave no margin for undetected misstatements.", 1: "A higher figure would mean less work and more risk.", 2: "Twice materiality would make misstatements more likely to go unnoticed." },
       why: "Performance materiality is a lower amount than overall materiality, so that misstatements not found, or many small ones, do not take the total above materiality.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-05", o: "b3c", type: "mc", marks: 2, diff: 2,
@@ -689,7 +689,7 @@
       answer: 1,
       wrong: { 0: "The fee does not affect what is material to users.", 2: "A staff change affects the team, not materiality.", 3: "A change of bank does not change the figures materiality is based on." },
       why: "ISA 320 requires materiality to be revised if information comes to light that would have led to a different amount at planning, such as final results very different from the draft.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-06", o: "b3c", type: "match", marks: 2, diff: 2,
@@ -703,7 +703,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Materiality rests on judgement and may be set lower for items such as directors' pay. All misstatements above the clearly trivial level are reported to management, and materiality is revised when new information arises.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-07", o: "b3c", type: "mc", marks: 2, diff: 2,
@@ -717,7 +717,7 @@
       answer: 0,
       wrong: { 1: "Payables are a normal balance judged against overall materiality.", 2: "Depreciation of furniture has no special interest for users.", 3: "Cash sales are part of revenue, judged against overall materiality, though fraud risk may need more work." },
       why: "Users take particular interest in what directors are paid, and the law often requires it to be disclosed, so smaller misstatements in it could sway them. A lower specific materiality reflects that.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-08", o: "b3c", type: "mc", marks: 2, diff: 2,
@@ -731,7 +731,7 @@
       answer: 0,
       wrong: { 1: "The ISAs permit sampling; full testing is not required.", 2: "Overall materiality is set at planning.", 3: "The auditor, not management, sets materiality." },
       why: "Testing each area to overall materiality leaves no room for errors in other areas or errors not found. Performance materiality, set lower, makes the total misstatement less likely to reach materiality.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-09", o: "b3c", type: "mc", marks: 2, diff: 2,
@@ -745,7 +745,7 @@
       answer: 2,
       wrong: { 0: "Clearly trivial items are not even accumulated, so the auditor does not ask for them to be corrected.", 1: "Clearly trivial means plainly inconsequential; an item material by nature is not clearly trivial.", 3: "The auditor's report does not list misstatements." },
       why: "ISA 450 requires the auditor to accumulate all misstatements found except those that are clearly trivial: amounts so small that they plainly do not matter, alone or together.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-10", o: "b3c", type: "mc", marks: 2, diff: 2,
@@ -754,7 +754,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: nature can make a small item material.", 1: "Statement 1 is also correct: the same amount can matter in one entity and not another.", 3: "Both statements reflect how ISA 320 describes materiality." },
       why: "Judgements about materiality are made in the circumstances of the entity and depend on the size of a misstatement, its nature, or both.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-11", o: "b3c", type: "mc", marks: 2, diff: 1,
@@ -768,7 +768,7 @@
       answer: 1,
       wrong: { 0: "A lower threshold means smaller misstatements matter, so more work, not less.", 2: "Materiality shapes the nature, timing and extent of procedures.", 3: "Lower materiality calls for more work to reach the same audit risk." },
       why: "With a lower materiality, smaller misstatements must be found, so the auditor needs more evidence: larger samples and more items tested.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-12", o: "b3c", type: "mc", marks: 2, diff: 3,
@@ -782,7 +782,7 @@
       answer: 3,
       wrong: { 0: "Work planned on a higher materiality may not give enough evidence at the lower level.", 1: "Only the work affected needs to be extended, not the whole audit redone.", 2: "The auditor does not ask management to change correct figures." },
       why: "When materiality is revised downwards, ISA 320 requires the auditor to decide whether performance materiality, and the nature, timing and extent of further procedures, still fit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-13", o: "b3c", type: "mr", marks: 2, diff: 2,
@@ -797,7 +797,7 @@
       answer: [1, 3],
       wrong: { 0: "Strong controls and few past errors support a higher performance materiality.", 2: "A stable business suggests fewer errors, so a higher figure.", 4: "Whether management corrects errors does not change how many are expected, so it gives no reason for a lower figure." },
       why: "Performance materiality is lower where more misstatements are expected: a history of errors, or a first-year audit with no past knowledge of the client.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-14", o: "b3c", type: "mc", marks: 2, diff: 2,
@@ -811,7 +811,7 @@
       answer: 2,
       wrong: { 0: "An emphasis of matter cannot be used for a material misstatement.", 1: "A disclaimer arises when evidence cannot be obtained; here the misstatement is known.", 3: "The auditor must modify its opinion when material misstatements remain uncorrected." },
       why: "Uncorrected misstatements that are material but not pervasive lead to a qualified opinion; if they were pervasive, the opinion would be adverse.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-15", o: "b3c", type: "mc", marks: 2, diff: 2,
@@ -825,7 +825,7 @@
       answer: 0,
       wrong: { 1: "The directors are not the users the auditor's opinion is aimed at.", 2: "The auditor does not plan for the least informed individual.", 3: "The firm's partners are not users of the financial statements." },
       why: "ISA 320 asks the auditor to consider the common needs of users as a group, assuming they have reasonable knowledge of business and study the information with care.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // b3d: calculating materiality
@@ -835,7 +835,7 @@
       answer: { value: 360000, dp: 0, unit: "$" },
       steps: ["The usual range is 5% to 10% of profit before tax.", "Upper end = 10% x $3,600,000 = $360,000."],
       why: "Profit before tax is the usual benchmark for a profit-seeking company, with a range of 5% to 10%.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3d-02", o: "b3d", type: "mc", marks: 2, diff: 1,
@@ -844,7 +844,7 @@
       answer: 1,
       wrong: { 0: "This uses 5-10%, the range for profit before tax, not revenue.", 2: "This uses 1-2%, the range for total assets.", 3: "This uses 0.05-0.1%, a tenth of the usual revenue range." },
       why: "The usual revenue range is 0.5% to 1%: 0.5% x $24m = $120,000 and 1% x $24m = $240,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3d-03", o: "b3d", type: "num", marks: 2, diff: 1,
@@ -852,7 +852,7 @@
       answer: { value: 155000, dp: 0, unit: "$" },
       steps: ["The usual range is 1% to 2% of total assets.", "Lower end = 1% x $15,500,000 = $155,000."],
       why: "Total assets are a common benchmark for asset-heavy entities, with a range of 1% to 2%.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3d-04", o: "b3d", type: "mc", marks: 2, diff: 2,
@@ -861,7 +861,7 @@
       answer: 1,
       wrong: { 0: "A small, varying surplus would give an unstable and very low materiality.", 2: "A charity pays no dividends.", 3: "A charity does not aim for profit, and its result is small and varies." },
       why: "Where the result is near nil or not the users' focus, a stable measure such as total income, total expenditure or total assets is a better benchmark.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3d-05", o: "b3d", type: "mc", marks: 2, diff: 2,
@@ -875,7 +875,7 @@
       answer: 3,
       wrong: { 0: "An unrecorded liability is not material by nature in every case.", 1: "A misstatement above the clearly trivial level must be accumulated, not ignored.", 2: "Exceeding the clearly trivial amount means it is collected, not that it is material." },
       why: "$95,000 is below materiality, so not material by size alone. ISA 450 requires it to be accumulated and judged together with other uncorrected misstatements.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3d-06", o: "b3d", type: "num", marks: 2, diff: 1,
@@ -883,7 +883,7 @@
       answer: { value: 6, dp: 1, unit: "%" },
       steps: ["$84,000 ÷ $1,400,000 x 100 = 6.0%."],
       why: "6.0% lies within the usual 5-10% range of profit before tax, so the item is likely to be material, subject to judgement.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3d-07", o: "b3d", type: "num", marks: 2, diff: 1,
@@ -891,7 +891,7 @@
       answer: { value: 175000, dp: 0, unit: "$" },
       steps: ["Performance materiality = 70% x $250,000 = $175,000."],
       why: "Performance materiality is a percentage of overall materiality chosen by judgement; 50-75% is common practice.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3d-08", o: "b3d", type: "mc", marks: 2, diff: 2,
@@ -900,7 +900,7 @@
       answer: 2,
       wrong: { 0: "This is 5-10% of the loss: a near-nil result gives an unsuitable benchmark.", 1: "This applies 5-10%, the profit range, to revenue.", 3: "This applies 1-2%, the total assets range, to revenue." },
       why: "With a small loss, profit is not a suitable benchmark, so revenue is used: 0.5% x $12m = $60,000 to 1% x $12m = $120,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3d-09", o: "b3d", type: "num", marks: 2, diff: 1,
@@ -908,7 +908,7 @@
       answer: { value: 168000, dp: 0, unit: "$" },
       steps: ["The usual range is 1% to 2% of total assets.", "Upper end = 2% x $8,400,000 = $168,000."],
       why: "The total assets range runs from 1% to 2%, so the upper end is 2%.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3d-10", o: "b3d", type: "mc", marks: 2, diff: 2,
@@ -922,7 +922,7 @@
       answer: 0,
       wrong: { 1: "Misstatements are judged together as well as one by one.", 2: "Performance materiality guides the work; uncorrected misstatements are judged against materiality.", 3: "All three overstate profit, so they add up rather than offset." },
       why: "$40,000 + $65,000 + $70,000 = $175,000, above materiality of $160,000. ISA 450 requires uncorrected misstatements to be judged in aggregate.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3d-11", o: "b3d", type: "match", marks: 2, diff: 2,
@@ -930,13 +930,13 @@
       rows: [
         "An overstatement of inventory of $420,000",
         "An error of $12,000 in one supplier's balance",
-        "An undisclosed loan of $9,000 to a director",
+        "A loan of $9,000 to a director, left out of the notes although the law requires its disclosure",
         "A sales cut-off error of $180,000"
       ],
       cols: ["Material", "Not material"],
       answer: [0, 1, 0, 1],
       why: "$420,000 exceeds materiality. $12,000 and $180,000 are below it on their own, though they are still added to other misstatements. A loan to a director is material by nature, whatever its size.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3d-12", o: "b3d", type: "num", marks: 2, diff: 1,
@@ -944,7 +944,7 @@
       answer: { value: 231000, dp: 0, unit: "$" },
       steps: ["The usual range is 0.5% to 1% of revenue.", "Lower end = 0.5% x $46,200,000 = $231,000."],
       why: "The revenue range is 0.5% to 1%, so the lower end is 0.5%.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3d-13", o: "b3d", type: "mc", marks: 2, diff: 2,
@@ -958,7 +958,7 @@
       answer: 3,
       wrong: { 0: "Once materiality is set on profit before tax, a different benchmark is not used to excuse an item.", 1: "Whether an item is material does not depend on management's reaction; correction only removes the misstatement.", 2: "Performance materiality is set below materiality, never above it." },
       why: "Materiality = 8% x $2.0m = $160,000. A misstatement of $230,000 (11.5% of profit before tax) exceeds it, so it is material.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3d-14", o: "b3d", type: "mr", marks: 2, diff: 2,
@@ -973,7 +973,7 @@
       answer: [0, 3],
       wrong: { 1: "If users focus on profit, that supports profit before tax as the benchmark.", 2: "A listing may call for a lower percentage, not a different benchmark.", 4: "Steady revenue says nothing against using profit." },
       why: "A benchmark should be stable and relevant to users. A profit near nil, or one that swings widely, gives an unreliable materiality, so revenue or total assets would be used instead.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3d-15", o: "b3d", type: "num", marks: 2, diff: 2,
@@ -981,7 +981,7 @@
       answer: { value: 108000, dp: 0, unit: "$" },
       steps: ["Materiality = 1% x $18,000,000 = $180,000.", "Performance materiality = 60% x $180,000 = $108,000."],
       why: "Performance materiality is worked out from overall materiality, which is first set from the benchmark.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -995,7 +995,7 @@
           answer: { value: 160000, dp: 0, unit: "$" },
           steps: ["The usual revenue range is 0.5% to 1%.", "Lower end = 0.5% x $32,000,000 = $160,000."],
           why: "Revenue materiality is usually 0.5% to 1% of revenue.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b3-01-2", type: "mc", marks: 2, diff: 2,
@@ -1009,22 +1009,22 @@
           answer: 1,
           wrong: { 0: "Nothing suggests the system records sales more slowly.", 2: "That risk comes from the warehouses, not the system.", 3: "Nothing links the system to the bonus calculation." },
           why: "A changeover mid-year risks errors in the transfer of balances and in the new system's controls, so the auditor tests the transfer and the controls in both periods.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b3-01-3", type: "mr", marks: 2, diff: 2,
           stem: "Which TWO procedures best respond to the risk created by the managing director's bonus and the loan covenant?",
           options: [
-            "Test sales cut-off around the year end",
+            "Test sales either side of the year end to despatch notes",
             "Review the year-end journals for unusual entries that increase profit",
-            "Confirm the loan balance with the bank only",
-            "Reduce the sample of sales invoices tested",
-            "Recalculate the depreciation on office equipment only"
+            "Confirm the outstanding loan balance directly with the bank",
+            "Recalculate the managing director's bonus at 5% of draft profit",
+            "Trace a sample of purchase invoices to goods received notes"
           ],
           answer: [0, 1],
-          wrong: { 2: "A bank confirmation supports the loan balance but does not address the pressure to overstate profit.", 3: "Reducing samples would increase detection risk when risk is higher.", 4: "Depreciation of office equipment alone is too narrow a response to pressure on profit." },
+          wrong: { 2: "A bank confirmation supports the loan balance, but not whether profit, which the covenant tests, is overstated.", 3: "Recalculating the bonus checks its arithmetic, not whether the profit it is based on is overstated.", 4: "Tracing recorded invoices tests whether expenses are overstated; the pressure is to understate them." },
           why: "Both the bonus and the covenant give management a reason to overstate profit. Cut-off testing and a review of journals and estimates near the year end target the ways it could be done.",
-          rev: []
+          rev: ['fact']
         },
         {
           id: "mtq-b3-01-4", type: "mc", marks: 2, diff: 2,
@@ -1038,7 +1038,7 @@
           answer: 0,
           wrong: { 1: "The claim is more than twice materiality; the directors' view must be tested, not accepted.", 2: "A missing provision or contingent liability disclosure would misstate the statements.", 3: "IAS 37 requires the position at the year end to be reflected now." },
           why: "The claim exceeds materiality. Under IAS 37 it needs a provision if an outflow is probable, or disclosure if possible, so the auditor seeks evidence such as the lawyers' view.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b3-01-5", type: "match", marks: 2, diff: 2,
@@ -1052,10 +1052,10 @@
           cols: ["Inherent risk", "Control risk"],
           answer: [0, 1, 0, 1],
           why: "Pressure from a bonus and the judgement in an estimate make items open to misstatement before controls: inherent risk. Weak system controls and a lack of segregation are control risks.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['fact']
     }
   ],
   cr: [
@@ -1090,14 +1090,14 @@
             "0.5% x 48,600 = 243; 1% x 48,600 = 486."
           ],
           why: "The usual starting points are 5-10% of profit before tax and 0.5-1% of revenue; judgement then picks a figure within or between the ranges.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-b3-01-2", type: "write", marks: 16, diff: 2,
-          stem: "Describe EIGHT audit risks, and explain the auditor's response to each risk, in planning the audit of Kestrelmoor Co.",
+          stem: "Describe EIGHT audit risks, and explain the auditor's response to each risk, in planning the audit of Kestrelmoor Co. Do not include the use of internal audit's work, which a later task covers.",
           guide: [
             { p: "Assembly line: the $0.25m maintenance contract is a service for future years, not part of the asset's cost, and the $0.4m of engineers' salaries may be capitalised only if directly attributable to installing the line: property, plant and equipment may be overstated and expenses understated.", m: 1 },
-            { p: "Response: obtain a breakdown of the $3.2m, agree costs to invoices and payroll records, check timesheets for the engineers' time on installation, and check that the maintenance contract is expensed or prepaid over its three years.", m: 1 },
+            { p: "Response: obtain a breakdown of the $3.2m, agree costs to invoices and payroll records, check timesheets for the engineers' time on installation, check that the maintenance contract is expensed or prepaid over its three years, and that depreciation starts when the line is available for use.", m: 1 },
             { p: "Inventory: no year-end count and some lines not counted since last summer, so the perpetual records may be wrong: inventory may be over- or understated (existence, completeness).", m: 1 },
             { p: "Response: review the results of the rolling counts and the adjustments made, attend a rolling count to observe it, and ask for the overflow warehouse to be counted at or near the year end, with the team attending.", m: 1 },
             { p: "Slow sales of ordinary bicycles, with inventory up 30% against revenue up 18%: some ordinary bicycles may be worth less than cost, so inventory may be overstated (valuation at the lower of cost and net realisable value).", m: 1 },
@@ -1118,7 +1118,7 @@
             { p: "Response: review the aged receivables listing for other old balances, test after-date cash on a sample of balances and assess the overall allowance for receivables.", m: 1 }
           ],
           model: "1. Assembly line. The $3.2m capitalised includes $0.25m for a three-year maintenance contract. Maintenance is a service for future periods, not a cost of bringing the asset into use, so IAS 16 does not allow it to be capitalised. The $0.4m of engineers' salaries can be capitalised only to the extent that it is directly attributable to installing the line. Property, plant and equipment may therefore be overstated and expenses understated. Response: obtain a breakdown of the $3.2m and agree it to invoices and payroll records; inspect engineers' timesheets to confirm the time capitalised relates to the installation; and check that the maintenance contract is treated as a prepayment and expensed over three years.\n\n2. Inventory counting. There will be no full count at the year end and some lines have not been counted since last summer, so errors in the perpetual records may go undetected. Inventory could be over- or understated. Response: review the results of the rolling counts during the year and the adjustments made to the records; attend at least one rolling count to observe the procedures; and ask management to count the overflow warehouse at or near the year end, with the audit team attending and performing test counts.\n\n3. Inventory valuation. Sales of ordinary bicycles have slowed, and inventory has risen by about 30% while revenue rose by 18%. Some ordinary bicycles may now be worth less than cost, so inventory may be overstated. Response: review an aged inventory report for slow-moving lines, compare cost with selling prices achieved after the year end for a sample of ordinary bicycles, and discuss with management whether a write-down is needed.\n\n4. Warranty provision. The electric bicycle is new and Kestrelmoor has no claims history, so the $180,000 provision depends on the supplier's estimates. The estimate is uncertain and could be under- or overstated. Response: discuss the basis of the estimate with the directors, consider how reliable the supplier's failure data is, compare the provision with the claims received since October and after the year end, and recalculate it.\n\n5. Grenmore Stores. $0.7m of Grenmore's balance is over 90 days overdue, which is above materiality, and the directors plan no allowance. Receivables may be overstated. Response: review cash received from Grenmore after the year end, its correspondence with Kestrelmoor and any credit agency reports, and discuss recoverability with the credit controller; if recovery is doubtful, ask for an allowance.\n\n6. Online sales. Revenue is recorded when customers pay, about a week before delivery, but under IFRS 15 revenue is recognised when control passes, normally on delivery. Customers can also return bicycles for 60 days, so a refund liability is needed for expected returns. Revenue may be overstated. Response: review the policy against IFRS 15, test a sample of online orders paid shortly before the year end to delivery records to check they are in the right period, and use returns received after the year end to assess the refund liability.\n\n7. Bank loan. The first instalment of $1m is due on 1 April 20X6, within twelve months of the year end, but the whole loan is shown as non-current. Current liabilities would be understated. Response: agree the loan terms to the agreement and to a bank confirmation, check that $1m is shown as current and $4m as non-current, and recalculate the interest charged for the year.\n\n8. Directors' bonus. The directors earn a bonus if revenue exceeds $48m, and forecast revenue is only $0.6m above that, so they have an incentive to overstate revenue, for example by recording April sales in March. Response: extend cut-off testing of despatches and invoices either side of the year end, review credit notes issued after the year end, and approach revenue with professional scepticism.\n\n9. Foreign currency purchases. Under IAS 21, purchases from the overseas supplier should be recorded at the rate on the date of each transaction, and unpaid balances retranslated at the closing rate. Payables and cost of sales may be misstated. Response: agree the rates used for a sample of purchases to an independent source and retranslate the year-end payables to the supplier at the closing rate, checking that the differences are taken to profit or loss.\n\n10. Receivables generally. Receivables days have risen from about 60 to 71 days, so other balances besides Grenmore's may not be recovered. Response: review the aged listing for other overdue balances and test after-date cash for a sample of customers.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-b3-01-3", type: "write", marks: 8, diff: 2,
@@ -1134,10 +1134,11 @@
             { p: "Test sales cut-off: select despatch notes either side of the year end and check the invoices are recorded in the right period.", m: 1 },
             { p: "Review the listing for credit balances and, if material, reclassify them as payables.", m: 1 },
             { p: "Recalculate any allowance for receivables and compare it with past write-offs to judge whether it is reasonable.", m: 1 },
-            { p: "Check that receivables are shown as current assets and that the disclosures required by the financial reporting framework are complete.", m: 1 }
+            { p: "Check that receivables are shown as current assets and that the disclosures required by the financial reporting framework are complete.", m: 1 },
+            { p: "Analytical review: compare receivables days (about 71 against 60 last year) and the aged profile with the prior year, and investigate the rise in receivables of 38% against revenue up 18%.", m: 1 }
           ],
           model: "Obtain the aged trade receivables listing at 31 March 20X6, cast it, and agree its total to the general ledger and to the draft financial statements.\n\nWith the directors' permission, send positive confirmation requests to a sample of customers selected from the listing, including Grenmore Stores because of its size and age. Where a customer replies with a different balance, investigate the reconciling items, such as cash or goods in transit or amounts in dispute. Where no reply is received, perform alternative procedures: agree the balance to cash received after the year end or to the invoices and despatch notes behind it.\n\nFor a further sample of balances, trace cash received after the year end to the bank statements and remittance advices, as this gives evidence that the debts existed and are recoverable.\n\nReview the aged listing for old and overdue balances and discuss their recoverability with the credit controller. For Grenmore in particular, review its correspondence with Kestrelmoor, the payments it has made since the year end and any credit agency reports, and consider whether an allowance is needed against the $0.7m overdue.\n\nReview credit notes raised after the year end to find any sales recorded in the year that should be reversed, such as goods returned by customers.\n\nTest cut-off by selecting despatch notes from the last few days before and the first few days after the year end and checking that the related invoices are recorded in the correct period.\n\nReview the listing for credit balances and, where material, ask for them to be reclassified as payables. Finally, recalculate any allowance for receivables, compare it with past write-offs, and check that receivables are properly presented and disclosed.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-b3-01-4", type: "write", marks: 4, diff: 2,
@@ -1147,14 +1148,15 @@
             { p: "Competence: with only two staff and set up in June 20X5, the auditor should consider their qualifications, training and experience in audit work.", m: 1 },
             { p: "Whether the department follows a systematic and disciplined approach: planning, documenting and reviewing its work, as a new department may not yet do so.", m: 1 },
             { p: "Relevance and timing: whether its work on purchases covers the risks and assertions the auditor needs, and the whole year, as April to June 20X5 came before the department existed.", m: 1 },
+            { p: "The risk and judgement involved: the higher the assessed risk over purchases and the more judgement the work needs, the less the auditor can use internal audit's work.", m: 1 },
             { p: "The auditor must evaluate the work it plans to use, including re-performing some of it, and check the conclusions are supported by the work done.", m: 1 },
             { p: "The external auditor keeps sole responsibility for the opinion and makes all significant judgements itself, so internal audit's work can reduce, not replace, its own testing.", m: 1 }
           ],
-          model: "Under ISA 610 the auditor must first judge whether the internal audit function can be relied on. Its objectivity is doubtful: it reports to the finance director, who is responsible for the purchases system it reviewed and who would benefit from the directors' bonus. Reliance is easier to justify where internal audit reports to the board or an audit committee. The auditor must also consider the competence of its two staff, such as their qualifications and audit experience, and whether a department set up only in June 20X5 already applies a systematic and disciplined approach, with planned, documented and reviewed work.\n\nThe auditor must then consider whether the work on purchases is relevant to its own risk assessment and covers the whole year; April to June 20X5 was before the department existed. Before using the work, the auditor must evaluate it and re-perform some of it to check that the conclusions are supported. The external auditor keeps sole responsibility for the opinion, so the work can reduce its own testing but not replace its judgement.",
-          rev: []
+          model: "Under ISA 610 the auditor must first judge whether the internal audit function can be relied on. Its objectivity is doubtful: it reports to the finance director, who is responsible for the purchases system it reviewed and who would benefit from the directors' bonus. Reliance is easier to justify where internal audit reports to the board or an audit committee. The auditor must also consider the competence of its two staff, such as their qualifications and audit experience, and whether a department set up only in June 20X5 already applies a systematic and disciplined approach, with planned, documented and reviewed work.\n\nThe auditor must then consider whether the work on purchases is relevant to its own risk assessment and covers the whole year; April to June 20X5 was before the department existed. The higher the risk over purchases, and the more judgement the work needs, the less of it the auditor can use. Before using the work, the auditor must evaluate it and re-perform some of it to check that the conclusions are supported. The external auditor keeps sole responsibility for the opinion, so the work can reduce its own testing but not replace its judgement.",
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "cr-b3-02", area: "b", o: ["b3b", "b3d", "d2a", "d6b"],
@@ -1189,7 +1191,7 @@
             "600 is above both 215 and 568, so the receivable is material on either basis."
           ],
           why: "Profit before tax uses 5-10% and total assets 1-2%. A single item above the upper end of every range is material by size whichever benchmark is chosen.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-b3-02-2", type: "write", marks: 14, diff: 2,
@@ -1217,13 +1219,13 @@
             { p: "Response: review cash flow forecasts, discuss the bank's review with the directors, read correspondence with the bank, and check the adequacy of any going concern disclosure.", m: 1 }
           ],
           model: "1. New client. Pellow & Strand has not audited Larkspire before, so it has no past knowledge of the business and has not audited the opening balances. Opening balances could be misstated, carrying errors into this year, and detection risk is higher. Response: with permission, review the previous auditor's working papers; perform extra procedures on opening balances, such as checking that last year's inventory and payables were realised or settled; and allow more time to understand the business.\n\n2. Inventory valuation. Most food carries a use-by date, so some goods at the year end may be out of date or have to be sold cheaply. Inventory, which has risen by 22%, may be overstated if it is not written down to net realisable value. Response: at the count, record short-dated and out-of-date goods and check they are written down; review a use-by date report; and compare cost with selling prices after the year end for a sample of lines.\n\n3. Inventory at Orvell. Goods at the third-party cold store will not be counted by Larkspire's own staff, so they may not exist or may not belong to Larkspire. Response: obtain a direct confirmation from Orvell Logistics of the goods held for Larkspire at 30 June and, if the amount is material, consider attending a count there.\n\n4. Insurance receivable. The insurer has not agreed to pay, so the $600,000 is at most a contingent asset. IAS 37 allows it to be recognised only when recovery is virtually certain. Receivables and profit may be overstated by an amount well above materiality. Response: review the policy terms and correspondence with the insurer, including anything received after the year end. If recovery is not virtually certain, ask for the receivable to be removed and disclosed if recovery is probable. Also check the destroyed food has been written off.\n\n5. Customer rebates. Rebates are recorded only when paid in January, but by 30 June half of the calendar year's purchases have been made. Under IFRS 15 expected rebates reduce revenue, so revenue is overstated and a liability is missing. Response: obtain the rebate agreements and each customer's purchases to 30 June, estimate which customers will reach their thresholds, and recalculate the accrual required.\n\n6. Leases. This is the first year the vans are leased, and IFRS 16 requires a right-of-use asset and a lease liability at the present value of the payments. They may be wrongly measured or the liability not split correctly. Response: obtain the lease agreements, recalculate the present value, the interest and the depreciation over four years, and check the current and non-current split.\n\n7. Depot closure. The board decided on the closure and told staff and customers before the year end, which creates a constructive obligation. IAS 37 requires a provision for the direct costs, such as redundancy pay, even though they will be paid next year, so provisions may be understated. Response: review the board minutes and the announcement, obtain the cost estimates and recalculate the provision; also consider whether the depot's assets are impaired.\n\n8. Revaluation. The valuer's partner is the finance director's brother, so the valuation may not be objective and the depots may be overstated. Response: assess the valuer's objectivity and competence, and consider engaging an auditor's expert; check that the whole class of property is revalued, the surplus goes to other comprehensive income and next year's depreciation is based on the new values.\n\n9. Accounting staff. Since March the monthly accounts have been prepared by a purchase ledger clerk without a chief accountant to review them, so errors are more likely. Response: increase substantive testing of the period from March and review journals and year-end adjustments closely.\n\n10. Going concern. Profit is forecast to fall by 17%, the overdraft has grown fourfold and the bank will review the facility in October. Response: review cash flow forecasts and correspondence with the bank, and check any going concern disclosure.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-b3-02-3", type: "write", marks: 7, diff: 2,
           stem: "Describe substantive procedures the auditor should perform to obtain sufficient and appropriate audit evidence over the existence and valuation of Larkspire Co's inventory.",
           guide: [
-            { p: "Attend the count at one or more depots, chosen for size and risk, and observe that the count instructions are followed.", m: 1 },
+            { p: "Review the count instructions before the count, attend the count at one or more depots, chosen for size and risk, and observe that the instructions are followed.", m: 1 },
             { p: "Perform test counts from the inventory records to the goods (existence) and from the goods to the records (completeness).", m: 1 },
             { p: "At the count, note goods that are damaged, short-dated or past their use-by date, and check that they are identified for write-down.", m: 1 },
             { p: "Record the last goods received and despatch notes at the count and check that receipts and despatches are in the right period (cut-off).", m: 1 },
@@ -1232,10 +1234,11 @@
             { p: "For a sample of lines, agree cost to recent purchase invoices.", m: 1 },
             { p: "For a sample of lines, especially short-dated ones, compare cost with selling prices after the year end to check net realisable value.", m: 1 },
             { p: "Check that the food destroyed in the freezer breakdown has been removed from inventory and written off.", m: 1 },
-            { p: "Discuss with management any write-down for slow-moving or out-of-date lines, and recalculate it.", m: 1 }
+            { p: "Discuss with management any write-down for slow-moving or out-of-date lines, and recalculate it.", m: 1 },
+            { p: "Analytical review: compare inventory days with last year and investigate why inventory rose by 22% while revenue rose by about 6%.", m: 1 }
           ],
           model: "Attend the inventory count at 30 June 20X6 at the depots holding the most inventory, or with the highest risk, and observe whether the count instructions are followed, for example that areas are counted twice and goods are not moved during the count. Perform test counts both from the inventory records to the goods, to test existence, and from the goods to the records, to test completeness. During the count, note any goods that are damaged, short-dated or past their use-by date and check that they are marked for write-down. Record the last goods received and despatch notes and use them later to check cut-off.\n\nAfter the count, obtain the final inventory listing, agree the test counts to it, cast it and agree the total to the general ledger. Obtain a direct confirmation from Orvell Logistics of the quantity of goods it held for Larkspire at 30 June.\n\nFor valuation, agree the cost of a sample of lines to recent purchase invoices, and compare cost with selling prices achieved after the year end, concentrating on short-dated goods, to check that inventory is held at the lower of cost and net realisable value. Discuss with management any write-down needed for out-of-date lines and recalculate it. Finally, check that the food destroyed in the April freezer breakdown has been removed from inventory and charged as an expense.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-b3-02-4", type: "write", marks: 6, diff: 2,
@@ -1248,13 +1251,14 @@
             { p: "Understand the work: the terms of Brightledge's instructions from Larkspire, including any limits on its scope set by the directors.", m: 1 },
             { p: "Evaluate the methods and assumptions (for example rental yields and market evidence) for reasonableness and consistency with IFRS 13 fair value and with past valuations.", m: 1 },
             { p: "Check that the source data the valuer used, such as floor areas and leases, agrees to Larkspire's records.", m: 1 },
-            { p: "Evaluate whether the findings, a rise of about $2.4m, are consistent with other evidence and the auditor's knowledge of local property prices, and that all depots are valued at 30 June.", m: 1 }
+            { p: "Evaluate whether the findings, a rise of about $2.4m, are consistent with other evidence and the auditor's knowledge of local property prices, and that all depots are valued at 30 June.", m: 1 },
+            { p: "Consider whether the value of the northern depot reflects its planned closure in September 20X6, and so whether it is impaired.", m: 1 }
           ],
-          model: "Brightledge is management's expert, so ISA 500 requires the auditor to evaluate its competence, capabilities and objectivity, to understand its work and to judge whether that work is adequate evidence for the value of the depots.\n\nOn competence, the auditor should check that Brightledge and the partner in charge hold recognised qualifications and belong to a professional valuation body. On capabilities, it should consider whether the firm has experience of valuing depots and commercial property in the areas where Larkspire operates, and the resources to do the work properly.\n\nObjectivity is the main concern. The partner in charge is the finance director's brother, a close family link that creates self-interest and familiarity threats, and the directors want a higher value. The auditor should ask about any other interests and safeguards; if objectivity cannot be shown, it should engage its own expert to value the depots or review Brightledge's work.\n\nThe auditor should then read Brightledge's instructions to see whether the directors limited the scope of the work. It should evaluate the methods and assumptions used, such as rental yields and comparable sales, for consistency with IFRS 13 and with earlier valuations, and check that the data used, such as floor areas, agrees to Larkspire's records. Finally, it should consider whether a rise of about $2.4m fits its own knowledge of local property prices, and confirm that every depot is valued at 30 June 20X6.",
-          rev: []
+          model: "Brightledge is management's expert, so ISA 500 requires the auditor to evaluate its competence, capabilities and objectivity, to understand its work and to judge whether that work is adequate evidence for the value of the depots.\n\nOn competence, the auditor should check that Brightledge and the partner in charge hold recognised qualifications and belong to a professional valuation body. On capabilities, it should consider whether the firm has experience of valuing depots and commercial property in the areas where Larkspire operates, and the resources to do the work properly.\n\nObjectivity is the main concern. The partner in charge is the finance director's brother, a close family link that creates self-interest and familiarity threats, and the directors want a higher value. The auditor should ask about any other interests and safeguards; if objectivity cannot be shown, it should engage its own expert to value the depots or review Brightledge's work.\n\nThe auditor should then read Brightledge's instructions to see whether the directors limited the scope of the work. It should evaluate the methods and assumptions used, such as rental yields and comparable sales, for consistency with IFRS 13 and with earlier valuations, and check that the data used, such as floor areas, agrees to Larkspire's records. Finally, it should consider whether a rise of about $2.4m fits its own knowledge of local property prices, and confirm that every depot is valued at 30 June 20X6, with the northern depot's value reflecting its planned closure.",
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };
