@@ -62,9 +62,9 @@
         { h: "Their main themes", t: "An effective **framework**; **shareholder rights and fair treatment**; **institutional investors and markets**; **disclosure and transparency**; the **board's responsibilities**; **sustainability and resilience**." },
         { h: "Shareholder rights", t: "Shareholders should be able to **vote** on key matters, such as electing directors and appointing auditors, and **minority** and foreign shareholders treated **fairly**." },
         { h: "Disclosure", t: "Timely, accurate disclosure of **results, ownership, governance and risks**, with an **annual independent audit** by a competent, independent auditor." },
-        { h: "The board", t: "The board should act **in good faith**, oversee **strategy, risk and internal control**, and judge independently of management. Many codes also say:" },
-        { h: "Board structure", t: "Separate **chair** and **chief executive**; enough **independent non-executive directors** to challenge executives; **committees** for audit, pay and nominations; regular **re-election** and **evaluation**." },
-        { h: "Independent NEDs", t: "A non-executive is **unlikely to be independent** if, for example, they were **recently an employee**, have a **material business relationship** with the company, have **close family ties** to directors or **represent a major shareholder**." },
+        { h: "The board", t: "The board should act **in good faith**, review and guide **strategy and risk policy**, oversee **internal control**, make sure the **accounting and reporting systems** have integrity (including an independent audit), and judge independently of management. Many codes, such as the **UK Corporate Governance Code**, also say:" },
+        { h: "Board structure", t: "Separate **chair** and **chief executive**; at least **half the board, excluding the chair**, independent non-executive directors (UK Code); **committees** for audit, pay and nominations; regular **re-election** and **evaluation**." },
+        { h: "Independent NEDs", t: "A non-executive is **unlikely to be independent** if, for example, they were **recently an employee**, have a **material business relationship** with the company, have **close family ties** to directors, **represent a major shareholder**, share in **performance-related pay** or have **served more than nine years**. If the board still calls such a person independent, it must **explain why**. NEDs are paid a **fee**, not share options or bonuses." },
         { h: "What matters to auditors", t: "Independent oversight of reporting, an **audit committee**, sound **internal control**, and **transparency** with the auditor all lower audit risk." }
       ],
       visual: {
@@ -122,7 +122,7 @@
         { h: "Auditor: communicate (ISA 260)", t: "The auditor tells **those charged with governance** about its **responsibilities**, the **planned scope and timing**, **significant findings** (difficulties, uncorrected misstatements, accounting judgements) and, for listed entities, **independence**." },
         { h: "Auditor: deficiencies (ISA 265)", t: "The auditor reports **significant deficiencies** in internal control to those charged with governance **in writing**, and tells management of other deficiencies worth their attention." },
         { h: "Not an opinion on controls", t: "In an audit of financial statements the auditor considers controls to **plan the audit**, but does **not** give an opinion on whether internal control is **effective**." },
-        { h: "Other reporting", t: "The auditor **reads** the governance statement as part of the other information, and in some countries **reviews** specific code statements. For listed entities, **key audit matters** are reported." }
+        { h: "Other reporting", t: "The auditor **reads** the governance statement as part of the other information, and in some countries **reviews** specific code statements. If it seems **materially misstated**, the auditor **discusses it with management**; if it is not corrected, the auditor tells those charged with governance and describes it in the report, but does **not modify the opinion** on the financial statements for it. For listed entities, **key audit matters** are reported." }
       ],
       visual: {
         kind: "compare",
@@ -177,12 +177,12 @@
       icon: "target",
       points: [
         { h: "How to answer", t: "**Identify** the weakness from the facts, **explain** why it matters, then **recommend** the specific change. One mark for each is a common pattern." },
-        { h: "Concentrated power", t: "One person is **chair and chief executive**. Risk: no one challenges them. Fix: **split** the roles and appoint an **independent chair**." },
-        { h: "Too few independent NEDs", t: "The board is mostly executives, or NEDs are **not independent**. Risk: weak challenge. Fix: appoint enough **genuinely independent** NEDs." },
-        { h: "Pay", t: "Executives set **their own pay**, or bonuses reward **short-term** profit only. Risk: self-interest. Fix: a **remuneration committee** of independent NEDs; long-term measures." },
-        { h: "Audit oversight", t: "**No audit committee**, or the **finance director** sits on it. Risk: reporting and the auditor are not independently overseen. Fix: a committee of **independent NEDs**, one with **financial expertise**." },
-        { h: "No internal audit", t: "A large or complex company with **no internal audit** and no review of the need. Fix: the audit committee **considers each year** whether one is needed." },
-        { h: "Re-election and evaluation", t: "Directors **never stand for re-election** or the board **never evaluates** itself. Fix: regular re-election and a formal **annual evaluation**." }
+        { h: "Concentrated power", t: "One person is **chair and chief executive**. Risk: no one challenges them. Fix: **split** the roles and appoint an **independent chair**. With **no senior independent director**, shareholders and directors have no one to turn to about the chair. Fix: appoint one of the independent NEDs as **senior independent director**, who also leads the NEDs' **yearly appraisal of the chair**." },
+        { h: "Board make-up", t: "The board is mostly executives, NEDs are **not independent**, or a NED is **overstretched** by other roles and misses meetings. Risk: weak challenge. Fix: enough **genuinely independent** NEDs (UK Code: at least half the board, excluding the chair), each with **enough time** for the role." },
+        { h: "Pay", t: "Executives set **their own pay**, bonuses reward **short-term** profit only and cannot be **recovered** if results prove misstated, or **notice periods** are long. Risk: self-interest and costly exits. Fix: a **remuneration committee** of independent NEDs; long-term measures, **deferral and clawback**; notice periods of **one year or less** (UK Code)." },
+        { h: "Audit oversight", t: "**No audit committee**, or the **finance director** or the **board chair** sits on it. Risk: reporting and the auditor are not independently overseen. Fix: a committee of **independent NEDs**, one with **financial expertise**, without the board chair." },
+        { h: "Internal audit and whistleblowing", t: "A large or complex company with **no internal audit** and no review of the need, or staff with **no confidential way** to raise concerns. Fix: the audit committee **considers each year** whether internal audit is needed; set up **whistleblowing arrangements** that the board or audit committee reviews." },
+        { h: "Re-election, evaluation, succession", t: "Directors **never stand for re-election**, the board **never evaluates** itself, or there is **no plan** for replacing key directors. Fix: regular re-election, a formal **annual evaluation**, and a **succession plan** kept by the nomination committee." }
       ],
       visual: {
         kind: "flow",
@@ -230,12 +230,13 @@
       tldr: "An audit committee of independent NEDs oversees reporting, controls, internal audit and the external auditor; it helps, but has limits.",
       icon: "people",
       points: [
-        { h: "Make-up", t: "**Independent non-executive directors** (usually at least three in a listed company), at least one with **recent and relevant financial experience**. Executives may **attend by invitation** but are not members." },
+        { h: "Make-up", t: "**Independent non-executive directors**: under the UK Code at least **three**, or **two** in a smaller company, at least one with **recent and relevant financial experience**. The **board chair** should not be a member. Executives may **attend by invitation** but are not members." },
         { h: "Reporting", t: "**Monitors** the integrity of the financial statements and reviews **significant reporting judgements**." },
         { h: "Control and risk", t: "**Reviews** internal financial controls and, unless a separate committee does it, **risk management** systems." },
         { h: "Internal audit", t: "**Monitors and reviews** the internal audit function's work and resources; where there is none, considers **each year** whether one is needed." },
         { h: "External auditor", t: "**Recommends** the auditor's **appointment, reappointment or removal** and fee; reviews its **independence, objectivity and effectiveness**; sets policy on **non-audit services**." },
         { h: "Whistleblowing", t: "Reviews the arrangements for staff to raise concerns about **wrongdoing** in confidence, and their follow-up." },
+        { h: "Reporting on itself", t: "Reports to the **board** on how it has carried out its duties, and the **annual report** describes its work, so shareholders can judge its oversight." },
         { h: "Benefits", t: "Stronger **independence** of the external auditor, better **reporting**, an **independent channel** for auditors and internal audit, more **confidence** for investors, and less pressure on executives to oversee themselves." },
         { h: "Limits", t: "**Cost** and NED time; members may **lack expertise** or real **independence**; it may be **dominated** by executives or the board; and smaller companies may find it **impractical**." }
       ],
@@ -547,18 +548,18 @@
     },
     {
       id: "a3b-02", o: "a3b", type: "mr", marks: 2, diff: 2,
-      stem: "Which TWO circumstances would usually stop a non-executive director being treated as independent?",
+      stem: "Which TWO are key functions the G20/OECD Principles of Corporate Governance give the board?",
       options: [
-        "Being an employee of the company until last year",
-        "Holding a degree in accounting",
-        "Having a close family member who is an executive director",
-        "Having worked in the same industry for another firm",
-        "Attending every board meeting"
+        "Reviewing and guiding corporate strategy and risk policy",
+        "Approving each customer's credit limit",
+        "Ensuring the integrity of the accounting and reporting systems",
+        "Guaranteeing shareholders a minimum dividend",
+        "Setting the external auditor's materiality level"
       ],
       answer: [0, 2],
-      wrong: { 1: "Qualifications do not affect independence.", 3: "Industry experience elsewhere is useful and does not impair independence.", 4: "Good attendance is expected of all directors." },
-      why: "Recent employment and close family ties with directors are relationships likely to affect a non-executive's judgement, so codes do not treat such a person as independent.",
-      rev: []
+      wrong: { 1: "Credit limits are day-to-day management decisions.", 3: "No board can guarantee a dividend; it depends on profits and law.", 4: "Materiality is the auditor's own judgement." },
+      why: "The principles expect the board to review and guide strategy and risk policy, and to ensure the integrity of the accounting and financial reporting systems, including an independent audit, alongside overseeing management.",
+      rev: ['fact']
     },
     {
       id: "a3b-03", o: "a3b", type: "mc", marks: 2, diff: 2,
@@ -576,17 +577,17 @@
     },
     {
       id: "a3b-04", o: "a3b", type: "mc", marks: 2, diff: 1,
-      stem: "Who should normally set the pay of executive directors?",
+      stem: "How do good-practice codes say non-executive directors should normally be paid?",
       options: [
-        "The chief executive, after consulting the finance director",
-        "The external auditor, as an independent party",
-        "The finance director",
-        "A remuneration committee of independent non-executives"
+        "A bonus based on the year's reported profit",
+        "Share options linked to the share price",
+        "A fee for their time and responsibilities",
+        "Whatever the chief executive decides"
       ],
-      answer: 3,
-      wrong: { 0: "The chief executive would be setting pay for colleagues and, in effect, for themselves.", 1: "The auditor must not take on management decisions.", 2: "The finance director is an executive with an interest." },
-      why: "Codes recommend a remuneration committee of independent non-executive directors, so that no director is involved in deciding their own pay.",
-      rev: []
+      answer: 2,
+      wrong: { 0: "A profit bonus would tie the NED's reward to the results they oversee.", 1: "Share options are performance-related and could affect independent judgement.", 3: "An executive setting NEDs' pay would compromise their independence." },
+      why: "Codes such as the UK Corporate Governance Code say NEDs' pay should reflect their time and responsibilities and should not include share options or other performance-related elements, which could affect their independence.",
+      rev: ['fact']
     },
     {
       id: "a3b-05", o: "a3b", type: "match", marks: 2, diff: 2,
@@ -613,17 +614,17 @@
     },
     {
       id: "a3b-07", o: "a3b", type: "mc", marks: 2, diff: 3,
-      stem: "Grace is proposed as an independent non-executive director of Holbeck Mining Co. She is a partner in the law firm that earns a large share of its fees from Holbeck. Which statement is correct?",
+      stem: "Grace has been an independent non-executive director of Holbeck Mining Co for 11 years. She has no other links with the company. Under the UK Corporate Governance Code, which statement is correct?",
       options: [
-        "She is independent, as she is not and has never been an employee of Holbeck",
-        "She is independent, provided she is a qualified lawyer",
-        "She is not independent, as only accountants can be NEDs",
-        "She is unlikely to be independent, given her firm's large fees from Holbeck"
+        "She is independent, as she has never been an employee of Holbeck",
+        "Her long service is likely to impair her independence",
+        "She must become an executive director after nine years",
+        "She is independent, as long service gives the deepest knowledge"
       ],
-      answer: 3,
-      wrong: { 0: "Independence can be affected by relationships other than employment.", 1: "A qualification does not remove the business relationship.", 2: "NEDs do not need to be accountants." },
-      why: "A material business relationship, such as being a partner in a significant adviser, is likely to affect a non-executive's judgement, so she should not be treated as independent.",
-      rev: []
+      answer: 1,
+      wrong: { 0: "Independence can be affected by circumstances other than employment, such as long service.", 2: "Long service does not turn a NED into an executive; it affects whether they count as independent.", 3: "Knowledge is useful, but long service may make a NED too close to the executives." },
+      why: "The code treats service of more than nine years as a circumstance likely to impair independence. If the board still considers her independent, it must explain why.",
+      rev: ['fact']
     },
     {
       id: "a3b-08", o: "a3b", type: "mc", marks: 2, diff: 2,
@@ -815,17 +816,17 @@
     },
     {
       id: "a3c-08", o: "a3c", type: "mc", marks: 2, diff: 3,
-      stem: "During the audit of Calder Fibres Co, the auditor finds that one clerk can set up new suppliers and approve payments to them. What should the auditor do?",
+      stem: "Calder Fibres Co's governance statement says the board reviewed its internal controls during the year. The auditor finds no record of any such review, and the directors confirm none took place. What should the auditor do first?",
       options: [
-        "Qualify the opinion automatically",
-        "Fix the control by approving payments itself",
-        "Ignore it, as internal controls are a matter for the directors and not the auditor",
-        "Report it in writing to those charged with governance and adjust audit procedures"
+        "Qualify the opinion on the financial statements",
+        "Rewrite the governance statement itself",
+        "Ignore it, as the governance statement is not audited",
+        "Discuss it with management and ask for a correction"
       ],
       answer: 3,
-      wrong: { 0: "A control weakness alone does not mean the statements are misstated.", 1: "Taking on a management role would threaten independence.", 2: "The auditor must respond to control risks and report significant deficiencies." },
-      why: "Lack of segregation over suppliers and payments allows fictitious payments: a significant deficiency to report in writing. The auditor also does more substantive work on payments.",
-      rev: []
+      wrong: { 0: "A misstatement in the other information does not by itself make the financial statements misstated.", 1: "The statement is the directors'; the auditor must not take on their role.", 2: "The auditor reads the other information and must respond to a material misstatement in it." },
+      why: "The governance statement is other information, which the auditor reads. If it appears materially misstated, the auditor discusses it with management; if not corrected, it is raised with those charged with governance and described in the auditor's report.",
+      rev: ['fact']
     },
     {
       id: "a3c-09", o: "a3c", type: "mc", marks: 2, diff: 2,
@@ -909,61 +910,61 @@
     },
     {
       id: "a3c-15", o: "a3c", type: "mc", marks: 2, diff: 2,
-      stem: "The board of Ingram Tiles Co has never reviewed whether its internal controls work. Which recommendation follows good practice?",
+      stem: "During the audit of Ingram Tiles Co the auditor finds that petty cash, a small balance, is counted monthly rather than weekly. The auditor judges this a deficiency, but not a significant one. What should the auditor do?",
       options: [
-        "Ask the external auditor to give a formal opinion on the controls instead of the board",
-        "Review the effectiveness of controls at least annually and report on it",
-        "Stop using internal controls to save cost",
-        "Review controls only if a fraud is discovered"
+        "Report it in writing to the audit committee as significant",
+        "Tell management, if it merits their attention",
+        "Ignore it, as only significant deficiencies are reported",
+        "Describe it in the auditor's report to the shareholders"
       ],
       answer: 1,
-      wrong: { 0: "The board cannot hand its responsibility to the auditor.", 2: "Removing controls raises risk.", 3: "Reviews should be regular, not only reactive." },
-      why: "Codes expect the board to review the effectiveness of risk management and internal control at least annually and to report on that review to shareholders.",
-      rev: []
+      wrong: { 0: "The auditor has judged it not significant, so it does not need a written report to those charged with governance.", 2: "Other deficiencies that merit management's attention are communicated to management.", 3: "Control deficiencies are not reported in the auditor's report." },
+      why: "ISA 265 requires significant deficiencies to go in writing to those charged with governance, and other deficiencies that merit management's attention to be communicated to management at a suitable level.",
+      rev: ['fact']
     },
     // a3d
     {
       id: "a3d-01", o: "a3d", type: "mc", marks: 2, diff: 1,
-      stem: "At Brierley Sound Co, a listed company, the chief executive also chairs the board. What should be recommended?",
+      stem: "Staff at Brierley Sound Co, a listed company, can raise concerns about wrongdoing only through their own line managers. What should be recommended?",
       options: [
-        "Appoint a deputy chief executive",
-        "Let the finance director chair meetings instead",
-        "Split the roles, with an independent chair",
-        "Ask the auditor to attend all board meetings"
+        "Let line managers decide which concerns reach the board",
+        "Set up a confidential channel, reviewed by the board or audit committee",
+        "Ask staff to raise concerns in public at the annual meeting",
+        "Ask staff to take every concern to the external auditor"
       ],
-      answer: 2,
-      wrong: { 0: "A deputy does not separate running the company from leading the board.", 1: "The finance director is also an executive.", 3: "The auditor cannot take part in governance." },
-      why: "Separating the chair and chief executive roles prevents one person holding unchecked power. The chair should be independent on appointment.",
-      rev: []
+      answer: 1,
+      wrong: { 0: "A manager involved in the wrongdoing could block the concern.", 2: "Staff need to raise concerns in confidence, without fear of reprisal.", 3: "The auditor is not the company's channel for staff concerns." },
+      why: "Good practice expects whistleblowing arrangements that let staff raise concerns in confidence, outside their line, with the board or audit committee reviewing them and their follow-up.",
+      rev: ['fact']
     },
     {
       id: "a3d-02", o: "a3d", type: "mr", marks: 2, diff: 2,
-      stem: "At Ridgeway Paints Co, the finance director and the chief executive are the two members of the audit committee. Which TWO changes are recommended?",
+      stem: "Ridgeway Paints Co, a listed company, has no senior independent director. Shareholders unhappy with the chair have no one else on the board to approach, and no one reviews the chair's performance. Which TWO recommendations follow good practice?",
       options: [
-        "Replace them with independent non-executive directors",
-        "Add the chief operating officer to the committee",
-        "Include at least one member with recent and relevant financial experience",
-        "Let the external auditor chair the committee",
-        "Abolish the committee"
+        "Appoint one of the independent NEDs as senior independent director",
+        "Make the chief executive the contact for concerns about the chair",
+        "Have the NEDs, led by that director, appraise the chair each year",
+        "Ask the external auditor to handle shareholders' concerns",
+        "Appoint the finance director as senior independent director"
       ],
       answer: [0, 2],
-      wrong: { 1: "Adding another executive makes it worse.", 3: "The auditor cannot sit on or chair the committee.", 4: "A listed company should have an audit committee." },
-      why: "An audit committee should consist of independent NEDs, at least one with recent and relevant financial experience. Executives may attend by invitation.",
-      rev: []
+      wrong: { 1: "The chief executive is an executive and not independent of the chair's board.", 3: "The auditor has no governance role.", 4: "The role must be held by an independent non-executive." },
+      why: "Codes such as the UK Code recommend a senior independent director, chosen from the independent NEDs, as a sounding board for the chair and a contact for shareholders, who leads the NEDs' annual appraisal of the chair.",
+      rev: ['fact']
     },
     {
       id: "a3d-03", o: "a3d", type: "mc", marks: 2, diff: 2,
-      stem: "At Lynton Freight Co, the executive directors decide their own bonuses each year. Why is this a weakness?",
+      stem: "Lynton Freight Co pays its executives large cash bonuses on this year's profit as soon as the accounts are signed. The bonuses cannot be recovered if the profit later proves misstated. What should be recommended?",
       options: [
-        "Bonuses are not allowed for directors of listed companies under any code",
-        "Bonuses must always be paid in shares",
-        "The auditor must set directors' bonuses",
-        "Executives may set rewards in their own interest rather than shareholders'"
+        "Let the executives decide the terms of their own bonuses",
+        "Defer part of each bonus and add terms to recover it",
+        "Pay bonuses only once the external auditor approves them",
+        "Base the bonuses on revenue instead of profit"
       ],
-      answer: 3,
-      wrong: { 0: "Directors may receive bonuses.", 1: "There is no rule that bonuses must be paid in shares.", 2: "The auditor has no such role." },
-      why: "Directors setting their own pay creates a self-interest conflict. A remuneration committee of independent NEDs should set executive pay.",
-      rev: []
+      answer: 1,
+      wrong: { 0: "Executives setting their own terms is a self-interest conflict.", 2: "Approving pay is not the auditor's role and would threaten independence.", 3: "Revenue can be misstated too, and the bonus would still be short-term and unrecoverable." },
+      why: "Pay should support long-term success. Deferring part of a bonus, with terms to withhold or recover it (malus and clawback) if results prove misstated, reduces the pressure to overstate profit.",
+      rev: ['fact']
     },
     {
       id: "a3d-04", o: "a3d", type: "match", marks: 2, diff: 2,
@@ -1036,59 +1037,59 @@
     },
     {
       id: "a3d-09", o: "a3d", type: "mc", marks: 2, diff: 2,
-      stem: "Ellison Glass Co is large and complex but has no internal audit function. What should the audit committee do?",
+      stem: "The chair of Ellison Glass Co's board, who was independent on appointment, also chairs its audit committee. What should be recommended?",
       options: [
-        "Consider each year whether an internal audit function is needed",
-        "Ask the external auditor to act as internal audit as well",
-        "Do nothing, as internal audit is optional",
-        "Abolish the audit committee"
+        "Keep him, as he was independent on appointment",
+        "Let the finance director chair the committee",
+        "Merge the audit committee into the full board",
+        "Have another independent NED chair the committee"
       ],
-      answer: 0,
-      wrong: { 1: "The external auditor acting as internal audit raises self-review threats and is restricted for many clients.", 2: "Even if optional, its need should be reviewed.", 3: "The committee is the body that should consider it." },
-      why: "Where there is no internal audit function, codes expect the audit committee to consider annually whether one is needed and to explain the decision.",
-      rev: []
+      answer: 3,
+      wrong: { 0: "The UK Code says the board chair should not be a member of the audit committee at all.", 1: "An executive would be overseeing his own reporting.", 2: "The committee exists to give focused, independent oversight that the full board cannot." },
+      why: "Under the UK Code the audit committee is made up of independent NEDs and the board chair should not be a member, so the committee can oversee reporting independently of the board's leadership.",
+      rev: ['fact']
     },
     {
       id: "a3d-10", o: "a3d", type: "match", marks: 2, diff: 2,
       stem: "Is each fact at Thornaby Steel Co a governance weakness?",
       rows: [
         "The chair and chief executive are different people",
-        "The finance director chairs the audit committee",
+        "At least half the board, excluding the chair, are independent NEDs",
         "The remuneration committee includes the chief executive",
         "The board formally evaluates itself each year"
       ],
       cols: ["Weakness", "Good practice"],
-      answer: [1, 0, 0, 1],
-      why: "Split roles and annual evaluation are good practice. An executive chairing the audit committee, or sitting on the remuneration committee, undermines independence.",
+      answer: [1, 1, 0, 1],
+      why: "Split roles, a board at least half independent (excluding the chair) and annual evaluation are good practice. An executive on the remuneration committee undermines its independence.",
       rev: []
     },
     {
       id: "a3d-11", o: "a3d", type: "mc", marks: 2, diff: 3,
-      stem: "Which recommendation is the MOST specific and practical for a board where executives set their own pay?",
+      stem: "The chief executive of Tolland Mills Co retires next year and the board has no plan for replacing him. Which recommendation is the MOST specific and practical?",
       options: [
         "Improve governance generally",
-        "Set up a remuneration committee of independent NEDs",
-        "Ask shareholders to approve every pay slip at each monthly payroll run",
-        "Stop paying executives"
+        "Have the nomination committee prepare a succession plan",
+        "Ask shareholders to pick the next chief executive at the annual meeting",
+        "Ask the chief executive to stay on indefinitely"
       ],
       answer: 1,
-      wrong: { 0: "Too vague to earn credit.", 2: "Impractical: shareholders do not approve individual payments.", 3: "Unrealistic and unnecessary." },
-      why: "A specific, practical recommendation names the change: a remuneration committee of independent non-executives, so no director sets their own pay.",
-      rev: []
+      wrong: { 0: "Too vague to earn credit.", 2: "Impractical: the board appoints executives, on the nomination committee's lead.", 3: "This only delays the problem and keeps power with one person." },
+      why: "A specific, practical recommendation names the change: the nomination committee should keep a succession plan for the board and senior management, so key roles can be filled in an orderly way.",
+      rev: ['fact']
     },
     {
       id: "a3d-12", o: "a3d", type: "mc", marks: 2, diff: 2,
-      stem: "The chief executive of Ashby Fabrics Co appoints new directors himself, mainly old friends. What is the best recommendation?",
+      stem: "A non-executive director of Ashby Fabrics Co sits on the boards of seven other companies and missed most of this year's board meetings. What is the best recommendation?",
       options: [
-        "Let the chair appoint friends instead",
-        "Appoint new directors only from among the company's own senior managers",
-        "Set up a nomination committee with a majority of independent NEDs",
-        "Ask the external auditor to choose directors"
+        "Reclassify him as an executive director",
+        "Let him send a deputy to board meetings",
+        "Review whether he has enough time for the role",
+        "Keep him, as attendance is optional for NEDs"
       ],
       answer: 2,
-      wrong: { 0: "Moving the choice to another individual does not fix the process.", 1: "Restricting the pool does not ensure fair appointments.", 3: "Choosing directors would breach the auditor's independence." },
-      why: "A nomination committee with a majority of independent NEDs leads a formal, rigorous and transparent process for board appointments.",
-      rev: []
+      wrong: { 0: "He does not manage the company, so this does not fit his role or fix the problem.", 1: "Directors cannot hand their duties to a deputy.", 3: "NEDs are expected to attend and to give enough time to oversee management." },
+      why: "Codes expect NEDs to have enough time to meet their responsibilities. The board, through the nomination committee, should review his commitments and replace him if he cannot give the time needed.",
+      rev: ['fact']
     },
     {
       id: "a3d-13", o: "a3d", type: "mr", marks: 2, diff: 3,
@@ -1120,18 +1121,18 @@
       rev: []
     },
     {
-      id: "a3d-15", o: "a3d", type: "mc", marks: 2, diff: 3,
-      stem: "The annual report of Garnet Leisure Co, a listed company, does not say whether it has followed the governance code and gives no reasons. What is the weakness?",
+      id: "a3d-15", o: "a3d", type: "mc", marks: 2, diff: 2,
+      stem: "The executive directors of Garnet Leisure Co, a listed company, have three-year notice periods, so removing one would cost up to three years' pay. What should be recommended?",
       options: [
-        "Listed companies must never depart from the code",
-        "The auditor should have written the statement",
-        "Governance codes do not apply to listed companies, only to state-owned ones",
-        "It fails to comply or explain, so shareholders cannot judge departures"
+        "Lengthen the notice periods to keep good directors",
+        "Let the chief executive set each director's notice period",
+        "Reduce notice periods to one year or less",
+        "Remove the directors' right to any notice"
       ],
-      answer: 3,
-      wrong: { 0: "Departures are allowed if explained.", 1: "The statement is the directors' responsibility.", 2: "Codes are aimed at listed companies." },
-      why: "Under comply or explain, the company must state how it applied the code and explain any departures. Silence leaves shareholders unable to judge its governance.",
-      rev: []
+      answer: 2,
+      wrong: { 0: "Longer notice raises the cost of removing a failing director.", 1: "An executive setting colleagues' terms is a conflict of interest.", 3: "Directors are entitled to fair contract terms; the aim is a reasonable limit." },
+      why: "Long notice periods make it costly for shareholders to remove a poorly performing director. The UK Code recommends notice or contract periods of one year or less.",
+      rev: ['fact']
     },
     // a3e
     {
@@ -1254,17 +1255,17 @@
     },
     {
       id: "a3e-10", o: "a3e", type: "mc", marks: 2, diff: 3,
-      stem: "Hepworth Cars Co's finance director wants its audit firm to design a new accounting system. Who should decide whether the firm may do this?",
+      stem: "Hepworth Cars Co's audit committee meets regularly, but its work is never reported to the board or described in the annual report. What should be recommended?",
       options: [
-        "The finance director, as the owner of the system and its budget",
-        "The audit committee, under its non-audit services policy",
-        "The audit junior, who knows the system",
-        "The company's largest customer"
+        "Report only to the finance director, who prepares the accounts",
+        "Keep its work confidential to protect its independence",
+        "Report to the board and describe its work in the annual report",
+        "Ask the external auditor to report on the committee's behalf"
       ],
-      answer: 1,
-      wrong: { 0: "The finance director has an interest and is not independent of the decision.", 2: "A junior has no authority over this.", 3: "Customers have no role." },
-      why: "Designing systems the auditor will audit creates a self-review threat. The audit committee applies its policy on non-audit services and judges whether it is acceptable.",
-      rev: []
+      answer: 2,
+      wrong: { 0: "The finance director is an executive whose reporting the committee oversees.", 1: "Shareholders need to see the committee's work to judge its oversight.", 3: "The committee answers for its own work; the auditor reports on the financial statements." },
+      why: "The committee should report to the board on how it has carried out its duties, and the annual report should describe its work, such as significant reporting issues and how it assessed the auditor.",
+      rev: ['fact']
     },
     {
       id: "a3e-11", o: "a3e", type: "match", marks: 2, diff: 2,
@@ -1378,12 +1379,17 @@
     },
     {
       id: "a3f-04", o: "a3f", type: "mc", marks: 2, diff: 1,
-      stem: "Who is responsible for a company's risk management and internal control?",
-      options: ["The external auditor", "The company's customers", "The directors", "The tax authority"],
-      answer: 2,
-      wrong: { 0: "The auditor assesses controls for the audit.", 1: "Customers have no such role.", 3: "The tax authority has no such role." },
-      why: "Directors are responsible for risk management and internal control, setting the tone at the top and reviewing how well the systems work.",
-      rev: []
+      stem: "Why does a sound system of internal control matter to a company's directors?",
+      options: [
+        "It passes their responsibility for the accounts to the staff",
+        "It helps them safeguard assets and report reliably",
+        "It means they no longer need to review the company's risks",
+        "It guarantees that the company meets its profit targets"
+      ],
+      answer: 1,
+      wrong: { 0: "Directors stay responsible for the accounts and for control.", 2: "Directors must keep reviewing risks and controls.", 3: "Controls give reasonable assurance; they cannot guarantee results." },
+      why: "Directors are responsible for safeguarding the company's assets and for reliable reporting. Internal control is how they meet those duties and help the business achieve its objectives.",
+      rev: ['fact']
     },
     {
       id: "a3f-05", o: "a3f", type: "mc", marks: 2, diff: 2,
@@ -1470,12 +1476,17 @@
     },
     {
       id: "a3f-12", o: "a3f", type: "mc", marks: 2, diff: 1,
-      stem: "Which of the following is the first step in the risk management process?",
-      options: ["Monitor responses", "Respond to risks", "Assess likelihood and impact", "Identify risks"],
-      answer: 3,
-      wrong: { 0: "Monitoring comes last.", 1: "Response comes after assessment.", 2: "Assessment comes after identification." },
-      why: "The cycle is identify, assess, respond, then monitor and report.",
-      rev: []
+      stem: "A company's risk management cycle has four steps: identify, assess, respond and monitor. What does the company do at the respond step?",
+      options: [
+        "List the risks that could stop it meeting its aims",
+        "Choose to accept, reduce, transfer or avoid each risk",
+        "Judge how likely each risk is and how big its impact",
+        "Check that the responses are working and report on them"
+      ],
+      answer: 1,
+      wrong: { 0: "Listing risks is the identify step.", 2: "Judging likelihood and impact is the assess step.", 3: "Checking responses is the monitor step." },
+      why: "In the identify, assess, respond and monitor cycle, the respond step chooses how to treat each assessed risk: accept, reduce, transfer or avoid it, within the risk appetite.",
+      rev: ['fact']
     },
     {
       id: "a3f-13", o: "a3f", type: "mr", marks: 2, diff: 3,
