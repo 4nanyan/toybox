@@ -258,7 +258,7 @@
       answer: [0, 2],
       wrong: { 1: "Regulation makes information reliable; it has no effect on profitability.", 3: "Audit is part of the wider regulatory system, not replaced by it.", 4: "Tax is set by tax law, not by financial reporting regulation." },
       why: "Users depend on reports they cannot control, and managers know more than they do. Rules stop policies being chosen to flatter results and make reports comparable.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3a-02", o: "a3a", type: "mc", marks: 2, diff: 1,
@@ -267,7 +267,7 @@
       answer: 1,
       wrong: { 0: "IFRS is written for investors, not to follow local tax rules.", 2: "An audit is still required by law.", 3: "IFRS restricts policy choices; it does not free them." },
       why: "A single global set of standards lets a multinational prepare one set of statements accepted in many markets, cutting cost and making it easier to compare with peers.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3a-03", o: "a3a", type: "mr", marks: 2, diff: 2,
@@ -276,7 +276,7 @@
       answer: [0, 2],
       wrong: { 1: "IFRS makes foreign comparison easier, not harder.", 3: "The IASB follows a public due process.", 4: "IFRS statements are audited in the normal way." },
       why: "Moving to IFRS has a one-off cost, and standards written for global investors may fit poorly with a country's legal and tax system.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3a-04", o: "a3a", type: "match", marks: 2, diff: 2,
@@ -285,7 +285,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "IFRS gives a common language and saves countries the cost of their own standards. But enforcement and practice still vary, and IFRS is written for investors, not tax.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3a-05", o: "a3a", type: "mc", marks: 2, diff: 1,
@@ -294,7 +294,7 @@
       answer: 3,
       wrong: { 0: "Competition is between businesses, not between managers and users.", 1: "The tax charge is set by tax law.", 2: "The audit fee is unrelated to the gap regulation addresses." },
       why: "Managers know far more about the business than outsiders. Rules on what must be reported, and how, narrow this information asymmetry.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3a-06", o: "a3a", type: "mc", marks: 2, diff: 2,
@@ -303,7 +303,7 @@
       answer: 3,
       wrong: { 0: "Investors would find IFRS profit more comparable, not ignore it.", 1: "IFRS changes how profit is measured; it does not prevent profit.", 2: "IFRS sets detailed rules for measuring profit." },
       why: "Where tax follows the accounts, changing standards changes taxable profit unless tax law is rewritten, so companies may need separate tax figures.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3a-07", o: "a3a", type: "mc", marks: 2, diff: 2,
@@ -312,7 +312,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: standards still need judgement in applying them.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is a main reason for regulation." },
       why: "Regulation limits biased choices of policy, but standards still need estimates and judgement to apply.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3a-08", o: "a3a", type: "mc", marks: 2, diff: 1,
@@ -321,7 +321,7 @@
       answer: 0,
       wrong: { 1: "Different national standards make cross-border comparison harder.", 2: "Many exchanges require IFRS or their own rules, not another country's.", 3: "Multinationals face higher costs with different standards in each country." },
       why: "A country's own standard-setter can write rules that fit its legal system, tax and economy, which IFRS, written for global capital markets, may not.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3a-09", o: "a3a", type: "mc", marks: 2, diff: 1,
@@ -330,7 +330,7 @@
       answer: 3,
       wrong: { 0: "One set of statements is cheaper than several.", 1: "Foreign investors understand IFRS statements more easily.", 2: "Peers using IFRS can be compared directly." },
       why: "IFRS reduces cost, eases capital raising and improves comparability. Audit is required by law whatever standards are used.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3a-10", o: "a3a", type: "mr", marks: 2, diff: 2,
@@ -339,7 +339,7 @@
       answer: [0, 2],
       wrong: { 1: "A local trader gains little from global comparability.", 3: "A company with no outside users has little need for global standards.", 4: "Property taxes are not based on IFRS statements." },
       why: "Cross-border investors gain comparability, and multinational groups save the cost of preparing statements under many sets of rules.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3a-11", o: "a3a", type: "mc", marks: 2, diff: 2,
@@ -348,7 +348,7 @@
       answer: 3,
       wrong: { 0: "Prices are set by the market, not by reporting rules.", 1: "Reports inform decisions; they do not make them.", 2: "Companies can still fail; reports help users see the risk." },
       why: "Reliable, comparable information lowers the risk investors face, so they provide capital more readily and at a lower cost.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3a-12", o: "a3a", type: "match", marks: 2, diff: 2,
@@ -357,7 +357,7 @@
       cols: ["For IFRS", "For national standards"],
       answer: [0, 1, 0, 1],
       why: "IFRS helps foreign investors and overseas listings. National standards keep local control and can be written to fit local tax law.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3a-13", o: "a3a", type: "mc", marks: 2, diff: 2,
@@ -366,7 +366,7 @@
       answer: 0,
       wrong: { 1: "Listed companies have public accountability, so they are outside its scope.", 2: "It is one global standard issued by the IASB.", 3: "It is an accounting standard, not a sustainability standard." },
       why: "The IASB issues the IFRS for SMEs as a simplified standard for entities without public accountability, answering the criticism that full IFRS is too complex for small entities.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3a-14", o: "a3a", type: "mc", marks: 2, diff: 1,
@@ -375,7 +375,7 @@
       answer: 2,
       wrong: { 0: "Using the same standards does not make reports earlier.", 1: "Verifiability depends on whether figures can be checked, not on shared standards.", 3: "Understandability may improve, but the main gain is comparison across countries." },
       why: "If all five companies use the same standards, Tomas can compare their figures directly: comparability is the main gain.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3b-01", o: "a3b", type: "mr", marks: 2, diff: 1,
@@ -384,7 +384,7 @@
       answer: [0, 2],
       wrong: { 1: "The IASB writes standards; it does not inspect companies.", 3: "The IFRS Foundation has no power to fine anyone.", 4: "The ISSB writes sustainability standards; it does not audit." },
       why: "Standards say how to account; company law, regulators and listing rules decide who must report and enforce compliance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3b-02", o: "a3b", type: "mc", marks: 2, diff: 1,
@@ -393,7 +393,7 @@
       answer: 3,
       wrong: { 0: "The number of standards has nothing to do with enforcement.", 1: "The Framework was revised in 2018; enforcement is a separate matter.", 2: "Where adopted, the standards are requirements, enforced by national bodies." },
       why: "The IASB is an independent, private standard-setter. Whether and how its standards apply depends on national law, regulators and auditors.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3b-03", o: "a3b", type: "mc", marks: 2, diff: 1,
@@ -402,7 +402,7 @@
       answer: 1,
       wrong: { 0: "The IASB writes standards but cannot require their use.", 2: "The Committee interprets standards; it does not decide who uses them.", 3: "Auditors report against the framework required; they do not choose it." },
       why: "IFRS becomes compulsory only through national law or regulation, for example the EU's adoption of IFRS for listed groups.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3b-04", o: "a3b", type: "match", marks: 2, diff: 2,
@@ -411,7 +411,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "The IASB has no enforcement power. Auditors and governance codes are part of the system. Distributable profits are set by national company law.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3b-05", o: "a3b", type: "mc", marks: 2, diff: 2,
@@ -420,7 +420,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: much of the annual report is required by company law or listing rules.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct: enforcement is national." },
       why: "IFRS covers the financial statements. Other annual report contents come from law and listing rules, and enforcement depends on each country's bodies.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3b-06", o: "a3b", type: "mc", marks: 2, diff: 2,
@@ -429,7 +429,7 @@
       answer: 1,
       wrong: { 0: "Auditors do not approve standards.", 2: "Shareholders do not vote on accounting standards.", 3: "Another country's standard-setter has no role in EU adoption." },
       why: "The EU requires listed groups to use IFRS as adopted by the EU, so each standard goes through an endorsement process before it applies.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3b-07", o: "a3b", type: "mc", marks: 2, diff: 2,
@@ -438,7 +438,7 @@
       answer: 2,
       wrong: { 0: "Revenue recognition is set by IFRS 15.", 1: "Lease liabilities are measured under IFRS 16.", 3: "Goodwill is calculated under IFRS 3." },
       why: "Rules on distributable profits, filing and publishing statements come from national company law; IFRS covers recognition, measurement and disclosure.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3b-08", o: "a3b", type: "mr", marks: 2, diff: 2,
@@ -447,7 +447,7 @@
       answer: [0, 2],
       wrong: { 1: "The IASB issues one set of standards for all.", 3: "IFRS says nothing about who may audit.", 4: "IFRS requires many estimates." },
       why: "One set of standards still depends on how strictly national bodies enforce it, and on preparers' judgement and the translation they work from.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3b-09", o: "a3b", type: "mc", marks: 2, diff: 1,
@@ -456,7 +456,7 @@
       answer: 3,
       wrong: { 0: "Company law sets who must report and how statements are filed.", 1: "Securities regulators oversee listed companies' reports.", 2: "External audit checks the statements independently." },
       why: "The IASB sets standards but cannot impose penalties. Law, regulators and auditors make up the rest of the system.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3b-10", o: "a3b", type: "mc", marks: 2, diff: 2,
@@ -465,7 +465,7 @@
       answer: 1,
       wrong: { 0: "The IASB has no power to review or order corrections.", 2: "The Advisory Council advises the IFRS Foundation's boards.", 3: "An audit committee oversees reporting internally but cannot order a published correction." },
       why: "Securities regulators review listed companies' statements and can require corrections under national law; this is how IFRS is enforced.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3b-11", o: "a3b", type: "mc", marks: 2, diff: 1,
@@ -474,7 +474,7 @@
       answer: 3,
       wrong: { 0: "Management prepares the statements.", 1: "Standards are written by standard-setters.", 2: "Dividends are decided by directors and shareholders under company law." },
       why: "The auditor gives an independent opinion on whether the statements give a true and fair view, or present fairly, under the framework applied.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3b-12", o: "a3b", type: "match", marks: 2, diff: 1, stem: "Which body does each task?",
@@ -482,7 +482,7 @@
       cols: ["The IASB", "National law or regulator", "The external auditor"],
       answer: [0, 1, 2],
       why: "The IASB writes standards, national law or regulators make them compulsory and enforce them, and auditors report on each company's statements.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3b-13", o: "a3b", type: "mc", marks: 2, diff: 2,
@@ -491,7 +491,7 @@
       answer: 0,
       wrong: { 1: "Governance oversees reporting; it does not replace standards.", 2: "Standards apply to companies whatever their board structure.", 3: "Measurement is set by accounting standards." },
       why: "Standards need judgement, and managers can bend it. Boards, audit committees and governance codes oversee how statements are prepared.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3b-14", o: "a3b", type: "mc", marks: 2, diff: 2,
@@ -500,7 +500,7 @@
       answer: 2,
       wrong: { 0: "The IASB has no power to fine.", 1: "Management is responsible for the statements; the auditor reports on them.", 3: "Listing is controlled by the exchange or regulator." },
       why: "The auditor reports to shareholders; a material misstatement leads to a modified opinion, warning users that the statements are not fairly presented.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3c-01", o: "a3c", type: "mc", marks: 2, diff: 1,
@@ -509,7 +509,7 @@
       answer: 3,
       wrong: { 0: "Detailed rules for every case describe a rules-based system.", 1: "Bright lines are typical of rules-based standards.", 2: "Tax-led rules are a feature of some national systems, not of principles." },
       why: "A principles-based system rests on a conceptual framework and broad principles that preparers apply to the substance of each transaction using judgement.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3c-02", o: "a3c", type: "mr", marks: 2, diff: 2,
@@ -518,7 +518,7 @@
       answer: [0, 2],
       wrong: { 1: "Judgement means preparers can reach different answers.", 3: "Principles need more judgement, not less.", 4: "Numerical thresholds are a feature of rules." },
       why: "Principles focus on substance, so structuring around wording does not work, and they extend to transactions no rule foresaw.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3c-03", o: "a3c", type: "mr", marks: 2, diff: 2,
@@ -527,7 +527,7 @@
       answer: [0, 2],
       wrong: { 1: "Bright-line rules invite structuring around them.", 3: "Rules-based standards tend to be long and detailed.", 4: "Rules cover only the cases they foresee." },
       why: "Clear, detailed rules make compliance easy to check and reduce the room for judgement, so they are applied more consistently.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3c-04", o: "a3c", type: "match", marks: 2, diff: 1,
@@ -536,7 +536,7 @@
       cols: ["Principles-based", "Rules-based"],
       answer: [1, 0, 1, 0],
       why: "Thresholds and box-ticking come with rules. A framework, judgement and a focus on substance mark a principles-based system.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3c-05", o: "a3c", type: "mc", marks: 2, diff: 1,
@@ -545,7 +545,7 @@
       answer: 2,
       wrong: { 0: "A substance test looks at economic reality, not a fixed number.", 1: "Materiality is a judgement, not a fixed percentage set by a rule.", 3: "Going concern is the assumption that the entity will continue." },
       why: "A bright-line test is a fixed numerical threshold. It is easy to apply but invites deals designed to fall just on the wanted side.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3c-06", o: "a3c", type: "mc", marks: 2, diff: 1,
@@ -554,7 +554,7 @@
       answer: 0,
       wrong: { 1: "IFRS rests on a conceptual framework and broad principles.", 2: "IFRS also contains detailed requirements and guidance.", 3: "IFRS is written for investors, not tax." },
       why: "IFRS is mainly principles-based, built on the Conceptual Framework, but many standards include detailed requirements to help apply the principles.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3c-07", o: "a3c", type: "mc", marks: 2, diff: 2,
@@ -563,7 +563,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: bright lines make structuring easier.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: IFRS standards contain rules." },
       why: "Principles and rules mix in practice. Rules-based standards make structuring easier, because a deal can be designed to fall just outside a threshold.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3c-08", o: "a3c", type: "mc", marks: 2, diff: 2,
@@ -572,7 +572,7 @@
       answer: 1,
       wrong: { 0: "She is exploiting a rule, not a principle.", 2: "Principles deal with leases through control and substance.", 3: "Rules tend to be long, not short." },
       why: "A bright-line rule can be met to the letter by a deal designed to fall just outside it, hiding its substance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3c-09", o: "a3c", type: "mc", marks: 2, diff: 2,
@@ -581,7 +581,7 @@
       answer: 3,
       wrong: { 0: "Most systems, including IFRS, mix the two.", 1: "Rules within IFRS serve its principles; they do not override them.", 2: "The mix applies to all entities." },
       why: "A framework of principles gives the purpose and consistency; rules and guidance within standards help preparers apply the principles consistently.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3c-10", o: "a3c", type: "mc", marks: 2, diff: 1,
@@ -590,7 +590,7 @@
       answer: 2,
       wrong: { 0: "Box-ticking is a well-known criticism of rules.", 1: "Rules cover only the cases they anticipate.", 3: "Detailed rules and exceptions make standards long." },
       why: "Needing a lot of judgement is a criticism of principles-based standards. Rules are criticised for box-ticking, gaps and complexity.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3c-11", o: "a3c", type: "mc", marks: 2, diff: 2,
@@ -599,7 +599,7 @@
       answer: 0,
       wrong: { 1: "Structuring is a weakness of rules.", 2: "Principles can be applied to new transactions.", 3: "Principles keep standards shorter." },
       why: "Applying broad principles needs judgement, so preparers can differ, which can reduce comparability and make enforcement harder.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3c-12", o: "a3c", type: "match", marks: 2, diff: 2,
@@ -608,7 +608,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 1, 0],
       why: "Principles rest on a framework. Rules cannot foresee every case. Principles still need guidance to be applied, and detailed rules lengthen standards.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3c-13", o: "a3c", type: "mc", marks: 2, diff: 2,
@@ -617,7 +617,7 @@
       answer: 2,
       wrong: { 0: "A fixed percentage is a bright-line rule.", 1: "A cost limit is a rule.", 3: "A share percentage alone is a rule; IFRS 10 instead uses the principle of control." },
       why: "IFRS 15's transfer of control is a principle: applying it needs judgement about the substance of each contract rather than meeting a number.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3c-14", o: "a3c", type: "mc", marks: 2, diff: 2,
@@ -626,7 +626,7 @@
       answer: 0,
       wrong: { 1: "A framework is the base of a principles system.", 2: "Principles are stable; that is their strength.", 3: "Rules need more detail, not less." },
       why: "Rules cover only what they foresee, so each new transaction or way round a rule calls for a further rule or exception, and the rule book grows.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3d-01", o: "a3d", type: "mc", marks: 2, diff: 2,
@@ -635,7 +635,7 @@
       answer: 1,
       wrong: { 0: "Research comes first and the discussion paper precedes the exposure draft.", 2: "The exposure draft must come before the standard.", 3: "The standard is the last of these steps, not the second." },
       why: "A topic starts in research, early views may go out in a discussion paper, proposals are published in an exposure draft, and the standard follows redeliberation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3d-02", o: "a3d", type: "mc", marks: 2, diff: 1,
@@ -644,7 +644,7 @@
       answer: 1,
       wrong: { 0: "A discussion paper is optional.", 2: "Agenda decisions come from the Interpretations Committee about existing standards.", 3: "This review comes after a standard has been applied." },
       why: "Publishing an exposure draft for public comment is a compulsory step of due process; a discussion paper is not.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3d-03", o: "a3d", type: "match", marks: 2, diff: 2,
@@ -653,7 +653,7 @@
       cols: ["IFRS Foundation Trustees", "IASB", "IFRS Interpretations Committee", "IFRS Advisory Council"],
       answer: [0, 1, 2, 3],
       why: "The Trustees govern the Foundation and appoint board members; the IASB sets standards; the Interpretations Committee handles application questions; the Advisory Council gives strategic advice.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3d-04", o: "a3d", type: "mc", marks: 2, diff: 2,
@@ -662,7 +662,7 @@
       answer: 1,
       wrong: { 0: "Interpretations are developed by the Interpretations Committee.", 2: "Enforcement is national.", 3: "It is not the Foundation's auditor." },
       why: "The Monitoring Board, made up of capital market authorities, oversees the Trustees, giving public accountability to the standard-setting structure.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3d-05", o: "a3d", type: "mc", marks: 2, diff: 1,
@@ -671,7 +671,7 @@
       answer: 1,
       wrong: { 0: "Exposure drafts are proposals for comment, not final guidance.", 2: "Agenda papers are staff papers for meetings.", 3: "Amendments to standards are issued by the IASB itself through due process." },
       why: "Interpretations (IFRIC) are developed by the Interpretations Committee and, once approved by the IASB, have the same authority as standards.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3d-06", o: "a3d", type: "mr", marks: 2, diff: 2,
@@ -680,7 +680,7 @@
       answer: [0, 2],
       wrong: { 1: "Only IASB members vote on standards.", 3: "The Trustees appoint IASB members.", 4: "Global interpretations come from the Interpretations Committee and the IASB." },
       why: "National standard-setters comment on proposals, join ASAF discussions with the IASB, and also do research and field tests and run their own adoption processes.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3d-07", o: "a3d", type: "mc", marks: 2, diff: 1,
@@ -689,7 +689,7 @@
       answer: 3,
       wrong: { 0: "Drafts are checked through the exposure draft stage.", 1: "Adoption is a national decision.", 2: "The IASB approves interpretations separately." },
       why: "After a major standard has been applied for some time, the IASB reviews whether it is working as intended and what problems have arisen.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3d-08", o: "a3d", type: "mc", marks: 2, diff: 2,
@@ -698,7 +698,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: a discussion paper is optional.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct: openness is part of due process." },
       why: "Due process is transparent, with public meetings. A discussion paper is often used for major projects but is not a required step.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3d-09", o: "a3d", type: "mc", marks: 2, diff: 3,
@@ -707,7 +707,7 @@
       answer: 1,
       wrong: { 0: "An interpretation is developed only when the Committee takes the matter on.", 2: "Amendments are the IASB's role.", 3: "The Committee explains its reasons publicly." },
       why: "An agenda decision explains why the matter was not added and often includes material showing how the existing standards apply.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3d-10", o: "a3d", type: "mc", marks: 2, diff: 2,
@@ -716,7 +716,7 @@
       answer: 2,
       wrong: { 0: "A rival version would not shape the IASB's standard.", 1: "Refusing adoption does not influence the content.", 3: "Governments do not vote at the IASB." },
       why: "Due process invites comment at each stage, and ASAF gives national standard-setters a direct forum with the IASB.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3d-11", o: "a3d", type: "mc", marks: 2, diff: 1,
@@ -725,7 +725,7 @@
       answer: 2,
       wrong: { 0: "The exposure draft is a compulsory stage.", 1: "Comments are analysed and the proposals redeliberated.", 3: "Each standard comes with a basis for conclusions." },
       why: "Whether a country adopts a standard is decided under its own processes, outside the IASB's due process.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3d-12", o: "a3d", type: "mc", marks: 2, diff: 2,
@@ -734,7 +734,7 @@
       answer: 0,
       wrong: { 1: "Due process is set by the IFRS Foundation, not national law.", 2: "Companies follow the standards their regulators require.", 3: "Post-implementation reviews are part of due process." },
       why: "Consulting openly at each stage brings in evidence and views, so standards are better and gain the acceptance needed for countries to adopt them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3d-13", o: "a3d", type: "match", marks: 2, diff: 2,
@@ -743,7 +743,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 0],
       why: "The IASB and ISSB are boards of the IFRS Foundation; the ISSB writes sustainability standards. Exposure drafts are public, and adoption is national.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3d-14", o: "a3d", type: "mc", marks: 2, diff: 2,
@@ -752,7 +752,7 @@
       answer: 1,
       wrong: { 0: "Interpretations answer application questions; they do not amend standards.", 2: "Agenda decisions do not change standards.", 3: "Discussion papers seek early views on major topics." },
       why: "The IASB's annual improvements process bundles minor amendments to several standards into one exposure draft and one set of changes.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3e-01", o: "a3e", type: "mc", marks: 2, diff: 1,
@@ -761,7 +761,7 @@
       answer: 2,
       wrong: { 0: "The ISSB writes standards; it does not audit.", 1: "It works alongside the IASB, not in its place.", 3: "Targets are a matter for governments, not the ISSB." },
       why: "The IFRS Foundation set up the ISSB in 2021 to develop IFRS Sustainability Disclosure Standards, a global baseline of sustainability information for capital markets.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3e-02", o: "a3e", type: "mc", marks: 2, diff: 1,
@@ -770,7 +770,7 @@
       answer: 2,
       wrong: { 0: "IFRS 1 and IFRS 2 are accounting standards from the IASB.", 1: "IAS 1 and IAS 2 are older accounting standards.", 3: "SASB Standards are industry guides, not numbered this way." },
       why: "IFRS S1 sets general requirements for sustainability-related financial disclosures and IFRS S2 covers climate-related disclosures.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3e-03", o: "a3e", type: "mr", marks: 2, diff: 2,
@@ -779,7 +779,7 @@
       answer: [0, 2],
       wrong: { 1: "Profitability is reported in the financial statements.", 3: "Shareholder returns are not a core content area.", 4: "Tax is not one of the four areas." },
       why: "The four core areas, taken from the TCFD recommendations, are governance, strategy, risk management, and metrics and targets.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3e-04", o: "a3e", type: "mc", marks: 2, diff: 2,
@@ -788,7 +788,7 @@
       answer: 1,
       wrong: { 0: "Pressure groups may read them, but they are not the primary users.", 2: "Other stakeholders may benefit, but the standards are investor-focused.", 3: "Governments decide adoption but are not the primary users." },
       why: "Like financial statements, ISSB disclosures are aimed at the primary users of general purpose financial reports: existing and potential investors, lenders and other creditors.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3e-05", o: "a3e", type: "mc", marks: 2, diff: 1,
@@ -797,7 +797,7 @@
       answer: 1,
       wrong: { 0: "Noise is not covered by IFRS S2.", 2: "Waste water is not the emissions measure in IFRS S2.", 3: "Plastic is not measured in scopes 1 to 3." },
       why: "IFRS S2 requires absolute gross greenhouse gas emissions for scopes 1, 2 and 3, with some relief for scope 3 in the first year.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3e-06", o: "a3e", type: "match", marks: 2, diff: 2,
@@ -806,7 +806,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "The ISSB is a sister board of the IASB and builds on TCFD. Each jurisdiction decides whether to adopt its standards, which add to financial statements rather than replace them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3e-07", o: "a3e", type: "mc", marks: 2, diff: 2,
@@ -815,7 +815,7 @@
       answer: 3,
       wrong: { 0: "The GRI remains separate, and the IASB was already part of the Foundation.", 1: "IOSCO supports the ISSB's standards but was not consolidated into it.", 2: "Neither was consolidated into the IFRS Foundation." },
       why: "The CDSB and the Value Reporting Foundation, which housed the SASB Standards and the Integrated Reporting Framework, were consolidated into the IFRS Foundation in 2022.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3e-08", o: "a3e", type: "mc", marks: 2, diff: 2,
@@ -824,7 +824,7 @@
       answer: 1,
       wrong: { 0: "S1 is investor-focused, not a full account of all impacts.", 2: "S1 sets its own requirements where adopted.", 3: "Matters over the short, medium and long term are included." },
       why: "IFRS S1 requires sustainability-related risks and opportunities that could reasonably be expected to affect the entity's cash flows, access to finance or cost of capital.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3e-09", o: "a3e", type: "mc", marks: 2, diff: 2,
@@ -833,7 +833,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: the ISSB sets disclosure requirements, not targets.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: the standards are aimed at capital markets." },
       why: "ISSB standards require entities to disclose information useful to investors, including any targets they have set; they do not impose targets.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3e-10", o: "a3e", type: "mc", marks: 2, diff: 3,
@@ -842,7 +842,7 @@
       answer: 1,
       wrong: { 0: "The standards give relief in the first annual reporting period.", 2: "The relief is given within IFRS S1 itself.", 3: "The relief applies to the first year only." },
       why: "In its first annual reporting period applying the standards, an entity may disclose information on climate-related risks and opportunities only.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3e-11", o: "a3e", type: "mc", marks: 2, diff: 2,
@@ -851,7 +851,7 @@
       answer: 0,
       wrong: { 1: "The disclosures must be timely and connected with the statements.", 2: "Where adopted, the standard sets the timing itself.", 3: "They report on the period just ended." },
       why: "IFRS S1 requires the disclosures for the same reporting entity and period, at the same time as the financial statements, with relief in the first year.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3e-12", o: "a3e", type: "mr", marks: 2, diff: 2,
@@ -860,7 +860,7 @@
       answer: [0, 2],
       wrong: { 1: "Disclosure rules do not guarantee lower emissions.", 3: "Sustainability disclosures add to financial statements.", 4: "The ISSB does not check reports." },
       why: "A common baseline makes sustainability information comparable and cuts the cost and confusion of many overlapping frameworks.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3e-13", o: "a3e", type: "mc", marks: 2, diff: 1,
@@ -869,7 +869,7 @@
       answer: 2,
       wrong: { 0: "This is its main role.", 1: "It follows due process with public consultation.", 3: "It provides industry guidance based on the SASB Standards." },
       why: "Like the IASB, the ISSB develops standards through due process; adoption and enforcement are for each jurisdiction.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3e-14", o: "a3e", type: "mc", marks: 2, diff: 2,
@@ -878,7 +878,7 @@
       answer: 1,
       wrong: { 0: "2021 is when the ISSB was set up, before the standards existed.", 2: "The standards were issued in June 2023, so 2023 periods had already begun.", 3: "This is the effective date of IFRS 18, not of IFRS S1 and S2." },
       why: "The ISSB issued IFRS S1 and IFRS S2 in June 2023, effective for annual periods beginning on or after 1 January 2024, subject to adoption by each jurisdiction.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3e-15", o: "a3e", type: "mc", marks: 2, diff: 2,
@@ -887,14 +887,14 @@
       answer: 0,
       wrong: { 1: "IFRS Accounting Standards cover financial statements.", 2: "Auditing standards guide auditors, not disclosures.", 3: "The IFRS for SMEs is an accounting standard for small entities." },
       why: "IFRS S1 requires entities to refer to and consider the SASB Standards, which the ISSB now maintains, for industry-based disclosure topics.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
     {
       id: "mtq-a3-01", area: "a",
       o: ["a3a", "a3b", "a3c", "a3d", "a3e"],
-      scenario: "Varnia, a mid-sized country, uses its own accounting standards, written by the Varnian Accounting Board. They contain many detailed rules with percentage thresholds and follow the tax code closely. Varnian companies increasingly raise capital abroad, and foreign investors complain that their statements are hard to compare. The finance minister proposes that all listed Varnian companies use IFRS Accounting Standards from 20X8, and that they also report sustainability information under the ISSB's standards. A member of parliament asks who would check that companies comply, and how Varnia could influence future standards.",
+      scenario: "Varnia, a mid-sized country, uses its own accounting standards, written by the Varnian Accounting Board. They contain many detailed rules with percentage thresholds and follow the tax code closely. Varnian companies increasingly raise capital abroad, and foreign investors complain that their statements are hard to compare. The finance minister proposes that all listed Varnian companies use IFRS Accounting Standards from 20X8, and that they also report sustainability information under the ISSB's standards. A member of parliament asks who would check that companies comply, and who would settle questions on how a standard should be applied.",
       items: [
         {
           id: "mtq-a3-01-1", type: "mr", marks: 2, diff: 1,
@@ -903,7 +903,7 @@
           answer: [0, 2],
           wrong: { 1: "IFRS does not aim to change tax; any effect depends on Varnian tax law.", 3: "Audit remains a legal requirement.", 4: "IFRS is written for investors, not for one country's tax law." },
           why: "IFRS gives foreign investors statements in a familiar, comparable form, which eases raising capital abroad.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-a3-01-2", type: "mc", marks: 2, diff: 2,
@@ -912,7 +912,7 @@
           answer: 2,
           wrong: { 0: "The IASB has no power to require or inspect.", 1: "The Committee interprets standards; it does not enforce them.", 3: "The ISSB writes sustainability standards and enforces nothing." },
           why: "IFRS applies only through national law; securities regulators enforce it and auditors report on each company's statements.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-a3-01-3", type: "match", marks: 2, diff: 2,
@@ -921,16 +921,16 @@
           cols: ["Varnian standards", "IFRS Accounting Standards"],
           answer: [0, 1, 0, 1],
           why: "Varnia's standards are rules-based, with bright lines that invite structuring. IFRS is mainly principles-based and needs more judgement.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-a3-01-4", type: "mc", marks: 2, diff: 2,
-          stem: "How could the Varnian Accounting Board best influence a future IFRS Accounting Standard?",
-          options: ["Comment on the exposure draft and join ASAF", "Vote on the standard at the IASB", "Appoint a member of the IASB itself", "Issue its own interpretation for all countries"],
+          stem: "After adoption, Varnian companies apply one requirement of an existing IFRS Accounting Standard in different ways. To which body should the Varnian Accounting Board take the question?",
+          options: ["The IFRS Interpretations Committee", "The IFRS Advisory Council", "The Monitoring Board", "The ISSB"],
           answer: 0,
-          wrong: { 1: "Only IASB members vote on standards.", 2: "IASB members are appointed by the IFRS Foundation Trustees.", 3: "Global interpretations come from the Interpretations Committee and the IASB." },
-          why: "National standard-setters influence standards by responding to discussion papers and exposure drafts and through the Accounting Standards Advisory Forum.",
-          rev: []
+          wrong: { 1: "The Advisory Council advises the Trustees and boards on strategy and priorities, not on applying a standard.", 2: "The Monitoring Board links the Trustees to capital market authorities; it does not answer technical questions.", 3: "The ISSB writes sustainability disclosure standards, not accounting standards." },
+          why: "The Interpretations Committee considers questions on applying existing standards: it may develop an interpretation for the IASB to approve or publish an agenda decision explaining how the standard applies.",
+          rev: ['fact']
         },
         {
           id: "mtq-a3-01-5", type: "mc", marks: 2, diff: 2,
@@ -939,10 +939,10 @@
           answer: 3,
           wrong: { 0: "ISSB standards apply only where a jurisdiction adopts them.", 1: "The ISSB writes standards; it does not check reports.", 2: "IFRS S2 requires disclosure of any targets, not the setting of them." },
           why: "IFRS Sustainability Disclosure Standards are a global baseline that each jurisdiction may adopt and enforce through its own law and regulators.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['fact']
     }
   ],
   cr: []
