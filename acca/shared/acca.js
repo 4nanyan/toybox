@@ -142,5 +142,17 @@
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', holdAwake); else holdAwake();
   // The paper's glossary (acca/<paper>/data/glossary.js) for the tap-to-define help; null when it cannot be had
   const gloss = dataPath => E.load(`${dataPath}glossary.js?v=${DATA_V}`).then(() => window[`ACCA_${PAPER.toUpperCase()}_GLOSS`] || null, () => null);
-  window.Acca = { gloss, sound, DATA_V, GROUP, PAPERS, PAPER, isPaper, isMine, isBt, get, put, progress, saveProgress, bank, mockWeight, mockPlan, mocks, addMock, MOCKS, RUN };
+  // A paper passed: its outcomes leave the spaced review (no need to keep them fresh), and its page says so. Kept on
+  // this device; undone by the same switch (the review then takes the paper's learnt outcomes back from box 1)
+  const SKIP = 'toybox-review-skip-v1', PASSED = 'acca-passed-v1';
+  const passedList = () => { const v = get(PASSED); return v && typeof v === 'object' ? v : {}; };
+  const passed = (paper = PAPER) => passedList()[paper] || null;
+  function setPassed(on, paper = PAPER) {
+    const p = passedList(), prefix = `acca-${paper}-`;
+    let skip = get(SKIP); if (!Array.isArray(skip)) skip = [];
+    if (on) { p[paper] = new Date().toISOString().slice(0, 10); if (!skip.includes(prefix)) skip.push(prefix); if (window.ToyboxReview) { const R = window.ToyboxReview; R.remove(R.ids().filter(id => id.startsWith(prefix))); } }
+    else { delete p[paper]; skip = skip.filter(x => x !== prefix); }
+    put(PASSED, p); put(SKIP, skip);
+  }
+  window.Acca = { passed, setPassed, gloss, sound, DATA_V, GROUP, PAPERS, PAPER, isPaper, isMine, isBt, get, put, progress, saveProgress, bank, mockWeight, mockPlan, mocks, addMock, MOCKS, RUN };
 })();

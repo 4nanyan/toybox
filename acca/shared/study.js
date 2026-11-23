@@ -177,7 +177,7 @@
         const p = A.progress(part.storageKey);
         if (!p.mastered.includes(cur.id)) p.mastered.push(cur.id);
         A.saveProgress(part.storageKey, p);
-        if (R) R.enroll(`${part.storageKey}|${cur.id}`);
+        if (R && !A.passed()) R.enroll(`${part.storageKey}|${cur.id}`);
       }
       note(cur.id, ok, q.id, done && !was);
       const all = done && !was && part.outcomes.every(x => A.progress(part.storageKey).mastered.includes(x.id));
