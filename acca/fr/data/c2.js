@@ -179,14 +179,14 @@
         { t: "Current cost", d: "The cost of an equivalent asset at the measurement date, including transaction costs." }
       ],
       example: {
-        scenario: "Penhale Co has capital employed of $30m at historical cost and operating profit of $4.5m. Its buildings, carried at $6m, are worth $14m; revaluing them at the start of the year would add $0.2m to the year's depreciation.",
+        scenario: "Penhale Co has capital employed of $30m at historical cost and operating profit of $4.5m. Its buildings, carried at $6m, are worth $14m; revaluing them at the start of the year would add $0.3m to the year's depreciation. Capital employed after the revaluation is the historical figure plus the surplus, less the extra depreciation.",
         steps: [
           "Historical cost ROCE = 4.5 ÷ 30 x 100 = 15.0%.",
-          "Revaluation surplus = 14 − 6 = $8m, so capital employed = 30 + 8 = $38m.",
-          "Operating profit = 4.5 − 0.2 = $4.3m.",
-          "Current value ROCE = 4.3 ÷ 38 x 100 = 11.3%."
+          "Revaluation surplus = 14 − 6 = $8m; capital employed = 30 + 8 − 0.3 = $37.7m (the extra depreciation lowers retained earnings and the buildings).",
+          "Operating profit = 4.5 − 0.3 = $4.2m.",
+          "Current value ROCE = 4.2 ÷ 37.7 x 100 = 11.1%."
         ],
-        answer: "At current values ROCE is 11.3%, not 15.0%: the historical figure was flattered by old property prices."
+        answer: "At current values ROCE is 11.1%, not 15.0%: the historical figure was flattered by old property prices."
       },
       traps: [
         { wrong: "A revaluation raises ROCE because assets are worth more.", right: "It raises capital employed and depreciation, so ROCE falls." },
@@ -255,7 +255,7 @@
         "ROCE = 3,240 ÷ 20,000 x 100 = 16.2%."
       ],
       why: "ROCE compares operating profit with the long-term capital, equity plus non-current liabilities, that earned it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-02", o: "c2a", type: "mc", marks: 2, diff: 1,
@@ -264,7 +264,7 @@
       answer: 1,
       wrong: { 0: "This divides capital employed by revenue: 32 ÷ 48, the wrong way up.", 2: "This divides revenue by operating profit: 48 ÷ 6.", 3: "This divides capital employed by operating profit: 32 ÷ 6." },
       why: "Net asset turnover = revenue ÷ capital employed = 48 ÷ 32 = 1.50 times: each $1 of capital produced $1.50 of sales.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-03", o: "c2a", type: "num", marks: 2, diff: 2,
@@ -275,7 +275,7 @@
         "ROCE = 12.5% x 1.6 = 20.0%."
       ],
       why: "Profit ÷ capital employed = (profit ÷ revenue) x (revenue ÷ capital employed), so ROCE is the margin times the turnover.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-04", o: "c2a", type: "num", marks: 2, diff: 1,
@@ -288,7 +288,7 @@
         "Current ratio = 4,600 ÷ 2,400 = 1.92:1."
       ],
       why: "The current ratio divides current assets by current liabilities; debt due after more than a year is not a current liability.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-05", o: "c2a", type: "mc", marks: 2, diff: 1,
@@ -297,7 +297,7 @@
       answer: 3,
       wrong: { 0: "This is the current ratio: inventory has been left in.", 1: "This leaves out cash as well as inventory: 2,720 ÷ 4,000.", 2: "This divides inventory by current liabilities: 3,200 ÷ 4,000." },
       why: "Quick ratio = (current assets − inventory) ÷ current liabilities = (2,720 + 280) ÷ 4,000 = 0.75:1.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-06", o: "c2a", type: "num", marks: 2, diff: 1,
@@ -308,7 +308,7 @@
         "= 2,920 ÷ 21,900 x 365 = 48.7, so 49 days."
       ],
       why: "Inventory is carried at cost, so it is compared with cost of sales, not revenue.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-07", o: "c2a", type: "mc", marks: 2, diff: 2,
@@ -318,7 +318,7 @@
       answer: 2,
       wrong: { 0: "This divides receivables by cost of sales: 5,400 ÷ 25,000 x 365. Receivables are at selling price.", 1: "This is the payables payment period: 3,650 ÷ 25,000 x 365.", 3: "This divides trade payables by revenue: 3,650 ÷ 36,000 x 365." },
       why: "Receivables collection period = trade receivables ÷ credit sales x 365 = 5,400 ÷ 36,000 x 365 = 54.75, so 55 days.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-08", o: "c2a", type: "num", marks: 2, diff: 1,
@@ -329,7 +329,7 @@
         "Payables payment period = 4,100 ÷ 29,200 x 365 = 51.25, so 51 days."
       ],
       why: "Payables are owed for goods bought at cost, so they are compared with purchases, or cost of sales when purchases are not known.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-09", o: "c2a", type: "mc", marks: 2, diff: 2,
@@ -339,7 +339,7 @@
       answer: 2,
       wrong: { 0: "This is debt ÷ equity: 8,000 ÷ 16,000, not the formula asked for.", 1: "This leaves out the lease liabilities, which are interest-bearing debt: 6,000 ÷ 22,000.", 3: "This uses the loan notes only and divides by equity: 6,000 ÷ 16,000." },
       why: "Equity = 5,000 + 9,500 + 1,500 = 16,000; debt = 6,000 + 2,000 = 8,000. Gearing = 8,000 ÷ 24,000 x 100 = 33.3%.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-10", o: "c2a", type: "num", marks: 2, diff: 1,
@@ -350,7 +350,7 @@
         "= 4,500 ÷ 600 = 7.5 times (tax is not part of the calculation)."
       ],
       why: "Interest cover shows how many times the profit available before interest covers the finance costs.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-11", o: "c2a", type: "match", marks: 2, diff: 1,
@@ -359,7 +359,7 @@
       cols: ["Profitability", "Liquidity", "Efficiency", "Long-term solvency"],
       answer: [3, 2, 0, 1],
       why: "Interest cover tests the safety of debt (long-term solvency); receivables days test how efficiently working capital is managed; ROCE tests profitability; the quick ratio tests liquidity.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-12", o: "c2a", type: "mr", marks: 2, diff: 1,
@@ -368,7 +368,7 @@
       answer: [0, 2],
       wrong: { 1: "An overdraft is repayable on demand, so it is a current liability.", 3: "Trade payables are current liabilities.", 4: "Tax due within a year is a current liability." },
       why: "A revaluation surplus is a reserve within equity, and loan notes due in five years are non-current liabilities: both are long-term capital.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-13", o: "c2a", type: "mc", marks: 2, diff: 1,
@@ -377,7 +377,7 @@
       answer: 2,
       wrong: { 0: "This is the earnings yield, the P/E ratio turned upside down.", 1: "This is the dividend yield.", 3: "This is (basic) earnings per share." },
       why: "The P/E ratio is the share price divided by earnings per share: how many dollars the market pays for each $1 of earnings.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-14", o: "c2a", type: "num", marks: 2, diff: 2,
@@ -388,16 +388,16 @@
         "P/E ratio = 4.20 ÷ 0.35 = 12.0."
       ],
       why: "The P/E ratio divides the share price by earnings per share.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-15", o: "c2a", type: "mc", marks: 2, diff: 2,
-      stem: "Consider these statements. (1) Operating profit margin multiplied by net asset turnover gives return on capital employed. (2) When purchases are not given, the payables payment period uses revenue in its place. Which is correct?",
+      stem: "Consider these statements. (1) Operating profit margin multiplied by net asset turnover gives return on capital employed. (2) For the same company, gearing measured as debt ÷ (debt + equity) is higher than gearing measured as debt ÷ equity. Which is correct?",
       options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
       answer: 0,
-      wrong: { 1: "Statement 2 is wrong: payables are at cost, so cost of sales replaces purchases. Statement 1 is right.", 2: "Statement 2 is wrong: cost of sales, not revenue, replaces purchases.", 3: "Statement 1 is right: (profit ÷ revenue) x (revenue ÷ capital employed) = profit ÷ capital employed." },
-      why: "Margin x turnover cancels revenue, leaving profit ÷ capital employed. Payables are measured at cost, so the stand-in for purchases is cost of sales.",
-      rev: []
+      wrong: { 1: "Statement 2 is wrong: adding equity to the denominator makes it bigger, so debt ÷ (debt + equity) is the lower figure. Statement 1 is right.", 2: "Statement 2 is wrong: debt ÷ (debt + equity) is always below debt ÷ equity when both are positive.", 3: "Statement 1 is right: (profit ÷ revenue) x (revenue ÷ capital employed) = profit ÷ capital employed." },
+      why: "Margin x turnover cancels revenue, leaving profit ÷ capital employed. With debt of 40 and equity of 60, debt ÷ equity is 66.7% but debt ÷ (debt + equity) only 40%: the second measure is always the lower.",
+      rev: ['fact']
     },
     // c2b: interpreting ratios
     {
@@ -407,7 +407,7 @@
       answer: 1,
       wrong: { 0: "Dearer materials raise cost of sales and lower the gross margin, which rose.", 2: "Cheaper supplies would lift both margins unless other costs rose, which this option does not explain.", 3: "Interest is charged after operating profit, so it cannot change the operating margin." },
       why: "Higher prices widen gross profit per $1 of sales, while a marketing campaign is an operating expense charged below gross profit, which can push the operating margin down.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-02", o: "c2b", type: "mc", marks: 2, diff: 2,
@@ -416,7 +416,7 @@
       answer: 2,
       wrong: { 0: "Extra goods bought ahead of an opening raise year-end inventory, so this would explain the rise.", 1: "Slow-moving lines stay in inventory longer, so this would explain the rise.", 3: "If sales fall but buying does not, inventory piles up, so this would explain the rise." },
       why: "Just-in-time deliveries mean goods arrive only as they are needed, so inventory and the holding period would fall, not rise.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-03", o: "c2b", type: "match", marks: 2, diff: 2,
@@ -430,7 +430,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 0],
       why: "Income and expenses are consolidated from the date control passes, so only six months' profit is included, while the closing statement includes all the subsidiary's net assets and goodwill: ROCE is depressed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-04", o: "c2b", type: "mc", marks: 2, diff: 2,
@@ -439,7 +439,7 @@
       answer: 3,
       wrong: { 0: "The gross margin is not given, and with the same operating margin there is no sign it differs.", 1: "Gearing does not enter ROCE, which uses profit before interest and all long-term capital.", 2: "Its operating margin equals the industry's, so its costs per $1 of sales are no higher." },
       why: "ROCE = margin x turnover. With equal margins, Pelham's turnover is 1.4 times against the industry's 2.0: it makes less revenue from each $1 of capital.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-05", o: "c2b", type: "mc", marks: 2, diff: 1,
@@ -448,7 +448,7 @@
       answer: 0,
       wrong: { 1: "Credit terms do not change the profit made on each sale.", 2: "Winning a large customer would raise revenue, not lower it.", 3: "Payables days depend on how Quinton pays its suppliers, not how its customers pay." },
       why: "Longer credit means cash arrives later, so more working capital is needed, and a large balance owed by one customer concentrates the risk of an irrecoverable debt.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-06", o: "c2b", type: "mc", marks: 2, diff: 2,
@@ -457,7 +457,7 @@
       answer: 2,
       wrong: { 0: "A high current ratio with plenty of cash points to the opposite of insolvency.", 1: "Paying suppliers slowly would raise current liabilities and lower the current ratio.", 3: "Liquidity says nothing directly about the margin earned on sales." },
       why: "Redfern can easily pay its short-term debts, but cash far beyond its needs earns little and could be invested in the business or returned to shareholders.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-07", o: "c2b", type: "mr", marks: 2, diff: 2,
@@ -466,7 +466,7 @@
       answer: [1, 3],
       wrong: { 0: "Distribution costs are charged below gross profit, so they affect the operating margin only.", 2: "Interest is a finance cost, charged after operating profit.", 4: "Directors' salaries are administrative expenses, below gross profit." },
       why: "Gross margin falls when selling prices fall or cost of sales rises: price discounts do the first, and import duty is part of the cost of the goods sold.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-08", o: "c2b", type: "num", marks: 2, diff: 1,
@@ -477,7 +477,7 @@
         "Growth = 4.2 ÷ 24.0 x 100 = 17.5%."
       ],
       why: "Growth is the increase divided by last year's figure, the base it grew from.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-09", o: "c2b", type: "mc", marks: 2, diff: 2,
@@ -486,7 +486,7 @@
       answer: 3,
       wrong: { 0: "The question assumes operating profit is unchanged, so only the interest changes.", 1: "Only two months of interest were charged this year, so the full charge is not yet in the figures.", 2: "Spending the loan on a factory does not repay it; the debt stays." },
       why: "This year bears two months' interest ($117,000); next year bears twelve ($700,000). With the same profit, interest cover must fall.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-10", o: "c2b", type: "mc", marks: 2, diff: 2,
@@ -495,7 +495,7 @@
       answer: 3,
       wrong: { 0: "Revenue is consolidated only from the acquisition date, not for a full year.", 1: "Assets are in the closing statement in full; revenue covers only the weeks since acquisition.", 2: "Goodwill is an asset of the group and is part of net assets." },
       why: "The closing statement of financial position includes the subsidiary's net assets and goodwill, but only a few weeks of its revenue, so revenue ÷ capital employed falls.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-11", o: "c2b", type: "match", marks: 2, diff: 1,
@@ -504,7 +504,7 @@
       cols: ["Gross profit margin", "Receivables collection period", "Gearing", "Inventory holding period"],
       answer: [2, 3, 0, 1],
       why: "Repaying debt cuts gearing; extra year-end materials lengthen the inventory period; higher prices with the same costs widen the gross margin; longer credit lengthens the receivables period.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-12", o: "c2b", type: "mc", marks: 2, diff: 2,
@@ -513,7 +513,7 @@
       answer: 1,
       wrong: { 0: "A higher margin may come from higher prices, not lower costs; the data cannot show which.", 2: "Overstated inventory would raise the margin, but nothing suggests it; there is a simpler explanation.", 3: "An average across all kinds of retailer naturally differs from a specialist's figure." },
       why: "An industry average mixes businesses with different product mixes. Premium goods usually carry higher margins, so the gap need not mean better cost control.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-13", o: "c2b", type: "mc", marks: 2, diff: 2,
@@ -522,16 +522,16 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also right: removing the new revenue compares the same business in both years.", 1: "Statement 1 is also right: the subsidiary's revenue was not in last year's figures.", 3: "Both statements are right." },
       why: "Last year's figures had no subsidiary, so its revenue inflates the apparent growth; removing it compares like with like.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-14", o: "c2b", type: "mc", marks: 2, diff: 3,
-      stem: "Vantage Group's revenue was $72.0m last year and $86.4m this year. This year's figure includes $9.6m earned by a subsidiary since it was bought during the year. What was the like-for-like growth in revenue?",
-      options: ["20.0%", "6.7%", "13.3%", "11.1%"],
-      answer: 1,
-      wrong: { 0: "This is total growth: 86.4 ÷ 72.0, including the new subsidiary.", 2: "This is the subsidiary's revenue as a share of last year's: 9.6 ÷ 72.0.", 3: "This is the subsidiary's share of this year's revenue: 9.6 ÷ 86.4." },
-      why: "Revenue without the subsidiary = 86.4 − 9.6 = $76.8m. Like-for-like growth = (76.8 − 72.0) ÷ 72.0 x 100 = 6.7%.",
-      rev: []
+      stem: "Vantage Group's operating profit was $9.0m last year and $11.7m this year. This year's figure includes $2.1m of operating profit earned by a subsidiary since it was bought during the year, and is after charging $0.4m of one-off legal costs of buying it. What was the growth in the operating profit of the original business, before the one-off costs?",
+      options: ["30.0%", "6.7%", "2.2%", "11.1%"],
+      answer: 3,
+      wrong: { 0: "This is total growth: 11.7 ÷ 9.0, including the new subsidiary.", 1: "This removes the subsidiary but leaves the one-off costs charged: 9.6 ÷ 9.0.", 2: "This deducts the one-off costs a second time: (11.7 − 2.1 − 0.4) ÷ 9.0." },
+      why: "Original business = 11.7 − 2.1 + 0.4 = $10.0m: the subsidiary's profit is taken out and the one-off costs, already deducted, are added back. Growth = (10.0 − 9.0) ÷ 9.0 x 100 = 11.1%.",
+      rev: ['fact']
     },
     {
       id: "c2b-15", o: "c2b", type: "mc", marks: 2, diff: 2,
@@ -540,7 +540,7 @@
       answer: 0,
       wrong: { 2: "The terms have not changed, so the longer period is not agreed credit.", 1: "Buying for cash would lower trade payables and shorten the period.", 3: "Early payment would shorten the payables period, not lengthen it." },
       why: "With terms unchanged and the overdraft full, the business is paying late to hold on to cash, which risks supplier goodwill and supplies.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // c2c: judging performance and position, advising a user
     {
@@ -550,7 +550,7 @@
       cols: ["Gearing and interest cover", "Quick ratio and payables payment period", "ROCE, EPS and dividends"],
       answer: [2, 0, 1],
       why: "An investor wants return and growth; a lender wants to know that interest and repayment are safe; a supplier wants to know it will be paid on time.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-02", o: "c2c", type: "mc", marks: 2, diff: 2,
@@ -559,7 +559,7 @@
       answer: 1,
       wrong: { 0: "Depreciation is not a cash flow; it is added back and does not reduce operating cash.", 2: "A disposal profit is removed from operating activities and its proceeds go under investing; it does not cut operating cash.", 3: "Lower tax would mean less tax paid, raising operating cash, not lowering it." },
       why: "When inventory and receivables grow, profit is earned but the cash is tied up in working capital, so operating cash falls while profit rises.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-03", o: "c2c", type: "num", marks: 2, diff: 2,
@@ -570,7 +570,7 @@
         "Underlying ROCE = 4,400 ÷ 27,500 x 100 = 16.0%."
       ],
       why: "A profit on selling a building will not recur, so it is removed to show the return the trading business earns. Reported ROCE would be 18.9%.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-04", o: "c2c", type: "mc", marks: 2, diff: 2,
@@ -580,7 +580,7 @@
       answer: 0,
       wrong: { 1: "Operating cash of $4.2m, less $1.5m of dividends, paid for well under half of the $9.8m.", 2: "No shares were issued in the year.", 3: "Cash fell by only $0.1m." },
       why: "Of $9.8m spent, $7.0m came from new loan notes; the operating cash left after dividends ($2.7m) covered the rest, so the assets were mainly financed by debt.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-05", o: "c2c", type: "mr", marks: 2, diff: 2,
@@ -589,7 +589,7 @@
       answer: [1, 3],
       wrong: { 0: "Rising interest cover shows debt becoming safer, not strain.", 2: "A shorter inventory period frees cash rather than tying it up.", 4: "Raising ample long-term finance is the cure for overtrading, not a sign of it." },
       why: "Overtrading is growth faster than the working capital can support: sales jump, cash runs out and the business pays its suppliers late to survive.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-06", o: "c2c", type: "mc", marks: 2, diff: 1,
@@ -598,7 +598,7 @@
       answer: 1,
       wrong: { 0: "Market ratios matter to shareholders, not to a creditor waiting to be paid.", 2: "Long-run returns say little about whether cash is there to pay within 60 days.", 3: "EPS growth shows earnings for shareholders, not the cash to pay creditors." },
       why: "A supplier's question is whether it will be paid, and soon: liquid assets against short-term debts, and the record of paying others, answer it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-07", o: "c2c", type: "num", marks: 2, diff: 3,
@@ -610,8 +610,8 @@
         "Next year's finance costs = 200 + 8,000 x 6% = 200 + 480 = $680,000.",
         "Interest cover = 3,600 ÷ 680 = 5.29, so 5.3 times."
       ],
-      why: "This year bears only three months' interest on the new notes; a full year's charge lowers cover from 11.3 to 5.3 times.",
-      rev: []
+      why: "This year bears only three months' interest on the new notes; a full year's charge lowers cover from 11.25 to 5.3 times.",
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-08", o: "c2c", type: "mc", marks: 2, diff: 3,
@@ -620,7 +620,7 @@
       answer: 2,
       wrong: { 0: "This uses debt ÷ (debt + equity), not the measure the agreement sets: 10,500 ÷ 26,500.", 1: "This adds the loan to equity as well as debt: 10,500 ÷ 17,500. Borrowing does not raise equity.", 3: "This is gearing before the new loan: 9,000 ÷ 16,000." },
       why: "After the loan, debt = 9,000 + 1,500 = $10,500,000; gearing = 10,500 ÷ 16,000 x 100 = 65.6%, above the 60% limit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-09", o: "c2c", type: "mc", marks: 2, diff: 2,
@@ -629,7 +629,7 @@
       answer: 3,
       wrong: { 0: "Its trading cash has not covered its investment, so it needs more than it generates.", 1: "Each new loan raises debt, so gearing rises unless equity grows faster.", 2: "Borrowing to grow raises risk but does not make failure certain; the assets may earn well." },
       why: "Investment beyond operating cash has been paid for with debt, so debt, interest and gearing keep rising: sustainable only if the new assets soon earn enough.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-10", o: "c2c", type: "mc", marks: 2, diff: 2,
@@ -639,7 +639,7 @@
       answer: 3,
       wrong: { 0: "Alder's interest cover of 2.5 times shows its higher return is largely used up by its existing interest.", 1: "Existing debt ranks alongside or ahead of a new lender and raises the risk of default.", 2: "ROCE does not show how a borrower will spend a loan." },
       why: "Birch's profit covers its interest 12 times and its debt is small beside its equity, so a fall in profit is unlikely to stop it paying the bank.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-11", o: "c2c", type: "num", marks: 2, diff: 2,
@@ -651,7 +651,7 @@
         "Current ratio = 5,000 ÷ 3,000 = 1.67:1 (up from 1.50:1)."
       ],
       why: "When a ratio is above 1, paying a current liability from cash cuts both sides by the same amount and raises the ratio: one way year-end figures can be dressed up.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-12", o: "c2c", type: "mc", marks: 2, diff: 1,
@@ -660,7 +660,7 @@
       answer: 1,
       wrong: { 0: "Depreciation is a normal, recurring cost of using the machines.", 2: "Production wages recur every year as part of trading.", 3: "Materials are the main recurring cost of making the goods." },
       why: "Selling a factory is a one-off event, not ordinary trading, so its profit is removed to compare the trading result between years.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-13", o: "c2c", type: "match", marks: 2, diff: 2,
@@ -674,7 +674,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 0],
       why: "Cash can rise because of a loan or a share issue while trading gets worse. The other three statements are uses of the cash flow statement in judging quality of profit, investment and how dividends are funded.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-14", o: "c2c", type: "mc", marks: 2, diff: 2,
@@ -683,7 +683,7 @@
       answer: 3,
       wrong: { 0: "This uses profit before tax; dividends are paid out of profit after tax.", 1: "This uses the profit kept after dividends: (4,800 − 1,600) ÷ 1,600.", 2: "This divides dividends by profit, the payout ratio, turned the wrong way up." },
       why: "EPS = 4,800 ÷ 8,000 = $0.60; dividend per share = 1,600 ÷ 8,000 = $0.20. Dividend cover = 0.60 ÷ 0.20 = 3.0 times.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-15", o: "c2c", type: "mc", marks: 2, diff: 3,
@@ -692,7 +692,7 @@
       answer: 1,
       wrong: { 0: "One month's output cannot show what the line earns over a full year.", 2: "A loan raises capital employed, but ROCE still matters once the assets earn a full year.", 3: "ROCE uses profit before interest, so the loan's interest does not reduce it." },
       why: "The new assets are in closing capital employed in full but have earned for only one month, so this year's ROCE understates their return; next year's figures will test the investment.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // c2d: current values against historical cost
     {
@@ -702,11 +702,11 @@
       answer: 0,
       wrong: { 1: "Depreciation on old, lower prices is smaller, which raises profit and ROCE.", 2: "Asset values and depreciation both feed into ROCE, whatever the interest.", 3: "Current-price revenue against old-price costs raises profit, so ROCE is overstated." },
       why: "Low carrying amounts shrink capital employed, and low depreciation inflates profit: both push historical cost ROCE above its current value equivalent.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-02", o: "c2d", type: "num", marks: 2, diff: 3,
-      stem: "Ingleby Co's operating profit at historical cost was $2,400,000 and its capital employed $18,000,000. Had it revalued its property upward by $6,000,000 at the start of the year, depreciation for the year would have been $150,000 higher. What would its ROCE have been after the revaluation, using closing capital employed? Give your answer as a percentage to one decimal place.",
+      stem: "Ingleby Co's operating profit at historical cost was $2,400,000 and its capital employed $18,000,000. Had it revalued its property upward by $6,000,000 at the start of the year, depreciation for the year would have been $150,000 higher. What would its ROCE have been after the revaluation? Take capital employed as the historical figure plus the revaluation surplus, less the extra depreciation. Give your answer as a percentage to one decimal place.",
       answer: { value: 9.4, dp: 1, unit: "%" },
       steps: [
         "Operating profit = 2,400 − 150 = $2,250,000.",
@@ -714,7 +714,7 @@
         "ROCE = 2,250 ÷ 23,850 x 100 = 9.4%."
       ],
       why: "The revaluation adds the surplus to equity, while the extra depreciation lowers profit: ROCE falls from 13.3% to 9.4%.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-03", o: "c2d", type: "mc", marks: 2, diff: 1,
@@ -723,7 +723,7 @@
       answer: 2,
       wrong: { 0: "A higher asset value does not add to debt.", 1: "No cash moves, but equity changes, and gearing compares debt with equity.", 3: "A revaluation surplus is a reserve within equity, not a liability." },
       why: "The surplus is credited to equity through other comprehensive income. Debt is unchanged and equity is bigger, so gearing falls.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-04", o: "c2d", type: "mr", marks: 2, diff: 2,
@@ -732,7 +732,7 @@
       answer: [1, 3],
       wrong: { 0: "A revaluation is a book entry; no cash is received.", 2: "Higher depreciation reduces operating profit.", 4: "Capital employed rises with revenue unchanged, so turnover falls." },
       why: "The surplus goes to equity (revaluation surplus), and depreciation is then charged on the higher carrying amount.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-05", o: "c2d", type: "mc", marks: 2, diff: 1,
@@ -741,7 +741,7 @@
       answer: 2,
       wrong: { 0: "Historical cost uses the price at the original transaction date.", 1: "Amortised cost is a form of historical cost, used for some financial assets and liabilities.", 3: "This is historical cost after depreciation." },
       why: "The Conceptual Framework's current values are fair value, value in use (or fulfilment value for liabilities) and current cost; they use conditions at the measurement date.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-06", o: "c2d", type: "match", marks: 2, diff: 2,
@@ -755,7 +755,7 @@
       cols: ["Historical cost", "Fair value", "Value in use", "Current cost"],
       answer: [3, 0, 1, 2],
       why: "Current cost is today's cost of an equivalent asset; historical cost the price paid; fair value an exit price in an orderly market; value in use the entity's own expected cash flows, discounted.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-07", o: "c2d", type: "mc", marks: 2, diff: 2,
@@ -764,7 +764,7 @@
       answer: 1,
       wrong: { 0: "This is the margin at historical cost: 18,000 ÷ 48,000.", 2: "This divides gross profit at replacement cost by replacement cost of sales: 14,100 ÷ 33,900.", 3: "This is the extra cost as a share of revenue: 3,900 ÷ 48,000." },
       why: "Gross profit at replacement cost = 48,000 − 33,900 = 14,100; margin = 14,100 ÷ 48,000 x 100 = 29.4%. Part of the historical margin is a gain from holding goods while prices rose.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-08", o: "c2d", type: "num", marks: 2, diff: 3,
@@ -777,7 +777,7 @@
         "Fall = 15.0 − 9.17 = 5.8 percentage points."
       ],
       why: "Old buildings at low carrying amounts flatter historical cost ROCE; at current values both the profit and the capital base change.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-09", o: "c2d", type: "mc", marks: 2, diff: 2,
@@ -786,7 +786,7 @@
       answer: 1,
       wrong: { 0: "This describes financial capital maintenance, measured in money.", 2: "Capital maintenance is about net assets or capacity, not the cash balance.", 3: "Revenue growth is not a test of whether capital has been maintained." },
       why: "Physical capital maintenance measures capital as the entity's operating capability, so profit arises only after enough is kept to replace that capacity at current prices.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-10", o: "c2d", type: "mc", marks: 2, diff: 2,
@@ -795,7 +795,7 @@
       answer: 1,
       wrong: { 0: "Revaluation raises capital employed and depreciation, so ROCE is lower, and bigger equity lowers gearing.", 2: "The surplus raises equity, so gearing is lower, not higher.", 3: "The same trading gives different ratios when the measurement bases differ." },
       why: "Marlow's surplus increases equity and capital employed, and its depreciation is higher, so its ROCE and gearing are both below Nayland's.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-11", o: "c2d", type: "mc", marks: 2, diff: 2,
@@ -804,7 +804,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: current values often need estimates, so they are harder to verify. Statement 1 is right.", 2: "Statement 2 is wrong: historical cost is backed by a transaction and is easier to verify.", 3: "Statement 1 is right: current values put all assets on today's prices." },
       why: "Measuring everything at today's prices removes the mix of old and new prices, but valuations involve judgement, while historical cost rests on an invoice.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-12", o: "c2d", type: "mr", marks: 2, diff: 2,
@@ -813,7 +813,7 @@
       answer: [0, 2],
       wrong: { 1: "Current values are usually more relevant, not less.", 3: "IAS 16 allows a revaluation model for a whole class of assets.", 4: "Revalued buildings are still depreciated, on the revalued amount." },
       why: "Current values cost money to obtain and involve judgement, which makes them harder to verify, even though they are more up to date.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-13", o: "c2d", type: "mc", marks: 2, diff: 2,
@@ -822,7 +822,7 @@
       answer: 2,
       wrong: { 0: "Older assets are carried at older, lower prices, so the company with them looks better.", 1: "Revaluing raises capital employed and depreciation, so the two are measured on different bases.", 3: "Rising prices widen the gap between old carrying amounts and current values." },
       why: "If both bought their assets at the same time, their historical costs reflect the same prices, so this does not distort the comparison.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-14", o: "c2d", type: "mc", marks: 2, diff: 1,
@@ -831,7 +831,7 @@
       answer: 3,
       wrong: { 0: "An upward revaluation (not reversing an earlier loss) is not profit; it is unrealised.", 1: "The surplus belongs to the owners, so it is equity, not a liability.", 2: "It is held in a revaluation surplus, moving to retained earnings only as it is realised." },
       why: "IAS 16 takes a revaluation gain to other comprehensive income and accumulates it in equity as the revaluation surplus.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-15", o: "c2d", type: "mc", marks: 2, diff: 2,
@@ -840,7 +840,7 @@
       answer: 0,
       wrong: { 1: "Profit and cash differ for many reasons; historical cost profit is not always smaller.", 2: "Revenue is earned at the year's prices; it is the costs that are at older prices.", 3: "Dividends are paid out of distributable profits on the basis used in the statements." },
       why: "Costs charged at old prices overstate profit compared with the cost of replacing what was used; paying it all out could leave too little to keep operating capacity.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // c2e: other information
     {
@@ -850,7 +850,7 @@
       answer: [1, 4],
       wrong: { 0: "Gross margin is a financial ratio from the statements.", 2: "Interest cover is a financial ratio.", 3: "Receivables days are a financial ratio." },
       why: "Occupancy (rooms sold as a share of rooms available) and guest satisfaction are not measured in money, yet they drive the hotel's revenue.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2e-02", o: "c2e", type: "mc", marks: 2, diff: 1,
@@ -859,7 +859,7 @@
       answer: 0,
       wrong: { 1: "Fleet age affects costs and reliability more than this year's revenue.", 2: "The number of shareholders has nothing to do with revenue.", 3: "Interest rates affect finance costs, not revenue." },
       why: "Revenue is passengers carried times average fare, so these two figures show whether demand or prices fell.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2e-03", o: "c2e", type: "match", marks: 2, diff: 1,
@@ -868,7 +868,7 @@
       cols: ["Financial", "Non-financial"],
       answer: [1, 0, 1, 1],
       why: "The order book is a money amount not yet in revenue, so it is financial information outside the statements; staff turnover, delivery times and complaints are not measured in money.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2e-04", o: "c2e", type: "mc", marks: 2, diff: 2,
@@ -877,7 +877,7 @@
       answer: 1,
       wrong: { 0: "The group statement mixes the subsidiary's cash flows with the parent's.", 2: "The share price shows market opinion of the parent, not the subsidiary's trading.", 3: "Goodwill shows what was paid over net assets, not how the subsidiary trades." },
       why: "The consolidated figures include only eight months of the subsidiary, added line by line to the parent's; its own full-year statements show its margins, trend and position on their own.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2e-05", o: "c2e", type: "mc", marks: 2, diff: 2,
@@ -886,7 +886,7 @@
       answer: 0,
       wrong: { 1: "A total forecast still does not show which line earns the profit.", 2: "Staff numbers in total do not show where profit comes from.", 3: "Total assets cannot be traced to the lines from a single figure." },
       why: "A split of results by business line shows which lines are profitable and growing and which may be dragging the total down.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2e-06", o: "c2e", type: "mc", marks: 2, diff: 1,
@@ -895,7 +895,7 @@
       answer: 2,
       wrong: { 0: "Old statements say little about the ability to repay in the next five years.", 1: "Who owns the shares does not show whether the loan can be repaid.", 3: "Dividend plans matter less than the cash available for interest and repayment." },
       why: "A lender is paid from future cash, so forecasts covering the life of the loan show whether interest and repayments can be met.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2e-07", o: "c2e", type: "mr", marks: 2, diff: 2,
@@ -904,7 +904,7 @@
       answer: [0, 2],
       wrong: { 1: "This is part of the published statements already.", 3: "The nominal value of a share says nothing about the business's value.", 4: "The year-end date does not affect what the business is worth." },
       why: "Future revenue depends on whether key contracts continue, and old machines may need costly replacement soon: neither shows clearly in the statements.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2e-08", o: "c2e", type: "match", marks: 2, diff: 1,
@@ -913,7 +913,7 @@
       cols: ["Seats filled per flight", "Patient waiting times", "Visitors who go on to buy", "Rooms occupied each night"],
       answer: [1, 2, 0, 3],
       why: "Each measure tracks the main driver of the organisation's success: patients seen promptly, website visits turned into sales, seats sold and rooms sold.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2e-09", o: "c2e", type: "mc", marks: 2, diff: 2,
@@ -922,7 +922,7 @@
       answer: 2,
       wrong: { 0: "A charity does not aim at a return on capital.", 1: "A charity has no shareholders or earnings per share.", 3: "A charity has no shares traded on a market." },
       why: "A not-for-profit body is judged by what it achieves for the money it spends, so meals given per $ spent measures both output and value for money.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2e-10", o: "c2e", type: "mc", marks: 2, diff: 2,
@@ -931,7 +931,7 @@
       answer: 0,
       wrong: { 1: "Emissions are not part of equity or any balance in the statements.", 2: "Emissions do not show the orders the company holds.", 3: "ROCE uses profit and capital employed; emissions do not enter it." },
       why: "A heavy emitter may face carbon taxes, stricter rules or lost customers, which would raise costs and lower future profits that past statements do not show.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2e-11", o: "c2e", type: "mc", marks: 2, diff: 2,
@@ -940,7 +940,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: such measures are usually not audited, while statement 2 is right.", 2: "Statement 1 is wrong: the audit opinion covers the financial statements.", 3: "Statement 2 is right: falling customer satisfaction, for example, often comes before falling sales." },
       why: "Measures such as complaints or staff turnover often change before profit does, but they usually sit outside the audited statements, so their source should be checked.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2e-12", o: "c2e", type: "mc", marks: 2, diff: 1,
@@ -949,7 +949,7 @@
       answer: 1,
       wrong: { 0: "A headcount is not measured in money, so it is non-financial.", 2: "A satisfaction index is not measured in money, so it is non-financial.", 3: "Share by volume counts units, not money, so it is non-financial." },
       why: "An average selling price is an amount of money, so it is financial information, even though it is not shown in the statements.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2e-13", o: "c2e", type: "num", marks: 2, diff: 1,
@@ -960,7 +960,7 @@
         "= 18,900,000 ÷ 270 = $70,000."
       ],
       why: "Combining a financial figure with a non-financial one (staff numbers) gives a measure of how productive the workforce is.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2e-14", o: "c2e", type: "mc", marks: 2, diff: 2,
@@ -969,7 +969,7 @@
       answer: 3,
       wrong: { 0: "Steady past figures do not rule out problems that have not yet reached profit.", 1: "Information outside the statements is still relevant to judging the business.", 2: "Losing staff usually adds recruitment and training costs, so it does not raise profit." },
       why: "Rising complaints and staff turnover often come before lost customers and higher costs, so they warn of falls in future performance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2e-15", o: "c2e", type: "mc", marks: 2, diff: 2,
@@ -978,7 +978,7 @@
       answer: 3,
       wrong: { 0: "The share price says nothing about how the average was calculated.", 1: "Board size does not explain a margin gap.", 2: "Past dividends do not show whether the margin comparison is fair." },
       why: "An average is only a fair benchmark if it covers similar businesses and calculates margin the same way; otherwise the gap may not mean Zeals performs worse.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -1007,7 +1007,7 @@
             "ROCE = 2,880 ÷ 18,000 x 100 = 16.0% (20X4: 2,940 ÷ 15,500 = 19.0%)."
           ],
           why: "ROCE divides operating profit by capital employed, here equity plus the loan notes.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c2-01-2", type: "mc", marks: 2, diff: 2,
@@ -1016,7 +1016,7 @@
           answer: 3,
           wrong: { 0: "This divides inventory by revenue: 3,220 ÷ 24,000 x 365.", 1: "This uses average inventory, (2,310 + 3,220) ÷ 2, when closing inventory was asked for.", 2: "This divides by 20X4's cost of sales: 3,220 ÷ 14,070 x 365." },
           why: "Inventory holding period = 3,220 ÷ 16,800 x 365 = 70 days, up from 60 days in 20X4.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c2-01-3", type: "match", marks: 2, diff: 2,
@@ -1030,7 +1030,7 @@
           cols: ["True", "False"],
           answer: [0, 1, 1, 0],
           why: "Gross margin fell from 33.0% to 30.0%; operating margin fell from 14.0% to 12.0%; net asset turnover slipped from 1.35 to 1.33 times; inventory days rose from 60 to 70.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c2-01-4", type: "mr", marks: 2, diff: 2,
@@ -1039,7 +1039,7 @@
           answer: [1, 3],
           wrong: { 0: "The repayment date bears on the financial position, not on the gross margin.", 2: "Board size has no bearing on the margin earned on sales.", 4: "The par value of shares says nothing about trading margins." },
           why: "Gross margin depends on selling prices, the mix of goods and their cost: price and volume data test the effect of the price cuts, and exchange rates drive the cost of imported goods.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c2-01-5", type: "mc", marks: 2, diff: 2,
@@ -1048,10 +1048,10 @@
           answer: 3,
           wrong: { 0: "A higher capital employed with the same profit lowers ROCE.", 1: "The surplus adds to equity, so gearing falls, not rises.", 2: "No cash moves, but equity and capital employed both rise by $3.0m." },
           why: "A year-end revaluation adds a $3.0m surplus to equity: capital employed rises with profit unchanged (no extra depreciation yet), so ROCE falls, and debt ÷ equity falls.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   cr: [
@@ -1094,7 +1094,7 @@
             "Gearing = 14,000 ÷ 31,310 x 100 = 44.7%."
           ],
           why: "ROCE uses profit before interest over long-term capital; the current ratio includes the overdraft as a current liability; receivables are compared with revenue; gearing here compares the loan notes with equity.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-c2-01-2", type: "fill", marks: 3, diff: 2, unit: "20X5",
@@ -1110,7 +1110,7 @@
             "Other receivables = 7,700 − 2,960 = 4,740; period = 4,740 ÷ 37,800 x 365 = 45.8, so 46 days."
           ],
           why: "Taking a large, unusual contract out of the totals shows how the rest of the business performed, and how much of each movement the contract explains.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-c2-01-3", type: "write", marks: 13, diff: 2,
@@ -1119,16 +1119,19 @@
             caption: "Hadlow Co: ratios",
             head: ["Ratio", "20X5", "20X4"],
             rows: [
-              ["Return on capital employed", "Task 1", "18.2%"],
+              ["Return on capital employed", "12.4%", "18.2%"],
               ["Gross profit margin", "28.0%", "34.1%"],
+              ["Gross profit margin: Brightway contract", "15.0%", "–"],
+              ["Gross profit margin excluding Brightway", "31.1%", "–"],
               ["Operating profit margin", "12.0%", "16.0%"],
               ["Net asset turnover", "1.03 times", "1.14 times"],
-              ["Current ratio", "Task 1", "2.13:1"],
+              ["Current ratio", "1.41:1", "2.13:1"],
               ["Quick ratio", "0.77:1", "1.23:1"],
               ["Inventory holding period", "69 days", "59 days"],
-              ["Receivables collection period", "Task 1", "40 days"],
+              ["Receivables collection period", "60 days", "40 days"],
+              ["Receivables collection period excluding Brightway", "46 days", "–"],
               ["Payables payment period", "74 days", "44 days"],
-              ["Gearing (debt ÷ equity)", "Task 1", "17.4%"],
+              ["Gearing (debt ÷ equity)", "44.7%", "17.4%"],
               ["Interest cover", "6.7 times", "20.5 times"]
             ]
           },
@@ -1151,10 +1154,10 @@
             { p: "A balanced conclusion: performance fell and liquidity is strained; recovery depends on the factory, renegotiating or ending the Brightway terms and passing on steel costs.", m: 1 }
           ],
           model: "Performance. Revenue rose by almost 22%, as the directors say, but the Brightway contract brought in $9.0m, more than the whole increase of $8.4m. Without it, revenue would have fallen slightly, from $38.4m to $37.8m, so the growth came from one low-price contract rather than from existing customers. The price of that growth shows in the margins. The gross profit margin fell from 34.1% to 28.0%. The Brightway contract earns only 15.0%, which explains much of the fall, but even without it the margin fell to 31.1%. This suggests that the sharp rise in steel prices has not been passed on to other customers. Gross profit was unchanged at $13.1m, so Hadlow did a great deal more work for no more gross profit. The operating margin fell from 16.0% to 12.0%, and operating profit fell by $530,000, as operating expenses also rose, perhaps from running the new factory and serving the contract. ROCE fell sharply from 18.2% to 12.4%, because of both the lower margin and the slower asset turnover (1.14 to 1.03 times). Part of this is timing: the $13.5m factory is in capital employed in full but only began production in October, so a full year of its output should lift turnover and ROCE in 20X6, provided it can be sold at a reasonable margin.\n\nPosition. Liquidity has clearly weakened. The current ratio fell from 2.13:1 to 1.41:1 and the quick ratio from 1.23:1 to 0.77:1, and a cash balance of $1.35m has become an overdraft of $1.95m. Working capital has absorbed cash. Receivables days rose from 40 to 60, mainly because Brightway takes 120 days to pay, though other customers have also slowed to about 46 days. Inventory days rose from 59 to 69, perhaps as the new factory's output built up. Hadlow seems to have answered by paying its own suppliers later: payables days rose from 44 to 74, which risks losing credit or supplies at a time when steel is scarce and dear. The factory cost $13.5m, but only $9.0m was raised as long-term debt; the rest came from cash and the overdraft, short-term money used for a long-term asset, and the $1.0m dividend was still paid. Gearing rose from 17.4% to 44.7%, or more if the overdraft is included, and interest cover fell from 20.5 to 6.7 times. That cover is still comfortable, but the trend is clearly towards more risk.\n\nConclusion. The directors' claim is not supported. Revenue grew, but operating profit and profit before tax (down from $5.85m to $4.78m) both fell, and the financial position is weaker. Hadlow should seek long-term finance for the factory to replace the overdraft, review whether the Brightway contract is worth renewing on its present terms, and pass on steel price rises. The bank will want cash flow forecasts showing how the overdraft will be cleared.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "cr-c2-02", area: "c", o: ["c2a", "c2b", "c2c"],
@@ -1192,7 +1195,7 @@
             "Gearing = 29,000 ÷ 41,800 x 100 = 69.4%."
           ],
           why: "Group ratios are worked from the consolidated figures, with the non-controlling interest included in equity and so in capital employed.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-c2-02-2", type: "fill", marks: 3, diff: 2, unit: "Pelling alone",
@@ -1200,7 +1203,7 @@
           lines: [
             { t: "Revenue growth on 20X4 (%, one decimal place)", gap: { value: 6.7, dp: 1 } },
             { t: "Gross profit margin (%, one decimal place)", gap: { value: 27, dp: 1 } },
-            { t: "Operating profit margin, also leaving out the acquisition costs (%, one decimal place)", gap: { value: 9.2, dp: 1 } }
+            { t: "Operating profit margin before the acquisition costs, that is with the $0.6m added back (%, one decimal place)", gap: { value: 9.2, dp: 1 } }
           ],
           steps: [
             "Pelling's revenue = 62,400 − 14,400 = 48,000; growth = (48,000 − 45,000) ÷ 45,000 x 100 = 6.7%.",
@@ -1208,22 +1211,23 @@
             "Pelling's operating profit = 7,410 − 3,600 = 3,810; add back the one-off costs: 3,810 + 600 = 4,410; margin = 4,410 ÷ 48,000 x 100 = 9.2%."
           ],
           why: "Like-for-like figures remove the subsidiary, which was not in 20X4, and the one-off acquisition costs, so the original business is compared with itself.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-c2-02-3", type: "write", marks: 12, diff: 3,
           stem: "Using the ratios below and the information in the scenario, assess the performance and financial position of the Pelling Group for 20X5 compared with 20X4, and comment on the chairman's statement.",
           table: {
             caption: "Pelling Group: ratios",
-            head: ["Ratio", "Group 20X5", "Sorrel (6 months)", "Pelling 20X4"],
+            head: ["Ratio", "Group 20X5", "Sorrel (6 months)", "Pelling alone 20X5", "Pelling 20X4"],
             rows: [
-              ["Gross profit margin", "Task 1", "39.6%", "28.0%"],
-              ["Operating profit margin", "Task 1", "25.0%", "10.0%"],
-              ["Return on capital employed", "Task 1", "–", "10.6%"],
-              ["Net asset turnover", "Task 1", "–", "1.06 times"],
-              ["Gearing (debt ÷ equity)", "Task 1", "–", "26.9%"],
-              ["Interest cover", "6.5 times", "–", "8.3 times"],
-              ["Current ratio", "1.15:1", "–", "1.62:1"]
+              ["Revenue growth on 20X4", "38.7%", "–", "6.7%", "–"],
+              ["Gross profit margin", "29.9%", "39.6%", "27.0%", "28.0%"],
+              ["Operating profit margin", "11.9%", "25.0%", "9.2% (before the $0.6m acquisition costs)", "10.0%"],
+              ["Return on capital employed", "10.5%", "–", "–", "10.6%"],
+              ["Net asset turnover", "0.88 times", "–", "–", "1.06 times"],
+              ["Gearing (debt ÷ equity)", "69.4%", "–", "–", "26.9%"],
+              ["Interest cover", "6.5 times", "–", "–", "8.3 times"],
+              ["Current ratio", "1.15:1", "–", "–", "1.62:1"]
             ]
           },
           guide: [
@@ -1235,16 +1239,16 @@
             { p: "ROCE was roughly flat (10.6% to about 10.5%) and asset turnover fell (1.06 to 0.88 times), because the closing figures include all of Sorrel's net assets and the $8.2m goodwill but only six months of its results.", m: 2 },
             { p: "With a full year of Sorrel's profit and no acquisition costs, ROCE would be much higher (roughly 16% on these figures), so 20X5 understates the deal's return.", m: 1 },
             { p: "Gearing rose sharply, from 26.9% to about 69%, because of the $20.0m of loan notes; interest cover fell from 8.3 to 6.5 times.", m: 1 },
-            { p: "Only six months' interest on the new notes is in 20X5; a full year adds about $0.6m more, cutting cover to about 4 times on the same profit, so financial risk has risen.", m: 1 },
+            { p: "Only six months' interest on the new notes is in 20X5; a full year adds about $0.6m more, cutting cover to about 4 times on the same profit (about 6.7 times if a full year of Sorrel's profit is also counted), so financial risk has risen.", m: 1 },
             { p: "The current ratio fell from 1.62:1 to 1.15:1, as $6.0m of cash went into the purchase; liquidity is tighter but not yet a concern.", m: 1 },
             { p: "20% of Sorrel's profits belong to the non-controlling interest, so Pelling's owners gain only 80% of Sorrel's results.", m: 1 },
             { p: "Conclusion on the chairman's statement: Sorrel has improved the group's margins, but the original business is weakening and the group carries much more debt; 'transformed' overstates it until a full year is seen.", m: 1 }
           ],
           model: "Performance. Group revenue rose by about 39%, from $45.0m to $62.4m, but $14.4m of this is Sorrel's six months since acquisition. Pelling's own revenue grew by only 6.7%, so most of the growth was bought. The group's margins improved: the gross margin rose from 28.0% to 29.9% and the operating margin from 10.0% to 11.9%. This is entirely the effect of Sorrel, which earns a gross margin of 39.6% and an operating margin of 25.0%, far above Pelling's. Pelling's own business has weakened. Its gross margin fell from 28.0% to 27.0%, probably because energy costs rose and could not be passed on, and its operating margin fell from 10.0% to 9.2%, even after adding back the $0.6m of acquisition costs, which are one-off and should not be counted in the trend. Sorrel is clearly a valuable business: it earned $3.6m in six months, nearly as much as Pelling's own underlying profit for the whole year.\n\nThe return on capital does not yet show this. ROCE was roughly flat at about 10.5% (10.6% in 20X4) and net asset turnover fell from 1.06 to 0.88 times. This is because the year-end statement includes all of Sorrel's net assets and $8.2m of goodwill, but only six months of its revenue and profit, and because the acquisition costs reduced profit. With a full year of Sorrel and no acquisition costs, ROCE would be much higher, roughly 16% on these figures, so 20X5 understates the return on the deal.\n\nPosition. The acquisition was financed mainly by debt. Gearing rose from 26.9% to 69.4% and interest cover fell from 8.3 to 6.5 times. Only six months of interest on the new $20.0m loan notes is included; a full year adds about $0.6m, which would cut cover to about 4 times on the same profit. The group remains able to pay its interest, but its financial risk is much higher, and a fall in profit at Pelling would now matter more. Liquidity is tighter: the current ratio fell from 1.62:1 to 1.15:1, as $6.0m of cash went towards the purchase. Shareholders should also note that 20% of Sorrel's profits belong to the non-controlling interest.\n\nConclusion. The chairman is right that Sorrel has lifted the group's margins and promises a much better return over a full year. But 'transformed' overstates it: the original business is losing margin to rising energy costs and grew only slowly, and the group now carries far more debt. A fair judgement needs a full year of Sorrel's results.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "cr-c2-03", area: "c", o: ["c2a", "c2c", "c2e"],
@@ -1286,7 +1290,7 @@
             "Cost per meal: Meadowbank 2,310,000 ÷ 812,000 = $2.84; Cresswell 3,570,000 ÷ 1,220,000 = $2.93."
           ],
           why: "A charity is judged on how much of its spending reaches its purpose, what it costs to raise its money and the cost of each unit of service it delivers.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-c2-03-2", type: "fill", marks: 3, diff: 2, unit: "20X6",
@@ -1302,15 +1306,20 @@
             "Cresswell's total income = 1,500 + 2,700 = 4,200; grants share = 2,700 ÷ 4,200 x 100 = 64.3%."
           ],
           why: "Reserves cover shows how long a charity could keep running if income stopped; a high share of income from one source shows how exposed it is to losing that source.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-c2-03-3", type: "write", marks: 11, diff: 2,
-          stem: "Using the figures above and the further information below, compare the performance and financial position of the two charities and advise the Ashlar Foundation which one to support.",
+          stem: "Using the figures below and the information in the scenario, compare the performance and financial position of the two charities and advise the Ashlar Foundation which one to support.",
           table: {
-            caption: "Further information for the year ended 31 March 20X6",
+            caption: "Measures for the year ended 31 March 20X6",
             head: ["Measure", "Meadowbank", "Cresswell"],
             rows: [
+              ["Charitable activities as a percentage of total expenditure", "81.1%", "91.1%"],
+              ["Cost of raising funds per $1 of donations", "$0.15", "$0.07"],
+              ["Cost of charitable activities per meal delivered", "$2.84", "$2.93"],
+              ["Reserves cover (months of total expenditure)", "5.0", "1.3"],
+              ["Grants as a percentage of total income", "20.0%", "64.3%"],
               ["Current ratio", "1.56:1", "0.85:1"],
               ["Surplus for the year ($'000)", "150", "280"],
               ["People on the waiting list for meals", "120", "15"],
@@ -1320,22 +1329,23 @@
           guide: [
             { p: "Cresswell spends a larger share of its money on the meals (91.1% against 81.1%), so more of each $ reaches older people.", m: 1 },
             { p: "Meadowbank's fundraising costs are higher (15c against 7c per $ donated), but they bring in donations from many people that are growing by 9% a year: money spent building a lasting income.", m: 2 },
-            { p: "Despite its higher overheads, Meadowbank delivers each meal more cheaply ($2.84 against $2.93), helped by its 210 volunteers.", m: 1 },
-            { p: "Cresswell is larger, delivering 50% more meals, and its grant may give the authority's contract good value.", m: 1 },
+            { p: "Meadowbank's meals service costs less per meal ($2.84 against $2.93), helped by its 210 volunteers.", m: 1 },
+            { p: "On total expenditure per meal Cresswell is cheaper (about $3.21 against $3.51), as Meadowbank's fundraising and support costs are higher.", m: 1 },
+            { p: "Cresswell is larger, delivering 50% more meals (1.22 million against 0.81 million), so it has the capacity to use a grant at scale.", m: 1 },
             { p: "Cresswell depends on one contract for 64.3% of its income, which ends in March 20X7 with no promise of renewal: losing it would cut its income by $2.7m and its service sharply.", m: 2 },
             { p: "Cresswell holds only 1.3 months of spending in reserves against Meadowbank's 5.0, so it has little to fall back on.", m: 1 },
             { p: "Cresswell's current ratio of 0.85:1 shows it may struggle to pay its short-term debts; Meadowbank's 1.56:1 is comfortable.", m: 1 },
-            { p: "Both surpluses are small, as expected for a charity; Cresswell's larger one does not offset its risks.", m: 1 },
-            { p: "Quality and need favour Meadowbank: 92% of users rate it well against 81%, and its waiting list of 120 shows need a grant could meet at once.", m: 1 },
-            { p: "The Foundation's grant to Cresswell could be wasted if the contract ends and the service shrinks within the grant's three years.", m: 1 },
-            { p: "A clear recommendation with reasons (for example Meadowbank, or Cresswell only on conditions such as news of the contract's renewal).", m: 1 },
+            { p: "Both surpluses are small, as expected for a charity; Cresswell's larger one ($280,000 against $150,000) shows it covers its costs now, but does not offset its risks.", m: 1 },
+            { p: "Quality and need favour Meadowbank: 92% of users rate it well against 81%, and its waiting list of 120 (against 15) shows need a grant could meet at once (about 176,000 meals a year at $2.84).", m: 1 },
+            { p: "$500,000 a year could not replace a lost $2.7m contract, so a grant to Cresswell could be wasted if the service shrinks within the grant's three years.", m: 1 },
+            { p: "A clear recommendation that weighs the evidence on both sides. Credit either choice when it is argued: Meadowbank (lower cost per meal served, better quality, unmet need, secure finances) or Cresswell (more of each $ on meals, lower fundraising and total cost per meal, scale), provided the main risk of the choice is addressed, for example a grant to Cresswell conditional on the contract's renewal.", m: 2 },
             { p: "Further information: the likelihood of renewal, whether the two services are comparable (hot meals, days a week), and evidence of outcomes for users.", m: 1 }
           ],
-          model: "Use of funds. Cresswell spends 91.1% of its expenditure on its meals service, against 81.1% at Meadowbank, so on this measure more of each dollar reaches older people. Meadowbank's costs of raising funds are higher, 15 cents for each dollar donated against Cresswell's 7 cents, but this spending supports a broad base of donations from many individuals that grew by 9% in the year, while Cresswell's donations grew by only 2%. Despite its higher overheads, Meadowbank delivers each meal more cheaply, at $2.84 against $2.93, probably because its 210 volunteers keep delivery costs down. Cresswell is the larger service, delivering 1.22 million meals against 0.81 million.\n\nFinancial position and risk. The key difference is Cresswell's dependence on a single contract. Its grants from one local authority make up 64.3% of its income, and the contract ends in March 20X7 with no promise of renewal. If it is not renewed, Cresswell would lose $2.7m of its $4.2m income and would have to cut its service sharply, within the first year of the Foundation's grant. It has little to fall back on: its unrestricted reserves cover only 1.3 months of spending, against Meadowbank's 5.0 months, and its current ratio of 0.85:1 suggests it could already struggle to pay its short-term debts. Its surplus of $280,000 is larger than Meadowbank's $150,000, but both are small, as is right for charities, and Cresswell's does not make up for these risks. Meadowbank's position is sound, with a current ratio of 1.56:1 and diversified income.\n\nQuality and need. Meadowbank's users rate its service more highly (92% against 81%), and its waiting list of 120 people shows a need that the Foundation's grant could meet straight away, while Cresswell has only 15 waiting.\n\nAdvice. The Foundation should support Meadowbank. It delivers meals at a lower cost, its users are more satisfied, it has clear unmet need and its finances are secure for the three years of the grant. Cresswell is efficient today, but the grant could be lost if its main contract ends. If the Foundation favours Cresswell, it should make the grant conditional on the contract being renewed. Before deciding, it should ask whether the two services are alike (hot or cold meals, days a week), and for evidence of the outcomes each achieves for its users.",
-          rev: []
+          model: "Use of funds. Cresswell spends 91.1% of its expenditure on its meals service, against 81.1% at Meadowbank, so on this measure more of each dollar reaches older people. Meadowbank's costs of raising funds are higher, 15 cents for each dollar donated against Cresswell's 7 cents, but this spending supports a broad base of donations from many individuals that grew by 9% in the year, while Cresswell's donations grew by only 2%. Meadowbank's meals service itself costs less per meal, $2.84 against $2.93, probably because its 210 volunteers keep delivery costs down; but once fundraising and support costs are included, Cresswell is cheaper, at about $3.21 a meal against $3.51. Cresswell is also the larger service, delivering 1.22 million meals against 0.81 million.\n\nFinancial position and risk. The key difference is Cresswell's dependence on a single contract. Its grants from one local authority make up 64.3% of its income, and the contract ends in March 20X7 with no promise of renewal. If it is not renewed, Cresswell would lose $2.7m of its $4.2m income and would have to cut its service sharply, within the first year of the Foundation's grant; $500,000 a year could not fill that gap. It has little to fall back on: its unrestricted reserves cover only 1.3 months of spending, against Meadowbank's 5.0 months, and its current ratio of 0.85:1 suggests it could already struggle to pay its short-term debts. Its surplus of $280,000 is larger than Meadowbank's $150,000, but both are small, as is right for charities, and Cresswell's does not make up for these risks. Meadowbank's position is sound, with a current ratio of 1.56:1 and diversified income.\n\nQuality and need. Meadowbank's users rate its service more highly (92% against 81%), and its waiting list of 120 people shows a need that the Foundation's grant could meet straight away, while Cresswell has only 15 waiting.\n\nAdvice. The case for Cresswell is its efficiency and scale: more of its spending reaches the meals, it raises money cheaply and its total cost per meal is lower. The case for Meadowbank is its lower cost of the meals service itself, its users' higher satisfaction, its waiting list and its secure finances. Weighing them, the decisive point is the risk to Cresswell's main income in the first year of a three-year grant, so I advise the Foundation to support Meadowbank, where the grant can meet unmet need straight away, about 176,000 more meals a year at its present cost. A grant to Cresswell could be justified, but only if it were made conditional on the contract being renewed, or released year by year. Before deciding, it should ask whether the two services are alike (hot or cold meals, days a week), and for evidence of the outcomes each achieves for its users.",
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "cr-c2-04", area: "c", o: ["c2a", "c2b", "c2c", "c2e"],
@@ -1378,7 +1388,7 @@
             "Interest cover = 4,320 ÷ 900 = 4.8 times."
           ],
           why: "Operating profit is found first from the two revenue lines and costs; the ratios then use it with capital employed, equity, debt and finance costs.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-c2-04-2", type: "fill", marks: 4, diff: 2, unit: "20X6",
@@ -1396,7 +1406,7 @@
             "Rental fleet turnover = 8,400 ÷ 17,100 = 0.49 times."
           ],
           why: "Splitting the results by business line shows that the rental line earns a much higher margin but needs far more assets for each $1 of revenue.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-c2-04-3", type: "write", marks: 12, diff: 3,
@@ -1406,15 +1416,19 @@
             head: ["Ratio", "20X6", "20X5"],
             rows: [
               ["Gross profit margin (all revenue)", "35.7%", "30.0%"],
+              ["Gross profit margin: equipment sales", "29.0%", "30.0%"],
+              ["Gross profit margin: rentals", "50.0%", "–"],
+              ["Rentals as a percentage of total revenue", "31.8%", "–"],
+              ["Rental revenue ÷ rental fleet carrying amount", "0.49 times", "–"],
               ["Operating profit margin", "16.4%", "14.0%"],
-              ["Return on capital employed", "Task 1", "23.9%"],
-              ["Net asset turnover", "Task 1", "1.71 times"],
+              ["Return on capital employed", "13.8%", "23.9%"],
+              ["Net asset turnover", "0.84 times", "1.71 times"],
               ["Receivables collection period", "50 days", "70 days"],
               ["Inventory holding period", "75 days", "90 days"],
               ["Payables payment period", "49 days", "59 days"],
               ["Current ratio", "2.81:1", "3.14:1"],
-              ["Gearing (debt ÷ equity)", "Task 1", "16.6%"],
-              ["Interest cover", "Task 1", "16.8 times"]
+              ["Gearing (debt ÷ equity)", "91.4%", "16.6%"],
+              ["Interest cover", "4.8 times", "16.8 times"]
             ]
           },
           guide: [
@@ -1431,10 +1445,10 @@
             { p: "Balanced conclusion: margins and cash collection are better, but return on capital and financial risk are worse in the short term; the change will be proved by full-year and renewal results.", m: 1 }
           ],
           model: "Performance. Revenue fell by 12%, from $30.0m to $26.4m. Equipment sales fell by 40% as customers switched to renting, and the new rental line, which ran for only nine months, brought in $8.4m. The chief executive is right that margins are higher. The gross margin rose from 30.0% to 35.7% because rentals earn 50.0%, against 29.0% on equipment sales, which slipped slightly from 30.0%. The operating margin rose from 14.0% to 16.4%, and operating profit rose a little, from $4.2m to $4.32m.\n\nThe cost of the change is capital. Ferrand now owns a rental fleet with a carrying amount of $17.1m that earned only 0.49 times its value in revenue. Net asset turnover therefore halved, from 1.71 to 0.84 times, and ROCE fell from 23.9% to 13.8%, despite the better margin. Part of this is timing: the fleet is in capital employed in full but earned for only nine months. A full year of rentals would be about $11.2m, and contracts already signed promise $27.6m more over their terms, so revenue should now be more recurring and predictable and ROCE should recover in part. Even so, renting will probably always need more capital for each $1 of revenue than selling.\n\nWorking capital and cash. Collecting by direct debit has cut receivables days from 70 to 50, which supports the claim of fewer bad debts, and inventory days fell from 90 to 75 as fewer machines are held for sale. Payables days fell from 59 to 49. Liquidity remains strong, with a current ratio of 2.81:1. Operating cash flow of $7.87m was high, but part of it came from releasing inventory and receivables, which will not be repeated.\n\nFinancial position. The fleet cost $19.0m and was paid for largely by the new $12.5m loan. Gearing rose from 16.6% to 91.4% and interest cover fell from 16.8 to 4.8 times; profit before tax actually fell, from $3.95m to $3.42m, because of the higher interest. Ferrand is now much more exposed to a fall in profit or a rise in interest rates. The new model also brings new risks: gyms may cancel or fail, machines may wear out or go out of date faster than their depreciation assumes, and Ferrand bears the servicing costs. Shareholders should ask for the contracts' cancellation terms, the fleet's expected life and resale values, and renewal rates.\n\nConclusion. The chief executive's claims about margins and bad debts are supported, but 'a better business' is not yet proven. Return on capital has fallen and financial risk has risen sharply. The change will be justified only if full-year rental income, renewals and the life of the machines bear out the plan.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };
