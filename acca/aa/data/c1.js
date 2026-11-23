@@ -108,7 +108,7 @@
     },
     c1c: {
       cap: "Systems and checks",
-      tldr: "The information system records and reports transactions; control activities such as approvals, reconciliations and segregation stop or catch errors.",
+      tldr: "The information system records and reports transactions; control activities such as approvals and reconciliations stop or catch errors.",
       icon: "cpu",
       points: [
         { h: "Information system", t: "The policies, records and IT through which transactions are **initiated, recorded, processed and reported**, including the **general ledger**, standard and **non-standard journals** and the process for preparing the statements and disclosures." },
@@ -168,7 +168,7 @@
       stem: "Why does ISA 315 require the auditor to understand the entity's system of internal control?",
       options: [
         "To give a separate opinion on the controls",
-        "To identify and assess the risks of material misstatement and design further procedures",
+        "To assess the risks of material misstatement",
         "To take over responsibility for the controls from management",
         "To set the audit fee"
       ],
@@ -233,7 +233,7 @@
       id: "c1a-06", o: "c1a", type: "mc", marks: 2, diff: 2,
       stem: "Skylark Couriers Co runs several systems. Which control is LEAST likely to be relevant to the audit of its financial statements?",
       options: [
-        "Approval of credit notes over $500",
+        "Approval by the sales manager of all credit notes over $500",
         "A system that plans the shortest routes for its drivers",
         "Monthly reconciliation of the payroll to the ledger",
         "Password access to the sales ledger"
@@ -258,7 +258,7 @@
       options: [
         "Those charged with governance, management and other staff",
         "The external auditor",
-        "The shareholders in general meeting",
+        "The shareholders, voting on them in general meeting each year",
         "The tax authorities"
       ],
       answer: 0,
@@ -287,8 +287,8 @@
       options: [
         "Test only the year-end receivables balance",
         "Rely on enquiry of the IT manager",
-        "Avoid looking at the IT system, which is too complex",
-        "Test the controls, as substantive work alone is unlikely to be enough"
+        "Avoid looking at the IT system, as it is too complex to understand",
+        "Test the controls, as substantive work alone may not suffice"
       ],
       answer: 3,
       wrong: { 0: "Card sales leave little in receivables; revenue itself needs evidence.", 1: "Enquiry alone does not give enough evidence about controls.", 2: "The auditor must understand the IT system and may need specialists." },
@@ -299,9 +299,9 @@
       id: "c1a-11", o: "c1a", type: "mc", marks: 2, diff: 2,
       stem: "What does it mean to evaluate the design of a control?",
       options: [
-        "To check that the control worked on every transaction in the year",
+        "To check that the control worked on every single transaction in the year",
         "To ask management whether it likes the control",
-        "To consider whether it could prevent, or detect and correct, a material misstatement",
+        "To judge if it could prevent, or detect and correct, a material error",
         "To compare its cost with that of other controls"
       ],
       answer: 2,
@@ -435,9 +435,9 @@
       id: "c1b-07", o: "c1b", type: "mc", marks: 2, diff: 1,
       stem: "Which of the following best describes the entity's risk assessment process?",
       options: [
-        "The auditor's assessment of audit risk",
+        "The external auditor's own assessment of audit risk at the client",
         "Internal audit's testing of controls",
-        "Identifying business risks relevant to reporting and deciding how to respond",
+        "Identifying and responding to business risks to reporting",
         "Matching invoices to orders"
       ],
       answer: 2,
@@ -452,7 +452,7 @@
         "Ignore it, as risk assessment is management's job",
         "Consider why the process failed and whether this is a significant deficiency",
         "Resign, as management is not competent",
-        "Ask management to add the risk to its records and take no further step"
+        "Ask management to add the risk to its records and take no further action at all"
       ],
       answer: 1,
       wrong: { 0: "The auditor must respond to the risk and to what it says about the process.", 2: "One missed risk is not, on its own, a reason to resign.", 3: "Adding the risk to a list does not address the weakness in the process." },
@@ -463,7 +463,7 @@
       id: "c1b-09", o: "c1b", type: "mc", marks: 2, diff: 2,
       stem: "Which of the following is a separate evaluation within the monitoring of controls?",
       options: [
-        "A warehouse manager's daily review of dispatches",
+        "A warehouse manager's daily review of the dispatches made that day",
         "A planned review by internal audit of controls at a warehouse",
         "The chief executive's approval of the budget",
         "A clerk's matching of delivery notes to invoices"
@@ -522,7 +522,7 @@
       options: [
         "Report that the company has broken the law",
         "Skip the risk assessment component entirely",
-        "Draw up a formal risk register for the company",
+        "Draw up a formal risk register for the company to use in future years",
         "Discuss with the owner how business risks are identified and handled"
       ],
       answer: 3,
@@ -622,7 +622,7 @@
       stem: "Which of the following is a detective control?",
       options: [
         "Approval of a purchase order before it is sent",
-        "A credit check before a new customer's first order",
+        "A credit check on every new customer before its first order is accepted",
         "Monthly reconciliation of supplier statements to the payables ledger",
         "Password access to the payments system"
       ],
@@ -670,7 +670,7 @@
         "The procedures for recording non-standard journal entries",
         "The board's code of ethics",
         "Internal audit's review of branch controls",
-        "The entity's assessment of new business risks"
+        "The entity's assessment of the new business risks it now faces"
       ],
       answer: 0,
       wrong: { 1: "A code of ethics is part of the control environment.", 2: "Internal audit reviews are monitoring of controls.", 3: "Assessing business risks is the risk assessment process." },
@@ -725,7 +725,7 @@
       options: [
         "A count of petty cash",
         "A manual that sets out each person's role in the purchases system",
-        "A check digit on supplier codes",
+        "A check digit built into the supplier account codes in the ledger",
         "Locked storage of blank cheques"
       ],
       answer: 1,
@@ -754,7 +754,7 @@
       options: [
         "The two staff swap duties every month",
         "The auditor checks every transaction",
-        "The two staff check each other's work only at the year end",
+        "The two staff check each other's work once a year, at the year end",
         "The owner reviews the bank reconciliations and approves payments"
       ],
       answer: 3,
@@ -814,9 +814,9 @@
           id: "mtq-c1-01-4", type: "mc", marks: 2, diff: 2,
           stem: "What is the main risk from the way the buyer works in the purchases department?",
           options: [
-            "Revenue may be recorded in the wrong period",
+            "Sales revenue may be recorded in the wrong accounting period",
             "Customers may exceed their credit limits",
-            "Payments may be made for goods not ordered or received by the company",
+            "Payments may be made for goods never ordered or received",
             "Users may share passwords"
           ],
           answer: 2,
@@ -830,8 +830,8 @@
           options: [
             "Ask the sales director whether it works",
             "Read last year's audit file only",
-            "Ask the internal auditors for their opinion only",
-            "Try to enter an order above a customer's limit, with the client's help, and see it rejected"
+            "Ask the internal auditors for their opinion and accept it as enough",
+            "Watch an order above a customer's limit being entered and rejected"
           ],
           answer: 3,
           wrong: { 0: "Enquiry alone is not enough to show implementation.", 1: "Last year's file does not show the control is in place now.", 2: "Internal audit's opinion is a form of enquiry and is not enough alone." },
