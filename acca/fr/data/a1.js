@@ -108,7 +108,7 @@
       tldr: "Statements must present fairly: usually IFRS plus enough disclosure does it, but form-led tricks can meet the words and still mislead.",
       icon: "shield",
       points: [
-        { h: "Fair presentation", t: "IAS 1 requires financial statements to **present fairly** the financial position, performance and cash flows: a faithful representation of transactions under the Framework's definitions and recognition criteria." },
+        { h: "Fair presentation", t: "IAS 8, which took these rules over from IAS 1 when IFRS 18 replaced it, requires statements to **present fairly** position, performance and cash flows: transactions faithfully represented under the Framework." },
         { h: "IFRS plus disclosure", t: "Applying IFRS Accounting Standards, with **additional disclosure** where needed, is presumed to give a fair presentation. Extra disclosure is needed when a standard's requirements alone leave users unable to understand an effect." },
         { h: "Full compliance only", t: "An entity may state that its statements comply with IFRS only if they comply with **all** the requirements." },
         { h: "Disclosure is no cure", t: "An **inappropriate** accounting policy is not made acceptable by disclosing it or explaining it in the notes." },
@@ -147,7 +147,7 @@
         q: "When may an entity state that its financial statements comply with IFRS Accounting Standards?",
         options: ["When they follow most of the standards", "When they comply with all the requirements", "When the auditor gives a clean opinion"],
         answer: 1,
-        why: "IAS 1 allows a statement of compliance only when the financial statements comply with all IFRS requirements."
+        why: "IAS 8 allows a statement of compliance only when the financial statements comply with all IFRS requirements."
       }
     },
     a1d: {
@@ -206,7 +206,7 @@
         { h: "Retrospective application", t: "A voluntary change is applied as if the new policy had **always** applied: the opening balance of equity of the earliest period presented and the comparatives are restated." },
         { h: "Estimates go forward", t: "A **change in an accounting estimate**, such as a useful life or a depreciation method, is applied **prospectively**: in the current and future periods only." },
         { h: "Errors go back too", t: "A material **prior period error** is corrected retrospectively, by restating the comparatives and opening balances, as if it had never happened." },
-        { h: "Limits", t: "Retrospective application is skipped only when **impracticable**. The first adoption of the revaluation model under IAS 16 or IAS 38 is treated as a revaluation, not under IAS 8." }
+        { h: "Limits", t: "Retrospective application is skipped only when **impracticable**. The first adoption of the revaluation model under IAS 86 or IAS 38 is treated as a revaluation, not under IAS 8." }
       ],
       visual: {
         kind: "compare", title: "IAS 8: back or forward?",
@@ -240,7 +240,7 @@
       },
       traps: [
         { wrong: "A new policy affects only the year of change.", right: "It is applied retrospectively: comparatives and opening equity are restated." },
-        { wrong: "Changing a depreciation method is a change of policy.", right: "IAS 16 treats it as a change in estimate, applied prospectively." },
+        { wrong: "Changing a depreciation method is a change of policy.", right: "IAS 86 treats it as a change in estimate, applied prospectively." },
         { wrong: "Consistency and comparability mean the same.", right: "Consistency is a means; comparability is the goal." },
         { wrong: "Any policy can be changed if it raises profit.", right: "Only if a standard requires it or it gives reliable and more relevant information." }
       ],
@@ -525,11 +525,11 @@
     },
     {
       id: "a1c-01", o: "a1c", type: "mc", marks: 2, diff: 1,
-      stem: "Under IAS 1, how is fair presentation presumed to be achieved in virtually all cases?",
+      stem: "Under IAS 8, how is fair presentation presumed to be achieved in virtually all cases?",
       options: ["By measuring all assets and liabilities at fair value", "By applying IFRS, with extra disclosure where needed", "By following the tax rules of the country", "By choosing the policy that gives the lowest profit"],
       answer: 1,
       wrong: { 0: "IFRS uses several measurement bases; fair value is not required for all assets.", 2: "Tax rules do not decide fair presentation under IFRS.", 3: "Choosing the lowest profit is bias, not fair presentation." },
-      why: "IAS 1 presumes that applying IFRS Accounting Standards, with additional disclosure when necessary, results in financial statements that achieve a fair presentation.",
+      why: "IAS 8 presumes that applying IFRS Accounting Standards, with additional disclosure when necessary, results in financial statements that achieve a fair presentation.",
       rev: []
     },
     {
@@ -537,16 +537,16 @@
       stem: "Draycott Co uses an accounting policy that does not comply with IFRS. Its directors propose to explain the policy fully in the notes. Which statement is correct?",
       options: ["Full disclosure makes the policy acceptable", "The policy is acceptable if the auditor agrees", "Disclosure does not rectify an inappropriate policy", "The policy is acceptable if it is applied consistently"],
       answer: 2,
-      wrong: { 0: "IAS 1 says inappropriate policies are not rectified by disclosure.", 1: "An auditor's agreement does not change IFRS requirements.", 3: "Consistency does not make a non-compliant policy acceptable." },
-      why: "IAS 1 states that inappropriate accounting policies are not rectified either by disclosing the policies used or by notes or explanatory material.",
+      wrong: { 0: "IAS 8 says inappropriate policies are not rectified by disclosure.", 1: "An auditor's agreement does not change IFRS requirements.", 3: "Consistency does not make a non-compliant policy acceptable." },
+      why: "IAS 8 states that inappropriate accounting policies are not rectified either by disclosing the policies used or by notes or explanatory material.",
       rev: []
     },
     {
       id: "a1c-03", o: "a1c", type: "mc", marks: 2, diff: 2,
-      stem: "Consider these statements.\n1. An entity may describe its statements as complying with IFRS only if they comply with all its requirements.\n2. IAS 1 allows a departure from a standard whenever management believes another treatment is better.\nWhich is correct?",
+      stem: "Consider these statements.\n1. An entity may describe its statements as complying with IFRS only if they comply with all its requirements.\n2. IAS 8 allows a departure from a standard whenever management believes another treatment is better.\nWhich is correct?",
       options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
       answer: 0,
-      wrong: { 1: "A departure is allowed only in extremely rare cases where compliance would be so misleading that it conflicts with the objective of financial statements.", 2: "Statement 2 is wrong: management's preference is not enough.", 3: "Statement 1 is correct under IAS 1." },
+      wrong: { 1: "A departure is allowed only in extremely rare cases where compliance would be so misleading that it conflicts with the objective of financial statements.", 2: "Statement 2 is wrong: management's preference is not enough.", 3: "Statement 1 is correct under IAS 8." },
       why: "A statement of compliance needs compliance with all requirements. The override is for extremely rare cases, not for management's preferences.",
       rev: []
     },
@@ -555,8 +555,8 @@
       stem: "In an extremely rare case, Ashdown Co departs from a requirement of a standard. Which TWO of the following must it disclose?",
       options: ["The nature of the departure and why compliance would mislead", "The names of the directors who approved it", "The financial effect of the departure for each period", "The fee paid to its auditor for the year", "A full second set of statements without it"],
       answer: [0, 2],
-      wrong: { 1: "IAS 1 does not require the names of approving directors for an override.", 3: "Audit fees are not part of the override disclosures.", 4: "A second full set of statements is not required." },
-      why: "IAS 1 requires disclosure of the standard departed from, the nature of the departure, the treatment the standard would need, why it would mislead, the treatment adopted and its financial effect for each period presented.",
+      wrong: { 1: "IAS 8 does not require the names of approving directors for an override.", 3: "Audit fees are not part of the override disclosures.", 4: "A second full set of statements is not required." },
+      why: "IAS 8 requires disclosure of the standard departed from, the nature of the departure, the treatment the standard would need, why it would mislead, the treatment adopted and its financial effect for each period presented.",
       rev: []
     },
     {
@@ -601,7 +601,7 @@
       options: ["Structuring borrowing so the debt is off the statement of financial position", "Recognising revenue before the performance obligation is met", "Depreciating assets over their expected useful lives", "Over-providing in a good year and releasing it in a bad year"],
       answer: 2,
       wrong: { 0: "Off-balance-sheet finance hides debt and is a classic technique.", 1: "Early revenue recognition overstates performance.", 3: "Profit smoothing through provisions misstates each year's results." },
-      why: "Depreciating over expected useful lives is what IAS 16 requires. The other three distort the picture while appearing to follow the rules.",
+      why: "Depreciating over expected useful lives is what IAS 86 requires. The other three distort the picture while appearing to follow the rules.",
       rev: []
     },
     {
@@ -615,7 +615,7 @@
     },
     {
       id: "a1c-11", o: "a1c", type: "mc", marks: 2, diff: 2,
-      stem: "When does IAS 1 require an entity to depart from a requirement of a standard?",
+      stem: "When does IAS 8 require an entity to depart from a requirement of a standard?",
       options: ["When following it would reduce profit materially", "When the directors and auditors both agree to it", "In extremely rare cases where following it would defeat the objective", "Whenever the entity has applied the requirement inconsistently in the past"],
       answer: 2,
       wrong: { 0: "The effect on profit is no reason to depart from a standard.", 1: "Agreement between directors and auditors does not create a right to depart.", 3: "Inconsistent application is an error to correct, not a reason to depart." },
@@ -624,11 +624,11 @@
     },
     {
       id: "a1c-12", o: "a1c", type: "mc", marks: 2, diff: 2,
-      stem: "Consider these statements about fair presentation under IAS 1.\n1. Additional disclosure is needed when the requirements of a standard are not enough for users to understand an effect.\n2. Fair presentation requires an entity to select and apply its accounting policies in line with IAS 8.\nWhich is correct?",
+      stem: "Consider these statements about fair presentation under IAS 8.\n1. Additional disclosure is needed when the requirements of a standard are not enough for users to understand an effect.\n2. Fair presentation requires an entity to select and apply its accounting policies under the IAS 8 rules on policies.\nWhich is correct?",
       options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
       answer: 2,
-      wrong: { 0: "Statement 2 is also correct: IAS 1 links fair presentation to choosing policies under IAS 8.", 1: "Statement 1 is also correct: extra disclosure is part of fair presentation.", 3: "Both statements are correct." },
-      why: "IAS 1 says fair presentation requires selecting and applying policies under IAS 8, presenting information that is relevant and reliable, and giving extra disclosures where specific requirements are not enough.",
+      wrong: { 0: "Statement 2 is also correct: Statement 2 is also correct: fair presentation includes choosing policies under the IAS 8 rules.", 1: "Statement 1 is also correct: extra disclosure is part of fair presentation.", 3: "Both statements are correct." },
+      why: "IAS 8 says fair presentation requires selecting and applying policies under IAS 8, presenting information that is relevant and reliable, and giving extra disclosures where specific requirements are not enough.",
       rev: []
     },
     {
@@ -813,11 +813,11 @@
     },
     {
       id: "a1e-04", o: "a1e", type: "match", marks: 2, diff: 2,
-      stem: "Under IAS 8 and IAS 16, is each change a change of accounting policy or a change in accounting estimate?",
+      stem: "Under IAS 8 and IAS 86, is each change a change of accounting policy or a change in accounting estimate?",
       rows: ["Changing the inventory cost formula from FIFO to weighted average", "Revising the useful life of a fleet of vans", "Changing depreciation from straight line to reducing balance", "Moving investment property from the cost model to the fair value model"],
       cols: ["Accounting policy", "Accounting estimate"],
       answer: [0, 1, 1, 0],
-      why: "Cost formulas and the IAS 40 model are policies, so a change is retrospective. IAS 16 treats a change in useful life or in depreciation method as a change in estimate, applied prospectively.",
+      why: "Cost formulas and the IAS 40 model are policies, so a change is retrospective. IAS 86 treats a change in useful life or in depreciation method as a change in estimate, applied prospectively.",
       rev: []
     },
     {
@@ -884,10 +884,10 @@
     {
       id: "a1e-12", o: "a1e", type: "mc", marks: 2, diff: 3,
       stem: "Selby Co adopts the revaluation model for its land for the first time. How does IAS 8 apply to this change?",
-      options: ["It is treated as a revaluation under IAS 16, not restated", "It is a change of estimate, applied prospectively", "It is applied retrospectively and the comparatives restated", "It is a prior period error, corrected retrospectively"],
+      options: ["It is treated as a revaluation under IAS 86, not restated", "It is a change of estimate, applied prospectively", "It is applied retrospectively and the comparatives restated", "It is a prior period error, corrected retrospectively"],
       answer: 0,
-      wrong: { 1: "The revaluation model is a policy choice, not an estimate.", 2: "IAS 8 excludes the first adoption of revaluation; it is dealt with by IAS 16.", 3: "Nothing was wrong with the earlier statements." },
-      why: "IAS 8 says the initial application of a policy to revalue assets under IAS 16 or IAS 38 is a change of policy dealt with as a revaluation under those standards, not retrospectively.",
+      wrong: { 1: "The revaluation model is a policy choice, not an estimate.", 2: "IAS 8 excludes the first adoption of revaluation; it is dealt with by IAS 86.", 3: "Nothing was wrong with the earlier statements." },
+      why: "IAS 8 says the initial application of a policy to revalue assets under IAS 86 or IAS 38 is a change of policy dealt with as a revaluation under those standards, not retrospectively.",
       rev: []
     },
     {
