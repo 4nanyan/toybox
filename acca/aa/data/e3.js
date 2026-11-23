@@ -164,7 +164,7 @@
       answer: 1,
       wrong: { 0: "Shareholders do not give representations to the auditor.", 2: "A bank gives confirmations, which are external evidence, not representations.", 3: "The auditor receives representations; it does not give them." },
       why: "ISA 580 defines a written representation as a written statement by management provided to the auditor to confirm matters or support other evidence.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-02", o: "e3a", type: "mr", marks: 2, diff: 2,
@@ -173,7 +173,7 @@
       answer: [0, 1],
       wrong: { 2: "This is a written representation on related parties.", 3: "This is a written representation on management's plans.", 4: "This is one of the representations ISA 580 always requires." },
       why: "ISA 580 states that written representations do not include the financial statements, the assertions in them, or the supporting books and records.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-03", o: "e3a", type: "mc", marks: 2, diff: 1,
@@ -182,7 +182,7 @@
       answer: 3,
       wrong: { 0: "The year end is too early: the letter would miss months of events.", 1: "The start of fieldwork is too early to cover matters found later.", 2: "The letter must not be dated after the auditor's report." },
       why: "ISA 580 requires the letter to be dated as near as practicable to, but not after, the date of the auditor's report.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-04", o: "e3a", type: "mc", marks: 2, diff: 2,
@@ -191,7 +191,7 @@
       answer: 0,
       wrong: { 1: "The tax authority has no part in the representation letter.", 2: "Management, not shareholders, signs the letter.", 3: "The letter never replaces the financial statements." },
       why: "Representations are evidence for the opinion. The report can be dated only when sufficient appropriate evidence, including the representations, has been obtained.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-05", o: "e3a", type: "mc", marks: 2, diff: 1,
@@ -200,7 +200,7 @@
       answer: 0,
       wrong: { 1: "A junior clerk lacks responsibility for the financial statements as a whole.", 2: "Lawyers give external confirmations on claims, not management representations.", 3: "A customer is a third party, not management." },
       why: "ISA 580 asks for representations from management with appropriate responsibilities for the financial statements and knowledge of the matters, usually the chief executive and finance director.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-06", o: "e3a", type: "match", marks: 2, diff: 2,
@@ -209,7 +209,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 0],
       why: "The letter is addressed to the auditor, covers all periods in the report and is often drafted by the auditor; management, not the partner, signs it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-07", o: "e3a", type: "mc", marks: 2, diff: 2,
@@ -218,7 +218,7 @@
       answer: 1,
       wrong: { 0: "Oral explanations are evidence, but weaker than written ones.", 2: "A representation records an intention; it does not prove it will happen.", 3: "The minutes should still be read for corroboration." },
       why: "Putting important oral explanations in writing makes them clearer and more reliable, and confirms that management stands by them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-08", o: "e3a", type: "mc", marks: 2, diff: 2,
@@ -227,7 +227,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: representations cover intentions.", 1: "Statement 1 is also correct: management confirms its responsibilities.", 3: "Both statements describe purposes of representations." },
       why: "Representations confirm that management accepts its responsibilities and give evidence on matters, such as intentions, where little else is available.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-09", o: "e3a", type: "mc", marks: 2, diff: 3,
@@ -236,7 +236,7 @@
       answer: 2,
       wrong: { 0: "The report cannot be dated before all evidence has been obtained.", 1: "A letter two months old would not cover events up to signing.", 3: "Getting an updated representation is easy; there is no limitation that justifies a disclaimer." },
       why: "The letter must be dated as near as practicable to the report date, so the auditor obtains an updated representation covering the period to 30 April.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-10", o: "e3a", type: "mc", marks: 2, diff: 1,
@@ -245,7 +245,7 @@
       answer: 2,
       wrong: { 0: "ISA 500 covers audit evidence in general.", 1: "ISA 570 covers going concern.", 3: "ISA 700 covers forming an opinion and the auditor's report." },
       why: "ISA 580 Written Representations sets out the auditor's duties to obtain written representations from management.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-11", o: "e3a", type: "mr", marks: 2, diff: 2,
@@ -254,7 +254,7 @@
       answer: [0, 1],
       wrong: { 2: "Management with responsibility signs; not every employee.", 3: "The letter is dated close to the report date, not the year end.", 4: "They are obtained at completion, not before planning." },
       why: "Representations are usually given in a letter to the auditor covering all statements and periods in the report, dated close to the report date.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-12", o: "e3a", type: "mc", marks: 2, diff: 2,
@@ -263,7 +263,7 @@
       answer: 3,
       wrong: { 0: "Where the board is responsible, the representations come from it, not one officer.", 1: "An external bookkeeper is not management.", 2: "Internal audit does not carry responsibility for the statements." },
       why: "Representations are requested from those responsible for the financial statements; where that is the board, they come from those charged with governance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-13", o: "e3a", type: "mc", marks: 2, diff: 2,
@@ -272,7 +272,7 @@
       answer: 0,
       wrong: { 1: "Management may write it; the auditor drafting it is a practical choice.", 2: "Management stays responsible for what it signs.", 3: "Management, not the auditor, must sign." },
       why: "The auditor knows which matters need confirming, so drafting the letter makes sure nothing is missed; management then reviews, approves and signs it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-14", o: "e3a", type: "match", marks: 2, diff: 2,
@@ -281,7 +281,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 1, 0],
       why: "Letters from management confirming matters are written representations. The trial balance is part of the books and records, and a bank confirmation is external evidence from a third party.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-15", o: "e3a", type: "mc", marks: 2, diff: 3,
@@ -290,7 +290,7 @@
       answer: 3,
       wrong: { 0: "The managing director shares responsibility for the statements; his refusal matters.", 1: "The auditor must never sign management's representations.", 2: "A junior has neither the responsibility nor the authority." },
       why: "Representations come from those with responsibility for the statements. A refusal may cast doubt on management's attitude and affects the auditor's evaluation and report.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // e3b: the weight of written representations as evidence
     {
@@ -300,7 +300,7 @@
       answer: 2,
       wrong: { 0: "Writing helps, but they are still management's own statements.", 1: "Third-party evidence is generally more reliable than management's.", 3: "ISA 580 treats them as audit evidence, though limited." },
       why: "Written representations are audit evidence, but alone they do not provide sufficient appropriate evidence about any of the matters they deal with.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3b-02", o: "e3b", type: "mc", marks: 2, diff: 2,
@@ -309,7 +309,7 @@
       answer: 0,
       wrong: { 1: "Attendance at the count is required where inventory is material; a representation cannot replace it.", 2: "More signatures do not make management's statement independent.", 3: "Shareholders have no knowledge of inventory quantities." },
       why: "A representation cannot substitute for evidence the auditor could expect to be available, such as attending a material inventory count.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3b-03", o: "e3b", type: "mr", marks: 2, diff: 2,
@@ -318,7 +318,7 @@
       answer: [0, 1],
       wrong: { 2: "Written representations are, by definition, in writing.", 3: "They are dated no later than the auditor's report.", 4: "They come from management, not third parties." },
       why: "Evidence from inside the entity, and from the people whose work is being audited, is less reliable than evidence from independent sources.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3b-04", o: "e3b", type: "mc", marks: 2, diff: 2,
@@ -327,7 +327,7 @@
       answer: 2,
       wrong: { 0: "A bank confirmation gives stronger, external evidence.", 1: "The purchase invoice gives documentary evidence.", 3: "Attending the count gives direct evidence." },
       why: "Management's intentions can be known only from management, so a written representation is a key source, supported by minutes or plans where they exist.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3b-05", o: "e3b", type: "mc", marks: 2, diff: 2,
@@ -336,7 +336,7 @@
       answer: 3,
       wrong: { 0: "A representation that conflicts with other evidence cannot simply be relied on.", 1: "The auditor first investigates; a modified opinion comes only if a material problem remains.", 2: "Evidence must never be removed from the file." },
       why: "When a representation is inconsistent with other evidence, ISA 580 requires the auditor to perform procedures to resolve it and to reconsider management's reliability.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3b-06", o: "e3b", type: "mc", marks: 2, diff: 3,
@@ -345,7 +345,7 @@
       answer: 3,
       wrong: { 0: "A qualification is not enough when the basic representations are unreliable.", 1: "An unmodified opinion is impossible without reliable basic representations.", 2: "Adverse is for misstatement found, not for a lack of reliable evidence." },
       why: "ISA 580 requires a disclaimer of opinion where doubt about management's integrity makes the representations on its responsibilities unreliable.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3b-07", o: "e3b", type: "match", marks: 2, diff: 2,
@@ -354,7 +354,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "Representations are evidence but cannot replace other evidence that should be available. A refusal raises questions about integrity. External confirmations are more reliable than management's statements.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3b-08", o: "e3b", type: "mc", marks: 2, diff: 2,
@@ -363,7 +363,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: independent evidence is more reliable.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: writing is more reliable than speech." },
       why: "Written evidence is more reliable than oral evidence, but evidence from an independent source is more reliable than evidence from management.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3b-09", o: "e3b", type: "mc", marks: 2, diff: 2,
@@ -372,7 +372,7 @@
       answer: 0,
       wrong: { 1: "A refused representation is significant and must be followed up.", 2: "Resignation may be considered later, but the auditor first discusses and evaluates.", 3: "A verbal assurance is weaker and does not cure the refusal." },
       why: "If a requested representation is not given, ISA 580 requires the auditor to discuss it with management, re-evaluate management's integrity and decide the effect on the auditor's report.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3b-10", o: "e3b", type: "mc", marks: 2, diff: 1,
@@ -381,7 +381,7 @@
       answer: 2,
       wrong: { 0: "External evidence comes from outside the entity.", 1: "They come from management, so they are not independent.", 3: "No single piece of management evidence is conclusive." },
       why: "Representations are generated by management, inside the entity, so they are internal evidence and less reliable than external evidence.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3b-11", o: "e3b", type: "mr", marks: 2, diff: 3,
@@ -390,7 +390,7 @@
       answer: [0, 1],
       wrong: { 2: "Signing on the report date is what ISA 580 wants.", 3: "Addressing it to the auditor is normal.", 4: "Covering all periods in the report is required." },
       why: "Past false explanations and management override both cast doubt on management's integrity, and so on how far its representations can be relied on.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3b-12", o: "e3b", type: "mc", marks: 2, diff: 3,
@@ -399,7 +399,7 @@
       answer: 2,
       wrong: { 0: "This representation is fundamental, so its refusal cannot be confined to one area.", 1: "Emphasis of matter cannot deal with missing evidence.", 3: "The refusal itself means the auditor cannot rely on having had full information." },
       why: "This is one of the representations ISA 580 always requires. If management refuses it, the auditor must disclaim an opinion.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3b-13", o: "e3b", type: "mc", marks: 2, diff: 2,
@@ -408,7 +408,7 @@
       answer: 2,
       wrong: { 0: "A representation cannot outweigh more reliable external evidence.", 1: "The liquidator's letter is independent evidence and must be considered.", 3: "There is no basis for increasing the balance." },
       why: "The liquidator's estimate is external, independent evidence, more reliable than management's assertion. The auditor would expect an allowance and question the director's reliability.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3b-14", o: "e3b", type: "mc", marks: 2, diff: 2,
@@ -417,7 +417,7 @@
       answer: 3,
       wrong: { 0: "This is a standard representation required by ISA 501.", 1: "Plans and intentions are a proper subject for representations.", 2: "This is a standard representation required by ISA 550." },
       why: "A bank confirmation is available and far more reliable, so a representation must not replace it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3b-15", o: "e3b", type: "match", marks: 2, diff: 2,
@@ -426,7 +426,7 @@
       cols: ["Key evidence", "Support only"],
       answer: [0, 1, 0],
       why: "Intentions and matters only management knows rely heavily on representations, though never on them alone. Receivables can be tested by confirmation and after-date cash, so a representation only supports that evidence.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // e3c: when representations are required and what they cover
     {
@@ -436,7 +436,7 @@
       answer: [0, 1],
       wrong: { 2: "Management cannot confirm future profits, and it is not required.", 3: "The fee is not a matter for representations.", 4: "The opinion is the auditor's decision, not management's." },
       why: "ISA 580 requires representations on fulfilling responsibility for the financial statements, providing all information and access, and recording all transactions.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3c-02", o: "e3c", type: "match", marks: 2, diff: 2,
@@ -445,7 +445,7 @@
       cols: ["ISA 240 Fraud", "ISA 550 Related parties", "ISA 560 Subsequent events", "ISA 501 Specific items"],
       answer: [0, 1, 2, 3],
       why: "Each ISA asks for representations on its own topic: fraud (240), related parties (550), subsequent events (560) and litigation and claims (501).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3c-03", o: "e3c", type: "mc", marks: 2, diff: 2,
@@ -454,7 +454,7 @@
       answer: 0,
       wrong: { 1: "A promise to correct later is not the representation ISA 450 asks for.", 2: "Misstatements are in management's statements, not caused by the auditor.", 3: "Most uncorrected misstatements are errors or judgements, not fraud." },
       why: "ISA 450 asks management to represent whether it believes the effects of uncorrected misstatements are immaterial, with a summary of them included in or attached to the representation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3c-04", o: "e3c", type: "mc", marks: 2, diff: 2,
@@ -463,7 +463,7 @@
       answer: 1,
       wrong: { 0: "The bank cannot confirm the directors' intentions.", 2: "Tenants can confirm rentals but not the directors' plans for the property.", 3: "Intentions can be supported by representations and corroborating evidence." },
       why: "Where a matter depends on management's intention, the auditor obtains a specific representation and looks for evidence consistent with it, such as minutes and leases.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3c-05", o: "e3c", type: "mc", marks: 2, diff: 1,
@@ -472,7 +472,7 @@
       answer: 1,
       wrong: { 0: "Management prepares the statements under the framework, not the auditor's directions.", 2: "Loan conditions do not set how statements are prepared.", 3: "Tax rules do not determine the financial reporting framework." },
       why: "ISA 580 requires management to confirm it has prepared the financial statements in accordance with the applicable financial reporting framework, including fair presentation where relevant.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3c-06", o: "e3c", type: "mr", marks: 2, diff: 2,
@@ -481,7 +481,7 @@
       answer: [0, 1],
       wrong: { 2: "The auditor gives no guarantees, and representations come from management.", 3: "The forecast is management's; the auditor tests it.", 4: "A bank confirmation is separate external evidence, not part of management's letter." },
       why: "ISA 570 requires written representations on management's plans for future action and their feasibility where events or conditions cast significant doubt.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3c-07", o: "e3c", type: "mc", marks: 2, diff: 2,
@@ -490,7 +490,7 @@
       answer: 3,
       wrong: { 0: "ISA 250 asks for this representation.", 1: "ISA 540 asks for representations on estimates.", 2: "ISA 550 asks for this representation." },
       why: "The representation letter is management's confirmation of its own matters; the auditor's independence is confirmed by the auditor, not by management.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3c-08", o: "e3c", type: "mc", marks: 2, diff: 2,
@@ -499,7 +499,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct under ISA 450.", 1: "Statement 1 is also correct: other representations may be requested.", 3: "Both statements are correct." },
       why: "ISA 580 allows other representations where the auditor judges them necessary, and ISA 450 requires a summary of uncorrected misstatements with the representation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3c-09", o: "e3c", type: "mc", marks: 2, diff: 2,
@@ -508,7 +508,7 @@
       answer: 2,
       wrong: { 0: "Management cannot confirm that no fraud has ever occurred.", 1: "Refunding losses is not part of the representation.", 3: "The auditor's duty is reasonable assurance, not detecting all fraud." },
       why: "ISA 240 requires management to acknowledge its responsibility for internal control designed to prevent and detect fraud, and to disclose known or suspected fraud and its fraud risk assessment.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3c-10", o: "e3c", type: "match", marks: 2, diff: 2,
@@ -517,7 +517,7 @@
       cols: ["Required by an ISA", "Specific, when relevant"],
       answer: [0, 1, 0, 1],
       why: "Recording all transactions (ISA 580) and related parties (ISA 550) are required. Intentions about investments or management's knowledge of a dispute are specific matters added as needed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3c-11", o: "e3c", type: "mc", marks: 2, diff: 3,
@@ -526,7 +526,7 @@
       answer: 3,
       wrong: { 0: "Estimates are uncertain by nature, so exactness cannot be confirmed.", 1: "The estimate is management's; the auditor evaluates it.", 2: "The warranty provision is itself an estimate." },
       why: "ISA 540 asks management to represent whether the methods, significant assumptions and data used in making accounting estimates are appropriate.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3c-12", o: "e3c", type: "mc", marks: 2, diff: 1,
@@ -535,7 +535,7 @@
       answer: 1,
       wrong: { 0: "Going concern representations come from ISA 570, and cover plans, not a bare statement.", 2: "No one can confirm the statements are free from all error.", 3: "Publication is not a matter for representations." },
       why: "ISA 560 requires management to confirm that all events after the date of the financial statements that need adjusting or disclosing have been dealt with.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3c-13", o: "e3c", type: "mr", marks: 2, diff: 3,
@@ -544,7 +544,7 @@
       answer: [0, 1],
       wrong: { 2: "The auditor does not correct the client's figures.", 3: "The bank has no knowledge of the misstatements.", 4: "Uncorrected misstatements are communicated to those charged with governance." },
       why: "ISA 450 requires a representation that management believes the effects of uncorrected misstatements are immaterial, with a summary of them included or attached.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3c-14", o: "e3c", type: "mc", marks: 2, diff: 2,
@@ -553,7 +553,7 @@
       answer: 3,
       wrong: { 0: "Existence is tested by inspection and confirmation, not this representation.", 1: "Representations support but never replace other tests.", 2: "The fee is not a matter for representations." },
       why: "Unrecorded transactions are hard to detect, so management's confirmation that all transactions are recorded supports the auditor's evidence on completeness.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3c-15", o: "e3c", type: "mc", marks: 2, diff: 2,
@@ -562,7 +562,7 @@
       answer: 1,
       wrong: { 0: "Management cannot confirm a complete absence of breaches; it confirms disclosure of those known.", 2: "The auditor does not check every law.", 3: "Legal advice is not a matter for the representation." },
       why: "ISA 250 requires a representation that all known actual or suspected non-compliance with laws and regulations, whose effects should be considered, has been disclosed to the auditor.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -577,7 +577,7 @@
           answer: 1,
           wrong: { 0: "A letter five weeks old does not cover events up to signing.", 2: "The report cannot be dated before the audit is complete.", 3: "The year end is even earlier and covers nothing after it." },
           why: "The letter should be dated as near as practicable to, but not after, the date of the auditor's report, so it must be updated.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e3-01-2", type: "mc", marks: 2, diff: 2,
@@ -586,7 +586,7 @@
           answer: 3,
           wrong: { 0: "A representation that conflicts with other evidence cannot be relied on as it stands.", 1: "Removing it does not resolve the doubt about recoverability.", 2: "There is no basis for adding interest." },
           why: "Part payments since November contradict 'fully recoverable', so the auditor must resolve the conflict with further evidence and reconsider reliance on management.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e3-01-3", type: "mr", marks: 2, diff: 2,
@@ -595,7 +595,7 @@
           answer: [0, 1],
           wrong: { 2: "Management must identify and disclose related parties; ISA 550 asks it to confirm this.", 3: "The auditor must never sign management's representations.", 4: "Related party matters can be material by their nature." },
           why: "When a representation is refused, ISA 580 requires the auditor to discuss it, re-evaluate management's integrity and consider the effect on the report.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e3-01-4", type: "match", marks: 2, diff: 2,
@@ -604,7 +604,7 @@
           cols: ["Yes", "No"],
           answer: [0, 1, 0, 1],
           why: "ISA 580 always requires confirmation of information and access and that all transactions are recorded. Intentions and particular balances are specific representations added when relevant.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e3-01-5", type: "mc", marks: 2, diff: 3,
@@ -613,10 +613,10 @@
           answer: 0,
           wrong: { 1: "The supplier can confirm the holding, not the directors' intention to keep it.", 2: "The certificate shows ownership, not how long the shares will be held.", 3: "A dividend shows income received, not the directors' plans." },
           why: "An intention is known mainly from management, so the auditor looks for records consistent with it, such as board minutes; ownership evidence does not show intention.",
-          rev: []
+          rev: ['fact']
         }
       ],
-      rev: []
+      rev: ['fact']
     }
   ]
 };
