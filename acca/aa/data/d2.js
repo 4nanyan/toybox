@@ -218,7 +218,7 @@
         { h: "When to test controls", t: "When the auditor **expects controls to work** and plans to **rely** on them to cut substantive work (a combined approach), or when **substantive procedures alone** cannot give enough evidence, as in highly automated systems." },
         { h: "When not to", t: "If controls are **weak** or testing them would cost more than the substantive work saved, the auditor uses a **substantive approach**." },
         { h: "Deviations", t: "If tests find **deviations**, the auditor considers why, may **revise** the risk assessment and **increase** substantive work." },
-        { h: "Earlier audits", t: "Evidence on an **unchanged** control from earlier audits may be used, but each such control must be tested **at least once every third audit**. Controls over a **significant risk** must be tested in the **current** period if relied on." }
+        { h: "Earlier audits", t: "An **unchanged** control may rely on earlier audits' evidence, but must be retested **at least once in every third audit**. A control over a **significant risk** must be tested in the **current** period if relied on." }
       ],
       visual: {
         kind: "compare", title: "Two kinds of test",
@@ -274,7 +274,7 @@
       answer: 1,
       wrong: { 0: "That is the purpose of a test of control.", 2: "Documenting systems is part of understanding the entity.", 3: "Acceptance is decided before the audit begins." },
       why: "Substantive procedures, tests of details and substantive analytical procedures, are designed to detect material misstatements in the assertions.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-02", o: "d2a", type: "mc", marks: 2, diff: 2,
@@ -283,7 +283,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: effective controls reduce, but never remove, substantive work.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: it is an ISA requirement." },
       why: "Controls have inherent limitations, so the auditor must always perform some substantive procedures on each material area, whatever the risk assessment.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-03", o: "d2a", type: "mc", marks: 2, diff: 2,
@@ -297,7 +297,7 @@
       answer: 2,
       wrong: { 0: "Ledger to invoices tests existence, not completeness.", 1: "Casting the ledger tests arithmetic, not omissions.", 3: "Looking only at the ledger cannot reveal what is missing from it." },
       why: "Liabilities left out of the ledger are found by starting outside it: invoices received and payments made after the year end that relate to the year.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-04", o: "d2a", type: "match", marks: 2, diff: 1,
@@ -311,7 +311,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 0, 1],
       why: "After-date cash and margin analysis test the figures. Evidence of authorisation and watching a control in action test whether controls work.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-05", o: "d2a", type: "mc", marks: 2, diff: 3,
@@ -320,7 +320,7 @@
       answer: 0,
       wrong: { 1: "Tests of controls are not substantive procedures.", 2: "Analytics alone are not enough for a significant risk addressed only substantively.", 3: "A walk-through confirms understanding of a system; it is not a substantive test." },
       why: "Where the response to a significant risk is substantive procedures only, those procedures must include tests of details.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-06", o: "d2a", type: "mr", marks: 2, diff: 2,
@@ -335,7 +335,7 @@
       answer: [0, 2],
       wrong: { 1: "Despatch notes to invoices tests completeness of sales.", 3: "Credit balances on the sales ledger are a classification matter, not evidence of existence.", 4: "A ratio comparison gives indirect support, not direct evidence of existence." },
       why: "A customer confirming its balance, or later paying it, shows the debt was real at the year end.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-07", o: "d2a", type: "mc", marks: 2, diff: 2,
@@ -349,7 +349,7 @@
       answer: 2,
       wrong: { 0: "Interim work does not cover changes in the final two months.", 1: "Full repetition is not required; roll-forward procedures are.", 3: "Representations alone are not sufficient." },
       why: "When substantive work is done at an interim date, the auditor performs roll-forward procedures to cover the remaining period up to the year end.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-08", o: "d2a", type: "mc", marks: 2, diff: 1,
@@ -358,7 +358,7 @@
       answer: 0,
       wrong: { 1: "Purchases is a transaction cycle, not the closing process.", 2: "Payroll is a transaction cycle.", 3: "Planning is a stage of the audit, not a client process." },
       why: "Substantive procedures always include agreeing the statements to the records and examining material journal entries made in preparing them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-09", o: "d2a", type: "mc", marks: 2, diff: 2,
@@ -372,7 +372,7 @@
       answer: 1,
       wrong: { 0: "Seeing a vehicle shows existence, not ownership.", 2: "Depreciation tests valuation.", 3: "Yard to register tests completeness." },
       why: "Registration documents in the company's name show that Kittering owns or controls the vehicles.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-10", o: "d2a", type: "match", marks: 2, diff: 2,
@@ -385,7 +385,7 @@
       cols: ["Valuation", "Completeness", "Cut-off"],
       answer: [0, 1, 2],
       why: "Lower of cost and NRV is valuation; floor to listing is completeness; goods received around the year end test cut-off.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-11", o: "d2a", type: "mc", marks: 2, diff: 3,
@@ -399,7 +399,7 @@
       answer: 3,
       wrong: { 0: "Higher risk requires more evidence, not less.", 1: "Higher risk usually calls for testing nearer to the year end.", 2: "Enquiry alone is never sufficient." },
       why: "The higher the assessed risk, the more persuasive the evidence needed: larger samples, tests closer to the year end and more reliable sources.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-12", o: "d2a", type: "mr", marks: 2, diff: 2,
@@ -414,7 +414,7 @@
       answer: [0, 2],
       wrong: { 1: "Too vague: it does not say what is done or why.", 3: "Enquiry alone is not sufficient evidence.", 4: "Too vague to be performed or assessed." },
       why: "Good procedures state the action, the source and the purpose. A bank letter and reperformance of the reconciliation give strong evidence on the year-end balance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-13", o: "d2a", type: "mc", marks: 2, diff: 2,
@@ -428,7 +428,7 @@
       answer: 2,
       wrong: { 0: "After-date cash is a substantive test of existence and valuation.", 1: "Reviewing aged balances tests valuation.", 3: "Circularisation tests existence." },
       why: "Inspecting evidence of credit checks tests whether a control operated, so it is a test of control, not a substantive procedure.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-14", o: "d2a", type: "mc", marks: 2, diff: 3,
@@ -437,7 +437,7 @@
       answer: 0,
       wrong: { 1: "Pressure to meet a profit target points to overstatement, not omission.", 2: "Misclassification within revenue would not raise profit.", 3: "Presentation does not change the profit figure." },
       why: "A profit target creates an incentive to overstate revenue, for example with fictitious sales, so testing focuses on whether recorded sales occurred.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-15", o: "d2a", type: "mc", marks: 2, diff: 1,
@@ -451,7 +451,7 @@
       answer: 2,
       wrong: { 0: "The type of test is its nature.", 1: "When it is done is its timing.", 3: "Who performs it is a staffing matter." },
       why: "Procedures are planned by nature (type), timing (when) and extent (how much, such as the number of items tested).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // d2b: substantive analytical procedures
     {
@@ -463,7 +463,7 @@
         "540,000 ÷ 3,942,000 × 365 = 50.0 days."
       ],
       why: "Receivables days compare the year-end balance with credit sales. A rise against last year may signal recoverability problems or overstatement.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2b-02", o: "d2b", type: "mc", marks: 2, diff: 2,
@@ -472,7 +472,7 @@
       answer: 1,
       wrong: { 0: "This leaves out the 4% pay rise.", 2: "This deducts the pay rise instead of adding it.", 3: "This applies the rise twice: 40 × 30,000 × 1.08." },
       why: "Expected payroll = 40 × $30,000 × 1.04 = $1,248,000. The auditor compares this with the recorded cost and investigates a difference above the threshold.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2b-03", o: "d2b", type: "mc", marks: 2, diff: 1,
@@ -486,7 +486,7 @@
       answer: 2,
       wrong: { 0: "A one-off event has no stable relationship to predict.", 1: "A legal claim depends on uncertain judgement, not a predictable relationship.", 3: "Discretionary bonuses are not predictable from other data." },
       why: "Interest on a fixed loan follows a precise relationship (loan × rate × time), so a reliable expectation can be built.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2b-04", o: "d2b", type: "mr", marks: 2, diff: 2,
@@ -501,7 +501,7 @@
       answer: [0, 2],
       wrong: { 1: "Explanations must be corroborated with evidence.", 3: "Testing every item defeats the purpose of an analytical procedure.", 4: "Expectations should use reliable, preferably audited or independent data." },
       why: "The auditor checks the data is reliable, builds an expectation, sets an acceptable difference, and investigates and corroborates larger differences.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2b-05", o: "d2b", type: "mc", marks: 2, diff: 2,
@@ -510,7 +510,7 @@
       answer: 3,
       wrong: { 0: "This divides gross profit by cost of sales: 1.5m ÷ 4.5m.", 1: "This is cost of sales as a share of revenue.", 2: "This is last year's margin, not this year's." },
       why: "Gross margin = (6,000,000 − 4,500,000) ÷ 6,000,000 = 25%. A fall from 30% may point to overstated cost of sales, understated revenue or errors in inventory.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2b-06", o: "d2b", type: "mc", marks: 2, diff: 3,
@@ -524,7 +524,7 @@
       answer: 0,
       wrong: { 1: "Fictitious sales would not explain more inventory held with flat sales.", 2: "Inventory days do not measure payables.", 3: "Inventory days do not directly indicate cash errors." },
       why: "Holding much more inventory for the same sales suggests slow-moving or obsolete stock that may need writing down to net realisable value, or an overstated count.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2b-07", o: "d2b", type: "mc", marks: 2, diff: 2,
@@ -533,7 +533,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: only differences above the acceptable amount need investigating.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct: explanations need evidence." },
       why: "The auditor sets an acceptable difference; only larger gaps are investigated. Explanations of those must be backed by evidence, not simply accepted.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2b-08", o: "d2b", type: "num", marks: 2, diff: 2,
@@ -544,7 +544,7 @@
         "Expected interest = 2,400,000 × 5% × 9 ÷ 12 = 90,000."
       ],
       why: "A proof in total for interest multiplies the loan by the rate and the time outstanding. The recorded charge is compared with $90,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2b-09", o: "d2b", type: "match", marks: 2, diff: 2,
@@ -558,7 +558,7 @@
       cols: ["Yes", "No"],
       answer: [0, 0, 1, 0],
       why: "Tested records and signed agreements give reliable data. An informal guess from a director is unreliable and may be biased.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2b-10", o: "d2b", type: "mc", marks: 2, diff: 1,
@@ -572,7 +572,7 @@
       answer: 2,
       wrong: { 0: "Substantive analytics are optional; planning and final analytics are required.", 1: "They are also required at planning for risk assessment.", 3: "Their use does not depend on controls." },
       why: "Analytical procedures are required as risk assessment procedures at planning and near the end of the audit to form an overall conclusion; as substantive tests they are a choice.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2b-11", o: "d2b", type: "mc", marks: 2, diff: 3,
@@ -586,7 +586,7 @@
       answer: 1,
       wrong: { 0: "Fewer days outstanding suggests a lower, not higher, balance.", 2: "Payables days measure purchases, not sales.", 3: "Payables days do not directly measure inventory." },
       why: "With unchanged terms and falling cash, paying faster is unlikely, so the low balance points to unrecorded liabilities: a completeness risk.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2b-12", o: "d2b", type: "mc", marks: 2, diff: 2,
@@ -595,7 +595,7 @@
       answer: 2,
       wrong: { 0: "Recorded income is lower than the $288,000 expected, not higher.", 1: "This uses 11 months instead of 12: 20 × 1,200 × 11 = 264,000.", 3: "This takes the recorded figure as the expectation." },
       why: "Expected income = 20 × $1,200 × 12 = $288,000. Recorded income of $252,000 is $36,000 lower, which may mean unrecorded rent or flats not let, so it must be investigated.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2b-13", o: "d2b", type: "mc", marks: 2, diff: 2,
@@ -609,7 +609,7 @@
       answer: 1,
       wrong: { 0: "Data prepared by those responsible for the figure is less independent.", 2: "Untested data is less reliable.", 3: "Weak controls reduce reliability." },
       why: "Data from independent external sources, or from internal sources with good controls that have been tested, gives a more reliable expectation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2b-14", o: "d2b", type: "mr", marks: 2, diff: 3,
@@ -624,7 +624,7 @@
       answer: [0, 2],
       wrong: { 1: "$20,000 exceeds the $10,000 threshold.", 3: "An unchanged rate does not prove the recorded figure is right.", 4: "20% of $800,000 is $160,000." },
       why: "Expected depreciation = $800,000 × 20% = $160,000. The $20,000 gap is above the threshold, so it needs investigation, for example fully depreciated or disposed assets.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2b-15", o: "d2b", type: "mc", marks: 2, diff: 3,
@@ -638,7 +638,7 @@
       answer: 2,
       wrong: { 0: "A stable relationship increases assurance.", 1: "Reliable data increases assurance.", 3: "A threshold below materiality is appropriate." },
       why: "If the expectation is too rough, a material misstatement could hide within the gap, so the procedure would not give the evidence needed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // d2c: accounting estimates
     {
@@ -654,7 +654,7 @@
       answer: [0, 2],
       wrong: { 1: "A bank balance can be confirmed exactly.", 3: "Share capital is a fact recorded in documents.", 4: "The price paid is known from the invoice." },
       why: "Allowances and provisions depend on judgements about uncertain future outcomes, so they are measured with estimation uncertainty.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2c-02", o: "d2c", type: "mc", marks: 2, diff: 1,
@@ -668,7 +668,7 @@
       answer: 1,
       wrong: { 0: "Estimates are often material.", 2: "Management, not the auditor, prepares estimates.", 3: "Estimates appear throughout the financial statements." },
       why: "Estimates rely on management's judgement about the future, so there is no exact figure to verify and room for error and bias.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2c-03", o: "d2c", type: "mc", marks: 2, diff: 2,
@@ -677,7 +677,7 @@
       answer: 0,
       wrong: { 1: "This uses the midpoint of the range ($165,000).", 2: "This uses the top of the range.", 3: "Management's figure is outside the range, so there is a misstatement." },
       why: "When management's figure is outside the auditor's range, the misstatement is at least the gap to the nearest end of the range: $150,000 − $120,000 = $30,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2c-04", o: "d2c", type: "match", marks: 2, diff: 2,
@@ -691,7 +691,7 @@
       cols: ["Yes", "No"],
       answer: [0, 0, 1, 0],
       why: "The ISA responses are later events, testing management's method, assumptions and data, and developing an auditor's estimate. Experience is no substitute for evidence.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2c-05", o: "d2c", type: "mc", marks: 2, diff: 2,
@@ -705,7 +705,7 @@
       answer: 2,
       wrong: { 0: "The review informs risk assessment; it does not reopen last year's statements.", 1: "A reasonable estimate can differ from the outcome; the aim is not to criticise.", 3: "The fee is not set this way." },
       why: "Comparing last year's estimates with what happened helps the auditor judge how reliable management's estimating is and whether there are signs of bias.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2c-06", o: "d2c", type: "mc", marks: 2, diff: 2,
@@ -719,7 +719,7 @@
       answer: 0,
       wrong: { 1: "Budgets are forecasts, not evidence of recovery.", 2: "New sales say nothing about year-end debts.", 3: "Expansion plans are not relevant to recoverability." },
       why: "Cash received after the year end from year-end debtors shows which balances were recoverable, giving direct evidence on the allowance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2c-07", o: "d2c", type: "mc", marks: 2, diff: 1,
@@ -728,7 +728,7 @@
       answer: 1,
       wrong: { 0: "Sampling risk arises from testing a sample, not the whole population.", 2: "Detection risk is the risk the auditor's procedures miss a misstatement.", 3: "Control risk is the risk controls fail to prevent or detect misstatement." },
       why: "Estimation uncertainty is the susceptibility of an estimate to an inherent lack of precision in its measurement.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2c-08", o: "d2c", type: "mr", marks: 2, diff: 3,
@@ -743,7 +743,7 @@
       answer: [0, 2],
       wrong: { 1: "Knowledge of the business does not remove the need for evidence.", 3: "Incentives are relevant to the risk of bias.", 4: "Representations cannot replace other evidence." },
       why: "Both changes raise profit and the directors have an incentive, so bias is a risk. The auditor tests the assumptions against evidence such as later sales and asset histories.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2c-09", o: "d2c", type: "mc", marks: 2, diff: 2,
@@ -752,7 +752,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: representations support but cannot replace other evidence.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: experts help where special skills are needed." },
       why: "Where an estimate needs expertise outside accounting, the auditor may use an expert. Written representations are supporting evidence only.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2c-10", o: "d2c", type: "mc", marks: 2, diff: 2,
@@ -766,7 +766,7 @@
       answer: 3,
       wrong: { 0: "Customers confirm debts owed, not warranty claims to come.", 1: "Casting the sales ledger tests receivables arithmetic.", 2: "An inventory count does not test the warranty assumptions." },
       why: "Testing management's method means checking its assumptions and data, such as whether the expected claim rate matches the company's actual history.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2c-11", o: "d2c", type: "match", marks: 2, diff: 2,
@@ -779,7 +779,7 @@
       cols: ["Complexity", "Estimation uncertainty", "Subjectivity"],
       answer: [0, 1, 2],
       why: "Complex models are complexity; dependence on an uncertain future outcome is estimation uncertainty; choosing among reasonable assumptions is subjectivity.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2c-12", o: "d2c", type: "mc", marks: 2, diff: 3,
@@ -793,7 +793,7 @@
       answer: 3,
       wrong: { 0: "$50,000 is the gap to an end of the range, but the figure is inside it.", 1: "$100,000 is the width of the range, not a misstatement.", 2: "There is no need to move to the top of a reasonable range." },
       why: "A figure within the auditor's reasonable range is not misstated, though the auditor still considers disclosure of the uncertainty and signs of bias.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2c-13", o: "d2c", type: "mc", marks: 2, diff: 2,
@@ -807,7 +807,7 @@
       answer: 3,
       wrong: { 0: "Changes that always help targets suggest bias.", 1: "Consistently optimistic assumptions suggest bias.", 2: "Unexplained changes in method may indicate bias." },
       why: "Applying the same method to updated data is what a neutral process looks like; the other features are common signs of bias.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2c-14", o: "d2c", type: "mc", marks: 2, diff: 1,
@@ -821,7 +821,7 @@
       answer: 0,
       wrong: { 1: "Size alone does not create a need for an expert.", 2: "Refusal is a separate issue, not a need for expertise.", 3: "Straightforward depreciation needs no specialist." },
       why: "An auditor's expert helps where evidence needs expertise in a field other than accounting or auditing, such as property, actuarial or engineering matters.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2c-15", o: "d2c", type: "mc", marks: 2, diff: 3,
@@ -830,7 +830,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: a reasonable estimate can differ from the outcome.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct: the auditor evaluates the disclosures." },
       why: "Estimates are judgements under uncertainty, so outcomes can differ without anyone failing. The auditor evaluates whether the uncertainty is properly disclosed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // d2d: small businesses
     {
@@ -845,7 +845,7 @@
       answer: 0,
       wrong: { 1: "There is no such ban.", 2: "Auditors do not design client controls.", 3: "Small businesses usually have fewer transactions." },
       why: "With few staff, one person often handles every stage of a transaction, so segregation of duties is not possible.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2d-02", o: "d2d", type: "mc", marks: 2, diff: 2,
@@ -854,7 +854,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: the owner can bypass controls.", 1: "Statement 1 is also correct: close oversight detects errors.", 3: "Both statements are correct." },
       why: "An involved owner sees most transactions, which can detect errors, but the same power lets the owner bypass or overrule controls.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2d-03", o: "d2d", type: "mc", marks: 2, diff: 2,
@@ -868,7 +868,7 @@
       answer: 1,
       wrong: { 0: "Weak controls make reliance on them inefficient.", 2: "An audit still needs sufficient appropriate evidence.", 3: "The owner's word must be corroborated." },
       why: "With few controls to rely on, testing them is rarely efficient, so the auditor tests the transactions and balances directly.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2d-04", o: "d2d", type: "mr", marks: 2, diff: 2,
@@ -883,7 +883,7 @@
       answer: [0, 2],
       wrong: { 1: "Small businesses rarely document controls in detail.", 3: "Small businesses rarely have internal audit.", 4: "Small businesses rarely have audit committees." },
       why: "Third-party documents such as bank statements and supplier invoices usually exist even where internal records are informal.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2d-05", o: "d2d", type: "mc", marks: 2, diff: 2,
@@ -892,7 +892,7 @@
       answer: 3,
       wrong: { 0: "The risk with cash is income not recorded, not fictitious income.", 1: "Cash sales are unlikely to be misclassified.", 2: "Period errors are possible but less of a risk than omission." },
       why: "Cash can be taken without being recorded, so the key risk is that not all sales are recorded: completeness.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2d-06", o: "d2d", type: "match", marks: 2, diff: 2,
@@ -906,7 +906,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Third-party evidence and a substantive approach suit small businesses. Representations cannot replace evidence that should exist, and the owner can commit fraud.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2d-07", o: "d2d", type: "mc", marks: 2, diff: 3,
@@ -920,7 +920,7 @@
       answer: 2,
       wrong: { 0: "Lack of evidence over a material area must be considered for the opinion.", 1: "A management letter does not deal with the opinion.", 3: "An unsupported estimate is not sufficient evidence." },
       why: "If sufficient appropriate evidence cannot be obtained, the auditor considers the effect on the opinion: a qualified opinion or a disclaimer, depending on pervasiveness.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2d-08", o: "d2d", type: "mc", marks: 2, diff: 1,
@@ -929,21 +929,21 @@
       answer: 1,
       wrong: { 0: "Segregation of duties is a control, not a way around controls.", 2: "Internal audit monitors controls.", 3: "A walk-through traces a transaction to understand a system." },
       why: "Management override is the risk that those in charge bypass controls, which is high where one owner controls everything.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2d-09", o: "d2d", type: "mc", marks: 2, diff: 2,
-      stem: "Which procedure best tests the completeness of cash sales at Elmbrae Grocers Co, a small shop?",
+      stem: "Elmbrae Grocers Co is a small shop with no till: the owner writes each day's cash takings in a book. Which of the following gives the best evidence on the completeness of its cash sales?",
       options: [
         "Ask the owner if all sales were recorded",
-        "Vouch recorded sales to till rolls",
+        "Vouch the takings book totals to the cash book",
         "Obtain a written representation that sales are complete",
         "Compare gross margin with prior years and similar shops"
       ],
       answer: 3,
-      wrong: { 0: "Enquiry alone is not sufficient.", 1: "Vouching recorded sales tests occurrence, not completeness.", 2: "A representation alone cannot prove completeness." },
-      why: "If cash sales are left out, margin falls below what purchases and mark-up imply. Comparing margins with history and similar businesses can reveal missing income.",
-      rev: []
+      wrong: { 0: "Enquiry alone is not sufficient.", 1: "Both records come from the owner's own figures, so a sale left out of one is left out of both.", 2: "A representation alone cannot prove completeness." },
+      why: "With no till, there is no source record of each sale. Purchases are supported by supplier invoices, so a margin below what purchases and the usual mark-up imply, or below similar shops, points to unrecorded takings.",
+      rev: ['fact']
     },
     {
       id: "d2d-10", o: "d2d", type: "mr", marks: 2, diff: 2,
@@ -958,7 +958,7 @@
       answer: [0, 2],
       wrong: { 1: "Small businesses rarely have internal audit.", 3: "They usually have few levels of management.", 4: "They usually have simple structures." },
       why: "Small businesses usually have owners who manage and few staff, which limits segregation and raises the risk of override.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2d-11", o: "d2d", type: "mc", marks: 2, diff: 3,
@@ -972,7 +972,7 @@
       answer: 2,
       wrong: { 0: "The owner's word must be corroborated, especially as personal spending may be mixed in.", 1: "A representation alone is not sufficient.", 3: "The auditor should not conclude without evidence either way." },
       why: "Inspecting the invoice and seeing the work corroborates that the cost is a business repair, not the owner's personal spending.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2d-12", o: "d2d", type: "mc", marks: 2, diff: 2,
@@ -986,7 +986,7 @@
       answer: 1,
       wrong: { 0: "They are allowed and often useful.", 2: "Small businesses usually have less data.", 3: "No internal audit function is needed." },
       why: "Analytical procedures depend on reliable data. Informal or incomplete records weaken the expectation, though margins can still help on completeness.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2d-13", o: "d2d", type: "mc", marks: 2, diff: 2,
@@ -995,7 +995,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: third-party evidence is especially valuable in small businesses.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: owner review is often the key control." },
       why: "Where formal controls are few, the owner's review of transactions is often the main control. Third-party documents are among the best evidence available.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2d-14", o: "d2d", type: "match", marks: 2, diff: 3,
@@ -1009,7 +1009,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 0, 1],
       why: "Personal bills paid by the business and one person handling cash raise the risk of misstatement. Filed invoices and bank statements are evidence, not risks.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2d-15", o: "d2d", type: "mc", marks: 2, diff: 1,
@@ -1023,7 +1023,7 @@
       answer: 3,
       wrong: { 0: "Few staff is a typical reason.", 1: "Limited resources is a typical reason.", 2: "Informal procedures are typical." },
       why: "Small businesses are not usually required to have audit committees; few staff, limited resources and informality are what weaken their controls.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // d2e: tests of control vs substantive procedures
     {
@@ -1038,7 +1038,7 @@
       cols: ["Test of control", "Substantive procedure"],
       answer: [0, 1, 0, 1],
       why: "Checking for approval and watching a control operate test controls. Agreeing amounts and confirming balances test the figures themselves.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2e-02", o: "d2e", type: "mc", marks: 2, diff: 1,
@@ -1052,7 +1052,7 @@
       answer: 1,
       wrong: { 0: "Valuation of a balance is tested substantively.", 2: "Completeness of figures is tested substantively.", 3: "Acceptance is a decision before the audit." },
       why: "A test of control looks at operating effectiveness: did the control work as designed throughout the period?",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2e-03", o: "d2e", type: "mr", marks: 2, diff: 2,
@@ -1067,7 +1067,7 @@
       answer: [0, 2],
       wrong: { 1: "Weak controls cannot be relied on, so testing them is pointless.", 3: "If it is not efficient, the auditor uses a substantive approach.", 4: "Absent controls cannot be tested." },
       why: "Controls are tested when the auditor plans to rely on them, or when substantive procedures alone cannot give enough evidence, as in highly automated systems.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2e-04", o: "d2e", type: "mc", marks: 2, diff: 2,
@@ -1081,16 +1081,16 @@
       answer: 0,
       wrong: { 1: "Finding deviations increases, not decreases, risk.", 2: "Deviations must be evaluated, not ignored.", 3: "A control that failed cannot be relied on." },
       why: "Deviations mean the control cannot be relied on, so the auditor revises the risk assessment and obtains more substantive evidence.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2e-05", o: "d2e", type: "mc", marks: 2, diff: 2,
-      stem: "Consider these statements.\n1. If controls are relied on, the auditor still needs substantive procedures on material areas.\n2. A control tested in an earlier audit and unchanged must still be tested at least once every three audits.\nWhich of the statements is/are correct?",
+      stem: "Consider these statements.\n1. If controls are relied on, the auditor still needs substantive procedures on material areas.\n2. If the auditor uses evidence from an earlier audit for an unchanged control that does not address a significant risk, the control must still be tested at least once in every third audit.\nWhich of the statements is/are correct?",
       options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
       answer: 2,
-      wrong: { 0: "Statement 2 is also correct: the ISAs set a three-audit limit.", 1: "Statement 1 is also correct: substantive work is always required on material areas.", 3: "Both statements are correct." },
+      wrong: { 0: "Statement 2 is also correct: ISA 330 requires such a control to be tested at least once in every third audit.", 1: "Statement 1 is also correct: substantive work is always required on material areas.", 3: "Both statements are correct." },
       why: "Substantive procedures are always required on material items. Evidence on unchanged controls can be carried forward, but each relied-on control must be tested at least every third audit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2e-06", o: "d2e", type: "mc", marks: 2, diff: 3,
@@ -1104,7 +1104,7 @@
       answer: 1,
       wrong: { 0: "Controls over significant risks cannot rely on earlier audit evidence.", 2: "Waiting a year breaks the rule for significant risks.", 3: "Enquiry alone is not sufficient evidence of operating effectiveness." },
       why: "Where the auditor relies on controls over a significant risk, it must test them in the current period, whatever earlier audits found.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2e-07", o: "d2e", type: "mc", marks: 2, diff: 1,
@@ -1113,7 +1113,7 @@
       answer: 1,
       wrong: { 0: "A substantive approach does not rely on controls.", 2: "There is no approach that uses controls tests alone.", 3: "Analytics are one kind of substantive procedure, not an approach." },
       why: "A combined approach tests controls to reduce, but not remove, the substantive work needed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2e-08", o: "d2e", type: "mc", marks: 2, diff: 2,
@@ -1127,7 +1127,7 @@
       answer: 2,
       wrong: { 0: "Watching pay slips handed out tests a control.", 1: "Evidence of approval tests a control.", 3: "Password checks test an IT control." },
       why: "Recalculating pay tests whether the payroll figures are accurate, so it is a substantive test of details.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2e-09", o: "d2e", type: "mc", marks: 2, diff: 3,
@@ -1141,7 +1141,7 @@
       answer: 1,
       wrong: { 0: "Cost varies; it is not always cheaper.", 2: "Substantive procedures are always required for material areas.", 3: "Automated systems can still contain errors." },
       why: "Where transactions are processed and recorded only electronically, evidence of their accuracy may depend on the controls over the system working.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2e-10", o: "d2e", type: "match", marks: 2, diff: 2,
@@ -1154,7 +1154,7 @@
       cols: ["Test of control", "Test of details", "Analytical procedure"],
       answer: [0, 1, 2],
       why: "Testing that the credit-limit block works is a test of control; tracing documents is a test of details; comparing sales trends is a substantive analytical procedure.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2e-11", o: "d2e", type: "mc", marks: 2, diff: 2,
@@ -1168,7 +1168,7 @@
       answer: 2,
       wrong: { 0: "This is when testing controls is worthwhile.", 1: "Relied-on controls over a significant risk must be tested.", 3: "This is when controls must be tested." },
       why: "If controls are weak or testing them costs more than it saves, the auditor uses a substantive approach.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2e-12", o: "d2e", type: "mr", marks: 2, diff: 2,
@@ -1183,7 +1183,7 @@
       answer: [0, 2],
       wrong: { 1: "Agreeing a balance tests the figure.", 3: "Recalculating depreciation tests the figure.", 4: "Counting items tests existence of inventory." },
       why: "Reperforming a control and inspecting evidence that a review took place test whether controls worked, not the figures.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2e-13", o: "d2e", type: "mc", marks: 2, diff: 3,
@@ -1197,7 +1197,7 @@
       answer: 3,
       wrong: { 0: "Checking the price itself tests the figure.", 1: "Checking for the stamp tests the control.", 2: "Using the same items for both tests (a dual-purpose test) is efficient and valid." },
       why: "Evidence that the check was done tests the control; verifying the price tests the amount. The same sample can serve both purposes.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2e-14", o: "d2e", type: "mc", marks: 2, diff: 2,
@@ -1206,7 +1206,7 @@
       answer: 1,
       wrong: { 0: "A misstatement is an error in a figure, found by substantive tests.", 2: "An anomaly is a misstatement shown not to represent the population.", 3: "A limitation relates to scope or evidence." },
       why: "In tests of controls, a failure of the control to operate is a deviation; in substantive tests, an error in the amount is a misstatement.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2e-15", o: "d2e", type: "mc", marks: 2, diff: 2,
@@ -1220,7 +1220,7 @@
       answer: 2,
       wrong: { 0: "This is correct: reliance on controls reduces substantive work.", 1: "This is correct: tests cover operation through the period.", 3: "This is correct: reliance is the reason to test." },
       why: "Tests of controls give indirect evidence by showing controls worked; direct evidence on a balance comes from substantive procedures.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -1241,12 +1241,12 @@
       items: [
         {
           id: "mtq-d2-01-1", type: "mc", marks: 2, diff: 1,
-          stem: "What is Mardale's gross margin for 20X6?",
+          stem: "What is Mardrake Pine Co's gross margin for 20X6?",
           options: ["30%", "35%", "54%", "65%"],
           answer: 1,
           wrong: { 0: "This is last year's margin: (7,500 − 5,250) ÷ 7,500.", 2: "This divides gross profit by cost of sales: 2,800 ÷ 5,200.", 3: "This is cost of sales as a share of revenue." },
           why: "Gross margin = (8,000 − 5,200) ÷ 8,000 = 35%, up from 30%, a rise the auditor should investigate given the bonus incentive.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d2-01-2", type: "mc", marks: 2, diff: 2,
@@ -1260,7 +1260,7 @@
           answer: 1,
           wrong: { 0: "This leaves out the 4% rise.", 2: "This takes the recorded figure as the expectation.", 3: "This applies the 4% rise twice." },
           why: "Expected wages = 60 × $25,000 × 1.04 = $1,560,000. Recorded wages of $1,620,000 are $60,000 higher, so the gap needs explaining and corroborating.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d2-01-3", type: "mr", marks: 2, diff: 2,
@@ -1275,7 +1275,7 @@
           answer: [0, 2],
           wrong: { 1: "Inspecting approval is a test of control, not substantive.", 3: "A rise in risk calls for more, not less, testing.", 4: "Observing a process tests a control." },
           why: "Longer collection suggests recoverability problems or overstated receivables. After-date cash and a review of old balances test existence and valuation directly.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d2-01-4", type: "mc", marks: 2, diff: 3,
@@ -1289,13 +1289,13 @@
           answer: 2,
           wrong: { 0: "The directors' view needs evidence, especially given the bonus.", 1: "Representations cannot replace other evidence.", 3: "A large fall in an estimate that raises profit is a risk, not a reason to ignore it." },
           why: "The cut raises profit when directors have a bonus incentive, a sign of possible bias. The auditor tests the assumption against actual claims experience.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d2-01-5", type: "match", marks: 2, diff: 2,
           stem: "Are the following statements about Tobias's plan to rely on purchase controls true or false?",
           rows: [
-            "He may use last year's test results for unchanged controls, within the three-audit limit",
+            "As the controls are unchanged and do not address a significant risk, he may use last year's results if each is tested at least once in every third audit",
             "Relying on the controls removes the need for substantive work on purchases",
             "If tests find deviations, he should increase substantive testing",
             "Inspecting invoices for evidence of approval is a test of control"
@@ -1303,10 +1303,10 @@
           cols: ["True", "False"],
           answer: [0, 1, 0, 0],
           why: "Unchanged controls may be carried forward but tested at least every third audit; deviations call for more substantive work; approval evidence tests a control. Material areas always need substantive procedures.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };

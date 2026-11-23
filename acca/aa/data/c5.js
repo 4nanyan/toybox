@@ -167,7 +167,7 @@
       answer: 1,
       wrong: { 0: "A lower external fee may be one benefit, but it is not the deciding question.", 2: "Internal audit is generally not a legal requirement for companies.", 3: "The finance director's wishes are irrelevant; internal audit should not report to the finance director." },
       why: "Internal audit is usually voluntary, so the decision is a cost-benefit judgement: the cost of staff and work against the assurance, savings and losses prevented.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5a-02", o: "c5a", type: "mr", marks: 2, diff: 1,
@@ -182,7 +182,7 @@
       answer: [0, 2],
       wrong: { 1: "Close owner oversight is a strong control that lowers the need.", 3: "A single site is easy for directors to supervise.", 4: "Few, simple transactions carry less risk of undetected error." },
       why: "Rapid growth across many sites makes direct supervision hard, and a fraud shows controls have failed. Both point to a need for independent monitoring of controls.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5a-03", o: "c5a", type: "mc", marks: 2, diff: 2,
@@ -196,7 +196,7 @@
       answer: 2,
       wrong: { 0: "External auditors face self-review threats if they do internal audit for a listed client.", 1: "No such report is expected; the board explains its decision in the annual report.", 3: "Codes do not set a deadline; they ask for a yearly review of the need." },
       why: "Governance codes expect the audit committee to review annually whether an internal audit function is needed and to explain in the annual report why there is none.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5a-04", o: "c5a", type: "match", marks: 2, diff: 1,
@@ -210,7 +210,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 0, 0],
       why: "New complex systems, unexplained losses and regulation all raise the risk or the expectation of strong monitoring. Close owner oversight already provides much of the assurance internal audit would give.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5a-05", o: "c5a", type: "mc", marks: 2, diff: 2,
@@ -224,7 +224,7 @@
       answer: 3,
       wrong: { 0: "Internal audit is not needed in every business; it depends on cost and benefit.", 1: "Internal audit never replaces a statutory external audit.", 2: "Internal audit covers far more than fraud." },
       why: "In a tiny, simple business the owner's direct review already gives strong control. The cost of a dedicated function would very likely outweigh what it adds.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5a-06", o: "c5a", type: "mc", marks: 2, diff: 2,
@@ -233,7 +233,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: more employees make direct oversight harder, so internal audit becomes more useful.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: losses from errors show controls need monitoring." },
       why: "Losses from errors show weak control, which internal audit can help find and fix. More staff means more people the directors cannot watch, so the need grows, not shrinks.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5a-07", o: "c5a", type: "mc", marks: 2, diff: 1,
@@ -242,7 +242,7 @@
       answer: 1,
       wrong: { 0: "Profitability does not by itself create a need for monitoring.", 2: "Being unregulated would, if anything, reduce outside pressure for internal audit.", 3: "Owner-management usually lowers the need, as owners watch the business closely." },
       why: "When operations are spread over many units, head office cannot see how controls work locally, so independent monitoring through internal audit is valuable.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5a-08", o: "c5a", type: "mr", marks: 2, diff: 2,
@@ -257,7 +257,7 @@
       answer: [0, 1],
       wrong: { 2: "Combining these duties is a lack of segregation, a weakness, not assurance.", 3: "Acquisitions raise risk and the need for internal audit.", 4: "Self-checking gives no independent assurance." },
       why: "Owners who watch the business closely, plus the external auditor's report on deficiencies found, can give a small company enough comfort without the cost of a function.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5a-09", o: "c5a", type: "mc", marks: 2, diff: 2,
@@ -271,7 +271,7 @@
       answer: 2,
       wrong: { 0: "Complex systems raise the risk of undetected error, which is relevant.", 1: "Cost is central to the cost-benefit decision.", 3: "Change brings new risks and makes monitoring more valuable." },
       why: "The decision turns on risk, complexity, change and cost. How many shareholders voted at a meeting says nothing about the control environment.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5a-10", o: "c5a", type: "match", marks: 2, diff: 2,
@@ -285,7 +285,7 @@
       cols: ["Towards", "Against"],
       answer: [0, 1, 0, 1],
       why: "Management override and lenders' demands raise the need. A tiny, simple sales flow and a cost far above the benefit point against setting one up.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5a-11", o: "c5a", type: "mc", marks: 2, diff: 3,
@@ -299,7 +299,7 @@
       answer: 3,
       wrong: { 0: "External auditors report to the shareholders.", 1: "External audit covers material misstatement from fraud and error.", 2: "External auditors test controls only where they plan to rely on them." },
       why: "External audit gives shareholders an opinion on the financial statements. It does not monitor controls or operations for management through the year, which is what internal audit does.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5a-12", o: "c5a", type: "mc", marks: 2, diff: 1,
@@ -313,7 +313,7 @@
       answer: 3,
       wrong: { 0: "A two-person firm can be supervised directly by its partners.", 1: "A single shop with family oversight rarely needs it.", 2: "A sole trader runs everything personally." },
       why: "Banks are large, complex, regulated and hold others' money, so regulators and stakeholders expect strong independent monitoring of risk and control.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5a-13", o: "c5a", type: "mr", marks: 2, diff: 2,
@@ -328,7 +328,7 @@
       answer: [0, 2],
       wrong: { 1: "The external auditor decides its own approach; this is not the committee's role.", 3: "The finance director runs areas internal audit would review, so this harms independence.", 4: "The committee remains essential to governance." },
       why: "Codes ask the audit committee of a listed company without internal audit to review the need annually and to explain the absence of a function in the annual report.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5a-14", o: "c5a", type: "mc", marks: 2, diff: 3,
@@ -337,7 +337,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: benefits also include better controls, efficiency and assurance, not just fraud found.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: owners cannot watch sites they do not visit." },
       why: "Owner oversight only works where the owners can see the business. The benefits of internal audit are wider than fraud detection: assurance, improved controls and efficiency savings.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5a-15", o: "c5a", type: "mc", marks: 2, diff: 2,
@@ -351,7 +351,7 @@
       answer: 1,
       wrong: { 0: "A share-price rise does not change the control risks.", 2: "An address change has no effect on control risk.", 3: "Reappointing the same auditor changes nothing about internal control." },
       why: "Merging systems after an acquisition is a major change that brings new control risks, a classic trigger for reviewing whether internal audit is needed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // c5b: good practice and independence
     {
@@ -361,7 +361,7 @@
       answer: 1,
       wrong: { 0: "The finance director runs areas internal audit reviews, so findings could be suppressed.", 2: "The external auditor is outside the company and does not oversee internal audit.", 3: "An operating executive also runs areas internal audit reviews." },
       why: "The audit committee is made up mainly of independent non-executive directors, so reporting to it keeps internal audit free of the managers it audits.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5b-02", o: "c5b", type: "mr", marks: 2, diff: 1,
@@ -376,7 +376,7 @@
       answer: [0, 2],
       wrong: { 1: "Operating a system they then review creates a self-review threat.", 3: "Letting managers choose the scope allows them to steer auditors away from problems.", 4: "Linking pay to audited areas creates a self-interest threat." },
       why: "Audit committee control of pay removes managers' power to punish findings, and full access lets auditors examine anything they need without obstruction.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5b-03", o: "c5b", type: "mc", marks: 2, diff: 2,
@@ -385,7 +385,7 @@
       answer: 0,
       wrong: { 1: "Advocacy means promoting a position for someone, which is not what happened here.", 2: "Intimidation involves pressure or threats from others.", 3: "Self-interest involves a financial or other personal interest." },
       why: "Reviewing a system they designed means the auditors judge their own work and are unlikely to criticise it: a self-review threat.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5b-04", o: "c5b", type: "match", marks: 2, diff: 2,
@@ -399,7 +399,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 0, 1],
       why: "A charter and a risk-based plan are good practice. Auditing an area one recently managed is a self-review threat, and letting managers edit reports undermines independence.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5b-05", o: "c5b", type: "mc", marks: 2, diff: 2,
@@ -413,7 +413,7 @@
       answer: 1,
       wrong: { 0: "Controls are documented by management in system records, not in the charter.", 2: "Internal audit reports privately within the organisation, not to shareholders.", 3: "The external fee is agreed in the external engagement, not the charter." },
       why: "The charter is the formal mandate, approved by the board, that defines internal audit's purpose, authority (including access) and responsibilities.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5b-06", o: "c5b", type: "mc", marks: 2, diff: 2,
@@ -422,7 +422,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: management implements recommendations; internal audit follows them up.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: rotation reduces familiarity threats." },
       why: "Rotation stops auditors becoming too close to the staff they audit. Implementing recommendations is management's job; if auditors did it they would later review their own work.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5b-07", o: "c5b", type: "mc", marks: 2, diff: 2,
@@ -431,7 +431,7 @@
       answer: 3,
       wrong: { 0: "Self-review arises when auditors review their own work.", 1: "Familiarity arises from close or long relationships.", 2: "Advocacy arises from promoting a position." },
       why: "A threat of dismissal is pressure designed to stop her reporting objectively: an intimidation threat. Audit committee control over her appointment and removal is the safeguard.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5b-08", o: "c5b", type: "mr", marks: 2, diff: 2,
@@ -446,7 +446,7 @@
       answer: [0, 2],
       wrong: { 1: "Routine admin can be handled by an executive without harming independence.", 3: "Stationery is a trivial admin matter.", 4: "Branch hiring is an operational decision for management." },
       why: "Control over who leads internal audit and what it looks at protects independence, so both sit with the audit committee. Routine admin can go to an executive.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5b-09", o: "c5b", type: "mc", marks: 2, diff: 3,
@@ -460,7 +460,7 @@
       answer: 2,
       wrong: { 0: "Nothing suggests the reporting line is wrong.", 1: "The staff are not said to run any operations.", 3: "The charter's approval is not in question here." },
       why: "Good practice requires the function to have staff with the skills its work needs. Without IT expertise, the review may miss key risks; training or a specialist is needed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5b-10", o: "c5b", type: "mc", marks: 2, diff: 1,
@@ -474,7 +474,7 @@
       answer: 0,
       wrong: { 1: "Auditing her former team's work is a self-review threat.", 2: "Long association with one branch is a familiarity threat.", 3: "Arguing the company's case is an advocacy threat." },
       why: "A bonus tied to results in the audited department gives her a financial interest in how she reports it, which is a self-interest threat.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5b-11", o: "c5b", type: "match", marks: 2, diff: 3,
@@ -487,7 +487,7 @@
       cols: ["Self-review", "Familiarity", "Self-interest"],
       answer: [0, 1, 2],
       why: "Reviewing one's own controls is self-review; years with the same manager is familiarity; a shareholding in a party being reviewed is self-interest.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5b-12", o: "c5b", type: "mc", marks: 2, diff: 2,
@@ -501,7 +501,7 @@
       answer: 0,
       wrong: { 1: "Internal audit must not take on management responsibilities.", 2: "Internal audit reports to management and the audit committee, not shareholders.", 3: "Internal audit does not prepare or change the financial statements." },
       why: "Follow-up checks whether agreed actions were taken and whether risks remain, so the audit committee knows if deficiencies are still open.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5b-13", o: "c5b", type: "mc", marks: 2, diff: 2,
@@ -515,7 +515,7 @@
       answer: 3,
       wrong: { 0: "Private meetings with the committee are good practice.", 1: "An administrative (not functional) line to a senior executive is acceptable.", 2: "Setting its own scope within the plan supports independence." },
       why: "A manager whose area may be audited should not control internal audit's budget: he could starve the function of resources to avoid scrutiny.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5b-14", o: "c5b", type: "mr", marks: 2, diff: 3,
@@ -530,7 +530,7 @@
       answer: [0, 1],
       wrong: { 2: "More review by the finance director increases his control over findings.", 3: "More staff under the same line keeps the same problem.", 4: "Signing them deepens the self-review threat." },
       why: "Reporting to the audit committee removes the finance director's control over findings, and ending the accounts work removes a self-review threat.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5b-15", o: "c5b", type: "mc", marks: 2, diff: 1,
@@ -539,7 +539,7 @@
       answer: 2,
       wrong: { 0: "A large but low-risk revenue stream may need little attention.", 1: "Many staff do not by themselves mean high risk.", 3: "High profit does not mean high risk to control." },
       why: "Good practice is a risk-based plan: the riskiest areas are audited most often, so internal audit's limited time goes where it adds most value.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // c5c: internal vs external audit
     {
@@ -554,7 +554,7 @@
       cols: ["Internal audit", "External audit"],
       answer: [1, 0, 1, 0],
       why: "External audit is statutory and reports publicly to shareholders. Internal audit's scope comes from the board and audit committee and can include operational efficiency.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5c-02", o: "c5c", type: "mc", marks: 2, diff: 1,
@@ -568,7 +568,7 @@
       answer: 2,
       wrong: { 0: "Improving operations is an aim of internal audit.", 1: "External auditors look for material misstatement, not every fraud.", 3: "Designing controls is management's responsibility." },
       why: "External audit exists to give an independent opinion on the financial statements so that shareholders can rely on them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5c-03", o: "c5c", type: "mc", marks: 2, diff: 1,
@@ -582,7 +582,7 @@
       answer: 3,
       wrong: { 0: "Shareholders receive the external auditor's report, not internal audit's.", 1: "Internal audit reports are private to the organisation.", 2: "Lenders do not receive internal audit reports as a matter of course." },
       why: "Internal audit serves the organisation itself, so it reports privately to management and those charged with governance, usually through the audit committee.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5c-04", o: "c5c", type: "mr", marks: 2, diff: 2,
@@ -597,7 +597,7 @@
       answer: [0, 2],
       wrong: { 1: "Reviewing any area is a feature of internal audit.", 3: "Internal auditors are usually employees; external auditors are independent.", 4: "Private reports are a feature of internal audit." },
       why: "External audit is statutory and addressed to the shareholders. Internal audit is usually voluntary, staffed by employees and reports privately on any area.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5c-05", o: "c5c", type: "mc", marks: 2, diff: 2,
@@ -611,7 +611,7 @@
       answer: 0,
       wrong: { 1: "Shareholdings may bear on objectivity but are only one part of the wider evaluation.", 2: "Salary is not something the auditor needs to evaluate.", 3: "Internal audit's view on the opinion is irrelevant: the opinion is the external auditor's alone." },
       why: "Before using internal audit's work, the external auditor evaluates its objectivity, the competence of its staff, and whether it works in a systematic and disciplined way.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5c-06", o: "c5c", type: "mc", marks: 2, diff: 2,
@@ -620,7 +620,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: the external auditor keeps sole responsibility for its opinion.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct: shareholders appoint the external auditor, usually at the general meeting." },
       why: "Using internal audit's work never reduces the external auditor's responsibility for its opinion. The shareholders appoint the external auditor.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5c-07", o: "c5c", type: "mc", marks: 2, diff: 1,
@@ -634,7 +634,7 @@
       answer: 1,
       wrong: { 0: "The charter governs internal audit, not external audit.", 2: "The committee's terms govern the committee, not the external audit.", 3: "The articles govern the company's internal rules." },
       why: "External audits are carried out under the International Standards on Auditing (as adopted locally), alongside company law.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5c-08", o: "c5c", type: "match", marks: 2, diff: 2,
@@ -648,7 +648,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Internal auditors are often employees, and both kinds of auditor test controls. External audit focuses on the financial statements, and internal audit never replaces a statutory audit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5c-09", o: "c5c", type: "mc", marks: 2, diff: 3,
@@ -662,7 +662,7 @@
       answer: 0,
       wrong: { 1: "Training affects competence, not independence.", 2: "External auditors look at a narrower range: the financial statements.", 3: "Time spent says nothing about independence." },
       why: "Independence comes from the relationship: external auditors are outsiders appointed by shareholders, while internal auditors are usually employees paid by the company they review.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5c-10", o: "c5c", type: "mr", marks: 2, diff: 2,
@@ -677,7 +677,7 @@
       answer: [0, 2],
       wrong: { 1: "The true and fair opinion is external audit's aim.", 3: "Reporting to shareholders is external audit's role.", 4: "The statutory requirement is met by external audit." },
       why: "Internal audit aims to add value: improving operations and helping the board oversee risk and control. The other three describe external audit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5c-11", o: "c5c", type: "mc", marks: 2, diff: 2,
@@ -691,7 +691,7 @@
       answer: 2,
       wrong: { 0: "Management cannot restrict the scope of a statutory audit.", 1: "The internal audit plan sets internal audit's scope, not external audit's.", 3: "The committee's budget does not set what external audit must cover." },
       why: "External audit's scope is fixed by company law and the ISAs: enough work to give an opinion on the financial statements, whatever management would prefer.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5c-12", o: "c5c", type: "mc", marks: 2, diff: 3,
@@ -705,7 +705,7 @@
       answer: 0,
       wrong: { 1: "The work must first be evaluated for adequacy.", 2: "ISAs allow the external auditor to use internal audit's work.", 3: "The external auditor keeps sole responsibility for the opinion." },
       why: "The external auditor may use internal audit's work if it is adequate for the audit's purposes, which involves evaluating it and performing procedures on it, such as reperforming some items.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5c-13", o: "c5c", type: "mc", marks: 2, diff: 2,
@@ -719,7 +719,7 @@
       answer: 1,
       wrong: { 0: "This is true: the auditor's report is published with the financial statements.", 2: "This is true: recommendations are a core part of internal audit reports.", 3: "This is true: the report gives an opinion on the financial statements." },
       why: "The ISAs prescribe the form of the external auditor's report, not internal audit reports, whose format is set by the organisation and its function.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5c-14", o: "c5c", type: "match", marks: 2, diff: 2,
@@ -732,7 +732,7 @@
       cols: ["Internal audit", "External audit"],
       answer: [1, 0, 1],
       why: "Shareholders appoint the external auditor, which gives an opinion on the financial statements. Internal audit's wider scope lets it review value for money anywhere.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5c-15", o: "c5c", type: "mc", marks: 2, diff: 3,
@@ -741,13 +741,13 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: advice to management is a by-product, not the purpose, of external audit.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: internal audit can review operations such as customer service." },
       why: "Internal audit's scope reaches operational areas outside the financial statements. External audit exists to report on the financial statements; any management letter points are a by-product.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
     {
       id: "mtq-c5-01", area: "c", o: ["c5a", "c5b", "c5c"],
-      scenario: "Marrowby Co sells building supplies from 60 depots and has grown quickly by buying smaller firms. Last year a depot manager stole $120,000 by recording false refunds. The company has no internal audit function. The board now plans to set one up of four staff. The finance director, Gail Penhaligon, proposes that the team report to her, that she set its pay, and that between assignments the team help prepare the monthly management accounts. She also suggests that once the team is in place the external audit can be dropped to save fees. Marrowby is not listed. Its external auditor, Thurlecroft & Co, has said it may use the new team's work where it can.",
+      scenario: "Marrowby Co sells building supplies from 60 depots and has grown quickly by buying smaller firms. Last year a depot manager stole $120,000 by recording false refunds. The company has no internal audit function. The board now plans to set one up of four staff. The finance director, Gail Penhaligon, proposes that the team report to her, that she set its pay, and that between assignments the team help prepare the monthly management accounts. She also suggests that once the team is in place the external audit can be dropped to save fees. Marrowby is not listed, but it is well above the size at which the law requires a company to have an audit. Its external auditor, Thurlecroft & Co, has said it may use the new team's work where it can.",
       items: [
         {
           id: "mtq-c5-01-1", type: "mr", marks: 2, diff: 1,
@@ -762,7 +762,7 @@
           answer: [0, 2],
           wrong: { 1: "Being unlisted reduces, not increases, governance pressure for a function.", 3: "Having an external auditor does not create a need for internal audit.", 4: "The team's size is a design choice, not a reason for the need." },
           why: "Many sites and acquisitions make direct oversight hard, and the fraud shows controls have failed. Both point to a need for independent monitoring.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c5-01-2", type: "mc", marks: 2, diff: 2,
@@ -776,7 +776,7 @@
           answer: 2,
           wrong: { 0: "Finance areas will be audited, so the finance director could suppress findings.", 1: "Managers being audited cannot oversee their own auditors.", 3: "The external auditor is outside the company and cannot direct internal audit." },
           why: "Functional reporting to those charged with governance, ideally an audit committee of independent non-executives, keeps internal audit free from the managers it reviews.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c5-01-3", type: "match", marks: 2, diff: 2,
@@ -790,7 +790,7 @@
           cols: ["Yes", "No"],
           answer: [0, 0, 1, 0],
           why: "Pay set by a manager under review, preparing figures the team may later review, and a line through that manager all threaten objectivity. A board-approved charter supports independence.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c5-01-4", type: "mc", marks: 2, diff: 1,
@@ -803,8 +803,8 @@
           ],
           answer: 1,
           wrong: { 0: "Testing controls is a core internal audit task.", 2: "Internal audit's scope is much wider than fraud.", 3: "External audit tests samples, not every transaction." },
-          why: "A company of Marrowby's size needs a statutory audit. Internal auditors are employees reporting to management and cannot give shareholders an independent opinion.",
-          rev: []
+          why: "Marrowby is above the size limit, so the law requires a statutory audit. Internal auditors are employees reporting to management and cannot give shareholders an independent opinion.",
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c5-01-5", type: "mc", marks: 2, diff: 3,
@@ -813,10 +813,10 @@
           answer: 0,
           wrong: { 1: "Statement 2 is wrong: the external auditor keeps sole responsibility for its opinion.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: evaluation comes before any use of the work." },
           why: "The external auditor may use internal audit's work only after evaluating its objectivity, competence and approach, and remains solely responsible for the opinion.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };

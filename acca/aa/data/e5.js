@@ -3,7 +3,7 @@
   lessons: {
     e5a: {
       cap: "Parts of the report",
-      tldr: "The report opens with the opinion and its basis, then going concern, key audit matters, other information, responsibilities, signature and date.",
+      tldr: "The report opens with the opinion and its basis, then any extra sections, other information, responsibilities, signature and date.",
       icon: "book",
       points: [
         { h: "Title and addressee", t: "A title saying it is the report of an **independent auditor**, addressed as the engagement requires, usually to the **shareholders**." },
@@ -153,7 +153,7 @@
     },
     e5d: {
       cap: "Which modification",
-      tldr: "Material but not pervasive gives a qualified opinion; material and pervasive gives adverse for misstatement and a disclaimer for missing evidence.",
+      tldr: "Material, not pervasive: qualified. Material and pervasive: adverse for misstatement, disclaimer for missing evidence.",
       icon: "layers",
       points: [
         { h: "Two questions", t: "Ask: is the problem a **misstatement** or **missing evidence**? Then: is its effect, or possible effect, **material but not pervasive**, or **material and pervasive**?" },
@@ -205,7 +205,7 @@
     },
     e5e: {
       cap: "Extra paragraphs",
-      tldr: "Key audit matters show what mattered most in the audit; emphasis of matter points to a disclosed item; other matter covers things not disclosed.",
+      tldr: "Key audit matters show what mattered most; emphasis of matter points to a disclosed item; other matter covers what is not disclosed.",
       icon: "flag",
       points: [
         { h: "Key audit matters", t: "**Key audit matters** (ISA 701) are the matters of **most significance** in the audit, chosen from those **communicated to those charged with governance**. Required for **listed** entities." },
@@ -286,9 +286,9 @@
     {
       id: "e5a-04", o: "e5a", type: "mc", marks: 2, diff: 2,
       stem: "What is the earliest date on which the auditor's report on Tolland Co may be dated?",
-      options: ["The year end", "The date fieldwork ended", "The date the auditor obtained sufficient appropriate evidence, including approval of the statements", "The date of the annual general meeting"],
-      answer: 2,
-      wrong: { 0: "No evidence after the year end would then be covered.", 1: "Approval of the statements and later evidence may come after fieldwork.", 3: "The meeting is usually later; the report must exist before it." },
+      options: ["When enough evidence, including approval, is obtained", "The year end", "The date fieldwork ended", "The date of the annual general meeting at which the accounts are laid"],
+      answer: 0,
+      wrong: { 1: "No evidence after the year end would then be covered.", 2: "Approval of the statements and later evidence may come after fieldwork.", 3: "The meeting is usually later; the report must exist before it." },
       why: "ISA 700 requires the report to be dated no earlier than the date on which sufficient appropriate evidence was obtained, including that the statements were prepared and approved.",
       rev: []
     },
@@ -367,18 +367,18 @@
     {
       id: "e5a-13", o: "e5a", type: "mc", marks: 2, diff: 2,
       stem: "Which of the following is described in the Auditor's Responsibilities section of the report?",
-      options: ["Concluding on the appropriateness of management's use of the going concern basis", "Approving the dividend", "Preparing the statements", "Keeping the accounting records"],
-      answer: 0,
-      wrong: { 1: "Dividends are approved by the directors and shareholders.", 2: "Preparation is management's responsibility.", 3: "Keeping records is management's responsibility." },
+      options: ["Approving the dividend", "Preparing the statements", "Keeping the accounting records and the asset register up to date", "Concluding on the use of the going concern basis"],
+      answer: 3,
+      wrong: { 0: "Dividends are approved by the directors and shareholders.", 1: "Preparation is management's responsibility.", 2: "Keeping records is management's responsibility." },
       why: "The auditor's responsibilities include concluding on management's use of the going concern basis and whether a material uncertainty exists.",
       rev: []
     },
     {
       id: "e5a-14", o: "e5a", type: "mc", marks: 2, diff: 2,
       stem: "Where an auditor has other reporting duties under local law, such as on whether proper records were kept, where are they reported?",
-      options: ["In the Opinion section", "In the Key Audit Matters section", "In a separate section on other legal and regulatory requirements", "In the Basis for Opinion section"],
-      answer: 2,
-      wrong: { 0: "The opinion section deals with the statements only.", 1: "Key audit matters concern the audit of the statements.", 3: "The basis covers ISAs, ethics and evidence only." },
+      options: ["In the Opinion section", "In the Key Audit Matters section, after the going concern section", "In the Basis for Opinion section", "In a separate legal and regulatory section"],
+      answer: 3,
+      wrong: { 0: "The opinion section deals with the statements only.", 1: "Key audit matters concern the audit of the statements.", 2: "The basis covers ISAs, ethics and evidence only." },
       why: "ISA 700 places other reporting responsibilities in a separate section of the report, after the report on the financial statements.",
       rev: []
     },
@@ -395,9 +395,9 @@
     {
       id: "e5b-01", o: "e5b", type: "mc", marks: 2, diff: 1,
       stem: "An auditor gives an unmodified opinion when it concludes that the financial statements ________.\nWhich words correctly complete this sentence?",
-      options: ["are prepared, in all material respects, in line with the framework", "contain no errors of any size", "show the company is profitable", "have been prepared by qualified accountants"],
-      answer: 0,
-      wrong: { 1: "Immaterial errors may remain under an unmodified opinion.", 2: "A loss-making company can receive an unmodified opinion.", 3: "Who prepared them is not the test." },
+      options: ["contain no errors of any size", "show the company is profitable", "have been prepared by qualified accountants and approved by the board", "are prepared, in all material respects, under the framework"],
+      answer: 3,
+      wrong: { 0: "Immaterial errors may remain under an unmodified opinion.", 1: "A loss-making company can receive an unmodified opinion.", 2: "Who prepared them is not the test." },
       why: "ISA 700: an unmodified opinion is given when the auditor concludes the statements are prepared, in all material respects, in accordance with the applicable framework.",
       rev: []
     },
@@ -413,7 +413,7 @@
     {
       id: "e5b-03", o: "e5b", type: "mc", marks: 2, diff: 2,
       stem: "Which of the following does an unmodified opinion on Wenlock Edge Co's financial statements tell users?",
-      options: ["That the company will survive the next year", "That management runs the company efficiently", "That no fraud has occurred", "That the statements give a true and fair view"],
+      options: ["That the company will survive the next year", "That management runs the company efficiently and well", "That no fraud has occurred", "That the statements give a true and fair view"],
       answer: 3,
       wrong: { 0: "The auditor cannot predict survival.", 1: "The opinion is not on management's efficiency.", 2: "Reasonable assurance cannot rule out all fraud." },
       why: "The opinion is on whether the statements give a true and fair view; it is not a statement about efficiency, survival or the absence of all fraud.",
@@ -458,18 +458,18 @@
     {
       id: "e5b-08", o: "e5b", type: "mc", marks: 2, diff: 2,
       stem: "Before giving an unmodified opinion, the auditor of Kingsway Co must evaluate whether the financial statements ________.\nWhich words correctly complete this sentence?",
-      options: ["adequately disclose the significant accounting policies selected and applied", "include a forecast for the next year", "have been reviewed by the bank", "show figures rounded to the nearest $1m"],
-      answer: 0,
-      wrong: { 1: "Forecasts are not part of the financial statements.", 2: "A bank review is not part of forming the opinion.", 3: "The level of rounding is a presentation choice, not the test." },
+      options: ["include a forecast of profit and cash flow for the next year", "have been reviewed by the bank", "disclose the significant accounting policies adequately", "show figures rounded to the nearest $1m"],
+      answer: 2,
+      wrong: { 0: "Forecasts are not part of the financial statements.", 1: "A bank review is not part of forming the opinion.", 3: "The level of rounding is a presentation choice, not the test." },
       why: "ISA 700 requires the auditor to evaluate whether the statements adequately disclose the significant accounting policies, and whether estimates and disclosures are reasonable and adequate.",
       rev: []
     },
     {
       id: "e5b-09", o: "e5b", type: "mc", marks: 2, diff: 3,
       stem: "Hexworthy Co's statements are fairly stated. Its chair's statement contains an uncorrected material misstatement of fact. What does the auditor's report contain?",
-      options: ["A qualified opinion", "An unmodified opinion and a description in the Other Information section", "An adverse opinion", "A disclaimer of opinion"],
-      answer: 1,
-      wrong: { 0: "The statements themselves are not misstated.", 2: "There is no misstatement in the statements.", 3: "There is no lack of evidence on the statements." },
+      options: ["Unmodified, with an Other Information description", "A qualified opinion", "An adverse opinion", "A disclaimer of opinion on the whole annual report"],
+      answer: 0,
+      wrong: { 1: "The statements themselves are not misstated.", 2: "There is no misstatement in the statements.", 3: "There is no lack of evidence on the statements." },
       why: "The opinion covers only the statements, which are fairly stated, so it is unmodified; the misstatement in the other information is described in its own section.",
       rev: []
     },
@@ -503,9 +503,9 @@
     {
       id: "e5b-13", o: "e5b", type: "mc", marks: 2, diff: 3,
       stem: "Thornhill Co's financial statements are fairly stated, and the auditor has added a Material Uncertainty Related to Going Concern section. A director says this means the opinion is 'qualified for going concern'. Which response is correct?",
-      options: ["Agree: any going concern section qualifies the opinion", "Disagree: the opinion is unmodified, as the section itself says", "Agree, but only for listed companies", "Disagree: it is an adverse opinion"],
-      answer: 1,
-      wrong: { 0: "The section states the opinion is not modified in respect of the matter.", 2: "Listing has no bearing on whether the opinion is modified.", 3: "Adverse is for pervasive misstatement." },
+      options: ["Agree: any going concern section in the report qualifies the opinion", "Agree, but only for listed companies", "Disagree: it is an adverse opinion", "Disagree: the opinion is unmodified, as the section itself says"],
+      answer: 3,
+      wrong: { 0: "The section states the opinion is not modified in respect of the matter.", 1: "Listing has no bearing on whether the opinion is modified.", 2: "Adverse is for pervasive misstatement." },
       why: "With adequate disclosure, the opinion stays unmodified; the separate section draws attention to the note and says the opinion is not modified.",
       rev: []
     },
@@ -549,36 +549,36 @@
     {
       id: "e5c-03", o: "e5c", type: "mc", marks: 2, diff: 2,
       stem: "The directors of Loxley Co refuse to let the auditor send confirmation requests to receivables. What should the auditor do FIRST?",
-      options: ["Disclaim an opinion", "Consider whether the refusal is reasonable and try alternative procedures", "Give an adverse opinion", "Report the directors to the police"],
-      answer: 1,
-      wrong: { 0: "A disclaimer comes only if no alternative evidence exists and effects are pervasive.", 2: "Adverse is for misstatement, not a refusal.", 3: "A refusal to allow confirmations is not a crime." },
+      options: ["Disclaim an opinion", "Give an adverse opinion", "Report the directors to the police for obstructing the audit", "Ask why and try alternative procedures"],
+      answer: 3,
+      wrong: { 0: "A disclaimer comes only if no alternative evidence exists and effects are pervasive.", 1: "Adverse is for misstatement, not a refusal.", 2: "A refusal to allow confirmations is not a crime." },
       why: "ISA 505 asks the auditor to consider management's reasons, assess their effect on risk and perform alternative procedures, such as testing cash received after the year end.",
       rev: []
     },
     {
       id: "e5c-04", o: "e5c", type: "mc", marks: 2, diff: 2,
       stem: "The auditor of Grantley Co was appointed after the year end inventory count and cannot verify the quantities by other means. What kind of problem is this?",
-      options: ["A material misstatement", "A matter for emphasis of matter", "An inability to obtain evidence caused by the timing of the work", "A limitation imposed by management"],
-      answer: 2,
-      wrong: { 0: "Nothing has been shown to be wrong; the evidence is missing.", 1: "Emphasis of matter cannot deal with missing evidence.", 3: "Management did not impose it; the timing of the appointment caused it." },
+      options: ["An inability caused by the timing of the work", "A material misstatement", "A matter for an emphasis of matter paragraph in the report", "A limitation imposed by management"],
+      answer: 0,
+      wrong: { 1: "Nothing has been shown to be wrong; the evidence is missing.", 2: "Emphasis of matter cannot deal with missing evidence.", 3: "Management did not impose it; the timing of the appointment caused it." },
       why: "ISA 705 recognises that the timing of the auditor's work, such as a late appointment, can make evidence unobtainable, which is a limitation on scope.",
       rev: []
     },
     {
       id: "e5c-05", o: "e5c", type: "mc", marks: 2, diff: 3,
       stem: "After accepting the audit of Pickering Moor Co, the auditor finds management has imposed a limitation whose possible effects are material and pervasive. Management refuses to lift it. What may the auditor do?",
-      options: ["Give a qualified opinion", "Give an unmodified opinion with an other matter paragraph", "Disclaim an opinion, or withdraw where practicable and legally permitted", "Give an adverse opinion"],
-      answer: 2,
-      wrong: { 0: "Qualified fits possible effects that are not pervasive.", 1: "An unmodified opinion is impossible without the evidence.", 3: "Adverse is for misstatement found, not missing evidence." },
+      options: ["Disclaim, or withdraw if practicable and lawful", "Give a qualified opinion", "Give an unmodified opinion with an other matter paragraph", "Give an adverse opinion"],
+      answer: 0,
+      wrong: { 1: "Qualified fits possible effects that are not pervasive.", 2: "An unmodified opinion is impossible without the evidence.", 3: "Adverse is for misstatement found, not missing evidence." },
       why: "ISA 705: where a management limitation's possible effects are material and pervasive, the auditor disclaims, or withdraws from the engagement where practicable and legally possible.",
       rev: []
     },
     {
       id: "e5c-06", o: "e5c", type: "mc", marks: 2, diff: 1,
       stem: "Which of the following is a misstatement arising from an inadequate disclosure?",
-      options: ["Revenue recorded in the wrong year", "A contingent liability that should be disclosed is omitted", "Inventory counted twice", "Depreciation calculated at the wrong rate"],
-      answer: 1,
-      wrong: { 0: "This is a misstatement of an amount (cut-off).", 2: "This is a misstatement of an amount.", 3: "This is a wrong application of a policy to an amount." },
+      options: ["A required contingent liability note omitted", "Revenue recorded in the wrong year", "Inventory counted twice", "Depreciation calculated at the wrong rate for the asset"],
+      answer: 0,
+      wrong: { 1: "This is a misstatement of an amount (cut-off).", 2: "This is a misstatement of an amount.", 3: "This is a wrong application of a policy to an amount." },
       why: "Leaving out a required disclosure, such as a contingent liability, is a misstatement through inadequate disclosure under ISA 705.",
       rev: []
     },
@@ -612,7 +612,7 @@
     {
       id: "e5c-10", o: "e5c", type: "mc", marks: 2, diff: 3,
       stem: "Before accepting the audit of Haverigg Co, the auditor learns that management will forbid it to attend the inventory count, which is material, and the auditor expects that this would lead to a disclaimer. What should the auditor do?",
-      options: ["Accept and give a qualified opinion", "Accept and rely on written representations", "Accept and try to persuade management later", "Not accept the engagement, unless required by law"],
+      options: ["Accept and give a qualified opinion", "Accept and rely on written representations", "Accept and try to persuade management to change its mind later", "Not accept the engagement, unless required by law"],
       answer: 3,
       wrong: { 0: "The expected outcome is a disclaimer, not a qualification.", 1: "Representations cannot replace attendance at a material count.", 2: "ISA 210 says not to accept if the limitation would lead to a disclaimer." },
       why: "ISA 210 says the auditor should not accept an engagement where management imposes a limitation that is expected to lead to a disclaimer, unless law requires it.",
@@ -630,7 +630,7 @@
     {
       id: "e5c-12", o: "e5c", type: "mc", marks: 2, diff: 2,
       stem: "The directors of Aysgarth Co have used a depreciation method not allowed by the framework, and the effect is material. What kind of problem is this?",
-      options: ["A limitation imposed by management", "A matter for an other matter paragraph", "A key audit matter only", "A material misstatement from an inappropriate accounting policy"],
+      options: ["A limitation imposed by management", "A matter for an other matter paragraph in the auditor's report", "A key audit matter only", "A misstatement from a wrong accounting policy"],
       answer: 3,
       wrong: { 0: "The auditor has the evidence; the policy itself is wrong.", 1: "Other matter paragraphs cover matters outside the statements.", 2: "A key audit matter is never a substitute for a modification." },
       why: "ISA 705 includes inappropriate selection or application of accounting policies as a cause of material misstatement.",
@@ -648,9 +648,9 @@
     {
       id: "e5c-14", o: "e5c", type: "mc", marks: 2, diff: 3,
       stem: "The auditor of Marrick Co could not attend the count, but performed a later count and reconciled it back to the year end reliably. What does this mean for the opinion?",
-      options: ["It must be qualified for the missed count", "It must be a disclaimer", "Alternative procedures gave the evidence, so no modification is needed for this", "It must be adverse"],
-      answer: 2,
-      wrong: { 0: "Reliable alternative evidence removes the limitation.", 1: "A disclaimer needs pervasive possible effects of missing evidence.", 3: "There is no misstatement." },
+      options: ["No modification is needed for this", "It must be qualified for the missed count", "It must be a disclaimer", "It must be adverse"],
+      answer: 0,
+      wrong: { 1: "Reliable alternative evidence removes the limitation.", 2: "A disclaimer needs pervasive possible effects of missing evidence.", 3: "There is no misstatement." },
       why: "Where alternative procedures provide sufficient appropriate evidence, there is no inability to obtain evidence and the opinion need not be modified for it.",
       rev: []
     },
@@ -685,16 +685,16 @@
     {
       id: "e5d-03", o: "e5d", type: "mc", marks: 2, diff: 2,
       stem: "Which of the following matters is MOST likely to be pervasive?",
-      options: ["An omitted accrual of 8% of profit", "Overstated inventory of 12% of profit", "Use of the going concern basis when the company is closing", "An undisclosed related party sale of 1% of revenue"],
-      answer: 2,
-      wrong: { 0: "An accrual affects one balance and is not fundamental.", 1: "Inventory is a single area, however material.", 3: "This is a single disclosure of modest size." },
+      options: ["An omitted accrual of 8% of profit", "Overstated inventory of 12% of profit", "An undisclosed related party sale of 1% of revenue", "Going concern basis used though closing"],
+      answer: 3,
+      wrong: { 0: "An accrual affects one balance and is not fundamental.", 1: "Inventory is a single area, however material.", 2: "This is a single disclosure of modest size." },
       why: "A wrong going concern basis affects how almost every item is measured and classified, so its effect on the statements is pervasive.",
       rev: []
     },
     {
       id: "e5d-04", o: "e5d", type: "mc", marks: 2, diff: 1,
       stem: "In a qualified opinion for a material misstatement, the auditor states that the financial statements give a true and fair view ________.\nWhich words correctly complete this sentence?",
-      options: ["in every respect", "except for the effects of the matter described", "only for the current year", "subject to shareholder approval"],
+      options: ["in every respect", "except for the effects of the matter described", "only for the current year", "subject to approval by the shareholders at the meeting"],
       answer: 1,
       wrong: { 0: "This would be an unmodified opinion, and overstated at that.", 2: "The qualification is about a matter, not a period.", 3: "Shareholder approval has no place in the opinion." },
       why: "A qualified opinion uses 'except for' wording, limiting the exception to the matter in the Basis for Qualified Opinion section.",
@@ -739,9 +739,9 @@
     {
       id: "e5d-09", o: "e5d", type: "mc", marks: 2, diff: 2,
       stem: "What does the Basis for Qualified Opinion section of a report contain when the qualification is for a material misstatement of a balance?",
-      options: ["Only the heading", "A description of the misstatement and its financial effect, quantified where practicable", "The directors' explanation for refusing to adjust", "A list of every misstatement found"],
-      answer: 1,
-      wrong: { 0: "The section must explain the matter, not just carry a heading.", 2: "The auditor describes the matter; management's reasons are not required.", 3: "Only the matter causing the modification is described." },
+      options: ["The matter and its effect, quantified where practicable", "Only the heading", "The directors' full explanation for refusing to adjust the figures", "A list of every misstatement found"],
+      answer: 0,
+      wrong: { 1: "The section must explain the matter, not just carry a heading.", 2: "The auditor describes the matter; management's reasons are not required.", 3: "Only the matter causing the modification is described." },
       why: "ISA 705 requires the basis section to describe the matter and quantify its financial effects where practicable, so users understand the qualification.",
       rev: []
     },
@@ -795,9 +795,9 @@
     {
       id: "e5d-15", o: "e5d", type: "mc", marks: 2, diff: 2,
       stem: "Which of the following describes a pervasive effect, as ISA 705 defines it?",
-      options: ["Any misstatement above materiality", "An effect confined to a particular balance", "An effect not confined to particular items, or that is a substantial part of the statements", "Any misstatement caused by fraud"],
-      answer: 2,
-      wrong: { 0: "Above materiality means material, not necessarily pervasive.", 1: "Confined effects are usually not pervasive.", 3: "The cause does not decide pervasiveness." },
+      options: ["Any misstatement above materiality", "An effect confined to a particular balance", "Any misstatement caused by fraud, whatever its size or spread", "An effect not confined to particular items"],
+      answer: 3,
+      wrong: { 0: "Above materiality means material, not necessarily pervasive.", 1: "Confined effects are usually not pervasive.", 2: "The cause does not decide pervasiveness." },
       why: "Pervasive effects are not confined to particular items, or are a substantial part of the statements, or concern disclosures fundamental to users' understanding.",
       rev: []
     },
@@ -823,18 +823,18 @@
     {
       id: "e5e-03", o: "e5e", type: "mc", marks: 2, diff: 2,
       stem: "For which entities must the auditor communicate key audit matters in the auditor's report?",
-      options: ["All companies, whatever their size", "Listed entities, and others where law requires or the auditor decides to", "Charities only", "Only companies with going concern doubts"],
-      answer: 1,
-      wrong: { 0: "They are not required for every entity.", 2: "Charities are not singled out.", 3: "Going concern has its own section, not a rule for key audit matters." },
+      options: ["All companies, whatever their size", "Charities only", "Only companies with doubts about their going concern status", "Listed entities, and others by law or choice"],
+      answer: 3,
+      wrong: { 0: "They are not required for every entity.", 1: "Charities are not singled out.", 2: "Going concern has its own section, not a rule for key audit matters." },
       why: "ISA 701 applies to audits of listed entities, and to others where law or regulation requires it or the auditor chooses to communicate key audit matters.",
       rev: []
     },
     {
       id: "e5e-04", o: "e5e", type: "mc", marks: 2, diff: 2,
       stem: "A major lawsuit against Wraysbury Co is properly disclosed and fundamental to users' understanding. Wraysbury is not listed and the auditor does not report key audit matters. What should the auditor add?",
-      options: ["An Other Matter paragraph", "A qualified opinion", "An Emphasis of Matter paragraph referring to the note", "A disclaimer"],
-      answer: 2,
-      wrong: { 0: "Other matter paragraphs are for matters not disclosed in the statements.", 1: "The matter is properly disclosed, so there is no misstatement.", 3: "There is no lack of evidence." },
+      options: ["An Emphasis of Matter paragraph", "An Other Matter paragraph about the lawsuit", "A qualified opinion", "A disclaimer"],
+      answer: 0,
+      wrong: { 1: "Other matter paragraphs are for matters not disclosed in the statements.", 2: "The matter is properly disclosed, so there is no misstatement.", 3: "There is no lack of evidence." },
       why: "An emphasis of matter draws attention to a matter properly disclosed that is fundamental to users' understanding, saying the opinion is not modified.",
       rev: []
     },
