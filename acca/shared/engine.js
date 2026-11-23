@@ -1,7 +1,9 @@
 // ACCA exam prep: the question engine shared by the study, review and mock pages. Five kinds of question, the
 // kinds a computer-based ACCA exam uses (acca/tools/FORMAT.md): mc (one answer), mr (several answers, all or
 // nothing), match (a column for each row), num (a number typed in) and fill (a statement or working with gaps to
-// complete: numbers typed in, or a choice such as Add / Less, part marks gap by gap; multi-task questions only). The exam's drop-down and gap-fill items
+// complete: numbers typed in, or a choice such as Add / Less, part marks gap by gap; multi-task questions only), plus
+// write: a written answer (Section C of the Applied Skills papers), marked by the learner against a marking guide of
+// points (or later by an AI the learner turns on); its marks are the guide's points ticked, up to the task's marks. The exam's drop-down and gap-fill items
 // are drawn as mc, drag and drop as match, hot spot as mr. Pure parts (score, scoreMock, buildMock, rng) also run
 // in Node for the tests (acca/tools/test_score.js); render() needs a page.
 (() => {
@@ -37,6 +39,8 @@
     const v = parseNum(r), tol = 0.5 * Math.pow(10, -(g.dp || 0)) + 1e-9;
     return Number.isFinite(v) && (Math.abs(v - g.value) <= tol || (!g.signed && Math.abs(Math.abs(v) - Math.abs(g.value)) <= tol));
   }
+  // A written answer's marks: the guide's points the learner ticked (r.ticks, indexes into q.guide), up to q.marks
+  const writeGot = (q, r) => (r && Array.isArray(r.ticks) ? Math.min(q.marks, r.ticks.reduce((s, i) => s + ((q.guide[i] || {}).m || 0), 0)) : 0);
   const fillGot = (q, r) => gapsOf(q).filter(i => gapRight(q.lines[i].gap, Array.isArray(r) ? r[i] : null)).length;
   // Is a response right? (mr: the same set, in any order; num: equal once rounded to the answer's places)
   function right(q, r) {
@@ -48,6 +52,7 @@
     // floating point makes of 15.75; the tiny margin absorbs that)
     if (q.type === 'num') { const v = parseNum(r); return Number.isFinite(v) && Math.abs(v - q.answer.value) <= 0.5 * Math.pow(10, -q.answer.dp) + 1e-9; }
     if (q.type === 'fill') return fillGot(q, r) === gapsOf(q).length;
+    if (q.type === 'write') return writeGot(q, r) >= q.marks;
     return false;
   }
   const score = (q, r) => (right(q, r) ? q.marks : 0);
@@ -59,13 +64,14 @@
     if (q.type === 'match' && Array.isArray(r)) return q.marks * q.answer.filter((c, i) => r[i] === c).length / q.answer.length;
     if (q.type === 'mr' && Array.isArray(r) && r.length <= q.answer.length) return q.marks * r.filter(i => q.answer.includes(i)).length / q.answer.length;
     if (q.type === 'fill') return q.marks * fillGot(q, r) / gapsOf(q).length;
+    if (q.type === 'write') return writeGot(q, r);
     return 0;
   }
   // Options shown in the order written: answers that only make sense in order (True / False, Yes / No, "1 only,
   // 2 only, Both, Neither") or an item marked fixed: true
   const ORDERED = /^(true|false|yes|no|neither|both|both 1 and 2|neither 1 nor 2|\d( and \d)?( only)?|\d, \d and \d only)$/i;
   const fixedOrder = q => !!q.fixed || (Array.isArray(q.options) && q.options.every(o => ORDERED.test(String(o).trim())));
-  const blank = (q, r) => r == null || (Array.isArray(r) ? (q.type === 'match' ? r.every(x => x == null) : q.type === 'fill' ? r.every(x => x == null || x === '') : !r.length) : String(r).trim() === '');
+  const blank = (q, r) => q.type === 'write' ? !(r && String(r.text || '').trim()) : r == null || (Array.isArray(r) ? (q.type === 'match' ? r.every(x => x == null) : q.type === 'fill' ? r.every(x => x == null || x === '') : !r.length) : String(r).trim() === '');
 
   // A mock paper. bank: { questions: [{ q, area }], mtq: [{ m, area }], weight: { area: outcome count } },
   // plan: { otq2, otq1, mtq, mtqAreas }. Section A is shared out over the areas in proportion to their outcomes (largest
@@ -103,19 +109,27 @@
       if (pool.length) mt.push({ m: pool[Math.floor(rnd() * pool.length)].m, area, section: 'B' });
     }
     if (mt.length < plan.mtq) return null;
+    // Section C (Applied Skills): the constructed-response questions, one per area named in plan.crAreas
+    const cr = [];
+    for (const area of shuffle((plan.crAreas || []).filter(a => (bank.cr || []).some(x => x.area === a)), rnd)) {
+      if (cr.length >= (plan.cr || 0)) break;
+      const pool = bank.cr.filter(x => x.area === area);
+      cr.push({ m: pool[Math.floor(rnd() * pool.length)].m, area, section: 'C' });
+    }
+    if (cr.length < (plan.cr || 0)) return null;
     const a = shuffle(items, rnd);
-    return { seed, plan, items: a.concat(mt.sort((x, y) => (x.area < y.area ? -1 : 1))) };
+    return { seed, plan, items: a.concat(mt.sort((x, y) => (x.area < y.area ? -1 : 1)), cr.sort((x, y) => (x.area < y.area ? -1 : 1))) };
   }
   // The marks of a paper. resps: one entry per item (an MTQ's entry is an array, one per part).
   // Returns { got, max, pct, pass, section: { A: [got, max], B: [...] }, area: { a: [got, max] }, missed: [outcome ids] }
   function scoreMock(paper, resps, passMark) {
-    const out = { got: 0, max: 0, section: { A: [0, 0], B: [0, 0] }, area: {}, missed: [] };
+    const out = { got: 0, max: 0, section: { A: [0, 0], B: [0, 0], C: [0, 0] }, area: {}, missed: [] };
     const add = (sec, area, got, max) => { out.got += got; out.max += max; out.section[sec][0] += got; out.section[sec][1] += max; const a = out.area[area] = out.area[area] || [0, 0]; a[0] += got; a[1] += max; };
     const missed = new Set();
     paper.items.forEach((it, i) => {
       const r = resps[i];
       if (it.section === 'A') { const g = score(it.q, r); add('A', it.area, g, it.q.marks); if (!g) missed.add(it.q.o); return; }
-      it.m.items.forEach((q, k) => { const g = partial(q, Array.isArray(r) ? r[k] : null); add('B', it.area, g, q.marks); if (g < q.marks) (it.m.o || []).forEach(o => missed.add(o)); });
+      it.m.items.forEach((q, k) => { const g = partial(q, Array.isArray(r) ? r[k] : null); add(it.section, it.area, g, q.marks); if (g < q.marks) (it.m.o || []).forEach(o => missed.add(o)); });
     });
     out.got = Math.round(out.got * 100) / 100;
     out.pct = out.max ? Math.round(1000 * out.got / out.max) / 10 : 0;
@@ -131,11 +145,13 @@
     if (q.type === 'mr') return `Choose ${['', 'ONE', 'TWO', 'THREE', 'FOUR', 'FIVE'][q.answer.length] || q.answer.length}`;
     if (q.type === 'match') return q.cols.length === 2 && q.cols.every(c => TFW.test(c)) ? 'Answer each row' : 'Match each row';
     if (q.type === 'fill') return 'Fill in every gap';
+    if (q.type === 'write') return 'Write your answer';
     return 'Type the number';
   }
   // A response complete enough to check: every pick a multiple-response question asks for, every row of a grid
   const ready = (q, r) => (q.type === 'mr' ? Array.isArray(r) && r.length === q.answer.length : q.type === 'match' ? Array.isArray(r) && r.every(x => x != null)
     : q.type === 'fill' ? Array.isArray(r) && gapsOf(q).every(i => r[i] != null && String(r[i]).trim() !== '') : !blank(q, r));
+  // (a written answer is marked by the learner: writeGot counts the ticked points)
   const gapKey = g => (Array.isArray(g.choose) ? g.choose[g.answer] : g.value.toLocaleString('en-GB', { minimumFractionDigits: g.dp || 0, maximumFractionDigits: g.dp || 0 }));
   // The right answer in words, for the feedback
   function keyText(q) {
@@ -143,9 +159,10 @@
     if (q.type === 'mr') return q.answer.map(i => q.options[i]).join(' · ');
     if (q.type === 'match') return q.rows.map((r, i) => `${r} → ${q.cols[q.answer[i]]}`).join('\n');
     if (q.type === 'fill') return gapsOf(q).map(i => `${q.lines[i].t} → ${gapKey(q.lines[i].gap)}`).join('\n');
+    if (q.type === 'write') return q.model;
     return q.answer.value.toFixed(q.answer.dp) + (q.answer.unit && !/^[$£€]$/.test(q.answer.unit) ? q.answer.unit : '');
   }
-  const api = { rng, shuffle, live, parseNum, gapsOf, gapRight, right, score, partial, fixedOrder, blank, ready, task, keyText, share, buildMock, scoreMock };
+  const api = { rng, shuffle, live, parseNum, gapsOf, gapRight, writeGot, right, score, partial, fixedOrder, blank, ready, task, keyText, share, buildMock, scoreMock };
   if (typeof module !== 'undefined' && module.exports) { module.exports = api; return; }
 
   // ---------- Drawing (pages only) ----------
@@ -304,11 +321,47 @@
         }
       };
     }
+    if (q.type === 'write') {
+      // A box to write in (as the exam's word-processor answer area), then the model answer and the marking guide: the
+      // learner ticks each point the answer makes; o.onMark(resp) is told of every tick (the mock's result page)
+      const id = `w-${q.id}`.replace(/[^a-zA-Z0-9-]/g, '');
+      const w = document.createElement('div'); w.className = 'ac-write';
+      w.innerHTML = `<label class="sr" for="${id}">Your answer</label><textarea id="${id}" rows="9" spellcheck="true" autocapitalize="sentences"></textarea><span class="ac-wc" aria-live="off"></span>`;
+      const ta = w.querySelector('textarea'), wc = w.querySelector('.ac-wc');
+      if (!resp || typeof resp !== 'object') resp = { text: typeof resp === 'string' ? resp : '' };
+      ta.value = resp.text || '';
+      const count = () => { const n = (ta.value.trim().match(/\S+/g) || []).length; wc.textContent = `${n} word${n === 1 ? '' : 's'}`; };
+      count();
+      ta.addEventListener('input', () => { if (!locked) { resp = Object.assign({}, resp, { text: ta.value }); count(); changed(); } });
+      box.appendChild(w);
+      return {
+        value: () => resp,
+        lock: () => { locked = true; ta.blur(); ta.readOnly = true; },
+        show() {
+          locked = true; ta.blur(); ta.readOnly = true;
+          const ticks = new Set(Array.isArray(resp.ticks) ? resp.ticks : []);
+          const g = document.createElement('div'); g.className = 'ac-guide';
+          const total = () => Math.min(q.marks, [...ticks].reduce((s, i) => s + ((q.guide[i] || {}).m || 0), 0));
+          g.innerHTML = `<p class="ac-guide-h">Model answer</p><div class="ac-model">${esc(q.model).split(/\n{2,}/).map(p => `<p>${p.replace(/\n/g, '<br>')}</p>`).join('')}</div>
+            <p class="ac-guide-h">Marking guide: tick each point your answer makes <b class="ac-guide-n"></b></p>
+            <ul class="ac-guide-list">${q.guide.map((pt, i) => `<li><label><input type="checkbox" data-i="${i}"${ticks.has(i) ? ' checked' : ''}><span>${esc(pt.p)}</span><em>${pt.m} mark${pt.m > 1 ? 's' : ''}</em></label></li>`).join('')}</ul>`;
+          const n = g.querySelector('.ac-guide-n'), sync = () => { n.textContent = `${total()} / ${q.marks}`; };
+          g.addEventListener('change', e => {
+            const cb = e.target.closest('input[type=checkbox]'); if (!cb) return;
+            const i = Number(cb.dataset.i); if (cb.checked) ticks.add(i); else ticks.delete(i);
+            resp = Object.assign({}, resp, { ticks: [...ticks].sort((a, b) => a - b) }); sync();
+            if (o.onMark) o.onMark(resp);
+          });
+          sync(); w.appendChild(g);
+        }
+      };
+    }
     box.textContent = 'Unknown question type';
     return { value: () => null, lock() {}, show() {} };
   }
   // The why-panel after an answer: why the key is right (and the working for a number)
   function whyHtml(q) {
+    if (q.type === 'write') return `<p class="ac-why">${esc(q.why || 'Compare your answer with the model and tick the points it makes.')}</p>`;
     const steps = (q.type === 'num' || q.type === 'fill') && q.steps ? `<ol class="ac-steps">${q.steps.map(s => `<li>${esc(s)}</li>`).join('')}</ol>` : '';
     return `<p class="ac-why">${esc(q.why)}</p>${steps}`;
   }

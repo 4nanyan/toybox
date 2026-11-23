@@ -27,36 +27,39 @@
     clock: '<circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/>', layers: '<path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/>' };
 
   const byId = {};
-  function index() { if (Object.keys(byId).length) return; b.questions.forEach(x => { byId[x.q.id] = x; }); b.mtq.forEach(x => { byId[x.m.id] = x; }); }
+  function index() { if (Object.keys(byId).length) return; b.questions.forEach(x => { byId[x.q.id] = x; }); b.mtq.forEach(x => { byId[x.m.id] = x; }); (b.cr || []).forEach(x => { byId[x.m.id] = x; }); }
   // A saved run holds ids only; the paper is made again from the bank (an item no longer live ends the run)
   function rebuild(r) {
     index();
     if (!r || !Array.isArray(r.items) || !r.items.every(it => byId[it.id])) return false;
-    paper = { seed: r.seed, plan: r.plan, items: r.items.map(it => (it.s === 'A' ? { q: byId[it.id].q, area: byId[it.id].area, section: 'A' } : { m: byId[it.id].m, area: byId[it.id].area, section: 'B' })) };
+    paper = { seed: r.seed, plan: r.plan, items: r.items.map(it => (it.s === 'A' ? { q: byId[it.id].q, area: byId[it.id].area, section: 'A' } : { m: byId[it.id].m, area: byId[it.id].area, section: it.s })) };
     return true;
   }
 
   function intro() {
-    const plan = A.mockPlan(b), X = b.P.meta.exam, marks = plan.otq2 * 2 + plan.otq1 + plan.mtq * X.mtqMarks;
+    const plan = A.mockPlan(b), X = b.P.meta.exam, marks = plan.otq2 * 2 + plan.otq1 + plan.mtq * X.mtqMarks + (plan.cr || 0) * (X.crMarks || 0);
+    const examMarks = X.otq2 * 2 + X.otq1 + X.mtq * X.mtqMarks + (X.cr || 0) * (X.crMarks || 0);
     const areas = Object.keys(plan.weight).map(a => a.toUpperCase()).join(', ');
     const rule = (pic, t) => `<li>${svg(PIC[pic])}<span>${t}</span></li>`;
     page.innerHTML = `<section class="po-hero">
         <p class="po-code">ACCA ${esc(b.P.meta.paper)}</p><h1 class="po-title">${plan.full ? 'Mock exam' : 'Mini mock'}</h1>
-        <div class="mk-stats"><div><b>${plan.otq2 + plan.otq1 + plan.mtq}</b><span>questions</span></div><div><b>${marks}</b><span>marks</span></div><div><b>${plan.minutes}</b><span>minutes</span></div></div>
+        <div class="mk-stats"><div><b>${plan.otq2 + plan.otq1 + plan.mtq + (plan.cr || 0)}</b><span>questions</span></div><div><b>${marks}</b><span>marks</span></div><div><b>${plan.minutes}</b><span>minutes</span></div></div>
         <button type="button" class="btn-solid po-next" id="go"><span>Start</span><small>The clock starts at once</small><i aria-hidden="true">${svg(PIC.go, 2.4)}</i></button>
       </section>
       <ul class="mk-rules">
         ${rule('list', `Section A: ${plan.otq2 + plan.otq1} objective test questions (${plan.otq1 ? `${plan.otq2} of 2 marks, ${plan.otq1} of 1 mark` : '2 marks each'})`)}
-        ${plan.mtq ? rule('layers', `Section B: ${plan.mtq} multi-task question${plan.mtq > 1 ? 's' : ''} of ${X.mtqMarks} marks`) : ''}
+        ${plan.mtq ? rule('layers', `Section B: ${plan.mtq} ${X.cr ? 'case' : 'multi-task question'}${plan.mtq > 1 ? 's' : ''} of ${X.mtqMarks} marks`) : ''}
+        ${plan.cr ? rule('list', `Section C: ${plan.cr} constructed-response question${plan.cr > 1 ? 's' : ''} of ${X.crMarks} marks: figures to complete and answers to write, which you mark yourself against the marking guide after you submit`) : ''}
         ${rule('target', `Pass mark ${X.passMark}%`)}
         ${rule('eye', 'No answers are shown until you submit. You can move between questions and flag them.')}
         ${rule('clock', 'Leaving the page keeps your answers, and the clock runs on.')}
       </ul>
-      ${b.mtq.length && X.mtq ? `<button type="button" class="btn-soft mk-b" id="go-b">Section B only: ${Math.min(X.mtq, b.mtq.length)} multi-task question${Math.min(X.mtq, b.mtq.length) > 1 ? 's' : ''}, ${Math.round(X.minutes * X.mtqMarks / (X.otq2 * 2 + X.otq1 + X.mtq * X.mtqMarks)) * Math.min(X.mtq, b.mtq.length)} minutes</button>` : ''}
-      ${plan.full ? '' : `<p class="note-box">The full exam needs every area. Until they are all in, this paper covers area ${areas} at the exam's pace (${X.minutes} minutes for ${X.otq2 * 2 + X.otq1 + X.mtq * X.mtqMarks} marks)${plan.mtq < X.mtq ? `; Section B's multi-task questions come from area ${(X.mtqAreas || []).map(a => a.toUpperCase()).join(', ')}` : ''}.</p>`}`;
+      ${b.mtq.length && X.mtq ? `<button type="button" class="btn-soft mk-b" id="go-b">Section B only: ${Math.min(X.mtq, b.mtq.length)} multi-task question${Math.min(X.mtq, b.mtq.length) > 1 ? 's' : ''}, ${Math.round(X.minutes * X.mtqMarks / examMarks) * Math.min(X.mtq, b.mtq.length)} minutes</button>` : ''}
+      ${(b.cr || []).length && X.cr ? `<button type="button" class="btn-soft mk-b" id="go-c">Section C only: ${Math.min(X.cr, b.cr.length)} constructed-response question${Math.min(X.cr, b.cr.length) > 1 ? 's' : ''}, ${Math.round(X.minutes * X.crMarks / examMarks) * Math.min(X.cr, b.cr.length)} minutes</button>` : ''}
+      ${plan.full ? '' : `<p class="note-box">The full exam needs every area. Until they are all in, this paper covers area ${areas} at the exam's pace (${X.minutes} minutes for ${examMarks} marks)${plan.mtq < X.mtq ? `; Section B's multi-task questions come from area ${(X.mtqAreas || []).map(a => a.toUpperCase()).join(', ')}` : ''}.</p>`}`;
     document.getElementById('go').onclick = () => {
       const seed = (Date.now() ^ Math.floor(Math.random() * 1e9)) >>> 0;
-      paper = E.buildMock({ questions: b.questions, mtq: b.mtq, weight: plan.weight }, plan, seed);
+      paper = E.buildMock({ questions: b.questions, mtq: b.mtq, cr: b.cr || [], weight: plan.weight }, plan, seed);
       if (!paper) { page.innerHTML = '<section class="empty"><h2>Not enough checked questions yet</h2><p>This paper needs more questions than the app has for now.</p><div class="btn-row"><a class="btn-solid" href="../">Back to ${esc(b.P.meta.paper)}</a></div></section>'; return; }
       run = { seed, plan, full: plan.full, start: Date.now(), minutes: plan.minutes, items: paper.items.map(it => ({ s: it.section, id: it.section === 'A' ? it.q.id : it.m.id })), resps: paper.items.map(() => null), flags: [], cur: 0 };
       save(); exam();
@@ -68,10 +71,20 @@
     if (gb) gb.onclick = () => {
       const seed = (Date.now() ^ Math.floor(Math.random() * 1e9)) >>> 0;
       const areas = Array.from(new Set(b.mtq.map(x => x.area))), w = {}; areas.forEach(a => { w[a] = 1; });
-      const n = Math.min(X.mtq, b.mtq.length), perQ = Math.round(X.minutes * X.mtqMarks / (X.otq2 * 2 + X.otq1 + X.mtq * X.mtqMarks));
+      const n = Math.min(X.mtq, b.mtq.length), perQ = Math.round(X.minutes * X.mtqMarks / examMarks);
       const rnd = E.rng(seed), pick = E.shuffle(b.mtq, rnd).slice(0, n);
       paper = { seed, plan: { otq2: 0, otq1: 0, mtq: n }, items: pick.map(x => ({ m: x.m, area: x.area, section: 'B' })) };
       run = { kind: 'B', seed, plan: paper.plan, full: false, start: Date.now(), minutes: perQ * n, items: paper.items.map(it => ({ s: 'B', id: it.m.id })), resps: paper.items.map(() => null), flags: [], cur: 0 };
+      save(); exam();
+    };
+    // Section C by itself, the same way: the exam's constructed-response questions, one from each area that has one
+    const gc = document.getElementById('go-c');
+    if (gc) gc.onclick = () => {
+      const seed = (Date.now() ^ Math.floor(Math.random() * 1e9)) >>> 0, rnd = E.rng(seed), seen = new Set(), pick = [];
+      E.shuffle(b.cr, rnd).forEach(x => { if (pick.length < X.cr && !seen.has(x.area)) { seen.add(x.area); pick.push(x); } });
+      E.shuffle(b.cr, rnd).forEach(x => { if (pick.length < X.cr && !pick.includes(x)) pick.push(x); });
+      paper = { seed, plan: { otq2: 0, otq1: 0, mtq: 0, cr: pick.length }, items: pick.map(x => ({ m: x.m, area: x.area, section: 'C' })) };
+      run = { kind: 'C', seed, plan: paper.plan, full: false, start: Date.now(), minutes: Math.round(X.minutes * X.crMarks / examMarks) * pick.length, items: paper.items.map(it => ({ s: 'C', id: it.m.id })), resps: paper.items.map(() => null), flags: [], cur: 0 };
       save(); exam();
     };
   }
@@ -80,7 +93,7 @@
   const mmss = ms => { const s = Math.max(0, Math.ceil(ms / 1000)); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`; };
 
   function exam() {
-    title.textContent = run.kind === 'B' ? 'Section B practice' : run.full ? 'Mock exam' : 'Mini mock';
+    title.textContent = run.kind === 'B' ? 'Section B practice' : run.kind === 'C' ? 'Section C practice' : run.full ? 'Mock exam' : 'Mini mock';
     timeEl.hidden = false;
     clearInterval(tick);
     const t = () => { const l = left(); timeEl.textContent = mmss(l); timeEl.classList.toggle('low', l < 5 * 60000); if (l <= 0) submit(true); };
@@ -122,7 +135,7 @@
         if (it.section === 'A') run.resps[i] = r; else { run.resps[i] = Array.isArray(run.resps[i]) ? run.resps[i] : it.m.items.map(() => null); run.resps[i][k] = r; }
         save();
         // (a tap for each pick, as in practice)
-        if (q.type !== 'num' && q.type !== 'fill') A.sound.pick(Array.isArray(r) ? r.filter(x => x != null).length : 1);
+        if (q.type !== 'num' && q.type !== 'fill' && q.type !== 'write') A.sound.pick(Array.isArray(r) ? r.filter(x => x != null).length : 1);
         const nb = page.querySelector(`.mock-nav [data-k="${i}"]`); if (nb) nb.classList.toggle('done', isDone(i));
       } });
     });
@@ -146,10 +159,14 @@
     const rec = { date: new Date().toISOString().slice(0, 10), full: !!run.full, ...(run.kind ? { kind: run.kind } : {}), pct: res.pct, got: res.got, max: res.max, area: res.area, section: res.section, timeUp: !!timeUp };
     A.addMock(rec);
     A.sound.done(res.pass);
-    const done = { paper, resps: run.resps };
+    const done = { paper, resps: run.resps, rec };
     run = null; A.put(A.RUN, null);
     report(res, timeUp, done);
   }
+  // The head of the result: the ring, the verdict and the marks
+  const head = res => `${E.ringHtml(res.pct, `${res.pct}<small>%</small>`, b.P.meta.exam.passMark)}
+        <p class="res-verdict">${res.pass ? 'Pass' : 'Not yet a pass'}</p>
+        <p class="res-line">${res.got} of ${res.max} marks · pass mark ${b.P.meta.exam.passMark}%</p>`;
   function report(res, timeUp, done) {
     title.textContent = 'Result'; sub.textContent = `ACCA ${b.P.meta.paper}`;
     const X = b.P.meta.exam, pc = (g, m) => (m ? Math.round(100 * g / m) : 0);
@@ -157,30 +174,41 @@
     const areaName = {}; b.P.areas.forEach(a => { areaName[a.id] = a.title; });
     // A bar per section and per area: the share of its marks won, with a tick at the pass mark
     const bar = (label, g, m) => `<div class="res-bar"><span>${esc(label)}</span><div class="res-meter" role="img" aria-label="${pc(g, m)}%"><i class="${pc(g, m) >= X.passMark ? 'ok' : ''}" style="width:${pc(g, m)}%"></i><em style="left:${X.passMark}%"></em></div><b>${g}/${m}</b></div>`;
+    // Written answers count only once marked: the learner ticks the marking guide's points under each one
+    const writes = done.paper.items.some(it => it.section !== 'A' && it.m.items.some(q => q.type === 'write'));
     page.innerHTML = `${timeUp ? '<p class="note-box">Time is up: the paper was submitted.</p>' : ''}
-      <section class="res-card ${res.pass ? 'pass' : ''}">${E.ringHtml(res.pct, `${res.pct}<small>%</small>`, X.passMark)}
-        <p class="res-verdict">${res.pass ? 'Pass' : 'Not yet a pass'}</p>
-        <p class="res-line">${res.got} of ${res.max} marks · pass mark ${X.passMark}%</p></section>
+      ${writes ? '<div class="note-box mk-mark"><p>Your written answers count once you mark them: open the answers and tick each point of the marking guide your answer makes. The score updates as you tick.</p><button type="button" class="btn-solid" id="mark-now">Mark my written answers</button></div>' : ''}
+      <section class="res-card ${res.pass ? 'pass' : ''}" id="res-card">${head(res)}</section>
       <h2 class="sec-h">By section</h2>
-      <div class="res-bars">${['A', 'B'].filter(s => res.section[s][1]).map(s => bar(`Section ${s}`, res.section[s][0], res.section[s][1])).join('')}</div>
+      <div class="res-bars" id="res-sec">${['A', 'B', 'C'].filter(s => res.section[s] && res.section[s][1]).map(s => bar(`Section ${s}`, res.section[s][0], res.section[s][1])).join('')}</div>
       <h2 class="sec-h">By area</h2>
-      <div class="res-bars">${Object.keys(res.area).sort().map(a => bar(`Area ${a.toUpperCase()}`, res.area[a][0], res.area[a][1])).join('')}</div>
+      <div class="res-bars" id="res-area">${Object.keys(res.area).sort().map(a => bar(`Area ${a.toUpperCase()}`, res.area[a][0], res.area[a][1])).join('')}</div>
       <p class="res-key">The tick on each bar is the pass mark (${X.passMark}%).</p>
       ${missed.length ? `<h2 class="sec-h">Outcomes to go over</h2><div class="res-list">${missed.map(o => `<a class="res-o" href="../study/?set=${o.part}&amp;o=${o.id}"><span><b>${esc(o.ref)}</b>${esc(o.text)}</span>${svg(PIC.chev, 2.4)}</a>`).join('')}</div>` : ''}
       <div class="btn-row"><button type="button" class="btn-soft" id="answers">See the answers</button><a class="btn-solid" href="../">Back to ${esc(b.P.meta.paper)}</a></div>
       <div id="review"></div>`;
+    // A tick in the marking guide: the paper is marked again, the head and bars redrawn, the saved result updated
+    const remark = () => {
+      const r2 = E.scoreMock(done.paper, done.resps, X.passMark);
+      const card = document.getElementById('res-card'); card.className = `res-card ${r2.pass ? 'pass' : ''}`; card.innerHTML = head(r2);
+      document.getElementById('res-sec').innerHTML = ['A', 'B', 'C'].filter(s => r2.section[s] && r2.section[s][1]).map(s => bar(`Section ${s}`, r2.section[s][0], r2.section[s][1])).join('');
+      document.getElementById('res-area').innerHTML = Object.keys(r2.area).sort().map(a => bar(`Area ${a.toUpperCase()}`, r2.area[a][0], r2.area[a][1])).join('');
+      if (done.rec) { Object.assign(done.rec, { pct: r2.pct, got: r2.got, max: r2.max, area: r2.area, section: r2.section }); A.replaceLastMock(done.rec); }
+    };
+    const mn = document.getElementById('mark-now');
+    if (mn) mn.onclick = () => { document.getElementById('answers').click(); const w = document.querySelector('#review .ac-write'); if (w) w.scrollIntoView({ block: 'start' }); };
     document.getElementById('answers').onclick = () => {
       const box = document.getElementById('review'); box.innerHTML = '';
       done.paper.items.forEach((it, i) => {
         const qsOf = it.section === 'A' ? [it.q] : it.m.items;
         const sec = document.createElement('section'); sec.className = 'mock-q rev-q';
-        sec.innerHTML = `<h2 class="sec-h">Question ${i + 1}</h2>${it.section === 'B' ? `<div class="aq-stem"><p class="aq-case">${esc(it.m.scenario)}</p>${E.figHtml(it.m)}</div>` : ''}`;
+        sec.innerHTML = `<h2 class="sec-h">Question ${i + 1}</h2>${it.section !== 'A' ? `<div class="aq-stem"><p class="aq-case">${esc(it.m.scenario)}</p>${E.figHtml(it.m)}</div>` : ''}`;
         qsOf.forEach((q, k) => {
           const r = it.section === 'A' ? done.resps[i] : (done.resps[i] || [])[k];
-          const d = document.createElement('div'); d.className = k || it.section === 'B' ? 'mtq-part' : 'rev-a';
+          const d = document.createElement('div'); d.className = k || it.section !== 'A' ? 'mtq-part' : 'rev-a';
           d.innerHTML = `${E.stemHtml(q)}<div></div><div class="note-box">${E.whyHtml(q)}</div>`;
           sec.appendChild(d);
-          E.render(q, d.children[1], { value: r == null ? undefined : r }).show();
+          E.render(q, d.children[1], { value: r == null ? undefined : r, onMark: q.type === 'write' ? v => { done.resps[i] = Array.isArray(done.resps[i]) ? done.resps[i] : it.m.items.map(() => null); done.resps[i][k] = v; remark(); } : null }).show();
         });
         box.appendChild(sec);
       });

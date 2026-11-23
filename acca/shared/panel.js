@@ -81,7 +81,7 @@
   const icon = d => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
   function actions(b) {
     const X = b.P.meta.exam, due = R ? R.todayCount(A.isMine, A.GROUP) : 0, more = R ? R.moreCount(A.isMine) : 0;
-    const plan = A.mockPlan(b), marks = plan.otq2 * 2 + plan.otq1 + plan.mtq * X.mtqMarks;
+    const plan = A.mockPlan(b), marks = plan.otq2 * 2 + plan.otq1 + plan.mtq * X.mtqMarks + (plan.cr || 0) * (X.crMarks || 0);
     const act = (href, pic, name, line, hot) => `<a class="ap-act${hot ? ' hot' : ''}" href="${href}"><i>${icon(pic)}</i><b>${name}</b><em>${line}</em></a>`;
     return `<nav class="acca-panel ap-actions" lang="en" aria-label="Practice">
       ${act(`study/?mode=review${due ? '' : '&amp;more=1'}`, '<path d="M20 12a8 8 0 1 1-3-6.2"/><path d="M20 4v5h-5"/>', 'Review', due ? `${due} due today` : more ? `${more} more` : 'Nothing due', due > 0)}
@@ -92,7 +92,7 @@
   // Outcomes learnt and in all
   function learnt(b) { let done = 0, all = 0; b.P.areas.forEach(a => a.parts.forEach(p => { all += p.outcomes.length; done += A.progress(p.storageKey).mastered.filter(id => p.outcomes.some(o => o.id === id)).length; })); return [done, all]; }
   function info(b) {
-    const P = b.P, X = P.meta.exam, mocks = A.mocks().filter(m => m.kind !== 'B');
+    const P = b.P, X = P.meta.exam, mocks = A.mocks().filter(m => !m.kind);
     let done = 0, all = 0;
     P.areas.forEach(a => a.parts.forEach(p => { all += p.outcomes.length; done += A.progress(p.storageKey).mastered.filter(id => p.outcomes.some(o => o.id === id)).length; }));
     // Ready to sit the exam: the whole syllabus learnt, the last three full mocks at READY % or more (a margin
@@ -113,7 +113,7 @@
         <ul class="ap-ready">${checks.map(([ok, t]) => `<li class="${ok ? 'ok' : ''}"><span aria-hidden="true">${ok ? '✓' : ''}</span>${esc(t)}</li>`).join('')}</ul>
       </div>
       ${mocks.length ? `<div class="ap-card"><h2>Mock exams</h2><ol class="ap-mocks">${mocks.slice(-6).reverse().map(m => `<li><span>${esc(m.date)} · ${m.full ? 'Full' : 'Mini'}</span><i aria-hidden="true"><u class="${m.pct >= X.passMark ? 'pass' : ''}" style="width:${Math.max(0, Math.min(100, m.pct))}%"></u></i><b class="${m.pct >= X.passMark ? 'pass' : 'fail'}">${m.pct}%</b></li>`).join('')}</ol></div>` : ''}
-      <p class="ap-note">The exam: ${X.minutes} minutes, ${X.otq2 * 2 + X.otq1 + X.mtq * X.mtqMarks} marks, pass mark ${X.passMark}%. Section A: ${X.otq2 + X.otq1} objective test questions (${X.otq1 ? `${X.otq2} of 2 marks, ${X.otq1} of 1` : '2 marks each'}); Section B: ${X.mtq} multi-task questions of ${X.mtqMarks} marks, ${X.mtqAreas ? `one each from area ${X.mtqAreas.map(a => a.toUpperCase()).join(', ')}` : 'one per area'}. The syllabus follows ACCA's study guide for ${esc(P.meta.syllabus.replace('/', ' to '))}; every question is written for this app.</p>
+      <p class="ap-note">The exam: ${X.minutes} minutes, ${X.otq2 * 2 + X.otq1 + X.mtq * X.mtqMarks + (X.cr || 0) * (X.crMarks || 0)} marks, pass mark ${X.passMark}%. Section A: ${X.otq2 + X.otq1} objective test questions (${X.otq1 ? `${X.otq2} of 2 marks, ${X.otq1} of 1` : '2 marks each'}); Section B: ${X.mtq} ${X.cr ? 'case' : 'multi-task question'}s of ${X.mtqMarks} marks, ${X.mtqAreas ? `one each from area ${X.mtqAreas.map(a => a.toUpperCase()).join(', ')}` : X.cr ? 'from any area' : 'one per area'}.${X.cr ? ` Section C: ${X.cr} constructed-response questions of ${X.crMarks} marks.` : ''} The syllabus follows ACCA's study guide for ${esc(P.meta.syllabus.replace('/', ' to '))}; every question is written for this app.</p>
     </section>`;
   }
   // The list of parts drawn by shared/toybox.js is one long run of rows (its rows follow the syllabus' parts in

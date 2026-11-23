@@ -23,4 +23,6 @@ function fmt(q, ind = '') {
   return s;
 }
 parts.forEach(p => { const d = D[p]; (d.questions || []).filter(want).forEach(q => console.log(fmt(q)));
-  (d.mtq || []).forEach(m => { const items = m.items.filter(want); if (!items.length) return; console.log(`MULTI-TASK ${m.id}: ${m.scenario}\n${tbl(m.table)}${cht(m.chart)}`); items.forEach(q => console.log(fmt(q, '  '))); }); });
+  (d.mtq || []).forEach(m => { const items = m.items.filter(want); if (!items.length) return; console.log(`MULTI-TASK ${m.id}: ${m.scenario}\n${tbl(m.table)}${cht(m.chart)}`); items.forEach(q => console.log(fmt(q, '  '))); });
+  // (Section C: a written task asks the solver for its own short answer, compared with the marking guide by the fact check)
+  (d.cr || []).forEach(m => { const items = m.items.filter(want); if (!items.length) return; console.log(`CONSTRUCTED-RESPONSE ${m.id}: ${m.scenario}\n${tbl(m.table)}${cht(m.chart)}`); items.forEach(q => console.log(fmt(q, '  ') + (q.type === 'write' ? '  Written task: answer "a" with your own answer in note form (points you would make, with figures)\n' : ''))); }); });

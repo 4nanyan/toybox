@@ -16,7 +16,8 @@
     { id: 'bt', code: 'BT', name: 'Business and Technology', path: 'bt/' },
     { id: 'ma', code: 'MA', name: 'Management Accounting', path: 'ma/' },
     { id: 'fa', code: 'FA', name: 'Financial Accounting', path: 'fa/' },
-    { id: 'lw', code: 'LW', name: 'Corporate and Business Law', path: 'lw/' }
+    { id: 'lw', code: 'LW', name: 'Corporate and Business Law', path: 'lw/' },
+    { id: 'fr', code: 'FR', name: 'Financial Reporting', path: 'fr/' }
   ];
   const PAPER = (document.body && document.body.dataset.paper) || 'bt';
   // Review items of a paper: its parts' storage keys are acca-<paper>-<part>-v1
@@ -59,16 +60,18 @@
       part[p.id] = Object.assign({ area: a.id, has: !!D[p.id] }, p);
       p.outcomes.forEach(o => { outcome[o.id] = Object.assign({ area: a.id, part: p.id }, o); });
     }));
-    const questions = [], mtq = [];
+    const questions = [], mtq = [], cr = [];
     Object.keys(D).forEach(pid => {
       if (!part[pid]) return;
       (D[pid].questions || []).filter(q => !q.off && outcome[q.o] && E.live(q)).forEach(q => questions.push({ q, area: part[pid].area, part: pid }));
       (D[pid].mtq || []).filter(m => !m.off && (m.o || []).every(o => outcome[o]) && E.live(m) && m.items.every(E.live)).forEach(m => mtq.push({ m, area: part[pid].area, part: pid }));
+      // (Section C: constructed-response questions, the same shape as a multi-task question)
+      (D[pid].cr || []).filter(m => !m.off && (m.o || []).every(o => outcome[o]) && E.live(m) && m.items.every(E.live)).forEach(m => cr.push({ m, area: part[pid].area, part: pid }));
     });
     const lessons = {};
     Object.keys(D).forEach(pid => Object.assign(lessons, (D[pid] && D[pid].lessons) || {}));
     // (P: the paper's syllabus; BT is its older name, kept for the pages written before there was a second paper)
-    return { P: BT, BT, paper, outcome, part, questions, mtq, lessons };
+    return { P: BT, BT, paper, outcome, part, questions, mtq, cr, lessons };
   }
   // Areas whose parts all have content count for a mock; the weight of an area is its number of outcomes
   function mockWeight(b) {
@@ -82,17 +85,22 @@
   // (exam.mtqAreas; every area when not named: BT)
   function mockPlan(b) {
     const P = b.P, X = P.meta.exam, w = mockWeight(b), areas = Object.keys(w), mtqAreas = X.mtqAreas || P.areas.map(a => a.id);
-    const examMarks = X.otq2 * 2 + X.otq1 + X.mtq * X.mtqMarks;
-    if (areas.length === P.areas.length) return { full: true, otq2: X.otq2, otq1: X.otq1, mtq: X.mtq, minutes: X.minutes, weight: w, mtqAreas };
+    // (Section C, Applied Skills: exam.cr constructed-response questions of exam.crMarks, one from each of exam.crAreas)
+    const crAreas = X.crAreas || [], crMarks = X.crMarks || 0;
+    const examMarks = X.otq2 * 2 + X.otq1 + X.mtq * X.mtqMarks + (X.cr || 0) * crMarks;
+    if (areas.length === P.areas.length) return { full: true, otq2: X.otq2, otq1: X.otq1, mtq: X.mtq, cr: X.cr || 0, minutes: X.minutes, weight: w, mtqAreas, crAreas };
     const share = areas.length / P.areas.length;
     const otq2 = X.otq2 ? Math.max(1, Math.round(X.otq2 * share)) : 0, otq1 = X.otq1 ? Math.max(1, Math.round(X.otq1 * share)) : 0;
-    const mtq = areas.filter(a => mtqAreas.includes(a)).length, marks = otq2 * 2 + otq1 + mtq * X.mtqMarks;
-    return { full: false, otq2, otq1, mtq, minutes: Math.round(X.minutes * marks / examMarks), weight: w, mtqAreas };
+    const mtq = Math.min(X.mtq, areas.filter(a => mtqAreas.includes(a)).length), cr = Math.min(X.cr || 0, areas.filter(a => crAreas.includes(a)).length);
+    const marks = otq2 * 2 + otq1 + mtq * X.mtqMarks + cr * crMarks;
+    return { full: false, otq2, otq1, mtq, cr, minutes: Math.round(X.minutes * marks / examMarks), weight: w, mtqAreas, crAreas };
   }
   // (the keys of BT keep the names they had before there was a second paper)
   const MOCKS = `acca-${PAPER}-mocks-v1`, RUN = `acca-${PAPER}-mock-v1`;
   const mocks = () => { const v = get(MOCKS); return Array.isArray(v) ? v : []; };
   function addMock(rec) { const a = mocks(); a.push(rec); put(MOCKS, a.slice(-50)); }
+  // (a written answer marked after the paper was saved: the last result is replaced by the marked one)
+  function replaceLastMock(rec) { const a = mocks(); if (a.length) { a[a.length - 1] = rec; put(MOCKS, a); } }
 
   // Sound: the study apps' acoustic marimba voice (shared/cafe.js), the same notes as chinese/study; on unless the
   // learner turns it off (saved per device). Haptics: a short tap on phones that have them, with the sound
@@ -154,5 +162,5 @@
     else { delete p[paper]; skip = skip.filter(x => x !== prefix); }
     put(PASSED, p); put(SKIP, skip);
   }
-  window.Acca = { passed, setPassed, gloss, sound, DATA_V, GROUP, PAPERS, PAPER, isPaper, isMine, isBt, get, put, progress, saveProgress, bank, mockWeight, mockPlan, mocks, addMock, MOCKS, RUN };
+  window.Acca = { passed, setPassed, gloss, sound, DATA_V, GROUP, PAPERS, PAPER, isPaper, isMine, isBt, get, put, progress, saveProgress, bank, mockWeight, mockPlan, mocks, addMock, replaceLastMock, MOCKS, RUN };
 })();
