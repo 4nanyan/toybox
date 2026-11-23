@@ -19,7 +19,9 @@ As of 2026-11-22 (UTC):
   (ROADMAP.md, "Calibration"); fill tasks for MA and FA Section B; LW format follows ACCA's LW-GLO items.
 - **Option lengths** (2026-11-22): every part of BT, MA, FA and LW has the key as the longest option in at most 25% of
   its mc questions (77 items reworded, solved blind again, all in agreement); check_paper.js shows no warnings.
-- **Next**: a paper chosen by the owner (the next Applied Skills
+- **FR**: complete and live (94 outcomes, 1,362 questions, 28 Section B cases, 10 Section C questions with written
+  answers marked against a guide; the mock is the real exam, 100 marks).
+- **Next**: the next Applied Skills paper (AA or PM), on FR's Section C format; then AI marking of written answers (the next Applied Skills
   papers need their own question shapes: a marking-guide format for written answers).
 - **Not verified for any paper**: a real phone or Safari, and difficulty against the real exam (the owner sits
   ACCA's own specimen exam and compares).

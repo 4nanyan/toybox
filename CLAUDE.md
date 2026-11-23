@@ -62,7 +62,8 @@ This repository is public. Never put personal or sensitive information in it:
   sound is synthesised. During a round a frame writes nothing to the DOM (everything that moves is canvas).
 - ACCA exam prep (`acca/`, owner 2026-11-19; a course in the list since 2026-11-20): the one course that is not a
   language. It prepares for the ACCA exams, one paper at a time: Business and Technology (BT, complete) and
-  Management Accounting (MA, from 2026-11-21). Its content (lessons, questions, the study, review and mock pages) is
+  Management Accounting (MA, from 2026-11-21), then FA, LW and FR (the first Applied Skills paper, with Section C
+  written answers marked by the learner against a marking guide: FORMAT.md "Write"). Its content (lessons, questions, the study, review and mock pages) is
   English only, as the exams are; the words-first and arcade rules do not apply to it (`noArcade`). It is a course in
   `COURSES` like the others (Learn grid, edit toggle, Today, Continue, the daily goal and streak through
   `ToyboxApp.opened/answered`), so its catalogue labels (goal, step text, the kind `outcomes`, the group `papers`)
