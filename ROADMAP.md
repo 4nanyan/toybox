@@ -830,6 +830,9 @@ Safari/iOS.
 - 2026-11-23, owner's report: a grid question's rows (part of the question) showed term marks before it was answered.
   Terms are now never marked inside the answers (grid rows, options, fill lines, number boxes); gloss.js tests every
   kind in the first questions of a part.
+- 2026-11-23, owner's report: on a filled colour block with white text (the last step of a flow picture, a revealed
+  answer) the term's blue underline vanished. There it is now white; acca/tools/tests/underline.js checks every
+  marked term in every lesson of a paper (BT had 97 hidden before; 0 in all four papers after).
 
 - Korean in the glossary (owner, 2026-11-22: the owner studies in Korean and asked for Korean only, accepting that
   it sets aside the rule of adding every UI language together). Every term of the four papers (BT 648, MA 517, FA
