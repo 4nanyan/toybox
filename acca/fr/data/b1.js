@@ -994,7 +994,7 @@
           answer: 1,
           wrong: { 0: "Capitalised interest is part of the factory's cost, so it is depreciated with the rest.", 2: "This charges a full year, though the factory was ready only on 31 October.", 3: "This depreciates from 1 March, when work started, not from when the factory was ready for use." },
           why: "The depreciable amount is the factory's whole cost, capitalised interest included, and depreciation starts when the asset is available for use: two months, November and December, of a 40-year life.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b1-01-4", type: "mc", marks: 2, diff: 3,
@@ -1015,7 +1015,7 @@
           rev: ['solve', 'fact']
         }
       ],
-      rev: ['fact']
+      rev: ['solve', 'fact']
     }
   ],
   cr: []

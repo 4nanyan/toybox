@@ -266,7 +266,7 @@
       answer: 1,
       wrong: { 0: "This leaves the brand out of the net assets; in a business combination an identifiable brand is recognised separately at fair value.", 2: "IFRS 3 does not allow negative goodwill to be carried as an asset.", 3: "A bargain purchase gain is recognised in profit or loss, not other comprehensive income." },
       why: "Net assets at fair value = $2,700,000 + $500,000 = $3,200,000, more than the $3,000,000 paid. Once the figures are confirmed, the $200,000 bargain purchase gain goes to profit or loss at the acquisition date.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "b2a-14", o: "b2a", type: "mc", marks: 2, diff: 1,
