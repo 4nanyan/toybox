@@ -234,7 +234,7 @@
       answer: 0,
       wrong: { 1: "Picking every item over a set value is selecting specific items; nothing follows about the rest.", 2: "Items chosen by management are biased and give the rest no chance of selection.", 3: "A single month is block selection; the other months have no chance of being chosen." },
       why: "Audit sampling applies a procedure to less than 100% of a population in a way that gives every sampling unit a chance of selection, so the result supports a conclusion about the whole population.",
-      rev: ['solve', 'fact']
+      rev: ["solve", "fact"]
     },
     {
       id: "d3a-02", o: "d3a", type: "mr", marks: 2, diff: 2,
@@ -249,7 +249,7 @@
       answer: [1, 3],
       wrong: { 0: "Testing every balance over a set size is 100% testing of specific items, not sampling.", 2: "All items over a threshold are specific items; the smaller credit notes are not covered.", 4: "Items picked because they are known to be disputed are specific, risk-based items." },
       why: "Random selection and monetary unit sampling both give every unit in the population a chance of selection, so the result can be extended to the population. The others select specific items.",
-      rev: ['solve', 'fact']
+      rev: ["solve", "fact"]
     },
     {
       id: "d3a-03", o: "d3a", type: "match", marks: 2, diff: 2,
@@ -263,7 +263,7 @@
       cols: ["Sampling risk", "Non-sampling risk"],
       answer: [0, 1, 1, 0],
       why: "Sampling risk arises only because part of the population is tested: an unrepresentative sample. Missing an error that was examined and using the wrong procedure would cause a wrong conclusion even with 100% testing, so they are non-sampling risks.",
-      rev: ['solve', 'fact']
+      rev: ["solve", "fact"]
     },
     {
       id: "d3a-04", o: "d3a", type: "mc", marks: 2, diff: 2,
@@ -277,7 +277,7 @@
       answer: 1,
       wrong: { 0: "Wrongly rejecting a fair population leads to extra work, but the opinion will not be wrong.", 2: "That concerns a test of controls, and it leads to extra substantive work, not a wrong opinion.", 3: "Over-testing wastes time; it is not a sampling risk leading to a wrong opinion." },
       why: "The effectiveness side of sampling risk is accepting a population that is in fact materially misstated. A misstatement then goes undetected, so the opinion may be wrong. The other side only makes the audit less efficient.",
-      rev: ['solve', 'fact']
+      rev: ["solve", "fact"]
     },
     {
       id: "d3a-05", o: "d3a", type: "mc", marks: 2, diff: 2,
@@ -286,7 +286,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: quality control over the work reduces non-sampling risk.", 1: "Statement 1 is also correct: the more of the population tested, the lower the sampling risk.", 3: "Both statements are correct." },
       why: "Sampling risk falls as more of the population is tested and disappears only with 100% testing. Non-sampling risk, such as misreading evidence, is reduced by proper planning, direction, supervision and review.",
-      rev: ['solve', 'fact']
+      rev: ["solve", "fact"]
     },
     {
       id: "d3a-06", o: "d3a", type: "mc", marks: 2, diff: 2,
@@ -300,7 +300,7 @@
       answer: 2,
       wrong: { 0: "A larger sample from the same ledger still could not find suppliers left out of it.", 1: "Control risk is the client's controls failing; the issue here is the auditor's choice of population.", 3: "Supplier statements are reliable, but testing the wrong population still leaves the omission undetected." },
       why: "A liability left out of the ledger cannot be selected from the ledger, so the procedure cannot meet its objective. Using an inappropriate population is a non-sampling risk; the population should be suppliers generally, such as the list of all suppliers or after-date payments.",
-      rev: ['fact']
+      rev: ["fact"]
     },
     {
       id: "d3a-07", o: "d3a", type: "match", marks: 2, diff: 2,
@@ -314,7 +314,7 @@
       cols: ["Yes", "No"],
       answer: [0, 0, 0, 1],
       why: "Testing every item suits few large items, a significant risk with no other good evidence, and tests a computer can run cheaply on all items. A large, low-risk population of small similar items is where sampling is most efficient.",
-      rev: ['solve', 'fact']
+      rev: ["solve", "fact"]
     },
     {
       id: "d3a-08", o: "d3a", type: "mc", marks: 2, diff: 1,
@@ -328,7 +328,7 @@
       answer: 0,
       wrong: { 1: "Useful for valuation work, but it does not show the population is complete.", 2: "Choosing large lines is a selection decision, made after the population is confirmed.", 3: "Representations do not replace testing that the population is complete." },
       why: "Before sampling, the auditor makes sure the population is complete and is the right one for the assertion. Agreeing the listing total (and casting it) to the ledger shows the listing covers the whole balance.",
-      rev: ['solve', 'fact']
+      rev: ["solve", "fact"]
     },
     {
       id: "d3a-09", o: "d3a", type: "mc", marks: 2, diff: 2,
@@ -342,7 +342,7 @@
       answer: 3,
       wrong: { 0: "Invoices would be the unit in a random or systematic sample of invoices.", 1: "Asset lines are the unit when items are counted, not value-weighted.", 2: "A category is a stratum or class, not a sampling unit." },
       why: "Monetary unit sampling treats each monetary unit in the population as a sampling unit. The item that contains a selected $1 is the one tested, which is why larger items have a higher chance of selection.",
-      rev: ['solve', 'fact']
+      rev: ["solve", "fact"]
     },
     {
       id: "d3a-10", o: "d3a", type: "mr", marks: 2, diff: 2,
@@ -357,7 +357,7 @@
       answer: [0, 2],
       wrong: { 1: "Sampling brings sampling risk; it does not remove the risk of a wrong conclusion.", 3: "The ISAs allow 100% testing and it is sometimes the right choice.", 4: "The population must always be complete and appropriate, or the conclusion is about the wrong set." },
       why: "An audit gives reasonable, not absolute, assurance, and a well-designed sample gives sufficient appropriate evidence at a sensible cost. Testing every item would usually take far more time and fee than the assurance requires.",
-      rev: ['solve', 'fact']
+      rev: ["solve", "fact"]
     },
     {
       id: "d3a-11", o: "d3a", type: "mc", marks: 2, diff: 2,
@@ -371,7 +371,7 @@
       answer: 3,
       wrong: { 0: "High-value and key items are a standard reason for specific selection.", 1: "Unusual or risky items are often chosen specifically.", 2: "Items may be chosen to learn about the business or a type of transaction." },
       why: "Selecting specific items is valid for large, key, risky or informative items, but it is not sampling: the results cannot be projected to the items left out, which need other evidence.",
-      rev: ['solve', 'fact']
+      rev: ["solve", "fact"]
     },
     {
       id: "d3a-12", o: "d3a", type: "mc", marks: 2, diff: 2,
@@ -385,7 +385,7 @@
       answer: 0,
       wrong: { 1: "Tolerable misstatement is not set above performance materiality.", 2: "Overall materiality is higher than performance materiality, so it would be too high.", 3: "The clearly trivial level is far too low and is used for listing misstatements, not for sampling." },
       why: "Tolerable misstatement is the application of performance materiality to a sampling procedure. It may equal performance materiality or be lower, so it is at most $120,000.",
-      rev: ['solve', 'fact']
+      rev: ["solve", "fact"]
     },
     {
       id: "d3a-13", o: "d3a", type: "match", marks: 2, diff: 3,
@@ -397,7 +397,7 @@
       cols: ["Ineffective", "Inefficient"],
       answer: [0, 1],
       why: "Over-relying on a control means too little substantive work and a misstatement may be missed: an ineffective audit. Under-relying leads to more substantive work than needed: inefficient but not wrong.",
-      rev: ['solve', 'fact']
+      rev: ["solve", "fact"]
     },
     {
       id: "d3a-14", o: "d3a", type: "mc", marks: 2, diff: 3,
@@ -411,7 +411,7 @@
       answer: 2,
       wrong: { 0: "Tracing from dispatch notes to the records tests completeness, not occurrence.", 1: "Orders may never have led to sales; starting from them tests the other direction.", 3: "After-date receipts cover only some customers and test the year-end balance." },
       why: "To test occurrence the auditor starts from what is recorded, here the sales invoices in the ledger, and vouches back to dispatch notes and orders. The direction of the test sets the population.",
-      rev: ['solve', 'fact']
+      rev: ["solve", "fact"]
     },
     {
       id: "d3a-15", o: "d3a", type: "mc", marks: 2, diff: 1,
@@ -425,7 +425,7 @@
       answer: 2,
       wrong: { 0: "Random selection makes the sample fair, but a fair sample can still be unrepresentative by chance.", 1: "Sampling risk arises in both kinds of test.", 3: "Using an unsuitable procedure is non-sampling risk." },
       why: "Sampling risk exists because only part of the population is examined. Any sample, however chosen, may differ from the population; only testing all items removes that risk.",
-      rev: ['solve', 'fact']
+      rev: ["solve", "fact"]
     },
     {
       id: "d3b-01", o: "d3b", type: "mc", marks: 2, diff: 1,
@@ -439,7 +439,7 @@
       answer: 3,
       wrong: { 0: "Size and method alone do not make it statistical; evaluation must use probability theory.", 1: "Evaluation must use probability theory; 'haphazard' is a selection method and not statistical.", 2: "Selection must be random; judgemental selection makes the approach non-statistical." },
       why: "Statistical sampling requires random selection of the sample items and the use of probability theory to evaluate the results, including measuring sampling risk. An approach lacking either is non-statistical.",
-      rev: ['solve', 'fact']
+      rev: ["solve", "fact"]
     },
     {
       id: "d3b-02", o: "d3b", type: "mc", marks: 2, diff: 2,
@@ -453,7 +453,7 @@
       answer: 1,
       wrong: { 0: "Random selection is only half the test; the evaluation must also use probability theory.", 2: "There is no size at which a sample becomes statistical.", 3: "It is still sampling: every invoice had a chance of selection and the auditor concludes on the population." },
       why: "Both conditions are needed for statistical sampling. Here the evaluation rested on judgement, not probability theory, so sampling risk was not measured and the approach is non-statistical.",
-      rev: ['solve', 'fact']
+      rev: ["solve", "fact"]
     },
     {
       id: "d3b-03", o: "d3b", type: "match", marks: 2, diff: 2,
@@ -467,7 +467,7 @@
       cols: ["Increase", "Decrease"],
       answer: [0, 1, 0, 1],
       why: "More risk and more expected error need more items. Accepting a larger tolerable misstatement needs less precision, and other evidence on the same assertion reduces what the sample must provide, so both reduce it.",
-      rev: ['solve', 'fact']
+      rev: ["solve", "fact"]
     },
     {
       id: "d3b-04", o: "d3b", type: "match", marks: 2, diff: 2,
@@ -481,7 +481,7 @@
       cols: ["Increase", "Decrease"],
       answer: [0, 1, 0, 0],
       why: "More planned reliance, more expected deviations and more assurance wanted all need a larger sample. A higher tolerable rate allows more deviations before the control fails, so fewer items are needed.",
-      rev: ['solve', 'fact']
+      rev: ["solve", "fact"]
     },
     {
       id: "d3b-05", o: "d3b", type: "mr", marks: 2, diff: 2,
@@ -496,7 +496,7 @@
       answer: [0, 2],
       wrong: { 1: "Statistical sampling usually needs training and software; that is a drawback.", 3: "Samples are not necessarily smaller; they are set by the chosen confidence and precision.", 4: "Every error found must still be investigated for its nature and cause." },
       why: "Using probability theory, the auditor can quantify sampling risk and state a confidence level, and the sample size follows from objective inputs, so the work can be defended on review.",
-      rev: ['solve', 'fact']
+      rev: ["solve", "fact"]
     },
     {
       id: "d3b-06", o: "d3b", type: "mc", marks: 2, diff: 2,
@@ -510,7 +510,7 @@
       answer: 2,
       wrong: { 0: "Sample size does not rise in proportion to the population.", 1: "Smaller balances do not of themselves reduce the sample needed for the same assurance.", 3: "A large population of small, alike balances is where sampling is most efficient." },
       why: "For large populations, the number of items has very little effect on the sample size needed for a given level of assurance. Size matters mainly when the population is small.",
-      rev: ['solve', 'fact']
+      rev: ["solve", "fact"]
     },
     {
       id: "d3b-07", o: "d3b", type: "mc", marks: 2, diff: 2,
@@ -519,7 +519,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: less variability in each stratum means fewer items overall.", 1: "Statement 1 is also correct: that is what stratification means.", 3: "Both statements are correct." },
       why: "Stratification splits a population into sub-populations of similar items, often by value. Because each stratum varies less, the auditor can often reach the same assurance with fewer items overall.",
-      rev: ['solve', 'fact']
+      rev: ["solve", "fact"]
     },
     {
       id: "d3b-08", o: "d3b", type: "mc", marks: 2, diff: 2,
@@ -533,7 +533,7 @@
       answer: 1,
       wrong: { 0: "Past success does not reduce the evidence needed when reliance increases.", 2: "Consistency is no reason to keep a sample that no longer matches the planned reliance.", 3: "If the auditor relies on a control, its operating effectiveness must be tested." },
       why: "The more the auditor intends to rely on a control to reduce substantive work, the more assurance the test of controls must give, so the sample size increases.",
-      rev: ['solve', 'fact']
+      rev: ["solve", "fact"]
     },
     {
       id: "d3b-09", o: "d3b", type: "mc", marks: 2, diff: 2,
@@ -547,7 +547,7 @@
       answer: 3,
       wrong: { 0: "A higher tolerable rate needs less precision, so it reduces the sample.", 1: "The tolerable rate is a key input to the sample size.", 2: "Whether a test is statistical depends on selection and evaluation, not the tolerable rate." },
       why: "If more deviations can be accepted while still relying on the control, the sample needs less precision, so fewer items are needed. A lower tolerable rate would need more items.",
-      rev: ['solve', 'fact']
+      rev: ["solve", "fact"]
     },
     {
       id: "d3b-10", o: "d3b", type: "mc", marks: 2, diff: 2,
@@ -561,7 +561,7 @@
       answer: 3,
       wrong: { 0: "Errors last year raise the expected misstatement, so more items are needed.", 1: "Lower performance materiality lowers tolerable misstatement, needing a larger sample.", 2: "A new system raises the risk of misstatement, needing a larger sample." },
       why: "Stratifying a varied population reduces variability within each group and so can reduce the sample size. More expected error, lower tolerable misstatement and higher risk all increase it.",
-      rev: ['solve', 'fact']
+      rev: ["solve", "fact"]
     },
     {
       id: "d3b-11", o: "d3b", type: "mr", marks: 2, diff: 2,
@@ -576,7 +576,7 @@
       answer: [0, 1],
       wrong: { 2: "Misstatements found in any sample, statistical or not, are projected to the population.", 3: "Haphazard selection is acceptable in non-statistical sampling, though not in statistical sampling.", 4: "The auditor must still design the sample: its purpose, population and size." },
       why: "The ISAs allow either approach. Non-statistical sampling uses judgement rather than probability theory, so sampling risk cannot be quantified, but its results are still projected and evaluated.",
-      rev: ['solve', 'fact']
+      rev: ["solve", "fact"]
     },
     {
       id: "d3b-12", o: "d3b", type: "mc", marks: 2, diff: 2,
@@ -590,7 +590,7 @@
       answer: 1,
       wrong: { 0: "Stratifying usually means testing large items more heavily, often all of them.", 2: "Stratification does not decide whether sampling is statistical.", 3: "Errors in each sampled stratum are still projected, stratum by stratum." },
       why: "Stratification puts similar items together, so each group can be tested in a way suited to it: perhaps all the large balances and a small sample of the rest, with less variability in each.",
-      rev: ['solve', 'fact']
+      rev: ["solve", "fact"]
     },
     {
       id: "d3b-13", o: "d3b", type: "match", marks: 2, diff: 2,
@@ -604,7 +604,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Statistical sampling needs random-based selection (random, systematic with a random start, or monetary unit) and probability-based evaluation. Haphazard selection is not random enough, and judgement is still needed, for example in setting tolerable misstatement and deciding how to respond to errors.",
-      rev: ['solve', 'fact']
+      rev: ["solve", "fact"]
     },
     {
       id: "d3b-14", o: "d3b", type: "mc", marks: 2, diff: 3,
@@ -618,7 +618,7 @@
       answer: 0,
       wrong: { 1: "Two sources of evidence on one assertion reduce, not increase, what each must give.", 2: "Payroll is not automatically tested 100%; the risk decides the extent.", 3: "A well-built proof in total, using reliable data, is valid substantive evidence." },
       why: "When substantive analytical procedures already give evidence on the same assertion, the sample needs to give less assurance, so the auditor may reduce its size.",
-      rev: ['solve', 'fact']
+      rev: ["solve", "fact"]
     },
     {
       id: "d3b-15", o: "d3b", type: "mc", marks: 2, diff: 3,
@@ -632,7 +632,7 @@
       answer: 2,
       wrong: { 0: "Last year's clean result is outweighed by this year's known mistakes.", 1: "Tolerable misstatement is only one input; expected misstatement has risen.", 3: "A representation cannot replace testing the balances themselves." },
       why: "A higher expected misstatement, here from the new credit controller's mistakes, means a larger sample is needed to conclude that actual misstatement does not exceed the tolerable amount.",
-      rev: ['solve', 'fact']
+      rev: ["solve", "fact"]
     },
     {
       id: "d3c-01", o: "d3c", type: "mc", marks: 2, diff: 1,
@@ -641,7 +641,7 @@
       answer: 2,
       wrong: { 0: "Systematic selection takes every nth item after a random start, not numbers from a generator.", 1: "Haphazard selection uses no structured technique; a random number generator is structured.", 3: "Block selection takes a run of consecutive items." },
       why: "Random selection uses random numbers to pick items so that each unit has an equal chance. It needs a population whose items can be numbered, such as a sequence of invoices.",
-      rev: ['solve', 'fact']
+      rev: ["solve", "fact"]
     },
     {
       id: "d3c-02", o: "d3c", type: "num", marks: 2, diff: 1,
@@ -649,7 +649,7 @@
       answer: { value: 80, dp: 0, unit: "invoices" },
       steps: ["Interval = number of units in the population ÷ sample size", "3,600 ÷ 45 = 80 invoices"],
       why: "In systematic selection, the interval is the number of units in the population divided by the sample size. After a random start between 1 and 80, every 80th invoice is selected.",
-      rev: ['solve', 'fact']
+      rev: ["solve", "fact"]
     },
     {
       id: "d3c-03", o: "d3c", type: "mc", marks: 2, diff: 2,
@@ -658,7 +658,7 @@
       answer: 0,
       wrong: { 1: "240 is four intervals with no random start added.", 2: "263 is the fifth item: 23 + 4 x 60.", 3: "183 is not on the sequence: 183 − 23 = 160, which is not a whole number of intervals." },
       why: "The items are 23, 83, 143 and 203: the start plus 0, 1, 2 and 3 intervals. The fourth item is 23 + 3 x 60 = 203.",
-      rev: ['solve', 'fact']
+      rev: ["solve", "fact"]
     },
     {
       id: "d3c-04", o: "d3c", type: "num", marks: 2, diff: 2,
@@ -666,7 +666,7 @@
       answer: { value: 50000, dp: 0, unit: "$" },
       steps: ["Interval = population value ÷ sample size", "$2,750,000 ÷ 55 = $50,000"],
       why: "In monetary unit sampling each $1 is a unit, so the interval is the population value divided by the sample size. Every $50,000th $ after a random start is selected, and the balance holding it is tested.",
-      rev: ['solve', 'fact']
+      rev: ["solve", "fact"]
     },
     {
       id: "d3c-05", o: "d3c", type: "mc", marks: 2, diff: 2,
@@ -680,7 +680,7 @@
       answer: 1,
       wrong: { 0: "A balance below the interval may or may not hold a selected $.", 2: "Credit balances carry no positive $ in the cumulative total, so they need separate testing.", 3: "A nil balance holds no $ and cannot be selected by monetary unit sampling." },
       why: "Any item larger than the sampling interval must contain at least one of the selected $ points, so a $46,500 balance is certain to be chosen when the interval is $40,000.",
-      rev: ['solve', 'fact']
+      rev: ["solve", "fact"]
     },
     {
       id: "d3c-06", o: "d3c", type: "mr", marks: 2, diff: 2,
@@ -695,7 +695,7 @@
       answer: [1, 3],
       wrong: { 0: "Weighting towards large items is the method's main strength for testing overstatement.", 2: "Monetary unit sampling is commonly evaluated statistically.", 4: "It uses cumulative values, not a numbered sequence of items." },
       why: "Because selection is weighted by recorded value, items with small recorded values (understated or omitted) are rarely picked, and nil or credit balances hold no positive value to select.",
-      rev: ['solve', 'fact']
+      rev: ["solve", "fact"]
     },
     {
       id: "d3c-07", o: "d3c", type: "mc", marks: 2, diff: 2,
@@ -704,7 +704,7 @@
       answer: 3,
       wrong: { 0: "Random selection is the classic basis for statistical sampling.", 1: "Monetary unit sampling is a statistical, value-weighted method.", 2: "Systematic selection with a random start can be used statistically if there is no pattern." },
       why: "Haphazard selection has no structured technique, so the probability of each item being chosen is not known. Statistical evaluation needs random-based selection, so haphazard selection is used only in non-statistical sampling.",
-      rev: ['solve', 'fact']
+      rev: ["solve", "fact"]
     },
     {
       id: "d3c-08", o: "d3c", type: "mc", marks: 2, diff: 2,
@@ -718,7 +718,7 @@
       answer: 0,
       wrong: { 1: "Size is not the problem; the issue is how representative the items are.", 2: "Purchase invoices come from suppliers, so they are external documents.", 3: "Errors in the block will be found; the problem is concluding on the other weeks." },
       why: "Block selection takes consecutive items, which usually share the same staff, systems and conditions. One block rarely represents the population, so it is seldom appropriate for audit sampling.",
-      rev: ['solve', 'fact']
+      rev: ["solve", "fact"]
     },
     {
       id: "d3c-09", o: "d3c", type: "match", marks: 2, diff: 2,
@@ -732,7 +732,7 @@
       cols: ["Systematic", "Monetary unit", "Haphazard", "Block"],
       answer: [0, 1, 2, 3],
       why: "Systematic selection uses a fixed interval; monetary unit sampling uses an interval of value; haphazard selection is unstructured but unbiased; block selection takes a run of consecutive items.",
-      rev: ['solve', 'fact']
+      rev: ["solve", "fact"]
     },
     {
       id: "d3c-10", o: "d3c", type: "mc", marks: 2, diff: 2,
@@ -746,7 +746,7 @@
       answer: 2,
       wrong: { 0: "Haphazard selection is acceptable in non-statistical sampling.", 1: "Nothing suggests the claims need 100% testing.", 3: "Expense claims are a normal population to sample." },
       why: "Haphazard selection must consciously avoid bias. Taking the first items in the most convenient files is exactly the bias it must avoid: the other claims had little chance of selection.",
-      rev: ['solve', 'fact']
+      rev: ["solve", "fact"]
     },
     {
       id: "d3c-11", o: "d3c", type: "mc", marks: 2, diff: 3,
@@ -760,7 +760,7 @@
       answer: 1,
       wrong: { 0: "Efficiency is not the issue; the pattern is.", 2: "Systematic selection is suitable for payroll if no pattern matches the interval.", 3: "Payroll weeks are similar in value; the issue is the pattern of who prepares them." },
       why: "Systematic selection is unreliable when the population has a pattern that matches the interval. Here every fourth week differs, so the sample could be wholly unrepresentative.",
-      rev: ['solve', 'fact']
+      rev: ["solve", "fact"]
     },
     {
       id: "d3c-12", o: "d3c", type: "mr", marks: 2, diff: 2,
@@ -769,7 +769,7 @@
       answer: [0, 3],
       wrong: { 1: "Block selection gives items outside the chosen block no chance at all.", 2: "Haphazard selection has no structure, so the chance of each item is unknown.", 4: "This is selecting specific items, not sampling." },
       why: "Random selection gives each item an equal chance; monetary unit sampling gives each $1 an equal chance. Both let probability theory be applied to the results.",
-      rev: ['solve', 'fact']
+      rev: ["solve", "fact"]
     },
     {
       id: "d3c-13", o: "d3c", type: "match", marks: 2, diff: 2,
@@ -783,7 +783,7 @@
       cols: ["Yes", "No"],
       answer: [1, 0, 1, 0],
       why: "Monetary unit and random samples give every unit a chance of selection and support a conclusion on the population. Items over a threshold and unusual items are specific selections; the rest must be covered in another way.",
-      rev: ['solve', 'fact']
+      rev: ["solve", "fact"]
     },
     {
       id: "d3c-14", o: "d3c", type: "mc", marks: 2, diff: 3,
@@ -797,7 +797,7 @@
       answer: 3,
       wrong: { 0: "Monetary unit sampling works well with computerised listings.", 1: "Payables are usually sampled, not tested in full.", 2: "It favours large balances, not small ones." },
       why: "Monetary unit sampling selects in proportion to recorded value. A balance recorded too low, or not at all, has little or no chance of selection, so the method suits overstatement rather than understatement.",
-      rev: ['solve', 'fact']
+      rev: ["solve", "fact"]
     },
     {
       id: "d3c-15", o: "d3c", type: "mc", marks: 2, diff: 2,
@@ -806,7 +806,7 @@
       answer: 1,
       wrong: { 0: "Systematic selection divides the number of items, not the value, by the sample size.", 2: "Random selection uses random numbers, not an interval.", 3: "Block selection takes consecutive items and uses no interval." },
       why: "Monetary unit sampling sets a value interval: population value ÷ sample size. The item holding each selected $ is tested, so large items are more likely to be chosen.",
-      rev: ['solve', 'fact']
+      rev: ["solve", "fact"]
     },
     {
       id: "d3d-01", o: "d3d", type: "mc", marks: 2, diff: 1,
@@ -820,7 +820,7 @@
       answer: 1,
       wrong: { 0: "Correcting three invoices does not deal with errors likely in the untested items.", 2: "An anomaly needs a high degree of certainty, which only investigation can give.", 3: "Materiality is not raised to absorb errors found." },
       why: "Before projecting or concluding, the auditor investigates the nature and cause of every misstatement: whether it is a system fault, a one-off or a sign of fraud. The cause decides how it affects the population.",
-      rev: ['solve', 'fact']
+      rev: ["solve", "fact"]
     },
     {
       id: "d3d-02", o: "d3d", type: "num", marks: 2, diff: 2,
@@ -828,7 +828,7 @@
       answer: { value: 120000, dp: 0, unit: "$" },
       steps: ["Error rate in the sample = $5,000 ÷ $250,000 = 2%", "Projected misstatement = 2% x $6,000,000 = $120,000"],
       why: "Ratio projection applies the proportion of error to value found in the sample to the value of the whole population. The projected misstatement includes the $5,000 actually found.",
-      rev: ['solve', 'fact']
+      rev: ["solve", "fact"]
     },
     {
       id: "d3d-03", o: "d3d", type: "mc", marks: 2, diff: 2,
@@ -842,7 +842,7 @@
       answer: 2,
       wrong: { 0: "The count alone means nothing; the rate must be compared with the tolerable rate.", 1: "The rate is 4 ÷ 80 = 5%, not 4%.", 3: "Nothing shows the deviations are unrepresentative; four failures suggest a real weakness." },
       why: "The sample deviation rate is 4 ÷ 80 = 5%, which is the projected rate for the population. It exceeds the tolerable 4%, so the auditor cannot rely on the control as planned and must do more substantive work.",
-      rev: ['solve', 'fact']
+      rev: ["solve", "fact"]
     },
     {
       id: "d3d-04", o: "d3d", type: "num", marks: 2, diff: 1,
@@ -850,7 +850,7 @@
       answer: { value: 4, dp: 0, unit: "%" },
       steps: ["Deviation rate = deviations ÷ items tested x 100", "3 ÷ 75 x 100 = 4%"],
       why: "For a test of controls the sample deviation rate is itself the projected deviation rate for the population. It is compared with the tolerable rate of deviation to decide whether the control can be relied on.",
-      rev: ['solve', 'fact']
+      rev: ["solve", "fact"]
     },
     {
       id: "d3d-05", o: "d3d", type: "mc", marks: 2, diff: 2,
@@ -864,7 +864,7 @@
       answer: 0,
       wrong: { 1: "A representation alone is not enough; the auditor needs further audit evidence.", 2: "Size does not make an error an anomaly; the question is whether it is representative.", 3: "Correcting the item does not show the rest of the population is free of similar errors." },
       why: "An anomaly is a misstatement shown not to be representative of the population. The auditor needs a high degree of certainty, from additional procedures, that it does not affect the rest of the population.",
-      rev: ['solve', 'fact']
+      rev: ["solve", "fact"]
     },
     {
       id: "d3d-06", o: "d3d", type: "mr", marks: 2, diff: 2,
@@ -879,7 +879,7 @@
       answer: [0, 2],
       wrong: { 1: "Tolerable misstatement is not changed to fit the results found.", 3: "Random selection does not make a failed result acceptable.", 4: "An error is excluded only if it is proved to be an anomaly, not because it is large." },
       why: "When the sample does not give a reasonable basis for concluding on the population, the auditor may ask management to investigate and correct the errors, extend testing, or perform alternative procedures, and then reassess.",
-      rev: ['solve', 'fact']
+      rev: ["solve", "fact"]
     },
     {
       id: "d3d-07", o: "d3d", type: "mc", marks: 2, diff: 3,
@@ -888,7 +888,7 @@
       answer: 1,
       wrong: { 0: "This leaves out the $4,000 actual error in the balances tested 100%.", 2: "This adds the errors found without projecting the sampled stratum.", 3: "This projects both errors over the $900,000, as if the $4,000 came from the sample." },
       why: "Errors in items tested 100% are actual and added as they are ($4,000). The sampled stratum is projected: $1,500 ÷ $100,000 = 1.5%; 1.5% x $900,000 = $13,500. Total = $17,500.",
-      rev: ['solve', 'fact']
+      rev: ["solve", "fact"]
     },
     {
       id: "d3d-08", o: "d3d", type: "mc", marks: 2, diff: 2,
@@ -897,7 +897,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: an anomaly is still a misstatement and is corrected or recorded.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: no separate projection is needed for a test of controls." },
       why: "For tests of controls the sample deviation rate is the projected rate. An anomaly is left out of the projection only; the misstatement itself is still corrected or included in the misstatements found.",
-      rev: ['solve', 'fact']
+      rev: ["solve", "fact"]
     },
     {
       id: "d3d-09", o: "d3d", type: "match", marks: 2, diff: 2,
@@ -911,7 +911,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 0],
       why: "Fraud raises the risk assessment; system faults repeat. A projection close to the tolerable amount carries a real risk that the actual error is higher, so the auditor considers more work. Strata are projected separately and added.",
-      rev: ['solve', 'fact']
+      rev: ["solve", "fact"]
     },
     {
       id: "d3d-10", o: "d3d", type: "mc", marks: 2, diff: 3,
@@ -925,7 +925,7 @@
       answer: 3,
       wrong: { 0: "Signs of fraud matter whatever the amount, as they may point to wider dishonesty.", 1: "It cannot be called an anomaly without evidence it is not representative.", 2: "Correcting one claim ignores the possibility of other, similar claims." },
       why: "A misstatement that may be fraud is assessed for its nature, not only its size. The auditor reconsiders the risk of fraud, other claims by the same person and the reliability of management's representations.",
-      rev: ['solve', 'fact']
+      rev: ["solve", "fact"]
     },
     {
       id: "d3d-11", o: "d3d", type: "mc", marks: 2, diff: 2,
@@ -939,7 +939,7 @@
       answer: 0,
       wrong: { 1: "Planned substantive work assumed some reliance; it must now be increased.", 2: "A failed control is not a misstatement; the opinion depends on the evidence obtained afterwards.", 3: "Retesting to get a better answer is not a valid response to a failed test." },
       why: "If the deviation rate exceeds the tolerable rate, the control cannot be relied on as planned. Control risk is raised and the auditor increases substantive procedures, here on the valuation of receivables.",
-      rev: ['solve', 'fact']
+      rev: ["solve", "fact"]
     },
     {
       id: "d3d-12", o: "d3d", type: "mc", marks: 2, diff: 2,
@@ -953,7 +953,7 @@
       answer: 2,
       wrong: { 0: "Alternative procedures can give the evidence the sample failed to give.", 1: "Extending the sample can show whether the errors are widespread.", 3: "Management may find and correct the errors, after which the auditor retests." },
       why: "Discarding a sample that shows errors and keeping a cleaner one would bias the evidence. The errors already found must be evaluated; the auditor then extends work, uses other procedures or asks for correction.",
-      rev: ['solve', 'fact']
+      rev: ["solve", "fact"]
     },
     {
       id: "d3d-13", o: "d3d", type: "mc", marks: 2, diff: 3,
@@ -967,7 +967,7 @@
       answer: 1,
       wrong: { 0: "The error found must be projected to the whole population.", 2: "This uses the wrong rate; $4,800 ÷ $160,000 is 3%, not 2%.", 3: "This over-projects; 3% of $2,400,000 is $72,000." },
       why: "Error rate = $4,800 ÷ $160,000 = 3%; 3% x $2,400,000 = $72,000. This is below $80,000 but close, so sampling risk that actual error exceeds tolerable is high and further work should be considered.",
-      rev: ['solve', 'fact']
+      rev: ["solve", "fact"]
     },
     {
       id: "d3d-14", o: "d3d", type: "match", marks: 2, diff: 3,
@@ -980,7 +980,7 @@
       cols: ["Project it", "Add it as an actual error", "Exclude it from projection as an anomaly"],
       answer: [0, 1, 2],
       why: "A system-caused error in a sample is projected. Items tested 100% give actual errors with nothing to project. An error proved by further procedures to be unrepresentative is an anomaly and left out of the projection, though still corrected.",
-      rev: ['solve', 'fact']
+      rev: ["solve", "fact"]
     },
     {
       id: "d3d-15", o: "d3d", type: "mc", marks: 2, diff: 2,
@@ -994,7 +994,7 @@
       answer: 1,
       wrong: { 0: "Even small projected errors are accumulated, as together they may become material.", 2: "Misstatements are reported to management, not set out in the auditor's report.", 3: "Materiality is set afresh each year from the figures then." },
       why: "Projected and actual misstatements are accumulated on the schedule of misstatements, reported to management and evaluated together to decide whether the financial statements as a whole are materially misstated.",
-      rev: ['solve', 'fact']
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [
@@ -1009,7 +1009,7 @@
           answer: 1,
           wrong: { 0: "This divides the whole $4,200,000 by 60, including the eight balances tested separately.", 2: "This divides $3,000,000 by 80, not by the sample of 60.", 3: "This divides the value by the number of balances; the interval is value ÷ sample size." },
           why: "The sample is drawn from the $3,000,000 left after the eight large balances, so the interval is $3,000,000 ÷ 60 = $50,000.",
-          rev: ['solve', 'fact']
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d3-01-2", type: "mr", marks: 2, diff: 2,
@@ -1024,7 +1024,7 @@
           answer: [0, 2],
           wrong: { 1: "Specific items say nothing about the rest; those need the sample.", 3: "Testing all large balances is a sound choice; haphazard selection would be weaker.", 4: "Whether the sample is statistical depends on how it is selected and evaluated." },
           why: "Testing every balance over $150,000 is 100% testing of specific items. Errors found there are actual errors, added in as they are, and give no evidence about the balances left out.",
-          rev: ['solve', 'fact']
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d3-01-3", type: "mc", marks: 2, diff: 2,
@@ -1038,7 +1038,7 @@
           answer: 2,
           wrong: { 0: "This adds the errors found without projecting the sampled part.", 1: "This projects the 2% over the whole $4,200,000, including the large balances tested in full.", 3: "This leaves out the $5,000 actual error in the large balances." },
           why: "Sample error rate = $6,000 ÷ $300,000 = 2%, projected over $3,000,000 = $60,000. The $5,000 found in the large balances is added as an actual error: $65,000 in total, below the $90,000 tolerable misstatement.",
-          rev: ['solve', 'fact']
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d3-01-4", type: "match", marks: 2, diff: 2,
@@ -1052,7 +1052,7 @@
           cols: ["Yes", "No"],
           answer: [0, 0, 1, 1],
           why: "2 ÷ 70 = 2.9%, below the 5% tolerable rate. For a test of controls the sample rate is itself the projected rate, with no value projection. The pricing error concerns invoicing, not credit approval.",
-          rev: ['solve', 'fact']
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d3-01-5", type: "mc", marks: 2, diff: 3,
@@ -1066,10 +1066,10 @@
           answer: 2,
           wrong: { 0: "Seniority is no reason to call it unrepresentative; override by a director is a serious matter.", 1: "The nature of a deviation matters as well as the rate: this one suggests override of a control.", 3: "Approving it afterwards does not deal with the risk it shows." },
           why: "Every deviation is investigated for its nature and cause. A director overruling a refused credit limit for a friend suggests management override and a possible fraud risk, so Ottilie reassesses the risks, including the recoverability of that customer's balance.",
-          rev: ['solve', 'fact']
+          rev: ["solve", "fact"]
         }
       ],
-      rev: ['solve', 'fact']
+      rev: ["solve", "fact"]
     }
   ]
 };

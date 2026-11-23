@@ -118,7 +118,7 @@
       answer: 1,
       wrong: { 0: "The audit is planned around material misstatement, not every misstatement.", 2: "Compliance with law is considered, but it is not the overall objective.", 3: "Controls are assessed as part of the audit, not as its objective." },
       why: "The first overall objective is reasonable assurance that the statements as a whole are free from material misstatement, from fraud or error, so the auditor can express an opinion.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2a-02", o: "b2a", type: "mc", marks: 2, diff: 1,
@@ -132,7 +132,7 @@
       answer: 3,
       wrong: { 0: "Management prepares the statements.", 1: "No audit can detect every fraud.", 2: "Business advice is not an audit objective." },
       why: "ISA 200's second objective is to report on the financial statements, and communicate as the ISAs require, in line with the auditor's findings.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2a-03", o: "b2a", type: "mc", marks: 2, diff: 1,
@@ -146,7 +146,7 @@
       answer: 0,
       wrong: { 1: "Absolute assurance is not possible because of the inherent limitations of an audit.", 2: "A moderate level is limited assurance, as in a review.", 3: "The opinion covers the statements as a whole." },
       why: "Reasonable assurance is a high but not absolute level of assurance; testing samples, judgement and persuasive rather than conclusive evidence prevent certainty.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2a-04", o: "b2a", type: "mr", marks: 2, diff: 2,
@@ -161,7 +161,7 @@
       answer: [1, 4],
       wrong: { 0: "Every relevant ISA must be followed.", 2: "ISAs apply to audits of all entities, adapted to their size.", 3: "Even a properly performed audit may not find a carefully concealed fraud." },
       why: "ISA 200 requires compliance with all ISAs relevant to the audit, and the auditor may not state that the audit followed the ISAs unless it met the requirements of every relevant one.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2a-05", o: "b2a", type: "mc", marks: 2, diff: 2,
@@ -175,7 +175,7 @@
       answer: 3,
       wrong: { 0: "The objectives do not set fees.", 1: "Objectives sit alongside the requirements; they do not replace them.", 2: "The auditor decides the procedures needed; management does not agree the scope of testing." },
       why: "The auditor uses each ISA's objective to plan and perform the audit and to judge whether procedures beyond those required are needed to achieve it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2a-06", o: "b2a", type: "mc", marks: 2, diff: 2,
@@ -189,7 +189,7 @@
       answer: 0,
       wrong: { 1: "Only relevant ISAs must be applied; an ISA is not relevant when its circumstances do not exist.", 2: "If the ISA is not relevant, none of its requirements apply.", 3: "There is no general exemption from the ISAs for small audits." },
       why: "An ISA is relevant when it is in effect and the circumstances it addresses exist. With no internal audit function, the ISA on using internal auditors' work is not relevant.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2a-07", o: "b2a", type: "mc", marks: 2, diff: 3,
@@ -203,7 +203,7 @@
       answer: 2,
       wrong: { 0: "Any departure must be documented, with the reasons.", 1: "Management cannot approve departures from the ISAs.", 3: "The departure is handled by alternative procedures, not by reporting a failure." },
       why: "In exceptional cases the auditor may depart from a relevant requirement by performing alternative procedures to achieve its aim, and must document the reasons and how the aim was met.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2a-08", o: "b2a", type: "mc", marks: 2, diff: 2,
@@ -217,7 +217,7 @@
       answer: 1,
       wrong: { 0: "An unmodified opinion needs reasonable assurance.", 2: "Management's acceptance cannot replace the auditor's evidence.", 3: "Delay does not change the fact that the objective cannot be achieved." },
       why: "If reasonable assurance cannot be obtained and a qualified opinion is not enough, the auditor disclaims an opinion or withdraws from the engagement where law or regulation allows.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2a-09", o: "b2a", type: "match", marks: 2, diff: 2,
@@ -231,7 +231,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "Assurance is reasonable, not absolute, and the opinion covers the statements as a whole, including misstatement from fraud or error. ISA 200 also requires compliance with relevant ethical requirements.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2a-10", o: "b2a", type: "mc", marks: 2, diff: 2,
@@ -240,7 +240,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is false: the opinion is about material misstatement, in all material respects.", 2: "Statement 2 is false, so both cannot be correct.", 3: "Statement 1 is correct: reasonable assurance is high, though not absolute." },
       why: "Reasonable assurance is high but not absolute. An unmodified opinion says the statements are prepared in all material respects in line with the framework, not that every figure is exact.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2a-11", o: "b2a", type: "mc", marks: 2, diff: 1,
@@ -254,7 +254,7 @@
       answer: 0,
       wrong: { 1: "The ISAs are about quality, not fees.", 2: "Management's duties are unchanged by the ISAs.", 3: "Sample sizes depend on judgement and risk, not a fixed rule." },
       why: "Applying the ISAs gives audits a consistent, recognised level of quality, so users can rely on the opinion whoever the auditor is.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2a-12", o: "b2a", type: "mc", marks: 2, diff: 1,
@@ -263,7 +263,7 @@
       answer: 2,
       wrong: { 0: "The opinion is not about exact precision.", 1: "The opinion allows for immaterial errors.", 3: "Management's intentions are not the test of the opinion." },
       why: "The opinion is given on whether the statements are prepared in all material respects in line with the framework, reflecting reasonable assurance and materiality.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2a-13", o: "b2a", type: "mc", marks: 2, diff: 1,
@@ -277,7 +277,7 @@
       answer: 3,
       wrong: { 0: "This is the first overall objective.", 1: "Reporting is part of the second objective.", 2: "Communicating as the ISAs require is part of the second objective." },
       why: "Preparing the statements is management's responsibility. The auditor's objectives are to obtain reasonable assurance and to report and communicate on the statements.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2a-14", o: "b2a", type: "mc", marks: 2, diff: 2,
@@ -291,7 +291,7 @@
       answer: 1,
       wrong: { 0: "Responsibility for the statements is not shared: it is management's.", 2: "Signing the report gives an opinion; it does not transfer responsibility.", 3: "Management is responsible for the statements, including small errors." },
       why: "The audit does not relieve management or those charged with governance of their responsibility to prepare the statements; the auditor is responsible only for the opinion.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2a-15", o: "b2a", type: "mr", marks: 2, diff: 2,
@@ -306,7 +306,7 @@
       answer: [0, 2],
       wrong: { 1: "Auditors are required to be independent.", 3: "The ISAs do not forbid testing every item; it is usually just impractical.", 4: "How the fee is set is not a reason for the limitation." },
       why: "Inherent limitations, such as testing samples, using judgement and relying on evidence that is persuasive rather than conclusive, mean assurance is reasonable rather than absolute.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // b2b: professional scepticism and professional judgement
     {
@@ -321,7 +321,7 @@
       answer: 3,
       wrong: { 0: "Scepticism does not assume dishonesty.", 1: "Scepticism is an attitude, not a decision to test everything.", 2: "Accepting explanations without question is the opposite of scepticism." },
       why: "Professional scepticism combines a questioning mind, alertness to signs of possible misstatement from error or fraud, and a critical assessment of evidence.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2b-02", o: "b2b", type: "mc", marks: 2, diff: 1,
@@ -330,7 +330,7 @@
       answer: 2,
       wrong: { 0: "Scepticism is a questioning attitude, not the making of decisions.", 1: "Competence is having the skill; judgement is applying it to decisions.", 3: "Professional behaviour is an ethical principle about conduct." },
       why: "Professional judgement is applying relevant training, knowledge and experience, in the context of auditing, accounting and ethical standards, to decide on courses of action.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2b-03", o: "b2b", type: "mr", marks: 2, diff: 2,
@@ -345,7 +345,7 @@
       answer: [1, 3],
       wrong: { 0: "Scepticism does not start from an assumption of dishonesty.", 2: "Past honesty does not reduce the need for scepticism.", 4: "When doubts arise, scepticism calls for better evidence, such as originals." },
       why: "Scepticism means being alert to contradictory evidence and questioning the reliability of documents and responses, while assuming neither dishonesty nor unquestioned honesty.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2b-04", o: "b2b", type: "mc", marks: 2, diff: 2,
@@ -373,7 +373,7 @@
       answer: 1,
       wrong: { 0: "Signs of alteration call the scan's reliability into question.", 2: "A material contract cannot simply be left untested.", 3: "A signature from management does not prove the document is genuine." },
       why: "Records may be accepted as genuine unless there is reason to doubt them. Signs of alteration require the auditor to investigate further, for example by inspecting the original or confirming with the customer.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2b-06", o: "b2b", type: "match", marks: 2, diff: 2,
@@ -387,7 +387,7 @@
       cols: ["Professional scepticism", "Professional judgement"],
       answer: [1, 0, 1, 0],
       why: "Setting materiality and sample sizes are decisions that need judgement. Questioning a copy and staying alert to management override are a questioning, alert attitude: scepticism.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2b-07", o: "b2b", type: "mc", marks: 2, diff: 2,
@@ -401,7 +401,7 @@
       answer: 3,
       wrong: { 0: "Judgement is never a justification for decisions the facts do not support.", 1: "Significant judgements must be documented.", 2: "Judgement must be exercised by people with suitable training and experience." },
       why: "Professional judgement is exercised by suitably trained and experienced people, based on the facts and circumstances, and documented. It cannot justify unsupported decisions.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2b-08", o: "b2b", type: "mc", marks: 2, diff: 2,
@@ -415,7 +415,7 @@
       answer: 1,
       wrong: { 0: "An explanation that conflicts with outside evidence must be tested.", 2: "Recording an untested explanation is not enough.", 3: "A written statement from management is not corroboration." },
       why: "Scepticism means critically assessing explanations, especially when they conflict with other evidence. The auditor corroborates by testing purchase prices, cut-off and inventory valuation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2b-09", o: "b2b", type: "mc", marks: 2, diff: 1,
@@ -429,7 +429,7 @@
       answer: 2,
       wrong: { 0: "Scepticism does not start from an assumption of dishonesty.", 1: "Scepticism does not take honesty for granted.", 3: "Internal evidence can be used; scepticism is about assessing it critically." },
       why: "The sceptical auditor keeps an open, questioning mind: neither assuming management is dishonest nor assuming it is unquestionably honest.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2b-10", o: "b2b", type: "mr", marks: 2, diff: 2,
@@ -444,7 +444,7 @@
       answer: [0, 3],
       wrong: { 1: "Casting a trial balance is a mechanical check.", 2: "Copying a list needs no judgement.", 4: "Recording a date is a clerical task." },
       why: "Judgement is central to evaluating estimates and policies and deciding whether evidence is sufficient and appropriate, as well as to materiality, risk and the procedures chosen.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2b-11", o: "b2b", type: "mc", marks: 2, diff: 2,
@@ -458,7 +458,7 @@
       answer: 0,
       wrong: { 1: "Auditors are not expected to authenticate every document.", 2: "Copies can be altered more easily and are generally less reliable.", 3: "Client documents are a normal source of evidence, assessed critically." },
       why: "An audit rarely involves authenticating documents. The auditor may accept records as genuine unless conditions suggest they may not be, in which case it investigates further.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2b-12", o: "b2b", type: "mc", marks: 2, diff: 2,
@@ -467,7 +467,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: scepticism challenges the assumptions behind the plan.", 1: "Statement 1 is also correct: an alert auditor notices unusual matters.", 3: "Both statements describe benefits of scepticism." },
       why: "Scepticism helps the auditor notice unusual circumstances, avoid over-generalising from limited observations, and avoid faulty assumptions in deciding the nature, timing and extent of procedures.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2b-13", o: "b2b", type: "mc", marks: 2, diff: 2,
@@ -481,7 +481,7 @@
       answer: 0,
       wrong: { 1: "Relying on explanations to save time abandons scepticism.", 2: "Fraud risk is considered from the start, not only once found.", 3: "Size does not rule out fraud; the team must keep an open mind." },
       why: "The team discussion at planning considers how and where the statements could be misstated by fraud, and the team sets aside any belief that management is honest when doing so.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2b-14", o: "b2b", type: "mc", marks: 2, diff: 2,
@@ -495,7 +495,7 @@
       answer: 1,
       wrong: { 0: "Asking for the original is a sceptical response to doubt.", 2: "Following up a disagreement is sceptical.", 3: "Testing an explanation against outside data is sceptical." },
       why: "Using an expert's work without considering their competence, capabilities and objectivity accepts evidence uncritically, a failure of professional scepticism.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2b-15", o: "b2b", type: "match", marks: 2, diff: 3,
@@ -509,7 +509,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "Scepticism and judgement run through the whole audit, including the choice of procedures. Scepticism is needed whether or not fraud is suspected, and documentation cannot rescue a judgement the facts do not support.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -529,7 +529,7 @@
           answer: 1,
           wrong: { 0: "A copy, for a material and unusual contract, needs corroboration.", 2: "Management's signature does not prove the document is genuine.", 3: "Written form alone does not make a copy reliable." },
           why: "A copy is less reliable than the original, and a large late contract is unusual. Confirming the terms with the customer gives independent evidence, as scepticism requires.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b2-01-2", type: "mr", marks: 2, diff: 2,
@@ -544,7 +544,7 @@
           answer: [1, 3],
           wrong: { 0: "Seniority increases, not reduces, the risk of override.", 2: "An unsupported verbal explanation is not enough for large unusual journals.", 4: "Journals by senior staff carry more risk of override, not less." },
           why: "Large journals posted by a senior manager at the year end without support are a classic sign of possible management override. The auditor obtains support and considers the fraud risk.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b2-01-3", type: "match", marks: 2, diff: 2,
@@ -558,7 +558,7 @@
           cols: ["Professional scepticism", "Professional judgement"],
           answer: [1, 0, 1, 0],
           why: "Setting materiality and sample sizes are decisions requiring judgement. Questioning a late surge in revenue and doubting a copy are the questioning, alert attitude of scepticism.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b2-01-4", type: "mc", marks: 2, diff: 1,
@@ -572,7 +572,7 @@
           answer: 1,
           wrong: { 0: "The ISAs say past honesty does not relieve the need for scepticism.", 2: "Scepticism does not mean assuming dishonesty.", 3: "Rank does not make an unsupported explanation acceptable." },
           why: "A belief that management is honest does not relieve the auditor of the need to keep a sceptical mind or allow less persuasive evidence to be accepted.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b2-01-5", type: "mc", marks: 2, diff: 2,
@@ -586,10 +586,10 @@
           answer: 3,
           wrong: { 0: "Absolute certainty is not possible in an audit.", 1: "An audit cannot confirm that no fraud occurred.", 2: "Management's agreement is not the aim of the audit." },
           why: "ISA 200's objective is reasonable assurance that the statements as a whole are free from material misstatement, whether from fraud or error, to support the opinion.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };
