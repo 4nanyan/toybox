@@ -663,3 +663,141 @@
       why: "ISA 705 recognises three modified opinions: qualified, adverse and disclaimer.",
       rev: []
     },
+    // e5d: choosing the modified opinion and how the report changes
+    {
+      id: "e5d-01", o: "e5d", type: "match", marks: 2, diff: 1,
+      stem: "Match each situation to the opinion ISA 705 requires.",
+      rows: ["Misstatement, material but not pervasive", "Misstatement, material and pervasive", "Evidence missing, possible effects material but not pervasive", "Evidence missing, possible effects material and pervasive"],
+      cols: ["Qualified", "Adverse", "Disclaimer"],
+      answer: [0, 1, 0, 2],
+      why: "Either cause gives a qualified opinion when not pervasive. When pervasive, a misstatement gives an adverse opinion and missing evidence a disclaimer.",
+      rev: []
+    },
+    {
+      id: "e5d-02", o: "e5d", type: "mc", marks: 2, diff: 2,
+      stem: "Larchfield Co's directors refuse to provide for a legal claim of $350,000 that will probably succeed. Profit before tax is $2.5m and total assets $30m. Nothing else is wrong. What opinion should the auditor give?",
+      options: ["Unmodified", "Adverse", "Qualified", "Disclaimer"],
+      answer: 2,
+      wrong: { 0: "At 14% of profit before tax the omission is material.", 1: "It affects provisions and profit only, so it is not pervasive.", 3: "The auditor has the evidence; the problem is a misstatement." },
+      why: "350 ÷ 2,500 = 14% of profit before tax, so material; it is confined to one provision, so not pervasive: a qualified 'except for' opinion.",
+      rev: []
+    },
+    {
+      id: "e5d-03", o: "e5d", type: "mc", marks: 2, diff: 2,
+      stem: "Which of the following matters is MOST likely to be pervasive?",
+      options: ["An omitted accrual of 8% of profit", "Overstated inventory of 12% of profit", "Use of the going concern basis when the company is closing", "An undisclosed related party sale of 1% of revenue"],
+      answer: 2,
+      wrong: { 0: "An accrual affects one balance and is not fundamental.", 1: "Inventory is a single area, however material.", 3: "This is a single disclosure of modest size." },
+      why: "A wrong going concern basis affects how almost every item is measured and classified, so its effect on the statements is pervasive.",
+      rev: []
+    },
+    {
+      id: "e5d-04", o: "e5d", type: "mc", marks: 2, diff: 1,
+      stem: "In a qualified opinion for a material misstatement, the auditor states that the financial statements give a true and fair view ________.\nWhich words correctly complete this sentence?",
+      options: ["in every respect", "except for the effects of the matter described", "only for the current year", "subject to shareholder approval"],
+      answer: 1,
+      wrong: { 0: "This would be an unmodified opinion, and overstated at that.", 2: "The qualification is about a matter, not a period.", 3: "Shareholder approval has no place in the opinion." },
+      why: "A qualified opinion uses 'except for' wording, limiting the exception to the matter in the Basis for Qualified Opinion section.",
+      rev: []
+    },
+    {
+      id: "e5d-05", o: "e5d", type: "mr", marks: 2, diff: 2,
+      stem: "Which TWO changes are made to the auditor's report when the opinion is qualified for a material misstatement?",
+      options: ["The Opinion heading becomes 'Qualified Opinion'", "A Basis for Qualified Opinion section describes and quantifies the misstatement", "The Key Audit Matters section is removed", "The report is addressed to the directors instead", "The auditor stops naming the period audited"],
+      answer: [0, 1],
+      wrong: { 2: "Key audit matters stay in a qualified report (only a disclaimer removes them).", 3: "The addressee does not change.", 4: "The period is still identified." },
+      why: "A qualified report retitles the opinion and replaces the basis with a Basis for Qualified Opinion that describes the matter and quantifies its effect where practicable.",
+      rev: []
+    },
+    {
+      id: "e5d-06", o: "e5d", type: "mc", marks: 2, diff: 3,
+      stem: "When the auditor disclaims an opinion on Fellbeck Co, which of the following is TRUE of the report?",
+      options: ["It still states that the evidence obtained is sufficient and appropriate", "It contains no Key Audit Matters section, unless law requires one", "It includes an Other Information section as usual", "It states that the statements do not give a true and fair view"],
+      answer: 1,
+      wrong: { 0: "With a disclaimer the auditor cannot say the evidence is sufficient.", 2: "An Other Information section is left out with a disclaimer.", 3: "That is adverse wording; a disclaimer expresses no opinion." },
+      why: "ISA 705: with a disclaimer the report includes no key audit matters or other information section, does not claim sufficient evidence, and amends the auditor's responsibilities section.",
+      rev: []
+    },
+    {
+      id: "e5d-07", o: "e5d", type: "mc", marks: 2, diff: 2,
+      stem: "Records of most of Tarnbrook Co's transactions were lost in a cyber attack, and no alternative evidence exists for revenue, purchases, receivables or payables. What opinion follows?",
+      options: ["Qualified", "Adverse", "Unmodified", "Disclaimer"],
+      answer: 3,
+      wrong: { 0: "Possible effects across most areas are pervasive, not confined.", 1: "Adverse is for misstatement found, not missing evidence.", 2: "Without evidence on most areas an unmodified opinion is impossible." },
+      why: "Missing evidence across most of the statements has possible effects that are material and pervasive, so the auditor disclaims an opinion.",
+      rev: []
+    },
+    {
+      id: "e5d-08", o: "e5d", type: "mc", marks: 2, diff: 2,
+      stem: "Consider these statements.\n1. In a qualified opinion for missing evidence, the wording refers to the 'possible effects' of the matter.\n2. An adverse opinion is given when evidence is missing and the possible effects are pervasive.\nWhich of the statements is/are correct?",
+      options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      answer: 0,
+      wrong: { 1: "Statement 2 is wrong: pervasive missing evidence gives a disclaimer.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: 'possible effects' is used for missing evidence." },
+      why: "Where evidence is missing, the auditor cannot know the actual effect, so a qualification refers to possible effects; if pervasive, the result is a disclaimer, not adverse.",
+      rev: []
+    },
+    {
+      id: "e5d-09", o: "e5d", type: "mc", marks: 2, diff: 2,
+      stem: "What does the Basis for Qualified Opinion section of a report contain when the qualification is for a material misstatement of a balance?",
+      options: ["Only the heading", "A description of the misstatement and its financial effect, quantified where practicable", "The directors' explanation for refusing to adjust", "A list of every misstatement found"],
+      answer: 1,
+      wrong: { 0: "The section must explain the matter, not just carry a heading.", 2: "The auditor describes the matter; management's reasons are not required.", 3: "Only the matter causing the modification is described." },
+      why: "ISA 705 requires the basis section to describe the matter and quantify its financial effects where practicable, so users understand the qualification.",
+      rev: []
+    },
+    {
+      id: "e5d-10", o: "e5d", type: "num", marks: 2, diff: 2,
+      stem: "Skelwith Co's profit before tax is $1,600,000. The directors refuse to write down inventory by $136,000 to its net realisable value. Calculate the write-down as a percentage of profit before tax. Give your answer to one decimal place.",
+      answer: { value: 8.5, dp: 1, unit: "%" },
+      steps: [
+        "Write-down not made = $136,000, which overstates profit.",
+        "136,000 ÷ 1,600,000 x 100 = 8.5%."
+      ],
+      why: "At 8.5% of profit before tax the item is within the 5%-10% range, so the auditor uses judgement, taking nature into account, to decide if it is material.",
+      rev: []
+    },
+    {
+      id: "e5d-11", o: "e5d", type: "match", marks: 2, diff: 3,
+      stem: "For each modified report, which wording is used in the opinion?",
+      rows: ["Adverse opinion", "Disclaimer of opinion", "Qualified opinion for missing evidence"],
+      cols: ["'do not give a true and fair view'", "'we do not express an opinion'", "'except for the possible effects'"],
+      answer: [0, 1, 2],
+      why: "An adverse opinion says the statements do not give a true and fair view; a disclaimer says no opinion is expressed; a qualification for missing evidence refers to possible effects.",
+      rev: []
+    },
+    {
+      id: "e5d-12", o: "e5d", type: "mc", marks: 2, diff: 3,
+      stem: "Dunsop Co omitted disclosure of a material uncertainty about going concern, a matter the auditor judges fundamental to users' understanding. The directors refuse to add it. What opinion is MOST appropriate?",
+      options: ["Adverse", "Qualified", "Disclaimer", "Unmodified with emphasis of matter"],
+      answer: 0,
+      wrong: { 1: "A qualified opinion fits where the effect is not pervasive; here the disclosure is fundamental.", 2: "The auditor has the evidence; the issue is misstatement.", 3: "Emphasis of matter needs the matter to be properly disclosed." },
+      why: "An omitted disclosure fundamental to understanding the statements is pervasive by ISA 705's definition, so the misstatement leads to an adverse opinion.",
+      rev: []
+    },
+    {
+      id: "e5d-13", o: "e5d", type: "mc", marks: 2, diff: 2,
+      stem: "The auditor of Grisedale Co cannot obtain evidence on a $90,000 cash balance. Materiality is $250,000 and there are no other problems. What opinion follows?",
+      options: ["Disclaimer", "Qualified", "Adverse", "Unmodified"],
+      answer: 3,
+      wrong: { 0: "A disclaimer needs material and pervasive possible effects.", 1: "The possible effect is well below materiality, so no qualification.", 2: "There is no misstatement, and nothing material." },
+      why: "A limitation whose possible effect is not material does not require a modified opinion; $90,000 is well below materiality of $250,000.",
+      rev: []
+    },
+    {
+      id: "e5d-14", o: "e5d", type: "mr", marks: 2, diff: 3,
+      stem: "Which TWO statements about an adverse opinion are correct?",
+      options: ["It is given for misstatements that are material and pervasive", "Its basis section describes and quantifies the misstatements where practicable", "It is given when the auditor cannot obtain evidence", "It states that no opinion is expressed", "It is the same as a qualified opinion"],
+      answer: [0, 1],
+      wrong: { 2: "Missing evidence gives a qualified opinion or a disclaimer.", 3: "That is the wording of a disclaimer.", 4: "A qualified opinion is less severe and uses 'except for'." },
+      why: "An adverse opinion responds to material and pervasive misstatement, with a Basis for Adverse Opinion section describing and quantifying the misstatements.",
+      rev: []
+    },
+    {
+      id: "e5d-15", o: "e5d", type: "mc", marks: 2, diff: 2,
+      stem: "Which of the following describes a pervasive effect, as ISA 705 defines it?",
+      options: ["Any misstatement above materiality", "An effect confined to a particular balance", "An effect not confined to particular items, or that is a substantial part of the statements", "Any misstatement caused by fraud"],
+      answer: 2,
+      wrong: { 0: "Above materiality means material, not necessarily pervasive.", 1: "Confined effects are usually not pervasive.", 3: "The cause does not decide pervasiveness." },
+      why: "Pervasive effects are not confined to particular items, or are a substantial part of the statements, or concern disclosures fundamental to users' understanding.",
+      rev: []
+    },
