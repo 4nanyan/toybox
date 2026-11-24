@@ -12,6 +12,7 @@
         { h: "Inflating a cash flow", t: "A cost of $100 in today's prices, rising at 5% a year, is $100 x 1.05 = $105 in year 1 and $100 x 1.05 x 1.05 = $110.25 in year 2." },
         { h: "Specific inflation", t: "When items rise at **different** rates (wages 6%, prices 3%), inflate each item at its own rate and use the **nominal approach**. The real approach cannot show the margin being squeezed." },
         { h: "Same answer, one case", t: "If every cash flow rises at the **general** rate, the two approaches give the **same NPV**: inflating and then deflating cancel out." },
+        { h: "Table factors", t: "Discount with the tables' **3-decimal factors**, or with the factors a question gives, as the exam does. Exact factors from a calculator can move an answer by a few dollars." },
         { h: "Tax and working capital", t: "Tax savings on tax-allowable depreciation are fixed in money terms and do not rise with inflation, and working capital grows with prices. Both are easier to handle with the **nominal approach**." }
       ],
       visual: {
@@ -175,7 +176,7 @@
         "i = 1.0815 - 1 = 8.15%."
       ],
       why: "The nominal rate compounds the real return and inflation; simply adding them (8%) understates it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2a-02", o: "d2a", type: "num", marks: 2, diff: 2,
@@ -186,7 +187,7 @@
         "r = 7.69%."
       ],
       why: "Rearranging Fisher's formula gives the real rate: divide one plus the nominal rate by one plus inflation.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2a-03", o: "d2a", type: "mc", marks: 2, diff: 1,
@@ -195,11 +196,11 @@
       answer: 3,
       wrong: { 0: "This adds 4% twice to the original amount, ignoring compounding.", 1: "This deflates the revenue instead of inflating it.", 2: "This inflates for one year only; year 2 needs two years of inflation." },
       why: "Inflation compounds: $100,000 x 1.04 x 1.04 = $108,160.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2a-04", o: "d2a", type: "num", marks: 2, diff: 3,
-      stem: "Pemvasta Co's 2-year project costs $40,000 now. In today's prices it earns revenue of $40,000 a year, expected to rise by 5% a year, and incurs costs of $16,000 a year, expected to rise by 8% a year. The nominal cost of capital is 12%. Ignore tax. What is the project's NPV? Give your answer to the nearest $.",
+      stem: "Pemvasta Co's 2-year project costs $40,000 now. In today's prices it earns revenue of $40,000 a year, expected to rise by 5% a year, and incurs costs of $16,000 a year, expected to rise by 8% a year. The nominal cost of capital is 12% (discount factors 0.893 for year 1 and 0.797 for year 2). Ignore tax. What is the project's NPV? Give your answer to the nearest $.",
       answer: { value: 2349, dp: 0, unit: "$" },
       steps: [
         "Year 1: revenue $40,000 x 1.05 = $42,000; costs $16,000 x 1.08 = $17,280; net $24,720.",
@@ -208,7 +209,7 @@
         "NPV = $22,075 + $20,274 - $40,000 = $2,349."
       ],
       why: "With items rising at different rates, each is inflated at its own rate and the nominal cash flows are discounted at the nominal rate.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2a-05", o: "d2a", type: "mc", marks: 2, diff: 2,
@@ -222,7 +223,7 @@
       answer: 1,
       wrong: { 0: "The real approach assumes all items rise at the general rate, which they do not here.", 2: "Using the general rate for every item hides the squeeze on margins from faster wage growth.", 3: "Real cash flows at a nominal rate mix bases and understate the NPV." },
       why: "With specific inflation rates, only the nominal approach shows how each item changes. The nominal rate already includes general inflation.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2a-06", o: "d2a", type: "mr", marks: 2, diff: 2,
@@ -237,7 +238,7 @@
       answer: [0, 2],
       wrong: { 1: "Real flows exclude inflation but the nominal rate includes it, so the NPV is understated.", 3: "Nominal flows include inflation but the real rate does not, so the NPV is overstated.", 4: "Inflated prices are nominal cash flows, which need the nominal rate." },
       why: "The cash flows and the rate must be on the same basis: both including inflation, or both excluding it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2a-07", o: "d2a", type: "match", marks: 2, diff: 2,
@@ -251,7 +252,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "Investors demand a reward for inflation, so the money rate includes it. Inflating then deflating at the general rate cancels out. The real rate comes from Fisher's formula, not subtraction, and specific rates need the nominal approach.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2a-08", o: "d2a", type: "mc", marks: 2, diff: 3,
@@ -260,7 +261,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: TAD is based on the asset's original cost.", 1: "Statement 1 is also correct: inflating and deflating at the same rate cancel out.", 3: "Both statements are correct." },
       why: "Both hold. Because TAD savings are fixed in money terms, a project with tax is easier to appraise by the nominal approach.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2a-09", o: "d2a", type: "num", marks: 2, diff: 2,
@@ -271,7 +272,7 @@
         "Real cash flow = $150,000 ÷ 1.124864 = $133,349."
       ],
       why: "A nominal cash flow is turned into today's prices by dividing by (1 + general inflation) for each year.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2a-10", o: "d2a", type: "mc", marks: 2, diff: 2,
@@ -285,18 +286,18 @@
       answer: 2,
       wrong: { 0: "The cash flows exclude inflation but the rate includes it, so nothing cancels.", 1: "Overstatement comes from the opposite error, nominal flows at a real rate.", 3: "The cash flows themselves are understated, so the IRR, found from them, is understated too." },
       why: "Cash flows without inflation discounted at a rate with inflation are understated in value. The NPV is too low and worthwhile projects may be turned down.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2a-11", o: "d2a", type: "num", marks: 2, diff: 1,
-      stem: "Investors in Trevalla Co require a real return of 6%. General inflation is expected to be 3.5% a year. What nominal cost of capital should Trevalla use? Give your answer as a percentage, to two decimal places.",
+      stem: "Investors in Quillmaro Co require a real return of 6%. General inflation is expected to be 3.5% a year. What nominal cost of capital should Quillmaro use? Give your answer as a percentage, to two decimal places.",
       answer: { value: 9.71, dp: 2, unit: "%" },
       steps: [
         "(1 + i) = 1.06 x 1.035 = 1.0971.",
         "i = 9.71%."
       ],
       why: "Fisher's formula combines the real return with general inflation to give the money rate.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2a-12", o: "d2a", type: "mc", marks: 2, diff: 2,
@@ -310,7 +311,7 @@
       answer: 1,
       wrong: { 0: "Fisher's formula needs only the nominal rate and general inflation.", 2: "The issue is the difference between specific rates, not the general rate.", 3: "The real approach assumes every item rises at the general rate, which is untrue here." },
       why: "In today's prices, wages and revenue keep the same relationship each year, so the faster rise in wages is lost. Inflating each item at its own rate shows the shrinking margin.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2a-13", o: "d2a", type: "mc", marks: 2, diff: 2,
@@ -324,7 +325,7 @@
       answer: 3,
       wrong: { 0: "A project's specific cost inflation is used to inflate its cash flows, not in Fisher's formula.", 1: "Selling price inflation is a specific rate, used for revenue.", 2: "The cost of capital is i or r, not h." },
       why: "Investors care about the general rise in prices, which cuts what their money buys, so the formula links the real and nominal rates through general inflation.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2a-14", o: "d2a", type: "mc", marks: 2, diff: 3,
@@ -338,7 +339,7 @@
       answer: 2,
       wrong: { 0: "Revenue still rises in money terms, so the working capital needed rises with it.", 1: "Rising revenue needs more working capital, not less.", 3: "Working capital is a percentage of nominal revenue, so it rises with prices." },
       why: "Inventory and receivables cost more as prices rise, so each year a further investment equal to 15% of the rise in revenue is needed, all released at the end.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2a-15", o: "d2a", type: "mc", marks: 2, diff: 1,
@@ -347,31 +348,31 @@
       answer: 0,
       wrong: { 1: "A real cash flow is in today's prices.", 2: "A discounted cash flow has been turned into a present value.", 3: "Relevance is about whether a cash flow arises because of the project, not about prices." },
       why: "Nominal, or money, cash flows include expected inflation up to the year they arise.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2b-01", o: "d2b", type: "num", marks: 2, diff: 1,
-      stem: "Ulvanor Co buys a machine for $80,000 and claims tax-allowable depreciation at 25% a year on a reducing balance. Tax is 30%. What tax is saved by the tax-allowable depreciation claimed for year 2? Give your answer to the nearest $.",
-      answer: { value: 4500, dp: 0, unit: "$" },
+      stem: "Ulvanor Co buys a machine for $64,000 and claims tax-allowable depreciation at 25% a year on a reducing balance. Tax is 30%. What tax is saved by the tax-allowable depreciation claimed for year 2? Give your answer to the nearest $.",
+      answer: { value: 3600, dp: 0, unit: "$" },
       steps: [
-        "Year 1 TAD = 25% x $80,000 = $20,000; written-down value $60,000.",
-        "Year 2 TAD = 25% x $60,000 = $15,000.",
-        "Tax saved = $15,000 x 30% = $4,500."
+        "Year 1 TAD = 25% x $64,000 = $16,000; written-down value $48,000.",
+        "Year 2 TAD = 25% x $48,000 = $12,000.",
+        "Tax saved = $12,000 x 30% = $3,600."
       ],
       why: "Reducing-balance TAD is 25% of the written-down value at the start of each year; the cash benefit is the TAD times the tax rate.",
-      rev: []
+      rev: ["fact"]
     },
     {
       id: "d2b-02", o: "d2b", type: "num", marks: 2, diff: 2,
-      stem: "Draventa Co buys an asset for $80,000, claims tax-allowable depreciation at 25% reducing balance in years 1 to 3, and sells the asset for $10,000 at the end of year 4. What is the balancing allowance for year 4? Give your answer to the nearest $.",
-      answer: { value: 23750, dp: 0, unit: "$" },
+      stem: "Draventa Co buys an asset for $120,000, claims tax-allowable depreciation at 25% reducing balance in years 1 to 3, and sells the asset for $25,000 at the end of year 4. What is the balancing allowance for year 4? Give your answer to the nearest $.",
+      answer: { value: 25625, dp: 0, unit: "$" },
       steps: [
-        "TAD: year 1 $20,000; year 2 $15,000; year 3 $11,250.",
-        "Written-down value at the start of year 4 = $80,000 - $46,250 = $33,750.",
-        "Balancing allowance = $33,750 - $10,000 = $23,750."
+        "TAD: year 1 $30,000; year 2 $22,500; year 3 $16,875.",
+        "Written-down value at the start of year 4 = $120,000 - $69,375 = $50,625.",
+        "Balancing allowance = $50,625 - $25,000 = $25,625."
       ],
-      why: "In the year of sale, written-down value less sale proceeds is allowed; TAD and the balancing allowance together equal cost less proceeds ($70,000).",
-      rev: []
+      why: "In the year of sale, written-down value less sale proceeds is allowed; TAD and the balancing allowance together equal cost less proceeds ($95,000).",
+      rev: ["fact"]
     },
     {
       id: "d2b-03", o: "d2b", type: "mc", marks: 2, diff: 2,
@@ -385,18 +386,18 @@
       answer: 0,
       wrong: { 1: "The allowance reduces taxable profit; the cash saved is the allowance x 30%.", 2: "With tax one year in arrears, the saving comes a year after the allowance.", 3: "This is the allowance less the tax, not the tax saved." },
       why: "The allowance cuts year 4 taxable profit by $50,000, saving $50,000 x 30% = $15,000 of tax, paid (here saved) one year later, in year 5.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2b-04", o: "d2b", type: "num", marks: 2, diff: 2,
-      stem: "A project at Fennaro Co produces a taxable cash flow of $200,000 in year 3. Tax is 25%, paid one year in arrears, and the cost of capital is 10%. What is the present value of the tax on this cash flow? Give your answer to the nearest $.",
+      stem: "A project at Fennaro Co produces a taxable cash flow of $200,000 in year 3. Tax is 25%, paid one year in arrears, and the cost of capital is 10% (year-4 discount factor 0.683). What is the present value of the tax on this cash flow? Give your answer to the nearest $.",
       answer: { value: 34150, dp: 0, unit: "$" },
       steps: [
         "Tax = $200,000 x 25% = $50,000, paid in year 4.",
         "Present value = $50,000 x 0.683 (year 4 factor at 10%) = $34,150."
       ],
       why: "Tax paid in arrears falls in the year after the profit, so it is discounted with the next year's factor.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2b-05", o: "d2b", type: "mc", marks: 2, diff: 2,
@@ -410,18 +411,18 @@
       answer: 0,
       wrong: { 1: "An allowance arises when proceeds are below the written-down value; here they are above it.", 2: "Only the excess of proceeds over the written-down value is taxed.", 3: "The sale gives a balancing adjustment, here a charge." },
       why: "Proceeds above the written-down value mean too much TAD has been claimed, so the excess of $1,875 is a balancing charge, which increases taxable profit.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2b-06", o: "d2b", type: "num", marks: 2, diff: 2,
-      stem: "Halvetta Co can claim tax-allowable depreciation on a $120,000 machine on a straight-line basis over 4 years, with no balancing adjustment. Tax is 30%, paid in the same year as the profit. Its cost of capital is 10%. What is the present value of the tax saved by the tax-allowable depreciation? Give your answer to the nearest $.",
+      stem: "Halvetta Co can claim tax-allowable depreciation on a $120,000 machine on a straight-line basis over 4 years, with no balancing adjustment. Tax is 30%, paid in the same year as the profit. Its cost of capital is 10%, and the 4-year annuity factor at 10% is 3.170. What is the present value of the tax saved by the tax-allowable depreciation? Give your answer to the nearest $.",
       answer: { value: 28530, dp: 0, unit: "$" },
       steps: [
         "TAD = $120,000 ÷ 4 = $30,000 a year; tax saved = $30,000 x 30% = $9,000 a year in years 1 to 4.",
         "Present value = $9,000 x 3.170 (4-year annuity factor at 10%) = $28,530."
       ],
       why: "Straight-line TAD gives a level tax saving, which is valued with the annuity factor for the years it is received.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2b-07", o: "d2b", type: "mr", marks: 2, diff: 2,
@@ -429,14 +430,14 @@
       options: [
         "Tax-allowable depreciation is a cash outflow of the project",
         "Only the tax saved by tax-allowable depreciation is a cash flow",
-        "Paying tax one year in arrears raises a project's NPV",
+        "For a project that pays tax overall, paying it a year in arrears raises NPV",
         "Tax-allowable depreciation rises each year with inflation",
         "Interest on project finance is deducted from the taxable cash flows"
       ],
       answer: [1, 2],
       wrong: { 0: "TAD is a tax deduction, not a payment of cash.", 3: "TAD is based on the asset's original cost, so it is fixed in money terms.", 4: "Interest is left out of project cash flows; its tax relief is in the after-tax discount rate." },
       why: "TAD matters only through the tax it saves. Paying tax a year later delays an outflow, which lowers its present value and so raises NPV.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2b-08", o: "d2b", type: "match", marks: 2, diff: 2,
@@ -450,7 +451,7 @@
       cols: ["Year 1", "Year 2", "Year 3", "Year 4"],
       answer: [1, 1, 3, 3],
       why: "With tax one year in arrears, each year's tax and each year's TAD saving arise in the following year, so the last ones fall in year 4, after the project ends.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2b-09", o: "d2b", type: "mc", marks: 2, diff: 2,
@@ -459,7 +460,7 @@
       answer: 3,
       wrong: { 0: "This ignores the sale proceeds, which reduce the total relief.", 1: "This is the average of cost and proceeds, the average investment used in ARR.", 2: "This adds the proceeds instead of deducting them." },
       why: "Over the life, tax relief is given on the net cost of the asset: cost less sale proceeds = $150,000 - $20,000 = $130,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2b-10", o: "d2b", type: "num", marks: 2, diff: 2,
@@ -471,7 +472,7 @@
         "After-tax cash flow = $60,000 - $10,500 = $49,500."
       ],
       why: "TAD reduces the tax, but it is not itself paid out, so it is not deducted from the cash flow. Equivalently: $60,000 x 0.7 + $25,000 x 0.3 = $49,500.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2b-11", o: "d2b", type: "mc", marks: 2, diff: 2,
@@ -480,7 +481,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: working capital movements are not taxed.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: the standard assumption is group or company relief for losses." },
       why: "A loss reduces the company's tax bill, a saving to the project. Working capital is a timing of cash, not income, so its release is not taxed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2b-12", o: "d2b", type: "mc", marks: 2, diff: 2,
@@ -494,7 +495,7 @@
       answer: 0,
       wrong: { 1: "Extra fixed cash costs are tax-deductible.", 2: "Contribution is part of taxable profit, so tax is paid on it.", 3: "A balancing allowance reduces taxable profit, saving tax." },
       why: "Working capital is cash tied up in inventory and receivables, not a cost or income, so it is neither taxed nor tax-deductible.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2b-13", o: "d2b", type: "num", marks: 2, diff: 2,
@@ -506,7 +507,7 @@
         "Tax saved = $28,125 x 20% = $5,625."
       ],
       why: "Each year's reducing-balance TAD is 25% of the balance left after the earlier claims; the saving is TAD x the tax rate.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2b-14", o: "d2b", type: "mc", marks: 2, diff: 3,
@@ -520,7 +521,7 @@
       answer: 2,
       wrong: { 0: "The loss reduces the company's tax bill, which is a cash benefit.", 1: "Since the rest of the company is profitable, the loss is assumed to be relieved at once.", 3: "A loss reduces tax; it does not create a payment." },
       why: "The loss is set against the company's other profits, saving $40,000 x 30% = $12,000, received in year 2 with tax one year in arrears.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2b-15", o: "d2b", type: "mc", marks: 2, diff: 1,
@@ -529,7 +530,7 @@
       answer: 0,
       wrong: { 1: "One minus the tax rate turns a pre-tax cash flow into an after-tax one; it is not the saving.", 2: "Discounting comes afterwards, to find the present value.", 3: "TAD and its saving are not inflated." },
       why: "TAD reduces taxable profit, so the tax bill falls by TAD x tax rate.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2c-01", o: "d2c", type: "num", marks: 2, diff: 1,
@@ -540,7 +541,7 @@
         "= 8% x (1 - 0.30) = 5.6%."
       ],
       why: "Interest is deducted in working out taxable profit, so 30% of every $1 of interest is recovered in lower tax.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2c-02", o: "d2c", type: "mc", marks: 2, diff: 1,
@@ -554,7 +555,7 @@
       answer: 3,
       wrong: { 0: "A pre-tax rate does not match after-tax cash flows.", 1: "Money-terms cash flows include inflation, so they need a nominal rate.", 2: "The project is financed by debt and equity, so the WACC is the rate; and the basis must be after tax." },
       why: "After-tax money cash flows are matched with a rate that is both after tax and nominal.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2c-03", o: "d2c", type: "num", marks: 2, diff: 2,
@@ -565,7 +566,7 @@
         "i = 8.12%, still after tax."
       ],
       why: "Fisher's formula moves between real and nominal rates; the tax basis is unchanged by it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2c-04", o: "d2c", type: "num", marks: 2, diff: 2,
@@ -576,7 +577,7 @@
         "WACC = 0.60 x 14% + 0.40 x 4.9% = 8.40% + 1.96% = 10.36%."
       ],
       why: "Only the cost of debt is reduced for tax, because interest is tax-deductible and dividends are not.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2c-05", o: "d2c", type: "mc", marks: 2, diff: 2,
@@ -590,7 +591,7 @@
       answer: 2,
       wrong: { 0: "A pre-tax rate is higher than the after-tax rate, not lower.", 1: "The cash flows are after tax but the rate is not, so the bases do not match.", 3: "The IRR comes from the cash flows alone; it is the NPV that is wrong." },
       why: "The pre-tax rate ignores the tax relief on interest, so it is too high for after-tax cash flows; the NPV comes out too low.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2c-06", o: "d2c", type: "mr", marks: 2, diff: 2,
@@ -605,7 +606,7 @@
       answer: [0, 2],
       wrong: { 1: "Dividends get no tax relief, so the cost of equity is not adjusted.", 3: "Dividends are paid out of profit after tax.", 4: "The pre-tax cost is multiplied by (1 - T), not reduced by T." },
       why: "Interest is tax-deductible, cutting the cost of debt to kd(1 - T). Dividends are not, so the cost of equity is unchanged.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2c-07", o: "d2c", type: "match", marks: 2, diff: 2,
@@ -618,7 +619,7 @@
       cols: ["Nominal after-tax rate", "Real after-tax rate", "Nominal pre-tax rate"],
       answer: [0, 1, 2],
       why: "The rate must match the cash flows on both counts: inflation (nominal or real) and tax (after or before). A body paying no tax gains no tax relief on its finance.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2c-08", o: "d2c", type: "num", marks: 2, diff: 2,
@@ -629,7 +630,7 @@
         "r = 6.80%."
       ],
       why: "Dividing one plus the nominal rate by one plus inflation removes inflation; the rate stays after tax.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2c-09", o: "d2c", type: "mc", marks: 2, diff: 2,
@@ -638,7 +639,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: interest is left out because the discount rate charges for finance.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct: the WACC uses the after-tax cost of debt." },
       why: "The WACC already charges the project for its finance, net of tax relief, so including the interest or its tax saving in the cash flows would count them twice.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2c-10", o: "d2c", type: "mc", marks: 2, diff: 3,
@@ -652,7 +653,7 @@
       answer: 0,
       wrong: { 1: "The charity pays no tax, so it gets no tax relief on its interest.", 2: "Money-terms cash flows need a nominal rate, not a real one.", 3: "A taxpaying company's rate assumes tax relief the charity does not get." },
       why: "With no tax, the cash flows are pre-tax and the cost of finance gets no relief, so the pre-tax nominal rate of 6% matches them.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2c-11", o: "d2c", type: "num", marks: 2, diff: 3,
@@ -663,7 +664,7 @@
         "Real after-tax cost: (1 + r) = 1.06 ÷ 1.02 = 1.0392, so r = 3.92%."
       ],
       why: "Take out tax first, then inflation with Fisher's formula; each adjustment is applied on its own basis.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2c-12", o: "d2c", type: "mc", marks: 2, diff: 2,
@@ -677,7 +678,7 @@
       answer: 1,
       wrong: { 0: "This is the reason: interest reduces taxable profit.", 2: "This is the reason expressed per $1 of interest.", 3: "This is how the tax relief enters the WACC." },
       why: "Dividends are paid out of after-tax profit and give no tax relief; the difference between the two WACCs comes from debt alone.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2c-13", o: "d2c", type: "mc", marks: 2, diff: 2,
@@ -691,7 +692,7 @@
       answer: 3,
       wrong: { 0: "An after-tax rate is lower than a pre-tax one, so the rate is not too high.", 1: "Tax is a real cash outflow; leaving it out of the cash flows does not cancel with anything.", 2: "Timing of tax does not make pre-tax flows match an after-tax rate." },
       why: "Pre-tax cash flows are larger than after-tax ones, and an after-tax rate is lower than a pre-tax rate, so both errors push the NPV up.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2c-14", o: "d2c", type: "mc", marks: 2, diff: 1,
@@ -700,7 +701,7 @@
       answer: 1,
       wrong: { 0: "A pre-tax rate suits pre-tax cash flows only.", 2: "Inflation is a separate adjustment to the rate.", 3: "The tax rate is used to work out tax, not to discount." },
       why: "Consistency is the rule: after-tax flows with an after-tax rate, just as nominal flows go with a nominal rate.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2c-15", o: "d2c", type: "num", marks: 2, diff: 2,
@@ -712,7 +713,7 @@
         "WACC = 0.75 x 12% + 0.25 x 6% = 9% + 1.5% = 10.5%."
       ],
       why: "Each source's after-tax cost is weighted by its market value; only debt is reduced for tax.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [
@@ -729,7 +730,7 @@
             "i = 10.21%."
           ],
           why: "Fisher's formula combines the real rate with general inflation, not with the 4% rise in selling prices.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d2-01-2", type: "num", marks: 2, diff: 1,
@@ -740,7 +741,7 @@
             "Year 2 sales = $300,000 x 1.04 x 1.04 = $324,480."
           ],
           why: "Each item is inflated at its own specific rate, here the 4% rise in selling prices, compounded for two years.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d2-01-3", type: "num", marks: 2, diff: 2,
@@ -752,7 +753,7 @@
             "Tax saved = $93,750 x 30% = $28,125 (received in year 3)."
           ],
           why: "Reducing-balance TAD is 25% of the opening written-down value; the cash benefit is TAD x 30%.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d2-01-4", type: "mc", marks: 2, diff: 3,
@@ -766,7 +767,7 @@
           answer: 2,
           wrong: { 0: "With tax one year in arrears, the saving falls in year 4.", 1: "This applies 30% to the written-down value of $281,250 without deducting the sale proceeds.", 3: "This applies 30% to the sale proceeds instead of to the allowance." },
           why: "Written-down value after two years = $281,250; balancing allowance = $281,250 - $100,000 = $181,250; tax saved = $181,250 x 30% = $54,375, in year 4.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d2-01-5", type: "match", marks: 2, diff: 2,
@@ -780,10 +781,10 @@
           cols: ["True", "False"],
           answer: [1, 1, 0, 0],
           why: "Finance costs are in the after-tax discount rate, and TAD savings are fixed by the machine's cost. Money cash flows at the real rate overstate the NPV. With tax in arrears, the year 3 tax and allowance fall in year 4.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   cr: [
@@ -794,14 +795,14 @@
       items: [
         {
           id: "cr-d2-01-1", type: "fill", marks: 10, diff: 3, unit: "$'000",
-          stem: "Complete the net present value calculation for the battery pack, in money terms, at Calvoria's nominal after-tax cost of capital of 12%. Carry figures unrounded, as a spreadsheet would, and give each answer to the nearest $'000.",
+          stem: "Complete the net present value calculation for the battery pack, in money terms, at Calvoria's nominal after-tax cost of capital of 12%, using these discount factors: year 1 0.893, year 2 0.797, year 3 0.712, year 4 0.636, year 5 0.567. Give each answer to the nearest $'000, as a positive figure: each line says which way it goes.",
           lines: [
             { t: "Machine, time 0", v: -1200 },
             { t: "Working capital, time 0", v: -185.4 },
-            { t: "Sales revenue, year 1", gap: { value: 1545, dp: 0 } },
-            { t: "Variable costs, year 2", gap: { value: 1058, dp: 0 } },
-            { t: "Fixed costs, year 3", gap: { value: 337, dp: 0 } },
-            { t: "Tax paid in year 3 on year 2's taxable cash flow", gap: { value: 222, dp: 0 } },
+            { t: "Sales revenue, year 2", gap: { value: 2122, dp: 0 } },
+            { t: "Variable costs, year 2 (an outflow)", gap: { value: 1058, dp: 0 } },
+            { t: "Fixed costs, year 3 (an outflow)", gap: { value: 337, dp: 0 } },
+            { t: "Tax paid in year 3 on year 2's taxable cash flow (an outflow)", gap: { value: 222, dp: 0 } },
             { t: "Tax saved in year 4 by year 3's tax-allowable depreciation", gap: { value: 51, dp: 0 } },
             { t: "Tax saved in year 5 by the balancing allowance", gap: { value: 122, dp: 0 } },
             { t: "Working capital cash flow at time 1 (an outflow)", gap: { value: 69, dp: 0 } },
@@ -821,7 +822,7 @@
             "NPV = 1,737.0 - 1,385.4 = 351.6, or $352,000."
           ],
           why: "Each item is inflated at its own rate, tax and TAD savings fall a year later, working capital moves with each year's sales, and the money cash flows are discounted at the nominal after-tax rate.",
-          rev: []
+          rev: ["fact"]
         },
         {
           id: "cr-d2-01-2", type: "write", marks: 5, diff: 2,
@@ -837,7 +838,7 @@
             { p: "Whichever approach is used, cash flows and discount rate must be on the same basis: money cash flows at the nominal rate of 12%, real cash flows at the real rate.", m: 1 }
           ],
           model: "The real and nominal approaches give the same NPV only when every cash flow rises at the general rate of inflation, because inflating at that rate and discounting at the money rate cancels out. Calvoria's cash flows do not behave like that. Selling prices are expected to rise by 3% a year, variable costs by 5% and fixed costs by 4%, while general inflation is 3.5%. The real cost of capital of about 8.2% is found from Fisher's formula, 1.12 ÷ 1.035 - 1, using general inflation, so it suits only cash flows that rise at 3.5%. If the cash flows were left in today's prices, the appraisal would miss the fact that costs rise faster than selling prices, so the contribution per battery shrinks each year. The money approach inflates each item at its own rate and discounts at the nominal rate of 12%, which shows the squeeze. Tax also favours the money approach. The tax-allowable depreciation is based on the machine's cost of $1.2 million and does not rise with prices, and the scrap proceeds of $100,000 are already in money terms; in a real appraisal these would have to be deflated. Tax itself is paid a year in arrears on money profits. Working capital is 12% of each year's money sales revenue, so inflation increases the amount tied up even when volume is steady. The extra investment each year is a cash outflow, and the whole amount is released when the project ends. The key rule is consistency: money cash flows at the money rate.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "cr-d2-01-3", type: "write", marks: 5, diff: 2,
@@ -849,24 +850,24 @@
             { p: "Sales volumes come from one survey and rivals are expected; if volumes fall short, both contribution and NPV fall, while the machine cost is committed.", m: 1 },
             { p: "The 12% WACC assumes the project has the same business risk as Calvoria's existing work and leaves its gearing unchanged; a new market may be riskier and need a higher rate.", m: 1 },
             { p: "Working capital of up to $295,000 is tied up, which may strain liquidity; the board should check that it can be financed, though it is released at the end.", m: 1 },
-            { p: "Assumptions such as year-end cash flows, tax rates and the timing of tax relief may not hold; the scrap value of $100,000 is uncertain.", m: 1 },
+            { p: "Assumptions such as year-end cash flows, tax rates, the timing of tax relief and enough taxable profits to use the allowances may not hold; the scrap value of $100,000 is uncertain.", m: 1 },
             { p: "Non-financial factors: fit with Calvoria's strategy, relationships with delivery firms, and whether the product leads to later opportunities after year 4.", m: 1 },
             { p: "A clear recommendation: go ahead on the strength of the positive NPV, subject to sensitivity analysis on volumes and inflation and a check on financing.", m: 1 }
           ],
           model: "The appraisal gives an NPV of about $352,000, which suggests the battery pack would increase shareholders' wealth. The figure is, however, only as reliable as its estimates. Most of the value comes from years 2 and 3, when volumes are highest; the sales director already expects rivals to cut sales sharply in year 4, and the volumes come from a single survey. If sales fall short earlier, contribution falls while the cost of the machine is already committed. The inflation rates are also uncertain. The appraisal assumes that selling prices can rise by 3% a year while variable costs rise by 5%; if competition stops Calvoria raising prices, or costs rise faster, the margin will be squeezed further. Sensitivity analysis would show how much volumes, prices and cost inflation could change before the NPV became negative. The 12% cost of capital assumes the project carries the same business risk as Calvoria's existing work and does not change its gearing. A new product for a new group of customers may be riskier, which would call for a higher rate. The project ties up working capital of up to about $295,000, which the board must be able to finance, though it comes back at the end. I recommend that Calvoria goes ahead, because the NPV is large relative to the risks identified, but only after sensitivity analysis confirms that the result survives a modest fall in volumes or rise in costs, and after it has confirmed the finance for the machine and working capital.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["fact"]
     },
     {
       id: "cr-d2-02", area: "d", o: ["d2a", "d2c"],
-      scenario: "Pendravia Co runs passenger ferries between islands. It is considering buying an electric ferry to replace a chartered vessel on one route. The ferry would cost $600,000, payable now, and would be used for five years. Its resale value at the end of year 5 is estimated at $60,000 in today's prices. Fares on the route are expected to bring in $420,000 a year and running costs, mainly crew wages, electricity and maintenance, are expected to be $250,000 a year, both in today's prices. The finance team has assumed that fares, running costs and the resale value will all rise in line with general inflation, which is expected to be 4% a year. Pendravia's nominal cost of capital is 13.36%. Pendravia has large tax losses brought forward from earlier years and expects to pay no tax during the project's life, so tax can be ignored. Assume all cash flows arise at the end of the year, except the cost of the ferry. Kalinda, the finance assistant, prepared the appraisal in today's prices at the real cost of capital. Mattias, the operations director, says this cannot be right, because 'inflation has been left out'. The purchasing manager has since warned that crew wages and electricity prices are likely to rise faster than fares: she expects running costs to rise by 7% a year, while fares rise by 4% a year. The board wants to know whether to buy the ferry or keep chartering a vessel, which can be ended at three months' notice.",
-      table: { caption: "Pendravia Co: the electric ferry, in today's prices", head: ["Item", "Amount ($)"], rows: [["Cost of the ferry, now", "600,000"], ["Fares, each year for 5 years", "420,000"], ["Running costs, each year for 5 years", "250,000"], ["Resale value, end of year 5", "60,000"]] },
+      scenario: "Isolveta Co runs passenger ferries between islands. It is considering buying an electric ferry to replace a chartered vessel on one route. The ferry would cost $600,000, payable now, and would be used for five years. Its resale value at the end of year 5 is estimated at $60,000 in today's prices. Fares on the route are expected to bring in $420,000 a year and running costs, mainly crew wages, electricity and maintenance, are expected to be $250,000 a year, both in today's prices. The finance team has assumed that fares, running costs and the resale value will all rise in line with general inflation, which is expected to be 4% a year. Isolveta's nominal cost of capital is 13.36%. Isolveta has large tax losses brought forward from earlier years and expects to pay no tax during the project's life, so tax can be ignored. Assume all cash flows arise at the end of the year, except the cost of the ferry. Kalinda, the finance assistant, prepared the appraisal in today's prices at the real cost of capital. Mattias, the operations director, says this cannot be right, because 'inflation has been left out'. The purchasing manager has since warned that crew wages and electricity prices are likely to rise faster than fares: she expects running costs to rise by 7% a year, while fares rise by 4% a year. The board wants to know whether to buy the ferry or keep chartering a vessel, which can be ended at three months' notice.",
+      table: { caption: "Isolveta Co: the electric ferry, in today's prices", head: ["Item", "Amount ($)"], rows: [["Cost of the ferry, now", "600,000"], ["Fares, each year for 5 years", "420,000"], ["Running costs, each year for 5 years", "250,000"], ["Resale value, end of year 5", "60,000"]] },
       items: [
         {
           id: "cr-d2-02-1", type: "fill", marks: 5, diff: 2, unit: "real terms",
-          stem: "Complete the appraisal of the ferry using the real approach, on the finance team's assumption that every cash flow rises with general inflation.",
+          stem: "Complete the appraisal of the ferry using the real approach, on the finance team's assumption that every cash flow rises with general inflation. At the real rate, use a 5-year annuity factor of 3.890 and a year-5 discount factor of 0.650.",
           lines: [
             { t: "Real cost of capital (%, one decimal place)", gap: { value: 9, dp: 1 } },
             { t: "Present value of the net operating cash flows, years 1 to 5 ($, nearest $)", gap: { value: 661300, dp: 0 } },
@@ -882,7 +883,7 @@
             "NPV = $661,300 + $39,000 - $600,000 = $100,300."
           ],
           why: "Cash flows in today's prices are discounted at the real rate, found from the nominal rate with Fisher's formula; with every item rising at the general rate this gives the same NPV as the money approach.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "cr-d2-02-2", type: "num", marks: 3, diff: 2,
@@ -894,11 +895,11 @@
             "Net operating cash flow = $454,272 - $286,225 = $168,047."
           ],
           why: "With specific inflation rates each item is inflated at its own rate; the net figure is below its year 2 money value under general inflation ($183,872), as costs grow faster than fares.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "cr-d2-02-3", type: "write", marks: 6, diff: 2,
-          stem: "Respond to Mattias's comment: explain why Kalinda's approach is valid on the finance team's assumption, and why the money (nominal) approach would be needed if the purchasing manager's forecast is right or if Pendravia were paying tax.",
+          stem: "Respond to Mattias's comment: explain why Kalinda's approach is valid on the finance team's assumption, and why the money (nominal) approach would be needed if the purchasing manager's forecast is right or if Isolveta were paying tax.",
           guide: [
             { p: "Inflation has not been left out: the real rate of 9% is derived from the nominal rate of 13.36% by Fisher's formula, (1 + i) = (1 + r)(1 + h), so it removes the general inflation the nominal rate contains.", m: 1 },
             { p: "If every cash flow rises at 4%, inflating each by 1.04 per year and discounting at 13.36% gives the same present value as discounting today's prices at 9%: the inflation in the cash flows and in the rate cancel out.", m: 1 },
@@ -910,27 +911,27 @@
             { p: "The resale value would also need its own rate if it were not expected to rise with general inflation.", m: 1 }
           ],
           model: "Mattias's concern is understandable, but Kalinda has not ignored inflation. The nominal cost of capital of 13.36% includes investors' reward for expected general inflation of 4%. Using Fisher's formula, (1 + i) = (1 + r)(1 + h), the real cost of capital is 1.1336 ÷ 1.04 - 1 = 9%, so the inflation is removed from the rate. If every cash flow rises at 4%, then inflating each one by 1.04 a year and discounting at 13.36% gives exactly the same present value as leaving it in today's prices and discounting at 9%: the inflation in the cash flows and the inflation in the rate cancel out. On the finance team's assumption, Kalinda's approach therefore gives the right NPV and is simpler. What matters is consistency: today's prices at the real rate, or money cash flows at the money rate. The real approach stops working if the purchasing manager is right. If running costs rise by 7% a year while fares rise by only 4%, the items no longer move with general inflation. Each must be inflated at its own rate and the resulting money cash flows discounted at 13.36%. In today's prices the margin looks constant at $170,000 a year, but in money terms it is squeezed: in year 2 the net cash flow is about $168,000 rather than about $184,000, and the gap widens each year. The real approach cannot show this. Tax would also favour the money approach. Tax-allowable depreciation is based on the ferry's original cost and its tax savings do not rise with prices, so they are money cash flows; in a real appraisal they would have to be deflated, which is easy to get wrong.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "cr-d2-02-4", type: "write", marks: 6, diff: 2,
-          stem: "Advise Pendravia's board whether to buy the electric ferry, discussing the effect of the purchasing manager's forecast and any other factors the board should consider. Points made correctly on your own figures from the earlier tasks earn the marks, even if those figures are wrong.",
+          stem: "Advise Isolveta's board whether to buy the electric ferry, discussing the effect of the purchasing manager's forecast and any other factors the board should consider. Points made correctly on your own figures from the earlier tasks earn the marks, even if those figures are wrong.",
           guide: [
             { p: "On the finance team's assumption the NPV is about $100,300, positive, so buying the ferry should add value (credit the learner's own figure).", m: 1 },
             { p: "If running costs rise at 7%, the margin shrinks every year (year 2 net cash flow about $168,000 against $184,000 under general inflation) and the NPV falls substantially; a money appraisal gives an NPV of only about $18,000 (credit a reasoned estimate that it falls but stays a little positive).", m: 1 },
             { p: "The NPV is therefore very sensitive to the relative rates of cost and fare inflation; sensitivity analysis should show the cost inflation at which the NPV becomes zero.", m: 1 },
-            { p: "Pendravia may be able to raise fares faster than 4% if costs rise; whether it can depends on competition, regulation of island routes and passengers' willingness to pay.", m: 1 },
+            { p: "Isolveta may be able to raise fares faster than 4% if costs rise; whether it can depends on competition, regulation of island routes and passengers' willingness to pay.", m: 1 },
             { p: "The ferry is a five-year commitment of $600,000, while the charter can be ended at three months' notice: buying gives up flexibility, which has value when costs are uncertain.", m: 1 },
             { p: "The resale value of $60,000 and the five-year life of an electric ferry are uncertain, as the technology is new.", m: 1 },
             { p: "With tax losses, the company gains no tax relief now; if it starts paying tax during the life, TAD on the ferry could add value.", m: 1 },
             { p: "Non-financial factors: lower emissions and noise from an electric ferry, reliability and control over service, and staff training.", m: 1 },
             { p: "A clear recommendation that follows from the analysis, for example buy the ferry only if fares can be raised in line with costs or the cost forecast is unlikely; otherwise keep chartering and review.", m: 1 }
           ],
-          model: "On the finance team's assumption that every cash flow rises with general inflation, the ferry has an NPV of about $100,300, so buying it appears to add value compared with chartering. That result depends heavily on the relationship between fares and running costs. If the purchasing manager is right and running costs rise by 7% a year while fares rise by 4%, the margin is squeezed every year: by year 2 the net cash flow is about $168,000 instead of about $184,000, and the gap grows each year. A money appraisal on these figures, discounted at 13.36%, gives an NPV of only about $18,000, still positive but with little room for error. The board should therefore treat the decision as finely balanced and ask for sensitivity analysis showing the rate of cost inflation at which the NPV falls to zero. A key question is whether Pendravia could raise fares faster than 4% if costs rise. That depends on competition on the route, any regulation of island fares and how sensitive passengers are to price. The board should also weigh flexibility. The charter can be ended at three months' notice, while the ferry commits $600,000 for five years. When costs are uncertain, the ability to change course has value that the NPV does not show. The resale value of $60,000 and the life of a new electric vessel are also uncertain. On the other side, an electric ferry would cut emissions and noise and give Pendravia control over its service, and if it returns to paying tax, tax-allowable depreciation would add to the ferry's value. I would advise the board to buy the ferry only if it is confident that fares can rise broadly in line with running costs; if not, it should keep the charter for now and review the decision as cost trends become clearer.",
-          rev: []
+          model: "On the finance team's assumption that every cash flow rises with general inflation, the ferry has an NPV of about $100,300, so buying it appears to add value compared with chartering. That result depends heavily on the relationship between fares and running costs. If the purchasing manager is right and running costs rise by 7% a year while fares rise by 4%, the margin is squeezed every year: by year 2 the net cash flow is about $168,000 instead of about $184,000, and the gap grows each year. A money appraisal on these figures, discounted at 13.36%, gives an NPV of only about $18,000, still positive but with little room for error. The board should therefore treat the decision as finely balanced and ask for sensitivity analysis showing the rate of cost inflation at which the NPV falls to zero. A key question is whether Isolveta could raise fares faster than 4% if costs rise. That depends on competition on the route, any regulation of island fares and how sensitive passengers are to price. The board should also weigh flexibility. The charter can be ended at three months' notice, while the ferry commits $600,000 for five years. When costs are uncertain, the ability to change course has value that the NPV does not show. The resale value of $60,000 and the life of a new electric vessel are also uncertain. On the other side, an electric ferry would cut emissions and noise and give Isolveta control over its service, and if it returns to paying tax, tax-allowable depreciation would add to the ferry's value. I would advise the board to buy the ferry only if it is confident that fares can rise broadly in line with running costs; if not, it should keep the charter for now and review the decision as cost trends become clearer.",
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     }
   ]
 };

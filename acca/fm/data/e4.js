@@ -219,7 +219,7 @@
         "WACC = 0.60 x 11.5% + 0.40 x 4.5% = 6.9% + 1.8% = 8.7%."
       ],
       why: "The WACC weights each cost by its share of total finance. With no taxes, the cost of debt is used as it stands.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e4a-02", o: "e4a", type: "mc", marks: 2, diff: 2,
@@ -233,19 +233,19 @@
         3: "The WACC at 60% is 13.0%: ke and kd have both risen steeply, so this is past the optimum."
       },
       why: "WACC: 0% 12.0%; 20% 0.8 x 12.5% + 0.2 x 6.0% = 11.2%; 40% 0.6 x 14.0% + 0.4 x 6.5% = 11.0%; 60% 0.4 x 19.0% + 0.6 x 9.0% = 13.0%. The lowest WACC, at 40%, is the optimum.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e4a-03", o: "e4a", type: "num", marks: 2, diff: 2,
-      stem: "Edgevarra Co earns PBIT of $4.35m a year in perpetuity and pays it all out; there are no taxes. Its WACC is 10.0% with no debt and 8.7% at its optimal gearing. By how much is the company worth more at its optimal gearing than with no debt? Give your answer in $m to one decimal place.",
-      answer: { value: 6.5, dp: 1, unit: "$m" },
+      stem: "Edgevarra Co earns PBIT of $3.3m a year in perpetuity and pays it all out; there are no taxes. Its WACC is 11.0% with no debt and 8.8% at its optimal gearing. By how much is the company worth more at its optimal gearing than with no debt? Give your answer in $m to one decimal place.",
+      answer: { value: 7.5, dp: 1, unit: "$m" },
       steps: [
-        "Value with no debt = $4.35m ÷ 0.100 = $43.5m.",
-        "Value at the optimum = $4.35m ÷ 0.087 = $50.0m.",
-        "Difference = $50.0m - $43.5m = $6.5m."
+        "Value with no debt = $3.3m ÷ 0.110 = $30.0m.",
+        "Value at the optimum = $3.3m ÷ 0.088 = $37.5m.",
+        "Difference = $37.5m - $30.0m = $7.5m."
       ],
       why: "With constant earnings paid out in perpetuity, value = earnings ÷ WACC, so the lowest WACC gives the highest value.",
-      rev: []
+      rev: ["fact"]
     },
     {
       id: "e4a-04", o: "e4a", type: "mc", marks: 2, diff: 1,
@@ -263,7 +263,7 @@
         3: "A straight-line rise is Modigliani and Miller's view, not the traditional one."
       },
       why: "Shareholders barely notice small amounts of debt, so ke rises slowly; as gearing grows they demand much more for the financial risk, and ke rises steeply.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e4a-05", o: "e4a", type: "mc", marks: 2, diff: 1,
@@ -281,7 +281,7 @@
         3: "Beyond the optimum, more gearing raises the WACC and lowers value."
       },
       why: "Value = earnings ÷ WACC, so value is greatest where the WACC is smallest: the optimal capital structure.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e4a-06", o: "e4a", type: "mr", marks: 2, diff: 2,
@@ -300,7 +300,7 @@
         4: "Gearing is assumed to change by swapping debt for equity, with total finance unchanged."
       },
       why: "The view holds earnings and business risk constant, so only the financing mix changes, and assumes no taxes and no issue costs.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e4a-07", o: "e4a", type: "match", marks: 2, diff: 2,
@@ -314,7 +314,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "At low gearing cheap debt lowers the WACC; kd stays flat until gearing is high; the U-shaped WACC has a lowest point; but the view gives no way to locate it except trial and error.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e4a-08", o: "e4a", type: "mc", marks: 2, diff: 2,
@@ -332,7 +332,7 @@
         2: "ke rises with gearing; the WACC falls because debt is cheaper than equity, not because ke falls."
       },
       why: "While extra debt keeps lowering the WACC, the company is on the falling side of the U-shaped curve, short of the optimum.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e4a-09", o: "e4a", type: "mc", marks: 2, diff: 2,
@@ -350,7 +350,7 @@
         3: "Business risk is held constant; gearing adds financial risk."
       },
       why: "At high gearing shareholders demand much more and lenders charge more, so the benefit of replacing equity with debt is outweighed and the WACC rises.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e4a-10", o: "e4a", type: "mc", marks: 2, diff: 2,
@@ -363,7 +363,7 @@
         3: "Statement 1 is right: an optimal gearing exists, so the financing mix matters to value."
       },
       why: "The traditional view says value is highest at the optimal gearing, so the mix matters, but its pattern of ke and kd is assumed rather than proven.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e4a-11", o: "e4a", type: "num", marks: 2, diff: 3,
@@ -375,7 +375,7 @@
         "ke = (9.2% - 1.5%) ÷ 0.70 = 11.0%."
       ],
       why: "Rearranging the WACC formula gives the cost of equity implied by the WACC and the cost of debt at that gearing.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e4a-12", o: "e4a", type: "mc", marks: 2, diff: 3,
@@ -393,7 +393,7 @@
         2: "With ke and kd rising, the WACC rises past the optimum: a likely result."
       },
       why: "Past the optimum the WACC rises, so with constant earnings the company's value falls, not rises.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e4a-13", o: "e4a", type: "match", marks: 2, diff: 2,
@@ -402,7 +402,7 @@
       cols: ["Rises throughout, steeply at the end", "Flat until high gearing, then rises", "Falls, then rises"],
       answer: [0, 1, 2],
       why: "ke rises from the start and steeply at high gearing; kd is flat until lenders see real risk; the WACC is U-shaped.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e4a-14", o: "e4a", type: "mc", marks: 2, diff: 2,
@@ -420,7 +420,7 @@
         3: "With constant earnings, a lower WACC means a higher value."
       },
       why: "At low gearing, replacing equity with cheaper debt lowers the WACC because ke rises only a little; value = earnings ÷ WACC rises.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e4a-15", o: "e4a", type: "mc", marks: 2, diff: 2,
@@ -438,7 +438,7 @@
         3: "The cost of debt is part of the view: flat, then rising at high gearing."
       },
       why: "The traditional view says an optimum exists but rests on assumed investor behaviour, so it gives no way to locate it except trial and error.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // e4b: Modigliani and Miller
     {
@@ -450,7 +450,7 @@
         "keg = 12% + (12% - 6%) x 0.5 = 12% + 3% = 15.0%."
       ],
       why: "Without tax, ke rises in a straight line with Vd ÷ Ve, just enough to cancel the benefit of the cheaper debt.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e4b-02", o: "e4b", type: "num", marks: 2, diff: 1,
@@ -461,32 +461,32 @@
         "Vg = $60m + $5m = $65.0m."
       ],
       why: "With tax, debt adds value equal to the present value of the tax saved on interest, which for permanent debt is tax rate x debt.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e4b-03", o: "e4b", type: "num", marks: 2, diff: 2,
-      stem: "Under Modigliani and Miller's theory with tax, keg = keu + (1 - T)(keu - kd) x Vd ÷ Ve. Lornwick Co has an ungeared cost of equity of 11%, risk-free debt at 5% and market values of debt and equity in the ratio 40:60. Tax is 25%. What is its cost of equity? Give your answer as a percentage to one decimal place.",
-      answer: { value: 14.0, dp: 1, unit: "%" },
+      stem: "Under Modigliani and Miller's theory with tax, keg = keu + (1 - T)(keu - kd) x Vd ÷ Ve. Lornwick Co has an ungeared cost of equity of 13%, risk-free debt at 6% and market values of debt and equity in the ratio 30:70. Tax is 20%. What is its cost of equity? Give your answer as a percentage to one decimal place.",
+      answer: { value: 15.4, dp: 1, unit: "%" },
       steps: [
-        "Vd ÷ Ve = 40 ÷ 60 = 0.667.",
-        "keg = 11% + 0.75 x (11% - 5%) x 0.667 = 11% + 3.0%.",
-        "keg = 14.0%."
+        "Vd ÷ Ve = 30 ÷ 70 = 0.4286.",
+        "keg = 13% + 0.80 x (13% - 6%) x 0.4286 = 13% + 2.4%.",
+        "keg = 15.4%."
       ],
       why: "With tax, ke still rises with gearing, but by (1 - T) times as much as without tax, because the tax shield reduces the risk added by the debt.",
-      rev: []
+      rev: ["fact"]
     },
     {
       id: "e4b-04", o: "e4b", type: "mc", marks: 2, diff: 2,
-      stem: "Marvenne Co is ungeared, with a cost of equity of 12%. Its twin has risk-free debt at 6% and is financed 25% by debt and 75% by equity at market values. Assuming Modigliani and Miller's theory without tax holds, what is the twin's WACC?",
-      options: ["10.5%", "12.0%", "14.0%", "9.0%"],
+      stem: "Marvenne Co is ungeared, with a cost of equity of 14%. Its twin has risk-free debt at 5% and is financed 20% by debt and 80% by equity at market values. Assuming Modigliani and Miller's theory without tax holds, what is the twin's WACC?",
+      options: ["12.2%", "14.0%", "16.3%", "9.5%"],
       answer: 1,
       wrong: {
-        0: "This weights the twin's debt with the ungeared ke (0.75 x 12% + 0.25 x 6%), forgetting that the twin's ke rises.",
-        2: "This is the twin's cost of equity: 12% + (12% - 6%) x 25 ÷ 75.",
-        3: "This is a simple average of 12% and 6%."
+        0: "This weights the twin's debt with the ungeared ke (0.80 x 14% + 0.20 x 5%), forgetting that the twin's ke rises.",
+        2: "This is (rounded) the twin's cost of equity: 14% + (14% - 5%) x 20 ÷ 80 = 16.25%.",
+        3: "This is a simple average of 14% and 5%."
       },
-      why: "Without tax, the WACC does not depend on gearing: it equals the ungeared cost of equity, 12%. Check: 0.75 x 14% + 0.25 x 6% = 12%.",
-      rev: []
+      why: "Without tax, the WACC does not depend on gearing: it equals the ungeared cost of equity, 14%. Check: the twin's ke = 14% + 9% x 20 ÷ 80 = 16.25%, and 0.80 x 16.25% + 0.20 x 5% = 14%.",
+      rev: ["fact"]
     },
     {
       id: "e4b-05", o: "e4b", type: "num", marks: 2, diff: 3,
@@ -497,11 +497,11 @@
         "WACC = 10% x (1 - 0.075) = 9.25%."
       ],
       why: "With tax, the tax shield on interest lowers the WACC as gearing rises; at 30% debt it is below the ungeared 10%.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e4b-06", o: "e4b", type: "num", marks: 2, diff: 2,
-      stem: "Oxvarra Co is ungeared and earns $6m a year after tax in perpetuity, all paid out; its cost of equity is 12%. A twin with the same earnings and risk has $20m of debt. Assuming Modigliani and Miller's theory without tax holds, what is the market value of the twin's equity? Give your answer in $m to one decimal place.",
+      stem: "Oxvarra Co is ungeared and has earnings of $6m a year in perpetuity, all paid out; its cost of equity is 12%. A twin with the same earnings and risk has $20m of debt. Assuming Modigliani and Miller's theory without tax holds, what is the market value of the twin's equity? Give your answer in $m to one decimal place.",
       answer: { value: 30.0, dp: 1, unit: "$m" },
       steps: [
         "Value of the ungeared company = $6m ÷ 0.12 = $50.0m.",
@@ -509,7 +509,7 @@
         "Equity of the twin = $50.0m - $20m = $30.0m."
       ],
       why: "Without tax, gearing does not change a company's total value; the debt simply takes part of the same total, leaving the rest as equity.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e4b-07", o: "e4b", type: "mc", marks: 2, diff: 1,
@@ -527,7 +527,7 @@
         3: "Without tax, an ungeared company is worth the same as a geared twin."
       },
       why: "In a perfect market without tax, value depends on earnings and business risk only; ke rises to offset cheaper debt exactly, so the WACC is constant.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e4b-08", o: "e4b", type: "mc", marks: 2, diff: 2,
@@ -545,7 +545,7 @@
         3: "Business risk depends on operations and does not change."
       },
       why: "Without tax the rise in ke exactly cancels the benefit of cheaper debt; with tax, interest relief makes debt cheaper still, so the WACC falls.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e4b-09", o: "e4b", type: "mr", marks: 2, diff: 2,
@@ -564,7 +564,7 @@
         4: "MM assume debt is risk-free, so its cost does not change with gearing."
       },
       why: "MM's arbitrage argument needs perfect markets and investors able to copy corporate gearing by borrowing personally at the same rate.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e4b-10", o: "e4b", type: "match", marks: 2, diff: 2,
@@ -578,7 +578,7 @@
       cols: ["Without tax (1958)", "With tax (1963)"],
       answer: [0, 1, 1, 0],
       why: "Without tax, gearing is irrelevant and the WACC constant. With tax, the tax shield adds T x B to value and the WACC falls as debt rises, pointing to almost all debt.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e4b-11", o: "e4b", type: "mc", marks: 2, diff: 3,
@@ -596,7 +596,7 @@
         2: "There are no taxes here, so there is no tax shield to explain the gap."
       },
       why: "Investors can copy Pexvarra's gearing with personal borrowing and earn the same return for less outlay. This arbitrage drives the two values together.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e4b-12", o: "e4b", type: "mc", marks: 2, diff: 2,
@@ -609,7 +609,7 @@
         3: "Statement 1 is right: keg = keu + (keu - kd) x Vd ÷ Ve is a straight line in Vd ÷ Ve."
       },
       why: "Shareholders of the geared company do carry more risk and are compensated by a higher ke, rising in a straight line, so total value is unchanged.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e4b-13", o: "e4b", type: "mc", marks: 2, diff: 2,
@@ -627,7 +627,7 @@
         2: "Rational investors are needed for arbitrage to work."
       },
       why: "An optimal gearing is a conclusion of the traditional view, not an assumption; MM's 1958 theory concludes there is no optimum.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e4b-14", o: "e4b", type: "mc", marks: 2, diff: 2,
@@ -645,7 +645,7 @@
         3: "The 1963 theory, with tax, does point towards almost all debt."
       },
       why: "Only with tax does debt add value, through the tax shield, so value keeps rising with debt. Real-world imperfections, outside the theory, limit this.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e4b-15", o: "e4b", type: "match", marks: 2, diff: 3,
@@ -659,7 +659,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "With tax, ke rises by (1 - T) times as much; debt is assumed risk-free, so kd is constant; Vg = Vu + TB; and the WACC falls continuously, with no optimum short of almost all debt.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // e4c: market imperfections
     {
@@ -678,7 +678,7 @@
         2: "Shareholders accept moderate debt; most listed companies have some."
       },
       why: "At high gearing the risk of failure brings bankruptcy and distress costs that offset the tax shield, so value stops rising before 100% debt.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e4c-02", o: "e4c", type: "match", marks: 2, diff: 2,
@@ -692,7 +692,7 @@
       cols: ["Bankruptcy costs", "Agency costs", "Tax exhaustion", "Lack of debt capacity"],
       answer: [0, 1, 2, 3],
       why: "Lost customers are an indirect cost of possible failure; covenants and monitoring are agency costs; interest above taxable profit loses relief; pledged assets leave no security for more debt.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e4c-03", o: "e4c", type: "num", marks: 2, diff: 2,
@@ -704,7 +704,7 @@
         "With full relief it would have been $3.0m x 0.75 = $2.25m."
       ],
       why: "Tax exhaustion: once interest exceeds taxable profit, extra interest brings no relief, so debt loses part of its tax advantage.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e4c-04", o: "e4c", type: "num", marks: 2, diff: 2,
@@ -716,7 +716,7 @@
         "Less PV of distress costs: $87.5m - $4.0m = $83.5m."
       ],
       why: "The static trade-off view sets the tax shield against the costs of financial distress; value is MM's Vg less the PV of those costs.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e4c-05", o: "e4c", type: "mr", marks: 2, diff: 2,
@@ -724,18 +724,18 @@
       options: [
         "Legal fees paid to the liquidator",
         "Suppliers insisting on cash on delivery",
-        "Assets sold at below their value in a forced sale",
+        "Court costs of the insolvency proceedings",
         "Key staff leaving for more secure jobs",
         "Tax relief on interest"
       ],
       answer: [1, 3],
       wrong: {
         0: "Fees paid in a liquidation are a direct cost of bankruptcy.",
-        2: "Forced sales below value are a direct cost of failure.",
+        2: "Court costs of insolvency are a direct cost of bankruptcy.",
         4: "Tax relief is a benefit of debt, not a cost of distress."
       },
       why: "Indirect costs arise because others fear failure: suppliers tighten terms, customers leave and staff move on, long before any liquidation.",
-      rev: []
+      rev: ["fact"]
     },
     {
       id: "e4c-06", o: "e4c", type: "mc", marks: 2, diff: 2,
@@ -753,7 +753,7 @@
         3: "Gearing as the outcome of past finance is the pecking order view, not the trade-off."
       },
       why: "Debt adds value through tax relief but brings rising distress and agency costs; value is greatest where the gain from one more dollar of debt equals its extra cost.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e4c-07", o: "e4c", type: "mc", marks: 2, diff: 2,
@@ -771,7 +771,7 @@
         3: "Companies still gain from cheap borrowing and tax relief."
       },
       why: "MM's arbitrage relies on investors creating 'home-made' gearing at the corporate rate. If personal borrowing costs more, price differences between geared and ungeared firms need not disappear.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e4c-08", o: "e4c", type: "mc", marks: 2, diff: 3,
@@ -789,7 +789,7 @@
         2: "Business risk is not changed by lenders' concerns."
       },
       why: "This is an agency problem between shareholders and lenders. Lenders protect themselves with covenants and monitoring and charge more: agency costs that reduce the gain from debt.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e4c-09", o: "e4c", type: "match", marks: 2, diff: 2,
@@ -803,7 +803,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "Indirect distress costs start when others fear failure; once relief is exhausted, extra debt saves no tax; lenders' worries and covenants grow with gearing; imperfections point to moderate gearing, not 100% debt.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e4c-10", o: "e4c", type: "mc", marks: 2, diff: 2,
@@ -816,7 +816,7 @@
         3: "Both follow from how imperfections limit borrowing."
       },
       why: "Debt capacity depends on security and on the risk of default: tangible assets support borrowing, and stable cash flows make distress less likely at a given gearing.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e4c-11", o: "e4c", type: "mc", marks: 2, diff: 2,
@@ -834,7 +834,7 @@
         2: "At low gearing the tax shield and cheaper debt lower the WACC."
       },
       why: "The tax shield lowers the WACC at first; at high gearing distress and agency costs raise ke and kd, so the WACC rises again, giving an optimum below 100% debt.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e4c-12", o: "e4c", type: "mc", marks: 2, diff: 1,
@@ -847,7 +847,7 @@
         3: "Neutrality describes a tax that does not affect choices."
       },
       why: "Tax exhaustion: once taxable profit is used up, further interest cannot reduce the tax bill, so debt loses its tax advantage.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e4c-13", o: "e4c", type: "mc", marks: 2, diff: 3,
@@ -865,7 +865,7 @@
         3: "The traditional view has no theory or formula behind it; MM give a framework for thinking about gearing."
       },
       why: "MM explain how arbitrage and tax relief affect value. Imperfections such as distress and agency costs show why the optimum lies short of 100% debt: the two together guide practice.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e4c-14", o: "e4c", type: "mr", marks: 2, diff: 2,
@@ -884,7 +884,7 @@
         4: "A high tax rate makes the tax shield larger, which favours debt."
       },
       why: "Volatile profits raise the risk and cost of distress; little taxable profit means tax exhaustion, so the tax shield is small. Both point to lower gearing.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e4c-15", o: "e4c", type: "mc", marks: 2, diff: 2,
@@ -902,7 +902,7 @@
         3: "Without security, more debt is dear or unavailable."
       },
       why: "Tax relief on interest is the benefit of debt in MM's 1963 theory, not an imperfection that limits it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // e4d: pecking order theory
     {
@@ -921,7 +921,7 @@
         3: "Debt comes before new equity, which is dearest to issue and sends a bad signal."
       },
       why: "Retained earnings need no issue and send no signal; debt is cheaper to issue and signals less than equity; new shares come last.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e4d-02", o: "e4d", type: "mr", marks: 2, diff: 2,
@@ -940,7 +940,7 @@
         4: "Pecking order has no target gearing; that is the trade-off or traditional view."
       },
       why: "Information asymmetry means a share issue may signal that managers think the shares are overpriced, so firms avoid it; issue costs also favour internal funds, then debt.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e4d-03", o: "e4d", type: "num", marks: 2, diff: 1,
@@ -952,7 +952,7 @@
         "New equity = $20m - $7m - $9m = $4m."
       ],
       why: "Under the pecking order, new shares fill only the gap left once internal funds and acceptable debt are used up.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e4d-04", o: "e4d", type: "mc", marks: 2, diff: 2,
@@ -970,11 +970,11 @@
         3: "Equity always costs more than debt."
       },
       why: "Under the pecking order, gearing reflects the history of a company's needs for outside finance. A firm whose profits cover its spending rarely needs to borrow.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e4d-05", o: "e4d", type: "mc", marks: 2, diff: 2,
-      stem: "Abervanne Co, a listed company, announces a large issue of new shares. Its share price falls on the news. Which idea from pecking order theory explains this?",
+      stem: "Corrivane Co, a listed company, announces a large issue of new shares. Its share price falls on the news. Which idea from pecking order theory explains this?",
       options: [
         "The tax shield on the new finance",
         "Signalling: the shares may be overvalued",
@@ -988,7 +988,7 @@
         3: "EPS dilution is a mechanical effect; the pecking order explains the fall by the signal the issue sends."
       },
       why: "With information asymmetry, managers are more likely to issue shares when they believe them overpriced. Investors read the issue as bad news and mark the price down.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e4d-06", o: "e4d", type: "mc", marks: 2, diff: 2,
@@ -1001,7 +1001,7 @@
         3: "Overload is not a term used in the theory."
       },
       why: "Managers know more than investors: information asymmetry. That is why the choice of finance sends signals and why equity comes last.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e4d-07", o: "e4d", type: "mc", marks: 2, diff: 2,
@@ -1014,27 +1014,26 @@
         3: "Statement 1 is right: spare funds let firms avoid issuing equity later."
       },
       why: "To avoid issuing equity, firms keep financial slack: cash and borrowing capacity. Gearing is the result of past needs, not a target.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e4d-08", o: "e4d", type: "match", marks: 2, diff: 2,
-      stem: "Match each statement to the theory of capital structure it belongs to.",
+      stem: "Under pecking order theory, match each source of finance to the reason for its place in the order.",
       rows: [
-        "There is no target gearing; it follows past financing needs",
-        "Value is highest where the tax shield is balanced by distress costs",
-        "Gearing makes no difference to value in a perfect market",
-        "The WACC is U-shaped, based on judgement of investors' behaviour"
+        "New equity",
+        "Retained earnings",
+        "Debt"
       ],
-      cols: ["Pecking order", "Static trade-off", "MM without tax", "Traditional view"],
-      answer: [0, 1, 2, 3],
-      why: "Pecking order has no target; the trade-off balances tax relief against distress costs; MM without tax make gearing irrelevant; the traditional view gives a U-shaped WACC.",
-      rev: []
+      cols: ["Used first: no issue costs and no signal to investors", "Used second: lower issue costs and a less damaging signal", "Used last: highest issue costs and may signal overvalued shares"],
+      answer: [2, 0, 1],
+      why: "Internal funds need no issue and reveal nothing; debt is cheaper to arrange and suggests confidence in cash flows; a share issue is dearest and may suggest managers think the shares are overpriced.",
+      rev: ["fact"]
     },
     {
       id: "e4d-09", o: "e4d", type: "mc", marks: 2, diff: 3,
-      stem: "Bethan, finance director of Carvellin Co, must fund a $5m project. Carvellin has $8m of cash, earmarked by the board for possible future acquisitions, and could borrow easily. Under pecking order theory, how should the project be funded?",
+      stem: "Ingrid, finance director of Carvellin Co, must fund a $5m project. Carvellin has $8m of cash from retained profits, with no other use planned for it, and could also borrow easily. Under pecking order theory, how should the project be funded?",
       options: [
-        "A share issue, to keep the cash for acquisitions",
+        "A share issue, to keep the cash in reserve",
         "A bank loan, as debt always comes first",
         "From the cash, as internal funds come first",
         "Half by debt and half by equity, to keep gearing on target"
@@ -1045,8 +1044,8 @@
         1: "Debt comes after internal funds, not before.",
         3: "Pecking order has no target gearing to keep."
       },
-      why: "Internal funds come first: they cost nothing to raise and send no signal. Debt would be used next if the cash were needed elsewhere.",
-      rev: []
+      why: "Internal funds come first: they cost nothing to raise and send no signal. With spare cash and nothing else planned for it, the project is funded from cash; debt would come next only if the cash ran out.",
+      rev: ["fact"]
     },
     {
       id: "e4d-10", o: "e4d", type: "mc", marks: 2, diff: 2,
@@ -1064,7 +1063,7 @@
         3: "Repayment is a burden on the company, not why debt is preferred."
       },
       why: "Debt is cheaper to arrange than a share issue, and borrowing shows confidence that cash flows will cover interest, while an equity issue may suggest the shares are overvalued.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e4d-11", o: "e4d", type: "match", marks: 2, diff: 2,
@@ -1078,7 +1077,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Internal funds avoid issue costs and signals; profitable firms fund themselves, so they tend to have low gearing; share issues send a bad signal; and there is no optimal or target gearing.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e4d-12", o: "e4d", type: "mc", marks: 2, diff: 2,
@@ -1096,7 +1095,7 @@
         3: "A falling price on a share issue is the signalling effect the theory describes."
       },
       why: "The theory says new equity is the last resort; issuing shares while holding spare cash contradicts it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e4d-13", o: "e4d", type: "mc", marks: 2, diff: 3,
@@ -1114,7 +1113,7 @@
         2: "Retained earnings come first in the theory."
       },
       why: "With little cash, no security and high risk, Dunmorvel may find debt unavailable and have to raise equity, for example from venture capital, before debt: the order breaks down.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e4d-14", o: "e4d", type: "mc", marks: 2, diff: 2,
@@ -1132,7 +1131,7 @@
         3: "Retained earnings carry no tax shield."
       },
       why: "Retained earnings come first. Keeping more profit avoids the issue costs and bad signal of new equity, though a dividend cut may itself send a signal.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e4d-15", o: "e4d", type: "mc", marks: 2, diff: 1,
@@ -1150,13 +1149,13 @@
         2: "The static trade-off is exactly a balance of the tax shield against distress costs."
       },
       why: "Pecking order theory explains the order of finance by issue costs and the signals sent when managers know more than investors.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [
     {
       id: "mtq-e4-01", area: "e", o: ["e4a", "e4b", "e4c", "e4d"],
-      scenario: "Glenvarra Co has no debt. It is worth $120m and its cost of equity is 11%. The board is considering issuing $40m of 5% loan notes, which can be treated as risk-free, and using the cash to buy back shares. Corporation tax is 25%. Under Modigliani and Miller's theory with tax, Vg = Vu + TB and keg = keu + (1 - T)(keu - kd) x Vd ÷ Ve. At the board meeting, four directors gave their views. Ailsa: 'We should use our own profits first, then borrow, and issue shares only if we must.' Bram: 'Debt adds value through tax relief, but beyond some point the costs of possible failure outweigh it.' Cerys: 'In a perfect market it makes no difference how we are financed.' Dafydd: 'A little debt lowers our cost of capital, but too much raises it again; we must find the right level by judgement.'",
+      scenario: "Glenvarra Co has no debt. It is worth $120m and its cost of equity is 11%. The board is considering issuing $40m of 5% loan notes, which can be treated as risk-free, and using the cash to buy back shares. Corporation tax is 25%. Under Modigliani and Miller's theory with tax, Vg = Vu + TB and keg = keu + (1 - T)(keu - kd) x Vd ÷ Ve. At the board meeting, four directors gave their views. Ailsa: 'We should use our own profits first, then borrow, and issue shares only if we must.' Bram: 'Debt adds value through tax relief, but beyond some point the costs of possible failure outweigh it.' Chiara: 'In a perfect market it makes no difference how we are financed.' Dayo: 'A little debt lowers our cost of capital, but too much raises it again; we must find the right level by judgement.'",
       items: [
         {
           id: "mtq-e4-01-1", type: "num", marks: 2, diff: 1,
@@ -1167,7 +1166,7 @@
             "Vg = $120m + $10m = $130m."
           ],
           why: "With tax, debt adds the present value of the tax saved on interest, T x B for permanent debt, to the ungeared value.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-e4-01-2", type: "num", marks: 2, diff: 2,
@@ -1179,29 +1178,29 @@
             "keg = 13.0%."
           ],
           why: "The shareholders now carry financial risk, so ke rises, by (1 - T) times the rise without tax; Ve is the geared value less the debt.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-e4-01-3", type: "mc", marks: 2, diff: 2,
           stem: "If instead Modigliani and Miller's theory without tax held, what would Glenvarra be worth after the change?",
-          options: ["$130m", "$80m", "$160m", "$120m"],
+          options: ["$110m", "$80m", "$160m", "$120m"],
           answer: 3,
           wrong: {
-            0: "This adds the tax shield, which exists only in the theory with tax.",
+            0: "This deducts a tax shield; without tax there is no shield to add or take away.",
             1: "This takes the debt off the total value; $80m would be the value of the equity only.",
             2: "This adds the debt to the value; issuing debt to buy back shares does not add $40m of value."
           },
           why: "Without tax, a company's value does not depend on its gearing: it stays at $120m, of which $40m is now debt and $80m equity.",
-          rev: []
+          rev: ["fact"]
         },
         {
           id: "mtq-e4-01-4", type: "match", marks: 2, diff: 2,
           stem: "Match each director to the theory of capital structure that their view reflects.",
-          rows: ["Ailsa", "Bram", "Cerys", "Dafydd"],
+          rows: ["Ailsa", "Bram", "Chiara", "Dayo"],
           cols: ["Pecking order", "Static trade-off", "MM without tax", "Traditional view"],
           answer: [0, 1, 2, 3],
-          why: "Ailsa describes the pecking order; Bram balances the tax shield against distress costs; Cerys gives MM's 1958 irrelevance; Dafydd gives the U-shaped WACC of the traditional view.",
-          rev: []
+          why: "Ailsa describes the pecking order; Bram balances the tax shield against distress costs; Chiara gives MM's 1958 irrelevance; Dayo gives the U-shaped WACC of the traditional view.",
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-e4-01-5", type: "mr", marks: 2, diff: 2,
@@ -1220,19 +1219,19 @@
             4: "MM with tax point towards more debt, so this is not a reason to hold back."
           },
           why: "Imperfections limit gearing: distress and bankruptcy costs grow with debt, and tax exhaustion removes the tax shield once interest exceeds taxable profit.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["fact"]
     }
   ],
   cr: [
     {
       id: "cr-e4-01", area: "e", o: ["e3d", "e4a", "e4b", "e4c", "e4d"],
-      scenario: "Halverton Co is a listed company that makes food packaging. It is considering a large project to make single-use medical devices, a business it has never been in before. The project would cost about $60m, a fifth of Halverton's total market value, and the board wants a discount rate that reflects its risk before deciding whether to go ahead. The project would be financed so that Halverton's gearing, measured by market values, stays as it is now. Halverton has 90m ordinary shares, trading at $2.50 each, and bank loans of $75m, on which it pays interest at 6% a year before tax; the loans' market value equals their book value. Halverton's equity beta is 1.10. Cendral Co is a listed company that makes only medical devices. It has 60m ordinary shares, trading at $5.00 each, and $100m (nominal) of loan notes, trading at $80 per $100. Cendral's equity beta is 1.44. The debt of both companies can be treated as risk-free. Corporation tax is 25%, the risk-free rate is 3.5% a year and the expected return on the market is 9.0% a year. Halverton's board has usually appraised every project at the company's current WACC. The finance director, Rhodri Quayle, has proposed a change of policy for future projects: 'We should finance future projects entirely with new debt. Modigliani and Miller showed that the more we borrow, the more the company is worth, and our cost of capital will fall each time.' Another director argues that the company should keep its present gearing, as 'lenders and shareholders will punish us if we borrow too much'.",
+      scenario: "Marlowen Co is a listed company that makes food packaging. It is considering a large project to make single-use medical devices, a business it has never been in before. The project would cost about $60m, a fifth of Marlowen's total market value, and the board wants a discount rate that reflects its risk before deciding whether to go ahead. The project would be financed so that Marlowen's gearing, measured by market values, stays as it is now. Marlowen has 90m ordinary shares, trading at $2.50 each, and bank loans of $75m, on which it pays interest at 6% a year before tax; the loans' market value equals their book value. Marlowen's equity beta is 1.10. Cendral Co is a listed company that makes only medical devices. It has 60m ordinary shares, trading at $5.00 each, and $100m (nominal) of loan notes, trading at $80 per $100. Cendral's equity beta is 1.44. The debt of both companies can be treated as risk-free. Corporation tax is 25%, the risk-free rate is 3.5% a year and the expected return on the market is 9.0% a year. Marlowen's board has usually appraised every project at the company's current WACC. The finance director, Rafael Moreno, has proposed a change of policy for future projects: 'We should finance future projects entirely with new debt. Modigliani and Miller showed that the more we borrow, the more the company is worth, and our cost of capital will fall each time.' Another director argues that the company should keep its present gearing, as 'lenders and shareholders will punish us if we borrow too much'.",
       table: {
         caption: "Market data",
-        head: ["Item", "Halverton Co", "Cendral Co"],
+        head: ["Item", "Marlowen Co", "Cendral Co"],
         rows: [
           ["Ordinary shares in issue", "90m", "60m"],
           ["Share price", "$2.50", "$5.00"],
@@ -1244,66 +1243,68 @@
       },
       items: [
         {
-          id: "cr-e4-01-1", type: "fill", marks: 6, diff: 2, unit: "Halverton Co",
+          id: "cr-e4-01-1", type: "fill", marks: 6, diff: 2, unit: "Marlowen Co",
           stem: "Calculate the following. Use market values, and assume debt betas of nil.",
           lines: [
             { t: "Cendral Co's asset beta (two decimal places)", gap: { value: 1.2, dp: 2 } },
-            { t: "Equity beta for the project at Halverton's gearing (two decimal places)", gap: { value: 1.5, dp: 2 } },
+            { t: "Equity beta for the project at Marlowen's gearing (two decimal places)", gap: { value: 1.5, dp: 2 } },
             { t: "Cost of equity for the project (%, two decimal places)", gap: { value: 11.75, dp: 2 } },
-            { t: "Halverton's after-tax cost of debt (%, two decimal places)", gap: { value: 4.5, dp: 2 } },
+            { t: "Marlowen's after-tax cost of debt (%, two decimal places)", gap: { value: 4.5, dp: 2 } },
             { t: "Project-specific WACC (%, two decimal places)", gap: { value: 9.94, dp: 2 } },
-            { t: "Halverton's current WACC, using its own equity beta (%, two decimal places)", gap: { value: 8.29, dp: 2 } }
+            { t: "Marlowen's current WACC, using its own equity beta (%, two decimal places)", gap: { value: 8.29, dp: 2 } }
           ],
           steps: [
             "Cendral: Ve = 60m x $5.00 = $300m; Vd = $100m x 0.80 = $80m; Vd(1 - T) = $60m.",
             "Cendral asset beta = 300 ÷ (300 + 60) x 1.44 = 1.20.",
-            "Halverton: Ve = 90m x $2.50 = $225m; Vd = $75m; Vd(1 - T) = $56.25m. Regeared βe = 1.20 x (225 + 56.25) ÷ 225 = 1.50.",
+            "Marlowen: Ve = 90m x $2.50 = $225m; Vd = $75m; Vd(1 - T) = $56.25m. Regeared βe = 1.20 x (225 + 56.25) ÷ 225 = 1.50.",
             "Project ke = 3.5% + 1.50 x (9.0% - 3.5%) = 11.75%.",
             "After-tax kd = 6% x 0.75 = 4.50%. Weights: equity 225 ÷ 300 = 0.75, debt 0.25.",
             "Project WACC = 0.75 x 11.75% + 0.25 x 4.50% = 9.94%.",
             "Current ke = 3.5% + 1.10 x 5.5% = 9.55%; current WACC = 0.75 x 9.55% + 0.25 x 4.50% = 8.29%."
           ],
-          why: "Ungearing Cendral's beta isolates the business risk of medical devices; regearing at Halverton's own market value gearing gives the risk its shareholders would bear; the CAPM then prices that risk.",
-          rev: []
+          why: "Ungearing Cendral's beta isolates the business risk of medical devices; regearing at Marlowen's own market value gearing gives the risk its shareholders would bear; the CAPM then prices that risk.",
+          rev: ["solve", "fact"]
         },
         {
           id: "cr-e4-01-2", type: "write", marks: 5, diff: 2,
-          stem: "Explain why Halverton Co should not appraise the medical devices project at its current WACC, and discuss the limitations of the method used in task 1 to find a project-specific discount rate.",
+          stem: "Explain why Marlowen Co should not appraise the medical devices project at its current WACC, and discuss the limitations of the method used in task 1 to find a project-specific discount rate.",
           guide: [
             { p: "The current WACC reflects the business risk of food packaging; medical devices have different (here higher) systematic risk, so the current WACC would understate the required return.", m: 1 },
+            { p: "Marlowen's own asset beta is about 1.10 x 225 ÷ 281.25 = 0.88, against 1.20 for medical devices, which confirms the project's higher business risk.", m: 1 },
             { p: "The WACC suits only projects with the same business risk, no change in gearing and small in size; this project fails the first test and is large.", m: 1 },
-            { p: "Using too low a rate could lead Halverton to accept a project that destroys shareholder value (the gap between about 8.3% and 9.9%).", m: 1 },
-            { p: "Cendral may not be a perfect proxy: it may differ in size, products, markets or operating gearing from Halverton's project.", m: 1 },
+            { p: "Using too low a rate could lead Marlowen to accept a project that destroys shareholder value (the gap between about 8.3% and 9.9%).", m: 1 },
+            { p: "Cendral may not be a perfect proxy: it may differ in size, products, markets or operating gearing from Marlowen's project.", m: 1 },
             { p: "Betas are estimated from past share returns and may not reflect future risk; estimates have errors.", m: 1 },
             { p: "The formula assumes debt is risk-free (debt beta of nil); if debt carries some risk, the asset beta is understated.", m: 1 },
             { p: "The CAPM assumes a single period, perfect markets and well-diversified investors, which may not hold; Rf and E(rm) are themselves estimates.", m: 1 },
-            { p: "The method assumes the project is financed at Halverton's existing gearing; a different mix would change the rate.", m: 1 }
+            { p: "The method assumes the project is financed at Marlowen's existing gearing; a different mix would change the rate.", m: 1 }
           ],
-          model: "Halverton's current WACC reflects the systematic business risk of its food packaging business and its present gearing. A WACC is a suitable discount rate only for a project with the same business risk as the company, financed without changing gearing, and small enough not to alter the company's risk. The medical devices project is in a new industry with different, and on the proxy's evidence higher, systematic risk, and it is large. Using the current WACC of about 8.3% instead of a project-specific rate of about 9.9% could lead Halverton to accept a project whose return does not compensate shareholders for its risk, reducing their wealth.\n\nThe method in task 1 has limitations. Cendral may not be a perfect proxy: it may be of a different size, sell different devices in different markets, or have different operating gearing, all of which affect business risk. Its beta is estimated from past share returns, so it contains estimation error and may not reflect future risk. The ungearing formula assumes the debt of both companies is risk-free; if not, the asset beta is understated. The CAPM itself assumes a single period, perfect markets and well-diversified investors, and its inputs, the risk-free rate and the expected market return, are estimates. Finally, the rate assumes the project is financed at Halverton's existing gearing; a different financing mix would change it.",
-          rev: []
+          model: "Marlowen's current WACC reflects the systematic business risk of its food packaging business and its present gearing. A WACC is a suitable discount rate only for a project with the same business risk as the company, financed without changing gearing, and small enough not to alter the company's risk. The medical devices project is in a new industry with different, and on the proxy's evidence higher, systematic risk, and it is large. Using the current WACC of about 8.3% instead of a project-specific rate of about 9.9% could lead Marlowen to accept a project whose return does not compensate shareholders for its risk, reducing their wealth.\n\nThe method in task 1 has limitations. Cendral may not be a perfect proxy: it may be of a different size, sell different devices in different markets, or have different operating gearing, all of which affect business risk. Its beta is estimated from past share returns, so it contains estimation error and may not reflect future risk. The ungearing formula assumes the debt of both companies is risk-free; if not, the asset beta is understated. The CAPM itself assumes a single period, perfect markets and well-diversified investors, and its inputs, the risk-free rate and the expected market return, are estimates. Finally, the rate assumes the project is financed at Marlowen's existing gearing; a different financing mix would change it.",
+          rev: ["solve", "fact"]
         },
         {
           id: "cr-e4-01-3", type: "write", marks: 9, diff: 3,
-          stem: "Discuss Rhodri Quayle's proposal to finance future projects entirely with new debt, with reference to the traditional view of capital structure, Modigliani and Miller's theories without and with tax, the effect of market imperfections, and pecking order theory.",
+          stem: "Discuss Rafael Moreno's proposal to finance future projects entirely with new debt, with reference to the traditional view of capital structure, Modigliani and Miller's theories without and with tax, the effect of market imperfections, and pecking order theory.",
           guide: [
             { p: "Traditional view: the WACC falls as cheap debt replaces equity at low gearing, then rises as ke rises steeply and kd rises; there is an optimal gearing, so unlimited debt would pass it.", m: 1 },
-            { p: "The traditional view gives no way to find the optimum except judgement, so Halverton cannot be sure where it lies.", m: 1 },
+            { p: "The traditional view gives no way to find the optimum except judgement, so Marlowen cannot be sure where it lies.", m: 1 },
             { p: "MM without tax (1958): in a perfect market, value and the WACC do not depend on gearing; ke rises in a straight line to offset cheaper debt, so borrowing more would not add value.", m: 1 },
-            { p: "MM with tax (1963): the tax shield on interest means Vg = Vu + TB and the WACC falls as gearing rises, so on this theory alone Rhodri is right, pointing to almost 100% debt.", m: 1 },
+            { p: "MM with tax (1963): the tax shield on interest means Vg = Vu + TB and the WACC falls as gearing rises, so on this theory alone Rafael is right, pointing to almost 100% debt.", m: 1 },
             { p: "MM's assumptions are unrealistic: perfect markets, risk-free debt, investors able to borrow at the company's rate, no bankruptcy costs.", m: 1 },
             { p: "Bankruptcy and financial distress costs rise with gearing (lost customers, supplier terms, staff, forced sales), offsetting the tax shield.", m: 1 },
-            { p: "Agency costs: lenders impose covenants and charge more as gearing rises, restricting Halverton's decisions.", m: 1 },
-            { p: "Tax exhaustion: if interest exceeds taxable profit, extra debt brings no more tax relief; debt capacity is limited by Halverton's security.", m: 1 },
+            { p: "Agency costs: lenders impose covenants and charge more as gearing rises, restricting Marlowen's decisions.", m: 1 },
+            { p: "Tax exhaustion: if interest exceeds taxable profit, extra debt brings no more tax relief; debt capacity is limited by Marlowen's security.", m: 1 },
             { p: "Static trade-off: balancing the tax shield against distress and agency costs gives an optimal gearing below 100%, supporting the other director's view.", m: 1 },
             { p: "Pecking order: firms use retained earnings first, then debt, then equity; this supports using debt before new shares, but internal funds should come first and there is no target gearing.", m: 1 },
-            { p: "Rhodri's 'each time' claim is wrong in practice: at high gearing the costs of equity and debt both rise and the WACC would rise; a moderate increase may be justified, not all-debt financing.", m: 1 },
+            { p: "Rafael's 'each time' claim is wrong in practice: at high gearing the costs of equity and debt both rise and the WACC would rise; a moderate increase may be justified, not all-debt financing.", m: 1 },
+            { p: "Financing the $60m project wholly with debt would raise gearing from 33% to 60% debt ÷ equity (25% to 37.5% of total finance) at present values, adding financial risk and raising ke and kd.", m: 1 },
             { p: "A change in gearing would also change the project discount rate: the WACC used in task 1 assumes gearing stays as it is.", m: 1 }
           ],
-          model: "Rhodri's claim draws on only one theory. Under the traditional view, the cost of equity rises slowly at low gearing and steeply at high gearing, and the cost of debt rises once lenders see real risk. The WACC therefore falls at first as cheap debt replaces equity, then rises: there is an optimal gearing, and financing every project with debt would eventually take Halverton past it. The view gives no formula for the optimum, which must be found by judgement.\n\nModigliani and Miller's 1958 theory, without tax, contradicts Rhodri. In a perfect market, the cost of equity rises in a straight line with gearing, exactly cancelling the benefit of cheaper debt, so the WACC and the company's value do not depend on gearing at all. Their 1963 theory, with tax, does support him: interest is tax-deductible, so the value of a geared company is the ungeared value plus the tax shield, Vg = Vu + TB, and the WACC falls as gearing rises, pointing to almost 100% debt.\n\nBut MM's conclusions rest on assumptions that do not hold: perfect markets, risk-free debt, investors able to borrow at the company's rate and no costs of failure. In practice, as gearing rises, the risk of financial distress grows, bringing direct costs (legal fees, forced sales) and indirect costs (customers, suppliers and staff losing confidence). Lenders impose covenants and charge more to protect themselves against shareholders taking risks with their money: agency costs. If interest comes to exceed taxable profit, tax exhaustion removes the tax shield, and Halverton's debt capacity is limited by the security it can offer. Balancing the tax shield against these costs, the static trade-off theory gives an optimal gearing below 100%, which supports the other director's warning.\n\nPecking order theory suggests Halverton should use retained earnings first, then debt, and issue new shares only as a last resort, because of issue costs and the negative signal of a share issue. This supports preferring debt to new equity, but not ignoring internal funds, and it implies no target gearing.\n\nIn conclusion, some extra debt may lower Halverton's WACC, but financing every project with debt would raise financial risk, the costs of equity and debt and eventually the WACC. Rhodri's claim that the cost of capital will fall 'each time' is not supported once real-world imperfections are considered. Any change in gearing would also change the project discount rate found in task 1.",
-          rev: []
+          model: "Rafael's claim draws on only one theory. Under the traditional view, the cost of equity rises slowly at low gearing and steeply at high gearing, and the cost of debt rises once lenders see real risk. The WACC therefore falls at first as cheap debt replaces equity, then rises: there is an optimal gearing, and financing every project with debt would eventually take Marlowen past it. The view gives no formula for the optimum, which must be found by judgement.\n\nModigliani and Miller's 1958 theory, without tax, contradicts Rafael. In a perfect market, the cost of equity rises in a straight line with gearing, exactly cancelling the benefit of cheaper debt, so the WACC and the company's value do not depend on gearing at all. Their 1963 theory, with tax, does support him: interest is tax-deductible, so the value of a geared company is the ungeared value plus the tax shield, Vg = Vu + TB, and the WACC falls as gearing rises, pointing to almost 100% debt.\n\nBut MM's conclusions rest on assumptions that do not hold: perfect markets, risk-free debt, investors able to borrow at the company's rate and no costs of failure. In practice, as gearing rises, the risk of financial distress grows, bringing direct costs (legal fees, forced sales) and indirect costs (customers, suppliers and staff losing confidence). Lenders impose covenants and charge more to protect themselves against shareholders taking risks with their money: agency costs. If interest comes to exceed taxable profit, tax exhaustion removes the tax shield, and Marlowen's debt capacity is limited by the security it can offer. Balancing the tax shield against these costs, the static trade-off theory gives an optimal gearing below 100%, which supports the other director's warning.\n\nPecking order theory suggests Marlowen should use retained earnings first, then debt, and issue new shares only as a last resort, because of issue costs and the negative signal of a share issue. This supports preferring debt to new equity, but not ignoring internal funds, and it implies no target gearing.\n\nIn conclusion, some extra debt may lower Marlowen's WACC, but financing every project with debt would raise financial risk, the costs of equity and debt and eventually the WACC. Rafael's claim that the cost of capital will fall 'each time' is not supported once real-world imperfections are considered. Financing the $60m project wholly with debt, for example, would raise gearing from 33% to 60% of equity at present market values, and any such change would also change the project discount rate found in task 1.",
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     }
   ]
 };
