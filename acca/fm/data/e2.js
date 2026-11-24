@@ -227,7 +227,7 @@
         "ke = 0.078 + 0.04 = 0.118 = 11.8%."
       ],
       why: "Dividend growth model: ke = D0(1 + g) ÷ P0 + g, using the ex-div price.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-02", o: "e2a", type: "mc", marks: 2, diff: 2,
@@ -236,7 +236,7 @@
       answer: 1,
       wrong: { 0: "This uses the cum-div price of $3.85 instead of the ex-div price.", 2: "This uses D0 instead of D0 x (1 + g).", 3: "This leaves out g after the dividend yield." },
       why: "Ex-div price = $3.85 - $0.25 = $3.60. ke = $0.25 x 1.05 ÷ $3.60 + 0.05 = 0.0729 + 0.05 = 12.3%.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-03", o: "e2a", type: "mc", marks: 2, diff: 2,
@@ -246,7 +246,7 @@
       answer: 3,
       wrong: { 0: "This counts five years of growth; five dividends span only four.", 1: "This divides total growth of 30% by four instead of taking the compound rate.", 2: "This is total growth over the period, not an annual rate." },
       why: "g = (26.0 ÷ 20.0)^(1/4) - 1 = 1.3^0.25 - 1 = 0.0678, or 6.8% a year.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-04", o: "e2a", type: "num", marks: 2, diff: 3,
@@ -258,7 +258,7 @@
         "ke = $0.218 ÷ $3.00 + 0.09 = 0.0727 + 0.09 = 0.1627 = 16.3%."
       ],
       why: "Gordon's growth approximation g = b x re feeds the dividend growth model ke = D0(1 + g) ÷ P0 + g.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-05", o: "e2a", type: "mc", marks: 2, diff: 2,
@@ -267,7 +267,7 @@
       answer: 2,
       wrong: { 0: "This grows next year's dividend by 6% again.", 1: "This is the dividend yield alone, without g.", 3: "This grows D1 again and leaves out g." },
       why: "D1 is given, so ke = D1 ÷ P0 + g = $0.33 ÷ $5.50 + 0.06 = 0.06 + 0.06 = 12.0%.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-06", o: "e2a", type: "mr", marks: 2, diff: 2,
@@ -282,7 +282,7 @@
       answer: [0, 2],
       wrong: { 1: "Diversified investors are an assumption of the CAPM.", 3: "Beta belongs to the CAPM, not the growth model.", 4: "The model needs a regular, growing dividend." },
       why: "The model values a stream of dividends growing at a constant g for ever; the formula works only if g is below ke.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-07", o: "e2a", type: "match", marks: 2, diff: 2,
@@ -296,7 +296,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 0],
       why: "ke depends heavily on g, and with no dividends there is nothing to grow. g = b x re, so a higher retention ratio b gives faster growth, not slower. A higher price lowers the dividend yield D0(1 + g) ÷ P0, and so ke.",
-      rev: []
+      rev: ['fact']
     },
     {
       id: "e2a-08", o: "e2a", type: "mc", marks: 2, diff: 2,
@@ -310,7 +310,7 @@
       answer: 1,
       wrong: { 0: "Cum-div prices are quoted every day before a share goes ex div.", 2: "An ex-div price is lower: the dividend has been taken out.", 3: "Tax on dividends is not why the price is adjusted." },
       why: "P0 must be the value of dividends from D1 on; a cum-div price also holds the dividend about to be paid, which would overstate P0.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-09", o: "e2a", type: "num", marks: 2, diff: 3,
@@ -322,7 +322,7 @@
         "ke = $0.2345 ÷ $2.60 + 0.0658 = 0.0902 + 0.0658 = 0.1560 = 15.6%."
       ],
       why: "Estimate g from the compound growth of past dividends, then apply ke = D0(1 + g) ÷ P0 + g.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-10", o: "e2a", type: "mc", marks: 2, diff: 2,
@@ -331,7 +331,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: the model includes dividends growing for ever.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: the formula breaks down when g is not below ke." },
       why: "The model is the present value of a perpetuity growing at g, which is finite only when g is below ke.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-11", o: "e2a", type: "mc", marks: 2, diff: 2,
@@ -345,7 +345,7 @@
       answer: 1,
       wrong: { 0: "With no dividend the model gives a cost of equity equal to g, which is meaningless.", 2: "Shareholders still require a return, which is higher than lenders'.", 3: "A nil dividend with nil growth gives a nil cost, which is wrong." },
       why: "The dividend growth model needs a dividend stream; the CAPM works from risk, so it can be used for a company that pays no dividends.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-12", o: "e2a", type: "mc", marks: 2, diff: 2,
@@ -354,7 +354,7 @@
       answer: 2,
       wrong: { 0: "This uses D0 instead of D0 x (1 + g).", 1: "This divides D1 by ke instead of by ke - g.", 3: "This divides D0 by ke, leaving out growth altogether." },
       why: "The growth model gives P0 = D0(1 + g) ÷ (ke - g) = $0.30 x 1.04 ÷ (0.10 - 0.04) = $0.312 ÷ 0.06 = $5.20; rearranged, it is the same formula that gives ke.",
-      rev: []
+      rev: ['fact']
     },
     {
       id: "e2a-13", o: "e2a", type: "num", marks: 2, diff: 3,
@@ -366,7 +366,7 @@
         "g = 0.06 ÷ 1.05 = 0.0571 = 5.71%."
       ],
       why: "Rearrange ke = D0(1 + g) ÷ P0 + g to solve for g; remember that g also grows the dividend.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-14", o: "e2a", type: "mc", marks: 2, diff: 3,
@@ -380,7 +380,7 @@
       answer: 0,
       wrong: { 1: "With full payout b is nil, so the model would predict no growth.", 2: "Beta belongs to the CAPM.", 3: "Growth comes from retention and return, not from the risk-free rate." },
       why: "Growth comes from reinvested earnings: a constant share retained, earning a constant return, gives constant growth (with all-equity funding).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-15", o: "e2a", type: "mc", marks: 2, diff: 2,
@@ -394,7 +394,7 @@
       answer: 0,
       wrong: { 1: "The model starts from the dividend just paid, D0.", 2: "The model needs the ex-div price.", 3: "Beta does not enter the growth model." },
       why: "The model assumes the past rate continues for ever. If growth slows, using 9% overstates g, and so overstates ke = D0(1 + g) ÷ P0 + g.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // e2b: risk and the CAPM
@@ -407,7 +407,7 @@
         "ke = 4% + 1.3 x 6% = 4% + 7.8% = 11.8%."
       ],
       why: "CAPM: E(ri) = Rf + beta x (E(rm) - Rf).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2b-02", o: "e2b", type: "mc", marks: 2, diff: 2,
@@ -416,7 +416,7 @@
       answer: 1,
       wrong: { 0: "This deducts Rf from the premium, as if 7% were the market return.", 2: "This leaves out the risk-free rate.", 3: "This ignores beta." },
       why: "The premium is given, so ke = 3% + 0.8 x 7% = 3% + 5.6% = 8.6%.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2b-03", o: "e2b", type: "num", marks: 2, diff: 2,
@@ -428,7 +428,7 @@
         "beta = 8 ÷ 6 = 1.33."
       ],
       why: "Rearrange the CAPM: beta = (required return - Rf) ÷ market risk premium.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2b-04", o: "e2b", type: "mc", marks: 2, diff: 2,
@@ -437,7 +437,7 @@
       answer: 3,
       wrong: { 0: "This is a simple average, ignoring the weights.", 1: "This swaps the weights.", 2: "This adds the two betas." },
       why: "A portfolio's beta is the weighted average: 0.40 x 1.5 + 0.60 x 0.9 = 0.60 + 0.54 = 1.14.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2b-05", o: "e2b", type: "mc", marks: 2, diff: 1,
@@ -446,7 +446,7 @@
       answer: 1,
       wrong: { 0: "Systematic risk affects all shares, so diversification cannot remove it.", 2: "Market risk is another name for systematic risk.", 3: "The risk-free rate is a return, not a risk the investor bears." },
       why: "Company-specific events offset each other across many shares, so unsystematic risk falls almost to nil; systematic risk remains.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2b-06", o: "e2b", type: "match", marks: 2, diff: 2,
@@ -460,7 +460,7 @@
       cols: ["Systematic", "Unsystematic"],
       answer: [0, 1, 0, 1],
       why: "Interest rates and recession affect all companies (systematic). A factory fire and a lost customer are specific to Oxvira (unsystematic) and can be diversified away.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2b-07", o: "e2b", type: "mr", marks: 2, diff: 2,
@@ -475,7 +475,7 @@
       answer: [0, 2],
       wrong: { 1: "The CAPM holds that only systematic risk is rewarded.", 3: "Constant dividend growth is an assumption of the growth model.", 4: "The CAPM is a single-period model." },
       why: "The CAPM assumes diversified investors in a perfect market who can borrow and lend at Rf, over a single period.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2b-08", o: "e2b", type: "mc", marks: 2, diff: 1,
@@ -489,7 +489,7 @@
       answer: 1,
       wrong: { 0: "A beta of nil would mean no systematic risk.", 2: "Only a beta of nil gives the risk-free rate; a beta of 1 gives the market return.", 3: "Beta says nothing about unsystematic risk." },
       why: "Beta measures systematic risk against the market, whose beta is 1; a beta of 1 means the same systematic risk as the market.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2b-09", o: "e2b", type: "mc", marks: 2, diff: 2,
@@ -498,7 +498,7 @@
       answer: 2,
       wrong: { 0: "Shares with beta above 1 move more than the market: aggressive.", 1: "These move with the market.", 3: "Diversification removes unsystematic risk only; beta still sets the response to the market." },
       why: "A beta below 1 means less systematic risk: such defensive shares move less than the market, in both directions.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2b-10", o: "e2b", type: "mc", marks: 2, diff: 2,
@@ -507,7 +507,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: unsystematic risk can be diversified away, so it earns no premium.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: beta multiplies the market risk premium." },
       why: "Only systematic risk, measured by beta, is rewarded; the required return rises in a straight line with beta.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2b-11", o: "e2b", type: "mc", marks: 2, diff: 2,
@@ -521,7 +521,7 @@
       answer: 3,
       wrong: { 0: "Beta is measured from past returns and may change: a real problem.", 1: "Analysts differ on which government rate to use: a real problem.", 2: "Estimates of the premium vary with the period chosen: a real problem." },
       why: "The CAPM needs beta, Rf and the market premium, not dividends; needing a dividend history is a weakness of the growth model.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2b-12", o: "e2b", type: "num", marks: 2, diff: 1,
@@ -532,7 +532,7 @@
         "ke = 2.5% + 1.2 x 7% = 2.5% + 8.4% = 10.9%."
       ],
       why: "Beta multiplies the market risk premium, E(rm) - Rf, which is then added to the risk-free rate.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2b-13", o: "e2b", type: "mc", marks: 2, diff: 2,
@@ -546,7 +546,7 @@
       answer: 0,
       wrong: { 1: "It is unsystematic risk that diversification removes.", 2: "A portfolio's beta is the weighted average of its shares' betas, not always 1.", 3: "Portfolio theory assumes investors diversify." },
       why: "If investors diversify, the only risk they carry is systematic; the CAPM prices that risk, measured by beta.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2b-14", o: "e2b", type: "mc", marks: 2, diff: 2,
@@ -560,7 +560,7 @@
       answer: 1,
       wrong: { 0: "The CAPM depends on an estimate of beta.", 2: "It needs market data for beta, Rf and the market return.", 3: "Dividend history is what the growth model uses." },
       why: "The CAPM links the required return directly to systematic risk through beta, and it can be used whether or not the company pays dividends.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2b-15", o: "e2b", type: "mc", marks: 2, diff: 2,
@@ -574,7 +574,7 @@
       answer: 1,
       wrong: { 0: "Beta multiplies the premium, not the whole market return.", 2: "The CAPM multiplies by beta; it does not subtract it.", 3: "Only systematic risk, measured by beta, is priced." },
       why: "E(ri) - Rf = beta x (E(rm) - Rf): the share's premium is its beta times the market's premium.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // e2c: cost of debt and preference shares
@@ -587,7 +587,7 @@
         "kd = $5.25 ÷ $95 = 0.0553 = 5.53%."
       ],
       why: "For irredeemable debt, kd = I(1 - T) ÷ P0, using the ex-interest market price.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2c-02", o: "e2c", type: "mc", marks: 2, diff: 2,
@@ -596,7 +596,7 @@
       answer: 2,
       wrong: { 0: "This uses the cum-interest price.", 1: "This leaves out tax relief.", 3: "This leaves out tax relief and uses the cum-interest price." },
       why: "Ex-interest price = $104 - $6 = $98. kd = $6 x 0.80 ÷ $98 = $4.80 ÷ $98 = 4.9%.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2c-03", o: "e2c", type: "num", marks: 2, diff: 3,
@@ -609,7 +609,7 @@
         "IRR = 6% + 0.7125 ÷ (0.7125 + 2.8285) x 1% = 6% + 0.20% = 6.20%."
       ],
       why: "The after-tax cost of redeemable debt is the IRR of the price paid, after-tax interest and the untaxed redemption value.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2c-04", o: "e2c", type: "mc", marks: 2, diff: 3,
@@ -618,7 +618,7 @@
       answer: 2,
       wrong: { 0: "This uses the irredeemable formula, ignoring the gain on redemption.", 1: "This is the cost before tax, with interest of $5 a year.", 3: "This takes 70% of the pre-tax yield, which is not the IRR of the after-tax flows." },
       why: "Interest after tax $3.50. NPV at 4% = -96 + 3.50 x 4.452 + 100 x 0.822 = +1.78; at 5% = -96 + 3.50 x 4.329 + 100 x 0.784 = -2.45. IRR = 4% + 1.78 ÷ 4.23 = 4.42%.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2c-05", o: "e2c", type: "num", marks: 2, diff: 1,
@@ -630,7 +630,7 @@
         "No tax adjustment: preference dividends are not tax-deductible."
       ],
       why: "kp = D ÷ P0 with no tax relief, because preference dividends are paid from after-tax profit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2c-06", o: "e2c", type: "mc", marks: 2, diff: 1,
@@ -639,7 +639,7 @@
       answer: 3,
       wrong: { 0: "This leaves out the tax relief on interest.", 1: "This is the tax saved, not the cost.", 2: "This divides by (1 - T) instead of multiplying." },
       why: "A bank loan's cost is its interest rate after tax relief: 7% x (1 - 0.25) = 5.25%.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2c-07", o: "e2c", type: "mc", marks: 2, diff: 2,
@@ -648,7 +648,7 @@
       answer: 2,
       wrong: { 0: "This is today's conversion value; conversion happens in five years.", 1: "Investors will convert, because the shares will be worth more than $100.", 3: "This grows the price by simple, not compound, growth." },
       why: "Expected share price in five years = $4.50 x 1.04^5 = $5.475; conversion value = 20 x $5.475 = $109.50, above the $100 cash value, so investors convert.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2c-08", o: "e2c", type: "mc", marks: 2, diff: 2,
@@ -662,7 +662,7 @@
       answer: 0,
       wrong: { 1: "The holder, not the company, holds the option to convert.", 2: "Neither choice carries tax relief: only interest does.", 3: "If the shares are worth less than the cash value, investors take the cash." },
       why: "Conversion is the investor's option, so a rational investor takes the shares only if they are worth more than the cash.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2c-09", o: "e2c", type: "mr", marks: 2, diff: 2,
@@ -677,7 +677,7 @@
       answer: [0, 1],
       wrong: { 2: "Repaying capital is not tax-deductible.", 3: "Preference dividends get no tax relief: kp = D ÷ P0.", 4: "The cost depends on the market price and tax, not the coupon alone." },
       why: "Interest is tax-deductible, so debt costs are after tax; preference dividends and capital repaid get no relief.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2c-10", o: "e2c", type: "match", marks: 2, diff: 2,
@@ -691,7 +691,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Tax relief makes the company's cost lower than the lender's return, and a higher tax rate gives more relief, so the after-tax cost falls. A gain on redemption adds to the return. kd = I(1 - T) ÷ P0, so a lower price means a higher cost.",
-      rev: []
+      rev: ['fact']
     },
     {
       id: "e2c-11", o: "e2c", type: "num", marks: 2, diff: 3,
@@ -706,7 +706,7 @@
         "IRR = 6% + 3.05 ÷ (3.05 + 0.65) x 1% = 6.82%."
       ],
       why: "Find the redemption value as the higher of cash and conversion value, then the IRR of the after-tax flows.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2c-12", o: "e2c", type: "mc", marks: 2, diff: 2,
@@ -715,7 +715,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: redeemable debt needs an IRR.", 1: "Statement 1 is also correct: interest about to be paid is taken out of the price.", 3: "Both statements are correct." },
       why: "Both rules hold: use ex-interest prices, and for redeemable debt find the IRR of price, after-tax interest and redemption value.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2c-13", o: "e2c", type: "mc", marks: 2, diff: 3,
@@ -729,7 +729,7 @@
       answer: 2,
       wrong: { 0: "The tables give factors for rates from 1% to 20%.", 1: "Tax relief on interest does not depend on the discount rate.", 3: "The redemption value is in the NPV at both rates." },
       why: "Interpolation assumes the NPV changes in a straight line between the two rates; the true curve bends, so the closer the rates are to the IRR, the closer the estimate.",
-      rev: []
+      rev: ['fact']
     },
     {
       id: "e2c-14", o: "e2c", type: "num", marks: 2, diff: 1,
@@ -740,7 +740,7 @@
         "After-tax cost = 5.5% x (1 - 0.20) = 4.4%."
       ],
       why: "A bank loan's cost is its current interest rate times (1 - T); it has no market price to use.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2c-15", o: "e2c", type: "mc", marks: 2, diff: 2,
@@ -754,7 +754,7 @@
       answer: 1,
       wrong: { 0: "Interest gets tax relief, so the loan notes cost less than 5%.", 2: "Preference dividends get no tax relief.", 3: "This reverses the tax treatment." },
       why: "kd = 5 x 0.75 ÷ 100 = 3.75%; kp = 5 ÷ 100 = 5%, as preference dividends are paid from after-tax profit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // e2d: the WACC
@@ -769,7 +769,7 @@
         "WACC = (35 x 12% + 14.4 x 5.2%) ÷ 49.4 = (4.2 + 0.7488) ÷ 49.4 = 10.02%."
       ],
       why: "WACC weights each source's cost by its market value; the cost of debt is after tax.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2d-02", o: "e2d", type: "mc", marks: 2, diff: 1,
@@ -778,7 +778,7 @@
       answer: 1,
       wrong: { 0: "This is the nominal value, a book-value weight.", 2: "This deducts the premium instead of adding it.", 3: "This misplaces the decimal point." },
       why: "Market value = nominal value x price per $100 ÷ 100 = $20m x 1.05 = $21m.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2d-03", o: "e2d", type: "mc", marks: 2, diff: 2,
@@ -792,7 +792,7 @@
       answer: 0,
       wrong: { 1: "Market values change constantly; stability is a feature of book values.", 2: "Book values are the ones in the statement of financial position.", 3: "Market values may give a higher or lower WACC." },
       why: "The WACC should reflect the opportunity cost of the finance investors provide today, which market values measure; book values are historical.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2d-04", o: "e2d", type: "num", marks: 2, diff: 2,
@@ -805,7 +805,7 @@
         "WACC = (40 x 14% + 20 x 6%) ÷ 60 = (5.6 + 1.2) ÷ 60 = 11.33%."
       ],
       why: "At book values, equity includes all reserves, and debt is taken at its nominal value.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2d-05", o: "e2d", type: "mc", marks: 2, diff: 2,
@@ -819,7 +819,7 @@
       answer: 1,
       wrong: { 0: "That is the WACC, an average.", 2: "This difference has no special meaning in finance.", 3: "The cheapest source is not the marginal cost." },
       why: "The marginal cost is the cost of additional finance; it may differ from the average if new money costs more or comes in a different mix.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2d-06", o: "e2d", type: "mr", marks: 2, diff: 2,
@@ -834,7 +834,7 @@
       answer: [0, 2],
       wrong: { 1: "Nominal value is a book value.", 3: "Share capital plus reserves is book equity.", 4: "Nominal value of shares is a book figure, and far below market value." },
       why: "Market values use the ex-div share price and the ex-interest price of debt.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2d-07", o: "e2d", type: "num", marks: 2, diff: 2,
@@ -847,7 +847,7 @@
         "WACC = (7.80 + 0.80 + 1.38) ÷ 100 = 9.98%."
       ],
       why: "Each source, including preference shares, is weighted by its market value; only debt's cost is after tax.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2d-08", o: "e2d", type: "mc", marks: 2, diff: 3,
@@ -857,7 +857,7 @@
       answer: 2,
       wrong: { 0: "This uses the cost of debt before tax.", 1: "This weights debt at its nominal value of $25m.", 3: "This is a simple average of the two costs after tax, without weights." },
       why: "Equity $48m; debt $25m x 0.92 = $23m. kd after tax = 8% x 0.75 = 6%. WACC = (48 x 11% + 23 x 6%) ÷ 71 = (5.28 + 1.38) ÷ 71 = 9.38%.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2d-09", o: "e2d", type: "match", marks: 2, diff: 2,
@@ -871,7 +871,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 0],
       why: "Market weights move with prices. The WACC uses kd after tax. Book equity is usually well below market value. An average rises when an item above it is added, if the other costs stay the same.",
-      rev: []
+      rev: ['fact']
     },
     {
       id: "e2d-10", o: "e2d", type: "mc", marks: 2, diff: 2,
@@ -880,7 +880,7 @@
       answer: 1,
       wrong: { 0: "This uses the cum-div price.", 2: "This adds the dividend instead of taking it off.", 3: "This is the total dividend about to be paid." },
       why: "Ex-div price = $2.45 - $0.15 = $2.30; market value = 30m x $2.30 = $69.0m.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2d-11", o: "e2d", type: "mc", marks: 2, diff: 3,
@@ -889,7 +889,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: with the same mix and costs, new finance costs the average.", 1: "Statement 1 is also correct: it defines the WACC.", 3: "Both statements are correct." },
       why: "The WACC averages existing costs; new finance in the same mix at the same costs leaves the average, and so the marginal cost, unchanged.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2d-12", o: "e2d", type: "num", marks: 2, diff: 3,
@@ -901,7 +901,7 @@
         "ke = 8.5% ÷ 0.70 = 12.14%."
       ],
       why: "Rearrange the WACC formula: the debt's weighted cost comes off the WACC, and the rest is divided by equity's weight.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2d-13", o: "e2d", type: "mc", marks: 2, diff: 2,
@@ -915,7 +915,7 @@
       answer: 0,
       wrong: { 1: "The marginal cost equals the WACC only if new finance costs the same as existing finance.", 2: "Higher gearing raises financial risk, so the cost of equity is more likely to rise.", 3: "The new debt costs more and adds risk, so the WACC is likely to change." },
       why: "When new finance costs more than existing finance, the marginal cost of capital is above the average; using 9% would understate the cost of the expansion.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2d-14", o: "e2d", type: "mc", marks: 2, diff: 2,
@@ -929,7 +929,7 @@
       answer: 3,
       wrong: { 0: "This is the main reason to use market values.", 1: "The WACC should reflect current opportunity costs: a reason for market values.", 2: "Book values understate equity's weight: a reason for market values." },
       why: "Availability and stability are reasons some firms use book values; they are not reasons to prefer market values.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2d-15", o: "e2d", type: "mc", marks: 2, diff: 1,
@@ -943,7 +943,7 @@
       answer: 1,
       wrong: { 0: "Leaving the loan out would ignore finance the company uses.", 2: "Interest is the cost, not the value of the finance.", 3: "Share value is the weight for equity, not the loan." },
       why: "A bank loan is not traded, so its book value, the amount owed, is taken as its market value.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -961,7 +961,7 @@
             "ke = 3% + 1.1 x 6% = 3% + 6.6% = 9.6%."
           ],
           why: "CAPM: ke = Rf + beta x (E(rm) - Rf).",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e2-01-2", type: "mc", marks: 2, diff: 2,
@@ -970,7 +970,7 @@
           answer: 3,
           wrong: { 0: "This uses D0 instead of D0 x (1 + g).", 1: "This counts five years of growth instead of four.", 2: "This is the dividend yield alone, without g." },
           why: "g = (21 ÷ 16)^(1/4) - 1 = 7.0%. ke = $0.21 x 1.070 ÷ $3.40 + 0.070 = 0.066 + 0.070 = 13.6%.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e2-01-3", type: "num", marks: 2, diff: 3,
@@ -983,7 +983,7 @@
             "IRR = 4% + 0.895 ÷ (0.895 + 3.366) x 1% = 4.21%."
           ],
           why: "The after-tax cost of redeemable debt is the IRR of the price, after-tax interest and the redemption value.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e2-01-4", type: "mc", marks: 2, diff: 2,
@@ -992,7 +992,7 @@
           answer: 1,
           wrong: { 0: "This uses the bank loan's rate of 6% before tax.", 2: "This leaves out the bank loan.", 3: "This is a simple average of the three costs." },
           why: "Equity 30m x $3.40 = $102m; loan notes $40m x 0.98 = $39.2m; bank $10m at 6% x 0.75 = 4.5% after tax. WACC = (102 x 11% + 39.2 x 5% + 10 x 4.5%) ÷ 151.2 = (11.22 + 1.96 + 0.45) ÷ 151.2 = 9.01%.",
-          rev: []
+          rev: ['fact']
         },
         {
           id: "mtq-e2-01-5", type: "match", marks: 2, diff: 2,
@@ -1006,10 +1006,10 @@
           cols: ["True", "False"],
           answer: [0, 0, 0, 1],
           why: "The CAPM prices systematic risk through beta, and a beta above 1 means more systematic risk than the market; the growth model assumes the past rate continues. ke = Rf + 1.1 x (9% - Rf) = 9.9% - 0.1 x Rf, so a higher Rf lowers ke slightly.",
-          rev: []
+          rev: ['fact']
         }
       ],
-      rev: []
+      rev: ['fact']
     }
   ],
   cr: [
@@ -1037,7 +1037,7 @@
             "WACC = (110 x 11.50% + 49 x 5.66%) ÷ 159 = (12.65 + 2.77) ÷ 159 = 9.70%."
           ],
           why: "The WACC weights the CAPM cost of equity and the after-tax IRR of the loan notes by their market values.",
-          rev: []
+          rev: ['fact']
         },
         {
           id: "cr-e2-01-2", type: "write", marks: 4, diff: 2,
@@ -1051,7 +1051,7 @@
             { p: "A reasoned recommendation: the CAPM figure is likely more reliable here, because the growth estimate is based on past growth that is not expected to repeat; the board might test the WACC with both figures.", m: 1 }
           ],
           model: "The two figures differ because they rest on different data. The dividend growth model gives a cost of equity of 12.9%, but its result depends heavily on the growth rate. The 6% used is the average over a decade in which Pelmoray grew quickly by winning large supermarket contracts. The packaging market is now mature and several of those contracts are up for renewal, so growth of 6% a year for ever is unlikely; a lower g would give a lower cost of equity. The CAPM, by contrast, prices the systematic risk shareholders actually bear, measured by beta, and needs no forecast of dividends. It has weaknesses of its own: the beta of 1.25 comes from five years of past returns and may not hold in future, and the risk-free rate and market return are estimates. On balance, the CAPM figure of 11.5% is the more reliable for Pelmoray, because the growth model's key input reflects a period of growth that is not expected to continue. The board could show the WACC on both figures to see how much the choice matters.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-e2-01-3", type: "write", marks: 6, diff: 2,
@@ -1067,10 +1067,10 @@
             { p: "Sensitivity analysis on the discount rate would show how far the decision depends on the rate chosen.", m: 1 }
           ],
           model: "Pelmoray's WACC of about 9.7% can be used to appraise a project only if three conditions hold. First, the project must have the same business risk as the company's existing operations. Cold storage is a different business from packaging: its profits depend on energy prices and the volume of food passing through the warehouses, and listed cold-storage companies have higher asset betas. The project is therefore riskier than Pelmoray's existing business, and investors would require a higher return than the WACC reflects. Secondly, the project's financing must leave the capital structure, and so the financial risk, unchanged. Financing the whole $30m with new loan notes would raise gearing well above its present level. Shareholders would bear more financial risk and require a higher return, and the new debt may cost more than the existing loan notes, so the WACC itself would change. Thirdly, the project should be small enough that the average cost of capital is a fair guide to the marginal cost of its finance. At about a fifth of Pelmoray's market value, this project is large. Using the current WACC could therefore lead Pelmoray to accept a project whose return does not cover its true risk, reducing shareholder wealth. A better approach is a project-specific rate: take the asset beta of a listed cold-storage company, regear it to reflect Pelmoray's gearing after the project, and use the CAPM to find a cost of equity, and then a WACC, that matches the project's risk and financing. Sensitivity analysis on the discount rate would show how much the decision depends on it.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['fact']
     }
   ]
 };
