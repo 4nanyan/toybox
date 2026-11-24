@@ -1452,7 +1452,7 @@
             "ke = 0.24 x 1.05 ÷ 4.80 + 0.05 = 0.0525 + 0.05 = 10.25%.",
             "Residual dividend = $18.0m - $13.5m = $4.5m; per share = $4.5m ÷ 30m = 15.0 cents."
           ],
-          why: "The share count comes from the nominal value. Four dividends' worth of growth spans four years. Gordon's g uses the share of earnings retained. The growth model uses the ex-div price and next year's dividend. A residual policy pays out only what the projects leave.",
+          why: "The share count comes from the nominal value. Growth from the dividend paid four years ago to today spans four years. Gordon's g uses the share of earnings retained. The growth model uses the ex-div price and next year's dividend. A residual policy pays out only what the projects leave.",
           rev: []
         },
         {

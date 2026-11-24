@@ -1081,7 +1081,7 @@
             { p: "Maturity gap: banks lend readily on overdraft but less readily for the medium term; Ferrisby has been funding growth with an overdraft.", m: 1 },
             { p: "Funding long-term growth with an overdraft repayable on demand, at an effective 7.40% (own figure), is a mismatch: the bank could withdraw it at any time.", m: 1 },
             { p: "Too little security: with leased premises and machinery Ferrisby owns few assets, so the bank wants a charge on the new machinery and personal guarantees.", m: 1 },
-            { p: "Information asymmetry: a private company with six years' trading, unaudited or limited information and two key people looks risky to lenders.", m: 1 },
+            { p: "Information asymmetry: a private company with six years' trading, little published information and two key people looks risky to lenders.", m: 1 },
             { p: "Cost: the cost of assessing and monitoring a loan is much the same whatever its size, so small firms pay higher rates and fees relative to the sum borrowed.", m: 1 },
             { p: "Covenants restrict the dividends the sisters rely on as income, a conflict between the owners' needs and the lender's protection.", m: 1 },
             { p: "The seven-year loan does match the machinery's life of about seven years, which eases the maturity problem if Ferrisby accepts the terms.", m: 1 }
