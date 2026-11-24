@@ -23,7 +23,7 @@ window.ACCA_TX = {
     syllabus: '2026-06/2027-06',
     verified: true,
     // the parts that have a content file (acca/tx/data/<part>.js); the pages load exactly these
-    content: [],
+    content: ['a1', 'a2', 'a3', 'a4', 'a5', 'a6', 'b1', 'b2', 'b3', 'b4', 'b5', 'b6', 'b7', 'c1', 'c2', 'c3', 'c4', 'c5', 'c6', 'd1', 'd2', 'd3', 'd4', 'e1', 'e2', 'e3', 'e4', 'e5', 'e6', 'f1', 'f2', 'f3'],
     // The exam (ACCA's study guide, section 7 "Approach to examining the syllabus", and section 9): a three-hour
     // computer-based exam for 100 marks, all questions compulsory, with computational and discursive parts, some on a
     // scenario; tax rates, allowances and information on certain reliefs are given in the exam (rates.json); Section A

@@ -591,7 +591,7 @@
           ['e1','E1',2,'Accounting periods and residence'],['e2','E2',6,'Taxable total profits'],['e3','E3',4,'Company chargeable gains'],['e4','E4',1,'The corporation tax computation'],['e5','E5',2,'Groups of companies'],['e6','E6',1,'Corporation tax planning'],
           ['f1','F1',3,'Registering for VAT'],['f2','F2',7,'Working out VAT'],['f3','F3',1,'VAT special schemes']
         ];
-  const ACCA_TX_LIVE = [];
+  const ACCA_TX_LIVE = ['a1', 'a2', 'a3', 'a4', 'a5', 'a6', 'b1', 'b2', 'b3', 'b4', 'b5', 'b6', 'b7', 'c1', 'c2', 'c3', 'c4', 'c5', 'c6', 'd1', 'd2', 'd3', 'd4', 'e1', 'e2', 'e3', 'e4', 'e5', 'e6', 'f1', 'f2', 'f3'];
   const ACCA_FM_LIVE = ['a1', 'a2', 'a3', 'a4', 'b1', 'b2', 'b3', 'c1', 'c2', 'c3', 'd1', 'd2', 'd3', 'd4', 'e1', 'e2', 'e3', 'e4', 'e5', 'f1', 'f2', 'f3', 'f4', 'g1', 'g2', 'g3', 'g4'];
   const ACCA_PM_LIVE = ['a1', 'a2', 'a3', 'b1', 'b2', 'b3', 'b4', 'b5', 'c1', 'c2', 'c3', 'c4', 'c5', 'c6', 'd1', 'd2', 'd3', 'd4', 'd5', 'd6', 'd7', 'e1', 'e2', 'e3'];
   const ACCA_AA_LIVE = ['a1', 'a2', 'a3', 'a4', 'b1', 'b2', 'b3', 'b4', 'b5', 'b6', 'c1', 'c2', 'c3', 'c4', 'c5', 'c6', 'd1', 'd2', 'd3', 'd4', 'd5', 'd6', 'd7', 'e1', 'e2', 'e3', 'e4', 'e5'];
