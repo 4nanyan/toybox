@@ -377,7 +377,7 @@
     },
     {
       id: "a1b-08", o: "a1b", type: "match", marks: 2, diff: 1,
-      stem: "Are the following statements true or false?",
+      stem: "Are the following statements about the three disciplines true or false?",
       rows: [
         "Financial accounting is mainly concerned with past transactions.",
         "Management accounting reports must follow IFRS.",
