@@ -177,7 +177,7 @@
       answer: 2,
       wrong: { 0: "Price stability is a central target, often given to the central bank as an inflation target.", 1: "Economic growth is one of the main targets.", 3: "Full employment, or low unemployment, is one of the main targets." },
       why: "The usual targets are economic growth, low inflation, full employment and balance of payments equilibrium. Share prices may reflect how the economy is doing, but they are not a policy target.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b1a-02", o: "b1a", type: "mr", marks: 2, diff: 1,
@@ -192,7 +192,7 @@
       answer: [1, 3],
       wrong: { 0: "The policy rate is set by the central bank as part of monetary policy.", 2: "Bond purchases by the central bank are open market operations or quantitative easing: monetary policy.", 4: "A currency band is exchange rate policy." },
       why: "Fiscal policy is the government's decisions on spending, taxation and borrowing. Public spending and sales tax rates are both fiscal tools.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b1a-03", o: "b1a", type: "match", marks: 2, diff: 2,
@@ -206,7 +206,7 @@
       cols: ["Fiscal policy", "Monetary policy"],
       answer: [0, 1, 0, 1],
       why: "Taxes and tax allowances are fiscal tools, set by the government. Buying bonds (open market operations or quantitative easing) and setting the policy rate are monetary tools, used by the central bank.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b1a-04", o: "b1a", type: "num", marks: 2, diff: 2,
@@ -218,7 +218,7 @@
         "Real rate r = 3.902%, which is 3.90% to two decimal places."
       ],
       why: "The Fisher formula on the formulae sheet links nominal and real rates. Subtracting inflation (6.5% - 2.5% = 4.00%) is only an approximation and overstates the real rate.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b1a-05", o: "b1a", type: "mc", marks: 2, diff: 1,
@@ -232,7 +232,7 @@
       answer: 1,
       wrong: { 0: "Higher income tax leaves households less to spend, so demand and jobs fall further.", 2: "Lower public spending reduces demand: a contractionary fiscal policy.", 3: "Selling bonds takes money out of the banking system and pushes interest rates up, which is contractionary." },
       why: "A cut in the policy rate makes borrowing cheaper and saving less attractive, so spending and investment rise, raising output and employment. With inflation below target, there is room to do so.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b1a-06", o: "b1a", type: "mc", marks: 2, diff: 1,
@@ -246,7 +246,7 @@
       answer: 2,
       wrong: { 0: "A trade surplus concerns exports and imports, not the government's own finances.", 1: "Interest rates are a monetary tool; they do not fund the deficit.", 3: "Cutting the money supply is a monetary measure; it does not pay for the deficit." },
       why: "A budget deficit is the amount by which spending exceeds revenue. The government covers it by borrowing, mostly by issuing government bonds and bills.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b1a-07", o: "b1a", type: "mc", marks: 2, diff: 2,
@@ -255,7 +255,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: dearer borrowing and better returns on saving reduce consumer spending.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: higher interest rates attract foreign funds, raising demand for the currency." },
       why: "Higher rates attract funds from abroad, so demand for the currency rises and it strengthens. They also make credit dearer and saving more rewarding, so spending falls; that is why rate rises curb inflation.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b1a-08", o: "b1a", type: "num", marks: 2, diff: 1,
@@ -267,7 +267,7 @@
         "To two decimal places: 4.02%."
       ],
       why: "The inflation rate is the percentage change in the price index over the year, measured against the starting value.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b1a-09", o: "b1a", type: "mc", marks: 2, diff: 2,
@@ -281,7 +281,7 @@
       answer: 3,
       wrong: { 0: "A rate cut would add to demand and push inflation higher.", 1: "More public spending adds to demand: an expansionary fiscal policy.", 2: "A weaker currency makes imports dearer, which adds to inflation." },
       why: "Demand-pull inflation is tackled by reducing demand. A higher policy rate makes borrowing dearer, cuts spending and tends to strengthen the currency, making imports cheaper.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b1a-10", o: "b1a", type: "mc", marks: 2, diff: 2,
@@ -295,7 +295,7 @@
       answer: 0,
       wrong: { 1: "A stronger currency makes exports dearer abroad and imports cheaper, so the deficit widens.", 2: "Holding the rate where it is does nothing to change the balance between exports and imports.", 3: "A fall in the price of foreign currencies is the same as a rise in Draymoor's currency, which widens the deficit." },
       why: "A depreciation makes Draymoor's exports cheaper for foreign buyers and imports dearer at home, so export volumes rise and import volumes fall.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b1a-11", o: "b1a", type: "match", marks: 2, diff: 2,
@@ -309,7 +309,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "Supply-side policies (training, incentives to work and invest, deregulation) raise what the economy can produce. Interest rates are demand-side monetary policy. Supply-side measures work slowly, over years.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b1a-12", o: "b1a", type: "mc", marks: 2, diff: 2,
@@ -323,7 +323,7 @@
       answer: 1,
       wrong: { 0: "Lower unemployment raises tax revenue, as more people earn and spend.", 2: "There is no such automatic link; the currency depends on many factors.", 3: "Hiring more staff raises costs; it gives no reason to cut prices." },
       why: "As unemployment falls, firms compete for scarce workers and wages rise. Higher wages raise costs and spending, which pushes prices up: the targets of full employment and low inflation clash.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b1a-13", o: "b1a", type: "num", marks: 2, diff: 2,
@@ -335,7 +335,7 @@
         "Nominal rate i = 7.12%."
       ],
       why: "The nominal rate must compensate for inflation as well as give the real return. Multiplying (1 + r) by (1 + h) gives 7.12%; adding them gives only 7%.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b1a-14", o: "b1a", type: "mc", marks: 2, diff: 2,
@@ -349,7 +349,7 @@
       answer: 1,
       wrong: { 0: "Selling its own currency adds to the supply of it and pushes it down further: the action to stop it rising above the band.", 2: "A rate cut makes deposits in the currency less attractive, so it would weaken further.", 3: "Buying bonds adds money to the banking system and tends to lower interest rates, which weakens the currency." },
       why: "Under a managed rate the central bank buys its own currency with its reserves when it nears the floor of the band. The extra demand holds the price up; raising interest rates would help in the same direction.",
-      rev: []
+      rev: ["fact"]
     },
     {
       id: "b1a-15", o: "b1a", type: "mc", marks: 2, diff: 1,
@@ -363,7 +363,7 @@
       answer: 2,
       wrong: { 0: "A central bank target describes a fixed or managed rate, not a floating one.", 1: "The budget is fiscal policy; it may influence the rate but does not set it.", 3: "An agreed rate between countries is a fixed exchange rate system." },
       why: "A floating rate moves freely with supply and demand. A fixed rate is held at a target, and a managed rate is kept within a band by the central bank buying and selling currency.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // b1b: how government economic policy affects a business
     {
@@ -376,7 +376,7 @@
         "Extra interest = $4,000,000 x 0.75% = $30,000 a year."
       ],
       why: "Floating-rate debt reprices when base rate changes, so a rise in the policy rate feeds straight into the company's interest cost.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b1b-02", o: "b1b", type: "num", marks: 2, diff: 2,
@@ -388,7 +388,7 @@
         "Fall = $400,000 - $375,000 = $25,000."
       ],
       why: "When $1 buys more dinars, the dollar has strengthened, so each dinar earned converts into fewer dollars. Divide the foreign currency by the number of dinars per $1.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b1b-03", o: "b1b", type: "mc", marks: 2, diff: 1,
@@ -402,7 +402,7 @@
       answer: 0,
       wrong: { 1: "A stronger home currency buys more foreign currency, so imports become cheaper, not dearer.", 2: "Harrowind sells at home; it may in fact face more competition from cheaper imports.", 3: "It imports, so the price of its materials in home currency changes with the exchange rate." },
       why: "A stronger home currency buys more units of foreign currency, so the home-currency cost of imported materials falls, raising Harrowind's margins.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b1b-04", o: "b1b", type: "mr", marks: 2, diff: 2,
@@ -417,7 +417,7 @@
       answer: [0, 2],
       wrong: { 1: "Higher rates usually strengthen the currency, which hurts exporters.", 3: "Investors require higher returns when rates rise, not lower.", 4: "Overdraft interest is usually linked to base rate, so it rises." },
       why: "Dearer credit reduces spending, especially on goods bought on credit. Higher rates also raise the returns investors want, so the discount rate rises and NPVs fall.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b1b-05", o: "b1b", type: "mc", marks: 2, diff: 2,
@@ -431,7 +431,7 @@
       answer: 2,
       wrong: { 0: "The tax rate does not change pre-tax cash flows; it changes the tax paid on them.", 1: "A lower tax rate makes the tax saving on interest smaller, not larger.", 3: "Each $1 of allowance saves tax at the rate, so allowances are worth less at 20%." },
       why: "Projects are appraised on after-tax cash flows. A lower tax rate leaves more of each project's profit with the company, so NPVs rise and more projects may be accepted.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b1b-06", o: "b1b", type: "num", marks: 2, diff: 1,
@@ -443,7 +443,7 @@
         "Fall = $1,920,000 - $1,800,000 = $120,000 (5% of $2,400,000)."
       ],
       why: "Fiscal policy changes the share of profit the company keeps: each percentage point of tax on $2,400,000 of profit costs $24,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b1b-07", o: "b1b", type: "match", marks: 2, diff: 2,
@@ -457,7 +457,7 @@
       cols: ["Raise sales", "Reduce sales"],
       answer: [1, 0, 0, 1],
       why: "Higher income tax cuts disposable income. Lower rates make car loans cheaper. A lower sales tax cuts the price paid. Tighter reserve rules reduce the credit available to buyers.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b1b-08", o: "b1b", type: "mc", marks: 2, diff: 2,
@@ -466,7 +466,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: fixed repayments are worth less in real terms when prices rise faster than expected.", 1: "Statement 1 is also correct: uncertainty about inflation makes forecasts less reliable.", 3: "Both statements are correct." },
       why: "Uncertain inflation makes forecasts of costs, prices and interest rates less reliable. Fixed interest and repayments lose real value when inflation is higher than expected, which benefits the borrower.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b1b-09", o: "b1b", type: "mc", marks: 2, diff: 2,
@@ -480,7 +480,7 @@
       answer: 1,
       wrong: { 0: "A floating rate would rise with each increase in base rate.", 2: "An overdraft is short-term, repayable on demand and floating-rate: unsuitable for a ten-year project.", 3: "Waiting means borrowing at the higher rates she expects." },
       why: "If rates are expected to rise, fixing the rate now locks in today's cost for the life of the project and makes interest payments certain.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b1b-10", o: "b1b", type: "mc", marks: 2, diff: 1,
@@ -489,7 +489,7 @@
       answer: 3,
       wrong: { 0: "An expansionary policy raises demand: lower taxes or more spending.", 1: "Taxes and spending are fiscal tools, not monetary ones.", 2: "Supply-side policies aim to raise productive capacity, not to cut demand." },
       why: "Higher taxes and lower public spending take demand out of the economy: a contractionary (tight) fiscal policy. Companies selling to households and the public sector see sales fall.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b1b-11", o: "b1b", type: "mc", marks: 2, diff: 2,
@@ -503,7 +503,7 @@
       answer: 3,
       wrong: { 0: "A weaker home currency makes exports cheaper in foreign currency: a likely effect.", 1: "Each unit of foreign currency costs more home currency, so imports are dearer: a likely effect.", 2: "Repaying foreign currency needs more home currency: a likely effect." },
       why: "When the home currency weakens, each unit of foreign currency is worth more at home, so foreign profits convert into more home currency, not less.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b1b-12", o: "b1b", type: "num", marks: 2, diff: 2,
@@ -515,7 +515,7 @@
         "To two decimal places: $45.45."
       ],
       why: "The dollar has weakened: $1 now buys fewer pesos. Norbridge can raise its dollar price to $45.45 without raising the peso price, so the weaker dollar improves its margin.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b1b-13", o: "b1b", type: "mc", marks: 2, diff: 2,
@@ -529,7 +529,7 @@
       answer: 0,
       wrong: { 1: "Extra uncertainty would make Otterlune more cautious, not justify a lower discount rate.", 2: "Otterlune does not know whether the review will make allowances more or less generous.", 3: "Ignoring a possible change in tax cash flows would leave the appraisal incomplete." },
       why: "Policy uncertainty makes the after-tax cash flows of a project less certain. Companies often postpone investment, or test it with sensitivity analysis, until the policy is settled.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b1b-14", o: "b1b", type: "match", marks: 2, diff: 2,
@@ -543,7 +543,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 1, 0],
       why: "Lower rates reduce investors' required returns. Public spending raises incomes, which spread through the economy. A strong currency makes exports dearer abroad. Buyers of elastic goods respond most to a price rise.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b1b-15", o: "b1b", type: "mc", marks: 2, diff: 3,
@@ -557,7 +557,7 @@
       answer: 3,
       wrong: { 0: "Any rush would be brief; both measures raise the cost of buying a home.", 1: "Both measures are contractionary, so they add together rather than cancel.", 2: "A stronger currency does not make homes cheaper for buyers who need mortgages." },
       why: "The property tax raises the price of buying and higher interest rates raise mortgage costs. Both are contractionary for Selbury's market, so demand for new homes is likely to fall.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // b1c: competition policy, government help, green policies and governance rules
     {
@@ -572,7 +572,7 @@
       answer: 1,
       wrong: { 0: "A merger creating a large market share is exactly what merger control reviews, whatever shareholders decide.", 2: "Competition authorities assess whether the merger weakens competition; they do not set the merged firm's prices.", 3: "Fines punish breaches such as cartels; a proposed merger is reviewed, not fined." },
       why: "Merger control lets the authority examine a deal that may weaken competition. It may clear it, block it, or clear it on conditions such as selling part of the business.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b1c-02", o: "b1c", type: "mr", marks: 2, diff: 1,
@@ -587,7 +587,7 @@
       answer: [0, 3],
       wrong: { 1: "A fine for price fixing is competition policy, a penalty rather than help.", 2: "A carbon tax is a green policy that raises costs.", 4: "An audit committee rule is corporate governance regulation." },
       why: "Grants and loan guarantees are both ways the state supports business: the grant cuts the cost of investment, and the guarantee lets small firms borrow more easily or more cheaply.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b1c-03", o: "b1c", type: "num", marks: 2, diff: 2,
@@ -599,7 +599,7 @@
         "NPV = -$140,000 + $165,200 = $25,200."
       ],
       why: "Government help is a cash flow of the project and is discounted like any other. Here the grant turns the NPV positive, so it changes the decision.",
-      rev: []
+      rev: ["fact"]
     },
     {
       id: "b1c-04", o: "b1c", type: "num", marks: 2, diff: 1,
@@ -610,7 +610,7 @@
         "Tax saved = 4,800 x $35 = $168,000 a year."
       ],
       why: "A carbon tax puts a price on each tonne emitted, so cutting emissions saves cash that belongs in the appraisal of the filter.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b1c-05", o: "b1c", type: "mc", marks: 2, diff: 2,
@@ -624,7 +624,7 @@
       answer: 2,
       wrong: { 0: "The scheme rewards cuts through the value of spare permits, not through grants.", 1: "Emissions trading is separate from corporation tax.", 3: "Permits are traded between firms in the market; the state does not buy them back." },
       why: "The total of permits is capped. A firm that emits less than its permits allow can sell the spare ones, so cutting emissions earns cash and polluting has a cost.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b1c-06", o: "b1c", type: "match", marks: 2, diff: 2,
@@ -638,7 +638,7 @@
       cols: ["Anti-competitive agreements", "Abuse of a dominant position", "Merger control"],
       answer: [0, 1, 2, 1],
       why: "Sharing out markets is an agreement between rivals. Refusing to supply and pricing below cost to exclude rivals are abuses by a dominant firm. A combination of two businesses is reviewed under merger control.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b1c-07", o: "b1c", type: "mc", marks: 2, diff: 1,
@@ -652,7 +652,7 @@
       answer: 2,
       wrong: { 0: "Codes give pay decisions to a remuneration committee of independent non-executive directors.", 1: "Codes require independent non-executive directors on the board.", 3: "Auditors are appointed by shareholders, usually on the audit committee's recommendation." },
       why: "Splitting the roles of chair and chief executive stops one person dominating the board, a core principle of governance codes aimed at reducing agency problems.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b1c-08", o: "b1c", type: "mc", marks: 2, diff: 2,
@@ -661,7 +661,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: grants usually require jobs, a location or spending to be kept for a period.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: price fixing is an anti-competitive agreement, which competition law punishes with fines." },
       why: "Price fixing between rivals is an anti-competitive agreement, and authorities can fine the companies involved. Grants usually carry conditions, and breaking them can mean repaying the money.",
-      rev: []
+      rev: ["fact"]
     },
     {
       id: "b1c-09", o: "b1c", type: "mc", marks: 2, diff: 1,
@@ -675,7 +675,7 @@
       answer: 3,
       wrong: { 0: "A carbon tax puts a price on emissions: a green policy.", 1: "Tradeable permits cap emissions: a green policy.", 2: "Subsidies make clean energy cheaper: a green policy." },
       why: "Cutting fuel tax makes burning fossil fuels cheaper, so it would raise emissions. The other three raise the cost of polluting or lower the cost of clean alternatives.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b1c-10", o: "b1c", type: "mc", marks: 2, diff: 2,
@@ -689,7 +689,7 @@
       answer: 3,
       wrong: { 0: "Lower tax payments are real cash savings, so they belong in the appraisal.", 1: "The relief saves tax during the six years; it is not delayed until afterwards.", 2: "A tax saving changes the cash flows, not the return investors require." },
       why: "Government help is a relevant cash flow. Because it depends on keeping 200 jobs, the appraisal should also test what happens if the condition is missed and the relief is lost or repaid.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b1c-11", o: "b1c", type: "match", marks: 2, diff: 2,
@@ -703,7 +703,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "New limits can make old plant unusable before the end of its life. A carbon tax raises the cost of polluting. Customers and investors increasingly reward sustainability, and carbon costs pass along supply chains to all sectors.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b1c-12", o: "b1c", type: "mc", marks: 2, diff: 1,
@@ -717,7 +717,7 @@
       answer: 1,
       wrong: { 0: "Competition policy deals with cartels, dominance and mergers.", 2: "Fiscal policy is government spending, taxation and borrowing.", 3: "Green policies deal with emissions and the environment." },
       why: "Corporate governance rules set how listed companies are directed and controlled, for example with board committees, so that managers act in shareholders' interests.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b1c-13", o: "b1c", type: "mc", marks: 2, diff: 2,
@@ -731,7 +731,7 @@
       answer: 0,
       wrong: { 1: "The price is agreed between the companies and their shareholders, not set by the authority.", 2: "Many takeovers of competitors are cleared; only those that weaken competition are blocked.", 3: "Shareholders can approve takeovers; the authority's review is in addition." },
       why: "A merger that may weaken competition can be investigated, which takes time and may end with the deal blocked or cleared on conditions. Rhosyn's timetable, costs and expected gains must allow for this.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b1c-14", o: "b1c", type: "mr", marks: 2, diff: 2,
@@ -746,7 +746,7 @@
       answer: [0, 3],
       wrong: { 1: "Governance reduces agency problems but cannot remove them completely.", 2: "Governance rules do not guarantee higher profit; they add costs.", 4: "Codes give pay decisions to an independent remuneration committee, which reduces directors' freedom." },
       why: "Governance rules add costs and limit managers' freedom, but better monitoring reduces the agency risk investors bear, so they may accept a lower return.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b1c-15", o: "b1c", type: "num", marks: 2, diff: 1,
@@ -758,7 +758,7 @@
         "Saving = $70,000 - $20,000 = $50,000 a year."
       ],
       why: "A cheap loan is a form of government help: its value to the business is the interest saved against the market rate.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [
@@ -776,7 +776,7 @@
             "Extra interest = $10,000,000 x 1.0% = $100,000 a year."
           ],
           why: "The loan is at a floating rate, so the full rise in base rate passes through to Corvane's interest cost.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-b1-01-2", type: "mc", marks: 2, diff: 2,
@@ -790,7 +790,7 @@
           answer: 2,
           wrong: { 0: "A rate rise tends to strengthen the currency, not weaken it.", 1: "Higher rates raise the cost of government borrowing.", 3: "Interest rates are a monetary tool; raising tax revenue is fiscal policy." },
           why: "Inflation of 6% is well above the 2% target. Higher rates make borrowing dearer and saving more attractive, which cuts spending and eases price pressure.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-b1-01-3", type: "mc", marks: 2, diff: 2,
@@ -799,7 +799,7 @@
           answer: 1,
           wrong: { 0: "This converts at the old rate of DM2.00.", 2: "This multiplies by the exchange rate instead of dividing.", 3: "This raises the old dollar value by 10%, as if a stronger dollar raised receipts." },
           why: "DM8,000,000 ÷ 2.20 = $3,636,364. Each dollar now costs more marks, so the same mark sales convert into fewer dollars.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-b1-01-4", type: "num", marks: 2, diff: 1,
@@ -809,7 +809,7 @@
             "Carbon tax = 5,000 tonnes x $40 = $200,000 a year."
           ],
           why: "A carbon tax charges a set amount for each tonne emitted, so the cost is emissions times the rate.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-b1-01-5", type: "match", marks: 2, diff: 2,
@@ -823,10 +823,10 @@
           cols: ["True", "False"],
           answer: [0, 1, 0, 0],
           why: "A carbon tax is a tax, a fiscal tool, used for an environmental aim. Higher rates cut demand for goods often bought on credit. A fixed rate locks in today's cost. By the Fisher formula, 1.055 ÷ 1.06 = 0.9953, a real rate of about -0.47%.",
-          rev: []
+          rev: ["fact"]
         }
       ],
-      rev: []
+      rev: ["fact"]
     }
   ]
 };

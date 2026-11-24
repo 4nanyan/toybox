@@ -10,8 +10,9 @@
         { h: "The private sector", t: "Companies place surplus cash in **deposits**, **certificates of deposit** or **Treasury bills**. Large, highly rated companies borrow by issuing **commercial paper**; others use short-term bank loans." },
         { h: "The public sector", t: "Governments cover gaps between spending and tax receipts by issuing **Treasury bills**. Central banks deal in the money markets to steer short-term interest rates." },
         { h: "Financing trade", t: "Exporters can turn a promise to pay into cash: a **bill of exchange** accepted by a bank (a **banker's acceptance**) can be sold at a discount in the money market before it is due." },
-        { h: "Managing currency risk", t: "**Forward contracts** fix today the rate for buying or selling a currency on a future date. **Currency futures** and **options** do similar jobs in standard or flexible forms." },
-        { h: "Managing interest rate risk", t: "**Forward rate agreements** (FRAs) fix the rate on a future loan or deposit; **interest rate futures**, **options** and **swaps** also protect against rate changes." },
+        { h: "Managing currency risk", t: "**Forward contracts** fix today the rate for buying or selling a currency on a future date. **Currency futures** and **options** do similar jobs in standard or flexible forms. A company can also borrow or deposit a currency in the money market now to fix the value of a future payment or receipt (a **money market hedge**)." },
+        { h: "Managing interest rate risk", t: "**Forward rate agreements** (FRAs) fix the rate on a future loan or deposit; **interest rate futures**, **options** (such as a **cap** on a floating rate) and **swaps** also protect against rate changes. An FRA is named by the months from today to the start and the end of the period: a **3 v 9** FRA covers a six-month loan that starts in three months." },
+        { h: "Rates for part of a year", t: "Money market rates are quoted **per year** and charged as **simple interest** for the part of the year used. ACCA FM questions usually give the period in months, so 6% for three months is 6% x 3/12 = 1.5%. When a period is given in days, this course uses days ÷ 365, the practice of the sterling money market; some markets use 360 days, and a question always says which." },
         { h: "Choosing where to put cash", t: "Treasurers balance **liquidity** (can it be turned into cash quickly?), **safety** (default risk) and **return**, in that order for cash needed soon." }
       ],
       visual: {
@@ -119,7 +120,7 @@
         { h: "Interest-bearing", t: "**Money market deposits** and **certificates of deposit** (CDs) repay the principal **plus interest** at maturity. A CD is **negotiable**: the holder can sell it before maturity. A fixed-term deposit cannot be sold." },
         { h: "Discount instruments", t: "**Treasury bills**, **commercial paper** and **banker's acceptances** pay no interest. They are bought for **less than face value** and repay face value at maturity; the difference is the investor's return." },
         { h: "Commercial paper", t: "**Commercial paper** is short-term, **unsecured** debt of large companies, so only issuers with strong credit ratings can use it. It is usually cheaper than a bank loan." },
-        { h: "Working the numbers", t: "Simple annual yield = (face value - price) ÷ price x 365 ÷ days. Price = face value ÷ (1 + yield x days ÷ 365). CD maturity value = principal x (1 + rate x days ÷ 365)." },
+        { h: "Working the numbers", t: "Simple annual yield = (face value - price) ÷ price x 365 ÷ days. Price = face value ÷ (1 + yield x days ÷ 365). CD maturity value = principal x (1 + rate x days ÷ 365). The yield here is measured on the **price paid**, the amount invested; some markets quote a discount rate on face value instead, which gives a slightly different price, so a question always says which basis it uses." },
         { h: "Derivatives", t: "A **derivative** takes its value from something else, such as an interest or exchange rate. **Forwards** and FRAs are tailor-made; **futures** are standardised and exchange-traded with margin; **options** give a right, not an obligation; **swaps** exchange payment streams." },
         { h: "Using derivatives", t: "Derivatives are used to **hedge** (reduce risk on an existing exposure) or to speculate. A company uses them in the money markets mainly to fix future borrowing costs or exchange rates." }
       ],
@@ -178,7 +179,7 @@
       answer: 1,
       wrong: { 0: "Share prices can fall sharply in three months, putting the warehouse payment at risk.", 2: "A two-year loan would not be repaid in time to pay for the warehouse.", 3: "An eight-year bond would have to be sold in three months at whatever price the market gave." },
       why: "A three-month CD matches the period the cash is free, earns interest, carries little risk and can be sold if the cash is needed early.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b3a-02", o: "b3a", type: "mc", marks: 2, diff: 2,
@@ -192,7 +193,7 @@
       answer: 3,
       wrong: { 0: "Treasury bills are issued by governments, not companies.", 1: "New shares are permanent capital, not a two-month source.", 2: "A ten-year loan is long-term and would outlast the need by years." },
       why: "Large, highly rated companies borrow short-term by issuing commercial paper, which investors buy at a discount. It is usually cheaper than a bank loan.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b3a-03", o: "b3a", type: "mc", marks: 2, diff: 1,
@@ -206,7 +207,7 @@
       answer: 0,
       wrong: { 1: "Commercial paper is issued by companies.", 2: "Thirty-year bonds are long-term capital market borrowing.", 3: "Certificates of deposit are issued by banks." },
       why: "Treasury bills are the government's short-term borrowing instrument, sold at a discount in the money market, typically for three months.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b3a-04", o: "b3a", type: "mc", marks: 2, diff: 2,
@@ -220,7 +221,7 @@
       answer: 2,
       wrong: { 0: "Commercial paper is unsecured and not issued against a single bill.", 1: "No one would give Treasury bills at full face value for a bill not yet due.", 3: "Companies do not deposit bills with the central bank." },
       why: "An accepted bill is a banker's acceptance: a bank's promise to pay, so it can be sold in the money market at a discount, giving the exporter cash before the due date.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b3a-05", o: "b3a", type: "mr", marks: 2, diff: 2,
@@ -235,7 +236,7 @@
       answer: [0, 3],
       wrong: { 1: "Issuing paper today borrows now, not in six months, and does not fix a future rate.", 2: "A Treasury bill is a way to invest cash, not a hedge on future borrowing.", 4: "A CD is a deposit that earns interest; it does not fix a future borrowing rate." },
       why: "An FRA fixes the rate for a future period, and interest rate futures gain in value when rates rise, offsetting the higher interest cost.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b3a-06", o: "b3a", type: "mr", marks: 2, diff: 1,
@@ -250,19 +251,19 @@
       answer: [1, 4],
       wrong: { 0: "A CD earns interest on a deposit; it does not fix an exchange rate.", 2: "A Treasury bill is a short-term government security.", 3: "A repo is short-term secured borrowing, not a currency hedge." },
       why: "A forward contract fixes the rate for the future payment, and currency futures gain or lose to offset the movement in the exchange rate.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b3a-07", o: "b3a", type: "num", marks: 2, diff: 1,
-      stem: "Penhallow Co places $2,400,000 on a 91-day money market deposit at 4.2% a year, simple interest on a 365-day year. How much interest will it earn? Give your answer to the nearest $.",
-      answer: { value: 25131, dp: 0, unit: "$" },
+      stem: "Penhallow Co places $3,600,000 on a 61-day money market deposit at 3.9% a year, simple interest on a 365-day year. How much interest will it earn? Give your answer to the nearest $.",
+      answer: { value: 23464, dp: 0, unit: "$" },
       steps: [
         "Interest = principal x rate x days ÷ 365.",
-        "= $2,400,000 x 0.042 x 91 ÷ 365 = $25,130.96.",
-        "To the nearest $: $25,131."
+        "= $3,600,000 x 0.039 x 61 ÷ 365 = $23,464.11.",
+        "To the nearest $: $23,464."
       ],
-      why: "Money market deposits pay simple interest for the days the money is held. The annual rate is scaled by 91 ÷ 365 of a year.",
-      rev: []
+      why: "Money market deposits pay simple interest for the days the money is held. The annual rate is scaled by 61 ÷ 365 of a year.",
+      rev: ["fact"]
     },
     {
       id: "b3a-08", o: "b3a", type: "match", marks: 2, diff: 2,
@@ -276,7 +277,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "The interbank market is part of the money market. Seasonal needs are short-term, met with short-term funds. Governments issue Treasury bills. Commercial paper is unsecured, so only strong issuers use it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b3a-09", o: "b3a", type: "mc", marks: 2, diff: 2,
@@ -285,7 +286,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: commercial paper can default and prices of bills move with rates.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: short maturities and active trading make them liquid." },
       why: "Short maturities and active secondary markets make money market instruments liquid. They are low risk, not risk-free: issuers can default and prices move a little with interest rates.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b3a-10", o: "b3a", type: "mc", marks: 2, diff: 1,
@@ -294,7 +295,7 @@
       answer: 1,
       wrong: { 0: "Equity is ownership capital, raised in the stock market.", 2: "Solvency is having more assets than liabilities over the long run, not short-term cash.", 3: "Long-term capital is raised in the capital markets." },
       why: "Money markets move cash from those with a temporary surplus to those with a temporary need, so both can manage their day-to-day cash: short-term liquidity.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b3a-11", o: "b3a", type: "num", marks: 2, diff: 3,
@@ -306,21 +307,21 @@
         "Settlement = $8,000,000 x 0.4% = $32,000, paid to Brackenford."
       ],
       why: "An FRA pays the borrower the difference when market rates exceed the agreed rate. Brackenford pays 5.8% on its loan but receives 0.8% back, so its net cost is the fixed 5.0%.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b3a-12", o: "b3a", type: "mc", marks: 2, diff: 1,
-      stem: "Which of the following is NOT a way in which the money markets help companies manage risk?",
+      stem: "Which of the following is NOT a way in which a company can use the money markets to manage interest rate or currency risk?",
       options: [
-        "Forward contracts fixing future exchange rates",
-        "Forward rate agreements fixing future borrowing rates",
-        "Interest rate options setting a ceiling on borrowing costs",
+        "Buying an interest rate cap on a floating-rate loan",
+        "Entering an interest rate swap with a bank",
+        "Borrowing a foreign currency now to match a receipt due in that currency in three months",
         "Issuing ordinary shares to the public"
       ],
       answer: 3,
-      wrong: { 0: "Forward contracts remove uncertainty about the exchange rate on a future amount.", 1: "FRAs remove uncertainty about the rate on a future loan.", 2: "An interest rate option (a cap) limits the cost if rates rise." },
-      why: "Issuing shares raises long-term capital in the stock market; it is not a money market tool for managing currency or interest rate risk.",
-      rev: []
+      wrong: { 0: "A cap is an interest rate option that limits the cost if rates rise: a money market tool for interest rate risk.", 1: "A swap can turn floating-rate interest into fixed, or the reverse: a tool for interest rate risk.", 2: "Short-term borrowing in the currency, repaid from the receipt, fixes its home-currency value now: a money market hedge of currency risk." },
+      why: "Issuing shares raises permanent capital in the stock market. It does not fix or limit a future interest rate or exchange rate, so it is not a money market tool for managing these risks.",
+      rev: ["fact"]
     },
     {
       id: "b3a-13", o: "b3a", type: "mc", marks: 2, diff: 2,
@@ -334,7 +335,7 @@
       answer: 1,
       wrong: { 0: "Buying francs forward would add to her franc exposure, not remove it.", 2: "A Treasury bill invests cash; it does not fix an exchange rate.", 3: "The francs have not yet been received, so they cannot be deposited now." },
       why: "She will have francs to sell. A forward contract to sell them at a rate fixed today tells her exactly how many dollars she will receive.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b3a-14", o: "b3a", type: "num", marks: 2, diff: 1,
@@ -345,7 +346,7 @@
         "= $600,000."
       ],
       why: "A forward contract fixes the rate today, so the dollar receipt is known now whatever the spot rate in three months.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b3a-15", o: "b3a", type: "mc", marks: 2, diff: 2,
@@ -359,7 +360,7 @@
       answer: 0,
       wrong: { 1: "Investing cash does not change share capital.", 2: "Money markets deal in periods of up to a year, not five years.", 3: "Buying shares in another company is an equity investment, not a money market one." },
       why: "Money market deposits and bills pay more than a current account while still maturing soon or being easy to sell, balancing return with liquidity.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // b3b: the part banks and other institutions play
     {
@@ -374,7 +375,7 @@
       answer: 1,
       wrong: { 0: "A money market fund invests investors' cash; it would avoid a bank in difficulty.", 2: "A stock exchange is a market, not a lender.", 3: "The tax authority collects taxes; it does not lend to banks." },
       why: "The central bank lends to banks that cannot raise funds elsewhere, usually against good security, to stop a liquidity problem spreading through the banking system.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b3b-02", o: "b3b", type: "mc", marks: 2, diff: 1,
@@ -388,7 +389,7 @@
       answer: 1,
       wrong: { 0: "Banks raise equity in the stock market, not from each other.", 2: "Sales of loans are securitisation, not interbank lending.", 3: "Mortgage rates are set by each bank; agreeing them together would breach competition law." },
       why: "The interbank market lets banks lend short-term, often overnight, to each other, so that each can meet its reserve and payment needs.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b3b-03", o: "b3b", type: "mc", marks: 2, diff: 2,
@@ -402,7 +403,7 @@
       answer: 3,
       wrong: { 0: "This is the effect of the central bank selling securities, not buying them.", 1: "Buying existing securities does not change the government's spending or taxes.", 2: "Open market operations do not affect banks' stock market listings." },
       why: "In an open market purchase the central bank pays the banks for securities, adding to their reserves. With more cash to lend, interbank rates fall.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b3b-04", o: "b3b", type: "mr", marks: 2, diff: 2,
@@ -417,7 +418,7 @@
       answer: [0, 3],
       wrong: { 1: "The policy rate is set by the central bank.", 2: "Treasury bills are issued by the government.", 4: "Lender of last resort is the central bank's role." },
       why: "Commercial banks raise funds by issuing CDs and lend and borrow among themselves in the interbank market. Setting rates and supporting banks in a crisis fall to the central bank.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b3b-05", o: "b3b", type: "match", marks: 2, diff: 2,
@@ -431,7 +432,7 @@
       cols: ["Pools investors' cash in short-term instruments", "Issues Treasury bills", "Steers short-term interest rates", "Takes deposits and issues CDs"],
       answer: [2, 3, 0, 1],
       why: "The central bank sets its policy rate and steers market rates; commercial banks take deposits and issue CDs; money market funds invest pooled cash; the government's debt office issues Treasury bills.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b3b-06", o: "b3b", type: "mc", marks: 2, diff: 2,
@@ -445,7 +446,7 @@
       answer: 0,
       wrong: { 1: "Market access depends on investors and credit ratings, not on market makers' permission.", 2: "Market makers trade instruments; they do not guarantee them.", 3: "Market makers set their own prices; they do not cap others' rates." },
       why: "A market maker stands ready to buy and sell at quoted prices, so holders can always trade, which keeps the market liquid. The gap between its buying and selling prices is its reward.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b3b-07", o: "b3b", type: "mc", marks: 2, diff: 1,
@@ -454,7 +455,7 @@
       answer: 3,
       wrong: { 0: "The capital market deals in long-term finance.", 1: "The equity market deals in shares.", 2: "The bond market deals in long-term debt securities." },
       why: "The interbank market is the part of the money market where banks lend surplus reserves to one another for short periods.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b3b-08", o: "b3b", type: "match", marks: 2, diff: 2,
@@ -468,7 +469,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 0],
       why: "Interbank rates follow the policy rate. Banks short of reserves borrow in the market. Money market funds are investment funds, not banks, and their value can fall. Banks arrange and deal in commercial paper for fees.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b3b-09", o: "b3b", type: "mc", marks: 2, diff: 2,
@@ -477,7 +478,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: Treasury bills are a core part of banks' liquid assets.", 1: "Statement 1 is also correct: a bank's acceptance makes the bill a low-risk, marketable instrument.", 3: "Both statements are correct." },
       why: "A banker's acceptance carries the bank's promise to pay, so buyers will take it at a small discount. Treasury bills are safe and liquid, so banks hold them and use them as collateral.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b3b-10", o: "b3b", type: "mc", marks: 2, diff: 1,
@@ -491,7 +492,7 @@
       answer: 3,
       wrong: { 0: "Lending to banks in difficulty is a central bank role.", 1: "Open market operations are a central bank role.", 2: "Setting the policy rate is a central bank role." },
       why: "Commercial paper is issued by companies themselves, usually through commercial banks or dealers. The central bank works with the banking system as a whole.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b3b-11", o: "b3b", type: "mc", marks: 2, diff: 2,
@@ -505,7 +506,7 @@
       answer: 2,
       wrong: { 0: "A share issue takes weeks and is not a way to cover an overnight shortfall.", 1: "Selling buildings takes months and is far out of proportion to a day's shortfall.", 3: "Calling in loans would damage customers and could not be done in hours." },
       why: "Short-term reserve shortfalls are met in the money market: overnight interbank borrowing, or a repo with another bank or the central bank using securities as security.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b3b-12", o: "b3b", type: "mc", marks: 2, diff: 2,
@@ -519,19 +520,19 @@
       answer: 1,
       wrong: { 0: "A company buying back its own shares is a share buyback, not a repo.", 2: "An option gives a right, not a binding agreement to buy back.", 3: "Repos are short-term and repaid in one sum at the buy-back." },
       why: "In a repo the seller gets cash now and must buy the securities back at a set higher price. In effect it is a short-term loan secured on the securities, the price difference being the interest.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b3b-13", o: "b3b", type: "num", marks: 2, diff: 2,
-      stem: "Fairlowe Bank sells government securities for $9,950,000 and agrees to buy them back in 14 days for $9,965,000. What is the simple annual interest rate implied by this repo, on a 365-day year? Give your answer as a percentage to two decimal places.",
-      answer: { value: 3.93, dp: 2, unit: "%" },
+      stem: "Fairlowe Bank sells government securities for $7,480,000 and agrees to buy them back in 21 days for $7,498,000. What is the simple annual interest rate implied by this repo, on a 365-day year? Give your answer as a percentage to two decimal places.",
+      answer: { value: 4.18, dp: 2, unit: "%" },
       steps: [
-        "Interest = $9,965,000 - $9,950,000 = $15,000.",
-        "Rate for 14 days = $15,000 ÷ $9,950,000 = 0.1508%.",
-        "Annual rate = 0.1508% x 365 ÷ 14 = 3.93%."
+        "Interest = $7,498,000 - $7,480,000 = $18,000.",
+        "Rate for 21 days = $18,000 ÷ $7,480,000 = 0.2406%.",
+        "Annual rate = 0.2406% x 365 ÷ 21 = 4.18%."
       ],
       why: "A repo is a secured loan: the amount received is the principal and the higher buy-back price includes the interest. Annualise by 365 ÷ days.",
-      rev: []
+      rev: ["fact"]
     },
     {
       id: "b3b-14", o: "b3b", type: "mc", marks: 2, diff: 2,
@@ -545,7 +546,7 @@
       answer: 0,
       wrong: { 1: "Unlisted shares are risky and hard to sell quickly.", 2: "Property takes months to sell and its value can fall.", 3: "Long bonds can lose value when rates rise, just when cash may be needed." },
       why: "Insurers, pension funds and other institutions keep their short-term liquidity in the money markets, where instruments are safe and can be turned into cash quickly.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b3b-15", o: "b3b", type: "mr", marks: 2, diff: 2,
@@ -560,7 +561,7 @@
       answer: [0, 3],
       wrong: { 1: "Money market funds are investment funds; their units are not bank deposits and can fall in value.", 2: "Interbank rates are set by banks' dealings, steered by the central bank.", 4: "They invest in short-term, low-risk instruments, not growth shares." },
       why: "By pooling cash, money market funds can buy wholesale instruments such as CDs and commercial paper, giving investors who could not buy them directly a share of their return.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // b3c: the main money market instruments
     {
@@ -575,7 +576,7 @@
       cols: ["Interest-bearing", "Discount", "Derivative"],
       answer: [0, 1, 1, 2],
       why: "A CD pays interest on top of the principal. Treasury bills and commercial paper are bought below face value and repaid at face value. An interest rate future takes its value from interest rates.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b3c-02", o: "b3c", type: "mc", marks: 2, diff: 1,
@@ -589,19 +590,19 @@
       answer: 2,
       wrong: { 0: "A government security sold at a discount is a Treasury bill.", 1: "Unsecured short-term company debt is commercial paper.", 3: "A contract fixing a future rate is a forward rate agreement." },
       why: "A CD is issued by a bank for a deposit of a fixed term. It pays interest at maturity and, being negotiable, can be sold before then in the secondary market.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b3c-03", o: "b3c", type: "num", marks: 2, diff: 2,
-      stem: "Ashcombe Co buys a 91-day Treasury bill with a face value of $1,000,000 for $990,200 and holds it to maturity. What is its simple annual yield, on a 365-day year? Give your answer as a percentage to two decimal places.",
-      answer: { value: 3.97, dp: 2, unit: "%" },
+      stem: "Ashcombe Co buys a 182-day Treasury bill with a face value of $500,000 for $489,900 and holds it to maturity. What is its simple annual yield on the price paid, on a 365-day year? Give your answer as a percentage to two decimal places.",
+      answer: { value: 4.13, dp: 2, unit: "%" },
       steps: [
-        "Return = $1,000,000 - $990,200 = $9,800.",
-        "Return for 91 days = $9,800 ÷ $990,200 = 0.98970%.",
-        "Annual yield = 0.98970% x 365 ÷ 91 = 3.97%."
+        "Return = $500,000 - $489,900 = $10,100.",
+        "Return for 182 days = $10,100 ÷ $489,900 = 2.0616%.",
+        "Annual yield = 2.0616% x 365 ÷ 182 = 4.13%."
       ],
       why: "A discount instrument pays no interest; the return is the difference between price and face value, measured against the price paid and annualised by 365 ÷ days.",
-      rev: []
+      rev: ["fact"]
     },
     {
       id: "b3c-04", o: "b3c", type: "num", marks: 2, diff: 2,
@@ -613,7 +614,7 @@
         "= $4,889,091 to the nearest $."
       ],
       why: "Commercial paper is a discount instrument: the issuer receives the present value of the face value at the investors' yield, and repays the full face value in 180 days.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b3c-05", o: "b3c", type: "num", marks: 2, diff: 1,
@@ -625,16 +626,16 @@
         "To the nearest $: $3,037,479."
       ],
       why: "A CD is interest-bearing: at maturity it repays the principal plus simple interest for the days held.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b3c-06", o: "b3c", type: "mc", marks: 2, diff: 2,
-      stem: "Investors require a simple annual yield of 5% on a 365-day year for 90-day commercial paper. What will they pay for paper with a face value of $2,000,000?",
+      stem: "Investors in 90-day commercial paper want to earn 5% a year on the amount they pay, as simple interest on a 365-day year. What will they pay for paper with a face value of $2,000,000?",
       options: ["$1,975,342", "$2,024,658", "$1,904,762", "$1,975,643"],
       answer: 3,
-      wrong: { 0: "This deducts the yield from face value, $2,000,000 x (1 - 0.05 x 90 ÷ 365), instead of discounting it.", 1: "This adds 90 days' interest to face value instead of discounting.", 2: "This discounts for a full year instead of 90 days." },
+      wrong: { 0: "This deducts 5% a year from face value, $2,000,000 x (1 - 0.05 x 90 ÷ 365): a discount rate on face value, not a yield on the amount paid.", 1: "This adds 90 days' interest to face value instead of discounting.", 2: "This discounts for a full year instead of 90 days." },
       why: "Price = $2,000,000 ÷ (1 + 0.05 x 90 ÷ 365) = $2,000,000 ÷ 1.012329 = $1,975,643. The investor then earns 5% a year on what it pays.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b3c-07", o: "b3c", type: "mc", marks: 2, diff: 2,
@@ -648,7 +649,7 @@
       answer: 1,
       wrong: { 0: "Issues do not need central bank approval.", 2: "Commercial paper is short-term, usually under a year.", 3: "Commercial paper has no government guarantee; that is why the issuer's rating matters." },
       why: "With no security behind it, investors buy commercial paper only from issuers they trust to repay, so a strong credit rating is needed to issue it at a good price.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b3c-08", o: "b3c", type: "mr", marks: 2, diff: 2,
@@ -663,7 +664,7 @@
       answer: [0, 2],
       wrong: { 1: "Forwards, FRAs and most swaps are tailor-made and traded over the counter.", 3: "Derivatives usually need little or no payment at the start, such as a margin or an option premium.", 4: "There are derivatives on interest rates, shares, commodities and more." },
       why: "A derivative is a contract whose value comes from something else. A company uses it to offset an existing risk (hedging); others use it to bet on movements (speculation).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b3c-09", o: "b3c", type: "mc", marks: 2, diff: 2,
@@ -677,7 +678,7 @@
       answer: 2,
       wrong: { 0: "This reverses the two.", 1: "A right without an obligation describes an option; futures are binding.", 3: "Both futures and forwards exist for interest rates and for currencies." },
       why: "Futures come in standard sizes and dates, trade on an exchange and need margin. Forwards are agreed privately to suit the user's exact amount and date.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b3c-10", o: "b3c", type: "mc", marks: 2, diff: 1,
@@ -691,7 +692,7 @@
       answer: 3,
       wrong: { 0: "The holder is never obliged; the writer of the option is.", 1: "Being both entitled and bound describes a forward or future.", 2: "The holder has no duty to exercise in any case." },
       why: "An option holder can exercise it if that helps and let it lapse if not. That flexibility costs a premium, paid at the start.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b3c-11", o: "b3c", type: "num", marks: 2, diff: 3,
@@ -703,7 +704,7 @@
         "Price = $1,019,726.03 ÷ 1.0147945 = $1,004,859.61, which is $1,004,860."
       ],
       why: "A CD is negotiable: the buyer pays the present value of what it will receive at maturity, discounted at the yield it requires for the days left.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b3c-12", o: "b3c", type: "mc", marks: 2, diff: 2,
@@ -717,7 +718,7 @@
       answer: 0,
       wrong: { 1: "Exchanging currencies at today's rate is a spot deal.", 2: "A right to borrow at a set rate is an interest rate option.", 3: "A sale and buy-back is a repo." },
       why: "In a swap two parties exchange streams of interest on a notional principal that is never itself exchanged. A company can turn floating-rate debt into fixed, or the reverse.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b3c-13", o: "b3c", type: "match", marks: 2, diff: 2,
@@ -731,39 +732,37 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "Treasury bills pay no interest; their return is the discount. CDs are negotiable, so they can be sold. A fixed-term deposit is a contract with the bank and cannot be traded.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b3c-14", o: "b3c", type: "mc", marks: 2, diff: 2,
-      stem: "Wraybourne Co buys 120-day commercial paper with a face value of $5,000,000 for $4,940,000. What is the simple annual yield on a 365-day year?",
-      options: ["1.21%", "3.65%", "3.64%", "3.69%"],
-      answer: 3,
-      wrong: { 0: "This is the return for 120 days, not annualised.", 1: "This divides the discount by face value instead of the price paid.", 2: "This annualises on a 360-day year instead of 365." },
-      why: "Return = $60,000. Yield = $60,000 ÷ $4,940,000 x 365 ÷ 120 = 3.69%. The yield is measured against the amount invested and scaled to a 365-day year.",
-      rev: []
+      stem: "Wraybourne Co buys 180-day commercial paper with a face value of $5,000,000 for $4,850,000. What is the simple annual yield on the price paid, on a 365-day year?",
+      options: ["3.09%", "6.08%", "6.27%"],
+      answer: 2,
+      wrong: { 0: "This is the return for 180 days, not annualised.", 1: "This divides the discount by face value instead of the price paid." },
+      why: "Return = $150,000. Yield = $150,000 ÷ $4,850,000 x 365 ÷ 180 = 6.27%. The yield is measured against the amount invested and scaled to a 365-day year.",
+      rev: ["fact"]
     },
     {
       id: "b3c-15", o: "b3c", type: "mc", marks: 2, diff: 2,
-      stem: "Consider these two statements. (1) Interest-bearing instruments repay the principal plus interest at maturity. (2) A certificate of deposit is a discount instrument. Which is correct?",
+      stem: "Consider these two statements. (1) Interest-bearing instruments repay the principal plus interest at maturity. (2) Commercial paper is normally issued for terms of two to five years. Which is correct?",
       options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
       answer: 0,
-      wrong: { 1: "Statement 2 is wrong: a CD pays interest on top of the principal.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: that is how deposits and CDs pay." },
-      why: "Money market deposits and CDs pay principal plus interest. Discount instruments, such as Treasury bills and commercial paper, pay only face value and are bought for less.",
-      rev: []
+      wrong: { 1: "Statement 2 is wrong: commercial paper is short-term, usually issued for less than a year.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: that is how deposits and CDs pay." },
+      why: "Money market deposits and CDs pay principal plus interest. Commercial paper is a money market instrument, so its terms run from days to under a year; debt of two to five years belongs to the capital market.",
+      rev: ["fact"]
     },
     {
-      id: "b3c-16", o: "b3c", type: "mc", marks: 2, diff: 1,
-      stem: "Which of the following is NOT a discount instrument?",
-      options: [
-        "A Treasury bill",
-        "A banker's acceptance",
-        "Commercial paper",
-        "A certificate of deposit"
+      id: "b3c-16", o: "b3c", type: "num", marks: 2, diff: 2,
+      stem: "Calvorn Co needs to raise exactly $2,000,000 of cash now by issuing 120-day commercial paper. Investors want a yield of 4.8% a year on the amount they pay, as simple interest on a 365-day year. What face value of paper must Calvorn issue? Give your answer to the nearest $.",
+      answer: { value: 2031562, dp: 0, unit: "$" },
+      steps: [
+        "Face value = cash raised x (1 + yield x days ÷ 365).",
+        "= $2,000,000 x (1 + 0.048 x 120 ÷ 365) = $2,000,000 x 1.0157808.",
+        "= $2,031,561.64, which is $2,031,562."
       ],
-      answer: 3,
-      wrong: { 0: "A Treasury bill is sold below face value: a discount instrument.", 1: "A banker's acceptance is sold at a discount before it is due.", 2: "Commercial paper is issued at a discount to face value." },
-      why: "A CD is interest-bearing: the holder deposits the principal and receives it back with interest. The other three pay face value and are bought for less.",
-      rev: []
+      why: "Commercial paper is a discount instrument: the face value repaid at maturity is the cash received plus the investors' return on it for 120 days.",
+      rev: ["fact"]
     }
   ],
   mtq: [
@@ -781,7 +780,7 @@
             "= $38,893.15, which is $38,893."
           ],
           why: "A CD pays simple interest for the days held: the annual rate scaled by 91 ÷ 365.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-b3-01-2", type: "num", marks: 2, diff: 2,
@@ -792,16 +791,16 @@
             "Yield = $9,500 ÷ $990,500 x 365 ÷ 91 = 3.847%, which is 3.85%."
           ],
           why: "A Treasury bill is a discount instrument: the yield is the discount divided by the price paid, annualised by 365 ÷ days.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-b3-01-3", type: "mc", marks: 2, diff: 2,
-          stem: "What would Caldmere pay for Ressford's commercial paper with a face value of $4,000,000?",
+          stem: "Ressford's paper is priced so that investors earn 4.1% a year on the amount they pay. What would Caldmere pay for Ressford's commercial paper with a face value of $4,000,000?",
           options: ["$3,959,112", "$3,842,459", "$3,959,526", "$4,040,888"],
           answer: 2,
-          wrong: { 0: "This deducts 91 days' yield from face value instead of discounting.", 1: "This discounts for a full year instead of 91 days.", 3: "This adds 91 days' yield to face value instead of discounting." },
+          wrong: { 0: "This deducts 91 days at 4.1% from face value: a discount rate on face value, not a yield on the amount paid.", 1: "This discounts for a full year instead of 91 days.", 3: "This adds 91 days' yield to face value instead of discounting." },
           why: "Price = $4,000,000 ÷ (1 + 0.041 x 91 ÷ 365) = $4,000,000 ÷ 1.010222 = $3,959,526.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-b3-01-4", type: "mr", marks: 2, diff: 2,
@@ -816,24 +815,24 @@
           answer: [0, 2],
           wrong: { 1: "Both are discount instruments; neither pays interest.", 3: "Both run for 91 days.", 4: "Nothing says the paper is guaranteed; a guarantee would lower its yield." },
           why: "Investors want more return for the risk that a company, even an A-rated one, defaults, and for the poorer liquidity of company paper compared with government bills.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-b3-01-5", type: "mc", marks: 2, diff: 2,
-          stem: "Which instrument would best fix the interest rate on the $6,000,000 Caldmere expects to borrow in four months?",
+          stem: "Odile decides to fix the rate on the $6,000,000 borrowing with a forward rate agreement. Which FRA covers the borrowing?",
           options: [
-            "A forward exchange contract",
-            "A certificate of deposit",
-            "A forward rate agreement",
-            "A Treasury bill"
+            "A 4 v 6 FRA",
+            "A 0 v 6 FRA",
+            "A 6 v 10 FRA",
+            "A 4 v 10 FRA"
           ],
-          answer: 2,
-          wrong: { 0: "A forward exchange contract fixes an exchange rate, not an interest rate.", 1: "A CD invests cash; it does not fix a future borrowing rate.", 3: "A Treasury bill invests cash; it does not fix a future borrowing rate." },
-          why: "A forward rate agreement fixes today the rate for a future borrowing period: if rates rise, the FRA pays Caldmere the difference.",
-          rev: []
+          answer: 3,
+          wrong: { 0: "This treats the second number as the length of the loan; it covers months 4 to 6, only two months.", 1: "This covers the next six months from today, but the borrowing does not start for four months.", 2: "This covers months 6 to 10, starting two months too late and running for only four months." },
+          why: "An FRA is named by the months from today to the start and to the end of the period. The loan starts in four months and runs six months, ending in month 10: a 4 v 10 FRA.",
+          rev: ["fact"]
         }
       ],
-      rev: []
+      rev: ["fact"]
     }
   ]
 };

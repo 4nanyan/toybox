@@ -288,7 +288,7 @@
       answer: 1,
       wrong: { 0: "Equity is permanent finance, unsuited to a three-month need.", 2: "Long-term bonds would leave Selvhart paying interest for years on money it needs only briefly.", 3: "Preference shares are long-term capital, not short-term funding." },
       why: "The money market deals in funds for short periods of up to about a year. Matching a three-month need with short-term finance avoids paying for funds after they are no longer needed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2a-02", o: "b2a", type: "match", marks: 2, diff: 1,
@@ -302,7 +302,7 @@
       cols: ["Money market", "Capital market"],
       answer: [0, 0, 1, 1],
       why: "Commercial paper and Treasury bills are short-term instruments, dealt in the money market. Long-dated bonds and shares provide long-term finance, so they belong to the capital market.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2a-03", o: "b2a", type: "mr", marks: 2, diff: 1,
@@ -317,7 +317,7 @@
       answer: [0, 2],
       wrong: { 1: "Lending between banks for short periods is the interbank money market.", 3: "Instruments maturing within a year are the business of the money markets.", 4: "Capital markets have active secondary markets, such as stock exchanges." },
       why: "Capital markets supply long-term finance through equity and long-term debt, and include secondary markets where these securities are traded.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2a-04", o: "b2a", type: "mc", marks: 2, diff: 1,
@@ -326,7 +326,7 @@
       answer: 2,
       wrong: { 0: "The secondary market is where investors trade existing shares among themselves; the company receives nothing.", 1: "Shares are long-term capital, not money market instruments.", 3: "The interbank market is short-term lending between banks." },
       why: "In the primary market securities are issued for the first time and the cash goes to the issuer. Later trading between investors happens in the secondary market.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2a-05", o: "b2a", type: "mc", marks: 2, diff: 2,
@@ -335,7 +335,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: secondary trades pass cash between investors, not to the company.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct: investors pay more for securities they can sell easily." },
       why: "Secondary trading moves existing securities between investors. Because it lets investors sell when they wish, they are more willing to buy new issues and accept a lower return.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2a-06", o: "b2a", type: "mc", marks: 2, diff: 2,
@@ -349,7 +349,7 @@
       answer: 3,
       wrong: { 0: "A domestic bond is issued in the home currency to investors in the home market.", 1: "Treasury bonds are issued by a government, not a company.", 2: "A convertible bond can be turned into shares; nothing suggests this." },
       why: "A eurobond is issued in a currency other than that of the country where it is sold, usually to investors in many countries. It need not be in euros.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2a-07", o: "b2a", type: "mc", marks: 2, diff: 2,
@@ -363,7 +363,7 @@
       answer: 1,
       wrong: { 0: "Euros held in a euro country are held in their home market, so they are not a eurocurrency.", 2: "A deposit at the issuing central bank is in the home market.", 3: "The term is about the currency being held outside its home country, not about Europe." },
       why: "A eurocurrency is any currency deposited or lent outside the country that issues it, such as dollars held in a bank in another country.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2a-08", o: "b2a", type: "mc", marks: 2, diff: 1,
@@ -377,7 +377,7 @@
       answer: 2,
       wrong: { 0: "Share prices can fall sharply in two months; the cash must be safe and available.", 1: "Long-dated bond prices move with interest rates, so the cash could be worth less when needed.", 3: "A five-year loan would tie up cash needed in two months." },
       why: "Short-term surplus cash belongs in the money market: deposits and Treasury bills earn interest, carry little risk and mature or can be sold when the cash is needed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2a-09", o: "b2a", type: "match", marks: 2, diff: 2,
@@ -391,7 +391,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 0],
       why: "Money markets are short-term and mostly wholesale. Capital markets cover long-term debt as well as equity. Trading in the secondary market passes shares between investors, so the company gets nothing.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2a-10", o: "b2a", type: "mc", marks: 2, diff: 2,
@@ -405,7 +405,7 @@
       answer: 3,
       wrong: { 0: "Raising long-term funds is the main function of capital markets.", 1: "Trading on capital markets sets prices for shares and bonds.", 2: "Secondary capital markets give investors liquidity." },
       why: "Overnight lending of reserves between banks takes place in the interbank market, part of the money market. Capital markets deal in long-term securities.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2a-11", o: "b2a", type: "mc", marks: 2, diff: 2,
@@ -419,7 +419,7 @@
       answer: 1,
       wrong: { 0: "Matching reduces currency risk on the income and interest, but cannot remove every kind of exchange rate risk.", 2: "International issuers must still disclose information to investors.", 3: "International debt is sometimes cheaper, but not always." },
       why: "Paying interest and capital in the currency it earns means falls in that currency reduce income and debt costs together, so the company's currency exposure is smaller.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2a-12", o: "b2a", type: "mr", marks: 2, diff: 1,
@@ -434,7 +434,7 @@
       answer: [0, 2],
       wrong: { 1: "Preference shares are long-term equity capital.", 3: "Fifteen-year debentures are long-term debt, dealt in the capital market.", 4: "Convertible loan notes are long-term debt that may become equity." },
       why: "Certificates of deposit and Treasury bills mature within a year and are traded in the money market.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2a-13", o: "b2a", type: "mc", marks: 2, diff: 2,
@@ -448,7 +448,7 @@
       answer: 2,
       wrong: { 0: "Late completion is a project risk, not a result of how it is financed.", 1: "Money markets lend for up to about a year, so this is not the problem.", 3: "Borrowing does not issue shares, so control is not diluted." },
       why: "Funding a long-term asset with short-term debt creates refinancing risk: each renewal depends on lenders' willingness and on the interest rate at the time.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2a-14", o: "b2a", type: "mc", marks: 2, diff: 1,
@@ -462,7 +462,7 @@
       answer: 1,
       wrong: { 0: "Short-term lending between banks is the interbank money market.", 2: "Home currency deposited abroad is a eurocurrency deposit.", 3: "Bonds sold abroad in foreign currencies are part of the international (eurobond) market." },
       why: "The domestic capital market is the home market for long-term finance, where companies issue and investors trade shares and bonds in the home currency.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // b2b: what financial intermediaries do
     {
@@ -477,7 +477,7 @@
       answer: 2,
       wrong: { 0: "A market where shares trade is a stock exchange, not an intermediary.", 1: "Setting the policy rate is the role of the central bank.", 3: "Buying back shares is a financing decision, not intermediation." },
       why: "Intermediaries such as banks, pension funds and insurers take in funds from those with surpluses and lend or invest them for those who need finance.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2b-02", o: "b2b", type: "match", marks: 2, diff: 2,
@@ -491,7 +491,7 @@
       cols: ["Maturity transformation", "Aggregation", "Risk transformation", "Lower transaction costs"],
       answer: [0, 1, 2, 3],
       why: "Lending long with short deposits is maturity transformation; pooling small sums is aggregation; spreading loans spreads risk; one intermediary does the search and checking at lower cost.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2b-03", o: "b2b", type: "mr", marks: 2, diff: 1,
@@ -506,7 +506,7 @@
       answer: [0, 2],
       wrong: { 1: "A stock exchange is a market where securities trade, not an intermediary that pools funds.", 3: "A rating agency grades borrowers but does not take in or lend funds.", 4: "A manufacturer uses finance; it does not channel others' savings." },
       why: "Banks take deposits and lend them; pension funds collect contributions and invest them in companies and governments. Both channel savers' money to users of finance.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2b-04", o: "b2b", type: "mc", marks: 2, diff: 1,
@@ -520,7 +520,7 @@
       answer: 2,
       wrong: { 0: "Maturity transformation is about the term of funds; the scenario is about their size.", 1: "Disintermediation is borrowers bypassing banks, the opposite of this.", 3: "Securitisation turns loans into tradeable securities; nothing here is sold on." },
       why: "Aggregation (size transformation) pools many small deposits into large loans that no single saver could provide.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2b-05", o: "b2b", type: "mc", marks: 2, diff: 2,
@@ -534,7 +534,7 @@
       answer: 0,
       wrong: { 1: "Policy rate changes affect every bank; they are not the risk that maturity transformation creates.", 2: "Early repayment is a minor issue; the main risk lies with the deposits.", 3: "Large deposits are not a risk; the bank lends them on." },
       why: "Lending for long periods with money repayable at short notice exposes the bank to liquidity risk: if many depositors withdraw at once, it may not have the cash.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2b-06", o: "b2b", type: "mc", marks: 2, diff: 2,
@@ -548,7 +548,7 @@
       answer: 1,
       wrong: { 0: "Banks do not promise real returns above inflation.", 2: "Every borrower can default; the bank manages this risk, it cannot remove it.", 3: "Banks mainly lend; shares would add risk, not reduce it." },
       why: "Risk transformation: by lending to many borrowers, the bank can absorb a few defaults out of its spread and capital, so a depositor is not exposed to any one borrower.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2b-07", o: "b2b", type: "mc", marks: 2, diff: 2,
@@ -557,7 +557,7 @@
       answer: 3,
       wrong: { 0: "Aggregation is pooling small deposits into large loans, done by intermediaries.", 1: "Intermediation is borrowing through a bank or similar institution, the opposite.", 2: "Securitisation is turning existing loans or receivables into tradeable securities." },
       why: "Disintermediation means cutting out the intermediary: the borrower goes directly to investors in the money or capital markets.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2b-08", o: "b2b", type: "match", marks: 2, diff: 2,
@@ -571,7 +571,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 0],
       why: "Intermediaries cut search costs and reconcile different sizes and terms. They reduce risk but cannot remove it: an intermediary can fail. Insurers invest premiums in companies and governments.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2b-09", o: "b2b", type: "mc", marks: 2, diff: 2,
@@ -580,7 +580,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: the spread between loan and deposit rates covers costs, risk and profit.", 1: "Statement 1 is also correct: pension funds channel savings into investment.", 3: "Both statements are correct." },
       why: "Pension funds take in long-term savings and invest them in shares and bonds. Banks charge borrowers more than they pay depositors; the spread covers running costs, expected defaults and profit.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2b-10", o: "b2b", type: "mc", marks: 2, diff: 1,
@@ -594,7 +594,7 @@
       answer: 3,
       wrong: { 0: "Spreading risk across many borrowers is a key benefit.", 1: "Instant-access deposits give savers liquidity.", 2: "Intermediaries have the skill to judge borrowers that savers lack." },
       why: "Savers usually earn less than borrowers pay, because the intermediary keeps the spread. What they gain is lower risk, liquidity and convenience, not a higher return.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2b-11", o: "b2b", type: "mr", marks: 2, diff: 2,
@@ -609,7 +609,7 @@
       answer: [0, 4],
       wrong: { 1: "Overdrafts are bank lending; investment funds buy securities.", 2: "The value of units rises and falls with the securities held; capital is not guaranteed.", 3: "Taking deposits repayable on demand is what banks do." },
       why: "Investment funds pool savings to buy a diversified portfolio that no small investor could build alone, run by professional managers.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2b-12", o: "b2b", type: "mc", marks: 2, diff: 2,
@@ -623,7 +623,7 @@
       answer: 0,
       wrong: { 1: "An overdraft is short-term, repayable on demand and far too small for $300m over seven years.", 2: "Companies do not bank with the central bank, and depositing cash raises no funds.", 3: "Treasury bills are issued by governments, not companies." },
       why: "In a syndicated loan a group of banks each provides part of a large loan on the same terms, so each bank limits its exposure to one borrower.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2b-13", o: "b2b", type: "mc", marks: 2, diff: 3,
@@ -637,7 +637,7 @@
       answer: 0,
       wrong: { 1: "Disintermediation would remove the bank, leaving Lewin and Tarrowin unmatched.", 2: "Securitisation sells loans on as securities; it is not needed to make this loan.", 3: "Disintermediation removes the bank, which cannot then transform anything." },
       why: "The amounts differ ($50,000 against $2m), so deposits must be pooled (aggregation); the terms differ (on demand against ten years), so the bank must borrow short and lend long (maturity transformation).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2b-14", o: "b2b", type: "mc", marks: 2, diff: 1,
@@ -651,7 +651,7 @@
       answer: 0,
       wrong: { 1: "Many deposits earn interest; profit comes from the gap between rates.", 2: "The policy rate is set by the central bank, not by commercial banks.", 3: "Banks lend to companies; they do not usually own shares in them." },
       why: "The interest spread, the gap between the rate charged on loans and the rate paid on deposits, covers the bank's costs and bad debts and leaves a profit.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // b2c: stock markets and corporate bond markets
     {
@@ -666,7 +666,7 @@
       answer: 2,
       wrong: { 0: "Any tax on trades goes to the government, not the company.", 1: "Share capital changes only when the company issues or buys back shares.", 3: "Active trading makes it easier, not harder, for a bidder to buy shares." },
       why: "Liquidity in the secondary market makes shares more attractive, so investors require a lower return. That lowers the cost of equity and helps future share issues.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2c-02", o: "b2c", type: "mr", marks: 2, diff: 1,
@@ -681,7 +681,7 @@
       answer: [0, 3],
       wrong: { 1: "Listed companies must disclose more, not less.", 2: "A listing makes a takeover easier, as shares can be bought on the market.", 4: "A listing does not change how dividends are taxed." },
       why: "A listing opens the company to many investors and gives its shares a market and a price, so they are more marketable and easier to value.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2c-03", o: "b2c", type: "mr", marks: 2, diff: 2,
@@ -696,7 +696,7 @@
       answer: [0, 2],
       wrong: { 1: "A listing makes it easier, not harder, to raise equity later, for example by a rights issue.", 3: "A listing makes shares easier to sell.", 4: "Listed companies are limited companies; shareholders keep limited liability." },
       why: "A listing brings fees, disclosure and governance costs, and once shares trade freely a bidder can build a stake, so the founders may lose control.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2c-04", o: "b2c", type: "mc", marks: 2, diff: 1,
@@ -710,7 +710,7 @@
       answer: 1,
       wrong: { 0: "Treasury bills are money market instruments, not traded on a junior equity market.", 2: "Junior markets are lighter, but still regulated.", 3: "Shares in wound-up companies are not traded on any market." },
       why: "A junior market gives smaller companies access to equity with fewer entry requirements and lower costs than the main market, while still protecting investors.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2c-05", o: "b2c", type: "mc", marks: 2, diff: 1,
@@ -724,7 +724,7 @@
       answer: 2,
       wrong: { 0: "A rights issue offers new shares to existing shareholders of a company already listed.", 1: "A bonus issue gives free shares to existing shareholders and raises no cash.", 3: "A buyback is the company buying its own shares back, the opposite of an issue." },
       why: "An initial public offering (IPO) is the first offer of a company's shares to the public, made when it obtains a listing.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2c-06", o: "b2c", type: "mc", marks: 2, diff: 1,
@@ -738,7 +738,7 @@
       answer: 1,
       wrong: { 0: "A share paying a fixed dividend first is a preference share.", 2: "A loan repayable on demand is an overdraft, not a tradeable bond.", 3: "A short-term government security sold at a discount is a Treasury bill." },
       why: "A corporate bond is debt issued by a company to investors. It pays a coupon, is redeemed at a set date and can be traded on the bond market.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2c-07", o: "b2c", type: "num", marks: 2, diff: 1,
@@ -749,7 +749,7 @@
         "Interest yield = $6 ÷ $96 x 100 = 6.25%."
       ],
       why: "The interest yield (running yield) divides the annual interest by the market price, not by the nominal value. A bond trading below nominal value yields more than its coupon rate.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2c-08", o: "b2c", type: "mc", marks: 2, diff: 2,
@@ -763,7 +763,7 @@
       answer: 0,
       wrong: { 1: "A fixed coupon is worth less, not more, when investors can earn higher rates elsewhere.", 2: "Bond prices move with market yields before redemption; they are not fixed at nominal value.", 3: "A fixed coupon does not change; only the price adjusts." },
       why: "A bond's price is the present value of its fixed cash flows at the yield investors require. When that yield rises, the present value, and so the price, falls.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2c-09", o: "b2c", type: "mc", marks: 2, diff: 2,
@@ -777,7 +777,7 @@
       answer: 2,
       wrong: { 0: "A lower rating means more default risk, so investors want more return, not less.", 1: "The coupon is set in the bond's terms; a rating change does not alter it unless the terms say so.", 3: "A downgrade does not convert bonds into shares." },
       why: "A lower rating signals a higher risk of default. Investors demand a higher yield, which on a fixed coupon means a lower price, and new borrowing costs the company more.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2c-10", o: "b2c", type: "match", marks: 2, diff: 2,
@@ -791,7 +791,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Bonds may be secured by a charge over assets. Bondholders are lenders, so they have no vote. Interest is a legal obligation. Only the first issue raises money; later trades are between investors.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2c-11", o: "b2c", type: "mc", marks: 2, diff: 2,
@@ -800,7 +800,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: dividends are at the directors' discretion, even for listed companies.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: the share price times the number of shares is the market capitalisation." },
       why: "The market price, set by trading, values the company's equity. A listing does not oblige a company to pay dividends; directors decide each year.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2c-12", o: "b2c", type: "mc", marks: 2, diff: 2,
@@ -814,7 +814,7 @@
       answer: 3,
       wrong: { 0: "An offer for sale, an IPO, is the classic way to come to market.", 1: "A placing with institutions can be used to obtain a listing.", 2: "An introduction lists shares already widely held, without raising new money." },
       why: "A rights issue offers new shares to existing shareholders of a company that is already listed. It raises money later; it is not a way to obtain a listing.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2c-13", o: "b2c", type: "num", marks: 2, diff: 3,
@@ -827,7 +827,7 @@
         "Market value = $16.56 + $73.50 = $90.06."
       ],
       why: "A bond's market value is the present value of its future interest and redemption, discounted at the yield investors require. A coupon below that yield gives a price below nominal value.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2c-14", o: "b2c", type: "mc", marks: 2, diff: 2,
@@ -841,7 +841,7 @@
       answer: 1,
       wrong: { 0: "New ordinary shares to the public would dilute existing holders' control.", 2: "Commercial paper is short-term; rolling it over for ten years brings refinancing risk.", 3: "A rights issue avoids dilution only if every shareholder takes up the rights, and it is equity, not ten-year finance." },
       why: "Bonds give long-term finance that matches the ten-year need, and bondholders have no votes, so control is not diluted.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // b2d: how securities trade off risk against return
     {
@@ -856,7 +856,7 @@
       answer: 0,
       wrong: { 1: "Government bills are less risky than any corporate debt, and unsecured bonds rank ahead of preference shares.", 2: "Secured bonds are safer than unsecured, and ordinary shares are riskier than preference shares.", 3: "This lists them from the highest risk to the lowest." },
       why: "Risk rises with a lower claim on the issuer: government debt, then corporate debt (secured before unsecured), then preference shares, and finally ordinary shares with the residual claim.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2d-02", o: "b2d", type: "mc", marks: 2, diff: 1,
@@ -870,7 +870,7 @@
       answer: 1,
       wrong: { 0: "Lenders also pay tax on interest; tax is not the reason for the premium.", 2: "Shareholders do not lend at all; they own the company.", 3: "Ordinary shareholders do have votes; lenders do not." },
       why: "Lenders receive contractual interest and rank ahead of shareholders. Ordinary shareholders bear the residual risk, so they require a larger premium over the risk-free rate.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2d-03", o: "b2d", type: "mc", marks: 2, diff: 2,
@@ -884,7 +884,7 @@
       answer: 3,
       wrong: { 0: "Ordinary shares are the most expensive, as shareholders bear the most risk.", 1: "Preference dividends are paid from after-tax profit and holders rank after all creditors, so they cost more than debt.", 2: "Unsecured lenders face more risk than secured ones, so they want a higher return." },
       why: "The investor's required return is the company's cost. Secured lenders bear the least risk of the four, and interest is tax deductible, so secured debt costs least.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2d-04", o: "b2d", type: "mr", marks: 2, diff: 2,
@@ -899,7 +899,7 @@
       answer: [0, 2],
       wrong: { 1: "Most debt has a redemption date and must be repaid.", 3: "Dividends are paid from profit after tax and give no tax relief.", 4: "Lenders have no votes at general meetings." },
       why: "Lenders require a lower return because their claims are safer, and the tax relief on interest cuts the company's cost of debt further.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2d-05", o: "b2d", type: "num", marks: 2, diff: 1,
@@ -910,7 +910,7 @@
         "= 6.2% - 3.5% = 2.7 percentage points."
       ],
       why: "Government bonds of the same term are close to risk-free, so the extra yield on Marvadale's unsecured bonds is the premium for its default risk.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2d-06", o: "b2d", type: "num", marks: 2, diff: 2,
@@ -922,7 +922,7 @@
         "As a percentage = $0.02 ÷ $4.50 x 100 = 0.444%, which is 0.44%."
       ],
       why: "A shareholder's return is the dividend plus the change in share price, measured against the price at the start: total shareholder return. A fall in price is a capital loss that offsets the dividend.",
-      rev: []
+      rev: ["fact"]
     },
     {
       id: "b2d-07", o: "b2d", type: "match", marks: 2, diff: 2,
@@ -936,7 +936,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Preference dividends come before ordinary dividends. All creditors, secured and unsecured, rank ahead of shareholders. A charge lets secured lenders sell the asset. Ordinary dividends are neither fixed nor guaranteed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2d-08", o: "b2d", type: "mc", marks: 2, diff: 2,
@@ -950,7 +950,7 @@
       answer: 1,
       wrong: { 0: "Their prices do move a little with short-term rates before maturity.", 2: "Government bills are not secured on assets; they rely on the government's ability to tax and borrow.", 3: "Ordinary Treasury bills are not index-linked." },
       why: "A government that borrows in its own currency is very unlikely to default, and a short maturity leaves little time for interest rates to move against the holder.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2d-09", o: "b2d", type: "mc", marks: 2, diff: 2,
@@ -959,7 +959,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: investors accept a lower coupon for the option to convert.", 1: "Statement 1 is also correct: it is the basic risk-return trade-off.", 3: "Both statements are correct." },
       why: "Investors want compensation for risk. A convertible gives its holder the option to take shares later, which has value, so investors accept a lower coupon for it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2d-10", o: "b2d", type: "mc", marks: 2, diff: 3,
@@ -973,7 +973,7 @@
       answer: 3,
       wrong: { 0: "Bond interest must be paid; a preference dividend can be withheld, so this adds risk.", 1: "Ranking after creditors adds risk for the investor.", 2: "Bonds may be secured; preference shares are not, which adds risk." },
       why: "Preference dividends are paid from profit after tax, so they are not deductible. In any case, tax relief affects the company's cost, not the risk the investor bears.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2d-11", o: "b2d", type: "num", marks: 2, diff: 2,
@@ -985,7 +985,7 @@
         "Real return r = 4.167%, which is 4.17%."
       ],
       why: "Investors care about real returns. Dividing (1 + nominal) by (1 + inflation) gives the real return; simple subtraction (4.30%) overstates it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2d-12", o: "b2d", type: "mc", marks: 2, diff: 2,
@@ -999,7 +999,7 @@
       answer: 2,
       wrong: { 0: "The two bonds have the same maturity, so term does not explain it.", 1: "Bonds of either kind carry no votes.", 3: "Interest on both is tax deductible for the company, and tax relief does not explain investors' yields." },
       why: "Secured lenders can sell the factory to recover their money; unsecured lenders cannot, so they bear more risk and require a higher yield.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2d-13", o: "b2d", type: "mr", marks: 2, diff: 2,
@@ -1014,7 +1014,7 @@
       answer: [0, 3],
       wrong: { 1: "Security lowers lenders' risk, so it lowers the required return.", 2: "Lower gearing means less financial risk for lenders.", 4: "Higher interest cover makes interest payments safer." },
       why: "A lower credit rating signals more default risk, and lower liquidity means investors may struggle to sell; both make them demand a higher return.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2d-14", o: "b2d", type: "mc", marks: 2, diff: 1,
@@ -1023,7 +1023,7 @@
       answer: 2,
       wrong: { 0: "Preferential claims are paid first, the opposite of ordinary shareholders' position.", 1: "Secured claims are backed by assets; shareholders have no security.", 3: "Contractual claims, such as interest, are fixed by agreement; ordinary dividends are not." },
       why: "Ordinary shareholders hold the residual claim: they gain most when the company does well and lose first when it does badly, so they bear the most risk.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // b2e: how fintech is changing markets and institutions
     {
@@ -1038,7 +1038,7 @@
       answer: 1,
       wrong: { 0: "Overnight lending between banks is the interbank market.", 2: "Selling shares to staff is an employee share scheme.", 3: "Central bank lending to banks is part of monetary operations." },
       why: "Peer-to-peer platforms let individuals and institutions lend straight to personal or business borrowers, without a bank taking deposits and lending them on.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2e-02", o: "b2e", type: "match", marks: 2, diff: 2,
@@ -1052,7 +1052,7 @@
       cols: ["Reward crowdfunding", "Equity crowdfunding", "Debt crowdfunding", "Bank lending"],
       answer: [0, 1, 2, 3],
       why: "Reward crowdfunding gives a product or perk; equity crowdfunding gives shares; debt crowdfunding (peer-to-peer) gives a loan repaid with interest. A bank lends depositors' money as an intermediary.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2e-03", o: "b2e", type: "mr", marks: 2, diff: 2,
@@ -1067,7 +1067,7 @@
       answer: [0, 2],
       wrong: { 1: "Fintech lenders compete with banks; banks have no monopoly.", 3: "Digital services increase cyber risk; banks must manage it more, not less.", 4: "Fintech competition tends to lower cross-border payment fees." },
       why: "New entrants compete on cost and speed, and platforms let borrowers bypass banks altogether: disintermediation.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2e-04", o: "b2e", type: "mc", marks: 2, diff: 1,
@@ -1081,7 +1081,7 @@
       answer: 0,
       wrong: { 1: "A blockchain is distributed across many computers, not kept by one body.", 2: "Cheque clearing between banks is a traditional payment system.", 3: "Cryptocurrencies run on blockchains, but the blockchain is the record, not the currency." },
       why: "A blockchain is a distributed ledger: each block of transactions is linked to the last and copies are held across the network, so changing past entries is very difficult.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2e-05", o: "b2e", type: "mc", marks: 2, diff: 2,
@@ -1095,7 +1095,7 @@
       answer: 1,
       wrong: { 0: "Cryptocurrency holdings can be recorded; accounting is not the main financial risk.", 2: "Cryptocurrency payments are made online, so this is not a risk.", 3: "Deposit protection would reduce risk; in fact cryptocurrencies are not covered." },
       why: "Cryptocurrency prices are highly volatile. Holding them for months exposes Strandway to large swings in the value of what it has been paid.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2e-06", o: "b2e", type: "match", marks: 2, diff: 2,
@@ -1109,7 +1109,7 @@
       cols: ["Pays automatically when set terms are met", "Gives investment advice by algorithm", "Lets customers share bank data with other providers", "Makes payments from a phone"],
       answer: [1, 2, 0, 3],
       why: "Robo-advisers build portfolios by algorithm; open banking lets approved firms use a customer's bank data with consent; smart contracts run their own terms; mobile wallets pay from a phone.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2e-07", o: "b2e", type: "match", marks: 2, diff: 2,
@@ -1123,7 +1123,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "P2P lenders usually have no deposit protection and bear the borrowers' risk. Digital payments cut cross-border costs. Equity crowdfunding sells shares. Regulators still supervise fintech, and gaps are a concern.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2e-08", o: "b2e", type: "mc", marks: 2, diff: 2,
@@ -1132,7 +1132,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: a blockchain is checked across a network, not by one central body.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: automated scoring speeds decisions." },
       why: "AI scoring uses data such as transaction histories to decide in minutes. A blockchain is a distributed ledger, kept and verified by many participants.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2e-09", o: "b2e", type: "mc", marks: 2, diff: 1,
@@ -1146,7 +1146,7 @@
       answer: 3,
       wrong: { 0: "Digital platforms are targets for cyber attack: a real risk.", 1: "Some fintech services fall outside the protections of bank regulation: a real risk.", 2: "A platform can fail, leaving users' money or loans in difficulty: a real risk." },
       why: "Lower transaction costs are a benefit of fintech, not a risk. The risks are cyber attack, weaker protection and platform failure.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2e-10", o: "b2e", type: "mc", marks: 2, diff: 2,
@@ -1160,7 +1160,7 @@
       answer: 2,
       wrong: { 0: "Equity crowdfunding gives away shares, which the owners want to avoid.", 1: "A listing is far too costly for $80,000 and would also dilute control.", 3: "Commercial paper is only open to large companies with strong credit ratings." },
       why: "Peer-to-peer platforms lend to small businesses, often using their own credit scoring, and a loan leaves the owners' shares untouched.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2e-11", o: "b2e", type: "mc", marks: 2, diff: 1,
@@ -1174,7 +1174,7 @@
       answer: 0,
       wrong: { 1: "Smart contracts run on the network without approval from a central bank.", 2: "A blockchain record is very hard to alter, and no single party can change it alone.", 3: "Automatic payment is faster than posting and clearing a cheque." },
       why: "A smart contract carries out its coded terms automatically. If the code is wrong it pays wrongly just as automatically, and a payment recorded on a blockchain is hard to undo.",
-      rev: []
+      rev: ["fact"]
     },
     {
       id: "b2e-12", o: "b2e", type: "mr", marks: 2, diff: 2,
@@ -1189,7 +1189,7 @@
       answer: [0, 3],
       wrong: { 1: "A blockchain reduces the trust needed in records, but parties must still rely on each other to perform.", 2: "The technology records the deal; it does not fix the price of goods.", 4: "Currency risk on the payment remains unless it is hedged." },
       why: "A shared ledger lets every party see the same documents at once, cutting delays, and its tamper-evident record makes forged or duplicated documents harder.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2e-13", o: "b2e", type: "mc", marks: 2, diff: 2,
@@ -1203,7 +1203,7 @@
       answer: 3,
       wrong: { 0: "A sandbox encourages new products rather than banning them.", 1: "Compensation schemes are separate from sandboxes.", 2: "Sandboxes are open to new firms, not only those owned by banks." },
       why: "A sandbox lets new firms try out services in a controlled way, with safeguards, so regulators can learn about the risks before the products are widely sold.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2e-14", o: "b2e", type: "mc", marks: 2, diff: 2,
@@ -1217,7 +1217,7 @@
       answer: 2,
       wrong: { 0: "Instant payments speed up receipts; they do not lengthen customers' credit.", 1: "Every business still needs some cash balance for its payments.", 3: "Payment technology does not make suppliers pay interest." },
       why: "Instant payments remove delays in posting and clearing cheques, so cash arrives earlier and the company needs less finance for working capital.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [
@@ -1235,7 +1235,7 @@
           cols: ["Money market", "Capital market"],
           answer: [0, 1],
           why: "A four-month need is short-term, met in the money market. A 25-year asset needs long-term finance from the capital market: shares or long-term bonds.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-b2-01-2", type: "num", marks: 2, diff: 2,
@@ -1246,7 +1246,7 @@
             "Founders' holding = 8 million ÷ 17 million x 100 = 47.059%, which is 47.06%."
           ],
           why: "New shares sold to outsiders dilute existing holders. The founders fall from 80% to below half of the votes, so they lose control of general meetings.",
-          rev: []
+          rev: ["fact"]
         },
         {
           id: "mtq-b2-01-3", type: "num", marks: 2, diff: 1,
@@ -1257,7 +1257,7 @@
             "Interest yield = $5 ÷ $95 x 100 = 5.263%, which is 5.26%."
           ],
           why: "The interest yield is the annual coupon divided by the market price. A price below nominal value gives a yield above the 5% coupon rate.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-b2-01-4", type: "mc", marks: 2, diff: 2,
@@ -1271,7 +1271,7 @@
           answer: 0,
           wrong: { 1: "Interest is a legal obligation, due whether or not there is a profit.", 2: "Bondholders rank ahead of shareholders.", 3: "A ten-year bond must be repaid at redemption." },
           why: "Lenders have a contractual, prior claim, so they require less than shareholders, and tax relief on interest lowers the cost to the company further.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-b2-01-5", type: "mc", marks: 2, diff: 2,
@@ -1285,10 +1285,10 @@
           answer: 0,
           wrong: { 1: "The platform matches lenders and borrowers; it does not lend its own money, so the loan is not on its books.", 2: "Deposit protection covers bank deposits; money lent through P2P platforms is usually not covered.", 3: "Pellerin is a company, so its founders have limited liability unless they give personal guarantees." },
           why: "A P2P platform lends the lenders' own money directly to the borrower, so the lenders, not the platform or a bank, bear the credit risk.",
-          rev: []
+          rev: ["fact"]
         }
       ],
-      rev: []
+      rev: ["fact"]
     }
   ]
 };
