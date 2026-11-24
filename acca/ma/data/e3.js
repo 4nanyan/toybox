@@ -48,7 +48,8 @@
         { wrong: "Sales volume variance at standard contribution.", right: "Under absorption costing it is valued at standard profit per unit." },
         { wrong: "Selling price variance on budgeted units.", right: "It uses actual units sold, as the price was earned on them." },
         { wrong: "Leave out the fixed overhead volume variance.", right: "Absorption costing needs it, beside the expenditure variance." },
-        { wrong: "Add every variance to budgeted profit.", right: "Add the favourable ones and deduct the adverse ones." }
+        { wrong: "Add every variance to budgeted profit.", right: "Add the favourable ones and deduct the adverse ones." },
+        { wrong: "Work back by applying each variance as given.", right: "From actual profit back to standard profit on actual sales or budget, reverse each: deduct favourable, add back adverse." }
       ],
       check: {
         q: "Standard profit is $5 a unit. Budgeted sales were 1,000 units and actual sales 1,100 units. What is the sales volume profit variance?",
@@ -67,7 +68,8 @@
         { h: "Standard contribution on actual sales", t: "Actual units sold x standard contribution per unit. The selling price variance and the variable cost variances then give **actual contribution**." },
         { h: "Same variances", t: "Selling price, materials, labour and variable overhead variances are **the same** under both methods." },
         { h: "Fixed overhead", t: "Deduct **budgeted fixed overhead**, then the **fixed overhead expenditure variance** to reach actual fixed overhead. There is **no volume variance**: fixed overhead is not absorbed into units." },
-        { h: "Profit under the two methods", t: "With no change in inventory, actual profit is the same under both. If inventory rises, absorption profit is higher by the units added x fixed overhead absorption rate." }
+        { h: "Profit under the two methods", t: "With no change in inventory, actual profit is the same under both. If inventory rises, absorption profit is higher by the units added x fixed overhead absorption rate." },
+        { h: "Working back", t: "The middle line, **standard contribution on actual sales** (actual units x standard contribution), can be found from either end: from budget by the volume variance, or from actual contribution by reversing the price and variable cost variances." }
       ],
       visual: {
         kind: "compare", title: "The two operating statements",
@@ -102,7 +104,8 @@
         { wrong: "Marginal costing has a fixed overhead volume variance.", right: "Fixed overhead is not absorbed, so only the expenditure variance arises." },
         { wrong: "Sales volume variance at standard profit.", right: "Under marginal costing it is valued at standard contribution per unit." },
         { wrong: "Variable cost variances change with the method.", right: "Price, usage, rate and efficiency variances are the same under both." },
-        { wrong: "The two methods always give different profits.", right: "They give the same profit when inventory does not change." }
+        { wrong: "The two methods always give different profits.", right: "They give the same profit when inventory does not change." },
+        { wrong: "Use the fixed overhead expenditure variance in reaching contribution.", right: "Fixed overhead comes after actual contribution; leave its variance out when working to or from contribution." }
       ],
       check: {
         q: "Which subtotal does a standard marginal costing operating statement show before fixed overhead is deducted?",

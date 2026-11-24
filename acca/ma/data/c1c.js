@@ -236,6 +236,7 @@
         { h: "Overheads absorbed", t: "**Debit** work in progress control; **credit** production overhead control, with **OAR x actual activity**. This is the overhead that goes into the cost of units." },
         { h: "Under-absorbed balance", t: "A **debit balance** left on the account means actual overheads exceeded absorbed. **Debit** the statement of profit or loss (through an under-/over-absorbed overhead account); **credit** production overhead control." },
         { h: "Over-absorbed balance", t: "A **credit balance** means absorbed exceeded actual. **Debit** production overhead control; **credit** the statement of profit or loss." },
+        { h: "Reading the accounts", t: "In the under- and over-absorbed overhead account a **credit** entry is over-absorbed overhead and a **debit** entry under-absorbed. Actual hours = overhead absorbed ÷ OAR." },
         { h: "Other overheads", t: "Administration and selling overheads go to their own accounts and are written off to the statement of profit or loss in full. They never pass through work in progress." },
         { h: "The flow of cost", t: "Work in progress holds direct costs plus absorbed overhead; finished units move to **finished goods**, and sold units to **cost of sales**." }
       ],

@@ -157,7 +157,8 @@
         { wrong: "Automatic data costs nothing once installed.", right: "Subscriptions, storage, security, maintenance and the time to use it all go on." },
         { wrong: "Only money spent counts as a cost.", right: "Staff and management time is a cost too, often the largest one." },
         { wrong: "More data always means better decisions.", right: "Beyond what decisions use, it adds cost and overload with no benefit." },
-        { wrong: "Divide survey cost by questionnaires sent.", right: "Cost per response divides by usable replies, not by forms sent out." }
+        { wrong: "Divide survey cost by questionnaires sent.", right: "Cost per response divides by usable replies, not by forms sent out." },
+        { wrong: "All staff time spent on data is a capture cost.", right: "Recording and keying in is capture; later processing, analysis and reporting are costs of using the data." }
       ],
       check: {
         q: "Which of these is an indirect cost of capturing data?",

@@ -106,7 +106,8 @@
         { wrong: "Flex a semi-variable cost in full.", right: "Only its variable part moves; the fixed part stays the same." },
         { wrong: "Flex using the actual prices paid.", right: "A flexed budget keeps budgeted prices; price differences become variances." },
         { wrong: "A part-used step can be ignored.", right: "A step is needed in full once any part of it is used, so round up." },
-        { wrong: "Use a full cost per unit that includes fixed overhead.", right: "Strip out the fixed overhead per unit first; it is fixed in total." }
+        { wrong: "Use a full cost per unit that includes fixed overhead.", right: "Strip out the fixed overhead per unit first; it is fixed in total." },
+        { wrong: "A higher rate above a threshold applies to all units.", right: "Unless told otherwise, the extra rate applies only to the units above the threshold." }
       ],
       check: {
         q: "A cost is $8,000 a month plus $2 per unit. What is the flexed cost for 3,000 units?",

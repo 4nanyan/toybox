@@ -147,7 +147,8 @@
       traps: [
         { wrong: "A loss-making division means a poor manager.", right: "The loss may come from things the manager cannot control; judge the manager on controllable items." },
         { wrong: "All costs charged to a division are the manager's responsibility.", right: "Apportioned and head office decided costs are not." },
-        { wrong: "A rising ROI always shows improvement.", right: "It may only reflect assets ageing and being written down." }
+        { wrong: "A rising ROI always shows improvement.", right: "It may only reflect assets ageing and being written down." },
+        { wrong: "Adjust away every difference before comparing ROCE.", right: "Adjust only for what the manager does not control, such as accounting policies; pricing and cost decisions are the performance being judged." }
       ],
       check: {
         q: "Which cost should be left out when judging a branch manager?",

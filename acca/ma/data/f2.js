@@ -104,7 +104,8 @@
         { wrong: "Inventory period uses revenue.", right: "Inventory is held at cost, so divide by cost of sales." },
         { wrong: "Receivables period uses total sales.", right: "Cash sales create no receivables; use credit sales only." },
         { wrong: "More debt raises interest cover.", right: "More debt means more interest, so interest cover falls." },
-        { wrong: "Non-financial measures are soft extras.", right: "They often lead financial results and show why they change." }
+        { wrong: "Non-financial measures are soft extras.", right: "They often lead financial results and show why they change." },
+        { wrong: "Accept a ratio as worked out.", right: "Sense-check it against the business: fresh food held for 400 days, say, signals an error in the working." }
       ],
       check: {
         q: "Operating profit is $400,000 and interest payable is $50,000. What is the interest cover?",
