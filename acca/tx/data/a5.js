@@ -224,7 +224,7 @@
         3: "31 October 2028 is a later quarter day; 31 July 2028 comes first after the anniversary."
       },
       why: "For a late return, notice may be given up to the quarter day following the first anniversary of filing: 5 June 2028, then 31 July 2028.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "a5a-03", o: "a5a", type: "mc", marks: 2, diff: 3,
@@ -505,7 +505,7 @@
       answer: { value: 5100, dp: 0, unit: "£" },
       steps: ["Disputed tax of £10,500 is postponed.", "Undisputed tax due on time = £15,600 - £10,500 = £5,100."],
       why: "Only disputed tax can be postponed; tax the taxpayer accepts is paid by the normal due date.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "a5b-07", o: "a5b", type: "mc", marks: 2, diff: 2,
@@ -707,7 +707,7 @@
             3: "A review does not suspend payment, and the £1,200 she accepts is due on time in any case."
           },
           why: "A taxpayer who appeals may apply to postpone the disputed tax; the £1,200 she accepts is still paid by its normal due date.",
-          rev: ["fact"]
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-a5-01-5", type: "mr", marks: 2, diff: 2,
@@ -729,7 +729,7 @@
           rev: ["solve", "fact"]
         }
       ],
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     }
   ],
   cr: []

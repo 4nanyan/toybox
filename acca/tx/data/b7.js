@@ -400,8 +400,8 @@
       id: "b7b-07", o: "b7b", type: "match", marks: 2, diff: 2,
       stem: "Burak and Emilia Ortega are married and live together. Are the following statements true or false?",
       rows: [
-        "If they put a let flat into their joint names and make no declaration, the rent is taxed half on each of them.",
-        "The gift of the flat gives Burak a capital gain at market value.",
+        "If Burak gives Emilia a half share in a let flat he owns, so that it is in their joint names, and they make no declaration, the rent is taxed half on each of them.",
+        "Burak's gift of the half share in the flat to Emilia gives him a capital gain at market value.",
         "Emilia can get tax relief on personal pension contributions even with no earnings.",
         "Each of them has their own £500 dividend nil rate band."
       ],

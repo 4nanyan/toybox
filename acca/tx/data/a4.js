@@ -566,7 +566,7 @@
         "Each payment on account = £12,600 x 50% = £6,300."
       ],
       why: "Each POA is half of the previous year's income tax and class 4 NIC, less tax deducted at source.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "a4b-02", o: "a4b", type: "mc", marks: 2, diff: 1,
@@ -596,7 +596,7 @@
         "Balancing payment = £17,850 - £11,800 = £6,050, due 31 January 2027."
       ],
       why: "The balancing payment brings in the rest of the income tax and class 4 NIC and all the CGT on the shares.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "a4b-04", o: "a4b", type: "mc", marks: 2, diff: 2,
@@ -779,7 +779,7 @@
         3: "There is no 12-month rule; the limit is 60 days from completion."
       },
       why: "A UK resident who disposes of UK residential property with CGT to pay must file a CGT return and pay CGT on account within 60 days of completion; any balance is due on 31 January 2027.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "a4c-01", o: "a4c", type: "num", marks: 2, diff: 1,
@@ -791,7 +791,7 @@
         "Each instalment = £800,000 x 25% = £200,000."
       ],
       why: "A large company with a 12-month period pays a quarter of its estimated liability in each of four instalments.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "a4c-02", o: "a4c", type: "mc", marks: 2, diff: 2,
@@ -865,7 +865,7 @@
         3: "This is the normal date for a company that is not large."
       },
       why: "First instalment in month 7 (January 2026), then every 3 months up to the 14th of the 4th month after the period ends (July 2026): three instalments, each 3/9 of the liability.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "a4c-07", o: "a4c", type: "mr", marks: 2, diff: 2,
@@ -1223,7 +1223,7 @@
             "Less payments on account paid 2 x £9,000 = £18,000: balancing payment £9,200, due 31 January 2027."
           ],
           why: "The balancing payment settles the rest of the income tax and class 4 NIC, and all the CGT on the shares, after deducting what was actually paid on account.",
-          rev: ["fact"]
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-a4-01-3", type: "mc", marks: 2, diff: 2,
@@ -1236,7 +1236,7 @@
             3: "This repeats the 2025/26 POA; the 2026/27 POAs are based on the 2025/26 figures."
           },
           why: "Relevant amount for 2025/26 = £22,100 + £2,700 - £1,200 = £23,600; PAYE is far below 80% of the liability, so each 2026/27 POA is £23,600 x 50% = £11,800.",
-          rev: ["fact"]
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-a4-01-4", type: "num", marks: 2, diff: 1,
@@ -1264,7 +1264,7 @@
           rev: ["solve", "fact"]
         }
       ],
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     }
   ],
   cr: []

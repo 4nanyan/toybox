@@ -357,16 +357,16 @@
     },
     {
       id: "b5a-07", o: "b5a", type: "mc", marks: 2, diff: 2,
-      stem: "Rafael Wojcik's only income for 2025/26 is a property business profit of £14,570 from a let house, on which he paid mortgage interest of £3,000. His income tax on his taxable income is £400, and no tax was deducted at source. What is his position for 2025/26?",
+      stem: "Rafael Wojcik's only income for 2025/26 is a property business profit of £19,570 from a let house (before any deduction for finance costs), on which he paid mortgage interest of £3,000. His income tax on his taxable income is £1,400, and no tax was deducted at source. What is his income tax liability for 2025/26?",
       options: [
-        "A repayment of £200",
-        "A liability of £400",
-        "A liability of nil",
-        "A liability of £200"
+        "£1,400",
+        "£2,000",
+        "Nil",
+        "£800"
       ],
-      answer: 2,
-      wrong: { 0: "A tax reducer cannot create a repayment.", 1: "The mortgage interest gives a tax reducer, which is deducted from his tax.", 3: "This takes the tax from the reducer; a reducer can only bring the liability down, to nil at most." },
-      why: "The finance cost reducer of 20% of the £3,000 interest, £600, is more than the £400 of tax. A tax reducer brings the liability down to nil but no further, so no repayment arises.",
+      answer: 3,
+      wrong: { 0: "The mortgage interest gives a tax reducer, which is deducted from his tax.", 1: "The reducer is deducted from the tax, not added to it.", 2: "The relief is 20% of the interest, £600, not the whole £3,000." },
+      why: "The finance cost reducer is 20% of the £3,000 interest, £600. Liability = £1,400 - £600 = £800.",
       rev: ['fact']
     },
     {
@@ -716,7 +716,7 @@
       cols: ["True", "False"],
       answer: [1, 1, 0, 1],
       why: "The recipient gets a tax reducer, not more allowance, and a reducer cannot create a repayment; the transferor's allowance falls by £1,260. A recipient with taxable income over £37,700 is a higher rate taxpayer and cannot benefit.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "b5c-09", o: "b5c", type: "mc", marks: 2, diff: 2,
@@ -848,7 +848,7 @@
       answer: 1,
       wrong: { 0: "Her basic rate band is extended by £500, but all her income is already within it, so no tax changes.", 2: "Gift aid is never deducted from total income.", 3: "There is no tax reducer for gift aid." },
       why: "Basic rate relief is given by paying net; extending the bands only helps someone whose income reaches the higher rate band.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "b5d-06", o: "b5d", type: "num", marks: 2, diff: 2,
@@ -1038,7 +1038,7 @@
       answer: [0, 2],
       wrong: { 1: "The claimant pays only if they have the higher income.", 3: "It applies to unmarried partners too.", 4: "It uses adjusted net income, not taxable income." },
       why: "The charge falls on the higher-income partner, married or not, whoever claims the benefit, and at most equals the benefit received.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "b5e-07", o: "b5e", type: "mc", marks: 2, diff: 2,
@@ -1345,10 +1345,10 @@
             "Liability = £8,000 + £19,400 + £760 + £1,188 = £29,348."
           ],
           why: "The qualifying interest reduces non-savings income, gift aid extends the basic rate band and lowers adjusted net income, and each type of income is then taxed in order.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         }
       ],
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "mtq-b5-02", area: "b", o: ["b5c", "b5e", "b5f"],
@@ -1472,7 +1472,7 @@
         },
         {
           id: "cr-b5-01-2", type: "num", marks: 2, diff: 2,
-          stem: "For this task only, take Lerato's net income for 2025/26 as £112,000, with the gross pension contribution of £8,000 she has made. Calculate the additional gross personal pension contribution she would have needed to pay in 2025/26 to keep her full personal allowance. Give your answer to the nearest £.",
+          stem: "For this task only, take Lerato's net income for 2025/26 as £112,000; as in the computation, this is before any deduction for her pension contributions (personal pension contributions do not reduce net income). Her gross pension contribution of £8,000 is unchanged. Calculate the additional gross personal pension contribution she would have needed to pay in 2025/26 to keep her full personal allowance. Give your answer to the nearest £.",
           answer: { value: 4000, dp: 0, unit: "£" },
           steps: [
             "Adjusted net income = net income £112,000 - gross contribution £8,000 = £104,000.",

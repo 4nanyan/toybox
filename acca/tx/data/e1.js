@@ -265,7 +265,7 @@
         3: "This uses the first 12 months' share of profit; the second period is the last 6 months."
       },
       why: "Second period: 1 April 2025 to 30 September 2025, 6 months, in which the plant was bought. Profit £630,000 x 6/18 = £210,000, less AIA of £36,000 (within the limit of £1,000,000 x 6/12) = £174,000.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-12", o: "e1a", type: "match", marks: 2, diff: 2,
@@ -397,7 +397,7 @@
         "Total profits = trading profit £210,000 + interest £6,000 + property income £14,000 = £230,000."
       ],
       why: "Incorporation in the UK makes the company UK resident. Its total profits are all its income, trading profit, interest and rent alike, plus any chargeable gains.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-06", o: "e1b", type: "mc", marks: 2, diff: 2,
@@ -508,13 +508,13 @@
         "Total profits = trading profit £180,000 + interest £5,000 + gain £25,000 = £210,000."
       ],
       why: "A company incorporated abroad but centrally managed and controlled from the UK is UK resident, so its income and chargeable gains together form its total profits chargeable to corporation tax.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
     {
       id: "mtq-e1-01", area: "e", o: ["e1a", "e1b"],
-      scenario: "Narvondo Inc was incorporated in Country K, where it has a small office. Since it was formed, its board of directors has met in the UK, where all strategic decisions are taken. It trades in the UK and has a branch in Country K. To change its year end, it prepared accounts for the 15 months from 1 January 2025 to 31 March 2026. Figures for the 15 months are below. The new plant was second-hand and was bought on 15 February 2026; the company had no other plant.",
+      scenario: "Narvondo Inc was incorporated in Country K. Since it was formed, its board of directors has met in the UK, where all strategic decisions are taken. It trades only in the UK, from UK premises, and has no business outside the UK. To change its year end, it prepared accounts for the 15 months from 1 January 2025 to 31 March 2026. Figures for the 15 months are below. The new plant was second-hand and was bought on 15 February 2026; the company had no other plant.",
       table: {
         caption: "Narvondo Inc: 15 months to 31 March 2026",
         head: ["Item", "£"],
@@ -534,16 +534,16 @@
             "Yes, because its central management and control is in the UK",
             "No, because it is incorporated in Country K",
             "Yes, because it trades in the UK",
-            "No, because it has a branch in Country K"
+            "No, because a company incorporated abroad is UK resident only if it elects to be"
           ],
           answer: 0,
           wrong: {
             1: "A company incorporated abroad is UK resident if its central management and control is in the UK.",
             2: "Trading in the UK is not the residence test.",
-            3: "An overseas branch does not affect residence."
+            3: "Residence is not chosen by election: it follows from where central management and control is exercised."
           },
           why: "Incorporated abroad, the company is UK resident because its board meets and takes strategic decisions in the UK.",
-          rev: ['solve', 'fact']
+          rev: ['fact']
         },
         {
           id: "mtq-e1-01-2", type: "mc", marks: 2, diff: 1,

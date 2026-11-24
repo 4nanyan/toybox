@@ -1243,7 +1243,7 @@
       cols: ["Residence basis", "Source basis", "Relief from double taxation"],
       answer: [0, 1, 2],
       why: "Countries tax by residence (where the person lives) and by source (where income arises); where both apply, the same income is taxed twice, and a treaty relieves this, for example by giving one country the sole right to tax.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "a2d-05", o: "a2d", type: "mc", marks: 2, diff: 2,
@@ -1261,7 +1261,7 @@
         3: "Each country keeps its own tax law; the treaty sits alongside it."
       },
       why: "When residence and source rules overlap, the same income can be taxed twice. That extra cost deters cross-border trade and investment, so countries agree treaties that share taxing rights and relieve the double charge.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "a2d-06", o: "a2d", type: "mc", marks: 2, diff: 2,
@@ -1342,14 +1342,14 @@
       id: "a2d-11", o: "a2d", type: "match", marks: 2, diff: 2,
       stem: "Are the following statements about income that crosses borders true or false?",
       rows: [
-        "A UK resident individual is generally taxed on income that arises overseas.",
+        "Double taxation agreements usually include tie-breaker tests for a person who would be resident in both countries.",
         "Double taxation agreements usually provide for tax authorities to exchange information.",
         "Double taxation can arise when one country taxes by residence and another by source.",
         "Double taxation agreements can be made only between members of the European Union."
       ],
       cols: ["True", "False"],
       answer: [0, 0, 0, 1],
-      why: "Residence brings a UK resident's worldwide income into UK tax while the source country taxes income arising there, so the two bases overlap. Treaties, agreed between any two countries, also provide for exchange of information.",
+      why: "When one country taxes by residence and another by source, the two bases overlap. Treaties, agreed between any two countries, settle dual residence with tie-breaker tests and provide for exchange of information.",
       rev: ["fact"]
     },
     {
@@ -1400,7 +1400,7 @@
         3: "Both statements describe how treaties work."
       },
       why: "A double taxation agreement is a treaty between two countries. It allocates taxing rights where both countries' rules would tax the same income, and it has no effect on any other country.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "a2d-15", o: "a2d", type: "mc", marks: 2, diff: 2,

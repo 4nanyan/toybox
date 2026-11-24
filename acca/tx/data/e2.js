@@ -611,7 +611,7 @@
         3: "The other half of the proceeds must be deducted from the pool before the WDA."
       },
       why: "On selling an asset that had the 50% FYA, half the proceeds (£32,000) is a balancing charge and half is deducted from the special rate pool: (£150,000 − £32,000) x 6% = £7,080.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "e2b-06", o: "e2b", type: "num", marks: 2, diff: 1,
@@ -1077,7 +1077,7 @@
         2: "A carry-back claim cannot be restricted, and profits would stay above £50,000."
       },
       why: "Carried back, the loss cuts profits of £210,000 to £130,000, all within the marginal relief band, so it saves tax at an effective 26.5%. Carried forward it would save only 25%, and later.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "e2d-11", o: "e2d", type: "num", marks: 2, diff: 3,
@@ -1848,10 +1848,10 @@
             "Liability = £23,350 − £361 = £22,989."
           ],
           why: "TTP adds the other income and gains to trading profit and deducts the donation; the rate is set by augmented profits against limits shared with the one related 51% group company, and marginal relief reduces tax at the main rate.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         }
       ],
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "cr-e2-02", area: "e", o: ["e2d", "e2f"],
@@ -1908,7 +1908,7 @@
             "A carry-back that reduces this TTP to nil would repay all of it."
           ],
           why: "TTP of £180,000 lies between £50,000 and £250,000, with no related 51% group companies and no dividends, so tax is charged at 25% less marginal relief.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-e2-02-3", type: "write", marks: 4, diff: 2,
@@ -1928,7 +1928,7 @@
           rev: ['solve', 'fact']
         }
       ],
-      rev: ['fact']
+      rev: ['solve', 'fact']
     }
   ]
 };

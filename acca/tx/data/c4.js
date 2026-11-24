@@ -256,7 +256,7 @@
       answer: 2,
       wrong: { 0: "This is the lower quoted price only.", 1: "This adds a quarter of the difference, an old rule; the rule now adds half.", 3: "This is the higher quoted price." },
       why: "The value is the lower price plus half the difference: 736p + 1/2 x 8p = 740p, the mid-point of the two prices quoted that day.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "c4a-07", o: "c4a", type: "mc", marks: 2, diff: 2,
@@ -449,7 +449,7 @@
       answer: 1,
       wrong: { 0: "This takes the earliest shares first; the pool uses average cost.", 2: "This takes the latest shares first; the pool uses average cost.", 3: "This is the cost left in the pool after the sale." },
       why: "The pool holds 3,000 shares costing £7,200, an average of £2.40 a share, so 1,000 shares sold take £7,200 x 1,000 ÷ 3,000 = £2,400.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "c4b-10", o: "c4b", type: "num", marks: 2, diff: 2,
@@ -934,7 +934,7 @@
             "Total gain = £120 + £7,680 = £7,800."
           ],
           why: "The 30-day match comes first; the rest of the sale is taken from the pool at average cost.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c4-01-4", type: "num", marks: 2, diff: 1,
@@ -962,7 +962,7 @@
           rev: ['solve', 'fact']
         }
       ],
-      rev: ['fact']
+      rev: ['solve', 'fact']
     }
   ],
   cr: []

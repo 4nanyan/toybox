@@ -84,7 +84,7 @@
       answer: 2,
       wrong: { 0: "Four ties are needed by someone previously resident only at 16 to 45 days; at 91 to 120 days two are enough, and she has three.", 1: "Fewer than 183 days avoids automatic UK residence, but ties can still make her resident.", 3: "Residence is decided afresh each tax year; being resident last year only lowers the number of ties needed." },
       why: "No automatic test is met. She was previously resident and spent 91 to 120 days in the UK, so two ties are enough. She has three: family (her husband), accommodation (the home she uses) and 90-day (over 90 days in the UK in a previous year). No work or country tie.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "b1a-03", o: "b1a", type: "match", marks: 2, diff: 2,
@@ -154,7 +154,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: 183 days or more meets an automatic UK test, so ties do not matter; statement 1 is right.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: fewer than 16 days meets an automatic overseas test for someone resident in a previous three years." },
       why: "Someone UK resident in any of the previous three tax years who spends fewer than 16 days in the UK is automatically not resident. Spending 183 days or more makes a person automatically resident, whatever their ties.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "b1a-09", o: "b1a", type: "mc", marks: 2, diff: 2,

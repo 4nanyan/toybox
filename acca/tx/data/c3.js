@@ -472,7 +472,7 @@
     },
     {
       id: "c3b-15", o: "c3b", type: "num", marks: 2, diff: 2,
-      stem: "Adelaide Prowse owned her house for 14 years, making a gain of £336,000 on its sale in 2025/26. She lived there throughout, but for 4 of those years she let 35% of the house to a tenant while she lived in the rest, sharing occupation with the tenant. The let part was not her residence during those years. What is her letting relief? Give your answer to the nearest £.",
+      stem: "Adelaide Prowse owned her house for 14 years, making a gain of £336,000 on its sale in 2025/26. She lived there throughout, but for 4 of those years she let 35% of the house to a tenant while she lived in the rest, sharing occupation with the tenant. The let part was not her residence during those years, and none of the letting years fell in her final 9 months of ownership. What is her letting relief? Give your answer to the nearest £.",
       answer: { value: 33600, dp: 0, unit: "£" },
       steps: [
         "Gain on the let part = £336,000 x 35% x 4 ÷ 14 = £33,600.",

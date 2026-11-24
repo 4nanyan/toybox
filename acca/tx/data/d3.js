@@ -406,7 +406,7 @@
           answer: 0,
           wrong: { 1: "With no gifts in 2026/27, its unused exemption is brought forward too.", 2: "The annual exemptions for 2027/28 and 2026/27 are both available.", 3: "The small gifts exemption cannot cover part of a larger gift." },
           why: "The annual exemption for 2027/28 and the unused one for 2026/27 bring the PET to £40,000 - £6,000 = £34,000.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d3-01-3", type: "match", marks: 2, diff: 2,
@@ -415,7 +415,7 @@
           cols: ["Yes", "No"],
           answer: [0, 0, 0, 1],
           why: "Gifts of £200 are small gifts, gifts to a spouse are exempt and anyone may give £1,000 in view of a marriage. The nephew's gift will be a PET.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d3-01-4", type: "mc", marks: 2, diff: 2,
@@ -433,10 +433,10 @@
           answer: 1,
           wrong: { 0: "Taper relief applies only to death within seven years.", 2: "A PET is never charged at the lifetime rate.", 3: "The residence band applies only to the death estate." },
           why: "A PET survived by seven years becomes fully exempt.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         }
       ],
-      rev: ['fact']
+      rev: ['solve', 'fact']
     }
   ]
 };

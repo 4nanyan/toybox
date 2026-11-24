@@ -829,7 +829,7 @@
       answer: 1,
       wrong: { 0: "This leaves out the arrangement fee, which is a finance cost too.", 2: "This gives relief at 40%; the reducer is always at 20%.", 3: "This is 20% of the property profit, not of the finance costs." },
       why: "Mortgage interest and the arrangement fee are both finance costs of a residential letting. Reducer = 20% x (£3,900 + £250) = 20% x £4,150 = £830.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "b4d-04", o: "b4d", type: "mc", marks: 2, diff: 2,
@@ -853,7 +853,7 @@
       answer: [0, 1],
       wrong: { 2: "The shop is commercial: its interest is deducted in full from rents.", 3: "Agent's fees are ordinary expenses deducted in full.", 4: "Capital repayments are not deductible and give no reducer." },
       why: "Finance costs of residential lettings, including mortgage interest and arrangement fees, are not deducted from profit; they give a basic rate tax reducer.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "b4d-06", o: "b4d", type: "num", marks: 2, diff: 2,
@@ -865,7 +865,7 @@
         "Extra tax = £1,350 - £600 = £750."
       ],
       why: "Finance costs of a residential letting give relief only at 20% through the tax reducer, so an additional rate taxpayer loses relief at 45% - 20% = 25% of the costs.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "b4d-07", o: "b4d", type: "mc", marks: 2, diff: 2,
@@ -901,7 +901,7 @@
         "Tax reducer = 20% x (£4,000 + £600) = £920. Liability = £5,046 - £920 = £4,126."
       ],
       why: "Interest on a loan to buy furniture for a let house is a finance cost like the mortgage interest: neither is deducted from the profit, and both give the 20% tax reducer.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "b4d-10", o: "b4d", type: "match", marks: 2, diff: 2,
@@ -915,7 +915,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 1, 0],
       why: "Interest on residential lettings is not deducted from the property profit or from total income; it gives a tax reducer of 20% of the interest, cut from her income tax. A basic rate taxpayer gets 20% relief either way.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "b4d-11", o: "b4d", type: "mc", marks: 2, diff: 2,
@@ -953,7 +953,7 @@
       answer: 0,
       wrong: { 1: "This leaves out the interest on the furniture loan, which is a finance cost too.", 2: "This includes the capital repayment, which gives no relief at all.", 3: "This takes 20% of everything paid on the mortgage, capital included, and leaves out the furniture loan." },
       why: "Finance costs are the interest on the mortgage and on the furniture loan, £3,800 + £300 = £4,100. Capital repayments are not finance costs. Reducer = 20% x £4,100 = £820.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "b4d-15", o: "b4d", type: "num", marks: 2, diff: 3,
@@ -1038,7 +1038,7 @@
       answer: [0, 2],
       wrong: { 1: "The starting rate covers only savings within the first £5,000 of taxable income, so taxable non-savings income of £5,000 or more removes it.", 3: "Income in a nil rate band is still taxable income and uses up the band.", 4: "A higher rate taxpayer's savings nil rate band is £500." },
       why: "Savings within the first £5,000 of taxable income can use the 0% starting rate, and the savings nil rate band is £1,000, £500 or nil depending on the taxpayer's highest rate band.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "b4e-07", o: "b4e", type: "num", marks: 2, diff: 3,
@@ -1229,7 +1229,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "The £20,000 limit can all go into one kind of ISA. Unused allowance is lost. ISA income and gains are exempt, so ISA interest is not taxable income and uses no nil rate band.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "b4f-08", o: "b4f", type: "num", marks: 2, diff: 3,
@@ -1289,12 +1289,12 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "b4f-13", o: "b4f", type: "mc", marks: 2, diff: 3,
-      stem: "Jakub Soto bought £18,000 (nominal) of 5% gilts cum interest on 30 September 2025, with interest paid on 31 May and 30 November. He received the interest of £450 due on 30 November 2025; the seller had last received interest on 31 May 2025. Jakub still held the gilts on 5 April 2026. How much savings income from the gilts is taxed on Jakub in 2025/26?",
-      options: ["£450", "£300", "£150", "£750"],
-      answer: 2,
-      wrong: { 0: "This ignores his relief for the interest accrued to the seller.", 1: "This is the seller's accrued interest, for which he gets relief, not his own income.", 3: "This adds the accrued interest instead of deducting it." },
-      why: "Buying cum interest, he receives £18,000 x 5% x 6/12 = £450 but is relieved for the 4 months from 1 June to 30 September accrued to the seller, £18,000 x 5% x 4/12 = £300. Taxable = £450 - £300 = £150.",
+      id: "b4f-13", o: "b4f", type: "mc", marks: 2, diff: 2,
+      stem: "Jakub Soto holds £18,000 (nominal) of 5% gilts, with interest paid on 31 May and 30 November. In 2025/26 he received the interest of £450 paid on 30 November 2025; the next payment is due on 31 May 2026. He held the gilts throughout 2025/26. How much savings income from the gilts is taxed on Jakub in 2025/26?",
+      options: ["£450", "£900", "£375", "£0"],
+      answer: 0,
+      wrong: { 1: "This is a full year's interest; the 31 May 2025 payment fell in 2024/25 and the 31 May 2026 payment falls in 2026/27.", 2: "Interest is not time-apportioned to the tax year; it is taxed when received.", 3: "Interest on gilts is taxable savings income; only gains on gilts are exempt from capital gains tax." },
+      why: "Savings income is taxed on the receipts basis: the interest received in the tax year. The only payment received between 6 April 2025 and 5 April 2026 is on 30 November 2025: £18,000 x 5% x 6/12 = £450.",
       rev: ['fact']
     },
     {

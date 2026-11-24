@@ -707,7 +707,7 @@
       cols: ["Zero-rated", "Exempt"],
       answer: [1, 0, 1, 0],
       why: "Health services by registered practitioners and financial services are exempt; most food and passenger transport are zero-rated.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "f2c-05", o: "f2c", type: "mc", marks: 2, diff: 2,
@@ -787,7 +787,7 @@
       answer: 2,
       wrong: { 0: "Insurance broking is exempt.", 1: "Dental care by a registered dentist is exempt.", 3: "Financial services are exempt." },
       why: "Books are zero-rated: taxable at 0%, so the bookseller can register and reclaim input VAT. The others make exempt supplies.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "f2c-13", o: "f2c", type: "num", marks: 2, diff: 3,
@@ -994,7 +994,7 @@
         "Amara must charge VAT on the standard-rated assets: (£26,000 + £9,000) x 20% = £7,000."
       ],
       why: "Without the same kind of business being carried on, the sale is an ordinary sale of assets, and output VAT is due on them.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "f2e-04", o: "f2e", type: "mc", marks: 2, diff: 2,
@@ -1447,13 +1447,13 @@
           stem: "Are the following statements about Wexavella's VAT true or false?",
           rows: [
             "Wexavella must keep its VAT records, including copies of its invoices, for six years.",
-            "The goods for which the deposit was paid have no further VAT when delivered.",
+            "The goods for which the deposit was paid have a full price of £12,000 including VAT, and no further VAT is due when they are delivered.",
             "Wexavella's VAT invoices must show its customers' VAT numbers.",
             "Repairs to the managing director's car would carry reclaimable VAT."
           ],
           cols: ["True", "False"],
           answer: [0, 1, 1, 0],
-          why: "VAT records are kept for six years. The balance has its own tax point on delivery or invoice. Invoices show the supplier's VAT number. Repairs to a car with business use are reclaimable.",
+          why: "VAT records are kept for six years. The deposit covers only £2,400 of the £12,000 price: the balance of £9,600, with VAT of £1,600, has its own tax point on delivery or invoice. Invoices show the supplier's VAT number. Repairs to a car with business use are reclaimable.",
           rev: ['fact']
         }
       ],

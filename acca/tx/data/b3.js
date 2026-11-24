@@ -590,7 +590,7 @@
       answer: 2,
       wrong: { 0: "This taxes the year ending in 2026/27, the old current year basis.", 1: "This taxes the later year's accounts in full.", 3: "This takes half of each year instead of apportioning by months." },
       why: "2026/27: April to October 2026 is 7/12 x £30,000 = £17,500; November 2026 to March 2027 is 5/12 x £42,000 = £17,500. Total £35,000.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     // b3b: the badges of trade
     {
@@ -1994,10 +1994,10 @@
           cols: ["True", "False"],
           answer: [0, 1, 1, 0],
           why: "Emeric: £21,000 (half of £42,000 for April to September) + 2/5 x £48,000 (£19,200) = £40,200. Only the joiner starts a new trade for tax; the others carry on. An LLP, like a partnership, is transparent: each member is taxed on their own share as trading income.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         }
       ],
-      rev: ['fact']
+      rev: ['solve', 'fact']
     }
   ],
   cr: [
@@ -2096,10 +2096,10 @@
             "Liability = £14,632 + £0 + £1,181 = £15,813."
           ],
           why: "The personal allowance is set against non-savings income first; savings and dividends sit on top, with their nil rate bands taxed at 0% but still using the bands.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         }
       ],
-      rev: ['fact']
+      rev: ['solve', 'fact']
     }
   ]
 };

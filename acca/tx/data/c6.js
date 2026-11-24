@@ -167,7 +167,7 @@
         "Cost of the new factory = £440,000 - £186,000 = £254,000."
       ],
       why: "With full reinvestment, the whole gain is deducted from the cost of the replacement, so no tax is paid now.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "c6a-02", o: "c6a", type: "mc", marks: 2, diff: 2,
@@ -343,7 +343,7 @@
         "Son's cost = £340,000 - £215,000 = £125,000."
       ],
       why: "On an outright gift with gift relief, the receiver's cost is market value less the whole gain, which equals the giver's original cost.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "c6b-02", o: "c6b", type: "mc", marks: 2, diff: 2,
@@ -437,7 +437,7 @@
       answer: 0,
       wrong: { 1: "The threshold is 5%, not 10%.", 2: "The threshold is 5%, not 25%.", 3: "The giver need not control the company; 5% of the votes is enough." },
       why: "Quoted shares qualify only if the trading company is the giver's personal company, in which the giver can exercise at least 5% of the voting rights.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "c6b-10", o: "c6b", type: "mc", marks: 2, diff: 2,

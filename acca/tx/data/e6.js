@@ -104,7 +104,7 @@
         "Repayment = £75,000 - £54,550 = £20,450."
       ],
       why: "A carry-back claim reduces the previous year's total profits. The first £50,000 removes profit taxed at 25% and the next £30,000 profit in the marginal band at 26.5%: £12,500 + £7,950 = £20,450.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "e6a-05", o: "e6a", type: "num", marks: 2, diff: 3,
