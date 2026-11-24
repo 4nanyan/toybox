@@ -582,6 +582,16 @@
           ['f3', 'F3', 1, 'Valuing debt and preference shares'], ['f4', 'F4', 3, 'Market efficiency in practice'], ['g1', 'G1', 2, 'Currency and interest rate risk'],
           ['g2', 'G2', 3, 'Why exchange and interest rates move'], ['g3', 'G3', 4, 'Hedging currency risk'], ['g4', 'G4', 2, 'Hedging interest rate risk']
         ];
+  // ACCA TX-UK, the same way (acca/tx/data/outcomes.js)
+  const ACCA_TX_PARTS = [
+          ['a1','A1',2,'What tax is for'],['a2','A2',5,'Tax law, HMRC and ethics'],['a3','A3',2,'Self-assessment and tax returns'],['a4','A4',4,'Deadlines, payments and records'],['a5','A5',2,'Compliance checks and appeals'],['a6','A6',1,'Interest and penalties'],
+          ['b1','B1',1,'Who pays UK income tax'],['b2','B2',5,'Employment income and benefits'],['b3','B3',8,'Trading profits, losses and partners'],['b4','B4',6,'Property and investment income'],['b5','B5',6,'The income tax computation'],['b6','B6',3,'National insurance contributions'],['b7','B7',3,'Pensions and income tax planning'],
+          ['c1','C1',2,'What capital gains tax covers'],['c2','C2',5,'Working out gains and losses'],['c3','C3',2,'Chattels and the family home'],['c4','C4',4,'Gains on shares'],['c5','C5',2,'Capital gains tax payable'],['c6','C6',3,'Gains reliefs and planning'],
+          ['d1','D1',4,'Transfers of value'],['d2','D2',4,'Tax on lifetime gifts and on death'],['d3','D3',2,'Exemptions and planning'],['d4','D4',1,'Paying inheritance tax'],
+          ['e1','E1',2,'Accounting periods and residence'],['e2','E2',6,'Taxable total profits'],['e3','E3',4,'Company chargeable gains'],['e4','E4',1,'The corporation tax computation'],['e5','E5',2,'Groups of companies'],['e6','E6',1,'Corporation tax planning'],
+          ['f1','F1',3,'Registering for VAT'],['f2','F2',7,'Working out VAT'],['f3','F3',1,'VAT special schemes']
+        ];
+  const ACCA_TX_LIVE = [];
   const ACCA_FM_LIVE = ['a1', 'a2', 'a3', 'a4', 'b1', 'b2', 'b3', 'c1', 'c2', 'c3', 'd1', 'd2', 'd3', 'd4', 'e1', 'e2', 'e3', 'e4', 'e5', 'f1', 'f2', 'f3', 'f4', 'g1', 'g2', 'g3', 'g4'];
   const ACCA_PM_LIVE = ['a1', 'a2', 'a3', 'b1', 'b2', 'b3', 'b4', 'b5', 'c1', 'c2', 'c3', 'c4', 'c5', 'c6', 'd1', 'd2', 'd3', 'd4', 'd5', 'd6', 'd7', 'e1', 'e2', 'e3'];
   const ACCA_AA_LIVE = ['a1', 'a2', 'a3', 'a4', 'b1', 'b2', 'b3', 'b4', 'b5', 'b6', 'c1', 'c2', 'c3', 'c4', 'c5', 'c6', 'd1', 'd2', 'd3', 'd4', 'd5', 'd6', 'd7', 'e1', 'e2', 'e3', 'e4', 'e5'];
@@ -1000,6 +1010,13 @@
             href: `acca/fm/study/?set=${id}`, soon: !ACCA_FM_LIVE.includes(id), title: { en: `${code} · ${title}` } })),
           name: { en: 'Financial Management (FM)', fr: 'Financial Management (FM)', 'zh-Hans': 'Financial Management (FM)', ja: 'Financial Management (FM)', ko: 'Financial Management (FM)', de: 'Financial Management (FM)' },
           desc: { en: 'Applied Skills · working capital, investment appraisal, finance, risk', fr: 'Compétences appliquées · fonds de roulement, investissements, financement, risques', 'zh-Hans': '应用技能 · 营运资本、投资评估、融资、风险', ja: '応用スキル · 運転資本、投資評価、資金調達、リスク', ko: '응용 기술 · 운전자본, 투자 평가, 자금 조달, 위험', de: 'Angewandte Fähigkeiten · Working Capital, Investitionsrechnung, Finanzierung, Risiko' }
+        },
+        {
+          id: 'acca-tx', href: 'acca/tx/', group: 'papers',
+          parts: ACCA_TX_PARTS.map(([id, code, total, title], i) => ({ kind: 'outcomes', n: i + 1, total, storageKey: `acca-tx-${id}-v1`,
+            href: `acca/tx/study/?set=${id}`, soon: !ACCA_TX_LIVE.includes(id), title: { en: `${code} · ${title}` } })),
+          name: { en: 'Taxation (TX-UK)', fr: 'Taxation (TX-UK)', 'zh-Hans': 'Taxation (TX-UK)', ja: 'Taxation (TX-UK)', ko: 'Taxation (TX-UK)', de: 'Taxation (TX-UK)' },
+          desc: { en: 'Applied Skills · income tax, capital gains, inheritance tax, corporation tax, VAT', fr: 'Compétences appliquées · impôt sur le revenu, plus-values, droits de succession, impôt sur les sociétés, TVA', 'zh-Hans': '应用技能 · 个人所得税、资本利得税、遗产税、公司税、增值税', ja: '応用スキル · 所得税、キャピタルゲイン税、相続税、法人税、付加価値税', ko: '응용 기술 · 소득세, 자본이득세, 상속세, 법인세, 부가가치세', de: 'Angewandte Fähigkeiten · Einkommensteuer, Veräußerungsgewinne, Erbschaftsteuer, Körperschaftsteuer, Umsatzsteuer' }
         }
       ]
     }

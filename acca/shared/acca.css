@@ -320,6 +320,8 @@ body.fx-open { overflow: hidden; }
 .fx-t { border-collapse: collapse; font-size: 12px; font-variant-numeric: tabular-nums; width: 100%; }
 .fx-t th, .fx-t td { padding: 5px 7px; text-align: right; white-space: nowrap; }
 .fx-t thead th { position: sticky; top: 0; background: var(--surface-2); color: var(--text-2); }
+.fx-tax th, .fx-tax td { white-space: normal; text-align: left; vertical-align: top; }
+.fx-tax th { width: 55%; font-weight: 500; color: var(--text-2); }
 .fx-t tbody th { color: var(--text-2); background: var(--surface-2); position: sticky; left: 0; }
 .fx-t tbody tr:nth-child(5n) > * { border-bottom: 1px solid var(--line); }
 .aq-stem:has(.aq-table, .aq-chart) .aq-ask { font-size: 16px; }

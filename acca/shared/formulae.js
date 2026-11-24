@@ -45,6 +45,8 @@
     ['Expected value', [`EV = ${S}px`]]
   ];
   const PAPER_ID = document.body && document.body.dataset.paper, PM = PAPER_ID === 'pm', FM = PAPER_ID === 'fm';
+  // TX (data-paper="tx"): the tax rates and allowances the exam gives, from acca/tx/data/rates.js (window.ACCA_TX_RATES)
+  const TX = PAPER_ID === 'tx' && window.ACCA_TX_RATES;
   const sub = x => `<sub>${x}</sub>`;
   const FM_FORMULAE = [
     ['Economic order quantity', [`EOQ = ${root(frac('2C<sub>o</sub>D', 'C<sub>h</sub>'))}`]],
@@ -78,15 +80,20 @@
       <tbody>${rows.map(z => `<tr><th>${z.toFixed(1)}</th>${cols.map(c => `<td>${f4(area(z + c))}</td>`).join('')}</tr>`).join('')}</tbody></table></div></section>`;
   }
   let sheet = null;
+  function taxSheet(R) {
+    return `<p class="fx-note">${esc(R.intro || '')} ${esc(R.financeAct || '')}, tax year ${esc(R.taxYear || '')}.</p>` + (R.sections || []).map((sec, i) =>
+      `<section class="fx-sec" id="fx-t${i}"><h3>${esc(sec.title)}</h3>${sec.note ? `<p class="fx-note">${esc(sec.note)}</p>` : ''}<div class="fx-scroll"><table class="fx-t fx-tax"><tbody>${(sec.rows || []).map(r =>
+        `<tr>${r.map((c, j) => (j ? `<td>${esc(c)}</td>` : `<th>${esc(c)}</th>`)).join('')}</tr>`).join('')}</tbody></table></div></section>`).join('');
+  }
   function build() {
     const el = document.createElement('div');
     el.className = 'fx-sheet'; el.setAttribute('role', 'dialog'); el.setAttribute('aria-modal', 'true'); el.setAttribute('aria-labelledby', 'fx-h'); el.lang = 'en';
-    el.innerHTML = `<div class="fx-in"><header class="fx-head"><h2 id="fx-h">${PM ? 'Formulae' : 'Formulae and tables'}</h2><button type="button" class="icon-btn" id="fx-close" aria-label="Close">
+    el.innerHTML = `<div class="fx-in"><header class="fx-head"><h2 id="fx-h">${TX ? 'Tax rates and allowances' : PM ? 'Formulae' : 'Formulae and tables'}</h2><button type="button" class="icon-btn" id="fx-close" aria-label="Close">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header>
-      ${PM ? '' : `<nav class="fx-tabs"><a href="#fx-f">Formulae</a><a href="#fx-pv">Present value</a><a href="#fx-an">Annuity</a>${FM ? '' : '<a href="#fx-nd">Normal</a>'}</nav>`}
+      ${PM || TX ? '' : `<nav class="fx-tabs"><a href="#fx-f">Formulae</a><a href="#fx-pv">Present value</a><a href="#fx-an">Annuity</a>${FM ? '' : '<a href="#fx-nd">Normal</a>'}</nav>`}
       <div class="fx-body">
-        <section class="fx-sec" id="fx-f"><h3>Formulae</h3>${(PM ? PM_FORMULAE : FM ? FM_FORMULAE : FORMULAE).map(([h, lines]) => `<div class="fx-f"><h4>${esc(h)}</h4>${lines.map(l => `<p>${l}</p>`).join('')}</div>`).join('')}<p class="fx-note">${PM ? PM_KEY : FM ? FM_KEY : KEY}</p></section>
-        ${PM ? '' : `<div id="fx-pv">${discountTable('Present value of 1', 'The value today of 1 received after n periods at a discount rate r: (1 + r)<sup>−n</sup>', pv)}</div>
+        ${TX ? taxSheet(TX) : `<section class="fx-sec" id="fx-f"><h3>Formulae</h3>${(PM ? PM_FORMULAE : FM ? FM_FORMULAE : FORMULAE).map(([h, lines]) => `<div class="fx-f"><h4>${esc(h)}</h4>${lines.map(l => `<p>${l}</p>`).join('')}</div>`).join('')}<p class="fx-note">${PM ? PM_KEY : FM ? FM_KEY : KEY}</p></section>`}
+        ${PM || TX ? '' : `<div id="fx-pv">${discountTable('Present value of 1', 'The value today of 1 received after n periods at a discount rate r: (1 + r)<sup>−n</sup>', pv)}</div>
         <div id="fx-an">${discountTable('Present value of an annuity of 1', 'The value today of 1 received at the end of each of n periods at a discount rate r: (1 − (1 + r)<sup>−n</sup>) / r', annuity)}</div>
         ${FM ? '' : `<div id="fx-nd">${normalTable()}</div>`}`}
       </div></div>`;

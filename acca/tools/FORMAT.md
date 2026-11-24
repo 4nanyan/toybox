@@ -326,3 +326,20 @@ the tables' 3-decimal factors (or are given). MA and FR's calculation rules appl
   discussion; WACC with CAPM and the dividend growth model; receivables or inventory policy (EOQ, discounts, factoring);
   cash management (Miller-Orr, cash budgets); financing choices (rights issue, debt, gearing, EPS effects); lease or
   buy; capital rationing; sensitivity analysis.
+
+## TX (Taxation, UK variant)
+
+The exam (ACCA's TX-UK syllabus and study guide, June 2026 to June 2027; examinable documents and tax tables for
+exams from 1 June 2026 to 31 March 2027 and June 2027: Finance Act 2025, tax year 2025/26; read 2026-11-24, UTC): 180
+minutes, 100 marks, pass mark 50%. Section A: 15 objective test questions of 2 marks. Section B: 3 objective test
+cases of 10 marks. Section C: one constructed-response question of 10 marks (any area) and two of 15 marks, one on
+income tax (area B) and one on corporation tax (area E): `crMarksList: [10, 15, 15]`, `crAreas: ['abcdef', 'b', 'e']`
+(one entry per size: entry i names the areas of question i; check_paper.js enforces it). The exam gives the tax rates
+and allowances in acca/tx/data/rates.js (facts from ACCA's TX-UK tax tables), shown by acca/shared/formulae.js on
+TX's pages; content uses exactly those figures, and anything not in the table (e.g. the trading allowance, class 2
+NIC, which are outside the syllabus) is not used. Money in £, workings to the nearest £ (the table's first
+supplementary instruction), apportionments to the nearest month, the tax year 2025/26 and company accounting periods
+ending in the financial year 2025 unless an item says otherwise. MA and FR's calculation rules apply.
+- Section C questions mix `fill` computations (an income tax, corporation tax, CGT, IHT or VAT computation to
+  complete, every total adding up) and short `write` explanations where TX asks for them (e.g. advice, the reason for
+  a treatment), with marking guides of 1-mark points; most marks are for computations, as in TX.

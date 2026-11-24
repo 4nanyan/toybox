@@ -20,7 +20,8 @@
     { id: 'fr', code: 'FR', name: 'Financial Reporting', path: 'fr/' },
     { id: 'aa', code: 'AA', name: 'Audit and Assurance', path: 'aa/' },
     { id: 'pm', code: 'PM', name: 'Performance Management', path: 'pm/' },
-    { id: 'fm', code: 'FM', name: 'Financial Management', path: 'fm/' }
+    { id: 'fm', code: 'FM', name: 'Financial Management', path: 'fm/' },
+    { id: 'tx', code: 'TX', name: 'Taxation (UK)', path: 'tx/' }
   ];
   const PAPER = (document.body && document.body.dataset.paper) || 'bt';
   // Review items of a paper: its parts' storage keys are acca-<paper>-<part>-v1
