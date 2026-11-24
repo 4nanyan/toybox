@@ -2064,6 +2064,11 @@ speaker's own range and draws it over the tone shapes as said (Chao's numbers 55
 Tested in headless Chromium with a synthetic rising voice given as the microphone (the line rises over a 4th tone's
 falling shape) and a stored record of 3 taken for 2 (the pair is named). Not tested: a real microphone, a phone,
 Safari; after a right answer the drill moves on by itself, so the microphone is mostly used after a miss.
+Fix (same day, after "it does not work" on the owner's iPhone home-screen app; cause not seen on the device): the
+audio context is now made and woken inside the tap (iOS keeps one started later suspended, so it hears silence), the
+word read aloud is stopped before the microphone opens, quieter microphones count (level 0.004, correlation 0.5), and a
+failure says why (refused, no microphone, silence) with the browser's error name. Once the learner has used the
+microphone, the drill no longer moves on by itself after a right answer.
 
 
 Why: the owner knows many words but reads them by their pinyin letters without the tones, and is corrected for it
