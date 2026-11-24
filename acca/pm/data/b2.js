@@ -302,10 +302,10 @@
     },
     {
       id: "b2a-12", o: "b2a", type: "mc", marks: 2, diff: 2,
-      stem: "Consider these two statements. (1) For the same price, a 25% margin gives a lower target cost than a 25% mark-up. (2) A target cost gap is the target cost less the estimated cost. Which is correct?",
+      stem: "Consider these two statements. (1) For the same price, a 25% margin gives a lower target cost than a 25% mark-up. (2) A target cost gap is the amount by which the target cost is above the estimated cost. Which is correct?",
       options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
       answer: 0,
-      wrong: { 1: "Statement 2 has the sign the wrong way round: the gap is estimated cost less target cost.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: price × 0.75 is less than price ÷ 1.25." },
+      wrong: { 1: "Statement 2 is the wrong way round: the gap is the amount by which the estimated cost is above the target cost.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: price × 0.75 is less than price ÷ 1.25." },
       why: "At a $100 price, a 25% margin gives $75 and a 25% mark-up gives $80, so statement 1 holds. The gap is how far the estimated cost is above the target cost.",
       rev: []
     },
@@ -430,11 +430,11 @@
         "Target costing can work for a highly standardised service.",
         "Service costs are mostly direct materials, so the main lever is cheaper materials.",
         "Variability makes it hard to set a standard cost per unit of service.",
-        "Because services are perishable, their cost is largely the cost of capacity."
+        "Because services are perishable, capacity not used at the time is lost."
       ],
       cols: ["True", "False"],
       answer: [0, 1, 0, 0],
-      why: "A standard service can be defined and priced. Service costs are mostly labour and overhead, not materials. Variability removes the standard unit. Perishability means capacity costs dominate.",
+      why: "A standard service can be defined and priced. Service costs are mostly labour and overhead, not materials. Variability removes the standard unit. Perishability means unused capacity cannot be stored for later.",
       rev: []
     },
     {
@@ -698,11 +698,11 @@
         },
         {
           id: "mtq-b2-01-2", type: "mc", marks: 2, diff: 2,
-          stem: "How does the estimated cost of a Brewline compare with its target cost?",
-          options: ["$12.00 below target", "$10.62 below target", "$6.00 above target", "$2.00 below target"],
+          stem: "What is the estimated cost of a Brewline as currently designed?",
+          options: ["$156.00", "$166.00", "$174.00", "$144.00"],
           answer: 2,
-          wrong: { 0: "This charges overhead as $12 a machine instead of $12 per labour hour.", 1: "This treats the 30% as a mark-up on cost, giving a target of $184.62.", 3: "This leaves out the $8 of packaging." },
-          why: "Estimated cost = $96 + 2.5 × $16 + 2.5 × $12 + $8 = $96 + $40 + $30 + $8 = $174. Target cost $168, so the estimate is $6 above target: a gap of $6.",
+          wrong: { 0: "This charges overhead as $12 a machine instead of $12 per labour hour.", 1: "This leaves out the $8 of packaging.", 3: "This leaves out the production overhead." },
+          why: "Estimated cost = $96 + 2.5 × $16 + 2.5 × $12 + $8 = $96 + $40 + $30 + $8 = $174. It is compared with the target cost to find the gap to close.",
           rev: []
         },
         {

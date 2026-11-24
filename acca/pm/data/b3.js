@@ -410,9 +410,9 @@
     {
       id: "b3b-12", o: "b3b", type: "mc", marks: 2, diff: 3,
       stem: "Hewlin Ltd's product has a life-cycle cost of $30 a unit based on sales of 50,000 units. Of its costs, $500,000 are fixed over the life and the rest vary with units sold. If lifetime sales are only 40,000 units, what will the life-cycle cost per unit be?",
-      options: ["$37.50", "$32.50", "$30.00", "$24.00"],
+      options: ["$37.50", "$32.50", "$30.00", "$42.50"],
       answer: 1,
-      wrong: { 0: "This spreads the whole $1,500,000 over 40,000 units, treating all cost as fixed.", 2: "This ignores that the fixed costs are spread over fewer units.", 3: "This scales all costs down with volume, treating all cost as variable." },
+      wrong: { 0: "This spreads the whole $1,500,000 over 40,000 units, treating all cost as fixed.", 2: "This ignores that the fixed costs are spread over fewer units.", 3: "This adds the fixed cost per unit at 40,000 units ($12.50) to the old $30, which already included fixed cost." },
       why: "Total cost = 50,000 × $30 = $1,500,000, of which $1,000,000 is variable: $20 a unit. At 40,000 units: $500,000 ÷ 40,000 + $20 = $12.50 + $20 = $32.50.",
       rev: []
     },
@@ -646,7 +646,7 @@
             "It shows whether lifetime revenue covers all costs before the $600,000 is committed",
             "It makes the sales forecast of 80,000 units certain",
             "It means the decommissioning cost need not be paid",
-            "It lets prices be judged against the full cost of $37.75 rather than production cost alone",
+            "It lets prices be judged against the full cost per unit over the life, not production cost alone",
             "It removes the need for Valdane's annual accounts"
           ],
           answer: [0, 3],
@@ -661,7 +661,7 @@
             "Its life-cycle cost per unit is higher than its variable production cost per unit.",
             "With the same fixed costs, higher lifetime sales would lower its life-cycle cost per unit.",
             "The $600,000 can be left out because it is spent before launch.",
-            "The decommissioning cost belongs in the forecast only from year 4."
+            "The decommissioning cost need only be planned for once year 4 begins."
           ],
           cols: ["True", "False"],
           answer: [0, 0, 1, 1],
