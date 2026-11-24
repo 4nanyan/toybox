@@ -1,7 +1,10 @@
 // ACCA exam prep: a lesson as a deck of cards (acca/tools/FORMAT.md, "Lessons as a deck"). One idea per card, swiped
 // or stepped with Next: the big idea, the key points, the picture (a model, a comparison, a process or a curve drawn
-// in the page), the terms as flip cards (recall first, then read), the worked example one step per tap, the traps as
-// wrong -> right, and a quick check. Everything is drawn here: no images, no requests.
+// in the page), the terms as flip cards (recall first, then read), the worked example one step per tap (the learner
+// says the next step first), the traps as wrong -> right, the key points again from memory (their headings, each
+// opening to its text: retrieval after the other cards have come between, the testing effect, Roediger and Karpicke
+// 2006), and a quick check. An unfinished lesson opens at the card it was left on. Everything is drawn here: no
+// images, no requests.
 (() => {
   'use strict';
   const E = window.AccaEngine;
@@ -152,9 +155,15 @@
     if (L.example) cards.push({ k: 'example', html: `<p class="lc-kicker">${icon('search', 'ic sm')} Worked example</p><div class="lc-case">${esc(L.example.scenario)}</div>
       <ol class="lc-steps">${L.example.steps.map((s, i) => `<li${i ? ' hidden' : ''}>${esc(s)}</li>`).join('')}</ol>
       <p class="lc-answer" hidden>${icon('flag', 'ic sm')} ${esc(L.example.answer)}</p>
+      <p class="lc-hint lc-predict">Say what the next step should be, then tap.</p>
       <button type="button" class="btn-soft lc-more">Next step</button>` });
     if (L.traps && L.traps.length) cards.push({ k: 'traps', html: `<p class="lc-kicker">${icon('warning', 'ic sm')} Watch out</p><ul class="lc-traps">${L.traps.map(t => typeof t === 'string'
       ? `<li><p class="lc-right">${rich(t)}</p></li>` : `<li><p class="lc-wrong"><span>Trap</span>${rich(t.wrong)}</p><p class="lc-right"><span>In fact</span>${rich(t.right)}</p></li>`).join('')}</ul>` });
+    // From memory: the key points' headings, each opening to its text (said first, then checked); only points with
+    // a heading can be asked this way, and at least two of them
+    const cued = points.map((p, i) => ({ p, n: i + 1 })).filter(x => x.p.h && x.p.t);
+    if (cued.length >= 2) cards.push({ k: 'recall', html: `<p class="lc-kicker">${icon('cycle', 'ic sm')} From memory</p><p class="lc-hint">Say each key point without looking, then tap to check.</p>
+      <div class="lc-recall">${cued.map(x => `<button type="button" class="lc-rc" aria-expanded="false"><span class="lc-num">${x.n}</span><span class="rc-h">${esc(x.p.h)}</span><span class="rc-t">${rich(x.p.t)}</span></button>`).join('')}</div>` });
     const c = L.check;
     cards.push({ k: 'check', html: `${c ? `<p class="lc-kicker">${icon('target', 'ic sm')} Quick check</p><p class="lc-q">${esc(c.q)}</p>
       <div class="lc-opts">${c.options.map((x, i) => `<button type="button" class="ac-opt" data-i="${i}"><span class="ac-key" aria-hidden="true">${'ABC'[i]}</span><span class="ac-txt">${esc(x)}</span></button>`).join('')}</div>
@@ -174,6 +183,12 @@
     // card; cards change by Next, Back, the dots and the arrow keys
     const rail = box.querySelector('.deck-rail'), secs = Array.from(rail.children);
     let cur = -1;
+    // An unfinished lesson opens at the card it was left on (kept on this device, per paper: { outcome: [card,
+    // cards] }); one read through to its last card starts from the top the next time. Not when the lesson is opened
+    // at a named card (a look back from a question)
+    const KEY = window.Acca && o.id && !opts.start ? `acca-${Acca.PAPER}-lesson-v1` : null;
+    const kept = () => { const m = KEY && Acca.get(KEY); return m && typeof m === 'object' && !Array.isArray(m) ? m : {}; };
+    const keep = i => { if (!KEY) return; const m = kept(); if (i > 0 && i < cards.length - 1) m[o.id] = [i, cards.length]; else delete m[o.id]; Acca.put(KEY, m); };
     const still = () => window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
     const place = (i, dx, anim) => {
       rail.style.transition = anim && !still() ? 'transform .32s cubic-bezier(.2,.8,.2,1)' : 'none';
@@ -188,7 +203,7 @@
       if (i === cur) return;
       // (a sound for each card turned, not for the first one shown)
       if (cur >= 0 && window.Acca && Acca.sound) Acca.sound.page();
-      cur = i;
+      cur = i; keep(i);
       secs.forEach((sec, k) => { sec.setAttribute('aria-hidden', String(k !== i)); if (k === i) sec.removeAttribute('inert'); else sec.setAttribute('inert', ''); });
       dots.forEach((d, k) => { d.classList.toggle('on', k === i); d.classList.toggle('done', k < i); d.setAttribute('aria-selected', String(k === i)); });
       back.disabled = i === 0;
@@ -216,12 +231,12 @@
     back.onclick = () => go(cur - 1); next.onclick = () => go(cur + 1);
     dots.forEach(d => { d.onclick = () => go(Number(d.dataset.to)); });
     track.addEventListener('keydown', e => { if (e.key === 'ArrowRight') { go(cur + 1); e.preventDefault(); } if (e.key === 'ArrowLeft') { go(cur - 1); e.preventDefault(); } });
-    box.querySelectorAll('.lc-term').forEach(b => { b.onclick = () => { const on = b.getAttribute('aria-expanded') !== 'true'; b.setAttribute('aria-expanded', String(on)); if ((window.Acca && Acca.sound)) Acca.sound.flip(); }; });
+    box.querySelectorAll('.lc-term, .lc-rc').forEach(b => { b.onclick = () => { const on = b.getAttribute('aria-expanded') !== 'true'; b.setAttribute('aria-expanded', String(on)); if ((window.Acca && Acca.sound)) Acca.sound.flip(); }; });
     const more = box.querySelector('.lc-more');
     if (more) more.onclick = () => {
       const hid = box.querySelector('.lc-steps li[hidden]');
       if (hid) { hid.hidden = false; if ((window.Acca && Acca.sound)) Acca.sound.step(); if (!box.querySelector('.lc-steps li[hidden]')) more.textContent = 'Show the answer'; return; }
-      box.querySelector('.lc-answer').hidden = false; more.hidden = true; if ((window.Acca && Acca.sound)) Acca.sound.reveal();
+      box.querySelector('.lc-answer').hidden = false; more.hidden = true; box.querySelector('.lc-predict').hidden = true; if ((window.Acca && Acca.sound)) Acca.sound.reveal();
     };
     if (c) {
       const why = box.querySelector('.lc-why');
@@ -237,7 +252,8 @@
     }
     const act = box.querySelector('#lc-action');
     if (act) act.onclick = opts.action.go;
-    const startAt = opts.start === 'visual' ? cards.findIndex(x => x.k === 'visual') : 0;
+    const was = kept()[o.id];
+    const startAt = opts.start === 'visual' ? cards.findIndex(x => x.k === 'visual') : Array.isArray(was) && was[1] === cards.length && was[0] > 0 && was[0] < cards.length ? was[0] : 0;
     size();
     requestAnimationFrame(() => go(startAt > 0 ? startAt : 0, false));
     return { go };

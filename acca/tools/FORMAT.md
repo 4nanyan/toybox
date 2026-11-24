@@ -86,7 +86,9 @@ change loses its review stamps (`rev: []`) and is checked again.
 ## Lessons as a deck (2026-11-20)
 
 The study app shows a lesson as a deck of cards: big idea, key points (two per card), the picture, terms (flip
-cards), the worked example (one step per tap), watch out, and a quick check. Fields of `lessons[<outcome>]`:
+cards), the worked example (one step per tap, the learner saying the next step first), watch out, the key points
+again from memory (their headings `h`, each opening to its text: drawn from `points`, no field of its own), and a
+quick check. An unfinished lesson opens at the card it was left on. Fields of `lessons[<outcome>]`:
 
 - `tldr` (required): the whole outcome in one sentence of at most 140 characters.
 - `cap` (required): the outcome in a few words, the headline of the first card: at most 4 words and 22 characters.

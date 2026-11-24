@@ -942,6 +942,11 @@ retrieval after each lesson, the spaced review, mixed practice weighted to weak 
   questions join it). A question leaves the list when answered right and sure on a later day.
 - A part is learnt from its own data file alone (`Acca.bank(path, [part])`): TX's part B3 is 148 kB against 2.0 MB
   for the whole paper.
+- In the lesson (acca/shared/lesson.js): the key points come back from memory on a card before the quick check
+  (their headings, each opening to its text: the testing effect, Roediger and Karpicke 2006; placed after the terms,
+  example and traps so that something has come between reading and recalling); the worked example asks the learner
+  to say the next step before each tap (self-explanation, rated moderate by Dunlosky et al.); an unfinished lesson
+  opens at the card it was left on (`acca-<paper>-lesson-v1`; a convenience, no learning claim).
 - Not built, as the evidence is against them: learning-style matching (Pashler et al. 2008), highlighting and
   rereading aids (rated low by Dunlosky et al.), decorative animation (Mayer's coherence principle).
 - Tested in headless Chromium: the nine papers' smoke tests with the new steps (the try before the lesson keeps

@@ -58,6 +58,16 @@ async function answer(page, bad, how) {
   await page.click('#next');
   await page.waitForSelector('.deck');
   await page.screenshot({ path: SHOTS + '/lesson.png' });
+  // The lesson: its key points come back from memory near the end, and an unfinished lesson opens where it was left
+  const rc = page.locator('.card-recall .lc-rc');
+  ok(await rc.count() >= 2 && await page.locator('.card-recall .rc-t:visible').count() === 0, 'the lesson asks for its key points from memory (texts hidden)');
+  await page.click('#deck-next'); await page.waitForTimeout(350); await page.click('#deck-next'); await page.waitForTimeout(350);
+  await page.goto(ORIGIN + `/toybox/acca/${PAPER}/study/?set=${PART}`); await page.waitForSelector('.po-hero');
+  await page.click('#po-next'); await page.waitForSelector('.deck'); await page.waitForTimeout(350);
+  ok(await page.evaluate(() => [...document.querySelectorAll('.deck-dots button')].findIndex(d => d.classList.contains('on'))) === 2, 'an unfinished lesson opens at the card it was left on (no second try before it)');
+  await page.evaluate(() => { const d = document.querySelectorAll('.deck-dots button'); d[d.length - 2].click(); }); await page.waitForTimeout(400);
+  await rc.first().click();
+  ok(await page.locator('.card-recall .rc-t:visible').count() === 1, 'a tap on a key point shows its text');
   await page.evaluate(() => { const d = document.querySelectorAll('.deck-dots button'); d[d.length - 1].click(); });
   await page.waitForTimeout(400);
   await page.click('#lc-action');
