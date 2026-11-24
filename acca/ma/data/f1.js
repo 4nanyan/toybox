@@ -105,7 +105,8 @@
         { wrong: "Revenue up 10% means sales grew 10%.", right: "In inflation, part of the rise is prices; restate at constant prices to find real growth." },
         { wrong: "Real growth = money growth minus inflation.", right: "That is only an approximation: divide (1 + money growth) by (1 + inflation) and take 1 away." },
         { wrong: "Rising sales prove a manager did well.", right: "If the market grew faster, market share fell: compare with rivals and the market." },
-        { wrong: "Sustainability can be measured in profit.", right: "Most ESG measures are non-financial, and their benefits arrive over the long term." }
+        { wrong: "Sustainability can be measured in profit.", right: "Most ESG measures are non-financial, and their benefits arrive over the long term." },
+        { wrong: "Every tax change alters operating costs.", right: "Taxes on inputs (energy, fuel, wages) do; corporation tax falls on profit after costs, and an unclaimed subsidy changes nothing." }
       ],
       check: {
         q: "A firm's sales rose by 6% in a year when its market grew by 15%. What happened to its market share?",

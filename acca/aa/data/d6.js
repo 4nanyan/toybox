@@ -968,7 +968,7 @@
       answer: 2,
       wrong: { 0: "Inherent risk belongs to the balance itself and does not change with how the auditor tests it.", 1: "Control risk depends on Brantwood's controls, not on the quality of the testing.", 3: "Engagement risk is the audit firm's risk of loss or damage from the engagement, not a component of audit risk." },
       why: "Detection risk is the risk that the auditor's procedures fail to find a material misstatement. Relying on weak internal audit work makes the evidence behind the auditor's conclusions less effective.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -1061,7 +1061,7 @@
           answer: 1,
           wrong: { 0: "Statement 2 is also correct: weak work relied on makes the auditor's own procedures less likely to find misstatements.", 2: "Statement 3 is wrong, and statement 1 is correct.", 3: "Statement 3 is wrong: the external auditor must reperform some of the work it plans to use." },
           why: "Reporting to the audit committee protects internal audit's independence from management. Relying on poor work raises detection risk, and ISA 610 requires the external auditor to reperform some of the work it uses.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d6-02-2", type: "mr", marks: 2, diff: 2,
@@ -1070,7 +1070,7 @@
           answer: [1, 3],
           wrong: { 0: "A statement from the head of internal audit is not evidence that the work is adequate; the auditor evaluates it.", 2: "The impairment review is a significant judgement prepared for management, not work the auditor can rely on." },
           why: "ISA 610 requires the external auditor to evaluate whether the work used was properly planned, performed, supervised, reviewed and documented, with conclusions that fit the evidence, and to reperform some of it.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d6-02-3", type: "mc", marks: 2, diff: 3,
@@ -1079,7 +1079,7 @@
           answer: 3,
           wrong: { 0: "Review by the head of internal audit does not make management's judgement the auditor's evidence.", 1: "Reporting lines help objectivity in general, but internal audit prepared this work itself, for the finance director.", 2: "The auditor's report does not describe the client's impairment review." },
           why: "Using internal audit's work is limited where significant judgement is needed, and internal audit prepared this review for management, so it is management's estimate. The external auditor audits it as it would any estimate.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d6-02-4", type: "mc", marks: 2, diff: 1,
@@ -1088,7 +1088,7 @@
           answer: 2,
           wrong: { 0: "A fixed fee is relevant only as part of objectivity; location and other clients are not the test.", 1: "Surveyors are not audit firms; the test is their own expertise and independence.", 3: "These do not show whether the valuation can be relied on." },
           why: "ISA 500 requires the auditor to evaluate a management's expert's competence, capabilities and objectivity, understand its work, and evaluate that work as evidence for the relevant assertion.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d6-02-5", type: "mc", marks: 2, diff: 2,
@@ -1097,10 +1097,10 @@
           answer: 2,
           wrong: { 0: "Using an expert is no reason to mention it; the auditor keeps sole responsibility.", 1: "The auditor cannot share responsibility for its opinion with an expert.", 3: "The expert's report is part of the audit file, not of the auditor's report." },
           why: "Under ISA 620 an unmodified report does not refer to the auditor's expert, as that could suggest shared responsibility. A reference is made only if relevant to explaining a modified opinion, and then it does not reduce the auditor's responsibility.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };

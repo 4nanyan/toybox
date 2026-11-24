@@ -946,7 +946,7 @@
       answer: 1,
       wrong: { 0: "Management prepares the statements, and that is set out in the Responsibilities of Management section.", 2: "The fee is not part of the report.", 3: "The addressee shows whom the auditor reports to, not who is liable for errors." },
       why: "The addressee identifies the intended users the auditor reports to, usually the shareholders, who appoint the auditor; it shows to whom the auditor owes its duty.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e5a-17", o: "e5a", type: "match", marks: 2, diff: 2,
@@ -955,7 +955,7 @@
       cols: ["Gives the auditor's conclusion on the statements", "Shows whom the report is for", "Shows how far in time the auditor's work goes", "Explains what an audit does and cannot do"],
       answer: [1, 2, 3, 0],
       why: "The addressee shows the users reported to; the date tells readers that events up to it have been considered; the responsibilities section explains reasonable assurance and its limits; the opinion gives the conclusion.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e5a-18", o: "e5a", type: "mc", marks: 2, diff: 2,
@@ -963,8 +963,8 @@
       options: ["To list the misstatements found during the audit", "To set out management's duty to prepare the statements, keep internal control and assess going concern", "To state the audit fee and any other services provided", "To explain what the audit involves, and that it gives reasonable, not absolute, assurance"],
       answer: 3,
       wrong: { 0: "Misstatements are reported to those charged with governance, not listed in the report.", 1: "That is the purpose of the Responsibilities of Management section.", 2: "Fees are not part of the auditor's report." },
-      why: "The section tells users what an audit is: reasonable assurance, a high level but not a guarantee, judgement and scepticism, risk assessment and the evaluation of policies, going concern and presentation. It closes the expectation gap.",
-      rev: []
+      why: "The section tells users what an audit is: reasonable assurance, a high level but not a guarantee, judgement and scepticism, risk assessment and the evaluation of policies, going concern and presentation. It helps narrow the expectation gap.",
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

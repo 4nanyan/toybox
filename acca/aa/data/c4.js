@@ -89,10 +89,10 @@
         steps: [
           "Deficiency 1: the cashier counts their own takings and no one checks the count against the till record.",
           "Implication: a cashier could take cash and record a lower count, so revenue and cash are lost and understated.",
-          "Recommendation: the shop manager counts the takings with the cashier each evening, agrees them to the till total and signs the record.",
+          "Recommendation: the shop manager counts the takings with the cashier each evening, agrees them to the till total, and both sign the record.",
           "Deficiency 2: takings are banked weekly.",
           "Implication and recommendation: cash on site is at risk of theft; bank daily and keep cash in a safe until banked.",
-          "In the exam's three columns, deficiency 1 reads: deficiency (with its implication) / the manager counts with the cashier and signs the record / inspect a sample of daily cash records for both signatures."
+          "In the exam's three columns, deficiency 1 reads: deficiency (with its implication) / the manager counts with the cashier and both sign the record / inspect a sample of daily cash records for both signatures."
         ],
         answer: "Each point names the weakness, its effect and a control a five-person shop can actually run; an internal audit team would not be practical."
       },

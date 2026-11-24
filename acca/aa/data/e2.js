@@ -1265,7 +1265,7 @@
             { p: "Forecast relies on a further $2.0m bank loan not yet agreed, an unproven January launch and 12% growth despite a 27% fall: without the loan, finance for the new product may be unavailable.", m: 1 }
           ],
           model: "Tidewell has lost Spokeway, which took 40% of its output, and faces two cheaper rival brands. Revenue has fallen by 27% to $21.6m and price cuts will keep squeezing margins, so future cash inflows are likely to fall further. Gross margin dropped from 27.0% to 18.1%, and the company made a loss before interest of $650,000 against a profit of $3.1m last year, so it is not covering its costs. Operating cash flow was negative at $1.45m, so the business is using cash rather than generating it. Current assets of $7.3m are below current liabilities of $8.1m, giving a current ratio of 0.90, so short-term debts cannot be met from current assets; this also breaches the covenant of 1.2 times. Interest is not covered at all, against a covenant of 2.5 times; both breaches may let the bank demand repayment of the whole $6.0m loan. The overdraft of $2.75m is close to its $3.0m limit, repayable on demand and due for review in September, so the bank could withdraw it, and the $1.5m instalment due on 31 October may not be payable. The main battery supplier has failed and its replacement charges 18% more and demands payment in advance, which raises costs and the cash needed. Payroll taxes were paid late, showing Tidewell cannot pay its debts as they fall due. Finally, the uninsured $1.2m legal claim may succeed, an outflow the company could not easily fund.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-e2-01-3", type: "write", marks: 6, diff: 2,
@@ -1305,7 +1305,7 @@
           rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };
