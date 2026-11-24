@@ -582,7 +582,7 @@
           ['f3', 'F3', 1, 'Valuing debt and preference shares'], ['f4', 'F4', 3, 'Market efficiency in practice'], ['g1', 'G1', 2, 'Currency and interest rate risk'],
           ['g2', 'G2', 3, 'Why exchange and interest rates move'], ['g3', 'G3', 4, 'Hedging currency risk'], ['g4', 'G4', 2, 'Hedging interest rate risk']
         ];
-  const ACCA_FM_LIVE = [];
+  const ACCA_FM_LIVE = ['a1', 'a2', 'a3', 'a4', 'b1', 'b2', 'b3', 'c1', 'c2', 'c3', 'd1', 'd2', 'd3', 'd4', 'e1', 'e2', 'e3', 'e4', 'e5', 'f1', 'f2', 'f3', 'f4', 'g1', 'g2', 'g3', 'g4'];
   const ACCA_PM_LIVE = ['a1', 'a2', 'a3', 'b1', 'b2', 'b3', 'b4', 'b5', 'c1', 'c2', 'c3', 'c4', 'c5', 'c6', 'd1', 'd2', 'd3', 'd4', 'd5', 'd6', 'd7', 'e1', 'e2', 'e3'];
   const ACCA_AA_LIVE = ['a1', 'a2', 'a3', 'a4', 'b1', 'b2', 'b3', 'b4', 'b5', 'b6', 'c1', 'c2', 'c3', 'c4', 'c5', 'c6', 'd1', 'd2', 'd3', 'd4', 'd5', 'd6', 'd7', 'e1', 'e2', 'e3', 'e4', 'e5'];
   const ACCA_FR_LIVE = ['a1', 'a2', 'a3', 'a4', 'b1', 'b2', 'b3', 'b4', 'b5', 'b6', 'b7', 'b8', 'b9', 'b10', 'b11', 'b12', 'c1', 'c2', 'c3', 'c4', 'd1', 'd2'];

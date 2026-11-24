@@ -17,7 +17,7 @@ window.ACCA_FM = {
     syllabus: '2026-09/2027-06',
     verified: true,
     // the parts that have a content file (acca/fm/data/<part>.js); the pages load exactly these
-    content: [],
+    content: ['a1', 'a2', 'a3', 'a4', 'b1', 'b2', 'b3', 'c1', 'c2', 'c3', 'd1', 'd2', 'd3', 'd4', 'e1', 'e2', 'e3', 'e4', 'e5', 'f1', 'f2', 'f3', 'f4', 'g1', 'g2', 'g3', 'g4'],
     // The exam (ACCA's study guide, section 7 "Approach to examining the syllabus", and section 9): a three-hour
     // computer-based exam for 100 marks, all questions compulsory, with 10 extra minutes before the start to read the
     // instructions; Section A has 15 objective test questions of 2 marks; Section B has 3 objective test cases, each a
