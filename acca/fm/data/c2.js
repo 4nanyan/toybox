@@ -342,7 +342,7 @@
       answer: 0,
       wrong: { 1: "Production time is only one part of the cycle (work in progress days).", 2: "Non-current assets are not part of working capital.", 3: "The time from order to delivery is the lead time, used for reorder levels." },
       why: "The cycle is inventory days plus receivables days less payables days: the period for which the business must finance its own working capital.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-02", o: "c2a", type: "num", marks: 2, diff: 1,
@@ -353,7 +353,7 @@
         "= 48 + 55 - 37 = 66 days."
       ],
       why: "Supplier credit is deducted because the business does not pay out cash until the payables days have passed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-03", o: "c2a", type: "mc", marks: 2, diff: 2,
@@ -363,7 +363,7 @@
       answer: 3,
       wrong: { 0: "This leaves out work in progress (20 days).", 1: "This adds payables days (40) instead of deducting them.", 2: "This measures receivables against cost of sales instead of revenue, giving 83 days instead of 50." },
       why: "Raw materials 54 ÷ 438 x 365 = 45; WIP 48 ÷ 876 x 365 = 20; finished goods 72 ÷ 876 x 365 = 30; receivables 200 ÷ 1,460 x 365 = 50; payables 48 ÷ 438 x 365 = 40. Cycle = 45 + 20 + 30 + 50 - 40 = 105 days.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-04", o: "c2a", type: "num", marks: 2, diff: 2,
@@ -377,7 +377,7 @@
         "Cycle = 50 + 50 - 45 = 55 days."
       ],
       why: "Inventory and payables are at cost, so both are measured against cost of sales; receivables are at selling price, so against revenue.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-05", o: "c2a", type: "mc", marks: 2, diff: 2,
@@ -386,7 +386,7 @@
       answer: 1,
       wrong: { 0: "This treats longer payables days as lengthening the cycle.", 2: "This leaves out the rise in inventory days.", 3: "This adds every change, whatever its direction." },
       why: "Cycle = 70 - 5 (faster collection) - 10 (longer supplier credit) + 3 (slower inventory) = 58 days.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-06", o: "c2a", type: "match", marks: 2, diff: 2,
@@ -400,7 +400,7 @@
       cols: ["Lengthen", "Shorten"],
       answer: [0, 1, 1, 0],
       why: "More credit to customers and more inventory add days; more supplier credit and less inventory (JIT) take days off.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-07", o: "c2a", type: "mr", marks: 2, diff: 1,
@@ -415,7 +415,7 @@
       answer: [0, 3],
       wrong: { 1: "Paying sooner cuts payables days, which lengthens the cycle.", 2: "More raw materials inventory adds days.", 4: "Longer credit adds receivables days." },
       why: "Fewer receivables days and fewer work in progress days both take days off the cycle.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-08", o: "c2a", type: "mc", marks: 2, diff: 2,
@@ -424,7 +424,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: a longer cycle raises finance costs, but longer credit or more stock may raise sales and profit.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: if payables days exceed inventory and receivables days, the cycle is negative." },
       why: "A cash retailer paying suppliers late can have a negative cycle. A longer cycle costs more to finance, but its effect on profit depends on the sales it supports.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-09", o: "c2a", type: "mc", marks: 2, diff: 2,
@@ -438,7 +438,7 @@
       answer: 3,
       wrong: { 0: "Payables days are deducted, not added: 12 + 0 - 40 = -28 days.", 1: "Nothing here shows overtrading; supplier credit is normal for a cash retailer.", 2: "Paying sooner would lengthen, not shorten, the cycle." },
       why: "Cycle = 12 inventory days + 0 receivables days - 40 payables days = -28 days: Larchesto receives cash from customers 28 days before it pays suppliers.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-10", o: "c2a", type: "mc", marks: 2, diff: 1,
@@ -447,7 +447,7 @@
       answer: 1,
       wrong: { 0: "Supplier credit delays cash going out, so it reduces the days to be financed.", 2: "Payables days are deducted from the cycle, not multiplied.", 3: "Payables days are one of the parts of the cycle." },
       why: "Each day of credit from suppliers is a day the business does not have to fund its own inventory and receivables.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-11", o: "c2a", type: "mc", marks: 2, diff: 2,
@@ -456,7 +456,7 @@
       answer: 1,
       wrong: { 0: "This reverses the signs of inventory and payables days: 70 + 60 - 45.", 2: "This leaves out inventory days: 70 - 45.", 3: "This adds all three figures together." },
       why: "Cycle = inventory + receivables - payables, so receivables = 70 - 60 + 45 = 55 days.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-12", o: "c2a", type: "mc", marks: 2, diff: 2,
@@ -470,7 +470,7 @@
       answer: 3,
       wrong: { 0: "Raw materials days are part of inventory days.", 1: "Work in progress days are part of inventory days.", 2: "Receivables days are added to inventory days." },
       why: "The cycle uses raw materials, work in progress and finished goods days, plus receivables days, less payables days. Non-current assets are not working capital.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-13", o: "c2a", type: "mc", marks: 2, diff: 2,
@@ -479,7 +479,7 @@
       answer: 2,
       wrong: { 0: "Revenue is at selling price; raw materials are at cost.", 1: "Cost of sales is used for work in progress and finished goods, which include labour and overheads.", 3: "Payables are divided by purchases, not the other way round." },
       why: "Raw materials are measured against the materials bought (or used); finished goods and work in progress against cost of sales.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-14", o: "c2a", type: "num", marks: 2, diff: 3,
@@ -492,7 +492,7 @@
         "Cycle now = 45 + 50 - 35 = 60 days; after cutting receivables by 10 days = 50 days."
       ],
       why: "Work each part with its own base (cost of sales for inventory and payables, credit sales for receivables), then take ten days off the receivables period.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-15", o: "c2a", type: "mc", marks: 2, diff: 3,
@@ -506,7 +506,7 @@
       answer: 2,
       wrong: { 0: "Paying later has no direct effect on how long inventory is held.", 1: "Paying suppliers later does not change how fast customers pay.", 3: "Longer payables days shorten the cycle, which is why she proposes it." },
       why: "Stretching payables shortens the cycle but can cost supplier goodwill, prompt deliveries, discounts and credit rating, especially with small suppliers who depend on being paid.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // c2b: working capital ratios
     {
@@ -520,7 +520,7 @@
         "Current ratio = $735,000 ÷ $420,000 = 1.75:1."
       ],
       why: "The current ratio compares all current assets with all current liabilities, including the overdraft and tax due.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-02", o: "c2b", type: "mc", marks: 2, diff: 2,
@@ -530,7 +530,7 @@
       answer: 3,
       wrong: { 0: "This is the current ratio: it keeps inventory in.", 1: "This leaves the overdraft out of current liabilities.", 2: "This leaves out cash as well as inventory." },
       why: "Quick ratio = (current assets - inventory) ÷ current liabilities = ($330,000 + $45,000) ÷ ($240,000 + $110,000) = 1.07:1.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-03", o: "c2b", type: "num", marks: 2, diff: 2,
@@ -541,7 +541,7 @@
         "Collection period = $648,000 ÷ $4,380,000 x 365 = 54.0 days."
       ],
       why: "Only credit sales create receivables, so the period is measured against credit sales; using total revenue would understate it (43.2 days).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-04", o: "c2b", type: "mc", marks: 2, diff: 2,
@@ -550,7 +550,7 @@
       answer: 1,
       wrong: { 0: "This uses cost of sales; purchases are given, and they are what payables arise from.", 2: "This uses revenue, which is at selling price, not the cost of goods bought.", 3: "This divides purchases by payables, giving a turnover in times, not a period in days." },
       why: "Payables payment period = payables ÷ credit purchases x 365 = $180,000 ÷ $1,460,000 x 365 = 45 days.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-05", o: "c2b", type: "num", marks: 2, diff: 2,
@@ -561,7 +561,7 @@
         "Inventory turnover = $2,880,000 ÷ $360,000 = 8.0 times."
       ],
       why: "Inventory turnover = cost of sales ÷ average inventory. Cost of sales is used because inventory is held at cost.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-06", o: "c2b", type: "num", marks: 2, diff: 2,
@@ -572,7 +572,7 @@
         "Sales to net working capital = $4,500,000 ÷ $360,000 = 12.5 times."
       ],
       why: "The ratio shows how much revenue each $1 of net working capital supports; a sharp rise can be a sign of overtrading.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-07", o: "c2b", type: "mc", marks: 2, diff: 2,
@@ -586,7 +586,7 @@
       answer: 3,
       wrong: { 0: "This cuts current assets but forgets that current liabilities fall too.", 1: "Equal falls in both totals change a ratio that is not 1:1.", 2: "This cuts current liabilities but forgets that cash falls too." },
       why: "Current assets fall to $500,000 and current liabilities to $200,000, so the ratio rises to 2.5:1. When the ratio is above 1, paying liabilities raises it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-08", o: "c2b", type: "match", marks: 2, diff: 2,
@@ -600,7 +600,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 0],
       why: "Inventory is left out of the quick ratio because it is the least liquid current asset. Many cash retailers operate safely below 1:1. Inventory is at cost, so cost of sales is the base. Customers paying well after the terms point to poor collection.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-09", o: "c2b", type: "mc", marks: 2, diff: 2,
@@ -609,7 +609,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: each $1 of working capital is being stretched over more sales.", 1: "Statement 1 is also correct: excess current assets earn little.", 3: "Both statements are correct." },
       why: "Excess current assets raise liquidity ratios but cut return; sales racing ahead of working capital is a classic sign of overtrading.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-10", o: "c2b", type: "mc", marks: 2, diff: 2,
@@ -623,7 +623,7 @@
       answer: 3,
       wrong: { 0: "Seasonal or window-dressed year-end balances can distort the ratios.", 1: "A ratio that is weak in one industry can be normal in another.", 2: "Mixing cash sales into revenue understates receivables days." },
       why: "Comparing with earlier years is a way of using the ratios well, not a reason for care. The other three can make the ratios misleading.",
-      rev: []
+      rev: ['fact']
     },
     {
       id: "c2b-11", o: "c2b", type: "mc", marks: 2, diff: 3,
@@ -637,7 +637,7 @@
       answer: 0,
       wrong: { 1: "The period is twice the terms and rising, so customers are paying slower.", 2: "More cash sales would cut, not raise, receivables against revenue.", 3: "Inventory turnover does not change how long customers take to pay." },
       why: "A collection period far above the terms and rising with flat sales means debts are being collected more slowly: weaker chasing, looser credit checks, or customers struggling to pay.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-12", o: "c2b", type: "mr", marks: 2, diff: 2,
@@ -652,7 +652,7 @@
       answer: [1, 3],
       wrong: { 0: "Cash, a quick asset, turns into inventory, which the ratio leaves out.", 2: "With the ratio below 1, equal falls in quick assets and liabilities lower it further.", 4: "Cash leaves current assets for a non-current asset, so the ratio falls." },
       why: "A long-term loan adds cash with no new current liability. Selling inventory turns a non-quick asset into cash. Both add to quick assets without adding to current liabilities.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-13", o: "c2b", type: "mc", marks: 2, diff: 1,
@@ -661,7 +661,7 @@
       answer: 1,
       wrong: { 0: "Receivables are at selling price, so they are compared with sales, not cost.", 2: "Purchases are the base for the payables period.", 3: "Payables play no part in the collection period." },
       why: "Receivables arise from credit sales, so the period is measured against them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-14", o: "c2b", type: "mc", marks: 2, diff: 3,
@@ -675,7 +675,7 @@
       answer: 2,
       wrong: { 0: "A current ratio below 1 is normal for grocers, and Fenvara's is above the industry's.", 1: "Its current assets are low, not excessive.", 3: "Grocers sell for cash; longer credit would only tie up cash." },
       why: "Every ratio is close to or slightly better than the industry norm. Low current ratios are normal for cash retailers with fast-moving stock and supplier credit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-15", o: "c2b", type: "match", marks: 2, diff: 2,
@@ -684,7 +684,7 @@
       cols: ["Current liabilities", "Cost of sales", "Credit sales", "Net working capital"],
       answer: [0, 1, 2, 3],
       why: "Quick assets ÷ current liabilities; inventory ÷ cost of sales x 365; receivables ÷ credit sales x 365; revenue ÷ net working capital.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // c2c: managing inventory
     {
@@ -696,7 +696,7 @@
         "= √2,500,000 = 1,581.1, so 1,581 units."
       ],
       why: "The EOQ formula on the formulae sheet balances ordering costs, which fall as orders get bigger, against holding costs, which rise.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-02", o: "c2c", type: "num", marks: 2, diff: 2,
@@ -709,7 +709,7 @@
         "Total = $2,500 + $2,500 = $5,000."
       ],
       why: "At the EOQ the annual ordering and holding costs are equal; holding cost is charged on average inventory, half the order size.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-03", o: "c2c", type: "num", marks: 2, diff: 3,
@@ -721,7 +721,7 @@
         "Fall in cost = $273,000 - $269,600 = $3,400."
       ],
       why: "With a bulk discount, compare total cost including purchases at the EOQ and at the discount threshold: the $5,400 discount outweighs the $2,000 net rise in ordering and holding costs.",
-      rev: []
+      rev: ['fact']
     },
     {
       id: "c2c-04", o: "c2c", type: "num", marks: 2, diff: 1,
@@ -732,7 +732,7 @@
         "Reorder level = 900 + 300 buffer = 1,200 units."
       ],
       why: "Ordering when stock reaches lead-time demand plus the buffer means the delivery arrives just as the buffer would start to be used.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-05", o: "c2c", type: "mc", marks: 2, diff: 2,
@@ -746,7 +746,7 @@
       answer: 3,
       wrong: { 0: "Dearer holding makes it worth ordering less at a time, not more.", 1: "Holding cost is in the formula, so the EOQ changes.", 2: "Holding cost is in the denominator, under a square root: the EOQ falls." },
       why: "EOQ = √(2CoD ÷ Ch). A higher Ch lowers the EOQ: smaller, more frequent orders keep average inventory, and so holding cost, down.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-06", o: "c2c", type: "mc", marks: 2, diff: 2,
@@ -760,7 +760,7 @@
       answer: 0,
       wrong: { 1: "The EOQ moves with the square root of demand, not in proportion to it.", 2: "This squares the change instead of taking its square root.", 3: "Higher demand raises the EOQ; it does not lower it." },
       why: "EOQ = √(2CoD ÷ Ch); multiplying D by 4 multiplies the EOQ by √4 = 2.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-07", o: "c2c", type: "mr", marks: 2, diff: 2,
@@ -775,7 +775,7 @@
       answer: [0, 4],
       wrong: { 1: "Holding cost per unit is assumed constant.", 2: "Each order is assumed to arrive in full, at once.", 3: "The basic model assumes no stock-outs and so needs no buffer." },
       why: "The EOQ assumes steady, known demand and constant costs and prices, with no bulk discounts; when discounts exist, total costs must be compared separately.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-08", o: "c2c", type: "match", marks: 2, diff: 2,
@@ -789,7 +789,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 0],
       why: "JIT aims to hold almost no inventory, so it depends on reliable suppliers and steady demand; with no buffer, a late delivery halts production.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-09", o: "c2c", type: "mc", marks: 2, diff: 2,
@@ -798,7 +798,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: buffer stock adds holding cost but is not in the EOQ formula.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: total cost is lowest where the two costs meet." },
       why: "The EOQ depends on Co, D and Ch only. Buffer inventory raises average inventory and holding cost, but the best order size is unchanged.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-10", o: "c2c", type: "mc", marks: 2, diff: 3,
@@ -812,7 +812,7 @@
       answer: 3,
       wrong: { 0: "Lower holding costs would be outweighed by stock-outs and lost sales.", 1: "No buffer with late deliveries would stop production.", 2: "The unreliable overseas timber is the item least suited to JIT." },
       why: "JIT needs reliable, nearby suppliers and steady demand. With seasonal demand and late deliveries, removing stock would bring costly stock-outs.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-11", o: "c2c", type: "mc", marks: 2, diff: 1,
@@ -826,7 +826,7 @@
       answer: 2,
       wrong: { 0: "Finance on stock is a holding cost.", 1: "Insurance rises with the stock held, so it is a holding cost.", 3: "Obsolescence is a risk of holding stock, so it is a holding cost." },
       why: "Processing an order is an ordering cost: it depends on the number of orders, not the amount of stock held.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-12", o: "c2c", type: "mc", marks: 2, diff: 3,
@@ -840,7 +840,7 @@
       answer: 2,
       wrong: { 0: "This counts only the purchase saving and ignores the change in ordering and holding costs.", 1: "This ignores the purchase saving and compares only ordering and holding costs.", 3: "This keeps the holding cost at $4 a unit; at 16% of the discounted price it falls to $3.96." },
       why: "At 400: $250,000 + 25 x $32 + 200 x $4 = $251,600. At 1,000: $247,500 + 10 x $32 + 500 x $3.96 = $249,800. Total cost falls by $1,800.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-13", o: "c2c", type: "mc", marks: 2, diff: 1,
@@ -849,7 +849,7 @@
       answer: 1,
       wrong: { 0: "Half the order size is average inventory, not the ratio of the two costs.", 2: "If holding cost were double, a smaller order would cost less in total.", 3: "The square appears inside the EOQ formula, not between the costs." },
       why: "Total ordering and holding cost is lowest where the falling ordering cost equals the rising holding cost.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-14", o: "c2c", type: "num", marks: 2, diff: 2,
@@ -860,7 +860,7 @@
         "EOQ = √(2 x 100 x 18,000 ÷ 2) = √1,800,000 = 1,341.6, so 1,342 units."
       ],
       why: "Holding cost includes the finance cost of the money tied up in each unit, not just storage.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-15", o: "c2c", type: "mc", marks: 2, diff: 2,
@@ -874,7 +874,7 @@
       answer: 2,
       wrong: { 0: "Numerous low-value items are category C and need only light control.", 1: "Low-price items are usually in category C.", 3: "How recently an item was ordered has no part in ABC analysis." },
       why: "ABC analysis ranks items by annual usage value: the A items, few in number but most of the value, get tight control, frequent review and careful ordering.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // c2d: managing receivables
     {
@@ -887,7 +887,7 @@
         "= 1.020408^12.1667 - 1 = 0.2786, so 27.9%."
       ],
       why: "The customer pays $98 instead of $100, 30 days early: $2 on $98 for 30 days, compounded over the year.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-02", o: "c2d", type: "mc", marks: 2, diff: 2,
@@ -896,7 +896,7 @@
       answer: 1,
       wrong: { 0: "This is the simple-interest cost, 1.5 ÷ 98.5 x 365 ÷ 30, without compounding.", 2: "This uses the full 40 days instead of the 30 days saved.", 3: "This compounds 1.5% without dividing by the $98.50 actually paid: 1.015^(365 ÷ 30) - 1." },
       why: "Cost = (1 + 1.5 ÷ 98.5)^(365 ÷ 30) - 1 = 20.2% a year.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-03", o: "c2d", type: "num", marks: 2, diff: 2,
@@ -908,7 +908,7 @@
         "Saving = $300,000 x 8% = $24,000."
       ],
       why: "Receivables = credit sales x days ÷ 365; the saving is the finance cost on the fall in receivables.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-04", o: "c2d", type: "mc", marks: 2, diff: 3,
@@ -922,7 +922,7 @@
       answer: 3,
       wrong: { 0: "This counts the finance saving but leaves out the cost of the discount.", 1: "This charges the discount on all sales, not only the half that take it.", 2: "This counts the discount cost but leaves out the finance saving." },
       why: "Receivables fall from $960,000 (60 days) to $5,840,000 x (0.5 x 10 + 0.5 x 60) ÷ 365 = $560,000, saving $400,000 x 10% = $40,000. The discount costs $5,840,000 x 50% x 2% = $58,400. Net cost $18,400.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-05", o: "c2d", type: "num", marks: 2, diff: 3,
@@ -936,7 +936,7 @@
         "Net benefit = $43,200 + $52,560 + $40,000 - $114,975 = $20,785."
       ],
       why: "Factoring is judged by its fees against everything it saves: finance on lower receivables, administration and, without recourse, bad debts.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-06", o: "c2d", type: "mc", marks: 2, diff: 1,
@@ -950,7 +950,7 @@
       answer: 0,
       wrong: { 1: "Either kind may include a cash advance against invoices.", 2: "In both kinds the factor usually collects from customers.", 3: "In both kinds the factor usually runs the sales ledger." },
       why: "With recourse, unpaid debts are passed back to the company; without recourse, the factor takes the credit risk and charges more for it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-07", o: "c2d", type: "mc", marks: 2, diff: 2,
@@ -964,7 +964,7 @@
       answer: 3,
       wrong: { 0: "A factor normally collects from customers, so they know of it.", 1: "With or without recourse, a factor usually collects the debts itself.", 2: "Credit insurance covers losses but gives no cash in advance." },
       why: "Invoice discounting advances cash against invoices while the company keeps collecting its own debts, so the arrangement can stay confidential.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-08", o: "c2d", type: "mr", marks: 2, diff: 1,
@@ -979,7 +979,7 @@
       answer: [0, 2],
       wrong: { 1: "The customer's own forecast is unchecked and may be hopeful.", 3: "A promise gives no independent evidence.", 4: "A large first order says nothing about the ability to pay; it may even signal risk." },
       why: "Independent sources such as bank and trade references and credit agency reports show how the customer has paid others.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-09", o: "c2d", type: "match", marks: 2, diff: 2,
@@ -988,7 +988,7 @@
       cols: ["Bank undertakes to pay on receipt of documents", "Medium-term receivables sold without recourse", "Covers losses if the buyer does not pay", "Buyer's signed promise to pay on a set date"],
       answer: [0, 1, 2, 3],
       why: "A letter of credit gives a bank's promise to pay against shipping documents; forfaiting sells bank-guaranteed medium-term debts; insurance covers non-payment; a bill of exchange is a negotiable promise to pay.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-10", o: "c2d", type: "mc", marks: 2, diff: 2,
@@ -997,7 +997,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: the analysis groups balances by age.", 1: "Statement 1 is also correct: the discount must cost less than the finance it saves.", 3: "Both statements are correct." },
       why: "A discount is a form of finance; it pays only if it is cheaper than the overdraft it replaces (or brings other savings). The aged analysis directs collection effort to the oldest debts.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-11", o: "c2d", type: "mc", marks: 2, diff: 2,
@@ -1011,7 +1011,7 @@
       answer: 3,
       wrong: { 0: "Factors commonly advance about 80% of invoices.", 1: "The factor takes over the sales ledger work.", 2: "Without recourse the factor bears the credit risk." },
       why: "Factoring puts a third party between the company and its customers, which can weaken, not strengthen, the relationship; some customers see it as a sign of cash trouble.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-12", o: "c2d", type: "num", marks: 2, diff: 3,
@@ -1024,7 +1024,7 @@
         "Net benefit = $150,000 - $30,000 - $10,000 = $110,000."
       ],
       why: "Looser credit is worth it if the contribution on extra sales beats the bad debts and the cost of financing the extra receivables.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-13", o: "c2d", type: "mc", marks: 2, diff: 2,
@@ -1038,7 +1038,7 @@
       answer: 2,
       wrong: { 0: "Selling debts is a late step, after the company's own efforts fail.", 1: "Legal action is a last resort: costly and damaging to the relationship.", 3: "Writing off gives up on debts that may still be collected." },
       why: "Collection steps escalate: reminders, telephone calls and a stop on further supplies come before agencies and legal action.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-14", o: "c2d", type: "mc", marks: 2, diff: 1,
@@ -1047,7 +1047,7 @@
       answer: 0,
       wrong: { 1: "Invoice discounting is borrowing against invoices with recourse, the company still collecting.", 2: "Netting offsets amounts owed between companies in a group.", 3: "Countertrade is paying for goods with other goods." },
       why: "Forfaiting gives an exporter cash now for bills or notes due over several years, passing the risk of non-payment to the forfaiter.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-15", o: "c2d", type: "match", marks: 2, diff: 2,
@@ -1061,7 +1061,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Limits should follow a customer's payment record and finances. A discount costs only on the sales that take it. Longer credit attracts customers. Foreign debts carry extra risks: distance, law, currency and slower payment.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // c2e: managing payables
     {
@@ -1074,7 +1074,7 @@
         "= 1.015228^7.3 - 1 = 0.1166, so 11.7%."
       ],
       why: "Refusing the discount means paying $100 instead of $98.50 in return for 50 more days of credit: an implied interest rate of 11.7% a year.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2e-02", o: "c2e", type: "mc", marks: 2, diff: 2,
@@ -1088,7 +1088,7 @@
       answer: 1,
       wrong: { 0: "Borrowing at 12% to pay early is cheaper than the 26% a year implied by refusing.", 2: "2.5% for 40 days is far more than 2.5% a year once annualised.", 3: "Borrowing on the overdraft to pay early still pays, since 12% is below 26%." },
       why: "Cost of refusing = (1 + 2.5 ÷ 97.5)^(365 ÷ 40) - 1 = 26.0%. That is more than the 12% overdraft, so Lymbrava should borrow and take the discount.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2e-03", o: "c2e", type: "num", marks: 2, diff: 3,
@@ -1102,7 +1102,7 @@
         "Net benefit = $43,800 - $16,968 = $26,832."
       ],
       why: "The benefit of an early payment discount is the discount itself; the cost is interest on the extra cash needed to pay sooner.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2e-04", o: "c2e", type: "mr", marks: 2, diff: 2,
@@ -1117,7 +1117,7 @@
       answer: [0, 2],
       wrong: { 1: "Paying late does not change how long inventory is held.", 3: "Paying suppliers late does not affect customers' payments.", 4: "Longer payables days shorten the cycle." },
       why: "Late payment saves cash but damages trust: suppliers may stop supplies or credit, and credit agencies record the slow payment, making future credit harder to get.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2e-05", o: "c2e", type: "mc", marks: 2, diff: 1,
@@ -1131,7 +1131,7 @@
       answer: 0,
       wrong: { 1: "Many suppliers offer no discount; when they do, refusing it has a cost.", 2: "Trade credit shortens the cycle.", 3: "Trade payables are usually due within one or two months." },
       why: "Within its terms, trade credit costs nothing directly and needs no security; it becomes costly only when a discount is given up or terms are broken.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2e-06", o: "c2e", type: "num", marks: 2, diff: 3,
@@ -1143,7 +1143,7 @@
         "Fall in cost = $604,400 - $600,800 = $3,600."
       ],
       why: "A bulk purchase discount saves on price and ordering but raises holding cost; here the $6,000 discount and $1,600 ordering saving beat the $4,000 extra holding cost.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2e-07", o: "c2e", type: "match", marks: 2, diff: 2,
@@ -1157,7 +1157,7 @@
       cols: ["Forward contract", "Leading", "Matching", "Invoicing in home currency"],
       answer: [0, 1, 2, 3],
       why: "A forward contract fixes the rate; leading pays early; matching uses receipts and payments in the same currency to offset; home-currency invoicing passes the currency risk to the supplier.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2e-08", o: "c2e", type: "mc", marks: 2, diff: 2,
@@ -1166,7 +1166,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: if refusing costs less than the overdraft, it is cheaper to keep the credit.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: refusing the discount means paying more for more days of credit." },
       why: "Take the discount when refusing it costs more than borrowing; when refusing costs less, keep the supplier credit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2e-09", o: "c2e", type: "mc", marks: 2, diff: 2,
@@ -1180,7 +1180,7 @@
       answer: 3,
       wrong: { 0: "Using the full credit period agreed is sensible cash management.", 1: "This decides whether a discount is worth taking.", 2: "Good relations secure supplies, credit and fair prices." },
       why: "Paying beyond the agreed terms breaks the contract and risks lost supplies, credit and reputation; good practice uses the credit allowed, not more.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2e-10", o: "c2e", type: "num", marks: 2, diff: 2,
@@ -1192,7 +1192,7 @@
         "Cash released = $270,000 - $180,000 = $90,000."
       ],
       why: "Each extra day of supplier credit keeps one day's purchases ($6,000 here) in the business.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2e-11", o: "c2e", type: "mc", marks: 2, diff: 3,
@@ -1206,7 +1206,7 @@
       answer: 1,
       wrong: { 0: "Lagging pays when the currency is dearer, costing more in home currency.", 2: "Splitting only halves the loss she expects.", 3: "Paying beyond the terms breaks the agreement and the currency is expected to rise, not fall." },
       why: "If the foreign currency is expected to rise, paying early (leading) buys it at today's cheaper rate. The cost is the interest on paying 90 days sooner.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2e-12", o: "c2e", type: "match", marks: 2, diff: 2,
@@ -1220,7 +1220,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 0],
       why: "Credit from suppliers finances inventory. Bulk buying raises stock and holding cost. Small suppliers may fail or stop supplying if paid late. The fewer days gained by refusing, the higher the annual cost of the discount given up.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2e-13", o: "c2e", type: "mc", marks: 2, diff: 2,
@@ -1234,7 +1234,7 @@
       answer: 1,
       wrong: { 0: "1% for 20 days is far more than 1% a year once annualised.", 2: "The cost is right, but borrowing at 9% to pay early is cheaper than effectively paying 20% for the credit.", 3: "This uses the full 30 days instead of the 20 days of credit gained by refusing." },
       why: "Cost of refusing = (1 + 1 ÷ 99)^(365 ÷ 20) - 1 = 20.1% a year, well above the 9% overdraft, so Grantova should borrow and take the discount.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2e-14", o: "c2e", type: "mc", marks: 2, diff: 2,
@@ -1248,7 +1248,7 @@
       answer: 0,
       wrong: { 1: "A lower cost of sales is a reason to take the discount.", 2: "Better goodwill is a further reason to take it.", 3: "Paying sooner lengthens, not shortens, the cycle; and the cycle is not a reason to refuse." },
       why: "The discount is worth taking only if the company can find the cash. With no spare borrowing, liquidity comes first, even though the credit is dear.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // c2f: managing cash
     {
@@ -1261,7 +1261,7 @@
         "Cube root = 10,400.4; spread = 3 x 10,400.4 = $31,201."
       ],
       why: "The Miller-Orr spread widens with the cost of each transaction and the volatility of cash flows, and narrows as the interest rate rises.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2f-02", o: "c2f", type: "mc", marks: 2, diff: 3,
@@ -1270,7 +1270,7 @@
       answer: 1,
       wrong: { 0: "This puts the return point halfway up the spread instead of a third of the way.", 2: "This is the upper limit, $8,000 + the spread of $33,877.", 3: "This is a third of the spread without adding the lower limit." },
       why: "Variance = 4,000² = 16,000,000. Spread = 3 x (0.75 x 30 x 16,000,000 ÷ 0.00025)^⅓ = $33,877. Return point = $8,000 + $33,877 ÷ 3 = $19,292.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2f-03", o: "c2f", type: "num", marks: 2, diff: 2,
@@ -1281,7 +1281,7 @@
         "= √(2 x 50 x 4,000,000 ÷ 0.05) = √8,000,000,000 = $89,442.7, so $89,443."
       ],
       why: "The Baumol model uses the EOQ formula with cash as the item held: the cost per transaction replaces the order cost and interest forgone replaces the holding cost.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2f-04", o: "c2f", type: "num", marks: 2, diff: 2,
@@ -1294,7 +1294,7 @@
         "Total = $30,000 + $60,000 + $28,000 = $118,000."
       ],
       why: "A cash budget records receipts when the cash arrives, not when the sale is made; bad debts never arrive.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2f-05", o: "c2f", type: "mc", marks: 2, diff: 1,
@@ -1308,7 +1308,7 @@
       answer: 2,
       wrong: { 0: "A dividend is paid in cash, so it appears.", 1: "A loan brings cash in, so it appears.", 3: "Buying a machine pays cash out, so it appears." },
       why: "Depreciation spreads the cost of an asset over its life; no cash moves, so it is left out of a cash budget.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2f-06", o: "c2f", type: "match", marks: 2, diff: 1,
@@ -1321,7 +1321,7 @@
       cols: ["Transactions", "Precautionary", "Speculative"],
       answer: [0, 1, 2],
       why: "The transactions motive covers normal payments, the precautionary motive covers the unexpected, and the speculative motive covers opportunities.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2f-07", o: "c2f", type: "mr", marks: 2, diff: 2,
@@ -1336,7 +1336,7 @@
       answer: [0, 3],
       wrong: { 1: "Centralising takes control of cash away from subsidiaries.", 2: "Faster local response is an advantage of a decentralised treasury.", 4: "One central buffer replaces many local ones; that is a saving of centralising." },
       why: "Pooling cash cuts borrowing costs and idle balances, and dealing in larger amounts gets better rates from banks.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2f-08", o: "c2f", type: "mc", marks: 2, diff: 2,
@@ -1345,7 +1345,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: the interest rate divides in the formula, so a higher rate narrows the spread.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: more volatile cash flows need wider limits." },
       why: "Spread = 3 x (¾ x transaction cost x variance ÷ interest rate)^⅓. Volatility widens it; dearer idle cash (a higher rate) narrows it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2f-09", o: "c2f", type: "mc", marks: 2, diff: 2,
@@ -1359,7 +1359,7 @@
       answer: 0,
       wrong: { 1: "Share prices can fall sharply in three months; the capital is at risk.", 2: "A ten-year bond would have to be sold early at an uncertain price.", 3: "The cash would be locked up when the tax falls due." },
       why: "Short-term surplus cash should go where it is safe and liquid, with a maturity matched to when it is needed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2f-10", o: "c2f", type: "mc", marks: 2, diff: 3,
@@ -1368,7 +1368,7 @@
       answer: 2,
       wrong: { 0: "This treats depreciation as a cash payment.", 1: "This adds depreciation back as if it were cash coming in.", 3: "This leaves out the opening balance." },
       why: "Cash payments = $70,000 + $40,000 + $22,000 = $132,000. Closing balance = $20,000 + $118,000 - $132,000 = $6,000. Depreciation is not a cash flow.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2f-11", o: "c2f", type: "num", marks: 2, diff: 2,
@@ -1380,7 +1380,7 @@
         "Securities bought = $23,000 - $11,000 = $12,000."
       ],
       why: "At the upper limit, enough securities are bought to bring cash back to the return point: two thirds of the spread.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2f-12", o: "c2f", type: "match", marks: 2, diff: 2,
@@ -1394,7 +1394,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 0],
       why: "Baumol assumes steady use; Miller-Orr allows random flows. Management sets the Miller-Orr lower limit (for example a minimum the bank requires). Both trade transaction costs against the interest lost on idle cash.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2f-13", o: "c2f", type: "mc", marks: 2, diff: 1,
@@ -1403,7 +1403,7 @@
       answer: 1,
       wrong: { 0: "The return point is not midway; it sits nearer the lower limit.", 2: "The whole spread above the lower limit is the upper limit.", 3: "Two thirds of the spread is the amount bought at the upper limit, not where the return point sits." },
       why: "Return point = lower limit + spread ÷ 3. Setting it low keeps less idle cash, since buying securities costs the same as selling them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2f-14", o: "c2f", type: "mc", marks: 2, diff: 2,
@@ -1417,7 +1417,7 @@
       answer: 2,
       wrong: { 0: "Forecast shortfalls show when to arrange finance.", 1: "Forecast surpluses show when to invest.", 3: "Banks expect a cash forecast with a request for finance." },
       why: "A cash budget forecasts receipts and payments, not profit; profit includes non-cash items and is shown in the budgeted statement of profit or loss.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2f-15", o: "c2f", type: "mc", marks: 2, diff: 3,
@@ -1431,7 +1431,7 @@
       answer: 1,
       wrong: { 0: "Idle cash has an opportunity cost; stable flows need only a small buffer.", 2: "Long-dated bonds are not liquid enough for a working balance.", 3: "Paying early without a discount gives up free credit and earns nothing." },
       why: "With stable cash flows the precautionary need is small. Surplus cash should earn a return in safe, liquid short-term investments, keeping a modest buffer.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -1451,7 +1451,7 @@
             "Cycle = 50 + 50 - 40 = 60 days."
           ],
           why: "Inventory and payables are measured against cost of sales and receivables against revenue; payables days are deducted.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c2-01-2", type: "mc", marks: 2, diff: 1,
@@ -1460,7 +1460,7 @@
           answer: 2,
           wrong: { 0: "This is the current ratio: it keeps inventory in.", 1: "This leaves the overdraft out of current liabilities.", 3: "This leaves out cash as well as inventory." },
           why: "Quick ratio = (1,000 + 40) ÷ (560 + 400) = 1,040 ÷ 960 = 1.08:1.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c2-01-3", type: "num", marks: 2, diff: 2,
@@ -1471,7 +1471,7 @@
             "= √6,400,000 = 2,529.8, so 2,530 units."
           ],
           why: "The EOQ balances the cost of placing orders against the cost of holding stock; it is well below the 6,000 units Ravenqual now orders.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c2-01-4", type: "match", marks: 2, diff: 2,
@@ -1485,7 +1485,7 @@
           cols: ["Lengthen", "Shorten"],
           answer: [0, 1, 1, 0],
           why: "Longer customer credit and more buffer stock add days. Longer supplier credit takes days off. Ordering about 2,530 instead of 6,000 more than halves average inventory, cutting inventory days.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c2-01-5", type: "mr", marks: 2, diff: 2,
@@ -1500,77 +1500,82 @@
           answer: [0, 2],
           wrong: { 1: "Collecting faster does not change how long inventory is held.", 3: "Supplier terms are not affected by customer terms.", 4: "Tighter credit may lose some customers; it does not raise revenue." },
           why: "Ten fewer days of credit on sales of $7.3m frees $7,300,000 x 10 ÷ 365 = $200,000, and the cycle loses the same 10 days.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "mtq-c2-02", area: "c", o: ["c2d", "c2e", "c2f"],
-      scenario: "Calvetro Co makes packaging. Its customers take 50 days to pay, and it is thinking of offering a 1% discount for payment within 30 days. Separately, its main supplier has offered a 2% discount for payment within 15 days instead of the usual 45 days. Calvetro's overdraft costs 9% a year and has room to spare. Its treasurer, Daniel, wants to manage the bank balance with the Miller-Orr model. The bank requires a minimum balance of $40,000, each purchase or sale of short-term securities costs $40, the standard deviation of daily net cash flows is $2,500 and short-term interest is 0.025% a day.",
+      scenario: "Calvetro Co makes packaging. Its customers take 55 days to pay, and it is thinking of offering a 2% discount for payment within 10 days. Separately, its main supplier has offered a 1.5% discount for payment within 10 days instead of the usual 45 days. Calvetro's overdraft costs 9% a year and has room to spare. Its treasurer, Daniel, wants to manage the bank balance with the Miller-Orr model. The bank requires a minimum balance of $25,000, each purchase or sale of short-term securities costs $70, the standard deviation of daily net cash flows is $3,500 and short-term interest is 0.03% a day.",
       items: [
         {
           id: "mtq-c2-02-1", type: "num", marks: 2, diff: 2,
-          stem: "What would be the annual cost to Calvetro of offering its customers the 1% discount, on a compound basis? Use a 365-day year and give your answer as a percentage to one decimal place.",
-          answer: { value: 20.1, dp: 1, unit: "%" },
+          stem: "What would be the annual cost to Calvetro of offering its customers the 2% discount, on a compound basis? Use a 365-day year and give your answer as a percentage to one decimal place.",
+          answer: { value: 17.8, dp: 1, unit: "%" },
           steps: [
-            "Days saved = 50 - 30 = 20.",
-            "Cost = (1 + 1 ÷ 99)^(365 ÷ 20) - 1 = 1.010101^18.25 - 1 = 0.2013, so 20.1%."
+            "Days saved = 55 - 10 = 45.",
+            "Cost = (1 + 2 ÷ 98)^(365 ÷ 45) - 1 = 1.020408^8.1111 - 1 = 0.1781, so 17.8%."
           ],
-          why: "Customers taking the discount pay 99 instead of 100, 20 days early; compounded over the year that is far dearer than the 9% overdraft.",
-          rev: []
+          why: "Customers taking the discount pay 98 instead of 100, 45 days early; compounded over the year that is about twice the 9% overdraft rate.",
+          rev: ['fact']
         },
         {
           id: "mtq-c2-02-2", type: "mc", marks: 2, diff: 2,
           stem: "What should Calvetro do about its supplier's offer?",
           options: [
-            "Refuse it, because 2% is less than the 9% overdraft rate",
+            "Refuse it, because 1.5% is less than the 9% overdraft rate",
             "Refuse it, because paying early lengthens the cash operating cycle",
             "Take it only if it can pay from cash it already holds",
-            "Take it: refusing costs about 28% a year"
+            "Take it: refusing costs about 17% a year"
           ],
           answer: 3,
-          wrong: { 0: "2% is earned for 30 days; annualised it is about 28%, not 2%.", 1: "The cycle lengthens a little, but the cost of refusing is far above the cost of borrowing.", 2: "The overdraft has room, and borrowing at 9% to earn about 28% pays." },
-          why: "Cost of refusing = (1 + 2 ÷ 98)^(365 ÷ 30) - 1 = 27.9% a year, against 9% for the overdraft, so Calvetro should borrow and take the discount.",
-          rev: []
+          wrong: { 0: "1.5% is earned for 35 days; annualised it is about 17%, not 1.5%.", 1: "The cycle lengthens a little, but the cost of refusing is far above the cost of borrowing.", 2: "The overdraft has room, and borrowing at 9% to earn about 17% pays." },
+          why: "Cost of refusing = (1 + 1.5 ÷ 98.5)^(365 ÷ 35) - 1 = 17.1% a year, against 9% for the overdraft, so Calvetro should borrow and take the discount.",
+          rev: ['fact']
         },
         {
           id: "mtq-c2-02-3", type: "num", marks: 2, diff: 3,
-          stem: "Using the Miller-Orr model, what is the upper limit for Calvetro's cash balance? Give your answer to the nearest $.",
-          answer: { value: 67257, dp: 0, unit: "$" },
+          stem: "Using the Miller-Orr model, what is the return point for Calvetro's cash balance? Give your answer to the nearest $.",
+          answer: { value: 37894, dp: 0, unit: "$" },
           steps: [
-            "Variance = 2,500² = 6,250,000.",
-            "Spread = 3 x (0.75 x 40 x 6,250,000 ÷ 0.00025)^⅓ = 3 x (750,000,000,000)^⅓ = 3 x 9,085.6 = $27,257.",
-            "Upper limit = $40,000 + $27,257 = $67,257."
+            "Variance = 3,500² = 12,250,000.",
+            "Spread = 3 x (0.75 x 70 x 12,250,000 ÷ 0.0003)^⅓ = 3 x (2,143,750,000,000)^⅓ = 3 x 12,894.1 = $38,682.",
+            "Return point = $25,000 + $38,682 ÷ 3 = $25,000 + $12,894 = $37,894."
           ],
-          why: "The model uses the variance (standard deviation squared) and a daily interest rate to match daily cash flows; the upper limit is the lower limit plus the spread.",
-          rev: []
+          why: "The model uses the variance (standard deviation squared) and a daily interest rate to match daily cash flows; the return point is a third of the spread above the lower limit.",
+          rev: ['fact']
         },
         {
-          id: "mtq-c2-02-4", type: "mc", marks: 2, diff: 3,
-          stem: "Using the Miller-Orr model, to what level should Daniel bring the bank balance back whenever it reaches either limit?",
-          options: ["$53,628", "$49,086", "$9,086", "$67,257"],
+          id: "mtq-c2-02-4", type: "mc", marks: 2, diff: 2,
+          stem: "Calvetro's bank balance has just risen to the Miller-Orr upper limit. What should Daniel do?",
+          options: [
+            "Sell securities, bringing the balance down to the return point",
+            "Buy securities, bringing the balance down to the return point",
+            "Buy securities, bringing the balance down to the lower limit",
+            "Buy securities, bringing the balance halfway between the limits"
+          ],
           answer: 1,
-          wrong: { 0: "This sets the return point halfway up the spread instead of a third of the way.", 2: "This is a third of the spread without adding the lower limit.", 3: "This is the upper limit itself." },
-          why: "Spread = $27,257. Return point = lower limit + spread ÷ 3 = $40,000 + $9,086 = $49,086.",
-          rev: []
+          wrong: { 0: "Selling securities brings cash in, which would raise the balance further.", 2: "Going down to the lower limit would leave no room before securities must be sold again, raising transaction costs.", 3: "The model returns cash to the return point, a third of the spread above the lower limit, not halfway." },
+          why: "At the upper limit, surplus cash (two thirds of the spread) is used to buy securities, bringing the balance back to the return point.",
+          rev: ['fact']
         },
         {
           id: "mtq-c2-02-5", type: "match", marks: 2, diff: 2,
           stem: "Are the following statements about Calvetro's plans true or false?",
           rows: [
             "Offering customers a discount for early payment raises the finance cost of receivables.",
-            "Under Miller-Orr, Daniel should sell securities if the balance falls to $40,000.",
+            "The Miller-Orr lower limit of $25,000 is worked out by the model itself.",
             "A higher daily interest rate would narrow the Miller-Orr spread.",
-            "Taking the supplier's discount would lengthen Calvetro's payables days."
+            "Taking the supplier's discount would shorten Calvetro's payables days."
           ],
           cols: ["True", "False"],
-          answer: [1, 0, 0, 1],
-          why: "Faster collection lowers receivables and their finance cost; the discount is the cost. At the lower limit, securities are sold to restore the return point. The rate divides in the formula. Paying in 15 days instead of 45 shortens payables days.",
-          rev: []
+          answer: [1, 1, 0, 0],
+          why: "Faster collection lowers receivables and their finance cost; the discount is the cost. The lower limit is set by management, here the bank's minimum. The rate divides in the formula. Paying in 10 days instead of 45 shortens payables days.",
+          rev: ['fact']
         }
       ],
-      rev: []
+      rev: ['fact']
     }
   ],
   cr: [
@@ -1598,13 +1603,13 @@
             "Net benefit = $70,000 + $54,750 - $109,500 = $15,250."
           ],
           why: "A discount is judged by the finance and bad debt savings it brings against the discount given to the customers who take it.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-c2-01-2", type: "fill", marks: 6, diff: 3, unit: "$",
           stem: "Complete the evaluation of Proposal B, non-recourse factoring.",
           lines: [
-            { t: "Finance cost of receivables now", v: 245000 },
+            { t: "Overdraft interest on receivables now", gap: { value: 245000, dp: 0 } },
             { t: "Receivables under factoring (40 days)", gap: { value: 2000000, dp: 0 } },
             { t: "Interest on the factor's advance", gap: { value: 144000, dp: 0 } },
             { t: "Overdraft interest on the rest of the receivables", gap: { value: 28000, dp: 0 } },
@@ -1615,6 +1620,7 @@
             { t: "Net benefit of Proposal B", gap: { value: 111750, dp: 0 }, total: true }
           ],
           steps: [
+            "Interest now = $18,250,000 x 70 ÷ 365 x 7% = $3,500,000 x 7% = $245,000.",
             "Receivables = $18,250,000 x 40 ÷ 365 = $2,000,000.",
             "Advance = 80% x $2,000,000 = $1,600,000; interest = $1,600,000 x 9% = $144,000.",
             "Rest = $400,000 x 7% = $28,000.",
@@ -1624,7 +1630,7 @@
             "Net benefit = $73,000 + $273,750 + $130,000 - $365,000 = $111,750."
           ],
           why: "Factoring is judged on all its effects: cheaper or dearer finance on a smaller receivables balance, the bad debts the factor takes over, the administration saved, against the fee.",
-          rev: []
+          rev: ['fact']
         },
         {
           id: "cr-c2-01-3", type: "write", marks: 6, diff: 2,
@@ -1634,14 +1640,15 @@
             { p: "Reputation: some customers and suppliers may read factoring as a sign that Wendrovax is short of cash, which could weaken its standing or credit.", m: 1 },
             { p: "Loss of control: Wendrovax would no longer decide how and when to chase debts or grant credit, and the factor may refuse to take on some customers.", m: 1 },
             { p: "Non-recourse is valuable here because bad debts are high (1.5%) among small building firms, but the factor prices that risk into its fee; with recourse would be cheaper but leave the risk.", m: 1 },
-            { p: "The figures rest on estimates (40 days, fee, admin saving); if the factor collects more slowly or the saving is smaller, the benefit shrinks; the contract's length and notice terms matter.", m: 1 },
+            { p: "The figures rest on estimates (sales steady at $18.25m, 40 days, the $130,000 saving, which needs staff to leave); if the factor collects more slowly or the saving is smaller, the benefit shrinks; the contract's length and notice terms matter.", m: 1 },
+            { p: "The factor's advance costs 9%, more than the 7% overdraft, and its fee of $365,000 is the largest cost, so the benefit depends on the bad debts and admin it removes, not on cheaper finance.", m: 1 },
             { p: "Dependence: once the sales ledger staff are released it is hard and costly to bring credit control back in-house.", m: 1 },
             { p: "Alternatives: invoice discounting would give finance while keeping customer contact, or Wendrovax could fix its own credit control (prompt invoicing, credit checks) at lower cost.", m: 1 },
             { p: "Cash flow: the advance gives immediate cash and finance that grows with sales, easing pressure on the overdraft.", m: 1 },
             { p: "A reasoned conclusion, for example that factoring looks worthwhile if customer relations can be protected, perhaps after trying better internal control first.", m: 1 }
           ],
-          model: "Beyond the figures, Wendrovax must weigh how factoring would affect its customers. Many have bought from it for years, and they would now deal with the factor, whose collection methods may be firmer and less flexible than Wendrovax's own. If small builders feel pressed, some may move to rivals. There is also a reputational risk: customers, and perhaps suppliers, may take factoring as a sign that Wendrovax is short of cash, which could weaken its standing and its own credit terms. Factoring also means a loss of control. The factor, not Wendrovax, would decide how hard and how fast to chase debts, and it may decline to take on customers it judges too risky. Because the factoring is without recourse, the factor carries the credit risk, which is valuable when bad debts are as high as 1.5% among small building firms, but it is paying for that risk through its fee. The benefit rests on estimates: if the factor collects in more than 40 days or the admin saving is smaller than $130,000, the gain shrinks, so the contract's length and notice terms matter. Once the credit control staff have gone, it would be hard and costly to bring the work back in-house. In favour, factoring gives cash at once and finance that grows with sales. Wendrovax should also consider the alternatives: invoice discounting would provide finance while it keeps contact with customers, and its present problems, late invoicing and weak credit checks, could be fixed internally at lower cost. On balance, factoring looks worthwhile if customer relations can be protected, but Wendrovax may prefer to improve its own credit control first.",
-          rev: []
+          model: "Beyond the figures, Wendrovax must weigh how factoring would affect its customers. Many have bought from it for years, and they would now deal with the factor, whose collection methods may be firmer and less flexible than Wendrovax's own. If small builders feel pressed, some may move to rivals. There is also a reputational risk: customers, and perhaps suppliers, may take factoring as a sign that Wendrovax is short of cash, which could weaken its standing and its own credit terms. Factoring also means a loss of control. The factor, not Wendrovax, would decide how hard and how fast to chase debts, and it may decline to take on customers it judges too risky. Because the factoring is without recourse, the factor carries the credit risk, which is valuable when bad debts are as high as 1.5% among small building firms, but it is paying for that risk through its fee. The benefit rests on estimates: if sales change, the factor collects in more than 40 days or the admin saving of $130,000 is not achieved because staff cannot be released, the gain shrinks, so the contract's length and notice terms matter. The factor's advance at 9% is also dearer than the 7% overdraft, and its fee of $365,000 is the largest single cost, so the case rests on the bad debts and administration it removes rather than on cheaper finance. Once the credit control staff have gone, it would be hard and costly to bring the work back in-house. In favour, factoring gives cash at once and finance that grows with sales. Wendrovax should also consider the alternatives: invoice discounting would provide finance while it keeps contact with customers, and its present problems, late invoicing and weak credit checks, could be fixed internally at lower cost. On balance, factoring looks worthwhile if customer relations can be protected, but Wendrovax may prefer to improve its own credit control first.",
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-c2-01-4", type: "write", marks: 4, diff: 2,
@@ -1653,13 +1660,15 @@
             { p: "Use an aged receivables analysis to chase overdue debts in a set routine: statements, reminders, telephone calls.", m: 1 },
             { p: "Stop further supplies to customers who exceed terms or limits, and use a collection agency or legal action as a last resort.", m: 1 },
             { p: "Replace the experienced staff or train the team, and set targets (for example a collection period nearer the 30-day terms).", m: 1 },
-            { p: "Consider credit insurance to cover the risk of bad debts among small building firms.", m: 1 }
+            { p: "Consider credit insurance to cover the risk of bad debts among small building firms.", m: 1 },
+            { p: "Make paying easy and late payment costly: electronic invoicing, direct debit or online payment, and interest on overdue balances where the terms allow it.", m: 1 },
+            { p: "Shows the gain: each 10 days cut from the 70-day period releases $500,000 (18,250,000 x 10 ÷ 365) and saves $35,000 of overdraft interest a year.", m: 1 }
           ],
-          model: "Wendrovax's customers take 70 days against 30-day terms, so its own credit control is weak and can be improved in several ways. First, it should check creditworthiness before giving credit, using bank and trade references, credit agency reports and published accounts rather than a telephone call, and set a credit limit for each customer that is reviewed against how they pay. Second, invoices should go out on the day of delivery: sending them a week late adds a week to the time customers take. Third, the team should work from an aged receivables analysis, sending statements and reminders and making telephone calls on a fixed timetable, so the oldest and largest debts are chased first. Customers who go over their terms or limits should have further supplies stopped, with a collection agency or legal action as a last resort. Finally, the team needs enough trained staff to do this, with a target collection period nearer the 30-day terms, and Wendrovax could buy credit insurance to limit its losses from small builders who fail.",
-          rev: []
+          model: "Wendrovax's customers take 70 days against 30-day terms, so its own credit control is weak and can be improved in several ways. First, it should check creditworthiness before giving credit, using bank and trade references, credit agency reports and published accounts rather than a telephone call, and set a credit limit for each customer that is reviewed against how they pay. Second, invoices should go out on the day of delivery: sending them a week late adds a week to the time customers take. Third, the team should work from an aged receivables analysis, sending statements and reminders and making telephone calls on a fixed timetable, so the oldest and largest debts are chased first. Customers who go over their terms or limits should have further supplies stopped, with a collection agency or legal action as a last resort. Paying should be made easy, through electronic invoices and direct debit, and late payment can carry interest where the terms allow. Finally, the team needs enough trained staff to do this, with a target collection period nearer the 30-day terms, and Wendrovax could buy credit insurance to limit its losses from small builders who fail. The prize is large: each 10 days taken off the collection period releases $500,000 and saves $35,000 a year of overdraft interest.",
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['fact']
     },
     {
       id: "cr-c2-02", area: "c", o: ["c2c", "c2f"],
@@ -1684,7 +1693,7 @@
             "Ordering 20,000 at a time is cheapest, by $750 a year against 10,000."
           ],
           why: "With quantity discounts, total cost including purchases is compared at the EOQ and at each discount threshold; the purchase saving usually decides it.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-c2-02-2", type: "fill", marks: 4, diff: 2, unit: "$",
@@ -1702,7 +1711,7 @@
             "Return point = $30,000 + $28,348 ÷ 3 = $39,449."
           ],
           why: "The Miller-Orr spread uses the variance of daily flows and a daily interest rate; the return point sits a third of the spread above the lower limit set by the bank.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-c2-02-3", type: "write", marks: 5, diff: 2,
@@ -1714,10 +1723,12 @@
             { p: "Storage: 20,000 cartridges fit the 25,000 capacity, but leave little room for buffer stock or growth.", m: 1 },
             { p: "More cash is tied up in inventory, which must be financed and puts pressure on liquidity.", m: 1 },
             { p: "JIT needs reliable, nearby suppliers and steady demand; a supplier 400 km away with late deliveries makes stock-outs likely, so JIT does not suit Yzmorant now.", m: 1 },
-            { p: "JIT would also forgo the bulk discounts; it might be reconsidered if a closer or more reliable supplier were found.", m: 1 }
+            { p: "JIT would also forgo the bulk discounts; it might be reconsidered if a closer or more reliable supplier were found.", m: 1 },
+            { p: "Late deliveries and short-notice orders call for buffer inventory whatever order size is chosen, which adds holding cost and takes warehouse space.", m: 1 },
+            { p: "A reasoned recommendation, for example 10,000 for lower risk at a small extra cost, or 20,000 only while the current design is expected to last, keeping a buffer.", m: 1 }
           ],
-          model: "The calculation suggests ordering 20,000 cartridges at a time, but the EOQ model behind it assumes demand, prices and costs are known and constant, so the answer is a guide. The gain from moving to 20,000 rather than 10,000 is small beside total costs of about $1.2m, and a modest error in the holding cost of $1.20 could reverse the ranking. Larger orders raise average inventory, and with a design change every two or three years Yzmorant risks being left with cartridges it cannot sell; that obsolescence cost is not in the holding cost. Orders of 20,000 fit the warehouse's 25,000 capacity, but leave little room for buffer stock or growth, and more cash is tied up in inventory, which must be financed. Yzmorant might therefore choose 10,000, accepting a slightly higher cost for lower risk, or order 20,000 only while the current design is expected to last. Amina's just-in-time proposal does not suit Yzmorant at present. JIT depends on reliable, nearby suppliers and steady demand; a single manufacturer 400 km away that has delivered late several times would cause stock-outs and lost sales. JIT would also give up the bulk discounts. It could be reconsidered if Yzmorant found a closer, more reliable supplier.",
-          rev: []
+          model: "The calculation suggests ordering 20,000 cartridges at a time, but the EOQ model behind it assumes demand, prices and costs are known and constant, so the answer is a guide. The gain from moving to 20,000 rather than 10,000 is small beside total costs of about $1.2m, and a modest error in the holding cost of $1.20 could reverse the ranking. Larger orders raise average inventory, and with a design change every two or three years Yzmorant risks being left with cartridges it cannot sell; that obsolescence cost is not in the holding cost. Orders of 20,000 fit the warehouse's 25,000 capacity, but leave little room for buffer stock or growth, and more cash is tied up in inventory, which must be financed. Because the manufacturer delivers late and shops order at short notice, buffer inventory is needed whatever the order size, adding to holding cost and warehouse space. Yzmorant might therefore choose 10,000, accepting a slightly higher cost for lower risk, or order 20,000 only while the current design is expected to last. Amina's just-in-time proposal does not suit Yzmorant at present. JIT depends on reliable, nearby suppliers and steady demand; a single manufacturer 400 km away that has delivered late several times would cause stock-outs and lost sales. JIT would also give up the bulk discounts. It could be reconsidered if Yzmorant found a closer, more reliable supplier.",
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-c2-02-4", type: "write", marks: 5, diff: 2,
@@ -1728,13 +1739,14 @@
             { p: "Between the limits no action is taken, which keeps transaction costs down while idle cash earns interest instead of lying in a current account paying none.", m: 1 },
             { p: "Limitation: it assumes cash flows are random and normally distributed, with a known and stable variance; seasonal or predictable flows are better handled with a cash budget.", m: 1 },
             { p: "Limitation: transaction costs and interest rates may change, and the lower limit is set by management or the bank, not the model.", m: 1 },
-            { p: "Surplus cash should go into safe, liquid short-term investments such as bank deposits, certificates of deposit or treasury bills, matched to when it may be needed.", m: 1 }
+            { p: "Surplus cash should go into safe, liquid short-term investments such as bank deposits, certificates of deposit or treasury bills, matched to when it may be needed.", m: 1 },
+            { p: "Avoid shares or long-dated bonds, whose value may fall when the cash is needed; choose by liquidity, safety and return, with issuers of good credit standing.", m: 1 }
           ],
-          model: "Under the Miller-Orr model Martin sets the lower limit at the $30,000 the bank requires and calculates the spread from the cost of each transaction, the variance of daily cash flows and the daily interest rate. He lets the balance move freely between the limits. When it reaches the upper limit, he buys short-term securities to bring it back to the return point, a third of the spread above the lower limit; when it falls to the lower limit, he sells securities to restore the return point. This replaces his present judgement with a rule, keeps the number of transactions down and means surplus cash earns interest instead of sitting in a current account paying nothing. The model has limits. It assumes daily cash flows are random, with a stable and known variance; if Yzmorant's flows are seasonal or partly predictable, a cash budget would plan them better. The transaction cost and interest rate may change, and the lower limit comes from the bank, not from the model. The surplus should be invested where it is safe and can be turned into cash quickly, such as short-term bank deposits, certificates of deposit or treasury bills, with maturities matched to when Yzmorant may need the cash.",
-          rev: []
+          model: "Under the Miller-Orr model Martin sets the lower limit at the $30,000 the bank requires and calculates the spread from the cost of each transaction, the variance of daily cash flows and the daily interest rate. He lets the balance move freely between the limits. When it reaches the upper limit, he buys short-term securities to bring it back to the return point, a third of the spread above the lower limit; when it falls to the lower limit, he sells securities to restore the return point. This replaces his present judgement with a rule, keeps the number of transactions down and means surplus cash earns interest instead of sitting in a current account paying nothing. The model has limits. It assumes daily cash flows are random, with a stable and known variance; if Yzmorant's flows are seasonal or partly predictable, a cash budget would plan them better. The transaction cost and interest rate may change, and the lower limit comes from the bank, not from the model. The surplus should be invested where it is safe and can be turned into cash quickly, such as short-term bank deposits, certificates of deposit or treasury bills, with maturities matched to when Yzmorant may need the cash. Shares or long-dated bonds would be unsuitable, as their value could fall just when the cash is needed.",
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };

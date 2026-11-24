@@ -159,7 +159,7 @@
       answer: 0,
       wrong: { 1: "Total assets less total liabilities is net assets, or equity.", 2: "All current liabilities come off, including the overdraft and accruals, not trade payables alone.", 3: "Cash is a current asset and is added, and liabilities are left out entirely here." },
       why: "Net working capital is current assets (inventory, receivables, cash) less current liabilities (payables, overdraft, accruals and other amounts due within a year).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-02", o: "c1a", type: "num", marks: 2, diff: 1,
@@ -172,7 +172,7 @@
         "Net working capital = $350,000 - $130,000 = $220,000."
       ],
       why: "Net working capital is current assets less current liabilities. A loan due in five years is a non-current liability, so it is left out.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-03", o: "c1a", type: "match", marks: 2, diff: 1,
@@ -181,7 +181,7 @@
       cols: ["Current asset", "Current liability", "Not working capital"],
       answer: [0, 1, 2, 0],
       why: "Work in progress is inventory and prepayments are current assets; an overdraft is repayable on demand, so current; vans are non-current assets, outside working capital.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-04", o: "c1a", type: "mr", marks: 2, diff: 1,
@@ -196,7 +196,7 @@
       answer: [0, 2],
       wrong: { 1: "A building is a non-current asset.", 3: "A loan due in five years is a non-current liability.", 4: "Share capital is equity, a long-term source of finance." },
       why: "Working capital is current assets (such as receivables) less current liabilities (such as accrued wages, due within weeks).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-05", o: "c1a", type: "mc", marks: 2, diff: 2,
@@ -205,7 +205,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: the part of a loan due within a year is current.", 1: "Statement 1 is also correct: gross working capital means current assets before liabilities.", 3: "Both statements are correct." },
       why: "Gross working capital is current assets; net working capital takes off current liabilities, which include any loan repayment due within twelve months.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-06", o: "c1a", type: "mc", marks: 2, diff: 1,
@@ -219,7 +219,7 @@
       answer: 3,
       wrong: { 0: "Raw materials are inventory, a current asset.", 1: "A short-term deposit is a short-term investment, a current asset.", 2: "Amounts owed by customers are trade receivables, a current asset." },
       why: "A patent with eight years to run is an intangible non-current asset. Current assets are turned into cash within a year.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-07", o: "c1a", type: "mc", marks: 2, diff: 2,
@@ -233,7 +233,7 @@
       answer: 2,
       wrong: { 0: "A consultancy buys few materials to hold.", 1: "It sells services, so it has no finished goods to store.", 3: "Nothing suggests it holds spare funds to invest; its money is tied up in work done." },
       why: "A service business invests in staff time before it can bill: work in progress (unbilled time) and then receivables are its main working capital.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-08", o: "c1a", type: "mc", marks: 2, diff: 1,
@@ -247,7 +247,7 @@
       answer: 1,
       wrong: { 0: "This runs the cycle backwards: receivables come last, just before cash returns.", 2: "Materials are bought before they become work in progress, and goods are finished before they are sold.", 3: "Goods cannot be finished before materials are bought and worked on." },
       why: "Cash buys materials, which are made into goods (work in progress, then finished goods), which are sold on credit (receivables), which turn back into cash.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-09", o: "c1a", type: "match", marks: 2, diff: 2,
@@ -261,7 +261,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 0],
       why: "An overdraft is repayable on demand; current liabilities can exceed current assets (many retailers); prepayments are current assets. Working capital is financed by a mix of short-term and long-term funds, not mainly share capital.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-10", o: "c1a", type: "mc", marks: 2, diff: 2,
@@ -275,7 +275,7 @@
       answer: 1,
       wrong: { 0: "Customers pay at the till, so receivables are small.", 2: "A retailer buys finished goods; it has no work in progress.", 3: "With fast-selling stock and 45 days' credit, payables are likely to exceed inventory and cash." },
       why: "Selling for cash and paying suppliers later means trade payables exceed inventory and receivables: suppliers finance the business and net working capital is negative.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-11", o: "c1a", type: "num", marks: 2, diff: 2,
@@ -287,7 +287,7 @@
         "Cash = $310,000 - $95,000 - $160,000 = $55,000."
       ],
       why: "Net working capital = current assets - current liabilities, so current assets are $310,000, of which $55,000 must be cash.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-12", o: "c1a", type: "mc", marks: 2, diff: 2,
@@ -301,7 +301,7 @@
       answer: 3,
       wrong: { 0: "Cash and payables both fall by the same amount, so net working capital is unchanged.", 1: "Inventory and payables both rise by the same amount, so net working capital is unchanged.", 2: "Cash rises and receivables fall by the same amount, so net working capital is unchanged." },
       why: "A long-term loan raises cash, a current asset, with no new current liability, so net working capital rises. Swaps within current items leave it unchanged.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-13", o: "c1a", type: "mc", marks: 2, diff: 3,
@@ -310,7 +310,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: an overdraft is a current liability, deducted from current assets.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: a manufacturer holds all three kinds of inventory." },
       why: "A manufacturer holds inventory at every stage of production. An overdraft is repayable on demand and is a current liability.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // c1b: liquidity against profitability
     {
@@ -325,7 +325,7 @@
       answer: 3,
       wrong: { 0: "Growth and market share are marketing and corporate aims, not working capital aims.", 1: "Tax planning is not an objective of working capital management.", 2: "Gearing and dividends belong to financing and dividend policy." },
       why: "Working capital management keeps the business able to pay its debts (liquidity) without tying up more funds than needed (profitability).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-02", o: "c1b", type: "mc", marks: 2, diff: 2,
@@ -339,7 +339,7 @@
       answer: 2,
       wrong: { 0: "More current assets usually raise liquidity, and the extra stock costs money to finance and store.", 1: "The extra inventory must be financed and stored, which lowers return; the two aims conflict here.", 3: "More current assets give a stronger current ratio, so liquidity does not fall." },
       why: "More inventory strengthens the current ratio and protects production, but the extra money tied up must be financed and stored, so return on capital falls.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-03", o: "c1b", type: "mr", marks: 2, diff: 2,
@@ -354,7 +354,7 @@
       answer: [0, 4],
       wrong: { 1: "Just-in-time cuts inventory, which lowers holding costs but also lowers current assets and the current ratio.", 2: "Turning slow stock into cash improves liquidity, but a sale at the normal price adds to profit rather than reducing it.", 3: "A buy-back pays cash out of the business, so liquidity falls." },
       why: "Idle cash is safe but earns little. Long-term loans are usually dearer than an overdraft, but they remove the risk of the bank calling in the overdraft and raise net working capital.",
-      rev: []
+      rev: ['fact']
     },
     {
       id: "c1b-04", o: "c1b", type: "match", marks: 2, diff: 2,
@@ -368,7 +368,7 @@
       cols: ["Raise profitability", "Lower profitability"],
       answer: [1, 0, 0, 1],
       why: "Idle cash and overdue receivables tie up funds and raise finance costs (and bad debts). Cutting excess stock frees cash; a discount worth more than the overdraft rate costs less than it saves.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-05", o: "c1b", type: "mc", marks: 2, diff: 1,
@@ -377,7 +377,7 @@
       answer: 1,
       wrong: { 0: "Overtrading is the opposite: too little working capital for the level of sales.", 2: "A company with a high current ratio can pay its debts, so it is not insolvent.", 3: "Gearing concerns debt against equity, not the level of current assets." },
       why: "Over-capitalisation means more working capital than the business needs: liquidity looks strong, but idle funds cut return on capital.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-06", o: "c1b", type: "mr", marks: 2, diff: 2,
@@ -392,7 +392,7 @@
       answer: [0, 3],
       wrong: { 1: "A rising current ratio suggests too much working capital, not too little.", 2: "Surplus cash on deposit points to over-capitalisation.", 4: "Revenue falling against non-current assets suggests slack, not stretched, trading." },
       why: "Overtrading means sales outgrow the capital base: growth is funded by the overdraft and by taking longer to pay suppliers.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-07", o: "c1b", type: "mc", marks: 2, diff: 2,
@@ -401,7 +401,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: excessive current assets give a high current ratio.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: overtrading is a cash problem, not a profit problem." },
       why: "Overtrading companies sell profitably but outrun their cash. Over-capitalised companies hold too many current assets, so their liquidity ratios look high.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-08", o: "c1b", type: "num", marks: 2, diff: 2,
@@ -413,7 +413,7 @@
         "Rise in profit = $40,000 - $2,500 = $37,500."
       ],
       why: "Holding idle cash while paying overdraft interest is costly over-capitalisation: using the cash saves the gap between the two rates on $500,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-09", o: "c1b", type: "mc", marks: 2, diff: 2,
@@ -427,7 +427,7 @@
       answer: 3,
       wrong: { 0: "Stock-outs are a shortage cost of holding too little inventory.", 1: "Lost discounts are a shortage cost of having too little cash.", 2: "Emergency borrowing is a shortage cost of too little liquidity." },
       why: "Storage costs come from holding too much inventory: they are a carrying cost. The other three are shortage costs of too little working capital.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-10", o: "c1b", type: "mc", marks: 2, diff: 2,
@@ -441,7 +441,7 @@
       answer: 2,
       wrong: { 0: "Depreciation is not a cash flow; it does not drain cash.", 1: "Low gearing makes borrowing easier, not harder.", 3: "A high current ratio means plenty of current assets, which usually helps payment." },
       why: "Profit is recognised when goods are sold, but cash arrives later. If receivables and inventory absorb the cash, a profitable company can still be unable to pay.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-11", o: "c1b", type: "match", marks: 2, diff: 2,
@@ -455,7 +455,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 0],
       why: "More current assets give a bigger cushion; a very high current ratio may signal idle funds. Short-term rates are usually lower but must be renewed. A company that cannot pay fails, however profitable.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-12", o: "c1b", type: "num", marks: 2, diff: 3,
@@ -466,7 +466,7 @@
         "ROCE = $1,350,000 ÷ $8,500,000 x 100 = 15.88%, so 15.9% (up from 15.0%)."
       ],
       why: "Cutting excess working capital lowers capital employed while profit stays the same, so return on capital rises: the profitability side of the trade-off.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-13", o: "c1b", type: "mc", marks: 2, diff: 3,
@@ -480,7 +480,7 @@
       answer: 0,
       wrong: { 1: "Paying out more cash would worsen the cash shortage.", 2: "Longer customer credit ties up more cash and deepens the overtrading.", 3: "More inventory absorbs cash the company does not have." },
       why: "These are signs of overtrading: growth funded by the overdraft and suppliers. The cure is more long-term capital, or slower growth and tighter working capital.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-14", o: "c1b", type: "mc", marks: 2, diff: 2,
@@ -494,7 +494,7 @@
       answer: 2,
       wrong: { 0: "No single ratio suits every business; 2:1 is only a rough guide.", 1: "Matching receivables and payables days has no special link to the best level.", 3: "Too few current assets raise shortage costs, such as lost sales and emergency borrowing." },
       why: "More working capital raises carrying costs (finance, storage) but cuts shortage costs (stock-outs, lost discounts); the best level minimises the two together.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // c1c: why working capital management matters
     {
@@ -509,7 +509,7 @@
       answer: 1,
       wrong: { 0: "Many things drive the share price; working capital is one influence, not the decider.", 2: "Many businesses hold more non-current than current assets.", 3: "Accounting standards set how items are reported, not how they are managed." },
       why: "Liquidity is the condition for survival, and working capital decisions also tie up large sums whose financing affects return.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c-02", o: "c1c", type: "match", marks: 2, diff: 2,
@@ -523,7 +523,7 @@
       cols: ["Investment decision", "Financing decision", "Dividend decision"],
       answer: [0, 1, 2, 0],
       why: "Levels of inventory and credit are investments in current assets; how they are funded is financing; whether freed cash is paid out is a dividend question.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c-03", o: "c1c", type: "mr", marks: 2, diff: 2,
@@ -538,7 +538,7 @@
       answer: [0, 2],
       wrong: { 1: "Working capital is financed by a mix of trade credit, overdrafts and long-term funds.", 3: "Annual reporting is no reason for daily attention; the balances move constantly.", 4: "Working capital decisions are usually quick to reverse, unlike most capital investments." },
       why: "Inventory, receivables and payables move constantly, and growth needs more of them, so cash can drain fast without close control.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c-04", o: "c1c", type: "num", marks: 2, diff: 2,
@@ -550,7 +550,7 @@
         "Cash released = $250,000; interest saved = $250,000 x 6% = $15,000."
       ],
       why: "Each day of credit ties up a day's sales ($25,000 here); ten days fewer releases $250,000, and the saving is the finance cost on it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c-05", o: "c1c", type: "mc", marks: 2, diff: 2,
@@ -559,7 +559,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: working capital decisions are made constantly, far more often than capital investments.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: freed cash cuts finance costs or funds valuable projects." },
       why: "Cash released lowers interest or funds positive-NPV projects, adding value. Working capital decisions are frequent, day-to-day decisions.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c-06", o: "c1c", type: "mc", marks: 2, diff: 2,
@@ -573,7 +573,7 @@
       answer: 3,
       wrong: { 0: "Paying late can cost supplier goodwill and credit.", 1: "Excess stock is costly to finance and keep.", 2: "Older debts are less likely to be paid." },
       why: "Depreciation of machinery depends on non-current assets, not on how inventory, receivables, payables and cash are managed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c-07", o: "c1c", type: "mc", marks: 2, diff: 2,
@@ -587,7 +587,7 @@
       answer: 3,
       wrong: { 0: "Depreciation of buildings is not working capital and moves no cash.", 1: "Last year's dividend has been paid; it is not a working capital matter now.", 2: "Vehicle tax treatment is a tax question, not working capital." },
       why: "With most assets in inventory and receivables funded by a repayable-on-demand overdraft, their size and funding drive both return and the risk of a cash crisis.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c-08", o: "c1c", type: "mc", marks: 2, diff: 1,
@@ -601,7 +601,7 @@
       answer: 1,
       wrong: { 0: "A high share price makes raising funds easier, not harder.", 2: "Long-term finance supports liquidity; too much is wasteful but rarely fatal.", 3: "Paying too little tax is a legal risk, not a common cause of failure." },
       why: "Businesses fail when they cannot pay creditors on time. Managing working capital keeps cash flowing in time to meet those debts.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c-09", o: "c1c", type: "match", marks: 2, diff: 2,
@@ -615,7 +615,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 0],
       why: "Credit terms and stock levels can be changed quickly; they touch customers, suppliers and lenders; less money tied up means less to finance. Every business needs liquidity, not only growing ones.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c-10", o: "c1c", type: "num", marks: 2, diff: 3,
@@ -628,7 +628,7 @@
         "Saving = $192,000 x (4% + 9%) = $24,960."
       ],
       why: "Inventory days are measured on cost of sales. Cutting 12 days frees $192,000, saving both the finance cost and the other holding costs on it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c-11", o: "c1c", type: "mc", marks: 2, diff: 3,
@@ -642,7 +642,7 @@
       answer: 3,
       wrong: { 0: "Lower risk is a benefit, but a positive-NPV project may add more value.", 1: "Cash released lowers costs or funds projects, which changes shareholder wealth.", 2: "Idle cash earns little; holding all of it is over-capitalisation." },
       why: "Good working capital management frees cash, and either saving interest or investing at a positive NPV raises the value of the company to its shareholders.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c-12", o: "c1c", type: "mc", marks: 2, diff: 2,
@@ -656,7 +656,7 @@
       answer: 2,
       wrong: { 0: "Working capital changes every day and needs continuous management.", 1: "Recording is accounting; management decides levels and funding.", 3: "It concerns suppliers, inventory, cash and the bank as well as customers, and is a finance matter." },
       why: "Working capital management is the day-to-day financial management of current assets and liabilities, keeping the business liquid while limiting the cost of funds tied up.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -675,7 +675,7 @@
             "Net working capital = 3,000 - 650 = $2,350k."
           ],
           why: "Net working capital is current assets less current liabilities; a loan due in six years is a non-current liability.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c1-01-2", type: "mc", marks: 2, diff: 1,
@@ -684,7 +684,7 @@
           answer: 0,
           wrong: { 1: "This counts the six-year loan as a current liability: 3,000 ÷ 2,150.", 2: "This is the quick ratio: it leaves out the inventory, 2,070 ÷ 650.", 3: "This leaves out the accruals: 3,000 ÷ 560." },
           why: "Current ratio = current assets ÷ current liabilities = 3,000 ÷ 650 = 4.62:1.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c1-01-3", type: "mc", marks: 2, diff: 2,
@@ -693,7 +693,7 @@
           answer: 1,
           wrong: { 0: "Overtrading means too little working capital; Harvessa has a large surplus.", 2: "Current assets far exceed current liabilities.", 3: "Harvessa can easily pay its current liabilities." },
           why: "A large idle cash balance and credit well above the industry norm mean more working capital than the business needs: over-capitalisation, with a low return on the funds tied up.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c1-01-4", type: "mr", marks: 2, diff: 2,
@@ -708,7 +708,7 @@
           answer: [0, 1],
           wrong: { 2: "More borrowing adds interest cost to an already idle cash pile.", 3: "More inventory ties up even more funds.", 4: "Paying early without a discount drains cash and earns nothing." },
           why: "Shorter credit frees cash tied up in receivables, and putting idle cash to work earns interest or saves it; both raise return while current assets stay ample.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c1-01-5", type: "match", marks: 2, diff: 2,
@@ -722,10 +722,10 @@
           cols: ["True", "False"],
           answer: [1, 0, 0, 0],
           why: "A very high current ratio can mean idle funds. Cash held could earn more or repay debt; safety costs return; shorter credit turns receivables into cash.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };
