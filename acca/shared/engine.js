@@ -74,7 +74,7 @@
   const blank = (q, r) => q.type === 'write' ? !(r && String(r.text || '').trim()) : r == null || (Array.isArray(r) ? (q.type === 'match' ? r.every(x => x == null) : q.type === 'fill' ? r.every(x => x == null || x === '') : !r.length) : String(r).trim() === '');
 
   // A mock paper. bank: { questions: [{ q, area }], mtq: [{ m, area }], weight: { area: outcome count } },
-  // plan: { otq2, otq1, mtq, mtqAreas }. Section A is shared out over the areas in proportion to their outcomes (largest
+  // plan: { otq2, otq1, mtq, mtqAreas, caseShare }. Section A is shared out over the areas in proportion to their outcomes (largest
   // remainder; ACCA publishes no weights, so this is an approximation), Section B takes one multi-task question per
   // area (of plan.mtqAreas when named). Returns { seed, plan, items: [{ q, area, section: 'A' } | { m, area, section: 'B' }] } or null when the
   // bank cannot fill the plan
@@ -86,16 +86,29 @@
     raw.slice().sort((a, b) => (b.v - Math.floor(b.v)) - (a.v - Math.floor(a.v)) || (a.k < b.k ? -1 : 1)).forEach(x => { if (left > 0) { out[x.k]++; left--; } });
     return out;
   }
+  // A question that opens with a case: its stem runs over CASE_WORDS words (the line used to measure ACCA's specimen
+  // exams; a measuring choice, no standard exists)
+  const CASE_WORDS = 40;
+  const isCase = q => String(q.stem || '').split(/\s+/).filter(Boolean).length > CASE_WORDS;
   function buildMock(bank, plan, seed) {
     const rnd = rng(seed), items = [];
+    // (spread over outcomes: one question per outcome before any outcome gets a second)
+    const spread = (pool, want) => {
+      const byO = {}; pool.forEach(x => { (byO[x.q.o] = byO[x.q.o] || []).push(x); });
+      const lanes = shuffle(Object.values(byO), rnd), pick = [];
+      for (let round = 0; pick.length < want && lanes.some(l => l.length > round); round++) lanes.forEach(l => { if (pick.length < want && l[round]) pick.push(l[round]); });
+      return pick;
+    };
     for (const marks of [2, 1]) {
       const n = marks === 2 ? plan.otq2 : plan.otq1, per = share(n, bank.weight);
+      // plan.caseShare: the share of Section A that opens with a case in ACCA's specimen (exam.caseShare); shared out
+      // over the areas like the questions themselves. Where an area has too few cases, the rest come from its others
+      const cases = plan.caseShare ? share(Math.round(n * plan.caseShare), per) : {};
       for (const area of Object.keys(per).sort()) {
         const pool = shuffle(bank.questions.filter(x => x.area === area && x.q.marks === marks), rnd);
-        // (spread over outcomes: one question per outcome before any outcome gets a second)
-        const byO = {}; pool.forEach(x => { (byO[x.q.o] = byO[x.q.o] || []).push(x); });
-        const lanes = shuffle(Object.values(byO), rnd), pick = [];
-        for (let round = 0; pick.length < per[area] && lanes.some(l => l.length > round); round++) lanes.forEach(l => { if (pick.length < per[area] && l[round]) pick.push(l[round]); });
+        const first = plan.caseShare ? spread(pool.filter(x => isCase(x.q)), cases[area] || 0) : [];
+        let pick = first.concat(spread(pool.filter(x => !plan.caseShare || !isCase(x.q)), per[area] - first.length));
+        if (pick.length < per[area]) { const taken = new Set(pick); pick = pick.concat(spread(pool.filter(x => !taken.has(x)), per[area] - pick.length)); }
         if (pick.length < per[area]) return null;
         pick.forEach(x => items.push({ q: x.q, area, section: 'A' }));
       }
