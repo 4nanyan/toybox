@@ -1087,6 +1087,7 @@
             { p: "EAC assumes each sweeper is replaced by an identical one for ever; new models may be cheaper to run, cleaner or required by the council, changing the costs.", m: 1 },
             { p: "The method ignores inflation and tax: running costs and prices may rise at different rates, and tax-allowable depreciation or relief on lease payments could change the ranking.", m: 1 },
             { p: "The cost of capital is assumed constant at 10%, and the analysis assumes the contract and the need for sweepers continue indefinitely.", m: 1 },
+            { p: "Buy or lease is a financing choice: strictly the lease should be compared at Harrowfield's cost of borrowing, not the 10% cost of capital; at a different rate the small gap could change.", m: 1 },
             { p: "Leasing passes the risk of rising running costs and breakdowns to the manufacturer, giving fixed, predictable costs that suit a fixed-price contract.", m: 1 },
             { p: "Leasing avoids a $120,000 outlay a sweeper and the resale risk; useful if borrowing or cash is limited.", m: 1 },
             { p: "Reliability matters for the council contract: new sweepers every two years under the lease, with maintenance by the maker, may reduce penalties for missed work.", m: 1 },

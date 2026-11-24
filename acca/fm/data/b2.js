@@ -1229,11 +1229,11 @@
         "Lending for long periods while savers deposit for short ones",
         "Setting the central bank's policy interest rate",
         "Spreading the risk of default over many borrowers",
-        "Guaranteeing borrowers a fixed rate whatever the market does"
+        "Issuing the country's banknotes and coins"
       ],
       answer: [2, 4],
       wrong: { 0: "Aggregation is a key role: banks gather small sums into loans of the size borrowers need.", 1: "Maturity transformation is a key role: savers can withdraw while the bank lends long.", 3: "Risk pooling is a key role: one default hurts the bank's large portfolio far less than it would hurt one saver." },
-      why: "Intermediaries such as banks aggregate funds, transform maturities, pool risk and cut the costs of finding and checking borrowers. The policy rate is set by the central bank, and the terms intermediaries offer move with the market.",
+      why: "Intermediaries such as banks aggregate funds, transform maturities, pool risk and cut the costs of finding and checking borrowers. Setting the policy rate and issuing the currency are jobs of the central bank, not of intermediaries.",
       rev: []
     },
     {
