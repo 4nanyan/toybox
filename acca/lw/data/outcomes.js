@@ -23,7 +23,8 @@ window.ACCA_LW = {
     // Section A has 25 objective test questions of 2 marks and 20 of 1 mark; Section B has 5 multi-task questions of
     // 6 marks; all questions are compulsory; pass mark 50% (section 9). Section 7 does not tie the multi-task
     // questions to any area, so they may come from any part
-    exam: { minutes: 120, passMark: 50, otq2: 25, otq1: 20, mtq: 5, mtqMarks: 6 }
+    // (caseShare: in ACCA's 2025 LW-GLO specimen 8 of 25 two-mark and 1 of 20 one-mark questions open with a case of over 40 words; the mock draws the same share, acca/shared/engine.js)
+    exam: { minutes: 120, passMark: 50, otq2: 25, otq1: 20, mtq: 5, mtqMarks: 6, caseShare: { 2: 0.32, 1: 0.05 } }
   },
   areas: [
     {

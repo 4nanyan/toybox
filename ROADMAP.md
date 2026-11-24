@@ -955,6 +955,38 @@ retrieval after each lesson, the spaced review, mixed practice weighted to weak 
   reachable), lessons at 390/320 px and tablet. Not tested: a real phone, Safari/iOS; whether learners find the extra
   tap on single-answer questions worth it (the owner's own use will tell).
 
+**Every paper against ACCA's own material (2026-11-24, UTC; owner: the other papers the same way as BT).** Sources per
+paper: the 2026-27 study guide, the latest specimen (BT, MA, FA, LW: the CBE specimen's exam.xml at
+specimen.accaglobal.com; PM, TX, AA: the latest specimen PDF; FR and FM: no public specimen, so ACCA's mock exams and
+the questions printed in its 2025-26 examiner's reports), and the two latest examiner's reports. Read for comparison
+only; nothing copied. Every exam's shape already matched. Found and done (659 questions, 43 cases and 28 written
+questions added; each objective item solved blind and fact-checked, changed items solved again; written questions
+fact-checked with their marking guides):
+- Errors fixed: FM annualised money-market returns by simple interest (the reports require compounding); FR's ROCE
+  used operating profit (ACCA: profit before finance costs and income taxes); TX said every appeal goes to HMRC first
+  (VAT appeals go to the Tribunal); AA taught outsourcing drawbacks the examiner gives no marks for, and its
+  three-column answer named the wrong columns; PM's big data pyramid put patterns at knowledge (ACCA: information);
+  a TX written question rested on a wrong holdover premise (rewritten); an AA case whose statement had no right
+  option; an AA bonus accrual worked from the wrong profit.
+- Gaps filled, by paper: AA (ISA 450, IAS 2 cost approximations, part exchange, insurance and rebate receivables,
+  Section B task types: three columns, governance, outsourcing, ISA 240, documentation, subsequent events), PM
+  (production budget, activity-based budget and balanced scorecard Section C, 14-15 mark requirements, exam
+  technique), FM (noise traders, PPP over part of a year, share count from nominal value, EPS from yields, gearing
+  measures, capital rationing, asset replacement, dividend policy, small-business finance), TX (transition profits,
+  39.35% dividends, death estate items, wasting assets, normal expenditure out of income, cross-tax 10-mark
+  question), FR (associate bought mid-year, IFRS 5 revaluation first, intra-group asset sale, lease definition,
+  Section C task types), MA (working back to standard profit, spreadsheet variances, pie angles), FA (statement
+  titles, intangibles note, FOUR-of-8 items), LW (apparent authority after revocation, single-member public company,
+  share classes, CISG mitigation, presenting bills).
+- Every bank: grids whose rows all share one answer (none existed, so the bank trained learners to expect a mix,
+  which ACCA's reports say costs marks), TWO-of-4 items as ACCA sets them, longer Section B cases with tables.
+- The mock draws each exam's measured share of case questions in Section A (`exam.caseShare`; LW by mark size):
+  in 200 mocks per paper every mock hits it (BT 12 of 46, MA 12 of 35, FA 15 of 35, LW 9 of 45, PM 9 of 15, TX 11,
+  FR 11, FM 10 of 15; before, the mean was 3 to 8). FM's share comes from the reports' questions, which ACCA picks
+  for being hard, so it may run high.
+- Not done: MA's "choose a graph" format (the engine cannot show graphs as options); AA has no Section A of single
+  questions, so no case share.
+
 **BT against ACCA's specimen (2026-11-24, UTC; owner: make BT match the real exam).** Source: ACCA's BT specimen exam
 (2025 CBE: 46 Section A questions, 6 multi-task questions; read for comparison only, nothing copied), its answers, the
 examiner's report for September 2022 to August 2023 and the 2026-27 study guide. Found: the exam's shape was right

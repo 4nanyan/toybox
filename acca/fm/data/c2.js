@@ -1535,7 +1535,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 1, 1],
       why: "Only the first is true: transaction cost is in the numerator of the spread formula, so a higher cost widens it. The return point is the lower limit plus one third of the spread; at the lower limit securities are sold to restore cash; and more volatile flows widen the spread.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

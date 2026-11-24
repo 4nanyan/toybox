@@ -1191,7 +1191,7 @@
       cols: ["Economy", "Efficiency", "Effectiveness"],
       answer: [0, 1, 2, 1],
       why: "The price of an input is economy; bins per crew and tonnes per $1,000 spent relate outputs to inputs (efficiency); the recycling rate against target shows how far the objective is met (effectiveness).",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "e3d-18", o: "e3d", type: "num", marks: 2, diff: 1,
@@ -1328,7 +1328,7 @@
           cols: ["Economy", "Efficiency", "Effectiveness"],
           answer: [0, 1, 1, 2],
           why: "The price of an input (tutor time) is economy; learners per $1,000 of cost and learners per tutor hour relate outputs to inputs (efficiency); the share gaining a qualification shows how far the objective is met (effectiveness).",
-          rev: ["fact"]
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e3-02-4", type: "mr", marks: 2, diff: 2,

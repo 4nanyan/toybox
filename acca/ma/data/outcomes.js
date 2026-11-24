@@ -20,7 +20,8 @@ window.ACCA_MA = {
     // of 2 marks, 3 multi-task questions of 10 marks, one each on budgeting (D), standard costing (E) and performance
     // measurement (F); pass mark 50%. The exam gives a formulae sheet and present value, annuity and normal
     // distribution tables (acca/shared/formulae.js); a calculator is the candidate's own
-    exam: { minutes: 120, passMark: 50, otq2: 35, otq1: 0, mtq: 3, mtqMarks: 10, mtqAreas: ['d', 'e', 'f'] }
+    // (caseShare: 12 of the 35 Section A questions of ACCA's 2025 MA specimen open with a case of over 40 words; the mock draws the same share, acca/shared/engine.js)
+    exam: { minutes: 120, passMark: 50, otq2: 35, otq1: 0, mtq: 3, mtqMarks: 10, mtqAreas: ['d', 'e', 'f'], caseShare: 0.34 }
   },
   areas: [
     {

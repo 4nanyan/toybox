@@ -1546,7 +1546,7 @@
         "The maintenance contract of $2,000 is a running cost, charged to profit or loss over the two years."
       ],
       why: "Cost is the purchase price after trade discounts plus costs to bring the asset to working condition, such as delivery and installation. Recoverable sales tax and maintenance are excluded.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "d4b-17", o: "d4b", type: "mc", marks: 2, diff: 2,
