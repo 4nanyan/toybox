@@ -31,14 +31,14 @@
         { t: "Large company", d: "A company whose augmented profits exceed £1,500,000 (shared among related 51% group companies), which must pay by quarterly instalments." }
       ],
       example: {
-        scenario: "Vantry Ltd has taxable total profits of £160,000 for the year ended 31 March 2026 and received dividends of £20,000 from an unrelated company. It has no related 51% group companies.",
+        scenario: "Velmora Ltd has taxable total profits of £160,000 for the year ended 31 March 2026 and received dividends of £20,000 from an unrelated company. It has no related 51% group companies.",
         steps: [
           "Augmented profits = £160,000 + £20,000 = £180,000, between the limits of £50,000 and £250,000.",
           "Tax at the main rate = £160,000 x 25% = £40,000.",
           "Marginal relief = (£250,000 - £180,000) x 3/200 x £160,000 ÷ £180,000 = £933.",
           "Corporation tax = £40,000 - £933 = £39,067, due on 1 January 2027."
         ],
-        answer: "Vantry pays £39,067. The dividends are not taxed, but they cut its marginal relief."
+        answer: "Velmora pays £39,067. The dividends are not taxed, but they cut its marginal relief."
       },
       traps: [
         { wrong: "Tax the first £50,000 at 19% and the rest at 25%.", right: "There are no bands: one rate, or the main rate less marginal relief, applies to all of TTP." },
@@ -58,7 +58,7 @@
   questions: [
     {
       id: "e4a-01", o: "e4a", type: "num", marks: 2, diff: 1,
-      stem: "Bramwell Ltd has taxable total profits of £180,000 for the year ended 31 March 2026. It received no dividends and has no related 51% group companies. What is its corporation tax liability? Give your answer to the nearest £.",
+      stem: "Bravento Ltd has taxable total profits of £180,000 for the year ended 31 March 2026. It received no dividends and has no related 51% group companies. What is its corporation tax liability? Give your answer to the nearest £.",
       answer: { value: 43950, dp: 0, unit: "£" },
       steps: [
         "Augmented profits = £180,000, between £50,000 and £250,000, so marginal relief applies.",
@@ -67,42 +67,42 @@
         "Corporation tax = £45,000 - £1,050 = £43,950."
       ],
       why: "With no dividends, TTP and augmented profits are equal, so the fraction TTP ÷ augmented profits is 1 and marginal relief is simply (£250,000 - £180,000) x 3/200.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4a-02", o: "e4a", type: "mc", marks: 2, diff: 2,
-      stem: "Copsey Ltd has taxable total profits of £120,000 for the year ended 31 December 2025 and received dividends of £30,000 from a company in which it holds 5% of the shares. It has no related 51% group companies. What is Copsey's corporation tax liability?",
+      stem: "Corvenza Ltd has taxable total profits of £120,000 for the year ended 31 December 2025 and received dividends of £30,000 from a company in which it holds 5% of the shares. It has no related 51% group companies. What is Corvenza's corporation tax liability?",
       options: ["£28,050", "£36,000", "£28,800", "£28,500"],
       answer: 2,
       wrong: { 0: "This ignores the dividends, working marginal relief on £120,000 alone; dividends count in augmented profits.", 1: "This taxes the dividends at 25% as if they were profits; dividends are exempt.", 3: "This leaves out the fraction TTP ÷ augmented profits (£120,000 ÷ £150,000) from marginal relief." },
       why: "Augmented profits = £150,000. Tax = £120,000 x 25% = £30,000, less marginal relief of (£250,000 - £150,000) x 3/200 x £120,000 ÷ £150,000 = £1,200, giving £28,800.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4a-03", o: "e4a", type: "num", marks: 2, diff: 2,
-      stem: "Dunford Ltd has taxable total profits of £210,000 for the year ended 31 March 2026. It received dividends of £20,000 from Elstow Ltd, its 60% subsidiary, and £14,000 from a company in which it holds 4%. Elstow is Dunford's only related 51% group company. What is Dunford's corporation tax liability? Give your answer to the nearest £.",
+      stem: "Durmaxa Ltd has taxable total profits of £210,000 for the year ended 31 March 2026. It received dividends of £20,000 from Elvaron Ltd, its 60% subsidiary, and £14,000 from a company in which it holds 4%. Elvaron is Durmaxa's only related 51% group company. What is Durmaxa's corporation tax liability? Give your answer to the nearest £.",
       answer: { value: 52500, dp: 0, unit: "£" },
       steps: [
-        "Limits are divided by 2 (Dunford and Elstow): upper limit £125,000, lower limit £25,000.",
-        "Augmented profits = £210,000 + £14,000 = £224,000 (the dividend from Elstow is left out).",
+        "Limits are divided by 2 (Durmaxa and Elvaron): upper limit £125,000, lower limit £25,000.",
+        "Augmented profits = £210,000 + £14,000 = £224,000 (the dividend from Elvaron is left out).",
         "£224,000 is above the upper limit of £125,000, so the main rate applies to all of TTP.",
         "Corporation tax = £210,000 x 25% = £52,500."
       ],
       why: "A 60% subsidiary is a related 51% group company, so the limits halve, and its dividends are left out of augmented profits. Augmented profits of £224,000 exceed the upper limit of £125,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4a-04", o: "e4a", type: "mc", marks: 2, diff: 2,
-      stem: "Fernlea Ltd owns 100% of two trading companies, both active throughout the year. Fernlea's taxable total profits for the year ended 31 March 2026 are £90,000, and it received no dividends. What is Fernlea's corporation tax liability?",
+      stem: "Fervonia Ltd owns 100% of two trading companies, both active throughout the year. Fervonia's taxable total profits for the year ended 31 March 2026 are £90,000, and it received no dividends. What is Fervonia's corporation tax liability?",
       options: ["£20,100", "£21,975", "£17,100", "£22,500"],
       answer: 3,
       wrong: { 0: "This uses the full limits, ignoring the two related 51% group companies.", 1: "This divides the limits by 2, counting only one related company.", 2: "This applies the small profits rate of 19% to all profits." },
       why: "Three related companies share the limits: upper limit £250,000 ÷ 3 = £83,333. Augmented profits of £90,000 exceed it, so tax is £90,000 x 25% = £22,500.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4a-05", o: "e4a", type: "num", marks: 2, diff: 2,
-      stem: "Greythorn Ltd prepared accounts for the nine months to 31 December 2025, with taxable total profits of £123,500. It received no dividends and has no related 51% group companies. What is its corporation tax liability for the period? Give your answer to the nearest £.",
+      stem: "Grevalto Ltd prepared accounts for the nine months to 31 December 2025, with taxable total profits of £123,500. It received no dividends and has no related 51% group companies. What is its corporation tax liability for the period? Give your answer to the nearest £.",
       answer: { value: 29915, dp: 0, unit: "£" },
       steps: [
         "Limits for 9 months: upper £250,000 x 9/12 = £187,500; lower £50,000 x 9/12 = £37,500.",
@@ -111,119 +111,119 @@
         "Marginal relief = (£187,500 - £123,500) x 3/200 = £960; corporation tax = £30,875 - £960 = £29,915."
       ],
       why: "For a short accounting period both limits are scaled by months ÷ 12, and marginal relief uses the scaled upper limit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4a-06", o: "e4a", type: "mc", marks: 2, diff: 2,
-      stem: "Harcombe Ltd began trading on 1 October 2025 and prepared accounts for the six months to 31 March 2026, with taxable total profits of £30,000. It received no dividends and has no related 51% group companies. What is its corporation tax liability for the period?",
+      stem: "Harvessin Ltd began trading on 1 October 2025 and prepared accounts for the six months to 31 March 2026, with taxable total profits of £30,000. It received no dividends and has no related 51% group companies. What is its corporation tax liability for the period?",
       options: ["£5,700", "£6,075", "£6,000", "£7,500"],
       answer: 1,
       wrong: { 0: "This uses the full lower limit of £50,000 instead of £25,000 for six months.", 2: "This taxes £25,000 at 19% and £5,000 at 25%; corporation tax has no bands.", 3: "This applies the main rate without marginal relief, but £30,000 is below the scaled upper limit." },
       why: "Limits for 6 months are £25,000 and £125,000. Tax = £30,000 x 25% = £7,500, less marginal relief of (£125,000 - £30,000) x 3/200 = £1,425, giving £6,075.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4a-07", o: "e4a", type: "mc", marks: 2, diff: 2,
-      stem: "Ormley Ltd has taxable total profits of £150,000 for the year ended 31 March 2026, with no dividend income and no related 51% group companies. If its taxable total profits had been £1,000 higher, by how much would its corporation tax have risen?",
+      stem: "Orvenna Ltd has taxable total profits of £150,000 for the year ended 31 March 2026, with no dividend income and no related 51% group companies. If its taxable total profits had been £1,000 higher, by how much would its corporation tax have risen?",
       options: ["£265", "£250", "£235", "£190"],
       answer: 0,
       wrong: { 1: "This is the main rate alone; extra profit also reduces marginal relief by 1.5p a pound.", 2: "This takes the 1.5% off the main rate instead of adding it.", 3: "This is the small profits rate, which applies only up to £50,000." },
       why: "Between the limits each extra £1 of profit attracts 25p of tax and cuts marginal relief by 3/200 of £1 (1.5p), so the marginal rate is 26.5%: £1,000 x 26.5% = £265.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4a-08", o: "e4a", type: "mr", marks: 2, diff: 2,
-      stem: "Calver Ltd's records for the year ended 31 March 2026 include the items below. Which TWO are included in Calver's augmented profits?",
+      stem: "Calvessa Ltd's records for the year ended 31 March 2026 include the items below. Which TWO are included in Calvessa's augmented profits?",
       options: [
         "A chargeable gain of £18,000 on the sale of a warehouse",
         "Dividends of £9,000 received from a 75% subsidiary",
         "Dividends of £4,000 received from a 10% holding in an unrelated company",
-        "Dividends of £20,000 paid by Calver to its own shareholders",
-        "A qualifying charitable donation of £5,000 paid by Calver"
+        "Dividends of £20,000 paid by Calvessa to its own shareholders",
+        "A qualifying charitable donation of £5,000 paid by Calvessa"
       ],
       answer: [0, 2],
       wrong: { 1: "Dividends from a related 51% group company are left out of augmented profits.", 3: "Dividends paid are an appropriation of profit and do not affect corporation tax.", 4: "A qualifying charitable donation is deducted in arriving at TTP; it is not added." },
       why: "Augmented profits are TTP, which includes chargeable gains, plus exempt dividends received from companies that are not related 51% group companies.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4a-09", o: "e4a", type: "match", marks: 2, diff: 2,
-      stem: "Lanyard Ltd owns shares in several companies. Are the following statements about counting its related 51% group companies true or false?",
+      stem: "Lanquera Ltd owns shares in several companies. Are the following statements about counting its related 51% group companies true or false?",
       rows: [
         "A 100% subsidiary that has been dormant for the whole period counts.",
         "A 70% subsidiary resident overseas counts.",
-        "A company in which Lanyard holds exactly 50% of the shares counts.",
-        "Two 80% subsidiaries of Lanyard are related 51% group companies of each other."
+        "A company in which Lanquera holds exactly 50% of the shares counts.",
+        "Two 80% subsidiaries of Lanquera are related 51% group companies of each other."
       ],
       cols: ["True", "False"],
       answer: [1, 0, 1, 0],
       why: "A related 51% group company is held more than 50%, directly or indirectly, wherever it is resident; dormant companies are left out. Fellow subsidiaries of one parent are related to each other.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4a-10", o: "e4a", type: "mc", marks: 2, diff: 1,
-      stem: "Kesgrave Ltd is a large company that was also large in the previous year. It prepares accounts for the year ended 31 March 2026. When is its first quarterly instalment of corporation tax due?",
+      stem: "Kesmira Ltd is a large company that was also large in the previous year. It prepares accounts for the year ended 31 March 2026. When is its first quarterly instalment of corporation tax due?",
       options: ["14 July 2025", "14 October 2025", "1 January 2027", "14 July 2026"],
       answer: 1,
       wrong: { 0: "This is the 14th of the fourth month; instalments start in the seventh month of the period.", 2: "This is the normal due date for a company that is not large.", 3: "This is the last instalment, in the 16th month." },
       why: "Instalments fall on the 14th of the 7th, 10th, 13th and 16th months from the start of the period: 14 October 2025, 14 January, 14 April and 14 July 2026.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4a-11", o: "e4a", type: "mc", marks: 2, diff: 3,
       stem: "Each company below has a 12-month accounting period ending on 31 March 2026, and had the same level of profits and the same group in the previous year. Which company must pay its corporation tax by quarterly instalments?",
       options: [
-        "Avonmere Ltd: augmented profits £1,420,000, no related 51% group companies",
-        "Brackley Ltd: augmented profits £820,000, one related 51% group company",
-        "Cresswell Ltd: TTP £1,460,000, dividends of £30,000 from a 2% holding, no related companies",
-        "Dunholme Ltd: augmented profits £700,000, one related 51% group company"
+        "Avelzora Ltd: augmented profits £1,420,000, no related 51% group companies",
+        "Brixavel Ltd: augmented profits £820,000, one related 51% group company",
+        "Crevalis Ltd: TTP £1,460,000, dividends of £30,000 from a 2% holding, no related companies",
+        "Dunvaria Ltd: augmented profits £700,000, one related 51% group company"
       ],
       answer: 1,
       wrong: { 0: "£1,420,000 is below the threshold of £1,500,000 for a company with no related companies.", 2: "Augmented profits are £1,490,000, just below the threshold of £1,500,000.", 3: "The threshold is £1,500,000 ÷ 2 = £750,000, and £700,000 is below it." },
-      why: "Brackley's threshold is £1,500,000 ÷ 2 = £750,000. Its augmented profits of £820,000 exceed it, and it was large in the previous year too, so it pays by instalments.",
-      rev: []
+      why: "Brixavel's threshold is £1,500,000 ÷ 2 = £750,000. Its augmented profits of £820,000 exceed it, and it was large in the previous year too, so it pays by instalments.",
+      rev: ['solve', 'fact']
     },
     {
       id: "e4a-12", o: "e4a", type: "num", marks: 2, diff: 1,
-      stem: "Selbourne Ltd has no related 51% group companies and has been a large company for several years. Its taxable total profits for the year ended 31 December 2025 are £1,960,000 and it received no dividends. What is each of its quarterly instalments of corporation tax for the year? Give your answer to the nearest £.",
+      stem: "Selvarine Ltd has no related 51% group companies and has been a large company for several years. Its taxable total profits for the year ended 31 December 2025 are £1,960,000 and it received no dividends. What is each of its quarterly instalments of corporation tax for the year? Give your answer to the nearest £.",
       answer: { value: 122500, dp: 0, unit: "£" },
       steps: [
         "Augmented profits are above £250,000, so tax = £1,960,000 x 25% = £490,000.",
         "Each of the four instalments = £490,000 ÷ 4 = £122,500."
       ],
       why: "For a 12-month period each quarterly instalment is a quarter of the corporation tax liability for the period.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4a-13", o: "e4a", type: "mc", marks: 2, diff: 2,
-      stem: "Pellow Ltd prepares accounts for the year ended 31 December 2025 and has no related 51% group companies. Consider these statements. (1) If Pellow's augmented profits are £44,000, it pays corporation tax at 19% on its taxable total profits. (2) Because the period straddles 31 March 2025, Pellow's profits must be split between FY2024 and FY2025 and taxed at different rates. Which is correct?",
+      stem: "Pelvanor Ltd prepares accounts for the year ended 31 December 2025 and has no related 51% group companies. Consider these statements. (1) If Pelvanor's augmented profits are £44,000, it pays corporation tax at 19% on its taxable total profits. (2) Because the period straddles 31 March 2025, Pelvanor's profits must be split between FY2024 and FY2025 and taxed at different rates. Which is correct?",
       options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
       answer: 0,
       wrong: { 1: "Statement 1 is correct: £44,000 is below the lower limit of £50,000. Statement 2 is wrong.", 2: "Statement 2 is wrong: the rates and limits for FY2024 and FY2025 are the same.", 3: "Statement 1 is correct, so 'neither' cannot be right." },
       why: "Augmented profits of £44,000 are within the lower limit, so 19% applies. A split between financial years matters only when rates or limits change, and they are the same for FY2023 to FY2025.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4a-14", o: "e4a", type: "mc", marks: 2, diff: 2,
-      stem: "Thursby Ltd has taxable total profits of £240,000 for the year ended 31 March 2026 and received dividends of £20,000 from an unrelated company. It has no related 51% group companies. What is its corporation tax liability?",
+      stem: "Torvessa Ltd has taxable total profits of £240,000 for the year ended 31 March 2026 and received dividends of £20,000 from an unrelated company. It has no related 51% group companies. What is its corporation tax liability?",
       options: ["£60,000", "£59,850", "£65,000", "£45,600"],
       answer: 0,
       wrong: { 1: "This gives marginal relief on £240,000 alone, ignoring the dividends that take augmented profits above £250,000.", 2: "This taxes the dividends as well; they are exempt.", 3: "This applies the small profits rate, which needs augmented profits of £50,000 or less." },
       why: "Augmented profits = £260,000, above the upper limit, so the main rate applies to TTP with no marginal relief: £240,000 x 25% = £60,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4a-15", o: "e4a", type: "mc", marks: 2, diff: 1,
-      stem: "Wrenfield Ltd has two related 51% group companies and a 12-month accounting period. It pays corporation tax at the small profits rate only if its augmented profits are not more than ________. Which figure correctly completes this sentence?",
+      stem: "Wervantis Ltd has two related 51% group companies and a 12-month accounting period. It pays corporation tax at the small profits rate only if its augmented profits are not more than ________. Which figure correctly completes this sentence?",
       options: ["£25,000", "£16,667", "£50,000", "£83,333"],
       answer: 1,
       wrong: { 0: "This divides by 2; with two related companies there are three companies in all.", 2: "This is the limit for a company with no related companies.", 3: "This is the upper limit divided by three, not the lower limit." },
       why: "The lower limit of £50,000 is divided by 1 + 2 = 3, giving £16,667.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4a-16", o: "e4a", type: "num", marks: 2, diff: 3,
-      stem: "Yarrow Ltd has one related 51% group company. Its taxable total profits for the year ended 31 March 2026 are £70,000, and it received dividends of £5,000 from a company in which it holds 8%. What is Yarrow's corporation tax liability? Give your answer to the nearest £.",
+      stem: "Yarvella Ltd has one related 51% group company. Its taxable total profits for the year ended 31 March 2026 are £70,000, and it received dividends of £5,000 from a company in which it holds 8%. What is Yarvella's corporation tax liability? Give your answer to the nearest £.",
       answer: { value: 16800, dp: 0, unit: "£" },
       steps: [
         "Limits divided by 2: upper £125,000, lower £25,000.",
@@ -232,79 +232,79 @@
         "Marginal relief = (£125,000 - £75,000) x 3/200 x £70,000 ÷ £75,000 = £700; corporation tax = £17,500 - £700 = £16,800."
       ],
       why: "Marginal relief uses the shared upper limit, and the fraction TTP ÷ augmented profits scales it down because part of augmented profits is untaxed dividends.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4a-17", o: "e4a", type: "mc", marks: 2, diff: 1,
-      stem: "Lissett Ltd, which is not a large company, prepared accounts for the nine months from 1 April 2025 to 31 December 2025. By what date must it pay its corporation tax for this period?",
+      stem: "Lisvaro Ltd, which is not a large company, prepared accounts for the nine months from 1 April 2025 to 31 December 2025. By what date must it pay its corporation tax for this period?",
       options: ["14 July 2026", "31 December 2026", "1 January 2027", "1 October 2026"],
       answer: 3,
-      wrong: { 0: "This would be an instalment date; Lissett is not large, so it pays in one sum.", 1: "This is the filing date for the return, 12 months after the period ends.", 2: "This is 12 months and 1 day after the period ends." },
+      wrong: { 0: "This would be an instalment date; Lisvaro is not large, so it pays in one sum.", 1: "This is the filing date for the return, 12 months after the period ends.", 2: "This is 12 months and 1 day after the period ends." },
       why: "A company that is not large pays its corporation tax 9 months and 1 day after the end of the accounting period: 1 October 2026.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
     {
       id: "mtq-e4-01", area: "e", o: ["e4a"],
-      scenario: "Thornaby Ltd, a trading company, changed its accounting date and prepared accounts for the ten months from 1 March 2025 to 31 December 2025. Its taxable total profits for the period are £190,000. During the period it received dividends of £12,000 from Ulcombe Ltd, a trading company in which it has held 70% of the shares for many years, and £18,000 from Vexley plc, in which it holds 1%. Thornaby has no other shareholdings and no other related companies. It was not a large company in the previous year.",
+      scenario: "Tavrello Ltd, a trading company, changed its accounting date and prepared accounts for the ten months from 1 March 2025 to 31 December 2025. Its taxable total profits for the period are £190,000. During the period it received dividends of £12,000 from Ulvarion Ltd, a trading company in which it has held 70% of the shares for many years, and £18,000 from Vexoria plc, in which it holds 1%. Tavrello has no other shareholdings and no other related companies. It was not a large company in the previous year.",
       items: [
         {
           id: "mtq-e4-01-1", type: "num", marks: 2, diff: 2,
-          stem: "What is Thornaby's upper limit for the ten-month period? Give your answer to the nearest £.",
+          stem: "What is Tavrello's upper limit for the ten-month period? Give your answer to the nearest £.",
           answer: { value: 104167, dp: 0, unit: "£" },
           steps: [
-            "Ulcombe is a related 51% group company, so the limit is shared by 2.",
+            "Ulvarion is a related 51% group company, so the limit is shared by 2.",
             "Upper limit = £250,000 x 10/12 ÷ 2 = £104,167."
           ],
           why: "The upper limit is scaled by months ÷ 12 for a short period and divided by 1 + the number of related 51% group companies.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e4-01-2", type: "num", marks: 2, diff: 1,
-          stem: "What are Thornaby's augmented profits for the period? Give your answer to the nearest £.",
+          stem: "What are Tavrello's augmented profits for the period? Give your answer to the nearest £.",
           answer: { value: 208000, dp: 0, unit: "£" },
           steps: [
-            "Dividends from Ulcombe, a related 51% group company, are left out.",
+            "Dividends from Ulvarion, a related 51% group company, are left out.",
             "Augmented profits = £190,000 + £18,000 = £208,000."
           ],
           why: "Augmented profits add to TTP only dividends from companies that are not related 51% group companies.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e4-01-3", type: "mc", marks: 2, diff: 2,
-          stem: "What is Thornaby's corporation tax liability for the period?",
+          stem: "What is Tavrello's corporation tax liability for the period?",
           options: ["£47,495", "£52,000", "£46,925", "£47,500"],
           answer: 3,
-          wrong: { 0: "This scales the limits for ten months but forgets to share them with Ulcombe.", 1: "This taxes augmented profits; the dividends are exempt.", 2: "This uses the full 12-month limit of £250,000 and does not share it." },
+          wrong: { 0: "This scales the limits for ten months but forgets to share them with Ulvarion.", 1: "This taxes augmented profits; the dividends are exempt.", 2: "This uses the full 12-month limit of £250,000 and does not share it." },
           why: "Augmented profits of £208,000 exceed the upper limit of £104,167, so the main rate applies to TTP: £190,000 x 25% = £47,500.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e4-01-4", type: "mc", marks: 2, diff: 2,
-          stem: "By what date must Thornaby pay its corporation tax for the period?",
+          stem: "By what date must Tavrello pay its corporation tax for the period?",
           options: ["1 October 2026", "14 July 2026", "31 December 2026", "1 January 2027"],
           answer: 0,
-          wrong: { 1: "Thornaby is not large (its threshold is £625,000), so it does not pay by instalments.", 2: "This is the filing date for the return, not the payment date.", 3: "This is 12 months and 1 day after the period ends." },
+          wrong: { 1: "Tavrello is not large (its threshold is £625,000), so it does not pay by instalments.", 2: "This is the filing date for the return, not the payment date.", 3: "This is 12 months and 1 day after the period ends." },
           why: "The large-company threshold is £1,500,000 x 10/12 ÷ 2 = £625,000; augmented profits of £208,000 are below it, so tax is due 9 months and 1 day after 31 December 2025.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e4-01-5", type: "match", marks: 2, diff: 2,
-          stem: "Are the following statements about Thornaby true or false?",
+          stem: "Are the following statements about Tavrello true or false?",
           rows: [
-            "If Ulcombe had been dormant throughout the period, Thornaby's upper limit would be £208,333.",
-            "The dividend from Ulcombe is taxed as part of Thornaby's taxable total profits.",
-            "Thornaby's corporation tax return for the period is due by 31 December 2026.",
+            "The dividend from Vexoria plc is exempt from corporation tax.",
+            "The dividend from Ulvarion is taxed as part of Tavrello's taxable total profits.",
+            "Tavrello's corporation tax return for the period is due by 31 December 2026.",
             "The ten-month period must be split into two accounting periods."
           ],
           cols: ["True", "False"],
           answer: [0, 1, 0, 1],
-          why: "A dormant company is not counted, leaving £250,000 x 10/12 = £208,333. Dividends are exempt. The return is due 12 months after the period ends. A period of 12 months or less is one accounting period.",
-          rev: []
+          why: "Dividends received are exempt whoever pays them; they count only towards augmented profits, and the one from Ulvarion not even there. The return is due 12 months after the period ends. A period of 12 months or less is one accounting period.",
+          rev: ['fact']
         }
       ],
-      rev: []
+      rev: ['fact']
     }
   ],
   cr: []
