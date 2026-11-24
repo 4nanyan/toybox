@@ -71,14 +71,14 @@
         { t: "Bed and breakfasting", d: "Selling shares and buying them back at once to make a gain or loss; the 30-day rule stops it working." }
       ],
       example: {
-        scenario: "Lucius Crane held 4,000 shares in Tamberlin plc in his share pool, costing £12,000. On 10 October 2025 he sold 2,000 for £9,000. On 25 October 2025 he bought 500 for £2,100.",
+        scenario: "Lucius Crane held 5,000 shares in Tamberlin plc in his share pool, costing £14,000. On 8 October 2025 he sold 2,500 for £11,250. On 22 October 2025 he bought 1,000 for £4,300.",
         steps: [
-          "Match first with the 500 bought within 30 days: proceeds 500/2,000 x £9,000 = £2,250 less £2,100 = £150 gain.",
-          "Then 1,500 from the pool: cost 1,500/4,000 x £12,000 = £4,500; proceeds £6,750; gain £2,250.",
-          "Total gain = £150 + £2,250 = £2,400.",
-          "The pool now holds 2,500 shares costing £7,500; the 500 bought on 25 October are used up."
+          "Match first with the 1,000 bought within 30 days: proceeds 1,000/2,500 x £11,250 = £4,500 less £4,300 = £200 gain.",
+          "Then 1,500 from the pool: cost 1,500/5,000 x £14,000 = £4,200; proceeds £6,750; gain £2,550.",
+          "Total gain = £200 + £2,550 = £2,750.",
+          "The pool now holds 3,500 shares costing £9,800; the 1,000 bought on 22 October are used up."
         ],
-        answer: "Lucius's gain is £2,400, and his pool carries forward 2,500 shares at a cost of £7,500."
+        answer: "Lucius's gain is £2,750, and his pool carries forward 3,500 shares at a cost of £9,800."
       },
       traps: [
         { wrong: "Match with the pool first.", right: "Same-day buys first, then the next 30 days, then the pool." },
@@ -122,14 +122,14 @@
         { t: "Reorganisation", d: "A change to a company's share capital, such as new classes of shares, with the original cost shared among the new holdings." }
       ],
       example: {
-        scenario: "Wilfred Ansty bought 5,000 shares in Corvane plc for £15,000. In 2025/26 Dellmoor plc took Corvane over, giving 2 Dellmoor shares (worth £3.00 each) and £1.50 in cash for each Corvane share.",
+        scenario: "Wilfred Mensah bought 4,000 shares in Arnholt plc for £12,000. In 2025/26 Pellcrest plc took Arnholt over, giving 3 Pellcrest shares (worth £2.50 each) and £2.50 in cash for each Arnholt share.",
         steps: [
-          "Consideration: 10,000 Dellmoor shares x £3.00 = £30,000, plus cash 5,000 x £1.50 = £7,500; total £37,500.",
-          "Cost given against the cash = £15,000 x £7,500 ÷ £37,500 = £3,000.",
-          "Gain on the cash = £7,500 - £3,000 = £4,500, taxed in 2025/26.",
-          "The Dellmoor shares take the rest of the cost: £15,000 - £3,000 = £12,000."
+          "Consideration: 12,000 Pellcrest shares x £2.50 = £30,000, plus cash 4,000 x £2.50 = £10,000; total £40,000.",
+          "Cost given against the cash = £12,000 x £10,000 ÷ £40,000 = £3,000.",
+          "Gain on the cash = £10,000 - £3,000 = £7,000, taxed in 2025/26.",
+          "The Pellcrest shares take the rest of the cost: £12,000 - £3,000 = £9,000."
         ],
-        answer: "Wilfred has a gain of £4,500 now; his 10,000 Dellmoor shares have a cost of £12,000."
+        answer: "Wilfred has a gain of £7,000 now; his 12,000 Pellcrest shares have a cost of £9,000."
       },
       traps: [
         { wrong: "Bonus shares are acquired at market value.", right: "They are added at nil cost." },
@@ -170,7 +170,7 @@
         { t: "Convertible loan stock", d: "Company loan stock that can be changed into shares; not a qualifying corporate bond, so chargeable." }
       ],
       example: {
-        scenario: "In 2025/26 Ursula Penhale sold Treasury stock at a gain of £3,900, sterling non-convertible loan stock in Astorbel plc at a loss of £1,400, and ordinary shares in Astorbel plc at a gain of £8,600.",
+        scenario: "In 2025/26 Ursula Bianchi sold Treasury stock at a gain of £3,900, sterling non-convertible loan stock in Astorbel plc at a loss of £1,400, and ordinary shares in Astorbel plc at a gain of £8,600.",
         steps: [
           "Treasury stock is a gilt: exempt, so the £3,900 gain is ignored.",
           "The loan stock is a qualifying corporate bond: exempt, so the £1,400 loss is not allowable.",
@@ -203,7 +203,7 @@
         "Market value = 8,000 x £2.48 = £19,840."
       ],
       why: "Quoted shares are valued at the lower quoted price plus half the difference between the two prices.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4a-02", o: "c4a", type: "mc", marks: 2, diff: 2,
@@ -212,7 +212,7 @@
       answer: 2,
       wrong: { 0: "This uses the lower quoted price only.", 1: "This adds a quarter of the difference, an old rule; the rule now adds half.", 3: "This uses the higher quoted price." },
       why: "Value = 620p + 1/2 x 8p = 624p; 3,000 x £6.24 = £18,720.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4a-03", o: "c4a", type: "num", marks: 2, diff: 2,
@@ -224,7 +224,7 @@
         "Gain = £18,300 - £7,450 = £10,850."
       ],
       why: "A gift is a disposal at market value; quoted shares are valued at the mid-point of the quoted prices.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4a-04", o: "c4a", type: "mc", marks: 2, diff: 2,
@@ -233,7 +233,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: an arm's length sale uses the actual proceeds; statement 1 is right.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: gifts are valued at the mid-point." },
       why: "Market value, and so the quoted price rule, is used only where market value replaces actual proceeds, as for gifts.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4a-05", o: "c4a", type: "match", marks: 2, diff: 2,
@@ -247,21 +247,16 @@
       cols: ["505p", "502p", "450p"],
       answer: [0, 1, 0, 0],
       why: "Gifts and disposals to connected persons use market value, the mid-point of 505p; an arm's length sale on the exchange uses the actual price of 502p.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4a-06", o: "c4a", type: "mc", marks: 2, diff: 1,
-      stem: "For capital gains tax, the value of a quoted share given away is the lower quoted price plus ________. Which words correctly complete this sentence?",
-      options: [
-        "a quarter of the difference between the two prices",
-        "half of the difference between the two prices",
-        "the whole of the difference between the two prices",
-        "the average price over the previous month"
-      ],
-      answer: 1,
-      wrong: { 0: "A quarter was the old rule; the rule now uses half.", 2: "Adding the whole difference gives the higher price.", 3: "The prices on the day of the disposal are used." },
-      why: "The value is the mid-point of the two prices quoted on the day of the disposal.",
-      rev: []
+      stem: "Shares in Tolvane plc are quoted at 736p - 744p on the day they are given away. For capital gains tax, each share given is worth ________. Which figure correctly completes this sentence?",
+      options: ["736p", "738p", "740p", "744p"],
+      answer: 2,
+      wrong: { 0: "This is the lower quoted price only.", 1: "This adds a quarter of the difference, an old rule; the rule now adds half.", 3: "This is the higher quoted price." },
+      why: "The value is the lower price plus half the difference: 736p + 1/2 x 8p = 740p, the mid-point of the two prices quoted that day.",
+      rev: ['fact']
     },
     {
       id: "c4a-07", o: "c4a", type: "mc", marks: 2, diff: 2,
@@ -275,7 +270,7 @@
       answer: 2,
       wrong: { 0: "A gift is a disposal at market value.", 1: "A grandson is a connected person, so market value is used.", 3: "A gift is at market value whoever receives it." },
       why: "A genuine sale at arm's length on the stock exchange uses the actual proceeds received.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4a-08", o: "c4a", type: "mr", marks: 2, diff: 2,
@@ -290,7 +285,7 @@
       answer: [0, 2],
       wrong: { 1: "Transfers between spouses living together are at no gain, no loss.", 3: "An arm's length sale uses the actual proceeds.", 4: "A gift to a charity is an exempt disposal." },
       why: "Gifts to anyone other than a spouse or charity, and disposals to connected persons such as a father, are at market value.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4a-09", o: "c4a", type: "num", marks: 2, diff: 2,
@@ -302,7 +297,7 @@
         "Gain = £12,950 - £9,100 = £3,850."
       ],
       why: "A gift to a brother, a connected person, is valued at the mid-point of the quoted prices.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4a-10", o: "c4a", type: "mc", marks: 2, diff: 1,
@@ -311,7 +306,7 @@
       answer: 3,
       wrong: { 0: "This uses the lower price only.", 1: "This uses the higher price only.", 2: "This adds a quarter of the difference instead of half." },
       why: "Value per share = £4.10 + 1/2 x £0.08 = £4.14; 6,000 x £4.14 = £24,840.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4a-11", o: "c4a", type: "num", marks: 2, diff: 3,
@@ -323,11 +318,11 @@
         "Gain = £4,740 - £3,600 = £1,140."
       ],
       why: "The deemed proceeds come from the quoted prices; the cost comes from the share pool at average cost.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4a-12", o: "c4a", type: "mc", marks: 2, diff: 2,
-      stem: "Marius Elcot agreed in March 2026 to give shares to his daughter and transferred them on 2 April 2026. Which quoted prices are used to value the gift?",
+      stem: "Marius Abiola agreed in March 2026 to give shares to his daughter and transferred them on 2 April 2026. Which quoted prices are used to value the gift?",
       options: [
         "The prices on 2 April 2026, the date of the gift",
         "The prices on the day he decided to make the gift",
@@ -337,7 +332,7 @@
       answer: 0,
       wrong: { 1: "A decision to give is not a disposal; the gift takes place when it is made.", 2: "No average is used; the prices of one day are taken.", 3: "The end of the tax year has no part in valuing a disposal." },
       why: "Market value is taken at the date of the disposal, here the date the shares were given.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4a-13", o: "c4a", type: "match", marks: 2, diff: 2,
@@ -351,7 +346,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "The mid-point of the day's two prices is used where market value applies. A gift to a spouse living with the donor is at no gain, no loss, so no valuation is needed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // c4b: matching rules and the share pool
     {
@@ -364,7 +359,7 @@
         "Gain = £12,000 - £8,250 = £3,750."
       ],
       why: "Shares bought before the disposal form one pool at average cost; the disposal takes out its share of the total cost.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4b-02", o: "c4b", type: "mc", marks: 2, diff: 3,
@@ -373,7 +368,7 @@
       answer: 3,
       wrong: { 0: "This takes all 2,000 shares from the pool, ignoring the 30-day rule.", 1: "This adds the 25 October shares to the pool before the sale.", 2: "This leaves out the gain on the 500 shares matched under the 30-day rule." },
       why: "500 matched with the 25 October purchase: £2,250 - £2,100 = £150. 1,500 from the pool: £6,750 - £4,500 = £2,250. Total £2,400.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4b-03", o: "c4b", type: "match", marks: 2, diff: 1,
@@ -386,7 +381,7 @@
       cols: ["First", "Second", "Third"],
       answer: [2, 0, 1],
       why: "Same-day acquisitions come first, then acquisitions in the next 30 days (earliest first), then the share pool.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4b-04", o: "c4b", type: "mc", marks: 2, diff: 2,
@@ -395,7 +390,7 @@
       answer: 0,
       wrong: { 1: "This matches the sale with the pool, but same-day purchases come first.", 2: "This adds the same-day purchase to the pool and uses average cost.", 3: "The sale is matched with the same-day purchase, giving a small gain, not nil." },
       why: "The 1,000 shares sold are matched with the 1,000 bought that day: £5,200 - £5,000 = £200.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4b-05", o: "c4b", type: "mc", marks: 2, diff: 2,
@@ -404,7 +399,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: the rule looks at the 30 days after the disposal; statement 2 is right.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct: the pool works at average cost." },
       why: "The 30-day rule matches shares bought in the 30 days after a disposal; shares bought before join the pool, at average cost.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4b-06", o: "c4b", type: "num", marks: 2, diff: 2,
@@ -416,7 +411,7 @@
         "Total gain = £200 + £3,400 = £3,600."
       ],
       why: "Same-day purchases are matched first; the rest of the disposal comes from the pool at average cost.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4b-07", o: "c4b", type: "mr", marks: 2, diff: 2,
@@ -431,7 +426,7 @@
       answer: [0, 2],
       wrong: { 1: "The pool uses average cost, not first in, first out.", 3: "The pool records cost, not market value.", 4: "There is a separate pool for each class of shares in each company." },
       why: "Each class of shares in each company has its own pool at average cost. Shares matched under the 30-day rule are used up by that disposal.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4b-08", o: "c4b", type: "mc", marks: 2, diff: 2,
@@ -445,20 +440,20 @@
       answer: 2,
       wrong: { 0: "Same-day acquisitions are matched first.", 1: "Acquisitions in the next 30 days are matched second.", 3: "The share pool is matched last." },
       why: "There is no rule for the 30 days before a disposal: shares bought then are simply in the pool.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4b-09", o: "c4b", type: "mc", marks: 2, diff: 1,
-      stem: "After same-day acquisitions, a disposal of shares by an individual is matched with acquisitions in the ________ after the disposal. Which words correctly complete this sentence?",
-      options: ["7 days", "30 days", "60 days", "12 months"],
+      stem: "Yusuf Demir's share pool in Carravel plc is made up of 1,000 shares bought for £1,500 in 2012 and 2,000 bought for £5,700 in 2020. In 2025/26 he sells 1,000 shares, with no other purchases before or after. The cost of the shares sold is ________. Which figure correctly completes this sentence?",
+      options: ["£1,500", "£2,400", "£2,850", "£4,800"],
       answer: 1,
-      wrong: { 0: "The period is 30 days, not 7.", 2: "The period is 30 days, not 60.", 3: "The period is 30 days, not 12 months." },
-      why: "Acquisitions in the 30 days after a disposal are matched second, earliest first, which stops quick sale and buy-back schemes.",
-      rev: []
+      wrong: { 0: "This takes the earliest shares first; the pool uses average cost.", 2: "This takes the latest shares first; the pool uses average cost.", 3: "This is the cost left in the pool after the sale." },
+      why: "The pool holds 3,000 shares costing £7,200, an average of £2.40 a share, so 1,000 shares sold take £7,200 x 1,000 ÷ 3,000 = £2,400.",
+      rev: ['fact']
     },
     {
       id: "c4b-10", o: "c4b", type: "num", marks: 2, diff: 2,
-      stem: "Imogen Bracewell bought 1,000 shares in Dunlace plc in 2014 for £3,000 and 1,500 in 2018 for £6,000. In 2025/26 she sold 1,200 shares. She made no other acquisitions. What cost does her share pool carry forward after the sale? Give your answer to the nearest £.",
+      stem: "Imogen Delgado bought 1,000 shares in Dunlace plc in 2014 for £3,000 and 1,500 in 2018 for £6,000. In 2025/26 she sold 1,200 shares. She made no other acquisitions. What cost does her share pool carry forward after the sale? Give your answer to the nearest £.",
       answer: { value: 4680, dp: 0, unit: "£" },
       steps: [
         "Pool before the sale: 2,500 shares costing £9,000.",
@@ -466,7 +461,7 @@
         "Cost carried forward = £9,000 - £4,320 = £4,680, for 1,300 shares."
       ],
       why: "The pool keeps a running number and cost; a disposal takes out cost in proportion to the shares sold.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4b-11", o: "c4b", type: "mc", marks: 2, diff: 2,
@@ -480,11 +475,11 @@
       answer: 1,
       wrong: { 0: "The rule is anti-avoidance, not a relief.", 2: "Matching decides the cost, not the rate of tax.", 3: "The gain arises on the date of disposal." },
       why: "Without the rule, a shareholder could sell shares and buy them back the next day to realise a gain or loss for tax while keeping the holding.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4b-12", o: "c4b", type: "match", marks: 2, diff: 2,
-      stem: "Ignacio Ferrand sold 2,000 shares in Lantern plc on 1 November 2025. Is each of the following purchases of the same shares matched with that sale before the share pool?",
+      stem: "Ignacio Ferrand sold 2,000 shares in Quellmar plc on 1 November 2025. Is each of the following purchases of the same shares matched with that sale before the share pool?",
       rows: [
         "500 shares bought on 1 November 2025",
         "500 shares bought on 20 November 2025",
@@ -494,11 +489,11 @@
       cols: ["Yes", "No"],
       answer: [0, 0, 1, 1],
       why: "Same-day purchases and those in the 30 days after are matched first. 15 October is before the sale (in the pool) and 15 December is more than 30 days after.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4b-13", o: "c4b", type: "num", marks: 2, diff: 3,
-      stem: "Leopoldine Varn's share pool in Ostwick plc held 3,000 shares costing £15,000. On 5 January 2026 she sold 1,000 shares for £8,000. On 20 January 2026 she bought 1,500 shares for £8.50 each. What is the allowable loss on the sale of 5 January 2026? Give your answer to the nearest £.",
+      stem: "Leopoldine Varn's share pool in Ostrevin plc held 3,000 shares costing £15,000. On 5 January 2026 she sold 1,000 shares for £8,000. On 20 January 2026 she bought 1,500 shares for £8.50 each. What is the allowable loss on the sale of 5 January 2026? Give your answer to the nearest £.",
       answer: { value: 500, dp: 0, unit: "£" },
       steps: [
         "The 1,000 shares sold are matched with 1,000 of the shares bought on 20 January, within 30 days.",
@@ -506,7 +501,7 @@
         "Result = £8,000 - £8,500 = a loss of £500. The other 500 shares bought join the pool."
       ],
       why: "The 30-day rule matches the sale with the later purchase, not the pool, whose average cost of £5 a share would have given a gain.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4b-14", o: "c4b", type: "mc", marks: 2, diff: 2,
@@ -520,7 +515,7 @@
       answer: 1,
       wrong: { 0: "10 March is more than 30 days after 3 February.", 2: "They were not bought on the day of the sale.", 3: "The February sale is a disposal; a later purchase does not undo it." },
       why: "A purchase more than 30 days after a disposal is not matched with it; it joins the pool for later disposals.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4b-15", o: "c4b", type: "num", marks: 2, diff: 3,
@@ -534,7 +529,7 @@
         "Total gain = £100 + £500 + £6,250 = £6,850."
       ],
       why: "The 4,000 shares sold are matched in order: same day, then the next 30 days, then the pool.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // c4c: bonus issues, rights issues, takeovers and reorganisations
     {
@@ -547,7 +542,7 @@
         "Gain = £3,600 - £2,000 = £1,600."
       ],
       why: "Bonus shares increase the number of shares in the pool but not its cost.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4c-02", o: "c4c", type: "mc", marks: 2, diff: 3,
@@ -556,7 +551,7 @@
       answer: 1,
       wrong: { 0: "This leaves out the £2,500 paid for the rights shares.", 2: "This adds the rights cost but not the 1,000 rights shares to the pool.", 3: "This matches the rights shares first at their own price; they join the pool at average cost." },
       why: "Pool: 4,000 shares costing £9,000 + £2,500 = £11,500. Cost of 2,000 = £5,750. Gain = £9,800 - £5,750 = £4,050.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4c-03", o: "c4c", type: "mc", marks: 2, diff: 1,
@@ -570,7 +565,7 @@
       answer: 0,
       wrong: { 1: "A share-for-share exchange is not a disposal, so no gain is worked out now.", 2: "No gain arises now, and cost would be deducted in any case.", 3: "Takeovers are not exempt disposals; the gain is deferred because there is no disposal." },
       why: "In a share-for-share exchange the new shares stand in the shoes of the old: no disposal now, and the Harlune shares take the £4,000 cost.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4c-04", o: "c4c", type: "num", marks: 2, diff: 2,
@@ -582,7 +577,7 @@
         "Gain = £9,900 - £4,500 = £5,400."
       ],
       why: "After a share-for-share exchange, the new shares carry the original cost, which is used when they are sold.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4c-05", o: "c4c", type: "num", marks: 2, diff: 3,
@@ -594,7 +589,7 @@
         "Gain on the cash = £7,500 - £3,000 = £4,500."
       ],
       why: "The cash is a part disposal; the cost is shared between the cash and the new shares by market value.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4c-06", o: "c4c", type: "mc", marks: 2, diff: 3,
@@ -603,7 +598,7 @@
       answer: 3,
       wrong: { 0: "This gives the shares the whole cost; part belongs to the cash, which is a part disposal.", 1: "This is the cost given against the cash.", 2: "This is the market value of the Harrowmere shares." },
       why: "Consideration: shares £12,000 and cash £4,000. Cost to the cash = £10,000 x 4,000 ÷ 16,000 = £2,500. Harrowmere shares take £10,000 - £2,500 = £7,500.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4c-07", o: "c4c", type: "mc", marks: 2, diff: 2,
@@ -612,7 +607,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: bonus shares are added at nil cost; statement 2 is right.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct: the price paid for rights shares is added." },
       why: "Bonus shares are free, so they add shares but no cost; rights shares are paid for, so their price is added.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4c-08", o: "c4c", type: "match", marks: 2, diff: 2,
@@ -626,7 +621,7 @@
       cols: ["No disposal, no cost added", "No disposal, cost added", "Disposal"],
       answer: [0, 1, 0, 2],
       why: "Bonus issues add free shares; rights issues add shares and their cost; a share-for-share exchange is not a disposal; cash for shares is a disposal.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4c-09", o: "c4c", type: "mc", marks: 2, diff: 1,
@@ -640,11 +635,11 @@
       answer: 1,
       wrong: { 0: "Nothing is paid for bonus shares, so no cost is added.", 2: "Nominal value is not a cost to the shareholder.", 3: "Bonus shares join the existing pool, as if bought with the original shares." },
       why: "Bonus shares are free: the pool's number of shares rises and its total cost stays the same.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4c-10", o: "c4c", type: "mr", marks: 2, diff: 2,
-      stem: "Juniper Oakhurst held 6,000 shares in Velmont plc and took up a 1 for 3 rights issue at £2.00 a share in 2025/26. Which TWO statements are correct?",
+      stem: "Juniper Szymanski held 6,000 shares in Velmont plc and took up a 1 for 3 rights issue at £2.00 a share in 2025/26. Which TWO statements are correct?",
       options: [
         "Her pool gains 2,000 shares and £4,000 of cost",
         "Taking up the rights is a disposal of part of her holding",
@@ -655,7 +650,7 @@
       answer: [0, 2],
       wrong: { 1: "Taking up a rights issue is an acquisition, not a disposal.", 3: "Rights shares join the existing pool.", 4: "The £2.00 a share paid is added to the pool's cost." },
       why: "Rights shares join the pool with the original shares, adding both their number (6,000 ÷ 3 = 2,000) and their cost (£4,000).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4c-11", o: "c4c", type: "mc", marks: 2, diff: 2,
@@ -669,7 +664,7 @@
       answer: 2,
       wrong: { 0: "A sale for cash is a disposal.", 1: "Cash received in a takeover is a disposal (in part or in full).", 3: "A gift is a disposal at market value." },
       why: "In a share-for-share exchange the new shares stand in the shoes of the old, so there is no disposal until the new shares are sold.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4c-12", o: "c4c", type: "num", marks: 2, diff: 3,
@@ -680,7 +675,7 @@
         "Cost of the preference shares = £18,000 x £3,000 ÷ £18,000 = £3,000."
       ],
       why: "On a reorganisation there is no disposal; the original cost is shared among the new holdings by market value.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4c-13", o: "c4c", type: "num", marks: 2, diff: 3,
@@ -692,7 +687,7 @@
         "Gain = £9,000 - £5,500 = £3,500."
       ],
       why: "Bonus shares add no cost; rights shares add their price. The rights entitlement is worked out on the holding after the bonus issue.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4c-14", o: "c4c", type: "mc", marks: 2, diff: 2,
@@ -701,7 +696,7 @@
       answer: 0,
       wrong: { 1: "This is the cost per share before the bonus issue.", 2: "This doubles the cost per share instead of halving it.", 3: "This divides by 5,000 shares, as if the issue were 1 for 4." },
       why: "After the bonus issue the pool holds 8,000 shares at an unchanged cost of £10,000, so £1.25 a share.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4c-15", o: "c4c", type: "match", marks: 2, diff: 2,
@@ -715,7 +710,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "A share-for-share exchange is no disposal; the new shares stand in the shoes of the old. Only the cash part of a mixed payment is a disposal, with the cost shared by market value.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // c4d: gilts and qualifying corporate bonds
     {
@@ -731,7 +726,7 @@
       answer: [0, 2],
       wrong: { 1: "Shares are chargeable assets.", 3: "Convertible loan stock is not a qualifying corporate bond, so it is chargeable.", 4: "Preference shares are shares, so chargeable." },
       why: "Gilts such as Treasury stock, and qualifying corporate bonds (sterling, not convertible), are exempt for individuals.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4d-02", o: "c4d", type: "num", marks: 2, diff: 2,
@@ -753,7 +748,7 @@
         "Chargeable gains = £13,700 - £2,600 = £11,100."
       ],
       why: "Convertible loan stock is not a qualifying corporate bond, so its loss is allowable; gilts and QCBs are outside capital gains tax.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4d-03", o: "c4d", type: "mc", marks: 2, diff: 1,
@@ -762,7 +757,7 @@
       answer: 2,
       wrong: { 0: "This sets the bond loss against the gain; qualifying corporate bonds are exempt, so the loss is not allowable.", 1: "This sets off the bond loss and leaves out the annual exempt amount.", 3: "This leaves out the annual exempt amount." },
       why: "The loss on qualifying corporate bonds is not allowable. Taxable gains = £14,000 - £3,000 = £11,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4d-04", o: "c4d", type: "mc", marks: 2, diff: 2,
@@ -771,7 +766,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: a loss on an exempt asset is not allowable; statement 1 is right.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: gilts are exempt." },
       why: "Gilts are exempt for individuals, so gains are not taxed and losses are not allowable.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4d-05", o: "c4d", type: "match", marks: 2, diff: 2,
@@ -785,7 +780,7 @@
       cols: ["Exempt", "Chargeable"],
       answer: [0, 0, 1, 1],
       why: "Gilts and qualifying corporate bonds are exempt. Loan stock convertible into shares is not a qualifying corporate bond, and all shares are chargeable.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4d-06", o: "c4d", type: "mc", marks: 2, diff: 1,
@@ -799,7 +794,7 @@
       answer: 1,
       wrong: { 0: "Listing is not a condition.", 2: "The issuer need not be a trading company.", 3: "There is no holding period." },
       why: "Sterling loan stock that is a normal commercial loan and cannot be converted into shares is a qualifying corporate bond, exempt for individuals.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4d-07", o: "c4d", type: "mc", marks: 2, diff: 2,
@@ -813,7 +808,7 @@
       answer: 3,
       wrong: { 0: "This is correct: gilts are exempt from capital gains tax.", 1: "This is correct: losses on exempt assets are not allowable.", 2: "This is correct: gilt interest is savings income." },
       why: "Only the capital gain or loss on gilts is exempt; the interest received is taxable savings income.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4d-08", o: "c4d", type: "num", marks: 2, diff: 2,
@@ -825,11 +820,11 @@
         "Less annual exempt amount £3,000: taxable gains £10,500."
       ],
       why: "Only the flat and the shares are chargeable; the exempt securities' gain and loss are both ignored.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4d-09", o: "c4d", type: "mc", marks: 2, diff: 2,
-      stem: "Celestine Harwood holds £50,000 of Treasury stock, on which she receives interest, and sold some of it in 2025/26 at a gain. How is she taxed on the stock?",
+      stem: "Celestine Achterhof holds £50,000 of Treasury stock, on which she receives interest, and sold some of it in 2025/26 at a gain. How is she taxed on the stock?",
       options: [
         "Interest and gain both exempt",
         "Interest taxed as savings income; gain exempt",
@@ -839,7 +834,7 @@
       answer: 1,
       wrong: { 0: "Gilt interest is taxable income; only the gain is exempt.", 2: "This reverses the rules.", 3: "Interest is income, never a capital gain, and the gain is exempt." },
       why: "Gilts are exempt from capital gains tax, but the interest on them is savings income for income tax.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4d-10", o: "c4d", type: "match", marks: 2, diff: 2,
@@ -853,7 +848,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "A qualifying corporate bond must be in sterling and not convertible; its gains are exempt and its losses not allowable.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4d-11", o: "c4d", type: "mc", marks: 2, diff: 2,
@@ -867,7 +862,7 @@
       answer: 3,
       wrong: { 0: "Gilts are exempt, so a loss on them is not allowable.", 1: "This is a qualifying corporate bond, exempt, so its loss is not allowable.", 2: "ISA investments are exempt, so their losses are not allowable." },
       why: "Only a loss on a chargeable asset is allowable; shares held directly, outside an ISA, are chargeable.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4d-12", o: "c4d", type: "mr", marks: 2, diff: 2,
@@ -882,15 +877,15 @@
       answer: [1, 3],
       wrong: { 0: "Gilts are exempt.", 2: "This is a qualifying corporate bond, exempt.", 4: "ISA investments are exempt." },
       why: "Convertible loan stock is not a qualifying corporate bond, and shares held directly are chargeable, however they were acquired.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
     {
       id: "mtq-c4-01", area: "c", o: ["c4a", "c4b", "c4c", "c4d"],
-      scenario: "Mirabel Ashgrove's dealings in the ordinary shares of Quorvex plc, a listed company, are set out below. She has made no other dealings in these shares. On 1 February 2026 she gave 1,000 Quorvex shares to her niece, when they were quoted at 540p - 548p. In 2025/26 she also sold Treasury stock at a gain of £2,300.",
+      scenario: "Mirabel Kwiatkowski's dealings in the ordinary shares of Quorvex plc, a listed company, are set out below. She has made no other dealings in these shares. On 1 February 2026 she gave 1,000 Quorvex shares to her niece, when they were quoted at 540p - 548p. In 2025/26 she also sold Treasury stock at a gain of £2,300.",
       table: {
-        caption: "Mirabel Ashgrove: shares in Quorvex plc",
+        caption: "Mirabel Kwiatkowski: shares in Quorvex plc",
         head: ["Date", "Event"],
         rows: [
           ["1 June 2014", "Bought 4,000 shares for £10,000"],
@@ -913,7 +908,7 @@
           answer: 3,
           wrong: { 0: "This leaves out the £3,000 paid for the rights shares.", 1: "This leaves out the bonus shares, which also reduces the rights entitlement.", 2: "This leaves out the rights issue entirely." },
           why: "4,000 + 1,000 bonus shares at nil cost = 5,000; rights 1,000 at £3.00 = £3,000. Pool: 6,000 shares costing £13,000.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c4-01-2", type: "mc", marks: 2, diff: 2,
@@ -927,19 +922,19 @@
           answer: 1,
           wrong: { 0: "Shares bought in the 30 days after the sale are matched before the pool.", 2: "The 30-day acquisitions are matched before the pool, not after.", 3: "First in, first out is not used; the pool works at average cost." },
           why: "Shares bought within 30 days after a disposal are matched before the share pool.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c4-01-3", type: "num", marks: 2, diff: 3,
-          stem: "What is Mirabel's total chargeable gain on the sale of 10 November 2025? Give your answer to the nearest £.",
-          answer: { value: 7400, dp: 0, unit: "£" },
+          stem: "For this task only, assume Mirabel's share pool held 7,500 shares costing £15,000 immediately before the sale. What is her total chargeable gain on the sale of 10 November 2025? Give your answer to the nearest £.",
+          answer: { value: 7800, dp: 0, unit: "£" },
           steps: [
             "600 shares matched with 25 November: proceeds 600 x £5.20 = £3,120 less cost £3,000 = £120.",
-            "2,400 shares from the pool: proceeds £12,480 less cost £13,000 x 2,400/6,000 = £5,200: £7,280.",
-            "Total gain = £120 + £7,280 = £7,400."
+            "2,400 shares from the pool: proceeds £12,480 less cost £15,000 x 2,400/7,500 = £4,800: £7,680.",
+            "Total gain = £120 + £7,680 = £7,800."
           ],
           why: "The 30-day match comes first; the rest of the sale is taken from the pool at average cost.",
-          rev: []
+          rev: ['fact']
         },
         {
           id: "mtq-c4-01-4", type: "num", marks: 2, diff: 1,
@@ -950,7 +945,7 @@
             "Deemed proceeds = 1,000 x £5.44 = £5,440."
           ],
           why: "A gift of quoted shares is valued at the lower quoted price plus half the difference between the two prices.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c4-01-5", type: "match", marks: 2, diff: 2,
@@ -964,10 +959,10 @@
           cols: ["True", "False"],
           answer: [0, 1, 0, 1],
           why: "Gilts are exempt and bonus shares cost nothing. A gift to a niece is at market value; only spouses get no gain, no loss. The 30-day rule covers only the 30 days after a sale.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['fact']
     }
   ],
   cr: []
