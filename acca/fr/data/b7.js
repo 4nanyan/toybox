@@ -44,7 +44,8 @@
       traps: [
         { wrong: "A board decision creates an obligation.", right: "Only if it is communicated in a way that leaves others relying on it." },
         { wrong: "No law means no obligation.", right: "A constructive obligation can come from the entity's own practice and policies." },
-        { wrong: "Provisions can be made for future losses in good years.", right: "There is no present obligation, so IAS 37 forbids it." }
+        { wrong: "Provisions can be made for future losses in good years.", right: "There is no present obligation, so IAS 37 forbids it." },
+        { wrong: "Expected refunds are only an IAS 37 matter.", right: "IFRS 15 records them too: revenue is cut by the refunds expected, shown as a refund liability, with an asset for goods that come back to be resold." }
       ],
       check: {
         q: "Which creates a constructive obligation?",
@@ -1450,7 +1451,7 @@
       ],
       answer: 3,
       wrong: { 0: "The sale contract and the law cover faulty goods only; the wider refunds come from Wendover's own published policy.", 1: "Uncertainty over which customers return goods affects the amount, not whether there is an obligation; across many sales the outflow is probable.", 2: "An obligation need not come from law: Wendover's published policy and practice create a valid expectation in customers." },
-      why: "A published policy that Wendover has always honoured creates a valid expectation in customers: a constructive obligation from the past event of the sale. An outflow is probable and can be estimated, so IAS 37 requires a provision.",
+      why: "A published policy that Wendover has always honoured creates a valid expectation in customers: a constructive obligation from the past event of the sale. An outflow is probable and can be estimated, so a provision is needed (IFRS 15 shows it as a refund liability).",
       rev: []
     },
     {
@@ -1657,7 +1658,7 @@
           ],
           answer: 1,
           wrong: { 0: "The law covers only faulty goods; the wider promise comes from Kirkham's published policy, a constructive obligation.", 2: "The obligating event is the sale, which has happened, so the expected refunds are provided for now.", 3: "A published policy that customers rely on creates an obligation even though no law requires it." },
-          why: "The published refund policy creates a valid expectation in customers, a constructive obligation from past sales. Expected refunds = 4% x $3,000,000 = $120,000.",
+          why: "The published refund policy creates a valid expectation in customers, a constructive obligation from past sales. Expected refunds = 4% x $3,000,000 = $120,000; under IFRS 15 a refund liability, with no asset as returns are scrapped.",
           rev: []
         },
         {

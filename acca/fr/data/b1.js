@@ -962,7 +962,7 @@
     // Added 2026-11-24: calculation cases in the specimen's style, and a grid whose rows share one answer
     {
       id: "b1a-16", o: "b1a", type: "num", marks: 2, diff: 2,
-      stem: "On 1 January 20X7 Garrow Co took out a loan of $6,000,000 at 7% a year, specifically to build a new distribution warehouse. Construction began on 1 February 20X7 and the warehouse was complete and ready for use on 30 November 20X7. Until the money was needed, part of the loan was invested and earned interest of $25,000 during the construction period. Garrow's year ends on 31 December 20X7. What borrowing costs are capitalised in the cost of the warehouse? Give your answer to the nearest $.",
+      stem: "On 1 January 20X7 Garrow Co took out a loan of $6,000,000 at 7% a year, specifically to build a new distribution warehouse. No work of any kind on the warehouse, including design and permits, was done before 1 February 20X7, when construction began; the warehouse was complete and ready for use on 30 November 20X7. Until the money was needed, part of the loan was invested and earned interest of $25,000 during the construction period. Garrow's year ends on 31 December 20X7. What borrowing costs are capitalised in the cost of the warehouse? Give your answer to the nearest $.",
       answer: { value: 325000, dp: 0, unit: "$" },
       steps: [
         "Capitalisation runs from the start of construction (1 February) to completion (30 November): 10 months.",
@@ -1113,9 +1113,9 @@
         {
           id: "mtq-b1-02-2", type: "mc", marks: 2, diff: 2,
           stem: "How much excess depreciation on the head office is transferred from the revaluation surplus to retained earnings for 20X7?",
-          options: ["$52,000", "$180,000", "$128,000", "$20,000"],
+          options: ["$52,000", "$180,000", "$128,000", "$1,300,000"],
           answer: 0,
-          wrong: { 1: "This is the whole depreciation charge on the revalued amount, not the excess over the charge on the old carrying amount.", 2: "This is the depreciation the building would have had at cost, not the excess.", 3: "This compares with depreciation on the original cost of $4,000,000 instead of on the carrying amount before revaluation." },
+          wrong: { 1: "This is the whole depreciation charge on the revalued amount, not the excess over the charge on the old carrying amount.", 2: "This is the depreciation the building would have had at cost, not the excess.", 3: "This moves the whole surplus; only the year's excess depreciation is transferred as the building is used." },
           why: "Depreciation on the revalued amount = $4,500,000 / 25 = $180,000; on the old carrying amount = $3,200,000 / 25 = $128,000. The excess, $52,000, is moved within equity each year.",
           rev: []
         },

@@ -1489,7 +1489,7 @@
     // report, Mar/Jun 2026), IAS 8 and a change of cost formula (Mar/Jun 2025), and cases in the specimen's style
     {
       id: "b9a-16", o: "b9a", type: "num", marks: 2, diff: 3,
-      stem: "Elsdon Co uses the revaluation model for its offices, which were revalued to $1,200,000 on 1 January 20X7 and then had a remaining life of 30 years. On 1 July 20X7 the offices met the criteria to be classified as held for sale. Their fair value at that date was $1,300,000 and the costs to sell them are estimated at $40,000. Elsdon's year ends on 31 December 20X7. What revaluation gain does Elsdon recognise in other comprehensive income for the offices in 20X7? Give your answer to the nearest $.",
+      stem: "Elsdon Co uses the revaluation model for its offices, which were revalued to $1,200,000 on 1 January 20X7 and then had a remaining life of 30 years. Elsdon depreciates buildings straight-line, month by month, and as IFRS 5 requires it remeasures an asset under IAS 16, revaluing it to fair value, immediately before classifying it as held for sale. On 1 July 20X7 the offices met the criteria to be classified as held for sale. Their fair value at that date was $1,300,000 and the costs to sell them are estimated at $40,000. Elsdon's year ends on 31 December 20X7. What revaluation gain does Elsdon recognise in other comprehensive income for the offices in 20X7? Give your answer to the nearest $.",
       answer: { value: 120000, dp: 0, unit: "$" },
       steps: [
         "Depreciation to the date of classification = $1,200,000 / 30 x 6/12 = $20,000; carrying amount $1,180,000.",
@@ -1510,11 +1510,11 @@
     },
     {
       id: "b9a-18", o: "b9a", type: "mc", marks: 2, diff: 3,
-      stem: "Grisedale Co uses the revaluation model for a warehouse carried at $750,000 on 1 January 20X8, with a remaining life of 25 years; its revaluation surplus for the warehouse is $90,000. On 1 April 20X8 the warehouse met the criteria to be held for sale, when its fair value was $720,000 and the costs to sell were $15,000. Nothing had changed by the year end, 31 December 20X8. What is charged to profit or loss for the warehouse in 20X8?",
-      options: ["$22,500", "$45,000", "$37,500", "$15,000"],
+      stem: "Grisedale Co uses the revaluation model for a warehouse carried at $750,000 on 1 January 20X8, with a remaining life of 25 years; its revaluation surplus for the warehouse is $90,000. On 1 April 20X8 the warehouse met the criteria to be held for sale, when its fair value was $720,000 and the costs to sell were $12,000. Nothing had changed by the year end, 31 December 20X8. What is charged to profit or loss for the warehouse in 20X8?",
+      options: ["$19,500", "$42,000", "$34,500", "$12,000"],
       answer: 0,
       wrong: { 1: "This charges the fall to fair value to profit or loss; it is set against the revaluation surplus in OCI.", 2: "This leaves out the depreciation to 1 April and charges the fall to fair value to profit or loss.", 3: "This leaves out the depreciation up to the date of classification." },
-      why: "Depreciation to 1 April = $750,000 / 25 x 3/12 = $7,500, leaving $742,500. Revaluing to $720,000 is a fall of $22,500, debited to the surplus in OCI. The $15,000 costs to sell are an impairment loss. Profit or loss: $7,500 + $15,000 = $22,500.",
+      why: "Depreciation to 1 April = $750,000 / 25 x 3/12 = $7,500, leaving $742,500. Revaluing to $720,000 is a fall of $22,500, debited to the surplus in OCI. The $12,000 costs to sell are an impairment loss. Profit or loss: $7,500 + $12,000 = $19,500.",
       rev: []
     },
     {
