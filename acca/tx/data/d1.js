@@ -58,7 +58,7 @@
       icon: "arrows",
       points: [
         { h: "Transfer of value", t: "A **transfer of value** is a gift or other disposition that makes the giver's estate worth less. A sale at full market value is not one; a sale for less than market value is, by the shortfall." },
-        { h: "Exempt transfers", t: "Some transfers are **exempt** and never taxed, such as gifts to a spouse or civil partner, gifts to charity and gifts covered by the annual and other exemptions." },
+        { h: "Exempt transfers", t: "Some transfers are **exempt** and never taxed, such as gifts to a spouse or civil partner and gifts covered by the annual, small gifts and other exemptions." },
         { h: "Potentially exempt transfers", t: "A lifetime gift by an individual **to another individual** that is not exempt is a **PET**. No tax is due when it is made, and it becomes fully exempt if the giver survives seven years." },
         { h: "PETs that fail", t: "If the giver dies **within seven years**, the PET becomes chargeable: tax is worked out at the death rate, with taper relief if the gift was more than three years before death." },
         { h: "Chargeable lifetime transfers", t: "A lifetime gift that is neither exempt nor a PET is a **CLT**. At TX this means a gift **into a trust**. Lifetime tax at 20% may be due at once, and more if death follows within seven years." },
@@ -78,7 +78,7 @@
         { t: "Transfer of value", d: "A gift or other disposition by which the value of a person's estate falls." },
         { t: "Potentially exempt transfer", d: "A lifetime gift by an individual to another individual that is taxed only if the giver dies within seven years." },
         { t: "Chargeable lifetime transfer", d: "A lifetime gift that is neither exempt nor a PET, such as a gift into a trust, which may be taxed when made." },
-        { t: "Exempt transfer", d: "A transfer on which no inheritance tax is ever charged, such as a gift to a spouse or to a charity." }
+        { t: "Exempt transfer", d: "A transfer on which no inheritance tax is ever charged, such as a gift to a spouse or civil partner." }
       ],
       example: {
         scenario: "On 1 August 2025 Bronwen gave £100,000 to her husband, £60,000 to her daughter and £200,000 into a trust for her grandchildren. She also sold a field worth £90,000 to her nephew for £50,000.",
@@ -244,7 +244,7 @@
       id: "d1a-04", o: "d1a", type: "mr", marks: 2, diff: 1,
       stem: "Which TWO of the following could give rise to a charge to inheritance tax?",
       options: [
-        "Kelderwood Ltd gives a building to a charity",
+        "Kelderwood Ltd gives a building to a local sports club",
         "An individual gives shares into a trust for her grandchildren",
         "An individual dies owning a house and investments",
         "Kelderwood Ltd pays a dividend to its shareholders",
@@ -328,10 +328,10 @@
     {
       id: "d1b-01", o: "d1b", type: "match", marks: 2, diff: 1,
       stem: "During 2025/26 Odile made the following gifts. Classify each one for inheritance tax.",
-      rows: ["Cash of £40,000 to her daughter", "Shares worth £90,000 into a trust for her grandchildren", "A painting worth £20,000 to her husband", "Cash of £10,000 to a registered charity"],
+      rows: ["Cash of £40,000 to her daughter", "Shares worth £90,000 into a trust for her grandchildren", "A painting worth £20,000 to her husband", "Cash of £200 to her neighbour, her only gift to him that year"],
       cols: ["Exempt transfer", "Potentially exempt transfer", "Chargeable lifetime transfer"],
       answer: [1, 2, 0, 0],
-      why: "A gift to an individual is a PET, a gift into a trust is a CLT, and gifts to a spouse or to a charity are exempt.",
+      why: "A gift to an individual is a PET and a gift into a trust is a CLT. Gifts to a spouse, and small gifts of up to £250 to one person in a tax year, are exempt.",
       rev: []
     },
     {
@@ -357,9 +357,9 @@
     {
       id: "d1b-04", o: "d1b", type: "mr", marks: 2, diff: 1,
       stem: "Wilma made the following gifts in 2025/26. Which TWO are chargeable lifetime transfers?",
-      options: ["Cash into a discretionary trust", "Shares to her son", "A house into a trust for her grandchildren", "Cash to a charity", "Jewellery to her wife"],
+      options: ["Cash into a discretionary trust", "Shares to her son", "A house into a trust for her grandchildren", "£150 to a friend, her only gift to him that year", "Jewellery to her wife"],
       answer: [0, 2],
-      wrong: { 1: "A gift to an individual is a potentially exempt transfer.", 3: "Gifts to charities are exempt.", 4: "Gifts between spouses are exempt." },
+      wrong: { 1: "A gift to an individual is a potentially exempt transfer.", 3: "A gift of up to £250 to one person in a tax year is an exempt small gift.", 4: "Gifts between spouses are exempt." },
       why: "At TX, a lifetime gift into any trust is a chargeable lifetime transfer, which may bear lifetime tax when it is made.",
       rev: []
     },
@@ -407,9 +407,9 @@
     {
       id: "d1b-09", o: "d1b", type: "mc", marks: 2, diff: 1,
       stem: "On 1 August 2025 Gareth made each of the following gifts of £500,000. Which gift may lead to inheritance tax payable straight away?",
-      options: ["The gift to his son", "The gift to a trust for his nieces", "The gift to his civil partner", "The gift to a charity"],
+      options: ["The gift to his son", "The gift to a trust for his nieces", "The gift to his civil partner", "The gift to his brother"],
       answer: 1,
-      wrong: { 0: "A gift to an individual is a PET, with no tax when made.", 2: "Gifts to a civil partner are exempt.", 3: "Gifts to charities are exempt." },
+      wrong: { 0: "A gift to an individual is a PET, with no tax when made.", 2: "Gifts to a civil partner are exempt.", 3: "A gift to a brother is a PET: tax arises only if Gareth dies within seven years." },
       why: "A gift into a trust is a chargeable lifetime transfer; tax at 20% is due on any part above the available nil rate band.",
       rev: []
     },
@@ -465,8 +465,8 @@
     },
     {
       id: "d1c-03", o: "d1c", type: "num", marks: 2, diff: 3,
-      stem: "On 1 July 2025 Elvar gave 3,500 of his 8,000 shares in Thistledown Ltd, an unquoted company with 10,000 shares, to his son. Values per share are shown below. Elvar had made no other gifts in 2024/25 or 2025/26. What is the potentially exempt transfer after exemptions? Give your answer to the nearest £.",
-      table: { caption: "Thistledown Ltd: value per share", head: ["Size of holding", "Value per share (£)"], rows: [["80%", 20], ["45%", 9], ["35%", 7]] },
+      stem: "On 1 July 2025 Elvar gave 3,500 of his 8,000 shares in Vantrell Ltd, an unquoted company with 10,000 shares, to his son. Values per share are shown below. Elvar had made no other gifts in 2024/25 or 2025/26. What is the potentially exempt transfer after exemptions? Give your answer to the nearest £.",
+      table: { caption: "Vantrell Ltd: value per share", head: ["Size of holding", "Value per share (£)"], rows: [["80%", 20], ["45%", 9], ["35%", 7]] },
       answer: { value: 113500, dp: 0, unit: "£" },
       steps: [
         "Before: 8,000 x £20 = £160,000.",
@@ -706,13 +706,13 @@
   mtq: [
     {
       id: "mtq-d1-01", area: "d", o: ["d1a", "d1b", "d1c", "d1d"],
-      scenario: "Ottilie, who was long-term UK resident, died on 16 February 2026. On 10 August 2017 she gave cash into a trust for her grandchildren; after exemptions this was a chargeable transfer of £224,000, on which no lifetime tax was due. On 3 June 2019 she gave 3,000 of her 6,000 shares in Larchwood Ltd, an unquoted company with 10,000 shares, to her son; she had made no other gifts in 2018/19 or 2019/20. On 1 December 2022 she gave £120,000 to her husband. Her husband survives her. Her estate at death included a villa abroad. Values of Larchwood shares at June 2019 are shown below.",
-      table: { caption: "Larchwood Ltd: value per share, June 2019", head: ["Size of holding", "Value per share (£)"], rows: [["60%", 50], ["30%", 22]] },
+      scenario: "Ottilie, who was long-term UK resident, died on 16 February 2026. On 10 August 2017 she gave cash into a trust for her grandchildren; after exemptions this was a chargeable transfer of £224,000, on which no lifetime tax was due. On 3 June 2019 she gave 3,000 of her 6,000 shares in Brisavel Ltd, an unquoted company with 10,000 shares, to her son; she had made no other gifts in 2018/19 or 2019/20. On 1 December 2022 she gave £120,000 to her husband. Her husband survives her. Her estate at death included a villa abroad. Values of Brisavel shares at June 2019 are shown below.",
+      table: { caption: "Brisavel Ltd: value per share, June 2019", head: ["Size of holding", "Value per share (£)"], rows: [["60%", 50], ["30%", 22]] },
       items: [
         {
           id: "mtq-d1-01-1", type: "match", marks: 2, diff: 1,
           stem: "Classify each of Ottilie's lifetime gifts.",
-          rows: ["Cash into the trust, 10 August 2017", "Larchwood shares to her son, 3 June 2019", "Cash to her husband, 1 December 2022"],
+          rows: ["Cash into the trust, 10 August 2017", "Brisavel shares to her son, 3 June 2019", "Cash to her husband, 1 December 2022"],
           cols: ["Exempt transfer", "Potentially exempt transfer", "Chargeable lifetime transfer"],
           answer: [2, 1, 0],
           why: "A gift into a trust is a CLT, a gift to an individual is a PET, and a gift to a spouse is exempt.",
@@ -720,7 +720,7 @@
         },
         {
           id: "mtq-d1-01-2", type: "num", marks: 2, diff: 2,
-          stem: "What was the transfer of value of the Larchwood shares on 3 June 2019, before exemptions? Give your answer to the nearest £.",
+          stem: "What was the transfer of value of the Brisavel shares on 3 June 2019, before exemptions? Give your answer to the nearest £.",
           answer: { value: 234000, dp: 0, unit: "£" },
           steps: [
             "Before: 6,000 x £50 = £300,000.",
@@ -732,16 +732,16 @@
         },
         {
           id: "mtq-d1-01-3", type: "mc", marks: 2, diff: 2,
-          stem: "How does the gift into the trust on 10 August 2017 affect the inheritance tax on Ottilie's death?",
-          options: ["It is taxed again at 40%, less 80% taper relief", "It has no effect, as it was more than seven years before her death", "It is not taxed again, but it reduces the nil rate band for the 2019 gift", "It is not taxed again, and it reduces the nil rate band for her estate"],
+          stem: "How does the gift into the trust on 10 August 2017 affect the inheritance tax on Ottilie's death estate?",
+          options: ["It is added back to her death estate", "It reduces the nil rate band available against her estate", "It has no effect on the tax on her estate", "Extra tax on it, less 80% taper relief, is paid out of her estate"],
           answer: 2,
-          wrong: { 0: "It was made more than seven years before death, so no death tax arises on it.", 1: "It still counts in the look-back of the 2019 gift, made within seven years after it.", 3: "The estate looks back seven years from death, which does not reach August 2017." },
-          why: "A CLT made more than seven years before death bears no tax on death, but the 2019 gift looks back seven years from its own date, which includes August 2017.",
+          wrong: { 0: "A lifetime gift has left the estate; it is never added back to it.", 1: "The estate looks back seven years from 16 February 2026, to 16 February 2019, which does not reach August 2017.", 3: "A gift made more than seven years before death bears no tax on death." },
+          why: "The estate's nil rate band is reduced only by chargeable transfers in the seven years before death, and a CLT made more than seven years before death is not taxed again.",
           rev: []
         },
         {
           id: "mtq-d1-01-4", type: "num", marks: 2, diff: 3,
-          stem: "How much of the nil rate band is available against the gift of Larchwood shares when the tax on Ottilie's death is worked out? Give your answer to the nearest £.",
+          stem: "How much of the nil rate band is available against the gift of Brisavel shares when the tax on Ottilie's death is worked out? Give your answer to the nearest £.",
           answer: { value: 101000, dp: 0, unit: "£" },
           steps: [
             "Band at death = £325,000.",

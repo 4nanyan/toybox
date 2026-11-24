@@ -123,7 +123,7 @@
         2: "This splits at the financial year end on 31 March, which does not end an accounting period."
       },
       why: "A period of account over 12 months is split into the first 12 months and the remainder: 12 months to 30 June 2025, then 6 months to 31 December 2025.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-02", o: "e1a", type: "num", marks: 2, diff: 1,
@@ -134,7 +134,7 @@
         "Trading profit before capital allowances is time-apportioned: £640,000 x 4/16 = £160,000."
       ],
       why: "The first accounting period is the first 12 months; the remaining 4 months form the second. Trading profit before capital allowances is shared by months.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-03", o: "e1a", type: "num", marks: 2, diff: 2,
@@ -146,7 +146,7 @@
         "Spending of £400,000 is above the limit, so the maximum AIA is £333,333."
       ],
       why: "Capital allowances are worked out separately for each accounting period, and in a short period the AIA limit is reduced in proportion to its length.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-04", o: "e1a", type: "mc", marks: 2, diff: 1,
@@ -164,7 +164,7 @@
         3: "Financial years run from 1 April, not from 1 January."
       },
       why: "Financial years run from 1 April to 31 March and take the name of the calendar year in which they start, so FY2025 is 1 April 2025 to 31 March 2026.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-05", o: "e1a", type: "mr", marks: 2, diff: 2,
@@ -183,7 +183,7 @@
         4: "A change of director does not end an accounting period."
       },
       why: "An accounting period ends after 12 months, at the end of the period of account, when trading starts or stops, on ceasing to be UK resident, and on going into winding up or administration.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-06", o: "e1a", type: "match", marks: 2, diff: 2,
@@ -197,7 +197,7 @@
       cols: ["Time-apportioned by months", "To the period of the sale or payment", "Worked out separately for each period"],
       answer: [0, 1, 1, 2],
       why: "Trading profit before allowances is shared by months; a gain belongs to the period in which the disposal happens and a donation to the period in which it is paid; capital allowances are computed for each accounting period on its own spending.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-07", o: "e1a", type: "mc", marks: 2, diff: 2,
@@ -210,7 +210,7 @@
         3: "The company was already chargeable from 1 May, when it acquired a source of income."
       },
       why: "An accounting period starts when a company comes within the charge to corporation tax: when it starts to trade or first acquires a source of income, here the interest-earning account on 1 May 2025.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-08", o: "e1a", type: "mc", marks: 2, diff: 1,
@@ -228,7 +228,7 @@
         2: "Ceasing to trade ends an accounting period."
       },
       why: "The financial year only sets the rates of tax; profits of a period that straddles 31 March are apportioned between financial years only if the rates differ, and the accounting period continues.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-09", o: "e1a", type: "mc", marks: 2, diff: 1,
@@ -241,7 +241,7 @@
         3: "Both statements are true."
       },
       why: "A company can choose the length of its accounts, but corporation tax is charged for accounting periods of 12 months at most, so a long period of account is split.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-10", o: "e1a", type: "num", marks: 2, diff: 2,
@@ -252,20 +252,20 @@
         "Property income is time-apportioned: £84,000 x 12/15 = £67,200."
       ],
       why: "The first accounting period is the first 12 months of the long period of account, and property income is shared between the periods by months.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-11", o: "e1a", type: "mc", marks: 2, diff: 3,
-      stem: "Kavento Ltd prepared accounts for the 18 months from 1 July 2024 to 31 December 2025. Its tax-adjusted trading profit before capital allowances for the 18 months is £540,000. On 1 September 2025 it bought second-hand plant for £30,000, its only plant; its main pool was nil on 1 July 2024. It claims the maximum allowances. What is its taxable trading profit for its second accounting period?",
-      options: ["£150,000", "£170,000", "£177,300", "£330,000"],
+      stem: "Kavento Ltd prepared accounts for the 18 months from 1 April 2024 to 30 September 2025. Its tax-adjusted trading profit before capital allowances for the 18 months is £630,000. On 12 June 2025 it bought second-hand plant for £36,000, its only plant; its main pool was nil on 1 April 2024. It claims the maximum allowances. What is its taxable trading profit for its second accounting period?",
+      options: ["£174,000", "£198,000", "£206,760", "£384,000"],
       answer: 0,
       wrong: {
         1: "This spreads the AIA over the whole 18 months; allowances belong to the period in which the plant was bought.",
         2: "This gives only a writing down allowance: the AIA covers second-hand plant in full.",
         3: "This uses the first 12 months' share of profit; the second period is the last 6 months."
       },
-      why: "Second period: 1 July 2025 to 31 December 2025, 6 months. Profit £540,000 x 6/18 = £180,000, less AIA of £30,000 (within the limit of £1,000,000 x 6/12) = £150,000.",
-      rev: []
+      why: "Second period: 1 April 2025 to 30 September 2025, 6 months, in which the plant was bought. Profit £630,000 x 6/18 = £210,000, less AIA of £36,000 (within the limit of £1,000,000 x 6/12) = £174,000.",
+      rev: ['fact']
     },
     {
       id: "e1a-12", o: "e1a", type: "match", marks: 2, diff: 2,
@@ -279,7 +279,7 @@
       cols: ["One", "Two", "Three"],
       answer: [0, 0, 1, 2],
       why: "Accounting periods run in blocks of 12 months from the start of the period of account, with any remainder as a final short period: 9 and 12 months give one, 20 months give 12 + 8, and 30 months give 12 + 12 + 6.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-13", o: "e1a", type: "num", marks: 2, diff: 3,
@@ -291,7 +291,7 @@
         "Total profits = £160,000 + chargeable gain £45,000 = £205,000."
       ],
       why: "Trading profit before allowances is time-apportioned, capital allowances are worked out for the period itself and a gain is taxed in the accounting period in which the disposal takes place.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-14", o: "e1a", type: "mc", marks: 2, diff: 2,
@@ -304,7 +304,7 @@
         3: "FY2025 starts on 1 April 2025, so April to December 2025 fall in it."
       },
       why: "FY2025 runs from 1 April 2025 to 31 March 2026, so April to December 2025, 9 months, fall in it. As the rates and limits are the same for FY2024 and FY2025, no split of profits is needed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-15", o: "e1a", type: "num", marks: 2, diff: 3,
@@ -317,7 +317,7 @@
         "Total = £24,000 + £16,000 = £40,000."
       ],
       why: "A short period cuts the AIA limit and writing down allowances in proportion, but a first-year allowance is given in full; here every item is relieved in full in the period.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-01", o: "e1b", type: "mc", marks: 2, diff: 1,
@@ -335,7 +335,7 @@
         2: "Where the trade takes place is not a residence test for companies."
       },
       why: "A company incorporated in the UK is UK resident, whatever the place of its central management and control.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-02", o: "e1b", type: "mc", marks: 2, diff: 1,
@@ -353,7 +353,7 @@
         3: "Residence is all or nothing: a resident company is taxed on its worldwide profits."
       },
       why: "A company incorporated abroad is UK resident if its central management and control, the board's strategic decision-making, is exercised in the UK.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-03", o: "e1b", type: "match", marks: 2, diff: 2,
@@ -367,7 +367,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 0, 1],
       why: "UK incorporation makes a company resident. For a company incorporated abroad, residence follows central management and control, the board's strategic decisions, not day-to-day operations or where the shareholders live.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-04", o: "e1b", type: "mr", marks: 2, diff: 1,
@@ -386,7 +386,7 @@
         4: "The shareholders' residence does not decide the company's residence."
       },
       why: "A company is UK resident if it is incorporated in the UK or, if incorporated abroad, its central management and control is in the UK.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-05", o: "e1b", type: "num", marks: 2, diff: 2,
@@ -397,7 +397,7 @@
         "Total profits = £210,000 + £6,000 + £14,000 overseas rent = £230,000."
       ],
       why: "A UK-resident company pays corporation tax on its income and gains from every country, so the overseas rental income is included in total profits.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-06", o: "e1b", type: "mc", marks: 2, diff: 2,
@@ -415,7 +415,7 @@
         3: "Residence does not change month by month with an employee's work."
       },
       why: "Incorporated abroad, the company is UK resident only if central management and control is in the UK; its board controls it from Country Z.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-07", o: "e1b", type: "mc", marks: 2, diff: 2,
@@ -428,7 +428,7 @@
         3: "Statement 1 is true: a UK-resident company is taxed on its worldwide profits."
       },
       why: "UK residence brings worldwide profits into charge, and an overseas company becomes UK resident if its central management and control is exercised in the UK.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-08", o: "e1b", type: "mc", marks: 2, diff: 3,
@@ -446,7 +446,7 @@
         3: "Residence starts when control moves to the UK; the earlier months are not covered."
       },
       why: "From 1 November 2025 its central management and control is in the UK, so it is UK resident and comes within the charge to UK corporation tax, which starts an accounting period.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-09", o: "e1b", type: "match", marks: 2, diff: 2,
@@ -460,7 +460,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 1, 0],
       why: "Only facts about central management and control count: where the board meets and takes strategic decisions such as budgets and major investments. Shareholders and day-to-day managers do not decide residence.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-10", o: "e1b", type: "mr", marks: 2, diff: 2,
@@ -479,7 +479,7 @@
         4: "Shareholders' residence does not decide company residence."
       },
       why: "Incorporation in the UK makes Rusketto Ltd UK resident, and a UK-resident company pays corporation tax on its income and gains wherever they arise.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-11", o: "e1b", type: "mc", marks: 2, diff: 2,
@@ -497,7 +497,7 @@
         3: "The board now controls the company from the UK, so it is UK resident."
       },
       why: "For a company incorporated abroad, residence follows central management and control. A UK factory and staff are operations, not control, so with the board in Country R the company is not UK resident.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-12", o: "e1b", type: "num", marks: 2, diff: 3,
@@ -508,7 +508,7 @@
         "Total profits = trading profit £180,000 (including the overseas branch) + interest £5,000 + gain £25,000 = £210,000."
       ],
       why: "A company incorporated abroad but controlled from the UK is UK resident, so its overseas income and gains are part of its total profits.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -543,7 +543,7 @@
             3: "An overseas branch does not affect residence."
           },
           why: "Incorporated abroad, the company is UK resident because its board meets and takes strategic decisions in the UK.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e1-01-2", type: "mc", marks: 2, diff: 1,
@@ -561,7 +561,7 @@
             3: "Neither part is the first 12 months, which the rule requires."
           },
           why: "A long period of account is split into the first 12 months and then the remainder: 12 months to 31 December 2025 and 3 months to 31 March 2026.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e1-01-3", type: "num", marks: 2, diff: 2,
@@ -574,7 +574,7 @@
             "Total profits = £420,000 + £36,000 + £38,000 = £494,000."
           ],
           why: "Trading profit and property income are time-apportioned, and a gain is taxed in the period of the disposal.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e1-01-4", type: "num", marks: 2, diff: 2,
@@ -586,7 +586,7 @@
             "Maximum AIA = £250,000."
           ],
           why: "Capital allowances are worked out for each accounting period, and the AIA limit is reduced for a period of less than 12 months.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e1-01-5", type: "match", marks: 2, diff: 2,
@@ -595,15 +595,15 @@
             "The chargeable gain of £38,000",
             "The qualifying charitable donation of £8,000",
             "The allowances on the plant bought on 15 February 2026",
-            "Property income of £9,000"
+            "A capital loss, had one arisen on a disposal on 14 December 2025"
           ],
-          cols: ["Year to 31 December 2025", "Three months to 31 March 2026"],
-          answer: [0, 1, 1, 1],
-          why: "The gain belongs to the period of disposal (November 2025); the donation to the period in which it is paid (March 2026); allowances to the period in which the plant is bought; and £45,000 x 3/15 = £9,000 is the second period's share of property income.",
-          rev: []
+          cols: ["First accounting period", "Second accounting period"],
+          answer: [0, 1, 1, 0],
+          why: "The first accounting period is the 12 months to 31 December 2025 and the second the 3 months to 31 March 2026. A gain or loss belongs to the period of disposal (November and December 2025: the first); the donation to the period in which it is paid (March 2026); allowances to the period in which the plant is bought (February 2026).",
+          rev: ['fact']
         }
       ],
-      rev: []
+      rev: ['fact']
     }
   ]
 };
