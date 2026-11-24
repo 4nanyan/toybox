@@ -61,7 +61,7 @@
       tldr: "Shares rank equally unless their terms differ: ordinary shares take the risk and the votes, preference shares a prior fixed dividend.",
       icon: "layers",
       points: [
-        { h: "Equal unless stated", t: "All shares carry **equal rights** unless the constitution or the terms of issue say otherwise. Shares whose rights differ from the rest form a separate **class**." },
+        { h: "Equal unless stated", t: "All shares carry **equal rights** unless the constitution or the terms of issue say otherwise. Shares whose rights differ form a separate **class**: a company may have several classes of **ordinary** shares, such as A and B shares." },
         { h: "Ordinary shares", t: "**Ordinary (equity) shares** normally carry **votes**, a dividend only once one is **declared** after any preference dividend, and the **residue** of the assets in a winding up. Most risk, most reward." },
         { h: "Preference dividend", t: "**Preference shares** carry a fixed dividend paid **before** any ordinary dividend. It is presumed **cumulative** (missed years are carried forward) unless stated to be **non-cumulative**." },
         { h: "Still not a debt", t: "Even a preference dividend must be **declared** and paid out of **distributable profits**. Until then the holder cannot sue for it." },
@@ -99,6 +99,7 @@
       },
       traps: [
         { wrong: "Preference holders can sue for an unpaid dividend.", right: "No dividend is owed until it is declared out of distributable profits." },
+        { wrong: "Ordinary shares always carry votes, and a company has only one class of them.", right: "A company, public or private, may issue several classes of ordinary shares, including non-voting ordinary shares." },
         { wrong: "Preference shares always rank first for capital.", right: "Only if their terms give that priority." },
         { wrong: "A preference dividend is non-cumulative unless stated.", right: "It is presumed cumulative unless the terms say otherwise." },
         { wrong: "Treasury shares vote with the directors.", right: "Their votes and dividends are suspended while the company holds them." }
@@ -1314,6 +1315,62 @@
       wrong: { 0: "Section 610 Companies Act 2006 allows share premium to pay up bonus shares.", 2: "Section 610 allows the expenses of the issue to be written off against it.", 3: "Section 610 allows commission on the issue to be written off against it." },
       why: "Share premium is treated as share capital for the capital maintenance rules, so it is not a distributable profit and cannot fund a dividend. Section 610 lists its only permitted uses.",
       rev: ['solve', 'fact']
+    },
+    // added 2026-11-24 (audit against the specimen and examiner's reports)
+    {
+      id: "e1b-16", o: "e1b", type: "mc", marks: 1, diff: 2,
+      stem: "Ysolde Wren Ltd's articles create A ordinary shares, each with one vote, and B ordinary shares, which carry the same rights to dividends and capital as the A shares but no vote. Xavier, who holds B shares, says that ordinary shares must carry votes, so his shares must really be preference shares. Is Xavier right?",
+      options: [
+        "Yes, any share without a vote is a preference share",
+        "Yes, as every ordinary share must carry a vote",
+        "No, a company may issue non-voting ordinary shares"
+      ],
+      answer: 2,
+      wrong: { 0: "A share's class depends on all its rights; lacking a vote does not make it a preference share.", 1: "The rights of ordinary shares are set by the articles or terms of issue, which may give no vote." },
+      why: "Shares carry the rights their terms give them. A company may have several classes of ordinary shares, including non-voting ordinary shares, which share in dividends and capital like the rest.",
+      rev: []
+    },
+    {
+      id: "e1b-17", o: "e1b", type: "mc", marks: 2, diff: 3,
+      stem: "Marlowe Brewing plc has three kinds of share in issue: A ordinary shares with one vote each; B ordinary shares with ten votes each, held by the founding family; and 6% preference shares with no vote. A new investor asks about these shares. Which statement is correct?",
+      options: [
+        "The B shares are invalid, as every ordinary share must carry the same votes",
+        "The A and B shares form one class, as both are ordinary shares",
+        "The preference shares may be paid their dividend out of share capital",
+        "The A and B shares are separate classes, as their rights differ"
+      ],
+      answer: 3,
+      wrong: { 0: "A company may attach different voting rights to different classes of ordinary shares.", 1: "Shares whose rights differ form separate classes, whatever both are called.", 2: "Every dividend, preference or not, must be paid out of distributable profits, never out of capital." },
+      why: "Shares whose rights differ from the rest form a separate class. A company, public or private, may issue several classes of ordinary shares with different votes.",
+      rev: []
+    },
+    {
+      id: "e1b-18", o: "e1b", type: "mr", marks: 2, diff: 2,
+      stem: "Which TWO of the following can be features of ordinary shares under company law?",
+      options: [
+        "They may carry no right to vote, if their terms say so",
+        "They carry a fixed dividend each year, whether declared or not",
+        "They may be divided into more than one class, such as A and B shares",
+        "They give a debt the company must repay on a fixed date"
+      ],
+      answer: [0, 2],
+      wrong: { 1: "No dividend, ordinary or preference, is owed until it is declared out of distributable profits.", 3: "A debt repayable on a fixed date is loan capital, such as a debenture, not a share." },
+      why: "The rights of ordinary shares are whatever their terms give. A company may issue non-voting ordinary shares and may divide its ordinary shares into classes.",
+      rev: []
+    },
+    {
+      id: "e1d-16", o: "e1d", type: "match", marks: 2, diff: 2,
+      stem: "Are the following statements about allotting shares true or false?",
+      rows: [
+        "Pre-emption rights apply to new equity shares issued wholly for cash",
+        "Pre-emption rights do not apply to a bonus issue",
+        "The members may disapply pre-emption rights by special resolution",
+        "An authority to allot given to directors lasts at most five years at a time"
+      ],
+      cols: ["True","False"],
+      answer: [0, 0, 0, 0],
+      why: "All four are true: pre-emption covers equity shares issued wholly for cash but not bonus issues, a special resolution may disapply it, and an authority to allot is given for at most five years.",
+      rev: []
     }
   ],
   mtq: [

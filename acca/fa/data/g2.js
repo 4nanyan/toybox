@@ -102,7 +102,8 @@
       traps: [
         { wrong: "Drawings are an expense of a sole trader.", right: "They are taken off capital; profit is worked out before them." },
         { wrong: "Share issues appear in total comprehensive income.", right: "They are transactions with owners, shown only in the statement of changes in equity." },
-        { wrong: "A dividend declared after the year-end is deducted this year.", right: "It is not a liability at the year-end, so it is only disclosed." }
+        { wrong: "A dividend declared after the year-end is deducted this year.", right: "It is not a liability at the year-end, so it is only disclosed." },
+        { wrong: "Title it 'as at' the year end.", right: "It covers a period: 'Statement of profit or loss for the year ended 30 June 20X8'; 'Consolidated' only for a group." }
       ],
       check: {
         q: "Where is a dividend paid by a limited company shown?",
@@ -820,6 +821,20 @@
       ],
       why: "Each gain is the revalued amount less carrying amount; both go through other comprehensive income into the revaluation surplus.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "g2b-16", o: "g2b", type: "mc", marks: 2, diff: 1,
+      stem: "Bethan Ellis runs a gift shop as a sole trader and prepares her financial statements for the year ending on 30 June 20X8. Her new bookkeeper has drafted the statement showing the year's sales, cost of sales and expenses, and asks Bethan which heading to use. Which heading is correct?",
+      options: [
+        "Statement of profit or loss as at 30 June 20X8",
+        "Consolidated statement of profit or loss for the year ended 30 June 20X8",
+        "Statement of financial position for the year ended 30 June 20X8",
+        "Statement of profit or loss for the year ended 30 June 20X8"
+      ],
+      answer: 3,
+      wrong: { 0: "Income and expenses build up over the year, so the statement is 'for the year ended', not 'as at' one date.", 1: "Only a group's statements are consolidated; Bethan has one business and no subsidiaries.", 2: "Sales and expenses are shown in the statement of profit or loss; the statement of financial position is 'as at' a date." },
+      why: "The statement of profit or loss reports performance over a period, so its title says 'for the year ended' the reporting date. 'As at' belongs to the statement of financial position.",
+      rev: []
     }
   ],
   mtq: [
@@ -1109,6 +1124,113 @@
         }
       ],
       rev: ['solve', 'fact']
+    },
+    {
+      id: "mtq-g2-04", area: "g", o: ["g2a","g2b"],
+      scenario: "Ravenglass Ltd has no subsidiaries and prepares its financial statements to 30 September 20X8. Extracts from its trial balance at that date are shown below. Still to be dealt with: (1) closing inventory was counted at $45,000; (2) plant is depreciated at 20% a year on the reducing balance, charged to cost of sales; (3) the 10% bank loan was taken out on 1 October 20X7, is repayable in 20Y3, and only the interest payment shown has been made; (4) administrative expenses include $4,000 of rent paid for October and November 20X8; (5) an invoice of $2,000 for delivering goods to customers in September has not been recorded; (6) income tax for the year is estimated at $24,000, and the trial balance shows what is left on the tax account from last year.",
+      table: { caption: "Ravenglass Ltd: trial balance extracts at 30 September 20X8", head: ["Account","Debit $","Credit $"], rows: [
+        ["Revenue","",620000],
+        ["Sales returns",12000,""],
+        ["Purchases",340000,""],
+        ["Inventory at 1 October 20X7",41000,""],
+        ["Distribution costs",58000,""],
+        ["Administrative expenses",77000,""],
+        ["Plant at cost",200000,""],
+        ["Plant accumulated depreciation at 1 October 20X7","",80000],
+        ["10% bank loan","",120000],
+        ["Loan interest paid",6000,""],
+        ["Income tax",1500,""]
+      ] },
+      items: [
+        {
+          id: "mtq-g2-04-1", type: "mc", marks: 1, diff: 1,
+          stem: "Which is the correct title for the statement that reports Ravenglass Ltd's income and expenses?",
+          options: [
+            "Statement of profit or loss as at 30 September 20X8",
+            "Consolidated statement of profit or loss for the year ended 30 September 20X8",
+            "Statement of profit or loss for the year ended 30 September 20X8",
+            "Statement of financial position for the year ended 30 September 20X8"
+          ],
+          answer: 2,
+          wrong: { 0: "Income and expenses cover a period, so the title is 'for the year ended', not 'as at'.", 1: "Ravenglass has no subsidiaries, so its statements are not consolidated.", 3: "Income and expenses are reported in the statement of profit or loss; a statement of financial position is 'as at' a date." },
+          why: "A statement of performance covers a period: 'Statement of profit or loss for the year ended 30 September 20X8'. 'As at' is for the statement of financial position, and 'consolidated' only for a group.",
+          rev: []
+        },
+        {
+          id: "mtq-g2-04-2", type: "num", marks: 3, diff: 2,
+          stem: "What is cost of sales in Ravenglass Ltd's statement of profit or loss for the year ended 30 September 20X8? Give your answer to the nearest $.",
+          answer: { value: 360000, dp: 0, unit: "$" },
+          steps: [
+            "Plant depreciation = ($200,000 - $80,000) x 20% = $120,000 x 20% = $24,000.",
+            "Opening inventory + purchases = $41,000 + $340,000 = $381,000.",
+            "Less closing inventory: $381,000 - $45,000 = $336,000.",
+            "Add plant depreciation: $336,000 + $24,000 = $360,000."
+          ],
+          why: "Cost of sales is opening inventory plus purchases less closing inventory, plus the costs charged to it, here plant depreciation. Reducing balance applies the rate to the carrying amount, not cost. Sales returns reduce revenue, not cost of sales.",
+          rev: []
+        },
+        {
+          id: "mtq-g2-04-3", type: "fill", marks: 4, diff: 2, unit: "$",
+          stem: "Complete these lines of Ravenglass Ltd's statement of profit or loss for the year ended 30 September 20X8.",
+          lines: [
+            {t: "Distribution costs",gap: {value: 60000,dp: 0}},
+            {t: "Administrative expenses",gap: {value: 73000,dp: 0}},
+            {t: "Finance costs",gap: {value: 12000,dp: 0}},
+            {t: "Income tax expense",gap: {value: 25500,dp: 0}}
+          ],
+          steps: [
+            "Distribution costs = $58,000 + $2,000 unrecorded delivery invoice = $60,000.",
+            "Administrative expenses = $77,000 - $4,000 rent prepaid for October and November 20X8 = $73,000.",
+            "Finance costs = $120,000 x 10% = $12,000 for the full year: $6,000 paid and $6,000 accrued.",
+            "Income tax expense = $24,000 estimate + $1,500 under-provision (the debit left on the tax account) = $25,500."
+          ],
+          why: "Each expense is the amount for the year: unrecorded costs are added, amounts paid for next year taken off, unpaid interest accrued, and last year's under-provision of tax added to this year's estimate.",
+          rev: []
+        },
+        {
+          id: "mtq-g2-04-4", type: "num", marks: 3, diff: 3,
+          stem: "What is Ravenglass Ltd's profit for the year ended 30 September 20X8? Give your answer to the nearest $.",
+          answer: { value: 77500, dp: 0, unit: "$" },
+          steps: [
+            "Revenue = $620,000 - $12,000 sales returns = $608,000.",
+            "Cost of sales = $41,000 + $340,000 - $45,000 + $24,000 depreciation = $360,000; gross profit = $248,000.",
+            "Expenses = distribution $60,000 + administrative $73,000 = $133,000; profit from operations = $115,000.",
+            "Profit before tax = $115,000 - $12,000 finance costs = $103,000.",
+            "Profit for the year = $103,000 - $25,500 income tax = $77,500."
+          ],
+          why: "Each profit line takes off the next costs: cost of sales gives gross profit, operating costs give profit from operations, finance costs give profit before tax, and tax gives profit for the year.",
+          rev: []
+        },
+        {
+          id: "mtq-g2-04-5", type: "match", marks: 2, diff: 2,
+          stem: "Where does each item appear in Ravenglass Ltd's statement of financial position at 30 September 20X8?",
+          rows: [
+            "Rent paid for October and November 20X8",
+            "Loan interest owed at the year end",
+            "Income tax for the year",
+            "The 10% bank loan"
+          ],
+          cols: ["Current assets","Current liabilities","Non-current liabilities"],
+          answer: [0,1,1,2],
+          why: "Rent paid in advance is a prepayment, a current asset. Interest owed and the year's tax are due within a year, so current liabilities. The loan is repayable in 20Y3, more than a year away, so it is a non-current liability.",
+          rev: []
+        },
+        {
+          id: "mtq-g2-04-6", type: "mc", marks: 2, diff: 2,
+          stem: "What is the carrying amount of plant in Ravenglass Ltd's statement of financial position at 30 September 20X8?",
+          options: [
+            "$160,000",
+            "$104,000",
+            "$96,000",
+            "$120,000"
+          ],
+          answer: 2,
+          wrong: { 0: "This charges 20% of cost and ignores the depreciation already charged: reducing balance works on the carrying amount.", 1: "This is accumulated depreciation at the year end ($80,000 + $24,000), not the carrying amount.", 3: "This is the carrying amount at the start of the year, before this year's charge." },
+          why: "Carrying amount = cost - accumulated depreciation = $200,000 - ($80,000 + $24,000) = $96,000, where this year's charge is 20% of the opening carrying amount of $120,000.",
+          rev: []
+        }
+      ],
+      rev: []
     }
   ]
 };

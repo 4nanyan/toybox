@@ -207,7 +207,8 @@
         { wrong: "Charge the whole closing allowance to profit or loss.", right: "Only the movement from the opening allowance is charged or credited." },
         { wrong: "Take the percentage before writing off bad debts.", right: "Write off first, then apply the percentage to the remaining receivables." },
         { wrong: "The allowance is a current liability.", right: "It is deducted from receivables in current assets." },
-        { wrong: "A fall in the allowance is an expense.", right: "A decrease is credited to the expense account and raises profit." }
+        { wrong: "A fall in the allowance is an expense.", right: "A decrease is credited to the expense account and raises profit." },
+        { wrong: "Post the allowance to the receivables ledger control account.", right: "It has its own account; customer accounts and the control account change only for debts written off." }
       ],
       check: {
         q: "The allowance for receivables rises from $800 to $1,000. What is charged to profit or loss for the allowance?",
@@ -1182,6 +1183,48 @@
       wrong: { 0: "Ferncliffe is the customer's supplier, so it is in the payables ledger, not the receivables ledger.", 1: "The statement concerns purchases from Ferncliffe, not the customer's own sales.", 3: "The bank account shows payments, not the full balance owed to Ferncliffe." },
       why: "To the customer, Ferncliffe's statement is a supplier statement, so it is reconciled with Ferncliffe's account in the customer's payables ledger.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "d8d-16", o: "d8d", type: "match", marks: 2, diff: 2,
+      stem: "Are these statements about Brecon Ltd's allowance for receivables true or false?",
+      rows: [
+        "The allowance is credited to the receivables ledger control account",
+        "Each customer's account in the receivables ledger is reduced by the allowance",
+        "An increase in the allowance is credited to profit or loss",
+        "The allowance is shown under current liabilities"
+      ],
+      cols: ["True","False"],
+      answer: [1,1,1,1],
+      why: "All four are false. The allowance is a separate credit balance, never posted to the control account or customer accounts; it is deducted from receivables under current assets, and an increase is an expense.",
+      rev: []
+    },
+    {
+      id: "d8d-17", o: "d8d", type: "mc", marks: 2, diff: 2,
+      stem: "Brigg Ltd's receivables ledger control account shows a balance of $64,300 before its year-end adjustments. A debt of $1,300 is to be written off as irrecoverable, and the allowance for receivables is to be increased from $2,400 to $3,150. What is the balance on the receivables ledger control account after these adjustments?",
+      options: [
+        "$63,000",
+        "$62,250",
+        "$59,850",
+        "$64,300"
+      ],
+      answer: 0,
+      wrong: { 1: "This also deducts the $750 increase in the allowance, which is posted to the allowance account, not to receivables.", 2: "This deducts the whole allowance; it is shown against receivables in the statement of financial position, not posted to the control account.", 3: "This leaves out the write-off, which is credited to receivables because the debt is removed." },
+      why: "Only the irrecoverable debt is written off against receivables: $64,300 - $1,300 = $63,000. The allowance has its own account, and is deducted only on the face of the statement.",
+      rev: []
+    },
+    {
+      id: "d8d-18", o: "d8d", type: "mc", marks: 2, diff: 3,
+      stem: "Hafren Ltd's allowance for receivables is to rise by $600 at the year end. Its bookkeeper, Owain, posted Dr Irrecoverable debts expense $600, Cr Receivables ledger control $600, and left the allowance account unchanged. What is the effect of his entry compared with the correct one?",
+      options: [
+        "Profit is overstated by $600, and net receivables are right",
+        "Net receivables are understated by $1,200, and profit is right",
+        "Profit is understated by $600, and net receivables are right",
+        "Profit and net receivables are right, but the control account is not"
+      ],
+      answer: 3,
+      wrong: { 0: "The expense of $600 was charged, as it should be, so profit is right.", 1: "The $600 credit went to receivables instead of the allowance; net receivables (receivables less allowance) are the same either way.", 2: "Only one expense of $600 was charged, the right amount." },
+      why: "The debit is right. The credit should go to the allowance; posted to the control account it leaves net receivables the same, but the control account no longer agrees with the total of customer balances.",
+      rev: []
     }
   ],
   mtq: []

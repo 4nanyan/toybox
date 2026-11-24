@@ -195,6 +195,20 @@
       wrong: { 0: "Users' needs differ: lenders focus on repayment, investors on return.", 2: "Most users cannot demand tailored reports, which is why general purpose statements exist.", 3: "A company's statements are public, and many users rely on them." },
       why: "Although users ask different questions, they share needs for information on financial position, performance and cash flows, which one general purpose set provides.",
       rev: ["solve", "fact"]
+    },
+    {
+      id: "a2a-16", o: "a2a", type: "mc", marks: 2, diff: 1,
+      stem: "Delyth Morgan represents the staff of Fernhill Ltd in pay talks. The directors say the company cannot afford a pay rise this year. Before the next meeting Delyth wants evidence from the financial statements about whether the company can afford one and whether it will keep providing jobs. What will interest her most?",
+      options: [
+        "Its share price over the last five years",
+        "Its profit, cash position and future prospects",
+        "The names of its largest shareholders",
+        "The tax rates set by the government"
+      ],
+      answer: 1,
+      wrong: { 0: "A share price matters to investors; it does not show whether wages can be paid.", 2: "Who owns the shares says nothing about whether the company can afford higher pay.", 3: "Tax rates are set outside the company and are not information the statements provide about it." },
+      why: "Employees use financial statements to judge the stability and profitability of their employer: its ability to pay wages, provide retirement benefits and keep providing jobs.",
+      rev: []
     }
   ],
   mtq: []

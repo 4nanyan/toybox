@@ -827,6 +827,34 @@
       wrong: { 0: "$30,600 only removes the wrong entry and does not record the prepayment.", 2: "$28,800 moves profit the wrong way.", 3: "The entry was wrong, so profit does change." },
       why: "Reversing the wrong entry adds back $600, and recording the prepayment (Dr Prepayments, Cr Insurance expense) adds another $600: $30,000 + $1,200 = $31,200.",
       rev: ["solve", "fact"]
+    },
+    {
+      id: "d7b-16", o: "d7b", type: "mr", marks: 2, diff: 2,
+      stem: "Corris Ltd's year ends on 31 December 20X8. Which TWO of the following give rise to a prepayment in its statement of financial position at that date?",
+      options: [
+        "Insurance paid in October for the year to 30 September 20X9",
+        "Electricity used in December, billed in January 20X9",
+        "Rent received in December from a tenant for January 20X9",
+        "Rent of $3,000 paid in December for the quarter to 31 March 20X9"
+      ],
+      answer: [0,3],
+      wrong: { 1: "Electricity used but not yet billed is an accrual: an expense owed, not paid in advance.", 2: "Rent received in advance is deferred income, a liability, not a prepayment." },
+      why: "A prepayment is an expense paid before the period it covers. Insurance and rent paid in 20X8 for months of 20X9 are prepaid; the unexpired part is a current asset.",
+      rev: []
+    },
+    {
+      id: "d7a-16", o: "d7a", type: "match", marks: 2, diff: 1,
+      stem: "Teifi Ltd's year ends on 31 December 20X8. Does each of these need a year-end adjustment under the accruals concept?",
+      rows: [
+        "Electricity used in December, billed in January 20X9",
+        "Rent for January 20X9 paid in December",
+        "Rent from a tenant for January 20X9 received in December",
+        "Interest earned in December, received in January 20X9"
+      ],
+      cols: ["Yes","No"],
+      answer: [0,0,0,0],
+      why: "Each needs one: an accrued expense, a prepayment, deferred income and accrued income. Under the accruals concept income and expenses belong to the period they relate to, whenever the cash moves.",
+      rev: []
     }
   ],
   mtq: []

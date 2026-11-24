@@ -1832,6 +1832,34 @@
       wrong: { 0: "A name the same as one already on the index of names may not be registered.", 1: "A name whose use would be an offence may not be registered.", 3: "An offensive name may not be registered." },
       why: "The Companies Act 2006 bars names that are the same as an existing name, whose use would be an offence or that are offensive. Nothing requires a name to describe the business.",
       rev: ['solve', 'fact']
+    },
+    // added 2026-11-24 (audit against the specimen and examiner's reports)
+    {
+      id: "d4c-17", o: "d4c", type: "mc", marks: 1, diff: 2,
+      stem: "Wolfe Robotics plc was registered as a public company on 1 March. Its allotted share capital is £80,000, and each share is a quarter paid up. On 5 March, without applying to the registrar for anything further, its directors want to sign a large contract to buy components. Which statement is correct?",
+      options: [
+        "It may trade at once, as its capital exceeds the minimum",
+        "It may trade only once it has a trading certificate",
+        "It may trade at once, as each share is a quarter paid up"
+      ],
+      answer: 1,
+      wrong: { 0: "Meeting the capital minimum is the condition for the certificate, not a replacement for it.", 2: "A quarter paid up is a condition for the certificate; the company still needs the certificate itself." },
+      why: "A company registered as public may not do business or borrow until the registrar issues a trading certificate. Trading without one is an offence by the company and its officers.",
+      rev: []
+    },
+    {
+      id: "d4h-17", o: "d4h", type: "match", marks: 2, diff: 1,
+      stem: "Under the Companies Act 2006, is each of these statements on choosing and changing a company name true or false?",
+      rows: [
+        "A public company's name must end with 'public limited company' or 'plc'",
+        "A company may change its name by special resolution",
+        "A change of name does not affect the company's rights or debts",
+        "A name the same as one already on the registrar's index cannot be registered"
+      ],
+      cols: ["True","False"],
+      answer: [0, 0, 0, 0],
+      why: "All four are true: the plc ending shows a public company; a special resolution changes the name; the company's rights and debts are unchanged; and a name already on the index cannot be used.",
+      rev: []
     }
   ],
   mtq: [

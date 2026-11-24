@@ -998,7 +998,7 @@
     },
     {
       id: "a1d-17", o: "a1d", type: "mr", marks: 2, diff: 1,
-      stem: "Which TWO of the following are limits of management information as a guide to decisions?",
+      stem: "Jonas, a new manager at Strathy Ltd, bases his decisions on the monthly management report. Which TWO of the following are limits of such a report as a guide to his decisions?",
       options: ["It often rests on estimates of the future that may prove wrong","It can be prepared only once a year","It must be prepared under accounting standards","It may leave out qualitative factors such as staff morale"],
       answer: [0,3],
       wrong: {"1":"It can be prepared as often as managers need it.","2":"Management information has no required standards; that is a feature of financial statements."},

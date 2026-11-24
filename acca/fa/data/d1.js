@@ -812,6 +812,34 @@
       ],
       why: "A receivable is recorded at the amount the seller expects to collect, so an expected settlement discount is deducted from it.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "d1b-16", o: "d1b", type: "mr", marks: 2, diff: 2,
+      stem: "Fenwick Ltd is registered for sales tax at 20%. Which TWO of the following statements about its sales tax are correct?",
+      options: [
+        "Sales tax charged to customers is left out of revenue",
+        "Sales tax on purchases is added to the cost of goods bought",
+        "A credit balance on the sales tax account is owed to the tax authority",
+        "Sales tax collected from customers is income of the business"
+      ],
+      answer: [0,2],
+      wrong: { 1: "A registered business recovers its input tax, so it records purchases net of sales tax.", 3: "The business collects output tax for the tax authority; it is a liability until paid over, not income." },
+      why: "A registered business acts as a collector: output tax is a liability, input tax is reclaimed, so revenue and purchases are both shown net of sales tax, and a credit balance is owed to the tax authority.",
+      rev: []
+    },
+    {
+      id: "d1b-17", o: "d1b", type: "match", marks: 2, diff: 1,
+      stem: "Coed Ltd is registered for sales tax. Are these statements about its sales tax true or false?",
+      rows: [
+        "Sales tax charged on its sales is owed to the tax authority",
+        "Its expenses are recorded net of recoverable sales tax",
+        "Its revenue is shown without sales tax",
+        "A credit balance on its sales tax account is a liability"
+      ],
+      cols: ["True","False"],
+      answer: [0,0,0,0],
+      why: "All four are true. A registered business collects output tax for the tax authority and reclaims input tax, so revenue and expenses are net of sales tax, and a credit balance on the account is owed to the authority.",
+      rev: []
     }
   ],
   mtq: []

@@ -1017,6 +1017,34 @@
       wrong: { 1: "Higher profit flows into retained earnings, so equity rises too.", 2: "Higher inventory is a higher asset, so net assets rise.", 3: "Higher inventory raises net assets; it cannot lower them." },
       why: "Higher closing inventory raises current assets (net assets) by $1,500 and lowers cost of sales, raising profit and so retained earnings by $1,500; the statement still balances.",
       rev: ["solve", "fact"]
+    },
+    {
+      id: "d3b-16", o: "d3b", type: "mr", marks: 2, diff: 2,
+      stem: "Which TWO of the following costs are included in the cost of inventory of a manufacturer under IAS 2 Inventories?",
+      options: [
+        "Carriage inwards on raw materials",
+        "Salaries of the sales team",
+        "Wages of the staff who make the products",
+        "Storage of finished goods awaiting sale"
+      ],
+      answer: [0,2],
+      wrong: { 1: "Selling costs are excluded from the cost of inventory and charged as expenses.", 3: "Storage of finished goods is excluded unless it is needed in the production process." },
+      why: "Cost includes the purchase price with carriage inwards, and the costs of conversion, such as direct labour, needed to bring inventory to its present location and condition.",
+      rev: []
+    },
+    {
+      id: "d3b-17", o: "d3b", type: "match", marks: 2, diff: 2,
+      stem: "Lantern Furniture Ltd makes tables. Is each of these costs included in the cost of its inventory under IAS 2?",
+      rows: [
+        "Commission paid to its sales agents",
+        "Storing finished tables until they are sold",
+        "Timber wasted through an abnormal machine fault",
+        "Head office administration not related to production"
+      ],
+      cols: ["Yes","No"],
+      answer: [1,1,1,1],
+      why: "None is included. IAS 2 excludes selling costs, storage not needed in the production process, abnormal wastage and administrative overheads that do not help bring inventory to its present location and condition.",
+      rev: []
     }
   ],
   mtq: []

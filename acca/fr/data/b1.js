@@ -958,6 +958,75 @@
       wrong: { 0: "IAS 40 excludes operating losses incurred before the property reaches its planned occupancy.", 1: "Incentives to tenants are part of accounting for the leases, not the cost of the property.", 2: "Start-up costs are expensed unless needed to bring the property to working condition." },
       why: "Investment property is first measured at cost, which includes directly attributable transaction costs such as legal fees and property transfer taxes.",
       rev: ['solve', 'fact']
+    },
+    // Added 2026-11-24: calculation cases in the specimen's style, and a grid whose rows share one answer
+    {
+      id: "b1a-16", o: "b1a", type: "num", marks: 2, diff: 2,
+      stem: "On 1 January 20X7 Garrow Co took out a loan of $6,000,000 at 7% a year, specifically to build a new distribution warehouse. Construction began on 1 February 20X7 and the warehouse was complete and ready for use on 30 November 20X7. Until the money was needed, part of the loan was invested and earned interest of $25,000 during the construction period. Garrow's year ends on 31 December 20X7. What borrowing costs are capitalised in the cost of the warehouse? Give your answer to the nearest $.",
+      answer: { value: 325000, dp: 0, unit: "$" },
+      steps: [
+        "Capitalisation runs from the start of construction (1 February) to completion (30 November): 10 months.",
+        "Interest for those months = $6,000,000 x 7% x 10/12 = $350,000.",
+        "Less investment income on the borrowings during construction = $25,000.",
+        "Borrowing costs capitalised = $350,000 - $25,000 = $325,000."
+      ],
+      why: "IAS 23 capitalises borrowing costs on a qualifying asset only while it is being built, net of income from investing the specific borrowings temporarily. Interest for January and December is an expense.",
+      rev: []
+    },
+    {
+      id: "b1c-16", o: "b1c", type: "mc", marks: 2, diff: 2,
+      stem: "Harlow Co uses the revaluation model for its land, which cost $900,000. On 31 December 20X5 the land was revalued to $750,000 and the $150,000 decrease was charged to profit or loss, as there was no revaluation surplus for it. On 31 December 20X7 the land was revalued to $1,000,000. Land is not depreciated. How is the 20X7 revaluation recognised?",
+      options: [
+        "$250,000 in other comprehensive income",
+        "$150,000 in profit or loss and $100,000 in other comprehensive income",
+        "$250,000 in profit or loss",
+        "$100,000 in profit or loss and $150,000 in other comprehensive income"
+      ],
+      answer: 1,
+      wrong: { 0: "This ignores the earlier decrease charged to profit or loss, which must be reversed through profit or loss first.", 2: "Only the reversal of the earlier loss goes to profit or loss; the rise above the original cost goes to the revaluation surplus.", 3: "This reverses the split: the earlier loss was $150,000, so that is the amount credited to profit or loss." },
+      why: "Under IAS 16 a revaluation increase is credited to profit or loss to the extent it reverses a decrease previously charged there ($150,000); the rest ($100,000) goes to other comprehensive income and the revaluation surplus.",
+      rev: []
+    },
+    {
+      id: "b1d-16", o: "b1d", type: "num", marks: 2, diff: 2,
+      stem: "On 1 January 20X6 Ingham Air Co bought an aircraft for $30,000,000. Its engineers identified three significant parts: the engines, costing $8,000,000, which will need replacing after 5 years; the cabin interior, costing $4,000,000, which will be refitted after 8 years; and the airframe, the rest of the cost, with a life of 25 years. No part has a residual value. What is the total depreciation charge on the aircraft for the year ended 31 December 20X6? Give your answer in $'000 to the nearest $'000.",
+      answer: { value: 2820, dp: 0, unit: "$'000" },
+      steps: [
+        "Engines: $8,000,000 / 5 = $1,600,000.",
+        "Cabin interior: $4,000,000 / 8 = $500,000.",
+        "Airframe: ($30,000,000 - $8,000,000 - $4,000,000) / 25 = $18,000,000 / 25 = $720,000.",
+        "Total = $1,600,000 + $500,000 + $720,000 = $2,820,000, or 2,820 in $'000."
+      ],
+      why: "IAS 16 depreciates each significant part of an asset with a different useful life separately, so each component is spread over its own life.",
+      rev: []
+    },
+    {
+      id: "b1e-16", o: "b1e", type: "mc", marks: 2, diff: 3,
+      stem: "Jessop Co bought an office building on 1 January 20X1 for $2,000,000 and depreciated it over 40 years with no residual value. On 1 January 20X7 Jessop moved out and let the whole building to tenants, so it became investment property, which Jessop measures under the fair value model. The building's fair value was $2,600,000 on 1 January 20X7 and $2,750,000 on 31 December 20X7. What does Jessop recognise for the building in 20X7?",
+      options: [
+        "A gain of $1,050,000 in profit or loss",
+        "A gain of $1,050,000 in other comprehensive income",
+        "A gain of $600,000 in other comprehensive income and $150,000 in profit or loss",
+        "A gain of $900,000 in other comprehensive income and $150,000 in profit or loss"
+      ],
+      answer: 3,
+      wrong: { 0: "The rise up to the date of transfer is an IAS 16 revaluation, so it goes to other comprehensive income, not profit.", 1: "After the transfer, fair value changes of investment property go to profit or loss.", 2: "This measures the revaluation from cost, $2,000,000, instead of from the carrying amount of $1,700,000." },
+      why: "Carrying amount at 1 January 20X7 = $2,000,000 - 6 x $50,000 = $1,700,000. On transfer it is revalued under IAS 16 to $2,600,000 ($900,000 to OCI). The later rise to $2,750,000 ($150,000) is a fair value gain in profit or loss.",
+      rev: []
+    },
+    {
+      id: "b1c-17", o: "b1c", type: "match", marks: 2, diff: 2,
+      stem: "Is each statement about the revaluation model in IAS 16 true or false?",
+      rows: [
+        "A first revaluation gain on land is recognised in profit or loss",
+        "Only the assets in a class that have risen in value need be revalued",
+        "An asset is no longer depreciated once it has been revalued",
+        "The revaluation surplus is moved to retained earnings on the day of revaluation"
+      ],
+      cols: ["True", "False"],
+      answer: [1, 1, 1, 1],
+      why: "All four are false. A first gain goes to other comprehensive income; the whole class is revalued; depreciation continues on the revalued amount; the surplus is transferred to retained earnings as the asset is used or on disposal, never on revaluation.",
+      rev: []
     }
   ],
   mtq: [
@@ -1016,6 +1085,82 @@
         }
       ],
       rev: ['solve', 'fact']
+    },
+    {
+      id: "mtq-b1-02", area: "b", o: ["b1a", "b1b", "b1c", "b1d"],
+      scenario: "Hexworth Co prepares its financial statements to 31 December 20X7. It uses the revaluation model for land and buildings and transfers the excess depreciation on revalued buildings to retained earnings each year; all its other assets are held at cost less depreciation. Its head office had always been held at cost until it was revalued for the first time on 1 January 20X7, when its remaining useful life was 25 years. On 1 October 20X7 Hexworth spent $90,000 repainting the head office. On 1 January 20X7 Hexworth bought and installed a production machine; the amounts it paid are in the table. The machine has two significant parts: a control unit, $240,000 of the machine's cost, which must be replaced every 4 years, and a frame, the rest of the cost, with a life of 10 years. Neither part has a residual value. On 1 July 20X7 Hexworth sold a fleet of delivery lorries for $520,000. The lorries had cost $1,600,000 on 1 January 20X3 and were depreciated straight-line over 8 years with no residual value, month by month.",
+      table: { caption: "Hexworth Co: head office and new machine", head: ["Item", "$"], rows: [
+        ["Head office: carrying amount at 31 December 20X6 (cost model)", 3200000],
+        ["Head office: fair value at 1 January 20X7", 4500000],
+        ["Machine: purchase price after trade discount", 1080000],
+        ["Machine: delivery and installation", 120000],
+        ["Machine: training staff to use it", 30000],
+        ["Machine: share of general administration overheads", 20000]
+      ] },
+      items: [
+        {
+          id: "mtq-b1-02-1", type: "num", marks: 2, diff: 1,
+          stem: "What revaluation gain on the head office is recognised in other comprehensive income for 20X7? Give your answer to the nearest $.",
+          answer: { value: 1300000, dp: 0, unit: "$" },
+          steps: [
+            "Fair value at 1 January 20X7 = $4,500,000.",
+            "Carrying amount before revaluation = $3,200,000.",
+            "Revaluation gain = $4,500,000 - $3,200,000 = $1,300,000, to OCI and the revaluation surplus."
+          ],
+          why: "A first revaluation increase, with no earlier decrease on the asset in profit or loss, goes to other comprehensive income and builds up the revaluation surplus.",
+          rev: []
+        },
+        {
+          id: "mtq-b1-02-2", type: "mc", marks: 2, diff: 2,
+          stem: "How much excess depreciation on the head office is transferred from the revaluation surplus to retained earnings for 20X7?",
+          options: ["$52,000", "$180,000", "$128,000", "$20,000"],
+          answer: 0,
+          wrong: { 1: "This is the whole depreciation charge on the revalued amount, not the excess over the charge on the old carrying amount.", 2: "This is the depreciation the building would have had at cost, not the excess.", 3: "This compares with depreciation on the original cost of $4,000,000 instead of on the carrying amount before revaluation." },
+          why: "Depreciation on the revalued amount = $4,500,000 / 25 = $180,000; on the old carrying amount = $3,200,000 / 25 = $128,000. The excess, $52,000, is moved within equity each year.",
+          rev: []
+        },
+        {
+          id: "mtq-b1-02-3", type: "num", marks: 2, diff: 3,
+          stem: "What is the depreciation charge on the production machine for 20X7? Give your answer to the nearest $.",
+          answer: { value: 156000, dp: 0, unit: "$" },
+          steps: [
+            "Cost = $1,080,000 + $120,000 = $1,200,000; training and general overheads are expenses, not cost.",
+            "Control unit: $240,000 / 4 = $60,000.",
+            "Frame: ($1,200,000 - $240,000) / 10 = $96,000.",
+            "Total = $60,000 + $96,000 = $156,000."
+          ],
+          why: "Cost includes the purchase price after discounts and the costs of bringing the asset to working condition, not training or general overheads. Significant parts with different lives are depreciated separately.",
+          rev: []
+        },
+        {
+          id: "mtq-b1-02-4", type: "num", marks: 2, diff: 2,
+          stem: "What is the loss on disposal of the delivery lorries in 20X7? Give the loss as a positive number, to the nearest $.",
+          answer: { value: 180000, dp: 0, unit: "$" },
+          steps: [
+            "Depreciation = $1,600,000 / 8 = $200,000 a year.",
+            "From 1 January 20X3 to 1 July 20X7 is 4.5 years: accumulated depreciation $900,000.",
+            "Carrying amount = $1,600,000 - $900,000 = $700,000.",
+            "Loss = $700,000 - $520,000 = $180,000."
+          ],
+          why: "The gain or loss on disposal is the proceeds less the carrying amount at the date of disposal, after depreciation up to that date.",
+          rev: []
+        },
+        {
+          id: "mtq-b1-02-5", type: "match", marks: 2, diff: 2,
+          stem: "Is each statement about Hexworth's property, plant and equipment for 20X7 true or false?",
+          rows: [
+            "The $90,000 repainting is added to the head office's carrying amount",
+            "Hexworth's other land and buildings must also be held at revalued amounts",
+            "The cost of training staff to use the machine is an expense of 20X7",
+            "The revaluation surplus will be in Hexworth's equity at 31 December 20X7"
+          ],
+          cols: ["True", "False"],
+          answer: [1, 0, 0, 0],
+          why: "Repainting maintains the building and is an expense. IAS 16 revalues a whole class, so all land and buildings are revalued. Training is not a cost of the asset. The surplus is part of equity until it is transferred to retained earnings.",
+          rev: []
+        }
+      ],
+      rev: []
     }
   ],
   cr: []

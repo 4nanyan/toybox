@@ -1337,6 +1337,48 @@
       wrong: { 0: "Section 859A Companies Act 2006 sets 21 days beginning with the day after creation.", 1: "The company or any person interested in the charge may deliver it (s.859A).", 3: "Section 859F lets the court extend the period, for example where the omission was accidental." },
       why: "Section 859H: a charge not registered in time is void against a liquidator, an administrator and creditors of the company. It stays valid against the company itself, and the money secured becomes payable at once.",
       rev: ['solve', 'fact']
+    },
+    // added 2026-11-24 (audit against the specimen and examiner's reports)
+    {
+      id: "e2d-16", o: "e2d", type: "match", marks: 2, diff: 2,
+      stem: "Are the following statements about company charges true or false?",
+      rows: [
+        "Calling a charge fixed in the document makes it a fixed charge in law",
+        "A floating charge stops the company selling the assets it covers in the ordinary course of business",
+        "A floating charge always ranks ahead of a later fixed charge over the same asset",
+        "A floating charge can only cover assets the company owns when it is created"
+      ],
+      cols: ["True","False"],
+      answer: [1, 1, 1, 1],
+      why: "All four are false. What counts is whether the company may deal freely with the assets; until it crystallises a floating charge leaves the company free to sell them; a fixed charge ranks ahead of a floating one; and a floating charge covers future assets too.",
+      rev: []
+    },
+    {
+      id: "e2e-15", o: "e2e", type: "mc", marks: 1, diff: 2,
+      stem: "In January Ardent Ltd gave Banford Bank a floating charge over all its assets, with no negative pledge clause, registered within 21 days. In March it gave Calloway Finance a fixed charge over its factory, also registered in time. Ardent is now in liquidation. Whose charge ranks first over the factory?",
+      options: [
+        "Banford's, as its charge came first",
+        "Calloway's, as its charge is fixed",
+        "Neither: the two charges rank equally"
+      ],
+      answer: 1,
+      wrong: { 0: "Order of creation decides only between charges of the same kind.", 2: "Registered charges over the same asset do not rank equally; a fixed charge comes first." },
+      why: "Over the same asset a fixed charge ranks ahead of a floating charge, even one created earlier, unless a negative pledge clause binds a lender that knew of it.",
+      rev: []
+    },
+    {
+      id: "e2f-17", o: "e2f", type: "mr", marks: 2, diff: 2,
+      stem: "Which TWO statements about a charge that a company has failed to register within 21 days are correct?",
+      options: [
+        "It is void against the company's liquidator",
+        "It is void between the company and the lender",
+        "The money it secures becomes repayable at once",
+        "The money it secures is no longer owed by the company"
+      ],
+      answer: [0, 2],
+      wrong: { 1: "Between the company and the lender alone the charge stays valid.", 3: "The debt is still owed, but unsecured." },
+      why: "An unregistered charge is void against a liquidator, an administrator and creditors, and the money it secures becomes repayable at once. The debt itself survives as an unsecured debt.",
+      rev: []
     }
   ],
   mtq: [

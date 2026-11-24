@@ -2073,6 +2073,85 @@
       wrong: { 0: "Wrongful trading under s.214 applies once the company is in insolvent liquidation.", 1: "Section 214 applies to directors, shadow directors included.", 2: "This is the heart of the s.214 test." },
       why: "Intent to defraud belongs to fraudulent trading under s.213. Wrongful trading needs only that the director knew or ought to have concluded there was no reasonable prospect of avoiding insolvent liquidation.",
       rev: ['solve', 'fact']
+    },
+    // added 2026-11-24 (audit against the specimen and examiner's reports)
+    {
+      id: "h1a-17", o: "h1a", type: "mc", marks: 1, diff: 2,
+      stem: "Ewan's sister is a director of Fyfe plc. Over dinner she tells him that Fyfe will announce a takeover bid for Gorse plc next week, and that the news is not yet public. Ewan has no link with either company, but the next morning he buys shares in Gorse. Is Ewan an insider?",
+      options: [
+        "No: he is not a director or employee of either company",
+        "Yes: his source, his sister, is an insider",
+        "No: he dealt in Gorse's shares, not in Fyfe's"
+      ],
+      answer: 1,
+      wrong: { 0: "A person who knowingly gets inside information from an inside source is an insider too.", 2: "Inside information about a bid affects the target's shares, so dealing in Gorse's shares is covered." },
+      why: "A person has information as an insider if they know it is inside information and got it, directly or indirectly, from an inside source such as a director. Dealing in price-affected shares on it is insider dealing.",
+      rev: []
+    },
+    {
+      id: "h1c-18", o: "h1c", type: "mc", marks: 2, diff: 1,
+      stem: "Hallam runs a car wash. He mixes cash from drug sales with the day's takings and pays it into the business account. He then moves the money through accounts held by companies in three countries, and finally uses it to buy a hotel, which he runs as an ordinary business. Which stage of money laundering is the purchase of the hotel?",
+      options: ["Placement", "Layering", "Integration", "Tipping off"],
+      answer: 2,
+      wrong: { 0: "Placement is putting the cash into the financial system: mixing it with the takings.", 1: "Layering is moving the funds about to hide their source: the transfers between countries.", 3: "Tipping off is the offence of alerting a suspect to a report or investigation, not a stage of laundering." },
+      why: "Integration is the last stage: the funds return to the legitimate economy looking clean, for example as the purchase of property or a business.",
+      rev: []
+    },
+    {
+      id: "h1e-17", o: "h1e", type: "match", marks: 2, diff: 2,
+      stem: "Are the following statements about customer due diligence under the Money Laundering Regulations 2017 true or false?",
+      rows: [
+        "Customer due diligence is needed only for customers who pay in cash",
+        "A firm that relies on another regulated firm's checks passes its legal responsibility to that firm",
+        "Records of customer due diligence may be destroyed as soon as the business relationship ends",
+        "Enhanced due diligence is not needed for a politically exposed person"
+      ],
+      cols: ["True","False"],
+      answer: [1, 1, 1, 1],
+      why: "All four are false. Due diligence applies however a customer pays; a firm that relies on another stays responsible; records are kept for five years after the relationship ends; and politically exposed persons need enhanced checks.",
+      rev: []
+    },
+    {
+      id: "h1f-20", o: "h1f", type: "mr", marks: 2, diff: 2,
+      stem: "Which TWO statements about the offence of failing to prevent bribery under s.7 of the Bribery Act 2010 are correct?",
+      options: [
+        "It can be committed by a commercial organisation",
+        "It can be committed by an individual employee",
+        "Having adequate procedures to prevent bribery is a defence",
+        "It is committed only if the directors knew of the bribe"
+      ],
+      answer: [0, 2],
+      wrong: { 1: "An employee who pays a bribe commits the s.1 offence; s.7 is the organisation's offence.", 3: "The organisation is liable without any director knowing; its defence is adequate procedures." },
+      why: "Section 7 makes a commercial organisation liable when a person associated with it bribes to win or keep business for it, unless it had adequate procedures to prevent bribery.",
+      rev: []
+    },
+    {
+      id: "h1g-19", o: "h1g", type: "mc", marks: 2, diff: 3,
+      stem: "Jowett, a sales manager at Ingleby Group plc, which has 4,000 employees and a turnover of £600 million, knowingly misstates how well a product performs in order to win a contract for Ingleby. No director knew. Under the Economic Crime and Corporate Transparency Act 2023, which statement about Ingleby is correct?",
+      options: [
+        "Ingleby may be guilty only if a senior manager knew of the fraud",
+        "Ingleby may be guilty unless it had adequate procedures to prevent bribery",
+        "Ingleby cannot be guilty, as the fraud was Jowett's alone",
+        "Ingleby may be guilty unless it had reasonable procedures to prevent fraud"
+      ],
+      answer: 3,
+      wrong: { 0: "The body need not have known of the fraud to be liable.", 1: "Adequate procedures to prevent bribery is the Bribery Act defence; this offence needs reasonable procedures to prevent fraud.", 2: "The offence makes a large body liable for fraud by an associated person intended to benefit it." },
+      why: "A large organisation commits the failure-to-prevent-fraud offence when an associated person, such as an employee, commits fraud intending to benefit it, unless it had reasonable prevention procedures.",
+      rev: []
+    },
+    {
+      id: "h1h-20", o: "h1h", type: "match", marks: 2, diff: 2,
+      stem: "A liquidator is reviewing how the directors ran a failed company. Is each statement on fraudulent and wrongful trading true or false?",
+      rows: [
+        "Fraudulent trading can be a crime as well as a ground for an order to contribute",
+        "Wrongful trading needs no intent to defraud",
+        "Anyone knowingly a party to fraudulent trading, not only a director, can be liable",
+        "A director may be disqualified after being found liable for wrongful trading"
+      ],
+      cols: ["True","False"],
+      answer: [0, 0, 0, 0],
+      why: "All four are true: fraudulent trading is also a crime (Companies Act 2006 s.993); wrongful trading is judged without dishonesty; any knowing party may be liable for fraudulent trading; and either may lead to disqualification.",
+      rev: []
     }
   ],
   mtq: [

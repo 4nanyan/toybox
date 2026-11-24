@@ -482,6 +482,20 @@
       wrong: { 0: "The Framework sits behind the standards; it does not replace them.", 2: "Auditing has its own standards; the Framework is about reporting concepts.", 3: "Tax is set by tax law, not by the Framework." },
       why: "The Framework sets out the concepts behind financial reporting so the IASB can develop consistent standards; it also helps preparers develop policies where no standard applies.",
       rev: ["solve", "fact"]
+    },
+    {
+      id: "a4a-16", o: "a4a", type: "match", marks: 2, diff: 2,
+      stem: "Are these statements about the bodies that set IFRS Accounting Standards true or false?",
+      rows: [
+        "The IASB develops and issues IFRS Accounting Standards",
+        "The IFRS Foundation oversees the work of the IASB",
+        "The IFRS Interpretations Committee answers questions on applying the standards",
+        "The IFRS Advisory Council advises the IASB and the Trustees"
+      ],
+      cols: ["True","False"],
+      answer: [0,0,0,0],
+      why: "All four are true. The Foundation's Trustees oversee and fund the IASB, which issues the standards; the Interpretations Committee deals with questions of application; the Advisory Council gives advice from a wide range of interested parties.",
+      rev: []
     }
   ],
   mtq: []

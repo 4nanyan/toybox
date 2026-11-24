@@ -1436,6 +1436,80 @@
       wrong: { 0: "The fall reflects conditions after the year end, so the year-end value stands.", 1: "A fall in an asset's value is not an obligation.", 3: "IAS 10 covers every event in the period, including changes in investment values." },
       why: "A fall in market value after the year end usually reflects circumstances that arose later: a non-adjusting event, disclosed if material.",
       rev: ["solve", "fact"]
+    },
+    // Added 2026-11-24: a published returns policy and a probable insurance claim (examiner's report, Mar/Jun 2026),
+    // calculation cases, and a grid whose rows share one answer
+    {
+      id: "b7a-16", o: "b7a", type: "mc", marks: 2, diff: 2,
+      stem: "Wendover Co, a homeware retailer, states on its website and on a sign at every till that it will refund any item returned within 30 days, for any reason. The law of its country requires refunds only for faulty goods. Customers regularly use the policy, and Wendover has always honoured it. How should Wendover treat expected refunds on goods sold before its year end?",
+      options: [
+        "As a legal obligation, because every sale is a contract",
+        "As a contingent liability, because it is not known which customers will return goods",
+        "As no obligation, because the law does not require refunds on goods that are not faulty",
+        "As a constructive obligation, with a provision for the refunds expected"
+      ],
+      answer: 3,
+      wrong: { 0: "The sale contract and the law cover faulty goods only; the wider refunds come from Wendover's own published policy.", 1: "Uncertainty over which customers return goods affects the amount, not whether there is an obligation; across many sales the outflow is probable.", 2: "An obligation need not come from law: Wendover's published policy and practice create a valid expectation in customers." },
+      why: "A published policy that Wendover has always honoured creates a valid expectation in customers: a constructive obligation from the past event of the sale. An outflow is probable and can be estimated, so IAS 37 requires a provision.",
+      rev: []
+    },
+    {
+      id: "b7b-16", o: "b7b", type: "mc", marks: 2, diff: 2,
+      stem: "On 31 December 20X5 a court ordered Abbotsford Co to pay a former supplier $1,210,000 on 31 December 20X7. Abbotsford recognised a provision at the present value of the payment, using a pre-tax discount rate of 10% a year, which reflects the time value of money and the risks of the liability. Nothing else has changed. What is the provision in Abbotsford's statement of financial position at 31 December 20X6?",
+      options: ["$1,000,000", "$1,210,000", "$1,100,000", "$900,000"],
+      answer: 2,
+      wrong: { 0: "This is the provision at 31 December 20X5; a year's discount has since unwound.", 1: "This is the undiscounted payment, due only in a year's time.", 3: "This deducts the unwinding instead of adding it." },
+      why: "Initial provision = $1,210,000 / 1.10 / 1.10 = $1,000,000. In 20X6 the discount unwinds by 10%, a finance cost of $100,000, so the provision is $1,100,000.",
+      rev: []
+    },
+    {
+      id: "b7c-16", o: "b7c", type: "mc", marks: 2, diff: 2,
+      stem: "In November 20X6 water escaping from Yarrow Co's factory damaged a neighbour's warehouse. Before Yarrow's year end, 31 December 20X6, a court found Yarrow liable, and the damages are expected to be $350,000. Yarrow has claimed on its insurance, but the insurer has not yet accepted the claim; Yarrow's lawyers say it is probable, though not virtually certain, that $300,000 will be recovered. What should Yarrow recognise at 31 December 20X6?",
+      options: [
+        "A provision of $350,000, with the insurance claim disclosed as a contingent asset",
+        "A provision of $50,000, the expected cost net of the insurance",
+        "A provision of $350,000 and an asset of $300,000 for the insurance claim",
+        "No provision, with the claim disclosed as a contingent liability"
+      ],
+      answer: 0,
+      wrong: { 1: "A reimbursement is never netted against the provision; it is a separate asset, and only when virtually certain.", 2: "A reimbursement is recognised as an asset only when virtually certain; a probable one is a contingent asset.", 3: "The court has found Yarrow liable, so there is a present obligation with a probable outflow: a provision, not a contingent liability." },
+      why: "The court ruling gives a present obligation, so a provision of $350,000 is made. The insurance recovery is probable but not virtually certain, so it is a contingent asset, disclosed but not recognised.",
+      rev: []
+    },
+    {
+      id: "b7d-16", o: "b7d", type: "num", marks: 2, diff: 2,
+      stem: "In the year ended 30 June 20X7 Sedbergh Co sold 8,000 kettles with a one-year warranty. From past experience, 85% of kettles will need no work under the warranty, 10% will need a minor repair costing $20 each, and 5% will have to be replaced at a cost of $60 each. No claims have yet been made on these sales, and discounting is not material. What warranty provision should Sedbergh recognise at 30 June 20X7? Give your answer to the nearest $.",
+      answer: { value: 40000, dp: 0, unit: "$" },
+      steps: [
+        "Expected cost per kettle = 85% x $0 + 10% x $20 + 5% x $60 = $0 + $2 + $3 = $5.",
+        "Provision = 8,000 x $5 = $40,000.",
+        "Check by group: 800 repairs x $20 = $16,000 and 400 replacements x $60 = $24,000, total $40,000."
+      ],
+      why: "For a large population of items IAS 37 measures the provision at the expected value: each possible outcome weighted by its probability.",
+      rev: []
+    },
+    {
+      id: "b7e-16", o: "b7e", type: "mc", marks: 2, diff: 3,
+      stem: "On 1 January 20X6 Thirsk Co brought into use an offshore platform costing $20,000,000. Its licence requires it to remove the platform at the end of its 10-year life, at an expected cost of $8,000,000. The pre-tax discount rate is 8%, and the 10-year discount factor at 8% is 0.463. The platform is depreciated straight-line. What is the total charged to profit or loss for the platform in the year ended 31 December 20X6?",
+      options: ["$2,666,720", "$2,370,400", "$2,296,320", "$2,800,000"],
+      answer: 0,
+      wrong: { 1: "This is the depreciation alone and leaves out the unwinding of the discount.", 2: "This depreciates only the $20,000,000 cost, leaving the removal cost out of the asset.", 3: "This adds the undiscounted removal cost to the asset and ignores discounting." },
+      why: "Provision = $8,000,000 x 0.463 = $3,704,000, added to the asset's cost. Depreciation = $23,704,000 / 10 = $2,370,400; unwinding = $3,704,000 x 8% = $296,320; total $2,666,720.",
+      rev: []
+    },
+    {
+      id: "b7f-16", o: "b7f", type: "match", marks: 2, diff: 2,
+      stem: "Kenmore Co's year ended on 31 December 20X6 and its statements will be authorised in March 20X7. Is each event in January or February 20X7 an adjusting event?",
+      rows: [
+        "A customer that owed $90,000 at the year end goes into liquidation and will pay nothing",
+        "Inventory held at the year end is sold for less than its cost",
+        "A court settles a case, confirming that Kenmore had an obligation at the year end",
+        "A fraud is found that shows the year's revenue was overstated"
+      ],
+      cols: ["Yes", "No"],
+      answer: [0, 0, 0, 0],
+      why: "Each gives evidence of conditions at the reporting date: the debt was already bad, the inventory's NRV was already below cost, the obligation existed, and the statements were already wrong. All four are adjusting events.",
+      rev: []
     }
   ],
   mtq: [
@@ -1567,6 +1641,80 @@
         }
       ],
       rev: ['solve', 'fact']
+    },
+    {
+      id: "mtq-b7-03", area: "b", o: ["b7a", "b7b", "b7c", "b7e", "b7f"],
+      scenario: "Owen Pryce is finalising the statements of Kirkham Co, a homeware retailer, for the year ended 31 March 20X8. They will be authorised on 20 June 20X8. (1) Kirkham's website and till receipts promise a full refund on any item returned within 60 days, for any reason; the law requires refunds only for faulty goods. Sales in the 60 days to 31 March 20X8 were $3,000,000, and experience shows that 4% of sales are returned for a refund. Returned goods cannot be resold and are scrapped. (2) In January 20X8 a customer was injured in a Kirkham store and has sued for $500,000. The lawyers think it 75% likely that Kirkham will lose and pay the full amount, and otherwise it will pay nothing. Kirkham's insurer will probably, though not virtually certainly, pay $400,000 towards any damages. (3) On 15 March 20X8 the board decided to close a warehouse; the plan was first announced to staff and suppliers on 10 April 20X8. (4) The law requires a safety inspection of every store every three years; the next, due in June 20X9, will cost $120,000. (5) On 5 May 20X8 a fire destroyed uninsured inventory costing $250,000. (6) On 31 March 20X8 a court ordered Kirkham to pay a former supplier $800,000 on 31 March 20Y0. The pre-tax discount rate is 5% and the 2-year discount factor is 0.907.",
+      items: [
+        {
+          id: "mtq-b7-03-1", type: "mc", marks: 2, diff: 2,
+          stem: "How should Kirkham account for the refunds on goods sold before 31 March 20X8 (1)?",
+          options: [
+            "As a legal obligation, with a provision of $120,000",
+            "As a constructive obligation, with a provision of $120,000",
+            "As a constructive obligation, with nothing recognised until goods are returned",
+            "As no obligation, so the policy is disclosed only"
+          ],
+          answer: 1,
+          wrong: { 0: "The law covers only faulty goods; the wider promise comes from Kirkham's published policy, a constructive obligation.", 2: "The obligating event is the sale, which has happened, so the expected refunds are provided for now.", 3: "A published policy that customers rely on creates an obligation even though no law requires it." },
+          why: "The published refund policy creates a valid expectation in customers, a constructive obligation from past sales. Expected refunds = 4% x $3,000,000 = $120,000.",
+          rev: []
+        },
+        {
+          id: "mtq-b7-03-2", type: "mc", marks: 2, diff: 2,
+          stem: "How should Kirkham account for the customer's injury claim and the insurance (2) at 31 March 20X8?",
+          options: [
+            "A provision of $375,000, the expected value of the claim",
+            "A provision of $100,000, the claim net of the insurance",
+            "A provision of $500,000 and an asset of $400,000",
+            "A provision of $500,000, with the insurance shown as a contingent asset"
+          ],
+          answer: 3,
+          wrong: { 0: "For a single obligation the most likely outcome, paying $500,000, is the best estimate, not an expected value.", 1: "An expected reimbursement is never deducted from the provision.", 2: "A reimbursement is recognised as an asset only when it is virtually certain." },
+          why: "A loss is probable (75%), so a provision is made at the most likely outcome, $500,000. The insurance recovery is probable but not virtually certain: a contingent asset, disclosed but not recognised.",
+          rev: []
+        },
+        {
+          id: "mtq-b7-03-3", type: "mc", marks: 2, diff: 2,
+          stem: "How should Kirkham treat the warehouse closure (3) in its statements for the year ended 31 March 20X8?",
+          options: [
+            "A provision, because the board decided on the closure before the year end",
+            "No provision; the April announcement may be disclosed as a non-adjusting event",
+            "A provision, because the plan was announced before the statements were authorised",
+            "A contingent liability disclosed at 31 March 20X8"
+          ],
+          answer: 1,
+          wrong: { 0: "A board decision alone creates no obligation: nobody outside the board could rely on it at the year end.", 2: "An announcement after the year end is a non-adjusting event; it does not create an obligation at the reporting date.", 3: "There was no obligation, possible or present, at the year end, as Kirkham could still change its mind." },
+          why: "A restructuring provision needs a detailed plan and a valid expectation in those affected, raised before the reporting date. The plan was announced only in April, so there is no provision; the closure is disclosed if material.",
+          rev: []
+        },
+        {
+          id: "mtq-b7-03-4", type: "match", marks: 2, diff: 2,
+          stem: "Is each statement about items (4) and (5) true or false?",
+          rows: [
+            "No provision is made at 31 March 20X8 for the safety inspection (4)",
+            "The fire (5) is an adjusting event",
+            "The loss from the fire (5) is disclosed in a note if it is material",
+            "The inspection (4) is provided for over the three years before it is due"
+          ],
+          cols: ["True", "False"],
+          answer: [0, 1, 0, 1],
+          why: "Kirkham could avoid the inspection by its own future actions (closing the stores), so there is no present obligation and no provision, now or built up over time. The fire happened after the year end: a non-adjusting event, disclosed if material.",
+          rev: []
+        },
+        {
+          id: "mtq-b7-03-5", type: "num", marks: 2, diff: 2,
+          stem: "What provision is recognised for the court order (6) at 31 March 20X8? Give your answer to the nearest $.",
+          answer: { value: 725600, dp: 0, unit: "$" },
+          steps: [
+            "The payment of $800,000 is due in two years and the time value of money is material.",
+            "Present value = $800,000 x 0.907 = $725,600."
+          ],
+          why: "When the effect of the time value of money is material, IAS 37 measures a provision at the present value of the expected payment, using a pre-tax rate. The discount then unwinds as a finance cost.",
+          rev: []
+        }
+      ],
+      rev: []
     }
   ],
   cr: []

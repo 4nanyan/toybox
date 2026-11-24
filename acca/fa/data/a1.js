@@ -579,6 +579,48 @@
       wrong: { 0: "Limited liability is not available to a sole trader.", 1: "Perpetual succession belongs to companies; a sole trader's business ends with the owner.", 2: "Public disclosure is a feature of companies, not sole traders." },
       why: "The price of a sole trader's simplicity, control and privacy is unlimited liability for the business's debts.",
       rev: ["solve", "fact"]
+    },
+    {
+      id: "a1b-16", o: "a1b", type: "mc", marks: 2, diff: 2,
+      stem: "Ruth Penry and Osian Lloyd run a catering business together and share its profits equally. They have never formed a company. The business now owes a food supplier $40,000, which it cannot pay out of its own assets. The supplier's solicitor writes to both of them. Which statement about the debt is correct?",
+      options: [
+        "The supplier can claim only the business's assets",
+        "Each partner is liable for only $20,000 of the debt",
+        "Either partner can be made to pay the whole debt",
+        "The supplier must claim from the business's shareholders"
+      ],
+      answer: 2,
+      wrong: { 0: "That is limited liability, which a partnership does not have: the partners' own assets can be claimed.", 1: "Sharing profits equally does not cap each partner's liability for the firm's debts at half.", 3: "A partnership has partners, not shareholders; only a company issues shares." },
+      why: "An ordinary partnership is not a separate legal person and its partners have unlimited liability. They are jointly and severally liable, so the supplier can pursue either partner for the whole $40,000.",
+      rev: []
+    },
+    {
+      id: "a1a-16", o: "a1a", type: "match", marks: 2, diff: 1,
+      stem: "Are these statements about financial reporting true or false?",
+      rows: [
+        "It records the transactions of a business",
+        "It summarises financial data into statements",
+        "It gives information to users outside the business",
+        "It is used by sole traders as well as companies"
+      ],
+      cols: ["True","False"],
+      answer: [0,0,0,0],
+      why: "All four are true. Financial reporting records, analyses and summarises transactions into statements that give owners, lenders and others information, whatever the type of business.",
+      rev: []
+    },
+    {
+      id: "a1b-17", o: "a1b", type: "match", marks: 2, diff: 1,
+      stem: "Are these statements about a business run by a sole trader true or false?",
+      rows: [
+        "The business is a separate legal person from its owner",
+        "The owner's liability is limited to the capital put in",
+        "The owner must publish the business's financial statements",
+        "The business can raise finance by issuing shares"
+      ],
+      cols: ["True","False"],
+      answer: [1,1,1,1],
+      why: "All four are false. In law a sole trader and the business are one person, with unlimited liability; there is no duty to publish accounts, and only a company can issue shares.",
+      rev: []
     }
   ],
   mtq: []

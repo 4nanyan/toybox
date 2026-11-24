@@ -494,6 +494,61 @@
       wrong: { 0: "Cost is the starting point of the investment.", 1: "The share of post-acquisition retained earnings is added to cost.", 2: "Impairment to date is deducted." },
       why: "Investment in associate = cost + share of post-acquisition retained earnings - impairment to date. Revenue is not used: only the profit that remains after all costs and tax adds to net assets.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "h2b-17", o: "h2b", type: "match", marks: 2, diff: 2,
+      stem: "Ferndale Co holds 30% of Gwent Co, an associate, and accounts for it by the equity method. Are these statements about Ferndale's consolidated financial statements true or false?",
+      rows: [
+        "The goodwill in the purchase price is included within the investment in associate",
+        "Only Ferndale's share of Gwent's profit after tax appears in profit or loss",
+        "Gwent's revenue is left out of the group's revenue",
+        "Dividends received from Gwent reduce the investment in associate"
+      ],
+      cols: ["True","False"],
+      answer: [0,0,0,0],
+      why: "All four are true. Under the equity method the associate is one line in each statement: the investment, which includes any goodwill, and the share of profit after tax. Dividends received are a return of part of that share.",
+      rev: []
+    },
+    {
+      id: "h2b-18", o: "h2b", type: "mc", marks: 2, diff: 2,
+      stem: "Penarth Co bought 30% of Quay Co several years ago for $180,000, paying more than its share of Quay's net assets, so the price included goodwill. Quay is an associate. Since then Quay's retained earnings have risen by $100,000, and there has been no impairment. How do the investment and its goodwill appear in Penarth's consolidated statement of financial position?",
+      options: [
+        "Within an investment in associate of $210,000; no separate goodwill",
+        "Within an investment in associate of $280,000; no separate goodwill",
+        "As a separate goodwill line, with the investment at $210,000",
+        "Within intangible assets, beside an investment of $180,000"
+      ],
+      answer: 0,
+      wrong: { 1: "This adds all of Quay's post-acquisition profit; only Penarth's 30% share is added.", 2: "Goodwill on an associate is not shown on its own: it stays inside the single investment figure.", 3: "Goodwill on an associate is not added to intangible assets, and the investment must include the share of post-acquisition profits." },
+      why: "The investment is cost plus the share of post-acquisition retained earnings: $180,000 + 30% x $100,000 = $210,000. Goodwill on an associate is part of this one figure, not a separate asset.",
+      rev: []
+    },
+    {
+      id: "h2b-19", o: "h2b", type: "num", marks: 2, diff: 2,
+      stem: "Ruthin Co has held 25% of Seren Co, an associate, for several years. For the year to 31 December 20X8 Seren made revenue of $640,000 and a profit after tax of $96,000, and paid a dividend of $40,000. There is no impairment. What is the share of profit of associate in Ruthin's consolidated statement of profit or loss? Give your answer to the nearest $.",
+      answer: { value: 24000, dp: 0, unit: "$" },
+      steps: [
+        "Share of profit of associate = group % x associate's profit after tax.",
+        "25% x $96,000 = $24,000.",
+        "The dividend does not change the share of profit; it reduces the investment.",
+        "Neither Seren's revenue nor its whole profit is added to the group's figures."
+      ],
+      why: "Under the equity method the consolidated statement of profit or loss shows one line: the investor's share of the associate's profit after tax, not the associate's total profit or the dividends received.",
+      rev: []
+    },
+    {
+      id: "h2a-16", o: "h2a", type: "match", marks: 2, diff: 2,
+      stem: "Are these statements about associates true or false?",
+      rows: [
+        "An associate is a subsidiary in which 20% to 50% is held",
+        "Significant influence means the investor controls the entity",
+        "An associate's assets are added line by line in the group's statements",
+        "A holding of 20% or more always gives significant influence"
+      ],
+      cols: ["True","False"],
+      answer: [1,1,1,1],
+      why: "All four are false. An associate is not a subsidiary; significant influence is the power to take part in policy decisions, not control; associates are equity accounted; and 20% only raises a presumption, which can be rebutted.",
+      rev: []
     }
   ],
   mtq: [

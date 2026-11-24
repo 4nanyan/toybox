@@ -1400,6 +1400,41 @@
       wrong: { 0: "Revenue follows progress, not invoicing.", 3: "A liability is never shown in assets.", 4: "Amounts billed are deducted in the contract asset; cash received reduces receivables." },
       why: "Revenue is cumulative and follows progress, and a foreseen loss is recognised in full at once. Billings, not cash, are deducted to find the contract asset.",
       rev: ["solve", "fact"]
+    },
+    // Added 2026-11-24: calculation cases in the specimen's style
+    {
+      id: "b10a-16", o: "b10a", type: "mc", marks: 2, diff: 2,
+      stem: "On 1 July 20X6 Medway Co sold a packaging machine to a customer together with two years of servicing, for a single price of $50,000. The machine was delivered and accepted that day; the servicing is given evenly over the two years from 1 July 20X6. Medway sells the machine alone for $45,000 and the two-year service alone for $15,000. What revenue does Medway recognise from the contract for the year ended 31 December 20X6?",
+      options: ["$37,500", "$40,625", "$50,000", "$48,750"],
+      answer: 1,
+      wrong: { 0: "This recognises the machine's share but none of the servicing done in the six months.", 2: "This recognises the whole price on delivery, though the servicing is still to be given.", 3: "This uses the stand-alone prices instead of sharing the $50,000 price between the two obligations." },
+      why: "The price is allocated by stand-alone selling prices: machine $50,000 x 45/60 = $37,500 on delivery; servicing $12,500 over 24 months, of which 6 months = $3,125. Total $40,625.",
+      rev: []
+    },
+    {
+      id: "b10d-15", o: "b10d", type: "num", marks: 2, diff: 2,
+      stem: "Newburn Co runs a travel website. Customers pay Newburn $200 for a night in a partner hotel; Newburn keeps $30 and passes $170 to the hotel. The hotel sets its own room prices, is responsible for the stay and bears the risk of empty rooms; Newburn never controls the rooms. In the year ended 31 March 20X7 Newburn took 10,000 bookings, and every stay was completed in the year. What revenue does Newburn recognise for the year? Give your answer to the nearest $.",
+      answer: { value: 300000, dp: 0, unit: "$" },
+      steps: [
+        "Newburn does not control the rooms before they pass to the customer, so it is an agent.",
+        "An agent's revenue is its fee or commission: $200 - $170 = $30 a booking.",
+        "Revenue = 10,000 x $30 = $300,000."
+      ],
+      why: "Under IFRS 15 an agent arranges for another party to provide the goods or services and recognises only the net amount it keeps, not the gross amount the customer pays.",
+      rev: []
+    },
+    {
+      id: "b10f-16", o: "b10f", type: "num", marks: 2, diff: 3,
+      stem: "Larkhill Co is building a bridge under a contract priced at $10,000,000, a performance obligation satisfied over time. Progress is measured by the costs incurred to date as a proportion of total expected costs. At 31 December 20X6, the end of the first year, costs incurred were $3,000,000 and further costs to complete were expected to be $4,500,000. Larkhill had invoiced the customer $3,500,000, of which $3,000,000 had been paid. What contract asset does Larkhill show at 31 December 20X6? Give your answer to the nearest $.",
+      answer: { value: 500000, dp: 0, unit: "$" },
+      steps: [
+        "Total expected costs = $3,000,000 + $4,500,000 = $7,500,000; progress = 3,000 / 7,500 = 40%.",
+        "Revenue to date = 40% x $10,000,000 = $4,000,000.",
+        "Contract asset = revenue recognised $4,000,000 - amounts invoiced $3,500,000 = $500,000.",
+        "(The $500,000 invoiced but unpaid is a trade receivable, shown separately.)"
+      ],
+      why: "A contract asset is the right to payment for work done that has not yet been invoiced: revenue recognised to date less amounts billed. Billed but unpaid amounts are receivables.",
+      rev: []
     }
   ],
   mtq: [
@@ -1546,6 +1581,82 @@
         }
       ],
       rev: ["solve", "fact"]
+    },
+    {
+      id: "mtq-b10-03", area: "b", o: ["b10a", "b10b", "b10f"],
+      scenario: "Marrick Co, a building contractor, prepares its financial statements to 31 December 20X7. It has two contracts with customers in progress, and each is a single performance obligation satisfied over time, because the customer controls the building as it is put up on the customer's own land. Marrick measures progress by the costs incurred to date as a proportion of the total expected costs, and it recognises an expected loss on a contract in full as soon as the loss is foreseen. Contract A, an office block, began on 1 April 20X7; Contract B, a school extension, began on 1 June 20X7. The figures at 31 December 20X7 are in the table. All the costs incurred reflect work done to date, and neither contract has any variations, claims or penalties. Marrick's finance director, Isla Brannigan, is reviewing the draft statements. She wants to know how each contract affects them, and how Contract A would have been treated if Marrick had been unable to measure its progress reliably.",
+      table: { caption: "Marrick Co: contracts at 31 December 20X7", head: ["", "Contract A ($)", "Contract B ($)"], rows: [
+        ["Contract price", 12000000, 5000000],
+        ["Costs incurred to date", 4000000, 2200000],
+        ["Further costs expected to complete", 6000000, 3300000],
+        ["Amounts invoiced to date", 5200000, 1800000],
+        ["Cash received from the customer", 4500000, 1800000]
+      ] },
+      items: [
+        {
+          id: "mtq-b10-03-1", type: "num", marks: 2, diff: 1,
+          stem: "What revenue does Marrick recognise for Contract A in 20X7? Give your answer in $'000.",
+          answer: { value: 4800, dp: 0, unit: "$'000" },
+          steps: [
+            "Total expected costs = $4,000,000 + $6,000,000 = $10,000,000.",
+            "Progress = $4,000,000 / $10,000,000 = 40%.",
+            "Revenue = 40% x $12,000,000 = $4,800,000, or 4,800 in $'000."
+          ],
+          why: "For an obligation satisfied over time, revenue is the contract price times the progress to date, here measured by an input method (costs incurred over total costs).",
+          rev: []
+        },
+        {
+          id: "mtq-b10-03-2", type: "mc", marks: 2, diff: 2,
+          stem: "Apart from the trade receivable, what balance for Contract A appears in Marrick's statement of financial position at 31 December 20X7?",
+          options: ["A contract asset of $400,000", "A contract liability of $700,000", "A contract asset of $300,000", "A contract liability of $400,000"],
+          answer: 3,
+          wrong: { 0: "Marrick has invoiced more than the revenue it has earned, so it owes the customer work: a liability, not an asset.", 2: "This compares revenue with cash received; the contract balance compares revenue with amounts invoiced.", 1: "$700,000 is the invoiced amount not yet paid, which is the trade receivable." },
+          why: "Revenue recognised $4,800,000 less amounts invoiced $5,200,000 = $400,000 billed ahead of the work: a contract liability. The $700,000 invoiced but unpaid is a trade receivable.",
+          rev: []
+        },
+        {
+          id: "mtq-b10-03-3", type: "num", marks: 2, diff: 3,
+          stem: "What cost of sales does Marrick recognise for Contract B in 20X7? Give your answer in $'000.",
+          answer: { value: 2500, dp: 0, unit: "$'000" },
+          steps: [
+            "Total expected costs = $2,200,000 + $3,300,000 = $5,500,000, above the price of $5,000,000: an expected loss of $500,000.",
+            "Progress = $2,200,000 / $5,500,000 = 40%; revenue = 40% x $5,000,000 = $2,000,000.",
+            "The whole loss is recognised now, so profit or loss shows a loss of $500,000.",
+            "Cost of sales = revenue $2,000,000 + loss $500,000 = $2,500,000 (costs incurred $2,200,000 plus $300,000 for the future loss), or 2,500 in $'000."
+          ],
+          why: "When a contract is expected to make a loss, the whole loss is recognised as soon as it is foreseen, not only the part matching progress to date.",
+          rev: []
+        },
+        {
+          id: "mtq-b10-03-4", type: "mr", marks: 2, diff: 2,
+          stem: "Which TWO of the following would each, on its own, make a performance obligation such as Marrick's satisfied over time under IFRS 15?",
+          options: [
+            "The contract lasts more than 12 months",
+            "The customer controls the asset as it is created or enhanced",
+            "The customer pays in instalments as the work proceeds",
+            "The asset has no alternative use to the seller, which has an enforceable right to payment for work done to date"
+          ],
+          answer: [1, 3],
+          wrong: { 0: "The length of a contract does not decide whether control passes over time.", 2: "How the customer pays does not decide when control passes." },
+          why: "IFRS 15 treats an obligation as satisfied over time if the customer receives the benefits as the work is done, controls the asset as it is created or enhanced, or the asset has no alternative use and there is an enforceable right to payment to date.",
+          rev: []
+        },
+        {
+          id: "mtq-b10-03-5", type: "mc", marks: 2, diff: 3,
+          stem: "If Marrick could not reasonably measure its progress on Contract A, but expected to recover the costs it had incurred, what would it recognise for Contract A in 20X7?",
+          options: [
+            "No revenue until the office block is complete",
+            "Revenue of $4,800,000 and a profit of $800,000",
+            "Revenue of $4,000,000 and no profit",
+            "Revenue of $5,200,000, the amount invoiced"
+          ],
+          answer: 2,
+          wrong: { 0: "The obligation is still satisfied over time; revenue is recognised as far as costs are expected to be recovered.", 1: "This needs a reasonable measure of progress, which by assumption Marrick does not have.", 3: "Invoicing does not measure what has been earned." },
+          why: "IFRS 15: when progress cannot be reasonably measured but the costs incurred are expected to be recovered, revenue is recognised only to the extent of those costs, so no profit is shown until progress can be measured.",
+          rev: []
+        }
+      ],
+      rev: []
     }
   ]
 };

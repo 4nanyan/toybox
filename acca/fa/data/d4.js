@@ -1520,6 +1520,47 @@
       wrong: { 1: "The charge for the year appears in the accumulated depreciation section.", 3: "Proceeds go to the disposal account; the note shows the cost removed, not the money received." },
       why: "The cost or valuation section moves from opening to closing balance through additions, revaluations and disposals at cost.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "d4b-15", o: "d4b", type: "match", marks: 2, diff: 2,
+      stem: "Kerrow Ltd, which is registered for sales tax, buys a new packing machine. Is each of these costs included in the amount capitalised?",
+      rows: [
+        "Sales tax on the supplier's invoice",
+        "The first year's maintenance contract",
+        "Training staff to use the machine",
+        "Repairs after a breakdown in the third month"
+      ],
+      cols: ["Yes","No"],
+      answer: [1,1,1,1],
+      why: "None is capitalised. Recoverable sales tax is reclaimed, not a cost; maintenance, training and repairs are running costs charged to profit or loss. Cost includes only what brings the asset to working condition for its use.",
+      rev: []
+    },
+    {
+      id: "d4b-16", o: "d4b", type: "num", marks: 2, diff: 2,
+      stem: "Pentland Bakeries Ltd, registered for sales tax, buys an oven with a list price of $40,000. The supplier gives a 5% trade discount and charges sales tax at 20% on the discounted price. Pentland also pays $600 for delivery, $1,400 for installation and $2,000 for a two-year maintenance contract. At what amount should the oven be capitalised? Give your answer to the nearest $.",
+      answer: { value: 40000, dp: 0, unit: "$" },
+      steps: [
+        "Price after trade discount = $40,000 x 95% = $38,000.",
+        "Sales tax of $38,000 x 20% = $7,600 is recoverable, so it is left out.",
+        "Add delivery $600 and installation $1,400: $38,000 + $600 + $1,400 = $40,000.",
+        "The maintenance contract of $2,000 is a running cost, charged to profit or loss over the two years."
+      ],
+      why: "Cost is the purchase price after trade discounts plus costs to bring the asset to working condition, such as delivery and installation. Recoverable sales tax and maintenance are excluded.",
+      rev: []
+    },
+    {
+      id: "d4b-17", o: "d4b", type: "mc", marks: 2, diff: 2,
+      stem: "Garnock Ltd, registered for sales tax, buys a delivery van for $25,000 plus sales tax of $5,000. It also pays $450 to have the van delivered to its depot, $600 for the first year's road tax and $1,200 for a three-year service plan. At what amount is the van capitalised?",
+      options: [
+        "$25,450",
+        "$30,450",
+        "$26,650",
+        "$26,050"
+      ],
+      answer: 0,
+      wrong: { 1: "This includes the sales tax, which Garnock reclaims because it is registered.", 2: "This includes the service plan, a running cost spread over the three years.", 3: "This includes the road tax, an annual running cost of using the van." },
+      why: "Cost is the price before recoverable sales tax plus costs of bringing the van to where it will be used: $25,000 + $450 = $25,450. Road tax and servicing are expenses.",
+      rev: []
     }
   ],
   mtq: []

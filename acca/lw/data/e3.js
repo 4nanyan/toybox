@@ -886,6 +886,49 @@
       wrong: { 1: "Creditors benefit because the money goes back into the company, but it is not paid to them directly.", 2: "The registrar does not receive repaid dividends.", 3: "The other members have no right to receive it." },
       why: "Repayment restores the company's capital, so the money goes back to the company, where it again protects creditors.",
       rev: ['solve', 'fact']
+    },
+    // added 2026-11-24 (audit against the specimen and examiner's reports)
+    {
+      id: "e3b-16", o: "e3b", type: "match", marks: 2, diff: 2,
+      stem: "Are the following statements about reducing capital and buying back shares true or false?",
+      rows: [
+        "A private company may reduce its capital by special resolution supported by a solvency statement",
+        "A public company needs the court's confirmation to reduce its capital",
+        "On an application to confirm a reduction, the court is concerned above all with the company's creditors",
+        "A company may buy back only shares that are fully paid"
+      ],
+      cols: ["True","False"],
+      answer: [0, 0, 0, 0],
+      why: "All four are true. A private company may use a solvency statement; a public company must go to court, which makes sure creditors are protected; and only fully paid shares may be bought back.",
+      rev: []
+    },
+    {
+      id: "e3c-16", o: "e3c", type: "mc", marks: 2, diff: 3,
+      stem: "Pennant plc's statement of financial position shows called-up share capital of $500,000, share premium of $100,000 and realised profits not yet distributed of $300,000. It also has an unrealised loss of $120,000 on land and no unrealised profits, so its net assets are $780,000. What is the most Pennant may pay as a dividend?",
+      table: { caption: "Pennant plc", head: ["Item","$"], rows: [["Called-up share capital","500,000"],["Share premium","100,000"],["Realised profits not distributed","300,000"],["Unrealised loss on land","(120,000)"],["Net assets","780,000"]] },
+      options: ["$180,000", "$200,000", "$280,000", "$300,000"],
+      answer: 0,
+      steps: [
+        "Realised profits available: $300,000.",
+        "A public company also deducts net unrealised losses: $300,000 - $120,000 = $180,000.",
+        "Check by the net asset test: net assets $780,000 less (called-up capital $500,000 + share premium $100,000) = $180,000."
+      ],
+      wrong: { 1: "This deducts the share premium from the profits instead of the unrealised loss.", 2: "This compares net assets with called-up capital only, leaving out the undistributable share premium.", 3: "This is the private company rule; a public company must also cover its net unrealised losses." },
+      why: "A public company may pay only so much that its net assets are not then below its called-up capital plus undistributable reserves: $780,000 - $600,000 = $180,000.",
+      rev: []
+    },
+    {
+      id: "e3d-16", o: "e3d", type: "mc", marks: 1, diff: 2,
+      stem: "Kirsty holds 10% of the shares in Lomax Ltd. At the general meeting she heard the finance director say that the company had made a loss for the third year running and had no reserves of any kind, yet the directors paid a dividend and she received $4,000. Lomax is now short of money. Must Kirsty repay the dividend?",
+      options: [
+        "Yes, as she knew the facts that made it unlawful",
+        "No, as only the directors who paid it are liable",
+        "Yes, but only if Lomax is later wound up"
+      ],
+      answer: 0,
+      wrong: { 1: "Directors are liable, but so is a member who knew or had reasonable grounds to believe the payment was unlawful.", 2: "The duty to repay does not wait for a winding up." },
+      why: "A member who knew, or had reasonable grounds to believe, that a dividend was paid without distributable profits must repay it. Not knowing the law is no excuse (It's a Wrap v Gula).",
+      rev: []
     }
   ],
   mtq: [

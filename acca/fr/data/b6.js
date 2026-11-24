@@ -695,6 +695,60 @@
       wrong: { 0: "The lease payments are a liability; they do not explain why part of the gain is held back.", 2: "The rule applies even when the sale is at fair value.", 3: "What the buyer does later does not affect the seller's gain." },
       why: "The seller-lessee keeps the use of the asset for the lease term, so it has sold only part of the asset: only the gain on that part is earned.",
       rev: ["solve", "fact"]
+    },
+    // Added 2026-11-24: the definition of a lease (examiner's report, Sep/Dec 2025), and calculation cases
+    {
+      id: "b6a-16", o: "b6a", type: "mc", marks: 2, diff: 2,
+      stem: "Ravel Co signs a three-year contract with Selby Logistics for the use of a delivery van. Selby may swap the van for any other van in its fleet of 200 at any time, without Ravel's consent, and swapping vans lets Selby plan servicing more cheaply. When it is not on Ravel's rounds, the van is parked at Selby's depot. Does the contract contain a lease under IFRS 16?",
+      options: [
+        "Yes, because Ravel uses a van for more than 12 months",
+        "Yes, because Ravel decides where the van is driven on its rounds",
+        "No, because three years is shorter than the van's useful life",
+        "No, because Selby has a substantive right to substitute the van"
+      ],
+      answer: 3,
+      wrong: { 0: "The length of the contract matters only once there is an identified asset; here there is none.", 2: "A lease need not cover an asset's whole life.", 1: "Directing the use matters only for an identified asset; Selby's practical, beneficial right to swap vans means there is none." },
+      why: "A lease needs an identified asset. A supplier's right to substitute the asset throughout the period is substantive when it is practically able to swap it and benefits from doing so; then the contract is for a service, not a lease.",
+      rev: []
+    },
+    {
+      id: "b6a-17", o: "b6a", type: "mr", marks: 2, diff: 3,
+      stem: "Tolmer Co has signed four contracts with suppliers, each for a fixed fee and none of which lets the supplier swap the asset. Under IFRS 16 a contract contains a lease if it gives the right to control the use of an identified asset for a period of time in exchange for consideration. Which TWO of Tolmer's contracts contain a lease?",
+      options: [
+        "Six years' exclusive use of a wind turbine identified by its serial number, with Tolmer deciding when it runs and taking all its power",
+        "Five years' use of three named floors of an office block, with Tolmer deciding how they are fitted out and used",
+        "The right to 15% of the capacity of a gas pipeline, which is not physically separate from the rest of the pipeline",
+        "1,000 hours of computing time on whichever of the supplier's servers the supplier chooses to use"
+      ],
+      answer: [0, 1],
+      wrong: { 2: "A part of an asset's capacity that is not physically distinct is not an identified asset unless it is substantially all of the capacity.", 3: "The supplier chooses the servers, so no asset is identified." },
+      why: "The turbine and the floors are identified, physically distinct assets, and Tolmer gets substantially all their benefits and directs their use. A small share of a pipeline's capacity and unspecified servers are not identified assets.",
+      rev: []
+    },
+    {
+      id: "b6a-18", o: "b6a", type: "num", marks: 2, diff: 3,
+      stem: "On 1 January 20X7 Upton Co leased packing equipment for five years. It pays $25,000 a year in advance on 1 January, the first payment being made on 1 January 20X7. The rate implicit in the lease is 7%, and the 4-year annuity factor at 7% is 3.387. Upton's year ends on 31 December. What is the total lease liability in Upton's statement of financial position at 31 December 20X7? Give your answer to the nearest $.",
+      answer: { value: 90602, dp: 0, unit: "$" },
+      steps: [
+        "The first payment is made at commencement, so the liability is the present value of the other four: $25,000 x 3.387 = $84,675.",
+        "Interest for 20X7 = $84,675 x 7% = $5,927.25.",
+        "No payment falls between 1 January and 31 December 20X7 (the next is on 1 January 20X8).",
+        "Liability at 31 December 20X7 = $84,675 + $5,927 = $90,602."
+      ],
+      why: "With payments in advance the payment at commencement comes off before interest runs; the liability then grows by interest until the next payment.",
+      rev: []
+    },
+    {
+      id: "b6c-16", o: "b6c", type: "num", marks: 2, diff: 3,
+      stem: "On 1 January 20X7 Vardy Co sold its head office, carrying amount $2,400,000, to a pension fund for its fair value of $4,000,000 and leased it back for 10 years. The transfer meets the IFRS 15 rules for a sale. The present value of the lease payments, at the rate implicit in the lease, is $1,500,000. At what amount does Vardy first measure the right-of-use asset for the head office? Give your answer to the nearest $.",
+      answer: { value: 900000, dp: 0, unit: "$" },
+      steps: [
+        "Proportion of the asset kept through the leaseback = $1,500,000 / $4,000,000 = 37.5%.",
+        "Right-of-use asset = previous carrying amount x that proportion = $2,400,000 x 37.5% = $900,000.",
+        "(The gain recognised is on the rights transferred only: $1,600,000 x 62.5% = $1,000,000.)"
+      ],
+      why: "In a sale and leaseback at fair value the seller-lessee measures the right-of-use asset at the part of the old carrying amount that relates to the right of use it keeps.",
+      rev: []
     }
   ],
   mtq: [
@@ -757,6 +811,72 @@
         }
       ],
       rev: ['solve', 'fact']
+    },
+    {
+      id: "mtq-b6-02", area: "b", o: ["b6a", "b6b", "b6c"],
+      scenario: "Ivelet Co prepares its financial statements to 31 December 20X7. On 1 January 20X7 it signed the six contracts in the table, each for fixed payments. Where a contract names an asset, the supplier has no right to substitute another. Ivelet uses every exemption that IFRS 16 allows. The packing robot (contract 1) costs $60,000 a year, paid on 31 December; the rate implicit in the lease is 6% and the 4-year annuity factor at 6% is 3.465. Ivelet paid initial direct costs of $4,100 to arrange the robot's lease, and the lessor paid Ivelet a lease incentive of $5,000 at commencement. The robot's useful life is 6 years and ownership does not pass to Ivelet. Also on 1 January 20X7, Ivelet sold its head office, carrying amount $5,000,000, to a bank for its fair value of $8,000,000 and leased it back for 15 years. The transfer meets the IFRS 15 requirements for a sale, and the present value of the leaseback payments is $3,200,000.",
+      table: { caption: "Ivelet Co: contracts signed on 1 January 20X7", head: ["Contract", "Terms"], rows: [
+        ["1 Robot", "A packing robot identified by serial number, for 4 years; Ivelet decides when and how it runs"],
+        ["2 Storage", "Space for up to 500 pallets anywhere in the supplier's warehouse, chosen and moved by the supplier, for 3 years"],
+        ["3 Laptops", "20 laptops, each costing $900 new, for 2 years"],
+        ["4 Crane", "A named crane for 9 months, with no option to extend or buy it"],
+        ["5 Tanker", "Exclusive use of a named road tanker for 2 years; Ivelet decides its routes and loads"],
+        ["6 Shipping", "Carriage of Ivelet's goods in containers on whichever ships the carrier chooses"]
+      ] },
+      items: [
+        {
+          id: "mtq-b6-02-1", type: "match", marks: 2, diff: 2,
+          stem: "Does each of these contracts contain a lease under IFRS 16?",
+          rows: ["Contract 1 (robot)", "Contract 2 (storage)", "Contract 5 (tanker)", "Contract 6 (shipping)"],
+          cols: ["Yes", "No"],
+          answer: [0, 1, 0, 1],
+          why: "The robot and the tanker are identified assets whose use Ivelet directs and whose benefits it takes. In the storage and shipping contracts the supplier chooses the space or ships, so no asset is identified: they are services.",
+          rev: []
+        },
+        {
+          id: "mtq-b6-02-2", type: "mc", marks: 2, diff: 2,
+          stem: "What is the cost of the right-of-use asset for the robot at 1 January 20X7?",
+          options: ["$207,900", "$217,000", "$207,000", "$212,000"],
+          answer: 2,
+          wrong: { 0: "This is the lease liability alone, leaving out the initial direct costs and the incentive.", 1: "This adds the incentive received instead of deducting it.", 3: "This adds the initial direct costs but does not deduct the incentive received." },
+          why: "Lease liability = $60,000 x 3.465 = $207,900. Right-of-use asset = $207,900 + initial direct costs $4,100 - incentive received $5,000 = $207,000.",
+          rev: []
+        },
+        {
+          id: "mtq-b6-02-3", type: "num", marks: 2, diff: 2,
+          stem: "What is the lease liability for the robot at 31 December 20X7, after the payment that day? Give your answer to the nearest $.",
+          answer: { value: 160374, dp: 0, unit: "$" },
+          steps: [
+            "Liability at 1 January 20X7 = $60,000 x 3.465 = $207,900.",
+            "Interest at 6% = $12,474: $220,374.",
+            "Less payment on 31 December: $220,374 - $60,000 = $160,374."
+          ],
+          why: "With payments in arrears, interest is added on the opening balance and the year's payment then reduces the liability.",
+          rev: []
+        },
+        {
+          id: "mtq-b6-02-4", type: "mr", marks: 2, diff: 2,
+          stem: "Which TWO of these contracts may Ivelet leave out of its statement of financial position by using the exemptions in IFRS 16?",
+          options: ["Contract 1 (robot)", "Contract 3 (laptops)", "Contract 4 (crane)", "Contract 5 (tanker)"],
+          answer: [1, 2],
+          wrong: { 0: "A four-year lease of a robot is neither short-term nor of a low-value asset.", 3: "A two-year lease of a road tanker is neither short-term nor of a low-value asset." },
+          why: "A lease of 12 months or less with no purchase option (the crane) is short-term, and laptops costing $900 new are low-value assets; Ivelet may expense their payments over the lease.",
+          rev: []
+        },
+        {
+          id: "mtq-b6-02-5", type: "num", marks: 2, diff: 3,
+          stem: "What gain does Ivelet recognise in profit or loss on the sale and leaseback of its head office? Give your answer to the nearest $.",
+          answer: { value: 1800000, dp: 0, unit: "$" },
+          steps: [
+            "Total gain = $8,000,000 - $5,000,000 = $3,000,000.",
+            "Share of the asset transferred to the bank = ($8,000,000 - $3,200,000) / $8,000,000 = 60%.",
+            "Gain recognised = $3,000,000 x 60% = $1,800,000."
+          ],
+          why: "In a sale and leaseback at fair value the seller-lessee recognises only the gain on the rights transferred to the buyer; the part relating to the right of use kept is not recognised.",
+          rev: []
+        }
+      ],
+      rev: []
     }
   ],
   cr: []

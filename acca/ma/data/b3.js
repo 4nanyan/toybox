@@ -1266,7 +1266,7 @@
     },
     {
       id: "b3b-16", o: "b3b", type: "mr", marks: 2, diff: 1,
-      stem: "Which TWO of the following are discrete data?",
+      stem: "Mirren is classifying the data Oxley Ltd collects for its management reports. Which TWO of the following are discrete data?",
       options: ["The number of staff in each branch","The time taken to serve each customer","The weight of each bag of flour packed","The number of faulty items in each batch"],
       answer: [0,3],
       wrong: {"1":"Time is measured on a continuous scale.","2":"Weight can take any value in a range: continuous data."},

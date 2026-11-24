@@ -802,6 +802,20 @@
       wrong: { 0: "Netting is not allowed without a legal right of set-off.", 1: "The overdraft is owed to a bank, so it cannot be added to the asset.", 2: "The money in account A is an asset and must be shown too." },
       why: "Without a legal right of set-off, the balance in funds is a current asset and the overdraft a current liability, shown separately.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "e1a-16", o: "e1a", type: "match", marks: 2, diff: 1,
+      stem: "Gwenllian is reconciling the bank account of her shop. Could each of these items cause the balance in her ledger bank account to differ from the balance on the bank statement?",
+      rows: [
+        "A cheque paid to a supplier that the bank has not yet processed",
+        "Cash paid in on the last day, not yet on the statement",
+        "Bank charges not yet entered in the ledger",
+        "An error made by the bank on the statement"
+      ],
+      cols: ["Yes","No"],
+      answer: [0,0,0,0],
+      why: "Each one can. Timing differences (unpresented cheques, outstanding lodgements), items the business has not yet recorded (bank charges) and errors by either party all make the two balances differ.",
+      rev: []
     }
   ],
   mtq: []

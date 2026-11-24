@@ -1200,6 +1200,49 @@
       answer: [0, 0, 1, 0],
       why: "Shafi'i and Hanbali are two of the four Sunni schools, and Ja'fari is the main Shia school. A mudaraba is an Islamic finance contract in which one party provides capital and the other manages it.",
       rev: ['solve', 'fact']
+    },
+    // added 2026-11-24 (audit against the specimen and examiner's reports)
+    {
+      id: "a1c-16", o: "a1c", type: "match", marks: 2, diff: 2,
+      stem: "Are the following statements about criminal and civil law true or false?",
+      rows: [
+        "In a civil case the state prosecutes the defendant",
+        "The standard of proof in a civil case is beyond reasonable doubt",
+        "The main aim of a criminal case is to compensate the victim",
+        "The person who brings a criminal case is called the claimant"
+      ],
+      cols: ["True","False"],
+      answer: [1, 1, 1, 1],
+      why: "All four are false. A civil case is brought by the claimant and decided on the balance of probabilities, and usually ends in compensation. A criminal case is brought by the state's prosecution, proved beyond reasonable doubt, and aims to punish.",
+      rev: []
+    },
+    {
+      id: "a1d-22", o: "a1d", type: "mc", marks: 2, diff: 2,
+      stem: "Mireille Fontaine, a lawyer trained in a civil law country, advises a client whose dispute will be heard by a lower court in a common law country. No statute covers the point. Five years ago a higher court in that country decided a case on materially the same facts. Which statement best describes the effect of the earlier decision on the lower court?",
+      options: [
+        "It binds the lower court through its obiter dicta",
+        "It may guide the lower court, but cannot bind it",
+        "It binds the lower court only once a statute adopts it",
+        "It binds the lower court through its ratio decidendi"
+      ],
+      answer: 3,
+      wrong: { 0: "Obiter dicta are remarks by the way; they persuade but never bind.", 1: "That describes earlier decisions in a civil law system, not precedent under stare decisis.", 2: "Case law binds by itself in a common law system; no statute is needed." },
+      why: "Under stare decisis a lower court must follow the ratio decidendi of a higher court's earlier decision on materially the same facts.",
+      rev: []
+    },
+    {
+      id: "a1e-16", o: "a1e", type: "match", marks: 2, diff: 1,
+      stem: "Are the following statements about the sources of Sharia law true or false?",
+      rows: [
+        "The Qur'an is the first source of Sharia law",
+        "The Sunnah is drawn from the reported practice and sayings of the Prophet",
+        "Qiyas extends an existing rule to a new case by analogy",
+        "Ijma is the consensus of qualified scholars"
+      ],
+      cols: ["True","False"],
+      answer: [0, 0, 0, 0],
+      why: "All four are true: the Qur'an comes first and the Sunnah second; ijma (scholars' consensus) and qiyas (reasoning by analogy) follow.",
+      rev: []
     }
   ],
   mtq: [

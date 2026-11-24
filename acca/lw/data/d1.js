@@ -124,8 +124,8 @@
         { h: "Hely-Hutchinson", t: "In **Hely-Hutchinson v Brayhead** (1968) a chairman acted as chief executive with the board's knowledge and agreement. He had **implied actual** authority to sign guarantees for the company." },
         { h: "Apparent authority", t: "The authority the agent **appears** to have because of the principal's **representation** to the third party, by words or conduct, on which the third party **relies**. It binds the principal even without actual authority." },
         { h: "Freeman & Lockyer", t: "In **Freeman & Lockyer v Buckhurst Park Properties** (1964) a director acted as managing director with the board's knowledge, though never appointed. The company was bound to architects he engaged." },
-        { h: "Secret limits", t: "A limit the principal puts on usual authority binds the agent. A third party who **does not know** of it may rely on apparent authority; one who **knows** of it cannot." },
-        { h: "Exceeding authority", t: "An agent who acts within apparent but outside actual authority still binds the principal, but is **liable to the principal** for going beyond its instructions." }
+        { h: "Secret limits", t: "A limit on usual authority binds the agent, who is **liable to the principal** for exceeding it. A third party who **does not know** of it may rely on apparent authority; one who **knows** of it cannot." },
+        { h: "Revoked, not told", t: "**Revoking** authority ends actual authority at once. A third party the principal held the agent out to may still rely on **apparent authority** until it is **told**, so the principal must notify those who dealt with the agent." }
       ],
       visual: {
         kind: "compare", title: "Kinds of authority",
@@ -158,6 +158,7 @@
       traps: [
         { wrong: "An agent outside actual authority never binds the principal.", right: "Apparent authority can bind the principal to a third party who relied on it." },
         { wrong: "A secret limit binds the third party.", right: "Only a third party who knows of the limit is affected by it." },
+        { wrong: "Revoking an agent's authority frees the principal from every later contract.", right: "Third parties the agent was held out to, and who were not told, may rely on apparent authority until they are told." },
         { wrong: "Apparent authority comes from what the agent says.", right: "It comes from the principal's words or conduct." },
         { wrong: "Express authority must be in writing.", right: "It may be given orally." }
       ],
@@ -926,6 +927,62 @@
       answer: [1, 2, 0],
       why: "Without authority or ratification only the agent is liable. With an undisclosed principal the third party may elect. Within authority for a named principal only the principal is bound.",
       rev: ['solve', 'fact']
+    },
+    // added 2026-11-24 (audit against the specimen and examiner's reports)
+    {
+      id: "d1b-16", o: "d1b", type: "match", marks: 2, diff: 2,
+      stem: "Are the following statements about how an agency arises true or false?",
+      rows: [
+        "A principal may ratify a contract made for it before it existed",
+        "Agency of necessity arises whenever it is convenient for the agent to act",
+        "Only a written agreement can create an agency",
+        "A principal may ratify the parts of a contract it likes and reject the rest"
+      ],
+      cols: ["True","False"],
+      answer: [1, 1, 1, 1],
+      why: "All four are false. The principal must have existed when the contract was made; necessity needs a real emergency; agency may be agreed orally or implied from conduct; and ratification is of the whole contract.",
+      rev: []
+    },
+    {
+      id: "d1c-16", o: "d1c", type: "mc", marks: 1, diff: 2,
+      stem: "For five years Alvar was the buyer for Brigstock Ltd and regularly ordered timber on its account from Corran Timber, which Brigstock always paid. Brigstock dismissed Alvar on 1 May but did not tell Corran. On 10 May Alvar ordered timber from Corran in Brigstock's name and sold it for himself. Is Brigstock bound to pay Corran?",
+      options: [
+        "Yes, through Alvar's apparent authority",
+        "No, as Alvar's actual authority ended on 1 May",
+        "No, unless Brigstock ratifies the 10 May order"
+      ],
+      answer: 0,
+      wrong: { 1: "The end of actual authority does not affect a third party that was never told of it.", 2: "Ratification is not needed where apparent authority already binds the principal." },
+      why: "Brigstock had held Alvar out to Corran as its buyer. Until Corran is told that his authority has ended, it may rely on his apparent authority, so Brigstock is bound and may claim from Alvar.",
+      rev: []
+    },
+    {
+      id: "d1c-17", o: "d1c", type: "mc", marks: 2, diff: 3,
+      stem: "Dunmore Ltd gave Elspeth written authority to sell its surplus machinery and introduced her to two dealers, Fenwick and Gaskell, as its agent. On 3 June Dunmore revoked her authority. It told Fenwick of the revocation on 4 June but never told Gaskell. On 8 June Elspeth agreed sales of machinery in Dunmore's name with both dealers. Which statement is correct?",
+      options: [
+        "Dunmore is bound to neither, as Elspeth's authority ended on 3 June",
+        "Dunmore is bound to both, as Elspeth had written authority",
+        "Dunmore is bound to Fenwick, but not to Gaskell",
+        "Dunmore is bound to Gaskell, but not to Fenwick"
+      ],
+      answer: 3,
+      wrong: { 0: "Revocation ends actual authority, but apparent authority continues towards a third party that was not told.", 1: "The written authority was revoked on 3 June, and Fenwick knew it.", 2: "This reverses the rule: the dealer that was told cannot rely on apparent authority." },
+      why: "Revoking authority ends it between principal and agent at once. A third party to whom the principal held out the agent may rely on apparent authority until told of the revocation: Gaskell was not told, Fenwick was.",
+      rev: []
+    },
+    {
+      id: "d1c-18", o: "d1c", type: "mr", marks: 2, diff: 2,
+      stem: "Which TWO of the following situations can give an agent apparent authority?",
+      options: [
+        "A principal ends its agent's authority but does not tell third parties it introduced to the agent",
+        "A person tells third parties that it acts for a principal that has never heard of it",
+        "A principal lets its agent act in a role that normally carries a certain authority",
+        "A principal limits its agent's authority, and the third party has been told of the limit"
+      ],
+      answer: [0, 2],
+      wrong: { 1: "Apparent authority needs a representation by the principal; an agent's own claim is not enough.", 3: "A third party that knows of the limit cannot rely on an appearance of wider authority." },
+      why: "Apparent authority rests on the principal's own representation to the third party: keeping silent after revoking the authority of an agent it held out, or letting the agent act in a role with a usual authority.",
+      rev: []
     }
   ],
   mtq: [
@@ -978,6 +1035,55 @@
         }
       ],
       rev: ['solve', 'fact']
+    },
+    {
+      id: "mtq-d1-02", area: "d", o: ["d1c", "d1d"],
+      scenario: "Since 2021 Ingrid has been the buyer for Hollis Wines Ltd. As buyer she has ordered wine on Hollis's account from two suppliers, Jessop Vintners and Kerrow Estates, and Hollis has paid every invoice. Buyers in the wine trade normally order up to $30,000 at a time. In March, Hollis's board decided that Ingrid could not order more than $10,000 at a time without its approval, and told Kerrow of the new limit by letter, but not Jessop. In April Ingrid ordered $20,000 of wine from Jessop without approval. In June Hollis dismissed Ingrid and wrote to tell Kerrow, but again not Jessop. In July Ingrid, claiming she was still Hollis's buyer, ordered $8,000 of wine from Jessop and $8,000 from Kerrow in Hollis's name, and kept the wine herself.",
+      items: [
+        {
+          id: "mtq-d1-02-1", type: "mc", marks: 2, diff: 2,
+          stem: "Is Hollis bound by the April order for $20,000 of wine from Jessop?",
+          options: [
+            "No, as Ingrid exceeded the $10,000 limit set by the board",
+            "Yes, but only for the first $10,000 of the order",
+            "No, unless Hollis later ratifies the whole order",
+            "Yes, as Jessop did not know of the limit"
+          ],
+          answer: 3,
+          wrong: { 0: "Lack of actual authority does not matter where apparent authority binds Hollis.", 1: "The contract binds on its own terms; it is not cut down to the secret limit.", 2: "Ratification is not needed where Ingrid had apparent authority." },
+          why: "Hollis presented Ingrid to Jessop as its buyer, with the usual authority of up to $30,000. Jessop did not know of the board's limit, so Hollis is bound, though Ingrid broke her instructions.",
+          rev: []
+        },
+        {
+          id: "mtq-d1-02-2", type: "mc", marks: 2, diff: 3,
+          stem: "Is Hollis bound by Ingrid's July orders?",
+          options: [
+            "It is bound to both, as each supplier had dealt with Ingrid before",
+            "It is bound to Kerrow, but not to Jessop",
+            "It is bound to Jessop, but not to Kerrow",
+            "It is bound to neither, as Ingrid had been dismissed"
+          ],
+          answer: 2,
+          wrong: { 0: "Kerrow had been told of the dismissal, so it could no longer rely on Ingrid's apparent authority.", 1: "This reverses the rule: the supplier that was told is the one that cannot rely on apparent authority.", 3: "Dismissal ends actual authority, but not apparent authority towards a supplier that was never told." },
+          why: "Hollis had held Ingrid out to both suppliers. Jessop was never told of her dismissal, so it may rely on her apparent authority; Kerrow was told, so it cannot.",
+          rev: []
+        },
+        {
+          id: "mtq-d1-02-3", type: "match", marks: 2, diff: 2,
+          stem: "Are the following statements true or false?",
+          rows: [
+            "Kerrow may sue Ingrid for breach of warranty of authority over the July order",
+            "Jessop must sue Ingrid, not Hollis, over the July order",
+            "Ingrid's dismissal ended her actual authority from that day",
+            "A letter to Jessop sent after the July order would free Hollis from that order"
+          ],
+          cols: ["True","False"],
+          answer: [0, 1, 0, 1],
+          why: "Hollis is not bound to Kerrow, so Ingrid, who claimed authority she lacked, is liable to Kerrow. Hollis is bound to Jessop, and notice given after the contract does not undo it; dismissal ended Ingrid's actual authority at once.",
+          rev: []
+        }
+      ],
+      rev: []
     }
   ]
 };

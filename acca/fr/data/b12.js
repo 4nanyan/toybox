@@ -484,6 +484,16 @@
       answer: [0, 1, 1, 0],
       why: "A weaker dinar makes dinar amounts worth fewer dollars: a gain on what is owed, a loss on what is due. A stronger dinar does the reverse.",
       rev: ['solve', 'fact']
+    },
+    // Added 2026-11-24: a calculation case in the specimen's style
+    {
+      id: "b12b-16", o: "b12b", type: "mc", marks: 2, diff: 2,
+      stem: "Pelton Co, whose functional currency is the dollar, bought goods from an overseas supplier for 240,000 dinars on 1 November 20X6, when the rate was 2.0 dinars to $1. It paid 120,000 dinars on 30 November 20X6, when the rate was 2.4 dinars to $1. The rest was unpaid at the year end, 31 December 20X6, when the rate was 1.6 dinars to $1. The goods were all still in inventory. What is the net exchange difference in profit or loss for 20X6?",
+      options: ["Loss of $15,000", "Gain of $10,000", "Loss of $25,000", "Loss of $5,000"],
+      answer: 3,
+      wrong: { 0: "This counts only the loss on retranslating the unpaid balance and leaves out the gain on the part paid.", 1: "This counts only the gain on the part paid and leaves out the loss on the unpaid balance.", 2: "This treats the gain on the part paid as a loss as well." },
+      why: "Purchase recorded at $120,000. Half paid: 120,000 / 2.4 = $50,000 against $60,000, a gain of $10,000. The unpaid payable is retranslated: 120,000 / 1.6 = $75,000 against $60,000, a loss of $15,000. Net loss $5,000; the inventory is not retranslated.",
+      rev: []
     }
   ],
   mtq: [

@@ -1863,6 +1863,34 @@
       ],
       why: "The retained earnings column reconciles opening and closing balances, so the one missing movement can be found from the others.",
       rev: ["solve", "fact"]
+    },
+    {
+      id: "d10f-16", o: "d10f", type: "mr", marks: 2, diff: 2,
+      stem: "Which TWO of the following statements about dividends on the ordinary shares of a limited company are correct?",
+      options: [
+        "Dividends paid are deducted from retained earnings",
+        "Dividends paid are an expense in profit or loss",
+        "A dividend declared after the year end is disclosed in the notes",
+        "Dividends may be paid out of the share premium account"
+      ],
+      answer: [0,2],
+      wrong: { 1: "Dividends are a distribution to the owners, shown in the statement of changes in equity, not an expense.", 3: "Share premium cannot be paid out as a cash dividend; dividends come from retained earnings." },
+      why: "Dividends are paid from retained earnings and shown in the statement of changes in equity. One declared after the reporting date is a non-adjusting event: disclosed in the notes, not recognised as a liability.",
+      rev: []
+    },
+    {
+      id: "d10a-16", o: "d10a", type: "match", marks: 2, diff: 2,
+      stem: "Are these statements about how a limited liability company is financed true or false?",
+      rows: [
+        "Ordinary shareholders receive a fixed rate of dividend",
+        "Irredeemable preference shares are repaid on a set date",
+        "The share premium account can be paid out as a cash dividend",
+        "Loan notes form part of the company's equity"
+      ],
+      cols: ["True","False"],
+      answer: [1,1,1,1],
+      why: "All four are false. Ordinary dividends vary at the directors' discretion; irredeemable preference shares are never repaid; share premium cannot fund a cash dividend; and loan notes are liabilities.",
+      rev: []
     }
   ],
   mtq: []

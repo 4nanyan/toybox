@@ -481,6 +481,34 @@
       wrong: { 0: "The correction credits an income account, so profit does change.", 1: "The direction is reversed: crediting income raises profit.", 2: "This adds the $1,200 twice; only the missing credit is posted." },
       why: "The missing entry is the credit to sundry income: Dr Suspense $1,200, Cr Sundry income $1,200. Income rises, so profit becomes $27,350 + $1,200 = $28,550.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "f3b-16", o: "f3b", type: "mc", marks: 2, diff: 3,
+      stem: "The trial balance of Tregaron Ltd did not agree, so the difference was put to a suspense account. The accountant, Elin, then finds three errors: (1) a discount received of $260 was debited to payables but not posted to the discount received account; (2) a credit sale of $1,500 was debited to receivables and also debited to sales; (3) the rent expense balance of $4,800 was left out of the trial balance. What was the balance on the suspense account before any correction?",
+      options: [
+        "$1,540 credit",
+        "$3,040 debit",
+        "$1,540 debit",
+        "$2,060 debit"
+      ],
+      answer: 2,
+      wrong: { 0: "The figure is right but the side is wrong: the credit column was the larger, so the suspense balance was a debit.", 1: "This counts the sales error at $1,500; posting a credit as a debit misstates the difference by twice the amount, $3,000.", 3: "This treats the missing discount entry as a shortfall of debits; a debit posted without its credit makes debits the larger." },
+      why: "Error (1) makes debits $260 too high, error (2) $3,000 too high, and error (3) leaves debits $4,800 short. Net, debits are $4,800 - $3,260 = $1,540 short, so a $1,540 debit balance was needed in suspense.",
+      rev: []
+    },
+    {
+      id: "f3a-16", o: "f3a", type: "mr", marks: 2, diff: 2,
+      stem: "Annika Strand's bookkeeper extracts a trial balance for her pottery business, and the two columns do not agree. Before opening a suspense account, Annika asks which mistakes could have caused the difference. Which TWO of the following errors would cause the trial balance to disagree, and so create an entry in a suspense account?",
+      options: [
+        "Credit purchases of $700 debited to purchases and also debited to payables",
+        "A cheque for $300 received from a customer left out of the records altogether",
+        "The sales day book total of $12,400 posted to sales as $14,200, with receivables posted correctly",
+        "Wages of $900 debited to the rent account instead of the wages account"
+      ],
+      answer: [0,2],
+      wrong: { 1: "An omission leaves out both sides, so debits still equal credits.", 3: "An error of commission posts both sides with the right amount, so the totals still agree." },
+      why: "Two debits for one transaction, or different amounts on the two sides, make the trial balance totals differ; the difference goes to suspense. Omissions and errors of commission keep the totals equal.",
+      rev: []
     }
   ],
   mtq: []

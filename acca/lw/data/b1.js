@@ -1386,6 +1386,35 @@
       answer: [0, 1, 2],
       why: "FAS delivers alongside the ship, so loading is the buyer's. CIF adds minimum insurance to freight. CPT is the any-mode C rule without insurance. FOB would need delivery on board.",
       rev: ['solve', 'fact']
+    },
+    // added 2026-11-24 (audit against the specimen and examiner's reports)
+    {
+      id: "b1a-16", o: "b1a", type: "mr", marks: 2, diff: 2,
+      stem: "Each sale is between businesses in different Contracting States. Which TWO of the following sales fall outside the CISG?",
+      options: [
+        "A sale of shares in a company",
+        "A sale of machine parts to a manufacturer",
+        "A sale of an aircraft to an airline",
+        "A sale of goods the seller will make from its own materials"
+      ],
+      answer: [0, 2],
+      wrong: { 1: "Machine parts sold between businesses are goods within the Convention.", 3: "Goods to be manufactured are a sale unless the buyer supplies a substantial part of the materials." },
+      why: "Article 2 excludes sales of shares, securities, negotiable instruments and money, and sales of ships, vessels, hovercraft and aircraft.",
+      rev: []
+    },
+    {
+      id: "b1c-16", o: "b1c", type: "match", marks: 2, diff: 2,
+      stem: "Are the following statements about offers under the CISG true or false?",
+      rows: [
+        "An offer takes effect when the offeror sends it",
+        "An irrevocable offer can never be withdrawn",
+        "A rejection does not end an offer that is irrevocable",
+        "An advertisement to the public is always an offer"
+      ],
+      cols: ["True","False"],
+      answer: [1, 1, 1, 1],
+      why: "All four are false. An offer takes effect when it reaches the offeree; even an irrevocable offer may be withdrawn by a withdrawal that arrives first or with it; a rejection ends any offer; and a public advertisement is generally only an invitation to make offers.",
+      rev: []
     }
   ],
   mtq: [

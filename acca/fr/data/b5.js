@@ -1113,6 +1113,69 @@
       wrong: { 0: "The factor bears the bad debts, so this is not a loan.", 1: "The risks have passed, so the receivables cannot stay.", 2: "No liability arises: Ashbourne need repay nothing." },
       why: "With no recourse, credit risk has passed to the factor, so the receivables are derecognised; the amount still to come from the factor is a receivable from the factor.",
       rev: ['solve', 'fact']
+    },
+    // Added 2026-11-24: cases in the specimen's style, TWO of 4, and a grid whose rows share one answer
+    {
+      id: "b5a-13", o: "b5a", type: "mr", marks: 2, diff: 2,
+      stem: "Norbury Co is preparing its statement of financial position at 31 March 20X7. Its accountant, Sam Okoye, has listed the liabilities and must decide which of them are financial liabilities under IAS 32, that is, contractual obligations to deliver cash or another financial asset. Which TWO of the following items in Norbury's list are financial liabilities?",
+      options: [
+        "Amounts owed to suppliers for goods bought on credit",
+        "Income tax payable to the tax authority for the year",
+        "A five-year bank loan taken out in 20X5",
+        "Payments received in advance for services to be given next year"
+      ],
+      answer: [0, 2],
+      wrong: { 1: "Tax arises from law, not from a contract, so it is not a financial liability.", 3: "Norbury must deliver services, not cash, so deferred income is not a financial liability." },
+      why: "Trade payables and a bank loan are contractual obligations to pay cash. Tax is a statutory obligation and deferred income is settled by giving services, so neither is a financial liability.",
+      rev: []
+    },
+    {
+      id: "b5c-16", o: "b5c", type: "num", marks: 2, diff: 2,
+      stem: "On 1 January 20X5 Oakley Co issued loan notes with a nominal value of $5,000,000 at par, paying issue costs of $150,000. The notes carry a coupon of 4%, paid on 31 December each year, and are redeemable at a premium on 31 December 20X9. The effective interest rate, taking the issue costs and the premium into account, is 7%. Oakley measures the notes at amortised cost. What is the carrying amount of the loan notes at 31 December 20X5? Give your answer to the nearest $.",
+      answer: { value: 4989500, dp: 0, unit: "$" },
+      steps: [
+        "Initial carrying amount = $5,000,000 - $150,000 = $4,850,000.",
+        "Finance cost at 7% = $4,850,000 x 7% = $339,500.",
+        "Coupon paid = $5,000,000 x 4% = $200,000.",
+        "Carrying amount = $4,850,000 + $339,500 - $200,000 = $4,989,500."
+      ],
+      why: "A financial liability at amortised cost starts at the net proceeds; each year the effective interest is added as a finance cost and the cash paid is deducted.",
+      rev: []
+    },
+    {
+      id: "b5d-15", o: "b5d", type: "mc", marks: 2, diff: 2,
+      stem: "On 1 January 20X6 Pryor Co issued $1,000,000 of 4% convertible bonds at par. Interest is paid each 31 December and the bonds are redeemable at par on 31 December 20X8 or convertible into ordinary shares. Similar bonds without the conversion right would pay 9%; discount factors at 9% are 0.917, 0.842 and 0.772 for years 1 to 3. What is the equity component of the bonds on issue?",
+      options: ["$873,240", "$228,000", "$101,240", "$126,760"],
+      answer: 3,
+      wrong: { 0: "This is the liability component, the present value of the cash flows, not the equity left over.", 1: "This discounts only the redemption amount and forgets the interest payments in the liability.", 2: "This is the present value of the interest alone." },
+      why: "Liability = $40,000 x (0.917 + 0.842 + 0.772) + $1,000,000 x 0.772 = $101,240 + $772,000 = $873,240. Equity = $1,000,000 - $873,240 = $126,760.",
+      rev: []
+    },
+    {
+      id: "b5e-16", o: "b5e", type: "num", marks: 2, diff: 2,
+      stem: "On 1 October 20X6 Quarry Co bought 50,000 shares in a listed company at $4.00 each, paying transaction costs of $3,000. It holds them for trading and measures them at fair value through profit or loss. On 31 December 20X6, Quarry's year end, the shares were quoted at $4.30. No dividends were received. By how much do the shares increase Quarry's profit before tax for 20X6? Give your answer to the nearest $.",
+      answer: { value: 12000, dp: 0, unit: "$" },
+      steps: [
+        "Initial measurement at fair value = 50,000 x $4.00 = $200,000; the $3,000 costs are expensed.",
+        "Fair value at 31 December = 50,000 x $4.30 = $215,000: gain $15,000.",
+        "Net effect on profit = $15,000 - $3,000 = $12,000."
+      ],
+      why: "For a financial asset at fair value through profit or loss, transaction costs are an expense, not part of its cost, and fair value changes go to profit or loss.",
+      rev: []
+    },
+    {
+      id: "b5e-17", o: "b5e", type: "match", marks: 2, diff: 2,
+      stem: "Is each of these financial assets of Tanfield Co measured at amortised cost under IFRS 9?",
+      rows: [
+        "Equity shares held for trading",
+        "Equity shares for which the irrevocable election to use other comprehensive income was made",
+        "A bond held in a business model whose aim is both to collect its cash flows and to sell it",
+        "A derivative bought to speculate on interest rates"
+      ],
+      cols: ["Yes", "No"],
+      answer: [1, 1, 1, 1],
+      why: "None is at amortised cost, which needs a debt instrument held only to collect contractual cash flows of principal and interest. Trading shares and derivatives are at FVTPL; the elected shares and the collect-and-sell bond are at FVOCI.",
+      rev: []
     }
   ],
   mtq: [

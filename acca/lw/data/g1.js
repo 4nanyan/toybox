@@ -1706,6 +1706,62 @@
       wrong: { 0: "The administrator must act in the interests of the creditors as a whole.", 1: "Taking custody or control of the company's property is a duty on appointment.", 2: "Proposals must reach the creditors within eight weeks of the company entering administration." },
       why: "An administrator pursues the purpose of administration for the creditors as a whole; there is no duty to pay every unsecured creditor in full, which may be impossible.",
       rev: ['solve', 'fact']
+    },
+    // added 2026-11-24 (audit against the specimen and examiner's reports)
+    {
+      id: "g1a-17", o: "g1a", type: "match", marks: 2, diff: 2,
+      stem: "Are the following statements about a members' voluntary liquidation true or false?",
+      rows: [
+        "It is used for a company that cannot pay its debts",
+        "The declaration of solvency is made by the company's auditor",
+        "The creditors appoint the liquidator",
+        "The declaration of solvency may cover a period of up to three years"
+      ],
+      cols: ["True","False"],
+      answer: [1, 1, 1, 1],
+      why: "All four are false. A members' voluntary liquidation is for a solvent company; the directors declare that its debts will be paid in full within at most 12 months; and the members appoint the liquidator.",
+      rev: []
+    },
+    {
+      id: "g1c-21", o: "g1c", type: "mc", marks: 1, diff: 2,
+      stem: "A creditor presented a petition to wind up Yarrow Ltd on 4 April. The court heard the petition on 30 May and made a winding-up order, and the Official Receiver became liquidator that day. Yarrow's statement of affairs was delivered in June. From which date is the winding up treated as having started?",
+      options: [
+        "30 May, when the order was made",
+        "4 April, when the petition was presented",
+        "30 May, when the Official Receiver took office"
+      ],
+      answer: 1,
+      wrong: { 0: "The order is made later, but the winding up is dated back to the petition.", 2: "The Official Receiver takes office on the order, which is not when the winding up is treated as starting." },
+      why: "Under the Insolvency Act 1986 s.129 a compulsory winding up is treated as starting when the petition was presented, not when the order was made.",
+      rev: []
+    },
+    {
+      id: "g1c-22", o: "g1c", type: "mc", marks: 2, diff: 3,
+      stem: "On 3 September a supplier presented a petition to wind up Brackwater Ltd. On 15 September Brackwater's directors sold a delivery van for its full market value. On 20 October the court made a winding-up order. The court has not approved the van sale. Which statement about the van sale is correct?",
+      options: [
+        "It is valid, as it came before the winding-up order",
+        "It is valid, as the van was sold for its full value",
+        "It is void unless the court approves it, as it came after the court's order",
+        "It is void unless the court approves it, as it came after the petition"
+      ],
+      answer: 3,
+      wrong: { 0: "The winding up dates back to the petition, so the sale falls inside it.", 1: "Full value may persuade the court to approve the sale, but without approval it is void.", 2: "The sale came before the order; what matters is that it came after the petition." },
+      why: "A compulsory winding up starts at the petition (s.129), and any disposition of the company's property after that is void unless the court orders otherwise (s.127).",
+      rev: []
+    },
+    {
+      id: "g1d-16", o: "g1d", type: "mr", marks: 2, diff: 2,
+      stem: "In a compulsory liquidation, which TWO of the following are paid before the holder of a floating charge, out of the assets the charge covers?",
+      options: [
+        "The costs of the liquidation",
+        "Members holding preference shares",
+        "Preferential creditors, such as employees for wages up to the legal limit",
+        "Members holding ordinary shares"
+      ],
+      answer: [0, 2],
+      wrong: { 1: "Members, preference holders included, are paid only after every creditor.", 3: "Ordinary shareholders come last of all." },
+      why: "Out of floating charge assets, the costs of the liquidation and the preferential debts are paid before the floating charge holder. Members come after all creditors.",
+      rev: []
     }
   ],
   mtq: [
@@ -1787,6 +1843,56 @@
         }
       ],
       rev: ['solve', 'fact']
+    },
+    {
+      id: "mtq-g1-03", area: "g", o: ["g1c"],
+      scenario: "Zephyr Logistics Ltd owes £18,000 to Abernethy Fuels Ltd for diesel. On 2 February Abernethy served a statutory demand for the debt at Zephyr's registered office; Zephyr neither paid nor disputed it. On 1 March Abernethy presented a petition to wind Zephyr up. On 8 March Zephyr's directors paid £6,000 to Carrick Tyres, a supplier owned by one of them, and sold a forklift to a friend for £2,000, about a fifth of its value. The court has not been asked to approve either. The court heard the petition on 12 April and made a winding-up order. Zephyr has 40 employees. Its only member, Dalziel Holdings Ltd, wants to know what follows.",
+      items: [
+        {
+          id: "mtq-g1-03-1", type: "mc", marks: 2, diff: 2,
+          stem: "On what ground could the court wind Zephyr up?",
+          options: [
+            "Inability to pay its debts, as a demand for over £750 went unpaid for three weeks",
+            "Inability to pay its debts, as a demand for over £750 went unpaid for 14 days",
+            "Just and equitable, as the directors acted against the member's interests",
+            "Inability to pay its debts, as any unpaid debt of more than £5,000 is enough on its own"
+          ],
+          answer: 0,
+          wrong: { 1: "The demand must stay unpaid for three weeks, not 14 days; here it was unpaid for 27 days.", 2: "Nothing suggests a just and equitable ground; Abernethy is an unpaid creditor.", 3: "An unpaid debt alone is not enough; the statutory demand and three weeks are what prove inability to pay." },
+          why: "Under the Insolvency Act 1986 s.123 a company is deemed unable to pay its debts if a statutory demand for more than £750 stays unpaid for three weeks, a ground under s.122(1)(f).",
+          rev: []
+        },
+        {
+          id: "mtq-g1-03-2", type: "match", marks: 2, diff: 2,
+          stem: "Are the following statements true or false?",
+          rows: [
+            "Zephyr's winding up is treated as starting on 1 March",
+            "The forklift sale is void unless the court approves it",
+            "The Official Receiver becomes Zephyr's liquidator when the order is made",
+            "Zephyr's employees are treated as dismissed from 1 March"
+          ],
+          cols: ["True","False"],
+          answer: [0, 0, 0, 1],
+          why: "The winding up dates back to the petition (s.129), so later dispositions are void without the court's approval (s.127). The Official Receiver becomes liquidator on the order, and the order, not the petition, acts as notice of dismissal.",
+          rev: []
+        },
+        {
+          id: "mtq-g1-03-3", type: "mr", marks: 2, diff: 3,
+          stem: "Which TWO further statements are correct?",
+          options: [
+            "Once the order is made, no action against Zephyr may be started or continued without the court's permission",
+            "The payment to Carrick Tyres is valid, as it was made before the order",
+            "Between the petition and the hearing, the court could have appointed a provisional liquidator",
+            "Abernethy will be paid ahead of any holder of a fixed charge",
+            "Abernethy needed Dalziel's consent to present the petition"
+          ],
+          answer: [0, 2],
+          wrong: { 1: "The payment came after the petition, so it is void unless the court approves it.", 3: "Fixed charge holders are paid from their assets first; Abernethy is an unsecured creditor.", 4: "A creditor petitions in its own right; no member's consent is needed." },
+          why: "After a winding-up order, actions against the company need the court's permission, and between petition and order the court may appoint a provisional liquidator to protect the assets.",
+          rev: []
+        }
+      ],
+      rev: []
     }
   ]
 };

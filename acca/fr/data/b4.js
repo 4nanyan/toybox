@@ -412,6 +412,29 @@
       wrong: { 0: "Catching wild fish involves no management of their growth.", 1: "Harvesting a forest no one manages is not agricultural activity.", 3: "Water is not a living animal or plant." },
       why: "Agricultural activity is the management by an entity of the biological change of living animals or plants; a fish farm manages the growth of its salmon.",
       rev: ['solve', 'fact']
+    },
+    // Added 2026-11-24: harvesting costs are not costs to sell (examiner's report, Mar/Jun 2025), and a case on NRV
+    {
+      id: "b4b-15", o: "b4b", type: "num", marks: 2, diff: 3,
+      stem: "Calder Vineyards harvested 150 tonnes of grapes in September 20X6. At the time of harvest the price of grapes in the main market for them was $900 a tonne. Taking the grapes to that market costs $40 a tonne, picking them cost $60 a tonne, and the broker who sells them charges a commission of $20 a tonne. At what amount is the harvested produce first measured under IAS 41? Give your answer to the nearest $.",
+      answer: { value: 126000, dp: 0, unit: "$" },
+      steps: [
+        "Fair value = market price less transport to market = $900 - $40 = $860 a tonne.",
+        "Costs to sell = the broker's commission, $20 a tonne: $860 - $20 = $840 a tonne.",
+        "Picking is a cost of harvesting, an expense of the period, and is not deducted.",
+        "Produce = 150 x $840 = $126,000."
+      ],
+      why: "Agricultural produce is measured at fair value less costs to sell at the point of harvest. Costs to sell are the incremental costs of disposal; the costs of harvesting are expenses, not costs to sell.",
+      rev: []
+    },
+    {
+      id: "b4a-16", o: "b4a", type: "mc", marks: 2, diff: 2,
+      stem: "At 31 December 20X6 Rydal Co holds 500 units of a garden heater that cost $40 each. In January 20X7 the heaters were sold at $45 each, with a sales agent taking a commission of 10% of the selling price. Before they could be sold, each heater had to be repackaged at a cost of $3. At what amount should the heaters be included in inventory at 31 December 20X6?",
+      options: ["$18,750", "$20,250", "$20,000", "$22,500"],
+      answer: 0,
+      wrong: { 1: "This leaves out the repackaging cost from net realisable value and then uses NRV though it is above cost.", 2: "This is cost, but net realisable value ($37.50 a unit) is lower.", 3: "This is the selling price before the costs of selling and of making ready for sale." },
+      why: "NRV = $45 - $4.50 commission - $3 repackaging = $37.50 a unit, below cost of $40. Inventory is held at the lower of cost and NRV: 500 x $37.50 = $18,750.",
+      rev: []
     }
   ],
   mtq: [

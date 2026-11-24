@@ -118,7 +118,7 @@
       tldr: "Policy changes and error corrections go back: restate comparatives and opening equity. Changes in estimates go forward only.",
       icon: "cycle",
       points: [
-        { h: "Accounting policies", t: "The principles, bases, rules and practices used to prepare the statements, such as a **cost formula** for inventory or the **measurement basis** of investment property." },
+        { h: "Accounting policies", t: "Under **IAS 8** (now titled Basis of Preparation of Financial Statements): the principles, bases, rules and practices used to prepare the statements, such as an inventory **cost formula** or the **measurement basis** of investment property." },
         { h: "When a policy may change", t: "Only if an IFRS **requires** it, or the change gives **reliable and more relevant** information. A policy for transactions that are new or differ in substance is not a change." },
         { h: "Retrospective", t: "A changed policy is applied as if it had always applied: **restate comparatives** and adjust the opening balance of each affected part of equity for the earliest period shown." },
         { h: "Accounting estimates", t: "Monetary amounts subject to **measurement uncertainty**: useful lives, residual values, depreciation methods, expected credit losses, warranty and inventory obsolescence provisions." },
@@ -1484,6 +1484,102 @@
       answer: [0, 0, 1, 1],
       why: "S1 is effective from 1 January 2024, and its transition relief allows climate-only reporting in the first year. It uses the same period as the financial statements and asks only for material information.",
       rev: ["solve", "fact"]
+    },
+    // Added 2026-11-24: IFRS 5 on the revaluation model and a later rise in fair value less costs to sell (examiner's
+    // report, Mar/Jun 2026), IAS 8 and a change of cost formula (Mar/Jun 2025), and cases in the specimen's style
+    {
+      id: "b9a-16", o: "b9a", type: "num", marks: 2, diff: 3,
+      stem: "Elsdon Co uses the revaluation model for its offices, which were revalued to $1,200,000 on 1 January 20X7 and then had a remaining life of 30 years. On 1 July 20X7 the offices met the criteria to be classified as held for sale. Their fair value at that date was $1,300,000 and the costs to sell them are estimated at $40,000. Elsdon's year ends on 31 December 20X7. What revaluation gain does Elsdon recognise in other comprehensive income for the offices in 20X7? Give your answer to the nearest $.",
+      answer: { value: 120000, dp: 0, unit: "$" },
+      steps: [
+        "Depreciation to the date of classification = $1,200,000 / 30 x 6/12 = $20,000; carrying amount $1,180,000.",
+        "Immediately before classification the offices are revalued under IAS 16 to fair value of $1,300,000: a gain of $120,000 in OCI.",
+        "They are then held at the lower of $1,300,000 and fair value less costs to sell of $1,260,000: the $40,000 costs to sell are an impairment loss in profit or loss."
+      ],
+      why: "IFRS 5 first measures the asset under its own standard just before classification, so a revalued asset is depreciated and revalued then (gain to OCI). Only the write-down to fair value less costs to sell goes to profit or loss.",
+      rev: []
+    },
+    {
+      id: "b9a-17", o: "b9a", type: "mc", marks: 2, diff: 3,
+      stem: "Fawley Co depreciated a machine at $50,000 a year until 1 October 20X6, when the machine met the criteria to be held for sale. Its carrying amount at that date was $500,000 and its fair value less costs to sell was $460,000, so an impairment loss of $40,000 was recognised. By 31 December 20X6, Fawley's year end, a stronger market had raised the fair value less costs to sell to $530,000, and the machine was still unsold. At what amount is the machine shown at 31 December 20X6?",
+      options: ["$530,000", "$460,000", "$500,000", "$447,500"],
+      answer: 2,
+      wrong: { 0: "A gain is recognised only up to the impairment losses already recognised; the machine cannot be lifted to $530,000.", 1: "A later rise in fair value less costs to sell is recognised, up to the $40,000 loss already taken.", 3: "This keeps depreciating the machine after classification, which IFRS 5 forbids." },
+      why: "IFRS 5 recognises a gain for a later increase in fair value less costs to sell, but not beyond the cumulative impairment loss already recognised ($40,000). The machine goes back to $500,000, its carrying amount at classification.",
+      rev: []
+    },
+    {
+      id: "b9a-18", o: "b9a", type: "mc", marks: 2, diff: 3,
+      stem: "Grisedale Co uses the revaluation model for a warehouse carried at $750,000 on 1 January 20X8, with a remaining life of 25 years; its revaluation surplus for the warehouse is $90,000. On 1 April 20X8 the warehouse met the criteria to be held for sale, when its fair value was $720,000 and the costs to sell were $15,000. Nothing had changed by the year end, 31 December 20X8. What is charged to profit or loss for the warehouse in 20X8?",
+      options: ["$22,500", "$45,000", "$37,500", "$15,000"],
+      answer: 0,
+      wrong: { 1: "This charges the fall to fair value to profit or loss; it is set against the revaluation surplus in OCI.", 2: "This leaves out the depreciation to 1 April and charges the fall to fair value to profit or loss.", 3: "This leaves out the depreciation up to the date of classification." },
+      why: "Depreciation to 1 April = $750,000 / 25 x 3/12 = $7,500, leaving $742,500. Revaluing to $720,000 is a fall of $22,500, debited to the surplus in OCI. The $15,000 costs to sell are an impairment loss. Profit or loss: $7,500 + $15,000 = $22,500.",
+      rev: []
+    },
+    {
+      id: "b9b-15", o: "b9b", type: "mc", marks: 2, diff: 2,
+      stem: "Hexham Co, a manufacturer, presents the operating expenses in its statement of profit or loss by function: cost of sales, selling expenses and administrative expenses. Its new finance director, Clare Bowes, asks what else IFRS 18 requires because the expenses are presented this way. Which of the following must Hexham provide?",
+      options: [
+        "All operating expenses presented again by nature on the face of the statement",
+        "Selling expenses moved into the financing category",
+        "A single note giving amounts by nature, such as depreciation, employee benefits and inventory write-downs",
+        "Selling expenses deducted from revenue instead of shown as expenses"
+      ],
+      answer: 2,
+      wrong: { 0: "The face can show one classification; the by-nature amounts go in a note, not a second analysis on the face.", 1: "Selling expenses arise from main business activities, so they are in the operating category.", 3: "Expenses are not offset against revenue." },
+      why: "IFRS 18 lets operating expenses be presented by nature, by function or a mix, whichever gives the most useful summary. An entity presenting by function discloses in a single note amounts such as depreciation, amortisation, employee benefits, impairment losses and inventory write-downs.",
+      rev: []
+    },
+    {
+      id: "b9c-16", o: "b9c", type: "num", marks: 2, diff: 3,
+      stem: "From 1 January 20X7 Iveston Co changed the cost formula for its inventory from first in, first out (FIFO) to weighted average cost, because the new formula gives more relevant information; the change is applied retrospectively. Its draft cost of sales for 20X7, prepared using FIFO, is $4,200,000. Inventory values under each formula are shown in the table. What is cost of sales for 20X7 under weighted average cost? Give your answer to the nearest $.",
+      table: { caption: "Iveston Co: inventory", head: ["Date", "FIFO ($)", "Weighted average ($)"], rows: [["31 December 20X6", 640000, 600000], ["31 December 20X7", 710000, 655000]] },
+      answer: { value: 4215000, dp: 0, unit: "$" },
+      steps: [
+        "Cost of sales = opening inventory + purchases - closing inventory; purchases do not change.",
+        "Opening inventory is restated down by $640,000 - $600,000 = $40,000: cost of sales falls by $40,000.",
+        "Closing inventory is lower by $710,000 - $655,000 = $55,000: cost of sales rises by $55,000.",
+        "Cost of sales = $4,200,000 - $40,000 + $55,000 = $4,215,000."
+      ],
+      why: "A change of cost formula is a change of accounting policy applied retrospectively, so opening inventory is restated as well as closing; this year's cost of sales changes by the net effect of both.",
+      rev: []
+    },
+    {
+      id: "b9d-16", o: "b9d", type: "num", marks: 2, diff: 3,
+      stem: "Jarrow Co had 6,000,000 ordinary shares in issue on 1 January 20X7. On 1 April 20X7 it issued 2,000,000 shares at full market price, and on 1 October 20X7 it made a bonus issue of 1 new share for every 4 held. Jarrow's profit after tax for the year ended 31 December 20X7 was $3,600,000, and it has no preference shares. What is Jarrow's basic earnings per share for 20X7? Give your answer in cents to one decimal place.",
+      answer: { value: 38.4, dp: 1, unit: "cents" },
+      steps: [
+        "1 January to 31 March: 6,000,000 x 3/12 x 5/4 = 1,875,000.",
+        "1 April to 30 September: 8,000,000 x 6/12 x 5/4 = 5,000,000.",
+        "1 October to 31 December: 10,000,000 x 3/12 = 2,500,000.",
+        "Weighted average = 9,375,000; EPS = $3,600,000 / 9,375,000 = 38.4 cents."
+      ],
+      why: "Shares issued at full price are time-weighted from their issue date. A bonus issue brings in no resources, so it is treated as if it had happened at the start of the year: every earlier period is multiplied by 5/4.",
+      rev: []
+    },
+    {
+      id: "b9e-16", o: "b9e", type: "mc", marks: 2, diff: 2,
+      stem: "Kendal Co's basic earnings for 20X6 were $2,400,000 and its weighted average number of ordinary shares was 10,000,000. Throughout the year directors held options to buy 1,000,000 ordinary shares at $3.00 each. The average market price of Kendal's shares during 20X6 was $5.00. There are no other potential ordinary shares. What is Kendal's diluted earnings per share for 20X6?",
+      options: ["24.0c", "21.8c", "23.1c", "22.6c"],
+      answer: 2,
+      wrong: { 0: "This is basic EPS; the options are dilutive because their exercise price is below the market price.", 1: "This adds all 1,000,000 option shares; only the shares treated as issued for nothing are added.", 3: "This adds 600,000 shares, the shares that the cash paid would buy, instead of the free shares." },
+      why: "Cash on exercise $3,000,000 would buy 600,000 shares at $5.00, so 400,000 shares are issued for nothing. Diluted EPS = $2,400,000 / 10,400,000 = 23.1c.",
+      rev: []
+    },
+    {
+      id: "b9f-15", o: "b9f", type: "mc", marks: 2, diff: 2,
+      stem: "Lumley Co, a listed food producer, will apply IFRS S1 General Requirements for Disclosure of Sustainability-related Financial Information for the first time. Its sustainability manager, Joe Petrakis, believes the standard asks for a report on every effect Lumley has on society, published whenever it is ready. The finance director disagrees. Which of the following describes what IFRS S1 requires?",
+      options: [
+        "Material information on sustainability risks and opportunities that could affect Lumley's prospects, for the same period as its financial statements",
+        "Disclosures on climate-related risks only, published at any time",
+        "A report on Lumley's effects on all stakeholders, whatever their effect on its prospects",
+        "Sustainability costs measured and recognised in profit or loss"
+      ],
+      answer: 0,
+      wrong: { 1: "Climate is covered by IFRS S2; IFRS S1 covers all sustainability-related risks and opportunities, reported with the financial statements.", 2: "IFRS S1 is aimed at investors: it asks for what could reasonably be expected to affect the entity's cash flows, access to finance or cost of capital.", 3: "IFRS S1 is a disclosure standard; it does not change recognition or measurement in the financial statements." },
+      why: "IFRS S1 asks for material information about sustainability-related risks and opportunities that could reasonably be expected to affect the entity's prospects, reported for the same period and at the same time as the financial statements.",
+      rev: []
     }
   ],
   mtq: [

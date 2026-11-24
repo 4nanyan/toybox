@@ -1253,6 +1253,57 @@
       why: "Share of profit = 30% x $420,000 = $126,000. The $30,000 dividend is removed from investment income, as it comes out of profit already counted, and it reduces the investment instead.",
       rev: ['solve', 'fact']
     },
+    // Added 2026-11-24: an associate bought part-way through the year (examiner's report, Sep/Dec 2025), cases in the
+    // specimen's style, and a grid whose rows share one answer
+    {
+      id: "a4g-16", o: "a4g", type: "num", marks: 2, diff: 2,
+      stem: "On 1 April 20X6 Brennan Co bought 30% of the ordinary shares of Corvane Co for $2,400,000, giving it significant influence. Corvane's profit after tax for the year ended 31 December 20X6 was $1,200,000, earned evenly over the year. On 30 November 20X6 Corvane paid a dividend of $200,000. Brennan prepares consolidated statements to 31 December 20X6 and no impairment has arisen. What is the share of profit of associate in Brennan's consolidated statement of profit or loss for 20X6? Give your answer to the nearest $.",
+      answer: { value: 270000, dp: 0, unit: "$" },
+      steps: [
+        "Corvane's profit after acquisition = $1,200,000 x 9/12 = $900,000 (1 April to 31 December).",
+        "Brennan's share = 30% x $900,000 = $270,000.",
+        "The dividend received (30% x $200,000 = $60,000) is not added: it reduces the investment, not the share of profit."
+      ],
+      why: "Under the equity method the investor takes its share of the associate's profit after tax earned since acquisition, so a mid-year purchase time-apportions the profit. Dividends from the associate are not also income.",
+      rev: []
+    },
+    {
+      id: "a4g-17", o: "a4g", type: "mc", marks: 2, diff: 2,
+      stem: "Dawlish Co bought 40% of the ordinary shares of Elmsted Co on 1 July 20X5 for $1,500,000, giving it significant influence. Elmsted's profit after tax for the year ended 31 December 20X5 was $800,000, earned evenly. On 31 December 20X5 Elmsted paid a dividend of $100,000 out of its post-acquisition profits. There has been no impairment. What is the carrying amount of the investment in Elmsted in Dawlish's consolidated statement of financial position at 31 December 20X5?",
+      options: ["$1,660,000", "$1,560,000", "$1,780,000", "$1,620,000"],
+      answer: 3,
+      wrong: { 0: "This adds the share of profit but does not deduct the dividend Dawlish received.", 1: "This deducts the whole dividend; Dawlish received only its 40% share, $40,000.", 2: "This takes a full year's share of profit ($320,000), though Elmsted was held for only six months." },
+      why: "Cost $1,500,000 + share of post-acquisition profit 40% x $800,000 x 6/12 = $160,000 - dividend received 40% x $100,000 = $40,000 gives $1,620,000.",
+      rev: []
+    },
+    {
+      id: "a4b-15", o: "a4b", type: "mc", marks: 2, diff: 3,
+      stem: "Ostrava Co holds 45% of the voting shares of Pellis Co. The other 55% are held by about 3,000 shareholders, none of whom holds more than 1%, and they have never acted together. At each of the last six annual meetings Ostrava's votes have decided who sits on Pellis's board, and Ostrava's nominees now make up most of it. How should Pellis be treated in Ostrava's consolidated financial statements?",
+      options: [
+        "As an associate, because Ostrava holds less than half of the votes",
+        "As a subsidiary, because Ostrava has the practical ability to direct Pellis",
+        "As a joint venture, because the other shareholders share in the decisions",
+        "As a simple investment, because the shares are widely held"
+      ],
+      answer: 1,
+      wrong: { 0: "Control does not need a majority of votes; a large holding among many small, scattered holders can give power.", 2: "Joint control needs a contractual arrangement and unanimous consent; there is none here.", 3: "Ostrava's holding gives it much more than a passive interest: it directs the board." },
+      why: "Under IFRS 10 an investor with less than half the votes can have power when its holding is large compared with other holdings that are widely dispersed, so that it can direct the relevant activities in practice.",
+      rev: []
+    },
+    {
+      id: "a4b-16", o: "a4b", type: "match", marks: 2, diff: 2,
+      stem: "Parvel Co holds shares in four companies. Does Parvel control each of them, making it a subsidiary?",
+      rows: [
+        "Parvel holds 45% of the votes; one other investor holds the other 55%",
+        "Parvel holds 30% of the votes and appoints 2 of the 7 directors",
+        "Parvel holds 60% of the non-voting preference shares and no ordinary shares",
+        "Parvel holds 50% of the votes and shares control with the other holder by contract"
+      ],
+      cols: ["Yes", "No"],
+      answer: [1, 1, 1, 1],
+      why: "None is a subsidiary. A single 55% holder controls the first; 30% with a minority of the board is significant influence; non-voting shares give no power; contractual joint control makes a joint venture, not a subsidiary.",
+      rev: []
+    }
   ],
   mtq: [
     {

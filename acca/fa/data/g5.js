@@ -1954,6 +1954,34 @@
       ],
       why: "IAS 7 lets interest paid and dividends paid be shown under financing; each line is the cash amount worked from its own balances.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "g5c-16", o: "g5c", type: "mr", marks: 2, diff: 2,
+      stem: "Which TWO of the following are cash flows from financing activities in a statement of cash flows?",
+      options: [
+        "Proceeds from issuing ordinary shares",
+        "Payments to buy plant and machinery",
+        "Repayment of a long-term bank loan",
+        "Proceeds from selling an old delivery van"
+      ],
+      answer: [0,2],
+      wrong: { 1: "Buying plant is an investing activity.", 3: "Selling a non-current asset is an investing activity." },
+      why: "Financing activities change the size and make-up of equity and borrowings: issuing shares and repaying loans. Buying and selling non-current assets are investing activities.",
+      rev: []
+    },
+    {
+      id: "g5c-17", o: "g5c", type: "match", marks: 2, diff: 2,
+      stem: "Is each of these cash flows shown under investing activities in Tywyn Ltd's statement of cash flows?",
+      rows: [
+        "Purchase of new machinery",
+        "Proceeds from the sale of an old vehicle",
+        "Purchase of shares in another company",
+        "Payment to buy a patent"
+      ],
+      cols: ["Yes","No"],
+      answer: [0,0,0,0],
+      why: "All four are investing activities: they buy or sell long-term assets, tangible or intangible, and investments in other entities.",
+      rev: []
     }
   ],
   mtq: [

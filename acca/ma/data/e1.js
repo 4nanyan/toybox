@@ -539,7 +539,7 @@
     },
     {
       id: "e1a-16", o: "e1a", type: "match", marks: 2, diff: 1,
-      stem: "Are the following statements about standard costing true or false?",
+      stem: "Brodie Ltd is introducing standard costing. Is each statement in its briefing note to managers true or false?",
       rows: ["A standard gives a benchmark against which actual cost is controlled","An ideal standard allows for no wastage or idle time","Standard costing suits the repeated production of identical units","An attainable standard allows for normal losses and some idle time"],
       cols: ["True","False"],
       answer: [0,0,0,0],

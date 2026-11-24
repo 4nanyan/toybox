@@ -1279,6 +1279,62 @@
       wrong: { 0: "Notice does not change the order of payment; creditors always come first.", 1: "Notice does not freeze assets.", 2: "Dissolution takes effect on the dissolving event, not on registration of notice." },
       why: "Without notice, people who dealt with the firm may go on extending credit and later hold the partners liable as though the firm still traded.",
       rev: ['solve', 'fact']
+    },
+    // added 2026-11-24 (audit against the specimen and examiner's reports)
+    {
+      id: "d2c-16", o: "d2c", type: "mc", marks: 1, diff: 2,
+      stem: "Marrick & Co is a firm of three partners that buys and sells farm machinery. The partnership agreement says that no partner may sell a tractor for less than $40,000 without the others' consent. Nuala, a partner, sells a tractor for $32,000 to Olsen, a farmer who has never seen the agreement and knows Nuala as a partner. Is the firm bound?",
+      options: [
+        "Yes, as the sale is in the firm's usual business",
+        "No, as the agreement forbade the sale",
+        "Only if the other partners later approve the sale"
+      ],
+      answer: 0,
+      wrong: { 1: "A limit in the agreement does not bind an outsider who did not know of it.", 2: "No approval is needed where the partner acted in the usual way of the firm's business." },
+      why: "A partner binds the firm when acting in the usual way of its business, unless the third party knew the partner lacked authority. Olsen did not know of the limit, so the firm is bound; Nuala must indemnify her partners.",
+      rev: []
+    },
+    {
+      id: "d2d-16", o: "d2d", type: "mc", marks: 2, diff: 3,
+      stem: "Priya retired from Quell & Co, a firm of builders' merchants with unlimited liability, on 31 January. The firm placed a public notice of her retirement but told no one directly. In March Rowan, who had supplied the firm for years and knew Priya as a partner, supplied it on credit. In April Sefton, a new supplier who had never heard of Priya, did the same. The firm cannot pay either. Which statement is correct?",
+      options: [
+        "Priya is liable to both, as only a public notice was given",
+        "Priya is liable to neither, as a public notice was given",
+        "Priya is liable to Rowan, but not to Sefton",
+        "Priya is liable to Sefton, but not to Rowan"
+      ],
+      answer: 2,
+      wrong: { 0: "A person who never knew the retired partner was a partner cannot hold her liable (Tower Cabinet v Ingram).", 1: "Earlier customers need actual notice; a public notice is not enough for Rowan.", 3: "This reverses the rule: the old customer needed actual notice, the new supplier did not." },
+      why: "A retiring partner stays liable to those who dealt with the firm before unless they receive actual notice. Rowan had none. Sefton never knew Priya was a partner, so she is not liable to him.",
+      rev: []
+    },
+    {
+      id: "d2d-17", o: "d2d", type: "mr", marks: 2, diff: 2,
+      stem: "Which TWO statements about the liability of partners in an ordinary partnership are correct?",
+      options: [
+        "A new partner is liable for debts incurred after joining, but not before, unless it agrees",
+        "A new partner is liable for debts incurred before joining, but not after, unless it agrees",
+        "A retiring partner stays liable for debts incurred while a partner",
+        "A retiring partner stops being liable for debts incurred while a partner once public notice is given"
+      ],
+      answer: [0, 2],
+      wrong: { 1: "This reverses the rule: earlier debts are the ones a new partner is free of.", 3: "Notice protects against later debts; only an agreement with the creditor, such as a novation, ends liability for earlier ones." },
+      why: "A new partner is liable only for debts incurred after joining, unless it takes on earlier ones. Retiring does not end liability for debts incurred while a partner.",
+      rev: []
+    },
+    {
+      id: "d2e-16", o: "d2e", type: "match", marks: 2, diff: 2,
+      stem: "Are the following statements about the end of an ordinary partnership true or false?",
+      rows: [
+        "A partnership at will may be ended by any partner giving notice",
+        "A partnership is dissolved automatically if its business becomes illegal",
+        "On dissolution, outside creditors are paid before partners' capital is repaid",
+        "After dissolution, a partner's authority continues so far as needed to wind up the firm"
+      ],
+      cols: ["True","False"],
+      answer: [0, 0, 0, 0],
+      why: "All four are true: notice ends a partnership at will, illegality dissolves the firm automatically, outside debts come before partners' capital, and authority continues only to wind the firm up.",
+      rev: []
     }
   ],
   mtq: [

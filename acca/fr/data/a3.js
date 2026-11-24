@@ -888,6 +888,91 @@
       wrong: { 1: "IFRS Accounting Standards cover financial statements.", 2: "Auditing standards guide auditors, not disclosures.", 3: "The IFRS for SMEs is an accounting standard for small entities." },
       why: "IFRS S1 requires entities to refer to and consider the SASB Standards, which the ISSB now maintains, for industry-based disclosure topics.",
       rev: ['solve', 'fact']
+    },
+    // Added 2026-11-24: cases in the specimen's style, TWO of 4, and a grid whose rows share one answer
+    {
+      id: "a3a-15", o: "a3a", type: "mr", marks: 2, diff: 2,
+      stem: "The government of Brevania is deciding whether its listed companies should stop using the national accounting rules and adopt IFRS Accounting Standards. Many Brevanian companies want to raise money from investors abroad and compete with foreign rivals. The national rules were written to match the country's tax law. Which TWO of the following are advantages of adopting IFRS Accounting Standards for Brevania's listed companies?",
+      options: [
+        "Foreign investors who already read IFRS statements may lend or invest more cheaply",
+        "Their statements will always agree with the figures used for Brevanian tax",
+        "Their results can be compared more easily with those of overseas competitors",
+        "No national regulator will be needed to enforce the standards"
+      ],
+      answer: [0, 2],
+      wrong: { 1: "IFRS statements are not written for tax; the link to the national tax rules would weaken, not strengthen.", 3: "Standards do not enforce themselves; a national regulator is still needed to make companies follow them." },
+      why: "Common standards make statements comparable across borders and familiar to foreign investors, which can lower the cost of capital. They are written for investors, not for tax, and need national enforcement.",
+      rev: []
+    },
+    {
+      id: "a3b-15", o: "a3b", type: "mc", marks: 2, diff: 2,
+      stem: "Dravenland adopted IFRS Accounting Standards for all listed companies five years ago. This year a large listed retailer, Morsk Co, was found to have overstated its profits for three years by booking sales that never took place. A newspaper claims this proves the standards have failed. Which of the following best explains why adopting the standards alone did not prevent the overstatement?",
+      options: [
+        "The standards set the accounting but do not audit, enforce or punish breaches",
+        "IFRS Accounting Standards do not deal with the recognition of revenue",
+        "Listed companies may choose which IFRS Accounting Standards they follow",
+        "IFRS Accounting Standards apply only to the consolidated statements of groups"
+      ],
+      answer: 0,
+      wrong: { 1: "IFRS 15 deals fully with revenue; the problem was that the rules were broken, not missing.", 2: "A company reporting under IFRS must follow every applicable standard; it cannot pick and choose.", 3: "IFRS can be required for single-entity statements as well; the scope was not the problem." },
+      why: "A complete system of regulation needs more than standards: company law, auditors, stock exchange rules and a regulator that checks and enforces compliance and penalises breaches.",
+      rev: []
+    },
+    {
+      id: "a3c-15", o: "a3c", type: "mc", marks: 2, diff: 2,
+      stem: "Under the old national rules of Kestavia, a lease had to be shown in the lessee's statement of financial position only if its term was 75% or more of the asset's useful life. Coldharbour Co, a Kestavian airline, wrote all its aircraft leases for exactly 74% of each aircraft's life, so that none appeared as a liability. What does this illustrate?",
+      options: [
+        "A weakness of a framework built on principles: it relies on judgement",
+        "Substance over form being applied as a principles-based system would",
+        "A strength of a framework built on rules: it is more comparable",
+        "A weakness of rules: deals can be shaped around a bright line"
+      ],
+      answer: 3,
+      wrong: { 0: "The rule here was a fixed percentage, not a principle needing judgement.", 1: "The airline followed the legal form to avoid a liability, the opposite of substance over form.", 2: "Structuring every lease to 74% made the statements less, not more, comparable with airlines that bore the same risks." },
+      why: "Detailed rules with bright lines invite arrangements designed to fall just outside them. A principles-based framework asks what the substance is, so a lease that is in effect financing is shown as a liability.",
+      rev: []
+    },
+    {
+      id: "a3d-15", o: "a3d", type: "mc", marks: 2, diff: 2,
+      stem: "Lena Varga, a technical partner at an audit firm, has found that listed companies apply one requirement of an existing IFRS Accounting Standard in two different ways, and that both are widespread. The standard is otherwise working well, and Lena wants a quick, authoritative answer so that practice becomes consistent. To which body should the issue be referred to develop an interpretation?",
+      options: [
+        "The IFRS Interpretations Committee",
+        "The IFRS Advisory Council",
+        "The International Sustainability Standards Board",
+        "The IFRS Foundation's Monitoring Board"
+      ],
+      answer: 0,
+      wrong: { 1: "The Advisory Council advises the IASB and the Trustees on priorities; it does not issue interpretations.", 2: "The ISSB writes sustainability disclosure standards, not interpretations of accounting standards.", 3: "The Monitoring Board links the Trustees with public authorities; it does not interpret standards." },
+      why: "The IFRS Interpretations Committee deals with divergent or unacceptable practice under existing standards; its interpretations are ratified by the IASB before they take effect.",
+      rev: []
+    },
+    {
+      id: "a3d-16", o: "a3d", type: "match", marks: 2, diff: 2,
+      stem: "Is each statement about how IFRS Accounting Standards are developed true or false?",
+      rows: [
+        "An exposure draft of a proposed standard is published for public comment",
+        "A discussion paper may be issued before an exposure draft",
+        "Interpretations of the IFRS Interpretations Committee are ratified by the IASB",
+        "National standard setters may comment on the IASB's proposals"
+      ],
+      cols: ["True", "False"],
+      answer: [0, 0, 0, 0],
+      why: "The IASB's due process includes an optional discussion paper and a required exposure draft, each open to comment from anyone, national standard setters included. Interpretations need the IASB's ratification.",
+      rev: []
+    },
+    {
+      id: "a3e-16", o: "a3e", type: "mc", marks: 2, diff: 2,
+      stem: "Oriel Co is a listed manufacturer with investors in several countries. Its investors ask for sustainability information that is consistent from one company to the next and that shows how sustainability risks could affect Oriel's cash flows and value. Its chair, Ruth Ambler, asks what the International Sustainability Standards Board (ISSB) provides. Which of the following describes it?",
+      options: [
+        "Rules, set by the IASB, for measuring sustainability costs in profit or loss",
+        "Disclosures for all stakeholders on a company's impact on society, set by the IASB",
+        "A global baseline of sustainability disclosures for investors, set under the IFRS Foundation",
+        "Standards that every country using IFRS Accounting Standards must apply at once"
+      ],
+      answer: 2,
+      wrong: { 0: "The ISSB sets disclosure standards, not measurement rules for the statement of profit or loss, and it is a board separate from the IASB.", 1: "The ISSB's standards are aimed at investors and other providers of capital, and the ISSB is not the IASB.", 3: "Each jurisdiction decides whether and when to require the ISSB's standards." },
+      why: "The ISSB, a sister board of the IASB under the IFRS Foundation, issues IFRS Sustainability Disclosure Standards (IFRS S1 and S2): a global baseline of information for investors on sustainability-related risks and opportunities.",
+      rev: []
     }
   ],
   mtq: [

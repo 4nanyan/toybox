@@ -1701,6 +1701,62 @@
       wrong: { 0: "A private company must have at least one director (s.154).", 1: "At least one director must be a natural person (s.155)." },
       why: "Two directors are required only for a public company. A private company needs one director, and at least one director must be a natural person.",
       rev: ['solve', 'fact']
+    },
+    // added 2026-11-24 (audit against the specimen and examiner's reports)
+    {
+      id: "f1b-16", o: "f1b", type: "mc", marks: 2, diff: 3,
+      stem: "Rhiannon is not a director of Selby Ltd, but she holds 90% of its shares, and for years its three directors have done whatever she tells them about the company's affairs. She takes no part in board meetings and has never been appointed or held out as a director. Which statement is correct?",
+      options: [
+        "She is a de facto director, and the directors' general duties apply to her",
+        "She is a shadow director, and the directors' general duties apply to her",
+        "She is a shadow director, but the directors' general duties do not apply to her",
+        "She is a de jure director, as the board acts on her instructions"
+      ],
+      answer: 1,
+      wrong: { 0: "A de facto director acts as a director and is held out as one; Rhiannon stays in the background.", 2: "The general duties apply to a shadow director so far as they are capable of applying.", 3: "A de jure director is one validly appointed, which Rhiannon never was." },
+      why: "A person on whose directions the directors are accustomed to act is a shadow director, and the general duties of directors apply to a shadow director so far as they can.",
+      rev: []
+    },
+    {
+      id: "f1c-18", o: "f1c", type: "mc", marks: 1, diff: 2,
+      stem: "Ottoline holds 30% of the shares in Pendle Ltd and has the support of members holding a further 25%, but she cannot reach 75% of the votes. She wants to remove Quentin, a director whose service contract has three years to run. The articles say nothing about removal. Which of the following is correct?",
+      options: [
+        "An ordinary resolution with special notice can remove him",
+        "Only a special resolution, passed by 75% of votes, can remove him",
+        "No resolution can remove him before his contract ends"
+      ],
+      answer: 0,
+      wrong: { 1: "Section 168 needs only an ordinary resolution, whatever the articles say.", 2: "Members can remove a director at any time; the contract gives Quentin a claim for damages, not his office." },
+      why: "Under the Companies Act 2006 s.168 members may remove a director by ordinary resolution at a meeting, with 28 days' special notice. Quentin keeps any claim for breach of his service contract.",
+      rev: []
+    },
+    {
+      id: "f1d-20", o: "f1d", type: "match", marks: 2, diff: 2,
+      stem: "Are the following statements about the disqualification of directors true or false?",
+      rows: [
+        "A court may disqualify a person it finds liable for wrongful trading",
+        "A person may be disqualified for persistent failure to file documents with the Registrar",
+        "Acting as a director while disqualified is a criminal offence",
+        "A person who acts while disqualified can be personally liable for the company's debts run up then"
+      ],
+      cols: ["True","False"],
+      answer: [0, 0, 0, 0],
+      why: "All four are true under the Company Directors Disqualification Act 1986: s.10 (fraudulent or wrongful trading), s.3 (persistent default), s.13 (the offence) and s.15 (personal liability).",
+      rev: []
+    },
+    {
+      id: "f1f-17", o: "f1f", type: "mr", marks: 2, diff: 1,
+      stem: "Which TWO of the following are general duties of directors under the Companies Act 2006?",
+      options: [
+        "To promote the success of the company for the benefit of its members as a whole",
+        "To promote the interests of the member who appointed the director",
+        "To exercise independent judgement",
+        "To follow the instructions of the largest shareholder"
+      ],
+      answer: [0, 2],
+      wrong: { 1: "A director's duties are owed to the company, not to the member who appointed them.", 3: "Following a shareholder's orders is the opposite of the duty to exercise independent judgement." },
+      why: "The general duties include promoting the success of the company for its members as a whole (s.172) and exercising independent judgement (s.173).",
+      rev: []
     }
   ],
   mtq: [
