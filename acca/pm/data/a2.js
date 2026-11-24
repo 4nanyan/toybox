@@ -183,7 +183,7 @@
       cols: ["Internal", "External"],
       answer: [0, 1, 0, 1],
       why: "Payroll and production records are the company's own. Trade association statistics and competitors' reports come from outside.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2a-02", o: "a2a", type: "mr", marks: 2, diff: 2,
@@ -198,7 +198,7 @@
       answer: [0, 1],
       wrong: { 2: "External benchmarks are a useful part of control; this overstates the limitation.", 3: "Official statistics are usually free or cheap; cost is not the main concern here.", 4: "A benchmark complements the budget; it does not replace it." },
       why: "Secondary data was collected for another purpose, so it may not fit Hesketh's circumstances, and published statistics lag behind events.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2a-03", o: "a2a", type: "mc", marks: 2, diff: 1,
@@ -207,7 +207,7 @@
       answer: 2,
       wrong: { 0: "Secondary data was collected by someone else for another purpose.", 1: "Transaction data is recorded as sales and purchases happen, not gathered by a survey.", 3: "The results are Breckon's own, not published by an outside body." },
       why: "Data collected by the organisation itself for the purpose in hand is primary data.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2a-04", o: "a2a", type: "mc", marks: 2, diff: 2,
@@ -221,7 +221,7 @@
       answer: 0,
       wrong: { 1: "The industry rose only 4%, so 12% was not a reasonable expectation.", 2: "Brinkhall's rise is three times the industry's, which calls for investigation.", 3: "Internal records are still needed to find where the costs rose." },
       why: "An external benchmark separates conditions affecting everyone (4%) from the firm's own performance. Most of Brinkhall's 12% rise needs explaining from within.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2a-05", o: "a2a", type: "mc", marks: 2, diff: 2,
@@ -230,7 +230,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also right: external comparisons give context to internal results.", 1: "Statement 1 is also right: the firm already holds its own records.", 3: "Both statements are right." },
       why: "Internal data is already in the firm's systems, so it is cheap and quick. External data puts results in context: a 5% sales rise looks weak if rivals grew 15%.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2a-06", o: "a2a", type: "mr", marks: 2, diff: 1,
@@ -245,7 +245,7 @@
       answer: [0, 2],
       wrong: { 1: "National statistics are external.", 3: "A competitor's report is external.", 4: "An industry survey is external." },
       why: "Time records show hours worked and idle; payroll records show what was paid, by department. Both are the firm's own records.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2a-07", o: "a2a", type: "mc", marks: 2, diff: 1,
@@ -259,7 +259,7 @@
       answer: 3,
       wrong: { 0: "The standard was set before; it is not being changed.", 1: "Measuring usage came first and showed the 8% excess.", 2: "The comparison found the variance; the switch is what follows it." },
       why: "Control measures, compares and then acts. Removing the cause of an adverse variance is corrective action.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2a-08", o: "a2a", type: "match", marks: 2, diff: 2,
@@ -273,7 +273,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Official statistics are cheap but general. Internet content needs checking for author, date and purpose. The accounts are internal. External benchmarks help control.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2a-09", o: "a2a", type: "mc", marks: 2, diff: 2,
@@ -287,7 +287,7 @@
       answer: 0,
       wrong: { 1: "National spending figures are about the market, not Larkfield's service.", 2: "The share price reflects investors' views of the group, not service at each site.", 3: "Interest rates matter for financing, not service quality." },
       why: "Quality of service is best controlled with non-financial measures for each site, such as feedback scores and complaints, compared with targets.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2a-10", o: "a2a", type: "mc", marks: 2, diff: 1,
@@ -301,7 +301,7 @@
       answer: 2,
       wrong: { 0: "The sales ledger is one of Ravelin's own records.", 1: "Production records are kept by Ravelin itself.", 3: "Staff records are held by Ravelin's HR function." },
       why: "A published survey comes from outside the company, so it is an external source.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2a-11", o: "a2a", type: "mr", marks: 2, diff: 2,
@@ -316,7 +316,7 @@
       answer: [0, 2],
       wrong: { 1: "Overtime cost is a financial measure.", 3: "Market share needs external data on the whole market.", 4: "Revenue is a financial measure." },
       why: "Waiting times and calls per agent come from the call system's own records and are not in money, so they are internal non-financial measures.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2a-12", o: "a2a", type: "mc", marks: 2, diff: 1,
@@ -325,7 +325,7 @@
       answer: 1,
       wrong: { 0: "Primary data is collected by the user for its own purpose.", 2: "A trade journal is outside the organisation, so the data is external.", 3: "Transaction data is recorded by the firm's own systems as events happen." },
       why: "Secondary data was gathered by someone else for a different purpose and is reused by the organisation.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2a-13", o: "a2a", type: "mc", marks: 2, diff: 2,
@@ -339,7 +339,7 @@
       answer: 2,
       wrong: { 0: "Internal data can contain errors too; 'always' overstates it.", 1: "There is no legal bar on using external information.", 3: "Much external information is published often, some of it daily." },
       why: "Day-to-day control needs fast, detailed figures about the firm's own activities, which its own records give cheaply.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2a-14", o: "a2a", type: "mr", marks: 2, diff: 1,
@@ -354,7 +354,7 @@
       answer: [0, 2],
       wrong: { 1: "The budget is internal and says nothing about competitors.", 3: "Sales invoices are internal records.", 4: "Timesheets are internal records." },
       why: "Competitors' published accounts and the trade press come from outside Wendell and contain information about rivals.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2a-15", o: "a2a", type: "mc", marks: 2, diff: 3,
@@ -366,9 +366,9 @@
         "It proves the budget was set too low"
       ],
       answer: 1,
-      wrong: { 0: "A falling share in a growing market threatens future profit, so it matters.", 2: "Market position can only be judged against the market, which needs external data.", 3: "Profit on budget says nothing certain about how the budget was set." },
+      wrong: { 0: "A falling share means rivals are winning business, which threatens future profit, so it matters.", 2: "Market position can only be judged against the market, which needs external data.", 3: "Profit on budget says nothing certain about how the budget was set." },
       why: "Internal profit figures look backwards and inwards. Market share, an external comparison, warns that rivals are winning business even while the budget is met.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2b-01", o: "a2b", type: "match", marks: 2, diff: 2,
@@ -382,7 +382,7 @@
       cols: ["Range check", "Format check", "Check digit", "Completeness check"],
       answer: [0, 1, 2, 3],
       why: "A limit on size is a range check. A pattern of letters and digits is a format check. A digit computed from the rest catches mistyped codes. Required fields test completeness.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2b-02", o: "a2b", type: "mc", marks: 2, diff: 2,
@@ -391,7 +391,7 @@
       answer: 3,
       wrong: { 0: "A hash total adds figures with no meaning, such as account codes, not money values.", 1: "A check digit verifies a single code, not a batch.", 2: "A range check tests each value against limits." },
       why: "A batch control total of a meaningful amount, worked out before input and compared afterwards, shows that every item was keyed and none added or changed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2b-03", o: "a2b", type: "mr", marks: 2, diff: 2,
@@ -406,7 +406,7 @@
       answer: [0, 2],
       wrong: { 1: "A range check is an input control.", 3: "Passwords are access controls.", 4: "Authorising source documents is an input control." },
       why: "Output controls govern the finished report: that it looks right before it goes out, and that only the listed people receive it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2b-04", o: "a2b", type: "mc", marks: 2, diff: 2,
@@ -415,7 +415,7 @@
       answer: 3,
       wrong: { 0: "A check digit catches mistyped codes; it does not stop one person controlling a whole process.", 1: "A range check tests input values against limits.", 2: "A distribution list controls who receives reports." },
       why: "When one person records, authorises and changes payment details, errors or fraud can go unseen. Splitting these duties between people is the control.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2b-05", o: "a2b", type: "mc", marks: 2, diff: 1,
@@ -429,7 +429,7 @@
       answer: 3,
       wrong: { 0: "Sending to everyone breaks confidentiality and causes overload.", 1: "Internal results must not be made public.", 2: "Spare printed copies are a security risk." },
       why: "Information should be distributed on a need-to-know basis. Role-based access gives each manager what they need and nothing else.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2b-06", o: "a2b", type: "match", marks: 2, diff: 2,
@@ -443,7 +443,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "Validation shows data is reasonable, not correct, so output still needs review. Authorisation stops unapproved transactions, and reconciliations reveal items lost or added in processing.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2b-07", o: "a2b", type: "mc", marks: 2, diff: 2,
@@ -457,7 +457,7 @@
       answer: 0,
       wrong: { 1: "A mistyped code is caught by a check digit or existence check.", 2: "Prices above a limit are caught by a range check.", 3: "Missing fields are caught by a completeness check." },
       why: "A duplicate check stops the same invoice being recorded twice, which would lead to paying it twice.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2b-08", o: "a2b", type: "mr", marks: 2, diff: 2,
@@ -472,7 +472,7 @@
       answer: [0, 1],
       wrong: { 2: "Spreadsheets are usually faster than hand methods; speed is not the risk.", 3: "Downloading copies data; it does not change the ledger.", 4: "Departments see figures; the problem is their reliability." },
       why: "Uncontrolled spreadsheets lead to many versions of the truth and to formula and copying errors going unchecked.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2b-09", o: "a2b", type: "mc", marks: 2, diff: 2,
@@ -481,7 +481,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong and statement 1 is right.", 2: "Statement 2 is wrong: wide distribution harms confidentiality and causes overload.", 3: "Statement 1 is right: run-to-run totals show nothing was lost." },
       why: "Run-to-run control totals show data was not lost or added in processing. Errors are caught by review before issue, not by sending reports to everyone.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2b-10", o: "a2b", type: "mc", marks: 2, diff: 1,
@@ -490,7 +490,7 @@
       answer: 3,
       wrong: { 0: "A hash total checks a batch is complete; it does not record who made changes.", 1: "A check digit validates a code.", 2: "A distribution list records who receives reports." },
       why: "An audit trail logs each entry and change with the user and time, so changes can be traced.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2b-11", o: "a2b", type: "mc", marks: 2, diff: 1,
@@ -504,7 +504,7 @@
       answer: 3,
       wrong: { 0: "A check digit validates codes as they are input.", 1: "A range check tests values on input.", 2: "A batch control total checks the input of a batch." },
       why: "A distribution list controls who receives finished reports: an output control.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2b-12", o: "a2b", type: "mr", marks: 2, diff: 3,
@@ -519,7 +519,7 @@
       answer: [0, 1],
       wrong: { 2: "More people editing increases the risk of errors and unauthorised changes.", 3: "More spreadsheets mean more re-keying and more chances of error.", 4: "Removing passwords weakens control." },
       why: "Taking data straight from the source removes keying errors, and reconciling totals before issue catches what remains.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2b-13", o: "a2b", type: "mc", marks: 2, diff: 1,
@@ -528,7 +528,7 @@
       answer: 1,
       wrong: { 0: "A format check tests the pattern of characters, not their size.", 2: "A check digit tests that a code is typed correctly.", 3: "A hash total checks that a batch is complete." },
       why: "A range check rejects values outside the limits set, such as more than 80 hours a week.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2b-14", o: "a2b", type: "match", marks: 2, diff: 2,
@@ -541,7 +541,7 @@
       cols: ["Input", "Processing", "Output"],
       answer: [0, 1, 2],
       why: "Check digits test data as it is input. Run-to-run totals check processing. A distribution list governs output.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2b-15", o: "a2b", type: "mc", marks: 2, diff: 3,
@@ -555,7 +555,7 @@
       answer: 0,
       wrong: { 1: "Outside attack is addressed by firewalls and access controls.", 2: "Loss in a fire is addressed by backups.", 3: "Timing is not what locking, versioning and review deal with." },
       why: "Locked cells stop formulae being overwritten, version numbers stop old copies being used, and review catches errors: all aimed at the integrity of the figures.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2c-01", o: "a2c", type: "match", marks: 2, diff: 2,
@@ -569,7 +569,7 @@
       cols: ["Encryption", "Prompt removal of access", "Off-site backup", "Firewall"],
       answer: [0, 1, 2, 3],
       why: "Encryption makes a stolen laptop's data unreadable. Leavers' access must be removed at once. Off-site backups allow recovery after a fire. A firewall filters traffic from the internet.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2c-02", o: "a2c", type: "mr", marks: 2, diff: 1,
@@ -584,7 +584,7 @@
       answer: [0, 3],
       wrong: { 1: "Passwords are logical access controls.", 2: "Encryption is a technical control on the data.", 4: "Anti-malware software is a technical control." },
       why: "Physical controls protect the hardware, premises and paper: locked rooms and shredding.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2c-03", o: "a2c", type: "mc", marks: 2, diff: 1,
@@ -598,7 +598,7 @@
       answer: 0,
       wrong: { 1: "A swipe-card door is a physical control.", 2: "A guard is a physical control.", 3: "A safe is a physical control." },
       why: "Logical access controls work inside the system: user IDs, passwords and access rights by role.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2c-04", o: "a2c", type: "mc", marks: 2, diff: 2,
@@ -612,7 +612,7 @@
       answer: 2,
       wrong: { 0: "Backups help recovery but do not stop log-in details being given away.", 1: "A locked door does not stop an email reaching her.", 3: "Speed of connection has nothing to do with phishing." },
       why: "This is phishing, which tricks people rather than systems. Training staff to spot and report it is the main defence, backed by multi-factor log-in.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2c-05", o: "a2c", type: "mc", marks: 2, diff: 2,
@@ -621,7 +621,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong and statement 2 is right.", 2: "Statement 1 is wrong: a backup protects against loss, not unauthorised reading.", 3: "Statement 2 is right: that is what encryption does." },
       why: "Backups protect the availability of data; they are copies that need protecting too. Encryption protects confidentiality.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2c-06", o: "a2c", type: "mc", marks: 2, diff: 2,
@@ -630,7 +630,7 @@
       answer: 3,
       wrong: { 0: "Seniority alone does not justify access to every file.", 1: "Access must be controlled, not open to whoever asks first.", 2: "Length of service is irrelevant to whether access is needed." },
       why: "Highly confidential information should be open only to people whose jobs require it, whatever their rank.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2c-07", o: "a2c", type: "match", marks: 2, diff: 2,
@@ -644,7 +644,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "A known password gives no protection. Disaster recovery plans restore systems. A firewall filters network traffic. Agreements deter leaks but do not stop access, so controls are still needed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2c-08", o: "a2c", type: "mr", marks: 2, diff: 2,
@@ -659,7 +659,7 @@
       answer: [0, 1],
       wrong: { 2: "A memory stick is easily lost and an unlocked desk is no protection.", 3: "Emailing it widely spreads the risk.", 4: "Printed copies are hard to control." },
       why: "Access by need-to-know stops unauthorised viewing, and reviewed access logs deter misuse and show who has seen the file.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2c-09", o: "a2c", type: "mc", marks: 2, diff: 2,
@@ -673,7 +673,7 @@
       answer: 0,
       wrong: { 1: "Logging adds work; it does not make systems faster.", 2: "Making data unreadable is the job of encryption.", 3: "Logs work alongside passwords; they do not replace them." },
       why: "Staff who know access is recorded are less likely to snoop, and reviewing the logs reveals any who do.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2c-10", o: "a2c", type: "mc", marks: 2, diff: 1,
@@ -682,7 +682,7 @@
       answer: 3,
       wrong: { 0: "A firewall protects networks, not paper on desks.", 1: "A backup protects against loss, not prying eyes.", 2: "A check digit validates codes." },
       why: "A clean desk policy requires confidential papers to be locked away when unattended.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2c-11", o: "a2c", type: "mc", marks: 2, diff: 2,
@@ -696,7 +696,7 @@
       answer: 3,
       wrong: { 0: "Encryption protects files if they are stolen.", 1: "Role-based access limits who can open them.", 2: "Shredding stops paper drafts being read." },
       why: "Sending files to personal email moves them outside the company's controls, where they can be read, kept or leaked.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2c-12", o: "a2c", type: "mr", marks: 2, diff: 2,
@@ -711,7 +711,7 @@
       answer: [0, 1],
       wrong: { 2: "Passing data on needs a lawful basis; selling to anyone breaks the law.", 3: "Personal data should be kept no longer than needed.", 4: "Publishing personal data would breach confidentiality." },
       why: "Data protection law limits personal data to stated purposes and what is needed, and requires it to be accurate and secure.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2c-13", o: "a2c", type: "mc", marks: 2, diff: 2,
@@ -725,7 +725,7 @@
       answer: 0,
       wrong: { 1: "Passwords stop unauthorised access but do not restore a destroyed server.", 2: "A clean desk policy protects paper information.", 3: "Agreements deter leaks; they do not restore systems." },
       why: "Recovering from the loss of a server needs copies of the data held elsewhere and a plan, tested in advance, for restoring the systems.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2c-14", o: "a2c", type: "mc", marks: 2, diff: 1,
@@ -734,7 +734,7 @@
       answer: 3,
       wrong: { 0: "Validation checks input is reasonable.", 1: "A backup is a copy kept against loss.", 2: "Authentication proves who a user is." },
       why: "Encryption scrambles data so that only someone with the key can read it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2c-15", o: "a2c", type: "mc", marks: 2, diff: 3,
@@ -748,7 +748,7 @@
       answer: 2,
       wrong: { 0: "The code is added to the password, not used instead of it.", 1: "Log-in checks do not encrypt stored data.", 3: "Multi-factor log-in does not stop malware arriving by other routes." },
       why: "Multi-factor authentication needs two separate proofs, so someone with only the password, for example from phishing, cannot get in.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2d-01", o: "a2d", type: "match", marks: 2, diff: 1,
@@ -762,7 +762,7 @@
       cols: ["Line graph", "Bar chart", "Pie chart", "Scatter graph"],
       answer: [0, 1, 2, 3],
       why: "Trends over time suit a line graph, comparisons of items a bar chart, parts of a whole a pie chart, and a relationship between two variables a scatter graph.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2d-02", o: "a2d", type: "mc", marks: 2, diff: 2,
@@ -776,7 +776,7 @@
       answer: 3,
       wrong: { 0: "A pie shows parts of a whole, not a comparison of two years.", 1: "Bar charts suit money values well.", 2: "Two values can be charted; the problem is the scale." },
       why: "Bar lengths are read as sizes. Starting the axis at $9.5m makes a 3% rise look like a fourfold one: a truncated axis misleads.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2d-03", o: "a2d", type: "num", marks: 2, diff: 1,
@@ -788,7 +788,7 @@
       answer: { value: 35, dp: 1, unit: "%" },
       steps: ["Rise = 162 - 120 = $42,000.", "Percentage rise = 42 ÷ 120 x 100 = 35.0%."],
       why: "A percentage change divides the change by the starting value. Reading values off a chart is a basic skill in using visual information.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2d-04", o: "a2d", type: "mr", marks: 2, diff: 2,
@@ -803,7 +803,7 @@
       answer: [0, 1],
       wrong: { 2: "A dashboard displays data; it cannot make poor data accurate.", 3: "Dashboards are built from the underlying data and drill down to it.", 4: "Dashboards inform judgement; they do not replace it." },
       why: "A dashboard brings the few key measures together on one screen and flags exceptions, so managers see quickly what needs action.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2d-05", o: "a2d", type: "mc", marks: 2, diff: 2,
@@ -817,7 +817,7 @@
       answer: 0,
       wrong: { 1: "Brighter shades of red and green are still hard to tell apart for many colour-blind people.", 2: "Removing colour loses the quick visual flag for everyone else.", 3: "Hiding the rest loses the full picture and does not solve the colour problem." },
       why: "Good visualisation never relies on colour alone: a label or symbol keeps the quick signal and makes it readable for everyone.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2d-06", o: "a2d", type: "mc", marks: 2, diff: 1,
@@ -826,7 +826,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong and statement 2 is right.", 2: "Statement 1 is wrong: change over time suits a line graph.", 3: "Statement 2 is right: a scatter graph shows how two variables move together." },
       why: "A pie shows parts of a whole at one time; a line graph shows change over time. A scatter graph plots pairs of values to show a possible relationship.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2d-07", o: "a2d", type: "mc", marks: 2, diff: 2,
@@ -840,7 +840,7 @@
       answer: 2,
       wrong: { 0: "More colours add clutter rather than focus.", 1: "Printing keeps the overload and loses drill-down.", 3: "Full tables are even harder to take in quickly." },
       why: "A dashboard works by focus: a small number of measures that matter most, with detail one click away, avoids information overload.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2d-08", o: "a2d", type: "match", marks: 2, diff: 2,
@@ -854,7 +854,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "Pictures reveal patterns quickly, and labelled axes make them readable. 3D effects distort sizes. A chart shows what the data says; the cause needs analysis.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2d-09", o: "a2d", type: "mc", marks: 2, diff: 1,
@@ -870,7 +870,7 @@
       answer: 2,
       wrong: { 0: "February was $3,000 over, less than March.", 1: "April was only $1,000 over.", 3: "May was $1,000 under budget." },
       why: "March's actual of $57,000 was $7,000 above the $50,000 budget, the largest gap. The line chart makes the peak easy to see.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2d-10", o: "a2d", type: "mr", marks: 2, diff: 1,
@@ -885,16 +885,16 @@
       answer: [0, 1],
       wrong: { 2: "Too many colours add clutter; colour should be used sparingly.", 3: "Decoration distracts from the data.", 4: "A cut-short axis misleads." },
       why: "Good visuals are clear and honest: the right chart for the message, with a title and labels that tell the reader what they are seeing.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2d-11", o: "a2d", type: "mc", marks: 2, diff: 1,
       stem: "The board of Ormskirk Ltd wants to follow the group's return on capital employed over the last five years. Which visual is most suitable?",
       options: ["A line graph", "A pie chart", "A heat map", "A scatter graph"],
       answer: 0,
-      wrong: { 1: "A pie shows parts of a whole, not a trend.", 2: "A heat map shows intensity across two dimensions, more than one measure over five years needs.", 3: "A scatter graph shows a relationship between two variables." },
+      wrong: { 1: "A pie shows parts of a whole, not a trend.", 2: "A heat map shows intensity across two dimensions; one measure over five years has only one.", 3: "A scatter graph shows a relationship between two variables." },
       why: "One measure over time is a trend, which a line graph shows best.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2d-12", o: "a2d", type: "mc", marks: 2, diff: 1,
@@ -903,7 +903,7 @@
       answer: 2,
       wrong: { 0: "A line graph shows movement over time.", 1: "A scatter graph shows a relationship between two variables.", 3: "A histogram shows how often values fall into ranges." },
       why: "A pie chart divides a whole into slices in proportion to each part.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2d-13", o: "a2d", type: "mc", marks: 2, diff: 2,
@@ -917,7 +917,7 @@
       answer: 3,
       wrong: { 0: "Large data sets need as much checking as small ones.", 1: "Visuals help understanding; they do not remove the need for it.", 2: "Charts do not change how much data is stored." },
       why: "Nobody can read millions of rows. Visuals summarise them so trends, clusters and outliers become visible.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2d-14", o: "a2d", type: "mr", marks: 2, diff: 2,
@@ -932,7 +932,7 @@
       answer: [0, 1],
       wrong: { 2: "Labels with units help the reader.", 3: "A consistent scale makes fair comparison possible.", 4: "Stating the source helps the reader judge reliability." },
       why: "A truncated axis exaggerates differences and uneven intervals distort trends; both mislead even if the numbers are right.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2d-15", o: "a2d", type: "mc", marks: 2, diff: 2,
@@ -941,7 +941,7 @@
       answer: 0,
       wrong: { 1: "A pie shows one whole split into parts, not two dimensions.", 2: "One line can show one café over the day, not twelve clearly.", 3: "A scatter graph shows a relationship between two variables, not intensity across a grid." },
       why: "A heat map shows a value across two dimensions, here café and hour, with colour strength picking out the busy times.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [
@@ -961,7 +961,7 @@
           answer: { value: 12, dp: 1, unit: "%" },
           steps: ["Missed rate = 114 ÷ 950 x 100 = 12.0%."],
           why: "The missed rate is missed appointments divided by appointments booked. South's 12.0% is above the national 9%, so it calls for investigation.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-a2-01-2", type: "mc", marks: 2, diff: 1,
@@ -970,7 +970,7 @@
           answer: 2,
           wrong: { 0: "A check digit tests codes, not the size of a value.", 1: "A hash total checks a batch is complete.", 3: "31 is in a valid number format; only its size is wrong." },
           why: "A range check rejects values outside set limits, such as an appointment longer than, say, 2 hours.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-a2-01-3", type: "mr", marks: 2, diff: 2,
@@ -985,7 +985,7 @@
           answer: [0, 1],
           wrong: { 2: "A backup restores lost data but does not stop a finder reading the notes.", 3: "A distribution list controls who receives reports, not a lost device.", 4: "A clean desk policy covers papers in the office, not laptops on trains." },
           why: "Encryption keeps the notes unreadable without the key, and multi-factor log-in stops a finder getting into the device or systems.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-a2-01-4", type: "match", marks: 2, diff: 2,
@@ -999,7 +999,7 @@
           cols: ["Internal", "External"],
           answer: [0, 1, 0, 1],
           why: "Appointment records and Quellan's own feedback forms are internal. The national survey and a competitor's prices come from outside.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-a2-01-5", type: "mc", marks: 2, diff: 2,
@@ -1013,10 +1013,10 @@
           answer: 1,
           wrong: { 0: "A pie shows shares of the total missed, not each clinic's rate against a benchmark.", 2: "A scatter graph looks for a relationship, not a comparison with a benchmark.", 3: "A full table overloads the board and shows no comparison at a glance." },
           why: "Comparing items suits a bar chart, and a reference line at the benchmark makes clinics above 9% stand out at once.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   cr: []

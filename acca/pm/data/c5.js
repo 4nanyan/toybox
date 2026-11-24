@@ -3,7 +3,7 @@
   lessons: {
     c5a: {
       cap: "Make or buy: issues",
-      tldr: "Make or buy turns on relevant cost, but also on quality, control, reliability, confidentiality, flexibility and what is core to the business.",
+      tldr: "Make or buy turns on relevant cost, and also on quality, control, reliability, confidentiality, flexibility and what is core.",
       icon: "handshake",
       points: [
         { h: "The cost test", t: "Compare the **relevant cost of making** (variable cost, fixed costs that would be **avoided**, and any opportunity cost of the capacity) with the **price of buying**. Apportioned fixed costs that stay are ignored." },
@@ -144,8 +144,8 @@
       }
     },
     c5d: {
-      cap: "Other short-term choices",
-      tldr: "Close a segment only if the costs saved exceed the contribution lost; price one-off work at relevant cost; process further if extra revenue beats extra cost.",
+      cap: "Shutdowns and more",
+      tldr: "Close only if costs saved beat contribution lost; price one-off work at relevant cost; process further if extra revenue beats extra cost.",
       icon: "arrows",
       points: [
         { h: "Shutdown", t: "Closing a segment loses its **contribution** and saves only its **avoidable fixed costs**. Apportioned costs stay and fall on the rest. Close only if the costs saved exceed the contribution lost." },
@@ -313,11 +313,11 @@
       options: [
         "The book value of the machines sold",
         "The supplier's delivery charges",
-        "Lower morale and fears about job security",
-        "The cost of the part's raw material"
+        "The cost of the part's raw material",
+        "Lower morale and job fears"
       ],
-      answer: 2,
-      wrong: { 0: "The book value of machines does not affect remaining staff.", 1: "Delivery charges are a cost issue, not a staff issue.", 3: "Material cost is now the supplier's concern." },
+      answer: 3,
+      wrong: { 0: "The book value of machines does not affect remaining staff.", 1: "Delivery charges are a cost issue, not a staff issue.", 2: "Material cost is now the supplier's concern." },
       why: "Redundancies often worry the staff who stay that they will be next, which can cut morale and productivity. Good communication is needed.",
       rev: []
     },
@@ -354,12 +354,12 @@
       stem: "A business has decided that its core competence is product design. Which activity is it most likely to keep in-house?",
       options: [
         "Staff canteen",
-        "Developing new product designs",
+        "Delivering finished goods to retailers",
         "Office cleaning",
-        "Delivery of finished goods"
+        "Developing new product designs"
       ],
-      answer: 1,
-      wrong: { 0: "Catering is routine and non-core.", 2: "Cleaning is routine and easily bought in.", 3: "Delivery is a support activity many firms outsource to specialists." },
+      answer: 3,
+      wrong: { 0: "Catering is routine and non-core.", 1: "Delivery is a support activity many firms outsource to specialists.", 2: "Cleaning is routine and easily bought in." },
       why: "Activities that give competitive advantage should stay in-house; non-core support activities are the natural ones to outsource.",
       rev: []
     },
@@ -427,7 +427,7 @@
       id: "c5b-03", o: "c5b", type: "mc", marks: 2, diff: 1,
       stem: "In a make-or-buy decision, which fixed costs are relevant?",
       options: [
-        "All fixed production overheads",
+        "All fixed production overheads of the factory as a whole",
         "Fixed costs that would be avoided if the item were bought in",
         "Fixed costs apportioned to the item",
         "No fixed costs are ever relevant"
@@ -468,12 +468,12 @@
       table: { caption: "Rathvelly Ltd: components", head: ["Per unit", "P", "Q"], rows: [["Variable cost of making", "$20", "$15"], ["Price to buy in", "$26", "$18"], ["Skilled labour hours to make", "2", "1.5"]] },
       options: [
         "P, as its buy-in price is higher",
-        "Q, as buying it costs only $2 more per hour saved",
+        "Q, as its variable cost is lower",
         "P, as it uses more skilled hours per unit",
-        "Q, as its variable cost is lower"
+        "Q, as it frees hours most cheaply"
       ],
-      answer: 1,
-      wrong: { 0: "A higher price is a reason not to buy it.", 2: "P saves more hours per unit, but at $3 extra cost per hour saved against Q's $2.", 3: "The variable cost alone ignores the buy-in price and the hours saved." },
+      answer: 3,
+      wrong: { 0: "A higher price is a reason not to buy it.", 1: "The variable cost alone ignores the buy-in price and the hours saved.", 2: "P saves more hours per unit, but at $3 extra cost per hour saved against Q's $2." },
       why: "Extra cost of buying per skilled hour saved: P (26 - 20) ÷ 2 = $3; Q (18 - 15) ÷ 1.5 = $2. Buy Q first, as it frees hours most cheaply.",
       rev: []
     },
@@ -577,7 +577,7 @@
         "The supplier's price",
         "Delivery charges on the bought-in units",
         "Inspection of the bought-in units",
-        "The fixed overhead that continues either way"
+        "Overhead that continues either way"
       ],
       answer: 3,
       wrong: { 0: "The price is the main cost of buying.", 1: "Delivery is paid only if the component is bought in.", 2: "Inspection arises only from buying in." },
@@ -651,12 +651,12 @@
       stem: "Ravello is chief executive of Tidewell Ltd, whose reputation rests on its expert customer advice line. A call-centre firm offers to run the advice line for 15% less than it costs now. What is the main reason to be cautious?",
       options: [
         "The call-centre firm's prices may fall later",
-        "The advice line is a core competence that wins customers",
+        "Outsourcing always raises costs in the long run",
         "The cost saving is too large to be believed",
-        "Outsourcing always raises costs in the long run"
+        "The advice line is core to its reputation"
       ],
-      answer: 1,
-      wrong: { 0: "Falling prices would make outsourcing more attractive, not less.", 2: "A 15% saving is quite plausible from a specialist with scale.", 3: "Outsourcing does not always raise costs; it depends on the contract and provider." },
+      answer: 3,
+      wrong: { 0: "Falling prices would make outsourcing more attractive, not less.", 1: "Outsourcing does not always raise costs; it depends on the contract and provider.", 2: "A 15% saving is quite plausible from a specialist with scale." },
       why: "The advice line is what sets Tidewell apart. Handing it to a firm without that expertise risks the service quality on which its reputation rests.",
       rev: []
     },
@@ -677,7 +677,7 @@
       stem: "A business compares the in-house cost of its IT support with an outsourcing fee. Which cost is most often left out of such comparisons by mistake?",
       options: [
         "The salaries of the IT support staff",
-        "The cost of monitoring the provider's performance",
+        "Monitoring the provider's performance",
         "The licences for the help desk software",
         "The hardware used only by the IT support team"
       ],
@@ -701,11 +701,11 @@
       options: [
         "Cleaning its offices",
         "Running its staff canteen",
-        "Research on its next new drug",
-        "Processing its payroll"
+        "Processing its monthly payroll for staff",
+        "Research on its next new drug"
       ],
-      answer: 2,
-      wrong: { 0: "Cleaning is routine and non-core.", 1: "Catering is a routine support activity.", 3: "Payroll is routine and widely outsourced." },
+      answer: 3,
+      wrong: { 0: "Cleaning is routine and non-core.", 1: "Catering is a routine support activity.", 2: "Payroll is routine and widely outsourced." },
       why: "Drug research is core, confidential and the source of future advantage; it should stay under the company's control.",
       rev: []
     },
@@ -726,12 +726,12 @@
       stem: "Lukas is HR director at Merrowvale Foods, which plans to outsource its warehouse. The 40 warehouse staff will move to the contractor. Which action best reduces the human risks of the change?",
       options: [
         "Announcing the change only after the contract is signed",
-        "Consulting staff early and explaining how they are affected",
+        "Choosing the contractor on price alone",
         "Cutting the pay of staff who stay to fund redundancies",
-        "Choosing the contractor on price alone"
+        "Consulting staff early and openly"
       ],
-      answer: 1,
-      wrong: { 0: "Late news breeds rumour and distrust among those who move and those who stay.", 2: "Pay cuts would damage morale further.", 3: "Price alone ignores how the contractor treats transferred staff and service quality." },
+      answer: 3,
+      wrong: { 0: "Late news breeds rumour and distrust among those who move and those who stay.", 1: "Price alone ignores how the contractor treats transferred staff and service quality.", 2: "Pay cuts would damage morale further." },
       why: "Outsourcing unsettles staff. Early, honest consultation keeps morale and goodwill and reduces disruption during the handover.",
       rev: []
     },
@@ -808,8 +808,8 @@
       id: "c5d-02", o: "c5d", type: "mc", marks: 2, diff: 1,
       stem: "On financial grounds alone, a business should close a segment if ________. Which words correctly complete this sentence?",
       options: [
-        "it reports a loss after apportioned overheads",
-        "its contribution is less than the fixed costs closure would save",
+        "it reports a loss once apportioned head office overheads are charged",
+        "its avoidable fixed costs exceed its contribution",
         "its revenue is falling",
         "its contribution is positive"
       ],
@@ -836,11 +836,11 @@
       options: [
         "Apportioned by sales value, then deducted",
         "Apportioned by physical units, then deducted",
-        "Ignored, as they are incurred whatever is decided",
-        "Added to the further processing cost"
+        "Added to the further processing cost",
+        "Ignored, as they arise either way"
       ],
-      answer: 2,
-      wrong: { 0: "Any apportionment shares out a cost that does not change with the decision.", 1: "The basis of apportionment does not matter: the joint costs are the same either way.", 3: "Joint costs arise before the split-off point, not in further processing." },
+      answer: 3,
+      wrong: { 0: "Any apportionment shares out a cost that does not change with the decision.", 1: "The basis of apportionment does not matter: the joint costs are the same either way.", 2: "Joint costs arise before the split-off point, not in further processing." },
       why: "Joint costs are incurred before the split-off point whether or not a product is processed further, so they are not relevant to that decision.",
       rev: []
     },
@@ -922,7 +922,7 @@
       stem: "Hannelore runs Galtrigg Ski Hire, whose shop makes a loss each summer. She is considering closing it for the summer only. Which cost is most relevant to that choice?",
       options: [
         "The shop's annual depreciation charge",
-        "The cost of closing and reopening, such as staff recruitment",
+        "The costs of closing and reopening",
         "Head office costs charged to the shop for the year",
         "The price paid for the shop's skis two years ago"
       ],
@@ -974,11 +974,11 @@
       options: [
         "Overtime paid to complete the contract",
         "A specialist tool bought only for the contract",
-        "A market research study already paid for",
-        "Contribution lost on work displaced by the contract"
+        "Contribution lost on work displaced by the contract",
+        "A market research study already paid for"
       ],
-      answer: 2,
-      wrong: { 0: "Overtime is an extra cash cost caused by the contract.", 1: "The tool is bought only because of the contract.", 3: "Lost contribution is an opportunity cost of the contract." },
+      answer: 3,
+      wrong: { 0: "Overtime is an extra cash cost caused by the contract.", 1: "The tool is bought only because of the contract.", 2: "Lost contribution is an opportunity cost of the contract." },
       why: "Research already paid for is a sunk cost: it cannot be recovered whatever is decided, so it is ignored.",
       rev: []
     },

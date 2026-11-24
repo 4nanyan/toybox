@@ -54,7 +54,7 @@
         { h: "Running costs", t: "Licence and cloud fees, **maintenance** and support contracts, extra IT staff, upgrades, security, insurance and consumables. They last for the **whole life** of the system." },
         { h: "Tangible benefits", t: "Benefits that can be measured in money: fewer staff or less overtime, lower inventory holding, fewer errors to correct, lower postage and printing, faster collection of cash." },
         { h: "Intangible benefits", t: "Benefits hard to put a figure on: **better decisions**, happier customers, better staff morale, a stronger competitive position. Estimate them where possible rather than leave them out." },
-        { h: "Intangible costs", t: "Disruption and lost output during changeover, staff stress and resistance, and managers' time spent on the project." },
+        { h: "Intangible costs", t: "Disruption during changeover, staff stress and resistance, and managers' time spent on the project." },
         { h: "Relevant costs only", t: "Judge the decision on **future, incremental cash flows**. Money already spent, such as a finished feasibility study, is **sunk** and is left out." },
         { h: "Appraising the project", t: "Compare costs and benefits by **payback** (how fast the outlay is recovered) and **net present value** (discounted net benefits). Benefits usually come later and are less certain than costs." },
         { h: "Value of information", t: "Information is worth the extra profit the better decision brings: **profit with it less profit without it**. Pay no more than that for it." }
@@ -258,7 +258,7 @@
       answer: 3,
       wrong: { 0: "Capture is reading the barcodes in; turning them into a report comes after.", 1: "Storage keeps the data; it does not sort or summarise it.", 2: "Distribution sends the finished report to users; it does not produce it." },
       why: "Processing sorts, calculates and summarises captured data into information. Here the scans are summarised by product into a daily report.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1a-02", o: "a1a", type: "mr", marks: 2, diff: 2,
@@ -267,7 +267,7 @@
       answer: [1, 3],
       wrong: { 0: "The figures are correct, so accuracy is not the problem.", 2: "Listing every invoice line is more than complete; the problem is the opposite.", 4: "The report comes from the company's own sales records, a reliable source." },
       why: "It arrives too late to act on (timeliness), and 60 pages of invoice lines bury the key figures (not easy to use, and it risks information overload).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1a-03", o: "a1a", type: "match", marks: 2, diff: 2,
@@ -281,7 +281,7 @@
       cols: ["Planning", "Control", "Decision making"],
       answer: [0, 1, 2, 1],
       why: "Targets for the year are planning. Comparing actual with budget and investigating the gap are control. Choosing between suppliers is a decision between options.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1a-04", o: "a1a", type: "mc", marks: 2, diff: 2,
@@ -290,7 +290,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: information systems also serve planning, control and decisions, and statement 1 is right.", 2: "Statement 2 is wrong: recording transactions is only one of its purposes.", 3: "Statement 1 is right: people, procedures and paper reports are part of the system." },
       why: "An information system is people, procedures, data and technology, so it need not be all computer. Its purpose goes well beyond recording: it supports planning, control and decision making.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1a-05", o: "a1a", type: "mc", marks: 2, diff: 1,
@@ -304,7 +304,7 @@
       answer: 1,
       wrong: { 0: "Reporting a past variance is feedback control: it looks at what has happened.", 2: "A reconciliation checks records after the event; it is not acting on a forecast.", 3: "Comparing actual with budget is feedback control." },
       why: "Feed-forward control compares a forecast with the plan and acts before the problem occurs, as here with staffing ahead of the expected shortfall.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1a-06", o: "a1a", type: "mc", marks: 2, diff: 1,
@@ -318,7 +318,7 @@
       answer: 3,
       wrong: { 0: "Capturing data is one of the core activities of any information system.", 1: "Storage and retrieval are core activities.", 2: "Distribution of information to users is a core activity." },
       why: "An information system supports decisions with information; strategic decisions are unstructured and rest on the board's judgement, so the system does not take them itself.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1a-07", o: "a1a", type: "mc", marks: 2, diff: 1,
@@ -327,7 +327,7 @@
       answer: 3,
       wrong: { 0: "Nothing suggests it arrives late; the problem is its content.", 1: "Nothing suggests the figures are wrong.", 2: "Share prices and press releases come from public sources; the issue is that they do not help him." },
       why: "Information should be relevant to the user's decisions. A production manager needs output, cost, quality and capacity figures, not share prices or head-office salaries.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1a-08", o: "a1a", type: "mr", marks: 2, diff: 2,
@@ -342,7 +342,7 @@
       answer: [1, 3],
       wrong: { 0: "Purchase prices depend on negotiation with suppliers, not on how fast sales are reported.", 2: "A budget is still needed to plan and to judge results against.", 4: "Better information helps decisions but guarantees no particular result." },
       why: "Timely information lets managers act sooner: marking down or moving slow lines, and reordering fast sellers before they run out.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1a-09", o: "a1a", type: "match", marks: 2, diff: 2,
@@ -350,13 +350,13 @@
       rows: [
         "Giving managers more information always leads to better decisions.",
         "Information should go to the person who is able to act on it.",
-        "Information has value only if it improves a decision or an action.",
+        "Information is valuable when it leads to a better decision or action.",
         "Information must be completely accurate before it is of any use."
       ],
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
-      why: "More information can cause overload. Information should reach whoever can act, and is worth something only through the decisions it improves. It need be only accurate enough for its purpose.",
-      rev: []
+      why: "More information can cause overload. Information should reach whoever can act, and its value lies in the better decisions it brings. It need be only accurate enough for its purpose.",
+      rev: ["solve", "fact"]
     },
     {
       id: "a1a-10", o: "a1a", type: "mc", marks: 2, diff: 1,
@@ -370,7 +370,7 @@
       answer: 2,
       wrong: { 0: "A payment received is data captured by the system: an input.", 1: "Posting an invoice records a transaction: an input.", 3: "A change of standing data is entered into the system: an input." },
       why: "The overdue-debts report is produced by processing the stored data: an output, and an exception report that directs attention to the accounts needing action.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1a-11", o: "a1a", type: "mc", marks: 2, diff: 2,
@@ -379,7 +379,7 @@
       answer: 1,
       wrong: { 0: "Control needs the right information picked out, not everything at once.", 2: "Wider access and more detail tend to raise system and security costs.", 3: "Sifting through everything slows decisions down." },
       why: "Too much information hides what matters and delays decisions: information overload. Managers need summaries and exceptions relevant to their area.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1a-12", o: "a1a", type: "mr", marks: 2, diff: 2,
@@ -394,7 +394,7 @@
       answer: [0, 3],
       wrong: { 1: "Head-office payroll is not relevant to his line and adds overload.", 2: "Information should go to those who can act on it; wide distribution adds cost and confidentiality risk.", 4: "The medium is not the problem; content and timing are." },
       why: "Relevant, summarised information with exceptions highlighted, delivered in time to act, is what makes control work.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1a-13", o: "a1a", type: "mc", marks: 2, diff: 1,
@@ -403,7 +403,7 @@
       answer: 2,
       wrong: { 0: "Control compares actual results with plan; nothing has happened yet here.", 1: "No new data is being captured; existing data is being modelled.", 3: "Storage keeps data; testing an option is using it." },
       why: "Modelling the effect of an option before choosing it supports decision making.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1a-14", o: "a1a", type: "mc", marks: 2, diff: 2,
@@ -412,7 +412,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also right: feed-forward control acts on forecasts, so poor forecasts lead to the wrong action.", 1: "Statement 1 is also right: feedback compares actual results, so the problem has already occurred.", 3: "Both statements describe the two kinds of control correctly." },
       why: "Feedback control works on actual results, after the event. Feed-forward control works on forecasts, so it is only as good as they are.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1b-01", o: "a1b", type: "num", marks: 2, diff: 1,
@@ -425,7 +425,7 @@
       answer: { value: 3.5, dp: 1, unit: "years" },
       steps: ["Net annual benefit = $75,000 - $15,000 = $60,000.", "Payback = $210,000 ÷ $60,000 = 3.5 years."],
       why: "Payback divides the outlay by the net annual cash benefit. The support contract is a running cost, so it reduces each year's benefit.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1b-02", o: "a1b", type: "mc", marks: 2, diff: 2,
@@ -444,7 +444,7 @@
       answer: 2,
       wrong: { 0: "This leaves out the annual licence fee: 4 x $45,000 - $100,000.", 1: "This leaves out the training cost: 4 x $37,000 - $90,000.", 3: "This deducts the licence fee twice: 4 x $37,000 - 4 x $8,000 - $100,000." },
       why: "Net benefit = 4 x ($45,000 - $8,000) - ($90,000 + $10,000) = $148,000 - $100,000 = $48,000. Training is part of the initial cost; the licence is a running cost each year.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1b-03", o: "a1b", type: "num", marks: 2, diff: 2,
@@ -456,7 +456,7 @@
         "NPV = $161,590 - $150,000 = $11,590."
       ],
       why: "NPV is the present value of the net benefits less the outlay. A positive NPV means the system earns more than the 10% cost of capital, before intangible benefits.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1b-04", o: "a1b", type: "mc", marks: 2, diff: 2,
@@ -465,7 +465,7 @@
       answer: 2,
       wrong: { 0: "This is the net gain after paying for the system, not the value of the information.", 1: "This is the cost of the system; information is worth what it adds to profit, not what it costs.", 3: "This adds the cost to the extra profit instead of comparing them." },
       why: "The value of information is the profit with it less the profit without it: $460,000 - $400,000 = $60,000. Paying $45,000 for it leaves a net gain of $15,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1b-05", o: "a1b", type: "num", marks: 2, diff: 1,
@@ -477,21 +477,21 @@
         "Annual net saving = $84,000 - $18,000 = $66,000."
       ],
       why: "A tangible benefit (staff costs saved) less the running costs that last for the system's life gives the annual net saving.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1b-06", o: "a1b", type: "match", marks: 2, diff: 2,
       stem: "Classify each item arising from Wendover Ltd's new stock system.",
       rows: [
         "The annual software licence fee",
-        "Fewer stock-outs, improving customers' goodwill",
+        "Greater customer goodwill from more reliable service",
         "Two fewer stores clerks needed",
-        "Staff stress and lost output during changeover"
+        "Staff stress and resistance during the changeover"
       ],
       cols: ["Tangible cost", "Intangible cost", "Tangible benefit", "Intangible benefit"],
       answer: [0, 3, 2, 1],
-      why: "A licence fee is a cost measured in money. Goodwill is a real but hard-to-value benefit. Staff savings can be measured in money. Disruption and stress are costs that are hard to value.",
-      rev: []
+      why: "A licence fee is a cost measured in money. Goodwill is a real but hard-to-value benefit. Staff savings can be measured in money. Staff stress and resistance are costs that are hard to value.",
+      rev: ["fact"]
     },
     {
       id: "a1b-07", o: "a1b", type: "mr", marks: 2, diff: 1,
@@ -506,7 +506,7 @@
       answer: [1, 3],
       wrong: { 0: "Postage and printing savings can be measured in money: tangible.", 2: "Overtime saved is a measurable cash saving: tangible.", 4: "Sale proceeds are a measurable cash inflow: tangible." },
       why: "Better decisions and customer satisfaction are real benefits but are hard to put a money value on, so they are intangible.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1b-08", o: "a1b", type: "num", marks: 2, diff: 3,
@@ -517,7 +517,7 @@
         "Gross saving needed = $60,000 + $20,000 running costs = $80,000."
       ],
       why: "Payback uses net annual benefits, so the gross saving must cover the running costs as well as recover a quarter of the outlay each year.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1b-09", o: "a1b", type: "mc", marks: 2, diff: 2,
@@ -531,7 +531,7 @@
       answer: 2,
       wrong: { 0: "Data conversion is a future cost that arises only if the system goes ahead.", 1: "Training is a future, incremental cost of going ahead.", 3: "Parallel running is a future cost of the changeover." },
       why: "Only future, incremental cash flows are relevant. The feasibility study is already paid for: a sunk cost that is the same whatever is decided.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1b-10", o: "a1b", type: "mc", marks: 2, diff: 2,
@@ -540,7 +540,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: leaving intangibles out undervalues a system, and statement 2 is right.", 2: "Statement 1 is wrong: intangibles should be estimated or at least listed.", 3: "Statement 2 is right: information is worth only the improvement it brings." },
       why: "Intangible benefits should be estimated where possible, or set out beside the figures. The cost of information must not exceed its value, the extra profit from better decisions.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1b-11", o: "a1b", type: "num", marks: 2, diff: 2,
@@ -552,7 +552,7 @@
         "Annual cost = $9,600 + $1,800 = $11,400."
       ],
       why: "The cost of information includes staff time as well as the systems used; it is the figure the report's value must exceed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1b-12", o: "a1b", type: "mc", marks: 2, diff: 3,
@@ -566,7 +566,7 @@
       answer: 1,
       wrong: { 0: "This divides the outlay by the average benefit of $55,000, ignoring the timing of the benefits.", 2: "This counts whole years only; the outlay is recovered part-way through year 3.", 3: "This divides the outlay by year 1's benefit as if it lasted every year." },
       why: "After two years $80,000 is recovered, leaving $50,000. Year 3 brings $70,000 evenly, so payback = 2 + 50/70 = 2.71, or 2.7 years.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1b-13", o: "a1b", type: "match", marks: 2, diff: 2,
@@ -580,7 +580,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 0],
       why: "Costs are largely quoted by suppliers, while benefits depend on how the system is used. Running costs continue for the system's life. Intangibles can be estimated, such as repeat sales from happier customers. Benefits come later and are less sure.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1b-14", o: "a1b", type: "mc", marks: 2, diff: 2,
@@ -594,7 +594,7 @@
       answer: 1,
       wrong: { 0: "Leaving it out undervalues the system; intangibles should be estimated where possible.", 2: "Faster answers come from the system, not from more staff; there is no reason to treat it as a cost.", 3: "The cost of hardware has no link with what the benefit is worth." },
       why: "An intangible benefit is best valued through its likely effect on cash flows, here the contribution from customers who would otherwise leave.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1b-15", o: "a1b", type: "num", marks: 2, diff: 2,
@@ -605,7 +605,7 @@
         "Net benefit = $30,000 - $18,000 = $12,000 a year."
       ],
       why: "The benefit is the annual holding cost saved, not the $250,000 of inventory released; the report's annual cost is set against it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1c-01", o: "a1c", type: "mc", marks: 2, diff: 1,
@@ -614,7 +614,7 @@
       answer: 3,
       wrong: { 0: "An intranet is for the organisation's own staff only.", 1: "A LAN is a network on one site; the question is who is allowed in.", 2: "A WAN links distant sites; it does not describe outsiders' controlled access." },
       why: "An extranet opens part of an organisation's private network to chosen outsiders such as suppliers or customers.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1c-02", o: "a1c", type: "match", marks: 2, diff: 2,
@@ -628,7 +628,7 @@
       cols: ["Internet", "Intranet", "Extranet", "Wireless technology"],
       answer: [1, 3, 0, 2],
       why: "Internal policies and forms for staff sit on the intranet. Working on tablets away from the office uses wireless links. Selling to the public uses the internet. Controlled access for brokers is an extranet.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1c-03", o: "a1c", type: "mr", marks: 2, diff: 2,
@@ -643,7 +643,7 @@
       answer: [0, 2],
       wrong: { 1: "Linking sites widens exposure to attack; it does not remove it.", 3: "Shared access makes passwords more important, not less.", 4: "Any network can fail; reliance on it is one of its risks." },
       why: "A network gives one shared version of the data and removes re-keying between sites; it brings security and reliance risks of its own.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1c-04", o: "a1c", type: "mc", marks: 2, diff: 1,
@@ -657,7 +657,7 @@
       answer: 1,
       wrong: { 0: "That is the internet.", 2: "Opening the network to chosen outsiders makes it an extranet.", 3: "That is a local area network; an intranet is defined by what it holds and who may use it." },
       why: "An intranet works like the internet but is private: only the organisation's own staff can reach it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1c-05", o: "a1c", type: "mc", marks: 2, diff: 2,
@@ -671,7 +671,7 @@
       answer: 3,
       wrong: { 0: "Paying as used turns a large outlay into a running cost: usually a benefit.", 1: "Access from anywhere supports flexible working: a benefit.", 2: "The provider taking care of updates saves in-house effort: a benefit." },
       why: "With cloud computing the data sits with an outside provider: a breach or a failure of its service hits Pelham, which still answers for its data.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1c-06", o: "a1c", type: "mc", marks: 2, diff: 2,
@@ -680,7 +680,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong and statement 1 is right.", 2: "Statement 2 is wrong: wireless links and portable devices increase security risks.", 3: "Statement 1 is right: an extranet opens chosen parts only." },
       why: "An extranet controls which parts outsiders can see. Wireless links can be intercepted and devices lost, so they need more security, such as encryption.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1c-07", o: "a1c", type: "mr", marks: 2, diff: 2,
@@ -695,7 +695,7 @@
       answer: [0, 1],
       wrong: { 2: "Portable devices are easily lost or stolen; that is a risk to manage.", 3: "Drivers must be trained to use the devices.", 4: "Recording deliveries does not by itself change the routes driven." },
       why: "Wireless technology gives real-time information from the field and a reliable record captured at the point of delivery.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1c-08", o: "a1c", type: "match", marks: 2, diff: 2,
@@ -709,7 +709,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 0],
       why: "LANs share resources on one site and intranets publish internal material. Customers use the public internet, not the staff-only intranet. A firewall filters traffic between a private network and the internet.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1c-09", o: "a1c", type: "mc", marks: 2, diff: 2,
@@ -723,7 +723,7 @@
       answer: 0,
       wrong: { 1: "Monthly results do not give live stock levels away from the office.", 2: "A head-office LAN does not reach staff at customers' premises.", 3: "Suppliers' access does not help the sales staff." },
       why: "Wireless technology lets staff on the move reach live systems, so orders can be checked against stock and confirmed on the spot.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1c-10", o: "a1c", type: "mc", marks: 2, diff: 2,
@@ -737,7 +737,7 @@
       answer: 1,
       wrong: { 0: "Staff handbooks and policies are typical intranet content.", 2: "Internal reports for managers are typical intranet content.", 3: "Internal forms are typical intranet content." },
       why: "An intranet is closed to outsiders. Selling to the public is done over the internet, through the company's website.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1c-11", o: "a1c", type: "mr", marks: 2, diff: 3,
@@ -752,7 +752,7 @@
       answer: [0, 2],
       wrong: { 1: "Printing at head office does nothing to protect remote connections.", 3: "Meetings help teamwork but do not secure the network.", 4: "Faster computers do not reduce security risk." },
       why: "Remote access exposes data in transit and to unauthorised log-in. Encryption protects data sent over the internet, and two-step log-in makes stolen passwords far less useful.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1c-12", o: "a1c", type: "mc", marks: 2, diff: 1,
@@ -761,7 +761,7 @@
       answer: 3,
       wrong: { 0: "A local area network covers one site.", 1: "A standalone computer is not linked to anything.", 2: "An extranet is about giving outsiders access, not linking the firm's own sites." },
       why: "A wide area network links sites that are far apart so they can share one database.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1c-13", o: "a1c", type: "mc", marks: 2, diff: 2,
@@ -770,7 +770,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also right: online reviews spread quickly to many readers.", 1: "Statement 1 is also right: the internet reaches customers anywhere.", 3: "Both statements are right." },
       why: "The internet widens a firm's market beyond its physical outlets, and it also makes praise and complaints public at once, so reputation needs more care, not less.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1c-14", o: "a1c", type: "mr", marks: 2, diff: 2,
@@ -785,7 +785,7 @@
       answer: [0, 3],
       wrong: { 1: "One shared set of data is a key benefit of networks.", 2: "Taking orders round the clock is a benefit of trading online.", 4: "Email and online contact are cheaper than post and phone: a benefit." },
       why: "Connected systems let malware spread and make the business depend on the network and its providers staying available.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1d-01", o: "a1d", type: "match", marks: 2, diff: 2,
@@ -799,7 +799,7 @@
       cols: ["Strategic planning", "Management control", "Operational control"],
       answer: [0, 2, 1, 0],
       why: "Long-term, external information about markets and competitors is strategic. Monthly comparisons with budget are management control. Tonight's bookings and rotas are operational.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1d-02", o: "a1d", type: "mc", marks: 2, diff: 1,
@@ -813,7 +813,7 @@
       answer: 0,
       wrong: { 1: "Detailed, internal, daily information serves operational control.", 2: "Strategic information is summarised and needed occasionally, not hourly.", 3: "Internal comparisons with budget serve management control." },
       why: "Strategic decisions look years ahead at markets, competitors and the economy, so they need summarised, largely external and uncertain, forward-looking information.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1d-03", o: "a1d", type: "mc", marks: 2, diff: 2,
@@ -822,7 +822,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong and statement 2 is right.", 2: "Statement 1 is wrong: strategic information is largely external.", 3: "Statement 2 is right: routine operational decisions follow set rules." },
       why: "Routine operational decisions follow rules that can be programmed, such as reordering at a set level. Strategic decisions need much external information on markets and competitors.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1d-04", o: "a1d", type: "mr", marks: 2, diff: 2,
@@ -837,7 +837,7 @@
       answer: [0, 2],
       wrong: { 1: "The five-year capital plan is strategic, for the board.", 3: "Industry demand forecasts serve strategic planning.", 4: "The share price is of no use for controlling a shift." },
       why: "Operational control needs detailed, real-time, internal information about the task in hand: output against target and breakdowns as they happen.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1d-05", o: "a1d", type: "mc", marks: 2, diff: 1,
@@ -846,7 +846,7 @@
       answer: 3,
       wrong: { 0: "Strategic planning sets the objectives and long-term direction.", 1: "Feed-forward control is a way of controlling, not one of Anthony's levels.", 2: "Operational control makes sure specific tasks are done." },
       why: "Anthony's middle level, management control, is about using resources efficiently and effectively to meet the objectives set at the strategic level.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1d-06", o: "a1d", type: "match", marks: 2, diff: 2,
@@ -860,7 +860,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Management control information is regular, mainly internal and compares actual with budget to keep resource use on track. One-off unstructured decisions are strategic.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1d-07", o: "a1d", type: "mc", marks: 2, diff: 2,
@@ -874,7 +874,7 @@
       answer: 1,
       wrong: { 0: "Current income by gym is internal control information about existing operations.", 2: "Staff rotas are operational information.", 3: "Cost variances are management control information." },
       why: "Entering a new market is a strategic, unstructured decision. It needs external, forward-looking information about demand, competitors and conditions in that market.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1d-08", o: "a1d", type: "mc", marks: 2, diff: 2,
@@ -888,7 +888,7 @@
       answer: 1,
       wrong: { 0: "Selling a business is a one-off strategic decision needing judgement.", 2: "Choosing a country is unstructured and strategic.", 3: "A surprise price war is new and needs judgement, so it is unstructured." },
       why: "A structured decision follows set rules. Reordering when stock falls to a set level can be written as a rule and automated.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1d-09", o: "a1d", type: "mr", marks: 2, diff: 2,
@@ -903,7 +903,7 @@
       answer: [0, 2],
       wrong: { 1: "Operational information is mainly internal.", 3: "It is factual and precise, about what is happening now.", 4: "It covers the very short term: today or this week." },
       why: "Operational control deals with day-to-day tasks, so it needs detailed, internal, precise information produced constantly or daily.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1d-10", o: "a1d", type: "mc", marks: 2, diff: 3,
@@ -917,7 +917,7 @@
       answer: 1,
       wrong: { 0: "Nothing suggests errors; the problem is fit to the users.", 2: "Supervisors need operational information, which can include costs; the issue is fit.", 3: "The board needs summarised strategic information, not more frequent detail." },
       why: "The board needs summarised, largely external information; managers need regular comparisons with budget; supervisors need detailed daily figures. One detailed monthly pack suits none of them.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1d-11", o: "a1d", type: "mc", marks: 2, diff: 2,
@@ -931,7 +931,7 @@
       answer: 0,
       wrong: { 1: "A merger is a strategic decision.", 2: "Assigning today's deliveries is operational control.", 3: "Mission and long-term goals are strategic planning." },
       why: "Management control is about allocating and using resources efficiently within the plan, such as moving budget between departments.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1d-12", o: "a1d", type: "match", marks: 2, diff: 3,
@@ -944,7 +944,7 @@
       cols: ["Strategic", "Management control", "Operational"],
       answer: [2, 0, 1],
       why: "Operational information is precise and current. Strategic information looks years ahead and is uncertain. Management control relies on regular departmental summaries.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1d-13", o: "a1d", type: "mr", marks: 2, diff: 2,
@@ -959,7 +959,7 @@
       answer: [0, 2],
       wrong: { 1: "Payroll records are an internal source.", 3: "The fixed asset register is an internal record.", 4: "Production records are internal." },
       why: "Strategic planning relies heavily on information from outside the organisation, such as official statistics and industry reports.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1d-14", o: "a1d", type: "mc", marks: 2, diff: 1,
@@ -968,7 +968,7 @@
       answer: 3,
       wrong: { 0: "Annual information is far too late for day-to-day tasks.", 1: "Quarterly figures suit strategic and management review.", 2: "Monthly reporting is typical of management control." },
       why: "Operational control is about today's tasks, so information is needed daily or in real time.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1e-01", o: "a1e", type: "match", marks: 2, diff: 2,
@@ -982,7 +982,7 @@
       cols: ["TPS", "MIS", "EIS", "ERP"],
       answer: [0, 2, 1, 3],
       why: "Recording routine transactions is a TPS. A summarised dashboard with external data and drill-down is an EIS. Regular summary reports against budget are an MIS. One integrated system across functions is ERP.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1e-02", o: "a1e", type: "mc", marks: 2, diff: 1,
@@ -996,7 +996,7 @@
       answer: 2,
       wrong: { 0: "An EIS summarises data drawn from other systems.", 1: "An MIS turns transaction data into reports; it relies on the TPS.", 3: "A CRM system draws heavily on sales transaction data." },
       why: "The TPS records the business's routine transactions; MIS and EIS reports are built from that data.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1e-03", o: "a1e", type: "mr", marks: 2, diff: 2,
@@ -1011,7 +1011,7 @@
       answer: [0, 2],
       wrong: { 1: "Recording invoices is done by the transaction processing system.", 3: "Supervisors' detailed reports are operational, not executive.", 4: "Controlling goods movements is an operational task." },
       why: "An EIS gives senior managers summarised internal and external information in an easy format, with drill-down to the detail when needed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1e-04", o: "a1e", type: "mc", marks: 2, diff: 2,
@@ -1025,7 +1025,7 @@
       answer: 3,
       wrong: { 0: "An EIS summarises information for executives; it does not join the operating systems.", 1: "CRM manages customer relationships; it does not integrate production and purchasing.", 2: "More reports do not stop the order being keyed four times." },
       why: "ERP joins the functions in one system with one database, so an order entered once updates sales, production plans, purchasing and the accounts.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1e-05", o: "a1e", type: "mc", marks: 2, diff: 1,
@@ -1039,7 +1039,7 @@
       answer: 0,
       wrong: { 1: "An EIS gives executives summaries, not one customer's history.", 2: "An MIS produces summary reports for managers, not single-customer records for service.", 3: "ERP integrates operating functions; the customer history for service is CRM's job." },
       why: "A CRM system holds every contact with each customer: purchases, complaints and offers, so staff can serve and keep them.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1e-06", o: "a1e", type: "match", marks: 2, diff: 2,
@@ -1053,7 +1053,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 0],
       why: "An MIS turns transaction data into regular summary and exception reports for management control. Unstructured strategic decisions are served by an EIS.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1e-07", o: "a1e", type: "mr", marks: 2, diff: 3,
@@ -1068,7 +1068,7 @@
       answer: [0, 2],
       wrong: { 1: "Entering data once is a main advantage of ERP.", 3: "One version of the truth is an advantage.", 4: "Faster reporting is an advantage of integrated data." },
       why: "ERP brings integration but is costly, slow to install, hard to change and ties the firm to one supplier.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1e-08", o: "a1e", type: "mc", marks: 2, diff: 2,
@@ -1077,7 +1077,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong and statement 1 is right.", 2: "Statement 2 is wrong: an EIS summarises; the TPS records.", 3: "Statement 1 is right: a TPS serves day-to-day operations." },
       why: "A TPS records routine transactions for operational staff. An EIS summarises data from other systems, with external information, for executives.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1e-09", o: "a1e", type: "mc", marks: 2, diff: 2,
@@ -1091,7 +1091,7 @@
       answer: 3,
       wrong: { 0: "The TPS records each sale but is not built for targeting customers.", 1: "An EIS gives summaries for strategic decisions, not targeted campaigns.", 2: "ERP joins operating functions; targeting customers is CRM's purpose." },
       why: "A CRM system analyses each customer's history so marketing can be targeted, here at lapsing customers with a known taste.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1e-10", o: "a1e", type: "mc", marks: 2, diff: 1,
@@ -1100,7 +1100,7 @@
       answer: 0,
       wrong: { 1: "Batch processing handles transactions in groups; it is not moving through levels of detail.", 2: "Data mining searches data for patterns; it is not moving from total to detail.", 3: "Integration joins systems; it is not a way of viewing figures." },
       why: "Drill-down, a feature of executive information systems, lets the user go from a summary to the more detailed figures that make it up.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1e-11", o: "a1e", type: "mc", marks: 2, diff: 2,
@@ -1114,7 +1114,7 @@
       answer: 3,
       wrong: { 0: "Budget against actual reports are typical MIS output.", 1: "Exception reports are typical MIS output.", 2: "Summary analyses of sales are typical MIS output." },
       why: "A till receipt records a single transaction: it is produced by the transaction processing system, not the MIS, which summarises transactions for managers.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1e-12", o: "a1e", type: "mr", marks: 2, diff: 2,
@@ -1129,7 +1129,7 @@
       answer: [0, 2],
       wrong: { 1: "Supplier invoices are purchase transactions, not customer relationships.", 3: "Payroll has nothing to do with customers.", 4: "Bank reconciliation is an accounting control, not a customer process." },
       why: "CRM keeps customers by following up problems and making offers based on their history.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1e-13", o: "a1e", type: "mc", marks: 2, diff: 3,
@@ -1138,7 +1138,7 @@
       answer: 3,
       wrong: { 0: "Statement 1 is wrong: ERP's point is one shared database for all functions.", 1: "Statement 2 is wrong: ERP still records transactions, within one integrated system.", 2: "Both statements are wrong." },
       why: "ERP joins the functions around one database, and it still has to record every transaction: it simply does so once, in one place, for every function to use.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1e-14", o: "a1e", type: "match", marks: 2, diff: 2,
@@ -1152,7 +1152,7 @@
       cols: ["TPS", "MIS", "EIS", "CRM"],
       answer: [0, 3, 2, 1],
       why: "Booking in goods records a transaction (TPS). Following up customers uses CRM. The board's summary with external market data is an EIS. Regular budget reports come from the MIS.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1e-15", o: "a1e", type: "mc", marks: 2, diff: 2,
@@ -1166,7 +1166,7 @@
       answer: 1,
       wrong: { 0: "Recording accuracy depends on the TPS, not the EIS.", 2: "An EIS depends on the TPS for its internal data.", 3: "More detail would overload a managing director; an EIS summarises." },
       why: "Strategic decisions need summarised internal and external information, easy to reach, with the option to look into detail: what an EIS provides.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [
@@ -1198,7 +1198,7 @@
           answer: 0,
           wrong: { 1: "One database across all functions is more than transaction processing, and a board dashboard is not CRM.", 2: "An MIS produces regular reports; one database across functions is ERP, and the board dashboard is an EIS.", 3: "Neither part is mainly about customers, and a dashboard with drill-down and market data is an EIS." },
           why: "One system with one database for every function is ERP. A board dashboard of summarised internal and external figures with drill-down is an executive information system.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-a1-01-2", type: "num", marks: 2, diff: 2,
@@ -1210,7 +1210,7 @@
             "Payback = $250,000 ÷ $80,000 = 3.125, or 3.1 years."
           ],
           why: "Payback uses the relevant outlay (the sunk feasibility study left out) divided by the net annual benefit after running costs.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-a1-01-3", type: "mc", marks: 2, diff: 2,
@@ -1219,7 +1219,7 @@
           answer: 0,
           wrong: { 1: "This deducts the sunk feasibility study as well.", 2: "This leaves out the annual licence and support cost.", 3: "This leaves out the data conversion and training cost." },
           why: "Net benefit = 5 x $80,000 - $250,000 = $400,000 - $250,000 = $150,000. The feasibility study is sunk and left out.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-a1-01-4", type: "mr", marks: 2, diff: 2,
@@ -1234,7 +1234,7 @@
           answer: [1, 3],
           wrong: { 0: "Staff savings are measured in the figures: tangible.", 2: "Holding cost savings are measured in money: tangible.", 4: "Licence costs saved are cash amounts: tangible." },
           why: "Better decisions and a single agreed version of the figures are real gains but hard to value in money.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-a1-01-5", type: "match", marks: 2, diff: 2,
@@ -1248,10 +1248,10 @@
           cols: ["True", "False"],
           answer: [1, 0, 0, 1],
           why: "The board needs summarised, largely external information; 90 pages of transactions overload it. Competitor and market data come from outside. Operational managers need detailed, frequent data. A dashboard summarises, with drill-down for detail.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   cr: []

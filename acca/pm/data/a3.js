@@ -127,7 +127,7 @@
         { h: "Diagnostic", t: "**Why did it happen?** Digging into causes: drill-down, comparing groups, correlation, root-cause analysis of a variance or a fall in sales." },
         { h: "Predictive", t: "**What is likely to happen?** Models that use past patterns to forecast: regression, time series, machine learning, such as demand next month or which customers will leave." },
         { h: "Prescriptive", t: "**What should we do?** Recommending the best action by testing options against a goal: optimisation, simulation, automated recommendations." },
-        { h: "Rising value and difficulty", t: "Each kind builds on the one before. Moving from descriptive to prescriptive needs more data, skill and technology, and gives more value for decisions." },
+        { h: "Rising value and difficulty", t: "Moving from descriptive to prescriptive needs more data, skill and technology, and gives more value for decisions." },
         { h: "Hindsight to foresight", t: "Descriptive and diagnostic analytics look **back** (hindsight and insight). Predictive and prescriptive look **forward** (foresight) and support planning." },
         { h: "Telling them apart", t: "Ask what question the analysis answers. A forecast alone is predictive; a forecast that leads to a recommended action is prescriptive." }
       ],
@@ -216,7 +216,7 @@
       cols: ["Volume", "Velocity", "Variety", "Veracity"],
       answer: [1, 2, 3, 0],
       why: "Readings that must be handled as they arrive are velocity. Tables, emails and video are variety. Incomplete and duplicated answers are a veracity problem. Billions of records are volume.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3a-02", o: "a3a", type: "mc", marks: 2, diff: 1,
@@ -225,7 +225,7 @@
       answer: 1,
       wrong: { 0: "Volume is the amount of data; the point here is the speed of handling it.", 2: "Variety is the range of forms; card payments are one form.", 3: "Value is what the data is worth; the feature described is speed." },
       why: "Velocity is the speed at which data arrives and must be processed, here in real time as each payment is made.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3a-03", o: "a3a", type: "mc", marks: 2, diff: 1,
@@ -234,7 +234,7 @@
       answer: 2,
       wrong: { 0: "Variety is the range of forms data takes.", 1: "Volume is the amount of data.", 3: "Velocity is the speed of data." },
       why: "Veracity asks whether data can be trusted; poor veracity leads to wrong conclusions.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3a-04", o: "a3a", type: "mr", marks: 2, diff: 2,
@@ -249,7 +249,7 @@
       answer: [0, 2],
       wrong: { 1: "A table with set fields is structured data.", 3: "A payroll file in set fields is structured data.", 4: "Codes and quantities in columns are structured." },
       why: "Unstructured data has no set fields: free text and voice recordings must be analysed differently from tables.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3a-05", o: "a3a", type: "mc", marks: 2, diff: 2,
@@ -258,7 +258,7 @@
       answer: 3,
       wrong: { 0: "Five years of clicks is a large volume.", 1: "The issue is not the range of data forms.", 2: "The issue is not the speed of the data." },
       why: "Value comes only when data is turned into better decisions or actions. Data stored but never used is a cost with no value.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3a-06", o: "a3a", type: "match", marks: 2, diff: 2,
@@ -272,7 +272,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 1, 0],
       why: "Velocity is speed. Variety is the range of forms; accuracy is veracity. Volume does not guarantee value. Fake reviews make the data less trustworthy, lowering veracity.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3a-07", o: "a3a", type: "mc", marks: 2, diff: 2,
@@ -281,7 +281,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong and statement 1 is right.", 2: "Statement 2 is wrong: big data is also defined by speed, variety and the other Vs.", 3: "Statement 1 is right: variety covers unstructured forms." },
       why: "Big data is described by several features together, not size alone. Variety includes unstructured forms such as text, images and video.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3a-08", o: "a3a", type: "mc", marks: 2, diff: 2,
@@ -290,7 +290,7 @@
       answer: 1,
       wrong: { 0: "Duplicates add to volume, but the harm is to trust in the data.", 2: "Velocity is about speed, not duplicates.", 3: "Variety is about forms of data." },
       why: "Duplicates make counts and customer analysis wrong, so the data is less trustworthy: a veracity problem.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3a-09", o: "a3a", type: "mr", marks: 2, diff: 2,
@@ -305,7 +305,7 @@
       answer: [0, 1],
       wrong: { 2: "An annual survey arrives once a year: slow, not high velocity.", 3: "An archive is about volume; it is not arriving fast.", 4: "Quarterly accounts arrive four times a year." },
       why: "Velocity is the speed at which data arrives and must be handled. Live social media mentions and clicks analysed as they happen are high-velocity streams.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3a-10", o: "a3a", type: "mc", marks: 2, diff: 1,
@@ -314,7 +314,7 @@
       answer: 0,
       wrong: { 1: "The readings are all one form of data.", 2: "Nothing is said about their accuracy.", 3: "Nothing is said about what they are worth." },
       why: "Two million readings every half hour add up to a very large amount of data: volume.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3a-11", o: "a3a", type: "mc", marks: 2, diff: 2,
@@ -323,7 +323,7 @@
       answer: 2,
       wrong: { 0: "The issue is not speed of arrival.", 1: "Value is the hoped-for result, not the challenge added.", 3: "The main new difficulty is the different forms of data, not the amount." },
       why: "Photos and free-text posts are unstructured and differ from booking tables, so combining them is a variety challenge.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3a-12", o: "a3a", type: "mc", marks: 2, diff: 3,
@@ -337,7 +337,7 @@
       answer: 2,
       wrong: { 0: "This describes velocity, a feature of big data.", 1: "This describes variety, a feature of big data.", 3: "This describes volume, a feature of big data." },
       why: "Size does not make data reliable; veracity is a separate question, and large data sets often have serious quality problems.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3a-13", o: "a3a", type: "match", marks: 2, diff: 2,
@@ -350,7 +350,7 @@
       cols: ["Variety", "Veracity", "Value"],
       answer: [2, 0, 1],
       why: "Lower claims from better pricing is value. Forms, photos and recordings are variety. Faulty readings reduce trust in the data: veracity.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3a-14", o: "a3a", type: "mc", marks: 2, diff: 2,
@@ -364,7 +364,7 @@
       answer: 1,
       wrong: { 0: "Some big data is confidential, but that is not why the tools fail.", 2: "Big data includes numbers as well as other forms.", 3: "Where data is held is not what defines big data." },
       why: "Big data is too large, too fast and too varied for traditional tools, which is why it needs new storage and analysis methods.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-01", o: "a3b", type: "match", marks: 2, diff: 2,
@@ -378,7 +378,7 @@
       cols: ["Data", "Information", "Knowledge", "Wisdom"],
       answer: [0, 1, 2, 3],
       why: "Raw transactions are data; the sorted report is information; understanding the pattern is knowledge; judging what to do about it is wisdom.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-02", o: "a3b", type: "mc", marks: 2, diff: 1,
@@ -387,7 +387,7 @@
       answer: 1,
       wrong: { 0: "Wisdom sits at the top: smallest in volume and highest in value.", 2: "Information is the second level, built from data.", 3: "Knowledge is the third level." },
       why: "Raw data forms the broad base, which is processed into information, then knowledge and finally wisdom at the top.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-03", o: "a3b", type: "mc", marks: 2, diff: 2,
@@ -396,7 +396,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong and statement 1 is right.", 2: "Statement 2 is wrong: wisdom depends on human judgement.", 3: "Statement 1 is right: a lot of data supports a little wisdom." },
       why: "Each level up is smaller and worth more. Systems help most at the lower levels; wisdom needs managers' experience and judgement.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-04", o: "a3b", type: "mc", marks: 2, diff: 2,
@@ -405,7 +405,7 @@
       answer: 2,
       wrong: { 0: "Data is raw, with no meaning attached.", 1: "Information would be the late-delivery rate itself; this explains a pattern behind it.", 3: "Wisdom would be the judgement about what to do, such as hiring drivers." },
       why: "Knowledge is information understood well enough to know patterns and causes, as here.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-05", o: "a3b", type: "mc", marks: 2, diff: 1,
@@ -414,7 +414,7 @@
       answer: 0,
       wrong: { 1: "Knowledge goes further, understanding patterns and causes.", 2: "Wisdom is judgement about what to do.", 3: "Data is raw, before processing." },
       why: "Processing raw data and putting it in context turns it into information.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-06", o: "a3b", type: "mr", marks: 2, diff: 2,
@@ -429,7 +429,7 @@
       answer: [0, 1],
       wrong: { 2: "The pyramid shows the opposite: data must be processed and understood; quantity alone does not make wisdom.", 3: "The pyramid is not about storage methods.", 4: "Access to data is a security matter, not what the pyramid shows." },
       why: "The pyramid shows data turned into ever more valuable forms: raw data is the start, and value comes from moving it up towards wise decisions.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-07", o: "a3b", type: "match", marks: 2, diff: 2,
@@ -443,7 +443,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 0],
       why: "Wisdom is the smallest level, at the top. Information gives data meaning, knowledge adds understanding of patterns and causes, and each step up relies more on people.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-08", o: "a3b", type: "mc", marks: 2, diff: 2,
@@ -452,7 +452,7 @@
       answer: 3,
       wrong: { 0: "Data is raw entry records.", 1: "Information is the processed attendance figures.", 2: "Knowledge is the understanding about commuters; the decision applies it." },
       why: "Wisdom is applying knowledge with judgement to decide what to do: here, changing opening hours.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-09", o: "a3b", type: "mc", marks: 2, diff: 2,
@@ -466,7 +466,7 @@
       answer: 1,
       wrong: { 0: "Millions of readings is plenty of data.", 2: "Without information and knowledge there can be no wisdom.", 3: "A wide base of data is the normal shape." },
       why: "Value comes from processing data into information and understanding it as knowledge. Readings that are only stored stay at the bottom of the pyramid.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-10", o: "a3b", type: "mc", marks: 2, diff: 1,
@@ -480,7 +480,7 @@
       answer: 0,
       wrong: { 1: "A labelled chart of averages has been processed and given meaning.", 2: "A comparison with budget is processed information.", 3: "A cost per square metre by site is processed information." },
       why: "Raw readings with no context are data. The other items have been processed and given meaning for a user.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-11", o: "a3b", type: "mr", marks: 2, diff: 3,
@@ -495,7 +495,7 @@
       answer: [0, 1],
       wrong: { 2: "Wisdom depends on judgement; it cannot be bought as software.", 3: "Knowledge is understanding, not more information.", 4: "Value rises as data moves up." },
       why: "Processing data into information is largely done by systems; at the top, judgement based on experience decides what to do.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-12", o: "a3b", type: "mc", marks: 2, diff: 3,
@@ -509,7 +509,7 @@
       answer: 2,
       wrong: { 0: "This is accurate: the base is widest.", 1: "This is accurate: value rises going up.", 3: "This is accurate: data is the base." },
       why: "The order from the base is data, information, knowledge, wisdom, so knowledge sits above information, not below it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-13", o: "a3b", type: "mc", marks: 2, diff: 2,
@@ -518,7 +518,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong and statement 1 is right.", 2: "Statement 2 is wrong: an unsorted list is raw data.", 3: "Statement 1 is right: sorting by store and week gives the data meaning." },
       why: "Sorting complaints by store and week makes information. An unsorted list of complaints is data, at the base of the pyramid.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-14", o: "a3b", type: "mc", marks: 2, diff: 1,
@@ -527,7 +527,7 @@
       answer: 3,
       wrong: { 0: "Knowledge is smaller than the information it comes from.", 1: "Information is a summary of a larger body of data.", 2: "Wisdom is the smallest level." },
       why: "Data forms the wide base: a great deal of it supports a little wisdom.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3c-01", o: "a3c", type: "match", marks: 2, diff: 2,
@@ -541,7 +541,7 @@
       cols: ["Association", "Classification", "Clustering", "Forecasting"],
       answer: [0, 1, 2, 3],
       why: "Items bought together are association. Sorting into known bands is classification. Finding new groups is clustering. Estimating future values is forecasting.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3c-02", o: "a3c", type: "mc", marks: 2, diff: 1,
@@ -550,7 +550,7 @@
       answer: 0,
       wrong: { 1: "Predictive maintenance forecasts machine failures.", 2: "Data cleansing corrects errors in data.", 3: "Target costing works back from a price to a cost; it does not move prices with demand." },
       why: "Dynamic pricing uses live data on demand and competitors to change prices frequently.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3c-03", o: "a3c", type: "mr", marks: 2, diff: 2,
@@ -565,7 +565,7 @@
       answer: [0, 1],
       wrong: { 2: "Staff still carry out the repairs; analysis tells them when.", 3: "Sensor data does not change what the machines cost to buy.", 4: "Parts still wear; analysis predicts when." },
       why: "Predictive maintenance forecasts failures from sensor data, so parts are replaced in time and unplanned downtime falls.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3c-04", o: "a3c", type: "mc", marks: 2, diff: 2,
@@ -579,7 +579,7 @@
       answer: 3,
       wrong: { 0: "Copying off-site is a backup.", 1: "Entering data is input, not mining.", 2: "Deleting data is records management." },
       why: "Data mining uses software to dig through large data sets for patterns and relationships that were not known before.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3c-05", o: "a3c", type: "mc", marks: 2, diff: 2,
@@ -593,7 +593,7 @@
       answer: 3,
       wrong: { 0: "Wider distribution does not improve the forecast.", 1: "Keeping data does nothing unless it is analysed.", 2: "A flat increase ignores the patterns the data could reveal." },
       why: "Analysing past sales with drivers such as weather and events gives more accurate, detailed demand forecasts for the budget.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3c-06", o: "a3c", type: "match", marks: 2, diff: 2,
@@ -607,7 +607,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 1, 0],
       why: "Real-time analysis can flag unusual transactions. Big data helps operations, pricing, risk and performance measurement too. Clustering finds new groups; sorting into known groups is classification. Analytics gives richer, timelier measures.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3c-07", o: "a3c", type: "mr", marks: 2, diff: 2,
@@ -622,7 +622,7 @@
       answer: [0, 1],
       wrong: { 2: "Analytics improves budgets; it does not replace them.", 3: "Big data increases the importance of complying with data protection law.", 4: "Forecasts reduce uncertainty but never remove it." },
       why: "Insight from a firm's own data is hard for rivals to copy, and knowing each customer allows personalised offers that build loyalty.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3c-08", o: "a3c", type: "mc", marks: 2, diff: 1,
@@ -631,7 +631,7 @@
       answer: 1,
       wrong: { 0: "Predictive maintenance concerns machines.", 2: "There is no inventory being controlled.", 3: "Nothing here is about spotting fraud." },
       why: "Using patterns in viewing data to suggest what each viewer is likely to enjoy is personalisation, which raises use and loyalty.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3c-09", o: "a3c", type: "mc", marks: 2, diff: 3,
@@ -640,7 +640,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also right: that is what association finds.", 1: "Statement 1 is also right: classification uses known groups.", 3: "Both statements describe the techniques correctly." },
       why: "Classification puts each case into a known group (such as risk bands); association finds things that go together (such as items in one basket).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3c-10", o: "a3c", type: "mc", marks: 2, diff: 2,
@@ -654,7 +654,7 @@
       answer: 1,
       wrong: { 0: "Storing forms longer does not reduce claims costs.", 2: "More emails do not detect anything.", 3: "A printed list of all claims overloads readers and finds nothing." },
       why: "Analytics can compare each claim with patterns of known frauds and flag suspicious ones for investigation, cutting fraudulent payouts.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3c-11", o: "a3c", type: "mr", marks: 2, diff: 2,
@@ -669,7 +669,7 @@
       answer: [0, 1],
       wrong: { 2: "Costs still have to be recorded; analytics uses them.", 3: "Analytics cannot make a film people do not want profitable.", 4: "Analytics may help keep customers, but cannot stop them choosing rivals." },
       why: "Big data gives detailed, timely performance measures and supports pricing that reflects demand, both core uses for management accountants.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3c-12", o: "a3c", type: "mc", marks: 2, diff: 2,
@@ -683,7 +683,7 @@
       answer: 3,
       wrong: { 0: "Finding products bought together is association, a typical use.", 1: "Grouping shoppers is clustering, a typical use.", 2: "Forecasting demand from patterns is a typical use." },
       why: "Paying invoices is routine transaction processing, not searching data for patterns.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3c-13", o: "a3c", type: "mc", marks: 2, diff: 2,
@@ -697,16 +697,16 @@
       answer: 2,
       wrong: { 0: "Route planning does not prevent breakdowns.", 1: "Drivers are still needed; their routes are better.", 3: "Better routes cut costs; they do not by themselves raise prices." },
       why: "Optimising routes with data cuts mileage and time, saving fuel and labour, and makes deliveries more reliable.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
-      id: "a3c-14", o: "a3c", type: "mc", marks: 2, diff: 1,
-      stem: "Grouping cases with similar features together, without deciding the groups in advance, is the data mining technique called ________. Which word correctly completes this sentence?",
-      options: ["association", "classification", "clustering", "forecasting"],
-      answer: 2,
-      wrong: { 0: "Association finds items that occur together.", 1: "Classification uses groups decided in advance.", 3: "Forecasting estimates future values." },
-      why: "Clustering lets the data reveal its own groups, such as customer segments nobody had defined.",
-      rev: []
+      id: "a3c-14", o: "a3c", type: "mc", marks: 2, diff: 2,
+      stem: "Data mining at Glenrose Bank Ltd finds that customers who open a savings account and then take out a loan within a year usually go on to ask for a credit card within the next six months. Which data mining technique has found this pattern?",
+      options: ["Association", "Sequence analysis", "Classification", "Clustering"],
+      answer: 1,
+      wrong: { 0: "Association finds items that occur together at one time, such as in one basket; here the events follow one another in order.", 2: "Classification sorts cases into groups decided in advance; no groups are being assigned.", 3: "Clustering finds new groups of similar customers; this finds an order of events." },
+      why: "Sequence analysis finds events that tend to follow one another over time, so the bank can offer the next product at the right moment.",
+      rev: ["fact"]
     },
     {
       id: "a3d-01", o: "a3d", type: "match", marks: 2, diff: 2,
@@ -720,7 +720,7 @@
       cols: ["Descriptive", "Diagnostic", "Predictive", "Prescriptive"],
       answer: [0, 1, 2, 3],
       why: "Showing what happened is descriptive; finding why is diagnostic; forecasting is predictive; recommending the best action is prescriptive.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3d-02", o: "a3d", type: "mc", marks: 2, diff: 1,
@@ -729,7 +729,7 @@
       answer: 3,
       wrong: { 0: "Descriptive analytics shows what happened.", 1: "Prescriptive analytics recommends what to do.", 2: "Predictive analytics forecasts what is likely to happen." },
       why: "Diagnostic analytics digs into data to find the causes of what descriptive analytics has shown.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3d-03", o: "a3d", type: "mc", marks: 2, diff: 2,
@@ -738,7 +738,7 @@
       answer: 2,
       wrong: { 0: "Descriptive analytics reports what has happened.", 1: "Diagnostic analytics explains past events.", 3: "Prescriptive analytics would recommend actions, such as which customers to chase first." },
       why: "Estimating what is likely to happen from past patterns is predictive analytics.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3d-04", o: "a3d", type: "mc", marks: 2, diff: 2,
@@ -747,7 +747,7 @@
       answer: 3,
       wrong: { 0: "Statement 1 is wrong: a variance report shows what happened, which is descriptive.", 1: "Statement 2 is wrong: predictions are estimates, with uncertainty.", 2: "Both statements are wrong." },
       why: "A variance report describes past results. Predictive analytics gives what is likely, not what is certain.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3d-05", o: "a3d", type: "mr", marks: 2, diff: 2,
@@ -756,7 +756,7 @@
       answer: [2, 3],
       wrong: { 0: "Descriptive analytics summarises the past.", 1: "Diagnostic analytics explains the past." },
       why: "Predictive analytics forecasts what is likely; prescriptive recommends what to do. Both support future decisions.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3d-06", o: "a3d", type: "mc", marks: 2, diff: 2,
@@ -765,7 +765,7 @@
       answer: 0,
       wrong: { 1: "Diagnostic analytics explains why something happened.", 2: "Descriptive analytics reports what happened.", 3: "Predictive analytics forecasts; this model goes further and recommends an action." },
       why: "Recommending the best course of action to meet a goal, here the lowest cost, is prescriptive analytics.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3d-07", o: "a3d", type: "match", marks: 2, diff: 2,
@@ -774,12 +774,12 @@
         "Descriptive analytics is the most common kind.",
         "Prescriptive analytics usually needs the most data, skill and technology.",
         "Diagnostic analytics recommends the action to take.",
-        "Each kind of analytics builds on the one before."
+        "Predictive analytics looks forward rather than back."
       ],
       cols: ["True", "False"],
       answer: [0, 0, 1, 0],
-      why: "Most reports are descriptive. Prescriptive analytics is the most demanding. Diagnostic analytics explains causes; recommending action is prescriptive. Each kind builds on the one before.",
-      rev: []
+      why: "Most reports are descriptive. Prescriptive analytics is the most demanding. Diagnostic analytics explains causes; recommending action is prescriptive. Predictive analytics forecasts what is likely, so it looks forward.",
+      rev: ["fact"]
     },
     {
       id: "a3d-08", o: "a3d", type: "mc", marks: 2, diff: 1,
@@ -788,7 +788,7 @@
       answer: 1,
       wrong: { 0: "Diagnostic analytics explains why.", 2: "Predictive analytics forecasts.", 3: "Prescriptive analytics recommends." },
       why: "Descriptive analytics answers 'What happened?' through reports, dashboards, totals and averages.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3d-09", o: "a3d", type: "mc", marks: 2, diff: 3,
@@ -802,7 +802,7 @@
       answer: 0,
       wrong: { 1: "Finding the cause is diagnostic; nothing is forecast.", 2: "Reporting the overrun is descriptive, and no action is recommended.", 3: "Nothing is forecast or recommended; both steps look back." },
       why: "Reporting the 9% overrun says what happened (descriptive); tracing it to night-shift overtime explains why (diagnostic).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3d-10", o: "a3d", type: "mc", marks: 2, diff: 2,
@@ -816,7 +816,7 @@
       answer: 1,
       wrong: { 0: "Recommending an order quantity is prescriptive.", 2: "Suggesting the best rota is prescriptive.", 3: "Advising the best price is prescriptive." },
       why: "A demand estimate says what is likely to happen; the others recommend what to do, which is prescriptive.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3d-11", o: "a3d", type: "mr", marks: 2, diff: 2,
@@ -831,7 +831,7 @@
       answer: [0, 1],
       wrong: { 2: "A chart of past occupancy shows what happened: descriptive.", 3: "A forecast is predictive.", 4: "Recommending rates is prescriptive." },
       why: "Diagnostic analytics looks for the causes behind results, such as what drives low ratings or falling occupancy.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3d-12", o: "a3d", type: "mc", marks: 2, diff: 2,
@@ -845,7 +845,7 @@
       answer: 2,
       wrong: { 0: "This is accurate: descriptive is the simplest.", 1: "This is accurate: predictive estimates the likely future.", 3: "This is accurate: diagnostic explains why." },
       why: "Prescriptive analytics is the most demanding and the least commonly used; descriptive is the most common.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3d-13", o: "a3d", type: "match", marks: 2, diff: 2,
@@ -858,7 +858,7 @@
       cols: ["Diagnostic", "Predictive", "Prescriptive"],
       answer: [1, 2, 0],
       why: "Who is likely to leave is a forecast (predictive). Which offer to make is a recommendation (prescriptive). Why more left is a search for causes (diagnostic).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3d-14", o: "a3d", type: "mc", marks: 2, diff: 3,
@@ -867,7 +867,7 @@
       answer: 3,
       wrong: { 0: "Descriptive analytics only shows past prices and sales.", 1: "Diagnostic analytics explains past results but recommends nothing.", 2: "Predictive analytics forecasts demand but stops short of recommending a price." },
       why: "Prescriptive analytics recommends the best action to reach a goal, such as the price that maximises profit.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3e-01", o: "a3e", type: "mr", marks: 2, diff: 2,
@@ -882,7 +882,7 @@
       answer: [0, 1],
       wrong: { 2: "The challenge with big data is usually too much, not too little.", 3: "Software needs regular updating, which is a cost.", 4: "Customers often object to being tracked; this is a risk, not a help." },
       why: "Analysts are scarce and expensive, and legacy systems often hold data in forms that are hard to combine.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3e-02", o: "a3e", type: "mc", marks: 2, diff: 2,
@@ -896,7 +896,7 @@
       answer: 1,
       wrong: { 0: "Nothing suggests too little data.", 2: "Car parks can be worthwhile; the issue is whether they cause sales.", 3: "Analysing store data on parking does not involve personal data." },
       why: "Larger out-of-town stores may have both more parking and more sales. Correlation is not causation; the cause must be tested before spending.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3e-03", o: "a3e", type: "match", marks: 2, diff: 2,
@@ -910,7 +910,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Valuable data attracts attack. Lawful but intrusive uses can still damage trust. Poor data gives wrong answers whatever the method. Findings still need judgement.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3e-04", o: "a3e", type: "mc", marks: 2, diff: 2,
@@ -924,7 +924,7 @@
       answer: 3,
       wrong: { 0: "Storage cost is not raised by this pricing practice.", 1: "Velocity is about the speed of data, not how it is used.", 2: "The issue is how the data is used, not how much there is." },
       why: "Using data to exploit vulnerable customers may be lawful but unfair; if it becomes known it damages trust and reputation.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3e-05", o: "a3e", type: "mc", marks: 2, diff: 1,
@@ -938,7 +938,7 @@
       answer: 3,
       wrong: { 0: "Data breaches are a major risk of holding large data sets.", 1: "Spurious patterns are a real risk in huge data sets.", 2: "Fines for misusing personal data are a real risk." },
       why: "Better pricing decisions are a benefit of big data, not a risk.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3e-06", o: "a3e", type: "mr", marks: 2, diff: 2,
@@ -953,7 +953,7 @@
       answer: [0, 1],
       wrong: { 2: "More data from unchecked sources can make quality worse.", 3: "Separate versions lead to conflicting figures.", 4: "Removing checks increases errors." },
       why: "Data governance (clear rules, owners and checks) and data cleansing improve veracity, so conclusions can be trusted.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3e-07", o: "a3e", type: "mc", marks: 2, diff: 2,
@@ -962,7 +962,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also right: lawful tracking can still upset customers.", 1: "Statement 1 is also right: big data projects are costly and need a business case.", 3: "Both statements are right." },
       why: "Big data is expensive and its benefits uncertain, so it needs a cost-benefit case. Lawful data collection can still feel intrusive and lose customers' trust.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3e-08", o: "a3e", type: "mc", marks: 2, diff: 2,
@@ -976,7 +976,7 @@
       answer: 2,
       wrong: { 0: "Many big data projects fail to deliver; none pays for itself automatically.", 1: "Intangible benefits count but should be estimated, not ignored.", 3: "Skipping data protection checks would break the law." },
       why: "Big data projects are costly and uncertain, so benefits should be estimated as far as possible and a small pilot used to test them before full spending.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3e-09", o: "a3e", type: "mc", marks: 2, diff: 1,
@@ -985,7 +985,7 @@
       answer: 1,
       wrong: { 0: "Phishing tricks people into giving away details.", 2: "Encryption is a protection; ransomware misuses it against the owner.", 3: "A firewall filters network traffic." },
       why: "Ransomware encrypts or locks data and demands a ransom; off-site backups and good security reduce the risk.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3e-10", o: "a3e", type: "match", marks: 2, diff: 2,
@@ -1004,7 +1004,7 @@
       ],
       answer: [0, 1, 2, 3],
       why: "Security controls guard against theft; testing causes guards against spurious patterns; consent and purpose limits address privacy; skills gaps need recruitment and training.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3e-11", o: "a3e", type: "mc", marks: 2, diff: 3,
@@ -1018,7 +1018,7 @@
       answer: 1,
       wrong: { 0: "Whether data is structured has nothing to do with managers' trust.", 2: "Distrust does not reduce data collected.", 3: "Accuracy is not a risk; ignoring accurate findings is." },
       why: "Analytics creates value only if its findings change decisions. A culture that ignores them wastes the investment.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3e-12", o: "a3e", type: "mr", marks: 2, diff: 3,
@@ -1033,7 +1033,7 @@
       answer: [0, 1],
       wrong: { 2: "Algorithms are usually faster than people; speed is not the risk.", 3: "It needs data, which is the source of the bias risk.", 4: "Automated decisions can increase legal risk, not remove it." },
       why: "A model trained on biased past decisions repeats the bias, and decisions nobody can explain raise ethical, legal and reputational risks.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3e-13", o: "a3e", type: "mc", marks: 2, diff: 2,
@@ -1047,7 +1047,7 @@
       answer: 2,
       wrong: { 0: "More data adds to overload unless it is focused.", 1: "Sending everything is what causes overload.", 3: "Well-designed dashboards reduce overload." },
       why: "Analysis focused on the decisions that matter, with summaries and exceptions, keeps the useful information from being buried.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3e-14", o: "a3e", type: "mc", marks: 2, diff: 1,
@@ -1061,7 +1061,7 @@
       answer: 2,
       wrong: { 0: "Sharing personal data with competitors would usually break the law.", 1: "Data should be kept no longer than needed, not for a fixed long period.", 3: "Publishing personal data would breach privacy." },
       why: "Data protection law limits the use of personal data to lawful, stated purposes, and requires it to be kept secure and no longer than needed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3e-15", o: "a3e", type: "mc", marks: 2, diff: 2,
@@ -1070,14 +1070,14 @@
       answer: 3,
       wrong: { 0: "Statement 1 is wrong: big data costs are high and uncertain.", 1: "Statement 2 is wrong: more data is a larger target.", 2: "Both statements are wrong." },
       why: "Storage, software and skills make big data costly, and its benefits uncertain. The more valuable data a firm holds, the more it attracts attack.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [
     {
       id: "mtq-a3-01", area: "a",
       o: ["a3a", "a3b", "a3c", "a3d", "a3e"],
-      scenario: "Brightwater Grocers Ltd runs 60 food stores and a delivery website. It holds five years of till and loyalty-card data, website clicks, delivery-van location data sent every few seconds, and thousands of customer reviews and emails. Some loyalty records are duplicated. Its new analytics team has already shown that sales of salads rise sharply in hot weather, and has built a model that recommends how much fresh produce each store should order each day to keep waste lowest. The board is keen to go further, but Olga, the finance director, is worried about cost, customer privacy and the security of the data.",
+      scenario: "Brightwater Grocers Ltd runs 60 food stores and a delivery website. It holds five years of till and loyalty-card data, website clicks, delivery-van location data sent every few seconds, and thousands of customer reviews and emails. Some loyalty records are duplicated. Its new analytics team has already linked the till data with weather records and established why salad sales jump on some days: hot weather drives them up. It has also built a model that recommends how much fresh produce each store should order each day to keep waste lowest. The board is keen to go further, but Olga, the finance director, is worried about cost, customer privacy and the security of the data.",
       items: [
         {
           id: "mtq-a3-01-1", type: "match", marks: 2, diff: 2,
@@ -1091,7 +1091,7 @@
           cols: ["Volume", "Velocity", "Variety", "Veracity"],
           answer: [1, 2, 3, 0],
           why: "Frequent real-time location data is velocity. Free text alongside tables is variety. Duplicates harm trust in the data: veracity. Years of records are volume.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-a3-01-2", type: "mc", marks: 2, diff: 2,
@@ -1100,16 +1100,16 @@
           answer: 3,
           wrong: { 0: "Descriptive analytics reports what happened.", 1: "Diagnostic analytics explains why something happened.", 2: "The model goes beyond forecasting demand: it recommends the order to place." },
           why: "Recommending the action that meets a goal, here the order that keeps waste lowest, is prescriptive analytics.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-a3-01-3", type: "mc", marks: 2, diff: 2,
-          stem: "In the big data pyramid, at which level is the team's finding that salad sales rise sharply in hot weather?",
+          stem: "In the big data pyramid, at which level is the team's understanding that hot weather is what drives salad sales up?",
           options: ["Data", "Information", "Knowledge", "Wisdom"],
           answer: 2,
-          wrong: { 0: "Data would be the raw till transactions.", 1: "Information would be salad sales by day; the finding links them to a cause.", 3: "Wisdom would be the decision about what to do, such as ordering more salad before a heatwave." },
+          wrong: { 0: "Data would be the raw till transactions.", 1: "Information would be salad sales by day; the team has gone further and understood what causes the rise.", 3: "Wisdom would be the decision about what to do, such as ordering more salad before a heatwave." },
           why: "Understanding a pattern and its cause, here hot weather driving salad sales, is knowledge.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-a3-01-4", type: "mr", marks: 2, diff: 2,
@@ -1124,7 +1124,7 @@
           answer: [0, 1],
           wrong: { 2: "Personal data should be kept no longer than needed.", 3: "Access should follow need-to-know.", 4: "Collecting data without telling customers raises legal and ethical risks." },
           why: "Encryption and role-based access protect the data; using it only for agreed purposes respects privacy and the law.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-a3-01-5", type: "mc", marks: 2, diff: 1,
@@ -1133,10 +1133,10 @@
           answer: 0,
           wrong: { 1: "Classification sorts cases into groups set in advance.", 2: "Clustering finds new groups of similar cases.", 3: "Forecasting estimates future values." },
           why: "Association finds items or events that occur together, such as products in the same basket.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   cr: []
