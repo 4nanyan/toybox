@@ -69,7 +69,7 @@ This repository is public. Never put personal or sensitive information in it:
   exam's tax rates in acca/tx/data/rates.js; Section C of 10 + 15 + 15 marks, `crAreas` one entry per size). Its content (lessons, questions, the study, review and mock pages) is
   English only, as the exams are; the words-first and arcade rules do not apply to it (`noArcade`). It is a course in
   `COURSES` like the others (Learn grid, edit toggle, Today, Continue, the daily goal and streak through
-  `ToyboxApp.opened/answered`), so its catalogue labels (goal, step text, the kind `outcomes`, the group `papers`)
+  `ToyboxApp.opened/answered`), so its catalogue labels (goal, step text, the kind `outcomes`, the groups `knowledge` and `skills`: the exam levels)
   follow the UI-language rules. Each paper is a step with a folder `acca/<paper>/` (level page, `study/`, `mock/`:
   thin pages naming the paper in `<body data-paper>` and loading acca/shared/panel.js, study.js, mock.js) and
   `data/`. Its parts are the syllabus' subject areas in code order (`ACCA_<PAPER>_PARTS`, `ACCA_<PAPER>_LIVE` in
@@ -82,7 +82,9 @@ This repository is public. Never put personal or sensitive information in it:
   (acca/shared/study.js) follows the research on learning named in ROADMAP.md ("How ACCA practice teaches"): a try before
   each lesson, answers given as Sure / Not sure / I don't know, misses that come back (keys `acca-<paper>-missed-v1`,
   `acca-<paper>-conf-v1`), the key points recalled from memory near the end of a lesson, an unfinished lesson
-  reopened where it was left (`acca-<paper>-lesson-v1`); keep these when changing the study page or the deck. The study
+  reopened where it was left (`acca-<paper>-lesson-v1`); keep these when changing the study page or the deck. A paper's
+  page shows its syllabus at a glance (acca/shared/panel.js: a cell per part in the banner, a chip per area above the
+  list), and a part's page heads each outcome with its lesson's short name (`cap`). The study
   pages mark the paper's terms; a tap shows a plain-English definition (acca/shared/gloss.js, data/glossary.js, built
   by acca/tools/build_glossary.js; FORMAT.md "Glossary"); the mock has no such help, like the exam. All
   content is original, written from the syllabus topics: ACCA forbids reproducing its questions and materials, so

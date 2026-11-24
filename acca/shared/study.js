@@ -93,6 +93,7 @@
     if (o) { begin(o); showLesson(o, true); } else overview();
   }
   let onOverview = false;
+  const capOf = o => (b.lessons[o.id] && b.lessons[o.id].cap) || '';
   const learnt = () => A.progress(part.storageKey).mastered.filter(id => part.outcomes.some(x => x.id === id));
   function overview() {
     onOverview = true; fit(false); lessonBtn.hidden = true;
@@ -102,12 +103,16 @@
     const box = id => { if (!R) return 0; const hit = R.boxes(x => x === `${part.storageKey}|${id}`)[0]; return hit ? hit[1] : 0; };
     const row = (o, i) => {
       const isDone = done.includes(o.id), st = p.st[o.id], tried = Array.isArray(st) && st[0] + st[1] > 0;
+      // (a row that says nothing about its state has not been started: only what is begun or learnt is marked)
       const state = isDone ? `<span class="po-state done">Learnt${box(o.id) ? ` · review box ${Math.min(7, box(o.id))}` : ''}</span>`
-        : tried ? `<span class="po-state on">In progress · ${st[0]} right, ${st[1]} wrong</span>` : '<span class="po-state">Not started</span>';
+        : tried ? `<span class="po-state on">In progress · ${st[0]} right, ${st[1]} wrong</span>` : '<span class="po-state none">Not started</span>';
+      // The lesson's short name is the row's headline, the syllabus' own sentence the line under it (two lines until
+      // the row is opened)
+      const cap = capOf(o);
       return `<li class="po-row${isDone ? ' done' : tried ? ' doing' : ''}${o.id === opened ? ' open' : ''}" data-o="${o.id}">
         <button type="button" class="po-head" aria-expanded="${o.id === opened}">
           <span class="po-num" aria-hidden="true">${isDone ? svg(PIC.tick, 3) : i + 1}</span>
-          <span class="po-text"><span class="po-ref">${esc(o.ref)}</span><span class="po-name">${esc(o.text)}</span>${state}</span>
+          <span class="po-text"><span class="po-ref">${esc(o.ref)}</span>${cap ? `<span class="po-name">${esc(cap)}</span><span class="po-what">${esc(o.text)}</span>` : `<span class="po-name long">${esc(o.text)}</span>`}${state}</span>
           <span class="po-chev">${svg(PIC.chev, 2.4)}</span>
         </button>
         <div class="po-go"${o.id === opened ? '' : ' hidden'}>
@@ -119,7 +124,7 @@
         <p class="po-code">${esc(part.code)}</p><h1 class="po-title">${esc(part.title)}</h1>
         <div class="po-meter" aria-hidden="true">${part.outcomes.map(o => `<i class="${done.includes(o.id) ? 'on' : ''}"></i>`).join('')}</div>
         <p class="po-count">${done.length} of ${part.outcomes.length} outcomes learnt</p>
-        ${next ? `<button type="button" class="btn-solid po-next" id="po-next"><span>${done.length ? 'Continue' : 'Start'}</span><small>${esc(next.ref)} · ${esc(next.text)}</small><i aria-hidden="true">${svg(PIC.go, 2.4)}</i></button>`
+        ${next ? `<button type="button" class="btn-solid po-next" id="po-next"><span>${done.length ? 'Continue' : 'Start'}</span><small>${esc(next.ref)} · ${esc(capOf(next) || next.text)}</small><i aria-hidden="true">${svg(PIC.go, 2.4)}</i></button>`
           : `<p class="po-all">Every outcome learnt. They come back in the review.</p><div class="btn-row"><a class="btn-solid" href="./?mode=mixed&amp;areas=${part.area}">Mixed practice on area ${part.area.toUpperCase()}</a></div>`}
       </section>
       <div id="po-terms"></div>

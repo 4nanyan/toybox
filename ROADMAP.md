@@ -955,6 +955,25 @@ retrieval after each lesson, the spaced review, mixed practice weighted to weak 
   reachable), lessons at 390/320 px and tablet. Not tested: a real phone, Safari/iOS; whether learners find the extra
   tap on single-answer questions worth it (the owner's own use will tell).
 
+**ACCA pages read at a glance (2026-11-24, UTC; owner: easier to take in, without calling the pages bad).** Basis:
+common interface-design practice, not a measured result in this app: show state by colour and shape before text
+(pre-attentive attributes; Ware, Information Visualization), one short headline per row with detail under it
+(visual hierarchy), and what is used rarely folded away (progressive disclosure, Nielsen Norman Group).
+- A paper's page (acca/shared/panel.js): the banner's single bar became a line of cells, one per part, under its
+  area's letter (learnt, begun, not begun); the faint "ACCA" behind the title is gone (it ran into long names); a chip
+  for each area above the list stays at the top while it scrolls, shows parts learnt and jumps to the area; each area
+  heading shows its count; the exam date, before one is set, is one row that opens; the card to go on names the part
+  alone; a row no longer repeats its number as "Part 2".
+- A part's page (study.js): each outcome is headed by its lesson's short name (`cap`, at most 22 characters), the
+  syllabus' sentence under it in two lines until the row is opened; only begun and learnt rows carry a state line.
+- The course's page: the papers under their exam level ("Applied Knowledge", "Applied Skills": groups `knowledge` and
+  `skills` in shared/toybox.js), the level no longer repeated in every description.
+- The mock's page: "One section only" as two rows (name, size, time) in place of two long buttons.
+- English "1 item" (was "1 items") everywhere a count of one is shown.
+- Tested in headless Chromium: the nine papers' pages at 320, 390, 768 and 1280 px (cells equal parts, chips equal
+  areas, nothing sticking out), the smoke tests with the new checks. Not tested: a real phone, Safari/iOS. A test
+  helper that failed now and then on questions with a table (it compared the table's text too) was fixed.
+
 **Taxation (TX-UK), the ninth paper (2026-11-24, UTC).** Source: ACCA's TX-UK syllabus and study guide for June 2026 to
 June 2027, its examinable documents and tax tables (Finance Act 2025, tax year 2025/26). The exam: 180 minutes, pass mark
 50%; Sections A and B as FM; Section C one 10-mark question (any area) and two 15-mark questions, on income tax and on

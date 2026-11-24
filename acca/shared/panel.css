@@ -81,3 +81,44 @@
 .ap-fix em { margin-left: auto; font-style: normal; font-size: 13px; color: var(--text-2); }
 .ap-fix.hot em { color: var(--bad); font-weight: 700; }
 .ap-fix u { text-decoration: none; min-width: 26px; height: 26px; padding: 0 7px; border-radius: 13px; display: grid; place-items: center; font-size: 13px; font-weight: 800; background: rgba(var(--bad-rgb), 0.1); color: var(--bad); }
+
+/* The paper's banner: no faint "ACCA" behind a long name, and the whole syllabus in one line in place of the bar */
+.banner .banner-glyph.glyph-acca { display: none; }
+.banner.has-map .banner-progress .meter { display: none; }
+.banner.has-map .banner-progress { margin-top: 2px; }
+.ap-map { display: flex; gap: 6px; margin: 12px 0 8px; }
+.ap-map-g { flex: 1 1 0; min-width: 0; display: grid; gap: 4px; }
+.ap-map-g b { font-size: 11px; font-weight: 800; line-height: 1; color: var(--text-2); }
+.ap-map-g span { display: flex; gap: 2px; }
+.ap-map-g i { flex: 1 1 0; height: 10px; border-radius: 3px; background: rgba(var(--c-rgb), 0.14); }
+.ap-map-g i.on { background: rgba(var(--c-rgb), 0.5); }
+.ap-map-g i.done { background: var(--c); }
+.ap-map-g i.off { background: none; box-shadow: inset 0 0 0 1px var(--line-strong); }
+@media (max-width: 359px) { .ap-map { gap: 4px; } .ap-map-g span { gap: 1px; } .ap-map-g i { border-radius: 2px; } }
+/* The areas as chips above the list (shared/toybox.css, .jump) */
+.ap-jump { margin-bottom: 8px; }
+.ap-jump .jump-chip { padding: 0 14px; color: var(--text); }
+.ap-jump .jump-chip[aria-current="true"] { color: #fff; }
+.ap-jump .jump-chip.all b { color: var(--good); }
+.ap-jump .jump-chip[aria-current="true"].all b { color: rgba(255, 255, 255, 0.85); }
+/* An area's heading: how many of its parts are learnt */
+.ap-area { scroll-margin-top: 62px; }
+.ap-area-n { font-size: 12px; font-weight: 800; padding: 4px 10px; border-radius: 999px; background: var(--surface-2); color: var(--text-2); font-variant-numeric: tabular-nums; }
+.ap-area-n.all { background: var(--good); color: #fff; }
+.ap-area.all .ap-letter { background: var(--good); }
+/* The exam date before one is set: a row that opens */
+.ap-plan-new { padding: 0; }
+.ap-plan-new summary { list-style: none; display: flex; align-items: center; gap: 12px; padding: 12px 14px 12px 16px; cursor: pointer; }
+.ap-plan-new summary::-webkit-details-marker { display: none; }
+.ap-plan-new summary span { flex: 1; display: grid; gap: 1px; min-width: 0; }
+.ap-plan-new summary b { font-size: 14px; }
+.ap-plan-new summary em { font-style: normal; font-size: 13px; color: var(--text-2); }
+.ap-plan-new summary i { font-style: normal; font-size: 13px; font-weight: 800; padding: 7px 14px; border-radius: 999px; background: rgba(var(--c-rgb), 0.1); color: var(--c); }
+.ap-plan-new[open] summary i { display: none; }
+.ap-plan-new[open] summary { padding-bottom: 4px; }
+.ap-plan-new > :not(summary) { margin-left: 16px; margin-right: 16px; }
+.ap-plan-new > .ap-pass { margin-bottom: 14px; }
+/* The exam-date card's own buttons (this page does not load acca.css) */
+.ap-plan-form .btn-solid { border: 0; background: var(--c-deep, var(--c)); color: #fff; font: inherit; font-weight: 800; font-size: 15px; cursor: pointer; }
+.ap-plan .btn-text { border: 0; background: none; padding: 6px 0; min-height: 32px; font: inherit; font-size: 13px; font-weight: 700; color: var(--text-2); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.ap-plan-new[open] summary em { display: none; }

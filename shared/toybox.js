@@ -28,7 +28,7 @@
       listOfficial: 'Words from the official HSK list (2025 syllabus).',
       listSelected: n => `A selection of ${n} core words for this level, not an official word list.`,
       readyShort: (r, t) => `${r}/${t} steps`,
-      items: n => `${n} items`,
+      items: n => `${n} ${n === 1 ? 'item' : 'items'}`,
       lessonCards: n => `Lesson (${n} cards)`,
       mastered: (d, t) => `${d}/${t} mastered`,
       skipped: 'Skipped', placeAsk: 'Not sure where to start? Take the level test', placeMeta: 'About 3 minutes · nothing is saved until you choose', placeDone: n => `Level test: ${n} skipped`, placeAgain: 'Retake',
@@ -50,7 +50,7 @@
       arcadeCourse: 'Play in the arcade',
       start: 'Start',
       allSteps: 'All steps',
-      groups: { base: 'Foundations', level: 'Levels', real: 'Real-life language', papers: 'Exam papers' },
+      groups: { base: 'Foundations', level: 'Levels', real: 'Real-life language', papers: 'Exam papers', knowledge: 'Applied Knowledge', skills: 'Applied Skills' },
       kinds: { outcomes: 'Syllabus areas', talk: 'Conversation', words: 'Words', chars: 'Characters', grammar: 'Grammar', tones: 'Tones', initials: 'Initials', finals: 'Finals', meet: 'Meeting people', daily: 'Daily life', out: 'Out and about', past: 'The past', plans: 'Plans and invitations', health: 'Health and services', opinions: 'Opinions and feelings', work: 'Work and studies', stories: 'Telling stories', debate: 'Making a case', society: 'Society and the world', tact: 'Tact and polite requests', idioms: 'Idioms (chengyu)', phrases: 'Sayings and slang', feelings: 'Feelings and people', effort: 'Work, effort and money', chatter: 'Conversation and daily life', sayings: 'Sayings and proverbs', linking: 'Linking ideas', essays: 'Essays and arguments', emails: 'Emails and letters', reports: 'Reports and summaries', examples: 'Example sentences', typing: 'Typing practice', reading: 'Reading and listening', kanji: 'Kanji', expressions: 'Spoken expressions', address: 'Forms of address', screen: 'Words for dramas and films', meetings: 'Meetings', calls: 'Phone calls', fourchar: 'Four-character idioms', alphabet: 'The alphabet', sounds: 'Sounds', spelling: 'Spelling', phrasal: 'Phrasal verbs', idiomatic: 'Idiomatic expressions', hiragana: 'Hiragana', hiraganaPlus: 'Hiragana: voiced sounds and combinations', katakana: 'Katakana', katakanaPlus: 'Katakana: voiced sounds and combinations', jamo: 'Letters and syllables', batchim: 'Batchim (final consonants)' },
       part: n => `Part ${n}`,
       backup: 'Back up or restore progress',
@@ -113,7 +113,7 @@
       arcadeCourse: 'Jouer dans l\'arcade',
       start: 'Commencer',
       allSteps: 'Toutes les étapes',
-      groups: { base: 'Les bases', level: 'Niveaux', real: 'La langue au quotidien', papers: 'Épreuves' },
+      groups: { base: 'Les bases', level: 'Niveaux', real: 'La langue au quotidien', papers: 'Épreuves', knowledge: 'Connaissances appliquées', skills: 'Compétences appliquées' },
       kinds: { outcomes: 'Domaines du programme', talk: 'Conversation', words: 'Vocabulaire', chars: 'Caractères', grammar: 'Grammaire', tones: 'Tons', initials: 'Initiales', finals: 'Finales', meet: 'Faire connaissance', daily: 'La vie quotidienne', out: 'En ville', past: 'Le passé', plans: 'Projets et invitations', health: 'Santé et services', opinions: 'Opinions et sentiments', work: 'Travail et études', stories: 'Raconter', debate: 'Argumenter', society: 'La société et le monde', tact: 'Tact et politesse', idioms: 'Expressions (chengyu)', phrases: 'Dictons et argot', feelings: 'Sentiments et relations', effort: 'Travail, effort et argent', chatter: 'Conversation et vie quotidienne', sayings: 'Dictons et proverbes', linking: 'Relier les idées', essays: 'Dissertations et arguments', emails: 'E-mails et lettres', reports: 'Rapports et synthèses', examples: 'Phrases d’exemple', typing: 'Saisie au clavier', reading: 'Lecture et écoute', kanji: 'Kanji', expressions: 'Expressions orales', address: 'Formes d’adresse', screen: 'Mots des séries et des films', meetings: 'Réunions', calls: 'Appels téléphoniques', fourchar: 'Expressions en quatre caractères', alphabet: 'L’alphabet', sounds: 'Les sons', spelling: 'L’orthographe', phrasal: 'Verbes à particule', idiomatic: 'Expressions idiomatiques', hiragana: 'Hiragana', hiraganaPlus: 'Hiragana : sons voisés et combinaisons', katakana: 'Katakana', katakanaPlus: 'Katakana : sons voisés et combinaisons', jamo: 'Lettres et syllabes', batchim: 'Batchim (consonnes finales)' },
       part: n => `Partie ${n}`,
       backup: 'Sauvegarder ou restaurer la progression',
@@ -176,7 +176,7 @@
       arcadeCourse: '去街机玩',
       start: '开始',
       allSteps: '全部阶段',
-      groups: { base: '基础', level: '等级', real: '实战表达', papers: '考试科目' },
+      groups: { base: '基础', level: '等级', real: '实战表达', papers: '考试科目', knowledge: '应用知识', skills: '应用技能' },
       kinds: { outcomes: '考试大纲', talk: '情景会话', words: '词汇', chars: '汉字', grammar: '语法', tones: '声调', initials: '声母', finals: '韵母', meet: '认识新朋友', daily: '日常生活', out: '出门在外', past: '过去的事', plans: '计划和邀请', health: '健康和服务', opinions: '观点和感受', work: '工作和学习', stories: '讲故事', debate: '阐述观点', society: '社会与世界', tact: '委婉与礼貌', idioms: '成语', phrases: '俗语和口语', feelings: '情感与人际', effort: '工作、努力和金钱', chatter: '聊天与日常', sayings: '俗语和谚语', linking: '连接观点', essays: '议论文', emails: '邮件和书信', reports: '报告和总结', examples: '例句', typing: '打字练习', reading: '阅读与听力', kanji: '日语汉字', expressions: '口语表达', address: '称呼', screen: '影视剧词汇', meetings: '会议', calls: '电话', fourchar: '四字成语', alphabet: '字母', sounds: '发音', spelling: '拼写', phrasal: '短语动词', idiomatic: '惯用语', hiragana: '平假名', hiraganaPlus: '平假名：浊音和拗音', katakana: '片假名', katakanaPlus: '片假名：浊音和拗音', jamo: '字母和音节', batchim: '收音' },
       part: n => `第 ${n} 部分`,
       backup: '备份或恢复进度',
@@ -239,7 +239,7 @@
       arcadeCourse: 'アーケードで遊ぶ',
       start: '始める',
       allSteps: 'すべてのステップ',
-      groups: { base: '基礎', level: 'レベル', real: '実践表現', papers: '試験科目' },
+      groups: { base: '基礎', level: 'レベル', real: '実践表現', papers: '試験科目', knowledge: '応用知識', skills: '応用スキル' },
       kinds: { outcomes: '出題範囲', talk: '場面別会話', words: '語彙', chars: '漢字', grammar: '文法', tones: '声調', initials: '声母', finals: '韻母', meet: '人と知り合う', daily: '毎日の生活', out: '外出先で', past: '過去のこと', plans: '予定と誘い', health: '健康とサービス', opinions: '意見と気持ち', work: '仕事と勉強', stories: '話を語る', debate: '主張する', society: '社会と世界', tact: '丁寧な頼み方', idioms: '成語', phrases: 'ことわざと口語', feelings: '気持ちと人間関係', effort: '仕事・努力・お金', chatter: '会話と日常', sayings: 'ことわざと決まり文句', linking: '考えをつなぐ', essays: '小論文と論証', emails: 'メールと手紙', reports: 'レポートと要約', examples: '例文', typing: 'タイピング練習', reading: '読解と聴解', kanji: '漢字', expressions: '話し言葉', address: '呼び方', screen: 'ドラマ・映画の言葉', meetings: '会議', calls: '電話', fourchar: '四字熟語', alphabet: 'アルファベット', sounds: '音', spelling: 'つづり', phrasal: '句動詞', idiomatic: '慣用句', hiragana: 'ひらがな', hiraganaPlus: 'ひらがな：濁音・半濁音・拗音', katakana: 'カタカナ', katakanaPlus: 'カタカナ：濁音・半濁音・拗音', jamo: '字母と音節', batchim: 'パッチム' },
       part: n => `パート${n}`,
       backup: '進み具合のバックアップ・復元',
@@ -302,7 +302,7 @@
       arcadeCourse: '아케이드에서 플레이',
       start: '시작하기',
       allSteps: '전체 단계',
-      groups: { base: '기초', level: '레벨', real: '실전 표현', papers: '시험 과목' },
+      groups: { base: '기초', level: '레벨', real: '실전 표현', papers: '시험 과목', knowledge: '응용 지식', skills: '응용 기술' },
       kinds: { outcomes: '출제 범위', talk: '상황 회화', words: '어휘', chars: '한자', grammar: '문법', tones: '성조', initials: '성모', finals: '운모', meet: '사람 만나기', daily: '일상생활', out: '밖에서', past: '지난 일', plans: '계획과 초대', health: '건강과 서비스', opinions: '의견과 감정', work: '일과 공부', stories: '이야기하기', debate: '논리적으로 말하기', society: '사회와 세계', tact: '정중하게 말하기', idioms: '성어', phrases: '속담과 구어', feelings: '감정과 인간관계', effort: '일, 노력, 돈', chatter: '대화와 일상', sayings: '속담과 관용구', linking: '생각 잇기', essays: '에세이와 논증', emails: '이메일과 편지', reports: '보고서와 요약', examples: '예문', typing: '타이핑 연습', reading: '읽기와 듣기', kanji: '한자', expressions: '구어 표현', address: '호칭', screen: '드라마·영화 어휘', meetings: '회의', calls: '전화', fourchar: '사자성어', alphabet: '알파벳', sounds: '소리', spelling: '철자', phrasal: '구동사', idiomatic: '관용 표현', hiragana: '히라가나', hiraganaPlus: '히라가나 탁음·요음', katakana: '가타카나', katakanaPlus: '가타카나 탁음·요음', jamo: '자모와 음절', batchim: '받침' },
       part: n => `파트 ${n}`,
       backup: '진행 기록 백업·복원',
@@ -365,7 +365,7 @@
       arcadeCourse: 'In der Arcade spielen',
       start: 'Los geht’s',
       allSteps: 'Alle Etappen',
-      groups: { base: 'Grundlagen', level: 'Niveaus', real: 'Sprache im Alltag', papers: 'Prüfungsfächer' },
+      groups: { base: 'Grundlagen', level: 'Niveaus', real: 'Sprache im Alltag', papers: 'Prüfungsfächer', knowledge: 'Angewandtes Wissen', skills: 'Angewandte Fähigkeiten' },
       kinds: { outcomes: 'Prüfungsbereiche', talk: 'Gespräche', words: 'Wörter', chars: 'Schriftzeichen', grammar: 'Grammatik', tones: 'Töne', initials: 'Anlaute', finals: 'Auslaute', meet: 'Leute kennenlernen', daily: 'Alltag', out: 'Unterwegs', past: 'Die Vergangenheit', plans: 'Pläne und Einladungen', health: 'Gesundheit und Dienste', opinions: 'Meinungen und Gefühle', work: 'Arbeit und Studium', stories: 'Erzählen', debate: 'Argumentieren', society: 'Gesellschaft und Welt', tact: 'Takt und höfliche Bitten', idioms: 'Redewendungen (Chengyu)', phrases: 'Sprüche und Slang', feelings: 'Gefühle und Menschen', effort: 'Arbeit, Fleiß und Geld', chatter: 'Gespräche und Alltag', sayings: 'Sprichwörter und Redensarten', linking: 'Gedanken verbinden', essays: 'Aufsätze und Argumente', emails: 'E-Mails und Briefe', reports: 'Berichte und Zusammenfassungen', examples: 'Beispielsätze', typing: 'Tippen üben', reading: 'Lesen und Hören', kanji: 'Kanji', expressions: 'Umgangssprache', address: 'Anredeformen', screen: 'Wörter aus Serien und Filmen', meetings: 'Besprechungen', calls: 'Telefonate', fourchar: 'Vier-Zeichen-Redewendungen', alphabet: 'Das Alphabet', sounds: 'Laute', spelling: 'Rechtschreibung', phrasal: 'Phrasal Verbs', idiomatic: 'Redewendungen', hiragana: 'Hiragana', hiraganaPlus: 'Hiragana: stimmhafte Laute und Kombinationen', katakana: 'Katakana', katakanaPlus: 'Katakana: stimmhafte Laute und Kombinationen', jamo: 'Buchstaben und Silben', batchim: 'Batchim (Endkonsonanten)' },
       part: n => `Teil ${n}`,
       backup: 'Fortschritt sichern oder wiederherstellen',
@@ -956,67 +956,67 @@
       goal: { en: 'Pass the ACCA exams, one paper at a time', fr: 'Réussir les examens ACCA, une épreuve après l’autre', 'zh-Hans': '一科一科，通过 ACCA 考试', ja: 'ACCA の試験に一科目ずつ合格する', ko: 'ACCA 시험을 한 과목씩 합격하기', de: 'Die ACCA-Prüfungen bestehen, Fach für Fach' },
       steps: [
         {
-          id: 'acca-bt', href: 'acca/bt/', group: 'papers',
+          id: 'acca-bt', href: 'acca/bt/', group: 'knowledge',
           parts: ACCA_BT_PARTS.map(([id, code, total, title], i) => ({ kind: 'outcomes', n: i + 1, total, storageKey: `acca-bt-${id}-v1`,
             href: `acca/bt/study/?set=${id}`, soon: !ACCA_BT_LIVE.includes(id), title: { en: `${code} · ${title}` } })),
           name: { en: 'Business and Technology (BT)', fr: 'Business and Technology (BT)', 'zh-Hans': 'Business and Technology (BT)', ja: 'Business and Technology (BT)', ko: 'Business and Technology (BT)', de: 'Business and Technology (BT)' },
-          desc: { en: 'Applied Knowledge · organisations, economics, management, ethics', fr: 'Connaissances appliquées · organisations, économie, management, éthique', 'zh-Hans': '应用知识 · 组织、经济、管理、职业道德', ja: '応用知識 · 組織、経済、マネジメント、職業倫理', ko: '응용 지식 · 조직, 경제, 경영, 직업윤리', de: 'Angewandtes Wissen · Organisationen, Wirtschaft, Management, Ethik' }
+          desc: { en: 'Organisations, economics, management, ethics', fr: 'Organisations, économie, management, éthique', 'zh-Hans': '组织、经济、管理、职业道德', ja: '組織、経済、マネジメント、職業倫理', ko: '조직, 경제, 경영, 직업윤리', de: 'Organisationen, Wirtschaft, Management, Ethik' }
         },
         {
-          id: 'acca-ma', href: 'acca/ma/', group: 'papers',
+          id: 'acca-ma', href: 'acca/ma/', group: 'knowledge',
           parts: ACCA_MA_PARTS.map(([id, code, total, title], i) => ({ kind: 'outcomes', n: i + 1, total, storageKey: `acca-ma-${id}-v1`,
             href: `acca/ma/study/?set=${id}`, soon: !ACCA_MA_LIVE.includes(id), title: { en: `${code} · ${title}` } })),
           name: { en: 'Management Accounting (MA)', fr: 'Management Accounting (MA)', 'zh-Hans': 'Management Accounting (MA)', ja: 'Management Accounting (MA)', ko: 'Management Accounting (MA)', de: 'Management Accounting (MA)' },
-          desc: { en: 'Applied Knowledge · costing, budgets, variances, performance', fr: 'Connaissances appliquées · coûts, budgets, écarts, performance', 'zh-Hans': '应用知识 · 成本、预算、差异、业绩', ja: '応用知識 · 原価計算、予算、差異、業績', ko: '응용 지식 · 원가, 예산, 차이, 성과', de: 'Angewandtes Wissen · Kosten, Budgets, Abweichungen, Leistung' }
+          desc: { en: 'Costing, budgets, variances, performance', fr: 'Coûts, budgets, écarts, performance', 'zh-Hans': '成本、预算、差异、业绩', ja: '原価計算、予算、差異、業績', ko: '원가, 예산, 차이, 성과', de: 'Kosten, Budgets, Abweichungen, Leistung' }
         },
         {
-          id: 'acca-fa', href: 'acca/fa/', group: 'papers',
+          id: 'acca-fa', href: 'acca/fa/', group: 'knowledge',
           parts: ACCA_FA_PARTS.map(([id, code, total, title], i) => ({ kind: 'outcomes', n: i + 1, total, storageKey: `acca-fa-${id}-v1`,
             href: `acca/fa/study/?set=${id}`, soon: !ACCA_FA_LIVE.includes(id), title: { en: `${code} · ${title}` } })),
           name: { en: 'Financial Accounting (FA)', fr: 'Financial Accounting (FA)', 'zh-Hans': 'Financial Accounting (FA)', ja: 'Financial Accounting (FA)', ko: 'Financial Accounting (FA)', de: 'Financial Accounting (FA)' },
-          desc: { en: 'Applied Knowledge · double entry, financial statements, groups', fr: 'Connaissances appliquées · partie double, états financiers, groupes', 'zh-Hans': '应用知识 · 复式记账、财务报表、集团', ja: '応用知識 · 複式簿記、財務諸表、グループ', ko: '응용 지식 · 복식부기, 재무제표, 그룹', de: 'Angewandtes Wissen · doppelte Buchführung, Abschlüsse, Konzerne' }
+          desc: { en: 'Double entry, financial statements, groups', fr: 'Partie double, états financiers, groupes', 'zh-Hans': '复式记账、财务报表、集团', ja: '複式簿記、財務諸表、グループ', ko: '복식부기, 재무제표, 그룹', de: 'Doppelte Buchführung, Abschlüsse, Konzerne' }
         },
         {
-          id: 'acca-lw', href: 'acca/lw/', group: 'papers',
+          id: 'acca-lw', href: 'acca/lw/', group: 'skills',
           parts: ACCA_LW_PARTS.map(([id, code, total, title], i) => ({ kind: 'outcomes', n: i + 1, total, storageKey: `acca-lw-${id}-v1`,
             href: `acca/lw/study/?set=${id}`, soon: !ACCA_LW_LIVE.includes(id), title: { en: `${code} · ${title}` } })),
           name: { en: 'Corporate and Business Law (LW)', fr: 'Corporate and Business Law (LW)', 'zh-Hans': 'Corporate and Business Law (LW)', ja: 'Corporate and Business Law (LW)', ko: 'Corporate and Business Law (LW)', de: 'Corporate and Business Law (LW)' },
-          desc: { en: 'Applied Skills · contracts, companies, directors, insolvency', fr: 'Compétences appliquées · contrats, sociétés, administrateurs, insolvabilité', 'zh-Hans': '应用技能 · 合同、公司、董事、破产', ja: '応用スキル · 契約、会社、取締役、倒産', ko: '응용 기술 · 계약, 회사, 이사, 도산', de: 'Angewandte Fähigkeiten · Verträge, Gesellschaften, Direktoren, Insolvenz' }
+          desc: { en: 'Contracts, companies, directors, insolvency', fr: 'Contrats, sociétés, administrateurs, insolvabilité', 'zh-Hans': '合同、公司、董事、破产', ja: '契約、会社、取締役、倒産', ko: '계약, 회사, 이사, 도산', de: 'Verträge, Gesellschaften, Direktoren, Insolvenz' }
         },
         {
-          id: 'acca-fr', href: 'acca/fr/', group: 'papers',
+          id: 'acca-fr', href: 'acca/fr/', group: 'skills',
           parts: ACCA_FR_PARTS.map(([id, code, total, title], i) => ({ kind: 'outcomes', n: i + 1, total, storageKey: `acca-fr-${id}-v1`,
             href: `acca/fr/study/?set=${id}`, soon: !ACCA_FR_LIVE.includes(id), title: { en: `${code} · ${title}` } })),
           name: { en: 'Financial Reporting (FR)', fr: 'Financial Reporting (FR)', 'zh-Hans': 'Financial Reporting (FR)', ja: 'Financial Reporting (FR)', ko: 'Financial Reporting (FR)', de: 'Financial Reporting (FR)' },
-          desc: { en: 'Applied Skills · IFRS standards, groups, interpreting accounts', fr: 'Compétences appliquées · normes IFRS, groupes, analyse des comptes', 'zh-Hans': '应用技能 · 国际财务报告准则、集团、报表分析', ja: '応用スキル · IFRS基準、グループ、財務諸表分析', ko: '응용 기술 · IFRS 기준, 그룹, 재무제표 분석', de: 'Angewandte Fähigkeiten · IFRS-Standards, Konzerne, Abschlussanalyse' }
+          desc: { en: 'IFRS standards, groups, interpreting accounts', fr: 'Normes IFRS, groupes, analyse des comptes', 'zh-Hans': '国际财务报告准则、集团、报表分析', ja: 'IFRS基準、グループ、財務諸表分析', ko: 'IFRS 기준, 그룹, 재무제표 분석', de: 'IFRS-Standards, Konzerne, Abschlussanalyse' }
         },
         {
-          id: 'acca-aa', href: 'acca/aa/', group: 'papers',
+          id: 'acca-aa', href: 'acca/aa/', group: 'skills',
           parts: ACCA_AA_PARTS.map(([id, code, total, title], i) => ({ kind: 'outcomes', n: i + 1, total, storageKey: `acca-aa-${id}-v1`,
             href: `acca/aa/study/?set=${id}`, soon: !ACCA_AA_LIVE.includes(id), title: { en: `${code} · ${title}` } })),
           name: { en: 'Audit and Assurance (AA)', fr: 'Audit and Assurance (AA)', 'zh-Hans': 'Audit and Assurance (AA)', ja: 'Audit and Assurance (AA)', ko: 'Audit and Assurance (AA)', de: 'Audit and Assurance (AA)' },
-          desc: { en: 'Applied Skills · audit planning, internal control, evidence, reporting', fr: 'Compétences appliquées · planification, contrôle interne, éléments probants, rapport', 'zh-Hans': '应用技能 · 审计计划、内部控制、审计证据、审计报告', ja: '応用スキル · 監査計画、内部統制、監査証拠、監査報告', ko: '응용 기술 · 감사 계획, 내부통제, 감사 증거, 감사 보고', de: 'Angewandte Fähigkeiten · Prüfungsplanung, internes Kontrollsystem, Prüfungsnachweise, Bestätigungsvermerk' }
+          desc: { en: 'Audit planning, internal control, evidence, reporting', fr: 'Planification, contrôle interne, éléments probants, rapport', 'zh-Hans': '审计计划、内部控制、审计证据、审计报告', ja: '監査計画、内部統制、監査証拠、監査報告', ko: '감사 계획, 내부통제, 감사 증거, 감사 보고', de: 'Prüfungsplanung, internes Kontrollsystem, Prüfungsnachweise, Bestätigungsvermerk' }
         },
         {
-          id: 'acca-pm', href: 'acca/pm/', group: 'papers',
+          id: 'acca-pm', href: 'acca/pm/', group: 'skills',
           parts: ACCA_PM_PARTS.map(([id, code, total, title], i) => ({ kind: 'outcomes', n: i + 1, total, storageKey: `acca-pm-${id}-v1`,
             href: `acca/pm/study/?set=${id}`, soon: !ACCA_PM_LIVE.includes(id), title: { en: `${code} · ${title}` } })),
           name: { en: 'Performance Management (PM)', fr: 'Performance Management (PM)', 'zh-Hans': 'Performance Management (PM)', ja: 'Performance Management (PM)', ko: 'Performance Management (PM)', de: 'Performance Management (PM)' },
-          desc: { en: 'Applied Skills · costing, decisions, budgets, performance', fr: 'Compétences appliquées · coûts, décisions, budgets, performance', 'zh-Hans': '应用技能 · 成本核算、决策、预算、绩效', ja: '応用スキル · 原価計算、意思決定、予算、業績', ko: '응용 기술 · 원가계산, 의사결정, 예산, 성과', de: 'Angewandte Fähigkeiten · Kostenrechnung, Entscheidungen, Budgets, Leistung' }
+          desc: { en: 'Costing, decisions, budgets, performance', fr: 'Coûts, décisions, budgets, performance', 'zh-Hans': '成本核算、决策、预算、绩效', ja: '原価計算、意思決定、予算、業績', ko: '원가계산, 의사결정, 예산, 성과', de: 'Kostenrechnung, Entscheidungen, Budgets, Leistung' }
         },
         {
-          id: 'acca-fm', href: 'acca/fm/', group: 'papers',
+          id: 'acca-fm', href: 'acca/fm/', group: 'skills',
           parts: ACCA_FM_PARTS.map(([id, code, total, title], i) => ({ kind: 'outcomes', n: i + 1, total, storageKey: `acca-fm-${id}-v1`,
             href: `acca/fm/study/?set=${id}`, soon: !ACCA_FM_LIVE.includes(id), title: { en: `${code} · ${title}` } })),
           name: { en: 'Financial Management (FM)', fr: 'Financial Management (FM)', 'zh-Hans': 'Financial Management (FM)', ja: 'Financial Management (FM)', ko: 'Financial Management (FM)', de: 'Financial Management (FM)' },
-          desc: { en: 'Applied Skills · working capital, investment appraisal, finance, risk', fr: 'Compétences appliquées · fonds de roulement, investissements, financement, risques', 'zh-Hans': '应用技能 · 营运资本、投资评估、融资、风险', ja: '応用スキル · 運転資本、投資評価、資金調達、リスク', ko: '응용 기술 · 운전자본, 투자 평가, 자금 조달, 위험', de: 'Angewandte Fähigkeiten · Working Capital, Investitionsrechnung, Finanzierung, Risiko' }
+          desc: { en: 'Working capital, investment appraisal, finance, risk', fr: 'Fonds de roulement, investissements, financement, risques', 'zh-Hans': '营运资本、投资评估、融资、风险', ja: '運転資本、投資評価、資金調達、リスク', ko: '운전자본, 투자 평가, 자금 조달, 위험', de: 'Working Capital, Investitionsrechnung, Finanzierung, Risiko' }
         },
         {
-          id: 'acca-tx', href: 'acca/tx/', group: 'papers',
+          id: 'acca-tx', href: 'acca/tx/', group: 'skills',
           parts: ACCA_TX_PARTS.map(([id, code, total, title], i) => ({ kind: 'outcomes', n: i + 1, total, storageKey: `acca-tx-${id}-v1`,
             href: `acca/tx/study/?set=${id}`, soon: !ACCA_TX_LIVE.includes(id), title: { en: `${code} · ${title}` } })),
           name: { en: 'Taxation (TX-UK)', fr: 'Taxation (TX-UK)', 'zh-Hans': 'Taxation (TX-UK)', ja: 'Taxation (TX-UK)', ko: 'Taxation (TX-UK)', de: 'Taxation (TX-UK)' },
-          desc: { en: 'Applied Skills · income tax, capital gains, inheritance tax, corporation tax, VAT', fr: 'Compétences appliquées · impôt sur le revenu, plus-values, droits de succession, impôt sur les sociétés, TVA', 'zh-Hans': '应用技能 · 个人所得税、资本利得税、遗产税、公司税、增值税', ja: '応用スキル · 所得税、キャピタルゲイン税、相続税、法人税、付加価値税', ko: '응용 기술 · 소득세, 자본이득세, 상속세, 법인세, 부가가치세', de: 'Angewandte Fähigkeiten · Einkommensteuer, Veräußerungsgewinne, Erbschaftsteuer, Körperschaftsteuer, Umsatzsteuer' }
+          desc: { en: 'Income tax, capital gains, inheritance tax, corporation tax, VAT', fr: 'Impôt sur le revenu, plus-values, droits de succession, impôt sur les sociétés, TVA', 'zh-Hans': '个人所得税、资本利得税、遗产税、公司税、增值税', ja: '所得税、キャピタルゲイン税、相続税、法人税、付加価値税', ko: '소득세, 자본이득세, 상속세, 법인세, 부가가치세', de: 'Einkommensteuer, Veräußerungsgewinne, Erbschaftsteuer, Körperschaftsteuer, Umsatzsteuer' }
         }
       ]
     }
@@ -2048,7 +2048,7 @@
         ${placeLink(course)}
         </div>
         <div class="split-main">
-        ${['base', 'level', 'real', 'papers'].filter(g => course.steps.some(st2 => groupOf(course, st2) === g)).map(g => `
+        ${['base', 'level', 'real', 'papers', 'knowledge', 'skills'].filter(g => course.steps.some(st2 => groupOf(course, st2) === g)).map(g => `
         <h2 class="section-title">${T.groups[g]}</h2>
         <ol class="steps">
           ${course.steps.filter(st2 => groupOf(course, st2) === g).map(st2 => stepRow(st2, course.steps.indexOf(st2))).join('')}
