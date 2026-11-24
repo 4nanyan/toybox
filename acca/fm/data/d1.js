@@ -526,7 +526,7 @@
         "Payback = $175,000 ÷ $48,000 = 3.65 years."
       ],
       why: "With a constant annual cash inflow, payback is the initial investment divided by the annual inflow.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "d1b-03", o: "d1b", type: "num", marks: 2, diff: 2,
@@ -989,7 +989,7 @@
         "NPV = $91,110 + $11,448 - $90,000 = $12,558."
       ],
       why: "Working capital is an outflow at the start and an inflow when released; the scrap value is an inflow at the end of the life.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "d1d-11", o: "d1d", type: "mc", marks: 2, diff: 2,
@@ -1451,7 +1451,7 @@
             "Add the sale proceeds of $40,000: $80,000 + $40,000 = $120,000."
           ],
           why: "Adding back depreciation turns the profit forecast into a cash flow, and the sale proceeds are a cash inflow of year 4; the loan interest is not in the forecast and stays out.",
-          rev: ["fact"]
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d1-01-3", type: "num", marks: 2, diff: 2,
@@ -1487,7 +1487,7 @@
           rev: ["solve", "fact"]
         }
       ],
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "mtq-d1-02", area: "d", o: ["d1d", "d1e", "d1f"],

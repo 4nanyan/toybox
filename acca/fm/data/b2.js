@@ -924,7 +924,7 @@
         "As a percentage = $0.02 ÷ $4.50 x 100 = 0.444%, which is 0.44%."
       ],
       why: "A shareholder's return is the dividend plus the change in share price, measured against the price at the start: total shareholder return. A fall in price is a capital loss that offsets the dividend.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "b2d-07", o: "b2d", type: "match", marks: 2, diff: 2,
@@ -1176,7 +1176,7 @@
       answer: 0,
       wrong: { 1: "Smart contracts run on the network without approval from a central bank.", 2: "A blockchain record is very hard to alter, and no single party can change it alone.", 3: "Automatic payment is faster than posting and clearing a cheque." },
       why: "A smart contract carries out its coded terms automatically. If the code is wrong it pays wrongly just as automatically, and a payment recorded on a blockchain is hard to undo.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "b2e-12", o: "b2e", type: "mr", marks: 2, diff: 2,
@@ -1248,7 +1248,7 @@
             "Founders' holding = 8 million ÷ 17 million x 100 = 47.059%, which is 47.06%."
           ],
           why: "New shares sold to outsiders dilute existing holders. The founders fall from 80% to below half of the votes, so they lose control of general meetings.",
-          rev: ["fact"]
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b2-01-3", type: "num", marks: 2, diff: 1,
@@ -1287,10 +1287,10 @@
           answer: 0,
           wrong: { 1: "The platform matches lenders and borrowers; it does not lend its own money, so the loan is not on its books.", 2: "Deposit protection covers bank deposits; money lent through P2P platforms is usually not covered.", 3: "Nuvrelli is a company, so its founders have limited liability unless they give personal guarantees." },
           why: "A P2P platform lends the lenders' own money directly to the borrower, so the lenders, not the platform or a bank, bear the credit risk.",
-          rev: ["fact"]
+          rev: ['solve', 'fact']
         }
       ],
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     }
   ]
 };

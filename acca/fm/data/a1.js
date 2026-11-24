@@ -186,7 +186,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: working capital management, including cash and receivables, is part of financial management.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: for a company, financial management serves the aim of maximising shareholder wealth." },
       why: "For a company, financial management aims to maximise shareholder wealth, and it covers the short term (working capital) as well as the long term (investment, financing, dividends).",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "a1a-08", o: "a1a", type: "mr", marks: 2, diff: 2,
@@ -224,7 +224,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Financial management covers raising and using funds, and it judges decisions on future cash flows and when they arrive. The three decisions are linked through retained earnings, and every organisation that has funds needs to manage them.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "a1a-11", o: "a1a", type: "mc", marks: 2, diff: 2,
@@ -388,7 +388,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Financial accounting reports the past; management accounting has no required format and can cover any part of the business. Published accounts matter to financial managers because investors and lenders use them.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "a1b-09", o: "a1b", type: "mc", marks: 2, diff: 1,
@@ -520,7 +520,7 @@
           answer: 3,
           wrong: { 0: "The long-term funding mix affects gearing for years: a strategic decision.", 1: "A dividend policy runs for years: a strategic decision.", 2: "A major long-term investment is a strategic decision." },
           why: "Operational decisions are short-term and routine, such as managing the overdraft and paying suppliers. The extension, how it is funded and the dividend policy shape the company for years.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-a1-01-4", type: "mc", marks: 2, diff: 2,
@@ -547,7 +547,7 @@
           rev: ['solve', 'fact']
         }
       ],
-      rev: ['fact']
+      rev: ['solve', 'fact']
     }
   ]
 };

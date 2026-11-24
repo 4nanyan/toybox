@@ -245,7 +245,7 @@
         "Difference = $37.5m - $30.0m = $7.5m."
       ],
       why: "With constant earnings paid out in perpetuity, value = earnings ÷ WACC, so the lowest WACC gives the highest value.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "e4a-04", o: "e4a", type: "mc", marks: 2, diff: 1,
@@ -473,7 +473,7 @@
         "keg = 15.4%."
       ],
       why: "With tax, ke still rises with gearing, but by (1 - T) times as much as without tax, because the tax shield reduces the risk added by the debt.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "e4b-04", o: "e4b", type: "mc", marks: 2, diff: 2,
@@ -486,7 +486,7 @@
         3: "This is a simple average of 14% and 5%."
       },
       why: "Without tax, the WACC does not depend on gearing: it equals the ungeared cost of equity, 14%. Check: the twin's ke = 14% + 9% x 20 ÷ 80 = 16.25%, and 0.80 x 16.25% + 0.20 x 5% = 14%.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "e4b-05", o: "e4b", type: "num", marks: 2, diff: 3,
@@ -735,7 +735,7 @@
         4: "Tax relief is a benefit of debt, not a cost of distress."
       },
       why: "Indirect costs arise because others fear failure: suppliers tighten terms, customers leave and staff move on, long before any liquidation.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "e4c-06", o: "e4c", type: "mc", marks: 2, diff: 2,
@@ -1027,7 +1027,7 @@
       cols: ["Used first: no issue costs and no signal to investors", "Used second: lower issue costs and a less damaging signal", "Used last: highest issue costs and may signal overvalued shares"],
       answer: [2, 0, 1],
       why: "Internal funds need no issue and reveal nothing; debt is cheaper to arrange and suggests confidence in cash flows; a share issue is dearest and may suggest managers think the shares are overpriced.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "e4d-09", o: "e4d", type: "mc", marks: 2, diff: 3,
@@ -1045,7 +1045,7 @@
         3: "Pecking order has no target gearing to keep."
       },
       why: "Internal funds come first: they cost nothing to raise and send no signal. With spare cash and nothing else planned for it, the project is funded from cash; debt would come next only if the cash ran out.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "e4d-10", o: "e4d", type: "mc", marks: 2, diff: 2,
@@ -1191,7 +1191,7 @@
             2: "This adds the debt to the value; issuing debt to buy back shares does not add $40m of value."
           },
           why: "Without tax, a company's value does not depend on its gearing: it stays at $120m, of which $40m is now debt and $80m equity.",
-          rev: ["fact"]
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e4-01-4", type: "match", marks: 2, diff: 2,
@@ -1222,7 +1222,7 @@
           rev: ["solve", "fact"]
         }
       ],
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     }
   ],
   cr: [

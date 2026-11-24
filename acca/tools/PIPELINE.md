@@ -28,7 +28,11 @@ As of 2026-11-22 (UTC):
 - **PM**: complete and live (111 outcomes, 1,607 questions, 29 Section B cases, 14 Section C questions with figures
   to complete and written answers marked against a guide; the mock is the real exam, 100 marks, with one Section C
   question from area E and one from C or D: `crAreas: ['e', 'cd']`). PM's pages show its own formulae sheet.
-- **Next**: TX or FM (the next Applied Skills papers), on the same pipeline; then AI marking of written answers.
+- **FM**: complete and live (88 outcomes, 1,306 questions, 29 Section B cases, 12 Section C questions; the mock is
+  the real exam, 100 marks, two Section C questions from areas C, D and E, never the same one twice). FM's pages show
+  ACCA's FM formulae sheet and the present value and annuity tables. Every discounting answer has one right answer
+  whatever reasonable method is used (the factors are given, or the unit is coarse enough).
+- **Next**: TX (UK variant: needs its own tax tables), then AI marking of written answers.
 - **Not verified for any paper**: a real phone or Safari, and difficulty against the real exam (the owner sits
   ACCA's own specimen exam and compares).
 

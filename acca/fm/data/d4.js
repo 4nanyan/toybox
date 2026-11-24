@@ -625,7 +625,7 @@
       answer: [1, 3],
       wrong: { 0: "A lender's refusal is imposed from outside: hard rationing.", 2: "Investors' unwillingness limits what the company can raise from outside: hard rationing.", 4: "A limit on bank lending set by the government comes from outside the company: hard rationing." },
       why: "Soft rationing is a limit the company's own managers choose, for example to protect control or avoid more interest commitments; hard rationing comes from lenders and markets.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "d4c-07", o: "d4c", type: "mc", marks: 2, diff: 1,

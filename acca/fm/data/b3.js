@@ -264,7 +264,7 @@
         "To the nearest $: $23,464."
       ],
       why: "Money market deposits pay simple interest for the days the money is held. The annual rate is scaled by 61 ÷ 365 of a year.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "b3a-08", o: "b3a", type: "match", marks: 2, diff: 2,
@@ -322,7 +322,7 @@
       answer: 3,
       wrong: { 0: "A cap is an interest rate option that limits the cost if rates rise: a money market tool for interest rate risk.", 1: "A swap can turn floating-rate interest into fixed, or the reverse: a tool for interest rate risk.", 2: "Short-term borrowing in the currency, repaid from the receipt, fixes its home-currency value now: a money market hedge of currency risk." },
       why: "Issuing shares raises permanent capital in the stock market. It does not fix or limit a future interest rate or exchange rate, so it is not a money market tool for managing these risks.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "b3a-13", o: "b3a", type: "mc", marks: 2, diff: 2,
@@ -533,7 +533,7 @@
         "Annual rate = 0.2406% x 365 ÷ 21 = 4.18%."
       ],
       why: "A repo is a secured loan: the amount received is the principal and the higher buy-back price includes the interest. Annualise by 365 ÷ days.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-14", o: "b3b", type: "mc", marks: 2, diff: 2,
@@ -603,7 +603,7 @@
         "Annual yield = 2.0616% x 365 ÷ 182 = 4.13%."
       ],
       why: "A discount instrument pays no interest; the return is the difference between price and face value, measured against the price paid and annualised by 365 ÷ days.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-04", o: "b3c", type: "num", marks: 2, diff: 2,
@@ -742,7 +742,7 @@
       answer: 3,
       wrong: { 0: "This multiplies by 180 ÷ 365 instead of 365 ÷ 180.", 1: "This is the return for 180 days, not annualised.", 2: "This divides the discount by face value instead of the price paid." },
       why: "Return = $150,000. Yield = $150,000 ÷ $4,850,000 x 365 ÷ 180 = 6.27%. The yield is measured against the amount invested and scaled to a 365-day year.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-15", o: "b3c", type: "mc", marks: 2, diff: 2,
@@ -751,7 +751,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: commercial paper is short-term, usually issued for less than a year.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: that is how deposits and CDs pay." },
       why: "Money market deposits and CDs pay principal plus interest. Commercial paper is a money market instrument, so its terms run from days to under a year; debt of two to five years belongs to the capital market.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-16", o: "b3c", type: "num", marks: 2, diff: 2,
@@ -763,7 +763,7 @@
         "= $2,031,561.64, which is $2,031,562."
       ],
       why: "Commercial paper is a discount instrument: the face value repaid at maturity is the cash received plus the investors' return on it for 120 days.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -830,10 +830,10 @@
           answer: 3,
           wrong: { 0: "This treats the second number as the length of the loan; it covers months 4 to 6, only two months.", 1: "This covers the next six months from today, but the borrowing does not start for four months.", 2: "This covers months 6 to 10, starting two months too late and running for only four months." },
           why: "An FRA is named by the months from today to the start and to the end of the period. The loan starts in four months and runs six months, ending in month 10: a 4 v 10 FRA.",
-          rev: ["fact"]
+          rev: ['solve', 'fact']
         }
       ],
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     }
   ]
 };

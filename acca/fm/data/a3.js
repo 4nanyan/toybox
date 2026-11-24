@@ -345,7 +345,7 @@
       answer: 3,
       wrong: { 0: "Suppliers stand to gain new orders from the plant.", 1: "Lenders care about being repaid; pollution matters to them only if it threatens the company's ability to pay.", 2: "Customers are mainly concerned with products and prices." },
       why: "Local communities want jobs and a clean environment. They bear the risk of pollution from a plant on their doorstep, while the profits go to the shareholders.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "a3a-12", o: "a3a", type: "mc", marks: 2, diff: 1,
@@ -454,7 +454,7 @@
       cols: ["Monitoring cost", "Residual loss"],
       answer: [0, 0, 1, 1],
       why: "Monitoring costs pay for watching the agents; residual loss is the value still lost because directors' goals differ from shareholders', despite the monitoring.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "a3b-05", o: "a3b", type: "mc", marks: 2, diff: 2,
@@ -519,7 +519,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 1, 0],
       why: "Monitoring is an agency cost. Agency problems are greatest where ownership is widely spread and separate from control; an owner-manager has no agent to watch. A high fixed salary does not tie pay to results. A falling share price invites takeover, which usually costs directors their jobs.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "a3b-10", o: "a3b", type: "mc", marks: 2, diff: 3,
@@ -691,7 +691,7 @@
       cols: ["Accounting figures only", "Uses the share price"],
       answer: [0, 0, 1, 1],
       why: "ROCE and EPS come from the accounts alone. Dividend yield and total shareholder return both use the market price of the share, so they reflect what investors think it is worth.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "a3c-10", o: "a3c", type: "num", marks: 2, diff: 2,
@@ -823,7 +823,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: listing rules bind only the companies whose shares the exchange lists.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: approval of major transactions protects outside investors." },
       why: "Listing rules are the conditions a stock exchange sets for the companies it lists, such as prompt disclosure and shareholder approval of major transactions. Unlisted companies are not bound by them.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "a3d-06", o: "a3d", type: "mc", marks: 2, diff: 2,
@@ -851,7 +851,7 @@
       answer: 1,
       wrong: { 0: "Dilution happens only if options are exercised, which is unlikely below the exercise price.", 2: "The options are not exercisable for two years.", 3: "She gains only if the price rises above $3.50." },
       why: "With the price well below the exercise price the options are worthless on exercise, so Ruth may see little chance of a reward and the incentive is lost.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "a3d-08", o: "a3d", type: "mc", marks: 2, diff: 2,

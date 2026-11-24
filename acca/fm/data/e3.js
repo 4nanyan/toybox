@@ -840,7 +840,7 @@
         "PBIT = $1,750,000, or 1,750 in $'000."
       ],
       why: "At the indifference point both options give the same EPS. Above it debt gives the higher EPS, because extra profit is shared among fewer shares.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "e3c-10", o: "e3c", type: "num", marks: 2, diff: 2,
@@ -871,7 +871,7 @@
         3: "This applies the new P/E ratio to the old EPS: 40 cents x 10 = $4.00."
       },
       why: "Share price = EPS x P/E ratio. Now: 40 cents x 12 = $4.80. After the loan: 45 cents x 10 = $4.50, a fall of 30 cents. Higher EPS from debt need not raise shareholder wealth if the market values the riskier earnings at a lower multiple.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "e3c-12", o: "e3c", type: "mr", marks: 2, diff: 2,
@@ -971,7 +971,7 @@
         "ke = Rf + βe(E(rm) - Rf) = 3% + 1.24 x 5% = 9.20%."
       ],
       why: "The CAPM prices systematic risk: the risk-free rate plus the equity beta times the market risk premium, E(rm) - Rf.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "e3d-04", o: "e3d", type: "mc", marks: 2, diff: 3,
@@ -1171,7 +1171,7 @@
             3: "This is the total of the allowances, not the tax they save."
           },
           why: "With no scrap value, the reducing balance allowances and the year 4 balancing allowance add up to the full cost of $400,000, so they save 25% x $400,000 = $100,000 of tax in total.",
-          rev: ["fact"]
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e3-01-2", type: "num", marks: 2, diff: 2,
@@ -1223,7 +1223,7 @@
           rev: ["solve", "fact"]
         }
       ],
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     }
   ],
   cr: [
@@ -1267,7 +1267,7 @@
             "Option 1 interest cover = $11.5m ÷ $0.9m = 12.78 times; Option 2 = $11.5m ÷ $1.74m = 6.61 times."
           ],
           why: "Debt adds interest but no shares, so it raises EPS and gearing and lowers interest cover; a rights issue adds shares and equity but no interest.",
-          rev: ["fact"]
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-e3-01-2", type: "num", marks: 2, diff: 3,
@@ -1311,7 +1311,7 @@
             { p: "A reasoned conclusion: Option 1 (or a mix, for example no more than $9m of new debt, which takes gearing to exactly 60%) is preferable, as Option 2 breaches the covenant.", m: 1 }
           ],
           model: "Option 2, the loan notes, gives the higher EPS next year: 36.6 cents against 33.1 cents for the rights issue. Both are above this year's 30.75 cents. The gap arises because the expected PBIT of $11.5m is far above the indifference point of $5.94m, so the extra profit is shared among 20m shares rather than 24m, and the fixed interest of $0.84m is small compared with the extra PBIT. On EPS alone, the chief executive is right.\n\nHowever, Option 2 would raise gearing to 67.5% of book equity, above the 60% limit in the covenant on the existing loan notes. Sorvington cannot issue the new debt without breaching that covenant unless the existing lenders agree, which they may do only for a higher rate or tighter terms; a breach could allow them to demand repayment. Interest cover of 6.61 times stays above the 4-times covenant (PBIT could fall by about 39% before that limit is reached), but it is about half the 12.78 times under Option 1. More debt adds financial risk: EPS would rise and fall more sharply with PBIT, and shareholders may demand a higher return. The higher EPS may not raise the share price. At a P/E of 12, Option 2 implies a price of about $4.39 against $3.98 under Option 1, but if the market applies a ratio below about 10.9 to the riskier earnings, Option 2 would leave shareholders worse off. The new loan notes would also use the factory as security, reducing Sorvington's capacity to borrow in future, and would have to be repaid or refinanced in eight years.\n\nOption 1 keeps gearing at a comfortable 28.8%. At a P/E of 12, the share price of about $3.98 is above the theoretical ex-rights price of $3.83, so shareholders who take up their rights gain. The main drawback is that some large shareholders may not be able to take up their rights; they could sell them, but their share of control would fall, and Sorvington may need the issue underwritten.\n\nOn balance, Sorvington should choose the rights issue, or a mix of equity and debt that keeps gearing within 60% (no more than $9m of new debt), because Option 2 breaches the existing covenant and adds risk that may cancel out its higher EPS.",
-          rev: ["fact"]
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-e3-01-5", type: "write", marks: 4, diff: 2,
@@ -1329,7 +1329,7 @@
           rev: ["solve", "fact"]
         }
       ],
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     }
   ]
 };

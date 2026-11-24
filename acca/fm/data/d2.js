@@ -360,7 +360,7 @@
         "Tax saved = $12,000 x 30% = $3,600."
       ],
       why: "Reducing-balance TAD is 25% of the written-down value at the start of each year; the cash benefit is the TAD times the tax rate.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "d2b-02", o: "d2b", type: "num", marks: 2, diff: 2,
@@ -372,7 +372,7 @@
         "Balancing allowance = $50,625 - $25,000 = $25,625."
       ],
       why: "In the year of sale, written-down value less sale proceeds is allowed; TAD and the balancing allowance together equal cost less proceeds ($95,000).",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "d2b-03", o: "d2b", type: "mc", marks: 2, diff: 2,
@@ -822,7 +822,7 @@
             "NPV = 1,737.0 - 1,385.4 = 351.6, or $352,000."
           ],
           why: "Each item is inflated at its own rate, tax and TAD savings fall a year later, working capital moves with each year's sales, and the money cash flows are discounted at the nominal after-tax rate.",
-          rev: ["fact"]
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-d2-01-2", type: "write", marks: 5, diff: 2,
@@ -858,7 +858,7 @@
           rev: ["solve", "fact"]
         }
       ],
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "cr-d2-02", area: "d", o: ["d2a", "d2c"],

@@ -477,7 +477,7 @@
       answer: [0, 2],
       wrong: { 1: "In months 2-3 liabilities of $12m exceed assets of $3m: a negative gap of $9m.", 3: "The totals hide a positive gap in month 1 and a larger negative gap later; the timing of re-pricing matters.", 4: "Unequal amounts re-pricing are gap exposure; basis risk concerns different reference rates." },
       why: "Month 1 has a positive gap of $6m, so a rise in rates adds more to income than to cost. Across the three months, liabilities of $16m exceed assets of $13m by $3m. Gap analysis groups items by re-pricing period.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -538,7 +538,7 @@
           answer: [0, 2],
           wrong: { 1: "Rate-sensitive assets and liabilities both fall by $4m, so the gap is unchanged.", 3: "This removes rate-sensitive assets, widening the gap.", 4: "Invoicing in dollars manages currency risk, not the interest rate gap." },
           why: "Vexmorin has more rate-sensitive liabilities than assets. Moving part of the borrowing to fixed rates takes it out of the items that re-price, so the gap narrows.",
-          rev: ["fact"]
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-g1-01-5", type: "mc", marks: 2, diff: 2,
@@ -555,7 +555,7 @@
           rev: ["solve", "fact"]
         }
       ],
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     }
   ]
 };

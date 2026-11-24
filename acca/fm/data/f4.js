@@ -214,7 +214,7 @@
         3: "Prices reflect expected future dividends, so they move when the news is known, not when the dividend is paid."
       },
       why: "In a strong-form efficient market prices reflect all information, private as well as public, so the price would fall as soon as the board decided. Real markets are not strong-form efficient, which is why insider dealing is illegal.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "f4a-04", o: "f4a", type: "mr", marks: 2, diff: 2,
@@ -468,7 +468,7 @@
       answer: 1,
       wrong: { 0: "This divides the $0.65 premium by the bid price instead of the market price.", 2: "This is the market price as a percentage of the bid price.", 3: "This is the bid price as a percentage of the market price, not the premium." },
       why: "Premium = ($3.15 - $2.50) ÷ $2.50 = $0.65 ÷ $2.50 = 26%. On 18m shares the bid is worth $56.7m against a market capitalisation of $45m.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "f4b-04", o: "f4b", type: "mc", marks: 2, diff: 1,
@@ -608,7 +608,7 @@
         "Value of the holding = 60,000 x $3.375 = $202,500."
       ],
       why: "A discount for lack of marketability lowers the value per share taken from a listed proxy, because unquoted shares are harder to sell.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "f4b-14", o: "f4b", type: "mc", marks: 2, diff: 1,
@@ -667,7 +667,7 @@
       answer: 0,
       wrong: { 1: "He is not copying other investors; he is buying after bad news.", 2: "He is not claiming special skill; he is judging the price against an old figure.", 3: "He is not filtering evidence for a view; he is tied to the old price of $5.00." },
       why: "Anchoring is relying on a reference figure, here the old price of $5.00, and adjusting too little to new information about value.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "f4c-04", o: "f4c", type: "mc", marks: 2, diff: 2,
@@ -875,7 +875,7 @@
             3: "Her trade used public news; it says nothing about whether prices reflect private information."
           },
           why: "The price jumped to its new level on day 0 and stayed there, so buying after the news gave no abnormal return: published information was already in the price, as semi-strong efficiency predicts.",
-          rev: ["fact"]
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-f4-01-2", type: "mc", marks: 2, diff: 2,
@@ -939,7 +939,7 @@
           rev: ["solve", "fact"]
         }
       ],
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     }
   ],
   cr: []

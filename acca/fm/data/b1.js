@@ -349,7 +349,7 @@
       answer: 1,
       wrong: { 0: "Selling its own currency adds to the supply of it and pushes it down further: the action to stop it rising above the band.", 2: "A rate cut makes deposits in the currency less attractive, so it would weaken further.", 3: "Buying bonds adds money to the banking system and tends to lower interest rates, which weakens the currency." },
       why: "Under a managed rate the central bank buys its own currency with its reserves when it nears the floor of the band. The extra demand holds the price up; raising interest rates would help in the same direction.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "b1a-15", o: "b1a", type: "mc", marks: 2, diff: 1,
@@ -599,7 +599,7 @@
         "NPV = -$140,000 + $165,200 = $25,200."
       ],
       why: "Government help is a cash flow of the project and is discounted like any other. Here the grant turns the NPV positive, so it changes the decision.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "b1c-04", o: "b1c", type: "num", marks: 2, diff: 1,
@@ -661,7 +661,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: grants usually require jobs, a location or spending to be kept for a period.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: price fixing is an anti-competitive agreement, which competition law punishes with fines." },
       why: "Price fixing between rivals is an anti-competitive agreement, and authorities can fine the companies involved. Grants usually carry conditions, and breaking them can mean repaying the money.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "b1c-09", o: "b1c", type: "mc", marks: 2, diff: 1,
@@ -823,10 +823,10 @@
           cols: ["True", "False"],
           answer: [0, 1, 0, 0],
           why: "A carbon tax is a tax, a fiscal tool, used for an environmental aim. Higher rates cut demand for goods often bought on credit. A fixed rate locks in today's cost. By the Fisher formula, 1.055 ÷ 1.06 = 0.9953, a real rate of about -0.47%.",
-          rev: ["fact"]
+          rev: ['solve', 'fact']
         }
       ],
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     }
   ]
 };

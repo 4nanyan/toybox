@@ -303,7 +303,7 @@
         "Saving = $352,500 - $340,000 = $12,500."
       ],
       why: "Replacing $0.5m of 8% long-term finance with 5.5% overdraft saves 2.5% on it: cheaper, but that $0.5m now depends on the bank renewing the overdraft.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "c3b-04", o: "c3b", type: "match", marks: 2, diff: 2,

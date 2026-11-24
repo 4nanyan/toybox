@@ -110,7 +110,7 @@
         "Market value = $23.34 + $71.17 = $94.51, or $94.5."
       ],
       why: "A convertible's terminal value is the higher of its conversion value and its redemption value. Interest and that terminal value are discounted at the investors' required return.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "f3a-06", o: "f3a", type: "mc", marks: 2, diff: 2,
@@ -321,10 +321,10 @@
           cols: ["True", "False"],
           answer: [0, 0, 1, 1],
           why: "Holders take the higher of the conversion value of 30 shares and the $100 redemption value. The floor is the straight-debt value. Market values use pre-tax returns, and a higher required return lowers value.",
-          rev: ["fact"]
+          rev: ['solve', 'fact']
         }
       ],
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     }
   ],
   cr: []

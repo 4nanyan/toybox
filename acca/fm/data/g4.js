@@ -109,7 +109,7 @@
         "Settlement = 0.60% x $6,000,000 x 9/12 = $27,000, paid by the bank."
       ],
       why: "With the reference rate above the FRA rate, the bank pays the difference on the notional amount for the nine-month period.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "g4a-02", o: "g4a", type: "mc", marks: 2, diff: 2,
@@ -118,7 +118,7 @@
       answer: 1,
       wrong: { 0: "This is the loan rate before the FRA settlement is set off.", 2: "This is the FRA rate alone, leaving out the 0.9% margin.", 3: "This is the reference rate, which the FRA hedges away." },
       why: "The FRA fixes the reference rate at 5.25%: Kirvane pays the bank the 0.55% shortfall. The margin of 0.9% stays, so the effective rate is 6.15%.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "g4a-03", o: "g4a", type: "num", marks: 2, diff: 2,
@@ -129,7 +129,7 @@
         "Settlement = 0.55% x $10,000,000 x 3/12 = $13,750, paid by Hexovar."
       ],
       why: "With the reference rate below the FRA rate, the borrower pays the bank, giving up the benefit of the fall: its rate stays fixed.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "g4a-04", o: "g4a", type: "mc", marks: 2, diff: 1,
@@ -482,7 +482,7 @@
           answer: 0,
           wrong: { 1: "4.95% is the rate for a borrower; a depositor fixes at the lower rate.", 2: "A 6-12 FRA covers six months, but the deposit lasts three.", 3: "A 9-12 FRA starts in month 9, after the deposit has begun." },
           why: "The deposit runs from month 6 to month 9, so a 6-9 FRA, and a depositor fixes at the lower rate of the quote.",
-          rev: ["fact"]
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-g4-01-2", type: "mc", marks: 2, diff: 2,
@@ -491,7 +491,7 @@
           answer: 0,
           wrong: { 1: "The reference rate is below the FRA rate, so the borrower pays the bank, not the other way round.", 2: "This uses the full year instead of the six-month period of the loan.", 3: "This uses three months instead of the six-month period of the loan." },
           why: "Difference = 5.10% - 4.20% = 0.90%; 0.90% x $15,000,000 x 6/12 = $67,500. Below the FRA rate, the borrower pays the bank the difference.",
-          rev: ["fact"]
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-g4-01-3", type: "num", marks: 2, diff: 2,
@@ -502,7 +502,7 @@
             "Cost = 6.60% x $15,000,000 x 6/12 = $495,000."
           ],
           why: "The FRA fixes the reference rate at 5.10%; adding the 1.5% margin gives the fixed effective rate.",
-          rev: ["fact"]
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-g4-01-4", type: "mr", marks: 2, diff: 2,
@@ -534,7 +534,7 @@
           rev: ["solve", "fact"]
         }
       ],
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     }
   ]
 };

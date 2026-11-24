@@ -187,7 +187,7 @@
       answer: 1,
       wrong: { 0: "This leaves out the $0.15m cost of closing the business.", 2: "This leaves out the loan notes of $2.0m, which must be repaid before shareholders receive anything.", 3: "This is the net book value, not what the assets would realise." },
       why: "Realisable assets = 4.2 + 0.72 + 0.63 + 0.2 = $5.75m. Less liabilities of $2.8m and closing costs of $0.15m = $2.8m. ÷ 2.5m shares = $1.12.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "f2a-03", o: "f2a", type: "mc", marks: 2, diff: 1,
@@ -436,7 +436,7 @@
         3: "This applies Ditzo's P/E of 10 to its earnings plus synergies, ignoring the combined P/E."
       },
       why: "Combined value = ($5m + $1m + $0.5m) x 13 = $84.5m. Barnevo alone = $5m x 14 = $70m. Maximum price = $84.5m - $70m = $14.5m.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "f2b-07", o: "f2b", type: "mc", marks: 2, diff: 1,
@@ -600,7 +600,7 @@
         "P0 = $0.3816 ÷ (0.12 - 0.06) = $6.36."
       ],
       why: "Gordon's growth approximation, g = b x re, links growth to the share of earnings reinvested and the return on them; the growth model then gives the value.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "f2c-05", o: "f2c", type: "mc", marks: 2, diff: 2,
