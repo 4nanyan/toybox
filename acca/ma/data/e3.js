@@ -525,7 +525,7 @@
         "Add back the adverse cost variances: $47,700 + $9,900 = $57,600."
       ],
       why: "Standard profit on actual sales + selling price variance + cost variances = actual profit. Working backwards, deduct what was added (favourable) and add back what was deducted (adverse).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-21", o: "e3a", type: "mc", marks: 2, diff: 2,
@@ -534,7 +534,7 @@
       answer: 1,
       wrong: {"0":"This adds the favourable variance to reach budgeted profit; budgeted profit is standard profit on actual sales less a favourable volume variance.","2":"This is the number of units actually sold ($91,000 / $14).","3":"This is only the difference between actual and budgeted units."},
       why: "Actual units = $91,000 / $14 = 6,500. A favourable volume variance of $7,000 is 500 units above budget, so budgeted sales were 6,000 units.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-22", o: "e3a", type: "num", marks: 2, diff: 2,
@@ -548,7 +548,7 @@
         "Budgeted profit = actual profit + net adverse variance = $47,250 + $1,150 = $48,400."
       ],
       why: "Budgeted profit + favourable - adverse variances = actual profit, so budgeted profit = actual profit - favourable + adverse.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3b-20", o: "e3b", type: "mc", marks: 2, diff: 3,
@@ -557,7 +557,7 @@
       answer: 2,
       wrong: {"0":"This reverses every variance's direction.","1":"This also adds back the fixed overhead expenditure variance, which comes after actual contribution.","3":"This reverses the selling price variance only and ignores the variable cost variances."},
       why: "Working back from actual contribution: $126,400 - $4,800 + $2,100 - $3,500 + $900 = $121,100. The fixed overhead variance is ignored: fixed overhead is deducted below actual contribution.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3b-21", o: "e3b", type: "num", marks: 2, diff: 2,
@@ -569,7 +569,7 @@
         "Variance = (4,800 - 5,000) x $15 = $3,000 (adverse)."
       ],
       why: "Budgeted units come from budgeted contribution, which is budgeted profit plus fixed overhead. The volume variance values the shortfall at standard contribution.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3b-22", o: "e3b", type: "num", marks: 2, diff: 3,
@@ -581,7 +581,7 @@
         "Units sold = $72,600 / $12 = 6,050."
       ],
       why: "Standard contribution on actual sales = actual units x standard contribution. Work back to it from actual contribution, leaving out the fixed overhead expenditure variance.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

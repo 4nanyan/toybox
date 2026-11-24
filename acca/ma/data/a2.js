@@ -782,11 +782,11 @@
       answer: 0,
       wrong: {"1":"Building the report uses data already captured: it is a reporting cost.","2":"Reading the report is a cost of using the information, after capture.","3":"Running the valuation processes data already held on the server."},
       why: "Capture is the act of recording data at its source; here the pickers' scanning. Processing, analysing and reporting come later and are costs of using the data, not of capturing it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2c-17", o: "a2c", type: "num", marks: 2, diff: 2,
-      stem: "At Dunmore Ltd, clerks key in 1,200 supplier invoices a week, taking 2 minutes each, and are paid $18 an hour. Invoice-scanning software that reads the invoices costs $90 a week. A supervisor, paid $30 an hour, spends 5 hours a week analysing the invoice data for a report. What is the weekly cost of capturing the invoice data? Give your answer to the nearest $.",
+      stem: "At Dunmore Ltd, 1,200 supplier invoices arrive a week. Each is first read by invoice-scanning software, which costs $90 a week, and a clerk then keys in the details the software cannot read, taking 2 minutes an invoice. Clerks are paid $18 an hour. A supervisor, paid $30 an hour, spends 5 hours a week analysing the invoice data for a report. What is the weekly cost of capturing the invoice data? Give your answer to the nearest $.",
       answer: {"value":810,"dp":0,"unit":"$"},
       steps: [
         "Keying in: 1,200 x 2 minutes = 2,400 minutes = 40 hours.",
@@ -795,7 +795,7 @@
         "Capture cost = $720 + $90 = $810; the supervisor's analysis is a later reporting cost and is left out."
       ],
       why: "Capture costs are those of recording the data: the clerks' keying time and the scanning software. Analysing data already captured is a processing and reporting cost.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2a-16", o: "a2a", type: "match", marks: 2, diff: 1,
@@ -804,7 +804,7 @@
       cols: ["True","False"],
       answer: [0,0,0],
       why: "All three are true: sensors and machines create machine data, business events such as sales create transaction data, and people's posts, messages and reviews are human-sourced data.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2b-16", o: "a2b", type: "mr", marks: 2, diff: 1,
@@ -813,7 +813,7 @@
       answer: [1,3],
       wrong: {"0":"Data gathered first-hand by Hollin's own team is primary.","2":"Hollin collects this itself for its own purpose: primary data."},
       why: "Secondary data was collected by someone else for another purpose and is reused; primary data is collected first-hand for the purpose in hand.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };

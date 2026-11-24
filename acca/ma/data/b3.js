@@ -1271,7 +1271,7 @@
       answer: [0,3],
       wrong: {"1":"Time is measured on a continuous scale.","2":"Weight can take any value in a range: continuous data."},
       why: "Discrete data can take only set values, usually whole numbers that are counted; continuous data is measured and can take any value in a range.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3e-16", o: "b3e", type: "num", marks: 2, diff: 1,
@@ -1284,7 +1284,7 @@
         "Expected profit = $9,000 + $2,700 - $800 = $10,900."
       ],
       why: "An expected value weights each outcome by its probability and adds the results; a loss enters as a negative.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3f-16", o: "b3f", type: "match", marks: 2, diff: 1,
@@ -1293,7 +1293,7 @@
       cols: ["True","False"],
       answer: [0,0,0,0],
       why: "All four are true: the bell curve is symmetrical, so mean, median and mode coincide; 68.26% lies within one standard deviation each side; the whole area is the total probability, 1.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };

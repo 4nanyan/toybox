@@ -1330,7 +1330,7 @@
         3: "A basic standard is left unchanged for years to show trends; this one is set on perfect conditions."
       },
       why: "An ideal standard assumes perfect conditions with no allowance for losses or delays. Because it can almost never be met, it often demotivates staff, as at Halberton.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3c-15", o: "d3c", type: "mc", marks: 2, diff: 2,
@@ -1343,7 +1343,7 @@
         3: "Actual profit of $73,000 is above the flexed $66,000, so the difference is favourable."
       },
       why: "Flexed profit = 18,000 x ($30 - $18) - $150,000 = $66,000. Actual = $558,000 - $333,000 - $152,000 = $73,000: $7,000 favourable. Lower profit than the original budget came from lower volume.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3d-15", o: "d3d", type: "mr", marks: 2, diff: 2,
@@ -1362,7 +1362,7 @@
         4: "Advertising is run centrally; the manager cannot change its cost."
       },
       why: "Managers should be judged only on what they control: here their staff rosters (overtime) and the local purchase of supplies.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [

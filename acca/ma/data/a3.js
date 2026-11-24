@@ -999,7 +999,7 @@
       answer: 3,
       wrong: {"0":"Supervising assembly has nothing to do with selling or delivering.","1":"Direct labour works on the product itself; Gareth does not.","2":"He works in the factory, so his pay is a production cost, not administration."},
       why: "Labour in the factory that cannot be traced to units, such as supervision, is indirect labour and part of production overhead.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3b-16", o: "a3b", type: "mc", marks: 2, diff: 1,
@@ -1008,7 +1008,7 @@
       answer: 0,
       wrong: {"1":"A stepped cost jumps at set activity levels; this one rises a little with every delivery.","2":"A variable cost is nil at nil activity; here the salary is paid regardless.","3":"The pay rises with deliveries, so it is not fixed."},
       why: "A semi-variable cost has a fixed part ($2,000 a month) and a variable part ($0.40 a delivery), so it rises with activity from a base above nil.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3e-16", o: "a3e", type: "mc", marks: 2, diff: 2,
@@ -1017,7 +1017,7 @@
       answer: 2,
       wrong: {"0":"A revenue centre answers for revenue only, yet Ingrid controls costs too.","1":"It was a profit centre; deciding on capital spending makes it an investment centre.","3":"A cost centre answers for costs only."},
       why: "A manager who controls revenue, costs and the investment in assets runs an investment centre, judged by measures such as ROI or residual income.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3b-17", o: "a3b", type: "match", marks: 2, diff: 2,
@@ -1026,7 +1026,7 @@
       cols: ["True","False"],
       answer: [1,1,1],
       why: "All three are false. Rent cannot be traced to units, so it is an overhead; commission is a selling cost; a cost rising in steps is stepped fixed, fixed over each range of activity.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };

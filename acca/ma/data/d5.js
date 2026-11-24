@@ -988,7 +988,7 @@
       cols: ["True","False"],
       answer: [0,0,0],
       why: "All three are true: managers answer for what they control; apportioned head office costs are set elsewhere; a senior manager may control a cost (such as rent) that a junior one cannot.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

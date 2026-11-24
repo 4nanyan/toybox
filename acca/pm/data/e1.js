@@ -2125,7 +2125,7 @@
         "ROCE = 1.86 ÷ 12.0 x 100 = 15.5%."
       ],
       why: "ROCE uses the profit earned for all providers of long-term capital, so finance costs are added back to profit before tax, and capital employed includes the loans.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1a-17", o: "e1a", type: "mc", marks: 2, diff: 2,
@@ -2138,7 +2138,7 @@
         3: "This uses the 20% of revenue paid in cash instead of the credit sales."
       },
       why: "Credit sales = 80% x $7.3m = $5.84m. Collection period = $960,000 ÷ $5,840,000 x 365 = 60 days, well beyond the 45-day terms.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1b-16", o: "e1b", type: "num", marks: 2, diff: 1,
@@ -2148,7 +2148,7 @@
         "Complaints per 1,000 parcels = 312 ÷ 48,000 x 1,000 = 6.5."
       ],
       why: "A non-financial indicator is stated as a rate so that months of different size can be compared: 6.5 is within the contract's limit of 7.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1c-16", o: "e1c", type: "mc", marks: 2, diff: 2,
@@ -2166,7 +2166,7 @@
         3: "Margin held and share rose, so performance was not worse in every way."
       },
       why: "Results must be judged against the market: a 9% fall in a market down 12% means Talbern's share of the market rose, a relatively good result.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1d-16", o: "e1d", type: "mc", marks: 2, diff: 2,
@@ -2184,7 +2184,7 @@
         3: "A bonus on profit alone still rewards cutting servicing and training."
       },
       why: "Short-termism comes from rewarding a single short-term measure. Adding non-financial measures that cover long-term health, such as maintenance and training, removes the gain from cutting them.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1e-16", o: "e1e", type: "match", marks: 2, diff: 2,
@@ -2198,7 +2198,7 @@
       cols: ["Financial", "Customer", "Internal business process", "Learning and growth"],
       answer: [0, 1, 2, 3],
       why: "Revenue is financial; renewal shows how members see the gym (customer); repair time measures a process Orbiston must excel at; staff training builds the ability to improve (learning and growth).",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [
@@ -2742,7 +2742,7 @@
             "Staff turnover = 104 ÷ 400 x 100 = 26.0%."
           ],
           why: "Each measure is a rate, so years of different size can be compared. Read each label: the order value is in $, the rest are %.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "cr-e1-03-2", type: "write", marks: 15, diff: 2,
@@ -2768,10 +2768,10 @@
           ],
           model: "Financial perspective\nRevenue fell by 9.0%, from $48.0m to $43.68m. This must be judged against the market, which fell by 12%: Brindlecote's share rose from 4.0% to about 4.1%, a relatively good result. Profit is weaker. Operating profit fell by 24%, from $4.32m to $3.28m, and the margin from 9.0% to 7.5%, because costs did not fall with volume and the warehouse move added cost. Orders fell by 6.7% and average order value from $80.00 to $78.00, partly because of the 10% loyalty discount. The training cut and pay freeze protected this year's profit, but they create risks elsewhere.\n\nCustomer perspective\nThe strategy depends on delivery on the day promised, and this fell from 95.0% to 92.0% of orders, the result of the picking errors and late despatches at the new warehouse. Returns rose from 6.0% to 7.0% of orders, and in number from 36,000 to 39,200 although fewer orders were delivered, which fits wrong items being packed. Satisfaction fell from 86% to 81%, which threatens future sales. On the positive side, repeat customers placed 44% of orders against 41%, though this loyalty was partly bought with the discount.\n\nInternal business process perspective\nThe new warehouse was meant to cut handling costs, yet warehouse and delivery cost per order rose by 9.5%, from $9.50 to $10.40. Teething problems and the spreading of the warehouse's costs over fewer orders explain this. Once the picking system works, cost per order should fall, so 20X6 is distorted by one-off disruption and 20X7 will be the fairer test.\n\nLearning and growth perspective\nInnovation is a strength: own-brand launches rose from 40 to 65, and products launched in the last two years earned 24% of revenue against 18%, supporting the distinctive range. People are the weakness. Staff turnover rose from 18.0% to 26.0%, perhaps because of the pay freeze, losing skills and adding recruitment costs. Training hours per employee fell by 32%, from 22 to 15, just when new systems and new staff needed more training. These links matter: less training and higher turnover lead to process errors, then late and wrong deliveries, then lower satisfaction, which will reach revenue later.\n\nComment\nThe chief executive's statement is partly fair: Brindlecote gained share in a falling market, kept more repeat customers and launched successful ranges. But delivery, the core of its strategy, worsened, profit fell by almost a quarter, and the cuts in training and pay may store up problems. 'Solid progress' overstates the year. The data cover only two years and give no competitor figures for delivery or satisfaction, so the board should watch whether the warehouse problems are resolved in 20X7.",
           why: "Use the four perspectives as headings, as the requirement asks: the marker looks for points under each. Each point needs the movement, its cause in the scenario and what it means; restating figures earns nothing, and comparing with the market (12% down) turns a 9% fall into a gain in share.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     }
   ]
 };

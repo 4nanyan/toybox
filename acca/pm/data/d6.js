@@ -1075,7 +1075,7 @@
         "(Market size variance = (18,000 - 20,000) x $25 = $50,000 adverse; together $5,000 adverse, the sales volume variance.)"
       ],
       why: "The market share variance compares actual sales with the budgeted share of the actual market, at standard contribution; it measures the sales team, while the market size variance is a planning matter.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6c-18", o: "d6c", type: "mc", marks: 2, diff: 2,
@@ -1088,7 +1088,7 @@
         2: "The buyer paid $5.80, below the revised $6.00, so the operational variance is favourable."
       },
       why: "Operational price variance = (revised standard price - actual price) x actual quantity = ($6.00 - $5.80) x 10,000 = $2,000 favourable. The buyer did well against the market price that applied.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6c-19", o: "d6c", type: "num", marks: 2, diff: 3,
@@ -1101,7 +1101,7 @@
         "(Planning efficiency = (8 x 400 - 1,638.4) x $20 = $31,232 favourable.)"
       ],
       why: "The revised standard allows for learning, so the operational variance compares actual hours with what 8 batches should have taken on the learning curve, at the standard rate.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6b-15", o: "d6b", type: "mr", marks: 2, diff: 2,
@@ -1120,7 +1120,7 @@
         4: "Winning customers is the sales team's task; missing the target is poor operational performance."
       },
       why: "A standard is revised only for changes beyond managers' control that could not have been foreseen, such as a new tax or an industry-wide pay deal. Revising for managers' own failures would hide poor performance.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [

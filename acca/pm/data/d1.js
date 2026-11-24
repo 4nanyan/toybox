@@ -1933,7 +1933,7 @@
       answer: [0, 2],
       wrong: { 1: "Activity-based budgeting suits service businesses too: warehousing has clear activities such as picking and delivering.", 3: "That is the single-driver view of traditional budgeting; activity-based budgeting uses a driver for each activity.", 4: "An activity-based budget can be flexed to the actual driver volumes, so flexing becomes more accurate, not impossible." },
       why: "Activity-based budgeting needs driver data Merrow does not collect, so new systems and staff time are needed and must pass a cost-benefit test; facility-level costs such as rent have no driver.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1d-16", o: "d1d", type: "num", marks: 2, diff: 1,
@@ -1944,7 +1944,7 @@
         "Production = sales + closing inventory - opening inventory = 8,400 + 1,440 - 1,300 = 8,540 benches."
       ],
       why: "Production must cover the sales of the quarter and build the closing inventory wanted, less what is already held at the start.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1d-17", o: "d1d", type: "mc", marks: 2, diff: 2,
@@ -1957,7 +1957,7 @@
         3: "These are the good sinks needed; 4% of the sinks made will be rejected, so more must be started."
       },
       why: "Good sinks needed = 12,000 + 2,600 - 2,000 = 12,600. Only 96% of sinks made pass inspection, so 12,600 ÷ 0.96 = 13,125 must be made.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1d-18", o: "d1d", type: "mc", marks: 2, diff: 2,
@@ -1970,7 +1970,7 @@
         2: "This bases plastic use on the 8,400 trucks sold, not the 8,000 trucks made."
       },
       why: "Production = 8,400 + 600 - 1,000 = 8,000 trucks, using 24,000 kg. Purchases = 24,000 + 4,200 - 5,000 = 23,200 kg x $2.50 = $58,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1d-19", o: "d1d", type: "num", marks: 2, diff: 2,
@@ -1982,7 +1982,7 @@
         "Budget = 2,100 x $46.80 + $38,000 = $98,280 + $38,000 = $136,280."
       ],
       why: "An activity-based budget is driver volume x cost per driver, plus the activity's fixed cost; the driver volume here is an expected value and the rate is inflated first.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [
@@ -2148,7 +2148,7 @@
             "Production = 18,000 + 4,400 - 3,400 = 19,000 packs."
           ],
           why: "Production = sales + closing inventory - opening inventory; the opening inventory is the 3,400 packs expected, not 20% of quarter 1 sales.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d1-03-2", type: "num", marks: 2, diff: 2,
@@ -2160,7 +2160,7 @@
             "Purchases = 114,000 + 12,400 - 11,400 = 115,000 kg x $0.80 = $92,000."
           ],
           why: "Clay held at the start of quarter 2 is 10% of quarter 2's needs, and at the end 10% of quarter 3's, so purchases are usage plus the rise in clay held.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d1-03-3", type: "mc", marks: 2, diff: 2,
@@ -2173,7 +2173,7 @@
             3: "This deducts the idle time instead of paying for it."
           },
           why: "Productive hours = 24,800 x 0.25 = 6,200. These are 90% of the hours paid: 6,200 ÷ 0.9 = 6,888.9 hours x $18 = $124,000.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d1-03-4", type: "mc", marks: 2, diff: 2,
@@ -2186,7 +2186,7 @@
             2: "This leaves out the department's fixed cost of $30,000."
           },
           why: "Expected orders = 0.7 x 2,000 + 0.3 x 2,600 = 2,180. Rate = $64 x 1.05 = $67.20. Budget = 2,180 x $67.20 + $30,000 = $176,496.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d1-03-5", type: "match", marks: 2, diff: 2,
@@ -2200,10 +2200,10 @@
           cols: ["True", "False"],
           answer: [0, 0, 1, 1],
           why: "Sales is the principal budget factor, so it comes first. A further 5% of 22,000 = 1,100 packs. Production (19,000) is above sales (18,000), as inventory is built up. Idle time is paid, so it is budgeted.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   cr: [
@@ -2332,7 +2332,7 @@
             "Increase = ($283,922.40 - $268,000) ÷ $268,000 = 5.94%, so 5.9%."
           ],
           why: "Each activity is budgeted as driver volume x cost per driver: orders as an expected value, set-ups from batches, and the semi-variable inspection cost split by high-low, all inflated. Read each line's unit: a $ line takes dollars, the last line a %.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "cr-d1-02-2", type: "write", marks: 6, diff: 2,
@@ -2347,14 +2347,14 @@
             { p: "Accountability: activities such as purchasing serve several departments, so it may be unclear which manager is responsible for each activity's cost, which matters because bonuses depend on keeping within budget.", m: 1 },
             { p: "Behaviour: managers judged on activity costs may cut driver volumes in harmful ways, such as larger batches to save set-ups, which raises inventory, or fewer inspections, which risks quality.", m: 1 },
             { p: "The three activities total about $284,000; if overheads are a small part of Wexcombe's costs, the gain in accuracy may not justify the effort.", m: 1 },
-            { p: "Benefit for balance: the activity-based budget is $15,922 (5.9%) above the incremental figure, which suggests that the incremental method understates the overheads caused by more batches and orders, so the new method may be worth its cost.", m: 1 }
+            { p: "Benefit for balance: the activity-based budget is $15,922 (5.9%) above this year's $268,000, more than the 3% to 5% inflation an incremental budget would add, which suggests that the incremental method understates the overheads caused by more batches and orders, so the new method may be worth its cost.", m: 1 }
           ],
-          model: "The main difficulty is cost. Activity-based budgeting needs records of each activity's driver volumes, such as purchase orders, set-ups and inspections by product, but Wexcombe's system records only labour hours. New systems and staff time are needed to gather this data, and Delyth says the last attempt took months of everyone's time. The method is worth adopting only if the benefit of better planning and control of overheads exceeds this cost.\n\nChoosing drivers is also hard. Inspection cost may depend on the tolerances of each part as well as the number of inspections, and some overheads, such as factory rent, have no clear driver and would still be shared out arbitrarily. The figures themselves are uncertain: the 1,510 orders is an expected value that cannot actually happen, since the outcome will be 1,200, 1,500 or 2,000 orders, and the inspection cost split rests on only two months' data and assumes a straight-line cost.\n\nPeople may resist. Delyth already doubts the method after the earlier attempt, so managers will need training and a clear explanation of its purpose. Activities such as purchasing serve several departments, so it may be unclear who is responsible for each cost, which matters because managers' bonuses depend on staying within budget. Judged on activity costs, managers might reduce set-ups by making larger batches, which raises inventory, or cut inspections, which risks quality.\n\nAgainst this, the activity-based budget is $283,922, 5.9% above this year's $268,000, which suggests the incremental method would understate the overheads caused by more batches and orders. Wexcombe could reduce the cost by applying the method first to these three activities and reviewing the benefit before extending it.",
+          model: "The main difficulty is cost. Activity-based budgeting needs records of each activity's driver volumes, such as purchase orders, set-ups and inspections by product, but Wexcombe's system records only labour hours. New systems and staff time are needed to gather this data, and Delyth says the last attempt took months of everyone's time. The method is worth adopting only if the benefit of better planning and control of overheads exceeds this cost.\n\nChoosing drivers is also hard. Inspection cost may depend on the tolerances of each part as well as the number of inspections, and some overheads, such as factory rent, have no clear driver and would still be shared out arbitrarily. The figures themselves are uncertain: the 1,510 orders is an expected value that cannot actually happen, since the outcome will be 1,200, 1,500 or 2,000 orders, and the inspection cost split rests on only two months' data and assumes a straight-line cost.\n\nPeople may resist. Delyth already doubts the method after the earlier attempt, so managers will need training and a clear explanation of its purpose. Activities such as purchasing serve several departments, so it may be unclear who is responsible for each cost, which matters because managers' bonuses depend on staying within budget. Judged on activity costs, managers might reduce set-ups by making larger batches, which raises inventory, or cut inspections, which risks quality.\n\nAgainst this, the activity-based budget is $283,922, 5.9% above this year's $268,000 and more than inflation of 3% to 5% would add, which suggests the incremental method would understate the overheads caused by more batches and orders. Wexcombe could reduce the cost by applying the method first to these three activities and reviewing the benefit before extending it.",
           why: "Discuss means each difficulty explained in Wexcombe's situation, with its effect, and a balanced view. 'ABB is costly' alone scores nothing: say what costs arise and that they must be weighed against the benefit.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     }
   ]
 };

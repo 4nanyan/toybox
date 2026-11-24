@@ -1836,7 +1836,7 @@
       cols: ["Yes","No"],
       answer: [1,1,1,1],
       why: "None is relevant. Depreciation is not a cash flow; past research is sunk; unchanged apportioned costs are not incremental; financing costs are reflected in the discount rate, so counting interest too would count them twice.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4f-17", o: "d4f", type: "num", marks: 2, diff: 2,
@@ -1848,7 +1848,7 @@
         "IRR = 8% + 4.6% = 12.6%."
       ],
       why: "The IRR is the rate at which NPV is nil. If NPV falls by a steady amount per 1%, divide the NPV by that fall to find how far above the current rate the IRR lies.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4f-18", o: "d4f", type: "mc", marks: 2, diff: 2,
@@ -1857,7 +1857,7 @@
       answer: 0,
       wrong: {"1":"A negative NPV means the IRR is below 10%: the rate must fall, not rise.","2":"3% is how far the rate must fall, not the IRR itself.","3":"This divides $2,100 by $6,300, the ratio upside down."},
       why: "NPV must rise by $6,300 to reach nil: $6,300 / $2,100 = 3% lower, so IRR = 10% - 3% = 7%.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4f-19", o: "d4f", type: "mc", marks: 2, diff: 3,
@@ -1866,7 +1866,7 @@
       answer: 2,
       wrong: {"0":"This adds the two NPVs, as if one were negative.","1":"This divides the $9,000 fall by 2 instead of by the 3% between the two rates.","3":"NPV is still positive at 12%, so the IRR lies above 12%, not below it."},
       why: "Fall per 1% = ($12,000 - $3,000) / 3 = $3,000. At 12% the NPV is $3,000, one more 1% step: IRR = 13%.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

@@ -509,7 +509,7 @@
       cols: ["True","False"],
       answer: [1,1,1],
       why: "All three are false. When output changes, only a flexed budget compares like with like; flexing changes volumes, not prices; flexible budgets can be drawn up in advance for several activity levels.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3b-17", o: "d3b", type: "num", marks: 2, diff: 2,
@@ -522,7 +522,7 @@
         "Flexed cost = $27,500 + $52,000 + $18,000 = $97,500."
       ],
       why: "The higher rate applies only to the units above the 10,000 threshold; fixed costs do not flex.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3b-18", o: "d3b", type: "mc", marks: 2, diff: 3,
@@ -531,7 +531,7 @@
       answer: 3,
       wrong: {"0":"Actual cost exceeded the allowance, so the variance is adverse.","1":"This charges all 7,500 units at $6, though the higher rate applies only above 6,000.","2":"This flexes every unit at $5 and ignores the overtime rate."},
       why: "Allowance = 6,000 x $5 + 1,500 x $6 = $39,000. Actual $40,100 is $1,100 more, so adverse.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3b-19", o: "d3b", type: "num", marks: 2, diff: 2,
@@ -544,7 +544,7 @@
         "Allowance = $6,000 + $24,000 + $9,000 = $39,000."
       ],
       why: "A semi-variable cost flexes only its variable part, and a step up in the rate applies only to the units beyond the threshold.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

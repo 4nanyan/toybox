@@ -1079,7 +1079,7 @@
         "Mix variance = $2,700 - $1,200 = $1,500 adverse."
       ],
       why: "The mix variance compares the actual input in the standard proportions with the actual mix, at standard prices: more of the dearer Y was used than the standard mix allows.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d4a-18", o: "d4a", type: "mc", marks: 2, diff: 2,
@@ -1092,7 +1092,7 @@
         2: "This values the 400 kg of extra input at the cost of a kg of output; extra input is valued at $3 a kg."
       },
       why: "Standard cost per kg of output = ($120 + $180) ÷ 75 = $4. Expected output = 12,000 x 0.75 = 9,000 kg; actual 8,700 kg: 300 kg x $4 = $1,200 adverse.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d4b-15", o: "d4b", type: "mc", marks: 2, diff: 2,
@@ -1110,7 +1110,7 @@
         3: "Mix and yield variances can move in opposite directions; a cheaper mix often gives a lower yield."
       },
       why: "A cheaper mix gives a favourable mix variance but may harm quality, so complaints and lost sales are the likely cost; variances should be read with quality measures.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d4c-14", o: "d4c", type: "mc", marks: 2, diff: 2,
@@ -1123,7 +1123,7 @@
         3: "Both the size and the direction are wrong: usage = mix + yield, so yield = $4,200 A + $1,300 = $5,500 A."
       },
       why: "Usage variance = mix variance + yield variance. $4,200 adverse = $1,300 favourable + yield, so yield = $5,500 adverse.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [
@@ -1231,7 +1231,7 @@
             "Mix variance = $6,000 - $480 - $1,200 = $4,320 favourable."
           ],
           why: "Using 1,000 kg less of the dearest input than the standard mix allows saves more than the extra stock and vegetables cost, so the mix variance is favourable.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d4-02-2", type: "mc", marks: 2, diff: 2,
@@ -1244,7 +1244,7 @@
             3: "This is the total usage variance, which also contains the mix variance."
           },
           why: "Standard cost per litre of output = $240 ÷ 80 = $3.00. Expected output = 20,000 x 0.8 = 16,000 litres; actual 15,600: 400 x $3.00 = $1,200 adverse.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d4-02-3", type: "mc", marks: 2, diff: 2,
@@ -1257,7 +1257,7 @@
             2: "This treats the yield variance as favourable; output fell short, so it is adverse."
           },
           why: "Standard input for 15,600 litres = 19,500 units: stock 9,750, vegetables 5,850, beef 3,900. Stock $780 A + vegetables $1,500 A + beef $5,400 F = $3,120 F, the mix variance plus the yield variance.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d4-02-4", type: "match", marks: 2, diff: 2,
@@ -1266,12 +1266,12 @@
             "The favourable mix variance arises because less beef, the dearest input, was used than the standard mix allows.",
             "The adverse yield variance may be linked to the change in mix, for example through reworked batches.",
             "A favourable mix variance shows that the quality of the soup has improved.",
-            "The yield variance is valued at the standard cost of a unit of input."
+            "The yield variance compares the actual input with that same input in the standard mix, at standard prices."
           ],
           cols: ["True", "False"],
           answer: [0, 0, 1, 1],
-          why: "Less beef than standard explains the favourable mix; a cheaper mix often lowers yield and quality. A favourable mix says nothing good about quality, and yield is valued at the standard cost of a unit of output.",
-          rev: []
+          why: "Less beef than standard explains the favourable mix; a cheaper mix often lowers yield and quality. A favourable mix says nothing good about quality, and comparing actual input with the standard mix of that input is the mix variance; the yield variance compares the output achieved with the output expected from the input.",
+          rev: ["fact"]
         },
         {
           id: "mtq-d4-02-5", type: "mc", marks: 2, diff: 3,
@@ -1289,10 +1289,10 @@
             3: "Losses partly depend on the mix and the process, so the yield variance is useful information."
           },
           why: "Variances measure cost, not quality. Setting complaints, rework and customer tests beside them shows when a cheaper mix harms the product.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   cr: [

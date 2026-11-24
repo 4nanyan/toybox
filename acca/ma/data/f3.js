@@ -580,7 +580,7 @@
       answer: [0,3],
       wrong: {"1":"Investigating variances keeps costs to the standard set: cost control.","2":"Holding spending to budget keeps costs at the target level: cost control."},
       why: "Cost control keeps costs within targets; cost reduction lowers the targets themselves for good, without lowering value.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3b-16", o: "f3b", type: "match", marks: 2, diff: 1,
@@ -589,7 +589,7 @@
       cols: ["True","False"],
       answer: [0,0,0],
       why: "All three are true: value analysis studies each function, aims to keep value while cutting cost, and considers cost, exchange, use and esteem value.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

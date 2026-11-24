@@ -1672,7 +1672,7 @@
         2: "Full cost includes fixed overhead that does not change, and it ignores the contribution lost."
       },
       why: "At full capacity the minimum is marginal cost plus the contribution lost on the outside sale: $40 + ($70 - $5 - $40) = $65, which equals the external price less the selling cost saved.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2c-16", o: "e2c", type: "mc", marks: 2, diff: 2,
@@ -1690,7 +1690,7 @@
         3: "Buying outside brings in a new cost of $85 and saves only $50 of A's variable cost, so group profit changes."
       },
       why: "With spare capacity, making a component costs the group only its variable cost of $50; buying it costs $85. Each outside purchase lowers group profit by $35, although it raises B's: a full-cost transfer price causes a dysfunctional decision.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2e-16", o: "e2e", type: "mc", marks: 2, diff: 2,
@@ -1708,7 +1708,7 @@
         2: "Both are the wrong way round: ROI falls to 14.7%, and RI rises by $30,000."
       },
       why: "ROI falls from 15.0% to $2.79m ÷ $19m = 14.7%, so a manager judged on ROI may reject a project that earns 13%, above the 12% cost of capital. RI rises from $480,000 to $510,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2e-17", o: "e2e", type: "num", marks: 2, diff: 2,
@@ -1720,7 +1720,7 @@
         "Residual income = $900,000 - $660,000 = $240,000."
       ],
       why: "A manager is judged on controllable profit, so the head office charge is added back, and the imputed interest uses the cost of capital for the division's risk.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [

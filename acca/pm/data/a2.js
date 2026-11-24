@@ -956,7 +956,7 @@
       answer: [0, 1],
       wrong: { 2: "Check digits catch miskeyed codes at input; they would not stop a formula being overwritten.", 3: "Backups protect against loss of the file, not against wrong figures or wide circulation.", 4: "A firewall filters outside traffic; both problems arose inside the company." },
       why: "Locked cells and independent review are spreadsheet processing and output controls that stop and catch the overwritten formula. A need-to-know distribution list keeps each store's staff costs confidential.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2b-17", o: "a2b", type: "match", marks: 2, diff: 3,
@@ -970,7 +970,7 @@
       cols: ["True", "False"],
       answer: [1, 1, 1, 1],
       why: "All four are false. Validation shows data is reasonable, not right; a hash total adds meaningless figures such as codes; wide circulation adds overload and confidentiality risk; a reconciled report can still carry wrong but balancing figures, so it is reviewed before issue.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2c-16", o: "a2c", type: "mc", marks: 2, diff: 2,
@@ -984,7 +984,7 @@
       answer: 0,
       wrong: { 1: "Backups and recovery plans restore lost data; they do not stop someone reading it.", 2: "These protect paper records; both breaches were through system log-ins.", 3: "Removing leavers' access is right, but encrypting backups would not stop an attacker logging in with a stolen password." },
       why: "Multi-factor authentication means a stolen password alone does not open the system, and removing leavers' access at once closes the second gap. Both are logical access controls.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [

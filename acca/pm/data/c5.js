@@ -995,7 +995,7 @@
       cols: ["Yes", "No"],
       answer: [0, 0, 0, 0],
       why: "All four are valid. Confidentiality, reliability of supply, the difficulty of reversing the decision and quality control are the main non-financial issues in a make-or-buy decision, and may outweigh a lower price.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c5b-16", o: "c5b", type: "num", marks: 2, diff: 2,
@@ -1008,7 +1008,7 @@
         "Highest price = $224,000 ÷ 8,000 = $28.00."
       ],
       why: "The relevant cost of making is the variable cost, the fixed cost that would stop and the rent given up by keeping the space. Any price up to that, per unit, leaves profit no lower.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c5d-16", o: "c5d", type: "mc", marks: 2, diff: 2,
@@ -1017,7 +1017,7 @@
       answer: 0,
       wrong: { 1: "This assumes the reported loss disappears, but head office costs and the lease continue.", 2: "This saves all $250,000 of specific costs, but the $60,000 lease must still be paid.", 3: "This leaves out the $30,000 of contribution moving to the other centres." },
       why: "Closing loses $380,000 of contribution, saves $190,000 of avoidable fixed costs and gains $30,000 elsewhere: −380,000 + 190,000 + 30,000 = −$160,000. Head office costs are shared, not saved.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c5d-17", o: "c5d", type: "mc", marks: 2, diff: 3,
@@ -1026,7 +1026,7 @@
       answer: 2,
       wrong: { 0: "This leaves out the $6,000 of fixed costs that churning would cause.", 1: "This is the extra revenue only, before the costs of churning.", 3: "This also deducts the joint costs, which are paid whatever is done with the cream." },
       why: "Extra revenue = 9,000 × $5.20 − 20,000 × $1.50 = $46,800 − $30,000 = $16,800. Extra costs = 20,000 × $0.80 + $6,000 = $22,000. Profit falls by $5,200; joint costs are irrelevant.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [
@@ -1123,7 +1123,7 @@
             { t: "Costs ($)", head: true },
             { t: "Variable cost of components made", gap: { value: 249000, dp: 0 } },
             { t: "Cost of components bought", gap: { value: 175500, dp: 0 } },
-            { t: "Total cost of meeting demand", gap: { value: 424500, dp: 0 }, total: true }
+            { t: "Total relevant cost of meeting demand (excluding the fixed overheads, which do not change)", gap: { value: 424500, dp: 0 }, total: true }
           ],
           steps: [
             "Variable cost to make: J 12 + 8 + 4 = $24; K 8 + 7 + 3 = $18; L 22 + 12 + 6 = $40; M 6 + 6 + 3 = $15. Fixed overhead is the same whatever is decided, so it is ignored.",
@@ -1137,7 +1137,7 @@
             "Total = 249,000 + 175,500 = $424,500. Check: making everything would cost $399,000; extra cost of buying = 3,000 × 6 + 1,250 × 6 = $25,500."
           ],
           why: "With machine time scarce, buy in first the components that cost least extra per machine hour they free, not those with the smallest extra cost per unit or a price below full cost. Fixed overhead does not change, so it is left out.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "cr-c5-01-2", type: "write", marks: 6, diff: 2,
@@ -1150,19 +1150,18 @@
             { p: "Loss of skills (Esme's concern): once staff stop making L and J, their skills fade, so bringing the work back after the machine is rebuilt may be slow and costly.", m: 1 },
             { p: "The shortage is for one year only: a short contract, or keeping some in-house production of each item, keeps the option to return to making.", m: 1 },
             { p: "Dependence and price: after the first contract, suppliers may raise prices once Corvane relies on them.", m: 1 },
-            { p: "Staff morale: if work and overtime are lost, staff may fear for their jobs; communication is needed.", m: 1 },
-            { p: "The trainee's rule (buy anything priced below full cost) is wrong in principle and should not be used: fixed overheads do not change, so the comparison is with variable cost and the scarce hours.", m: 1 }
+            { p: "Staff morale: if work and overtime are lost, staff may fear for their jobs; communication is needed.", m: 1 }
           ],
           model: "Fenwick is a new business that has never supplied Corvane, so there is a real risk that it cannot deliver 4,250 components on time; any shortfall would stop pump assembly and delay customers. Corvane should check Fenwick's finances and references and agree penalties for late delivery. Quality matters most for L, the precision bearing in the premium pump: that pump sells on its reliability in hard conditions, and a bearing that failed in use would damage Corvane's reputation far more than the small extra cost of keeping L in-house. Corvane might prefer to keep making L and buy more J instead, accepting a slightly higher cost. Whatever is bought should be inspected on arrival against agreed standards. Darrow is established, which lowers the supply risk, but it also supplies two of Corvane's competitors, so designs could leak, and in a shortage it might favour its larger customers. Esme is right that skills will fade if staff stop making components; since the shortage lasts only while the machine is rebuilt, contracts should be short so that Corvane can bring the work back. Once Corvane depends on a supplier, the price may rise at renewal. Finally, staff may worry about their jobs if work is moved out, so the reasons and the temporary nature of the change should be explained.",
           why: "A 'discuss' answer weighs each factor in the case's own terms (who, what could go wrong, how much it matters), not a bare list of headings.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "cr-c5-02", area: "c", o: ["c5d", "c1b", "b5a", "b5c"],
-      scenario: "Ardley Co makes cleaning products in three lines: Domestic, Industrial and Eco-refill. Its management accounts show the Industrial line making a loss of $60,000 for next year, and the managing director, Fraser, proposes to close it at the start of the year. The budget for Industrial is: revenue $2,400,000, variable costs $1,560,000, line staff $310,000, equipment lease $120,000, depreciation of Industrial's owned mixing plant $90,000, and a share of head office costs of $380,000. Notes: (1) The line staff would all be made redundant on closure, at a one-off cost of $175,000. (2) The equipment lease can be ended early on payment of $45,000. (3) The mixing plant could be sold at once for $260,000; if Industrial continues, the plant will be worn out with no resale value by the time it is replaced. (4) Head office costs will not change. (5) Many trade customers buy Domestic products as well as Industrial ones; Ardley's sales team expects that, if Industrial closed, lost Domestic sales would reduce contribution by $150,000 a year. (6) The space Industrial uses could be sublet for $70,000 a year. (7) A survey carried out for the closure found that the Industrial mixing area must be decontaminated before it can be sublet, at a cost of $95,000. Ardley's accounts have never recorded this obligation. Industrial's waste treatment, emissions monitoring and discharge permits are all charged to site overheads, which are shared between the three lines on floor area. Ignore the time value of money and tax.",
+      scenario: "Ardley Co makes cleaning products in three lines: Domestic, Industrial and Eco-refill. Its management accounts show the Industrial line making a loss of $60,000 for next year, and the managing director, Fraser, proposes to close it at the start of the year. The budget for Industrial is: revenue $2,400,000, variable costs $1,560,000, line staff $310,000, equipment lease $120,000, depreciation of Industrial's owned mixing plant $90,000, and a share of head office costs of $380,000. Notes: (1) The line staff would all be made redundant on closure, at a one-off cost of $175,000. (2) The equipment lease can be ended early on payment of $45,000. (3) The mixing plant could be sold at once for $260,000; if Industrial continues, the plant will be worn out with no resale value by the time it is replaced. (4) Head office costs will not change. (5) Many trade customers buy Domestic products as well as Industrial ones; Ardley's sales team expects that, if Industrial closed, lost Domestic sales would reduce contribution by $150,000 a year. (6) If Industrial closed, Ardley would sublet the space it uses for $70,000 a year. (7) A survey carried out for the closure found that the Industrial mixing area would have to be decontaminated, at a cost of $95,000, before anyone else could use it; while Industrial continues, no clean-up is needed. Ardley's accounts have never recorded or estimated this cost. Industrial's waste treatment, emissions monitoring and discharge permits are all charged to site overheads, which are shared between the three lines on floor area. Ignore the time value of money and tax.",
       items: [
         {
           id: "cr-c5-02-1", type: "fill", marks: 15, diff: 3, unit: "$'000",
@@ -1182,7 +1181,8 @@
             { t: "Net effect of closure on next year's cash flow", gap: { value: 545, dp: 0 }, total: true },
             { t: "The net effect is", gap: { choose: ["An increase", "A decrease"], answer: 1 } },
             { t: "Net effect as a percentage of Industrial's revenue (%, one decimal place)", gap: { value: 22.7, dp: 1 } },
-            { t: "Net effect on each later year's cash flow, from the second year", gap: { value: 490, dp: 0 } }
+            { t: "Net effect on each later year's cash flow, from the second year", gap: { value: 490, dp: 0 } },
+            { t: "The net effect in each later year is", gap: { choose: ["An increase", "A decrease"], answer: 1 } }
           ],
           steps: [
             "Industrial contribution = 2,400 − 1,560 = 840 given up.",
@@ -1193,11 +1193,11 @@
             "One-off costs: redundancy 175; decontamination 95. Rent received 70.",
             "Net = −840 − 150 + 310 + 120 − 45 + 260 − 175 − 95 + 70 = −545: a decrease of $545,000.",
             "As a percentage of revenue: 545 ÷ 2,400 = 22.708% = 22.7%.",
-            "Later years: only recurring flows: −840 − 150 + 310 + 120 + 70 = −490 a year.",
+            "Later years: only recurring flows: −840 − 150 + 310 + 120 + 70 = −490: a decrease of $490,000 a year.",
             "Check of the reported loss: 840 − 310 − 120 − 90 − 380 = −60, which includes depreciation and head office costs that closure does not save."
           ],
           why: "A shutdown is judged on the cash it changes: contribution lost (including knock-on sales), fixed costs that really stop, one-off costs and receipts, and the rent the space could earn. Apportioned head office costs and depreciation are not saved.",
-          rev: []
+          rev: ["fact"]
         },
         {
           id: "cr-c5-02-2", type: "write", marks: 5, diff: 2,
@@ -1205,17 +1205,17 @@
           guide: [
             { p: "Industrial's waste treatment, monitoring and permit costs are charged to site overheads, shared on floor area, so the line that causes them is not charged in full and looks more profitable than it is.", m: 1 },
             { p: "Other lines (Domestic, Eco-refill) carry part of Industrial's environmental costs, so their reported profit is understated and decisions about them are distorted too.", m: 1 },
-            { p: "The decontamination obligation was not recorded at all: such contingent or end-of-life costs arise later and are uncertain, so they are often left out until an event (here the closure survey) forces them into view.", m: 1 },
+            { p: "The decontamination cost was not recorded at all: such contingent or end-of-life costs arise later and are uncertain, so they are often left out until an event (here the closure survey) forces them into view.", m: 1 },
             { p: "There is no agreed definition of an environmental cost, and many are buried in other costs (energy, labour, depreciation), so managers do not see or control them.", m: 1 },
             { p: "Decisions are distorted: a product's price, its continuation or its replacement may be judged on costs that leave out environmental ones; here, the $95,000 clean-up should have been part of any earlier review of Industrial.", m: 1 },
             { p: "Environmental activity-based costing or life-cycle costing would take these costs out of general overheads and charge them to Industrial by drivers such as waste volume, and include end-of-life costs from the start.", m: 1 }
           ],
-          model: "Ardley charges Industrial's waste treatment, emissions monitoring and discharge permits to site overheads and shares them on floor area. These costs are caused mainly by the Industrial line, but they are spread across all three lines, so Industrial is not charged for them in full and Domestic and Eco-refill carry part of them. Nobody who causes the costs sees them, so nobody has a reason to reduce them, and every line's reported profit is wrong. Some environmental costs are not recorded at all: the obligation to decontaminate the mixing area came to light only because the closure was being planned. Costs like this arise in the future, are uncertain in amount and timing, and are easy to leave out. There is also no agreed definition of an environmental cost, so many are buried in energy, labour or depreciation. As a result, decisions about pricing, continuing or replacing a line can rest on costs that leave out what it really costs the environment and, in the end, the company. Environmental activity-based costing, charging these costs to Industrial by drivers such as waste volume, and life-cycle costing that includes clean-up from the start would show the true cost.",
+          model: "Ardley charges Industrial's waste treatment, emissions monitoring and discharge permits to site overheads and shares them on floor area. These costs are caused mainly by the Industrial line, but they are spread across all three lines, so Industrial is not charged for them in full and Domestic and Eco-refill carry part of them. Nobody who causes the costs sees them, so nobody has a reason to reduce them, and every line's reported profit is wrong. Some environmental costs are not recorded at all: the need to decontaminate the mixing area came to light only because the closure was being planned. Costs like this arise in the future, are uncertain in amount and timing, and are easy to leave out. There is also no agreed definition of an environmental cost, so many are buried in energy, labour or depreciation. As a result, decisions about pricing, continuing or replacing a line can rest on costs that leave out what it really costs the environment and, in the end, the company. Environmental activity-based costing, charging these costs to Industrial by drivers such as waste volume, and life-cycle costing that includes clean-up from the start would show the true cost.",
           why: "'Explain' asks for the reason in context: say what Ardley does (charges to site overhead on floor area) and what follows for Industrial's costs and decisions, not just 'environmental costs are hidden'.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     }
   ]
 };

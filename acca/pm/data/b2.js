@@ -49,7 +49,7 @@
         { wrong: "A 25% margin and a 25% mark-up give the same target cost.", right: "Margin: price × 0.75. Mark-up: price ÷ 1.25. They differ." },
         { wrong: "Raise the price to close the gap.", right: "The price is set by the market; the gap is closed by cutting cost." },
         { wrong: "Target costing starts once production is under way.", right: "It is used at design, when most costs are still to be committed." },
-        { wrong: "Material cost = finished weight x price, even with a normal loss.", right: "Gross up the input: finished weight ÷ (1 − loss %). With a 4% loss, 2.4 kg needs 2.5 kg, not 2.4 x 1.04." },
+        { wrong: "Material cost = finished weight × price, even with a normal loss.", right: "Gross up the input: finished weight ÷ (1 − loss %). With a 4% loss, 2.4 kg needs 2.5 kg, not 2.4 × 1.04." },
         { wrong: "With 'the higher of' two profit targets, use the higher target cost.", right: "Use the higher profit, which gives the lower target cost." }
       ],
       check: {
@@ -691,7 +691,7 @@
         "The higher profit is $36.00, so target cost = $180 − $36 = $144.00."
       ],
       why: "With 'the higher of' two targets, work out both profits and deduct the larger one. Here the 25% mark-up asks more than the return on capital, so it sets the target cost.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2a-16", o: "b2a", type: "mc", marks: 2, diff: 3,
@@ -700,7 +700,7 @@
       answer: 3,
       wrong: { 0: "This uses the margin ($9.50), the lower of the two profits.", 1: "This treats the 10% as a mark-up on cost ($95 ÷ 1.1) and also uses the lower profit.", 2: "This deducts both profits ($9.50 and $12.00); only the higher one is required." },
       why: "Margin: 10% × $95 = $9.50. Return: 20% × $1,800,000 = $360,000 ÷ 30,000 = $12.00. The higher profit is $12.00, so target cost = $95 − $12 = $83.00.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2a-17", o: "b2a", type: "num", marks: 2, diff: 3,
@@ -713,7 +713,7 @@
         "Target cost gap = $17.40 − $16.80 = $0.60."
       ],
       why: "A normal loss means more must be put in than comes out: input = output ÷ (1 − loss %). Adding 10% to the finished weight (0.396 kg) understates the input and gives a gap of $0.57.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2a-18", o: "b2a", type: "mc", marks: 2, diff: 2,
@@ -727,7 +727,7 @@
       answer: 0,
       wrong: { 1: "No actual costs exist yet: nothing has been made.", 2: "Negative feedback is a form of feedback on actual results, which have not yet happened here.", 3: "The forecast is compared with a target at each review, so the loop is closed." },
       why: "Feed-forward control compares a forecast with the target and acts before the event. Target costing at the design stage does exactly this, while most costs can still be designed out.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2a-19", o: "b2a", type: "match", marks: 2, diff: 2,
@@ -741,7 +741,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Target costing looks ahead: it compares forecast costs with the target while the design can still change. Standard costing variances are feedback on actual results, which arrive only after production.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [
@@ -828,7 +828,7 @@
             "The higher profit is $105.00, so target cost = $600 − $105 = $495.00."
           ],
           why: "Both profit targets are worked out and the higher one is deducted from the market price: here the return on capital ($105) asks more than the mark-up ($100).",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-b2-02-2", type: "mc", marks: 2, diff: 2,
@@ -837,7 +837,7 @@
           answer: 2,
           wrong: { 0: "This adds 4% to the finished weight (2.496 kg); the input is the finished weight ÷ 0.96.", 1: "This ignores the normal loss and prices only the finished weight.", 3: "This takes 4% off the finished weight, the wrong way round." },
           why: "Input = 2.4 kg ÷ (1 − 0.04) = 2.5 kg; 2.5 kg × $25 = $62.50. A normal loss is part of the cost of the good output.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-b2-02-3", type: "num", marks: 2, diff: 2,
@@ -849,7 +849,7 @@
             "Total reduction = $15.00 + $35.00 = $50.00."
           ],
           why: "Cutting an hour of assembly saves the wage and the variable overhead that is driven by labour hours, as well as the cheaper bought-in part.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-b2-02-4", type: "mr", marks: 2, diff: 2,
@@ -864,7 +864,7 @@
           answer: [0, 1],
           wrong: { 2: "The price is set by the market and rivals; raising it would lose the planned share.", 3: "This cuts cost by removing value customers want, which loses sales.", 4: "Moving the profit target hides the gap instead of closing it." },
           why: "Shared standard parts bring volume discounts and lower stock, and value engineering removes cost without removing function. Both keep the price and the features the market wants.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-b2-02-5", type: "match", marks: 2, diff: 2,
@@ -878,10 +878,10 @@
           cols: ["True", "False"],
           answer: [0, 1, 0, 1],
           why: "Target costing acts on forecasts before costs are committed, which is feed-forward control, and most costs are fixed by the design. After launch, continuous improvement keeps pushing costs down as rivals' prices fall.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     }
   ]
 };

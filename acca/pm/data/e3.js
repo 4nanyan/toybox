@@ -1141,7 +1141,7 @@
         3: "Economy concerns the cost of inputs; visitor numbers are an output."
       },
       why: "Where an objective cannot be measured directly, a surrogate measure is used. Visitor numbers count outputs, so they can rise, as here, without the objective being met any better.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3b-16", o: "e3b", type: "mc", marks: 2, diff: 2,
@@ -1159,7 +1159,7 @@
         3: "The funder measures nights provided, not support, so support is more likely to suffer than improve."
       },
       why: "With several objectives and no common measure, managers give most attention to what is measured and reported. Reporting only nights provided pulls effort away from the quality of support.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3d-16", o: "e3d", type: "mc", marks: 2, diff: 2,
@@ -1177,7 +1177,7 @@
         3: "Output per $ spent relates outputs to inputs, which is efficiency."
       },
       why: "Economy is acquiring resources of the right quality and quantity at the lowest cost. Lorries that break down more often may not be of the right quality, so spending less alone does not prove better economy.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3d-17", o: "e3d", type: "match", marks: 2, diff: 2,
@@ -1186,12 +1186,12 @@
         "Price paid per new wheeled bin",
         "Bins emptied per crew per day",
         "Share of waste recycled against the 50% target",
-        "Cost per tonne of waste collected"
+        "Tonnes of waste collected per $1,000 spent on the service"
       ],
       cols: ["Economy", "Efficiency", "Effectiveness"],
       answer: [0, 1, 2, 1],
-      why: "The price of an input is economy; output per crew and cost per tonne relate outputs to inputs (efficiency); the recycling rate against target shows how far the objective is met (effectiveness).",
-      rev: []
+      why: "The price of an input is economy; bins per crew and tonnes per $1,000 spent relate outputs to inputs (efficiency); the recycling rate against target shows how far the objective is met (effectiveness).",
+      rev: ["fact"]
     },
     {
       id: "e3d-18", o: "e3d", type: "num", marks: 2, diff: 1,
@@ -1202,7 +1202,7 @@
         "Cost per meal = $1,140,000 ÷ 186,000 = $6.129, so $6.13."
       ],
       why: "Cost per unit of output relates inputs to outputs, so it is a measure of efficiency; it is compared with other councils or earlier years.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [
@@ -1301,7 +1301,7 @@
             "(20X5: $840,000 ÷ 6,000 = $140.00.)"
           ],
           why: "Total cost per learner enrolled relates inputs to an output, so it measures efficiency; it fell, as Priya says.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-e3-02-2", type: "mc", marks: 2, diff: 2,
@@ -1314,21 +1314,21 @@
             3: "This is the cost per learner enrolled, not per learner gaining a qualification."
           },
           why: "Cost per qualification = $824,400 ÷ 3,402 = $242.33, up from $840,000 ÷ 3,600 = $233.33 in 20X5: each successful outcome cost more.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-e3-02-3", type: "match", marks: 2, diff: 2,
           stem: "Is each of the following mainly a measure of economy, efficiency or effectiveness for Thornbury's service?",
           rows: [
             "Tutor pay per hour",
-            "Total cost per learner enrolled",
+            "Learners enrolled per $1,000 of total cost",
             "Learners enrolled per 100 tutor hours",
             "Share of learners enrolled who gain a qualification"
           ],
           cols: ["Economy", "Efficiency", "Effectiveness"],
           answer: [0, 1, 1, 2],
-          why: "The price of an input (tutor time) is economy; cost per enrolment and learners per tutor hour relate outputs to inputs (efficiency); the share gaining a qualification shows how far the objective is met (effectiveness).",
-          rev: []
+          why: "The price of an input (tutor time) is economy; learners per $1,000 of cost and learners per tutor hour relate outputs to inputs (efficiency); the share gaining a qualification shows how far the objective is met (effectiveness).",
+          rev: ["fact"]
         },
         {
           id: "mtq-e3-02-4", type: "mr", marks: 2, diff: 2,
@@ -1347,7 +1347,7 @@
             4: "Completion fell from 80% (4,800 ÷ 6,000) to 75% (4,725 ÷ 6,300)."
           },
           why: "Venue costs fell by $30,000 while tutor pay rose from $30 to $32 an hour (economy mixed). Qualifications fell from 3,600 ÷ 6,000 = 60% to 3,402 ÷ 6,300 = 54% (effectiveness down).",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-e3-02-5", type: "mc", marks: 2, diff: 3,
@@ -1356,7 +1356,7 @@
             "It is supported, as the service cost less in total than in 20X5",
             "It is supported, as a fall in cost per enrolment proves value for money",
             "It is not supported, as tutor pay per hour rose",
-            "It is not fully supported, as more of each $ now buys no qualification"
+            "It is not fully supported, as the cost per qualification gained rose"
           ],
           answer: 3,
           wrong: {
@@ -1365,10 +1365,10 @@
             2: "The pay rise is one economy point, outweighed in part by cheaper venues; it is not the main weakness."
           },
           why: "Value for money needs economy, efficiency and effectiveness together. Efficiency improved, but fewer learners gained a qualification, so the cost per qualification rose: the main objective is met less well.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   cr: [
@@ -1431,7 +1431,7 @@
             { p: "Conclusion: the chair's claim is not supported; it rests on the published waiting time and cost per session (outputs), while effectiveness on the main health objective, the most important E, has fallen.", m: 1 }
           ],
           model: "Economy is mixed. Average pay per therapist rose from $48,000 to $50,000 because the extra therapists had to be recruited on a higher pay scale, so staff inputs cost more. Against this, premises and other running costs fell from $480,000 to $420,000 after the move to cheaper premises. Total spending rose to $2,520,000, $20,000 over the budget of $2,500,000, whereas in 20X5 the service spent $2,400,000 against a budget of $2,450,000.\n\nEfficiency appears to have improved strongly: cost per session fell from $50.00 to $45.00 and each therapist delivered 1,333 sessions instead of 1,200. However, much of this comes from cutting sessions from 45 to 30 minutes. A shorter session is a smaller unit of output, so the figures overstate the real gain. Patients now need 8.75 sessions each on average, against 8.0 before, so cost per patient discharged fell only from $400 to about $394, and cost per patient who met their mobility goal rose from $500 to about $539.\n\nEffectiveness is where the picture worsens. The average wait fell from 7 to 5 weeks, meeting the 6-week target, which is a real improvement; I treat it as effectiveness because prompt treatment is one of the board's objectives, though it can also be seen as efficiency, since it shows how quickly the service's resources reach patients. But the share of patients meeting their mobility goal fell from 80.0% to 73.0%, below the 80% target; in absolute terms 4,672 patients met their goal against 4,800 the year before, even though 400 more were discharged. Complaints rose from 60 to 96, or from 10 to 15 per 1,000 patients, which supports the patient groups' concerns about session length and access. Therapists' time on paperwork and the loss of two experienced therapists suggest quality may fall further.\n\nThe chair's claim is therefore not supported. It rests on the waiting time the league table publishes and on cost per session, both outputs. The service is cheaper per session and quicker to reach, but it restores mobility less well, which is its main purpose. Value for money requires economy, efficiency and effectiveness together, and the fall in effectiveness outweighs the efficiency gain.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "cr-e3-01-3", type: "write", marks: 6, diff: 2,
@@ -1453,7 +1453,7 @@
           rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "cr-e3-02", area: "e", o: ["e3a", "e3b", "e3c", "e3d"],
@@ -1488,7 +1488,7 @@
           ],
           model: "Economy means acquiring resources of the right quality and in the right quantity at the lowest cost: it concerns the inputs a body buys, such as parts and staff time. Efficiency is the relationship between the outputs a body produces and the inputs it uses to produce them: getting the most output from given inputs, or using the least input for a given output, such as jobs completed per operative. Effectiveness is the extent to which the outputs achieve the body's objectives, such as repairs that stay fixed and tenants who are satisfied.",
           why: "A definition earns its mark only when it is complete: 'economy is spending less' leaves out the right quality and quantity of inputs and scores nothing.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "cr-e3-02-2", type: "fill", marks: 3, diff: 1, unit: "20X6",
@@ -1504,7 +1504,7 @@
             "First-visit fix rate = 28,000 ÷ 40,000 x 100 = 70.0%."
           ],
           why: "Cost per job and jobs per operative relate outputs to inputs; the first-visit fix rate shows how far an objective is met. Read each label: one is in $, one a number, one a %.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "cr-e3-02-3", type: "write", marks: 14, diff: 2,
@@ -1529,10 +1529,10 @@
           ],
           model: "Economy\nThe new supplier's prices are 10% lower, and parts and materials cost per job fell from $16.67 to $14.00, which looks like better economy. But economy means buying inputs of the right quality at the lowest cost, and tenants report that some new parts fail within weeks. Parts that fail are not of the right quality, so the saving is doubtful and has created extra visits. Labour inputs cost more: basic pay per operative rose from $35,000 to $36,000, and $138,000 of overtime, normally paid at a premium, replaced the four operatives who left, so labour cost rose to $1,794,000 with fewer staff. The software adds $120,000 a year, which explains most of the rise in other costs from $350,000 to $470,000. In total the team spent $2,824,000, $24,000 over budget, whereas in 20X5 it was $50,000 under.\n\nEfficiency\nCost per job completed fell from $75.00 to $70.60, and jobs per operative rose from 720 to 870, helped by better routes and overtime. These figures flatter the team. Overtime means each operative worked more hours, so output per hour rose by less than 21%. Repeat call-outs are also counted as jobs: 4,000 jobs, 10% of the total, were return visits, against 2,880 (8%) in 20X5. Excluding them, cost per job was about $78.44 against $81.52, still an improvement but a smaller one. The share of urgent jobs completed within 24 hours rose from 80% to 88%; I treat this as efficiency, since the software sends resources to jobs faster, though it can also be seen as effectiveness against the 24-hour objective.\n\nEffectiveness\nOn the quality of repairs the service is less effective. The first-visit fix rate fell from 75.0% to 70.0%, against an objective of fixing faults first time, and repeat call-outs rose by 39%. Part of the rise in jobs completed is therefore extra work caused by failed repairs, not more tenants helped. Satisfaction fell from 78% to 74%, which matches the tenants' association's complaints about failing parts and rushed operatives. The objectives conflict: faster response and lower cost per job were achieved partly at the expense of repairs that last.\n\nConclusion\nThe housing director's claim is only partly supported. The team did respond faster to emergencies and cost less per job, but 'more repairs' includes repeat visits, the budget was overspent, and the main measures of repair quality and tenant satisfaction fell. Value for money needs all three Es together, so 20X6 is mixed rather than clearly better. The council should review the new parts on their whole-life cost, not their price, and report repairs that stay fixed beside cost per job.",
           why: "Use the three headings the requirement gives and put each point under one of them. Assess means weighing the evidence and reaching a conclusion. A measure such as response time can fit more than one E: say which you use and why.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     }
   ]
 };

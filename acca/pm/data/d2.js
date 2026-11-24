@@ -1182,7 +1182,7 @@
         "At index 108: $38,000 x 1.08 = $41,040."
       ],
       why: "Costs must be at the same price level before high-low is applied, or inflation is mistaken for variable cost; the result is then inflated to the forecast period's prices.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2b-16", o: "d2b", type: "num", marks: 2, diff: 2,
@@ -1194,7 +1194,7 @@
         "1,400 deliveries is x = 14: y = 30 + 5 x 14 = 100, so $100,000."
       ],
       why: "The regression line y = a + bx gives a fixed cost of $30,000 and $5,000 for each hundred deliveries; x must be entered in the units the line was built on (hundreds).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2c-16", o: "d2c", type: "mc", marks: 2, diff: 2,
@@ -1207,7 +1207,7 @@
         2: "This compares the average of batches 2 to 4 with the first batch; the learning rate compares cumulative averages."
       },
       why: "Average time for four batches = 512 ÷ 4 = 128 hours. Four batches is two doublings, so r² = 128 ÷ 200 = 0.64 and r = 0.8: an 80% learning rate.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2d-16", o: "d2d", type: "num", marks: 2, diff: 3,
@@ -1215,13 +1215,13 @@
       answer: { value: 833, dp: 0, unit: "hours" },
       steps: [
         "Cumulative average for 8 units = 100 x 0.9³ = 72.9 hours; total = 583.2 hours.",
-        "Cumulative average for 7 units = 100 x 7^-0.152 = 74.39 hours; total = 520.76 hours.",
-        "Eighth unit = 583.2 - 520.76 = 62.44 hours.",
-        "Units 9 to 12 = 4 x 62.44 = 249.75 hours.",
-        "Total = 583.2 + 249.75 = 832.95, so 833 hours."
+        "Cumulative average for 7 units = 100 x 7^-0.152 = 74.40 hours; total = 520.77 hours.",
+        "Eighth unit = 583.20 - 520.77 = 62.43 hours.",
+        "Units 9 to 12 = 4 x 62.43 = 249.73 hours.",
+        "Total = 583.20 + 249.73 = 832.93, so 833 hours."
       ],
       why: "Once learning stops, each later unit takes the time of the last unit made under learning: the eighth unit's time, found as the total for 8 units less the total for 7.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [

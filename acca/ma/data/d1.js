@@ -588,7 +588,7 @@
       cols: ["True","False"],
       answer: [0,0,0],
       why: "All three are true: coordination, control (comparison with actual) and communication are among the purposes of budgeting, with planning, motivation and authorisation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1b-17", o: "d1b", type: "mr", marks: 2, diff: 1,
@@ -597,7 +597,7 @@
       answer: [0,1],
       wrong: {"2":"Day-to-day scheduling is an operational task, not budgeting.","3":"Functional budgets are prepared by the managers responsible for them."},
       why: "The committee oversees the budget process: it coordinates, reviews, approves and monitors, while budget holders prepare their own budgets.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

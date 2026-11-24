@@ -572,7 +572,7 @@
         "Angle = 0.42 x 360° = 151.2°, so 151° to the nearest degree."
       ],
       why: "A slice's angle is its share of the total multiplied by the 360° of the full circle.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4b-18", o: "a4b", type: "mc", marks: 2, diff: 2,
@@ -581,7 +581,7 @@
       answer: 0,
       wrong: {"1":"This treats the 81° as if it were 81% of the total.","2":"This divides by 180°, as if the whole pie were a half circle.","3":"This is the rest of the pie: total costs less the labour slice."},
       why: "Value = angle / 360° x total = 81 / 360 x $480,000 = $108,000. The full circle of 360° stands for the whole total.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4b-19", o: "a4b", type: "mc", marks: 2, diff: 2,
@@ -590,7 +590,7 @@
       answer: 3,
       wrong: {"0":"This divides by the $2.0 million net of grants, but the chart shows total spending.","1":"15% is the share of spending; it must be multiplied by 360°, not shown as degrees.","2":"This multiplies the 15% share by 180° instead of the full 360°."},
       why: "Parks' share of total spending = $360,000 / $2,400,000 = 15%; 15% x 360° = 54°. The grants do not change the total being drawn.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4b-20", o: "a4b", type: "match", marks: 2, diff: 2,
@@ -599,7 +599,7 @@
       cols: ["True","False"],
       answer: [1,1,1,1],
       why: "All four are false. 90° is a quarter (25%) of the circle; a trend needs a line graph; same-sized pies hide the size of each total; the angle is share x 360°, not x 100.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };
