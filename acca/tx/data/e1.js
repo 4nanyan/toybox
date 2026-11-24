@@ -390,14 +390,14 @@
     },
     {
       id: "e1b-05", o: "e1b", type: "num", marks: 2, diff: 2,
-      stem: "Ilvamar Ltd is incorporated in the UK. For the year ended 31 March 2026 it has UK trading profit of £210,000, interest of £6,000 on a UK bank account and rental income of £14,000 from a building it owns in Country Y. It has no other income or gains. What are its total profits for the year? Give your answer to the nearest £.",
+      stem: "Ilvamar Ltd is incorporated in the UK. For the year ended 31 March 2026 it has UK trading profit of £210,000, interest of £6,000 on a UK bank account and rental income of £14,000 from an office building it owns in the UK. It has no other income or gains. What are its total profits for the year? Give your answer to the nearest £.",
       answer: { value: 230000, dp: 0, unit: "£" },
       steps: [
-        "Ilvamar Ltd is incorporated in the UK, so it is UK resident and taxed on its worldwide profits.",
-        "Total profits = £210,000 + £6,000 + £14,000 overseas rent = £230,000."
+        "Ilvamar Ltd is incorporated in the UK, so it is UK resident and within the charge to UK corporation tax.",
+        "Total profits = trading profit £210,000 + interest £6,000 + property income £14,000 = £230,000."
       ],
-      why: "A UK-resident company pays corporation tax on its income and gains from every country, so the overseas rental income is included in total profits.",
-      rev: ['solve', 'fact']
+      why: "Incorporation in the UK makes the company UK resident. Its total profits are all its income, trading profit, interest and rent alike, plus any chargeable gains.",
+      rev: ['fact']
     },
     {
       id: "e1b-06", o: "e1b", type: "mc", marks: 2, diff: 2,
@@ -501,14 +501,14 @@
     },
     {
       id: "e1b-12", o: "e1b", type: "num", marks: 2, diff: 3,
-      stem: "Tolvarne Inc is incorporated in Country S and its board meets and decides strategy in the UK. For the year ended 31 March 2026 it has trading profit of £180,000, of which £60,000 is earned by a branch in Country S, bank interest of £5,000 from Country S and a chargeable gain of £25,000 on a building in Country S. What are its total profits chargeable to UK corporation tax? Give your answer to the nearest £.",
+      stem: "Tolvarne Inc is incorporated in Country S and its board meets and decides strategy in the UK. For the year ended 31 March 2026 it has trading profit of £180,000 from its UK trade, interest of £5,000 on a UK bank account and a chargeable gain of £25,000 on the sale of a UK warehouse. What are its total profits chargeable to UK corporation tax? Give your answer to the nearest £.",
       answer: { value: 210000, dp: 0, unit: "£" },
       steps: [
-        "Central management and control is in the UK, so Tolvarne Inc is UK resident and taxed on worldwide profits.",
-        "Total profits = trading profit £180,000 (including the overseas branch) + interest £5,000 + gain £25,000 = £210,000."
+        "Central management and control is in the UK, so Tolvarne Inc is UK resident and within the charge to UK corporation tax.",
+        "Total profits = trading profit £180,000 + interest £5,000 + gain £25,000 = £210,000."
       ],
-      why: "A company incorporated abroad but controlled from the UK is UK resident, so its overseas income and gains are part of its total profits.",
-      rev: ['solve', 'fact']
+      why: "A company incorporated abroad but centrally managed and controlled from the UK is UK resident, so its income and chargeable gains together form its total profits chargeable to corporation tax.",
+      rev: ['fact']
     }
   ],
   mtq: [

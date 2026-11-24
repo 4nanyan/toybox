@@ -1247,30 +1247,34 @@
     },
     {
       id: "a2d-04", o: "a2d", type: "match", marks: 2, diff: 2,
-      stem: "For each item of income in 2025/26, choose whether it is taxable in the UK.",
+      stem: "Match each description to the idea it describes.",
       rows: [
-        "Overseas bank interest of a UK resident individual",
-        "Overseas salary of a non-UK resident individual who works only abroad",
-        "Rent from a UK house received by a non-UK resident individual",
-        "UK salary of a UK resident individual"
+        "A country taxes a person on income because the person lives in that country",
+        "A country taxes income because the business that earns it is located there",
+        "A treaty gives only one of two countries the right to tax an item of income"
       ],
-      cols: ["Taxable in the UK", "Not taxable in the UK"],
-      answer: [0, 1, 0, 0],
-      why: "A UK resident is generally taxed on worldwide income; a non-resident only on UK income, such as rent from UK property. A non-resident's overseas earnings are outside UK tax.",
-      rev: ["solve", "fact"]
+      cols: ["Residence basis", "Source basis", "Relief from double taxation"],
+      answer: [0, 1, 2],
+      why: "Countries tax by residence (where the person lives) and by source (where income arises); where both apply, the same income is taxed twice, and a treaty relieves this, for example by giving one country the sole right to tax.",
+      rev: ["fact"]
     },
     {
       id: "a2d-05", o: "a2d", type: "mc", marks: 2, diff: 2,
-      stem: "Where a double taxation agreement gives credit relief, the overseas tax on an item of income is £1,500 and the UK tax on the same income is £1,000. How much credit relief is given against UK tax?",
-      options: ["£1,500", "£500", "£1,000", "£2,500"],
-      answer: 2,
+      stem: "Which of the following best explains why countries enter into double taxation agreements with each other?",
+      options: [
+        "To make both countries charge the same rates of tax",
+        "To stop double taxation deterring trade and investment between them",
+        "To let each taxpayer choose the country with the lower tax",
+        "To replace each country's own tax law with one shared system"
+      ],
+      answer: 1,
       wrong: {
-        0: "Credit cannot exceed the UK tax on the income.",
-        1: "This is the overseas tax left unrelieved, not the relief.",
-        3: "This adds the two taxes together."
+        0: "Each country keeps its own rates; a treaty deals with how the two systems interact.",
+        2: "Taxing rights are set by the treaty's rules, not by the taxpayer's choice.",
+        3: "Each country keeps its own tax law; the treaty sits alongside it."
       },
-      why: "Credit relief is the lower of the overseas tax and the UK tax on the same income: £1,000. The other £500 of overseas tax is unrelieved.",
-      rev: ["solve", "fact"]
+      why: "When residence and source rules overlap, the same income can be taxed twice. That extra cost deters cross-border trade and investment, so countries agree treaties that share taxing rights and relieve the double charge.",
+      rev: ["fact"]
     },
     {
       id: "a2d-06", o: "a2d", type: "mc", marks: 2, diff: 2,
@@ -1352,14 +1356,14 @@
       stem: "Are the following statements about income that crosses borders true or false?",
       rows: [
         "A UK resident individual is generally taxed on income that arises overseas.",
-        "A non-UK resident individual is taxed in the UK on rent from a UK property.",
+        "Double taxation agreements usually provide for tax authorities to exchange information.",
         "Double taxation can arise when one country taxes by residence and another by source.",
         "Double taxation agreements can be made only between members of the European Union."
       ],
       cols: ["True", "False"],
       answer: [0, 0, 0, 1],
-      why: "Residence brings worldwide income into UK tax and source brings UK income of non-residents in; the two bases overlap. Treaties are bilateral agreements between any two countries.",
-      rev: ["solve", "fact"]
+      why: "Residence brings a UK resident's worldwide income into UK tax while the source country taxes income arising there, so the two bases overlap. Treaties, agreed between any two countries, also provide for exchange of information.",
+      rev: ["fact"]
     },
     {
       id: "a2d-12", o: "a2d", type: "mc", marks: 2, diff: 2,
@@ -1400,16 +1404,16 @@
     },
     {
       id: "a2d-14", o: "a2d", type: "mc", marks: 2, diff: 3,
-      stem: "Credit relief applies to overseas dividends received by Leilani Kahale, a UK resident. The overseas tax was £600 and the UK tax on the dividends before relief is £2,000. How much UK tax remains payable on the dividends after relief?",
-      options: ["£2,000", "£2,600", "£600", "£1,400"],
-      answer: 3,
+      stem: "Consider these two statements about double taxation agreements. (1) An agreement can give one country the sole right to tax an item of income that both countries' own laws would tax. (2) An agreement binds only the two countries that sign it. Which is correct?",
+      options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      answer: 2,
       wrong: {
-        0: "This ignores the credit for the overseas tax.",
-        1: "This adds the overseas tax instead of deducting it.",
-        2: "This is the credit itself, not the UK tax left."
+        0: "Statement 2 is also correct: a treaty is a bilateral agreement between the two signing countries.",
+        1: "Statement 1 is also correct: allocating taxing rights is a treaty's main job.",
+        3: "Both statements describe how treaties work."
       },
-      why: "Credit is the lower of £600 and £2,000, so £600; UK tax left = £2,000 - £600 = £1,400. In all she bears £2,000, the UK level.",
-      rev: ["solve", "fact"]
+      why: "A double taxation agreement is a treaty between two countries. It allocates taxing rights where both countries' rules would tax the same income, and it has no effect on any other country.",
+      rev: ["fact"]
     },
     {
       id: "a2d-15", o: "a2d", type: "mc", marks: 2, diff: 2,

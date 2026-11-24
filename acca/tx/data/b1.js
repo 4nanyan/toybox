@@ -149,12 +149,12 @@
     },
     {
       id: "b1a-08", o: "b1a", type: "mc", marks: 2, diff: 2,
-      stem: "Consider these two statements. (1) An individual who is not UK resident pays UK income tax on rent from a house in the UK. (2) An individual who has always lived in the UK and is UK resident pays UK income tax on rent from a flat overseas. Which is correct?",
+      stem: "Consider these two statements about residence for 2025/26. (1) An individual who was UK resident in 2024/25 and spends 12 days in the UK in 2025/26 is automatically not UK resident. (2) An individual who spends 200 days in the UK in 2025/26 can avoid being UK resident by having no UK ties. Which is correct?",
       options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
-      answer: 2,
-      wrong: { 0: "Statement 2 is also correct: a UK resident is taxed on worldwide income, including overseas rent.", 1: "Statement 1 is also correct: UK rent arises in the UK, so a non-resident pays UK tax on it.", 3: "Both follow from the scope rules: UK income for everyone, worldwide income for residents." },
-      why: "A non-resident is taxed on income arising in the UK, such as UK rent; a UK resident is taxed on income from anywhere, such as overseas rent.",
-      rev: ['solve', 'fact']
+      answer: 0,
+      wrong: { 1: "Statement 2 is wrong: 183 days or more meets an automatic UK test, so ties do not matter; statement 1 is right.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: fewer than 16 days meets an automatic overseas test for someone resident in a previous three years." },
+      why: "Someone UK resident in any of the previous three tax years who spends fewer than 16 days in the UK is automatically not resident. Spending 183 days or more makes a person automatically resident, whatever their ties.",
+      rev: ['fact']
     },
     {
       id: "b1a-09", o: "b1a", type: "mc", marks: 2, diff: 2,

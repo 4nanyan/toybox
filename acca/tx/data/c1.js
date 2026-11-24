@@ -214,12 +214,12 @@
     },
     {
       id: "c1a-09", o: "c1a", type: "mc", marks: 2, diff: 2,
-      stem: "Consider these two statements about capital gains tax for a UK resident individual. (1) A gain on a holiday apartment situated overseas is chargeable. (2) A lifetime gift to a registered charity is a chargeable disposal at market value. Which is correct?",
+      stem: "Consider these two statements about capital gains tax for a UK resident individual. (1) A gain on a holiday cottage in the UK, which has never been the owner's home, is chargeable. (2) A lifetime gift to a registered charity is a chargeable disposal at market value. Which is correct?",
       options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
       answer: 0,
-      wrong: { 1: "Statement 2 is wrong: a gift to a charity is an exempt disposal, and statement 1 is right.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: a UK resident is chargeable on gains wherever the asset is." },
-      why: "UK resident individuals are chargeable on worldwide gains. Gifts to charities are exempt disposals, so no gain arises.",
-      rev: ['solve', 'fact']
+      wrong: { 1: "Statement 2 is wrong: a gift to a charity is an exempt disposal, and statement 1 is right.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: a second home that was never a main residence is a chargeable asset." },
+      why: "A holiday home that was never the owner's main residence gets no private residence relief, so its gain is chargeable. Gifts to charities are exempt disposals, so no gain arises.",
+      rev: ['fact']
     },
     {
       id: "c1a-10", o: "c1a", type: "mc", marks: 2, diff: 2,
