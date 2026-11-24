@@ -283,9 +283,9 @@
     {
       id: "c1a-10", o: "c1a", type: "mc", marks: 2, diff: 2,
       stem: "Head office charges each division of Peverane Co a notional rent of $3,000 a month for the space it occupies. A division is considering a three-month project in space that would otherwise stand empty. What is the relevant cost of the space for the project?",
-      options: ["$3,000", "$9,000", "$0", "$36,000"],
-      answer: 2,
-      wrong: { 0: "This is one month's notional charge, which is not a cash flow.", 1: "This is three months' notional charge; no extra cash is paid and nothing is given up.", 3: "This is a year's notional charge, which is neither cash nor caused by the project." },
+      options: ["$0", "$9,000", "$3,000", "$36,000"],
+      answer: 0,
+      wrong: { 1: "This is three months' notional charge; no extra cash is paid and nothing is given up.", 2: "This is one month's notional charge, which is not a cash flow.", 3: "This is a year's notional charge, which is neither cash nor caused by the project." },
       why: "Notional rent is an internal charge, not a cash flow. The space would otherwise be empty, so using it gives up nothing: the relevant cost is nil.",
       rev: []
     },
@@ -293,13 +293,13 @@
       id: "c1a-11", o: "c1a", type: "mc", marks: 2, diff: 2,
       stem: "Strandix Co is considering whether to stop making product T, one of many products made in its factory. Which of the following costs is avoidable if T is stopped?",
       options: [
-        "Depreciation of a machine used for T and other products",
-        "The share of head office costs charged to T",
         "Material used only for T, bought each month as needed",
+        "The share of head office costs charged to T",
+        "Depreciation of a machine used for T and other products",
         "The rent of the factory where T is made"
       ],
-      answer: 2,
-      wrong: { 0: "Depreciation is not a cash flow, and the machine is still used for other products.", 1: "Head office costs continue; only the share charged to T would move to other products.", 3: "The factory is still needed for the other products, so its rent continues." },
+      answer: 0,
+      wrong: { 1: "Head office costs continue; only the share charged to T would move to other products.", 2: "Depreciation is not a cash flow, and the machine is still used for other products.", 3: "The factory is still needed for the other products, so its rent continues." },
       why: "An avoidable cost would no longer be paid if the activity stopped. Material bought only for T would stop; shared and non-cash costs would not.",
       rev: []
     },
@@ -307,13 +307,13 @@
       id: "c1a-12", o: "c1a", type: "mc", marks: 2, diff: 2,
       stem: "Which of the following statements about fixed costs in relevant costing is correct?",
       options: [
-        "Fixed costs are never relevant, as they do not change with output",
         "A fixed cost is relevant if the decision changes the amount spent",
+        "Fixed costs are never relevant, as they do not change with output",
         "Fixed costs are relevant only if they are paid in cash every month",
         "Absorbed fixed overheads are relevant, as every unit carries them"
       ],
-      answer: 1,
-      wrong: { 0: "A fixed cost caused by the decision, such as a new supervisor, is relevant.", 2: "How often a cost is paid does not decide relevance; whether the decision changes it does.", 3: "Absorbed overheads share out costs paid anyway; the total does not change." },
+      answer: 0,
+      wrong: { 1: "A fixed cost caused by the decision, such as a new supervisor, is relevant.", 2: "How often a cost is paid does not decide relevance; whether the decision changes it does.", 3: "Absorbed overheads share out costs paid anyway; the total does not change." },
       why: "Relevance turns on whether the decision changes the cash spent. A fixed cost that arises only because of the decision is incremental and relevant.",
       rev: []
     },
@@ -484,9 +484,9 @@
     {
       id: "c1b-12", o: "c1b", type: "mc", marks: 2, diff: 3,
       stem: "Kelvane Co holds 400 kg of obsolete material that cost $5 a kg. It has no use for the material and would have to pay $0.50 a kg to dispose of it. A contract could use all 400 kg. What is the relevant cost of using the material on the contract?",
-      options: ["$2,000", "$0", "A saving of $200", "$200"],
-      answer: 2,
-      wrong: { 0: "This is the original cost, which is sunk.", 1: "This ignores the disposal cost that using the material avoids.", 3: "This treats the disposal cost as a cost of using the material; using it avoids that cost." },
+      options: ["$2,000", "$0", "$200", "A saving of $200"],
+      answer: 3,
+      wrong: { 0: "This is the original cost, which is sunk.", 1: "This ignores the disposal cost that using the material avoids.", 2: "This treats the disposal cost as a cost of using the material; using it avoids that cost." },
       why: "Without the contract Kelvane pays 400 x $0.50 = $200 to dispose of the material. Using it avoids that payment, so the relevant cost is a benefit of $200.",
       rev: []
     },
@@ -496,11 +496,11 @@
       options: [
         "Overtime premium paid to finish the contract on time",
         "Contribution lost on regular work that the contract displaces",
-        "Depreciation, charged on a time basis, of a machine used for the contract",
-        "Replacement cost of material in regular use taken from inventory"
+        "Replacement cost of material in regular use taken from inventory",
+        "Depreciation, charged on a time basis, of a machine used for the contract"
       ],
-      answer: 2,
-      wrong: { 0: "The premium is extra cash paid because of the contract.", 1: "Lost contribution is an opportunity cost of the contract.", 3: "Material in regular use must be replaced, so its replacement cost is relevant." },
+      answer: 3,
+      wrong: { 0: "The premium is extra cash paid because of the contract.", 1: "Lost contribution is an opportunity cost of the contract.", 2: "Material in regular use must be replaced, so its replacement cost is relevant." },
       why: "Time-based depreciation would be charged whether or not the contract went ahead, and it is not a cash flow, so it is not relevant.",
       rev: []
     },
@@ -524,12 +524,12 @@
       stem: "Pietro, an accountant at Venorix Co, is costing a contract. It will use a machine that would otherwise stand idle and will not be sold. Pietro wants to charge the contract with the machine's time-based depreciation of $1,500, because using it wears it out. What should be included for the machine?",
       options: [
         "The $1,500, because using the machine wears it out",
-        "Only the extra running costs of using the machine",
+        "Its current resale value, as it could be sold instead",
         "A share of its original cost, based on hours used",
-        "Its current resale value, as it could be sold instead"
+        "Only the extra running costs of using the machine"
       ],
-      answer: 1,
-      wrong: { 0: "Time-based depreciation is charged anyway and is not a cash flow.", 2: "The original cost is sunk, however it is spread.", 3: "The machine will not be sold, so no resale value is given up." },
+      answer: 3,
+      wrong: { 0: "Time-based depreciation is charged anyway and is not a cash flow.", 1: "The machine will not be sold, so no resale value is given up.", 2: "The original cost is sunk, however it is spread." },
       why: "The machine is idle and kept either way, so using it gives up nothing. Only cash costs the contract causes, such as power and maintenance, are relevant.",
       rev: []
     },
@@ -637,13 +637,13 @@
       id: "c1c-09", o: "c1c", type: "mc", marks: 2, diff: 2,
       stem: "When a scarce resource is taken from other work, its relevant cost per unit is its variable cost plus ________. Which words correctly complete this sentence?",
       options: [
-        "a share of fixed overheads",
-        "its historical cost",
         "the contribution forgone per unit of the resource",
+        "its historical cost",
+        "a share of fixed overheads",
         "the profit forgone after fixed overheads"
       ],
-      answer: 2,
-      wrong: { 0: "Fixed overheads are paid anyway; sharing them out adds no cost.", 1: "Historical cost is sunk.", 3: "Fixed overheads do not change when work is moved, so the loss is contribution, not profit." },
+      answer: 0,
+      wrong: { 1: "Historical cost is sunk.", 2: "Fixed overheads are paid anyway; sharing them out adds no cost.", 3: "Fixed overheads do not change when work is moved, so the loss is contribution, not profit." },
       why: "Moving a scarce resource costs its cash cost plus the contribution the displaced work would have earned per unit of that resource.",
       rev: []
     },
@@ -675,11 +675,11 @@
       options: [
         "Keep the café, as it makes a profit of $30,000",
         "Keep the café, as her own time costs it nothing",
-        "Take the job: she gains $8,000 a year",
-        "Take the job: she gains $68,000 a year"
+        "Take the job: she gains $68,000 a year",
+        "Take the job: she gains $8,000 a year"
       ],
-      answer: 2,
-      wrong: { 0: "This ignores the $38,000 salary she gives up to run the café.", 1: "Her time has an opportunity cost: the salary she could earn elsewhere.", 3: "This adds the café's profit to the salary, but she cannot have both." },
+      answer: 3,
+      wrong: { 0: "This ignores the $38,000 salary she gives up to run the café.", 1: "Her time has an opportunity cost: the salary she could earn elsewhere.", 2: "This adds the café's profit to the salary, but she cannot have both." },
       why: "Running the café gives up a $38,000 salary, its opportunity cost. The café earns $30,000, so it leaves her $8,000 a year worse off.",
       rev: []
     },
@@ -701,13 +701,13 @@
       id: "c1c-14", o: "c1c", type: "mc", marks: 2, diff: 3,
       stem: "Why should a divisional manager's decisions take account of opportunity costs, even though they never appear in the accounts?",
       options: [
-        "Because the accounts will record them later as costs",
         "Because leaving them out can favour a choice when a better use exists",
+        "Because the accounts will record them later as costs",
         "Because opportunity costs are always larger than cash costs",
         "Because head office charges them to divisions as overheads"
       ],
-      answer: 1,
-      wrong: { 0: "Opportunity costs are benefits forgone, so they are never recorded.", 2: "An opportunity cost may be small or nil, for example with spare capacity.", 3: "Head office charges are apportioned costs, not opportunity costs." },
+      answer: 0,
+      wrong: { 1: "Opportunity costs are benefits forgone, so they are never recorded.", 2: "An opportunity cost may be small or nil, for example with spare capacity.", 3: "Head office charges are apportioned costs, not opportunity costs." },
       why: "Ignoring benefits given up makes a use of a scarce resource look profitable even when another use would earn more, so resources drift to poorer work.",
       rev: []
     },
@@ -745,9 +745,9 @@
         {
           id: "mtq-c1-01-2", type: "mc", marks: 2, diff: 2,
           stem: "What is the relevant cost of material Q for the contract?",
-          options: ["$200", "$800", "$500", "$700"],
-          answer: 2,
-          wrong: { 0: "This uses the resale value, but using Q in place of S is worth more.", 1: "This uses the original cost, which is sunk.", 3: "This adds the resale value to the saving, but Q can only be used one way." },
+          options: ["$500", "$800", "$200", "$700"],
+          answer: 0,
+          wrong: { 1: "This uses the original cost, which is sunk.", 2: "This uses the resale value, but using Q in place of S is worth more.", 3: "This adds the resale value to the saving, but Q can only be used one way." },
           why: "Q has no regular use, so its relevant cost is the higher of resale ($1 a kg) and other use ($2.50 a kg): 200 x $2.50 = $500.",
           rev: []
         },
