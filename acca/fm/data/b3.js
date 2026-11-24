@@ -11,7 +11,7 @@
         { h: "The public sector", t: "Governments cover gaps between spending and tax receipts by issuing **Treasury bills**. Central banks deal in the money markets to steer short-term interest rates." },
         { h: "Financing trade", t: "Exporters can turn a promise to pay into cash: a **bill of exchange** accepted by a bank (a **banker's acceptance**) can be sold at a discount in the money market before it is due." },
         { h: "Managing currency risk", t: "**Forward contracts** fix today the rate for a future currency deal; **currency futures** and **options** do similar jobs. Borrowing or depositing the currency now fixes the value of a future payment or receipt: a **money market hedge**." },
-        { h: "Managing interest rate risk", t: "**Forward rate agreements** (FRAs) fix the rate on a future loan or deposit; **futures**, **options** (such as a **cap**) and **swaps** also protect. An FRA is named by months to its start and end: a **3 v 9** FRA covers months 3 to 9." },
+        { h: "Managing interest rate risk", t: "**Forward rate agreements** (FRAs) fix the rate on a future loan or deposit; **futures**, **options** (such as a **cap**) and **swaps** also protect. An FRA is named by its start and end month: a **3 v 9** FRA covers months 3 to 9." },
         { h: "Rates for part of a year", t: "Rates are quoted **per year** as **simple interest**. FM questions usually give months: 6% for three months is 6% x 3/12 = 1.5%. Given days, this course uses days ÷ 365, as the sterling market does; some use 360." },
         { h: "Choosing where to put cash", t: "Treasurers balance **liquidity** (can it be turned into cash quickly?), **safety** (default risk) and **return**, in that order for cash needed soon." }
       ],
