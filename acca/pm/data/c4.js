@@ -1603,7 +1603,59 @@
       why: "A margin is a share of the selling price, so cost is 60% of price. A 40% mark-up on cost would give only $63.",
       rev: ["solve", "fact"]
     },
-
+,
+    {
+      id: "c4d-16", o: "c4d", type: "num", marks: 2, diff: 3,
+      stem: "Pelham Audio Co sells a turntable. At a price of $240 it sells 4,000 units a month, and its research shows that every $8 rise in price would cut demand by 200 units a month, and every $8 cut would raise it by 200. The variable cost of a turntable is a constant $96, and fixed costs will not change with volume. The demand curve is straight. What price per turntable would maximise Pelham's profit? Give your answer to the nearest $.",
+      answer: { value: 248, dp: 0, unit: "$" },
+      steps: [
+        "b = $8 ÷ 200 = 0.04; a = $240 + 0.04 × 4,000 = $400, so P = 400 − 0.04Q.",
+        "MR = 400 − 0.08Q. Set MR = MC: 400 − 0.08Q = 96, so Q = 3,800.",
+        "P = 400 − 0.04 × 3,800 = 400 − 152 = $248."
+      ],
+      why: "Profit is highest where marginal revenue equals marginal cost. With P = a − bQ, MR = a − 2bQ; the variable cost of $96 is the marginal cost.",
+      rev: []
+    },
+    {
+      id: "c4f-16", o: "c4f", type: "mc", marks: 2, diff: 2,
+      stem: "Hartleigh Hardware Co runs 30 stores selling about 20,000 product lines, from screws to garden furniture. Its buyers price each line by adding a standard 40% to its full cost, including a share of store and head office overheads. A consultant has suggested that Hartleigh research demand for every line and set each price to maximise profit. The finance director, Lowri, wants to keep the present method. What is the strongest reason for her view?",
+      options: [
+        "Full cost-plus finds the profit-maximising price for each line",
+        "Full cost-plus follows how rivals price each line",
+        "Full cost-plus leaves out overheads, so prices stay competitive",
+        "A standard mark-up is quick over many lines and covers all costs"
+      ],
+      answer: 3,
+      wrong: { 0: "Cost-plus ignores demand, so it does not find the profit-maximising price.", 1: "Cost-plus starts from cost, not from rivals' prices.", 2: "Full cost-plus includes overheads; marginal cost-plus is the one that leaves them out." },
+      why: "With thousands of lines, researching demand for each costs more than it gains. A standard mark-up on full cost is simple, consistent and, at budgeted volumes, recovers all costs: why retailers use it.",
+      rev: []
+    },
+    {
+      id: "c4f-17", o: "c4f", type: "mr", marks: 2, diff: 2,
+      stem: "Fennimore Pharmacy Co has 12 shops, each stocking about 6,000 lines of medicines, toiletries and gifts. Its buying team adds a standard mark-up to the full cost of each line, and reviews prices once a year. A new director, Sunil, asks what the method can and cannot do. Which TWO statements about full cost-plus pricing are correct for Fennimore?",
+      options: [
+        "It suits a business with many lines, where researching demand for each would cost too much",
+        "If budgeted volumes are achieved, it helps ensure that all costs are covered",
+        "It reacts on its own to changes in rivals' prices",
+        "Its prices do not depend on how overheads are absorbed"
+      ],
+      answer: [0, 1],
+      wrong: { 2: "Cost-plus looks only at cost; rivals' prices must be watched separately.", 3: "Full cost includes absorbed overheads, so a different absorption basis gives different prices." },
+      why: "Full cost-plus is quick to apply across many lines and, if volumes are as budgeted, recovers every cost. It ignores demand and rivals, and depends on how overheads are absorbed.",
+      rev: []
+    },
+    {
+      id: "c4g-16", o: "c4g", type: "num", marks: 2, diff: 2,
+      stem: "Ruthin Signs Co makes signs to order and prices every job at full cost plus 25%. A shop has asked for a quote for a new illuminated sign. The job needs materials of $1,800 and 40 hours of labour at $22 an hour. Production overhead is absorbed at $18 per labour hour, and administration overhead is added at 10% of total production cost. What price should Ruthin quote for the job? Give your answer to the nearest $.",
+      answer: { value: 4675, dp: 0, unit: "$" },
+      steps: [
+        "Production cost = $1,800 + 40 × $22 + 40 × $18 = $1,800 + $880 + $720 = $3,400.",
+        "Administration = 10% × $3,400 = $340; full cost = $3,740.",
+        "Price = $3,740 × 1.25 = $4,675."
+      ],
+      why: "Full cost-plus adds the mark-up to the full cost, including administration overhead. A 25% mark-up on cost multiplies cost by 1.25; it is not a 25% margin on price ($4,986.67).",
+      rev: []
+    }
   ],
   mtq: [
     {

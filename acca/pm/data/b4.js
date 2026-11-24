@@ -857,6 +857,41 @@
       wrong: { 0: "Stopping M saves no factory cost and leaves its hours idle, so it would lose M's throughput and cut profit.", 1: "Ranking is by throughput per hour; M earns least.", 3: "Making the lowest earner first would cut total throughput." },
       why: "Factory costs are largely fixed in the short run, and with no better use for its hours, M's throughput still adds to profit. A TPAR below 1 signals that M needs action on its price, materials or bottleneck time, not that it should stop at once.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "b4b-14", o: "b4b", type: "num", marks: 2, diff: 2,
+      stem: "Stanway Fabrics Co dyes and finishes cloth. Its dyeing vat is the bottleneck: it is available for 4,800 hours a year, and every other process has spare capacity. Its main product, Indigo, sells for $60 a roll, uses materials of $24 a roll and needs 0.25 hours in the vat. Labour and all other factory costs, which do not vary with output in the short term, total $540,000 a year. What is the throughput accounting ratio for Indigo? Give your answer to two decimal places.",
+      answer: { value: 1.28, dp: 2, unit: "" },
+      steps: [
+        "Throughput per roll = $60 − $24 = $36; per vat hour = $36 ÷ 0.25 = $144.",
+        "Total factory cost per vat hour = $540,000 ÷ 4,800 = $112.50.",
+        "TPAR = $144 ÷ $112.50 = 1.28."
+      ],
+      why: "The TPAR compares the return per bottleneck hour (price less materials, per hour) with the factory cost per bottleneck hour. Above 1, Indigo earns more than it costs to run the factory for that time.",
+      rev: []
+    },
+    {
+      id: "b4d-14", o: "b4d", type: "mc", marks: 2, diff: 3,
+      stem: "Kelso Engineering Co's laser cutter is its bottleneck, available for 2,000 hours a month. Its three products all pass through the cutter; materials are the only cost that varies with output. Alpha sells at $90 with materials of $30 and needs 0.5 cutter hours, with demand of 2,000 a month. Beta sells at $70, materials $20, 0.25 hours, demand 3,000. Gamma sells at $150, materials $60, 1.25 hours, demand 1,000. How many Gamma should Kelso make each month to maximise throughput?",
+      options: ["1,000", "0", "200", "600"],
+      answer: 2,
+      wrong: { 0: "This ranks by throughput per unit (Gamma $90 is highest) instead of per bottleneck hour.", 1: "Gamma is ranked last, but the 250 hours left after Beta and Alpha should still be used on it.", 3: "This charges Alpha 0.25 hours a unit; Alpha needs 0.5 hours, so only 250 hours remain." },
+      why: "Throughput per cutter hour: Beta $50 ÷ 0.25 = $200, Alpha $60 ÷ 0.5 = $120, Gamma $90 ÷ 1.25 = $72. Beta 750 hours, Alpha 1,000 hours, leaving 250 hours ÷ 1.25 = 200 Gamma.",
+      rev: []
+    },
+    {
+      id: "b4a-15", o: "b4a", type: "match", marks: 2, diff: 2,
+      stem: "Marlow Cartons Co has found that its printing press limits how many cartons it can sell. Its new operations manager, Jess, has read about the theory of constraints and wants to apply it. The other departments currently run flat out to keep their staff busy, and work in progress is piling up in front of the press. Are the following statements true or false?",
+      rows: [
+        "Every department should run at full capacity, whatever the press can handle.",
+        "An hour lost at a department with spare capacity costs the business as much as an hour lost at the press.",
+        "Building inventory ahead of the press is a sign of an efficient factory.",
+        "Once the press is elevated, it remains the bottleneck for good."
+      ],
+      cols: ["True", "False"],
+      answer: [1, 1, 1, 1],
+      why: "All four are false. Other departments should work to the press's pace; an hour lost at a non-bottleneck costs nothing in throughput; inventory before the press is waste; and once the press is elevated, another resource usually becomes the constraint.",
+      rev: []
     }
   ],
   mtq: [

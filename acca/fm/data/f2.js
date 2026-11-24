@@ -61,6 +61,7 @@
         { h: "Which P/E ratio", t: "An unquoted target has none, so use a **similar listed company** or the sector average, then adjust: usually **down** for an unquoted company's lower marketability and higher risk." },
         { h: "Which earnings", t: "Use **sustainable** future earnings: remove one-off gains and losses, adjust for different accounting policies, and for directors' pay or costs the buyer will change, net of tax." },
         { h: "Earnings yield", t: "**Earnings yield = EPS ÷ share price**, the inverse of the P/E ratio. **Value = earnings ÷ earnings yield.** A P/E of 10 is an earnings yield of 10%." },
+        { h: "From yields", t: "**EPS = earnings yield x share price**; **DPS = dividend yield x share price**. Dividing the earnings yield by the dividend yield gives the **dividend cover**, not EPS." },
         { h: "With growth", t: "If earnings are expected to grow at a constant rate g: **value = earnings x (1 + g) ÷ (earnings yield - g)**, which works like the dividend growth model." },
         { h: "Synergies in a bid", t: "A bidder can value the combined company: (combined earnings + synergies) x the expected P/E, **less** the bidder's own value, to find the most it can pay." },
         { h: "Strengths and limits", t: "Quick, widely understood and based on public data. But a P/E ratio mixes risk and growth into one number, and accounting earnings are not cash flows." }
@@ -96,7 +97,9 @@
         { wrong: "Use the proxy's P/E as it stands.", right: "Adjust it, usually down, for an unquoted target's lower marketability and higher risk." },
         { wrong: "Use profit before tax.", right: "Use earnings after tax and preference dividends." },
         { wrong: "A high P/E means a share is cheap.", right: "A high P/E means the market pays more for each $1 of earnings, often for expected growth or low risk." },
-        { wrong: "Adjust earnings for pre-tax savings.", right: "Savings in costs raise earnings after tax, so take off the tax first." }
+        { wrong: "Adjust earnings for pre-tax savings.", right: "Savings in costs raise earnings after tax, so take off the tax first." },
+        { wrong: "Take share capital in $ as the number of shares.", right: "Shares = total nominal value ÷ nominal value per share: $6m of $0.25 shares is 24m shares. The nominal value is never the share count." },
+        { wrong: "Apply the P/E ratio to retained profit, or to earnings grown by g.", right: "Apply it to the year's profit after tax and preference dividends; the ratio already prices in expected growth." }
       ],
       check: { q: "A company's earnings are $2m and a suitable P/E ratio is 8. What is the value of its equity?", options: ["$0.25m", "$10m", "$16m"], answer: 2, why: "Value = earnings x P/E = $2m x 8 = $16m." }
     },
@@ -109,6 +112,7 @@
         { h: "Dividend growth model", t: "With growth at a constant rate g for ever, **P0 = D0(1 + g) ÷ (ke - g)**, using next year's dividend on top. It only works if ke is greater than g." },
         { h: "Estimating growth", t: "From the past: **(latest dividend ÷ earliest)^(1/n) - 1**, where n is the number of years of growth. Or **Gordon's model: g = b x re**, the share of earnings retained times the return on them." },
         { h: "Ex-dividend", t: "The model gives the **ex-dividend** price: the dividend just paid, D0, is not part of it. A cum-dividend price includes a dividend about to be paid." },
+        { h: "Cum-dividend value", t: "When a dividend is about to be paid, **cum-div value = ex-div value + D0**: the model's value plus the dividend the buyer will also receive. Deduct D0 from a cum-div price before finding ke." },
         { h: "Who it suits", t: "Dividends are all a **minority** shareholder receives, so the model suits small holdings. It cannot value a company that pays no dividend and is very sensitive to g." },
         { h: "Discounted cash flow", t: "**Value of the firm = PV of future free cash flows** at the WACC; **equity = value of the firm - debt**. Free cash flows to equity are discounted at ke instead." },
         { h: "Strengths and limits", t: "DCF is sound in theory and suits a **controlling** buyer, who can direct the cash flows and include synergies. But forecasts, the discount rate and the terminal value are all estimates." }

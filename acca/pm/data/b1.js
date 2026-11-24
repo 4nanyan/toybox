@@ -655,6 +655,56 @@
       answer: [0, 1, 1, 0],
       why: "Traditional absorption uses one volume rate, simple but distorting where overheads are not volume-driven. ABC uses pools and drivers, charging batch costs by batches.",
       rev: ["solve", "fact"]
+    },
+    {
+      id: "b1b-15", o: "b1b", type: "num", marks: 2, diff: 2,
+      stem: "Durnford Ceramics Co makes two ranges of floor tile, Classic and Studio. Classic is made in long runs for builders' merchants; Studio is made to order in short runs for designers and delivered in small loads. The company is moving to activity-based costing for its set-up and handling overheads. Set-ups are driven by production runs and handling by deliveries to customers. The year's figures are in the table. What is the activity-based overhead per square metre of Studio? Give your answer to two decimal places.",
+      table: { caption: "Durnford Ceramics Co: the year's activity", head: ["Item", "Classic", "Studio", "Total"], rows: [["Output (square metres)", "60,000", "12,000", "72,000"], ["Production runs", "40", "80", "120"], ["Deliveries", "300", "500", "800"], ["Set-up costs ($)", "", "", "144,000"], ["Handling costs ($)", "", "", "96,000"]] },
+      answer: { value: 13, dp: 2, unit: "$" },
+      steps: [
+        "Set-up rate = $144,000 ÷ 120 runs = $1,200 a run; Studio 80 × $1,200 = $96,000.",
+        "Handling rate = $96,000 ÷ 800 deliveries = $120 a delivery; Studio 500 × $120 = $60,000.",
+        "Studio overhead = $96,000 + $60,000 = $156,000; ÷ 12,000 m² = $13.00."
+      ],
+      why: "Each pool is divided by its own driver and charged to Studio for the runs and deliveries it causes. Spreading on square metres would give Studio only $3.33, hiding the cost of its short runs.",
+      rev: []
+    },
+    {
+      id: "b1b-16", o: "b1b", type: "mc", marks: 2, diff: 3,
+      stem: "Ashcombe Print Co makes two products, Folio and Poster. It absorbs its overheads of $240,000 on direct labour hours: Folio, 20,000 units at 0.5 hours each; Poster, 5,000 units at 0.4 hours each. The overheads are machine set-ups of $180,000 (Folio 20 set-ups, Poster 70) and order processing of $60,000 (Folio 100 orders, Poster 300). The sales director, Marta, suspects Poster is underpriced. By how much would Poster's overhead per unit rise if activity-based costing were used?",
+      options: ["$20.00", "$29.00", "$27.40", "$37.00"],
+      answer: 1,
+      wrong: { 0: "This leaves out order processing: set-ups alone give $28.00 a unit, $20.00 above the present $8.00.", 2: "This compares ABC with absorption on units ($240,000 ÷ 25,000 = $9.60), not on labour hours.", 3: "This is Poster's full ABC overhead per unit, not the rise from $8.00." },
+      why: "Now: $240,000 ÷ 12,000 hours = $20 an hour × 0.4 = $8.00. ABC: set-ups $180,000 ÷ 90 = $2,000 × 70 = $140,000; orders $60,000 ÷ 400 = $150 × 300 = $45,000; $185,000 ÷ 5,000 = $37.00. Rise $29.00.",
+      rev: []
+    },
+    {
+      id: "b1c-15", o: "b1c", type: "mc", marks: 2, diff: 2,
+      stem: "Merrow Valves Co makes one high-volume standard valve and dozens of low-volume custom valves. Overheads, mostly set-up, design and inspection, are 60% of its total cost and are absorbed on machine hours, which the standard valve uses most. Reports show the custom valves as very profitable and the standard valve as barely breaking even, yet rivals keep undercutting Merrow's price for the standard valve. What is the most likely effect of switching to activity-based costing?",
+      options: [
+        "The standard valve would take more overhead and custom valves less",
+        "Total overhead would fall, as ABC removes non-value-adding costs",
+        "Custom valves would take more overhead and the standard valve less",
+        "Each valve's overhead would be the same, as machine hours drive cost"
+      ],
+      answer: 2,
+      wrong: { 0: "This is the wrong way round: set-ups, design and inspection are caused mostly by the many small custom runs.", 1: "ABC shares out the same overhead differently; it does not by itself reduce it.", 3: "Set-up, design and inspection costs are driven by runs, designs and inspections, not machine hours." },
+      why: "Absorbing on machine hours loads the high-volume valve with costs that the low-volume custom work causes. ABC charges custom valves for their set-ups, designs and inspections, so their cost rises and the standard valve's falls.",
+      rev: []
+    },
+    {
+      id: "b1c-16", o: "b1c", type: "match", marks: 2, diff: 2,
+      stem: "Thrale Cosmetics Co makes 300 products, many in small batches, and its overheads have grown to over half of total cost. Its board is considering activity-based costing and has asked Amira, the management accountant, to confirm some points before a decision. The production director fears that the new system will need months of data gathering and new software. Are the following statements true or false?",
+      rows: [
+        "ABC is most useful where overheads are a large share of cost and products use activities in different ways.",
+        "Under ABC, a product made in small batches is charged more set-up cost per unit than one made in large batches.",
+        "Introducing ABC costs time and money, so its benefits must be weighed against those costs.",
+        "Some overheads, such as the factory rent, still have to be shared on an arbitrary basis under ABC."
+      ],
+      cols: ["True", "False"],
+      answer: [0, 0, 0, 0],
+      why: "All four are true. ABC pays where overheads are high and products differ in the activities they use; small batches carry more set-ups per unit; the system is costly to set up and run; and facility-level costs still have no clear driver.",
+      rev: []
     }
   ],
   mtq: [

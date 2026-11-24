@@ -723,6 +723,51 @@
       ],
       why: "Each skilled hour moved from R loses $10 of contribution after labour. The wage itself is paid either way; the opportunity cost is the lost contribution, $900.",
       rev: ["solve", "fact"]
+    },
+    {
+      id: "c1a-16", o: "c1a", type: "match", marks: 2, diff: 2,
+      stem: "Brightling Events Co has been asked to quote for a one-off conference. Its trainee accountant, Nadia, has listed some costs and wants to know which belong in a relevant cost quotation. She notes that the venue survey has already been paid for, that the company's office rent is shared across all events, and that the depreciation on the company's own staging equipment is charged monthly. Are the following costs relevant to the decision?",
+      rows: [
+        "The venue survey already paid for",
+        "A share of the office rent, which does not change",
+        "Depreciation on the company's own staging equipment",
+        "Interest on a loan taken out last year, payable whatever is decided"
+      ],
+      cols: ["Yes", "No"],
+      answer: [1, 1, 1, 1],
+      why: "None is relevant. The survey is sunk, the rent and the loan interest are committed and will be paid whatever is decided, and depreciation is not a cash flow. Only future, incremental cash flows count.",
+      rev: []
+    },
+    {
+      id: "c1b-16", o: "c1b", type: "num", marks: 2, diff: 2,
+      stem: "Brindle Joinery Co is pricing a one-off order that needs 600 kg of material Z. It holds 400 kg of Z, bought for $5.00 a kg; Z is no longer used in its other work. The stock could be sold for $3.20 a kg, or used in place of material W, which Brindle buys regularly at $4.50 a kg, after a treatment costing $1.00 a kg. The rest of the Z needed must be bought at the current price of $6.40 a kg. What is the relevant cost of material Z for the order? Give your answer to the nearest $.",
+      answer: { value: 2680, dp: 0, unit: "$" },
+      steps: [
+        "Z held has no other use in production; its best alternative is the higher of resale $3.20 and the saving on W of $4.50 − $1.00 = $3.50 a kg: $3.50.",
+        "Held: 400 kg × $3.50 = $1,400.",
+        "To buy: 200 kg × $6.40 = $1,280.",
+        "Relevant cost = $1,400 + $1,280 = $2,680."
+      ],
+      why: "Material held and not otherwise needed is valued at its best alternative use (here substituting for W, net of treatment); material that must be bought is at its current price. The original $5.00 is sunk.",
+      rev: []
+    },
+    {
+      id: "c1b-17", o: "c1b", type: "mc", marks: 2, diff: 2,
+      stem: "Ennerdale Surveys Co has been asked to carry out a one-off site survey needing 120 hours of skilled surveyors' time. Its skilled surveyors are fully employed on other work, which earns a contribution of $25 an hour after paying their wage of $35 an hour. If they are moved, that work is lost. Alternatively, Ennerdale could hire temporary surveyors of the same skill for $55 an hour. What is the relevant cost of the skilled labour for the survey?",
+      options: ["$7,200", "$4,200", "$3,000", "$6,600"],
+      answer: 3,
+      wrong: { 0: "This moves Ennerdale's own staff at $35 + $25 = $60 an hour, but hiring at $55 is cheaper.", 1: "This counts only the wage, which is paid anyway, and ignores the lost contribution.", 2: "This counts only the lost contribution, leaving out the wage of $35 that moving staff also costs." },
+      why: "Using own staff costs the wage plus the lost contribution, $60 an hour; hiring costs $55 an hour. A rational firm takes the cheaper way: 120 × $55 = $6,600.",
+      rev: []
+    },
+    {
+      id: "c1c-16", o: "c1c", type: "mc", marks: 2, diff: 2,
+      stem: "Fallowfield Print Co has an old folding machine that it no longer uses. It could sell the machine now for $12,000. A customer has offered a six-week job that would need the machine; after the job it could be sold for $10,500. Running the machine would cost $150 a week in power and maintenance, and the accounts charge depreciation of $1,000 over the six weeks. What is the relevant cost of using the machine for the job?",
+      options: ["$2,400", "$3,400", "$1,500", "$12,900"],
+      answer: 0,
+      wrong: { 1: "This adds depreciation, which is not a cash flow.", 2: "This counts the fall in sale value but leaves out the running costs.", 3: "The machine is not used up: only the fall in sale value is given up, not the whole $12,000." },
+      why: "Using the machine gives up $12,000 − $10,500 = $1,500 of sale value and adds 6 × $150 = $900 of running costs: $2,400. Depreciation is a book entry.",
+      rev: []
     }
   ],
   mtq: [

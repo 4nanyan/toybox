@@ -680,6 +680,68 @@
       ],
       why: "The redesign saves 0.2 hours × $12 = $2.40, which closes most but not all of the $3.00 gap; further savings of $0.60 are still needed.",
       rev: ["solve", "fact"]
+    },
+    {
+      id: "b2a-15", o: "b2a", type: "num", marks: 2, diff: 2,
+      stem: "Halsey Audio Co plans a wireless speaker. Market research shows it would win the share of the market Halsey wants at a price of $180, close to the leading rivals' prices. Halsey's policy is that every new product must earn the higher of a 25% mark-up on cost and a 16% annual return on the capital it uses. The speaker needs capital of $2.5 million, and sales are expected to be 20,000 units a year. What is the target cost per speaker? Give your answer to two decimal places.",
+      answer: { value: 144, dp: 2, unit: "$" },
+      steps: [
+        "Mark-up: target cost = $180 ÷ 1.25 = $144.00, a profit of $36.00 a unit.",
+        "Return on capital: 16% × $2,500,000 = $400,000 a year ÷ 20,000 units = $20.00 a unit.",
+        "The higher profit is $36.00, so target cost = $180 − $36 = $144.00."
+      ],
+      why: "With 'the higher of' two targets, work out both profits and deduct the larger one. Here the 25% mark-up asks more than the return on capital, so it sets the target cost.",
+      rev: []
+    },
+    {
+      id: "b2a-16", o: "b2a", type: "mc", marks: 2, diff: 3,
+      stem: "Wexcombe Tools Co is designing a cordless drill to sell at $95, the price its research shows the market will pay. The board requires each new product to earn the higher of a 10% margin on the selling price and a 20% annual return on the capital invested in it. The drill needs capital of $1.8 million, and expected sales are 30,000 drills a year. The design team has asked for the target cost before it chooses components. What is the target cost per drill?",
+      options: ["$85.50", "$86.36", "$73.50", "$83.00"],
+      answer: 3,
+      wrong: { 0: "This uses the margin ($9.50), the lower of the two profits.", 1: "This treats the 10% as a mark-up on cost ($95 ÷ 1.1) and also uses the lower profit.", 2: "This deducts both profits ($9.50 and $12.00); only the higher one is required." },
+      why: "Margin: 10% × $95 = $9.50. Return: 20% × $1,800,000 = $360,000 ÷ 30,000 = $12.00. The higher profit is $12.00, so target cost = $95 − $12 = $83.00.",
+      rev: []
+    },
+    {
+      id: "b2a-17", o: "b2a", type: "num", marks: 2, diff: 3,
+      stem: "Pentire Candles Co plans a scented candle to sell at $24, and wants a margin of 30% of the selling price. Each candle contains 0.36 kg of finished wax. In pouring and trimming, 10% of the wax put into the process is lost; this is a normal loss. Wax costs $8 per kg of input. All other costs of the candle, including the jar, wick, labour and overhead, are estimated at $14.20. What is the target cost gap per candle? Give your answer to two decimal places.",
+      answer: { value: 0.6, dp: 2, unit: "$" },
+      steps: [
+        "Target cost = $24 × (1 − 0.30) = $16.80.",
+        "Wax input = 0.36 kg ÷ 0.90 = 0.40 kg; wax cost = 0.40 × $8 = $3.20.",
+        "Estimated cost = $3.20 + $14.20 = $17.40.",
+        "Target cost gap = $17.40 − $16.80 = $0.60."
+      ],
+      why: "A normal loss means more must be put in than comes out: input = output ÷ (1 − loss %). Adding 10% to the finished weight (0.396 kg) understates the input and gives a gap of $0.57.",
+      rev: []
+    },
+    {
+      id: "b2a-18", o: "b2a", type: "mc", marks: 2, diff: 2,
+      stem: "Brayford Kitchens Co sets a target cost for each new appliance at the concept stage. At each design review, its engineers compare their latest forecast of the cost of the design with the target, and change materials, parts or features until the forecast meets the target. All of this happens before any tooling is ordered or any appliance is made. Gwen, the finance manager, calls this a control system. Which kind of control is it?",
+      options: [
+        "Feed-forward: forecasts are compared with the target before costs arise",
+        "Feedback: actual costs are compared with the target after they are incurred",
+        "Negative feedback: actual results are compared with the budget to correct them",
+        "Open-loop: the design is fixed without being compared with any target"
+      ],
+      answer: 0,
+      wrong: { 1: "No actual costs exist yet: nothing has been made.", 2: "Negative feedback is a form of feedback on actual results, which have not yet happened here.", 3: "The forecast is compared with a target at each review, so the loop is closed." },
+      why: "Feed-forward control compares a forecast with the target and acts before the event. Target costing at the design stage does exactly this, while most costs can still be designed out.",
+      rev: []
+    },
+    {
+      id: "b2a-19", o: "b2a", type: "match", marks: 2, diff: 2,
+      stem: "Oxley Medical Co is using target costing for a new home blood-pressure monitor. Its project team meets monthly during design to compare the forecast cost of the monitor with the target, and its operations director, Kofi, wants the team to understand how this differs from the standard costing used in the factory. Are the following statements true or false?",
+      rows: [
+        "Target costing acts on forecast costs before they are committed, so it is feed-forward control.",
+        "Target costing is feedback control because it reports variances from standard.",
+        "Comparing the target with the cost forecast at each design review is feed-forward control.",
+        "Feed-forward control can only begin once the first monitors have been made."
+      ],
+      cols: ["True", "False"],
+      answer: [0, 1, 0, 1],
+      why: "Target costing looks ahead: it compares forecast costs with the target while the design can still change. Standard costing variances are feedback on actual results, which arrive only after production.",
+      rev: []
     }
   ],
   mtq: [
@@ -750,6 +812,76 @@
         }
       ],
       rev: ['solve', 'fact']
+    },
+    {
+      id: "mtq-b2-02", area: "b", o: ["b2a", "b2c"],
+      scenario: "Corrin Cycles Co makes kits that turn ordinary bicycles into electric bikes. Its sales team has found that a new lightweight kit, the Corrin Air, would win the share of the market the board wants at a price of $600 a kit, in line with the two leading rivals. The board has asked for target costing to be used before the design is signed off. Corrin's policy is that a new product must earn the higher of a 20% mark-up on its full cost and a 14% annual return on the capital invested in it. The Air would need $9 million of tooling and working capital, and sales are expected to be 12,000 kits a year. The design team's first estimate of the cost of a kit is in the table. The frame clamp is cast from an alloy that loses 4% of its input weight in casting; this is a normal loss, and the table shows the weight of finished alloy each kit contains. Halima, the production director, says the estimate is only a first draft: the team expects to change suppliers, simplify parts and possibly drop features before launch. Owen, the finance director, wants the target cost used to steer those choices as the design develops, not only to report on the finished design.",
+      table: { caption: "Corrin Air: first cost estimate per kit", head: ["Item", "Per kit"], rows: [["Finished alloy in the frame clamp", "2.4 kg; alloy costs $25 per kg of input"], ["Bought-in motor and battery", "$214.00"], ["Assembly labour", "6 hours at $20 an hour"], ["Variable production overhead", "$15 per labour hour"], ["Testing and packing", "$35.00"]] },
+      items: [
+        {
+          id: "mtq-b2-02-1", type: "num", marks: 2, diff: 2,
+          stem: "What is the target cost of a Corrin Air kit? Give your answer to two decimal places.",
+          answer: { value: 495, dp: 2, unit: "$" },
+          steps: [
+            "Mark-up: $600 ÷ 1.20 = $500.00, a profit of $100.00 a kit.",
+            "Return on capital: 14% × $9,000,000 = $1,260,000 a year ÷ 12,000 kits = $105.00 a kit.",
+            "The higher profit is $105.00, so target cost = $600 − $105 = $495.00."
+          ],
+          why: "Both profit targets are worked out and the higher one is deducted from the market price: here the return on capital ($105) asks more than the mark-up ($100).",
+          rev: []
+        },
+        {
+          id: "mtq-b2-02-2", type: "mc", marks: 2, diff: 2,
+          stem: "What cost of alloy should the estimate include for each kit?",
+          options: ["$62.40", "$60.00", "$62.50", "$57.60"],
+          answer: 2,
+          wrong: { 0: "This adds 4% to the finished weight (2.496 kg); the input is the finished weight ÷ 0.96.", 1: "This ignores the normal loss and prices only the finished weight.", 3: "This takes 4% off the finished weight, the wrong way round." },
+          why: "Input = 2.4 kg ÷ (1 − 0.04) = 2.5 kg; 2.5 kg × $25 = $62.50. A normal loss is part of the cost of the good output.",
+          rev: []
+        },
+        {
+          id: "mtq-b2-02-3", type: "num", marks: 2, diff: 2,
+          stem: "Halima's team proposes two changes. A new supplier would sell the motor and battery for $199.00 a kit, and a simpler frame would cut assembly time from 6 to 5 hours a kit. Labour would still cost $20 an hour and variable production overhead $15 per labour hour. By how much would these two changes reduce the estimated cost per kit? Give your answer to two decimal places.",
+          answer: { value: 50, dp: 2, unit: "$" },
+          steps: [
+            "Motor and battery: $214.00 − $199.00 = $15.00.",
+            "One labour hour saved: $20 labour + $15 variable overhead = $35.00.",
+            "Total reduction = $15.00 + $35.00 = $50.00."
+          ],
+          why: "Cutting an hour of assembly saves the wage and the variable overhead that is driven by labour hours, as well as the cheaper bought-in part.",
+          rev: []
+        },
+        {
+          id: "mtq-b2-02-4", type: "mr", marks: 2, diff: 2,
+          stem: "Which TWO actions would help Corrin close the target cost gap without losing the features customers value?",
+          options: [
+            "Using standard parts shared with Corrin's other kits",
+            "Value engineering to cut the number of parts in the clamp",
+            "Raising the price to $630 to cover the estimated cost",
+            "Fitting a less powerful motor than customers asked for",
+            "Lowering the required return to 10% for this product"
+          ],
+          answer: [0, 1],
+          wrong: { 2: "The price is set by the market and rivals; raising it would lose the planned share.", 3: "This cuts cost by removing value customers want, which loses sales.", 4: "Moving the profit target hides the gap instead of closing it." },
+          why: "Shared standard parts bring volume discounts and lower stock, and value engineering removes cost without removing function. Both keep the price and the features the market wants.",
+          rev: []
+        },
+        {
+          id: "mtq-b2-02-5", type: "match", marks: 2, diff: 2,
+          stem: "Owen wants the board to see how target costing works as a control. Are the following statements true or false?",
+          rows: [
+            "Comparing the forecast cost of the Air with its target during design is feed-forward control.",
+            "Target costing is mainly used after launch, to report variances on the finished design.",
+            "Most of the Air's lifetime cost will be committed at the design stage.",
+            "Once the gap is closed at launch, Corrin need not look for further cost reductions."
+          ],
+          cols: ["True", "False"],
+          answer: [0, 1, 0, 1],
+          why: "Target costing acts on forecasts before costs are committed, which is feed-forward control, and most costs are fixed by the design. After launch, continuous improvement keeps pushing costs down as rivals' prices fall.",
+          rev: []
+        }
+      ],
+      rev: []
     }
   ]
 };

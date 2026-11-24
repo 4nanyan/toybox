@@ -1182,7 +1182,42 @@
       why: "The price of information is compared with its value; it does not change the value, which depends on the payoffs and probabilities.",
       rev: ["solve", "fact"]
     },
-
+,
+    {
+      id: "c6b-16", o: "c6b", type: "num", marks: 2, diff: 1,
+      stem: "Halworth Catering Co has been offered a food stall at a three-day music festival. The profit depends on the weather: if it is sunny, the stall would make $48,000; if the weather is mixed, $20,000; if it is wet, attendance falls and the stall would make a loss of $15,000. From past festivals, Halworth puts the chances at 35% sunny, 45% mixed and 20% wet. What is the expected profit from taking the stall? Give your answer to the nearest $.",
+      answer: { value: 22800, dp: 0, unit: "$" },
+      steps: [
+        "Sunny: 0.35 × $48,000 = $16,800.",
+        "Mixed: 0.45 × $20,000 = $9,000.",
+        "Wet: 0.20 × −$15,000 = −$3,000.",
+        "Expected profit = $16,800 + $9,000 − $3,000 = $22,800."
+      ],
+      why: "An expected value weights each outcome by its probability and adds them, keeping the loss as a negative. It is the average profit over many such festivals, not what one festival will make.",
+      rev: []
+    },
+    {
+      id: "c6c-16", o: "c6c", type: "mc", marks: 2, diff: 2,
+      stem: "Moreton Hire Co is choosing one of four plans for its fleet of party marquees next season. The profits of each plan, in $'000, depend on whether demand is low, medium or high, and the directors cannot estimate the probabilities. One director, Bethan, says she wants the plan that would leave the company least regretting its choice whatever happens. Which plan does the minimax regret rule select?",
+      table: { caption: "Moreton Hire Co: profit by plan ($'000)", head: ["Plan", "Low demand", "Medium demand", "High demand"], rows: [["Plan 1", "50", "70", "90"], ["Plan 2", "30", "90", "120"], ["Plan 3", "10", "60", "150"], ["Plan 4", "40", "80", "100"]] },
+      options: ["Plan 1", "Plan 2", "Plan 3", "Plan 4"],
+      answer: 1,
+      wrong: { 0: "Plan 1 has the best worst outcome ($50,000): that is the maximin choice, and its regret if demand is high is $60,000.", 2: "Plan 3 has the best possible outcome: that is the maximax choice, with a regret of $40,000 if demand is low.", 3: "Plan 4's largest regret is $50,000, if demand is high." },
+      why: "Regret = best profit in that state less the plan's profit. Largest regrets: Plan 1 $60,000, Plan 2 $30,000 (high: 150 − 120), Plan 3 $40,000, Plan 4 $50,000. The smallest maximum regret is Plan 2.",
+      rev: []
+    },
+    {
+      id: "c6e-16", o: "c6e", type: "num", marks: 2, diff: 2,
+      stem: "Morland Toys Co must choose a small or a large first production run of a new toy before it knows how well the toy will sell. It estimates a 40% chance of weak demand and a 60% chance of strong demand. A small run would make $60,000 with weak demand and $80,000 with strong demand; a large run would make $20,000 with weak demand and $150,000 with strong demand. What is the value of perfect information about demand? Give your answer in $'000.",
+      answer: { value: 16, dp: 0, unit: "$'000" },
+      steps: [
+        "Without information: EV small = 0.4 × 60 + 0.6 × 80 = 72; EV large = 0.4 × 20 + 0.6 × 150 = 98. Choose large: 98.",
+        "With perfect information: weak → small 60; strong → large 150. EV = 0.4 × 60 + 0.6 × 150 = 24 + 90 = 114.",
+        "Value of perfect information = 114 − 98 = 16, so $16,000."
+      ],
+      why: "The value of perfect information is the expected profit when the best choice can be made for each outcome, less the expected profit of the best choice made without it.",
+      rev: []
+    }
   ],
   mtq: [
     {
@@ -1247,6 +1282,63 @@
         }
       ],
       rev: ["solve", "fact"]
+    },
+    {
+      id: "mtq-c6-02", area: "c", o: ["c6b", "c6c", "c6e"],
+      scenario: "Pellow Events Co supplies staging, lighting and sound to summer festivals. Each spring it must decide how much equipment to hire in for the season from a specialist supplier, before festival organisers have confirmed their bookings. The supplier offers three package sizes: small, medium and large. If Pellow hires too little, it must turn work away; if it hires too much, it pays for equipment that stands idle in its warehouse. Pellow's operations manager, Sian, has estimated the season's profit for each package under three levels of demand, shown in the table, and from the last eight seasons she puts the chances of low, medium and high demand at 30%, 50% and 20%. The three directors do not agree. Tom says the company has had two hard years and cannot afford a bad season, so it should choose the package whose worst outcome is best. Anya says a strong season would let Pellow buy its own equipment, and wants the package with the highest possible profit. Rhys says the decision should be made on the average result over many seasons, since the company will face the same choice every spring. Sian adds that a market research agency has offered to survey festival organisers before the package must be chosen.",
+      table: { caption: "Pellow Events Co: season profit by package ($'000)", head: ["Package", "Low demand (30%)", "Medium demand (50%)", "High demand (20%)"], rows: [["Small", "120", "120", "120"], ["Medium", "80", "180", "180"], ["Large", "30", "140", "260"]] },
+      items: [
+        {
+          id: "mtq-c6-02-1", type: "num", marks: 2, diff: 1,
+          stem: "Using Sian's probabilities, what is the expected profit of the package that Rhys's approach would choose? Give your answer in $'000.",
+          answer: { value: 150, dp: 0, unit: "$'000" },
+          steps: [
+            "EV small = 120.",
+            "EV medium = 0.3 × 80 + 0.5 × 180 + 0.2 × 180 = 24 + 90 + 36 = 150.",
+            "EV large = 0.3 × 30 + 0.5 × 140 + 0.2 × 260 = 9 + 70 + 52 = 131.",
+            "Rhys's expected value rule chooses medium: 150, so $150,000."
+          ],
+          why: "Rhys is risk-neutral: he would choose the package with the highest expected value, which suits a decision repeated every season.",
+          rev: []
+        },
+        {
+          id: "mtq-c6-02-2", type: "mc", marks: 2, diff: 1,
+          stem: "Which package would Tom's approach select, and what is the name of the rule he is using?",
+          options: ["Large, by the maximax rule", "Medium, by the expected value rule", "Small, by the maximin rule", "Medium, by the maximin rule"],
+          answer: 2,
+          wrong: { 0: "Maximax, choosing the best possible outcome, is Anya's approach.", 1: "Expected value is Rhys's approach.", 3: "Medium's worst outcome is $80,000, below small's $120,000." },
+          why: "Tom wants the best worst case: maximin. The worst outcomes are small $120,000, medium $80,000 and large $30,000, so small is chosen.",
+          rev: []
+        },
+        {
+          id: "mtq-c6-02-3", type: "mc", marks: 2, diff: 2,
+          stem: "If the directors instead used the minimax regret rule, which package would they choose?",
+          options: ["Small, with a largest regret of $140,000", "Medium, with a largest regret of $80,000", "Large, with a largest regret of $90,000", "Small, with a largest regret of $60,000"],
+          answer: 1,
+          wrong: { 0: "Small's largest regret is $140,000, if demand is high, which is the highest of the three.", 2: "Large's largest regret is $90,000, if demand is low, more than medium's.", 3: "$60,000 is small's regret only if demand is medium; its largest regret is $140,000." },
+          why: "Regrets: low (best 120) small 0, medium 40, large 90; medium (best 180) small 60, medium 0, large 40; high (best 260) small 140, medium 80, large 0. The smallest largest regret is medium's $80,000.",
+          rev: []
+        },
+        {
+          id: "mtq-c6-02-4", type: "mc", marks: 2, diff: 3,
+          stem: "The agency's survey would tell Pellow with certainty which level of demand will occur, and would cost $30,000. Using Sian's probabilities, should Pellow buy the survey?",
+          options: ["Yes: it is worth $178,000", "No: it is worth $28,000", "Yes: it is worth $47,000", "No: it is worth $8,000"],
+          answer: 1,
+          wrong: { 0: "$178,000 is the expected profit with perfect information, not the value of the information.", 2: "This compares with the large package's EV of $131,000; the best choice without information is medium, $150,000.", 3: "This compares with an EV of $170,000, which no package has." },
+          why: "With perfect information: 0.3 × 120 + 0.5 × 180 + 0.2 × 260 = 36 + 90 + 52 = 178. Without it the best EV is 150. The information is worth $28,000, less than its $30,000 cost.",
+          rev: []
+        },
+        {
+          id: "mtq-c6-02-5", type: "match", marks: 2, diff: 2,
+          stem: "For each director, identify the attitude to risk that their approach shows.",
+          rows: ["Tom", "Anya", "Rhys"],
+          cols: ["Risk-averse", "Risk-seeking", "Risk-neutral"],
+          answer: [0, 1, 2],
+          why: "Tom guards against the worst outcome (risk-averse, maximin); Anya chases the best outcome (risk-seeking, maximax); Rhys accepts the average over many seasons (risk-neutral, expected value).",
+          rev: []
+        }
+      ],
+      rev: []
     }
   ],
   cr: [
