@@ -152,6 +152,7 @@
         { wrong: "Tax relief on the redemption value.", right: "Only interest is tax-deductible; the capital repaid is not." },
         { wrong: "Tax relief on preference dividends.", right: "Preference dividends come from after-tax profit: kp = D ÷ P0." },
         { wrong: "Use the cum-interest price.", right: "Deduct interest about to be paid; use the ex-interest price." },
+        { wrong: "Divide the preference dividend by a cum-div price.", right: "Deduct the dividend about to be paid first: kp = D ÷ (cum-div price - D)." },
         { wrong: "A convertible is redeemed at the cash value.", right: "Investors take the higher of cash and conversion value, so use the higher." },
         { wrong: "Coupon rate = cost of debt.", right: "The coupon is on nominal value; the cost uses the market price and tax." }
       ],

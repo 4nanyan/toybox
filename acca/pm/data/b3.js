@@ -601,6 +601,46 @@
       wrong: { 0: "Pre-launch costs are a central part of life-cycle cost.", 2: "It is most useful before launch.", 3: "Marketing over the life is included." },
       why: "Life-cycle costs and revenues must be estimated years ahead, so the result is only as good as those forecasts, especially for long or uncertain lives.",
       rev: ["solve", "fact"]
+    },
+    {
+      id: "b3b-14", o: "b3b", type: "num", marks: 2, diff: 2,
+      stem: "Tormead Devices Co plans a smart thermostat with a three-year market life. Development will cost $1.2 million before launch, and marketing $300,000 in each of the three years. Sales are expected to be 20,000 units in year 1, 50,000 in year 2 and 30,000 in year 3, at a variable production cost of $40 a unit throughout. At the end of year 3, closing the product down will cost $200,000. Ignoring the time value of money, what is the life-cycle cost per unit? Give your answer to two decimal places.",
+      answer: { value: 63, dp: 2, unit: "$" },
+      steps: [
+        "Units over the life = 20,000 + 50,000 + 30,000 = 100,000.",
+        "Costs: development $1,200,000 + marketing 3 × $300,000 = $900,000 + production 100,000 × $40 = $4,000,000 + closure $200,000 = $6,300,000.",
+        "Life-cycle cost per unit = $6,300,000 ÷ 100,000 = $63.00."
+      ],
+      why: "Life-cycle costing gathers every cost from development to closure and spreads it over all the units sold in the life, not just the production cost of one year.",
+      rev: []
+    },
+    {
+      id: "b3c-14", o: "b3c", type: "mc", marks: 2, diff: 2,
+      stem: "Quenby Telecom Co sells broadband to small businesses on two-year contracts. Winning each customer costs sales visits and a free installation; serving them costs helpline calls and engineer visits; at the end, many leave, and the account must be closed and the equipment collected. Annual reports show only each year's costs by department. The finance director, Ines, proposes to cost each customer over the whole relationship instead. Which statement best describes her proposal?",
+      options: [
+        "It is target costing, as it sets the most each customer may cost",
+        "It is life-cycle costing applied to customers over the relationship",
+        "It cannot be life-cycle costing, which applies only to products",
+        "It is throughput accounting, as it measures the return per customer"
+      ],
+      answer: 1,
+      wrong: { 0: "Target costing starts from a market price to set a cost limit; Ines is gathering actual whole-life costs.", 2: "Life-cycle costing can be applied to services, projects and customers, not only to products.", 3: "Throughput accounting measures return per bottleneck hour, not whole-life customer cost." },
+      why: "Setting the costs of winning, serving and losing a customer against the revenue over the whole relationship is life-cycle costing applied to customers. It shows which customers are really profitable.",
+      rev: []
+    },
+    {
+      id: "b3c-15", o: "b3c", type: "match", marks: 2, diff: 1,
+      stem: "Ravelston Savings Co is applying life-cycle costing to its customers, so that it can see which kinds of account holder are profitable over the whole relationship. Its analyst, Callum, is sorting the bank's costs into the stages of a customer's life with the bank. For each cost, identify the stage of the customer's life cycle in which it arises.",
+      rows: [
+        "Advertising and an account-opening bonus",
+        "Monthly statements and helpline calls",
+        "Closing the account and transferring the balance",
+        "Credit and identity checks before the account opens"
+      ],
+      cols: ["Winning the customer", "Serving the customer", "Losing the customer"],
+      answer: [0, 1, 2, 0],
+      why: "Customers, like products, have a life cycle: costs to win them (marketing, checks, bonuses), costs to serve them while they stay, and costs when they leave. Costing all three shows each customer's lifetime profit.",
+      rev: []
     }
   ],
   mtq: [

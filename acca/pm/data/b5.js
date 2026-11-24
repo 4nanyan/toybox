@@ -887,6 +887,28 @@
       wrong: { 1: "Changing measures to flatter results prevents comparison and misleads.", 3: "Leaving out poor sites gives a selective picture.", 4: "Unstated assumptions cannot be checked." },
       why: "Consistent methods allow results to be compared over time, and controls over data collection make the figures accurate and checkable.",
       rev: ["solve", "fact"]
+    },
+    {
+      id: "b5a-14", o: "b5a", type: "mc", marks: 2, diff: 2,
+      stem: "Priya, management accountant at Grenmoor Chemicals Co, is listing the site's environmental costs for the board. An outside laboratory tests the site's emissions every month, and the discharge permit is renewed each year; both costs are charged to the site's general overheads, so no product manager sees them. She also notes the risk of a fine if a storage tank leaks, and the cost of the community events the company funds near the site. In the US EPA's categories, which kind of cost are the emissions testing and the permit?",
+      options: ["Conventional costs", "Potentially hidden costs", "Contingent costs", "Image and relationship costs"],
+      answer: 1,
+      wrong: { 0: "Conventional costs are the everyday materials, energy and capital costs of running the site.", 2: "Contingent costs may or may not arise in future, such as the fine if the tank leaks.", 3: "Image and relationship costs include the community events, spent to protect the company's standing." },
+      why: "Monitoring, testing and permits are regulatory costs that the EPA classes as potentially hidden: they are real and recurring but buried in general overheads, where nobody who causes them sees them.",
+      rev: []
+    },
+    {
+      id: "b5b-14", o: "b5b", type: "num", marks: 2, diff: 2,
+      stem: "Holmfirth Paper Co uses material flow cost accounting in its pulping department. In one month, 50,000 kg of pulp went into the process: 42,000 kg became good product and 8,000 kg was lost as waste. Pulp costs $1.20 a kg. The department's system costs (labour, energy and depreciation) of $90,000 are shared between good product and loss by mass. Delivery and disposal costs of $6,000 relate only to removing the waste. What is the total cost of the material loss for the month? Give your answer to the nearest $.",
+      answer: { value: 30000, dp: 0, unit: "$" },
+      steps: [
+        "Material cost of the loss = 8,000 × $1.20 = $9,600.",
+        "System costs of the loss = $90,000 × 8,000 ÷ 50,000 = $14,400.",
+        "Delivery and disposal = $6,000.",
+        "Total cost of material loss = $9,600 + $14,400 + $6,000 = $30,000."
+      ],
+      why: "Flow cost accounting values the loss with its share of all three cost groups: material, system, and delivery and disposal. The pulp thrown away is under a third of what the waste really costs.",
+      rev: []
     }
   ],
   mtq: [

@@ -1168,6 +1168,43 @@
       wrong: { 0: "Recording accuracy depends on the TPS, not the EIS.", 2: "An EIS depends on the TPS for its internal data.", 3: "More detail would overload a managing director; an EIS summarises." },
       why: "Strategic decisions need summarised internal and external information, easy to reach, with the option to look into detail: what an EIS provides.",
       rev: ["solve", "fact"]
+    },
+    {
+      id: "a1b-16", o: "a1b", type: "mr", marks: 2, diff: 2,
+      stem: "Garnet Freight Co is reviewing what its management information costs. At its depots, hand-held scanners read the bar code on every parcel, and drivers fill in a daily log sheet of hours worked and miles driven. At head office, clerks key the log sheets into the fleet system, and the payroll team processes the drivers' overtime claims each month. The finance director wants these costs sorted by type. Which TWO are direct data capture costs?",
+      options: [
+        "Scanners reading the bar code on each parcel",
+        "Drivers filling in their daily log sheets",
+        "Clerks keying the log sheets into the fleet system",
+        "The payroll team processing overtime claims"
+      ],
+      answer: [0, 1],
+      wrong: { 2: "Keying data into a system after it has been collected is a processing cost.", 3: "Working on data already collected, here payroll's handling of claims, is a processing cost." },
+      why: "Direct data capture collects data at source for a set purpose, with no separate entry step: scanning bar codes and filling in log sheets. Keying data in and processing it are processing costs.",
+      rev: []
+    },
+    {
+      id: "a1b-17", o: "a1b", type: "mc", marks: 2, diff: 2,
+      stem: "Halden Insurance Co's new reporting system sends each of its 40 managers a 90-page report every morning. The system itself was cheap to run, but managers say they spend an hour a day looking for the few figures that matter, several now ignore the report altogether, and two pricing decisions last quarter used out-of-date figures that were buried on page 70. Which type of cost of information do these problems represent?",
+      options: ["Direct data capture costs", "Processing costs", "Indirect costs", "Initial costs of the system"],
+      answer: 2,
+      wrong: { 0: "Capture costs arise in collecting data at source, such as scanning or timesheets.", 1: "Processing costs are those of keying in and working on the data, not of using too much of it.", 3: "Initial costs, such as hardware and training, arise before the system goes live." },
+      why: "Indirect costs of information include information overload: managers' wasted time, lower motivation to use reports and poorer decisions made because the right figures were missed.",
+      rev: []
+    },
+    {
+      id: "a1d-15", o: "a1d", type: "mc", marks: 2, diff: 2,
+      stem: "The board of Brenmoor Hotels Co is deciding whether to open hotels in two new cities over the next five years. It is reading forecasts of tourism growth, reports on rival chains' expansion plans and an economic outlook for each city, all summarised into a short paper. Meanwhile, regional managers review monthly occupancy against budget, and reception staff check tonight's bookings. Which describes the board's decision and the information it needs?",
+      options: [
+        "Operational control, using detailed, internal, real-time data",
+        "Management control, using internal budget and variance reports",
+        "Strategic planning, using detailed, internal, historical data",
+        "Strategic planning, using external, summarised, future data"
+      ],
+      answer: 3,
+      wrong: { 0: "Operational control is the reception staff's check of tonight's bookings.", 1: "Management control is the regional managers' monthly review against budget.", 2: "The level is right, but strategic information is mainly external, summarised and about the future." },
+      why: "A five-year decision on entering new markets is strategic planning (Anthony). It needs information that is largely external, summarised, forward-looking and uncertain.",
+      rev: []
     }
   ],
   mtq: [

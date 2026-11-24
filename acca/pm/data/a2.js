@@ -942,6 +942,49 @@
       wrong: { 1: "A pie shows one whole split into parts, not two dimensions.", 2: "One line can show one café over the day, not twelve clearly.", 3: "A scatter graph shows a relationship between two variables, not intensity across a grid." },
       why: "A heat map shows a value across two dimensions, here café and hour, with colour strength picking out the busy times.",
       rev: ["solve", "fact"]
+    },
+    {
+      id: "a2b-16", o: "a2b", type: "mr", marks: 2, diff: 2,
+      stem: "Pemsley Foods Co's weekly margin report is built in a spreadsheet that three analysts update. Last month a formula in the margin column was overwritten with a typed figure, and the wrong report went to the board and to all 25 store managers. Store managers can also see one another's staff costs, which the company treats as confidential. Ruth, the finance director, wants controls that deal directly with these two problems. Which TWO should she choose?",
+      options: [
+        "Locking formula cells and having a second analyst review the report before issue",
+        "A distribution list giving each store manager only their own store's figures",
+        "Check digits on the product codes entered at the tills",
+        "Regular off-site backups of the spreadsheet",
+        "A firewall between the head office network and the internet"
+      ],
+      answer: [0, 1],
+      wrong: { 2: "Check digits catch miskeyed codes at input; they would not stop a formula being overwritten.", 3: "Backups protect against loss of the file, not against wrong figures or wide circulation.", 4: "A firewall filters outside traffic; both problems arose inside the company." },
+      why: "Locked cells and independent review are spreadsheet processing and output controls that stop and catch the overwritten formula. A need-to-know distribution list keeps each store's staff costs confidential.",
+      rev: []
+    },
+    {
+      id: "a2b-17", o: "a2b", type: "match", marks: 2, diff: 3,
+      stem: "Oriel Water Co's management accountant, Tomasz, is reviewing the controls over the monthly cost report that goes to the operations board. He finds that the report's total is reconciled to the ledger each month, and that every input batch carries a control total. He wants to be sure what these controls can and cannot do. Are the following statements true or false?",
+      rows: [
+        "Data that passes every validation check must be correct.",
+        "A hash total is the total of the money amounts in a batch.",
+        "Sending the report to every manager in the company strengthens control.",
+        "Once the report reconciles to the ledger, no review for reasonableness is needed."
+      ],
+      cols: ["True", "False"],
+      answer: [1, 1, 1, 1],
+      why: "All four are false. Validation shows data is reasonable, not right; a hash total adds meaningless figures such as codes; wide circulation adds overload and confidentiality risk; a reconciled report can still carry wrong but balancing figures, so it is reviewed before issue.",
+      rev: []
+    },
+    {
+      id: "a2c-16", o: "a2c", type: "mc", marks: 2, diff: 2,
+      stem: "Larchwood Legal LLP keeps its clients' confidential files on its own servers. A junior employee recently opened an email that seemed to come from a client, typed her password into a fake login page, and the attacker then used it to read several files. The partners have since found that two staff who left last year could still log in remotely. Which pair of controls would most directly have prevented these two problems?",
+      options: [
+        "Multi-factor log-in and prompt removal of leavers' access",
+        "Off-site backups and a tested disaster recovery plan",
+        "A clean desk policy and shredding of confidential paper",
+        "Encrypted backups and prompt removal of leavers' access"
+      ],
+      answer: 0,
+      wrong: { 1: "Backups and recovery plans restore lost data; they do not stop someone reading it.", 2: "These protect paper records; both breaches were through system log-ins.", 3: "Removing leavers' access is right, but encrypting backups would not stop an attacker logging in with a stolen password." },
+      why: "Multi-factor authentication means a stolen password alone does not open the system, and removing leavers' access at once closes the second gap. Both are logical access controls.",
+      rev: []
     }
   ],
   mtq: [

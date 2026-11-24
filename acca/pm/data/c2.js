@@ -1417,6 +1417,52 @@
       wrong: { 1: "A supervisor is a fixed cost; contribution per unit is unchanged.", 2: "The C/S ratio is unaffected by fixed costs.", 3: "It can be calculated once the right level of fixed cost is used." },
       why: "Stepped fixed costs mean each step needs more contribution, so profit can fall back below zero after a step and break-even can occur more than once.",
       rev: ["solve", "fact"]
+    },
+    {
+      id: "c2b-16", o: "c2b", type: "num", marks: 2, diff: 2,
+      stem: "Ludlow Lamps Co sells a single desk lamp at $48. This year its variable cost is $30 a lamp and its fixed costs are $243,000. For next year it has signed a new contract with an automated warehouse: fixed costs will rise to $270,000, but variable cost will fall to $28 a lamp because handling is cheaper. The selling price will not change. What is Ludlow's break-even point for next year, in lamps?",
+      answer: { value: 13500, dp: 0, unit: "lamps" },
+      steps: [
+        "Contribution per lamp next year = $48 − $28 = $20.",
+        "Break-even = $270,000 ÷ $20 = 13,500 lamps."
+      ],
+      why: "Break-even units = fixed costs ÷ contribution per unit, using next year's figures for both. This year's break-even was $243,000 ÷ $18 = 13,500 too: the two changes offset each other.",
+      rev: []
+    },
+    {
+      id: "c2b-17", o: "c2b", type: "mc", marks: 2, diff: 2,
+      stem: "Selby Kayaks Co makes one sea kayak, sold through outdoor shops at $600. Variable costs are $360 a kayak and fixed costs are $960,000 a year. The budget for next year is to sell 5,000 kayaks. The bank, which is reviewing Selby's loan, has asked how far sales could fall short of budget before Selby made a loss. What is the margin of safety, as a percentage of budgeted sales?",
+      options: ["25%", "80%", "20%", "40%"],
+      answer: 2,
+      wrong: { 0: "This divides the margin of safety by break-even sales (1,000 ÷ 4,000) instead of budgeted sales.", 1: "This is break-even as a share of budget (4,000 ÷ 5,000), not the margin above it.", 3: "This is the C/S ratio ($240 ÷ $600), not the margin of safety." },
+      why: "Break-even = $960,000 ÷ $240 = 4,000 kayaks. Margin of safety = (5,000 − 4,000) ÷ 5,000 = 20%: sales can fall a fifth below budget before a loss.",
+      rev: []
+    },
+    {
+      id: "c2c-16", o: "c2c", type: "mc", marks: 2, diff: 3,
+      stem: "Ivel Tea Co sells two blends. Breakfast has a C/S ratio of 30% and Reserve a C/S ratio of 50%. Revenue is currently split 3:1 between Breakfast and Reserve. A new café chain customer wants mainly Reserve, and the sales director, Aled, expects the revenue split to become 1:1, with total revenue, prices, unit costs and fixed costs unchanged. What is the effect of the change in mix on the weighted C/S ratio and on break-even revenue?",
+      options: [
+        "The ratio stays at 40%, the average of the two, and break-even is unchanged",
+        "The ratio rises from 35% to 40% and break-even revenue falls",
+        "The ratio rises from 35% to 40% and break-even revenue rises",
+        "The ratio falls from 40% to 35% and break-even revenue rises"
+      ],
+      answer: 1,
+      wrong: { 0: "A simple average holds only when revenues are equal; at 3:1 the weighted ratio is 35%.", 2: "The ratio is right, but a higher ratio means fixed costs are covered on less revenue, so break-even falls.", 3: "This has the mix shift the wrong way: the move is towards the higher-ratio blend." },
+      why: "Weighted ratio now: 0.75 × 30% + 0.25 × 50% = 35%; after: 0.5 × 30% + 0.5 × 50% = 40%. Break-even revenue = fixed costs ÷ C/S ratio, so it falls.",
+      rev: []
+    },
+    {
+      id: "c2d-16", o: "c2d", type: "num", marks: 2, diff: 2,
+      stem: "Corran Footwear Co sells boots and shoes. Boots have a C/S ratio of 45% and shoes 30%, and the company expects revenue from boots and shoes in the ratio 2:3, as in past years. Fixed costs are $720,000 a year. The owners want a profit of $180,000 next year to fund a new shop. What total revenue must Corran earn to reach that profit, if the mix holds? Give your answer to the nearest $.",
+      answer: { value: 2500000, dp: 0, unit: "$" },
+      steps: [
+        "Weighted C/S ratio = 0.4 × 45% + 0.6 × 30% = 18% + 18% = 36%.",
+        "Contribution needed = $720,000 + $180,000 = $900,000.",
+        "Revenue = $900,000 ÷ 0.36 = $2,500,000."
+      ],
+      why: "Required revenue = (fixed costs + target profit) ÷ weighted C/S ratio, with the ratio weighted by the expected revenue mix, not a simple average (37.5%).",
+      rev: []
     }
   ],
   mtq: [
@@ -1549,6 +1595,71 @@
         }
       ],
       rev: ["solve", "fact"]
+    },
+    {
+      id: "mtq-c2-03", area: "c", o: ["c2b", "c2c", "c2d"],
+      scenario: "Harrow Garden Co sells three products to garden centres: patio heaters, fire pits and barbecues. Its budget for next year is in the table. Prices are agreed with the garden centres each spring and are not expected to change during the year, and variable costs per unit are fixed by supply contracts. Fixed costs, which cover Harrow's warehouse, its small design team and its sales staff, are budgeted at $506,000 for the year. Harrow's bank has asked for the break-even point and the margin of safety before it renews the company's overdraft. Harrow's finance manager, Dev, points out that the budget assumes the products sell in the proportions shown, as they have for the last three years. However, a large rival has just cut the price of its patio heaters, and several garden centres have said they may switch some heater orders to the rival while buying more of Harrow's fire pits. The directors also want to know what revenue Harrow would need in order to fund a new showroom from next year's profit.",
+      table: { caption: "Harrow Garden Co: budget for next year", head: ["Product", "Price ($)", "Variable cost ($)", "Budgeted units"], rows: [["Patio heater", "200", "120", "3,000"], ["Fire pit", "150", "105", "6,000"], ["Barbecue", "400", "220", "1,200"]] },
+      items: [
+        {
+          id: "mtq-c2-03-1", type: "num", marks: 2, diff: 1,
+          stem: "What is Harrow's weighted average C/S ratio for the budgeted mix? Give your answer as a percentage to two decimal places.",
+          answer: { value: 36.67, dp: 2, unit: "%" },
+          steps: [
+            "Revenue: heaters 3,000 × $200 = $600,000; fire pits 6,000 × $150 = $900,000; barbecues 1,200 × $400 = $480,000; total $1,980,000.",
+            "Contribution: heaters 3,000 × $80 = $240,000; fire pits 6,000 × $45 = $270,000; barbecues 1,200 × $180 = $216,000; total $726,000.",
+            "Weighted C/S ratio = $726,000 ÷ $1,980,000 = 36.666...% = 36.67%."
+          ],
+          why: "The weighted ratio is total contribution ÷ total revenue for the mix. A simple average of the three ratios (40%, 30%, 45%) gives 38.33%, wrong because revenues differ.",
+          rev: []
+        },
+        {
+          id: "mtq-c2-03-2", type: "num", marks: 2, diff: 2,
+          stem: "What is Harrow's break-even revenue for next year at the budgeted mix? Give your answer to the nearest $.",
+          answer: { value: 1380000, dp: 0, unit: "$" },
+          steps: [
+            "Weighted C/S ratio = $726,000 ÷ $1,980,000.",
+            "Break-even revenue = $506,000 ÷ ($726,000 ÷ $1,980,000) = $506,000 × 1,980,000 ÷ 726,000 = $1,380,000."
+          ],
+          why: "Break-even revenue for a mix = fixed costs ÷ weighted C/S ratio. Using the exact fraction avoids a rounding error from 36.67%.",
+          rev: []
+        },
+        {
+          id: "mtq-c2-03-3", type: "mc", marks: 2, diff: 2,
+          stem: "Break-even revenue at the budgeted mix is $1,380,000. What is Harrow's margin of safety as a percentage of budgeted revenue?",
+          options: ["30.3%", "43.5%", "69.7%", "36.7%"],
+          answer: 0,
+          wrong: { 1: "This divides the margin of $600,000 by break-even revenue instead of budgeted revenue.", 2: "This is break-even revenue as a share of budget, not the margin above it.", 3: "This is the weighted C/S ratio, not the margin of safety." },
+          why: "Margin of safety = ($1,980,000 − $1,380,000) ÷ $1,980,000 = $600,000 ÷ $1,980,000 = 30.3%.",
+          rev: []
+        },
+        {
+          id: "mtq-c2-03-4", type: "mc", marks: 2, diff: 3,
+          stem: "Dev models the rival's price cut. If Harrow sells 1,000 fewer patio heaters (2,000 in all) and 1,000 more fire pits (7,000 in all), with barbecues, prices, unit costs and fixed costs as budgeted, what happens to the weighted C/S ratio and to break-even revenue?",
+          options: [
+            "The ratio rises to 38.3% and break-even revenue falls",
+            "The ratio is unchanged, as prices are unchanged, so break-even is unchanged",
+            "The ratio falls to 35.8% and break-even revenue falls with revenue",
+            "The ratio falls to 35.8% and break-even revenue rises to about $1.41m"
+          ],
+          answer: 3,
+          wrong: { 0: "The shift is from heaters (40%) to fire pits (30%), towards the lower ratio, so the weighted ratio falls.", 1: "Each product's ratio is unchanged, but the mix moves, so the weighted ratio changes.", 2: "A lower ratio means more revenue is needed to cover the same fixed costs, so break-even rises." },
+          why: "New revenue $400,000 + $1,050,000 + $480,000 = $1,930,000; contribution $160,000 + $315,000 + $216,000 = $691,000; ratio 35.8%. Break-even = $506,000 ÷ 0.358 = about $1,413,000, higher than before.",
+          rev: []
+        },
+        {
+          id: "mtq-c2-03-5", type: "num", marks: 2, diff: 2,
+          stem: "The showroom would need a profit of $286,000 next year. What revenue must Harrow earn to make that profit, if the budgeted mix holds? Give your answer to the nearest $.",
+          answer: { value: 2160000, dp: 0, unit: "$" },
+          steps: [
+            "Contribution needed = $506,000 + $286,000 = $792,000.",
+            "Revenue = $792,000 ÷ ($726,000 ÷ $1,980,000) = $792,000 × 1,980,000 ÷ 726,000 = $2,160,000."
+          ],
+          why: "Target revenue = (fixed costs + target profit) ÷ weighted C/S ratio, the ratio taken from the mix that is expected to hold.",
+          rev: []
+        }
+      ],
+      rev: []
     }
   ],
   cr: [

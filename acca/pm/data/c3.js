@@ -1217,6 +1217,43 @@
       ],
       why: "First find the optimum by testing corners; then put it into the labour constraint. Labour does not bind, so it has slack and a nil shadow price.",
       rev: ["solve", "fact"]
+    },
+    {
+      id: "c3b-16", o: "c3b", type: "num", marks: 2, diff: 2,
+      stem: "Wenlock Furniture Co makes chairs, desks and shelf units. Its skilled joiners are in short supply: only 9,000 hours are available next quarter, and no more can be hired in time. All other resources are plentiful, and fixed costs will be the same whatever is made. The contribution, labour time and maximum demand for each product are in the table. What is the highest total contribution Wenlock can earn next quarter? Give your answer to the nearest $.",
+      table: { caption: "Wenlock Furniture Co: next quarter", head: ["Product", "Contribution per unit ($)", "Joiner hours per unit", "Maximum demand (units)"], rows: [["Chair", "40", "2", "1,500"], ["Desk", "90", "5", "800"], ["Shelf unit", "36", "1.5", "2,000"]] },
+      answer: { value: 186000, dp: 0, unit: "$" },
+      steps: [
+        "Contribution per joiner hour: chair $40 ÷ 2 = $20; desk $90 ÷ 5 = $18; shelf $36 ÷ 1.5 = $24. Rank: shelf, chair, desk.",
+        "Shelf units: 2,000 × 1.5 = 3,000 hours; chairs: 1,500 × 2 = 3,000 hours; 3,000 hours left.",
+        "Desks: 3,000 ÷ 5 = 600 units.",
+        "Contribution = 2,000 × $36 + 1,500 × $40 + 600 × $90 = $72,000 + $60,000 + $54,000 = $186,000."
+      ],
+      why: "With one scarce resource, rank products by contribution per unit of that resource and make them in that order up to demand. Ranking by contribution per unit (desks first) would give only $180,000.",
+      rev: []
+    },
+    {
+      id: "c3d-16", o: "c3d", type: "mc", marks: 2, diff: 3,
+      stem: "Oakhurst Bakery Co's flour supply is limited this month, and flour is its only scarce resource. It buys flour at $1.10 a kg. Having ranked its products, it finds that the last product in the plan, whose demand is not yet met, earns a contribution of $2.40 per kg of flour used, after charging the flour at $1.10. A second miller offers extra flour at a premium price. What is the most Oakhurst should pay per kg for extra flour?",
+      options: ["$2.40", "$1.10", "$1.30", "$3.50"],
+      answer: 3,
+      wrong: { 0: "$2.40 is the shadow price: the most it should pay above the normal price, not in total.", 1: "This is the normal price; paying a little more would still add contribution.", 2: "This deducts the normal price from the shadow price, but the contribution is already after charging flour." },
+      why: "An extra kg earns $2.40 of contribution after its normal $1.10 cost, so the shadow price is $2.40. Oakhurst can pay up to $1.10 + $2.40 = $3.50 a kg and be no worse off.",
+      rev: []
+    },
+    {
+      id: "c3e-16", o: "c3e", type: "match", marks: 2, diff: 3,
+      stem: "Tarrant Paints Co makes x tins of gloss and y tins of emulsion a week. Its constraints are mixing hours 2x + 3y ≤ 1,700, packing hours x + y ≤ 800, demand for gloss x ≤ 400 and demand for emulsion y ≤ 500. Solving the linear programme by the graph, its accountant, Ffion, finds that the optimal plan is 400 tins of gloss and 300 tins of emulsion a week. Are the following statements correct?",
+      rows: [
+        "Mixing hours have slack at the optimal plan.",
+        "Packing has 100 hours of slack.",
+        "Demand for emulsion has slack of 200 tins.",
+        "Packing hours have a positive shadow price."
+      ],
+      cols: ["Yes", "No"],
+      answer: [1, 0, 0, 1],
+      why: "Mixing: 800 + 900 = 1,700, binding, no slack. Packing: 700 of 800 hours, slack 100. Emulsion: 300 of 500, slack 200. A resource with slack has a shadow price of zero.",
+      rev: []
     }
   ],
   mtq: [

@@ -50,7 +50,8 @@
         { wrong: "Discount interest after tax to find market value.", right: "Investors receive gross interest, so use their pre-tax required return." },
         { wrong: "A convertible is always converted.", right: "Holders take the higher of the conversion value and the redemption value." },
         { wrong: "Use today's share price for the conversion value at the end.", right: "Grow the share price to the conversion date first." },
-        { wrong: "Bond values rise when interest rates rise.", right: "They fall: future fixed payments are discounted at a higher rate." }
+        { wrong: "Bond values rise when interest rates rise.", right: "They fall: future fixed payments are discounted at a higher rate." },
+        { wrong: "Discount the redemption at par when there is a premium.", right: "Investors receive the premium too: redeemable at a 5% premium means $105 per $100 nominal in the final year." }
       ],
       check: { q: "An irredeemable bond pays $5 a year per $100 nominal. Investors require 10%. What is it worth?", options: ["$50", "$100", "$105"], answer: 0, why: "P0 = interest ÷ kd = $5 ÷ 0.10 = $50 per $100 nominal." }
     }

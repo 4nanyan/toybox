@@ -154,7 +154,12 @@
         { wrong: "Leave tax out of the EPS comparison.", right: "EPS is after tax; tax at the same rate does not change which option wins, but it changes the figures." },
         { wrong: "Discount lease payments at the WACC.", right: "Leasing is a financing choice: discount at the after-tax cost of borrowing." },
         { wrong: "Higher EPS means higher shareholder wealth.", right: "Higher risk may lower the P/E ratio, so the share price need not rise." },
-        { wrong: "Interest cover uses profit after tax.", right: "It uses profit before interest and tax." }
+        { wrong: "Interest cover uses profit after tax.", right: "It uses profit before interest and tax." },
+        { wrong: "Count payables and the overdraft as debt.", right: "Gearing uses long-term debt only: no trade payables, accruals or overdraft unless the question says the overdraft is long-term finance." },
+        { wrong: "Market value of equity = shares x price + reserves.", right: "Shares x price only: the share price already values the reserves. Loan notes go in at their quoted price, which may be below par." },
+        { wrong: "Gearing is always debt ÷ equity.", right: "Read the measure asked for: debt ÷ equity and debt ÷ (debt + equity) give different figures." },
+        { wrong: "Take $5m of share capital as 5m shares.", right: "Shares = total nominal value ÷ nominal value per share; at $0.25 each, $5m is 20m shares." },
+        { wrong: "Contribution = revenue - cost of sales.", right: "Deduct all variable costs, including variable selling and distribution costs, and divide by the operating profit given." }
       ],
       check: {
         q: "PBIT is $4.5m and interest is $0.9m. What is interest cover?",

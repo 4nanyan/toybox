@@ -275,7 +275,9 @@
         { wrong: "Retained earnings are a free source of finance.", right: "Shareholders give up dividends, so they expect the cost of equity on what is retained." },
         { wrong: "A company can pay dividends up to its cash balance.", right: "The legal limit is accumulated realised profits less realised losses, and covenants may set a lower one." },
         { wrong: "Profit means cash for dividends.", right: "A profitable firm may lack cash; liquidity limits what it can pay." },
-        { wrong: "M&M say dividends never matter.", right: "Only in a perfect market; taxes, costs and signalling make policy matter in practice." }
+        { wrong: "M&M say dividends never matter.", right: "Only in a perfect market; taxes, costs and signalling make policy matter in practice." },
+        { wrong: "Retained earnings of $20m mean $20m to spend.", right: "Retained earnings are a reserve in equity, already invested in assets; only cash, or new finance, pays for a project." },
+        { wrong: "A 'discuss' answer names the theories.", right: "Each point earns marks when it is explained and applied to the company's figures and shareholders; restating a calculation or a point that does not fit the company scores nothing." }
       ],
       check: {
         q: "Under a residual dividend policy, what is paid as a dividend?",

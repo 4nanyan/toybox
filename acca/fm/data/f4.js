@@ -117,8 +117,8 @@
       tldr: "Speculation and investors' biases, such as overconfidence, herding and anchoring, can push share prices away from their fundamental value.",
       icon: "people",
       points: [
-        { h: "Speculation", t: "**Speculators** buy and sell to profit from short-term price changes, not for income. They add **liquidity**, but speculation can push prices away from fundamental value." },
-        { h: "Bubbles and crashes", t: "In a **bubble**, prices rise above fundamental value because buyers expect to sell on at a higher price. When confidence breaks, prices **crash**, often far and fast." },
+        { h: "Speculation and bubbles", t: "**Speculators** trade for short-term price gains, adding **liquidity**. In a **bubble**, prices rise above fundamental value because buyers expect to sell on higher; when confidence breaks, prices **crash**, often far and fast." },
+        { h: "Noise traders", t: "**Noise traders** trade without fundamental data: they follow trends and rumour, **overreact** to good and bad news and time trades badly. That they can move prices away from value implies markets are **not fully efficient**." },
         { h: "Behavioural finance", t: "**Behavioural finance** studies how psychology affects investors' decisions. It drops the assumption that investors are always rational and explains some anomalies and bubbles." },
         { h: "Overconfidence", t: "Investors **overrate** their own skill and information, so they trade too often and hold too little diversification." },
         { h: "Herding", t: "Investors **copy the crowd** instead of acting on their own analysis, which feeds bubbles on the way up and panics on the way down." },
@@ -158,6 +158,7 @@
       },
       traps: [
         { wrong: "Speculation is always harmful.", right: "It adds liquidity; the harm comes when it drives prices far from value." },
+        { wrong: "Noise traders are insiders or arbitrageurs.", right: "They act on no real information about value; insiders trade on private information, arbitrageurs on mispricing." },
         { wrong: "Behavioural finance assumes investors are rational.", right: "It studies how biases make them depart from rational choices." },
         { wrong: "Anchoring means following the crowd.", right: "Following the crowd is herding; anchoring is fixing on a reference figure." },
         { wrong: "Loss aversion makes investors sell losers quickly.", right: "It makes them hold losers too long, hoping to avoid realising the loss." }

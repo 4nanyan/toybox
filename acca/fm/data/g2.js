@@ -63,6 +63,7 @@
         { h: "PPP forecast", t: "**S1 = S0 x (1 + hc) ÷ (1 + hb)**, where h is each currency's inflation. With the counter currency's inflation higher, S1 rises: more of it is needed per $1, so it has weakened." },
         { h: "Several years", t: "For year n, apply the ratio **n times**: Sn = S0 x [(1 + hc) ÷ (1 + hb)]^n, or roll forward year by year from the last forecast. Never multiply the difference by n." },
         { h: "IRP forward rate", t: "**F0 = S0 x (1 + ic) ÷ (1 + ib)**, where i is each currency's interest rate **for the period**. For three months, divide annual rates by 4; for six months, by 2." },
+        { h: "Part of a year", t: "For a PPP forecast over **less than a year**, pro-rate each annual inflation rate by **months ÷ 12**, as with IRP: three months at 12% a year is 3%. Keep the counter currency's rate on top." },
         { h: "Working backwards", t: "Rearrange to find an implied rate: (1 + ic) = F0 ÷ S0 x (1 + ib), and the same for inflation with PPP. Check the answer by putting it back in." },
         { h: "Using forecasts", t: "In foreign investment appraisal, forecast each year's spot rate with PPP, then **divide** foreign currency cash flows by the rate (foreign per $1) to get dollars." },
         { h: "Sense check", t: "The currency with the **higher** inflation or interest rate must end with **more units per $1** (weaker). If your answer moves the other way, the c and b rates are swapped." }
@@ -95,6 +96,8 @@
       },
       traps: [
         { wrong: "Use annual interest rates for a three-month forward.", right: "Use the rate for the period: annual rate ÷ 4." },
+        { wrong: "Use annual inflation rates for a six-month PPP forecast.", right: "Halve each rate first, as for IRP: (1 + hc ÷ 2) ÷ (1 + hb ÷ 2)." },
+        { wrong: "Invert the ratio when the home currency is the counter currency.", right: "The ratio always follows the quote: counter currency's rate on top, base currency's below." },
         { wrong: "Put the base currency's rate on top.", right: "The counter currency (the one quoted per $1) goes on top." },
         { wrong: "For two years, add twice the difference in rates.", right: "Apply the ratio twice: compound, not add." },
         { wrong: "Multiply foreign cash flows by a foreign-per-$ rate.", right: "Divide by it to get dollars." }

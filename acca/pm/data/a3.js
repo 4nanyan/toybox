@@ -1072,6 +1072,34 @@
       wrong: { 0: "Statement 1 is wrong: big data costs are high and uncertain.", 1: "Statement 2 is wrong: more data is a larger target.", 2: "Both statements are wrong." },
       why: "Storage, software and skills make big data costly, and its benefits uncertain. The more valuable data a firm holds, the more it attracts attack.",
       rev: ["solve", "fact"]
+    },
+    {
+      id: "a3b-15", o: "a3b", type: "match", marks: 2, diff: 2,
+      stem: "Calloway Outdoor Co has worked through the big data pyramid with the sales records of its 40 shops and its website. First, analysis of the raw records found that buyers of lightweight tents also tend to buy water filters. A follow-up study then established exactly which customer groups buy the pair, in which months and through which channel, and how this could be used. Finally the board decided to sell the two as a bundle aimed at those groups. Are the following statements true or false?",
+      rows: [
+        "Finding the link between tents and water filters is the information stage.",
+        "Establishing which groups buy the pair and how the link could be used is the knowledge stage.",
+        "The board's decision to launch a bundle is the wisdom stage, where value is added.",
+        "The sales records before any analysis are the data stage."
+      ],
+      cols: ["True", "False"],
+      answer: [0, 0, 0, 0],
+      why: "All four are true. Raw records are data; analysis that reveals a relationship gives information; working out how to apply it is knowledge; using that insight to decide is wisdom, which adds value.",
+      rev: []
+    },
+    {
+      id: "a3e-16", o: "a3e", type: "mr", marks: 2, diff: 2,
+      stem: "Fennick Insurance Co's analytics team has searched ten years of claims data and found that customers whose surnames begin with a letter from N to Z make fewer claims. The pricing manager wants to cut their premiums at once. The same data holds thousands of duplicated policies left over from merging two old systems, which nobody has yet removed. Which TWO risks of big data does this case show most directly?",
+      options: [
+        "Acting on a chance correlation as if it were a cause",
+        "Poor veracity of data joined from old systems",
+        "Data arriving too fast for the systems to store",
+        "Too little data for any pattern to be found"
+      ],
+      answer: [0, 1],
+      wrong: { 2: "Velocity is not the issue: the data is ten years of stored claims.", 3: "Ten years of claims is plenty of data; the problem is what is read into it." },
+      why: "A link between surnames and claims is almost certainly chance: correlation is not causation. Duplicates from merged systems are a veracity problem that can distort any finding.",
+      rev: []
     }
   ],
   mtq: [
