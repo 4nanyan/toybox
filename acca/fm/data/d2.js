@@ -726,7 +726,7 @@
         "$400,000 in year 2"
       ],
       answer: 1,
-      wrong: { 0: "Tax is paid one year in arrears, so the saving from the year 1 allowance arises in year 2.", 2: "This applies the usual 25% allowance ($100,000) before the tax rate; the 100% allowance gives the whole cost.", 3: "The allowance is $400,000, but the cash saved is the allowance x 25%." },
+      wrong: { 0: "Tax is paid one year in arrears, so the saving from the year 1 allowance arises in year 2.", 2: "This is the saving from the usual 25% allowance ($400,000 x 25% = $100,000, x 25% tax); the 100% allowance gives the whole cost.", 3: "The allowance is $400,000, but the cash saved is the allowance x 25%." },
       why: "A 100% first-year allowance gives the whole cost as an allowance in the first year: $400,000 x 25% = $100,000 of tax saved, received one year later, in year 2. No further allowances arise in later years.",
       rev: []
     },

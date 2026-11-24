@@ -1460,7 +1460,7 @@
     },
     {
       id: "c2d-17", o: "c2d", type: "mc", marks: 2, diff: 3,
-      stem: "Osmar Co's credit sales are $18,250,000 a year. A factor offers to manage its receivables, which it says will cause the collection period to fall to 40 days. The factor would advance 80% of receivables at 7% a year and charge a fee of 1% of credit sales. The remaining receivables would be financed by Osmar's overdraft at 5% a year. A year has 365 days. What would be the total annual cost of financing receivables plus the factor's fee?",
+      stem: "Osmar Co's credit sales are $18,250,000 a year, and customers now take 60 days to pay. A factor offers to manage its receivables, which it says will cause the collection period to fall to 40 days. The factor would advance 80% of receivables at 7% a year and charge a fee of 1% of credit sales. The remaining receivables would be financed by Osmar's overdraft at 5% a year. A year has 365 days. What would be the total annual cost of financing receivables plus the factor's fee?",
       options: [
         "$152,000",
         "$314,500",
@@ -1468,7 +1468,7 @@
         "$248,500"
       ],
       answer: 1,
-      wrong: { 0: "This charges the 1% fee on receivables ($2,000,000) instead of on credit sales.", 2: "This finances all receivables at the factor's 7%; only the 80% advance costs 7%, the rest is on the 5% overdraft.", 3: "This reads 'fall to 40 days' as 'fall by 40 days', giving receivables of $1,000,000 instead of $2,000,000." },
+      wrong: { 0: "This charges the 1% fee on receivables ($2,000,000) instead of on credit sales.", 2: "This finances all receivables at the factor's 7%; only the 80% advance costs 7%, the rest is on the 5% overdraft.", 3: "This reads 'fall to 40 days' as 'fall by 40 days' (to 20 days), giving receivables of $1,000,000 instead of $2,000,000." },
       why: "Receivables = $18,250,000 x 40 ÷ 365 = $2,000,000. Advance $1,600,000 x 7% = $112,000; rest $400,000 x 5% = $20,000. Fee = 1% x $18,250,000 = $182,500. Total = $314,500.",
       rev: []
     },
@@ -1476,7 +1476,7 @@
       id: "c2d-18", o: "c2d", type: "match", marks: 2, diff: 2,
       stem: "Bryn, the credit controller of Lomax Co, is preparing a paper on factoring and early settlement discounts for the board. A colleague has drafted the statements below. Is each statement true or false?",
       rows: [
-        "With recourse factoring passes the risk of bad debts to the factor",
+        "Factoring with recourse passes the risk of bad debts to the factor",
         "The cost of a discount is charged on the receivables balance",
         "Invoice discounting means the lender collects the debts from customers",
         "A 2% discount for paying 30 days early costs about 2% a year"
@@ -1527,14 +1527,14 @@
       id: "c2f-19", o: "c2f", type: "match", marks: 2, diff: 2,
       stem: "Arlo is training a junior treasury analyst at Peverell Co, which uses the Miller-Orr model to manage its bank balance. The analyst has written the notes below. Is each note true or false?",
       rows: [
-        "The spread is calculated from the standard deviation of daily cash flows",
+        "The spread is wider when each sale or purchase of securities costs more",
         "The return point is halfway between the lower and upper limits",
         "When cash reaches the lower limit, the company buys securities",
         "More volatile cash flows give a narrower spread"
       ],
       cols: ["True", "False"],
-      answer: [1, 1, 1, 1],
-      why: "Every note is false. The spread uses the variance; the return point is the lower limit plus one third of the spread; at the lower limit securities are sold to restore cash; and more volatile flows widen the spread.",
+      answer: [0, 1, 1, 1],
+      why: "Only the first is true: transaction cost is in the numerator of the spread formula, so a higher cost widens it. The return point is the lower limit plus one third of the spread; at the lower limit securities are sold to restore cash; and more volatile flows widen the spread.",
       rev: []
     }
   ],
