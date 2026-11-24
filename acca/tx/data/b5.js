@@ -47,7 +47,8 @@
         { wrong: "Exempt income goes into total income.", right: "ISA income, premium bond prizes and other exempt income are left out entirely." },
         { wrong: "The personal allowance comes off dividends first.", right: "It is set against non-savings income first, then savings, then dividends." },
         { wrong: "Liability and payable are the same thing.", right: "Payable is the liability less tax already deducted, such as PAYE." },
-        { wrong: "A tax reducer can give a repayment.", right: "It can only reduce the liability to nil." }
+        { wrong: "A tax reducer can give a repayment.", right: "It can only reduce the liability to nil." },
+        { wrong: "Always work the computation through to tax payable.", right: "Stop where the requirement stops: 'calculate taxable income' earns nothing for the tax; and for one extra item, work at the margin (e.g. extra dividends x 39.35%)." }
       ],
       check: {
         q: "What is deducted from net income to give taxable income?",
@@ -1275,6 +1276,35 @@
       wrong: { 1: "Statement 2 is wrong: unmarried couples are taxed on actual shares; statement 1 is right.", 2: "Statement 2 is wrong.", 3: "Statement 1 is correct." },
       why: "The rule covers married couples and civil partners living together only.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "b5a-16", o: "b5a", type: "num", marks: 2, diff: 2,
+      stem: "Kester Vale is employed by Alderwick plc on a salary of £210,000 for 2025/26 and already receives dividends of £3,000 a year. He is considering whether to have Alderwick plc pay him a bonus or to take extra dividends from his own company, Vale Holdings Ltd. If he receives additional dividends of £16,000 in 2025/26, by how much will his income tax liability increase? Work at the margin and give your answer to the nearest £.",
+      answer: { value: 6296, dp: 0, unit: "£" },
+      steps: ["With a salary of £210,000 he is an additional rate taxpayer with no personal allowance.", "His existing £3,000 of dividends already uses the £500 dividend nil rate band.", "Extra tax = £16,000 x 39.35% = £6,296."],
+      why: "Working at the margin: the extra dividends are the top slice, all taxed at the additional dividend rate, so no full computation is needed.",
+      rev: []
+    },
+    {
+      id: "b5a-17", o: "b5a", type: "mc", marks: 2, diff: 3,
+      stem: "Oriana Delgado is employed on a salary of £140,000 for 2025/26. She also received bank interest of £4,000, interest of £900 on a cash ISA and dividends of £6,500. She makes no pension contributions or gift aid donations. What is the income tax on her savings and dividend income for 2025/26?",
+      options: ["£4,161", "£3,936", "£3,625", "£4,566"],
+      answer: 0,
+      wrong: {
+        "1": "This gives her a £500 savings nil rate band; an additional rate taxpayer has none.",
+        "2": "This uses the higher rates (40% and 33.75%), but her salary alone is above £125,140.",
+        "3": "This taxes the ISA interest too (£900 x 45% = £405), which is exempt."
+      },
+      why: "Her salary takes her above £125,140: interest £4,000 x 45% = £1,800; dividends £500 at 0% and £6,000 x 39.35% = £2,361. Total £4,161; ISA interest is exempt.",
+      rev: []
+    },
+    {
+      id: "b5a-18", o: "b5a", type: "num", marks: 2, diff: 3,
+      stem: "Thaddeus Okonjo is employed by Grenmore plc on a salary of £130,000 for 2025/26 and also received building society interest of £2,000. He has no other income and makes no pension contributions or gift aid donations. What is his income tax liability for 2025/26? Give your answer to the nearest £.",
+      answer: { value: 45603, dp: 0, unit: "£" },
+      steps: ["Net income £132,000 is above £125,140, so the personal allowance is nil; taxable income £132,000.", "Non-savings: £37,700 x 20% = £7,540; £87,440 x 40% = £34,976; £4,860 x 45% = £2,187.", "Savings: no nil rate band for an additional rate taxpayer; £2,000 x 45% = £900.", "Liability = £7,540 + £34,976 + £2,187 + £900 = £45,603."],
+      why: "Above £125,140 the personal allowance is lost, income is taxed at 45% and there is no savings nil rate band.",
+      rev: []
     }
   ],
   mtq: [
@@ -1498,6 +1528,127 @@
         }
       ],
       rev: ['solve', 'fact']
+    },
+    {
+      id: "cr-b5-02", area: "b", o: ["b2c", "b3a", "b4a", "b4d", "b4e", "b5a", "b5b", "b5d", "b7a"],
+      scenario: "Ottoline Varga, who is married and has always lived in the UK, has run an architecture practice as a sole trader for many years, making up accounts to 30 September. Her tax-adjusted trading profits are £96,000 for the year ended 30 September 2025 and £108,000 for the year ended 30 September 2026 (final figures). When the basis of assessment changed, her transition profits were £45,000 in total, and she has made no election about them. Ottoline also teaches part time at Ferncliffe University on a salary of £24,000 for 2025/26, from which PAYE of £4,560 was deducted. She pays 5% of her salary into the university's occupational pension scheme under net pay arrangements, and the university contributes a further 7%. She has no taxable benefits. Throughout 2025/26 Ottoline let a residential flat at £1,200 a month. Her allowable letting expenses were £2,100 and she paid mortgage interest of £4,000 on the flat; she has made no election about the basis of her property business. She also received bank interest of £3,800, interest of £600 on a cash ISA and dividends of £12,500 from quoted shares. During 2025/26 she paid £2,000 (the amount paid) to charities under gift aid. Her husband, Lazlo, is a higher rate taxpayer. Ottoline is wondering whether to pay £6,400 into a personal pension scheme before the end of the tax year.",
+      items: [
+        {
+          id: "cr-b5-02-1", type: "fill", marks: 12, diff: 3,
+          unit: "£",
+          stem: "Calculate Ottoline's income tax payable for 2025/26. Enter 0 for any figure that is nil.",
+          lines: [
+            {
+              t: "Employment income",
+              gap: { value: 22800, dp: 0 }
+            },
+            {
+              t: "Trading profit",
+              gap: { value: 102000, dp: 0 }
+            },
+            {
+              t: "Transition profit",
+              gap: { value: 9000, dp: 0 }
+            },
+            {
+              t: "Property income",
+              gap: { value: 12300, dp: 0 }
+            },
+            {
+              t: "Savings income",
+              gap: { value: 3800, dp: 0 }
+            },
+            { t: "Dividend income", v: 12500 },
+            {
+              t: "Net income",
+              gap: { value: 162400, dp: 0 },
+              total: true
+            },
+            {
+              t: "Personal allowance",
+              gap: { value: 0, dp: 0 }
+            },
+            {
+              t: "Taxable income",
+              gap: { value: 162400, dp: 0 },
+              total: true
+            },
+            { t: "Income tax", head: true },
+            {
+              t: "Non-savings income at 20%",
+              gap: { value: 8040, dp: 0 }
+            },
+            {
+              t: "Non-savings income at 40%",
+              gap: { value: 34976, dp: 0 }
+            },
+            {
+              t: "Non-savings income at 45%",
+              gap: { value: 8307, dp: 0 }
+            },
+            {
+              t: "Savings income at 45%",
+              gap: { value: 1710, dp: 0 }
+            },
+            {
+              t: "Dividend income at 39.35%",
+              gap: { value: 4722, dp: 0 }
+            },
+            {
+              t: "Income tax",
+              gap: { value: 57755, dp: 0 },
+              total: true
+            },
+            {
+              t: "Tax reducer for finance costs",
+              gap: { value: 800, dp: 0 }
+            },
+            {
+              t: "Income tax liability",
+              gap: { value: 56955, dp: 0 },
+              total: true
+            },
+            { t: "PAYE", v: 4560 },
+            {
+              t: "Income tax payable",
+              gap: { value: 52395, dp: 0 },
+              total: true
+            }
+          ],
+          steps: ["Employment income = £24,000 - her own 5% contribution £1,200 = £22,800; the university's 7% is an exempt benefit and is not deducted.", "Trading profit 2025/26 = 6/12 x £96,000 + 6/12 x £108,000 = £48,000 + £54,000 = £102,000; transition profit £45,000 / 5 = £9,000.", "Property income = 12 x £1,200 - £2,100 = £12,300; the mortgage interest is not deducted. Savings: bank interest £3,800; ISA interest exempt.", "Net income = £22,800 + £102,000 + £9,000 + £12,300 + £3,800 + £12,500 = £162,400.", "Adjusted net income = £162,400 - gross gift aid £2,500 = £159,900, over £125,140: no personal allowance. Taxable income £162,400, non-savings £146,100.", "Bands extended by £2,500: basic £40,200 x 20% = £8,040; to £127,640: £87,440 x 40% = £34,976; £18,460 x 45% = £8,307.", "Savings: additional rate taxpayer, no nil rate band: £3,800 x 45% = £1,710. Dividends: £500 at 0%; £12,000 x 39.35% = £4,722.", "Income tax £57,755 less 20% x £4,000 = £800 gives £56,955; less PAYE £4,560 = £52,395."],
+          why: "Each source comes in at its taxable figure (employee's own pension contribution only, one fifth of the transition profit, rent less allowable costs); gift aid extends both bands; above £125,140 the allowance and savings nil rate band are lost and dividends are taxed at 39.35%.",
+          rev: []
+        },
+        {
+          id: "cr-b5-02-2", type: "write", marks: 3, diff: 3,
+          stem: "Without preparing a revised computation, explain how much income tax relief Ottoline would obtain if she paid £6,400 into a personal pension scheme in 2025/26, and how.",
+          guide: [
+            {
+              p: "£6,400 is paid net of basic rate tax: a gross contribution of £8,000, the scheme reclaiming £1,600 from HMRC.",
+              m: 1
+            },
+            {
+              p: "Her basic rate band and higher rate limit are both extended by £8,000 (to £48,200 and £135,640).",
+              m: 1
+            },
+            {
+              p: "Her non-savings income (£146,100) is above the new limit, so £8,000 moves from 40% to 20% (£1,600) and £8,000 from 45% to 40% (£400).",
+              m: 1
+            },
+            {
+              p: "Adjusted net income would still be £151,900, above £125,140, so no personal allowance is restored.",
+              m: 1
+            },
+            {
+              p: "Total relief £3,600 (£1,600 + £1,600 + £400), that is 45% of the gross contribution; the contribution is within her relevant earnings and her £60,000 annual allowance.",
+              m: 1
+            }
+          ],
+          model: "Ottoline would pay the £6,400 net of basic rate tax, so the gross contribution is £8,000 and the pension scheme reclaims £1,600 from HMRC: that is basic rate relief at source. Further relief comes through her computation, because her basic rate band and her higher rate limit are both extended by the gross contribution, to £48,200 and £135,640. Her non-savings income of £146,100 is above both, so £8,000 of income moves from the higher rate to the basic rate, saving £1,600, and another £8,000 moves from the additional rate to the higher rate, saving £400. Her adjusted net income would fall to £151,900, still above £125,140, so none of her personal allowance comes back. In total she would get relief of £3,600, which is 45% of the gross contribution, her marginal rate. The contribution is well within her relevant earnings and her annual allowance of £60,000, even with the contributions to the university scheme.",
+          rev: []
+        }
+      ],
+      rev: []
     }
   ]
 };

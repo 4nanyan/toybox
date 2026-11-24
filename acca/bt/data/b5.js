@@ -490,6 +490,20 @@
       wrong: { 0: "Responsibility extends through the supply chain, not only to direct suppliers.", 1: "Denial without checking is dishonest and risks far worse damage if the report is true.", 2: "Paying to suppress a story is unethical and leaves the children at risk." },
       why: "Responsibilities to suppliers include checking that they and their subcontractors treat workers fairly, with no child labour. Wexley should investigate, require the practice to stop and audit the chain.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "b5c-19", o: "b5c", type: "mr", marks: 2, diff: 1,
+      stem: "Which TWO of the following are ways an organisation meets its social responsibility to its employees?",
+      options: [
+        "Paying suppliers within the agreed terms",
+        "Cutting the emissions from its factories",
+        "Providing safer working conditions than the law requires",
+        "Offering training that develops staff skills"
+      ],
+      answer: [2, 3],
+      wrong: { 0: "Paying on time is a responsibility to suppliers, a connected stakeholder, not to employees.", 1: "Cutting emissions is a responsibility to the community and the environment, external stakeholders." },
+      why: "Social responsibility to employees, internal stakeholders, includes going beyond legal minimums on health and safety and investing in their skills and development.",
+      rev: []
     }
   ],
   mtq: [

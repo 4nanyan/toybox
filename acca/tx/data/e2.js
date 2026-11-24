@@ -104,7 +104,9 @@
         { wrong: "Second-hand plant gets full expensing.", right: "Only new and unused plant qualifies; second-hand plant needs the AIA or WDAs." },
         { wrong: "Restrict allowances for a director's private use.", right: "Companies never restrict for private use; the director is taxed on a benefit." },
         { wrong: "Proceeds of a fully expensed asset come off the main pool.", right: "They are a balancing charge in the period of disposal." },
-        { wrong: "The 50% FYA balance gets a WDA at once.", right: "The balance joins the special rate pool after the WDA, so its 6% starts next period." }
+        { wrong: "The 50% FYA balance gets a WDA at once.", right: "The balance joins the special rate pool after the WDA, so its 6% starts next period." },
+        { wrong: "Cut full expensing and the 50% FYA in a short period.", right: "Only the AIA limit and WDAs are cut for a short period; first-year allowances are given in full." },
+        { wrong: "Plant charged in repairs stays a repair.", right: "New partitions or equipment inside an expense line are capital: add them back and claim capital allowances on them." }
       ],
       check: {
         q: "A company buys a new, unused machine for £50,000. Which allowance gives it the most relief now?",

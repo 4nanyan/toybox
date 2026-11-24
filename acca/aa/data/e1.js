@@ -501,6 +501,34 @@
       answer: [0, 1, 0, 1],
       why: "February minutes and inquiries about a claim look at what has happened since the year end. The bank confirmation tests the balance at the year end itself, and recalculating depreciation tests the year's charge, so neither covers later events.",
       rev: ['solve', 'fact']
+    },
+    // added 2026-11-24: a claim settled after the year end
+    {
+      id: "e1a-16", o: "e1a", type: "mc", marks: 2, diff: 2,
+      stem: "Wendle Co's year ends on 30 April 20X6. A customer sued Wendle in February 20X6; at the year end the directors disclosed a contingent liability and recognised no provision. In June 20X6, before the auditor's report is signed, a court orders Wendle to pay the customer $260,000. Materiality is $200,000. What should the auditor require?",
+      options: ["A provision of $260,000 at 30 April 20X6", "Disclosure only, as the claim was contingent at the year end", "Disclosure only, as the ruling came after the year end", "No change, as the claim has already been disclosed"],
+      answer: 0,
+      wrong: { 1: "The ruling shows the obligation existed at the year end, so it is no longer only contingent.", 2: "An event after the year end is adjusting if it gives evidence of conditions at the year end, as here.", 3: "Disclosure is not enough: an unrecognised obligation of $260,000 exceeds materiality." },
+      why: "The court ruling confirms a present obligation at the year end (IAS 10 adjusting event), so IAS 37 requires a provision. The amount not yet recognised, $260,000, is above materiality.",
+      rev: []
+    },
+    {
+      id: "e1a-17", o: "e1a", type: "mc", marks: 2, diff: 3,
+      stem: "Aylwin Co provided $150,000 at its 31 December year end for a claim by a customer. In February the claim was settled for $190,000. Materiality is $60,000. Which statement is correct?",
+      options: ["It is non-adjusting, as the settlement came after the year end", "It is adjusting and material, as $190,000 exceeds materiality", "It is non-adjusting, but must be disclosed as $190,000 is material", "It is adjusting, but the $40,000 not yet provided is below materiality"],
+      answer: 3,
+      wrong: { 0: "The settlement gives evidence of an obligation that existed at the year end, so it adjusts.", 1: "Materiality is judged on the misstatement, the $40,000 not yet recognised, not the whole settlement.", 2: "It is adjusting, and disclosure of the whole amount is not the test." },
+      why: "Settlement confirms the year-end obligation, an adjusting event. The provision is already $150,000, so the misstatement is $40,000, below materiality: it is recorded as a misstatement and the client asked to correct it.",
+      rev: []
+    },
+    {
+      id: "e1b-16", o: "e1b", type: "mr", marks: 2, diff: 2,
+      stem: "A legal claim against Burwick Co, provided for at the year end, was settled out of court after the year end. Which TWO procedures should the auditor perform on the settlement?",
+      options: ["Inspect the signed settlement agreement for the amount, the date and what it covers", "Agree the payment to the cash book and bank statement after the year end", "Agree the year-end provision to the prior year's audit file", "Review the aged receivables listing for the claimant's balance", "Ask the claimant to confirm Burwick's year-end payables balance"],
+      answer: [0, 1],
+      wrong: { 2: "Last year's file does not give evidence of the amount owed at this year end.", 3: "The claimant is owed money by Burwick, so the receivables listing is not relevant.", 4: "A payables confirmation does not show the amount of the settlement." },
+      why: "The settlement agreement is the best evidence of the amount and date, and the payment confirms it was paid; the provision is then compared with the settlement to find any misstatement.",
+      rev: []
     }
   ],
   mtq: [
@@ -576,6 +604,127 @@
         }
       ],
       rev: ['solve', 'fact']
+    },
+    {
+      id: "mtq-e1-02", area: "e", o: ["e1a", "e1b", "e2f", "e5a"],
+      scenario: "You are the audit senior on Harwood Mills Co, a maker of paper products, for the year ended 31 March 20X7. The auditor's report is due to be signed on 30 June 20X7. Draft profit before tax is $3.6m and materiality is $180,000. During the final audit you have found:\n(1) In January 20X7 a former distributor sued Harwood for breach of contract, claiming $500,000. At 31 March the directors judged that Harwood would probably lose and provided $200,000, their best estimate. On 2 June the claim was settled for $430,000, which Harwood paid on 16 June.\n(2) Harwood's bank loan of $8m is due for renewal in October 20X7. The bank says it will decide after it has seen the audited statements, and the directors' forecast shows Harwood cannot repay without a renewal. The directors have drafted a note describing the loan, the talks with the bank and the material uncertainty this creates.\n(3) On 10 May a fire destroyed one of Harwood's warehouses and inventory costing $250,000. The loss is fully insured and trading continues.\n(4) The auditor's report will be addressed to Harwood's shareholders and dated the day it is signed.",
+      items: [
+        {
+          id: "mtq-e1-02-1", type: "mc", marks: 2, diff: 2,
+          stem: "How should the settlement of the claim in fact (1) be treated in the financial statements for the year ended 31 March 20X7?",
+          options: ["Disclose it as a non-adjusting event, as it came after the year end", "Keep the $200,000, as it was the best estimate at the year end", "Remove the provision and disclose the payment made in June", "Increase the provision to $430,000, as it is an adjusting event"],
+          answer: 3,
+          wrong: { 0: "The settlement gives evidence of an obligation that existed at the year end, so it adjusts.", 1: "Information after the year end about a year-end condition updates the estimate.", 2: "The obligation existed at the year end, so a liability is needed, not only disclosure." },
+          why: "IAS 10: the settlement of a court case after the year end confirms a present obligation at the year end, so it is adjusting, and the IAS 37 provision is updated to the settlement amount.",
+          rev: []
+        },
+        {
+          id: "mtq-e1-02-2", type: "num", marks: 2, diff: 2,
+          stem: "If the provision is not increased, calculate the misstatement as a percentage of draft profit before tax. Give your answer to one decimal place.",
+          answer: { value: 6.4, dp: 1, unit: "%" },
+          steps: [
+            "Misstatement = 430,000 − 200,000 = $230,000 (the amount not yet recognised).",
+            "230,000 ÷ 3,600,000 x 100 = 6.39%, which is 6.4% to one decimal place."
+          ],
+          why: "Materiality is judged on the amount not yet recognised, not on the whole settlement. At 6.4% of profit before tax, and above $180,000, it is material.",
+          rev: []
+        },
+        {
+          id: "mtq-e1-02-3", type: "mc", marks: 2, diff: 3,
+          stem: "Consider these statements about fact (2).\n1. If the note is adequate, the opinion is unmodified and a Material Uncertainty Related to Going Concern section is included.\n2. If the directors remove the note, the opinion is qualified or adverse.\n3. Because the renewal is uncertain, the auditor must disclaim an opinion.\nWhich of the statements are correct?",
+          options: ["1 and 2 only", "1 and 3 only", "2 only", "1, 2 and 3"],
+          answer: 0,
+          wrong: { 1: "Statement 3 is wrong: an uncertainty that is adequately disclosed does not stop the auditor giving an opinion.", 2: "Statement 1 is also correct: adequate disclosure leads to an unmodified opinion with a separate section.", 3: "Statement 3 is wrong, so all three cannot be correct." },
+          why: "ISA 570: with adequate disclosure the opinion is unmodified and a Material Uncertainty Related to Going Concern section draws attention to the note. Without it the statements are misstated: qualified, or adverse if pervasive.",
+          rev: []
+        },
+        {
+          id: "mtq-e1-02-4", type: "mr", marks: 2, diff: 2,
+          stem: "Which TWO statements about the fire in fact (3) are correct?",
+          options: ["It is a non-adjusting event, as the fire happened after the year end", "Inventory at 31 March should be written down by $250,000", "If material, its nature and estimated financial effect should be disclosed", "The auditor need not consider it, as the loss is insured"],
+          answer: [0, 2],
+          wrong: { 1: "The inventory was in good condition at the year end; the fire is a later condition.", 3: "Insurance affects the financial effect, but the event is still reviewed and disclosed if material." },
+          why: "A fire after the year end arises from conditions after it, so it is non-adjusting under IAS 10. If material, the nature of the event and an estimate of its financial effect are disclosed.",
+          rev: []
+        },
+        {
+          id: "mtq-e1-02-5", type: "mc", marks: 2, diff: 1,
+          stem: "Dating the auditor's report 30 June 20X7 tells users that the auditor has considered events ________.\nWhich words correctly complete this sentence?",
+          options: ["up to 31 March 20X7 only", "up to the date the statements are issued", "up to the next annual general meeting", "up to 30 June 20X7"],
+          answer: 3,
+          wrong: { 0: "The auditor's review runs past the year end, up to the report date.", 1: "After the report date the auditor has no duty to search for events.", 2: "The meeting is after the report date; no search is made up to it." },
+          why: "The date of the report shows how far the auditor's work goes: ISA 560 requires procedures on events up to that date, and the report is dated no earlier than when sufficient evidence was obtained.",
+          rev: []
+        }
+      ],
+      rev: []
+    }
+  ],
+  cr: [
+    {
+      id: "cr-e1-01", area: "e", o: ["e1a", "e1b", "e2f", "e4c", "e4d", "e5a"],
+      scenario: "You are an audit manager at Fenwick Lister & Co and are completing the audit of Ottery Brands Co, a maker of soft drinks, for the year ended 31 December 20X6. The auditor's report is due to be signed on 24 March 20X7. Draft profit before tax is $6.2m, revenue $58m and total assets $48m; materiality is $300,000.\n\nLegal claim. In November 20X6 a retailer, Banfield Stores, sued Ottery for $900,000, saying a contaminated batch of drinks delivered in October had damaged its trade. At the year end Ottery's lawyers advised that Ottery would probably lose, and the directors provided $350,000, their estimate, and disclosed the claim. On 18 February 20X7 the claim was settled out of court for $720,000, payable on 30 April 20X7.\n\nBank facility. Ottery's $15m revolving credit facility expires on 30 June 20X7. The bank has said it will consider renewing it only after it has seen the audited financial statements, and the directors' cash flow forecast shows that Ottery cannot repay the facility without a renewal. The directors accept that this is a material uncertainty and have drafted a note describing the facility, its expiry, the talks with the bank and the uncertainty.\n\nOther misstatements. The audit team has found two further misstatements: revenue is overstated by $340,000, because goods invoiced on 30 December were not dispatched until 4 January (the goods were correctly included in inventory), and administrative expenses are overstated by $180,000, because an accrual for consultancy fees was recorded twice. The finance director says the two 'largely cancel out' and will correct neither.",
+      items: [
+        {
+          id: "cr-e1-01-1", type: "write", marks: 5, diff: 2,
+          stem: "Explain whether the settlement of the Banfield Stores claim is an adjusting or a non-adjusting event, assess whether it is material, and describe TWO audit procedures the auditor should perform on it.",
+          guide: [
+            { p: "Adjusting event: the contaminated batch was delivered and the claim made before the year end, so the settlement gives evidence of an obligation that existed at 31 December 20X6 (IAS 10).", m: 1 },
+            { p: "The provision should be increased to $720,000, the settlement amount (IAS 37).", m: 1 },
+            { p: "Materiality is judged on the amount not yet recognised: $720,000 − $350,000 = $370,000, which is 6.0% of profit before tax and above $300,000, so material.", m: 1 },
+            { p: "If not adjusted, the statements are materially misstated; as the effect is confined to provisions, the opinion would be qualified.", m: 1 },
+            { p: "Procedure: inspect the signed settlement agreement for the amount, the date and that it settles the whole claim.", m: 1 },
+            { p: "Procedure: as payment falls after the report date, inspect correspondence with Ottery's lawyers confirming the settlement, and board minutes approving it.", m: 1 },
+            { p: "Procedure: check the provision in the final statements is $720,000 and the disclosure is updated; ask the lawyers whether any other claims remain.", m: 1 }
+          ],
+          model: "The claim arose from a batch delivered in October and was made in November, so the settlement on 18 February gives evidence of an obligation that already existed at 31 December 20X6. It is therefore an adjusting event under IAS 10, and under IAS 37 the provision should be increased from $350,000 to the settlement amount of $720,000. Materiality is judged on the amount not yet recognised, $370,000, which is 6.0% of profit before tax and above overall materiality of $300,000, so it is material. If the directors did not adjust, the statements would be materially misstated and, as the effect is confined to provisions, the opinion would be qualified. The auditor should inspect the signed settlement agreement to confirm the amount, the date and that it settles the whole claim. As the payment falls after the report date, the auditor should also inspect correspondence with Ottery's lawyers confirming the settlement and the board minutes approving it, and check that the final statements show a provision of $720,000.",
+          rev: []
+        },
+        {
+          id: "cr-e1-01-2", type: "write", marks: 5, diff: 2,
+          stem: "Discuss the effect on the auditor's report of the bank facility, first if the auditor concludes that the directors' note is adequate, and then if the auditor concludes that it is not.",
+          guide: [
+            { p: "Issue: the facility expires on 30 June 20X7 and Ottery cannot repay it without renewal, which is not agreed: a material uncertainty that may cast significant doubt on going concern, though the going concern basis is still appropriate.", m: 1 },
+            { p: "Adequate: the opinion is unmodified, as the statements correctly describe the uncertainty.", m: 1 },
+            { p: "Adequate: a separate section headed Material Uncertainty Related to Going Concern, after the Basis for Opinion, draws attention to the note and states the opinion is not modified in this respect; it is not an emphasis of matter.", m: 1 },
+            { p: "Not adequate: the statements are materially misstated because a required disclosure is missing or incomplete.", m: 1 },
+            { p: "Not adequate: the opinion is qualified ('except for'), or adverse if the auditor judges the effect pervasive.", m: 1 },
+            { p: "Not adequate: the Basis for Qualified (or Adverse) Opinion section states that a material uncertainty exists and that the statements do not adequately disclose it; no separate material uncertainty section is used.", m: 1 }
+          ],
+          model: "The $15m facility expires on 30 June 20X7, the bank will decide on renewal only after seeing the audited statements, and Ottery cannot repay without it. This is a material uncertainty that may cast significant doubt on Ottery's ability to continue as a going concern, although the going concern basis remains appropriate. If the auditor concludes the directors' note is adequate, the opinion is unmodified, because the statements properly describe the uncertainty. The report will include a separate section headed Material Uncertainty Related to Going Concern, after the Basis for Opinion, which draws attention to the note and states that the opinion is not modified in respect of this matter. If the note is not adequate, the statements are materially misstated because a required disclosure is missing. The opinion will be qualified, except for the inadequate disclosure, or adverse if the auditor judges the effect pervasive, and the Basis for Qualified Opinion section will explain that a material uncertainty exists and is not adequately disclosed.",
+          rev: []
+        },
+        {
+          id: "cr-e1-01-3", type: "write", marks: 5, diff: 3,
+          stem: "Ignoring the Banfield Stores claim, discuss the finance director's view of the two other misstatements, and explain the effect on the auditor's report if neither is corrected.",
+          guide: [
+            { p: "Revenue overstatement of $340,000 is 5.5% of profit before tax and above materiality of $300,000: material on its own.", m: 1 },
+            { p: "The accrual of $180,000 (2.9% of profit before tax) is below materiality on its own; the net effect on profit, $160,000 (2.6%), is also below materiality.", m: 1 },
+            { p: "The finance director is wrong: an individually material misstatement cannot be offset by another in a different line; revenue and receivables remain materially misstated whatever the net effect on profit (ISA 450).", m: 1 },
+            { p: "Ask management to correct both misstatements, and communicate them and their effect on the opinion to those charged with governance.", m: 1 },
+            { p: "Obtain a written representation on the uncorrected misstatements, with a summary of them attached.", m: 1 },
+            { p: "If neither is corrected, the opinion is qualified ('except for'), as the misstatement is material but confined to revenue and receivables, not pervasive.", m: 1 },
+            { p: "The Basis for Qualified Opinion section describes the overstatement of revenue and receivables and quantifies its effect.", m: 1 }
+          ],
+          model: "The overstatement of revenue of $340,000 is 5.5% of profit before tax and above materiality of $300,000, so it is material on its own. The duplicated accrual of $180,000 is 2.9% of profit before tax and below materiality, and the net effect of the two on profit, an overstatement of $160,000, is also below materiality. The finance director's view is wrong, however: under ISA 450 an individually material misstatement cannot be offset by another, and revenue and receivables remain overstated by a material amount whatever the net effect on profit. The auditor should ask management to correct both, communicate them and their effect on the opinion to those charged with governance, and obtain a written representation with a summary of the uncorrected misstatements attached. If neither is corrected, the statements are materially misstated; the effect is confined to revenue and receivables, so it is not pervasive and the opinion will be qualified, with a Basis for Qualified Opinion section describing and quantifying the overstatement.",
+          rev: []
+        },
+        {
+          id: "cr-e1-01-4", type: "write", marks: 5, diff: 1,
+          stem: "Explain the purpose of each of the following elements of the auditor's report on Ottery Brands Co: (i) the addressee; (ii) the date; (iii) the Auditor's Responsibilities section; (iv) the Opinion section; and (v) the Basis for Opinion section.",
+          guide: [
+            { p: "Addressee: shows whom the report is for, usually Ottery's shareholders, who appoint the auditor and to whom it reports.", m: 1 },
+            { p: "Date: tells users the auditor has considered events up to that date; it is no earlier than when sufficient appropriate evidence was obtained and the statements approved.", m: 1 },
+            { p: "Auditor's Responsibilities: explains the aim of reasonable assurance, a high level but not a guarantee, and what an audit involves, so users understand its limits.", m: 1 },
+            { p: "Opinion: states clearly, first in the report, the auditor's conclusion on whether the statements give a true and fair view under the framework.", m: 1 },
+            { p: "Basis for Opinion: states that the audit was conducted under ISAs, that the auditor is independent and met its ethical duties, and that the evidence is sufficient and appropriate.", m: 1 },
+            { p: "Auditor's Responsibilities: also explains the use of professional judgement and scepticism and the assessment of risk, going concern and presentation.", m: 1 }
+          ],
+          model: "The addressee shows whom the report is for, normally Ottery's shareholders, who appoint the auditor and to whom the auditor reports. The date tells users that the auditor has considered the effect of events up to that date; it can be no earlier than the date on which the auditor obtained sufficient appropriate evidence, including evidence that the statements have been approved. The Auditor's Responsibilities section explains that the auditor aims for reasonable assurance, which is a high level of assurance but not a guarantee, and describes what an audit involves, including professional judgement and scepticism, so that users understand the limits of an audit. The Opinion section, placed first, states the auditor's conclusion on whether the financial statements give a true and fair view under the applicable framework. The Basis for Opinion section supports that conclusion by stating that the audit was conducted under ISAs, that the auditor is independent of Ottery and has met its ethical duties, and that the evidence obtained is sufficient and appropriate.",
+          rev: []
+        }
+      ],
+      rev: []
     }
   ]
 };

@@ -503,6 +503,20 @@
       wrong: { 0: "Sharing know-how across departments helps the work get done.", 2: "Wen learning quickly is a benefit of the informal network.", 4: "Meeting social needs tends to raise morale." },
       why: "The informal organisation cuts both ways. Short cuts that skip a required signature undermine controls, and group norms that punish fast workers hold output down; shared know-how and belonging are benefits.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "b1b-18", o: "b1b", type: "mr", marks: 2, diff: 2,
+      stem: "Which TWO of the following are benefits to a business of its informal organisation?",
+      options: [
+        "Information can pass quickly through personal contacts",
+        "It sets out the formal lines of authority",
+        "It always supports the aims of management",
+        "It can meet staff social needs and raise morale"
+      ],
+      answer: [0, 3],
+      wrong: { 1: "Formal lines of authority belong to the formal organisation, not the informal one.", 2: "The informal organisation can support management, but it can also resist change; \"always\" makes this false." },
+      why: "The informal organisation, the network of relationships outside the formal structure, speeds up communication through the grapevine and meets social needs, which can raise morale. It may also work against management aims.",
+      rev: []
     }
   ],
   mtq: [

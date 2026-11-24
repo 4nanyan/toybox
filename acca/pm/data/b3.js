@@ -116,7 +116,8 @@
         { h: "Go or no-go", t: "Comparing lifetime revenue with lifetime cost shows whether a product is worth launching at all, before costs are committed." },
         { h: "Short life cycles", t: "Where product lives are short (electronics, fashion), there is little time to recover development cost, so planning the whole life matters even more." },
         { h: "Control over the life", t: "Actual costs can be tracked against the life-cycle budget stage by stage, so overspends show early and the product's true profitability is known." },
-        { h: "Longer view", t: "It encourages managers to think beyond one year's profit, and to include **environmental** and end-of-life costs, supporting sustainable decisions." }
+        { h: "Longer view", t: "It encourages managers to think beyond one year's profit, and to include **environmental** and end-of-life costs, supporting sustainable decisions." },
+        { h: "Customers too", t: "Life-cycle costing can be applied to **customers**: the costs of winning, serving and losing each one set against the revenue over the whole relationship show which customers really pay." }
       ],
       visual: {
         kind: "compare", title: "Annual reporting and life-cycle costing",
@@ -145,7 +146,7 @@
         answer: "Life-cycle costing shows Boxmoor made $150,000 over the tablet's life, far below what its best years suggested."
       },
       traps: [
-        { wrong: "Life-cycle costing is only for manufacturers.", right: "Services, projects and assets such as buildings also have life-cycle costs." },
+        { wrong: "Life-cycle costing is only for manufacturers.", right: "Services, projects, assets such as buildings, and even customers have life-cycle costs." },
         { wrong: "Its main benefit is a lower annual cost.", right: "Its benefit is seeing and managing all costs over the life, especially at design." },
         { wrong: "It is used after a product is withdrawn.", right: "It is most useful before launch, when costs can still be designed out." },
         { wrong: "It replaces the annual budget.", right: "It sits beside annual budgets, giving the whole-life view they lack." }

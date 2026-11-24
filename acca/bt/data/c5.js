@@ -740,6 +740,20 @@
       wrong: { 0: "Another copy adds to the duplication rather than removing it.", 1: "'What if' analysis tests forecasts; it does not hold shared records.", 3: "Separate systems for each team keep three copies of the data." },
       why: "A database holds related data once and shares it between users and applications, so one change of address updates every use and records stay consistent.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "c5c-18", o: "c5c", type: "mr", marks: 2, diff: 2,
+      stem: "Which TWO of the following suggest a weakness in a company's credit control?",
+      options: [
+        "Receivables days have risen from 35 to 62 over the year",
+        "An aged receivables listing is reviewed every month",
+        "No credit checks are made before new customers are given credit",
+        "Overdue accounts are chased once they pass the due date"
+      ],
+      answer: [0, 2],
+      wrong: { 1: "Reviewing an aged listing monthly is good credit control practice, not a weakness.", 3: "Chasing overdue debts promptly is a sign of good credit control." },
+      why: "Rising receivables days show customers are paying more slowly, and giving credit without checks lets in customers who may not pay: both are weaknesses in credit control.",
+      rev: []
     }
   ],
   mtq: [

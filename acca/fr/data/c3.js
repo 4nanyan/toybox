@@ -85,7 +85,7 @@
         { t: "Comparability", d: "The quality that lets users find similarities and differences between items over time or between entities." }
       ],
       example: {
-        scenario: "Kenfig Co carries its property at cost: operating profit $3.3m, capital employed $15.0m. Had it used the revaluation model, capital employed would be $3.8m higher (the surplus net of extra depreciation) and depreciation $0.2m higher.",
+        scenario: "Kenfig Co carries its property at cost: profit before financing and income taxes $3.3m (no investing income), capital employed $15.0m. Had it used the revaluation model, capital employed would be $3.8m higher (the surplus net of extra depreciation) and depreciation $0.2m higher.",
         steps: [
           "ROCE at cost = $3.3m / $15.0m = 22.0%.",
           "Revaluation basis: profit = $3.3m - $0.2m = $3.1m.",
@@ -405,15 +405,15 @@
     },
     {
       id: "c3b-02", o: "c3b", type: "num", marks: 2, diff: 2,
-      stem: "Kenfig Co carries its property at cost. Its operating profit is $3.3m and its capital employed $15.0m. Under the revaluation model, its capital employed would be $3.8m higher (the surplus net of the extra depreciation) and its depreciation $0.2m higher. What would its return on capital employed be under the revaluation model? Give your answer as a percentage to one decimal place.",
+      stem: "Kenfig Co carries its property at cost. It has no investing income; its profit before financing and income taxes is $3.3m and its capital employed $15.0m. Under the revaluation model, its capital employed would be $3.8m higher (the surplus net of the extra depreciation) and its depreciation $0.2m higher. What would its return on capital employed be under the revaluation model? Give your answer as a percentage to one decimal place.",
       answer: { value: 16.5, dp: 1, unit: "%" },
       steps: [
-        "Operating profit = $3.3m - $0.2m = $3.1m.",
+        "Profit before financing and income taxes = $3.3m - $0.2m = $3.1m.",
         "Capital employed = $15.0m + $3.8m = $18.8m.",
         "ROCE = $3.1m / $18.8m x 100 = 16.49%, or 16.5% to one decimal place."
       ],
       why: "Revaluing raises capital employed and depreciation together, so ROCE falls from 22.0% at cost to 16.5% without any change in the business.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "c3b-03", o: "c3b", type: "match", marks: 2, diff: 2,
@@ -947,7 +947,7 @@
       items: [
         {
           id: "mtq-c3-01-1", type: "num", marks: 2, diff: 2,
-          stem: "What would Brayford's return on capital employed be under the cost model? Give your answer as a percentage to one decimal place.",
+          stem: "What would Brayford's return on capital employed be under the cost model? Neither company has investing income, so operating profit is the profit before financing and income taxes. Give your answer as a percentage to one decimal place.",
           answer: { value: 16.5, dp: 1, unit: "%" },
           steps: [
             "Operating profit at cost = 3,700 + 300 = 4,000.",
@@ -955,7 +955,7 @@
             "ROCE = 4,000 / 24,300 x 100 = 16.46%, or 16.5% to one decimal place."
           ],
           why: "Reported ROCE is 3,700 / 30,000 = 12.3%; on Cranwell's cost basis it is 16.5%, close to Cranwell's 3,520 / 22,000 = 16.0%. The policy, not performance, made most of the gap.",
-          rev: ['solve', 'fact']
+          rev: []
         },
         {
           id: "mtq-c3-01-2", type: "mc", marks: 2, diff: 3,
@@ -1007,7 +1007,7 @@
           rev: ['solve', 'fact']
         }
       ],
-      rev: ['solve', 'fact']
+      rev: []
     }
   ]
 };

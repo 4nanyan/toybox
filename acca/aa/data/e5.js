@@ -937,6 +937,34 @@
       wrong: { 0: "Key audit matters are not reported with a disclaimer, unless law requires.", 2: "Emphasis of matter does not apply to risks in general.", 3: "No opinion is expressed on any part of the statements." },
       why: "ISA 705 states that when the auditor disclaims an opinion, the report shall not include a Key Audit Matters section, unless law or regulation requires it.",
       rev: ['solve', 'fact']
+    },
+    // added 2026-11-24: the purpose of each element of the report
+    {
+      id: "e5a-16", o: "e5a", type: "mc", marks: 2, diff: 1,
+      stem: "What is the purpose of the addressee in the auditor's report on Renfrew Co?",
+      options: ["It names the people who prepared the statements", "It names the people the report is written for", "It names the people who approved the audit fee", "It names the people liable for any misstatement"],
+      answer: 1,
+      wrong: { 0: "Management prepares the statements, and that is set out in the Responsibilities of Management section.", 2: "The fee is not part of the report.", 3: "The addressee shows whom the auditor reports to, not who is liable for errors." },
+      why: "The addressee identifies the intended users the auditor reports to, usually the shareholders, who appoint the auditor; it shows to whom the auditor owes its duty.",
+      rev: []
+    },
+    {
+      id: "e5a-17", o: "e5a", type: "match", marks: 2, diff: 2,
+      stem: "Match each element of Strathy Co's auditor's report to its purpose.",
+      rows: ["Addressee", "Date of the report", "Auditor's Responsibilities section", "Opinion section"],
+      cols: ["Gives the auditor's conclusion on the statements", "Shows whom the report is for", "Shows how far in time the auditor's work goes", "Explains what an audit does and cannot do"],
+      answer: [1, 2, 3, 0],
+      why: "The addressee shows the users reported to; the date tells readers that events up to it have been considered; the responsibilities section explains reasonable assurance and its limits; the opinion gives the conclusion.",
+      rev: []
+    },
+    {
+      id: "e5a-18", o: "e5a", type: "mc", marks: 2, diff: 2,
+      stem: "What is the main purpose of the Auditor's Responsibilities section of the auditor's report on Tolvane Co?",
+      options: ["To list the misstatements found during the audit", "To set out management's duty to prepare the statements", "To state the audit fee and any other services provided", "To explain what the audit involves, and that it gives reasonable, not absolute, assurance"],
+      answer: 3,
+      wrong: { 0: "Misstatements are reported to those charged with governance, not listed in the report.", 1: "That is the purpose of the Responsibilities of Management section.", 2: "Fees are not part of the auditor's report." },
+      why: "The section tells users what an audit is: reasonable assurance, a high level but not a guarantee, judgement and scepticism, risk assessment and the evaluation of policies, going concern and presentation. It closes the expectation gap.",
+      rev: []
     }
   ],
   mtq: [

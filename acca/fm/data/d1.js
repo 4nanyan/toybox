@@ -8,7 +8,7 @@
       points: [
         { h: "The test", t: "A **relevant cash flow** is a **future**, **incremental** cash flow: one that happens only because the project goes ahead. Ask of every figure: would this cash change if we said no?" },
         { h: "Leave out sunk costs", t: "Money already spent or committed, such as a feasibility study or market research paid for last year, cannot be changed by the decision, so it is **not relevant**." },
-        { h: "Leave out non-cash items", t: "**Depreciation** is an accounting charge, not a cash flow. The cash flow is the purchase price at the start and any scrap value at the end." },
+        { h: "Leave out non-cash items", t: "**Depreciation** is not cash: count the price at the start and any scrap value. Given a **profit forecast**, add back depreciation, the **amortisation of sunk costs** and allocated overheads to reach cash." },
         { h: "Only extra overheads", t: "Head office costs **allocated** to the project are not relevant unless the total rises. Count only the **incremental** fixed costs the project itself causes." },
         { h: "Leave out financing", t: "**Interest** and loan repayments are not project cash flows: the cost of finance is already in the **discount rate**. Counting both would charge it twice." },
         { h: "Count opportunity costs", t: "A benefit given up is a cost: **rent forgone** on space the project uses, the **sale value** of an owned machine, or the **contribution lost** on other work or sales the project takes away." },
@@ -48,7 +48,8 @@
         { wrong: "Include money already spent on research.", right: "It is sunk: the decision cannot change it." },
         { wrong: "Deduct depreciation as a cost.", right: "Use the asset's cost and scrap value; depreciation is not cash." },
         { wrong: "Deduct interest on the project loan.", right: "Finance costs are in the discount rate; counting them twice understates the NPV." },
-        { wrong: "Working capital is a cost each year.", right: "Only the change is a cash flow, and the total comes back at the end." }
+        { wrong: "Working capital is a cost each year.", right: "Only the change is a cash flow, and the total comes back at the end." },
+        { wrong: "Use the forecast profit as the cash flow.", right: "Add back depreciation, amortisation of sunk costs (such as past R&D) and allocated head office costs that do not change." }
       ],
       check: {
         q: "A project would use a building that could otherwise be let for $15,000 a year. How is the $15,000 treated?",
@@ -205,7 +206,8 @@
         { wrong: "Discount the outlay at time 0.", right: "A cash flow now has a factor of 1." },
         { wrong: "Years 3 to 7 use the 5-year annuity factor.", right: "Take the 7-year factor less the 2-year factor." },
         { wrong: "A perpetuity from year 4 is cash flow ÷ r.", right: "That values it at time 3; discount it back with the 3-year factor." },
-        { wrong: "NPV is the profit of the project.", right: "It is the gain in wealth today, after paying for the cost of capital." }
+        { wrong: "NPV is the profit of the project.", right: "It is the gain in wealth today, after paying for the cost of capital." },
+        { wrong: "=NPV(rate, years 0 to n) in the exam spreadsheet.", right: "The spreadsheet NPV function discounts its first cell by a year: apply it to years 1 to n and add the year 0 flow outside it." }
       ],
       check: {
         q: "A project has an NPV of $15,000 at the company's cost of capital. What should the company do?",
@@ -1425,6 +1427,82 @@
       wrong: { 0: "IRR ignores size and can rank wrongly.", 2: "ARR ignores the time value of money.", 3: "Payback measures speed, not value." },
       why: "The higher NPV adds more to shareholder wealth, which is the objective financial management assumes.",
       rev: ["solve", "fact"]
+    },
+    {
+      id: "d1a-16", o: "d1a", type: "mc", marks: 2, diff: 2,
+      stem: "Rensby Co's project team has forecast that a new product line will earn an operating profit of $180,000 a year for four years. This profit is after charging depreciation of $75,000 a year on a $300,000 machine bought at the start (no scrap value) and a $20,000 a year share of head office costs, which will not change in total if the project goes ahead. Ignore tax and working capital. What is the project's relevant cash flow for each of years 1 to 4?",
+      options: ["$180,000", "$255,000", "$200,000", "$275,000"],
+      answer: 3,
+      wrong: { 0: "This uses the accounting profit, which is after two charges that are not incremental cash flows.", 1: "This adds back depreciation but not the head office share, which is not an extra cost of the project.", 2: "This adds back the head office share but not depreciation, which is not a cash flow." },
+      why: "Start from profit and add back the non-cash and non-incremental charges: $180,000 + $75,000 depreciation + $20,000 allocated head office costs = $275,000. The machine's cost is the cash outflow at year 0.",
+      rev: []
+    },
+    {
+      id: "d1a-17", o: "d1a", type: "num", marks: 2, diff: 2,
+      stem: "Teague Co's forecast for a five-year project shows a profit of $96,000 a year. This is after depreciation of $40,000 a year on new equipment and after $30,000 a year of amortisation of development costs, which were spent last year and cannot be recovered. All other income and costs in the forecast are cash and arise only if the project goes ahead. Ignoring tax, what is the project's relevant annual cash flow? Give your answer to the nearest $.",
+      answer: { value: 166000, dp: 0, unit: "$" },
+      steps: [
+        "Depreciation is not a cash flow: add back $40,000.",
+        "The development costs are sunk, so their amortisation is not a relevant cash flow: add back $30,000.",
+        "Relevant cash flow = $96,000 + $40,000 + $30,000 = $166,000 a year."
+      ],
+      why: "Profit is turned into a relevant cash flow by adding back non-cash charges. Amortisation spreads a sunk cost over the project's life: the cash has already gone, so the decision cannot change it.",
+      rev: []
+    },
+    {
+      id: "d1a-18", o: "d1a", type: "mr", marks: 2, diff: 2,
+      stem: "Imogen is converting the profit forecast for a new depot into cash flows for an NPV. The forecast charges straight-line depreciation on the depot, interest on the loan that will fund it, a share of the existing finance team's salaries (which will not change), and the depot's own wages and power, all paid in cash. Which TWO adjustments should she make to the forecast profit?",
+      options: [
+        "Add back the depreciation charge",
+        "Deduct the loan repayments as well as the interest",
+        "Add back the interest and the share of existing salaries",
+        "Add back the depot's wages and power costs"
+      ],
+      answer: [0, 2],
+      wrong: { 1: "Financing flows are left out altogether: the cost of finance is in the discount rate.", 3: "Wages and power are extra cash costs caused by the depot, so they stay in." },
+      why: "Depreciation is not cash; interest is a financing cost already in the discount rate; and the existing salaries do not change. Adding back these three charges leaves only the incremental cash flows.",
+      rev: []
+    },
+    {
+      id: "d1a-19", o: "d1a", type: "match", marks: 2, diff: 2,
+      stem: "Vallis Co is appraising a new warehouse. Its analyst has listed the items below from the project file. Should each be included as a cash flow of the project in the NPV?",
+      rows: [
+        "A $25,000 site survey carried out and paid for last month",
+        "Depreciation of the warehouse building at 4% a year",
+        "Interest on the bank loan that will pay for the building",
+        "A share of the existing head office rent, unchanged in total"
+      ],
+      cols: ["Yes", "No"],
+      answer: [1, 1, 1, 1],
+      why: "None is a relevant cash flow. The survey is sunk; depreciation is not cash; interest is a financing cost, allowed for in the discount rate; and the allocated rent does not change. Only future, incremental cash flows go in an NPV.",
+      rev: []
+    },
+    {
+      id: "d1c-16", o: "d1c", type: "num", marks: 2, diff: 2,
+      stem: "Harwell Co is considering a machine costing $500,000 with a four-year life and a scrap value of $60,000. The project's cash inflows before depreciation are expected to total $760,000 over the four years. The company depreciates on a straight-line basis and measures ROCE as average annual accounting profit divided by the average investment. What is the project's ROCE? Give your answer as a percentage to one decimal place.",
+      answer: { value: 28.6, dp: 1, unit: "%" },
+      steps: [
+        "Total depreciation = $500,000 - $60,000 = $440,000.",
+        "Average annual profit = ($760,000 - $440,000) ÷ 4 = $80,000.",
+        "Average investment = ($500,000 + $60,000) ÷ 2 = $280,000.",
+        "ROCE = $80,000 ÷ $280,000 = 28.57%, which is 28.6%."
+      ],
+      why: "ROCE uses accounting profit, after depreciation, not cash flow. The average investment includes the scrap value: (initial cost + scrap) ÷ 2.",
+      rev: []
+    },
+    {
+      id: "d1d-16", o: "d1d", type: "mc", marks: 2, diff: 2,
+      stem: "In the exam spreadsheet, Ilse lays out a project's cash flows in cells C5 (year 0, the outlay) to G5 (year 4) and types =NPV(10%,C5:G5). The spreadsheet's NPV function treats the first cell in its range as arising one year from now. What should she do to find the project's NPV correctly?",
+      options: [
+        "Keep the formula: NPV treats C5 as year 0",
+        "Divide the result of the formula by 1.10",
+        "Apply NPV to D5:G5 only, then add C5 undiscounted",
+        "Change the rate in the formula to 9%"
+      ],
+      answer: 2,
+      wrong: { 0: "The function discounts its first cell by one year, so the outlay would be discounted as if paid at year 1.", 1: "Dividing discounts everything by a further year; the error is that every flow is already a year too late.", 3: "Changing the rate does not fix the timing; it gives a different and wrong NPV." },
+      why: "A spreadsheet's NPV function discounts the first value in its range by one year. So it is applied to the flows from year 1 onwards, and the year 0 flow, which has a factor of 1, is added outside the function.",
+      rev: []
     }
   ],
   mtq: [

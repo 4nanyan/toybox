@@ -681,6 +681,46 @@
       wrong: { 0: "Her language skill is internal to her, so it is a strength.", 2: "Difficulty presenting is internal to her, so it is a weakness.", 4: "Rivals for the same role are external and unfavourable, so they are a threat." },
       why: "Opportunities are favourable factors outside the person. A new office in Brazil and a funded course both come from her situation, not from her own skills, and both could help her goal.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "e3c-18", o: "e3c", type: "match", marks: 2, diff: 2,
+      stem: "Are the following statements about coaching, mentoring and counselling true or false?",
+      rows: [
+        "A mentor is normally the employee's own line manager",
+        "Counselling aims mainly to teach job-specific skills",
+        "Coaching is a long-term relationship covering the employee's whole career"
+      ],
+      cols: ["True", "False"],
+      answer: [1, 1, 1],
+      why: "All three are false. A mentor is usually someone other than the line manager; counselling helps a person work through personal or work problems; and it is mentoring, not coaching, that is long term and career-wide. Coaching builds specific skills.",
+      rev: []
+    },
+    {
+      id: "e3a-18", o: "e3a", type: "match", marks: 2, diff: 1,
+      stem: "Is each of the following a way an accountant can carry out continuing professional development?",
+      rows: [
+        "Attending a course on new reporting standards",
+        "Reading professional journals on changes in tax law",
+        "Taking on a work assignment that builds new skills"
+      ],
+      cols: ["Yes", "No"],
+      answer: [0, 0, 0],
+      why: "All three count as CPD. Continuing professional development covers any planned learning that keeps a professional competent, whether courses, structured reading or development on the job.",
+      rev: []
+    },
+    {
+      id: "e3d-17", o: "e3d", type: "mr", marks: 2, diff: 1,
+      stem: "Which TWO of the following are steps in drawing up a personal development plan?",
+      options: [
+        "Identifying the gap between current and needed skills",
+        "Agreeing the employee's pay rise for the coming year",
+        "Setting the budget for the team's next project",
+        "Setting development objectives with target dates"
+      ],
+      answer: [0, 3],
+      wrong: { 1: "Pay rises belong to the reward system, not the development plan.", 2: "A project budget is an operational planning task, not personal development." },
+      why: "A personal development plan starts from an analysis of the skills gap, then sets specific, time-bound development objectives and the activities to reach them.",
+      rev: []
     }
   ],
   mtq: [

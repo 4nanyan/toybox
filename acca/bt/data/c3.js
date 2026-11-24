@@ -1129,6 +1129,32 @@
       wrong: { 0: "Alerting the client to a suspicion or report is tipping off, an offence.", 2: "Suspicion is enough; waiting for proof risks the offence of failure to report.", 3: "Telling the client why is tipping off; staff report to the nominated officer, who decides on reporting to the authority." },
       why: "Staff in a regulated firm must report a suspicion promptly to the nominated officer, and must not tell the client, which would be tipping off.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "c3d-17", o: "c3d", type: "match", marks: 2, diff: 2,
+      stem: "Are the following statements about fraud true or false?",
+      rows: [
+        "Teeming and lading uses receipts from one customer to hide money taken from another",
+        "Fraud is more likely where one person controls a transaction from start to finish",
+        "Overstating inventory to raise reported profit is a form of financial statement fraud"
+      ],
+      cols: ["True", "False"],
+      answer: [0, 0, 0],
+      why: "All three are true. Teeming and lading is a classic cash theft concealed by later receipts; lack of segregation of duties creates opportunity for fraud; and misstating assets to inflate profit is manipulating the financial statements.",
+      rev: []
+    },
+    {
+      id: "c3i-18", o: "c3i", type: "match", marks: 2, diff: 1,
+      stem: "Is each of the following a stage of money laundering?",
+      rows: [
+        "Placement: getting the cash proceeds of crime into the financial system",
+        "Layering: passing the money through many transactions to hide where it came from",
+        "Integration: bringing the money back into the economy so it appears legitimate"
+      ],
+      cols: ["Yes", "No"],
+      answer: [0, 0, 0],
+      why: "All three are the stages of money laundering: placement, layering and integration, in that order.",
+      rev: []
     }
   ],
   mtq: [

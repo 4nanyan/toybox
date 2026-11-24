@@ -706,6 +706,20 @@
       wrong: { 0: "The finance director is involved, so raising it with him is not an independent route.", 1: "Going outside comes only when internal routes fail or are compromised; an independent internal route exists.", 2: "Telling the press is not a proper channel and would breach confidentiality." },
       why: "When senior management may be implicated, the concern goes to the audit committee or non-executive directors, who are independent of management. External reporting follows only if that route fails.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "f2a-17", o: "f2a", type: "mr", marks: 2, diff: 1,
+      stem: "Which TWO of the following are ways professional bodies promote ethical behaviour among their members?",
+      options: [
+        "Requiring members to follow a code of ethics",
+        "Investigating complaints and disciplining members",
+        "Setting the salaries members must be paid",
+        "Guaranteeing that members never make errors"
+      ],
+      answer: [0, 1],
+      wrong: { 2: "Professional bodies do not set members' pay; that is for employers and the market.", 3: "No body can guarantee members never make errors; it sets standards and acts when they are broken." },
+      why: "Professional bodies promote ethics by setting a code that members must follow and by enforcing it through investigation and disciplinary action.",
+      rev: []
     }
   ],
   mtq: [

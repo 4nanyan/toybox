@@ -709,6 +709,33 @@
       wrong: { 0: "Herzberg classifies job factors into hygiene and motivators, not managers' beliefs about staff.", 1: "Maslow describes a hierarchy of needs, not how a manager's assumptions shape behaviour.", 2: "Mayo showed the effect of social relations and group norms on output." },
       why: "McGregor's Theory X manager assumes people dislike work and must be controlled; close control then produces the passive behaviour that seems to confirm it, a self-fulfilling assumption.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "d4b-19", o: "d4b", type: "match", marks: 2, diff: 2,
+      stem: "According to Herzberg, are the following statements true or false?",
+      rows: [
+        "Pay is a motivator",
+        "Putting right poor hygiene factors makes staff motivated",
+        "Recognition for achievement is a hygiene factor"
+      ],
+      cols: ["True", "False"],
+      answer: [1, 1, 1],
+      why: "All three are false. Pay is a hygiene factor; putting hygiene factors right only removes dissatisfaction, it does not motivate; recognition is a motivator, along with achievement, responsibility and the work itself.",
+      rev: []
+    },
+    {
+      id: "d4b-20", o: "d4b", type: "mr", marks: 2, diff: 2,
+      stem: "Ingrid, a sales manager at Torvald Office Supplies, believes most of her staff dislike work, avoid responsibility and will only make an effort if they are closely watched and warned of penalties. She checks every sales call herself and keeps all decisions on discounts to herself. According to McGregor, which TWO of the following describe Ingrid's view?",
+      options: [
+        "She holds Theory X assumptions",
+        "She thinks people seek responsibility when committed to goals",
+        "She thinks people must be directed and controlled to make an effort",
+        "She holds Theory Y assumptions"
+      ],
+      answer: [0, 2],
+      wrong: { 1: "Seeking responsibility when committed is a Theory Y belief, the opposite of Ingrid's.", 3: "Theory Y assumes people like work and accept responsibility, which Ingrid does not believe." },
+      why: "McGregor's Theory X assumes people dislike work, avoid responsibility and must be directed and controlled. Ingrid's beliefs and close control fit Theory X.",
+      rev: []
     }
   ],
   mtq: [

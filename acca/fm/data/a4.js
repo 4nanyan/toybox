@@ -487,6 +487,34 @@
       ],
       why: "Dividing cost by successful outcomes, rather than by people trained, links spending to the objective: getting people into work.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "a4a-16", o: "a4a", type: "mc", marks: 2, diff: 1,
+      stem: "Fenmoor Hospice is a charity that cares for people with terminal illnesses. Its income comes from donations, legacies and a grant from the regional health authority, and it must keep reserves equal to six months' running costs. The trustees are setting objectives for the next five years. Which of the following is most likely to be Fenmoor Hospice's primary objective?",
+      options: [
+        "To give the most and best care that its funds allow",
+        "To make the largest possible surplus each year",
+        "To grow its reserves as fast as it can",
+        "To maximise the wealth of those who fund it"
+      ],
+      answer: 0,
+      wrong: { 1: "A surplus is a means to an end for a charity; its purpose is the service it gives.", 2: "Reserves are a constraint (six months' costs), not the goal; hoarding funds would cut care.", 3: "Donors and the grant-giver are not owners seeking a return." },
+      why: "A not-for-profit body exists to provide a service. Its main objective is to give the best service it can with the funds available (value for money); financial objectives, such as keeping reserves, are constraints that support it.",
+      rev: []
+    },
+    {
+      id: "a4b-16", o: "a4b", type: "match", marks: 2, diff: 2,
+      stem: "Bretton Council runs the public swimming pools in its area. Its annual report lists the results below. Which of the three Es of value for money does each result best show?",
+      rows: [
+        "The price paid per litre of pool chemicals fell by 8% after a new supplier was chosen",
+        "The cost per swim fell from $3.10 to $2.80 as visits rose with the same staff",
+        "The share of local children able to swim 25 metres by age 11 rose from 70% to 82%",
+        "Staff hours per 1,000 visits fell from 52 to 46"
+      ],
+      cols: ["Economy", "Efficiency", "Effectiveness"],
+      answer: [0, 1, 2, 1],
+      why: "Economy is buying inputs at the lowest cost for the quality (chemicals). Efficiency relates outputs to inputs (cost per swim, staff hours per visit). Effectiveness is how far the objective is met (children who can swim).",
+      rev: []
     }
   ],
   mtq: [

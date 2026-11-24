@@ -11,6 +11,7 @@
         { h: "NCI at fair value", t: "Often the NCI's shares × the subsidiary's share price at acquisition. Goodwill then includes the NCI's share: **full goodwill**." },
         { h: "NCI at share of net assets", t: "NCI% × net assets at fair value at acquisition. Goodwill is then the **parent's goodwill only**, lower by the NCI's goodwill. The choice is made acquisition by acquisition." },
         { h: "Bought part-way through a year", t: "Retained earnings at acquisition = opening retained earnings + profit for the months **before** control passed, if profit arises evenly." },
+        { h: "Net assets at acquisition", t: "The subsidiary's **share capital + reserves** at acquisition **+ fair value adjustments**: its equity at fair value. Share capital is counted once, inside net assets." },
         { h: "After acquisition", t: "Goodwill is an intangible asset of the group, **not amortised**, tested for impairment **at least once a year**; an impairment of goodwill is **never reversed**." }
       ],
       visual: {
@@ -45,7 +46,8 @@
       traps: [
         { wrong: "Legal fees on the deal are added to goodwill.", right: "IFRS 3 charges them to profit or loss when incurred." },
         { wrong: "Cash payable in two years is taken at the amount payable.", right: "It is taken at its present value at the acquisition date." },
-        { wrong: "Goodwill is amortised over ten years.", right: "It is not amortised: it is tested for impairment every year." }
+        { wrong: "Goodwill is amortised over ten years.", right: "It is not amortised: it is tested for impairment every year." },
+        { wrong: "Net assets = share capital + reserves, plus share capital again.", right: "Share capital is part of equity: net assets are share capital plus reserves plus fair value adjustments, counted once." }
       ],
       check: { q: "Shares a parent issues to buy a subsidiary are measured at:", options: ["Their nominal value", "Their market price at the acquisition date", "Their market price at the reporting date"], answer: 1, why: "Consideration is measured at fair value at the acquisition date, so shares issued are taken at their market price then." }
     },
@@ -91,7 +93,8 @@
       traps: [
         { wrong: "Group share capital includes the subsidiary's.", right: "Only the parent's share capital is shown; the subsidiary's is cancelled in goodwill." },
         { wrong: "Add the subsidiary's whole retained earnings.", right: "Only post-acquisition retained earnings, and only the group's share, reach group retained earnings." },
-        { wrong: "Add the associate's assets line by line.", right: "An associate is one line, the investment in associate." }
+        { wrong: "Add the associate's assets line by line.", right: "An associate is one line, the investment in associate." },
+        { wrong: "Only the final figures earn marks.", right: "Show each working (goodwill, NCI, reserves): marks follow a correct method even on your own wrong earlier figure." }
       ],
       check: { q: "In the consolidated statement of financial position, the subsidiary's share capital is:", options: ["Added to the parent's share capital", "Cancelled in the goodwill working", "Added to the non-controlling interest in full"], answer: 1, why: "It is part of the net assets bought, so it goes into the goodwill working and is not shown in group equity." }
     },
@@ -104,7 +107,7 @@
         { h: "From the date of control", t: "A subsidiary bought in the year is included **only from acquisition**: if it earns evenly, time-apportion each line. Profit before then is pre-acquisition." },
         { h: "Sold in the year", t: "A subsidiary sold is included **up to the date control is lost**; it may then be shown as a discontinued operation (see the disposal lesson)." },
         { h: "Adjustments", t: "Remove intra-group sales and dividends; add unrealised profit and extra depreciation to costs; charge goodwill impairment and deal costs (operating) and the unwinding of deferred consideration (financing)." },
-        { h: "The associate", t: "One line in the **investing category** (IFRS 18), after operating profit: **share of profit of associate** = group % × its profit after tax, less any impairment in the year." },
+        { h: "The associate", t: "One line in the **investing category** (IFRS 18), after operating profit: **share of profit of associate** = group % × its profit after tax **since acquisition** (time-apportioned if bought in the year), less any impairment." },
         { h: "NCI share of profit", t: "NCI% × the subsidiary's post-acquisition profit after tax, less extra depreciation, unrealised profit it made as seller and (fair value method) goodwill impairment." },
         { h: "Other comprehensive income", t: "A subsidiary's revaluation gains after acquisition go in OCI; total comprehensive income is split between owners of the parent and the NCI the same way." }
       ],
@@ -138,7 +141,8 @@
       traps: [
         { wrong: "Include the full year of a subsidiary bought in July.", right: "Include it only from the date control passed." },
         { wrong: "Add the group's share of the associate's revenue.", right: "Only one line: the share of its profit after tax." },
-        { wrong: "Deduct the NCI as an expense before tax.", right: "The NCI is a split of profit after tax, shown below profit for the year." }
+        { wrong: "Deduct the NCI as an expense before tax.", right: "The NCI is a split of profit after tax, shown below profit for the year." },
+        { wrong: "Multiply the subsidiary's lines by the group's %.", right: "Add 100% of every line; the NCI's share appears only in the split of profit and of total comprehensive income." }
       ],
       check: { q: "A subsidiary is bought three months into the year. How much of its revenue is consolidated, if it arises evenly?", options: ["None of it", "Nine months' worth", "All twelve months"], answer: 1, why: "A subsidiary is consolidated from the date of control: nine of the twelve months." }
     },
@@ -152,7 +156,7 @@
         { h: "Margin or mark-up", t: "A margin is profit ÷ selling price (25% margin: price × 25%). A mark-up is profit ÷ cost (25% mark-up: price × 25/125)." },
         { h: "Who sold?", t: "Parent sells: all the unrealised profit is the parent's. Subsidiary sells: it cuts the subsidiary's post-acquisition profit, shared with the NCI." },
         { h: "Balances", t: "Cancel intra-group receivables and payables. First bring in **cash or goods in transit** at the year end, so the two agree." },
-        { h: "Sales of non-current assets", t: "Remove the profit on transfer, less the **extra depreciation** charged on it since: the asset goes back to its cost to the group less depreciation." },
+        { h: "Sales of non-current assets", t: "Remove the profit on transfer less the **extra depreciation** since, so the asset returns to its cost to the group. If the **subsidiary sold**, both change its post-acquisition profit, shared with the NCI." },
         { h: "Dividends", t: "A dividend from a subsidiary or associate is removed from investment income. The dividend paid to the NCI reduces the NCI." },
         { h: "Associates", t: "Trading with an associate is not removed, and balances stay; only the **group's share** of unrealised profit comes out." }
       ],
@@ -184,7 +188,8 @@
       traps: [
         { wrong: "Take the profit on all intra-group sales.", right: "Only goods still held in the group carry unrealised profit." },
         { wrong: "A 25% mark-up means price × 25%.", right: "Mark-up is on cost: price × 25/125." },
-        { wrong: "Cancel sales to an associate.", right: "An associate is outside the group: only the group's share of the unrealised profit is removed." }
+        { wrong: "Cancel sales to an associate.", right: "An associate is outside the group: only the group's share of the unrealised profit is removed." },
+        { wrong: "A machine's transfer profit always falls on the parent.", right: "If the subsidiary sold it, the profit and the depreciation added back adjust its post-acquisition profit, so the NCI shares both." }
       ],
       check: { q: "The parent sold goods to its subsidiary, which still holds them. Who bears the unrealised profit?", options: ["The parent's owners only", "The NCI only", "Both, by holdings"], answer: 0, why: "The profit was made by the parent, so removing it falls wholly on the parent's owners." }
     },

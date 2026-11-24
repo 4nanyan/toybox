@@ -657,6 +657,34 @@
       wrong: { 0: "Working capital changes every day and needs continuous management.", 1: "Recording is accounting; management decides levels and funding.", 3: "It concerns suppliers, inventory, cash and the bank as well as customers, and is a finance matter." },
       why: "Working capital management is the day-to-day financial management of current assets and liabilities, keeping the business liquid while limiting the cost of funds tied up.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "c1a-14", o: "c1a", type: "match", marks: 2, diff: 1,
+      stem: "The accountant of Pellworth Co is preparing a working capital report from the statement of financial position. The items below appear in it. Classify each one for her report.",
+      rows: [
+        "A bank overdraft repayable on demand",
+        "Amounts owed by customers on 30-day terms",
+        "A bank loan repayable in five years' time",
+        "Finished goods held in the warehouse"
+      ],
+      cols: ["Current asset", "Current liability", "Not working capital"],
+      answer: [1, 0, 2, 0],
+      why: "Working capital is current assets (inventory, receivables, cash) less current liabilities (payables, overdraft). A loan due in five years is a non-current liability, part of long-term finance, not working capital.",
+      rev: []
+    },
+    {
+      id: "c1b-15", o: "c1b", type: "mr", marks: 2, diff: 2,
+      stem: "Selkirk Co's sales director wants to hold twice as much finished inventory, so that no order is ever lost for lack of stock, and to give customers 60 days' credit instead of 30. The finance director warns that the company already relies on its overdraft for much of the year. Which TWO of the following are likely results of the sales director's proposals?",
+      options: [
+        "More cash is tied up in inventory and receivables",
+        "The company becomes more liquid and needs less of its overdraft",
+        "Costs of holding stock and financing receivables rise",
+        "The risk of bad debts and obsolete stock falls"
+      ],
+      answer: [0, 2],
+      wrong: { 1: "More inventory and receivables absorb cash, so the overdraft is likely to grow, not shrink.", 3: "Longer credit and more stock tend to raise bad debts and the risk of obsolete or damaged goods." },
+      why: "Higher inventory and longer credit may win sales, but they tie up cash and add holding, financing and bad debt costs. This is the conflict between liquidity and profitability that working capital management must balance.",
+      rev: []
     }
   ],
   mtq: [

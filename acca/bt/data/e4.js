@@ -260,6 +260,20 @@
       wrong: { 0: "No shared budget, staff or equipment is being fought over.", 2: "The case says the managers get on well.", 3: "The case says roles are clearly set out." },
       why: "Sales is rewarded for volume and fast delivery, production for low cost through long runs. The teams pursue goals that pull against each other, so different objectives are the source.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "e4a-20", o: "e4a", type: "mr", marks: 2, diff: 2,
+      stem: "According to Thomas and Kilmann, which TWO of the following conflict-handling styles are high in assertiveness?",
+      options: [
+        "Competing",
+        "Avoiding",
+        "Accommodating",
+        "Collaborating"
+      ],
+      answer: [0, 3],
+      wrong: { 1: "Avoiding is low in both assertiveness and cooperativeness.", 2: "Accommodating is cooperative but unassertive: giving way to the other party." },
+      why: "Thomas and Kilmann place styles by assertiveness and cooperativeness. Competing (assertive, uncooperative) and collaborating (assertive and cooperative) are the two high-assertiveness styles.",
+      rev: []
     }
   ],
   mtq: [

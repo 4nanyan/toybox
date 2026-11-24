@@ -45,7 +45,8 @@
         { wrong: "The loss company must use the loss itself first.", right: "It may surrender any amount of its current-period loss." },
         { wrong: "Capital losses can be group relieved.", right: "Only an election to move gains or losses in a gains group matches capital losses." },
         { wrong: "Surrender to the company with the biggest profits.", right: "Surrender to the company paying the highest marginal rate." },
-        { wrong: "Use the whole year's loss when periods do not match.", right: "Apportion to the overlapping period." }
+        { wrong: "Use the whole year's loss when periods do not match.", right: "Apportion to the overlapping period." },
+        { wrong: "An 80% subsidiary surrenders only 80% of its loss.", right: "The holding only decides who is in the group: a 75% or more subsidiary can surrender all of its loss." }
       ],
       check: {
         q: "Halquin Ltd owns 80% of Inzora Ltd. Can Inzora surrender its trading loss to Halquin as group relief?",

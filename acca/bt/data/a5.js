@@ -697,7 +697,20 @@
       rows: ['Bakery muffins and Brindle muffins', 'Bakery tea and Brindle lattes'],
       cols: ['Substitutes', 'Complements', 'Unrelated'],
       answer: [0, 2],
-      why: 'A cut in the bakery\'s muffin price reduced Brindle\'s muffin sales: positive cross elasticity, so substitutes. No clear link means cross elasticity near zero: unrelated.', rev: ['solve', 'fact'] }
+      why: 'A cut in the bakery\'s muffin price reduced Brindle\'s muffin sales: positive cross elasticity, so substitutes. No clear link means cross elasticity near zero: unrelated.', rev: ['solve', 'fact'] },
+    {
+      id: "a5b-15", o: "a5b", type: "match", marks: 2, diff: 2,
+      stem: "Are the following statements about demand true or false?",
+      rows: [
+        "If demand for a good is price inelastic, a rise in its price increases total revenue",
+        "Goods with few close substitutes tend to have price inelastic demand",
+        "When two goods are complements, a rise in the price of one reduces demand for the other"
+      ],
+      cols: ["True", "False"],
+      answer: [0, 0, 0],
+      why: "All three are true. With inelastic demand the quantity falls by a smaller proportion than the price rises, so revenue rises; few substitutes make demand less elastic; complements are bought together, so a dearer one cuts demand for both.",
+      rev: []
+    }
   ],
   mtq: [
     { id: 'mtq-a5-01', area: 'a', o: ['a5b', 'a5c'],

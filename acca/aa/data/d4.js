@@ -2003,6 +2003,132 @@
       wrong: { 0: "A representation supports but never replaces audit procedures.", 1: "Whether directors like their pay is not an audit matter.", 2: "Publishing the disclosure is the company's duty, not the purpose of a representation." },
       why: "Some benefits may sit outside the payroll and be known only to the directors. A written representation that the disclosure is complete supports the auditor's other work on this sensitive area.",
       rev: ["solve", "fact"]
+    },
+    // added 2026-11-24: trade discounts and rebates, insurance claims, inventory close to cost, part exchange, depreciation by months
+    {
+      id: "d4a-16", o: "d4a", type: "mc", marks: 2, diff: 2,
+      stem: "Nevanto Co earns a 3% discount on all its purchases in the year from its main supplier once those purchases exceed $2m. At the year end Nevanto recorded a receivable of $78,000 for the discount, on purchases from the supplier of $2.6m. Which procedure gives the best evidence of the amount of the receivable?",
+      options: ["Recalculate 3% of purchases from the supplier, agreeing the rate and threshold to the signed agreement", "Ask the purchasing director to confirm in writing that the full discount is due", "Agree the $78,000 to the other receivables listing and to the trial balance", "Trace a sample of the supplier's December invoices to the purchase ledger"],
+      answer: 0,
+      wrong: { 1: "A representation from management is internal evidence and does not test the figure; better evidence is available.", 2: "Agreeing to the client's own listing shows the amount is recorded, not that it is right.", 3: "That tests whether purchases are recorded (completeness), not the discount owed." },
+      why: "The discount is a calculation under a contract: recalculating 3% x $2.6m = $78,000 from purchase records, with the rate and the $2m threshold agreed to the signed agreement, tests accuracy and that the condition was met.",
+      rev: []
+    },
+    {
+      id: "d4a-17", o: "d4a", type: "mr", marks: 2, diff: 2,
+      stem: "Pelgrave Co has recorded a $45,000 volume rebate receivable from a supplier at its 31 March year end. Which TWO procedures give evidence that the rebate exists and will be received?",
+      options: ["Agree the rebate to a credit note or cash received from the supplier after the year end", "Obtain a confirmation of the rebate from the supplier, or agree it to the supplier's statement", "Inspect the board minutes that approved recording the rebate", "Review the purchase ledger for invoices posted after the year end", "Recalculate the rebate from the purchases in Pelgrave's own ledger"],
+      answer: [0, 1],
+      wrong: { 2: "Board approval shows the client authorised the entry (a control), not that the supplier owes the rebate.", 3: "That searches for unrecorded liabilities, testing completeness of payables.", 4: "Recalculation tests the amount from the client's records; it does not show the supplier accepts it owes the rebate." },
+      why: "Existence and recoverability need evidence from the supplier: its confirmation or statement, or the credit note or cash received after the year end, which settles the rebate.",
+      rev: []
+    },
+    {
+      id: "d4a-18", o: "d4a", type: "mc", marks: 2, diff: 2,
+      stem: "In May a fire destroyed inventory at Rossmere Co's warehouse. The insurer has accepted Rossmere's claim, and at the 30 June year end Rossmere recorded a receivable of $120,000. Which procedure gives the most reliable evidence that the receivable will be recovered?",
+      options: ["Ask Rossmere's lawyers to confirm the amount of the insurance claim", "Obtain a written representation from the directors that the claim will be paid", "Agree the claim to the cost of the destroyed inventory in Rossmere's records", "Agree the amount to the insurer's acceptance and to cash received after the year end"],
+      answer: 3,
+      wrong: { 0: "The lawyers are not party to an insurance claim; they cannot confirm what the insurer will pay.", 1: "A representation is internal evidence and cannot replace the evidence available from the insurer.", 2: "The cost shows the loss suffered, not what the insurer will pay: the policy may have an excess or a limit." },
+      why: "Correspondence from the insurer is third-party evidence of the amount accepted, and cash received after the year end shows the receivable was recovered.",
+      rev: []
+    },
+    {
+      id: "d4a-19", o: "d4a", type: "match", marks: 2, diff: 2,
+      stem: "Ottley Co has recorded a receivable for an insurance claim after storm damage. Are the following statements about auditing it true or false?",
+      rows: ["The insurer's letter accepting the claim is strong evidence, as it comes from a third party", "A confirmation from Ottley's lawyers is the main evidence of the amount", "The receivable may be recognised only when receipt is virtually certain", "A written representation from the directors is enough evidence of the amount"],
+      cols: ["True", "False"],
+      answer: [0, 1, 0, 1],
+      why: "Insurer correspondence and cash received after the year end are the key evidence. Lawyers play no part in an insurance claim, IAS 37 allows a reimbursement only when virtually certain, and a representation cannot replace available external evidence.",
+      rev: []
+    },
+    {
+      id: "d4c-16", o: "d4c", type: "mc", marks: 2, diff: 2,
+      stem: "Tarrow Co values its finished goods at standard cost. Which procedure best tests whether the standard costs approximate actual cost?",
+      options: ["Compare standard material and labour costs with recent invoices and payroll rates, and review the variances", "Compare each standard cost with the selling prices achieved for the product after the year end", "Agree each standard cost used in the valuation to the standard cost master file", "Obtain a written representation from the directors that the standards are current"],
+      answer: 0,
+      wrong: { 1: "Selling prices after the year end test net realisable value, not cost.", 2: "Agreeing to the client's own master file shows the file was used, not that the standards match actual cost.", 3: "Evidence of actual cost is available, so a representation is not appropriate evidence." },
+      why: "IAS 2 allows standard cost only if the result approximates cost. Comparing the standards with actual invoices and payroll, and looking at the size of variances, shows whether they are up to date.",
+      rev: []
+    },
+    {
+      id: "d4c-17", o: "d4c", type: "mc", marks: 2, diff: 1,
+      stem: "Under IAS 2, a retailer may measure its inventory using the retail method (selling price less a gross margin) only if the result ________.\nWhich words correctly complete this sentence?",
+      options: ["is lower than last year's valuation", "approximates the selling price", "has been agreed with the main suppliers", "approximates cost"],
+      answer: 3,
+      wrong: { 0: "Comparing with last year is an analytical procedure, not the condition for using the method.", 1: "The method starts from selling price; the result must approximate cost, not selling price.", 2: "Suppliers have no part in the retailer's valuation method." },
+      why: "IAS 2 allows the retail method and standard cost as practical measures if the result approximates cost. The auditor tests that the margin used is realistic, allowing for marked-down lines.",
+      rev: []
+    },
+    {
+      id: "d4c-18", o: "d4c", type: "mc", marks: 2, diff: 3,
+      stem: "Ulverby Co values its inventory at standard cost.\n1. Large adverse purchase price variances at the year end suggest the standard costs are lower than actual cost.\n2. Because inventory is held at standard cost, the auditor does not need to compare it with net realisable value.\nWhich of the statements is/are correct?",
+      options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      answer: 0,
+      wrong: { 1: "Statement 2 is wrong: the lower of cost and NRV still applies whatever cost method is used.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: an adverse price variance means actual cost exceeded standard." },
+      why: "An adverse price variance arises when actual cost is above standard, so the standards understate cost and need updating. Standard cost is only a way of measuring cost; NRV must still be tested.",
+      rev: []
+    },
+    {
+      id: "d4f-16", o: "d4f", type: "num", marks: 2, diff: 2,
+      stem: "Gorran Co bought a new van with a list price of $48,000. The dealer took Gorran's old van in part exchange, with an allowance of $9,000 (equal to its fair value), and Gorran paid $39,000 in cash. The old van cost $30,000 and its accumulated depreciation at the date of exchange was $24,000. What gain on disposal of the old van should the auditor expect, in $?",
+      answer: { value: 3000, dp: 0, unit: "$" },
+      steps: [
+        "Carrying amount of the old van = 30,000 − 24,000 = $6,000.",
+        "Disposal proceeds = the part-exchange allowance = $9,000.",
+        "Gain = 9,000 − 6,000 = $3,000.",
+        "Check: the new van's cost = cash 39,000 + allowance 9,000 = $48,000, its list price."
+      ],
+      why: "In a part exchange the allowance for the old asset is its disposal proceeds; the gain is proceeds less carrying amount.",
+      rev: []
+    },
+    {
+      id: "d4f-17", o: "d4f", type: "mc", marks: 2, diff: 2,
+      stem: "Hensley Co traded in an old forklift truck, with a fair value of $5,000, and paid $27,000 in cash for a new one. It recorded the new forklift at $27,000. What is the misstatement?",
+      options: ["The new forklift's cost is overstated by $5,000", "There is none, as cost is the cash paid", "The new forklift's cost is understated by $5,000", "The new forklift's cost is understated by $32,000"],
+      answer: 2,
+      wrong: { 0: "The direction is reversed: the trade-in is part of what was paid, so cost is more than the cash.", 1: "IAS 16 measures cost as the fair value of everything given, including the asset traded in.", 3: "$32,000 is the correct cost, not the misstatement: the gap is 32,000 − 27,000." },
+      why: "Cost under IAS 16 is the fair value of the consideration: $27,000 cash + $5,000 trade-in = $32,000. Recording $27,000 understates cost by $5,000.",
+      rev: []
+    },
+    {
+      id: "d4f-18", o: "d4f", type: "mr", marks: 2, diff: 2,
+      stem: "Inchley Co bought a new machine, part exchanging its old one. Which TWO procedures should the auditor perform?",
+      options: ["Agree the full price and the part-exchange allowance to the supplier's invoice, and the cash paid to the bank statement", "Check the old machine is removed from the register and recalculate its gain or loss, using the allowance as proceeds", "Inspect the old machine at Inchley's premises to confirm it still exists", "Agree the new machine's cost in the register to the cash paid on the bank statement", "Ask Inchley's bank to confirm the value of the new machine"],
+      answer: [0, 1],
+      wrong: { 2: "The old machine has gone to the supplier; finding it on site would show the disposal is wrong, not test it.", 3: "Cost includes the allowance as well as the cash, so agreeing to the cash alone supports a wrong figure.", 4: "The bank has no knowledge of the machine's value." },
+      why: "The invoice shows the full price and the allowance, and the bank the cash, so cost (cash plus the trade-in at fair value) is tested. The old asset's removal and gain or loss complete the exchange.",
+      rev: []
+    },
+    {
+      id: "d4f-19", o: "d4f", type: "num", marks: 2, diff: 2,
+      stem: "Kelsall Co's year ends on 31 December 20X6. It bought a machine for $180,000 on 18 March 20X6. Machines are depreciated straight line over six years, with no residual value, and a full month's charge in the month of purchase. What depreciation charge on the machine for 20X6 should the auditor expect, in $?",
+      answer: { value: 25000, dp: 0, unit: "$" },
+      steps: [
+        "Annual charge = 180,000 ÷ 6 = $30,000; monthly = $2,500.",
+        "Months charged: March to December = 10 (March counts in full).",
+        "Charge = 10 x 2,500 = $25,000.",
+        "Check: 180,000 x 10/72 = $25,000."
+      ],
+      why: "The policy charges a full month in the month of purchase, so March to December gives ten months of a six-year life.",
+      rev: []
+    },
+    {
+      id: "d4f-20", o: "d4f", type: "mc", marks: 2, diff: 2,
+      stem: "Lanark Co's year ends on 31 March 20X6. On 10 September 20X5 it bought equipment for $96,000, depreciated straight line over four years with no residual value. A full month's depreciation is charged in the month of purchase. What charge for the year should the auditor expect?",
+      options: ["$8,000", "$12,000", "$14,000", "$24,000"],
+      answer: 2,
+      wrong: { 0: "This counts only to December (four months), as if the year ended on 31 December.", 1: "This starts in October, missing the full month for September.", 3: "This charges a full year, though the equipment was held for only seven months." },
+      why: "Annual charge 96,000 ÷ 4 = $24,000, or $2,000 a month. September to March is seven months, counting September in full: 7 x 2,000 = $14,000.",
+      rev: []
+    },
+    {
+      id: "d4g-16", o: "d4g", type: "mc", marks: 2, diff: 3,
+      stem: "A flood damaged Saltash Co's premises in November, and Saltash claimed $300,000 from its insurer. At the 31 December year end, and still at the end of the audit, the insurer has not said whether it will pay. Saltash has recognised a $300,000 receivable. What should the auditor conclude?",
+      options: ["It is acceptable, as the claim has been submitted", "It should not be recognised until recovery is virtually certain", "It is acceptable if Saltash's lawyers confirm it", "It should be halved to reflect the uncertainty"],
+      answer: 1,
+      wrong: { 0: "Submitting a claim gives no certainty that the insurer will pay.", 2: "Lawyers cannot commit the insurer; only its acceptance or payment shows recovery.", 3: "IAS 37 has no partial recognition for an uncertain inflow; it is recognised only when virtually certain." },
+      why: "Under IAS 37 a reimbursement or contingent asset is recognised only when virtually certain. Until the insurer accepts, the receivable is a misstatement; if an inflow is probable, it is disclosed instead.",
+      rev: []
     }
   ],
   mtq: [
@@ -2156,6 +2282,189 @@
         }
       ],
       rev: ["solve", "fact"]
+    },
+    {
+      id: "mtq-d4-03", area: "d", o: ["d4f"],
+      scenario: "You are the audit senior on Trevose Fabrications Co, a maker of steel shelving, for the year ended 31 December 20X6. You are auditing plant and machinery, which has a carrying amount of $1.9m. Materiality is $45,000. You have found:\n(1) Plant is depreciated straight line over five years with no residual value. A full month's depreciation is charged in the month of purchase and none in the month of disposal.\n(2) On 14 August 20X6 Trevose bought a new laser cutter (P-219) from Hallam Tools at a list price of $210,000. Hallam took the old laser cutter (P-104) in part exchange, with an allowance of $30,000, equal to its fair value, and Trevose paid $180,000 in cash. The register records P-219 at $180,000, the cash paid.\n(3) P-104 is still in the register, and a full year's depreciation has been charged on it for 20X6.\n(4) On your tour of the factory you could not find the hydraulic press (P-188). The production manager says it broke down in June and was sold for scrap; nothing has been recorded.\n\nAn extract from the asset register is below.",
+      table: {
+        caption: "Trevose Fabrications Co: asset register extract, plant and machinery, 31 December 20X6",
+        head: ["Code", "Description", "Date bought", "Cost ($)", "20X6 depreciation charged ($)"],
+        rows: [
+          ["P-104", "Laser cutter (old)", "1 January 20X3", "150,000", "30,000"],
+          ["P-176", "CNC lathe", "1 January 20X4", "120,000", "24,000"],
+          ["P-188", "Hydraulic press", "1 July 20X2", "60,000", "12,000"],
+          ["P-219", "Laser cutter (new)", "14 August 20X6", "180,000", "12,000"],
+          ["P-221", "Spray booth", "3 November 20X6", "48,000", "1,600"]
+        ]
+      },
+      items: [
+        {
+          id: "mtq-d4-03-1", type: "num", marks: 2, diff: 2,
+          stem: "Calculate the depreciation charge for 20X6 that the auditor should expect on the new laser cutter (P-219), measured at its correct cost. Give your answer in $.",
+          answer: { value: 17500, dp: 0, unit: "$" },
+          steps: [
+            "Correct cost = cash 180,000 + part-exchange allowance 30,000 = $210,000.",
+            "Annual charge = 210,000 ÷ 5 = $42,000; monthly = $3,500.",
+            "Months: August (in full) to December = 5; charge = 5 x 3,500 = $17,500."
+          ],
+          why: "Cost is the fair value of all the consideration, cash plus the old asset, and the policy charges a full month in August. Trevose charged $12,000: four months on $180,000.",
+          rev: []
+        },
+        {
+          id: "mtq-d4-03-2", type: "mc", marks: 2, diff: 3,
+          stem: "What gain or loss on the disposal of the old laser cutter (P-104) should the auditor expect?",
+          options: ["Loss of $10,000", "Loss of $12,500", "Loss of $30,000", "Gain of $30,000"],
+          answer: 1,
+          wrong: { 0: "This charges depreciation for August as well, but the policy makes no charge in the month of disposal.", 2: "This leaves out the seven months' depreciation for 20X6 up to the disposal.", 3: "This treats the whole allowance as a gain, ignoring the carrying amount." },
+          why: "Depreciation is $30,000 a year ($2,500 a month): 3 years to 31 December 20X5 = $90,000, plus January to July 20X6 = $17,500. Carrying amount 150,000 − 107,500 = $42,500; proceeds $30,000 give a loss of $12,500.",
+          rev: []
+        },
+        {
+          id: "mtq-d4-03-3", type: "mc", marks: 2, diff: 2,
+          stem: "Consider these statements about the part exchange.\n1. P-219 should be recorded at a cost of $210,000.\n2. P-104 should stay in the register until it is fully depreciated.\n3. Agreeing the allowance to Hallam's invoice and the $180,000 to the bank statement tests the cost of P-219.\nWhich of the statements are correct?",
+          options: ["1 only", "3 only", "1 and 3 only", "1, 2 and 3"],
+          answer: 2,
+          wrong: { 0: "Statement 3 is also correct: the invoice and bank statement are the evidence of both parts of the cost.", 1: "Statement 1 is also correct: cost includes the fair value of the asset given up.", 3: "Statement 2 is wrong: P-104 left the business in August and must be removed then." },
+          why: "IAS 16 measures P-219 at the fair value of the consideration, $180,000 + $30,000. P-104 was disposed of in August, so it is removed and a loss recognised; the invoice and bank statement support the cost.",
+          rev: []
+        },
+        {
+          id: "mtq-d4-03-4", type: "mr", marks: 2, diff: 2,
+          stem: "Which TWO procedures should the auditor perform on the hydraulic press (P-188) in fact (4)?",
+          options: ["Inspect the scrap dealer's paperwork and agree any proceeds to the cash book and bank statement", "Trace P-188 from the factory floor to the register to test completeness", "Check P-188 is removed from the register and recalculate the loss on disposal recorded in 20X6", "Obtain a written representation from the directors that P-188 still exists"],
+          answer: [0, 2],
+          wrong: { 1: "The press is not on the floor, and floor-to-register tests completeness, not whether a listed asset still exists.", 3: "The tour and the manager's account point the other way; a representation cannot outweigh that evidence." },
+          why: "The press appears to have been disposed of in June: the auditor obtains evidence of the disposal and proceeds, and checks it is removed, with depreciation stopped and the loss recognised, so that PPE is not overstated.",
+          rev: []
+        },
+        {
+          id: "mtq-d4-03-5", type: "mc", marks: 2, diff: 1,
+          stem: "Selecting P-188 from the asset register and looking for it in the factory tests the ________ of plant and machinery.\nWhich word(s) correctly complete this sentence?",
+          options: ["completeness", "rights and obligations", "classification", "existence"],
+          answer: 3,
+          wrong: { 0: "Completeness is tested the other way, from the asset on site to the register.", 1: "Rights are tested by documents of title, such as purchase invoices.", 2: "Classification is about capital and revenue items and the right category." },
+          why: "Testing from the register to the physical asset shows whether recorded assets really exist; failing to find P-188 is evidence that PPE is overstated.",
+          rev: []
+        }
+      ],
+      rev: []
+    },
+    {
+      id: "mtq-d4-04", area: "d", o: ["d4a"],
+      scenario: "You are auditing receivables at Elverton Supplies Co, a wholesaler of catering packaging, for the year ended 30 September 20X6. Trade receivables are $3.84m and materiality is $95,000. You sent positive confirmation requests to 40 customers; those with exceptions are shown in the table below. You have also noted:\n(1) Elverton buys most of its stock from Corlan Packaging. Their agreement gives Elverton a rebate of 2% on purchases above the first $4m in each year to 30 September, paid by credit note in December. Purchases from Corlan in the year were $5.2m, and Elverton has recorded a rebate receivable of $104,000.\n(2) In August a burst pipe damaged inventory costing $160,000. Elverton has claimed $160,000 from its insurer and recognised a receivable for that amount.\n(3) The insurance policy carries an excess of $10,000 on each claim.\n(4) The insurer's loss adjuster inspected the damage in September; the insurer has not yet replied.",
+      table: {
+        caption: "Elverton Supplies Co: receivables confirmations with exceptions, 30 September 20X6",
+        head: ["Customer", "Ledger balance ($)", "Reply ($)", "Customer's comment"],
+        rows: [
+          ["Brightwater Cafés", "48,900", "40,100", "$8,800 paid on 29 September"],
+          ["Dunmore Leisure", "35,200", "No reply", "–"],
+          ["Fenwick Events", "27,600", "15,600", "$12,000 of goods returned damaged in September"],
+          ["Garth Hospitality", "19,300", "No reply", "–"]
+        ]
+      },
+      items: [
+        {
+          id: "mtq-d4-04-1", type: "match", marks: 2, diff: 2,
+          stem: "What does each difference most likely represent, before further work is done?",
+          rows: ["Brightwater Cafés: $8,800", "Fenwick Events: $12,000"],
+          cols: ["A timing difference", "A possible overstatement of receivables"],
+          answer: [0, 1],
+          why: "Cash sent on 29 September may reach Elverton after the year end: agree it to the October bank statement. Goods returned in September with no credit note recorded suggest the balance and revenue are overstated: inspect the returns note and credit notes.",
+          rev: []
+        },
+        {
+          id: "mtq-d4-04-2", type: "mc", marks: 2, diff: 1,
+          stem: "For Dunmore Leisure and Garth Hospitality, which did not reply, the auditor should ________.\nWhich words correctly complete this sentence?",
+          options: ["test after-date cash, then invoices and dispatch notes", "send negative requests and treat silence as agreement", "propose writing both balances off as misstated", "ask the sales director to confirm both balances"],
+          answer: 0,
+          wrong: { 1: "Silence after a positive request gives no evidence; switching to negative requests does not help.", 2: "No reply is not evidence of misstatement; alternative procedures come first.", 3: "The sales director is not independent of the balances; this gives weak internal evidence." },
+          why: "ISA 505 requires alternative procedures for non-replies: cash received after the year end for the balance, and for unpaid items the invoices, customer orders and dispatch notes signed by the customer.",
+          rev: []
+        },
+        {
+          id: "mtq-d4-04-3", type: "mc", marks: 2, diff: 2,
+          stem: "By how much is the rebate receivable from Corlan Packaging overstated?",
+          options: ["$0", "$24,000", "$80,000", "$104,000"],
+          answer: 2,
+          wrong: { 0: "This takes 2% of all purchases, but the rebate applies only above the first $4m.", 1: "$24,000 is the rebate due, not the overstatement.", 3: "This treats the whole receivable as wrong, though $24,000 is due." },
+          why: "Rebate due = 2% x (5.2m − 4.0m) = $24,000. Elverton recorded 2% x $5.2m = $104,000, so the receivable is overstated by $80,000. The auditor agrees the terms to the agreement and the amount to the December credit note.",
+          rev: []
+        },
+        {
+          id: "mtq-d4-04-4", type: "mc", marks: 2, diff: 3,
+          stem: "Consider these statements about the insurance claim receivable.\n1. It should be recognised only if recovery is virtually certain.\n2. Even if the insurer accepts the claim in full, the receivable cannot exceed $150,000.\n3. A written representation from the directors would be sufficient evidence of the amount.\nWhich of the statements are correct?",
+          options: ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"],
+          answer: 1,
+          wrong: { 0: "Statement 2 is also correct: the $10,000 excess is never recovered.", 2: "Statement 3 is wrong, and statement 1 is correct.", 3: "Statement 3 is wrong: evidence from the insurer is available, so a representation is not sufficient." },
+          why: "IAS 37 recognises a reimbursement only when virtually certain, and the excess caps recovery at $160,000 − $10,000 = $150,000. The insurer's acceptance and later payment are the evidence; a representation cannot replace them.",
+          rev: []
+        },
+        {
+          id: "mtq-d4-04-5", type: "mr", marks: 2, diff: 2,
+          stem: "Which TWO procedures give the best evidence on the insurance claim receivable?",
+          options: ["Read correspondence with the insurer and the loss adjuster's report for acceptance and the amount", "Send a confirmation request to Elverton's lawyers about the claim", "Agree the $160,000 to the cost of the damaged inventory in the inventory records", "Agree any amount received from the insurer after the year end to the bank statement"],
+          answer: [0, 3],
+          wrong: { 1: "Lawyers are not involved in an insurance claim and cannot say what the insurer will pay.", 2: "The cost shows the loss, not the amount the insurer will pay, which is reduced by the excess." },
+          why: "Third-party evidence from the insurer, its letters and its adjuster's report, shows whether and how much it will pay, and cash received after the year end proves recovery.",
+          rev: []
+        }
+      ],
+      rev: []
+    },
+    {
+      id: "mtq-d4-05", area: "d", o: ["d4b", "d4c"],
+      scenario: "You are planning the audit of Morland Hardware Co, a distributor of hand tools with three warehouses, for the year ended 31 May 20X7. Inventory at standard cost is $6.4m and materiality is $300,000. Morland does not count its inventory at the year end. Instead:\n(1) It keeps perpetual inventory records, and the inventory controller sets a schedule so that every line is counted at least twice a year and high-value lines every month.\n(2) Counts are made by pairs of warehouse staff; one of each pair works in the warehouse being counted. Differences of more than 5% of a line's book quantity are investigated by the inventory controller, who adjusts the records.\n(3) At the interim audit in February you found that net adjustments reducing the records in the year to date were $210,000, against $40,000 in the whole of last year.\n(4) Inventory is valued at standard costs last updated in June 20X5. Supplier prices have since risen, and the costing system shows large adverse purchase price variances; the purchasing manager estimates that actual costs are now about 6% above standard on every line.",
+      items: [
+        {
+          id: "mtq-d4-05-1", type: "mr", marks: 2, diff: 2,
+          stem: "Which TWO conditions must be met for the auditor to rely on Morland's continuous counts instead of a full count at the year end?",
+          options: ["Every line is counted at least once in the year, under an adequate schedule", "Each count is attended by a member of the external audit team", "Count differences are investigated and the records corrected promptly", "Counts are made by staff who work in the warehouse being counted"],
+          answer: [0, 2],
+          wrong: { 1: "The auditor attends some counts to test them, not every one.", 3: "Counters from the same warehouse are not independent; this is a weakness, not a condition." },
+          why: "Continuous counting replaces a year-end count only if the perpetual records are reliable: all lines counted over the year, and differences investigated and corrected, so that book quantities at the year end can be trusted.",
+          rev: []
+        },
+        {
+          id: "mtq-d4-05-2", type: "mc", marks: 2, diff: 2,
+          stem: "Consider these procedures for the interim audit.\n1. Attend one of the scheduled counts, observe it and make test counts from records to floor and from floor to records.\n2. Inspect a sample of count records for the inventory controller's approval of the adjustments made.\n3. Rely on the counts without further work at the year end, as they were tested at the interim audit.\nWhich of the procedures are appropriate?",
+          options: ["1 and 2 only", "1 and 3 only", "2 and 3 only", "1, 2 and 3"],
+          answer: 0,
+          wrong: { 1: "Procedure 3 is wrong: the period from February to the year end still needs work, such as comparing records with counts and testing cut-off.", 2: "Procedure 3 is wrong, and procedure 1 is appropriate.", 3: "Procedure 3 is wrong, so all three cannot be appropriate." },
+          why: "Attending counts and inspecting evidence that adjustments were approved test whether the system works. Controls tested at the interim need roll-forward work to the year end, so procedure 3 is not enough.",
+          rev: []
+        },
+        {
+          id: "mtq-d4-05-3", type: "mc", marks: 2, diff: 2,
+          stem: "What does the rise in adjustments in fact (3) most suggest for the audit?",
+          options: ["Inventory at the year end is overstated by $210,000", "The standard costs need to be updated", "The perpetual records may be unreliable, so more test counts or a full year-end count may be needed", "Control risk over the recording of receipts and dispatches has fallen"],
+          answer: 2,
+          wrong: { 0: "The adjustments have already reduced the records; they do not measure the year-end error.", 1: "Adjustments to quantities say nothing about the cost per unit.", 3: "Large and rising differences point to weaker, not stronger, recording." },
+          why: "Large and growing count differences suggest receipts and dispatches are not recorded accurately, so year-end book quantities may be wrong. The auditor may extend test counts or ask for a full count at the year end.",
+          rev: []
+        },
+        {
+          id: "mtq-d4-05-4", type: "num", marks: 2, diff: 2,
+          stem: "Using the purchasing manager's estimate in fact (4), and assuming net realisable value is above actual cost on every line, by how much is inventory at standard cost understated against actual cost? Give your answer in $.",
+          answer: { value: 384000, dp: 0, unit: "$" },
+          steps: [
+            "Actual cost is 6% above standard on every line.",
+            "Understatement = 6,400,000 x 6% = $384,000.",
+            "Check: 6,400,000 x 1.06 = 6,784,000; 6,784,000 − 6,400,000 = $384,000."
+          ],
+          why: "With NRV above actual cost, inventory should be at actual cost. Standards 6% below actual understate inventory by $384,000, above materiality of $300,000, so the standards do not approximate cost.",
+          rev: []
+        },
+        {
+          id: "mtq-d4-05-5", type: "mc", marks: 2, diff: 2,
+          stem: "The adverse purchase price variances suggest that the standard costs are ________ than actual cost, so inventory at standard cost may be ________.\nWhich words correctly complete this sentence?",
+          options: ["higher ... overstated", "lower ... overstated", "higher ... understated", "lower ... understated"],
+          answer: 3,
+          wrong: { 0: "An adverse price variance means actual cost exceeded standard, so standards are lower, not higher.", 1: "If standards are below actual cost, inventory at standard is understated, not overstated.", 2: "Higher standards would give favourable, not adverse, price variances." },
+          why: "An adverse purchase price variance arises when actual price exceeds standard. Standards below actual cost understate inventory and overstate cost of sales, so IAS 2's 'approximates cost' condition may fail.",
+          rev: []
+        }
+      ],
+      rev: []
     }
   ],
   cr: [
@@ -2417,6 +2726,142 @@
         }
       ],
       rev: ["solve", "fact"]
+    },
+    {
+      id: "cr-d4-04", area: "d", o: ["d4b", "d4c", "d4d", "d4h"],
+      scenario: "You are an audit senior at Brennock & Hale and are auditing Calderbrook Engineering Co, a maker of industrial pumps, for the year ended 30 June 20X7. The interim audit is taking place in April 20X7 and the final audit will start in August. Draft profit before tax is $3.4m (20X6: $2.9m) and materiality is $170,000.\n\nInventory. Calderbrook does not count its inventory at the year end. It keeps perpetual inventory records and a team of two counters from the finance department, who do not work in the stores, counts lines on a rolling schedule: every line at least once a year and high-value parts every month. Differences are investigated by the stores manager, and adjustments to the records are approved by the financial controller. Finished pumps are valued at standard cost. The standards were set in July 20X6 and are meant to be reviewed every six months; production overheads are absorbed on normal capacity.\n\nPurchases and expenses. Purchases of materials and other expenses for the year are $14.6m (20X6: $12.9m). Goods received at the stores are recorded on pre-numbered goods received notes (GRNs), and purchase ledger clerks match each invoice to its order and GRN before it is posted. Calderbrook changed its main steel supplier in January 20X7.\n\nDirectors' bonuses. Each of the four executive directors is entitled under his or her service contract to an annual bonus of 5% of profit before tax and before the bonuses, above $2m. The remuneration committee approved the scheme in July 20X6. Bonuses of $280,000 have been accrued and will be paid in September 20X7. Directors' remuneration must be disclosed in the financial statements.",
+      items: [
+        {
+          id: "cr-d4-04-1", type: "write", marks: 5, diff: 2,
+          stem: "Describe the audit procedures, both tests of controls and substantive procedures, that the auditor should perform at the interim audit on Calderbrook's continuous inventory counts, to decide whether the year-end inventory quantities can be relied on.",
+          guide: [
+            { p: "Obtain the counting schedule and check that every line is planned to be counted at least once in the year and high-value parts monthly; inspect count records to confirm the counts took place as scheduled.", m: 1 },
+            { p: "Attend one or more rolling counts and observe that the counters follow the instructions and are independent of the stores.", m: 1 },
+            { p: "During the count, select items from the records and count them on the floor (existence), and select items on the floor and trace them to the records (completeness).", m: 1 },
+            { p: "Inspect a sample of count differences for evidence that the stores manager investigated them and that the financial controller approved each adjustment (test of control).", m: 1 },
+            { p: "Review the adjustments made in the year to date for size and pattern: large or frequent adjustments suggest the perpetual records are unreliable.", m: 1 },
+            { p: "Agree a sample of approved adjustments to the perpetual records to check they were posted promptly and correctly.", m: 1 },
+            { p: "Plan year-end work: compare book quantities with recent counts, test cut-off of receipts and dispatches around 30 June, and consider asking for a full count if the records prove unreliable.", m: 1 }
+          ],
+          model: "I would obtain the counting schedule and check that it plans every line to be counted at least once in the year, with high-value parts each month, and inspect the count records to confirm counts have happened as planned. I would attend one of the rolling counts, observe that the finance department counters follow the instructions, and make test counts both from the records to the floor, for existence, and from the floor to the records, for completeness. I would inspect a sample of count differences for evidence that the stores manager investigated them and that the financial controller approved each adjustment, and agree the adjustments to the perpetual records to check they were posted promptly. I would also review the adjustments made so far in the year: large or frequent ones would suggest the records are unreliable. Finally, I would plan work for the year end, comparing book quantities with recent counts and testing cut-off around 30 June, and consider asking for a full count if the records cannot be relied on.",
+          rev: []
+        },
+        {
+          id: "cr-d4-04-2", type: "write", marks: 4, diff: 2,
+          stem: "Describe substantive procedures the auditor should perform on the valuation of Calderbrook's finished pumps, which are held at standard cost.",
+          guide: [
+            { p: "Obtain the standard cost cards for a sample of pumps and agree the material costs to recent supplier invoices, including the new steel supplier's prices.", m: 1 },
+            { p: "Agree labour hours and rates in the standards to production records and current payroll rates.", m: 1 },
+            { p: "Check that overheads absorbed are production overheads only, at normal capacity, with no selling, admin or abnormal costs.", m: 1 },
+            { p: "Review the year-end variances: large variances show the standards no longer approximate actual cost (IAS 2), so ask for them to be updated.", m: 1 },
+            { p: "Inspect evidence that the six-monthly reviews of the standards took place, for example the January 20X7 review and its approval.", m: 1 },
+            { p: "Compare the standard cost of a sample of pumps with selling prices after the year end, less costs to sell, to test that NRV is above cost.", m: 1 }
+          ],
+          model: "I would obtain the standard cost cards for a sample of finished pumps and agree the material elements to recent supplier invoices, including the new steel supplier's prices, and the labour hours and rates to production records and current payroll. I would check that the overheads absorbed are production overheads only, based on normal capacity, with no selling, administration or abnormal costs. IAS 2 allows standard cost only if it approximates actual cost, so I would review the variances at the year end and inspect evidence that the six-monthly review in January 20X7 took place: large variances would mean the standards need updating. Finally, I would compare the standard cost of a sample of pumps with selling prices achieved after the year end, less costs to sell, to check that net realisable value is above cost.",
+          rev: []
+        },
+        {
+          id: "cr-d4-04-3", type: "write", marks: 6, diff: 2,
+          stem: "Describe substantive procedures the auditor should perform to obtain sufficient and appropriate evidence over the completeness and accuracy of Calderbrook's purchases and other expenses.",
+          guide: [
+            { p: "Analytical review: compare purchases and each category of expense by month with last year and budget; investigate the 13% rise from $12.9m to $14.6m with management and agree explanations to evidence.", m: 1 },
+            { p: "Compare the gross margin and expense ratios with last year; a change could show purchases left out or recorded twice.", m: 1 },
+            { p: "Completeness: select a sample of GRNs from the year and trace them to the supplier invoice and to the purchases listing (purchase day book), not the payables ledger, which no longer shows paid invoices.", m: 1 },
+            { p: "Accuracy and occurrence: select a sample of entries in the purchases listing and agree them to the invoice, the order and the GRN, checking quantity, price and the expense code.", m: 1 },
+            { p: "Cut-off: select GRNs for goods received just before and after 30 June and check the purchase is recorded in the right period.", m: 1 },
+            { p: "Review payments and invoices received after the year end for goods and services that relate to the year, checking an accrual is recorded.", m: 1 },
+            { p: "Cast the purchases listing and agree its total to the general ledger and the draft financial statements.", m: 1 },
+            { p: "Agree the new steel supplier's statement at 30 June to the ledger and investigate differences, which could show unrecorded purchases.", m: 1 },
+            { p: "For regular expenses such as rent, perform a proof in total from the agreement and recalculate accruals and prepayments at the year end.", m: 1 }
+          ],
+          model: "I would start with analytical review, comparing purchases and each type of expense by month with last year and budget, and discussing the 13% rise from $12.9m to $14.6m with management, agreeing their explanations to evidence such as price increases from the new steel supplier. To test completeness, I would select a sample of goods received notes from across the year and trace each to the supplier's invoice and into the purchases listing; I would use the purchases listing rather than the payables ledger, because paid invoices no longer appear on the ledger at the year end. To test accuracy and occurrence, I would select entries from the purchases listing and agree them to the invoice, order and goods received note, checking the quantity, price and expense code. I would test cut-off by selecting goods received notes either side of 30 June and checking each purchase is recorded in the right year, and I would review invoices and payments after the year end for costs of the year that need accruing. I would reconcile the new steel supplier's statement to the ledger. Finally, I would cast the purchases listing and agree it to the general ledger, and for regular costs such as rent perform a proof in total and recalculate the accruals and prepayments.",
+          rev: []
+        },
+        {
+          id: "cr-d4-04-4", type: "write", marks: 5, diff: 2,
+          stem: "Describe the audit procedures the auditor should perform on the directors' bonuses of $280,000.",
+          guide: [
+            { p: "Obtain each director's service contract and agree the bonus terms: 5% of profit before tax and before bonuses, above $2m.", m: 1 },
+            { p: "Recalculate each bonus: 5% x ($3.4m − $2.0m) = $70,000 each, $280,000 for four directors.", m: 1 },
+            { p: "Agree the profit used to the final audited profit before tax and before bonuses; recalculate if audit adjustments change it.", m: 1 },
+            { p: "Inspect the remuneration committee minutes for approval of the scheme and of the year's bonuses.", m: 1 },
+            { p: "Agree the accrual of $280,000 to the ledger and check it is in current liabilities at 30 June 20X7.", m: 1 },
+            { p: "If paid before the report is signed, agree the September payments to the payroll records and bank statement.", m: 1 },
+            { p: "Agree the remuneration disclosure for each director to payroll records and the bonus workings, and check it meets the law and IFRS.", m: 1 },
+            { p: "Obtain a written representation that directors' remuneration and related party transactions disclosed are complete.", m: 1 }
+          ],
+          model: "I would obtain each director's service contract and agree the bonus terms: 5% of profit before tax and before the bonuses, above $2m. I would recalculate the bonus as 5% of $1.4m, which is $70,000 for each director and $280,000 for the four, and agree the profit used to the final audited profit before bonuses, recalculating the accrual if audit adjustments change profit. I would inspect the remuneration committee minutes to confirm the scheme and this year's bonuses were approved. I would agree the $280,000 accrual to the ledger and check it is shown in current liabilities at 30 June 20X7, and if the bonuses are paid in September before the report is signed, agree the payments to the payroll records and bank statement. I would agree the disclosure of each director's remuneration to the payroll records and the bonus workings, checking it meets the legal and IFRS requirements, and obtain a written representation that the remuneration and related party disclosures are complete.",
+          rev: []
+        }
+      ],
+      rev: []
+    },
+    {
+      id: "cr-d4-05", area: "d", o: ["d4a", "d4f", "d2e"],
+      scenario: "You are an audit senior at Ashdown Pell and are auditing Lowther Garden Centres Co, which runs eight garden centres, for the year ended 31 December 20X6. Draft profit before tax is $2.8m, total assets $19.5m and materiality is $140,000.\n\nTrade discount receivable. Lowther buys most of its plants from Ashgrove Nurseries. Their agreement gives Lowther a discount of 4% on all purchases in a calendar year once purchases in that year exceed $3m, settled by a credit note issued in March of the following year. Purchases from Ashgrove in 20X6 were $3.6m, and Lowther has recorded a receivable of $144,000 within other receivables.\n\nInsurance claim. In October a storm destroyed a glasshouse at the Kendal centre, with a carrying amount of $95,000, and plants costing $60,000. Lowther claimed $175,000 from its insurer for the cost of rebuilding and the plants, and has recognised a receivable of $175,000. In December the insurer wrote accepting the claim in principle, but the amount is still being agreed with its loss adjuster.\n\nDelivery vans. In August 20X6 Lowther replaced its six delivery vans. The dealer gave a part-exchange allowance for each old van and Lowther paid the balance in cash. The new vans are recorded at the cash paid and the old vans have been removed from the register. Vans are depreciated straight line over four years, with a full month's charge in the month of purchase and none in the month of disposal.\n\nThe audit junior has drafted some procedures, set out in requirement (d).",
+      items: [
+        {
+          id: "cr-d4-05-1", type: "write", marks: 5, diff: 2,
+          stem: "Describe substantive procedures the auditor should perform on the trade discount receivable from Ashgrove Nurseries.",
+          guide: [
+            { p: "Obtain the signed agreement with Ashgrove and agree the 4% rate, the $3m threshold and that the discount applies to all purchases in the calendar year.", m: 1 },
+            { p: "Agree purchases from Ashgrove of $3.6m to the purchase ledger and to Ashgrove's statement, confirming the threshold was passed.", m: 1 },
+            { p: "Recalculate the discount: 4% x $3.6m = $144,000, and agree it to the amount recorded.", m: 1 },
+            { p: "Obtain a confirmation from Ashgrove of the discount due, or agree it to the supplier's statement.", m: 1 },
+            { p: "Inspect the credit note issued by Ashgrove in March 20X7, if received before the report is signed, and agree its amount.", m: 1 },
+            { p: "Consider recoverability: check Ashgrove's ability to issue the credit, for example any dispute or financial difficulty in correspondence.", m: 1 },
+            { p: "Check the discount is deducted from the cost of purchases, and that the part relating to plants still in inventory reduces inventory cost (IAS 2).", m: 1 }
+          ],
+          model: "I would obtain the signed agreement with Ashgrove and agree the 4% rate, the $3m threshold and the fact that the discount then applies to all purchases in the calendar year. I would agree the purchases of $3.6m to the purchase ledger and to Ashgrove's statement to confirm the threshold was passed, and recalculate the discount as 4% of $3.6m, which is $144,000, agreeing it to the receivable. I would ask Ashgrove to confirm the discount due, or agree it to its statement, and if the credit note issued in March 20X7 has been received before the report is signed, I would inspect it and agree the amount. I would read correspondence with Ashgrove for any dispute that could affect recovery. Finally, I would check the discount has been deducted from the cost of purchases, with the part relating to plants still held at the year end deducted from the cost of inventory, as IAS 2 requires.",
+          rev: []
+        },
+        {
+          id: "cr-d4-05-2", type: "write", marks: 4, diff: 2,
+          stem: "Describe substantive procedures the auditor should perform on the insurance claim receivable.",
+          guide: [
+            { p: "Read the insurer's letter of December accepting the claim in principle, and any later correspondence, for the amount it is prepared to pay.", m: 1 },
+            { p: "Inspect the insurance policy to check the storm damage is covered and note any excess or limit that reduces the amount receivable.", m: 1 },
+            { p: "Agree the claim to supporting evidence: rebuilding quotes or invoices, and the cost of the plants to inventory records.", m: 1 },
+            { p: "Read the loss adjuster's report, if available, and compare its figure with the $175,000 recognised.", m: 1 },
+            { p: "Agree any cash received from the insurer after the year end to the bank statement.", m: 1 },
+            { p: "As the amount is not agreed, check only the amount that is virtually certain is recognised (IAS 37); discuss the excess over that with management as a possible misstatement.", m: 1 },
+            { p: "Check the glasshouse has been removed from PPE (or impaired) and the plants written off separately, not netted against the receivable.", m: 1 }
+          ],
+          model: "I would read the insurer's letter of December accepting the claim in principle, and any later correspondence or the loss adjuster's report, to see what amount the insurer is prepared to pay. I would inspect the policy to check that storm damage is covered and whether an excess or limit reduces the amount receivable. I would agree the claim to rebuilding quotes or invoices and to the cost of the plants in the inventory records. Because the amount is not yet agreed, IAS 37 allows only the amount that is virtually certain to be recognised, so I would discuss with management any part of the $175,000 the insurer has not accepted, as a possible misstatement. I would agree any cash received after the year end to the bank statement, and check that the glasshouse has been removed from property, plant and equipment and the plants written off, rather than netted against the receivable.",
+          rev: []
+        },
+        {
+          id: "cr-d4-05-3", type: "write", marks: 6, diff: 2,
+          stem: "Describe substantive procedures the auditor should perform on the new delivery vans and the disposal of the old vans, including their depreciation.",
+          guide: [
+            { p: "Obtain the dealer's invoices for the new vans and agree the full price and the part-exchange allowance for each old van.", m: 1 },
+            { p: "Agree the cash paid to the cash book and bank statement.", m: 1 },
+            { p: "The new vans should be recorded at the fair value of the consideration (cash plus the allowance), so recording them at the cash paid understates PPE: quantify and record the misstatement.", m: 1 },
+            { p: "Check the allowances are close to the old vans' fair value, for example against trade price guides, as the allowance is their disposal proceeds.", m: 1 },
+            { p: "Recalculate the gain or loss on each old van: allowance less carrying amount, with depreciation charged up to July but not in August.", m: 1 },
+            { p: "Inspect the vehicle registration documents for the new vans in Lowther's name (rights) and physically inspect a sample (existence).", m: 1 },
+            { p: "Recalculate depreciation on the new vans: correct cost over four years, five months from August to December.", m: 1 },
+            { p: "Check the old vans are removed from the register with their accumulated depreciation, and that no depreciation is charged on them after July.", m: 1 }
+          ],
+          model: "I would obtain the dealer's invoices for the new vans and agree the full price and the part-exchange allowance given for each old van, and agree the cash paid to the cash book and bank statement. Under IAS 16 the new vans should be recorded at the fair value of the consideration, the cash plus the allowance, so recording them at the cash paid understates their cost; I would quantify this and record it as a misstatement. As each allowance is also the old van's disposal proceeds, I would check it is close to fair value using trade price guides. I would check the old vans were removed from the register with their accumulated depreciation, depreciated up to July but not in August, and recalculate the gain or loss on each as the allowance less the carrying amount. For the new vans, I would inspect the registration documents in Lowther's name to confirm ownership, physically inspect a sample, and recalculate depreciation on the correct cost over four years for the five months from August to December.",
+          rev: []
+        },
+        {
+          id: "cr-d4-05-4", type: "write", marks: 5, diff: 3,
+          stem: "The audit junior has proposed: (i) obtaining a written representation from the directors that the $144,000 discount is due; (ii) inspecting the board minutes approving the van purchases, as evidence of their cost; and (iii) asking Lowther's lawyers to confirm the insurance claim. For each, explain whether it gives sufficient appropriate evidence and, where it does not, state a better procedure.",
+          guide: [
+            { p: "(i) A written representation is internal evidence, suited only to matters of judgement or where no other evidence exists; it is not sufficient for the discount.", m: 1 },
+            { p: "(i) Better: recalculate from the agreement and purchases, and obtain Ashgrove's confirmation or the March credit note.", m: 1 },
+            { p: "(ii) Board approval shows the purchase was authorised: it is a test of control, not substantive evidence of the vans' cost.", m: 1 },
+            { p: "(ii) Better: vouch the cost to the dealer's invoices (price and allowance) and the cash to the bank statement.", m: 1 },
+            { p: "(iii) Lawyers play no part in an insurance claim and cannot say what the insurer will pay.", m: 1 },
+            { p: "(iii) Better: read the insurer's correspondence and loss adjuster's report, and agree cash received after the year end.", m: 1 }
+          ],
+          model: "A written representation that the discount is due is internal evidence from the directors. Representations are appropriate only where judgement or intent is involved or no other evidence exists, and here the agreement, Ashgrove's records and the March credit note are available, so it is not sufficient. The auditor should instead recalculate the discount from the agreement and purchases and obtain Ashgrove's confirmation or the credit note. Inspecting board minutes that approve the van purchases shows the purchases were authorised, which is a test of control; it does not prove what the vans cost. The cost should be vouched to the dealer's invoices, showing the price and allowances, and the cash agreed to the bank statement. Asking Lowther's lawyers about the insurance claim is not useful, as lawyers are not party to it and cannot say what the insurer will pay. The auditor should read the insurer's correspondence and the loss adjuster's report and agree any cash received after the year end.",
+          rev: []
+        }
+      ],
+      rev: []
     }
   ]
 };

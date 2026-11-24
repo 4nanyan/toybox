@@ -60,7 +60,9 @@
         { h: "Funeral expenses", t: "Deduct **reasonable funeral expenses**. Costs of administering the estate after death, such as legal and probate fees, are **not** deductible." },
         { h: "Exempt legacies", t: "Legacies to a **spouse or civil partner** are exempt, whatever their size. Legacies to anyone else, children included, are chargeable. What is left is the chargeable estate." },
         { h: "Bands for the estate", t: "Set the residence nil rate band (if the home goes to direct descendants) first, then the nil rate band left after **gross chargeable transfers in the seven years before death**." },
-        { h: "Tax", t: "The chargeable estate above the bands is taxed at **40%**. There is no taper relief and no annual exemption on the death estate." }
+        { h: "Tax", t: "The chargeable estate above the bands is taxed at **40%**. There is no taper relief and no annual exemption on the death estate." },
+        { h: "Only enforceable debts", t: "A debt is deducted only if it is **legally enforceable**. A **promise** to pay someone, made without receiving anything in return, is not, so it is **not deducted**." },
+        { h: "Mortgages and savings", t: "Repayment and interest-only mortgages are deducted; an **endowment mortgage** is not, as its policy repays it at death. **ISAs** and **NS&I** savings, though free of income tax, are **in the estate**." }
       ],
       visual: {
         kind: "flow", title: "From assets to tax on the estate",
@@ -94,7 +96,10 @@
         { wrong: "Probate and legal fees reduce the estate.", right: "Only debts owed at death and reasonable funeral costs are deducted." },
         { wrong: "The annual exemption reduces the estate.", right: "Annual exemptions apply only to lifetime gifts." },
         { wrong: "A legacy to a child is exempt.", right: "Only legacies to a spouse or civil partner are exempt." },
-        { wrong: "Lifetime gifts do not affect the estate's tax.", right: "Chargeable gifts in the seven years before death use up the nil rate band first." }
+        { wrong: "Lifetime gifts do not affect the estate's tax.", right: "Chargeable gifts in the seven years before death use up the nil rate band first." },
+        { wrong: "ISAs and NS&I savings are left out of the estate.", right: "They are exempt from income tax only: include them at their value at death." },
+        { wrong: "Deduct an endowment mortgage from the home.", right: "The endowment policy repays it at death, so it is not deducted; other mortgages are." },
+        { wrong: "A promise to give money is a debt of the estate.", right: "A promise made for nothing in return is not legally enforceable, so it is not deducted." }
       ],
       check: {
         q: "Which of these reduces the chargeable death estate?",

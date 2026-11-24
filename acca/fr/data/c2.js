@@ -5,11 +5,11 @@
       tldr: "Ratios turn the statements into comparable measures of profitability, liquidity, efficiency, gearing and investor return.",
       icon: "chart",
       points: [
-        { h: "Return on capital employed", t: "**ROCE = operating profit ÷ capital employed x 100**. Capital employed is **equity plus non-current borrowings** (total assets less current liabilities gives the same answer when there are no other non-current liabilities)." },
-        { h: "Margins and turnover", t: "**Gross margin** = gross profit ÷ revenue; **operating margin** = operating profit ÷ revenue. **Net asset turnover** = revenue ÷ capital employed, in times. Operating margin x net asset turnover = ROCE." },
+        { h: "Return on capital employed", t: "**ROCE = profit before financing and income taxes ÷ capital employed x 100** (the IFRS 18 subtotal ACCA marks). Capital employed is **equity plus non-current borrowings**." },
+        { h: "Margins and turnover", t: "**Gross margin** = gross profit ÷ revenue; **operating margin** = operating profit ÷ revenue. **Net asset turnover** = revenue ÷ capital employed, in times. With no investing income, operating margin x net asset turnover = ROCE." },
         { h: "Liquidity", t: "**Current ratio** = current assets ÷ current liabilities. **Quick ratio** leaves out inventory: (current assets − inventory) ÷ current liabilities. Both are written as x:1." },
         { h: "Working capital days", t: "**Inventory holding period** = inventory ÷ cost of sales x 365. **Receivables collection period** = trade receivables ÷ revenue x 365. **Payables payment period** = trade payables ÷ cost of sales x 365 (purchases if given)." },
-        { h: "Gearing", t: "Debt is **interest-bearing borrowing**: loans, loan notes, lease liabilities. Gearing is **debt ÷ equity** or **debt ÷ (debt + equity)**, x 100. State which you use; overdrafts are often left out unless they are long-standing." },
+        { h: "Gearing", t: "Debt is **interest-bearing borrowing**: loans, loan notes, lease liabilities. Gearing is **debt ÷ equity** or **debt ÷ (debt + equity)**, x 100. When the requirement gives a formula, **use that one**: another earns no marks." },
         { h: "Interest cover", t: "**Interest cover = operating profit ÷ finance costs**, in times: how many times the interest is earned. A low cover means a small fall in profit could leave interest unpaid." },
         { h: "Investor ratios", t: "**P/E ratio** = share price ÷ earnings per share: what the market pays for $1 of earnings. **Dividend cover** = earnings per share ÷ dividend per share. **Dividend yield** = dividend per share ÷ share price x 100." },
         { h: "Say what it measures", t: "Each ratio answers one question: is the business **profitable** (ROCE, margins), **efficient** (turnover, days), **liquid** (current, quick) and **safe** for lenders (gearing, interest cover)? Name the question, not just the number." }
@@ -18,7 +18,7 @@
         kind: "compare", title: "The FR ratio set",
         cols: ["Formula", "Shown as", "Asks"],
         rows: [
-          { h: "ROCE", cells: ["Operating profit ÷ (equity + debt)", "%", "Return on long-term capital"] },
+          { h: "ROCE", cells: ["Profit before financing and income taxes ÷ (equity + debt)", "%", "Return on long-term capital"] },
           { h: "Operating margin", cells: ["Operating profit ÷ revenue", "%", "Profit kept from each $1 of sales"] },
           { h: "Net asset turnover", cells: ["Revenue ÷ (equity + debt)", "Times", "Sales from each $1 of capital"] },
           { h: "Current and quick", cells: ["Current assets (less inventory) ÷ current liabilities", "x:1", "Can short-term debts be paid?"] },
@@ -28,7 +28,7 @@
         ]
       },
       terms: [
-        { t: "Return on capital employed", d: "Operating profit as a percentage of the long-term capital (equity plus non-current borrowings) used to earn it." },
+        { t: "Return on capital employed", d: "Profit before financing and income taxes as a percentage of the long-term capital (equity plus non-current borrowings) used to earn it." },
         { t: "Capital employed", d: "Equity plus non-current borrowings, equal to total assets less current liabilities when there are no other long-term liabilities." },
         { t: "Net asset turnover", d: "Revenue divided by capital employed: the sales produced by each $1 of long-term capital." },
         { t: "Operating profit margin", d: "Operating profit as a percentage of revenue." },
@@ -36,7 +36,7 @@
         { t: "Dividend cover", d: "Earnings per share divided by dividend per share: how many times the dividend could be paid from the year's earnings." }
       ],
       example: {
-        scenario: "Lorimer Co ($'000): revenue 25,000; cost of sales 17,500; operating profit 3,000; finance costs 500; equity 15,000; loan notes 5,000; inventory 2,800; trade receivables 3,600; cash 400; trade payables 2,900; other current liabilities 1,100. Use closing figures and 365 days.",
+        scenario: "Lorimer Co ($'000): revenue 25,000; cost of sales 17,500; operating profit 3,000 (no investing income, so profit before financing and income taxes is also 3,000); finance costs 500; equity 15,000; loan notes 5,000; inventory 2,800; trade receivables 3,600; cash 400; trade payables 2,900; other current liabilities 1,100. Use closing figures and 365 days.",
         steps: [
           "Capital employed = 15,000 + 5,000 = 20,000. ROCE = 3,000 ÷ 20,000 x 100 = 15.0%.",
           "Operating margin = 3,000 ÷ 25,000 x 100 = 12.0%. Net asset turnover = 25,000 ÷ 20,000 = 1.25 times. Check: 12.0% x 1.25 = 15.0%.",
@@ -48,12 +48,14 @@
         answer: "ROCE 15.0% (margin 12.0% x turnover 1.25), gross margin 30.0%, current ratio 1.70:1, quick ratio 1.00:1, days 58 / 53 / 60, gearing 33.3%, interest cover 6.0 times."
       },
       traps: [
-        { wrong: "ROCE uses profit before tax.", right: "Use operating profit (before interest), as capital employed includes the debt the interest is paid on." },
+        { wrong: "ROCE uses profit before tax.", right: "Use profit before financing and income taxes, as capital employed includes the debt the interest is paid on." },
+        { wrong: "ROCE always uses operating profit.", right: "It uses profit before financing and income taxes: investment income and a share of an associate's profit are added below operating profit." },
+        { wrong: "Any gearing formula will do if I say which.", right: "Use the formula the requirement gives; a different one scores nothing, even if worked correctly." },
         { wrong: "Receivables days divide by cost of sales.", right: "Receivables are at selling price, so divide by revenue; inventory and payables are at cost, so use cost of sales." },
         { wrong: "Trade payables count as debt in gearing.", right: "Gearing counts interest-bearing borrowing only." },
         { wrong: "P/E is earnings per share ÷ share price.", right: "That is the earnings yield; P/E is share price ÷ EPS." }
       ],
-      check: { q: "Operating margin is 8% and net asset turnover is 2.5 times. What is ROCE?", options: ["10.5%", "20.0%", "3.2%"], answer: 1, why: "ROCE = operating margin x net asset turnover = 8% x 2.5 = 20%." }
+      check: { q: "A company with no investing income has an operating margin of 8% and net asset turnover of 2.5 times. What is ROCE?", options: ["10.5%", "20.0%", "3.2%"], answer: 1, why: "ROCE = operating margin x net asset turnover = 8% x 2.5 = 20%." }
     },
     c2b: {
       cap: "Interpreting ratios",
@@ -96,7 +98,9 @@
       traps: [
         { wrong: "Group growth shows how well the business traded.", right: "Strip out the subsidiary bought in the year to see like-for-like growth." },
         { wrong: "A higher current ratio is always better.", right: "Too much idle cash or inventory earns nothing; the context decides." },
-        { wrong: "List every ratio's movement.", right: "Marks come from causes and consequences drawn from the scenario." }
+        { wrong: "List every ratio's movement.", right: "Marks come from causes and consequences drawn from the scenario." },
+        { wrong: "Buying a subsidiary mid-year changes the margins by itself.", right: "Margins move only if the new business earns different margins, or one-off costs (deal fees, redundancies) are charged." },
+        { wrong: "New leased stores add rent to operating costs.", right: "Under IFRS 16 the cost shows as depreciation in operating profit and interest in finance costs, not as rent." }
       ],
       check: { q: "ROCE fell while operating margin did not change. What must have happened?", options: ["Net asset turnover fell", "Gearing rose", "Gross margin rose"], answer: 0, why: "ROCE = operating margin x net asset turnover; with the margin unchanged, turnover must have fallen." }
     },
@@ -179,11 +183,11 @@
         { t: "Current cost", d: "The cost of an equivalent asset at the measurement date, including transaction costs." }
       ],
       example: {
-        scenario: "Penhale Co has capital employed of $30m at historical cost and operating profit of $4.5m. Its buildings, carried at $6m, are worth $14m; revaluing them at the start of the year would add $0.3m to the year's depreciation. Capital employed after the revaluation is the historical figure plus the surplus, less the extra depreciation.",
+        scenario: "Penhale Co has capital employed of $30m at historical cost and profit before financing and income taxes of $4.5m (it has no investing income). Its buildings, carried at $6m, are worth $14m; revaluing them at the start of the year would add $0.3m to the year's depreciation. Capital employed after the revaluation is the historical figure plus the surplus, less the extra depreciation.",
         steps: [
           "Historical cost ROCE = 4.5 ÷ 30 x 100 = 15.0%.",
           "Revaluation surplus = 14 − 6 = $8m; capital employed = 30 + 8 − 0.3 = $37.7m (the extra depreciation lowers retained earnings and the buildings).",
-          "Operating profit = 4.5 − 0.3 = $4.2m.",
+          "Profit before financing and income taxes = 4.5 − 0.3 = $4.2m.",
           "Current value ROCE = 4.2 ÷ 37.7 x 100 = 11.1%."
         ],
         answer: "At current values ROCE is 11.1%, not 15.0%: the historical figure was flattered by old property prices."
@@ -247,15 +251,15 @@
     // c2a: calculating ratios
     {
       id: "c2a-01", o: "c2a", type: "num", marks: 2, diff: 1,
-      stem: "Brannock Co's operating profit for the year was $3,240,000. Capital employed is equity plus non-current liabilities. What is Brannock's return on capital employed? Give your answer as a percentage to one decimal place.",
+      stem: "Brannock Co's profit before financing and income taxes for the year was $3,240,000. Capital employed is equity plus non-current liabilities. What is Brannock's return on capital employed? Give your answer as a percentage to one decimal place.",
       table: { caption: "Brannock Co: statement of financial position extract at the year end", head: ["Item", "$'000"], rows: [["Equity", "15,600"], ["8% loan notes (repayable in 20X9)", "4,400"], ["Current liabilities", "2,900"]] },
       answer: { value: 16.2, dp: 1, unit: "%" },
       steps: [
         "Capital employed = 15,600 + 4,400 = $20,000,000 (current liabilities are left out).",
         "ROCE = 3,240 ÷ 20,000 x 100 = 16.2%."
       ],
-      why: "ROCE compares operating profit with the long-term capital, equity plus non-current liabilities, that earned it.",
-      rev: ['solve', 'fact']
+      why: "ROCE compares profit before financing and income taxes with the long-term capital, equity plus non-current liabilities, that earned it.",
+      rev: []
     },
     {
       id: "c2a-02", o: "c2a", type: "mc", marks: 2, diff: 1,
@@ -268,14 +272,14 @@
     },
     {
       id: "c2a-03", o: "c2a", type: "num", marks: 2, diff: 2,
-      stem: "Dunmore Co's operating profit margin for the year was 12.5% and its net asset turnover was 1.6 times, both based on the same capital employed. What was its return on capital employed? Give your answer as a percentage to one decimal place.",
+      stem: "Dunmore Co has no investing income. Its operating profit margin for the year was 12.5% and its net asset turnover was 1.6 times, both based on the same capital employed. What was its return on capital employed? Give your answer as a percentage to one decimal place.",
       answer: { value: 20, dp: 1, unit: "%" },
       steps: [
         "ROCE = operating profit margin x net asset turnover.",
         "ROCE = 12.5% x 1.6 = 20.0%."
       ],
       why: "Profit ÷ capital employed = (profit ÷ revenue) x (revenue ÷ capital employed), so ROCE is the margin times the turnover.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "c2a-04", o: "c2a", type: "num", marks: 2, diff: 1,
@@ -392,12 +396,12 @@
     },
     {
       id: "c2a-15", o: "c2a", type: "mc", marks: 2, diff: 2,
-      stem: "Consider these statements. (1) Operating profit margin multiplied by net asset turnover gives return on capital employed. (2) For the same company, gearing measured as debt ÷ (debt + equity) is higher than gearing measured as debt ÷ equity. Which is correct?",
+      stem: "Consider these statements. (1) For a company with no investing income, operating profit margin multiplied by net asset turnover gives return on capital employed. (2) For the same company, gearing measured as debt ÷ (debt + equity) is higher than gearing measured as debt ÷ equity. Which is correct?",
       options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: adding equity to the denominator makes it bigger, so debt ÷ (debt + equity) is the lower figure. Statement 1 is right.", 2: "Statement 2 is wrong: debt ÷ (debt + equity) is always below debt ÷ equity when both are positive.", 3: "Statement 1 is right: (profit ÷ revenue) x (revenue ÷ capital employed) = profit ÷ capital employed." },
       why: "Margin x turnover cancels revenue, leaving profit ÷ capital employed. With debt of 40 and equity of 60, debt ÷ equity is 66.7% but debt ÷ (debt + equity) only 40%: the second measure is always the lower.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     // c2b: interpreting ratios
     {
@@ -434,12 +438,12 @@
     },
     {
       id: "c2b-04", o: "c2b", type: "mc", marks: 2, diff: 2,
-      stem: "Pelham Co's ROCE is 14%, against an industry average of 20%. Its operating profit margin is 10%, the same as the industry average. What can be concluded?",
+      stem: "Pelham Co's ROCE is 14%, against an industry average of 20%. Its operating profit margin is 10%, the same as the industry average; neither Pelham nor the companies in the average have any investing income. What can be concluded?",
       options: ["Its gross profit margin is below the industry's", "It is more highly geared than the industry", "Its operating costs are higher than the industry's", "Its net asset turnover is below the industry's"],
       answer: 3,
       wrong: { 0: "The gross margin is not given, and with the same operating margin there is no sign it differs.", 1: "Gearing does not enter ROCE, which uses profit before interest and all long-term capital.", 2: "Its operating margin equals the industry's, so its costs per $1 of sales are no higher." },
       why: "ROCE = margin x turnover. With equal margins, Pelham's turnover is 1.4 times against the industry's 2.0: it makes less revenue from each $1 of capital.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "c2b-05", o: "c2b", type: "mc", marks: 2, diff: 1,
@@ -563,14 +567,14 @@
     },
     {
       id: "c2c-03", o: "c2c", type: "num", marks: 2, diff: 2,
-      stem: "Zennor Co's operating profit of $5,200,000 includes a profit of $800,000 on the sale of its old head office. Capital employed at the year end is $27,500,000. What is its underlying ROCE, leaving out the one-off gain? Give your answer as a percentage to one decimal place.",
+      stem: "Zennor Co has no investing income. Its operating profit of $5,200,000 includes a profit of $800,000 on the sale of its old head office. Capital employed at the year end is $27,500,000. What is its underlying ROCE, leaving out the one-off gain? Give your answer as a percentage to one decimal place.",
       answer: { value: 16, dp: 1, unit: "%" },
       steps: [
         "Underlying operating profit = 5,200 − 800 = $4,400,000.",
         "Underlying ROCE = 4,400 ÷ 27,500 x 100 = 16.0%."
       ],
       why: "A profit on selling a building will not recur, so it is removed to show the return the trading business earns. Reported ROCE would be 18.9%.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "c2c-04", o: "c2c", type: "mc", marks: 2, diff: 2,
@@ -706,15 +710,15 @@
     },
     {
       id: "c2d-02", o: "c2d", type: "num", marks: 2, diff: 3,
-      stem: "Ingleby Co's operating profit at historical cost was $2,400,000 and its capital employed $18,000,000. Had it revalued its property upward by $6,000,000 at the start of the year, depreciation for the year would have been $150,000 higher. What would its ROCE have been after the revaluation? Take capital employed as the historical figure plus the revaluation surplus, less the extra depreciation. Give your answer as a percentage to one decimal place.",
+      stem: "Ingleby Co's profit before financing and income taxes at historical cost was $2,400,000 and its capital employed $18,000,000. Had it revalued its property upward by $6,000,000 at the start of the year, depreciation for the year would have been $150,000 higher. What would its ROCE have been after the revaluation? Take capital employed as the historical figure plus the revaluation surplus, less the extra depreciation. Give your answer as a percentage to one decimal place.",
       answer: { value: 9.4, dp: 1, unit: "%" },
       steps: [
-        "Operating profit = 2,400 − 150 = $2,250,000.",
+        "Profit before financing and income taxes = 2,400 − 150 = $2,250,000.",
         "Capital employed = 18,000 + 6,000 − 150 = $23,850,000 (the surplus less the extra depreciation, which reduces retained earnings and the asset).",
         "ROCE = 2,250 ÷ 23,850 x 100 = 9.4%."
       ],
       why: "The revaluation adds the surplus to equity, while the extra depreciation lowers profit: ROCE falls from 13.3% to 9.4%.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "c2d-03", o: "c2d", type: "mc", marks: 2, diff: 1,
@@ -768,7 +772,7 @@
     },
     {
       id: "c2d-08", o: "c2d", type: "num", marks: 2, diff: 3,
-      stem: "Lydford Co's capital employed is $12,000,000 at historical cost and its operating profit is $1,800,000. Its buildings, carried at $4,000,000, are worth $10,000,000; revaluing them at the start of the year would have added $150,000 to depreciation. Taking capital employed after the revaluation as $18,000,000, by how many percentage points would ROCE fall? Give your answer to one decimal place.",
+      stem: "Lydford Co's capital employed is $12,000,000 at historical cost and its profit before financing and income taxes is $1,800,000. Its buildings, carried at $4,000,000, are worth $10,000,000; revaluing them at the start of the year would have added $150,000 to depreciation. Taking capital employed after the revaluation as $18,000,000, by how many percentage points would ROCE fall? Give your answer to one decimal place.",
       answer: { value: 5.8, dp: 1, unit: "points" },
       steps: [
         "ROCE at historical cost = 1,800 ÷ 12,000 x 100 = 15.0%.",
@@ -777,7 +781,7 @@
         "Fall = 15.0 − 9.17 = 5.8 percentage points."
       ],
       why: "Old buildings at low carrying amounts flatter historical cost ROCE; at current values both the profit and the capital base change.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "c2d-09", o: "c2d", type: "mc", marks: 2, diff: 2,
@@ -1006,8 +1010,8 @@
             "Capital employed = 14,600 + 3,400 = 18,000.",
             "ROCE = 2,880 ÷ 18,000 x 100 = 16.0% (20X4: 2,940 ÷ 15,500 = 19.0%)."
           ],
-          why: "ROCE divides operating profit by capital employed, here equity plus the loan notes.",
-          rev: ['solve', 'fact']
+          why: "ROCE divides profit before financing and income taxes (here operating profit, as Tarrant has no investing income) by capital employed, here equity plus the loan notes.",
+          rev: []
         },
         {
           id: "mtq-c2-01-2", type: "mc", marks: 2, diff: 2,
@@ -1051,7 +1055,7 @@
           rev: ['solve', 'fact']
         }
       ],
-      rev: ['solve', 'fact']
+      rev: []
     }
   ],
   cr: [
@@ -1080,7 +1084,7 @@
       items: [
         {
           id: "cr-c2-01-1", type: "fill", marks: 4, diff: 1, unit: "20X5",
-          stem: "Calculate the following ratios for Hadlow Co for 20X5. Capital employed is equity plus the loan notes; debt for gearing is the loan notes only; use closing figures and a 365-day year.",
+          stem: "Calculate the following ratios for Hadlow Co for 20X5. ROCE uses profit before financing and income taxes (Hadlow has no investing income, so this is its operating profit). Capital employed is equity plus the loan notes; debt for gearing is the loan notes only; use closing figures and a 365-day year.",
           lines: [
             { t: "Return on capital employed (%, one decimal place)", gap: { value: 12.4, dp: 1 } },
             { t: "Current ratio (x:1, two decimal places)", gap: { value: 1.41, dp: 2 } },
@@ -1093,8 +1097,8 @@
             "Receivables collection period = 7,700 ÷ 46,800 x 365 = 60.1, so 60 days.",
             "Gearing = 14,000 ÷ 31,310 x 100 = 44.7%."
           ],
-          why: "ROCE uses profit before interest over long-term capital; the current ratio includes the overdraft as a current liability; receivables are compared with revenue; gearing here compares the loan notes with equity.",
-          rev: ['solve', 'fact']
+          why: "ROCE uses profit before financing and income taxes over long-term capital; the current ratio includes the overdraft as a current liability; receivables are compared with revenue; gearing here compares the loan notes with equity.",
+          rev: []
         },
         {
           id: "cr-c2-01-2", type: "fill", marks: 3, diff: 2, unit: "20X5",
@@ -1154,7 +1158,7 @@
           rev: ['solve', 'fact']
         }
       ],
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "cr-c2-02", area: "c", o: ["c2a", "c2b", "c2c"],
@@ -1176,7 +1180,7 @@
       items: [
         {
           id: "cr-c2-02-1", type: "fill", marks: 5, diff: 1, unit: "Group 20X5",
-          stem: "Calculate the following ratios for the Pelling Group for 20X5. Capital employed is total equity plus the loan notes; debt for gearing is the loan notes.",
+          stem: "Calculate the following ratios for the Pelling Group for 20X5. ROCE uses profit before financing and income taxes (the group has no investing income, so this is its operating profit). Capital employed is total equity plus the loan notes; debt for gearing is the loan notes.",
           lines: [
             { t: "Gross profit margin (%, one decimal place)", gap: { value: 29.9, dp: 1 } },
             { t: "Operating profit margin (%, one decimal place)", gap: { value: 11.9, dp: 1 } },
@@ -1192,7 +1196,7 @@
             "Gearing = 29,000 ÷ 41,800 x 100 = 69.4%."
           ],
           why: "Group ratios are worked from the consolidated figures, with the non-controlling interest included in equity and so in capital employed.",
-          rev: ['solve', 'fact']
+          rev: []
         },
         {
           id: "cr-c2-02-2", type: "fill", marks: 3, diff: 2, unit: "Pelling alone",
@@ -1245,7 +1249,7 @@
           rev: ['solve', 'fact']
         }
       ],
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "cr-c2-03", area: "c", o: ["c2a", "c2c", "c2e"],
@@ -1365,7 +1369,7 @@
       items: [
         {
           id: "cr-c2-04-1", type: "fill", marks: 4, diff: 1, unit: "20X6",
-          stem: "Calculate the following ratios for Ferrand Co for 20X6. Capital employed is equity plus loans; debt for gearing is the loans.",
+          stem: "Calculate the following ratios for Ferrand Co for 20X6. ROCE uses profit before financing and income taxes (Ferrand has no investing income, so this is its operating profit). Capital employed is equity plus loans; debt for gearing is the loans.",
           lines: [
             { t: "Return on capital employed (%, one decimal place)", gap: { value: 13.8, dp: 1 } },
             { t: "Net asset turnover (times, two decimal places)", gap: { value: 0.84, dp: 2 } },
@@ -1379,8 +1383,8 @@
             "Gearing = 15,000 ÷ 16,410 x 100 = 91.4%.",
             "Interest cover = 4,320 ÷ 900 = 4.8 times."
           ],
-          why: "Operating profit is found first from the two revenue lines and costs; the ratios then use it with capital employed, equity, debt and finance costs.",
-          rev: ['solve', 'fact']
+          why: "Operating profit, here also profit before financing and income taxes, is found first from the two revenue lines and costs; the ratios then use it with capital employed, equity, debt and finance costs.",
+          rev: []
         },
         {
           id: "cr-c2-04-2", type: "fill", marks: 4, diff: 2, unit: "20X6",
@@ -1436,7 +1440,7 @@
           rev: ['solve', 'fact']
         }
       ],
-      rev: ['solve', 'fact']
+      rev: []
     }
   ]
 };

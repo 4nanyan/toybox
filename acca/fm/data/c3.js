@@ -439,6 +439,20 @@
       wrong: { 0: "This describes the aggressive policy, not the conservative one.", 1: "A conservative policy relies less on short-term renewals, so its risk is lower.", 3: "Lower risk comes at a cost: dearer long-term funds and idle balances cut profit." },
       why: "Long-term finance is dearer and may sit idle, cutting profit, but it removes renewal and rate risk.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "c3b-15", o: "c3b", type: "mc", marks: 2, diff: 2,
+      stem: "Kembury Co has non-current assets of $12m and permanent current assets of $4m. Seasonal (fluctuating) current assets rise to $3m at the peak of the year. It is financed by equity and long-term loans totalling $14m, and uses its overdraft for everything else. Which working capital funding policy is Kembury following?",
+      options: [
+        "A conservative policy",
+        "A matching policy",
+        "A matching policy, as non-current assets use long-term funds",
+        "An aggressive policy"
+      ],
+      answer: 3,
+      wrong: { 0: "A conservative policy uses long-term funds for more than the permanent assets ($16m), covering some fluctuating assets too.", 1: "A matching policy would use exactly $16m of long-term funds, for non-current and permanent current assets.", 2: "Matching needs the permanent current assets funded long-term as well, not only the non-current assets." },
+      why: "Permanent assets total $12m + $4m = $16m, but long-term finance is only $14m, so $2m of permanent current assets and all fluctuating ones are funded short-term. Using short-term funds for permanent assets is aggressive: cheaper but riskier.",
+      rev: []
     }
   ],
   mtq: [

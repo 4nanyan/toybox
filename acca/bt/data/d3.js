@@ -803,6 +803,33 @@
       answer: [1, 0, 1, 0],
       why: "Stages of development, and slipping back when members change, are Tuckman's. Nine team roles, each with strengths and an allowable weakness, are Belbin's.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "d3c-21", o: "d3c", type: "match", marks: 2, diff: 1,
+      stem: "According to Tuckman, are the following statements about the stages of team development true or false?",
+      rows: [
+        "In the storming stage, members challenge each other's ideas and roles",
+        "In the norming stage, the team agrees how it will work together",
+        "The performing stage follows the norming stage"
+      ],
+      cols: ["True", "False"],
+      answer: [0, 0, 0],
+      why: "All three are true. Tuckman's stages are forming, storming (conflict over ideas and roles), norming (agreeing ways of working), performing and adjourning.",
+      rev: []
+    },
+    {
+      id: "d3c-22", o: "d3c", type: "mr", marks: 2, diff: 2,
+      stem: "Belbin groups team roles into action, people and thinking roles. Which TWO of the following are thinking roles?",
+      options: [
+        "Plant",
+        "Monitor evaluator",
+        "Implementer",
+        "Teamworker"
+      ],
+      answer: [0, 1],
+      wrong: { 2: "The implementer turns ideas into practical action: an action role.", 3: "The teamworker keeps the team working together smoothly: a people role." },
+      why: "Belbin's thinking roles are the plant (creative ideas), the monitor evaluator (judging options) and the specialist (expert knowledge).",
+      rev: []
     }
   ],
   mtq: [

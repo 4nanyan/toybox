@@ -1157,6 +1157,20 @@
       wrong: { 0: "Its designs are already popular; the problem lies in how the work is done.", 1: "More promotion does not stop the faults that damage reviews and cost money.", 2: "Cheaper materials could add to the faults; the costs come from rework." },
       why: "Quality means consistently meeting customers' needs first time. Poor quality causes rework, extra cost and damage to reputation, and here it is the activity where Kittering falls behind rivals.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "a8b-16", o: "a8b", type: "mr", marks: 2, diff: 2,
+      stem: "According to Porter, which TWO of the following would increase the threat of new entrants into an industry?",
+      options: [
+        "Little capital is needed to start trading",
+        "Customers are strongly loyal to existing brands",
+        "Existing firms gain few economies of scale",
+        "Existing firms hold patents on the key processes"
+      ],
+      answer: [0, 2],
+      wrong: { 1: "Brand loyalty is a barrier to entry: it lowers the threat of new entrants.", 3: "Patents keep newcomers from using the processes, so they are a barrier to entry." },
+      why: "Porter's threat of new entrants is high when barriers to entry are low. Low capital needs and few economies of scale for existing firms are low barriers; brand loyalty and patents are high barriers.",
+      rev: []
     }
   ],
   mtq: [

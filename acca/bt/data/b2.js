@@ -1448,6 +1448,46 @@
       wrong: { 0: "A low price to win a large share suits price-sensitive buyers and ample capacity, neither of which Novaro has.", 1: "Cost-plus ignores how much the early buyers are willing to pay.", 3: "No rival offers a comparable machine to match." },
       why: "Skimming sets a high launch price for keen early buyers while the product is new and protected, then lowers it as rivals arrive. Limited capacity and buyers willing to pay a premium suit it.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "b2c-17", o: "b2c", type: "match", marks: 2, diff: 1,
+      stem: "According to Anthony, are the following statements about levels of decision true or false?",
+      rows: [
+        "Strategic decisions are mostly taken by senior managers and cover the long term",
+        "Tactical decisions are about how resources are used to carry out the strategy",
+        "Operational decisions are about the day-to-day running of tasks"
+      ],
+      cols: ["True", "False"],
+      answer: [0, 0, 0],
+      why: "All three are true. Anthony's hierarchy runs from strategic (senior, long term, whole organisation) through tactical (middle managers, using resources to meet strategy) to operational (front-line, day-to-day tasks).",
+      rev: []
+    },
+    {
+      id: "b2d-18", o: "b2d", type: "match", marks: 2, diff: 2,
+      stem: "Is each of the following an advantage of centralisation?",
+      rows: [
+        "Decisions are taken close to customers, so they can be made more quickly",
+        "Junior managers gain experience by taking decisions themselves",
+        "Local managers can adapt decisions to local conditions"
+      ],
+      cols: ["Yes", "No"],
+      answer: [1, 1, 1],
+      why: "None is an advantage of centralisation; all three are advantages of decentralisation, where authority is pushed down to managers close to the work. Centralisation instead gives consistency, control and a view of the whole organisation.",
+      rev: []
+    },
+    {
+      id: "b2a-19", o: "b2a", type: "mr", marks: 2, diff: 2,
+      stem: "Corvina Engineering organises its staff into departments for design, production, sales and finance. For each new contract it forms a project team drawn from several departments, and each team member reports both to the project manager and to their own department head. Which TWO of the following are disadvantages of the structure Corvina uses for its contracts?",
+      options: [
+        "Staff may be unsure whose instructions to follow when their two managers disagree",
+        "Expertise from different departments cannot be combined on one project",
+        "Project managers and department heads may compete for the same staff's time",
+        "Departments lose all contact with the contracts their staff work on"
+      ],
+      answer: [0, 2],
+      wrong: { 1: "Combining expertise from several functions is the main advantage of a matrix structure, not a drawback.", 3: "Staff keep reporting to their department head, so the department keeps contact with the work." },
+      why: "Corvina uses a matrix structure: dual reporting lines. Its drawbacks are confusion over whose instructions come first and conflict between project and functional managers over resources.",
+      rev: []
     }
   ],
   mtq: [

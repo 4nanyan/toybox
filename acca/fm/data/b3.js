@@ -766,6 +766,30 @@
       ],
       why: "Commercial paper is a discount instrument: the face value repaid at maturity is the cash received plus the investors' return on it for 120 days.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "b3a-16", o: "b3a", type: "mr", marks: 2, diff: 2,
+      stem: "A new treasury assistant at Orlesk Co has listed the services she thinks the money markets provide, ahead of a meeting with the company's bank. Her manager points out that two items on the list belong elsewhere: to the capital markets, or to banks acting as intermediaries for households. Which TWO of the following are NOT functions of the money markets?",
+      options: [
+        "Giving companies and governments short-term liquidity",
+        "Raising long-term equity finance for a new factory",
+        "Financing trade through bills of exchange and acceptances",
+        "Providing 25-year loans to households to buy homes",
+        "Helping to manage interest rate and currency risk"
+      ],
+      answer: [1, 3],
+      wrong: { 0: "Short-term borrowing and lending, overnight to a year, is the money markets' main function.", 2: "Bills of exchange and banker's acceptances are money market instruments for financing trade.", 4: "Forwards, FRAs and other derivatives used in the money markets help manage these risks." },
+      why: "Money markets deal in funds for up to about a year: liquidity, trade finance and hedging. Long-term equity is raised in the capital markets, and 25-year home loans are long-term lending by banks as intermediaries, not money market dealing.",
+      rev: []
+    },
+    {
+      id: "b3c-17", o: "b3c", type: "mc", marks: 2, diff: 3,
+      stem: "Trevisk Co's treasurer buys a 90-day bill with a face value of $2,000,000 for $1,981,000 and will hold it to maturity. The market in which the bill is traded uses a 360-day year. What is the bill's effective annual yield on the price paid, compounding over a 360-day year?",
+      options: ["3.84%", "3.85%", "3.95%", "3.89%"],
+      answer: 3,
+      wrong: { 0: "This annualises simply, 0.9591% x 360 ÷ 90, ignoring compounding.", 1: "This compounds the discount divided by face value instead of by the price paid.", 2: "This compounds over a 365-day year, 365 ÷ 90 periods, but the market uses 360." },
+      why: "Return for 90 days = $19,000 ÷ $1,981,000 = 0.9591%. With a 360-day year there are 360 ÷ 90 = 4 periods: (1.009591)^4 - 1 = 3.89%.",
+      rev: []
     }
   ],
   mtq: [
@@ -833,6 +857,76 @@
           wrong: { 0: "This treats the second number as the length of the loan; it covers months 4 to 6, only two months.", 1: "This covers the next six months from today, but the borrowing does not start for four months.", 2: "This covers months 6 to 10, starting two months too late and running for only four months." },
           why: "An FRA is named by the months from today to the start and to the end of the period. The loan starts in four months and runs six months, ending in month 10: a 4 v 10 FRA.",
           rev: ['solve', 'fact']
+        }
+      ],
+      rev: []
+    },
+    {
+      id: "mtq-b3-02", area: "b", o: ["b3a", "b3b", "b3c", "b2b"],
+      scenario: "Saltmarsh Co, a builders' merchant, has sold a warehouse and will hold $5,000,000 of cash for 90 days until it pays for a new site. Its treasurer, Agnieszka, wants the cash to be safe and available on day 90, and the board has asked her to compare the investments below by their effective annual yield, compounding the return for the period over the year. The certificate of deposit rate and the commercial paper yield are quoted as simple annual rates on a 365-day year. Brennock Bank has also offered a repurchase agreement: Saltmarsh would buy government securities from the bank for $4,980,000, and the bank would buy them back in 30 days for $4,996,000. Repo deals in this market use a 360-day year. Agnieszka has also been asked to explain to the board how the bank, the central bank and the money markets work together, as two directors have not dealt with them before.",
+      table: { caption: "Saltmarsh Co: 90-day investments on offer", head: ["Instrument", "Terms"], rows: [["Government Treasury bill", "Price $4,950,000 for $5,000,000 face value"], ["Certificate of deposit, Brennock Bank", "4.4% a year interest"], ["Commercial paper, Ylva Co (A-rated)", "Yield 4.5% a year on the amount paid"]] },
+      items: [
+        {
+          id: "mtq-b3-02-1", type: "num", marks: 2, diff: 2,
+          stem: "What is the effective annual yield of the Treasury bill, compounding on a 365-day year? Give your answer as a percentage to two decimal places.",
+          answer: { value: 4.16, dp: 2, unit: "%" },
+          steps: [
+            "Return = $5,000,000 - $4,950,000 = $50,000; for 90 days $50,000 ÷ $4,950,000 = 1.0101%.",
+            "Effective annual yield = (1.010101)^(365 ÷ 90) - 1 = 4.160%, which is 4.16%."
+          ],
+          why: "A Treasury bill pays no interest: the return is the discount on the price paid. Compounding it over 365 ÷ 90 periods gives the effective annual yield; a simple x 365 ÷ 90 would give 4.10%.",
+          rev: []
+        },
+        {
+          id: "mtq-b3-02-2", type: "mc", marks: 2, diff: 1,
+          stem: "How much interest would Saltmarsh receive at maturity if it placed the whole $5,000,000 in the certificate of deposit?",
+          options: ["$55,000", "$54,247", "$220,000", "$53,370"],
+          answer: 1,
+          wrong: { 0: "This uses 90 ÷ 360 (or three months); the rate is quoted on a 365-day year.", 2: "This is a full year's interest, not 90 days'.", 3: "This compounds the quoted rate, (1.044)^(90 ÷ 365); a quoted simple rate is applied simply." },
+          why: "A CD pays simple interest at its quoted rate for the days held: $5,000,000 x 0.044 x 90 ÷ 365 = $54,247.",
+          rev: []
+        },
+        {
+          id: "mtq-b3-02-3", type: "mr", marks: 2, diff: 2,
+          stem: "Which THREE of the following explain why Ylva Co's commercial paper offers a higher yield than the Treasury bill?",
+          options: [
+            "It is unsecured debt of a company, which could default",
+            "It pays a coupon every month, while the bill does not",
+            "Its market is less liquid than the market in government bills",
+            "It runs for longer than the Treasury bill",
+            "Investors need a premium over the near risk-free government rate",
+            "It is guaranteed by Brennock Bank"
+          ],
+          answer: [0, 2, 4],
+          wrong: { 1: "Commercial paper is a discount instrument; it pays no coupon.", 3: "Both are 90-day instruments.", 5: "Nothing says the paper is guaranteed; a bank guarantee would lower the yield, not raise it." },
+          why: "Investors demand more for the default risk of an unsecured company and for poorer liquidity than government bills, which are close to risk-free. Even an A-rated issuer pays a premium.",
+          rev: []
+        },
+        {
+          id: "mtq-b3-02-4", type: "match", marks: 2, diff: 2,
+          stem: "For Agnieszka's note to the board, who carries out each of these roles in the money markets?",
+          rows: [
+            "Setting the policy interest rate",
+            "Issuing certificates of deposit to raise funds",
+            "Lending to banks that cannot borrow enough elsewhere",
+            "Pooling many depositors' funds and lending them on"
+          ],
+          cols: ["Central bank", "Commercial banks"],
+          answer: [0, 1, 0, 1],
+          why: "The central bank sets the policy rate and is lender of last resort. Commercial banks raise funds with CDs and act as intermediaries, pooling deposits into loans.",
+          rev: []
+        },
+        {
+          id: "mtq-b3-02-5", type: "num", marks: 2, diff: 3,
+          stem: "What is the effective annual return to Saltmarsh on Brennock's repurchase agreement, compounding on the market's 360-day year? Give your answer as a percentage to two decimal places.",
+          answer: { value: 3.92, dp: 2, unit: "%" },
+          steps: [
+            "Return = $4,996,000 - $4,980,000 = $16,000; for 30 days $16,000 ÷ $4,980,000 = 0.32129%.",
+            "Periods in a 360-day year = 360 ÷ 30 = 12.",
+            "Effective annual return = (1.0032129)^12 - 1 = 3.924%, which is 3.92%."
+          ],
+          why: "In a repo the buyer of the securities is in effect lending cash, secured on them. The return for 30 days is compounded over the year the market uses: 360 days here, as the case states.",
+          rev: []
         }
       ],
       rev: []

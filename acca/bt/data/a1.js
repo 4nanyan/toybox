@@ -1154,6 +1154,19 @@
       wrong: { 0: "Who pays does not decide the sector: a private firm paid under a government contract stays private.", 1: "A partnership contract does not move a firm out of a sector; the private partner stays in the private sector.", 2: "Regulation after privatisation does not change ownership; regulated firms are private." },
       why: "The sector depends on ownership and control. After privatisation Harbourside is owned by Tavira Holdings, so it is in the private sector, even though it receives a government payment and its fares are regulated.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "a1c-17", o: "a1c", type: "match", marks: 2, diff: 2,
+      stem: "Are the following statements about cooperatives true or false?",
+      rows: [
+        "A cooperative is owned by its members",
+        "In a cooperative each member usually has one vote, whatever the size of their stake",
+        "A cooperative may share out its surplus to members in proportion to how much they trade with it"
+      ],
+      cols: ["True", "False"],
+      answer: [0, 0, 0],
+      why: "All three are true. A cooperative is owned and controlled by its members on the principle of one member, one vote, and its surplus is often returned as a dividend based on each member's trade with it rather than on capital held.",
+      rev: []
     }
   ],
   mtq: [

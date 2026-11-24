@@ -509,6 +509,47 @@
       wrong: { 1: "Written confirmation comes from the person Rowan is too close to, so it does not reduce the threat.", 3: "Training addresses competence, not a close personal relationship.", 4: "A higher fee adds a self-interest issue and does nothing about familiarity." },
       why: "Eleven years and close family ties create a familiarity threat. Rotating Rowan off the audit removes it, and an independent partner's review of key judgements reduces it.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "f4a-19", o: "f4a", type: "match", marks: 2, diff: 2,
+      stem: "Under the IESBA Code, are the following statements about how each threat arises true or false?",
+      rows: [
+        "A self-review threat arises when a client threatens an accountant with legal action",
+        "A familiarity threat arises when an accountant holds shares in a client",
+        "An advocacy threat arises when an accountant checks work they prepared themselves"
+      ],
+      cols: ["True", "False"],
+      answer: [1, 1, 1],
+      why: "All three are false. Threats of legal action are an intimidation threat; holding shares in a client is a self-interest threat; checking one's own work is a self-review threat. Advocacy is promoting a client's position.",
+      rev: []
+    },
+    {
+      id: "f4c-19", o: "f4c", type: "mr", marks: 2, diff: 2,
+      stem: "Which TWO of the following are safeguards created by the employing organisation rather than by the profession?",
+      options: [
+        "An ethics helpline staff can call in confidence",
+        "CPD rules set by the professional body",
+        "Rotating senior staff away from long client relationships",
+        "Disciplinary powers of the professional body"
+      ],
+      answer: [0, 2],
+      wrong: { 1: "CPD requirements are set by the profession or regulator, not the employer.", 3: "Disciplinary powers belong to the professional body, a safeguard created by the profession." },
+      why: "Safeguards come from the profession, legislation or regulation, and from the work environment. An internal ethics helpline and staff rotation are put in place by the employer.",
+      rev: []
+    },
+    {
+      id: "f4a-20", o: "f4a", type: "mr", marks: 2, diff: 2,
+      stem: "Bogdan is a management accountant at Halvard Retail. He is preparing a report comparing bids from three firms that want to become Halvard's main supplier. One of the firms is owned by his sister, and the finance director has told Bogdan that his job depends on that firm's bid looking good in the report. Which TWO threats to Bogdan's objectivity does this situation create?",
+      options: [
+        "Self-review",
+        "Familiarity",
+        "Advocacy",
+        "Intimidation"
+      ],
+      answer: [1, 3],
+      wrong: { 0: "A self-review threat needs Bogdan to be checking his own earlier work; he is not.", 2: "Advocacy means promoting a party's position; Bogdan is asked to compare bids, not to act for one firm." },
+      why: "A close family relationship with a bidder creates a familiarity threat, and pressure through a threat to his job is an intimidation threat.",
+      rev: []
     }
   ],
   mtq: [

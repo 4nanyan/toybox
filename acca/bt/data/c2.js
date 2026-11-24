@@ -1217,6 +1217,33 @@
       wrong: { 0: "Reporting to a manager in the area reviewed weakens independence further.", 2: "Auditing his own recent work is a self-review threat.", 4: "The external auditor reports to the shareholders on the accounts; it does not replace internal audit." },
       why: "Internal auditors need no operational duties in the areas they audit and a direct line to the audit committee, not to the managers whose work they review.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "c2e-17", o: "c2e", type: "match", marks: 2, diff: 2,
+      stem: "Are the following statements about audit true or false?",
+      rows: [
+        "External auditors are employees of the company they audit",
+        "Internal auditors report only to the company's shareholders",
+        "The main aim of an external audit is to find every fraud in the company"
+      ],
+      cols: ["True", "False"],
+      answer: [1, 1, 1],
+      why: "All three are false. External auditors are independent of the company; internal auditors report to management and the audit committee; and an external audit gives an opinion on whether the financial statements are true and fair, not a search for every fraud.",
+      rev: []
+    },
+    {
+      id: "c2d-19", o: "c2d", type: "mr", marks: 2, diff: 1,
+      stem: "Which TWO of the following are usually tasks of the treasury function?",
+      options: [
+        "Preparing the monthly payroll",
+        "Managing cash and short-term investments",
+        "Hedging foreign exchange risk",
+        "Setting the selling prices of products"
+      ],
+      answer: [1, 2],
+      wrong: { 0: "Payroll is a financial accounting and processing task.", 3: "Pricing is a marketing decision, informed by management accounting." },
+      why: "The treasury function manages the organisation's cash, liquidity, funding and financial risks such as currency and interest rate risk.",
+      rev: []
     }
   ],
   mtq: [

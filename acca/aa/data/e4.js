@@ -757,6 +757,25 @@
       wrong: { 0: "Size against a benchmark is the starting point.", 1: "Turning profit into loss is a key qualitative factor.", 2: "Covenant effects are a key qualitative factor." },
       why: "Materiality depends on size and nature as users see them; who made an ordinary error does not affect users' decisions.",
       rev: ['solve', 'fact']
+    },
+    // added 2026-11-24: offsetting and the written representation
+    {
+      id: "e4c-16", o: "e4c", type: "mc", marks: 2, diff: 3,
+      stem: "At Morwick Co, materiality is $250,000. Two misstatements remain uncorrected: revenue is overstated by $400,000, and cost of sales is overstated by $180,000.\n1. As the net effect on profit, $220,000, is below materiality, no modification of the opinion is needed.\n2. The revenue misstatement is individually material, and is not offset by the cost of sales misstatement.\nWhich of the statements is/are correct?",
+      options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      answer: 1,
+      wrong: { 0: "Statement 1 is wrong: an individually material misstatement cannot be netted off against another.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct: $400,000 exceeds materiality on its own." },
+      why: "ISA 450: an individually material misstatement is unlikely to be offset by others. Revenue is misstated by $400,000, above materiality, whatever the net effect on profit; uncorrected, it leads to a modified opinion.",
+      rev: []
+    },
+    {
+      id: "e4c-17", o: "e4c", type: "mr", marks: 2, diff: 2,
+      stem: "Which TWO statements about the written representation on uncorrected misstatements are correct?",
+      options: ["It states management's belief that their effects are immaterial, alone and in aggregate", "A summary of the uncorrected misstatements is included in it or attached to it", "It removes the need for the auditor to evaluate whether they are material", "It is needed only when the uncorrected misstatements are material", "It is signed by the audit engagement partner"],
+      answer: [0, 1],
+      wrong: { 2: "The auditor still evaluates the misstatements; the representation supports, not replaces, that judgement.", 3: "It is requested whenever uncorrected misstatements remain, to confirm management's view that they are immaterial.", 4: "Written representations are signed by management, not by the auditor." },
+      why: "ISA 450 requires management's written representation that it believes the uncorrected misstatements are immaterial, alone and in aggregate, with a summary of them included in or attached to it.",
+      rev: []
     }
   ],
   mtq: [
@@ -813,6 +832,70 @@
         }
       ],
       rev: ['solve', 'fact']
+    },
+    {
+      id: "mtq-e4-02", area: "e", o: ["e4c", "e4d", "e3c"],
+      scenario: "You are the audit senior on Penmore Co, which makes office furniture, for the year ended 31 March 20X7. The audit is almost complete and the auditor's report is due to be signed on 20 June 20X7. Draft profit before tax is $5.0m, revenue $62.0m and total assets $38.5m. Overall materiality, reassessed on the final figures, is $250,000 (5% of profit before tax).\n\nThe audit team has listed the misstatements found that the directors have not corrected (below). At the closing meeting the finance director, Ruth Ambler, told you:\n(1) Item A need not be corrected, because item B understates profit by almost the same amount, so the two cancel out.\n(2) Item C is the directors' estimate of the allowance for receivables; they regard it as reasonable and will not change it.\n(3) Item D comes from the auditor's sample, so the directors do not accept it as an error.\n(4) The board will sign a letter stating that the uncorrected misstatements are immaterial, but it does not want any list attached, as the letter 'speaks for itself'.\n\nNo misstatements were left uncorrected in the prior year.",
+      table: {
+        caption: "Penmore Co: uncorrected misstatements, year ended 31 March 20X7 ($'000; a positive figure overstates, brackets understate)",
+        head: ["Item", "Misstatement", "Profit before tax", "Total assets"],
+        rows: [
+          ["A", "Sales invoice for $310,000 recorded twice in March", "310", "310"],
+          ["B", "Accrual for consultancy fees recorded twice", "(290)", "0"],
+          ["C", "Allowance for receivables below the auditor's estimate", "95", "95"],
+          ["D", "Projected overstatement of inventory from errors in a sample", "60", "60"]
+        ]
+      },
+      items: [
+        {
+          id: "mtq-e4-02-1", type: "num", marks: 2, diff: 2,
+          stem: "Calculate the net effect of the four uncorrected misstatements on profit before tax, as a percentage of draft profit before tax. Give your answer to one decimal place.",
+          answer: { value: 3.5, dp: 1, unit: "%" },
+          steps: [
+            "Net effect = 310 − 290 + 95 + 60 = $175,000 overstatement of profit.",
+            "175 ÷ 5,000 x 100 = 3.5%."
+          ],
+          why: "Items A, C and D overstate profit and item B understates it, so the net effect is $175,000: below materiality in total, which is not the end of the evaluation.",
+          rev: []
+        },
+        {
+          id: "mtq-e4-02-2", type: "mc", marks: 2, diff: 3,
+          stem: "Consider these statements about item A.\n1. Item A is material on its own.\n2. Item A may be set off against item B, as both affect profit before tax.\n3. If only item A is corrected, the misstatements that remain are below materiality, alone and in aggregate.\nWhich of the statements are correct?",
+          options: ["1 and 2 only", "1 and 3 only", "2 and 3 only", "1, 2 and 3"],
+          answer: 1,
+          wrong: { 0: "Statement 2 is wrong: an individually material misstatement is not offset by others in a different line.", 2: "Statement 2 is wrong, and statement 1 is right: $310,000 exceeds $250,000.", 3: "Statement 2 is wrong, so all three cannot be correct." },
+          why: "Item A ($310,000) exceeds materiality on its own and overstates revenue and receivables whatever happens to costs (ISA 450). Without it, B, C and D net to a $135,000 understatement of profit and $155,000 of assets: below materiality.",
+          rev: []
+        },
+        {
+          id: "mtq-e4-02-3", type: "mc", marks: 2, diff: 1,
+          stem: "Item C arises because the auditor considers management's estimate unreasonable. Item C is a ________ misstatement.\nWhich word correctly completes this sentence?",
+          options: ["judgemental", "factual", "projected", "clearly trivial"],
+          answer: 0,
+          wrong: { 1: "A factual misstatement is beyond doubt, such as item A's duplicated invoice.", 2: "A projected misstatement is estimated from a sample, as item D is.", 3: "At $95,000 it is far above any clearly trivial level." },
+          why: "A judgemental misstatement is a difference arising from the auditor's view that management's estimate or choice of policy is unreasonable; the directors' disagreement does not remove it from the evaluation.",
+          rev: []
+        },
+        {
+          id: "mtq-e4-02-4", type: "mr", marks: 2, diff: 2,
+          stem: "Which TWO are appropriate responses to the board's position in fact (4)?",
+          options: ["Accept the letter without a list, as the misstatements are below materiality in total", "Require a summary of the uncorrected misstatements to be included in or attached to the letter", "Treat the letter as sufficient evidence for item C, as it is an estimate", "Tell those charged with governance about the uncorrected misstatements and their effect on the opinion"],
+          answer: [1, 3],
+          wrong: { 0: "ISA 450 requires the summary to be included or attached, and item A is material in any case.", 2: "A representation cannot replace evidence on an estimate; the auditor has already formed its own view of item C." },
+          why: "ISA 450 requires a written representation on the uncorrected misstatements with a summary of them included or attached, and requires them and their effect on the opinion to be communicated to those charged with governance.",
+          rev: []
+        },
+        {
+          id: "mtq-e4-02-5", type: "mc", marks: 2, diff: 2,
+          stem: "If the directors correct none of the four misstatements, what opinion should the auditor give?",
+          options: ["Unmodified, as the net effect on profit is below materiality", "Adverse, as item A is material", "Disclaimer, as items C and D are estimates", "Qualified, as item A is material but not pervasive"],
+          answer: 3,
+          wrong: { 0: "Item A is material on its own and cannot be netted off against item B.", 1: "Item A affects revenue and receivables only, so it is not pervasive.", 2: "Estimates and projections are misstatements the auditor has measured, not a lack of evidence." },
+          why: "Item A is a material misstatement of revenue and receivables that is confined to those items, so the opinion is qualified: 'except for' its effects, explained in the Basis for Qualified Opinion section.",
+          rev: []
+        }
+      ],
+      rev: []
     }
   ]
 };

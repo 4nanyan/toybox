@@ -145,7 +145,8 @@
         { wrong: "Average the two ratios: (30% + 45%) ÷ 2.", right: "Weight by revenue: total contribution ÷ total revenue." },
         { wrong: "The C/S ratio includes fixed costs.", right: "It uses contribution only; fixed costs come off afterwards." },
         { wrong: "Change in profit ÷ change in revenue gives the profit margin.", right: "It gives the C/S ratio, because fixed costs do not change between the two levels." },
-        { wrong: "The weighted ratio holds whatever the mix.", right: "It holds only for the mix it was worked from." }
+        { wrong: "The weighted ratio holds whatever the mix.", right: "It holds only for the mix it was worked from." },
+        { wrong: "Asked the effect of a mix shift, discuss the business in general.", right: "Answer the measure asked: say whether the weighted C/S ratio rises or falls and so whether break-even revenue falls or rises, with the figures." }
       ],
       check: {
         q: "A product sells for $40 and has a variable cost of $30. What is its C/S ratio?",
@@ -292,7 +293,8 @@
         { wrong: "Break-even is a fixed fact about the business.", right: "It changes with price, cost, fixed costs and the mix, and is an estimate." },
         { wrong: "CVP holds at any volume.", right: "Only within the relevant range, where its assumptions are close to true." },
         { wrong: "There is only ever one break-even point.", right: "Stepped fixed costs can give several." },
-        { wrong: "Uncertainty is built into CVP.", right: "CVP treats figures as certain; test them with sensitivity analysis." }
+        { wrong: "Uncertainty is built into CVP.", right: "CVP treats figures as certain; test them with sensitivity analysis." },
+        { wrong: "'Explain' the limits: list 'costs are not linear'.", right: "A bare point scores little. Explain it in context: if the firm in the case cuts its price on large orders, revenue curves and the break-even point is only an estimate within the relevant range." }
       ],
       check: {
         q: "A supplier gives bulk discounts at high volumes. Which CVP assumption does this break?",
