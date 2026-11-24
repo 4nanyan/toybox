@@ -227,7 +227,7 @@
       answer: [0, 2],
       wrong: { 1: "Energy, waste and clean-up can be large costs.", 3: "Many are caused by particular products or processes, which is why tracing them matters.", 4: "Most systems do not show them separately, which is the problem." },
       why: "Buried in overheads, environmental costs are not seen by those who cause them; contingent costs arise in an uncertain future, so they are hard to plan for.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b5a-02", o: "b5a", type: "match", marks: 2, diff: 2,
@@ -236,7 +236,7 @@
       cols: ["Prevention", "Detection", "Internal failure", "External failure"],
       answer: [0, 1, 2, 3],
       why: "Stopping spills arising is prevention; testing for compliance is detection; treating waste before release is internal failure; dealing with harm after release is external failure.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b5a-03", o: "b5a", type: "mc", marks: 2, diff: 1,
@@ -245,7 +245,7 @@
       answer: 3,
       wrong: { 0: "A contingent cost may fall on the business in future, such as a fine.", 1: "A detection cost is the business's own spending on monitoring.", 2: "A conventional cost is an everyday cost the business pays, such as energy." },
       why: "An externality falls on society, such as pollution harming health, and appears in the business's accounts only if a tax or rule makes it pay.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b5a-04", o: "b5a", type: "match", marks: 2, diff: 2,
@@ -254,7 +254,7 @@
       cols: ["Conventional", "Potentially hidden", "Contingent", "Image and relationship"],
       answer: [0, 1, 2, 3],
       why: "Everyday inputs are conventional; monitoring and back-end costs such as decommissioning are potentially hidden; uncertain future fines are contingent; damage to reputation is an image and relationship cost.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b5a-05", o: "b5a", type: "mc", marks: 2, diff: 2,
@@ -268,7 +268,7 @@
       answer: 1,
       wrong: { 0: "With few labour hours, the polluting range absorbs little overhead.", 2: "Labour hours do not cause effluent, so charges will not match causes.", 3: "Absorption charges the cost to products; it is just on the wrong basis." },
       why: "Charging by labour hours spreads the effluent cost over ranges by labour use, so the range causing most effluent but using few hours looks cheaper than it is.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b5a-06", o: "b5a", type: "mc", marks: 2, diff: 2,
@@ -277,7 +277,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: contingent costs depend on future events and are uncertain.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: as with quality costs, prevention avoids later failures." },
       why: "Designing out pollution avoids spills and their clean-up, so prevention spending can cut external failure costs. Contingent costs, such as future fines, are uncertain by nature.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b5a-07", o: "b5a", type: "mc", marks: 2, diff: 3,
@@ -291,7 +291,7 @@
       answer: 2,
       wrong: { 0: "Many energy and waste costs can be cut with better practice.", 1: "The case says they are charged to a site-wide overhead.", 3: "Energy and waste usually vary with how work is done." },
       why: "Costs hidden in site overheads are not reported against the managers who cause them, so they have no reason to reduce them. Tracing them to departments gives that reason.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b5a-08", o: "b5a", type: "match", marks: 2, diff: 2,
@@ -305,7 +305,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "Definitions vary between organisations. Back-end costs such as decommissioning are easily overlooked. Reputation effects are intangible. External failure costs arise after release, not before.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b5a-09", o: "b5a", type: "mc", marks: 2, diff: 2,
@@ -319,7 +319,7 @@
       answer: 2,
       wrong: { 0: "Being hidden in overheads is a key reason.", 1: "Externalities are a genuine difficulty.", 3: "Contingent, uncertain costs are a genuine difficulty." },
       why: "The problem is that environmental costs are usually not shown separately; if they were, they would be easier to manage.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b5a-10", o: "b5a", type: "mc", marks: 2, diff: 1,
@@ -328,7 +328,7 @@
       answer: 1,
       wrong: { 0: "Prevention stops pollution arising; an audit checks what is happening.", 2: "Internal failure is dealing with waste on site before release.", 3: "External failure arises after release into the environment." },
       why: "An audit checks whether the business's activities meet environmental standards, which is a detection cost.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b5a-11", o: "b5a", type: "mr", marks: 2, diff: 2,
@@ -343,7 +343,7 @@
       answer: [0, 2],
       wrong: { 1: "Raw materials are conventional costs.", 3: "A possible future claim is a contingent cost.", 4: "Lost sales from bad publicity are image and relationship costs." },
       why: "Potentially hidden costs include up-front costs such as site studies and regulatory costs such as training and monitoring, which are easily lost in overheads.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b5a-12", o: "b5a", type: "mc", marks: 2, diff: 3,
@@ -357,7 +357,7 @@
       answer: 3,
       wrong: { 0: "Raw materials are a running cost already included.", 1: "Depreciation follows from the purchase cost already included.", 2: "Labour is a running cost already included." },
       why: "Contingent costs, such as fines and clean-up from extra waste, arise later and are uncertain, so they are often left out, making the dirtier process look cheaper.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b5a-13", o: "b5a", type: "mc", marks: 2, diff: 2,
@@ -371,7 +371,7 @@
       answer: 0,
       wrong: { 1: "Tracing moves costs; it does not reduce total overheads by itself.", 2: "Tracing is for internal management, not for leaving costs out of reports.", 3: "The aim is to charge by cause, which is rarely equal." },
       why: "When environmental costs are charged to their causes, product costs are more accurate and managers have both the information and the reason to reduce them.",
-      rev: []
+      rev: ["solve", "fact"]
     },
 
     // b5b: environmental management accounting techniques
@@ -384,7 +384,7 @@
         "Waste = 5,000 − 4,200 − 300 = 500 kg."
       ],
       why: "Input-output analysis balances physical inputs against outputs; whatever is not accounted for by products and by-products is a loss.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b5b-02", o: "b5b", type: "num", marks: 2, diff: 2,
@@ -397,7 +397,7 @@
         "Total = $1,500 + $2,000 + $800 = $4,300."
       ],
       why: "Flow cost accounting values a loss with its material cost, its share of system costs and the cost of disposal, showing the full cost of waste.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b5b-03", o: "b5b", type: "mc", marks: 2, diff: 2,
@@ -406,7 +406,7 @@
       answer: 3,
       wrong: { 0: "This shares the cost by units of output, not by waste caused.", 1: "This splits the cost equally between the two products.", 2: "This is B's share, not A's." },
       why: "Cost per tonne = $60,000 ÷ 300 = $200. A: 200 × $200 = $40,000. Charging by waste created gives A two-thirds of the cost.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b5b-04", o: "b5b", type: "match", marks: 2, diff: 2,
@@ -420,7 +420,7 @@
       cols: ["Input-output analysis", "Flow cost accounting", "Activity-based costing", "Life-cycle costing"],
       answer: [0, 1, 2, 3],
       why: "Each technique makes environmental costs visible in its own way: a physical balance, valued material flows, separate cost pools with drivers, or a whole-life total.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b5b-05", o: "b5b", type: "mc", marks: 2, diff: 1,
@@ -429,7 +429,7 @@
       answer: 1,
       wrong: { 0: "Material costs are the cost of the materials themselves.", 2: "Disposal costs are the costs of getting rid of waste.", 3: "Delivery costs are the costs of moving goods out to customers." },
       why: "System costs are the in-house costs of handling the flows, such as labour and depreciation; they are shared between good output and losses.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b5b-06", o: "b5b", type: "mc", marks: 2, diff: 2,
@@ -438,7 +438,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: such costs belong to identifiable centres.", 1: "Statement 1 is also correct: such costs are caused by environmental factors but buried elsewhere.", 3: "Both statements describe ABC's split of environmental costs." },
       why: "ABC for the environment separates environment-related costs, held in centres such as an incinerator, from environment-driven costs that are hidden in other overheads and must be found.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b5b-07", o: "b5b", type: "mc", marks: 2, diff: 3,
@@ -447,7 +447,7 @@
       answer: 3,
       wrong: { 0: "Physical kg show how much is lost but not its full money cost.", 1: "Sales price variances say nothing about the cost of waste.", 2: "Absorption costing buries handling and disposal in overheads." },
       why: "Flow cost accounting values losses with their material, system and disposal costs, so the true cost of waste is well above the $50,000 purchase price.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b5b-08", o: "b5b", type: "mr", marks: 2, diff: 2,
@@ -462,7 +462,7 @@
       answer: [0, 2],
       wrong: { 1: "Sharing overheads by labour hours is traditional absorption, not input-output analysis.", 3: "Waste and emissions are the outputs it aims to reveal.", 4: "It applies to any process at any time." },
       why: "Input-output analysis balances what goes in with what comes out, in physical units first; any difference is waste or emissions to be valued and reduced.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b5b-09", o: "b5b", type: "match", marks: 2, diff: 2,
@@ -476,7 +476,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Losses carry their share of system costs. Life-cycle costing runs to disposal. ABC uses environmental drivers. Input-output analysis starts in physical units, then values them.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b5b-10", o: "b5b", type: "mc", marks: 2, diff: 2,
@@ -485,7 +485,7 @@
       answer: 0,
       wrong: { 1: "Flow cost accounting looks at material flows in current processes, not end-of-life costs of a new design.", 2: "Last year's process says little about a new product's end of life.", 3: "ABC of existing overheads does not reach the product's future disposal." },
       why: "Life-cycle costing brings end-of-life costs, such as recycling and disposal, into the design stage, when they can still be designed out.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b5b-11", o: "b5b", type: "num", marks: 2, diff: 3,
@@ -497,7 +497,7 @@
         "Per unit = $36,000 ÷ 12,000 = $3."
       ],
       why: "The incinerator is an environment-related cost centre; charging it by tonnes of waste puts its cost on the products that cause it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b5b-12", o: "b5b", type: "mc", marks: 2, diff: 2,
@@ -506,21 +506,21 @@
       answer: 3,
       wrong: { 0: "Material costs are one of the three parts.", 1: "System costs are one of the three parts.", 2: "Delivery and disposal costs are one of the three parts." },
       why: "Flow cost accounting values flows as material, system, and delivery and disposal costs. Image and relationship costs are an EPA category of environmental cost.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b5b-13", o: "b5b", type: "mc", marks: 2, diff: 3,
       stem: "Ellison Ltd uses ABC and wants to find its environment-driven costs. Which of the following is the best example of one?",
       options: [
-        "The running cost of its effluent treatment plant",
+        "The running cost of its effluent treatment plant, which has its own cost centre",
         "The fees paid to a licensed waste carrier, shown on their own ledger line",
-        "Depreciation on emission-control kit, inside factory overheads",
+        "Extra staff time and depreciation caused by environmental rules, buried in general factory overheads",
         "The cost of raw materials in each product"
       ],
       answer: 2,
-      wrong: { 0: "A treatment plant is a joint centre: an environment-related cost.", 1: "A separately recorded fee is already visible and traced.", 3: "Raw materials are a direct product cost." },
-      why: "Environment-driven costs are caused by environmental factors but hidden in general overheads, like depreciation on compliance equipment; they must be found before they can be charged.",
-      rev: []
+      wrong: { 0: "A treatment plant with its own cost centre is a joint environmental centre: an environment-related cost.", 1: "A separately recorded fee is already visible and traced.", 3: "Raw materials are a direct product cost." },
+      why: "Environment-driven costs are caused by environmental factors but hidden in general overheads, such as extra staff time or depreciation; they must be found and taken out before they can be charged.",
+      rev: ["solve", "fact"]
     },
 
     // b5c: accounting for environmental and sustainability factors
@@ -537,7 +537,7 @@
       answer: [0, 2],
       wrong: { 1: "Ledgers record costs by type, not by environmental cause.", 3: "New meters, systems and records can be costly.", 4: "Frameworks and measures differ, which hampers comparison." },
       why: "Externalities have no price, so valuing them needs judgement; and effects such as clean-up or climate change run over decades, beyond normal budgets.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b5c-02", o: "b5c", type: "mc", marks: 2, diff: 1,
@@ -546,7 +546,7 @@
       answer: 1,
       wrong: { 0: "The balanced scorecard has four perspectives and need not include social or environmental results.", 2: "Value for money is about economy, efficiency and effectiveness in the public sector.", 3: "Life-cycle costing gathers a product's costs over its life." },
       why: "The triple bottom line weighs people, planet and profit together, rather than profit alone.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b5c-03", o: "b5c", type: "mc", marks: 2, diff: 2,
@@ -560,7 +560,7 @@
       answer: 3,
       wrong: { 0: "The case says Holmwood knows its emissions in tonnes.", 1: "The ledger records costs paid, not the social cost of emissions.", 2: "Emissions contribute to climate change, a cost borne by society." },
       why: "Physical measures can be reliable, but turning them into money depends on an estimate of the cost per tonne, which is a judgement.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b5c-04", o: "b5c", type: "match", marks: 2, diff: 2,
@@ -574,7 +574,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 1, 0],
       why: "Physical data can be measured directly, while money values need estimates. Reputation is intangible. Ledgers record costs by type. Greenwashing is a real risk.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b5c-05", o: "b5c", type: "mc", marks: 2, diff: 2,
@@ -583,7 +583,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: many effects last for years or decades.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: meters and records have to be paid for." },
       why: "Collecting environmental data means new meters, systems and staff time. Effects such as contamination and climate change run far beyond one year.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b5c-06", o: "b5c", type: "mc", marks: 2, diff: 3,
@@ -597,7 +597,7 @@
       answer: 2,
       wrong: { 0: "The decision may be wrong if the unmeasured benefits are large.", 1: "Reputation affects sales, staff and finance.", 3: "Rules can tighten, which is why the risk matters." },
       why: "Sustainability benefits are often intangible or future ones that resist measurement, so appraisals using only measured savings can undervalue good projects.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b5c-07", o: "b5c", type: "mc", marks: 2, diff: 2,
@@ -611,7 +611,7 @@
       answer: 2,
       wrong: { 0: "Externalities without prices are a key difficulty.", 1: "Missing data is a key difficulty.", 3: "Uncertain future costs are a key difficulty." },
       why: "Being able to measure physical data such as kWh is a help, not a difficulty; the problems lie in gaps in data, valuation and uncertainty.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b5c-08", o: "b5c", type: "mc", marks: 2, diff: 2,
@@ -625,7 +625,7 @@
       answer: 0,
       wrong: { 1: "Both brewers do measure it; the issue is consistency.", 2: "Water use is a major environmental factor for brewers.", 3: "Comparisons can be useful when measures are consistent." },
       why: "Where organisations use different measures, scopes and frameworks, their sustainability figures cannot be compared reliably.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b5c-09", o: "b5c", type: "mr", marks: 2, diff: 2,
@@ -640,7 +640,7 @@
       answer: [0, 2],
       wrong: { 1: "Tree-planting can have real value; the problem is what is left out.", 3: "A spill is a clear environmental event.", 4: "Length is not the issue; balance is." },
       why: "Showing good news and hiding bad gives a misleading picture of performance, which is greenwashing and undermines trust in the figures.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b5c-10", o: "b5c", type: "match", marks: 2, diff: 1,
@@ -649,7 +649,7 @@
       cols: ["People", "Planet", "Profit"],
       answer: [1, 0, 2],
       why: "Emissions measure environmental effect (planet); injuries measure effects on staff (people); return on capital measures economic performance (profit).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b5c-11", o: "b5c", type: "mc", marks: 2, diff: 3,
@@ -663,7 +663,7 @@
       answer: 0,
       wrong: { 1: "Clean-up can be very costly.", 2: "The case says it may arise in 25 years.", 3: "Contamination is a clear environmental effect." },
       why: "Long time frames and contingent costs make estimates uncertain in both size and probability, beyond normal budget horizons.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b5c-12", o: "b5c", type: "mc", marks: 2, diff: 1,
@@ -677,7 +677,7 @@
       answer: 3,
       wrong: { 0: "Profit each year is the short-term view sustainability warns against.", 1: "Sustainability covers social and economic results too.", 2: "Sustainable use is allowed; the point is not to harm the future." },
       why: "The usual definition, from the Brundtland report, is development that meets present needs without compromising the ability of future generations to meet their own.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b5c-13", o: "b5c", type: "mc", marks: 2, diff: 2,
@@ -691,7 +691,7 @@
       answer: 0,
       wrong: { 1: "A money value may never be certain; leaving them out hides real effects.", 2: "A bare figure hides the judgement behind it and may mislead.", 3: "Reporting only good news is selective and misleading." },
       why: "Physical measures are reliable and decision-useful; where money values rest on estimates, stating the assumptions lets the board judge them.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b5c-14", o: "b5c", type: "mc", marks: 2, diff: 3,
@@ -705,7 +705,7 @@
       answer: 2,
       wrong: { 0: "Staff numbers do not make two emission figures comparable.", 1: "Budgets differ, but the issue is how emissions are measured.", 3: "Age has no bearing on how emissions are measured." },
       why: "Sustainability figures are comparable only if they cover the same activities and are measured the same way; differing scopes and methods are a key problem in this area.",
-      rev: []
+      rev: ["solve", "fact"]
     },
 
     // b5d: the management accountant's role
@@ -722,7 +722,7 @@
       answer: [0, 2],
       wrong: { 1: "Hidden costs are not managed; they should be separated and traced.", 3: "Non-financial measures are central to environmental targets.", 4: "Disposal is a real cost that products should bear." },
       why: "Measurable targets drive improvement, and including future environmental costs in appraisal stops dirty options looking cheaper than they are.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b5d-02", o: "b5d", type: "mc", marks: 2, diff: 2,
@@ -736,7 +736,7 @@
       answer: 2,
       wrong: { 0: "A higher rate on the same basis still charges by labour hours, not by cause.", 1: "Energy and waste usually vary with how work is done.", 3: "They are needed for internal decisions and control too." },
       why: "Taking the costs out of general overheads and measuring what drives them (kWh, tonnes) lets them be charged to the lines and products that cause them.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b5d-03", o: "b5d", type: "mc", marks: 2, diff: 1,
@@ -745,7 +745,7 @@
       answer: 1,
       wrong: { 0: "A financial indicator is stated in money.", 2: "A cost driver rate is $ per unit of driver.", 3: "A contingent cost is a possible future cost." },
       why: "Non-financial indicators, such as tonnes of waste or litres of water, are central to environmental targets because they measure the effect directly.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b5d-04", o: "b5d", type: "match", marks: 2, diff: 2,
@@ -759,7 +759,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 0, 0],
       why: "Measures, reliable reporting and life-cycle costing all support sustainable practice. Leaving decommissioning out would understate the plant's cost.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b5d-05", o: "b5d", type: "mc", marks: 2, diff: 2,
@@ -768,7 +768,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: physical measures are often the clearest targets.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: future clean-up, energy and carbon costs affect the choice." },
       why: "Appraisals that leave out environmental costs favour dirtier options. Targets in kWh, litres and tonnes measure the effect directly and are easy to track.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b5d-06", o: "b5d", type: "mc", marks: 2, diff: 3,
@@ -782,7 +782,7 @@
       answer: 3,
       wrong: { 0: "A future cost caused by the decision still affects its value.", 1: "Raising the discount rate distorts the whole appraisal and still hides the cost.", 2: "The appraisal is where the decision is made, so the cost belongs there." },
       why: "Decommissioning is caused by the investment, so it must be in the appraisal. Leaving it out would be misleading and short-termist, which the accountant should challenge.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b5d-07", o: "b5d", type: "mc", marks: 2, diff: 2,
@@ -796,7 +796,7 @@
       answer: 2,
       wrong: { 0: "Recording physical data is central to the role.", 1: "Tracing costs to causes gives managers a reason to act.", 3: "Budgets for resource use support control." },
       why: "Reporting only good news is greenwashing; the accountant's duty is to give a fair, reliable picture.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b5d-08", o: "b5d", type: "mr", marks: 2, diff: 2,
@@ -811,7 +811,7 @@
       answer: [0, 2],
       wrong: { 1: "Board meetings do not measure environmental performance.", 3: "The share price is a financial measure affected by many factors.", 4: "Range size says nothing about sustainability." },
       why: "Energy per unit and the share of waste recycled measure environmental performance directly and can be targeted and tracked.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b5d-09", o: "b5d", type: "mc", marks: 2, diff: 2,
@@ -825,7 +825,7 @@
       answer: 2,
       wrong: { 0: "Price alone leaves out risks that may cost more later.", 1: "The accountant should provide the full-cost information for the decision.", 3: "Suppliers' practices can affect the firm's own costs and reputation." },
       why: "Bringing environmental costs and risks into make-or-buy and sourcing decisions gives a fuller comparison than purchase price alone.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b5d-10", o: "b5d", type: "match", marks: 2, diff: 2,
@@ -834,7 +834,7 @@
       cols: ["Measuring", "Decision-making", "Target setting", "Reporting"],
       answer: [0, 1, 2, 3],
       why: "Meters measure; carbon costs in appraisal support decisions; waste targets set aims; checking figures supports reliable reporting.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b5d-11", o: "b5d", type: "mc", marks: 2, diff: 3,
@@ -848,7 +848,7 @@
       answer: 3,
       wrong: { 0: "This would make the short-term focus worse.", 1: "This would stop the equipment being bought.", 2: "Without measurement there is no way to manage emissions." },
       why: "Measures drive behaviour. Adding emission and longer-term targets counters short-termism and rewards managers for investing in sustainable practice.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b5d-12", o: "b5d", type: "mc", marks: 2, diff: 1,
@@ -857,7 +857,7 @@
       answer: 0,
       wrong: { 1: "Marginal costing deals with short-run variable costs, not end-of-life costs.", 2: "Variance analysis compares past results with standards.", 3: "A cash budget plans receipts and payments for the year." },
       why: "Life-cycle costing covers a product's costs from design to disposal, so recycling costs can be reduced while the design can still change.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b5d-13", o: "b5d", type: "mc", marks: 2, diff: 2,
@@ -871,7 +871,7 @@
       answer: 3,
       wrong: { 0: "One group figure does not show which hotels to act on.", 1: "Costs in general overheads are seen by nobody who causes them.", 2: "Staff cuts do not target water use." },
       why: "A physical budget per occupied room allows for how busy each hotel is, and monthly reporting by hotel shows managers where to act.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b5d-14", o: "b5d", type: "mr", marks: 2, diff: 2,
@@ -886,7 +886,7 @@
       answer: [0, 2],
       wrong: { 1: "Changing measures to flatter results prevents comparison and misleads.", 3: "Leaving out poor sites gives a selective picture.", 4: "Unstated assumptions cannot be checked." },
       why: "Consistent methods allow results to be compared over time, and controls over data collection make the figures accurate and checkable.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [
@@ -906,25 +906,30 @@
             "Total = $32,000 + $19,200 + $6,000 = $57,200."
           ],
           why: "The loss carries its material cost, its share of system costs by mass and the disposal cost.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-b5-01-2", type: "mc", marks: 2, diff: 2,
-          stem: "How much of the process's system costs does flow cost accounting attribute to the material lost?",
-          options: ["$22,857", "$19,200", "$32,000", "$120,000"],
-          answer: 1,
-          wrong: { 0: "This shares system costs by good output (8,000 ÷ 42,000), not by input.", 2: "This is the material cost of the loss, not its share of system costs.", 3: "This charges all system costs to the loss, though most of the flow is good product." },
-          why: "System costs are shared by mass of input: 8,000 ÷ 50,000 = 16%, and 16% × $120,000 = $19,200.",
-          rev: []
+          stem: "Which change would reduce the cost of Glenrock's waste as flow cost accounting measures it?",
+          options: [
+            "Changing the process so that less material is lost as waste",
+            "Measuring the waste in litres instead of kilograms",
+            "Moving the disposal cost into the general overhead pool",
+            "Paying the waste carrier a month later than now"
+          ],
+          answer: 0,
+          wrong: { 1: "The unit of measurement changes the figures shown, not the cost of the waste.", 2: "The disposal cost is still paid; moving it only hides it again.", 3: "Paying later changes the timing of cash, not the cost." },
+          why: "Each kilogram lost carries its material cost, its share of system costs and its disposal cost, so losing less material cuts all three parts of the cost of waste.",
+          rev: ["fact"]
         },
         {
           id: "mtq-b5-01-3", type: "match", marks: 2, diff: 2,
           stem: "Using Hansen and Mendoza's classification, match each of Glenrock's costs with its type.",
-          rows: ["Monitoring the stream for pollution", "Disposing of the 8,000 kg of waste before it leaves the site", "A fine if the stream is found to be polluted", "Redesigning the process so less waste is made"],
+          rows: ["Monitoring the stream for pollution", "Treating and disposing of the 8,000 kg of waste so none is released untreated", "A fine if the stream is found to be polluted", "Redesigning the process so less waste is made"],
           cols: ["Prevention", "Detection", "Internal failure", "External failure"],
           answer: [1, 2, 3, 0],
           why: "Monitoring is detection; dealing with waste on site before release is internal failure; a fine for pollution already released is external failure; designing out waste is prevention.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-b5-01-4", type: "mr", marks: 2, diff: 2,
@@ -939,7 +944,7 @@
           answer: [0, 2],
           wrong: { 1: "The case says they are charged to one general pool, not reported to managers.", 3: "They are in a general pool, not traced.", 4: "Measuring waste in kg is a help, not a problem." },
           why: "Costs in one general pool are invisible to those who cause them, and the possible fine depends on a future finding, so its size and likelihood are uncertain.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-b5-01-5", type: "match", marks: 2, diff: 2,
@@ -953,10 +958,10 @@
           cols: ["Yes", "No"],
           answer: [0, 0, 1, 0],
           why: "Targets, charging costs by cause and showing the full cost of waste all support action. Avoiding a fine is a benefit of filtration, so leaving it out would understate the case for it.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["fact"]
     }
   ]
 };

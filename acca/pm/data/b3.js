@@ -167,7 +167,7 @@
       cols: ["Development", "Introduction", "Growth", "Decline"],
       answer: [0, 1, 3, 2],
       why: "Prototypes come before launch; launch advertising belongs to introduction; decommissioning and clean-up come at withdrawal; capacity is added when sales grow quickly.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b3a-02", o: "b3a", type: "mc", marks: 2, diff: 1,
@@ -176,7 +176,7 @@
       answer: 3,
       wrong: { 0: "Withdrawal costs are incurred in decline, but were largely committed at design.", 1: "By launch, the design that fixes most costs has already been decided.", 2: "Most cost may be incurred in maturity, but it was committed by earlier design choices." },
       why: "Design decisions fix materials, processes, support and disposal needs, so most life-cycle cost is committed then, even though it is incurred later.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b3a-03", o: "b3a", type: "mc", marks: 2, diff: 2,
@@ -185,7 +185,7 @@
       answer: 2,
       wrong: { 0: "Introduction has small sales and heavy launch spending.", 1: "In growth, sales are still rising quickly.", 3: "In decline, sales are falling and withdrawal costs arise." },
       why: "Sales levelling off, price pressure from rivals and a focus on efficiency and updates to extend the life are the marks of maturity.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b3a-04", o: "b3a", type: "mr", marks: 2, diff: 2,
@@ -194,7 +194,7 @@
       answer: [1, 3],
       wrong: { 0: "Market research to shape the product comes in development.", 2: "Prototypes are tested before launch, in development.", 4: "Launch advertising belongs to introduction." },
       why: "As a product is withdrawn, its equipment is taken out of use and remaining inventory is sold off or written off.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b3a-05", o: "b3a", type: "mc", marks: 2, diff: 1,
@@ -203,7 +203,7 @@
       answer: 0,
       wrong: { 1: "These costs are concentrated at the start, not spread evenly.", 2: "Decline brings withdrawal costs, not research and design.", 3: "They must be spent before the product can be sold at all." },
       why: "Development costs come before launch, so they must be recovered from later sales, which is why the whole life has to be considered.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b3a-06", o: "b3a", type: "match", marks: 2, diff: 2,
@@ -217,7 +217,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Low volumes at launch make unit costs high. A cost is committed when a decision makes it certain, often at design. Clean-up arises at withdrawal. Marketing continues to win and defend share in growth and maturity.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b3a-07", o: "b3a", type: "mc", marks: 2, diff: 2,
@@ -226,7 +226,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: most cost is committed at development but incurred later.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: economies of scale and learning lower unit costs." },
       why: "Rising volumes bring economies of scale and learning, so unit costs fall in growth. Development commits most cost, but production, marketing and support costs are incurred later.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b3a-08", o: "b3a", type: "mc", marks: 2, diff: 2,
@@ -235,7 +235,7 @@
       answer: 1,
       wrong: { 0: "In development there are no sales at all.", 2: "Growth has rapidly rising sales and falling unit costs.", 3: "Maturity has high, steady sales and price pressure." },
       why: "Low sales, heavy launch marketing, new distribution and losses are typical of introduction.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b3a-09", o: "b3a", type: "mc", marks: 2, diff: 2,
@@ -244,7 +244,7 @@
       answer: 3,
       wrong: { 0: "Design is the core of development.", 1: "Prototype testing happens before launch.", 2: "Tooling is set up before production starts." },
       why: "Recycling returned products happens after the product is in use or being withdrawn, not before launch.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b3a-10", o: "b3a", type: "mr", marks: 2, diff: 2,
@@ -253,7 +253,7 @@
       answer: [1, 3],
       wrong: { 0: "Prototypes are tested before launch.", 2: "Equipment is decommissioned at withdrawal.", 4: "Obsolete inventory is cleared in decline." },
       why: "In growth, demand rises and rivals arrive, so capacity is added and marketing is used to win and hold share.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b3a-11", o: "b3a", type: "mc", marks: 2, diff: 3,
@@ -267,7 +267,7 @@
       answer: 1,
       wrong: { 0: "The design spend itself may be small, but it decides most later costs.", 2: "Design comes before launch, not in decline.", 3: "A design budget can be cut; the question is whether it should be." },
       why: "Though design spending is a small part of the total, it fixes most of the product's later costs. Skimping on it can lock in higher production, support and disposal costs.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b3a-12", o: "b3a", type: "match", marks: 2, diff: 2,
@@ -276,7 +276,7 @@
       cols: ["Introduction", "Growth", "Maturity", "Decline"],
       answer: [3, 2, 1, 0],
       why: "Each stage has its pattern: low sales and launch costs in introduction, fast-rising sales in growth, flat sales and price pressure in maturity, falling sales and withdrawal in decline.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b3a-13", o: "b3a", type: "mc", marks: 2, diff: 1,
@@ -285,7 +285,7 @@
       answer: 2,
       wrong: { 0: "Launch advertising comes at introduction.", 1: "Prototypes are designed before launch.", 3: "Tooling is bought before production." },
       why: "Warranty and support obligations continue after sales end, so they are life-cycle costs that annual product reports often miss.",
-      rev: []
+      rev: ["solve", "fact"]
     },
 
     // b3b: calculating life-cycle cost and profit
@@ -301,7 +301,7 @@
         "Per unit = $1,980,000 ÷ 100,000 = $19.80."
       ],
       why: "Life-cycle cost per unit spreads every cost of the product's life, from research to decommissioning, over every unit sold in that life.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b3b-02", o: "b3b", type: "mc", marks: 2, diff: 2,
@@ -311,7 +311,7 @@
       answer: 0,
       wrong: { 1: "This includes only production costs: tooling and variable cost.", 2: "This leaves out the design cost incurred before production.", 3: "This leaves out the disposal cost at the end of life." },
       why: "Total = $240,000 + $160,000 + 80,000 × $8 + $120,000 + $40,000 = $1,200,000; ÷ 80,000 = $15.00.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b3b-03", o: "b3b", type: "num", marks: 2, diff: 3,
@@ -325,7 +325,7 @@
         "Life-cycle profit = $1,575,000 − $1,150,000 = $425,000."
       ],
       why: "Revenue is built up stage by stage because the price falls over the life; every cost of the life, including development and disposal, is deducted.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b3b-04", o: "b3b", type: "mc", marks: 2, diff: 2,
@@ -334,7 +334,7 @@
       answer: 3,
       wrong: { 0: "This adds a 20% mark-up on cost, not a 20% margin on price.", 1: "This takes 20% off the cost instead of adding a margin.", 2: "This only covers cost and earns no margin." },
       why: "With a 20% margin, cost is 80% of price, so price = $24 ÷ 0.80 = $30. The $6 profit is 20% of $30.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b3b-05", o: "b3b", type: "num", marks: 2, diff: 3,
@@ -346,7 +346,7 @@
         "Per unit = $383,420 ÷ 20,000 = $19.171, so $19.17."
       ],
       why: "Over a longer life, each year's costs are discounted with the factors given; the present values are added and spread over the units of the life.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b3b-06", o: "b3b", type: "mc", marks: 2, diff: 3,
@@ -355,7 +355,7 @@
       answer: 2,
       wrong: { 0: "This divides the costs by the price, not by the contribution of $15.", 1: "This leaves out the $150,000 of decommissioning.", 3: "This leaves out the $500,000 of development." },
       why: "Contribution = $25 − $10 = $15 a unit. Other costs = $500,000 + $250,000 + $150,000 = $900,000; $900,000 ÷ $15 = 60,000 units over the life.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b3b-07", o: "b3b", type: "num", marks: 2, diff: 2,
@@ -367,7 +367,7 @@
         "Per delegate = $200,000 ÷ 360 = $555.555..., so $555.56."
       ],
       why: "Life-cycle costing works for services too: all the course's costs from design to closure are spread over every delegate across its life.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b3b-08", o: "b3b", type: "mc", marks: 2, diff: 2,
@@ -376,7 +376,7 @@
       answer: 3,
       wrong: { 0: "This leaves out the $300,000 of development.", 1: "This leaves out the $50,000 of disposal.", 2: "This is the contribution only, before development and disposal." },
       why: "Life-cycle profit = $150,000 + $250,000 + $100,000 − $300,000 − $50,000 = $150,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b3b-09", o: "b3b", type: "match", marks: 2, diff: 1,
@@ -385,7 +385,7 @@
       cols: ["Yes", "No"],
       answer: [0, 0, 0, 1],
       why: "A life-cycle cost includes every cost the product causes, before, during and after production. Costs the product does not cause, such as unchanged head office costs, are not part of it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b3b-10", o: "b3b", type: "num", marks: 2, diff: 2,
@@ -396,7 +396,7 @@
         "Price = $16 × 1.25 = $20."
       ],
       why: "A mark-up is a share of cost, so the price is the life-cycle cost per unit plus 25% of it, covering every cost of the life.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b3b-11", o: "b3b", type: "mc", marks: 2, diff: 2,
@@ -405,7 +405,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: the divisor is the units sold over the whole life.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: each year's fixed cost is part of the total." },
       why: "Fixed costs recur every year of the life, so they are counted for each year. The total is spread over all the units sold in the life, not one year's.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b3b-12", o: "b3b", type: "mc", marks: 2, diff: 3,
@@ -414,7 +414,7 @@
       answer: 1,
       wrong: { 0: "This spreads the whole $1,500,000 over 40,000 units, treating all cost as fixed.", 2: "This ignores that the fixed costs are spread over fewer units.", 3: "This adds the fixed cost per unit at 40,000 units ($12.50) to the old $30, which already included fixed cost." },
       why: "Total cost = 50,000 × $30 = $1,500,000, of which $1,000,000 is variable: $20 a unit. At 40,000 units: $500,000 ÷ 40,000 + $20 = $12.50 + $20 = $32.50.",
-      rev: []
+      rev: ["fact"]
     },
     {
       id: "b3b-13", o: "b3b", type: "mc", marks: 2, diff: 1,
@@ -428,7 +428,7 @@
       answer: 2,
       wrong: { 0: "One year's figures are an annual cost, not a life-cycle cost.", 1: "Production costs leave out development, marketing and withdrawal.", 3: "Development is only one part of the cost, and launch is only one stage." },
       why: "A life-cycle cost spreads every cost from development to withdrawal over every unit expected to be sold across the life.",
-      rev: []
+      rev: ["solve", "fact"]
     },
 
     // b3c: what life-cycle costing brings
@@ -445,7 +445,7 @@
       answer: [0, 2],
       wrong: { 1: "Life-cycle costing sits beside annual budgets; it does not replace them.", 3: "It improves decisions but cannot guarantee profit.", 4: "It makes sure development costs are recovered over the life, not ignored." },
       why: "Life-cycle costing gathers every cost of the product's life, and because most cost is committed at design, seeing it then lets managers design cost out.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b3c-02", o: "b3c", type: "mc", marks: 2, diff: 2,
@@ -459,7 +459,7 @@
       answer: 0,
       wrong: { 1: "Development can be costly whatever the life; a short life gives less time to recover it.", 2: "Annual reports cover a financial year, which need not match a product's life.", 3: "Unsold stock and equipment still have to be dealt with at the end." },
       why: "With a 12-month life, prices and volumes must recover all development and launch costs quickly, so the whole life has to be costed before launch.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b3c-03", o: "b3c", type: "mc", marks: 2, diff: 1,
@@ -468,7 +468,7 @@
       answer: 3,
       wrong: { 0: "By then every cost has been incurred and nothing can be changed.", 1: "By maturity, the design that fixes most costs was decided long ago.", 2: "In decline most costs are already incurred." },
       why: "Most life-cycle cost is committed by design decisions, so the chance to reduce it is greatest before those decisions are final.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b3c-04", o: "b3c", type: "match", marks: 2, diff: 2,
@@ -482,7 +482,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "A whole-life view can reveal losses hidden by good years, and supports prices that cover every cost. Services and assets have life cycles too. Its point is to look across the life, not one year.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b3c-05", o: "b3c", type: "mc", marks: 2, diff: 2,
@@ -496,7 +496,7 @@
       answer: 3,
       wrong: { 0: "Writing off development does not change how fixed costs behave.", 1: "Writing them off once is not double counting; the issue is timing.", 2: "Inventory valuation is a separate matter." },
       why: "Charging development to the early years makes launches look poor and later years look strong. Matching all costs to the product over its life shows its true profitability.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b3c-06", o: "b3c", type: "mc", marks: 2, diff: 2,
@@ -505,7 +505,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: withdrawal and clean-up are part of the life-cycle cost.", 1: "Statement 1 is also correct: comparing lifetime cost and revenue can show a product will not pay.", 3: "Both are genuine benefits of life-cycle costing." },
       why: "Comparing lifetime revenue with lifetime cost before launch can stop a product that will never pay, and including disposal and clean-up brings environmental costs into the decision.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b3c-07", o: "b3c", type: "mc", marks: 2, diff: 2,
@@ -519,7 +519,7 @@
       answer: 2,
       wrong: { 0: "Pricing to cover all life costs is a key benefit.", 1: "Tracking actual against a life-cycle budget is a benefit.", 3: "Early visibility of cost is the main benefit." },
       why: "Life-cycle costing depends on forecasts of sales and costs over many years, which remain uncertain; it does not make them certain.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b3c-08", o: "b3c", type: "mc", marks: 2, diff: 3,
@@ -533,7 +533,7 @@
       answer: 0,
       wrong: { 1: "Life-cycle costing measures cost; by itself it does not cut production cost.", 2: "Sales met forecast; the problem was the price, not volume.", 3: "Design and testing are fixed costs of the life, whatever the costing method." },
       why: "Pricing from production cost ignored pre-production costs. A life-cycle cost per unit includes design and testing, so a price built on it would recover them.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b3c-09", o: "b3c", type: "mr", marks: 2, diff: 2,
@@ -548,7 +548,7 @@
       answer: [0, 2],
       wrong: { 1: "Waiting until withdrawal removes any chance to act.", 3: "Control covers all life-cycle costs, not just production.", 4: "The point is to judge results against the whole-life plan." },
       why: "A life-cycle budget for each stage lets actual costs be checked stage by stage, so problems are found while there is still time to act.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b3c-10", o: "b3c", type: "mc", marks: 2, diff: 2,
@@ -562,7 +562,7 @@
       answer: 1,
       wrong: { 0: "Purchase price is only part of the cost; running costs over 20 years may outweigh it.", 2: "One year's running cost ignores the rest of the life and the purchase price.", 3: "Maintenance is only one part of the whole-life cost." },
       why: "Life-cycle costing compares the whole-life cost of each option, purchase, running, maintenance and disposal, so the cheapest system over its life is chosen.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b3c-11", o: "b3c", type: "match", marks: 2, diff: 1,
@@ -571,7 +571,7 @@
       cols: ["Annual reporting", "Life-cycle costing"],
       answer: [0, 1, 1, 0],
       why: "Annual reporting covers a financial year and charges research to that year. Life-cycle costing follows the product across its life, including the planned cost of withdrawal.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b3c-12", o: "b3c", type: "mc", marks: 2, diff: 3,
@@ -585,7 +585,7 @@
       answer: 1,
       wrong: { 0: "Early losses are normal while launch costs are high and sales low.", 2: "Life-cycle costing includes early losses, within the whole-life total.", 3: "Early losses often come from launch costs and low volumes, not price." },
       why: "Introduction usually brings losses. Life-cycle costing compares all costs and revenues over the life, so the decision rests on the lifetime result, not the first year.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b3c-13", o: "b3c", type: "mc", marks: 2, diff: 2,
@@ -599,7 +599,7 @@
       answer: 1,
       wrong: { 0: "Pre-launch costs are a central part of life-cycle cost.", 2: "It is most useful before launch.", 3: "Marketing over the life is included." },
       why: "Life-cycle costs and revenues must be estimated years ahead, so the result is only as good as those forecasts, especially for long or uncertain lives.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [
@@ -619,7 +619,7 @@
             "Per unit = $3,020,000 ÷ 80,000 = $37.75."
           ],
           why: "Every cost from development to decommissioning is added, with annual costs counted for each year they arise, and spread over all 80,000 units of the life.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-b3-01-2", type: "mc", marks: 2, diff: 2,
@@ -628,7 +628,7 @@
           answer: 2,
           wrong: { 0: "This leaves out the $600,000 of development.", 1: "This leaves out the $70,000 of decommissioning.", 3: "This prices every unit at $60, ignoring the fall to $50." },
           why: "Revenue = 35,000 × $60 + 45,000 × $50 = $2,100,000 + $2,250,000 = $4,350,000. Costs total $3,020,000, so life-cycle profit = $1,330,000.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-b3-01-3", type: "match", marks: 2, diff: 1,
@@ -637,7 +637,7 @@
           cols: ["Development", "Introduction", "Maturity", "Decline"],
           answer: [0, 1, 2, 3],
           why: "Pre-launch spending is development; the launch campaign is introduction; defending share against price cuts at peak sales is maturity; decommissioning follows decline.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-b3-01-4", type: "mr", marks: 2, diff: 2,
@@ -652,7 +652,7 @@
           answer: [0, 3],
           wrong: { 1: "The forecast stays an estimate; life-cycle costing relies on it.", 2: "The cost still arises; life-cycle costing only plans for it.", 4: "Annual accounts are still required; life-cycle costing is a management tool beside them." },
           why: "Life-cycle costing supports the launch decision before costs are committed, and shows the full cost per unit that prices must recover.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-b3-01-5", type: "match", marks: 2, diff: 2,
@@ -666,10 +666,10 @@
           cols: ["True", "False"],
           answer: [0, 0, 1, 1],
           why: "$37.75 exceeds $20 because fixed, development and other costs are added. More units spread fixed costs thinner. Development and decommissioning are part of the life-cycle cost and are planned from the start.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     }
   ]
 };
