@@ -32,14 +32,14 @@
         { t: "Weighted average standard margin", d: "Total budgeted margin divided by total budgeted units: the margin of one unit sold in the budgeted mix." }
       ],
       example: {
-        scenario: "Ravelin Ltd budgeted to sell 6,000 units of A (standard contribution $10) and 4,000 units of B (standard contribution $25). It sold 7,700 units of A and 3,300 units of B.",
+        scenario: "Dunlin Ltd budgeted to sell 3,000 units of A (standard contribution $8) and 2,000 units of B (standard contribution $20). It sold 3,900 units of A and 1,600 units of B.",
         steps: [
-          "Total actual sales = 11,000 units; in the budgeted 60:40 mix that is A 6,600 and B 4,400.",
-          "Mix: A (7,700 − 6,600) x $10 = $11,000 (F); B (3,300 − 4,400) x $25 = $27,500 (A); total $16,500 (A).",
-          "Weighted average contribution = ($60,000 + $100,000) ÷ 10,000 = $16.",
-          "Quantity: (11,000 − 10,000) x $16 = $16,000 (F)."
+          "Total actual sales = 5,500 units; in the budgeted 60:40 mix that is A 3,300 and B 2,200.",
+          "Mix: A (3,900 − 3,300) x $8 = $4,800 (F); B (1,600 − 2,200) x $20 = $12,000 (A); total $7,200 (A).",
+          "Weighted average contribution = ($24,000 + $40,000) ÷ 5,000 = $12.80.",
+          "Quantity: (5,500 − 5,000) x $12.80 = $6,400 (F)."
         ],
-        answer: "Ravelin sold 1,000 more units than planned (quantity $16,000 F), but too many of the lower-margin A (mix $16,500 A): the sales volume variance is $500 (A)."
+        answer: "Dunlin sold 500 more units than planned (quantity $6,400 F), but too many of the lower-margin A (mix $7,200 A): the sales volume variance is $800 (A)."
       },
       traps: [
         { wrong: "Value the mix variance at actual margins.", right: "Use standard contribution or profit per unit; price changes belong in the sales price variance." },
@@ -81,15 +81,15 @@
         { t: "Standard margin", d: "Standard contribution per unit under marginal costing, or standard profit per unit under absorption costing." }
       ],
       example: {
-        scenario: "Corbel Ltd budgeted 2,000 units of X (standard profit $12), 3,000 of Y ($8) and 5,000 of Z ($5). It sold 2,100 of X, 2,700 of Y and 4,700 of Z.",
+        scenario: "Pennant Ltd budgeted 1,000 units of X (standard profit $15), 1,500 of Y ($10) and 2,500 of Z ($4). It sold 1,150 of X, 1,300 of Y and 2,350 of Z.",
         steps: [
-          "Volume: X +100 x $12 = $1,200 (F); Y −300 x $8 = $2,400 (A); Z −300 x $5 = $1,500 (A); total $2,700 (A).",
-          "Actual 9,500 units in the budgeted 20:30:50 mix: X 1,900, Y 2,850, Z 4,750.",
-          "Mix: X +200 x $12 = $2,400 (F); Y −150 x $8 = $1,200 (A); Z −50 x $5 = $250 (A); total $950 (F).",
-          "Average standard profit = $73,000 ÷ 10,000 = $7.30; quantity = (9,500 − 10,000) x $7.30 = $3,650 (A).",
-          "Check: $950 (F) + $3,650 (A) = $2,700 (A)."
+          "Volume: X +150 x $15 = $2,250 (F); Y −200 x $10 = $2,000 (A); Z −150 x $4 = $600 (A); total $350 (A).",
+          "Actual 4,800 units in the budgeted 20:30:50 mix: X 960, Y 1,440, Z 2,400.",
+          "Mix: X +190 x $15 = $2,850 (F); Y −140 x $10 = $1,400 (A); Z −50 x $4 = $200 (A); total $1,250 (F).",
+          "Average standard profit = $40,000 ÷ 5,000 = $8.00; quantity = (4,800 − 5,000) x $8.00 = $1,600 (A).",
+          "Check: $1,250 (F) + $1,600 (A) = $350 (A)."
         ],
-        answer: "Corbel sold 500 fewer units than planned (quantity $3,650 A), partly offset by a richer mix (mix $950 F): volume $2,700 (A)."
+        answer: "Pennant sold 200 fewer units than planned (quantity $1,600 A), partly offset by a richer mix (mix $1,250 F): volume $350 (A)."
       },
       traps: [
         { wrong: "Mix plus quantity equals the total sales variance.", right: "They make up the volume variance; the sales price variance is separate." },
@@ -118,20 +118,20 @@
         "Total mix variance = $27,500 − $11,000 = $16,500 (A)."
       ],
       why: "The mix variance compares the actual units of each product with the actual total in the budgeted mix, at standard contribution. Too much of the lower-margin A was sold, so it is adverse.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5a-02", o: "d5a", type: "mc", marks: 2, diff: 2,
-      stem: "A firm budgeted to sell 6,000 units of A (standard contribution $10) and 4,000 units of B (standard contribution $25). It sold 11,000 units in total. What is the sales quantity contribution variance?",
-      options: ["$17,500 (F)", "$500 (A)", "$16,000 (A)", "$16,000 (F)"],
-      answer: 3,
+      stem: "A firm budgeted to sell 2,500 units of C (standard contribution $12) and 1,500 units of D (standard contribution $30). It sold 3,600 units in total. What is the sales quantity contribution variance?",
+      options: ["$8,400 (A)", "$7,500 (F)", "$7,500 (A)", "$4,800 (A)"],
+      answer: 2,
       wrong: {
-        0: "This uses a simple average of the two contributions ($17.50) instead of the weighted average.",
-        1: "This is the sales volume variance, which also includes the mix effect.",
-        2: "The size is right, but 1,000 more units than budget is favourable."
+        0: "This uses a simple average of the two contributions ($21) instead of the weighted average.",
+        1: "The size is right, but 400 fewer units than budget is adverse.",
+        3: "This values the shortfall at C's contribution only, not at the weighted average of the budgeted mix."
       },
-      why: "Weighted average contribution = ($60,000 + $100,000) ÷ 10,000 = $16. Quantity = (11,000 − 10,000) x $16 = $16,000 (F).",
-      rev: []
+      why: "Weighted average contribution = ($30,000 + $45,000) ÷ 4,000 = $18.75. Quantity = (3,600 − 4,000) x $18.75 = $7,500 (A).",
+      rev: ["fact"]
     },
     {
       id: "d5a-03", o: "d5a", type: "num", marks: 2, diff: 3,
@@ -146,18 +146,18 @@
         "Total = $2,400 − $1,200 − $250 = $950 (F)."
       ],
       why: "Under absorption costing the variances use standard profit per unit. A higher share of X, the highest-margin product, makes the mix favourable.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5a-04", o: "d5a", type: "num", marks: 2, diff: 2,
-      stem: "Corbel Ltd budgeted to sell 10,000 units in total with a total standard profit of $73,000. It actually sold 9,500 units. What is the sales quantity profit variance? Give the size of the variance to the nearest $.",
-      answer: { value: 3650, dp: 0, unit: "$" },
+      stem: "Halden Ltd uses absorption costing. It budgeted to sell 12,000 units in total with a total standard profit of $93,000. It actually sold 12,800 units. What is the sales quantity profit variance? Give the size of the variance to the nearest $.",
+      answer: { value: 6200, dp: 0, unit: "$" },
       steps: [
-        "Weighted average standard profit = $73,000 ÷ 10,000 = $7.30 a unit.",
-        "Quantity variance = (9,500 − 10,000) x $7.30 = $3,650 (A)."
+        "Weighted average standard profit = $93,000 ÷ 12,000 = $7.75 a unit.",
+        "Quantity variance = (12,800 − 12,000) x $7.75 = $6,200 (F)."
       ],
-      why: "The quantity variance values the shortfall in total units at the weighted average standard profit, the profit of one unit sold in the budgeted mix.",
-      rev: []
+      why: "The quantity variance values the change in total units at the weighted average standard profit, the profit of one unit sold in the budgeted mix.",
+      rev: ["fact"]
     },
     {
       id: "d5a-05", o: "d5a", type: "mc", marks: 2, diff: 2,
@@ -175,7 +175,7 @@
         3: "With total units on budget there is no favourable quantity variance."
       },
       why: "Total units on budget gives a nil quantity variance. Selling more of the lowest-margin range, and so less of the others, makes the mix adverse.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5a-06", o: "d5a", type: "num", marks: 2, diff: 2,
@@ -190,7 +190,7 @@
         "Total = $14,400 − $7,200 = $7,200 (F)."
       ],
       why: "Total units equal budget, so the whole volume effect is mix: selling 600 more of the higher-margin Q in place of P gains $12 a unit.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5a-07", o: "d5a", type: "mc", marks: 2, diff: 1,
@@ -208,7 +208,7 @@
         3: "Actual margins would mix in price and cost changes, which have their own variances."
       },
       why: "Under marginal costing, fixed costs are not charged to units, so the margin per unit is the standard contribution.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5a-08", o: "d5a", type: "mr", marks: 2, diff: 2,
@@ -227,7 +227,7 @@
         4: "Higher prices on the same units give a sales price variance, not a quantity variance."
       },
       why: "The quantity variance reflects total units sold. A larger market or a competitor's exit raises total sales above budget.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5a-09", o: "d5a", type: "mc", marks: 2, diff: 2,
@@ -240,18 +240,18 @@
         3: "Both statements describe the variance as PM teaches it."
       },
       why: "Mix analysis makes sense where customers choose between products or buy them together, and it uses standard margins so that price changes do not distort it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5a-10", o: "d5a", type: "num", marks: 2, diff: 1,
-      stem: "A firm budgets to sell 6,000 units of A at a standard contribution of $10 and 4,000 units of B at a standard contribution of $25. What is the weighted average standard contribution per unit? Give your answer to two decimal places.",
-      answer: { value: 16, dp: 2, unit: "$" },
+      stem: "A firm budgets to sell 1,500 units of E at a standard contribution of $9, 900 units of F at $22 and 600 units of G at $14. What is the weighted average standard contribution per unit? Give your answer to two decimal places.",
+      answer: { value: 13.9, dp: 2, unit: "$" },
       steps: [
-        "Total budgeted contribution = 6,000 x $10 + 4,000 x $25 = $160,000.",
-        "Weighted average = $160,000 ÷ 10,000 = $16.00."
+        "Total budgeted contribution = 1,500 x $9 + 900 x $22 + 600 x $14 = $13,500 + $19,800 + $8,400 = $41,700.",
+        "Weighted average = $41,700 ÷ 3,000 = $13.90."
       ],
       why: "The weighted average weights each product's margin by its budgeted units; it is the margin of one unit sold in the budgeted mix.",
-      rev: []
+      rev: ["fact"]
     },
     {
       id: "d5a-11", o: "d5a", type: "mc", marks: 2, diff: 3,
@@ -269,7 +269,7 @@
         3: "The planned number and mix would give nil variances."
       },
       why: "Adverse quantity means fewer units in total; favourable mix means the blend moved to higher-margin items, such as fewer customers who each spent on premium items.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5a-12", o: "d5a", type: "match", marks: 2, diff: 2,
@@ -283,7 +283,7 @@
       cols: ["Sales mix variance", "Sales quantity variance"],
       answer: [1, 0, 1, 0],
       why: "A smaller market and a strike cut total units sold, which is quantity. A rival's move on one model and a switch between packs change the blend sold, which is mix.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5a-13", o: "d5a", type: "mc", marks: 2, diff: 2,
@@ -301,7 +301,7 @@
         3: "Volume equals mix plus quantity; with quantity nil, volume equals mix, not quantity."
       },
       why: "The quantity variance depends on total units against budget. With 20,000 units sold as budgeted, it is nil, and the whole volume variance is mix.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5a-14", o: "d5a", type: "mc", marks: 2, diff: 3,
@@ -315,7 +315,7 @@
         3: "The size is right, but the blend moved towards Basic, the lowest margin, so it is adverse."
       },
       why: "Actual 11,000 units in the budgeted 5:3:2 mix: 5,500, 3,300 and 2,200. Mix: Basic $12,000 (F), Standard $10,000 (A), Deluxe $16,000 (A): $14,000 (A).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5a-15", o: "d5a", type: "mc", marks: 2, diff: 2,
@@ -333,7 +333,7 @@
         3: "Losing sales of the highest-margin product shifts the blend down: adverse mix."
       },
       why: "A fall in demand for all products in proportion keeps the budgeted mix and cuts total units: an adverse quantity variance with no mix effect.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5b-01", o: "d5b", type: "num", marks: 2, diff: 1,
@@ -344,7 +344,7 @@
         "−$4,000 + $9,000 = +$5,000, so $5,000 (F)."
       ],
       why: "The sales volume variance, at standard margins, is the sum of the mix and quantity variances; netting adverse against favourable leaves $5,000 favourable.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5b-02", o: "d5b", type: "mc", marks: 2, diff: 2,
@@ -357,21 +357,21 @@
         3: "This subtracts the sizes and gets the direction wrong too."
       },
       why: "Mix = volume − quantity = (−$2,000) − (+$6,000) = −$8,000, so $8,000 adverse.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5b-03", o: "d5b", type: "num", marks: 2, diff: 2,
       stem: "Using the data below for Carrick Ltd, which uses absorption costing, what is the total sales volume profit variance? Give the size of the variance to the nearest $.",
-      table: { caption: "Carrick Ltd: sales for the period", head: ["Product", "Budgeted units", "Standard profit per unit", "Actual units"], rows: [["X", "2,000", "$12", "2,100"], ["Y", "3,000", "$8", "2,700"], ["Z", "5,000", "$5", "4,700"]] },
-      answer: { value: 2700, dp: 0, unit: "$" },
+      table: { caption: "Carrick Ltd: sales for the period", head: ["Product", "Budgeted units", "Standard profit per unit", "Actual units"], rows: [["X", "2,000", "$14", "1,800"], ["Y", "3,000", "$9", "3,300"], ["Z", "5,000", "$6", "5,400"]] },
+      answer: { value: 2300, dp: 0, unit: "$" },
       steps: [
-        "X: (2,100 − 2,000) x $12 = $1,200 (F).",
-        "Y: (2,700 − 3,000) x $8 = $2,400 (A).",
-        "Z: (4,700 − 5,000) x $5 = $1,500 (A).",
-        "Total = $1,200 − $2,400 − $1,500 = $2,700 (A)."
+        "X: (1,800 − 2,000) x $14 = $2,800 (A).",
+        "Y: (3,300 − 3,000) x $9 = $2,700 (F).",
+        "Z: (5,400 − 5,000) x $6 = $2,400 (F).",
+        "Total = $2,700 + $2,400 − $2,800 = $2,300 (F)."
       ],
-      why: "The sales volume variance compares actual with budgeted units for each product at standard profit. It equals mix $950 (F) plus quantity $3,650 (A).",
-      rev: []
+      why: "The sales volume variance compares actual with budgeted units for each product at standard profit. It equals mix $1,950 (A) plus quantity $4,250 (F).",
+      rev: ["fact"]
     },
     {
       id: "d5b-04", o: "d5b", type: "mc", marks: 2, diff: 2,
@@ -389,7 +389,7 @@
         3: "The split explains the variance; it does not change its direction."
       },
       why: "The split separates selling more or fewer units in total (quantity) from selling a different blend (mix), pointing managers to different causes.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5b-05", o: "d5b", type: "match", marks: 2, diff: 2,
@@ -402,7 +402,7 @@
       cols: ["Sales mix", "Sales quantity", "Sales volume"],
       answer: [1, 0, 2],
       why: "Actual total units in the budgeted mix splits the volume variance: from budget to it is quantity, and from it to actual is mix.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5b-06", o: "d5b", type: "mc", marks: 2, diff: 1,
@@ -420,7 +420,7 @@
         2: "The variance is not shared equally; with one product it is all quantity."
       },
       why: "A single product has no mix, so the mix variance is nil and the volume variance is entirely a quantity variance.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5b-07", o: "d5b", type: "num", marks: 2, diff: 2,
@@ -431,7 +431,7 @@
         "400 x $15 = $6,000 (A)."
       ],
       why: "Marginal costing values the volume variance at standard contribution, $15. Absorption costing would use standard profit, $10, giving $4,000 (A).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5b-08", o: "d5b", type: "mr", marks: 2, diff: 2,
@@ -450,7 +450,7 @@
         4: "A nil mix still leaves the quantity variance, so volume need not be nil."
       },
       why: "Volume splits into mix and quantity, all at standard margins: standard profit under absorption costing, standard contribution under marginal costing.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5b-09", o: "d5b", type: "mc", marks: 2, diff: 2,
@@ -463,7 +463,7 @@
         3: "Both follow from the way the sales variances are built."
       },
       why: "The sales margin variance splits into price and volume, and volume splits into mix and quantity, so both statements hold.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5b-10", o: "d5b", type: "mc", marks: 2, diff: 3,
@@ -481,7 +481,7 @@
         2: "Each large variance needs explaining, even if they offset."
       },
       why: "The split shows two large effects: many more units sold, but a blend shifted heavily to lower-margin products. Both need managing even though they nearly cancel.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5b-11", o: "d5b", type: "num", marks: 2, diff: 2,
@@ -492,7 +492,7 @@
         "Quantity variance = 800 x $14 = $11,200 (F)."
       ],
       why: "The quantity variance values the change in total units at the weighted average standard contribution, which is the margin of a unit sold in the budgeted mix.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5b-12", o: "d5b", type: "match", marks: 2, diff: 2,
@@ -501,7 +501,7 @@
       cols: ["$2,000 (F)", "$2,000 (A)", "$2,500 (A)", "$2,500 (F)"],
       answer: [1, 2, 0],
       why: "Volume is mix plus quantity, netting favourable against adverse: +3,000 − 5,000 = 2,000 (A); −4,500 + 2,000 = 2,500 (A); +1,500 + 500 = 2,000 (F).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5b-13", o: "d5b", type: "mc", marks: 2, diff: 2,
@@ -519,7 +519,7 @@
         3: "The volume variance remains; only its valuation changes."
       },
       why: "Standard contribution is larger than standard profit by the fixed overhead per unit, so the same unit difference gives a larger volume variance under marginal costing.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [
@@ -538,7 +538,7 @@
             "Quantity = (9,000 − 8,000) x $27.50 = $27,500 (F)."
           ],
           why: "The quantity variance values the 1,000 extra bikes at the weighted average standard contribution of the budgeted mix.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d5-01-2", type: "mc", marks: 2, diff: 2,
@@ -551,7 +551,7 @@
             3: "This adds the $13,500 mix variance to the quantity variance as if it were favourable."
           },
           why: "Basic +1,400 x $20 = $28,000 (F); Standard −300 x $30 = $9,000 (A); Deluxe −100 x $50 = $5,000 (A): $14,000 (F).",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d5-01-3", type: "match", marks: 2, diff: 2,
@@ -565,7 +565,7 @@
           cols: ["True", "False"],
           answer: [0, 0, 0, 1],
           why: "Mix = $14,000 (F) − $27,500 (F) = $13,500 (A), and volume = mix + quantity. Growth of 12.5% in every model keeps the budgeted mix. Standard, not actual, contribution is used.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d5-01-4", type: "mr", marks: 2, diff: 2,
@@ -584,14 +584,14 @@
             4: "The costing method decides the margin used, not the direction of the mix."
           },
           why: "The rival took sales from Ferrand's higher-margin models, and the promotion pushed buyers to the lowest-margin Basic, both shifting the blend downwards.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d5-01-5", type: "mc", marks: 2, diff: 3,
           stem: "What is the best assessment of Ines's claim?",
           options: [
             "She is right: the quantity variance shows that the year went to plan",
-            "She is partly right: more units, but a poorer mix lost half the gain",
+            "She is partly right: more units, but a poorer mix lost nearly half the gain",
             "She is wrong: the sales volume variance is adverse",
             "She is wrong: fewer units were sold than budgeted"
           ],
@@ -602,10 +602,10 @@
             3: "9,000 bikes were sold against a budget of 8,000."
           },
           why: "Selling 1,000 more bikes gained $27,500 (quantity), but the shift to Basic lost $13,500 (mix), so volume gained only $14,000. The growth came partly from a lower-margin blend.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     }
   ]
 };
