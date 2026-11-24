@@ -2052,8 +2052,18 @@ which applies. Pinyin is cut into syllables by a pattern checked against all 5,1
 its characters). The review asks it as "Which tones?" with the pinyin among one-syllable changes.
 Tested in headless Chromium: the level page in six languages, a right answer by tapping, a wrong one by keyboard with
 a take-back, no scrolling at 390 and 320 px, the review item. Not tested: a real phone, Safari, any device voice
-(headless Chromium has none, so the by-ear questions were not run). Still to build from the plan below: the pitch line
-of one's own voice, and errors weighted to the tone pairs a learner confuses.
+(headless Chromium has none, so the by-ear questions were not run).
+
+**Live too (same day): mix-ups and the pitch line.** Every tone typed is counted on this device (`zh-tone-errors-v1`:
+per tone as written, how often asked and what it was taken for); a part draws its words weighted by the miss rate of
+their tones (1 plus each tone's (misses + 1) / (asked + 4): a prior of one miss in four until a tone is known, chosen,
+not measured), and once a tone was asked 10 times and taken for another 3 times, the screen names the pair ("You often
+type 2 for tone 3"). After an answer, "Say it and see" opens the microphone (on a tap only; the sound is read in the
+page and neither kept nor sent), finds the pitch frame by frame (autocorrelation, 70-500 Hz), scales it to the
+speaker's own range and draws it over the tone shapes as said (Chao's numbers 55, 35, 214, 51; 3-3 drawn 2-3).
+Tested in headless Chromium with a synthetic rising voice given as the microphone (the line rises over a 4th tone's
+falling shape) and a stored record of 3 taken for 2 (the pair is named). Not tested: a real microphone, a phone,
+Safari; after a right answer the drill moves on by itself, so the microphone is mostly used after a miss.
 
 
 Why: the owner knows many words but reads them by their pinyin letters without the tones, and is corrected for it
