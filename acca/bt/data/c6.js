@@ -702,6 +702,52 @@
       wrong: { 1: "Input validation checks data being keyed in; it does not recover lost data.", 2: "Output review checks results, not the recovery of systems.", 3: "Master file review checks changes to standing data, not recovery after a disaster." },
       why: "Regular back-ups held off site, with a recovery plan, are general controls: they protect the whole IT environment, so systems can be restored after a disaster.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "c6a-16", o: "c6a", type: "mc", marks: 2, diff: 3,
+      stem: "Written procedures at Harrowgate Pharmacies require two staff to count the controlled drugs in every branch each night and to reconcile the stock weekly. The managing director often tells branch staff to skip the counts when the shops are busy, and says openly that controls 'just slow us down'. Several branches have stopped counting.\nWhich part of internal control is weakest?",
+      options: [
+        "The written control procedures",
+        "Internal check",
+        "External audit",
+        "The control environment"
+      ],
+      answer: 3,
+      wrong: { 0: "The procedures are well designed; they fail because leaders undermine them.", 1: "The two-person count is an internal check, and it is sound when carried out.", 2: "External audit is not part of the company's internal control." },
+      why: "The control environment is the attitude and actions of directors and managers towards control. A director who dismisses controls weakens it, and good procedures then go unused.",
+      rev: []
+    },
+    {
+      id: "c6c-16", o: "c6c", type: "match", marks: 2, diff: 2,
+      stem: "After a small fraud, the directors of Wexley Motors, a car dealership, asked the finance manager to tighten controls. She brought in the four controls below and wants to show the board that they cover several different types of control.\nMatch each control to its type.",
+      rows: [
+        "The bank statement is reconciled to the cash book each month",
+        "Cash from sales is locked in a safe until it is banked",
+        "The person who records sales never handles the cash",
+        "Purchases over $5,000 need the finance director's signature"
+      ],
+      cols: ["Physical", "Authorisation", "Segregation of duties", "Arithmetic and accounting"],
+      answer: [3, 0, 2, 1],
+      why: "A bank reconciliation is an arithmetic and accounting control. A safe is a physical control. Keeping recording apart from custody of cash is segregation of duties. A signature above a limit is authorisation.",
+      rev: []
+    },
+    {
+      id: "c6c-17", o: "c6c", type: "mc", marks: 2, diff: 2,
+      stem: "At Orrin Logistics every journal entry over $10,000 must be approved by the financial controller. Near the year end the managing director, the controller's own manager, told her to post a $90,000 sale for goods not yet delivered, without the usual approval, so that the year's profit target would be met.\nWhich limit of internal control does this show?",
+      options: ["Collusion", "Human error", "Cost exceeding benefit", "Management override"],
+      answer: 3,
+      wrong: { 0: "Collusion is staff acting together to defeat a control such as segregation; here a senior manager bypasses it by order.", 1: "The entry is deliberate, not a mistake.", 2: "The approval control is cheap to run; the problem is that it was bypassed." },
+      why: "Management override is a senior person bypassing a control. Controls depend on managers respecting them, so they give only reasonable assurance.",
+      rev: []
+    },
+    {
+      id: "c6e-16", o: "c6e", type: "mc", marks: 2, diff: 3,
+      stem: "A clerk at Wendle Plumbing keys a customer's order into the sales system, typing account 40217 instead of 40271. Both accounts exist, the quantity and price are within the allowed ranges, and every field is in the right format, so the system accepts the order. The goods are charged to the wrong customer.\nWhich control would most likely have caught this error?",
+      options: ["An existence check", "A format check", "A range check", "Verification"],
+      answer: 3,
+      wrong: { 0: "Account 40217 exists, so an existence check passes it.", 1: "The number has the right format, so a format check passes it.", 2: "Quantity and price were within range, so a range check passes it." },
+      why: "Validation checks only that data is reasonable and follows the rules; a valid but wrong code passes. Verification compares the input with its source document, so it catches the wrong account.",
+      rev: []
     }
   ],
   mtq: [

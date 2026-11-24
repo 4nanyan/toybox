@@ -1069,6 +1069,67 @@
       wrong: { 0: "Team management combines high concern for people with high concern for output, which Owen lacks.", 2: "Owen's concern for production is low, not moderate.", 3: "Owen shows high concern for people, not low." },
       why: "Low concern for production (1) with high concern for people (9) is 1,9, country club management.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "d1b-16", o: "d1b", type: "match", marks: 2, diff: 2,
+      stem: "Agnieszka manages a laundry that cleans linen for three hospitals. Her diary for one week includes the four activities below. She wants to understand which of her roles takes most of her time.\nAccording to Mintzberg, match each activity to the managerial role it shows.",
+      rows: [
+        "Agreeing next year's price for detergent with a supplier",
+        "Giving a local radio interview about a new hospital contract",
+        "Deciding how next year's budget is split between the three sites",
+        "Briefing her supervisors on new hygiene rules she has read about"
+      ],
+      cols: ["Spokesperson", "Disseminator", "Resource allocator", "Negotiator"],
+      answer: [3, 0, 2, 1],
+      why: "Bargaining over a price is the negotiator role. Speaking to outsiders for the unit is spokesperson. Sharing out the budget is resource allocator. Passing information to her own staff is disseminator.",
+      rev: []
+    },
+    {
+      id: "d1c-16", o: "d1c", type: "mc", marks: 2, diff: 2,
+      stem: "Ines is a junior IT analyst at Corvin Wholesale with no staff of her own and no say over pay or promotion. She is the only person who understands the old stock system that runs the warehouse, so the operations director will not approve any change to stock procedures until Ines has given her view.\nAccording to French and Raven, which kind of power does Ines hold?",
+      options: ["Legitimate", "Referent", "Expert", "Reward"],
+      answer: 2,
+      wrong: { 0: "Legitimate power comes from a post; Ines holds a junior one with no staff.", 1: "Referent power comes from personal appeal; the director defers to her knowledge.", 3: "Ines has no say over pay or promotion, so she holds no reward power." },
+      why: "Expert power rests on knowledge that others need. Ines influences a director without authority over him because only she understands the system.",
+      rev: []
+    },
+    {
+      id: "d1c-17", o: "d1c", type: "mr", marks: 2, diff: 3,
+      stem: "Marcus, a sales manager at Pell Engineering, delegates the preparation of a large tender to Leah, a senior sales executive. He does not tell the estimating team that she may ask them for cost figures, and they refuse her requests. The tender is submitted late and the client rejects it. The sales director holds Marcus to account.\nWhich TWO statements are correct?",
+      options: [
+        "Leah alone answers for the late tender",
+        "Marcus remains accountable for the result",
+        "Delegating ended Marcus's responsibility",
+        "Leah lacked the authority the task needed",
+        "The estimating team breached the scalar chain"
+      ],
+      answer: [1, 3],
+      wrong: { 0: "Leah answers to Marcus for the task, but Marcus stays accountable to his own superior.", 2: "A manager who delegates remains accountable for the outcome.", 4: "The team acted within its normal lines of authority; the gap was Marcus's failure to give Leah authority." },
+      why: "Delegation passes authority for a task, not the manager's accountability. Marcus stays answerable to the director, and he gave Leah too little authority to obtain the figures she needed.",
+      rev: []
+    },
+    {
+      id: "d1d-16", o: "d1d", type: "mc", marks: 2, diff: 3,
+      stem: "Dov leads a small team that designs one-off museum exhibitions. The team likes and trusts him. Every exhibition is different, with no set method for the work, and Dov has no say over his team's pay, hiring or promotion, which head office decides.\nAccording to Fiedler, which kind of leader best suits this situation?",
+      options: [
+        "Task-oriented, as the task is unstructured",
+        "Relationship-oriented, high LPC",
+        "Task-oriented, low LPC",
+        "Any leader, as style adapts to each case"
+      ],
+      answer: 1,
+      wrong: { 0: "An unstructured task alone does not make the situation very unfavourable; with good relations it is moderate.", 2: "Task-oriented leaders do best in very favourable or very unfavourable situations, not moderate ones.", 3: "Fiedler held that a leader's style is fairly fixed, so the leader is matched to the situation." },
+      why: "Good leader-member relations with an unstructured task and weak position power make a moderately favourable situation, where Fiedler found relationship-oriented (high LPC) leaders do best.",
+      rev: []
+    },
+    {
+      id: "d1e-16", o: "d1e", type: "mc", marks: 2, diff: 2,
+      stem: "Mehmet, housekeeping manager at the Grand Quay Hotel, must choose a new rota system. He explains the three options to his team, asks for their views at a meeting and listens to the arguments for each. He then picks the option he thinks best, although most of the team preferred another.\nWhich Ashridge style does Mehmet use?",
+      options: ["Tells", "Sells", "Joins", "Consults"],
+      answer: 3,
+      wrong: { 0: "A telling manager decides without asking staff for their views.", 1: "A selling manager decides first and then explains to win acceptance; Mehmet asks before deciding.", 2: "In joins, the manager accepts the group's decision; Mehmet overrides the team's choice." },
+      why: "In the consults style the manager asks for staff views before deciding but keeps the final decision, as Mehmet does.",
+      rev: []
     }
   ],
   mtq: [

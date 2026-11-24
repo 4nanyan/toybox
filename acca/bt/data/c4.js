@@ -485,9 +485,36 @@
       wrong: { 1: "A budget is a plan, so it is set in advance; results during the period are then compared with it." },
       why: "A budget is a quantified plan for a future period, so it must be prepared before the period begins in order to guide and control it.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "c4a-17", o: "c4a", type: "mc", marks: 2, diff: 2,
+      stem: "Kestrel Bank is deciding whether to lend $2 million over eight years to Dalby Haulage. The loan officer, Mira, wants to know whether Dalby will be able to meet its debts in the long run and which assets it owns that could secure the loan.\nWhich of Dalby's financial statements will be most useful to Mira for these two questions?",
+      options: [
+        "Statement of cash flows",
+        "Statement of financial position",
+        "Statement of profit or loss and other comprehensive income",
+        "Sustainability report"
+      ],
+      answer: 1,
+      wrong: { 0: "The cash flow statement shows cash moving over a period, not the assets held and debts owed.", 2: "Profit or loss shows performance over a period; it lists no assets or liabilities.", 3: "A sustainability report covers environmental and social performance, not security for a loan." },
+      why: "The statement of financial position lists assets, liabilities and equity at a date, so a lender can judge solvency and see which assets could secure a loan.",
+      rev: []
+    },
+    {
+      id: "c4b-18", o: "c4b", type: "mc", marks: 2, diff: 3,
+      stem: "Lena, operations manager at Calder Laundries, reviews the monthly variance report. Electricity is $300 over a $20,000 budget, the first overspend this year. Detergent is $900 over budget, as it has been for four months running. Rent is $1,200 over budget because the landlord applied the agreed yearly increase early, which Lena cannot influence.\nWhich variance should Lena investigate first?",
+      options: [
+        "Electricity, as it is the newest",
+        "Rent, as it is the largest",
+        "Detergent, as it keeps recurring",
+        "None, as each is small"
+      ],
+      answer: 2,
+      wrong: { 0: "A small first-time variance is the least significant of the three.", 1: "The rent variance is explained and beyond Lena's control, so investigating it gains nothing.", 3: "A variance adverse for four months running is significant whatever its size." },
+      why: "Managers investigate variances that are significant, recur over several periods and are controllable. The detergent overspend is all three; the rent is explained and uncontrollable.",
+      rev: []
     }
   ],
-
   mtq: [
     {
       id: "mtq-c4-01", area: "c", o: ["c4a"],

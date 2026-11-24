@@ -6,9 +6,9 @@
       tldr: "Appraisal reviews an employee's past performance and plans the future through criteria, report, interview and follow-up.",
       icon: "target",
       points: [
-        { h: "What appraisal is", t: "A **systematic review** of an employee's performance and potential, used to plan their future. It looks **back** (how well was the job done?) and **forward** (targets, training, career)." },
-        { h: "Purposes", t: "Assess **performance** against standards; find **training and development** needs; set **objectives**; inform **reward** and **promotion** decisions; spot **potential**; and improve **communication** between manager and employee." },
+        { h: "What appraisal is for", t: "A **systematic review** of performance and potential that looks **back** and **forward**. It assesses performance, finds **training needs**, sets **objectives**, informs **reward** and **promotion**, spots **potential** and improves **communication**." },
         { h: "The process", t: "**Set criteria** (what will be judged); **review** performance and prepare a report, often with a **self-appraisal**; hold an **interview** to discuss it; **follow up** with agreed action plans, training and checks on progress." },
+        { h: "Interview approaches (Maier)", t: "**Tell and sell**: the manager gives the verdict and persuades the employee to accept it. **Tell and listen**: gives the verdict, then listens without judging. **Problem solving**: no verdict; together they explore problems and agree goals and help." },
         { h: "Narrative types", t: "**Overall assessment**: the manager writes freely about the employee; simple but vague and hard to compare. **Guided assessment**: comments on set criteria, each explained, so judgements are more consistent." },
         { h: "Grading and BARS", t: "**Grading**: each criterion is rated on a scale (such as 1 to 5). **Behaviourally anchored rating scales** tie each point on the scale to a **description of actual behaviour**, so ratings mean the same to every appraiser." },
         { h: "Results-oriented", t: "Performance is judged against **targets agreed in advance** with the employee. It is objective and motivating, but needs measurable targets and may ignore how results were achieved." },
@@ -48,7 +48,8 @@
         { wrong: "The interview ends the process.", right: "Follow-up (action plans, training, progress checks) completes it." },
         { wrong: "Upward appraisal and 360-degree are the same.", right: "Upward uses only subordinates; 360-degree uses peers, subordinates, manager, customers and self." },
         { wrong: "Grading and BARS are the same.", right: "BARS anchors each point on the scale with a description of behaviour; simple grading does not." },
-        { wrong: "Appraisal as chat is a good sign.", right: "A friendly chat with no real assessment or action is one of Lockett's barriers." }
+        { wrong: "Appraisal as chat is a good sign.", right: "A friendly chat with no real assessment or action is one of Lockett's barriers." },
+        { wrong: "A manager who listens without judging uses problem solving.", right: "If the manager gives the verdict first, it is tell and listen; problem solving gives no verdict." }
       ],
       check: {
         q: "In which appraisal method do a manager's own staff give feedback on the manager?",
@@ -229,6 +230,97 @@
       wrong: { 0: "Nothing here concerns how often appraisal happens.", 1: "The problem is the hostile meeting, not a lack of follow-up.", 3: "A chat avoids criticism; Owen does the reverse." },
       why: "Appraisal as confrontation is a meeting where criticism and disagreement turn into conflict, leaving the employee defensive rather than motivated to improve.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "d6a-16", o: "d6a", type: "mc", marks: 1, diff: 1,
+      stem: "In the ________ approach to the appraisal interview, the manager gives the assessment and then tries to persuade the employee to accept it and the plan for improvement.\nWhich words correctly complete this sentence?",
+      options: ["tell and listen", "tell and sell", "problem-solving"],
+      answer: 1,
+      wrong: { 0: "In tell and listen the manager gives the assessment and then listens to the employee's views without judging.", 2: "In problem solving the manager gives no verdict; manager and employee work through the job's problems together." },
+      why: "According to Maier, in tell and sell the manager tells the employee the result of the appraisal and sells it: persuades them to accept it and the plan.",
+      rev: []
+    },
+    {
+      id: "d6a-17", o: "d6a", type: "mc", marks: 1, diff: 2,
+      stem: "In the problem-solving approach to the appraisal interview, the manager ________.\nWhich words correctly complete this sentence?",
+      options: [
+        "gives a rating, then listens without judging",
+        "gives a rating and argues for accepting it",
+        "does not judge but explores problems jointly"
+      ],
+      answer: 2,
+      wrong: { 0: "That is tell and listen: the manager's assessment comes first.", 1: "That is tell and sell: the manager persuades the employee to accept the verdict." },
+      why: "In problem solving the manager does not pass judgement. Manager and employee discuss the job's problems, the employee helps assess their own work, and they agree goals and help together.",
+      rev: []
+    },
+    {
+      id: "d6a-18", o: "d6a", type: "match", marks: 2, diff: 2,
+      stem: "Are the following statements about approaches to the appraisal interview true or false?",
+      rows: [
+        "In tell and listen, the manager hears the employee's views without judging them",
+        "In tell and sell, the employee helps assess their own performance",
+        "Problem solving aims to agree goals and the help the employee needs",
+        "360-degree appraisal is one of the three approaches to the interview"
+      ],
+      cols: ["True", "False"],
+      answer: [0, 1, 0, 1],
+      why: "Tell and listen gives the verdict, then listens without judging. In tell and sell the manager decides and persuades, so the employee does not assess themselves. Problem solving agrees goals and help. 360-degree appraisal is a source of the assessment, not a way of running the interview.",
+      rev: []
+    },
+    {
+      id: "d6a-19", o: "d6a", type: "mc", marks: 2, diff: 3,
+      stem: "Which of the following statements is/are correct?\n(1) In self-appraisal, employees assess their own performance, often before the appraisal interview.\n(2) In the tell and sell approach, the manager listens to the employee's view of the job without trying to change it.",
+      options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      answer: 0,
+      wrong: { 1: "Statement 1 is true and statement 2 is false.", 2: "Statement 2 is false: listening without judging describes tell and listen; tell and sell persuades.", 3: "Statement 1 is true: it describes self-appraisal." },
+      why: "Self-appraisal is the employee's own assessment, often prepared before the interview. In tell and sell the manager gives the verdict and persuades the employee to accept it; listening without judging is tell and listen.",
+      rev: []
+    },
+    {
+      id: "d6a-20", o: "d6a", type: "mc", marks: 2, diff: 2,
+      stem: "Farah manages a bus depot at Westvale Transport. In Callum's yearly review she opens by rating his timekeeping as 'needs improvement' and shows him the late-running figures behind her rating. She spends the rest of the meeting convincing him that her plan of a refresher course and monthly checks is right for him. Callum has little chance to give his own view.\nWhich approach to the appraisal interview does Farah use?",
+      options: ["Tell and listen", "Problem solving", "Tell and sell", "Upward appraisal"],
+      answer: 2,
+      wrong: { 0: "In tell and listen the manager invites and listens to the employee's views; Callum barely speaks.", 1: "In problem solving the manager gives no verdict and the two agree the plan together.", 3: "Upward appraisal is staff appraising their manager, not an approach to the interview." },
+      why: "According to Maier, tell and sell means the manager gives the assessment and then persuades the employee to accept it and the improvement plan, as Farah does.",
+      rev: []
+    },
+    {
+      id: "d6a-21", o: "d6a", type: "mc", marks: 2, diff: 3,
+      stem: "Before her review at Kessock Architects, Joelle scores her own work on each of the year's projects. In the meeting her manager, Pieter, gives no rating of his own. They go through the projects that ran late, agree that her workload and a slow approval process were the causes, and together set goals for next year and the support Pieter will give.\nWhich approach to the appraisal interview does Pieter use?",
+      options: ["Tell and sell", "Tell and listen", "Self-appraisal", "Problem solving"],
+      answer: 3,
+      wrong: { 0: "Pieter neither gives a verdict nor persuades Joelle to accept one.", 1: "In tell and listen the manager gives the assessment first; Pieter gives none.", 2: "Joelle's scoring is a self-appraisal, a source of the assessment; the question asks how Pieter runs the interview." },
+      why: "In the problem-solving approach the manager does not judge: the two discuss the job's problems, the employee takes part in assessing their own work, and they agree goals and help together.",
+      rev: []
+    },
+    {
+      id: "d6a-22", o: "d6a", type: "match", marks: 2, diff: 2,
+      stem: "Kindred Pharmacies has asked three of its branch managers to describe how they run appraisal interviews with their staff, before it trains all managers in one approach. Their answers are summarised below.\nMatch each manager's description to the approach to the appraisal interview it shows.",
+      rows: [
+        "I give no rating. We look at what got in the way this year and agree goals and support",
+        "I give my rating first, then ask about the job, their hopes and problems, and just listen",
+        "I give my rating and use the meeting to persuade them my plan for them is right"
+      ],
+      cols: ["Tell and sell", "Tell and listen", "Problem solving"],
+      answer: [2, 1, 0],
+      why: "No rating and goals agreed together is problem solving. A rating followed by listening to the employee's views without judging is tell and listen. A rating followed by persuading the employee to accept the plan is tell and sell.",
+      rev: []
+    },
+    {
+      id: "d6a-23", o: "d6a", type: "mr", marks: 2, diff: 3,
+      stem: "Before her appraisal at Glenrock Software, project leader Eilidh receives a report that combines anonymous ratings from her manager, four colleagues on other projects, three developers who report to her and two clients. In the interview her manager uses the report to fix her rating and then presses her to accept the development plan he has already drawn up.\nWhich TWO terms describe Eilidh's appraisal?",
+      options: [
+        "360-degree appraisal",
+        "Upward appraisal",
+        "Tell and sell",
+        "Problem solving",
+        "Self-appraisal"
+      ],
+      answer: [0, 2],
+      wrong: { 1: "Upward appraisal uses only the views of subordinates; here peers, the manager and clients also take part.", 3: "In problem solving the manager gives no verdict and goals are agreed jointly.", 4: "Eilidh does not assess her own performance in the case." },
+      why: "Views from the manager, peers, subordinates and clients make 360-degree appraisal, the source of the assessment. A manager who fixes the rating and persuades the employee to accept his plan uses tell and sell.",
+      rev: []
     }
   ],
   mtq: [

@@ -1142,6 +1142,81 @@
       wrong: { 1: "The finance director runs areas internal audit reviews, so reporting to that person weakens independence.", 2: "The external auditors are outsiders reporting to the shareholders; internal audit serves the organisation." },
       why: "An audit committee of independent non-executive directors gives internal audit a reporting line that bypasses the managers whose work it reviews.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "c2a-16", o: "c2a", type: "match", marks: 2, diff: 2,
+      stem: "Orla Hotels runs six hotels. Its finance team of eight reports to the finance director, who wants to show the board that the team adds more than bookkeeping. Last month the team completed the four tasks below.\nMatch each task to the contribution of the accounting function it best shows.",
+      rows: [
+        "Introduced a rule that two people count each bar's takings",
+        "Filed the sales tax return before its due date",
+        "Reported each hotel's occupancy and costs against budget",
+        "Costed outsourcing the laundry for the operations director"
+      ],
+      cols: ["Compliance", "Performance", "Decisions", "Safeguarding assets"],
+      answer: [3, 0, 1, 2],
+      why: "Two people counting cash protects an asset. A tax return filed on time keeps the group within the law. Results against budget measure performance. Costing an outsourcing option is information for a decision.",
+      rev: []
+    },
+    {
+      id: "c2b-17", o: "c2b", type: "mc", marks: 2, diff: 2,
+      stem: "Corin, a bookkeeper at Lyle Garden Supplies, finds that a supplier's invoice for $640 of fertiliser was posted to the office stationery account last month. The supplier's balance is correct and no cash is involved. To correct the error she must move the amount from one ledger account to another.\nIn which book of prime entry should Corin record the correction?",
+      options: ["Purchase day book", "Cash book", "Sales day book", "Journal"],
+      answer: 3,
+      wrong: { 0: "The invoice is already in the purchase day book; entering it again would double the purchase.", 1: "The cash book records bank receipts and payments, and no cash moves here.", 2: "The sales day book lists sales invoices to customers." },
+      why: "The journal records anything that does not belong in the other books of prime entry, such as corrections moving an amount between ledger accounts.",
+      rev: []
+    },
+    {
+      id: "c2c-17", o: "c2c", type: "mc", marks: 2, diff: 3,
+      stem: "The budget for the packing department at Hartwell Teas assumed 10,000 cartons at a variable cost of $2 a carton plus fixed costs of $8,000, a total of $28,000. In fact the department packed 12,000 cartons at a total cost of $31,500. Its manager, Ines, has been told she overspent by $3,500.\nWhat is the total cost variance when actual cost is compared with a flexed budget?",
+      options: ["$3,500 adverse", "$2,100 favourable", "$500 adverse", "$500 favourable"],
+      answer: 3,
+      steps: [
+        "Flexed budget: 12,000 x $2 = $24,000 variable + $8,000 fixed = $32,000.",
+        "Actual cost $31,500 is $500 below the flexed budget.",
+        "Cost below budget is favourable: $500 favourable."
+      ],
+      wrong: { 0: "This compares actual cost with the fixed budget for 10,000 cartons, ignoring the higher volume.", 1: "This flexes the fixed costs too ($28,000 x 1.2 = $33,600); fixed costs do not change with volume.", 2: "The size is right but cost below the flexed budget is favourable, not adverse." },
+      why: "A flexed budget restates the budget at actual activity: variable costs for 12,000 cartons plus the same fixed costs, $32,000. Actual cost is $500 lower, a favourable variance.",
+      rev: []
+    },
+    {
+      id: "c2d-17", o: "c2d", type: "mc", marks: 2, diff: 2,
+      stem: "Tamsin, treasurer of Brookvale Instruments, has agreed that the company will pay a German supplier €400,000 in four months for a new machine. Brookvale reports in dollars, and its budget for the machine used today's exchange rate. Tamsin fears that the dollar will weaken against the euro before payment is due.\nWhich risk does Tamsin face, and how could she manage it?",
+      options: [
+        "Interest rate risk, by fixing a loan rate",
+        "Currency risk, by a forward contract now",
+        "Credit risk, by checking the supplier",
+        "Liquidity risk, by a larger overdraft"
+      ],
+      answer: 1,
+      wrong: { 0: "No borrowing cost is at stake; the problem is the exchange rate.", 2: "Credit risk is a customer failing to pay; Brookvale is the payer here.", 3: "The risk is the dollar cost rising, not a lack of cash to pay; more overdraft does not fix the rate." },
+      why: "A payment in a foreign currency at a future date carries currency risk. A forward contract fixes the exchange rate now, hedging the cost in dollars.",
+      rev: []
+    },
+    {
+      id: "c2d-18", o: "c2d", type: "mc", marks: 2, diff: 2,
+      stem: "Juniper Print won three large contracts this year and its sales doubled. Profit rose too, but customers take 75 days to pay while suppliers insist on payment within 30, and the stock of paper has tripled. The bank has refused to raise the overdraft, and last week the staff were paid two days late.\nWhich term best describes Juniper's position?",
+      options: ["Excess working capital", "Overtrading", "Falling profitability", "Tax evasion"],
+      answer: 1,
+      wrong: { 0: "Its receivables and inventory are high, but it has too little finance for them, not a surplus.", 2: "Profit has risen; the problem is cash.", 3: "Nothing suggests Juniper is hiding income from the tax authorities." },
+      why: "Overtrading is growth without enough finance: receivables and inventory rise faster than the cash to fund them, so a profitable business cannot pay its debts on time.",
+      rev: []
+    },
+    {
+      id: "c2e-16", o: "c2e", type: "mr", marks: 2, diff: 3,
+      stem: "Ravi has just moved from accounts payable into the internal audit team at Pelham Foods. He still processes some of the purchase invoices he handled in his old job, and the team reports its findings to the finance director, who manages the payables department. The audit committee asks how the team's independence could be improved.\nWhich TWO changes would best improve it?",
+      options: [
+        "Reporting to the payables supervisor",
+        "Ravi stops processing purchase invoices",
+        "Ravi audits payables first, as he knows it",
+        "Reporting directly to the audit committee",
+        "Handing the work to the external auditor"
+      ],
+      answer: [1, 3],
+      wrong: { 0: "Reporting to a manager in the area reviewed weakens independence further.", 2: "Auditing his own recent work is a self-review threat.", 4: "The external auditor reports to the shareholders on the accounts; it does not replace internal audit." },
+      why: "Internal auditors need no operational duties in the areas they audit and a direct line to the audit committee, not to the managers whose work they review.",
+      rev: []
     }
   ],
   mtq: [

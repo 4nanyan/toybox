@@ -193,7 +193,7 @@
     if (q.type === 'write') return q.model;
     return q.answer.value.toFixed(q.answer.dp) + (q.answer.unit && !/^[$£€]$/.test(q.answer.unit) ? q.answer.unit : '');
   }
-  const api = { rng, shuffle, live, parseNum, gapsOf, gapRight, writeGot, right, score, partial, fixedOrder, blank, ready, task, keyText, share, buildMock, scoreMock };
+  const api = { isCase, rng, shuffle, live, parseNum, gapsOf, gapRight, writeGot, right, score, partial, fixedOrder, blank, ready, task, keyText, share, buildMock, scoreMock };
   if (typeof module !== 'undefined' && module.exports) { module.exports = api; return; }
 
   // ---------- Drawing (pages only) ----------

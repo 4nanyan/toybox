@@ -684,6 +684,62 @@
       answer: [1, 2, 0],
       why: "Databases are complex and need design and administration skills. A ready-made accounting package is built for typical needs, so unusual processes may not fit. Spreadsheets depend on formulas that users write and rarely check.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "c5a-16", o: "c5a", type: "mc", marks: 2, diff: 2,
+      stem: "A supplier's invoice for 200 hinges at $3 each arrives at Brightling Joinery. The authorised purchase order was for 200 hinges at $3 each, but the goods received note signed by the stores shows that only 150 hinges were delivered. The payables clerk, Dafydd, must decide what to do before the payment run.\nWhat should Dafydd do?",
+      options: [
+        "Pay the full $600, as the order and invoice agree",
+        "Pay for the 150 received and query the rest",
+        "Cancel the order and return every hinge",
+        "Pay the $600 and write off 50 hinges"
+      ],
+      answer: 1,
+      wrong: { 0: "The three-way match fails: the goods received note shows fewer hinges than invoiced.", 2: "The 150 hinges received match the order; only the shortfall needs querying.", 3: "Paying for goods never received loses $150; the supplier should credit or deliver them." },
+      why: "Before payment, the order, goods received note and invoice are matched. Here the GRN shows a shortfall, so only goods received are paid for and the rest is queried with the supplier.",
+      rev: []
+    },
+    {
+      id: "c5a-17", o: "c5a", type: "match", marks: 2, diff: 2,
+      stem: "Carrick Care Homes runs its payroll every month. Before this month's run, the payroll clerk, Moira, receives the four changes below from managers and staff. Some must be entered as standing data and some as transaction data.\nMatch each change to the type of payroll data it is.",
+      rows: [
+        "A care worker's hourly rate rises from $12.00 to $12.50",
+        "A worker did 14 hours of overtime this month",
+        "A worker asks for her pay to go to a new bank account",
+        "A worker took three days of unpaid leave this month"
+      ],
+      cols: ["Standing data", "Transaction data"],
+      answer: [0, 1, 0, 1],
+      why: "Standing data, such as pay rates and bank details, stays the same from one run to the next until changed. Transaction data, such as overtime and unpaid leave, belongs to this period only.",
+      rev: []
+    },
+    {
+      id: "c5c-17", o: "c5c", type: "mr", marks: 2, diff: 3,
+      stem: "Owain, the new finance manager at Linnet Supplies, reviews the accounts office. He finds that one clerk can change supplier bank details, enter invoices and release payments; that payments of any size go out without a manager's approval; that the suspense account has grown every month; and that $1,800 of early payment discounts were missed last quarter.\nWhich TWO findings are control weaknesses?",
+      options: [
+        "The growing suspense account",
+        "One clerk changes, enters and pays",
+        "The missed payment discounts",
+        "No approval of payments of any size"
+      ],
+      answer: [1, 3],
+      wrong: { 0: "A growing suspense account is a sign in the figures that errors exist, not a gap in controls itself.", 2: "Missed discounts are an inefficiency: money wasted even if the records are right." },
+      why: "A weakness is a gap in controls. One person handling standing data, recording and payment breaks segregation of duties, and unapproved payments lack authorisation.",
+      rev: []
+    },
+    {
+      id: "c5d-16", o: "c5d", type: "mc", marks: 2, diff: 2,
+      stem: "Fallow Events holds details of its 4,000 customers in three separate spreadsheets, one kept by sales, one by bookings and one by accounts. When a customer moves house, usually only one sheet is updated, so invoices and tickets go to old addresses. The managing director wants each customer's details held once and kept up to date everywhere.\nWhich software best meets this need?",
+      options: [
+        "A fourth spreadsheet that merges all three",
+        "A 'what if' model of customer numbers",
+        "A database shared by all three teams",
+        "Bespoke software for each of the teams"
+      ],
+      answer: 2,
+      wrong: { 0: "Another copy adds to the duplication rather than removing it.", 1: "'What if' analysis tests forecasts; it does not hold shared records.", 3: "Separate systems for each team keep three copies of the data." },
+      why: "A database holds related data once and shares it between users and applications, so one change of address updates every use and records stay consistent.",
+      rev: []
     }
   ],
   mtq: [

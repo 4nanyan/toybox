@@ -1061,6 +1061,74 @@
       wrong: { 0: "Payment of fees does not remove the duty to know the client.", 1: "Cash payments would raise the laundering risk further.", 3: "Warning the client could be tipping off." },
       why: "Due diligence requires identifying the beneficial owner. If Sefton cannot, it should not continue and should consider an internal report to its nominated officer.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "c3a-16", o: "c3a", type: "mc", marks: 2, diff: 2,
+      stem: "The three directors of Hollin Brewery Ltd have no accounting training, so they pay one firm of accountants to prepare the annual financial statements and another firm to audit them. After the accounts are filed, a lender finds that inventory was overstated. The directors say the error is not their concern because experts did the work.\nWho is responsible for preparing accounts that give a true and fair view?",
+      options: ["The firm that drew them up", "The external auditor", "The directors", "The shareholders"],
+      answer: 2,
+      wrong: { 0: "The firm helped, but the duty to prepare the accounts stays with the directors.", 1: "The auditor gives an opinion on the accounts; it does not prepare them.", 3: "Shareholders receive the accounts and the auditor's report; they do not prepare them." },
+      why: "The directors must prepare annual financial statements giving a true and fair view, and they stay responsible even when accountants or auditors help them.",
+      rev: []
+    },
+    {
+      id: "c3c-16", o: "c3c", type: "mc", marks: 2, diff: 2,
+      stem: "The IASB wants to change how companies account for long-term leases of aircraft. After research and a discussion paper, it publishes the full proposed wording of the new standard and invites airlines, auditors, investors and national regulators to send their comments within 120 days.\nWhat has the IASB published?",
+      options: ["An interpretation", "A final standard", "An exposure draft", "An enforcement review"],
+      answer: 2,
+      wrong: { 0: "An interpretation answers questions about applying an existing standard; this is a new proposal.", 1: "A final standard comes after comments on the proposal have been considered.", 3: "Enforcement bodies review companies' published accounts; the IASB does not." },
+      why: "In the IASB's due process, a discussion paper is followed by an exposure draft: the proposed standard published for public comment before the final standard is issued.",
+      rev: []
+    },
+    {
+      id: "c3d-16", o: "c3d", type: "mr", marks: 2, diff: 3,
+      stem: "Gareth, the stores supervisor at Penrose Hardware, earns well and has no debts. He alone receives deliveries, keeps the stock records and carries out the yearly stock count, so nobody else checks what is in the store. He tells a friend that 'everyone takes a few tools home, so it isn't really stealing'.\nWhich TWO elements of the fraud triangle does this case show?",
+      options: ["Pressure", "Opportunity", "Rationalisation", "Collusion"],
+      answer: [1, 2],
+      wrong: { 0: "Gareth earns well and has no debts, so the case shows no money pressure.", 3: "Collusion is people acting together; Gareth acts alone, and it is not part of the triangle." },
+      why: "Sole control of receiving, records and counts gives opportunity. Telling himself that taking tools is normal is rationalisation. Nothing in the case shows pressure.",
+      rev: []
+    },
+    {
+      id: "c3g-16", o: "c3g", type: "mc", marks: 2, diff: 2,
+      stem: "Hartmoor Credit Union lost $45,000 when a cashier took small amounts of cash over two years. The loss was found only when she fell ill and the colleague covering her desk could not make the till balance. The board now wants a control that would bring a similar fraud to light within weeks rather than years.\nWhich control best meets the board's aim?",
+      options: [
+        "Taking up references for every new cashier",
+        "A password on each till, changed monthly",
+        "A written anti-fraud policy given to staff",
+        "Surprise counts by someone independent"
+      ],
+      answer: 3,
+      wrong: { 0: "References help prevent dishonest hiring; they do not detect a fraud already running.", 1: "Passwords limit access, but the cashier was allowed to use her own till.", 2: "A policy shapes culture but does not find a fraud in progress." },
+      why: "The board wants detection. Surprise cash counts by an independent person compare cash held with records, so a shortfall shows up quickly.",
+      rev: []
+    },
+    {
+      id: "c3i-16", o: "c3i", type: "match", marks: 2, diff: 2,
+      stem: "Police believe that a drugs gang used Merrow Car Wash, a business that takes most of its income in cash, to launder the proceeds of its crimes over three years. Investigators have pieced together the three steps described below, listed in no particular order.\nMatch each step to the stage of money laundering it shows.",
+      rows: [
+        "Moving the money through shell companies in three countries using false invoices",
+        "Buying a block of flats with a loan repaid by the shell companies",
+        "Adding $3,000 of the gang's cash to the car wash's takings each day before banking"
+      ],
+      cols: ["Placement", "Layering", "Integration"],
+      answer: [1, 2, 0],
+      why: "Cash mixed into a cash business's takings first enters the banking system: placement. Moving it through companies and countries hides the trail: layering. Property bought with it returns it to the criminals looking clean: integration.",
+      rev: []
+    },
+    {
+      id: "c3i-17", o: "c3i", type: "mc", marks: 2, diff: 2,
+      stem: "Sunil, an accountant at Fernley & Co, notices that a client company keeps receiving large cash sums from a new overseas customer and soon pays most of the money on to an unrelated business. He suspects money laundering. The client's finance director then phones to ask why Sunil wants so many documents.\nWhat should Sunil do?",
+      options: [
+        "Tell the director of his suspicion, to get an answer",
+        "Report promptly to the firm's nominated officer",
+        "Wait until he has firm proof before reporting",
+        "Report to the police and tell the client why"
+      ],
+      answer: 1,
+      wrong: { 0: "Alerting the client to a suspicion or report is tipping off, an offence.", 2: "Suspicion is enough; waiting for proof risks the offence of failure to report.", 3: "Telling the client why is tipping off; staff report to the nominated officer, who decides on reporting to the authority." },
+      why: "Staff in a regulated firm must report a suspicion promptly to the nominated officer, and must not tell the client, which would be tipping off.",
+      rev: []
     }
   ],
   mtq: [

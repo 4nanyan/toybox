@@ -663,6 +663,24 @@
       wrong: { 0: "The programme looks beyond her current job to senior roles.", 1: "It is work-based and aimed at a career path, not general knowledge.", 3: "Evaluation judges training already given; this programme builds her abilities." },
       why: "Mentoring, rotation and project work aimed at a future senior post grow her wider potential, which is development rather than job-specific training.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "d5b-16", o: "d5b", type: "mc", marks: 2, diff: 2,
+      stem: "Imogen has just joined the credit control team at Halcombe Utilities. Before making any calls herself, she asks to listen to two experienced colleagues for a week and to read past case notes. She dislikes being put on the spot in role play and prefers time to think before acting.\nAccording to Honey and Mumford, which learning style does Imogen show?",
+      options: ["Activist", "Theorist", "Reflector", "Pragmatist"],
+      answer: 2,
+      wrong: { 0: "Activists enjoy role play and jumping in; Imogen avoids both.", 1: "Theorists want models and logic; Imogen wants to watch and think about real cases.", 3: "Pragmatists want to try practical techniques at once; Imogen holds back." },
+      why: "Reflectors like to stand back, observe and think before acting, and dislike being rushed.",
+      rev: []
+    },
+    {
+      id: "d5c-16", o: "d5c", type: "mc", marks: 2, diff: 2,
+      stem: "Kelso Rail sent its station staff on a one-day course on calming angry passengers. Feedback forms on the day were very positive, and a test at the end showed that staff knew the techniques. Six months later the trainer visits stations to watch whether staff actually use the techniques when passengers complain.\nAccording to Kirkpatrick, which level is the trainer now evaluating?",
+      options: ["Reaction", "Learning", "Results", "Behaviour"],
+      answer: 3,
+      wrong: { 0: "Reaction was measured by the feedback forms on the day.", 1: "Learning was measured by the end-of-course test.", 2: "Results would be a gain to the organisation, such as fewer complaints." },
+      why: "Kirkpatrick's behaviour level asks whether trainees use what they learned back at work, which the trainer checks by watching staff on the job.",
+      rev: []
     }
   ],
   mtq: [

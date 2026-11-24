@@ -734,6 +734,46 @@
       wrong: { 0: "Nothing suggests a lack of belonging; the team seems close-knit.", 1: "Forming teams are unsure and look to the leader; this team is settled.", 2: "The team has targets and meets them." },
       why: "Instant agreement, silence about concerns and a poor decision point to groupthink: a cohesive team so keen to agree that it stops testing ideas.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "d3a-17", o: "d3a", type: "mc", marks: 2, diff: 2,
+      stem: "In the day unit of Ashcombe Clinic, each of the six nurses has been trained to take blood, run routine scans and handle bookings. When a rush of patients arrives, the tasks move to whoever is free, so no patient waits for a particular specialist and absences are easily covered.\nWhich kind of team is this?",
+      options: ["Informal group", "Committee", "Multi-disciplinary team", "Multi-skilled team"],
+      answer: 3,
+      wrong: { 0: "The unit is set up by the clinic for a task, so it is a formal group.", 1: "A committee meets to deliberate and decide, not to share daily patient work.", 2: "A multi-disciplinary team draws members from different specialisms; here each nurse has several skills." },
+      why: "In a multi-skilled team each member has several skills, so tasks can move between members as demand changes and absences are covered.",
+      rev: []
+    },
+    {
+      id: "d3c-17", o: "d3c", type: "mc", marks: 2, diff: 2,
+      stem: "A design team at Vane Architects had worked smoothly for a year, with settled ways of working and high output. Two new members then joined with different ideas about how drawings should be checked. Meetings now turn into arguments about who decides, and two older members have complained to the manager about the newcomers.\nWhich of Tuckman's stages is the team now in?",
+      options: ["Forming", "Norming", "Performing", "Storming"],
+      answer: 3,
+      wrong: { 0: "Forming is polite and cautious, with members unsure of their place; this team is in open conflict.", 1: "Norming agrees ways of working; here the old ones are being disputed.", 2: "The team was performing, but the arguments show it has slipped back." },
+      why: "Arguments over roles, methods and control are storming. Tuckman noted a team can slip back a stage when its members change.",
+      rev: []
+    },
+    {
+      id: "d3c-18", o: "d3c", type: "match", marks: 2, diff: 2,
+      stem: "Rowena is putting together a bid team for a hospital contract at Calloway Construction. Before deciding whether the team is balanced, she writes down how three of the candidates usually behave when they work in project teams.\nAccording to Belbin, match each description to the team role it best fits.",
+      rows: [
+        "Uses her many outside contacts to find partners and new opportunities",
+        "Checks every figure twice and insists that the deadline is met",
+        "Weighs each option calmly and points out flaws before the team commits"
+      ],
+      cols: ["Completer finisher", "Resource investigator", "Monitor evaluator"],
+      answer: [1, 0, 2],
+      why: "Exploring contacts outside the team is the resource investigator. Painstaking checking and meeting deadlines is the completer finisher. Sober, accurate judgement of options is the monitor evaluator.",
+      rev: []
+    },
+    {
+      id: "d3d-17", o: "d3d", type: "mc", marks: 2, diff: 2,
+      stem: "Tegan has just formed a returns team at Northgate Mail Order. At the first meeting she asks the team to set its own weekly target for parcels processed. Every Friday she posts the week's results against that target on the team board and discusses them with everyone.\nWhich way of building the team is Tegan mainly using?",
+      options: ["Team identity", "Team solidarity", "Commitment to objectives", "Team-building activities"],
+      answer: 2,
+      wrong: { 0: "Identity comes from a name, a space or rituals that give a sense of belonging.", 1: "Solidarity comes from loyalty, relationships and handling conflict openly.", 3: "No away day, challenge or exercise is used; the team works on its real target." },
+      why: "Involving members in setting clear objectives and giving regular feedback against them builds commitment to shared objectives.",
+      rev: []
     }
   ],
   mtq: [
