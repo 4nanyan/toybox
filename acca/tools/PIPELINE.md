@@ -41,6 +41,9 @@ As of 2026-11-22 (UTC):
   come back (a second try, then "Mistakes to fix" from the next day), and a part loaded from its own file
   (ROADMAP.md, "How ACCA practice teaches"). Tests: a lesson is opened by its address (`study/?set=<part>&o=<outcome>`),
   and every part's data is on the page at `study/?mode=mixed`.
+- **Pages at a glance** (2026-11-24): the paper's page (a cell per part, a chip per area, the exam date as one row),
+  the part's page (outcomes headed by the lesson's `cap`), papers grouped by exam level (ROADMAP.md, "ACCA pages
+  read at a glance"). A new paper needs nothing extra for these; a lesson without `cap` shows the syllabus' sentence.
 - **Next**: the Strategic Professional papers (SBL, SBR) or AI marking of written answers.
 - **Not verified for any paper**: a real phone or Safari, and difficulty against the real exam (the owner sits
   ACCA's own specimen exam and compares).

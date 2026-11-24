@@ -23,7 +23,7 @@ let fails = 0; const ok = (c, m) => { console.log((c ? 'ok   ' : 'FAIL ') + m); 
 // how='unsure'); returns the question id
 async function answer(page, bad, how) {
   return page.evaluate(async ([bad, how]) => {
-    const D = window['ACCA_' + document.body.dataset.paper.toUpperCase() + '_DATA'], nz = t => t.replace(/_+/g, '').replace(/\s+/g, ''), stem = nz(document.querySelector('.aq-stem').textContent);
+    const D = window['ACCA_' + document.body.dataset.paper.toUpperCase() + '_DATA'], nz = t => t.replace(/_+/g, '').replace(/\s+/g, ''), stem = nz([...document.querySelectorAll('.aq-stem > p')].map(p => p.textContent).join(''));
     let q = null; Object.values(D).forEach(d => (d.questions || []).forEach(x => { if (nz(x.stem) === stem) q = x; }));
     if (!q) return 'none';
     const click = el => el.dispatchEvent(new MouseEvent('click', { bubbles: true }));
@@ -41,10 +41,23 @@ async function answer(page, bad, how) {
   await page.goto(ORIGIN + `/toybox/acca/${PAPER}/`);
   await page.waitForSelector('.acca-panel');
   ok((await page.locator('.step.live, .step.done').count()) === parts.length, `${U} page lists ${parts.length} parts with content`);
+  // The paper at a glance: a cell for each part in the banner, a chip for each area above the list, the exam date
+  // as one closed row, the next part named without its kind
+  await page.waitForSelector('.ap-jump');
+  const glance = await page.evaluate(() => ({ cells: document.querySelectorAll('.ap-map i').length, rows: document.querySelectorAll('ol.steps > li.step').length, chips: document.querySelectorAll('.ap-jump .jump-chip').length, heads: document.querySelectorAll('.ap-area').length,
+    plan: !!document.querySelector('details.ap-plan-new:not([open])'), next: document.querySelector('.next-part-name').textContent, desc: document.querySelector('.step .step-desc').textContent,
+    ovf: document.documentElement.scrollWidth - document.documentElement.clientWidth }));
+  ok(glance.cells === glance.rows && glance.chips === glance.heads && glance.chips > 1 && glance.plan && /^[A-Z]\d+ · /.test(glance.next) && !glance.desc.includes('·') && glance.ovf === 0, `the paper's page shows the syllabus at a glance (${glance.cells} cells, ${glance.chips} areas)`);
+  await page.locator('.ap-jump .jump-chip').last().click(); await page.waitForTimeout(900);
+  ok(await page.evaluate(() => { const h = [...document.querySelectorAll('.ap-area')].pop().getBoundingClientRect(), c = [...document.querySelectorAll('.ap-jump .jump-chip')].pop(); return h.top >= 0 && h.top < window.innerHeight / 2 && c.getAttribute('aria-current') === 'true'; }), 'an area chip goes to its area and is marked');
+  await page.click('.ap-plan-new summary'); ok(await page.locator('#ap-plan-date').isVisible(), 'the exam date row opens to its form');
   await page.screenshot({ path: SHOTS + '/level.png', fullPage: true });
 
   await page.goto(ORIGIN + `/toybox/acca/${PAPER}/study/?set=${PART}`);
   await page.waitForSelector('.po-hero');
+  // A part's page: each outcome under its lesson's short name, the syllabus' sentence below it
+  const rowsOk = await page.evaluate(([p, paper]) => { const L = window[`ACCA_${paper.toUpperCase()}_DATA`][p].lessons; return [...document.querySelectorAll('.po-row')].every(r => { const cap = (L[r.dataset.o] || {}).cap, n = r.querySelector('.po-name'), w = r.querySelector('.po-what'); return cap ? n.textContent === cap && w && w.textContent.length > 10 : !!n; }); }, [PART, PAPER]);
+  ok(rowsOk, 'the part\'s page names each outcome by its lesson');
   await page.screenshot({ path: SHOTS + '/overview.png' });
   await page.click('#po-next');
   // A try before the lesson: one question, nothing kept, no explanation; then the lesson

@@ -22,8 +22,64 @@
     // (the exam date and the pace to it sit right under the practice buttons: it is read every day)
     side.insertAdjacentHTML('beforeend', `<div class="acca-panel">${planCard(bank, ...learnt(bank))}</div>`);
     (wide.matches || !main ? side : main).insertAdjacentHTML('beforeend', info(bank));
-    if (main) group(main, bank);
+    if (main) { group(main, bank); chips(main, bank); }
+    map(bank); nextName(bank);
     bindPlan();
+  }
+  // How many of a part's outcomes are learnt
+  const got = p => A.progress(p.storageKey).mastered.filter(id => p.outcomes.some(o => o.id === id)).length;
+  // The whole paper in one line, in place of the banner's single bar: a cell for each part, grouped under its
+  // area's letter (learnt: full colour, begun: half, not begun: faint). It is a picture only (its cells are too
+  // small to tap); the count beside it stays as drawn by shared/toybox.js
+  function map(b) {
+    const banner = document.querySelector('#app .banner'), bar = banner && banner.querySelector('.banner-progress');
+    if (!bar) return;
+    banner.querySelectorAll('.ap-map').forEach(x => x.remove());
+    const areas = b.P.areas.filter(a => a.parts.length), said = [];
+    const html = areas.map(a => {
+      let fin = 0;
+      const cells = a.parts.map(p => { const n = got(p), all = p.outcomes.length; if (all && n >= all) fin++; return `<i class="${!b.part[p.id].has ? 'off' : all && n >= all ? 'done' : n ? 'on' : ''}"></i>`; }).join('');
+      said.push(`${a.id.toUpperCase()} ${fin} of ${a.parts.length}`);
+      return `<span class="ap-map-g" style="flex-grow:${a.parts.length}"><b>${esc(a.id.toUpperCase())}</b><span>${cells}</span></span>`;
+    }).join('');
+    bar.insertAdjacentHTML('beforebegin', `<div class="ap-map" lang="en" role="img" aria-label="Parts learnt by area: ${esc(said.join(', '))}">${html}</div>`);
+    banner.classList.add('has-map');
+  }
+  // A chip for each area above the list, staying at the top while the list scrolls: its letter and how many of its
+  // parts are learnt; a tap goes to the area, and the area being read is marked
+  let onScroll = null;
+  function chips(main, b) {
+    main.querySelectorAll('.ap-jump').forEach(x => x.remove());
+    if (onScroll) { window.removeEventListener('scroll', onScroll); onScroll = null; }
+    const list = main.querySelector('ol.steps'), heads = Array.from(main.querySelectorAll('.ap-area'));
+    if (!list || heads.length < 2) return;
+    const nav = document.createElement('nav'); nav.className = 'jump ap-jump'; nav.lang = 'en'; nav.setAttribute('aria-label', 'Syllabus areas');
+    nav.innerHTML = heads.map(h => `<a class="jump-chip${h.classList.contains('all') ? ' all' : ''}" href="#${h.id}" data-area="${h.id}" aria-label="Area ${esc(h.dataset.letter)}, ${h.dataset.n ? `${esc(h.dataset.n.replace('/', ' of '))} parts learnt` : 'coming soon'}">${esc(h.dataset.letter)}${h.dataset.n ? ` <b>${esc(h.dataset.n)}</b>` : ''}</a>`).join('');
+    list.insertAdjacentElement('beforebegin', nav);
+    const all = Array.from(nav.children);
+    const mark = id => all.forEach(c => { const on = c.dataset.area === id; if (on && c.getAttribute('aria-current') !== 'true') nav.scrollTo({ left: c.offsetLeft - nav.clientWidth / 2 + c.offsetWidth / 2 }); c.setAttribute('aria-current', String(on)); });
+    mark(heads[0].id);
+    // (a tapped chip is marked at once; scrolling takes over after: the area whose heading last passed the top
+    // third of the screen is the one being read)
+    let hold = 0, tick = 0;
+    // (no hash in the address: a tap leaves nothing behind for the Back button)
+    all.forEach(c => c.addEventListener('click', e => { e.preventDefault(); mark(c.dataset.area); hold = Date.now() + 1200; document.getElementById(c.dataset.area).scrollIntoView({ block: 'start' }); }));
+    onScroll = () => {
+      if (tick) return;
+      tick = requestAnimationFrame(() => {
+        tick = 0; if (Date.now() < hold || !nav.isConnected) return;
+        const line = window.innerHeight * 0.3, past = heads.filter(h => !h.hidden && h.getBoundingClientRect().top < line);
+        mark((past[past.length - 1] || heads[0]).id);
+      });
+    };
+    window.addEventListener('scroll', onScroll, { passive: true });
+  }
+  // The card that goes on with the next part names the part alone ("A2 · Recognition and measurement"): every part
+  // of a paper is a syllabus area, so the kind before it says nothing
+  function nextName(b) {
+    const a = document.querySelector('#app a.next-part'), name = a && a.querySelector('.next-part-name');
+    const id = a && (/[?&]set=([a-z0-9]+)/.exec(a.getAttribute('href')) || [])[1], part = id && b.part[id];
+    if (name && part && part.code) { name.lang = 'en'; name.textContent = `${part.code} · ${part.title}`; }
   }
   // The exam date the learner aims at (kept on this device only): new outcomes are to be learnt by a cut-off before
   // it, the rest left for mock exams and review. The cut-off is 14 days before the exam (a third of the time when
@@ -41,7 +97,8 @@
     if (won) return `<div class="ap-card ap-plan ok"><h2>Passed <span class="ap-met all">${esc(won)}</span></h2><p class="ap-plan-line">${esc(b.P.meta.paper)} is off your review list, so its outcomes no longer come back.</p><button type="button" class="btn-text" id="ap-unpass">Put it back in the review</button></div>`;
     const plan = A.get(PLAN), today = dayOf(iso(new Date()));
     const form = (v) => `<form class="ap-plan-form" id="ap-plan-form"><label for="ap-plan-date">Exam date</label><input type="date" id="ap-plan-date" min="${iso(new Date(today.getTime() + DAY))}" value="${v || ''}" required><button type="submit" class="btn-solid">Set</button></form>`;
-    if (!plan || !plan.date) return `<div class="ap-card ap-plan"><h2>Your exam date</h2><p class="ap-plan-line">Pick the day you will sit ${esc(b.P.meta.paper)}: the app works out how many outcomes to learn a day, with two weeks left over for mock exams.</p>${form('')}${passBtn(b)}</div>`;
+    // (no date yet: one row that opens to the form, so the list of parts stays near the top)
+    if (!plan || !plan.date) return `<details class="ap-card ap-plan ap-plan-new"><summary><span><b>Exam date</b><em>Set it for a daily target</em></span><i aria-hidden="true">Set</i></summary><p class="ap-plan-line">Pick the day you will sit ${esc(b.P.meta.paper)}: the app works out how many outcomes to learn a day, with two weeks left over for mock exams.</p>${form('')}${passBtn(b)}</details>`;
     const exam = dayOf(plan.date), cut = cutOff(dayOf(plan.set), exam), left = all - done;
     const toCut = Math.round((cut - today) / DAY), toExam = Math.round((exam - today) / DAY);
     let line, state = '', today_ = '';
@@ -136,14 +193,17 @@
     list.querySelectorAll('.ap-area').forEach(x => x.remove());
     const rows = Array.from(list.querySelectorAll(':scope > li.step'));
     rows.forEach(r => { r.hidden = false; r.classList.remove('ap-last'); });
+    // (a row's number is already in its circle: "Part 2 · 4 items" reads "4 items")
+    rows.forEach(r => { const d = r.querySelector('.step-desc'); if (d && !d.dataset.cut && d.textContent.includes(' · ')) { d.dataset.cut = '1'; d.textContent = d.textContent.split(' · ').slice(1).join(' · '); } });
     if (rows.length !== b.P.areas.reduce((n, a) => n + a.parts.length, 0)) return;
     let k = 0;
     b.P.areas.forEach(a => {
       const mine = rows.slice(k, k + a.parts.length); k += a.parts.length;
       if (!mine.length) return;
       const soon = a.parts.every(p => !b.part[p.id].has), n = `${a.parts.length} part${a.parts.length > 1 ? 's' : ''}`;
-      const head = document.createElement('li'); head.className = 'ap-area' + (soon ? ' soon' : ''); head.lang = 'en';
-      const inner = `<span class="ap-letter" aria-hidden="true">${esc(a.id.toUpperCase())}</span><span class="ap-area-text"><b>${esc(a.title)}</b><em>${soon ? `${n} · coming soon` : n}</em></span>`;
+      const fin = a.parts.filter(p => p.outcomes.length && got(p) >= p.outcomes.length).length, all = fin === a.parts.length;
+      const head = document.createElement('li'); head.className = 'ap-area' + (soon ? ' soon' : '') + (all ? ' all' : ''); head.lang = 'en'; head.id = `ap-area-${a.id}`; head.dataset.letter = a.id.toUpperCase(); if (!soon) head.dataset.n = `${fin}/${a.parts.length}`;
+      const inner = `<span class="ap-letter" aria-hidden="true">${esc(a.id.toUpperCase())}</span><span class="ap-area-text"><b>${esc(a.title)}</b><em>${soon ? `${n} · coming soon` : n}</em></span>${soon ? '' : `<span class="ap-area-n${all ? ' all' : ''}">${fin}/${a.parts.length}</span>`}`;
       head.innerHTML = soon ? `<button type="button" aria-expanded="false">${inner}${icon('<path d="m9 5 7 7-7 7"/>')}</button>` : `<div>${inner}</div>`;
       list.insertBefore(head, mine[0]);
       mine[mine.length - 1].classList.add('ap-last');

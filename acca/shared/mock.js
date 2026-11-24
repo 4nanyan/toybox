@@ -42,6 +42,7 @@
     const crSizes = list => (new Set(list).size > 1 ? `of ${list.join(', ')} marks` : `of ${list[0]} marks`);
     const areas = Object.keys(plan.weight).map(a => a.toUpperCase()).join(', ');
     const rule = (pic, t) => `<li>${svg(PIC[pic])}<span>${t}</span></li>`;
+    const nB = b.mtq.length && X.mtq ? Math.min(X.mtq, b.mtq.length) : 0, nC = (b.cr || []).length && X.cr ? Math.min(X.cr, b.cr.length) : 0;
     page.innerHTML = `<section class="po-hero">
         <p class="po-code">ACCA ${esc(b.P.meta.paper)}</p><h1 class="po-title">${plan.full ? 'Mock exam' : 'Mini mock'}</h1>
         <div class="mk-stats"><div><b>${plan.otq2 + plan.otq1 + plan.mtq + (plan.cr || 0)}</b><span>questions</span></div><div><b>${marks}</b><span>marks</span></div><div><b>${plan.minutes}</b><span>minutes</span></div></div>
@@ -55,8 +56,10 @@
         ${rule('eye', 'No answers are shown until you submit. You can move between questions and flag them.')}
         ${rule('clock', 'Leaving the page keeps your answers, and the clock runs on.')}
       </ul>
-      ${b.mtq.length && X.mtq ? `<button type="button" class="btn-soft mk-b" id="go-b">Section ${sn('B')} only: ${Math.min(X.mtq, b.mtq.length)} multi-task question${Math.min(X.mtq, b.mtq.length) > 1 ? 's' : ''}, ${Math.round(X.minutes * X.mtqMarks / examMarks) * Math.min(X.mtq, b.mtq.length)} minutes</button>` : ''}
-      ${(b.cr || []).length && X.cr ? `<button type="button" class="btn-soft mk-b" id="go-c">Section ${sn('C')} only: ${Math.min(X.cr, b.cr.length)} constructed-response question${Math.min(X.cr, b.cr.length) > 1 ? 's' : ''}, ${Math.round(X.minutes * crSum / examMarks)} minutes</button>` : ''}
+      ${nB || nC ? `<h2 class="sec-h">One section only</h2><div class="mk-more">
+        ${nB ? `<button type="button" class="mk-b" id="go-b"><span><b>Section ${sn('B')}</b><em>${nB} ${X.cr ? 'case' : 'multi-task question'}${nB > 1 ? 's' : ''} · ${Math.round(X.minutes * X.mtqMarks / examMarks) * nB} minutes</em></span>${svg(PIC.chev, 2.4)}</button>` : ''}
+        ${nC ? `<button type="button" class="mk-b" id="go-c"><span><b>Section ${sn('C')}</b><em>${nC} constructed-response question${nC > 1 ? 's' : ''} · ${Math.round(X.minutes * crSum / examMarks)} minutes</em></span>${svg(PIC.chev, 2.4)}</button>` : ''}
+      </div>` : ''}
       ${plan.full ? '' : `<p class="note-box">The full exam needs every area. Until they are all in, this paper covers area ${areas} at the exam's pace (${X.minutes} minutes for ${examMarks} marks)${plan.mtq < X.mtq ? `; Section B's multi-task questions come from area ${(X.mtqAreas || []).map(a => a.toUpperCase()).join(', ')}` : ''}.</p>`}`;
     document.getElementById('go').onclick = () => {
       const seed = (Date.now() ^ Math.floor(Math.random() * 1e9)) >>> 0;
