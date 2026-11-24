@@ -232,7 +232,7 @@
         { t: "Multi-product P/V chart", d: "A profit-volume chart that adds products one by one in order of C/S ratio, highest first." }
       ],
       example: {
-        scenario: "Pelling Brook Co has fixed costs of $120,000 and sells three products. A: revenue $200,000, contribution $100,000. B: revenue $300,000, contribution $90,000. C: revenue $100,000, contribution $40,000.",
+        scenario: "Quorvane Co has fixed costs of $120,000 and sells three products. A: revenue $200,000, contribution $100,000. B: revenue $300,000, contribution $90,000. C: revenue $100,000, contribution $40,000.",
         steps: [
           "C/S ratios: A 50%, B 30%, C 40%; so plot A, then C, then B.",
           "Start at revenue $0, profit -$120,000.",
@@ -539,12 +539,12 @@
     },
     {
       id: "c2b-04", o: "c2b", type: "num", marks: 2, diff: 2,
-      stem: "Kintrell Co sells one product at $50 with a variable cost of $30. Fixed costs are $160,000 and budgeted sales are 10,000 units. What is the margin of safety in units? Give your answer to the nearest unit.",
-      answer: { value: 2000, dp: 0, unit: "units" },
+      stem: "Kintrell Co sells one product at $55 with a variable cost of $35. Fixed costs are $170,000 and budgeted sales are 10,000 units. What is the margin of safety in units? Give your answer to the nearest unit.",
+      answer: { value: 1500, dp: 0, unit: "units" },
       steps: [
-        "Contribution per unit = $50 - $30 = $20.",
-        "Break-even = $160,000 ÷ $20 = 8,000 units.",
-        "Margin of safety = 10,000 - 8,000 = 2,000 units."
+        "Contribution per unit = $55 - $35 = $20.",
+        "Break-even = $170,000 ÷ $20 = 8,500 units.",
+        "Margin of safety = 10,000 - 8,500 = 1,500 units."
       ],
       why: "Margin of safety = budgeted sales - break-even sales. Break-even comes first, from fixed costs ÷ contribution per unit.",
       rev: []
@@ -691,22 +691,22 @@
     },
     {
       id: "c2c-02", o: "c2c", type: "num", marks: 2, diff: 2,
-      stem: "Wendrake Co sells two products in a constant mix. Product X brings in revenue of $200,000 with a C/S ratio of 30%, and product Y brings in $300,000 with a C/S ratio of 45%. What is the weighted average C/S ratio of the mix? Give your answer as a percentage, to the nearest whole number.",
-      answer: { value: 39, dp: 0, unit: "%" },
+      stem: "Wendrake Co sells two products in a constant mix. Product X brings in revenue of $400,000 with a C/S ratio of 25%, and product Y brings in $100,000 with a C/S ratio of 55%. What is the weighted average C/S ratio of the mix? Give your answer as a percentage, to the nearest whole number.",
+      answer: { value: 31, dp: 0, unit: "%" },
       steps: [
-        "Contribution of X = $200,000 x 30% = $60,000.",
-        "Contribution of Y = $300,000 x 45% = $135,000.",
-        "Weighted C/S ratio = ($60,000 + $135,000) ÷ $500,000 x 100 = 39%."
+        "Contribution of X = $400,000 x 25% = $100,000.",
+        "Contribution of Y = $100,000 x 55% = $55,000.",
+        "Weighted C/S ratio = ($100,000 + $55,000) ÷ $500,000 x 100 = 31%."
       ],
-      why: "The weighted ratio is total contribution over total revenue, so Y, with more revenue, carries more weight than a simple average gives it.",
+      why: "The weighted ratio is total contribution over total revenue, so X, with four times Y's revenue, carries four times the weight; a simple average would give 40%.",
       rev: []
     },
     {
       id: "c2c-03", o: "c2c", type: "mc", marks: 2, diff: 2,
       stem: "Yarrowby Co sells product P (revenue $150,000, C/S ratio 20%) and product Q (revenue $50,000, C/S ratio 60%) in a constant mix. What is the C/S ratio of the mix?",
-      options: ["40%", "30%", "80%", "26%"],
+      options: ["40%", "30%", "80%", "50%"],
       answer: 1,
-      wrong: { 0: "This is a simple average of 20% and 60%, ignoring that P has three times Q's revenue.", 2: "This adds the two ratios together.", 3: "This weights the ratios the wrong way round, giving Q's ratio P's weight... it is not a valid weighting." },
+      wrong: { 0: "This is a simple average of 20% and 60%, ignoring that P has three times Q's revenue.", 2: "This adds the two ratios together.", 3: "This weights each ratio by the other product's revenue, the wrong way round." },
       why: "Contribution = $150,000 x 20% + $50,000 x 60% = $30,000 + $30,000 = $60,000. C/S ratio = $60,000 ÷ $200,000 = 30%.",
       rev: []
     },
@@ -899,14 +899,14 @@
     },
     {
       id: "c2d-05", o: "c2d", type: "num", marks: 2, diff: 2,
-      stem: "Lissendale Co sells products A and B in a constant ratio of 2 A to 1 B. A earns a contribution of $12 a unit and B $30. Fixed costs are $81,000 and the target profit is $27,000. How many units of A must be sold? Give your answer to the nearest unit.",
-      answer: { value: 4000, dp: 0, unit: "units" },
+      stem: "Lissendale Co sells products A and B in a constant ratio of 1 A to 3 B. A earns a contribution of $20 a unit and B $12. Fixed costs are $84,000 and the target profit is $28,000. How many units of B must be sold? Give your answer to the nearest unit.",
+      answer: { value: 6000, dp: 0, unit: "units" },
       steps: [
-        "Contribution per batch (2 A + 1 B) = 2 x $12 + $30 = $54.",
-        "Batches needed = ($81,000 + $27,000) ÷ $54 = 2,000.",
-        "Units of A = 2,000 x 2 = 4,000."
+        "Contribution per batch (1 A + 3 B) = $20 + 3 x $12 = $56.",
+        "Batches needed = ($84,000 + $28,000) ÷ $56 = 2,000.",
+        "Units of B = 2,000 x 3 = 6,000."
       ],
-      why: "With a constant mix in units, find the batches needed for the target, then multiply by A's number in each batch.",
+      why: "With a constant mix in units, find the batches needed for the target, then multiply by B's number in each batch.",
       rev: []
     },
     {
@@ -1125,16 +1125,16 @@
     },
     {
       id: "c2e-09", o: "c2e", type: "num", marks: 2, diff: 3,
-      stem: "Yelverne Co has fixed costs of $120,000 and sells the three products below. It draws a multi-product profit-volume chart, adding the products in order of C/S ratio. At what total revenue does the plotted line cross break-even? Give your answer to the nearest $.",
-      table: { caption: "Yelverne Co: budget", head: ["Product", "Revenue ($)", "Contribution ($)"], rows: [["A", "200,000", "100,000"], ["B", "300,000", "90,000"], ["C", "100,000", "40,000"]] },
-      answer: { value: 250000, dp: 0, unit: "$" },
+      stem: "Yelverne Co has fixed costs of $150,000 and sells the three products below. It draws a multi-product profit-volume chart, adding the products in order of C/S ratio. At what total revenue does the plotted line cross break-even? Give your answer to the nearest $.",
+      table: { caption: "Yelverne Co: budget", head: ["Product", "Revenue ($)", "Contribution ($)"], rows: [["A", "250,000", "75,000"], ["B", "200,000", "120,000"], ["C", "150,000", "60,000"]] },
+      answer: { value: 275000, dp: 0, unit: "$" },
       steps: [
-        "C/S ratios: A 50%, B 30%, C 40%; order A, C, B.",
-        "After A: revenue $200,000, profit -$120,000 + $100,000 = -$20,000.",
-        "C earns 40%, so it needs $20,000 ÷ 0.40 = $50,000 of revenue to cover the rest.",
-        "Break-even on the plotted line = $200,000 + $50,000 = $250,000."
+        "C/S ratios: A 30%, B 60%, C 40%; order B, C, A.",
+        "After B: revenue $200,000, profit -$150,000 + $120,000 = -$30,000.",
+        "C earns 40%, so it needs $30,000 ÷ 0.40 = $75,000 of revenue to cover the rest.",
+        "Break-even on the plotted line = $200,000 + $75,000 = $275,000."
       ],
-      why: "On the multi-product chart, products are added highest C/S ratio first; break-even falls inside C's segment, after A's revenue plus enough of C's.",
+      why: "On the multi-product chart, products are added highest C/S ratio first; break-even falls inside C's segment, after B's revenue plus enough of C's.",
       rev: []
     },
     {
@@ -1190,7 +1190,7 @@
     },
     {
       id: "c2e-14", o: "c2e", type: "mc", marks: 2, diff: 2,
-      stem: "Owen at Ambervale Co draws a profit-volume chart, with units on the horizontal axis. Fixed costs then rise, with price and unit variable cost unchanged. How does the profit line change?",
+      stem: "Ambervale Co draws a profit-volume chart, with units on the horizontal axis. Fixed costs then rise, with price and unit variable cost unchanged. How does the profit line change?",
       options: [
         "It becomes steeper and break-even moves left",
         "It shifts down, keeping its slope, and break-even moves right",
@@ -1364,12 +1364,12 @@
     },
     {
       id: "c2f-12", o: "c2f", type: "num", marks: 2, diff: 3,
-      stem: "Fenmarch Co sells products L and M. L earns a contribution of $10 a unit and M $30. Fixed costs are $120,000. Its break-even analysis assumes the two sell in equal numbers, but the mix is expected to become 3 units of L to 1 unit of M. What will the break-even point be in total units under the new mix? Give your answer to the nearest unit.",
-      answer: { value: 8000, dp: 0, unit: "units" },
+      stem: "Fenmarch Co sells products L and M. L earns a contribution of $12 a unit and M $36. Fixed costs are $180,000. Its break-even analysis assumes the two sell in equal numbers, but the mix is expected to become 3 units of L to 1 unit of M. What will the break-even point be in total units under the new mix? Give your answer to the nearest unit.",
+      answer: { value: 10000, dp: 0, unit: "units" },
       steps: [
-        "New mix: contribution per batch (3 L + 1 M) = 3 x $10 + $30 = $60, so $15 a unit.",
-        "Break-even = $120,000 ÷ $15 = 8,000 units.",
-        "Under the budgeted 1:1 mix it was $120,000 ÷ $20 = 6,000 units."
+        "New mix: contribution per batch (3 L + 1 M) = 3 x $12 + $36 = $72, so $18 a unit.",
+        "Break-even = $180,000 ÷ $18 = 10,000 units.",
+        "Under the budgeted 1:1 mix it was $180,000 ÷ $24 = 7,500 units."
       ],
       why: "Multi-product break-even holds only for the mix assumed. A shift towards the lower-contribution product lowers the average and raises break-even.",
       rev: []
