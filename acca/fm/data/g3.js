@@ -398,10 +398,10 @@
     // g3b: forward contracts and money market hedges
     {
       id: "g3b-01", o: "g3b", type: "num", marks: 2, diff: 1,
-      stem: "Belmaris Co, a dollar company, will receive €2,400,000 in three months and hedges it with a forward contract. The three-month forward rate is €1.1950 - €1.2010 = $1. How many dollars will Belmaris receive? Give your answer to the nearest $.",
+      stem: "Quendrava Co, a dollar company, will receive €2,400,000 in three months and hedges it with a forward contract. The three-month forward rate is €1.1950 - €1.2010 = $1. How many dollars will Quendrava receive? Give your answer to the nearest $.",
       answer: { value: 1998335, dp: 0, unit: "$" },
       steps: [
-        "Converting euros into dollars, the bank gives the rate worse for Belmaris: €1.2010 per $1.",
+        "Converting euros into dollars, the bank gives the rate worse for Quendrava: €1.2010 per $1.",
         "Dollars = €2,400,000 ÷ 1.2010 = $1,998,335."
       ],
       why: "With a euros-per-dollar quote, the customer selling euros divides by the higher figure, so it receives fewer dollars.",
@@ -736,7 +736,7 @@
     },
     {
       id: "g3c-13", o: "g3c", type: "mc", marks: 2, diff: 3,
-      stem: "Junivera Co has won a contract to supply goods to a foreign buyer, invoiced in the buyer's currency. The treasurer, Aiko Bramwell, notes that a forward contract fixes the receipt at $410,000, while the current spot rate would give $425,000. Which response is correct?",
+      stem: "Junivera Co has won a contract to supply goods to a foreign buyer, invoiced in the buyer's currency. The treasurer, Aiko Lindvall, notes that a forward contract fixes the receipt at $410,000, while the current spot rate would give $425,000. Which response is correct?",
       options: [
         "The forward wastes $15,000 against today's spot and should be rejected",
         "Both hedges are worse than spot, so Junivera should wait",
@@ -939,7 +939,7 @@
     },
     {
       id: "g3d-14", o: "g3d", type: "mc", marks: 2, diff: 3,
-      stem: "Quill Ashby, treasurer of Saltovar Co, wants to hedge a definite foreign currency receipt in three months. She wants to protect against a fall in the currency but also benefit if it rises, and is willing to pay for this. Which hedge fits?",
+      stem: "Quill Bakshi, treasurer of Saltovar Co, wants to hedge a definite foreign currency receipt in three months. She wants to protect against a fall in the currency but also benefit if it rises, and is willing to pay for this. Which hedge fits?",
       options: [
         "Currency futures",
         "A forward contract",
@@ -964,7 +964,7 @@
   mtq: [
     {
       id: "mtq-g3-01", area: "g", o: ["g3a", "g3b", "g3c", "g3d"],
-      scenario: "Larkvane Co, a dollar company, expects to receive €3,000,000 from a customer and to pay €1,000,000 to a supplier, both in six months. The treasurer, Maren Holt, plans to match the two flows and hedge the net receipt. She has gathered the rates below and is also considering whether currency derivatives would suit future exposures.",
+      scenario: "Larkvane Co, a dollar company, expects to receive €3,000,000 from a customer and to pay €1,000,000 to a supplier, both in six months. The treasurer, Maren Ilunga, plans to match the two flows and hedge the net receipt. She has gathered the rates below and is also considering whether currency derivatives would suit future exposures.",
       table: { caption: "Larkvane Co: market rates", head: ["Item", "Rate"], rows: [["Spot", "€1.1600 - €1.1640 = $1"], ["Six-month forward", "€1.1500 - €1.1550 = $1"], ["Euro interest (a year)", "Borrow 3.0%, deposit 1.8%"], ["Dollar interest (a year)", "Borrow 5.0%, deposit 3.6%"]] },
       items: [
         {

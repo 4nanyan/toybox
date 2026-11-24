@@ -306,7 +306,7 @@
     },
     {
       id: "g4b-03", o: "g4b", type: "mc", marks: 2, diff: 2,
-      stem: "Isla Penrose, treasurer of Dunvessa Co, wants a maximum rate on the company's floating-rate borrowing but finds the premium on a cap too high. She is willing to give up some of the benefit if rates fall a long way. What should she use?",
+      stem: "Isla Thorsdottir, treasurer of Dunvessa Co, wants a maximum rate on the company's floating-rate borrowing but finds the premium on a cap too high. She is willing to give up some of the benefit if rates fall a long way. What should she use?",
       options: ["A floor", "A swap to fixed", "An FRA", "A collar"],
       answer: 3,
       wrong: { 0: "A floor protects a lender against falls; on its own it gives a borrower no maximum.", 1: "A swap fixes the rate completely, giving up all the benefit of falls.", 2: "An FRA fixes the rate for one period, giving up all the benefit of falls." },
@@ -395,7 +395,7 @@
     },
     {
       id: "g4b-10", o: "g4b", type: "mc", marks: 2, diff: 3,
-      stem: "Aldervane Co has fixed-rate debt at 7% and expects interest rates to fall. Its treasurer, Mira Tolland, wants to benefit from the expected fall without repaying the debt. What should she do?",
+      stem: "Aldervane Co has fixed-rate debt at 7% and expects interest rates to fall. Its treasurer, Mira Quispe, wants to benefit from the expected fall without repaying the debt. What should she do?",
       options: [
         "Enter a swap to receive fixed and pay floating",
         "Buy an interest rate cap",
@@ -447,11 +447,11 @@
     },
     {
       id: "g4b-14", o: "g4b", type: "mc", marks: 2, diff: 2,
-      stem: "Rhosvanna Co has a large floating-rate deposit and fears that interest rates will fall, but wants to keep the benefit if they rise. Which derivative should it buy?",
+      stem: "Tyrquessa Co has a large floating-rate deposit and fears that interest rates will fall, but wants to keep the benefit if they rise. Which derivative should it buy?",
       options: ["An interest rate cap", "An interest rate floor", "Interest rate futures to sell", "A pay-floating swap"],
       answer: 1,
       wrong: { 0: "A cap protects borrowers against rises.", 2: "Selling futures gains when rates rise, so it does not protect a depositor against a fall.", 3: "A pay-floating swap suits fixed-rate borrowers expecting falls, not depositors." },
-      why: "A floor guarantees a minimum rate on the deposit; if rates rise, Rhosvanna simply earns the higher market rate. It costs a premium.",
+      why: "A floor guarantees a minimum rate on the deposit; if rates rise, Tyrquessa simply earns the higher market rate. It costs a premium.",
       rev: ["solve", "fact"]
     },
     {
@@ -472,7 +472,7 @@
   mtq: [
     {
       id: "mtq-g4-01", area: "g", o: ["g4a", "g4b"],
-      scenario: "Gorvessa Co will need to borrow $15 million in six months' time for six months, at the reference rate plus 1.5%. The finance director, Bethan Rowe, fears that rates will rise before then. Her bank has quoted the FRA rates below. She is also reviewing how the company's long-term debt is managed: about 80% is at floating rates.",
+      scenario: "Gorvessa Co will need to borrow $15 million in six months' time for six months, at the reference rate plus 1.5%. The finance director, Ximena Rowe, fears that rates will rise before then. Her bank has quoted the FRA rates below. She is also reviewing how the company's long-term debt is managed: about 80% is at floating rates.",
       table: { caption: "Gorvessa Co: FRA quotes", head: ["FRA", "Rates"], rows: [["6-9", "4.95% - 4.65%"], ["6-12", "5.10% - 4.80%"], ["9-12", "5.25% - 4.95%"]] },
       items: [
         {
@@ -486,7 +486,7 @@
         },
         {
           id: "mtq-g4-01-2", type: "mc", marks: 2, diff: 2,
-          stem: "Bethan fixes the loan's reference rate with a 6-12 FRA at 5.10%. When the loan starts, the reference rate is 4.20%. What is the FRA settlement? Ignore the timing of the settlement.",
+          stem: "Ximena fixes the loan's reference rate with a 6-12 FRA at 5.10%. When the loan starts, the reference rate is 4.20%. What is the FRA settlement? Ignore the timing of the settlement.",
           options: ["Gorvessa pays the bank $67,500", "The bank pays Gorvessa $67,500", "Gorvessa pays the bank $135,000", "Gorvessa pays the bank $33,750"],
           answer: 0,
           wrong: { 1: "The reference rate is below the FRA rate, so the borrower pays the bank, not the other way round.", 2: "This uses the full year instead of the six-month period of the loan.", 3: "This uses three months instead of the six-month period of the loan." },
@@ -495,7 +495,7 @@
         },
         {
           id: "mtq-g4-01-3", type: "num", marks: 2, diff: 2,
-          stem: "Bethan fixes the loan's reference rate with a 6-12 FRA at 5.10%. With the FRA in place, what is Gorvessa's total interest cost for the six months, whatever the reference rate turns out to be? Give your answer to the nearest $.",
+          stem: "Ximena fixes the loan's reference rate with a 6-12 FRA at 5.10%. With the FRA in place, what is Gorvessa's total interest cost for the six months, whatever the reference rate turns out to be? Give your answer to the nearest $.",
           answer: { value: 495000, dp: 0, unit: "$" },
           steps: [
             "Effective rate = 5.10% + 1.5% = 6.60%.",
@@ -506,7 +506,7 @@
         },
         {
           id: "mtq-g4-01-4", type: "mr", marks: 2, diff: 2,
-          stem: "Bethan wants a maximum rate on the new loan but to benefit if rates fall. Which TWO would achieve this?",
+          stem: "Ximena wants a maximum rate on the new loan but to benefit if rates fall. Which TWO would achieve this?",
           options: [
             "A cap bought from the bank",
             "Selling interest rate futures",
@@ -521,7 +521,7 @@
         },
         {
           id: "mtq-g4-01-5", type: "mc", marks: 2, diff: 3,
-          stem: "Bethan wants to reduce the risk on the long-term debt, 80% of which is floating, while keeping some benefit if rates fall. Which approach is most suitable?",
+          stem: "Ximena wants to reduce the risk on the long-term debt, 80% of which is floating, while keeping some benefit if rates fall. Which approach is most suitable?",
           options: [
             "Swap part of the floating debt to fixed, moving towards a fixed and floating balance",
             "Swap all the floating debt to fixed",

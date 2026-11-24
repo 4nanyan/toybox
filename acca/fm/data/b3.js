@@ -184,7 +184,7 @@
     },
     {
       id: "b3a-02", o: "b3a", type: "mc", marks: 2, diff: 2,
-      stem: "Tavistow Co, a large company with a strong credit rating, needs $50m for about two months. Which money market source is it most likely to use?",
+      stem: "Ulmaventi Co, a large company with a strong credit rating, needs $50m for about two months. Which money market source is it most likely to use?",
       options: [
         "Treasury bills",
         "A placing of new shares",
@@ -256,7 +256,7 @@
     },
     {
       id: "b3a-07", o: "b3a", type: "num", marks: 2, diff: 1,
-      stem: "Penhallow Co places $3,600,000 on a 61-day money market deposit at 3.9% a year, simple interest on a 365-day year. How much interest will it earn? Give your answer to the nearest $.",
+      stem: "Quessaril Co places $3,600,000 on a 61-day money market deposit at 3.9% a year, simple interest on a 365-day year. How much interest will it earn? Give your answer to the nearest $.",
       answer: { value: 23464, dp: 0, unit: "$" },
       steps: [
         "Interest = principal x rate x days ÷ 365.",
@@ -300,14 +300,14 @@
     },
     {
       id: "b3a-11", o: "b3a", type: "num", marks: 2, diff: 3,
-      stem: "Brackenford Co will borrow $8,000,000 for six months, starting in three months. It enters a forward rate agreement fixing the rate at 5.0% a year. When the loan starts, the market rate is 5.8% a year. Ignoring discounting of the settlement, how much will Brackenford receive under the FRA? Give your answer to the nearest $.",
+      stem: "Druvessin Co will borrow $8,000,000 for six months, starting in three months. It enters a forward rate agreement fixing the rate at 5.0% a year. When the loan starts, the market rate is 5.8% a year. Ignoring discounting of the settlement, how much will Druvessin receive under the FRA? Give your answer to the nearest $.",
       answer: { value: 32000, dp: 0, unit: "$" },
       steps: [
         "Difference in rates = 5.8% - 5.0% = 0.8% a year.",
         "For six months = 0.8% x 6 ÷ 12 = 0.4%.",
-        "Settlement = $8,000,000 x 0.4% = $32,000, paid to Brackenford."
+        "Settlement = $8,000,000 x 0.4% = $32,000, paid to Druvessin."
       ],
-      why: "An FRA pays the borrower the difference when market rates exceed the agreed rate. Brackenford pays 5.8% on its loan but receives 0.8% back, so its net cost is the fixed 5.0%.",
+      why: "An FRA pays the borrower the difference when market rates exceed the agreed rate. Druvessin pays 5.8% on its loan but receives 0.8% back, so its net cost is the fixed 5.0%.",
       rev: ["solve", "fact"]
     },
     {
@@ -326,7 +326,7 @@
     },
     {
       id: "b3a-13", o: "b3a", type: "mc", marks: 2, diff: 2,
-      stem: "Dalia, treasurer of Westerholme Co, expects to receive 2m Fennish francs from a customer in three months. She wants to know now exactly how many dollars she will get. What should she do?",
+      stem: "Dalia, treasurer of Xandrevo Co, expects to receive 2m Fennish francs from a customer in three months. She wants to know now exactly how many dollars she will get. What should she do?",
       options: [
         "Agree a forward contract to buy more francs in three months",
         "Agree a forward contract to sell francs in three months",
@@ -340,7 +340,7 @@
     },
     {
       id: "b3a-14", o: "b3a", type: "num", marks: 2, diff: 1,
-      stem: "Kilverton Co expects to receive 750,000 Ardish crowns (AC) in three months and takes out a forward contract to sell them at AC1.25 = $1. How many dollars will it receive? Give your answer to the nearest $.",
+      stem: "Jorvallix Co expects to receive 750,000 Ardish crowns (AC) in three months and takes out a forward contract to sell them at AC1.25 = $1. How many dollars will it receive? Give your answer to the nearest $.",
       answer: { value: 600000, dp: 0, unit: "$" },
       steps: [
         "Dollars = AC750,000 ÷ 1.25.",
@@ -537,7 +537,7 @@
     },
     {
       id: "b3b-14", o: "b3b", type: "mc", marks: 2, diff: 2,
-      stem: "Ranulph manages the cash of Ashwendle Insurance, which must keep part of its funds ready to pay claims. Where is he most likely to invest that part?",
+      stem: "Tavita manages the cash of Ashwendle Insurance, which must keep part of its funds ready to pay claims. Where is he most likely to invest that part?",
       options: [
         "In money market instruments such as Treasury bills and CDs",
         "In shares of small unlisted companies",
@@ -595,7 +595,7 @@
     },
     {
       id: "b3c-03", o: "b3c", type: "num", marks: 2, diff: 2,
-      stem: "Ashcombe Co buys a 182-day Treasury bill with a face value of $500,000 for $489,900 and holds it to maturity. What is its simple annual yield on the price paid, on a 365-day year? Give your answer as a percentage to two decimal places.",
+      stem: "Velquarin Co buys a 182-day Treasury bill with a face value of $500,000 for $489,900 and holds it to maturity. What is its simple annual yield on the price paid, on a 365-day year? Give your answer as a percentage to two decimal places.",
       answer: { value: 4.13, dp: 2, unit: "%" },
       steps: [
         "Return = $500,000 - $489,900 = $10,100.",
@@ -607,7 +607,7 @@
     },
     {
       id: "b3c-04", o: "b3c", type: "num", marks: 2, diff: 2,
-      stem: "Pendlewick Co plans to issue 180-day commercial paper with a face value of $5,000,000. Investors require a simple annual yield of 4.6% on a 365-day year. How much will Pendlewick receive for the paper? Give your answer to the nearest $.",
+      stem: "Nimbrasso Co plans to issue 180-day commercial paper with a face value of $5,000,000. Investors require a simple annual yield of 4.6% on a 365-day year. How much will Nimbrasso receive for the paper? Give your answer to the nearest $.",
       answer: { value: 4889091, dp: 0, unit: "$" },
       steps: [
         "Price = face value ÷ (1 + yield x days ÷ 365).",
@@ -737,7 +737,7 @@
     },
     {
       id: "b3c-14", o: "b3c", type: "mc", marks: 2, diff: 2,
-      stem: "Wraybourne Co buys 180-day commercial paper with a face value of $5,000,000 for $4,850,000. What is the simple annual yield on the price paid, on a 365-day year?",
+      stem: "Brevaloq Co buys 180-day commercial paper with a face value of $5,000,000 for $4,850,000. What is the simple annual yield on the price paid, on a 365-day year?",
       options: ["1.53%", "3.09%", "6.08%", "6.27%"],
       answer: 3,
       wrong: { 0: "This multiplies by 180 ÷ 365 instead of 365 ÷ 180.", 1: "This is the return for 180 days, not annualised.", 2: "This divides the discount by face value instead of the price paid." },
@@ -770,7 +770,7 @@
     {
       id: "mtq-b3-01", area: "b", o: ["b3a", "b3b", "b3c"],
       scenario: "Caldmere Co has $4,000,000 of cash that it will not need for 91 days, when it must pay a large tax bill. Its treasurer, Odile, has three choices, shown below. All rates are simple annual rates on a 365-day year. Odile also expects Caldmere to borrow $6,000,000 for six months starting in four months, and is worried that interest rates will rise before then.",
-      table: { caption: "Caldmere Co: 91-day investments on offer", head: ["Instrument", "Terms"], rows: [["Certificate of deposit from Hamlin Bank", "3.9% a year interest"], ["Government Treasury bill", "Price $990,500 per $1,000,000 face value"], ["Commercial paper of Ressford Co (A-rated)", "Yield 4.1% a year"]] },
+      table: { caption: "Caldmere Co: 91-day investments on offer", head: ["Instrument", "Terms"], rows: [["Certificate of deposit from Okavell Bank", "3.9% a year interest"], ["Government Treasury bill", "Price $990,500 per $1,000,000 face value"], ["Commercial paper of Ressford Co (A-rated)", "Yield 4.1% a year"]] },
       items: [
         {
           id: "mtq-b3-01-1", type: "num", marks: 2, diff: 1,
@@ -811,7 +811,7 @@
             "It pays interest, while the Treasury bill does not",
             "It is harder to sell before maturity than a Treasury bill",
             "It has a longer time to maturity",
-            "It is guaranteed by Hamlin Bank"
+            "It is guaranteed by Okavell Bank"
           ],
           answer: [0, 2],
           wrong: { 1: "Both are discount instruments; neither pays interest.", 3: "Both run for 91 days.", 4: "Nothing says the paper is guaranteed; a guarantee would lower its yield." },

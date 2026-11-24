@@ -34,7 +34,7 @@
         { t: "Eurobond", d: "A bond issued in a currency other than that of the country in which it is sold, usually to international investors." }
       ],
       example: {
-        scenario: "Thornbeck Co has three needs: $3m of cash for four months while it builds up stock for its peak season, $40m to build a factory that will last 25 years, and $15m to buy a business abroad whose income is in Rassian rand.",
+        scenario: "Jaskarel Co has three needs: $3m of cash for four months while it builds up stock for its peak season, $40m to build a factory that will last 25 years, and $15m to buy a business abroad whose income is in Rassian rand.",
         steps: [
           "The four-month need is short-term: borrow in the money market, for example a short-term bank loan or commercial paper.",
           "The factory is a long-term asset: raise long-term finance in the capital market, with shares or a long-dated bond.",
@@ -86,11 +86,11 @@
         { t: "Disintermediation", d: "Borrowers raising funds directly from investors instead of through banks or other intermediaries." }
       ],
       example: {
-        scenario: "Hollinbrook Co wants a $5m loan for seven years. Without a bank it would have to find individual savers, most of whom have a few thousand dollars and want access to it at short notice.",
+        scenario: "Sorvetrin Co wants a $5m loan for seven years. Without a bank it would have to find individual savers, most of whom have a few thousand dollars and want access to it at short notice.",
         steps: [
           "Size: the bank pools thousands of small deposits into one $5m loan (aggregation).",
           "Term: depositors can withdraw on demand, but the bank lends for seven years (maturity transformation).",
-          "Risk: depositors are not exposed to Hollinbrook alone, as the bank lends to many borrowers (risk transformation).",
+          "Risk: depositors are not exposed to Sorvetrin alone, as the bank lends to many borrowers (risk transformation).",
           "Cost: the bank does the credit checks and paperwork once, at lower cost than many savers could."
         ],
         answer: "The bank makes the loan possible by changing the size, term and risk of savers' funds, and earns the spread between its loan and deposit rates."
@@ -440,7 +440,7 @@
     },
     {
       id: "b2a-13", o: "b2a", type: "mc", marks: 2, diff: 2,
-      stem: "Kerrow Co plans to fund a new factory, expected to last 20 years, by rolling over borrowings of three months in the money market. What is the main risk of this plan?",
+      stem: "Quivarne Co plans to fund a new factory, expected to last 20 years, by rolling over borrowings of three months in the money market. What is the main risk of this plan?",
       options: [
         "The factory may not be finished on time",
         "The money market may not allow any borrowing over a month",
@@ -615,7 +615,7 @@
     },
     {
       id: "b2b-12", o: "b2b", type: "mc", marks: 2, diff: 2,
-      stem: "Bramwell Co needs a $300m loan for seven years, more than any one bank will lend to a single borrower. How is it most likely to borrow the money from banks?",
+      stem: "Zentavio Co needs a $300m loan for seven years, more than any one bank will lend to a single borrower. How is it most likely to borrow the money from banks?",
       options: [
         "Through a syndicated loan shared by several banks",
         "Through an overdraft renewed each year",
@@ -1225,11 +1225,11 @@
   mtq: [
     {
       id: "mtq-b2-01", area: "b", o: ["b2a", "b2b", "b2c", "b2d", "b2e"],
-      scenario: "Pellerin Co is a private company that makes outdoor furniture. Its board is considering its finance for the next few years. Each spring it needs about $3m for four months to build up stock. It also plans a new factory costing $60m, expected to last 25 years. The finance director has three ideas: a stock market listing with an issue of new shares; a ten-year bond with a coupon of 5%, which advisers expect to trade at $95 per $100 nominal; and, for the spring stock, either a bank facility or a peer-to-peer platform. The founders own 8 million of Pellerin's 10 million shares and are worried about losing control; the listing would issue 7 million new shares to outside investors.",
+      scenario: "Nuvrelli Co is a private company that makes outdoor furniture. Its board is considering its finance for the next few years. Each spring it needs about $3m for four months to build up stock. It also plans a new factory costing $60m, expected to last 25 years. The finance director has three ideas: a stock market listing with an issue of new shares; a ten-year bond with a coupon of 5%, which advisers expect to trade at $95 per $100 nominal; and, for the spring stock, either a bank facility or a peer-to-peer platform. The founders own 8 million of Nuvrelli's 10 million shares and are worried about losing control; the listing would issue 7 million new shares to outside investors.",
       items: [
         {
           id: "mtq-b2-01-1", type: "match", marks: 2, diff: 1,
-          stem: "In which market would each of Pellerin's needs most suitably be met?",
+          stem: "In which market would each of Nuvrelli's needs most suitably be met?",
           rows: [
             "The $3m needed for four months each spring",
             "The $60m factory expected to last 25 years"
@@ -1241,7 +1241,7 @@
         },
         {
           id: "mtq-b2-01-2", type: "num", marks: 2, diff: 2,
-          stem: "If the listing goes ahead and the founders buy none of the new shares, what percentage of Pellerin's shares will they own afterwards? Give your answer as a percentage to two decimal places.",
+          stem: "If the listing goes ahead and the founders buy none of the new shares, what percentage of Nuvrelli's shares will they own afterwards? Give your answer as a percentage to two decimal places.",
           answer: { value: 47.06, dp: 2, unit: "%" },
           steps: [
             "Shares after the issue = 10 million + 7 million = 17 million.",
@@ -1263,7 +1263,7 @@
         },
         {
           id: "mtq-b2-01-4", type: "mc", marks: 2, diff: 2,
-          stem: "Why would the bond cost Pellerin less than an issue of new ordinary shares?",
+          stem: "Why would the bond cost Nuvrelli less than an issue of new ordinary shares?",
           options: [
             "Bondholders bear less risk and the interest is tax deductible",
             "Bond interest need be paid only in profitable years",
@@ -1277,15 +1277,15 @@
         },
         {
           id: "mtq-b2-01-5", type: "mc", marks: 2, diff: 2,
-          stem: "If Pellerin borrows the spring stock money through a peer-to-peer platform, who usually bears the loss if Pellerin fails to repay?",
+          stem: "If Nuvrelli borrows the spring stock money through a peer-to-peer platform, who usually bears the loss if Nuvrelli fails to repay?",
           options: [
             "The lenders who funded the loan through the platform",
             "The platform, out of its own capital",
             "The national deposit protection scheme",
-            "Pellerin's founders, from their own assets"
+            "Nuvrelli's founders, from their own assets"
           ],
           answer: 0,
-          wrong: { 1: "The platform matches lenders and borrowers; it does not lend its own money, so the loan is not on its books.", 2: "Deposit protection covers bank deposits; money lent through P2P platforms is usually not covered.", 3: "Pellerin is a company, so its founders have limited liability unless they give personal guarantees." },
+          wrong: { 1: "The platform matches lenders and borrowers; it does not lend its own money, so the loan is not on its books.", 2: "Deposit protection covers bank deposits; money lent through P2P platforms is usually not covered.", 3: "Nuvrelli is a company, so its founders have limited liability unless they give personal guarantees." },
           why: "A P2P platform lends the lenders' own money directly to the borrower, so the lenders, not the platform or a bank, bear the credit risk.",
           rev: ["fact"]
         }

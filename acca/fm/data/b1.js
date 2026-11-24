@@ -380,7 +380,7 @@
     },
     {
       id: "b1b-02", o: "b1b", type: "num", marks: 2, diff: 2,
-      stem: "Gallowfield Co sells goods abroad for 600,000 Merran dinars (MD) a year, invoiced in dinars. The exchange rate moves from MD1.50 = $1 to MD1.60 = $1. By how much will Gallowfield's annual receipts in dollars fall? Give your answer to the nearest $.",
+      stem: "Quenmarta Co sells goods abroad for 600,000 Merran dinars (MD) a year, invoiced in dinars. The exchange rate moves from MD1.50 = $1 to MD1.60 = $1. By how much will Quenmarta's annual receipts in dollars fall? Give your answer to the nearest $.",
       answer: { value: 25000, dp: 0, unit: "$" },
       steps: [
         "Receipts before = MD600,000 ÷ 1.50 = $400,000.",
@@ -435,7 +435,7 @@
     },
     {
       id: "b1b-06", o: "b1b", type: "num", marks: 2, diff: 1,
-      stem: "Kenvale Co expects profit before tax of $2,400,000 next year. The government raises the rate of corporation tax from 20% to 25%. By how much will Kenvale's profit after tax fall? Give your answer to the nearest $.",
+      stem: "Vostrelle Co expects profit before tax of $2,400,000 next year. The government raises the rate of corporation tax from 20% to 25%. By how much will Vostrelle's profit after tax fall? Give your answer to the nearest $.",
       answer: { value: 120000, dp: 0, unit: "$" },
       steps: [
         "Profit after tax at 20% = $2,400,000 x 0.80 = $1,920,000.",
@@ -470,7 +470,7 @@
     },
     {
       id: "b1b-09", o: "b1b", type: "mc", marks: 2, diff: 2,
-      stem: "Priya, finance director of Merriton Co, plans to borrow $20m next month for a ten-year project. She expects the central bank to raise interest rates several times over the next two years. Which is the most suitable response?",
+      stem: "Priya, finance director of Zandorell Co, plans to borrow $20m next month for a ten-year project. She expects the central bank to raise interest rates several times over the next two years. Which is the most suitable response?",
       options: [
         "Borrow at a floating rate linked to base rate",
         "Borrow at a fixed rate for the life of the project",
@@ -507,14 +507,14 @@
     },
     {
       id: "b1b-12", o: "b1b", type: "num", marks: 2, diff: 2,
-      stem: "Norbridge Co sells a product abroad at a price of 100 Corran pesos (CP), set when the exchange rate was CP2.50 = $1. The rate has moved to CP2.20 = $1. What dollar price must Norbridge now charge to keep the price at CP100? Give your answer in $ to two decimal places.",
+      stem: "Orbelinx Co sells a product abroad at a price of 100 Varnesian pesos (CP), set when the exchange rate was CP2.50 = $1. The rate has moved to CP2.20 = $1. What dollar price must Orbelinx now charge to keep the price at CP100? Give your answer in $ to two decimal places.",
       answer: { value: 45.45, dp: 2, unit: "$" },
       steps: [
         "Old dollar price = CP100 ÷ 2.50 = $40.00.",
         "New dollar price = CP100 ÷ 2.20 = $45.4545.",
         "To two decimal places: $45.45."
       ],
-      why: "The dollar has weakened: $1 now buys fewer pesos. Norbridge can raise its dollar price to $45.45 without raising the peso price, so the weaker dollar improves its margin.",
+      why: "The dollar has weakened: $1 now buys fewer pesos. Orbelinx can raise its dollar price to $45.45 without raising the peso price, so the weaker dollar improves its margin.",
       rev: ["solve", "fact"]
     },
     {
@@ -547,7 +547,7 @@
     },
     {
       id: "b1b-15", o: "b1b", type: "mc", marks: 2, diff: 3,
-      stem: "Selbury Co, a builder of new homes, sells mainly to buyers who need mortgages. The government announces higher taxes on property purchases at the same time as the central bank raises interest rates. Which is the most likely combined effect on Selbury?",
+      stem: "Tavrinor Co, a builder of new homes, sells mainly to buyers who need mortgages. The government announces higher taxes on property purchases at the same time as the central bank raises interest rates. Which is the most likely combined effect on Tavrinor?",
       options: [
         "Higher demand, as buyers rush to buy before prices rise",
         "No change, as fiscal and monetary effects cancel out",
@@ -556,7 +556,7 @@
       ],
       answer: 3,
       wrong: { 0: "Any rush would be brief; both measures raise the cost of buying a home.", 1: "Both measures are contractionary, so they add together rather than cancel.", 2: "A stronger currency does not make homes cheaper for buyers who need mortgages." },
-      why: "The property tax raises the price of buying and higher interest rates raise mortgage costs. Both are contractionary for Selbury's market, so demand for new homes is likely to fall.",
+      why: "The property tax raises the price of buying and higher interest rates raise mortgage costs. Both are contractionary for Tavrinor's market, so demand for new homes is likely to fall.",
       rev: ["solve", "fact"]
     },
     // b1c: competition policy, government help, green policies and governance rules
@@ -591,7 +591,7 @@
     },
     {
       id: "b1c-03", o: "b1c", type: "num", marks: 2, diff: 2,
-      stem: "Tamberley Co is appraising a project at a cost of capital of 10%. Without help, its NPV is -$140,000. The government offers a grant of $200,000, to be received two years after the project starts. Using the 10% discount factor for year 2 from the present value tables (0.826), what is the project's NPV with the grant? Give your answer to the nearest $.",
+      stem: "Kelzimar Co is appraising a project at a cost of capital of 10%. Without help, its NPV is -$140,000. The government offers a grant of $200,000, to be received two years after the project starts. Using the 10% discount factor for year 2 from the present value tables (0.826), what is the project's NPV with the grant? Give your answer to the nearest $.",
       answer: { value: 25200, dp: 0, unit: "$" },
       steps: [
         "10% discount factor for year 2 = 0.826.",
@@ -603,7 +603,7 @@
     },
     {
       id: "b1c-04", o: "b1c", type: "num", marks: 2, diff: 1,
-      stem: "Wensleigh Co emits 12,000 tonnes of carbon dioxide a year and pays a carbon tax of $35 a tonne. A new filter would cut its emissions by 40%. How much carbon tax would the filter save each year? Give your answer to the nearest $.",
+      stem: "Ulvenza Co emits 12,000 tonnes of carbon dioxide a year and pays a carbon tax of $35 a tonne. A new filter would cut its emissions by 40%. How much carbon tax would the filter save each year? Give your answer to the nearest $.",
       answer: { value: 168000, dp: 0, unit: "$" },
       steps: [
         "Emissions saved = 12,000 x 40% = 4,800 tonnes.",
@@ -721,16 +721,16 @@
     },
     {
       id: "b1c-13", o: "b1c", type: "mc", marks: 2, diff: 2,
-      stem: "Rhosyn Co plans to grow by taking over its largest competitor. Why must its plans allow for competition policy?",
+      stem: "Marisquel Co plans to grow by taking over its largest competitor. Why must its plans allow for competition policy?",
       options: [
         "The deal may be delayed, blocked or allowed only if parts are sold",
-        "The competition authority will decide the price that Rhosyn must pay",
+        "The competition authority will decide the price that Marisquel must pay",
         "Competition law forbids all takeovers of competitors",
-        "Rhosyn's shareholders cannot approve a takeover by law"
+        "Marisquel's shareholders cannot approve a takeover by law"
       ],
       answer: 0,
       wrong: { 1: "The price is agreed between the companies and their shareholders, not set by the authority.", 2: "Many takeovers of competitors are cleared; only those that weaken competition are blocked.", 3: "Shareholders can approve takeovers; the authority's review is in addition." },
-      why: "A merger that may weaken competition can be investigated, which takes time and may end with the deal blocked or cleared on conditions. Rhosyn's timetable, costs and expected gains must allow for this.",
+      why: "A merger that may weaken competition can be investigated, which takes time and may end with the deal blocked or cleared on conditions. Marisquel's timetable, costs and expected gains must allow for this.",
       rev: ["solve", "fact"]
     },
     {
