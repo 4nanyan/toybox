@@ -960,7 +960,7 @@
     {
       id: "e5a-18", o: "e5a", type: "mc", marks: 2, diff: 2,
       stem: "What is the main purpose of the Auditor's Responsibilities section of the auditor's report on Tolvane Co?",
-      options: ["To list the misstatements found during the audit", "To set out management's duty to prepare the statements", "To state the audit fee and any other services provided", "To explain what the audit involves, and that it gives reasonable, not absolute, assurance"],
+      options: ["To list the misstatements found during the audit", "To set out management's duty to prepare the statements, keep internal control and assess going concern", "To state the audit fee and any other services provided", "To explain what the audit involves, and that it gives reasonable, not absolute, assurance"],
       answer: 3,
       wrong: { 0: "Misstatements are reported to those charged with governance, not listed in the report.", 1: "That is the purpose of the Responsibilities of Management section.", 2: "Fees are not part of the auditor's report." },
       why: "The section tells users what an audit is: reasonable assurance, a high level but not a guarantee, judgement and scepticism, risk assessment and the evaluation of policies, going concern and presentation. It closes the expectation gap.",

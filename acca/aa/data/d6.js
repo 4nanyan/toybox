@@ -964,9 +964,9 @@
     {
       id: "d6b-16", o: "d6b", type: "mc", marks: 2, diff: 2,
       stem: "The external auditor of Brantwood plc plans to use internal audit's tests of payroll controls and reduce its own testing. If internal audit's work turns out to be poor, which component of audit risk increases?",
-      options: ["Inherent risk", "Control risk", "Detection risk", "Business risk"],
+      options: ["Inherent risk", "Control risk", "Detection risk", "Engagement risk"],
       answer: 2,
-      wrong: { 0: "Inherent risk belongs to the balance itself and does not change with how the auditor tests it.", 1: "Control risk depends on Brantwood's controls, not on the quality of the testing.", 3: "Business risk is the entity's risk of not meeting its objectives, not a component of audit risk." },
+      wrong: { 0: "Inherent risk belongs to the balance itself and does not change with how the auditor tests it.", 1: "Control risk depends on Brantwood's controls, not on the quality of the testing.", 3: "Engagement risk is the audit firm's risk of loss or damage from the engagement, not a component of audit risk." },
       why: "Detection risk is the risk that the auditor's procedures fail to find a material misstatement. Relying on weak internal audit work makes the evidence behind the auditor's conclusions less effective.",
       rev: []
     }
@@ -1052,7 +1052,7 @@
     },
     {
       id: "mtq-d6-02", area: "d", o: ["d6a", "d6b", "d6d"],
-      scenario: "You are the audit senior at Quarry & Fell, planning the final audit of Glenholme Leisure plc, a listed company running 40 gyms, for the year ended 31 December 20X6. Revenue is $74m, almost all of it membership fees collected by direct debit, and materiality is $1.2m. You have learned:\n(1) Glenholme has an internal audit department of six staff, headed by Priya Banerjee, a qualified accountant, which reports to the audit committee. This year it tested controls over membership income at 25 gyms and found few exceptions. The audit manager proposes to use this work and reduce the external team's tests of controls at those gyms.\n(2) Internal audit's staff also prepared, for the finance director, the year-end impairment review of the gyms, which relies on forecasts of membership numbers.\n(3) Glenholme's properties, with a carrying amount of $86m, were revalued at the year end by Hartwell Surveyors, a firm engaged and paid a fixed fee by Glenholme.\n(4) Glenholme has a defined benefit pension scheme. No one in the audit team has actuarial skills, so Quarry & Fell will engage an independent actuary, Lomax Actuarial, to evaluate the pension liability.",
+      scenario: "You are the audit senior at Quarry & Fell, planning the final audit of Glenholme Leisure plc, a listed company running 40 gyms, for the year ended 31 December 20X6. Revenue is $74m, almost all of it membership fees collected by direct debit, and materiality is $1.2m. This is the second year your firm has audited Glenholme. You have learned:\n(1) Glenholme has an internal audit department of six staff, headed by Priya Banerjee, a qualified accountant, which reports to the audit committee. This year it tested controls over membership income at 25 gyms and found few exceptions. The audit manager proposes to use this work and reduce the external team's tests of controls at those gyms.\n(2) Internal audit's staff also prepared, for the finance director, the year-end impairment review of the gyms, which relies on forecasts of membership numbers.\n(3) Glenholme's properties, with a carrying amount of $86m, were revalued at the year end by Hartwell Surveyors, a firm engaged and paid a fixed fee by Glenholme.\n(4) Glenholme has a defined benefit pension scheme. No one in the audit team has actuarial skills, so Quarry & Fell will engage an independent actuary, Lomax Actuarial, to evaluate the pension liability.",
       items: [
         {
           id: "mtq-d6-02-1", type: "mc", marks: 2, diff: 2,
@@ -1084,7 +1084,7 @@
         {
           id: "mtq-d6-02-4", type: "mc", marks: 2, diff: 1,
           stem: "Hartwell Surveyors is a management's expert. Before using its valuation as evidence, the auditor must evaluate Hartwell's ________.\nWhich words correctly complete this sentence?",
-          options: ["fee, location and other clients", "registration with the audit regulator", "competence, capabilities and objectivity", "insurance cover and number of staff"],
+          options: ["fee, location and other clients", "registration with the national audit regulator", "competence, capabilities and objectivity", "insurance cover and number of staff"],
           answer: 2,
           wrong: { 0: "A fixed fee is relevant only as part of objectivity; location and other clients are not the test.", 1: "Surveyors are not audit firms; the test is their own expertise and independence.", 3: "These do not show whether the valuation can be relied on." },
           why: "ISA 500 requires the auditor to evaluate a management's expert's competence, capabilities and objectivity, understand its work, and evaluate that work as evidence for the relevant assertion.",

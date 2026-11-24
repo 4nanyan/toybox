@@ -515,7 +515,7 @@
     {
       id: "e1a-17", o: "e1a", type: "mc", marks: 2, diff: 3,
       stem: "Aylwin Co provided $150,000 at its 31 December year end for a claim by a customer. In February the claim was settled for $190,000. Materiality is $60,000. Which statement is correct?",
-      options: ["It is non-adjusting, as the settlement came after the year end", "It is adjusting and material, as $190,000 exceeds materiality", "It is non-adjusting, but must be disclosed as $190,000 is material", "It is adjusting, but the $40,000 not yet provided is below materiality"],
+      options: ["It is non-adjusting, as the settlement came after the year end", "It is adjusting and material, as $190,000 exceeds materiality", "It is non-adjusting, but must be disclosed because the $190,000 is material", "It is adjusting, but the $40,000 not yet provided is below materiality"],
       answer: 3,
       wrong: { 0: "The settlement gives evidence of an obligation that existed at the year end, so it adjusts.", 1: "Materiality is judged on the misstatement, the $40,000 not yet recognised, not the whole settlement.", 2: "It is adjusting, and disclosure of the whole amount is not the test." },
       why: "Settlement confirms the year-end obligation, an adjusting event. The provision is already $150,000, so the misstatement is $40,000, below materiality: it is recorded as a misstatement and the client asked to correct it.",
