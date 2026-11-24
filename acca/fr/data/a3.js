@@ -902,7 +902,7 @@
       answer: [0, 2],
       wrong: { 1: "IFRS statements are not written for tax; the link to the national tax rules would weaken, not strengthen.", 3: "Standards do not enforce themselves; a national regulator is still needed to make companies follow them." },
       why: "Common standards make statements comparable across borders and familiar to foreign investors, which can lower the cost of capital. They are written for investors, not for tax, and need national enforcement.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3b-15", o: "a3b", type: "mc", marks: 2, diff: 2,
@@ -916,7 +916,7 @@
       answer: 0,
       wrong: { 1: "IFRS 15 deals fully with revenue; the problem was that the rules were broken, not missing.", 2: "A company reporting under IFRS must follow every applicable standard; it cannot pick and choose.", 3: "IFRS can be required for single-entity statements as well; the scope was not the problem." },
       why: "A complete system of regulation needs more than standards: company law, auditors, stock exchange rules and a regulator that checks and enforces compliance and penalises breaches.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3c-15", o: "a3c", type: "mc", marks: 2, diff: 2,
@@ -930,7 +930,7 @@
       answer: 3,
       wrong: { 0: "The rule here was a fixed percentage, not a principle needing judgement.", 1: "The airline followed the legal form to avoid a liability, the opposite of substance over form.", 2: "Structuring every lease to 74% made the statements less, not more, comparable with airlines that bore the same risks." },
       why: "Detailed rules with bright lines invite arrangements designed to fall just outside them. A principles-based framework asks what the substance is, so a lease that is in effect financing is shown as a liability.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3d-15", o: "a3d", type: "mc", marks: 2, diff: 2,
@@ -944,7 +944,7 @@
       answer: 0,
       wrong: { 1: "The Advisory Council advises the IASB and the Trustees on priorities; it does not issue interpretations.", 2: "The ISSB writes sustainability disclosure standards, not interpretations of accounting standards.", 3: "The Monitoring Board links the Trustees with public authorities; it does not interpret standards." },
       why: "The IFRS Interpretations Committee deals with divergent or unacceptable practice under existing standards; its interpretations are ratified by the IASB before they take effect.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3d-16", o: "a3d", type: "match", marks: 2, diff: 2,
@@ -958,7 +958,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 0, 0],
       why: "The IASB's due process includes an optional discussion paper and a required exposure draft, each open to comment from anyone, national standard setters included. Interpretations need the IASB's ratification.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3e-16", o: "a3e", type: "mc", marks: 2, diff: 2,
@@ -972,7 +972,7 @@
       answer: 2,
       wrong: { 0: "The ISSB sets disclosure standards, not measurement rules for the statement of profit or loss, and it is a board separate from the IASB.", 1: "The ISSB's standards are aimed at investors and other providers of capital, and the ISSB is not the IASB.", 3: "Each jurisdiction decides whether and when to require the ISSB's standards." },
       why: "The ISSB, a sister board of the IASB under the IFRS Foundation, issues IFRS Sustainability Disclosure Standards (IFRS S1 and S2): a global baseline of information for investors on sustainability-related risks and opportunities.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

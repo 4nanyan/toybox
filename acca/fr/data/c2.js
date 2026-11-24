@@ -10,7 +10,7 @@
         { h: "Liquidity", t: "**Current ratio** = current assets ÷ current liabilities. **Quick ratio** leaves out inventory: (current assets − inventory) ÷ current liabilities. Both are written as x:1." },
         { h: "Working capital days", t: "**Inventory holding period** = inventory ÷ cost of sales x 365. **Receivables collection period** = trade receivables ÷ revenue x 365. **Payables payment period** = trade payables ÷ cost of sales x 365 (purchases if given)." },
         { h: "Gearing", t: "Debt is **interest-bearing borrowing**: loans, loan notes, lease liabilities. Gearing is **debt ÷ equity** or **debt ÷ (debt + equity)**, x 100. When the requirement gives a formula, **use that one**: another earns no marks." },
-        { h: "Interest cover", t: "**Interest cover = operating profit ÷ finance costs**, in times: how many times the interest is earned. A low cover means a small fall in profit could leave interest unpaid." },
+        { h: "Interest cover", t: "**Interest cover = profit before financing and income taxes ÷ finance costs** (operating profit when there is no investing income), in times: how many times the interest is earned. A low cover means a small fall in profit could leave interest unpaid." },
         { h: "Investor ratios", t: "**P/E ratio** = share price ÷ earnings per share: what the market pays for $1 of earnings. **Dividend cover** = earnings per share ÷ dividend per share. **Dividend yield** = dividend per share ÷ share price x 100." },
         { h: "Say what it measures", t: "Each ratio answers one question: is the business **profitable** (ROCE, margins), **efficient** (turnover, days), **liquid** (current, quick) and **safe** for lenders (gearing, interest cover)? Name the question, not just the number." }
       ],
@@ -24,7 +24,7 @@
           { h: "Current and quick", cells: ["Current assets (less inventory) ÷ current liabilities", "x:1", "Can short-term debts be paid?"] },
           { h: "Working capital days", cells: ["Balance ÷ revenue or cost of sales x 365", "Days", "How fast cash cycles"] },
           { h: "Gearing", cells: ["Debt ÷ equity, or debt ÷ (debt + equity)", "%", "How much finance is borrowed"] },
-          { h: "Interest cover", cells: ["Operating profit ÷ finance costs", "Times", "How safely interest is paid"] }
+          { h: "Interest cover", cells: ["Profit before financing and income taxes ÷ finance costs", "Times", "How safely interest is paid"] }
         ]
       },
       terms: [
@@ -259,7 +259,7 @@
         "ROCE = 3,240 ÷ 20,000 x 100 = 16.2%."
       ],
       why: "ROCE compares profit before financing and income taxes with the long-term capital, equity plus non-current liabilities, that earned it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-02", o: "c2a", type: "mc", marks: 2, diff: 1,
@@ -279,7 +279,7 @@
         "ROCE = 12.5% x 1.6 = 20.0%."
       ],
       why: "Profit ÷ capital employed = (profit ÷ revenue) x (revenue ÷ capital employed), so ROCE is the margin times the turnover.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-04", o: "c2a", type: "num", marks: 2, diff: 1,
@@ -401,7 +401,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: adding equity to the denominator makes it bigger, so debt ÷ (debt + equity) is the lower figure. Statement 1 is right.", 2: "Statement 2 is wrong: debt ÷ (debt + equity) is always below debt ÷ equity when both are positive.", 3: "Statement 1 is right: (profit ÷ revenue) x (revenue ÷ capital employed) = profit ÷ capital employed." },
       why: "Margin x turnover cancels revenue, leaving profit ÷ capital employed. With debt of 40 and equity of 60, debt ÷ equity is 66.7% but debt ÷ (debt + equity) only 40%: the second measure is always the lower.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // c2b: interpreting ratios
     {
@@ -443,7 +443,7 @@
       answer: 3,
       wrong: { 0: "The gross margin is not given, and with the same operating margin there is no sign it differs.", 1: "Gearing does not enter ROCE, which uses profit before interest and all long-term capital.", 2: "Its operating margin equals the industry's, so its costs per $1 of sales are no higher." },
       why: "ROCE = margin x turnover. With equal margins, Pelham's turnover is 1.4 times against the industry's 2.0: it makes less revenue from each $1 of capital.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-05", o: "c2b", type: "mc", marks: 2, diff: 1,
@@ -574,7 +574,7 @@
         "Underlying ROCE = 4,400 ÷ 27,500 x 100 = 16.0%."
       ],
       why: "A profit on selling a building will not recur, so it is removed to show the return the trading business earns. Reported ROCE would be 18.9%.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-04", o: "c2c", type: "mc", marks: 2, diff: 2,
@@ -718,7 +718,7 @@
         "ROCE = 2,250 ÷ 23,850 x 100 = 9.4%."
       ],
       why: "The revaluation adds the surplus to equity, while the extra depreciation lowers profit: ROCE falls from 13.3% to 9.4%.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-03", o: "c2d", type: "mc", marks: 2, diff: 1,
@@ -781,7 +781,7 @@
         "Fall = 15.0 − 9.17 = 5.8 percentage points."
       ],
       why: "Old buildings at low carrying amounts flatter historical cost ROCE; at current values both the profit and the capital base change.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-09", o: "c2d", type: "mc", marks: 2, diff: 2,
@@ -994,7 +994,7 @@
         "ROCE = 7,000 / 40,000 x 100 = 17.5% (operating profit alone would give 15.8%)."
       ],
       why: "ACCA's ROCE takes profit before financing and income taxes, the IFRS 18 subtotal that adds investment income and the share of an associate's profit to operating profit, over the long-term capital.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-17", o: "c2a", type: "mc", marks: 2, diff: 2,
@@ -1003,7 +1003,7 @@
       answer: 0,
       wrong: { 1: "This is debt ÷ equity, a different formula from the one the agreement gives.", 2: "This adds the overdraft to debt, which the agreement's definition leaves out.", 3: "This leaves out the lease liabilities, which the definition counts as debt." },
       why: "Debt = $8,000,000 + $4,000,000 = $12,000,000; gearing = 12,000 ÷ (12,000 + 18,000) = 40.0%. When a formula is given, use exactly that one.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-16", o: "c2b", type: "mc", marks: 2, diff: 2,
@@ -1017,7 +1017,7 @@
       answer: 3,
       wrong: { 0: "Including six months of a business with the same margins raises revenue and costs together, so the margin does not change.", 1: "Goodwill in capital employed affects ROCE and asset turnover, not the operating margin.", 2: "Each line of the subsidiary is added in full; the unchanged gross margin shows cost of sales came in too." },
       why: "An acquisition changes margins only if the new business earns different margins or brings one-off costs. Dunster's margins match, so the $2.1m of one-off costs explain the fall.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-17", o: "c2b", type: "mc", marks: 2, diff: 2,
@@ -1031,7 +1031,7 @@
       answer: 2,
       wrong: { 0: "Under IFRS 16 a lessee recognises a right-of-use asset and a lease liability, not a rental expense.", 1: "A 15-year lease cannot be short-term; that election is only for leases of 12 months or less.", 3: "Lease costs go to profit or loss, as depreciation and finance costs, never to other comprehensive income." },
       why: "Tolvan depreciates its right-of-use assets in operating costs and charges interest on its lease liabilities in finance costs, much as Carrick depreciates its stores and pays loan interest.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-16", o: "c2c", type: "num", marks: 2, diff: 2,
@@ -1043,7 +1043,7 @@
         "Interest cover = 3,600 / 1,200 = 3.0 times (5.25 times as reported, before the new loan)."
       ],
       why: "A lender judges whether future interest can be paid from profit that will recur, so it removes the one-off gain and adds the interest the new loan would bring.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-16", o: "c2d", type: "num", marks: 2, diff: 2,
@@ -1055,7 +1055,7 @@
         "ROCE = 2,600 / 30,000 x 100 = 8.67%, or 8.7% to one decimal place (15.0% at historical cost)."
       ],
       why: "Old costs keep depreciation and capital employed low, so historical cost ROCE overstates the return the business earns on what its assets are worth today.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -1084,7 +1084,7 @@
             "ROCE = 2,880 ÷ 18,000 x 100 = 16.0% (20X4: 2,940 ÷ 15,500 = 19.0%)."
           ],
           why: "ROCE divides profit before financing and income taxes (here operating profit, as Tarrant has no investing income) by capital employed, here equity plus the loan notes.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c2-01-2", type: "mc", marks: 2, diff: 2,
@@ -1128,7 +1128,7 @@
           rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "mtq-c2-02", area: "c", o: ["c2a", "c2b", "c2c"],
@@ -1159,7 +1159,7 @@
             "ROCE = 4,800 ÷ 36,000 x 100 = 13.33%, or 13.3% (20X7: 4,400 ÷ 22,000 = 20.0%)."
           ],
           why: "ROCE takes profit before financing and income taxes, which includes the share of the associate's profit, over the capital employed as defined: equity, loan notes and lease liabilities.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c2-02-2", type: "mc", marks: 2, diff: 1,
@@ -1168,7 +1168,7 @@
           answer: 2,
           wrong: { 0: "This uses profit before financing and income taxes, which includes the associate's profit earned outside operations.", 1: "This uses profit before tax, after the finance costs.", 3: "This is the gross profit margin." },
           why: "Operating profit margin = 4,320 ÷ 48,000 x 100 = 9.0%, down from 4,400 ÷ 40,000 = 11.0% in 20X7.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c2-02-3", type: "num", marks: 2, diff: 2,
@@ -1179,7 +1179,7 @@
             "Gearing = 15,000 ÷ 21,000 x 100 = 71.43%, or 71.4% (20X7: 3,500 ÷ 18,500 = 18.9%)."
           ],
           why: "Lease liabilities are interest-bearing debt under IFRS 16 and the scenario counts them as debt, so gearing rises steeply from both the new loan notes and the new leases.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c2-02-4", type: "mr", marks: 2, diff: 2,
@@ -1193,7 +1193,7 @@
           answer: [0, 2],
           wrong: { 1: "Under IFRS 18 the share of an associate's profit is in the investing category, after operating profit.", 3: "Interest cover fell from 21.0 times (4,400 ÷ 210) to 7.3 times (4,800 ÷ 660): finance costs rose far faster than profit." },
           why: "IFRS 16 replaces rent with depreciation of the right-of-use assets and interest on the lease liabilities. The leases are in year-end capital employed in full, while the stores earned for only a quarter of the year, which depresses ROCE.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c2-02-5", type: "match", marks: 2, diff: 2,
@@ -1207,10 +1207,10 @@
           cols: ["Yes", "No"],
           answer: [0, 0, 1, 1],
           why: "Pre-opening costs are operating expenses and the discounts cut the gross margin from 43.0% to 40.0%. The associate's profit is investing and lease interest is financing, both below operating profit, so neither affects the operating margin.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   cr: [
@@ -1253,7 +1253,7 @@
             "Gearing = 14,000 ÷ 31,310 x 100 = 44.7%."
           ],
           why: "ROCE uses profit before financing and income taxes over long-term capital; the current ratio includes the overdraft as a current liability; receivables are compared with revenue; gearing here compares the loan notes with equity.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-c2-01-2", type: "fill", marks: 3, diff: 2, unit: "20X5",
@@ -1313,7 +1313,7 @@
           rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "cr-c2-02", area: "c", o: ["c2a", "c2b", "c2c"],
@@ -1351,7 +1351,7 @@
             "Gearing = 29,000 ÷ 41,800 x 100 = 69.4%."
           ],
           why: "Group ratios are worked from the consolidated figures, with the non-controlling interest included in equity and so in capital employed.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-c2-02-2", type: "fill", marks: 3, diff: 2, unit: "Pelling alone",
@@ -1395,7 +1395,7 @@
             { p: "Notes that ROCE barely moved from 10.6% and asset turnover fell from 1.06 times (own task 1 figures), and explains it: the closing figures include all of Sorrel's net assets and the $8.2m goodwill but only six months of its results.", m: 2 },
             { p: "With a full year of Sorrel's profit and no acquisition costs, ROCE would be much higher (roughly 16% on these figures), so 20X5 understates the deal's return.", m: 1 },
             { p: "Notes the sharp rise in gearing from 26.9% (own task 1 figure), caused by the $20.0m of loan notes; interest cover fell from 8.3 to 6.5 times.", m: 1 },
-            { p: "Only six months' interest on the new notes is in 20X5; a full year adds about $0.6m more, cutting cover to about 4 times on the same profit (about 6.7 times if a full year of Sorrel's profit is also counted), so financial risk has risen.", m: 1 },
+            { p: "Only six months' interest on the new notes is in 20X5; a full year adds about $0.6m more, cutting cover to about 4 times on the same profit (about 6.7 times with a full year of Sorrel's profit and without the one-off acquisition costs), so financial risk has risen.", m: 1 },
             { p: "The current ratio fell from 1.62:1 to 1.15:1, as $6.0m of cash went into the purchase; liquidity is tighter but not yet a concern.", m: 1 },
             { p: "20% of Sorrel's profits belong to the non-controlling interest, so Pelling's owners gain only 80% of Sorrel's results.", m: 1 },
             { p: "Conclusion on the chairman's statement: Sorrel has improved the group's margins, but the original business is weakening and the group carries much more debt; 'transformed' overstates it until a full year is seen.", m: 1 }
@@ -1404,7 +1404,7 @@
           rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "cr-c2-03", area: "c", o: ["c2a", "c2c", "c2e"],
@@ -1539,7 +1539,7 @@
             "Interest cover = 4,320 ÷ 900 = 4.8 times."
           ],
           why: "Operating profit, here also profit before financing and income taxes, is found first from the two revenue lines and costs; the ratios then use it with capital employed, equity, debt and finance costs.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-c2-04-2", type: "fill", marks: 4, diff: 2, unit: "20X6",
@@ -1595,7 +1595,7 @@
           rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "cr-c2-05", area: "c", o: ["c2a", "c2b", "c2c"],
@@ -1636,7 +1636,7 @@
             "Interest cover = 7,700 ÷ 1,300 = 5.92, so 5.9 times."
           ],
           why: "Each ratio uses the formula the task gives; the draft figures still contain the errors and the one-off gain dealt with in task 2.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-c2-05-2", type: "fill", marks: 4, diff: 3, unit: "20X7 corrected",
@@ -1654,7 +1654,7 @@
             "Corrected capital employed = 30,996 + 17,004 = 48,000, unchanged by the split. Underlying profit = 7,700 − 900 = 6,800. ROCE = 6,800 ÷ 48,000 x 100 = 14.17%, so 14.2%."
           ],
           why: "Under IAS 32 a convertible note is split into a liability (the present value of its payments at the rate for plain debt) and equity (the rest); the liability then carries the 8% effective rate. The one-off gain is removed to show the return Calloway's trade earns.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-c2-05-3", type: "write", marks: 12, diff: 3,
@@ -1690,10 +1690,10 @@
             { p: "Further information: cash flow statement and forecasts, the expected return on the new line, the age profile of receivables and the plan for passing on steel costs.", m: 1 }
           ],
           model: "Performance. The draft figures flatter Calloway. Operating expenses are stated after a $0.9m foreign exchange gain on one receivable from an overseas customer; Calloway rarely sells abroad, so the gain will not recur and should be left out. Without it the operating margin is 10.6%, not the 12.0% the draft shows, against 14.0% in 20X6. The convertible loan notes were also recorded wrongly: the finance cost should be 8% on the $8.8m liability component, $704,000, not the $500,000 coupon, so profit before tax is overstated by $204,000. Revenue grew by 14.3%, mainly from price rises, but the gross margin fell from 32.0% to 30.0%, so the rises did not keep pace with the cost of steel. ROCE on the corrected figures and without the one-off gain fell from 21.8% to 14.2%: capital employed rose by $12.0m, mostly from the convertible issue, while underlying profit fell.\n\nPosition. Liquidity has clearly weakened. The current ratio fell from 2.91:1 to 1.93:1 and a cash balance of $1.1m has become an overdraft of $2.6m. Working capital has absorbed cash: receivables days rose from 52 to 60, as Calloway gave customers longer credit to keep them, and inventory days rose from 69 to 80, perhaps from buying steel ahead of further price rises. Payables days rose from 54 to 64, which suggests Calloway is paying its own suppliers later to make up the shortfall. Splitting the convertible notes correctly puts $1.2m into equity, so corrected gearing is 54.9% rather than the 60.0% the draft shows; even so it has almost doubled from 28.6%. Interest cover on the corrected, underlying figures has halved from 9.8 to 4.5 times. The bank's new loan of $5.0m at 10% would add $0.5m of interest, cutting cover to about 3.4 times on 20X7's profit. The existing $8.0m bank loan is repayable on 30 June 20X9 and will be a current liability within a year; if the convertible holders do not convert in 20Y1, a further $10.0m will be needed. It is also unclear what the $10.0m raised in 20X7 was spent on, since the year still ended in overdraft.\n\nAdvice. Calloway is still profitable, but its underlying performance has fallen, it is short of cash and its borrowing and repayment commitments are growing. The bank should not lend on the strength of the draft figures. It should ask for a cash flow statement and forecasts covering the overdraft, the 20X9 repayment and the new loan, the expected return on the new production line, an aged list of receivables and Calloway's plan to recover steel costs in its prices. Any further lending should be secured on the new line, with covenants on interest cover and gearing, and the overdraft limit should be raised only if the forecasts show it falling as working capital is brought back under control.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "cr-c2-06", area: "c", o: ["c2a", "c2b", "c2c"],
@@ -1736,7 +1736,7 @@
             "Gearing: Ardley 9,000 ÷ 12,000 x 100 = 75.0%; Bexon 1,000 ÷ 19,000 x 100 = 5.26%, so 5.3%."
           ],
           why: "Bexon's ROCE includes its rental income, which sits in the investing category below operating profit; on operating profit alone it would be 16.5%, below Ardley's.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-c2-06-2", type: "write", marks: 4, diff: 2,
@@ -1750,7 +1750,7 @@
             { p: "Only Offer 1 lets Brightmere direct production and sales so that its own orders come first; at Bexon, Corvex sets prices and plans.", m: 1 }
           ],
           model: "Under IFRS 10 an investor controls an investee when it has power over the activities that affect the investee's returns, is exposed to variable returns from it and can use its power to affect those returns. Buying 60% of Ardley's shares gives Brightmere a majority of the votes and so the power to appoint Ardley's board and direct its activities. Ardley would be a subsidiary, consolidated line by line from the acquisition date, with goodwill recognised and the 40% held by Ardley's directors shown as a non-controlling interest. At Bexon, Corvex would own 55% and appoint five of the seven directors, so Corvex, not Brightmere, controls Bexon. Brightmere's 45% holding and two board seats would give it significant influence, so Bexon would be an associate. It would be equity accounted: one line in the statement of financial position at cost plus Brightmere's share of Bexon's post-acquisition profits less dividends received, and one line in the investing category for its share of profit. Only Offer 1 would let Brightmere decide what the company produces and who it sells to.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-c2-06-3", type: "write", marks: 10, diff: 3,
@@ -1778,10 +1778,10 @@
             { p: "Further information: cash flow forecasts and refinancing terms for Ardley, the customer contract's renewal prospects, motor quality and capacity, and several years of results for both.", m: 1 }
           ],
           model: "Performance. On the reported figures Bexon's ROCE of 18.0% is slightly above Ardley's 17.1%, but Bexon's return includes $300,000 of rent from letting a warehouse to Corvex, which is investing income rather than motor making. On its operating profit alone Bexon earns 16.5%, below Ardley. Ardley is the more profitable manufacturer: its gross margin is 35.0% against 28.0% and its operating margin 15.0% against 11.0%. Bexon's margins may also be shaped by Corvex, which buys 15% of Bexon's output at prices it sets itself.\n\nPosition. Ardley is much riskier financially. Its gearing is 75.0% against Bexon's 5.3%, and its interest cover is only 4.0 times against 24.0 times. Its $9.0m loan must be refinanced by March 20X9, and its current ratio of 1.30:1 is weaker than Bexon's 1.80:1, so Brightmere may need to support Ardley's financing. Ardley also depends on one customer for 40% of its sales under a contract ending in 20X9, although Brightmere's own orders could take up some of that capacity.\n\nPrice and return. Ardley's offer costs about $0.23m for each 1% of the company, against $0.30m at Bexon. Brightmere's share of profit before tax would be about $1.62m for $14.0m at Ardley and about $1.55m for $13.5m at Bexon, so the expected returns are similar.\n\nRecommendation. The decisive point is control. Brightmere wants to decide what its investee produces and who it sells to; only the 60% holding in Ardley gives it that power, while at Bexon Corvex would keep control and set prices and plans. Ardley also has the better trading margins. I recommend Offer 1, provided Brightmere first examines Ardley's cash flow forecasts and refinancing options for the March 20X9 loan and the prospects for its main customer's contract, and confirms that Ardley's motors meet its quality and volume needs.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };

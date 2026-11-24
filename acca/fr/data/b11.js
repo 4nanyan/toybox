@@ -284,7 +284,7 @@
         "The release in 20X7, $75,000, is current; non-current = $543,750 - $75,000 = $468,750."
       ],
       why: "IAS 20 lets a grant towards an asset be shown as deferred income released to profit or loss as the asset is depreciated; the part to be released within a year is a current liability.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

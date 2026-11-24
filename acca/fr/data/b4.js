@@ -425,7 +425,7 @@
         "Produce = 150 x $840 = $126,000."
       ],
       why: "Agricultural produce is measured at fair value less costs to sell at the point of harvest. Costs to sell are the incremental costs of disposal; the costs of harvesting are expenses, not costs to sell.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4a-16", o: "b4a", type: "mc", marks: 2, diff: 2,
@@ -434,7 +434,7 @@
       answer: 0,
       wrong: { 1: "This leaves out the repackaging cost from net realisable value and then uses NRV though it is above cost.", 2: "This is cost, but net realisable value ($37.50 a unit) is lower.", 3: "This is the selling price before the costs of selling and of making ready for sale." },
       why: "NRV = $45 - $4.50 commission - $3 repackaging = $37.50 a unit, below cost of $40. Inventory is held at the lower of cost and NRV: 500 x $37.50 = $18,750.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

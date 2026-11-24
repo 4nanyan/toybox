@@ -581,7 +581,7 @@
         "Total charge = $120,000 + $12,000 = $132,000."
       ],
       why: "IAS 38 expenses research; development is capitalised only from the date all criteria are met, and amortised from when the product is available for use.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

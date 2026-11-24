@@ -1409,7 +1409,7 @@
       answer: 1,
       wrong: { 0: "This recognises the machine's share but none of the servicing done in the six months.", 2: "This recognises the whole price on delivery, though the servicing is still to be given.", 3: "This uses the stand-alone prices instead of sharing the $50,000 price between the two obligations." },
       why: "The price is allocated by stand-alone selling prices: machine $50,000 x 45/60 = $37,500 on delivery; servicing $12,500 over 24 months, of which 6 months = $3,125. Total $40,625.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b10d-15", o: "b10d", type: "num", marks: 2, diff: 2,
@@ -1421,7 +1421,7 @@
         "Revenue = 10,000 x $30 = $300,000."
       ],
       why: "Under IFRS 15 an agent arranges for another party to provide the goods or services and recognises only the net amount it keeps, not the gross amount the customer pays.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b10f-16", o: "b10f", type: "num", marks: 2, diff: 3,
@@ -1434,7 +1434,7 @@
         "(The $500,000 invoiced but unpaid is a trade receivable, shown separately.)"
       ],
       why: "A contract asset is the right to payment for work done that has not yet been invoiced: revenue recognised to date less amounts billed. Billed but unpaid amounts are receivables.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -1603,7 +1603,7 @@
             "Revenue = 40% x $12,000,000 = $4,800,000, or 4,800 in $'000."
           ],
           why: "For an obligation satisfied over time, revenue is the contract price times the progress to date, here measured by an input method (costs incurred over total costs).",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b10-03-2", type: "mc", marks: 2, diff: 2,
@@ -1612,7 +1612,7 @@
           answer: 3,
           wrong: { 0: "Marrick has invoiced more than the revenue it has earned, so it owes the customer work: a liability, not an asset.", 2: "This compares revenue with cash received; the contract balance compares revenue with amounts invoiced.", 1: "$700,000 is the invoiced amount not yet paid, which is the trade receivable." },
           why: "Revenue recognised $4,800,000 less amounts invoiced $5,200,000 = $400,000 billed ahead of the work: a contract liability. The $700,000 invoiced but unpaid is a trade receivable.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b10-03-3", type: "num", marks: 2, diff: 3,
@@ -1625,7 +1625,7 @@
             "Cost of sales = revenue $2,000,000 + loss $500,000 = $2,500,000 (costs incurred $2,200,000 plus $300,000 for the future loss), or 2,500 in $'000."
           ],
           why: "When a contract is expected to make a loss, the whole loss is recognised as soon as it is foreseen, not only the part matching progress to date.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b10-03-4", type: "mr", marks: 2, diff: 2,
@@ -1639,7 +1639,7 @@
           answer: [1, 3],
           wrong: { 0: "The length of a contract does not decide whether control passes over time.", 2: "How the customer pays does not decide when control passes." },
           why: "IFRS 15 treats an obligation as satisfied over time if the customer receives the benefits as the work is done, controls the asset as it is created or enhanced, or the asset has no alternative use and there is an enforceable right to payment to date.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b10-03-5", type: "mc", marks: 2, diff: 3,
@@ -1653,10 +1653,10 @@
           answer: 2,
           wrong: { 0: "The obligation is still satisfied over time; revenue is recognised as far as costs are expected to be recovered.", 1: "This needs a reasonable measure of progress, which by assumption Marrick does not have.", 3: "Invoicing does not measure what has been earned." },
           why: "IFRS 15: when progress cannot be reasonably measured but the costs incurred are expected to be recovered, revenue is recognised only to the extent of those costs, so no profit is shown until progress can be measured.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };

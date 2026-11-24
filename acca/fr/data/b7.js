@@ -1452,7 +1452,7 @@
       answer: 3,
       wrong: { 0: "The sale contract and the law cover faulty goods only; the wider refunds come from Wendover's own published policy.", 1: "Uncertainty over which customers return goods affects the amount, not whether there is an obligation; across many sales the outflow is probable.", 2: "An obligation need not come from law: Wendover's published policy and practice create a valid expectation in customers." },
       why: "A published policy that Wendover has always honoured creates a valid expectation in customers: a constructive obligation from the past event of the sale. An outflow is probable and can be estimated, so a provision is needed (IFRS 15 shows it as a refund liability).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b7b-16", o: "b7b", type: "mc", marks: 2, diff: 2,
@@ -1461,7 +1461,7 @@
       answer: 2,
       wrong: { 0: "This is the provision at 31 December 20X5; a year's discount has since unwound.", 1: "This is the undiscounted payment, due only in a year's time.", 3: "This deducts the unwinding instead of adding it." },
       why: "Initial provision = $1,210,000 / 1.10 / 1.10 = $1,000,000. In 20X6 the discount unwinds by 10%, a finance cost of $100,000, so the provision is $1,100,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b7c-16", o: "b7c", type: "mc", marks: 2, diff: 2,
@@ -1475,7 +1475,7 @@
       answer: 0,
       wrong: { 1: "A reimbursement is never netted against the provision; it is a separate asset, and only when virtually certain.", 2: "A reimbursement is recognised as an asset only when virtually certain; a probable one is a contingent asset.", 3: "The court has found Yarrow liable, so there is a present obligation with a probable outflow: a provision, not a contingent liability." },
       why: "The court ruling gives a present obligation, so a provision of $350,000 is made. The insurance recovery is probable but not virtually certain, so it is a contingent asset, disclosed but not recognised.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b7d-16", o: "b7d", type: "num", marks: 2, diff: 2,
@@ -1487,7 +1487,7 @@
         "Check by group: 800 repairs x $20 = $16,000 and 400 replacements x $60 = $24,000, total $40,000."
       ],
       why: "For a large population of items IAS 37 measures the provision at the expected value: each possible outcome weighted by its probability.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b7e-16", o: "b7e", type: "mc", marks: 2, diff: 3,
@@ -1496,7 +1496,7 @@
       answer: 0,
       wrong: { 1: "This is the depreciation alone and leaves out the unwinding of the discount.", 2: "This depreciates only the $20,000,000 cost, leaving the removal cost out of the asset.", 3: "This adds the undiscounted removal cost to the asset and ignores discounting." },
       why: "Provision = $8,000,000 x 0.463 = $3,704,000, added to the asset's cost. Depreciation = $23,704,000 / 10 = $2,370,400; unwinding = $3,704,000 x 8% = $296,320; total $2,666,720.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b7f-16", o: "b7f", type: "match", marks: 2, diff: 2,
@@ -1510,7 +1510,7 @@
       cols: ["Yes", "No"],
       answer: [0, 0, 0, 0],
       why: "Each gives evidence of conditions at the reporting date: the debt was already bad, the inventory's NRV was already below cost, the obligation existed, and the statements were already wrong. All four are adjusting events.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -1659,7 +1659,7 @@
           answer: 1,
           wrong: { 0: "The law covers only faulty goods; the wider promise comes from Kirkham's published policy, a constructive obligation.", 2: "The obligating event is the sale, which has happened, so the expected refunds are provided for now.", 3: "A published policy that customers rely on creates an obligation even though no law requires it." },
           why: "The published refund policy creates a valid expectation in customers, a constructive obligation from past sales. Expected refunds = 4% x $3,000,000 = $120,000; under IFRS 15 a refund liability, with no asset as returns are scrapped.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b7-03-2", type: "mc", marks: 2, diff: 2,
@@ -1673,7 +1673,7 @@
           answer: 3,
           wrong: { 0: "For a single obligation the most likely outcome, paying $500,000, is the best estimate, not an expected value.", 1: "An expected reimbursement is never deducted from the provision.", 2: "A reimbursement is recognised as an asset only when it is virtually certain." },
           why: "A loss is probable (75%), so a provision is made at the most likely outcome, $500,000. The insurance recovery is probable but not virtually certain: a contingent asset, disclosed but not recognised.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b7-03-3", type: "mc", marks: 2, diff: 2,
@@ -1687,7 +1687,7 @@
           answer: 1,
           wrong: { 0: "A board decision alone creates no obligation: nobody outside the board could rely on it at the year end.", 2: "An announcement after the year end is a non-adjusting event; it does not create an obligation at the reporting date.", 3: "There was no obligation, possible or present, at the year end, as Kirkham could still change its mind." },
           why: "A restructuring provision needs a detailed plan and a valid expectation in those affected, raised before the reporting date. The plan was announced only in April, so there is no provision; the closure is disclosed if material.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b7-03-4", type: "match", marks: 2, diff: 2,
@@ -1701,7 +1701,7 @@
           cols: ["True", "False"],
           answer: [0, 1, 0, 1],
           why: "Kirkham could avoid the inspection by its own future actions (closing the stores), so there is no present obligation and no provision, now or built up over time. The fire happened after the year end: a non-adjusting event, disclosed if material.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b7-03-5", type: "num", marks: 2, diff: 2,
@@ -1712,10 +1712,10 @@
             "Present value = $800,000 x 0.907 = $725,600."
           ],
           why: "When the effect of the time value of money is material, IAS 37 measures a provision at the present value of the expected payment, using a pre-tax rate. The discount then unwinds as a finance cost.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   cr: []

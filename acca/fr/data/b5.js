@@ -1127,7 +1127,7 @@
       answer: [0, 2],
       wrong: { 1: "Tax arises from law, not from a contract, so it is not a financial liability.", 3: "Norbury must deliver services, not cash, so deferred income is not a financial liability." },
       why: "Trade payables and a bank loan are contractual obligations to pay cash. Tax is a statutory obligation and deferred income is settled by giving services, so neither is a financial liability.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5c-16", o: "b5c", type: "num", marks: 2, diff: 2,
@@ -1140,7 +1140,7 @@
         "Carrying amount = $4,850,000 + $339,500 - $200,000 = $4,989,500."
       ],
       why: "A financial liability at amortised cost starts at the net proceeds; each year the effective interest is added as a finance cost and the cash paid is deducted.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5d-15", o: "b5d", type: "mc", marks: 2, diff: 2,
@@ -1149,7 +1149,7 @@
       answer: 3,
       wrong: { 0: "This is the liability component, the present value of the cash flows, not the equity left over.", 1: "This discounts only the redemption amount and forgets the interest payments in the liability.", 2: "This is the present value of the interest alone." },
       why: "Liability = $40,000 x (0.917 + 0.842 + 0.772) + $1,000,000 x 0.772 = $101,240 + $772,000 = $873,240. Equity = $1,000,000 - $873,240 = $126,760.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5e-16", o: "b5e", type: "num", marks: 2, diff: 2,
@@ -1161,7 +1161,7 @@
         "Net effect on profit = $15,000 - $3,000 = $12,000."
       ],
       why: "For a financial asset at fair value through profit or loss, transaction costs are an expense, not part of its cost, and fair value changes go to profit or loss.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5e-17", o: "b5e", type: "match", marks: 2, diff: 2,
@@ -1175,7 +1175,7 @@
       cols: ["Yes", "No"],
       answer: [1, 1, 1, 1],
       why: "None is at amortised cost, which needs a debt instrument held only to collect contractual cash flows of principal and interest. Trading shares and derivatives are at FVTPL; the elected shares and the collect-and-sell bond are at FVOCI.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

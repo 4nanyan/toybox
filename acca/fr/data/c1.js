@@ -602,7 +602,7 @@
         "ROCE = $1.86m / $15m x 100 = 12.4%."
       ],
       why: "Year-end capital employed includes the new plant, though it earned no profit in the year. On $12m, ROCE would have been 15.5%: the timing makes the ratio untypical.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c-05", o: "c1c", type: "mc", marks: 2, diff: 2,
@@ -912,7 +912,7 @@
       answer: 1,
       wrong: { 0: "A trend holds only while the conditions behind it hold; a new low-price rival and dearer materials break them.", 2: "An unmodified opinion says the past is fairly shown; it says nothing about whether the past will repeat.", 3: "The point is true of forecasts but is not why this one is weak: the change in conditions is." },
       why: "Past figures show what happened under past conditions. New competition and a sharp rise in costs after the year end mean 20X8 need not follow the old 6% trend.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c-14", o: "c1c", type: "num", marks: 2, diff: 2,
@@ -924,7 +924,7 @@
         "Shortfall = 60 - 10 = 50 days."
       ],
       why: "A year end chosen at the seasonal low shows receivables far below their usual level, so the year-end ratio makes credit control look much better than it is through the year.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1d-14", o: "c1d", type: "mc", marks: 2, diff: 2,
@@ -938,7 +938,7 @@
       answer: 2,
       wrong: { 0: "The group's current assets are not Lark's: Lark alone owes the supplier, and the group ratio hides its weakness.", 1: "The group margin is an average: Kite's 38% pulls it up, so Lark's own margin is likely to be well below 30%.", 3: "Each company is a separate legal person; a parent is not liable for a subsidiary's debts unless it has given a guarantee." },
       why: "Consolidated figures add the companies together, so a strong subsidiary hides a weak one. A supplier to Lark needs Lark's own statements, since only Lark owes the debt.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -989,7 +989,7 @@
             "ROCE = $2.20m / $12.00m x 100 = 18.33%, or 18.3% to one decimal place."
           ],
           why: "The warehouse was bought six days before the year end and earned nothing in the year; leaving it out shows the return on the capital that produced the year's profit.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c1-01-4", type: "mr", marks: 2, diff: 2,
@@ -1021,7 +1021,7 @@
           rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };

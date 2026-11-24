@@ -772,7 +772,7 @@
       answer: 3,
       wrong: { 0: "Neither side has performed: an executory contract like this is not recognised until one side does.", 1: "Velsen does not control its staff, who can leave, so their skills are not its asset.", 2: "A customer list built up internally cannot be measured faithfully and is not recognised (IAS 38 forbids it)." },
       why: "A receivable is a present economic resource controlled by Velsen as a result of a past event (the delivery), with a reliable amount, so recognising it gives relevant information that represents it faithfully.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2c-16", o: "a2c", type: "num", marks: 2, diff: 2,
@@ -784,7 +784,7 @@
         "Check year by year: $45,450 + $41,300 + $37,550 = $124,300."
       ],
       why: "Value in use is the present value of the future cash flows expected from using an asset and from its disposal, discounted at a pre-tax rate.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

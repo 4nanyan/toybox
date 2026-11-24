@@ -264,7 +264,7 @@
       answer: 3,
       wrong: { 0: "The Trust is not run to earn a return for owners, so a return measure built for companies does not test its aims.", 1: "A not-for-profit body aims to spend its income on its purpose; a large surplus may mean it is doing too little.", 2: "The Trust has no shareholders and no earnings per share." },
       why: "A not-for-profit body is judged on what it achieves with its money: here residents' use of the facilities and the cost of each visit, the council's own aims.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
