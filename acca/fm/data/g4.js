@@ -109,7 +109,7 @@
         "Settlement = 0.60% x $6,000,000 x 9/12 = $27,000, paid by the bank."
       ],
       why: "With the reference rate above the FRA rate, the bank pays the difference on the notional amount for the nine-month period.",
-      rev: []
+      rev: ["fact"]
     },
     {
       id: "g4a-02", o: "g4a", type: "mc", marks: 2, diff: 2,
@@ -118,7 +118,7 @@
       answer: 1,
       wrong: { 0: "This is the loan rate before the FRA settlement is set off.", 2: "This is the FRA rate alone, leaving out the 0.9% margin.", 3: "This is the reference rate, which the FRA hedges away." },
       why: "The FRA fixes the reference rate at 5.25%: Kirvane pays the bank the 0.55% shortfall. The margin of 0.9% stays, so the effective rate is 6.15%.",
-      rev: []
+      rev: ["fact"]
     },
     {
       id: "g4a-03", o: "g4a", type: "num", marks: 2, diff: 2,
@@ -129,7 +129,7 @@
         "Settlement = 0.55% x $10,000,000 x 3/12 = $13,750, paid by Hexovar."
       ],
       why: "With the reference rate below the FRA rate, the borrower pays the bank, giving up the benefit of the fall: its rate stays fixed.",
-      rev: []
+      rev: ["fact"]
     },
     {
       id: "g4a-04", o: "g4a", type: "mc", marks: 2, diff: 1,
@@ -138,7 +138,7 @@
       answer: 2,
       wrong: { 0: "A 3-9 FRA covers only the six months from month 3 to month 9.", 1: "A 9-12 FRA starts in nine months and lasts three.", 3: "A 0-9 FRA would start now, before the loan." },
       why: "The FRA runs from the start of the loan (month 3) to its end (month 3 + 9 = month 12).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g4a-05", o: "g4a", type: "mc", marks: 2, diff: 2,
@@ -147,7 +147,7 @@
       answer: 2,
       wrong: { 0: "5.45% is the rate for a company fixing a deposit.", 1: "5.60% is the midpoint; the bank does not deal at it.", 3: "0.30% is the bank's spread, not a rate it deals at." },
       why: "The bank gives each customer the rate worse for them: a borrower fixes at the higher rate, a depositor at the lower.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g4a-06", o: "g4a", type: "num", marks: 2, diff: 3,
@@ -159,7 +159,7 @@
         "Total = $32,500 + $7,500 = $40,000, which is 3.20% for three months."
       ],
       why: "For a depositor the FRA pays out when rates fall, so the income is fixed at the FRA rate.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g4a-07", o: "g4a", type: "match", marks: 2, diff: 2,
@@ -173,7 +173,7 @@
       cols: ["Smoothing", "Matching", "Asset and liability management", "Forward rate agreement"],
       answer: [0, 1, 2, 3],
       why: "A mix of fixed and floating is smoothing; floating against floating is matching; matching the life of finance to the asset is asset and liability management; fixing a future rate with a bank is an FRA.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g4a-08", o: "g4a", type: "mr", marks: 2, diff: 2,
@@ -188,7 +188,7 @@
       answer: [0, 2],
       wrong: { 1: "Premiums are paid for options; an FRA has no up-front cost.", 3: "Exchange trading and margins are features of futures.", 4: "The FRA settles a difference only; the loan is arranged separately." },
       why: "An FRA is an over-the-counter agreement, set to the customer's amount and dates, and both sides must settle the difference.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g4a-09", o: "g4a", type: "match", marks: 2, diff: 2,
@@ -202,7 +202,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Below the FRA rate, the borrower pays the difference. The margin is not hedged. A 6-9 FRA runs from month 6 to month 9. The FRA fixes the rate, so a fall brings no benefit.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g4a-10", o: "g4a", type: "mc", marks: 2, diff: 2,
@@ -211,7 +211,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: smoothing only limits the exposure, as part of the debt is still floating.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct: banks match floating loans with floating deposits." },
       why: "Smoothing balances fixed and floating debt to limit, not remove, the risk. Matching needs assets and liabilities on similar rates, which banks have.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g4a-11", o: "g4a", type: "mc", marks: 2, diff: 3,
@@ -225,7 +225,7 @@
       answer: 2,
       wrong: { 0: "Translation risk concerns foreign subsidiaries' figures, not domestic loans.", 1: "Basis risk between currencies is not involved in domestic borrowing.", 3: "The loans are shorter than the plant's life, so the cash flows outlast them." },
       why: "Funding a long-term asset with short-term debt breaks asset and liability management: each renewal is at the rate of the day, and finance might not be available.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g4a-12", o: "g4a", type: "num", marks: 2, diff: 2,
@@ -236,7 +236,7 @@
         "Cost = 4.70% x $12,000,000 x 3/12 = $141,000."
       ],
       why: "Whatever the reference rate turns out to be, the FRA settlement brings the net cost to the FRA rate plus the margin.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g4a-13", o: "g4a", type: "mc", marks: 2, diff: 2,
@@ -250,7 +250,7 @@
       answer: 3,
       wrong: { 0: "This is smoothing, which uses no derivative.", 1: "This is matching, which uses no derivative.", 2: "This is asset and liability management." },
       why: "A cap is an interest rate option, a derivative. Smoothing, matching and asset and liability management are basic methods that use only how the firm borrows and invests.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g4a-14", o: "g4a", type: "mc", marks: 2, diff: 3,
@@ -264,7 +264,7 @@
       answer: 1,
       wrong: { 0: "The total cost is fixed at the FRA rate plus margin; it is not above it.", 2: "The settlement is final; nothing is refunded.", 3: "An FRA is binding and is meant to fix the rate whichever way rates move." },
       why: "The FRA did its job: the lower loan interest plus the payment to the bank give the rate Wenvarra chose to fix. The cost of certainty is the lost upside.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g4a-15", o: "g4a", type: "mc", marks: 2, diff: 1,
@@ -273,7 +273,7 @@
       answer: 2,
       wrong: { 0: "Matching pairs assets and liabilities on the same kind of rate.", 1: "Netting sets off amounts owed between group companies.", 3: "Lagging is delaying a currency payment." },
       why: "Smoothing spreads borrowing between fixed and floating rates, limiting the effect of any change.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // g4b: interest rate derivatives (no calculations)
     {
@@ -288,7 +288,7 @@
       answer: 0,
       wrong: { 1: "Buying futures gains when prices rise, which happens when rates fall: the hedge for a depositor.", 2: "Buying after the event gives no protection for the period before.", 3: "Selling at the end gives no protection against the rise before the loan starts." },
       why: "Futures prices are 100 minus the rate, so a rise in rates lowers the price. Selling now and buying back later at a lower price gives a gain that offsets the higher interest.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g4b-02", o: "g4b", type: "match", marks: 2, diff: 2,
@@ -302,7 +302,7 @@
       cols: ["Cap", "Floor", "Collar", "Swap"],
       answer: [0, 1, 2, 3],
       why: "A cap limits the rate a borrower pays; a floor protects a lender's income; a collar combines a bought cap with a sold floor; a swap exchanges interest payments.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g4b-03", o: "g4b", type: "mc", marks: 2, diff: 2,
@@ -311,7 +311,7 @@
       answer: 3,
       wrong: { 0: "A floor protects a lender against falls; on its own it gives a borrower no maximum.", 1: "A swap fixes the rate completely, giving up all the benefit of falls.", 2: "An FRA fixes the rate for one period, giving up all the benefit of falls." },
       why: "A collar buys a cap and sells a floor; the floor premium cuts the cost, and the company gives up gains below the floor.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g4b-04", o: "g4b", type: "mc", marks: 2, diff: 1,
@@ -325,7 +325,7 @@
       answer: 1,
       wrong: { 0: "Futures are priced so that the price moves the opposite way to the rate.", 2: "Adding the rate would make the price rise with rates.", 3: "The price is based on the annual rate, not a period rate." },
       why: "Pricing at 100 minus the rate means futures prices fall when interest rates rise, as bond prices do.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g4b-05", o: "g4b", type: "mr", marks: 2, diff: 2,
@@ -340,7 +340,7 @@
       answer: [0, 2],
       wrong: { 1: "Only interest is exchanged; the principal is notional.", 3: "Swaps are over-the-counter, usually arranged through a bank.", 4: "A swap is binding on both parties; lapsing is a feature of options." },
       why: "A plain vanilla swap exchanges fixed and floating interest on a notional principal, so a firm with floating debt can in effect pay fixed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g4b-06", o: "g4b", type: "mc", marks: 2, diff: 2,
@@ -349,7 +349,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: a cap sets a maximum, and below it the borrower pays the lower market rate.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: the premium from selling the floor offsets part of the cap's premium." },
       why: "A collar offsets the cap premium with the floor premium received. A cap limits the rate rather than fixing it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g4b-07", o: "g4b", type: "mc", marks: 2, diff: 3,
@@ -363,7 +363,7 @@
       answer: 2,
       wrong: { 0: "Futures are short-term and would need repeated rolling over.", 1: "A floor protects lenders against falls, not borrowers against rises.", 3: "An FRA covers only one short future period." },
       why: "A swap in which Morvessa pays fixed and receives floating converts its loan to a fixed rate for many years, giving the certainty the directors want.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g4b-08", o: "g4b", type: "match", marks: 2, diff: 2,
@@ -377,7 +377,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 0],
       why: "If rates fall, futures prices rise, so bought futures gain. An option holder chooses whether to exercise. Futures and cash rates do not move exactly together. OTC options are tailored.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g4b-09", o: "g4b", type: "mc", marks: 2, diff: 2,
@@ -391,7 +391,7 @@
       answer: 3,
       wrong: { 0: "An option costs a premium; it is the FRA that has no up-front cost.", 1: "Many options are over-the-counter, and being traded is not the main advantage.", 2: "It is the FRA that fixes the rate exactly." },
       why: "An option sets a worst-case rate; if market rates fall, the borrower lets it lapse and pays less. The price of this flexibility is the premium.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g4b-10", o: "g4b", type: "mc", marks: 2, diff: 3,
@@ -405,7 +405,7 @@
       answer: 0,
       wrong: { 1: "A cap protects floating-rate borrowers against rises; Aldervane's rate is fixed.", 2: "Selling futures gains when rates rise, the opposite of what she expects.", 3: "Paying fixed would leave Aldervane with a fixed cost, gaining nothing from falls." },
       why: "Receiving fixed covers the 7% on the debt, leaving Aldervane paying floating, which falls if rates fall.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g4b-11", o: "g4b", type: "mr", marks: 2, diff: 2,
@@ -420,7 +420,7 @@
       answer: [0, 2],
       wrong: { 1: "The clearing house keeps counterparty risk small.", 3: "Premiums are paid on options; futures need margin instead.", 4: "Selling futures hedges a rise in rates." },
       why: "Futures come in fixed sizes and dates, so the hedge rarely matches exactly, and initial and variation margin must be paid as the position moves.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g4b-12", o: "g4b", type: "mc", marks: 2, diff: 1,
@@ -429,7 +429,7 @@
       answer: 0,
       wrong: { 1: "An FRA fixes the rate for one future period, settled as one payment.", 2: "A collar is a cap bought with a floor sold.", 3: "A currency swap exchanges flows in two currencies." },
       why: "An interest rate swap exchanges interest payments, usually fixed for floating, on a notional principal that is never exchanged.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g4b-13", o: "g4b", type: "mc", marks: 2, diff: 2,
@@ -443,7 +443,7 @@
       answer: 3,
       wrong: { 0: "Swapping to fixed protects against rises, so this is a reason.", 1: "Firms with different relative advantages can both cut costs by swapping.", 2: "Swapping to floating lets a firm benefit from falls." },
       why: "A swap only exchanges interest payments on a notional amount; it raises no new money.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g4b-14", o: "g4b", type: "mc", marks: 2, diff: 2,
@@ -452,7 +452,7 @@
       answer: 1,
       wrong: { 0: "A cap protects borrowers against rises.", 2: "Selling futures gains when rates rise, so it does not protect a depositor against a fall.", 3: "A pay-floating swap suits fixed-rate borrowers expecting falls, not depositors." },
       why: "A floor guarantees a minimum rate on the deposit; if rates rise, Rhosvanna simply earns the higher market rate. It costs a premium.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g4b-15", o: "g4b", type: "match", marks: 2, diff: 3,
@@ -466,7 +466,7 @@
       cols: ["Fixes the rate", "Sets a limit, keeps some upside"],
       answer: [0, 1, 0, 1],
       why: "Futures and swaps lock in a rate, apart from basis risk on futures. A cap sets a maximum and a collar a band, so falls in rates still help, down to the floor for a collar.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [
@@ -482,7 +482,7 @@
           answer: 0,
           wrong: { 1: "4.95% is the rate for a borrower; a depositor fixes at the lower rate.", 2: "A 6-12 FRA covers six months, but the deposit lasts three.", 3: "A 9-12 FRA starts in month 9, after the deposit has begun." },
           why: "The deposit runs from month 6 to month 9, so a 6-9 FRA, and a depositor fixes at the lower rate of the quote.",
-          rev: []
+          rev: ["fact"]
         },
         {
           id: "mtq-g4-01-2", type: "mc", marks: 2, diff: 2,
@@ -491,7 +491,7 @@
           answer: 0,
           wrong: { 1: "The reference rate is below the FRA rate, so the borrower pays the bank, not the other way round.", 2: "This uses the full year instead of the six-month period of the loan.", 3: "This uses three months instead of the six-month period of the loan." },
           why: "Difference = 5.10% - 4.20% = 0.90%; 0.90% x $15,000,000 x 6/12 = $67,500. Below the FRA rate, the borrower pays the bank the difference.",
-          rev: []
+          rev: ["fact"]
         },
         {
           id: "mtq-g4-01-3", type: "num", marks: 2, diff: 2,
@@ -502,7 +502,7 @@
             "Cost = 6.60% x $15,000,000 x 6/12 = $495,000."
           ],
           why: "The FRA fixes the reference rate at 5.10%; adding the 1.5% margin gives the fixed effective rate.",
-          rev: []
+          rev: ["fact"]
         },
         {
           id: "mtq-g4-01-4", type: "mr", marks: 2, diff: 2,
@@ -517,7 +517,7 @@
           answer: [0, 2],
           wrong: { 1: "Futures lock in the rate, so a fall brings little benefit.", 3: "An FRA fixes the rate both ways.", 4: "A floor protects a lender against falls, giving a borrower no maximum." },
           why: "A cap sets a maximum and lets the borrower pay less if rates fall; a collar does the same down to the floor rate, at a lower premium.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-g4-01-5", type: "mc", marks: 2, diff: 3,
@@ -531,10 +531,10 @@
           answer: 0,
           wrong: { 1: "Swapping all of it fixes every rate, giving up all benefit of falls.", 2: "FRAs cover single short periods and are not practical for ten years of debt.", 3: "This would make the debt even more floating, adding to the risk." },
           why: "Swapping part of the debt to fixed is smoothing: a rise in rates affects only the remaining floating part, and a fall still helps that part.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["fact"]
     }
   ]
 };
