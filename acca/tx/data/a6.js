@@ -398,7 +398,7 @@
         3: "70% is the maximum for deliberate but not concealed behaviour, before any reduction for disclosure."
       },
       why: "Failure to notify uses the same behaviour scale as errors. Deliberate but not concealed, with prompted disclosure: minimum 35% x £4,000 = £1,400.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

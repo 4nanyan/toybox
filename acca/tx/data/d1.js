@@ -317,7 +317,7 @@
       cols: ["Worldwide assets", "Only as part of her husband's estate", "Not chargeable"],
       answer: [0, 0, 2],
       why: "Long-term UK residents are charged on worldwide assets, and a wife is taxed separately on her own estate in the same way, not as part of her husband's. Companies are not chargeable to inheritance tax.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     // d1b: transfers of value, PETs and CLTs
     {

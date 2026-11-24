@@ -480,7 +480,7 @@
         "Letting relief = lowest of £302,400, £40,000 and £33,600 = £33,600, leaving no chargeable gain."
       ],
       why: "Letting relief is the lowest of the private residence relief, £40,000 and the gain on the let part.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

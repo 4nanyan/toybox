@@ -1350,7 +1350,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 0, 1],
       why: "When one country taxes by residence and another by source, the two bases overlap. Treaties, agreed between any two countries, settle dual residence with tie-breaker tests and provide for exchange of information.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "a2d-12", o: "a2d", type: "mc", marks: 2, diff: 2,

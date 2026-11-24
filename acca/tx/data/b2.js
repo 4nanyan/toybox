@@ -1362,7 +1362,7 @@
             "Liability = £22,632 + £520 + £709 = £23,861."
           ],
           why: "Income is taxed in the order non-savings, savings, dividends; a higher rate taxpayer has a £500 savings nil rate band and everyone has a £500 dividend nil rate band.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-b2-01-3", type: "write", marks: 3, diff: 2,
@@ -1380,7 +1380,7 @@
           rev: ['solve', 'fact']
         }
       ],
-      rev: ['fact']
+      rev: ['solve', 'fact']
     }
   ]
 };
