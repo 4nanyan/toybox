@@ -1,542 +1,358 @@
-// ACCA BT part B1: Formal and informal organisation. Original content (see acca/tools/FORMAT.md).
-(window.ACCA_BT_DATA = window.ACCA_BT_DATA || {}).b1 = {
+// ACCA TX-UK part B1: Who pays UK income tax (residence and the scope of income tax). Original content (see
+// acca/tools/FORMAT.md). Tax year 2025/26, Finance Act 2025.
+(window.ACCA_TX_DATA = window.ACCA_TX_DATA || {}).b1 = {
   lessons: {
     b1a: {
-      cap: "Two organisations",
-      tldr: "Beside the designed structure of roles and rules runs an unplanned network of friendships, norms and leaders: the informal organisation.",
-      icon: "people",
+      cap: "UK residence",
+      tldr: "Residence decides what income the UK taxes: run the automatic overseas tests, then the automatic UK tests, then count UK ties.",
+      icon: "globe",
       points: [
-        { h: "The formal organisation", t: "The structure management **designs** on purpose: roles, job descriptions, the **chain of command**, written rules and procedures, and official channels of communication. It is what the **organisation chart** shows." },
-        { h: "The informal organisation", t: "The network of **personal and social relationships** that grows up **spontaneously** as people work together. Nobody designs it and no chart records it, yet it exists in every organisation." },
-        { h: "What it is made of", t: "**Friendship groups** and cliques, the **grapevine** (unofficial communication), **informal leaders**, **unwritten norms**, and customs and short cuts in how work is really done." },
-        { h: "Informal leaders", t: "People others follow because of **respect, experience, expertise or personality**, not because of their job title. An informal leader may hold no supervisory post at all." },
-        { h: "Group norms", t: "**Unwritten rules** a group sets and enforces: how hard to work, what to wear, how to treat managers. Members who break them meet **pressure** from colleagues, from teasing to being left out." },
-        { h: "How the two relate", t: "They **exist side by side** and overlap: one person belongs to both. The informal network often **crosses departments**. The formal structure says what should happen; the informal one shapes what **actually** happens." },
-        { h: "It cannot be abolished", t: "Because it comes from people working together, management **cannot remove** the informal organisation with rules. It can only **recognise it and work with it**." },
-        { h: "Where the idea came from", t: "**Elton Mayo's Hawthorne studies** (1920s-1930s) found that **social relationships and group norms** affected output more than physical conditions such as lighting, which led to the human relations school." }
+        { h: "Why it matters", t: "A **UK resident** pays UK income tax on income from anywhere in the world. A person who is **not UK resident** pays UK income tax only on income that arises in the UK, such as UK rent." },
+        { h: "Counting days", t: "A day counts as a **day in the UK** if the person is in the UK at the **end of the day** (midnight). The day of arrival usually counts; the day of departure does not." },
+        { h: "Test 1: automatic overseas", t: "Not resident if in the UK **under 16 days** (resident in any of the last three tax years) or **under 46 days** (resident in none), or working **full-time overseas** with under 91 UK days and 31 UK working days." },
+        { h: "Test 2: automatic UK", t: "If no overseas test is met, UK resident if: in the UK **183 days or more**; or their **only home is in the UK** and they spend at least 30 days there; or they **work full-time in the UK**." },
+        { h: "Test 3: sufficient ties", t: "Otherwise count **UK ties** and compare with the table: the more days in the UK, the fewer ties needed. Someone resident in any of the last three tax years needs fewer ties than a newcomer." },
+        { h: "Family, home and work ties", t: "**Family**: a UK resident spouse, civil partner or child under 18. **Accommodation**: a UK home available for 91 days in a row, used at least one night. **Work**: 40 or more UK working days of over 3 hours." },
+        { h: "90-day and country ties", t: "**90-day**: more than 90 days in the UK in either of the two previous tax years. **Country**: more days in the UK in the tax year than in any other single country." },
+        { h: "Country tie only for leavers", t: "The **country tie** counts only for someone who was UK resident in one or more of the previous three tax years. A newcomer can have at most four ties." }
       ],
       visual: {
-        kind: "compare", title: "Formal and informal organisation",
-        cols: ["Formal", "Informal"],
-        rows: [
-          { h: "Origin", cells: ["Designed by management", "Grows up spontaneously"] },
-          { h: "Recorded in", cells: ["Organisation chart, job descriptions", "Nothing written down"] },
-          { h: "Authority", cells: ["Position in the hierarchy", "Respect and personality"] },
-          { h: "Communication", cells: ["Official channels", "The grapevine"] },
-          { h: "Rules", cells: ["Written policies and procedures", "Unwritten group norms"] },
-          { h: "Change", cells: ["By management decision", "Shifts as people come and go"] }
+        kind: "flow", title: "The statutory residence test, in order",
+        steps: [
+          { h: "Automatic overseas tests", t: "Under 16 or 46 days, or full-time work abroad: not resident" },
+          { h: "Automatic UK tests", t: "183 days, only home in the UK, or full-time UK work: resident" },
+          { h: "Sufficient ties test", t: "Count ties against days in the UK, using the table" },
+          { h: "Scope of tax", t: "Resident: worldwide income. Not resident: UK income only" }
         ]
       },
       terms: [
-        { t: "Formal organisation", d: "The structure of roles, authority, rules and communication channels deliberately set up by management." },
-        { t: "Informal organisation", d: "The unplanned network of personal and social relationships, groups and norms that develops among people at work." },
-        { t: "Grapevine", d: "The unofficial, word-of-mouth channel through which news and rumour pass between people." },
-        { t: "Informal leader", d: "A person whom others follow because of personal qualities or expertise rather than formal position." },
-        { t: "Group norms", d: "Unwritten standards of behaviour that a group expects its members to follow." },
-        { t: "Clique", d: "A small, close group within the informal organisation, which may exclude others." },
-        { t: "Hawthorne studies", d: "Research led by Elton Mayo showing that social factors and informal groups strongly affect behaviour and output at work." }
+        { t: "Statutory residence test", d: "The rules that decide whether an individual is UK resident in a tax year, from days spent in the UK, work and UK ties." },
+        { t: "Automatic overseas tests", d: "Tests which, if any is met, make an individual not UK resident for the tax year, whatever other links they have." },
+        { t: "Automatic UK tests", d: "Tests which, if any is met and no automatic overseas test is, make an individual UK resident for the tax year." },
+        { t: "UK tie", d: "A link with the UK (family, accommodation, work, 90-day or country) counted under the sufficient ties test." },
+        { t: "Day in the UK", d: "A day at the end of which (midnight) the individual is present in the UK." }
       ],
       example: {
-        scenario: "Marlow Insurance's chart shows a claims team of eight reporting to a team leader, Owen. In practice, staff take awkward claims to Bea, a handler with 15 years' experience. Several claims staff lunch every day with friends from IT, and they heard about a planned reorganisation from them a week before any announcement.",
+        scenario: "Corwen Mabry was UK resident for many years and moved overseas in 2025/26. In 2025/26 he spent 80 days in the UK. His wife stayed in their UK home, where he stayed on each visit. He spent 150 days in the UK in 2024/25 and did no work in the UK in 2025/26.",
         steps: [
-          "Formal organisation: the chart, Owen's role as team leader and the official announcement channel.",
-          "Informal leader: Bea, followed for her experience, not her position.",
-          "Informal group: the lunch group, which crosses the line between claims and IT.",
-          "Grapevine: news of the reorganisation travelled through friendships before formal channels carried it."
+          "Automatic overseas tests: he was resident in the previous three years and spent 80 days, not fewer than 16, in the UK; he does not work full-time overseas. None is met.",
+          "Automatic UK tests: 80 days is under 183, he also has a home overseas, and he does not work full-time in the UK. None is met.",
+          "Ties: family tie (UK resident wife), accommodation tie (the home is available and he uses it), 90-day tie (150 days in 2024/25). No work tie. Country tie: he spent more days overseas, so no.",
+          "He has 3 ties. A person previously resident who spends 46 to 90 days in the UK is resident with 3 ties or more."
         ],
-        answer: "Marlow has both organisations at once; to understand how work really gets done, managers need to see the informal one as well as the chart."
+        answer: "Corwen is UK resident in 2025/26, so the UK taxes his income from anywhere in the world."
       },
       traps: [
-        { wrong: "The informal organisation shows poor management.", right: "It exists in every organisation, however well designed, because people form relationships." },
-        { wrong: "Clear rules can remove it.", right: "Management cannot abolish it; it can only recognise it and work with it." },
-        { wrong: "Informal leaders hold a supervisory post.", right: "Their influence comes from respect and personality; they may have no formal authority at all." },
-        { wrong: "Informal groups stay within departments.", right: "Friendships and the grapevine often cross the department lines on the chart." }
+        { wrong: "Anyone under 183 days in the UK is not resident.", right: "183 days makes a person automatically resident, but someone with fewer days can still be resident through UK ties." },
+        { wrong: "Ties are counted first.", right: "Check the automatic overseas tests first, then the automatic UK tests; ties matter only if no automatic test settles it." },
+        { wrong: "A newcomer can use the country tie.", right: "The country tie counts only for someone resident in one or more of the previous three tax years." },
+        { wrong: "An adult child in the UK gives a family tie.", right: "Only a UK resident spouse, civil partner or child under 18 gives a family tie." },
+        { wrong: "A non-resident pays no UK income tax.", right: "A non-resident still pays UK income tax on income arising in the UK, such as UK rent." }
       ],
       check: {
-        q: "Which of the following is part of the formal organisation?",
-        options: ["The chain of command", "The grapevine", "A lunchtime friendship group"],
-        answer: 0,
-        why: "The chain of command is designed by management and shown on the organisation chart. The grapevine and friendship groups grow up unplanned, so they are informal."
-      }
-    },
-    b1b: {
-      cap: "Help or hindrance",
-      tldr: "The informal organisation speeds news, meets social needs and fills gaps, but can spread rumour, hold output down and resist change.",
-      icon: "scale",
-      points: [
-        { h: "It cuts both ways", t: "The same features can **help or harm**. What decides it is whether the informal group's aims **fit** the formal organisation's objectives." },
-        { h: "Communication", t: "The **grapevine** is **fast** and crosses departments, and it shows managers how staff feel. But messages get **distorted**, and **rumours** and half-truths can cause anxiety." },
-        { h: "Motivation and belonging", t: "Informal groups meet **social needs** (belonging, friendship, support), which can raise **morale** and lower absence and staff turnover. But **cliques** can leave newcomers and others out." },
-        { h: "Getting work done", t: "Staff **share know-how**, help each other and solve problems across departments without waiting for formal procedures. But **short cuts** can bypass **controls**, authorisation and safety rules." },
-        { h: "Norms on output", t: "In the Hawthorne studies' **bank wiring room** experiment, workers set their own 'fair' output and pressured anyone who produced more. Norms can **hold output down**, or **lift standards** where the group takes pride in its work." },
-        { h: "Change and authority", t: "**Informal leaders** can win colleagues over to a change or lead **resistance** to it, and may **undermine** a supervisor's authority. A close group may also fall into **groupthink**." },
-        { h: "Working with it", t: "Managers cannot abolish it, so they **recognise and use** it: communicate **openly and early** to starve rumours, **involve informal leaders**, listen to the grapevine and try to **align** group and business aims." }
-      ],
-      visual: {
-        kind: "compare", title: "Effects of the informal organisation",
-        cols: ["Can help", "Can harm"],
-        rows: [
-          { h: "Communication", cells: ["Fast news across departments", "Rumours and half-truths spread"] },
-          { h: "Motivation", cells: ["Social needs met, sense of belonging", "Cliques leave others out"] },
-          { h: "Work", cells: ["Staff coach and help each other", "Short cuts get round controls"] },
-          { h: "Output", cells: ["Group pride lifts standards", "Norms hold output down"] },
-          { h: "Change", cells: ["Informal leaders win support", "Groups band together to resist"] }
-        ]
-      },
-      terms: [
-        { t: "Rumour", d: "Unconfirmed information passed on by word of mouth, often inaccurate or incomplete." },
-        { t: "Social needs", d: "People's need for friendship, acceptance and belonging, which informal groups can satisfy." },
-        { t: "Output restriction", d: "A group norm that keeps each member's work below what management expects or could be achieved." },
-        { t: "Resistance to change", d: "Opposition by individuals or groups to a change in how work is organised or done." },
-        { t: "Groupthink", d: "A close group's habit of agreeing with each other and no longer questioning weak ideas." }
-      ],
-      example: {
-        scenario: "Pellow Bakery plans to install an automated packing line. Before any announcement, a rumour spreads that half the packers will lose their jobs. The packers look to Rhiannon, a long-serving packer with no supervisory role, and begin talking about refusing overtime.",
-        steps: [
-          "Harm: the grapevine has carried a distorted message, and anxiety is rising.",
-          "Risk: the group, led informally by Rhiannon, may resist the change and restrict output.",
-          "Response: managers brief all packers at once with the facts (retraining, no compulsory redundancies).",
-          "Response: they involve Rhiannon early, asking for her views on how the new line should be run.",
-          "Result: the informal leader and the grapevine now carry an accurate message that supports the change."
-        ],
-        answer: "Pellow cannot stop the informal organisation, but by communicating openly and working with its leader it turns a source of resistance into support."
-      },
-      traps: [
-        { wrong: "The informal organisation always harms the business.", right: "It can help (speed, motivation, problem-solving) or harm; it depends on whether group aims fit formal ones." },
-        { wrong: "The grapevine is reliable because it is fast.", right: "Speed comes with distortion; it supplements formal communication but cannot replace it." },
-        { wrong: "Group norms only ever lower output.", right: "Norms can hold output down, but a proud group can also set high standards." },
-        { wrong: "The best response is to break up informal groups.", right: "That rarely works and damages morale; managers should recognise, involve and communicate." }
-      ],
-      check: {
-        q: "Which of the following is a benefit of the informal organisation?",
-        options: ["Rumours spread quickly", "Staff feel they belong", "Cliques form"],
+        q: "Kester spends 200 days in the UK in 2025/26 and has no UK ties. Is he UK resident?",
+        options: ["No, because he has no UK ties", "Yes, automatically", "Only if he was resident last year"],
         answer: 1,
-        why: "Informal groups meet people's social needs for friendship and belonging, which can raise morale. Rumours and cliques are drawbacks."
+        why: "Spending 183 days or more in the UK in a tax year meets an automatic UK test, whatever ties he has."
       }
     }
   },
   questions: [
-    // b1a: the informal organisation and how it relates to the formal one
     {
-      id: "b1a-01", o: "b1a", type: "mc", marks: 1, diff: 1,
-      stem: "The network of personal and social relationships that develops among staff, outside the structure designed by management, is known as the ________ organisation.\nWhich word correctly completes this sentence?",
-      options: ["formal", "informal", "functional"],
-      answer: 1,
-      wrong: { 0: "The formal organisation is the structure management designs on purpose.", 2: "A functional structure is a way of grouping roles in the formal organisation." },
-      why: "The informal organisation is the unplanned network of relationships, groups and norms that grows up as people work together, alongside the formal structure.",
-      rev: ['solve', 'fact']
+      id: "b1a-01", o: "b1a", type: "mc", marks: 2, diff: 1,
+      stem: "Aurelio Benn has not been UK resident in any of the previous three tax years. In 2025/26 he spends 40 days in the UK. He has a UK resident wife, a UK flat available to him all year, and he works in the UK on 35 days. What is his residence status for 2025/26?",
+      options: [
+        "Automatically not UK resident",
+        "UK resident, because he has two UK ties",
+        "UK resident, because he has three UK ties",
+        "Automatically UK resident"
+      ],
+      answer: 0,
+      wrong: { 1: "Ties are never reached: someone not resident in the previous three years who spends fewer than 46 days in the UK is automatically not resident.", 2: "He has two ties (family and accommodation; 35 days is under the 40 needed for a work tie), and in any case an automatic overseas test applies first.", 3: "Automatic UK residence needs 183 days, an only home in the UK or full-time UK work." },
+      why: "An automatic overseas test is met: he was not UK resident in any of the previous three tax years and spent fewer than 46 days in the UK, so his ties do not matter.",
+      rev: []
     },
     {
-      id: "b1a-02", o: "b1a", type: "mc", marks: 1, diff: 1,
-      stem: "Which of the following is a feature of the formal organisation?",
-      options: ["Friendship groups formed in the canteen", "Rumours passed between colleagues", "Job descriptions set by management"],
+      id: "b1a-02", o: "b1a", type: "mc", marks: 2, diff: 1,
+      stem: "Mirela Dask was UK resident for many years. During 2025/26 she moved overseas, but spent 100 days in the UK. Her husband stayed in their UK home, which she used on each visit. She did no work in the UK and has no other UK ties. Is she UK resident in 2025/26?",
+      options: [
+        "No, because she needs at least three UK ties",
+        "No, because she spent fewer than 183 days in the UK",
+        "Yes, because she has two UK ties",
+        "Yes, because a person resident last year stays resident"
+      ],
       answer: 2,
-      wrong: { 0: "Friendship groups grow up unplanned, so they are informal.", 1: "Rumour travels on the grapevine, which is informal." },
-      why: "Job descriptions are written and set by management as part of the designed structure of roles, so they belong to the formal organisation.",
-      rev: ['solve', 'fact']
+      wrong: { 0: "Three ties are needed by someone previously resident for 46 to 90 days; at 91 to 120 days two are enough.", 1: "Fewer than 183 days avoids automatic UK residence, but ties can still make her resident.", 3: "Residence is decided afresh each tax year; being resident last year only lowers the number of ties needed." },
+      why: "No automatic test is met. She was previously resident and spent 91 to 120 days in the UK, so two ties make her resident: a family tie (her husband) and an accommodation tie (the home she uses).",
+      rev: []
     },
     {
       id: "b1a-03", o: "b1a", type: "match", marks: 2, diff: 2,
-      stem: "Is each of the following part of the formal or the informal organisation?",
-      rows: [
-        "The written disciplinary procedure",
-        "The grapevine",
-        "A clerk whom colleagues ask for advice although she supervises no one",
-        "The organisation chart"
-      ],
-      cols: ["Formal", "Informal"],
-      answer: [0, 1, 1, 0],
-      why: "Written procedures and the organisation chart are designed and recorded by management, so they are formal. The grapevine and a person followed for her experience rather than her position (an informal leader) are informal.",
-      rev: ['solve', 'fact']
+      stem: "Cosmo Tandry was UK resident in each of the last three tax years. In 2025/26 he does not work full-time anywhere and has exactly two UK ties. For each number of days he might spend in the UK in 2025/26, is he UK resident or not?",
+      rows: ["14 days", "60 days", "110 days", "150 days"],
+      cols: ["UK resident", "Not UK resident"],
+      answer: [1, 1, 0, 0],
+      why: "Under 16 days a previously resident person is automatically not resident. At 46 to 90 days three ties are needed, so two are not enough. At 91 to 120 days two ties are needed, and at 121 to 182 days one, so he is resident at 110 and 150 days.",
+      rev: []
     },
     {
-      id: "b1a-04", o: "b1a", type: "mc", marks: 1, diff: 1,
-      stem: "An informal leader's influence over colleagues comes mainly from ________.\nWhich words correctly complete this sentence?",
-      options: ["the respect of colleagues", "their job title and grade", "authority delegated to them"],
-      answer: 0,
-      wrong: { 1: "A job title gives formal authority, which an informal leader need not have.", 2: "Delegated authority is part of the formal chain of command." },
-      why: "Informal leaders are followed because of personal qualities such as experience, expertise or personality, which earn them respect. They may hold no supervisory post.",
-      rev: ['solve', 'fact']
-    },
-    {
-      id: "b1a-05", o: "b1a", type: "mr", marks: 2, diff: 2,
-      stem: "Which TWO of the following are features of the informal organisation?",
+      id: "b1a-04", o: "b1a", type: "mr", marks: 2, diff: 2,
+      stem: "Petra Wollin has never been UK resident. In 2025/26 she spends 100 days in the UK. Which TWO of the following are UK ties that count towards her sufficient ties test?",
       options: [
-        "It is shown on the organisation chart",
-        "It arises from everyday social contact",
-        "Management designs it to meet set objectives",
-        "Its rules of behaviour are unwritten",
-        "It disappears once the formal structure is clear"
+        "Her husband is UK resident",
+        "She spends more days in the UK than in any other country",
+        "She holds a UK bank account and UK shares",
+        "She works in the UK for more than three hours a day on 45 days",
+        "She owns a UK house that is let to tenants all year"
       ],
-      answer: [1, 3],
-      wrong: { 0: "The chart records only the formal structure.", 2: "This describes the formal organisation; the informal one is not designed.", 4: "It exists alongside even the clearest formal structure and cannot be removed." },
-      why: "The informal organisation grows up spontaneously as people interact, and its norms are unwritten rules that groups set and enforce themselves.",
-      rev: ['solve', 'fact']
+      answer: [0, 3],
+      wrong: { 1: "The country tie counts only for someone resident in one or more of the previous three tax years.", 2: "Bank accounts and investments are not UK ties.", 4: "A house let to tenants is not available for her to live in, so it gives no accommodation tie." },
+      why: "A UK resident spouse is a family tie, and working in the UK for more than three hours on 40 or more days is a work tie.",
+      rev: []
     },
     {
-      id: "b1a-06", o: "b1a", type: "mc", marks: 2, diff: 2,
-      stem: "Which of the following statements is/are correct?\n(1) The informal organisation is found only in badly managed businesses.\n(2) Informal groups often cut across the departmental boundaries shown in the formal structure.",
-      options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      id: "b1a-05", o: "b1a", type: "mc", marks: 2, diff: 1,
+      stem: "Hadrian Feltz has never been UK resident. In 2025/26 he spends 130 days in the UK and meets none of the automatic tests. What does he need to be UK resident for 2025/26?",
+      options: [
+        "At least one UK tie",
+        "At least three UK ties",
+        "Nothing more: 130 days makes him resident",
+        "At least two UK ties"
+      ],
+      answer: 3,
+      wrong: { 0: "One tie is enough at 121 to 182 days only for someone resident in one of the previous three tax years.", 1: "Three ties are what a newcomer needs at 91 to 120 days.", 2: "Days alone make someone resident only at 183 days or more." },
+      why: "For someone not resident in any of the previous three tax years, 121 to 182 days in the UK makes them resident with two UK ties or more.",
+      rev: []
+    },
+    {
+      id: "b1a-06", o: "b1a", type: "mc", marks: 2, diff: 1,
+      stem: "Saskia Morrow flies into the UK on a Monday afternoon and leaves early on the Friday morning of the same week. She is not in transit. How many days in the UK does the trip add for the statutory residence test?",
+      options: ["3 days", "4 days", "5 days", "None, as the trip was a short visit"],
       answer: 1,
-      wrong: { 0: "Statement 1 is false and statement 2 is true, so the answer is the reverse.", 2: "Statement 1 is false: an informal organisation exists in every organisation, however well run.", 3: "Statement 2 is true: friendships and the grapevine often link people in different departments." },
-      why: "Wherever people work together they form relationships, so an informal organisation always exists. Those relationships follow friendship, interests and proximity rather than the chart, so they often cross departments.",
-      rev: ['solve', 'fact']
+      wrong: { 0: "This leaves out Monday, but she is in the UK at midnight at the end of Monday.", 2: "This counts Friday, but she has left before the end of that day.", 3: "Every day at the end of which she is in the UK counts, however short the visit." },
+      why: "A day counts if she is in the UK at the end of it (midnight). She is in the UK at the end of Monday, Tuesday, Wednesday and Thursday: 4 days.",
+      rev: []
     },
     {
-      id: "b1a-07", o: "b1a", type: "mc", marks: 1, diff: 1,
-      stem: "Priya, a payroll clerk at Tamsin Retail, hears over lunch from a friend in the facilities team that the office will move next year. Management announces the move a week later. Through which channel did Priya first learn of it?",
-      options: ["The grapevine", "The chain of command", "A formal briefing"],
-      answer: 0,
-      wrong: { 1: "The news did not come down from her manager through official lines.", 2: "The briefing came a week later; she heard first through a friend." },
-      why: "The grapevine is the informal, word-of-mouth channel of the informal organisation. It often carries news across departments before official channels do.",
-      rev: ['solve', 'fact']
-    },
-    {
-      id: "b1a-08", o: "b1a", type: "match", marks: 2, diff: 2,
-      stem: "Are the following statements about formal and informal organisation true or false?",
-      rows: [
-        "Managers can abolish the informal organisation by issuing clear rules",
-        "The informal organisation exists alongside the formal one",
-        "One employee can belong to both the formal and the informal organisation at the same time",
-        "The informal organisation is recorded in job descriptions"
+      id: "b1a-07", o: "b1a", type: "mc", marks: 2, diff: 1,
+      stem: "Teodor Linn has lived in the UK all his life and is UK resident in 2025/26. He earns a UK salary and receives interest from a bank account he holds overseas. Which of his income is charged to UK income tax for 2025/26?",
+      options: [
+        "His UK salary only",
+        "His overseas interest only",
+        "Neither, until he files his tax return",
+        "His UK salary and his overseas interest"
       ],
-      cols: ["True", "False"],
-      answer: [1, 0, 0, 1],
-      why: "The informal organisation comes from people working together, so it cannot be abolished; it exists side by side with the formal one, and everyone belongs to both. Job descriptions are formal documents and do not record it.",
-      rev: ['solve', 'fact']
+      answer: 3,
+      wrong: { 0: "A UK resident is taxed on income from anywhere in the world, not only UK income.", 1: "His UK salary is UK income and is plainly taxable.", 2: "The charge to tax arises from the income itself; filing a return only reports it." },
+      why: "A UK resident is charged to UK income tax on worldwide income, so both the UK salary and the overseas interest are taxable.",
+      rev: []
+    },
+    {
+      id: "b1a-08", o: "b1a", type: "mc", marks: 2, diff: 2,
+      stem: "Consider these two statements. (1) An individual who is not UK resident pays UK income tax on rent from a house in the UK. (2) An individual who has always lived in the UK and is UK resident pays UK income tax on rent from a flat overseas. Which is correct?",
+      options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      answer: 2,
+      wrong: { 0: "Statement 2 is also correct: a UK resident is taxed on worldwide income, including overseas rent.", 1: "Statement 1 is also correct: UK rent arises in the UK, so a non-resident pays UK tax on it.", 3: "Both follow from the scope rules: UK income for everyone, worldwide income for residents." },
+      why: "A non-resident is taxed on income arising in the UK, such as UK rent; a UK resident is taxed on income from anywhere, such as overseas rent.",
+      rev: []
     },
     {
       id: "b1a-09", o: "b1a", type: "mc", marks: 2, diff: 2,
-      stem: "Which of the following BEST describes how the informal organisation relates to the formal one?",
+      stem: "Yusra Calloway spent 200 days in the UK in 2023/24 and 80 days in 2024/25. In 2025/26 she spends 100 days in the UK. Does she have a 90-day tie for 2025/26?",
       options: [
-        "It gradually replaces the formal one as the business grows",
-        "It forms only where the formal structure has broken down",
-        "It is what management builds before drawing up the chart",
-        "It runs alongside the formal one and may help or hinder it"
+        "No, because she spent fewer than 91 days in the UK in 2024/25",
+        "No, because the tie looks only at days in 2025/26",
+        "Yes, because she spent more than 90 days in the UK in 2023/24",
+        "Yes, because any UK days in the previous tax year give the tie"
       ],
-      answer: 3,
-      wrong: { 0: "The formal structure remains; the two coexist at every size.", 1: "It exists everywhere, not only where the formal structure fails.", 2: "Management designs the formal organisation; the informal one is not built by anyone." },
-      why: "The formal and informal organisations coexist and overlap. Whether the informal one supports or works against formal objectives depends on whether group aims fit the organisation's aims.",
-      rev: ['solve', 'fact']
-    },
-    {
-      id: "b1a-10", o: "b1a", type: "mc", marks: 1, diff: 1,
-      stem: "Which of the following is NOT part of the informal organisation?",
-      options: ["Unwritten norms about how hard to work", "Friendship groups among staff", "The official reporting lines"],
       answer: 2,
-      wrong: { 0: "Unwritten norms are set by informal groups, so they are informal.", 1: "Friendship groups are a core part of the informal organisation." },
-      why: "Official reporting lines are designed by management and form the chain of command, so they are part of the formal organisation.",
-      rev: ['solve', 'fact']
+      wrong: { 0: "The tie looks at either of the two previous tax years, not only the last one.", 1: "The 90-day tie is about the two previous tax years, not the current one.", 3: "The tie needs more than 90 days in a previous year; 80 days in 2024/25 would not give it." },
+      why: "A 90-day tie exists if the person spent more than 90 days in the UK in either or both of the two previous tax years. Her 200 days in 2023/24 give the tie.",
+      rev: []
     },
     {
-      id: "b1a-11", o: "b1a", type: "mc", marks: 1, diff: 1,
-      stem: "Unwritten standards of behaviour that a group expects its members to follow are called ________.\nWhich word correctly completes this sentence?",
-      options: ["norms", "procedures", "policies"],
-      answer: 0,
-      wrong: { 1: "Procedures are written steps set by management, so they are formal.", 2: "Policies are formal statements of how the organisation will act." },
-      why: "Group norms are unwritten rules a group sets and enforces itself, such as how fast to work. They are part of the informal organisation.",
-      rev: ['solve', 'fact']
-    },
-    {
-      id: "b1a-12", o: "b1a", type: "mr", marks: 1, diff: 1,
-      stem: "Which TWO of the following are features of the formal organisation?",
+      id: "b1a-10", o: "b1a", type: "mc", marks: 2, diff: 2,
+      stem: "Bertil Ashgrove, UK resident for many years, left the UK on 1 April 2025 to work full-time overseas for two years, about 45 hours a week. In 2025/26 he spends 60 days in the UK, working on 10 of them. His wife stays in their UK home. What is his status for 2025/26?",
       options: [
-        "Authority comes from a person's position",
-        "Membership is based on friendship",
-        "Roles and reporting lines are set by management"
+        "UK resident, because he spent more than 45 days in the UK",
+        "Not UK resident under an automatic overseas test",
+        "UK resident, because he has a UK resident wife",
+        "UK resident, because he was resident in 2024/25"
       ],
-      answer: [0, 2],
-      wrong: { 1: "Membership based on friendship describes informal groups." },
-      why: "In the formal organisation, authority attaches to positions in the hierarchy and management deliberately sets roles and reporting lines.",
-      rev: ['solve', 'fact']
-    },
-    {
-      id: "b1a-13", o: "b1a", type: "mc", marks: 1, diff: 2,
-      stem: "At Corvel Logistics, the warehouse team always asks Dariusz, a forklift driver with 20 years' service, before trying any new way of working, even though their shift supervisor is Hanna. In this team, Dariusz is ________.\nWhich words correctly complete this sentence?",
-      options: ["the line manager", "an informal leader", "a staff specialist"],
       answer: 1,
-      wrong: { 0: "Hanna holds the formal supervisory role, not Dariusz.", 2: "A staff specialist is a formal advisory role; Dariusz has no such post." },
-      why: "Dariusz has no formal authority, yet the team follows him because of his experience and the respect it earns. That makes him an informal leader.",
-      rev: ['solve', 'fact']
+      wrong: { 0: "The day limit for someone working full-time overseas is fewer than 91 days, which he meets.", 2: "Ties are counted only if no automatic test applies; here an automatic overseas test does.", 3: "Residence is decided for each tax year; last year's status does not carry over." },
+      why: "He works full-time overseas, spends fewer than 91 days in the UK and works in the UK on fewer than 31 days, so an automatic overseas test makes him not UK resident, whatever his ties.",
+      rev: []
     },
     {
-      id: "b1a-14", o: "b1a", type: "match", marks: 2, diff: 2,
-      stem: "Does each of the following describe the formal or the informal organisation?",
-      rows: [
-        "Groups form around shared interests and working near each other",
-        "Communication follows the chain of command",
-        "Goals are set by senior management",
-        "Its shape shifts as people join and leave"
-      ],
-      cols: ["Formal", "Informal"],
-      answer: [1, 0, 0, 1],
-      why: "Official communication lines and goals set from the top are designed by management, so they are formal. Groups based on interests and proximity, which change as people come and go, are informal.",
-      rev: ['solve', 'fact']
-    },
-    {
-      id: "b1a-15", o: "b1a", type: "mc", marks: 2, diff: 2,
-      stem: "According to Elton Mayo's Hawthorne studies, which of the following had the greatest effect on workers' output?",
+      id: "b1a-11", o: "b1a", type: "mc", marks: 2, diff: 1,
+      stem: "Junia Pell, a writer whose only home is overseas, spends 190 days in the UK in 2025/26 on a long research visit. She has no family, work or accommodation in the UK. What is her residence status for 2025/26?",
       options: [
-        "The level of lighting in the workshop",
-        "Pay rates set by management",
-        "Social relationships and group norms",
-        "The number and length of rest breaks"
+        "Not UK resident, because she has no UK ties",
+        "UK resident only if she has a home in the UK",
+        "Automatically UK resident",
+        "UK resident only if she was resident in a previous year"
       ],
       answer: 2,
-      wrong: { 0: "Output rose even when lighting was reduced, so lighting was not the main cause.", 1: "The studies found social factors mattered more than pay alone.", 3: "Output kept rising whichever way breaks were changed, so breaks were not the main cause." },
-      why: "Mayo concluded that attention, social relationships and the norms of informal groups influenced output more than physical conditions. This drew attention to the informal organisation.",
-      rev: ['solve', 'fact']
+      wrong: { 0: "Ties matter only when no automatic test is met; 183 days or more meets one.", 1: "A UK home is a separate automatic test; she meets the 183-day test without one.", 3: "Previous residence changes only the number of ties needed, not the 183-day test." },
+      why: "Spending 183 days or more in the UK in the tax year meets an automatic UK test, and with so many UK days no automatic overseas test can apply.",
+      rev: []
     },
     {
-      id: "b1a-16", o: "b1a", type: "mc", marks: 1, diff: 1,
-      stem: "An informal organisation can be found in every organisation, however carefully its formal structure is designed.\nIs this statement true or false?",
-      options: ["True", "False"],
-      answer: 0,
-      wrong: { 1: "Wherever people work together they form relationships and groups, so the informal organisation always exists." },
-      why: "The informal organisation arises from people working together, not from the design of the structure, so even a well-designed formal structure has one alongside it.",
-      rev: ['solve', 'fact']
-    },
-
-    // b1b: effects of the informal organisation on the business
-    {
-      id: "b1b-01", o: "b1b", type: "mc", marks: 1, diff: 1,
-      stem: "Compared with formal channels, information passed through the grapevine is usually ________.\nWhich words correctly complete this sentence?",
-      options: ["slower but more accurate", "faster but less reliable", "slower and less reliable"],
-      answer: 1,
-      wrong: { 0: "The grapevine is quick, and its messages are easily distorted.", 2: "It is unreliable but not slow: news spreads quickly by word of mouth." },
-      why: "The grapevine carries news quickly from person to person and across departments, but details are lost or changed on the way, so it is fast but unreliable.",
-      rev: ['solve', 'fact']
-    },
-    {
-      id: "b1b-02", o: "b1b", type: "mr", marks: 2, diff: 2,
-      stem: "Which TWO of the following are benefits of the informal organisation to a business?",
+      id: "b1a-12", o: "b1a", type: "mc", marks: 2, diff: 2,
+      stem: "Lorcan Vey was UK resident in 2024/25 and spends 130 days in the UK in 2025/26. Which of the following is NOT a UK tie for him in 2025/26?",
       options: [
-        "Staff social needs are met, which can raise morale",
-        "Rumours spread quickly between departments",
-        "Group norms may keep output below target",
-        "Staff in different teams help each other solve problems",
-        "Formal procedures are no longer needed"
+        "His wife is UK resident",
+        "He spends more days in the UK than in any other single country",
+        "He keeps his savings and shares with UK banks and brokers",
+        "A UK flat is available to him all year and he stays there"
       ],
-      answer: [0, 3],
-      wrong: { 1: "Fast-spreading rumours are a drawback: they can be inaccurate and cause anxiety.", 2: "Restricting output works against the business's objectives.", 4: "The informal organisation supplements formal procedures; it never makes them unnecessary." },
-      why: "Informal groups satisfy needs for friendship and belonging, which can improve motivation, and personal contacts let staff share knowledge and solve problems across departments.",
-      rev: ['solve', 'fact']
-    },
-    {
-      id: "b1b-03", o: "b1b", type: "mr", marks: 2, diff: 2,
-      stem: "Which TWO of the following are drawbacks of the informal organisation to a business?",
-      options: [
-        "Staff share know-how without waiting for training",
-        "Inaccurate rumours may cause anxiety",
-        "Friendships make the workplace more pleasant",
-        "A group may resist a change management wants"
-      ],
-      answer: [1, 3],
-      wrong: { 0: "Sharing know-how is a benefit: it spreads skills quickly.", 2: "A pleasant workplace is a benefit: it can raise morale and lower staff turnover." },
-      why: "The grapevine can distort messages into rumours that unsettle staff, and informal groups led by informal leaders may band together to oppose change.",
-      rev: ['solve', 'fact']
-    },
-    {
-      id: "b1b-04", o: "b1b", type: "match", marks: 2, diff: 2,
-      stem: "Is each of the following a benefit or a drawback of the informal organisation?",
-      rows: [
-        "A clique makes new staff feel unwelcome",
-        "Experienced staff coach newcomers without being asked",
-        "Managers can sense morale by listening to the grapevine",
-        "Group pressure keeps output below the level management sets"
-      ],
-      cols: ["Benefit", "Drawback"],
-      answer: [1, 0, 0, 1],
-      why: "Informal coaching spreads skills and the grapevine gives managers a view of staff feeling, so both help. Cliques that exclude people and norms that restrict output work against the business.",
-      rev: ['solve', 'fact']
-    },
-    {
-      id: "b1b-05", o: "b1b", type: "mc", marks: 1, diff: 2,
-      stem: "In one of the Hawthorne studies, a group of workers agreed among themselves how much each should produce, and anyone who produced more was teased. This shows the informal organisation ________.\nWhich words correctly complete this sentence?",
-      options: ["raising output through formal targets", "replacing the supervisor with a committee", "restricting output through group norms"],
       answer: 2,
-      wrong: { 0: "The group's own norm, not a formal target, set the level, and it held output down.", 1: "The supervisor stayed in post; the group simply set its own unwritten rule." },
-      why: "In the bank wiring room study, the group set its own idea of a fair day's work and used social pressure to enforce it: an informal norm that restricted output.",
-      rev: ['solve', 'fact']
+      wrong: { 0: "A UK resident spouse is a family tie.", 1: "This is the country tie, which counts for him because he was UK resident in one of the previous three years.", 3: "A UK home available for 91 days in a row and used at least one night is an accommodation tie." },
+      why: "The five ties are family, accommodation, work, 90-day and country. Savings and investments held in the UK are not among them.",
+      rev: []
     },
     {
-      id: "b1b-06", o: "b1b", type: "mc", marks: 2, diff: 2,
-      stem: "Sanjay, operations manager at Fenwick Print, plans new shift patterns. He knows the press operators take their lead from Maggie, a long-serving operator with no supervisory role, who has doubts about the plan. Which approach is MOST likely to help the change succeed?",
-      options: [
-        "Announce the change by email and enforce it strictly",
-        "Move Maggie to another site before announcing it",
-        "Ban informal meetings in the staff canteen",
-        "Involve Maggie early and seek her support"
-      ],
-      answer: 3,
-      wrong: { 0: "Ignoring the informal leader invites resistance led by her.", 1: "Removing a respected colleague is likely to anger the group and harden resistance.", 2: "Managers cannot abolish informal groups; a ban would damage morale and drive talk elsewhere." },
-      why: "Informal leaders can lead resistance or win colleagues over. Involving Maggie early uses the informal organisation to support the formal change.",
-      rev: ['solve', 'fact']
-    },
-    {
-      id: "b1b-07", o: "b1b", type: "mc", marks: 1, diff: 1,
-      stem: "Managers can best limit the harm done by false rumours by ________.\nWhich words correctly complete this sentence?",
-      options: ["banning personal conversations", "ignoring the grapevine entirely", "giving accurate news early"],
-      answer: 2,
-      wrong: { 0: "Conversations cannot be banned in practice, and trying harms morale.", 1: "Ignoring rumours lets them grow unchecked." },
-      why: "Rumours fill a gap in information. Giving accurate news early through formal channels leaves less room for distortion on the grapevine.",
-      rev: ['solve', 'fact']
-    },
-    {
-      id: "b1b-08", o: "b1b", type: "match", marks: 2, diff: 2,
-      stem: "Are the following statements about the effects of the informal organisation true or false?",
+      id: "b1a-13", o: "b1a", type: "match", marks: 2, diff: 2,
+      stem: "Nadia Esterly comes to live in the UK in 2025/26. Would each of the following, on its own, give her a family tie for 2025/26?",
       rows: [
-        "It can help a business cope when formal procedures fail to cover a situation",
-        "It always works against management's objectives",
-        "Group norms can raise as well as lower standards of work",
-        "Informal groups affect only staff's social lives, not their work"
+        "Her husband is UK resident",
+        "Her son, aged 20, is UK resident",
+        "Her daughter, aged 12, is UK resident",
+        "Her sister is UK resident"
       ],
-      cols: ["True", "False"],
+      cols: ["Yes", "No"],
       answer: [0, 1, 0, 1],
-      why: "Personal contacts let staff solve problems that procedures miss, and a proud group can set high standards. The effects can be good or bad, and they reach into the work itself, for example through norms on output.",
-      rev: ['solve', 'fact']
+      why: "A family tie comes from a UK resident spouse, civil partner or child under 18. An adult child or another relative, such as a sister, does not give one.",
+      rev: []
     },
     {
-      id: "b1b-09", o: "b1b", type: "mc", marks: 2, diff: 2,
-      stem: "Which of the following statements is/are correct?\n(1) The grapevine can carry news across departments faster than formal channels.\n(2) Because it is fast, the grapevine is a reliable substitute for formal communication.",
+      id: "b1a-14", o: "b1a", type: "mc", marks: 2, diff: 2,
+      stem: "Consider these two statements about the UK ties. (1) To give an accommodation tie, a UK home must be used for at least 91 nights in the tax year. (2) Working in the UK for more than three hours a day on at least 40 days gives a work tie. Which is correct?",
       options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
-      answer: 0,
-      wrong: { 1: "Statement 1 is true and statement 2 is false, so the answer is the reverse.", 2: "Statement 2 is false: grapevine messages are often distorted or incomplete.", 3: "Statement 1 is true: speed across departments is the grapevine's main strength." },
-      why: "The grapevine is fast and ignores departmental lines, but messages change as they pass between people, so it supplements formal communication and cannot replace it.",
-      rev: ['solve', 'fact']
-    },
-    {
-      id: "b1b-10", o: "b1b", type: "mc", marks: 1, diff: 2,
-      stem: "Which of the following is LEAST likely to result from a strong informal organisation?",
-      options: ["Faster sharing of information", "An end to all rumours", "Staff social needs being met"],
       answer: 1,
-      wrong: { 0: "The grapevine spreads information quickly, so this is a likely result.", 2: "Informal groups give friendship and belonging, so this is a likely result." },
-      why: "A strong informal organisation brings fast communication and social support, but the grapevine is itself where rumours spread, so it will not end them.",
-      rev: ['solve', 'fact']
+      wrong: { 0: "Statement 1 is wrong: the home must be available for at least 91 days in a row, and one night spent there is enough.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct: 40 or more UK working days of over three hours give a work tie." },
+      why: "An accommodation tie needs a home available for 91 consecutive days and used at least once; a work tie needs 40 days of more than three hours' UK work.",
+      rev: []
     },
     {
-      id: "b1b-11", o: "b1b", type: "mc", marks: 1, diff: 1,
-      stem: "Informal groups can satisfy employees' social needs, which can improve their motivation.\nIs this statement true or false?",
-      options: ["True", "False"],
-      answer: 0,
-      wrong: { 1: "Friendship, acceptance and support at work meet social needs, and meeting them can raise motivation and morale." },
-      why: "The human relations school, following Mayo, showed that belonging to a group matters to people at work; informal groups meet these social needs and can raise morale.",
-      rev: ['solve', 'fact']
-    },
-    {
-      id: "b1b-12", o: "b1b", type: "mc", marks: 1, diff: 2,
-      stem: "At Ostrava Foods, office staff often get urgent orders approved by asking a friend in the finance team to 'push them through' without the usual checks. What is the main risk of this to the business?",
-      options: ["Slower ordering", "Lower morale among office staff", "Weaker internal control"],
-      answer: 2,
-      wrong: { 0: "The short cut makes ordering faster, not slower.", 1: "Staff are helping each other, so morale is unlikely to fall." },
-      why: "Informal short cuts can bypass authorisation, a key internal control, so errors or fraud may go undetected.",
-      rev: ['solve', 'fact']
-    },
-    {
-      id: "b1b-13", o: "b1b", type: "mc", marks: 2, diff: 3,
-      stem: "Leila has just been promoted to supervise her former colleagues at a call centre. Her team still takes its lead from Tomasz, its unofficial spokesman, who openly opposes her new call targets. Which effect of the informal organisation does this show?",
+      id: "b1a-15", o: "b1a", type: "mc", marks: 2, diff: 3,
+      stem: "Ottilie Brandt was UK resident in each of the last three tax years. In 2025/26 she travels the world and spends only 12 days in the UK, but she has four UK ties, including a UK resident husband and a UK home. What is her status for 2025/26?",
       options: [
-        "Better communication across departments through the grapevine",
-        "Staff social needs being satisfied",
-        "A clearer chain of command",
-        "Informal leadership undermining formal authority"
+        "UK resident, because she has four UK ties",
+        "UK resident, because she was resident in the last three years",
+        "Not UK resident only if she works full-time overseas",
+        "Not UK resident"
       ],
       answer: 3,
-      wrong: { 0: "The case is about whom the team follows, not how news travels.", 1: "The team may be close, but the effect shown is a challenge to Leila's authority.", 2: "Two rival sources of leadership make the chain of command less clear." },
-      why: "Tomasz is an informal leader. When the group follows him rather than its formal supervisor, informal leadership can undermine formal authority and block management's aims.",
-      rev: ['solve', 'fact']
+      wrong: { 0: "Ties are counted only if no automatic test applies; under 16 days meets an automatic overseas test.", 1: "Previous residence matters only to which test and table apply, not as a test on its own.", 2: "Full-time work overseas is a separate test; she already meets the under-16-days test." },
+      why: "The automatic overseas tests are applied first. Someone resident in one of the previous three years who spends fewer than 16 days in the UK is automatically not resident, so her ties are never counted.",
+      rev: []
     },
     {
-      id: "b1b-14", o: "b1b", type: "mr", marks: 1, diff: 1,
-      stem: "Which TWO of the following are sensible ways for managers to work with the informal organisation?",
+      id: "b1a-16", o: "b1a", type: "mc", marks: 2, diff: 3,
+      stem: "Rafferty Cole has never been UK resident. In 2025/26 he spends 100 days in the UK. His wife is UK resident, a UK flat is available to him all year and he stays there, he works in the UK on 50 days, and he spends more days in the UK than in any other country. He meets no automatic test. Which is correct?",
       options: [
-        "Listen to the grapevine to gauge how staff feel",
-        "Break up every friendship group in the office",
-        "Win the support of informal leaders for changes"
+        "Three ties count, so he is UK resident",
+        "Four ties count, so he is UK resident",
+        "Three ties count, so he is not UK resident",
+        "Four ties count, but he is not UK resident"
       ],
-      answer: [0, 2],
-      wrong: { 1: "Managers cannot abolish informal groups, and trying would damage morale." },
-      why: "Since the informal organisation cannot be removed, managers use it: the grapevine shows staff feeling, and informal leaders can carry colleagues with them.",
-      rev: ['solve', 'fact']
-    },
-    {
-      id: "b1b-15", o: "b1b", type: "mc", marks: 1, diff: 2,
-      stem: "A close-knit group of managers who always agree with each other and stop questioning a weak plan are showing ________.\nWhich word correctly completes this sentence?",
-      options: ["delegation", "synergy", "groupthink"],
-      answer: 2,
-      wrong: { 0: "Delegation is passing authority down to a subordinate.", 1: "Synergy is a group achieving more together than its members could apart." },
-      why: "Groupthink (Janis) is a close group's pressure to agree, which stops members challenging poor ideas. It is one way a tight informal group can harm decisions.",
-      rev: ['solve', 'fact']
+      answer: 0,
+      wrong: { 1: "The country tie does not count for someone who was not resident in any of the previous three years.", 2: "A newcomer spending 91 to 120 days in the UK needs three ties, so three are enough.", 3: "Only three ties count, and three make him resident at 91 to 120 days." },
+      why: "As a newcomer he counts family, accommodation, work and 90-day ties only: he has family, accommodation and work ties. At 91 to 120 days a newcomer is resident with three ties.",
+      rev: []
     }
   ],
   mtq: [
     {
-      id: "mtq-b1-01", area: "b", o: ["b1a", "b1b"],
-      scenario: "Brightwater Hotels is replacing its booking system. The front-desk team look to Carys, a receptionist of 12 years who supervises no one, rather than to their manager, Imran. A rumour has spread from the kitchen that the new system will lead to job cuts, and some receptionists have started looking for other jobs. At the same time, the receptionists swap shifts among themselves whenever someone has a family emergency, so the desk is never left unstaffed. Several of them have also quietly taught each other short cuts in the old system that skip the guest identity check.",
+      id: "mtq-b1-01", area: "b", o: ["b1a"],
+      scenario: "Ambrose Telk has lived in the UK all his life and was UK resident in every tax year up to 2024/25, when he spent the whole year in the UK. In May 2025 he took a part-time job overseas. Liesl Varga has never been UK resident; she moved to the UK for a two-year project in 2025/26. Neither meets an automatic UK test, and Ambrose does not work full-time. Their position for 2025/26 is shown below.",
+      table: {
+        caption: "Ambrose and Liesl: facts for 2025/26",
+        head: ["Fact", "Ambrose Telk", "Liesl Varga"],
+        rows: [
+          ["Days in the UK", "75", "140"],
+          ["Spouse", "Wife, UK resident", "Husband, lives overseas"],
+          ["Children", "Two, aged 9 and 11, UK resident", "None"],
+          ["UK home", "Family home, used on every visit", "Rented flat, all year"],
+          ["Days working in the UK (over 3 hours)", "25", "100"],
+          ["Country with the most days", "The overseas country", "The UK"]
+        ]
+      },
       items: [
         {
-          id: "mtq-b1-01-1", type: "match", marks: 2, diff: 2,
-          stem: "Is each of the following a benefit or a drawback of Brightwater's informal organisation?",
+          id: "mtq-b1-01-1", type: "num", marks: 2, diff: 2,
+          stem: "How many UK ties does Ambrose have for 2025/26?",
+          answer: { value: 3, dp: 0, unit: "ties" },
+          steps: [
+            "Family tie: his wife and his children under 18 are UK resident (one tie, however many relatives).",
+            "Accommodation tie: the family home is available and he uses it.",
+            "90-day tie: he spent more than 90 days in the UK in 2024/25.",
+            "No work tie (25 days, under 40) and no country tie (more days overseas). Total: 3."
+          ],
+          why: "Family members together give a single family tie. With the accommodation and 90-day ties he has three.",
+          rev: []
+        },
+        {
+          id: "mtq-b1-01-2", type: "mc", marks: 2, diff: 2,
+          stem: "What is Ambrose's residence status for 2025/26?",
+          options: [
+            "Not UK resident, because he spent fewer than 91 days in the UK",
+            "UK resident, because he has enough UK ties for his days",
+            "Not UK resident, because he works overseas",
+            "UK resident, because he was resident in 2024/25"
+          ],
+          answer: 1,
+          wrong: { 0: "Fewer than 91 days settles residence only for someone working full-time overseas, which he does not.", 2: "Only full-time work overseas meets an automatic overseas test; his job is part-time.", 3: "Last year's residence lowers the ties he needs but does not make him resident on its own." },
+          why: "No automatic test applies. Previously resident and in the UK 46 to 90 days, he needs three ties: family, accommodation and 90-day ties make him resident.",
+          rev: []
+        },
+        {
+          id: "mtq-b1-01-3", type: "mr", marks: 2, diff: 2,
+          stem: "Which TWO of Liesl's facts give her a UK tie for 2025/26?",
+          options: [
+            "Her husband",
+            "Her rented UK flat",
+            "Her 100 days working in the UK",
+            "Spending more days in the UK than anywhere else",
+            "Her 140 days in the UK in 2025/26"
+          ],
+          answer: [1, 2],
+          wrong: { 0: "Her husband lives overseas, so he gives no family tie.", 3: "The country tie counts only for someone resident in one of the previous three tax years.", 4: "Days in the current year decide how many ties are needed; they are not a tie themselves." },
+          why: "The flat, available all year, gives an accommodation tie, and 40 or more days working over three hours in the UK give a work tie.",
+          rev: []
+        },
+        {
+          id: "mtq-b1-01-4", type: "mc", marks: 2, diff: 3,
+          stem: "Leaving aside the days she actually spent, suppose Liesl had spent 100 days in the UK in 2025/26 with the same ties. What would her status have been?",
+          options: [
+            "UK resident, because she needs only two ties",
+            "UK resident, because she needs only one tie",
+            "Not UK resident, because she would need three ties",
+            "Not UK resident, because a newcomer needs 121 days"
+          ],
+          answer: 2,
+          wrong: { 0: "Two ties are enough for a newcomer only at 121 to 182 days.", 1: "One tie is enough only for someone previously resident at 121 to 182 days.", 3: "A newcomer can be resident at 46 to 120 days with enough ties (four or three)." },
+          why: "A newcomer spending 91 to 120 days in the UK needs three ties. Liesl has two (accommodation and work), so she would not be resident.",
+          rev: []
+        },
+        {
+          id: "mtq-b1-01-5", type: "match", marks: 2, diff: 2,
+          stem: "Are the following statements true or false?",
           rows: [
-            "The rumour about job cuts",
-            "Swapping shifts among themselves",
-            "Short cuts that skip the identity check",
-            "Teaching each other how to use the system"
+            "As a UK resident, Ambrose is taxed in the UK on the salary from his overseas job.",
+            "If Ambrose were not UK resident, he would pay no UK income tax on rent from a UK property.",
+            "A day counts towards Liesl's UK days if she is in the UK at midnight at the end of it.",
+            "Liesl's two-year project in the UK gives her a 90-day tie for 2025/26."
           ],
-          cols: ["Benefit", "Drawback"],
-          answer: [1, 0, 1, 0],
-          why: "The rumour causes anxiety and staff loss, and skipping a check weakens control: drawbacks. Shift swapping keeps the desk staffed and peer teaching spreads skills: benefits, as long as what is taught does not bypass controls.",
-          rev: ['solve', 'fact']
-        },
-        {
-          id: "mtq-b1-01-2", type: "mr", marks: 2, diff: 2,
-          stem: "Which TWO of the following actions should Imran take to manage the informal organisation during the change?",
-          options: [
-            "Involve Carys in planning how the new system is introduced",
-            "Tell staff that rumours will be treated as misconduct",
-            "Brief all staff promptly with accurate facts about jobs",
-            "Rearrange shifts so that friends never work together",
-            "Leave the rumour alone, as it will fade by itself"
-          ],
-          answer: [0, 2],
-          wrong: { 1: "Threats cannot stop the grapevine and are likely to deepen distrust.", 3: "Breaking up friendships damages morale and the shift-swapping that keeps the desk staffed.", 4: "Unanswered rumours tend to grow; staff are already leaving." },
-          why: "Carys is an informal leader whose support can carry the team, and prompt, open communication gives the grapevine accurate facts to replace the rumour.",
-          rev: ['solve', 'fact']
+          cols: ["True", "False"],
+          answer: [0, 1, 0, 1],
+          why: "A UK resident is taxed on worldwide income; a non-resident is still taxed on UK income such as UK rent. Days count at midnight. The 90-day tie looks at the two previous tax years, when Liesl was not in the UK.",
+          rev: []
         }
       ],
-      rev: ['solve', 'fact']
-    },
-    {
-      id: "mtq-b1-02", area: "b", o: ["b1a", "b1b"],
-      scenario: "These comments were made by staff at Kestrel Engineering:\n(1) 'The organisation chart says I report to the production manager.'\n(2) 'If you want to know what is really going on, ask the people in the post room.'\n(3) 'Nobody here works faster than the rest of the line. You would never hear the end of it.'\n(4) 'Overtime must be approved in writing by a department head.'",
-      items: [
-        {
-          id: "mtq-b1-02-1", type: "match", marks: 2, diff: 1,
-          stem: "Does each comment describe the formal or the informal organisation?",
-          rows: ["Comment (1)", "Comment (2)", "Comment (3)", "Comment (4)"],
-          cols: ["Formal", "Informal"],
-          answer: [0, 1, 1, 0],
-          why: "Reporting lines on the chart and written approval rules are designed by management, so (1) and (4) are formal. The post room as a source of news is the grapevine, and the pressure not to work faster is an unwritten group norm, so (2) and (3) are informal.",
-          rev: ['solve', 'fact']
-        },
-        {
-          id: "mtq-b1-02-2", type: "mr", marks: 2, diff: 2,
-          stem: "Which TWO of the following statements about the effects shown in Kestrel's comments are correct?",
-          options: [
-            "Comment (3) shows a group norm that may restrict output",
-            "Comment (2) shows that formal communication is working well",
-            "News from the post room is likely to be fast but not always accurate",
-            "Comment (3) shows the informal organisation raising productivity",
-            "Comment (4) shows an informal short cut that weakens control",
-            "The informal organisation at Kestrel could be removed by a new chart"
-          ],
-          answer: [0, 2],
-          wrong: { 1: "Staff relying on the post room for news suggests formal communication is not meeting their needs.", 3: "Pressure not to work faster than others holds output down.", 4: "Written approval is a formal control, not an informal short cut.", 5: "The informal organisation cannot be removed by redesigning the formal structure." },
-          why: "Social pressure not to outpace colleagues is an output-restricting norm, as in the Hawthorne studies' bank wiring room. Grapevine news travels fast but can be distorted.",
-          rev: ['solve', 'fact']
-        }
-      ],
-      rev: ['solve', 'fact']
+      rev: []
     }
   ]
 };
