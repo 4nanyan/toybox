@@ -6,10 +6,10 @@
       tldr: "Overdrafts, short-term loans, trade credit and leases each suit a different short-term need; match finance to how long the need lasts.",
       icon: "coins",
       points: [
-        { h: "Overdraft", t: "A bank lets the account go below zero up to a **limit**. Interest, usually at a **variable rate** above the bank's base rate, is paid only on the amount drawn, day by day, but the bank can ask for it back **on demand**." },
+        { h: "Overdraft", t: "A bank lets the account go below zero up to a **limit**. Interest, usually at a **variable rate** above base rate, is paid only on the amount drawn, but the bank can ask for it back **on demand**." },
         { h: "Short-term loan", t: "A fixed sum for a fixed term, usually up to about three years, repaid on an agreed schedule. Interest is paid on the **whole amount**, but the bank cannot call it in while terms are kept." },
         { h: "Which to choose", t: "An overdraft suits a need that **rises and falls**; a loan suits a need that is known and lasts, such as buying an asset. An overdraft that never clears (a **hard core**) is better turned into a loan." },
-        { h: "Trade credit", t: "Paying suppliers on agreed terms is finance with **no interest**. Its cost is any early settlement discount given up, which as a yearly rate is often far above an overdraft's, and stretching payment beyond terms harms the supplier relationship and the firm's credit rating." },
+        { h: "Trade credit", t: "Paying suppliers on agreed terms is finance with **no interest**. Its cost is any early settlement discount given up, often a high yearly rate; paying beyond terms harms supplier goodwill and the firm's credit rating." },
         { h: "Leases", t: "The lessee uses an asset and pays rentals; the lessor keeps ownership. A short lease with the lessor maintaining the asset (an **operating lease**) avoids a large outlay and the risk of the asset going out of date." },
         { h: "Matching", t: "Finance a need for **as long as it lasts**: short-term needs with short-term finance, long-term assets with long-term finance. Funding a factory by overdraft risks having to repay before the factory earns the cash." },
         { h: "Cost and risk", t: "Short-term finance is usually **cheaper** (lenders accept a lower rate for a shorter commitment) but **riskier**: it must be renewed often, at whatever rate applies then, and may be withdrawn." }
