@@ -1550,7 +1550,7 @@
         3: "This is contribution, before any fixed costs."
       },
       why: "The division is judged on traceable profit: all costs caused by the division, controllable or not ($3,200,000 − $1,500,000 − $600,000 − $380,000 = $720,000), before arbitrary shares of head office costs.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "e2f-09", o: "e2f", type: "mc", marks: 2, diff: 2,
@@ -1719,7 +1719,7 @@
             3: "Compulsion removes autonomy, and Castings would lose contribution on the 5,000 that replace outside sales."
           },
           why: "Within the range from Castings' minimum ($48, spare capacity) to Pumps' maximum ($84), both divisions gain from trading inside; leaving Castings free to refuse the rest keeps those 5,000 outside, as the group wants.",
-          rev: ["fact"]
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e2-01-5", type: "match", marks: 2, diff: 2,
@@ -1736,7 +1736,7 @@
           rev: ["solve", "fact"]
         }
       ],
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "mtq-e2-02", area: "e", o: ["e2e", "e2f"],
@@ -1769,7 +1769,7 @@
         },
         {
           id: "mtq-e2-02-3", type: "mc", marks: 2, diff: 2,
-          stem: "Lindoria's current ROI is 20%. The new line on its own would earn $160,000 on $1,000,000, a return of 16%. Under the current bonus scheme, what is Lindoria's manager likely to decide about the new line, and is that in the group's interest?",
+          stem: "Lindoria's current ROI is 20%. The new line on its own would earn $160,000 a year on an investment of $1,000,000. Under the current bonus scheme, what is Lindoria's manager likely to decide about the new line, and is that in the group's interest?",
           options: [
             "Invest, which is in the group's interest",
             "Not invest, which is in the group's interest",
@@ -1783,7 +1783,7 @@
             2: "The manager would not invest, and investing would in fact suit the group."
           },
           why: "The line's 16% return beats the 12% cost of capital, so it adds value, but it pulls Lindoria's ROI below 20%: the ROI bonus leads to a dysfunctional decision.",
-          rev: ["fact"]
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e2-02-4", type: "num", marks: 2, diff: 1,
@@ -1816,7 +1816,7 @@
           rev: ["solve", "fact"]
         }
       ],
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     }
   ],
   cr: [

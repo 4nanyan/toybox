@@ -274,7 +274,7 @@
       cols: ["Favourable", "Adverse"],
       answer: [0, 1, 1],
       why: "In the standard mix the 20,000 kg would be 10,000, 6,000 and 4,000 kg; using 400 kg less of the dearest, M3, makes the mix $1,000 (F). Standard output is 18,400 kg at $5 a kg ($460 ÷ 92), so the yield is $1,500 (A), and usage is $500 (A).",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "d4a-07", o: "d4a", type: "num", marks: 2, diff: 3,
@@ -301,7 +301,7 @@
         3: "This adds the three variances as if all were favourable; S's $900 is adverse."
       },
       why: "Actual input of 10,000 kg in standard mix is 4,000, 4,000 and 2,000 kg. At standard prices: R $1,000 (F), S $900 (A), T $1,100 (F): $1,200 (F) in total.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "d4a-09", o: "d4a", type: "mr", marks: 2, diff: 2,
@@ -809,7 +809,7 @@
         "Standard quantity of G = 655 x 6 = 3,930 kg."
       ],
       why: "The standard quantity for actual output scales the standard batch to the output actually made; it is the starting point of the usage and yield variances.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "d4c-11", o: "d4c", type: "mc", marks: 2, diff: 2,

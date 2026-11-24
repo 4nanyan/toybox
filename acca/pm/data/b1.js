@@ -694,7 +694,7 @@
           answer: 3,
           wrong: { 0: "This leaves out purchasing: ($100,000 + $24,000) ÷ 4,000.", 1: "This spreads all $262,000 over all 5,000 units.", 2: "This includes machining only and leaves out set-ups and purchasing." },
           why: "Kestrel: 4,000 × $25 + 8 × $3,000 + 30 × $500 = $100,000 + $24,000 + $15,000 = $139,000, over 4,000 units = $34.75.",
-          rev: ["fact"]
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b1-01-4", type: "mc", marks: 2, diff: 1,
@@ -703,7 +703,7 @@
           answer: 1,
           wrong: { 0: "This is the rate for one machine hour, but an Osprey takes 2 hours.", 2: "This spreads $262,000 over all 5,000 units, a rate per unit, not per machine hour.", 3: "This charges only the machining pool at $25 an hour; the current rate absorbs all $262,000." },
           why: "Machine hours = 4,000 × 1 + 1,000 × 2 = 6,000. Rate = $262,000 ÷ 6,000 = $43.67 an hour, and an Osprey takes 2 hours: $87.33.",
-          rev: ["fact"]
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b1-01-5", type: "match", marks: 2, diff: 2,
@@ -720,7 +720,7 @@
           rev: ["solve", "fact"]
         }
       ],
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     }
   ]
 };

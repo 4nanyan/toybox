@@ -434,7 +434,7 @@
       answer: 0,
       wrong: { 1: "Inflation also lifts rivals' prices and changes what customers can afford, not only costs.", 2: "Adding the two rates means nothing: slower pay growth limits a rise, it does not add to it.", 3: "Customers' pay has risen less than prices, so a 9% rise is likely to cut sales." },
       why: "Rising costs and rivals' rises make room for a higher price, but customers' pay has grown more slowly than prices, so their real income has fallen and demand may weaken.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "c4a-08", o: "c4a", type: "match", marks: 2, diff: 2,
@@ -865,7 +865,7 @@
         "At Q = 1,400: MR = 110 - 70 = $40."
       ],
       why: "MR doubles the slope of demand. The price at 1,400 units is $75, but selling one more unit adds only about $40 of revenue.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "c4c-14", o: "c4c", type: "mr", marks: 2, diff: 2,
@@ -935,7 +935,7 @@
       answer: 2,
       wrong: { 0: "$30 earns the most per unit ($16) but sells too few: $16,000 contribution.", 1: "$28 gives only $15,400 contribution: the cut from $30 wins too few extra sales.", 3: "$22 gives the highest revenue ($38,500) but only $14,000 contribution." },
       why: "Contribution = (price - 14) x units: $16,000, $15,400, $17,400, $16,000, $14,000. It peaks at $26; fixed costs are the same at every price.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "c4d-05", o: "c4d", type: "mc", marks: 2, diff: 1,

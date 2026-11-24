@@ -131,7 +131,7 @@
         3: "This values the shortfall at C's contribution only, not at the weighted average of the budgeted mix."
       },
       why: "Weighted average contribution = ($30,000 + $45,000) ÷ 4,000 = $18.75. Quantity = (3,600 − 4,000) x $18.75 = $7,500 (A).",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "d5a-03", o: "d5a", type: "num", marks: 2, diff: 3,
@@ -157,7 +157,7 @@
         "Quantity variance = (12,800 − 12,000) x $7.75 = $6,200 (F)."
       ],
       why: "The quantity variance values the change in total units at the weighted average standard profit, the profit of one unit sold in the budgeted mix.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "d5a-05", o: "d5a", type: "mc", marks: 2, diff: 2,
@@ -251,7 +251,7 @@
         "Weighted average = $41,700 ÷ 3,000 = $13.90."
       ],
       why: "The weighted average weights each product's margin by its budgeted units; it is the margin of one unit sold in the budgeted mix.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "d5a-11", o: "d5a", type: "mc", marks: 2, diff: 3,
@@ -371,7 +371,7 @@
         "Total = $2,700 + $2,400 − $2,800 = $2,300 (F)."
       ],
       why: "The sales volume variance compares actual with budgeted units for each product at standard profit. It equals mix $1,950 (A) plus quantity $4,250 (F).",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "d5b-04", o: "d5b", type: "mc", marks: 2, diff: 2,

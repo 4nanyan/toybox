@@ -1195,7 +1195,7 @@
           answer: 1,
           wrong: { 0: "This swaps a and b: 2.95 + 15.20 x 9.", 2: "This leaves out the fixed overhead a.", 3: "This adds a and b without multiplying b by the machine hours." },
           why: "x is in thousands, so x = 9: y = 15.20 + 2.95 x 9 = 15.20 + 26.55 = 41.75, that is $41,750.",
-          rev: ["fact"]
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d2-01-3", type: "num", marks: 2, diff: 2,
@@ -1233,7 +1233,7 @@
           rev: ["solve", "fact"]
         }
       ],
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     }
   ],
   cr: [

@@ -703,7 +703,7 @@
           answer: 2,
           wrong: { 0: "This charges overhead as $12 a machine instead of $12 per labour hour.", 1: "This leaves out the $8 of packaging.", 3: "This leaves out the production overhead." },
           why: "Estimated cost = $96 + 2.5 × $16 + 2.5 × $12 + $8 = $96 + $40 + $30 + $8 = $174. It is compared with the target cost to find the gap to close.",
-          rev: ["fact"]
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b2-01-3", type: "num", marks: 2, diff: 2,
@@ -746,7 +746,7 @@
           rev: ["solve", "fact"]
         }
       ],
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     }
   ]
 };

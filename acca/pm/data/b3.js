@@ -414,7 +414,7 @@
       answer: 1,
       wrong: { 0: "This spreads the whole $1,500,000 over 40,000 units, treating all cost as fixed.", 2: "This ignores that the fixed costs are spread over fewer units.", 3: "This adds the fixed cost per unit at 40,000 units ($12.50) to the old $30, which already included fixed cost." },
       why: "Total cost = 50,000 × $30 = $1,500,000, of which $1,000,000 is variable: $20 a unit. At 40,000 units: $500,000 ÷ 40,000 + $20 = $12.50 + $20 = $32.50.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-13", o: "b3b", type: "mc", marks: 2, diff: 1,

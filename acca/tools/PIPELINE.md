@@ -25,7 +25,10 @@ As of 2026-11-22 (UTC):
   and 9 of 20, with written answers marked against a guide; the mock is the real exam, 100 marks: 3 cases, then one
   30-mark and two 20-mark questions). AA names its sections A and B (`exam.sections`), and its Section B marks differ
   (`exam.crMarksList`).
-- **Next**: the next Applied Skills paper (PM, then TX and FM), on the same pipeline; then AI marking of written answers.
+- **PM**: complete and live (111 outcomes, 1,607 questions, 29 Section B cases, 14 Section C questions with figures
+  to complete and written answers marked against a guide; the mock is the real exam, 100 marks, with one Section C
+  question from area E and one from C or D: `crAreas: ['e', 'cd']`). PM's pages show its own formulae sheet.
+- **Next**: TX or FM (the next Applied Skills papers), on the same pipeline; then AI marking of written answers.
 - **Not verified for any paper**: a real phone or Safari, and difficulty against the real exam (the owner sits
   ACCA's own specimen exam and compares).
 

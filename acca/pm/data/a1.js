@@ -491,7 +491,7 @@
       cols: ["Tangible cost", "Intangible cost", "Tangible benefit", "Intangible benefit"],
       answer: [0, 3, 2, 1],
       why: "A licence fee is a cost measured in money. Goodwill is a real but hard-to-value benefit. Staff savings can be measured in money. Staff stress and resistance are costs that are hard to value.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "a1b-07", o: "a1b", type: "mr", marks: 2, diff: 1,

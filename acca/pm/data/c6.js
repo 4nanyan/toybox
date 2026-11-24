@@ -636,7 +636,7 @@
       answer: 3,
       wrong: { 0: "Small has the best worst outcome: that is the maximin choice.", 1: "Medium's best is only 60.", 2: "Large's best of 95 is below Extra large's 110." },
       why: "Maximax takes each option's best outcome (35, 60, 95, 110) and chooses the highest: Extra large, with 110.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "c6c-02", o: "c6c", type: "mc", marks: 2, diff: 1,
@@ -646,7 +646,7 @@
       answer: 1,
       wrong: { 0: "Medium's worst outcome of 18 is below Small's 22.", 2: "Extra large has the best best outcome: that is maximax.", 3: "Large's worst outcome is a loss of 15." },
       why: "Maximin takes each option's worst outcome (22, 18, -15, -45) and chooses the highest: Small, which earns at least 22.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "c6c-03", o: "c6c", type: "mc", marks: 2, diff: 2,
@@ -669,7 +669,7 @@
         "Largest regret = 65."
       ],
       why: "Regret compares each payoff with the best payoff for the same outcome. Medium misses most if demand is strong.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "c6c-05", o: "c6c", type: "match", marks: 2, diff: 2,
@@ -765,7 +765,7 @@
         "Regret of Q = 125 - 70 = 55."
       ],
       why: "Regret is the best payoff for the outcome that happened less the option's own payoff.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "c6c-13", o: "c6c", type: "mc", marks: 2, diff: 1,
@@ -798,7 +798,7 @@
       answer: 1,
       wrong: { 0: "Small's EV of 38.0 is below Medium's 46.0.", 2: "Large's EV of 44.0 is below Medium's 46.0.", 3: "Extra large's EV is only 31.5, dragged down by the loss if demand is weak." },
       why: "EV Medium = 0.3 x 15 + 0.5 x 55 + 0.2 x 70 = 4.5 + 27.5 + 14 = 46.0, the highest of the four.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
 
     // c6d: decision trees
@@ -968,7 +968,7 @@
       answer: 0,
       wrong: { 1: "0.60 is the probability of high demand once the survey is favourable, not both together.", 2: "Probabilities along a path are multiplied, not added.", 3: "0.28 is 0.7 x 0.4, the chance of a favourable survey and low demand." },
       why: "The probability of reaching an end point is the product of the probabilities along its path: 0.7 x 0.6 = 0.42.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "c6d-15", o: "c6d", type: "mc", marks: 2, diff: 2,
@@ -1152,7 +1152,7 @@
       answer: 3,
       wrong: { 0: "77.5 is the EV of B, the best choice without information.", 1: "This is a simple average of the column bests, ignoring the probabilities.", 2: "17.5 is the value of perfect information, not the EV with it." },
       why: "Best per outcome: 120 (A), 80 (B), 100 (B). EV with perfect information = 0.25 x 120 + 0.50 x 80 + 0.25 x 100 = 30 + 40 + 25 = 95.0.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "c6e-14", o: "c6e", type: "match", marks: 2, diff: 3,

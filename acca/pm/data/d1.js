@@ -1173,7 +1173,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: a flexed budget is drawn up after the period, once the actual activity is known.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: part of a step still needs a whole extra step of cost." },
       why: "A flexed budget recalculates the flexible budget for the actual activity, so it can only be prepared once that activity is known; stepped costs take whole steps.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     // d1e: beyond budgeting
     {

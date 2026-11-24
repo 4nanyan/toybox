@@ -719,7 +719,7 @@
       answer: 3,
       wrong: { 0: "This ranks by throughput per unit (B, C, A), not per bottleneck hour.", 1: "This meets all demand, which needs 11,000 hours, more than are available.", 2: "This makes A and C to demand but leaves the last 3,000 hours unused instead of making B." },
       why: "Rank by throughput per hour: A $120, C $100, B $60. Make 20,000 A, 12,000 C and 6,000 B: $480,000 + $300,000 + $180,000 = $960,000.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "b4d-03", o: "b4d", type: "num", marks: 2, diff: 2,
@@ -846,17 +846,17 @@
     },
     {
       id: "b4d-13", o: "b4d", type: "mc", marks: 2, diff: 3,
-      stem: "Fernlea Ltd ranks its products by throughput per bottleneck hour. Product M ranks lowest, has a TPAR of 0.9 and earns positive throughput. It uses only the bottleneck hours left once the other products have met their demand, and Fernlea's factory costs will not change in the short run whether or not M is made. Which response is most appropriate in the short run?",
+      stem: "Fernlea Ltd ranks its products by throughput per bottleneck hour. Product M ranks lowest, has a TPAR of 0.9 and earns positive throughput. It uses only the bottleneck hours left once the other products have met their demand. Which response is most appropriate in the short run?",
       options: [
-        "Stop M at once, as its TPAR is below 1",
+        "Stop M at once, as a TPAR below 1 means it loses money",
         "Move M to the top of the ranking",
         "Keep making M in the hours left and work on its TPAR",
         "Make M first, as low TPAR products need more time"
       ],
       answer: 2,
       wrong: { 0: "Stopping M saves no factory cost and leaves its hours idle, so it would lose M's throughput and cut profit.", 1: "Ranking is by throughput per hour; M earns least.", 3: "Making the lowest earner first would cut total throughput." },
-      why: "With factory costs fixed and no better use for its hours, M's throughput still adds to profit. A TPAR below 1 signals that M needs action on its price, materials or bottleneck time, not that it should stop at once.",
-      rev: ["fact"]
+      why: "Factory costs are largely fixed in the short run, and with no better use for its hours, M's throughput still adds to profit. A TPAR below 1 signals that M needs action on its price, materials or bottleneck time, not that it should stop at once.",
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -890,7 +890,7 @@
           answer: [0, 2],
           wrong: { 1: "A second kiln adds capacity: that is elevating the constraint, not exploiting it.", 3: "Servicing during firing hours loses kiln time; it belongs outside them.", 4: "A price cut raises demand but gets no more output from the kiln." },
           why: "Exploiting means losing no kiln time: faulty pots are found before firing, so no kiln hours are wasted on them, and a buffer of work in front of the kiln stops it standing idle.",
-          rev: ["fact"]
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b4-01-3", type: "num", marks: 2, diff: 2,
@@ -912,7 +912,7 @@
           answer: 1,
           wrong: { 0: "This is the best profit with only the 4,800 kiln hours available, not with full demand met.", 2: "This is total throughput before the $384,000 of factory costs.", 3: "This deducts factory costs from sales revenue and leaves out materials." },
           why: "Throughput = 5,000 × $40 + 8,000 × $20 + 12,000 × $12 = $200,000 + $160,000 + $144,000 = $504,000. Profit = $504,000 − $384,000 = $120,000.",
-          rev: ["fact"]
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b4-01-5", type: "match", marks: 2, diff: 2,
@@ -926,10 +926,10 @@
           cols: ["True", "False"],
           answer: [0, 1, 1, 1],
           why: "Bowl: ($35 − $15) ÷ 0.25 = $80 a kiln hour, and $384,000 ÷ 4,800 = $80, so its TPAR is 1.00. Other resources have spare capacity, so extra hours there add nothing while the kiln limits output. Non-bottlenecks work at the kiln's pace. Throughput deducts material only.",
-          rev: ["fact"]
+          rev: ['solve', 'fact']
         }
       ],
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     }
   ]
 };

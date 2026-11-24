@@ -573,7 +573,7 @@
         "New break-even = $220,000 ÷ $20 = 11,000 units (up from 9,000)."
       ],
       why: "Higher fixed costs need more contribution to cover them, so break-even rises by $40,000 ÷ $20 = 2,000 units.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-07", o: "c2b", type: "mc", marks: 2, diff: 2,
@@ -828,7 +828,7 @@
         "New C/S ratio = $24 ÷ $75 x 100 = 32%."
       ],
       why: "A higher unit variable cost at the same price cuts contribution per $1 of sales from 40 cents to 32 cents.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-14", o: "c2c", type: "match", marks: 2, diff: 2,

@@ -813,7 +813,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: fixed costs do not change with the mix, so the objective is contribution.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: a graph has two axes, one per product." },
       why: "A graph has one axis per product, so it handles two. Fixed costs are the same whatever the mix, so they are left out of the objective: the plan with most contribution also gives most profit.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "c3c-14", o: "c3c", type: "mc", marks: 2, diff: 3,
@@ -866,7 +866,7 @@
         "Shadow price = $19,606.50 - $19,600 = $6.50."
       ],
       why: "Re-solve the binding constraints with one more hour and compare contributions; the rise is the shadow price.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "c3d-03", o: "c3d", type: "mc", marks: 2, diff: 1,
@@ -899,7 +899,7 @@
       answer: 2,
       wrong: { 0: "This is the premium above the normal rate, not the total hourly rate.", 1: "This is the normal rate, ignoring the extra contribution an hour earns.", 3: "This is the difference between the rate and the shadow price." },
       why: "Contribution already allows for the $14 rate, so an extra hour is worth $14 + $5.50 = $19.50 in total.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "c3d-06", o: "c3d", type: "mc", marks: 2, diff: 2,
@@ -959,7 +959,7 @@
         "Shadow price = $2.50 an hour."
       ],
       why: "One more hour moves the optimal corner slightly; the rise in contribution, $2.50, is the value of an extra labour hour.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "c3d-11", o: "c3d", type: "match", marks: 2, diff: 2,

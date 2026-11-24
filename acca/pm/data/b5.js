@@ -913,14 +913,14 @@
           stem: "Which change would reduce the cost of Glenrock's waste as flow cost accounting measures it?",
           options: [
             "Changing the process so that less material is lost as waste",
-            "Measuring the waste in litres instead of kilograms",
+            "Charging the waste's share of system costs to the good output instead",
             "Moving the disposal cost into the general overhead pool",
-            "Paying the waste carrier a month later than now"
+            "Valuing the lost material at its scrap value instead of its purchase cost"
           ],
           answer: 0,
-          wrong: { 1: "The unit of measurement changes the figures shown, not the cost of the waste.", 2: "The disposal cost is still paid; moving it only hides it again.", 3: "Paying later changes the timing of cash, not the cost." },
+          wrong: { 1: "Flow cost accounting charges a share of system costs to material losses; moving it to good output hides the cost, it does not reduce it.", 2: "The disposal cost is still paid; moving it only hides it again.", 3: "A lower valuation changes the figure shown, not the material actually lost." },
           why: "Each kilogram lost carries its material cost, its share of system costs and its disposal cost, so losing less material cuts all three parts of the cost of waste.",
-          rev: ["fact"]
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b5-01-3", type: "match", marks: 2, diff: 2,
@@ -961,7 +961,7 @@
           rev: ["solve", "fact"]
         }
       ],
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     }
   ]
 };
