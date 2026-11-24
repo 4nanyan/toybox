@@ -150,7 +150,7 @@
       points: [
         { h: "Shutdown", t: "Closing a segment loses its **contribution** and saves only its **avoidable fixed costs**. Apportioned costs stay and fall on the rest. Close only if the costs saved exceed the contribution lost." },
         { h: "Shutdown: other issues", t: "Effect on sales of other products, customers and staff; closure costs and redundancy; whether to close **temporarily**, keeping skills and the option to reopen." },
-        { h: "One-off contracts", t: "Accept if the price exceeds the **relevant cost**: future, incremental cash flows and opportunity costs. Ignore sunk, committed and non-cash costs such as depreciation." },
+        { h: "One-off contracts", t: "Accept if the price exceeds the **relevant cost**: future, incremental cash flows and opportunity costs. Ignore sunk, committed and non-cash costs such as depreciation, and **notional** costs such as a notional rent for owned premises." },
         { h: "Relevant costs of assets", t: "Using a machine that would otherwise be sold costs the **fall in its sale value**, plus extra running costs. Labour paid anyway is free; overtime and hired labour are not." },
         { h: "Joint products", t: "Joint products come from one process. **Joint costs** are incurred before the **split-off point** whatever is done with each product, so they are irrelevant to further processing." },
         { h: "Further processing", t: "Process further only if the **extra revenue** (value after processing - value at split-off) exceeds the **extra costs** of processing." }
@@ -210,7 +210,7 @@
       answer: 1,
       wrong: { 0: "Full cost includes fixed overheads that will be paid whether or not the item is made.", 2: "Avoidable fixed costs and opportunity costs also count, not only variable cost.", 3: "Competitors' costs do not change what this business saves by buying." },
       why: "The relevant cost of making is what the business would save by not making: variable cost, avoidable fixed costs and any opportunity cost.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c5a-02", o: "c5a", type: "mr", marks: 2, diff: 2,
@@ -225,7 +225,7 @@
       answer: [0, 1],
       wrong: { 2: "Turning fixed costs into variable ones is a benefit of buying in, not a risk.", 3: "Specialist expertise is a benefit of using a supplier.", 4: "More management time for the core business is a benefit." },
       why: "Buying in makes production depend on the supplier's reliability and, over time, removes the in-house ability to make the item, making the change hard to reverse.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c5a-03", o: "c5a", type: "mc", marks: 2, diff: 2,
@@ -239,7 +239,7 @@
       answer: 2,
       wrong: { 0: "Price rises are a risk, but the saving is a small matter next to losing the secret.", 1: "Equipment already bought is a sunk cost and is no reason in itself.", 3: "A cheaper supplier would favour buying, not making." },
       why: "The recipe is Tullamere's core competence and competitive advantage. Sharing it with a supplier risks losing it, which outweighs a 10% saving.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c5a-04", o: "c5a", type: "match", marks: 2, diff: 2,
@@ -253,7 +253,7 @@
       cols: ["Make", "Buy"],
       answer: [0, 1, 1, 0],
       why: "Spare capacity makes in-house work cheap, and safety-critical quality is best controlled directly. Routine items and swinging demand suit a specialist supplier who can absorb the peaks.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c5a-05", o: "c5a", type: "mc", marks: 2, diff: 2,
@@ -262,7 +262,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: with spare capacity no other work is given up, so there is no opportunity cost.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct: unavoidable overheads are the same either way." },
       why: "An opportunity cost arises only when capacity is full. Overheads that continue whatever is decided do not affect the choice.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c5a-06", o: "c5a", type: "mc", marks: 2, diff: 2,
@@ -276,7 +276,7 @@
       answer: 2,
       wrong: { 0: "Providers often have skills and technology the business lacks.", 1: "Paying per unit turns some fixed costs into variable costs.", 3: "Managers no longer run the activity day to day." },
       why: "Outsourcing usually means less direct control: the work is done in another firm's premises under its management, guided only by the contract.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c5a-07", o: "c5a", type: "mc", marks: 2, diff: 2,
@@ -290,7 +290,7 @@
       answer: 0,
       wrong: { 1: "The contribution is a future benefit, not a cost already spent.", 2: "It changes with the decision, so it is relevant even though it is another product.", 3: "It is a contribution given up, not an overhead to share out." },
       why: "With capacity full, making the bracket stops the machines earning that contribution. It is added to the cost of making.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c5a-08", o: "c5a", type: "mr", marks: 2, diff: 2,
@@ -305,7 +305,7 @@
       answer: [0, 1],
       wrong: { 2: "Book depreciation does not change the decision.", 3: "Last year's material cost is history; future costs matter.", 4: "Apportionment of head office costs does not change with the decision." },
       why: "A supplier that fails financially or cannot meet the standard would disrupt Fallowmere's production. Both are central non-financial checks.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c5a-09", o: "c5a", type: "mc", marks: 2, diff: 2,
@@ -319,7 +319,7 @@
       answer: 3,
       wrong: { 0: "The book value of machines does not affect remaining staff.", 1: "Delivery charges are a cost issue, not a staff issue.", 2: "Material cost is now the supplier's concern." },
       why: "Redundancies often worry the staff who stay that they will be next, which can cut morale and productivity. Good communication is needed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c5a-10", o: "c5a", type: "match", marks: 2, diff: 2,
@@ -333,7 +333,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Paying per unit makes costs flex. Skills and equipment once lost are slow to rebuild. Quality, control and risk can outweigh small savings. Avoidable costs and opportunity costs decide the profit effect, not the price alone.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c5a-11", o: "c5a", type: "mc", marks: 2, diff: 3,
@@ -347,7 +347,7 @@
       answer: 0,
       wrong: { 1: "Economies of scale would lower the price, not raise it.", 2: "The original costs may have been right; the risk was in the dependence that followed.", 3: "Buying in tends to turn fixed costs into variable costs, not the reverse." },
       why: "With its own line closed and no other supplier nearby, Brennick has little bargaining power. Dependence on one supplier is a key risk of buying in.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c5a-12", o: "c5a", type: "mc", marks: 2, diff: 2,
@@ -361,7 +361,7 @@
       answer: 3,
       wrong: { 0: "Catering is routine and non-core.", 1: "Delivery is a support activity many firms outsource to specialists.", 2: "Cleaning is routine and easily bought in." },
       why: "Activities that give competitive advantage should stay in-house; non-core support activities are the natural ones to outsource.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c5a-13", o: "c5a", type: "mc", marks: 2, diff: 2,
@@ -370,7 +370,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: service level agreements set such standards.", 1: "Statement 1 is also correct: data in a provider's hands may be misused or lost.", 3: "Both statements are correct." },
       why: "Data held by a provider is harder to protect, and a well-written contract or service level agreement reduces, though does not remove, quality and delivery risk.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c5a-14", o: "c5a", type: "mc", marks: 2, diff: 2,
@@ -384,7 +384,7 @@
       answer: 2,
       wrong: { 0: "Material would no longer be bought if the component were bought in.", 1: "The supervisor's salary is avoided by buying, so it is relevant.", 3: "Inspection is an extra cost of buying in, so it is relevant." },
       why: "The factory rent is paid whatever is decided; an apportioned share of it does not change, so it is not relevant.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c5a-15", o: "c5a", type: "mc", marks: 2, diff: 3,
@@ -398,7 +398,7 @@
       answer: 2,
       wrong: { 0: "A saving under 1% may not justify the risk of an untried supplier.", 1: "Buying in is not always riskier; it depends on the supplier and the item.", 3: "Once in-house capacity is gone, reversing the decision is slow and costly." },
       why: "The saving is under 1% of cost, while an untested supplier could disrupt production. The non-financial risks must be weighed against the figures.",
-      rev: []
+      rev: ["solve", "fact"]
     },
 
     // c5b: the cost of making compared with the cost of buying
@@ -412,7 +412,7 @@
         "Fall in profit = 10,000 x $2 = $20,000."
       ],
       why: "Only the variable costs are saved by buying in. Against the $21 full cost buying looks cheaper, but the fixed overhead would still be paid.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c5b-02", o: "c5b", type: "mc", marks: 2, diff: 2,
@@ -421,7 +421,7 @@
       answer: 0,
       wrong: { 1: "This leaves out the supervisor's salary, which buying in would save.", 2: "This counts the salary saved but ignores the extra $3 a unit paid to the supplier.", 3: "The saving is right, but it comes from buying, not making." },
       why: "Making costs 8,000 x 15 + 30,000 = $150,000; buying costs 8,000 x 18 = $144,000. Buying saves $6,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c5b-03", o: "c5b", type: "mc", marks: 2, diff: 1,
@@ -435,7 +435,7 @@
       answer: 1,
       wrong: { 0: "Most fixed overheads continue whatever is decided.", 2: "An apportionment shares out costs that will be paid anyway.", 3: "Fixed costs that stop if the item is bought in are relevant." },
       why: "A fixed cost is relevant only if the decision changes it: for example a supervisor or a machine lease that would end if the item were bought in.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c5b-04", o: "c5b", type: "num", marks: 2, diff: 2,
@@ -446,7 +446,7 @@
         "Highest price = 280,000 ÷ 20,000 = $14.00 a unit."
       ],
       why: "Buying saves the variable cost and the avoidable fixed cost, $14 a unit in all. Above $14, buying costs more than it saves.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c5b-05", o: "c5b", type: "mc", marks: 2, diff: 3,
@@ -460,7 +460,7 @@
       answer: 1,
       wrong: { 0: "This ignores the $25,000 of contribution given up by making.", 2: "The saving is $5,000, but from buying, not making.", 3: "This counts the contribution gained but not the extra $4 a unit paid to the supplier." },
       why: "Making costs 5,000 x 9 + 25,000 opportunity cost = $70,000; buying costs 5,000 x 13 = $65,000. Buying saves $5,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c5b-06", o: "c5b", type: "mc", marks: 2, diff: 3,
@@ -475,7 +475,7 @@
       answer: 3,
       wrong: { 0: "A higher price is a reason not to buy it.", 1: "The variable cost alone ignores the buy-in price and the hours saved.", 2: "P saves more hours per unit, but at $3 extra cost per hour saved against Q's $2." },
       why: "Extra cost of buying per skilled hour saved: P (26 - 20) ÷ 2 = $3; Q (18 - 15) ÷ 1.5 = $2. Buy Q first, as it frees hours most cheaply.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c5b-07", o: "c5b", type: "match", marks: 2, diff: 2,
@@ -489,7 +489,7 @@
       cols: ["Relevant", "Not relevant"],
       answer: [0, 0, 1, 1],
       why: "Material and the cancellable lease would stop if the component were bought in. Insurance and building depreciation continue whatever is decided.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c5b-08", o: "c5b", type: "mr", marks: 2, diff: 2,
@@ -504,22 +504,22 @@
       answer: [0, 2],
       wrong: { 1: "Spare capacity has no other use, so making is cheap and buying less attractive.", 3: "Extra charges raise the cost of buying.", 4: "Continuing overheads are not saved by buying, so they do not help the case." },
       why: "An avoidable fixed cost and an opportunity cost on freed capacity both add to what buying in saves.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c5b-09", o: "c5b", type: "num", marks: 2, diff: 3,
-      stem: "Rathvelly Ltd needs 1,000 units of component P and 2,000 units of component Q next month (data below), and has only 3,500 skilled labour hours. It will buy in whatever it cannot make, in the cheapest way. What is the total cost of meeting its needs? Give your answer to the nearest $.",
-      table: { caption: "Rathvelly Ltd: components", head: ["Per unit", "P", "Q"], rows: [["Variable cost of making", "$20", "$15"], ["Price to buy in", "$26", "$18"], ["Skilled labour hours to make", "2", "1.5"]] },
-      answer: { value: 53000, dp: 0, unit: "$" },
+      stem: "Corriemuir Ltd needs 1,000 units of component R and 2,000 units of component S next month (data below), and has only 3,800 skilled labour hours. It will buy in whatever it cannot make, in the cheapest way. What is the total cost of meeting its needs? Give your answer to the nearest $.",
+      table: { caption: "Corriemuir Ltd: components", head: ["Per unit", "R", "S"], rows: [["Variable cost of making", "$30", "$12"], ["Price to buy in", "$36", "$16"], ["Skilled labour hours to make", "3", "1"]] },
+      answer: { value: 56400, dp: 0, unit: "$" },
       steps: [
-        "Hours to make everything = 1,000 x 2 + 2,000 x 1.5 = 5,000; shortage = 1,500 hours.",
-        "Extra cost per hour saved: P $3, Q $2, so buy Q first.",
-        "Q to buy = 1,500 ÷ 1.5 = 1,000 units.",
-        "Cost = P made 1,000 x 20 + Q made 1,000 x 15 + Q bought 1,000 x 18.",
-        "= 20,000 + 15,000 + 18,000 = $53,000."
+        "Hours to make everything = 1,000 x 3 + 2,000 x 1 = 5,000; shortage = 1,200 hours.",
+        "Extra cost of buying per hour saved: R (36 - 30) ÷ 3 = $2; S (16 - 12) ÷ 1 = $4, so buy R first.",
+        "R to buy = 1,200 ÷ 3 = 400 units.",
+        "Cost = R made 600 x 30 + R bought 400 x 36 + S made 2,000 x 12.",
+        "= 18,000 + 14,400 + 24,000 = $56,400."
       ],
-      why: "Buying Q frees hours at $2 each against P's $3. Buying 750 units of P instead would cost $54,500.",
-      rev: []
+      why: "Buying R frees hours at $2 each against S's $4, though R costs more extra per unit ($6 against $4). Buying 1,200 units of S instead would cost $58,800.",
+      rev: ["fact"]
     },
     {
       id: "c5b-10", o: "c5b", type: "mc", marks: 2, diff: 2,
@@ -528,7 +528,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: with full capacity an opportunity cost is added.", 1: "Statement 1 is also correct: above that price, buying costs more than it saves.", 3: "Both statements are correct." },
       why: "Buying saves the relevant cost of making, so that is the most worth paying. With capacity full, making also costs the contribution given up.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c5b-11", o: "c5b", type: "num", marks: 2, diff: 2,
@@ -540,7 +540,7 @@
         "Making is cheaper by 66,000 - 64,000 = $2,000."
       ],
       why: "Making costs its variable cost and the avoidable fixed cost; the supplier's total is $2,000 higher.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c5b-12", o: "c5b", type: "mc", marks: 2, diff: 3,
@@ -554,7 +554,7 @@
       answer: 0,
       wrong: { 1: "This leaves out the one-off redundancy payment.", 2: "This ignores the technician's salary saved.", 3: "The size is right, but buying costs more in the first year." },
       why: "Make: 50,000 + 20,000 = $70,000. Buy: 65,000 + 8,000 redundancy = $73,000. In year one profit falls by $3,000; later years save $5,000 a year.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c5b-13", o: "c5b", type: "mc", marks: 2, diff: 2,
@@ -568,7 +568,7 @@
       answer: 1,
       wrong: { 0: "This compares with full cost, which includes overhead that stays.", 2: "None of the overhead is saved, so none of it should be counted.", 3: "A standard cost card shows cost, not profit." },
       why: "The relevant cost of making is 8.10 - 1.40 = $6.70 a unit, below the $7.50 quote, so making is cheaper.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c5b-14", o: "c5b", type: "mc", marks: 2, diff: 2,
@@ -582,7 +582,7 @@
       answer: 3,
       wrong: { 0: "The price is the main cost of buying.", 1: "Delivery is paid only if the component is bought in.", 2: "Inspection arises only from buying in." },
       why: "Overhead that continues whatever is decided is the same in both cases, so it does not affect the comparison.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c5b-15", o: "c5b", type: "match", marks: 2, diff: 3,
@@ -592,7 +592,7 @@
       cols: ["Make", "Buy"],
       answer: [1, 0, 0, 1],
       why: "Relevant cost of making: A $10 > $9.50, buy; B $12 < $14, make; C $5 < $6.50, make; D $24 > $23, buy. Unavoidable fixed cost is ignored.",
-      rev: []
+      rev: ["solve", "fact"]
     },
 
     // c5c: in-house or outsourced
@@ -606,16 +606,16 @@
         "Annual saving = 90,000 - 70,000 = $20,000."
       ],
       why: "Only the in-house costs that would stop are saved. Apportioned office costs continue, and the manager's time adds no cost.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c5c-02", o: "c5c", type: "mc", marks: 2, diff: 2,
-      stem: "Outsourcing Bellamont's payroll would save $20,000 a year of running costs, but the three payroll staff would receive one-off redundancy payments totalling $15,000 in the first year. What is the net saving in the first year?",
-      options: ["$35,000", "$20,000", "$5,000", "$15,000"],
+      stem: "Outsourcing Dorrington Ltd's IT help desk would save $26,000 a year of running costs, but the help desk staff would receive one-off redundancy payments totalling $19,000 in the first year. What is the net saving in the first year?",
+      options: ["$45,000", "$26,000", "$7,000", "$19,000"],
       answer: 2,
       wrong: { 0: "Redundancy is a cost of outsourcing, so it is deducted, not added.", 1: "This ignores the redundancy payments.", 3: "This is the redundancy cost, not the net saving." },
-      why: "The one-off redundancy cost falls in the first year: 20,000 - 15,000 = $5,000. Later years save the full $20,000.",
-      rev: []
+      why: "The one-off redundancy cost falls in the first year: 26,000 - 19,000 = $7,000. Later years save the full $26,000.",
+      rev: ["fact"]
     },
     {
       id: "c5c-03", o: "c5c", type: "mr", marks: 2, diff: 2,
@@ -630,7 +630,7 @@
       answer: [0, 1],
       wrong: { 2: "Specialist equipment is a benefit, not a risk.", 3: "Easier forecasting is a benefit of a fixed-fee contract.", 4: "More management time is a benefit." },
       why: "A contractor paid a fixed fee may cut quality, and once the council's own team is gone, taking the service back is slow and expensive.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c5c-04", o: "c5c", type: "match", marks: 2, diff: 2,
@@ -644,7 +644,7 @@
       cols: ["In-house", "Outsourcing"],
       answer: [0, 1, 0, 1],
       why: "Keeping work in-house keeps control and confidentiality; outsourcing brings a specialist's scale and turns fixed costs into costs that flex with volume.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c5c-05", o: "c5c", type: "mc", marks: 2, diff: 2,
@@ -658,7 +658,7 @@
       answer: 3,
       wrong: { 0: "Falling prices would make outsourcing more attractive, not less.", 1: "Outsourcing does not always raise costs; it depends on the contract and provider.", 2: "A 15% saving is quite plausible from a specialist with scale." },
       why: "The advice line is what sets Tidewell apart. Handing it to a firm without that expertise risks the service quality on which its reputation rests.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c5c-06", o: "c5c", type: "num", marks: 2, diff: 2,
@@ -670,7 +670,7 @@
         "Saving = 122,000 - 105,000 = $17,000."
       ],
       why: "The supervisor's salary is paid in either case, so it is not relevant; the saving is the cleaners' pay and materials less the fee.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c5c-07", o: "c5c", type: "mc", marks: 2, diff: 2,
@@ -684,7 +684,7 @@
       answer: 1,
       wrong: { 0: "Staff salaries are the obvious cost saved and are rarely forgotten.", 2: "Licences for the in-house desk are a clear cost saved.", 3: "Dedicated hardware is a visible in-house cost." },
       why: "Managing a contract takes staff time: checking service levels, handling disputes and renewing the contract. It is a real cost of outsourcing.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c5c-08", o: "c5c", type: "mc", marks: 2, diff: 2,
@@ -693,7 +693,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: an agreement reduces the risk and gives remedies, but cannot remove it.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct: a fee per unit of work flexes with volume." },
       why: "Contracts set standards and penalties, but the provider can still fail. Paying for work done, instead of keeping a team, makes costs vary with volume.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c5c-09", o: "c5c", type: "mc", marks: 2, diff: 1,
@@ -707,7 +707,7 @@
       answer: 3,
       wrong: { 0: "Cleaning is routine and non-core.", 1: "Catering is a routine support activity.", 2: "Payroll is routine and widely outsourced." },
       why: "Drug research is core, confidential and the source of future advantage; it should stay under the company's control.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c5c-10", o: "c5c", type: "num", marks: 2, diff: 2,
@@ -719,7 +719,7 @@
         "Highest fee = 150,000 - 12,000 = $138,000."
       ],
       why: "The fee plus the monitoring cost must not exceed the costs saved, so the fee can be at most $138,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c5c-11", o: "c5c", type: "mc", marks: 2, diff: 2,
@@ -733,7 +733,7 @@
       answer: 3,
       wrong: { 0: "Late news breeds rumour and distrust among those who move and those who stay.", 1: "Price alone ignores how the contractor treats transferred staff and service quality.", 2: "Pay cuts would damage morale further." },
       why: "Outsourcing unsettles staff. Early, honest consultation keeps morale and goodwill and reduces disruption during the handover.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c5c-12", o: "c5c", type: "match", marks: 2, diff: 2,
@@ -747,7 +747,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "Apportioned costs usually continue. Redundancy is caused by the decision. Renewal prices can rise once the business depends on the provider. Quality may rise or fall.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c5c-13", o: "c5c", type: "mc", marks: 2, diff: 2,
@@ -761,7 +761,7 @@
       answer: 2,
       wrong: { 0: "Freeing management time is a main reason to outsource.", 1: "Specialist skills are a common benefit.", 3: "Paying per unit of work makes costs flex with volume." },
       why: "Outsourcing hands day-to-day control to the provider; the business keeps only the control the contract gives it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c5c-14", o: "c5c", type: "mc", marks: 2, diff: 2,
@@ -775,7 +775,7 @@
       answer: 0,
       wrong: { 1: "Core activities that give advantage are best kept in-house.", 2: "Confidential, hard-to-specify work is hard to contract out safely.", 3: "Staff with spare time can do the work at little extra cost in-house." },
       why: "Routine, easily specified activities that specialists do at scale are the classic candidates for outsourcing.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c5c-15", o: "c5c", type: "num", marks: 2, diff: 3,
@@ -787,7 +787,7 @@
         "Less the one-off lease cost = 45,000 - 20,000 = $25,000."
       ],
       why: "Recurring savings are compared over the contract's life against the one-off cost of the change.",
-      rev: []
+      rev: ["solve", "fact"]
     },
 
     // c5d: shutdown, one-off contracts and further processing
@@ -802,7 +802,7 @@
         "Change in profit = -170,000 + 135,000 = -$35,000: a fall of $35,000."
       ],
       why: "The division earns $35,000 more contribution than its own avoidable costs. Its reported loss comes from the apportioned head office costs, which closure would not save.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c5d-02", o: "c5d", type: "mc", marks: 2, diff: 1,
@@ -816,7 +816,7 @@
       answer: 1,
       wrong: { 0: "A loss after apportioned overheads may still hide a positive net contribution to the company.", 2: "Falling revenue alone does not show whether closing would raise profit.", 3: "A positive contribution may still be smaller than the costs closure saves." },
       why: "Closure gives up the segment's contribution and saves its avoidable fixed costs. It raises profit only if the saving is the larger.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c5d-03", o: "c5d", type: "num", marks: 2, diff: 2,
@@ -828,7 +828,7 @@
         "Change in profit = 10,000 - 13,500 = -$3,500: a fall of $3,500."
       ],
       why: "Further processing adds $10,000 of revenue for $13,500 of extra cost, so X should be sold at the split-off point.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c5d-04", o: "c5d", type: "mc", marks: 2, diff: 2,
@@ -842,7 +842,7 @@
       answer: 3,
       wrong: { 0: "Any apportionment shares out a cost that does not change with the decision.", 1: "The basis of apportionment does not matter: the joint costs are the same either way.", 2: "Joint costs arise before the split-off point, not in further processing." },
       why: "Joint costs are incurred before the split-off point whether or not a product is processed further, so they are not relevant to that decision.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c5d-05", o: "c5d", type: "mc", marks: 2, diff: 2,
@@ -851,7 +851,7 @@
       answer: 0,
       wrong: { 1: "This charges all 200 hours at the basic rate, though 120 are paid anyway.", 2: "This charges the 80 overtime hours at the basic rate, not time and a half.", 3: "This charges only the overtime premium; the whole overtime payment is extra." },
       why: "The 120 idle hours cost nothing extra. The other 80 hours are paid only because of the contract: 80 x $21 = $1,680.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c5d-06", o: "c5d", type: "mr", marks: 2, diff: 2,
@@ -866,7 +866,7 @@
       answer: [0, 2],
       wrong: { 1: "High apportioned overheads make the division look worse but stay whatever is decided.", 3: "Depreciation already charged is irrelevant to the decision.", 4: "A reported loss is the reason closure was suggested, not a reason to keep it." },
       why: "Repairs may support sales of other products, and growing demand may make the division profitable soon. Both are wider factors beyond the short-term figures.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c5d-07", o: "c5d", type: "match", marks: 2, diff: 2,
@@ -880,7 +880,7 @@
       cols: ["Relevant", "Not relevant"],
       answer: [0, 1, 0, 1],
       why: "The rent saved and the contribution lost change with closure. Head office costs stay, and van depreciation continues, as the vans are kept and moved.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c5d-08", o: "c5d", type: "num", marks: 2, diff: 3,
@@ -894,7 +894,7 @@
         "Gain = 5,500 - 4,800 = $700."
       ],
       why: "Only future cash flows caused by the job count: replacement cost for regularly used material, the hire charge and new material.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c5d-09", o: "c5d", type: "mc", marks: 2, diff: 2,
@@ -903,7 +903,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: closure pays if the avoidable fixed costs exceed the contribution.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct: shared costs are not saved, so others carry them." },
       why: "A positive contribution may be outweighed by large avoidable fixed costs, so statement 1 is too strong. Apportioned costs remain and are shared by the rest.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c5d-10", o: "c5d", type: "num", marks: 2, diff: 1,
@@ -915,7 +915,7 @@
         "Monthly gain = 8,000 x 0.40 = $3,200."
       ],
       why: "Further processing pays because the extra revenue ($1.30 a litre) exceeds the extra cost ($0.90 a litre). Joint costs are irrelevant.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c5d-11", o: "c5d", type: "mc", marks: 2, diff: 2,
@@ -929,7 +929,7 @@
       answer: 1,
       wrong: { 0: "Depreciation is not a cash flow and does not change with a temporary closure.", 2: "Apportioned head office costs continue whether or not the shop opens.", 3: "The price paid for the skis is sunk." },
       why: "A temporary shutdown saves summer running costs but adds the costs of shutting down and starting up again; both must be weighed against the contribution lost.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c5d-12", o: "c5d", type: "mc", marks: 2, diff: 3,
@@ -943,7 +943,7 @@
       answer: 0,
       wrong: { 1: "The share of joint cost does not change the extra revenue or extra cost of processing.", 2: "Carrying more joint cost on paper does not make processing A any less worthwhile.", 3: "Reported product profit depends on the method, but the decision does not." },
       why: "The method changes each product's reported profit, but the joint costs are the same in total and are incurred anyway, so the decision is unchanged.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c5d-13", o: "c5d", type: "mc", marks: 2, diff: 3,
@@ -952,7 +952,7 @@
       answer: 0,
       wrong: { 1: "This is the whole sale value now; the business still gets $3,500 later.", 2: "Book value is an accounting figure, not a cash flow.", 3: "Depreciation is not a cash flow." },
       why: "Using the machine means selling it later for $3,500 instead of now for $5,000: the fall in sale value of $1,500 is the relevant cost.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c5d-14", o: "c5d", type: "match", marks: 2, diff: 2,
@@ -966,7 +966,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 1, 0],
       why: "Notional costs involve no cash and are ignored. Committed costs will be paid anyway. Joint costs are incurred before the split-off point whatever is decided. Idle paid labour costs nothing extra.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c5d-15", o: "c5d", type: "mc", marks: 2, diff: 2,
@@ -980,7 +980,7 @@
       answer: 3,
       wrong: { 0: "Overtime is an extra cash cost caused by the contract.", 1: "The tool is bought only because of the contract.", 2: "Lost contribution is an opportunity cost of the contract." },
       why: "Research already paid for is a sunk cost: it cannot be recovered whatever is decided, so it is ignored.",
-      rev: []
+      rev: ["solve", "fact"]
     },
 
   ],
@@ -1000,7 +1000,7 @@
             "Relevant cost of making = 280,000 + 60,000 = $340,000."
           ],
           why: "The relevant cost of making is what buying in would save: the variable costs and the fixed costs that would stop.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-c5-01-2", type: "mc", marks: 2, diff: 2,
@@ -1009,7 +1009,7 @@
           answer: 0,
           wrong: { 1: "This compares the price with variable cost only, ignoring the $60,000 of fixed overhead saved.", 2: "This compares the price with full cost, as if all $120,000 of overhead were saved.", 3: "The size is right but the direction is wrong: buying costs $330,000 against $340,000." },
           why: "Buying costs 20,000 x $16.50 = $330,000 against a relevant cost of making of $340,000, so profit rises by $10,000.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-c5-01-3", type: "num", marks: 2, diff: 2,
@@ -1020,7 +1020,7 @@
             "Highest price = 340,000 ÷ 20,000 = $17.00."
           ],
           why: "Per unit, buying saves $14 of variable cost and $3 of avoidable fixed overhead, so any price up to $17.00 leaves profit no lower.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-c5-01-4", type: "mc", marks: 2, diff: 3,
@@ -1029,7 +1029,7 @@
           answer: 2,
           wrong: { 0: "This counts the rent only, leaving out the $10,000 saved on making G.", 1: "This deducts the rent instead of adding it.", 3: "This adds the rent to a saving worked against full cost ($70,000)." },
           why: "The rent is an extra benefit of buying in (an opportunity cost of making): $10,000 saving + $15,000 rent = $25,000.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-c5-01-5", type: "mr", marks: 2, diff: 2,
@@ -1044,10 +1044,10 @@
           answer: [0, 2],
           wrong: { 1: "Van colour has no bearing on the decision.", 3: "Past depreciation is not a future cash flow or a non-financial risk.", 4: "Absorbed factory overhead continues either way and is a cost figure, not a non-financial issue." },
           why: "Late deliveries would stop bicycle production, and after two years Pollardine may depend on Gearwell with no in-house capacity, facing price rises on renewal.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     }
   ]
 };

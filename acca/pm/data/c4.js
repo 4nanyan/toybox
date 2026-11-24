@@ -201,7 +201,7 @@
         { h: "Lower prices", t: "If more is sold only at a lower price, the lower price usually applies to **every** unit, so the revenue lost on existing sales counts against the extra units." },
         { h: "Costs that step up", t: "Volume may need an extra machine, supervisor or shift: a **stepped fixed cost**. Count it in full when the extra output needs it; a part-used step can still pay off later." },
         { h: "Costs that change rate", t: "Overtime premiums, a dearer second supplier or a volume discount change the cost of the extra units; spare capacity already paid for costs nothing extra." },
-        { h: "Not relevant", t: "Sunk costs, depreciation of existing assets and fixed overheads that are only **reallocated** do not change with the decision and are ignored." },
+        { h: "Not relevant", t: "Sunk and **committed** costs, depreciation of existing assets and **reallocated** overheads do not change, so are ignored. But extra wear that brings forward a machine's replacement is a real cost of the output." },
         { h: "Other factors", t: "Can the market take the volume? Will existing customers demand the lower price? Will quality, staff or machines suffer? Is the extra demand lasting or one-off?" }
       ],
       visual: {
@@ -359,7 +359,7 @@
       answer: 3,
       wrong: { 0: "There are hundreds of sellers, not one.", 1: "An oligopoly has a few large sellers, not hundreds of small ones.", 2: "The wheat is identical, so there is no brand to differentiate it." },
       why: "Many sellers of an identical product, traded on an open exchange, is perfect competition: each farm takes the market price.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4a-02", o: "c4a", type: "mc", marks: 2, diff: 2,
@@ -373,7 +373,7 @@
       answer: 3,
       wrong: { 0: "Rivals do not follow a rise, so the firm that raises its price loses customers.", 1: "In an oligopoly each firm must allow for its rivals' reactions.", 2: "Cuts are matched and rises lose sales, so firms avoid changing price." },
       why: "In an oligopoly a cut is matched (so it wins little share) and a rise is not (so it loses share). Neither pays, so prices tend to stick.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4a-03", o: "c4a", type: "mr", marks: 2, diff: 2,
@@ -388,7 +388,7 @@
       answer: [1, 3],
       wrong: { 0: "Close substitutes make demand elastic: customers switch when price rises.", 2: "Customers notice and resist price rises on items that take much of their income.", 4: "Cheaper similar products draw customers away if the price rises." },
       why: "A strong brand image and a habit-bought necessity both make demand inelastic, so a higher price loses few sales.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4a-04", o: "c4a", type: "match", marks: 2, diff: 2,
@@ -402,7 +402,7 @@
       cols: ["Introduction", "Growth", "Maturity", "Decline"],
       answer: [2, 0, 3, 1],
       why: "With no rivals at introduction a high price can be charged; growth brings entrants; maturity brings price competition; in decline prices are cut to clear demand.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4a-05", o: "c4a", type: "mc", marks: 2, diff: 2,
@@ -416,7 +416,7 @@
       answer: 2,
       wrong: { 0: "Depreciation does not change with the price decision.", 1: "What was paid for inventory already held is a sunk cost.", 3: "An apportionment of fixed costs does not change with the price." },
       why: "Whether the rise adds profit depends mainly on price elasticity: if demand is elastic, lost sales may outweigh the higher price per oven.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4a-06", o: "c4a", type: "mc", marks: 2, diff: 2,
@@ -425,21 +425,16 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: a monopoly still faces a falling demand curve, and may be regulated.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct: identical products mean customers buy from cheaper sellers." },
       why: "A monopoly can choose its price but sells less at a higher price. In perfect competition buyers can get the same product elsewhere at the market price.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
-      id: "c4a-07", o: "c4a", type: "mc", marks: 2, diff: 1,
-      stem: "Arlesby Games sells a console at a low price and earns most of its profit on games, which work only on that console. Which factor is it using in setting the console's price?",
-      options: [
-        "Price elasticity of the console alone",
-        "The prices of competitors' consoles only",
-        "The link with a complementary product",
-        "The inflation rate in its home market"
-      ],
-      answer: 2,
-      wrong: { 0: "The console's price is set with an eye on game sales, not on its own demand alone.", 1: "Rivals matter, but the low price is chosen to drive sales of the games.", 3: "Inflation is not what drives a low console price here." },
-      why: "Games are complements of the console: a cheap console builds a base of owners who then buy high-margin games.",
-      rev: []
+      id: "c4a-07", o: "c4a", type: "mc", marks: 2, diff: 2,
+      stem: "Over the past year Arlesby Games' wage and material costs have risen by 9%, rivals have raised their prices by about the same, and its customers' pay has risen by only 3%. Which statement best describes how inflation bears on Arlesby's prices?",
+      options: ["It can pass on some of the rise, but real incomes have fallen", "It must hold its prices, as inflation affects costs only", "It should raise prices by 12%, its cost rise plus pay growth", "It can raise prices by 9% with no effect on its sales"],
+      answer: 0,
+      wrong: { 1: "Inflation also lifts rivals' prices and changes what customers can afford, not only costs.", 2: "Adding the two rates means nothing: slower pay growth limits a rise, it does not add to it.", 3: "Customers' pay has risen less than prices, so a 9% rise is likely to cut sales." },
+      why: "Rising costs and rivals' rises make room for a higher price, but customers' pay has grown more slowly than prices, so their real income has fallen and demand may weaken.",
+      rev: ["fact"]
     },
     {
       id: "c4a-08", o: "c4a", type: "match", marks: 2, diff: 2,
@@ -453,7 +448,7 @@
       cols: ["Up", "Down"],
       answer: [0, 1, 0, 1],
       why: "Higher incomes and a better reputation raise what customers will pay. A cheaper rival and a cheaper substitute pull customers away, pushing price down.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4a-09", o: "c4a", type: "mc", marks: 2, diff: 2,
@@ -467,7 +462,7 @@
       answer: 3,
       wrong: { 0: "The patent means there are no rival makers of the same drug.", 1: "Material cost is a floor, not the limit on a protected product's price.", 2: "Packaging is a minor cost and sets no limit." },
       why: "A patent gives a temporary monopoly. Price is then limited by what buyers can afford, and by regulation and public opinion about a life-saving product.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4a-10", o: "c4a", type: "mc", marks: 2, diff: 2,
@@ -481,7 +476,7 @@
       answer: 3,
       wrong: { 0: "Elasticity decides how sales react to price, a central factor.", 1: "Rivals' prices and reactions limit what can be charged.", 2: "Objectives shape the strategy: a share target means a lower price." },
       why: "Past development spending is sunk: it cannot be changed and does not alter what customers will pay. Pricing looks at demand, rivals, future costs and aims.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4a-11", o: "c4a", type: "mr", marks: 2, diff: 2,
@@ -496,7 +491,7 @@
       answer: [0, 2],
       wrong: { 1: "Packaging colour does not limit the trade price.", 3: "Depreciation policy is an accounting choice, not a limit on price.", 4: "Design cost is sunk and does not set what the chain will pay." },
       why: "An intermediary must earn its own margin, and shoppers compare tools on the shelf. Both cap the price Thornvale can charge the chain.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4a-12", o: "c4a", type: "mc", marks: 2, diff: 2,
@@ -510,7 +505,7 @@
       answer: 2,
       wrong: { 0: "Price discrimination is one seller charging groups different prices, not rivals agreeing a price.", 1: "Penetration means a low price; this agreement keeps prices high.", 3: "Nothing here makes the service better; the price is propped up by agreement." },
       why: "Rivals agreeing their prices is a cartel, and competition law forbids it. Law and regulation are among the limits on price.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4a-13", o: "c4a", type: "match", marks: 2, diff: 2,
@@ -524,7 +519,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Variable cost is the short-run floor. Inflation also changes incomes and rivals' prices. A share objective points to lower prices. Demand, not cost, sets the ceiling.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4a-14", o: "c4a", type: "mc", marks: 2, diff: 3,
@@ -538,7 +533,7 @@
       answer: 0,
       wrong: { 1: "A stronger home currency makes exports dearer for foreign buyers, not cheaper.", 2: "Customers pay in their currency, so the same home price now costs them more.", 3: "Its own costs, in home currency, are not raised by the exchange rate." },
       why: "Foreign customers now need 15% more of their currency for the same machine, so demand falls unless Dunmorrow cuts its home-currency price.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4a-15", o: "c4a", type: "mc", marks: 2, diff: 2,
@@ -547,7 +542,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: a strong reputation for quality supports a premium price.", 1: "Statement 1 is also correct: substitutes make demand more elastic.", 3: "Both statements are correct." },
       why: "Substitutes make customers quick to switch, limiting price rises; quality and image make them willing to pay more. Both shape price.",
-      rev: []
+      rev: ["solve", "fact"]
     },
 
     // c4b: price elasticity of demand
@@ -561,7 +556,7 @@
         "PED = 15% ÷ 10% = 1.50, ignoring the sign."
       ],
       why: "PED is the percentage change in quantity divided by the percentage change in price. At 1.50, demand for the kettle is elastic.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4b-02", o: "c4b", type: "mc", marks: 2, diff: 2,
@@ -570,7 +565,7 @@
       answer: 1,
       wrong: { 0: "This divides the price change by the PED (5% ÷ 0.6 = 8.3% fall) instead of multiplying.", 2: "This applies the higher price to the old volume, ignoring the fall in demand.", 3: "This lets demand rise by 3% when the price rises, the wrong direction." },
       why: "Quantity falls by 0.6 x 5% = 3%, to 9,700 units. Revenue = 9,700 x $21 = $203,700, up from $200,000, as expected with inelastic demand.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4b-03", o: "c4b", type: "mc", marks: 2, diff: 1,
@@ -584,7 +579,7 @@
       answer: 3,
       wrong: { 0: "A PED above 1 means demand is elastic, not inelastic.", 1: "With elastic demand a price rise loses more sales than it gains, so revenue falls.", 2: "Demand is elastic, and with inelastic demand a cut would lower revenue." },
       why: "PED above 1 means quantity reacts more than price. A price cut raises volume by a larger percentage, so total revenue rises.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4b-04", o: "c4b", type: "num", marks: 2, diff: 1,
@@ -595,7 +590,7 @@
         "A price cut raises demand: 25,000 x 1.18 = 29,500 units."
       ],
       why: "Rearranged, % change in quantity = PED x % change in price. A 10% cut with a PED of 1.8 raises sales by 18%.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4b-05", o: "c4b", type: "mc", marks: 2, diff: 1,
@@ -609,7 +604,7 @@
       answer: 0,
       wrong: { 1: "That is perfectly elastic demand, a horizontal curve.", 2: "That is unit elastic demand, PED of 1.", 3: "That is inelastic demand in general (PED between 0 and 1), not perfectly inelastic." },
       why: "Perfectly inelastic demand has a PED of 0: the demand curve is vertical and the same quantity is bought whatever the price.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4b-06", o: "c4b", type: "match", marks: 2, diff: 1,
@@ -618,7 +613,7 @@
       cols: ["Elastic", "Unit elastic", "Inelastic"],
       answer: [2, 1, 0, 2],
       why: "Below 1 is inelastic, exactly 1 is unit elastic and above 1 is elastic. 0.9 is close to 1 but still inelastic.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4b-07", o: "c4b", type: "mr", marks: 2, diff: 2,
@@ -633,7 +628,7 @@
       answer: [0, 2],
       wrong: { 1: "Habit makes customers less sensitive to price.", 3: "A necessity with no alternative must be bought whatever the price, so demand is inelastic.", 4: "Brand loyalty makes customers slow to switch when price rises." },
       why: "With close substitutes customers can switch easily, and a costly item makes them notice the price. Both make demand more elastic.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4b-08", o: "c4b", type: "num", marks: 2, diff: 2,
@@ -645,7 +640,7 @@
         "PED = 29% ÷ 20% = 1.45."
       ],
       why: "Quantity rose by 29% for a 20% price cut, so PED is 1.45: demand is elastic, and weekly revenue rose from $60,000 to $61,920.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4b-09", o: "c4b", type: "mc", marks: 2, diff: 2,
@@ -654,7 +649,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: the slope is constant, but PED falls as price falls.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct: quantity falls by a smaller % than price rises." },
       why: "On a straight line PED is high at high prices and low at low prices, so statement 1 is false. With inelastic demand a rise lifts revenue.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4b-10", o: "c4b", type: "mc", marks: 2, diff: 2,
@@ -668,7 +663,7 @@
       answer: 0,
       wrong: { 1: "2.0 is the price change divided by the quantity change, the formula upside down.", 2: "With PED below 1 a price cut lowers revenue: $3,780 against $4,000.", 3: "2.0 is the formula upside down, though revenue did fall." },
       why: "Quantity rose 5% (40 ÷ 800) for a 10% cut: PED = 0.5, inelastic. Revenue fell from $4,000 to $3,780.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4b-11", o: "c4b", type: "mc", marks: 2, diff: 2,
@@ -682,7 +677,7 @@
       answer: 3,
       wrong: { 0: "Loyal customers are slow to switch, so loyalty makes demand less elastic.", 1: "Necessities are bought whatever the price, making demand less elastic.", 2: "Customers barely notice the price of a cheap item, so demand is less elastic." },
       why: "Close substitutes give customers somewhere to go when the price rises, so they make demand more elastic, not less.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4b-12", o: "c4b", type: "num", marks: 2, diff: 2,
@@ -694,7 +689,7 @@
         "New quantity = 50,000 x 0.97 = 48,500 units."
       ],
       why: "With a PED of 0.4, quantity falls by 0.4 times the percentage price rise: 3% of 50,000 is 1,500 units.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4b-13", o: "c4b", type: "mc", marks: 2, diff: 2,
@@ -703,7 +698,7 @@
       answer: 1,
       wrong: { 0: "PED is zero only where the line meets the quantity axis, where price and revenue are zero.", 2: "While PED is above 1 a price cut still raises revenue, so revenue is not yet at its peak.", 3: "PED is infinite where the line meets the price axis, where nothing is sold." },
       why: "Above the midpoint demand is elastic and a price cut raises revenue; below it demand is inelastic. Revenue peaks at the midpoint, where PED is 1.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4b-14", o: "c4b", type: "match", marks: 2, diff: 2,
@@ -717,7 +712,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "PED puts quantity over price, not price over quantity. Given time, customers find substitutes. With PED of 1 revenue stays the same. With elastic demand a rise lowers revenue.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4b-15", o: "c4b", type: "mc", marks: 2, diff: 3,
@@ -731,7 +726,7 @@
       answer: 0,
       wrong: { 1: "This is the extra tickets at the old price of $10, ignoring the cut on every ticket.", 2: "This is the price cut on the existing 6,000 tickets only, ignoring the extra sales.", 3: "This lets demand rise by only 10%, the same as the price cut, ignoring the PED." },
       why: "Sales rise by 1.6 x 10% = 16%, to 6,960 tickets. Revenue = 6,960 x $9 = $62,640, against $60,000 before: an increase of $2,640.",
-      rev: []
+      rev: ["solve", "fact"]
     },
 
     // c4c: the demand equation and the cost equation
@@ -744,7 +739,7 @@
         "a = P + bQ = 50 + 0.02 x 2,000 = 50 + 40 = $90."
       ],
       why: "a is the price at which demand would be zero. Starting from today's price, add b times today's quantity.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4c-02", o: "c4c", type: "mc", marks: 2, diff: 1,
@@ -753,7 +748,7 @@
       answer: 1,
       wrong: { 0: "This is change in quantity ÷ change in price, the ratio upside down.", 2: "This misplaces the decimal: 5 ÷ 250 is 0.02, not 0.2.", 3: "This is the change in quantity alone, not divided by the price change." },
       why: "b = change in price ÷ change in quantity = 5 ÷ 250 = 0.02: each extra unit sold needs the price $0.02 lower.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4c-03", o: "c4c", type: "num", marks: 2, diff: 1,
@@ -764,7 +759,7 @@
         "P = 120 - 50 = $70."
       ],
       why: "Putting the quantity into the demand equation gives the price customers will pay for that volume.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4c-04", o: "c4c", type: "mc", marks: 2, diff: 2,
@@ -773,7 +768,7 @@
       answer: 2,
       wrong: { 0: "This divides the price by b (60 ÷ 0.01) instead of (a - P) ÷ b.", 1: "This is a ÷ b, the quantity at a price of zero.", 3: "This adds the price to a, (85 + 60) ÷ 0.01, instead of deducting it." },
       why: "Q = (a - P) ÷ b = (85 - 60) ÷ 0.01 = 2,500 units.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4c-05", o: "c4c", type: "mc", marks: 2, diff: 1,
@@ -782,7 +777,7 @@
       answer: 3,
       wrong: { 0: "This is the demand equation itself; MR falls twice as fast.", 1: "This halves a; the intercept stays the same and the slope doubles.", 2: "This doubles a as well as b; only the slope doubles." },
       why: "From the formulae sheet, MR = a - 2bQ: same intercept, double the slope, so MR = 240 - 0.06Q.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4c-06", o: "c4c", type: "mc", marks: 2, diff: 1,
@@ -791,7 +786,7 @@
       answer: 1,
       wrong: { 0: "This makes fixed cost rise with every unit, and the variable cost fixed.", 2: "This treats the whole $45,012 as a cost per unit.", 3: "Variable costs add to total cost as output rises; they are not deducted." },
       why: "Total cost = fixed cost + variable cost per unit x quantity: TC = 45,000 + 12Q. Marginal cost is then $12.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4c-07", o: "c4c", type: "mc", marks: 2, diff: 2,
@@ -800,7 +795,7 @@
       answer: 1,
       wrong: { 0: "This prices all 16,000 kg at $7, as if the discount applied to every kg.", 2: "This prices all 16,000 kg at $8, ignoring the discount.", 3: "This prices 8,000 kg, forgetting each unit needs 2 kg." },
       why: "8,000 units need 16,000 kg: 10,000 kg at $8 = $80,000 and 6,000 kg at $7 = $42,000, so $122,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4c-08", o: "c4c", type: "num", marks: 2, diff: 2,
@@ -813,7 +808,7 @@
         "At $40: Q = (60 - 40) ÷ 0.005 = 4,000 units."
       ],
       why: "Two points fix the line: b from the changes, a from either point, then the quantity at any price follows from Q = (a - P) ÷ b.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4c-09", o: "c4c", type: "mc", marks: 2, diff: 1,
@@ -827,7 +822,7 @@
       answer: 1,
       wrong: { 0: "The current price is P at today's quantity; a is higher by bQ.", 2: "That quantity is a ÷ b, where the line meets the quantity axis.", 3: "That is b, the slope." },
       why: "Setting Q = 0 gives P = a, so a is the intercept on the price axis: the price at which nobody would buy.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4c-10", o: "c4c", type: "mc", marks: 2, diff: 2,
@@ -836,7 +831,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: MR = a - 2bQ.", 1: "Statement 1 is also correct: b is the price change per unit of quantity.", 3: "Both statements are correct." },
       why: "b = change in P ÷ change in Q, and MR = a - 2bQ starts at the same a and falls twice as steeply as demand.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4c-11", o: "c4c", type: "mc", marks: 2, diff: 3,
@@ -845,7 +840,7 @@
       answer: 0,
       wrong: { 1: "This gives the discount only on units above 5,000; it applies to all units in the order.", 2: "This ignores the discount and prices every component at $6.", 3: "This leaves out the fixed costs of $20,000." },
       why: "The order exceeds 5,000 units, so every component costs $5.40: TC = 20,000 + 6,000 x (10 + 5.40) = $112,400.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4c-12", o: "c4c", type: "match", marks: 2, diff: 2,
@@ -859,18 +854,18 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 0],
       why: "The model holds income, rivals and tastes still and assumes a constant slope. It describes ordinary downward-sloping demand, not only perfectly elastic demand, and a and b are estimates.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4c-13", o: "c4c", type: "num", marks: 2, diff: 2,
-      stem: "Demand for a product is P = 90 - 0.02Q. What is the marginal revenue, in $, when 1,500 units are sold? Give your answer to the nearest $.",
-      answer: { value: 30, dp: 0, unit: "$" },
+      stem: "Demand for a product is P = 110 - 0.025Q. What is the marginal revenue, in $, when 1,400 units are sold? Give your answer to the nearest $.",
+      answer: { value: 40, dp: 0, unit: "$" },
       steps: [
-        "MR = a - 2bQ = 90 - 2 x 0.02 x Q = 90 - 0.04Q.",
-        "At Q = 1,500: MR = 90 - 60 = $30."
+        "MR = a - 2bQ = 110 - 2 x 0.025 x Q = 110 - 0.05Q.",
+        "At Q = 1,400: MR = 110 - 70 = $40."
       ],
-      why: "MR doubles the slope of demand. The price at 1,500 units is $60, but selling one more unit adds only about $30 of revenue.",
-      rev: []
+      why: "MR doubles the slope of demand. The price at 1,400 units is $75, but selling one more unit adds only about $40 of revenue.",
+      rev: ["fact"]
     },
     {
       id: "c4c-14", o: "c4c", type: "mr", marks: 2, diff: 2,
@@ -885,7 +880,7 @@
       answer: [0, 2],
       wrong: { 1: "Putting any quantity into the equation gives its price.", 3: "The demand equation uses no cost data at all.", 4: "The equation describes demand only; it says nothing about cost." },
       why: "The equation assumes a constant slope and that only price moves demand. Real demand bends, and rivals, incomes and tastes change it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4c-15", o: "c4c", type: "mc", marks: 2, diff: 2,
@@ -894,7 +889,7 @@
       answer: 0,
       wrong: { 1: "This uses today's price as a, forgetting to add bQ.", 2: "This subtracts bQ from today's price instead of adding it.", 3: "This doubles b, which belongs in the MR equation, not in demand." },
       why: "b = 3 ÷ 150 = 0.02; a = 36 + 0.02 x 900 = 54. So P = 54 - 0.02Q.",
-      rev: []
+      rev: ["solve", "fact"]
     },
 
     // c4d: the profit-maximising price and quantity
@@ -908,7 +903,7 @@
         "P = 200 - 0.01 x 6,000 = $140."
       ],
       why: "Profit is greatest where MR = MC. Solve for Q, then read the price from the demand equation, not the MR line.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4d-02", o: "c4d", type: "mc", marks: 2, diff: 2,
@@ -917,7 +912,7 @@
       answer: 2,
       wrong: { 0: "This sets price, not MR, equal to MC.", 1: "This sets MR = 0, which maximises revenue, not profit.", 3: "This doubles b twice: MR is a - 2bQ, so the slope is 0.01, not 0.02." },
       why: "MR = 75 - 0.01Q. Setting MR = 25 gives 0.01Q = 50, so Q = 5,000 units (at a price of $50).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4d-03", o: "c4d", type: "num", marks: 2, diff: 2,
@@ -930,17 +925,17 @@
         "Profit = 180,000 - 50,000 = $130,000."
       ],
       why: "Fixed costs do not change the best quantity or price; they are deducted from the contribution earned at that point.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4d-04", o: "c4d", type: "mc", marks: 2, diff: 2,
       stem: "Carrickel Ltd has estimated weekly demand at five prices, shown below. The variable cost is $14 a unit, and fixed costs are $9,000 a week whatever the price. Which price maximises profit?",
-      table: { caption: "Carrickel Ltd: weekly demand", head: ["Price", "Units demanded"], rows: [["$30", "1,000"], ["$28", "1,150"], ["$26", "1,350"], ["$24", "1,500"], ["$22", "1,650"]] },
+      table: { caption: "Carrickel Ltd: weekly demand", head: ["Price", "Units demanded"], rows: [["$30", "1,000"], ["$28", "1,100"], ["$26", "1,450"], ["$24", "1,600"], ["$22", "1,750"]] },
       options: ["$30", "$28", "$26", "$22"],
       answer: 2,
-      wrong: { 0: "$30 earns the most per unit ($16) but sells too few: $16,000 contribution.", 1: "$28 gives $16,100 contribution, less than at $26.", 3: "$22 gives the highest revenue ($36,300) but only $13,200 contribution." },
-      why: "Contribution = (price - 14) x units: $16,000, $16,100, $16,200, $15,000, $13,200. It peaks at $26; fixed costs are the same at every price.",
-      rev: []
+      wrong: { 0: "$30 earns the most per unit ($16) but sells too few: $16,000 contribution.", 1: "$28 gives only $15,400 contribution: the cut from $30 wins too few extra sales.", 3: "$22 gives the highest revenue ($38,500) but only $14,000 contribution." },
+      why: "Contribution = (price - 14) x units: $16,000, $15,400, $17,400, $16,000, $14,000. It peaks at $26; fixed costs are the same at every price.",
+      rev: ["fact"]
     },
     {
       id: "c4d-05", o: "c4d", type: "mc", marks: 2, diff: 1,
@@ -954,7 +949,7 @@
       answer: 0,
       wrong: { 1: "Price is above MR on a falling demand curve, so P = MC means too many units.", 2: "Revenue peaks where MR = 0, beyond the profit-maximising output.", 3: "Lowest average cost minimises cost per unit, not profit's peak." },
       why: "Until MR falls to MC, each extra unit adds more revenue than cost. Beyond it, each unit loses money, so profit peaks where MR = MC.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4d-06", o: "c4d", type: "mc", marks: 2, diff: 2,
@@ -964,7 +959,7 @@
       answer: 1,
       wrong: { 0: "The third batch still adds $6 a unit (MR $30, MC $24), so stopping at 200 gives up profit.", 2: "The fourth batch loses $8 a unit (MR $20 below MC $28).", 3: "Making 500 adds two batches whose MR is below MC." },
       why: "Make each batch whose MR is at least its MC. The first three batches add profit; the fourth would lose $8 a unit, so 300 units.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4d-07", o: "c4d", type: "mc", marks: 2, diff: 3,
@@ -973,7 +968,7 @@
       answer: 1,
       wrong: { 0: "$65 is the best price at the old cost of $30.", 2: "This adds the full $10 rise to the old price of $65; only half is passed on.", 3: "This adds the whole new cost of $40 to half of a ($50); only half of MC is added." },
       why: "MR = 100 - 0.02Q = 40 gives Q = 3,000, so P = 100 - 30 = $70. With linear demand, P = (a + MC) ÷ 2: half of the $10 rise is passed on.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4d-08", o: "c4d", type: "mc", marks: 2, diff: 2,
@@ -982,7 +977,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: revenue peaks where MR = 0, a different point from MR = MC.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: the model needs reliable demand and cost data." },
       why: "The model is only as good as the demand and cost estimates behind it. It maximises profit, not revenue: with positive MC it sells fewer units than the revenue peak.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4d-09", o: "c4d", type: "mr", marks: 2, diff: 2,
@@ -997,7 +992,7 @@
       answer: [0, 2],
       wrong: { 1: "MR = a - 2bQ follows directly from the demand equation.", 3: "Fixed costs do not affect the answer; the model works whatever they are.", 4: "Marginal cost is half of the rule MC = MR." },
       why: "The model needs a reliable demand curve, which firms rarely have, and assumes the aim is maximum profit, which may not be the firm's objective.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4d-10", o: "c4d", type: "num", marks: 2, diff: 2,
@@ -1009,7 +1004,7 @@
         "Q = 36 ÷ 0.003 = 12,000 units (at a price of $30)."
       ],
       why: "Doubling b gives the MR slope of 0.003; MR equals MC of $12 at 12,000 units.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4d-11", o: "c4d", type: "mc", marks: 2, diff: 3,
@@ -1018,7 +1013,7 @@
       answer: 0,
       wrong: { 1: "This sets MR = 0 (Q = 4,500), which maximises revenue, not profit.", 2: "This uses today's price of $25 as a, forgetting to add bQ.", 3: "This reads the price from the MR line, which equals MC at the best quantity." },
       why: "b = 1 ÷ 200 = 0.005; a = 25 + 0.005 x 4,000 = 45. MR = 45 - 0.01Q = 15 gives Q = 3,000; P = 45 - 15 = $30.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4d-12", o: "c4d", type: "match", marks: 2, diff: 2,
@@ -1032,7 +1027,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "Fixed costs leave MR and MC unchanged. As fixed costs are the same at every price, the highest contribution gives the highest profit. Price is read from demand. Beyond MR = MC each unit loses money.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4d-13", o: "c4d", type: "num", marks: 2, diff: 3,
@@ -1045,7 +1040,7 @@
         "Rise = 125,000 - 100,000 = $25,000."
       ],
       why: "Work out profit at both prices. Fixed costs are the same in each, so the rise is the gain in contribution.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4d-14", o: "c4d", type: "mc", marks: 2, diff: 2,
@@ -1059,7 +1054,7 @@
       answer: 2,
       wrong: { 0: "A higher price moves away from MR = MC and lowers profit further.", 1: "A lower price also moves away from MR = MC; spreading fixed costs does not add profit.", 3: "Adding fixed cost per unit to price ignores demand and moves away from MR = MC." },
       why: "Fixed costs change neither MR nor MC, so the best price and quantity stay the same; profit simply falls by $40,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4d-15", o: "c4d", type: "mc", marks: 2, diff: 3,
@@ -1068,7 +1063,7 @@
       answer: 0,
       wrong: { 1: "This uses MC of $30 throughout: Q = 7,000 is below 8,000, where MC is still $40, so it is not valid.", 2: "This sells 8,000 units to reach the cheaper range, but MR at 8,000 ($20) is below MC.", 3: "This sets price, not MR, equal to MC of $40." },
       why: "Up to 8,000 units MC = $40: MR = 100 - 0.01Q = 40 gives Q = 6,000, inside the range, so P = $70. MR = 30 gives Q = 7,000, outside its range.",
-      rev: []
+      rev: ["solve", "fact"]
     },
 
     // c4e: deciding to make and sell more
@@ -1083,7 +1078,7 @@
         "Increase in profit = 25,000 - 6,500 = $18,500."
       ],
       why: "Count only the incremental revenue and costs. Absorbing overhead at $5 a unit spreads existing costs; it adds none.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4e-02", o: "c4e", type: "mc", marks: 2, diff: 1,
@@ -1097,7 +1092,7 @@
       answer: 0,
       wrong: { 1: "Totals include costs that do not change with the decision.", 2: "Full cost includes fixed overheads that the extra volume does not change.", 3: "Past profit is history; the decision depends on future changes." },
       why: "A decision changes only some revenues and costs. If what it adds to revenue exceeds what it adds to cost, profit rises.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4e-03", o: "c4e", type: "mc", marks: 2, diff: 2,
@@ -1106,7 +1101,7 @@
       answer: 0,
       wrong: { 1: "This counts the $7 contribution on the extra 3,000 units only, ignoring the $3 cut on the existing 10,000.", 2: "This is the rise in revenue, ignoring the variable cost of the extra units.", 3: "This counts the $3 cut on the existing units only, ignoring the extra units' contribution." },
       why: "Contribution now = 10,000 x $10 = $100,000; after the cut = 13,000 x $7 = $91,000. Profit falls by $9,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4e-04", o: "c4e", type: "mr", marks: 2, diff: 2,
@@ -1121,7 +1116,7 @@
       answer: [0, 2],
       wrong: { 1: "Sunk costs cannot be changed by the decision.", 3: "Past depreciation is not a future cash flow and does not change.", 4: "An existing apportionment does not change with the order." },
       why: "A low price may spread to regular customers, and capacity used now may be needed for full-price work. Both can cut future profit.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4e-05", o: "c4e", type: "num", marks: 2, diff: 2,
@@ -1133,7 +1128,7 @@
         "Change in profit = 12,000 - 15,000 = -$3,000: a fall of $3,000."
       ],
       why: "The step in fixed cost is caused by the decision, so it counts in full. 2,000 extra units do not earn enough to pay for the new machine.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4e-06", o: "c4e", type: "mc", marks: 2, diff: 2,
@@ -1147,11 +1142,11 @@
       answer: 3,
       wrong: { 0: "Cleaning and laundry are covered and do not change because of the discount.", 1: "The plan uses existing rooms and staff; fixed costs are not raised.", 2: "The rooms are spare, so capacity is not short." },
       why: "If full-price guests switch to the discounted rate, revenue on existing sales is lost. The discount must reach only new demand.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4e-07", o: "c4e", type: "mc", marks: 2, diff: 2,
-      stem: "Harnley Fabrics would make extra cloth on Saturdays. Staff are paid $16 an hour normally and time and a half on Saturdays. Which labour cost is relevant to the Saturday work?",
+      stem: "Harnley Fabrics would make extra cloth on Saturdays. Staff are paid $16 an hour normally and time and a half on Saturdays. Saturday is not a normal working day: Saturday hours are extra hours, paid only if the work is done. Which labour cost is relevant to the Saturday work?",
       options: [
         "$8 an hour, the premium only",
         "$16 an hour, the normal rate",
@@ -1161,7 +1156,7 @@
       answer: 3,
       wrong: { 0: "The whole Saturday payment is extra: staff are not paid for Saturdays otherwise.", 1: "The Saturday rate is what will actually be paid.", 2: "Saturday hours are not paid unless the work is done, so they are an extra cost." },
       why: "Saturday hours are paid only if the extra work is done, at $16 x 1.5 = $24 an hour. The whole of that is incremental.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4e-08", o: "c4e", type: "match", marks: 2, diff: 2,
@@ -1175,7 +1170,7 @@
       cols: ["Relevant", "Not relevant"],
       answer: [0, 1, 0, 1],
       why: "Extra material and the new store's rent arise from the decision. Straight-line depreciation does not change with output, and the consultant's fee is already sunk.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4e-09", o: "c4e", type: "num", marks: 2, diff: 1,
@@ -1186,7 +1181,7 @@
         "= 24,000 ÷ 8 = 3,000 units."
       ],
       why: "The campaign's cost is incremental. It pays for itself when the extra contribution equals $24,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4e-10", o: "c4e", type: "mc", marks: 2, diff: 2,
@@ -1195,7 +1190,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: a committed cost will be paid whatever is decided, so it is not relevant.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct: earlier replacement is a future cost caused by the decision." },
       why: "A committed cost does not change with the decision, even if paid later. Extra wear that brings forward a replacement is a cost the decision causes.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4e-11", o: "c4e", type: "num", marks: 2, diff: 2,
@@ -1207,16 +1202,16 @@
         "Increase in profit = 4,500 - 2,000 = $2,500."
       ],
       why: "Every extra cost of the export sales counts, the packaging and the new fixed paperwork cost included; home sales are not affected.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4e-12", o: "c4e", type: "mc", marks: 2, diff: 3,
-      stem: "Cotterell Ltd can sell 4,000 more units at $40 each. Each needs 2 kg of material: its contract supplies up to 30,000 kg a year at $5 a kg and it now uses 26,000 kg; extra kg cost $6. Each unit takes 1 labour hour. Staff on a fixed wage of $15 an hour have 2,500 spare hours, paid anyway; other hours are overtime at $22.50. Variable overhead is $3 a unit. By how much would profit rise?",
+      stem: "Cotterell Ltd can sell 4,000 more units at $40 each. Each needs 2 kg of material: its contract lets it buy up to 30,000 kg a year at $5 a kg, paying only for what it takes, and it now uses 26,000 kg; kg above 30,000 cost $6. Each unit takes 1 labour hour. Staff on a fixed wage of $15 an hour have 2,500 spare hours, paid anyway; other hours are overtime at $22.50. Variable overhead is $3 a unit. By how much would profit rise?",
       options: ["$70,250", "$44,000", "$74,250", "$32,750"],
       answer: 0,
       wrong: { 1: "This charges all 4,000 hours at $15, ignoring the free spare hours and the overtime rate.", 2: "This prices all 8,000 kg at $5; only 4,000 kg are left under the contract.", 3: "This charges the spare hours at $15, though staff are paid for them anyway." },
       why: "Revenue $160,000; material 4,000 kg x $5 + 4,000 kg x $6 = $44,000; labour 1,500 hours x $22.50 = $33,750; overhead $12,000. Rise = $70,250.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4e-13", o: "c4e", type: "mc", marks: 2, diff: 2,
@@ -1230,7 +1225,7 @@
       answer: 3,
       wrong: { 0: "More running time uses more power: a cost caused by the decision.", 1: "New staff are paid only because of the expansion.", 2: "The forklift is hired only because of the expansion." },
       why: "The existing alarm system is paid for whatever output is. Relevant costs are future cash flows that change because of the decision.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4e-14", o: "c4e", type: "mc", marks: 2, diff: 3,
@@ -1239,7 +1234,7 @@
       answer: 0,
       wrong: { 1: "This ignores the contribution lost on the 1,500 regular units given up.", 2: "This deducts the lost regular revenue ($33,000) rather than the lost contribution ($15,000).", 3: "This counts only the 2,500 units made with spare capacity." },
       why: "Order contribution = 4,000 x (20 - 12) = $32,000. Lost regular contribution = 1,500 x (22 - 12) = $15,000. Net gain = $17,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4e-15", o: "c4e", type: "mc", marks: 2, diff: 2,
@@ -1249,7 +1244,7 @@
       answer: 1,
       wrong: { 0: "This deducts the head office recharge, a reallocation of existing costs.", 2: "This leaves out the $4 shift premium.", 3: "This leaves out the supervisor, who is hired only for the shift." },
       why: "3,000 x (45 - 27 - 4) = $42,000, less the supervisor's $18,000 = $24,000. The recharge is not an extra cost to the company.",
-      rev: []
+      rev: ["solve", "fact"]
     },
 
     // c4f: pricing strategies
@@ -1260,7 +1255,7 @@
       answer: 1,
       wrong: { 0: "Penetration suits elastic demand and a need to win share before rivals arrive; here there are no rivals and demand is inelastic.", 2: "A mark-up on variable cost ignores what these keen buyers will pay.", 3: "Discounts for bulk orders do not suit a launch to individual enthusiasts." },
       why: "A protected, new product with buyers who will pay a high price suits skimming: start high, recover development costs, lower the price later.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4f-02", o: "c4f", type: "mc", marks: 2, diff: 2,
@@ -1269,7 +1264,7 @@
       answer: 3,
       wrong: { 0: "Skimming needs inelastic early demand and few rivals; this market is crowded and price sensitive.", 1: "A premium price would lose share in a price-sensitive market.", 2: "A cost-based price ignores the elastic demand and the economies of scale available." },
       why: "Elastic demand and economies of scale suit a low launch price: it wins volume fast, which brings unit costs down.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4f-03", o: "c4f", type: "match", marks: 2, diff: 2,
@@ -1283,7 +1278,7 @@
       cols: ["Cost-plus pricing", "Volume discount", "Price discrimination", "Complementary product pricing"],
       answer: [2, 3, 1, 0],
       why: "Peak pricing charges different prices by time; razors and blades are complements; a lower unit price for big orders is a volume discount; adding a mark-up to cost is cost-plus.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4f-04", o: "c4f", type: "mr", marks: 2, diff: 2,
@@ -1298,7 +1293,7 @@
       answer: [0, 2],
       wrong: { 1: "With the same elasticity everywhere there is no gain from different prices.", 3: "In perfect competition the firm takes the market price and cannot set different ones.", 4: "Costs may differ or not; price discrimination rests on differences in demand." },
       why: "The seller must be able to keep the markets apart and charge more where demand is less elastic; otherwise buyers would resell or switch.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4f-05", o: "c4f", type: "mc", marks: 2, diff: 2,
@@ -1307,7 +1302,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: cost-plus starts from cost and ignores demand.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: it needs only a cost and a mark-up, and the price can be explained." },
       why: "Cost-plus is quick and defensible, but it looks only at cost: the price may be more or less than customers would pay.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4f-06", o: "c4f", type: "mc", marks: 2, diff: 2,
@@ -1321,7 +1316,7 @@
       answer: 2,
       wrong: { 0: "Pricing the basic range on its own cost ignores its effect on sales of the other ranges.", 1: "Premium paint competes with the premium range, not with the basic range.", 3: "Development costs already spent are sunk." },
       why: "In product line pricing the ranges affect each other's sales: a cheap basic range may draw buyers who trade up. Prices are set for the line's total profit.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4f-07", o: "c4f", type: "mc", marks: 2, diff: 2,
@@ -1335,7 +1330,7 @@
       answer: 3,
       wrong: { 0: "Low margins mean development costs take longer to recover.", 1: "Customers who know a low price may resist later rises.", 2: "Rivals often respond, and a price war cuts everyone's margins." },
       why: "With elastic demand a low price wins a lot of volume; that is why penetration suits elastic demand. The other three are real drawbacks.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4f-08", o: "c4f", type: "mc", marks: 2, diff: 2,
@@ -1344,7 +1339,7 @@
       answer: 3,
       wrong: { 0: "Full cost includes fixed overheads that the order does not change, so it overstates the minimum.", 1: "Skimming is a launch strategy for a new product, not a way to find a minimum price.", 2: "Penetration is a launch strategy to win share, not a floor for a one-off order." },
       why: "The relevant cost of the order, its extra cash costs plus any opportunity costs, is the minimum price: below it the order makes the business worse off.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4f-09", o: "c4f", type: "match", marks: 2, diff: 2,
@@ -1358,7 +1353,7 @@
       cols: ["Skimming", "Penetration"],
       answer: [0, 1, 0, 1],
       why: "Protection and status-seeking early buyers support a high launch price. Easy copying and economies of scale favour a low price to win volume fast.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4f-10", o: "c4f", type: "mc", marks: 2, diff: 2,
@@ -1372,7 +1367,7 @@
       answer: 0,
       wrong: { 1: "The price depends on who the customer is, not on how many tickets are bought.", 2: "Penetration is a low launch price for a new product, not a lower price for one group.", 3: "Both prices are for the same seat with the same cost; they are set by demand, not by a mark-up." },
       why: "The same product is sold at different prices to groups with different elasticities; card checks keep the markets apart.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4f-11", o: "c4f", type: "mc", marks: 2, diff: 3,
@@ -1386,7 +1381,7 @@
       answer: 2,
       wrong: { 0: "Fixed cost per job rises when volume falls, so full cost-plus prices rise, not fall.", 1: "The mark-up is fixed, but the full cost it is added to rises.", 3: "Cost-plus ignores competitors' prices entirely." },
       why: "Lower volume raises fixed cost per job, so full cost-plus raises prices just when demand is weak, which loses further work.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4f-12", o: "c4f", type: "mr", marks: 2, diff: 2,
@@ -1401,7 +1396,7 @@
       answer: [0, 2],
       wrong: { 1: "A mark-up on variable cost may not cover fixed costs if it is set too low.", 3: "The price depends on the mark-up chosen, not on the method.", 4: "A mark-up is still needed, and it must be larger than with full cost." },
       why: "Marginal cost-plus is simple, needs no arbitrary overhead apportionment and highlights contribution. Its risk is that fixed costs go uncovered.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4f-13", o: "c4f", type: "mc", marks: 2, diff: 2,
@@ -1410,7 +1405,7 @@
       answer: 0,
       wrong: { 1: "Skimming means a high price at launch; here the machine is priced low.", 2: "Discrimination is different prices for the same product to different groups.", 3: "The machine is priced near cost and the pods well above it, not at one mark-up." },
       why: "The machine and the pods are complements: a cheap machine locks buyers in to buying high-margin pods, a form of complementary product pricing.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4f-14", o: "c4f", type: "match", marks: 2, diff: 2,
@@ -1424,7 +1419,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "High early prices recover costs fast; low prices make entry unattractive. Discounts cut margins and may not pay. Discrimination needs different elasticities.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4f-15", o: "c4f", type: "mc", marks: 2, diff: 3,
@@ -1438,7 +1433,7 @@
       answer: 3,
       wrong: { 0: "With rivals now in the market a higher price would lose share fast.", 1: "Advertising cannot hold a high price once similar, cheaper tablets exist.", 2: "Withdrawal is not part of skimming; the price is simply brought down." },
       why: "Skimming starts high for the keenest buyers and lowers the price in steps as rivals enter and the market widens.",
-      rev: []
+      rev: ["solve", "fact"]
     },
 
     // c4g: cost-plus and relevant cost prices
@@ -1448,7 +1443,7 @@
       answer: { value: 60, dp: 0, unit: "$" },
       steps: ["Price = full cost x (1 + mark-up) = 48 x 1.25 = $60."],
       why: "A mark-up is a percentage of cost, so 25% of $48 ($12) is added to the cost.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4g-02", o: "c4g", type: "mc", marks: 2, diff: 1,
@@ -1457,7 +1452,7 @@
       answer: 1,
       wrong: { 0: "This adds a 20% mark-up on cost; a margin is a share of price.", 2: "This takes 20% off the cost.", 3: "This divides cost by 1.2, mixing up the margin and mark-up formulas." },
       why: "With a margin on price, price = cost ÷ (1 - margin) = 60 ÷ 0.8 = $75. Check: the $15 profit is 20% of $75.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4g-03", o: "c4g", type: "num", marks: 2, diff: 1,
@@ -1465,7 +1460,7 @@
       answer: { value: 55, dp: 0, unit: "$" },
       steps: ["Price = 22 x (1 + 1.50) = 22 x 2.5 = $55."],
       why: "Marginal cost-plus marks up variable cost. The large mark-up must cover fixed costs as well as profit.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4g-04", o: "c4g", type: "mc", marks: 2, diff: 2,
@@ -1474,7 +1469,7 @@
       answer: 2,
       wrong: { 0: "This marks up variable cost only and leaves out fixed overhead.", 1: "This marks up the variable cost and then adds the fixed overhead without a mark-up.", 3: "This is the full cost before any mark-up." },
       why: "Fixed overhead per unit = 200,000 ÷ 10,000 = $20; full cost = $50; price = 50 x 1.3 = $65.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4g-05", o: "c4g", type: "num", marks: 2, diff: 2,
@@ -1489,7 +1484,7 @@
         "Minimum price = 400 + 1,200 + 0 + 350 = $1,950."
       ],
       why: "The minimum price is the relevant cost: future cash flows caused by the job plus opportunity costs. Sunk costs, idle paid labour and absorbed overhead are left out.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4g-06", o: "c4g", type: "mc", marks: 2, diff: 2,
@@ -1503,7 +1498,7 @@
       answer: 3,
       wrong: { 0: "The original cost is sunk; the relevant cost is replacement cost or scrap value.", 1: "Fixed overheads that do not change with the order are not relevant.", 2: "Straight-line depreciation does not change because of the order." },
       why: "If the order takes a scarce resource from other work, the contribution lost is an opportunity cost and belongs in the minimum price.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4g-07", o: "c4g", type: "mc", marks: 2, diff: 2,
@@ -1512,7 +1507,7 @@
       answer: 2,
       wrong: { 0: "This is cost per unit, with no return.", 1: "This adds 15% to cost per unit, a mark-up on cost rather than a return on capital.", 3: "This adds the whole capital employed to costs instead of 15% of it." },
       why: "Target profit = 15% x 500,000 = $75,000. Price = (300,000 + 75,000) ÷ 5,000 = $75.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4g-08", o: "c4g", type: "num", marks: 2, diff: 1,
@@ -1523,7 +1518,7 @@
         "Mark-up = 14 ÷ 70 x 100 = 20%."
       ],
       why: "A mark-up compares profit with cost. As a margin on the $84 price, the same $14 is 16.7%.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4g-09", o: "c4g", type: "num", marks: 2, diff: 2,
@@ -1534,7 +1529,7 @@
         "Mark-up = 25 ÷ 75 x 100 = 33.33%."
       ],
       why: "A margin is profit over price; a mark-up is profit over cost. The same profit is a larger share of the smaller cost.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4g-10", o: "c4g", type: "mc", marks: 2, diff: 3,
@@ -1543,7 +1538,7 @@
       answer: 2,
       wrong: { 0: "The original price paid is sunk.", 1: "Scrap at $1 a kg is not the best use given up: substitution saves $2.", 3: "Replacement cost applies only to material in regular use, which would be bought again." },
       why: "Material not in regular use costs the best alternative given up: the higher of scrap ($1) and the substitution saving ($2). 100 x $2 = $200.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4g-11", o: "c4g", type: "num", marks: 2, diff: 2,
@@ -1556,7 +1551,7 @@
         "Minimum price = 600 + 200 + 720 = $1,520."
       ],
       why: "Using a scarce machine for the job gives up $18 of contribution an hour on top of its running cost; both belong in the minimum price.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4g-12", o: "c4g", type: "mr", marks: 2, diff: 2,
@@ -1571,7 +1566,7 @@
       answer: [0, 2],
       wrong: { 1: "A cost-based price is easy to explain and justify; that is a strength.", 3: "It is widely used by businesses with many products.", 4: "Full cost includes variable cost as well as absorbed fixed cost." },
       why: "Full cost-plus ignores demand and competitors, and the cost it marks up depends on the absorption basis and the budgeted volume chosen.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4g-13", o: "c4g", type: "match", marks: 2, diff: 2,
@@ -1585,7 +1580,7 @@
       cols: ["Replacement cost", "Nil", "Wage plus contribution lost", "Scrap value"],
       answer: [3, 0, 2, 1],
       why: "Material used regularly must be replaced; idle paid labour costs nothing extra; scarce labour costs its wage and the contribution forgone; unwanted material costs the scrap proceeds given up.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4g-14", o: "c4g", type: "mc", marks: 2, diff: 2,
@@ -1594,7 +1589,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: relevant cost is the floor; the price quoted can and usually should be higher.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct: fixed overhead is absorbed over budgeted units, so fewer units leave some uncovered." },
       why: "Relevant cost gives the lowest acceptable price, not the best one. Full cost absorbs fixed costs over budgeted output; with fewer units, part is not recovered.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4g-15", o: "c4g", type: "num", marks: 2, diff: 1,
@@ -1605,7 +1600,7 @@
         "Price = $75. Check: profit $30 is 40% of $75."
       ],
       why: "A margin is a share of the selling price, so cost is 60% of price. A 40% mark-up on cost would give only $63.",
-      rev: []
+      rev: ["solve", "fact"]
     },
 
   ],
@@ -1624,7 +1619,7 @@
             "a = P + bQ = 120 + 0.004 x 30,000 = 120 + 120 = $240."
           ],
           why: "a is the price at which demand would fall to zero: the current price plus b times the current quantity.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-c4-01-2", type: "mc", marks: 2, diff: 2,
@@ -1633,7 +1628,7 @@
           answer: 2,
           wrong: { 0: "This sets price, not marginal revenue, equal to marginal cost.", 1: "This is the current volume; at 30,000 units MR is $0, below MC of $48.", 3: "This doubles the MR slope a second time, using 0.016 instead of 0.008." },
           why: "MR = 240 - 0.008Q. Setting MR = MC of $48 gives 0.008Q = 192, so Q = 24,000 units.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-c4-01-3", type: "num", marks: 2, diff: 2,
@@ -1644,7 +1639,7 @@
             "P = 240 - 0.004 x 24,000 = 240 - 96 = $144."
           ],
           why: "The quantity comes from MR = MC; the price comes from the demand equation at that quantity.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-c4-01-4", type: "num", marks: 2, diff: 2,
@@ -1656,7 +1651,7 @@
             "Rise = 1,104,000 - 960,000 = $144,000."
           ],
           why: "Fixed costs are the same at both prices, so the rise is the extra contribution: $2,304,000 against $2,160,000.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-c4-01-5", type: "match", marks: 2, diff: 2,
@@ -1670,10 +1665,10 @@
           cols: ["True", "False"],
           answer: [0, 1, 0, 1],
           why: "With linear demand, P = (a + MC) ÷ 2, so half of a cost rise is passed on. Fixed costs leave MR and MC unchanged. MR equals MC at the optimum. Revenue peaks where MR = 0, at a lower price.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "mtq-c4-02", area: "c", o: ["c4f", "c4g"],
@@ -1698,7 +1693,7 @@
           answer: 3,
           wrong: { 0: "This prices the 300 kg in inventory at the $4 paid, which is sunk; material used regularly must be replaced at $5.", 1: "This prices all 500 kg at the old price of $4.", 2: "This counts only the 200 kg to be bought, as if the inventory were free." },
           why: "Material A is used regularly, so any used on the contract must be replaced: 500 kg x $5 = $2,500.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-c4-02-2", type: "mc", marks: 2, diff: 2,
@@ -1707,7 +1702,7 @@
           answer: 1,
           wrong: { 0: "This is the wage only, leaving out the contribution lost on the displaced work.", 2: "This is the lost contribution only; the wage is also paid for the hours.", 3: "Skilled staff are fully employed, so taking them off other work has a cost." },
           why: "Scarce labour costs its wage plus the contribution given up: 120 x ($25 + $10) = $4,200.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-c4-02-3", type: "num", marks: 2, diff: 3,
@@ -1723,7 +1718,7 @@
             "Minimum price = 2,500 + 100 + 4,200 + 800 + 1,500 = $9,100."
           ],
           why: "The minimum price is the total relevant cost: the extra cash flows and opportunity costs the contract causes, with sunk costs and absorbed fixed overhead left out.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-c4-02-4", type: "match", marks: 2, diff: 2,
@@ -1737,7 +1732,7 @@
           cols: ["Relevant", "Not relevant"],
           answer: [1, 0, 1, 1],
           why: "Only the machine hire is caused by the contract. The price paid for material B is sunk, absorbed overhead does not change, and the semi-skilled staff are paid anyway for idle time.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-c4-02-5", type: "mc", marks: 2, diff: 2,
@@ -1751,10 +1746,10 @@
           answer: 1,
           wrong: { 0: "Full cost includes variable costs as well as absorbed fixed costs.", 2: "Full cost-plus usually gives a price well above the relevant cost, not below it.", 3: "It can be used for any job; the question is whether its price is sensible." },
           why: "A full cost-plus price rests on absorbed overheads and a fixed mark-up, not on what the contract really costs or what the new customer will pay; it may lose the work.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   cr: [
@@ -1783,7 +1778,7 @@
             "PED = 5.556 ÷ 4.167 = 1.33."
           ],
           why: "PED above 1: demand for the Strata is elastic at the current price, so a price change moves volume by a larger percentage.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "cr-c4-01-2", type: "fill", marks: 7, diff: 2, unit: "Strata",
@@ -1809,22 +1804,24 @@
             "Profit now = (360 - 168) x 9,000 - 820,000 = 1,728,000 - 820,000 = $908,000; increase = 958,700 - 908,000 = $50,700."
           ],
           why: "Profit is greatest where MR = MC. Marginal cost is the variable cost only; fixed costs are the same at every volume and are deducted after.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "cr-c4-01-3", type: "write", marks: 4, diff: 2,
-          stem: "Discuss the limitations of using the demand curve and the MC = MR rule to set the price of the Strata.",
+          stem: "Discuss the limitations of using the demand curve and the MC = MR rule to set the price of the Strata. You may refer to your own results above.",
           guide: [
-            { p: "The demand curve rests on one piece of market research; real demand may not change by exactly 500 units for every $15, especially for a price rise as large as $39.", m: 1 },
+            { p: "The demand curve rests on one piece of market research; real demand may not change by exactly 500 units for every $15, especially for a price change as large as the model suggests (own figures: $360 to $399).", m: 1 },
             { p: "Demand is assumed to depend on price alone; rivals' prices, the economy, the weather in the gardening season and advertising also change it.", m: 1 },
             { p: "Rivals may react to a higher Strata price (or the launch of the Strata Pro), which the model ignores.", m: 1 },
             { p: "Marginal cost is assumed constant at $168; volume discounts, overtime or learning would change it, and fixed costs may step at other volumes.", m: 1 },
-            { p: "The model assumes the aim is maximum short-term profit; Aldenvar may value market share or its relationships with garden centres, who may resist a $39 rise.", m: 1 },
+            { p: "The model assumes the aim is maximum short-term profit; Aldenvar may value market share or its relationships with garden centres, who may resist a large rise.", m: 1 },
             { p: "The Strata Pro may take sales from the Strata, shifting its demand curve; the two prices should be considered together.", m: 1 },
-            { p: "The research is a year old and demand may have moved since.", m: 1 }
+            { p: "The research is a year old and demand may have moved since.", m: 1 },
+            { p: "One curve is used for two channels, garden centres and online, whose customers may react to price differently.", m: 1 },
+            { p: "The predicted gain (own figure: about $50,700, some 6% of profit) is small next to the error in the estimates, so a rise should be tested before it is adopted in full.", m: 1 }
           ],
           model: "The demand curve comes from a single piece of research that is now a year old. It assumes demand changes by exactly 500 units for every $15, in a straight line, and that this holds for a rise as large as the $39 the model suggests; real demand is rarely so regular. It also assumes that price is the only thing that moves demand, when rivals' prices, advertising, the economy and even the weather in the gardening season matter, and it ignores how rivals would react to a higher Strata price. On the cost side, marginal cost is taken as a constant $168, but discounts, overtime or learning could change it. The rule also assumes Aldenvar wants maximum short-term profit, while it may care about market share and its garden-centre customers, who may resist a large rise. Finally, the launch of the Strata Pro will draw some buyers away from the Strata, shifting its demand curve, so the two prices should be set together.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "cr-c4-01-4", type: "write", marks: 7, diff: 2,
@@ -1835,17 +1832,17 @@
             { p: "The patent and the 40% longer run time give the Strata Pro a clear lead with no direct rival at launch, which supports a high price.", m: 1 },
             { p: "Professional gardeners and keen amateurs value the feature and will pay well above the Strata's price: early demand is likely to be inelastic.", m: 1 },
             { p: "Capacity is only 3,000 units in year one, so a low price would create demand Aldenvar cannot meet; a high price rations it to the buyers who value it most.", m: 1 },
-            { p: "Skimming helps recover the $1.4 million development cost quickly, before rivals launch in about 18 months.", m: 1 },
+            { p: "Skimming helps recover the $1.4 million development cost quickly, before rivals launch in about 18 months (the cost is sunk and does not itself set the price, but the cash recovers it).", m: 1 },
             { p: "Economies of scale arrive only later, with the second line, so penetration's main cost advantage is not yet available.", m: 1 },
             { p: "A premium price supports a premium image for the Pro and keeps it clearly apart from the Strata, limiting the sales it takes from it.", m: 1 },
-            { p: "Risks of skimming: high margins draw rivals in sooner; Aldenvar should plan to lower the price when rivals launch and the second line is running.", m: 1 },
+            { p: "Risks of skimming: high margins draw rivals in sooner and some buyers wait for the price to fall; Aldenvar should plan to lower the price when rivals launch and the second line is running.", m: 1 },
             { p: "Clear recommendation: skimming for year one, with a planned move to lower prices later.", m: 1 }
           ],
           model: "Price skimming means launching at a high price aimed at the buyers who value a product most, then lowering the price in steps as the market widens and rivals arrive. Penetration pricing means launching at a low price to win a large share quickly; it suits products with elastic demand and large economies of scale, and it can keep rivals out.\n\nThe Strata Pro suits skimming. Its patented battery runs 40% longer than any rival's, so at launch it has no direct competitor. Professional gardeners and keen amateurs value the longer run time and would pay well above the Strata's price, so early demand is likely to be inelastic. Aldenvar can make only 3,000 units in the first year; a low price would create demand it could not meet and leave disappointed customers, while a high price matches demand to capacity and sells to those who value the product most. A high price also helps recover the $1.4 million development cost quickly, in the 18 months or so before rivals catch up. Penetration's main advantage, lower unit costs from high volume, is not available yet, because costs fall only once the second line is installed. A premium price also gives the Pro a premium image and keeps it clearly apart from the Strata, so it takes fewer sales from the older model.\n\nSkimming has risks: high margins will attract rivals, and buyers may wait for the price to fall. Aldenvar should therefore skim in the first year and plan to bring the price down as rivals launch and the second line raises capacity and lowers unit costs.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     }
   ]
 };
