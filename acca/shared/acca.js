@@ -100,12 +100,12 @@
     // or of the marks in exam.crMarksList when they differ, as AA's 30 + 20 + 20)
     const crAreas = X.crAreas || [], crList = crMarksOf(X);
     const examMarks = X.otq2 * 2 + X.otq1 + X.mtq * X.mtqMarks + crList.reduce((s, m) => s + m, 0);
-    if (areas.length === P.areas.length) return { full: true, otq2: X.otq2, otq1: X.otq1, mtq: X.mtq, cr: X.cr || 0, crMarksList: crList, minutes: X.minutes, weight: w, mtqAreas, crAreas };
+    if (areas.length === P.areas.length) return { full: true, otq2: X.otq2, otq1: X.otq1, mtq: X.mtq, cr: X.cr || 0, crMarksList: crList, minutes: X.minutes, weight: w, mtqAreas, crAreas, caseShare: X.caseShare || 0 };
     const share = areas.length / P.areas.length;
     const otq2 = X.otq2 ? Math.max(1, Math.round(X.otq2 * share)) : 0, otq1 = X.otq1 ? Math.max(1, Math.round(X.otq1 * share)) : 0;
     const mtq = Math.min(X.mtq, areas.filter(a => mtqAreas.includes(a)).length), cr = Math.min(X.cr || 0, crAreas.filter(g => areas.some(a => g.includes(a))).length);
     const crPart = crList.slice(0, cr), marks = otq2 * 2 + otq1 + mtq * X.mtqMarks + crPart.reduce((s, m) => s + m, 0);
-    return { full: false, otq2, otq1, mtq, cr, crMarksList: crPart, minutes: Math.round(X.minutes * marks / examMarks), weight: w, mtqAreas, crAreas };
+    return { full: false, otq2, otq1, mtq, cr, crMarksList: crPart, minutes: Math.round(X.minutes * marks / examMarks), weight: w, mtqAreas, crAreas, caseShare: X.caseShare || 0 };
   }
   // (the keys of BT keep the names they had before there was a second paper)
   const MOCKS = `acca-${PAPER}-mocks-v1`, RUN = `acca-${PAPER}-mock-v1`;
