@@ -10,9 +10,9 @@
         { h: "The private sector", t: "Companies place surplus cash in **deposits**, **certificates of deposit** or **Treasury bills**. Large, highly rated companies borrow by issuing **commercial paper**; others use short-term bank loans." },
         { h: "The public sector", t: "Governments cover gaps between spending and tax receipts by issuing **Treasury bills**. Central banks deal in the money markets to steer short-term interest rates." },
         { h: "Financing trade", t: "Exporters can turn a promise to pay into cash: a **bill of exchange** accepted by a bank (a **banker's acceptance**) can be sold at a discount in the money market before it is due." },
-        { h: "Managing currency risk", t: "**Forward contracts** fix today the rate for buying or selling a currency on a future date. **Currency futures** and **options** do similar jobs in standard or flexible forms. A company can also borrow or deposit a currency in the money market now to fix the value of a future payment or receipt (a **money market hedge**)." },
-        { h: "Managing interest rate risk", t: "**Forward rate agreements** (FRAs) fix the rate on a future loan or deposit; **interest rate futures**, **options** (such as a **cap** on a floating rate) and **swaps** also protect against rate changes. An FRA is named by the months from today to the start and the end of the period: a **3 v 9** FRA covers a six-month loan that starts in three months." },
-        { h: "Rates for part of a year", t: "Money market rates are quoted **per year** and charged as **simple interest** for the part of the year used. ACCA FM questions usually give the period in months, so 6% for three months is 6% x 3/12 = 1.5%. When a period is given in days, this course uses days ÷ 365, the practice of the sterling money market; some markets use 360 days, and a question always says which." },
+        { h: "Managing currency risk", t: "**Forward contracts** fix today the rate for a future currency deal; **currency futures** and **options** do similar jobs. Borrowing or depositing the currency now fixes the value of a future payment or receipt: a **money market hedge**." },
+        { h: "Managing interest rate risk", t: "**Forward rate agreements** (FRAs) fix the rate on a future loan or deposit; **futures**, **options** (such as a **cap**) and **swaps** also protect. An FRA is named by months to its start and end: a **3 v 9** FRA covers months 3 to 9." },
+        { h: "Rates for part of a year", t: "Rates are quoted **per year** as **simple interest**. FM questions usually give months: 6% for three months is 6% x 3/12 = 1.5%. Given days, this course uses days ÷ 365, as the sterling market does; some use 360." },
         { h: "Choosing where to put cash", t: "Treasurers balance **liquidity** (can it be turned into cash quickly?), **safety** (default risk) and **return**, in that order for cash needed soon." }
       ],
       visual: {
@@ -120,7 +120,8 @@
         { h: "Interest-bearing", t: "**Money market deposits** and **certificates of deposit** (CDs) repay the principal **plus interest** at maturity. A CD is **negotiable**: the holder can sell it before maturity. A fixed-term deposit cannot be sold." },
         { h: "Discount instruments", t: "**Treasury bills**, **commercial paper** and **banker's acceptances** pay no interest. They are bought for **less than face value** and repay face value at maturity; the difference is the investor's return." },
         { h: "Commercial paper", t: "**Commercial paper** is short-term, **unsecured** debt of large companies, so only issuers with strong credit ratings can use it. It is usually cheaper than a bank loan." },
-        { h: "Working the numbers", t: "Simple annual yield = (face value - price) ÷ price x 365 ÷ days. Price = face value ÷ (1 + yield x days ÷ 365). CD maturity value = principal x (1 + rate x days ÷ 365). The yield here is measured on the **price paid**, the amount invested; some markets quote a discount rate on face value instead, which gives a slightly different price, so a question always says which basis it uses." },
+        { h: "Working the numbers", t: "Simple annual yield = (face value - price) ÷ price x 365 ÷ days. Price = face value ÷ (1 + yield x days ÷ 365). CD maturity value = principal x (1 + rate x days ÷ 365)." },
+        { h: "Which basis", t: "These yields are measured on the **price paid**, the amount invested. Some markets quote a **discount rate** on face value instead, which gives a slightly different price, so a question always states its basis." },
         { h: "Derivatives", t: "A **derivative** takes its value from something else, such as an interest or exchange rate. **Forwards** and FRAs are tailor-made; **futures** are standardised and exchange-traded with margin; **options** give a right, not an obligation; **swaps** exchange payment streams." },
         { h: "Using derivatives", t: "Derivatives are used to **hedge** (reduce risk on an existing exposure) or to speculate. A company uses them in the money markets mainly to fix future borrowing costs or exchange rates." }
       ],
@@ -737,9 +738,9 @@
     {
       id: "b3c-14", o: "b3c", type: "mc", marks: 2, diff: 2,
       stem: "Wraybourne Co buys 180-day commercial paper with a face value of $5,000,000 for $4,850,000. What is the simple annual yield on the price paid, on a 365-day year?",
-      options: ["3.09%", "6.08%", "6.27%"],
-      answer: 2,
-      wrong: { 0: "This is the return for 180 days, not annualised.", 1: "This divides the discount by face value instead of the price paid." },
+      options: ["1.52%", "3.09%", "6.08%", "6.27%"],
+      answer: 3,
+      wrong: { 0: "This multiplies by 180 ÷ 365 instead of 365 ÷ 180.", 1: "This is the return for 180 days, not annualised.", 2: "This divides the discount by face value instead of the price paid." },
       why: "Return = $150,000. Yield = $150,000 ÷ $4,850,000 x 365 ÷ 180 = 6.27%. The yield is measured against the amount invested and scaled to a 365-day year.",
       rev: ["fact"]
     },
