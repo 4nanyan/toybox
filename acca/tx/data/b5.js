@@ -33,7 +33,7 @@
         { t: "Income tax payable", d: "The income tax liability less tax already deducted at source, such as PAYE." }
       ],
       example: {
-        scenario: "Gideon Varcoe has a salary of £41,000 (PAYE deducted £5,686), property income of £4,000, bank interest of £1,600, dividends of £2,100 and ISA interest of £200 in 2025/26.",
+        scenario: "Hector Varcoe has a salary of £41,000 (PAYE deducted £5,686), property income of £4,000, bank interest of £1,600, dividends of £2,100 and ISA interest of £200 in 2025/26.",
         steps: [
           "Total income = £45,000 non-savings + £1,600 savings + £2,100 dividends = £48,700 (ISA interest exempt). No reliefs: net income £48,700.",
           "Taxable income = £48,700 - £12,570 = £36,130, of which £32,430 non-savings.",
@@ -41,7 +41,7 @@
           "Dividends: £500 at 0%, £1,600 x 8.75% = £140. Liability = £6,486 + £120 + £140 = £6,746.",
           "Payable = £6,746 - £5,686 PAYE = £1,060."
         ],
-        answer: "Gideon's income tax liability is £6,746 and £1,060 is still to pay, under self-assessment."
+        answer: "Hector's income tax liability is £6,746 and £1,060 is still to pay, under self-assessment."
       },
       traps: [
         { wrong: "Exempt income goes into total income.", right: "ISA income, premium bond prizes and other exempt income are left out entirely." },
@@ -852,7 +852,7 @@
     },
     {
       id: "b5d-06", o: "b5d", type: "num", marks: 2, diff: 2,
-      stem: "Tudur Kitto has taxable income of £80,000, all from his salary. He pays £4,000 to a charity under gift aid in 2025/26. How much additional relief does the donation give him in his income tax computation? Give your answer to the nearest £.",
+      stem: "Tudur Rosewithan has taxable income of £80,000, all from his salary. He pays £4,000 to a charity under gift aid in 2025/26. How much additional relief does the donation give him in his income tax computation? Give your answer to the nearest £.",
       answer: { value: 1000, dp: 0, unit: "£" },
       steps: [
         "Gross gift = £4,000 x 100/80 = £5,000.",
@@ -895,7 +895,7 @@
     },
     {
       id: "b5d-10", o: "b5d", type: "num", marks: 2, diff: 3,
-      stem: "Wenna Carveth has a salary of £140,000 and no other income. In 2025/26 she paid £8,000 to charities under gift aid. What is her income tax liability? Give your answer to the nearest £.",
+      stem: "Morwetha Carveth has a salary of £140,000 and no other income. In 2025/26 she paid £8,000 to charities under gift aid. What is her income tax liability? Give your answer to the nearest £.",
       answer: { value: 46703, dp: 0, unit: "£" },
       steps: [
         "Gross gifts = £10,000. Adjusted net income = £130,000, over £125,140, so no personal allowance.",
@@ -1207,11 +1207,11 @@
     },
     {
       id: "b5f-07", o: "b5f", type: "num", marks: 2, diff: 2,
-      stem: "Talan and Elowen Rodda, a married couple living together, own a let house jointly with no declaration. The property profit for 2025/26 is £12,000. Talan's other income makes all his share taxable at 40%; all of Elowen's share is taxable at 20%. What is the total income tax on the property profit? Give your answer to the nearest £.",
+      stem: "Talan and Kerenza Rodda, a married couple living together, own a let house jointly with no declaration. The property profit for 2025/26 is £12,000. Talan's other income makes all his share taxable at 40%; all of Kerenza's share is taxable at 20%. What is the total income tax on the property profit? Give your answer to the nearest £.",
       answer: { value: 3600, dp: 0, unit: "£" },
       steps: [
         "Each is taxed on £6,000.",
-        "Talan: £6,000 x 40% = £2,400; Elowen: £6,000 x 20% = £1,200.",
+        "Talan: £6,000 x 40% = £2,400; Kerenza: £6,000 x 20% = £1,200.",
         "Total = £3,600."
       ],
       why: "The 50:50 rule moves half of the profit to the lower-rate spouse; had Talan owned the house alone, the tax would have been £4,800.",
@@ -1255,11 +1255,11 @@
     },
     {
       id: "b5f-11", o: "b5f", type: "mc", marks: 2, diff: 1,
-      stem: "Jacca and Morwen Udy are married. A let flat is held in Morwen's sole name. How is the rent taxed?",
+      stem: "Jacca and Lamorna Udy are married. A let flat is held in Lamorna's sole name. How is the rent taxed?",
       options: [
         "50:50, as they are married",
         "All on Jacca, as the higher earner",
-        "All on Morwen",
+        "All on Lamorna",
         "50:50 unless they make a declaration"
       ],
       answer: 2,
