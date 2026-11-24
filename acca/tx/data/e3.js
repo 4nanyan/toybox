@@ -222,7 +222,7 @@
         "Gain = £312,000 − £55,600 = £256,400."
       ],
       why: "A company deducts selling costs, the cost and indexation allowance worked on the cost to December 2017.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-02", o: "e3a", type: "mc", marks: 2, diff: 2,
@@ -235,7 +235,7 @@
         2: "This deducts the indexation from nothing; it can only reduce a gain."
       },
       why: "The unindexed gain is £10,000 and indexation would be £43,400, but indexation can only reduce a gain to nil, so the result is neither gain nor loss.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-03", o: "e3a", type: "num", marks: 2, diff: 2,
@@ -247,7 +247,7 @@
         "Gain = £520,000 − £136,240 = £383,760."
       ],
       why: "Each item of cost is indexed from the month it was spent to December 2017, so the extension has its own, smaller factor.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-04", o: "e3a", type: "mc", marks: 2, diff: 2,
@@ -260,7 +260,7 @@
         3: "This adds indexation to the gain; it can only reduce a gain, and none is due."
       },
       why: "Indexation for companies stopped at December 2017, so land bought in 2019 gets none: £260,000 − £190,000 = £70,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-05", o: "e3a", type: "mr", marks: 2, diff: 1,
@@ -279,7 +279,7 @@
         4: "Capital losses cannot reduce income of any kind."
       },
       why: "A company's capital loss reduces its chargeable gains of the same period, and any excess is carried forward against later gains.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-06", o: "e3a", type: "num", marks: 2, diff: 1,
@@ -290,7 +290,7 @@
         "Then the loss brought forward: £34,000 − £25,000 = £9,000."
       ],
       why: "Capital losses of the period are set against its gains, then capital losses brought forward; the net gain joins total profits.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-07", o: "e3a", type: "num", marks: 2, diff: 3,
@@ -302,7 +302,7 @@
         "Gain = £150,000 − £60,000 − £14,700 = £75,300."
       ],
       why: "On a part disposal the cost is shared by A ÷ (A + B), the value of the part sold over the value of the whole; indexation is worked on that share of cost.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-08", o: "e3a", type: "mc", marks: 2, diff: 1,
@@ -320,7 +320,7 @@
         2: "The freeze took effect from December 2017, not March 2018."
       },
       why: "Indexation allowance for companies was frozen from 1 January 2018, so it runs to December 2017 at the latest.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-09", o: "e3a", type: "num", marks: 2, diff: 2,
@@ -333,7 +333,7 @@
         "Gain = £86,000 − £7,200 = £78,800."
       ],
       why: "Spending after December 2017 is deducted as cost but has no indexation allowance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-10", o: "e3a", type: "match", marks: 2, diff: 1,
@@ -347,7 +347,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 1, 1],
       why: "A company's gains are part of total profits taxed at corporation tax rates, with no annual exempt amount; indexation cannot create a loss and capital losses are only carried forward.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-11", o: "e3a", type: "mc", marks: 2, diff: 1,
@@ -365,7 +365,7 @@
         2: "Enhancement expenditure is an allowable cost."
       },
       why: "Companies have no annual exempt amount; costs of disposal, the cost, enhancement and indexation allowance are all deducted.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-12", o: "e3a", type: "num", marks: 2, diff: 2,
@@ -376,7 +376,7 @@
         "Net gains = £60,000 − £25,000 = £35,000."
       ],
       why: "A capital loss is set against gains of the same period, and indexation allowance is not available to increase it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-13", o: "e3a", type: "mc", marks: 2, diff: 1,
@@ -389,11 +389,11 @@
         3: "Both statements are true."
       },
       why: "Indexation allowance is each cost multiplied by its factor (three decimal places), and it can only reduce a gain to nil.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-14", o: "e3a", type: "mc", marks: 2, diff: 2,
-      stem: "Quorvane Ltd sold shares in an unconnected company for £400,000 in 2025. They cost £250,000, and the indexation factor from the date of purchase to December 2017 is 0.334. What is its chargeable gain?",
+      stem: "Quorvane Ltd sold its holding of 2% of the shares in an unconnected company for £400,000 in 2025. They cost £250,000, and the indexation factor from the date of purchase to December 2017 is 0.334. What is its chargeable gain?",
       options: ["£66,500", "£83,500", "£99,900", "£150,000"],
       answer: 0,
       wrong: {
@@ -402,7 +402,7 @@
         3: "This leaves out indexation allowance."
       },
       why: "Unindexed gain £150,000 less indexation of £250,000 x 0.334 = £83,500 gives a gain of £66,500.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-15", o: "e3a", type: "mc", marks: 2, diff: 2,
@@ -415,7 +415,7 @@
         3: "Nothing reduces the trading profit here."
       },
       why: "The capital loss can be set only against chargeable gains, so it is carried forward and total profits are the £100,000 trading profit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3b-01", o: "e3b", type: "mc", marks: 2, diff: 1,
@@ -433,7 +433,7 @@
         3: "There is no last-in, first-out rule for companies."
       },
       why: "For companies, shares sold are matched first with same-day purchases, then purchases in the previous nine days, then the share pool.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3b-02", o: "e3b", type: "num", marks: 2, diff: 2,
@@ -446,20 +446,21 @@
         "Gain = £48,000 − £20,000 − (£24,484 − £20,000) = £23,516."
       ],
       why: "Shares sold from the pool take the same fraction of cost and of indexed cost; the difference between them is the indexation allowance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3b-03", o: "e3b", type: "num", marks: 2, diff: 3,
-      stem: "Ulvetta Ltd's share pool in Vornessa plc, indexed to December 2017, is 9,000 shares with a cost of £27,000 and an indexed cost of £33,300. On 14 November 2025 it bought 1,000 more shares for £8,600. On 20 November 2025 it sold 4,000 shares for £36,000. What is its total chargeable gain? Give your answer to the nearest £.",
-      answer: { value: 16300, dp: 0, unit: "£" },
+      stem: "Ulvetta Ltd's share pool in Vornessa plc, indexed to December 2017, is 9,000 shares with a cost of £27,000 and an indexed cost of £33,300. On 2 March 2026 it sold 4,000 shares for £36,000. It also bought 500 shares for £4,400 on 24 February 2026 and 1,500 shares for £13,000 on 5 March 2026. What is its total chargeable gain on the sale? Give your answer to the nearest £.",
+      answer: { value: 18650, dp: 0, unit: "£" },
       steps: [
-        "Match 1,000 with the purchase of 14 November (previous nine days): £9,000 − £8,600 = £400.",
-        "Match 3,000 from the pool: proceeds £27,000; cost £27,000 x 3/9 = £9,000; indexed cost £33,300 x 3/9 = £11,100.",
-        "Pool gain = £27,000 − £9,000 − £2,100 = £15,900.",
-        "Total = £400 + £15,900 = £16,300."
+        "Match 500 with the purchase of 24 February (previous nine days): £4,500 − £4,400 = £100.",
+        "The purchase of 5 March comes after the sale, so it is not matched with it.",
+        "Match 3,500 from the pool: proceeds £31,500; cost £27,000 x 3,500/9,000 = £10,500; indexed cost £33,300 x 3,500/9,000 = £12,950.",
+        "Pool gain = £31,500 − £10,500 − £2,450 = £18,550.",
+        "Total = £100 + £18,550 = £18,650."
       ],
-      why: "Shares bought in the nine days before a sale are matched before the pool and get no indexation; the rest come from the pool with its indexed cost.",
-      rev: []
+      why: "Shares bought in the nine days before a sale are matched before the pool and get no indexation; a company never matches later purchases; the rest come from the pool with its indexed cost.",
+      rev: ['fact']
     },
     {
       id: "e3b-04", o: "e3b", type: "mc", marks: 2, diff: 2,
@@ -477,7 +478,7 @@
         3: "The purchase of 3 December, within nine days, comes before the pool."
       },
       why: "Same-day shares first (1,000), then shares bought in the previous nine days (500 on 3 December), then the pool (500); the purchase of 15 December is later and is not matched.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3b-05", o: "e3b", type: "match", marks: 2, diff: 1,
@@ -491,7 +492,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 0],
       why: "Companies match same-day purchases, then the previous nine days, then the pool, whose indexed cost stopped rising at December 2017. The 30-day rule is for individuals.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3b-06", o: "e3b", type: "num", marks: 2, diff: 3,
@@ -503,7 +504,7 @@
         "Gain = £30,000 − £17,000 − (£19,500 − £17,000) = £10,500."
       ],
       why: "Purchases after December 2017 are added to both cost and indexed cost at their cost, as no further indexation is given.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3b-07", o: "e3b", type: "mr", marks: 2, diff: 2,
@@ -522,7 +523,7 @@
         4: "Companies have no 30-day rule; later purchases simply join the pool."
       },
       why: "The pool tracks number, cost and indexed cost; on a sale the same fraction of each is taken, and their difference is the indexation allowance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3b-08", o: "e3b", type: "num", marks: 2, diff: 2,
@@ -533,7 +534,7 @@
         "Indexed cost carried forward = £45,600 x 8,000/12,000 = £30,400."
       ],
       why: "A sale takes the same fraction of the pool's indexed cost as of its shares, so the rest is carried forward.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3b-09", o: "e3b", type: "mc", marks: 2, diff: 2,
@@ -546,7 +547,7 @@
         3: "This uses the whole indexation as a loss; indexation cannot create a loss."
       },
       why: "The unindexed gain is £1,000; indexation of £2,000 can reduce it only to nil, so there is neither gain nor loss.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3b-10", o: "e3b", type: "mc", marks: 2, diff: 1,
@@ -559,7 +560,7 @@
         3: "Statement 2 is true: same-day purchases come first."
       },
       why: "Company share matching looks only at the same day, the previous nine days and the pool; shares bought after the sale are not matched with it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3b-11", o: "e3b", type: "num", marks: 2, diff: 2,
@@ -572,7 +573,7 @@
         "Total = £200 + £6,600 = £6,800."
       ],
       why: "The same-day purchase is matched first, without indexation; the rest of the sale comes from the pool.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3b-12", o: "e3b", type: "mc", marks: 2, diff: 1,
@@ -585,7 +586,7 @@
         3: "The period is nine days, not ten."
       },
       why: "A company matches same-day purchases, then purchases in the previous nine days, then the share pool.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3b-13", o: "e3b", type: "num", marks: 2, diff: 2,
@@ -597,7 +598,7 @@
         "Indexed cost = £12,368 + £17,820 = £30,188."
       ],
       why: "Each cost in the pool is increased by indexation from when it was spent to December 2017; the indexed cost is the total.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3b-14", o: "e3b", type: "match", marks: 2, diff: 2,
@@ -611,7 +612,7 @@
       cols: ["Matched before the pool", "Matched as part of the pool", "Not matched with the sale"],
       answer: [0, 0, 1, 2],
       why: "The same-day and nine-day purchases are matched first; the rest of the sale comes from the pool of older shares; a purchase after the sale is not matched with it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3c-01", o: "e3c", type: "num", marks: 2, diff: 2,
@@ -623,7 +624,7 @@
         "Gain = £15,000 − £6,000 − £2,000 = £7,000."
       ],
       why: "Bonus shares join the pool at no cost, so the cost and indexed cost are spread over more shares.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3c-02", o: "e3c", type: "num", marks: 2, diff: 2,
@@ -636,7 +637,7 @@
         "Gain = £14,000 − £6,500 − £1,500 = £6,000."
       ],
       why: "Rights shares join the pool at the price paid; paid for after December 2017, they add no indexation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3c-03", o: "e3c", type: "num", marks: 2, diff: 3,
@@ -649,7 +650,7 @@
         "Gain = £60,000 − £29,800 − £10,688 = £19,512."
       ],
       why: "The rights shares join the holding at their cost, and their cost is indexed from when it was paid in May 2014, not from April 2006.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3c-04", o: "e3c", type: "mc", marks: 2, diff: 1,
@@ -667,19 +668,19 @@
         2: "No gain arises to deduct: the exchange is not a disposal at all."
       },
       why: "A share-for-share exchange for genuine commercial reasons, giving the buyer more than 25%, is not a disposal; the new shares stand in the old shares' place with their cost and indexed cost.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3c-05", o: "e3c", type: "num", marks: 2, diff: 3,
-      stem: "Velvarra Ltd held 20,000 shares in Wistrevan plc with a cost of £40,000 and an indexed cost of £52,000. In 2025 Yorvantis plc took over Wistrevan plc, giving for each share two Yorvantis plc shares worth £3 each and £1.50 in cash. What chargeable gain arises on the takeover? Give your answer to the nearest £.",
-      answer: { value: 19600, dp: 0, unit: "£" },
+      stem: "Velvarra Ltd held 30,000 shares in Wistrevan plc with a cost of £48,000 and an indexed cost of £60,000. In 2025 Yorvantis plc took over Wistrevan plc, giving for each share two Yorvantis plc shares worth £2.50 each and £1 in cash. What chargeable gain arises on the takeover? Give your answer to the nearest £.",
+      answer: { value: 20000, dp: 0, unit: "£" },
       steps: [
-        "Consideration: shares 40,000 x £3 = £120,000; cash £30,000; total £150,000.",
-        "Cost of the cash part: £40,000 x 30/150 = £8,000; indexed cost £52,000 x 30/150 = £10,400.",
-        "Gain = £30,000 − £8,000 − £2,400 = £19,600."
+        "Consideration: shares 60,000 x £2.50 = £150,000; cash 30,000 x £1 = £30,000; total £180,000.",
+        "Cost of the cash part: £48,000 x 30/180 = £8,000; indexed cost £60,000 x 30/180 = £10,000.",
+        "Gain = £30,000 − £8,000 − £2,000 = £20,000."
       ],
       why: "Cash received on a takeover is a part disposal: cost and indexed cost are shared between the cash and the new shares by market value.",
-      rev: []
+      rev: ['fact']
     },
     {
       id: "e3c-06", o: "e3c", type: "num", marks: 2, diff: 2,
@@ -690,7 +691,7 @@
         "Cost given to the new shares = £24,000 x 40,000/48,000 = £20,000."
       ],
       why: "On a takeover with mixed consideration, the original cost is shared between the new shares and the cash by their market values.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3c-07", o: "e3c", type: "mr", marks: 2, diff: 2,
@@ -709,7 +710,7 @@
         4: "Cash is a disposal; the relief is for consideration in shares."
       },
       why: "The relief applies where the buyer obtains more than 25% of the target (or makes a general offer for control) and the exchange is a genuine commercial arrangement.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3c-08", o: "e3c", type: "num", marks: 2, diff: 2,
@@ -720,7 +721,7 @@
         "Cost given to the preference shares = £30,000 x 10,000/50,000 = £6,000."
       ],
       why: "On a reorganisation the original cost is shared between the new classes of shares in proportion to their market values just after it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3c-09", o: "e3c", type: "match", marks: 2, diff: 1,
@@ -734,7 +735,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 1, 0],
       why: "Bonus shares are free; rights shares add what was paid. A reorganisation is not a disposal, but cash received on a takeover is a part disposal.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3c-10", o: "e3c", type: "mc", marks: 2, diff: 2,
@@ -747,7 +748,7 @@
         3: "Both statements are true."
       },
       why: "Bonus shares only increase the number of shares; rights shares add their cost, indexed from the date of payment until December 2017.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3c-11", o: "e3c", type: "mc", marks: 2, diff: 1,
@@ -765,7 +766,7 @@
         3: "Their acquisition date is not the date of sale."
       },
       why: "Bonus shares join the original holding as though bought with it, at no extra cost.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3c-12", o: "e3c", type: "mc", marks: 2, diff: 2,
@@ -778,7 +779,7 @@
         3: "This leaves out both the rights cost and the indexation."
       },
       why: "Rights shares 2,000 x £2.50 = £5,000 join the pool: cost £17,000, indexed cost £20,000. Gain = £40,000 − £17,000 − £3,000 = £20,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3c-13", o: "e3c", type: "num", marks: 2, diff: 2,
@@ -789,29 +790,29 @@
         "Gain = £50,000 − £18,000 − (£22,000 − £18,000) = £28,000."
       ],
       why: "After a share-for-share exchange the new shares stand in the old ones' place, so their sale uses the original cost and indexed cost.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3d-01", o: "e3d", type: "num", marks: 2, diff: 1,
-      stem: "Kalvenor Ltd sold its factory in September 2025 for £800,000, making an indexed gain of £290,000. In January 2026 it bought a new factory for its trade for £850,000 and claims rollover relief. What is the base cost of the new factory? Give your answer to the nearest £.",
-      answer: { value: 560000, dp: 0, unit: "£" },
+      stem: "Kalvenor Ltd sold its factory in September 2025 for £640,000, making an indexed gain of £185,000. In January 2026 it bought a new factory for its trade for £700,000 and claims rollover relief. What is the base cost of the new factory? Give your answer to the nearest £.",
+      answer: { value: 515000, dp: 0, unit: "£" },
       steps: [
-        "All the proceeds of £800,000 are reinvested, so the whole gain of £290,000 is rolled over.",
-        "Base cost = £850,000 − £290,000 = £560,000."
+        "All the proceeds of £640,000 are reinvested, so the whole gain of £185,000 is rolled over.",
+        "Base cost = £700,000 − £185,000 = £515,000."
       ],
       why: "With full reinvestment the whole gain is deducted from the cost of the replacement, postponing it until that asset is sold.",
-      rev: []
+      rev: ['fact']
     },
     {
       id: "e3d-02", o: "e3d", type: "num", marks: 2, diff: 2,
-      stem: "Lumetrel Ltd sold a warehouse used in its trade for £800,000, making an indexed gain of £290,000. Within a year it bought a replacement warehouse for £720,000 and claims rollover relief. What gain is chargeable now? Give your answer to the nearest £.",
-      answer: { value: 80000, dp: 0, unit: "£" },
+      stem: "Lumetrel Ltd sold a warehouse used in its trade for £550,000, making an indexed gain of £210,000. Within a year it bought a replacement warehouse for £505,000 and claims rollover relief. What gain is chargeable now? Give your answer to the nearest £.",
+      answer: { value: 45000, dp: 0, unit: "£" },
       steps: [
-        "Proceeds not reinvested = £800,000 − £720,000 = £80,000.",
-        "This is less than the gain of £290,000, so £80,000 is chargeable now; £210,000 is rolled over."
+        "Proceeds not reinvested = £550,000 − £505,000 = £45,000.",
+        "This is less than the gain of £210,000, so £45,000 is chargeable now; £165,000 is rolled over."
       ],
       why: "With partial reinvestment, the gain chargeable now is the lower of the gain and the proceeds not reinvested.",
-      rev: []
+      rev: ['fact']
     },
     {
       id: "e3d-03", o: "e3d", type: "mc", marks: 2, diff: 2,
@@ -824,7 +825,7 @@
         3: "£80,000 is the proceeds not reinvested, which exceeds the gain."
       },
       why: "Proceeds not reinvested of £80,000 exceed the gain of £60,000, so the whole gain is chargeable now and none can be rolled over.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3d-04", o: "e3d", type: "mc", marks: 2, diff: 1,
@@ -842,7 +843,7 @@
         3: "The window closes 36 months after the sale and also opens 12 months before it."
       },
       why: "The replacement must be bought in the period starting 12 months before and ending 36 months after the disposal.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3d-05", o: "e3d", type: "mr", marks: 2, diff: 1,
@@ -861,7 +862,7 @@
         4: "A let building is an investment, not used in the company's own trade."
       },
       why: "For companies, rollover relief covers land and buildings and fixed plant and machinery used in the trade, but not goodwill.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3d-06", o: "e3d", type: "mc", marks: 2, diff: 2,
@@ -879,18 +880,18 @@
         3: "Reinvestment in a depreciating asset only defers the gain."
       },
       why: "Plant with a life of 60 years or less is a depreciating asset: the gain is deferred until the earliest of its sale, it ceasing to be used in the trade, or 10 years after purchase.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3d-07", o: "e3d", type: "num", marks: 2, diff: 2,
-      stem: "In August 2025 Pravessa Ltd sold a building at an indexed gain of £120,000 and in December 2025 bought fixed plant for its trade for £400,000, claiming rollover relief. What is the base cost of the plant for a future disposal? Give your answer to the nearest £.",
-      answer: { value: 400000, dp: 0, unit: "£" },
+      stem: "In May 2025 Pravessa Ltd sold a warehouse used in its trade at an indexed gain of £95,000 and in October 2025 bought fixed plant for its trade for £360,000, claiming rollover relief. What is the base cost of the plant for a future disposal? Give your answer to the nearest £.",
+      answer: { value: 360000, dp: 0, unit: "£" },
       steps: [
         "Fixed plant is a depreciating asset, so the gain is deferred, not deducted from its cost.",
-        "Base cost of the plant = its cost, £400,000."
+        "Base cost of the plant = its cost, £360,000."
       ],
       why: "On reinvestment in a depreciating asset the gain is held over separately and charged later; the new asset's cost is not reduced.",
-      rev: []
+      rev: ['fact']
     },
     {
       id: "e3d-08", o: "e3d", type: "num", marks: 2, diff: 3,
@@ -903,7 +904,7 @@
         "Base cost = £680,000 − £318,000 = £362,000."
       ],
       why: "The indexed gain is rolled over except for the proceeds not reinvested, and the amount rolled over reduces the cost of the new building.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3d-09", o: "e3d", type: "match", marks: 2, diff: 2,
@@ -917,7 +918,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 1, 0],
       why: "Companies' goodwill does not qualify; the window opens 12 months before the sale; a gain on reinvestment in fixed plant is deferred, not deducted; the indexed gain is what is relieved.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3d-10", o: "e3d", type: "mc", marks: 2, diff: 2,
@@ -930,7 +931,7 @@
         3: "Statement 2 is true: the window opens 12 months before the sale."
       },
       why: "For a company, qualifying assets are land and buildings and fixed plant and machinery; a replacement bought up to 12 months before the disposal qualifies.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3d-11", o: "e3d", type: "mc", marks: 2, diff: 2,
@@ -948,19 +949,19 @@
         3: "The 4 years run from the end of the later period, the one of the purchase."
       },
       why: "A company's rollover relief claim must be made within 4 years of the end of the later of the accounting periods of the disposal and the acquisition.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3d-12", o: "e3d", type: "num", marks: 2, diff: 2,
-      stem: "Ulvarone Ltd bought a new factory in January 2026 for £850,000 and rolled a gain of £290,000 into it. In 2030 it sells the factory for £1,000,000, without reinvesting. What is its chargeable gain on the sale? Give your answer to the nearest £.",
-      answer: { value: 440000, dp: 0, unit: "£" },
+      stem: "Ulvarone Ltd bought a new factory in March 2026 for £920,000 and rolled a gain of £260,000 into it. In 2030 it sells the factory for £1,050,000, without reinvesting. What is its chargeable gain on the sale? Give your answer to the nearest £.",
+      answer: { value: 390000, dp: 0, unit: "£" },
       steps: [
-        "Base cost = £850,000 − £290,000 = £560,000.",
+        "Base cost = £920,000 − £260,000 = £660,000.",
         "No indexation, as the factory was bought after December 2017.",
-        "Gain = £1,000,000 − £560,000 = £440,000."
+        "Gain = £1,050,000 − £660,000 = £390,000."
       ],
       why: "Rollover relief postpones a gain by reducing the new asset's base cost, so the rolled-over gain is taxed when the new asset is sold.",
-      rev: []
+      rev: ['fact']
     },
     {
       id: "e3d-13", o: "e3d", type: "match", marks: 2, diff: 3,
@@ -974,7 +975,7 @@
       cols: ["Gain rolled over", "Gain deferred", "No relief"],
       answer: [0, 1, 2, 2],
       why: "A non-depreciating asset bought in the window takes the gain off its cost; a depreciating asset defers the gain; a purchase after 36 months or of goodwill gives a company no relief.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3d-14", o: "e3d", type: "num", marks: 2, diff: 3,
@@ -986,7 +987,7 @@
         "Gain rolled over = £214,400 − £40,000 = £174,400."
       ],
       why: "Only the proceeds not reinvested are taxed now, up to the gain; the rest of the indexed gain is rolled over into the new building.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -1011,7 +1012,7 @@
             "Gain = £900,000 − £400,000 − £156,800 = £343,200."
           ],
           why: "A company deducts the cost and indexation allowance worked on the cost to December 2017.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e3-01-2", type: "num", marks: 2, diff: 2,
@@ -1022,7 +1023,7 @@
             "Proceeds not reinvested = £900,000 − £850,000 = £50,000, less than the gain, so £50,000 is chargeable."
           ],
           why: "Where only part of the proceeds is reinvested, the gain chargeable now is the lower of the gain and the proceeds not reinvested.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e3-01-3", type: "mc", marks: 2, diff: 2,
@@ -1035,7 +1036,7 @@
             3: "A factory is not a depreciating asset, so the gain rolled over reduces its cost."
           },
           why: "Gain rolled over = £343,200 − £50,000 = £293,200, deducted from the new factory's cost: £850,000 − £293,200 = £556,800.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e3-01-4", type: "num", marks: 2, diff: 3,
@@ -1048,7 +1049,7 @@
             "Total = £400 + £16,800 = £17,200."
           ],
           why: "Shares bought in the nine days before a sale are matched before the pool and get no indexation; the rest of the sale comes from the indexed pool.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e3-01-5", type: "mc", marks: 2, diff: 1,
@@ -1066,10 +1067,10 @@
             2: "Capital losses cannot be carried back."
           },
           why: "A capital loss brought forward is set against the company's chargeable gains of later periods, here the gains of the year ended 31 March 2026.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };

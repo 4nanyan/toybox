@@ -446,11 +446,11 @@
     },
     {
       id: "b2a-14", o: "b2a", type: "mc", marks: 2, diff: 1,
-      stem: "Ilsa Brand is found to be an employee of Kestrel Vane Ltd. Which NIC is due on his pay?",
+      stem: "Ilsa Brand is found to be an employee of Kestrel Vane Ltd. Which NIC is due on her pay?",
       options: [
         "Class 4 NIC paid by Ilsa only",
         "Class 1A NIC paid by Kestrel Vane only",
-        "No NIC, as he works part-time",
+        "No NIC, as she works part-time",
         "Class 1 NIC paid by Ilsa and by Kestrel Vane"
       ],
       answer: 3,
@@ -516,7 +516,7 @@
     },
     {
       id: "b2b-04", o: "b2b", type: "mc", marks: 2, diff: 2,
-      stem: "Thea Wickens is a director of Bramblewick Ltd (year end 31 December). Her bonus for the year ended 31 December 2025 was determined on 12 May 2026, credited to her account on 20 May 2026, and became payable and was paid on 30 June 2026. In which tax year is it taxed?",
+      stem: "Thea Wickens is a director of Quellbright Ltd (year end 31 December). Her bonus for the year ended 31 December 2025 was determined on 12 May 2026, credited to her account on 20 May 2026, and became payable and was paid on 30 June 2026. In which tax year is it taxed?",
       options: ["2024/25", "2025/26", "2026/27", "2027/28"],
       answer: 2,
       wrong: { 0: "2024/25 ended on 5 April 2025, before any of the dates.", 1: "The bonus was earned in 2025 but employment income is taxed when received.", 3: "All the dates fall before 5 April 2027." },
@@ -599,7 +599,7 @@
     },
     {
       id: "b2b-11", o: "b2b", type: "num", marks: 2, diff: 2,
-      stem: "Yorick Penn, an employee, was paid a salary of £3,000 a month throughout 2025/26. He received a bonus of £4,000 on 30 June 2025 (for the year ended 31 March 2025) and was told on 1 March 2026 that he was entitled to a bonus of £5,000 for the year ended 31 December 2025, which was paid on 15 April 2026. What is his employment income for 2025/26? Give your answer to the nearest £.",
+      stem: "Yorick Penn, an employee, was paid a salary of £3,000 a month throughout 2025/26. He received a bonus of £4,000 on 30 June 2025 (for the year ended 31 March 2025) and became entitled to be paid a bonus of £5,000 for the year ended 31 December 2025 on 1 March 2026, but it was not paid until 15 April 2026. What is his employment income for 2025/26? Give your answer to the nearest £.",
       answer: { value: 45000, dp: 0, unit: "£" },
       steps: [
         "Salary: 12 x £3,000 = £36,000.",
@@ -640,11 +640,11 @@
     },
     {
       id: "b2b-14", o: "b2b", type: "mc", marks: 2, diff: 2,
-      stem: "Under the receipts basis, the time of receipt of an employee's earnings is the ________ of the date of payment and the date of entitlement to payment. Which word correctly completes this sentence?",
-      options: ["later", "earlier", "average", "last day of the month"],
+      stem: "Lior Ashdown, an employee who is not a director, asks his employer for an advance of £1,500 of his April 2026 salary. It is paid to him on 27 March 2026; under his contract he becomes entitled to April's salary on 30 April 2026. In which tax year is the £1,500 taxed?",
+      options: ["2024/25", "2025/26", "2026/27", "Split between 2025/26 and 2026/27"],
       answer: 1,
-      wrong: { 0: "Taking the later date would let tax be deferred; the rule takes the earlier.", 2: "No averaging is used.", 3: "There is no month-end rule for employees." },
-      why: "Earnings are received at the earlier of payment and entitlement to payment, so entitlement can make them taxable before they are paid.",
+      wrong: { 0: "2024/25 ended on 5 April 2025, before the advance was paid.", 2: "The work is done and entitlement arises in 2026/27, but the money was paid earlier, in 2025/26.", 3: "Earnings are not apportioned between tax years; they are taxed when received." },
+      why: "Under the receipts basis, earnings are received at the earlier of payment and entitlement. Payment on 27 March 2026 comes first, so the advance is taxed in 2025/26.",
       rev: []
     },
     // b2c: employee expenses and mileage allowances
@@ -744,11 +744,11 @@
     },
     {
       id: "b2c-09", o: "b2c", type: "match", marks: 2, diff: 2,
-      stem: "Hester Vail is an employee. Can she deduct each of the following from her employment income?",
+      stem: "Hester Vail is an employee. Is each of the following deducted in computing her taxable employment income?",
       rows: [
         "Train fares from her office to a meeting at a supplier",
         "Her annual subscription to a gym near the office",
-        "Contributions to her employer's occupational pension scheme",
+        "Her own contributions to her employer's occupational pension scheme",
         "The cost of her daily bus to the office"
       ],
       cols: ["Yes", "No"],
@@ -875,7 +875,7 @@
     },
     {
       id: "b2d-06", o: "b2d", type: "mr", marks: 2, diff: 2,
-      stem: "Copperleaf Ltd registered to payroll its employees' car benefits from 2025/26. Which TWO of the following are correct?",
+      stem: "Verdigrove Ltd registered to payroll its employees' car benefits from 2025/26. Which TWO of the following are correct?",
       options: [
         "The value of each car benefit is added to taxable pay each payday",
         "The car benefits must still be reported on form P11D",
@@ -1234,7 +1234,7 @@
       items: [
         {
           id: "mtq-b2-01-1", type: "num", marks: 2, diff: 2,
-          stem: "What is Kit's car benefit for 2025/26? Give your answer to the nearest £.",
+          stem: "What is Kit's car benefit for 2025/26? Give your answer to the nearest £, rounding (not truncating) any pence.",
           answer: { value: 7367, dp: 0, unit: "£" },
           steps: [
             "144 g/km rounds down to 140: 17% + (140 - 55) ÷ 5 = 17% + 17% = 34%.",
@@ -1297,7 +1297,7 @@
   cr: [
     {
       id: "cr-b2-01", area: "b", o: ["b2b", "b2c", "b2e"],
-      scenario: "Odessa Varley is employed as operations director of Brindlecombe Ltd, whose accounting year ends on 31 December. She has no other employment. Her salary for 2025/26 is £64,000. Her bonus of £5,000 for the year ended 31 December 2024 was determined, credited to her and paid on 30 April 2025, and will receive a bonus of £6,500 for the year ended 31 December 2025 on 30 April 2026; the board determined that bonus on 20 April 2026. Brindlecombe provides the benefits set out in the table below. It also pays all the running costs of the car, including insurance and servicing, and made the loan to help Odessa refit her kitchen; she pays no interest on it. Odessa pays £75 a month for her private use of the car. Brindlecombe also gives her a workplace parking space and one mobile phone, and holds an annual staff party costing £130 a head, which she attends. She pays an annual subscription of £320 to an HMRC-approved professional body relevant to her job; Brindlecombe does not refund it. Odessa's other income for 2025/26 is bank interest of £1,800 and dividends of £2,600. She makes no pension contributions or gift aid donations. Odessa is thinking of asking Brindlecombe to change her car arrangements from 2026/27, as she feels her taxable benefits are high, and she has asked why the improvement made to her house in January 2026 has not been taken into account. The accommodation is not job-related: Odessa's duties do not require her to live in it, and it is not provided for security.",
+      scenario: "Odessa Varley is employed as operations director of Brindlecombe Ltd, whose accounting year ends on 31 December. She has no other employment. Her salary for 2025/26 is £64,000. Her bonus of £5,000 for the year ended 31 December 2024 was determined, credited to her and paid on 30 April 2025, and she will receive a bonus of £6,500 for the year ended 31 December 2025 on 30 April 2026; the board determined that bonus on 20 April 2026. Brindlecombe provides the benefits set out in the table below. It also pays all the running costs of the car, including insurance and servicing, and made the loan to help Odessa refit her kitchen; she pays no interest on it. Odessa pays £75 a month for her private use of the car. Brindlecombe also gives her a workplace parking space and one mobile phone, and holds an annual staff party costing £130 a head, which she attends. She pays an annual subscription of £320 to an HMRC-approved professional body relevant to her job; Brindlecombe does not refund it. Odessa's other income for 2025/26 is bank interest of £1,800 and dividends of £2,600. She makes no pension contributions or gift aid donations. Odessa is thinking of asking Brindlecombe to change her car arrangements from 2026/27, as she feels her taxable benefits are high, and she has asked why the improvement made to her house in January 2026 has not been taken into account. The accommodation is not job-related: Odessa's duties do not require her to live in it, and it is not provided for security.",
       table: {
         caption: "Odessa Varley: benefits provided by Brindlecombe Ltd in 2025/26",
         head: ["Benefit", "Details"],
@@ -1313,7 +1313,7 @@
       items: [
         {
           id: "cr-b2-01-1", type: "fill", marks: 7, diff: 2, unit: "£",
-          stem: "Complete Odessa's employment income for 2025/26. Enter 0 for an item that is not taxable. Show each figure to the nearest £.",
+          stem: "Complete Odessa's employment income for 2025/26. Enter 0 for an item that is not taxable, and enter the deduction as a positive figure. Show each figure to the nearest £, rounding (not truncating) any pence.",
           lines: [
             { t: "Salary", v: 64000 },
             { t: "Bonus", gap: { value: 5000, dp: 0 } },
@@ -1322,7 +1322,7 @@
             { t: "Living accommodation (annual value and additional benefit)", gap: { value: 8825, dp: 0 } },
             { t: "Beneficial loan", gap: { value: 450, dp: 0 } },
             { t: "Workplace parking, mobile phone and staff party", gap: { value: 0, dp: 0 } },
-            { t: "Less: professional subscription (deducted)", gap: { value: 320, dp: 0 } },
+            { t: "Less: professional subscription", gap: { value: 320, dp: 0 } },
             { t: "Employment income", gap: { value: 93480, dp: 0 }, total: true }
           ],
           steps: [
@@ -1340,26 +1340,26 @@
         },
         {
           id: "cr-b2-01-2", type: "fill", marks: 5, diff: 2, unit: "£",
-          stem: "Odessa's employment income for 2025/26 is £93,480. Complete her income tax liability for 2025/26. Show each figure to the nearest £.",
+          stem: "For this task only, assume that Odessa's employment income for 2025/26 is £88,000 (a figure chosen for this task, not your answer to task 1). Complete her income tax liability for 2025/26. Show each figure to the nearest £, rounding (not truncating) any pence.",
           lines: [
-            { t: "Employment income", v: 93480 },
+            { t: "Employment income", v: 88000 },
             { t: "Bank interest", v: 1800 },
             { t: "Dividends", v: 2600 },
-            { t: "Total income", gap: { value: 97880, dp: 0 }, total: true },
+            { t: "Total income", gap: { value: 92400, dp: 0 }, total: true },
             { t: "Less: personal allowance", gap: { value: 12570, dp: 0 } },
-            { t: "Taxable income", gap: { value: 85310, dp: 0 }, total: true },
-            { t: "Tax on non-savings income (basic and higher rate)", gap: { value: 24824, dp: 0 } },
+            { t: "Taxable income", gap: { value: 79830, dp: 0 }, total: true },
+            { t: "Tax on non-savings income (basic and higher rate)", gap: { value: 22632, dp: 0 } },
             { t: "Tax on savings income", gap: { value: 520, dp: 0 } },
             { t: "Tax on dividend income", gap: { value: 709, dp: 0 } },
-            { t: "Income tax liability", gap: { value: 26053, dp: 0 }, total: true }
+            { t: "Income tax liability", gap: { value: 23861, dp: 0 }, total: true }
           ],
           steps: [
-            "Total income = £93,480 + £1,800 + £2,600 = £97,880. Adjusted net income is under £100,000, so the full personal allowance of £12,570 is given.",
-            "Taxable income = £97,880 - £12,570 = £85,310, of which non-savings £80,910, savings £1,800 and dividends £2,600.",
-            "Non-savings: £37,700 x 20% = £7,540; £43,210 x 40% = £17,284; total £24,824.",
+            "Total income = £88,000 + £1,800 + £2,600 = £92,400. Adjusted net income is under £100,000, so the full personal allowance of £12,570 is given.",
+            "Taxable income = £92,400 - £12,570 = £79,830, of which non-savings £75,430, savings £1,800 and dividends £2,600.",
+            "Non-savings: £37,700 x 20% = £7,540; £37,730 x 40% = £15,092; total £22,632.",
             "Savings: she is a higher rate taxpayer, so £500 at 0% and £1,300 x 40% = £520 (no starting rate, as non-savings income exceeds £5,000).",
             "Dividends: £500 at 0% and £2,100 x 33.75% = £708.75, so £709.",
-            "Liability = £24,824 + £520 + £709 = £26,053."
+            "Liability = £22,632 + £520 + £709 = £23,861."
           ],
           why: "Income is taxed in the order non-savings, savings, dividends; a higher rate taxpayer has a £500 savings nil rate band and everyone has a £500 dividend nil rate band.",
           rev: []
