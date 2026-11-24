@@ -471,7 +471,7 @@
       answer: 0,
       wrong: { 1: "The chair's statement is other information: the auditor reads it, but the opinion does not cover it.", 2: "A forecast is not part of the financial statements.", 3: "The auditor considers internal control to design procedures, not to give an opinion on it." },
       why: "The opinion covers the complete set of financial statements, including the notes and significant accounting policies; it does not extend to the other information, forecasts or the effectiveness of internal control.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "e5b-10", o: "e5b", type: "mc", marks: 2, diff: 1,
@@ -961,7 +961,7 @@
           answer: 0,
           wrong: { 1: "The administrator's statement is the evidence: the balance will not be recovered.", 2: "Emphasis of matter is for matters properly presented or disclosed, not for misstatements.", 3: "A key audit matter is never a substitute for a modified opinion." },
           why: "The administrator has said unsecured creditors will receive nothing, so the auditor has evidence that receivables and profit are overstated by $650,000: a misstatement, which modifies the opinion if material.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e5-01-3", type: "mc", marks: 2, diff: 2,
@@ -991,7 +991,7 @@
           rev: ['solve', 'fact']
         }
       ],
-      rev: ['fact']
+      rev: ['solve', 'fact']
     }
   ],
   cr: [

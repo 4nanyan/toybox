@@ -7,7 +7,7 @@ let fails = 0; const ok = (c, m) => { console.log((c ? 'ok   ' : 'FAIL ') + m); 
 (async () => {
   const { browser, page, errors } = await open({});
   await page.goto(ORIGIN + `/toybox/acca/${PAPER}/mock/`); await page.waitForSelector('#go');
-  const plan = await page.evaluate(async () => { const b = await Acca.bank('../data/'); const p = Acca.mockPlan(b), X = b.P.meta.exam; return { n: p.otq2 + p.otq1 + p.mtq + (p.cr || 0), marks: p.otq2 * 2 + p.otq1 + p.mtq * X.mtqMarks + (p.cr || 0) * (X.crMarks || 0), full: p.full, mtq: p.mtq, cr: p.cr || 0, areas: Object.keys(p.weight).length }; });
+  const plan = await page.evaluate(async () => { const b = await Acca.bank('../data/'); const p = Acca.mockPlan(b), X = b.P.meta.exam; return { n: p.otq2 + p.otq1 + p.mtq + (p.cr || 0), marks: p.otq2 * 2 + p.otq1 + p.mtq * X.mtqMarks + (p.crMarksList || []).reduce((s, m) => s + m, 0), otq: p.otq2 + p.otq1, full: p.full, mtq: p.mtq, cr: p.cr || 0, areas: Object.keys(p.weight).length }; });
   ok(new RegExp(`${plan.n}\\s*questions`).test((await page.textContent('.mk-stats')).replace(/\s+/g, ' ')), `${plan.full ? 'the full exam' : 'a mini mock'}: ${plan.n} questions, ${plan.marks} marks`);
   await page.click('#go'); await page.waitForSelector('.mock-nav');
   ok((await page.locator('.mock-nav button').count()) === plan.n, 'every question in the strip');
@@ -19,7 +19,7 @@ let fails = 0; const ok = (c, m) => { console.log((c ? 'ok   ' : 'FAIL ') + m); 
   await page.locator('.mock-nav button').last().click(); page.once('dialog', d => d.accept()); await page.click('#end'); await page.waitForSelector('.res-card');
   const num = (await page.textContent('.res-num')).trim(), line = await page.textContent('.res-line');
   ok(num === '100%' && new RegExp(`${plan.marks} of ${plan.marks}`).test(line), `the keys score ${num} (${line.trim()})`);
-  const bars = await page.locator('.res-bar').count(); ok(bars === 1 + (plan.mtq ? 1 : 0) + (plan.cr ? 1 : 0) + plan.areas, `bars: sections and areas (${bars})`);
+  const bars = await page.locator('.res-bar').count(); ok(bars === (plan.otq ? 1 : 0) + (plan.mtq ? 1 : 0) + (plan.cr ? 1 : 0) + plan.areas, `bars: sections and areas (${bars}, want ${(plan.otq ? 1 : 0) + (plan.mtq ? 1 : 0) + (plan.cr ? 1 : 0) + plan.areas})`);
   ok(errors.length === 0, 'no page errors ' + JSON.stringify(errors.slice(0, 2)));
   console.log(fails ? fails + ' FAILED' : 'all passed'); await browser.close(); process.exit(fails ? 1 : 0);
 })().catch(e => { console.error(e); process.exit(1); });

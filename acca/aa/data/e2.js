@@ -622,7 +622,7 @@
       answer: [0, 1],
       wrong: { 2: "Losing key management is an indicator only where they are not replaced; here a successor is in post.", 3: "Renewal of the overdraft is a mitigating factor: finance is secure.", 4: "The line of business is not itself an indicator." },
       why: "A strong new competitor is an operating indicator, and heavy operating losses with negative operating cash flow are financial indicators. Renewed bank finance tends to lessen, not raise, the doubt.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "e2c-07", o: "e2c", type: "mc", marks: 2, diff: 2,
@@ -1135,7 +1135,7 @@
           answer: 1,
           wrong: { 0: "Nine months from the year end falls short of the twelve months IFRS requires.", 2: "The period runs from the end of the reporting period, not from the loan's due date.", 3: "Two years would cover the period, but it is not the earliest date that does." },
           why: "IFRS asks management to look at least twelve months from the end of the reporting period: twelve months from 31 March 20X6 is 31 March 20X7.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e2-01-4", type: "match", marks: 2, diff: 2,
@@ -1156,7 +1156,7 @@
           rev: ['solve', 'fact']
         }
       ],
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "mtq-e2-02", area: "e", o: ["e2d", "e2e", "e2f"],
@@ -1187,7 +1187,7 @@
           answer: 3,
           wrong: { 0: "A material uncertainty is a doubt, not a decision or need to stop trading, so the going concern basis can still be used.", 1: "The basis applies to the statements as a whole, not to selected balances.", 2: "The basis must change if the entity is no longer a going concern; it is not fixed." },
           why: "The going concern basis is set aside only if management intends to liquidate or stop trading, or has no realistic alternative. Where it is still appropriate, a material uncertainty is dealt with by clear disclosure.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e2-02-4", type: "mc", marks: 2, diff: 2,
@@ -1196,7 +1196,7 @@
           answer: 2,
           wrong: { 0: "ISA 570 (Revised) requires the separate section; an emphasis of matter paragraph is not used for this.", 1: "With adequate disclosure there is no misstatement to qualify.", 3: "The basis is appropriate and the note adequate, so there is no ground for an adverse opinion." },
           why: "With adequate disclosure the opinion is unmodified, and ISA 570 (Revised) requires a separate section headed Material Uncertainty Related to Going Concern that refers to the note; the directors cannot choose a different form.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e2-02-5", type: "match", marks: 2, diff: 3,
@@ -1205,10 +1205,10 @@
           cols: ["Unmodified", "Qualified", "Disclaimer"],
           answer: [0, 1, 2],
           why: "With the doubt resolved the opinion is unmodified. A refusal to extend or provide the assessment limits the evidence: qualified if the possible effects are material but not pervasive, a disclaimer if pervasive.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         }
       ],
-      rev: ['fact']
+      rev: ['solve', 'fact']
     }
   ],
   cr: [

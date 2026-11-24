@@ -622,7 +622,7 @@
       cols: ["Yes", "No"],
       answer: [0, 0, 0, 1],
       why: "Audited statements are used by many groups beyond shareholders: lenders, suppliers and potential investors all draw on them for decisions that depend on the company's finances. A shopper making a small one-off purchase has no such decision to make and does not normally look at them.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "a1b-07", o: "a1b", type: "mc", marks: 2, diff: 2,

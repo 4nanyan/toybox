@@ -21,8 +21,11 @@ As of 2026-11-22 (UTC):
   its mc questions (77 items reworded, solved blind again, all in agreement); check_paper.js shows no warnings.
 - **FR**: complete and live (94 outcomes, 1,362 questions, 28 Section B cases, 10 Section C questions with written
   answers marked against a guide; the mock is the real exam, 100 marks).
-- **Next**: the next Applied Skills paper (AA or PM), on FR's Section C format; then AI marking of written answers (the next Applied Skills
-  papers need their own question shapes: a marking-guide format for written answers).
+- **AA**: complete and live (119 outcomes, 1,782 questions, 35 Section A cases, 13 Section B questions: 4 of 30 marks
+  and 9 of 20, with written answers marked against a guide; the mock is the real exam, 100 marks: 3 cases, then one
+  30-mark and two 20-mark questions). AA names its sections A and B (`exam.sections`), and its Section B marks differ
+  (`exam.crMarksList`).
+- **Next**: the next Applied Skills paper (PM, then TX and FM), on the same pipeline; then AI marking of written answers.
 - **Not verified for any paper**: a real phone or Safari, and difficulty against the real exam (the owner sits
   ACCA's own specimen exam and compares).
 

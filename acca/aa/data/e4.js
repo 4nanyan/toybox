@@ -357,7 +357,7 @@
       answer: 0,
       wrong: { 1: "The opinion is not modified for a misstatement of the other information, and nothing has been concluded yet.", 2: "The report describes it only if a misstatement remains uncorrected after discussion with management.", 3: "ISA 720 requires the auditor to respond to a material inconsistency, even though the chair's statement is not audited." },
       why: "ISA 720 requires the auditor to discuss a material inconsistency with management, doing other procedures as needed, to conclude whether the statements or the other information are misstated before deciding how to report.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "e4b-03", o: "e4b", type: "mc", marks: 2, diff: 2,
@@ -659,7 +659,7 @@
       answer: 0,
       wrong: { 1: "Emphasis of matter cannot deal with a misstatement.", 2: "The misstatement is material but confined to payables and expenses, so not pervasive.", 3: "The auditor has the evidence; the problem is a misstatement." },
       why: "240 ÷ 2,000 = 12% of profit before tax, so material; it affects only payables and expenses, so not pervasive: a qualified 'except for' opinion, with a Basis for Qualified Opinion section.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "e4d-06", o: "e4d", type: "mc", marks: 2, diff: 1,
@@ -785,12 +785,12 @@
         },
         {
           id: "mtq-e4-01-3", type: "mc", marks: 2, diff: 2,
-          stem: "The auditor concludes that the three misstatements together are material but confined to non-current assets, revenue and receivables. If the directors still refuse to correct them, what opinion should the auditor give?",
+          stem: "The three misstatements total $195,000. If the directors refuse to correct any of them, what opinion should the auditor give?",
           options: ["Qualified, as the total is material", "Unmodified, as each is below $150,000", "Adverse, as the total exceeds materiality by a large amount", "Disclaimer, as the depreciation is a judgement"],
           answer: 0,
           wrong: { 1: "Misstatements are judged in aggregate too, and together these are material.", 2: "The misstatements are confined to a few items, so not pervasive.", 3: "A disagreement over a judgement is a misstatement, not a lack of evidence." },
           why: "Uncorrected misstatements are judged alone and in aggregate; together these are material. They affect particular items only, so they are not pervasive and the opinion is qualified 'except for'.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e4-01-4", type: "mc", marks: 2, diff: 2,
@@ -811,7 +811,7 @@
           rev: ['solve', 'fact']
         }
       ],
-      rev: ['fact']
+      rev: ['solve', 'fact']
     }
   ]
 };
