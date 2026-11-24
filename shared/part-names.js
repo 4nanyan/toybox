@@ -16,7 +16,8 @@
   };
   // END PART_TITLES
   // Typing parts practise the words of the word part with the same number and share its name
-  Object.values(PART_TITLES).forEach(t => { if (t.words) t.typing = t.words; });
+  // (tone drill parts too: the same words, their tones)
+  Object.values(PART_TITLES).forEach(t => { if (t.words) { t.typing = t.words; t.tonedrill = t.words; } });
   // BEGIN READING_TITLES (written by chinese/tools/build_reading.py; do not edit by hand)
   const READING_TITLES = {
     'zh-hsk1': [{"en":"Family, shopping and daily life","fr":"Famille, courses et vie quotidienne","zh-Hans":"家人、购物和日常","ja":"家族・買い物・毎日の生活","ko":"가족, 쇼핑, 일상","de":"Familie, Einkaufen und Alltag"}],

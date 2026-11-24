@@ -18,7 +18,7 @@
   <link rel="icon" type="image/png" sizes="180x180" href="/toybox/toybox-icon-180.png?v=4">
   <link rel="apple-touch-icon" sizes="180x180" href="/toybox/toybox-icon-180.png?v=4">
   <link rel="preload" href="../shared/fonts/inter-latin.woff2?v=33fdd141" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../shared/fonts.css?v=2026-11-24.2">
+  <link rel="stylesheet" href="../shared/fonts.css?v=2026-11-24.13">
   <!-- review/ without a course is the Review tab; a session stays as it was. The tab hides the session's top bar and
        page from the start, so they never show before shared/toybox.js draws it -->
   <script>if (!/[?&]course=/.test(location.search)) document.head.appendChild(Object.assign(document.createElement('style'), { textContent: 'body > header.bar, body > #page { display: none; }' }));</script>
@@ -262,9 +262,9 @@
     </div>
   </header>
   <main class="page" id="page"><p class="msg">…</p></main>
-  <script src="i18n.js?v=2026-11-12.2"></script>
+  <script src="i18n.js?v=2026-11-24.13"></script>
   <script src="../shared/review.js?v=2026-11-11.21"></script>
-  <script src="../shared/app.js?v=2026-11-24.9"></script>
+  <script src="../shared/app.js?v=2026-11-24.10"></script>
   <script>
   (() => {
     'use strict';
@@ -294,7 +294,7 @@
       css.rel = 'stylesheet'; css.href = '../shared/app.css?v=2026-11-14.2';
       document.head.appendChild(css);
       const tb = document.createElement('script');
-      tb.src = '../shared/toybox.js?v=2026-11-24.10';
+      tb.src = '../shared/toybox.js?v=2026-11-24.13';
       document.body.appendChild(tb);
       return;
     }
@@ -409,11 +409,12 @@
     const SOURCES = [
       {
         // Chinese study app: words, grammar, conversation, idioms
-        re: /^zh-(hsk[1-6]|chengyu|spoken)-(words|typing|grammar|examples|talk|idioms|phrases|expressions|address|screen)-(\d{1,2})-v1$/,
+        re: /^zh-(hsk[1-6]|chengyu|spoken)-(words|typing|tonedrill|grammar|examples|talk|idioms|phrases|expressions|address|screen)-(\d{1,2})-v1$/,
         course: () => 'chinese', file: m => `../chinese/${m[1]}/data.js?v=2026-11-12.58`, global: 'ZH_LEVEL',
         items(D, m) {
           // Typing parts hold the words of the word part with the same number (asked here like words)
-          const kind = m[2] === 'typing' ? 'words' : m[2], { start, rows } = slice(D[kind], D.parts[kind], Number(m[3]));
+          // (typing and tone drill parts hold the words of the word part with the same number)
+          const kind = m[2] === 'typing' || m[2] === 'tonedrill' ? 'words' : m[2], { start, rows } = slice(D[kind], D.parts[kind], Number(m[3]));
           return rows.map((r, i) => {
             // German sits at the end of each row: grammar [..., tiles, de, note de], examples [..., tiles, de],
             // talk [..., B tiles, A de, B de], words [..., traditional, de], idioms and spoken words [..., ko, de]
@@ -439,6 +440,13 @@
               after: `<span><span class="who">A</span> <span class="zh" lang="zh-CN">${esc(it.a)}</span></span><span class="after-py">${esc(it.pyA)} · ${esc(zt(it.trA))}</span><span><span class="who b">B</span> <span class="zh" lang="zh-CN">${esc(it.zh)}</span></span><span class="after-py">${esc(it.py)} · ${esc(zt(it.tr))}</span>` };
           }
           const after = `<span><span class="zh" lang="zh-CN">${esc(it.zh)}</span> ${esc(it.py)} · ${esc(zhMean(kind, it))}</span>`;
+          // Tone drill: the word, its pinyin among the same syllables in other tones (one syllable changed at a time)
+          if (kind === 'tonedrill') {
+            const rows = ['āáǎà', 'ēéěè', 'īíǐì', 'ōóǒò', 'ūúǔù', 'ǖǘǚǜ'], alt = new Set();
+            [...it.py].forEach((ch, i) => { const r = rows.find(x => x.includes(ch)); if (r) [...r].filter(c => c !== ch).forEach(c => alt.add(it.py.slice(0, i) + c + it.py.slice(i + 1))); });
+            return { label: T.qTones, options: shuffle([it.py, ...shuffle([...alt]).slice(0, 3)]), answer: it.py, say: it.zh, after,
+              prompt: () => `<span class="q-zh" lang="zh-CN">${esc(it.zh)}</span><span class="q-sub">${esc(zhMean('words', it))}</span>${speakBtn(it.zh)}` };
+          }
           const differ = others.filter(x => zhMean(kind, x) !== zhMean(kind, it));
           if (Math.random() < 0.5) {
             return { label: T.qMeaning, options: four(zhMean(kind, it), differ.map(x => zhMean(kind, x))), answer: zhMean(kind, it), say: it.zh, after,

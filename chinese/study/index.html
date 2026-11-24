@@ -18,7 +18,7 @@
   <link rel="icon" type="image/png" sizes="180x180" href="/toybox/toybox-icon-180.png?v=4">
   <link rel="apple-touch-icon" sizes="180x180" href="/toybox/toybox-icon-180.png?v=4">
   <link rel="preload" href="../../shared/fonts/inter-latin.woff2?v=33fdd141" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../../shared/fonts.css?v=2026-11-24.2">
+  <link rel="stylesheet" href="../../shared/fonts.css?v=2026-11-24.13">
   <link rel="stylesheet" href="../../shared/toybox.css?v=2026-11-20.1">
   <style>
     :root {
@@ -294,6 +294,22 @@
     .mastered-next { justify-self: center; display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 48px; padding: 10px 22px; border: 0; border-radius: 999px; font: inherit; font-size: 15px; font-weight: 700; cursor: pointer;
       background: rgba(31, 138, 91, 0.14); color: var(--good); box-shadow: inset 0 0 0 1.5px var(--good); }
     .mastered-next svg { width: 16px; height: 16px; flex: none; }
+    /* Tone drill: a slot per syllable (the syllable, then the tone typed), and a row of tone keys */
+    .tslots { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 4px 0; }
+    .tslot { min-width: 56px; padding: 8px 10px 6px; border-radius: 14px; background: var(--c-soft); display: grid; justify-items: center; gap: 2px; box-shadow: inset 0 0 0 2px transparent; transition: box-shadow 0.15s; }
+    .tslot b { font-size: 22px; font-weight: 700; letter-spacing: 0.01em; }
+    .tslot i { font-style: normal; font-size: 12px; font-weight: 800; min-height: 15px; color: var(--text-2); }
+    .tslot.on { box-shadow: inset 0 0 0 2px var(--c); }
+    .tslot.bad { background: rgba(192, 57, 43, 0.12); box-shadow: inset 0 0 0 2px rgba(192, 57, 43, 0.6); }
+    .q-zh.sm { font-size: 26px; }
+    .tkeys { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 8px; }
+    .tkey { min-height: 64px; border-radius: 16px; background: var(--surface); box-shadow: var(--shadow-1); display: grid; place-items: center; align-content: center; gap: 0; transition: transform 0.1s; }
+    .tkey:active { transform: scale(0.95); }
+    .tkey b { font-size: 22px; font-weight: 800; line-height: 1; }
+    .tkey span { font-size: 20px; line-height: 1; color: var(--c); font-weight: 800; }
+    .tkey.tdel { font-size: 20px; color: var(--text-2); }
+    .tkey:disabled { opacity: 0.45; }
+    .tnote { display: block; margin-top: 6px; font-size: 14px; color: var(--text-2); }
 </style>
   <link rel="stylesheet" href="../../shared/study.css?v=2026-11-15.1">
   <script src="../../shared/study.js?v=2026-11-12.40" defer></script>
@@ -315,10 +331,10 @@
   </header>
   <main class="page" id="page"><p class="msg">…</p></main>
 
-  <script src="i18n.js?v=2026-11-12.2"></script>
+  <script src="i18n.js?v=2026-11-24.13"></script>
   <script src="../data/word-notes.js?v=2026-11-12.50"></script>
   <script src="../../shared/review.js?v=2026-11-11.21"></script>
-  <script src="../../shared/app.js?v=2026-11-24.9"></script>
+  <script src="../../shared/app.js?v=2026-11-24.10"></script>
   <script>
   (() => {
     'use strict';
@@ -390,7 +406,7 @@
     let lent = new Set(), wanted = new Set();
     const learning = () => wanted.size > 0;
     const APPT = () => (window.ToyboxApp ? ToyboxApp.text(document.documentElement.lang || lang) : null);
-    const m = setId.match(/^zh-(hsk[1-9]|pinyin|chengyu|spoken)-(words|typing|reading|grammar|examples|talk|tones|initials|finals|idioms|phrases|expressions|address|screen)-(\d{1,2})$/);
+    const m = setId.match(/^zh-(hsk[1-9]|pinyin|chengyu|spoken)-(words|typing|tonedrill|reading|grammar|examples|talk|tones|initials|finals|idioms|phrases|expressions|address|screen)-(\d{1,2})$/);
     const PINYIN_KINDS = ['tones', 'initials', 'finals'];
     const WORD_KINDS = ['words', 'idioms', 'phrases', 'expressions', 'address', 'screen'];
     // Idioms and spoken words may start their Japanese meaning with the same-character word ("岳父：…"); quizzes show only the explanation
@@ -400,7 +416,8 @@
     delete prefs.auto;
     let D = null, kind = null, partNo = 0, items = [], storageKey = '';
     // Typing parts practise the words of the word part with the same number: the learner types the pinyin
-    const srcKind = () => (kind === 'typing' ? 'words' : kind);
+    // Tone drill parts ask the tones of the same words (any word, learnt or not: the tones are what is practised)
+    const srcKind = () => (kind === 'typing' || kind === 'tonedrill' ? 'words' : kind);
     // Pinyin as typed on a phone or in the HSK computer test: no tones, spaces or apostrophes; ü is v (as on
     // pinyin keyboards), since nu/nü and lu/lü are different syllables
     const typed = s => String(s).toLowerCase().normalize('NFD').replace(/u\u0308/g, 'v').replace(/[\u0300-\u036f]/g, '').replace(/ü/g, 'v').replace(/[^a-z]/g, '');
@@ -505,6 +522,7 @@
         const it = { key: r[0], zh: r[0], py: r[1], mean: ZR.mean(r, srcKind()), trad: srcKind() === 'words' ? r[6] || '' : '' };
         return it;
       });
+      if (kind === 'tonedrill') items = items.filter(it => sylOf(it));
       return true;
     }
     const toneName = it => T.toneNames[it.tone];
@@ -590,6 +608,8 @@
         return t[Math.floor(Math.random() * t.length)];
       }
       const voice = Sound.canSpeak() && prefs.sound;
+      // Tone drill: from the characters, type the tone of each syllable; with a voice, sometimes by ear alone
+      if (kind === 'tonedrill') return voice && Math.random() < 0.4 ? 'tone-hear' : 'tone-key';
       if (kind === 'tones') return voice && Math.random() < 0.7 ? 'tone-listen' : 'tone-name';
       if (isPinyin()) return voice && Math.random() < 0.6 ? 'sound-listen' : 'hint';
       const types = ['meaning', 'hanzi'];
@@ -614,8 +634,80 @@
       });
       return [...out];
     }
+    // ---------- Tone drill ----------
+    // A word's pinyin cut into syllables, each with its tone (1-4, 0 for the light tone); erhua 儿 joins the syllable
+    // before it (这儿 zhèr). Checked against every HSK 1-6 word: all 5,181 line up with their characters
+    const MARKS = { 'ā': 'a1', 'á': 'a2', 'ǎ': 'a3', 'à': 'a4', 'ē': 'e1', 'é': 'e2', 'ě': 'e3', 'è': 'e4', 'ī': 'i1', 'í': 'i2', 'ǐ': 'i3', 'ì': 'i4', 'ō': 'o1', 'ó': 'o2', 'ǒ': 'o3', 'ò': 'o4', 'ū': 'u1', 'ú': 'u2', 'ǔ': 'u3', 'ù': 'u4', 'ǖ': 'ü1', 'ǘ': 'ü2', 'ǚ': 'ü3', 'ǜ': 'ü4' };
+    const PV = 'aeiouüāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ';
+    const SYL = new RegExp(`(?:zh|ch|sh|[bpmfdtnlgkhjqxrzcsyw])?[${PV}]+(?:ng(?![${PV}])|n(?![${PV}]))?(?:r(?![${PV}]))?`, 'y');
+    function syllablesOf(py) {
+      const out = [];
+      for (const chunk of String(py).normalize('NFC').toLowerCase().replace(/u\u0308/g, 'ü').split(/[\s'’·-]+/).filter(Boolean)) {
+        let at = 0;
+        while (at < chunk.length) { SYL.lastIndex = at; const m = SYL.exec(chunk); if (!m) return null; out.push(m[0]); at += m[0].length; }
+      }
+      return out.map(x => { let t = 0; const bare = [...x].map(c => (MARKS[c] ? ((t = Number(MARKS[c][1])), MARKS[c][0]) : c)).join(''); return { bare, t }; });
+    }
+    // The characters said as syllables: 一 and 不 change their tone before others (the word lists show the change),
+    // and two third tones in a row are said 2-3: the tone as written and the tone as said are both right
+    function sylOf(it) {
+      if (it.syl !== undefined) return it.syl;
+      const s = syllablesOf(it.py), chars = [...it.zh];
+      const n = chars.length - (/儿$/.test(it.zh) && chars.length > 1 && s && /r$/.test(s[s.length - 1].bare) && s[s.length - 1].bare !== 'er' ? 1 : 0);
+      it.syl = s && s.length === n ? s.map((x, i) => Object.assign(x, { ch: chars[i] })) : null;
+      return it.syl;
+    }
+    // Is tone k right for syllable i? As written, or as said: 一 (1, 2 or 4) and 不 (2 or 4) by what follows, and a
+    // third tone before another third tone said as a second
+    function okAt(s, i, k) {
+      const x = s[i];
+      if (k === x.t) return true;
+      if (x.t && x.ch === '一' && x.bare === 'yi') return [1, 2, 4].includes(k);
+      if (x.t && x.ch === '不' && x.bare === 'bu') return [2, 4].includes(k);
+      return x.t === 3 && k === 2 && !!s[i + 1] && s[i + 1].t === 3;
+    }
+    const toneOk = (it, keys) => sylOf(it).every((x, i, s) => okAt(s, i, keys[i]));
+    // The syllable with a tone mark put back (on a, else o or e, else the second of iu / ui, else the vowel)
+    function marked(bare, t) {
+      if (!t) return bare;
+      const row = { a: 'āáǎà', e: 'ēéěè', i: 'īíǐì', o: 'ōóǒò', u: 'ūúǔù', ü: 'ǖǘǚǜ' };
+      const at = /a/.test(bare) ? bare.indexOf('a') : /o/.test(bare) ? bare.indexOf('o') : /e/.test(bare) ? bare.indexOf('e') : /iu/.test(bare) ? bare.indexOf('iu') + 1 : /ui/.test(bare) ? bare.indexOf('ui') + 1 : bare.search(/[iuü]/);
+      return at < 0 ? bare : bare.slice(0, at) + row[bare[at]][t - 1] + bare.slice(at + 1);
+    }
+    function keyTone(t) {
+      if (qz.answered || !/^tone-(key|hear)$/.test(qz.type)) return;
+      const s = sylOf(qz.current);
+      if (t === 'del') { qz.keys.pop(); render(); return; }
+      if (qz.keys.length >= s.length) return;
+      qz.keys.push(t);
+      if (qz.keys.length === s.length) settle(toneOk(qz.current, qz.keys)); else render();
+    }
+    function toneSlotsHtml(it) {
+      const s = sylOf(it);
+      return `<span class="tslots" lang="zh-Latn-pinyin">${s.map((x, i) => {
+        const k = qz.keys[i], on = i === qz.keys.length && !qz.answered;
+        const shown = qz.answered ? marked(x.bare, x.t) : k === undefined ? x.bare : marked(x.bare, k);
+        const bad = qz.answered && k !== undefined && !okAt(s, i, k);
+        return `<span class="tslot${on ? ' on' : ''}${k !== undefined ? ' set' : ''}${bad ? ' bad' : ''}"><b>${esc(shown)}</b><i>${qz.answered ? (bad ? `${k || '·'} → ${x.t || '·'}` : (x.t || '·')) : k === undefined ? '' : (k || '·')}</i></span>`;
+      }).join('')}</span>`;
+    }
+    function toneKeysHtml() {
+      const off = qz.answered ? 'disabled' : '';
+      const keys = [[1, 'ˉ'], [2, 'ˊ'], [3, 'ˇ'], [4, 'ˋ'], [0, '·']];
+      return `<div class="tkeys">${keys.map(([t, g]) => `<button type="button" class="tkey" data-tone-key="${t}" aria-label="${esc(t ? T.toneN(t) : T.toneLight)}" ${off}><b>${t || '0'}</b><span>${g}</span></button>`).join('')}
+        <button type="button" class="tkey tdel" data-tone-key="del" aria-label="${esc(T.toneDel)}" ${off || (qz.keys && qz.keys.length ? '' : 'disabled')}>⌫</button></div>`;
+    }
+    // What the learner should know about how the word is said: 3-3 said 2-3, 一 and 不 changing
+    function sandhiNote(it) {
+      const s = sylOf(it) || [], out = [];
+      if (s.some((x, i) => x.t === 3 && s[i + 1] && s[i + 1].t === 3)) out.push(T.sandhi33);
+      if (s.some(x => (x.ch === '一' && x.bare === 'yi') || (x.ch === '不' && x.bare === 'bu'))) out.push(T.sandhiYiBu);
+      return out.length ? `<span class="tnote">${out.map(esc).join(' ')}</span>` : '';
+    }
+
     function optionsFor(it, type) {
       if (type === 'tone-word') return shuffle([it.py, ...shuffle(toneVariants(it.py)).slice(0, 3)]);
+      if (type === 'tone-key' || type === 'tone-hear') return [];
       if (type === 'order' || type === 'type' || type === 'ime') return [];
       if (type === 'read' || type === 'listen-read') return shuffle([it.zh, ...it.wrong]);
       if (type === 'blank') return shuffle([it.zh, ...it.wrong]);
@@ -671,7 +763,7 @@
       qz.type = questionType(it);
       qz.blank = qz.type === 'complete' ? it.zh[Math.floor(Math.random() * it.zh.length)] : null;
       qz.options = optionsFor(it, qz.type);
-      qz.answered = false; qz.justMastered = false; qz.imeStage = 0;
+      qz.answered = false; qz.justMastered = false; qz.imeStage = 0; qz.keys = [];
       qz.chosen = null;
       qz.ok = null;
       qz.built = [];
@@ -686,12 +778,12 @@
       } else qz.anchor = -1;
       qz.seq++;
       if (qz.type === 'listen-read') setTimeout(() => Sound.say(textOf(it).zh), 250);
-      else if (/listen/.test(qz.type) || qz.type === 'tone-word') setTimeout(() => Sound.say(isPinyin() ? it.hz : it.zh), 250);
+      else if (/listen/.test(qz.type) || qz.type === 'tone-word' || qz.type === 'tone-hear') setTimeout(() => Sound.say(isPinyin() ? it.hz : it.zh), 250);
       if (qz.type === 'reply') setTimeout(() => Sound.say(it.a), 250);
     }
 
     function answerText(it, type) {
-      if (type === 'tone-word') return it.py;
+      if (type === 'tone-word' || type === 'tone-key' || type === 'tone-hear') return it.py;
       if (type === 'type') return it.py;
       if (type === 'ime') return it.zh;
       if (type === 'tone-listen') return it.py;
@@ -796,7 +888,8 @@
         if (!still()) return;
         const started = Date.now();
         Sound.say(sayText(it)).then(spoke => {
-          if (!ok || !prefs.autoNext || !still()) return;
+          // (the tone drill always moves on after a right answer: speed is its point)
+          if (!ok || !(prefs.autoNext || kind === 'tonedrill') || !still()) return;
           setTimeout(() => { if (still()) next(); }, spoke ? 250 : Math.max(0, 900 - (Date.now() - started)));
         });
       }, ok ? 350 : 500);
@@ -977,6 +1070,16 @@
           <span class="q-zh" lang="zh-CN">${esc(it.zh)}</span>
           <button type="button" class="speak big" data-say="${esc(it.zh)}" aria-label="${esc(T.play)}">${ICON_SPEAK}</button>`;
       }
+      if (qz.type === 'tone-key') {
+        return `<span class="q-label">${esc(T.qToneKey)}</span>
+          <span class="q-zh" lang="zh-CN">${esc(it.zh)}</span>${toneSlotsHtml(it)}
+          <span class="q-sub">${esc(quizMean(it))}</span>`;
+      }
+      if (qz.type === 'tone-hear') {
+        return `<span class="q-label">${esc(T.qToneHear)}</span>
+          <button type="button" class="speak big" data-say="${esc(it.zh)}" aria-label="${esc(T.play)}">${ICON_SPEAK}</button>${toneSlotsHtml(it)}
+          ${qz.answered ? `<span class="q-zh sm" lang="zh-CN">${esc(it.zh)}</span>` : ''}`;
+      }
       if (qz.type === 'tone-listen' || qz.type === 'sound-listen') {
         return `<span class="q-label">${esc(qz.type === 'tone-listen' ? T.qTone : T.qSound)}</span>
           <button type="button" class="speak big" data-say="${esc(it.hz)}" aria-label="${esc(T.play)}">${ICON_SPEAK}</button>`;
@@ -1061,7 +1164,7 @@
           ${opts ? `<ul class="opt-gloss">${opts}</ul>` : ''}
         </div>`;
       }
-      return `<div class="after"><span><span class="zh" lang="zh-CN">${esc(it.zh)}</span> ${esc(it.py)} · ${esc(meanOf(it))}</span>${tradHtml(it)}${notesHtml(it.zh)}</div>`;
+      return `<div class="after"><span><span class="zh" lang="zh-CN">${esc(it.zh)}</span> ${esc(it.py)} · ${esc(meanOf(it))}</span>${kind === 'tonedrill' ? sandhiNote(it) : ''}${tradHtml(it)}${notesHtml(it.zh)}</div>`;
     }
 
     // One dot per correct answer still needed to master this item (2, or 3 after a miss)
@@ -1089,7 +1192,10 @@
         return `<button type="button" class="${cls}" data-opt="${i}" ${qz.answered ? 'disabled' : ''} ${zhOpts ? 'lang="zh-CN"' : ''}><span class="num">${i + 1}</span>${esc(o)}</button>`;
       }).join('');
       let fb = '';
-      if (qz.type === 'type' || qz.type === 'ime') {
+      if (qz.type === 'tone-key' || qz.type === 'tone-hear') {
+        fb = !qz.answered ? '<div class="feedback" role="status"></div>'
+          : `<div class="feedback ${qz.ok ? 'good' : 'bad'}" role="status">${esc(qz.ok ? T.correct : T.answer)} ${esc(it.py)}</div>`;
+      } else if (qz.type === 'type' || qz.type === 'ime') {
         fb = !qz.answered ? '<div class="feedback" role="status"></div>'
           : `<div class="feedback ${qz.ok ? 'good' : 'bad'}" role="status">${esc(qz.ok ? T.correct : T.answer)} ${qz.type === 'ime' ? `<span class="zh" lang="zh-CN">${esc(it.zh)}</span> ` : ''}${esc(it.py)}</div>`;
       } else if (qz.type === 'order') {
@@ -1104,7 +1210,7 @@
       }
       return `${head}<div class="quiz">
         <div class="q-card">${promptHtml(it)}${pipsHtml(it)}</div>
-        ${qz.type === 'type' || (qz.type === 'ime' && !qz.imeStage) ? typeHtml() : qz.type === 'order' ? orderHtml() : `<div class="options${(kind === 'talk' && qz.type !== 'meaning') || kind === 'reading' ? ' lines' : ''}${kind === 'reading' ? ' read-opts' : ''}">${opts}</div>`}
+        ${qz.type === 'tone-key' || qz.type === 'tone-hear' ? toneKeysHtml() : qz.type === 'type' || (qz.type === 'ime' && !qz.imeStage) ? typeHtml() : qz.type === 'order' ? orderHtml() : `<div class="options${(kind === 'talk' && qz.type !== 'meaning') || kind === 'reading' ? ' lines' : ''}${kind === 'reading' ? ' read-opts' : ''}">${opts}</div>`}
         <div class="answer-sheet${qz.answered ? ' up' : ''}" data-report-set="${esc(setId)}" data-report-key="${esc(it.key || '')}">
         ${fb}
         ${afterHtml(it)}
@@ -1314,6 +1420,8 @@
         if (state.mode === 'practice' && window.ToyboxReview) ToyboxReview.coach('dots', lang);
         return;
       }
+      const tk = e.target.closest('[data-tone-key]');
+      if (tk) { keyTone(tk.dataset.toneKey === 'del' ? 'del' : Number(tk.dataset.toneKey)); syncChrome(); return; }
       const opt = e.target.closest('[data-opt]');
       if (opt) { choose(Number(opt.dataset.opt)); syncChrome(); return; }
       const bt = e.target.closest('[data-build]');
@@ -1363,7 +1471,9 @@
       // Number keys by physical position (e.code), so AZERTY keyboards work without Shift
       const num = /^(Digit|Numpad)(\d)$/.exec(e.code);
       const n = num ? Number(num[2]) : -1;
-      if (n >= 0 && !qz.answered && qz.type === 'order') { const i = leftTiles()[n === 0 ? 9 : n - 1]; if (i !== undefined) place(i); e.preventDefault(); }
+      // Tone drill: 1-4 for the tones, 0 or 5 for the light tone, Backspace to take one back
+      if (/^tone-(key|hear)$/.test(qz.type) && !qz.answered && (n >= 0 && n <= 5 || e.key === 'Backspace')) { keyTone(e.key === 'Backspace' ? 'del' : n % 5); syncChrome(); e.preventDefault(); }
+      else if (n >= 0 && !qz.answered && qz.type === 'order') { const i = leftTiles()[n === 0 ? 9 : n - 1]; if (i !== undefined) place(i); e.preventDefault(); }
       else if (e.key === 'Backspace' && !qz.answered && qz.type === 'order' && qz.built.length) { unplace(qz.built[qz.built.length - 1]); e.preventDefault(); }
       else if (n >= 1 && n <= 4 && !qz.answered) { choose(n - 1); syncChrome(); e.preventDefault(); }
       else if ((e.key === 'Enter' || e.key === ' ' || e.key === 'ArrowRight') && qz.answered) {
