@@ -636,6 +636,51 @@
       answer: [2, 0, 3, 1],
       why: "Comparing current and required skills assesses the position. A specific, dated target is a goal. Shadowing is an action to reach it. Quarterly checks on progress are the review.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "e3a-16", o: "e3a", type: "mc", marks: 1, diff: 2,
+      stem: "Bronwen Ashe, a qualified accountant at Marlow & Finch, does not count the hours she spends learning. Instead, each year she records what she learnt while leading her firm's work on a new leasing standard, how her advice to clients changed as a result and what she still needs to improve. Her professional body accepts this record. Which approach to CPD is Bronwen following?",
+      options: ["Input-based", "Output-based", "Employer-directed"],
+      answer: 1,
+      wrong: { 0: "Input-based CPD measures the learning done, such as hours, which Bronwen does not count.", 2: "CPD is owned by the individual professional; Bronwen plans and records it herself." },
+      why: "Output-based CPD measures what the learning achieved: the competence gained and how it is applied in the role. Bronwen records results and their effect on her work, not hours.",
+      rev: []
+    },
+    {
+      id: "e3a-17", o: "e3a", type: "mc", marks: 2, diff: 3,
+      stem: "Kestrel Logistics uses a competence framework that rates each competence from level 1 (basic) to level 4 (expert). Pavel Novak, a purchasing officer, was rated at level 2 for negotiation and level 3 for team leadership at his last appraisal. He has just been promoted to purchasing manager, a role the framework sets at level 4 for negotiation and level 3 for team leadership. On the framework's approach, what should Pavel's development focus on?",
+      options: ["Negotiation, a gap of two levels", "Team leadership, a gap of one level", "Both areas, as his role has changed", "Neither, as promotion shows competence"],
+      answer: 0,
+      wrong: { 1: "He is already at level 3 in team leadership, the level his new role needs, so there is no gap.", 2: "A changed role does not create a gap where his level already meets the requirement.", 3: "Promotion does not prove competence; the framework compares his levels with the role's." },
+      why: "A training need is the required level minus the current level. Negotiation: 4 minus 2 is a gap of two levels. Team leadership: 3 minus 3 is no gap.",
+      rev: []
+    },
+    {
+      id: "e3c-16", o: "e3c", type: "mc", marks: 2, diff: 2,
+      stem: "Callum Reyes joined Thornbury Bank's graduate scheme last autumn. The bank paired him with Helen Osgood, a director in a different division. Every two months they meet for lunch to talk about where Callum hopes to be in five years, which qualifications to take and how to handle a difficult relationship with his own manager. Helen has also introduced him to people across the bank. Which form of support is Helen giving Callum?",
+      options: ["Coaching", "Mentoring", "Counselling", "Appraisal"],
+      answer: 1,
+      wrong: { 0: "Coaching is short-term help with a specific task or skill, usually from the line manager.", 2: "Counselling helps a person through a personal or work problem; Helen's role is long-term guidance and contacts.", 3: "Appraisal reviews performance and is done by the line manager; Helen is outside Callum's line." },
+      why: "Mentoring is a long-term relationship in which an experienced person outside the line supports another's career development, acting as adviser and sounding board and opening up networks.",
+      rev: []
+    },
+    {
+      id: "e3c-17", o: "e3c", type: "match", marks: 2, diff: 2,
+      stem: "Westcombe Accountants supports its staff in several ways. Its HR director picks three recent cases from the year's staff records, each involving a different member of staff and a different helper, to show the board how the support works in practice. Match each case to the form of support it shows: coaching, mentoring or counselling.",
+      rows: ["Erin's supervisor sits with her each day for two weeks while she learns to run the month-end close, commenting on each attempt", "After a bereavement, Joe meets a trained adviser through the firm's assistance programme, who listens while he works out how to manage his workload", "Lena, a partner in another office, meets Sami now and then to talk over which specialism he should build over the coming years"],
+      cols: ["Coaching", "Mentoring", "Counselling"],
+      answer: [0, 2, 1],
+      why: "Erin gets short-term help with one task from her own supervisor: coaching. Joe gets confidential, non-directive help with a personal problem: counselling. Sami gets long-term career guidance from someone outside his line: mentoring.",
+      rev: []
+    },
+    {
+      id: "e3d-16", o: "e3d", type: "mr", marks: 2, diff: 2,
+      stem: "Nadia Ferreira, a part-qualified accountant at Ollerton Pharma, is drawing up her personal development plan after her annual appraisal. She hopes to become a finance business partner within two years. As a first step she lists five points about herself and her situation for a personal SWOT analysis. Which TWO of her points are opportunities?",
+      options: ["She speaks fluent Portuguese", "The company opens an office in Brazil next year", "She finds speaking to large groups hard", "Her manager has offered to fund an advanced spreadsheet course", "Three colleagues are applying for the same role"],
+      answer: [1, 3],
+      wrong: { 0: "Her language skill is internal to her, so it is a strength.", 2: "Difficulty presenting is internal to her, so it is a weakness.", 4: "Rivals for the same role are external and unfavourable, so they are a threat." },
+      why: "Opportunities are favourable factors outside the person. A new office in Brazil and a funded course both come from her situation, not from her own skills, and both could help her goal.",
+      rev: []
     }
   ],
   mtq: [

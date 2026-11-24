@@ -233,6 +233,33 @@
       answer: [0, 1],
       why: "Collaborating seeks a solution that satisfies both parties (win-win). Competing pursues one side's concerns at the other's expense (win-lose).",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "e4a-17", o: "e4a", type: "mc", marks: 2, diff: 2,
+      stem: "Ingrid Halvorsen, production manager at Sedgefield Plastics, and Raj Patel, the sales manager, disagree over a large order. Raj has promised the customer delivery in ten days; Ingrid says the plant cannot make it in less than sixteen. The customer needs an answer within the hour. Ingrid offers to run one extra shift if Raj accepts a delivery date three days later than he promised. Raj agrees, though neither is fully happy. According to Thomas and Kilmann, which conflict-handling style have they used?",
+      options: ["Collaborating", "Accommodating", "Competing", "Compromising"],
+      answer: 3,
+      wrong: { 0: "Collaborating seeks a solution that fully meets both sides' concerns; here neither is fully satisfied.", 1: "Accommodating means one side simply gives way; here both sides give something up.", 2: "Competing means one side wins at the other's expense; here each side concedes part." },
+      why: "Compromising is moderate in both assertiveness and cooperativeness: each side gives up part of what it wants. It suits equal power and time pressure, as here.",
+      rev: []
+    },
+    {
+      id: "e4a-18", o: "e4a", type: "mc", marks: 2, diff: 3,
+      stem: "At Brackwood Engineering the head of purchasing and the head of IT disagree over a new purchasing system. Purchasing insists on strict approval controls; IT insists that orders be placed within minutes. The finance director sees both needs as essential, the system will run for ten years, and both teams must back it for it to work. It need not be chosen for six months. According to Thomas and Kilmann, which style should the finance director encourage?",
+      options: ["Collaborating", "Compromising", "Accommodating", "Competing"],
+      answer: 0,
+      wrong: { 1: "Compromising has each side give up part of its need; here both needs are too important to trade away.", 2: "Accommodating has one side give way, so the other side's essential need would be lost.", 3: "Competing imposes one side's view, losing the commitment both teams must give." },
+      why: "Collaborating, high in assertiveness and cooperativeness, suits a case where both sides' concerns are too important to trade off, commitment is needed and there is time to find a solution meeting both.",
+      rev: []
+    },
+    {
+      id: "e4a-19", o: "e4a", type: "mc", marks: 2, diff: 2,
+      stem: "At Holm Valley Foods the sales team earns bonuses on the number of cases sold and often promises customers delivery within two days. The production team earns bonuses on keeping the cost per case low, so it makes long runs of one product before switching. Each week the two teams argue over late orders, although their managers get on well and roles are clearly set out. What is the main source of this conflict?",
+      options: ["Scarce resources shared by both teams", "Different objectives for each team", "A clash of personalities", "Unclear roles and authority"],
+      answer: 1,
+      wrong: { 0: "No shared budget, staff or equipment is being fought over.", 2: "The case says the managers get on well.", 3: "The case says roles are clearly set out." },
+      why: "Sales is rewarded for volume and fast delivery, production for low cost through long runs. The teams pursue goals that pull against each other, so different objectives are the source.",
+      rev: []
     }
   ],
   mtq: [

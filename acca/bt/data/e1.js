@@ -205,6 +205,33 @@
       wrong: { 0: "Discipline needs the manager's authority and is usually kept by the manager.", 1: "Setting objectives is a core management task that should not be delegated.", 3: "Confidential matters about staff are usually kept by the manager." },
       why: "Routine, well-defined tasks are the best to delegate: they free the manager's time and develop staff. Confidential, disciplinary and objective-setting work normally stays with the manager.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "e1a-17", o: "e1a", type: "mc", marks: 2, diff: 2,
+      stem: "Oskar Lindqvist is payroll supervisor at Fenwick Haulage. His list for today: send this month's payroll file to the bank before noon; check the spelling on a routine letter a colleague is posting this afternoon; and draft next year's training plan for his team, which the finance director needs in six weeks and which supports the department's main objective for the year. Using the urgent and important grid, how should Oskar deal with the training plan?",
+      options: ["Do it now, before the payroll file", "Pass it to the junior clerk to draft", "Block out time for it later on", "Leave it until all other work is done"],
+      answer: 2,
+      wrong: { 0: "Doing it now treats it as urgent; the deadline is six weeks away, while the payroll file is due by noon.", 1: "Delegating suits urgent tasks that are not important; this plan matters to key objectives, so Oskar should keep it.", 3: "Leaving it until last suits work that is neither urgent nor important." },
+      why: "The plan supports a key objective, so it is important, but its deadline is six weeks away, so it is not urgent. Important but not urgent work is planned and scheduled.",
+      rev: []
+    },
+    {
+      id: "e1a-18", o: "e1a", type: "match", marks: 2, diff: 2,
+      stem: "Hollie Brannigan is a management accountant at Larchfield Hotels. Her main objective this year is accurate and timely reporting to the board. On Monday morning she lists four tasks waiting for her. Using the urgent and important grid, match each task to the way Hollie should deal with it.",
+      rows: ["The variance report the board needs at its meeting in two hours", "Ordering toner for the office printer, which will run out tomorrow", "Learning the new budgeting software the hotels adopt next quarter", "Reading a travel newsletter with no link to her role"],
+      cols: ["Do now", "Schedule", "Delegate", "Drop"],
+      answer: [0, 2, 1, 3],
+      why: "The board report is urgent and important: do it now. Toner is urgent but not important: delegate it. The new software is important to her reporting but not yet urgent: schedule it. The newsletter is neither: drop it.",
+      rev: []
+    },
+    {
+      id: "e1a-19", o: "e1a", type: "mr", marks: 2, diff: 2,
+      stem: "Danuta Field is a finance officer at Corran Water with no staff reporting to her. She starts each task as soon as it arrives, but she rarely finishes her work by the end of the day. Her email alerts sound every few minutes and she reads each message at once, colleagues stop at her desk with queries all day, and she rewrites each report several times, although her manager says the first drafts are fine. Which TWO barriers to time management does Danuta face?",
+      options: ["Procrastination", "Interruptions", "Failing to delegate", "Perfectionism", "Too many meetings"],
+      answer: [1, 3],
+      wrong: { 0: "She starts each task as soon as it arrives, so she does not put work off.", 2: "She has no staff reporting to her, so there is no one to delegate to.", 4: "No meetings are mentioned in the case." },
+      why: "Email alerts and colleagues' visits break her concentration all day: interruptions. Rewriting reports that are already good enough is perfectionism. Both waste her time.",
+      rev: []
     }
   ],
   mtq: [
