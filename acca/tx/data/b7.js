@@ -674,11 +674,11 @@
     },
     {
       id: "b7a-16", o: "b7a", type: "num", marks: 2, diff: 3,
-      stem: "Desmond Achterberg has been a member of a personal pension scheme since 2019. His gross contributions were £25,000 in 2022/23, £50,000 in 2023/24 and £45,000 in 2024/25. In 2025/26 he contributed £110,000 gross; his relevant earnings are £150,000, and his threshold income is below £200,000 so the taper does not apply. His employer makes no contributions. On how much of his 2025/26 contribution is the annual allowance charge levied? Give your answer to the nearest £.",
+      stem: "Desmond Achterberg has been a member of a personal pension scheme since 2019. His gross contributions were £25,000 in 2022/23, £50,000 in 2023/24 and £45,000 in 2024/25. In 2025/26 he contributed £110,000 gross; his relevant earnings are £150,000, and his adjusted income is well below £260,000, so the taper does not apply. His employer makes no contributions. On how much of his 2025/26 contribution is the annual allowance charge levied? Give your answer to the nearest £.",
       answer: { value: 10000, dp: 0, unit: "£" },
       steps: ["Unused allowance brought forward: 2022/23 £40,000 - £25,000 = £15,000; 2023/24 £60,000 - £50,000 = £10,000; 2024/25 £60,000 - £45,000 = £15,000.", "Available for 2025/26 = £60,000 + £15,000 + £10,000 + £15,000 = £100,000.", "Excess = £110,000 - £100,000 = £10,000."],
       why: "Unused annual allowance of the three previous years, in which he was a member, is carried forward; the 2022/23 allowance was £40,000. Only contributions above the total are charged.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b7a-17", o: "b7a", type: "mc", marks: 2, diff: 3,
@@ -691,7 +691,7 @@
         "3": "The earliest year's unused allowance is used first, so 2022/23's £8,000 goes first and 2024/25's £12,000 is untouched."
       },
       why: "Total contributions £68,000 exceed £60,000 by £8,000; after the current year, unused allowance is used earliest year first, so 2022/23's £8,000 covers it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b7a-18", o: "b7a", type: "mc", marks: 2, diff: 2,
@@ -704,7 +704,7 @@
         "3": "This leaves out his own £4,000 contribution, which is deducted from employment income."
       },
       why: "Employment income = £80,000 - £4,000 (his own 5%) = £76,000; less personal allowance £12,570 = £63,430. The employer's contribution is neither taxed nor deducted.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b7a-19", o: "b7a", type: "match", marks: 2, diff: 2,
@@ -713,7 +713,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 0, 0],
       why: "All four are true: employer and employee contributions both count; unused allowance of the three previous years of membership is carried forward, after the current year's allowance is used.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

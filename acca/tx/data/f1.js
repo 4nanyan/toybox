@@ -681,7 +681,7 @@
       answer: 3,
       wrong: { 0: "Registration does not wait for the start of the next month; it begins on the first day of the 30 days.", 1: "This follows the historic test; the future test applies here.", 2: "The end of the 30 days is the deadline for notifying HMRC, not the start of registration." },
       why: "Under the future test, taxable supplies in the next 30 days alone are expected to exceed £90,000, so registration starts at the beginning of the 30 days: 10 March 2026.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -772,7 +772,7 @@
           answer: 2,
           wrong: { 0: "The limit is passed at the end of February; registration starts at the end of the following month.", 1: "30 March 2026 is the last day for notifying HMRC.", 3: "This is a month too late: the limit is passed at the end of February, and registration starts at the end of March." },
           why: "Running totals: end of December £72,000, January £82,000, February £92,000, over £90,000. She notifies by 30 March and is registered from 1 April 2026.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-f1-02-2", type: "num", marks: 2, diff: 3,
@@ -784,11 +784,11 @@
             "Total = £300 + £640 + £150 = £1,090."
           ],
           why: "Input VAT on goods is reclaimable if bought within 4 years before registration and still held; on services, if supplied within 6 months before registration.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-f1-02-3", type: "num", marks: 2, diff: 3,
-          stem: "If Elodie joins the flat rate scheme from registration, how much VAT will she pay for the quarter to 30 June 2026? Give your answer to the nearest £.",
+          stem: "If Elodie joins the flat rate scheme from registration, how much VAT will she pay for the quarter to 30 June 2026? She is not a limited cost trader, and the 1% reduction in the flat rate percentage for the first year of VAT registration applies. Give your answer to the nearest £.",
           answer: { value: 5148, dp: 0, unit: "£" },
           steps: [
             "VAT-inclusive turnover = £33,000 x 120% = £39,600.",
@@ -796,7 +796,7 @@
             "VAT = £39,600 x 13% = £5,148; no input VAT is reclaimed on the materials."
           ],
           why: "Under the flat rate scheme VAT is the flat percentage of VAT-inclusive turnover, reduced by 1% in the first year of registration, with no input VAT reclaimed except on capital goods over £2,000.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-f1-02-4", type: "mc", marks: 2, diff: 2,
@@ -810,7 +810,7 @@
           answer: 0,
           wrong: { 1: "Under cash accounting input VAT is also reclaimed only when suppliers are paid.", 2: "A business can join from registration if expected taxable turnover is up to £1,350,000.", 3: "Under cash accounting bad debt relief is automatic, as output VAT is never paid on unpaid invoices." },
           why: "Cash accounting follows the cash: output VAT is due when customers pay, which helps a business whose customers pay slowly.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-f1-02-5", type: "mr", marks: 2, diff: 2,
@@ -825,10 +825,10 @@
           answer: [1, 3],
           wrong: { 0: "Members of the public are not registered and cannot reclaim VAT.", 2: "Pre-registration VAT is reclaimable only within the 4-year (goods still held) and 6-month (services) limits.", 4: "Returns are normally quarterly; monthly returns suit repayment traders." },
           why: "A registered trader must charge output VAT, which a public customer bears, and must keep digital records and file under Making Tax Digital.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   cr: []

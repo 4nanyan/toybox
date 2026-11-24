@@ -613,7 +613,7 @@
       answer: { value: 2342, dp: 0, unit: "£" },
       steps: ["Profits for class 4 = £47,270 + £7,000 transition profit = £54,270; interest and rent are ignored.", "(£50,270 - £12,570) x 6% = £37,700 x 6% = £2,262.", "(£54,270 - £50,270) x 2% = £4,000 x 2% = £80.", "Total = £2,342."],
       why: "For 2025/26 to 2027/28 the profits charged to class 4 NIC include the year's transition profit; other income is ignored.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -754,7 +754,7 @@
           answer: { value: 64050, dp: 0, unit: "£" },
           steps: ["April to October 2025 (7 months) from the year to 31 October 2025: 7/12 x £57,600 = £33,600.", "November 2025 to March 2026 (5 months) from the year to 31 October 2026: 5/12 x £63,000 = £26,250.", "Transition profit = £21,000 / 5 = £4,200.", "Total = £33,600 + £26,250 + £4,200 = £64,050."],
           why: "The tax year basis apportions the two sets of accounts by months, and one fifth of the transition profits is taxed as a separate line in each of 2023/24 to 2027/28.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-b6-02-2", type: "num", marks: 2, diff: 2,
@@ -762,7 +762,7 @@
           answer: { value: 2502, dp: 0, unit: "£" },
           steps: ["Class 4 is charged on the trading income including the transition profit; the bank interest is ignored.", "(£50,270 - £12,570) x 6% = £2,262.", "(£62,270 - £50,270) x 2% = £12,000 x 2% = £240.", "Total = £2,502."],
           why: "Class 4 is 6% between £12,570 and £50,270 and 2% above, on trading profits including transition profit for 2025/26 to 2027/28.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-b6-02-3", type: "write", marks: 3, diff: 3,
@@ -786,7 +786,7 @@
             }
           ],
           model: "Saoirse must register for VAT under the historic test when her taxable supplies for the previous 12 months exceed the registration limit of £90,000 at the end of any month. For the 12 months to 30 September 2025 her supplies were 8 x £6,200 + 4 x £9,800 = £88,800, under the limit. For the 12 months to 31 October 2025 they were 7 x £6,200 + 5 x £9,800 = £92,400, so the limit was passed at the end of October 2025. She had to notify HMRC within 30 days, by 30 November 2025, and she is registered from 1 December 2025, from when she must charge output VAT. The future test does not catch her earlier, because she never expected her supplies in the next 30 days alone to exceed £90,000.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-b6-02-4", type: "write", marks: 2, diff: 2,
@@ -806,10 +806,10 @@
             }
           ],
           model: "Saoirse reports her employees' pay, the tax deducted and the class 1 NIC through PAYE real time information: she sends a full payment submission to HMRC electronically on or before each payday. Her employer's class 1 NIC for 2025/26 is 2 x (£24,000 - £5,000) x 15% = £5,700. The employment allowance of up to £10,500 covers all of it, so she pays no employer's class 1 NIC. The unused £4,800 is simply lost: the allowance reduces only employer's class 1 NIC, so it cannot be used against the employees' own contributions, class 1A or her class 4 NIC.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };

@@ -711,7 +711,7 @@
       answer: 2,
       wrong: { 0: "The two values are the wrong way round: CGT uses the market value of the shares given, IHT the fall in her estate.", 1: "The 3,000 shares given are a 30% holding and are valued at £15, not at the 70% price of £50.", 3: "IHT does not use the value of the shares given; it uses the fall in value of Cosima's estate." },
       why: "CGT: 3,000 shares (a 30% holding) x £15 = £45,000. IHT: 7,000 x £50 = £350,000 before, less 4,000 x £22 = £88,000 after: a fall of £262,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1c-14", o: "d1c", type: "num", marks: 2, diff: 3,
@@ -724,7 +724,7 @@
         "The fall in value of his estate (£270,000 - £90,000 = £180,000) is the IHT measure, not the CGT one."
       ],
       why: "Capital gains tax values a gift at the market value of the asset given; the loss of control that makes the estate fall further matters only for inheritance tax.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1c-15", o: "d1c", type: "num", marks: 2, diff: 2,
@@ -737,7 +737,7 @@
         "Less annual exemptions for 2025/26 and 2024/25: £156,000 - £6,000 = £150,000."
       ],
       why: "The PET is the fall in value of the giver's estate less exemptions; the market value of the shares given is the capital gains tax measure only.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1c-16", o: "d1c", type: "match", marks: 2, diff: 2,
@@ -751,7 +751,7 @@
       cols: ["Capital gains tax", "Inheritance tax"],
       answer: [1, 0, 1, 0],
       why: "IHT measures a gift by the loss to the giver's estate and gives an annual exemption of £3,000; CGT uses the market value of the asset disposed of and gives an annual exempt amount of £3,000 against total gains.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -818,7 +818,7 @@
   cr: [
     {
       id: "cr-d1-01", area: "d", o: ["d1c", "d2a", "d4a", "c4a", "c5a"],
-      scenario: "Rosalind Thackeray is a UK resident and long-term UK resident consultant whose income, mainly from her salary, is over £180,000 a year and will stay at about that level. She owns 8,000 of the 10,000 ordinary shares in Corbel Estates Ltd, an unquoted company that owns and lets commercial property; she bought them all in 2012 for £64,000. Corbel Estates Ltd pays a dividend of £4 a share each year. Rosalind also receives dividends of about £5,000 a year from quoted shares, which use her dividend nil rate band. On 1 December 2025 Rosalind gave 3,000 of her Corbel Estates Ltd shares to a trust for her grandchildren, and she agreed to pay any inheritance tax due on the gift. Values per share of Corbel Estates Ltd on 1 December 2025: an 80% holding £60, a 50% holding £30 and a 30% holding £22. Rosalind's only earlier gifts were £140,000 (gross, after exemptions) to another trust on 1 June 2020, on which no lifetime tax was due, and £10,000 to her son on 1 January 2025. She made no other disposals for capital gains tax in 2025/26 and has no capital losses. Her son has asked why the gift is valued at different amounts for capital gains tax and for inheritance tax, and why Rosalind cannot avoid capital gains tax on the gift.",
+      scenario: "Rosalind Thackeray, aged 74, is a long-term UK resident consultant whose income, mainly from her salary, is over £180,000 a year and will stay at about that level. She owns 8,000 of the 10,000 ordinary shares in Corbel Estates Ltd, an unquoted company that owns and lets commercial property; she bought them all in 2012 for £64,000. Corbel Estates Ltd pays a dividend of £4 a share each year. Rosalind also receives dividends of about £5,000 a year from quoted shares, which use her dividend nil rate band. On 1 December 2025 Rosalind gave 3,000 of her Corbel Estates Ltd shares to her grandson, Tobias. Values per share of Corbel Estates Ltd on 1 December 2025: an 80% holding £60, a 50% holding £30 and a 30% holding £22. Rosalind's only earlier gifts were £140,000 (gross, after exemptions) to a trust on 1 June 2020, on which no lifetime tax was due, and £3,000 to her son on 1 January 2025, her only gift in 2024/25. She made no other disposals for capital gains tax in 2025/26 and has no capital losses. Rosalind's health is poor, and Tobias has asked what tax he might have to pay if she died within a few years, why the gift is valued at different amounts for capital gains tax and for inheritance tax, and why Rosalind cannot avoid capital gains tax on the gift.",
       items: [
         {
           id: "cr-d1-01-1", type: "num", marks: 3, diff: 2,
@@ -830,21 +830,22 @@
             "Less annual exempt amount £3,000: taxable gain £39,000.",
             "Her income uses all her basic rate band: £39,000 x 24% = £9,360."
           ],
-          why: "A gift is a disposal at the market value of the asset given; with no relief available and income above the basic rate band, the gain after the annual exempt amount is taxed at 24%.",
-          rev: []
+          why: "A gift is a disposal at the market value of the asset given; with no relief available (Corbel Estates Ltd is not a trading company) and income above the basic rate band, the gain after the annual exempt amount is taxed at 24%.",
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-d1-01-2", type: "num", marks: 3, diff: 3,
-          stem: "Calculate the lifetime inheritance tax payable by Rosalind on the gift of 1 December 2025. Give your answer to the nearest £.",
-          answer: { value: 35500, dp: 0, unit: "£" },
+          stem: "Calculate the inheritance tax that would be payable on the gift of 1 December 2025 if Rosalind died on 1 March 2030. Assume that the 2025/26 rates and allowances still apply. Give your answer to the nearest £.",
+          answer: { value: 34080, dp: 0, unit: "£" },
           steps: [
+            "The gift to Tobias is a potentially exempt transfer: no tax when made, chargeable if Rosalind dies within 7 years.",
             "Fall in value: before 8,000 x £60 = £480,000; after 5,000 shares (50%) x £30 = £150,000; transfer £330,000.",
-            "Annual exemption: 2025/26 £3,000 only (the 2024/25 exemption was used by the gift to her son): net £327,000.",
-            "Nil rate band left = £325,000 - £140,000 (the 2020 chargeable transfer, within 7 years) = £185,000.",
-            "Excess £142,000; Rosalind pays, so tax = £142,000 x 20/80 = £35,500 (gross transfer £362,500)."
+            "Annual exemption: 2025/26 £3,000 only (the 2024/25 exemption was used by the gift to her son): PET £327,000.",
+            "Nil rate band left = £325,000 - £140,000 (the 2020 chargeable transfer, within the 7 years before 1 December 2025) = £185,000.",
+            "Tax = (£327,000 - £185,000) x 40% = £56,800; death 4 to 5 years after the gift, so taper relief of 40%: £56,800 x 60% = £34,080, payable by Tobias."
           ],
-          why: "A gift to a trust is a chargeable lifetime transfer measured by the fall in the estate; the earlier chargeable transfer in the 7 years before uses the nil rate band, and tax paid by the donor is grossed up at 20/80.",
-          rev: []
+          why: "A gift to an individual is a PET measured by the fall in the estate; on death within 7 years it is taxed at 40%, with the nil rate band reduced by chargeable transfers in the 7 years before the gift, and taper relief for a gift more than 3 years before death.",
+          rev: ['fact']
         },
         {
           id: "cr-d1-01-3", type: "num", marks: 2, diff: 2,
@@ -856,11 +857,11 @@
             "Reduction = £12,000 x 39.35% = £4,722."
           ],
           why: "Income given up is worked at the margin: these dividends are the top slice of an additional rate taxpayer's income, taxed at the dividend additional rate.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-d1-01-4", type: "write", marks: 2, diff: 2,
-          stem: "Explain to Rosalind's son why the gift is valued differently for capital gains tax and inheritance tax, and why gift holdover relief is not available.",
+          stem: "Explain to Tobias why the gift is valued differently for capital gains tax and inheritance tax, and why gift holdover relief is not available.",
           guide: [
             {
               p: "Capital gains tax values the gift at the market value of the asset given: 3,000 shares, a 30% holding, at £22 a share (£66,000).",
@@ -871,15 +872,15 @@
               m: 1
             },
             {
-              p: "Gift holdover relief is given only for business assets such as shares in a trading company; Corbel Estates Ltd is an investment company, so no relief is available.",
+              p: "Gift holdover relief is given only for business assets, such as shares in an unquoted trading company; Corbel Estates Ltd is an investment company, so no relief is available.",
               m: 1
             }
           ],
-          model: "For capital gains tax the gift is a disposal at the market value of what Rosalind gave away: 3,000 shares, a 30% minority holding, worth £22 each, or £66,000. Inheritance tax instead measures the gift by how much poorer Rosalind's estate becomes. Before the gift she held 80% of the company, worth £60 a share; after it she holds 50%, worth only £30 a share, so her estate falls by £330,000. Gift holdover relief cannot be claimed, because it applies only to business assets, such as shares in a trading company, and Corbel Estates Ltd is an investment company that lets property.",
-          rev: []
+          model: "For capital gains tax the gift is a disposal at the market value of what Rosalind gave away: 3,000 shares, a 30% minority holding, worth £22 each, or £66,000. Inheritance tax instead measures the gift by how much poorer Rosalind's estate becomes. Before the gift she held 80% of the company, worth £60 a share; after it she holds 50%, worth only £30 a share, so her estate falls by £330,000. Gift holdover relief cannot be claimed, because it applies only to business assets, such as shares in an unquoted trading company, and Corbel Estates Ltd is an investment company that lets property.",
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['fact']
     }
   ]
 };

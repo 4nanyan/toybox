@@ -1403,7 +1403,7 @@
         "Payable = £16,800 - £5,700 - £2,400 = £8,700."
       ],
       why: "VAT payable is output VAT less reclaimable input VAT; VAT on customer entertaining and on a car with private use cannot be reclaimed, while VAT on a van can.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2a-16", o: "f2a", type: "mc", marks: 2, diff: 1,
@@ -1412,7 +1412,7 @@
       answer: 0,
       wrong: { 1: "One month after the quarter is too early; the deadline is one month and seven days.", 2: "Two months is the deadline for an annual accounting return, not a quarterly one.", 3: "31 January is the self-assessment date for income tax." },
       why: "A VAT return is filed and paid one month and seven days after the end of the period: 7 November 2025.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2c-14", o: "f2c", type: "mc", marks: 2, diff: 3,
@@ -1421,7 +1421,7 @@
       answer: 0,
       wrong: { 2: "This ignores the prompt payment discount, which was taken, so VAT follows the amount actually paid.", 1: "This uses the list price, ignoring both discounts.", 3: "This ignores the trade discount, which always reduces the value of the supply." },
       why: "Trade discount: £6,000 x 90% = £5,400. The prompt payment discount was taken: £5,400 x 95% = £5,130. Output VAT = £5,130 x 20% = £1,026.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -1579,7 +1579,7 @@
             "Output VAT = £29,600 + £1,940 = £31,540."
           ],
           why: "Output VAT is charged on the consideration actually received: when a prompt payment discount is taken, VAT is on the discounted amount.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-f2-03-2", type: "num", marks: 2, diff: 3,
@@ -1592,7 +1592,7 @@
             "Total = £12,320 + £360 + £6,000 + £90 = £18,770."
           ],
           why: "VAT on customer entertaining and on buying a car with private use is blocked; staff entertaining and vans are reclaimable; 50% of VAT on leasing a car with private use is blocked.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-f2-03-3", type: "mc", marks: 2, diff: 2,
@@ -1601,7 +1601,7 @@
           answer: 3,
           wrong: { 0: "The £1,440 debt was due on 30 November 2025, so it is not yet 6 months overdue.", 1: "The £3,600 debt is over 6 months past its due date and written off, so relief is available.", 2: "Relief is for the output VAT on the debt (1/6 of £3,600), not the whole debt." },
           why: "Relief needs a debt over 6 months past its due date and written off: only the debt due on 15 August 2025 qualifies, giving £3,600 x 1/6 = £600.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-f2-03-4", type: "mc", marks: 2, diff: 1,
@@ -1610,24 +1610,24 @@
           answer: 2,
           wrong: { 0: "One month after the quarter is too early; the deadline is one month and seven days.", 1: "Seven days after the quarter end leaves out the month.", 3: "The deadline is one month and seven days after the quarter, not two months." },
           why: "Returns and payment are due one month and seven days after the end of the quarter: 7 May 2026.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-f2-03-5", type: "match", marks: 2, diff: 2,
           stem: "Are the following statements about Kellbrook Ltd's return for the quarter to 31 March 2026 true or false?",
           rows: [
-            "If the VAT is paid 20 days late, a late payment penalty of 3% of the VAT then unpaid is charged",
-            "If the VAT is paid 10 days late, there is no late payment penalty, but interest is charged",
+            "If all the VAT is paid 20 days after the due date, a late payment penalty of 3% of the VAT is charged",
+            "If all the VAT is paid 10 days after the due date, there is no late payment penalty, but late payment interest is charged",
             "The zero-rated sales must be left out of the VAT return",
             "A careless net error of £8,000 found later can be corrected on the next return"
           ],
           cols: ["True", "False"],
           answer: [0, 0, 1, 0],
           why: "No penalty up to 15 days late, 3% from 16 to 30 days; interest runs from the due date. Zero-rated sales are taxable supplies and appear on the return. An error up to the greater of £10,000 and 1% of turnover, not deliberate, can be corrected on the next return.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   cr: [

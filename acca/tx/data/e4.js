@@ -254,7 +254,7 @@
         "Corporation tax = £90,000 x 25% = £22,500."
       ],
       why: "The rate is set by augmented profits against limits shared among related 51% group companies and cut for a short period; here the unconnected dividend takes profits above the upper limit.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -406,7 +406,7 @@
             "Tax at 25% = £27,280; marginal relief = (£125,000 - £117,120) x 3/200 x £109,120 ÷ £117,120 = £110; liability = £27,170."
           ],
           why: "Capital items, disallowed entertaining and gifts, the non-trading interest, 15% of the high-emission car lease, the donation and the penalty are added back; other income and gains are taxed under their own headings; limits are halved for the related 51% company.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-e4-01-2", type: "write", marks: 3, diff: 2,
@@ -427,10 +427,10 @@
             { p: "The repainting is a revenue repair of the existing factory and stays deductible.", m: 1 }
           ],
           model: "The moveable partitions are new plant rather than a repair of the existing building, so their cost of £18,000 is capital and is added back. Because they are new and unused main-pool plant, the company claims full expensing on them, a 100% first-year allowance. The interest on the loan for factory machinery is a trading loan relationship debit, so it remains deductible from trading profit. The interest on the loan to buy the let office building is not for the trade: it is added back and set against the bank interest received as a non-trading loan relationship debit, leaving net loan relationship income of £1,600. Legal fees for renewing a short lease are allowable, but the fees for buying shares as an investment are capital and are added back.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };

@@ -203,7 +203,7 @@
         q: "Within how many days must a taxpayer appeal against an HMRC decision?",
         options: ["30 days", "45 days", "12 months"],
         answer: 0,
-        why: "An appeal is made in writing to HMRC within 30 days of the decision."
+        why: "An appeal is made within 30 days of the decision: in writing to HMRC for a direct tax, to the First-tier Tribunal for VAT."
       }
     }
   },
@@ -583,7 +583,7 @@
         3: "The Treasury does not handle individual appeals."
       },
       why: "An appeal on a direct tax, such as an income tax penalty, is first made in writing to HMRC within 30 days. Only indirect taxes such as VAT go straight to the tribunal.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a5b-12", o: "a5b", type: "match", marks: 2, diff: 2,
@@ -654,7 +654,7 @@
         "3": "The income tax amendment is a direct tax decision, appealed in writing to HMRC within 30 days."
       },
       why: "Appeals on indirect taxes such as VAT, including VAT penalties, go directly to the First-tier Tribunal. A direct tax decision such as an income tax amendment is appealed first to HMRC.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a5b-17", o: "a5b", type: "mc", marks: 2, diff: 1,
@@ -667,7 +667,7 @@
         "2": "The Upper Tribunal hears appeals on points of law from the First-tier Tribunal."
       },
       why: "Appeals on indirect taxes, such as VAT, go directly to the First-tier Tribunal instead of first to HMRC.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a5b-18", o: "a5b", type: "match", marks: 2, diff: 2,
@@ -676,7 +676,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 0, 0],
       why: "All four are true: direct tax appeals go first to HMRC, indirect tax (VAT) appeals straight to the tribunal; appeals on law go on to the Upper Tribunal; disputed direct tax can be postponed.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

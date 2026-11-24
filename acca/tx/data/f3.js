@@ -268,7 +268,7 @@
       answer: 3,
       wrong: { 0: "This applies the flat rate to VAT-exclusive turnover; it is applied to VAT-inclusive turnover.", 1: "This also deducts the input VAT on supplies, which is not reclaimed under the flat rate scheme.", 2: "£12,000 is the output VAT she charges customers, not what she pays under the scheme." },
       why: "VAT-inclusive turnover = £60,000 x 120% = £72,000; VAT payable = £72,000 x 12% = £8,640, with no input VAT reclaimed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3a-19", o: "f3a", type: "mc", marks: 2, diff: 2,
@@ -282,7 +282,7 @@
       answer: 2,
       wrong: { 0: "Annual accounting cuts paperwork, but its interim payments are based on last year's VAT; it does not wait for customers' cash.", 1: "Her turnover is well above the £150,000 limit for joining the flat rate scheme, and she would lose her large input VAT.", 3: "Cash accounting can be joined with expected taxable turnover up to £1,350,000." },
       why: "Under cash accounting output VAT is paid only when customers pay, and relief for bad debts is automatic, which suits slow-paying customers.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

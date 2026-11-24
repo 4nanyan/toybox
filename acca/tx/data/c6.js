@@ -721,7 +721,7 @@
       answer: 3,
       wrong: { 0: "He has no other gains in 2025/26, so a sale on 3 April would use the 2025/26 exempt amount instead: the tax is the same.", 1: "A sale on 10 April 2026 falls in 2026/27, so its tax is due by 31 January 2028.", 2: "Capital gains tax is not paid through payments on account; it is due on 31 January after the tax year." },
       why: "Either way the gain less £3,000 is taxed at 24%: £3,600. A sale after 5 April falls in 2026/27, so the same tax is paid a year later.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6c-17", o: "c6c", type: "mc", marks: 2, diff: 3,
@@ -735,7 +735,7 @@
       answer: 1,
       wrong: { 0: "£3,600 (£15,000 x 24%) is the tax on a sale on 2 April, when no exempt amount is left; a sale in 2026/27 gets that year's £3,000.", 2: "The tax on a 2026/27 disposal is due by 31 January 2028, not 2027.", 3: "Only the 2026/27 exempt amount is available; the 2025/26 amount is already used and cannot be carried forward." },
       why: "A sale on 7 April 2026 falls in 2026/27: (£15,000 - £3,000) x 24% = £2,880, due by 31 January 2028. Selling on 2 April would cost £3,600, due a year earlier.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6c-18", o: "c6c", type: "match", marks: 2, diff: 2,
@@ -749,7 +749,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 1, 0],
       why: "5 April is the last day of 2025/26, so that tax is due by 31 January 2027; a sale from 6 April falls in 2026/27, due by 31 January 2028. Capital gains tax is never in payments on account. An unused exempt amount cannot be carried forward.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

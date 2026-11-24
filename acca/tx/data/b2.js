@@ -1227,7 +1227,7 @@
         "3": "This leaves out her own pension contribution of £2,760, which is deducted from employment income."
       },
       why: "£46,000 - her own 6% contribution £2,760 - professional subscription £320 = £42,920. The employer's contribution is neither taxed nor deducted; the gym fails the strict test.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2c-16", o: "b2c", type: "mr", marks: 2, diff: 2,
@@ -1240,7 +1240,7 @@
         "4": "Costs of preparing for duties are not incurred in performing them."
       },
       why: "An employee's own occupational pension contributions and an approved professional subscription relevant to the job are deductible from employment income.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

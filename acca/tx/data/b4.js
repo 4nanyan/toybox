@@ -1329,7 +1329,7 @@
       answer: { value: 7870, dp: 0, unit: "£" },
       steps: ["His taxable non-savings income alone is above £125,140 (no personal allowance), so all his dividends fall in the additional rate band.", "First £500 at 0% (dividend nil rate band).", "£20,000 x 39.35% = £7,870."],
       why: "Every taxpayer has the £500 dividend nil rate band; dividends above it in the additional rate band are taxed at 39.35%.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4e-17", o: "b4e", type: "mc", marks: 2, diff: 3,
@@ -1342,7 +1342,7 @@
         "3": "This leaves out the £500 dividend nil rate band."
       },
       why: "From £112,640: £500 at 0% to £113,140; £12,000 to £125,140 at 33.75% = £4,050; the last £12,000 at 39.35% = £4,722. Total £8,772.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4e-18", o: "b4e", type: "mr", marks: 2, diff: 2,
@@ -1354,16 +1354,16 @@
         "2": "Above £125,140 dividends are taxed at 39.35%."
       },
       why: "His employment income alone takes him above £125,140: no savings nil rate band, so interest at 45%; the £500 dividend nil rate band applies to everyone, the rest at 39.35%.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4e-19", o: "b4e", type: "match", marks: 2, diff: 2,
-      stem: "Gideon Asher has taxable income of £150,000 for 2025/26, mostly salary, with some bank interest and dividends. He makes no pension contributions or gift aid donations. Are these statements about his 2025/26 income tax true or false?",
+      stem: "Gideon Asher's taxable income for 2025/26 is £150,000: a salary of £140,000, bank interest of £4,000 and dividends of £6,000. He makes no pension contributions or gift aid donations. Are these statements about his 2025/26 income tax true or false?",
       rows: ["He has no savings income nil rate band.", "He has a dividend nil rate band of £500.", "Dividends above his nil rate band are taxed at 39.35%.", "He has no personal allowance."],
       cols: ["True", "False"],
       answer: [0, 0, 0, 0],
       why: "All true: an additional rate taxpayer gets no savings nil rate band but keeps the £500 dividend nil rate band, pays 39.35% on other dividends, and with income over £125,140 has no personal allowance.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

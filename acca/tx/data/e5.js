@@ -484,7 +484,7 @@
         "Tolvanta's TTP of £400,000 can absorb it all: maximum £90,000."
       ],
       why: "A company in a 75% group may surrender any amount of its current-period trading loss, up to the claimant's available profits of the overlapping period; the minority holding does not reduce it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e5a-17", o: "e5a", type: "mc", marks: 2, diff: 2,
@@ -493,7 +493,7 @@
       answer: 2,
       wrong: { 0: "This scales the loss to the 85% holding; the whole loss can be surrendered.", 1: "This scales Varenta's profits to the holding; group relief is never scaled to the holding.", 3: "The claim cannot exceed the claimant's taxable total profits of £35,000." },
       why: "In a 75% group the loss is not cut to the holding: the claim is the lower of the loss surrendered, £60,000, and Varenta's available profits, £35,000.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
