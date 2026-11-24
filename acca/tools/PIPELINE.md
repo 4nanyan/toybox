@@ -32,7 +32,12 @@ As of 2026-11-22 (UTC):
   the real exam, 100 marks, two Section C questions from areas C, D and E, never the same one twice). FM's pages show
   ACCA's FM formulae sheet and the present value and annuity tables. Every discounting answer has one right answer
   whatever reasonable method is used (the factors are given, or the unit is coarse enough).
-- **Next**: TX (UK variant: needs its own tax tables), then AI marking of written answers.
+- **TX-UK**: complete and live (104 outcomes, 1,497 questions, 37 Section B cases, 12 Section C questions: 5 of 10
+  marks, 7 of 15 on income tax and corporation tax; the mock is the real exam, 100 marks). Set on Finance Act 2025, tax
+  year 2025/26, for exams from June 2026 to March 2027 and June 2027; TX's pages show the exam's tax rates and
+  allowances (acca/tx/data/rates.js). A new Finance Act each year means a yearly update: rates.js, the items that use
+  changed figures, and the syllabus' exclusions (checked against the 2026-27 study guide).
+- **Next**: the Strategic Professional papers (SBL, SBR) or AI marking of written answers.
 - **Not verified for any paper**: a real phone or Safari, and difficulty against the real exam (the owner sits
   ACCA's own specimen exam and compares).
 

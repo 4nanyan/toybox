@@ -536,10 +536,10 @@
           cols: ["True", "False"],
           answer: [1, 0, 1, 1],
           why: "A single let investment asset is not a business or part of one. The loss saves 24% against the unit. She must be an officer or employee throughout the 2 years before the sale. Investors' relief is barred for officers and needs subscribed shares.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         }
       ],
-      rev: ['fact']
+      rev: ['solve', 'fact']
     }
   ],
   cr: []

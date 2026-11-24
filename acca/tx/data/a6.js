@@ -130,7 +130,7 @@
         "Penalty = 5% x £6,400 = £320."
       ],
       why: "A balancing payment unpaid 30 days after the due date carries a 5% penalty; further 5% penalties follow at 6 and 12 months.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "a6a-03", o: "a6a", type: "mc", marks: 2, diff: 1,
@@ -389,15 +389,15 @@
     },
     {
       id: "a6a-22", o: "a6a", type: "mc", marks: 2, diff: 3,
-      stem: "Hana Novotná started letting a flat in 2025/26 but, through an oversight, did not notify HMRC that she was chargeable; her failure was not deliberate. HMRC wrote to her about the rent in November 2027, and she then told HMRC everything. The potential lost revenue, the tax unpaid on 31 January 2027, is £4,000. What is the minimum penalty for failing to notify?",
-      options: ["£0", "£400", "£600", "£800"],
+      stem: "Hana Novotná started letting a flat in 2025/26. She knew she should notify HMRC that she was chargeable but chose not to, although she did nothing to hide the letting. HMRC wrote to her about the rent in November 2027, and she then told HMRC everything. The potential lost revenue is £4,000. What is the minimum penalty for failing to notify?",
+      options: ["£800", "£1,400", "£2,000", "£2,800"],
       answer: 1,
       wrong: {
-        0: "A 0% minimum needs an unprompted disclosure; hers came after HMRC wrote to her.",
-        2: "15% is the prompted minimum for a careless error in a return; a failure to notify that is not deliberate has a 10% minimum when HMRC is told within 12 months.",
-        3: "20% applies when HMRC is told more than 12 months after the tax was due."
+        0: "20% is the minimum for an unprompted disclosure; hers came after HMRC wrote to her.",
+        2: "50% is the prompted minimum for deliberate and concealed behaviour; she did not conceal the letting.",
+        3: "70% is the maximum for deliberate but not concealed behaviour, before any reduction for disclosure."
       },
-      why: "A failure to notify that is not deliberate, disclosed after HMRC's prompt but within 12 months of the tax falling due (31 January 2027), has a minimum penalty of 10%: £4,000 x 10% = £400.",
+      why: "Failure to notify uses the same behaviour scale as errors. Deliberate but not concealed, with prompted disclosure: minimum 35% x £4,000 = £1,400.",
       rev: ["fact"]
     }
   ],

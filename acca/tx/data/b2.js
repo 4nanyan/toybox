@@ -645,7 +645,7 @@
       answer: 1,
       wrong: { 0: "2024/25 ended on 5 April 2025, before the advance was paid.", 2: "The work is done and entitlement arises in 2026/27, but the money was paid earlier, in 2025/26.", 3: "Earnings are not apportioned between tax years; they are taxed when received." },
       why: "Under the receipts basis, earnings are received at the earlier of payment and entitlement. Payment on 27 March 2026 comes first, so the advance is taxed in 2025/26.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     // b2c: employee expenses and mileage allowances
     {
@@ -1340,7 +1340,7 @@
         },
         {
           id: "cr-b2-01-2", type: "fill", marks: 5, diff: 2, unit: "£",
-          stem: "For this task only, assume that Odessa's employment income for 2025/26 is £88,000 (a figure chosen for this task, not your answer to task 1). Complete her income tax liability for 2025/26. Show each figure to the nearest £, rounding (not truncating) any pence.",
+          stem: "For this task only, assume that Odessa's employment income for 2025/26 is £88,000 (a figure chosen for this task, not your answer to task 1). Complete her income tax liability for 2025/26. Round each figure to the nearest £: do not truncate, so 50p or more rounds up.",
           lines: [
             { t: "Employment income", v: 88000 },
             { t: "Bank interest", v: 1800 },

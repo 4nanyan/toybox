@@ -555,7 +555,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "The exclusion is only for a company whose only employee paid above £5,000 is a director. The allowance is set against secondary class 1 only; any part not used in the year is lost and cannot reduce class 1A.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "b6c-09", o: "b6c", type: "mc", marks: 2, diff: 2,

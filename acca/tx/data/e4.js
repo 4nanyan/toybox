@@ -301,10 +301,10 @@
           cols: ["True", "False"],
           answer: [0, 1, 0, 1],
           why: "Dividends received are exempt whoever pays them; they count only towards augmented profits, and the one from Ulvarion not even there. The return is due 12 months after the period ends. A period of 12 months or less is one accounting period.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         }
       ],
-      rev: ['fact']
+      rev: ['solve', 'fact']
     }
   ],
   cr: []

@@ -166,7 +166,7 @@
       answer: 0,
       wrong: { 1: "This is the last day to notify HMRC, not the start of registration.", 2: "This is the day after the month in which the limit is passed; registration starts at the end of the following month.", 3: "This is a month late: supplies of £93,000 at the end of November already exceed the limit." },
       why: "Running totals: October £81,000, November £93,000, over £90,000. The limit is passed at the end of November 2025, so she notifies by 30 December 2025 and is registered from 1 January 2026.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "f1a-02", o: "f1a", type: "mc", marks: 2, diff: 1,
@@ -491,7 +491,7 @@
         "Staff training, November 2025: £1,800 x 20% = £360. Total £4,160."
       ],
       why: "Goods still held and bought in the last 4 years qualify, as do services supplied from 1 August 2025, the 6 months before registration.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "f1b-13", o: "f1b", type: "mc", marks: 2, diff: 2,

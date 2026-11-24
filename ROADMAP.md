@@ -927,6 +927,24 @@ from September 2025 (ACCA's technical article), so statements use its categories
   sideways scroll, a written task drawn and marked at 390 px; smoke tests for BT, MA, FA, LW and mock tests for MA and
   FA after the engine change. Not tested: a real phone, Safari/iOS, difficulty against ACCA's own specimen exam.
 
+**Taxation (TX-UK), the ninth paper (2026-11-24, UTC).** Source: ACCA's TX-UK syllabus and study guide for June 2026 to
+June 2027, its examinable documents and tax tables (Finance Act 2025, tax year 2025/26). The exam: 180 minutes, pass mark
+50%; Sections A and B as FM; Section C one 10-mark question (any area) and two 15-mark questions, on income tax and on
+corporation tax (`crMarksList: [10, 15, 15]`, `crAreas: ['abcdef', 'b', 'e']`: when crAreas has one entry per size the
+engine and check_paper.js take entry i as the areas of question i). TX's pages show the exam's tax rates and allowances
+(acca/tx/data/rates.js, facts from ACCA's tax tables) through acca/shared/formulae.js.
+- Content: 32 parts, 104 outcomes, 104 lessons, 1,497 questions (844 mc, 120 TWO-of, 149 grids, 384 numbers), 37
+  Section B cases, 12 Section C questions (5 of 10 marks, 7 of 15) with 24 fill, 2 number and 10 write tasks. Written
+  by seven agents, solved blind (every key agreed on first solve), fact-checked against the 2025/26 rules, then
+  checked as a whole against the 2026-27 study guide's exclusions (the property finance cost reducer's cap and carry
+  forward, double tax relief and foreign income, IHT for people who are not long-term UK resident, the accrued income
+  scheme: items replaced; private school fees now standard-rated for VAT), changed items solved blind again, then
+  stamped. Company and person names that were real places, firms or one region's names were replaced throughout.
+  Glossary: 338 terms in plain English, reviewed against the tax table.
+- Tested in headless Chromium: TX smoke and mock, the tax rates sheet at 390 px, gloss and underline tests, every lesson
+  at 390 and 320 px and tablet size, every TX screen at 320 px; smoke tests for the other papers. Not tested: a real
+  phone, Safari/iOS, difficulty against ACCA's own specimen exam.
+
 **Financial Management (FM), the eighth paper (2026-11-24, UTC).** Source: ACCA's FM syllabus and study guide for
 September 2026 to June 2027 (unchanged from the year before) and ACCA's FM formulae sheet. The exam: 180 minutes, pass
 mark 50%; Sections A and B as PM; Section C 2 constructed-response questions of 20 marks mainly from working capital,

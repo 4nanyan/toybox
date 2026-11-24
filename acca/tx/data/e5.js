@@ -424,7 +424,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 1, 0],
       why: "A company can belong to only one gains group. Indexation stops at December 2017. The test is 75% at each level and over 50% effective. Fixed plant qualifies.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "e5b-12", o: "e5b", type: "num", marks: 2, diff: 2,

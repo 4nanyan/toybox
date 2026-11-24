@@ -460,7 +460,7 @@
         "Total = £100 + £18,550 = £18,650."
       ],
       why: "Shares bought in the nine days before a sale are matched before the pool and get no indexation; a company never matches later purchases; the rest come from the pool with its indexed cost.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "e3b-04", o: "e3b", type: "mc", marks: 2, diff: 2,
@@ -680,7 +680,7 @@
         "Gain = £30,000 − £8,000 − £2,000 = £20,000."
       ],
       why: "Cash received on a takeover is a part disposal: cost and indexed cost are shared between the cash and the new shares by market value.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "e3c-06", o: "e3c", type: "num", marks: 2, diff: 2,
@@ -801,7 +801,7 @@
         "Base cost = £700,000 − £185,000 = £515,000."
       ],
       why: "With full reinvestment the whole gain is deducted from the cost of the replacement, postponing it until that asset is sold.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "e3d-02", o: "e3d", type: "num", marks: 2, diff: 2,
@@ -812,7 +812,7 @@
         "This is less than the gain of £210,000, so £45,000 is chargeable now; £165,000 is rolled over."
       ],
       why: "With partial reinvestment, the gain chargeable now is the lower of the gain and the proceeds not reinvested.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "e3d-03", o: "e3d", type: "mc", marks: 2, diff: 2,
@@ -884,10 +884,11 @@
     },
     {
       id: "e3d-07", o: "e3d", type: "num", marks: 2, diff: 2,
-      stem: "In May 2025 Pravessa Ltd sold a warehouse used in its trade at an indexed gain of £95,000 and in October 2025 bought fixed plant for its trade for £360,000, claiming rollover relief. What is the base cost of the plant for a future disposal? Give your answer to the nearest £.",
+      stem: "In May 2025 Pravessa Ltd sold a warehouse used in its trade for £340,000, making an indexed gain of £95,000, and in October 2025 bought fixed plant for its trade for £360,000, claiming rollover relief. What is the base cost of the plant for a future disposal? Give your answer to the nearest £.",
       answer: { value: 360000, dp: 0, unit: "£" },
       steps: [
-        "Fixed plant is a depreciating asset, so the gain is deferred, not deducted from its cost.",
+        "All £340,000 of proceeds is reinvested, so the whole £95,000 gain can be deferred.",
+        "Fixed plant is a depreciating asset, so the gain is held over, not deducted from its cost.",
         "Base cost of the plant = its cost, £360,000."
       ],
       why: "On reinvestment in a depreciating asset the gain is held over separately and charged later; the new asset's cost is not reduced.",
@@ -961,7 +962,7 @@
         "Gain = £1,050,000 − £660,000 = £390,000."
       ],
       why: "Rollover relief postpones a gain by reducing the new asset's base cost, so the rolled-over gain is taxed when the new asset is sold.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "e3d-13", o: "e3d", type: "match", marks: 2, diff: 3,

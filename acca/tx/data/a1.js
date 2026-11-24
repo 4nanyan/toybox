@@ -648,7 +648,7 @@
             "All of it falls in the basic rate band: £11,430 x 20% = £2,286."
           ],
           why: "A sole trader's profit is his income. The personal allowance is deducted first, and taxable income up to £37,700 is taxed at 20%.",
-          rev: ["fact"]
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-a1-01-2", type: "mc", marks: 2, diff: 2,
@@ -710,7 +710,7 @@
           rev: ["solve", "fact"]
         }
       ],
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     }
   ],
   cr: []

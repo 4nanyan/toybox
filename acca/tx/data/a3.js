@@ -275,7 +275,7 @@
         3: "Twelve months after filing is the compliance check limit, not the correction limit."
       },
       why: "HMRC may correct obvious errors and omissions within 9 months of the day the return is actually filed.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "a3a-06", o: "a3a", type: "match", marks: 2, diff: 2,

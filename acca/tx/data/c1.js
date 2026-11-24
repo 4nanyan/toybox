@@ -219,7 +219,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: a gift to a charity is an exempt disposal, and statement 1 is right.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: a second home that was never a main residence is a chargeable asset." },
       why: "A holiday home that was never the owner's main residence gets no private residence relief, so its gain is chargeable. Gifts to charities are exempt disposals, so no gain arises.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-10", o: "c1a", type: "mc", marks: 2, diff: 2,

@@ -534,7 +534,7 @@
       answer: 3,
       wrong: { 0: "This transfers the unused amount in pounds instead of the unused percentage.", 1: "This deducts Cosima's legacies from the current band instead of working out a percentage.", 2: "Part of her band was used by the legacies to her children." },
       why: "Unused = (£300,000 - £30,000) ÷ £300,000 = 90%. Transferred = 90% x £325,000, the band at Dashiell's death = £292,500.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "d2c-03", o: "d2c", type: "num", marks: 2, diff: 2,
@@ -825,7 +825,7 @@
           cols: ["True", "False"],
           answer: [0, 1, 0, 1],
           why: "The home passes to a direct descendant, so the residence band applies, to the estate only, and is set against it before the nil rate band. Reasonable funeral costs are deducted.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d2-01-5", type: "mc", marks: 2, diff: 3,
@@ -837,7 +837,7 @@
           rev: ['solve', 'fact']
         }
       ],
-      rev: ['fact']
+      rev: ['solve', 'fact']
     }
   ],
   cr: [
@@ -865,7 +865,7 @@
             "Gross chargeable transfer = £394,000 + £17,250 = £411,250. Made 7 years 8 months before her death, gift 1 bears no further tax on death."
           ],
           why: "Annual exemptions come off first; the lifetime tax is grossed up at 20/80 because the giver pays it, and the gross transfer is the net gift plus that tax.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-d2-01-2", type: "fill", marks: 3, diff: 3, unit: "£",
@@ -887,7 +887,7 @@
             "Additional tax = £72,000 - £60,000 = £12,000."
           ],
           why: "On death the gift is taxed at 40% using the band at death less earlier chargeable gifts in its seven-year look-back, then taper relief, then the lifetime tax is deducted.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-d2-01-3", type: "fill", marks: 2, diff: 3, unit: "£",
@@ -905,7 +905,7 @@
             "Tax = £196,000 x 40% = £78,400; gift 3 years 10 months before death: taper relief 20%, so £78,400 x 80% = £62,720."
           ],
           why: "The PET is measured by the fall in Marguerite's estate; it failed on her death, found no band left, and gets 20% taper relief.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-d2-01-4", type: "write", marks: 2, diff: 2,
@@ -917,10 +917,10 @@
             { p: "The executors do not pay this tax out of the estate; they pay only the tax on the death estate.", m: 1 }
           ],
           model: "The tax arising on death on lifetime gifts is paid by the recipients, not by the executors, who pay only the tax on the death estate. So the trustees of the second trust must pay the additional £12,000 on gift 2, and Marguerite's daughter must pay the £62,720 on the Corbelle Ltd shares she received (gift 3). Both amounts are due six months after the end of the month of death, which is by 31 July 2026.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         }
       ],
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "cr-d2-02", area: "d", o: ["d2b", "d2c", "d2d", "d3a", "d3b"],
@@ -929,7 +929,7 @@
       items: [
         {
           id: "cr-d2-02-1", type: "fill", marks: 7, diff: 3, unit: "£",
-          stem: "Complete the inheritance tax computation on Ambrose's death estate, including the nil rate band transferred from Imogen and the gift to his granddaughter.",
+          stem: "Complete the inheritance tax computation on Ambrose's death estate, including the nil rate band transferred from Imogen and the gift to his granddaughter. Imogen's nil rate band was used only by the £40,000 of her home share above her residence nil rate band and by her legacy to her sister.",
           lines: [
             { t: "Nil rate band transferred from Imogen", head: true },
             { t: "Imogen's nil rate band at her death", v: 325000 },

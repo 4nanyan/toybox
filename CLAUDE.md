@@ -65,7 +65,8 @@ This repository is public. Never put personal or sensitive information in it:
   Management Accounting (MA, from 2026-11-21), then FA, LW and FR (the first Applied Skills paper, with Section C
   written answers marked by the learner against a marking guide: FORMAT.md "Write") and AA (sections named by
   `exam.sections`, Section B of 30 + 20 + 20 marks by `exam.crMarksList`) PM (`crAreas: ['e', 'cd']`: one
-  Section C question from E, one from C or D) and FM (`crAreas: ['cde', 'cde']`). Its content (lessons, questions, the study, review and mock pages) is
+  Section C question from E, one from C or D) FM (`crAreas: ['cde', 'cde']`) and TX-UK (the
+  exam's tax rates in acca/tx/data/rates.js; Section C of 10 + 15 + 15 marks, `crAreas` one entry per size). Its content (lessons, questions, the study, review and mock pages) is
   English only, as the exams are; the words-first and arcade rules do not apply to it (`noArcade`). It is a course in
   `COURSES` like the others (Learn grid, edit toggle, Today, Continue, the daily goal and streak through
   `ToyboxApp.opened/answered`), so its catalogue labels (goal, step text, the kind `outcomes`, the group `papers`)
@@ -77,7 +78,7 @@ This repository is public. Never put personal or sensitive information in it:
   (`?mode=review`), group `acca`, because review/ cannot ask its kinds of question; the course's `reviewHref` is
   acca/review/, which goes to the paper with items due. Lessons are decks of cards (acca/shared/lesson.js: big idea,
   points, a picture drawn in the page, flip-card terms, a stepped example, traps, a quick check); questions may carry a
-  table or a chart drawn from data; MA's, PM's and FM's pages offer the exam's formulae and tables (acca/shared/formulae.js). The study
+  table or a chart drawn from data; MA's, PM's and FM's pages offer the exam's formulae and tables and TX's its tax rates (acca/shared/formulae.js). The study
   pages mark the paper's terms; a tap shows a plain-English definition (acca/shared/gloss.js, data/glossary.js, built
   by acca/tools/build_glossary.js; FORMAT.md "Glossary"); the mock has no such help, like the exam. All
   content is original, written from the syllabus topics: ACCA forbids reproducing its questions and materials, so

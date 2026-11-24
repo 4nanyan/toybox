@@ -557,7 +557,7 @@
       answer: 0,
       wrong: { 1: "Selling costs are deducted from the proceeds, so they make a loss larger, not smaller.", 2: "Selling costs are allowable in a loss computation just as in a gain.", 3: "They are part of the one computation of the loss, not a separate amount." },
       why: "A loss is worked out like a gain: net proceeds (after selling costs) less allowable cost. Deducting the selling costs lowers the net proceeds, so the loss grows.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-11", o: "c2b", type: "mc", marks: 2, diff: 2,
@@ -734,7 +734,7 @@
       answer: 3,
       wrong: { 0: "There is no minimum length of marriage or civil partnership.", 1: "The rule does not depend on the rate of tax either spouse pays.", 2: "Any asset can pass between them, whoever owns it." },
       why: "Disposals between spouses or civil partners living together are at no gain, no loss, whatever their income, the length of the marriage or the asset.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-11", o: "c2c", type: "num", marks: 2, diff: 2,
@@ -827,7 +827,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 1, 0],
       why: "A is the gross proceeds and B the market value of the part kept at the date of the part disposal. Costs of buying the whole are apportioned; selling costs of the part are deducted in full.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-05", o: "c2d", type: "num", marks: 2, diff: 3,
@@ -985,7 +985,7 @@
         "Cost of the replacement = £58,000 - £20,500 = £37,500."
       ],
       why: "When all the compensation is spent on a replacement within 12 months, the gain is deducted from the replacement's cost and taxed when it is sold.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "c2e-03", o: "c2e", type: "num", marks: 2, diff: 2,
@@ -997,7 +997,7 @@
         "£2,500 is less than the gain, so £2,500 is taxed now and £12,500 is deferred."
       ],
       why: "With only part of the compensation reinvested, the amount not reinvested is taxed immediately, up to the amount of the gain.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "c2e-04", o: "c2e", type: "mc", marks: 2, diff: 3,
@@ -1211,10 +1211,10 @@
           answer: 1,
           wrong: { 0: "This taxes the gains at 18%, but his taxable income of £50,000 uses all of the basic rate band.", 2: "This deducts the annual exempt amount a second time; the £18,500 is already after it.", 3: "This deducts the annual exempt amount again and uses 18%." },
           why: "Taxable income of £50,000 exceeds the £37,700 basic rate band, so no band is left and all £18,500 is taxed at 24%: £4,440.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         }
       ],
-      rev: ['fact']
+      rev: ['solve', 'fact']
     }
   ],
   cr: [

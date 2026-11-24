@@ -220,7 +220,7 @@
       answer: 0,
       wrong: { 1: "A long-term UK resident is charged on assets abroad too, so his share of the house counts.", 2: "Amaka's half of the house is in her own estate, not Teodor's.", 3: "The London flat is his and is chargeable as well." },
       why: "Spouses are taxed separately, each on their own estate. As a long-term UK resident Teodor is charged on his worldwide assets: his flat and his half share of the house abroad.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "d1a-03", o: "d1a", type: "num", marks: 2, diff: 2,
@@ -233,7 +233,7 @@
         "Her husband's car is in his own estate, not hers."
       ],
       why: "A long-term UK resident is charged on worldwide assets, so the house abroad and the overseas account count. Spouses are taxed separately, so the husband's car is left out.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "d1a-04", o: "d1a", type: "mr", marks: 2, diff: 1,
@@ -262,7 +262,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 1, 0],
       why: "Inheritance tax falls on individuals, in lifetime on gifts into trusts as well as on death. Long-term UK residents are charged on worldwide assets. Spouses are taxed separately, each with an own estate.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "d1a-06", o: "d1a", type: "mc", marks: 2, diff: 2,
@@ -298,7 +298,7 @@
       answer: 2,
       wrong: { 0: "A long-term UK resident is charged on assets abroad too.", 1: "Overseas shares are part of a long-term UK resident's worldwide estate.", 3: "A UK bank account in his name is part of his estate." },
       why: "Rowan is charged on his own worldwide assets. Spouses are taxed separately, so a house owned by his wife alone is in her estate, not his.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "d1a-10", o: "d1a", type: "mc", marks: 2, diff: 1,
@@ -314,9 +314,9 @@
       id: "d1a-11", o: "d1a", type: "match", marks: 2, diff: 1,
       stem: "Match each of the following to the assets on which it is charged to inheritance tax.",
       rows: ["An individual who is long-term UK resident", "A wife who is long-term UK resident, on assets in her own name", "A UK-resident company"],
-      cols: ["Worldwide assets", "UK assets only", "Not chargeable"],
+      cols: ["Worldwide assets", "Only as part of her husband's estate", "Not chargeable"],
       answer: [0, 0, 2],
-      why: "Long-term UK residents are charged on worldwide assets, and a wife is taxed separately on her own estate in the same way. Companies are not chargeable to inheritance tax.",
+      why: "Long-term UK residents are charged on worldwide assets, and a wife is taxed separately on her own estate in the same way, not as part of her husband's. Companies are not chargeable to inheritance tax.",
       rev: ['fact']
     },
     // d1b: transfers of value, PETs and CLTs
@@ -732,7 +732,7 @@
           answer: 2,
           wrong: { 0: "A lifetime gift has left the estate; it is never added back to it.", 1: "The estate looks back seven years from 16 February 2026, to 16 February 2019, which does not reach August 2017.", 3: "A gift made more than seven years before death bears no tax on death." },
           why: "The estate's nil rate band is reduced only by chargeable transfers in the seven years before death, and a CLT made more than seven years before death is not taxed again.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d1-01-4", type: "num", marks: 2, diff: 3,
@@ -756,7 +756,7 @@
           rev: ['solve', 'fact']
         }
       ],
-      rev: ['fact']
+      rev: ['solve', 'fact']
     }
   ]
 };
