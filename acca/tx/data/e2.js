@@ -1547,7 +1547,7 @@
         "Main pool WDA: £40,000 x 18% = £7,200. Total = £30,000 + £60,000 + £7,200 = £97,200."
       ],
       why: "Plant hidden inside an expense line is still capital: moveable partitions are plant, and an air-conditioning system is an integral feature, so both get capital allowances instead of a deduction.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2b-17", o: "e2b", type: "mc", marks: 2, diff: 2,
@@ -1561,7 +1561,7 @@
       answer: 3,
       wrong: { 0: "Full expensing is only for new and unused plant; these partitions are second-hand.", 1: "Repainting is a revenue repair and stays deductible; only the partitions are capital.", 2: "Buying partitions is buying new plant, a capital item, not a repair of an existing asset." },
       why: "Moveable partitions are plant, so their cost is capital and added back; second-hand plant gets the annual investment allowance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2b-18", o: "e2b", type: "mc", marks: 2, diff: 3,
@@ -1570,7 +1570,7 @@
       answer: 2,
       wrong: { 0: "This scales the 50% first-year allowance by 9/12; first-year allowances are never cut for a short period.", 1: "This gives an AIA of £790,000; the AIA limit is cut to £1,000,000 x 9/12 = £750,000.", 3: "This scales full expensing by 9/12; only the AIA limit and WDAs are cut." },
       why: "Full expensing £200,000; AIA limit £750,000 on the integral features; the other £40,000 gets the 50% FYA of £20,000. Total £970,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2b-19", o: "e2b", type: "num", marks: 2, diff: 3,
@@ -1583,7 +1583,7 @@
         "Total = £80,000 + £500,000 + £9,000 = £589,000."
       ],
       why: "For a short period the AIA limit and writing down allowances are cut in proportion; full expensing is given in full.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

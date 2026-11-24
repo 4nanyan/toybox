@@ -1283,7 +1283,7 @@
       answer: { value: 6296, dp: 0, unit: "£" },
       steps: ["With a salary of £210,000 he is an additional rate taxpayer with no personal allowance.", "His existing £3,000 of dividends already uses the £500 dividend nil rate band.", "Extra tax = £16,000 x 39.35% = £6,296."],
       why: "Working at the margin: the extra dividends are the top slice, all taxed at the additional dividend rate, so no full computation is needed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5a-17", o: "b5a", type: "mc", marks: 2, diff: 3,
@@ -1296,7 +1296,7 @@
         "3": "This taxes the ISA interest too (£900 x 45% = £405), which is exempt."
       },
       why: "Her salary takes her above £125,140: interest £4,000 x 45% = £1,800; dividends £500 at 0% and £6,000 x 39.35% = £2,361. Total £4,161; ISA interest is exempt.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5a-18", o: "b5a", type: "num", marks: 2, diff: 3,
@@ -1304,7 +1304,7 @@
       answer: { value: 45603, dp: 0, unit: "£" },
       steps: ["Net income £132,000 is above £125,140, so the personal allowance is nil; taxable income £132,000.", "Non-savings: £37,700 x 20% = £7,540; £87,440 x 40% = £34,976; £4,860 x 45% = £2,187.", "Savings: no nil rate band for an additional rate taxpayer; £2,000 x 45% = £900.", "Liability = £7,540 + £34,976 + £2,187 + £900 = £45,603."],
       why: "Above £125,140 the personal allowance is lost, income is taxed at 45% and there is no savings nil rate band.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -1617,7 +1617,7 @@
           ],
           steps: ["Employment income = £24,000 - her own 5% contribution £1,200 = £22,800; the university's 7% is an exempt benefit and is not deducted.", "Trading profit 2025/26 = 6/12 x £96,000 + 6/12 x £108,000 = £48,000 + £54,000 = £102,000; transition profit £45,000 / 5 = £9,000.", "Property income = 12 x £1,200 - £2,100 = £12,300; the mortgage interest is not deducted. Savings: bank interest £3,800; ISA interest exempt.", "Net income = £22,800 + £102,000 + £9,000 + £12,300 + £3,800 + £12,500 = £162,400.", "Adjusted net income = £162,400 - gross gift aid £2,500 = £159,900, over £125,140: no personal allowance. Taxable income £162,400, non-savings £146,100.", "Bands extended by £2,500: basic £40,200 x 20% = £8,040; to £127,640: £87,440 x 40% = £34,976; £18,460 x 45% = £8,307.", "Savings: additional rate taxpayer, no nil rate band: £3,800 x 45% = £1,710. Dividends: £500 at 0%; £12,000 x 39.35% = £4,722.", "Income tax £57,755 less 20% x £4,000 = £800 gives £56,955; less PAYE £4,560 = £52,395."],
           why: "Each source comes in at its taxable figure (employee's own pension contribution only, one fifth of the transition profit, rent less allowable costs); gift aid extends both bands; above £125,140 the allowance and savings nil rate band are lost and dividends are taxed at 39.35%.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-b5-02-2", type: "write", marks: 3, diff: 3,
@@ -1645,10 +1645,10 @@
             }
           ],
           model: "Ottoline would pay the £6,400 net of basic rate tax, so the gross contribution is £8,000 and the pension scheme reclaims £1,600 from HMRC: that is basic rate relief at source. Further relief comes through her computation, because her basic rate band and her higher rate limit are both extended by the gross contribution, to £48,200 and £135,640. Her non-savings income of £146,100 is above both, so £8,000 of income moves from the higher rate to the basic rate, saving £1,600, and another £8,000 moves from the additional rate to the higher rate, saving £400. Her adjusted net income would fall to £151,900, still above £125,140, so none of her personal allowance comes back. In total she would get relief of £3,600, which is 45% of the gross contribution, her marginal rate. The contribution is well within her relevant earnings and her annual allowance of £60,000, even with the contributions to the university scheme.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };

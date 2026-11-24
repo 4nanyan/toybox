@@ -495,7 +495,7 @@
         "The vase (proceeds and cost both £6,000 or less) is exempt and does not affect the answer."
       ],
       why: "The cost of a wasting asset that is not a chattel is written off on a straight line over its life; only the part for the remaining life is deducted.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3a-17", o: "c3a", type: "mc", marks: 2, diff: 2,
@@ -504,7 +504,7 @@
       answer: 1,
       wrong: { 0: "£8,000 is the part of the cost that has wasted away (£42,000 x 4 ÷ 21), not the part deducted.", 2: "A copyright is a wasting asset: only the cost for its remaining life is deducted, not the full £42,000.", 3: "Four years have passed, leaving 17 years, not 16: £42,000 x 17 ÷ 21 = £34,000." },
       why: "Allowable cost = cost x remaining life ÷ life when acquired = £42,000 x 17 ÷ 21 = £34,000, as the cost of a wasting asset wastes away evenly.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3a-18", o: "c3a", type: "mr", marks: 2, diff: 2,
@@ -519,7 +519,7 @@
       answer: [1, 3],
       wrong: { 0: "Only wasting chattels (tangible movable property) are exempt; a copyright is intangible, so its sale is chargeable.", 2: "The 18% reducing balance is the main pool writing down allowance; a wasting asset's cost wastes away on a straight line.", 4: "The 5/3 limit applies only to non-wasting chattels sold for over £6,000." },
       why: "An asset with a predictable life of 50 years or less is wasting. A wasting asset that is not a chattel is chargeable, with its cost restricted by remaining life over life at acquisition.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3a-19", o: "c3a", type: "mc", marks: 2, diff: 3,
@@ -533,7 +533,7 @@
       answer: 2,
       wrong: { 0: "The full cost of £18,000 cannot be used: only the cost for the 4 years left, £6,000, is deducted.", 1: "Deemed proceeds of £6,000 apply to chattels that cost over £6,000; a copyright is not a chattel.", 3: "Only wasting chattels are exempt; a copyright is a chargeable wasting asset." },
       why: "Eight of the 12 years have passed: allowable cost = £18,000 x 4 ÷ 12 = £6,000, so the loss is £5,000 - £6,000 = £(1,000).",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

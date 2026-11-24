@@ -482,7 +482,7 @@
       answer: 3,
       wrong: { 0: "This sets the annual exempt amount against the qualifying gain: (£57,000 x 14%) + (£20,000 x 24%). It saves more against the gain taxed at 24%.", 1: "This gives the house gain the unused basic rate band of £7,500 at 18%; the qualifying gain uses the band first.", 2: "This leaves out the annual exempt amount of £3,000." },
       why: "Qualifying gain £60,000 x 14% = £8,400; it uses the £7,500 of unused basic rate band first. House: (£20,000 - £3,000) x 24% = £4,080. Total £12,480.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5b-17", o: "c5b", type: "num", marks: 2, diff: 3,
@@ -496,7 +496,7 @@
         "Total = £21,000 + £4,320 = £25,320."
       ],
       why: "Losses and the annual exempt amount go against gains taxed at the higher rates; qualifying gains are taxed at 14% and use the basic rate band before other gains.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5b-18", o: "c5b", type: "mc", marks: 2, diff: 3,
@@ -505,7 +505,7 @@
       answer: 1,
       wrong: { 0: "This leaves the whole unused basic rate band of £25,700 to the property gain; the qualifying gain uses the band first.", 2: "This sets the annual exempt amount against the qualifying gain instead of the property gain.", 3: "This taxes all the property gain at 24%, ignoring the £5,700 of band left after the qualifying gain." },
       why: "Qualifying gain £20,000 x 14% = £2,800, using £20,000 of the £25,700 band. Property: £27,000 taxable; £5,700 x 18% = £1,026 and £21,300 x 24% = £5,112. Total £8,938.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -598,7 +598,7 @@
             "Gain = £30,000 - £18,000 = £12,000."
           ],
           why: "A copyright is a wasting asset that is not a chattel: chargeable, with its cost written off on a straight line over its life.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c5-02-2", type: "num", marks: 2, diff: 2,
@@ -610,7 +610,7 @@
             "Chargeable gain = the lower, £3,000."
           ],
           why: "A non-wasting chattel sold for over £6,000 that cost £6,000 or less: the gain is the lower of the normal gain and 5/3 of the gross proceeds above £6,000.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c5-02-3", type: "mc", marks: 2, diff: 3,
@@ -619,7 +619,7 @@
           answer: 2,
           wrong: { 0: "The whole gain would qualify only if the lifetime limit were unused; £800,000 of it went in 2019.", 1: "£120,000 is the part of the gain above the remaining limit, which is taxed at the normal rates.", 3: "Ingrid held at least 5% and was a director for 2 years before the sale, so the shares qualify." },
           why: "Gain = £410,000 - £90,000 = £320,000. The lifetime limit of £1,000,000 has £200,000 left, so £200,000 is taxed at 14% and £120,000 at the normal rates.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c5-02-4", type: "mr", marks: 2, diff: 1,
@@ -628,7 +628,7 @@
           answer: [1, 3],
           wrong: { 0: "A copyright is an intangible wasting asset, so its sale is chargeable.", 2: "Shares in a company are chargeable assets, even when relief applies.", 4: "A non-wasting chattel sold for over £6,000 is chargeable, with the gain limited by the 5/3 rule." },
           why: "Private cars and gilts are exempt assets, so neither the gain on the car nor the gain on the gilts is taxed.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c5-02-5", type: "num", marks: 2, diff: 3,
@@ -641,10 +641,10 @@
             "Total = £28,000 + £35,280 = £63,280."
           ],
           why: "The annual exempt amount goes against the gains not qualifying for relief, and the qualifying gains use the basic rate band, so the other gains are all taxed at 24%.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   cr: []

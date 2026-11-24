@@ -790,7 +790,7 @@
         "Tax = (£459,000 - £325,000) x 40% = £53,600."
       ],
       why: "ISAs and NS&I savings are in the estate; an endowment mortgage and a promise made for nothing in return are not deducted; debts owed and reasonable funeral costs are.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2b-15", o: "d2b", type: "mc", marks: 2, diff: 3,
@@ -799,7 +799,7 @@
       answer: 3,
       wrong: { 0: "This leaves out the ISAs; they are free of income tax but are part of the estate.", 1: "This also deducts the executors' fees; costs of administering the estate are not deductible.", 2: "This leaves the interest-only mortgage undeducted; only an endowment mortgage is not deducted." },
       why: "Home £330,000 net + flat £130,000 net + ISAs £35,000 + shares £60,000 = £555,000, less bills £1,200 and funeral £3,800 = £550,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2b-16", o: "d2b", type: "mr", marks: 2, diff: 2,
@@ -814,7 +814,7 @@
       answer: [1, 4],
       wrong: { 0: "The endowment policy repays the loan at death, so it is not deducted.", 2: "A promise made for nothing in return is not legally enforceable, so it is not deducted.", 3: "Costs of administering the estate arise after death and are not deductible." },
       why: "Legally enforceable debts owed at death, such as a repayment mortgage and income tax owed, are deducted.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2b-17", o: "d2b", type: "match", marks: 2, diff: 2,
@@ -823,12 +823,12 @@
         "His NS&I savings certificates are left out, as their interest is free of income tax",
         "His ISA investments are included at their value at death",
         "£5,000 he had promised a friend, for nothing in return, is deducted as a debt",
-        "A loan secured on his house is deducted from the value of the house"
+        "A repayment mortgage secured on his house is deducted from the value of the house"
       ],
       cols: ["True", "False"],
       answer: [1, 0, 1, 0],
       why: "Freedom from income tax does not take savings out of the estate. A promise made without consideration is not an enforceable debt. A debt secured on a property is deducted from that property's value.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2b-18", o: "d2b", type: "num", marks: 2, diff: 3,
@@ -841,7 +841,7 @@
         "Tax = £20,000 x 40% = £8,000."
       ],
       why: "An endowment mortgage is repaid by its policy, so it is not deducted; the ISAs are part of the estate; the residence nil rate band is set first, then the nil rate band.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2b-19", o: "d2b", type: "mc", marks: 2, diff: 2,
@@ -855,7 +855,7 @@
       answer: 1,
       wrong: { 0: "Only a mortgage the estate must repay, such as a repayment or interest-only mortgage, is deducted.", 2: "There is no partial deduction: the policy repays the whole loan.", 3: "A secured debt that is deducted comes off the property it is secured on; this one is not deducted at all." },
       why: "An endowment mortgage is repaid from the life policy at death, so the estate bears no debt and nothing is deducted.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -949,7 +949,7 @@
           answer: 1,
           wrong: { 0: "Freedom from income tax does not make an asset exempt from inheritance tax.", 2: "ISAs are exempt from income tax and capital gains tax only; they are in the estate.", 3: "NS&I products, like ISAs, are part of the estate." },
           why: "Everything the deceased owned at death is in the estate at market value; ISAs and NS&I savings are not exempt from inheritance tax.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d2-02-2", type: "num", marks: 2, diff: 3,
@@ -962,7 +962,7 @@
             "Chargeable estate = £586,000; no legacy is to a spouse."
           ],
           why: "Debts owed at death and reasonable funeral costs are deducted; an endowment mortgage, a promise made for nothing in return and administration costs are not.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d2-02-3", type: "mc", marks: 2, diff: 2,
@@ -971,7 +971,7 @@
           answer: 1,
           wrong: { 0: "A granddaughter is a direct descendant, so the band is available.", 2: "£300,000 is the home less the endowment mortgage; the band is capped at £175,000 in any case.", 3: "The band is the lower of the home's value and £175,000." },
           why: "The home passes to a direct descendant and the estate is under £2,000,000, so the band is the lower of £175,000 and the home's value of £360,000.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d2-02-4", type: "mc", marks: 2, diff: 3,
@@ -980,7 +980,7 @@
           answer: 3,
           wrong: { 0: "This deducts only the 2019 gift; the 2023 gift to Piers became chargeable on her death and also uses the band.", 1: "This deducts only the gift to Piers; the 2019 gift was made within 7 years before death.", 2: "Chargeable transfers in the 7 years before death reduce the band." },
           why: "Both gifts were within 7 years before death and are chargeable on death: £325,000 - £190,000 - £100,000 = £35,000.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d2-02-5", type: "mc", marks: 2, diff: 2,
@@ -994,10 +994,10 @@
           answer: 1,
           wrong: { 0: "The due date is six months after the end of the month of death, not six months after the date of death.", 2: "The beneficiaries bear the tax, but the personal representatives pay it.", 3: "31 January is the self-assessment date; it does not apply to inheritance tax on an estate." },
           why: "Tax on a death estate is paid by the personal representatives by six months after the end of the month of death: 31 July 2026.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   cr: [

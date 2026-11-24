@@ -387,7 +387,7 @@
       answer: 1,
       wrong: { 0: "This treats the monthly payments as chargeable gifts; they are exempt as normal expenditure out of income and do not use the annual exemptions.", 2: "The 2024/25 annual exemption is unused, as the monthly payments are exempt, so it is carried forward.", 3: "A grandparent's marriage exemption is £2,500; £5,000 is for a parent." },
       why: "Wedding gift £20,000 - £2,500 (grandparent) - £3,000 (2025/26) - £3,000 (2024/25) = £11,500. The monthly payments are regular, out of income and keep her standard of living, so they are exempt.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3a-16", o: "d3a", type: "mr", marks: 2, diff: 2,
@@ -402,7 +402,7 @@
       answer: [1, 4],
       wrong: { 0: "The exemption has no limit on size; £3,000 is the annual exemption.", 2: "Surviving seven years makes a PET exempt; normal expenditure is exempt at once.", 3: "The exemption applies whoever receives the gifts." },
       why: "Normal expenditure out of income is exempt, without limit, when the gifts are habitual, made out of income and leave the donor enough income to keep their usual standard of living.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3a-17", o: "d3a", type: "num", marks: 2, diff: 3,
@@ -415,7 +415,7 @@
         "PET = £13,000 - £3,000 - £2,000 = £8,000; the trust gift later gets no annual exemption."
       ],
       why: "Exemptions are set in order: small gifts and normal expenditure first, then the marriage exemption, then the current year's annual exemption and the unused part of the previous year's.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3a-18", o: "d3a", type: "mc", marks: 2, diff: 2,
@@ -429,7 +429,7 @@
       answer: 0,
       wrong: { 2: "A one-off gift from savings is neither regular nor out of income.", 1: "Share sale proceeds are capital, not income.", 3: "Gifts that leave her unable to keep her usual standard of living from income do not qualify." },
       why: "The standing order is regular, paid out of salary and leaves her standard of living unaffected, so it is exempt with no limit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3a-19", o: "d3a", type: "match", marks: 2, diff: 2,
@@ -443,7 +443,7 @@
       cols: ["Small gifts", "Normal expenditure", "Neither of these"],
       answer: [0, 1, 2, 2],
       why: "Gifts of up to £250 a recipient a year are small gifts, but £260 is over the limit, so none of it is covered. Regular gifts from income are normal expenditure. A one-off gift from savings is neither (the annual exemption may cover part).",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -528,7 +528,7 @@
             "PET = £19,000 - £3,000 - £1,800 = £14,200."
           ],
           why: "The marriage exemption comes first, then the current year's annual exemption and the unused part of the previous year's.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d3-02-2", type: "match", marks: 2, diff: 2,
@@ -542,7 +542,7 @@
           cols: ["Exempt: small gifts", "Exempt: normal expenditure", "Exempt: spouse", "Chargeable lifetime transfer"],
           answer: [0, 1, 2, 3],
           why: "Gifts of up to £250 a person a year are small gifts; regular gifts from surplus income are normal expenditure; gifts between spouses are exempt; a gift into a trust is a chargeable lifetime transfer.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d3-02-3", type: "num", marks: 2, diff: 3,
@@ -555,7 +555,7 @@
             "The trustees pay, so tax = £195,000 x 20% = £39,000."
           ],
           why: "Chargeable lifetime transfers in the seven years before reduce the nil rate band; tax paid by the trustees is 20% of the excess, with no grossing up.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d3-02-4", type: "mc", marks: 2, diff: 3,
@@ -564,7 +564,7 @@
           answer: 0,
           wrong: { 1: "This adds tax at 20% of the excess; tax paid by the donor is grossed up at 20/80.", 2: "When the donor pays, the tax is part of the loss to his estate and is added.", 3: "This ignores the 2021 chargeable transfer, which reduces the nil rate band." },
           why: "Tax = £195,000 x 20/80 = £48,750, as the donor's payment of the tax also reduces his estate. Gross transfer = £400,000 + £48,750 = £448,750.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d3-02-5", type: "mc", marks: 2, diff: 2,
@@ -573,10 +573,10 @@
           answer: 1,
           wrong: { 0: "30 April after the tax year is the date for gifts made from 6 April to 30 September.", 2: "31 January is the self-assessment date, not an inheritance tax date.", 3: "The date is six months after the end of the month of the gift, not six months after the gift." },
           why: "For a chargeable lifetime transfer made from 1 October to 5 April, tax is due six months after the end of the month of the gift: 30 June 2026.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };

@@ -1195,20 +1195,20 @@
         "2": "The 80% test looks at the previous year, 2025/26, when nothing was deducted at source, so it does not remove the payments."
       },
       why: "Payments on account start from last year's relevant amount, but a taxpayer who expects no self-assessment liability (all 2026/27 tax collected by PAYE) may claim to reduce them to nil, with no risk of interest.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4b-18", o: "a4b", type: "mc", marks: 2, diff: 2,
-      stem: "Marisol Quayle is employed and also lets a small workshop as a trade on the side. For 2025/26 her income tax liability was £9,500, of which £7,200 was deducted under PAYE, and her class 4 NIC was £600. She also paid capital gains tax of £1,800 on a sale of shares. She makes no claim to reduce her payments. What are her payments on account for 2026/27?",
+      stem: "Marisol Quayle is employed and also runs a small bicycle repair trade on the side as a sole trader. For 2025/26 her income tax liability was £9,500, of which £7,200 was deducted under PAYE, and her class 4 NIC was £600. She also paid capital gains tax of £1,800 on a sale of shares. She makes no claim to reduce her payments. What are her payments on account for 2026/27?",
       options: ["None: more than 80% of her liability was deducted at source", "£1,450 on each of 31 January 2027 and 31 July 2027", "£1,150 on each of 31 January 2027 and 31 July 2027", "£2,350 on each of 31 January 2027 and 31 July 2027"],
       answer: 1,
       wrong: {
-        "0": "PAYE of £7,200 is 71% of the £10,100 of income tax and class 4 NIC, under 80%, and the relevant amount is over £1,000.",
+        "0": "PAYE of £7,200 is under 80% (76% of her income tax, 71% of her income tax and class 4 NIC), and the relevant amount is over £1,000.",
         "2": "This leaves out the class 4 NIC: (£9,500 - £7,200) / 2.",
         "3": "This includes the capital gains tax, which is never part of payments on account."
       },
       why: "Relevant amount = £9,500 + £600 - £7,200 = £2,900 (over £1,000; 71% deducted at source, not over 80%). Each payment on account is half: £1,450. CGT is left out.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4b-19", o: "a4b", type: "match", marks: 2, diff: 3,
@@ -1217,7 +1217,7 @@
       cols: ["Yes", "No"],
       answer: [1, 1, 1, 1],
       why: "None is due. Ama (83%) and Dev (82%) had more than 80% deducted at source; Bram's (£850) and Esi's (£700) relevant amounts are under £1,000. Every row must be checked on both tests; an all-No grid is possible.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
