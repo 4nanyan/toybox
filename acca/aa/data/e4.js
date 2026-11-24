@@ -856,7 +856,7 @@
             "215 ÷ 5,000 x 100 = 4.3%."
           ],
           why: "Items A, C and D overstate profit and item B understates it, so the net effect is $215,000: below materiality in total, which is not the end of the evaluation.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e4-02-2", type: "mc", marks: 2, diff: 3,
@@ -865,7 +865,7 @@
           answer: 1,
           wrong: { 0: "Statement 2 is wrong: an individually material misstatement is not offset by others in a different line.", 2: "Statement 2 is wrong, and statement 1 is right: $280,000 exceeds $250,000.", 3: "Statement 2 is wrong, so all three cannot be correct." },
           why: "Item A ($280,000) exceeds materiality on its own and overstates revenue and receivables whatever happens to costs (ISA 450). Without it, each of B ($220,000), C and D is below materiality, and together they understate profit by $65,000 and overstate assets by $155,000: below materiality.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e4-02-3", type: "mc", marks: 2, diff: 1,
@@ -892,7 +892,7 @@
           answer: 3,
           wrong: { 0: "Item A is material on its own and cannot be netted off against item B.", 1: "Item A affects revenue and receivables only, so it is not pervasive.", 2: "Estimates and projections are misstatements the auditor has measured, not a lack of evidence." },
           why: "Item A is a material misstatement of revenue and receivables that is confined to those items, so the opinion is qualified: 'except for' its effects, explained in the Basis for Qualified Opinion section.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         }
       ],
       rev: ['solve', 'fact']

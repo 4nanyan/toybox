@@ -64,7 +64,7 @@ items are `mc`; drag and drop is `match`; hot spot is `mr` or `mc`.
 | Section A | 1 mark | 2 marks |
 |---|---|---|
 | `mc` | 3 options, or 2 as True/False or Yes/No | 4 options |
-| `mr` | TWO of 3 | TWO of 4-5 (never THREE in Section A) |
+| `mr` | TWO of 3 | TWO of 4-5 (never THREE in Section A; FA also FOUR of 8, as its 2025 reports show) |
 | `match` | a grid of 2-3 rows | a grid of 2-4 rows: True/False, Yes/No, or each row to a category |
 
 Multi-task questions: two tasks of 2 marks (a grid of 4 rows at half a mark each, TWO of 5-7, up to FOUR of 8, or a
@@ -76,12 +76,14 @@ sentence?", about 30% of 1-mark items), True/False or Yes/No grids (about 20% of
 pairs ("1 only / 2 only / Both 1 and 2 / Neither 1 nor 2", about 10%; such options keep their order), NOT / FALSE /
 LEAST / MOST in capitals (about 5%; never a negative inside a statement), named-person scenarios of 40-90 words
 (about a quarter), "According to <author> ..." when a model is tested. Options are short and parallel (terms from
-one family). Every item has at least one distractor that differs from the key by a single qualifier (all, only,
+one family). A True/False, Yes/No or category grid may have the same answer in every row (about one in ten), so that learners
+judge each row and never expect a mix. Every item has at least one distractor that differs from the key by a single qualifier (all, only,
 any, must) or names the neighbouring term of the same model. The exam needs no calculator: number entry only in
 economics, at most one per outcome, simple (a % change, a basic elasticity, an inflation rate).
 
 A paper whose exam opens a share of Section A with a case names it in `exam.caseShare` (BT: 0.28, 13 of the
-specimen's 46 over 40 words): the mock draws that share, and a run that learns an outcome holds one case question
+specimen's 46 over 40 words; every paper's figure and source is in its outcomes.js; `{ 2: x, 1: y }` where the share
+differs by mark size, as in LW): the mock draws that share, and a run that learns an outcome holds one case question
 when the outcome has any (acca/shared/engine.js `isCase`). Each outcome where a case suits should have some.
 
 A question taken out keeps its id with `off: true` (never deleted: ids.lock). An item whose stem, options or key

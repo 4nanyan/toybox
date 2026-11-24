@@ -1211,7 +1211,7 @@
         3: "No pressure is described: there is no dispute and no threat over the fee."
       },
       why: "A close family member in a post that influences the financial statements may make Tessa too sympathetic to, or too accepting of, her sister's work: a familiarity threat. The usual response is to remove Tessa from the audit team.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

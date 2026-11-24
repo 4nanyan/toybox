@@ -37,7 +37,8 @@ window.ACCA_FM = {
     // and interest rate parity (F0 = S0 x (1 + ic) / (1 + ib)). Tables: present value of 1, (1 + r)^-n, and present
     // value of an annuity of 1, (1 - (1 + r)^-n) / r, each for r = 1% to 20% and n = 1 to 15 periods. No Modigliani and
     // Miller, two-asset portfolio or normal distribution formulae or tables; a calculator is the candidate's own
-    exam: { minutes: 180, passMark: 50, otq2: 15, otq1: 0, mtq: 3, mtqMarks: 10, cr: 2, crMarks: 20, crAreas: ['cde', 'cde'], mtqTaskMarks: 2 }
+    // (caseShare: 8 of the 12 Section A questions printed in ACCA's 2025-26 FM examiner's reports open with a case of over 40 words (the specimen is not public; the reports pick hard questions, so this may run high); the mock draws the same share, acca/shared/engine.js)
+    exam: { minutes: 180, passMark: 50, otq2: 15, otq1: 0, mtq: 3, mtqMarks: 10, cr: 2, crMarks: 20, crAreas: ['cde', 'cde'], mtqTaskMarks: 2, caseShare: 0.67 }
   },
   areas: [
     {

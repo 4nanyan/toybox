@@ -21,7 +21,8 @@ window.ACCA_FA = {
     // objective test questions of 2 marks; Section B has 2 multi-task questions of 15 marks, one on consolidations
     // (H, which may include a little interpretation) and one on accounts preparation (G, for a sole trader or a
     // limited company); pass mark 50%
-    exam: { minutes: 120, passMark: 50, otq2: 35, otq1: 0, mtq: 2, mtqMarks: 15, mtqAreas: ['g', 'h'] }
+    // (caseShare: 15 of the 35 Section A questions of ACCA's 2025 FA specimen open with a case of over 40 words; the mock draws the same share, acca/shared/engine.js)
+    exam: { minutes: 120, passMark: 50, otq2: 35, otq1: 0, mtq: 2, mtqMarks: 15, mtqAreas: ['g', 'h'], caseShare: 0.43 }
   },
   areas: [
     {

@@ -1271,7 +1271,7 @@
           cols: ["True", "False"],
           answer: [0, 0, 1, 1],
           why: "Less beef than standard explains the favourable mix; a cheaper mix often lowers yield and quality. A favourable mix says nothing good about quality, and comparing actual input with the standard mix of that input is the mix variance; the yield variance compares the output achieved with the output expected from the input.",
-          rev: ["fact"]
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d4-02-5", type: "mc", marks: 2, diff: 3,

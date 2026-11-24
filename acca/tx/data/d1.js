@@ -845,7 +845,7 @@
             "Tax = (£327,000 - £185,000) x 40% = £56,800; death 4 to 5 years after the gift, so taper relief of 40%: £56,800 x 60% = £34,080, payable by Tobias."
           ],
           why: "A gift to an individual is a PET measured by the fall in the estate; on death within 7 years it is taxed at 40%, with the nil rate band reduced by chargeable transfers in the 7 years before the gift, and taper relief for a gift more than 3 years before death.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-d1-01-3", type: "num", marks: 2, diff: 2,
@@ -880,7 +880,7 @@
           rev: ['solve', 'fact']
         }
       ],
-      rev: ['fact']
+      rev: ['solve', 'fact']
     }
   ]
 };

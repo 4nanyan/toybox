@@ -35,7 +35,8 @@ window.ACCA_TX = {
     // area, then one 15-mark question from B and one from E), so 15-mark questions are written only for areas B and E.
     // The exam also gives three supplementary instructions: work to the nearest pound, apportion to the nearest month,
     // and show all workings in Section C
-    exam: { minutes: 180, passMark: 50, otq2: 15, otq1: 0, mtq: 3, mtqMarks: 10, cr: 3, crMarks: 15, crMarksList: [10, 15, 15], crAreas: ['abcdef', 'b', 'e'], mtqTaskMarks: 2 }
+    // (caseShare: 19 of 27 Section A questions (ACCA's TX specimen 12 of 15, its 2024-25 examiner's reports 7 of 12) open with a case of over 40 words; the mock draws the same share, acca/shared/engine.js)
+    exam: { minutes: 180, passMark: 50, otq2: 15, otq1: 0, mtq: 3, mtqMarks: 10, cr: 3, crMarks: 15, crMarksList: [10, 15, 15], crAreas: ['abcdef', 'b', 'e'], mtqTaskMarks: 2, caseShare: 0.7 }
   },
   areas: [
     {

@@ -1197,7 +1197,7 @@
             "Check of the reported loss: 840 − 310 − 120 − 90 − 380 = −60, which includes depreciation and head office costs that closure does not save."
           ],
           why: "A shutdown is judged on the cash it changes: contribution lost (including knock-on sales), fixed costs that really stop, one-off costs and receipts, and the rent the space could earn. Apportioned head office costs and depreciation are not saved.",
-          rev: ["fact"]
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-c5-02-2", type: "write", marks: 5, diff: 2,
@@ -1215,7 +1215,7 @@
           rev: ["solve", "fact"]
         }
       ],
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     }
   ]
 };

@@ -1080,10 +1080,10 @@
           cols: ["True","False"],
           answer: [1, 1, 0, 1],
           why: "Kerrow knew of the dismissal, so it was not misled and has no claim on the warranty of authority. Hollis is bound to Jessop, and notice given after the contract does not undo it; dismissal ended Ingrid's actual authority at once.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         }
       ],
-      rev: ['fact']
+      rev: ['solve', 'fact']
     }
   ]
 };

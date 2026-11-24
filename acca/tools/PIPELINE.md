@@ -43,8 +43,11 @@ As of 2026-11-22 (UTC):
   and every part's data is on the page at `study/?mode=mixed`.
 - **BT against the specimen** (2026-11-24): 145 case-based and gap questions, the mock's share of cases
   (`exam.caseShare`), a run that learns an outcome holds a case question (ROADMAP.md, "BT against ACCA's specimen").
-  The same comparison is the next step for the other papers, one at a time (specimens at specimen.accaglobal.com:
-  the questions are in each exam's exam.xml; read them for comparison only).
+- **Every paper against ACCA's material** (2026-11-24): the same comparison for MA, FA, LW, PM, TX, FR, AA, FM
+  (ROADMAP.md, "Every paper against ACCA's own material"); the audit brief, writer task and general solve and
+  fact-check briefs used are kept in the session's notes only. To repeat it (a new syllabus year): audit each paper
+  against its specimen (CBE papers: exam.xml at specimen.accaglobal.com/Assignments2025/<NAME>/) and the two latest
+  examiner's reports, then write, solve blind, fact-check, solve changed items again, stamp.
 - **Pages at a glance** (2026-11-24): the paper's page (a cell per part, a chip per area, the exam date as one row),
   the part's page (outcomes headed by the lesson's `cap`), papers grouped by exam level (ROADMAP.md, "ACCA pages
   read at a glance"). A new paper needs nothing extra for these; a lesson without `cap` shows the syllabus' sentence.
