@@ -742,6 +742,24 @@
       wrong: { 1: "Statement 2 is wrong: advice to management is a by-product, not the purpose, of external audit.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: internal audit can review operations such as customer service." },
       why: "Internal audit's scope reaches operational areas outside the financial statements. External audit exists to report on the financial statements; any management letter points are a by-product.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "c5b-16",
+      o: "c5b",
+      type: "match",
+      marks: 2,
+      diff: 2,
+      stem: "Are the following statements about good practice for an internal audit function true or false?",
+      rows: [
+        "Internal audit should report to the finance director",
+        "Internal auditors may review systems they designed without any threat to objectivity",
+        "Management, rather than the audit committee, should approve the internal audit plan",
+        "Internal audit should see only the records management chooses to give it"
+      ],
+      cols: ["True", "False"],
+      answer: [1, 1, 1, 1],
+      why: "All four are false: internal audit should report to the audit committee, which approves its plan; reviewing its own work creates a self-review threat; and it needs unrestricted access to records.",
+      rev: []
     }
   ],
   mtq: [

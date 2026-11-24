@@ -788,6 +788,24 @@
       wrong: { 1: "This is required for direct-effect laws.", 2: "This is required for other laws.", 3: "The auditor must evaluate the effect of any breach found." },
       why: "Preventing non-compliance is management's responsibility. The auditor obtains evidence, performs specific procedures and evaluates effects.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "b5c-16",
+      o: "b5c",
+      type: "match",
+      marks: 2,
+      diff: 2,
+      stem: "Are the following statements about laws and regulations in an audit true or false?",
+      rows: [
+        "Management is responsible for making sure the entity complies with laws and regulations",
+        "The auditor must obtain evidence of compliance with laws that directly affect material amounts, such as tax law",
+        "For other laws, the auditor's procedures include enquiry of management and inspecting correspondence with regulators",
+        "A suspected breach is normally discussed with management, unless law forbids telling them"
+      ],
+      cols: ["True", "False"],
+      answer: [0, 0, 0, 0],
+      why: "All four are true under ISA 250: compliance is management's duty; the auditor gets evidence on laws with a direct effect on amounts, performs limited procedures on others, and discusses suspected breaches unless that would tip off those involved.",
+      rev: []
     }
   ],
   mtq: [

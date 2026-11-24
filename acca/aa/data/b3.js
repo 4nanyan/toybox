@@ -985,6 +985,23 @@
       steps: ["Materiality = 1% x $18,000,000 = $180,000.", "Performance materiality = 60% x $180,000 = $108,000."],
       why: "Performance materiality is worked out from overall materiality, which is first set from the benchmark.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "b3a-16",
+      o: "b3a",
+      type: "mc",
+      marks: 2,
+      diff: 2,
+      stem: "Harlow & Pike plans to use the work of Fenmoor Co's internal audit team, which test-counted inventory at four of Fenmoor's branches, to reduce its own inventory testing. Which component of audit risk does this plan mainly affect?",
+      options: ["Inherent risk", "Control risk", "Detection risk", "Business risk"],
+      answer: 2,
+      wrong: {
+        "0": "Inherent risk is how open a balance is to misstatement before controls; it does not change with the auditor's plans.",
+        "1": "Control risk concerns the entity's own controls; the plan concerns the evidence the auditor relies on.",
+        "3": "Business risk threatens the entity's objectives, not the auditor's opinion."
+      },
+      why: "Relying on another party's work instead of the auditor's own procedures raises the risk that a material misstatement is not found: a detection risk, met by evaluating and reperforming some of the work.",
+      rev: []
     }
   ],
   mtq: [
@@ -1059,6 +1076,115 @@
         }
       ],
       rev: ['solve', 'fact']
+    },
+    {
+      id: "mtq-b3-02",
+      area: "b",
+      o: ["b3a", "b3b", "b3d", "b4c"],
+      scenario: "Fernhallow Co makes kitchen appliances and sells them on credit to retailers. You are planning the audit for the year ended 31 March 20X7 at Quill & Hatton. An extract from the draft financial statements is below; all revenue is on credit.\n\nFrom your planning meeting with the finance director, you have noted the following.\n\n(1) Inventory is valued at standard cost. The standards were last updated eighteen months ago, and since then the prices of the steel and electronic parts Fernhallow buys have risen sharply. No adjustment is made to inventory for cost variances.\n\n(2) In January 20X7, to win new orders, Fernhallow extended its credit terms for all customers from 30 days to 60 days.\n\n(3) A new bonus scheme for the sales director and the managing director pays 1% of revenue above $45m.\n\n(4) Inventory is held at five warehouses. Quill & Hatton will attend the year-end counts at three of them and plans to use the test counts made by Fernhallow's internal audit team at the other two.\n\nThe audit manager wants materiality set at 5% of profit before tax, and has asked you to compare the receivables collection period with last year as part of the planning analytical procedures.",
+      table: {
+        caption: "Fernhallow Co: draft extract ($'000)",
+        head: ["", "20X7 (draft)", "20X6 (actual)"],
+        rows: [
+          ["Revenue", "48,600", "45,200"],
+          ["Profit before tax", "3,240", "3,900"],
+          ["Inventory", "6,850", "4,120"],
+          ["Trade receivables", "7,990", "6,190"],
+          ["Total assets", "29,500", "26,800"]
+        ]
+      },
+      items: [
+        {
+          id: "mtq-b3-02-1",
+          type: "num",
+          marks: 2,
+          diff: 1,
+          stem: "What is materiality for Fernhallow's financial statements as a whole, using the audit manager's benchmark? Give your answer in $'000 to the nearest $'000.",
+          answer: { value: 162, dp: 0, unit: "$'000" },
+          steps: [
+            "Benchmark: 5% of this year's draft profit before tax.",
+            "5% x $3,240,000 = $162,000, so 162 ($'000).",
+            "Check: $162,000 ÷ $3,240,000 = 0.05. Using last year's profit ($3,900,000) would wrongly give 195."
+          ],
+          why: "Materiality is set on the current year's figures: 5% of draft profit before tax of $3,240,000 is $162,000.",
+          rev: []
+        },
+        {
+          id: "mtq-b3-02-2",
+          type: "num",
+          marks: 2,
+          diff: 2,
+          stem: "What is Fernhallow's receivables collection period for 20X7? Use a 365-day year and give your answer to the nearest day.",
+          answer: { value: 60, dp: 0, unit: "days" },
+          steps: [
+            "Receivables collection period = trade receivables ÷ credit revenue x 365.",
+            "7,990 ÷ 48,600 = 0.16440; 0.16440 x 365 = 60.0, so 60 days.",
+            "For comparison, 20X6: 6,190 ÷ 45,200 x 365 = 50.0 days."
+          ],
+          why: "The period has risen from 50 to 60 days, in line with longer credit terms, and raises a risk that some receivables will not be recovered.",
+          rev: []
+        },
+        {
+          id: "mtq-b3-02-3",
+          type: "mr",
+          marks: 2,
+          diff: 2,
+          stem: "Which TWO of the following are properly described audit risks arising from facts (2) and (3)?",
+          options: [
+            "Assets may be over or under stated because credit terms have changed",
+            "Trade receivables may be overstated, as longer terms make it more likely that some debts are never paid",
+            "The bonus may cause cash flow problems and make Fernhallow less profitable",
+            "Revenue may be overstated, as the directors' bonus rises with revenue, so sales may be recorded early"
+          ],
+          answer: [1, 3],
+          wrong: { "0": "This names neither the line ('assets', not receivables) nor the direction; the risk is that receivables are overstated.", "2": "This is a business risk to cash and profit, not a way the financial statements could be misstated." },
+          why: "Each risk names the fact, the exact line and the direction: receivables overstated (valuation, as more debts may go bad) and revenue overstated (occurrence and cut-off, as the bonus rewards revenue).",
+          rev: []
+        },
+        {
+          id: "mtq-b3-02-4",
+          type: "mc",
+          marks: 2,
+          diff: 3,
+          stem: "Which of the following describes the audit risk arising from fact (1)?",
+          options: [
+            "Inventory is fairly stated, as IAS 2 allows standard cost in all cases",
+            "Inventory may be understated, as the old standards are below actual cost",
+            "Inventory may be overstated, as standard cost is always above net realisable value",
+            "Cost of sales may be understated, as the standards are above actual cost"
+          ],
+          answer: 1,
+          wrong: {
+            "0": "IAS 2 allows standard cost only if it approximates actual cost and the standards are reviewed regularly.",
+            "2": "Nothing suggests selling prices have fallen below cost; the facts point to costs rising above the standards.",
+            "3": "Costs have risen since the standards were set, so the standards are below actual cost, not above it."
+          },
+          why: "Standard cost may be used only when it approximates actual cost. Out-of-date standards set before costs rose, with no variance adjustment, value inventory below actual cost, so it may be understated.",
+          rev: []
+        },
+        {
+          id: "mtq-b3-02-5",
+          type: "mc",
+          marks: 2,
+          diff: 2,
+          stem: "Which of the following correctly identifies the audit risk in fact (4) and gives a suitable response?",
+          options: [
+            "Control risk; ask internal audit to count at all five warehouses this year",
+            "Detection risk; assess its competence and objectivity and reperform some counts",
+            "Inherent risk; apply greater professional scepticism to the inventory figure",
+            "Detection risk; accept the counts, as internal audit reports to the audit committee"
+          ],
+          answer: 1,
+          wrong: {
+            "0": "The risk lies in the auditor relying on others' work, a detection risk; more internal audit counting does not test that work.",
+            "2": "More scepticism on its own is not a response; a specific procedure is needed.",
+            "3": "Reporting lines help objectivity, but the auditor must still evaluate the work and reperform some of it before using it."
+          },
+          why: "Using internal audit's counts instead of attending raises the risk that the auditor misses a misstatement (detection risk). ISA 610 requires the auditor to evaluate the function and perform procedures on the work used.",
+          rev: []
+        }
+      ],
+      rev: []
     }
   ],
   cr: [
@@ -1262,6 +1388,148 @@
         }
       ],
       rev: ['solve', 'fact']
+    },
+    {
+      id: "cr-b3-03",
+      area: "b",
+      o: ["b3a", "b3b", "b4c", "b5b", "b6c"],
+      scenario: "Corriebrook Co makes bicycles, including electric bicycles (e-bikes), and sells them on credit to retailers. Its year ended 30 September 20X7. You are an audit senior at Drummond Haig & Co, which has audited Corriebrook for several years, and you are planning this year's final audit. Extracts from the draft financial statements are shown below, with the audited figures for last year.\n\nAt a planning meeting, the managing director, Fiona Strang, gave you the following information.\n\nInventory. Corriebrook values finished bicycles at standard cost. The standard costs were set in 20X5 and have not been updated, although the price of aluminium frames has risen by about 20% since then. In July Corriebrook launched a new e-bike model; about 900 of the old model remain in the warehouse and are being offered to retailers at a discount of 40% on the normal selling price.\n\nCustomers. Since February, credit terms have been extended from 45 to 60 days for all retailers. Corriebrook's largest customer, Spokeline Co, has been reported in the press to be in financial difficulty, and owes $1.1m at the year end.\n\nSystems. A new inventory and warehouse system went live in June. Balances were transferred from the old system, and for two weeks both systems ran side by side.\n\nFactory. Corriebrook is building an extension to its factory using its own staff. Costs of $1.4m have been capitalised, including $160,000 for training staff to use the new machinery and the wages of the construction team.\n\nWarranties. From 1 October 20X6, every e-bike is sold with a three-year warranty instead of one year. The draft financial statements include no change to the warranty provision, which is the same as last year.\n\nFinance. Corriebrook's bank loan has a covenant requiring the operating profit margin to stay above 5%. The finance director left in August and has not yet been replaced; the financial controller has prepared the draft financial statements.\n\nSales bonus. The sales director's bonus is based on revenue for the year.\n\nIn addition, the audit manager plans to use the test counts made by Corriebrook's internal audit team at the two smaller warehouses, instead of attending the counts there.",
+      table: {
+        caption: "Corriebrook Co: extracts ($'000)",
+        head: ["", "20X7 (draft)", "20X6 (actual)"],
+        rows: [
+          ["Revenue", "36,500", "32,850"],
+          ["Cost of sales", "25,550", "22,338"],
+          ["Operating profit", "2,190", "2,628"],
+          ["Inventory", "5,200", "3,980"],
+          ["Trade receivables", "6,000", "4,050"],
+          ["Trade payables", "3,500", "2,754"]
+        ]
+      },
+      items: [
+        {
+          id: "cr-b3-03-1",
+          type: "write",
+          marks: 4,
+          diff: 1,
+          stem: "Explain audit risk and each of its components: inherent risk, control risk and detection risk.",
+          guide: [
+            { p: "Audit risk: the risk that the auditor expresses an inappropriate opinion when the financial statements are materially misstated; it is a function of the risk of material misstatement and detection risk.", m: 1 },
+            { p: "Inherent risk: how susceptible an assertion is to a material misstatement before considering any controls, for example because of complexity, judgement or change.", m: 1 },
+            { p: "Control risk: the risk that a material misstatement is not prevented, or detected and corrected, on time by the entity's internal control.", m: 1 },
+            { p: "Detection risk: the risk that the auditor's procedures do not detect a material misstatement; it is the only component the auditor controls, by the nature, timing and extent of its work.", m: 1 }
+          ],
+          model: "Audit risk is the risk that the auditor gives an inappropriate opinion, such as an unmodified opinion, when the financial statements are materially misstated. It is made up of the risk of material misstatement, which belongs to the entity, and detection risk. Inherent risk is the susceptibility of an assertion to material misstatement before any controls are considered, for example where a balance is complex or depends on judgement. Control risk is the risk that a material misstatement would not be prevented, or detected and corrected, by the entity's internal control. Detection risk is the risk that the auditor's own procedures fail to detect a material misstatement; the auditor manages it by changing the nature, timing and extent of its procedures.",
+          rev: []
+        },
+        {
+          id: "cr-b3-03-2",
+          type: "fill",
+          marks: 3,
+          diff: 1,
+          stem: "Calculate the following ratios for both years, as part of the planning analytical procedures. Use a 365-day year, give margins to one decimal place and periods to the nearest day, and base the payables payment period on cost of sales.",
+          lines: [
+            { t: "Operating profit margin (%)", head: true },
+            {
+              t: "20X7",
+              gap: { value: 6, dp: 1 }
+            },
+            {
+              t: "20X6",
+              gap: { value: 8, dp: 1 }
+            },
+            { t: "Receivables collection period (days)", head: true },
+            {
+              t: "20X7",
+              gap: { value: 60, dp: 0 }
+            },
+            {
+              t: "20X6",
+              gap: { value: 45, dp: 0 }
+            },
+            { t: "Payables payment period (days)", head: true },
+            {
+              t: "20X7",
+              gap: { value: 50, dp: 0 }
+            },
+            {
+              t: "20X6",
+              gap: { value: 45, dp: 0 }
+            }
+          ],
+          steps: [
+            "Operating profit margin = operating profit ÷ revenue x 100: 20X7 2,190 ÷ 36,500 = 6.0%; 20X6 2,628 ÷ 32,850 = 8.0%.",
+            "Receivables collection period = trade receivables ÷ revenue x 365: 20X7 6,000 ÷ 36,500 x 365 = 60.0 days; 20X6 4,050 ÷ 32,850 x 365 = 45.0 days.",
+            "Payables payment period = trade payables ÷ cost of sales x 365: 20X7 3,500 ÷ 25,550 x 365 = 50.0 days; 20X6 2,754 ÷ 22,338 x 365 = 45.0 days.",
+            "Check: 36,500 ÷ 365 = 100 a day, so 6,000 is 60 days; 25,550 ÷ 365 = 70 a day, so 3,500 is 50 days."
+          ],
+          why: "The margin has fallen to 6.0%, close to the 5% covenant, and receivables now take 60 days to collect, in line with the new terms but raising the risk of irrecoverable debts.",
+          rev: []
+        },
+        {
+          id: "cr-b3-03-3",
+          type: "write",
+          marks: 16,
+          diff: 2,
+          stem: "Using the information above and your calculations, describe EIGHT audit risks and explain the auditor's response to each in planning the audit of Corriebrook Co. (1 mark for each risk and 1 mark for each response.)",
+          guide: [
+            { p: "Risk: standard costs set in 20X5 have not been updated though frame prices rose by 20%; IAS 2 allows standard cost only if it approximates actual cost, so inventory may be understated (and cost of sales overstated).", m: 1 },
+            { p: "Response: obtain the standard cost cards and compare a sample with current actual costs (recent purchase invoices and payroll records); discuss with the financial controller adjusting the standards or the inventory value.", m: 1 },
+            { p: "Risk: about 900 old-model e-bikes are being sold at a 40% discount, possibly below cost; IAS 2 requires the lower of cost and NRV, so inventory may be overstated.", m: 1 },
+            { p: "Response: compare the cost of the old model with prices achieved on sales after the year end, less selling costs, and check that any shortfall has been written off.", m: 1 },
+            { p: "Risk: the receivables collection period has risen from 45 to 60 days and Spokeline, owing $1.1m, is in financial difficulty, so trade receivables may be overstated (valuation) if no allowance is made.", m: 1 },
+            { p: "Response: review the aged receivables listing and after-date cash received from Spokeline and other large balances; discuss with the financial controller whether an allowance against Spokeline's debt is needed.", m: 1 },
+            { p: "Risk: the new inventory system went live in June and balances were transferred, so inventory may be misstated if the transfer was incomplete or inaccurate.", m: 1 },
+            { p: "Response: agree the closing balances on the old system to the opening balances on the new one, review the parallel-running reconciliation, and test the controls over the new system.", m: 1 },
+            { p: "Risk: $160,000 of training costs have been capitalised in the factory extension; IAS 16 does not allow training to be capitalised, so PPE is overstated and operating expenses understated.", m: 1 },
+            { p: "Response: obtain a breakdown of the $1.4m, agree a sample to invoices and payroll, check that only directly attributable costs are capitalised, and discuss removing the training costs.", m: 1 },
+            { p: "Risk: the warranty period for e-bikes has risen from one to three years but the provision is unchanged, so the warranty provision may be understated (IAS 37).", m: 1 },
+            { p: "Response: discuss with the financial controller how the provision was calculated, recalculate it using e-bike sales and past claim rates for the longer period, and review claims after the year end.", m: 1 },
+            { p: "Risk: the margin has fallen to 6.0% against a covenant of 5%, so management has a reason to overstate profit (for example revenue or inventory); if the covenant is breached, the loan may be repayable and its classification and going concern affected.", m: 1 },
+            { p: "Response: obtain the loan agreement and recalculate the covenant; be alert to judgements that increase profit; review correspondence with the bank and, if breached, assess going concern and the loan's classification.", m: 1 },
+            { p: "Risk: the finance director left in August and the financial controller prepared the statements, so errors are more likely as the controller may lack experience of year-end judgements.", m: 1 },
+            { p: "Response: assign more experienced staff, increase review of the controller's work and judgements, and plan for more testing of the year-end adjustments.", m: 1 },
+            { p: "Risk: the sales director's bonus depends on revenue, so revenue may be overstated, for example by recording sales before goods are dispatched (cut-off, occurrence).", m: 1 },
+            { p: "Response: perform cut-off testing on dispatches around the year end, agreeing goods dispatched notes to invoices and the period recorded, and review credit notes issued after the year end.", m: 1 },
+            { p: "Risk: relying on internal audit's test counts at two warehouses is a detection risk, as their work may not be adequate for audit purposes.", m: 1 },
+            { p: "Response: evaluate internal audit's competence and objectivity under ISA 610, review its count instructions and results, and reperform some of its counts or attend one warehouse.", m: 1 }
+          ],
+          model: "1 Inventory standard costs. Standard costs were set in 20X5 and frame prices have risen by about 20%. IAS 2 allows standard cost only where it approximates actual cost, so inventory is likely to be understated and cost of sales overstated. Response: compare a sample of standard cost cards with current purchase invoices and wage rates, and ask the financial controller to update the standards or adjust the inventory value.\n\n2 Old e-bike model. 900 old e-bikes are offered at a 40% discount, which may take their selling price below cost. Inventory must be at the lower of cost and NRV, so it may be overstated. Response: compare the cost of the old model with prices achieved on sales after the year end, less selling costs, and check that any shortfall has been written down.\n\n3 Receivables. The collection period has risen from 45 to 60 days and Spokeline, which owes $1.1m, is in financial difficulty. Receivables may be overstated if no allowance is made. Response: review the aged receivables listing and cash received after the year end, especially from Spokeline, and discuss with the financial controller whether an allowance is needed.\n\n4 New inventory system. Balances were transferred to the new system in June, so inventory may be misstated if the transfer was incomplete or inaccurate. Response: agree the closing balances on the old system to the opening balances on the new one and review the reconciliation made during parallel running.\n\n5 Factory extension. Training costs of $160,000 have been capitalised, but IAS 16 does not allow this, so PPE is overstated and expenses understated. Response: obtain a breakdown of the $1.4m, agree a sample of costs to invoices and payroll, and ask for the training costs to be expensed.\n\n6 Warranties. E-bike warranties now run for three years but the provision is unchanged, so it is likely to be understated. Response: recalculate the provision using e-bike sales and past claim rates over three years, and review claims made after the year end.\n\n7 Covenant. The operating profit margin has fallen to 6.0%, close to the 5% covenant, so management has a reason to overstate profit. Response: recalculate the covenant from the loan agreement and pay particular attention to judgements that increase profit, such as inventory and provisions.\n\n8 Loss of the finance director. The financial controller, who may lack experience of year-end judgements, prepared the statements, so errors are more likely. Response: assign experienced staff to the audit and increase the testing and review of year-end adjustments and estimates.",
+          rev: []
+        },
+        {
+          id: "cr-b3-03-4",
+          type: "write",
+          marks: 4,
+          diff: 1,
+          stem: "Explain the responsibilities of Drummond Haig & Co, as external auditor, in relation to fraud under ISA 240 The Auditor's Responsibilities Relating to Fraud in an Audit of Financial Statements.",
+          guide: [
+            { p: "To obtain reasonable assurance that the financial statements as a whole are free from material misstatement, whether caused by fraud or error; the primary responsibility to prevent and detect fraud is management's and those charged with governance.", m: 1 },
+            { p: "To identify and assess the risks of material misstatement due to fraud, including discussion within the engagement team and enquiries of management and those charged with governance.", m: 1 },
+            { p: "To obtain sufficient appropriate evidence on the assessed fraud risks by designing and performing suitable responses, including procedures on management override (journals, estimates, unusual transactions).", m: 1 },
+            { p: "To keep professional scepticism throughout the audit, recognising that fraud may exist despite past experience of management's honesty.", m: 1 },
+            { p: "To respond appropriately to fraud or suspected fraud found: report it promptly to the right level of management and those charged with governance, consider reporting to an authority, and obtain written representations.", m: 1 }
+          ],
+          model: "Under ISA 240 the auditor must obtain reasonable assurance that the financial statements as a whole are free from material misstatement, whether caused by fraud or error; the primary responsibility for preventing and detecting fraud rests with management and those charged with governance. The auditor must identify and assess the risks of material misstatement due to fraud, discussing them within the team and making enquiries of management. It must then design and perform procedures that respond to those risks, including procedures on the risk of management override, such as testing journals and reviewing estimates for bias. It must maintain professional scepticism throughout, and if it finds or suspects fraud it must communicate it promptly to the appropriate level of management and to those charged with governance, and consider whether it must report to an outside authority.",
+          rev: []
+        },
+        {
+          id: "cr-b3-03-5",
+          type: "write",
+          marks: 3,
+          diff: 1,
+          stem: "Explain THREE differences between an interim audit and a final audit.",
+          guide: [
+            { p: "Timing: the interim audit takes place during the year, before the year end; the final audit after the year end, once draft financial statements are prepared.", m: 1 },
+            { p: "Focus: the interim audit mainly documents systems, assesses risks and tests controls; the final audit mainly performs substantive procedures on year-end balances.", m: 1 },
+            { p: "Final audit work includes procedures only possible after the year end: subsequent events review, going concern review, overall review of the statements and written representations, leading to the auditor's report.", m: 1 },
+            { p: "Results of the interim audit shape the final audit: effective controls allow less substantive testing, deficiencies require more, and evidence is needed for the period between the two.", m: 1 }
+          ],
+          model: "An interim audit takes place during the financial year, whereas the final audit takes place after the year end when draft financial statements are available. The interim audit focuses on recording and evaluating systems, assessing risks and testing controls, sometimes with early substantive work on transactions to date; the final audit focuses on substantive procedures on year-end balances such as inventory, receivables and provisions. Only the final audit includes the work that must be done once the year has ended: the review of subsequent events and going concern, the overall review of the financial statements and written representations, after which the auditor's report is signed.",
+          rev: []
+        }
+      ],
+      rev: []
     }
   ]
 };

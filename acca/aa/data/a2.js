@@ -2058,6 +2058,24 @@
       wrong: { 1: "Every relevant ISA must be followed.", 2: "Waiting for a complaint risks non-compliant audits.", 3: "Clients are not responsible for auditing standards." },
       why: "Methodology is an intellectual resource under ISQM 1. It must reflect current standards, with staff trained, so audits comply with the ISAs.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "a2b-16",
+      o: "a2b",
+      type: "match",
+      marks: 2,
+      diff: 2,
+      stem: "Are the following statements about removing or replacing an auditor true or false?",
+      rows: [
+        "The directors may remove the auditor by a resolution of the board",
+        "An auditor facing removal has no right to speak at the general meeting",
+        "A resigning auditor may not ask for a statement to be circulated to members",
+        "Shareholders may remove an auditor only when its term of office ends"
+      ],
+      cols: ["True", "False"],
+      answer: [1, 1, 1, 1],
+      why: "All four are false: removal is by the shareholders' ordinary resolution, at any time; the auditor may make written representations and speak at the meeting, and a resigning auditor may ask for a statement to be circulated.",
+      rev: []
     }
   ],
   mtq: [

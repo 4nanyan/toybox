@@ -1284,6 +1284,180 @@
         }
       ],
       rev: ['solve', 'fact']
+    },
+    {
+      id: "mtq-c6-02",
+      area: "c",
+      o: ["c6b", "c5b", "c5c"],
+      scenario: "Brannock Co is an unlisted company that owns 35 hotels. It has a two-person internal audit department that reports to the finance director, Leo Kaye. The audit committee is reviewing the department after the following events.\n\n(1) Both internal auditors are leaving next month, and the human resources director expects recruiting replacements to take at least six months.\n\n(2) Internal audit has never reviewed the new online booking and payment system, because neither internal auditor has IT skills.\n\n(3) Last year Leo Kaye cancelled a planned internal audit review of cash handling at the hotels because 'the hotels were too busy'.\n\n(4) Brannock's external auditor, Pemberton Sayle, has offered to provide the internal audit service.\n\nThe committee is also considering outsourcing internal audit to Cordell Advisory, an accountancy firm that does not audit Brannock and has a team that works only with hotel and leisure clients. Cordell would send whichever of its staff are free for each visit, and would charge a daily rate that it reviews each year. The audit committee chair, Hana Wells, has asked you to help her understand the choices before the next committee meeting.",
+      items: [
+        {
+          id: "mtq-c6-02-1",
+          type: "mr",
+          marks: 2,
+          diff: 1,
+          stem: "Which TWO advantages of outsourcing internal audit to Cordell Advisory are most relevant to facts (1) and (2)?",
+          options: [
+            "The service can start without waiting six months to recruit",
+            "Cordell's staff will know Brannock's own systems from the first visit",
+            "IT specialists can be brought in to review the booking system",
+            "Brannock's guest and payment data need not be seen by outsiders"
+          ],
+          answer: [0, 2],
+          wrong: { "1": "Provider staff must first learn the company's own systems and controls; that is a drawback, not an advantage.", "3": "An outsourced provider needs access to the records it reviews." },
+          why: "An outside provider can start at once, filling the gap while staff leave, and can supply specialist IT skills that the in-house team lacked.",
+          rev: []
+        },
+        {
+          id: "mtq-c6-02-2",
+          type: "mc",
+          marks: 2,
+          diff: 2,
+          stem: "Consider these possible disadvantages of outsourcing Brannock's internal audit to Cordell Advisory.\n(1) Cordell's staff will need time at first to learn Brannock's own systems and controls.\n(2) Cordell cannot be trusted with confidential guest data.\n(3) Brannock will have less control over when reviews happen and which staff carry them out.\n(4) Cordell will have no knowledge of the hotel industry.\nWhich of these are valid disadvantages?",
+          options: ["1 and 2 only", "1 and 3 only", "2 and 4 only", "3 and 4 only"],
+          answer: 1,
+          wrong: {
+            "0": "Cordell is an accountancy firm bound by confidentiality, so statement 2 is not a valid disadvantage.",
+            "2": "Neither is valid: Cordell is bound by confidentiality and has a hotel and leisure team.",
+            "3": "Statement 4 is contradicted by the scenario: Cordell has a team that works only with hotel clients."
+          },
+          why: "The provider starts without knowledge of the company's own systems, and Brannock loses control of timing and staffing as Cordell sends whoever is free. Confidentiality and industry knowledge are not valid drawbacks here.",
+          rev: []
+        },
+        {
+          id: "mtq-c6-02-3",
+          type: "mc",
+          marks: 2,
+          diff: 2,
+          stem: "Which change would best deal with the weakness shown by fact (3)?",
+          options: [
+            "The finance director should approve the internal audit plan more carefully",
+            "Internal audit should report to the audit committee, which approves its plan",
+            "Cash handling should be left out of future internal audit plans",
+            "The external auditor should review hotel cash handling instead"
+          ],
+          answer: 1,
+          wrong: {
+            "0": "The weakness is that the finance director can cancel work on his own area; more of his approval does not fix it.",
+            "2": "Cash handling at 35 hotels is a high-risk area that internal audit should review.",
+            "3": "The external auditor's work is aimed at the financial statements, and doing internal audit work creates a self-review threat."
+          },
+          why: "Internal audit is independent only if it reports to the audit committee, which approves its plan and scope, so that no executive can block reviews of the areas they run.",
+          rev: []
+        },
+        {
+          id: "mtq-c6-02-4",
+          type: "mc",
+          marks: 2,
+          diff: 2,
+          stem: "Which words correctly complete this sentence?\nIf Pemberton Sayle provides the internal audit service, a ________ threat arises; because Brannock is not a public interest entity, the service ________.",
+          options: [
+            "self-review / may be provided with safeguards, such as a separate team",
+            "self-review / is banned in all cases",
+            "advocacy / may be provided with safeguards, such as a separate team",
+            "familiarity / is banned in all cases"
+          ],
+          answer: 0,
+          wrong: {
+            "1": "The ban applies to public interest entities; for other clients the service may be given with safeguards and management taking responsibility.",
+            "2": "Advocacy means promoting the client's position; internal audit work brings a self-review threat.",
+            "3": "The main threat is self-review, and the service is not banned for an entity that is not a public interest entity."
+          },
+          why: "The external auditor would later rely on controls and work it reviewed itself: a self-review threat. For a non-public interest entity, safeguards such as a separate team and management owning the decisions can reduce it.",
+          rev: []
+        },
+        {
+          id: "mtq-c6-02-5",
+          type: "match",
+          marks: 2,
+          diff: 1,
+          stem: "Does each statement describe Brannock's internal audit or its external audit?",
+          rows: [
+            "Reports its opinion to Brannock's shareholders",
+            "Has its scope set by management and the audit committee",
+            "Gives an opinion on whether the financial statements are true and fair",
+            "Can review how efficiently the hotels are run"
+          ],
+          cols: ["Internal audit", "External audit"],
+          answer: [1, 0, 1, 0],
+          why: "External audit is required by law, reports to shareholders and gives an opinion on the statements. Internal audit serves management and the audit committee, which set its scope, and can review operations.",
+          rev: []
+        }
+      ],
+      rev: []
+    }
+  ],
+  cr: [
+    {
+      id: "cr-c6-01",
+      area: "c",
+      o: ["c6b", "c5c", "c3f", "c4b"],
+      scenario: "Ravensby Co runs 46 pharmacies. Its internal audit department of four staff reports to the audit committee, but three of the four are leaving after the company decided to close its head office in the north and move to a new office 200 miles away. The audit committee is considering whether to outsource internal audit to Halbury Advisory, an accountancy firm that does not audit Ravensby. Halbury has offered a team led by a former head of internal audit of a pharmacy chain, with IT and fraud specialists available when needed, at a daily rate.\n\nBefore leaving, the internal audit team completed a review of the inventory system at the pharmacies, and its draft findings are summarised below.\n\n(1) Each pharmacy counts its inventory every six months. The count is carried out by the pharmacy manager, who is also responsible for ordering and receiving its inventory, and the manager enters any differences into the inventory system.\n\n(2) Pharmacies regularly transfer goods between themselves to meet customer demand. Transfers are recorded on handwritten forms that are not numbered, and the receiving pharmacy does not confirm receipt.\n\n(3) All pharmacy staff use a shared log-in for the inventory system, and any of them can change the selling price or quantity held of any item.\n\n(4) Medicines past their expiry date are removed from the shelves when staff notice them, but no report of goods near expiry is produced and expired goods are thrown away without being recorded.\n\n(5) The pharmacy stock rooms are left unlocked during opening hours so that staff can restock quickly.",
+      items: [
+        {
+          id: "cr-c6-01-1",
+          type: "write",
+          marks: 4,
+          diff: 1,
+          stem: "Explain TWO advantages and TWO disadvantages to Ravensby Co of outsourcing its internal audit function to Halbury Advisory.",
+          guide: [
+            { p: "Advantage: Halbury can provide the service at once, avoiding the time and cost of recruiting and training a new team after the move.", m: 1 },
+            { p: "Advantage: access to specialist skills, such as IT and fraud specialists, only when needed, which a small in-house team would lack.", m: 1 },
+            { p: "Advantage: Halbury's staff are not employees of Ravensby and are less tied to its managers, so they may be more objective.", m: 1 },
+            { p: "Advantage: flexibility and cost: work is bought as needed at a daily rate rather than paying a permanent team.", m: 1 },
+            { p: "Disadvantage: Halbury's staff will at first lack knowledge of Ravensby's own systems and controls, so early assignments may take longer.", m: 1 },
+            { p: "Disadvantage: Ravensby has less control over the timing of the work and the staff Halbury sends, and staff may change between visits.", m: 1 },
+            { p: "Disadvantage: the remaining in-house internal auditor may face redundancy, affecting morale, and the company loses internal audit skills of its own.", m: 1 },
+            { p: "Disadvantage: daily fees may be high and may rise over time, so the cost may exceed that of an in-house team.", m: 1 }
+          ],
+          model: "Outsourcing would let Ravensby have an internal audit service straight away, instead of waiting months to recruit and train a new team after the office move. It would also give access to specialists, such as IT and fraud specialists, only when they are needed, which a team of four could not provide.\n\nHowever, Halbury's staff would at first lack knowledge of Ravensby's own systems and controls, so early assignments would take longer and cost more. Ravensby would also have less control over the timing of the work and over which staff Halbury sends, and the change may lead to the redundancy of the remaining internal auditor, harming morale and losing the company's own internal audit skills.",
+          rev: []
+        },
+        {
+          id: "cr-c6-01-2",
+          type: "write",
+          marks: 4,
+          diff: 1,
+          stem: "Explain FOUR differences between internal audit and external audit.",
+          guide: [
+            { p: "Objective: external audit gives an opinion on whether the financial statements give a true and fair view; internal audit helps management and the audit committee by reviewing risk management, controls and operations.", m: 1 },
+            { p: "Reporting: the external auditor reports to the shareholders; internal audit reports to management and the audit committee.", m: 1 },
+            { p: "Scope: external audit's scope is set by law and ISAs and covers the financial statements; internal audit's scope is set by management and the audit committee and can cover any area, including operations.", m: 1 },
+            { p: "Status: the external auditor must be independent of the company; internal auditors are often employees (or an outsourced provider).", m: 1 },
+            { p: "Requirement: external audit is required by law for most companies; internal audit is usually voluntary, though recommended for larger or listed companies.", m: 1 },
+            { p: "Report: the external auditor's report is public; internal audit reports are private to the company.", m: 1 }
+          ],
+          model: "The external audit exists to give an opinion on whether the financial statements give a true and fair view, whereas internal audit helps management and the audit committee by reviewing risk management, controls and operations. The external auditor reports to the shareholders, while internal audit reports to management and the audit committee. The scope of an external audit is set by law and ISAs, while internal audit's scope is set by the company and can cover any area, such as the efficiency of the pharmacies. Finally, the external auditor must be independent of the company, while internal auditors are often its employees; and external audit is required by law, while internal audit is usually voluntary.",
+          rev: []
+        },
+        {
+          id: "cr-c6-01-3",
+          type: "write",
+          marks: 12,
+          diff: 2,
+          stem: "For FOUR of the findings (1) to (5), explain the control deficiency, recommend a control to address it, and describe a test of control the auditor would perform to assess whether the recommended control, if put in place, is operating effectively. Use three columns: control deficiency, control recommendation and test of control. (1 mark for each.)",
+          guide: [
+            { p: "Deficiency (1): the pharmacy manager, who orders and receives inventory, counts it alone and enters the differences, so losses or theft could be hidden and inventory misstated.", m: 1 },
+            { p: "Recommendation: counts are carried out by staff independent of the pharmacy (for example an area manager or internal audit), and count differences are reviewed and approved by the area manager before they are entered.", m: 1 },
+            { p: "Test of control: inspect a sample of count sheets for the names and signatures of independent counters, and inspect count difference reports for the area manager's approval.", m: 1 },
+            { p: "Deficiency (2): transfers are on unnumbered forms with no confirmation of receipt, so goods could be lost or stolen in transit, and inventory at each pharmacy misstated.", m: 1 },
+            { p: "Recommendation: transfers are recorded on the system with a sequential number; the receiving pharmacy confirms receipt on the system, and unconfirmed transfers are reported weekly to the area manager. (Transfers are needed, so they are controlled, not stopped.)", m: 1 },
+            { p: "Test of control: inspect the weekly report of unconfirmed transfers for evidence of the area manager's follow-up, and review the transfer sequence for gaps.", m: 1 },
+            { p: "Deficiency (3): a shared log-in lets any staff member change prices or quantities with no record of who did it, so inventory and revenue could be misstated or theft hidden.", m: 1 },
+            { p: "Recommendation: each user has a personal log-in and password; only the pharmacy manager can change quantities and only head office can change prices, with a report of changes reviewed weekly.", m: 1 },
+            { p: "Test of control: inspect the system's user access list to confirm personal log-ins and restricted rights, and inspect a sample of weekly change reports for evidence of review.", m: 1 },
+            { p: "Deficiency (4): no report of goods near expiry, and expired goods are thrown away unrecorded, so inventory includes worthless items and losses are not recognised.", m: 1 },
+            { p: "Recommendation: the system produces a monthly report of items expiring in the next three months; expired goods are recorded on a disposal form signed by the pharmacist and removed from the system.", m: 1 },
+            { p: "Test of control: inspect a sample of monthly expiry reports for evidence of action, and agree disposal forms to the system adjustments.", m: 1 },
+            { p: "Deficiency (5): unlocked stock rooms allow anyone to take goods, including high-value or controlled medicines, so inventory may be lost or stolen.", m: 1 },
+            { p: "Recommendation: stock rooms are locked, with keys or key codes held by named senior staff, and controlled drugs kept in a locked cabinet.", m: 1 },
+            { p: "Test of control: inspect the key-holder list and, on a visit, check that the stock room is locked during opening hours.", m: 1 }
+          ],
+          model: "1 Deficiency: the pharmacy manager, who orders and receives inventory, counts it alone and enters the differences, so theft or errors could be hidden and inventory misstated. Recommendation: counts should be carried out by staff from outside the pharmacy, such as the area manager, and the area manager should approve count differences before they are entered. Test of control: inspect a sample of count sheets for the signatures of independent counters, and the difference reports for the area manager's approval.\n\n2 Deficiency: transfers are recorded on unnumbered forms and the receiving pharmacy does not confirm receipt, so goods could go missing in transit unnoticed. Recommendation: as transfers are needed, they should be recorded on the system with sequential numbers and confirmed by the receiving pharmacy, with a weekly report of unconfirmed transfers followed up by the area manager. Test of control: inspect a sample of weekly reports of unconfirmed transfers for evidence of follow-up, and review the sequence for gaps.\n\n3 Deficiency: staff share a log-in and any of them can change prices and quantities, so changes cannot be traced and theft or errors can be hidden. Recommendation: each user should have a personal log-in, with rights to change quantities limited to the pharmacy manager and price changes made only by head office; a weekly report of changes should be reviewed. Test of control: inspect the user access list for personal log-ins and restricted rights, and a sample of change reports for evidence of review.\n\n4 Deficiency: there is no report of goods near expiry and expired goods are thrown away without record, so inventory includes items of no value. Recommendation: the system should produce a monthly report of items near expiry, and expired goods should be recorded on a disposal form signed by the pharmacist and removed from the system. Test of control: inspect a sample of expiry reports for evidence of action and agree disposal forms to system adjustments.",
+          rev: []
+        }
+      ],
+      rev: []
     }
   ]
 };

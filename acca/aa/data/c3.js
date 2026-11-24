@@ -1864,6 +1864,112 @@
         }
       ],
       rev: ["solve", "fact"]
+    },
+    {
+      id: "mtq-c3-03",
+      area: "c",
+      o: ["c3b", "c3g", "c2b", "c4b"],
+      scenario: "Hollinbrook Co runs a fleet of about 60 delivery vans from three depots. You are carrying out the interim audit for the year ending 30 June 20X7 and have recorded the following about the controls over vans, which are held as property, plant and equipment.\n\n(1) A depot manager may order a replacement van costing up to $40,000. Larger purchases need the approval of the board, recorded in the board minutes with a minute reference.\n\n(2) The assistant accountant, Bea Lunt, keeps the non-current asset register. She also posts all purchase invoices and prepares and makes the supplier payments.\n\n(3) The register is never compared with the vans actually held at the depots. The last physical check was made three years ago.\n\n(4) A van that is sold is removed from the register when the sale proceeds are received. Vans that are scrapped bring in no proceeds.\n\nVans are often moved between depots to meet demand. You have selected four vans bought this year and noted the approval recorded for each, as shown in the extract below.",
+      table: {
+        caption: "Vans bought in the year: extract from the register and approvals",
+        head: ["Van", "Cost ($)", "Approved by", "Board minute ref"],
+        rows: [
+          ["V-212", "38,900", "Depot manager", "None"],
+          ["V-215", "46,500", "Depot manager", "None"],
+          ["V-219", "52,000", "Board", "BM 14/3"],
+          ["V-223", "44,800", "Board", "None"]
+        ]
+      },
+      items: [
+        {
+          id: "mtq-c3-03-1",
+          type: "match",
+          marks: 2,
+          diff: 2,
+          stem: "For each van in the extract, did the authorisation control in fact (1) operate, or is there an exception?",
+          rows: ["V-212", "V-215", "V-219", "V-223"],
+          cols: ["Control operated", "Exception"],
+          answer: [0, 1, 0, 1],
+          why: "V-212 is under $40,000, so a depot manager may approve it; V-219 has board approval with a minute reference. V-215 is over the limit with no board approval, and V-223 claims board approval but has no minute to show it.",
+          rev: []
+        },
+        {
+          id: "mtq-c3-03-2",
+          type: "mc",
+          marks: 2,
+          diff: 2,
+          stem: "Which of the facts numbered (1) to (4) describe deficiencies in Hollinbrook's controls?",
+          options: ["1 and 2 only", "1, 3 and 4 only", "2 and 3 only", "2, 3 and 4 only"],
+          answer: 3,
+          wrong: {
+            "0": "Fact (1) describes a control (authorisation limits); fact (3) and fact (4) are deficiencies that are missed.",
+            "1": "Fact (1) is a control, not a deficiency, and fact (2) is a deficiency: one person keeps the register and makes payments.",
+            "2": "Fact (4) is also a deficiency: scrapped vans, with no proceeds, are never removed from the register."
+          },
+          why: "Fact (1) sets authorisation limits, a control. Facts (2) to (4) are deficiencies: no segregation of duties, no physical check of the register, and disposals recorded only when cash arrives.",
+          rev: []
+        },
+        {
+          id: "mtq-c3-03-3",
+          type: "mc",
+          marks: 2,
+          diff: 3,
+          stem: "In a three-column answer (control deficiency, control recommendation, test of control), which entry is best for fact (3)?",
+          options: [
+            "Recommendation: vans should be checked to the register regularly. Test: observe staff checking vans.",
+            "Recommendation: stop moving vans between depots so that the register stays right. Test: inspect transfers.",
+            "Recommendation: someone outside finance checks vans to the register quarterly and signs. Test: inspect the signed checks.",
+            "Recommendation: the external auditor counts every van at the year end. Test: attend the count and trace to the register."
+          ],
+          answer: 2,
+          wrong: {
+            "0": "This only restates the deficiency, with no who or when, and observation gives weaker evidence than inspecting a signed record.",
+            "1": "The scenario says moving vans is needed; the movement should be controlled, not stopped.",
+            "3": "The recommendation must be a control the client runs; the auditor's own count is a substantive procedure."
+          },
+          why: "A good recommendation names who does what and when; the test of control gives evidence that the recommended control operated, here by inspecting the signed quarterly checks and the follow-up of differences.",
+          rev: []
+        },
+        {
+          id: "mtq-c3-03-4",
+          type: "mr",
+          marks: 2,
+          diff: 2,
+          stem: "Which TWO of the following could result from the deficiency in fact (4)?",
+          options: [
+            "Scrapped vans stay in the register, overstating property, plant and equipment",
+            "Revenue is overstated by the proceeds of vans sold",
+            "Depreciation is charged on vans already sold, overstating the depreciation expense",
+            "Trade payables are understated by the cost of vans bought"
+          ],
+          answer: [0, 2],
+          wrong: { "1": "Sale proceeds affect the profit or loss on disposal, not revenue, and the fact is about when vans leave the register.", "3": "The fact concerns disposals, not purchases, so payables are not affected." },
+          why: "Vans that bring no proceeds are never removed, so PPE is overstated, and vans sold stay in the register until cash arrives, so depreciation continues to be charged on them.",
+          rev: []
+        },
+        {
+          id: "mtq-c3-03-5",
+          type: "mc",
+          marks: 2,
+          diff: 1,
+          stem: "Which is the best test of the authorisation control in fact (1)?",
+          options: [
+            "Ask Bea Lunt whether large van purchases are approved by the board",
+            "For vans over $40,000, inspect the board minutes for their approval",
+            "Observe a depot manager placing an order for a replacement van",
+            "Agree a sample of vans in the register to their purchase invoices"
+          ],
+          answer: 1,
+          wrong: {
+            "0": "Enquiry alone is never enough evidence that a control operated.",
+            "2": "Watching one order shows little, and a manager may act differently when observed; it does not test board approval.",
+            "3": "Agreeing cost to invoices tests the amounts: a substantive procedure, not a test of the approval."
+          },
+          why: "Inspecting the board minutes for each van over the limit gives documentary evidence that the authorisation control operated over the period.",
+          rev: []
+        }
+      ],
+      rev: []
     }
   ],
   cr: [

@@ -761,6 +761,24 @@
       wrong: { 0: "Swapping duties still leaves one person doing incompatible tasks at a time.", 1: "The auditor is not part of the client's controls and must not take on management tasks.", 2: "A year-end check comes too late and is between the same two people." },
       why: "In a small entity, review and approval by an owner who is not involved in the recording is a common compensating control for limited segregation.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "c1c-16",
+      o: "c1c",
+      type: "match",
+      marks: 2,
+      diff: 1,
+      stem: "Is each of the following a control activity?",
+      rows: [
+        "A manager authorises purchase orders above $5,000",
+        "The financial controller reviews and signs the monthly bank reconciliation",
+        "The store room is locked and only named staff hold keys",
+        "The person who banks cash does not post receipts to the ledger"
+      ],
+      cols: ["Yes", "No"],
+      answer: [0, 0, 0, 0],
+      why: "All four are control activities: authorisation, a review of a reconciliation, a physical control over assets, and segregation of duties.",
+      rev: []
     }
   ],
   mtq: [

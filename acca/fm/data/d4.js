@@ -940,6 +940,164 @@
         }
       ],
       rev: ["solve", "fact"]
+    },
+    {
+      id: "cr-d4-02", area: "d", o: ["d4c", "d1c", "d1a"],
+      scenario: "Thornbury Co makes specialist packaging machinery. Its share price fell by 30% last year after a profit warning, and its bank has said it will lend no more than $1,000,000 this year because the company is close to the gearing limit in its loan covenants. The board has identified five projects, each needing all its investment now (year 0). The projects are independent, except that A and C would both use the only free site, so at most one of them can go ahead. No further capital will be needed after year 0, and the shortage is expected to last for this year only. Unused funds would earn nothing. The NPVs below were calculated at Thornbury's cost of capital of 10%; ignore tax. The finance team prepared Project E's figures from a profit forecast: E needs equipment costing $400,000 with a four-year life and no scrap value, depreciated on a straight-line basis, and is forecast to earn an accounting profit of $60,000 a year after depreciation. All of E's other income and costs are cash. Thornbury's board has always judged projects mainly by return on capital employed (ROCE), using average investment, and requires a ROCE of at least 20%. The operations director, Ffion, has asked why the board cannot simply take the projects with the highest NPVs.",
+      table: {
+        caption: "Thornbury Co: proposed projects",
+        head: ["Project", "Investment at year 0 ($)", "NPV at 10% ($)"],
+        rows: [["A", 300000, 75000], ["B", 400000, 88000], ["C", 250000, 70000], ["D", 350000, 63000], ["E", 400000, 107200]]
+      },
+      items: [
+        {
+          id: "cr-d4-02-1", type: "fill", marks: 4, diff: 2, unit: "$",
+          stem: "Complete the following for Project E, working from its profit forecast.",
+          lines: [
+            { t: "Forecast accounting profit a year", v: 60000 },
+            { t: "Annual depreciation added back", gap: { value: 100000, dp: 0 } },
+            { t: "Annual cash flow, years 1 to 4", gap: { value: 160000, dp: 0 }, total: true },
+            { t: "Average investment", gap: { value: 200000, dp: 0 } },
+            { t: "ROCE on average investment (%)", gap: { value: 30, dp: 0 } }
+          ],
+          steps: [
+            "Depreciation = $400,000 ÷ 4 = $100,000 a year, a non-cash charge.",
+            "Cash flow = profit + depreciation = $60,000 + $100,000 = $160,000 a year.",
+            "Average investment = ($400,000 + $0 scrap) ÷ 2 = $200,000.",
+            "ROCE = average profit ÷ average investment = $60,000 ÷ $200,000 = 30%.",
+            "Check of the NPV in the table: $160,000 x 3.170 (4-year annuity factor at 10%) - $400,000 = $107,200."
+          ],
+          why: "Profit becomes cash flow by adding back depreciation, which is not cash. ROCE, unlike NPV, uses the accounting profit after depreciation.",
+          rev: []
+        },
+        {
+          id: "cr-d4-02-2", type: "fill", marks: 6, diff: 2, unit: "$",
+          stem: "Assume for this task that every project is divisible (any fraction can be taken, with NPV in proportion), and that A and C are both allowed. Complete the profitability index (NPV ÷ investment, to two decimal places) of each project and the highest total NPV that $1,000,000 can earn.",
+          lines: [
+            { t: "Profitability index, A", gap: { value: 0.25, dp: 2 } },
+            { t: "Profitability index, B", gap: { value: 0.22, dp: 2 } },
+            { t: "Profitability index, C", gap: { value: 0.28, dp: 2 } },
+            { t: "Profitability index, D", gap: { value: 0.18, dp: 2 } },
+            { t: "Profitability index, E", gap: { value: 0.27, dp: 2 } },
+            { t: "Highest total NPV from $1,000,000", gap: { value: 263200, dp: 0 }, total: true }
+          ],
+          steps: [
+            "PIs: A 75,000 ÷ 300,000 = 0.25; B 88,000 ÷ 400,000 = 0.22; C 70,000 ÷ 250,000 = 0.28; D 63,000 ÷ 350,000 = 0.18; E 107,200 ÷ 400,000 = 0.268, which is 0.27.",
+            "Rank: C, E, A, B, D.",
+            "Take C ($250,000, NPV $70,000), E ($400,000, $107,200) and A ($300,000, $75,000): $950,000 used.",
+            "The remaining $50,000 buys 50 ÷ 400 = 12.5% of B: NPV $88,000 x 12.5% = $11,000.",
+            "Total NPV = $70,000 + $107,200 + $75,000 + $11,000 = $263,200."
+          ],
+          why: "When capital is the limit and projects are divisible, ranking by NPV per $1 invested (the profitability index) gives the highest total NPV; ranking by NPV alone would not.",
+          rev: []
+        },
+        {
+          id: "cr-d4-02-3", type: "fill", marks: 4, diff: 3, unit: "$",
+          stem: "In fact the projects are indivisible (each must be taken whole or not at all), and A and C cannot both go ahead. Complete the following for the best use of the $1,000,000.",
+          lines: [
+            { t: "Best combination of projects", gap: { choose: ["C, E and A", "C, D and E", "B, C and D", "B and E"], answer: 1 } },
+            { t: "Capital used by that combination", gap: { value: 1000000, dp: 0 } },
+            { t: "Total NPV of that combination", gap: { value: 240200, dp: 0 }, total: true }
+          ],
+          steps: [
+            "Combinations within $1,000,000 that do not include both A and C:",
+            "C + D + E: $1,000,000, NPV $70,000 + $63,000 + $107,200 = $240,200.",
+            "B + C + D: $1,000,000, NPV $221,000. B + E: $800,000, $195,200. A + E: $700,000, $182,200. A + B: $700,000, $163,000. A + D: $650,000, $138,000.",
+            "C, E and A (the PI order) is not allowed, as A and C exclude each other; it would also cost $950,000.",
+            "Best: C, D and E, using all $1,000,000, total NPV $240,200."
+          ],
+          why: "With indivisible projects, PI ranking can leave capital idle or break a constraint, so each feasible combination is tested and the one with the highest total NPV is chosen.",
+          rev: []
+        },
+        {
+          id: "cr-d4-02-4", type: "write", marks: 6, diff: 2,
+          stem: "Discuss the reasons why Thornbury Co faces capital rationing, and the usefulness of ROCE as the board's main way of appraising projects. Answer Ffion's question as part of your discussion.",
+          guide: [
+            { p: "This is hard capital rationing: the limit comes from outside, the bank refusing to lend more than $1,000,000.", m: 1 },
+            { p: "The bank's limit follows from the gearing covenants: more debt would breach them, so lenders see Thornbury as too risky to lend to.", m: 1 },
+            { p: "Equity is also hard to raise: after a 30% fall in the share price a new issue would need a large discount and dilute existing holders, and investors may not take it up.", m: 1 },
+            { p: "The board may add soft rationing of its own, for example not wanting to issue shares at a depressed price; this should be identified separately.", m: 1 },
+            { p: "Answer to Ffion: the highest-NPV projects (E, B and A) need $1,100,000, more than is available, so the aim is the highest total NPV from the $1,000,000: ranking by NPV per $1 (PI) or testing combinations, here C, D and E.", m: 1 },
+            { p: "ROCE uses accounting profit, after depreciation, not cash flows, so it depends on accounting policies.", m: 1 },
+            { p: "ROCE ignores the time value of money and when the returns arrive: E's 30% says nothing about whether its cash comes early or late.", m: 1 },
+            { p: "ROCE is a percentage, so it does not show the size of the gain in wealth, and the 20% target is arbitrary rather than tied to the 10% cost of capital.", m: 1 },
+            { p: "ROCE has strengths: it is simple, understood by managers, and matches the ROCE that investors and lenders see in the accounts.", m: 1 },
+            { p: "ROCE gives no way to allocate scarce capital to maximise wealth; NPV with PI ranking does, so the board should move to NPV for this decision.", m: 1 },
+            { p: "The PI method assumes a one-period shortage, certain cash flows and independent projects; if rationing lasts beyond this year, the choice should be revisited.", m: 1 }
+          ],
+          model: "Thornbury faces hard capital rationing: the limit is imposed from outside. The bank will lend no more than $1,000,000 because further borrowing would take the company past the gearing limit in its loan covenants, so in the bank's eyes more lending would be too risky. Raising equity instead is difficult: after a profit warning and a 30% fall in the share price, a share issue would have to be priced at a deep discount, would dilute existing shareholders and might not be taken up. The board may also be adding soft rationing of its own, for instance by refusing to issue shares at today's price, and it should be clear which limit is which, because a soft limit is a choice it could change. In answer to Ffion, the projects with the highest NPVs, E, B and A, would need $1,100,000, which Thornbury does not have. When capital is the scarce resource, the aim is the highest total NPV from the $1,000,000 available. If projects were divisible this would mean ranking by profitability index; as they are indivisible and A and C cannot both go ahead, the best combination is C, D and E, with a total NPV of $240,200. The board's reliance on ROCE is a weakness. ROCE uses accounting profit after depreciation rather than cash flow, so it depends on accounting policy. It ignores the time value of money, so Project E's ROCE of 30% says nothing about when its cash arrives. Being a percentage, it does not show the size of the gain in shareholder wealth, and the 20% target is not linked to the 10% cost of capital. It does have strengths: it is simple, managers understand it, and it matches the return that investors see in the accounts. But it gives no way of allocating scarce capital to create the most value. NPV with profitability index ranking, or testing combinations, does, so the board should use it for this decision, while remembering that the method assumes a one-period shortage and certain forecasts.",
+          rev: []
+        }
+      ],
+      rev: []
+    },
+    {
+      id: "cr-d4-03", area: "d", o: ["d4b", "d4a"],
+      scenario: "Harrowfield Co runs a fleet of road sweepers under a long-term contract with a city council, and expects to need sweepers for the foreseeable future. A new sweeper costs $120,000. The fleet manager, Callum, has gathered the figures below for one sweeper: running costs (fuel, maintenance and repairs) rise as a machine gets older, and its resale value falls. Harrowfield can replace sweepers every one, two or three years; after three years a sweeper is no longer reliable enough for the contract. Running costs are paid at the end of each year, and a sweeper is sold at the end of the year in which it is replaced, when its replacement is bought. Harrowfield's cost of capital is 10%. Ignore tax and inflation. Discount factors at 10% are 0.909 (year 1), 0.826 (year 2) and 0.751 (year 3); annuity factors are 0.909 (1 year), 1.736 (2 years) and 2.487 (3 years). The manufacturer has also offered to lease new sweepers to Harrowfield at $60,000 a sweeper a year, payable at the start of each year, with every sweeper replaced by a new one every two years and all running costs paid by the manufacturer. The finance director, Saanvi, wants to know which replacement cycle is cheapest, whether the lease is better, and what else the board should weigh.",
+      table: {
+        caption: "Harrowfield Co: one sweeper",
+        head: ["Year of ownership", "Running cost in the year ($)", "Resale value at the end of the year ($)"],
+        rows: [["1", 20000, 80000], ["2", 28000, 60000], ["3", 38000, 35000]]
+      },
+      items: [
+        {
+          id: "cr-d4-03-1", type: "fill", marks: 8, diff: 2, unit: "$",
+          stem: "Complete the present value of the costs of one cycle and the equivalent annual cost (EAC) of each replacement cycle, using the factors given. Give amounts to the nearest $.",
+          lines: [
+            { t: "PV of costs, replace every year", gap: { value: 65460, dp: 0 } },
+            { t: "PV of costs, replace every two years", gap: { value: 111748, dp: 0 } },
+            { t: "PV of costs, replace every three years", gap: { value: 163561, dp: 0 } },
+            { t: "EAC, replace every year", gap: { value: 72013, dp: 0 } },
+            { t: "EAC, replace every two years", gap: { value: 64371, dp: 0 } },
+            { t: "EAC, replace every three years", gap: { value: 65766, dp: 0 } },
+            { t: "Cheapest replacement cycle", gap: { choose: ["Every year", "Every two years", "Every three years"], answer: 1 } }
+          ],
+          steps: [
+            "One year: $120,000 + ($20,000 - $80,000) x 0.909 = $120,000 - $54,540 = $65,460. EAC = $65,460 ÷ 0.909 = $72,013.",
+            "Two years: $120,000 + $20,000 x 0.909 + ($28,000 - $60,000) x 0.826 = $120,000 + $18,180 - $26,432 = $111,748. EAC = $111,748 ÷ 1.736 = $64,371.",
+            "Three years: $120,000 + $18,180 + $28,000 x 0.826 + ($38,000 - $35,000) x 0.751 = $120,000 + $18,180 + $23,128 + $2,253 = $163,561. EAC = $163,561 ÷ 2.487 = $65,766.",
+            "The lowest EAC, $64,371, is for replacing every two years."
+          ],
+          why: "Cycles of different lengths cannot be compared by PV; dividing each cycle's PV of costs by the annuity factor for its length gives an equal annual cost, and the lowest is chosen, assuming each cycle repeats.",
+          rev: []
+        },
+        {
+          id: "cr-d4-03-2", type: "fill", marks: 4, diff: 2, unit: "$",
+          stem: "Complete the evaluation of the lease of one sweeper over a two-year cycle, using the factors given, to the nearest $.",
+          lines: [
+            { t: "PV of the two lease payments (years 0 and 1)", gap: { value: 114540, dp: 0 } },
+            { t: "EAC of leasing", gap: { value: 65979, dp: 0 } },
+            { t: "Cheaper way to provide a sweeper", gap: { choose: ["Lease from the manufacturer", "Buy and replace every two years"], answer: 1 } }
+          ],
+          steps: [
+            "Payments in advance fall at years 0 and 1: PV = $60,000 x (1 + 0.909) = $114,540.",
+            "EAC = $114,540 ÷ 1.736 (2-year annuity factor) = $65,979.",
+            "Running costs are included in the lease, so this compares directly with the EAC of owning, $64,371 for a two-year cycle: buying is cheaper by about $1,600 a year."
+          ],
+          why: "Lease payments in advance start at year 0. Turning them into an EAC over the same two-year cycle allows a fair comparison with the cost of owning, which includes running costs.",
+          rev: []
+        },
+        {
+          id: "cr-d4-03-3", type: "write", marks: 8, diff: 2,
+          stem: "Advise Saanvi on the replacement decision. Your answer should discuss the assumptions and limitations of the equivalent annual cost method, and the other factors, financial and non-financial, the board should weigh before choosing between buying and leasing.",
+          guide: [
+            { p: "On the figures, buying and replacing every two years is cheapest (EAC $64,371), ahead of three years ($65,766), leasing ($65,979) and one year ($72,013).", m: 1 },
+            { p: "The margins are small: two-year ownership beats three years by about $1,400 and leasing by about $1,600 a year a sweeper, so small changes in estimates could reverse the choice.", m: 1 },
+            { p: "The resale values drive the result; second-hand prices for sweepers are uncertain, and a lower resale value at two years would favour a longer cycle or the lease.", m: 1 },
+            { p: "EAC assumes each sweeper is replaced by an identical one for ever; new models may be cheaper to run, cleaner or required by the council, changing the costs.", m: 1 },
+            { p: "The method ignores inflation and tax: running costs and prices may rise at different rates, and tax-allowable depreciation or relief on lease payments could change the ranking.", m: 1 },
+            { p: "The cost of capital is assumed constant at 10%, and the analysis assumes the contract and the need for sweepers continue indefinitely.", m: 1 },
+            { p: "Leasing passes the risk of rising running costs and breakdowns to the manufacturer, giving fixed, predictable costs that suit a fixed-price contract.", m: 1 },
+            { p: "Leasing avoids a $120,000 outlay a sweeper and the resale risk; useful if borrowing or cash is limited.", m: 1 },
+            { p: "Reliability matters for the council contract: new sweepers every two years under the lease, with maintenance by the maker, may reduce penalties for missed work.", m: 1 },
+            { p: "The lease's terms, length, cancellation rights and what happens if the contract ends should be checked; ownership gives freedom to sell.", m: 1 },
+            { p: "A clear recommendation: buy and replace every two years, unless the board puts a high value on the lease's fixed costs and transfer of risk, which cost only about $1,600 a year more.", m: 1 }
+          ],
+          model: "On the figures, Harrowfield should buy its sweepers and replace them every two years. This cycle has the lowest equivalent annual cost, $64,371 a sweeper, against $65,766 for a three-year cycle, $65,979 for the lease and $72,013 for replacing every year. The margins are small, however: owning on a two-year cycle beats a three-year cycle by about $1,400 a year and the lease by about $1,600, so modest errors in the estimates could change the answer. The resale values matter most. A two-year-old sweeper is expected to fetch $60,000, but second-hand prices for specialist vehicles are uncertain, and if they were lower a longer cycle or the lease would look better. The EAC method also rests on assumptions. It assumes each sweeper is replaced by an identical one for ever, whereas newer models may be cheaper to run or cleaner, or the council may require them. It ignores inflation and tax: running costs may rise faster than prices, and tax-allowable depreciation or tax relief on lease payments could alter the ranking. It assumes the 10% cost of capital and the need for sweepers continue indefinitely, although the council contract may end. The board should also weigh other factors. Leasing passes the risk of rising running costs and breakdowns to the manufacturer and gives a fixed, predictable cost, which suits a fixed-price contract. It avoids an outlay of $120,000 a sweeper and the risk on resale, which would help if cash or borrowing is limited. Reliability matters to the contract, and new sweepers every two years maintained by their maker may reduce the risk of penalties. Against this, the lease terms, its length and the right to cancel if the contract ends need checking, while ownership leaves Harrowfield free to sell. My recommendation is to buy and replace every two years, unless the board places a high value on the lease's fixed costs and transfer of risk, which would cost only about $1,600 a year a sweeper more.",
+          rev: []
+        }
+      ],
+      rev: []
     }
   ]
 };

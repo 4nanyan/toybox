@@ -756,6 +756,82 @@
       wrong: { 0: "Machinery disposals produce gains or losses, not revenue, and nothing suggests sales.", 1: "Nothing suggests the machines are unpaid.", 3: "A charge that falls while assets grow points to understatement, not overstatement." },
       why: "More assets should mean more depreciation. A fall suggests changed useful lives, new assets left out, or errors, so depreciation may be understated and the carrying amount overstated.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "b4c-16",
+      o: "b4c",
+      type: "num",
+      marks: 2,
+      diff: 1,
+      stem: "Kestlemoor Co's revenue is $12,400,000, cost of sales $8,060,000 and operating expenses $3,286,000. What is its operating profit margin? Give your answer as a percentage to one decimal place.",
+      answer: { value: 8.5, dp: 1, unit: "%" },
+      steps: [
+        "Operating profit = $12,400,000 − $8,060,000 − $3,286,000 = $1,054,000.",
+        "Operating profit margin = $1,054,000 ÷ $12,400,000 x 100 = 8.5%.",
+        "Check: 8.5% x $12,400,000 = $1,054,000."
+      ],
+      why: "Operating profit margin is operating profit (after operating expenses, before interest and tax) as a percentage of revenue; using gross profit would give the gross margin instead.",
+      rev: []
+    },
+    {
+      id: "b4c-17",
+      o: "b4c",
+      type: "num",
+      marks: 2,
+      diff: 1,
+      stem: "Wyndle Co's revenue, all on credit, is $14,600,000 and its trade receivables at the year end are $2,190,000. What is its receivables collection period? Use a 365-day year and give your answer to the nearest day.",
+      answer: { value: 55, dp: 0, unit: "days" },
+      steps: [
+        "Receivables collection period = trade receivables ÷ credit sales x 365.",
+        "$2,190,000 ÷ $14,600,000 = 0.15; 0.15 x 365 = 54.75, so 55 days."
+      ],
+      why: "The receivables collection period (receivables days) shows how long customers take to pay on average.",
+      rev: []
+    },
+    {
+      id: "b4c-18",
+      o: "b4c",
+      type: "num",
+      marks: 2,
+      diff: 2,
+      stem: "Ospring Co's trade payables at the year end are $867,000 and its cost of sales is $6,120,000. Purchases are not given. What is its payables payment period, based on cost of sales? Use a 365-day year and give your answer to the nearest day.",
+      answer: { value: 52, dp: 0, unit: "days" },
+      steps: [
+        "Payables payment period = trade payables ÷ cost of sales x 365 (cost of sales stands in for purchases).",
+        "$867,000 ÷ $6,120,000 = 0.14167; 0.14167 x 365 = 51.7, so 52 days."
+      ],
+      why: "The payables payment period shows how long the entity takes to pay suppliers; when purchases are not known, cost of sales is used.",
+      rev: []
+    },
+    {
+      id: "b4c-19",
+      o: "b4c",
+      type: "num",
+      marks: 2,
+      diff: 2,
+      stem: "Branwell Co's operating profit is $1,380,000. Its equity is $6,400,000 and it has a long-term bank loan of $2,800,000. What is its return on capital employed (ROCE)? Give your answer as a percentage to one decimal place.",
+      answer: { value: 15, dp: 1, unit: "%" },
+      steps: [
+        "Capital employed = equity + long-term debt = $6,400,000 + $2,800,000 = $9,200,000.",
+        "ROCE = $1,380,000 ÷ $9,200,000 x 100 = 15.0%."
+      ],
+      why: "ROCE compares operating profit with all long-term capital, equity plus long-term borrowings; leaving out the loan would overstate it at 21.6%.",
+      rev: []
+    },
+    {
+      id: "b4c-20",
+      o: "b4c",
+      type: "num",
+      marks: 2,
+      diff: 2,
+      stem: "Tarnbeck Co's revenue is $13,800,000. Its equity is $5,900,000 and its long-term borrowings are $3,300,000. What is its asset turnover, based on capital employed? Give your answer to two decimal places.",
+      answer: { value: 1.5, dp: 2, unit: "times" },
+      steps: [
+        "Capital employed = $5,900,000 + $3,300,000 = $9,200,000.",
+        "Asset turnover = $13,800,000 ÷ $9,200,000 = 1.50 times."
+      ],
+      why: "Asset turnover is revenue divided by capital employed: how many dollars of sales each dollar of long-term capital produces.",
+      rev: []
     }
   ],
   mtq: [

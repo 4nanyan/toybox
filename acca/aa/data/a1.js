@@ -1503,6 +1503,24 @@
       wrong: { 1: "Limited assurance still needs evidence, mainly from inquiry and analytical procedures.", 2: "The practitioner gathers the evidence, not the client.", 3: "A limited assurance conclusion is still a written report." },
       why: "Limited assurance comes from a narrower set of procedures, mostly inquiry and analytical procedures, so less time is spent and the fee is lower.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "a1f-16",
+      o: "a1f",
+      type: "match",
+      marks: 2,
+      diff: 2,
+      stem: "Are the following statements about limited assurance true or false?",
+      rows: [
+        "A review of interim financial information usually gives limited assurance",
+        "Limited assurance is usually expressed in a negative form, such as 'nothing has come to our attention'",
+        "A review relies mainly on enquiry and analytical procedures",
+        "An audit gives a higher level of assurance than a review"
+      ],
+      cols: ["True", "False"],
+      answer: [0, 0, 0, 0],
+      why: "All four are true: a review gives limited assurance, reported in negative form, from mainly enquiry and analytical procedures, so it gives less assurance than an audit's reasonable assurance.",
+      rev: []
     }
   ],
   mtq: [
