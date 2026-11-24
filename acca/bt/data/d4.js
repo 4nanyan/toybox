@@ -104,7 +104,8 @@
         { wrong: "A need keeps motivating once it is met.", right: "According to Maslow, a satisfied need no longer motivates; the next level does." },
         { wrong: "Theory X and Y are two types of worker.", right: "They are assumptions managers hold about workers, which can become self-fulfilling." },
         { wrong: "Herzberg's motivators are about the workplace's surroundings.", right: "Motivators are in the job's content (achievement, responsibility); surroundings are hygiene." },
-        { wrong: "Esteem comes below social needs.", right: "Lowest first: physiological, safety, social, esteem, self-actualisation." }
+        { wrong: "Esteem comes below social needs.", right: "Lowest first: physiological, safety, social, esteem, self-actualisation." },
+        { wrong: "Herzberg ran the Hawthorne studies on social factors.", right: "The Hawthorne studies were Mayo's; Herzberg split job factors into hygiene factors and motivators." }
       ],
       check: {
         q: "According to Herzberg, which of the following is a motivator?",
@@ -684,6 +685,29 @@
       answer: 1,
       wrong: { 0: "Nothing suggests quality is falling; the issue is who shares the bonus.", 2: "This bonus is tied to the team's target, not to company-wide results.", 3: "No individual ratings are made in a shared team bonus." },
       why: "A team bonus encourages cooperation, but a free rider benefits from others' effort, and strong performers may resent sharing equally.",
+      rev: []
+    },
+    {
+      id: "d4b-17", o: "d4b", type: "match", marks: 2, diff: 3,
+      stem: "Match each statement to the writer whose view it best reflects.",
+      rows: [
+        "A pay rise ends complaints about pay but does not make people work harder",
+        "Managers' beliefs about staff shape how closely they supervise them",
+        "Once a need is largely met, the next level up starts to drive behaviour",
+        "Attention and group norms affected output more than lighting did"
+      ],
+      cols: ["Maslow", "Herzberg", "McGregor", "Mayo"],
+      answer: [1, 2, 0, 3],
+      why: "Pay as a hygiene factor is Herzberg's. Managers' assumptions (Theory X and Y) are McGregor's. Needs met in order is Maslow's hierarchy. The Hawthorne studies' finding on social factors is Mayo's.",
+      rev: []
+    },
+    {
+      id: "d4b-18", o: "d4b", type: "mc", marks: 2, diff: 2,
+      stem: "Siobhan, a new manager at Ferry Lane Print, assumes that her staff will avoid work unless they are watched. She checks their output every hour and threatens formal warnings for any slip. Within months, staff do only what they are told and no longer suggest improvements, which she takes as proof that she was right.\nWhose theory best explains what has happened?",
+      options: ["Herzberg", "Maslow", "Mayo", "McGregor"],
+      answer: 3,
+      wrong: { 0: "Herzberg classifies job factors into hygiene and motivators, not managers' beliefs about staff.", 1: "Maslow describes a hierarchy of needs, not how a manager's assumptions shape behaviour.", 2: "Mayo showed the effect of social relations and group norms on output." },
+      why: "McGregor's Theory X manager assumes people dislike work and must be controlled; close control then produces the passive behaviour that seems to confirm it, a self-fulfilling assumption.",
       rev: []
     }
   ],

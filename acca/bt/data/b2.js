@@ -1375,16 +1375,16 @@
       answer: 3,
       wrong: { 0: "Decisions no longer rest with one owner-manager.", 1: "A functional structure groups staff by specialism across the whole firm; here each range has its own functions.", 2: "Nobody in the case reports to two managers." },
       why: "Lumio is split by product into semi-independent units, each with its own functions and run as a profit centre under head office: a divisional structure.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2a-18", o: "b2a", type: "mc", marks: 2, diff: 3,
       stem: "Orrick Audio designs high-end headphones at its small head office. A contract manufacturer in another country builds them, an outside logistics firm stores and delivers them, and a specialist agency runs the customer helpline. Orrick's 25 staff concentrate on design, the brand and managing these outside firms. Which form of organisation does Orrick show?",
-      options: ["Modular organisation", "Hollow organisation", "Functional structure", "Entrepreneurial structure"],
+      options: ["Matrix structure", "Hollow organisation", "Functional structure", "Entrepreneurial structure"],
       answer: 1,
-      wrong: { 0: "A modular organisation has different suppliers make different parts of the product; one firm builds the whole headphone here.", 2: "Most activities are not done in-house, so there are no functional departments for them.", 3: "Orrick's staff manage design, brand and suppliers; decisions do not all rest with one owner-manager." },
+      wrong: { 0: "Nobody at Orrick reports to two managers, as staff in a matrix do.", 2: "Most activities are not done in-house, so there are no functional departments for them.", 3: "Orrick's staff manage design, brand and suppliers; decisions do not all rest with one owner-manager." },
       why: "A hollow organisation keeps its core activities, here design and brand, and outsources the non-core ones such as manufacturing, logistics and customer service to outside firms.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2b-17", o: "b2b", type: "mc", marks: 2, diff: 2,
@@ -1393,7 +1393,7 @@
       answer: 3,
       wrong: { 0: "This reverses the factors: routine, skilled, co-located work allows a wider span.", 1: "Tessa's routine, skilled, co-located team needs little close supervision.", 2: "Hal's changing work and spread-out team need closer support, so his span should be narrower." },
       why: "Spans of control can be wider where work is routine, staff are skilled and close by, and narrower where work is complex or changing or staff are spread out. Tessa's team fits the first; Hal's the second.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2b-18", o: "b2b", type: "match", marks: 2, diff: 2,
@@ -1402,7 +1402,7 @@
       cols: ["Outsourcing", "Offshoring", "Shared services"],
       answer: [2, 1, 0],
       why: "One internal centre serving several units is shared services. Moving work abroad within the group is offshoring (it is about where). Handing work to an outside firm is outsourcing (it is about who).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2c-16", o: "b2c", type: "match", marks: 2, diff: 2,
@@ -1411,7 +1411,7 @@
       cols: ["Strategic", "Tactical", "Operational"],
       answer: [0, 2, 1, 2],
       why: "Long-term direction for the whole business is strategic. Allocating resources within a department's budget for the year is tactical (management control). Day-to-day tasks such as rotas and reordering stock are operational.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2d-16", o: "b2d", type: "mc", marks: 2, diff: 2,
@@ -1420,7 +1420,7 @@
       answer: 3,
       wrong: { 0: "Centralising further would make decisions slower and less local.", 1: "Removing managers leaves no one on site to use local knowledge.", 2: "Another level that refers decisions upward slows them further." },
       why: "Decentralisation gives faster decisions based on local knowledge and motivates and develops managers: it answers each problem in the case, which all come from over-centralisation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2d-17", o: "b2d", type: "mr", marks: 2, diff: 3,
@@ -1429,7 +1429,7 @@
       answer: [0, 2],
       wrong: { 1: "Overload at the top is a problem of centralisation.", 3: "Slow, remote decisions are a problem of centralisation.", 4: "Decentralisation develops junior managers; it does not hold them back." },
       why: "Each branch buying separately loses the bulk-buying savings central buying gives, and branches competing against each other show poor goal congruence: managers favour their unit over the group.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2e-16", o: "b2e", type: "mc", marks: 2, diff: 2,
@@ -1438,7 +1438,7 @@
       answer: 3,
       wrong: { 0: "Pure research has no set commercial aim; this work solves a practical production problem.", 1: "The tablets are unchanged, so no new product has been created.", 2: "Market research studies customers and markets; it is a marketing task." },
       why: "Process research improves how goods are made; product research creates new or better goods. Halberd has found a faster way of making the same tablets.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2f-17", o: "b2f", type: "mc", marks: 2, diff: 3,
@@ -1447,7 +1447,7 @@
       answer: 2,
       wrong: { 0: "A low price to win a large share suits price-sensitive buyers and ample capacity, neither of which Novaro has.", 1: "Cost-plus ignores how much the early buyers are willing to pay.", 3: "No rival offers a comparable machine to match." },
       why: "Skimming sets a high launch price for keen early buyers while the product is new and protected, then lowers it as rivals arrive. Limited capacity and buyers willing to pay a premium suit it.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

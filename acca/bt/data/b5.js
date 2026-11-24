@@ -471,7 +471,7 @@
       answer: 2,
       wrong: { 0: "The decision raises costs; it is not about making a profit.", 1: "The case says no law required it.", 3: "The library gift is philanthropic; dealing fairly with suppliers' workers is about avoiding harm." },
       why: "Carroll's ethical responsibility is to be fair and avoid harm beyond what the law requires. Refusing to profit from the mistreatment of workers is ethical; the library donation is philanthropic.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5c-17", o: "b5c", type: "match", marks: 2, diff: 2,
@@ -480,7 +480,7 @@
       cols: ["Internal", "Connected", "External"],
       answer: [1, 2, 0, 1],
       why: "Suppliers and shareholders are connected by contract or investment. Schools near the factories are part of the local community, an external group. Line staff are internal stakeholders.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b5c-18", o: "b5c", type: "mc", marks: 2, diff: 2,
@@ -489,7 +489,7 @@
       answer: 3,
       wrong: { 0: "Responsibility extends through the supply chain, not only to direct suppliers.", 1: "Denial without checking is dishonest and risks far worse damage if the report is true.", 2: "Paying to suppress a story is unethical and leaves the children at risk." },
       why: "Responsibilities to suppliers include checking that they and their subcontractors treat workers fairly, with no child labour. Wexley should investigate, require the practice to stop and audit the chain.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

@@ -475,7 +475,7 @@
       answer: 2,
       wrong: { 0: "Callum has not passed any authority to Ines; her influence is unofficial.", 1: "A matrix gives staff two formal managers; Ines has no formal post.", 3: "The grapevine is unofficial communication; the case is about whose lead staff follow." },
       why: "An informal leader is someone others follow because of respect, experience or expertise rather than a job title. Ines holds no post, yet staff look to her and her support decides whether instructions are followed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1a-18", o: "b1a", type: "match", marks: 2, diff: 2,
@@ -484,7 +484,7 @@
       cols: ["Formal", "Informal"],
       answer: [0, 1, 1, 0],
       why: "Reporting lines on the chart and written approval rules are designed by management: the formal organisation. Unwritten group customs and news passed along the grapevine belong to the informal organisation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1b-16", o: "b1b", type: "mc", marks: 2, diff: 2,
@@ -493,7 +493,7 @@
       answer: 2,
       wrong: { 0: "The informal organisation cannot be banned; talk moves out of sight and rumours grow.", 1: "Silence leaves the grapevine as the only source, so the damage continues.", 3: "Punishing staff deepens distrust and does not correct the story." },
       why: "Managers cannot abolish the grapevine, so they work with it: open, early communication replaces rumour with facts and protects morale. Kofi is free to explain the plan, so he should do so at once.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1b-17", o: "b1b", type: "mr", marks: 2, diff: 2,
@@ -502,7 +502,7 @@
       answer: [1, 3],
       wrong: { 0: "Sharing know-how across departments helps the work get done.", 2: "Wen learning quickly is a benefit of the informal network.", 4: "Meeting social needs tends to raise morale." },
       why: "The informal organisation cuts both ways. Short cuts that skip a required signature undermine controls, and group norms that punish fast workers hold output down; shared know-how and belonging are benefits.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

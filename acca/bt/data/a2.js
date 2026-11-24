@@ -967,7 +967,7 @@
       cols: ["Internal", "Connected", "External"],
       answer: [1, 2, 0, 1],
       why: "A lender and a supplier are linked to Lindell by contract, so they are connected. The site manager works inside the company, so is internal. A regulator has power but no contract with Lindell, so it is external.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2b-17", o: "a2b", type: "mc", marks: 2, diff: 3,
@@ -976,7 +976,7 @@
       answer: 3,
       wrong: { 0: "This reads the group's interest as it was; the road closure has made it high.", 1: "The approval cannot be challenged, so the group has little power over the project.", 2: "A key player needs high power as well as high interest." },
       why: "Mendelow maps power against interest. The group's interest is now high, but with the closure approved and no land needed it has little power: high interest, low power means keep informed.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

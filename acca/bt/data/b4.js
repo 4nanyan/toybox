@@ -1039,7 +1039,7 @@
       answer: 3,
       wrong: { 0: "It is set up for one task and ends when it reports, and it cannot decide.", 1: "It is temporary, not permanent.", 2: "It only proposes; the board decides, so it is not executive." },
       why: "A committee formed for one task and disbanded afterwards is ad hoc; one that only recommends, leaving the decision to the body that set it up, is advisory.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4c-16", o: "b4c", type: "mc", marks: 2, diff: 2,
@@ -1048,7 +1048,7 @@
       answer: 2,
       wrong: { 0: "A casting vote cannot cure the lack of a quorum.", 1: "The secretary records decisions; the secretary cannot make them.", 3: "The chair has no power to decide for the committee." },
       why: "The chair must check that a quorum is present before business is done. Without the minimum number set by the standing orders, no valid decision can be taken.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4e-16", o: "b4e", type: "mc", marks: 2, diff: 2,
@@ -1057,7 +1057,7 @@
       answer: 0,
       wrong: { 1: "Directors, not dispersed shareholders, have the better information.", 2: "Bonding costs are borne by directors, such as extra disclosure; the case is about misaligned aims.", 3: "Nothing in the case shows too much monitoring; if anything there is too little." },
       why: "Goal congruence means directors' goals point the same way as shareholders'. A revenue-based bonus rewards Duncan for deals that lower shareholders' returns, so the goals conflict: an agency problem.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4f-17", o: "b4f", type: "mc", marks: 2, diff: 2,
@@ -1066,7 +1066,7 @@
       answer: 2,
       wrong: { 0: "A recent employee is not independent.", 1: "A person representing a major shareholder is not independent.", 3: "A material business link with the company impairs independence." },
       why: "An independent NED has no relationship that could cloud judgement: no recent employment, no material business link, no family ties and no role representing a major shareholder. Only Mei is free of these.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4f-18", o: "b4f", type: "match", marks: 2, diff: 2,
@@ -1075,7 +1075,7 @@
       cols: ["Audit", "Remuneration", "Nomination"],
       answer: [1, 0, 2, 0],
       why: "The remuneration committee sets executive pay; the audit committee oversees internal controls and the external auditor; the nomination committee leads board appointments and succession.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
 

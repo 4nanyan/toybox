@@ -108,7 +108,8 @@
         { wrong: "The plant finds outside contacts.", right: "That is the resource investigator; the plant generates original ideas." },
         { wrong: "Norming comes before storming.", right: "The order is forming, storming, norming, performing, adjourning." },
         { wrong: "A performing team stays there for good.", right: "A change of members or task can send it back to an earlier stage." },
-        { wrong: "A good team is full of shapers.", right: "Belbin stresses balance: too many of one role leads to clashes or gaps." }
+        { wrong: "A good team is full of shapers.", right: "Belbin stresses balance: too many of one role leads to clashes or gaps." },
+        { wrong: "Belbin's roles are stages a team passes through.", right: "Stages are Tuckman's; Belbin's roles are ways of behaving that members show at the same time." }
       ],
       check: {
         q: "In Tuckman's model, which stage ends a team's life once its task is complete?",
@@ -773,6 +774,34 @@
       answer: 2,
       wrong: { 0: "Identity comes from a name, a space or rituals that give a sense of belonging.", 1: "Solidarity comes from loyalty, relationships and handling conflict openly.", 3: "No away day, challenge or exercise is used; the team works on its real target." },
       why: "Involving members in setting clear objectives and giving regular feedback against them builds commitment to shared objectives.",
+      rev: []
+    },
+    {
+      id: "d3c-19", o: "d3c", type: "mc", marks: 2, diff: 2,
+      stem: "Nikhil, a manager at Arlen Foods, is choosing six people for a team that will plan a new factory. Before he decides, he wants to check that the team will include someone who comes up with original ideas, someone who judges options soberly and someone who checks the details before each deadline.\nWhich model will help Nikhil most?",
+      options: [
+        "Tuckman's stages",
+        "Adair's three circles",
+        "Belbin's team roles",
+        "Blake and Mouton's grid"
+      ],
+      answer: 2,
+      wrong: { 0: "Tuckman describes the stages a team passes through, not the mix of behaviour within it.", 1: "Adair describes the needs a leader must balance, not members' roles.", 3: "The grid scores a manager's style, not the make-up of a team." },
+      why: "Belbin's team roles describe ways of behaving in a team, such as plant, monitor evaluator and completer finisher; a balanced team covers them.",
+      rev: []
+    },
+    {
+      id: "d3c-20", o: "d3c", type: "match", marks: 2, diff: 2,
+      stem: "Is each statement about teams drawn from the work of Belbin or of Tuckman?",
+      rows: [
+        "Teams pass through stages from their first meeting to settled performance",
+        "A balanced team covers nine different ways of behaving",
+        "A team may slip back a stage when its members change",
+        "Each role brings an allowable weakness with its strengths"
+      ],
+      cols: ["Belbin", "Tuckman"],
+      answer: [1, 0, 1, 0],
+      why: "Stages of development, and slipping back when members change, are Tuckman's. Nine team roles, each with strengths and an allowable weakness, are Belbin's.",
       rev: []
     }
   ],

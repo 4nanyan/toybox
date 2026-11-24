@@ -1147,7 +1147,7 @@
       cols: ["Inbound logistics", "Service", "Procurement", "Technology development"],
       answer: [2, 0, 3, 1],
       why: "Buying inputs and negotiating prices is procurement; receiving and storing them is inbound logistics. Improving IT systems is technology development. Work after the sale, such as warranty repairs, is service.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a8f-15", o: "a8f", type: "mc", marks: 2, diff: 2,
@@ -1156,7 +1156,7 @@
       answer: 3,
       wrong: { 0: "Its designs are already popular; the problem lies in how the work is done.", 1: "More promotion does not stop the faults that damage reviews and cost money.", 2: "Cheaper materials could add to the faults; the costs come from rework." },
       why: "Quality means consistently meeting customers' needs first time. Poor quality causes rework, extra cost and damage to reputation, and here it is the activity where Kittering falls behind rivals.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

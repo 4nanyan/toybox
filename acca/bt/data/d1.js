@@ -104,6 +104,7 @@
         { wrong: "Motivating is one of Fayol's five functions.", right: "Fayol's are planning, organising, commanding, coordinating and controlling; motivating is in Drucker's list." },
         { wrong: "Unity of command and unity of direction mean the same.", right: "Command: one boss per person. Direction: one head and one plan per objective." },
         { wrong: "Taylor focused on workers' social needs.", right: "Taylor focused on efficient methods and pay incentives; social needs came with the human relations school." },
+        { wrong: "Fayol timed tasks to find the one best way.", right: "That is Taylor's scientific management; Fayol set out management's functions and principles for the whole organisation." },
         { wrong: "Mintzberg found work orderly and planned.", right: "He found it brief, fragmented and mostly oral." },
         { wrong: "The spokesperson passes information to staff.", right: "That is the disseminator; the spokesperson speaks for the unit to outsiders." }
       ],
@@ -219,7 +220,8 @@
         { wrong: "A high LPC score means a task-oriented leader.", right: "High LPC is relationship-oriented; low LPC is task-oriented." },
         { wrong: "Fiedler says leaders should adapt their style to each situation.", right: "He saw style as fairly fixed: match the leader to the situation or change the situation." },
         { wrong: "Task-oriented leaders suit moderate situations.", right: "They suit very favourable and very unfavourable ones; relationship-oriented leaders suit moderate ones." },
-        { wrong: "Bennis: leaders do things right.", right: "Managers do things right; leaders do the right thing." }
+        { wrong: "Bennis: leaders do things right.", right: "Managers do things right; leaders do the right thing." },
+        { wrong: "Adair, like Fiedler, matches the leader to the situation.", right: "Fiedler matches a fixed style to the situation; Adair says any leader balances task, team and individual needs, and can learn to." }
       ],
       check: {
         q: "According to Adair, which is one of the three areas of need a leader must meet?",
@@ -276,7 +278,8 @@
         { wrong: "Sells means the team is persuaded to decide.", right: "In sells the manager has already decided and explains why." },
         { wrong: "On the grid, 1,9 means high production.", right: "Production comes first: 1,9 is low production, high people (country club)." },
         { wrong: "Blake and Mouton saw 5,5 as the ideal.", right: "They saw 9,9 team management as the ideal; 5,5 is a compromise." },
-        { wrong: "Ashridge found tells was most disliked.", right: "The finding was a preference for consults and dislike of inconsistent managers." }
+        { wrong: "Ashridge found tells was most disliked.", right: "The finding was a preference for consults and dislike of inconsistent managers." },
+        { wrong: "Blake and Mouton rank styles by how far staff decide.", right: "That is Ashridge (tells, sells, consults, joins); the grid scores concern for production and for people." }
       ],
       check: {
         q: "On Blake and Mouton's grid, which position did they see as the most effective?",
@@ -1129,6 +1132,88 @@
       answer: 3,
       wrong: { 0: "A telling manager decides without asking staff for their views.", 1: "A selling manager decides first and then explains to win acceptance; Mehmet asks before deciding.", 2: "In joins, the manager accepts the group's decision; Mehmet overrides the team's choice." },
       why: "In the consults style the manager asks for staff views before deciding but keeps the final decision, as Mehmet does.",
+      rev: []
+    },
+    {
+      id: "d1b-17", o: "d1b", type: "match", marks: 2, diff: 3,
+      stem: "Match each statement to the writer on management whose view it best reflects.",
+      rows: [
+        "Each employee should receive orders from one superior only",
+        "Managers spend much of their day handling disturbances and negotiating, often in unplanned talks",
+        "Workers should be trained in one method found by timing each step, and paid by output",
+        "Managers should agree objectives with their staff and measure results against them"
+      ],
+      cols: ["Taylor", "Fayol", "Mintzberg", "Drucker"],
+      answer: [1, 2, 0, 3],
+      why: "Unity of command is one of Fayol's principles. Mintzberg observed managers' real, interrupted work and its decisional roles. Timed methods and piece rates are Taylor's scientific management. Management by objectives is Drucker's.",
+      rev: []
+    },
+    {
+      id: "d1b-18", o: "d1b", type: "mc", marks: 2, diff: 2,
+      stem: "The new chief executive of Brockley Biscuits reorganises the company. Every employee will report to one manager only, each product range will have a single plan and a single head, a clear line of authority will run from the board to the shop floor, and experienced staff are offered longer contracts so that they stay.\nWhose principles is the chief executive mainly applying?",
+      options: ["Taylor", "Mintzberg", "Drucker", "Fayol"],
+      answer: 3,
+      wrong: { 0: "Taylor studied the best way to do each task, not the structure of authority.", 1: "Mintzberg described what managers actually do; he did not set principles of organisation.", 2: "Drucker stressed objectives and measuring performance, not the chain of authority." },
+      why: "One boss each, one plan per objective, the scalar chain and stability of tenure are among Fayol's 14 principles of management.",
+      rev: []
+    },
+    {
+      id: "d1b-19", o: "d1b", type: "mc", marks: 2, diff: 2,
+      stem: "The managing director of Linwood Seeds asks each of her managers to agree a few measurable objectives with her, and then to agree objectives with each of their own staff. Results are measured against these every quarter, and managers are expected to spend time coaching their people so that they can take on more.\nWhose ideas about the work of a manager does this most closely follow?",
+      options: ["Fayol", "Taylor", "Drucker", "Mintzberg"],
+      answer: 2,
+      wrong: { 0: "Fayol's functions include planning and controlling, but management by objectives is Drucker's idea.", 1: "Taylor set one best method for each task; he did not agree objectives with workers.", 3: "Mintzberg described managers' roles from observation; he did not propose objective setting." },
+      why: "Drucker's manager sets objectives, organises, motivates and communicates, measures performance and develops people, and he promoted management by objectives.",
+      rev: []
+    },
+    {
+      id: "d1b-20", o: "d1b", type: "mc", marks: 1, diff: 2,
+      stem: "The writer who based his account of management on watching real managers at work, rather than on describing how they ought to manage, was ________.\nWhich word correctly completes this sentence?",
+      options: ["Fayol", "Mintzberg", "Taylor"],
+      answer: 1,
+      wrong: { 0: "Fayol set out what management should consist of, from his own experience: a classical, prescriptive view.", 2: "Taylor studied workers' tasks to find the best method, not what managers do." },
+      why: "Mintzberg observed managers and found their work brief, varied and fragmented, far from the orderly picture of the classical writers such as Fayol.",
+      rev: []
+    },
+    {
+      id: "d1d-17", o: "d1d", type: "match", marks: 2, diff: 3,
+      stem: "Match each statement to the writer on leadership whose view it best reflects.",
+      rows: [
+        "A leader's style is fairly fixed, so place leaders where the situation suits them",
+        "A leader must keep the needs of the job, the group and each member in balance",
+        "Leaders ask what and why; managers ask how and when",
+        "A manager's concern for output and concern for people can each be scored from 1 to 9"
+      ],
+      cols: ["Adair", "Fiedler", "Bennis", "Blake and Mouton"],
+      answer: [1, 0, 2, 3],
+      why: "Matching a fixed style to the situation is Fiedler's contingency approach. Task, team and individual needs are Adair's three circles. Bennis contrasted leaders with managers. Two 1-9 scales make Blake and Mouton's managerial grid.",
+      rev: []
+    },
+    {
+      id: "d1d-18", o: "d1d", type: "mc", marks: 2, diff: 3,
+      stem: "Which of the following statements is/are correct?\n(1) Fiedler held that a good leader changes style to suit each new situation.\n(2) Adair held that leadership functions such as planning, briefing and supporting can be learned.",
+      options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      answer: 1,
+      wrong: { 0: "Statement 1 is false and statement 2 is true.", 2: "Statement 1 is false: Fiedler saw style as fairly fixed, so the leader is matched to the situation.", 3: "Statement 2 is true: Adair saw leadership as functions that can be learned." },
+      why: "Fiedler believed style is fairly fixed, so leaders should be matched to situations or the situation changed. Adair's action-centred leadership treats leadership as learnable functions.",
+      rev: []
+    },
+    {
+      id: "d1e-17", o: "d1e", type: "mc", marks: 2, diff: 2,
+      stem: "Carys has just become head of the parks team at Dunmore Council. On a course she reads a study that ranks managers' styles by how far they involve staff in decisions, from deciding alone to deciding together with the team. The study found that staff most preferred managers who asked for their views before deciding.\nWhich study has Carys read?",
+      options: ["Blake and Mouton", "Fiedler", "Adair", "Ashridge"],
+      answer: 3,
+      wrong: { 0: "Blake and Mouton score concern for production and for people, not how far staff share decisions.", 1: "Fiedler matched task- or relationship-oriented leaders to situations.", 2: "Adair described the task, team and individual needs a leader must meet." },
+      why: "The Ashridge studies set out tells, sells, consults and joins, in order of rising staff involvement, and found staff preferred the consults style.",
+      rev: []
+    },
+    {
+      id: "d1e-18", o: "d1e", type: "mc", marks: 2, diff: 3,
+      stem: "A training consultant at Holbeck Bank rates each branch manager on two separate scales: how much they care about meeting sales targets and how much they care about their staff. One manager scores high on the first and low on the second, and is told to aim for high scores on both.\nWhose model is the consultant using?",
+      options: ["Ashridge", "Blake and Mouton", "Fiedler", "Adair"],
+      answer: 1,
+      wrong: { 0: "Ashridge ranks styles by how far staff share decisions, on one scale.", 2: "Fiedler's LPC score places a leader on one scale, task or relationship, and he saw style as fixed rather than to be improved.", 3: "Adair's three circles are areas of need, not scores on two scales." },
+      why: "Blake and Mouton's managerial grid scores concern for production and concern for people from 1 to 9 each; this manager is near 9,1 and is pointed to the 9,9 ideal.",
       rev: []
     }
   ],
