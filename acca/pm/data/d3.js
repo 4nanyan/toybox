@@ -72,17 +72,17 @@
         { t: "Work study", d: "The measurement of how a task is done and how long it should take." }
       ],
       example: {
-        scenario: "Linmere Ltd's product contains 4.5 kg of material that costs $6 a kg; 10% of material put in is lost in normal working. It needs 2.7 productive hours of labour at $16 an hour, and normal idle time is 10% of hours paid.",
+        scenario: "Linmere Ltd's product contains 6.3 kg of material that costs $5 a kg; 10% of material put in is lost in normal working. It needs 1.8 productive hours of labour at $14 an hour, and normal idle time is 10% of hours paid.",
         steps: [
-          "Material input = 4.5 ÷ (1 − 0.10) = 5 kg.",
-          "Standard material cost = 5 x $6 = $30.",
-          "Hours paid = 2.7 ÷ (1 − 0.10) = 3 hours.",
-          "Standard labour cost = 3 x $16 = $48."
+          "Material input = 6.3 ÷ (1 − 0.10) = 7 kg.",
+          "Standard material cost = 7 x $5 = $35.",
+          "Hours paid = 1.8 ÷ (1 − 0.10) = 2 hours.",
+          "Standard labour cost = 2 x $14 = $28."
         ],
-        answer: "The standard card shows material of $30 (5 kg at $6) and labour of $48 (3 hours at $16)."
+        answer: "The standard card shows material of $35 (7 kg at $5) and labour of $28 (2 hours at $14)."
       },
       traps: [
-        { wrong: "Add the loss percentage to the output quantity.", right: "Divide by (1 − loss rate): 4.5 kg with 10% loss needs 5 kg, not 4.95 kg." },
+        { wrong: "Add the loss percentage to the output quantity.", right: "Divide by (1 − loss rate): 6.3 kg with 10% loss needs 7 kg, not 6.93 kg." },
         { wrong: "Ideal standards motivate best.", right: "They are never met; attainable standards usually motivate better." },
         { wrong: "A basic standard is a fair target this year.", right: "It is kept unchanged to show trends, so it soon stops being a fair target." }
       ],
@@ -122,15 +122,15 @@
         { t: "Sales volume variance", d: "The effect on profit of selling a different number of units from budget, valued at the standard margin per unit." }
       ],
       example: {
-        scenario: "Pomfrey Ltd budgeted to sell 10,000 units at $50, with materials of $15 a unit, labour of $12 a unit and fixed costs of $80,000. It sold 9,000 units for $468,000; materials cost $139,500, labour $105,300 and fixed costs $83,000.",
+        scenario: "Ashdown Ltd budgeted to sell 5,000 units at $60, with materials of $20 a unit, labour of $14 a unit and fixed costs of $70,000. It sold 5,400 units for $318,600; materials cost $110,700, labour $74,520 and fixed costs $72,000.",
         steps: [
-          "Fixed budget profit = 10,000 x ($50 − $15 − $12) − $80,000 = $150,000.",
-          "Flexed budget at 9,000 units: revenue $450,000, materials $135,000, labour $108,000, fixed $80,000; profit $127,000.",
-          "Actual profit = $468,000 − $139,500 − $105,300 − $83,000 = $140,200.",
-          "Sales volume variance = $150,000 − $127,000 = $23,000 (A): 1,000 units fewer at $23 of contribution.",
-          "Against the flexed budget: revenue $18,000 (F), materials $4,500 (A), labour $2,700 (F), fixed $3,000 (A): net $13,200 (F)."
+          "Fixed budget profit = 5,000 x ($60 − $20 − $14) − $70,000 = $60,000.",
+          "Flexed budget at 5,400 units: revenue $324,000, materials $108,000, labour $75,600, fixed $70,000; profit $70,400.",
+          "Actual profit = $318,600 − $110,700 − $74,520 − $72,000 = $61,380.",
+          "Sales volume variance = $70,400 − $60,000 = $10,400 (F): 400 units more at $26 of contribution.",
+          "Against the flexed budget: revenue $5,400 (A), materials $2,700 (A), labour $1,080 (F), fixed $2,000 (A): net $9,020 (A)."
         ],
-        answer: "Profit is $9,800 below the fixed budget, but that hides $23,000 lost on volume and $13,200 gained on prices and costs."
+        answer: "Profit is $1,380 above the fixed budget, but that hides $10,400 gained on volume and $9,020 lost on prices and costs."
       },
       traps: [
         { wrong: "Compare actual costs with the fixed budget.", right: "At a different output that mixes volume with efficiency; compare with the flexed budget." },
@@ -174,14 +174,14 @@
         { t: "Controllable profit", d: "Revenue less variable costs and the fixed costs a manager can control." }
       ],
       example: {
-        scenario: "The Eastern division of Halbrook Ltd had sales of $800,000, variable costs of $450,000 and fixed costs of $210,000: $120,000 set by the divisional manager, $50,000 of depreciation on equipment chosen by head office, and a $40,000 share of head-office costs.",
+        scenario: "The Western division of Coldharbour Ltd had sales of $650,000, variable costs of $380,000 and fixed costs of $175,000: $95,000 set by the divisional manager, $45,000 of depreciation on equipment chosen by head office, and a $35,000 share of head-office costs.",
         steps: [
-          "Contribution = $800,000 − $450,000 = $350,000.",
-          "Controllable profit = $350,000 − $120,000 = $230,000.",
-          "Traceable profit = $230,000 − $50,000 = $180,000.",
-          "Profit after the head-office share = $180,000 − $40,000 = $140,000."
+          "Contribution = $650,000 − $380,000 = $270,000.",
+          "Controllable profit = $270,000 − $95,000 = $175,000.",
+          "Traceable profit = $175,000 − $45,000 = $130,000.",
+          "Profit after the head-office share = $130,000 − $35,000 = $95,000."
         ],
-        answer: "The manager should be judged on controllable profit of $230,000; the division's own contribution to the company is $180,000."
+        answer: "The manager should be judged on controllable profit of $175,000; the division's own contribution to the company is $130,000."
       },
       traps: [
         { wrong: "A cost belongs to the department where the variance is reported.", right: "Trace the cause: another department may have caused it." },
@@ -255,7 +255,7 @@
         4: "Tax rates are set by governments, not by a costing system."
       },
       why: "Standards give a simple basis for valuing inventory and, through variances, let managers manage by exception.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3a-02", o: "d3a", type: "mc", marks: 2, diff: 2,
@@ -273,7 +273,7 @@
         3: "Each film is different, so there is no standard unit to compare against."
       },
       why: "Standard costing suits repetitive output of identical units with stable methods, where expected inputs per unit can be measured and reused.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3a-03", o: "d3a", type: "mc", marks: 2, diff: 2,
@@ -291,7 +291,7 @@
         2: "Zero-based budgeting builds budgets from nothing; it is not about variances."
       },
       why: "Focusing on the significant variances and leaving the small ones is management by exception, one of the main control uses of standards.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3a-04", o: "d3a", type: "match", marks: 2, diff: 2,
@@ -305,7 +305,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 0],
       why: "Standards are the building blocks of budgets and a basis for quotes, and repeated services can have them. Actual costs are still recorded, since variances need them.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3a-05", o: "d3a", type: "mc", marks: 2, diff: 2,
@@ -318,7 +318,7 @@
         3: "Statement 1 is right: one standard cost per unit replaces tracking actual batch costs."
       },
       why: "Standard costs simplify inventory valuation, but setting, revising and reporting them costs time and money, so the benefits must outweigh the costs.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3a-06", o: "d3a", type: "mc", marks: 2, diff: 2,
@@ -336,7 +336,7 @@
         3: "A headcount is a resource, not a unit of output."
       },
       why: "Standards need a repeated unit of output. A patient day on a ward is repeated many times, so a standard cost per patient day can be set and compared.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3a-07", o: "d3a", type: "num", marks: 2, diff: 1,
@@ -347,7 +347,7 @@
         "1,250 x $36 = $45,000."
       ],
       why: "Under standard costing inventory is valued at standard cost; the $1,300 difference from actual is written off as variances in the period.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3a-08", o: "d3a", type: "mc", marks: 2, diff: 2,
@@ -365,7 +365,7 @@
         2: "Variances are measured against standards."
       },
       why: "Standards are planned costs per unit. Actual cash spent is recorded in the accounts and the cash book; a standard does not show it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3a-09", o: "d3a", type: "mr", marks: 2, diff: 2,
@@ -384,7 +384,7 @@
         4: "A known pay rate helps in setting the labour rate standard."
       },
       why: "Custom work has no repeated unit, and frequent design changes make standards go out of date, so both weaken the case for standard costing.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3a-10", o: "d3a", type: "mc", marks: 2, diff: 3,
@@ -402,7 +402,7 @@
         3: "Variances explain the shortfall; they do not remove it."
       },
       why: "Breaking the shortfall into variances by input and by price or quantity shows where actual results left the plan, which points to causes and to who should act.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3a-11", o: "d3a", type: "mc", marks: 2, diff: 2,
@@ -415,7 +415,7 @@
         3: "A sunk cost has already been spent and is irrelevant to decisions."
       },
       why: "A standard cost is set in advance from expected quantities and prices, so it is ready to use as soon as a quote is needed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3a-12", o: "d3a", type: "match", marks: 2, diff: 2,
@@ -429,7 +429,7 @@
       cols: ["Planning", "Control", "Inventory valuation", "Pricing"],
       answer: [2, 0, 3, 1],
       why: "Budget building is planning, variances are control, valuing units held is inventory valuation, and a mark-up on cost is pricing.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3a-13", o: "d3a", type: "mc", marks: 2, diff: 2,
@@ -447,7 +447,7 @@
         3: "Large variances still need explaining; they may hide real problems."
       },
       why: "Standards must be kept up to date to be useful. When they are stale, variances mainly show that conditions have changed since the standard was set.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3a-14", o: "d3a", type: "mc", marks: 2, diff: 3,
@@ -460,7 +460,7 @@
         3: "Both describe accepted uses of standard costing."
       },
       why: "Standards serve planning (budgets), control (variances) and motivation (targets), provided they are seen as fair.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3b-01", o: "d3b", type: "num", marks: 2, diff: 2,
@@ -471,7 +471,7 @@
         "Standard material cost = 5 x $6 = $30."
       ],
       why: "An attainable standard allows for normal loss: the output quantity is grossed up by dividing by the share of input that survives, then costed at the standard price.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3b-02", o: "d3b", type: "mc", marks: 2, diff: 2,
@@ -484,7 +484,7 @@
         2: "This grosses up the hours correctly and then adds a further 10%."
       },
       why: "Productive time is 90% of hours paid, so hours paid = 2.7 ÷ 0.9 = 3 hours; 3 x $16 = $48.00.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3b-03", o: "d3b", type: "match", marks: 2, diff: 1,
@@ -498,7 +498,7 @@
       cols: ["Ideal", "Attainable", "Current", "Basic"],
       answer: [1, 3, 0, 2],
       why: "Ideal assumes perfection; attainable allows normal losses; current reflects present conditions; basic is kept unchanged to show trends.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3b-04", o: "d3b", type: "mc", marks: 2, diff: 2,
@@ -516,7 +516,7 @@
         3: "A basic standard is an old, unrevised one; nothing says these were set long ago."
       },
       why: "A standard that assumes perfect conditions is ideal. It is almost never met, so variances are always adverse and staff may lose motivation.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3b-05", o: "d3b", type: "match", marks: 2, diff: 2,
@@ -525,7 +525,7 @@
       cols: ["Purchasing", "Product specification", "Work study", "HR and pay agreements"],
       answer: [1, 0, 2, 3],
       why: "The specification or recipe sets quantities, buyers know expected prices, work study measures task times, and HR knows agreed pay rates.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3b-06", o: "d3b", type: "num", marks: 2, diff: 2,
@@ -536,7 +536,7 @@
         "Average price = ($20 + $22) ÷ 2 = $21."
       ],
       why: "Setting the price standard at the expected average for the year avoids favourable variances early in the year and adverse ones later.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3b-07", o: "d3b", type: "mc", marks: 2, diff: 2,
@@ -549,7 +549,7 @@
         3: "Current standards build in today's inefficiencies, giving little push to improve."
       },
       why: "An attainable standard is demanding but reachable, so staff tend to accept it, and variances from it point to real problems.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3b-08", o: "d3b", type: "mr", marks: 2, diff: 2,
@@ -568,7 +568,7 @@
         4: "Realistic standards are a benefit of participation."
       },
       why: "Participation brings knowledge and acceptance, but managers judged on a standard have a reason to make it easy, so slack and self-serving targets are the risks.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3b-09", o: "d3b", type: "num", marks: 2, diff: 3,
@@ -579,7 +579,7 @@
         "Standard material cost = 4.5 x $7.50 = $33.75."
       ],
       why: "Only 80% of input becomes output, so the input needed is the output quantity divided by 0.8, then costed at the standard price.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3b-10", o: "d3b", type: "mc", marks: 2, diff: 2,
@@ -592,7 +592,7 @@
         3: "Statement 1 is right: the gap from perfection measures the cost of waste."
       },
       why: "The difference between actual and an ideal standard shows the full cost of waste and idle time. A basic standard shows trends, not a fair current target.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3b-11", o: "d3b", type: "mc", marks: 2, diff: 2,
@@ -610,21 +610,21 @@
         3: "Labour time is part of the labour standard."
       },
       why: "A price standard should reflect what is expected to be paid in the period: forecast rises, discounts for the planned order sizes and the quality to be bought.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3b-12", o: "d3b", type: "match", marks: 2, diff: 2,
       stem: "Are the following statements about setting standards true or false?",
       rows: [
         "An attainable standard allows for normal idle time.",
-        "Hours paid are found by adding the idle time percentage to productive hours.",
+        "Hours paid are found by multiplying productive hours by (1 + idle rate).",
         "Work study can be used to set the standard time for a task.",
         "A current standard assumes perfect conditions."
       ],
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Attainable standards allow normal idle time, and work study measures task times. Hours paid are productive hours divided by (1 − idle rate), and it is the ideal standard that assumes perfection.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3b-13", o: "d3b", type: "num", marks: 2, diff: 2,
@@ -637,7 +637,7 @@
         "Total = $30 + $10 = $40."
       ],
       why: "Idle time grosses up the hours paid, and both labour and variable overhead charged per hour paid use those 2 hours.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3b-14", o: "d3b", type: "mc", marks: 2, diff: 3,
@@ -655,7 +655,7 @@
         2: "Current standards accept today's waste, the opposite of improving."
       },
       why: "Continuous improvement needs targets that move: attainable standards revised as each improvement is achieved keep the target fair but demanding.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3c-01", o: "d3c", type: "num", marks: 2, diff: 2,
@@ -667,21 +667,21 @@
         "Flexed budget profit = $207,000 − $80,000 = $127,000."
       ],
       why: "The flexed budget recalculates revenue and variable costs at actual volume and keeps fixed costs at the budgeted total.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3c-02", o: "d3c", type: "mc", marks: 2, diff: 2,
-      stem: "Pomfrey Ltd's actual results for the 9,000 units are below. Its flexed budget profit is $127,000. What is the total variance of actual profit from the flexed budget?",
-      table: { caption: "Pomfrey Ltd: actual results", head: ["Item", "Actual"], rows: [["Revenue", "$468,000"], ["Materials", "$139,500"], ["Labour", "$105,300"], ["Fixed costs", "$83,000"]] },
-      options: ["$13,200 (A)", "$9,800 (A)", "$23,000 (A)", "$13,200 (F)"],
-      answer: 3,
+      stem: "Corwen Ltd budgeted to sell 8,000 units at $40, with materials of $12 a unit, labour of $9 a unit and fixed costs of $60,000. It actually made and sold 8,600 units, with the results below. What is the total variance of actual profit from the flexed budget?",
+      table: { caption: "Corwen Ltd: actual results for 8,600 units", head: ["Item", "Actual"], rows: [["Revenue", "$338,000"], ["Materials", "$106,000"], ["Labour", "$75,000"], ["Fixed costs", "$62,000"]] },
+      options: ["$8,400 (A)", "$8,400 (F)", "$3,000 (F)", "$11,400 (F)"],
+      answer: 0,
       wrong: {
-        0: "The size is right, but actual profit ($140,200) is above the flexed budget, so it is favourable.",
-        1: "This compares actual profit with the fixed budget profit of $150,000.",
-        2: "This is the sales volume variance: fixed budget profit less flexed budget profit."
+        1: "The size is right, but actual profit ($95,000) is below the flexed $103,400, so it is adverse.",
+        2: "This compares actual profit with the fixed budget profit of $92,000.",
+        3: "This is the sales volume variance: 600 extra units at $19 of contribution."
       },
-      why: "Actual profit = $468,000 − $139,500 − $105,300 − $83,000 = $140,200, which is $13,200 above the flexed budget: favourable.",
-      rev: []
+      why: "Flexed profit = 8,600 x ($40 − $12 − $9) − $60,000 = $103,400. Actual profit = $338,000 − $106,000 − $75,000 − $62,000 = $95,000: $8,400 below the flexed budget, adverse.",
+      rev: ["fact"]
     },
     {
       id: "d3c-03", o: "d3c", type: "num", marks: 2, diff: 2,
@@ -693,7 +693,7 @@
         "Flexed cost at 11,000 units = $10,000 + 11,000 x $2 = $32,000."
       ],
       why: "A semi-variable cost is split into fixed and variable parts with the high-low method; only the variable part is flexed to actual output.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3c-04", o: "d3c", type: "mc", marks: 2, diff: 2,
@@ -711,31 +711,31 @@
         3: "The sales volume variance remains: it is the difference between the fixed and the flexed budget."
       },
       why: "Higher output naturally costs more in total. Flexing sets what that actual output should have cost, so variances measure prices and efficiency, not volume.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3c-05", o: "d3c", type: "mc", marks: 2, diff: 2,
-      stem: "Pomfrey Ltd budgeted materials at $15 a unit for 10,000 units ($150,000). It made and sold 9,000 units, and materials cost $139,500. What is the materials variance against the flexed budget?",
-      options: ["$10,500 (F)", "$4,500 (A)", "$4,500 (F)", "$15,000 (F)"],
+      stem: "Tarrant Ltd budgeted materials at $8 a unit for 12,000 units ($96,000). It made and sold 11,000 units, and materials cost $90,200. What is the materials variance against the flexed budget?",
+      options: ["$5,800 (F)", "$2,200 (A)", "$2,200 (F)", "$8,000 (F)"],
       answer: 1,
       wrong: {
         0: "This compares actual cost with the fixed budget; the saving is just the lower volume.",
-        2: "The size is right, but actual cost ($139,500) is above the flexed $135,000: adverse.",
+        2: "The size is right, but actual cost ($90,200) is above the flexed $88,000: adverse.",
         3: "This is the difference between the fixed and flexed budgets, a volume effect."
       },
-      why: "Flexed materials = 9,000 x $15 = $135,000. Actual $139,500 is $4,500 more: adverse. The fixed budget comparison wrongly suggests a saving.",
-      rev: []
+      why: "Flexed materials = 11,000 x $8 = $88,000. Actual $90,200 is $2,200 more: adverse. The fixed budget comparison wrongly suggests a saving.",
+      rev: ["fact"]
     },
     {
       id: "d3c-06", o: "d3c", type: "num", marks: 2, diff: 2,
-      stem: "A company budgeted to sell 10,000 units with a standard contribution of $23 a unit. It sold 9,000 units. What is the sales volume contribution variance? Give the size of the variance to the nearest $.",
-      answer: { value: 23000, dp: 0, unit: "$" },
+      stem: "A company budgeted to sell 15,000 units with a standard contribution of $14 a unit. It sold 16,200 units. What is the sales volume contribution variance? Give the size of the variance to the nearest $.",
+      answer: { value: 16800, dp: 0, unit: "$" },
       steps: [
-        "Shortfall = 10,000 − 9,000 = 1,000 units.",
-        "Variance = 1,000 x $23 = $23,000 (A)."
+        "Extra units = 16,200 − 15,000 = 1,200.",
+        "Variance = 1,200 x $14 = $16,800 (F)."
       ],
       why: "The sales volume variance is the difference between budgeted and actual units valued at the standard contribution per unit; it equals fixed budget profit less flexed budget profit.",
-      rev: []
+      rev: ["fact"]
     },
     {
       id: "d3c-07", o: "d3c", type: "mc", marks: 2, diff: 3,
@@ -748,7 +748,7 @@
         3: "The size is right, but actual cost is below the flexed $32,600, so it is favourable."
       },
       why: "Flexed cost = $5,000 + 4,600 x $6 = $32,600; actual $32,000 is $600 less: favourable.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3c-08", o: "d3c", type: "num", marks: 2, diff: 3,
@@ -762,7 +762,7 @@
         "Flexed budget profit = $194,250 − $102,000 = $92,250."
       ],
       why: "Only the variable parts are flexed to the 18,500 units; the fixed part of power and the other fixed costs stay at their budgeted totals.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3c-09", o: "d3c", type: "num", marks: 2, diff: 2,
@@ -773,7 +773,7 @@
         "Flexed cost = 3 x $30,000 = $90,000."
       ],
       why: "A stepped cost is flexed to the step the actual output needs, not in proportion to output and not left at the budget for 10,000 units.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3c-10", o: "d3c", type: "mc", marks: 2, diff: 2,
@@ -791,7 +791,7 @@
         2: "Measuring against the original output is exactly the mistake: it ignores the extra units."
       },
       why: "Only a flexed budget shows what 20% more output should have cost. Since fixed costs do not rise, that may be less than 15% more, so she may have overspent or saved.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3c-11", o: "d3c", type: "match", marks: 2, diff: 2,
@@ -805,7 +805,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Variable costs are flexed to actual activity, while fixed costs stay unchanged; the difference from the fixed budget is the volume effect; only the variable part of a semi-variable cost is flexed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3c-12", o: "d3c", type: "mr", marks: 2, diff: 2,
@@ -824,7 +824,7 @@
         4: "Flexed budgets are used in manufacturing and services alike."
       },
       why: "Flexing relies on a simple model of cost behaviour, which may not hold far from budgeted output, and on splitting mixed costs, which needs estimates.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3c-13", o: "d3c", type: "mc", marks: 2, diff: 3,
@@ -842,7 +842,7 @@
         3: "This ignores the volume variance, which explains more than the whole shortfall."
       },
       why: "Total variance = volume + flexed variances: −$15,000 = −$25,000 + x, so x = +$10,000. Prices and efficiency recovered part of the volume loss.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3c-14", o: "d3c", type: "mc", marks: 2, diff: 2,
@@ -855,7 +855,7 @@
         3: "Both statements describe how flexing works."
       },
       why: "More output means more variable cost, which a fixed budget shows as an overspend. The flexed budget applies the budgeted rates to actual output to remove this.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3d-01", o: "d3d", type: "num", marks: 2, diff: 2,
@@ -868,7 +868,7 @@
         "The depreciation and head-office share are not controllable by the manager."
       ],
       why: "Controllable profit deducts only the costs the manager can influence. Costs set by head office, even if traceable to the division, come below it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3d-02", o: "d3d", type: "mc", marks: 2, diff: 1,
@@ -881,7 +881,7 @@
         2: "A profit centre manager answers for costs and revenues, but not for the capital invested."
       },
       why: "An investment centre manager can also decide on assets, so is judged on return on investment or residual income.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3d-03", o: "d3d", type: "mc", marks: 2, diff: 2,
@@ -899,7 +899,7 @@
         3: "Hiding it would lose useful information; it should be reported separately."
       },
       why: "Managers should be judged only on what they can control. The rate rise is outside Henrik's control, so it is reported but excluded from his appraisal.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3d-04", o: "d3d", type: "match", marks: 2, diff: 2,
@@ -913,7 +913,7 @@
       cols: ["Controllable", "Not controllable"],
       answer: [0, 1, 1, 0],
       why: "The branch manager decides overtime and can influence energy use. Rent fixed by a head-office lease and a share of central advertising are set elsewhere.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3d-05", o: "d3d", type: "mc", marks: 2, diff: 3,
@@ -931,7 +931,7 @@
         3: "Finance had no part in the cause."
       },
       why: "Variances are interdependent. Responsibility should follow the cause: the buyer's choice of poor material caused the extra usage.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3d-06", o: "d3d", type: "mr", marks: 2, diff: 2,
@@ -950,7 +950,7 @@
         4: "More costs become controllable over a longer period, such as a lease that can be renegotiated."
       },
       why: "Most costs are influenced by several people, so control is partial. Reports can show uncontrollable items apart, so managers are judged only on what they control.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3d-07", o: "d3d", type: "mc", marks: 2, diff: 2,
@@ -968,11 +968,11 @@
         3: "Revenue ignores the costs the manager also controls."
       },
       why: "Controllable profit includes the revenues and costs the manager can influence and nothing else, so it measures the manager's own performance.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3d-08", o: "d3d", type: "num", marks: 2, diff: 3,
-      stem: "A division's profit after all charges was $95,000. This was after depreciation of $35,000 on assets the divisional manager chose, a head-office charge of $45,000 and an insurance cost of $20,000 set centrally. What is the division's controllable profit? Give your answer to the nearest $.",
+      stem: "A division's profit after all charges was $95,000. The charges included depreciation of $35,000 on equipment the divisional manager chose to buy and can sell, a head-office management charge of $45,000, and an insurance premium of $20,000 negotiated and charged by head office, which the manager cannot influence. What is the division's controllable profit? Give your answer to the nearest $.",
       answer: { value: 160000, dp: 0, unit: "$" },
       steps: [
         "Add back the costs the manager cannot control: $45,000 head-office charge and $20,000 central insurance.",
@@ -980,7 +980,7 @@
         "Controllable profit = $95,000 + $45,000 + $20,000 = $160,000."
       ],
       why: "Controllable profit removes only uncontrollable charges. Depreciation follows the manager's own asset decisions, so it remains.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3d-09", o: "d3d", type: "mc", marks: 2, diff: 2,
@@ -998,7 +998,7 @@
         3: "Spreading it hides the cause and the period it belongs to."
       },
       why: "Splitting the variance into a planning part (the world price change, uncontrollable) and an operational part (the buyer's own performance) judges the buyer only on what was controllable.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3d-10", o: "d3d", type: "mc", marks: 2, diff: 2,
@@ -1016,7 +1016,7 @@
         2: "General inflation is an economic factor outside any manager's control."
       },
       why: "Controllability depends on the period: a lease is fixed until it ends, but its renewal or replacement is then the manager's choice.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3d-11", o: "d3d", type: "mc", marks: 2, diff: 3,
@@ -1029,7 +1029,7 @@
         3: "Statement 1 is right: unfair targets tend to demotivate."
       },
       why: "Being judged on what one cannot influence feels unfair and demotivates. Uncontrollable costs are still reported, separately, so the full cost is seen.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3d-12", o: "d3d", type: "match", marks: 2, diff: 2,
@@ -1043,7 +1043,7 @@
       cols: ["Purchasing manager", "Production manager", "Sales manager", "None of these three"],
       answer: [3, 1, 0, 2],
       why: "Buyers choose suppliers, production organises work and sales sets discounts; factory rent is usually fixed by a lease agreed by senior management.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3d-13", o: "d3d", type: "mc", marks: 2, diff: 2,
@@ -1061,7 +1061,7 @@
         2: "Activity-based costing charges overheads by cost drivers."
       },
       why: "Responsibility accounting builds reports around responsibility centres, each with a manager answerable for the items they control.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3d-14", o: "d3d", type: "mr", marks: 2, diff: 3,
@@ -1080,7 +1080,7 @@
         4: "Selling prices are set by head office, and a cost centre has no sales responsibility."
       },
       why: "Olumide controls how much material and labour time the factory uses, so usage and efficiency variances are his; prices and rates are set elsewhere.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3e-01", o: "d3e", type: "mc", marks: 2, diff: 2,
@@ -1098,7 +1098,7 @@
         2: "Standards support budgets; they do not replace them."
       },
       why: "Where products and prices change fast, standards set once a year soon stop reflecting reality, so variances show the change in conditions rather than performance.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3e-02", o: "d3e", type: "mc", marks: 2, diff: 2,
@@ -1116,7 +1116,7 @@
         3: "Without material production stops; it would not serve the buyer's bonus either."
       },
       why: "Chasing favourable price variances encourages bulk buying for discounts, which builds the inventory a just-in-time system is meant to avoid.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3e-03", o: "d3e", type: "mr", marks: 2, diff: 2,
@@ -1135,7 +1135,7 @@
         4: "Standards are widely used in manufacturing."
       },
       why: "Attainable standards allow for normal waste, while TQM aims at zero defects, and a fixed standard suggests that meeting it is enough, against continuous improvement.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3e-04", o: "d3e", type: "mc", marks: 2, diff: 2,
@@ -1153,7 +1153,7 @@
         3: "Standards do not change by themselves; they need revising."
       },
       why: "Standards imposed without consultation and seen as unreachable are rarely accepted, so staff tend to give up on them and may resent the system.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3e-05", o: "d3e", type: "match", marks: 2, diff: 2,
@@ -1167,7 +1167,7 @@
       cols: ["Budget slack", "Price variance target", "Efficiency or volume target", "Blame culture"],
       answer: [2, 0, 3, 1],
       why: "Managers set easy standards when they help set them, chase price variances with cheap material, chase efficiency or volume with excess output, and protect themselves where variances are used to blame.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3e-06", o: "d3e", type: "mc", marks: 2, diff: 3,
@@ -1185,7 +1185,7 @@
         2: "This would make the overproduction worse."
       },
       why: "A single efficiency measure rewards output whatever the demand. Measures of inventory and customer service balance it, so staff make what is needed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3e-07", o: "d3e", type: "mc", marks: 2, diff: 2,
@@ -1198,7 +1198,7 @@
         3: "Statement 1 is right: frequent revision keeps standards up to date."
       },
       why: "Standards still have a place where work repeats, if they are revised as conditions change and used with other measures.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3e-08", o: "d3e", type: "mc", marks: 2, diff: 2,
@@ -1216,7 +1216,7 @@
         3: "Shared causes, with individual blame, often lead to disputes."
       },
       why: "Managers judged on variances tend to defend themselves; welcoming investigation of everything is not a typical problem, while slack, corner-cutting and blame are.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3e-09", o: "d3e", type: "mr", marks: 2, diff: 2,
@@ -1235,7 +1235,7 @@
         4: "Annual reports would be too late to act on."
       },
       why: "Participation helps acceptance and attainable targets motivate, while non-financial measures balance the cost focus that drives harmful behaviour.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3e-10", o: "d3e", type: "mc", marks: 2, diff: 2,
@@ -1253,7 +1253,7 @@
         3: "Standards are used while a product is made, not after."
       },
       why: "Standard costing controls costs once production runs. When most cost is locked in at design and production runs are short, there is little left for it to control.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3e-11", o: "d3e", type: "match", marks: 2, diff: 2,
@@ -1267,11 +1267,11 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 0],
       why: "Cheap material gives favourable price variances whatever its quality, and a punishing culture leads staff to hide problems. Fixed standards work against continuous improvement, though standards still suit repetitive work.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3e-12", o: "d3e", type: "mc", marks: 2, diff: 3,
-      stem: "Mireille, a cost accountant, finds that a manager who helped set her own standards beats them every month by a wide margin, while output and quality are unchanged. What is the most likely explanation?",
+      stem: "Mireille, a cost accountant, finds that a production manager who helped set his own standards beats them every month by a wide margin, while output and quality are unchanged. What is the most likely explanation?",
       options: [
         "The process itself has improved greatly",
         "The standards contain budgetary slack",
@@ -1284,8 +1284,8 @@
         2: "Ideal standards are almost never beaten.",
         3: "Rising prices would make cost variances adverse, not favourable."
       },
-      why: "A manager who helps set her own targets may make them easy; beating them widely with no change in the process points to slack.",
-      rev: []
+      why: "A manager who helps set his own targets may make them easy; beating them widely with no change in the process points to slack.",
+      rev: ["solve", "fact"]
     },
     {
       id: "d3e-13", o: "d3e", type: "mc", marks: 2, diff: 2,
@@ -1303,7 +1303,7 @@
         3: "Labour rates are not what customers value most."
       },
       why: "Where competition turns on speed and design, cost variances alone miss what matters; non-financial measures of delivery and satisfaction should sit beside them.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3e-14", o: "d3e", type: "mc", marks: 2, diff: 2,
@@ -1316,7 +1316,7 @@
         3: "Learning effects are falls in time per unit as experience grows."
       },
       why: "Managers who expect to be judged harshly against fixed targets protect themselves by making targets easier: budgetary slack.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [
@@ -1336,7 +1336,7 @@
             "Flexed budget profit = $244,800 − $95,000 = $149,800."
           ],
           why: "Revenue and variable costs are flexed to the 7,200 benches made and sold; fixed costs stay at their budgeted totals.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d3-01-2", type: "mc", marks: 2, diff: 2,
@@ -1349,7 +1349,7 @@
             3: "The size is right, but actual profit of $128,000 is below the flexed $149,800: adverse."
           },
           why: "Actual profit $128,000 against flexed $149,800 is $21,800 adverse. The $19,000 favourable result against the fixed budget came only from the extra volume.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d3-01-3", type: "match", marks: 2, diff: 2,
@@ -1358,11 +1358,11 @@
           cols: ["Favourable", "Adverse"],
           answer: [1, 1, 0, 1],
           why: "Flexed: revenue $576,000, materials $158,400, labour $129,600, variable overhead $43,200. Actual revenue is $14,400 lower (A), materials $7,200 higher (A), labour $3,600 lower (F) and variable overhead $1,800 higher (A).",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d3-01-4", type: "num", marks: 2, diff: 3,
-          stem: "What was the division's actual controllable profit, leaving out the head-office charge, which Esme cannot influence? Give your answer to the nearest $.",
+          stem: "Head office measures the division's controllable profit as revenue less materials, labour, variable overhead and local fixed costs: only the head-office charge is excluded. What was the division's actual controllable profit? Give your answer to the nearest $.",
           answer: { value: 166000, dp: 0, unit: "$" },
           steps: [
             "Actual profit after all charges = $128,000.",
@@ -1370,7 +1370,7 @@
             "Controllable profit = $128,000 + $38,000 = $166,000."
           ],
           why: "Controllable profit deducts only the costs the manager can influence: variable costs and the local fixed costs she sets.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d3-01-5", type: "mr", marks: 2, diff: 3,
@@ -1389,10 +1389,10 @@
             4: "A flexed budget keeps fixed items at budget; actual charges are compared with it."
           },
           why: "The fixed budget comparison mixed volume with performance, and the controllability principle excludes items set by head office, such as selling prices and its own charge.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     }
   ]
 };

@@ -9,7 +9,7 @@
         { h: "When the split applies", t: "Only when two or more materials **can be substituted** for each other in a process, such as flours in bread or chemicals in a paint. If the recipe cannot change, there is no mix to analyse." },
         { h: "Actual input in standard mix", t: "Take the **total actual input** and share it in the **standard proportions**. This is what the input would have been had the standard blend been kept." },
         { h: "Mix variance", t: "For each material: (actual input in standard mix − actual input) x **standard price**, then add up. Using more of a **cheaper** material than standard gives a favourable mix variance." },
-        { h: "Yield variance", t: "(Standard output from the actual total input − actual output) turned round as (actual output − standard output) x **standard cost per unit of output**. Less output than the input should give is adverse." },
+        { h: "Yield variance", t: "(Actual output − standard output from the actual total input) x **standard cost per unit of output**. Less output than the input should give is adverse." },
         { h: "Standard cost per unit of output", t: "Standard cost of a standard batch ÷ the **standard output** of that batch. Never use the cost per kg of **input** for the yield variance on output." },
         { h: "Causes of mix variances", t: "A deliberate change of recipe to save cost, a **shortage** of one material, a price change making another cheaper, or poor control of the blend on the line." },
         { h: "Causes of yield variances", t: "The **mix** itself (a cheaper blend often gives less or worse output), the **quality** of materials bought, operator skill, machine condition and process losses." },
@@ -33,16 +33,16 @@
         { t: "Actual input in standard mix", d: "The total actual quantity of materials used, shared out in the standard proportions." }
       ],
       example: {
-        scenario: "Ossery Ltd makes a dough. A standard batch is 6 kg of flour A at $4 a kg and 4 kg of flour B at $9 a kg: 10 kg of input giving 8 kg of dough. In May it used 3,300 kg of A and 1,700 kg of B and made 3,900 kg of dough.",
+        scenario: "Ossery Ltd makes a dough. A standard batch is 7 kg of flour A at $3 a kg and 3 kg of flour B at $8 a kg: 10 kg of input giving 9 kg of dough. In May it used 4,400 kg of A and 1,600 kg of B and made 5,300 kg of dough.",
         steps: [
-          "Total actual input = 3,300 + 1,700 = 5,000 kg; in standard mix that is 3,000 kg of A and 2,000 kg of B.",
-          "Mix variance on A = (3,000 − 3,300) x $4 = $1,200 (A); on B = (2,000 − 1,700) x $9 = $2,700 (F).",
-          "Total mix variance = $2,700 − $1,200 = $1,500 (F): more of the cheaper flour was used.",
-          "Standard cost of a batch = 6 x $4 + 4 x $9 = $60; per kg of dough = $60 ÷ 8 = $7.50.",
-          "Standard output from 5,000 kg = 5,000 x 8 ÷ 10 = 4,000 kg; actual output was 3,900 kg.",
-          "Yield variance = (3,900 − 4,000) x $7.50 = $750 (A)."
+          "Total actual input = 4,400 + 1,600 = 6,000 kg; in standard mix that is 4,200 kg of A and 1,800 kg of B.",
+          "Mix variance on A = (4,200 − 4,400) x $3 = $600 (A); on B = (1,800 − 1,600) x $8 = $1,600 (F).",
+          "Total mix variance = $1,600 − $600 = $1,000 (F): more of the cheaper flour was used.",
+          "Standard cost of a batch = 7 x $3 + 3 x $8 = $45; per kg of dough = $45 ÷ 9 = $5.",
+          "Standard output from 6,000 kg = 6,000 x 9 ÷ 10 = 5,400 kg; actual output was 5,300 kg.",
+          "Yield variance = (5,300 − 5,400) x $5 = $500 (A)."
         ],
-        answer: "Mix variance $1,500 (F) and yield variance $750 (A): the cheaper blend saved more than the output it lost, a net usage variance of $750 (F)."
+        answer: "Mix variance $1,000 (F) and yield variance $500 (A): the cheaper blend saved more than the output it lost, a net usage variance of $500 (F)."
       },
       traps: [
         { wrong: "Value the mix variance at actual prices.", right: "Mix and yield use standard prices; price differences belong in the price variance." },
@@ -125,16 +125,16 @@
         { t: "Standard quantity for actual output", d: "The material the actual output should have used under the standard recipe and yield." }
       ],
       example: {
-        scenario: "Tavish Ltd's standard batch is 3 kg of material X at $7 and 2 kg of Y at $12, giving 4 kg of output. In June it used 7,700 kg of X and 4,300 kg of Y and made 9,800 kg of output.",
+        scenario: "Tavish Ltd's standard batch is 4 kg of material X at $5 and 1 kg of Y at $15, giving 4 kg of output. In June it used 8,300 kg of X and 1,700 kg of Y and made 8,100 kg of output.",
         steps: [
-          "Standard quantity for 9,800 kg of output: X = 9,800 ÷ 4 x 3 = 7,350 kg; Y = 9,800 ÷ 4 x 2 = 4,900 kg.",
-          "Usage: X (7,350 − 7,700) x $7 = $2,450 (A); Y (4,900 − 4,300) x $12 = $7,200 (F); total $4,750 (F).",
-          "Actual input 12,000 kg in standard mix: X 7,200 kg, Y 4,800 kg.",
-          "Mix: X (7,200 − 7,700) x $7 = $3,500 (A); Y (4,800 − 4,300) x $12 = $6,000 (F); total $2,500 (F).",
-          "Standard output from 12,000 kg = 9,600 kg; cost per kg of output = $45 ÷ 4 = $11.25.",
-          "Yield = (9,800 − 9,600) x $11.25 = $2,250 (F)."
+          "Standard quantity for 8,100 kg of output (2,025 batches): X = 2,025 x 4 = 8,100 kg; Y = 2,025 x 1 = 2,025 kg.",
+          "Usage: X (8,100 − 8,300) x $5 = $1,000 (A); Y (2,025 − 1,700) x $15 = $4,875 (F); total $3,875 (F).",
+          "Actual input 10,000 kg in standard mix: X 8,000 kg, Y 2,000 kg.",
+          "Mix: X (8,000 − 8,300) x $5 = $1,500 (A); Y (2,000 − 1,700) x $15 = $4,500 (F); total $3,000 (F).",
+          "Standard output from 10,000 kg = 8,000 kg; cost per kg of output = $35 ÷ 4 = $8.75.",
+          "Yield = (8,100 − 8,000) x $8.75 = $875 (F)."
         ],
-        answer: "Mix $2,500 (F) + yield $2,250 (F) = usage $4,750 (F)."
+        answer: "Mix $3,000 (F) + yield $875 (F) = usage $3,875 (F)."
       },
       traps: [
         { wrong: "Mix plus yield equals the total material cost variance.", right: "They make up the usage variance; the price variance is separate." },
@@ -205,7 +205,7 @@
         "Total mix variance = $2,700 − $1,200 = $1,500 (F)."
       ],
       why: "The mix variance compares the actual total input in the standard proportions with the actual input of each material, at standard prices. More of the cheaper powder was used, so it is favourable.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d4a-02", o: "d4a", type: "mc", marks: 2, diff: 2,
@@ -218,7 +218,7 @@
         3: "This values the 125 kg of extra input at the cost per kg of output; input shortfalls take the input cost."
       },
       why: "Standard output from 5,000 kg = 4,000 kg. The shortfall of 100 kg is valued at the standard cost per kg of output, $60 ÷ 8 = $7.50: $750, adverse because output was below standard.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d4a-03", o: "d4a", type: "num", marks: 2, diff: 2,
@@ -234,7 +234,7 @@
         "Total = $1,500 + $600 − $500 = $1,600 (A)."
       ],
       why: "The actual blend held more of the dearer liquids and less of the cheapest than the standard mix, so at standard prices it cost $1,600 more: an adverse mix variance.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d4a-04", o: "d4a", type: "num", marks: 2, diff: 2,
@@ -247,7 +247,7 @@
         "Yield variance = 100 x $9 = $900 (F)."
       ],
       why: "The yield variance values the difference between actual output and the standard output of the actual input at the standard cost per unit of output. More output than expected is favourable.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d4a-05", o: "d4a", type: "mc", marks: 2, diff: 2,
@@ -265,16 +265,16 @@
         3: "A change of recipe usually changes the output it gives; a nil yield variance is unlikely."
       },
       why: "A blend with more of the cheaper material gives a favourable mix variance. The substitute grain usually yields less, so the yield variance is likely to be adverse.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d4a-06", o: "d4a", type: "match", marks: 2, diff: 2,
-      stem: "Selby Ltd's standard batch is 50 kg of M1 at $2.40, 30 kg of M2 at $4 and 20 kg of M3 at $6.50, giving 85 kg of output. In a month it used 10,400 kg of M1, 6,500 kg of M2 and 3,100 kg of M3 and made 16,830 kg. Is each variance favourable or adverse?",
+      stem: "Selby Ltd's standard batch is 50 kg of M1 at $3, 30 kg of M2 at $5 and 20 kg of M3 at $8, giving 92 kg of output. In a month it used 9,900 kg of M1, 6,500 kg of M2 and 3,600 kg of M3 and made 18,100 kg. Is each variance favourable or adverse?",
       rows: ["Total material mix variance", "Material yield variance", "Total material usage variance"],
       cols: ["Favourable", "Adverse"],
-      answer: [0, 1, 0],
-      why: "In the standard mix the 20,000 kg would be 10,000, 6,000 and 4,000 kg; using 900 kg less of the dearest M3 makes the mix $2,890 (F). Standard output is 17,000 kg, so the yield is $740 (A), and usage is $2,150 (F).",
-      rev: []
+      answer: [0, 1, 1],
+      why: "In the standard mix the 20,000 kg would be 10,000, 6,000 and 4,000 kg; using 400 kg less of the dearest, M3, makes the mix $1,000 (F). Standard output is 18,400 kg at $5 a kg ($460 ÷ 92), so the yield is $1,500 (A), and usage is $500 (A).",
+      rev: ["fact"]
     },
     {
       id: "d4a-07", o: "d4a", type: "num", marks: 2, diff: 3,
@@ -287,21 +287,21 @@
         "Yield variance = 240 x $5.625 = $1,350 (F)."
       ],
       why: "Output measured in cartons is valued at the standard cost per carton. The input should have given 9,600 cartons; 240 more is a favourable yield variance.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d4a-08", o: "d4a", type: "mc", marks: 2, diff: 3,
       stem: "Using the data below for Arvane Ltd, what is the total material mix variance?",
       table: { caption: "Arvane Ltd: standard batch of 10 kg (9 kg of output) and actual month", head: ["Material", "Standard kg per batch", "Standard price", "Actual kg", "Actual price"], rows: [["R", 4, "$5.00", "3,800", "$5.20"], ["S", 4, "$3.00", "4,300", "$2.90"], ["T", 2, "$11.00", "1,900", "$11.50"]] },
-      options: ["$1,200 (A)", "$1,320 (F)", "$1,200 (F)", "$960 (A)"],
+      options: ["$1,200 (A)", "$1,320 (F)", "$1,200 (F)", "$3,000 (F)"],
       answer: 2,
       wrong: {
         0: "The size is right, but the blend moved away from the dearest material, T, so it cost less: favourable.",
         1: "This values the quantity differences at actual prices; the mix variance uses standard prices.",
-        3: "This compares actual input with the standard quantity for actual output: that is the usage variance."
+        3: "This adds the three variances as if all were favourable; S's $900 is adverse."
       },
       why: "Actual input of 10,000 kg in standard mix is 4,000, 4,000 and 2,000 kg. At standard prices: R $1,000 (F), S $900 (A), T $1,100 (F): $1,200 (F) in total.",
-      rev: []
+      rev: ["fact"]
     },
     {
       id: "d4a-09", o: "d4a", type: "mr", marks: 2, diff: 2,
@@ -320,7 +320,7 @@
         4: "Waste of whole batches lowers output from the input: a yield problem, not a change of blend."
       },
       why: "An adverse mix variance means the blend held more of the dearer material than standard. A shortage of the cheap one, or a deliberate move to a richer recipe, both do that.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d4a-10", o: "d4a", type: "mc", marks: 2, diff: 2,
@@ -333,7 +333,7 @@
         3: "Both statements describe the variances as PM teaches them."
       },
       why: "Mix analysis needs materials that can replace each other, otherwise the blend cannot change. The yield variance values extra or lost output at the standard cost per unit of output.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d4a-11", o: "d4a", type: "num", marks: 2, diff: 1,
@@ -344,7 +344,7 @@
         "7,400 x 30% = 2,220 kg."
       ],
       why: "The actual total input is shared in the standard proportions; B's standard share is 30%, so its quantity in the standard mix is 2,220 kg.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d4a-12", o: "d4a", type: "mc", marks: 2, diff: 2,
@@ -362,7 +362,7 @@
         2: "Output above standard would make the yield variance favourable, not adverse."
       },
       why: "A favourable mix variance means more of the cheaper material was used. Cheaper blends often give less output, which shows as an adverse yield variance.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d4a-13", o: "d4a", type: "num", marks: 2, diff: 3,
@@ -374,7 +374,7 @@
         "Actual output = 5,400 − 150 = 5,250 kg."
       ],
       why: "The yield variance is the output shortfall times the standard cost per kg of output; dividing back gives a shortfall of 150 kg below the 5,400 kg standard.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d4a-14", o: "d4a", type: "match", marks: 2, diff: 2,
@@ -388,7 +388,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "Mix compares actual input in standard mix with the actual mix. Yield, output against input, applies with one material too. Both use standard prices, and a cheaper mix may hurt yield and quality.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d4a-15", o: "d4a", type: "mc", marks: 2, diff: 2,
@@ -406,7 +406,7 @@
         3: "A cheap batch gives a favourable price variance, not an adverse one."
       },
       why: "Poor material lowers the output the input gives, which is the yield variance. Here the cause lies with purchasing, though the variance appears in production.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d4a-16", o: "d4a", type: "num", marks: 2, diff: 3,
@@ -422,7 +422,7 @@
         "Total = $5,850 − $960 − $2,000 = $2,890 (F)."
       ],
       why: "Using 900 kg less of the dearest material, Colour, more than offsets the extra Base and Filler, so at standard prices the blend cost less: favourable.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d4b-01", o: "d4b", type: "mr", marks: 2, diff: 2,
@@ -441,7 +441,7 @@
         4: "The standard price of cocoa is set in advance; using less does not change it."
       },
       why: "A cheaper recipe that changes the product's quality is likely to show in complaints and, if customers buy less, in an adverse sales volume variance.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d4b-02", o: "d4b", type: "mc", marks: 2, diff: 2,
@@ -459,7 +459,7 @@
         2: "Nothing in a material-variance bonus rewards passing on quality news."
       },
       why: "A measure that rewards one variance invites managers to improve it at the expense of things it ignores, such as quality, yield and sales.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d4b-03", o: "d4b", type: "mc", marks: 2, diff: 3,
@@ -470,10 +470,10 @@
       wrong: {
         0: "This nets mix and yield only and leaves out the discounts customers were given.",
         2: "This treats the favourable mix variance as adverse, adding all three together.",
-        3: "This treats the adverse yield variance as favourable."
+        3: "This leaves out the adverse yield variance."
       },
       why: "Net effect = $4,000 − $1,500 − $3,000 = $500 adverse. The saving on the blend was more than lost in yield and lower prices.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d4b-04", o: "d4b", type: "match", marks: 2, diff: 2,
@@ -487,7 +487,7 @@
       cols: ["Labour efficiency", "Material yield", "Sales price", "Sales volume"],
       answer: [2, 0, 3, 1],
       why: "Slower processing shows in labour efficiency; less output from input is yield; lower prices are the sales price variance; fewer units sold is the sales volume variance.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d4b-05", o: "d4b", type: "mc", marks: 2, diff: 2,
@@ -505,7 +505,7 @@
         2: "Lower quality tends to bring more returns."
       },
       why: "A cheaper mix is more likely to lower quality and so the price customers will pay, not raise it. Rejects, returns and a favourable mix variance are all likely.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d4b-06", o: "d4b", type: "mc", marks: 2, diff: 3,
@@ -523,7 +523,7 @@
         3: "This adds the adverse mix variance as if it were a gain."
       },
       why: "Net effect = −$6,000 + $2,500 + $5,000 = $1,500 favourable, before the saving from fewer rejects. A richer mix can pay for itself through yield, quality and price.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d4b-07", o: "d4b", type: "mr", marks: 2, diff: 2,
@@ -542,7 +542,7 @@
         4: "The age of the standard matters for revising it, not for whether the change is wise."
       },
       why: "The saving on the blend must be weighed against any loss of yield and any harm to quality, prices and demand.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d4b-08", o: "d4b", type: "mc", marks: 2, diff: 2,
@@ -560,7 +560,7 @@
         3: "The saving came from a production decision, not from buying."
       },
       why: "When a new recipe is permanent, the standard should change so later variances measure performance against what is now expected.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d4b-09", o: "d4b", type: "match", marks: 2, diff: 2,
@@ -574,7 +574,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 0],
       why: "Cheaper blends often yield less. A richer mix may still pay through yield, quality and price. Returns and lost customers come later, and harder-to-work blends slow labour.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d4b-10", o: "d4b", type: "mc", marks: 2, diff: 2,
@@ -592,7 +592,7 @@
         2: "The volume variance concerns overhead absorption, not quality."
       },
       why: "Quality is seen by customers: complaints and returns are direct, non-financial signs of it, which material variances do not show.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d4b-11", o: "d4b", type: "mc", marks: 2, diff: 3,
@@ -605,7 +605,7 @@
         3: "Both describe real problems of interdependent variances."
       },
       why: "Variances are interdependent: a production decision can save material cost but cause adverse sales variances, so judging each manager on one variance can be unfair and harmful.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d4b-12", o: "d4b", type: "mc", marks: 2, diff: 2,
@@ -623,7 +623,7 @@
         3: "Fixed overhead spending does not depend on how fast machines run."
       },
       why: "Slower running takes more hours for the output, and variable overhead charged per hour then shows an adverse efficiency variance, as does labour efficiency.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d4b-13", o: "d4b", type: "mr", marks: 2, diff: 2,
@@ -642,7 +642,7 @@
         4: "Administration overhead is not affected by a production recipe."
       },
       why: "Quality measures inside the factory and from customers show the costs of a mix change that material variances miss, giving a fairer and fuller view.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d4b-14", o: "d4b", type: "mc", marks: 2, diff: 2,
@@ -660,7 +660,7 @@
         3: "Yield can still be measured with any blend."
       },
       why: "Where quality is what the customer pays for, a cheaper blend risks price, volume and the brand, which can far exceed the material saving.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d4c-01", o: "d4c", type: "num", marks: 2, diff: 1,
@@ -671,7 +671,7 @@
         "$2,300 favourable − $3,100 adverse = $800 net adverse."
       ],
       why: "The usage variance at standard prices is the sum of the mix and yield variances; netting favourable against adverse leaves $800 adverse.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d4c-02", o: "d4c", type: "mc", marks: 2, diff: 2,
@@ -684,7 +684,7 @@
         3: "This takes the difference and reverses its direction."
       },
       why: "Yield = usage − mix = (−$4,200) − (+$1,500) = −$5,700, so $5,700 adverse.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d4c-03", o: "d4c", type: "num", marks: 2, diff: 2,
@@ -699,7 +699,7 @@
         "Usage = $7,200 − $2,450 = $4,750 (F)."
       ],
       why: "Usage compares the standard quantity for the actual output with the actual quantity, at standard prices. It equals mix $2,500 (F) plus yield $2,250 (F).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d4c-04", o: "d4c", type: "mc", marks: 2, diff: 2,
@@ -717,7 +717,7 @@
         2: "The mix variance uses actual input, not budgeted output."
       },
       why: "All three variances value quantity differences at standard prices, and the actual input in standard mix links them, so mix plus yield equals usage.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d4c-05", o: "d4c", type: "match", marks: 2, diff: 2,
@@ -730,7 +730,7 @@
       cols: ["Mix", "Yield", "Usage"],
       answer: [1, 0, 2],
       why: "The middle quantity, actual input in standard mix, splits usage: from standard to it is yield, and from it to actual is mix.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d4c-06", o: "d4c", type: "mc", marks: 2, diff: 1,
@@ -748,7 +748,7 @@
         3: "Yield must carry the whole usage variance, in the same direction: adverse."
       },
       why: "A single material has no mix, so the mix variance is nil and the whole usage variance is a yield variance.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d4c-07", o: "d4c", type: "num", marks: 2, diff: 2,
@@ -761,7 +761,7 @@
         "Yield = 90 x $78 ÷ 9 = $780 (F)."
       ],
       why: "Extra output over the standard yield of the actual input, at the standard cost per kg of output, is a favourable yield variance. With mix $1,800 (F) it makes usage $2,580 (F).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d4c-08", o: "d4c", type: "mr", marks: 2, diff: 2,
@@ -780,7 +780,7 @@
         4: "A nil yield still leaves the mix variance, so usage need not be nil."
       },
       why: "The usage variance compares the standard quantity for the actual output with actual input at standard prices, and where materials can be swapped it splits into mix and yield.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d4c-09", o: "d4c", type: "mc", marks: 2, diff: 3,
@@ -798,18 +798,18 @@
         2: "Nothing in the split tests whether standard prices were right."
       },
       why: "A small adverse usage variance hides two large effects: a favourable mix (a cheaper blend) and an adverse yield (less output). The split shows the trade-off.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d4c-10", o: "d4c", type: "num", marks: 2, diff: 2,
-      stem: "A standard batch uses 8 kg of material E and 2 kg of material F to give 9 kg of output. Actual output in a month was 4,590 kg. What is the standard quantity of material E for the actual output? Give your answer in kg, to the nearest kg.",
-      answer: { value: 4080, dp: 0, unit: "kg" },
+      stem: "A standard batch uses 6 kg of material G and 3 kg of material H to give 8 kg of output. Actual output in a month was 5,240 kg. What is the standard quantity of material G for the actual output? Give your answer in kg, to the nearest kg.",
+      answer: { value: 3930, dp: 0, unit: "kg" },
       steps: [
-        "Batches needed for 4,590 kg of output = 4,590 ÷ 9 = 510.",
-        "Standard quantity of E = 510 x 8 = 4,080 kg."
+        "Batches needed for 5,240 kg of output = 5,240 ÷ 8 = 655.",
+        "Standard quantity of G = 655 x 6 = 3,930 kg."
       ],
       why: "The standard quantity for actual output scales the standard batch to the output actually made; it is the starting point of the usage and yield variances.",
-      rev: []
+      rev: ["fact"]
     },
     {
       id: "d4c-11", o: "d4c", type: "mc", marks: 2, diff: 2,
@@ -822,7 +822,7 @@
         3: "Both follow from the way the variances are built."
       },
       why: "The total material cost variance is price plus usage, and usage splits into mix and yield, so both statements are true.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d4c-12", o: "d4c", type: "mc", marks: 2, diff: 2,
@@ -840,7 +840,7 @@
         3: "A large adverse mix variance is significant and needs investigating."
       },
       why: "Almost all the adverse usage is mix: a dearer blend than standard, with a slight gain in yield. That points to why the blend changed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d4c-13", o: "d4c", type: "match", marks: 2, diff: 2,
@@ -849,7 +849,7 @@
       cols: ["$2,000 (F)", "$2,000 (A)", "$1,500 (A)", "$1,500 (F)"],
       answer: [1, 2, 0],
       why: "Usage is mix plus yield, netting favourable against adverse: +1,000 − 3,000 = 2,000 (A); −2,500 + 1,000 = 1,500 (A); +1,200 + 800 = 2,000 (F).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d4d-01", o: "d4d", type: "mc", marks: 2, diff: 2,
@@ -867,7 +867,7 @@
         2: "Ideal standards change the target too, and are rarely met."
       },
       why: "The problem is timing: monitoring yield as batches run lets staff act within minutes rather than weeks.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d4d-02", o: "d4d", type: "match", marks: 2, diff: 2,
@@ -881,7 +881,7 @@
       cols: ["Supplier quality agreements", "Preventive maintenance", "Training and set procedures", "Quality circles"],
       answer: [1, 3, 0, 2],
       why: "Controls should fit causes: input quality through suppliers, breakdowns through maintenance, inconsistent work through training and procedures, recurring faults through staff-led improvement groups.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d4d-03", o: "d4d", type: "mr", marks: 2, diff: 2,
@@ -900,7 +900,7 @@
         4: "Material variances are mostly used in manufacturing."
       },
       why: "Variances come late and are measured in money against cost standards, so they miss quality and give no chance to correct a batch while it runs.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d4d-04", o: "d4d", type: "mc", marks: 2, diff: 2,
@@ -918,7 +918,7 @@
         3: "Zero-based budgeting is a way of building a budget from nothing."
       },
       why: "Statistical process control plots readings on control charts with limits and triggers action when the process drifts outside them.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d4d-05", o: "d4d", type: "num", marks: 2, diff: 1,
@@ -929,7 +929,7 @@
         "Reject rate = 240 ÷ 4,800 x 100 = 5.0%."
       ],
       why: "A reject rate is rejects divided by total output; tracked daily or weekly it is a quick non-financial control on quality.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d4d-06", o: "d4d", type: "mc", marks: 2, diff: 2,
@@ -947,7 +947,7 @@
         3: "TQM aims at continuous improvement towards zero defects, not a fixed accepted level."
       },
       why: "TQM stresses prevention, right first time and continuous improvement, with every member of staff responsible for quality.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d4d-07", o: "d4d", type: "mc", marks: 2, diff: 3,
@@ -965,7 +965,7 @@
         3: "The blend is not the cause; the supplier's material is."
       },
       why: "Controls should target the cause found. Poor yield from one supplier's material calls for control of input quality: testing deliveries and agreeing a specification, or changing supplier.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d4d-08", o: "d4d", type: "match", marks: 2, diff: 2,
@@ -979,7 +979,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Physical measures are quick to produce. Finding faults at the end costs more than preventing them. Fewer breakdowns mean fewer spoilt batches. Controls have costs and must be justified by benefits.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d4d-09", o: "d4d", type: "mc", marks: 2, diff: 2,
@@ -997,7 +997,7 @@
         2: "Sampling is a way of checking output, not of improving the process."
       },
       why: "Kaizen is continuous improvement through many small changes, often suggested by the staff who do the work.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d4d-10", o: "d4d", type: "mr", marks: 2, diff: 2,
@@ -1016,7 +1016,7 @@
         4: "The rate paid to staff does not show product quality."
       },
       why: "Quick, physical measures of the product itself, such as rejects and taste tests, show a fall in quality long before money variances or customers do.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d4d-11", o: "d4d", type: "mc", marks: 2, diff: 2,
@@ -1029,7 +1029,7 @@
         3: "Statement 1 is right: physical measures sit closer to causes."
       },
       why: "Physical measures such as downtime or rejects point to causes quickly, but managers still need variances to see the financial effect; the two complement each other.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d4d-12", o: "d4d", type: "mc", marks: 2, diff: 3,
@@ -1047,7 +1047,7 @@
         3: "Training in each procedure suits varied, changing work."
       },
       why: "Fixed standards suit long runs of the same recipe. With short runs and changing recipes they soon go out of date, so other controls are more useful.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d4d-13", o: "d4d", type: "mc", marks: 2, diff: 2,
@@ -1065,7 +1065,7 @@
         2: "Investigation looks into a firm's own variances against its own standards."
       },
       why: "Benchmarking compares performance with the best of other processes or firms, showing what yield and waste levels can be achieved.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [
@@ -1087,7 +1087,7 @@
             "Total = $4,000 − $1,500 = $2,500 (F)."
           ],
           why: "The mix variance values the difference between actual input in the standard mix and the actual mix at standard prices. Swapping dearer Protein for cheaper Grain makes it favourable.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d4-01-2", type: "mc", marks: 2, diff: 2,
@@ -1100,7 +1100,7 @@
             3: "This values the 800 kg of extra input at the cost per kg of output; a shortfall of output takes the output cost."
           },
           why: "Standard output from 20,000 kg = 18,000 kg; actual 17,280 kg, 720 kg short. Standard cost per kg of feed = $270 ÷ 90 = $3: 720 x $3 = $2,160 (A).",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d4-01-3", type: "match", marks: 2, diff: 2,
@@ -1109,12 +1109,12 @@
             "The material usage variance is favourable.",
             "The usage variance equals the mix variance plus the yield variance.",
             "The mix variance is valued at the prices actually paid.",
-            "The shortage of Protein was a cause outside the production manager's control."
+            "The shortage of Protein arose from supply, not from a decision by Tobias."
           ],
           cols: ["True", "False"],
           answer: [0, 0, 1, 0],
           why: "Usage = mix $2,500 (F) + yield $2,160 (A) = $340 (F), all at standard prices. Mix uses standard prices, not those paid. The shortage came from supply, not from Tobias.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d4-01-4", type: "mr", marks: 2, diff: 2,
@@ -1133,7 +1133,7 @@
             4: "Poorer feed and complaints are more likely to cut sales volume."
           },
           why: "Lower quality feed that slows animals' growth is likely to cost orders and lead to discounts or credits for unhappy customers.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d4-01-5", type: "mc", marks: 2, diff: 3,
@@ -1151,10 +1151,10 @@
             3: "The change is in the recipe, so it is the mix and yield that need revising."
           },
           why: "A long-lasting change outside management's control is a reason to revise the standard, so that variances again measure operating performance against what can be achieved.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   cr: [
@@ -1191,7 +1191,7 @@
             "Total price variance = $2,900 + $2,750 − $2,900 = $2,750 (A)."
           ],
           why: "The price variance compares what the actual quantity should have cost at standard prices with what it did cost.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "cr-d4-01-2", type: "fill", marks: 6, diff: 2, unit: "$",
@@ -1213,7 +1213,7 @@
             "Check: standard cost of the actual output = 85,500 x $4 = $342,000; actual quantities at standard prices = $69,600 + $110,000 + $130,500 = $310,100; usage = $31,900 (F) = mix $49,900 (F) + yield $18,000 (A)."
           ],
           why: "The mix variance compares the actual input in the standard mix with the actual mix at standard prices; the yield variance values the output shortfall against the standard yield at the standard cost per litre of output.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "cr-d4-01-3", type: "write", marks: 5, diff: 2,
@@ -1226,10 +1226,12 @@
             { p: "Other possible causes of poor yield should be checked: quality of the filler bought at short notice, machine problems or operator error under a new manager.", m: 1 },
             { p: "The two variances are linked: the mix change saved $49,900 but lost $18,000 of output, a net favourable usage variance of $31,900, which on its own overstates the benefit.", m: 1 },
             { p: "Hana's adverse price variance on filler partly results from Dario's decision, as buying more filler at short notice raised its price; the cause lies in production, so she should not be blamed for it in full.", m: 1 },
-            { p: "The favourable resin price variance ($2,900) is Hana's and needs its own explanation, such as a supplier discount or a fall in the market price; it does not come from the mix.", m: 1 }
+            { p: "The favourable resin price variance ($2,900) is Hana's and needs its own explanation, such as a supplier discount or a fall in the market price; it is not an obvious result of the mix change.", m: 1 },
+            { p: "The quality results support the blend as the cause of the poor yield: 14 of the 40 batches tested (35%) were below the thickness specification in the same month.", m: 1 },
+            { p: "Dario's bonus of 10% of the net favourable material variances (about $2,915 on $29,150) gives him a reason to favour a cheap mix, so his explanation that the paint is 'just as good' should be tested, not accepted.", m: 1 }
           ],
           model: "The mix variance of $49,900 favourable shows that, valued at standard prices, the blend Dario used cost far less than the standard blend. He used 8,000 litres more filler than the standard mix of the 100,000 litres used, at $1.20 a litre, and 5,500 litres less resin, the dearest ingredient at $9.00. The cause is his deliberate change of recipe, so this variance is within his control and he is responsible for it.\n\nThe yield variance of $18,000 adverse shows that the 100,000 litres put into the process gave only 85,500 litres of paint, 4,500 litres less than the 90,000 litres the standard yield expects. The most likely cause is the new blend itself: with more filler and less resin, more is lost in mixing and filtering. Other causes should be checked, such as the quality of the filler bought at short notice, machine faults or operator errors under a new manager. If the blend is the cause, the yield variance is also Dario's responsibility.\n\nThe two variances must be read together: the saving on the blend is partly lost in output, leaving a net favourable usage variance of $31,900, which itself ignores the quality costs. Hana's adverse filler price variance of $2,900 arose partly because extra filler had to be bought at short notice because of Dario's change, so she should not carry the full blame for it.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "cr-d4-01-4", type: "write", marks: 5, diff: 3,
@@ -1243,13 +1245,15 @@
             { p: "Dario's bonus on material variances alone encourages cheap mixes whatever the quality; it should include quality measures such as yield %, batches within specification and complaints, or be based on overall contribution.", m: 1 },
             { p: "Recipe changes should need approval after trials, with the quality team signing off before a new blend is used.", m: 1 },
             { p: "Non-financial measures reported daily (thickness tests per batch, yield %, rejects) would show problems sooner than monthly variances.", m: 1 },
-            { p: "Statistical process control charts on thickness, or real-time monitoring of the blend, would stop poor batches before they are finished; TQM ideas such as right first time and quality circles support this.", m: 1 }
+            { p: "Statistical process control charts on thickness, or real-time monitoring of the blend, would stop poor batches before they are finished; TQM ideas such as right first time and quality circles support this.", m: 1 },
+            { p: "Each batch could be tested and released only when it meets the specification, with supplier quality checks on ingredients bought at short notice and preventive maintenance of mixers and filters.", m: 1 },
+            { p: "If trials find a cheaper blend that meets the specification, the standard mix and yield should be revised to it, so that later variances measure performance fairly.", m: 1 }
           ],
-          model: "On the material figures alone, the new blend looks a success: mix and yield together give a favourable usage variance of $31,900, and even after the adverse price variances the total material variance is about $29,150 favourable. But the quality figures tell a different story. Fourteen of the 40 batches tested, 35%, were below the thickness specification, complaints rose from about 5 to 38 in the month, all about needing a second coat, and one large merchant wants a 4% discount before it will buy again. Quillfern's brand rests on one-coat cover, so the cheaper blend attacks the very thing customers pay for. The costs of lower prices, lost orders and a weaker brand will appear later, in sales variances and lost customers, not in October's material variances, and could easily exceed the saving. Unless trials show a blend that saves cost and still meets the specification, Quillfern should return to the standard blend.\n\nThe problem is partly caused by how Dario is measured. A bonus on material variances alone rewards a cheaper mix whatever it does to quality. His targets should include quality measures, such as yield %, the share of batches within specification and complaints, or be based on the product's overall contribution. Recipe changes should need approval after a trial, with the quality team's sign-off.\n\nQuillfern could also control the process more directly: thickness tests on every batch reported daily, yield and reject rates tracked by shift, statistical process control charts that flag a batch outside its limits, and TQM practices such as right first time and quality circles, so problems are caught on the line rather than a month later by customers.",
-          rev: []
+          model: "On the material figures alone, the new blend looks a success: mix and yield together give a favourable usage variance of $31,900, and even after the adverse price variances the total material variance is about $29,150 favourable. But the quality figures tell a different story. Fourteen of the 40 batches tested, 35%, were below the thickness specification, complaints rose from about 5 to 38 in the month, all about needing a second coat, and one large merchant wants a 4% discount before it will buy again. Quillfern's brand rests on one-coat cover, so the cheaper blend attacks the very thing customers pay for. The costs of lower prices, lost orders and a weaker brand will appear later, in sales variances and lost customers, not in October's material variances, and could easily exceed the saving. Unless trials show a blend that saves cost and still meets the specification, Quillfern should return to the standard blend.\n\nThe problem is partly caused by how Dario is measured. A bonus on material variances alone rewards a cheaper mix whatever it does to quality. His targets should include quality measures, such as yield %, the share of batches within specification and complaints, or be based on the product's overall contribution. Recipe changes should need approval after a trial, with the quality team's sign-off, and if a cheaper blend does pass its trials the standard should be revised to it.\n\nQuillfern could also control the process more directly: thickness tests on every batch reported daily, yield and reject rates tracked by shift, statistical process control charts that flag a batch outside its limits, and TQM practices such as right first time and quality circles, so problems are caught on the line rather than a month later by customers.",
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     }
   ]
 };
