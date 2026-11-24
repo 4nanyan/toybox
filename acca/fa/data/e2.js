@@ -831,7 +831,7 @@
       cols: ["True","False"],
       answer: [0,0,0,0],
       why: "All four are true. The control account summarises the supplier accounts: credit purchases are credited, payments and returns debited, and agreeing it with the list of balances helps find errors.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
 

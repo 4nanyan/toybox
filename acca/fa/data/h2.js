@@ -507,7 +507,7 @@
       cols: ["True","False"],
       answer: [0,0,0,0],
       why: "All four are true. Under the equity method the associate is one line in each statement: the investment, which includes any goodwill, and the share of profit after tax. Dividends received are a return of part of that share.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h2b-18", o: "h2b", type: "mc", marks: 2, diff: 2,
@@ -521,7 +521,7 @@
       answer: 0,
       wrong: { 1: "This adds all of Quay's post-acquisition profit; only Penarth's 30% share is added.", 2: "Goodwill on an associate is not shown on its own: it stays inside the single investment figure.", 3: "Goodwill on an associate is not added to intangible assets, and the investment must include the share of post-acquisition profits." },
       why: "The investment is cost plus the share of post-acquisition retained earnings: $180,000 + 30% x $100,000 = $210,000. Goodwill on an associate is part of this one figure, not a separate asset.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h2b-19", o: "h2b", type: "num", marks: 2, diff: 2,
@@ -534,7 +534,7 @@
         "Neither Seren's revenue nor its whole profit is added to the group's figures."
       ],
       why: "Under the equity method the consolidated statement of profit or loss shows one line: the investor's share of the associate's profit after tax, not the associate's total profit or the dividends received.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h2a-16", o: "h2a", type: "match", marks: 2, diff: 2,
@@ -548,7 +548,7 @@
       cols: ["True","False"],
       answer: [1,1,1,1],
       why: "All four are false. An associate is not a subsidiary; significant influence is the power to take part in policy decisions, not control; associates are equity accounted; and 20% only raises a presumption, which can be rebutted.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [

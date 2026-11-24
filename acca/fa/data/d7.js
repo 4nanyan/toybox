@@ -840,7 +840,7 @@
       answer: [0,3],
       wrong: { 1: "Electricity used but not yet billed is an accrual: an expense owed, not paid in advance.", 2: "Rent received in advance is deferred income, a liability, not a prepayment." },
       why: "A prepayment is an expense paid before the period it covers. Insurance and rent paid in 20X8 for months of 20X9 are prepaid; the unexpired part is a current asset.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7a-16", o: "d7a", type: "match", marks: 2, diff: 1,
@@ -854,7 +854,7 @@
       cols: ["Yes","No"],
       answer: [0,0,0,0],
       why: "Each needs one: an accrued expense, a prepayment, deferred income and accrued income. Under the accruals concept income and expenses belong to the period they relate to, whenever the cash moves.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: []

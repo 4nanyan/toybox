@@ -1196,7 +1196,7 @@
       cols: ["True","False"],
       answer: [1,1,1,1],
       why: "All four are false. The allowance is a separate credit balance, never posted to the control account or customer accounts; it is deducted from receivables under current assets, and an increase is an expense.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d8d-17", o: "d8d", type: "mc", marks: 2, diff: 2,
@@ -1210,7 +1210,7 @@
       answer: 0,
       wrong: { 1: "This also deducts the $750 increase in the allowance, which is posted to the allowance account, not to receivables.", 2: "This deducts the whole allowance; it is shown against receivables in the statement of financial position, not posted to the control account.", 3: "This leaves out the write-off, which is credited to receivables because the debt is removed." },
       why: "Only the irrecoverable debt is written off against receivables: $64,300 - $1,300 = $63,000. The allowance has its own account, and is deducted only on the face of the statement.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d8d-18", o: "d8d", type: "mc", marks: 2, diff: 3,
@@ -1224,7 +1224,7 @@
       answer: 3,
       wrong: { 0: "The expense of $600 was charged, as it should be, so profit is right.", 1: "The $600 credit went to receivables instead of the allowance; net receivables (receivables less allowance) are the same either way.", 2: "Only one expense of $600 was charged, the right amount." },
       why: "The debit is right. The credit should go to the allowance; posted to the control account it leaves net receivables the same, but the control account no longer agrees with the total of customer balances.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: []

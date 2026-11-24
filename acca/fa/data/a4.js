@@ -495,7 +495,7 @@
       cols: ["True","False"],
       answer: [0,0,0,0],
       why: "All four are true. The Foundation's Trustees oversee and fund the IASB, which issues the standards; the Interpretations Committee deals with questions of application; the Advisory Council gives advice from a wide range of interested parties.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: []

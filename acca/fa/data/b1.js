@@ -525,7 +525,7 @@
       answer: 1,
       wrong: { 0: "A note does not cure the wrong basis: the directors intend to stop trading, so the going concern assumption fails.", 2: "What matters is whether the business will carry on in the foreseeable future, not whether it was trading at the year end.", 3: "Going concern is an underlying assumption, not optional; when it fails, a different basis is used." },
       why: "Statements are prepared on a going concern basis unless management intends to liquidate or stop trading. Here it does, so a basis such as break-up values is used, with the basis disclosed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b1b-16", o: "b1b", type: "mc", marks: 2, diff: 1,
@@ -539,7 +539,7 @@
       answer: 1,
       wrong: { 0: "Going concern is about whether the business will continue; it is not about separating the owner's spending.", 2: "Accruals is about matching income and expenses to the period; the holiday is not a business expense in any period.", 3: "Materiality is about whether an error matters, not about whose spending it is." },
       why: "Under the business entity concept the business is accounted for apart from its owner, even when the law does not separate them. The holiday is drawings, which reduce capital, not an expense.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b1a-17", o: "b1a", type: "match", marks: 2, diff: 2,
@@ -553,7 +553,7 @@
       cols: ["True","False"],
       answer: [1,1,1,1],
       why: "All four are false. Accruals recognises income when earned; going concern assumes the business continues; materiality is a judgement of whether users' decisions could change, not a fixed percentage; a policy may change if the change gives more relevant, reliable information.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: []

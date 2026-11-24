@@ -208,7 +208,7 @@
       answer: 1,
       wrong: { 0: "A share price matters to investors; it does not show whether wages can be paid.", 2: "Who owns the shares says nothing about whether the company can afford higher pay.", 3: "Tax rates are set outside the company and are not information the statements provide about it." },
       why: "Employees use financial statements to judge the stability and profitability of their employer: its ability to pay wages, provide retirement benefits and keep providing jobs.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: []

@@ -779,7 +779,7 @@
       answer: 2,
       wrong: { 0: "This deducts the $1,800, but moving a cost between two expense accounts does not change total expenses or profit.", 1: "This adds the wages; moving them out of drawings into wages increases expenses, so profit falls.", 3: "This deducts both amounts; only the wages change profit, as the repairs were already in an expense account." },
       why: "Repairs posted to electricity leaves total expenses the same, so profit is unchanged. Wages put in drawings left an expense out of profit, so correcting it lowers profit by $650: $38,400 - $650 = $37,750.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2c-17", o: "f2c", type: "match", marks: 2, diff: 2,
@@ -793,7 +793,7 @@
       cols: ["Yes","No"],
       answer: [1,0,1,1],
       why: "Moving an amount between two expense accounts, or between two income accounts, leaves profit as it was. Repairs posted to an asset account left an expense out of profit, so its correction lowers profit by $450.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2b-16", o: "f2b", type: "mc", marks: 2, diff: 2,
@@ -807,7 +807,7 @@
       answer: 2,
       wrong: { 0: "This reverses the correction and moves more of the cost into the asset account.", 1: "The bank entry was right; crediting bank again would record the payment twice.", 3: "Only $3,600 was posted to the wrong account, so the correction is $3,600, not double." },
       why: "The bank credit was right; only the debit went to the wrong account. The correction moves $3,600 out of motor vehicles (credit) and into insurance expense (debit).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2a-16", o: "f2a", type: "mc", marks: 2, diff: 2,
@@ -821,7 +821,7 @@
       answer: 0,
       wrong: { 1: "An error of commission posts the right amount to the wrong account of the same type; here the accounts are right and the amount is wrong.", 2: "Both entries use the same wrong amount, so debits still equal credits and the totals agree.", 3: "Both sides were posted, so this is not a single-sided error." },
       why: "When a wrong amount is used for both the debit and the credit, it is an error of original entry. Debits still equal credits, so the trial balance agrees and the error is not revealed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2a-17", o: "f2a", type: "match", marks: 2, diff: 1,
@@ -835,7 +835,7 @@
       cols: ["Yes","No"],
       answer: [1,1,1,1],
       why: "None of them would. Errors of omission, commission and principle and a complete reversal of entries all keep debits equal to credits.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: []

@@ -508,7 +508,7 @@
       cols: ["True","False"],
       answer: [0,0,0,0],
       why: "All four are true. Preparing statements that give a true and fair view, keeping records and choosing policies are the directors' duties; the auditor gives an opinion but does not take over their responsibility.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: []

@@ -938,7 +938,7 @@
       id: "d9b-16", o: "d9b", type: "match", marks: 2, diff: 2,
       stem: "Are these statements about IAS 37 Provisions, Contingent Liabilities and Contingent Assets true or false?",
       rows: [
-        "A provision is recognised when an outflow is probable and can be reliably estimated",
+        "A provision is recognised when a past event creates a present obligation, an outflow is probable and the amount can be reliably estimated",
         "A contingent liability is disclosed unless the outflow is remote",
         "A provision is reviewed and adjusted at each reporting date",
         "A contingent asset is disclosed when an inflow is probable"
@@ -946,7 +946,7 @@
       cols: ["True","False"],
       answer: [0,0,0,0],
       why: "All four are true. A provision needs a present obligation, a probable outflow and a reliable estimate; contingent liabilities are disclosed unless remote; provisions are reviewed at each reporting date; contingent assets are disclosed when an inflow is probable.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: []

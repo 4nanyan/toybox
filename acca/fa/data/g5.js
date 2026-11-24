@@ -1967,7 +1967,7 @@
       answer: [0,2],
       wrong: { 1: "Buying plant is an investing activity.", 3: "Selling a non-current asset is an investing activity." },
       why: "Financing activities change the size and make-up of equity and borrowings: issuing shares and repaying loans. Buying and selling non-current assets are investing activities.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g5c-17", o: "g5c", type: "match", marks: 2, diff: 2,
@@ -1981,7 +1981,7 @@
       cols: ["Yes","No"],
       answer: [0,0,0,0],
       why: "All four are investing activities: they buy or sell long-term assets, tangible or intangible, and investments in other entities.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [

@@ -834,7 +834,7 @@
       answer: 3,
       wrong: { 0: "Income and expenses build up over the year, so the statement is 'for the year ended', not 'as at' one date.", 1: "Only a group's statements are consolidated; Bethan has one business and no subsidiaries.", 2: "Sales and expenses are shown in the statement of profit or loss; the statement of financial position is 'as at' a date." },
       why: "The statement of profit or loss reports performance over a period, so its title says 'for the year ended' the reporting date. 'As at' belongs to the statement of financial position.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [
@@ -1127,7 +1127,7 @@
     },
     {
       id: "mtq-g2-04", area: "g", o: ["g2a","g2b"],
-      scenario: "Ravenglass Ltd has no subsidiaries and prepares its financial statements to 30 September 20X8. Extracts from its trial balance at that date are shown below. Still to be dealt with: (1) closing inventory was counted at $45,000; (2) plant is depreciated at 20% a year on the reducing balance, charged to cost of sales; (3) the 10% bank loan was taken out on 1 October 20X7, is repayable in 20Y3, and only the interest payment shown has been made; (4) administrative expenses include $4,000 of rent paid for October and November 20X8; (5) an invoice of $2,000 for delivering goods to customers in September has not been recorded; (6) income tax for the year is estimated at $24,000, and the trial balance shows what is left on the tax account from last year.",
+      scenario: "Ravenglass Ltd has no subsidiaries and prepares its financial statements to 30 September 20X8. Extracts from its trial balance at that date are shown below. Still to be dealt with: (1) closing inventory was counted at $45,000; (2) plant is depreciated at 20% a year on the reducing balance, charged to cost of sales; (3) the 10% bank loan was taken out on 1 October 20X7, is repayable in 20Y3, and only the interest payment shown has been made; (4) administrative expenses include $4,000 of rent paid for October and November 20X8; (5) an invoice of $2,000 for delivering goods to customers in September has not been recorded; (6) income tax for the year is estimated at $24,000; the $1,500 debit on the income tax account is last year's under-provision, the amount by which last year's estimate fell short of the tax finally paid.",
       table: { caption: "Ravenglass Ltd: trial balance extracts at 30 September 20X8", head: ["Account","Debit $","Credit $"], rows: [
         ["Revenue","",620000],
         ["Sales returns",12000,""],
@@ -1154,7 +1154,7 @@
           answer: 2,
           wrong: { 0: "Income and expenses cover a period, so the title is 'for the year ended', not 'as at'.", 1: "Ravenglass has no subsidiaries, so its statements are not consolidated.", 3: "Income and expenses are reported in the statement of profit or loss; a statement of financial position is 'as at' a date." },
           why: "A statement of performance covers a period: 'Statement of profit or loss for the year ended 30 September 20X8'. 'As at' is for the statement of financial position, and 'consolidated' only for a group.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-g2-04-2", type: "num", marks: 3, diff: 2,
@@ -1167,7 +1167,7 @@
             "Add plant depreciation: $336,000 + $24,000 = $360,000."
           ],
           why: "Cost of sales is opening inventory plus purchases less closing inventory, plus the costs charged to it, here plant depreciation. Reducing balance applies the rate to the carrying amount, not cost. Sales returns reduce revenue, not cost of sales.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-g2-04-3", type: "fill", marks: 4, diff: 2, unit: "$",
@@ -1185,7 +1185,7 @@
             "Income tax expense = $24,000 estimate + $1,500 under-provision (the debit left on the tax account) = $25,500."
           ],
           why: "Each expense is the amount for the year: unrecorded costs are added, amounts paid for next year taken off, unpaid interest accrued, and last year's under-provision of tax added to this year's estimate.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-g2-04-4", type: "num", marks: 3, diff: 3,
@@ -1199,7 +1199,7 @@
             "Profit for the year = $103,000 - $25,500 income tax = $77,500."
           ],
           why: "Each profit line takes off the next costs: cost of sales gives gross profit, operating costs give profit from operations, finance costs give profit before tax, and tax gives profit for the year.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-g2-04-5", type: "match", marks: 2, diff: 2,
@@ -1213,7 +1213,7 @@
           cols: ["Current assets","Current liabilities","Non-current liabilities"],
           answer: [0,1,1,2],
           why: "Rent paid in advance is a prepayment, a current asset. Interest owed and the year's tax are due within a year, so current liabilities. The loan is repayable in 20Y3, more than a year away, so it is a non-current liability.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-g2-04-6", type: "mc", marks: 2, diff: 2,
@@ -1227,10 +1227,10 @@
           answer: 2,
           wrong: { 0: "This charges 20% of cost and ignores the depreciation already charged: reducing balance works on the carrying amount.", 1: "This is accumulated depreciation at the year end ($80,000 + $24,000), not the carrying amount.", 3: "This is the carrying amount at the start of the year, before this year's charge." },
           why: "Carrying amount = cost - accumulated depreciation = $200,000 - ($80,000 + $24,000) = $96,000, where this year's charge is 20% of the opening carrying amount of $120,000.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     }
   ]
 };

@@ -258,7 +258,7 @@
       answer: 1,
       wrong: { 0: "A ratio that rises is not always an improvement: idle cash and surplus inventory earn little and cost money to hold.", 2: "A ratio of 3.2 means current assets cover current liabilities more than three times over.", 3: "The current ratio is a measure of short-term liquidity; the point is that a very high one can signal waste." },
       why: "A ratio has to be read in context. Liquidity has risen, but cash left idle and inventory beyond need tie up funds that could earn a return, so a very high current ratio can show poor management of working capital.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "i1a-17", o: "i1a", type: "match", marks: 2, diff: 2,
@@ -272,7 +272,7 @@
       cols: ["Yes","No"],
       answer: [0,0,0,0],
       why: "Every one could. A much higher current ratio can mean idle resources; longer inventory and receivables periods tie up cash; higher gearing means more risk. An increase in a ratio is not always an improvement.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "i1a-18", o: "i1a", type: "mr", marks: 2, diff: 2,
@@ -290,7 +290,7 @@
       answer: [0,2,4,6],
       wrong: { 1: "Removing the effect of size is a benefit of ratios: businesses of different sizes can be compared.", 3: "Comparison with an industry average is a use of ratios, not a limitation.", 5: "Seeing trends over time is a benefit of ratio analysis.", 7: "Simplifying large figures into measures is what makes ratios useful." },
       why: "Published figures describe the past, may be distorted by seasonal trade or window dressing at the year end, are affected by the policies chosen, and are not adjusted for inflation. These limit what ratios can show.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: []

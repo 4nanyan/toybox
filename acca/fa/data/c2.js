@@ -750,7 +750,7 @@
       answer: 3,
       wrong: { 0: "The van will be used for years, so it is a non-current asset, not an expense of this period.", 1: "This records only the cash paid; the $13,000 still owed is a liability that must be recorded now.", 2: "Only $5,000 has left the bank; crediting bank with $18,000 overstates the payment." },
       why: "The asset is recorded at its full cost of $18,000. The credit is split between the bank, for the $5,000 paid, and a payable for the $13,000 owed. The van is not bought for resale, so it is an other payable, not a trade payable.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2c-17", o: "c2c", type: "mc", marks: 2, diff: 2,
@@ -764,7 +764,7 @@
       answer: 3,
       wrong: { 0: "This adds the discount received; a discount reduces the amount owed, so it is a debit to payables.", 1: "The figure is right but the side is wrong: amounts owed to suppliers are a credit balance.", 2: "This adds the returns; goods sent back reduce what is owed, so they are debited to payables." },
       why: "Payables: $6,400 + $9,300 credit purchases - $600 returns - $7,800 paid - $150 discount = $7,150. It is a liability, so the balance brought down is on the credit side.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2a-16", o: "c2a", type: "mr", marks: 2, diff: 1,
@@ -778,7 +778,7 @@
       answer: [0,2],
       wrong: { 1: "Trade receivables are an asset: the balance is carried down and is still owed to the business next year.", 3: "A bank loan is a liability: the balance is carried down until the loan is repaid." },
       why: "Income and expense accounts, such as rent paid and sales returns (which reduce income), are closed off to the statement of profit or loss each year. Asset, liability and capital balances are carried down.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: []
