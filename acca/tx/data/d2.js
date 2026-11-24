@@ -778,6 +778,120 @@
       wrong: { 0: "The band is capped at the home's value net of the mortgage.", 1: "The band cannot exceed the value of the home.", 2: "The home must pass to direct descendants." },
       why: "Lifetime gifts use the ordinary nil rate band, never the residence band, so they do not change the residence band.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "d2b-14",
+      o: "d2b",
+      type: "num",
+      marks: 2,
+      diff: 3,
+      stem: "Bertrand Okafor, who was divorced, died on 12 February 2026, leaving his whole estate to his sister. He made no lifetime gifts. At death he owned a house worth £380,000, bought with an endowment mortgage of £90,000, ISAs of £46,000, NS&I savings certificates of £20,000, bank deposits of £14,000 and a car of £9,000. He owed £2,000 on a credit card and income tax of £3,400. He had also promised his nephew £12,000 towards university fees, receiving nothing in return; nothing had been paid. His funeral cost £4,600. What is the inheritance tax payable on Bertrand's estate? Give your answer to the nearest £.",
+      answer: { value: 53600, dp: 0, unit: "£" },
+      steps: [
+        "Assets: £380,000 + ISAs £46,000 + NS&I £20,000 + bank £14,000 + car £9,000 = £469,000; the endowment mortgage is not deducted, as the policy repays it.",
+        "Deduct credit card £2,000, income tax £3,400 and funeral £4,600: chargeable estate £459,000. The promise is not an enforceable debt.",
+        "No residence nil rate band: the house goes to his sister. Nil rate band £325,000.",
+        "Tax = (£459,000 - £325,000) x 40% = £53,600."
+      ],
+      why: "ISAs and NS&I savings are in the estate; an endowment mortgage and a promise made for nothing in return are not deducted; debts owed and reasonable funeral costs are.",
+      rev: []
+    },
+    {
+      id: "d2b-15",
+      o: "d2b",
+      type: "mc",
+      marks: 2,
+      diff: 3,
+      stem: "Cordelia Vance died on 10 November 2025, leaving her whole estate to her son. She owned her home, worth £450,000, with a repayment mortgage of £120,000, and a let flat worth £210,000 with an interest-only mortgage of £80,000. She also held ISAs of £35,000 and quoted shares of £60,000. She owed £1,200 for household bills, her funeral cost £3,800, and the executors' legal and probate fees came to £6,000. What is the value of Cordelia's chargeable estate?",
+      options: ["£515,000", "£544,000", "£630,000", "£550,000"],
+      answer: 3,
+      wrong: {
+        "0": "This leaves out the ISAs; they are free of income tax but are part of the estate.",
+        "1": "This also deducts the executors' fees; costs of administering the estate are not deductible.",
+        "2": "This leaves the interest-only mortgage undeducted; only an endowment mortgage is not deducted."
+      },
+      why: "Home £330,000 net + flat £130,000 net + ISAs £35,000 + shares £60,000 = £555,000, less bills £1,200 and funeral £3,800 = £550,000.",
+      rev: []
+    },
+    {
+      id: "d2b-16",
+      o: "d2b",
+      type: "mr",
+      marks: 2,
+      diff: 2,
+      stem: "Emrys Lloyd-Baines died on 2 January 2026. Which TWO of the following are deducted in working out his chargeable estate?",
+      options: [
+        "An endowment mortgage on his flat, repaid at death by its policy",
+        "A repayment mortgage on his home",
+        "A promise to give £10,000 to his godson, made as a gift",
+        "Fees of the solicitor administering the estate",
+        "Income tax he owed for 2025/26"
+      ],
+      answer: [1, 4],
+      wrong: {
+        "0": "The endowment policy repays the loan at death, so it is not deducted.",
+        "2": "A promise made for nothing in return is not legally enforceable, so it is not deducted.",
+        "3": "Costs of administering the estate arise after death and are not deductible."
+      },
+      why: "Legally enforceable debts owed at death, such as a repayment mortgage and income tax owed, are deducted.",
+      rev: []
+    },
+    {
+      id: "d2b-17",
+      o: "d2b",
+      type: "match",
+      marks: 2,
+      diff: 2,
+      stem: "Fenwick Mabry died on 20 March 2026. Are the following statements about his death estate true or false?",
+      rows: [
+        "His NS&I savings certificates are left out, as their interest is free of income tax",
+        "His ISA investments are included at their value at death",
+        "£5,000 he had promised a friend, for nothing in return, is deducted as a debt",
+        "A loan secured on his house is deducted from the value of the house"
+      ],
+      cols: ["True", "False"],
+      answer: [1, 0, 1, 0],
+      why: "Freedom from income tax does not take savings out of the estate. A promise made without consideration is not an enforceable debt. A debt secured on a property is deducted from that property's value.",
+      rev: []
+    },
+    {
+      id: "d2b-18",
+      o: "d2b",
+      type: "num",
+      marks: 2,
+      diff: 3,
+      stem: "Gwendolen Ashby, who never married, died on 5 March 2026 and left her whole estate to her daughter. She made no lifetime gifts. Her home, worth £420,000, had an endowment mortgage of £100,000, which the endowment policy repaid on her death. She also owned ISAs of £60,000 and bank deposits of £45,000. Her funeral cost £5,000. What is the inheritance tax payable on Gwendolen's estate? Give your answer to the nearest £.",
+      answer: { value: 8000, dp: 0, unit: "£" },
+      steps: [
+        "Estate: home £420,000 (the endowment mortgage is not deducted) + ISAs £60,000 + bank £45,000 = £525,000; less funeral £5,000 = £520,000.",
+        "The home goes to her daughter, a direct descendant: residence nil rate band = lower of £175,000 and £420,000 = £175,000.",
+        "Nil rate band £325,000. Taxable = £520,000 - £175,000 - £325,000 = £20,000.",
+        "Tax = £20,000 x 40% = £8,000."
+      ],
+      why: "An endowment mortgage is repaid by its policy, so it is not deducted; the ISAs are part of the estate; the residence nil rate band is set first, then the nil rate band.",
+      rev: []
+    },
+    {
+      id: "d2b-19",
+      o: "d2b",
+      type: "mc",
+      marks: 2,
+      diff: 2,
+      stem: "Hallam Pryce died on 3 March 2026. His home, worth £500,000, was bought with an endowment mortgage of £150,000, and the endowment policy, payable on his death, repays the loan in full. His executors are preparing the inheritance tax account. How is the mortgage treated in working out his chargeable estate?",
+      options: [
+        "It is deducted from the home's value of £500,000",
+        "It is not deducted, as the policy repays it at death",
+        "Half of it is deducted, as the policy covers the rest",
+        "It is deducted from the estate as a whole, not the home"
+      ],
+      answer: 1,
+      wrong: {
+        "0": "Only a mortgage the estate must repay, such as a repayment or interest-only mortgage, is deducted.",
+        "2": "There is no partial deduction: the policy repays the whole loan.",
+        "3": "A secured debt that is deducted comes off the property it is secured on; this one is not deducted at all."
+      },
+      why: "An endowment mortgage is repaid from the life policy at death, so the estate bears no debt and nothing is deducted.",
+      rev: []
     }
   ],
   mtq: [
@@ -843,6 +957,116 @@
         }
       ],
       rev: ['solve', 'fact']
+    },
+    {
+      id: "mtq-d2-02",
+      area: "d",
+      o: ["d2a", "d2b", "d2d", "d4a"],
+      scenario: "Ottoline Brackenbury, who was long-term UK resident and divorced many years ago, died on 14 January 2026. She had made two lifetime gifts. On 1 May 2019 she gave £190,000 (after exemptions) into a trust for her grandchildren; no lifetime tax was due, as she had made no earlier gifts. On 1 August 2023 she gave £100,000 (after exemptions) to her son, Piers. At her death Ottoline owned the assets in the table. Her home had been bought with an endowment mortgage of £60,000, which the endowment policy repaid on her death. She owed £1,500 on a credit card and income tax of £2,700, and her funeral cost £4,800. In 2024 she had told her neighbour that she would give him £5,000 towards a new car; she received nothing in return and had not paid it. The executors' legal and probate fees are expected to be £7,000. Under her will, her home passes to her granddaughter, Imogen, Piers's daughter, and the rest of her estate to Piers. Piers, who is an executor, wants to know what is included in the estate, which nil rate bands are available, and when the tax must be paid. The estate is well under £2,000,000.",
+      table: {
+        caption: "Ottoline Brackenbury: assets at death",
+        head: ["Asset", "Value (£)"],
+        rows: [
+          ["Home", "360,000"],
+          ["Stocks and shares ISAs", "48,000"],
+          ["NS&I premium bonds", "25,000"],
+          ["Quoted shares", "140,000"],
+          ["Bank deposits", "22,000"]
+        ]
+      },
+      items: [
+        {
+          id: "mtq-d2-02-1",
+          type: "mc",
+          marks: 2,
+          diff: 1,
+          stem: "How are Ottoline's ISAs and NS&I premium bonds treated in her death estate?",
+          options: [
+            "Both are excluded, as their income is free of income tax",
+            "Both are included at their value at death",
+            "The ISAs are excluded; the premium bonds are included",
+            "The premium bonds are excluded; the ISAs are included"
+          ],
+          answer: 1,
+          wrong: {
+            "0": "Freedom from income tax does not make an asset exempt from inheritance tax.",
+            "2": "ISAs are exempt from income tax and capital gains tax only; they are in the estate.",
+            "3": "NS&I products, like ISAs, are part of the estate."
+          },
+          why: "Everything the deceased owned at death is in the estate at market value; ISAs and NS&I savings are not exempt from inheritance tax.",
+          rev: []
+        },
+        {
+          id: "mtq-d2-02-2",
+          type: "num",
+          marks: 2,
+          diff: 3,
+          stem: "What is the value of Ottoline's chargeable estate? Give your answer to the nearest £.",
+          answer: { value: 586000, dp: 0, unit: "£" },
+          steps: [
+            "Assets: £360,000 + £48,000 + £25,000 + £140,000 + £22,000 = £595,000; the endowment mortgage is not deducted.",
+            "Deduct credit card £1,500, income tax £2,700 and funeral £4,800: £9,000.",
+            "The promise to the neighbour is not an enforceable debt, and the executors' fees are not deductible.",
+            "Chargeable estate = £586,000; no legacy is to a spouse."
+          ],
+          why: "Debts owed at death and reasonable funeral costs are deducted; an endowment mortgage, a promise made for nothing in return and administration costs are not.",
+          rev: []
+        },
+        {
+          id: "mtq-d2-02-3",
+          type: "mc",
+          marks: 2,
+          diff: 2,
+          stem: "What residence nil rate band is available against Ottoline's estate?",
+          options: ["£0", "£175,000", "£300,000", "£360,000"],
+          answer: 1,
+          wrong: {
+            "0": "A granddaughter is a direct descendant, so the band is available.",
+            "2": "£300,000 is the home less the endowment mortgage; the band is capped at £175,000 in any case.",
+            "3": "The band is the lower of the home's value and £175,000."
+          },
+          why: "The home passes to a direct descendant and the estate is under £2,000,000, so the band is the lower of £175,000 and the home's value of £360,000.",
+          rev: []
+        },
+        {
+          id: "mtq-d2-02-4",
+          type: "mc",
+          marks: 2,
+          diff: 3,
+          stem: "How much of the nil rate band is available against Ottoline's death estate?",
+          options: ["£135,000", "£225,000", "£325,000", "£35,000"],
+          answer: 3,
+          wrong: {
+            "0": "This deducts only the 2019 gift; the 2023 gift to Piers became chargeable on her death and also uses the band.",
+            "1": "This deducts only the gift to Piers; the 2019 gift was made within 7 years before death.",
+            "2": "Chargeable transfers in the 7 years before death reduce the band."
+          },
+          why: "Both gifts were within 7 years before death and are chargeable on death: £325,000 - £190,000 - £100,000 = £35,000.",
+          rev: []
+        },
+        {
+          id: "mtq-d2-02-5",
+          type: "mc",
+          marks: 2,
+          diff: 2,
+          stem: "By when must the inheritance tax on Ottoline's estate be paid, and by whom?",
+          options: [
+            "By 14 July 2026, by her personal representatives",
+            "By 31 July 2026, by her personal representatives",
+            "By 31 July 2026, by Piers and Imogen",
+            "By 31 January 2027, by her personal representatives"
+          ],
+          answer: 1,
+          wrong: {
+            "0": "The due date is six months after the end of the month of death, not six months after the date of death.",
+            "2": "The beneficiaries bear the tax, but the personal representatives pay it.",
+            "3": "31 January is the self-assessment date; it does not apply to inheritance tax on an estate."
+          },
+          why: "Tax on a death estate is paid by the personal representatives by six months after the end of the month of death: 31 July 2026.",
+          rev: []
+        }
+      ],
+      rev: []
     }
   ],
   cr: [

@@ -899,6 +899,46 @@
       wrong: { 0: "A change of auditor does not change revenue.", 1: "Dividends are paid from profit; they do not affect revenue.", 3: "A revaluation changes assets and equity, not revenue." },
       why: "A subsidiary bought in the year adds its post-acquisition revenue; growth from the existing business may be much smaller.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "c1a-14", o: "c1a", type: "mc", marks: 2, diff: 2,
+      stem: "Tamsworth Co's revenue has grown by 6% a year for five years, reaching $40m in the year ended 31 December 20X7. In January 20X8 a competitor opened a large plant nearby and cut its prices by 15%, and the price of Tamsworth's main raw material rose by a fifth. An investor plans to forecast Tamsworth's 20X8 revenue by adding 6% to the 20X7 figure. Which statement best describes the investor's approach?",
+      options: [
+        "It is sound, as five years of steady growth make a reliable trend",
+        "It is weak, as events since the year end change the conditions behind the trend",
+        "It is sound, provided the 20X7 statements received an unmodified audit opinion",
+        "It is weak, as IFRS Accounting Standards do not apply to revenue forecasts"
+      ],
+      answer: 1,
+      wrong: { 0: "A trend holds only while the conditions behind it hold; a new low-price rival and dearer materials break them.", 2: "An unmodified opinion says the past is fairly shown; it says nothing about whether the past will repeat.", 3: "The point is true of forecasts but is not why this one is weak: the change in conditions is." },
+      why: "Past figures show what happened under past conditions. New competition and a sharp rise in costs after the year end mean 20X8 need not follow the old 6% trend.",
+      rev: []
+    },
+    {
+      id: "c1c-14", o: "c1c", type: "num", marks: 2, diff: 2,
+      stem: "Bude Co sells ski equipment, all on credit, and its year ends on 31 March, after the winter season. Revenue for the year ended 31 March 20X7 was $18.25m. Trade receivables were $0.5m at 31 March 20X7, but the management accounts show average month-end trade receivables of $3.0m for the year. By how many days does the receivables collection period based on the year-end balance fall short of the period based on the average balance? Use a 365-day year and give your answer to the nearest whole day.",
+      answer: { value: 50, dp: 0, unit: "days" },
+      steps: [
+        "Year-end basis = $0.5m / $18.25m x 365 = 10 days.",
+        "Average basis = $3.0m / $18.25m x 365 = 60 days.",
+        "Shortfall = 60 - 10 = 50 days."
+      ],
+      why: "A year end chosen at the seasonal low shows receivables far below their usual level, so the year-end ratio makes credit control look much better than it is through the year.",
+      rev: []
+    },
+    {
+      id: "c1d-14", o: "c1d", type: "mc", marks: 2, diff: 2,
+      stem: "The Arrow Group is a parent and two subsidiaries that do not trade with each other. Its consolidated gross margin is 30%, as last year, and its consolidated current ratio is 1.6:1. Kite Co, half of group revenue, earns a gross margin of 38%; Lark Co, a quarter of group revenue, made a loss this year after its main customer failed. A supplier is deciding whether to give Lark Co 60 days' credit. What should the supplier conclude from the consolidated figures?",
+      options: [
+        "Lark is a safe customer, as the group's current ratio of 1.6:1 covers its debts",
+        "Lark's own gross margin is about 30%, the same as the group's",
+        "Little: Lark is a separate company, and group totals mix its results with Kite's",
+        "Lark is a safe customer, as the parent must by law pay its subsidiaries' debts"
+      ],
+      answer: 2,
+      wrong: { 0: "The group's current assets are not Lark's: Lark alone owes the supplier, and the group ratio hides its weakness.", 1: "The group margin is an average: Kite's 38% pulls it up, so Lark's own margin is likely to be well below 30%.", 3: "Each company is a separate legal person; a parent is not liable for a subsidiary's debts unless it has given a guarantee." },
+      why: "Consolidated figures add the companies together, so a strong subsidiary hides a weak one. A supplier to Lark needs Lark's own statements, since only Lark owes the debt.",
+      rev: []
     }
   ],
   mtq: [

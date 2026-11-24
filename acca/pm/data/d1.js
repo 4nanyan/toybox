@@ -1916,6 +1916,71 @@
       why: "The five fundamental principles are integrity, objectivity, professional competence and due care, confidentiality and professional behaviour. Profitability is not one.",
       rev: ["solve", "fact"]
     },
+    // added 2026-11-24: production budgets, activity-based budgets and cases (Section A style)
+    {
+      id: "d1c-15", o: "d1c", type: "mr", marks: 2, diff: 2,
+      stem: "Merrow Logistics Co runs three warehouses and budgets its overheads of $6.2m incrementally, in one pool. The board wants to change to activity-based budgeting. Merrow's systems record hours worked and pallets stored, but not the number of picks, deliveries or customer queries. Its managers are busy opening a fourth warehouse, and the head office costs include rent and directors' salaries. Which TWO of the following are difficulties Merrow is likely to face in introducing activity-based budgeting?",
+      options: [
+        "Systems must be set up to record driver volumes such as picks and queries, at a cost that must be justified by the benefit",
+        "Activity-based budgeting can only be used by manufacturers, not by service businesses",
+        "Head office rent and directors' salaries have no clear activity driver, so they must be shared out on an arbitrary basis",
+        "Activity-based budgeting assumes that all overheads vary with the number of pallets stored",
+        "Merrow would no longer be able to flex its overhead budget when activity changes"
+      ],
+      answer: [0, 2],
+      wrong: { 1: "Activity-based budgeting suits service businesses too: warehousing has clear activities such as picking and delivering.", 3: "That is the single-driver view of traditional budgeting; activity-based budgeting uses a driver for each activity.", 4: "An activity-based budget can be flexed to the actual driver volumes, so flexing becomes more accurate, not impossible." },
+      why: "Activity-based budgeting needs driver data Merrow does not collect, so new systems and staff time are needed and must pass a cost-benefit test; facility-level costs such as rent have no driver.",
+      rev: []
+    },
+    {
+      id: "d1d-16", o: "d1d", type: "num", marks: 2, diff: 1,
+      stem: "Tressingham Co makes garden benches. Its sales budget for the second quarter is 8,400 benches and for the third quarter 9,600 benches. It holds finished benches equal to 15% of the next quarter's budgeted sales at the end of each quarter. At the start of the second quarter it expects to hold 1,300 finished benches. No work in progress is held. What is the production budget for the second quarter? Give your answer in benches.",
+      answer: { value: 8540, dp: 0, unit: "benches" },
+      steps: [
+        "Closing inventory = 15% x 9,600 = 1,440 benches.",
+        "Production = sales + closing inventory - opening inventory = 8,400 + 1,440 - 1,300 = 8,540 benches."
+      ],
+      why: "Production must cover the sales of the quarter and build the closing inventory wanted, less what is already held at the start.",
+      rev: []
+    },
+    {
+      id: "d1d-17", o: "d1d", type: "mc", marks: 2, diff: 2,
+      stem: "Larchfield Co makes ceramic sinks. Next month it budgets to sell 12,000 sinks. It expects to hold 2,000 finished sinks at the start of the month and wants to hold 2,600 at the end. Inspection at the end of production rejects 4% of the sinks made, and rejected sinks are scrapped. How many sinks must Larchfield start making next month?",
+      options: ["13,104 sinks", "11,875 sinks", "13,125 sinks", "12,600 sinks"],
+      answer: 2,
+      wrong: {
+        0: "This adds 4% to the good output needed; rejects are 4% of the sinks made, so divide by 0.96.",
+        1: "This deducts the closing inventory and adds the opening inventory, the wrong way round.",
+        3: "These are the good sinks needed; 4% of the sinks made will be rejected, so more must be started."
+      },
+      why: "Good sinks needed = 12,000 + 2,600 - 2,000 = 12,600. Only 96% of sinks made pass inspection, so 12,600 ÷ 0.96 = 13,125 must be made.",
+      rev: []
+    },
+    {
+      id: "d1d-18", o: "d1d", type: "mc", marks: 2, diff: 2,
+      stem: "Ashwell Toys Co budgets to sell 8,400 toy trucks next quarter. Finished trucks held will fall from 1,000 at the start of the quarter to 600 at the end. Each truck uses 3 kg of plastic, which costs $2.50 a kg. Plastic held will fall from 5,000 kg to 4,200 kg over the quarter. What is the budgeted cost of plastic purchases for the quarter?",
+      options: ["$60,000", "$62,000", "$61,000", "$58,000"],
+      answer: 3,
+      wrong: {
+        0: "This is the cost of the plastic used in production; it ignores the fall in plastic held.",
+        1: "This adds the opening plastic inventory and deducts the closing, the wrong way round.",
+        2: "This bases plastic use on the 8,400 trucks sold, not the 8,000 trucks made."
+      },
+      why: "Production = 8,400 + 600 - 1,000 = 8,000 trucks, using 24,000 kg. Purchases = 24,000 + 4,200 - 5,000 = 23,200 kg x $2.50 = $58,000.",
+      rev: []
+    },
+    {
+      id: "d1d-19", o: "d1d", type: "num", marks: 2, diff: 2,
+      stem: "Ostrel Co budgets its purchasing department by activity. The cost driver is the number of purchase orders. Next year there is a 40% chance of 1,800 orders and a 60% chance of 2,300 orders, depending on whether a large contract is won. This year each order cost $45 to process, and this rate is expected to rise by 4%. The department also has a fixed cost of $38,000 a year, which will not change. Using the expected number of orders, what is the purchasing budget for next year? Give your answer to the nearest $.",
+      answer: { value: 136280, dp: 0, unit: "$" },
+      steps: [
+        "Expected orders = 0.4 x 1,800 + 0.6 x 2,300 = 720 + 1,380 = 2,100.",
+        "Cost per order = $45 x 1.04 = $46.80.",
+        "Budget = 2,100 x $46.80 + $38,000 = $98,280 + $38,000 = $136,280."
+      ],
+      why: "An activity-based budget is driver volume x cost per driver, plus the activity's fixed cost; the driver volume here is an expected value and the rate is inflated first.",
+      rev: []
+    }
   ],
   mtq: [
     {
@@ -2065,6 +2130,77 @@
         }
       ],
       rev: ["solve", "fact"]
+    },
+    {
+      id: "mtq-d1-03", area: "d", o: ["d1c", "d1d"],
+      scenario: "Ravenmoor Ceramics Co makes one product, a pack of floor tiles, and is preparing its functional budgets for 20X7. Demand is the factor that limits its output: the factory could make more packs than it can sell. The sales budget by quarter is below. At the end of each quarter Ravenmoor wants to hold finished packs equal to 20% of the next quarter's budgeted sales. It expects to hold only 3,400 finished packs at the start of 20X7, because a large order was brought forward into December. Each pack uses 5 kg of clay, bought at $0.80 a kg, and at the end of each quarter Ravenmoor holds clay equal to 10% of the next quarter's production needs. Each pack takes 0.25 direct labour hours. Labour is paid $18 an hour, and experience shows that 10% of the hours paid are idle time, while moulds are changed. The production director, Ffion, has asked the management accountant to bring the purchasing department's costs into the budget on an activity basis this year, as overheads have grown faster than output.",
+      table: { caption: "Ravenmoor Ceramics Co: sales budget", head: ["Quarter", "Sales (packs)"], rows: [["Quarter 1, 20X7", "18,000"], ["Quarter 2, 20X7", "22,000"], ["Quarter 3, 20X7", "26,000"], ["Quarter 4, 20X7", "20,000"], ["Quarter 1, 20X8", "19,000"]] },
+      items: [
+        {
+          id: "mtq-d1-03-1", type: "num", marks: 2, diff: 1,
+          stem: "What is the production budget for quarter 1 of 20X7? Give your answer in packs.",
+          answer: { value: 19000, dp: 0, unit: "packs" },
+          steps: [
+            "Closing inventory = 20% x 22,000 = 4,400 packs.",
+            "Production = 18,000 + 4,400 - 3,400 = 19,000 packs."
+          ],
+          why: "Production = sales + closing inventory - opening inventory; the opening inventory is the 3,400 packs expected, not 20% of quarter 1 sales.",
+          rev: []
+        },
+        {
+          id: "mtq-d1-03-2", type: "num", marks: 2, diff: 2,
+          stem: "Budgeted production is 22,800 packs in quarter 2 and 24,800 packs in quarter 3. What is the budgeted cost of clay purchases for quarter 2? Give your answer to the nearest $.",
+          answer: { value: 92000, dp: 0, unit: "$" },
+          steps: [
+            "Clay used in quarter 2 = 22,800 x 5 = 114,000 kg.",
+            "Opening clay = 10% x 114,000 = 11,400 kg; closing clay = 10% x (24,800 x 5) = 12,400 kg.",
+            "Purchases = 114,000 + 12,400 - 11,400 = 115,000 kg x $0.80 = $92,000."
+          ],
+          why: "Clay held at the start of quarter 2 is 10% of quarter 2's needs, and at the end 10% of quarter 3's, so purchases are usage plus the rise in clay held.",
+          rev: []
+        },
+        {
+          id: "mtq-d1-03-3", type: "mc", marks: 2, diff: 2,
+          stem: "Budgeted production for quarter 3 is 24,800 packs. What is the budgeted direct labour cost for quarter 3?",
+          options: ["$111,600", "$124,000", "$122,760", "$100,440"],
+          answer: 1,
+          wrong: {
+            0: "This pays only the productive hours; the idle hours are paid too.",
+            2: "This adds 10% to the productive hours, but idle time is 10% of the hours paid, so divide by 0.9.",
+            3: "This deducts the idle time instead of paying for it."
+          },
+          why: "Productive hours = 24,800 x 0.25 = 6,200. These are 90% of the hours paid: 6,200 ÷ 0.9 = 6,888.9 hours x $18 = $124,000.",
+          rev: []
+        },
+        {
+          id: "mtq-d1-03-4", type: "mc", marks: 2, diff: 2,
+          stem: "The purchasing department's cost driver is the number of purchase orders. Each order costs $64 to process this year, and the rate is expected to rise by 5% in 20X7. The department also has a fixed cost of $30,000. If a new clay supplier is used, there will be 2,000 orders (probability 0.7); if not, 2,600 orders (probability 0.3). Using the expected number of orders, what is the purchasing budget for 20X7?",
+          options: ["$169,520", "$164,400", "$146,496", "$176,496"],
+          answer: 3,
+          wrong: {
+            0: "This leaves the cost per order at this year's $64.",
+            1: "This uses the most likely 2,000 orders rather than the expected number.",
+            2: "This leaves out the department's fixed cost of $30,000."
+          },
+          why: "Expected orders = 0.7 x 2,000 + 0.3 x 2,600 = 2,180. Rate = $64 x 1.05 = $67.20. Budget = 2,180 x $67.20 + $30,000 = $176,496.",
+          rev: []
+        },
+        {
+          id: "mtq-d1-03-5", type: "match", marks: 2, diff: 2,
+          stem: "Are the following statements about Ravenmoor's budgets true or false?",
+          rows: [
+            "Because demand limits output, the sales budget must be prepared before the production budget.",
+            "Raising the inventory policy to 25% of next quarter's sales would raise quarter 1 production by 1,100 packs.",
+            "Quarter 1 production is lower than quarter 1 sales because of the low opening inventory.",
+            "Expected idle time should be left out of the labour cost budget, as no packs are made in it."
+          ],
+          cols: ["True", "False"],
+          answer: [0, 0, 1, 1],
+          why: "Sales is the principal budget factor, so it comes first. A further 5% of 22,000 = 1,100 packs. Production (19,000) is above sales (18,000), as inventory is built up. Idle time is paid, so it is budgeted.",
+          rev: []
+        }
+      ],
+      rev: []
     }
   ],
   cr: [
@@ -2154,6 +2290,68 @@
         }
       ],
       rev: ["solve", "fact"]
+    },
+    {
+      id: "cr-d1-02", area: "d", o: ["d1c", "d1d"],
+      scenario: "Wexcombe Components Co makes two precision parts, the Alpha and the Beta, in one factory. At present its production overheads are budgeted incrementally: this year's overhead budget for purchasing, machine set-ups and quality inspection is $268,000, and next year's would be this figure plus an allowance for inflation, absorbed into products on direct labour hours, the only activity its costing system records. The new finance director, Tomasz, believes that overheads are driven by batches and orders rather than labour hours, and wants to prepare next year's budget for these three activities on an activity basis. He has gathered the following information. Next year Wexcombe plans to make 24,000 Alphas in batches of 400 and 9,000 Betas in batches of 120. Each batch needs one machine set-up. This year each set-up cost $820, and set-up costs are expected to rise by 5%. The purchasing department's cost driver is the number of purchase orders, which depends on how many suppliers Wexcombe uses next year: there is a 30% chance of 1,200 orders, a 50% chance of 1,500 orders and a 20% chance of 2,000 orders. This year each order cost $58 to process, and this rate is expected to rise by 3%. Every Alpha batch is inspected once, and every Beta batch twice because of its tighter tolerances. Inspection cost is semi-variable. In the busiest month of the last two years, at an annual rate of 240 inspections, its cost was equivalent to $82,000 a year; in the quietest month, at an annual rate of 120 inspections, $52,000 a year (both at this year's prices). All inspection costs are expected to rise by 4% next year. The production manager, Delyth, has doubts: 'We tried something like this five years ago, and it took months of everyone's time and told us nothing new.' Wexcombe's managers are paid a bonus for keeping overheads within budget.",
+      items: [
+        {
+          id: "cr-d1-02-1", type: "fill", marks: 14, diff: 2, unit: "as each line says",
+          stem: "Complete the activity-based budget for Wexcombe's purchasing, set-up and inspection activities for next year. Give each figure in the unit and to the rounding its line states: some lines are numbers of orders, batches or inspections, some are $ and one is a %.",
+          lines: [
+            { t: "Purchasing", head: true },
+            { t: "Expected number of purchase orders (number)", gap: { value: 1510, dp: 0 } },
+            { t: "Cost per purchase order next year ($, two decimal places)", gap: { value: 59.74, dp: 2 } },
+            { t: "Purchasing budget ($, nearest $)", gap: { value: 90207, dp: 0 } },
+            { t: "Machine set-ups", head: true },
+            { t: "Alpha batches (number)", gap: { value: 60, dp: 0 } },
+            { t: "Beta batches (number)", gap: { value: 75, dp: 0 } },
+            { t: "Total set-ups (number)", gap: { value: 135, dp: 0 } },
+            { t: "Cost per set-up next year ($, nearest $)", gap: { value: 861, dp: 0 } },
+            { t: "Set-up budget ($, nearest $)", gap: { value: 116235, dp: 0 } },
+            { t: "Quality inspection", head: true },
+            { t: "Inspections next year (number)", gap: { value: 210, dp: 0 } },
+            { t: "Variable cost per inspection at this year's prices ($, nearest $)", gap: { value: 250, dp: 0 } },
+            { t: "Fixed cost of inspection at this year's prices ($, nearest $)", gap: { value: 22000, dp: 0 } },
+            { t: "Inspection budget next year ($, nearest $)", gap: { value: 77480, dp: 0 } },
+            { t: "Total activity-based budget for the three activities ($, nearest $)", gap: { value: 283922, dp: 0 }, total: true },
+            { t: "Increase over this year's budget of $268,000 (%, one decimal place)", gap: { value: 5.9, dp: 1 } }
+          ],
+          steps: [
+            "Expected orders = 0.3 x 1,200 + 0.5 x 1,500 + 0.2 x 2,000 = 360 + 750 + 400 = 1,510.",
+            "Cost per order = $58 x 1.03 = $59.74; purchasing budget = 1,510 x $59.74 = $90,207.40, so $90,207.",
+            "Alpha batches = 24,000 ÷ 400 = 60; Beta batches = 9,000 ÷ 120 = 75; set-ups = 60 + 75 = 135.",
+            "Cost per set-up = $820 x 1.05 = $861; set-up budget = 135 x $861 = $116,235.",
+            "Inspections = 60 x 1 + 75 x 2 = 210.",
+            "High-low: variable cost = ($82,000 - $52,000) ÷ (240 - 120) = $250 an inspection; fixed = $52,000 - 120 x $250 = $22,000.",
+            "Inspection budget = ($22,000 + 210 x $250) x 1.04 = $74,500 x 1.04 = $77,480.",
+            "Total = $90,207.40 + $116,235 + $77,480 = $283,922.40, so $283,922.",
+            "Increase = ($283,922.40 - $268,000) ÷ $268,000 = 5.94%, so 5.9%."
+          ],
+          why: "Each activity is budgeted as driver volume x cost per driver: orders as an expected value, set-ups from batches, and the semi-variable inspection cost split by high-low, all inflated. Read each line's unit: a $ line takes dollars, the last line a %.",
+          rev: []
+        },
+        {
+          id: "cr-d1-02-2", type: "write", marks: 6, diff: 2,
+          stem: "Discuss the difficulties Wexcombe Components Co may face in introducing activity-based budgeting.",
+          guide: [
+            { p: "Implementing it costs time and money: new systems must record orders, set-ups and inspections by product, and Delyth says the last attempt took months of everyone's time; the benefit of better overhead control must exceed this cost (cost-benefit).", m: 1 },
+            { p: "Data: the present system records only labour hours, so past data on driver volumes and activity costs is missing and must be gathered before reliable rates can be set.", m: 1 },
+            { p: "Choosing drivers is hard: some activities have several drivers (inspection time depends on the tolerance of the part as well as the number of inspections), and some overheads such as factory rent have no clear driver and are still shared out arbitrarily.", m: 1 },
+            { p: "Driver volumes are uncertain: 1,510 orders is an expected value that will not actually occur (the outcome is 1,200, 1,500 or 2,000), so the purchasing budget will be wrong whichever happens.", m: 1 },
+            { p: "The high-low split uses only two observations, which may be unusual months, and assumes costs are linear; inflation of 3% to 5% is assumed to apply evenly to each rate.", m: 1 },
+            { p: "Resistance: managers used to labour-hour budgets, like Delyth, may doubt its value after the earlier attempt; training and clear explanation are needed.", m: 1 },
+            { p: "Accountability: activities such as purchasing serve several departments, so it may be unclear which manager is responsible for each activity's cost, which matters because bonuses depend on keeping within budget.", m: 1 },
+            { p: "Behaviour: managers judged on activity costs may cut driver volumes in harmful ways, such as larger batches to save set-ups, which raises inventory, or fewer inspections, which risks quality.", m: 1 },
+            { p: "The three activities total about $284,000; if overheads are a small part of Wexcombe's costs, the gain in accuracy may not justify the effort.", m: 1 },
+            { p: "Benefit for balance: the activity-based budget is $15,922 (5.9%) above the incremental figure, which suggests that the incremental method understates the overheads caused by more batches and orders, so the new method may be worth its cost.", m: 1 }
+          ],
+          model: "The main difficulty is cost. Activity-based budgeting needs records of each activity's driver volumes, such as purchase orders, set-ups and inspections by product, but Wexcombe's system records only labour hours. New systems and staff time are needed to gather this data, and Delyth says the last attempt took months of everyone's time. The method is worth adopting only if the benefit of better planning and control of overheads exceeds this cost.\n\nChoosing drivers is also hard. Inspection cost may depend on the tolerances of each part as well as the number of inspections, and some overheads, such as factory rent, have no clear driver and would still be shared out arbitrarily. The figures themselves are uncertain: the 1,510 orders is an expected value that cannot actually happen, since the outcome will be 1,200, 1,500 or 2,000 orders, and the inspection cost split rests on only two months' data and assumes a straight-line cost.\n\nPeople may resist. Delyth already doubts the method after the earlier attempt, so managers will need training and a clear explanation of its purpose. Activities such as purchasing serve several departments, so it may be unclear who is responsible for each cost, which matters because managers' bonuses depend on staying within budget. Judged on activity costs, managers might reduce set-ups by making larger batches, which raises inventory, or cut inspections, which risks quality.\n\nAgainst this, the activity-based budget is $283,922, 5.9% above this year's $268,000, which suggests the incremental method would understate the overheads caused by more batches and orders. Wexcombe could reduce the cost by applying the method first to these three activities and reviewing the benefit before extending it.",
+          why: "Discuss means each difficulty explained in Wexcombe's situation, with its effect, and a balanced view. 'ABB is costly' alone scores nothing: say what costs arise and that they must be weighed against the benefit.",
+          rev: []
+        }
+      ],
+      rev: []
     }
   ]
 };

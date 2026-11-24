@@ -1066,6 +1066,64 @@
       },
       why: "Benchmarking compares performance with the best of other processes or firms, showing what yield and waste levels can be achieved.",
       rev: ["solve", "fact"]
+    },
+    // added 2026-11-24: cases (Section A style)
+    {
+      id: "d4a-17", o: "d4a", type: "num", marks: 2, diff: 2,
+      stem: "Brackley Paints Co makes a primer by mixing two materials. The standard mix is 60 kg of X at $4 a kg and 40 kg of Y at $9 a kg, and 100 kg of input should give 80 kg of primer. In May the factory used 2,100 kg of X and 1,900 kg of Y and made 3,100 kg of primer. What is the total material mix variance for May? Give the size of the variance to the nearest $.",
+      answer: { value: 1500, dp: 0, unit: "$" },
+      steps: [
+        "Actual input = 2,100 + 1,900 = 4,000 kg; in the standard mix: X 2,400 kg, Y 1,600 kg.",
+        "X: (2,400 - 2,100) x $4 = $1,200 favourable.",
+        "Y: (1,600 - 1,900) x $9 = $2,700 adverse.",
+        "Mix variance = $2,700 - $1,200 = $1,500 adverse."
+      ],
+      why: "The mix variance compares the actual input in the standard proportions with the actual mix, at standard prices: more of the dearer Y was used than the standard mix allows.",
+      rev: []
+    },
+    {
+      id: "d4a-18", o: "d4a", type: "mc", marks: 2, diff: 2,
+      stem: "Tolland Feeds Co blends animal feed from oats and seed. The standard mix is 60 kg of oats at $2.00 a kg and 40 kg of seed at $4.50 a kg, and 100 kg of input should give 75 kg of feed. In the last month 12,000 kg of materials were put into the process and 8,700 kg of feed came out. What is the material yield variance for the month?",
+      options: ["$900 adverse", "$1,200 favourable", "$1,600 adverse", "$1,200 adverse"],
+      answer: 3,
+      wrong: {
+        0: "This values the 300 kg shortfall in output at the standard cost of a kg of input ($3) instead of a kg of output ($4).",
+        1: "Output was less than expected from the input used, so the variance is adverse.",
+        2: "This values the 400 kg of extra input at the cost of a kg of output; extra input is valued at $3 a kg."
+      },
+      why: "Standard cost per kg of output = ($120 + $180) ÷ 75 = $4. Expected output = 12,000 x 0.75 = 9,000 kg; actual 8,700 kg: 300 kg x $4 = $1,200 adverse.",
+      rev: []
+    },
+    {
+      id: "d4b-15", o: "d4b", type: "mc", marks: 2, diff: 2,
+      stem: "Dorrington Bakery Co makes pastry from butter, flour and water. To cut costs, the production manager has replaced part of the butter with cheaper vegetable fat, without changing the standard mix used for reporting. The month's report shows a large favourable material mix variance, and the manager has asked for a bonus. Which of the following is the MOST likely wider effect of the change?",
+      options: [
+        "Complaints rise and sales fall, as the cheaper mix lowers quality",
+        "The material price variance for butter becomes adverse",
+        "The labour efficiency variance is bound to be favourable",
+        "The yield variance is bound to be favourable as well"
+      ],
+      answer: 0,
+      wrong: {
+        1: "The price paid per kg of butter has not changed; less butter is used, which shows in the mix variance.",
+        2: "Nothing in the change makes labour faster; a new mix can even slow work down.",
+        3: "Mix and yield variances can move in opposite directions; a cheaper mix often gives a lower yield."
+      },
+      why: "A cheaper mix gives a favourable mix variance but may harm quality, so complaints and lost sales are the likely cost; variances should be read with quality measures.",
+      rev: []
+    },
+    {
+      id: "d4c-14", o: "d4c", type: "mc", marks: 2, diff: 2,
+      stem: "Graylands Chemicals Co's report for June shows a total material usage variance of $4,200 adverse for its main process. The process uses three materials, and the material mix variance for June is $1,300 favourable. The plant manager wants to know how much of the usage variance came from losses in the process. What is the material yield variance for June?",
+      options: ["$5,500 adverse", "$2,900 adverse", "$5,500 favourable", "$2,900 favourable"],
+      answer: 0,
+      wrong: {
+        1: "This subtracts the sizes, ignoring that the mix variance is favourable and the usage variance adverse.",
+        2: "The yield variance must be adverse to give an adverse usage variance with a favourable mix variance.",
+        3: "Both the size and the direction are wrong: usage = mix + yield, so yield = $4,200 A + $1,300 = $5,500 A."
+      },
+      why: "Usage variance = mix variance + yield variance. $4,200 adverse = $1,300 favourable + yield, so yield = $5,500 adverse.",
+      rev: []
     }
   ],
   mtq: [
@@ -1155,6 +1213,86 @@
         }
       ],
       rev: ["solve", "fact"]
+    },
+    {
+      id: "mtq-d4-02", area: "d", o: ["d4a", "d4b", "d4c", "d4d"],
+      scenario: "Kelderby Foods Co makes a beef soup for supermarkets in a continuous process. The standard input for a batch is 50 litres of stock at $1.20 a litre, 30 kg of vegetables at $2.00 a kg and 20 kg of beef at $6.00 a kg. A standard batch of 100 units of input (litres and kg are treated as equal units) should give 80 litres of soup, losses arising from evaporation and trimming. In June, to cut costs, the production manager, Rhodri, reduced the beef in each batch and added more stock and vegetables, without changing the standard. Rhodri is paid a bonus when the total material cost variance is favourable. During June the process used the inputs below and produced 15,600 litres of soup. Prices paid for all three materials were equal to standard. At the end of June one supermarket complained that the soup was 'thin and watery', and the quality team found that more batches than usual had to be reworked. The finance director has asked for an analysis of June's material variances before the bonus is paid.",
+      table: { caption: "Kelderby Foods Co: inputs used in June", head: ["Material", "Standard mix per batch", "Standard price", "Actual input in June"], rows: [["Stock", "50 litres", "$1.20 a litre", "10,400 litres"], ["Vegetables", "30 kg", "$2.00 a kg", "6,600 kg"], ["Beef", "20 kg", "$6.00 a kg", "3,000 kg"], ["Total", "100 units", "", "20,000 units"]] },
+      items: [
+        {
+          id: "mtq-d4-02-1", type: "num", marks: 2, diff: 2,
+          stem: "What is the total material mix variance for June? Give the size of the variance to the nearest $.",
+          answer: { value: 4320, dp: 0, unit: "$" },
+          steps: [
+            "Actual input of 20,000 units in the standard mix: stock 10,000, vegetables 6,000, beef 4,000.",
+            "Stock: (10,000 - 10,400) x $1.20 = $480 adverse.",
+            "Vegetables: (6,000 - 6,600) x $2.00 = $1,200 adverse.",
+            "Beef: (4,000 - 3,000) x $6.00 = $6,000 favourable.",
+            "Mix variance = $6,000 - $480 - $1,200 = $4,320 favourable."
+          ],
+          why: "Using 1,000 kg less of the dearest input than the standard mix allows saves more than the extra stock and vegetables cost, so the mix variance is favourable.",
+          rev: []
+        },
+        {
+          id: "mtq-d4-02-2", type: "mc", marks: 2, diff: 2,
+          stem: "What is the material yield variance for June?",
+          options: ["$960 adverse", "$1,200 favourable", "$1,200 adverse", "$3,120 favourable"],
+          answer: 2,
+          wrong: {
+            0: "This values the 400-litre shortfall at the standard cost of a unit of input ($2.40) instead of a litre of output ($3.00).",
+            1: "Output was below the 16,000 litres expected from the input, so the variance is adverse.",
+            3: "This is the total usage variance, which also contains the mix variance."
+          },
+          why: "Standard cost per litre of output = $240 ÷ 80 = $3.00. Expected output = 20,000 x 0.8 = 16,000 litres; actual 15,600: 400 x $3.00 = $1,200 adverse.",
+          rev: []
+        },
+        {
+          id: "mtq-d4-02-3", type: "mc", marks: 2, diff: 2,
+          stem: "What is the total material usage variance for June?",
+          options: ["$4,320 favourable", "$3,120 adverse", "$5,520 favourable", "$3,120 favourable"],
+          answer: 3,
+          wrong: {
+            0: "This is the mix variance only; the adverse yield variance must be included.",
+            1: "The size is right, but the inputs used cost less at standard prices than the standard allows for this output: favourable.",
+            2: "This treats the yield variance as favourable; output fell short, so it is adverse."
+          },
+          why: "Standard input for 15,600 litres = 19,500 units: stock 9,750, vegetables 5,850, beef 3,900. Stock $780 A + vegetables $1,500 A + beef $5,400 F = $3,120 F, the mix variance plus the yield variance.",
+          rev: []
+        },
+        {
+          id: "mtq-d4-02-4", type: "match", marks: 2, diff: 2,
+          stem: "Are the following statements about Kelderby's June variances true or false?",
+          rows: [
+            "The favourable mix variance arises because less beef, the dearest input, was used than the standard mix allows.",
+            "The adverse yield variance may be linked to the change in mix, for example through reworked batches.",
+            "A favourable mix variance shows that the quality of the soup has improved.",
+            "The yield variance is valued at the standard cost of a unit of input."
+          ],
+          cols: ["True", "False"],
+          answer: [0, 0, 1, 1],
+          why: "Less beef than standard explains the favourable mix; a cheaper mix often lowers yield and quality. A favourable mix says nothing good about quality, and yield is valued at the standard cost of a unit of output.",
+          rev: []
+        },
+        {
+          id: "mtq-d4-02-5", type: "mc", marks: 2, diff: 3,
+          stem: "Which action would BEST help Kelderby control the process without encouraging Rhodri to cut quality?",
+          options: [
+            "Report quality measures, such as complaints and rework, beside the variances",
+            "Pay Rhodri's bonus on the favourable mix variance alone",
+            "Change the standard mix each month to the mix actually used",
+            "Stop reporting the yield variance, as losses cannot be controlled"
+          ],
+          answer: 0,
+          wrong: {
+            1: "Rewarding the mix variance alone encourages more use of cheap inputs, the cause of the complaints.",
+            2: "A standard that follows actual use hides every change in mix, so nothing would be controlled.",
+            3: "Losses partly depend on the mix and the process, so the yield variance is useful information."
+          },
+          why: "Variances measure cost, not quality. Setting complaints, rework and customer tests beside them shows when a cheaper mix harms the product.",
+          rev: []
+        }
+      ],
+      rev: []
     }
   ],
   cr: [

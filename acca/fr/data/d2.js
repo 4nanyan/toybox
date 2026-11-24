@@ -1535,6 +1535,148 @@
       why: "The two gains differ by the post-acquisition profits, less impairment, that the group has already counted in its reserves.",
       rev: ["solve", "fact"]
     },
+    {
+      id: "d2a-16", o: "d2a", type: "num", marks: 2, diff: 2,
+      stem: "On 1 July 20X6 Garwick Co bought 3,000,000 of the 4,000,000 $1 shares of Hesketh Co for $9,500,000 in cash. At that date Hesketh's statement of financial position showed share capital of $4,000,000, share premium of $1,000,000 and retained earnings of $3,600,000, and its land was worth $800,000 more than its carrying amount. The non-controlling interest is measured at its share of net assets. What is the goodwill arising on the acquisition? Give your answer in $'000.",
+      answer: { value: 2450, dp: 0, unit: "$'000" },
+      steps: [
+        "Net assets at acquisition = share capital 4,000 + share premium 1,000 + retained earnings 3,600 + land uplift 800 = 9,400.",
+        "NCI = 25% x 9,400 = 2,350.",
+        "Goodwill = 9,500 + 2,350 - 9,400 = 2,450."
+      ],
+      why: "Net assets at acquisition are the subsidiary's equity, share capital plus reserves, plus fair value adjustments. Share capital is counted once; adding it again overstates net assets and understates goodwill.",
+      rev: []
+    },
+    {
+      id: "d2b-16", o: "d2b", type: "num", marks: 2, diff: 3,
+      stem: "On 1 April 20X7 Lyndon Co bought 30% of the shares of Merrick Co for $3,000,000, giving it significant influence. Merrick's profit for the year ended 31 December 20X7 was $1,600,000, earned evenly through the year, and on 30 November 20X7 Merrick paid a dividend of $400,000. There has been no impairment. At what amount is the investment in associate shown in Lyndon's consolidated statement of financial position at 31 December 20X7? Give your answer in $'000.",
+      answer: { value: 3240, dp: 0, unit: "$'000" },
+      steps: [
+        "Share of profit since acquisition = 30% x 1,600 x 9/12 = 360.",
+        "Dividend received = 30% x 400 = 120, which reduces the investment.",
+        "Investment in associate = 3,000 + 360 - 120 = 3,240."
+      ],
+      why: "Under the equity method the investment is cost plus the group's share of the associate's profit since acquisition, time-apportioned in the year of purchase, less dividends received from it.",
+      rev: []
+    },
+    {
+      id: "d2b-17", o: "d2b", type: "num", marks: 2, diff: 2,
+      stem: "Treloar Co bought 80% of Venn Co on 1 January 20X4, when Venn's revaluation surplus was $600,000. Both companies revalue their land. At 31 December 20X7 Treloar's own revaluation surplus is $2,000,000 and Venn's is $1,500,000. No fair value adjustments were made at acquisition. What is the revaluation surplus in the consolidated statement of financial position at 31 December 20X7? Give your answer in $'000.",
+      answer: { value: 2720, dp: 0, unit: "$'000" },
+      steps: [
+        "Venn's post-acquisition revaluation surplus = 1,500 - 600 = 900.",
+        "Group share = 80% x 900 = 720.",
+        "Group revaluation surplus = 2,000 + 720 = 2,720."
+      ],
+      why: "The subsidiary's surplus at acquisition is pre-acquisition and goes into the goodwill working; only the rise since acquisition is shared, the group's 80% to the group surplus and 20% to the NCI.",
+      rev: []
+    },
+    {
+      id: "d2b-18", o: "d2b", type: "mc", marks: 2, diff: 3,
+      stem: "Ambrose Co bought 70% of Belling Co on 1 January 20X6, measuring the non-controlling interest at its fair value of $3,000,000. Belling's retained earnings were then $2,500,000 and it had no revaluation surplus. At 31 December 20X7 Belling's retained earnings are $4,100,000, and it has a revaluation surplus of $500,000 from revaluing its land in 20X7. Goodwill has been impaired by $200,000 to date. What is the non-controlling interest at 31 December 20X7?",
+      options: ["$3,420,000", "$3,570,000", "$3,630,000", "$3,430,000"],
+      answer: 1,
+      wrong: { 0: "This leaves out the NCI's 30% of the post-acquisition revaluation surplus.", 2: "This leaves out the NCI's 30% share of the goodwill impairment, borne by it under the fair value method.", 3: "This charges the whole impairment to the NCI instead of its 30% share." },
+      why: "NCI = 3,000 + 30% x (retained earnings 1,600 + revaluation surplus 500) - 30% x 200 = 3,000 + 630 - 60 = $3,570,000.",
+      rev: []
+    },
+    {
+      id: "d2c-16", o: "d2c", type: "mc", marks: 2, diff: 2,
+      stem: "On 1 October 20X6 Penhallow Co bought 40% of Rosco Co and gained significant influence. For the year ended 31 March 20X7 Rosco's profit after tax was $2,400,000, earned evenly, and on 31 March 20X7 it paid a dividend of $500,000. Penhallow recorded its share of the dividend in investment income. What is shown as the share of profit of associate in Penhallow's consolidated statement of profit or loss for the year ended 31 March 20X7?",
+      options: ["$480,000", "$960,000", "$280,000", "$680,000"],
+      answer: 0,
+      wrong: { 1: "This takes 40% of the whole year's profit; only the six months since acquisition count.", 2: "This deducts the dividend received; dividends reduce the investment, not the share of profit.", 3: "This adds the dividend received, which is removed from investment income and not added to the share of profit." },
+      why: "Share of profit = 40% x $2,400,000 x 6/12 = $480,000, in the investing category. The $200,000 dividend is taken out of investment income, as the share of profit replaces it.",
+      rev: []
+    },
+    {
+      id: "d2c-17", o: "d2c", type: "num", marks: 2, diff: 3,
+      stem: "Corbin Co has owned 60% of Dalby Co for several years. For the year ended 31 December 20X7 Dalby's profit for the year was $1,500,000, and it recognised a revaluation gain on its land of $400,000 in other comprehensive income. During the year Dalby sold goods to Corbin for $1,000,000 at a mark-up of 25% on cost, and Corbin still held half of them at the year end. What is the total comprehensive income attributable to the non-controlling interest? Give your answer in $'000.",
+      answer: { value: 720, dp: 0, unit: "$'000" },
+      steps: [
+        "Unrealised profit = 500 x 25/125 = 100; Dalby sold the goods, so it reduces Dalby's profit.",
+        "Dalby's adjusted total comprehensive income = 1,500 - 100 + 400 = 1,800.",
+        "NCI = 40% x 1,800 = 720 (profit 560 and other comprehensive income 160)."
+      ],
+      why: "Total comprehensive income is split between owners of the parent and the NCI. The NCI takes its share of the subsidiary's adjusted profit and of its other comprehensive income.",
+      rev: []
+    },
+    {
+      id: "d2c-18", o: "d2c", type: "mc", marks: 2, diff: 1,
+      stem: "Fenmore Co has owned 75% of Gale Co for several years. For the year ended 30 June 20X7 Fenmore's revenue was $40m and Gale's was $16m. During the year Gale sold goods to Fenmore for $2m. A trainee proposes to include 75% of Gale's revenue in the consolidated figure, because Fenmore owns only 75% of Gale. What is the consolidated revenue for the year?",
+      options: ["$50.0m", "$56.0m", "$54.0m", "$50.5m"],
+      answer: 2,
+      wrong: { 0: "This is the trainee's method: a subsidiary's lines are added in full, never at the group's share.", 1: "This leaves in the $2m of intra-group sales, which the group cannot make to itself.", 3: "This takes 75% of both Gale's revenue and the intra-group sales; both are taken in full." },
+      why: "Revenue = $40m + 100% of $16m - $2m intra-group = $54m. The 25% owned outside the group is shown only as the NCI's share of profit, never by scaling down the lines.",
+      rev: []
+    },
+    {
+      id: "d2d-16", o: "d2d", type: "num", marks: 2, diff: 3,
+      stem: "Hartland Co has owned 80% of Iford Co for several years. On 1 January 20X7 Iford sold Hartland a machine for $900,000; its carrying amount in Iford's books was $600,000 and its remaining useful life was five years, unchanged by the sale. At 31 December 20X7 Hartland's retained earnings are $10,000,000 and Iford's post-acquisition retained earnings, before any adjustment for the machine, are $2,000,000. There are no other adjustments. What are the consolidated retained earnings at 31 December 20X7? Give your answer in $'000.",
+      answer: { value: 11408, dp: 0, unit: "$'000" },
+      steps: [
+        "Profit on transfer = 900 - 600 = 300; depreciation added back = 300 / 5 = 60; unrealised at the year end = 240.",
+        "Iford sold, so its adjusted post-acquisition retained earnings = 2,000 - 240 = 1,760.",
+        "Consolidated retained earnings = 10,000 + 80% x 1,760 = 10,000 + 1,408 = 11,408."
+      ],
+      why: "When the subsidiary is the seller, the profit on transfer, less the extra depreciation added back, adjusts its post-acquisition profit, so the group bears only 80% and the NCI the rest.",
+      rev: []
+    },
+    {
+      id: "d2d-17", o: "d2d", type: "mc", marks: 2, diff: 3,
+      stem: "Jasper Co owns 70% of Kemble Co; the non-controlling interest was measured at its fair value of $2,400,000 at acquisition. At 31 March 20X8 Kemble's post-acquisition retained earnings are $1,500,000, before the following. On 1 April 20X7 Kemble sold plant to Jasper for $1,000,000; its carrying amount was $800,000 and it had four years of life left. There is no goodwill impairment. What is the non-controlling interest at 31 March 20X8?",
+      options: ["$2,850,000", "$2,790,000", "$2,700,000", "$2,805,000"],
+      answer: 3,
+      wrong: { 0: "This makes no adjustment for the profit on the plant, which Kemble made as seller.", 1: "This removes the $200,000 profit but not the $50,000 of excess depreciation added back.", 2: "This charges the whole net adjustment of $150,000 to the NCI instead of its 30% share." },
+      why: "Unrealised profit = 200 - 200 / 4 = 150, made by Kemble. NCI = 2,400 + 30% x (1,500 - 150) = 2,400 + 405 = $2,805,000.",
+      rev: []
+    },
+    {
+      id: "d2d-18", o: "d2d", type: "mc", marks: 2, diff: 3,
+      stem: "Lowther Co owns 75% of Morland Co. On 1 October 20X6 Morland sold Lowther a delivery vehicle for $260,000; its carrying amount was $200,000 and it had three years of life left from that date. The group's year ends on 31 March, and depreciation is charged monthly. Which adjustments are made in the consolidated statement of profit or loss for the year ended 31 March 20X7?",
+      options: [
+        "Remove the $60,000 gain, cut depreciation by $10,000, cut the NCI's profit by $12,500",
+        "Remove the $60,000 gain, cut depreciation by $20,000, cut the NCI's profit by $10,000",
+        "Remove the $60,000 gain, cut depreciation by $10,000, leave the NCI's profit unchanged",
+        "Remove $45,000 of the gain, the group's 75%, and leave depreciation unchanged"
+      ],
+      answer: 0,
+      wrong: { 1: "This takes a full year's excess depreciation; the vehicle has been in the group's use for six months.", 2: "Morland sold the vehicle, so the net adjustment cuts its profit and the NCI shares it.", 3: "The whole gain is removed: a sale within the group creates no profit for the group." },
+      why: "Excess depreciation = $60,000 / 3 x 6/12 = $10,000. The net $50,000 reduces Morland's profit, so the NCI's share falls by 25% x $50,000 = $12,500.",
+      rev: []
+    },
+    {
+      id: "d2e-16", o: "d2e", type: "num", marks: 2, diff: 2,
+      stem: "On 1 January 20X7 Northam Co bought 80% of Otterly Co. At that date Otterly's inventory was worth $150,000 more than its cost, and all of it was sold by 30 June 20X7; its buildings were worth $900,000 more than their carrying amount, with 15 years of life left. Otterly's profit for the year ended 31 December 20X7 was $2,000,000. What profit for the year is attributable to the non-controlling interest in the consolidated statement of profit or loss? Give your answer in $'000.",
+      answer: { value: 358, dp: 0, unit: "$'000" },
+      steps: [
+        "Inventory uplift charged to cost of sales when sold = 150.",
+        "Extra depreciation on buildings = 900 / 15 = 60.",
+        "Adjusted profit = 2,000 - 150 - 60 = 1,790; NCI = 20% x 1,790 = 358."
+      ],
+      why: "Fair value uplifts reverse through the subsidiary's post-acquisition profit, as cost of sales when the inventory is sold and as extra depreciation, so the NCI shares them.",
+      rev: []
+    },
+    {
+      id: "d2f-16", o: "d2f", type: "mc", marks: 2, diff: 2,
+      stem: "Polwin Co bought 60% of Quarne Co and measured the non-controlling interest at its fair value of $4,000,000 at acquisition. Goodwill was $3,000,000. At 31 December 20X7 goodwill is impaired by $500,000, and Quarne's post-acquisition retained earnings are $1,000,000; there are no other adjustments. What is the non-controlling interest in the consolidated statement of financial position at 31 December 20X7?",
+      options: ["$4,400,000", "$4,100,000", "$4,200,000", "$3,900,000"],
+      answer: 2,
+      wrong: { 0: "This leaves out the NCI's share of the impairment, which it bears under the fair value method.", 1: "This charges the NCI with 60% of the impairment, the parent's share, not its own 40%.", 3: "This charges the whole impairment to the NCI." },
+      why: "NCI = 4,000 + 40% x 1,000 - 40% x 500 = 4,000 + 400 - 200 = $4,200,000. With the NCI at fair value, the impairment is shared by holdings.",
+      rev: []
+    },
+    {
+      id: "d2h-15", o: "d2h", type: "num", marks: 2, diff: 2,
+      stem: "On 30 June 20X7 Rexford Co sold its whole 80% holding in Selby Co for $12,000,000 in cash. Goodwill on Selby, with the non-controlling interest at fair value, was $2,000,000 and has not been impaired. At 30 June 20X7 Selby's net assets in the consolidated statements were $10,500,000 and the non-controlling interest in Selby was $2,500,000. What is the gain on disposal in the consolidated statement of profit or loss? Give your answer in $'000.",
+      answer: { value: 2000, dp: 0, unit: "$'000" },
+      steps: [
+        "Carrying amount given up by the group = net assets 10,500 + goodwill 2,000 - NCI 2,500 = 10,000.",
+        "Gain = proceeds 12,000 - 10,000 = 2,000."
+      ],
+      why: "The group's gain compares the proceeds with the group's share of what leaves the group: the subsidiary's net assets and goodwill, less the part owned by the NCI.",
+      rev: []
+    }
   ],
   mtq: [
     {

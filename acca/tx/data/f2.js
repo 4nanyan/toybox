@@ -1391,6 +1391,57 @@
       wrong: { 1: "Exports are zero-rated, not imports.", 2: "Goods that are zero-rated in the UK, such as books, bear 0% on import too.", 3: "UK VAT applies to imports into the UK." },
       why: "Import VAT is charged as if the goods were supplied in the UK, at the rate that applies to those goods.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "f2a-15",
+      o: "f2a",
+      type: "num",
+      marks: 2,
+      diff: 3,
+      stem: "Bramwell Joinery Ltd is registered for VAT and prepares quarterly returns. In the quarter to 31 March 2026 it made standard-rated sales of £84,000 and zero-rated sales of £20,000, both excluding VAT. Its standard-rated purchases and expenses were £30,000 excluding VAT, including £1,500 for entertaining UK customers. It also bought a new car for its sales manager, who uses it privately, for £21,600, and a delivery van for £14,400, both including VAT. What is the VAT payable for the quarter? Give your answer to the nearest £.",
+      answer: { value: 8700, dp: 0, unit: "£" },
+      steps: [
+        "Output VAT: £84,000 x 20% = £16,800; zero-rated sales carry no VAT.",
+        "Input VAT on purchases: (£30,000 - £1,500) x 20% = £5,700; customer entertaining is blocked.",
+        "Van: £14,400 x 1/6 = £2,400; the car has private use, so its VAT is blocked.",
+        "Payable = £16,800 - £5,700 - £2,400 = £8,700."
+      ],
+      why: "VAT payable is output VAT less reclaimable input VAT; VAT on customer entertaining and on a car with private use cannot be reclaimed, while VAT on a van can.",
+      rev: []
+    },
+    {
+      id: "f2a-16",
+      o: "f2a",
+      type: "mc",
+      marks: 2,
+      diff: 1,
+      stem: "Corran Signs Ltd is registered for VAT, prepares quarterly returns and files them through Making Tax Digital software. It has a VAT quarter ending on 30 September 2025, and the managing director wants to know the deadline for that quarter. The company's corporation tax year ends on 31 December. By what date must the return for the quarter be filed and the VAT paid?",
+      options: ["7 November 2025", "31 October 2025", "30 November 2025", "31 January 2026"],
+      answer: 0,
+      wrong: {
+        "1": "One month after the quarter is too early; the deadline is one month and seven days.",
+        "2": "Two months is the deadline for an annual accounting return, not a quarterly one.",
+        "3": "31 January is the self-assessment date for income tax."
+      },
+      why: "A VAT return is filed and paid one month and seven days after the end of the period: 7 November 2025.",
+      rev: []
+    },
+    {
+      id: "f2c-14",
+      o: "f2c",
+      type: "mc",
+      marks: 2,
+      diff: 3,
+      stem: "Penrose Fabrics Ltd sells curtain fabric to a hotel chain at a list price of £6,000, excluding VAT. It gives the chain a 10% trade discount and offers a further 5% discount for payment within 14 days. The hotel chain pays within 14 days and takes the discount. Penrose Fabrics Ltd is registered for VAT and does not use any special scheme. What output VAT is due on the sale?",
+      options: ["£1,080", "£1,200", "£1,026", "£1,140"],
+      answer: 2,
+      wrong: {
+        "0": "This ignores the prompt payment discount, which was taken, so VAT follows the amount actually paid.",
+        "1": "This uses the list price, ignoring both discounts.",
+        "3": "This ignores the trade discount, which always reduces the value of the supply."
+      },
+      why: "Trade discount: £6,000 x 90% = £5,400. The prompt payment discount was taken: £5,400 x 95% = £5,130. Output VAT = £5,130 x 20% = £1,026.",
+      rev: []
     }
   ],
   mtq: [
@@ -1520,6 +1571,108 @@
         }
       ],
       rev: ['solve', 'fact']
+    },
+    {
+      id: "mtq-f2-03",
+      area: "f",
+      o: ["f2a", "f2d", "f2c", "f2f"],
+      scenario: "Kellbrook Ltd, which makes garden machinery, has been registered for VAT since 2012 and prepares quarterly VAT returns; it does not use any special scheme. Its figures for the quarter to 31 March 2026 are in the table, all excluding VAT unless stated. The standard-rated purchases and expenses include £2,400 for entertaining UK customers. The new car is used by the managing director, partly for private journeys; the leased car is used by a sales manager who also uses it privately. On 12 February 2026 the company sold a machine for £10,000, offering a 3% discount for payment within 14 days; the customer paid within 14 days, and this sale is not in the sales figures. Two debts were written off in the company's records in March 2026: an invoice for £3,600 including VAT, due for payment on 15 August 2025, and one for £1,440 including VAT, due on 30 November 2025. No relief has been claimed for either. The company's turnover is about £680,000 a year. The finance director is worried that the return may be filed or paid late, as the accounts team is short-staffed, and asks what would happen in that case and whether an error found in this return could be put right later.",
+      table: {
+        caption: "Kellbrook Ltd: quarter to 31 March 2026 (£, excluding VAT)",
+        head: ["Item", "£"],
+        rows: [
+          ["Standard-rated sales", "148,000"],
+          ["Zero-rated sales", "22,000"],
+          ["Standard-rated purchases and expenses", "64,000"],
+          ["Staff party", "1,800"],
+          ["New car for the managing director", "28,000"],
+          ["Lease of the sales manager's car (quarterly rent)", "900"],
+          ["New delivery van", "30,000"]
+        ]
+      },
+      items: [
+        {
+          id: "mtq-f2-03-1",
+          type: "num",
+          marks: 2,
+          diff: 2,
+          stem: "What is Kellbrook Ltd's output VAT for the quarter to 31 March 2026? Give your answer to the nearest £.",
+          answer: { value: 31540, dp: 0, unit: "£" },
+          steps: [
+            "Standard-rated sales: £148,000 x 20% = £29,600; zero-rated sales carry no VAT.",
+            "Machine: the discount was taken, so VAT is on £10,000 x 97% = £9,700: £1,940.",
+            "Output VAT = £29,600 + £1,940 = £31,540."
+          ],
+          why: "Output VAT is charged on the consideration actually received: when a prompt payment discount is taken, VAT is on the discounted amount.",
+          rev: []
+        },
+        {
+          id: "mtq-f2-03-2",
+          type: "num",
+          marks: 2,
+          diff: 3,
+          stem: "What input VAT can Kellbrook Ltd reclaim for the quarter, before any bad debt relief? Give your answer to the nearest £.",
+          answer: { value: 18770, dp: 0, unit: "£" },
+          steps: [
+            "Purchases and expenses: (£64,000 - £2,400) x 20% = £12,320; customer entertaining is blocked.",
+            "Staff party: £1,800 x 20% = £360. Van: £30,000 x 20% = £6,000.",
+            "New car with private use: blocked. Leased car with private use: 50% of £180 = £90.",
+            "Total = £12,320 + £360 + £6,000 + £90 = £18,770."
+          ],
+          why: "VAT on customer entertaining and on buying a car with private use is blocked; staff entertaining and vans are reclaimable; 50% of VAT on leasing a car with private use is blocked.",
+          rev: []
+        },
+        {
+          id: "mtq-f2-03-3",
+          type: "mc",
+          marks: 2,
+          diff: 2,
+          stem: "How much bad debt relief can Kellbrook Ltd claim in its return for the quarter to 31 March 2026?",
+          options: ["£840", "£0", "£3,600", "£600"],
+          answer: 3,
+          wrong: {
+            "0": "The £1,440 debt was due on 30 November 2025, so it is not yet 6 months overdue.",
+            "1": "The £3,600 debt is over 6 months past its due date and written off, so relief is available.",
+            "2": "Relief is for the output VAT on the debt (1/6 of £3,600), not the whole debt."
+          },
+          why: "Relief needs a debt over 6 months past its due date and written off: only the debt due on 15 August 2025 qualifies, giving £3,600 x 1/6 = £600.",
+          rev: []
+        },
+        {
+          id: "mtq-f2-03-4",
+          type: "mc",
+          marks: 2,
+          diff: 1,
+          stem: "By what date must Kellbrook Ltd file its return for the quarter to 31 March 2026 and pay the VAT?",
+          options: ["30 April 2026", "7 April 2026", "7 May 2026", "31 May 2026"],
+          answer: 2,
+          wrong: {
+            "0": "One month after the quarter is too early; the deadline is one month and seven days.",
+            "1": "Seven days after the quarter end leaves out the month.",
+            "3": "The deadline is one month and seven days after the quarter, not two months."
+          },
+          why: "Returns and payment are due one month and seven days after the end of the quarter: 7 May 2026.",
+          rev: []
+        },
+        {
+          id: "mtq-f2-03-5",
+          type: "match",
+          marks: 2,
+          diff: 2,
+          stem: "Are the following statements about Kellbrook Ltd's return for the quarter to 31 March 2026 true or false?",
+          rows: [
+            "If the VAT is paid 20 days late, a late payment penalty of 3% of the VAT then unpaid is charged",
+            "If the VAT is paid 10 days late, there is no late payment penalty, but interest is charged",
+            "The zero-rated sales must be left out of the VAT return",
+            "A careless net error of £8,000 found later can be corrected on the next return"
+          ],
+          cols: ["True", "False"],
+          answer: [0, 0, 1, 0],
+          why: "No penalty up to 15 days late, 3% from 16 to 30 days; interest runs from the due date. Zero-rated sales are taxable supplies and appear on the return. An error up to the greater of £10,000 and 1% of turnover, not deliberate, can be corrected on the next return.",
+          rev: []
+        }
+      ],
+      rev: []
     }
   ],
   cr: [

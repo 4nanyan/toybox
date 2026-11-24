@@ -926,6 +926,28 @@
       wrong: { 0: "This is last year's EPS unrestated, which is not comparable with this year's.", 1: "This multiplies by 5/4 instead of 4/5: more shares mean a lower EPS.", 2: "This uses 3/4, treating the issue as 1 for every 3 held." },
       why: "A 1 for 4 bonus issue turns 4 shares into 5, so last year's EPS is restated as 40c x 4/5 = 32c.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "c3b-15", o: "c3b", type: "num", marks: 2, diff: 3,
+      stem: "Ashby Co and Brindle Co run similar delivery businesses and each bought a fleet of vans for $12.0m at the start of the year ended 31 December 20X7. Ashby depreciates its fleet straight line over four years and Brindle over six, with no residual value. Ashby has no investing income; its profit before financing and income taxes is $3.0m and its capital employed at 31 December 20X7 is $25.0m. What would Ashby's return on capital employed be if it used Brindle's six-year life? Give your answer as a percentage to one decimal place.",
+      answer: { value: 15.4, dp: 1, unit: "%" },
+      steps: [
+        "Depreciation: four years $12.0m / 4 = $3.0m; six years $12.0m / 6 = $2.0m; $1.0m less.",
+        "Profit before financing and income taxes = $3.0m + $1.0m = $4.0m.",
+        "The fleet's carrying amount, and so capital employed, is also $1.0m higher: $25.0m + $1.0m = $26.0m.",
+        "ROCE = $4.0m / $26.0m x 100 = 15.38%, or 15.4% to one decimal place (against 12.0% as reported)."
+      ],
+      why: "A longer useful life lowers depreciation, raising both profit and the carrying amount of the assets. Comparing the two companies needs both put on the same policy first.",
+      rev: []
+    },
+    {
+      id: "c3c-14", o: "c3c", type: "mc", marks: 2, diff: 2,
+      stem: "Merrow Co's operating profit rose by 25% to $5.0m in the year ended 30 June 20X7, and its directors call it a record year. Its depreciation was $1.0m. During the year its trade receivables rose by $2.4m and its inventory by $1.6m, while its trade payables did not change. There were no other non-cash items. What was Merrow's cash generated from operations for the year?",
+      options: ["$2.0m", "$6.0m", "$10.0m", "Nil"],
+      answer: 0,
+      wrong: { 1: "This adds back depreciation but ignores the $4.0m of cash tied up in receivables and inventory.", 2: "This adds the rises in receivables and inventory instead of deducting them.", 3: "This deducts depreciation instead of adding it back: depreciation reduced profit but used no cash." },
+      why: "Cash generated from operations = $5.0m + $1.0m depreciation - $2.4m - $1.6m = $2.0m: only 40% of the profit became cash, a warning the profit figure alone does not give.",
+      rev: []
     }
   ],
   mtq: [

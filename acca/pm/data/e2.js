@@ -1659,6 +1659,68 @@
       },
       why: "Common policies and bases remove accounting differences; ROI, RI and non-financial measures against targets suited to each division allow for size, risk and stage of life.",
       rev: ["solve", "fact"]
+    },
+    // added 2026-11-24: cases (Section A style)
+    {
+      id: "e2b-16", o: "e2b", type: "mc", marks: 2, diff: 3,
+      stem: "Division Ast of Lomond Group makes a valve with a variable cost of $40 and absorbed fixed overhead of $15 a unit. It sells all it can make to outside customers at $70 a valve, paying selling costs of $5 a valve that would not arise on sales inside the group. Division Bree now wants to buy valves from Ast. Ast is working at full capacity. What is the minimum transfer price per valve that Ast should accept?",
+      options: ["$40", "$70", "$55", "$65"],
+      answer: 3,
+      wrong: {
+        0: "Variable cost is the minimum only with spare capacity; here each transfer loses an outside sale.",
+        1: "This ignores the $5 selling cost that Ast saves on an internal sale.",
+        2: "Full cost includes fixed overhead that does not change, and it ignores the contribution lost."
+      },
+      why: "At full capacity the minimum is marginal cost plus the contribution lost on the outside sale: $40 + ($70 - $5 - $40) = $65, which equals the external price less the selling cost saved.",
+      rev: []
+    },
+    {
+      id: "e2c-16", o: "e2c", type: "mc", marks: 2, diff: 2,
+      stem: "Fernhill Group's Division A makes a component with a variable cost of $50 and transfers it to Division B at full cost plus 20%, which is $96. Division A has plenty of spare capacity. Division B's manager has found an outside supplier offering the same component at $85 and has started to buy from it, saying this improves his division's profit. What is the effect on Fernhill Group's profit of each component Division B buys from the outside supplier instead of from Division A?",
+      options: [
+        "$11 higher, the saving for Division B",
+        "$35 lower, the extra cost to the group",
+        "$11 lower, the price difference",
+        "No effect, as the cost only moves between divisions"
+      ],
+      answer: 1,
+      wrong: {
+        0: "Division B saves $11, but the group pays $85 outside instead of $50 of extra cost inside: the transfer price misleads B.",
+        2: "The group compares the outside price with Division A's variable cost, not with the transfer price.",
+        3: "Buying outside brings in a new cost of $85 and saves only $50 of A's variable cost, so group profit changes."
+      },
+      why: "With spare capacity, making a component costs the group only its variable cost of $50; buying it costs $85. Each outside purchase lowers group profit by $35, although it raises B's: a full-cost transfer price causes a dysfunctional decision.",
+      rev: []
+    },
+    {
+      id: "e2e-16", o: "e2e", type: "mc", marks: 2, diff: 2,
+      stem: "The Ronda division of Castell Co earns a profit of $2.4m on net assets of $16m. Castell's cost of capital is 12%. Ronda's manager, who is judged on return on investment, is considering a project costing $3m that would earn a profit of $390,000 a year. What would the project do to Ronda's return on investment and residual income?",
+      options: [
+        "Return on investment rises; residual income rises",
+        "Return on investment falls; residual income falls",
+        "Return on investment rises; residual income falls",
+        "Return on investment falls; residual income rises"
+      ],
+      answer: 3,
+      wrong: {
+        0: "The project's 13% return is below the division's 15%, so return on investment falls.",
+        1: "The project earns more than the 12% cost of capital, so residual income rises.",
+        2: "Both are the wrong way round: ROI falls to 14.7%, and RI rises by $30,000."
+      },
+      why: "ROI falls from 15.0% to $2.79m ÷ $19m = 14.7%, so a manager judged on ROI may reject a project that earns 13%, above the 12% cost of capital. RI rises from $480,000 to $510,000.",
+      rev: []
+    },
+    {
+      id: "e2e-17", o: "e2e", type: "num", marks: 2, diff: 2,
+      stem: "The Hadley division of Brookmere Co reports a profit of $750,000 after a head office charge of $150,000, which its manager cannot influence. The division's controllable net assets are $6.0m. Brookmere's cost of capital is 9%, but the board uses a divisional cost of capital of 11% for Hadley because its business is riskier. What is Hadley's residual income for judging its manager? Give your answer to the nearest $.",
+      answer: { value: 240000, dp: 0, unit: "$" },
+      steps: [
+        "Controllable profit = $750,000 + $150,000 = $900,000.",
+        "Imputed interest = 11% x $6,000,000 = $660,000.",
+        "Residual income = $900,000 - $660,000 = $240,000."
+      ],
+      why: "A manager is judged on controllable profit, so the head office charge is added back, and the imputed interest uses the cost of capital for the division's risk.",
+      rev: []
     }
   ],
   mtq: [
