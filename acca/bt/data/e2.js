@@ -203,6 +203,33 @@
       wrong: { 0: "Without clear objectives the team does not know what to achieve.", 1: "Poor communication leaves members uninformed and confused.", 3: "Without resources the team cannot do the work well." },
       why: "Clearly divided roles help a team work well, as each member knows what to do. Unclear objectives, poor communication and poor resources are all common causes of ineffectiveness.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "e2a-17", o: "e2a", type: "mc", marks: 2, diff: 2,
+      stem: "The credit control team at Bramwell Tiles is skilled and keen, and its systems work well. Last month the company split responsibility for the team between the sales director and the financial controller. Each now tells the team which overdue customers to chase first, and their lists differ. Some customers are chased twice in a week and others not at all. What is the most likely cause of the team's ineffectiveness?",
+      options: ["Lack of skills or training in the team", "Low motivation among the staff", "Poor equipment and systems", "Unclear authority and objectives"],
+      answer: 3,
+      wrong: { 0: "The team is described as skilled.", 1: "The team is described as keen, so motivation is not the problem.", 2: "The case says the systems work well." },
+      why: "Two managers give different priorities, so staff do not know whose instructions to follow or what they must achieve. Unclear authority and objectives are a cause in the work, not in the people.",
+      rev: []
+    },
+    {
+      id: "e2a-18", o: "e2a", type: "match", marks: 2, diff: 2,
+      stem: "Lowther Opticians has asked its area manager to look into poor results at one of its branches. She visits the branch for a week and lists four findings. Match each finding to whether it is a sign of ineffectiveness, a cause of ineffectiveness, or an effect on the branch's performance.",
+      rows: ["Receptionists have never been told which tasks are theirs", "Receptionists are often absent on Mondays", "Several patients have moved to a rival after missed appointments", "The booking system crashes most afternoons"],
+      cols: ["Sign", "Cause", "Effect on performance"],
+      answer: [1, 0, 2, 1],
+      why: "Unclear roles and an unreliable system lead to poor work, so they are causes. Frequent absence shows something is wrong, so it is a sign. Losing patients to a rival is the result for the branch's performance.",
+      rev: []
+    },
+    {
+      id: "e2a-19", o: "e2a", type: "mc", marks: 2, diff: 2,
+      stem: "Gareth is one of five claims handlers at Pennock Insurance. Over the last two months he has been off sick for several weeks in total. His four colleagues have taken on his cases as well as their own, working late most evenings. Two of them now say they feel stressed, and their error rates, which were low, have started to rise. Which of the following best describes what is happening in the team?",
+      options: ["Healthy conflict raising standards", "A skills gap among the claims staff", "Work overload spreading the problem", "Information overload from new systems"],
+      answer: 2,
+      wrong: { 0: "There is no disagreement in the case, and standards are falling, not rising.", 1: "Their errors were low before the extra work, so skill is not the issue.", 3: "No new systems are mentioned; the extra load is Gareth's cases." },
+      why: "When others pick up the slack, their workload and stress rise and they too become ineffective. Left alone, one person's ineffectiveness spreads through the team: a vicious circle.",
+      rev: []
     }
   ],
   mtq: [

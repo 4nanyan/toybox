@@ -670,6 +670,51 @@
       wrong: { 0: "The public-interest responsibility applies to accountants in business too.", 1: "Not being biased is independence of mind; appearance depends on how an informed outsider would see it.", 2: "Both statements are wrong." },
       why: "Every professional accountant shares the responsibility to act in the public interest. Independence in appearance depends on what a reasonable, informed third party would conclude, not only on the accountant's actual state of mind.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "f1a-16", o: "f1a", type: "match", marks: 2, diff: 2,
+      stem: "Velden Clothing buys garments from factories in several countries. This year, three things have shaped how it deals with those factories. Its directors want to know at which level of business ethics each one works: society, the corporation or the individual. Match each development to the level at which it works.",
+      rows: ["A new law, passed after public anger at unsafe factories, requires firms to report on their supply chains", "The board adopts a policy that every factory used must pass an independent safety inspection", "Anke, a buyer, turns down a factory owner's offer of a free holiday while she is choosing suppliers"],
+      cols: ["Society", "Corporation", "Individual"],
+      answer: [0, 1, 2],
+      why: "A law reflecting what the public expects of business works at the level of society. A board policy is the stance the corporation takes. Anke's own choice is ethics at the level of the individual.",
+      rev: []
+    },
+    {
+      id: "f1b-16", o: "f1b", type: "mc", marks: 2, diff: 3,
+      stem: "Lars Gunnarson, a management accountant at Corvane Hotels, is preparing the quarterly forecast for the board. He has learnt that a tour operator providing a fifth of bookings is about to collapse. Nobody has asked him to hide it, and he has no personal interest in the forecast, but he decides on his own to leave the news out of the board pack, believing it would cause panic. Which fundamental principle does Lars breach?",
+      options: ["Objectivity", "Confidentiality", "Professional behaviour", "Integrity"],
+      answer: 3,
+      wrong: { 0: "Objectivity is threatened by bias, a conflict of interest or undue influence; the case rules out pressure and personal interest.", 1: "Confidentiality concerns disclosing information outside; the board is entitled to it.", 2: "Professional behaviour concerns obeying the law and not discrediting the profession; leaving out facts users need is an integrity issue." },
+      why: "Integrity means being honest and never knowingly being linked with information that leaves out what users need, so that it misleads. Lars knowingly gives the board a misleading forecast.",
+      rev: []
+    },
+    {
+      id: "f1b-17", o: "f1b", type: "mc", marks: 2, diff: 3,
+      stem: "Signe Okafor, financial controller at Dunmere Retail, chairs the panel that will choose a new cleaning contractor next week. Three firms have bid. One of them is owned by her brother-in-law. Nobody has put any pressure on her, and she believes his firm's bid is honestly the best of the three. She has not yet decided how to proceed. Which fundamental principle is most at risk in this situation?",
+      options: ["Objectivity", "Integrity", "Confidentiality", "Professional competence and due care"],
+      answer: 0,
+      wrong: { 1: "Integrity concerns honesty and misleading information; nothing dishonest has happened, and she believes the bid is best.", 2: "No information is being disclosed.", 3: "Nothing suggests she lacks the skill to judge the bids." },
+      why: "A family link to a bidder is a conflict of interest that could bias, or seem to bias, her judgement, which is what objectivity guards against. She should declare it and step back from the choice.",
+      rev: []
+    },
+    {
+      id: "f1b-18", o: "f1b", type: "match", marks: 2, diff: 2,
+      stem: "Jasper Moll is a member of a professional accountancy body and works in practice at Rendall & Cray. In a review of his year, the firm's ethics partner notes four matters in his work, each a possible breach of a different fundamental principle. Match each matter to the principle it most directly breaches.",
+      rows: ["He named a local client close to insolvency to friends at a dinner party", "He took on a pension tax assignment though he has never studied pension rules and sought no help", "He approved an advert saying rival firms in the town 'cannot be trusted with your money'", "He signed a grant claim showing staff numbers he knew were too high"],
+      cols: ["Integrity", "Confidentiality", "Professional competence and due care", "Professional behaviour"],
+      answer: [1, 2, 3, 0],
+      why: "Telling friends about a client breaches confidentiality. Working beyond his skill without help breaches competence and due care. Running down rivals discredits the profession: professional behaviour. Signing figures he knows are false breaches integrity.",
+      rev: []
+    },
+    {
+      id: "f1c-16", o: "f1c", type: "mc", marks: 2, diff: 3,
+      stem: "Ruth Abara, an audit manager at Lowrie & Shaw, was left some shares in Tenby Mills, an audit client, by her aunt. The shares are worth little, and Ruth is certain that owning them makes no difference to the way she judges the client's accounts. The engagement partner tells her she must either sell them or leave the audit team, because shareholders reading the audit report could reasonably doubt her. Which concept is the partner applying?",
+      options: ["Independence of mind", "Professional scepticism", "Independence in appearance", "Professional competence and due care"],
+      answer: 2,
+      wrong: { 0: "Ruth's own state of mind may be unaffected; the partner's concern is how it looks to others.", 1: "Professional scepticism is a questioning attitude to evidence, not the effect of an interest in a client.", 3: "Competence concerns skill and diligence; nothing suggests Ruth lacks either." },
+      why: "Independence in appearance means avoiding situations that would lead an informed third party to doubt the accountant's objectivity. Being unbiased is not enough: the work must also be seen to be unbiased.",
+      rev: []
     }
   ],
   mtq: [

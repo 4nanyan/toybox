@@ -471,6 +471,42 @@
       wrong: { 0: "The sender encodes, not decodes, the message.", 1: "The message starts with the sender, not the receiver.", 2: "The idea must be encoded before it can be sent through a medium." },
       why: "The sender encodes the idea, sends it through a medium, and the receiver decodes it; feedback then flows back to the sender.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "e5a-17", o: "e5a", type: "mc", marks: 2, diff: 2,
+      stem: "Quentin Ashby leads a reconciliation team of five at Tarrant Shipping. Each morning every member sends their figures only to Quentin, who combines them and sends out the day's instructions. Members do not discuss the work with one another. The routine task is done quickly and with very few errors, but the four members say they feel left out. According to Leavitt, which communication network does the team use?",
+      options: ["Wheel", "Circle", "All-channel", "Chain"],
+      answer: 0,
+      wrong: { 1: "In a circle each member talks to the two beside them; here members talk only to Quentin.", 2: "In an all-channel network everyone talks to everyone; here members do not talk to each other.", 3: "In a chain messages pass along a line of people; here each member links straight to Quentin." },
+      why: "In a wheel every message passes through one central person. It is fast and accurate on simple tasks, and the centre is satisfied while those on the edge feel left out.",
+      rev: []
+    },
+    {
+      id: "e5a-18", o: "e5a", type: "mr", marks: 2, diff: 2,
+      stem: "Harriet Kim has just become a shift supervisor in the distribution centre of Pellmore Retail. During each eight-hour shift she decides, hour by hour, which pickers work on which customer orders and which orders go on the next lorry. She asks the systems team for reports to help her do this. Which TWO of the following reports does Harriet need for her role?",
+      options: ["A live list of today's orders not yet picked", "A five-year forecast of online sales in the region", "A quarterly comparison of centre costs with budget", "Current stock held at each shelf location", "A study of rivals' planned new warehouses"],
+      answer: [0, 3],
+      wrong: { 1: "A five-year forecast is strategic information for senior managers.", 2: "A quarterly comparison with budget is tactical information for middle managers.", 4: "Rivals' plans are external, strategic information." },
+      why: "Harriet runs day-to-day work, so she needs operational information: detailed, current and internal, such as orders waiting and stock in each location, updated often.",
+      rev: []
+    },
+    {
+      id: "e5c-17", o: "e5c", type: "mc", marks: 2, diff: 2,
+      stem: "Jonas Petrov, management accountant at Glenholm Dairies, sends each of the twelve farm supervisors the same 40-page report on the third working day of every month. The figures in it are correct and cover every farm and every cost in full. Each supervisor needs only the milk yield and feed cost for their own farm, and most say they no longer open the report. Which quality of good information does the report lack?",
+      options: ["User-targeted", "Authoritative", "Timely", "Complete"],
+      answer: 0,
+      wrong: { 1: "It comes from the company's own management accountant, a reliable source, and its figures are correct.", 2: "The report arrives early each month, in time to be used.", 3: "The report covers everything in full; it is too much, not too little." },
+      why: "Good information is fitted to the person who uses it. Each supervisor needs a page on their own farm, not 40 pages on all of them, so the report is not user-targeted and goes unread.",
+      rev: []
+    },
+    {
+      id: "e5c-18", o: "e5c", type: "mc", marks: 2, diff: 2,
+      stem: "At Fernside Builders the site manager tells the foreman by phone that tomorrow's concrete delivery has moved from 8am to 10am. The foreman tells the chargehand, who tells the gang leader, who tells the labourers when they arrive. By the time the message reaches the labourers it says noon, and the gang is not ready when the lorry arrives. Which barrier to communication is shown, and what would best overcome it?",
+      options: ["Jargon; use plain words", "Distortion; shorten the chain", "Overload; filter the message", "Status; build trust in the staff"],
+      answer: 1,
+      wrong: { 0: "A delivery time contains no technical terms.", 2: "There was only one short message, not too much information.", 3: "Nothing suggests staff were afraid to pass on bad news." },
+      why: "The meaning changed as the message passed through several people: distortion. Telling the gang directly, or confirming it in writing and seeking feedback, shortens the chain and removes the errors it adds.",
+      rev: []
     }
   ],
   mtq: [

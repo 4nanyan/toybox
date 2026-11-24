@@ -455,6 +455,60 @@
       wrong: { 1: "Employers may support CPD, but the requirement comes from the profession.", 2: "Customers do not create safeguards for accountants." },
       why: "Professional bodies require members to keep up CPD so that they stay competent; it is a safeguard created by the profession.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "f4a-16", o: "f4a", type: "match", marks: 2, diff: 2,
+      stem: "Ashby Kerr is a firm of accountants. Its ethics partner is reviewing the year's assignments and has noted a situation affecting each of four members of staff. Each situation creates a different threat to the fundamental principles. Match each situation to the threat it most clearly creates.",
+      rows: ["Fenna is asked to audit the asset register she prepared for the same client last year", "Gil has audited Pitt Mills for twelve years and dines with its finance director every month", "Hari's bonus depends on keeping the client that pays the firm's largest fee", "A client's chief executive tells Ines the firm will be replaced unless she drops a proposed adjustment"],
+      cols: ["Self-interest", "Self-review", "Familiarity", "Intimidation"],
+      answer: [1, 2, 0, 3],
+      why: "Fenna would check her own work: self-review. Gil's long, close relationship: familiarity. Hari's pay depends on the client: self-interest. The chief executive's threat pressures Ines: intimidation.",
+      rev: []
+    },
+    {
+      id: "f4a-17", o: "f4a", type: "mc", marks: 2, diff: 2,
+      stem: "Bryony Lake is finance manager at Calder Biotech, which is raising money by issuing new shares. The chief executive invites her to join a series of investor meetings, where she will present the company's prospects and argue why investors should buy the shares. She holds no shares or options herself, and the forecasts were prepared and reviewed by others. Which threat to her objectivity does this role mainly create?",
+      options: ["Self-review", "Advocacy", "Familiarity", "Intimidation"],
+      answer: 1,
+      wrong: { 0: "Others prepared and reviewed the forecasts, so she is not checking her own work.", 2: "No long or close relationship is described.", 3: "The chief executive invites her; no pressure or threat is described." },
+      why: "Promoting the employer's shares to investors means arguing its case, so her objectivity may suffer. This is the advocacy threat.",
+      rev: []
+    },
+    {
+      id: "f4a-18", o: "f4a", type: "mc", marks: 2, diff: 3,
+      stem: "Dominic Faulk is the accountant at Wenlow Foods who checks and approves invoices from its packaging suppliers. He has learnt that his wife has just bought a fifth of the shares in Clarepack, one of those suppliers. Dominic has met Clarepack's staff only once and has no friends there. His manager is unaware of the purchase. Which threat to Dominic's objectivity does this create?",
+      options: ["Self-interest", "Familiarity", "Advocacy", "Self-review"],
+      answer: 0,
+      wrong: { 1: "Familiarity comes from a long or close relationship with people at the supplier; he hardly knows them.", 2: "He is not promoting Clarepack's position to anyone.", 3: "He is not reviewing his own earlier work." },
+      why: "A financial interest held by a close family member counts as a personal interest. Dominic's household gains if Clarepack's invoices are approved, so his judgement could be swayed: a self-interest threat.",
+      rev: []
+    },
+    {
+      id: "f4c-16", o: "f4c", type: "mc", marks: 2, diff: 2,
+      stem: "Ayesha Brennan, a management accountant at Norbury Health Trust, built the costing model the trust uses to price its contracts. The board now wants an assessment of whether the model is reliable before it is used to price a large tender. The finance director suggests Ayesha should carry out the assessment, as she knows the model best. Which safeguard would best reduce the threat in the finance director's suggestion?",
+      options: ["Send Ayesha on a costing course", "Have Ayesha declare her interests", "Give Ayesha more time for the check", "Have someone else assess the model"],
+      answer: 3,
+      wrong: { 0: "Training builds competence but does not stop her overlooking faults in her own work.", 1: "A declaration addresses a personal interest, not the risk of checking her own work.", 2: "More time does not make it easier to see faults in work she built herself." },
+      why: "Assessing her own model is a self-review threat: she is unlikely to spot or admit its faults. Review by someone not involved in building it is the workplace safeguard that addresses it.",
+      rev: []
+    },
+    {
+      id: "f4c-17", o: "f4c", type: "mc", marks: 2, diff: 2,
+      stem: "Freya Lund, an accountant at Kilbride Motors, overhears two salespeople in the canteen saying that some of next month's car sales are being recorded in this month to meet a quarterly target. She has not looked at any sales records and does not know who, if anyone, has done this. According to the usual process for resolving an ethical dilemma, what should Freya do first?",
+      options: ["Resign from the company at once", "Report the matter to the regulator", "Check the facts she can properly see", "Take it straight to the audit committee"],
+      answer: 2,
+      wrong: { 0: "Withdrawal is the last resort, when a threat cannot be reduced.", 1: "Going outside comes only after internal routes fail, and she does not yet know the facts.", 3: "Escalating comes after establishing the facts and following internal procedures." },
+      why: "The process starts by establishing the facts, then identifying the issues and principles, following internal procedures, consulting and escalating, with withdrawal last. Freya has only overheard a remark.",
+      rev: []
+    },
+    {
+      id: "f4c-18", o: "f4c", type: "mr", marks: 2, diff: 2,
+      stem: "Rowan Tate, an audit partner at Kessock & Lyle, has led the audit of Strathmere Distillers for eleven years. He is godfather to the finance director's son, and the two families holiday together most summers. The firm's ethics partner believes the threat to Rowan's objectivity is significant but that the firm can keep the client if suitable safeguards are applied. Which TWO safeguards would best reduce the threat?",
+      options: ["Move Rowan off the engagement", "Ask the finance director to confirm figures in writing", "Have a partner not on the team review key judgements", "Send Rowan on a course on auditing standards", "Raise the audit fee to cover extra work"],
+      answer: [0, 2],
+      wrong: { 1: "Written confirmation comes from the person Rowan is too close to, so it does not reduce the threat.", 3: "Training addresses competence, not a close personal relationship.", 4: "A higher fee adds a self-interest issue and does nothing about familiarity." },
+      why: "Eleven years and close family ties create a familiarity threat. Rotating Rowan off the audit removes it, and an independent partner's review of key judgements reduces it.",
+      rev: []
     }
   ],
   mtq: [

@@ -236,6 +236,15 @@
       wrong: { 0: "Whistleblowing is reporting wrongdoing.", 1: "Tone at the top is the example set by senior people." },
       why: "Window dressing means the code exists to look good to outsiders but has no effect on how people actually behave.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "f3a-16", o: "f3a", type: "mr", marks: 2, diff: 2,
+      stem: "Hartwell Ceramics' code of ethics says that any gift worth over $50 must be entered in the gifts register and refused if it could sway a decision, and that any conflict of interest must be declared. Rowan, a buyer, is choosing a new packaging supplier this month. One bidder has sent him two cup final tickets worth $300, and his cousin is sales manager at another bidder. Which TWO actions does the code require of Rowan?",
+      options: ["Record the tickets in the register and decline them", "Keep the tickets, as he has not yet chosen", "Declare the link to his cousin and step back from the choice", "Choose his cousin's firm only if it is cheapest", "Accept the tickets and give them to a colleague"],
+      answer: [0, 2],
+      wrong: { 1: "The tickets could sway a decision he is about to make, so they must be refused.", 3: "A conflict must be declared and the person step back; price does not remove the conflict.", 4: "Passing the gift on still accepts it from a bidder, and it is not registered." },
+      why: "The tickets are over the limit and come from a bidder during the choice, so they are registered and refused. The cousin is a conflict of interest, so Rowan declares it and steps back.",
+      rev: []
     }
   ],
   mtq: [
