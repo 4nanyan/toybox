@@ -612,7 +612,7 @@
       answer: [0, 2],
       wrong: { 1: "They can be used once adjusted, usually down, for Ressel's smaller size, higher risk and lower marketability.", 3: "Listed companies' financial statements must be audited.", 4: "A valuation needs future earnings or cash flows; forecasts are uncertain, but past figures are not better for every purpose." },
       why: "Historical cost statements are out of date and leave out the current value of assets and goodwill. Forecasts prepared by the sellers' managers may be optimistic, so they need checking against past performance and market data.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

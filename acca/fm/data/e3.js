@@ -1178,7 +1178,7 @@
       answer: 2,
       wrong: { 0: "This includes the overdraft, which is short-term finance and is left out unless the question says it is used as long-term finance.", 1: "This adds the trade payables and the overdraft; gearing measures long-term debt, not current liabilities.", 3: "This is debt ÷ (debt + equity), $16m ÷ $48m; the bank asked for debt ÷ equity." },
       why: "Debt = loan notes $12m + bank loan $4m = $16m. Equity = share capital $10m + retained earnings $22m = $32m. Gearing = $16m ÷ $32m = 50.0%.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3c-17", o: "e3c", type: "mc", marks: 2, diff: 2,
@@ -1187,7 +1187,7 @@
       answer: 0,
       wrong: { 1: "This values the loan notes at nominal; at $92 per $100 their market value is $27.6m.", 2: "This takes the $10m of share capital as 10m shares; there are $10m ÷ $0.25 = 40m shares.", 3: "This is debt ÷ (debt + equity), $27.6m ÷ $127.6m; the question asks for debt ÷ equity." },
       why: "Equity = 40m shares x $2.50 = $100m; reserves are not added, as the share price already values them. Debt = $30m x 0.92 = $27.6m. Gearing = $27.6m ÷ $100m = 27.6%.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3c-18", o: "e3c", type: "mc", marks: 2, diff: 3,
@@ -1196,7 +1196,7 @@
       answer: 3,
       wrong: { 0: "This is prior charge capital ÷ ordinary equity; the agreement adds equity to the denominator.", 1: "This leaves out the preference shares, which are prior charge capital.", 2: "This takes the preference shares and loan notes at nominal value; the agreement uses market values." },
       why: "Preference shares = 16m x $0.45 = $7.2m; loan notes = $20m x 1.05 = $21.0m; prior charge capital = $28.2m. Equity = 20m x $3.20 = $64.0m. Gearing = 28.2 ÷ 92.2 = 30.6%.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3c-19", o: "e3c", type: "mc", marks: 2, diff: 2,
@@ -1218,7 +1218,7 @@
       answer: 1,
       wrong: { 0: "This leaves out the variable selling and distribution costs; contribution is revenue less all variable costs.", 2: "This divides by profit before tax; operating gearing uses profit before interest and tax, $4.0m.", 3: "This is fixed costs ÷ variable costs, a different measure from the one Ahmed asked for." },
       why: "Contribution = $20.0m - $9.0m - $2.0m = $9.0m. Operating gearing = $9.0m ÷ $4.0m (the operating profit given) = 2.25 times: a 1% change in revenue changes PBIT by about 2.25%.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3c-20", o: "e3c", type: "mc", marks: 2, diff: 2,
@@ -1227,7 +1227,7 @@
       answer: 2,
       wrong: { 0: "This takes the $6m of share capital as 6m shares; there are $6m ÷ $0.50 = 12m shares.", 1: "This leaves the $0.2m preference dividend in the earnings for ordinary shareholders.", 3: "This makes both mistakes: 6m shares and no deduction for the preference dividend." },
       why: "Shares = $6m ÷ $0.50 = 12m. Earnings for ordinary shareholders = $4.4m - (5% x $4m) = $4.2m. EPS = $4.2m ÷ 12m = 35.0 cents.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -1330,7 +1330,7 @@
           answer: 1,
           wrong: { 0: "This includes the overdraft, a short-term facility; the bank measures long-term debt.", 2: "This adds the trade payables and the overdraft; current liabilities are not part of gearing.", 3: "This is debt ÷ (debt + equity), $20m ÷ $60m; the bank uses debt ÷ equity." },
           why: "Long-term debt = $15.0m + $5.0m = $20.0m. Equity = $10.0m + $30.0m = $40.0m. Gearing = $20.0m ÷ $40.0m = 50.0%.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e3-02-2", type: "num", marks: 2, diff: 2,
@@ -1341,7 +1341,7 @@
             "Operating gearing = $16.8m ÷ $6.0m = 2.80 times."
           ],
           why: "Contribution deducts every variable cost, including the variable selling and distribution costs; leaving those in would give 3.60 times. The operating profit given is the PBIT to use.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e3-02-3", type: "mr", marks: 2, diff: 1,
@@ -1355,7 +1355,7 @@
           answer: [0, 1],
           wrong: { 2: "No approval turns a reserve into cash: the profits retained have already been invested in assets.", 3: "Retained earnings have an opportunity cost: shareholders gave up dividends and expect the cost of equity on them." },
           why: "Retained earnings record profits kept in the business since it began; they are matched by assets, not by cash. Pennard's cash is $0.4m, so the $12m must come from new finance or released working capital.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e3-02-4", type: "mr", marks: 2, diff: 2,
@@ -1371,7 +1371,7 @@
           answer: [0, 2, 3],
           wrong: { 1: "Pennard is listed, so its ex-div share price is available.", 4: "The model needs a dividend record; it is companies that pay no dividends that it cannot handle.", 5: "Shareholders carry more risk than lenders, so the cost of equity is above the cost of debt; nothing in the model reverses that." },
           why: "The model assumes constant growth for ever, rests on a growth estimate that past dividends may not support, and does not check that enough is retained, at a good enough return, to fund that growth. Small errors in g change the cost of equity a lot.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e3-02-5", type: "match", marks: 2, diff: 2,
@@ -1385,10 +1385,10 @@
           cols: ["True", "False"],
           answer: [1, 0, 0, 1],
           why: "Pecking order explains the order firms choose finance in, from information asymmetry and issue costs; it does not claim an optimal structure. Internal funds come first, then debt, and new equity last, because an issue may signal overvaluation.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   cr: [

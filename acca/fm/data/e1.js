@@ -1209,7 +1209,7 @@
       answer: 3,
       wrong: { 0: "This takes the $5m of share capital as 5m shares. At $0.25 nominal there are 20m shares, so the issue adds 5m new shares, not 1.25m.", 1: "This prices the new shares at the market price of $3.00, not the issue price of $2.40.", 2: "This issues 4m new shares, as a 1 for 5 issue would; 1 for 4 on 20m shares is 5m." },
       why: "Shares in issue = $5m ÷ $0.25 = 20m. A 1 for 4 issue adds 20m ÷ 4 = 5m shares, raising 5m x $2.40 = $12.0m. The nominal value is never the share count, and the share premium does not change it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1e-16", o: "e1e", type: "mc", marks: 2, diff: 2,
@@ -1223,7 +1223,7 @@
       answer: 0,
       wrong: { 1: "Retained earnings record past profits kept in the business. That money has already been spent on assets, so it cannot be spent again.", 2: "A positive NPV shows the warehouse is worth having; it does not create the cash to pay for it.", 3: "A transfer to share capital (a bonus issue) moves one part of equity to another and raises no cash." },
       why: "Retained earnings are the profits kept in the business since it began, shown within equity. They are matched by assets of every kind, not by a cash balance. Hartwell is overdrawn, so it must raise finance or release cash, for example from working capital.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1e-17", o: "e1e", type: "mc", marks: 2, diff: 2,
@@ -1232,7 +1232,7 @@
       answer: 2,
       wrong: { 0: "This is the legal limit only, the distributable profits. The covenant and the cash available are both tighter.", 1: "This is the covenant limit (40% x $5m), but Pellow has only $1.5m of cash and will not borrow.", 3: "The year's profit is not the legal limit, and this ignores both the covenant and the cash available." },
       why: "A dividend must meet every limit at once: the law ($9m of distributable profits), the covenant ($2.0m) and liquidity ($1.5m). The tightest is cash: profit is not cash, so the most Pellow can pay is $1.5m.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1e-18", o: "e1e", type: "mc", marks: 2, diff: 2,
@@ -1246,7 +1246,7 @@
       answer: 1,
       wrong: { 0: "That would follow only if investors knew about the projects. Unexplained, the cut is read as bad news.", 2: "Dividend irrelevance (Modigliani and Miller) holds only in a perfect market, with no information gap and no clientele effect.", 3: "Retired investors who rely on the income want the dividend; a tax saving appeals only to a clientele that prefers capital gains." },
       why: "Signalling: managers know more than investors, so an unexplained cut after years of steady rises suggests lower future earnings. The clientele effect adds to it, as income-seeking holders sell. Explaining the projects first would soften the fall.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1e-19", o: "e1e", type: "num", marks: 2, diff: 2,
@@ -1258,7 +1258,7 @@
         "Dividend per share = $3.6m ÷ 40m = $0.090, or 9.0 cents."
       ],
       why: "Under a residual policy, projects are funded first and only what is left is paid out: $3.6m. The share count comes from the nominal value: $10.0m ÷ $0.25 = 40m shares. Taking 10m shares would give 36 cents.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -1453,7 +1453,7 @@
             "Residual dividend = $18.0m - $13.5m = $4.5m; per share = $4.5m ÷ 30m = 15.0 cents."
           ],
           why: "The share count comes from the nominal value. Growth from the dividend paid four years ago to today spans four years. Gordon's g uses the share of earnings retained. The growth model uses the ex-div price and next year's dividend. A residual policy pays out only what the projects leave.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-e1-02-2", type: "write", marks: 4, diff: 2,
@@ -1467,7 +1467,7 @@
             { p: "Liquidity is the binding limit: paying both would need new borrowing or a share issue, with their costs, which the chairman's view ignores.", m: 1 }
           ],
           model: "Retained earnings of $64m are not money in the bank. They are a reserve within equity that records the profits Brennick has kept since it began, and those profits have already been invested in plant, inventory, receivables and other assets. The cash available is only $3.1m. Next year the projects need $13.5m and a dividend 5% higher, 25.2 cents on 30m shares, would cost $7.56m: about $21.1m in all, which is more than the whole of next year's expected profit of $18.0m, and profit is not the same as cash, because of timing, working capital and other spending.\n\nThree limits apply to the dividend. By law, it can be paid only out of accumulated realised profits less realised losses; with $64m of retained earnings this is not the limit that binds. The bank covenant caps the dividend at 50% of profit after tax, $9.0m or 30 cents a share. The binding limit is liquidity: Brennick can pay both only by raising new finance, which has costs the chairman has ignored.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-e1-02-3", type: "write", marks: 5, diff: 2,
@@ -1480,11 +1480,11 @@
             { p: "Modigliani and Miller: in a perfect market dividend policy does not affect value, as shareholders can sell shares for income; but dealing costs and taxes make home-made dividends imperfect for Brennick's income-seeking holders.", m: 1 },
             { p: "In its favour: funding positive-NPV projects from retained earnings avoids the issue costs and signals of new finance and adds value for shareholders.", m: 1 },
             { p: "The traditional (bird in the hand) view holds that investors value certain dividends now more than uncertain later gains, which argues against the cut.", m: 1 },
-            { p: "A compromise: keep the dividend at 24.0 cents ($7.2m), fund the projects' shortfall of $2.7m ($13.5m - $10.8m) with debt within the covenant, or offer a scrip dividend.", m: 1 },
+            { p: "A compromise: keep the dividend at 24.0 cents ($7.2m, within the covenant's $9.0m) and fund the projects' shortfall of $2.7m ($13.5m - $10.8m) with debt, or offer a scrip dividend.", m: 1 },
             { p: "A reasoned conclusion on whether the policy suits Brennick's shareholders.", m: 1 }
           ],
           model: "A residual policy would fund every positive-NPV project before paying a dividend, so next year's dividend would fall from 24.0 cents to 15.0 cents, a cut of 37.5%. In theory this need not harm shareholders. Modigliani and Miller argue that in a perfect market dividend policy does not affect value, because shareholders who want income can sell some shares, and the projects themselves add value. Funding them from retained earnings also avoids the issue costs and the signals that come with new finance.\n\nIn practice the cut is likely to be costly. Brennick has raised its dividend for many years, and managers know more about the company than investors do, so a sudden cut is likely to be read as a sign that earnings will fall, and the share price may drop unless the board explains the projects clearly. Brennick's shareholders are mainly pension funds and private investors who value a reliable income; selling shares to create income has dealing costs, and many would rather sell their holdings, which would also push the price down. A residual policy would make the dividend swing every year with the investment programme, which is why most listed companies prefer a stable dividend.\n\nA better course is to keep the dividend at 24.0 cents, which leaves $10.8m of profit for the projects, and to borrow the remaining $2.7m, or to offer a scrip dividend so that shareholders who want shares can take them. Brennick should not adopt a pure residual policy.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-e1-02-4", type: "write", marks: 4, diff: 2,
@@ -1498,10 +1498,10 @@
             { p: "A bonus issue gives shares but no value or cash, so it cannot replace the income shareholders expect.", m: 1 }
           ],
           model: "A scrip dividend offers shareholders new shares instead of cash. Brennick would keep the cash it needs for the $13.5m of projects, and its equity, and so its debt capacity, would grow. But many of its shareholders want income. Those who need cash would have to sell the new shares, which costs them money, so Brennick should offer a choice of cash or shares, and it must accept that EPS will be diluted slightly by the new shares.\n\nA share buyback returns cash to shareholders by buying shares back, which raises EPS and can signal that the directors think the shares are undervalued. It does not suit Brennick next year, because it has only $3.1m of cash and needs every dollar it can find for its projects; a buyback would mean borrowing to return cash to shareholders. It would suit a later year when surplus cash builds up. On balance, a scrip dividend with a cash alternative is the more suitable choice for next year.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };

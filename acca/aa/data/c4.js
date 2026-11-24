@@ -953,7 +953,7 @@
             { p: "Internal control questionnaire (or evaluation questionnaire): standard yes/no questions for each control objective; quick to complete and helps ensure no key control is overlooked.", m: 1 }
           ],
           model: "(i) ISA 315 requires the auditor to understand the parts of Marlcombe's internal control that are relevant to the financial statements so that it can identify and assess the risks of material misstatement, including control risk. That understanding tells the auditor whether it can plan to rely on controls, such as those over purchases, and test them, or must take a mainly substantive approach, and so shapes the nature, timing and extent of its further procedures.\n\n(ii) Narrative notes describe the system in words; they are quick to prepare and easy to update for a simple system like Marlcombe's. A flowchart shows the documents, processes and controls as a diagram; it shows the flow at a glance and makes gaps, such as the lack of a goods received note, easy to see. An internal control questionnaire asks a standard set of yes/no questions about controls for each objective; it is quick to complete and makes sure no key control is overlooked.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-c4-02-2",
@@ -985,10 +985,10 @@
             { p: "Test of control: inspect a sample of monthly supplier statement reconciliations and control account reconciliations for evidence of independent preparation and review.", m: 1 }
           ],
           model: "1 Deficiency: any supervisor can order goods of any value without approval, so goods that are not needed, or are bought at high prices or for personal use, could be ordered. Recommendation: orders above $5,000 should be approved on the system by the purchasing manager before they are sent. Test of control: for a sample of orders above $5,000, inspect the system for the purchasing manager's approval dated before the order was sent.\n\n2 Deficiency: goods are checked only to the supplier's delivery note, not to the order or for damage, and no goods received note is raised. Marlcombe may accept wrong or faulty goods, and goods received but not yet invoiced cannot be identified, so payables may be understated. Recommendation: the warehouse assistant should count and inspect goods, check them to the purchase order and record them on a sequentially numbered GRN that they sign. Test of control: inspect a sample of GRNs for a signature and agreement to the order, and review the sequence for gaps.\n\n3 Deficiency: Josh sets up suppliers and acts on emailed bank detail changes, as well as processing invoices and payments. He could set up a fictitious supplier and pay it, or a fraudster could redirect payments. Recommendation: supplier changes should be authorised by the financial controller, who does not process payments, after a call to a known contact at the supplier. Test of control: inspect the monthly report of master file changes and agree a sample to authorised forms with evidence of the call-back.\n\n4 Deficiency: invoices under $1,000 are posted without being matched. Marlcombe could pay for goods never ordered or received. Recommendation: all invoices should be matched to an order and GRN before posting. Test of control: inspect a sample of posted invoices, including small ones, for evidence of the three-way match.\n\n5 Deficiency: the daily count of invoices proves only that all invoices were input, not that their amounts were input correctly. Recommendation: Josh should prepare a value total of each batch before input and agree it to the total posted, and a supervisor should sign the batch sheet. Test of control: inspect a sample of batch sheets for the agreed value total and the supervisor's signature.\n\nOther deficiencies: the finance director authorises payments without seeing the invoices, and supplier statements are not reconciled while Josh reconciles his own control account.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };

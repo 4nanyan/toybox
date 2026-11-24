@@ -486,7 +486,7 @@
       cols: ["Transaction risk", "Translation risk", "Economic risk"],
       answer: [0, 1, 2],
       why: "Transaction risk: a known future cash flow in a foreign currency. Translation risk: the reported value of foreign net assets changes on retranslation, with no cash flow. Economic risk: long-term competitiveness changes with exchange rates, even without foreign dealings.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

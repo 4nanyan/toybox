@@ -1705,7 +1705,7 @@
             2: "Fact (1) is also a deficiency: one person as chair and chief executive concentrates power."
           },
           why: "All four are deficiencies: concentrated power at the top, an audit committee led by an executive and without financial expertise, executives setting their own short-term pay, and too infrequent re-election.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-a3-03-2",
@@ -1722,7 +1722,7 @@
           answer: [0, 2],
           wrong: { "1": "Jonas Pell was finance director until recently and chairs a supplier's board, so he is unlikely to be independent.", "3": "Executives may attend by invitation but should not be members of the committee." },
           why: "The audit committee should be made up of independent NEDs only, at least one with recent and relevant financial experience, so that reporting and the auditor are overseen objectively.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-a3-03-3",
@@ -1743,7 +1743,7 @@
             3: "Detailed knowledge from a former executive role is a reason he is not independent, not a reason he is."
           },
           why: "Recent employment by the company, and here a role at a supplier, make a NED unlikely to be independent, as he may be reluctant to challenge decisions he once shared in.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-a3-03-4",
@@ -1764,7 +1764,7 @@
             3: "Waiting until a term ends leaves NEDs unaccountable for years."
           },
           why: "Annual re-election of all directors lets shareholders hold each director to account every year; two directors a year by rotation is too infrequent.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-a3-03-5",
@@ -1785,10 +1785,10 @@
             2: "A large, growing company with 140 shops and a new system needs internal audit now; delay leaves the risks unmonitored."
           },
           why: "The audit committee should consider each year whether internal audit is needed; with 140 shops, an acquisition and a new system, the need is clear now, reporting to the committee.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   cr: [
@@ -1831,7 +1831,7 @@
             { p: "Recommendation: send papers about a week before each meeting and carry out a formal annual evaluation of the board, its committees and each director.", m: 1 }
           ],
           model: "1 Deficiency: Oliver Vellacott is both chair and chief executive. One person runs the company and leads the board that should challenge him, so his decisions are unlikely to be questioned. Recommendation: the roles should be split, with an independent NED appointed as chair.\n\n2 Deficiency: only two of the six directors are NEDs, and Daniel Vellacott, the chief executive's brother, cannot be regarded as independent. The executives therefore dominate the board. Recommendation: Vellacott should appoint further independent NEDs so that at least half of the board, excluding the chair, is independent.\n\n3 Deficiency: there is no remuneration committee and the executives agree their own pay, with cash bonuses based on one year's profit and no clawback. This encourages excessive pay and short-term decisions, and gives directors a reason to overstate profit. Recommendation: a remuneration committee of independent NEDs should set executive pay, with part of any bonus based on longer-term targets, deferred in shares and subject to clawback.\n\n4 Deficiency: the finance director chairs the audit committee, and its NED members are neither independent nor financially experienced. The person responsible for the financial statements is overseeing their audit, so there is no independent oversight. Recommendation: the committee should be made up only of independent NEDs, at least one with recent and relevant financial experience; the finance director should attend only by invitation.\n\n5 Deficiency: two directors retire by rotation each year, so most directors go years without facing shareholders. Recommendation: every director should stand for re-election at each annual general meeting.\n\n6 Deficiency: there is no internal audit function, although Vellacott is a large listed company with four sites, and staff can raise concerns only with their line managers. The board has no independent assurance on its controls, and wrongdoing may go unreported. Recommendation: the audit committee should review the need for internal audit and set up a function reporting to it, and the company should set up a confidential whistleblowing line to the audit committee chair.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-a3-01-2",
@@ -1848,7 +1848,7 @@
             { p: "It can oversee whistleblowing arrangements so that staff concerns are investigated independently.", m: 1 }
           ],
           model: "An effective audit committee would oversee Vellacott's financial reporting, so that judgements such as provisions and revenue recognition are challenged by independent directors, making the statements more reliable for shareholders. It would strengthen the external auditor's independence, as the committee rather than the executives would recommend the appointment and fee of the auditor and approve any non-audit services, and the auditor could raise concerns with it directly. It would review internal control and risk management and report on them to the board, helping the directors meet their responsibilities. It would also oversee internal audit and whistleblowing, approving internal audit's plan and receiving its reports, which protects its independence from the managers whose areas it reviews.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-a3-01-3",
@@ -1859,14 +1859,15 @@
           guide: [
             { p: "Simone Clarke joining Vellacott's board: a self-review threat (she would take part in decisions and statements her firm audits) and a familiarity threat with the directors; she would also take on management responsibility.", m: 1 },
             { p: "No safeguard can reduce this to an acceptable level: she must decline while the firm is auditor (or the firm must resign if she accepts); if she later joins, a cooling-off period applies.", m: 1 },
+            { p: "While she considers the offer, her possible future employment creates a self-interest threat now: she should tell the firm, be removed from the audit team at once, and her recent work on the audit should be reviewed.", m: 1 },
             { p: "The free use of the villa: a self-interest threat (and possibly familiarity or intimidation), as the team may be reluctant to challenge the finance director who gave a valuable gift.", m: 1 },
             { p: "A week's free holiday is not trivial and inconsequential, so the offer must be declined, and the matter reported to the engagement partner and noted on file.", m: 1 }
           ],
           model: "The invitation to Simone Clarke to join Vellacott's board creates a self-review threat, as she would share in decisions and approve financial statements that her firm audits, and a familiarity threat, as she would become part of the board whose work the audit examines. No safeguard could reduce this to an acceptable level, so she must decline the invitation while the firm is Vellacott's auditor; if she accepted, the firm could not continue as auditor.\n\nThe offer of a week in the company villa to each team member creates a self-interest threat, as the team may be reluctant to challenge the finance director who has given them a valuable benefit. A week's free holiday is not trivial and inconsequential, so the team must decline it, and the offer should be reported to the engagement partner and recorded on the audit file.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };

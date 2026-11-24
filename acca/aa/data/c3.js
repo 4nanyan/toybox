@@ -1891,7 +1891,7 @@
           cols: ["Control operated", "Exception"],
           answer: [0, 1, 0, 1],
           why: "V-212 is under $40,000, so a depot manager may approve it; V-219 has board approval with a minute reference. V-215 is over the limit with no board approval, and V-223 claims board approval but has no minute to show it.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c3-03-2",
@@ -1907,7 +1907,7 @@
             2: "Fact (4) is also a deficiency: scrapped vans, with no proceeds, are never removed from the register."
           },
           why: "Fact (1) sets authorisation limits, a control. Facts (2) to (4) are deficiencies: no segregation of duties, no physical check of the register, and disposals recorded only when cash arrives.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c3-03-3",
@@ -1928,7 +1928,7 @@
             3: "The recommendation must be a control the client runs; the auditor's own count is a substantive procedure."
           },
           why: "A good recommendation names who does what and when; the test of control gives evidence that the recommended control operated, here by inspecting the signed quarterly checks and the follow-up of differences.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c3-03-4",
@@ -1945,7 +1945,7 @@
           answer: [0, 2],
           wrong: { "1": "Sale proceeds affect the profit or loss on disposal, not revenue, and the fact is about when vans leave the register.", "3": "The fact concerns disposals, not purchases, so payables are not affected." },
           why: "Vans that bring no proceeds are never removed, so PPE is overstated, and vans sold stay in the register until cash arrives, so depreciation continues to be charged on them.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c3-03-5",
@@ -1966,10 +1966,10 @@
             3: "Agreeing cost to invoices tests the amounts: a substantive procedure, not a test of the approval."
           },
           why: "Inspecting the board minutes for each van over the limit gives documentary evidence that the authorisation control operated over the period.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   cr: [

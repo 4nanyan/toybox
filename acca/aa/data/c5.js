@@ -759,7 +759,7 @@
       cols: ["True", "False"],
       answer: [1, 1, 1, 1],
       why: "All four are false: internal audit should report to the audit committee, which approves its plan; reviewing its own work creates a self-review threat; and it needs unrestricted access to records.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

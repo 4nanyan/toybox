@@ -1158,7 +1158,7 @@
       answer: 3,
       wrong: { 0: "This is Modigliani and Miller's answer without tax; with tax, debt adds the value of the tax shield.", 1: "This adds the whole of the debt; only the tax shield, 25% x $20m, is added to the ungeared value.", 2: "This is the value of Hollis's equity ($85m - $20m); the question asks for the total value." },
       why: "With corporate tax, Vg = Vu + TD = $80m + 25% x $20m = $85m. The tax relief on interest paid in perpetuity is worth TD, so the geared company is worth more than the ungeared one.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4d-16", o: "e4d", type: "mc", marks: 2, diff: 1,
@@ -1172,7 +1172,7 @@
       answer: 2,
       wrong: { 0: "This is the pecking order reversed: new equity is the last resort, not the first.", 1: "Internal funds come before any external finance, as they have no issue costs and need no disclosure.", 3: "Debt comes before new equity: an equity issue may signal that managers think the shares are overvalued." },
       why: "Pecking order: internal funds first ($2m), then debt ($3m), then new equity last ($1m by rights issue), because of issue costs and the signals that external finance sends to less-informed investors.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

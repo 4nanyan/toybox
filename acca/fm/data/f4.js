@@ -852,7 +852,7 @@
       answer: 1,
       wrong: { 0: "A random walk is the test of weak-form efficiency; how quickly prices absorb announcements is the semi-strong test.", 2: "The forms nest the other way: semi-strong efficiency includes weak-form efficiency, not the reverse.", 3: "A random walk is what weak-form efficiency predicts, so it supports efficiency rather than refuting it." },
       why: "Weak form: prices reflect all past price information, so they follow a random walk. That says nothing about how fast prices respond to new public information, which is tested for the semi-strong form, by studying price movements around announcements.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4c-16", o: "f4c", type: "mr", marks: 2, diff: 2,
@@ -867,7 +867,7 @@
       answer: [0, 2],
       wrong: { 1: "Insiders trade on private information, the strong-form test; noise traders act on no real information.", 3: "Noise traders push prices away from value; it is informed traders and arbitrageurs who push them back.", 4: "Arbitrageurs trade on fundamental value; noise traders do not." },
       why: "Noise traders trade on rumour, trends and sentiment instead of fundamental data, overreact to news and time their trades badly. Because their trading can move prices away from fundamental value, their existence implies markets are not fully efficient.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4c-17", o: "f4c", type: "mc", marks: 2, diff: 2,
@@ -881,7 +881,7 @@
       answer: 3,
       wrong: { 0: "Strong-form efficiency needs prices to reflect all information, inside information included; a rise with no change in forecast cash flows is not information at all.", 1: "Enthusiasm on social media is not information about cash flows; a price that rises without news points away from efficiency.", 2: "These trades ran one way, buying after rises and selling after falls, so they did not cancel out." },
       why: "Noise traders trade without fundamental data, follow trends, overreact and time their trades badly. When their trading moves prices away from fundamental value, the market is not fully efficient, as behavioural finance argues.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

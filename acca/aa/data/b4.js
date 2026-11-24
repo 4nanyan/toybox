@@ -771,7 +771,7 @@
         "Check: 8.5% x $12,400,000 = $1,054,000."
       ],
       why: "Operating profit margin is operating profit (after operating expenses, before interest and tax) as a percentage of revenue; using gross profit would give the gross margin instead.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4c-17",
@@ -786,7 +786,7 @@
         "$2,190,000 ÷ $14,600,000 = 0.15; 0.15 x 365 = 54.75, so 55 days."
       ],
       why: "The receivables collection period (receivables days) shows how long customers take to pay on average.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4c-18",
@@ -801,7 +801,7 @@
         "$867,000 ÷ $6,120,000 = 0.14167; 0.14167 x 365 = 51.7, so 52 days."
       ],
       why: "The payables payment period shows how long the entity takes to pay suppliers; when purchases are not known, cost of sales is used.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4c-19",
@@ -816,7 +816,7 @@
         "ROCE = $1,380,000 ÷ $9,200,000 x 100 = 15.0%."
       ],
       why: "ROCE compares operating profit with all long-term capital, equity plus long-term borrowings; leaving out the loan would overstate it at 21.6%.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4c-20",
@@ -831,7 +831,7 @@
         "Asset turnover = $13,800,000 ÷ $9,200,000 = 1.50 times."
       ],
       why: "Asset turnover is revenue divided by capital employed: how many dollars of sales each dollar of long-term capital produces.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

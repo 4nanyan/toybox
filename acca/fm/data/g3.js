@@ -972,7 +972,7 @@
       answer: 0,
       wrong: { 1: "Matching offsets the two flows: the payment is deducted from the receipt, not added to it.", 2: "Leading changes when the €2.5m is paid, not whether the €4.0m receipt is exposed; matching on the same day leaves only the net.", 3: "Delaying the receipt does not remove any exposure; it only moves the date of it." },
       why: "Matching uses the €4.0m received to make the €2.5m payment through the euro account, so only the net €1.5m receipt is exposed and needs an external hedge such as a forward contract.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g3b-16", o: "g3b", type: "mc", marks: 2, diff: 2,
@@ -981,7 +981,7 @@
       answer: 2,
       wrong: { 0: "This uses the higher forward rate, which gives Tarvin more francs per $1; the bank sells francs at the rate that favours the bank.", 1: "This uses the spot rate; the forward contract fixes the three-month rate.", 3: "This multiplies by a francs-per-$1 rate; divide to turn francs into dollars." },
       why: "Tarvin sells dollars to buy francs. With rates in francs per $1, the bank gives the lower number of francs for each dollar: 0.8780. Cost = CHF 1,800,000 ÷ 0.8780 = $2,050,114.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -1084,7 +1084,7 @@
             "S = €0.9110 = $1."
           ],
           why: "PPP: S1 = S0 x (1 + hc) ÷ (1 + hb), with each annual rate halved for six months. The dollar has the higher inflation, so it weakens: fewer euros per $1.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-g3-02-2", type: "num", marks: 2, diff: 1,
@@ -1092,7 +1092,7 @@
           answer: { value: 2748763, dp: 0, unit: "$" },
           steps: ["Dollars = €2,500,000 ÷ 0.9095 = $2,748,763.06.", "Receipt = $2,748,763."],
           why: "The forward contract fixes the rate today. With the rate in euros per $1, divide the euros by it to find the dollars.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-g3-02-3", type: "num", marks: 2, diff: 3,
@@ -1104,7 +1104,7 @@
             "Deposit the dollars at 4.0% ÷ 2 = 2.0%: $2,677,232.81 x 1.02 = $2,730,777.47, or $2,730,777."
           ],
           why: "A money market hedge for a receipt borrows the foreign currency now (the receipt repays the loan), converts at spot and deposits the home currency until the receipt date, using six-month rates.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-g3-02-4", type: "mc", marks: 2, diff: 2,
@@ -1118,7 +1118,7 @@
           answer: 0,
           wrong: { 1: "The risk does not disappear: the customer must now find dollars and bears the exchange rate movement.", 2: "What matters is the currency of the invoice; a dollar invoice means Brindlecombe receives a known dollar sum.", 3: "Translation risk concerns retranslating foreign assets and liabilities in the accounts; a dollar invoice creates none." },
           why: "Invoicing in the home currency fixes the dollar receipt, so Brindlecombe has no transaction risk; the customer bears it instead, which may cost sales or a lower price.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-g3-02-5", type: "match", marks: 2, diff: 2,
@@ -1132,10 +1132,10 @@
           cols: ["True", "False"],
           answer: [0, 0, 1, 1],
           why: "Fewer euros per $1 forward (0.9095) than spot (0.9200) means the euro is stronger forward: a premium. The money market hedge borrows the currency to be received. A forward fixes the rate both ways. Which hedge is better depends on the rates; neither always wins.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };

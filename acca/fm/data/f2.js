@@ -766,7 +766,7 @@
         "Check: dividend per share = 5.0% x $3.60 = 18 cents; dividend cover = 12.5% ÷ 5.0% = 2.5; 18 x 2.5 = 45.0 cents."
       ],
       why: "Each yield is a figure per share divided by the share price: EPS = earnings yield x price, and DPS = dividend yield x price. Dividing one yield by the other gives the dividend cover, not EPS.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2b-17", o: "f2b", type: "mc", marks: 2, diff: 3,
@@ -775,7 +775,7 @@
       answer: 2,
       wrong: { 0: "This takes the $9m of share capital as 9m shares: DPS 32 cents, price $8.00, EPS 80 cents. There are 36m shares.", 1: "This divides the yields the wrong way round (8 x 4 ÷ 10); earnings are 10 ÷ 4 = 2.5 times the dividend.", 3: "This is the dividend per share; with an earnings yield of 10% against a dividend yield of 4%, EPS is 2.5 times DPS." },
       why: "Shares = $9m ÷ $0.25 = 36m; DPS = $2.88m ÷ 36m = 8 cents. Price = 8 cents ÷ 4% = $2.00. EPS = 10% x $2.00 = 20.0 cents (or DPS x 10 ÷ 4).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2b-18", o: "f2b", type: "mc", marks: 2, diff: 2,
@@ -784,7 +784,7 @@
       answer: 2,
       wrong: { 0: "This applies the P/E ratio to retained profit; it is applied to the whole profit for the year, before dividends.", 1: "This raises the earnings by 4% growth first; the P/E ratio already reflects the growth the market expects.", 3: "This applies the P/E ratio to the dividends instead of the earnings." },
       why: "Value = earnings x P/E = $6.0m x 9 = $54.0m. The ratio is a multiple of the year's profit after tax and preference dividends, and it already prices in expected growth, so the earnings are not uplifted.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2b-19", o: "f2b", type: "mc", marks: 2, diff: 1,
@@ -793,7 +793,7 @@
       answer: 2,
       wrong: { 0: "This takes the $4m of share capital as 4m shares; there are $4m ÷ $0.50 = 8m shares.", 1: "This is the EPS ($2.4m ÷ 8m), not multiplied by the P/E ratio.", 3: "This is the EPS worked on 4m shares, and not multiplied by the P/E ratio." },
       why: "Shares = $4m ÷ $0.50 = 8m. Value of equity = $2.4m x 10 = $24m, so one share is worth $24m ÷ 8m = $3.00 (or EPS 30 cents x 10).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2c-16", o: "f2c", type: "mc", marks: 2, diff: 2,
@@ -802,7 +802,7 @@
       answer: 3,
       wrong: { 0: "This is $0.30 ÷ (0.12 - 0.04), with no growth in the dividend, and it is ex div.", 1: "This adds the $0.30 to a value that leaves out growth: $3.75 + $0.30.", 2: "This is the ex-div value; the share is quoted cum div, so add the $0.30 about to be paid." },
       why: "Ex-div value = D0(1 + g) ÷ (ke - g) = 0.30 x 1.04 ÷ 0.08 = $3.90. Cum div, a buyer also receives the $0.30 about to be paid: $3.90 + $0.30 = $4.20.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2c-17", o: "f2c", type: "num", marks: 2, diff: 2,
@@ -813,7 +813,7 @@
         "Cum-div value = ex-div value + the dividend about to be paid = $5.25 + $0.25 = $5.50."
       ],
       why: "The growth model gives the ex-div value. A cum-div share also carries the dividend about to be paid, D0, so cum-div value = ex-div value + D0.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -922,7 +922,7 @@
           answer: { value: 68.4, dp: 1, unit: "$m" },
           steps: ["Shares in issue = $6.0m ÷ $0.25 = 24m.", "Market value = 24m x $2.85 = $68.4m."],
           why: "Market value of equity = number of shares x share price. The share count comes from the nominal value, and retained earnings are not added: the share price already values them.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-f2-02-2", type: "mc", marks: 2, diff: 2,
@@ -931,7 +931,7 @@
           answer: 3,
           wrong: { 0: "This applies the dividend yield, so it is the dividend per share.", 1: "This treats 12 as a P/E ratio ($2.85 ÷ 12); an earnings yield of 12% is a P/E ratio of 8.33.", 2: "This applies the yield to the $0.25 nominal value; yields are worked on the market price." },
           why: "Earnings yield = EPS ÷ price, so EPS = 12.0% x $2.85 = 34.2 cents. The dividend per share is 5% x $2.85 = 14.25 cents, so dividend cover is 12 ÷ 5 = 2.4 times.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-f2-02-3", type: "num", marks: 2, diff: 2,
@@ -943,7 +943,7 @@
             "Market value = $18.039 + $83.370 = $101.41 per $100 nominal."
           ],
           why: "Market value is the PV of what investors receive, at their pre-tax required return: gross interest and the redemption value including the 5% premium. Redeeming at par would give $97.44.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-f2-02-4", type: "mr", marks: 2, diff: 2,
@@ -959,7 +959,7 @@
           answer: [0, 2, 4],
           wrong: { 1: "The model gives an ex-dividend value: the dividend just paid, D0, is not part of it.", 3: "The reverse: the model works only when the cost of equity is higher than growth.", 5: "It discounts every future dividend at the cost of equity, so it allows for the time value of money." },
           why: "Small changes in ke or g swing the value; the model needs a dividend record to work from; and it counts only dividends, so cash returned by buybacks is missed. It also assumes growth that the cash retained can sustain.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-f2-02-5", type: "mr", marks: 2, diff: 2,
@@ -973,10 +973,10 @@
           answer: [0, 2],
           wrong: { 1: "A price that rose with no new information and then fell back points to inefficiency, not to strong-form efficiency.", 3: "The price did move 18% for four days: noise traders moved it away from value, even if only for a time." },
           why: "Noise traders act without fundamental information, follow trends, overreact to good and bad news and buy and sell at the wrong times. That they can push prices away from value implies the market is not fully efficient.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   cr: []

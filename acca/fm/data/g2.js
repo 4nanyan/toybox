@@ -702,7 +702,7 @@
       answer: 2,
       wrong: { 0: "This uses the full annual rates, which gives the forecast for one year, not three months.", 1: "This inverts the ratio, putting the dollar (base) inflation on top: 5.0000 x 1.01 ÷ 1.03.", 3: "This adds the 8% difference in annual rates to the spot rate: a difference, not a ratio, and for a full year." },
       why: "For three months take 3/12 of each annual rate: 3% for pesos (the counter currency) and 1% for dollars (the base). S = 5.0000 x 1.03 ÷ 1.01 = 5.0990 pesos per $1.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g2b-17", o: "g2b", type: "num", marks: 2, diff: 2,
@@ -714,7 +714,7 @@
         "S = £0.7877 = $1."
       ],
       why: "PPP over part of a year uses each annual rate pro-rated by months ÷ 12, as IRP does with interest rates. The pound has the higher inflation, so it weakens: more pounds per $1.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

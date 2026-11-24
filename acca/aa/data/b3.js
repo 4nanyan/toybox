@@ -1001,7 +1001,7 @@
         3: "Engagement risk is the risk to the audit firm of loss or harm to its reputation from the client, not a component of audit risk."
       },
       why: "Relying on another party's work instead of the auditor's own procedures raises the risk that a material misstatement is not found: a detection risk, met by evaluating and reperforming some of the work.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -1107,7 +1107,7 @@
             "Check: $162,000 ÷ $3,240,000 = 0.05. Using last year's profit ($3,900,000) would wrongly give 195."
           ],
           why: "Materiality is set on the current year's figures: 5% of draft profit before tax of $3,240,000 is $162,000.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b3-02-2",
@@ -1122,7 +1122,7 @@
             "For comparison, 20X6: 6,190 ÷ 45,200 x 365 = 50.0 days."
           ],
           why: "The period has risen from 50 to 60 days, in line with longer credit terms, and raises a risk that some receivables will not be recovered.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b3-02-3",
@@ -1139,7 +1139,7 @@
           answer: [1, 3],
           wrong: { "0": "This names neither the line ('assets', not receivables) nor the direction; the risk is that receivables are overstated.", "2": "This is a business risk to cash and profit, not a way the financial statements could be misstated." },
           why: "Each risk names the fact, the exact line and the direction: receivables overstated (valuation, as more debts may go bad) and revenue overstated (occurrence and cut-off, as the bonus rewards revenue).",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b3-02-4",
@@ -1160,7 +1160,7 @@
             3: "Costs have risen since the standards were set, so the standards are below actual cost, not above it."
           },
           why: "Standard cost may be used only when it approximates actual cost. Out-of-date standards set before costs rose, with no variance adjustment, value inventory below actual cost, so it may be understated.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b3-02-5",
@@ -1181,10 +1181,10 @@
             3: "Reporting lines help objectivity, but the auditor must still evaluate the work and reperform some of it before using it."
           },
           why: "Using internal audit's counts instead of attending raises the risk that the auditor misses a misstatement (detection risk). ISA 610 requires the auditor to evaluate the function and perform procedures on the work used.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   cr: [
@@ -1393,7 +1393,7 @@
       id: "cr-b3-03",
       area: "b",
       o: ["b3a", "b3b", "b4c", "b5b", "b6c"],
-      scenario: "Corriebrook Co makes bicycles, including electric bicycles (e-bikes), and sells them on credit to retailers. Its year ended 30 September 20X7. You are an audit senior at Drummond Haig & Co, which has audited Corriebrook for several years, and you are planning this year's final audit. Extracts from the draft financial statements are shown below, with the audited figures for last year.\n\nAt a planning meeting, the managing director, Fiona Strang, gave you the following information.\n\nInventory. Corriebrook values finished bicycles at standard cost. The standard costs were set in 20X5 and have not been updated, although the price of aluminium frames has risen by about 20% since then. In July Corriebrook launched a new e-bike model; about 900 of the old model remain in the warehouse and are being offered to retailers at a discount of 40% on the normal selling price.\n\nCustomers. Since February, credit terms have been extended from 45 to 60 days for all retailers. Corriebrook's largest customer, Spokeline Co, has been reported in the press to be in financial difficulty, and owes $1.1m at the year end.\n\nSystems. A new inventory and warehouse system went live in June. Balances were transferred from the old system, and for two weeks both systems ran side by side.\n\nFactory. Corriebrook is building an extension to its factory using its own staff. Costs of $1.4m have been capitalised, including $160,000 for training staff to use the new machinery and the wages of the construction team.\n\nWarranties. From 1 October 20X6, every e-bike is sold with a three-year warranty instead of one year. The draft financial statements include no change to the warranty provision, which is the same as last year.\n\nFinance. Corriebrook's bank loan has a covenant requiring the operating profit margin to stay above 5%. The finance director left in August and has not yet been replaced; the financial controller has prepared the draft financial statements.\n\nSales bonus. The sales director's bonus is based on revenue for the year.\n\nIn addition, the audit manager plans to use the test counts made by Corriebrook's internal audit team at the two smaller warehouses, instead of attending the counts there.",
+      scenario: "Corriebrook Co makes bicycles, including electric bicycles (e-bikes), and sells them on credit to retailers. Its financial year ended on 30 September 20X7. You are an audit senior at Drummond Haig & Co, which has audited Corriebrook for several years, and you are planning this year's final audit. Extracts from the draft financial statements are shown below, with the audited figures for last year.\n\nAt a planning meeting, the managing director, Fiona Strang, gave you the following information.\n\nInventory. Corriebrook values finished bicycles at standard cost. The standard costs were set in 20X5 and have not been updated, although the price of aluminium frames has risen by about 20% since then. In July Corriebrook launched a new e-bike model; about 900 of the old model remain in the warehouse and are being offered to retailers at a discount of 40% on the normal selling price.\n\nCustomers. Since February, credit terms have been extended from 45 to 60 days for all retailers. Corriebrook's largest customer, Spokeline Co, has been reported in the press to be in financial difficulty, and owes $1.1m at the year end.\n\nSystems. A new inventory and warehouse system went live in June. Balances were transferred from the old system, and for two weeks both systems ran side by side.\n\nFactory. Corriebrook is building an extension to its factory using its own staff. Costs of $1.4m have been capitalised, including $160,000 for training staff to use the new machinery and the wages of the construction team.\n\nWarranties. From 1 October 20X6, every e-bike is sold with a three-year warranty instead of one year. The draft financial statements include no change to the warranty provision, which is the same as last year.\n\nFinance. Corriebrook's bank loan has a covenant requiring the operating profit margin to stay above 5%. The finance director left in August and has not yet been replaced; the financial controller has prepared the draft financial statements.\n\nSales bonus. The sales director's bonus is based on revenue for the year.\n\nIn addition, the audit manager plans to use the test counts made by Corriebrook's internal audit team at the two smaller warehouses, instead of attending the counts there.",
       table: {
         caption: "Corriebrook Co: extracts ($'000)",
         head: ["", "20X7 (draft)", "20X6 (actual)"],
@@ -1420,7 +1420,7 @@
             { p: "Detection risk: the risk that the auditor's procedures do not detect a material misstatement; it is the only component the auditor controls, by the nature, timing and extent of its work.", m: 1 }
           ],
           model: "Audit risk is the risk that the auditor gives an inappropriate opinion, such as an unmodified opinion, when the financial statements are materially misstated. It is made up of the risk of material misstatement, which belongs to the entity, and detection risk. Inherent risk is the susceptibility of an assertion to material misstatement before any controls are considered, for example where a balance is complex or depends on judgement. Control risk is the risk that a material misstatement would not be prevented, or detected and corrected, by the entity's internal control. Detection risk is the risk that the auditor's own procedures fail to detect a material misstatement; the auditor manages it by changing the nature, timing and extent of its procedures.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-b3-03-2",
@@ -1464,7 +1464,7 @@
             "Check: 36,500 ÷ 365 = 100 a day, so 6,000 is 60 days; 25,550 ÷ 365 = 70 a day, so 3,500 is 50 days."
           ],
           why: "The margin has fallen to 6.0%, close to the 5% covenant, and receivables now take 60 days to collect, in line with the new terms but raising the risk of irrecoverable debts.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-b3-03-3",
@@ -1495,7 +1495,7 @@
             { p: "Response: evaluate internal audit's competence and objectivity under ISA 610, review its count instructions and results, and reperform some of its counts or attend one warehouse.", m: 1 }
           ],
           model: "1 Inventory standard costs. Standard costs were set in 20X5 and frame prices have risen by about 20%. IAS 2 allows standard cost only where it approximates actual cost, so inventory is likely to be understated and cost of sales overstated. Response: compare a sample of standard cost cards with current purchase invoices and wage rates, and ask the financial controller to update the standards or adjust the inventory value.\n\n2 Old e-bike model. 900 old e-bikes are offered at a 40% discount, which may take their selling price below cost. Inventory must be at the lower of cost and NRV, so it may be overstated. Response: compare the cost of the old model with prices achieved on sales after the year end, less selling costs, and check that any shortfall has been written down.\n\n3 Receivables. The collection period has risen from 45 to 60 days and Spokeline, which owes $1.1m, is in financial difficulty. Receivables may be overstated if no allowance is made. Response: review the aged receivables listing and cash received after the year end, especially from Spokeline, and discuss with the financial controller whether an allowance is needed.\n\n4 New inventory system. Balances were transferred to the new system in June, so inventory may be misstated if the transfer was incomplete or inaccurate. Response: agree the closing balances on the old system to the opening balances on the new one and review the reconciliation made during parallel running.\n\n5 Factory extension. Training costs of $160,000 have been capitalised, but IAS 16 does not allow this, so PPE is overstated and expenses understated. Response: obtain a breakdown of the $1.4m, agree a sample of costs to invoices and payroll, and ask for the training costs to be expensed.\n\n6 Warranties. E-bike warranties now run for three years but the provision is unchanged, so it is likely to be understated. Response: recalculate the provision using e-bike sales and past claim rates over three years, and review claims made after the year end.\n\n7 Covenant. The operating profit margin has fallen to 6.0%, close to the 5% covenant, so management has a reason to overstate profit. Response: recalculate the covenant from the loan agreement and pay particular attention to judgements that increase profit, such as inventory and provisions.\n\n8 Loss of the finance director. The financial controller, who may lack experience of year-end judgements, prepared the statements, so errors are more likely. Response: assign experienced staff to the audit and increase the testing and review of year-end adjustments and estimates.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-b3-03-4",
@@ -1511,7 +1511,7 @@
             { p: "To respond appropriately to fraud or suspected fraud found: report it promptly to the right level of management and those charged with governance, consider reporting to an authority, and obtain written representations.", m: 1 }
           ],
           model: "Under ISA 240 the auditor must obtain reasonable assurance that the financial statements as a whole are free from material misstatement, whether caused by fraud or error; the primary responsibility for preventing and detecting fraud rests with management and those charged with governance. The auditor must identify and assess the risks of material misstatement due to fraud, discussing them within the team and making enquiries of management. It must then design and perform procedures that respond to those risks, including procedures on the risk of management override, such as testing journals and reviewing estimates for bias. It must maintain professional scepticism throughout, and if it finds or suspects fraud it must communicate it promptly to the appropriate level of management and to those charged with governance, and consider whether it must report to an outside authority.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-b3-03-5",
@@ -1526,10 +1526,10 @@
             { p: "Results of the interim audit shape the final audit: effective controls allow less substantive testing, deficiencies require more, and evidence is needed for the period between the two.", m: 1 }
           ],
           model: "An interim audit takes place during the financial year, whereas the final audit takes place after the year end when draft financial statements are available. The interim audit focuses on recording and evaluating systems, assessing risks and testing controls, sometimes with early substantive work on transactions to date; the final audit focuses on substantive procedures on year-end balances such as inventory, receivables and provisions. Only the final audit includes the work that must be done once the year has ended: the review of subsequent events and going concern, the overall review of the financial statements and written representations, after which the auditor's report is signed.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };

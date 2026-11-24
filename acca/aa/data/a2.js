@@ -2075,7 +2075,7 @@
       cols: ["True", "False"],
       answer: [1, 1, 1, 1],
       why: "All four are false: removal is by the shareholders' ordinary resolution, at any time; the auditor may make written representations and speak at the meeting, and a resigning auditor may ask for a statement to be circulated.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

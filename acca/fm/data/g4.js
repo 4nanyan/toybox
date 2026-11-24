@@ -475,7 +475,7 @@
       answer: 1,
       wrong: { 0: "Matching pairs assets and liabilities on the same kind of rate, such as the $15m of deposits against $15m of floating loans; Grace is changing the mix of debt.", 2: "A forward rate agreement fixes the rate on a notional future loan for one period; it does not change the loans themselves.", 3: "Netting offsets amounts owed between companies in a group, usually in currencies." },
       why: "Smoothing keeps a balance of fixed- and floating-rate borrowing, so a rise in rates affects only part of the debt. It needs no derivative and can be arranged as loans are renewed.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
