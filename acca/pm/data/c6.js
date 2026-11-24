@@ -268,7 +268,7 @@
       answer: 3,
       wrong: { 0: "A test market shows whether people buy, not why they do not.", 1: "Industry figures show market size and trends, not customers' reasons.", 2: "Sales records show what was bought, not why other customers stayed away." },
       why: "A focus group draws out attitudes and reasons in discussion, the qualitative insight needed to explain customers' choices.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c6a-02", o: "c6a", type: "match", marks: 2, diff: 1,
@@ -282,7 +282,7 @@
       cols: ["Primary", "Secondary"],
       answer: [0, 1, 1, 0],
       why: "Questionnaires and observation collect new data for the purpose; government figures and trade reports already exist, collected by others.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c6a-03", o: "c6a", type: "mc", marks: 2, diff: 2,
@@ -291,7 +291,7 @@
       answer: 1,
       wrong: { 0: "A focus group gives views from a few people, not real buying figures.", 2: "Trend reports describe the market in general, not demand for this beer.", 3: "Sales staff give opinions, not evidence of what customers buy." },
       why: "Test marketing in one region shows real buying behaviour before the large national investment is committed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c6a-04", o: "c6a", type: "mr", marks: 2, diff: 2,
@@ -306,7 +306,7 @@
       answer: [0, 2],
       wrong: { 1: "A test market shows real purchases; it is focus groups that show attitudes.", 3: "A test market collects new, primary data.", 4: "Test markets are widely used for consumer products." },
       why: "A test market is a real launch on a small scale: rivals see it and may react, and it costs money and time before the full launch.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c6a-05", o: "c6a", type: "mc", marks: 2, diff: 2,
@@ -315,7 +315,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: research reduces uncertainty but forecasts can still be wrong.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: secondary data already exists." },
       why: "Data collected by others is cheap and quick to use. Even good research only narrows the range of likely outcomes; it cannot remove uncertainty.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c6a-06", o: "c6a", type: "mc", marks: 2, diff: 2,
@@ -329,7 +329,7 @@
       answer: 3,
       wrong: { 0: "The firm collected the data itself, so it is primary.", 1: "Surveys give quantitative data that can be counted and analysed.", 2: "A focus group would add views, but the main problem is the sample." },
       why: "A small sample from one store on one day may be biased towards loyal or local customers, so the results may not hold for the market as a whole.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c6a-07", o: "c6a", type: "match", marks: 2, diff: 2,
@@ -343,7 +343,7 @@
       cols: ["Focus group", "Test market", "Desk research", "Survey"],
       answer: [1, 0, 2, 3],
       why: "Real buying in a region is a test market; feelings come out in a focus group; market size is in published data; price acceptance across many customers needs a survey.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c6a-08", o: "c6a", type: "mc", marks: 2, diff: 2,
@@ -357,7 +357,7 @@
       answer: 3,
       wrong: { 0: "Exploring reasons in depth is a main strength.", 1: "Discussion between members brings out ideas a questionnaire would miss.", 2: "Groups are often shown prototypes, packaging or adverts." },
       why: "A focus group has only a handful of members, so its findings cannot be safely generalised to the whole market.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c6a-09", o: "c6a", type: "mc", marks: 2, diff: 2,
@@ -371,7 +371,7 @@
       answer: 2,
       wrong: { 0: "A small, reversible change risks little, so costly research is hard to justify.", 1: "Research is worth nothing if it cannot change the decision.", 3: "A repeat order from a known customer carries little uncertainty." },
       why: "Research is worth buying when the decision is large and hard to reverse and the findings could change it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c6a-10", o: "c6a", type: "mr", marks: 2, diff: 2,
@@ -386,7 +386,7 @@
       answer: [0, 2],
       wrong: { 1: "A focus group collects new, primary data.", 3: "Interviews collect new, primary data.", 4: "A test market is field research." },
       why: "Desk research uses data that already exists, inside or outside the firm, such as published accounts and past sales records.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c6a-11", o: "c6a", type: "mc", marks: 2, diff: 3,
@@ -400,7 +400,7 @@
       answer: 0,
       wrong: { 1: "The firm collects the answers itself, so the data is primary.", 2: "Surveys can ask such questions; the problem is how it is worded.", 3: "Asking about value is fine; the wording is the problem." },
       why: "The words 'new, improved' and 'would you agree' push people to say yes, biasing the results and reducing their value in cutting uncertainty.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c6a-12", o: "c6a", type: "match", marks: 2, diff: 2,
@@ -414,7 +414,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 0],
       why: "Focus groups give qualitative insight from a few people. Secondary data was collected for other purposes. A larger representative sample cuts sampling error. Test markets show real purchases.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c6a-13", o: "c6a", type: "mc", marks: 2, diff: 2,
@@ -423,7 +423,7 @@
       answer: 2,
       wrong: { 0: "Desk research uses data that already exists.", 1: "Secondary research also means using existing data.", 3: "Sensitivity analysis tests a decision's estimates; it collects no data." },
       why: "Field research collects primary data, new to the purpose, through surveys, interviews, observation, focus groups or test markets.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c6a-14", o: "c6a", type: "mc", marks: 2, diff: 2,
@@ -432,7 +432,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: a focus group is too small to estimate demand.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: one-to-one interviews are detailed but expensive." },
       why: "Interviews probe one person's needs in depth at a high cost each. Focus groups explore views; they do not measure demand.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c6a-15", o: "c6a", type: "mc", marks: 2, diff: 3,
@@ -446,7 +446,7 @@
       answer: 1,
       wrong: { 0: "Six months is too long: the order must be placed this month.", 2: "By December the order can no longer be changed.", 3: "Design drawings say nothing about demand." },
       why: "A survey of a representative sample can be run quickly and gives quantitative evidence of likely demand in time to set the order.",
-      rev: []
+      rev: ["solve", "fact"]
     },
 
     // c6b: simulation, expected values and sensitivity
@@ -460,7 +460,7 @@
         "= 24,000 + 25,000 - 4,000 = $45,000."
       ],
       why: "Each outcome is weighted by its probability and the results added; the loss counts as a negative.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c6b-02", o: "c6b", type: "mc", marks: 2, diff: 1,
@@ -469,7 +469,7 @@
       answer: 3,
       wrong: { 0: "140 is the most likely demand, not the expected value.", 1: "This is a simple average that ignores the probabilities.", 2: "200 is the highest demand, not the expected value." },
       why: "EV = 0.2 x 100 + 0.5 x 140 + 0.3 x 200 = 20 + 70 + 60 = 150 loaves.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c6b-03", o: "c6b", type: "mc", marks: 2, diff: 2,
@@ -483,7 +483,7 @@
       answer: 1,
       wrong: { 0: "EV can be calculated for any decision with probabilities.", 2: "EV favours whichever option has the highest weighted average, of any size.", 3: "Probabilities can take any values that add up to 1." },
       why: "EV is what would be earned on average over many repeats. For a one-off decision with a possible ruinous loss, the spread of outcomes matters too.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c6b-04", o: "c6b", type: "mr", marks: 2, diff: 2,
@@ -498,7 +498,7 @@
       answer: [0, 2],
       wrong: { 1: "EV works with any number of outcomes.", 3: "EV can be used for profits, costs, revenues or NPVs.", 4: "With the same data, EV always gives the same answer." },
       why: "Probabilities are often guesses, and EV treats a risky and a safe option with the same average as equal: it assumes a risk-neutral decision maker.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c6b-05", o: "c6b", type: "num", marks: 2, diff: 2,
@@ -509,7 +509,7 @@
         "Sensitivity of sales volume = profit ÷ total contribution = 30,000 ÷ 120,000 = 25%."
       ],
       why: "A fall in volume loses contribution. Profit is wiped out when contribution falls by $30,000, which is 25% of total contribution.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c6b-06", o: "c6b", type: "mc", marks: 2, diff: 3,
@@ -518,7 +518,7 @@
       answer: 3,
       wrong: { 0: "This is the sensitivity of sales volume: profit ÷ contribution.", 1: "This is the sensitivity of variable cost: profit ÷ total variable cost.", 2: "This is the sensitivity of fixed costs: profit ÷ fixed costs." },
       why: "Profit = 8,000 x 15 - 96,000 = $24,000. A price fall cuts revenue directly: 24,000 ÷ 400,000 = 6%.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c6b-07", o: "c6b", type: "mc", marks: 2, diff: 2,
@@ -527,7 +527,7 @@
       answer: 1,
       wrong: { 0: "100 units has the range 00-14.", 2: "300 units has the range 50-99.", 3: "235 units is the expected value, not a simulated outcome." },
       why: "Ranges in proportion to probabilities: 100 units 00-14, 200 units 15-49, 300 units 50-99. 47 falls in 15-49.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c6b-08", o: "c6b", type: "mc", marks: 2, diff: 2,
@@ -541,7 +541,7 @@
       answer: 2,
       wrong: { 0: "A simulation needs a probability distribution for each variable.", 1: "It shows a range of possible outcomes, not the right one.", 3: "Building and running a simulation is usually more work." },
       why: "Sensitivity analysis changes one variable at a time; a simulation lets every uncertain variable vary at once, giving the spread of likely results.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c6b-09", o: "c6b", type: "match", marks: 2, diff: 2,
@@ -555,7 +555,7 @@
       cols: ["Expected value", "Sensitivity analysis", "Simulation", "Market research"],
       answer: [2, 0, 3, 1],
       why: "EV weights outcomes; sensitivity tests one estimate at a time; simulation draws values with random numbers; market research gathers information to reduce uncertainty.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c6b-10", o: "c6b", type: "num", marks: 2, diff: 2,
@@ -567,7 +567,7 @@
         "Expected total contribution = 5,000 x 7.20 = $36,000."
       ],
       why: "With only the variable cost uncertain, the EV of contribution equals price less the expected variable cost, times volume.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c6b-11", o: "c6b", type: "mc", marks: 2, diff: 2,
@@ -576,7 +576,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: sensitivity analysis attaches no probabilities.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: each variable is changed on its own." },
       why: "Sensitivity analysis shows how far each estimate can move, one at a time; it does not say how likely the move is. Both are its limitations.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c6b-12", o: "c6b", type: "mc", marks: 2, diff: 2,
@@ -590,7 +590,7 @@
       answer: 3,
       wrong: { 0: "A's EV of $42,000 is below B's $43,000.", 1: "Comparing worst outcomes is the maximin rule, not expected value.", 2: "Comparing best outcomes is the maximax rule, not expected value." },
       why: "EV A = 0.4 x 60,000 + 0.6 x 30,000 = $42,000; EV B = 0.4 x 100,000 + 0.6 x 5,000 = $43,000. B has the higher EV.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c6b-13", o: "c6b", type: "mc", marks: 2, diff: 2,
@@ -599,7 +599,7 @@
       answer: 1,
       wrong: { 0: "A risk-averse decision maker would accept a lower EV for less spread.", 2: "A risk seeker is drawn to the chance of the best outcome.", 3: "A pessimist looks at worst outcomes, as in maximin." },
       why: "Expected value counts only the average, so it is the rule of a risk-neutral decision maker.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c6b-14", o: "c6b", type: "match", marks: 2, diff: 2,
@@ -613,7 +613,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 0],
       why: "An EV is a weighted average, often not a possible result. Probabilities of all outcomes add to 1. A low % means a small change wipes out profit: highly sensitive. A simulation is only as good as its inputs.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c6b-15", o: "c6b", type: "num", marks: 2, diff: 2,
@@ -624,29 +624,29 @@
         "= 45,000 ÷ 150,000 = 30%."
       ],
       why: "Profit falls by every $1 that fixed costs rise, so a rise of $45,000, 30% of $150,000, removes it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
 
     // c6c: payoff tables and the decision rules
     {
       id: "c6c-01", o: "c6c", type: "mc", marks: 2, diff: 1,
-      stem: "Tallowmere Ltd must choose a production level before it knows demand. Its profits are shown below. Which level would be chosen using the maximax rule?",
-      table: { caption: "Tallowmere Ltd: profit ($'000)", head: ["Level", "Weak demand", "Average demand", "Strong demand"], rows: [["Small", "30", "35", "40"], ["Medium", "10", "50", "65"], ["Large", "(20)", "45", "100"], ["Extra large", "(50)", "30", "120"]] },
+      stem: "Pellingham Ltd must choose a production level before it knows demand. Its profits are shown below. Which level would be chosen using the maximax rule?",
+      table: { caption: "Pellingham Ltd: profit ($'000)", head: ["Level", "Weak demand", "Average demand", "Strong demand"], rows: [["Small", "25", "30", "35"], ["Medium", "15", "45", "60"], ["Large", "(10)", "40", "95"], ["Extra large", "(40)", "25", "110"]] },
       options: ["Small", "Medium", "Large", "Extra large"],
       answer: 3,
-      wrong: { 0: "Small has the best worst outcome: that is the maximin choice.", 1: "Medium's best is only 65.", 2: "Large's best of 100 is below Extra large's 120." },
-      why: "Maximax takes each option's best outcome (40, 65, 100, 120) and chooses the highest: Extra large, with 120.",
-      rev: []
+      wrong: { 0: "Small has the best worst outcome: that is the maximin choice.", 1: "Medium's best is only 60.", 2: "Large's best of 95 is below Extra large's 110." },
+      why: "Maximax takes each option's best outcome (35, 60, 95, 110) and chooses the highest: Extra large, with 110.",
+      rev: ["fact"]
     },
     {
       id: "c6c-02", o: "c6c", type: "mc", marks: 2, diff: 1,
-      stem: "Using Tallowmere Ltd's profits below, which level would a decision maker choose using the maximin rule?",
-      table: { caption: "Tallowmere Ltd: profit ($'000)", head: ["Level", "Weak demand", "Average demand", "Strong demand"], rows: [["Small", "30", "35", "40"], ["Medium", "10", "50", "65"], ["Large", "(20)", "45", "100"], ["Extra large", "(50)", "30", "120"]] },
+      stem: "Corbenny Ltd must choose a production level before it knows demand. Using its profits below, which level would a decision maker choose using the maximin rule?",
+      table: { caption: "Corbenny Ltd: profit ($'000)", head: ["Level", "Weak demand", "Average demand", "Strong demand"], rows: [["Small", "22", "30", "38"], ["Medium", "18", "55", "70"], ["Large", "(15)", "50", "105"], ["Extra large", "(45)", "35", "125"]] },
       options: ["Medium", "Small", "Extra large", "Large"],
       answer: 1,
-      wrong: { 0: "Medium's worst outcome of 10 is below Small's 30.", 2: "Extra large has the best best outcome: that is maximax.", 3: "Large's worst outcome is a loss of 20." },
-      why: "Maximin takes each option's worst outcome (30, 10, -20, -50) and chooses the highest: Small, which earns at least 30.",
-      rev: []
+      wrong: { 0: "Medium's worst outcome of 18 is below Small's 22.", 2: "Extra large has the best best outcome: that is maximax.", 3: "Large's worst outcome is a loss of 15." },
+      why: "Maximin takes each option's worst outcome (22, 18, -15, -45) and chooses the highest: Small, which earns at least 22.",
+      rev: ["fact"]
     },
     {
       id: "c6c-03", o: "c6c", type: "mc", marks: 2, diff: 2,
@@ -656,20 +656,20 @@
       answer: 2,
       wrong: { 0: "Small's largest regret is 80, if demand is strong.", 1: "Medium's largest regret is 55, if demand is strong.", 3: "Extra large's largest regret is 80, if demand is weak." },
       why: "Column bests: 30, 50, 120. Largest regrets: Small 80, Medium 55, Large 50 (weak: 30 - (-20)), Extra large 80. The smallest is Large's 50.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c6c-04", o: "c6c", type: "num", marks: 2, diff: 2,
-      stem: "Using Tallowmere Ltd's profits below, what is the largest regret of the Medium level, in $'000? Give your answer to the nearest whole number.",
-      table: { caption: "Tallowmere Ltd: profit ($'000)", head: ["Level", "Weak demand", "Average demand", "Strong demand"], rows: [["Small", "30", "35", "40"], ["Medium", "10", "50", "65"], ["Large", "(20)", "45", "100"], ["Extra large", "(50)", "30", "120"]] },
-      answer: { value: 55, dp: 0, unit: "$'000" },
+      stem: "Kilderry Ltd's profits for three production levels are shown below. What is the largest regret of the Medium level, in $'000? Give your answer to the nearest whole number.",
+      table: { caption: "Kilderry Ltd: profit ($'000)", head: ["Level", "Weak demand", "Average demand", "Strong demand"], rows: [["Small", "40", "45", "50"], ["Medium", "25", "60", "75"], ["Large", "(10)", "55", "140"]] },
+      answer: { value: 65, dp: 0, unit: "$'000" },
       steps: [
-        "Best in each column: weak 30, average 50, strong 120.",
-        "Medium's regrets: 30 - 10 = 20; 50 - 50 = 0; 120 - 65 = 55.",
-        "Largest regret = 55."
+        "Best in each column: weak 40, average 60, strong 140.",
+        "Medium's regrets: 40 - 25 = 15; 60 - 60 = 0; 140 - 75 = 65.",
+        "Largest regret = 65."
       ],
       why: "Regret compares each payoff with the best payoff for the same outcome. Medium misses most if demand is strong.",
-      rev: []
+      rev: ["fact"]
     },
     {
       id: "c6c-05", o: "c6c", type: "match", marks: 2, diff: 2,
@@ -683,7 +683,7 @@
       cols: ["Maximax", "Maximin", "Minimax regret", "Expected value"],
       answer: [1, 3, 0, 2],
       why: "Optimists use maximax, the cautious maximin, those who fear missed chances minimax regret, and a risk-neutral manager with probabilities expected value.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c6c-06", o: "c6c", type: "num", marks: 2, diff: 2,
@@ -696,7 +696,7 @@
         "Profit = 2,000 + 100 - 1,200 = $900."
       ],
       why: "A payoff cell counts all units made, only the units demanded at full price, and the scrap value of the rest.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c6c-07", o: "c6c", type: "mc", marks: 2, diff: 1,
@@ -710,7 +710,7 @@
       answer: 3,
       wrong: { 0: "Regret is measured within each outcome (column), not across an option's row.", 1: "Regret compares with the best payoff for the outcome, not the worst.", 2: "That is a step in an expected value, not a regret." },
       why: "Regret is the opportunity lost: how much better the best choice for that outcome would have done.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c6c-08", o: "c6c", type: "match", marks: 2, diff: 3,
@@ -720,7 +720,7 @@
       cols: ["P", "Q", "R"],
       answer: [2, 1, 0],
       why: "Best outcomes 90, 75, 120: maximax R. Worst outcomes 50, 60, 20: maximin Q. Column bests 60, 80, 120; largest regrets P 30, Q 45, R 40: minimax regret P.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c6c-09", o: "c6c", type: "mc", marks: 2, diff: 2,
@@ -729,7 +729,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: zero regret means nothing better was available for that outcome.", 1: "Statement 1 is also correct: both look only at payoffs.", 3: "Both statements are correct." },
       why: "Maximax and maximin compare best or worst payoffs only. Regret is zero for the option that does best under that outcome.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c6c-10", o: "c6c", type: "mr", marks: 2, diff: 2,
@@ -744,7 +744,7 @@
       answer: [0, 2],
       wrong: { 1: "Maximin uses no probabilities, so no expected values.", 3: "That is maximax.", 4: "Regret tables are used for minimax regret." },
       why: "Maximin protects against the worst case, the choice of a cautious decision maker, and may give up a much better average to do so.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c6c-11", o: "c6c", type: "mc", marks: 2, diff: 2,
@@ -753,19 +753,19 @@
       answer: 0,
       wrong: { 1: "Maximax looks at what happens if everything goes right.", 2: "Minimax regret looks at the opportunity lost, not the worst result.", 3: "Expected value weights all outcomes by probability." },
       why: "Choosing the plan whose worst outcome is best is maximin, the rule of a risk-averse decision maker.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c6c-12", o: "c6c", type: "num", marks: 2, diff: 2,
-      stem: "Using Drummorven Ltd's profits below, what is the regret of option Q if demand turns out to be high, in $'000? Give your answer to the nearest whole number.",
-      table: { caption: "Drummorven Ltd: profit ($'000)", head: ["Option", "Low", "Medium", "High"], rows: [["P", "50", "70", "90"], ["Q", "60", "65", "75"], ["R", "20", "80", "120"]] },
-      answer: { value: 45, dp: 0, unit: "$'000" },
+      stem: "Using Lowmoss Ltd's profits below, what is the regret of option Q if demand turns out to be high, in $'000? Give your answer to the nearest whole number.",
+      table: { caption: "Lowmoss Ltd: profit ($'000)", head: ["Option", "Low", "Medium", "High"], rows: [["P", "40", "60", "85"], ["Q", "55", "62", "70"], ["R", "15", "75", "125"]] },
+      answer: { value: 55, dp: 0, unit: "$'000" },
       steps: [
-        "Best payoff if demand is high = R's 120.",
-        "Regret of Q = 120 - 75 = 45."
+        "Best payoff if demand is high = R's 125.",
+        "Regret of Q = 125 - 70 = 55."
       ],
       why: "Regret is the best payoff for the outcome that happened less the option's own payoff.",
-      rev: []
+      rev: ["fact"]
     },
     {
       id: "c6c-13", o: "c6c", type: "mc", marks: 2, diff: 1,
@@ -774,7 +774,7 @@
       answer: 2,
       wrong: { 0: "Maximin looks at the worst outcomes.", 1: "Minimax regret looks at the opportunity lost.", 3: "Expected value weights all outcomes by probability." },
       why: "Maximax is the optimist's rule: it compares only each option's best outcome.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c6c-14", o: "c6c", type: "match", marks: 2, diff: 2,
@@ -788,17 +788,17 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "The rules often disagree. Minimax regret takes each option's largest regret and picks the lowest. Only EV uses probabilities. A risk seeker uses maximax.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c6c-15", o: "c6c", type: "mc", marks: 2, diff: 2,
-      stem: "The probabilities of weak, average and strong demand for Tallowmere Ltd are 0.3, 0.5 and 0.2. Using the profits below, which level has the highest expected value?",
-      table: { caption: "Tallowmere Ltd: profit ($'000)", head: ["Level", "Weak demand", "Average demand", "Strong demand"], rows: [["Small", "30", "35", "40"], ["Medium", "10", "50", "65"], ["Large", "(20)", "45", "100"], ["Extra large", "(50)", "30", "120"]] },
-      options: ["Small, EV 34.5", "Medium, EV 41.0", "Large, EV 36.5", "Extra large, EV 24.0"],
+      stem: "The probabilities of weak, average and strong demand for Hollinsford Ltd are 0.3, 0.5 and 0.2. Using the profits below, which level has the highest expected value?",
+      table: { caption: "Hollinsford Ltd: profit ($'000)", head: ["Level", "Weak demand", "Average demand", "Strong demand"], rows: [["Small", "30", "40", "45"], ["Medium", "15", "55", "70"], ["Large", "(10)", "50", "110"], ["Extra large", "(40)", "35", "130"]] },
+      options: ["Small, EV 38.0", "Medium, EV 46.0", "Large, EV 44.0", "Extra large, EV 31.5"],
       answer: 1,
-      wrong: { 0: "Small's EV of 34.5 is below Medium's 41.0.", 2: "Large's EV of 36.5 is below Medium's 41.0.", 3: "Extra large's EV is only 24.0, dragged down by the loss if demand is weak." },
-      why: "EV Medium = 0.3 x 10 + 0.5 x 50 + 0.2 x 65 = 3 + 25 + 13 = 41.0, the highest of the four.",
-      rev: []
+      wrong: { 0: "Small's EV of 38.0 is below Medium's 46.0.", 2: "Large's EV of 44.0 is below Medium's 46.0.", 3: "Extra large's EV is only 31.5, dragged down by the loss if demand is weak." },
+      why: "EV Medium = 0.3 x 15 + 0.5 x 55 + 0.2 x 70 = 4.5 + 27.5 + 14 = 46.0, the highest of the four.",
+      rev: ["fact"]
     },
 
     // c6d: decision trees
@@ -814,7 +814,7 @@
       answer: 2,
       wrong: { 0: "The symbols are the other way round.", 1: "Payoffs sit at the ends of branches and probabilities on branches, not in the shapes.", 3: "Costs and revenues are written on branches and at the ends." },
       why: "A square is a decision point, where the business chooses; a circle is a chance point, where outcomes happen with probabilities.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c6d-02", o: "c6d", type: "num", marks: 2, diff: 1,
@@ -825,7 +825,7 @@
         "Less the launch cost: 260,000 - 150,000 = $110,000."
       ],
       why: "The chance point gives the EV of the outcomes; the cost on the launch branch is then deducted at the decision point.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c6d-03", o: "c6d", type: "mc", marks: 2, diff: 1,
@@ -839,7 +839,7 @@
       answer: 0,
       wrong: { 1: "The tree is drawn left to right but evaluated right to left, and EVs belong at chance points.", 2: "At a chance point the business cannot choose: take the EV, not the best outcome.", 3: "Adding payoffs ignores probabilities and choices." },
       why: "Rolling back starts at the end payoffs: EVs at circles, the highest value at squares, until the first decision is reached.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c6d-04", o: "c6d", type: "mc", marks: 2, diff: 2,
@@ -853,7 +853,7 @@
       answer: 3,
       wrong: { 0: "$3.0m is the EV of expanding before deducting its $1.5m cost.", 1: "Expanding is worth $1.5m after its cost, less than not expanding.", 2: "$2.5m is the profit if demand is high, not the EV." },
       why: "Expand: 0.6 x 4.0 + 0.4 x 1.5 = 3.0, less 1.5 = $1.5m. Do not expand: 0.6 x 2.5 + 0.4 x 1.8 = $2.22m. Not expanding has the higher value.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c6d-05", o: "c6d", type: "num", marks: 2, diff: 3,
@@ -866,7 +866,7 @@
         "Less the test cost: 168,000 - 20,000 = $148,000."
       ],
       why: "Roll back: value the launch decision after each test result first, choosing the better branch, then take the EV at the test's chance point and deduct its cost.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c6d-06", o: "c6d", type: "mc", marks: 2, diff: 1,
@@ -880,7 +880,7 @@
       answer: 2,
       wrong: { 0: "Averaging is for chance points, where probabilities apply.", 1: "Only one branch can be chosen, so the values are not added.", 3: "The order in which branches are drawn does not matter." },
       why: "At a decision point the business picks one branch, so the point is worth the best branch's value after its costs; the others are blocked off.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c6d-07", o: "c6d", type: "match", marks: 2, diff: 2,
@@ -894,7 +894,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 0],
       why: "Branches from a chance point cover every outcome. Costs are deducted where incurred. Trees use EV, which is risk neutral. Trees suit multi-stage decisions.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c6d-08", o: "c6d", type: "mr", marks: 2, diff: 2,
@@ -909,7 +909,7 @@
       answer: [0, 2],
       wrong: { 1: "Showing several decisions in sequence is a main strength of trees.", 3: "Costs are shown on branches and deducted when rolling back.", 4: "A chance point may have any number of outcomes." },
       why: "A tree is only as reliable as its estimates, and rolling back with EVs treats the decision maker as risk neutral.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c6d-09", o: "c6d", type: "mc", marks: 2, diff: 1,
@@ -918,7 +918,7 @@
       answer: 1,
       wrong: { 0: "0.65 is the total of the two given probabilities, not what remains.", 2: "This deducts only 0.40 from 1, leaving out the 0.25 branch.", 3: "0.15 is the difference between the two given probabilities." },
       why: "The outcomes at a chance point cover every possibility, so their probabilities add up to 1: 1 - 0.25 - 0.40 = 0.35.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c6d-10", o: "c6d", type: "num", marks: 2, diff: 2,
@@ -929,7 +929,7 @@
         "= 200,000 + 120,000 - 70,000 = $250,000."
       ],
       why: "At a chance point, each outcome is weighted by its probability and the results added, losses as negatives.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c6d-11", o: "c6d", type: "mc", marks: 2, diff: 2,
@@ -938,7 +938,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: trees are evaluated from right to left.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: joint probabilities multiply." },
       why: "Joint probabilities multiply along a path. Trees are drawn left to right but rolled back from right to left.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c6d-12", o: "c6d", type: "mc", marks: 2, diff: 2,
@@ -948,7 +948,7 @@
       answer: 1,
       wrong: { 0: "$340,000 is A's EV before its $100,000 cost.", 2: "A's net value of $240,000 is below B's $250,000.", 3: "C has no cost, but its $200,000 is the lowest net value." },
       why: "Net values: A 340,000 - 100,000 = $240,000; B 290,000 - 40,000 = $250,000; C $200,000. Choose B.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c6d-13", o: "c6d", type: "num", marks: 2, diff: 2,
@@ -959,16 +959,16 @@
         "Net benefit = 160,000 - 80,000 = $80,000."
       ],
       why: "The probability of partial failure is 1 - 0.75 = 0.25. The EV of savings less the upgrade cost gives the net benefit.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c6d-14", o: "c6d", type: "mc", marks: 2, diff: 2,
-      stem: "In a two-stage tree, a survey is favourable with probability 0.6. If it is favourable, demand is high with probability 0.8. What is the probability that the survey is favourable and demand is high?",
-      options: ["0.48", "0.80", "1.40", "0.12"],
+      stem: "In a two-stage tree, a survey is favourable with probability 0.7. If it is favourable, demand is high with probability 0.6. What is the probability that the survey is favourable and demand is high?",
+      options: ["0.42", "0.60", "1.30", "0.28"],
       answer: 0,
-      wrong: { 1: "0.80 is the probability of high demand once the survey is favourable, not both together.", 2: "Probabilities along a path are multiplied, not added.", 3: "0.12 is 0.6 x 0.2, the chance of a favourable survey and low demand." },
-      why: "The probability of reaching an end point is the product of the probabilities along its path: 0.6 x 0.8 = 0.48.",
-      rev: []
+      wrong: { 1: "0.60 is the probability of high demand once the survey is favourable, not both together.", 2: "Probabilities along a path are multiplied, not added.", 3: "0.28 is 0.7 x 0.4, the chance of a favourable survey and low demand." },
+      why: "The probability of reaching an end point is the product of the probabilities along its path: 0.7 x 0.6 = 0.42.",
+      rev: ["fact"]
     },
     {
       id: "c6d-15", o: "c6d", type: "mc", marks: 2, diff: 2,
@@ -982,7 +982,7 @@
       answer: 2,
       wrong: { 0: "Laying out the sequence of decisions is a key benefit.", 1: "Making every option visible is a benefit.", 3: "Rolling back shows the best choice at each later decision point." },
       why: "A tree needs a probability for every chance outcome; estimating them is one of its main difficulties, not something it removes.",
-      rev: []
+      rev: ["solve", "fact"]
     },
 
     // c6e: the value of perfect and imperfect information
@@ -998,7 +998,7 @@
         "VPI = 82.5 - 67.5 = 15.0."
       ],
       why: "Knowing demand in advance, Harnwood would pick A when demand is low and B otherwise. That raises the EV from 67.5 to 82.5.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c6e-02", o: "c6e", type: "mc", marks: 2, diff: 1,
@@ -1012,7 +1012,7 @@
       answer: 3,
       wrong: { 0: "The EV without information must be deducted.", 1: "The highest payoff is the maximax figure, not a value of information.", 2: "This mixes the EV without information with a cost; it does not measure the gain from knowing the outcome." },
       why: "Perfect information is worth the rise in expected value it brings: the EV when the best option is picked for each outcome, less the EV of the best option chosen now.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c6e-03", o: "c6e", type: "num", marks: 2, diff: 2,
@@ -1025,7 +1025,7 @@
         "VPI = 53,000 - 41,000 = $12,000."
       ],
       why: "Without information the small order is best on EV. Knowing demand would let Pinnacombe switch to the big order when demand is high.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c6e-04", o: "c6e", type: "mc", marks: 2, diff: 3,
@@ -1034,7 +1034,7 @@
       answer: 1,
       wrong: { 0: "$100,000 is the value of perfect information; the forecast can be wrong, so it is worth less.", 2: "$250,000 is the EV with the forecast; the EV without it must be deducted.", 3: "$200,000 is the EV without the forecast (large plant)." },
       why: "Without it: large 0.5 x 500 - 0.5 x 100 = 200. 'Good': large 380. 'Poor': small 120. EV with forecast = 0.5 x 380 + 0.5 x 120 = 250. Value = 250 - 200 = $50,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c6e-05", o: "c6e", type: "mc", marks: 2, diff: 2,
@@ -1048,7 +1048,7 @@
       answer: 2,
       wrong: { 0: "Information that can be wrong cannot be worth more than information that is always right.", 1: "It equals VPI only if the forecast is never wrong.", 3: "The cost of the information does not change its value; it is compared with it." },
       why: "Perfect information gives the best possible choice for every outcome. A forecast that is sometimes wrong can at best match it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c6e-06", o: "c6e", type: "match", marks: 2, diff: 2,
@@ -1062,7 +1062,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 0],
       why: "If one option is always best, knowing the outcome changes nothing. EV with PI takes each column's best. No information is worth more than VPI. The method uses EVs, which are risk neutral.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c6e-07", o: "c6e", type: "mr", marks: 2, diff: 2,
@@ -1077,7 +1077,7 @@
       answer: [0, 2],
       wrong: { 1: "VPI can be worked straight from a payoff table.", 3: "VPI is the difference between two EVs and is usually much smaller than either.", 4: "It is built from the payoffs." },
       why: "Real research is never certain, so VPI is only a ceiling; and like any EV figure it is only as good as the estimates behind it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c6e-08", o: "c6e", type: "mc", marks: 2, diff: 2,
@@ -1086,7 +1086,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: on EV grounds a forecast that costs more than it is worth lowers expected profit.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: no forecast can be worth more than perfect information." },
       why: "VPI is the ceiling on what any information is worth. A forecast that costs more than its value reduces expected profit, however much comfort it gives.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c6e-09", o: "c6e", type: "num", marks: 2, diff: 2,
@@ -1100,7 +1100,7 @@
         "VPI = 208 - 158 = 50."
       ],
       why: "Perfect information lets Ellwick choose X, Y or Z to suit each state, lifting the EV from 158 to 208.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c6e-10", o: "c6e", type: "mc", marks: 2, diff: 2,
@@ -1114,7 +1114,7 @@
       answer: 2,
       wrong: { 0: "Reducing risk does not justify paying more than the information can add to expected profit.", 1: "The comparison is with the value of the information, not the size of the project.", 3: "Perfect information is worth $15,000, not nothing." },
       why: "No survey can be worth more than perfect information. At $20,000 it costs more than the $15,000 ceiling, so on EV grounds it should be rejected.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c6e-11", o: "c6e", type: "mc", marks: 2, diff: 1,
@@ -1128,7 +1128,7 @@
       answer: 0,
       wrong: { 1: "Each option's best payoff is what maximax compares.", 2: "Worst payoffs are not chosen when the outcome is known in advance.", 3: "Average payoffs per option are a step towards EVs without information." },
       why: "With perfect information the business always picks the best option for the outcome it knows is coming, so the best payoff in each column is weighted.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c6e-12", o: "c6e", type: "num", marks: 2, diff: 3,
@@ -1142,17 +1142,17 @@
         "Value of the survey = 75,000 - 52,500 = $22,500."
       ],
       why: "The survey is worth something because a 'bad' result would stop a launch that would lose money on average; the gain in EV is its value.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c6e-13", o: "c6e", type: "mc", marks: 2, diff: 2,
-      stem: "Using Harnwood Ltd's profits below (probabilities 0.25, 0.50 and 0.25), what is the expected value with perfect information, in $'000?",
-      table: { caption: "Harnwood Ltd: profit ($'000)", head: ["Option", "Low (0.25)", "Medium (0.50)", "High (0.25)"], rows: [["A", "100", "60", "20"], ["B", "40", "70", "90"]] },
-      options: ["67.5", "86.7", "15.0", "82.5"],
+      stem: "Orlinbrook Ltd must choose option A or B. Using its profits below (probabilities 0.25, 0.50 and 0.25), what is the expected value with perfect information, in $'000?",
+      table: { caption: "Orlinbrook Ltd: profit ($'000)", head: ["Option", "Low (0.25)", "Medium (0.50)", "High (0.25)"], rows: [["A", "120", "70", "30"], ["B", "50", "80", "100"]] },
+      options: ["77.5", "100.0", "17.5", "95.0"],
       answer: 3,
-      wrong: { 0: "67.5 is the EV of B, the best choice without information.", 1: "This is a simple average of the column bests, ignoring the probabilities.", 2: "15.0 is the value of perfect information, not the EV with it." },
-      why: "Best per outcome: 100, 70, 90. EV with perfect information = 0.25 x 100 + 0.50 x 70 + 0.25 x 90 = 82.5.",
-      rev: []
+      wrong: { 0: "77.5 is the EV of B, the best choice without information.", 1: "This is a simple average of the column bests, ignoring the probabilities.", 2: "17.5 is the value of perfect information, not the EV with it." },
+      why: "Best per outcome: 120 (A), 80 (B), 100 (B). EV with perfect information = 0.25 x 120 + 0.50 x 80 + 0.25 x 100 = 30 + 40 + 25 = 95.0.",
+      rev: ["fact"]
     },
     {
       id: "c6e-14", o: "c6e", type: "match", marks: 2, diff: 3,
@@ -1166,7 +1166,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 0, 1],
       why: "Buy information only if its value exceeds its cost: $30,000 > $25,000, yes; $18,000 < $22,000, no; $18,000 > $12,000, yes; nothing is worth more than $30,000, so $35,000 is never worth paying.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c6e-15", o: "c6e", type: "mc", marks: 2, diff: 2,
@@ -1180,7 +1180,7 @@
       answer: 3,
       wrong: { 0: "The more there is to lose by choosing wrongly, the more information is worth.", 1: "Information is valuable only if it could change the choice.", 2: "More uncertainty means more to gain from knowing the outcome." },
       why: "The price of information is compared with its value; it does not change the value, which depends on the payoffs and probabilities.",
-      rev: []
+      rev: ["solve", "fact"]
     },
 
   ],
@@ -1199,7 +1199,7 @@
             "= 450 + 90 - 120 = 420."
           ],
           why: "Each profit is weighted by its probability; the loss if demand is low counts as a negative.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-c6-01-2", type: "mc", marks: 2, diff: 2,
@@ -1208,7 +1208,7 @@
           answer: 1,
           wrong: { 0: "Regional launch has an EV of 265 (200 + 75 - 10), below the national 420.", 2: "Not launching earns nothing, below both launch options.", 3: "600 is the simple total of the regional profits, ignoring the probabilities." },
           why: "EV national = 420; EV regional = 0.5 x 400 + 0.3 x 250 + 0.2 x (-50) = 265; not launching = 0. A risk-neutral board launches nationally.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-c6-01-3", type: "num", marks: 2, diff: 2,
@@ -1220,7 +1220,7 @@
             "VPI = 540 - 420 = 120."
           ],
           why: "Knowing demand would let Farrowdale avoid the national launch's loss when demand is low; that lifts the EV by 120.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-c6-01-4", type: "mc", marks: 2, diff: 1,
@@ -1229,7 +1229,7 @@
           answer: 2,
           wrong: { 0: "Launching nationally has the worst outcome of all: a loss of 600.", 1: "Launching regionally could lose 50, worse than not launching." },
           why: "Worst outcomes: national -600, regional -50, no launch 0. Maximin picks the highest worst outcome: do not launch.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-c6-01-5", type: "match", marks: 2, diff: 2,
@@ -1243,10 +1243,10 @@
           cols: ["True", "False"],
           answer: [1, 0, 0, 0],
           why: "420 is a long-run average; the actual result will be 900, 300 or -600. No forecast is worth more than the VPI of 120. Simulation shows the spread of outcomes. Maximax picks the best best outcome: 900, national.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   cr: [
@@ -1283,7 +1283,7 @@
             "Without information the best EV is medium, 156. VPI = 184 - 156 = 28, so $28,000."
           ],
           why: "EVs weight each profit by its probability. Perfect information lets Morvenna pick the best level for each level of demand; its value is the rise over the best EV now.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "cr-c6-01-2", type: "fill", marks: 4, diff: 2, unit: "$'000",
@@ -1305,11 +1305,11 @@
             "Minimax regret: the smallest largest regret is medium's 80: choose medium."
           ],
           why: "Maximax compares best outcomes and maximin worst outcomes. Regret is measured down each column against its best payoff; minimax regret picks the option whose worst regret is smallest.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "cr-c6-01-3", type: "write", marks: 5, diff: 2,
-          stem: "Explain what each of the decision rules (expected value, maximax, maximin and minimax regret) says about the attitude to risk of the person using it, and advise the board which production level to choose.",
+          stem: "Using your results above, explain what each of the decision rules (expected value, maximax, maximin and minimax regret) says about the attitude to risk of the person using it, and advise the board which production level to choose.",
           guide: [
             { p: "Expected value suits a risk-neutral decision maker: it looks at the long-run average and ignores the spread; it points to medium.", m: 1 },
             { p: "Maximax is the rule of an optimist or risk seeker, looking only at the best outcome; it points to large, Daniel's view.", m: 1 },
@@ -1322,28 +1322,30 @@
             { p: "Clear recommendation (medium, or small if the board's overriding aim is safety), with a reason linked to the board's position.", m: 1 }
           ],
           model: "Expected value weights each profit by its probability and suits a risk-neutral decision maker, who cares only about the average result over many repeats; it points to the medium level (EV $156,000). Maximax looks only at the best outcome of each option and is the rule of an optimist or risk seeker; it points to the large level, which earns $290,000 if demand is high, and matches Daniel's view. Maximin looks only at the worst outcome and is the rule of a pessimist or risk-averse decision maker; it points to the small level, which earns at least $120,000, and matches Esther's caution. Minimax regret suits someone who most wants to avoid the regret of having chosen wrongly; it points to medium, whose largest regret is $80,000.\n\nThis is a one-off decision for one season, so the EV is not a result Morvenna will actually earn. However, every level makes a profit whatever the demand, so the risk is of a lower profit rather than a loss. Large relies on high demand, which has only a 0.2 chance, and earns just $20,000 if demand is low. Medium has the highest EV, the smallest maximum regret, and a worst case of $80,000, which is still a profit. I recommend the medium level as a balanced choice the whole board can support; if the bank's warning means safety must come first, small is the cautious alternative.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "cr-c6-01-4", type: "write", marks: 6, diff: 2,
-          stem: "Discuss whether Morvenna should buy Tellwyn Insight's survey, and the limitations of using expected values and probabilities for this decision.",
+          stem: "Using your value of perfect information from above, discuss whether Morvenna should buy Tellwyn Insight's survey, and the limitations of using expected values and probabilities for this decision.",
           guide: [
             { p: "The value of perfect information (own figure from task 1, $28,000) is the most any forecast could be worth.", m: 1 },
-            { p: "The survey costs $35,000, more than the value of perfect information, so on expected values it should not be bought.", m: 1 },
+            { p: "The survey costs $35,000, more than the value of perfect information, so on expected values it should not be bought (credit the conclusion that follows from the learner's own figure).", m: 1 },
             { p: "The survey is right only about 80% of the time, so its value is lower still than the VPI.", m: 1 },
             { p: "A survey of 2,000 households may still help the cautious finance director and the bank, but this comfort is not worth more than it adds to expected profit.", m: 1 },
             { p: "The probabilities come from ten past winters of similar products; this product is new and the weather and household spending may differ, so they are estimates.", m: 1 },
             { p: "Only three levels of demand are modelled; real demand is continuous, and the payoffs rest on estimated prices and discount sale values.", m: 1 },
             { p: "EV ignores the spread of outcomes and the board's attitude to risk, which matters given last year's loss and the overdraft.", m: 1 },
             { p: "EV is a long-run average and suits repeated decisions; this order is one-off.", m: 1 },
+            { p: "The EVs are close (156, 139, 136), so a small change in the probabilities could change the ranking; sensitivity analysis or simulation would show how robust medium is.", m: 1 },
+            { p: "Doubts about the survey itself: the 80% record is Tellwyn's own claim for other products, 2,000 households may not represent buyers, and results must come within the three weeks.", m: 1 },
             { p: "Suggests cheaper ways to reduce uncertainty, for example desk research, early orders from retailers or a smaller survey, within the three weeks.", m: 1 },
             { p: "Conclusion: do not buy the survey at $35,000; Tellwyn could be asked for a lower fee below the value of the information.", m: 1 }
           ],
           model: "The value of perfect information is $28,000: even a forecast that was always right would raise expected profit by only that much. Tellwyn's survey costs $35,000, more than perfect information is worth, and it is right only about 80% of the time, so its true value is lower again. On expected values Morvenna should not buy it: it would lower expected profit by at least $7,000. The survey might reassure Esther and the bank, but that comfort does not justify paying more than the information can add. Morvenna could ask Tellwyn for a smaller survey at a fee well below $28,000, or use cheaper sources such as early orders from retailers within the three weeks.\n\nThe expected values themselves have limits. The probabilities are estimates drawn from ten past winters for similar products; this range is new, and the weather and household spending this winter may not follow the past. Demand is shown as three levels only, when in fact it could fall anywhere, and the payoffs depend on estimated prices and on what the discount chain will pay for unsold heaters. An EV is a long-run average and suits decisions repeated many times, but this is one season's order, so the actual result will be one of the figures in the table. EV also ignores the spread of outcomes and the board's attitude to risk, which matters here given last year's loss and the bank's concern about the overdraft. The figures should therefore guide the decision, alongside the board's judgement of how much risk Morvenna can bear.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     }
   ]
 };
