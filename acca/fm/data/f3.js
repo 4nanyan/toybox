@@ -249,6 +249,24 @@
       },
       why: "The floor value is the PV of the interest and redemption payments at the required return. A convertible should not trade below it, whatever the share price does.",
       rev: ["solve", "fact"]
+    },
+    {
+      id: "f3a-16", o: "f3a", type: "mc", marks: 2, diff: 2,
+      stem: "Ines owns 400,000 of Calder Co's 6% irredeemable preference shares, which have a nominal value of $0.50 each. Investors in preference shares of this risk now require a return of 8% a year, and the next dividend is due in one year. Ines wants to know what her holding is worth before she sells it. What is the market value of Ines's holding?",
+      options: ["$300,000", "$266,667", "$200,000", "$150,000"],
+      answer: 3,
+      wrong: { 0: "This assumes a nominal value of $1.00, so a dividend of 6 cents; at $0.50 nominal the dividend is 3 cents a share.", 1: "This inverts the ratio, valuing the shares at nominal x 8% ÷ 6%; a higher required return lowers the value.", 2: "This is the holding's nominal value; market value depends on the dividend and the return investors require." },
+      why: "Dividend = 6% x $0.50 = $0.03 a share. Value per share = $0.03 ÷ 0.08 = $0.375. Holding = 400,000 x $0.375 = $150,000.",
+      rev: []
+    },
+    {
+      id: "f3a-17", o: "f3a", type: "mc", marks: 2, diff: 2,
+      stem: "Rowan Co has 6% loan notes that will be redeemed at a premium of 5% in three years' time. Interest is paid annually, and the next payment is due in one year. Investors require a pre-tax return of 8%, and corporation tax is 25%. Using the tables' discount and annuity factors, what is the market value of the loan notes per $100 nominal?",
+      options: ["$94.86", "$98.83", "$99.86", "$104.24"],
+      answer: 1,
+      wrong: { 0: "This redeems the notes at par; the 5% premium means $105 is received in year 3.", 2: "This adds the $5 premium without discounting it: $94.86 + $5.00.", 3: "This discounts at 6%, the 8% after tax; investors value gross interest at their pre-tax return." },
+      why: "Market value = PV of interest and redemption at the investors' pre-tax 8%: $6 x 2.577 + $105 x 0.794 = $15.46 + $83.37 = $98.83.",
+      rev: []
     }
   ],
   mtq: [

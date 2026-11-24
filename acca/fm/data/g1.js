@@ -478,6 +478,15 @@
       wrong: { 1: "In months 2-3 liabilities of $12m exceed assets of $3m: a negative gap of $9m.", 3: "The totals hide a positive gap in month 1 and a larger negative gap later; the timing of re-pricing matters.", 4: "Unequal amounts re-pricing are gap exposure; basis risk concerns different reference rates." },
       why: "Month 1 has a positive gap of $6m, so a rise in rates adds more to income than to cost. Across the three months, liabilities of $16m exceed assets of $13m by $3m. Gap analysis groups items by re-pricing period.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "g1a-16", o: "g1a", type: "match", marks: 2, diff: 2,
+      stem: "Carrow Co, based in the US, has identified three currency issues. (1) A German customer will pay it €3m in 60 days. (2) Its Brazilian subsidiary's net assets are retranslated into dollars at each year end for the group accounts. (3) A Japanese rival's costs will fall if the yen weakens, letting it cut its prices in Carrow's home market, although Carrow itself has no yen dealings. Match each issue to the currency risk it shows.",
+      rows: ["Issue 1: the €3m receipt", "Issue 2: the Brazilian subsidiary", "Issue 3: the Japanese rival"],
+      cols: ["Transaction risk", "Translation risk", "Economic risk"],
+      answer: [0, 1, 2],
+      why: "Transaction risk: a known future cash flow in a foreign currency. Translation risk: the reported value of foreign net assets changes on retranslation, with no cash flow. Economic risk: long-term competitiveness changes with exchange rates, even without foreign dealings.",
+      rev: []
     }
   ],
   mtq: [

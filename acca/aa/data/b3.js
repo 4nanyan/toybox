@@ -993,12 +993,12 @@
       marks: 2,
       diff: 2,
       stem: "Harlow & Pike plans to use the work of Fenmoor Co's internal audit team, which test-counted inventory at four of Fenmoor's branches, to reduce its own inventory testing. Which component of audit risk does this plan mainly affect?",
-      options: ["Inherent risk", "Control risk", "Detection risk", "Business risk"],
+      options: ["Inherent risk", "Control risk", "Detection risk", "Engagement risk"],
       answer: 2,
       wrong: {
-        "0": "Inherent risk is how open a balance is to misstatement before controls; it does not change with the auditor's plans.",
-        "1": "Control risk concerns the entity's own controls; the plan concerns the evidence the auditor relies on.",
-        "3": "Business risk threatens the entity's objectives, not the auditor's opinion."
+        0: "Inherent risk is how open a balance is to misstatement before controls; it does not change with the auditor's plans.",
+        1: "Control risk concerns the entity's own controls; the plan concerns the evidence the auditor relies on.",
+        3: "Engagement risk is the risk to the audit firm of loss or harm to its reputation from the client, not a component of audit risk."
       },
       why: "Relying on another party's work instead of the auditor's own procedures raises the risk that a material misstatement is not found: a detection risk, met by evaluating and reperforming some of the work.",
       rev: []
@@ -1155,9 +1155,9 @@
           ],
           answer: 1,
           wrong: {
-            "0": "IAS 2 allows standard cost only if it approximates actual cost and the standards are reviewed regularly.",
-            "2": "Nothing suggests selling prices have fallen below cost; the facts point to costs rising above the standards.",
-            "3": "Costs have risen since the standards were set, so the standards are below actual cost, not above it."
+            0: "IAS 2 allows standard cost only if it approximates actual cost and the standards are reviewed regularly.",
+            2: "Nothing suggests selling prices have fallen below cost; the facts point to costs rising above the standards.",
+            3: "Costs have risen since the standards were set, so the standards are below actual cost, not above it."
           },
           why: "Standard cost may be used only when it approximates actual cost. Out-of-date standards set before costs rose, with no variance adjustment, value inventory below actual cost, so it may be understated.",
           rev: []
@@ -1169,16 +1169,16 @@
           diff: 2,
           stem: "Which of the following correctly identifies the audit risk in fact (4) and gives a suitable response?",
           options: [
-            "Control risk; ask internal audit to count at all five warehouses this year",
             "Detection risk; assess its competence and objectivity and reperform some counts",
+            "Control risk; ask internal audit to count at all five warehouses this year",
             "Inherent risk; apply greater professional scepticism to the inventory figure",
             "Detection risk; accept the counts, as internal audit reports to the audit committee"
           ],
-          answer: 1,
+          answer: 0,
           wrong: {
-            "0": "The risk lies in the auditor relying on others' work, a detection risk; more internal audit counting does not test that work.",
-            "2": "More scepticism on its own is not a response; a specific procedure is needed.",
-            "3": "Reporting lines help objectivity, but the auditor must still evaluate the work and reperform some of it before using it."
+            1: "The risk lies in the auditor relying on others' work, a detection risk; more internal audit counting does not test that work.",
+            2: "More scepticism on its own is not a response; a specific procedure is needed.",
+            3: "Reporting lines help objectivity, but the auditor must still evaluate the work and reperform some of it before using it."
           },
           why: "Using internal audit's counts instead of attending raises the risk that the auditor misses a misstatement (detection risk). ISA 610 requires the auditor to evaluate the function and perform procedures on the work used.",
           rev: []

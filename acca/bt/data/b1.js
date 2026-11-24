@@ -516,7 +516,7 @@
       answer: [0, 3],
       wrong: { 1: "Formal lines of authority belong to the formal organisation, not the informal one.", 2: "The informal organisation can support management, but it can also resist change; \"always\" makes this false." },
       why: "The informal organisation, the network of relationships outside the formal structure, speeds up communication through the grapevine and meets social needs, which can raise morale. It may also work against management aims.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

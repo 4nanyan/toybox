@@ -1929,9 +1929,9 @@
           options: ["1 and 2 only", "1 and 3 only", "2 and 4 only", "3 and 4 only"],
           answer: 0,
           wrong: {
-            "1": "Superseded drafts need not be kept.",
-            "2": "The client's original records stay with the client; the paper records what was inspected.",
-            "3": "Neither drafts nor the client's original records are required on the file."
+            1: "Superseded drafts need not be kept.",
+            2: "The client's original records stay with the client; the paper records what was inspected.",
+            3: "Neither drafts nor the client's original records are required on the file."
           },
           why: "ISA 230 requires the identifying characteristics of items tested, who did the work and when, and who reviewed it and when, so that an experienced auditor can follow what was done.",
           rev: []
@@ -1945,14 +1945,14 @@
           options: [
             "no / confirming the controls by asking staff at the year end",
             "more / testing the same controls again for the whole year",
-            "less / no further work, as the interim tests cover the year",
+            "less / no further work, as the interim tests already cover the year",
             "less / obtaining evidence on the controls for the remaining months"
           ],
           answer: 3,
           wrong: {
-            "0": "Effective controls reduce substantive work but never remove it, and enquiry alone is not enough evidence.",
-            "1": "Effective controls allow less substantive work, not more; the controls need not be retested for the months already covered.",
-            "2": "Interim tests cover only the months tested; evidence is needed for the period from October to the year end."
+            0: "Effective controls reduce substantive work but never remove it, and enquiry alone is not enough evidence.",
+            1: "Effective controls allow less substantive work, not more; the controls need not be retested for the months already covered.",
+            2: "Interim tests cover only the months tested; evidence is needed for the period from October to the year end."
           },
           why: "Controls found effective at the interim audit allow reduced substantive work, but the auditor must obtain evidence that they continued to operate, and about any changes, for the rest of the year.",
           rev: []
@@ -1965,15 +1965,15 @@
           stem: "How should Gorsefield & Co respond to Ravi Sandhu's request in fact (3)?",
           options: [
             "Agree, as ISA 240 requires the auditor to find every fraud",
-            "Refuse to consider fraud at all, as it is management's job",
+            "Refuse to consider fraud at all, as fraud is management's job",
             "Agree, and add the work to the audit at no extra fee",
             "Explain the auditor's duty, and offer a separate engagement"
           ],
           answer: 3,
           wrong: {
-            "0": "The auditor seeks reasonable assurance that the statements are free from material misstatement, including by fraud; it is not required to find every fraud.",
-            "1": "The auditor must still consider the risk of material misstatement due to fraud, such as theft of inventory.",
-            "2": "An investigation is outside the audit and needs its own terms; doing it free affects scope and fees."
+            0: "The auditor seeks reasonable assurance that the statements are free from material misstatement, including by fraud; it is not required to find every fraud.",
+            1: "The auditor must still consider the risk of material misstatement due to fraud, such as theft of inventory.",
+            2: "An investigation is outside the audit and needs its own terms; doing it free affects scope and fees."
           },
           why: "Preventing and detecting fraud is the responsibility of management and those charged with governance. The auditor explains its own limited duty under ISA 240 and can offer a fraud investigation as a separate engagement.",
           rev: []

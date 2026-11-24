@@ -1229,7 +1229,7 @@
       cols: ["True", "False"],
       answer: [1, 1, 1],
       why: "All three are false. External auditors are independent of the company; internal auditors report to management and the audit committee; and an external audit gives an opinion on whether the financial statements are true and fair, not a search for every fraud.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-19", o: "c2d", type: "mr", marks: 2, diff: 1,
@@ -1243,7 +1243,7 @@
       answer: [1, 2],
       wrong: { 0: "Payroll is a financial accounting and processing task.", 3: "Pricing is a marketing decision, informed by management accounting." },
       why: "The treasury function manages the organisation's cash, liquidity, funding and financial risks such as currency and interest rate risk.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

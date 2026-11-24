@@ -709,7 +709,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 0],
       why: "All three are true. With inelastic demand the quantity falls by a smaller proportion than the price rises, so revenue rises; few substitutes make demand less elastic; complements are bought together, so a dearer one cuts demand for both.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

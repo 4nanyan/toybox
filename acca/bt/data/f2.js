@@ -719,7 +719,7 @@
       answer: [0, 1],
       wrong: { 2: "Professional bodies do not set members' pay; that is for employers and the market.", 3: "No body can guarantee members never make errors; it sets standards and acts when they are broken." },
       why: "Professional bodies promote ethics by setting a code that members must follow and by enforcing it through investigation and disciplinary action.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

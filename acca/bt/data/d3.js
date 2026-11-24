@@ -815,7 +815,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 0],
       why: "All three are true. Tuckman's stages are forming, storming (conflict over ideas and roles), norming (agreeing ways of working), performing and adjourning.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3c-22", o: "d3c", type: "mr", marks: 2, diff: 2,
@@ -829,7 +829,7 @@
       answer: [0, 1],
       wrong: { 2: "The implementer turns ideas into practical action: an action role.", 3: "The teamworker keeps the team working together smoothly: a people role." },
       why: "Belbin's thinking roles are the plant (creative ideas), the monitor evaluator (judging options) and the specialist (expert knowledge).",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

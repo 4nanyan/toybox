@@ -693,7 +693,7 @@
       cols: ["True", "False"],
       answer: [1, 1, 1],
       why: "All three are false. A mentor is usually someone other than the line manager; counselling helps a person work through personal or work problems; and it is mentoring, not coaching, that is long term and career-wide. Coaching builds specific skills.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3a-18", o: "e3a", type: "match", marks: 2, diff: 1,
@@ -706,7 +706,7 @@
       cols: ["Yes", "No"],
       answer: [0, 0, 0],
       why: "All three count as CPD. Continuing professional development covers any planned learning that keeps a professional competent, whether courses, structured reading or development on the job.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3d-17", o: "e3d", type: "mr", marks: 2, diff: 1,
@@ -720,7 +720,7 @@
       answer: [0, 3],
       wrong: { 1: "Pay rises belong to the reward system, not the development plan.", 2: "A project budget is an operational planning task, not personal development." },
       why: "A personal development plan starts from an analysis of the skills gap, then sets specific, time-bound development objectives and the activities to reach them.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

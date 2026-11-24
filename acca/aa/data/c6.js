@@ -1289,7 +1289,7 @@
       id: "mtq-c6-02",
       area: "c",
       o: ["c6b", "c5b", "c5c"],
-      scenario: "Brannock Co is an unlisted company that owns 35 hotels. It has a two-person internal audit department that reports to the finance director, Leo Kaye. The audit committee is reviewing the department after the following events.\n\n(1) Both internal auditors are leaving next month, and the human resources director expects recruiting replacements to take at least six months.\n\n(2) Internal audit has never reviewed the new online booking and payment system, because neither internal auditor has IT skills.\n\n(3) Last year Leo Kaye cancelled a planned internal audit review of cash handling at the hotels because 'the hotels were too busy'.\n\n(4) Brannock's external auditor, Pemberton Sayle, has offered to provide the internal audit service.\n\nThe committee is also considering outsourcing internal audit to Cordell Advisory, an accountancy firm that does not audit Brannock and has a team that works only with hotel and leisure clients. Cordell would send whichever of its staff are free for each visit, and would charge a daily rate that it reviews each year. The audit committee chair, Hana Wells, has asked you to help her understand the choices before the next committee meeting.",
+      scenario: "Brannock Co is an unlisted company that owns 35 hotels. It has a two-person internal audit department that reports to the finance director, Leo Kaye. The audit committee is reviewing the department after the following events.\n\n(1) Both internal auditors are leaving next month, and the human resources director expects recruiting replacements to take at least six months.\n\n(2) Internal audit has never reviewed the new online booking and payment system, because neither internal auditor has IT skills.\n\n(3) Last year Leo Kaye cancelled a planned internal audit review of cash handling at the hotels because 'the hotels were too busy'.\n\n(4) Brannock's external auditor, Pemberton Sayle, has offered to provide the internal audit service.\n\nThe committee is also considering outsourcing internal audit to Cordell Advisory, an accountancy firm that does not audit Brannock and has a team that works only with hotel and leisure clients. Cordell would send whichever of its staff are free for each visit, and would charge a daily rate that it reviews each year. The hotels are busiest from June to September, when their managers have little time for audit visits. The audit committee chair, Hana Wells, has asked you to help her understand the choices before the next committee meeting.",
       items: [
         {
           id: "mtq-c6-02-1",
@@ -1317,9 +1317,9 @@
           options: ["1 and 2 only", "1 and 3 only", "2 and 4 only", "3 and 4 only"],
           answer: 1,
           wrong: {
-            "0": "Cordell is an accountancy firm bound by confidentiality, so statement 2 is not a valid disadvantage.",
-            "2": "Neither is valid: Cordell is bound by confidentiality and has a hotel and leisure team.",
-            "3": "Statement 4 is contradicted by the scenario: Cordell has a team that works only with hotel clients."
+            0: "Cordell is an accountancy firm bound by confidentiality, so statement 2 is not a valid disadvantage.",
+            2: "Neither is valid: Cordell is bound by confidentiality and has a hotel and leisure team.",
+            3: "Statement 4 is contradicted by the scenario: Cordell has a team that works only with hotel clients."
           },
           why: "The provider starts without knowledge of the company's own systems, and Brannock loses control of timing and staffing as Cordell sends whoever is free. Confidentiality and industry knowledge are not valid drawbacks here.",
           rev: []
@@ -1331,16 +1331,16 @@
           diff: 2,
           stem: "Which change would best deal with the weakness shown by fact (3)?",
           options: [
-            "The finance director should approve the internal audit plan more carefully",
             "Internal audit should report to the audit committee, which approves its plan",
+            "The finance director should review and approve the internal audit plan more carefully",
             "Cash handling should be left out of future internal audit plans",
             "The external auditor should review hotel cash handling instead"
           ],
-          answer: 1,
+          answer: 0,
           wrong: {
-            "0": "The weakness is that the finance director can cancel work on his own area; more of his approval does not fix it.",
-            "2": "Cash handling at 35 hotels is a high-risk area that internal audit should review.",
-            "3": "The external auditor's work is aimed at the financial statements, and doing internal audit work creates a self-review threat."
+            1: "The weakness is that the finance director can cancel work on his own area; more of his approval does not fix it.",
+            2: "Cash handling at 35 hotels is a high-risk area that internal audit should review.",
+            3: "The external auditor's work is aimed at the financial statements, and doing internal audit work creates a self-review threat."
           },
           why: "Internal audit is independent only if it reports to the audit committee, which approves its plan and scope, so that no executive can block reviews of the areas they run.",
           rev: []
@@ -1354,14 +1354,14 @@
           options: [
             "self-review / may be provided with safeguards, such as a separate team",
             "self-review / is banned in all cases",
-            "advocacy / may be provided with safeguards, such as a separate team",
+            "intimidation / may be provided with safeguards, such as a separate team",
             "familiarity / is banned in all cases"
           ],
           answer: 0,
           wrong: {
-            "1": "The ban applies to public interest entities; for other clients the service may be given with safeguards and management taking responsibility.",
-            "2": "Advocacy means promoting the client's position; internal audit work brings a self-review threat.",
-            "3": "The main threat is self-review, and the service is not banned for an entity that is not a public interest entity."
+            1: "The ban applies to public interest entities; for other clients the service may be given with safeguards and management taking responsibility.",
+            2: "Intimidation means pressure from the client; providing internal audit brings a self-review threat.",
+            3: "The main threat is self-review, and the service is not banned for an entity that is not a public interest entity."
           },
           why: "The external auditor would later rely on controls and work it reviewed itself: a self-review threat. For a non-public interest entity, safeguards such as a separate team and management owning the decisions can reduce it.",
           rev: []

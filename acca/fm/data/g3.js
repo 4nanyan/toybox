@@ -959,6 +959,29 @@
       answer: [0, 1, 0, 1],
       why: "Futures and swaps bind both parties. An option's holder, whether traded or OTC, chooses whether to exercise.",
       rev: ["solve", "fact"]
+    },
+    {
+      id: "g3a-16", o: "g3a", type: "mc", marks: 2, diff: 1,
+      stem: "Pembury Co, a US company, expects to receive €4.0m from a French customer in three months and to pay €2.5m to an Italian supplier on the same day. It has a euro bank account. The treasurer, Ewan, wants to use as few external hedging instruments as possible. What is the simplest internal step, and how much euro exposure is left to hedge?",
+      options: [
+        "Match the payment against the receipt; €1.5m is left",
+        "Match the payment against the receipt; €6.5m is left",
+        "Lead the payment to the supplier; €4.0m is left",
+        "Lag the receipt from the customer; €2.5m is left"
+      ],
+      answer: 0,
+      wrong: { 1: "Matching offsets the two flows: the payment is deducted from the receipt, not added to it.", 2: "Leading changes when the €2.5m is paid, not whether the €4.0m receipt is exposed; matching on the same day leaves only the net.", 3: "Delaying the receipt does not remove any exposure; it only moves the date of it." },
+      why: "Matching uses the €4.0m received to make the €2.5m payment through the euro account, so only the net €1.5m receipt is exposed and needs an external hedge such as a forward contract.",
+      rev: []
+    },
+    {
+      id: "g3b-16", o: "g3b", type: "mc", marks: 2, diff: 2,
+      stem: "Tarvin Co, a US company, must pay a Swiss supplier CHF 1,800,000 in three months. Its bank quotes these rates, in Swiss francs per $1: spot 0.8820 - 0.8860; three-month forward 0.8780 - 0.8830. If Tarvin hedges the payment with a forward contract, what will it cost in dollars?",
+      options: ["$2,038,505", "$2,040,816", "$2,050,114", "$1,589,400"],
+      answer: 2,
+      wrong: { 0: "This uses the higher forward rate, which gives Tarvin more francs per $1; the bank sells francs at the rate that favours the bank.", 1: "This uses the spot rate; the forward contract fixes the three-month rate.", 3: "This multiplies by a francs-per-$1 rate; divide to turn francs into dollars." },
+      why: "Tarvin sells dollars to buy francs. With rates in francs per $1, the bank gives the lower number of francs for each dollar: 0.8780. Cost = CHF 1,800,000 ÷ 0.8780 = $2,050,114.",
+      rev: []
     }
   ],
   mtq: [
@@ -1035,6 +1058,84 @@
         }
       ],
       rev: ['solve', 'fact']
+    },
+    {
+      id: "mtq-g3-02", area: "g", o: ["g2b", "g3a", "g3b", "g3c"],
+      scenario: "Brindlecombe Co is a US company that sells machine parts across Europe. In six months it expects to receive €2.5m from a German customer for a large order. The treasurer, Kofi, must decide how to hedge this receipt and has gathered the rates below. The board has also asked how the euro might move over the six months if purchasing power parity holds; for that forecast Kofi will take half of each annual inflation rate, as he does with interest rates for a six-month period. The finance director, Clara, prefers a money market hedge because she believes it is always cheaper than a forward contract. Kofi thinks the board should also ask whether Brindlecombe needed the exposure at all, as many of its rivals invoice their European customers in dollars. Brindlecombe has spare borrowing capacity in both currencies, and its bank will lend and take deposits at the rates shown. Ignore the bank's spread on the spot and forward rates.",
+      table: {
+        caption: "Rates available to Brindlecombe Co",
+        head: ["Rate", "Figure"],
+        rows: [
+          ["Spot rate", "€0.9200 = $1"],
+          ["Six-month forward rate", "€0.9095 = $1"],
+          ["Euro interest rates a year: borrowing / deposit", "3.0% / 2.0%"],
+          ["Dollar interest rates a year: borrowing / deposit", "5.0% / 4.0%"],
+          ["Expected inflation a year: eurozone / US", "2.0% / 4.0%"]
+        ]
+      },
+      items: [
+        {
+          id: "mtq-g3-02-1", type: "num", marks: 2, diff: 2,
+          stem: "Using purchasing power parity, what is the expected spot rate in six months? Give your answer in € per $1 to four decimal places.",
+          answer: { value: 0.911, dp: 4, unit: "€ per $1" },
+          steps: [
+            "Six-month inflation: euro 2.0% ÷ 2 = 1.0% (counter currency); dollar 4.0% ÷ 2 = 2.0% (base).",
+            "S = 0.9200 x 1.01 ÷ 1.02 = 0.910980.",
+            "S = €0.9110 = $1."
+          ],
+          why: "PPP: S1 = S0 x (1 + hc) ÷ (1 + hb), with each annual rate halved for six months. The dollar has the higher inflation, so it weakens: fewer euros per $1.",
+          rev: []
+        },
+        {
+          id: "mtq-g3-02-2", type: "num", marks: 2, diff: 1,
+          stem: "If Kofi hedges the receipt with a forward contract, how many dollars will Brindlecombe receive? Give your answer to the nearest $.",
+          answer: { value: 2748763, dp: 0, unit: "$" },
+          steps: ["Dollars = €2,500,000 ÷ 0.9095 = $2,748,763.06.", "Receipt = $2,748,763."],
+          why: "The forward contract fixes the rate today. With the rate in euros per $1, divide the euros by it to find the dollars.",
+          rev: []
+        },
+        {
+          id: "mtq-g3-02-3", type: "num", marks: 2, diff: 3,
+          stem: "If Kofi uses a money market hedge instead, how many dollars will Brindlecombe have in six months? Give your answer to the nearest $.",
+          answer: { value: 2730777, dp: 0, unit: "$" },
+          steps: [
+            "Borrow euros now at 3.0% ÷ 2 = 1.5% for six months, so that the €2.5m receipt repays the loan: €2,500,000 ÷ 1.015 = €2,463,054.19.",
+            "Convert at spot: €2,463,054.19 ÷ 0.9200 = $2,677,232.81.",
+            "Deposit the dollars at 4.0% ÷ 2 = 2.0%: $2,677,232.81 x 1.02 = $2,730,777.47, or $2,730,777."
+          ],
+          why: "A money market hedge for a receipt borrows the foreign currency now (the receipt repays the loan), converts at spot and deposits the home currency until the receipt date, using six-month rates.",
+          rev: []
+        },
+        {
+          id: "mtq-g3-02-4", type: "mc", marks: 2, diff: 2,
+          stem: "Kofi notes that Brindlecombe could have invoiced the German customer in dollars. Which of the following is correct about that choice?",
+          options: [
+            "It removes Brindlecombe's transaction risk but passes it to the customer",
+            "It removes the currency risk for both Brindlecombe and the customer",
+            "It leaves Brindlecombe's risk unchanged, as the customer is still in Germany",
+            "It turns Brindlecombe's transaction risk into translation risk"
+          ],
+          answer: 0,
+          wrong: { 1: "The risk does not disappear: the customer must now find dollars and bears the exchange rate movement.", 2: "What matters is the currency of the invoice; a dollar invoice means Brindlecombe receives a known dollar sum.", 3: "Translation risk concerns retranslating foreign assets and liabilities in the accounts; a dollar invoice creates none." },
+          why: "Invoicing in the home currency fixes the dollar receipt, so Brindlecombe has no transaction risk; the customer bears it instead, which may cost sales or a lower price.",
+          rev: []
+        },
+        {
+          id: "mtq-g3-02-5", type: "match", marks: 2, diff: 2,
+          stem: "Are the following statements about Brindlecombe's hedging choices true or false?",
+          rows: [
+            "The forward rate shows the euro at a forward premium against the dollar.",
+            "A money market hedge for this receipt borrows euros now and repays the loan with the €2.5m received.",
+            "A forward contract lets Brindlecombe gain if the euro strengthens before the receipt.",
+            "Clara is right that a money market hedge is always cheaper than a forward contract."
+          ],
+          cols: ["True", "False"],
+          answer: [0, 0, 1, 1],
+          why: "Fewer euros per $1 forward (0.9095) than spot (0.9200) means the euro is stronger forward: a premium. The money market hedge borrows the currency to be received. A forward fixes the rate both ways. Which hedge is better depends on the rates; neither always wins.",
+          rev: []
+        }
+      ],
+      rev: []
     }
   ]
 };

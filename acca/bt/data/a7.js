@@ -676,7 +676,7 @@
       answer: [1, 3],
       wrong: { 0: "Centralisation keeps decisions at the top; here handlers approve claims themselves, if anything pushing decisions down.", 2: "Offshoring moves work to another country; the help desk stays in the home city." },
       why: "Removing layers of management between the top and the front line is delayering. Contracting an outside firm to run an activity, here the help desk, is outsourcing.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

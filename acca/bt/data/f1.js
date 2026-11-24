@@ -728,7 +728,7 @@
       cols: ["Yes", "No"],
       answer: [0, 0, 0, 0],
       why: "All four are fundamental principles. The five are integrity, objectivity, professional competence and due care, confidentiality, and professional behaviour.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1b-20", o: "f1b", type: "match", marks: 2, diff: 2,
@@ -741,7 +741,7 @@
       cols: ["Yes", "No"],
       answer: [1, 1, 1],
       why: "None is a fundamental principle. The five are integrity, objectivity, professional competence and due care, confidentiality, and professional behaviour. Independence is required of auditors and supports objectivity, but it is not one of the five.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1b-21", o: "f1b", type: "match", marks: 2, diff: 2,
@@ -754,7 +754,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 0],
       why: "All three are true. Confidentiality allows disclosure where the law requires it, forbids using the information for personal advantage, and continues after the relationship ends.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1a-17", o: "f1a", type: "mr", marks: 2, diff: 1,
@@ -768,7 +768,7 @@
       answer: [2, 3],
       wrong: { 0: "Ethics works alongside the law; it does not replace it.", 1: "Ethical behaviour may cost money in the short term; no profit is guaranteed." },
       why: "Acting ethically protects reputation and trust with customers and other stakeholders, and lowers the risk of penalties for breaking the law or regulations.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

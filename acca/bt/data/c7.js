@@ -1219,7 +1219,7 @@
       answer: [2, 3],
       wrong: { 0: "A blockchain is a distributed ledger: many participants hold copies, not one central party.", 1: "Changing a past entry needs the network's consensus; one user cannot alter it alone." },
       why: "A blockchain is a distributed ledger in which each block is linked to the one before by a cryptographic hash, so a recorded entry cannot be changed without the change being detected.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7e-18", o: "c7e", type: "mr", marks: 2, diff: 1,
@@ -1233,7 +1233,7 @@
       answer: [1, 2],
       wrong: { 0: "Unencrypted email can be intercepted, exposing the passwords.", 3: "Delayed updates leave known weaknesses open for attackers." },
       why: "Firewalls filter traffic between the network and the internet, and two-factor authentication stops a stolen password alone giving access: both are standard cyber security controls.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

@@ -691,6 +691,27 @@
       wrong: { 0: "A downward slope is an inverted curve, which is unusual.", 1: "A flat curve is a passing state, not the normal shape.", 3: "A dip and rise is an occasional kink, not the normal shape." },
       why: "Normally longer-term debt pays higher yields, mainly because of the liquidity premium, so the curve slopes upwards.",
       rev: ["solve", "fact"]
+    },
+    {
+      id: "g2b-16", o: "g2b", type: "mc", marks: 2, diff: 2,
+      stem: "The spot rate today is 5.0000 pesos = $1. Inflation is expected to be 12% a year in the peso country and 4% a year in the US. Lucia, a treasury analyst at a US company, needs the purchasing power parity forecast of the spot rate in three months' time. Taking a quarter of each annual inflation rate for the three months, what is the forecast?",
+      options: ["5.3846 pesos = $1", "4.9029 pesos = $1", "5.0990 pesos = $1", "5.4000 pesos = $1"],
+      answer: 2,
+      wrong: { 0: "This uses the full annual rates, which gives the forecast for one year, not three months.", 1: "This inverts the ratio, putting the dollar (base) inflation on top: 5.0000 x 1.01 ÷ 1.03.", 3: "This adds the 8% difference in annual rates to the spot rate: a difference, not a ratio, and for a full year." },
+      why: "For three months take 3/12 of each annual rate: 3% for pesos (the counter currency) and 1% for dollars (the base). S = 5.0000 x 1.03 ÷ 1.01 = 5.0990 pesos per $1.",
+      rev: []
+    },
+    {
+      id: "g2b-17", o: "g2b", type: "num", marks: 2, diff: 2,
+      stem: "Ottery Co, a US company, will pay a UK supplier in six months. The spot rate is £0.7800 = $1. Inflation is expected to be 5% a year in the UK and 3% a year in the US. Using purchasing power parity, and taking half of each annual rate for the six months, what is the expected spot rate in six months? Give your answer in £ per $1 to four decimal places.",
+      answer: { value: 0.7877, dp: 4, unit: "£ per $1" },
+      steps: [
+        "Six-month inflation: UK 5% ÷ 2 = 2.5% (counter currency); US 3% ÷ 2 = 1.5% (base).",
+        "S = 0.7800 x 1.025 ÷ 1.015 = 0.787685.",
+        "S = £0.7877 = $1."
+      ],
+      why: "PPP over part of a year uses each annual rate pro-rated by months ÷ 12, as IRP does with interest rates. The pound has the higher inflation, so it weakens: more pounds per $1.",
+      rev: []
     }
   ],
   mtq: [

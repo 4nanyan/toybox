@@ -1460,7 +1460,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 0],
       why: "All three are true. Anthony's hierarchy runs from strategic (senior, long term, whole organisation) through tactical (middle managers, using resources to meet strategy) to operational (front-line, day-to-day tasks).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2d-18", o: "b2d", type: "match", marks: 2, diff: 2,
@@ -1473,7 +1473,7 @@
       cols: ["Yes", "No"],
       answer: [1, 1, 1],
       why: "None is an advantage of centralisation; all three are advantages of decentralisation, where authority is pushed down to managers close to the work. Centralisation instead gives consistency, control and a view of the whole organisation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2a-19", o: "b2a", type: "mr", marks: 2, diff: 2,
@@ -1487,7 +1487,7 @@
       answer: [0, 2],
       wrong: { 1: "Combining expertise from several functions is the main advantage of a matrix structure, not a drawback.", 3: "Staff keep reporting to their department head, so the department keeps contact with the work." },
       why: "Corvina uses a matrix structure: dual reporting lines. Its drawbacks are confusion over whose instructions come first and conflict between project and functional managers over resources.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

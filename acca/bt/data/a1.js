@@ -1166,7 +1166,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 0],
       why: "All three are true. A cooperative is owned and controlled by its members on the principle of one member, one vote, and its surplus is often returned as a dividend based on each member's trade with it rather than on capital held.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

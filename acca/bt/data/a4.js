@@ -2090,7 +2090,7 @@
       cols: ["Yes", "No"],
       answer: [1, 1, 1],
       why: "None is monetary policy. Taxes, duties and government spending are tools of fiscal policy. Monetary policy works through interest rates, the money supply and, in some countries, the exchange rate.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4e-18", o: "a4e", type: "mr", marks: 2, diff: 2,
@@ -2104,7 +2104,7 @@
       answer: [0, 3],
       wrong: { 1: "Borrowers gain: they repay with money that buys less than when they borrowed.", 2: "Firms holding stocks gain, as the goods can be sold at the new, higher prices." },
       why: "Unexpected inflation cuts the real value of fixed money incomes and of savings earning less than inflation. It redistributes towards debtors and holders of real assets such as stocks of goods.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
 
