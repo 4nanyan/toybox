@@ -585,11 +585,11 @@
     },
     {
       id: "b3a-15", o: "b3a", type: "mc", marks: 2, diff: 3,
-      stem: "Jarvis Kemp started trading on 1 August 2025, with accounts to 31 July. His tax-adjusted profits are £36,000 for the year ended 31 July 2026 and £48,000 for the year ended 31 July 2027. What is his trading profit for 2026/27, his second tax year?",
-      options: ["£36,000", "£48,000", "£44,000", "£40,000"],
+      stem: "Jarvis Kemp started trading on 1 November 2025, with accounts to 31 October. His tax-adjusted profits are £30,000 for the year ended 31 October 2026 and £42,000 for the year ended 31 October 2027. What is his trading profit for 2026/27, his second tax year?",
+      options: ["£30,000", "£42,000", "£35,000", "£36,000"],
       answer: 2,
       wrong: { 0: "This taxes the year ending in 2026/27, the old current year basis.", 1: "This taxes the later year's accounts in full.", 3: "This takes half of each year instead of apportioning by months." },
-      why: "2026/27: April to July 2026 is 4/12 x £36,000 = £12,000; August 2026 to March 2027 is 8/12 x £48,000 = £32,000. Total £44,000.",
+      why: "2026/27: April to October 2026 is 7/12 x £30,000 = £17,500; November 2026 to March 2027 is 5/12 x £42,000 = £17,500. Total £35,000.",
       rev: []
     },
     // b3b: the badges of trade
@@ -1143,7 +1143,7 @@
     },
     {
       id: "b3e-02", o: "b3e", type: "mc", marks: 2, diff: 2,
-      stem: "Osgood Penhallow bought a newly built factory for £650,000, of which £150,000 was for the land, and used it for the whole of a 12-month period of account. What structures and buildings allowance can he claim for the period?",
+      stem: "Osgood Trevanne bought a newly built factory for £650,000, of which £150,000 was for the land, and used it for the whole of a 12-month period of account. What structures and buildings allowance can he claim for the period?",
       options: ["£19,500", "£4,500", "£15,000", "£30,000"],
       answer: 2,
       wrong: { 0: "This includes the land, which never qualifies.", 1: "This gives the allowance on the land only.", 3: "This uses 6%; SBA is 3%." },
@@ -1834,7 +1834,7 @@
       id: "b3h-14", o: "b3h", type: "mr", marks: 2, diff: 2,
       stem: "Which TWO of the following are correct about the taxation of partners?",
       options: [
-        "A new partner's first tax year starts on the date of joining",
+        "A new partner is taxed on profits from the date of joining",
         "All partners must make the same loss relief claim",
         "Each partner pays class 4 NIC on their own share",
         "The partnership pays income tax before profits are shared",
@@ -1986,14 +1986,14 @@
           id: "mtq-b3-02-5", type: "match", marks: 2, diff: 2,
           stem: "Are the following statements about the partnership true or false?",
           rows: [
-            "The partnership pays income tax on its profit before sharing it.",
-            "Dagny's salary is deducted in working out the partnership's tax-adjusted trading profit.",
-            "Each partner may choose a different relief for their share of a loss.",
-            "As LLP members, their relief for a loss against other income would be limited to the capital each contributed."
+            "Emeric's share of the partnership's trading profit for 2025/26 is £40,200.",
+            "Because Fion joined, Dagny and Emeric start the opening-year rules again for 2025/26.",
+            "If the business became an LLP, the LLP itself would be liable to income tax on its profit.",
+            "Fion's share of the profit is taxed as her trading income, not as employment income."
           ],
           cols: ["True", "False"],
-          answer: [1, 1, 0, 0],
-          why: "A partnership is not a taxpayer, and salaries are allocations of profit. Each partner chooses their own loss relief; an LLP member's relief against other income is limited to capital contributed.",
+          answer: [0, 1, 1, 0],
+          why: "Emeric: £21,000 (half of £42,000 for April to September) + 2/5 x £48,000 (£19,200) = £40,200. Only the joiner starts a new trade for tax; the others carry on. An LLP, like a partnership, is transparent: each member is taxed on their own share as trading income.",
           rev: []
         }
       ],
@@ -2003,7 +2003,7 @@
   cr: [
     {
       id: "cr-b3-01", area: "b", o: ["b3c", "b3d"],
-      scenario: "Perrin Haddow has run a joinery business for many years as a sole trader, making up accounts to 31 March. He has elected to use the accruals basis. His statement of profit or loss for the year ended 31 March 2026 shows a net profit of £68,450, after the items in the first table. Notes: (1) Motor expenses are £8,400, of which £6,000 is for Perrin's own car, which he uses 30% privately, and £2,400 for the delivery van, used only for business. (2) Wages include £24,000 drawn by Perrin as his own salary. (3) Entertaining is £1,900 for customers and £1,100 for the staff party. (4) Gifts are 60 diaries carrying the business's logo at £22 each and food hampers for customers costing £840 in total. (5) Legal fees are £600 for collecting trade debts and £2,200 for buying a new workshop. (6) Repairs are £3,100 for repairing the existing roof and £9,500 for building an extension. (7) Perrin took a cabinet from stock for his home; it cost £1,400 and would sell for £2,000. No entry was made in the accounts. (8) Other income credited in the accounts is a profit of £1,500 on selling a machine and bank interest of £300. Capital allowances: at 1 April 2025 the main pool was £21,400 and Perrin's car (CO2 110 g/km, bought some years ago, 30% private use) had a tax written down value of £16,200. In the year Perrin bought machinery for £26,000 and a van for £18,500, and a car with CO2 emissions of 40 g/km for £14,000 for an employee, who uses it privately at weekends. He sold a machine for £4,000 (original cost £9,000). Perrin's only other income for 2025/26 is dividends of £4,000 and the bank interest. He makes no pension contributions or gift aid donations.",
+      scenario: "Perrin Haddow has run a joinery business for many years as a sole trader, making up accounts to 31 March. He has elected to use the accruals basis. His statement of profit or loss for the year ended 31 March 2026 shows a net profit of £68,450, after the items in the first table. Notes: (1) Motor expenses are £8,400, of which £6,000 is for Perrin's own car, which he uses 30% privately, and £2,400 for the delivery van, used only for business. (2) Wages include £24,000 drawn by Perrin as his own salary. (3) Entertaining is £1,900 for customers and £1,100 for the staff party. (4) Gifts are 60 diaries carrying the business's logo at £22 each and food hampers for customers costing £840 in total. (5) Legal fees are £600 for collecting trade debts and £2,200 for buying a new workshop. (6) Repairs are £3,100 for repairing the existing roof and £9,500 for building an extension. (7) Perrin took a cabinet from stock for his home; it cost £1,400 and would sell for £2,000. No entry was made in the accounts. (8) Other income credited in the accounts is a profit of £1,500 on selling a machine and bank interest of £300. Capital allowances: at 1 April 2025 the main pool was £21,400 and Perrin's car (CO2 110 g/km, bought new in May 2022, 30% private use) had a tax written down value of £16,200. In the year Perrin bought machinery for £26,000 and a van for £18,500, and a car with CO2 emissions of 40 g/km for £14,000 for an employee, who uses it privately at weekends. He sold a machine for £4,000 (original cost £9,000). Perrin's only other income for 2025/26 is dividends of £4,000 and the bank interest. He makes no pension contributions or gift aid donations.",
       table: {
         caption: "Perrin Haddow: expenses charged in the accounts, year ended 31 March 2026",
         head: ["Item", "£"],
@@ -2057,7 +2057,7 @@
         },
         {
           id: "cr-b3-01-2", type: "fill", marks: 5, diff: 2, unit: "£",
-          stem: "Complete Perrin's capital allowances for the year ended 31 March 2026. Show each figure to the nearest £.",
+          stem: "Complete Perrin's capital allowances for the year ended 31 March 2026. Show each figure to the nearest £, rounding (not truncating) any pence.",
           lines: [
             { t: "Annual investment allowance", gap: { value: 44500, dp: 0 } },
             { t: "Main pool: writing down allowance", gap: { value: 5652, dp: 0 } },
@@ -2077,23 +2077,23 @@
         },
         {
           id: "cr-b3-01-3", type: "fill", marks: 4, diff: 2, unit: "£",
-          stem: "Perrin's trading profit for 2025/26, after capital allowances, is £72,778. Complete his income tax liability for 2025/26. Show each figure to the nearest £.",
+          stem: "For this task only, assume that Perrin's trading profit for 2025/26, after capital allowances, is £68,000 (a figure chosen for this task, not the result of tasks 1 and 2). Complete his income tax liability for 2025/26. Show each figure to the nearest £, rounding (not truncating) any pence.",
           lines: [
-            { t: "Trading profit", v: 72778 },
+            { t: "Trading profit", v: 68000 },
             { t: "Bank interest", v: 300 },
             { t: "Dividends", v: 4000 },
-            { t: "Taxable income, after the personal allowance", gap: { value: 64508, dp: 0 }, total: true },
-            { t: "Tax on non-savings income (basic and higher rate)", gap: { value: 16543, dp: 0 } },
+            { t: "Taxable income, after the personal allowance", gap: { value: 59730, dp: 0 }, total: true },
+            { t: "Tax on non-savings income (basic and higher rate)", gap: { value: 14632, dp: 0 } },
             { t: "Tax on savings income", gap: { value: 0, dp: 0 } },
             { t: "Tax on dividend income", gap: { value: 1181, dp: 0 } },
-            { t: "Income tax liability", gap: { value: 17724, dp: 0 }, total: true }
+            { t: "Income tax liability", gap: { value: 15813, dp: 0 }, total: true }
           ],
           steps: [
-            "Total income = £72,778 + £300 + £4,000 = £77,078; under £100,000, so the full personal allowance of £12,570. Taxable income = £64,508.",
-            "Non-savings: £72,778 - £12,570 = £60,208. £37,700 x 20% = £7,540; £22,508 x 40% = £9,003.20; total £16,543.",
+            "Total income = £68,000 + £300 + £4,000 = £72,300; under £100,000, so the full personal allowance of £12,570. Taxable income = £59,730.",
+            "Non-savings: £68,000 - £12,570 = £55,430. £37,700 x 20% = £7,540; £17,730 x 40% = £7,092; total £14,632.",
             "Savings: £300, within the £500 savings nil rate band of a higher rate taxpayer: £0.",
             "Dividends: £500 at 0%; £3,500 x 33.75% = £1,181.25, so £1,181.",
-            "Liability = £16,543 + £0 + £1,181 = £17,724."
+            "Liability = £14,632 + £0 + £1,181 = £15,813."
           ],
           why: "The personal allowance is set against non-savings income first; savings and dividends sit on top, with their nil rate bands taxed at 0% but still using the bands.",
           rev: []
