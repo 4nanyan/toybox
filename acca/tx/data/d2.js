@@ -959,7 +959,7 @@
             "Tax = (£919,000 - £175,000 - £508,000) x 40% = £236,000 x 40% = £94,400."
           ],
           why: "The first spouse's unused percentage is applied to the band at the survivor's death; the residence band comes first, then the nil rate band, reduced by chargeable transfers in the seven years before death.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-d2-02-2", type: "write", marks: 3, diff: 2,
@@ -979,7 +979,7 @@
           rev: ['solve', 'fact']
         }
       ],
-      rev: ['fact']
+      rev: ['solve', 'fact']
     }
   ]
 };

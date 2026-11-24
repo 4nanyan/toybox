@@ -543,7 +543,7 @@
             3: "Residence is not chosen by election: it follows from where central management and control is exercised."
           },
           why: "Incorporated abroad, the company is UK resident because its board meets and takes strategic decisions in the UK.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e1-01-2", type: "mc", marks: 2, diff: 1,
@@ -600,10 +600,10 @@
           cols: ["First accounting period", "Second accounting period"],
           answer: [0, 1, 1, 0],
           why: "The first accounting period is the 12 months to 31 December 2025 and the second the 3 months to 31 March 2026. A gain or loss belongs to the period of disposal (November and December 2025: the first); the donation to the period in which it is paid (March 2026); allowances to the period in which the plant is bought (February 2026).",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         }
       ],
-      rev: ['fact']
+      rev: ['solve', 'fact']
     }
   ]
 };

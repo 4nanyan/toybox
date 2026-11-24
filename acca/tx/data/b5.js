@@ -367,7 +367,7 @@
       answer: 3,
       wrong: { 0: "The mortgage interest gives a tax reducer, which is deducted from his tax.", 1: "The reducer is deducted from the tax, not added to it.", 2: "The relief is 20% of the interest, £600, not the whole £3,000." },
       why: "The finance cost reducer is 20% of the £3,000 interest, £600. Liability = £1,400 - £600 = £800.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "b5a-08", o: "b5a", type: "match", marks: 2, diff: 1,
@@ -1479,7 +1479,7 @@
             "To bring it down to £100,000 she needs a further gross contribution of £4,000 (£3,200 paid)."
           ],
           why: "The personal allowance is tapered only on adjusted net income over £100,000; each £1 of gross contribution takes £1 off adjusted net income.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-b5-01-3", type: "write", marks: 3, diff: 2,
@@ -1497,7 +1497,7 @@
           rev: ['solve', 'fact']
         }
       ],
-      rev: ['fact']
+      rev: ['solve', 'fact']
     }
   ]
 };

@@ -408,7 +408,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 0],
       why: "Joint income of spouses living together is split 50:50 unless they declare unequal shares. Transfers between spouses are at no gain, no loss. Anyone can get relief on a small personal pension contribution, earnings or not. Allowances and nil rate bands are personal to each spouse.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "b7b-08", o: "b7b", type: "num", marks: 2, diff: 2,

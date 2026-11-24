@@ -1295,7 +1295,7 @@
       answer: 0,
       wrong: { 1: "This is a full year's interest; the 31 May 2025 payment fell in 2024/25 and the 31 May 2026 payment falls in 2026/27.", 2: "Interest is not time-apportioned to the tax year; it is taxed when received.", 3: "Interest on gilts is taxable savings income; only gains on gilts are exempt from capital gains tax." },
       why: "Savings income is taxed on the receipts basis: the interest received in the tax year. The only payment received between 6 April 2025 and 5 April 2026 is on 30 November 2025: £18,000 x 5% x 6/12 = £450.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "b4f-14", o: "b4f", type: "mc", marks: 2, diff: 1,

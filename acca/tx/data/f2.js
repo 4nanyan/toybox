@@ -1454,10 +1454,10 @@
           cols: ["True", "False"],
           answer: [0, 1, 1, 0],
           why: "VAT records are kept for six years. The deposit covers only £2,400 of the £12,000 price: the balance of £9,600, with VAT of £1,600, has its own tax point on delivery or invoice. Invoices show the supplier's VAT number. Repairs to a car with business use are reclaimable.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         }
       ],
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "mtq-f2-02", area: "f", o: ["f2e", "f2f", "f2g"],

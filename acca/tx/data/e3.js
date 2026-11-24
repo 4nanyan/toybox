@@ -884,7 +884,7 @@
     },
     {
       id: "e3d-07", o: "e3d", type: "num", marks: 2, diff: 2,
-      stem: "In May 2025 Pravessa Ltd sold a warehouse used in its trade for £340,000, making an indexed gain of £95,000, and in October 2025 bought fixed plant for its trade for £360,000, claiming rollover relief. What is the base cost of the plant for a future disposal? Give your answer to the nearest £.",
+      stem: "In May 2025 Pravessa Ltd sold a warehouse used in its trade for £340,000, making an indexed gain of £95,000, and in October 2025 bought fixed plant for its trade for £360,000, claiming the relief available for replacing business assets. What is the base cost of the plant for a future disposal? Give your answer to the nearest £.",
       answer: { value: 360000, dp: 0, unit: "£" },
       steps: [
         "All £340,000 of proceeds is reinvested, so the whole £95,000 gain can be deferred.",
@@ -892,7 +892,7 @@
         "Base cost of the plant = its cost, £360,000."
       ],
       why: "On reinvestment in a depreciating asset the gain is held over separately and charged later; the new asset's cost is not reduced.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "e3d-08", o: "e3d", type: "num", marks: 2, diff: 3,
