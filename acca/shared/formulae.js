@@ -5,7 +5,10 @@
 // in this file (they are mathematics, rounded as the exam's tables are: 3 decimal places for discount factors, 4 for
 // the normal distribution), so nothing is copied. AccaFormulae.open() shows them in a sheet over the page.
 // PM (<body data-paper="pm">): its formulae sheet gives regression, the learning curve and the demand curve, and no
-// tables (as on ACCA's PM mock exams; read 2026-11-24, UTC).
+// tables (as on ACCA's PM mock exams; read 2026-11-24, UTC). FM (data-paper="fm"): ACCA's FM formulae sheet (economic
+// order quantity, the Miller-Orr model, CAPM, the asset beta, the growth model, Gordon's growth approximation, WACC, the
+// Fisher formula, purchasing power and interest rate parity) and the present value and annuity tables (read
+// 2026-11-24, UTC).
 (() => {
   'use strict';
   const RATES = Array.from({ length: 20 }, (_, i) => i + 1), YEARS = Array.from({ length: 15 }, (_, i) => i + 1);
@@ -41,7 +44,20 @@
     ['Coefficient of variation', [`CV = ${frac('σ', 'x̄')}`]],
     ['Expected value', [`EV = ${S}px`]]
   ];
-  const PM = document.body && document.body.dataset.paper === 'pm';
+  const PAPER_ID = document.body && document.body.dataset.paper, PM = PAPER_ID === 'pm', FM = PAPER_ID === 'fm';
+  const sub = x => `<sub>${x}</sub>`;
+  const FM_FORMULAE = [
+    ['Economic order quantity', [`EOQ = ${root(frac('2C<sub>o</sub>D', 'C<sub>h</sub>'))}`]],
+    ['Miller-Orr model', ['Return point = lower limit + (⅓ × spread)', `Spread = 3 [ ${frac('¾ × transaction cost × variance of cash flows', 'interest rate')} ]<sup>⅓</sup>`]],
+    ['The capital asset pricing model', [`E(r${sub('i')}) = R${sub('f')} + β${sub('i')}(E(r${sub('m')}) − R${sub('f')})`]],
+    ['The asset beta formula', [`β${sub('a')} = [ ${frac(`V${sub('e')}`, `V${sub('e')} + V${sub('d')}(1 − T)`)} β${sub('e')} ] + [ ${frac(`V${sub('d')}(1 − T)`, `V${sub('e')} + V${sub('d')}(1 − T)`)} β${sub('d')} ]`]],
+    ['The growth model', [`P${sub('0')} = ${frac(`D${sub('0')}(1 + g)`, `r${sub('e')} − g`)}`, `r${sub('e')} = ${frac(`D${sub('0')}(1 + g)`, `P${sub('0')}`)} + g`]],
+    ["Gordon's growth approximation", [`g = br${sub('e')}`]],
+    ['The weighted average cost of capital', [`WACC = [ ${frac(`V${sub('e')}`, `V${sub('e')} + V${sub('d')}`)} ] k${sub('e')} + [ ${frac(`V${sub('d')}`, `V${sub('e')} + V${sub('d')}`)} ] k${sub('d')}(1 − T)`]],
+    ['The Fisher formula', ['(1 + i) = (1 + r)(1 + h)']],
+    ['Purchasing power parity and interest rate parity', [`S${sub('1')} = S${sub('0')} × ${frac(`(1 + h${sub('c')})`, `(1 + h${sub('b')})`)}`, `F${sub('0')} = S${sub('0')} × ${frac(`(1 + i${sub('c')})`, `(1 + i${sub('b')})`)}`]]
+  ];
+  const FM_KEY = 'C<sub>o</sub>: cost of placing one order · D: demand a year · C<sub>h</sub>: cost of holding one unit for a year · V<sub>e</sub>, V<sub>d</sub>: market values of equity and debt · T: tax rate · b: proportion of profit retained · i: money rate · r: real rate · h: inflation · c, b: the counter and base currencies';
   const PM_FORMULAE = [
     FORMULAE[0],
     ['Learning curve', ['Y = ax<sup>b</sup>', `b = ${frac('log LR', 'log 2')}`]],
@@ -67,12 +83,12 @@
     el.className = 'fx-sheet'; el.setAttribute('role', 'dialog'); el.setAttribute('aria-modal', 'true'); el.setAttribute('aria-labelledby', 'fx-h'); el.lang = 'en';
     el.innerHTML = `<div class="fx-in"><header class="fx-head"><h2 id="fx-h">${PM ? 'Formulae' : 'Formulae and tables'}</h2><button type="button" class="icon-btn" id="fx-close" aria-label="Close">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header>
-      ${PM ? '' : '<nav class="fx-tabs"><a href="#fx-f">Formulae</a><a href="#fx-pv">Present value</a><a href="#fx-an">Annuity</a><a href="#fx-nd">Normal</a></nav>'}
+      ${PM ? '' : `<nav class="fx-tabs"><a href="#fx-f">Formulae</a><a href="#fx-pv">Present value</a><a href="#fx-an">Annuity</a>${FM ? '' : '<a href="#fx-nd">Normal</a>'}</nav>`}
       <div class="fx-body">
-        <section class="fx-sec" id="fx-f"><h3>Formulae</h3>${(PM ? PM_FORMULAE : FORMULAE).map(([h, lines]) => `<div class="fx-f"><h4>${esc(h)}</h4>${lines.map(l => `<p>${l}</p>`).join('')}</div>`).join('')}<p class="fx-note">${PM ? PM_KEY : KEY}</p></section>
+        <section class="fx-sec" id="fx-f"><h3>Formulae</h3>${(PM ? PM_FORMULAE : FM ? FM_FORMULAE : FORMULAE).map(([h, lines]) => `<div class="fx-f"><h4>${esc(h)}</h4>${lines.map(l => `<p>${l}</p>`).join('')}</div>`).join('')}<p class="fx-note">${PM ? PM_KEY : FM ? FM_KEY : KEY}</p></section>
         ${PM ? '' : `<div id="fx-pv">${discountTable('Present value of 1', 'The value today of 1 received after n periods at a discount rate r: (1 + r)<sup>−n</sup>', pv)}</div>
         <div id="fx-an">${discountTable('Present value of an annuity of 1', 'The value today of 1 received at the end of each of n periods at a discount rate r: (1 − (1 + r)<sup>−n</sup>) / r', annuity)}</div>
-        <div id="fx-nd">${normalTable()}</div>`}
+        ${FM ? '' : `<div id="fx-nd">${normalTable()}</div>`}`}
       </div></div>`;
     el.addEventListener('click', e => {
       if (e.target === el || e.target.closest('#fx-close')) close();

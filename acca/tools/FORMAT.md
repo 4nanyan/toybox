@@ -308,3 +308,21 @@ number-option `mc`, data in `table`).
   reconciliation with planning and operational variances, mix and yield, budgeting methods, CVP with several
   products, limiting factors and linear programming, pricing with the demand curve, relevant costing, decisions under
   risk (expected values, maximin, maximax, minimax regret).
+
+## FM (Financial Management)
+
+The exam (ACCA's FM syllabus and study guide, September 2026 to June 2027, unchanged from the year before; read
+2026-11-24, UTC): 180 minutes, 100 marks, pass mark 50%. Section A: 15 objective test questions of 2 marks. Section B:
+3 objective test cases of 10 marks (five 2-mark questions on one scenario). Sections A and B may come from any area.
+Section C: 2 constructed-response questions of 20 marks, mainly from working capital management, investment appraisal
+and business finance (areas C, D and E: `crAreas: ['cde', 'cde']`; the mock never sets the same question twice and
+takes two different areas when it can). The exam gives ACCA's FM formulae sheet (EOQ, Miller-Orr, CAPM, the asset beta,
+the growth model, Gordon's growth approximation, WACC, Fisher, purchasing power and interest rate parity) and the
+present value and annuity tables: acca/shared/formulae.js shows them on FM's pages. Discount factors in questions are
+the tables' 3-decimal factors (or are given). MA and FR's calculation rules apply.
+- Section C questions mix calculations (`fill` for an NPV or working capital schedule to complete, `num`) and
+  discussion (`write`: explain, evaluate, advise, with a marking guide of 1-mark points, more points than marks, and a
+  full model answer specific to the scenario). Typical shapes: NPV with inflation, tax and working capital, then
+  discussion; WACC with CAPM and the dividend growth model; receivables or inventory policy (EOQ, discounts, factoring);
+  cash management (Miller-Orr, cash budgets); financing choices (rights issue, debt, gearing, EPS effects); lease or
+  buy; capital rationing; sensitivity analysis.
