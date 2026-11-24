@@ -715,7 +715,7 @@
       answer: 3,
       wrong: { 0: "The procedures are well designed; they fail because leaders undermine them.", 1: "The two-person count is an internal check, and it is sound when carried out.", 2: "External audit is not part of the company's internal control." },
       why: "The control environment is the attitude and actions of directors and managers towards control. A director who dismisses controls weakens it, and good procedures then go unused.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6c-16", o: "c6c", type: "match", marks: 2, diff: 2,
@@ -729,7 +729,7 @@
       cols: ["Physical", "Authorisation", "Segregation of duties", "Arithmetic and accounting"],
       answer: [3, 0, 2, 1],
       why: "A bank reconciliation is an arithmetic and accounting control. A safe is a physical control. Keeping recording apart from custody of cash is segregation of duties. A signature above a limit is authorisation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6c-17", o: "c6c", type: "mc", marks: 2, diff: 2,
@@ -738,7 +738,7 @@
       answer: 3,
       wrong: { 0: "Collusion is staff acting together to defeat a control such as segregation; here a senior manager bypasses it by order.", 1: "The entry is deliberate, not a mistake.", 2: "The approval control is cheap to run; the problem is that it was bypassed." },
       why: "Management override is a senior person bypassing a control. Controls depend on managers respecting them, so they give only reasonable assurance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6e-16", o: "c6e", type: "mc", marks: 2, diff: 3,
@@ -747,7 +747,7 @@
       answer: 3,
       wrong: { 0: "Account 40217 exists, so an existence check passes it.", 1: "The number has the right format, so a format check passes it.", 2: "Quantity and price were within range, so a range check passes it." },
       why: "Validation checks only that data is reasonable and follows the rules; a valid but wrong code passes. Verification compares the input with its source document, so it catches the wrong account.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

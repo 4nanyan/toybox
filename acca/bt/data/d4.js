@@ -671,7 +671,7 @@
       answer: 1,
       wrong: { 0: "He is paid and the need he names is security, not food or shelter.", 2: "Praise and promotion meet esteem needs, which will not motivate until safety is met.", 3: "Growth and potential matter only once lower needs are largely met." },
       why: "Job security is a safety need. According to Maslow, a lower need must be largely met before higher ones such as esteem motivate.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4c-16", o: "d4c", type: "mc", marks: 2, diff: 2,
@@ -685,7 +685,7 @@
       answer: 1,
       wrong: { 0: "Nothing suggests quality is falling; the issue is who shares the bonus.", 2: "This bonus is tied to the team's target, not to company-wide results.", 3: "No individual ratings are made in a shared team bonus." },
       why: "A team bonus encourages cooperation, but a free rider benefits from others' effort, and strong performers may resent sharing equally.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4b-17", o: "d4b", type: "match", marks: 2, diff: 3,
@@ -699,7 +699,7 @@
       cols: ["Maslow", "Herzberg", "McGregor", "Mayo"],
       answer: [1, 2, 0, 3],
       why: "Pay as a hygiene factor is Herzberg's. Managers' assumptions (Theory X and Y) are McGregor's. Needs met in order is Maslow's hierarchy. The Hawthorne studies' finding on social factors is Mayo's.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4b-18", o: "d4b", type: "mc", marks: 2, diff: 2,
@@ -708,7 +708,7 @@
       answer: 3,
       wrong: { 0: "Herzberg classifies job factors into hygiene and motivators, not managers' beliefs about staff.", 1: "Maslow describes a hierarchy of needs, not how a manager's assumptions shape behaviour.", 2: "Mayo showed the effect of social relations and group norms on output." },
       why: "McGregor's Theory X manager assumes people dislike work and must be controlled; close control then produces the passive behaviour that seems to confirm it, a self-fulfilling assumption.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

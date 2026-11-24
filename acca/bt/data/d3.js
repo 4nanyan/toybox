@@ -743,7 +743,7 @@
       answer: 3,
       wrong: { 0: "The unit is set up by the clinic for a task, so it is a formal group.", 1: "A committee meets to deliberate and decide, not to share daily patient work.", 2: "A multi-disciplinary team draws members from different specialisms; here each nurse has several skills." },
       why: "In a multi-skilled team each member has several skills, so tasks can move between members as demand changes and absences are covered.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3c-17", o: "d3c", type: "mc", marks: 2, diff: 2,
@@ -752,7 +752,7 @@
       answer: 3,
       wrong: { 0: "Forming is polite and cautious, with members unsure of their place; this team is in open conflict.", 1: "Norming agrees ways of working; here the old ones are being disputed.", 2: "The team was performing, but the arguments show it has slipped back." },
       why: "Arguments over roles, methods and control are storming. Tuckman noted a team can slip back a stage when its members change.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3c-18", o: "d3c", type: "match", marks: 2, diff: 2,
@@ -765,7 +765,7 @@
       cols: ["Completer finisher", "Resource investigator", "Monitor evaluator"],
       answer: [1, 0, 2],
       why: "Exploring contacts outside the team is the resource investigator. Painstaking checking and meeting deadlines is the completer finisher. Sober, accurate judgement of options is the monitor evaluator.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3d-17", o: "d3d", type: "mc", marks: 2, diff: 2,
@@ -774,7 +774,7 @@
       answer: 2,
       wrong: { 0: "Identity comes from a name, a space or rituals that give a sense of belonging.", 1: "Solidarity comes from loyalty, relationships and handling conflict openly.", 3: "No away day, challenge or exercise is used; the team works on its real target." },
       why: "Involving members in setting clear objectives and giving regular feedback against them builds commitment to shared objectives.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3c-19", o: "d3c", type: "mc", marks: 2, diff: 2,
@@ -788,7 +788,7 @@
       answer: 2,
       wrong: { 0: "Tuckman describes the stages a team passes through, not the mix of behaviour within it.", 1: "Adair describes the needs a leader must balance, not members' roles.", 3: "The grid scores a manager's style, not the make-up of a team." },
       why: "Belbin's team roles describe ways of behaving in a team, such as plant, monitor evaluator and completer finisher; a balanced team covers them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3c-20", o: "d3c", type: "match", marks: 2, diff: 2,
@@ -802,7 +802,7 @@
       cols: ["Belbin", "Tuckman"],
       answer: [1, 0, 1, 0],
       why: "Stages of development, and slipping back when members change, are Tuckman's. Nine team roles, each with strengths and an allowable weakness, are Belbin's.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

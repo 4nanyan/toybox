@@ -80,6 +80,10 @@ one family). Every item has at least one distractor that differs from the key by
 any, must) or names the neighbouring term of the same model. The exam needs no calculator: number entry only in
 economics, at most one per outcome, simple (a % change, a basic elasticity, an inflation rate).
 
+A paper whose exam opens a share of Section A with a case names it in `exam.caseShare` (BT: 0.28, 13 of the
+specimen's 46 over 40 words): the mock draws that share, and a run that learns an outcome holds one case question
+when the outcome has any (acca/shared/engine.js `isCase`). Each outcome where a case suits should have some.
+
 A question taken out keeps its id with `off: true` (never deleted: ids.lock). An item whose stem, options or key
 change loses its review stamps (`rev: []`) and is checked again.
 

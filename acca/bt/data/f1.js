@@ -687,7 +687,7 @@
       answer: 3,
       wrong: { 0: "Objectivity is compromised by bias, a conflict of interest or the undue influence of others; Lars has no stake, no tie and no pressure on him.", 1: "Confidentiality concerns disclosing information outside; the board is entitled to it.", 2: "Professional behaviour concerns obeying the law and not discrediting the profession; leaving out facts users need is an integrity issue." },
       why: "Integrity means being honest and never knowingly being linked with information that is misleading or leaves out what users need. Lars gives the board a forecast he knows to be misleading.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "f1b-17", o: "f1b", type: "mc", marks: 2, diff: 3,

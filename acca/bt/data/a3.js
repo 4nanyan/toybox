@@ -1261,7 +1261,7 @@
       answer: 1,
       wrong: { 0: "The measure sets rules for labels itself and gives governments no result to reach by their own law, so it is a regulation.", 2: "A directive is addressed to member states, which reach its result through their own laws; it does not bind businesses directly.", 3: "A regulation is directly applicable, so Saltmarsh need not wait for Country P to act." },
       why: "An EU regulation is directly applicable: it binds businesses in every member state from its stated date without national legislation. A directive is addressed to member states and must be brought into effect by each state's own law.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

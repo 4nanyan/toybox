@@ -41,6 +41,10 @@ As of 2026-11-22 (UTC):
   come back (a second try, then "Mistakes to fix" from the next day), and a part loaded from its own file
   (ROADMAP.md, "How ACCA practice teaches"). Tests: a lesson is opened by its address (`study/?set=<part>&o=<outcome>`),
   and every part's data is on the page at `study/?mode=mixed`.
+- **BT against the specimen** (2026-11-24): 145 case-based and gap questions, the mock's share of cases
+  (`exam.caseShare`), a run that learns an outcome holds a case question (ROADMAP.md, "BT against ACCA's specimen").
+  The same comparison is the next step for the other papers, one at a time (specimens at specimen.accaglobal.com:
+  the questions are in each exam's exam.xml; read them for comparison only).
 - **Pages at a glance** (2026-11-24): the paper's page (a cell per part, a chip per area, the exam date as one row),
   the part's page (outcomes headed by the lesson's `cap`), papers grouped by exam level (ROADMAP.md, "ACCA pages
   read at a glance"). A new paper needs nothing extra for these; a lesson without `cap` shows the syllabus' sentence.

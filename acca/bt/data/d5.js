@@ -671,7 +671,7 @@
       answer: 2,
       wrong: { 0: "Activists enjoy role play and jumping in; Imogen avoids both.", 1: "Theorists want models and logic; Imogen wants to watch and think about real cases.", 3: "Pragmatists want to try practical techniques at once; Imogen holds back." },
       why: "Reflectors like to stand back, observe and think before acting, and dislike being rushed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d5c-16", o: "d5c", type: "mc", marks: 2, diff: 2,
@@ -680,7 +680,7 @@
       answer: 3,
       wrong: { 0: "Reaction was measured by the feedback forms on the day.", 1: "Learning was measured by the end-of-course test.", 2: "Results would be a gain to the organisation, such as fewer complaints." },
       why: "Kirkpatrick's behaviour level asks whether trainees use what they learned back at work, which the trainer checks by watching staff on the job.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

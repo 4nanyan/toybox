@@ -8,7 +8,7 @@
   const E = window.AccaEngine;
   // The version of the ACCA data files: bump it with every change to acca/<paper>/data/ (the service worker keeps a
   // versioned file for good)
-  const DATA_V = '2026-11-24.10';
+  const DATA_V = '2026-11-24.11';
   // (the course id: shared/toybox.js counts the day's reviews per course)
   const GROUP = 'acca';
   // The papers in the app, in ACCA's order (path: the paper's folder under acca/)

@@ -1069,7 +1069,7 @@
       answer: 2,
       wrong: { 0: "The firm helped, but the duty to prepare the accounts stays with the directors.", 1: "The auditor gives an opinion on the accounts; it does not prepare them.", 3: "Shareholders receive the accounts and the auditor's report; they do not prepare them." },
       why: "The directors must prepare annual financial statements giving a true and fair view, and they stay responsible even when accountants or auditors help them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3c-16", o: "c3c", type: "mc", marks: 2, diff: 2,
@@ -1078,7 +1078,7 @@
       answer: 2,
       wrong: { 0: "An interpretation answers questions about applying an existing standard; this is a new proposal.", 1: "A final standard comes after comments on the proposal have been considered.", 3: "Enforcement bodies review companies' published accounts; the IASB does not." },
       why: "In the IASB's due process, a discussion paper is followed by an exposure draft: the proposed standard published for public comment before the final standard is issued.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3d-16", o: "c3d", type: "mr", marks: 2, diff: 3,
@@ -1087,7 +1087,7 @@
       answer: [1, 2],
       wrong: { 0: "Gareth earns well and has no debts, so the case shows no money pressure.", 3: "Collusion is people acting together; Gareth acts alone, and it is not part of the triangle." },
       why: "Sole control of receiving, records and counts gives opportunity. Telling himself that taking tools is normal is rationalisation. Nothing in the case shows pressure.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3g-16", o: "c3g", type: "mc", marks: 2, diff: 2,
@@ -1101,7 +1101,7 @@
       answer: 3,
       wrong: { 0: "References help prevent dishonest hiring; they do not detect a fraud already running.", 1: "Passwords limit access, but the cashier was allowed to use her own till.", 2: "A policy shapes culture but does not find a fraud in progress." },
       why: "The board wants detection. Surprise cash counts by an independent person compare cash held with records, so a shortfall shows up quickly.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3i-16", o: "c3i", type: "match", marks: 2, diff: 2,
@@ -1114,7 +1114,7 @@
       cols: ["Placement", "Layering", "Integration"],
       answer: [1, 2, 0],
       why: "Cash mixed into a cash business's takings first enters the banking system: placement. Moving it through companies and countries hides the trail: layering. Property bought with it returns it to the criminals looking clean: integration.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3i-17", o: "c3i", type: "mc", marks: 2, diff: 2,
@@ -1128,7 +1128,7 @@
       answer: 1,
       wrong: { 0: "Alerting the client to a suspicion or report is tipping off, an offence.", 2: "Suspicion is enough; waiting for proof risks the offence of failure to report.", 3: "Telling the client why is tipping off; staff report to the nominated officer, who decides on reporting to the authority." },
       why: "Staff in a regulated firm must report a suspicion promptly to the nominated officer, and must not tell the client, which would be tipping off.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

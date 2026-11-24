@@ -955,6 +955,29 @@ retrieval after each lesson, the spaced review, mixed practice weighted to weak 
   reachable), lessons at 390/320 px and tablet. Not tested: a real phone, Safari/iOS; whether learners find the extra
   tap on single-answer questions worth it (the owner's own use will tell).
 
+**BT against ACCA's specimen (2026-11-24, UTC; owner: make BT match the real exam).** Source: ACCA's BT specimen exam
+(2025 CBE: 46 Section A questions, 6 multi-task questions; read for comparison only, nothing copied), its answers, the
+examiner's report for September 2022 to August 2023 and the 2026-27 study guide. Found: the exam's shape was right
+(30 x 2 + 16 x 1 marks, 6 x 4, 120 minutes); 53 of the specimen's 56 concepts were in the bank; missing were the
+appraisal interview approaches (tell and sell, tell and listen, problem solving: D6(b)) and the types of information
+system (TPS, MIS, DSS, EIS: A7(b)); 13 of the specimen's 46 Section A questions open with a case of over 40 words
+against about 10% of the bank; the examiner warns that candidates confuse the management theorists, and only 4 of 244
+area D questions set theorists against each other. Done:
+- 145 questions (each solved blind and fact-checked; 3 changed and solved again): case-based questions in every area
+  (the bank's share of cases is now 12-19% by area), 8 on appraisal interviews (d6a), 8 on information systems (a7a),
+  12 that tell theorists apart; lesson points on both gaps and traps naming the theorist most often confused.
+- The mock draws the specimen's share of cases in Section A (`exam.caseShare: 0.28`, acca/shared/engine.js): 12 of
+  46 in every mock built in a run of 200 (before: 3 to 14, mean 8).
+- Learning an outcome (acca/shared/study.js): the run of three right and sure answers keeps its length (Rawson and
+  Dunlosky 2011: three correct recalls at first, then relearning sessions; more at first adds little) and now must
+  hold a case question where the paper's exam has cases and the outcome has one, as well as a 2-mark question. In the
+  review a right answer given as "Not sure" moves nothing (the outcome stays due). The paper's readiness list adds
+  "every outcome recalled again on a later day" (review box 2 or higher): learnt in one sitting is not yet kept.
+- Not done: the exam's "click on the words" format (the bank asks the same with mr); a learner's score on the
+  specimen against the app's mock (the owner can sit it at specimen.accaglobal.com).
+- Found during the work: acca/bt/data/b1-b3.js had been overwritten with TX-UK content in the working copy (cause not
+  found); restored from git before anything reached main.
+
 **ACCA pages read at a glance (2026-11-24, UTC; owner: easier to take in, without calling the pages bad).** Basis:
 common interface-design practice, not a measured result in this app: show state by colour and shape before text
 (pre-attentive attributes; Ware, Information Visualization), one short headline per row with detail under it

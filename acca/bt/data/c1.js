@@ -692,7 +692,7 @@
       answer: 3,
       wrong: { 0: "Budgets are prepared with the functions; accounting coordinates and checks the figures, it does not decide for them.", 1: "The three aims conflict, so someone must bring the figures together; leaving it to two of them ignores the cash problem.", 2: "Marketing knows the market and sets the sales forecast; accounting checks it rather than replacing it." },
       why: "Production, marketing and finance pull apart. Accounting coordinates a budget built with each function and shows what the inventory build-up does to cash, so the conflict is settled on the figures.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-16", o: "c1b", type: "mc", marks: 2, diff: 2,
@@ -701,7 +701,7 @@
       answer: 2,
       wrong: { 0: "Internal failure is the cost of the vases smashed before packing, not the spending to stop it.", 1: "Appraisal is inspection and testing; training and redesign stop faults rather than find them.", 3: "External failure is the cost of returns and lost stores, which the spending aims to reduce." },
       why: "Training and better design are spent before production to stop faults happening: prevention costs. The cracked vases are internal failure and the returns and lost customers are external failure.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-17", o: "c1b", type: "mc", marks: 2, diff: 3,
@@ -720,7 +720,7 @@
       ],
       wrong: { 0: "This compares $13 (including the rent) with $11; the rent does not change with the decision.", 2: "The $4 is the rent charge, not the difference between making and buying.", 3: "The rent is paid whatever Tarrant decides, so buying does not avoid it." },
       why: "In make-or-buy, compare the supplier's price with the extra cost of making. The rent is paid either way, so making at $9 against buying at $11 saves $2 a seal.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c-17", o: "c1c", type: "mc", marks: 2, diff: 2,
@@ -729,7 +729,7 @@
       answer: 3,
       wrong: { 0: "Skimming starts high and lowers the price as rivals arrive, the reverse of Fenwold's plan.", 1: "Competitive pricing matches rivals' $60; Fenwold prices well below them.", 2: "Cost-plus adds a mark-up to cost; Fenwold's price is set to win market share." },
       why: "Penetration pricing sets a low launch price to win market share quickly, accepting a thin margin at first and raising the price later.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c-18", o: "c1c", type: "mr", marks: 2, diff: 3,
@@ -743,7 +743,7 @@
       answer: [1, 3],
       wrong: { 0: "Every customer pays within 30 days, so the credit terms do not set this one apart.", 2: "High sales raise revenue; the loss comes from the cost of serving it." },
       why: "Customer profitability analysis sets revenue against the cost of serving each customer. Many small deliveries and a large discount raise those costs, so a big customer by sales can make a loss.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
