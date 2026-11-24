@@ -216,7 +216,7 @@
     },
     {
       id: "c4a-03", o: "c4a", type: "num", marks: 2, diff: 2,
-      stem: "In 2025/26 Beatrix Lowndes gave 10,000 shares in Selcombe plc to her nephew, when they were quoted at 180p - 186p. She had bought the shares in one purchase for £7,450. What is her chargeable gain? Give your answer to the nearest £.",
+      stem: "In 2025/26 Beatrix Lowndes gave 10,000 shares in Selvarne plc to her nephew, when they were quoted at 180p - 186p. She had bought the shares in one purchase for £7,450. What is her chargeable gain? Give your answer to the nearest £.",
       answer: { value: 10850, dp: 0, unit: "£" },
       steps: [
         "Value per share = 180p + 1/2 x 6p = 183p.",
@@ -237,7 +237,7 @@
     },
     {
       id: "c4a-05", o: "c4a", type: "match", marks: 2, diff: 2,
-      stem: "Shares in Ravelstone plc were quoted at 500p - 510p on the day of each of the following disposals in 2025/26. What proceeds per share are used for capital gains tax?",
+      stem: "Shares in Ravelquay plc were quoted at 500p - 510p on the day of each of the following disposals in 2025/26. What proceeds per share are used for capital gains tax?",
       rows: [
         "A gift of shares to a daughter",
         "A sale through a broker on the stock exchange at 502p",
@@ -294,7 +294,7 @@
     },
     {
       id: "c4a-09", o: "c4a", type: "num", marks: 2, diff: 2,
-      stem: "In 2025/26 Gwendoline Spry gave her brother 1,250 shares in Ostrava plc, quoted that day at 1,032p - 1,040p. The shares had cost her £9,100. What is her chargeable gain? Give your answer to the nearest £.",
+      stem: "In 2025/26 Gwendoline Spry gave her brother 1,250 shares in Ostravane plc, quoted that day at 1,032p - 1,040p. The shares had cost her £9,100. What is her chargeable gain? Give your answer to the nearest £.",
       answer: { value: 3850, dp: 0, unit: "£" },
       steps: [
         "Value per share = 1,032p + 1/2 x 8p = 1,036p.",
@@ -390,7 +390,7 @@
     },
     {
       id: "c4b-04", o: "c4b", type: "mc", marks: 2, diff: 2,
-      stem: "Loveday Pascoe's share pool in Grisdale plc held 2,000 shares costing £4,000. On 8 August 2025 she bought 1,000 more for £5,000 and, later the same day, sold 1,000 for £5,200. What is her chargeable gain on the sale?",
+      stem: "Loveday Pascoe's share pool in Grisvant plc held 2,000 shares costing £4,000. On 8 August 2025 she bought 1,000 more for £5,000 and, later the same day, sold 1,000 for £5,200. What is her chargeable gain on the sale?",
       options: ["£200", "£3,200", "£2,200", "Nil"],
       answer: 0,
       wrong: { 1: "This matches the sale with the pool, but same-day purchases come first.", 2: "This adds the same-day purchase to the pool and uses average cost.", 3: "The sale is matched with the same-day purchase, giving a small gain, not nil." },
@@ -510,7 +510,7 @@
     },
     {
       id: "c4b-14", o: "c4b", type: "mc", marks: 2, diff: 2,
-      stem: "Cassius Wendle sold 1,000 shares in Pembry plc on 3 February 2026 and bought 1,000 shares in the same company on 10 March 2026. How are the shares bought on 10 March 2026 treated?",
+      stem: "Cassius Wendle sold 1,000 shares in Pembrell plc on 3 February 2026 and bought 1,000 shares in the same company on 10 March 2026. How are the shares bought on 10 March 2026 treated?",
       options: [
         "They are matched with the February sale under the 30-day rule",
         "They are added to the share pool for future disposals",
@@ -560,25 +560,25 @@
     },
     {
       id: "c4c-03", o: "c4c", type: "mc", marks: 2, diff: 1,
-      stem: "In 2025/26 Harlow plc took over Brennick plc, giving Brennick's shareholders 3 Harlow shares for each Brennick share and nothing else. Seraphine Dace had 1,000 Brennick shares that cost her £4,000. What is her chargeable gain on the takeover?",
+      stem: "In 2025/26 Harlune plc took over Brennick plc, giving Brennick's shareholders 3 Harlune shares for each Brennick share and nothing else. Seraphine Dace had 1,000 Brennick shares that cost her £4,000. What is her chargeable gain on the takeover?",
       options: [
         "Nil, because a share-for-share exchange is not a disposal",
-        "The value of her Harlow shares less £4,000",
-        "The value of her Harlow shares, in full",
+        "The value of her Harlune shares less £4,000",
+        "The value of her Harlune shares, in full",
         "Nil, because takeovers are exempt disposals"
       ],
       answer: 0,
       wrong: { 1: "A share-for-share exchange is not a disposal, so no gain is worked out now.", 2: "No gain arises now, and cost would be deducted in any case.", 3: "Takeovers are not exempt disposals; the gain is deferred because there is no disposal." },
-      why: "In a share-for-share exchange the new shares stand in the shoes of the old: no disposal now, and the Harlow shares take the £4,000 cost.",
+      why: "In a share-for-share exchange the new shares stand in the shoes of the old: no disposal now, and the Harlune shares take the £4,000 cost.",
       rev: []
     },
     {
       id: "c4c-04", o: "c4c", type: "num", marks: 2, diff: 2,
-      stem: "Ferdinand Quayle bought 4,000 shares in Alcorn plc for £12,000. Alcorn was taken over by Medlow plc, which gave 2 Medlow shares for each Alcorn share. In 2025/26 he sold 3,000 Medlow shares for £9,900. What is his chargeable gain? Give your answer to the nearest £.",
+      stem: "Ferdinand Quayle bought 4,000 shares in Alcorn plc for £12,000. Alcorn was taken over by Medvane plc, which gave 2 Medvane shares for each Alcorn share. In 2025/26 he sold 3,000 Medvane shares for £9,900. What is his chargeable gain? Give your answer to the nearest £.",
       answer: { value: 5400, dp: 0, unit: "£" },
       steps: [
-        "He received 8,000 Medlow shares, taking over the Alcorn cost of £12,000.",
-        "Cost of 3,000 Medlow shares = £12,000 x 3,000 ÷ 8,000 = £4,500.",
+        "He received 8,000 Medvane shares, taking over the Alcorn cost of £12,000.",
+        "Cost of 3,000 Medvane shares = £12,000 x 3,000 ÷ 8,000 = £4,500.",
         "Gain = £9,900 - £4,500 = £5,400."
       ],
       why: "After a share-for-share exchange, the new shares carry the original cost, which is used when they are sold.",
@@ -598,11 +598,11 @@
     },
     {
       id: "c4c-06", o: "c4c", type: "mc", marks: 2, diff: 3,
-      stem: "Odo Fairley bought 2,000 shares in Lisvane plc for £10,000. In 2025/26 Lisvane was taken over: for each share Odo received 1 share in Harrowgate plc worth £6.00 and £2.00 in cash. What is the cost of his Harrowgate shares for a later disposal?",
+      stem: "Odo Fairley bought 2,000 shares in Lisvarra plc for £10,000. In 2025/26 Lisvarra was taken over: for each share Odo received 1 share in Harrowmere plc worth £6.00 and £2.00 in cash. What is the cost of his Harrowmere shares for a later disposal?",
       options: ["£10,000", "£2,500", "£12,000", "£7,500"],
       answer: 3,
-      wrong: { 0: "This gives the shares the whole cost; part belongs to the cash, which is a part disposal.", 1: "This is the cost given against the cash.", 2: "This is the market value of the Harrowgate shares." },
-      why: "Consideration: shares £12,000 and cash £4,000. Cost to the cash = £10,000 x 4,000 ÷ 16,000 = £2,500. Harrowgate shares take £10,000 - £2,500 = £7,500.",
+      wrong: { 0: "This gives the shares the whole cost; part belongs to the cash, which is a part disposal.", 1: "This is the cost given against the cash.", 2: "This is the market value of the Harrowmere shares." },
+      why: "Consideration: shares £12,000 and cash £4,000. Cost to the cash = £10,000 x 4,000 ÷ 16,000 = £2,500. Harrowmere shares take £10,000 - £2,500 = £7,500.",
       rev: []
     },
     {
@@ -673,7 +673,7 @@
     },
     {
       id: "c4c-12", o: "c4c", type: "num", marks: 2, diff: 3,
-      stem: "Sylvester Prynne held 6,000 ordinary shares in Gorran plc costing £18,000. In 2025/26 Gorran reorganised its shares: each holder of 2 ordinary shares received 1 new preference share and kept the ordinary shares. After the reorganisation the ordinary shares were worth £2.50 each and the preference shares £1.00 each. What cost is given to his preference shares? Give your answer to the nearest £.",
+      stem: "Sylvester Prynne held 6,000 ordinary shares in Gorvane plc costing £18,000. In 2025/26 Gorvane reorganised its shares: each holder of 2 ordinary shares received 1 new preference share and kept the ordinary shares. After the reorganisation the ordinary shares were worth £2.50 each and the preference shares £1.00 each. What cost is given to his preference shares? Give your answer to the nearest £.",
       answer: { value: 3000, dp: 0, unit: "£" },
       steps: [
         "He holds 6,000 ordinary shares worth £15,000 and 3,000 preference shares worth £3,000: total £18,000.",

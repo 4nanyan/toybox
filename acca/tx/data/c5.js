@@ -303,11 +303,11 @@
     },
     {
       id: "c5b-02", o: "c5b", type: "mc", marks: 2, diff: 2,
-      stem: "In 2025/26 Rufus Hallam sold his 4% holding of ordinary shares in Brackley Ltd, an unquoted trading company where he has been sales director for 9 years. Does the gain qualify for business asset disposal relief?",
+      stem: "In 2025/26 Rufus Hallam sold his 4% holding of ordinary shares in Brackwyn Ltd, an unquoted trading company where he has been sales director for 9 years. Does the gain qualify for business asset disposal relief?",
       options: [
         "Yes, because he has been a director for at least 2 years",
         "No, because he holds less than 5% of the shares",
-        "Yes, because Brackley is an unquoted trading company",
+        "Yes, because Brackwyn is an unquoted trading company",
         "No, because directors cannot claim the relief"
       ],
       answer: 1,
@@ -386,7 +386,7 @@
     },
     {
       id: "c5b-09", o: "c5b", type: "num", marks: 2, diff: 2,
-      stem: "In 2019 Ingrid Selwyn subscribed in cash for new ordinary shares in Halcombe Ltd, an unlisted trading company. She has never worked for it. In 2025/26 she sold the shares at a gain of £80,000, her only disposal, and claimed investors' relief. What is her capital gains tax liability? Give your answer to the nearest £.",
+      stem: "In 2019 Ingrid Selwyn subscribed in cash for new ordinary shares in Halvoro Ltd, an unlisted trading company. She has never worked for it. In 2025/26 she sold the shares at a gain of £80,000, her only disposal, and claimed investors' relief. What is her capital gains tax liability? Give your answer to the nearest £.",
       answer: { value: 10780, dp: 0, unit: "£" },
       steps: [
         "The shares qualify: new shares subscribed for in an unlisted trading company, held over 3 years, by a non-employee.",
