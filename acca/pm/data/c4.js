@@ -353,11 +353,11 @@
       options: [
         "Monopoly: it sets its own price within demand",
         "Oligopoly: it must watch a few rivals' reactions",
-        "Perfect competition: it accepts the market price",
-        "Monopolistic competition: branding gives it some control"
+        "Monopolistic competition: branding gives it some control",
+        "Perfect competition: it accepts the market price"
       ],
-      answer: 2,
-      wrong: { 0: "There are hundreds of sellers, not one.", 1: "An oligopoly has a few large sellers, not hundreds of small ones.", 3: "The wheat is identical, so there is no brand to differentiate it." },
+      answer: 3,
+      wrong: { 0: "There are hundreds of sellers, not one.", 1: "An oligopoly has a few large sellers, not hundreds of small ones.", 2: "The wheat is identical, so there is no brand to differentiate it." },
       why: "Many sellers of an identical product, traded on an open exchange, is perfect competition: each farm takes the market price.",
       rev: []
     },
@@ -409,12 +409,12 @@
       stem: "Inés runs Corvella Kitchens, which makes ovens. She plans to raise their price by 8% because steel costs have risen. Which factor should she weigh FIRST when judging whether the rise will increase profit?",
       options: [
         "The depreciation charged on the factory",
-        "How strongly customers will react to the higher price",
         "The price Corvella paid for its existing steel inventory",
+        "How strongly customers will react to the higher price",
         "The share of head office costs charged to the oven division"
       ],
-      answer: 1,
-      wrong: { 0: "Depreciation does not change with the price decision.", 2: "What was paid for inventory already held is a sunk cost.", 3: "An apportionment of fixed costs does not change with the price." },
+      answer: 2,
+      wrong: { 0: "Depreciation does not change with the price decision.", 1: "What was paid for inventory already held is a sunk cost.", 3: "An apportionment of fixed costs does not change with the price." },
       why: "Whether the rise adds profit depends mainly on price elasticity: if demand is elastic, lost sales may outweigh the higher price per oven.",
       rev: []
     },
@@ -461,11 +461,11 @@
       options: [
         "The prices charged by rival makers of the same drug",
         "The cost of the drug's raw materials alone",
-        "What health services can pay, and regulators allow",
-        "The price of the drug's packaging"
+        "The price of the drug's packaging",
+        "What health services can pay, and regulators allow"
       ],
-      answer: 2,
-      wrong: { 0: "The patent means there are no rival makers of the same drug.", 1: "Material cost is a floor, not the limit on a protected product's price.", 3: "Packaging is a minor cost and sets no limit." },
+      answer: 3,
+      wrong: { 0: "The patent means there are no rival makers of the same drug.", 1: "Material cost is a floor, not the limit on a protected product's price.", 2: "Packaging is a minor cost and sets no limit." },
       why: "A patent gives a temporary monopoly. Price is then limited by what buyers can afford, and by regulation and public opinion about a life-saving product.",
       rev: []
     },
@@ -475,11 +475,11 @@
       options: [
         "The price elasticity of demand for the product",
         "The prices and likely reactions of competitors",
-        "The amount spent on the product's development last year",
-        "The firm's objective, such as market share or profit"
+        "The firm's objective, such as market share or profit",
+        "The amount spent on the product's development last year"
       ],
-      answer: 2,
-      wrong: { 0: "Elasticity decides how sales react to price, a central factor.", 1: "Rivals' prices and reactions limit what can be charged.", 3: "Objectives shape the strategy: a share target means a lower price." },
+      answer: 3,
+      wrong: { 0: "Elasticity decides how sales react to price, a central factor.", 1: "Rivals' prices and reactions limit what can be charged.", 2: "Objectives shape the strategy: a share target means a lower price." },
       why: "Past development spending is sunk: it cannot be changed and does not alter what customers will pay. Pricing looks at demand, rivals, future costs and aims.",
       rev: []
     },
@@ -503,12 +503,12 @@
       stem: "Two airlines that fly the same route agree in secret to keep their fares above a set level. This is best described as:",
       options: [
         "Price discrimination, allowed when markets are separate",
-        "Price fixing, banned by competition law",
         "Penetration pricing, which keeps new rivals out",
+        "Price fixing, banned by competition law",
         "Premium pricing, justified by a better service"
       ],
-      answer: 1,
-      wrong: { 0: "Price discrimination is one seller charging groups different prices, not rivals agreeing a price.", 2: "Penetration means a low price; this agreement keeps prices high.", 3: "Nothing here makes the service better; the price is propped up by agreement." },
+      answer: 2,
+      wrong: { 0: "Price discrimination is one seller charging groups different prices, not rivals agreeing a price.", 1: "Penetration means a low price; this agreement keeps prices high.", 3: "Nothing here makes the service better; the price is propped up by agreement." },
       why: "Rivals agreeing their prices is a cartel, and competition law forbids it. Law and regulation are among the limits on price.",
       rev: []
     },
@@ -676,11 +676,11 @@
       options: [
         "Strong brand loyalty among its customers",
         "The product being a necessity",
-        "Rivals launching close substitutes",
-        "The product costing a tiny share of income"
+        "The product costing a tiny share of income",
+        "Rivals launching close substitutes"
       ],
-      answer: 2,
-      wrong: { 0: "Loyal customers are slow to switch, so loyalty makes demand less elastic.", 1: "Necessities are bought whatever the price, making demand less elastic.", 3: "Customers barely notice the price of a cheap item, so demand is less elastic." },
+      answer: 3,
+      wrong: { 0: "Loyal customers are slow to switch, so loyalty makes demand less elastic.", 1: "Necessities are bought whatever the price, making demand less elastic.", 2: "Customers barely notice the price of a cheap item, so demand is less elastic." },
       why: "Close substitutes give customers somewhere to go when the price rises, so they make demand more elastic, not less.",
       rev: []
     },
@@ -1141,11 +1141,11 @@
       options: [
         "The rooms' variable costs will rise",
         "The hotel's fixed costs will rise",
-        "Regular full-price guests will book at the low rate",
-        "The hotel will have too few rooms to sell"
+        "The hotel will have too few rooms to sell",
+        "Regular full-price guests will book at the low rate"
       ],
-      answer: 2,
-      wrong: { 0: "Cleaning and laundry are covered and do not change because of the discount.", 1: "The plan uses existing rooms and staff; fixed costs are not raised.", 3: "The rooms are spare, so capacity is not short." },
+      answer: 3,
+      wrong: { 0: "Cleaning and laundry are covered and do not change because of the discount.", 1: "The plan uses existing rooms and staff; fixed costs are not raised.", 2: "The rooms are spare, so capacity is not short." },
       why: "If full-price guests switch to the discounted rate, revenue on existing sales is lost. The discount must reach only new demand.",
       rev: []
     },
@@ -1224,11 +1224,11 @@
       options: [
         "Extra electricity used by the machines",
         "Wages of two extra machine operators",
-        "The cost of the factory's existing alarm system",
-        "Hire of an extra forklift truck"
+        "Hire of an extra forklift truck",
+        "The cost of the factory's existing alarm system"
       ],
-      answer: 2,
-      wrong: { 0: "More running time uses more power: a cost caused by the decision.", 1: "New staff are paid only because of the expansion.", 3: "The forklift is hired only because of the expansion." },
+      answer: 3,
+      wrong: { 0: "More running time uses more power: a cost caused by the decision.", 1: "New staff are paid only because of the expansion.", 2: "The forklift is hired only because of the expansion." },
       why: "The existing alarm system is paid for whatever output is. Relevant costs are future cash flows that change because of the decision.",
       rev: []
     },
@@ -1265,9 +1265,9 @@
     {
       id: "c4f-02", o: "c4f", type: "mc", marks: 2, diff: 2,
       stem: "Branthorne Foods is entering a crowded market for breakfast cereal. Demand is price sensitive and unit costs fall sharply as volume grows. Which pricing strategy is most suitable?",
-      options: ["Price skimming", "Premium pricing", "Penetration pricing", "Full cost-plus pricing"],
-      answer: 2,
-      wrong: { 0: "Skimming needs inelastic early demand and few rivals; this market is crowded and price sensitive.", 1: "A premium price would lose share in a price-sensitive market.", 3: "A cost-based price ignores the elastic demand and the economies of scale available." },
+      options: ["Price skimming", "Premium pricing", "Full cost-plus pricing", "Penetration pricing"],
+      answer: 3,
+      wrong: { 0: "Skimming needs inelastic early demand and few rivals; this market is crowded and price sensitive.", 1: "A premium price would lose share in a price-sensitive market.", 2: "A cost-based price ignores the elastic demand and the economies of scale available." },
       why: "Elastic demand and economies of scale suit a low launch price: it wins volume fast, which brings unit costs down.",
       rev: []
     },
@@ -1314,12 +1314,12 @@
       stem: "Tomasz sets prices at Ellerwyn Paints. The company sells a basic, a standard and a premium range of the same paint. When setting the price of the basic range, he should look mainly at:",
       options: [
         "the basic range's own full cost only",
-        "the profit of the whole product line",
         "the price competitors charge for premium paint",
+        "the profit of the whole product line",
         "the basic range's past development costs"
       ],
-      answer: 1,
-      wrong: { 0: "Pricing the basic range on its own cost ignores its effect on sales of the other ranges.", 2: "Premium paint competes with the premium range, not with the basic range.", 3: "Development costs already spent are sunk." },
+      answer: 2,
+      wrong: { 0: "Pricing the basic range on its own cost ignores its effect on sales of the other ranges.", 1: "Premium paint competes with the premium range, not with the basic range.", 3: "Development costs already spent are sunk." },
       why: "In product line pricing the ranges affect each other's sales: a cheap basic range may draw buyers who trade up. Prices are set for the line's total profit.",
       rev: []
     },
@@ -1340,9 +1340,9 @@
     {
       id: "c4f-08", o: "c4f", type: "mc", marks: 2, diff: 2,
       stem: "A business with spare capacity is asked to quote for a one-off order and wants to know the lowest price it could accept without losing money. Which pricing approach gives this?",
-      options: ["Full cost-plus pricing", "Price skimming", "Relevant cost pricing", "Penetration pricing"],
-      answer: 2,
-      wrong: { 0: "Full cost includes fixed overheads that the order does not change, so it overstates the minimum.", 1: "Skimming is a launch strategy for a new product, not a way to find a minimum price.", 3: "Penetration is a launch strategy to win share, not a floor for a one-off order." },
+      options: ["Full cost-plus pricing", "Price skimming", "Penetration pricing", "Relevant cost pricing"],
+      answer: 3,
+      wrong: { 0: "Full cost includes fixed overheads that the order does not change, so it overstates the minimum.", 1: "Skimming is a launch strategy for a new product, not a way to find a minimum price.", 2: "Penetration is a launch strategy to win share, not a floor for a one-off order." },
       why: "The relevant cost of the order, its extra cash costs plus any opportunity costs, is the minimum price: below it the order makes the business worse off.",
       rev: []
     },
@@ -1432,11 +1432,11 @@
       options: [
         "Raise the price to protect margins",
         "Keep the price high and spend more on advertising",
-        "Lower the price to reach more price-sensitive buyers",
-        "Withdraw the tablet from the market"
+        "Withdraw the tablet from the market",
+        "Lower the price to reach more price-sensitive buyers"
       ],
-      answer: 2,
-      wrong: { 0: "With rivals now in the market a higher price would lose share fast.", 1: "Advertising cannot hold a high price once similar, cheaper tablets exist.", 3: "Withdrawal is not part of skimming; the price is simply brought down." },
+      answer: 3,
+      wrong: { 0: "With rivals now in the market a higher price would lose share fast.", 1: "Advertising cannot hold a high price once similar, cheaper tablets exist.", 2: "Withdrawal is not part of skimming; the price is simply brought down." },
       why: "Skimming starts high for the keenest buyers and lowers the price in steps as rivals enter and the market widens.",
       rev: []
     },
@@ -1497,11 +1497,11 @@
       options: [
         "The original cost of material already in inventory",
         "A share of the factory's fixed overheads",
-        "The contribution lost on work displaced by the order",
-        "Depreciation of the machines used"
+        "Depreciation of the machines used",
+        "The contribution lost on work displaced by the order"
       ],
-      answer: 2,
-      wrong: { 0: "The original cost is sunk; the relevant cost is replacement cost or scrap value.", 1: "Fixed overheads that do not change with the order are not relevant.", 3: "Straight-line depreciation does not change because of the order." },
+      answer: 3,
+      wrong: { 0: "The original cost is sunk; the relevant cost is replacement cost or scrap value.", 1: "Fixed overheads that do not change with the order are not relevant.", 2: "Straight-line depreciation does not change because of the order." },
       why: "If the order takes a scarce resource from other work, the contribution lost is an opportunity cost and belongs in the minimum price.",
       rev: []
     },

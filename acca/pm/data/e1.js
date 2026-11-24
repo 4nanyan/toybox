@@ -568,7 +568,7 @@
       answer: { value: 15.7, dp: 1, unit: "%" },
       steps: ["Capital employed = 4,100 + 1,700 = 5,800.", "ROCE = operating profit ÷ capital employed = 912 ÷ 5,800 x 100 = 15.72%, so 15.7%."],
       why: "ROCE compares profit before interest with all the long-term capital, debt included, that earns it, so the finance costs are not deducted.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1a-02", o: "e1a", type: "mc", marks: 2, diff: 1,
@@ -592,7 +592,7 @@
         3: "This divides operating profit by cost of sales instead of by revenue."
       },
       why: "Operating profit = 2,400 − 1,560 − 216 − 264 = 360; margin = 360 ÷ 2,400 = 15.0%. Finance costs come after operating profit.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1a-03", o: "e1a", type: "num", marks: 2, diff: 2,
@@ -616,7 +616,7 @@
         "Quick ratio = 580 ÷ 600 = 0.967, so 0.97:1."
       ],
       why: "The quick ratio leaves inventory out of current assets because it is the least liquid; the overdraft and tax are current liabilities.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1a-04", o: "e1a", type: "mc", marks: 2, diff: 2,
@@ -629,7 +629,7 @@
         3: "This uses average receivables; the question asks for the closing figure."
       },
       why: "Receivables days = closing receivables ÷ revenue x 365 = 735 ÷ 4,470 x 365 = 60.0 days.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1a-05", o: "e1a", type: "num", marks: 2, diff: 1,
@@ -637,7 +637,7 @@
       answer: { value: 55, dp: 0, unit: "days" },
       steps: ["Inventory days = inventory ÷ cost of sales x 365.", "= 297 ÷ 1,980 x 365 = 54.75, so 55 days."],
       why: "Inventory is held at cost, so it is compared with cost of sales, not revenue.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1a-06", o: "e1a", type: "num", marks: 2, diff: 1,
@@ -645,7 +645,7 @@
       answer: { value: 31.2, dp: 1, unit: "%" },
       steps: ["Debt + equity = 2,340 + 5,160 = 7,500.", "Gearing = 2,340 ÷ 7,500 x 100 = 31.2%."],
       why: "On this basis gearing is the share of long-term finance that is debt. Debt ÷ equity would give 45.3%, so the basis must always be stated.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1a-07", o: "e1a", type: "mc", marks: 2, diff: 2,
@@ -663,7 +663,7 @@
         2: "This divides operating profit by the loan itself instead of by the interest on it."
       },
       why: "Interest cover = operating profit ÷ finance costs = 1,350 ÷ 150 = 9.0 times.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1a-08", o: "e1a", type: "mc", marks: 2, diff: 2,
@@ -676,7 +676,7 @@
         3: "This takes the turnover from the margin; the two are multiplied."
       },
       why: "ROCE = operating profit ÷ capital employed = (profit ÷ revenue) x (revenue ÷ capital employed) = 12% x 1.5 = 18.0%.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1a-09", o: "e1a", type: "num", marks: 2, diff: 2,
@@ -684,7 +684,7 @@
       answer: { value: 51, dp: 0, unit: "days" },
       steps: ["Payables days = trade payables ÷ purchases (here cost of sales) x 365.", "= 410 ÷ 2,920 x 365 = 51.25, so 51 days."],
       why: "Payables arise from purchases, so they are compared with purchases or, if these are not given, cost of sales.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1a-10", o: "e1a", type: "match", marks: 2, diff: 1,
@@ -693,7 +693,7 @@
       cols: ["Profitability", "Liquidity", "Efficiency", "Gearing and risk"],
       answer: [1, 2, 3, 0],
       why: "The quick ratio tests the ability to pay short-term debts; inventory days measure how efficiently working capital is used; interest cover measures the risk of debt; operating margin measures profitability.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1a-11", o: "e1a", type: "match", marks: 2, diff: 2,
@@ -707,7 +707,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Longer inventory days hold more cash in stock. Many sound businesses, such as supermarkets, run with low quick ratios. Fixed interest magnifies changes in profit for shareholders. Operating costs can rise faster than gross profit.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1a-12", o: "e1a", type: "mr", marks: 2, diff: 3,
@@ -726,7 +726,7 @@
         4: "Cash and payables fall by the same amount, so capital employed and profit are unchanged."
       },
       why: "Higher prices at the same volume raise operating profit. Selling an idle asset at its carrying amount and repaying debt cuts capital employed without reducing operating profit.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1a-13", o: "e1a", type: "mc", marks: 2, diff: 3,
@@ -739,7 +739,7 @@
         3: "Both statements are correct; each describes a known distortion of ROCE."
       },
       why: "A late investment swells closing capital employed before it earns profit, so closing-basis ROCE is lower. Ageing assets have falling carrying amounts, so ROCE rises with no real improvement.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1a-14", o: "e1a", type: "mc", marks: 2, diff: 1,
@@ -757,7 +757,7 @@
         2: "Ratios point to questions; the causes must be found elsewhere, which is a limitation."
       },
       why: "Expressing figures as ratios removes the effect of size, which is a benefit of ratio analysis, not a limitation.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1a-15", o: "e1a", type: "mc", marks: 2, diff: 3,
@@ -775,7 +775,7 @@
         3: "Higher payables raise current liabilities and would pull both ratios down."
       },
       why: "The gap between the two ratios is inventory ÷ current liabilities. It grew from 0.8 to 1.6 while the quick ratio was unchanged, so inventory has built up.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1b-01", o: "e1b", type: "num", marks: 2, diff: 1,
@@ -783,7 +783,7 @@
       answer: { value: 95.3, dp: 1, unit: "%" },
       steps: ["On-time rate = on-time deliveries ÷ all deliveries x 100.", "= 45,630 ÷ 47,880 x 100 = 95.30%, so 95.3%."],
       why: "Turning the count into a rate lets months with different volumes be compared.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1b-02", o: "e1b", type: "num", marks: 2, diff: 2,
@@ -791,7 +791,7 @@
       answer: { value: 7.2, dp: 1, unit: "%" },
       steps: ["Average staff = (240 + 260) ÷ 2 = 250.", "Staff turnover = leavers ÷ average staff x 100 = 18 ÷ 250 x 100 = 7.2%."],
       why: "Staff turnover compares leavers with the average number employed over the period, not with the opening or closing figure alone.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1b-03", o: "e1b", type: "mc", marks: 2, diff: 2,
@@ -804,7 +804,7 @@
         3: "This is the number of defects per thousand units, read as a percentage."
       },
       why: "Total defects = 1,260 + 210 = 1,470; 1,470 ÷ 84,000 = 1.75%.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1b-04", o: "e1b", type: "num", marks: 2, diff: 2,
@@ -812,7 +812,7 @@
       answer: { value: 73, dp: 1, unit: "%" },
       steps: ["Room-nights available = 120 x 365 = 43,800.", "Occupancy = 31,980 ÷ 43,800 x 100 = 73.01%, so 73.0%."],
       why: "Occupancy is a resource utilisation measure: capacity used divided by capacity available.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1b-05", o: "e1b", type: "mc", marks: 2, diff: 2,
@@ -825,7 +825,7 @@
         2: "This is the attendance rate, the opposite of absence."
       },
       why: "Days available = 200 x 230 = 46,000; absence = 1,150 ÷ 46,000 = 2.5%.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1b-06", o: "e1b", type: "mc", marks: 2, diff: 3,
@@ -838,7 +838,7 @@
         3: "This divides Sallow's sales by the market excluding the competitor."
       },
       why: "Relative market share = own sales ÷ largest competitor's sales = 18 ÷ 30 = 0.60.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1b-07", o: "e1b", type: "match", marks: 2, diff: 1,
@@ -852,7 +852,7 @@
       cols: ["Quality", "Delivery", "Innovation", "People"],
       answer: [1, 2, 3, 0],
       why: "On-time orders measure delivery; new launches measure innovation; staff turnover measures people; the reject rate measures quality.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1b-08", o: "e1b", type: "mr", marks: 2, diff: 2,
@@ -871,7 +871,7 @@
         4: "Dividends paid are a past cash outflow, not a signal of future results."
       },
       why: "Satisfied customers tend to return and skilled staff improve future service and efficiency, so both change before profit does.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1b-09", o: "e1b", type: "mc", marks: 2, diff: 2,
@@ -884,7 +884,7 @@
         3: "Statement 1 is right: operational counts are available daily or weekly, before the accounts are closed."
       },
       why: "Operational measures are available quickly and close to the activity, but they can still be manipulated, for instance by choosing who is surveyed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1b-10", o: "e1b", type: "mc", marks: 2, diff: 1,
@@ -902,7 +902,7 @@
         2: "Subjective measures are hard to collect consistently, a recognised problem."
       },
       why: "Non-financial indicators are by definition not in money, and many of them measure quality directly.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1b-11", o: "e1b", type: "mc", marks: 2, diff: 2,
@@ -920,7 +920,7 @@
         3: "Waiting time is not what is measured, and rushed calls tend to raise complaints."
       },
       why: "A single measure invites staff to hit it at the expense of the real aim: short calls are met by cutting customers off, so repeat calls and dissatisfaction rise.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1b-12", o: "e1b", type: "match", marks: 2, diff: 2,
@@ -934,7 +934,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "Rates remove the effect of volume, and those who answer surveys may differ from those who do not. Staff turnover uses average staff, and a few measures tied to strategy work better than very many.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1b-13", o: "e1b", type: "mc", marks: 2, diff: 1,
@@ -952,7 +952,7 @@
         3: "Price paid is a financial measure and says nothing about who stays."
       },
       why: "Loyalty is about keeping customers: the renewal (retention) rate measures it directly.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1b-14", o: "e1b", type: "mc", marks: 2, diff: 1,
@@ -965,7 +965,7 @@
         3: "Profit is a number, so it is not a qualitative indicator."
       },
       why: "Lagging indicators report outcomes after the event; financial results are the usual example.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1b-15", o: "e1b", type: "mc", marks: 2, diff: 2,
@@ -983,7 +983,7 @@
         3: "Lounges are a premium service, not a driver of aircraft use."
       },
       why: "Shorter turnarounds mean more flights a day from each aircraft, the critical success factor of the strategy.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1c-01", o: "e1c", type: "num", marks: 2, diff: 1,
@@ -991,7 +991,7 @@
       answer: { value: 12, dp: 1, unit: "%" },
       steps: ["Increase = 4,312 − 3,850 = 462.", "Growth = 462 ÷ 3,850 x 100 = 12.0%."],
       why: "Growth is measured against the earlier year's figure, the base from which the change happened.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1c-02", o: "e1c", type: "mc", marks: 2, diff: 2,
@@ -1009,11 +1009,11 @@
         3: "Finance costs are deducted after operating profit, so they cannot change the operating margin."
       },
       why: "The gross margin improved, so the fall in operating margin must come from costs between gross and operating profit: distribution and administration grew as a share of revenue.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1c-03", o: "e1c", type: "num", marks: 2, diff: 2,
-      stem: "Hawkridge Co's revenue and average staff numbers are below. By what percentage did revenue per employee fall from 20X4 to 20X5? Give your answer to one decimal place.",
+      stem: "Hawkridge Co's revenue and average staff numbers are below. By what percentage did revenue per employee fall from 20X4 to 20X5? Give the size of the fall as a positive number, to one decimal place.",
       table: {
         caption: "Hawkridge Co",
         head: ["Item", "20X5", "20X4"],
@@ -1026,7 +1026,7 @@
         "Fall = (140,000 − 133,000) ÷ 140,000 x 100 = 5.0%."
       ],
       why: "Revenue grew 10.8% but staff grew 16.7%, so each employee generated less revenue: productivity fell.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1c-04", o: "e1c", type: "mc", marks: 2, diff: 2,
@@ -1039,7 +1039,7 @@
         3: "This takes the turnover from the margin instead of multiplying."
       },
       why: "ROCE = margin x asset turnover: 15% x 1.2 = 18.0% and 12% x 1.4 = 16.8%. Faster use of assets did not make up for the thinner margin.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1c-05", o: "e1c", type: "mc", marks: 2, diff: 3,
@@ -1052,7 +1052,7 @@
         3: "This is the new stores' share of this year's revenue."
       },
       why: "Existing stores' revenue = 23.0 − 3.6 = $19.4m against $20.0m last year: a fall of 0.6 ÷ 20.0 = 3.0%.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1c-06", o: "e1c", type: "mr", marks: 2, diff: 1,
@@ -1071,7 +1071,7 @@
         4: "Holding more inventory ties up more cash and does nothing for collection."
       },
       why: "An early-payment discount gives customers a reason to pay sooner, and credit checks keep out slow payers, so both shorten the collection period.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1c-07", o: "e1c", type: "mc", marks: 2, diff: 3,
@@ -1080,7 +1080,7 @@
         "The price rise was a mistake because fewer rooms were sold",
         "Occupancy fell because the hotel's service quality declined",
         "Revenue per available room fell because occupancy dropped",
-        "Revenue per available room rose, but fewer guests may hit spending elsewhere"
+        "Revenue per available room rose, but other guest spending may fall"
       ],
       answer: 3,
       wrong: {
@@ -1089,7 +1089,7 @@
         2: "Revenue per available room rose from 0.82 x $90 = $73.80 to 0.70 x $110 = $77.00."
       },
       why: "Revenue per available room = occupancy x rate: $73.80 rose to $77.00. But fewer guests means less spending in the restaurant and bar, which must also be weighed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1c-08", o: "e1c", type: "num", marks: 2, diff: 1,
@@ -1097,7 +1097,7 @@
       answer: { value: 34.4, dp: 1, unit: "%" },
       steps: ["Gross profit = 6,480 − 4,250 = 2,230.", "Gross margin = 2,230 ÷ 6,480 x 100 = 34.41%, so 34.4%."],
       why: "Gross margin is gross profit as a percentage of revenue, not of cost of sales.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1c-09", o: "e1c", type: "mc", marks: 2, diff: 1,
@@ -1115,7 +1115,7 @@
         2: "Part of a year of a new business distorts both revenue and capital employed."
       },
       why: "Periods of the same length ending on the same date are comparable; this is a condition for fair comparison, not a reason for caution.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1c-10", o: "e1c", type: "match", marks: 2, diff: 2,
@@ -1129,7 +1129,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 0],
       why: "New assets raise capital employed before they earn; like-for-like isolates the same operations; profit can rise while cash falls through working capital; industry figures separate market effects from the firm's own.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1c-11", o: "e1c", type: "mc", marks: 2, diff: 2,
@@ -1147,7 +1147,7 @@
         3: "Longer customer credit lengthens receivables days and ties up more cash."
       },
       why: "With flat sales, rising inventory days mean stock is building up; clearing slow lines and buying smaller batches tackles the cause.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1c-12", o: "e1c", type: "mc", marks: 2, diff: 2,
@@ -1160,7 +1160,7 @@
         2: "Neither statement holds: margins and cash do not follow revenue and profit automatically."
       },
       why: "Margins depend on how costs move with revenue, and cash depends on working capital and investment as well as profit, so both statements are false.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1c-13", o: "e1c", type: "mc", marks: 2, diff: 2,
@@ -1178,7 +1178,7 @@
         3: "Revenue rose despite, not because of, worse service; the cost may come later."
       },
       why: "Complaints are a leading indicator: dissatisfied customers tend to leave, so the saving from the staff cuts may be outweighed by lost revenue.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1c-14", o: "e1c", type: "num", marks: 2, diff: 1,
@@ -1186,7 +1186,7 @@
       answer: { value: 7.5, dp: 1, unit: "per 1,000" },
       steps: ["Complaints per 1,000 orders = complaints ÷ orders x 1,000.", "20X5 = 405 ÷ 54,000 x 1,000 = 7.5 (20X4: 312 ÷ 52,000 x 1,000 = 6.0)."],
       why: "A rate per 1,000 orders removes the effect of the higher volume: complaints rose faster than orders.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1c-15", o: "e1c", type: "mc", marks: 2, diff: 2,
@@ -1204,7 +1204,7 @@
         3: "Product numbers do not show how the sector performed."
       },
       why: "If similar firms' margins fell by a similar amount, the market explains the fall; if theirs held up, Gorsey's own management is the likely cause.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1d-01", o: "e1d", type: "mc", marks: 2, diff: 1,
@@ -1217,7 +1217,7 @@
         3: "Responsibility accounting assigns costs to managers; it does not describe her choice."
       },
       why: "Cutting training raises this year's profit at the cost of future skills and service: she puts the short-term result ahead of the long-term interest.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1d-02", o: "e1d", type: "mr", marks: 2, diff: 2,
@@ -1236,7 +1236,7 @@
         4: "Cheaper materials really cut cost; any harm is to quality, not to the accuracy of the figures."
       },
       why: "Early revenue recognition and a deliberately low allowance change only how results are reported; the business has not actually performed better.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1d-03", o: "e1d", type: "mc", marks: 2, diff: 1,
@@ -1254,7 +1254,7 @@
         3: "Managers who move soon bear none of the later cost, which encourages short-termism."
       },
       why: "Financial and non-financial measures over several years show the later effects of today's actions, so cutting the future no longer pays.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1d-04", o: "e1d", type: "mc", marks: 2, diff: 2,
@@ -1267,7 +1267,7 @@
         3: "Statement 1 is right: shares held for years make the manager share in the long-term result."
       },
       why: "Shares held for years link the reward to long-term value. Short-termism is often legal and honest; it is the bias, not dishonesty, that does the harm.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1d-05", o: "e1d", type: "mc", marks: 2, diff: 2,
@@ -1285,7 +1285,7 @@
         2: "NPV counts all future cash flows, so it does not favour the short term."
       },
       why: "Annual ROI weighs early years heavily, so a value-adding project is rejected: short-termism caused by the performance measure.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1d-06", o: "e1d", type: "match", marks: 2, diff: 2,
@@ -1299,7 +1299,7 @@
       cols: ["Short-termism", "Manipulation"],
       answer: [0, 1, 0, 1],
       why: "Skipping maintenance and cutting research really change what the business does. Back-dating invoices and capitalising repairs only change the reported figures.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1d-07", o: "e1d", type: "mc", marks: 2, diff: 2,
@@ -1317,7 +1317,7 @@
         3: "Pollution creates later costs, so the saving is not free."
       },
       why: "Saving on environmental controls puts short-term gain before sustainability: pollution brings fines, clean-up costs and damage to reputation.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1d-08", o: "e1d", type: "mc", marks: 2, diff: 1,
@@ -1335,7 +1335,7 @@
         2: "Pressure for quarterly figures pushes managers to protect each quarter's profit."
       },
       why: "A long period and a mix of measures capture the later effects of today's decisions, so they discourage short-termism.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1d-09", o: "e1d", type: "mr", marks: 2, diff: 1,
@@ -1354,7 +1354,7 @@
         4: "Reporting has no effect on the products themselves."
       },
       why: "Manipulated figures mislead those who rely on them; once found, trust is lost and decisions made on them prove unsound.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1d-10", o: "e1d", type: "mc", marks: 2, diff: 2,
@@ -1372,7 +1372,7 @@
         3: "Discounting has no direct effect on borrowing or gearing."
       },
       why: "Customers stocked up early, so next year's sales are lost, and they were sold at a discount: total profit falls to meet one year's target.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1d-11", o: "e1d", type: "mc", marks: 2, diff: 2,
@@ -1390,7 +1390,7 @@
         3: "Monthly targets would increase the focus on the short term."
       },
       why: "Cutting training or service shows up in the non-financial perspectives, so managers cannot raise short-term profit unseen.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1d-12", o: "e1d", type: "match", marks: 2, diff: 2,
@@ -1404,7 +1404,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "NPV includes every year's cash flows, and window dressing changes appearances only. Manipulation adds no value, and a single annual target encourages short-termism.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1d-13", o: "e1d", type: "mc", marks: 2, diff: 2,
@@ -1422,7 +1422,7 @@
         3: "The catch and the profit are real; this is not misreporting."
       },
       why: "Over-using the resource raised this year's profit but threatens future catches and the business itself: short-term gain at the expense of sustainability.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1d-14", o: "e1d", type: "mc", marks: 2, diff: 1,
@@ -1435,7 +1435,7 @@
         3: "Goal congruence is when managers' and the organisation's aims agree."
       },
       why: "Window dressing is a form of manipulation: it changes how the year end looks while the underlying position is unchanged.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1d-15", o: "e1d", type: "mc", marks: 2, diff: 2,
@@ -1453,7 +1453,7 @@
         3: "The managers who may be manipulating cannot give independent assurance."
       },
       why: "A cut-off check compares invoices with delivery records around the year end, showing whether sales were recognised before the goods were delivered.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1e-01", o: "e1e", type: "match", marks: 2, diff: 1,
@@ -1462,7 +1462,7 @@
       cols: ["Financial", "Customer", "Internal business process", "Learning and growth"],
       answer: [1, 3, 0, 2],
       why: "Retention shows how customers see the firm; training builds the ability to improve; ROCE is what shareholders look at; order processing time is an internal process measure.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1e-02", o: "e1e", type: "mc", marks: 2, diff: 1,
@@ -1475,7 +1475,7 @@
         2: "Learning and growth asks whether the business can continue to improve and create value."
       },
       why: "The internal business process perspective identifies the processes the business must perform well to satisfy customers and shareholders.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1e-03", o: "e1e", type: "match", marks: 2, diff: 1,
@@ -1484,7 +1484,7 @@
       cols: ["Result", "Determinant"],
       answer: [1, 0, 1, 0],
       why: "The results are competitive and financial performance. Quality of service, flexibility, resource utilisation and innovation are the determinants that produce those results.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1e-04", o: "e1e", type: "mc", marks: 2, diff: 1,
@@ -1502,7 +1502,7 @@
         3: "Targets and bonuses are not the model's names for its blocks."
       },
       why: "Dimensions say what is measured, standards how targets are set, and rewards how managers are motivated to meet them.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1e-05", o: "e1e", type: "mr", marks: 2, diff: 2,
@@ -1515,7 +1515,7 @@
         4: "Profitability is not one of the model's qualities of standards."
       },
       why: "Standards should have ownership (managers take part in setting them), achievability (hard but possible) and equity (fair across units).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1e-06", o: "e1e", type: "mr", marks: 2, diff: 2,
@@ -1528,7 +1528,7 @@
         4: "Flexibility is one of the dimensions, not a quality of rewards."
       },
       why: "Rewards should be clear to managers, motivating, and based only on what managers can control.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1e-07", o: "e1e", type: "mc", marks: 2, diff: 2,
@@ -1541,7 +1541,7 @@
         3: "Innovation is about new services launched, not the range already offered."
       },
       why: "Flexibility covers the range of services offered, the speed of responding to customers and the ability to cope with changes in volume.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1e-08", o: "e1e", type: "mc", marks: 2, diff: 1,
@@ -1554,7 +1554,7 @@
         3: "Flexibility covers the range of services and speed of response."
       },
       why: "Chargeable hours ÷ available hours shows how fully the firm's main resource, its lawyers' time, is used.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1e-09", o: "e1e", type: "mc", marks: 2, diff: 2,
@@ -1567,7 +1567,7 @@
         3: "Statement 2 is right: goals and measures in each perspective come from strategy."
       },
       why: "The scorecard balances financial and non-financial measures; it does not drop either. Its goals are derived from the strategy.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1e-10", o: "e1e", type: "mc", marks: 2, diff: 2,
@@ -1585,7 +1585,7 @@
         2: "Measures such as staff morale are hard to quantify, a recognised problem."
       },
       why: "The scorecard was designed to add forward-looking, non-financial measures to past financial results, so this is not one of its problems.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1e-11", o: "e1e", type: "mc", marks: 2, diff: 2,
@@ -1603,7 +1603,7 @@
         3: "Overtime is scheduled and approved by the branch manager."
       },
       why: "Recharged head-office costs are decided centrally, so the branch manager cannot control them and should not be rewarded or blamed for them.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1e-12", o: "e1e", type: "match", marks: 2, diff: 2,
@@ -1617,7 +1617,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Fitzgerald and Moon wrote for service businesses. Innovation is a determinant, not a result. Equity is fairness across units. The scorecard has four perspectives; six is the number of dimensions in the building block model.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1e-13", o: "e1e", type: "mc", marks: 2, diff: 1,
@@ -1635,7 +1635,7 @@
         3: "Time to fix faults measures an internal business process."
       },
       why: "Learning and growth covers the skills, systems and culture that let the firm keep improving; staff learning new languages is an example.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1e-14", o: "e1e", type: "mc", marks: 2, diff: 1,
@@ -1648,20 +1648,20 @@
         3: "Controllability is a quality of rewards: managers are judged on what they control."
       },
       why: "Ownership: managers who take part in setting standards feel they own them and work harder to meet them.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1e-15", o: "e1e", type: "mc", marks: 2, diff: 3,
-      stem: "Every branch of Wrayton Garages grew by at least 10% last year, and the managers agreed this year's target with head office: 10% growth for every branch. Since then, new competitors have opened near some branches but not others. Which quality of standards in the building block model is most clearly missing?",
+      stem: "The branch managers of Wrayton Garages agreed this year's target with head office: 10% sales growth for every branch. Since then, new competitors have opened near some branches but not others. Head office's forecasts show that every branch can still reach 10%, but those facing new rivals will need far more effort and discounting to do so. Which quality of standards in the building block model is most clearly missing?",
       options: ["Ownership", "Achievability", "Equity", "Clarity"],
       answer: 2,
       wrong: {
         0: "The managers agreed the target, so ownership is present.",
-        1: "Every branch reached 10% last year, so the target is possible; the issue is that it is not equally hard for all.",
+        1: "The forecasts show every branch can still reach 10%, so the target is achievable; the issue is that it is not equally hard for all.",
         3: "Clarity is a quality of rewards, and the target is clearly stated."
       },
       why: "Equity requires standards to be equally demanding across units; one target for branches facing different competition is unfair.",
-      rev: []
+      rev: ["fact"]
     },
     {
       id: "e1f-01", o: "e1f", type: "mc", marks: 2, diff: 2,
@@ -1679,7 +1679,7 @@
         3: "Staff numbers are an input, not a measure of teaching quality."
       },
       why: "Quality cannot be counted directly, so observations against defined criteria, backed by a second source, give a structured and more objective judgement.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1f-02", o: "e1f", type: "mr", marks: 2, diff: 2,
@@ -1698,7 +1698,7 @@
         4: "Surveys give useful, if imperfect, evidence; the problem is reliability, not uselessness."
       },
       why: "Survey results are subjective and those who reply may differ from those who do not, so the measured score may not reflect true satisfaction.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1f-03", o: "e1f", type: "mc", marks: 2, diff: 2,
@@ -1716,7 +1716,7 @@
         3: "Quality still matters; the problem is that it has no target at all."
       },
       why: "'What gets measured gets done': with only a quantity target, crews work faster and the unmeasured quality of the work falls.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1f-04", o: "e1f", type: "mc", marks: 2, diff: 2,
@@ -1729,7 +1729,7 @@
         3: "Statement 1 is right: surrogates are the usual way to track a qualitative aim."
       },
       why: "Surrogates make qualitative aims trackable, but each reflects only part of the aim, which is why several are used together.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1f-05", o: "e1f", type: "mc", marks: 2, diff: 3,
@@ -1747,7 +1747,7 @@
         3: "The target is quantitative; it stands in for a qualitative aim."
       },
       why: "A surrogate that is easy to raise without serving the aim invites gaming: arrests can rise while public safety does not improve.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1f-06", o: "e1f", type: "mc", marks: 2, diff: 1,
@@ -1765,7 +1765,7 @@
         2: "Independent assessors reduce bias in the judgement."
       },
       why: "A manager scoring their own performance without review has every reason to be generous, so the result is biased.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1f-07", o: "e1f", type: "match", marks: 2, diff: 2,
@@ -1779,7 +1779,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "Surveys and inspections cost money and judgements vary between people. Goodwill and quality drive future revenue, and surrogates must be reviewed as conditions change.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1f-08", o: "e1f", type: "mc", marks: 2, diff: 2,
@@ -1797,7 +1797,7 @@
         3: "Staff and space are resources, not the experience they produce."
       },
       why: "A qualitative aim is best covered by several measures: what visitors say, what independent observers find and whether visitors come back.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1f-09", o: "e1f", type: "mr", marks: 2, diff: 2,
@@ -1816,7 +1816,7 @@
         4: "Targets do not of themselves reduce costs."
       },
       why: "Numbers invite gaming and tunnel vision: staff work to the measured items and the unmeasured parts of care can suffer.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1f-10", o: "e1f", type: "mc", marks: 2, diff: 2,
@@ -1834,7 +1834,7 @@
         3: "Revenue is a financial result, not a measure of service quality."
       },
       why: "Subjective scores vary between assessors; training to defined standards and moderating scores make the judgement consistent.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1f-11", o: "e1f", type: "mc", marks: 2, diff: 1,
@@ -1847,7 +1847,7 @@
         3: "Absolute refers to a total figure rather than a rate, not to standing in for an aim."
       },
       why: "A surrogate measure stands in for a qualitative aim that cannot itself be measured.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1f-12", o: "e1f", type: "mc", marks: 2, diff: 2,
@@ -1865,7 +1865,7 @@
         2: "Expert review of a sample judges the advice against professional standards."
       },
       why: "Hours billed measure how much work is done, not how good it is; a consultant could bill more hours for poorer advice.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1f-13", o: "e1f", type: "mc", marks: 2, diff: 1,
@@ -1874,7 +1874,7 @@
       answer: 1,
       wrong: { 0: "Units sold is a count.", 2: "ROCE is a calculated financial ratio.", 3: "Labour hours are a measured quantity." },
       why: "Goodwill is a matter of how customers feel about the business; it has no natural unit and must be judged or tracked through surrogates.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1f-14", o: "e1f", type: "mc", marks: 2, diff: 3,
@@ -1892,7 +1892,7 @@
         2: "Satisfaction can be surveyed, if imperfectly."
       },
       why: "Qualitative information is costly to collect; surveying every customer every month when only quarterly figures are used costs more than it is worth.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1g-01", o: "e1g", type: "mc", marks: 2, diff: 1,
@@ -1910,7 +1910,7 @@
         3: "Managers who beat the market in a downturn have not performed badly."
       },
       why: "Judged against the market, a 10% fall when rivals fell 25% shows management held up well in poor conditions.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1g-02", o: "e1g", type: "mr", marks: 2, diff: 1,
@@ -1929,7 +1929,7 @@
         4: "Local pricing is her decision and part of what she should be judged on."
       },
       why: "Interest rates and a competitor's new store are beyond the manager's control; the other items are her own decisions.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1g-03", o: "e1g", type: "mc", marks: 2, diff: 1,
@@ -1942,7 +1942,7 @@
         3: "Employees care most about pay, conditions and job security."
       },
       why: "Lenders want to know that interest can be paid and that the company is not over-borrowed, which is what interest cover and gearing show.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1g-04", o: "e1g", type: "match", marks: 2, diff: 1,
@@ -1951,7 +1951,7 @@
       cols: ["Return and growth in value", "Pay and job security", "Ability to repay debt", "Local jobs and environment"],
       answer: [1, 0, 3, 2],
       why: "Employees look for pay and security, shareholders for returns, the community for jobs and a clean environment, lenders for repayment.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1g-05", o: "e1g", type: "mc", marks: 2, diff: 1,
@@ -1969,7 +1969,7 @@
         3: "These are the three Es of value for money."
       },
       why: "The triple bottom line adds people (social) and planet (environmental) to profit (economic) to judge sustainable performance.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1g-06", o: "e1g", type: "mc", marks: 2, diff: 2,
@@ -1982,7 +1982,7 @@
         3: "Both statements are correct."
       },
       why: "Competitors share the market conditions, so the gap between them shows management's effect. Stakeholders' interests conflict, so a gain for one can be a loss for another.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1g-07", o: "e1g", type: "mc", marks: 2, diff: 2,
@@ -2000,7 +2000,7 @@
         3: "The choices affect drivers, emissions and reputation, which are part of performance."
       },
       why: "On the triple bottom line, the economic line improved while the social and environmental lines worsened; staff turnover, regulation and reputation may cost it later.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1g-08", o: "e1g", type: "mc", marks: 2, diff: 1,
@@ -2013,7 +2013,7 @@
         2: "Competitors' prices are set outside the division."
       },
       why: "The division decides its own training, so it is an internal, controllable factor.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1g-09", o: "e1g", type: "mc", marks: 2, diff: 3,
@@ -2026,7 +2026,7 @@
         3: "This adds the 2-point fall in share to Morland's own 8% growth."
       },
       why: "Market = sales ÷ share. Old market = S ÷ 0.20 = 5S; new market = 1.08S ÷ 0.18 = 6S. Growth = 6S ÷ 5S − 1 = 20%. Morland grew more slowly than its market.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1g-10", o: "e1g", type: "mr", marks: 2, diff: 1,
@@ -2045,7 +2045,7 @@
         4: "Receivables days measure working capital efficiency."
       },
       why: "Emissions per unit and the recycling rate show the business's impact on the environment.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1g-11", o: "e1g", type: "mc", marks: 2, diff: 3,
@@ -2063,7 +2063,7 @@
         3: "Her response, such as share kept and costs managed, can still be judged."
       },
       why: "A target revised for the unforeseen market change separates its effect from her own, so she is judged only on what she could control.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1g-12", o: "e1g", type: "match", marks: 2, diff: 2,
@@ -2077,7 +2077,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 1, 0],
       why: "A shrinking market can explain falling sales. Market share compares the firm with rivals. Sustainability looks at social and environmental results as well as profit. Industry averages give a benchmark for the sector.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1g-13", o: "e1g", type: "mc", marks: 2, diff: 2,
@@ -2095,7 +2095,7 @@
         3: "Dividends matter to shareholders' view of performance."
       },
       why: "Stakeholders judge performance by different interests, which can clash; management has to balance them, often guided by strategy and long-term value.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e1g-14", o: "e1g", type: "mc", marks: 2, diff: 1,
@@ -2108,7 +2108,7 @@
         3: "Variance analysis compares actual results with the business's own standards."
       },
       why: "Benchmarking measures the business against the best performers, so it shows the gap and the practices that could close it.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [
@@ -2139,7 +2139,7 @@
           answer: { value: 16, dp: 1, unit: "%" },
           steps: ["Capital employed = 7,200 + 2,400 = 9,600.", "ROCE = 1,536 ÷ 9,600 x 100 = 16.0% (20X5: 1,610 ÷ 8,400 = 19.2%)."],
           why: "ROCE compares operating profit with equity plus long-term loans.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-e1-01-2", type: "mc", marks: 2, diff: 2,
@@ -2152,7 +2152,7 @@
             2: "This is the 20X5 figure, 1,610 ÷ 11,500 x 365."
           },
           why: "Receivables days = 2,280 ÷ 12,800 x 365 = 65.0 days, up from 51 days, mainly because of the 90-day contract.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-e1-01-3", type: "mc", marks: 2, diff: 2,
@@ -2165,7 +2165,7 @@
             3: "This is the ratio upside down: current liabilities ÷ current assets."
           },
           why: "Current assets = 1,450 + 2,280 = 3,730; current liabilities = 1,180 + 620 = 1,800; 3,730 ÷ 1,800 = 2.07:1.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-e1-01-4", type: "match", marks: 2, diff: 2,
@@ -2179,14 +2179,14 @@
           cols: ["True", "False"],
           answer: [0, 1, 0, 1],
           why: "Operating margin fell from 14.0% to 12.0%. Asset turnover fell from 1.37 to 1.33 times. Gearing rose from 1,500 ÷ 6,900 = 21.7% to 2,400 ÷ 7,200 = 33.3%. Inventory days fell from 64 to 59.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-e1-01-5", type: "mr", marks: 2, diff: 2,
           stem: "Which TWO actions would most directly improve Ossery's liquidity?",
           options: [
             "Tighten credit control to bring receivables days back towards 51",
-            "Replace the overdraft with a long-term loan",
+            "Issue new shares for cash and use it to clear the overdraft",
             "Offer all customers 90 days' credit to win more work",
             "Buy materials in larger batches to gain discounts",
             "Pay suppliers sooner to keep their goodwill"
@@ -2197,11 +2197,11 @@
             3: "Larger batches tie more cash up in inventory.",
             4: "Paying sooner uses cash and weakens liquidity."
           },
-          why: "Faster collection turns receivables into cash, and long-term finance in place of the overdraft cuts current liabilities, so both improve liquidity.",
-          rev: []
+          why: "Faster collection turns receivables into cash, and new equity used to clear the overdraft removes a current liability, so both improve liquidity.",
+          rev: ["fact"]
         }
       ],
-      rev: []
+      rev: ["fact"]
     },
     {
       id: "mtq-e1-02", area: "e",
@@ -2232,7 +2232,7 @@
           cols: ["Financial", "Customer", "Internal business process", "Learning and growth"],
           answer: [2, 0, 3, 1],
           why: "Repair time is an internal process; revenue per member is financial; staff qualifications build learning and growth; satisfaction is how customers see the gyms.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-e1-02-2", type: "num", marks: 2, diff: 1,
@@ -2240,7 +2240,7 @@
           answer: { value: 82.5, dp: 1, unit: "%" },
           steps: ["Retention = members who renewed ÷ members at the start x 100.", "= 6,930 ÷ 8,400 x 100 = 82.5%."],
           why: "Retention compares the members kept with those there at the start; new joiners are left out.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-e1-02-3", type: "mc", marks: 2, diff: 2,
@@ -2253,7 +2253,7 @@
             2: "This is the average number attending each class, 44,928 ÷ 1,200, read as a percentage."
           },
           why: "Attendance ÷ places available = 44,928 ÷ 57,600 = 78.0%, a resource utilisation measure.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-e1-02-4", type: "mr", marks: 2, diff: 3,
@@ -2266,7 +2266,7 @@
             4: "Flexibility is a dimension of performance, not a quality of standards or rewards."
           },
           why: "Group profit depends on all eight gyms and head office, so a single manager cannot control it; and managers had no say in the target, so they lack ownership.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-e1-02-5", type: "mc", marks: 2, diff: 2,
@@ -2284,10 +2284,10 @@
             3: "Market share measures competitive performance, a result."
           },
           why: "Flexibility covers the range of services and the speed of responding to changes in what customers want.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   cr: [
@@ -2335,20 +2335,24 @@
             "Interest cover: 20X6 = 2,737 ÷ 820 = 3.34, so 3.3 times; 20X5 = 3,554 ÷ 400 = 8.89, so 8.9 times."
           ],
           why: "ROCE and interest cover use operating profit, before finance costs; inventory is compared with cost of sales because it is held at cost.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "cr-e1-01-2", type: "write", marks: 8, diff: 2,
-          stem: "Using your ratios from task 1, the further ratios below and the information in the scenario, assess Fenwold Co's financial performance and position in 20X6 compared with 20X5, and comment on the managing director's claim.",
+          stem: "Using the ratios below (with your answers to task 1) and the information in the scenario, assess Fenwold Co's financial performance and position in 20X6 compared with 20X5, and comment on the managing director's claim.",
           table: {
-            caption: "Fenwold Co: further ratios",
+            caption: "Fenwold Co: ratios",
             head: ["Ratio", "20X6", "20X5"],
             rows: [
               ["Revenue growth", "20.1%", "–"],
+              ["Return on capital employed", "Your answer to task 1", "Your answer to task 1"],
+              ["Gross profit margin", "Your answer to task 1", "Your answer to task 1"],
               ["Operating profit margin", "8.7%", "13.6%"],
               ["Asset turnover", "1.13 times", "1.24 times"],
               ["Current ratio", "1.59:1", "1.65:1"],
               ["Quick ratio", "0.19:1", "0.53:1"],
+              ["Inventory holding period", "Your answer to task 1", "Your answer to task 1"],
+              ["Interest cover", "Your answer to task 1", "Your answer to task 1"],
               ["Gearing (long-term loans ÷ equity)", "70.1%", "35.3%"]
             ]
           },
@@ -2371,6 +2375,10 @@
             },
             {
               p: "Operating profit fell 23% ($3.55m to $2.74m) and operating margin from 13.6% to 8.7%; adding back the one-off $0.69m opening costs gives an underlying margin of about 10.9%, so much of the fall is temporary.",
+              m: 1
+            },
+            {
+              p: "Excluding the opening costs, operating expenses were about 23.1% of revenue against 23.4% in 20X5: overheads were controlled, so the fall in underlying operating margin comes from the gross margin.",
               m: 1
             },
             {
@@ -2402,12 +2410,12 @@
               m: 1
             }
           ],
-          model: "Growth. Revenue rose by 20.1%, but $4.15m of the $5.26m increase came from the four new centres. Like-for-like, the 12 original centres grew by only about 4.2%, from $26.20m to $27.31m, despite the discount chain opening near three of them. The new centres earned about $1.04m each in their first six months, close to the original centres' half-year rate of about $1.09m, which is a promising start.\n\nProfitability. The gross margin fell from 37.0% to 34.0%. The loyalty card explains part of this: a 5% discount on about 40% of sales takes roughly 1.3 percentage points off the margin. The rest probably reflects pricing against the discount chain and clearing furniture. Operating profit fell by 23% and the operating margin from 13.6% to 8.7%, but $0.69m of this was one-off opening costs; without them the margin would be about 10.9%. ROCE fell from 16.8% to 9.8%, because margins fell and asset turnover slowed from 1.24 to 1.13 times. Part of this is timing: the new loan and centres are in capital employed for the whole year but traded for only six months, so ROCE should partly recover in 20X7.\n\nPosition. Inventory days rose from 67 to 81, as the new centres were stocked and furniture went unsold after the wet summer, a problem across the industry. This ties up cash and may need markdowns. Cash fell from $1.12m to $0.24m and the quick ratio from 0.53 to 0.19; the current ratio barely moved only because inventory grew. Gearing doubled to 70.1% and interest cover fell from 8.9 to 3.3 times, only just above the bank's minimum of 3 times, so a small fall in profit, or the extra interest on new borrowing, could breach the loan agreement.\n\nConclusion. The managing director is right that revenue reached a record, but profit, returns, liquidity and financial risk all worsened. Some of the causes, such as the weather and the new competitor, were outside management's control, and the opening costs will not recur. The expansion looks promising, but the board should see a full year's results from the new centres and recovering margins before opening more.",
-          rev: []
+          model: "Growth. Revenue rose by 20.1%, but $4.15m of the $5.26m increase came from the four new centres. Like-for-like, the 12 original centres grew by only about 4.2%, from $26.20m to $27.31m, despite the discount chain opening near three of them. The new centres earned about $1.04m each in their first six months, close to the original centres' half-year rate of about $1.09m, which is a promising start.\n\nProfitability. The gross margin fell from 37.0% to 34.0%. The loyalty card explains part of this: a 5% discount on about 40% of sales takes roughly 1.3 percentage points off the margin. The rest probably reflects pricing against the discount chain and clearing furniture. Operating profit fell by 23% and the operating margin from 13.6% to 8.7%, but $0.69m of this was one-off opening costs; without them the margin would be about 10.9%, and operating expenses would be 23.1% of revenue against 23.4% in 20X5, so overheads were controlled and the problem lies in the gross margin. ROCE fell from 16.8% to 9.8%, because margins fell and asset turnover slowed from 1.24 to 1.13 times. Part of this is timing: the new loan and centres are in capital employed for the whole year but traded for only six months, so ROCE should partly recover in 20X7.\n\nPosition. Inventory days rose from 67 to 81, as the new centres were stocked and furniture went unsold after the wet summer, a problem across the industry. This ties up cash and may need markdowns. Cash fell from $1.12m to $0.24m and the quick ratio from 0.53 to 0.19; the current ratio barely moved only because inventory grew. Gearing doubled to 70.1% and interest cover fell from 8.9 to 3.3 times, only just above the bank's minimum of 3 times, so a small fall in profit, or the extra interest on new borrowing, could breach the loan agreement.\n\nConclusion. The managing director is right that revenue reached a record, but profit, returns, liquidity and financial risk all worsened. Some of the causes, such as the weather and the new competitor, were outside management's control, and the opening costs will not recur. The expansion looks promising, but the board should see a full year's results from the new centres and recovering margins before opening more.",
+          rev: ["solve", "fact"]
         },
         {
           id: "cr-e1-01-3", type: "write", marks: 4, diff: 2,
-          stem: "Suggest, with reasons, actions Fenwold Co could take to improve its financial performance and position in 20X7.",
+          stem: "Suggest, with reasons, actions Fenwold Co could take in 20X7 to improve its gross margin, its control of inventory and its interest cover.",
           guide: [
             {
               p: "Review the loyalty card: measure whether card holders spend more or visit more often; reduce the discount or replace it with points or targeted offers if it only gives away margin.",
@@ -2426,18 +2434,30 @@
             {
               p: "Use non-financial measures (footfall, spend per visit, card holders' repeat visits) to see which centres and products drive profit.",
               m: 1
+            },
+            {
+              p: "If the expansion goes ahead, fund it with new equity or a sale and leaseback of a freehold centre rather than more debt, to protect the interest cover covenant.",
+              m: 1
+            },
+            {
+              p: "Plan cash for the seasons: with only $0.24m of cash, forecast cash flows and agree an overdraft facility before the spring stock build.",
+              m: 1
+            },
+            {
+              p: "Add higher-margin income that discounters do not offer, such as a café, workshops or garden design and planting services, using the staff's expertise.",
+              m: 1
             }
           ],
           model: "Fenwold should first test whether the loyalty card earns its cost. If card holders do not visit more often or spend more, the 5% discount simply gives away more than a percentage point of margin; a points scheme or targeted offers would cost less. Second, it should clear the surplus furniture with planned promotions and in future buy seasonal lines in smaller batches or on sale-or-return terms, which would cut inventory days and rebuild cash. Third, at the three centres near the discount chain it should compete on range, plant quality and expert advice rather than on price. Finally, with interest cover down to 3.3 times against the bank's minimum of 3, it should hold back further openings and borrowing until the four new centres have traded for a full year and shown an adequate return.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "cr-e1-02", area: "e",
       o: ["e1b", "e1e", "e1f"],
-      scenario: "Kestle Vets runs ten veterinary clinics in one region, treating cats, dogs and other pets for their owners, who pay for each treatment or through a monthly care plan. It offers routine care (check-ups and vaccinations), surgery and an emergency service promising that an animal will be seen within two hours of a call, day or night. Its directors see this promise, and the trust that owners place in its vets, as the main reasons clients choose Kestle. Four other practices compete in the region, and pet ownership there has risen strongly, partly because many people now work from home. Each clinic has a manager, who is responsible for its staff rotas, its local marketing and its running costs; prices and the range of services are set by the board. A vet's available hours exclude holidays and training days. In 20X6 Kestle launched three new services (pet dental care, physiotherapy for animals and video consultations), which earned 6% of 20X6 revenue, and recruited two more vets. Several experienced vets left during the year, complaining of long hours. The directors use Fitzgerald and Moon's building block model to review performance. Data for the two years are below. For 20X7 the board proposes a bonus for each clinic manager of 10% of salary if the group's total revenue grows by 15%. The target was set by the board alone, and the bonus will be paid only if every clinic also cuts its costs by 5%. The board will explain the details of the scheme to managers at the end of 20X7.",
+      scenario: "Kestle Vets runs ten veterinary clinics in one region, treating cats, dogs and other pets for their owners, who pay for each treatment or through a monthly care plan. It offers routine care (check-ups and vaccinations), surgery and an emergency service promising that an animal will be seen within two hours of a call, day or night. Its directors see this promise, and the trust that owners place in its vets, as the main reasons clients choose Kestle. Four other practices compete in the region, and pet ownership there has risen strongly, partly because many people now work from home. Each clinic has a manager, who is responsible for its staff rotas, its local marketing and its running costs; prices and the range of services are set by the board. A vet's available hours exclude holidays and training days. In 20X6 Kestle launched three new services (pet dental care, physiotherapy for animals and video consultations), which earned 6% of 20X6 revenue. During the year six experienced vets left, complaining of long hours, and Kestle recruited eight, ending the year with two more vets than it started with. The directors use Fitzgerald and Moon's building block model to review performance. Data for the two years are below. For 20X7 the board proposes a bonus for each clinic manager of 10% of salary if the group's total revenue grows by 15%. The target was set by the board alone, and the bonus will be paid only if every clinic also cuts its costs by 5%. The board will explain the details of the scheme to managers at the end of 20X7.",
       table: {
         caption: "Kestle Vets: operating data",
         head: ["Item", "20X6", "20X5"],
@@ -2450,15 +2470,17 @@
           ["Appointments", "79,500", "72,600"],
           ["Complaints", "326", "230"],
           ["Emergency calls / seen within two hours", "4,630 / 4,351", "4,290 / 4,186"],
-          ["Number of vets / available hours per vet", "32 / 1,650", "30 / 1,650"],
+          ["Vets at the end of the year", "32", "30"],
+          ["Average number of vets in the year", "31", "29"],
+          ["Available hours per vet", "1,650", "1,650"],
           ["Vet hours booked with appointments", "44,700", "39,996"],
-          ["Vets leaving during the year / average number of vets", "6 / 31", "2 / 29"]
+          ["Vets leaving during the year", "6", "2"]
         ]
       },
       items: [
         {
           id: "cr-e1-02-1", type: "fill", marks: 6, diff: 1, unit: "20X6 and 20X5",
-          stem: "Complete the following performance measures for Kestle Vets. The figures given are for comparison.",
+          stem: "Complete the following performance measures for Kestle Vets. The figures given are for comparison. Vet hours available are the average number of vets times the available hours per vet.",
           lines: [
             { t: "Client retention 20X6 (%, one decimal place)", gap: { value: 86.5, dp: 1 } },
             { t: "Client retention 20X5 (%)", v: "90.0" },
@@ -2468,23 +2490,34 @@
             { t: "Complaints per 1,000 appointments 20X5", v: "3.2" },
             { t: "Emergencies seen within two hours 20X6 (%, one decimal place)", gap: { value: 94, dp: 1 } },
             { t: "Emergencies seen within two hours 20X5 (%)", v: "97.6" },
-            { t: "Vet utilisation, hours booked ÷ hours available, 20X6 (%, one decimal place)", gap: { value: 84.7, dp: 1 } },
-            { t: "Vet utilisation, hours booked ÷ hours available, 20X5 (%, one decimal place)", gap: { value: 80.8, dp: 1 } }
+            { t: "Vet utilisation, hours booked ÷ hours available, 20X6 (%, one decimal place)", gap: { value: 87.4, dp: 1 } },
+            { t: "Vet utilisation, hours booked ÷ hours available, 20X5 (%, one decimal place)", gap: { value: 83.6, dp: 1 } }
           ],
           steps: [
             "Client retention 20X6 = 20,412 ÷ 23,600 x 100 = 86.49%, so 86.5%.",
             "Market share 20X6 = 9,880 ÷ 53,200 x 100 = 18.57%, so 18.6%.",
             "Complaints per 1,000 appointments 20X6 = 326 ÷ 79,500 x 1,000 = 4.10, so 4.1.",
             "Emergencies seen within two hours 20X6 = 4,351 ÷ 4,630 x 100 = 93.97%, so 94.0%.",
-            "Hours available: 20X6 = 32 x 1,650 = 52,800; 20X5 = 30 x 1,650 = 49,500.",
-            "Utilisation: 20X6 = 44,700 ÷ 52,800 x 100 = 84.66%, so 84.7%; 20X5 = 39,996 ÷ 49,500 x 100 = 80.80%, so 80.8%."
+            "Hours available: 20X6 = 31 x 1,650 = 51,150; 20X5 = 29 x 1,650 = 47,850 (average vets, as vets joined and left during the year).",
+            "Utilisation: 20X6 = 44,700 ÷ 51,150 x 100 = 87.39%, so 87.4%; 20X5 = 39,996 ÷ 47,850 x 100 = 83.59%, so 83.6%."
           ],
           why: "Each count is turned into a rate so the two years, with different volumes, can be compared: retention against clients at the start, share against the whole market, utilisation against capacity.",
-          rev: []
+          rev: ["fact"]
         },
         {
           id: "cr-e1-02-2", type: "write", marks: 9, diff: 2,
-          stem: "Using the measures in task 1 and the other information in the scenario, assess the performance of Kestle Vets in 20X6 under each of the six dimensions of Fitzgerald and Moon's building block model.",
+          stem: "Using the measures below (with your answers to task 1) and the other information in the scenario, assess the performance of Kestle Vets in 20X6 under each of the six dimensions of Fitzgerald and Moon's building block model.",
+          table: {
+            caption: "Kestle Vets: performance measures",
+            head: ["Measure", "20X6", "20X5"],
+            rows: [
+              ["Client retention", "Your answer to task 1", "90.0%"],
+              ["Market share", "Your answer to task 1", "20.0%"],
+              ["Complaints per 1,000 appointments", "Your answer to task 1", "3.2"],
+              ["Emergencies seen within two hours", "Your answer to task 1", "97.6%"],
+              ["Vet utilisation (hours booked ÷ hours available)", "Your answer to task 1", "Your answer to task 1"]
+            ]
+          },
           guide: [
             {
               p: "Financial performance (a result): revenue grew 8.3% ($9.12m to $9.88m), but operating profit fell from $1.37m to $1.28m and the margin from 15.0% to 13.0%, perhaps from the cost of two extra vets, recruitment to replace leavers and launching new services.",
@@ -2507,7 +2540,7 @@
               m: 1
             },
             {
-              p: "Resource utilisation (a determinant): vet utilisation rose from 80.8% to 84.7%; more productive, but with more appointments it leaves less slack for emergencies and may explain the long hours and vets leaving.",
+              p: "Resource utilisation (a determinant): vet utilisation rose from 83.6% to 87.4%; more productive, but with more appointments it leaves less slack for emergencies and may explain the long hours and vets leaving.",
               m: 1
             },
             {
@@ -2519,6 +2552,14 @@
               m: 1
             },
             {
+              p: "Without the new services' revenue (about $0.59m), revenue grew only about 1.8%: almost all of Kestle's growth came from innovation, not from its existing services.",
+              m: 1
+            },
+            {
+              p: "Video consultations add flexibility in how and when owners can be seen, partly offsetting the slower emergency response.",
+              m: 1
+            },
+            {
               p: "Links the determinants to the results: falling quality and flexibility are likely causes of the weaker retention, market share and profit; high utilisation may be a cause, not a success.",
               m: 1
             },
@@ -2527,8 +2568,8 @@
               m: 1
             }
           ],
-          model: "Results. Financial performance was mixed. Revenue grew by 8.3%, from $9.12m to $9.88m, but operating profit fell from $1.37m to $1.28m and the margin from 15.0% to 13.0%, probably because of the two extra vets, the cost of replacing leavers and launching three new services. Competitive performance weakened. The regional market grew by 16.7% but Kestle grew by only 8.3%, so its market share fell from 20.0% to 18.6%, and client retention fell from 90.0% to 86.5%. Rivals are winning more of the new business and Kestle is keeping fewer of its own clients.\n\nDeterminants. Quality of service has worsened: complaints rose from 3.2 to 4.1 per 1,000 appointments, which is likely to be a cause of the lower retention. Flexibility has also slipped: the share of emergencies seen within the promised two hours fell from 97.6% to 94.0%, so the firm is breaking a key promise more often. Resource utilisation rose from 80.8% to 84.7% of vets' available hours. This looks efficient, but busier diaries leave less spare capacity for emergencies and help explain the vets' complaints of long hours; vet turnover rose from about 7% to about 19%, and losing experienced vets harms quality. Innovation is the bright spot: three new services earned 6% of revenue in their first year and set Kestle apart from its rivals.\n\nOverall, the determinants explain the results. Kestle is growing and innovating, but stretched vets are giving worse and slower service, and that is costing it clients and market share. It should recruit more vets or change rotas to reduce workloads, even at some cost to utilisation, to protect quality and its emergency promise.",
-          rev: []
+          model: "Results. Financial performance was mixed. Revenue grew by 8.3%, from $9.12m to $9.88m, but operating profit fell from $1.37m to $1.28m and the margin from 15.0% to 13.0%, probably because of the two extra vets, the cost of replacing leavers and launching three new services. Competitive performance weakened. The regional market grew by 16.7% but Kestle grew by only 8.3%, so its market share fell from 20.0% to 18.6%, and client retention fell from 90.0% to 86.5%. Rivals are winning more of the new business and Kestle is keeping fewer of its own clients.\n\nDeterminants. Quality of service has worsened: complaints rose from 3.2 to 4.1 per 1,000 appointments, which is likely to be a cause of the lower retention. Flexibility has also slipped: the share of emergencies seen within the promised two hours fell from 97.6% to 94.0%, so the firm is breaking a key promise more often. Resource utilisation rose from 83.6% to 87.4% of vets' available hours. This looks efficient, but busier diaries leave less spare capacity for emergencies and help explain the vets' complaints of long hours; vet turnover rose from about 7% to about 19%, and losing experienced vets harms quality. Innovation is the bright spot: three new services earned 6% of revenue in their first year and set Kestle apart from its rivals; without them revenue would have grown by under 2%.\n\nOverall, the determinants explain the results. Kestle is growing and innovating, but stretched vets are giving worse and slower service, and that is costing it clients and market share. It should recruit more vets or change rotas to reduce workloads, even at some cost to utilisation, to protect quality and its emergency promise.",
+          rev: ["solve", "fact"]
         },
         {
           id: "cr-e1-02-3", type: "write", marks: 5, diff: 2,
@@ -2539,11 +2580,11 @@
               m: 1
             },
             {
-              p: "Achievability: 15% revenue growth is almost twice the 8.3% achieved in 20X6, and the extra requirement to cut costs by 5% in every clinic at the same time makes it very unlikely; an unreachable target demotivates.",
+              p: "Achievability: 15% revenue growth is almost twice the 8.3% achieved in 20X6 (though the market grew 16.7%), and cutting costs by 5% in every clinic at the same time, with vets already stretched, makes it very unlikely; an unreachable target demotivates.",
               m: 1
             },
             {
-              p: "Equity: one group target for all ten clinics ignores differences between them (local competition, size, new services), so it is not equally fair to every manager.",
+              p: "Equity: one group target and the same 5% cost cut for all ten clinics ignore differences between them (local competition, size, costs already cut), so it is not equally fair to every manager.",
               m: 1
             },
             {
@@ -2555,7 +2596,7 @@
               m: 1
             },
             {
-              p: "Controllability: group revenue depends on all ten clinics, and a manager can be denied the bonus because another clinic misses its cost cut; each should be judged on their own clinic.",
+              p: "Controllability: managers control rotas, local marketing and running costs, but prices and services are set by the board and group revenue depends on all ten clinics; a manager can lose the bonus because another clinic misses its cost cut.",
               m: 1
             },
             {
@@ -2563,11 +2604,11 @@
               m: 1
             }
           ],
-          model: "Standards. The scheme fails on ownership, because the board set the target alone, so managers have no stake in it. It is also unlikely to be achievable: 15% revenue growth is nearly twice the 8.3% achieved in 20X6, and it must be met while every clinic cuts its costs by 5%. Nor is it equitable, since one group target ignores the different local conditions of the ten clinics.\n\nRewards. The board will explain the details only at the end of 20X7, so the scheme lacks clarity while managers are working. A bonus that looks out of reach and is poorly understood will not motivate, however generous. Most seriously, it fails controllability: a manager's bonus depends on group revenue and on every other clinic cutting costs, which no single manager controls. A better scheme would set each clinic's targets with its manager, include measures such as client retention and emergency response as well as revenue and costs, and be explained at the start of the year.",
-          rev: []
+          model: "Standards. The scheme fails on ownership, because the board set the target alone, so managers have no stake in it. It is also unlikely to be achievable: 15% revenue growth is nearly twice the 8.3% achieved in 20X6, and it must be met while every clinic cuts its costs by 5%. Nor is it equitable, since one group target ignores the different local conditions of the ten clinics.\n\nRewards. The board will explain the details only at the end of 20X7, so the scheme lacks clarity while managers are working. A bonus that looks out of reach and is poorly understood will not motivate, however generous. Most seriously, it fails controllability: managers control their clinic's running costs, but prices and services are set by the board, and a manager's bonus depends on group revenue and on every other clinic cutting costs, which no single manager controls. A better scheme would set each clinic's targets with its manager, include measures such as client retention and emergency response as well as revenue and costs, and be explained at the start of the year.",
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["fact"]
     }
   ]
 };

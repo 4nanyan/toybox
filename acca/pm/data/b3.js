@@ -55,7 +55,7 @@
       }
     },
     b3b: {
-      cap: "Life-cycle cost per unit",
+      cap: "Whole-life unit cost",
       tldr: "Add every cost over the product's whole life and divide by every unit expected to be sold; compare with lifetime revenue for profit.",
       icon: "coins",
       points: [

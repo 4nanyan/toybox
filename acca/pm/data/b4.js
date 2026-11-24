@@ -110,7 +110,7 @@
     },
     b4c: {
       cap: "Raising the TPAR",
-      tldr: "Raise the TPAR by raising price, cutting material cost, cutting factory costs or cutting bottleneck time per unit, mindful of the side effects.",
+      tldr: "The TPAR rises with a higher price or lower material cost, factory cost or bottleneck time; watch the side effects.",
       icon: "growth",
       points: [
         { h: "Four levers", t: "TPAR = (price − material) ÷ time per unit, all over factory cost ÷ hours. So it rises if the **price rises**, **material cost falls**, **time on the bottleneck falls** or **factory costs fall**." },
@@ -160,8 +160,8 @@
       }
     },
     b4d: {
-      cap: "Ranking at a bottleneck",
-      tldr: "With one bottleneck, rank products by throughput per bottleneck hour, meet demand in that order, and profit is throughput less factory costs.",
+      cap: "Bottleneck ranking",
+      tldr: "Rank products by throughput per bottleneck hour and meet demand in that order; profit is throughput less factory costs.",
       icon: "layers",
       points: [
         { h: "Rank by return per hour", t: "When one resource is the bottleneck, rank products by **throughput per bottleneck hour** (the return per factory hour). Ranking by TPAR gives the same order, as the cost per hour is the same for all." },
