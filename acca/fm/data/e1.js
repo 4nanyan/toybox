@@ -33,7 +33,7 @@
         { t: "Matching principle", d: "The rule that the length of a source of finance should match the length of time the money is needed." }
       ],
       example: {
-        scenario: "Brellick Co needs $240,000 for three months to build up inventory before its busy season, and nothing after. Its bank offers an overdraft at 10% a year on the balance drawn, or a one-year loan of $240,000 at 7%. Spare cash earns nothing.",
+        scenario: "Brelvex Co needs $240,000 for three months to build up inventory before its busy season, and nothing after. Its bank offers an overdraft at 10% a year on the balance drawn, or a one-year loan of $240,000 at 7%. Spare cash earns nothing.",
         steps: [
           "Overdraft: interest only while the money is drawn: $240,000 x 10% x 3/12 = $6,000.",
           "Loan: interest on the full sum for the year: $240,000 x 7% = $16,800, even though the money is idle for nine months.",
@@ -91,7 +91,7 @@
         { t: "Sale and leaseback", d: "Selling an asset, usually property, to a finance company and leasing it back at once, to raise cash while keeping its use." }
       ],
       example: {
-        scenario: "Lanfrey Co has issued convertible bonds trading at $121 per $100 nominal. Each $100 can be converted into 20 shares, now priced at $5.40.",
+        scenario: "Lanvexo Co has issued convertible bonds trading at $121 per $100 nominal. Each $100 can be converted into 20 shares, now priced at $5.40.",
         steps: [
           "Conversion value = 20 shares x $5.40 = $108 per $100 nominal.",
           "Conversion premium = market value - conversion value = $121 - $108 = $13 per $100.",
@@ -147,7 +147,7 @@
         { t: "Underwriting", d: "An agreement by financial institutions, for a fee, to buy any new shares that investors do not take up." }
       ],
       example: {
-        scenario: "Peverill Co has 12 million shares trading at $3.60 cum rights. It makes a 1 for 3 rights issue at $2.40. Asha holds 3,000 shares.",
+        scenario: "Pevraxa Co has 12 million shares trading at $3.60 cum rights. It makes a 1 for 3 rights issue at $2.40. Asha holds 3,000 shares.",
         steps: [
           "New shares = 12m ÷ 3 = 4m; cash raised = 4m x $2.40 = $9.6m.",
           "TERP = (3 x $3.60 + 1 x $2.40) ÷ 4 = $13.20 ÷ 4 = $3.30.",
@@ -205,10 +205,10 @@
         { t: "Sukuk", d: "Islamic certificates giving part-ownership of an asset, whose holders earn from what the asset produces." }
       ],
       example: {
-        scenario: "Hadrami Co, which follows Sharia principles, needs a delivery fleet, stock for its shops and money for a new joint project with a partner who will put in capital too.",
+        scenario: "Nuravex Co, which follows Sharia principles, needs a delivery fleet, stock for its shops and money for a new joint project with a partner who will put in capital too.",
         steps: [
-          "Fleet: an ijara. The financier buys the vans and rents them to Hadrami, keeping ownership and major maintenance.",
-          "Stock: a murabaha. The financier buys the stock and sells it to Hadrami at cost plus a mark-up agreed now, paid in 90 days.",
+          "Fleet: an ijara. The financier buys the vans and rents them to Nuravex, keeping ownership and major maintenance.",
+          "Stock: a murabaha. The financier buys the stock and sells it to Nuravex at cost plus a mark-up agreed now, paid in 90 days.",
           "Joint project: a musharaka. Both partners give capital; profits are shared as agreed, losses in proportion to capital.",
           "No contract pays interest: each return comes from a sale, a rental or a share of the project's results."
         ],
@@ -262,7 +262,7 @@
         { t: "Payout ratio", d: "Dividends as a percentage of earnings for the year." }
       ],
       example: {
-        scenario: "Osgarth Co earned $10m after tax and has 25m shares. Its projects with a positive NPV need $6.5m of equity this year. Last year's dividend was 16 cents a share.",
+        scenario: "Osvanta Co earned $10m after tax and has 25m shares. Its projects with a positive NPV need $6.5m of equity this year. Last year's dividend was 16 cents a share.",
         steps: [
           "Residual policy: dividend = $10m - $6.5m = $3.5m, or $3.5m ÷ 25m = 14 cents a share.",
           "Last year's 16 cents would cost $4m, leaving $6m, $0.5m short of what the projects need.",
@@ -289,7 +289,7 @@
     // e1a: short-term finance
     {
       id: "e1a-01", o: "e1a", type: "mc", marks: 2, diff: 1,
-      stem: "Fennimore Co, a toy retailer, needs extra cash each year from September to December to build up inventory before the festive season; the amount needed changes week by week. Which source of finance best suits this need?",
+      stem: "Fenwarix Co, a toy retailer, needs extra cash each year from September to December to build up inventory before the festive season; the amount needed changes week by week. Which source of finance best suits this need?",
       options: ["A five-year bank loan", "A bank overdraft", "An issue of preference shares", "A sale and leaseback of its warehouse"],
       answer: 1,
       wrong: { 0: "A long loan would charge interest all year on money needed for four months.", 2: "Permanent finance for a seasonal need breaks the matching principle and costs more.", 3: "This raises long-term cash and commits the firm to rentals for years." },
@@ -327,8 +327,8 @@
     },
     {
       id: "e1a-04", o: "e1a", type: "num", marks: 2, diff: 2,
-      table: { caption: "Corriton Co: cash needed next year", head: ["Months", "Amount needed"], rows: [["Months 1-4", "$300,000"], ["Months 5-12", "$100,000"]] },
-      stem: "Corriton Co will need the finance shown. Its bank offers an overdraft at 9% a year, charged on the balance drawn. What would the overdraft interest be for the year? Give your answer to the nearest $.",
+      table: { caption: "Corvena Co: cash needed next year", head: ["Months", "Amount needed"], rows: [["Months 1-4", "$300,000"], ["Months 5-12", "$100,000"]] },
+      stem: "Corvena Co will need the finance shown. Its bank offers an overdraft at 9% a year, charged on the balance drawn. What would the overdraft interest be for the year? Give your answer to the nearest $.",
       answer: { value: 15000, dp: 0, unit: "$" },
       steps: [
         "Months 1-4: $300,000 x 9% x 4/12 = $9,000.",
@@ -340,8 +340,8 @@
     },
     {
       id: "e1a-05", o: "e1a", type: "mc", marks: 2, diff: 3,
-      table: { caption: "Corriton Co: cash needed next year", head: ["Months", "Amount needed"], rows: [["Months 1-4", "$300,000"], ["Months 5-12", "$100,000"]] },
-      stem: "Instead of an overdraft, Corriton Co could take a one-year loan of $300,000 at 6% a year, interest on the full sum. Cash not needed would be deposited at 1% a year. What is the net interest cost of the loan for the year?",
+      table: { caption: "Corvena Co: cash needed next year", head: ["Months", "Amount needed"], rows: [["Months 1-4", "$300,000"], ["Months 5-12", "$100,000"]] },
+      stem: "Instead of an overdraft, Corvena Co could take a one-year loan of $300,000 at 6% a year, interest on the full sum. Cash not needed would be deposited at 1% a year. What is the net interest cost of the loan for the year?",
       options: ["$18,000", "$16,000", "$15,000", "$16,667"],
       answer: 3,
       wrong: { 0: "This ignores the interest earned on the $200,000 not needed in months 5-12.", 1: "This credits deposit interest on $200,000 for twelve months instead of eight.", 2: "This is the cost of the overdraft at 9%, not of the loan." },
@@ -350,16 +350,16 @@
     },
     {
       id: "e1a-06", o: "e1a", type: "mc", marks: 2, diff: 2,
-      stem: "Wenna, treasurer of Halbrook Co, suggests easing cash pressure by paying suppliers 30 days later than the agreed terms. No discounts are offered. What is the main cost of her plan?",
+      stem: "Wenna, treasurer of Halvix Co, suggests easing cash pressure by paying suppliers 30 days later than the agreed terms. No discounts are offered. What is the main cost of her plan?",
       options: [
-        "Interest charged by Halbrook's bank on the extra credit taken",
-        "Damage to supplier goodwill and to Halbrook's credit rating",
-        "A rise in Halbrook's cost of equity",
+        "Interest charged by Halvix's bank on the extra credit taken",
+        "Damage to supplier goodwill and to Halvix's credit rating",
+        "A rise in Halvix's cost of equity",
         "The loss of early settlement discounts"
       ],
       answer: 1,
       wrong: { 0: "The bank is not involved: the extra credit comes from suppliers.", 2: "Late payment to suppliers does not directly change shareholders' required return.", 3: "No discounts are offered, so none is lost." },
-      why: "Stretching trade credit beyond terms costs no interest, but suppliers may refuse credit, raise prices or give lower priority, and credit agencies may mark Halbrook down.",
+      why: "Stretching trade credit beyond terms costs no interest, but suppliers may refuse credit, raise prices or give lower priority, and credit agencies may mark Halvix down.",
       rev: []
     },
     {
@@ -387,12 +387,12 @@
     },
     {
       id: "e1a-09", o: "e1a", type: "mc", marks: 2, diff: 2,
-      stem: "Which of the following is NOT an advantage to Torvane Co of using an operating lease for photocopiers it will need for two years?",
+      stem: "Which of the following is NOT an advantage to Torvessa Co of using an operating lease for photocopiers it will need for two years?",
       options: [
         "It avoids a large payment at the start",
         "The lessor usually maintains the machines",
         "The risk of the machines going out of date stays with the lessor",
-        "Torvane gains legal ownership of the machines"
+        "Torvessa gains legal ownership of the machines"
       ],
       answer: 3,
       wrong: { 0: "Rentals spread the cost, so no large outlay is needed: an advantage.", 1: "Maintenance by the lessor is a common advantage of an operating lease.", 2: "A short lease returns the machines to the lessor, who bears obsolescence: an advantage." },
@@ -401,7 +401,7 @@
     },
     {
       id: "e1a-10", o: "e1a", type: "mc", marks: 2, diff: 2,
-      stem: "Drummond Co plans to fund a new factory, expected to earn cash over 20 years, with its bank overdraft. What is the main financial risk of this plan?",
+      stem: "Drumexa Co plans to fund a new factory, expected to earn cash over 20 years, with its bank overdraft. What is the main financial risk of this plan?",
       options: [
         "Interest on the overdraft cannot be deducted for tax",
         "The bank could demand repayment before the factory earns the cash",
@@ -415,7 +415,7 @@
     },
     {
       id: "e1a-11", o: "e1a", type: "mr", marks: 2, diff: 2,
-      stem: "Selby, owner of Gartree Co, needs $40,000 to buy a delivery van to be used for three years. Which TWO of the following are reasons to use a three-year loan rather than an overdraft?",
+      stem: "Tobias, owner of Garvizo Co, needs $40,000 to buy a delivery van to be used for three years. Which TWO of the following are reasons to use a three-year loan rather than an overdraft?",
       options: [
         "The finance cannot be withdrawn while the loan terms are kept",
         "The loan charges interest only on the amount in use",
@@ -430,7 +430,7 @@
     },
     {
       id: "e1a-12", o: "e1a", type: "match", marks: 2, diff: 2,
-      stem: "Match each need of Pelham Co to the source of short-term finance that best suits it.",
+      stem: "Match each need of Pelvoro Co to the source of short-term finance that best suits it.",
       rows: [
         "Materials from a supplier that allows 45 days to pay",
         "Cash that is needed in some weeks and not in others",
@@ -457,7 +457,7 @@
     },
     {
       id: "e1a-14", o: "e1a", type: "mc", marks: 2, diff: 2,
-      stem: "Over the last two years Kestwell Co's overdraft has never fallen below $150,000, although it has risen as high as $260,000. What would its bank most likely advise?",
+      stem: "Over the last two years Kestora Co's overdraft has never fallen below $150,000, although it has risen as high as $260,000. What would its bank most likely advise?",
       options: [
         "Repay the overdraft in full from trade credit",
         "Replace the whole overdraft with a share issue",
@@ -487,7 +487,7 @@
     // e1b: long-term finance
     {
       id: "e1b-01", o: "e1b", type: "mc", marks: 2, diff: 2,
-      stem: "Varrick Co can raise $10m by issuing 7% preference shares or 7% loan notes. Why would the preference shares cost Varrick more after tax?",
+      stem: "Varnexa Co can raise $10m by issuing 7% preference shares or 7% loan notes. Why would the preference shares cost Varnexa more after tax?",
       options: [
         "Preference dividends must be paid even when there are no profits",
         "Preference dividends are not deductible for tax, unlike interest",
@@ -530,7 +530,7 @@
     },
     {
       id: "e1b-04", o: "e1b", type: "mc", marks: 2, diff: 2,
-      stem: "Lorimer Bank lends to Ashgrove Co with security over Ashgrove's inventory and receivables, which Ashgrove may keep trading in the normal course of business. What kind of security is this?",
+      stem: "Lorvane Bank lends to Ashvira Co with security over Ashvira's inventory and receivables, which Ashvira may keep trading in the normal course of business. What kind of security is this?",
       options: ["A fixed charge", "A floating charge", "A restrictive covenant", "A personal guarantee"],
       answer: 1,
       wrong: { 0: "A fixed charge is over a named asset, which cannot be sold without consent.", 2: "A covenant is a condition limiting the borrower, not security over assets.", 3: "A personal guarantee is a promise by a person, such as a director, not a charge on the firm's assets." },
@@ -539,7 +539,7 @@
     },
     {
       id: "e1b-05", o: "e1b", type: "mc", marks: 2, diff: 1,
-      stem: "A loan agreement says that Bramwell Co must keep its interest cover above 4 times and may not pay dividends above half of its profit after tax. What are these terms called?",
+      stem: "A loan agreement says that Bramzo Co must keep its interest cover above 4 times and may not pay dividends above half of its profit after tax. What are these terms called?",
       options: ["Covenants", "Fixed charges", "Warrants", "Pre-emption rights"],
       answer: 0,
       wrong: { 1: "A fixed charge is security over a named asset.", 2: "A warrant is a right to buy shares.", 3: "Pre-emption rights belong to shareholders, in new share issues." },
@@ -548,9 +548,9 @@
     },
     {
       id: "e1b-06", o: "e1b", type: "mc", marks: 2, diff: 2,
-      stem: "Imara founded Quillon Ltd, a fast-growing software company. Banks will not lend more because Quillon has few tangible assets. A venture capital firm offers $5m for a 30% stake. What will the venture capitalist most likely require?",
+      stem: "Imara founded Quintevo Ltd, a fast-growing software company. Banks will not lend more because Quintevo has few tangible assets. A venture capital firm offers $5m for a 30% stake. What will the venture capitalist most likely require?",
       options: [
-        "A fixed interest rate and security over all of Quillon's assets",
+        "A fixed interest rate and security over all of Quintevo's assets",
         "A seat on the board and a planned exit within a few years",
         "A guarantee that dividends will be paid every year",
         "Imara's agreement never to list the company"
@@ -562,21 +562,21 @@
     },
     {
       id: "e1b-07", o: "e1b", type: "mc", marks: 2, diff: 3,
-      stem: "Pinnock Co owns its head office outright and needs $8m for expansion. It is considering a sale and leaseback of the office. Which of the following is a drawback of doing so?",
+      stem: "Pinvella Co owns its head office outright and needs $8m for expansion. It is considering a sale and leaseback of the office. Which of the following is a drawback of doing so?",
       options: [
-        "Pinnock loses any future rise in the value of the property",
-        "Pinnock must move out of the office as soon as the sale completes",
-        "Pinnock's shareholders' control is diluted",
+        "Pinvella loses any future rise in the value of the property",
+        "Pinvella must move out of the office as soon as the sale completes",
+        "Pinvella's shareholders' control is diluted",
         "The cash raised is limited to the property's book value"
       ],
       answer: 0,
-      wrong: { 1: "Leasing the property back lets Pinnock keep using it.", 2: "No shares are issued, so control does not change.", 3: "The property is sold at market value, which may exceed book value." },
-      why: "Sale and leaseback raises cash while keeping use of the building, but the buyer gains any later rise in value, and Pinnock takes on rentals for many years.",
+      wrong: { 1: "Leasing the property back lets Pinvella keep using it.", 2: "No shares are issued, so control does not change.", 3: "The property is sold at market value, which may exceed book value." },
+      why: "Sale and leaseback raises cash while keeping use of the building, but the buyer gains any later rise in value, and Pinvella takes on rentals for many years.",
       rev: []
     },
     {
       id: "e1b-08", o: "e1b", type: "num", marks: 2, diff: 2,
-      stem: "Halvard Co's convertible bonds trade at $118 per $100 nominal. Each $100 nominal may be converted into 25 ordinary shares, which now trade at $4.20. What is the conversion premium per $100 nominal? Give your answer to the nearest cent.",
+      stem: "Halzeno Co's convertible bonds trade at $118 per $100 nominal. Each $100 nominal may be converted into 25 ordinary shares, which now trade at $4.20. What is the conversion premium per $100 nominal? Give your answer to the nearest cent.",
       answer: { value: 13, dp: 2, unit: "$" },
       steps: [
         "Conversion value = 25 x $4.20 = $105.00.",
@@ -596,7 +596,7 @@
     },
     {
       id: "e1b-10", o: "e1b", type: "mc", marks: 2, diff: 2,
-      stem: "Dunmere Co, based in Country A whose currency is the A$, issues bonds denominated in dollars to investors in several countries outside the United States. What are these bonds called?",
+      stem: "Dunquella Co, based in Country A whose currency is the A$, issues bonds denominated in dollars to investors in several countries outside the United States. What are these bonds called?",
       options: ["Deep discount bonds", "Eurobonds", "Convertible bonds", "Preference shares"],
       answer: 1,
       wrong: { 0: "A deep discount bond is defined by its issue price, not its currency or market.", 2: "Nothing suggests the bonds can be turned into shares.", 3: "Preference shares are equity, not bonds." },
@@ -619,7 +619,7 @@
     },
     {
       id: "e1b-12", o: "e1b", type: "num", marks: 2, diff: 2,
-      stem: "Rosedale Co issued $20m of bonds in units of $100 nominal, each unit carrying 5 warrants. Each warrant gives the right to buy one new share at $4.00. If every warrant is exercised, how much new cash will Rosedale receive? Give your answer in $ million, to one decimal place.",
+      stem: "Rozenta Co issued $20m of bonds in units of $100 nominal, each unit carrying 5 warrants. Each warrant gives the right to buy one new share at $4.00. If every warrant is exercised, how much new cash will Rozenta receive? Give your answer in $ million, to one decimal place.",
       answer: { value: 4, dp: 1, unit: "$m" },
       steps: [
         "Number of bond units = $20m ÷ $100 = 200,000.",
@@ -645,7 +645,7 @@
     },
     {
       id: "e1b-14", o: "e1b", type: "mc", marks: 2, diff: 1,
-      stem: "Tallis Co is buying machinery with a working life of 15 years. Under the matching principle, how should it be financed?",
+      stem: "Talvori Co is buying machinery with a working life of 15 years. Under the matching principle, how should it be financed?",
       options: [
         "With an overdraft, as it is the most flexible",
         "With trade credit from the machinery supplier",
@@ -653,13 +653,13 @@
         "With a three-month loan, renewed when due"
       ],
       answer: 2,
-      wrong: { 0: "An overdraft is repayable on demand: a mismatch for a 15-year asset.", 1: "Trade credit lasts weeks, not years.", 3: "Renewing short loans exposes Tallis to refinancing risk for 15 years." },
+      wrong: { 0: "An overdraft is repayable on demand: a mismatch for a 15-year asset.", 1: "Trade credit lasts weeks, not years.", 3: "Renewing short loans exposes Talvori to refinancing risk for 15 years." },
       why: "Long-term assets should be funded by long-term finance, so the money is not called back before the asset has earned it.",
       rev: []
     },
     {
       id: "e1b-15", o: "e1b", type: "mc", marks: 2, diff: 3,
-      stem: "Callow Co issues a zero coupon bond at $68 that will be redeemed at $100 in eight years. Which is true of this bond from Callow's point of view?",
+      stem: "Calzira Co issues a zero coupon bond at $68 that will be redeemed at $100 in eight years. Which is true of this bond from Calzira's point of view?",
       options: [
         "It needs cash each year to pay interest to the bondholders",
         "It needs no cash until a large payment at redemption",
@@ -668,14 +668,14 @@
       ],
       answer: 1,
       wrong: { 0: "A zero coupon bond pays no interest.", 2: "Exchange for shares is a feature of a convertible.", 3: "A right to buy shares is a warrant." },
-      why: "All the investor's return is the gain from $68 to $100, so Callow pays nothing until year 8, which eases cash flow now but needs planning for redemption.",
+      why: "All the investor's return is the gain from $68 to $100, so Calzira pays nothing until year 8, which eases cash flow now but needs planning for redemption.",
       rev: []
     },
 
     // e1c: raising equity
     {
       id: "e1c-01", o: "e1c", type: "num", marks: 2, diff: 1,
-      stem: "Calvenor Co has 4 million shares trading at $5.40 cum rights. It makes a 1 for 4 rights issue at $4.20 a share. What is the theoretical ex-rights price? Give your answer in $, to two decimal places.",
+      stem: "Calbrixa Co has 4 million shares trading at $5.40 cum rights. It makes a 1 for 4 rights issue at $4.20 a share. What is the theoretical ex-rights price? Give your answer in $, to two decimal places.",
       answer: { value: 5.16, dp: 2, unit: "$" },
       steps: [
         "Value of 4 existing shares = 4 x $5.40 = $21.60.",
@@ -687,7 +687,7 @@
     },
     {
       id: "e1c-02", o: "e1c", type: "mc", marks: 2, diff: 2,
-      stem: "Calvenor Co's shares trade at $5.40 cum rights before a 1 for 4 rights issue at $4.20, giving a theoretical ex-rights price of $5.16. What is the theoretical value of the rights attached to each existing share?",
+      stem: "Calbrixa Co's shares trade at $5.40 cum rights before a 1 for 4 rights issue at $4.20, giving a theoretical ex-rights price of $5.16. What is the theoretical value of the rights attached to each existing share?",
       options: ["$0.96", "$1.20", "$0.24", "$0.30"],
       answer: 2,
       wrong: { 0: "$0.96 is the value of the right to buy one new share; four existing shares carry it.", 1: "This uses the cum-rights price instead of TERP.", 3: "This divides the cum-rights price less the issue price by 4, instead of using TERP." },
@@ -696,7 +696,7 @@
     },
     {
       id: "e1c-03", o: "e1c", type: "mc", marks: 2, diff: 2,
-      stem: "Bryony holds 3,000 shares in Melcote Co, trading at $3.20 cum rights. Melcote makes a 1 for 3 rights issue at $2.00. If Bryony neither takes up nor sells her rights, by how much does her wealth change, in theory?",
+      stem: "Bryony holds 3,000 shares in Melzora Co, trading at $3.20 cum rights. Melzora makes a 1 for 3 rights issue at $2.00. If Bryony neither takes up nor sells her rights, by how much does her wealth change, in theory?",
       options: ["No change", "$900 fall", "$1,200 fall", "$2,000 fall"],
       answer: 1,
       wrong: { 0: "Wealth is kept only if she takes up or sells the rights; doing nothing loses their value.", 2: "This uses the cum-rights price less the issue price, not TERP less the issue price, for each of her 1,000 rights.", 3: "$2,000 is what taking up the rights would cost her, not a loss." },
@@ -705,7 +705,7 @@
     },
     {
       id: "e1c-04", o: "e1c", type: "num", marks: 2, diff: 2,
-      stem: "Stannard Co has 8 million shares and plans a 1 for 4 rights issue. It needs $5.0m after issue costs of $0.2m. At what price must the new shares be issued? Give your answer in $, to two decimal places.",
+      stem: "Stanexo Co has 8 million shares and plans a 1 for 4 rights issue. It needs $5.0m after issue costs of $0.2m. At what price must the new shares be issued? Give your answer in $, to two decimal places.",
       answer: { value: 2.6, dp: 2, unit: "$" },
       steps: [
         "New shares = 8m ÷ 4 = 2m.",
@@ -717,7 +717,7 @@
     },
     {
       id: "e1c-05", o: "e1c", type: "mc", marks: 2, diff: 3,
-      stem: "Ferrand Co has 20 million shares trading at $4.00 cum rights. It makes a 1 for 4 rights issue at $3.20 and will invest the cash in a project with an NPV of $5m, which the market had not expected. What will the share price be after the issue, in theory?",
+      stem: "Ferzalo Co has 20 million shares trading at $4.00 cum rights. It makes a 1 for 4 rights issue at $3.20 and will invest the cash in a project with an NPV of $5m, which the market had not expected. What will the share price be after the issue, in theory?",
       options: ["$3.84", "$4.04", "$4.25", "$3.40"],
       answer: 1,
       wrong: { 0: "This is the plain TERP, ignoring the project's NPV.", 2: "This adds the NPV to the old value but ignores the new shares and cash.", 3: "This ignores the $16m of cash raised." },
@@ -726,7 +726,7 @@
     },
     {
       id: "e1c-06", o: "e1c", type: "num", marks: 2, diff: 3,
-      stem: "Orrin Co's shares trade at $6.00 cum rights. After a 1 for 2 rights issue, the theoretical ex-rights price is $5.60. At what price were the new shares issued? Give your answer in $, to two decimal places.",
+      stem: "Orvexa Co's shares trade at $6.00 cum rights. After a 1 for 2 rights issue, the theoretical ex-rights price is $5.60. At what price were the new shares issued? Give your answer in $, to two decimal places.",
       answer: { value: 4.8, dp: 2, unit: "$" },
       steps: [
         "TERP x 3 shares = 2 x $6.00 + issue price.",
@@ -752,7 +752,7 @@
     },
     {
       id: "e1c-08", o: "e1c", type: "mc", marks: 2, diff: 1,
-      stem: "Gideon owns 12% of Wraxall Co. He wants any new shares to be offered to him first, so that he can keep his 12%. Which right protects him?",
+      stem: "Gideon owns 12% of Vraxel Co. He wants any new shares to be offered to him first, so that he can keep his 12%. Which right protects him?",
       options: ["The right to a dividend", "Pre-emption rights", "A floating charge", "A conversion right"],
       answer: 1,
       wrong: { 0: "A dividend right is about income, not new issues.", 2: "A floating charge is a lender's security.", 3: "A conversion right belongs to holders of convertibles." },
@@ -789,7 +789,7 @@
     },
     {
       id: "e1c-11", o: "e1c", type: "mr", marks: 2, diff: 2,
-      stem: "The Okafor family owns all of Brennick Co and is considering a stock exchange listing. Which TWO of the following are reasons to list?",
+      stem: "The Okafor family owns all of Brenzia Co and is considering a stock exchange listing. Which TWO of the following are reasons to list?",
       options: [
         "It gives access to a wider pool of equity finance",
         "It ensures the family keeps control",
@@ -804,7 +804,7 @@
     },
     {
       id: "e1c-12", o: "e1c", type: "mc", marks: 2, diff: 2,
-      stem: "Dalwyn Co plans a rights issue at a small discount to the market price. Its finance director fears the share price might fall below the issue price before the offer closes. What would protect Dalwyn from being left short of cash?",
+      stem: "Dalvoro Co plans a rights issue at a small discount to the market price. Its finance director fears the share price might fall below the issue price before the offer closes. What would protect Dalvoro from being left short of cash?",
       options: ["Underwriting the issue", "Making a scrip issue", "Listing by introduction", "Paying a special dividend"],
       answer: 0,
       wrong: { 1: "A scrip issue gives free shares and raises no cash.", 2: "An introduction lists existing shares and raises no cash.", 3: "A special dividend pays cash out." },
@@ -822,7 +822,7 @@
     },
     {
       id: "e1c-14", o: "e1c", type: "mc", marks: 2, diff: 2,
-      stem: "Harlow Co has 20 million shares trading at $3.00 and needs $12m after issue costs of $0.48m. It will make a rights issue at $2.40. How many new shares must it issue?",
+      stem: "Harvexa Co has 20 million shares trading at $3.00 and needs $12m after issue costs of $0.48m. It will make a rights issue at $2.40. How many new shares must it issue?",
       options: ["5.2 million", "5.0 million", "4.8 million", "4.16 million"],
       answer: 0,
       wrong: { 1: "This ignores the issue costs, which must be raised as well.", 2: "This deducts the issue costs from the amount needed instead of adding them.", 3: "This uses the market price of $3.00 instead of the issue price." },
@@ -870,7 +870,7 @@
     },
     {
       id: "e1d-03", o: "e1d", type: "mc", marks: 2, diff: 2,
-      stem: "Zaid's company needs machinery. Al-Noor Bank buys the machinery for $200,000 and sells it at once to the company for $216,000, payable in 12 monthly instalments. Which contract is this?",
+      stem: "Zaid's company needs machinery. Darvali Bank buys the machinery for $200,000 and sells it at once to the company for $216,000, payable in 12 monthly instalments. Which contract is this?",
       options: ["Ijara", "Murabaha", "Mudaraba", "Musharaka"],
       answer: 1,
       wrong: { 0: "In ijara the bank keeps ownership and rents the asset.", 2: "Mudaraba is a profit-sharing venture, not a sale.", 3: "Musharaka is a partnership in which all parties give capital." },
@@ -879,7 +879,7 @@
     },
     {
       id: "e1d-04", o: "e1d", type: "mc", marks: 2, diff: 2,
-      stem: "Rahmat Co uses a crane owned by its Islamic bank, paying a monthly rental. The bank remains the owner and is responsible for major repairs and insurance. Which contract is this?",
+      stem: "Razeva Co uses a crane owned by its Islamic bank, paying a monthly rental. The bank remains the owner and is responsible for major repairs and insurance. Which contract is this?",
       options: ["Sukuk", "Musharaka", "Ijara", "Murabaha"],
       answer: 2,
       wrong: { 0: "Sukuk are certificates of asset ownership held by investors.", 1: "Musharaka is a partnership with shared capital.", 3: "In murabaha ownership passes to the buyer." },
@@ -986,7 +986,7 @@
     },
     {
       id: "e1d-13", o: "e1d", type: "mc", marks: 2, diff: 2,
-      stem: "Bakri Co and an investor each contribute capital to a new factory and both take part in running it, sharing profits 60:40. Which contract is this, and which conventional finance does it most resemble?",
+      stem: "Baqiro Co and an investor each contribute capital to a new factory and both take part in running it, sharing profits 60:40. Which contract is this, and which conventional finance does it most resemble?",
       options: [
         "Mudaraba, like equity",
         "Musharaka, like venture capital",
@@ -1030,7 +1030,7 @@
     // e1e: internal finance and dividend policy
     {
       id: "e1e-01", o: "e1e", type: "mc", marks: 2, diff: 2,
-      stem: "Thornbury Co follows a residual dividend policy. It earned $8m after tax and has positive-NPV projects costing $6m, to be financed 25% by new debt and the rest by retained earnings. What dividend should it pay?",
+      stem: "Thornexa Co follows a residual dividend policy. It earned $8m after tax and has positive-NPV projects costing $6m, to be financed 25% by new debt and the rest by retained earnings. What dividend should it pay?",
       options: ["$2.0m", "$3.5m", "$4.5m", "$8.0m"],
       answer: 1,
       wrong: { 0: "This ignores the $1.5m of the projects funded by debt.", 2: "This is the equity the projects need, not what is left over.", 3: "Paying out all earnings would leave the projects unfunded." },
@@ -1039,7 +1039,7 @@
     },
     {
       id: "e1e-02", o: "e1e", type: "num", marks: 2, diff: 1,
-      stem: "Kinloch Co pays out 40% of its earnings as dividends. This year it earned $6m after tax and has 20 million shares. What dividend per share will it pay? Give your answer in cents, to the nearest cent.",
+      stem: "Kinvora Co pays out 40% of its earnings as dividends. This year it earned $6m after tax and has 20 million shares. What dividend per share will it pay? Give your answer in cents, to the nearest cent.",
       answer: { value: 12, dp: 0, unit: "cents" },
       steps: [
         "Total dividend = $6m x 40% = $2.4m.",
@@ -1050,7 +1050,7 @@
     },
     {
       id: "e1e-03", o: "e1e", type: "num", marks: 2, diff: 3,
-      stem: "Ellery Co has 60 million shares and earnings after tax of $12m. It plans to buy back 6 million shares at $3.00 each, using cash that now earns 2% a year after tax. What will earnings per share be after the buyback? Give your answer in cents, to two decimal places.",
+      stem: "Elvaro Co has 60 million shares and earnings after tax of $12m. It plans to buy back 6 million shares at $3.00 each, using cash that now earns 2% a year after tax. What will earnings per share be after the buyback? Give your answer in cents, to two decimal places.",
       answer: { value: 21.56, dp: 2, unit: "cents" },
       steps: [
         "Cash used = 6m x $3.00 = $18m.",
@@ -1063,7 +1063,7 @@
     },
     {
       id: "e1e-04", o: "e1e", type: "mc", marks: 2, diff: 2,
-      stem: "Ravenscar Co declares a dividend of 20 cents a share and offers a scrip alternative, with new shares valued at $4.00 each. Lena holds 3,000 shares and takes the scrip. How many new shares does she receive?",
+      stem: "Ravexa Co declares a dividend of 20 cents a share and offers a scrip alternative, with new shares valued at $4.00 each. Lena holds 3,000 shares and takes the scrip. How many new shares does she receive?",
       options: ["600", "120", "150", "750"],
       answer: 2,
       wrong: { 0: "This is her cash dividend in dollars, not a number of shares.", 1: "This values the dividend at 16 cents a share instead of 20 cents.", 3: "This divides her shares by the $4.00 price, leaving out the dividend per share." },
@@ -1072,8 +1072,8 @@
     },
     {
       id: "e1e-05", o: "e1e", type: "mc", marks: 2, diff: 3,
-      table: { caption: "Westcott Co: equity", head: ["Item", "$m"], rows: [["Share capital", "10.0"], ["Share premium", "2.0"], ["Revaluation surplus (unrealised)", "1.5"], ["Retained earnings (all realised)", "4.2"]] },
-      stem: "From the extract shown, what is the most Westcott Co may legally pay as a dividend?",
+      table: { caption: "Wescora Co: equity", head: ["Item", "$m"], rows: [["Share capital", "10.0"], ["Share premium", "2.0"], ["Revaluation surplus (unrealised)", "1.5"], ["Retained earnings (all realised)", "4.2"]] },
+      stem: "From the extract shown, what is the most Wescora Co may legally pay as a dividend?",
       options: ["$4.2m", "$5.7m", "$6.2m", "$17.7m"],
       answer: 0,
       wrong: { 1: "This adds the revaluation surplus, which is unrealised.", 2: "This adds share premium, which is not distributable.", 3: "This is total equity, most of which is capital." },
@@ -1096,7 +1096,7 @@
     },
     {
       id: "e1e-07", o: "e1e", type: "mr", marks: 2, diff: 2,
-      stem: "Imogen, finance director of Harcastle Co, wants to raise the dividend sharply. Which TWO of the following could stop her in practice?",
+      stem: "Imogen, finance director of Harzeni Co, wants to raise the dividend sharply. Which TWO of the following could stop her in practice?",
       options: [
         "A loan covenant capping dividends at half of profit",
         "The cash balance needed to pay the dividend",
@@ -1111,7 +1111,7 @@
     },
     {
       id: "e1e-08", o: "e1e", type: "mc", marks: 2, diff: 2,
-      stem: "Amberley Co cuts its dividend for the first time in 15 years to fund a new project, and its share price falls 12% that day. Which idea best explains the fall?",
+      stem: "Ambrovic Co cuts its dividend for the first time in 15 years to fund a new project, and its share price falls 12% that day. Which idea best explains the fall?",
       options: ["The clientele effect", "Signalling", "Dividend irrelevance", "The residual theory"],
       answer: 1,
       wrong: { 0: "The clientele effect is about investors choosing firms by policy; it does not explain an immediate fall on news.", 2: "Irrelevance predicts no effect on value.", 3: "The residual theory suggests the cut is sensible, not that the price should fall." },
@@ -1120,7 +1120,7 @@
     },
     {
       id: "e1e-09", o: "e1e", type: "mc", marks: 2, diff: 2,
-      stem: "Retired investors hold shares in Saxby Co for its high, steady dividends. Saxby switches to paying no dividend and reinvesting everything. Many of these investors sell and are replaced by investors seeking growth. What is this an example of?",
+      stem: "Retired investors hold shares in Saxilo Co for its high, steady dividends. Saxilo switches to paying no dividend and reinvesting everything. Many of these investors sell and are replaced by investors seeking growth. What is this an example of?",
       options: ["Signalling", "The clientele effect", "Home-made dividends", "A scrip dividend"],
       answer: 1,
       wrong: { 0: "Signalling is about the news in a change, not who holds the shares.", 2: "Home-made dividends mean selling shares for income; here investors switch companies.", 3: "No shares are given in place of a dividend." },
@@ -1151,7 +1151,7 @@
     },
     {
       id: "e1e-12", o: "e1e", type: "num", marks: 2, diff: 2,
-      stem: "Morvaine Co has annual credit sales of $36.5m, all on credit and spread evenly over a 365-day year. It plans to cut its average collection period from 50 days to 40 days. How much cash will this release? Give your answer to the nearest $.",
+      stem: "Morvexa Co has annual credit sales of $36.5m, all on credit and spread evenly over a 365-day year. It plans to cut its average collection period from 50 days to 40 days. How much cash will this release? Give your answer to the nearest $.",
       answer: { value: 1000000, dp: 0, unit: "$" },
       steps: [
         "Sales per day = $36.5m ÷ 365 = $100,000.",
@@ -1177,7 +1177,7 @@
     },
     {
       id: "e1e-14", o: "e1e", type: "num", marks: 2, diff: 1,
-      stem: "Pelling Co earned $9m after tax this year, has 30 million shares and will pay total dividends of $3.6m. What is its dividend cover? Give your answer to one decimal place.",
+      stem: "Pelzaro Co earned $9m after tax this year, has 30 million shares and will pay total dividends of $3.6m. What is its dividend cover? Give your answer to one decimal place.",
       answer: { value: 2.5, dp: 1, unit: "times" },
       steps: [
         "EPS = $9m ÷ 30m = 30 cents; DPS = $3.6m ÷ 30m = 12 cents.",
@@ -1204,12 +1204,12 @@
   mtq: [
     {
       id: "mtq-e1-01", area: "e", o: ["e1c", "e1e"],
-      scenario: "Wrenfield Co is a listed company with 50 million shares, trading at $2.80. It earned $10m after tax last year and paid a dividend of 12 cents a share. Its board has identified projects with a positive NPV that need $8m of new equity this year. Directors are discussing three ways to fund them: keep more of this year's earnings, which are expected to be $10m again; offer shareholders a scrip dividend; or raise new shares. Its main loan agreement requires that dividends do not exceed 60% of profit after tax. Some directors fear that a lower dividend would upset the pension funds that hold most of the shares.",
-      table: { caption: "Wrenfield Co: key figures", head: ["Item", "Amount"], rows: [["Shares in issue", "50 million"], ["Share price", "$2.80"], ["Expected profit after tax this year", "$10m"], ["Dividend last year", "12 cents a share"], ["New equity needed", "$8m"], ["Covenant: maximum dividend", "60% of profit after tax"]] },
+      scenario: "Wrenzola Co is a listed company with 50 million shares, trading at $2.80. It earned $10m after tax last year and paid a dividend of 12 cents a share. Its board has identified projects with a positive NPV that need $8m of new equity this year. Directors are discussing three ways to fund them: keep more of this year's earnings, which are expected to be $10m again; offer shareholders a scrip dividend; or raise new shares. Its main loan agreement requires that dividends do not exceed 60% of profit after tax. Some directors fear that a lower dividend would upset the pension funds that hold most of the shares.",
+      table: { caption: "Wrenzola Co: key figures", head: ["Item", "Amount"], rows: [["Shares in issue", "50 million"], ["Share price", "$2.80"], ["Expected profit after tax this year", "$10m"], ["Dividend last year", "12 cents a share"], ["New equity needed", "$8m"], ["Covenant: maximum dividend", "60% of profit after tax"]] },
       items: [
         {
           id: "mtq-e1-01-1", type: "mc", marks: 2, diff: 1,
-          stem: "If Wrenfield follows a residual dividend policy this year, what dividend per share will it pay?",
+          stem: "If Wrenzola follows a residual dividend policy this year, what dividend per share will it pay?",
           options: ["12 cents", "4 cents", "16 cents", "20 cents"],
           answer: 1,
           wrong: { 0: "This keeps last year's dividend, which leaves the projects $4m short.", 2: "This divides the equity needed, not what is left, by the shares.", 3: "This pays out all earnings, leaving nothing for the projects." },
@@ -1218,7 +1218,7 @@
         },
         {
           id: "mtq-e1-01-2", type: "num", marks: 2, diff: 2,
-          stem: "What is the highest dividend per share the loan covenant allows Wrenfield to pay this year? Give your answer in cents, to the nearest cent.",
+          stem: "What is the highest dividend per share the loan covenant allows Wrenzola to pay this year? Give your answer in cents, to the nearest cent.",
           answer: { value: 12, dp: 0, unit: "cents" },
           steps: [
             "Maximum total dividend = 60% x $10m = $6m.",
@@ -1229,7 +1229,7 @@
         },
         {
           id: "mtq-e1-01-3", type: "num", marks: 2, diff: 2,
-          stem: "Wrenfield declares a 12-cent dividend with a scrip alternative, new shares valued at the current share price. If holders of 40% of the shares take the scrip, how many new shares will be issued? Give your answer to the nearest whole share.",
+          stem: "Wrenzola declares a 12-cent dividend with a scrip alternative, new shares valued at the current share price. If holders of 40% of the shares take the scrip, how many new shares will be issued? Give your answer to the nearest whole share.",
           answer: { value: 857143, dp: 0, unit: "shares" },
           steps: [
             "Shares whose holders take scrip = 50m x 40% = 20m.",
@@ -1241,12 +1241,12 @@
         },
         {
           id: "mtq-e1-01-4", type: "match", marks: 2, diff: 2,
-          stem: "Are the following statements about Wrenfield's choices true or false?",
+          stem: "Are the following statements about Wrenzola's choices true or false?",
           rows: [
             "Cutting the dividend to fund the projects avoids issue costs.",
             "A cut in the dividend may be read by the market as bad news.",
-            "Retained earnings cost Wrenfield nothing because no cash leaves the firm.",
-            "Under Modigliani and Miller's view, the dividend decision would change Wrenfield's value."
+            "Retained earnings cost Wrenzola nothing because no cash leaves the firm.",
+            "Under Modigliani and Miller's view, the dividend decision would change Wrenzola's value."
           ],
           cols: ["True", "False"],
           answer: [0, 0, 1, 1],
@@ -1255,7 +1255,7 @@
         },
         {
           id: "mtq-e1-01-5", type: "mr", marks: 2, diff: 2,
-          stem: "If Wrenfield raises the $8m by issuing new shares instead, which TWO of the following are true of a rights issue compared with a placing?",
+          stem: "If Wrenzola raises the $8m by issuing new shares instead, which TWO of the following are true of a rights issue compared with a placing?",
           options: [
             "Existing holders can keep their share of control",
             "It is usually quicker and cheaper",
@@ -1275,8 +1275,8 @@
   cr: [
     {
       id: "cr-e1-01", area: "e", o: ["e1b", "e1c"],
-      scenario: "Tarnwick Co is a listed manufacturer of commercial refrigeration units. It has 24 million ordinary shares in issue, trading at $4.80 each cum rights, and $30m of 6% loan notes, redeemable in eight years. The directors want to raise $18m to build a second factory, which is expected to add $2.5m a year to operating profit from next year. They are considering two ways of raising the money. Option 1 is a 1 for 4 rights issue at $3.00 a share, which would be underwritten. Option 2 is a new issue of $18m of 7% loan notes, redeemable in ten years, secured on the new factory. The company pays tax at 25%. The existing loan notes carry a covenant that interest cover, measured as operating profit divided by interest, must not fall below 4 times. The company's main shareholders are pension funds and the founding family, which owns 30% of the shares and has said it does not wish to see its stake diluted. Tarnwick's sector has an average gearing (book value of debt to book value of equity) of about 60%. Analysts expect sales of refrigeration units to grow, but the sector's profits have swung widely over the last decade with the price of steel. Tarnwick has paid a dividend of 20 cents a share for each of the last three years, and the pension funds value this steady income. The rights issue would take about two months to complete; the loan notes could be arranged in about one month. Ellis Varga, a private investor, owns 10,000 Tarnwick shares and has $7,500 in cash, and has asked how a rights issue would affect him.",
-      table: { caption: "Tarnwick Co: figures for the year just ended", head: ["Item", "$m"], rows: [["Operating profit", "16.0"], ["Interest on 6% loan notes", "1.8"], ["Profit before tax", "14.2"], ["Tax at 25%", "3.55"], ["Profit after tax", "10.65"], ["Book value of equity", "60.0"], ["Book value of debt", "30.0"]] },
+      scenario: "Tarnexa Co is a listed manufacturer of commercial refrigeration units. It has 24 million ordinary shares in issue, trading at $4.80 each cum rights, and $30m of 6% loan notes, redeemable in eight years. The directors want to raise $18m to build a second factory, which is expected to add $2.5m a year to operating profit from next year. They are considering two ways of raising the money. Option 1 is a 1 for 4 rights issue at $3.00 a share, which would be underwritten. Option 2 is a new issue of $18m of 7% loan notes, redeemable in ten years, secured on the new factory. The company pays tax at 25%. The existing loan notes carry a covenant that interest cover, measured as operating profit divided by interest, must not fall below 4 times. The company's main shareholders are pension funds and the founding family, which owns 30% of the shares and has said it does not wish to see its stake diluted. Tarnexa's sector has an average gearing (book value of debt to book value of equity) of about 60%. Analysts expect sales of refrigeration units to grow, but the sector's profits have swung widely over the last decade with the price of steel. Tarnexa has paid a dividend of 20 cents a share for each of the last three years, and the pension funds value this steady income. The rights issue would take about two months to complete; the loan notes could be arranged in about one month. Ellis Varga, a private investor, owns 10,000 Tarnexa shares and has $7,500 in cash, and has asked how a rights issue would affect him.",
+      table: { caption: "Tarnexa Co: figures for the year just ended", head: ["Item", "$m"], rows: [["Operating profit", "16.0"], ["Interest on 6% loan notes", "1.8"], ["Profit before tax", "14.2"], ["Tax at 25%", "3.55"], ["Profit after tax", "10.65"], ["Book value of equity", "60.0"], ["Book value of debt", "30.0"]] },
       items: [
         {
           id: "cr-e1-01-1", type: "fill", marks: 5, diff: 2, unit: "Option 1",
@@ -1319,7 +1319,7 @@
         },
         {
           id: "cr-e1-01-3", type: "write", marks: 4, diff: 2,
-          stem: "Explain why the large discount in Option 1 need not harm Tarnwick's shareholders, and what the directors should weigh in setting the issue price.",
+          stem: "Explain why the large discount in Option 1 need not harm Tarnexa's shareholders, and what the directors should weigh in setting the issue price.",
           guide: [
             { p: "The share price is expected to fall to the TERP, but each right is worth TERP less the issue price, so shareholders who take up or sell their rights keep the same wealth whatever the discount.", m: 1 },
             { p: "Only shareholders who do nothing lose; the directors should make sure holders understand the offer, or arrange for lapsed rights to be sold for them.", m: 1 },
@@ -1333,7 +1333,7 @@
         },
         {
           id: "cr-e1-01-4", type: "write", marks: 7, diff: 2,
-          stem: "Discuss whether Tarnwick should raise the $18m by the rights issue (Option 1) or the loan notes (Option 2). Support your discussion with calculations of the effect of each option on interest cover, gearing and earnings per share.",
+          stem: "Discuss whether Tarnexa should raise the $18m by the rights issue (Option 1) or the loan notes (Option 2). Support your discussion with calculations of the effect of each option on interest cover, gearing and earnings per share.",
           guide: [
             { p: "Interest cover with Option 2: new interest $18m x 7% = $1.26m, total $3.06m; with operating profit of $18.5m, cover = 6.0 times (10.3 times with Option 1; 8.9 times now).", m: 1 },
             { p: "Option 2 stays above the covenant of 4 times, but a fall in operating profit below $12.24m would breach it; with profits swinging with the price of steel, the margin is real but not wide.", m: 1 },
@@ -1344,7 +1344,7 @@
             { p: "Debt does not dilute control: the family's 30% is kept under Option 2, while under Option 1 it is kept only if the family pays to take up its rights.", m: 1 },
             { p: "Debt must be repaid in ten years and needs security on the new factory; interest is a fixed commitment even in a poor year, while dividends can be cut.", m: 1 },
             { p: "The rights issue leaves room to borrow later and suits a cyclical business, but the expected EPS fall and the cash needed to keep dividends per share on 30m shares weigh against it.", m: 1 },
-            { p: "A reasoned conclusion, for example: Option 2 if Tarnwick is confident in the factory's profits, given its EPS gain and the family's wishes; or a rights issue, or a mix, if the board puts more weight on the swings in profit and the sector's gearing.", m: 1 }
+            { p: "A reasoned conclusion, for example: Option 2 if Tarnexa is confident in the factory's profits, given its EPS gain and the family's wishes; or a rights issue, or a mix, if the board puts more weight on the swings in profit and the sector's gearing.", m: 1 }
           ],
           model: "Option 2 adds interest of $18m x 7% = $1.26m, so total interest becomes $3.06m. With operating profit expected to rise to $18.5m, interest cover falls from 8.9 times now to 6.0 times, against 10.3 times under Option 1. That is still above the covenant of 4 times, but operating profit could fall only to $12.24m before the covenant was breached, and the sector's profits have swung widely with the price of steel. Gearing at book value would rise from 50% to 80%, well above the sector average of about 60%, while the rights issue would cut it to about 38% ($30m ÷ $78m). Higher gearing raises financial risk, so shareholders may require a higher return, and lenders may set tighter terms on any future borrowing. In favour of debt, it is cheaper: 7% before tax and 5.25% after tax, well below the cost of equity, and an issue of loan notes costs less than an underwritten rights issue. The effect shows in earnings per share: under Option 2 next year's EPS would be ($18.5m - $3.06m) x 0.75 ÷ 24m = 48.25 cents, against 41.75 cents under Option 1, where the earnings are shared over 30m shares; EPS is about 44.4 cents now. Debt also keeps the founding family's 30% stake intact without the family having to find more cash, which matters given its wish not to be diluted. Against that, the loan notes must be repaid in ten years, need security over the new factory and carry interest that must be paid even in a poor year, while dividends can be cut. On balance, if the directors are confident the new factory will deliver the extra $2.5m a year, Option 2 gives higher EPS and respects the family's wishes. If they put more weight on the swings in sector profits and on keeping gearing near the sector average, the rights issue, or a mix of the two, is the safer choice.",
           rev: []

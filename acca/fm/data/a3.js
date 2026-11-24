@@ -851,7 +851,7 @@
       answer: 1,
       wrong: { 0: "Dilution happens only if options are exercised, which is unlikely below the exercise price.", 2: "The options are not exercisable for two years.", 3: "She gains only if the price rises above $3.50." },
       why: "With the price well below the exercise price the options are worthless on exercise, so Ruth may see little chance of a reward and the incentive is lost.",
-      rev: ['solve', 'fact']
+      rev: ['fact']
     },
     {
       id: "a3d-08", o: "a3d", type: "mc", marks: 2, diff: 2,

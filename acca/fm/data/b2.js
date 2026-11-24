@@ -116,7 +116,8 @@
         { h: "Stock market: primary role", t: "A **stock market** lets companies raise equity by selling new shares: an **initial public offering** (IPO) or **placing** when coming to market, and later **rights issues** to existing shareholders." },
         { h: "Stock market: secondary role", t: "It also lets investors **trade** existing shares. Trading gives **liquidity** and a **market price**, a public measure of the company's value." },
         { h: "Listing: benefits", t: "A listing gives access to a wide pool of equity finance, makes shares easier to sell and value, lets founders realise their investment and raises the company's profile." },
-        { h: "Listing: drawbacks", t: "Costs of joining and staying listed, more **disclosure** and regulation, pressure for short-term results, and greater exposure to **takeover** as shares can be bought on the market. New shares sold to outsiders also **dilute** the founders' share of the votes: their shares ÷ total shares after the issue." },
+        { h: "Listing: drawbacks", t: "Costs of joining and staying listed, more **disclosure** and regulation, pressure for short-term results, and greater exposure to **takeover** as shares can be bought on the market." },
+        { h: "Dilution", t: "New shares sold to outsiders **dilute** existing holders: the founders' share of the votes becomes their shares ÷ total shares after the issue." },
         { h: "Junior markets", t: "Many exchanges run a **second-tier market** with lighter rules and lower costs for smaller, growing companies." },
         { h: "Corporate bond market", t: "Companies issue **corporate bonds**: tradeable debt securities that pay interest (the **coupon**) and repay the nominal value at **redemption**. They may be secured on assets and are often given a **credit rating**." },
         { h: "Bond prices and yields", t: "A bond's market value is the present value of its interest and redemption at investors' required yield. When market rates **rise**, prices of existing fixed-coupon bonds **fall**. Interest yield = coupon ÷ market price." }
@@ -227,7 +228,8 @@
         { h: "Peer-to-peer lending", t: "**Peer-to-peer (P2P) lending** platforms match lenders directly with personal or business borrowers online. Lenders' money is usually **not covered** by deposit protection schemes." },
         { h: "Crowdfunding", t: "**Crowdfunding** raises small sums from many people online: **reward** (a product or perk), **equity** (shares in the business) or **debt** (a loan repaid with interest)." },
         { h: "Payments", t: "Mobile wallets, instant payment systems and **open banking** (customers sharing their bank data with other providers through secure links) make payments faster and cheaper, including across borders." },
-        { h: "Distributed ledgers", t: "A **blockchain** is a shared record kept on many computers that is very hard to alter. **Smart contracts** run automatically when set conditions are met, for example in trade finance. A fault in the code runs just as automatically, and payments recorded on a blockchain are hard to reverse." },
+        { h: "Distributed ledgers", t: "A **blockchain** is a shared record kept on many computers that is very hard to alter. **Smart contracts** run automatically when set conditions are met, for example in trade finance." },
+        { h: "Smart contract risk", t: "A fault in a smart contract's code runs just as automatically as its terms, and payments recorded on a blockchain are hard to reverse." },
         { h: "Cryptocurrencies", t: "**Cryptocurrencies** are digital assets recorded on a blockchain. Their prices are highly **volatile**, so a business that holds them takes on large risk." },
         { h: "Effects on markets", t: "Fintech **disintermediates** banks, increases competition, lowers costs and speeds decisions (AI credit scoring, robo-advisers). It also brings **cyber risk**, platform failure and gaps in regulation." }
       ],

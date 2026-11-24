@@ -32,14 +32,14 @@
         { t: "Retention ratio", d: "The share of earnings kept in the business rather than paid as dividends." }
       ],
       example: {
-        scenario: "Hollis Co has just paid a dividend of 24 cents. Four years ago it paid 18 cents. Its shares trade at $3.12 cum div, the 24-cent dividend not yet having been paid.",
+        scenario: "Holvexa Co has just paid a dividend of 24 cents. Four years ago it paid 18 cents. Its shares trade at $3.12 cum div, the 24-cent dividend not yet having been paid.",
         steps: [
           "Ex-div price: $3.12 - $0.24 = $2.88.",
           "Growth: four years of growth from 18 cents to 24 cents: g = (24 ÷ 18)^(1/4) - 1 = 0.0746, or 7.46%.",
           "D0(1 + g) = $0.24 x 1.0746 = $0.2579.",
           "ke = $0.2579 ÷ $2.88 + 0.0746 = 0.0896 + 0.0746 = 0.1642, or 16.4%."
         ],
-        answer: "Hollis's cost of equity is about 16.4%, using an ex-div price and four years of growth."
+        answer: "Holvexa's cost of equity is about 16.4%, using an ex-div price and four years of growth."
       },
       traps: [
         { wrong: "Use the price as quoted.", right: "Take off any dividend about to be paid: the formula needs an ex-div price." },
@@ -83,14 +83,14 @@
         { t: "Risk-free rate", d: "The return on an investment with no risk, usually taken as the yield on short-term government debt." }
       ],
       example: {
-        scenario: "Garland Co's equity beta is 1.4. Short-term government bonds yield 3% and the market is expected to return 8.5%. Analysts quote a market risk premium for Garland's market of 5.5%.",
+        scenario: "Garzena Co's equity beta is 1.4. Short-term government bonds yield 3% and the market is expected to return 8.5%. Analysts quote a market risk premium for Garzena's market of 5.5%.",
         steps: [
           "Market risk premium = 8.5% - 3% = 5.5% (matches the quoted figure).",
           "ke = 3% + 1.4 x 5.5% = 3% + 7.7% = 10.7%.",
           "Trap: using the market return as the premium gives 3% + 1.4 x 8.5% = 14.9%, which is wrong.",
-          "Garland's beta above 1 means its required return is above the market's 8.5%."
+          "Garzena's beta above 1 means its required return is above the market's 8.5%."
         ],
-        answer: "Garland's cost of equity by the CAPM is 10.7%."
+        answer: "Garzena's cost of equity by the CAPM is 10.7%."
       },
       traps: [
         { wrong: "Beta x market return, plus Rf.", right: "Beta multiplies the premium, E(rm) − Rf, not the market return." },
@@ -138,7 +138,7 @@
         { t: "Internal rate of return", d: "The discount rate at which the present value of a set of cash flows is nil." }
       ],
       example: {
-        scenario: "Kenmore Co's 5% loan notes are redeemable at $105 per $100 nominal in five years and trade at $97 ex interest. Tax is 20%. Use discount rates of 5% and 6%.",
+        scenario: "Kenvaro Co's 5% loan notes are redeemable at $105 per $100 nominal in five years and trade at $97 ex interest. Tax is 20%. Use discount rates of 5% and 6%.",
         steps: [
           "After-tax interest = $5 x (1 - 0.20) = $4.00 a year.",
           "At 5%: -97 + 4.00 x 4.329 + 105 x 0.784 = -97 + 17.32 + 82.32 = +2.64.",
@@ -146,7 +146,7 @@
           "IRR = 5% + 2.64 ÷ (2.64 + 1.72) x 1% = 5.61%.",
           "The redemption value of $105 is not taxed: only interest gets tax relief."
         ],
-        answer: "Kenmore's after-tax cost of these loan notes is about 5.6%."
+        answer: "Kenvaro's after-tax cost of these loan notes is about 5.6%."
       },
       traps: [
         { wrong: "Tax relief on the redemption value.", right: "Only interest is tax-deductible; the capital repaid is not." },
@@ -191,7 +191,7 @@
         { t: "Marginal cost of capital", d: "The cost of raising one more unit of new finance." }
       ],
       example: {
-        scenario: "Lyndhurst Co has 20m shares at $2.50 ex div (ke 12%) and $15m nominal of loan notes trading at $90 per $100 ex interest (kd after tax 5%). Its book equity is $30m.",
+        scenario: "Lynzora Co has 20m shares at $2.50 ex div (ke 12%) and $15m nominal of loan notes trading at $90 per $100 ex interest (kd after tax 5%). Its book equity is $30m.",
         steps: [
           "Market value of equity = 20m x $2.50 = $50m.",
           "Market value of debt = $15m x 90 ÷ 100 = $13.5m.",
@@ -219,7 +219,7 @@
     // e2a: dividend growth model
     {
       id: "e2a-01", o: "e2a", type: "num", marks: 2, diff: 1,
-      stem: "Barnes Co has just paid a dividend of 30 cents a share. Dividends are expected to grow at 4% a year. The ex-div share price is $4.00. What is Barnes's cost of equity? Give your answer as a percentage, to one decimal place.",
+      stem: "Barvixo Co has just paid a dividend of 30 cents a share. Dividends are expected to grow at 4% a year. The ex-div share price is $4.00. What is Barvixo's cost of equity? Give your answer as a percentage, to one decimal place.",
       answer: { value: 11.8, dp: 1, unit: "%" },
       steps: [
         "D0(1 + g) = $0.30 x 1.04 = $0.312.",
@@ -231,7 +231,7 @@
     },
     {
       id: "e2a-02", o: "e2a", type: "mc", marks: 2, diff: 2,
-      stem: "Corwen Co's shares trade at $3.85 cum div. A dividend of 25 cents a share is about to be paid, and dividends are expected to grow at 5% a year. What is Corwen's cost of equity?",
+      stem: "Corzeta Co's shares trade at $3.85 cum div. A dividend of 25 cents a share is about to be paid, and dividends are expected to grow at 5% a year. What is Corzeta's cost of equity?",
       options: ["11.8%", "12.3%", "11.9%", "7.3%"],
       answer: 1,
       wrong: { 0: "This uses the cum-div price of $3.85 instead of the ex-div price.", 2: "This uses D0 instead of D0 x (1 + g).", 3: "This leaves out g after the dividend yield." },
@@ -240,8 +240,8 @@
     },
     {
       id: "e2a-03", o: "e2a", type: "mc", marks: 2, diff: 2,
-      table: { caption: "Dunstan Co: dividends per share", head: ["Year", "Dividend (cents)"], rows: [["20X1", "20.0"], ["20X2", "21.5"], ["20X3", "23.0"], ["20X4", "24.6"], ["20X5 (just paid)", "26.0"]] },
-      stem: "From the dividends shown, what is Dunstan Co's average annual rate of dividend growth?",
+      table: { caption: "Dunzari Co: dividends per share", head: ["Year", "Dividend (cents)"], rows: [["20X1", "20.0"], ["20X2", "21.5"], ["20X3", "23.0"], ["20X4", "24.6"], ["20X5 (just paid)", "26.0"]] },
+      stem: "From the dividends shown, what is Dunzari Co's average annual rate of dividend growth?",
       options: ["5.4%", "7.5%", "30.0%", "6.8%"],
       answer: 3,
       wrong: { 0: "This counts five years of growth; five dividends span only four.", 1: "This divides total growth of 30% by four instead of taking the compound rate.", 2: "This is total growth over the period, not an annual rate." },
@@ -250,7 +250,7 @@
     },
     {
       id: "e2a-04", o: "e2a", type: "num", marks: 2, diff: 3,
-      stem: "Elsworth Co has earnings per share of 50 cents and pays out 40% as dividends; the dividend has just been paid. It earns 15% on the earnings it reinvests. Its ex-div share price is $3.00. Using Gordon's growth model to estimate growth, what is Elsworth's cost of equity? Give your answer as a percentage, to one decimal place.",
+      stem: "Elvanta Co has earnings per share of 50 cents and pays out 40% as dividends; the dividend has just been paid. It earns 15% on the earnings it reinvests. Its ex-div share price is $3.00. Using Gordon's growth model to estimate growth, what is Elvanta's cost of equity? Give your answer as a percentage, to one decimal place.",
       answer: { value: 16.3, dp: 1, unit: "%" },
       steps: [
         "Retention ratio b = 1 - 0.40 = 0.60; g = b x re = 0.60 x 15% = 9%.",
@@ -262,7 +262,7 @@
     },
     {
       id: "e2a-05", o: "e2a", type: "mc", marks: 2, diff: 2,
-      stem: "Fairlie Co is expected to pay a dividend of 33 cents a share next year, which will then grow at 6% a year. Its ex-div share price is $5.50. What is Fairlie's cost of equity?",
+      stem: "Ferolta Co is expected to pay a dividend of 33 cents a share next year, which will then grow at 6% a year. Its ex-div share price is $5.50. What is Ferolta's cost of equity?",
       options: ["12.4%", "6.0%", "12.0%", "6.4%"],
       answer: 2,
       wrong: { 0: "This grows next year's dividend by 6% again.", 1: "This is the dividend yield alone, without g.", 3: "This grows D1 again and leaves out g." },
@@ -314,7 +314,7 @@
     },
     {
       id: "e2a-09", o: "e2a", type: "num", marks: 2, diff: 3,
-      stem: "Gilmour Co has just paid a dividend of 22 cents a share. Five years ago it paid 16 cents. Its ex-div share price is $2.60. Assuming past growth continues, what is Gilmour's cost of equity? Give your answer as a percentage, to one decimal place.",
+      stem: "Gilvaro Co has just paid a dividend of 22 cents a share. Five years ago it paid 16 cents. Its ex-div share price is $2.60. Assuming past growth continues, what is Gilvaro's cost of equity? Give your answer as a percentage, to one decimal place.",
       answer: { value: 15.6, dp: 1, unit: "%" },
       steps: [
         "Five years of growth: g = (22 ÷ 16)^(1/5) - 1 = 1.375^0.2 - 1 = 0.0658.",
@@ -335,10 +335,10 @@
     },
     {
       id: "e2a-11", o: "e2a", type: "mc", marks: 2, diff: 2,
-      stem: "Hartwell Co, a young listed technology company, has never paid a dividend and plans to reinvest all its earnings for several years. Its analyst needs its cost of equity. What should she do?",
+      stem: "Harlexo Co, a young listed technology company, has never paid a dividend and plans to reinvest all its earnings for several years. Its analyst needs its cost of equity. What should she do?",
       options: [
         "Use the dividend growth model with a dividend of nil",
-        "Use the CAPM with Hartwell's equity beta",
+        "Use the CAPM with Harlexo's equity beta",
         "Use the cost of debt, as no dividend is paid",
         "Use the dividend growth model with a growth rate of nil"
       ],
@@ -363,7 +363,7 @@
     },
     {
       id: "e2a-13", o: "e2a", type: "num", marks: 2, diff: 3,
-      stem: "Investors require a return of 11% on Ingram Co's shares. Ingram has just paid a dividend of 25 cents, and its ex-div share price is $5.00. What constant growth rate are investors expecting? Give your answer as a percentage, to two decimal places.",
+      stem: "Investors require a return of 11% on Ingrevo Co's shares. Ingrevo has just paid a dividend of 25 cents, and its ex-div share price is $5.00. What constant growth rate are investors expecting? Give your answer as a percentage, to two decimal places.",
       answer: { value: 5.71, dp: 2, unit: "%" },
       steps: [
         "0.11 = 0.25(1 + g) ÷ 5.00 + g = 0.05 + 0.05g + g.",
@@ -389,12 +389,12 @@
     },
     {
       id: "e2a-15", o: "e2a", type: "mc", marks: 2, diff: 2,
-      stem: "Jarrow Co's dividends grew by 9% a year over the last five years while it opened new stores. It now says it has few new sites left. Why might the dividend growth model overstate its cost of equity?",
+      stem: "Jarvessa Co's dividends grew by 9% a year over the last five years while it opened new stores. It now says it has few new sites left. Why might the dividend growth model overstate its cost of equity?",
       options: [
         "Historical growth of 9% may not continue",
         "The model ignores the dividend just paid",
         "The model needs the cum-div price",
-        "Jarrow's beta has probably fallen"
+        "Jarvessa's beta has probably fallen"
       ],
       answer: 0,
       wrong: { 1: "The model starts from the dividend just paid, D0.", 2: "The model needs the ex-div price.", 3: "Beta does not enter the growth model." },
@@ -405,7 +405,7 @@
     // e2b: risk and the CAPM
     {
       id: "e2b-01", o: "e2b", type: "num", marks: 2, diff: 1,
-      stem: "Kenyon Co has an equity beta of 1.3. The risk-free rate is 4% and the expected market return is 10%. What is Kenyon's cost of equity by the CAPM? Give your answer as a percentage, to one decimal place.",
+      stem: "Kenzolo Co has an equity beta of 1.3. The risk-free rate is 4% and the expected market return is 10%. What is Kenzolo's cost of equity by the CAPM? Give your answer as a percentage, to one decimal place.",
       answer: { value: 11.8, dp: 1, unit: "%" },
       steps: [
         "Market risk premium = 10% - 4% = 6%.",
@@ -416,7 +416,7 @@
     },
     {
       id: "e2b-02", o: "e2b", type: "mc", marks: 2, diff: 2,
-      stem: "Lomax Co's equity beta is 0.8. The risk-free rate is 3% and the market risk premium is 7%. What is Lomax's cost of equity by the CAPM?",
+      stem: "Lomvira Co's equity beta is 0.8. The risk-free rate is 3% and the market risk premium is 7%. What is Lomvira's cost of equity by the CAPM?",
       options: ["6.2%", "8.6%", "5.6%", "10.0%"],
       answer: 1,
       wrong: { 0: "This deducts Rf from the premium, as if 7% were the market return.", 2: "This leaves out the risk-free rate.", 3: "This ignores beta." },
@@ -425,7 +425,7 @@
     },
     {
       id: "e2b-03", o: "e2b", type: "num", marks: 2, diff: 2,
-      stem: "Investors require a return of 13% on Marlow Co's shares. The risk-free rate is 5% and the expected market return is 11%. If the CAPM holds, what is Marlow's equity beta? Give your answer to two decimal places.",
+      stem: "Investors require a return of 13% on Marzeno Co's shares. The risk-free rate is 5% and the expected market return is 11%. If the CAPM holds, what is Marzeno's equity beta? Give your answer to two decimal places.",
       answer: { value: 1.33, dp: 2, unit: "" },
       steps: [
         "13% = 5% + beta x (11% - 5%).",
@@ -455,16 +455,16 @@
     },
     {
       id: "e2b-06", o: "e2b", type: "match", marks: 2, diff: 2,
-      stem: "Classify each risk faced by shareholders in Oxley Co.",
+      stem: "Classify each risk faced by shareholders in Oxvira Co.",
       rows: [
         "A general rise in interest rates",
-        "A fire at Oxley's only factory",
+        "A fire at Oxvira's only factory",
         "A recession across the economy",
-        "The loss of Oxley's largest customer"
+        "The loss of Oxvira's largest customer"
       ],
       cols: ["Systematic", "Unsystematic"],
       answer: [0, 1, 0, 1],
-      why: "Interest rates and recession affect all companies (systematic). A factory fire and a lost customer are specific to Oxley (unsystematic) and can be diversified away.",
+      why: "Interest rates and recession affect all companies (systematic). A factory fire and a lost customer are specific to Oxvira (unsystematic) and can be diversified away.",
       rev: []
     },
     {
@@ -484,7 +484,7 @@
     },
     {
       id: "e2b-08", o: "e2b", type: "mc", marks: 2, diff: 1,
-      stem: "Pryor Co's equity beta is 1.0. What does this mean?",
+      stem: "Pryzola Co's equity beta is 1.0. What does this mean?",
       options: [
         "Its shares carry no systematic risk",
         "Its shares tend to move in line with the market",
@@ -530,7 +530,7 @@
     },
     {
       id: "e2b-12", o: "e2b", type: "num", marks: 2, diff: 1,
-      stem: "Rudd Co has an equity beta of 1.2. Government bonds yield 2.5% and the expected market return is 9.5%. What is Rudd's cost of equity by the CAPM? Give your answer as a percentage, to one decimal place.",
+      stem: "Rudexa Co has an equity beta of 1.2. Government bonds yield 2.5% and the expected market return is 9.5%. What is Rudexa's cost of equity by the CAPM? Give your answer as a percentage, to one decimal place.",
       answer: { value: 10.9, dp: 1, unit: "%" },
       steps: [
         "Market risk premium = 9.5% - 2.5% = 7%.",
@@ -555,7 +555,7 @@
     },
     {
       id: "e2b-14", o: "e2b", type: "mc", marks: 2, diff: 2,
-      stem: "Selina compares the CAPM with the dividend growth model for estimating Tamsin Co's cost of equity. Which is an advantage of the CAPM?",
+      stem: "Selina compares the CAPM with the dividend growth model for estimating Tamvero Co's cost of equity. Which is an advantage of the CAPM?",
       options: [
         "It needs no estimate of beta",
         "It takes account of the share's systematic risk explicitly",
@@ -585,7 +585,7 @@
     // e2c: cost of debt and preference shares
     {
       id: "e2c-01", o: "e2c", type: "num", marks: 2, diff: 1,
-      stem: "Ulverston Co has 7% irredeemable loan notes trading at $95 per $100 nominal ex interest. Corporation tax is 25%. What is the after-tax cost of these loan notes? Give your answer as a percentage, to two decimal places.",
+      stem: "Ulvexo Co has 7% irredeemable loan notes trading at $95 per $100 nominal ex interest. Corporation tax is 25%. What is the after-tax cost of these loan notes? Give your answer as a percentage, to two decimal places.",
       answer: { value: 5.53, dp: 2, unit: "%" },
       steps: [
         "After-tax interest = $7 x (1 - 0.25) = $5.25.",
@@ -596,7 +596,7 @@
     },
     {
       id: "e2c-02", o: "e2c", type: "mc", marks: 2, diff: 2,
-      stem: "Varley Co's 6% irredeemable loan notes trade at $104 per $100 nominal cum interest; this year's interest is about to be paid. Tax is 20%. What is the after-tax cost of the loan notes?",
+      stem: "Varzino Co's 6% irredeemable loan notes trade at $104 per $100 nominal cum interest; this year's interest is about to be paid. Tax is 20%. What is the after-tax cost of the loan notes?",
       options: ["4.6%", "6.1%", "4.9%", "5.8%"],
       answer: 2,
       wrong: { 0: "This uses the cum-interest price.", 1: "This leaves out tax relief.", 3: "This leaves out tax relief and uses the cum-interest price." },
@@ -605,7 +605,7 @@
     },
     {
       id: "e2c-03", o: "e2c", type: "num", marks: 2, diff: 3,
-      stem: "Whitby Co has 6% loan notes redeemable in four years at $110 per $100 nominal. They trade at $102 ex interest. Tax is 25%. Using discount rates of 6% and 7%, what is the after-tax cost of the loan notes? Give your answer as a percentage, to two decimal places.",
+      stem: "Wizora Co has 6% loan notes redeemable in four years at $110 per $100 nominal. They trade at $102 ex interest. Tax is 25%. Using discount rates of 6% and 7%, what is the after-tax cost of the loan notes? Give your answer as a percentage, to two decimal places.",
       answer: { value: 6.2, dp: 2, unit: "%" },
       steps: [
         "After-tax interest = $6 x 0.75 = $4.50 a year for four years; redemption $110 in year 4.",
@@ -618,7 +618,7 @@
     },
     {
       id: "e2c-04", o: "e2c", type: "mc", marks: 2, diff: 3,
-      stem: "Yeadon Co's 5% loan notes are redeemable at par in five years and trade at $96 ex interest. Tax is 30%. Using discount rates of 4% and 5%, what is the after-tax cost of the loan notes?",
+      stem: "Yedrova Co's 5% loan notes are redeemable at par in five years and trade at $96 ex interest. Tax is 30%. Using discount rates of 4% and 5%, what is the after-tax cost of the loan notes?",
       options: ["3.65%", "5.94%", "4.42%", "4.16%"],
       answer: 2,
       wrong: { 0: "This uses the irredeemable formula, ignoring the gain on redemption.", 1: "This is the cost before tax, with interest of $5 a year.", 3: "This takes 70% of the pre-tax yield, which is not the IRR of the after-tax flows." },
@@ -627,7 +627,7 @@
     },
     {
       id: "e2c-05", o: "e2c", type: "num", marks: 2, diff: 1,
-      stem: "Zennor Co has 8% preference shares of $1 each, trading at $0.90 ex div. Tax is 25%. What is the cost of the preference shares? Give your answer as a percentage, to two decimal places.",
+      stem: "Zenvaro Co has 8% preference shares of $1 each, trading at $0.90 ex div. Tax is 25%. What is the cost of the preference shares? Give your answer as a percentage, to two decimal places.",
       answer: { value: 8.89, dp: 2, unit: "%" },
       steps: [
         "Dividend = 8% x $1 = $0.08 a share.",
@@ -639,7 +639,7 @@
     },
     {
       id: "e2c-06", o: "e2c", type: "mc", marks: 2, diff: 1,
-      stem: "Abbotsley Co has a bank loan at 7% a year. Tax is 25%. What is the after-tax cost of the loan?",
+      stem: "Abvessa Co has a bank loan at 7% a year. Tax is 25%. What is the after-tax cost of the loan?",
       options: ["7.00%", "1.75%", "9.33%", "5.25%"],
       answer: 3,
       wrong: { 0: "This leaves out the tax relief on interest.", 1: "This is the tax saved, not the cost.", 2: "This divides by (1 - T) instead of multiplying." },
@@ -648,7 +648,7 @@
     },
     {
       id: "e2c-07", o: "e2c", type: "mc", marks: 2, diff: 2,
-      stem: "Each $100 of Bellingham Co's convertible loan notes can be converted into 20 shares in five years, or redeemed at par then. The share price is $4.50 now and is expected to grow by 4% a year. What redemption value should be used to find the cost of the convertible?",
+      stem: "Each $100 of Belzaro Co's convertible loan notes can be converted into 20 shares in five years, or redeemed at par then. The share price is $4.50 now and is expected to grow by 4% a year. What redemption value should be used to find the cost of the convertible?",
       options: ["$90.00", "$100.00", "$109.50", "$108.00"],
       answer: 2,
       wrong: { 0: "This is today's conversion value; conversion happens in five years.", 1: "Investors will convert, because the shares will be worth more than $100.", 3: "This grows the price by simple, not compound, growth." },
@@ -700,8 +700,8 @@
     },
     {
       id: "e2c-11", o: "e2c", type: "num", marks: 2, diff: 3,
-      table: { caption: "Carnforth Co: convertible loan notes", head: ["Item", "Detail"], rows: [["Coupon", "6% a year"], ["Market price", "$104 per $100 ex interest"], ["Conversion", "25 shares per $100 in 4 years, or redeem at par"], ["Share price now", "$3.80, growing 5% a year"], ["Tax", "25%"]] },
-      stem: "Using discount rates of 6% and 7%, what is the after-tax cost of Carnforth Co's convertible loan notes? Give your answer as a percentage, to two decimal places.",
+      table: { caption: "Carvento Co: convertible loan notes", head: ["Item", "Detail"], rows: [["Coupon", "6% a year"], ["Market price", "$104 per $100 ex interest"], ["Conversion", "25 shares per $100 in 4 years, or redeem at par"], ["Share price now", "$3.80, growing 5% a year"], ["Tax", "25%"]] },
+      stem: "Using discount rates of 6% and 7%, what is the after-tax cost of Carvento Co's convertible loan notes? Give your answer as a percentage, to two decimal places.",
       answer: { value: 6.82, dp: 2, unit: "%" },
       steps: [
         "Share price in 4 years = $3.80 x 1.05^4 = $4.619; conversion value = 25 x $4.619 = $115.47, above $100, so use $115.47.",
@@ -738,7 +738,7 @@
     },
     {
       id: "e2c-14", o: "e2c", type: "num", marks: 2, diff: 1,
-      stem: "Dalby Co has a bank loan at a variable rate of base rate plus 2.5%. Base rate is now 3%. Tax is 20%. What is the after-tax cost of the loan? Give your answer as a percentage, to one decimal place.",
+      stem: "Dalvexi Co has a bank loan at a variable rate of base rate plus 2.5%. Base rate is now 3%. Tax is 20%. What is the after-tax cost of the loan? Give your answer as a percentage, to one decimal place.",
       answer: { value: 4.4, dp: 1, unit: "%" },
       steps: [
         "Interest rate = 3% + 2.5% = 5.5%.",
@@ -765,8 +765,8 @@
     // e2d: the WACC
     {
       id: "e2d-01", o: "e2d", type: "num", marks: 2, diff: 2,
-      table: { caption: "Farleigh Co", head: ["Source", "Detail", "Cost"], rows: [["Ordinary shares", "10m shares at $3.50 ex div", "ke 12%"], ["Loan notes", "$15m nominal at $96 per $100 ex interest", "kd after tax 5.2%"]] },
-      stem: "What is Farleigh Co's weighted average cost of capital, using market values? Give your answer as a percentage, to two decimal places.",
+      table: { caption: "Farzolo Co", head: ["Source", "Detail", "Cost"], rows: [["Ordinary shares", "10m shares at $3.50 ex div", "ke 12%"], ["Loan notes", "$15m nominal at $96 per $100 ex interest", "kd after tax 5.2%"]] },
+      stem: "What is Farzolo Co's weighted average cost of capital, using market values? Give your answer as a percentage, to two decimal places.",
       answer: { value: 10.02, dp: 2, unit: "%" },
       steps: [
         "Market value of equity = 10m x $3.50 = $35m.",
@@ -778,7 +778,7 @@
     },
     {
       id: "e2d-02", o: "e2d", type: "mc", marks: 2, diff: 1,
-      stem: "Garsdale Co has $20m nominal of loan notes trading at $105 per $100 nominal ex interest. What market value should be used for them in the WACC?",
+      stem: "Garvenzo Co has $20m nominal of loan notes trading at $105 per $100 nominal ex interest. What market value should be used for them in the WACC?",
       options: ["$20.0m", "$21.0m", "$19.0m", "$2.1m"],
       answer: 1,
       wrong: { 0: "This is the nominal value, a book-value weight.", 2: "This deducts the premium instead of adding it.", 3: "This misplaces the decimal point." },
@@ -801,8 +801,8 @@
     },
     {
       id: "e2d-04", o: "e2d", type: "num", marks: 2, diff: 2,
-      table: { caption: "Hexham Co: statement of financial position extract", head: ["Item", "$m", "Cost"], rows: [["Ordinary share capital", "10", ""], ["Reserves", "30", ""], ["Equity", "", "ke 14%"], ["Loan notes (nominal)", "20", "kd after tax 6%"]] },
-      stem: "What is Hexham Co's weighted average cost of capital using book values? Give your answer as a percentage, to two decimal places.",
+      table: { caption: "Hexova Co: statement of financial position extract", head: ["Item", "$m", "Cost"], rows: [["Ordinary share capital", "10", ""], ["Reserves", "30", ""], ["Equity", "", "ke 14%"], ["Loan notes (nominal)", "20", "kd after tax 6%"]] },
+      stem: "What is Hexova Co's weighted average cost of capital using book values? Give your answer as a percentage, to two decimal places.",
       answer: { value: 11.33, dp: 2, unit: "%" },
       steps: [
         "Book value of equity = share capital $10m + reserves $30m = $40m.",
@@ -843,8 +843,8 @@
     },
     {
       id: "e2d-07", o: "e2d", type: "num", marks: 2, diff: 2,
-      table: { caption: "Ilkley Co: market values and costs", head: ["Source", "Market value ($m)", "Cost"], rows: [["Ordinary shares", "60", "13%"], ["Preference shares", "10", "8%"], ["Loan notes", "30", "4.6% after tax"]] },
-      stem: "What is Ilkley Co's weighted average cost of capital? Give your answer as a percentage, to two decimal places.",
+      table: { caption: "Ilvanta Co: market values and costs", head: ["Source", "Market value ($m)", "Cost"], rows: [["Ordinary shares", "60", "13%"], ["Preference shares", "10", "8%"], ["Loan notes", "30", "4.6% after tax"]] },
+      stem: "What is Ilvanta Co's weighted average cost of capital? Give your answer as a percentage, to two decimal places.",
       answer: { value: 9.98, dp: 2, unit: "%" },
       steps: [
         "Total market value = 60 + 10 + 30 = $100m.",
@@ -856,8 +856,8 @@
     },
     {
       id: "e2d-08", o: "e2d", type: "mc", marks: 2, diff: 3,
-      table: { caption: "Jesmond Co", head: ["Source", "Detail", "Cost"], rows: [["Ordinary shares", "12m shares at $4.00 ex div", "ke 11%"], ["Loan notes", "$25m nominal at $92 per $100 ex interest", "kd 8% before tax"], ["Tax rate", "25%", ""]] },
-      stem: "What is Jesmond Co's WACC at market values?",
+      table: { caption: "Jesquiro Co", head: ["Source", "Detail", "Cost"], rows: [["Ordinary shares", "12m shares at $4.00 ex div", "ke 11%"], ["Loan notes", "$25m nominal at $92 per $100 ex interest", "kd 8% before tax"], ["Tax rate", "25%", ""]] },
+      stem: "What is Jesquiro Co's WACC at market values?",
       options: ["10.03%", "9.29%", "9.38%", "8.50%"],
       answer: 2,
       wrong: { 0: "This uses the cost of debt before tax.", 1: "This weights debt at its nominal value of $25m.", 3: "This is a simple average of the two costs after tax, without weights." },
@@ -880,7 +880,7 @@
     },
     {
       id: "e2d-10", o: "e2d", type: "mc", marks: 2, diff: 2,
-      stem: "Kirkby Co has 30m shares trading at $2.45 cum div; a dividend of 15 cents is about to be paid. What market value of equity should be used in the WACC?",
+      stem: "Kirvexo Co has 30m shares trading at $2.45 cum div; a dividend of 15 cents is about to be paid. What market value of equity should be used in the WACC?",
       options: ["$73.5m", "$69.0m", "$78.0m", "$4.5m"],
       answer: 1,
       wrong: { 0: "This uses the cum-div price.", 2: "This adds the dividend instead of taking it off.", 3: "This is the total dividend about to be paid." },
@@ -898,7 +898,7 @@
     },
     {
       id: "e2d-12", o: "e2d", type: "num", marks: 2, diff: 3,
-      stem: "Lindow Co's WACC is 10%. At market values, equity makes up 70% of its finance and debt 30%. The after-tax cost of debt is 5%. What is Lindow's cost of equity? Give your answer as a percentage, to two decimal places.",
+      stem: "Linzaro Co's WACC is 10%. At market values, equity makes up 70% of its finance and debt 30%. The after-tax cost of debt is 5%. What is Linzaro's cost of equity? Give your answer as a percentage, to two decimal places.",
       answer: { value: 12.14, dp: 2, unit: "%" },
       steps: [
         "10% = 0.70 x ke + 0.30 x 5%.",
@@ -910,7 +910,7 @@
     },
     {
       id: "e2d-13", o: "e2d", type: "mc", marks: 2, diff: 2,
-      stem: "Malton Co's WACC is 9%. To fund a large expansion it must borrow heavily, and its bank will lend only at a rate well above its existing debt. Which is most likely?",
+      stem: "Malvexa Co's WACC is 9%. To fund a large expansion it must borrow heavily, and its bank will lend only at a rate well above its existing debt. Which is most likely?",
       options: [
         "The marginal cost of the new finance will be above 9%",
         "The marginal cost of the new finance will be exactly 9%",
@@ -954,12 +954,12 @@
   mtq: [
     {
       id: "mtq-e2-01", area: "e", o: ["e2a", "e2b", "e2c", "e2d"],
-      scenario: "Brackley Co is a listed company. Its finance director, Rhian Pugh, is estimating its cost of capital. Brackley has 30 million ordinary shares trading at $3.40 ex div. It has just paid a dividend of 21 cents a share; four years ago the dividend was 16 cents. Its equity beta is 1.1. The risk-free rate is 3% and the expected market return is 9%. Brackley also has $40m nominal of 5% loan notes, redeemable at par in five years and trading at $98 per $100 ex interest, and a bank loan of $10m at 6%. Tax is 25%.",
-      table: { caption: "Brackley Co: data", head: ["Item", "Detail"], rows: [["Ordinary shares", "30m at $3.40 ex div"], ["Dividend just paid", "21 cents (16 cents four years ago)"], ["Equity beta", "1.1"], ["Risk-free rate; market return", "3%; 9%"], ["5% loan notes", "$40m nominal at $98, redeemable at par in 5 years"], ["Bank loan", "$10m at 6%"], ["Tax rate", "25%"]] },
+      scenario: "Bravessi Co is a listed company. Its finance director, Rhian Pugh, is estimating its cost of capital. Bravessi has 30 million ordinary shares trading at $3.40 ex div. It has just paid a dividend of 21 cents a share; four years ago the dividend was 16 cents. Its equity beta is 1.1. The risk-free rate is 3% and the expected market return is 9%. Bravessi also has $40m nominal of 5% loan notes, redeemable at par in five years and trading at $98 per $100 ex interest, and a bank loan of $10m at 6%. Tax is 25%.",
+      table: { caption: "Bravessi Co: data", head: ["Item", "Detail"], rows: [["Ordinary shares", "30m at $3.40 ex div"], ["Dividend just paid", "21 cents (16 cents four years ago)"], ["Equity beta", "1.1"], ["Risk-free rate; market return", "3%; 9%"], ["5% loan notes", "$40m nominal at $98, redeemable at par in 5 years"], ["Bank loan", "$10m at 6%"], ["Tax rate", "25%"]] },
       items: [
         {
           id: "mtq-e2-01-1", type: "num", marks: 2, diff: 1,
-          stem: "What is Brackley's cost of equity using the CAPM? Give your answer as a percentage, to one decimal place.",
+          stem: "What is Bravessi's cost of equity using the CAPM? Give your answer as a percentage, to one decimal place.",
           answer: { value: 9.6, dp: 1, unit: "%" },
           steps: [
             "Market risk premium = 9% - 3% = 6%.",
@@ -970,7 +970,7 @@
         },
         {
           id: "mtq-e2-01-2", type: "mc", marks: 2, diff: 2,
-          stem: "What is Brackley's cost of equity using the dividend growth model, with growth based on the last four years?",
+          stem: "What is Bravessi's cost of equity using the dividend growth model, with growth based on the last four years?",
           options: ["13.2%", "12.1%", "6.6%", "13.6%"],
           answer: 3,
           wrong: { 0: "This uses D0 instead of D0 x (1 + g).", 1: "This counts five years of growth instead of four.", 2: "This is the dividend yield alone, without g." },
@@ -979,7 +979,7 @@
         },
         {
           id: "mtq-e2-01-3", type: "num", marks: 2, diff: 3,
-          stem: "Using discount rates of 4% and 5%, what is the after-tax cost of Brackley's loan notes? Give your answer as a percentage, to two decimal places.",
+          stem: "Using discount rates of 4% and 5%, what is the after-tax cost of Bravessi's loan notes? Give your answer as a percentage, to two decimal places.",
           answer: { value: 4.21, dp: 2, unit: "%" },
           steps: [
             "After-tax interest = $5 x 0.75 = $3.75 a year for five years; redemption at $100.",
@@ -992,7 +992,7 @@
         },
         {
           id: "mtq-e2-01-4", type: "mc", marks: 2, diff: 2,
-          stem: "Rhian decides to use a cost of equity of 10% and an after-tax cost of 4% for the loan notes. What is Brackley's WACC at market values, including the bank loan?",
+          stem: "Rhian decides to use a cost of equity of 10% and an after-tax cost of 4% for the loan notes. What is Bravessi's WACC at market values, including the bank loan?",
           options: ["8.18%", "8.08%", "8.33%", "6.17%"],
           answer: 1,
           wrong: { 0: "This uses the bank loan's rate of 6% before tax.", 2: "This leaves out the bank loan.", 3: "This is a simple average of the three costs." },
@@ -1003,7 +1003,7 @@
           id: "mtq-e2-01-5", type: "match", marks: 2, diff: 2,
           stem: "Are the following statements about Rhian's estimates true or false?",
           rows: [
-            "The CAPM figure reflects only Brackley's systematic risk.",
+            "The CAPM figure reflects only Bravessi's systematic risk.",
             "The growth model figure depends on past growth continuing.",
             "The bank loan should be weighted at nil, as it has no market price.",
             "The loan notes' redemption value gets tax relief."
