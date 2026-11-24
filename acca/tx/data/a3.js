@@ -319,7 +319,7 @@
     },
     {
       id: "a3a-09", o: "a3a", type: "mc", marks: 2, diff: 2,
-      stem: "Hesper Quill and Jonah Dray trade in partnership as Mapleford Dray. How are the partnership's profits for 2025/26 reported?",
+      stem: "Hesper Quill and Jonah Dray trade in partnership as Quill & Dray. How are the partnership's profits for 2025/26 reported?",
       options: [
         "Only in a partnership return; the partners file nothing",
         "Only in each partner's own return",
@@ -425,7 +425,7 @@
     },
     {
       id: "a3b-01", o: "a3b", type: "mc", marks: 2, diff: 2,
-      stem: "Ostrander Co is incorporated in March 2025 and starts trading on 1 June 2025. By when must it tell HMRC that its first accounting period has begun?",
+      stem: "Ondrexa Co is incorporated in March 2025 and starts trading on 1 June 2025. By when must it tell HMRC that its first accounting period has begun?",
       options: ["31 May 2026", "31 August 2025", "1 June 2026", "5 October 2026"],
       answer: 1,
       wrong: {

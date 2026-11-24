@@ -11,10 +11,6 @@
           t: "Tax paid late carries **interest at 8.5%** a year from the **due date** to the date of payment: POAs, balancing payments, CGT and a company's corporation tax. Interest is a charge for time, not a penalty."
         },
         {
-          h: "Repayment interest",
-          t: "Tax overpaid earns **3.5%** a year from the **later of the due date and the date paid** until it is repaid. A company's interest paid or received is a non-trading loan relationship item."
-        },
-        {
           h: "POAs cut too far",
           t: "If POAs were reduced by a claim, interest runs on each POA's shortfall below the **lower of** the original POA and **50% of the final liability**."
         },
@@ -40,7 +36,7 @@
         },
         {
           h: "Failing to notify",
-          t: "A failure to notify chargeability is penalised on the **tax unpaid on 31 January** after the tax year, on the same behaviour scale. If the failure is **not deliberate**, the minimum is **0% unprompted** or **10% prompted** when HMRC is told within **12 months** of that date, and 10% or 20% when later. A **reasonable excuse** means no penalty."
+          t: "A percentage of the **tax unpaid on 31 January** after the year, on the same scale. **Not deliberate**: minimum **0% unprompted, 10% prompted** if HMRC is told within **12 months** of that date; 10% and 20% after that."
         }
       ],
       visual: {
