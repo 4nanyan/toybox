@@ -70,21 +70,21 @@
       answer: 0,
       wrong: { 1: "Ties are never reached: someone not resident in the previous three years who spends fewer than 46 days in the UK is automatically not resident.", 2: "He has two ties (family and accommodation; 35 days is under the 40 needed for a work tie), and in any case an automatic overseas test applies first.", 3: "Automatic UK residence needs 183 days, an only home in the UK or full-time UK work." },
       why: "An automatic overseas test is met: he was not UK resident in any of the previous three tax years and spent fewer than 46 days in the UK, so his ties do not matter.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1a-02", o: "b1a", type: "mc", marks: 2, diff: 1,
-      stem: "Mirela Dask was UK resident for many years. During 2025/26 she moved overseas, but spent 100 days in the UK. Her husband stayed in their UK home, which she used on each visit. She did no work in the UK and has no other UK ties. Is she UK resident in 2025/26?",
+      stem: "Mirela Dask was UK resident in each of the three tax years before 2025/26, spending more than 90 days in the UK in each. Since May 2024 she has lived in her own home in Portugal, where she does not work, and in 2025/26 she spends 100 days in the UK and more than 200 days in Portugal. Her husband lives in their UK home, which she uses on each visit. She does no work in the UK. Is she UK resident in 2025/26?",
       options: [
-        "No, because she needs at least three UK ties",
+        "No, because she needs at least four UK ties",
         "No, because she spent fewer than 183 days in the UK",
-        "Yes, because she has two UK ties",
+        "Yes, because she has three UK ties",
         "Yes, because a person resident last year stays resident"
       ],
       answer: 2,
-      wrong: { 0: "Three ties are needed by someone previously resident for 46 to 90 days; at 91 to 120 days two are enough.", 1: "Fewer than 183 days avoids automatic UK residence, but ties can still make her resident.", 3: "Residence is decided afresh each tax year; being resident last year only lowers the number of ties needed." },
-      why: "No automatic test is met. She was previously resident and spent 91 to 120 days in the UK, so two ties make her resident: a family tie (her husband) and an accommodation tie (the home she uses).",
-      rev: []
+      wrong: { 0: "Four ties are needed by someone previously resident only at 16 to 45 days; at 91 to 120 days two are enough, and she has three.", 1: "Fewer than 183 days avoids automatic UK residence, but ties can still make her resident.", 3: "Residence is decided afresh each tax year; being resident last year only lowers the number of ties needed." },
+      why: "No automatic test is met. She was previously resident and spent 91 to 120 days in the UK, so two ties are enough. She has three: family (her husband), accommodation (the home she uses) and 90-day (over 90 days in the UK in a previous year). No work or country tie.",
+      rev: ['fact']
     },
     {
       id: "b1a-03", o: "b1a", type: "match", marks: 2, diff: 2,
@@ -93,7 +93,7 @@
       cols: ["UK resident", "Not UK resident"],
       answer: [1, 1, 0, 0],
       why: "Under 16 days a previously resident person is automatically not resident. At 46 to 90 days three ties are needed, so two are not enough. At 91 to 120 days two ties are needed, and at 121 to 182 days one, so he is resident at 110 and 150 days.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1a-04", o: "b1a", type: "mr", marks: 2, diff: 2,
@@ -108,7 +108,7 @@
       answer: [0, 3],
       wrong: { 1: "The country tie counts only for someone resident in one or more of the previous three tax years.", 2: "Bank accounts and investments are not UK ties.", 4: "A house let to tenants is not available for her to live in, so it gives no accommodation tie." },
       why: "A UK resident spouse is a family tie, and working in the UK for more than three hours on 40 or more days is a work tie.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1a-05", o: "b1a", type: "mc", marks: 2, diff: 1,
@@ -122,7 +122,7 @@
       answer: 3,
       wrong: { 0: "One tie is enough at 121 to 182 days only for someone resident in one of the previous three tax years.", 1: "Three ties are what a newcomer needs at 91 to 120 days.", 2: "Days alone make someone resident only at 183 days or more." },
       why: "For someone not resident in any of the previous three tax years, 121 to 182 days in the UK makes them resident with two UK ties or more.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1a-06", o: "b1a", type: "mc", marks: 2, diff: 1,
@@ -131,7 +131,7 @@
       answer: 1,
       wrong: { 0: "This leaves out Monday, but she is in the UK at midnight at the end of Monday.", 2: "This counts Friday, but she has left before the end of that day.", 3: "Every day at the end of which she is in the UK counts, however short the visit." },
       why: "A day counts if she is in the UK at the end of it (midnight). She is in the UK at the end of Monday, Tuesday, Wednesday and Thursday: 4 days.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1a-07", o: "b1a", type: "mc", marks: 2, diff: 1,
@@ -145,7 +145,7 @@
       answer: 3,
       wrong: { 0: "A UK resident is taxed on income from anywhere in the world, not only UK income.", 1: "His UK salary is UK income and is plainly taxable.", 2: "The charge to tax arises from the income itself; filing a return only reports it." },
       why: "A UK resident is charged to UK income tax on worldwide income, so both the UK salary and the overseas interest are taxable.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1a-08", o: "b1a", type: "mc", marks: 2, diff: 2,
@@ -154,7 +154,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: a UK resident is taxed on worldwide income, including overseas rent.", 1: "Statement 1 is also correct: UK rent arises in the UK, so a non-resident pays UK tax on it.", 3: "Both follow from the scope rules: UK income for everyone, worldwide income for residents." },
       why: "A non-resident is taxed on income arising in the UK, such as UK rent; a UK resident is taxed on income from anywhere, such as overseas rent.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1a-09", o: "b1a", type: "mc", marks: 2, diff: 2,
@@ -168,7 +168,7 @@
       answer: 2,
       wrong: { 0: "The tie looks at either of the two previous tax years, not only the last one.", 1: "The 90-day tie is about the two previous tax years, not the current one.", 3: "The tie needs more than 90 days in a previous year; 80 days in 2024/25 would not give it." },
       why: "A 90-day tie exists if the person spent more than 90 days in the UK in either or both of the two previous tax years. Her 200 days in 2023/24 give the tie.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1a-10", o: "b1a", type: "mc", marks: 2, diff: 2,
@@ -182,7 +182,7 @@
       answer: 1,
       wrong: { 0: "The day limit for someone working full-time overseas is fewer than 91 days, which he meets.", 2: "Ties are counted only if no automatic test applies; here an automatic overseas test does.", 3: "Residence is decided for each tax year; last year's status does not carry over." },
       why: "He works full-time overseas, spends fewer than 91 days in the UK and works in the UK on fewer than 31 days, so an automatic overseas test makes him not UK resident, whatever his ties.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1a-11", o: "b1a", type: "mc", marks: 2, diff: 1,
@@ -196,7 +196,7 @@
       answer: 2,
       wrong: { 0: "Ties matter only when no automatic test is met; 183 days or more meets one.", 1: "A UK home is a separate automatic test; she meets the 183-day test without one.", 3: "Previous residence changes only the number of ties needed, not the 183-day test." },
       why: "Spending 183 days or more in the UK in the tax year meets an automatic UK test, and with so many UK days no automatic overseas test can apply.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1a-12", o: "b1a", type: "mc", marks: 2, diff: 2,
@@ -210,7 +210,7 @@
       answer: 2,
       wrong: { 0: "A UK resident spouse is a family tie.", 1: "This is the country tie, which counts for him because he was UK resident in one of the previous three years.", 3: "A UK home available for 91 days in a row and used at least one night is an accommodation tie." },
       why: "The five ties are family, accommodation, work, 90-day and country. Savings and investments held in the UK are not among them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1a-13", o: "b1a", type: "match", marks: 2, diff: 2,
@@ -224,7 +224,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 0, 1],
       why: "A family tie comes from a UK resident spouse, civil partner or child under 18. An adult child or another relative, such as a sister, does not give one.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1a-14", o: "b1a", type: "mc", marks: 2, diff: 2,
@@ -233,7 +233,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: the home must be available for at least 91 days in a row, and one night spent there is enough.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct: 40 or more UK working days of over three hours give a work tie." },
       why: "An accommodation tie needs a home available for 91 consecutive days and used at least once; a work tie needs 40 days of more than three hours' UK work.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1a-15", o: "b1a", type: "mc", marks: 2, diff: 3,
@@ -247,7 +247,7 @@
       answer: 3,
       wrong: { 0: "Ties are counted only if no automatic test applies; under 16 days meets an automatic overseas test.", 1: "Previous residence matters only to which test and table apply, not as a test on its own.", 2: "Full-time work overseas is a separate test; she already meets the under-16-days test." },
       why: "The automatic overseas tests are applied first. Someone resident in one of the previous three years who spends fewer than 16 days in the UK is automatically not resident, so her ties are never counted.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1a-16", o: "b1a", type: "mc", marks: 2, diff: 3,
@@ -261,7 +261,7 @@
       answer: 0,
       wrong: { 1: "The country tie does not count for someone who was not resident in any of the previous three years.", 2: "A newcomer spending 91 to 120 days in the UK needs three ties, so three are enough.", 3: "Only three ties count, and three make him resident at 91 to 120 days." },
       why: "As a newcomer he counts family, accommodation, work and 90-day ties only: he has family, accommodation and work ties. At 91 to 120 days a newcomer is resident with three ties.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -292,7 +292,7 @@
             "No work tie (25 days, under 40) and no country tie (more days overseas). Total: 3."
           ],
           why: "Family members together give a single family tie. With the accommodation and 90-day ties he has three.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b1-01-2", type: "mc", marks: 2, diff: 2,
@@ -306,7 +306,7 @@
           answer: 1,
           wrong: { 0: "Fewer than 91 days settles residence only for someone working full-time overseas, which he does not.", 2: "Only full-time work overseas meets an automatic overseas test; his job is part-time.", 3: "Last year's residence lowers the ties he needs but does not make him resident on its own." },
           why: "No automatic test applies. Previously resident and in the UK 46 to 90 days, he needs three ties: family, accommodation and 90-day ties make him resident.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b1-01-3", type: "mr", marks: 2, diff: 2,
@@ -321,7 +321,7 @@
           answer: [1, 2],
           wrong: { 0: "Her husband lives overseas, so he gives no family tie.", 3: "The country tie counts only for someone resident in one of the previous three tax years.", 4: "Days in the current year decide how many ties are needed; they are not a tie themselves." },
           why: "The flat, available all year, gives an accommodation tie, and 40 or more days working over three hours in the UK give a work tie.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b1-01-4", type: "mc", marks: 2, diff: 3,
@@ -335,7 +335,7 @@
           answer: 2,
           wrong: { 0: "Two ties are enough for a newcomer only at 121 to 182 days.", 1: "One tie is enough only for someone previously resident at 121 to 182 days.", 3: "A newcomer can be resident at 46 to 120 days with enough ties (four or three)." },
           why: "A newcomer spending 91 to 120 days in the UK needs three ties. Liesl has two (accommodation and work), so she would not be resident.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b1-01-5", type: "match", marks: 2, diff: 2,
@@ -349,10 +349,10 @@
           cols: ["True", "False"],
           answer: [0, 1, 0, 1],
           why: "A UK resident is taxed on worldwide income; a non-resident is still taxed on UK income such as UK rent. Days count at midnight. The 90-day tie looks at the two previous tax years, when Liesl was not in the UK.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };

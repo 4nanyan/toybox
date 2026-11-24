@@ -6,7 +6,7 @@
       tldr: "Small gifts, marriage gifts, normal spending out of income, £3,000 a year and gifts to a spouse keep lifetime gifts out of tax.",
       icon: "shield",
       points: [
-        { h: "Spouse or civil partner", t: "Gifts between spouses or civil partners are **exempt without limit**, in lifetime and on death (both being long-term UK resident). Gifts to **charity** are exempt too." },
+        { h: "Spouse or civil partner", t: "Gifts between spouses or civil partners are **exempt without limit**, in lifetime and on death (both being long-term UK resident)." },
         { h: "Small gifts", t: "Outright gifts of up to **£250 per recipient per tax year** are exempt. If gifts to one person in a year total more than £250, **none** of it is covered by this exemption." },
         { h: "Marriage or civil partnership", t: "Gifts made on or before a wedding, in view of it: **£5,000** from a parent, **£2,500** from a grandparent, **£1,000** from anyone else, per marriage. Deduct before the annual exemption." },
         { h: "Normal expenditure out of income", t: "Gifts that are part of a **regular pattern**, made **out of income** (not capital) and leave the giver enough income to keep their **usual standard of living** are exempt, with no limit." },
@@ -112,7 +112,7 @@
         "PET = £20,000 - £6,000 = £14,000."
       ],
       why: "The current year's annual exemption is used first, then any unused exemption from the year before.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3a-02", o: "d3a", type: "mc", marks: 2, diff: 2,
@@ -121,7 +121,7 @@
       answer: 2,
       wrong: { 0: "This brings forward the whole £3,000 of 2024/25, but £1,000 of it was used.", 1: "This uses only the 2025/26 exemption, forgetting the £2,000 brought forward.", 3: "This brings forward the £1,000 used instead of the £2,000 left." },
       why: "2025/26 exemption £3,000 plus the unused £2,000 of 2024/25: £10,000 - £5,000 = £5,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3a-03", o: "d3a", type: "mc", marks: 2, diff: 2,
@@ -130,7 +130,7 @@
       answer: 2,
       wrong: { 0: "The small gifts exemption cannot cover part of a gift above £250.", 1: "Gifts above £250 to one person in a year lose the small gifts exemption.", 3: "A gift to an individual is a PET, whatever its size." },
       why: "The small gifts exemption applies only if gifts to the person total no more than £250 in the year; otherwise the annual exemption is used.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3a-04", o: "d3a", type: "num", marks: 2, diff: 2,
@@ -142,7 +142,7 @@
         "PET = £12,000 - £6,000 = £6,000."
       ],
       why: "A parent's wedding gift is first reduced by the £5,000 marriage exemption, then by the annual exemptions.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3a-05", o: "d3a", type: "match", marks: 2, diff: 1,
@@ -151,7 +151,7 @@
       cols: ["£5,000", "£2,500", "£1,000"],
       answer: [0, 1, 2, 0],
       why: "The marriage exemption is £5,000 for a parent, £2,500 for a grandparent and £1,000 for anyone else.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3a-06", o: "d3a", type: "mr", marks: 2, diff: 2,
@@ -166,7 +166,7 @@
       answer: [0, 3],
       wrong: { 1: "One-off gifts elsewhere do not show these payments are normal spending from income.", 2: "There is no money limit on this exemption; the £3,000 figure is the annual exemption.", 4: "The recipient's age is not a condition." },
       why: "The exemption needs gifts that are habitual, made out of income rather than capital, and leave the giver's usual standard of living intact.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3a-07", o: "d3a", type: "num", marks: 2, diff: 3,
@@ -177,7 +177,7 @@
         "Trust gift: £30,000 - £1,000 (rest of 2025/26) - £3,000 (2024/25 brought forward) = £26,000."
       ],
       why: "Annual exemptions are set against gifts in date order, using the current year's first and then the year before's.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3a-08", o: "d3a", type: "match", marks: 2, diff: 2,
@@ -191,7 +191,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "The spouse exemption has no limit; the small gifts exemption is all or nothing; the annual exemption carries forward one year and applies only to lifetime gifts.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3a-09", o: "d3a", type: "mc", marks: 2, diff: 1,
@@ -200,7 +200,7 @@
       answer: 2,
       wrong: { 0: "A gift to a civil partner is exempt in full; annual exemptions are not needed.", 1: "A CLT is a gift into a trust, not to a civil partner.", 3: "No survival period is needed; the gift is exempt at once." },
       why: "Gifts between spouses or civil partners who are both long-term UK resident are exempt without limit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3a-10", o: "d3a", type: "mc", marks: 2, diff: 2,
@@ -209,7 +209,7 @@
       answer: 3,
       wrong: { 0: "The gifts of £250 are small gifts and use no annual exemption.", 1: "No part of the £400 gift is a small gift, so the whole £400 uses the annual exemption.", 2: "The grandchildren's gifts are exempt as small gifts, so they do not use the annual exemption." },
       why: "Each £250 gift is within the small gifts limit. The £400 gift exceeds £250, so it is covered by £400 of the annual exemption.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3a-11", o: "d3a", type: "num", marks: 2, diff: 2,
@@ -221,7 +221,7 @@
         "PET = £12,000 - £2,500 - £6,000 = £3,500."
       ],
       why: "A grandparent's wedding gift gets £2,500 of marriage exemption before the annual exemptions.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3a-12", o: "d3a", type: "mc", marks: 2, diff: 2,
@@ -230,7 +230,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: the gift must be made on or before the marriage; statement 1 is right.", 2: "Statement 2 is wrong: a gift after the wedding is not made in view of it.", 3: "Statement 1 is right: the £250 limit applies per recipient per tax year." },
       why: "The small gifts limit renews each tax year. The marriage exemption needs a gift made on or before the wedding, in view of it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3a-13", o: "d3a", type: "mc", marks: 2, diff: 2,
@@ -239,7 +239,7 @@
       answer: 3,
       wrong: { 0: "A gift of up to £250 to one person in the year is a small gift.", 1: "Gifts to a civil partner are exempt.", 2: "Anyone may give £1,000 free of tax in view of a marriage." },
       why: "The £400 gift exceeds the small gifts limit, and with no annual exemption left it is a chargeable PET.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3a-14", o: "d3a", type: "num", marks: 2, diff: 3,
@@ -251,7 +251,7 @@
         "1 June 2025: £20,000 - £3,000 (2025/26) - £1,200 (2024/25) = £15,800."
       ],
       why: "Each year's gifts use that year's exemption first; only the previous year's unused amount carries forward.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // d3b: planning
     {
@@ -261,7 +261,7 @@
       answer: 3,
       wrong: { 0: "The annual exemption is the same whatever is given.", 1: "A gift of shares to an individual is a PET, like a gift of cash.", 2: "A lifetime gift is valued when made, not at death." },
       why: "A lifetime gift is valued when it is made, so giving assets expected to grow keeps the growth out of the giver's estate.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3b-02", o: "d3b", type: "mc", marks: 2, diff: 2,
@@ -270,7 +270,7 @@
       answer: 0,
       wrong: { 1: "Taper relief is for death within seven years; after seven years the gift is exempt.", 2: "A PET is never charged at the lifetime rate.", 3: "An exempt PET does not reduce the band available for the estate." },
       why: "A PET survived by seven years becomes fully exempt and falls out of the seven-year look-back for the estate.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3b-03", o: "d3b", type: "num", marks: 2, diff: 2,
@@ -282,7 +282,7 @@
         "Saving = £230,000 - £150,000 = £80,000."
       ],
       why: "A PET survived by seven years removes its value from the estate, which here would be taxed at 40%.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3b-04", o: "d3b", type: "mr", marks: 2, diff: 2,
@@ -297,16 +297,16 @@
       answer: [0, 2],
       wrong: { 1: "His nephew is not a direct descendant, so the residence nil rate band would be lost.", 3: "Cash in his estate is taxed just like investments.", 4: "The loan is a debt owed to him, so its value stays in his estate." },
       why: "Regular gifts from surplus income and annual exemption gifts are exempt at once and take value out of his estate.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3b-05", o: "d3b", type: "mc", marks: 2, diff: 2,
-      stem: "Jemima, who is divorced, plans to leave her home, worth £400,000, to her niece. Her estate is well above the nil rate band. How much inheritance tax would she save by leaving the home to her granddaughter instead?",
+      stem: "Jemima, who is divorced, plans to leave her home, worth £400,000, to her niece. Her estate, worth £1,200,000 in all, is well above the nil rate band. How much inheritance tax would she save by leaving the home to her granddaughter instead?",
       options: ["£35,000", "£130,000", "£70,000", "£0"],
       answer: 2,
       wrong: { 0: "This values the saving at the lifetime rate of 20%.", 1: "This is 40% of the nil rate band, not the residence band.", 3: "A granddaughter is a direct descendant, so the residence band becomes available." },
       why: "Leaving the home to a direct descendant gives a residence nil rate band of £175,000 (the home is worth more), saving £175,000 x 40% = £70,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3b-06", o: "d3b", type: "match", marks: 2, diff: 2,
@@ -320,7 +320,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "PETs survived by seven years are exempt and gifts are valued when made. Taper relief needs more than three years, and an unused band passes to the surviving spouse.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3b-07", o: "d3b", type: "mc", marks: 2, diff: 2,
@@ -329,7 +329,7 @@
       answer: 1,
       wrong: { 0: "Legacies to grandchildren are chargeable on Kenelm's death.", 2: "The nil rate band does not depend on who inherits.", 3: "The residence band depends on a home passing, not on investments." },
       why: "Skipping a generation means the wealth is taxed once, on Kenelm's death, instead of again when his daughter dies.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3b-08", o: "d3b", type: "mc", marks: 2, diff: 2,
@@ -338,7 +338,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: a gift is a disposal at market value; statement 1 is right.", 2: "Statement 2 is wrong: capital gains tax can arise on a lifetime gift.", 3: "Statement 1 is right: a PET bears no lifetime tax." },
       why: "A gift to an individual is a PET with no lifetime tax. A lifetime gift of a chargeable asset is a disposal for capital gains tax, while death is not.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3b-09", o: "d3b", type: "num", marks: 2, diff: 3,
@@ -351,25 +351,25 @@
         "Difference = £70,000 - £42,000 = £28,000."
       ],
       why: "Taper relief rises the longer the giver survives; four to five years cuts the death tax on the gift by 40%.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3b-10", o: "d3b", type: "mc", marks: 2, diff: 2,
-      stem: "Montague, whose estate is well above his bands, gives £3,000 to his nephew at the start of each tax year for five years, his only gifts. How much inheritance tax on his death do these gifts save, whenever he dies?",
+      stem: "Montague, whose estate is well above his bands, gives £3,000 to his nephew at the start of each tax year for five years, his only gifts, and dies during the sixth year. Compared with keeping the money, how much inheritance tax on his death do these gifts save?",
       options: ["£1,200", "£6,000", "£3,000", "£15,000"],
       answer: 1,
       wrong: { 0: "This is the saving for one year's gift only.", 2: "This values the saving at 20% instead of 40%.", 3: "This is the amount given, not the tax saved." },
       why: "Each £3,000 gift is covered by the annual exemption, so £15,000 leaves the estate at once, saving 40%: £6,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3b-11", o: "d3b", type: "mc", marks: 2, diff: 2,
       stem: "Which of the following would NOT reduce the inheritance tax on Nicolette's death?",
-      options: ["Leaving a legacy to a charity in her will", "Giving cash to her husband", "Selling shares to her son at full market value", "Making regular gifts from her surplus income"],
+      options: ["Using her £3,000 annual exemption each year", "Giving cash to her husband", "Selling shares to her son at full market value", "Making regular gifts from her surplus income"],
       answer: 2,
-      wrong: { 0: "Charity legacies are exempt and reduce the chargeable estate.", 1: "Gifts to a spouse are exempt and move value out of her estate.", 3: "Regular gifts from surplus income are exempt at once." },
+      wrong: { 0: "Gifts covered by the annual exemption are exempt and leave her estate at once.", 1: "Gifts to a spouse are exempt and move value out of her estate.", 3: "Regular gifts from surplus income are exempt at once." },
       why: "A sale at full value swaps the shares for cash of the same value, so her estate does not fall.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3b-12", o: "d3b", type: "mc", marks: 2, diff: 3,
@@ -378,14 +378,14 @@
       answer: 2,
       wrong: { 0: "The gift is within the £325,000 band, so no lifetime tax is due.", 1: "A gift into a trust is a CLT, not a PET.", 3: "Once seven years pass, the gift drops out of the look-back of later gifts and the estate." },
       why: "A CLT within the nil rate band bears no lifetime tax, and after seven years it no longer reduces the band for later transfers.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
     {
       id: "mtq-d3-01", area: "d", o: ["d3a", "d3b"],
-      scenario: "Ingrid is long-term UK resident and married to Lars. She made no gifts in 2024/25. Her gifts in 2025/26 are listed below. Every month since 2021 she has also paid £400 from her salary into a savings account for her grandson; she lives comfortably on the rest of her income.",
-      table: { caption: "Ingrid: gifts in 2025/26", head: ["Date", "Gift"], rows: [["20 April 2025", "£200 to each of her six godchildren"], ["15 June 2025", "£16,000 to her daughter on her wedding day"], ["1 September 2025", "£150,000 to Lars"], ["10 October 2025", "£40,000 to her nephew"]] },
+      scenario: "Ingrid and her husband, Lars, are both long-term UK resident. She made no gifts in 2024/25. Her gifts in 2025/26 are listed below. Every month since 2021 she has also paid £400 from her salary into a savings account for her grandson; she lives comfortably on the rest of her income. She plans to give £40,000 to her nephew on 10 October 2027 and to make no other gifts in 2026/27 or 2027/28.",
+      table: { caption: "Ingrid: gifts in 2025/26", head: ["Date", "Gift"], rows: [["20 April 2025", "£200 to each of her six godchildren"], ["15 June 2025", "£16,000 to her daughter on her wedding day"], ["1 September 2025", "£150,000 to Lars"], ["12 February 2026", "£1,000 to her friend Tomasz on his wedding day"]] },
       items: [
         {
           id: "mtq-d3-01-1", type: "num", marks: 2, diff: 2,
@@ -397,46 +397,46 @@
             "Less annual exemptions for 2025/26 and 2024/25, £6,000: PET = £5,000."
           ],
           why: "Small gifts use no annual exemption; the wedding gift takes the parent's marriage exemption and then both annual exemptions.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d3-01-2", type: "mc", marks: 2, diff: 2,
-          stem: "What is the potentially exempt transfer of 10 October 2025 after exemptions?",
+          stem: "If Ingrid makes the planned gift to her nephew on 10 October 2027, what will the potentially exempt transfer be after exemptions?",
           options: ["£34,000", "£37,000", "£40,000", "£39,750"],
-          answer: 2,
-          wrong: { 0: "Both annual exemptions were used by the wedding gift in June.", 1: "The 2025/26 exemption was used by the wedding gift.", 3: "The small gifts exemption cannot cover part of a larger gift." },
-          why: "The June wedding gift used both annual exemptions, so none is left and the whole £40,000 is a PET.",
-          rev: []
+          answer: 0,
+          wrong: { 1: "With no gifts in 2026/27, its unused exemption is brought forward too.", 2: "The annual exemptions for 2027/28 and 2026/27 are both available.", 3: "The small gifts exemption cannot cover part of a larger gift." },
+          why: "The annual exemption for 2027/28 and the unused one for 2026/27 bring the PET to £40,000 - £6,000 = £34,000.",
+          rev: ['fact']
         },
         {
           id: "mtq-d3-01-3", type: "match", marks: 2, diff: 2,
           stem: "Is each of the following fully exempt from inheritance tax?",
-          rows: ["The gifts to her godchildren", "The gift to Lars", "The monthly payments for her grandson", "The gift to her nephew"],
+          rows: ["The gifts to her godchildren", "The gift to Lars", "The gift to Tomasz", "The planned gift to her nephew"],
           cols: ["Yes", "No"],
           answer: [0, 0, 0, 1],
-          why: "Gifts of £200 are small gifts, gifts to a spouse are exempt and the regular payments are normal expenditure out of income. The nephew's gift is a PET.",
-          rev: []
+          why: "Gifts of £200 are small gifts, gifts to a spouse are exempt and anyone may give £1,000 in view of a marriage. The nephew's gift will be a PET.",
+          rev: ['fact']
         },
         {
           id: "mtq-d3-01-4", type: "mc", marks: 2, diff: 2,
           stem: "Which exemption covers the monthly payments for Ingrid's grandson?",
           options: ["The small gifts exemption", "The annual exemption", "Normal expenditure out of income", "None of them: each payment is a PET"],
           answer: 2,
-          wrong: { 0: "The payments total £4,800 a year, well above £250.", 1: "The annual exemptions were used by the wedding gift, and the payments do not need them.", 3: "They meet the conditions of the normal expenditure exemption." },
+          wrong: { 0: "The payments total £4,800 a year, well above £250.", 1: "The payments need no annual exemption: another exemption covers them in full, with no limit.", 3: "They meet the conditions of the normal expenditure exemption." },
           why: "The payments are regular, come from her salary and leave her usual standard of living intact, so they are exempt as normal expenditure out of income.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d3-01-5", type: "mc", marks: 2, diff: 2,
-          stem: "If Ingrid lives beyond 10 October 2032, how will the gift to her nephew be treated on her death?",
+          stem: "If Ingrid makes the planned gift to her nephew and lives beyond 10 October 2034, how will it be treated on her death?",
           options: ["Taxed with 80% taper relief", "Fully exempt", "Taxed at 20%", "Set against her residence nil rate band"],
           answer: 1,
           wrong: { 0: "Taper relief applies only to death within seven years.", 2: "A PET is never charged at the lifetime rate.", 3: "The residence band applies only to the death estate." },
           why: "A PET survived by seven years becomes fully exempt.",
-          rev: []
+          rev: ['fact']
         }
       ],
-      rev: []
+      rev: ['fact']
     }
   ]
 };
