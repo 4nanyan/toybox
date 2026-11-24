@@ -1071,7 +1071,7 @@
     },
     {
       id: "a2c-08", o: "a2c", type: "mc", marks: 2, diff: 3,
-      stem: "Hollin Co enters a series of pre-arranged circular loans that creates a deductible loss of £500,000 for corporation tax, though the company loses no money. HMRC considers the arrangement abusive. What follows under the General Anti-Abuse Rule?",
+      stem: "Hollivar Co enters a series of pre-arranged circular loans that creates a deductible loss of £500,000 for corporation tax, though the company loses no money. HMRC considers the arrangement abusive. What follows under the General Anti-Abuse Rule?",
       options: [
         "The directors are prosecuted and convicted for tax evasion offences",
         "The company's whole tax return is void",

@@ -106,11 +106,11 @@
         },
         {
           h: "CGT is not in the POAs",
-          t: "Capital gains tax is left out of the relevant amount. It is normally paid in full with the **balancing payment** on 31 January after the tax year; the exception is a gain on UK residential property (below)."
+          t: "Capital gains tax is left out of the relevant amount. It is normally paid with the **balancing payment** on 31 January after the tax year; UK residential property is the exception."
         },
         {
           h: "UK residential property: 60 days",
-          t: "A UK resident who sells **UK residential property** at a gain with CGT to pay (a let house or a second home, not a home covered in full by private residence relief) must file a **CGT return** and make a **payment on account of the CGT within 60 days of completion**, using the annual exempt amount and an estimate of the basic rate band left. It is set against the year's CGT; any balance is paid on 31 January."
+          t: "A UK resident selling **UK residential property** with CGT to pay (a let house, say) files a **CGT return** and pays the CGT **on account within 60 days** of completion. Any balance is paid on 31 January."
         },
         {
           h: "When no POA is due",
@@ -118,7 +118,7 @@
         },
         {
           h: "The balancing payment",
-          t: "Balancing payment = this year's income tax + class 4 NIC + CGT, less tax deducted at source, less the POAs paid (and any CGT already paid within 60 days on a residential property). If negative, HMRC **repays** the difference."
+          t: "Balancing payment = this year's income tax + class 4 NIC + CGT, less tax deducted at source, less the POAs and any 60-day CGT paid. If negative, HMRC **repays** the difference."
         },
         {
           h: "Claiming to reduce",
