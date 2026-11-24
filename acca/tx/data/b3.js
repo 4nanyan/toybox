@@ -430,7 +430,7 @@
         "Total = £26,000 + £33,000 = £59,000."
       ],
       why: "Under the tax year basis the profits of the tax year are taxed, time-apportioned by months from the periods of account that overlap it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3a-02", o: "b3a", type: "mc", marks: 2, diff: 2,
@@ -439,7 +439,7 @@
       answer: 2,
       wrong: { 0: "This taxes the accounts ending in the tax year, the old current year basis.", 1: "This takes half of each year instead of apportioning by months.", 3: "This taxes the later year's accounts in full." },
       why: "9/12 x £72,000 (April to December 2025) + 3/12 x £84,000 (January to March 2026) = £54,000 + £21,000 = £75,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3a-03", o: "b3a", type: "num", marks: 2, diff: 1,
@@ -450,7 +450,7 @@
         "8/12 x £36,000 = £24,000."
       ],
       why: "The first tax year taxes profits from the start of trading to the next 5 April, apportioned by months from the first accounts.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3a-04", o: "b3a", type: "mc", marks: 2, diff: 2,
@@ -459,7 +459,7 @@
       answer: 1,
       wrong: { 0: "This divides by 12 months instead of the 14 months of the period.", 2: "This taxes the whole first period in the first tax year.", 3: "This counts 6 months; November 2025 to March 2026 is 5 months." },
       why: "2025/26 takes 1 November 2025 to 5 April 2026, 5 of the 14 months: 5/14 x £42,000 = £15,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3a-05", o: "b3a", type: "num", marks: 2, diff: 3,
@@ -471,7 +471,7 @@
         "6/9 x £27,000 = £18,000. The year to 31 December 2024 ended before 6 April 2025, so none of it falls in 2025/26."
       ],
       why: "The final tax year taxes profits from 6 April to the date trading stops; here they all come from the final 9-month period.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3a-06", o: "b3a", type: "mc", marks: 2, diff: 1,
@@ -480,7 +480,7 @@
       answer: 0,
       wrong: { 1: "31 January is a filing and payment date, not the end of the tax year.", 2: "6 April is the first day of a tax year, not its end.", 3: "30 April has no special status for the basis of assessment." },
       why: "Accounts ending on 31 March (or 1 to 4 April) are treated as ending on 5 April, the last day of the tax year.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3a-07", o: "b3a", type: "mc", marks: 2, diff: 2,
@@ -489,7 +489,7 @@
       answer: 3,
       wrong: { 0: "This is the accruals basis: sales invoiced and expenses incurred.", 1: "This deducts all bills incurred, though £2,000 was still unpaid.", 2: "This uses invoiced sales and paid expenses and leaves out the machine." },
       why: "Cash basis: receipts £74,000 less expenses paid £30,000 less the machine £4,000 (plant is deducted when paid) = £40,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3a-08", o: "b3a", type: "mr", marks: 2, diff: 2,
@@ -504,7 +504,7 @@
       answer: [0, 2],
       wrong: { 1: "Companies must use the accruals basis.", 3: "Under the cash basis only cars get capital allowances.", 4: "From 2024/25 there is no turnover limit to enter the cash basis." },
       why: "From 2024/25 the cash basis is the default for unincorporated businesses, which may elect for accruals instead; spending on plant other than cars is deducted when paid.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3a-09", o: "b3a", type: "mc", marks: 2, diff: 2,
@@ -518,7 +518,7 @@
       answer: 3,
       wrong: { 0: "There is no turnover limit for the cash basis from 2024/25.", 1: "Partnerships whose partners are all individuals may use it.", 2: "A new trader may use it; it is the default." },
       why: "The cash basis is for unincorporated businesses run by individuals; limited liability partnerships and companies cannot use it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3a-10", o: "b3a", type: "match", marks: 2, diff: 2,
@@ -532,7 +532,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 0, 1],
       why: "The tax year basis taxes the profits arising in each tax year, so nothing is taxed twice. The final tax year runs from 6 April to the date trading stops, not the last 12 months.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3a-11", o: "b3a", type: "mc", marks: 2, diff: 2,
@@ -546,7 +546,7 @@
       answer: 2,
       wrong: { 0: "Taxing income when received is the essence of the cash basis.", 1: "Expenses are deducted when paid under the cash basis.", 3: "Cars are the one kind of asset that keeps capital allowances under the cash basis." },
       why: "Under the cash basis, money owed by customers is not taxed until it is received; taxing receivables is a feature of the accruals basis.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3a-12", o: "b3a", type: "num", marks: 2, diff: 2,
@@ -558,7 +558,7 @@
         "Total = £7,500 + £33,750 = £41,250."
       ],
       why: "The profits of the two periods of account overlapping 2025/26 are time-apportioned by months into the tax year.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3a-13", o: "b3a", type: "mc", marks: 2, diff: 1,
@@ -572,7 +572,7 @@
       answer: 0,
       wrong: { 1: "The final tax year starts on 6 April, not 12 months before cessation.", 2: "No trading takes place in 2026/27.", 3: "2024/25 is the penultimate tax year; trading continued into 2025/26." },
       why: "The final tax year is the one in which trading stops, and it taxes profits from 6 April to the date of cessation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3a-14", o: "b3a", type: "mc", marks: 2, diff: 2,
@@ -581,7 +581,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: the first tax year is the one in which trading starts, 2025/26.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: 9 months come from one year's accounts and 3 from the next." },
       why: "With a 31 December year end, 2025/26 takes April to December 2025 from one year and January to March 2026 from the next. Trading that starts in 2025/26 is first taxed in 2025/26.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3a-15", o: "b3a", type: "mc", marks: 2, diff: 3,
@@ -590,7 +590,7 @@
       answer: 2,
       wrong: { 0: "This taxes the year ending in 2026/27, the old current year basis.", 1: "This taxes the later year's accounts in full.", 3: "This takes half of each year instead of apportioning by months." },
       why: "2026/27: April to October 2026 is 7/12 x £30,000 = £17,500; November 2026 to March 2027 is 5/12 x £42,000 = £17,500. Total £35,000.",
-      rev: []
+      rev: ['fact']
     },
     // b3b: the badges of trade
     {
@@ -605,7 +605,7 @@
       answer: 0,
       wrong: { 1: "He bought the fabric; nothing was inherited.", 2: "Nothing suggests a forced sale; he bought to resell.", 3: "He held the fabric for two months, a short time." },
       why: "Bulk goods that cannot be used personally or produce income are bought to sell: the subject matter points to trading.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-02", o: "b3b", type: "mr", marks: 2, diff: 1,
@@ -620,7 +620,7 @@
       answer: [0, 2],
       wrong: { 1: "An inherited asset was not acquired with a view to resale.", 3: "Long personal enjoyment points to an investment or personal asset.", 4: "A sale forced by circumstances points away from trading." },
       why: "Short-term finance that only a sale can repay, and supplementary work to make an asset more saleable, are both badges of trade.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-03", o: "b3b", type: "match", marks: 2, diff: 2,
@@ -634,7 +634,7 @@
       cols: ["Frequency", "Supplementary work", "Length of ownership", "Reason for sale"],
       answer: [0, 1, 2, 3],
       why: "Repeated deals show frequency; dividing land into plots is supplementary work; a 30-year holding is length of ownership; a sale to meet an emergency is about the circumstances of the sale.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-04", o: "b3b", type: "mc", marks: 2, diff: 1,
@@ -648,7 +648,7 @@
       answer: 2,
       wrong: { 0: "A profit alone does not make a sale trading.", 1: "Art is often held for enjoyment or investment, and the other badges point away from trading.", 3: "The sale has nothing to do with any employment." },
       why: "An inherited asset, held for many years and enjoyed personally, sold once and without supplementary work, is not a trading asset: any gain is a capital gain.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-05", o: "b3b", type: "mc", marks: 2, diff: 2,
@@ -662,7 +662,7 @@
       answer: 0,
       wrong: { 1: "Houses can be investments, but the other badges here point strongly to trading.", 2: "Repeated deals make all of them trading, not only the later ones.", 3: "Six months is a short holding, pointing to trading." },
       why: "Frequent, similar deals, short ownership and renovation to sell are badges of trade, so his profits are trading income.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-06", o: "b3b", type: "mc", marks: 2, diff: 1,
@@ -676,7 +676,7 @@
       answer: 1,
       wrong: { 0: "Length of ownership is a badge of trade.", 2: "Supplementary work is a badge of trade.", 3: "Frequency of transactions is a badge of trade." },
       why: "The badges look at the asset and the transactions (subject matter, ownership, frequency, work done, reason for sale, motive), not the seller's age.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-07", o: "b3b", type: "mc", marks: 2, diff: 2,
@@ -685,7 +685,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: investors also hope for a profit, so motive is only one badge.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct: personal enjoyment points away from trading." },
       why: "Motive is one badge among several and does not decide the matter. Subject matter that gives personal enjoyment suggests an asset was not bought to trade.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-08", o: "b3b", type: "mc", marks: 2, diff: 2,
@@ -699,7 +699,7 @@
       answer: 2,
       wrong: { 0: "No supplementary work is described, and the subject matter is not the main point here.", 1: "These are not the badges the facts speak to most clearly.", 3: "Nothing is said about how she financed the purchase." },
       why: "Seven years' ownership is long, and selling to raise money for a personal need is a reason for sale that points away from trading.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-09", o: "b3b", type: "mc", marks: 2, diff: 2,
@@ -713,7 +713,7 @@
       answer: 1,
       wrong: { 0: "Trading income is taxable.", 2: "Capital gains tax rates are lower than the higher income tax rates, and there is an annual exempt amount.", 3: "Both trading income and capital gains are reported." },
       why: "If the sale is trading, the profit is income, taxed at up to 45% with class 4 NIC; if not, any gain falls under capital gains tax with its annual exempt amount.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-10", o: "b3b", type: "mc", marks: 2, diff: 2,
@@ -722,7 +722,7 @@
       answer: 0,
       wrong: { 1: "The facts describe work on one block of land, not repeated purchases.", 2: "Nothing is said about how he acquired it, other than buying.", 3: "Nothing suggests a forced or unplanned sale." },
       why: "Work done to make an asset more marketable, such as splitting land into plots and adding roads, is supplementary work, a sign of trading.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-11", o: "b3b", type: "match", marks: 2, diff: 2,
@@ -736,7 +736,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "A single deal can be trading if the subject matter points to it. Short-term finance and a quick resale are badges of trade. An asset received as a gift was not bought to resell.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-12", o: "b3b", type: "mc", marks: 2, diff: 3,
@@ -750,7 +750,7 @@
       answer: 3,
       wrong: { 0: "One deal can be trading when the subject matter is bought only to sell.", 1: "Having a job does not stop someone trading on the side.", 2: "The profit has nothing to do with her nursing job." },
       why: "200 crates of wine are far more than anyone could drink and produce no income: bought only to resell, and sold within a month. The subject matter and short ownership point to trading.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-13", o: "b3b", type: "mc", marks: 2, diff: 2,
@@ -764,7 +764,7 @@
       answer: 2,
       wrong: { 0: "Splitting goods into saleable lots is supplementary work, pointing to trading.", 1: "Frequent similar sales point to trading.", 3: "A profit motive at purchase points to trading." },
       why: "An asset that produces income, such as rent, is more likely held as an investment, so the subject matter points away from trading.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-14", o: "b3b", type: "mc", marks: 2, diff: 1,
@@ -778,7 +778,7 @@
       answer: 0,
       wrong: { 1: "The badge is about how often the person deals, not about value.", 2: "There is no minimum number of deals.", 3: "No single badge always decides the question." },
       why: "Several similar transactions suggest an organised activity: each sale may then be trading even if one alone would not be.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // b3c: adjusting profit for tax
     {
@@ -792,7 +792,7 @@
         "£47,300 + £5,400 + £900 + £2,100 = £55,700."
       ],
       why: "Depreciation, customer entertaining and capital costs are not allowable; entertaining staff is allowed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-02", o: "b3c", type: "mc", marks: 2, diff: 2,
@@ -801,7 +801,7 @@
       answer: 2,
       wrong: { 0: "This adds back all the gifts, but the pens are allowable.", 1: "This adds back only the hampers; the whisky is drink, which is never allowed.", 3: "This adds back only the whisky; the hampers are food and over £50 each." },
       why: "Gifts are allowed only if they carry a conspicuous advert, cost £50 or less per person a year and are not food, drink, tobacco or vouchers. Whisky £600 + hampers £300 = £900 added back.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-03", o: "b3c", type: "mc", marks: 2, diff: 1,
@@ -810,7 +810,7 @@
       answer: 3,
       wrong: { 0: "Only the private share is disallowed; the business share is allowed.", 1: "This adds back the business share, which is allowable.", 2: "The owner's private use must be added back." },
       why: "Only the owner's private share is disallowed: 40% x £7,500 = £3,000 added back.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-04", o: "b3c", type: "mr", marks: 2, diff: 2,
@@ -825,7 +825,7 @@
       answer: [0, 2],
       wrong: { 1: "Depreciation is never allowable; capital allowances replace it.", 3: "Income tax is the trader's personal liability, not a trading cost.", 4: "Fines on the trader for breaking the law are not allowable." },
       why: "Interest on a business loan is a revenue cost of the trade, and entertaining staff is allowed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-05", o: "b3c", type: "mc", marks: 2, diff: 2,
@@ -839,7 +839,7 @@
       answer: 2,
       wrong: { 0: "The 2016 survey was more than 7 years before trading began.", 1: "Pre-trading revenue costs of the last 7 years are allowable.", 3: "Pre-trading costs are treated as incurred on the first day of trading, not when paid." },
       why: "Revenue costs incurred in the 7 years before trading starts are allowable, treated as incurred on the first day of trading: £3,600 + £1,200 = £4,800.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-06", o: "b3c", type: "num", marks: 2, diff: 2,
@@ -853,7 +853,7 @@
         "£38,000 + £4,200 - £700 + £1,300 = £42,800."
       ],
       why: "Goods taken for own use are treated as sold at their selling price. Profits and losses on selling fixed assets are not trading items.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-07", o: "b3c", type: "mc", marks: 2, diff: 2,
@@ -862,7 +862,7 @@
       answer: 0,
       wrong: { 1: "Lease costs are mostly allowed; only 15% is disallowed.", 2: "A car with CO2 over 50 g/km has part of its lease cost disallowed.", 3: "This uses the car benefit percentage (33%), which has nothing to do with lease costs." },
       why: "For a leased car with CO2 emissions over 50 g/km, 15% of the lease cost is disallowed: 15% x £6,000 = £900. The employee's private use does not matter.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-08", o: "b3c", type: "match", marks: 2, diff: 2,
@@ -876,7 +876,7 @@
       cols: ["Allowable", "Not allowable"],
       answer: [1, 0, 0, 1],
       why: "The owner's salary is drawings. Reasonable pay for a spouse's real work and debt collection costs are trading expenses. An extension is capital.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-09", o: "b3c", type: "num", marks: 2, diff: 3,
@@ -890,7 +890,7 @@
         "£61,250 + £9,400 + £500 + £2,300 - £4,800 = £68,650."
       ],
       why: "Capital items and donations to national charities (relieved instead under gift aid) are disallowed; renewing a lease of 50 years or less is allowed; non-trading income is deducted.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-10", o: "b3c", type: "mc", marks: 2, diff: 2,
@@ -904,7 +904,7 @@
       answer: 1,
       wrong: { 0: "Renewing a short lease (50 years or less) is an allowable revenue cost.", 2: "A specific trade debt written off is allowable.", 3: "Interest on borrowing for the trade is allowable." },
       why: "Legal fees on acquiring a new lease are capital, so they are not allowable; fees on renewing a short lease are.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-11", o: "b3c", type: "mc", marks: 2, diff: 2,
@@ -913,7 +913,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: depreciation of any kind is added back.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: it is the test for a trader's expenses." },
       why: "The wholly and exclusively test decides whether a revenue expense is allowable. Depreciation is never allowable, whatever the method; capital allowances replace it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-12", o: "b3c", type: "num", marks: 2, diff: 2,
@@ -924,7 +924,7 @@
         "£4,800 x 1/6 = £800."
       ],
       why: "Where a business part of a cost can be identified, that part is allowable even though the rest is private. It is a deduction because it is not in the accounts.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-13", o: "b3c", type: "mc", marks: 2, diff: 1,
@@ -938,7 +938,7 @@
       answer: 3,
       wrong: { 0: "Wages to employees are allowable, but an owner's own pay is drawings.", 1: "Deducting would relieve the drawings twice.", 2: "None of the owner's drawings is allowable." },
       why: "A sole trader cannot employ herself: her 'wages' are drawings, an appropriation of profit, so the whole £20,000 is added back.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-14", o: "b3c", type: "mc", marks: 2, diff: 2,
@@ -947,7 +947,7 @@
       answer: 2,
       wrong: { 0: "The period is much longer than 12 months.", 1: "Three years is the period for early years loss relief, not pre-trading costs.", 3: "The rule is not tied to a tax year." },
       why: "Pre-trading revenue costs of the 7 years before trading starts are deductible, treated as incurred on the first day of trading.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-15", o: "b3c", type: "mc", marks: 2, diff: 3,
@@ -956,7 +956,7 @@
       answer: 0,
       wrong: { 1: "This adds back all the repairs and leaves the bank interest in.", 2: "This adds back all the repairs; both are repairs of usable assets and allowable.", 3: "This adds back the windows; replacing broken parts is a repair." },
       why: "Repairs to a building that was usable when bought, and replacing broken windows, are allowable repairs. Only the bank interest, savings income, is deducted: £24,000 - £250 = £23,750.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // b3d: capital allowances on plant and machinery
     {
@@ -970,7 +970,7 @@
         "Total = £18,000 + £6,030 = £24,030."
       ],
       why: "New plant gets the 100% AIA; the main pool, after deducting the lower of proceeds and cost, gets an 18% WDA.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3d-02", o: "b3d", type: "mc", marks: 2, diff: 1,
@@ -979,7 +979,7 @@
       answer: 3,
       wrong: { 0: "Cars never get the AIA.", 1: "6% is for cars with CO2 over 50 g/km.", 2: "The car is plant and qualifies for a WDA." },
       why: "A car of 1-50 g/km goes to the main pool at 18%: £16,000 x 18% = £2,880. The employee's private use does not restrict the allowance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3d-03", o: "b3d", type: "mc", marks: 2, diff: 2,
@@ -988,7 +988,7 @@
       answer: 1,
       wrong: { 0: "This is the full allowance before restricting it to his business use.", 2: "This uses 18%; a car over 50 g/km gets 6%.", 3: "This uses 18% and ignores his private use." },
       why: "Over 50 g/km: 6% a year, in its own column because of the owner's private use. £20,000 x 6% = £1,200; claim 75% = £900.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3d-04", o: "b3d", type: "mc", marks: 2, diff: 2,
@@ -997,7 +997,7 @@
       answer: 2,
       wrong: { 0: "This ignores her private use, which restricts the allowance.", 1: "This gives an 18% WDA; a new zero emission car gets a 100% first-year allowance.", 3: "This gives 18% and then restricts it." },
       why: "A new zero emission car gets a 100% first-year allowance, restricted to her 70% business use: £30,000 x 70% = £21,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3d-05", o: "b3d", type: "mc", marks: 2, diff: 2,
@@ -1006,7 +1006,7 @@
       answer: 2,
       wrong: { 0: "This is the limit for a 12-month period; it is scaled up for a longer one.", 1: "This scales the limit down, as if the period were shorter than 12 months.", 3: "This is the limit for an 18-month period." },
       why: "The AIA limit is scaled by the length of the period: £1,000,000 x 15/12 = £1,250,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3d-06", o: "b3d", type: "mc", marks: 2, diff: 2,
@@ -1015,7 +1015,7 @@
       answer: 0,
       wrong: { 1: "This gives a full year's 18% for a 6-month period.", 2: "This scales twice: 18% x 3/12.", 3: "This uses 6%, the special rate pool rate, instead of 18%." },
       why: "WDAs are scaled for a short period: £50,000 x 18% x 6/12 = £4,500.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3d-07", o: "b3d", type: "num", marks: 2, diff: 2,
@@ -1027,7 +1027,7 @@
         "A negative pool gives a balancing charge of £3,000, added to profit."
       ],
       why: "When the disposal value deducted exceeds the pool balance, the excess is a balancing charge, even while the trade continues.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3d-08", o: "b3d", type: "mc", marks: 2, diff: 2,
@@ -1036,7 +1036,7 @@
       answer: 1,
       wrong: { 0: "This gives 18% on £900; a pool of £1,000 or less may be written off in full.", 2: "This gives 18% on the pool before deducting the disposal.", 3: "The pool still has a balance to claim on." },
       why: "Pool after the disposal: £2,400 - £1,500 = £900. A pool of £1,000 or less may be claimed in full as a small pool allowance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3d-09", o: "b3d", type: "mc", marks: 2, diff: 2,
@@ -1045,7 +1045,7 @@
       answer: 3,
       wrong: { 0: "Proceeds above original cost are not deducted; the excess is a capital matter.", 1: "This is the gain over cost, not the disposal value.", 2: "A disposal is always deducted from the pool." },
       why: "The disposal value deducted from the pool is the lower of sale proceeds and original cost: £6,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3d-10", o: "b3d", type: "mr", marks: 2, diff: 1,
@@ -1060,7 +1060,7 @@
       answer: [0, 2],
       wrong: { 1: "A building is the setting in which the business is carried on, not plant.", 3: "Land is never plant.", 4: "A car park surface is part of the setting, not apparatus." },
       why: "Plant is apparatus used to carry on the business: software and a van qualify; buildings, land and surfaces are the setting.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3d-11", o: "b3d", type: "mc", marks: 2, diff: 2,
@@ -1074,7 +1074,7 @@
       answer: 1,
       wrong: { 0: "There is no WDA in the period of cessation.", 2: "The proceeds are below the pool balance, so the result is an allowance.", 3: "No WDA is given in the final period; the pool is cleared by one balancing adjustment." },
       why: "In the final period there is no AIA or WDA. The pool, £12,000 - £9,000 = £3,000, is cleared by a balancing allowance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3d-12", o: "b3d", type: "mc", marks: 2, diff: 3,
@@ -1083,7 +1083,7 @@
       answer: 3,
       wrong: { 0: "This is the full balancing allowance before restricting it to business use.", 1: "This is the private share, which is disallowed.", 2: "This is the sale proceeds, not the allowance." },
       why: "A private-use asset in its own column gives a balancing allowance on sale: £10,000 - £7,000 = £3,000, of which the 70% business share, £2,100, is claimed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3d-13", o: "b3d", type: "num", marks: 2, diff: 3,
@@ -1096,7 +1096,7 @@
         "Total = £1,000,000 + £12,600 = £1,012,600."
       ],
       why: "Spending above the AIA limit goes into the main pool and gets an 18% WDA in the same period.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3d-14", o: "b3d", type: "mc", marks: 2, diff: 2,
@@ -1105,7 +1105,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: disposals above the pool balance give a charge at any time.", 1: "Statement 1 is also correct: a pool keeps a balance until cessation.", 3: "Both statements describe the pooling rules correctly." },
       why: "A pool carries any balance forward and is cleared by a balancing allowance only on cessation, but a negative balance gives a balancing charge whenever it arises.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3d-15", o: "b3d", type: "match", marks: 2, diff: 2,
@@ -1118,7 +1118,7 @@
       cols: ["Main pool", "Special rate pool", "Its own column"],
       answer: [0, 1, 2],
       why: "Cars of 1-50 g/km go to the main pool and those over 50 g/km to the special rate pool, whoever uses them; only the owner's private use puts a car in its own column.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3d-16", o: "b3d", type: "mc", marks: 2, diff: 1,
@@ -1127,7 +1127,7 @@
       answer: 3,
       wrong: { 0: "Machinery qualifies for the AIA.", 1: "Vans are not cars and qualify for the AIA.", 2: "Computers qualify for the AIA." },
       why: "Cars never qualify for the AIA; they go to the main or special rate pool by CO2, or get a first-year allowance if new and zero emission.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // b3e: structures and buildings allowance, short-life assets, the special rate pool
     {
@@ -1139,7 +1139,7 @@
         "In use for 6 months of the year (October to March): £8,400 x 6/12 = £4,200."
       ],
       why: "SBA is 3% a year of construction cost, from the date the building is brought into use, time-apportioned in the first period.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3e-02", o: "b3e", type: "mc", marks: 2, diff: 2,
@@ -1148,7 +1148,7 @@
       answer: 2,
       wrong: { 0: "This includes the land, which never qualifies.", 1: "This gives the allowance on the land only.", 3: "This uses 6%; SBA is 3%." },
       why: "SBA is 3% of the cost excluding land: (£650,000 - £150,000) x 3% = £15,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3e-03", o: "b3e", type: "mc", marks: 2, diff: 1,
@@ -1162,7 +1162,7 @@
       answer: 1,
       wrong: { 0: "A warehouse is a non-residential structure used in the business.", 2: "Offices qualify.", 3: "Shops qualify." },
       why: "SBA is for non-residential structures; dwellings, such as flats let to tenants, are excluded.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3e-04", o: "b3e", type: "mc", marks: 2, diff: 2,
@@ -1171,7 +1171,7 @@
       answer: 1,
       wrong: { 0: "This uses the price Quentin paid; the buyer continues on the original cost.", 2: "A buyer takes over the remaining SBA of a second-hand building.", 3: "This gives 3% on the excess of the price over the original cost." },
       why: "On a sale there is no balancing adjustment: the buyer continues to claim 3% of the original construction cost, £400,000 x 3% = £12,000 a year.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3e-05", o: "b3e", type: "mc", marks: 2, diff: 2,
@@ -1185,7 +1185,7 @@
       answer: 2,
       wrong: { 0: "The AIA does not depend on the election.", 1: "A short-life asset still gets an 18% WDA.", 3: "A balancing charge can still arise on a short-life asset sold for more than its written down value." },
       why: "In the main pool a loss in value on sale is relieved only slowly through WDAs. A short-life asset sold within 8 years gives an immediate balancing allowance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3e-06", o: "b3e", type: "num", marks: 2, diff: 2,
@@ -1197,7 +1197,7 @@
         "Balancing allowance = £9,840 - £4,000 = £5,840."
       ],
       why: "A short-life asset sits in its own column, so a sale for less than its written down value within 8 years gives a balancing allowance at once.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3e-07", o: "b3e", type: "mc", marks: 2, diff: 2,
@@ -1211,7 +1211,7 @@
       answer: 0,
       wrong: { 1: "No balancing allowance arises while the asset is still owned.", 2: "The value is not lost; it continues in the main pool.", 3: "Short-life treatment ends after 8 years." },
       why: "If a short-life asset has not been disposed of by the end of the 8th year after the period of purchase, its written down value is transferred to the main pool.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3e-08", o: "b3e", type: "mr", marks: 2, diff: 2,
@@ -1226,7 +1226,7 @@
       answer: [0, 2],
       wrong: { 1: "Furniture is ordinary plant in the main pool.", 3: "Vans go to the main pool (after any AIA).", 4: "Computers go to the main pool." },
       why: "Integral features, such as electrical and lighting systems, and thermal insulation of a business building are special rate expenditure, with a 6% WDA.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3e-09", o: "b3e", type: "num", marks: 2, diff: 2,
@@ -1237,7 +1237,7 @@
         "WDA at 6%: £38,000 x 6% = £2,280."
       ],
       why: "Cars with CO2 over 50 g/km go to the special rate pool, which gets a 6% WDA; an employee's private use does not restrict it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3e-10", o: "b3e", type: "mc", marks: 2, diff: 3,
@@ -1251,7 +1251,7 @@
       answer: 1,
       wrong: { 0: "Spending left over in the main pool gets 18%; left in the special rate pool it gets only 6%.", 2: "An equal split leaves more special rate spending at the low 6% rate.", 3: "Not claiming the AIA gives smaller allowances now." },
       why: "Spending not covered by the AIA gets a WDA: 18% in the main pool but only 6% in the special rate pool. Using the AIA first on special rate spending, such as an integral feature, gives more relief.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3e-11", o: "b3e", type: "mc", marks: 2, diff: 1,
@@ -1260,7 +1260,7 @@
       answer: 0,
       wrong: { 1: "6% is the special rate pool WDA.", 2: "18% is the main pool WDA.", 3: "100% is the AIA or the first-year allowance for new zero emission cars." },
       why: "SBA is 3% a year of the qualifying cost, straight line, from when the structure is brought into use.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3e-12", o: "b3e", type: "mc", marks: 2, diff: 2,
@@ -1269,7 +1269,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: land never qualifies for SBA.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct: cars are excluded from short-life treatment." },
       why: "SBA covers construction costs only, never land. Cars have their own rules and cannot be short-life assets.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3e-13", o: "b3e", type: "num", marks: 2, diff: 3,
@@ -1281,7 +1281,7 @@
         "SBA = £9,000 x 9/12 = £6,750; the buyer claims the rest of the year."
       ],
       why: "SBA is time-apportioned between seller and buyer in the period of sale, with no balancing adjustment.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3e-14", o: "b3e", type: "mc", marks: 2, diff: 2,
@@ -1295,7 +1295,7 @@
       answer: 3,
       wrong: { 0: "Proceeds above the written down value give a charge, not an allowance.", 1: "This compares cost with proceeds; the charge is proceeds less written down value.", 2: "A short-life asset sold for more than its written down value gives a balancing charge." },
       why: "Disposal value (lower of proceeds and cost) £4,200 exceeds the written down value of £3,000, so a balancing charge of £1,200 arises.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3e-15", o: "b3e", type: "match", marks: 2, diff: 2,
@@ -1309,7 +1309,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Non-residential buildings qualify for SBA but homes do not. Plant expected to last under 8 years can be a short-life asset. Thermal insulation is special rate expenditure.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // b3f: trading loss relief against total income, gains and future profits
     {
@@ -1322,7 +1322,7 @@
         "Loss left = £26,000 - £17,000 = £9,000."
       ],
       why: "A claim against total income uses the loss up to the whole of that year's income; the rest can be claimed for the previous year or carried forward.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3f-02", o: "b3f", type: "mc", marks: 2, diff: 2,
@@ -1336,7 +1336,7 @@
       answer: 3,
       wrong: { 0: "A claim against total income cannot be restricted to keep the personal allowance.", 1: "There is no choice of amount: the claim is all or nothing.", 2: "He cannot use more loss than he has: £20,000." },
       why: "The claim sets off as much of the loss as possible: all £20,000 against £22,000 of income, leaving £2,000 covered by part of the personal allowance; the rest of the allowance is wasted.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3f-03", o: "b3f", type: "num", marks: 2, diff: 2,
@@ -1348,7 +1348,7 @@
         "Most he can set against his employment income = £65,000."
       ],
       why: "Relief against income other than profits of the same trade is capped at the higher of £50,000 and 25% of adjusted total income.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3f-04", o: "b3f", type: "num", marks: 2, diff: 3,
@@ -1361,7 +1361,7 @@
         "Total relieved in 2024/25 = £20,000 + £50,000 = £70,000."
       ],
       why: "The cap does not apply to relief against profits of the same trade; against other income, relief is limited to the higher of £50,000 and 25% of adjusted total income.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3f-05", o: "b3f", type: "mc", marks: 2, diff: 1,
@@ -1375,7 +1375,7 @@
       answer: 1,
       wrong: { 0: "A carried-forward loss is not set against other income.", 2: "Gains are only available through a total income claim in the same year.", 3: "Only the trade that made the loss." },
       why: "A trading loss carried forward is set against the first available future profits of the same trade, as far as they go.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3f-06", o: "b3f", type: "mc", marks: 2, diff: 2,
@@ -1389,7 +1389,7 @@
       answer: 0,
       wrong: { 1: "Relief against gains is an extension of the claim against total income, which must come first.", 2: "The extension applies to gains of the same year as the income claim.", 3: "A loss can be extended to gains once the income claim is made." },
       why: "Once a claim against total income of a year is made, any loss left can be set against chargeable gains of that year, after current and brought forward capital losses.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3f-07", o: "b3f", type: "mc", marks: 2, diff: 2,
@@ -1398,7 +1398,7 @@
       answer: 2,
       wrong: { 0: "This is the filing date for the 2025/26 return; the claim has 12 months more.", 1: "This is the end of the following tax year, not the claim date.", 3: "Four years from the end of the tax year is the general time limit, not this claim's." },
       why: "A claim against total income is due within 12 months of 31 January after the tax year of the loss: 31 January 2027 + 12 months = 31 January 2028.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3f-08", o: "b3f", type: "mr", marks: 2, diff: 2,
@@ -1413,7 +1413,7 @@
       answer: [0, 3],
       wrong: { 1: "Three years back is early years relief, for new trades only.", 2: "The loss is set against non-savings income first.", 4: "The cap applies only to relief against other income." },
       why: "Relief is for the loss year and/or the year before, in either order; because it cannot be restricted, it may waste the personal allowance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3f-09", o: "b3f", type: "num", marks: 2, diff: 1,
@@ -1425,7 +1425,7 @@
         "Loss carried forward = £14,000 - £9,000 = £5,000."
       ],
       why: "A loss carried forward is set only against profits of the same trade, as far as they go; the rest continues to be carried forward.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3f-10", o: "b3f", type: "mc", marks: 2, diff: 3,
@@ -1439,7 +1439,7 @@
       answer: 3,
       wrong: { 0: "His 2025/26 income is almost all covered by the personal allowance, which would be wasted.", 1: "Carrying forward delays relief, against small profits taxed at low rates.", 2: "Claiming 2025/26 first still wastes most of that year's personal allowance." },
       why: "In 2024/25 the loss saves tax at 40% and 20% on income of £60,000, and his 2025/26 personal allowance stays in use.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3f-11", o: "b3f", type: "mc", marks: 2, diff: 2,
@@ -1448,7 +1448,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: a carried-forward loss is used only against profits of the same trade.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: the claims are independent, in either order." },
       why: "Either year, or both in either order, may be claimed. Carry forward relief is restricted to future profits of the same trade.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3f-12", o: "b3f", type: "match", marks: 2, diff: 2,
@@ -1462,7 +1462,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Carry forward is uncapped and takes any loss left. A total income claim is all or nothing. The cap is the higher of £50,000 and 25%, not the lower.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3f-13", o: "b3f", type: "num", marks: 2, diff: 2,
@@ -1474,7 +1474,7 @@
         "Loss of 2025/26 = £18,000 + £2,000 = £20,000."
       ],
       why: "Under the tax year basis a loss of the tax year is found the same way as a profit, by apportioning the periods of account by months.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3f-14", o: "b3f", type: "mc", marks: 2, diff: 2,
@@ -1488,7 +1488,7 @@
       answer: 0,
       wrong: { 1: "Savings income comes after non-savings income.", 2: "Dividends come last.", 3: "The order is set by law, not by choice." },
       why: "Loss relief is set against non-savings income first, then savings income, then dividend income.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // b3g: early years loss relief, terminal loss relief and choosing claims
     {
@@ -1503,7 +1503,7 @@
       answer: 0,
       wrong: { 1: "This swaps the numbers and the order.", 2: "Carry forward is a separate relief.", 3: "Early years relief goes against total income, not only trading profits." },
       why: "A loss of any of the first four tax years of a trade may be carried back against total income of the three tax years before the loss year, earliest first.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3g-02", o: "b3g", type: "num", marks: 2, diff: 2,
@@ -1515,7 +1515,7 @@
         "2024/25 uses the rest: £25,000 - £14,000 - £9,000 = £2,000."
       ],
       why: "Early years relief takes the earliest of the three years first, using each year's income in full before moving on.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3g-03", o: "b3g", type: "mc", marks: 2, diff: 1,
@@ -1524,7 +1524,7 @@
       answer: 2,
       wrong: { 0: "2024/25 is the latest of the three years, used last.", 1: "2023/24 comes after 2022/23.", 3: "Early years relief carries losses back, not forward." },
       why: "The three tax years before 2025/26 are 2022/23, 2023/24 and 2024/25; relief goes to the earliest, 2022/23, first.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3g-04", o: "b3g", type: "mc", marks: 2, diff: 2,
@@ -1538,7 +1538,7 @@
       answer: 1,
       wrong: { 0: "The test counts tax years of trading, not the age of the business in years; 2025/26 is the sixth.", 2: "Being the first loss does not matter; the loss must fall in the first four tax years.", 3: "Any of the first four tax years qualifies." },
       why: "Her tax years of trading are 2020/21, 2021/22, 2022/23, 2023/24, 2024/25 and 2025/26. Only losses of the first four qualify.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3g-05", o: "b3g", type: "num", marks: 2, diff: 2,
@@ -1550,7 +1550,7 @@
         "2022/23 uses the rest: £24,000 - £6,000 - £10,000 = £8,000."
       ],
       why: "Terminal loss relief sets the loss of the last 12 months against trading profits of the final tax year and the three before, latest first.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3g-06", o: "b3g", type: "mc", marks: 2, diff: 2,
@@ -1564,7 +1564,7 @@
       answer: 3,
       wrong: { 0: "Terminal loss relief does not reach other income.", 1: "This mixes in the early years rule.", 2: "The order is latest first." },
       why: "Terminal loss relief carries the loss of the last 12 months back against profits of the same trade, latest year first.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3g-07", o: "b3g", type: "mc", marks: 2, diff: 2,
@@ -1573,7 +1573,7 @@
       answer: 1,
       wrong: { 0: "This is the filing date for 2025/26; the claim has 12 months more.", 2: "This is not a deadline for the claim.", 3: "This is too late; the claim is due 12 months after 31 January following the loss year." },
       why: "Like a claim against total income, early years relief must be claimed within 12 months of 31 January after the loss year: 31 January 2028.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3g-08", o: "b3g", type: "mc", marks: 2, diff: 3,
@@ -1587,7 +1587,7 @@
       answer: 0,
       wrong: { 1: "The cap also applies to early years relief against other income; it is not reached here.", 2: "He has no income in 2025/26, so his personal allowance is wasted whichever relief he chooses.", 3: "A new trader can also carry forward or claim against total income." },
       why: "Carrying back recovers tax already paid on salary at 40% and gives a repayment now; future profits of a new trade may be small and taxed at lower rates.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3g-09", o: "b3g", type: "match", marks: 2, diff: 2,
@@ -1600,7 +1600,7 @@
       cols: ["Early years relief", "Terminal loss relief", "Carry forward relief"],
       answer: [0, 1, 2],
       why: "Early years relief carries back losses of the first four tax years; terminal loss relief carries back the loss of the last 12 months; carry forward relief sets a loss against later profits of the same trade.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3g-10", o: "b3g", type: "mc", marks: 2, diff: 2,
@@ -1609,7 +1609,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: terminal loss relief is only against trading profits of the same trade.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: early years relief reaches all income." },
       why: "Early years relief goes against total income of the three earlier years. Terminal loss relief goes only against profits of the trade that has ceased.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3g-11", o: "b3g", type: "mr", marks: 2, diff: 2,
@@ -1624,7 +1624,7 @@
       answer: [0, 2],
       wrong: { 1: "Only the first four tax years of a trade qualify.", 3: "It goes to the earliest year first.", 4: "It is set against total income." },
       why: "Each year's set-off is all or nothing, and relief against income other than profits of the same trade is capped at the higher of £50,000 and 25% of adjusted total income.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3g-12", o: "b3g", type: "mc", marks: 2, diff: 3,
@@ -1633,7 +1633,7 @@
       answer: 2,
       wrong: { 0: "The cap limits relief against her employment income.", 1: "This is 25% of £120,000; the cap is the higher of that and £50,000.", 3: "This is the loss left for 2023/24, not the amount relieved in 2022/23." },
       why: "Cap = higher of £50,000 and 25% x £120,000 (£30,000) = £50,000. The remaining £40,000 moves on to 2023/24.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3g-13", o: "b3g", type: "mc", marks: 2, diff: 1,
@@ -1647,7 +1647,7 @@
       answer: 0,
       wrong: { 1: "The final period of account may be longer or shorter than 12 months.", 2: "Three years is how far back the relief reaches, not the loss period.", 3: "The final tax year may be less than 12 months; the loss covers the last 12 months." },
       why: "Terminal loss relief is for the loss of the last 12 months of trading, carried back against profits of the trade.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3g-14", o: "b3g", type: "mc", marks: 2, diff: 2,
@@ -1661,7 +1661,7 @@
       answer: 3,
       wrong: { 0: "Saving tax at the highest rate is a main aim.", 1: "Earlier relief is better for cash flow.", 2: "Wasting the personal allowance lowers the tax saved." },
       why: "Loss relief choices turn on the rate of tax saved, the timing of relief and the effect on the personal allowance; VAT registration has nothing to do with it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // b3h: partnerships and LLPs
     {
@@ -1675,7 +1675,7 @@
         "Cara = £12,000 + £2,000 + £46,000 = £60,000."
       ],
       why: "Salaries and interest on capital are allocated first, then the remainder in the profit-sharing ratio. All of it is trading income of the partner.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3h-02", o: "b3h", type: "mc", marks: 2, diff: 2,
@@ -1684,7 +1684,7 @@
       answer: 2,
       wrong: { 0: "This applies the new ratio to the whole year.", 1: "This applies the old ratio to the whole year.", 3: "This is Freda's share, not Emlyn's." },
       why: "Six months each: £60,000 shared equally gives £30,000; £60,000 shared 3:1 gives £45,000. Emlyn = £75,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3h-03", o: "b3h", type: "num", marks: 2, diff: 2,
@@ -1696,7 +1696,7 @@
         "Her first tax year, 2025/26, covers 1 January to 5 April 2026."
       ],
       why: "A new partner is taxed from the date of joining on their share of profit under the agreement then in force.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3h-04", o: "b3h", type: "mc", marks: 2, diff: 1,
@@ -1710,7 +1710,7 @@
       answer: 1,
       wrong: { 0: "A partnership is not itself a taxpayer for income tax.", 2: "No partner is taxed on another's share.", 3: "Each partner's own rate applies to their share." },
       why: "The partnership's profit is shared among the partners, and each is taxed on their share as if it came from their own trade.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3h-05", o: "b3h", type: "mc", marks: 2, diff: 2,
@@ -1724,7 +1724,7 @@
       answer: 2,
       wrong: { 0: "A partner is not an employee of the partnership.", 1: "Partners' salaries are allocations of profit, not expenses.", 3: "A salary is not savings income." },
       why: "A partner's salary is part of their share of profit: allocated first, then taxed as their trading income.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3h-06", o: "b3h", type: "mc", marks: 2, diff: 2,
@@ -1738,7 +1738,7 @@
       answer: 0,
       wrong: { 1: "She is taxed only on her share up to the date she left.", 2: "The trade continues for Kestrel; only Linnet ceases.", 3: "She was a partner for part of 2025/26, so that is her final tax year." },
       why: "A leaving partner is treated as ceasing their own trade on the date of leaving, so their final tax year runs from 6 April to that date.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3h-07", o: "b3h", type: "mc", marks: 2, diff: 2,
@@ -1752,7 +1752,7 @@
       answer: 2,
       wrong: { 0: "Each partner is treated as starting their own trade on joining.", 1: "Each partner chooses their own relief.", 3: "Terminal loss relief is for a loss of the last 12 months of trading." },
       why: "Each partner is treated as carrying on their own trade from joining, so a new partner can use early years relief for their own first four tax years, whatever the firm's age.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3h-08", o: "b3h", type: "mc", marks: 2, diff: 2,
@@ -1766,7 +1766,7 @@
       answer: 3,
       wrong: { 0: "An LLP member's relief against other income is restricted.", 1: "LLP members can claim relief, within a limit.", 2: "There is no half rule; the limit is the capital contributed." },
       why: "A member of an LLP may set a trading loss against other income only up to the amount of capital they have contributed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3h-09", o: "b3h", type: "num", marks: 2, diff: 2,
@@ -1778,7 +1778,7 @@
         "Most she can set against her other income = £25,000."
       ],
       why: "An LLP member's relief against other income is limited to the capital contributed, here lower than the general loss relief cap.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3h-10", o: "b3h", type: "match", marks: 2, diff: 2,
@@ -1792,7 +1792,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "Interest on capital is a share of trading profit. Each partner has their own reliefs and is taxed on the tax year basis. A leaver ceases alone; the others carry on.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3h-11", o: "b3h", type: "mc", marks: 2, diff: 2,
@@ -1801,7 +1801,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: partners' salaries are allocations of profit.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: profit is split by time when the agreement changes." },
       why: "A change in the agreement means each part of the period is shared under its own terms. Salaries are allocated from the tax-adjusted profit, not deducted to reach it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3h-12", o: "b3h", type: "num", marks: 2, diff: 2,
@@ -1814,7 +1814,7 @@
         "Total = £24,000 + £10,000 = £34,000."
       ],
       why: "Each partner's share of a period of account is apportioned into tax years by months, as a sole trader's profit is.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3h-13", o: "b3h", type: "mc", marks: 2, diff: 1,
@@ -1828,7 +1828,7 @@
       answer: 2,
       wrong: { 0: "It is not deducted in working out the partnership's profit.", 1: "It is not interest from a bank or loan, so it is not savings income.", 3: "It is taxed as part of each partner's share." },
       why: "Interest on capital is a way of sharing profit, allocated before the remainder and taxed as each partner's trading income.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3h-14", o: "b3h", type: "mr", marks: 2, diff: 2,
@@ -1843,7 +1843,7 @@
       answer: [0, 2],
       wrong: { 1: "Each partner chooses their own relief.", 3: "The partnership itself pays no income tax.", 4: "Partners are self-employed, not employees." },
       why: "A partner is treated as starting their own trade on joining, and each partner pays income tax and class 4 NIC on their own share.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3h-15", o: "b3h", type: "mc", marks: 2, diff: 3,
@@ -1852,7 +1852,7 @@
       answer: 3,
       wrong: { 0: "This gives a full year's salary in the last 3 months.", 1: "This leaves out the salary in the last 3 months.", 2: "This shares the whole year equally." },
       why: "April to December: £45,000 shared equally, Thane £22,500. January to March: £15,000; salary £8,000 x 3/12 = £2,000; rest £13,000 x 1/4 = £3,250. Thane = £27,750.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -1884,7 +1884,7 @@
             "£41,300 + £3,200 + £650 + £900 - £1,400 = £44,650."
           ],
           why: "Disallowed costs are added back, goods taken are treated as sold at selling price, and allowable pre-trading costs are deducted.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b3-01-2", type: "num", marks: 2, diff: 3,
@@ -1897,7 +1897,7 @@
             "Total = £14,000 + £405 = £14,405."
           ],
           why: "Cars get no AIA; a car over 50 g/km gets a 6% WDA, scaled for a short period and restricted to the owner's business use.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b3-01-3", type: "mc", marks: 2, diff: 2,
@@ -1906,7 +1906,7 @@
           answer: 2,
           wrong: { 0: "This is a full year's allowance; the period is 9 months.", 1: "This uses 6% scaled for 9 months; SBA is 3%.", 3: "This counts only 3 months; the workshop was in use for 9." },
           why: "SBA = £60,000 x 3% x 9/12 = £1,350, from the date the workshop was brought into use.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b3-01-4", type: "mc", marks: 2, diff: 2,
@@ -1915,7 +1915,7 @@
           answer: 1,
           wrong: { 0: "Only the part of the period falling in 2025/26 is taxed then.", 2: "This is the part of the period falling in 2026/27 (April to June 2026).", 3: "This counts 8 months; July 2025 to March 2026 is 9 months." },
           why: "Her first tax year, 2025/26, covers 1 July 2025 to 5 April 2026: 9/12 x £64,000 = £48,000.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b3-01-5", type: "match", marks: 2, diff: 2,
@@ -1929,10 +1929,10 @@
           cols: ["True", "False"],
           answer: [0, 0, 1, 0],
           why: "Pre-trading costs are treated as incurred on the first day of trading. The cash basis is the default unless the accruals basis is elected. Cars never get AIA, and the owner's private use restricts allowances.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "mtq-b3-02", area: "b", o: ["b3f", "b3g", "b3h"],
@@ -1948,7 +1948,7 @@
             "Dagny's total = £27,000 + £19,200 = £46,200."
           ],
           why: "The profit is time-apportioned at the change in the agreement; each part is shared under the terms then in force, salary first.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b3-02-2", type: "mc", marks: 2, diff: 2,
@@ -1957,7 +1957,7 @@
           answer: 1,
           wrong: { 0: "This gives her one fifth of the whole year's profit; she joined halfway through.", 2: "This gives her one third of the whole year's profit.", 3: "This gives her one tenth of the second half; her ratio is 1 in 5." },
           why: "Fion shares only in the profit from 1 October 2025: £48,000 x 1/5 = £9,600.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b3-02-3", type: "mc", marks: 2, diff: 3,
@@ -1971,7 +1971,7 @@
           answer: 2,
           wrong: { 0: "Every partner can claim against total income of the loss year and the year before.", 1: "Every partner can carry forward their share of a loss.", 3: "Terminal loss relief needs the partner to cease trading." },
           why: "2026/27 is Fion's second tax year as a partner, within her first four, so she can carry her share back three years; for Dagny, a partner for many years, the trade is not new.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b3-02-4", type: "mc", marks: 2, diff: 2,
@@ -1980,7 +1980,7 @@
           answer: 2,
           wrong: { 0: "This is 25% of £120,000; the cap is the higher of that and £50,000.", 1: "The cap limits relief against income other than profits of the same trade.", 3: "This takes half of his other income; the cap uses 25%, or £50,000 if higher." },
           why: "Cap = higher of £50,000 and 25% x £120,000 (£30,000) = £50,000. The other £30,000 could be carried forward.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b3-02-5", type: "match", marks: 2, diff: 2,
@@ -1994,10 +1994,10 @@
           cols: ["True", "False"],
           answer: [0, 1, 1, 0],
           why: "Emeric: £21,000 (half of £42,000 for April to September) + 2/5 x £48,000 (£19,200) = £40,200. Only the joiner starts a new trade for tax; the others carry on. An LLP, like a partnership, is transparent: each member is taxed on their own share as trading income.",
-          rev: []
+          rev: ['fact']
         }
       ],
-      rev: []
+      rev: ['fact']
     }
   ],
   cr: [
@@ -2053,7 +2053,7 @@
             "£68,450 + £14,600 + £1,800 + £24,000 + £1,900 + £840 + £2,200 + £9,500 + £120 + £2,000 - £1,500 - £300 = £123,610."
           ],
           why: "Costs not wholly and exclusively for the trade, and capital costs, are added back; non-trading income is deducted; goods taken for own use are treated as sold at selling price.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-b3-01-2", type: "fill", marks: 5, diff: 2, unit: "£",
@@ -2073,7 +2073,7 @@
             "Total = £44,500 + £5,652 + £680 = £50,832."
           ],
           why: "Plant other than cars gets the AIA; cars go to pools by CO2; only the owner's private use restricts allowances; disposals deduct the lower of proceeds and cost.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-b3-01-3", type: "fill", marks: 4, diff: 2, unit: "£",
@@ -2096,10 +2096,10 @@
             "Liability = £14,632 + £0 + £1,181 = £15,813."
           ],
           why: "The personal allowance is set against non-savings income first; savings and dividends sit on top, with their nil rate bands taxed at 0% but still using the bands.",
-          rev: []
+          rev: ['fact']
         }
       ],
-      rev: []
+      rev: ['fact']
     }
   ]
 };

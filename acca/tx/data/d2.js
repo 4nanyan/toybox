@@ -216,7 +216,7 @@
         "Trustees pay, so tax = £95,000 x 20% = £19,000."
       ],
       why: "Lifetime tax on a CLT is 20% of the excess over the available nil rate band when the trustees pay.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-02", o: "d2a", type: "mc", marks: 2, diff: 2,
@@ -225,7 +225,7 @@
       answer: 1,
       wrong: { 0: "This charges 20% without grossing up, though Bastian pays the tax.", 2: "This ignores the 2021 CLT, which is within seven years.", 3: "This uses the death rate of 40%." },
       why: "Band = £325,000 - £85,000 = £240,000. Excess = £125,000. Bastian pays, so tax = £125,000 x 20/80 = £31,250.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-03", o: "d2a", type: "num", marks: 2, diff: 2,
@@ -237,7 +237,7 @@
         "Gross chargeable transfer = £345,000 + £5,000 = £350,000."
       ],
       why: "When the giver pays the lifetime tax, her estate falls by the gift and the tax, so the gross transfer is the net gift plus the tax.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-04", o: "d2a", type: "mc", marks: 2, diff: 2,
@@ -246,7 +246,7 @@
       answer: 3,
       wrong: { 0: "This pays 40% of the tax, as if taper relief were 60%.", 1: "This gives no taper relief, though the gift was over four years before death.", 2: "This uses 20% taper relief, for 3-4 years." },
       why: "(£475,000 - £325,000) x 40% = £60,000. The gift was 4 years 5 months before death: taper relief 40%, so £60,000 x 60% = £36,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-05", o: "d2a", type: "num", marks: 2, diff: 1,
@@ -258,7 +258,7 @@
         "Gift 2 years 4 months before death: no taper relief."
       ],
       why: "A failed PET is taxed at the death rate on the excess over the band; taper relief applies only to gifts more than three years before death.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-06", o: "d2a", type: "mc", marks: 2, diff: 3,
@@ -267,7 +267,7 @@
       answer: 1,
       wrong: { 0: "This forgets to deduct the lifetime tax already paid.", 2: "This gives no taper relief.", 3: "This uses 40% taper relief instead of 60%." },
       why: "(£390,000 - £325,000) x 40% = £26,000; 5 years 9 months: taper 60%, leaving £10,400. Less lifetime tax £13,000: nothing more is due, and nothing is repaid.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-07", o: "d2a", type: "num", marks: 2, diff: 2,
@@ -279,7 +279,7 @@
         "Less lifetime tax paid £27,000 = £16,200."
       ],
       why: "On death a CLT is taxed again at 40% on the band at death, less taper relief, then less the lifetime tax already paid.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-08", o: "d2a", type: "match", marks: 2, diff: 2,
@@ -293,7 +293,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 1, 0],
       why: "Trustees pay 20% of the excess. Taper relief reduces the death tax, not the gift, and lifetime tax is never repaid. Taper starts only for gifts more than three years before death.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-09", o: "d2a", type: "num", marks: 2, diff: 3,
@@ -305,7 +305,7 @@
         "Gift 4 years 3 months before death: taper relief 40%, so £46,000 x 60% = £27,600."
       ],
       why: "The earlier CLT uses part of the band first; the PET's death tax is then reduced by taper relief for four to five years.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-10", o: "d2a", type: "mc", marks: 2, diff: 3,
@@ -314,7 +314,7 @@
       answer: 2,
       wrong: { 0: "The 2019 PET was made 6 years 11 months before death, so it failed and uses part of the band.", 1: "This gives no taper relief, though the gift was over three years before death.", 3: "This uses 40% taper relief instead of 20%." },
       why: "Band left = £325,000 - £260,000 = £65,000. (£180,000 - £65,000) x 40% = £46,000. Gift 3 years 2 months before death: 20% taper, so £36,800.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-11", o: "d2a", type: "mr", marks: 2, diff: 2,
@@ -329,7 +329,7 @@
       answer: [0, 2],
       wrong: { 1: "Taper relief applies only to lifetime gifts taxed on death.", 3: "Gifts within three years of death get no taper relief.", 4: "Four to five years gives 40% taper relief; 80% is for six to seven years." },
       why: "Taper relief cuts the death tax on gifts made more than three years before death: 60% for five to six years.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-12", o: "d2a", type: "num", marks: 2, diff: 3,
@@ -342,7 +342,7 @@
         "Less lifetime tax paid £15,000 = £3,000."
       ],
       why: "Gross up for lifetime tax paid by the giver, then tax the gross transfer at 40% on death, less taper relief and the lifetime tax.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-13", o: "d2a", type: "mc", marks: 2, diff: 2,
@@ -351,7 +351,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also right: death tax uses the band at death.", 1: "Statement 1 is also right: this is why the gift is grossed up.", 3: "Both statements are right." },
       why: "Grossing up reflects the fall in the giver's estate by the gift and the tax. Tax on death always uses the band in force at death.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-14", o: "d2a", type: "num", marks: 2, diff: 2,
@@ -363,7 +363,7 @@
         "Excess = £334,000 - £285,000 = £49,000; at 20% = £9,800."
       ],
       why: "Annual exemptions come off first, then the band left after CLTs in the previous seven years; the trustees pay at 20%.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-15", o: "d2a", type: "mc", marks: 2, diff: 3,
@@ -372,7 +372,7 @@
       answer: 2,
       wrong: { 0: "This uses 40% taper relief; 5 to 6 years gives 60%.", 1: "This ignores the 2019 CLT, which is within seven years before the gift.", 3: "This gives no taper relief." },
       why: "Band = £325,000 - £100,000 = £225,000. (£400,000 - £225,000) x 40% = £70,000. 5 years 8 months: taper 60%, so £70,000 x 40% = £28,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // d2b: the death estate
     {
@@ -386,7 +386,7 @@
         "Less exempt legacy to his wife £15,000 = £593,000."
       ],
       why: "The chargeable estate is the assets at death less debts, reasonable funeral costs and exempt legacies, such as a legacy to a spouse.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2b-02", o: "d2b", type: "mc", marks: 2, diff: 2,
@@ -395,7 +395,7 @@
       answer: 2,
       wrong: { 0: "This treats the legacy to her civil partner as chargeable.", 1: "This forgets to deduct her debts and funeral costs.", 3: "This uses the lifetime rate of 20% instead of 40%." },
       why: "Chargeable estate = £740,000 - £14,000 - £4,000 - £200,000 = £522,000. Tax = (£522,000 - £325,000) x 40% = £78,800.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2b-03", o: "d2b", type: "num", marks: 2, diff: 2,
@@ -407,7 +407,7 @@
         "Tax = (£480,000 - £145,000) x 40% = £134,000."
       ],
       why: "Chargeable transfers in the seven years before death use the nil rate band before the estate does.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2b-04", o: "d2b", type: "mr", marks: 2, diff: 1,
@@ -416,7 +416,7 @@
       answer: [0, 2],
       wrong: { 1: "A legacy to a son is chargeable; only legacies to a spouse or civil partner are exempt.", 3: "Costs of administering the estate after death are not deductible.", 4: "A lifetime gift is not part of the estate; it uses the nil rate band instead." },
       why: "Debts owed at death, such as a mortgage, and reasonable funeral expenses are deducted from the estate.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2b-05", o: "d2b", type: "match", marks: 2, diff: 2,
@@ -430,7 +430,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "Worldwide assets count for a long-term UK resident and legacies to a civil partner are exempt. Administration costs are not deductible, and annual exemptions apply only to lifetime gifts.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2b-06", o: "d2b", type: "num", marks: 2, diff: 2,
@@ -443,7 +443,7 @@
         "Tax = (£562,000 - £325,000) x 40% = £94,800."
       ],
       why: "Life policy proceeds paid to the estate are part of it, and income tax owed at death is a deductible debt.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2b-07", o: "d2b", type: "mc", marks: 2, diff: 3,
@@ -452,7 +452,7 @@
       answer: 1,
       wrong: { 0: "This ignores the CLT, which used all of the nil rate band.", 2: "This uses the lifetime rate of 20%.", 3: "This ignores the CLT and applies taper relief, which is never given on the death estate." },
       why: "The CLT within seven years before death used the whole £325,000 band, so all £400,000 is taxed at 40% = £160,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2b-08", o: "d2b", type: "num", marks: 2, diff: 2,
@@ -464,7 +464,7 @@
         "Tax = (£494,000 - £325,000) x 40% = £67,600."
       ],
       why: "The mortgage is deducted from the house, funeral costs are deducted, and the legacy to his husband is exempt.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2b-09", o: "d2b", type: "mc", marks: 2, diff: 1,
@@ -473,7 +473,7 @@
       answer: 3,
       wrong: { 0: "Legacies to a spouse are exempt.", 1: "Reasonable funeral expenses are deducted from the estate.", 2: "Tax owed at death is a deductible debt." },
       why: "A legacy to a daughter is chargeable; it may qualify for the residence nil rate band if it is the home, but it does not reduce the chargeable estate.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2b-10", o: "d2b", type: "mc", marks: 2, diff: 2,
@@ -482,7 +482,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: a PET survived by seven years is exempt; statement 1 is right.", 2: "Statement 2 is wrong: the PET is exempt and uses no band.", 3: "Statement 1 is right: gifts in the seven years before death come first." },
       why: "The estate's band is reduced by gross chargeable transfers in the seven years before death; a PET older than seven years is exempt.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2b-11", o: "d2b", type: "mc", marks: 2, diff: 2,
@@ -491,7 +491,7 @@
       answer: 3,
       wrong: { 0: "This treats the residue left to his wife as chargeable.", 1: "This taxes the son's legacy without the nil rate band.", 2: "This ignores both the wife's exemption and the debts." },
       why: "The residue to his wife is exempt, so the chargeable estate is the £150,000 legacy to his son, which is within the £325,000 nil rate band.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2b-12", o: "d2b", type: "num", marks: 2, diff: 3,
@@ -503,7 +503,7 @@
         "Tax = (£578,000 - £230,000) x 40% = £139,200."
       ],
       why: "Deduct debts and funeral costs; the failed PET uses part of the band before the estate.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2b-13", o: "d2b", type: "match", marks: 2, diff: 2,
@@ -512,7 +512,7 @@
       cols: ["Included in the estate", "Deducted from the estate", "Not taken into account"],
       answer: [0, 1, 2, 0],
       why: "Worldwide assets and life policy proceeds paid to the estate are included; funeral costs are deducted; a PET survived by seven years is exempt and ignored.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // d2c: transferred nil rate band
     {
@@ -525,7 +525,7 @@
         "Transferred = 60% x £325,000 = £195,000."
       ],
       why: "The unused percentage of the first spouse's band is applied to the band at the survivor's death.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2c-02", o: "d2c", type: "mc", marks: 2, diff: 2,
@@ -534,7 +534,7 @@
       answer: 3,
       wrong: { 0: "This transfers the unused amount in pounds instead of the unused percentage.", 1: "This deducts Cosima's legacies from the current band instead of working out a percentage.", 2: "Part of her band was used by the legacies to her children." },
       why: "Unused = (£300,000 - £30,000) ÷ £300,000 = 90%. Transferred = 90% x £325,000, the band at Dashiell's death = £292,500.",
-      rev: []
+      rev: ['fact']
     },
     {
       id: "d2c-03", o: "d2c", type: "num", marks: 2, diff: 2,
@@ -546,7 +546,7 @@
         "Tax = (£700,000 - £650,000) x 40% = £20,000."
       ],
       why: "A legacy to a spouse is exempt, so the whole of the first spouse's band is unused and can double the survivor's band.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2c-04", o: "d2c", type: "mc", marks: 2, diff: 2,
@@ -555,7 +555,7 @@
       answer: 1,
       wrong: { 0: "An unmarried partner cannot receive a transferred band, however much is unused.", 2: "Living together does not qualify; marriage or a civil partnership is needed.", 3: "There is no partial transfer for unmarried partners." },
       why: "The unused nil rate band can be transferred only to a surviving spouse or civil partner.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2c-05", o: "d2c", type: "mc", marks: 2, diff: 3,
@@ -564,7 +564,7 @@
       answer: 2,
       wrong: { 0: "This ignores the CLT, made within seven years before Zara's death.", 1: "This ignores the legacy to her daughter.", 3: "Part of her band was used by the CLT and the legacy." },
       why: "Band used = £65,000 + £97,500 = £162,500, half of £325,000. Unused 50% x £325,000 = £162,500.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2c-06", o: "d2c", type: "match", marks: 2, diff: 2,
@@ -578,7 +578,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 1, 0],
       why: "The unused percentage is applied to the current band. Legacies to the survivor are exempt and use none of it. Only spouses and civil partners qualify; a full transfer doubles the band.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2c-07", o: "d2c", type: "num", marks: 2, diff: 2,
@@ -590,7 +590,7 @@
         "Tax = (£800,000 - £585,000) x 40% = £86,000."
       ],
       why: "The unused percentage of Abel's band is applied to the band at Briony's death and added to her own.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2c-08", o: "d2c", type: "mr", marks: 2, diff: 2,
@@ -599,7 +599,7 @@
       answer: [0, 2],
       wrong: { 1: "Legacies to a spouse are exempt and use no band.", 3: "Gifts of up to £250 to one person in a tax year are exempt small gifts and use no band.", 4: "A PET made more than seven years before death is exempt." },
       why: "The band is used by chargeable legacies and by chargeable transfers in the seven years before the first spouse's death.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2c-09", o: "d2c", type: "mc", marks: 2, diff: 2,
@@ -608,7 +608,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: the survivor's personal representatives must claim; statement 1 is right.", 2: "Statement 2 is wrong: a claim is needed.", 3: "Statement 1 is right: the percentage is based on the band at the first death." },
       why: "The percentage is measured against the band at the first death, then applied to the band at the survivor's death, and must be claimed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2c-10", o: "d2c", type: "mc", marks: 2, diff: 3,
@@ -617,7 +617,7 @@
       answer: 1,
       wrong: { 0: "This is the band transferred, not the tax it saves.", 2: "This is the tax payable after the claim.", 3: "This values the saving at 20% instead of 40%." },
       why: "Transferred band = 40% x £325,000 = £130,000. Without it tax = £235,000 x 40% = £94,000; with it £105,000 x 40% = £42,000. Saving £52,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2c-11", o: "d2c", type: "num", marks: 2, diff: 2,
@@ -628,7 +628,7 @@
         "Transferred = 75% x £325,000 = £243,750."
       ],
       why: "The unused share is measured against the band at the first death (£312,000) and applied to the band at the survivor's death (£325,000).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2c-12", o: "d2c", type: "mc", marks: 2, diff: 1,
@@ -637,7 +637,7 @@
       answer: 0,
       wrong: { 1: "Her legacies to her children used the whole band.", 2: "This is the part of her estate above the band, which was taxed.", 3: "There is no automatic half share; the band was all used." },
       why: "Chargeable legacies of £400,000 used all of Delia's £325,000 band, so nothing is left to transfer.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // d2d: residence nil rate band
     {
@@ -650,7 +650,7 @@
         "Tax = (£680,000 - £175,000 - £325,000) x 40% = £72,000."
       ],
       why: "A home left to a child qualifies for the residence nil rate band, set against the estate before the nil rate band.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2d-02", o: "d2d", type: "mc", marks: 2, diff: 2,
@@ -659,7 +659,7 @@
       answer: 1,
       wrong: { 0: "This gives the residence nil rate band, but a niece is not a direct descendant.", 2: "This uses the lifetime rate of 20%.", 3: "This deducts the residence band and leaves out the nil rate band." },
       why: "A niece is not a direct descendant, so there is no residence nil rate band. Tax = (£750,000 - £325,000) x 40% = £170,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2d-03", o: "d2d", type: "num", marks: 2, diff: 2,
@@ -671,7 +671,7 @@
         "Tax = (£660,000 - £140,000 - £325,000) x 40% = £78,000."
       ],
       why: "The residence nil rate band cannot exceed the value of the home passing to direct descendants.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2d-04", o: "d2d", type: "mc", marks: 2, diff: 2,
@@ -680,7 +680,7 @@
       answer: 1,
       wrong: { 0: "The band is capped at the home's value net of the mortgage.", 2: "This is the mortgage, not the value of the home passing.", 3: "The band is at most £175,000 and uses the value net of the mortgage." },
       why: "The home passing to her son is worth £400,000 - £290,000 = £110,000, which is below £175,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2d-05", o: "d2d", type: "mr", marks: 2, diff: 2,
@@ -689,7 +689,7 @@
       answer: [0, 3],
       wrong: { 1: "A nephew is not a direct descendant.", 2: "A brother is not a direct descendant.", 4: "A friend's child is not a direct descendant." },
       why: "Direct descendants include step-children and the spouses of children and grandchildren.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2d-06", o: "d2d", type: "match", marks: 2, diff: 2,
@@ -703,7 +703,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "The residence band is available only against the death estate, comes before the nil rate band, and needs a home the deceased lived in at some time.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2d-07", o: "d2d", type: "num", marks: 2, diff: 3,
@@ -715,7 +715,7 @@
         "Tax = (£700,000 - £150,000 - £325,000) x 40% = £90,000."
       ],
       why: "Only the share of the home passing to a direct descendant counts towards the residence nil rate band.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2d-08", o: "d2d", type: "mc", marks: 2, diff: 3,
@@ -724,7 +724,7 @@
       answer: 0,
       wrong: { 1: "This ignores the failed PET, which uses part of the nil rate band.", 2: "This leaves out the residence nil rate band.", 3: "This uses the lifetime rate of 20%." },
       why: "The PET uses £200,000 of the nil rate band, leaving £125,000; it cannot use the residence band. Tax = (£650,000 - £175,000 - £125,000) x 40% = £140,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2d-09", o: "d2d", type: "mc", marks: 2, diff: 2,
@@ -733,7 +733,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: a sister is not a direct descendant; statement 1 is right.", 2: "Statement 2 is wrong: a sister is not a direct descendant.", 3: "Statement 1 is right: the spouse of a child counts." },
       why: "Direct descendants include the spouses of children, so a son-in-law qualifies; brothers and sisters do not.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2d-10", o: "d2d", type: "mc", marks: 2, diff: 2,
@@ -742,7 +742,7 @@
       answer: 2,
       wrong: { 0: "The residence band is never available against lifetime gifts.", 1: "His estate contains no residence, so there is nothing for the band to apply to.", 3: "Survival does not create a residence band; it makes the PET exempt." },
       why: "The residence nil rate band applies only to a home that is part of the estate at death and passes to direct descendants.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2d-11", o: "d2d", type: "num", marks: 2, diff: 2,
@@ -754,7 +754,7 @@
         "Tax = (£630,000 - £130,000 - £325,000) x 40% = £70,000."
       ],
       why: "The mortgage reduces both the estate and the value of the home that the residence band can cover.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2d-12", o: "d2d", type: "match", marks: 2, diff: 2,
@@ -763,7 +763,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 0, 1],
       why: "Foster children and the spouses of children count as direct descendants; cousins and unmarried partners do not.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2d-13", o: "d2d", type: "mc", marks: 2, diff: 2,
@@ -772,7 +772,7 @@
       answer: 3,
       wrong: { 0: "The band is capped at the home's value net of the mortgage.", 1: "The band cannot exceed the value of the home.", 2: "The home must pass to direct descendants." },
       why: "Lifetime gifts use the ordinary nil rate band, never the residence band, so they do not change the residence band.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -790,7 +790,7 @@
             "Gift 3 years 4 months before death: taper relief 20%, so £18,000 x 80% = £14,400."
           ],
           why: "The 2019 CLT uses part of the band before the PET; taper relief for three to four years then cuts the tax by 20%.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d2-01-2", type: "mc", marks: 2, diff: 2,
@@ -799,7 +799,7 @@
           answer: 3,
           wrong: { 0: "This charges 20% on the whole gift; the gift is within the nil rate band.", 1: "This charges 40% on the whole gift, ignoring the nil rate band.", 2: "This applies 80% taper to a charge that does not arise." },
           why: "The CLT of £210,000 was within seven years of death but is covered by the £325,000 band at death, so no tax arises on it.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d2-01-3", type: "num", marks: 2, diff: 1,
@@ -811,7 +811,7 @@
             "No legacy is exempt: none goes to a spouse."
           ],
           why: "Debts owed at death and reasonable funeral costs are deducted from the assets at death.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d2-01-4", type: "match", marks: 2, diff: 2,
@@ -825,7 +825,7 @@
           cols: ["True", "False"],
           answer: [0, 1, 0, 1],
           why: "The home passes to a direct descendant, so the residence band applies, to the estate only, and is set against it before the nil rate band. Reasonable funeral costs are deducted.",
-          rev: []
+          rev: ['fact']
         },
         {
           id: "mtq-d2-01-5", type: "mc", marks: 2, diff: 3,
@@ -834,57 +834,60 @@
           answer: 1,
           wrong: { 0: "This gives the estate the £115,000 band left for the 2022 gift, but that gift used it.", 2: "This leaves out the residence nil rate band.", 3: "This uses the lifetime rate of 20%." },
           why: "Chargeable estate £755,000 less residence band £175,000 = £580,000. Lifetime gifts of £370,000 in the seven years before death use the whole nil rate band. Tax = £580,000 x 40% = £232,000.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['fact']
     }
   ],
   cr: [
     {
-      id: "cr-d2-01", area: "d", o: ["d2a", "d1d"],
-      scenario: "Marguerite died on 18 January 2026. She was long-term UK resident and had been divorced for many years. Her executors have asked for the inheritance tax on the lifetime gifts she made in the years before her death, set out below. She made no other lifetime gifts, and none at all before 10 May 2018.\n\nGift 1. On 10 May 2018 she gave £200,000 in cash into a trust for her grandchildren. The trustees agreed to pay any lifetime tax.\n\nGift 2. On 20 November 2021 she gave £300,000 in cash into a second trust, for her nieces and nephews. Marguerite agreed to pay any lifetime tax herself, and paid it on time.\n\nGift 3. On 1 March 2022 she gave 3,000 of her 7,000 shares in Corbelle Ltd, an unquoted trading company with 10,000 shares, to her daughter. Values per share in Corbelle Ltd on that date are shown in the table.\n\nThe nil rate band was £325,000 in every tax year from 2009/10 to 2025/26.",
+      id: "cr-d2-01", area: "d", o: ["d2a", "d1c", "d1d", "d4a"],
+      scenario: "Marguerite died on 18 January 2026. She was long-term UK resident and had been divorced for many years. Her executors have asked for the inheritance tax on the lifetime gifts she made in the years before her death, set out below. She made no other lifetime gifts, and none at all before 10 May 2018.\n\nGift 1. On 10 May 2018 she gave £400,000 in cash into a trust for her grandchildren. Marguerite agreed to pay any lifetime tax herself, and paid it on time.\n\nGift 2. On 20 November 2021 she gave cash into a second trust, for her nieces and nephews. After the annual exemptions for 2021/22 and 2020/21, this was a chargeable transfer of £300,000. The trustees agreed to pay any lifetime tax, and paid it on time.\n\nGift 3. On 1 March 2022 she gave 3,000 of her 7,000 shares in Corbelle Ltd, an unquoted property investment company with 10,000 shares, to her daughter. Values per share in Corbelle Ltd on that date are shown in the table.\n\nThe nil rate band was £325,000 in every tax year from 2009/10 to 2025/26.",
       table: { caption: "Corbelle Ltd: value per share, 1 March 2022", head: ["Size of holding", "Value per share (£)"], rows: [["70%", 36], ["40%", 14], ["30%", 12]] },
       items: [
         {
           id: "cr-d2-01-1", type: "fill", marks: 3, diff: 2, unit: "£",
-          stem: "Complete the lifetime inheritance tax computation for gift 2, made on 20 November 2021.",
+          stem: "Complete the lifetime inheritance tax computation for gift 1, made on 10 May 2018.",
           lines: [
-            { t: "Value of gift", v: 300000 },
-            { t: "Less: annual exemptions (2021/22 and 2020/21)", gap: { value: 6000, dp: 0 } },
-            { t: "Net chargeable transfer", v: 294000 },
-            { t: "Nil rate band available, after gross chargeable transfers in the previous seven years", gap: { value: 131000, dp: 0 } },
-            { t: "Lifetime inheritance tax payable by Marguerite", gap: { value: 40750, dp: 0 } },
-            { t: "Gross chargeable transfer", gap: { value: 334750, dp: 0 }, total: true }
+            { t: "Value of gift", v: 400000 },
+            { t: "Less: annual exemptions (2018/19 and 2017/18)", gap: { value: 6000, dp: 0 } },
+            { t: "Net chargeable transfer", gap: { value: 394000, dp: 0 } },
+            { t: "Nil rate band available, after gross chargeable transfers in the previous seven years", gap: { value: 325000, dp: 0 } },
+            { t: "Lifetime inheritance tax payable by Marguerite", gap: { value: 17250, dp: 0 } },
+            { t: "Gross chargeable transfer", gap: { value: 411250, dp: 0 }, total: true }
           ],
           steps: [
-            "Gift 1 used the annual exemptions for 2018/19 and 2017/18: gross chargeable transfer £200,000 - £6,000 = £194,000, within the band, so no lifetime tax.",
-            "Gift 2: no gifts in 2020/21 or earlier in 2021/22, so £3,000 x 2 = £6,000 of exemptions; net £294,000.",
-            "Band = £325,000 - £194,000 (gift 1, within seven years before 20 November 2021) = £131,000.",
-            "Excess = £294,000 - £131,000 = £163,000; Marguerite pays, so tax = £163,000 x 20/80 = £40,750.",
-            "Gross chargeable transfer = £294,000 + £40,750 = £334,750."
+            "Marguerite made no gifts before 10 May 2018, so the annual exemptions for 2018/19 and 2017/18 are both available: £3,000 x 2 = £6,000.",
+            "Net chargeable transfer = £400,000 - £6,000 = £394,000.",
+            "No chargeable transfers in the seven years before the gift: the whole £325,000 band is available.",
+            "Excess = £394,000 - £325,000 = £69,000; Marguerite pays, so tax = £69,000 x 20/80 = £17,250.",
+            "Gross chargeable transfer = £394,000 + £17,250 = £411,250. Made 7 years 8 months before her death, gift 1 bears no further tax on death."
           ],
-          why: "Lifetime tax looks back seven years for earlier CLTs and is grossed up at 20/80 because the giver pays it.",
-          rev: []
+          why: "Annual exemptions come off first; the lifetime tax is grossed up at 20/80 because the giver pays it, and the gross transfer is the net gift plus that tax.",
+          rev: ['fact']
         },
         {
           id: "cr-d2-01-2", type: "fill", marks: 3, diff: 3, unit: "£",
           stem: "Complete the computation of the additional inheritance tax payable on gift 2 as a result of Marguerite's death.",
           lines: [
-            { t: "Gross chargeable transfer (worked out in task 1)", head: true },
-            { t: "Inheritance tax at 40% on the excess over the nil rate band available, before taper relief", gap: { value: 81500, dp: 0 } },
+            { t: "Chargeable transfer (the trustees paid the lifetime tax)", v: 300000 },
+            { t: "Nil rate band available, after gross chargeable transfers in the seven years before the gift", gap: { value: 0, dp: 0 } },
+            { t: "Inheritance tax at 40%, before taper relief", gap: { value: 120000, dp: 0 } },
             { t: "Taper relief percentage", gap: { choose: ["20%", "40%", "60%", "80%"], answer: 1 } },
-            { t: "Inheritance tax after taper relief", gap: { value: 48900, dp: 0 } },
-            { t: "Additional inheritance tax payable, after deducting the lifetime tax Marguerite paid", gap: { value: 8150, dp: 0 }, total: true }
+            { t: "Inheritance tax after taper relief", gap: { value: 72000, dp: 0 } },
+            { t: "Less: lifetime tax paid by the trustees", gap: { value: 60000, dp: 0 } },
+            { t: "Additional inheritance tax payable", gap: { value: 12000, dp: 0 }, total: true }
           ],
           steps: [
-            "Band at death = £325,000 less gift 1 (£194,000, within seven years before gift 2) = £131,000.",
-            "Death tax = (£334,750 - £131,000) x 40% = £203,750 x 40% = £81,500.",
-            "Gift 2 was 4 years 1 month before death: taper relief 40%, so £81,500 x 60% = £48,900.",
-            "Less lifetime tax paid £40,750: additional tax £8,150."
+            "Gift 1 was made within seven years before 20 November 2021. Its gross transfer (at least the £394,000 net gift) exceeds the £325,000 band at death, so no band is left for gift 2.",
+            "Death tax = £300,000 x 40% = £120,000.",
+            "Gift 2 was 4 years 1 month before death: taper relief 40%, so £120,000 x 60% = £72,000.",
+            "Lifetime tax: gift 1 had also used the whole band in lifetime, and the trustees paid, so no grossing up: £300,000 x 20% = £60,000.",
+            "Additional tax = £72,000 - £60,000 = £12,000."
           ],
-          why: "On death the gross transfer is taxed at 40% using the band at death less earlier chargeable gifts in its seven-year look-back, then taper relief, then the lifetime tax is deducted.",
-          rev: []
+          why: "On death the gift is taxed at 40% using the band at death less earlier chargeable gifts in its seven-year look-back, then taper relief, then the lifetime tax is deducted.",
+          rev: ['fact']
         },
         {
           id: "cr-d2-01-3", type: "fill", marks: 2, diff: 3, unit: "£",
@@ -898,90 +901,85 @@
           steps: [
             "Before: 7,000 x £36 = £252,000; after: 4,000 x £14 = £56,000; fall in value = £196,000.",
             "The annual exemptions for 2021/22 and 2020/21 were used by gift 2, so none is left.",
-            "Gifts 1 and 2 (£194,000 + £334,750) are within seven years before 1 March 2022 and use the whole band.",
+            "Gifts 1 and 2 are within seven years before 1 March 2022 and use the whole band.",
             "Tax = £196,000 x 40% = £78,400; gift 3 years 10 months before death: taper relief 20%, so £78,400 x 80% = £62,720."
           ],
           why: "The PET is measured by the fall in Marguerite's estate; it failed on her death, found no band left, and gets 20% taper relief.",
-          rev: []
+          rev: ['fact']
         },
         {
           id: "cr-d2-01-4", type: "write", marks: 2, diff: 2,
           stem: "State who must pay the inheritance tax arising on Marguerite's death on gifts 2 and 3, and the date by which it is due.",
           guide: [
-            { p: "The trustees of the second trust pay the additional £8,150 on gift 2.", m: 1 },
-            { p: "Marguerite's daughter, the recipient, pays the tax on gift 3.", m: 1 },
+            { p: "The trustees of the second trust pay the additional £12,000 on gift 2.", m: 1 },
+            { p: "Marguerite's daughter, the recipient of the shares, pays the £62,720 on gift 3.", m: 1 },
             { p: "Both amounts are due by 31 July 2026, six months after the end of the month of death.", m: 1 },
-            { p: "Marguerite's lifetime tax on gift 2 had been due by 31 May 2022, six months after the end of the month of the gift.", m: 1 }
+            { p: "The executors do not pay this tax out of the estate; they pay only the tax on the death estate.", m: 1 }
           ],
-          model: "The tax arising on death on lifetime gifts is paid by the recipients, not by the executors. So the trustees of the second trust must pay the additional £8,150 on gift 2, and Marguerite's daughter must pay the tax on the Corbelle Ltd shares she received (gift 3). Both amounts are due six months after the end of the month of death, which is by 31 July 2026. The lifetime tax on gift 2, which Marguerite paid herself, had been due by 31 May 2022, six months after the end of November 2021.",
-          rev: []
+          model: "The tax arising on death on lifetime gifts is paid by the recipients, not by the executors, who pay only the tax on the death estate. So the trustees of the second trust must pay the additional £12,000 on gift 2, and Marguerite's daughter must pay the £62,720 on the Corbelle Ltd shares she received (gift 3). Both amounts are due six months after the end of the month of death, which is by 31 July 2026.",
+          rev: ['fact']
         }
       ],
-      rev: []
+      rev: ['fact']
     },
     {
-      id: "cr-d2-02", area: "d", o: ["d2b", "d2c", "d2d", "d3b"],
-      scenario: "Ambrose died on 25 January 2026. He was long-term UK resident. His wife, Imogen, had died on 14 May 2021, when the nil rate band was £325,000 and the residence nil rate band £175,000. In her will Imogen left her half share of the family home, valued at £215,000, to their son; this used all of her residence nil rate band and £40,000 of her nil rate band. She also left cash of £57,500 to her sister, and everything else to Ambrose. She had made no lifetime gifts. Ambrose's personal representatives will claim any unused nil rate band of Imogen's; none of her residence nil rate band is left to transfer.\n\nOn 8 September 2022 Ambrose gave £53,000 in cash to his granddaughter on her wedding day. He made no other lifetime gifts.\n\nAt his death Ambrose owned the assets shown in the table. He owed income tax of £3,200, and his funeral cost £5,800. In his will he left £10,000 to a charity, his half share of the family home, where he lived until his death, to his daughter, and the rest of his estate to his son.\n\nAmbrose's son has asked how his father could have lowered the inheritance tax on his estate, as he is thinking about his own plans.",
+      id: "cr-d2-02", area: "d", o: ["d2b", "d2c", "d2d", "d3a", "d3b"],
+      scenario: "Ambrose died on 25 January 2026. He was long-term UK resident. His wife, Imogen, had died on 14 May 2021, when the nil rate band was £325,000 and the residence nil rate band £175,000. In her will Imogen left her half share of the family home, valued at £215,000, to their son; this used all of her residence nil rate band and £40,000 of her nil rate band. She also left cash of £57,500 to her sister, and everything else to Ambrose. She had made no lifetime gifts. Ambrose's personal representatives will claim any unused nil rate band of Imogen's; none of her residence nil rate band is left to transfer.\n\nOn 8 September 2022 Ambrose gave £53,000 in cash to his granddaughter on her wedding day. He made no other lifetime gifts.\n\nAt his death Ambrose owned the assets shown in the table. He owed income tax of £3,200 and £10,000 on a personal loan, and his funeral cost £5,800. In his will he left his half share of the family home, where he lived until his death, to his daughter, and the rest of his estate to his son.\n\nAmbrose's son has asked how his father could have lowered the inheritance tax on his estate, as he is thinking about his own plans.",
       table: { caption: "Ambrose: assets at death", head: ["Asset", "Value (£)"], rows: [["Half share of the family home", "230,000"], ["Investment portfolio", "610,000"], ["Bank accounts", "48,000"], ["Policy on his own life, paid to his estate", "36,000"], ["Car", "14,000"]] },
       items: [
         {
-          id: "cr-d2-02-1", type: "fill", marks: 3, diff: 2, unit: "£",
-          stem: "Work out the nil rate band of Imogen's that can be transferred to Ambrose's estate.",
+          id: "cr-d2-02-1", type: "fill", marks: 7, diff: 3, unit: "£",
+          stem: "Complete the inheritance tax computation on Ambrose's death estate, including the nil rate band transferred from Imogen and the gift to his granddaughter.",
           lines: [
+            { t: "Nil rate band transferred from Imogen", head: true },
             { t: "Imogen's nil rate band at her death", v: 325000 },
             { t: "Nil rate band used by Imogen", gap: { value: 97500, dp: 0 } },
             { t: "Unused percentage of her nil rate band (%)", gap: { value: 70, dp: 0 } },
-            { t: "Nil rate band transferred to Ambrose", gap: { value: 227500, dp: 0 }, total: true }
-          ],
-          steps: [
-            "Band used = £40,000 (the part of the home share above her residence band) + £57,500 (legacy to her sister) = £97,500.",
-            "The residue to Ambrose was exempt and used none of the band.",
-            "Unused = (£325,000 - £97,500) ÷ £325,000 = 70%.",
-            "Transferred = 70% x £325,000 (the band at Ambrose's death) = £227,500."
-          ],
-          why: "Chargeable legacies use the first spouse's band; the unused percentage is applied to the band at the survivor's death.",
-          rev: []
-        },
-        {
-          id: "cr-d2-02-2", type: "fill", marks: 4, diff: 3, unit: "£",
-          stem: "Complete the inheritance tax computation on Ambrose's death estate.",
-          lines: [
+            { t: "Nil rate band transferred to Ambrose", gap: { value: 227500, dp: 0 } },
+            { t: "Gift to his granddaughter, 8 September 2022", head: true },
+            { t: "Value of gift", v: 53000 },
+            { t: "Less: marriage exemption", gap: { value: 2500, dp: 0 } },
+            { t: "Less: annual exemptions (2022/23 and 2021/22)", gap: { value: 6000, dp: 0 } },
+            { t: "Chargeable transfer (a failed potentially exempt transfer)", gap: { value: 44500, dp: 0 } },
+            { t: "Death estate", head: true },
             { t: "Assets at death", v: 938000 },
-            { t: "Less: income tax owed and funeral expenses", v: -9000 },
-            { t: "Less: exempt legacy to charity", v: -10000 },
+            { t: "Less: income tax, loan and funeral expenses", v: 19000 },
             { t: "Chargeable estate", gap: { value: 919000, dp: 0 } },
             { t: "Less: residence nil rate band", gap: { value: 175000, dp: 0 } },
-            { t: "Less: nil rate band available (own and transferred, after lifetime gifts)", gap: { value: 508000, dp: 0 } },
+            { t: "Less: nil rate band available (own and transferred, less the chargeable transfer above)", gap: { value: 508000, dp: 0 } },
             { t: "Inheritance tax payable at 40%", gap: { value: 94400, dp: 0 }, total: true }
           ],
           steps: [
-            "Chargeable estate = £938,000 - £9,000 - £10,000 = £919,000.",
-            "Residence band = lower of £175,000 and £230,000 (the home share passing to his daughter) = £175,000; none is transferred from Imogen.",
-            "Gift to granddaughter: £53,000 - £2,500 (marriage, grandparent) - £3,000 (2022/23) - £3,000 (2021/22) = £44,500, a failed PET within seven years of death, with no tax on it.",
+            "Imogen's band used = £40,000 (the part of the home share above her residence band) + £57,500 (legacy to her sister) = £97,500; the residue to Ambrose was exempt and used none.",
+            "Unused = (£325,000 - £97,500) ÷ £325,000 = 70%; transferred = 70% x £325,000 (the band at Ambrose's death) = £227,500.",
+            "Wedding gift: £53,000 - £2,500 (marriage, grandparent) - £3,000 (2022/23) - £3,000 (2021/22) = £44,500, a PET that failed on his death; it is within the band, so no tax arises on it.",
+            "Chargeable estate = £938,000 - £3,200 - £10,000 - £5,800 = £919,000; no legacy is exempt.",
+            "Residence band = lower of £175,000 and £230,000 (the home share passing to his daughter) = £175,000.",
             "Nil rate band = £325,000 + £227,500 - £44,500 = £508,000.",
             "Tax = (£919,000 - £175,000 - £508,000) x 40% = £236,000 x 40% = £94,400."
           ],
-          why: "The residence band comes first; the nil rate band, increased by the transferred band, is reduced by chargeable transfers in the seven years before death.",
-          rev: []
+          why: "The first spouse's unused percentage is applied to the band at the survivor's death; the residence band comes first, then the nil rate band, reduced by chargeable transfers in the seven years before death.",
+          rev: ['fact']
         },
         {
-          id: "cr-d2-02-3", type: "write", marks: 3, diff: 2,
+          id: "cr-d2-02-2", type: "write", marks: 3, diff: 2,
           stem: "Explain briefly how Ambrose could have reduced the inheritance tax on his estate by planning in his lifetime.",
           guide: [
             { p: "Lifetime gifts to his son or grandchildren of part of the £610,000 portfolio, survived by seven years, would have left the estate entirely: each £1 given would save 40p of tax.", m: 1 },
             { p: "Giving about £236,000 more in this way, early enough, would have removed the whole £94,400 of tax.", m: 1 },
-            { p: "Even if he died within seven years, gifts more than three years before death would get taper relief, and their value is frozen at the date of the gift.", m: 1 },
-            { p: "He could have used his £3,000 annual exemption every year (and the year before's unused one), saving £1,200 of tax for each £3,000 given.", m: 1 },
+            { p: "Even if he died within seven years, gifts more than three years before death would get taper relief, and their value is frozen at the date of the gift, so later growth stays out of the estate.", m: 1 },
+            { p: "He could have used his £3,000 annual exemption every year (and the year before's unused one), saving £1,200 of tax for each £3,000 given, and made small gifts of up to £250 a person each year.", m: 1 },
             { p: "Regular gifts out of surplus income would have been exempt at once, with no seven-year wait.", m: 1 },
-            { p: "A larger legacy to charity is exempt and reduces the estate by its full amount.", m: 1 },
-            { p: "Leaving his home share to his daughter already secures the residence nil rate band; leaving it to anyone other than a direct descendant would have lost it.", m: 1 },
+            { p: "Gifts to his grandchildren rather than his son would skip a generation, so the same wealth is not taxed again on the son's death.", m: 1 },
+            { p: "Leaving his home share to his daughter already secures the £175,000 residence nil rate band, saving £70,000; leaving it to anyone other than a direct descendant would have lost it.", m: 1 },
+            { p: "Writing the life policy in trust for his children would have kept its £36,000 proceeds out of his estate, saving £14,400.", m: 1 },
             { p: "Lifetime gifts of investments are disposals for capital gains tax, which is not charged on death, so the tax saved should be weighed against any gains.", m: 1 }
           ],
-          model: "Ambrose's estate paid £94,400 because £236,000 of it was above his bands. He could have reduced this by giving away part of his £610,000 investment portfolio during his life, for example to his son or grandchildren. A gift to an individual is a potentially exempt transfer: if he had survived it by seven years, it would have left his estate entirely, saving 40% of its value, so gifts of about £236,000 made early enough would have removed the whole charge. If he died within seven years, gifts made more than three years before death would still get taper relief, and their value would be frozen at the date of the gift. He could also have used his £3,000 annual exemption every year, saving £1,200 of tax on each, and made regular gifts out of surplus income, which are exempt at once. A larger legacy to charity would also be exempt. Leaving his home share to his daughter was right, as it secured the residence nil rate band. Against these savings, lifetime gifts of investments are disposals for capital gains tax, which death does not trigger, so any gains should be checked first.",
-          rev: []
+          model: "Ambrose's estate paid £94,400 because £236,000 of it was above his bands. He could have reduced this by giving away part of his £610,000 investment portfolio during his life. A gift to an individual is a potentially exempt transfer: if he had survived it by seven years, it would have left his estate entirely, saving 40% of its value, so gifts of about £236,000 made early enough would have removed the whole charge. If he died within seven years, gifts made more than three years before death would still get taper relief, and their value would be frozen at the date of the gift. Giving to his grandchildren rather than his son would also stop the same wealth being taxed again on his son's death. He could have used his £3,000 annual exemption every year, saving £1,200 of tax on each, and made regular gifts out of surplus income, which are exempt at once. Leaving his home share to his daughter was right, as it secured the residence nil rate band. Against these savings, lifetime gifts of investments are disposals for capital gains tax, which death does not trigger, so any gains should be checked first.",
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['fact']
     }
   ]
 };

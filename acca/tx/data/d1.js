@@ -216,7 +216,7 @@
       answer: 2,
       wrong: { 0: "A long-term UK resident is charged on assets abroad too, not just UK assets.", 1: "The villa abroad is also charged: worldwide assets count for a long-term UK resident.", 3: "The UK house is chargeable for everyone; assets abroad are added for a long-term UK resident." },
       why: "Harriet is long-term UK resident, so her worldwide estate is within the charge to inheritance tax, wherever each asset is situated.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1a-02", o: "d1a", type: "mc", marks: 2, diff: 1,
@@ -225,7 +225,7 @@
       answer: 0,
       wrong: { 1: "Overseas shares are outside the charge for someone who is not long-term UK resident.", 2: "A UK bank account is a UK asset, so it is also chargeable.", 3: "Someone who is not long-term UK resident is still charged on UK assets." },
       why: "An individual who is not long-term UK resident is charged to inheritance tax only on assets situated in the UK: the London flat and the UK bank account.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1a-03", o: "d1a", type: "num", marks: 2, diff: 2,
@@ -238,7 +238,7 @@
         "The house abroad and the overseas bank account are outside the charge."
       ],
       why: "Only UK-situated assets are charged for an individual who is not long-term UK resident; shares in a UK company are UK assets.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1a-04", o: "d1a", type: "mr", marks: 2, diff: 1,
@@ -253,7 +253,7 @@
       answer: [1, 2],
       wrong: { 0: "Inheritance tax is charged on transfers by individuals, not by companies.", 3: "A dividend paid by a company is not a transfer of value by an individual.", 4: "A sale at full market value does not reduce the seller's estate, so it is not a transfer of value." },
       why: "Inheritance tax arises on individuals' lifetime gifts, such as a gift into a trust, and on the estate an individual leaves at death.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1a-05", o: "d1a", type: "match", marks: 2, diff: 2,
@@ -267,7 +267,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 1, 0],
       why: "Inheritance tax falls on individuals. Long-term UK residents are charged on worldwide assets, others on UK assets only. Spouses are taxed separately, each with an own estate.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1a-06", o: "d1a", type: "mc", marks: 2, diff: 2,
@@ -276,7 +276,7 @@
       answer: 3,
       wrong: { 0: "Place of birth and domicile no longer decide this: long-term UK residence does.", 1: "There is no rule limiting the charge to assets brought into the UK.", 2: "He is already long-term UK resident; no 20-year wait applies." },
       why: "From 6 April 2025 long-term UK residence, not domicile or place of birth, decides the charge on overseas assets. As a long-term UK resident Kasimir is charged on all his assets.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1a-07", o: "d1a", type: "mc", marks: 2, diff: 2,
@@ -285,7 +285,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: companies are not chargeable; statement 1 is right.", 2: "Statement 2 is wrong: inheritance tax is a tax on individuals' transfers.", 3: "Statement 1 is right: lifetime tax can be due on a gift into a trust." },
       why: "Lifetime tax can be due when an individual makes a chargeable lifetime transfer, such as a gift into a trust. Companies are not chargeable to inheritance tax.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1a-08", o: "d1a", type: "mc", marks: 2, diff: 2,
@@ -294,7 +294,7 @@
       answer: 1,
       wrong: { 0: "A long-term UK resident is charged on assets abroad too.", 2: "There is no exemption for gifts to children; only certain gifts, such as those to a spouse, are exempt.", 3: "A gift to an individual is a PET; a CLT is a gift into a trust." },
       why: "As a long-term UK resident, Zelda's overseas flat is within the charge. A gift to another individual is a potentially exempt transfer.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1a-09", o: "d1a", type: "mc", marks: 2, diff: 2,
@@ -303,7 +303,7 @@
       answer: 2,
       wrong: { 0: "A UK house is a UK asset and is chargeable.", 1: "A UK bank account is a UK asset and is chargeable.", 3: "Shares in a UK company are UK assets and are chargeable." },
       why: "For an individual who is not long-term UK resident, only UK-situated assets are charged; shares in an overseas company are outside the charge.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1a-10", o: "d1a", type: "mc", marks: 2, diff: 1,
@@ -313,7 +313,7 @@
       answer: 1,
       wrong: { 0: "This counts UK assets only, the rule for someone who is not long-term UK resident.", 2: "This leaves out the apartment abroad.", 3: "This counts only the overseas assets." },
       why: "A long-term UK resident is charged on worldwide assets: £350,000 + £80,000 + £120,000 + £15,000 = £565,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1a-11", o: "d1a", type: "match", marks: 2, diff: 1,
@@ -322,7 +322,7 @@
       cols: ["Worldwide assets", "UK assets only", "Not chargeable"],
       answer: [0, 1, 2],
       why: "Long-term UK residents are charged on worldwide assets, other individuals on UK assets only. Companies are not chargeable to inheritance tax.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // d1b: transfers of value, PETs and CLTs
     {
@@ -332,7 +332,7 @@
       cols: ["Exempt transfer", "Potentially exempt transfer", "Chargeable lifetime transfer"],
       answer: [1, 2, 0, 0],
       why: "A gift to an individual is a PET and a gift into a trust is a CLT. Gifts to a spouse, and small gifts of up to £250 to one person in a tax year, are exempt.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1b-02", o: "d1b", type: "mc", marks: 2, diff: 1,
@@ -341,7 +341,7 @@
       answer: 2,
       wrong: { 0: "Lifetime tax is charged on CLTs (gifts into trusts), not on gifts to individuals.", 1: "There is no exemption for gifts to relatives other than a spouse or civil partner.", 3: "A PET becomes chargeable if the giver dies within seven years." },
       why: "A gift to an individual is a potentially exempt transfer: no tax when made, exempt after seven years, chargeable if Bertil dies before then.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1b-03", o: "d1b", type: "num", marks: 2, diff: 1,
@@ -352,7 +352,7 @@
         "Transfer of value = £85,000 - £30,000 = £55,000."
       ],
       why: "A sale below market value is a transfer of value equal to the shortfall: the fall in the seller's estate.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1b-04", o: "d1b", type: "mr", marks: 2, diff: 1,
@@ -361,7 +361,7 @@
       answer: [0, 2],
       wrong: { 1: "A gift to an individual is a potentially exempt transfer.", 3: "A gift of up to £250 to one person in a tax year is an exempt small gift.", 4: "Gifts between spouses are exempt." },
       why: "At TX, a lifetime gift into any trust is a chargeable lifetime transfer, which may bear lifetime tax when it is made.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1b-05", o: "d1b", type: "mc", marks: 2, diff: 2,
@@ -370,7 +370,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: a CLT can bear lifetime tax when made; statement 1 is right.", 2: "Statement 2 is wrong: lifetime tax may be due on a CLT straight away.", 3: "Statement 1 is right: surviving seven years makes a PET exempt." },
       why: "A PET becomes exempt once the giver survives seven years. A CLT may bear lifetime tax when it is made, whether or not the giver later dies.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1b-06", o: "d1b", type: "mc", marks: 2, diff: 2,
@@ -379,7 +379,7 @@
       answer: 3,
       wrong: { 0: "Only surviving seven years makes a PET exempt; six years gives taper relief at most.", 1: "A gift to an individual is a PET, not a CLT.", 2: "There is no exemption for gifts to brothers." },
       why: "The gift was a PET. Fergal died 6 years 11 months later, within seven years, so the PET became chargeable.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1b-07", o: "d1b", type: "mc", marks: 2, diff: 2,
@@ -388,7 +388,7 @@
       answer: 2,
       wrong: { 0: "Lifetime tax paid is never refunded.", 1: "Death tax is charged only on gifts in the seven years before death; this one is older.", 3: "A CLT never turns into a PET." },
       why: "Hana survived the CLT by more than seven years, so no further tax arises on it at death, and the lifetime tax already paid stands.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1b-08", o: "d1b", type: "match", marks: 2, diff: 2,
@@ -402,7 +402,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Gifts to individuals are PETs, not taxed when made. The death estate is a deemed transfer just before death. A gift into a trust is a CLT.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1b-09", o: "d1b", type: "mc", marks: 2, diff: 1,
@@ -411,7 +411,7 @@
       answer: 1,
       wrong: { 0: "A gift to an individual is a PET, with no tax when made.", 2: "Gifts to a civil partner are exempt.", 3: "A gift to a brother is a PET: tax arises only if Gareth dies within seven years." },
       why: "A gift into a trust is a chargeable lifetime transfer; tax at 20% is due on any part above the available nil rate band.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1b-10", o: "d1b", type: "mc", marks: 2, diff: 1,
@@ -420,7 +420,7 @@
       answer: 2,
       wrong: { 0: "A gift of cash reduces her estate: a transfer of value.", 1: "A sale at half value reduces her estate by the shortfall.", 3: "A gift into a trust reduces her estate: a chargeable lifetime transfer." },
       why: "A sale at full market value to an unconnected buyer swaps the house for cash of equal value, so Yvette's estate does not fall.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1b-11", o: "d1b", type: "mc", marks: 2, diff: 2,
@@ -429,7 +429,7 @@
       answer: 2,
       wrong: { 0: "This leaves out the cash gift to her nephew.", 1: "This uses the field's full value, ignoring the £90,000 she received.", 3: "This adds the price paid to the cash gift instead of the shortfall." },
       why: "The field sale transfers £150,000 - £90,000 = £60,000; the cash gift transfers £20,000. Total £80,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1b-12", o: "d1b", type: "mc", marks: 2, diff: 2,
@@ -438,7 +438,7 @@
       answer: 2,
       wrong: { 0: "The seven years run from the date of the gift, not to the end of a tax year.", 1: "Five years gives taper relief, but the PET is still chargeable.", 3: "Three years is when taper relief starts, not when the gift becomes exempt." },
       why: "A PET becomes exempt if the giver survives seven years from the date of the gift, here to beyond 12 March 2026.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // d1c: diminution in value
     {
@@ -449,7 +449,7 @@
       answer: 3,
       wrong: { 0: "This is the value of the shares the daughter receives, not the fall in Corin's estate.", 1: "This prices the shares given at the 60% rate instead of measuring the fall.", 2: "This takes the value of the shares given from the value before, instead of the value of the holding left." },
       why: "Before: 6,000 x £45 = £270,000. After: 4,000 x £25 = £100,000. The fall in Corin's estate is £170,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1c-02", o: "d1c", type: "num", marks: 2, diff: 2,
@@ -461,7 +461,7 @@
         "Transfer of value = £165,000 - £81,000 = £84,000."
       ],
       why: "The value transferred is the fall in the giver's estate: the whole holding before less the holding left after, each at its own price per share.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1c-03", o: "d1c", type: "num", marks: 2, diff: 3,
@@ -476,7 +476,7 @@
         "PET = £119,500 - £6,000 = £113,500."
       ],
       why: "Measure the fall in the giver's estate first, then deduct the annual exemption of the year and the unused exemption brought forward from the year before.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1c-04", o: "d1c", type: "mc", marks: 2, diff: 2,
@@ -485,7 +485,7 @@
       answer: 0,
       wrong: { 1: "This is the value of the 10% the brother receives, not the fall in Ffion's estate.", 2: "This prices the shares given at the 30% rate.", 3: "This takes the value of the shares given from the value before." },
       why: "Before: 3,000 x £6 = £18,000. After: 2,000 x £5 = £10,000. Fall in value = £8,000, which is more than the £4,000 her brother receives.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1c-05", o: "d1c", type: "num", marks: 2, diff: 2,
@@ -497,7 +497,7 @@
         "PET = £170,000 - £6,000 = £164,000."
       ],
       why: "A sale below market value reduces the seller's estate by the shortfall; annual exemptions then reduce that value.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1c-06", o: "d1c", type: "mc", marks: 2, diff: 1,
@@ -506,7 +506,7 @@
       answer: 1,
       wrong: { 0: "The recipient's gain does not decide the value transferred.", 2: "The original cost is relevant to capital gains tax, not inheritance tax.", 3: "Gains are a capital gains tax measure." },
       why: "The value transferred is the loss to the giver: the estate's value before the gift less its value after.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1c-07", o: "d1c", type: "mc", marks: 2, diff: 2,
@@ -515,7 +515,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also right: giving cash reduces the estate by exactly that amount.", 1: "Statement 1 is also right: losing control of a company can make the fall larger.", 3: "Both statements are right." },
       why: "A gift of shares that takes the giver below control can cut the estate by more than the shares are worth. Cash reduces the estate by its amount.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1c-08", o: "d1c", type: "match", marks: 2, diff: 2,
@@ -529,7 +529,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "The measure is the fall in the giver's estate, which can exceed the shares' value when control is lost. Exemptions come off that fall. A full-value sale leaves the estate unchanged.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1c-09", o: "d1c", type: "mc", marks: 2, diff: 3,
@@ -538,7 +538,7 @@
       answer: 1,
       wrong: { 0: "This is the value of the 2% her nephew receives.", 2: "This prices the 200 shares at the 51% rate.", 3: "This takes the value of the shares given from the value before." },
       why: "Before: 5,100 x £40 = £204,000. After: 4,900 x £22 = £107,800. The fall is £96,200: giving just 2% cost Ida control of Wrenfield.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1c-10", o: "d1c", type: "num", marks: 2, diff: 2,
@@ -550,7 +550,7 @@
         "Transfer of value = £120,000 - £72,000 = £48,000."
       ],
       why: "The value transferred is the fall in Jarek's estate: his holding before less his holding after, each valued at the price for that size of holding.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1c-11", o: "d1c", type: "num", marks: 2, diff: 3,
@@ -563,7 +563,7 @@
         "Transfer of value = £180,000 - £105,000 = £75,000."
       ],
       why: "The fall in Kerensa's estate allows for the cash she receives: the value of her holding falls by £80,000 and she gains £5,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1c-12", o: "d1c", type: "mc", marks: 2, diff: 2,
@@ -572,7 +572,7 @@
       answer: 3,
       wrong: { 0: "The value of the shares given is not the measure; the fall in her estate is.", 1: "The holding left after the gift is 45%, not 25%.", 2: "Cost is a capital gains tax figure, not an inheritance tax one." },
       why: "The fall in value is her 70% holding before the gift less the 45% holding she keeps after it, each at its own value.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // d1d: seven-year accumulation and the nil rate band
     {
@@ -585,7 +585,7 @@
         "Band available = £325,000 - £180,000 = £145,000."
       ],
       why: "Each gift looks back seven years from its own date. The 2017 CLT is more than seven years before death but within seven years before the 2021 gift.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1d-02", o: "d1d", type: "mc", marks: 2, diff: 3,
@@ -595,7 +595,7 @@
       answer: 2,
       wrong: { 0: "This uses the 2025/26 band; lifetime tax uses the band of the year of the gift.", 1: "This ignores the earlier CLT, made within seven years before the 2009 gift.", 3: "This uses the 2007/08 band; the gift was made in 2008/09." },
       why: "Lifetime tax uses the band for 2008/09, £312,000, less CLTs in the seven years before 15 February 2009: £312,000 - £100,000 = £212,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1d-03", o: "d1d", type: "mc", marks: 2, diff: 2,
@@ -604,7 +604,7 @@
       answer: 0,
       wrong: { 1: "While Perpetua is alive, the gift to her son is a PET, treated as exempt.", 2: "The PET is ignored for lifetime tax; the earlier CLT counts.", 3: "The 2019 CLT is within seven years before the July 2025 gift, so it counts." },
       why: "For lifetime tax only CLTs in the seven years before the gift count; PETs are treated as exempt until the giver dies.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1d-04", o: "d1d", type: "mc", marks: 2, diff: 2,
@@ -613,7 +613,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: a PET more than seven years before death is exempt for ever.", 2: "Statement 1 is wrong: only a failed PET counts.", 3: "Statement 2 is right: an old CLT still counts for a later gift within seven years after it." },
       why: "A PET that the giver survives by seven years is exempt and never counts. A CLT, though not taxed again, stays in the look-back of gifts made within seven years after it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1d-05", o: "d1d", type: "num", marks: 2, diff: 2,
@@ -625,7 +625,7 @@
         "Band available = £325,000 - £200,000 = £125,000."
       ],
       why: "On death, failed PETs count as chargeable transfers, so the first PET uses part of the band before the second.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1d-06", o: "d1d", type: "mc", marks: 2, diff: 2,
@@ -634,7 +634,7 @@
       answer: 3,
       wrong: { 0: "This deducts the 2015 CLT, made more than seven years before the gift to his son.", 1: "This deducts the son's gift from the band, but a gift does not use its own band in advance.", 2: "No earlier transfer within seven years uses the band." },
       why: "Looking back seven years from 1 August 2022 reaches only 1 August 2015, so the May 2015 CLT does not count. The full £325,000 is available.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1d-07", o: "d1d", type: "mc", marks: 2, diff: 3,
@@ -643,7 +643,7 @@
       answer: 0,
       wrong: { 1: "The 2018 CLT is more than seven years before death but within seven years before the 2019 gift, so it counts.", 2: "The CLT used only £240,000 of the band.", 3: "This deducts the nephew's own gift instead of the earlier CLT." },
       why: "The CLT is not taxed again on death, but it falls within seven years before the 2019 gift: £325,000 - £240,000 = £85,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1d-08", o: "d1d", type: "match", marks: 2, diff: 2,
@@ -657,7 +657,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "PETs are treated as exempt during the giver's life. Tax on death uses the band at death. Each gift looks back seven years from its own date, and gifts are taken in date order.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1d-09", o: "d1d", type: "num", marks: 2, diff: 2,
@@ -669,7 +669,7 @@
         "Band available = £325,000 - £110,000 = £215,000."
       ],
       why: "Only chargeable transfers in the seven years before the gift reduce the band; the 2016 gift has dropped out.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1d-10", o: "d1d", type: "num", marks: 2, diff: 3,
@@ -682,7 +682,7 @@
         "Lifetime tax at 20% = £17,600."
       ],
       why: "Lifetime tax uses the nil rate band of the year of the gift, reduced by CLTs in the previous seven years; trustees pay at 20% on the excess.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1d-11", o: "d1d", type: "mr", marks: 2, diff: 3,
@@ -691,7 +691,7 @@
       answer: [2, 3],
       wrong: { 0: "Made more than seven years before death, this PET is exempt.", 1: "Made more than seven years before death, this CLT bears no tax on death, though it counts in the look-back of later gifts.", 4: "Gifts to a spouse are exempt." },
       why: "Only chargeable gifts made in the seven years before death, from 1 March 2019, are taxed at the death rates: the 2020 PET and the 2021 CLT.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1d-12", o: "d1d", type: "mc", marks: 2, diff: 2,
@@ -700,7 +700,7 @@
       answer: 3,
       wrong: { 0: "This also deducts the 2018 CLT, which is more than seven years before death.", 1: "The PET to his niece failed and is in the seven years before death.", 2: "This deducts the old CLT instead of the failed PET." },
       why: "The estate's band is reduced by chargeable transfers in the seven years before death: only the PET of £140,000. £325,000 - £140,000 = £185,000.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -716,7 +716,7 @@
           cols: ["Exempt transfer", "Potentially exempt transfer", "Chargeable lifetime transfer"],
           answer: [2, 1, 0],
           why: "A gift into a trust is a CLT, a gift to an individual is a PET, and a gift to a spouse is exempt.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d1-01-2", type: "num", marks: 2, diff: 2,
@@ -728,7 +728,7 @@
             "Transfer of value = £300,000 - £66,000 = £234,000."
           ],
           why: "The value transferred is the fall in Ottilie's estate, not the £66,000 value of the shares her son received.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d1-01-3", type: "mc", marks: 2, diff: 2,
@@ -737,7 +737,7 @@
           answer: 2,
           wrong: { 0: "A lifetime gift has left the estate; it is never added back to it.", 1: "The estate looks back seven years from 16 February 2026, to 16 February 2019, which does not reach August 2017.", 3: "A gift made more than seven years before death bears no tax on death." },
           why: "The estate's nil rate band is reduced only by chargeable transfers in the seven years before death, and a CLT made more than seven years before death is not taxed again.",
-          rev: []
+          rev: ['fact']
         },
         {
           id: "mtq-d1-01-4", type: "num", marks: 2, diff: 3,
@@ -749,7 +749,7 @@
             "Band available = £325,000 - £224,000 = £101,000."
           ],
           why: "Each chargeable transfer shares the band with gross chargeable transfers in the seven years before it.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d1-01-5", type: "mc", marks: 2, diff: 1,
@@ -758,10 +758,10 @@
           answer: 0,
           wrong: { 1: "A long-term UK resident is charged on assets abroad too.", 2: "Who inherits the villa does not decide whether it is in the estate.", 3: "Overseas tax does not take an asset out of the estate." },
           why: "A long-term UK resident is chargeable on worldwide assets, so the villa is part of Ottilie's death estate.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['fact']
     }
   ]
 };

@@ -10,8 +10,7 @@
         { h: "Lifetime tax: when", t: "A CLT made **6 April to 30 September**: due **30 April** in the following year. Made **1 October to 5 April**: due **six months after the end of the month** of the gift." },
         { h: "Tax on gifts at death", t: "Tax arising on death on a failed PET, or extra tax on a CLT, is paid by the **recipient**: the person given the PET, or the trustees of the trust." },
         { h: "Tax on the estate", t: "The **personal representatives** pay the tax on the death estate out of the estate's assets." },
-        { h: "Due on death", t: "Tax arising on death, on lifetime gifts and on the estate, is due **six months after the end of the month of death**. The personal representatives must pay earlier if they deliver their account to HMRC sooner." },
-        { h: "Late payment", t: "**Interest** runs on tax paid after its due date." }
+        { h: "Due on death", t: "Tax arising on death, on lifetime gifts and on the estate, is due **six months after the end of the month of death**. The personal representatives must pay earlier if they deliver their account to HMRC sooner." }
       ],
       visual: {
         kind: "compare", title: "Who pays and by when",
@@ -62,7 +61,7 @@
       answer: 2,
       wrong: { 0: "Six months after the end of the month applies to gifts from 1 October to 5 April.", 1: "Six months after the date of the gift is not a due date for inheritance tax.", 3: "31 January is a self-assessment date for income tax, not for inheritance tax." },
       why: "Lifetime tax on a CLT made between 6 April and 30 September is due on 30 April in the following year.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4a-02", o: "d4a", type: "mc", marks: 2, diff: 1,
@@ -71,7 +70,7 @@
       answer: 1,
       wrong: { 0: "30 April applies to gifts made from 6 April to 30 September.", 2: "The six months run from the end of the month of the gift, not the gift date.", 3: "31 January is an income tax date." },
       why: "A CLT made between 1 October and 5 April is due six months after the end of the month of the gift: 31 May 2026.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4a-03", o: "d4a", type: "mc", marks: 2, diff: 1,
@@ -80,7 +79,7 @@
       answer: 3,
       wrong: { 0: "The trustees pay only if they agree to; then there is no grossing up.", 1: "The beneficiaries are not liable for lifetime tax.", 2: "Lifetime tax is at 20%, grossed up when the giver pays; 40% is the death rate." },
       why: "Lifetime tax on a CLT is the giver's liability; because his estate falls by the tax too, the gift is grossed up at 20/80.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4a-04", o: "d4a", type: "mc", marks: 2, diff: 2,
@@ -89,7 +88,7 @@
       answer: 0,
       wrong: { 1: "The personal representatives pay the estate's tax; the recipient pays the tax on a failed PET.", 2: "The six months run from the end of the month of death.", 3: "This is neither the right payer nor the right date." },
       why: "Tax on a failed PET is paid by the recipient, due six months after the end of the month of death: 31 July 2026.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4a-05", o: "d4a", type: "match", marks: 2, diff: 2,
@@ -98,7 +97,7 @@
       cols: ["The giver", "The recipient or trustees", "The personal representatives"],
       answer: [0, 1, 2, 1],
       why: "The giver pays lifetime tax unless the trustees agree to; tax arising on death on lifetime gifts falls on the recipients; the personal representatives pay the estate's tax.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4a-06", o: "d4a", type: "mc", marks: 2, diff: 1,
@@ -107,7 +106,7 @@
       answer: 3,
       wrong: { 0: "The six months run from the end of the month of death.", 1: "31 January is an income tax date.", 2: "30 April is the date for lifetime tax on CLTs made in the first half of a tax year." },
       why: "Tax on the death estate is due six months after the end of the month of death: 30 September 2026.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4a-07", o: "d4a", type: "match", marks: 2, diff: 2,
@@ -121,7 +120,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "Recipients pay the tax arising on death on lifetime gifts. December gifts are due six months after the end of the month; August gifts are due the following 30 April. Only a giver's payment is grossed up.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4a-08", o: "d4a", type: "mc", marks: 2, diff: 2,
@@ -130,7 +129,7 @@
       answer: 1,
       wrong: { 0: "30 April of the next year applies to gifts made from 6 April to 30 September.", 2: "The six months run from the end of the month of the gift.", 3: "31 January is an income tax date." },
       why: "A CLT made between 1 October and 5 April is due six months after the end of the month of the gift: 30 September 2026.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4a-09", o: "d4a", type: "mc", marks: 2, diff: 2,
@@ -139,7 +138,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: lifetime tax is never repaid; statement 1 is right.", 2: "Statement 2 is wrong: lifetime tax is deducted from the death tax but never repaid.", 3: "Statement 1 is right: all tax arising on death shares that due date." },
       why: "All tax arising because of a death is due six months after the end of the month of death; lifetime tax already paid is only deducted.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4a-10", o: "d4a", type: "mr", marks: 2, diff: 3,
@@ -153,7 +152,7 @@
       answer: [0, 2],
       wrong: { 1: "Lifetime tax on a gift made from 6 April to 30 September is due on 30 April 2026.", 3: "Lifetime tax on an October gift is due six months after the end of October: 30 April 2026." },
       why: "Tax arising on death, on the estate and on failed PETs, is due six months after the end of November 2025: 31 May 2026.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4a-11", o: "d4a", type: "mc", marks: 2, diff: 2,
@@ -162,7 +161,7 @@
       answer: 1,
       wrong: { 0: "Six months after the end of the month applies only to gifts from 1 October to 5 April.", 2: "Twelve months after the gift is not a due date.", 3: "31 January is an income tax date." },
       why: "30 September is the last day of the 6 April to 30 September period, so the tax is due on 30 April 2026.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4a-12", o: "d4a", type: "mc", marks: 2, diff: 1,
@@ -171,7 +170,7 @@
       answer: 1,
       wrong: { 0: "Beneficiaries do not pay the estate's tax themselves.", 2: "Both executors act together as personal representatives; neither is liable alone because of family ties.", 3: "The tax is paid by the personal representatives before the estate is shared out." },
       why: "The executors, as personal representatives, pay the tax on the death estate out of the estate's assets.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4a-13", o: "d4a", type: "mc", marks: 2, diff: 3,
@@ -180,7 +179,7 @@
       answer: 3,
       wrong: { 0: "Tax on the estate is due six months after the end of the month of death: 31 July 2026.", 1: "Tax on a failed PET is due six months after the end of the month of death.", 2: "Extra tax on a CLT because of death is due six months after the end of the month of death." },
       why: "The lifetime tax on the December 2025 gift keeps its own due date, six months after the end of December: 30 June 2026.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4a-14", o: "d4a", type: "mc", marks: 2, diff: 2,
@@ -189,7 +188,7 @@
       answer: 3,
       wrong: { 0: "This grosses up the gift, which applies only when the giver pays.", 1: "This uses the death rate of 40%.", 2: "The gift exceeds the £325,000 nil rate band, so tax is due." },
       why: "When the trustees pay, tax is 20% of the excess over the band: (£375,000 - £325,000) x 20% = £10,000.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -204,7 +203,7 @@
           answer: 3,
           wrong: { 0: "Six months after the end of the month applies to gifts from 1 October to 5 April.", 1: "31 January is an income tax date.", 2: "Six months after the gift date is not a due date." },
           why: "A CLT made between 6 April and 30 September is due on 30 April in the following year: 30 April 2022.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d4-01-2", type: "num", marks: 2, diff: 2,
@@ -216,16 +215,16 @@
             "Trustees pay: tax = £260,000 x 20% = £52,000."
           ],
           why: "The earlier CLT used the whole band, so the whole gift is taxed at 20%, with no grossing up as the trustees pay.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d4-01-3", type: "mc", marks: 2, diff: 2,
           stem: "By what date is the lifetime tax on the gift of 12 October 2025 due?",
           options: ["30 April 2026", "30 June 2026", "12 April 2026", "31 January 2027"],
           answer: 0,
-          wrong: { 1: "30 June 2026 is the due date of the tax arising on her death, not of this lifetime tax.", 2: "Six months after the gift date is not a due date.", 3: "31 January is an income tax date." },
+          wrong: { 1: "This lifetime tax keeps its own date, based on the month of the gift, October, not the month of her death.", 2: "Six months after the gift date is not a due date.", 3: "31 January is an income tax date." },
           why: "An October gift is due six months after the end of October: 30 April 2026. Talitha's later death does not change this date.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d4-01-4", type: "match", marks: 2, diff: 2,
@@ -234,7 +233,7 @@
           cols: ["Her son", "The trustees", "Her daughters as personal representatives"],
           answer: [0, 1, 2],
           why: "Recipients pay the tax arising on death on lifetime gifts, the trustees for a CLT; the personal representatives pay the estate's tax.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d4-01-5", type: "mc", marks: 2, diff: 1,
@@ -243,10 +242,10 @@
           answer: 1,
           wrong: { 0: "The six months run from the end of the month of death.", 2: "This is twelve months after the month of death.", 3: "31 January is an income tax date." },
           why: "Tax arising on death is due six months after the end of the month of death: 30 June 2026.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };
