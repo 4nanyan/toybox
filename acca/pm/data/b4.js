@@ -221,7 +221,7 @@
       answer: 3,
       wrong: { 0: "Capacity is added only after the bottleneck has been found and fully used.", 1: "The constraint must be found before it can be exploited.", 2: "Other resources can be paced to the constraint only once it is known." },
       why: "The steps run identify, exploit, subordinate, elevate, then go back to the start. Nothing else can be done until the bottleneck is known.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b4a-02", o: "b4a", type: "match", marks: 2, diff: 2,
@@ -230,7 +230,7 @@
       cols: ["Identify", "Exploit", "Subordinate", "Elevate"],
       answer: [1, 2, 3, 0],
       why: "A buffer keeps the bottleneck busy (exploit); pacing others to it is subordinating; a second machine adds capacity (elevate); comparing capacity with demand identifies the constraint.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b4a-03", o: "b4a", type: "num", marks: 2, diff: 2,
@@ -244,7 +244,7 @@
         "The lowest is 10,000 units, below demand of 11,000: finishing is the bottleneck."
       ],
       why: "Output is limited by the resource that allows the fewest units. Finishing has the most hours but allows only 10,000 units.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b4a-04", o: "b4a", type: "mc", marks: 2, diff: 2,
@@ -254,7 +254,7 @@
       answer: 1,
       wrong: { 0: "Moulding allows 3,000 ÷ 0.5 = 6,000 units, more than drying.", 2: "Packing has the fewest hours but allows 1,000 ÷ 0.15 = 6,667 units.", 3: "Painting allows 1,800 ÷ 0.3 = 6,000 units, more than drying." },
       why: "Drying allows 4,500 ÷ 1 = 4,500 units, below demand of 5,000 and below every other resource, so it limits output. The resource with the fewest hours is not necessarily the bottleneck.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b4a-05", o: "b4a", type: "mr", marks: 2, diff: 2,
@@ -269,7 +269,7 @@
       answer: [0, 2],
       wrong: { 1: "Running non-bottlenecks flat out only builds inventory the bottleneck cannot process.", 3: "Inventory is held only in front of the bottleneck; elsewhere it is waste.", 4: "Local output targets encourage over-production at non-bottlenecks." },
       why: "The bottleneck must never wait for work, so a buffer sits in front of it; other resources work at its pace and may be idle at times.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b4a-06", o: "b4a", type: "mc", marks: 2, diff: 1,
@@ -278,7 +278,7 @@
       answer: 1,
       wrong: { 0: "Labour and overheads are treated as fixed factory costs, not deducted to find throughput.", 2: "Labour is treated as a fixed cost in the short run.", 3: "Deducting labour and variable overhead too gives contribution, not throughput." },
       why: "Throughput accounting treats only materials as totally variable in the short run, so throughput is sales less direct material.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b4a-07", o: "b4a", type: "mc", marks: 2, diff: 2,
@@ -287,7 +287,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: labour is treated as fixed in the short run.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct, which is why the steps are repeated." },
       why: "Once the bottleneck is widened, the next tightest resource may limit output, so the process starts again. Only materials are treated as variable.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b4a-08", o: "b4a", type: "mc", marks: 2, diff: 3,
@@ -301,7 +301,7 @@
       answer: 3,
       wrong: { 0: "High local efficiency does not help when output is set by plating.", 1: "A buffer before plating is still needed; excess beyond it is waste.", 2: "Sales are limited by plating, so extra polished units are not sold." },
       why: "Output is set by the bottleneck. Polishing more than plating can take only piles up inventory, tying up cash and space, so polishing should work at plating's pace.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b4a-09", o: "b4a", type: "match", marks: 2, diff: 2,
@@ -315,7 +315,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 0],
       why: "The bottleneck sets output, so its lost hours cut output, while saving time elsewhere changes nothing. Checks before it stop it wasting time on faulty units, and its hours go to the best-earning work.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b4a-10", o: "b4a", type: "mc", marks: 2, diff: 2,
@@ -324,7 +324,7 @@
       answer: 2,
       wrong: { 0: "Exploiting the constraint is step 2.", 1: "Subordinating other resources is step 3.", 3: "Elevating the constraint is step 4." },
       why: "The theory accepts idle time at non-bottlenecks; only bottleneck idle time matters. Keeping every machine busy is the very habit it warns against.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b4a-11", o: "b4a", type: "mc", marks: 2, diff: 2,
@@ -338,7 +338,7 @@
       answer: 0,
       wrong: { 1: "The shift raised capacity; the new limit must now be tackled too.", 2: "The old bottleneck no longer limits output, so the focus moves.", 3: "There is always a constraint; the steps are a continuing cycle." },
       why: "Step 5 is to go back to step 1 and not let inertia set in: once one constraint is broken, the next one is found and managed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b4a-12", o: "b4a", type: "mr", marks: 2, diff: 2,
@@ -353,7 +353,7 @@
       answer: [0, 2],
       wrong: { 1: "A second machine adds capacity: that is elevating, not exploiting.", 3: "Running feeders flat out builds inventory beyond the buffer needed.", 4: "Price cuts do not get more output from the bottleneck." },
       why: "Exploiting means getting the most from existing bottleneck capacity: keep it running in working hours and never let it waste time on faulty parts.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b4a-13", o: "b4a", type: "mc", marks: 2, diff: 3,
@@ -367,7 +367,7 @@
       answer: 0,
       wrong: { 1: "Throughput accounting treats labour as fixed.", 2: "Throughput accounting values inventory at material cost only, so building stock adds no profit.", 3: "Both accept idle time rather than make goods nobody needs yet." },
       why: "Producing for stock earns no throughput until goods are sold, so both approaches make to demand and hold only the buffers that protect the flow.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b4a-14", o: "b4a", type: "mc", marks: 2, diff: 1,
@@ -376,7 +376,7 @@
       answer: 0,
       wrong: { 1: "A buffer is a stock of work held in front of the bottleneck.", 2: "A cost driver causes an activity's cost, a term from ABC.", 3: "A cost pool gathers overheads for one activity in ABC." },
       why: "The binding constraint, or bottleneck, is the resource whose capacity limits output; the theory of constraints is built around managing it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
 
     // b4b: throughput accounting ratio
@@ -390,7 +390,7 @@
         "TPAR = $60 ÷ $45 = 1.333, so 1.33."
       ],
       why: "TPAR compares the throughput a product earns per bottleneck hour with the factory cost of each bottleneck hour.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b4b-02", o: "b4b", type: "mc", marks: 2, diff: 1,
@@ -399,7 +399,7 @@
       answer: 3,
       wrong: { 0: "This divides the price, not the throughput, by the hours.", 1: "This is throughput per unit, not per hour.", 2: "This divides the material cost by the hours." },
       why: "Return per factory hour = (price − material) ÷ bottleneck hours = ($72 − $27) ÷ 0.75 = $45 ÷ 0.75 = $60.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b4b-03", o: "b4b", type: "num", marks: 2, diff: 2,
@@ -410,7 +410,7 @@
         "Cost per factory hour = $648,000 ÷ 18,000 = $36."
       ],
       why: "Cost per factory hour is total factory cost divided by the bottleneck hours available, since the bottleneck sets the hours that earn throughput.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b4b-04", o: "b4b", type: "mc", marks: 2, diff: 2,
@@ -419,7 +419,7 @@
       answer: 2,
       wrong: { 0: "This deducts labour as well as material from the price.", 1: "This divides cost per hour by return per hour, the wrong way up.", 3: "This uses the price instead of throughput." },
       why: "Return per hour = ($80 − $30) ÷ 0.4 = $125. Cost per hour = $1,000,000 ÷ 10,000 = $100. TPAR = $125 ÷ $100 = 1.25. Labour is a factory cost, not deducted from price.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b4b-05", o: "b4b", type: "num", marks: 2, diff: 3,
@@ -431,7 +431,7 @@
         "Price = $20 + $22.50 = $42.50."
       ],
       why: "At a TPAR of 1, throughput per bottleneck hour just equals factory cost per bottleneck hour; the price must cover materials plus that throughput.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b4b-06", o: "b4b", type: "mc", marks: 2, diff: 3,
@@ -441,7 +441,7 @@
       answer: 1,
       wrong: { 0: "This uses machine X, which is not the bottleneck: $40 ÷ $18.75.", 2: "This uses machine X's hours per unit with machine Y's hours available: $40 ÷ $25.", 3: "This divides cost per hour by return per hour, the wrong way up." },
       why: "Demand needs 3,000 hours on X (enough) and 4,000 on Y (only 3,000), so Y is the bottleneck. Return per hour = $60 ÷ 2 = $30; cost per hour = $75,000 ÷ 3,000 = $25; TPAR = 1.20.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b4b-07", o: "b4b", type: "num", marks: 2, diff: 2,
@@ -453,7 +453,7 @@
         "TPAR = $66.67 ÷ $60 = 1.111, so 1.11."
       ],
       why: "Factory costs include labour and overhead, both treated as fixed; they are spread over the bottleneck hours and compared with Q's return per bottleneck hour.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b4b-08", o: "b4b", type: "mc", marks: 2, diff: 2,
@@ -467,7 +467,7 @@
       answer: 3,
       wrong: { 0: "That would be a TPAR above 1.", 1: "The TPAR is a ratio of return to cost, not a share of hours.", 2: "K still earns positive throughput; it just earns less than the factory cost per hour." },
       why: "A TPAR below 1 means the product's return per bottleneck hour does not cover the factory cost of that hour; if every product were like K, the factory would make a loss.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b4b-09", o: "b4b", type: "match", marks: 2, diff: 2,
@@ -481,7 +481,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 0],
       why: "Both parts of the ratio are per bottleneck hour. Only materials are deducted from price; labour sits in factory cost. Above 1, return exceeds cost per hour.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b4b-10", o: "b4b", type: "mr", marks: 2, diff: 1,
@@ -490,7 +490,7 @@
       answer: [0, 2],
       wrong: { 1: "Prices are needed for the return per hour, not the cost per hour.", 3: "Material cost is deducted in the return per hour.", 4: "Demand helps find the bottleneck but is not part of the cost per hour." },
       why: "Cost per factory hour = total factory costs (labour and overhead) ÷ bottleneck hours available.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b4b-11", o: "b4b", type: "mc", marks: 2, diff: 2,
@@ -499,7 +499,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: a product needing much bottleneck time can have a low TPAR.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct: labour is a factory cost treated as fixed." },
       why: "TPAR depends on throughput per bottleneck hour, so time on the bottleneck matters as much as throughput per unit. Labour is treated as fixed in the short run.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b4b-12", o: "b4b", type: "mc", marks: 2, diff: 1,
@@ -513,7 +513,7 @@
       answer: 1,
       wrong: { 0: "This is the ratio upside down, so below 1 would be good.", 2: "This compares two per-unit figures and ignores the bottleneck.", 3: "This ignores materials and the bottleneck." },
       why: "TPAR = return per factory hour ÷ cost per factory hour, both measured per hour of the bottleneck.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b4b-13", o: "b4b", type: "mc", marks: 2, diff: 3,
@@ -527,7 +527,7 @@
       answer: 2,
       wrong: { 0: "Over time labour can be changed, so treating it as fixed is a fair criticism.", 1: "A short-run focus is a common criticism.", 3: "Treating most costs as fixed can mean they get less attention." },
       why: "Ranking by bottleneck use is the method's purpose, not a weakness. The criticisms concern its short-run view and treating labour and overhead as fixed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
 
     // b4c: raising the throughput accounting ratio
@@ -541,7 +541,7 @@
         "TPAR = $75 ÷ $45 = 1.667, so 1.67."
       ],
       why: "Less time on the bottleneck raises the throughput earned per bottleneck hour, while the cost per factory hour is unchanged.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b4c-02", o: "b4c", type: "mc", marks: 2, diff: 3,
@@ -550,7 +550,7 @@
       answer: 3,
       wrong: { 0: "This applies the cost rise but leaves the price at $50.", 1: "This is the TPAR before either change.", 2: "This applies the price rise but leaves cost per hour at $45." },
       why: "Return per hour = ($54 − $20) ÷ 0.5 = $68. Cost per hour = $45 × 1.10 = $49.50. TPAR = $68 ÷ $49.50 = 1.37.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b4c-03", o: "b4c", type: "num", marks: 2, diff: 2,
@@ -562,7 +562,7 @@
         "TPAR = $66 ÷ $45 = 1.467, so 1.47."
       ],
       why: "Cheaper material raises throughput per unit and so the return per bottleneck hour; factory costs are unchanged.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b4c-04", o: "b4c", type: "num", marks: 2, diff: 3,
@@ -575,7 +575,7 @@
         "TPAR = $60 ÷ $39 = 1.538, so 1.54."
       ],
       why: "Elevating the bottleneck raises the hours by 25% but costs by only about 8%, so the cost per factory hour falls and the TPAR rises.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b4c-05", o: "b4c", type: "mr", marks: 2, diff: 1,
@@ -590,7 +590,7 @@
       answer: [0, 2],
       wrong: { 1: "More bottleneck time per unit lowers the return per factory hour.", 3: "Higher factory costs raise the cost per factory hour.", 4: "Non-bottleneck time does not enter the ratio." },
       why: "A higher price or cheaper materials raise throughput per unit, and so the return per factory hour, which is the top of the ratio.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b4c-06", o: "b4c", type: "mc", marks: 2, diff: 2,
@@ -604,7 +604,7 @@
       answer: 0,
       wrong: { 1: "The non-bottleneck has spare time, so no throughput is lost and no cost is added.", 2: "Material cost is not affected by where inspection happens.", 3: "Bottleneck time per unit falls from 0.6 to 0.5 hours, so the ratio changes." },
       why: "Bottleneck time per unit falls, so each unit earns its throughput in less bottleneck time: the return per factory hour, and so the TPAR, rises.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b4c-07", o: "b4c", type: "match", marks: 2, diff: 2,
@@ -618,7 +618,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 0, 1],
       why: "Less bottleneck time raises return per hour, and lower factory cost lowers cost per hour. A non-bottleneck machine's speed is irrelevant, and dearer material cuts throughput.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b4c-08", o: "b4c", type: "mc", marks: 2, diff: 2,
@@ -627,7 +627,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: if factory costs rise faster than the hours, cost per hour rises.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct: the ratio rises per unit, but demand may fall." },
       why: "Extra hours lower cost per hour only if their cost is proportionately smaller. A price rise lifts the return per hour, but lost demand can cut total throughput.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b4c-09", o: "b4c", type: "mc", marks: 2, diff: 3,
@@ -641,7 +641,7 @@
       answer: 2,
       wrong: { 0: "A saving per unit can be outweighed by lost bottleneck time.", 1: "The trials show the rework is done on the bottleneck.", 3: "Material cost is part of throughput, so it does affect the ratio." },
       why: "Rework on the bottleneck raises bottleneck time per good unit, cutting the return per factory hour; the $2 saving may not make up for it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b4c-10", o: "b4c", type: "mc", marks: 2, diff: 2,
@@ -655,7 +655,7 @@
       answer: 2,
       wrong: { 0: "Less set-up time frees bottleneck hours for output, raising return per hour.", 1: "A lower material price raises throughput per unit.", 3: "Lower overheads cut the cost per factory hour." },
       why: "Higher pay with no gain in output raises factory costs and so the cost per factory hour, lowering the TPAR.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b4c-11", o: "b4c", type: "mc", marks: 2, diff: 1,
@@ -669,7 +669,7 @@
       answer: 3,
       wrong: { 0: "Fewer hours raise the cost per factory hour, lowering the TPAR.", 1: "Units made for stock earn no throughput until sold.", 2: "Higher labour cost raises the cost per factory hour." },
       why: "Return per factory hour is throughput per unit divided by bottleneck time per unit, so cutting that time raises it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b4c-12", o: "b4c", type: "mr", marks: 2, diff: 2,
@@ -684,7 +684,7 @@
       answer: [0, 2],
       wrong: { 1: "Lower factory costs reduce cost per hour, which raises the TPAR.", 3: "Material costs are separate from factory costs.", 4: "Factory costs make up the cost per factory hour." },
       why: "Lower factory costs raise the ratio, but cuts that reduce bottleneck capacity or damage morale and quality can cost more throughput than they save.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b4c-13", o: "b4c", type: "match", marks: 2, diff: 1,
@@ -693,7 +693,7 @@
       cols: ["Return per factory hour", "Cost per factory hour"],
       answer: [0, 1, 0, 1],
       why: "Price and bottleneck time per unit set the return per hour. Factory costs and bottleneck hours available set the cost per hour.",
-      rev: []
+      rev: ["solve", "fact"]
     },
 
     // b4d: ranking and planning at a bottleneck
@@ -709,17 +709,17 @@
         "B = 3,000 ÷ 0.5 = 6,000 units."
       ],
       why: "With a bottleneck, products are ranked by throughput per bottleneck hour and made to demand in that order; B ranks last and gets the hours left.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b4d-02", o: "b4d", type: "mc", marks: 2, diff: 2,
       stem: "Using Mallory Ltd's data below and 10,000 bottleneck hours, what is the maximum total throughput?",
       table: { caption: "Mallory Ltd: products", head: ["Product", "Throughput per unit", "Bottleneck hours per unit", "Demand (units)"], rows: [["A", "$24", 0.2, "20,000"], ["B", "$30", 0.5, "8,000"], ["C", "$25", 0.25, "12,000"]] },
-      options: ["$900,000", "$1,020,000", "$260,000", "$960,000"],
+      options: ["$900,000", "$1,020,000", "$780,000", "$960,000"],
       answer: 3,
-      wrong: { 0: "This ranks by throughput per unit (B, C, A), not per bottleneck hour.", 1: "This meets all demand, which needs 11,000 hours, more than are available.", 2: "This is profit after factory costs of $700,000, not throughput." },
+      wrong: { 0: "This ranks by throughput per unit (B, C, A), not per bottleneck hour.", 1: "This meets all demand, which needs 11,000 hours, more than are available.", 2: "This makes A and C to demand but leaves the last 3,000 hours unused instead of making B." },
       why: "Rank by throughput per hour: A $120, C $100, B $60. Make 20,000 A, 12,000 C and 6,000 B: $480,000 + $300,000 + $180,000 = $960,000.",
-      rev: []
+      rev: ["fact"]
     },
     {
       id: "b4d-03", o: "b4d", type: "num", marks: 2, diff: 2,
@@ -732,7 +732,7 @@
         "Q: 1,500 ÷ 0.6 = 2,500 units."
       ],
       why: "Q earns more per unit but less per bottleneck hour, so P is made to demand first and Q gets the remaining hours.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b4d-04", o: "b4d", type: "num", marks: 2, diff: 3,
@@ -745,7 +745,7 @@
         "Profit = $345,000 − $280,000 = $65,000."
       ],
       why: "Profit under throughput accounting is total throughput from the best plan less factory costs, which are treated as fixed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b4d-05", o: "b4d", type: "mc", marks: 2, diff: 2,
@@ -755,7 +755,7 @@
       answer: 2,
       wrong: { 0: "This ranks by throughput per unit (L $40, J $30, K $16).", 1: "This ranks J first, though it earns $60 an hour against K's $80.", 3: "L earns only $50 an hour, less than J's $60." },
       why: "Throughput per hour: J $30 ÷ 0.5 = $60; K $16 ÷ 0.2 = $80; L $40 ÷ 0.8 = $50. So K, J, L.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b4d-06", o: "b4d", type: "mc", marks: 2, diff: 1,
@@ -764,7 +764,7 @@
       answer: 3,
       wrong: { 0: "Throughput per unit ignores how much of the scarce bottleneck each unit uses.", 1: "Contribution deducts labour, which throughput accounting treats as fixed, and ignores bottleneck use.", 2: "Price ignores both materials and bottleneck use." },
       why: "The scarce resource is bottleneck time, so products are ranked by the throughput each earns per hour of it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b4d-07", o: "b4d", type: "mc", marks: 2, diff: 3,
@@ -778,7 +778,7 @@
       answer: 2,
       wrong: { 0: "Contribution per hour is E $30 and F $52, so it ranks F first.", 1: "Throughput per hour is E $70 and F $60, so it ranks E first.", 3: "This reverses the two results." },
       why: "Throughput per hour: E $35 ÷ 0.5 = $70; F $15 ÷ 0.25 = $60. Contribution per hour (labour deducted): E $15 ÷ 0.5 = $30; F $13 ÷ 0.25 = $52. Treating labour as fixed changes the ranking.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b4d-08", o: "b4d", type: "num", marks: 2, diff: 1,
@@ -790,7 +790,7 @@
         "H = 900 ÷ 0.3 = 3,000 units (below demand of 5,000)."
       ],
       why: "G earns more per bottleneck hour, so it is made to demand; H gets the remaining 900 hours.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b4d-09", o: "b4d", type: "match", marks: 2, diff: 2,
@@ -804,7 +804,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 0],
       why: "Cost per factory hour is the same for every product, so TPAR and return per hour rank alike. Factory costs are fixed and deducted from throughput. Each product is made only to its demand, and with no bottleneck all demand is met.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b4d-10", o: "b4d", type: "mr", marks: 2, diff: 2,
@@ -819,7 +819,7 @@
       answer: [0, 2],
       wrong: { 1: "Throughput per unit is not the ranking measure.", 3: "The supplier used does not affect the plan's validity.", 4: "The size of the price is irrelevant." },
       why: "A plan built on throughput per hour ignores customer and contract commitments; cutting Z could lose customers who buy the whole range or breach a contract.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b4d-11", o: "b4d", type: "mc", marks: 2, diff: 2,
@@ -828,7 +828,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: products are ranked by throughput per bottleneck hour.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct: labour and overheads are treated as fixed." },
       why: "Ranking uses throughput per bottleneck hour, not per unit. Factory costs are fixed in the short run, so maximising throughput maximises profit.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b4d-12", o: "b4d", type: "mc", marks: 2, diff: 2,
@@ -842,21 +842,21 @@
       answer: 0,
       wrong: { 1: "There is enough capacity for every product, so ranking is not needed.", 2: "Making one product would leave demand for the others unmet and lose throughput.", 3: "Meeting demand earns throughput; holding back output only loses it." },
       why: "Demand needs fewer hours than are available, so the resource is not really a binding constraint this year and all products can be made to demand.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b4d-13", o: "b4d", type: "mc", marks: 2, diff: 3,
-      stem: "Fernlea Ltd ranks its products by throughput per bottleneck hour. Product M has the lowest ranking and a TPAR of 0.9. Which response is most appropriate in the short run?",
+      stem: "Fernlea Ltd ranks its products by throughput per bottleneck hour. Product M ranks lowest, has a TPAR of 0.9 and earns positive throughput. It uses only the bottleneck hours left once the other products have met their demand, and Fernlea's factory costs will not change in the short run whether or not M is made. Which response is most appropriate in the short run?",
       options: [
-        "Stop M at once, as it makes a loss",
+        "Stop M at once, as its TPAR is below 1",
         "Move M to the top of the ranking",
-        "Make M with spare hours and work on its TPAR",
+        "Keep making M in the hours left and work on its TPAR",
         "Make M first, as low TPAR products need more time"
       ],
       answer: 2,
-      wrong: { 0: "M still earns positive throughput, which adds to profit when factory costs are fixed.", 1: "Ranking is by throughput per hour; M earns least.", 3: "Making the lowest earner first would cut total throughput." },
-      why: "In the short run, with factory costs fixed, M's throughput still adds to profit if spare hours exist. Its low ratio signals the need to improve price, materials or bottleneck time.",
-      rev: []
+      wrong: { 0: "Stopping M saves no factory cost and leaves its hours idle, so it would lose M's throughput and cut profit.", 1: "Ranking is by throughput per hour; M earns least.", 3: "Making the lowest earner first would cut total throughput." },
+      why: "With factory costs fixed and no better use for its hours, M's throughput still adds to profit. A TPAR below 1 signals that M needs action on its price, materials or bottleneck time, not that it should stop at once.",
+      rev: ["fact"]
     }
   ],
   mtq: [
@@ -875,16 +875,22 @@
             "TPAR = $100 ÷ $80 = 1.25."
           ],
           why: "TPAR is the throughput earned per kiln hour over the factory cost per kiln hour.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
-          id: "mtq-b4-01-2", type: "mc", marks: 2, diff: 2,
-          stem: "In what order should Kilnsey rank its products for kiln time?",
-          options: ["Plate, Vase, Bowl", "Vase, Bowl, Plate", "Plate, Bowl, Vase"],
-          answer: 0,
-          wrong: { 1: "This ranks by throughput per unit (Vase $40, Bowl $20, Plate $12).", 2: "This ranks by demand, which says nothing about earnings per kiln hour." },
-          why: "Throughput per kiln hour: Vase $40 ÷ 0.4 = $100; Bowl $20 ÷ 0.25 = $80; Plate $12 ÷ 0.1 = $120. So Plate, Vase, Bowl.",
-          rev: []
+          id: "mtq-b4-01-2", type: "mr", marks: 2, diff: 1,
+          stem: "Which TWO of the following are ways for Kilnsey to exploit the kiln, getting more output from its existing 4,800 hours?",
+          options: [
+            "Inspecting pots for cracks before they go into the kiln",
+            "Buying a second kiln",
+            "Keeping a small stock of glazed pots ready so the kiln never waits for work",
+            "Servicing the kiln during its planned firing hours",
+            "Cutting the price of Vases to raise demand"
+          ],
+          answer: [0, 2],
+          wrong: { 1: "A second kiln adds capacity: that is elevating the constraint, not exploiting it.", 3: "Servicing during firing hours loses kiln time; it belongs outside them.", 4: "A price cut raises demand but gets no more output from the kiln." },
+          why: "Exploiting means losing no kiln time: faulty pots are found before firing, so no kiln hours are wasted on them, and a buffer of work in front of the kiln stops it standing idle.",
+          rev: ["fact"]
         },
         {
           id: "mtq-b4-01-3", type: "num", marks: 2, diff: 2,
@@ -897,33 +903,33 @@
             "Bowls = 1,600 ÷ 0.25 = 6,400 units."
           ],
           why: "The Bowl earns least per kiln hour, so it gets the hours left after Plates and Vases are made to demand.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
-          id: "mtq-b4-01-4", type: "mc", marks: 2, diff: 3,
-          stem: "What is Kilnsey's maximum profit for next year?",
-          options: ["$72,000", "$120,000", "$88,000", "$472,000"],
-          answer: 2,
-          wrong: { 0: "This ranks by throughput per unit (Vase, Bowl, Plate), giving $456,000 of throughput.", 1: "This meets all demand, which needs 5,200 kiln hours, more than are available.", 3: "This is total throughput before the $384,000 of factory costs." },
-          why: "Throughput = 12,000 × $12 + 5,000 × $40 + 6,400 × $20 = $144,000 + $200,000 + $128,000 = $472,000. Profit = $472,000 − $384,000 = $88,000.",
-          rev: []
+          id: "mtq-b4-01-4", type: "mc", marks: 2, diff: 2,
+          stem: "If Kilnsey could hire enough extra kiln time to meet the full demand for all three products, with no change in its factory costs, what would its profit be?",
+          options: ["$88,000", "$120,000", "$504,000", "$460,000"],
+          answer: 1,
+          wrong: { 0: "This is the best profit with only the 4,800 kiln hours available, not with full demand met.", 2: "This is total throughput before the $384,000 of factory costs.", 3: "This deducts factory costs from sales revenue and leaves out materials." },
+          why: "Throughput = 5,000 × $40 + 8,000 × $20 + 12,000 × $12 = $200,000 + $160,000 + $144,000 = $504,000. Profit = $504,000 − $384,000 = $120,000.",
+          rev: ["fact"]
         },
         {
           id: "mtq-b4-01-5", type: "match", marks: 2, diff: 2,
           stem: "Are the following statements about Kilnsey's situation true or false?",
           rows: [
             "The Bowl's TPAR is 1.00.",
-            "An extra kiln hour costing less than $80 would raise profit, as long as Bowl demand is unmet.",
+            "An extra hour on a resource other than the kiln would raise Kilnsey's output.",
             "The glazing team should work flat out even if the kiln cannot keep up.",
             "Labour is deducted from price to find each product's throughput."
           ],
           cols: ["True", "False"],
-          answer: [0, 0, 1, 1],
-          why: "Bowl: $80 ÷ $80 = 1.00. An extra kiln hour makes 4 more Bowls for $80 of throughput, so it pays if it costs less. Non-bottlenecks work at the kiln's pace. Throughput deducts material only.",
-          rev: []
+          answer: [0, 1, 1, 1],
+          why: "Bowl: ($35 − $15) ÷ 0.25 = $80 a kiln hour, and $384,000 ÷ 4,800 = $80, so its TPAR is 1.00. Other resources have spare capacity, so extra hours there add nothing while the kiln limits output. Non-bottlenecks work at the kiln's pace. Throughput deducts material only.",
+          rev: ["fact"]
         }
       ],
-      rev: []
+      rev: ["fact"]
     }
   ]
 };

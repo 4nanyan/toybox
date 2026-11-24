@@ -178,7 +178,7 @@
         "Target cost = $120 − $36 = $84."
       ],
       why: "Target cost is the target price less the required profit; a margin is a share of the selling price, so target cost = $120 × 0.70.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2a-02", o: "b2a", type: "mc", marks: 2, diff: 2,
@@ -187,7 +187,7 @@
       answer: 1,
       wrong: { 0: "This treats 25% as a margin on price: $90 × 0.75.", 2: "This adds 25% to the price instead of taking the profit out of it.", 3: "This is the target price; the required profit has not been deducted." },
       why: "With a mark-up, price = cost × 1.25, so target cost = $90 ÷ 1.25 = $72. The profit of $18 is 25% of $72.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2a-03", o: "b2a", type: "num", marks: 2, diff: 2,
@@ -198,7 +198,7 @@
         "Target cost gap = estimated cost − target cost = $55.20 − $48.00 = $7.20."
       ],
       why: "The gap is how far the estimated cost exceeds the target cost, which is the price less the required margin.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2a-04", o: "b2a", type: "mc", marks: 2, diff: 2,
@@ -207,7 +207,7 @@
       answer: 3,
       wrong: { 0: "This takes 20% off the rival's price and ignores Hendry's 10% price cut.", 1: "This treats the 20% as a mark-up on cost: $45 ÷ 1.2.", 2: "This is Hendry's target price, with no profit deducted." },
       why: "Target price = $50 × 0.90 = $45. Target cost = $45 × (1 − 0.20) = $36.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2a-05", o: "b2a", type: "num", marks: 2, diff: 3,
@@ -219,7 +219,7 @@
         "Target cost = $50 − $9 = $41."
       ],
       why: "When the required profit is a return on capital, it is turned into a profit per unit by dividing by expected volume, then taken from the target price.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2a-06", o: "b2a", type: "num", marks: 2, diff: 2,
@@ -232,7 +232,7 @@
         "Gap = $48.00 − $45.50 = $2.50."
       ],
       why: "The estimated cost from the current design is compared with the price less the 35% margin; the difference is the gap to close.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2a-07", o: "b2a", type: "mc", marks: 2, diff: 2,
@@ -241,7 +241,7 @@
       answer: 2,
       wrong: { 0: "This treats 40% as a mark-up on cost: $150 ÷ 1.4.", 1: "This is the target profit, not the cost.", 3: "This adds the margin to the price instead of deducting it." },
       why: "Target cost = target price × (1 − margin) = $150 × 0.60 = $90.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2a-08", o: "b2a", type: "mc", marks: 2, diff: 1,
@@ -255,7 +255,7 @@
       answer: 1,
       wrong: { 0: "Cost plus a mark-up gives a cost-plus price, not a target cost.", 2: "Rivals' costs are usually unknown; the target comes from price less profit.", 3: "The target is set before production, from the market price." },
       why: "Target costing starts from a market-based target price and deducts the profit the business needs, giving the most the product may cost.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2a-09", o: "b2a", type: "mc", marks: 2, diff: 2,
@@ -269,7 +269,7 @@
       answer: 1,
       wrong: { 0: "Starting from current cost is the cost-plus approach target costing replaces.", 2: "Absorption rates feed the estimated cost, which comes later.", 3: "The required profit is deducted from the target price, so the price must come first." },
       why: "Target costing is market-led: research sets the features and target price, the required profit comes off it, and only then is the estimated cost compared.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2a-10", o: "b2a", type: "match", marks: 2, diff: 2,
@@ -283,7 +283,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 0],
       why: "The target comes before detailed design, as most cost is committed there. The price comes from the market, not from cost. If the gap cannot be closed, the business may not go ahead.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2a-11", o: "b2a", type: "mr", marks: 2, diff: 1,
@@ -298,7 +298,7 @@
       answer: [1, 3],
       wrong: { 0: "This is cost-plus pricing, the opposite approach.", 2: "The market sets the price; the gap must be closed by cutting cost.", 4: "Moving the target to fit the estimate defeats the purpose." },
       why: "Target costing works back from the market price to an allowed cost, and manages cost while the product is still being designed, when most of it is decided.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2a-12", o: "b2a", type: "mc", marks: 2, diff: 2,
@@ -307,7 +307,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is the wrong way round: the gap is the amount by which the estimated cost is above the target cost.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: price × 0.75 is less than price ÷ 1.25." },
       why: "At a $100 price, a 25% margin gives $75 and a 25% mark-up gives $80, so statement 1 holds. The gap is how far the estimated cost is above the target cost.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2a-13", o: "b2a", type: "mc", marks: 2, diff: 2,
@@ -321,7 +321,7 @@
       answer: 3,
       wrong: { 0: "The target price from market research is the first step.", 1: "Deducting the required profit gives the target cost.", 2: "The comparison shows the gap to be closed." },
       why: "Setting a price by marking up cost is cost-plus pricing. Target costing reverses it: price first, then profit, then the allowed cost.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2a-14", o: "b2a", type: "mc", marks: 2, diff: 3,
@@ -335,7 +335,7 @@
       answer: 0,
       wrong: { 1: "A higher price would raise the profit made, but the real issue is lost sales at that price.", 2: "Estimated cost depends on design and inputs, not on the price set.", 3: "The cost does not change, so the gap on paper would disappear, not double." },
       why: "The target price reflects what customers will pay for the planned volume. Raising it hides the gap but loses the sales the plan depends on; the cost must come down instead.",
-      rev: []
+      rev: ["solve", "fact"]
     },
 
     // b2b: target costing in services
@@ -346,7 +346,7 @@
       answer: 1,
       wrong: { 0: "Perishability is about capacity that cannot be stored, not sessions that differ.", 2: "Intangibility is having no physical form; the point here is that each session differs.", 3: "The patient owns nothing afterwards, but that is not what makes each session different." },
       why: "Variability means each delivery differs, so there is no standard unit for which a standard or target cost can be set.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2b-02", o: "b2b", type: "mc", marks: 2, diff: 2,
@@ -355,7 +355,7 @@
       answer: 2,
       wrong: { 0: "Simultaneity is producing and using the service at the same time; here the point is lost capacity.", 1: "Intangibility is having no physical form, not losing unused capacity.", 3: "Variability is each journey being different, which the case does not stress." },
       why: "Perishable capacity is lost if not used at the time, so costs are those of the capacity, not of each unit sold, which makes a cost per unit hard to target.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2b-03", o: "b2b", type: "mr", marks: 2, diff: 2,
@@ -370,7 +370,7 @@
       answer: [1, 3],
       wrong: { 0: "Services have costs, mostly staff and overhead, and many can be managed.", 2: "Many services, such as hotels and airlines, compete hard on price.", 4: "Service customers can be surveyed like any others." },
       why: "Intangible, variable services are hard to define as a unit to cost, and with little material cost the usual levers, such as fewer or cheaper parts, are not available.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2b-04", o: "b2b", type: "match", marks: 2, diff: 2,
@@ -384,7 +384,7 @@
       cols: ["Intangibility", "Variability", "Simultaneity", "Perishability"],
       answer: [2, 3, 0, 1],
       why: "Made and used together is simultaneity; lost capacity is perishability; no physical form is intangibility; each delivery differing is variability.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2b-05", o: "b2b", type: "mc", marks: 2, diff: 2,
@@ -398,7 +398,7 @@
       answer: 1,
       wrong: { 0: "Bespoke advice is intangible and differs by client, the hardest case.", 2: "A tailored programme varies with each person, so there is no standard unit.", 3: "Complex care varies with each patient and is hard to define." },
       why: "A standard car service has a defined content, a market price and repeatable steps, so a target cost can be set and the process designed to meet it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2b-06", o: "b2b", type: "mc", marks: 2, diff: 1,
@@ -407,7 +407,7 @@
       answer: 3,
       wrong: { 0: "Perishability is about unused capacity being lost.", 1: "Variability is about each delivery differing.", 2: "Intangibility is about having no physical form." },
       why: "Simultaneity (also called inseparability) means making and using happen together, so quality cannot be inspected or the design tested before delivery.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2b-07", o: "b2b", type: "mc", marks: 2, diff: 3,
@@ -421,7 +421,7 @@
       answer: 0,
       wrong: { 1: "Care staff costs are largely fixed for the capacity provided, and this is no special obstacle.", 2: "Home care uses little material; its cost is mostly staff time.", 3: "The service has many residents as users." },
       why: "Target costing starts from the price customers will pay. A free or subsidised public service has no market price, so the target must come from a budget or a benchmark instead.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2b-08", o: "b2b", type: "match", marks: 2, diff: 2,
@@ -435,7 +435,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 0],
       why: "A standard service can be defined and priced. Service costs are mostly labour and overhead, not materials. Variability removes the standard unit. Perishability means unused capacity cannot be stored for later.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2b-09", o: "b2b", type: "mc", marks: 2, diff: 2,
@@ -444,7 +444,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: standardised services can use target costing.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: with no physical form, the valued features are hard to pin down." },
       why: "Intangibility does make a service hard to define and cost, but services with a defined, repeatable content can still set and meet a target cost.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2b-10", o: "b2b", type: "mr", marks: 2, diff: 2,
@@ -459,7 +459,7 @@
       answer: [0, 2],
       wrong: { 1: "Full tailoring increases variability, the very problem to overcome.", 3: "Without time records the main cost of the service cannot be measured.", 4: "Pricing after the event gives no target price to work back from." },
       why: "A defined package gives a unit and a market price; mapping its steps and time gives an estimated cost that can be compared with the target and reduced.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2b-11", o: "b2b", type: "mc", marks: 2, diff: 2,
@@ -473,7 +473,7 @@
       answer: 3,
       wrong: { 0: "Variability is a genuine reason: no standard unit.", 1: "Perishability is a genuine reason: costs are capacity costs.", 2: "Simultaneity is a genuine reason: no checking before delivery." },
       why: "Most services have market prices (hotel rooms, haircuts, flights). Some public services lack one, but services in general can be priced.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2b-12", o: "b2b", type: "mc", marks: 2, diff: 3,
@@ -487,7 +487,7 @@
       answer: 2,
       wrong: { 0: "Staff time is a large, controllable cost.", 1: "Cleaning is a competitive, price-sensitive market.", 3: "Labour, not materials, is the main cost of cleaning." },
       why: "Variability and simultaneity mean each job differs and is delivered as it is used, so defining and costing a standard unit to target is the real difficulty.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2b-13", o: "b2b", type: "mc", marks: 2, diff: 2,
@@ -501,7 +501,7 @@
       answer: 3,
       wrong: { 0: "Different methods keep the variability that makes a unit cost hard to set.", 1: "Pricing after the event gives no target price to work back from.", 2: "A total annual cost cannot show the cost of one test." },
       why: "A standard test with defined steps and times reduces variability, so the service has a unit whose cost can be estimated and compared with a target cost.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2b-14", o: "b2b", type: "mr", marks: 2, diff: 2,
@@ -516,7 +516,7 @@
       answer: [0, 2],
       wrong: { 1: "Flights are standard, not bespoke; bespoke design would make target costing harder.", 3: "Budget airlines compete hard on price.", 4: "Airline costs are mostly fuel, staff, aircraft and airport charges, not raw materials." },
       why: "A standard, repeated service gives a clear unit to cost, and published rival fares give the market price from which a target cost is worked back.",
-      rev: []
+      rev: ["solve", "fact"]
     },
 
     // b2c: closing a target cost gap
@@ -530,7 +530,7 @@
         "Below target by $40.00 − $39.50 = $0.50."
       ],
       why: "The savings of $7.50 exceed the $7 gap, so the revised cost sits $0.50 below the target.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2c-02", o: "b2c", type: "mc", marks: 2, diff: 2,
@@ -539,7 +539,7 @@
       answer: 2,
       wrong: { 0: "This divides the $12 gap by the target cost, not by the cost being reduced.", 1: "This reads the $12 gap as a percentage.", 3: "This is the target cost as a percentage of the estimated cost." },
       why: "The gap is $80 − $68 = $12; as a share of the current estimated cost, $12 ÷ $80 = 15.0%.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2c-03", o: "b2c", type: "num", marks: 2, diff: 2,
@@ -551,7 +551,7 @@
         "Saving = $30.00 − $22.40 = $7.60."
       ],
       why: "Fewer, standard parts cut both the number bought and their price, two common ways of closing a target cost gap.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2c-04", o: "b2c", type: "mr", marks: 2, diff: 1,
@@ -566,7 +566,7 @@
       answer: [1, 3],
       wrong: { 0: "The target price comes from the market; raising it loses sales.", 2: "This only moves the target; the cost stays too high.", 4: "Quality customers value must be kept, or the target price cannot be achieved." },
       why: "The gap is closed by taking cost out of the product without losing what customers pay for: simpler designs and dropping unvalued features both do this.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2c-05", o: "b2c", type: "mc", marks: 2, diff: 1,
@@ -575,7 +575,7 @@
       answer: 0,
       wrong: { 1: "Kaizen costing makes small cost cuts once production has started.", 2: "Cost-plus pricing sets a price from cost; it removes no cost.", 3: "Value analysis applies the same idea to products already in production." },
       why: "Value engineering works at the design stage, where most cost is committed, keeping valued functions and removing cost that adds nothing for customers.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2c-06", o: "b2c", type: "mc", marks: 2, diff: 2,
@@ -589,7 +589,7 @@
       answer: 3,
       wrong: { 0: "Finance measures cost but does not decide the design, process or inputs.", 1: "Engineers alone may miss purchasing savings and what customers value.", 2: "Sales know the price but not how to take cost out." },
       why: "Cost is decided across design, production and buying, and features must stay valued by customers, so cross-functional teams with suppliers close gaps best.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2c-07", o: "b2c", type: "match", marks: 2, diff: 2,
@@ -603,7 +603,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 0, 0],
       why: "Supplier involvement, removing non-value-adding steps and cheaper outside supply all cut cost. Cutting a feature customers value would lower the price they will pay.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2c-08", o: "b2c", type: "mc", marks: 2, diff: 2,
@@ -612,7 +612,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: kaizen costing continues to cut cost during production.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: shared parts cut design, buying and storage costs." },
       why: "Standard parts reduce cost through larger orders and less handling. Cost reduction continues after launch through kaizen costing and value analysis.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2c-09", o: "b2c", type: "mc", marks: 2, diff: 3,
@@ -626,7 +626,7 @@
       answer: 1,
       wrong: { 0: "Closing the gap on paper is no good if the target price can no longer be achieved.", 2: "A heavier frame is less valued, so a higher price is even less likely.", 3: "Cheaper materials are a normal lever when quality valued by customers is kept." },
       why: "Target costing cuts cost while keeping what customers value. If weight matters to riders, the heavier frame lowers the price they will pay, so the gap is not truly closed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2c-10", o: "b2c", type: "mc", marks: 2, diff: 2,
@@ -640,7 +640,7 @@
       answer: 3,
       wrong: { 0: "Less assembly time cuts labour cost.", 1: "Lower input prices cut material cost.", 2: "Removing non-value-adding handling cuts cost." },
       why: "An unrequested feature adds cost customers will not pay for, widening the gap rather than closing it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2c-11", o: "b2c", type: "mc", marks: 2, diff: 3,
@@ -654,7 +654,7 @@
       answer: 2,
       wrong: { 0: "Launching knowing the required profit will not be earned ignores the purpose of the target.", 1: "Lower valued quality would lower the price customers pay.", 3: "The market will not pay above the target price for the planned volume." },
       why: "If the gap cannot be closed without losing value, the product will not earn its required return; the business should reconsider or abandon it before costs are committed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2c-12", o: "b2c", type: "match", marks: 2, diff: 1,
@@ -663,7 +663,7 @@
       cols: ["Before production", "During production"],
       answer: [0, 1, 1, 0],
       why: "Value engineering and the target cost belong to design, before production. Kaizen costing and value analysis cut cost on products already being made.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2c-13", o: "b2c", type: "num", marks: 2, diff: 3,
@@ -676,7 +676,7 @@
         "Remaining gap = $32.60 − $32.00 = $0.60."
       ],
       why: "The redesign saves 0.2 hours × $12 = $2.40, which closes most but not all of the $3.00 gap; further savings of $0.60 are still needed.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [
@@ -694,7 +694,7 @@
             "Target cost = $240 − $72 = $168."
           ],
           why: "Target cost is the market-based price less the required profit, here a 30% margin on the selling price.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-b2-01-2", type: "mc", marks: 2, diff: 2,
@@ -703,7 +703,7 @@
           answer: 2,
           wrong: { 0: "This charges overhead as $12 a machine instead of $12 per labour hour.", 1: "This leaves out the $8 of packaging.", 3: "This leaves out the production overhead." },
           why: "Estimated cost = $96 + 2.5 × $16 + 2.5 × $12 + $8 = $96 + $40 + $30 + $8 = $174. It is compared with the target cost to find the gap to close.",
-          rev: []
+          rev: ["fact"]
         },
         {
           id: "mtq-b2-01-3", type: "num", marks: 2, diff: 2,
@@ -714,7 +714,7 @@
             "Revised: $96 + 2.2 × $28 + $8 = $96 + $61.60 + $8 = $165.60."
           ],
           why: "Overhead is absorbed per labour hour, so cutting time saves both labour and absorbed overhead: 0.3 hours × $28 = $8.40 off the $174 estimate.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-b2-01-4", type: "mr", marks: 2, diff: 2,
@@ -729,7 +729,7 @@
           answer: [1, 3],
           wrong: { 0: "Research set $240 as the price customers will pay; a higher price loses sales.", 2: "A lower margin hides the gap but leaves the cost too high for Tessaly's return.", 4: "Removing the most valued feature would lower the price customers will pay." },
           why: "Simpler designs with standard parts and supplier help on costly components cut cost while keeping the features customers pay $240 for.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-b2-01-5", type: "match", marks: 2, diff: 2,
@@ -743,10 +743,10 @@
           cols: ["True", "False"],
           answer: [0, 0, 1, 0],
           why: "Target costing is market-led and may lead to dropping a product that cannot meet its target. Most cost is committed at design, so gaps are closed before production. Overhead charged per hour falls with the hours.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["fact"]
     }
   ]
 };

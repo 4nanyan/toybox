@@ -442,10 +442,10 @@
     // d1a: budgets in the performance hierarchy, and their information
     {
       id: "d1a-01", o: "d1a", type: "mc", marks: 2, diff: 1,
-      stem: "In the performance hierarchy, which level of planning is the annual budget mainly part of?",
+      stem: "Palworth Co's annual budget turns the next year of its five-year strategy into a plan in money for each department, set by middle managers. In the performance hierarchy, which level of planning is this?",
       options: ["Strategic planning", "Mission setting", "Operational planning", "Tactical planning"],
       answer: 3,
-      wrong: { 0: "Strategic plans set long-term aims for the whole organisation; the budget carries out the next year of them.", 1: "The mission states purpose; it contains no figures for a year.", 2: "Operational plans are day-to-day targets, which the budget's detail feeds into." },
+      wrong: { 0: "Strategic plans set long-term aims for the whole organisation; the budget carries out the next year of them.", 1: "The mission states purpose; it contains no figures for a year.", 2: "Operational plans are day-to-day targets for front-line staff, which the budget's detail feeds into; a year's departmental plan in money is above that level." },
       why: "The budget translates the strategy into a quantified plan for the coming year, which is tactical planning. Its detail is then used to set operational targets.",
       rev: []
     },
@@ -1168,11 +1168,11 @@
     },
     {
       id: "d1d-15", o: "d1d", type: "mc", marks: 2, diff: 2,
-      stem: "Consider these two statements about flexing a budget. (1) A stepped cost is flexed by rounding the number of steps needed up to a whole step. (2) Revenue in a flexed budget is actual units at the actual selling price. Which is correct?",
+      stem: "Consider these two statements about flexing a budget. (1) A stepped cost is flexed by rounding the number of steps needed up to a whole step. (2) A flexed budget is prepared before the period starts, for the level of activity expected. Which is correct?",
       options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
       answer: 0,
-      wrong: { 1: "Statement 2 is wrong: flexed revenue uses the budgeted price; the price difference is a separate variance.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: part of a step still needs a whole extra step of cost." },
-      why: "A flexed budget applies budgeted prices and rates to the actual activity, so revenue is actual units at budgeted price; stepped costs take whole steps.",
+      wrong: { 1: "Statement 2 is wrong: a flexed budget is drawn up after the period, once the actual activity is known.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: part of a step still needs a whole extra step of cost." },
+      why: "A flexed budget recalculates the flexible budget for the actual activity, so it can only be prepared once that activity is known; stepped costs take whole steps.",
       rev: []
     },
     // d1e: beyond budgeting
@@ -1964,11 +1964,11 @@
             "Most of the fall in profit against the fixed budget is due to the lower volume.",
             "Actual profit was below the flexed budget profit.",
             "The selling price variance is $13,500 favourable.",
-            "Compared with the flexed budget, labour cost was well controlled."
+            "Compared with the flexed budget, labour shows a favourable cost variance."
           ],
           cols: ["True", "False"],
           answer: [0, 1, 0, 1],
-          why: "The flexed profit ($149,400) is $42,600 below the fixed budget, all from volume; actual ($150,300) is $900 above it. Price: $823,500 - $810,000 = $13,500 F. Labour is $4,000 over its flexed $162,000.",
+          why: "The flexed profit ($149,400) is $42,600 below the fixed budget, all from volume; actual ($150,300) is $900 above it. Price: $823,500 - $810,000 = $13,500 F. Labour cost $166,000 against a flexed $162,000: $4,000 adverse.",
           rev: []
         },
         {
@@ -2114,21 +2114,23 @@
         },
         {
           id: "cr-d1-01-3", type: "write", marks: 7, diff: 2,
-          stem: "Evaluate the proposal to use zero-based budgeting for Quillon's marketing department.",
+          stem: "Evaluate the proposal to use zero-based budgeting for Quillon's marketing department, using your figures from task 1 where relevant.",
           guide: [
-            { p: "Zero-based budgeting questions every activity: here it funds $1,230,000 against $1,300,000 under the incremental method, a saving of $70,000 (own task 1 figure).", m: 1 },
+            { p: "Zero-based budgeting questions every activity: here it funds $1,230,000 against $1,300,000 under the incremental method, a saving of $70,000 (credit correct reasoning on the learner's own task 1 figures).", m: 1 },
             { p: "It drops the catalogue and sponsorship, which cost more than the contribution they are expected to bring in, so resources go to the packages that add most value.", m: 1 },
             { p: "It suits marketing because the spend is discretionary and can be varied, unlike committed production costs.", m: 1 },
             { p: "It should stop the December 'spend it or lose it' behaviour, since next year's budget no longer builds on this year's spending.", m: 1 },
             { p: "It makes Owen and his team think about what each activity achieves and other ways of doing it, which may improve planning.", m: 1 },
             { p: "It is time-consuming: preparing the packages took the team three weeks, and the board must review and rank them every year.", m: 1 },
-            { p: "The contributions expected from each package are estimates, often hard to measure for marketing; the decision depends on how reliable they are.", m: 1 },
+            { p: "The contributions expected from each package are estimates, often hard to measure for marketing; the decision depends on how reliable they are (trade fairs pass by only $18,000, 10% of cost).", m: 1 },
+            { p: "Packages are judged one at a time, but they may depend on each other (the catalogue may support the loyalty scheme or trade fairs), so dropping one may cut another's contribution.", m: 1 },
             { p: "The rule looks only at next year's contribution, so packages with long-term benefits, such as building the brand through sponsorship, may be cut too readily.", m: 1 },
             { p: "Owen fears for his team's jobs; zero-based budgeting can feel threatening, causing resistance or inflated estimates of benefit.", m: 1 },
-            { p: "Managers need skills and training to prepare decision packages, and the base package itself should be challenged, not taken as given.", m: 1 },
+            { p: "Managers need skills and training to prepare decision packages well.", m: 1 },
+            { p: "The base package A ($520,000) is funded without question; it should itself be challenged to find the true minimum.", m: 1 },
             { p: "A balanced view: use zero-based budgeting for marketing, perhaps every few years or in rotation with incremental budgets between, and check the contribution estimates.", m: 1 }
           ],
-          model: "Zero-based budgeting would make the marketing department justify each activity from nil rather than adding 4% to this year's budget. On Owen's packages it funds the core team, digital advertising, trade fairs and the loyalty scheme, a budget of $1,230,000 against $1,300,000 under the present method, saving $70,000. It drops the printed catalogue and the sponsorship, each of which is expected to bring in less contribution than it costs, so money goes to the activities that add most value. Marketing is a good area for the method because its spend is discretionary and can be changed, unlike production costs that follow output. It should also end the December spending to protect the budget, because next year's budget would no longer be based on this year's spending, and it makes the team think about what each activity achieves and whether it could be done another way.\n\nThere are drawbacks. The method is time-consuming: the packages took three weeks to prepare, and the board must review and rank them each year. The decisions rest on the expected contributions, which for marketing are hard to estimate; a small change in the sponsorship or trade fair estimates would change the result. The funding rule looks only at next year's contribution, so activities whose benefits come later, such as sponsorship that builds the brand, may be cut when they are worth keeping. Owen is worried about his team's jobs, and that fear may lead to resistance or to optimistic estimates. Managers need training to prepare good packages, and the base package should be challenged too.\n\nOn balance, zero-based budgeting suits the marketing department and should be adopted, but its estimates must be checked, longer-term benefits allowed for, and it may be best carried out every few years, with incremental budgets in between, to limit the cost.",
+          model: "Zero-based budgeting would make the marketing department justify each activity from nil rather than adding 4% to this year's budget. On Owen's packages it funds the core team, digital advertising, trade fairs and the loyalty scheme, a budget of $1,230,000 against $1,300,000 under the present method, saving $70,000. It drops the printed catalogue and the sponsorship, each of which is expected to bring in less contribution than it costs, so money goes to the activities that add most value. Marketing is a good area for the method because its spend is discretionary and can be changed, unlike production costs that follow output. It should also end the December spending to protect the budget, because next year's budget would no longer be based on this year's spending, and it makes the team think about what each activity achieves and whether it could be done another way.\n\nThere are drawbacks. The method is time-consuming: the packages took three weeks to prepare, and the board must review and rank them each year. The decisions rest on the expected contributions, which for marketing are hard to estimate; trade fairs pass the rule by only $18,000, so a small change in that estimate or the sponsorship estimate would change the result. Each package is also judged on its own, although they may depend on each other: the catalogue may support the loyalty scheme, so dropping it could reduce another package's contribution. The funding rule looks only at next year's contribution, so activities whose benefits come later, such as sponsorship that builds the brand, may be cut when they are worth keeping. Owen is worried about his team's jobs, and that fear may lead to resistance or to optimistic estimates. Managers need training to prepare good packages, and the base package should be challenged too.\n\nOn balance, zero-based budgeting suits the marketing department and should be adopted, but its estimates must be checked, longer-term benefits allowed for, and it may be best carried out every few years, with incremental budgets in between, to limit the cost.",
           rev: []
         },
         {
@@ -2137,13 +2139,17 @@
           guide: [
             { p: "A rolling budget suits production because material prices change sharply and the October budget was out of date by March; updating each quarter keeps targets realistic.", m: 1 },
             { p: "It keeps managers planning a full year ahead and builds the latest actual results into each new quarter (as in task 2).", m: 1 },
-            { p: "It takes more time and effort each quarter, needs good systems, and moving targets can blur accountability unless appraisal is designed for it.", m: 1 },
-            { p: "Letting department heads draft budgets uses their knowledge of their areas, which they say the board ignores, and builds commitment to the targets.", m: 1 },
+            { p: "It takes more time and effort each quarter and needs good forecasting systems.", m: 1 },
+            { p: "Moving targets can blur accountability and weaken motivation unless appraisal is designed for it.", m: 1 },
+            { p: "Building each quarter from the latest actual volume can roll forward that quarter's inefficiencies, so the base and the growth and price assumptions still need challenge.", m: 1 },
+            { p: "Letting department heads draft budgets uses their knowledge of their areas, which they say the board ignores.", m: 1 },
+            { p: "Heads who help set their budgets are more committed to the targets, and morale and communication improve.", m: 1 },
             { p: "Because bonuses are paid for spending less than budget, heads have a motive to pad their budgets (slack); drafts must be challenged and the bonus scheme reviewed.", m: 1 },
             { p: "Participation takes longer, and drafts may not fit the board's strategy, so the negotiation stage with the board is essential.", m: 1 },
-            { p: "If heads are asked but then overruled without discussion (pseudo-participation), morale may fall further than under the present system.", m: 1 }
+            { p: "If heads are asked but then overruled without discussion (pseudo-participation), morale may fall further than under the present system.", m: 1 },
+            { p: "Some heads may lack the skills to prepare budgets, so training and guidance would be needed.", m: 1 }
           ],
-          model: "A quarterly rolling budget suits Quillon's production. Material prices have changed sharply and the October budget was out of date by March, so a budget updated each quarter, built from the latest actual volume and expected prices, would keep production targets realistic and keep managers planning a year ahead. The cost is more work each quarter and the need for good information systems, and managers may find targets that keep moving less clear for judging their performance, so appraisal should allow for this.\n\nLetting department heads draft their budgets would use their knowledge of their own areas, which they feel the board ignores, and should raise their commitment to the targets. However, their bonuses are paid for spending less than budget, which gives them a reason to build slack into their drafts. The board should challenge the drafts against past results and benchmarks and consider rewarding accurate budgets as well as savings. Participation takes longer, and drafts may not fit the board's plans, so a real negotiation stage is needed; if the heads' views are then ignored, the result may be worse than the present system.",
+          model: "A quarterly rolling budget suits Quillon's production. Material prices have changed sharply and the October budget was out of date by March, so a budget updated each quarter, built from the latest actual volume and expected prices, would keep production targets realistic and keep managers planning a year ahead. The cost is more work each quarter and the need for good information systems, and managers may find targets that keep moving less clear for judging their performance, so appraisal should allow for this. Basing each quarter on the latest actual volume also risks rolling forward any inefficiency in that quarter, so the base still needs challenge.\n\nLetting department heads draft their budgets would use their knowledge of their own areas, which they feel the board ignores, and should raise their commitment to the targets. However, their bonuses are paid for spending less than budget, which gives them a reason to build slack into their drafts. The board should challenge the drafts against past results and benchmarks and consider rewarding accurate budgets as well as savings. Some heads may need training to prepare budgets. Participation takes longer, and drafts may not fit the board's plans, so a real negotiation stage is needed; if the heads' views are then ignored, the result may be worse than the present system.",
           rev: []
         }
       ],
