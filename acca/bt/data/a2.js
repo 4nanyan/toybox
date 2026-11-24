@@ -977,6 +977,19 @@
       wrong: { 0: "This reads the group's interest as it was; the road closure has made it high.", 1: "The approval cannot be challenged, so the group has little power over the project.", 2: "A key player needs high power as well as high interest." },
       why: "Mendelow maps power against interest. The group's interest is now high, but with the closure approved and no land needed it has little power: high interest, low power means keep informed.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "a2b-18", o: "a2b", type: "match", marks: 2, diff: 2,
+      stem: "According to Mendelow's matrix, are the following statements true or false?",
+      rows: [
+        "A stakeholder with high power and low interest should be managed closely as a key player",
+        "A stakeholder with low power and low interest should be kept informed",
+        "A stakeholder with high power and high interest should only be kept satisfied"
+      ],
+      cols: ["True", "False"],
+      answer: [1, 1, 1],
+      why: "All three are false. Mendelow: low power and low interest needs minimal effort; low power and high interest, keep informed; high power and low interest, keep satisfied; high power and high interest are key players, managed closely.",
+      rev: []
     }
   ],
   mtq: [

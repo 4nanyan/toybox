@@ -47,9 +47,9 @@
       icon: "layers",
       points: [
         { h: "Data", t: "The base: raw, unprocessed **facts and figures** with no context, such as a list of till transactions or sensor readings. Plentiful, but meaningless on its own." },
-        { h: "Information", t: "Data that has been **processed** and put in context so it has meaning: sales by store and week, or the share of orders delivered late." },
-        { h: "Knowledge", t: "Information that is **understood** and linked to experience, so patterns and causes are known: late deliveries rise when one depot is short of drivers." },
-        { h: "Wisdom", t: "The top: **judgement** about what to do and why, applying knowledge to decide: recruit drivers at that depot before the busy season." },
+        { h: "Information", t: "Data **processed** and analysed so it has meaning, and **relationships, trends and patterns** show: sales by store and week, or a link between one product and one group of customers." },
+        { h: "Knowledge", t: "Information analysed further to establish **how the links found can be applied**: exactly which customers buy the product, when, and which features they favour." },
+        { h: "Wisdom", t: "The top: the insights from knowledge used with **judgement** to make informed decisions, which is where **value is added**: launch a bundle aimed at those customers." },
         { h: "Shape of the pyramid", t: "Volume **falls** and value **rises** going up. A great deal of data supports a little wisdom; each step up needs more human understanding." },
         { h: "What it is for", t: "It shows that collecting data is only the start: value is added by turning it into information, knowledge and wise decisions. Systems and analysts must move data **up** the pyramid." },
         { h: "Where tools help", t: "Systems and analytics do most of the work from data to information and help reach knowledge. Wisdom still depends largely on **people**: managers' experience and judgement." }
@@ -58,21 +58,22 @@
         kind: "flow", title: "Up the big data pyramid",
         steps: [
           { h: "Data", t: "Raw facts: 2 million card payments" },
-          { h: "Information", t: "Processed: sales by store and hour" },
-          { h: "Knowledge", t: "Understood: rain cuts town-centre sales" },
+          { h: "Information", t: "Pattern found: rain cuts town-centre sales" },
+          { h: "Knowledge", t: "Applied: which stores, hours and staff" },
           { h: "Wisdom", t: "Judged: shift staff on rainy days" }
         ]
       },
       terms: [
         { t: "Data", d: "Raw facts and figures that have not been processed or given context." },
-        { t: "Information", d: "Data that has been processed so that it has meaning for its user." },
-        { t: "Knowledge", d: "Information that is understood and linked to experience, so that patterns and causes are known." },
-        { t: "Wisdom", d: "The judgement to apply knowledge well, deciding what to do and why." },
+        { t: "Information", d: "Data processed and analysed so that it has meaning, showing relationships, trends or patterns." },
+        { t: "Knowledge", d: "Information analysed further to establish how the relationships and patterns found can be applied." },
+        { t: "Wisdom", d: "Using the insights from knowledge, with judgement, to make informed decisions that add value." },
         { t: "Big data pyramid", d: "A model showing data turned into information, knowledge and wisdom, with less volume and more value at each level." }
       ],
       traps: [
         { wrong: "Wisdom is at the base because it is most important.", right: "Data is the base; wisdom sits at the top, smallest in volume and highest in value." },
-        { wrong: "Information and knowledge are the same.", right: "Information gives meaning; knowledge adds understanding of patterns and causes." },
+        { wrong: "Spotting a pattern or link is knowledge.", right: "ACCA puts relationships, trends and patterns at the information stage; knowledge is establishing how they can be applied." },
+        { wrong: "Information and knowledge are the same.", right: "Information shows what the data means and the patterns in it; knowledge works out how to use them." },
         { wrong: "Collecting more data creates wisdom.", right: "Wisdom needs processing, understanding and judgement, not just more data." },
         { wrong: "Software takes data all the way to wisdom.", right: "Tools help most at the lower levels; wisdom relies on human judgement." }
       ],
@@ -371,14 +372,14 @@
       stem: "For each item at Rowan Garden Centres Ltd, identify its level in the big data pyramid.",
       rows: [
         "200,000 individual till transactions for the spring",
-        "A report of sales by product group and week",
-        "Understanding that compost sales double after the first warm weekend",
+        "Analysis showing that compost sales double after the first warm weekend",
+        "Establishing which stores and customer groups drive that rise, and how the link could be used in stock planning",
         "Deciding to move compost stock to the front of stores when a warm weekend is forecast"
       ],
       cols: ["Data", "Information", "Knowledge", "Wisdom"],
       answer: [0, 1, 2, 3],
-      why: "Raw transactions are data; the sorted report is information; understanding the pattern is knowledge; judging what to do about it is wisdom.",
-      rev: ["solve", "fact"]
+      why: "Raw transactions are data; analysis that reveals a pattern is information; working out how the link can be applied is knowledge; the decision that uses it is wisdom, where value is added.",
+      rev: []
     },
     {
       id: "a3b-02", o: "a3b", type: "mc", marks: 2, diff: 1,
@@ -400,19 +401,19 @@
     },
     {
       id: "a3b-04", o: "a3b", type: "mc", marks: 2, diff: 2,
-      stem: "Abel, operations manager at Linthorpe Haulage Ltd, has learned from analysis that late deliveries rise sharply whenever one depot is short of drivers. At which level of the pyramid is this understanding?",
+      stem: "Abel, operations manager at Linthorpe Haulage Ltd, has had the delivery records analysed. The analysis shows a link: late deliveries rise sharply whenever one depot is short of drivers. He has not yet looked at which routes or shifts are affected or what could be done. At which stage of the big data pyramid is this finding?",
       options: ["Data", "Information", "Knowledge", "Wisdom"],
-      answer: 2,
-      wrong: { 0: "Data is raw, with no meaning attached.", 1: "Information would be the late-delivery rate itself; this explains a pattern behind it.", 3: "Wisdom would be the judgement about what to do, such as hiring drivers." },
-      why: "Knowledge is information understood well enough to know patterns and causes, as here.",
-      rev: ["solve", "fact"]
+      answer: 1,
+      wrong: { 0: "Data is the raw delivery records before analysis.", 2: "Knowledge would go further, establishing how the link can be applied: which routes and shifts, and what to change.", 3: "Wisdom would be the decision that uses the insight, such as hiring drivers." },
+      why: "Analysing raw data to find relationships, trends or patterns, here a link between driver shortages and late deliveries, is the information stage.",
+      rev: []
     },
     {
       id: "a3b-05", o: "a3b", type: "mc", marks: 2, diff: 1,
       stem: "Data that has been processed so that it has meaning for its user is ________. Which word correctly completes this sentence?",
       options: ["information", "knowledge", "wisdom", "data"],
       answer: 0,
-      wrong: { 1: "Knowledge goes further, understanding patterns and causes.", 2: "Wisdom is judgement about what to do.", 3: "Data is raw, before processing." },
+      wrong: { 1: "Knowledge goes further, establishing how the patterns found can be applied.", 2: "Wisdom is judgement about what to do.", 3: "Data is raw, before processing." },
       why: "Processing raw data and putting it in context turns it into information.",
       rev: ["solve", "fact"]
     },
@@ -437,13 +438,13 @@
       rows: [
         "Wisdom is the level with the greatest volume.",
         "Information is data given context and meaning.",
-        "Knowledge involves understanding why patterns occur.",
+        "Relationships, trends and patterns in the data are first identified at the information stage.",
         "Each level up needs more human understanding."
       ],
       cols: ["True", "False"],
       answer: [1, 0, 0, 0],
-      why: "Wisdom is the smallest level, at the top. Information gives data meaning, knowledge adds understanding of patterns and causes, and each step up relies more on people.",
-      rev: ["solve", "fact"]
+      why: "Wisdom is the smallest level, at the top. Analysis that finds relationships and patterns gives information; knowledge establishes how to apply them; each step up relies more on people.",
+      rev: []
     },
     {
       id: "a3b-08", o: "a3b", type: "mc", marks: 2, diff: 2,
@@ -1077,7 +1078,7 @@
     {
       id: "mtq-a3-01", area: "a",
       o: ["a3a", "a3b", "a3c", "a3d", "a3e"],
-      scenario: "Brightwater Grocers Ltd runs 60 food stores and a delivery website. It holds five years of till and loyalty-card data, website clicks, delivery-van location data sent every few seconds, and thousands of customer reviews and emails. Some loyalty records are duplicated. Its new analytics team has already linked the till data with weather records and established why salad sales jump on some days: hot weather drives them up. It has also built a model that recommends how much fresh produce each store should order each day to keep waste lowest. The board is keen to go further, but Olga, the finance director, is worried about cost, customer privacy and the security of the data.",
+      scenario: "Brightwater Grocers Ltd runs 60 food stores and a delivery website. It holds five years of till and loyalty-card data, website clicks, delivery-van location data sent every few seconds, and thousands of customer reviews and emails. Some loyalty records are duplicated. Its new analytics team has already linked the till data with weather records and found that salad sales jump on hot days. It has also built a model that recommends how much fresh produce each store should order each day to keep waste lowest. The board is keen to go further, but Olga, the finance director, is worried about cost, customer privacy and the security of the data.",
       items: [
         {
           id: "mtq-a3-01-1", type: "match", marks: 2, diff: 2,
@@ -1104,12 +1105,12 @@
         },
         {
           id: "mtq-a3-01-3", type: "mc", marks: 2, diff: 2,
-          stem: "In the big data pyramid, at which level is the team's understanding that hot weather is what drives salad sales up?",
+          stem: "In the big data pyramid, at which stage is the team's finding that salad sales jump on hot days?",
           options: ["Data", "Information", "Knowledge", "Wisdom"],
-          answer: 2,
-          wrong: { 0: "Data would be the raw till transactions.", 1: "Information would be salad sales by day; the team has gone further and understood what causes the rise.", 3: "Wisdom would be the decision about what to do, such as ordering more salad before a heatwave." },
-          why: "Understanding a pattern and its cause, here hot weather driving salad sales, is knowledge.",
-          rev: ["solve", "fact"]
+          answer: 1,
+          wrong: { 0: "Data would be the raw till and weather records.", 2: "Knowledge would establish how the link can be applied: which stores, which salads, how far ahead to order.", 3: "Wisdom would be the decision that uses the insight, such as ordering more salad before a heatwave." },
+          why: "Analysing data to find relationships, trends or patterns, here between weather and salad sales, is the information stage of the pyramid.",
+          rev: []
         },
         {
           id: "mtq-a3-01-4", type: "mr", marks: 2, diff: 2,
@@ -1136,7 +1137,7 @@
           rev: ["solve", "fact"]
         }
       ],
-      rev: ["solve", "fact"]
+      rev: []
     }
   ],
   cr: []

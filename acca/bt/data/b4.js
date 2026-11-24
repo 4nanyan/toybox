@@ -1076,6 +1076,33 @@
       answer: [1, 0, 2, 0],
       why: "The remuneration committee sets executive pay; the audit committee oversees internal controls and the external auditor; the nomination committee leads board appointments and succession.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "b4f-19", o: "b4f", type: "match", marks: 2, diff: 2,
+      stem: "Is each of the following a role of a listed company's audit committee?",
+      rows: [
+        "Reviewing the effectiveness of the company's internal controls",
+        "Recommending the appointment of the external auditor",
+        "Monitoring the work of the internal audit function"
+      ],
+      cols: ["Yes", "No"],
+      answer: [0, 0, 0],
+      why: "All three are audit committee roles under codes of corporate governance. The committee, made up of independent non-executive directors, oversees internal control, the internal audit function and the relationship with the external auditor.",
+      rev: []
+    },
+    {
+      id: "b4c-17", o: "b4c", type: "mr", marks: 2, diff: 1,
+      stem: "Which TWO of the following are duties of a committee's secretary?",
+      options: [
+        "Keeping order and deciding who may speak",
+        "Preparing and sending out the agenda",
+        "Taking and circulating the minutes",
+        "Using a casting vote when votes are tied"
+      ],
+      answer: [1, 2],
+      wrong: { 0: "Keeping order and calling speakers is the chair's job.", 3: "A casting vote, where the rules allow one, belongs to the chair." },
+      why: "The secretary handles the administration of a committee: notice of meetings, the agenda and papers, and the minutes. The chair runs the meeting itself.",
+      rev: []
     }
   ],
 

@@ -681,6 +681,20 @@
       wrong: { 0: "Reaction was measured by the feedback forms on the day.", 1: "Learning was measured by the end-of-course test.", 2: "Results would be a gain to the organisation, such as fewer complaints." },
       why: "Kirkpatrick's behaviour level asks whether trainees use what they learned back at work, which the trainer checks by watching staff on the job.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "d5b-17", o: "d5b", type: "match", marks: 2, diff: 1,
+      stem: "Is each of the following a learning style in Honey and Mumford's model?",
+      rows: [
+        "Activist",
+        "Reflector",
+        "Theorist",
+        "Pragmatist"
+      ],
+      cols: ["Yes", "No"],
+      answer: [0, 0, 0, 0],
+      why: "All four are Honey and Mumford's learning styles: activists learn by doing, reflectors by watching and thinking, theorists by building models and pragmatists by trying ideas out in practice.",
+      rev: []
     }
   ],
   mtq: [

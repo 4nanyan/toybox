@@ -105,12 +105,16 @@
     },
     a5b: {
       cap: "Appeals and tribunals",
-      tldr: "Appeal to HMRC in writing within 30 days; then an internal review or the First-tier Tribunal; appeals on law go to the Upper Tribunal.",
+      tldr: "Direct tax appeals go to HMRC within 30 days, then review or tribunal; VAT appeals go straight to the tribunal; law to the Upper Tribunal.",
       icon: "scale",
       points: [
         {
           h: "Making an appeal",
-          t: "A taxpayer who disagrees with an HMRC decision (an amendment, an assessment, a penalty) appeals **in writing to HMRC** within **30 days**, stating the **grounds**."
+          t: "A taxpayer who disagrees with a **direct tax** decision (income tax, CGT, corporation tax: an amendment, an assessment, a penalty) appeals **in writing to HMRC** within **30 days**, stating the **grounds**."
+        },
+        {
+          h: "Indirect taxes: straight to tribunal",
+          t: "An appeal on an **indirect tax** such as **VAT** (a VAT assessment, or a penalty for late VAT registration) is made **directly to the First-tier Tribunal**, not first to HMRC."
         },
         {
           h: "Settling it",
@@ -134,7 +138,7 @@
         },
         {
           h: "Paying while appealing",
-          t: "The taxpayer may apply to **postpone** payment of the **disputed** tax; the undisputed tax is paid on time. Postponed tax found due carries interest from its original due date."
+          t: "For a direct tax, the taxpayer may apply to **postpone** payment of the **disputed** tax; the undisputed tax is paid on time. Postponed tax found due carries interest from its original due date."
         }
       ],
       visual: {
@@ -142,7 +146,7 @@
         title: "The route of a tax dispute",
         steps: [
           { h: "HMRC decision", t: "Amendment, assessment or penalty" },
-          { h: "Appeal to HMRC", t: "In writing, within 30 days, with grounds" },
+          { h: "Appeal to HMRC", t: "Direct taxes: in writing, within 30 days (VAT: to the tribunal)" },
           { h: "Review or tribunal", t: "Internal review, or notify the First-tier Tribunal" },
           { h: "First-tier Tribunal", t: "Facts and law; independent of HMRC" },
           { h: "Upper Tribunal", t: "Points of law; binding precedent" },
@@ -175,8 +179,12 @@
       },
       traps: [
         {
-          wrong: "An appeal is sent straight to the tribunal.",
-          right: "It is first made to HMRC, in writing, within 30 days."
+          wrong: "A direct tax appeal is sent straight to the tribunal.",
+          right: "An appeal on income tax, CGT or corporation tax is first made to HMRC, in writing, within 30 days."
+        },
+        {
+          wrong: "A VAT appeal goes to HMRC first, like income tax.",
+          right: "Appeals on indirect taxes such as VAT go directly to the First-tier Tribunal."
         },
         {
           wrong: "An internal review must come before the tribunal.",
@@ -188,7 +196,7 @@
         },
         {
           wrong: "All the tax is postponed during an appeal.",
-          right: "Only the disputed tax can be postponed; the rest is paid on time."
+          right: "For a direct tax only the disputed tax can be postponed; the rest is paid on time."
         }
       ],
       check: {
@@ -566,7 +574,7 @@
     },
     {
       id: "a5b-11", o: "a5b", type: "mc", marks: 2, diff: 1,
-      stem: "Ilinca Dobrescu receives a penalty notice and wants to appeal. To whom does she first send her appeal?",
+      stem: "Ilinca Dobrescu receives a penalty notice for filing her income tax return late and wants to appeal. To whom does she first send her appeal?",
       options: ["The First-tier Tribunal", "HMRC", "The Upper Tribunal", "HM Treasury"],
       answer: 1,
       wrong: {
@@ -574,8 +582,8 @@
         2: "The Upper Tribunal hears appeals on law from the First-tier Tribunal.",
         3: "The Treasury does not handle individual appeals."
       },
-      why: "An appeal is first made in writing to HMRC within 30 days of the decision.",
-      rev: ["solve", "fact"]
+      why: "An appeal on a direct tax, such as an income tax penalty, is first made in writing to HMRC within 30 days. Only indirect taxes such as VAT go straight to the tribunal.",
+      rev: []
     },
     {
       id: "a5b-12", o: "a5b", type: "match", marks: 2, diff: 2,
@@ -634,6 +642,41 @@
       },
       why: "Appeals from the Upper Tribunal go to the Court of Appeal, and from there to the Supreme Court.",
       rev: ["solve", "fact"]
+    },
+    {
+      id: "a5b-16", o: "a5b", type: "mc", marks: 2, diff: 2,
+      stem: "Tamsin Okoro runs a bakery as a sole trader and is registered for VAT. In 2026 HMRC makes three decisions she disputes: (1) a closure notice amending her 2024/25 income tax return, (2) an assessment of VAT underpaid for the quarter to 30 June 2026, and (3) a penalty for an error in one of her VAT returns. Which of these does she appeal directly to the First-tier Tribunal, rather than first to HMRC?",
+      options: ["(1) only", "(1) and (3) only", "(2) and (3) only", "(1), (2) and (3)"],
+      answer: 2,
+      wrong: {
+        "0": "This reverses the rule: the income tax amendment is the one appealed first to HMRC.",
+        "1": "The income tax decision goes first to HMRC; only the VAT decisions go straight to the tribunal.",
+        "3": "The income tax amendment is a direct tax decision, appealed in writing to HMRC within 30 days."
+      },
+      why: "Appeals on indirect taxes such as VAT, including VAT penalties, go directly to the First-tier Tribunal. A direct tax decision such as an income tax amendment is appealed first to HMRC.",
+      rev: []
+    },
+    {
+      id: "a5b-17", o: "a5b", type: "mc", marks: 2, diff: 1,
+      stem: "An appeal against a VAT assessment is made ________. Which words correctly complete this sentence?",
+      options: ["in writing to HMRC within 30 days", "to HMRC within 45 days of the decision", "directly to the Upper Tribunal on appeal", "directly to the First-tier Tribunal"],
+      answer: 3,
+      wrong: {
+        "0": "This is the route for direct taxes such as income tax, not for VAT.",
+        "1": "45 days is the normal length of an internal review, not an appeal period.",
+        "2": "The Upper Tribunal hears appeals on points of law from the First-tier Tribunal."
+      },
+      why: "Appeals on indirect taxes, such as VAT, go directly to the First-tier Tribunal instead of first to HMRC.",
+      rev: []
+    },
+    {
+      id: "a5b-18", o: "a5b", type: "match", marks: 2, diff: 2,
+      stem: "Kenji Arakawa, a VAT-registered sole trader, disputes both an HMRC amendment to his income tax return and a penalty for registering late for VAT. His adviser makes four statements about the routes his appeals will take. Is each statement true or false?",
+      rows: ["An appeal against an amendment to an income tax return is made first to HMRC.", "An appeal against a penalty for late VAT registration goes directly to the First-tier Tribunal.", "A VAT appeal decided by the First-tier Tribunal may go on to the Upper Tribunal on a point of law.", "A taxpayer appealing against an income tax amendment may apply to postpone the disputed tax."],
+      cols: ["True", "False"],
+      answer: [0, 0, 0, 0],
+      why: "All four are true: direct tax appeals go first to HMRC, indirect tax (VAT) appeals straight to the tribunal; appeals on law go on to the Upper Tribunal; disputed direct tax can be postponed.",
+      rev: []
     }
   ],
   mtq: [

@@ -478,6 +478,29 @@
       wrong: { 0: "She is not recording transactions or preparing reports for outsiders.", 1: "She is not providing cost or budget information for managers.", 2: "Internal audit reviews controls; it does not raise funds." },
       why: "Treasury raises and manages funds and their risks: it is part of financial management.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "a1a-16", o: "a1a", type: "mr", marks: 2, diff: 2,
+      stem: "Last month the board of Pennacott Co approved the purchase of a rival chain of garden centres for $45m. At this week's meeting it agreed to pay for the purchase by issuing ten-year loan notes rather than new shares, and to hold the final dividend at last year's level so that more of this year's earnings stay in the business. Which TWO of the main financial management decisions did the board take at this week's meeting?",
+      options: [
+        "The investment decision",
+        "The financing decision",
+        "The dividend decision",
+        "The working capital decision"
+      ],
+      answer: [1, 2],
+      wrong: { 0: "The investment decision, buying the rival chain, was taken last month, not at this week's meeting.", 3: "Nothing at the meeting concerned inventory, receivables, payables or cash; and working capital is not one of the three main decisions." },
+      why: "Choosing loan notes over shares is a financing decision; setting the dividend, and so how much of earnings is retained, is the dividend decision. The investment decision had already been made.",
+      rev: []
+    },
+    {
+      id: "a1b-16", o: "a1b", type: "mc", marks: 2, diff: 2,
+      stem: "At Brackwell Co, Selma prepares the annual financial statements for shareholders, Ravi produces monthly cost reports and budgets for the factory managers, and Tomas is assessing whether to raise a $10m bank loan to build a new warehouse. Consider these statements. 1: Tomas's work will draw on information produced by both Selma and Ravi. 2: Tomas's work, like Selma's, is mainly concerned with recording and reporting past transactions. Which is correct?",
+      options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      answer: 0,
+      wrong: { 1: "Statement 2 is wrong: financial management looks forward, to decisions about investment, finance and dividends.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: the loan decision needs published figures (gearing, covenants) and internal forecasts (costs, cash flows)." },
+      why: "Financial management uses the outputs of financial accounting (reported results and position) and management accounting (costs, budgets, forecasts) to make forward-looking decisions; it is not about recording the past.",
+      rev: []
     }
   ],
   mtq: [

@@ -109,7 +109,8 @@
         { h: "Shares and control", t: "With unquoted shares, a holding that gives **control** is worth more per share. Giving away shares that take the giver below a controlling stake can cut the estate by far more than the shares given are worth." },
         { h: "Working it out", t: "Value the giver's whole holding **before** at the price per share for that size of holding, then the holding left **after** at its own price per share. The difference is the transfer of value." },
         { h: "Sales below value", t: "If the giver receives something, deduct it: the fall is the value given up less the price received. A sale at full value leaves the estate unchanged." },
-        { h: "Then exemptions", t: "Exemptions, such as the annual exemption, are deducted from the fall in value to give the **chargeable** amount of the PET or CLT." }
+        { h: "Then exemptions", t: "Exemptions, such as the annual exemption, are deducted from the fall in value to give the **chargeable** amount of the PET or CLT." },
+        { h: "Same gift, two values", t: "For **CGT** a gift is a disposal at the **market value of the shares given** (priced for that size of holding). For **IHT** it is the **fall in the estate**. Work out each separately." }
       ],
       visual: {
         kind: "flow", title: "Measuring a gift of shares",
@@ -141,7 +142,8 @@
         { wrong: "The gift is valued at what the recipient receives.", right: "It is the fall in value of the giver's estate." },
         { wrong: "Price the shares given at the price for the giver's whole holding.", right: "Value the holding before and the holding after, each at its own price." },
         { wrong: "Exemptions come off before measuring the fall.", right: "Measure the fall first, then deduct exemptions." },
-        { wrong: "A sale to a relative at full value is a gift.", right: "The estate does not fall, so there is no transfer of value." }
+        { wrong: "A sale to a relative at full value is a gift.", right: "The estate does not fall, so there is no transfer of value." },
+        { wrong: "Use one value for the gift for both CGT and IHT.", right: "CGT takes the market value of the shares given; IHT takes the fall in the estate, which can be far larger." }
       ],
       check: {
         q: "Lucan gives his daughter a painting worth £30,000. What is the transfer of value, before exemptions?",

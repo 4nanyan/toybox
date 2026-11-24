@@ -230,6 +230,20 @@
       wrong: { 0: "There is no disagreement in the case, and standards are falling, not rising.", 1: "Their errors were low before the extra work, so skill is not the issue.", 3: "No new systems are mentioned; the extra load is Gareth's cases." },
       why: "When others pick up the slack, their workload and stress rise and they too become ineffective. Left alone, one person's ineffectiveness spreads through the team: a vicious circle.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "e2a-20", o: "e2a", type: "mr", marks: 2, diff: 1,
+      stem: "Which TWO of the following are signs that a team is ineffective?",
+      options: [
+        "Members openly debate ideas before agreeing",
+        "Work is shared out to fit each member's skills",
+        "Staff turnover and absence are high",
+        "Deadlines are often missed"
+      ],
+      answer: [2, 3],
+      wrong: { 0: "Open debate before agreement is a sign of a healthy, effective team.", 1: "Matching work to skills is a feature of an effective team." },
+      why: "Ineffective teams show poor output (missed deadlines, low quality) and poor morale, seen in high absence and staff turnover.",
+      rev: []
     }
   ],
   mtq: [

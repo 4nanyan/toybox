@@ -1206,6 +1206,34 @@
       wrong: { 0: "Extra capacity answers a denial of service attack, not ransomware.", 2: "A drive on the same network would be encrypted again, whatever its size.", 3: "Paying gives no assurance the files return and invites further attacks." },
       why: "Training cuts the chance that staff open the malware, and offline back-ups out of the attackers' reach are the main route to recovery from ransomware.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "c7d-17", o: "c7d", type: "mr", marks: 2, diff: 2,
+      stem: "Saskia, a finance manager, is reading about distributed ledgers for recording inter-company trades. Which TWO of the following statements about a blockchain are correct?",
+      options: [
+        "A single central party holds the only copy of the ledger",
+        "Any user may edit a past entry if the others are offline",
+        "Each block of records is linked to the block before it",
+        "Entries are very hard to change once recorded without detection"
+      ],
+      answer: [2, 3],
+      wrong: { 0: "A blockchain is a distributed ledger: many participants hold copies, not one central party.", 1: "Changing a past entry needs the network's consensus; one user cannot alter it alone." },
+      why: "A blockchain is a distributed ledger in which each block is linked to the one before by a cryptographic hash, so a recorded entry cannot be changed without the change being detected.",
+      rev: []
+    },
+    {
+      id: "c7e-18", o: "c7e", type: "mr", marks: 2, diff: 1,
+      stem: "Which TWO of the following help protect a company's IT systems against cyber-attacks?",
+      options: [
+        "Sending new passwords to staff by unencrypted email",
+        "Placing a firewall between the network and the internet",
+        "Using two-factor authentication for remote log-ins",
+        "Delaying software security updates until the year end"
+      ],
+      answer: [1, 2],
+      wrong: { 0: "Unencrypted email can be intercepted, exposing the passwords.", 3: "Delayed updates leave known weaknesses open for attackers." },
+      why: "Firewalls filter traffic between the network and the internet, and two-factor authentication stops a stolen password alone giving access: both are standard cyber security controls.",
+      rev: []
     }
   ],
   mtq: [

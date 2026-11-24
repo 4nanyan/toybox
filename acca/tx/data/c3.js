@@ -10,11 +10,11 @@
         { h: "What a chattel is", t: "A **chattel** is tangible movable property: a painting, an antique, jewellery, a boat. Land, buildings, shares and goodwill are not chattels." },
         { h: "Wasting chattels", t: "A chattel with a predictable life of **50 years or less** is a **wasting chattel** and **exempt**: racehorses, boats, caravans. **Machinery** is always wasting, so even an antique clock is exempt." },
         { h: "Business wasting chattels", t: "A wasting chattel used in a business on which **capital allowances** could be claimed is not exempt. Sold at a loss, its cost is reduced by the allowances, so no allowable loss arises." },
-        { h: "Both at £6,000 or less", t: "A non-wasting chattel is **exempt** if its gross proceeds and its cost are both **£6,000 or less**." },
+        { h: "Both low or both high", t: "A non-wasting chattel is **exempt** if its gross proceeds and its cost are both **£6,000 or less**. If both are **over £6,000**, the gain or loss is computed in the **normal** way." },
         { h: "Proceeds over £6,000, cost under", t: "The gain is the **lower** of the normal gain and **5/3 x (gross proceeds - £6,000)**." },
         { h: "Proceeds under £6,000, cost over", t: "The allowable **loss** is worked out with **deemed gross proceeds of £6,000** instead of the actual price, so the loss is smaller." },
-        { h: "Both over £6,000", t: "The gain or loss is computed in the **normal** way." },
-        { h: "Sets", t: "Parts of a **set** sold to the same person, or to people connected with each other, are treated as **one chattel** for the £6,000 limit." }
+        { h: "Sets", t: "Parts of a **set** sold to the same person, or to people connected with each other, are treated as **one chattel** for the £6,000 limit." },
+        { h: "Other wasting assets", t: "A wasting asset that is not a chattel, such as a **copyright** with 50 years or less to run, is chargeable, but its cost **wastes away evenly**: allowable cost = cost x **remaining life ÷ life when acquired**." }
       ],
       visual: {
         kind: "compare", title: "Non-wasting chattels and the £6,000 rule",
@@ -33,20 +33,22 @@
         { t: "Deemed proceeds", d: "A figure used in place of the actual proceeds, such as £6,000 for a chattel sold at a loss for less than that." }
       ],
       example: {
-        scenario: "In 2025/26 Theodora Wilmot sold an antique mirror for £9,300, paying 5% commission. It had cost her £1,800. She also sold a silver bowl for £3,800 that had cost her £8,200.",
+        scenario: "In 2025/26 Theodora Wilmot sold an antique mirror for £9,300, paying 5% commission. It had cost her £1,800. She also sold a silver bowl for £3,800 that had cost her £8,200, and a copyright for £20,000 that she had bought five years earlier for £15,000, when it had 25 years to run.",
         steps: [
           "Mirror: commission = £465. Normal gain = £9,300 - £465 - £1,800 = £7,035.",
           "Mirror: limit = 5/3 x (£9,300 - £6,000) = £5,500, using gross proceeds. Gain = lower = £5,500.",
           "Bowl: cost over £6,000, proceeds under, so deemed proceeds are £6,000.",
-          "Bowl: allowable loss = £6,000 - £8,200 = £(2,200), not £(4,400)."
+          "Bowl: allowable loss = £6,000 - £8,200 = £(2,200), not £(4,400).",
+          "Copyright: not a chattel, so not exempt; 20 of its 25 years remain, so allowable cost = £15,000 x 20 ÷ 25 = £12,000 and the gain is £20,000 - £12,000 = £8,000."
         ],
-        answer: "Theodora has a gain of £5,500 on the mirror and an allowable loss of £2,200 on the bowl."
+        answer: "Theodora has a gain of £5,500 on the mirror, an allowable loss of £2,200 on the bowl and a gain of £8,000 on the copyright."
       },
       traps: [
         { wrong: "Use net proceeds in the 5/3 limit.", right: "The limit uses gross proceeds less £6,000." },
         { wrong: "The 5/3 figure is always the gain.", right: "The gain is the lower of the normal gain and the 5/3 limit." },
         { wrong: "An antique clock over 50 years old is non-wasting.", right: "Machinery is always a wasting chattel, so the clock is exempt." },
-        { wrong: "A chattel sold for £4,000 that cost £9,000 gives a loss of £5,000.", right: "Deemed proceeds of £6,000 give a loss of only £3,000." }
+        { wrong: "A chattel sold for £4,000 that cost £9,000 gives a loss of £5,000.", right: "Deemed proceeds of £6,000 give a loss of only £3,000." },
+        { wrong: "A copyright is exempt, like a wasting chattel, or uses its full cost.", right: "It is chargeable, and only the part of its cost for its remaining life is deducted." }
       ],
       check: {
         q: "A painting that cost £2,000 is sold for £5,500. How is the sale treated?",

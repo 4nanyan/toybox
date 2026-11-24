@@ -61,7 +61,8 @@
         { h: "The rates", t: "**6%** on profits from **£12,571 to £50,270**, and **2%** on profits above £50,270. Nothing is due on the first £12,570." },
         { h: "Paid with income tax", t: "Class 4 is paid under **self-assessment**, with the income tax on the trader's income: payments on account and a balancing payment." },
         { h: "Employed and self-employed", t: "A person with a job and a business pays class 1 on the salary and class 4 on the profits; the two are worked out separately." },
-        { h: "Cheaper than class 1", t: "On the same income, class 4 at 6% costs less than class 1 at 8% and there is no employer's contribution, which matters in choosing a business structure." }
+        { h: "Cheaper than class 1", t: "On the same income, class 4 at 6% costs less than class 1 at 8% and there is no employer's contribution, which matters in choosing a business structure." },
+        { h: "Transition profits", t: "For 2025/26 to 2027/28 the profits charged to class 4 include the year's **transition profit** (one fifth of the total), added to the trading profit." }
       ],
       visual: {
         kind: "chart", type: "bar", title: "Class 4 on different profits, 2025/26",
@@ -605,6 +606,14 @@
       ],
       why: "A one-director company cannot claim the employment allowance, so it pays the full secondary class 1 and the class 1A.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "b6b-15", o: "b6b", type: "num", marks: 2, diff: 2,
+      stem: "Rhiannon Teague is a self-employed photographer. Her trading profit for 2025/26 is £47,270, and one fifth of her transition profits, £7,000, is also taxable in 2025/26. She has bank interest of £1,200 and rental profit of £5,000. She has no trading losses brought forward. What is her class 4 NIC liability for 2025/26? Give your answer to the nearest £.",
+      answer: { value: 2342, dp: 0, unit: "£" },
+      steps: ["Profits for class 4 = £47,270 + £7,000 transition profit = £54,270; interest and rent are ignored.", "(£50,270 - £12,570) x 6% = £37,700 x 6% = £2,262.", "(£54,270 - £50,270) x 2% = £4,000 x 2% = £80.", "Total = £2,342."],
+      why: "For 2025/26 to 2027/28 the profits charged to class 4 NIC include the year's transition profit; other income is ignored.",
+      rev: []
     }
   ],
   mtq: [
@@ -734,6 +743,73 @@
         }
       ],
       rev: ['solve', 'fact']
+    },
+    {
+      id: "cr-b6-02", area: "b", o: ["b3a", "b6b", "b6c", "b2d", "f1a"],
+      scenario: "Saoirse Delahunt has run a catering business as a sole trader for many years, making up accounts to 31 October. Her tax-adjusted trading profits are £57,600 for the year ended 31 October 2025 and £63,000 for the year ended 31 October 2026. Her transition profits from the change of basis in 2023/24 were £21,000, and she has made no election about them. Saoirse was not registered for VAT. Until May 2025 her standard-rated sales were £6,200 a month; from 1 June 2025 a contract with a conference centre lifted them to £9,800 a month, and she does not expect them to rise further. She has made no other supplies. On 6 April 2025 Saoirse took on her first two employees, a chef and a kitchen assistant, each paid £24,000 a year, and she runs payroll for them herself. She also received bank interest of £900 in 2025/26. Saoirse has no class 4 NIC losses or trading losses brought forward and has always paid her tax on time.",
+      items: [
+        {
+          id: "cr-b6-02-1", type: "num", marks: 3, diff: 2,
+          stem: "Calculate Saoirse's trading income (trading profit and transition profit) taxable in 2025/26. Give your answer to the nearest £.",
+          answer: { value: 64050, dp: 0, unit: "£" },
+          steps: ["April to October 2025 (7 months) from the year to 31 October 2025: 7/12 x £57,600 = £33,600.", "November 2025 to March 2026 (5 months) from the year to 31 October 2026: 5/12 x £63,000 = £26,250.", "Transition profit = £21,000 / 5 = £4,200.", "Total = £33,600 + £26,250 + £4,200 = £64,050."],
+          why: "The tax year basis apportions the two sets of accounts by months, and one fifth of the transition profits is taxed as a separate line in each of 2023/24 to 2027/28.",
+          rev: []
+        },
+        {
+          id: "cr-b6-02-2", type: "num", marks: 2, diff: 2,
+          stem: "For this task only, take Saoirse's trading income for 2025/26, including her transition profit, as £62,270. Calculate her class 4 NIC for 2025/26. Give your answer to the nearest £.",
+          answer: { value: 2502, dp: 0, unit: "£" },
+          steps: ["Class 4 is charged on the trading income including the transition profit; the bank interest is ignored.", "(£50,270 - £12,570) x 6% = £2,262.", "(£62,270 - £50,270) x 2% = £12,000 x 2% = £240.", "Total = £2,502."],
+          why: "Class 4 is 6% between £12,570 and £50,270 and 2% above, on trading profits including transition profit for 2025/26 to 2027/28.",
+          rev: []
+        },
+        {
+          id: "cr-b6-02-3", type: "write", marks: 3, diff: 3,
+          stem: "Explain from what date Saoirse was required to be registered for VAT.",
+          guide: [
+            {
+              p: "Historic test: she must register when taxable supplies in the previous 12 months (or since starting, if shorter) exceed £90,000 at the end of a month.",
+              m: 1
+            },
+            {
+              p: "Working: to 30 September 2025, 8 x £6,200 + 4 x £9,800 = £88,800, not over the limit; to 31 October 2025, 7 x £6,200 + 5 x £9,800 = £92,400, over £90,000.",
+              m: 1
+            },
+            {
+              p: "She had to notify HMRC within 30 days, by 30 November 2025, and is registered from 1 December 2025 (the first day of the second month after the limit was passed).",
+              m: 1
+            },
+            {
+              p: "The future test does not apply: she did not expect supplies of more than £90,000 in the next 30 days alone (£9,800 a month).",
+              m: 1
+            }
+          ],
+          model: "Saoirse must register for VAT under the historic test when her taxable supplies for the previous 12 months exceed the registration limit of £90,000 at the end of any month. For the 12 months to 30 September 2025 her supplies were 8 x £6,200 + 4 x £9,800 = £88,800, under the limit. For the 12 months to 31 October 2025 they were 7 x £6,200 + 5 x £9,800 = £92,400, so the limit was passed at the end of October 2025. She had to notify HMRC within 30 days, by 30 November 2025, and she is registered from 1 December 2025, from when she must charge output VAT. The future test does not catch her earlier, because she never expected her supplies in the next 30 days alone to exceed £90,000.",
+          rev: []
+        },
+        {
+          id: "cr-b6-02-4", type: "write", marks: 2, diff: 2,
+          stem: "Explain how Saoirse must report the class 1 NIC on her employees' pay to HMRC, and to what extent the employment allowance benefits her for 2025/26.",
+          guide: [
+            {
+              p: "Class 1 NIC is reported through PAYE real time information: a full payment submission sent electronically on or before each payday.",
+              m: 1
+            },
+            {
+              p: "Her employer's class 1 NIC is 2 x (£24,000 - £5,000) x 15% = £5,700, which the £10,500 employment allowance covers in full, so she pays none.",
+              m: 1
+            },
+            {
+              p: "The unused £4,800 is lost: the allowance cannot be set against the employees' class 1, class 1A or her own class 4 NIC.",
+              m: 1
+            }
+          ],
+          model: "Saoirse reports her employees' pay, the tax deducted and the class 1 NIC through PAYE real time information: she sends a full payment submission to HMRC electronically on or before each payday. Her employer's class 1 NIC for 2025/26 is 2 x (£24,000 - £5,000) x 15% = £5,700. The employment allowance of up to £10,500 covers all of it, so she pays no employer's class 1 NIC. The unused £4,800 is simply lost: the allowance reduces only employer's class 1 NIC, so it cannot be used against the employees' own contributions, class 1A or her class 4 NIC.",
+          rev: []
+        }
+      ],
+      rev: []
     }
   ]
 };

@@ -257,7 +257,8 @@
         { h: "Product lines and complements", t: "**Complementary** products may be priced together: a cheap printer with dear ink (captive pricing). Across a **product line**, prices are set for the line's total profit, not item by item." },
         { h: "Volume discounts", t: "A lower price for larger orders raises volume, rewards big customers and cuts handling costs per unit, but lowers the margin on those sales." },
         { h: "Price discrimination", t: "Different prices for the same product to different markets: by age, time, place or product version. It needs separate markets, different elasticities and **no resale** between them." },
-        { h: "Relevant cost pricing", t: "For a one-off order the **minimum price** is the relevant cost: the extra cash costs plus any opportunity cost. Below it, accepting the work makes the firm worse off." }
+        { h: "Relevant cost pricing", t: "For a one-off order the **minimum price** is the relevant cost: the extra cash costs plus any opportunity cost. Below it, accepting the work makes the firm worse off." },
+        { h: "Who uses cost-plus", t: "**Full cost-plus** suits **retailers** and others with thousands of lines: researching demand for each is too costly, so a standard mark-up on full cost is quick and, at budgeted volume, covers all costs." }
       ],
       visual: {
         kind: "compare", title: "Skimming or penetration?",

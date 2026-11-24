@@ -232,6 +232,19 @@
       wrong: { 0: "She starts each task as soon as it arrives, so she does not put work off.", 2: "She has no staff reporting to her, so there is no one to delegate to.", 4: "No meetings are mentioned in the case." },
       why: "Email alerts and colleagues' visits break her concentration all day: interruptions. Rewriting reports that are already good enough is perfectionism. Both waste her time.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "e1a-20", o: "e1a", type: "match", marks: 2, diff: 1,
+      stem: "Are the following statements about time management true or false?",
+      rows: [
+        "Ranking tasks by urgency and importance is part of managing time",
+        "Interruptions from colleagues are a common barrier to managing time",
+        "A shared electronic calendar can help staff plan meetings"
+      ],
+      cols: ["True", "False"],
+      answer: [0, 0, 0],
+      why: "All three are true. Prioritising by urgency and importance is a core time-management technique, interruptions are a typical barrier, and technology such as shared calendars helps personal effectiveness.",
+      rev: []
     }
   ],
   mtq: [

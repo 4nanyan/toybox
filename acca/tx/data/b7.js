@@ -44,7 +44,8 @@
       traps: [
         { wrong: "Relief is limited to £60,000 whatever the earnings.", right: "Relief on own contributions is limited to relevant earnings (or £3,600); the annual allowance is a separate test." },
         { wrong: "Employer contributions do not count towards the allowance.", right: "They count, though they are not taxed as a benefit." },
-        { wrong: "Unused allowance from any earlier year carries forward.", right: "Only the three previous tax years, and only if the person was a member." }
+        { wrong: "Unused allowance from any earlier year carries forward.", right: "Only the three previous tax years, and only if the person was a member." },
+        { wrong: "Employer contributions are deducted from the employee's income.", right: "Only the employee's own contributions are deducted; the employer's are an exempt benefit, neither taxed nor deducted." }
       ],
       check: {
         q: "Farah has no earnings. What is the most she can pay into a personal pension with tax relief?",
@@ -670,6 +671,49 @@
       wrong: { 0: "The dividend also raises adjusted net income, costing allowance, so the effective rate is higher.", 2: "Dividends count in adjusted net income just as salary does.", 3: "At £118,000, he still has £3,570 of allowance." },
       why: "Any income raises adjusted net income. At £118,000 he has £3,570 of allowance left; £8,000 more would take adjusted net income to £126,000 and remove all of it, whichever way it is paid.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "b7a-16", o: "b7a", type: "num", marks: 2, diff: 3,
+      stem: "Desmond Achterberg has been a member of a personal pension scheme since 2019. His gross contributions were £25,000 in 2022/23, £50,000 in 2023/24 and £45,000 in 2024/25. In 2025/26 he contributed £110,000 gross; his relevant earnings are £150,000, and his threshold income is below £200,000 so the taper does not apply. His employer makes no contributions. On how much of his 2025/26 contribution is the annual allowance charge levied? Give your answer to the nearest £.",
+      answer: { value: 10000, dp: 0, unit: "£" },
+      steps: ["Unused allowance brought forward: 2022/23 £40,000 - £25,000 = £15,000; 2023/24 £60,000 - £50,000 = £10,000; 2024/25 £60,000 - £45,000 = £15,000.", "Available for 2025/26 = £60,000 + £15,000 + £10,000 + £15,000 = £100,000.", "Excess = £110,000 - £100,000 = £10,000."],
+      why: "Unused annual allowance of the three previous years, in which he was a member, is carried forward; the 2022/23 allowance was £40,000. Only contributions above the total are charged.",
+      rev: []
+    },
+    {
+      id: "b7a-17", o: "b7a", type: "mc", marks: 2, diff: 3,
+      stem: "Yolanda Prentice has been in her employer's occupational pension scheme for ten years. In 2025/26 she contributes £48,000 gross and her employer contributes £20,000. Her unused annual allowance is £8,000 from 2022/23, nil from 2023/24 and £12,000 from 2024/25. The taper does not apply. Which statement about her annual allowance for 2025/26 is correct?",
+      options: ["A charge arises on £8,000, as carry forward cannot cover employer contributions", "No charge arises: the £8,000 excess uses the unused allowance of 2022/23", "No charge arises, because employer contributions do not count towards the allowance", "No charge arises: the £8,000 excess uses £8,000 of the 2024/25 unused allowance"],
+      answer: 1,
+      wrong: {
+        "0": "Carry forward covers total contributions, employer's included.",
+        "2": "Right result, wrong reason: employer contributions do count towards the annual allowance.",
+        "3": "The earliest year's unused allowance is used first, so 2022/23's £8,000 goes first and 2024/25's £12,000 is untouched."
+      },
+      why: "Total contributions £68,000 exceed £60,000 by £8,000; after the current year, unused allowance is used earliest year first, so 2022/23's £8,000 covers it.",
+      rev: []
+    },
+    {
+      id: "b7a-18", o: "b7a", type: "mc", marks: 2, diff: 2,
+      stem: "Pieter Janssens is employed by Holmfirth Ltd on a salary of £80,000 for 2025/26. He pays 5% of his salary into the company's occupational pension scheme under net pay arrangements, and Holmfirth Ltd contributes a further 10% of his salary. He has no other income and no other deductions. What is his taxable income for 2025/26?",
+      options: ["£55,430", "£71,430", "£63,430", "£67,430"],
+      answer: 2,
+      wrong: {
+        "0": "This also deducts the employer's £8,000 contribution, which is not a deduction for the employee.",
+        "1": "This taxes the employer's contribution as a benefit; it is exempt.",
+        "3": "This leaves out his own £4,000 contribution, which is deducted from employment income."
+      },
+      why: "Employment income = £80,000 - £4,000 (his own 5%) = £76,000; less personal allowance £12,570 = £63,430. The employer's contribution is neither taxed nor deducted.",
+      rev: []
+    },
+    {
+      id: "b7a-19", o: "b7a", type: "match", marks: 2, diff: 2,
+      stem: "Celestine Ambrose, a member of her employer's pension scheme since 2015, is checking her annual allowance for 2025/26. Are these statements true or false?",
+      rows: ["Her employer's contributions count towards her annual allowance.", "Unused allowance can be brought forward from the three previous tax years.", "Her 2025/26 allowance is used before any allowance brought forward.", "Allowance can be brought forward only from years in which she was a scheme member."],
+      cols: ["True", "False"],
+      answer: [0, 0, 0, 0],
+      why: "All four are true: employer and employee contributions both count; unused allowance of the three previous years of membership is carried forward, after the current year's allowance is used.",
+      rev: []
     }
   ],
   mtq: [

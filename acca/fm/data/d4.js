@@ -42,7 +42,9 @@
         { wrong: "Discount at the company's WACC.", right: "Use the after-tax cost of borrowing: this is a financing choice." },
         { wrong: "Include the loan interest as a cash flow.", right: "The discount rate already allows for interest; counting it again doubles it." },
         { wrong: "The lessee claims tax-allowable depreciation.", right: "The lessor, as owner, normally claims it; the lessee gets relief on the payments." },
-        { wrong: "Payments in advance start in year 1.", right: "They start at year 0 and end a year before the lease does." }
+        { wrong: "Payments in advance start in year 1.", right: "They start at year 0 and end a year before the lease does." },
+        { wrong: "Guess a residual value for the bought asset.", right: "Use the value the question gives; if it says resale equals the tax written-down value, there is no balancing adjustment." },
+        { wrong: "A discussion earns marks for repeating the figures.", right: "In Section C each point earns its mark when it is applied to the case and developed (why it matters here); generic points, such as tax relief for a body that pays no tax, earn nothing." }
       ],
       check: {
         q: "A company can borrow at 10% before tax, and the tax rate is 30%. What discount rate should it use to compare leasing with borrowing to buy?",
@@ -94,7 +96,8 @@
         { wrong: "Choose the cycle with the lowest PV of costs.", right: "Longer cycles have higher PVs; compare EACs." },
         { wrong: "EAC = PV of costs ÷ number of years.", right: "Divide by the annuity factor, so time value is kept." },
         { wrong: "With unequal lives, choose the higher NPV.", right: "If projects repeat, choose the higher EAB." },
-        { wrong: "EAC allows for technical change.", right: "It assumes identical replacements; judge technology separately." }
+        { wrong: "EAC allows for technical change.", right: "It assumes identical replacements; judge technology separately." },
+        { wrong: "Always convert to EAC.", right: "When both options cover the same period and are not repeated, compare their PVs directly: EAC gives the same answer." }
       ],
       check: {
         q: "One replacement cycle of 2 years has a PV of costs of $50,000. The 2-year annuity factor is 1.736. What is the equivalent annual cost?",
@@ -740,6 +743,47 @@
       ],
       why: "On this definition the PI is the NPV earned per $1 invested: here about 19 cents.",
       rev: ["solve", "fact"]
+    },
+    {
+      id: "d4a-15", o: "d4a", type: "mc", marks: 2, diff: 2,
+      stem: "Larkspur Trust, a charity that pays no tax, can lease a minibus for four years at $50,000 a year, payable at the start of each year, or borrow at 8% a year to buy it. Annuity factors at 8% are 2.577 for three years and 3.312 for four years. What is the present value of the cost of leasing, at the cost of borrowing?",
+      options: ["$165,600", "$215,600", "$128,850", "$178,850"],
+      answer: 3,
+      wrong: { 0: "This treats the payments as made at the end of each year (years 1 to 4); in advance they fall at years 0 to 3.", 1: "This adds a year 0 payment to four more, five payments in all, instead of four.", 2: "This leaves out the payment at year 0, discounting only the three later payments." },
+      why: "Payments in advance fall at years 0, 1, 2 and 3: $50,000 x (1 + 2.577) = $50,000 x 3.577 = $178,850. With no tax, the discount rate is the pre-tax cost of borrowing, 8%.",
+      rev: []
+    },
+    {
+      id: "d4b-16", o: "d4b", type: "mc", marks: 2, diff: 2,
+      stem: "Quarles Co must choose between two machines for a five-year contract; neither will be replaced when the contract ends. Machine X has a present value of costs of $412,000 over the five years, and Machine Y of $398,000. Both last exactly five years. Consider these statements. 1: Because both cover the same five years, the machine with the lower PV of costs also has the lower equivalent annual cost. 2: Equivalent annual cost must be used whenever costs differ from year to year. Which is correct?",
+      options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      answer: 0,
+      wrong: { 1: "Statement 2 is wrong: EAC is needed when the options have different lives, not because costs vary from year to year.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: dividing both PVs by the same 5-year annuity factor keeps their order." },
+      why: "EAC is used to compare cycles or assets of different lengths. With equal lives, both PVs are divided by the same annuity factor, so comparing PVs directly gives the same choice: Machine Y.",
+      rev: []
+    },
+    {
+      id: "d4b-17", o: "d4b", type: "match", marks: 2, diff: 2,
+      stem: "Hallam Co is deciding whether to replace its delivery vans every one, two or three years, and has calculated the equivalent annual cost of each cycle. A board member asks what lies behind the method. Is each statement about the method true or false?",
+      rows: [
+        "Each cycle is assumed to be repeated indefinitely",
+        "The PV of a cycle's costs is divided by the annuity factor for its length",
+        "The cycle with the lowest equivalent annual cost is chosen",
+        "The method assumes vans are replaced by identical vans"
+      ],
+      cols: ["True", "False"],
+      answer: [0, 0, 0, 0],
+      why: "All four are true. EAC turns each cycle's PV of costs into an even annual amount by dividing by the annuity factor; assuming each cycle repeats with identical vans, the lowest EAC gives the lowest cost over time.",
+      rev: []
+    },
+    {
+      id: "d4c-16", o: "d4c", type: "mc", marks: 2, diff: 3,
+      stem: "Bexley Co has $600,000 to invest now and four indivisible projects. P costs $300,000 (NPV $90,000), Q costs $250,000 (NPV $70,000), R costs $200,000 (NPV $64,000) and S costs $350,000 (NPV $100,000). Q and R are mutually exclusive. Unused funds earn nothing. Which combination should Bexley choose?",
+      options: ["P and R", "R and S", "Q and S", "P and Q"],
+      answer: 2,
+      wrong: { 0: "This follows profitability index order (R 0.32, P 0.30); with indivisible projects PI ranking can leave a better combination unused. NPV $154,000.", 1: "R and S fit within $600,000 but give only $164,000.", 3: "P and Q fit but give only $160,000." },
+      why: "Test combinations within $600,000: P+Q $160,000, P+R $154,000, Q+S $170,000, R+S $164,000 (P+S costs $650,000; Q+R is not allowed). Q and S give the highest total NPV, $170,000.",
+      rev: []
     }
   ],
   mtq: [

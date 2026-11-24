@@ -1215,6 +1215,32 @@
       wrong: { 0: "Qualifying removal expenses up to £8,000 are exempt.", 1: "In-house sports facilities for staff are exempt.", 3: "Eye tests for screen users are exempt." },
       why: "A trivial benefit can be exempt only if it is not cash or a cash voucher. A cash payment is earnings, taxed in full.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "b2c-15", o: "b2c", type: "mc", marks: 2, diff: 2,
+      stem: "Ilse Marchetti is employed by Danforth Ltd on a salary of £46,000 for 2025/26. She pays 6% of her salary into Danforth Ltd's occupational pension scheme, and Danforth Ltd pays a further 9%. She pays her own HMRC-approved professional subscription of £320, needed for her job, and a gym membership of £600, which she uses to stay fit for work. What is her taxable employment income for 2025/26?",
+      options: ["£38,780", "£42,320", "£42,920", "£45,680"],
+      answer: 2,
+      wrong: {
+        "0": "This also deducts the employer's 9% contribution (£4,140), which is an exempt benefit, not a deduction from her pay.",
+        "1": "This also deducts the gym membership, which is not incurred wholly, exclusively and necessarily in her duties.",
+        "3": "This leaves out her own pension contribution of £2,760, which is deducted from employment income."
+      },
+      why: "£46,000 - her own 6% contribution £2,760 - professional subscription £320 = £42,920. The employer's contribution is neither taxed nor deducted; the gym fails the strict test.",
+      rev: []
+    },
+    {
+      id: "b2c-16", o: "b2c", type: "mr", marks: 2, diff: 2,
+      stem: "Hamish Rennie is a surveyor employed by Gallant Ltd at its permanent office in Leeds. In 2025/26 he paid into Gallant Ltd's occupational pension scheme, to which the company also contributed, paid his subscription to an HMRC-approved professional body relevant to his job, drove each day from home to the Leeds office, and paid for a course to prepare for a new role. Which TWO of these reduce his taxable employment income?",
+      options: ["His own contributions to the occupational pension scheme", "Gallant Ltd's contributions to the same scheme", "His professional subscription", "His daily travel from home to the Leeds office", "The course fees to prepare for a new role"],
+      answer: [0, 2],
+      wrong: {
+        "1": "Employer contributions are an exempt benefit: not taxed on him, and not a deduction either.",
+        "3": "Travel between home and a permanent workplace is ordinary commuting, never deductible.",
+        "4": "Costs of preparing for duties are not incurred in performing them."
+      },
+      why: "An employee's own occupational pension contributions and an approved professional subscription relevant to the job are deductible from employment income.",
+      rev: []
     }
   ],
   mtq: [

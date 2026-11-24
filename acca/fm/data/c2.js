@@ -213,7 +213,9 @@
         { wrong: "Apply the discount to all sales.", right: "Only the customers who take it get it: use the take-up rate." },
         { wrong: "The cost of a discount is just its percentage.", right: "It is earned over the days saved, so annualise it: 2% for 30 days is about 28% a year." },
         { wrong: "Factoring always removes bad debts.", right: "Only non-recourse factoring does; with recourse the company still bears them." },
-        { wrong: "Invoice discounting means the factor collects the debts.", right: "The company keeps collecting; only the finance is provided." }
+        { wrong: "Invoice discounting means the factor collects the debts.", right: "The company keeps collecting; only the finance is provided." },
+        { wrong: "Charge the discount, or the factor's fee, on receivables.", right: "Both are a % of sales: the discount on the credit sales of the customers who take it, the fee on all credit sales factored." },
+        { wrong: "Finance all factored receivables at the factor's rate.", right: "Only the advance (say 80%) costs the factor's rate; the rest is still financed by the overdraft. And read 'falls to 40 days' apart from 'falls by 40 days'." }
       ],
       check: {
         q: "With non-recourse factoring, who bears the loss if a customer never pays?",
@@ -1432,6 +1434,108 @@
       wrong: { 0: "Idle cash has an opportunity cost; stable flows need only a small buffer.", 2: "Long-dated bonds are not liquid enough for a working balance.", 3: "Paying early without a discount gives up free credit and earns nothing." },
       why: "With stable cash flows the precautionary need is small. Surplus cash should earn a return in safe, liquid short-term investments, keeping a modest buffer.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "c2b-16", o: "c2b", type: "mc", marks: 2, diff: 2,
+      stem: "Extracts from Dunholt Co's latest accounts show revenue of $14,600,000, all on credit, and cost of sales of $9,125,000. At the year end it held inventory of $1,500,000, trade receivables of $2,200,000 and trade payables of $1,000,000. Purchases are taken to equal cost of sales, and a year has 365 days. What is Dunholt's cash operating cycle?",
+      options: ["155 days", "75 days", "52.5 days", "90 days"],
+      answer: 1,
+      wrong: { 0: "This adds the payables period; payables shorten the cycle, so they are deducted.", 2: "This works inventory days on revenue (37.5 days) instead of cost of sales.", 3: "This works payables days on revenue (25 days) instead of cost of sales (purchases)." },
+      why: "Inventory days = 1,500 ÷ 9,125 x 365 = 60; receivables days = 2,200 ÷ 14,600 x 365 = 55; payables days = 1,000 ÷ 9,125 x 365 = 40. Cycle = 60 + 55 - 40 = 75 days.",
+      rev: []
+    },
+    {
+      id: "c2d-16", o: "c2d", type: "mc", marks: 2, diff: 3,
+      stem: "Halvard Co's credit sales are $24,000,000 a year, and customers take 60 days to pay. It plans to offer a 1.5% discount for payment within 15 days. It expects customers making 40% of sales to take the discount; the rest will still pay in 60 days. Receivables are financed by an overdraft at 6% a year, and a year has 365 days. What is the net effect of the discount on Halvard's annual profit before tax?",
+      options: [
+        "A net cost of $288,986",
+        "A net benefit of $11,836",
+        "A net benefit of $71,014",
+        "A net cost of $72,986"
+      ],
+      answer: 3,
+      wrong: { 0: "This charges the discount on all credit sales; only the 40% of sales that take it up get it.", 1: "This charges the 1.5% on the receivables balance; the discount is a cost on the credit sales of the customers who take it.", 2: "This counts the finance saved but leaves out the cost of the discount." },
+      why: "Receivables now $24m x 60 ÷ 365 = $3,945,205; after: $9.6m x 15 ÷ 365 + $14.4m x 60 ÷ 365 = $2,761,644. Finance saved = $1,183,562 x 6% = $71,014. Discount = 1.5% x $9.6m = $144,000. Net cost = $72,986.",
+      rev: []
+    },
+    {
+      id: "c2d-17", o: "c2d", type: "mc", marks: 2, diff: 3,
+      stem: "Osmar Co's credit sales are $18,250,000 a year. A factor offers to manage its receivables, which it says will cause the collection period to fall to 40 days. The factor would advance 80% of receivables at 7% a year and charge a fee of 1% of credit sales. The remaining receivables would be financed by Osmar's overdraft at 5% a year. A year has 365 days. What would be the total annual cost of financing receivables plus the factor's fee?",
+      options: [
+        "$152,000",
+        "$314,500",
+        "$322,500",
+        "$248,500"
+      ],
+      answer: 1,
+      wrong: { 0: "This charges the 1% fee on receivables ($2,000,000) instead of on credit sales.", 2: "This finances all receivables at the factor's 7%; only the 80% advance costs 7%, the rest is on the 5% overdraft.", 3: "This reads 'fall to 40 days' as 'fall by 40 days', giving receivables of $1,000,000 instead of $2,000,000." },
+      why: "Receivables = $18,250,000 x 40 ÷ 365 = $2,000,000. Advance $1,600,000 x 7% = $112,000; rest $400,000 x 5% = $20,000. Fee = 1% x $18,250,000 = $182,500. Total = $314,500.",
+      rev: []
+    },
+    {
+      id: "c2d-18", o: "c2d", type: "match", marks: 2, diff: 2,
+      stem: "Bryn, the credit controller of Lomax Co, is preparing a paper on factoring and early settlement discounts for the board. A colleague has drafted the statements below. Is each statement true or false?",
+      rows: [
+        "With recourse factoring passes the risk of bad debts to the factor",
+        "The cost of a discount is charged on the receivables balance",
+        "Invoice discounting means the lender collects the debts from customers",
+        "A 2% discount for paying 30 days early costs about 2% a year"
+      ],
+      cols: ["True", "False"],
+      answer: [1, 1, 1, 1],
+      why: "All four are false. With recourse, Lomax keeps the bad debts; only non-recourse factoring passes them on. A discount costs its rate on the sales of the customers who take it. Under invoice discounting Lomax still collects. 2% for 30 days is about 28% a year.",
+      rev: []
+    },
+    {
+      id: "c2f-16", o: "c2f", type: "mr", marks: 2, diff: 2,
+      stem: "Kavanagh Group has five subsidiaries, each managing its own bank accounts. At present two of them are overdrawn, paying 9% a year, while the other three hold deposits earning 2%. Each keeps its own cash buffer for emergencies. The group finance director proposes a single central treasury department. Which TWO of the following are benefits of centralising the treasury?",
+      options: [
+        "Surpluses can be netted against overdrafts, cutting interest costs",
+        "Larger deals can win better rates and lower bank charges",
+        "Local managers gain more control over their own cash",
+        "Each subsidiary can hold a larger precautionary buffer"
+      ],
+      answer: [0, 1],
+      wrong: { 2: "Centralising takes control of cash away from local managers; that is a drawback, not a benefit.", 3: "The group needs one buffer instead of five, so in total less precautionary cash is held." },
+      why: "A central treasury pools balances, so one subsidiary's surplus funds another's deficit instead of borrowing at 9% while lending at 2%. It deals in larger sums at better rates, holds one precautionary buffer and uses expert staff.",
+      rev: []
+    },
+    {
+      id: "c2f-17", o: "c2f", type: "mc", marks: 2, diff: 2,
+      stem: "Vesna Co spends $3,600,000 of cash evenly through the year. It keeps surplus funds in short-term securities that yield 4% a year, and each sale of securities to raise cash costs $80. The treasurer uses the Baumol model to decide how much cash to raise each time securities are sold. What is the optimal amount to raise each time?",
+      options: ["$84,853", "$34,641", "$120,000", "$12,000"],
+      answer: 2,
+      wrong: { 0: "This leaves out the 2 in the formula.", 1: "This uses the monthly need of $300,000 with an annual interest rate.", 3: "This enters the interest rate as 4 instead of 0.04." },
+      why: "Baumol: Q = √(2 x cost per transaction x annual cash needed ÷ interest rate) = √(2 x $80 x $3,600,000 ÷ 0.04) = √14,400,000,000 = $120,000. Vesna would sell securities 30 times a year.",
+      rev: []
+    },
+    {
+      id: "c2f-18", o: "c2f", type: "mc", marks: 2, diff: 2,
+      stem: "Ottoline runs the treasury of Calder Co, a utility whose customers pay by direct debit on fixed dates and whose costs are paid on a regular schedule. Its daily cash flows are steady and can be forecast closely for the year. She wants a model to decide how much cash to transfer from investments each time the bank balance runs low. Which model suits Calder best, and why?",
+      options: [
+        "The Miller-Orr model, because cash flows are steady",
+        "The Baumol model, because cash use is steady and known",
+        "The Miller-Orr model, as it needs no estimate of variance",
+        "The Baumol model, because it allows for random inflows"
+      ],
+      answer: 1,
+      wrong: { 0: "Miller-Orr is designed for cash flows that vary unpredictably, not steady ones.", 2: "Miller-Orr needs the variance of daily cash flows to set the spread.", 3: "Baumol assumes steady, known use of cash; it does not allow for random inflows." },
+      why: "The Baumol model treats cash like inventory used at a steady, known rate, which fits Calder. The Miller-Orr model sets limits and a return point for cash flows that fluctuate at random, using their variance.",
+      rev: []
+    },
+    {
+      id: "c2f-19", o: "c2f", type: "match", marks: 2, diff: 2,
+      stem: "Arlo is training a junior treasury analyst at Peverell Co, which uses the Miller-Orr model to manage its bank balance. The analyst has written the notes below. Is each note true or false?",
+      rows: [
+        "The spread is calculated from the standard deviation of daily cash flows",
+        "The return point is halfway between the lower and upper limits",
+        "When cash reaches the lower limit, the company buys securities",
+        "More volatile cash flows give a narrower spread"
+      ],
+      cols: ["True", "False"],
+      answer: [1, 1, 1, 1],
+      why: "Every note is false. The spread uses the variance; the return point is the lower limit plus one third of the spread; at the lower limit securities are sold to restore cash; and more volatile flows widen the spread.",
+      rev: []
     }
   ],
   mtq: [
@@ -1576,6 +1680,75 @@
         }
       ],
       rev: ['solve', 'fact']
+    },
+    {
+      id: "mtq-c2-03", area: "c", o: ["c2a", "c2b", "c3a", "c3b", "c1b"],
+      scenario: "Gorran Co is a wholesaler of kitchen equipment. All its sales are on credit. To win business from two national chains, it offered longer credit in 20X6 and began holding larger stocks so that every order could be met from the warehouse. Revenue grew by 20%. The finance director, Kerensa, notes that the company moved from a cash surplus to an overdraft during the year, while its five-year bank loan of $6.0m stayed the same. The bank has asked for an explanation before it renews the overdraft facility of $2.5m next month. Purchases may be taken to equal cost of sales, and a year has 365 days. Extracts from Gorran's financial statements are below ($m).",
+      table: { caption: "Gorran Co: extracts ($m)", head: ["Item", "20X6", "20X5"], rows: [["Revenue", 43.8, 36.5], ["Cost of sales", 32.85, 25.55], ["Inventory", 6.3, 4.2], ["Trade receivables", 7.2, 5.0], ["Cash", 0, 0.8], ["Trade payables", 3.6, 3.5], ["Bank overdraft", 2.1, 0], ["Five-year bank loan", 6.0, 6.0]] },
+      items: [
+        {
+          id: "mtq-c2-03-1", type: "num", marks: 2, diff: 2,
+          stem: "What was Gorran's cash operating cycle in 20X6, using year-end figures? Give your answer in days to the nearest whole day.",
+          answer: { value: 90, dp: 0, unit: "days" },
+          steps: [
+            "Inventory days = 6.3 ÷ 32.85 x 365 = 70 days.",
+            "Receivables days = 7.2 ÷ 43.8 x 365 = 60 days.",
+            "Payables days = 3.6 ÷ 32.85 x 365 = 40 days.",
+            "Cycle = 70 + 60 - 40 = 90 days (20X5: 60 + 50 - 50 = 60 days)."
+          ],
+          why: "The cash operating cycle is the time between paying suppliers and collecting from customers: inventory days plus receivables days less payables days.",
+          rev: []
+        },
+        {
+          id: "mtq-c2-03-2", type: "mc", marks: 2, diff: 2,
+          stem: "What was Gorran's quick (acid test) ratio at the end of 20X6?",
+          options: ["2.37", "2.00", "1.26", "3.75"],
+          answer: 2,
+          wrong: { 0: "This is the current ratio, which includes inventory.", 1: "This leaves the overdraft out of current liabilities; an overdraft repayable on demand is a current liability.", 3: "This is the current ratio with the overdraft left out." },
+          why: "Quick ratio = (current assets - inventory) ÷ current liabilities = 7.2 ÷ (3.6 + 2.1) = 1.26, down from (5.0 + 0.8) ÷ 3.5 = 1.66 in 20X5.",
+          rev: []
+        },
+        {
+          id: "mtq-c2-03-3", type: "mc", marks: 2, diff: 2,
+          stem: "By how much did Gorran's investment in inventory and receivables, less trade payables, rise during 20X6?",
+          options: ["$3.5m", "$2.9m", "$1.3m", "$4.2m"],
+          answer: 3,
+          wrong: { 0: "This is the rise in total current assets, which includes the fall in cash.", 1: "This is the swing in cash, from $0.8m in hand to a $2.1m overdraft: the result of the rise, not its size.", 2: "This is the change in net current assets with the overdraft counted, which nets off the finance used." },
+          why: "Inventory + receivables - payables: 20X6 6.3 + 7.2 - 3.6 = $9.9m; 20X5 4.2 + 5.0 - 3.5 = $5.7m. The rise of $4.2m had to be financed, mostly by using up cash and the overdraft.",
+          rev: []
+        },
+        {
+          id: "mtq-c2-03-4", type: "mr", marks: 2, diff: 2,
+          stem: "Which THREE of the following are signs in Gorran's figures that it may be overtrading?",
+          options: [
+            "Revenue grew fast while the cash balance turned into an overdraft",
+            "Receivables days lengthened from 50 to 60 days",
+            "The five-year loan stayed at $6.0m",
+            "Inventory rose much faster than cost of sales",
+            "Cost of sales grew more slowly than revenue",
+            "The quick ratio rose during the year"
+          ],
+          answer: [0, 1, 3],
+          wrong: { 2: "An unchanged long-term loan is not itself a sign: the point is that growth was funded short-term.", 4: "Cost of sales grew faster than revenue, by 28.6% against 20%.", 5: "The quick ratio fell, from 1.66 to 1.26." },
+          why: "Overtrading is fast growth without enough long-term finance: sales rise, inventory and receivables grow faster still, and the gap is filled with short-term borrowing, so liquidity falls.",
+          rev: []
+        },
+        {
+          id: "mtq-c2-03-5", type: "match", marks: 2, diff: 2,
+          stem: "Kerensa is preparing her reply to the bank. Is each statement about Gorran's working capital funding true or false?",
+          rows: [
+            "Funding a lasting rise in working capital with an overdraft is an aggressive policy",
+            "An overdraft is risky because the bank can ask for repayment at short notice",
+            "A matching policy would fund permanent current assets with short-term finance",
+            "Long-term finance usually costs more than an overdraft but is less risky"
+          ],
+          cols: ["True", "False"],
+          answer: [0, 0, 1, 0],
+          why: "The higher inventory and receivables are permanent, so funding them with an overdraft is aggressive: cheaper, but repayable on demand. Matching funds permanent assets long-term and fluctuating ones short-term.",
+          rev: []
+        }
+      ],
+      rev: []
     }
   ],
   cr: [

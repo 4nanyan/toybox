@@ -586,6 +586,19 @@
       wrong: { 0: "More older people and fewer workers coming through raise the dependency ratio.", 2: "A falling birth rate means fewer children, so demand for children's goods falls.", 4: "Net migration is close to zero, so immigration will not add to the labour supply." },
       why: "A falling birth rate shrinks the number of young people reaching working age, and longer lives raise the number of older people needing care: an ageing population changes both demand and the supply of labour.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "a6b-17", o: "a6b", type: "match", marks: 2, diff: 1,
+      stem: "Are the following statements about demographic change true or false?",
+      rows: [
+        "An ageing population tends to raise demand for health care",
+        "A falling birth rate reduces the number of young people entering the labour market in later years",
+        "Inward migration of people of working age can increase the supply of labour"
+      ],
+      cols: ["True", "False"],
+      answer: [0, 0, 0],
+      why: "All three are true. More older people need more health care; fewer births now mean fewer school leavers later; and working-age migrants add to the labour force.",
+      rev: []
     }
   ],
   mtq: [

@@ -759,6 +759,48 @@
       ],
       why: "A cheap loan is a form of government help: its value to the business is the interest saved against the market rate.",
       rev: ["solve", "fact"]
+    },
+    {
+      id: "b1a-16", o: "b1a", type: "mr", marks: 2, diff: 2,
+      stem: "The central bank of Ardenia has an inflation target of 2% a year, and inflation has stayed between 1.5% and 2.5% for six years. The finance minister says this stability is worth protecting even though some voters want faster growth. Which TWO of the following are reasons why governments aim for low and stable inflation?",
+      options: [
+        "Firms can plan, price and invest with more confidence",
+        "The real value of savings and fixed incomes is less eroded",
+        "It guarantees that unemployment stays low",
+        "It weakens the currency, which helps exporters"
+      ],
+      answer: [0, 1],
+      wrong: { 2: "Low inflation does not guarantee full employment; policies that hold inflation down can even raise unemployment for a time.", 3: "Low inflation tends to keep a currency's value up, not weaken it; and helping exporters is not why inflation is targeted." },
+      why: "High or unpredictable inflation makes future costs and prices uncertain, discourages investment, erodes savings and fixed incomes and makes exports less competitive. Low, stable inflation removes these costs, which is why it is a main target of policy.",
+      rev: []
+    },
+    {
+      id: "b1a-17", o: "b1a", type: "mc", marks: 2, diff: 2,
+      stem: "Inflation in Corvania has risen to 7%. In response the central bank raises its policy rate from 3% to 4.5%, and the government raises sales tax and cuts its spending on new roads. Corvania's currency floats freely. Which of the following is the most likely result of these policies over the next year?",
+      options: [
+        "A weaker currency, making Corvania's exports cheaper abroad",
+        "Cheaper borrowing for businesses that want to invest",
+        "Slower growth in consumer spending and in national output",
+        "Faster growth in demand and in prices"
+      ],
+      answer: 2,
+      wrong: { 0: "Higher interest rates attract foreign funds and tend to strengthen a floating currency.", 1: "A higher policy rate makes borrowing dearer, not cheaper.", 3: "Both policies are contractionary: they cut demand, which slows inflation rather than raising it." },
+      why: "A higher interest rate (tight monetary policy) and higher taxes with lower spending (tight fiscal policy) both reduce demand. Spending, output and inflation slow: the price of curbing inflation is slower growth.",
+      rev: []
+    },
+    {
+      id: "b1b-16", o: "b1b", type: "match", marks: 2, diff: 2,
+      stem: "Tessaly Co makes machine tools in its home country and sells 60% of its output abroad. It is financed partly by a floating-rate bank loan. Its government has just raised interest rates sharply, and the home currency has strengthened by 10%. For each statement, is it a likely effect of these changes on Tessaly?",
+      rows: [
+        "The interest it pays on its floating-rate loan rises",
+        "Its exports become dearer to foreign buyers in their own currencies",
+        "Projects it appraises face a higher cost of capital",
+        "Customers at home who buy on finance may delay orders"
+      ],
+      cols: ["Yes", "No"],
+      answer: [0, 0, 0, 0],
+      why: "Higher rates raise floating-rate interest, the cost of capital and the cost of buying on credit at home. A stronger home currency makes exports dearer abroad. Every statement is a likely effect, so a business must plan for all of them together.",
+      rev: []
     }
   ],
   mtq: [

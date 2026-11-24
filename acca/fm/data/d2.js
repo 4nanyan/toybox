@@ -66,7 +66,7 @@
         { h: "Tax-allowable depreciation", t: "Tax rules give **tax-allowable depreciation (TAD)**, often 25% a year on a **reducing balance**, in place of accounting depreciation. TAD is not cash: its value is the **tax it saves**, TAD x tax rate." },
         { h: "Reducing balance", t: "Each year's TAD = 25% of the **tax written-down value** at the start of the year. On $80,000: $20,000, then $15,000, then $11,250." },
         { h: "Balancing allowance", t: "In the year the asset is sold, **written-down value less sale proceeds** is a **balancing allowance**, which saves tax. If proceeds exceed the written-down value, the difference is a **balancing charge**, which is taxed." },
-        { h: "Total TAD", t: "Over the asset's life, TAD plus the balancing adjustment always add up to **cost less sale proceeds**." },
+        { h: "Total TAD", t: "Over the asset's life, TAD plus the balancing adjustment always add up to **cost less sale proceeds**. A **100% first-year allowance** (or an initial allowance) gives the whole cost, or a set share, in year 1." },
         { h: "Timing", t: "Read the question: tax may be paid in the **same year** or **one year in arrears**. With arrears, each year's tax and TAD saving move one year later, often one year beyond the project's end." },
         { h: "What is not taxed", t: "**Working capital** movements and the asset's cost and sale proceeds are not taxed directly; they enter tax only through TAD and the balancing adjustment." },
         { h: "Losses", t: "A project's tax loss is assumed to be set against the company's other profits, so it gives a **tax saving** in the same way as TAD." }
@@ -104,7 +104,8 @@
         { wrong: "Deduct TAD as a cash outflow.", right: "TAD is not cash; only the tax it saves is a cash flow." },
         { wrong: "Use accounting depreciation for tax.", right: "Use the tax rules' TAD, usually 25% reducing balance." },
         { wrong: "Claim TAD in the year of sale as well.", right: "In the final year the balancing adjustment replaces the TAD." },
-        { wrong: "Tax in arrears ends with the project.", right: "The last tax payment or saving falls one year after the project ends." }
+        { wrong: "Tax in arrears ends with the project.", right: "The last tax payment or saving falls one year after the project ends." },
+        { wrong: "A 100% first-year allowance is spread over the life.", right: "The whole cost is allowed in the first year (saving cost x tax rate then); the written-down value is nil, so any sale proceeds are a balancing charge, taxed." }
       ],
       check: {
         q: "A company claims tax-allowable depreciation of $40,000 in a year. Tax is 25%. What is the tax saved?",
@@ -714,6 +715,48 @@
       ],
       why: "Each source's after-tax cost is weighted by its market value; only debt is reduced for tax.",
       rev: ["solve", "fact"]
+    },
+    {
+      id: "d2b-16", o: "d2b", type: "mc", marks: 2, diff: 2,
+      stem: "Corrin Co buys equipment for $400,000 at the start of a project. Under a government incentive the equipment qualifies for a 100% first-year allowance instead of the usual 25% reducing-balance allowance. The allowance is claimed for year 1, and tax at 25% is paid one year after the end of the year it relates to. What tax saving does the allowance give, and when?",
+      options: [
+        "$100,000 in year 1",
+        "$100,000 in year 2",
+        "$25,000 in year 2",
+        "$400,000 in year 2"
+      ],
+      answer: 1,
+      wrong: { 0: "Tax is paid one year in arrears, so the saving from the year 1 allowance arises in year 2.", 2: "This applies the usual 25% allowance ($100,000) before the tax rate; the 100% allowance gives the whole cost.", 3: "The allowance is $400,000, but the cash saved is the allowance x 25%." },
+      why: "A 100% first-year allowance gives the whole cost as an allowance in the first year: $400,000 x 25% = $100,000 of tax saved, received one year later, in year 2. No further allowances arise in later years.",
+      rev: []
+    },
+    {
+      id: "d2b-17", o: "d2b", type: "mc", marks: 2, diff: 3,
+      stem: "Melrose Co bought a machine for $240,000 at the start of a four-year project and claimed a 100% first-year allowance on it for year 1. At the end of year 4 the machine will be sold for $30,000. Tax is 25%, paid one year in arrears. What is the tax effect of the sale?",
+      options: [
+        "Tax saved of $7,500 in year 5",
+        "No tax effect, as the full cost was allowed in year 1",
+        "Tax payable of $30,000 in year 5",
+        "Tax payable of $7,500 in year 5"
+      ],
+      answer: 3,
+      wrong: { 0: "Proceeds above the tax written-down value give a balancing charge, which is taxed, not an allowance.", 1: "The written-down value is nil, so the $30,000 of proceeds is a balancing charge.", 2: "The balancing charge is $30,000; the tax on it is 25% of that." },
+      why: "After a 100% allowance the tax written-down value is nil. Proceeds of $30,000 give a balancing charge of $30,000, taxed at 25%: $7,500 payable in year 5. Allowances over the life still equal cost less proceeds, $210,000.",
+      rev: []
+    },
+    {
+      id: "d2b-18", o: "d2b", type: "match", marks: 2, diff: 2,
+      stem: "Petra is checking the tax workings in an NPV prepared for Ashby Co, which pays tax at 25% one year in arrears and claims 25% reducing-balance tax-allowable depreciation on a $160,000 machine bought at year 0 and sold for $20,000 at the end of year 4. Is each statement about the workings true or false?",
+      rows: [
+        "The allowance for year 2 is $30,000",
+        "The tax saved by the year 1 allowance arises in year 2",
+        "Total allowances over the four years are $140,000",
+        "The last tax cash flow of the project falls in year 5"
+      ],
+      cols: ["True", "False"],
+      answer: [0, 0, 0, 0],
+      why: "All are true. Year 1 allowance $40,000, year 2 25% x $120,000 = $30,000. Arrears move each saving a year later, so the last falls in year 5. Allowances plus the balancing allowance equal cost less proceeds: $140,000.",
+      rev: []
     }
   ],
   mtq: [
@@ -785,6 +828,72 @@
         }
       ],
       rev: ["solve", "fact"]
+    },
+    {
+      id: "mtq-d2-02", area: "d", o: ["d1a", "d2a", "d2b", "d2c"],
+      scenario: "Wexcombe Co is appraising a three-year project to make garden robots. The project accountant, Hamid, has given the board the profit forecast below, in money (nominal) terms. The equipment would cost $600,000 at the start of year 1 and be sold for $60,000 at the end of year 3; the forecast depreciates it on a straight-line basis. The head office charge is a share of existing costs that will not change in total. Under a new government scheme the equipment qualifies for a 100% first-year allowance, claimed for year 1, instead of the usual 25% reducing-balance allowance. Tax on operating cash flows is 25%, paid one year after the year to which it relates. Wexcombe's money cost of capital after tax is 10%; discount factors at 10% are 0.909, 0.826, 0.751 and 0.683 for years 1 to 4. A director has asked why the appraisal does not simply discount Hamid's profit figures.",
+      table: { caption: "Wexcombe Co: profit forecast ($'000)", head: ["Item", "Year 1", "Year 2", "Year 3"], rows: [["Revenue", 500, 560, 620], ["Cash operating costs", "(220)", "(240)", "(260)"], ["Depreciation", "(180)", "(180)", "(180)"], ["Head office charge", "(30)", "(30)", "(30)"], ["Profit before tax", 70, 110, 150]] },
+      items: [
+        {
+          id: "mtq-d2-02-1", type: "mc", marks: 2, diff: 1,
+          stem: "What is the project's relevant operating cash flow before tax for year 1?",
+          options: ["$70,000", "$250,000", "$100,000", "$280,000"],
+          answer: 3,
+          wrong: { 0: "This is the forecast profit, after two charges that are not incremental cash flows.", 1: "This adds back depreciation but not the head office charge, which does not change in total.", 2: "This adds back the head office charge but not depreciation, which is not cash." },
+          why: "Profit $70,000 + depreciation $180,000 + head office charge $30,000 = $280,000, the same as revenue less cash operating costs ($500,000 - $220,000).",
+          rev: []
+        },
+        {
+          id: "mtq-d2-02-2", type: "mc", marks: 2, diff: 2,
+          stem: "What tax saving does the 100% first-year allowance give, and when does it arise?",
+          options: [
+            "$150,000 in year 1",
+            "$150,000 in year 2",
+            "$37,500 in year 2",
+            "$600,000 in year 2"
+          ],
+          answer: 1,
+          wrong: { 0: "Tax is paid one year in arrears, so the saving from the year 1 allowance comes in year 2.", 2: "This is the saving from the usual 25% allowance ($150,000 x 25%); the scheme allows the whole cost.", 3: "This is the allowance itself; the cash saved is the allowance x 25%." },
+          why: "The whole $600,000 is allowed for year 1, saving $600,000 x 25% = $150,000 of tax, received in year 2 because tax is paid a year in arrears.",
+          rev: []
+        },
+        {
+          id: "mtq-d2-02-3", type: "num", marks: 2, diff: 3,
+          stem: "What is the present value of the tax effect of selling the equipment for $60,000 at the end of year 3? Give your answer to the nearest $ (the size only; it is a cost).",
+          answer: { value: 10245, dp: 0, unit: "$" },
+          steps: [
+            "After the 100% allowance the tax written-down value is nil, so the $60,000 proceeds are a balancing charge.",
+            "Tax on it = $60,000 x 25% = $15,000, paid in year 4.",
+            "Present value = $15,000 x 0.683 = $10,245."
+          ],
+          why: "Proceeds above the written-down value are a balancing charge, taxed like profit; with tax a year in arrears the year 3 charge is paid in year 4 and discounted with the year 4 factor.",
+          rev: []
+        },
+        {
+          id: "mtq-d2-02-4", type: "match", marks: 2, diff: 2,
+          stem: "The director asks how inflation should be handled in the appraisal. Is each statement true or false?",
+          rows: [
+            "Discounting money cash flows at the money cost of capital is a valid approach",
+            "Real cash flows may be discounted at the money cost of capital",
+            "Tax savings on allowances do not rise with inflation, so the money approach suits a project with tax",
+            "The money rate i and real rate r are linked by (1 + i) = (1 + r)(1 + h)"
+          ],
+          cols: ["True", "False"],
+          answer: [0, 1, 0, 0],
+          why: "Money flows go with the money rate and real flows with the real rate; mixing them is wrong. Fisher links the rates. Tax savings are fixed in money terms, so with tax the money approach is simpler.",
+          rev: []
+        },
+        {
+          id: "mtq-d2-02-5", type: "mc", marks: 2, diff: 2,
+          stem: "What is the present value of the tax payable on the operating cash flow of year 2?",
+          options: ["$66,080", "$20,653", "$60,080", "$180,240"],
+          answer: 2,
+          wrong: { 0: "This discounts the tax with the year 2 factor; paid a year in arrears, it falls in year 3.", 1: "This taxes the profit of $110,000; tax is on the operating cash flow, with allowances shown separately.", 3: "This is the PV of the cash flow after tax, not of the tax." },
+          why: "Year 2 operating cash flow = $560,000 - $240,000 = $320,000. Tax = $320,000 x 25% = $80,000, paid in year 3: $80,000 x 0.751 = $60,080.",
+          rev: []
+        }
+      ],
+      rev: []
     }
   ],
   cr: [

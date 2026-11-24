@@ -1004,6 +1004,15 @@
       wrong: { 0: "This is simple payback ($100,000 ÷ $30,000), with no discounting.", 1: "This discounts at 10%, leaving out the risk premium.", 3: "This rounds up to the end of the year in which payback happens instead of taking the fraction of year 5." },
       why: "At 14% the cumulative PV by year 4 is $26,310 + $23,070 + $20,250 + $17,760 = $87,390. Year 5 adds $15,570; $12,610 ÷ $15,570 = 0.81, so 4.8 years.",
       rev: ["solve", "fact"]
+    },
+    {
+      id: "d3b-16", o: "d3b", type: "mc", marks: 2, diff: 2,
+      stem: "Farrant Co has appraised a five-year project at its cost of capital. The present values of its cash flows are: sales revenue $1,400,000, variable costs $700,000, fixed costs $210,000 and initial investment $406,000, giving an NPV of $84,000. By what percentage could the sales volume fall before the project's NPV fell to zero, with selling price and costs per unit unchanged?",
+      options: ["6.0%", "12.0%", "40.0%", "20.7%"],
+      answer: 1,
+      wrong: { 0: "This divides by the PV of sales revenue: that is the sensitivity to selling price, since a lower price does not cut variable costs.", 2: "This is the sensitivity to fixed costs ($84,000 ÷ $210,000).", 3: "This is the sensitivity to the initial investment ($84,000 ÷ $406,000)." },
+      why: "A fall in volume cuts revenue and variable costs together, so it acts on the PV of contribution: $1,400,000 - $700,000 = $700,000. Sensitivity = NPV ÷ PV of contribution = $84,000 ÷ $700,000 = 12.0%.",
+      rev: []
     }
   ],
   mtq: [

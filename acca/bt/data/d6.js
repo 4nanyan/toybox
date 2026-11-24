@@ -321,6 +321,20 @@
       wrong: { 1: "Upward appraisal uses only the views of subordinates; here peers, the manager and clients also take part.", 3: "In problem solving the manager gives no verdict and goals are agreed jointly.", 4: "Eilidh does not assess her own performance in the case." },
       why: "Views from the manager, peers, subordinates and clients make 360-degree appraisal, the source of the assessment. A manager who fixes the rating and persuades the employee to accept his plan uses tell and sell.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "d6a-24", o: "d6a", type: "mr", marks: 2, diff: 2,
+      stem: "At Kestrel Logistics, Petra's manager meets her once a year, fills in a form rating her from 1 to 5 on six headings and hands her a copy. Petra is not asked for her own view, no targets are agreed and nothing is followed up until the next year's meeting. Which TWO of the following changes would most improve this appraisal process?",
+      options: [
+        "Change the rating scale from 1-5 to 1-10",
+        "Ask Petra to assess her own performance before the meeting",
+        "Agree targets and a development plan, and review them during the year",
+        "Hold the review without Petra and send her only the overall score"
+      ],
+      answer: [1, 2],
+      wrong: { 0: "A finer scale changes the form, not the process; Petra still has no say and no follow-up.", 3: "Excluding Petra makes the appraisal less participative and less useful, not more." },
+      why: "An effective appraisal is a two-way process: self-appraisal gives the appraisee a voice, and agreed targets with follow-up during the year turn the review into action.",
+      rev: []
     }
   ],
   mtq: [

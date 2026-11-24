@@ -1322,6 +1322,48 @@
       ],
       why: "The nominal value is over £5,000, so the accrued income scheme applies: on a cum interest sale the seller is taxed on interest built up to the date of sale.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "b4e-16", o: "b4e", type: "num", marks: 2, diff: 2,
+      stem: "Aurelio Fontaine is a director of Ravensby Ltd, with a salary of £180,000 for 2025/26 taxed under PAYE. He also received dividends of £20,500 from his shares in quoted companies. He has no other income and makes no pension contributions or gift aid donations. How much income tax is charged on his dividends for 2025/26? Give your answer to the nearest £.",
+      answer: { value: 7870, dp: 0, unit: "£" },
+      steps: ["His taxable non-savings income alone is above £125,140 (no personal allowance), so all his dividends fall in the additional rate band.", "First £500 at 0% (dividend nil rate band).", "£20,000 x 39.35% = £7,870."],
+      why: "Every taxpayer has the £500 dividend nil rate band; dividends above it in the additional rate band are taxed at 39.35%.",
+      rev: []
+    },
+    {
+      id: "b4e-17", o: "b4e", type: "mc", marks: 2, diff: 3,
+      stem: "Bethan Rhys is a self-employed engineer with trading profit of £112,640 for 2025/26 and dividends of £24,500. She has no other income and makes no pension contributions or gift aid donations, so her personal allowance is reduced to nil. How much income tax is charged on her dividends for 2025/26?",
+      options: ["£8,772", "£8,100", "£9,444", "£8,941"],
+      answer: 0,
+      wrong: {
+        "1": "This taxes all £24,000 above the nil rate band at 33.75%, ignoring the additional rate above £125,140.",
+        "2": "This taxes all £24,000 at 39.35%, ignoring the higher rate band left after her trading profit.",
+        "3": "This leaves out the £500 dividend nil rate band."
+      },
+      why: "From £112,640: £500 at 0% to £113,140; £12,000 to £125,140 at 33.75% = £4,050; the last £12,000 at 39.35% = £4,722. Total £8,772.",
+      rev: []
+    },
+    {
+      id: "b4e-18", o: "b4e", type: "mr", marks: 2, diff: 2,
+      stem: "Rafferty Coyle's taxable income for 2025/26 is £160,000, of which £2,000 is bank interest and £3,000 is dividends; the rest is employment income. He makes no gift aid donations or pension contributions. Which TWO statements about the tax on his savings and dividend income are correct?",
+      options: ["£500 of his bank interest is taxed at 0%", "All of his bank interest is taxed at 45%", "His dividends above £500 are taxed at 33.75%", "£500 of his dividends is taxed at 0%"],
+      answer: [1, 3],
+      wrong: {
+        "0": "An additional rate taxpayer has no savings income nil rate band.",
+        "2": "Above £125,140 dividends are taxed at 39.35%."
+      },
+      why: "His employment income alone takes him above £125,140: no savings nil rate band, so interest at 45%; the £500 dividend nil rate band applies to everyone, the rest at 39.35%.",
+      rev: []
+    },
+    {
+      id: "b4e-19", o: "b4e", type: "match", marks: 2, diff: 2,
+      stem: "Gideon Asher has taxable income of £150,000 for 2025/26, mostly salary, with some bank interest and dividends. He makes no pension contributions or gift aid donations. Are these statements about his 2025/26 income tax true or false?",
+      rows: ["He has no savings income nil rate band.", "He has a dividend nil rate band of £500.", "Dividends above his nil rate band are taxed at 39.35%.", "He has no personal allowance."],
+      cols: ["True", "False"],
+      answer: [0, 0, 0, 0],
+      why: "All true: an additional rate taxpayer gets no savings nil rate band but keeps the £500 dividend nil rate band, pays 39.35% on other dividends, and with income over £125,140 has no personal allowance.",
+      rev: []
     }
   ],
   mtq: [

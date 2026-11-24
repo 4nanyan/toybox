@@ -6,7 +6,7 @@
       tldr: 'Adjust the trial balance, then build profit down through the IFRS 18 subtotals to total comprehensive income.',
       icon: 'chart',
       points: [
-        { h: 'The layout', t: 'Revenue less cost of sales gives **gross profit**; less distribution costs and administrative expenses gives **operating profit**. Expenses are shown by function, so each depreciation charge goes to the function that uses the asset.' },
+        { h: 'The layout', t: 'Revenue less cost of sales gives **gross profit**; less distribution and administrative expenses gives **operating profit**. Expenses go by function, depreciation included; a material item, such as selling expenses, is **disaggregated**: its own line or a note.' },
         { h: 'IFRS 18 categories', t: 'Income from investments and cash deposits sits in the **investing** category, after operating profit, giving **profit before financing and income taxes**. Interest on loans, leases and the unwinding of discounts sits in **financing**.' },
         { h: 'Revenue', t: 'Revenue is what has been earned under IFRS 15. A price covering goods and later services is shared by **stand-alone selling prices**; the part for services not yet given is deferred as a contract liability.' },
         { h: 'Cost of sales', t: 'Add depreciation of production assets and write inventory down to **net realisable value** (selling price less costs to complete and sell) when that is below cost.' },
@@ -51,7 +51,8 @@
         { wrong: 'An under-provision reduces this year’s tax.', right: 'It is an extra charge this year; an over-provision is the one that reduces it.' },
         { wrong: 'Interest received belongs in operating profit.', right: 'Under IFRS 18 it is investing, shown after operating profit.' },
         { wrong: 'A revaluation gain is part of profit for the year.', right: 'It goes to other comprehensive income, unless it reverses a loss charged to profit before.' },
-        { wrong: 'Dividends paid are an expense.', right: 'They are paid to owners and shown in the statement of changes in equity.' }
+        { wrong: 'Dividends paid are an expense.', right: 'They are paid to owners and shown in the statement of changes in equity.' },
+        { wrong: 'Only the final figures earn marks.', right: 'Show each working: markers give credit for a correct method applied to your own earlier figure.' }
       ],
       check: {
         q: 'Where in the statement of profit or loss is interest on a lease liability presented under IFRS 18?',
@@ -185,7 +186,8 @@
         { h: 'Investing', t: 'Purchases and disposal proceeds of non-current assets; interest and dividends **received**. Find purchases from a working of opening and closing carrying amounts.' },
         { h: 'Financing', t: 'Share issues for cash, loans raised and repaid, the capital part of lease payments, **interest paid** and **dividends paid**.' },
         { h: 'Non-cash items', t: 'A bonus issue, a revaluation and a new lease (asset and liability arise together) move no cash; strip them out of each working.' },
-        { h: 'Missing figures', t: 'Treat each balance as an account: opening + increases − decreases = closing. The figure that makes it work is the cash flow.' }
+        { h: 'Missing figures', t: 'Treat each balance as an account: opening + increases − decreases = closing. The figure that makes it work is the cash flow.' },
+        { h: 'Leases and share issues', t: 'For a manufacturer, **lease payments** (capital and interest) are financing outflows: opening liability + new leases + interest − closing liability. **Share issue proceeds** = the rise in share capital and premium together; a bonus issue moves no cash.' }
       ],
       visual: {
         kind: 'compare', title: 'Which section each cash flow goes in',
@@ -220,7 +222,8 @@
         { wrong: 'Start from profit before tax.', right: 'Under IAS 7 as amended by IFRS 18 the indirect method starts from operating profit.' },
         { wrong: 'Interest paid may go in operating activities.', right: 'For an entity like a manufacturer or retailer it is a financing cash flow.' },
         { wrong: 'A gain on disposal is added back.', right: 'It is deducted; the whole proceeds appear in investing.' },
-        { wrong: 'A new lease is an investing outflow.', right: 'No cash moves at the start; only later payments of capital are financing outflows.' }
+        { wrong: 'A new lease is an investing outflow.', right: 'No cash moves at the start; only later payments of capital are financing outflows.' },
+        { wrong: 'Lease payments are operating, like rent.', right: 'Under IFRS 16 they repay a liability: for a manufacturer the whole payment, capital and interest, is financing.' }
       ],
       check: {
         q: 'In the indirect method, how is an increase in trade receivables treated?',

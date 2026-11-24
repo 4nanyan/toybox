@@ -8,11 +8,12 @@
       points: [
         { h: "Price first, cost second", t: "Cost-plus pricing starts from cost. **Target costing** starts from the **price customers will pay** and works back to the cost the product is allowed to have." },
         { h: "Step 1: target price", t: "Market research sets a **target price** for a product with the features customers want, often to win a planned **market share** against rivals' prices." },
-        { h: "Step 2: target profit", t: "Deduct the **required profit**: a margin on the price, a mark-up on cost, or a return on the capital invested spread over the expected units." },
+        { h: "Step 2: target profit", t: "Deduct the **required profit**: a margin on price, a mark-up on cost, or a return on capital spread over expected units. If told to use **the higher of** two, work both and deduct the larger profit." },
         { h: "Target cost", t: "**Target cost = target price − target profit.** It is the most the product may cost if the business is to make its required profit at that price." },
         { h: "Margin or mark-up", t: "A **margin** is a share of price: target cost = price × (1 − margin). A **mark-up** is a share of cost: target cost = price ÷ (1 + mark-up)." },
         { h: "The cost gap", t: "Estimate what the product would cost as currently designed. **Target cost gap = estimated cost − target cost.** The gap must be closed before the product goes ahead." },
-        { h: "Set early", t: "Most of a product's cost is **committed at the design stage**, so target costing is used **before** production starts, when design changes are still cheap." }
+        { h: "Set early", t: "Most of a product's cost is **committed at the design stage**, so target costing is used **before** production starts, when design changes are still cheap." },
+        { h: "Feed-forward control", t: "Target costing compares a **forecast** cost with the target **before** costs are incurred and changes the design until they meet: **feed-forward** control, not feedback on actual results." }
       ],
       visual: {
         kind: "flow", title: "The target costing process",
@@ -47,7 +48,9 @@
         { wrong: "Target cost is cost plus a mark-up.", right: "That is cost-plus pricing; target costing goes from price to cost." },
         { wrong: "A 25% margin and a 25% mark-up give the same target cost.", right: "Margin: price × 0.75. Mark-up: price ÷ 1.25. They differ." },
         { wrong: "Raise the price to close the gap.", right: "The price is set by the market; the gap is closed by cutting cost." },
-        { wrong: "Target costing starts once production is under way.", right: "It is used at design, when most costs are still to be committed." }
+        { wrong: "Target costing starts once production is under way.", right: "It is used at design, when most costs are still to be committed." },
+        { wrong: "Material cost = finished weight x price, even with a normal loss.", right: "Gross up the input: finished weight ÷ (1 − loss %). With a 4% loss, 2.4 kg needs 2.5 kg, not 2.4 x 1.04." },
+        { wrong: "With 'the higher of' two profit targets, use the higher target cost.", right: "Use the higher profit, which gives the lower target cost." }
       ],
       check: {
         q: "A product will sell for $200 and the firm wants a margin of 40% of price. What is the target cost?",

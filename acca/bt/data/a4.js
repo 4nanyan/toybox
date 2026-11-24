@@ -2078,7 +2078,34 @@
         3: "Point 1 is true: trade between members of a customs union is free of tariffs."
       },
       why: "A customs union is a free trade area plus a common external tariff, so members trade freely with each other but cannot set their own tariffs on outsiders.",
-      rev: ["solve", "fact"] }
+      rev: ["solve", "fact"] },
+    {
+      id: "a4d-17", o: "a4d", type: "match", marks: 2, diff: 2,
+      stem: "Is each of the following a tool of monetary policy?",
+      rows: [
+        "Changing the basic rate of income tax",
+        "Raising government spending on new roads",
+        "Changing the duty charged on fuel"
+      ],
+      cols: ["Yes", "No"],
+      answer: [1, 1, 1],
+      why: "None is monetary policy. Taxes, duties and government spending are tools of fiscal policy. Monetary policy works through interest rates, the money supply and, in some countries, the exchange rate.",
+      rev: []
+    },
+    {
+      id: "a4e-18", o: "a4e", type: "mr", marks: 2, diff: 2,
+      stem: "Which TWO of the following are likely to lose when inflation turns out higher than expected?",
+      options: [
+        "People living on a fixed money pension",
+        "Borrowers repaying fixed-rate loans",
+        "Firms holding stocks of goods bought before prices rose",
+        "Savers whose interest rate is below the inflation rate"
+      ],
+      answer: [0, 3],
+      wrong: { 1: "Borrowers gain: they repay with money that buys less than when they borrowed.", 2: "Firms holding stocks gain, as the goods can be sold at the new, higher prices." },
+      why: "Unexpected inflation cuts the real value of fixed money incomes and of savings earning less than inflation. It redistributes towards debtors and holders of real assets such as stocks of goods.",
+      rev: []
+    }
   ],
 
   mtq: [

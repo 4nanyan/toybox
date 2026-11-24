@@ -748,6 +748,33 @@
       wrong: { 0: "Account 40217 exists, so an existence check passes it.", 1: "The number has the right format, so a format check passes it.", 2: "Quantity and price were within range, so a range check passes it." },
       why: "Validation checks only that data is reasonable and follows the rules; a valid but wrong code passes. Verification compares the input with its source document, so it catches the wrong account.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "c6e-17", o: "c6e", type: "match", marks: 2, diff: 2,
+      stem: "Is each of the following an application control?",
+      rows: [
+        "Backing up all files each night and keeping the copies off site",
+        "Fitting smoke detectors and fire extinguishers in the server room",
+        "Making every new program pass a test plan before it goes live"
+      ],
+      cols: ["Yes", "No"],
+      answer: [1, 1, 1],
+      why: "None is an application control. All three are general controls, which cover the whole IT environment: back-up, physical protection and systems development. Application controls work inside one application, such as input checks, batch totals and edit checks.",
+      rev: []
+    },
+    {
+      id: "c6c-18", o: "c6c", type: "mr", marks: 2, diff: 2,
+      stem: "At Lindqvist Supplies, Omar orders goods from suppliers, records their invoices in the purchase ledger and signs the payment cheques. The finance director has found several suppliers on the ledger that cannot be traced to any real business. Which TWO of the following controls would best reduce the risk this shows?",
+      options: [
+        "Give ordering, recording and payment to different people",
+        "Ask Omar to keep a personal log of every payment he signs",
+        "Raise the limit on payments Omar may approve on his own",
+        "Require a second signatory, not Omar, on every payment"
+      ],
+      answer: [0, 3],
+      wrong: { 1: "A log kept by Omar himself is not an independent check; a fraudster records what he likes.", 2: "A higher limit gives Omar more scope to pay fictitious suppliers, increasing the risk." },
+      why: "The risk is fictitious suppliers paid by one person who controls the whole cycle. Segregation of duties and independent authorisation of payments are the controls that break that control.",
+      rev: []
     }
   ],
   mtq: [

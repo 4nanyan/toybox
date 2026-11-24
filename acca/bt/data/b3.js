@@ -771,6 +771,19 @@
       wrong: { 0: "The case is about how staff treat those above them, not about loyalty to self or group.", 1: "Nothing in the case concerns comfort with ambiguity or a need for rules.", 2: "Nothing concerns competitiveness against caring or quality of life." },
       why: "Power distance is how far people accept unequal power. Titles, unquestioned decisions and unease at commenting before seniors show high power distance in Country Y; Country X is low.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "b3c-23", o: "b3c", type: "match", marks: 2, diff: 2,
+      stem: "According to Hofstede, are the following statements true or false?",
+      rows: [
+        "Power distance is how far people prefer rules and clearly structured situations",
+        "Individualism is how far a society accepts that power is unequally spread",
+        "Uncertainty avoidance is how far people look after themselves rather than the group"
+      ],
+      cols: ["True", "False"],
+      answer: [1, 1, 1],
+      why: "All three are false: each describes a different dimension. Power distance is acceptance of unequal power; uncertainty avoidance is the preference for rules and structure; individualism is looking after oneself rather than the group.",
+      rev: []
     }
   ],
   mtq: [

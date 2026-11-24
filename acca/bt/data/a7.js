@@ -663,6 +663,20 @@
       answer: [0, 1, 1, 0],
       why: "MIS reports summarise transaction data. An EIS gives senior managers summarised internal and external data, not detail. A DSS models options but the manager decides. An expert system applies stored specialist rules.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "a7b-17", o: "a7b", type: "mr", marks: 2, diff: 2,
+      stem: "Palmyra Insurance has brought in a system that lets customers make claims online, and claims handlers now approve most claims on screen. As a result it has removed two layers of middle managers who used to check claim files and pass them up the line. It has also handed its IT help desk to a specialist firm under a five-year contract; the help desk staff still work in Palmyra's home city. Which TWO of the following changes has Palmyra made?",
+      options: [
+        "Centralisation",
+        "Delayering",
+        "Offshoring",
+        "Outsourcing"
+      ],
+      answer: [1, 3],
+      wrong: { 0: "Centralisation keeps decisions at the top; here handlers approve claims themselves, if anything pushing decisions down.", 2: "Offshoring moves work to another country; the help desk stays in the home city." },
+      why: "Removing layers of management between the top and the front line is delayering. Contracting an outside firm to run an activity, here the help desk, is outsourcing.",
+      rev: []
     }
   ],
   mtq: [

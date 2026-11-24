@@ -1220,6 +1220,35 @@
       wrong: { 0: "Instant payments speed up receipts; they do not lengthen customers' credit.", 1: "Every business still needs some cash balance for its payments.", 3: "Payment technology does not make suppliers pay interest." },
       why: "Instant payments remove delays in posting and clearing cheques, so cash arrives earlier and the company needs less finance for working capital.",
       rev: ["solve", "fact"]
+    },
+    {
+      id: "b2b-15", o: "b2b", type: "mr", marks: 2, diff: 2,
+      stem: "Juno runs a small furniture business and needs a five-year loan of $200,000. A friend suggests she ask hundreds of local savers to lend to her directly instead of going to a bank. Juno's adviser explains why most firms use a financial intermediary such as a bank. Which TWO of the following are NOT roles of a financial intermediary?",
+      options: [
+        "Pooling many small deposits into larger loans",
+        "Lending for long periods while savers deposit for short ones",
+        "Setting the central bank's policy interest rate",
+        "Spreading the risk of default over many borrowers",
+        "Guaranteeing borrowers a fixed rate whatever the market does"
+      ],
+      answer: [2, 4],
+      wrong: { 0: "Aggregation is a key role: banks gather small sums into loans of the size borrowers need.", 1: "Maturity transformation is a key role: savers can withdraw while the bank lends long.", 3: "Risk pooling is a key role: one default hurts the bank's large portfolio far less than it would hurt one saver." },
+      why: "Intermediaries such as banks aggregate funds, transform maturities, pool risk and cut the costs of finding and checking borrowers. The policy rate is set by the central bank, and the terms intermediaries offer move with the market.",
+      rev: []
+    },
+    {
+      id: "b2d-15", o: "b2d", type: "mc", marks: 2, diff: 2,
+      stem: "Rhosmere Co's pension fund trustees are reviewing four investments, all issued by large, established bodies: Treasury bills issued by the government, loan notes of a listed company secured on its property, preference shares of the same company, and that company's ordinary shares. Which of the following lists them in order of the return investors expect, from lowest to highest?",
+      options: [
+        "Treasury bills, ordinary shares, preference shares, secured loan notes",
+        "Secured loan notes, Treasury bills, preference shares, ordinary shares",
+        "Treasury bills, preference shares, secured loan notes, ordinary shares",
+        "Treasury bills, secured loan notes, preference shares, ordinary shares"
+      ],
+      answer: 3,
+      wrong: { 0: "This reverses the company's securities: ordinary shares carry the most risk, so investors want the highest return from them.", 1: "Government Treasury bills carry less risk than any company's debt, so they offer the lowest return.", 2: "Secured loan notes rank before preference shares for interest and on a winding up, so they are less risky and expect less." },
+      why: "Expected return rises with risk. Short-term government debt is close to risk-free; secured debt is paid first and has security; preference shares rank after debt; ordinary shares rank last and have the most variable returns.",
+      rev: []
     }
   ],
   mtq: [

@@ -13,7 +13,9 @@
         { h: "Opening year", t: "The first tax year taxes profits from the **day trading starts to the next 5 April**, apportioned from the first period of account by months." },
         { h: "Closing year", t: "The final tax year taxes profits from **6 April to the date trading stops**. Each period's profit is taxed once: there are no overlap profits." },
         { h: "The cash basis", t: "The **default** for sole traders and partnerships of individuals: income is taxed when **received** and expenses deducted when **paid**. Plant (not cars) is deducted when paid, instead of capital allowances." },
-        { h: "The accruals basis", t: "A trader may **elect** for the accruals basis: income when earned and expenses when incurred, as in normal accounts, with capital allowances. Companies and LLPs always use accruals." }
+        { h: "The accruals basis", t: "A trader may **elect** for the accruals basis: income when earned and expenses when incurred, as in normal accounts, with capital allowances. Companies and LLPs always use accruals." },
+        { h: "Transition profits", t: "Extra profits from the 2023/24 change of basis are taxed **one fifth a year, 2023/24 to 2027/28**, as a **separate line** of trading income. They count for the **personal allowance** taper and class 4 NIC." },
+        { h: "Provisional figures", t: "If later accounts are not ready by the filing date, the return uses **provisional figures** and is **amended** once they are final, within 12 months of the filing date (2025/26: by 31 January 2028)." }
       ],
       visual: {
         kind: "compare", title: "Which profits fall in 2025/26",
@@ -45,7 +47,8 @@
         { wrong: "Tax the accounts that end in the tax year.", right: "That was the old current year basis; now the tax year's own profits are taxed, apportioned from accounts." },
         { wrong: "A 31 March year end needs apportioning.", right: "Accounts to 31 March are treated as ending on 5 April, so they match the tax year." },
         { wrong: "Under the cash basis plant gets capital allowances.", right: "Plant other than cars is deducted when paid; only cars get capital allowances." },
-        { wrong: "The cash basis must be elected.", right: "It is the default; it is the accruals basis that must be elected." }
+        { wrong: "The cash basis must be elected.", right: "It is the default; it is the accruals basis that must be elected." },
+        { wrong: "Leave out transition profits: they belong to 2023/24.", right: "They are spread over 2023/24 to 2027/28: add one fifth to the trading profit of 2025/26, as examiners keep finding candidates forget." }
       ],
       check: {
         q: "Accounts end on 31 December. What share of the year to 31 December 2025 falls in 2025/26?",
@@ -151,7 +154,8 @@
         { wrong: "Depreciation is allowed if it is straight-line.", right: "Depreciation is always added back; capital allowances replace it." },
         { wrong: "All entertaining is disallowed.", right: "Entertaining staff is allowed; entertaining customers is not." },
         { wrong: "Add back the cost of goods taken.", right: "Goods taken are treated as sold at selling price; with no entry, add back the selling price." },
-        { wrong: "Wages paid to the owner's spouse are disallowed.", right: "They are allowed if the pay is reasonable for work done in the business." }
+        { wrong: "Wages paid to the owner's spouse are disallowed.", right: "They are allowed if the pay is reasonable for work done in the business." },
+        { wrong: "In Section C, list only the items you adjust.", right: "List every item, showing 0 for those needing no adjustment, in one column with deductions as negatives: marks are given for the zeros too." }
       ],
       check: {
         q: "How is depreciation treated in the adjustment of profit?",
@@ -206,7 +210,9 @@
         { wrong: "AIA can be claimed on a car.", right: "Cars never get AIA; they go to a pool or, if new zero emission, get a 100% first-year allowance." },
         { wrong: "Deduct sale proceeds even if above cost.", right: "Deduct the lower of proceeds and original cost." },
         { wrong: "An employee's private use cuts allowances.", right: "Only the owner's private use restricts allowances." },
-        { wrong: "A balancing allowance arises on the main pool every year.", right: "A pool gives a balancing allowance only when the trade ceases." }
+        { wrong: "A balancing allowance arises on the main pool every year.", right: "A pool gives a balancing allowance only when the trade ceases." },
+        { wrong: "In a short first period, scale only for private use.", right: "Scale the WDA by months (e.g. x 8/12) and then take the business share (e.g. x 80%): both cuts apply." },
+        { wrong: "An expense line holds only revenue items.", right: "Look inside repairs and similar lines: new plant there, such as moveable partitions, is added back and gets capital allowances." }
       ],
       check: {
         q: "What is the writing down allowance on the main pool for a 12-month period?",
@@ -1853,6 +1859,183 @@
       wrong: { 0: "This gives a full year's salary in the last 3 months.", 1: "This leaves out the salary in the last 3 months.", 2: "This shares the whole year equally." },
       why: "April to December: £45,000 shared equally, Thane £22,500. January to March: £15,000; salary £8,000 x 3/12 = £2,000; rest £13,000 x 1/4 = £3,250. Thane = £27,750.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "b3a-16", o: "b3a", type: "num", marks: 2, diff: 2,
+      stem: "Leontyne Abara has run a joinery business for many years and makes up accounts to 30 June. Her tax-adjusted trading profits are £64,000 for the year ended 30 June 2025 and £72,000 for the year ended 30 June 2026. When the basis of assessment changed in 2023/24 she had transition profits of £18,000 in total, which are being taxed in the normal way. What is the total of her trading profit and transition profit taxable in 2025/26? Give your answer to the nearest £.",
+      answer: { value: 73600, dp: 0, unit: "£" },
+      steps: ["April to June 2025 (3 months) from the year to 30 June 2025: 3/12 x £64,000 = £16,000.", "July 2025 to March 2026 (9 months) from the year to 30 June 2026: 9/12 x £72,000 = £54,000.", "Trading profit for 2025/26 = £70,000.", "Transition profit for 2025/26 = £18,000 / 5 = £3,600; total £73,600."],
+      why: "Under the tax year basis the profits of 6 April 2025 to 5 April 2026 are apportioned from the two sets of accounts, and one fifth of the transition profits is added as a separate line.",
+      rev: []
+    },
+    {
+      id: "b3a-17", o: "b3a", type: "mc", marks: 2, diff: 2,
+      stem: "Corwin Tally, a self-employed electrician, makes up accounts to 31 December. His tax-adjusted trading profits are £52,000 for the year ended 31 December 2025 and £60,000 for the year ended 31 December 2026. His transition profits, worked out in 2023/24, total £40,000 and are spread in the normal way. What is the total trading income (trading profit plus transition profit) taxable on Corwin for 2025/26?",
+      options: ["£60,000", "£62,000", "£54,000", "£94,000"],
+      answer: 1,
+      wrong: {
+        "0": "This takes the accounts ending in the tax year (£52,000), the old current year basis, before adding £8,000.",
+        "2": "This is the trading profit alone; the £8,000 of transition profit for 2025/26 is left out.",
+        "3": "This adds all £40,000 of transition profit instead of one fifth."
+      },
+      why: "9/12 x £52,000 + 3/12 x £60,000 = £54,000, plus one fifth of the transition profits, £8,000: £62,000.",
+      rev: []
+    },
+    {
+      id: "b3a-18", o: "b3a", type: "num", marks: 2, diff: 3,
+      stem: "Philippa Nwosu is a self-employed management consultant. Her trading profit for 2025/26 is £96,000. Her transition profits of £35,000 in total are being taxed over the normal five tax years. She has no other income and makes no pension contributions or gift aid donations. What is Philippa's income tax liability for 2025/26? Give your answer to the nearest £.",
+      answer: { value: 29232, dp: 0, unit: "£" },
+      steps: ["Transition profit for 2025/26 = £35,000 / 5 = £7,000; net income = £96,000 + £7,000 = £103,000.", "Personal allowance = £12,570 - (£103,000 - £100,000) / 2 = £11,070.", "Taxable income = £103,000 - £11,070 = £91,930.", "£37,700 x 20% = £7,540; £54,230 x 40% = £21,692.", "Liability = £7,540 + £21,692 = £29,232."],
+      why: "Transition profit is a separate line of non-savings income; it counts in adjusted net income, so it tapers the personal allowance.",
+      rev: []
+    },
+    {
+      id: "b3a-19", o: "b3a", type: "mr", marks: 2, diff: 2,
+      stem: "Bartholomew Quist, a sole trader with a 31 August year end, has transition profits from the change to the tax year basis in 2023/24. Which TWO statements about his transition profits are correct?",
+      options: ["They are taxed as a separate line of income in each of 2023/24 to 2027/28", "They are taxed as savings income", "They count as income when his personal allowance taper is worked out", "They are not subject to class 4 NIC"],
+      answer: [0, 2],
+      wrong: {
+        "1": "They are trading income, so non-savings income.",
+        "3": "For 2025/26 to 2027/28 the profits charged to class 4 NIC include the transition profit."
+      },
+      why: "Transition profits are spread over five tax years, 2023/24 to 2027/28, as a separate line of non-savings income, so they affect the personal allowance.",
+      rev: []
+    },
+    {
+      id: "b3a-20", o: "b3a", type: "mc", marks: 2, diff: 1,
+      stem: "Unless an election is made, transition profits are taxed in equal shares over ________. Which words correctly complete this sentence?",
+      options: ["the three tax years 2023/24 to 2025/26", "the five tax years 2024/25 to 2028/29", "the five tax years 2023/24 to 2027/28", "the four tax years 2024/25 to 2027/28"],
+      answer: 2,
+      wrong: {
+        "0": "The spread is five years, not three.",
+        "1": "The spread starts in 2023/24, the transitional year itself.",
+        "3": "2023/24 takes one of the five shares, so there are five years."
+      },
+      why: "Transition profits are spread equally over the five tax years starting with 2023/24: 2023/24 to 2027/28.",
+      rev: []
+    },
+    {
+      id: "b3a-21", o: "b3a", type: "mc", marks: 2, diff: 2,
+      stem: "Eluned Parry has traded as a florist since 2012 with accounts to 30 April. Her transition profits arising from the change of basis total £30,000, and she has made no election to change how they are taxed. She continues to trade. After her 2025/26 tax return has been filed, how much of the £30,000 is still to be taxed in later tax years?",
+      options: ["£18,000", "£6,000", "£24,000", "£12,000"],
+      answer: 3,
+      wrong: {
+        "0": "This is the amount already taxed (2023/24, 2024/25 and 2025/26), not what remains.",
+        "1": "This is one year's share; two years remain, 2026/27 and 2027/28.",
+        "2": "This treats 2025/26 as the first year of the spread instead of the third."
+      },
+      why: "£6,000 a year is taxed in 2023/24, 2024/25 and 2025/26 (£18,000). £12,000 remains for 2026/27 and 2027/28.",
+      rev: []
+    },
+    {
+      id: "b3a-22", o: "b3a", type: "match", marks: 2, diff: 2,
+      stem: "Florian Weiss tells his adviser what he believes about the transition profits of his sole trade. Are his statements true or false?",
+      rows: ["Transition profits are taxed at the dividend rates.", "Transition profits are ignored when my personal allowance is tapered.", "Transition profits escape class 4 NIC.", "All my transition profits were taxed in 2023/24."],
+      cols: ["True", "False"],
+      answer: [1, 1, 1, 1],
+      why: "All four are false: transition profits are non-savings income, spread over 2023/24 to 2027/28; they count for the personal allowance taper and are included in the profits charged to class 4 NIC.",
+      rev: []
+    },
+    {
+      id: "b3a-23", o: "b3a", type: "num", marks: 2, diff: 2,
+      stem: "Rosalind Fenwick left her job and started trading as a dog groomer on 1 September 2025. She made up her first accounts for the eight months to 30 April 2026, with a tax-adjusted trading profit of £44,000, and then to 30 April each year. Her profit for the year to 30 April 2027 is expected to be £81,000. What is her trading profit for 2025/26? Give your answer to the nearest £.",
+      answer: { value: 38500, dp: 0, unit: "£" },
+      steps: ["2025/26 runs from the start of trading, 1 September 2025, to 5 April 2026: 7 months.", "All 7 months fall in the first period of account, which is 8 months long.", "7/8 x £44,000 = £38,500."],
+      why: "The first tax year taxes profits from the start of trading to 5 April, apportioned by months from the first period of account, whatever its length.",
+      rev: []
+    },
+    {
+      id: "b3a-24", o: "b3a", type: "num", marks: 2, diff: 3,
+      stem: "Kasimir Lund started trading as a furniture restorer on 1 December 2025. His first accounts cover the ten months to 30 September 2026, with a tax-adjusted profit of £50,000; his profit for the year ended 30 September 2027 is £72,000. He has never had transition profits. What is his trading profit for 2026/27, his second tax year? Give your answer to the nearest £.",
+      answer: { value: 66000, dp: 0, unit: "£" },
+      steps: ["2026/27 runs from 6 April 2026 to 5 April 2027.", "April to September 2026: 6 of the 10 months of the first period: 6/10 x £50,000 = £30,000.", "October 2026 to March 2027: 6/12 x £72,000 = £36,000.", "Total = £30,000 + £36,000 = £66,000."],
+      why: "Each tax year takes its own months from whichever periods of account they fall in, apportioned by the length of each period.",
+      rev: []
+    },
+    {
+      id: "b3a-25", o: "b3a", type: "num", marks: 2, diff: 3,
+      stem: "Odette Marchal started trading on 1 February 2026 and made up her first accounts for the six months to 31 July 2026, with a tax-adjusted profit of £18,000. Her profit for the year ended 31 July 2027 is £48,000. She uses the accruals basis. What is her trading profit for 2026/27? Give your answer to the nearest £.",
+      answer: { value: 44000, dp: 0, unit: "£" },
+      steps: ["2026/27 runs from 6 April 2026 to 5 April 2027.", "April to July 2026: 4 of the 6 months of the first period: 4/6 x £18,000 = £12,000.", "August 2026 to March 2027: 8/12 x £48,000 = £32,000.", "Total = £12,000 + £32,000 = £44,000."],
+      why: "The tax year basis apportions each period of account by months; the first two months (February and March 2026) were taxed in 2025/26.",
+      rev: []
+    },
+    {
+      id: "b3a-26", o: "b3a", type: "mc", marks: 2, diff: 2,
+      stem: "Amara Dossou makes up accounts to 31 December. She wants to file her 2025/26 tax return on 20 January 2027, but the accounts for the year ended 31 December 2026, which supply three months of her 2025/26 profit, will not be finished until March 2027. What should she do?",
+      options: ["Tax only the profits of the year to 31 December 2025 in 2025/26", "Use provisional figures and amend the return when final", "Leave January to March 2026 out of 2025/26 and tax those months in 2026/27", "File after the accounts are finished, as no late filing penalty applies"],
+      answer: 1,
+      wrong: {
+        "0": "Taxing the accounts that end in the tax year was the old current year basis.",
+        "2": "The tax year basis taxes the profits of 2025/26 in 2025/26; no months are moved.",
+        "3": "The 31 January 2027 deadline still applies; late filing brings a penalty."
+      },
+      why: "Where later accounts are not ready, the return uses provisional (estimated) figures, which are amended when the final figures are known.",
+      rev: []
+    },
+    {
+      id: "b3a-27", o: "b3a", type: "mc", marks: 2, diff: 2,
+      stem: "Lachlan Byrne files his 2025/26 tax return online on 14 December 2026, using a provisional figure for the profit of his year ending 31 October 2026, as those accounts are not finished. By what date may he amend the return to replace the provisional figure with the final one?",
+      options: ["31 January 2028", "31 October 2027", "14 December 2027", "31 January 2027"],
+      answer: 0,
+      wrong: {
+        "1": "31 October is the deadline for a paper return, not for amendments.",
+        "2": "The 12 months run from the filing date of 31 January 2027, not from the day he filed.",
+        "3": "This is the filing date itself."
+      },
+      why: "A return may be amended within 12 months of the filing date: for 2025/26, by 31 January 2028.",
+      rev: []
+    },
+    {
+      id: "b3d-17", o: "b3d", type: "num", marks: 2, diff: 3,
+      stem: "Ingrid Solberg started trading as a mobile physiotherapist on 1 August 2025 and elected for the accruals basis. Her first accounts cover the eight months to 31 March 2026. On 1 August 2025 she bought a van for £21,000 and a car with CO2 emissions of 40 g/km for £18,000. She uses the car 75% for business. What are her capital allowances for the period ended 31 March 2026? Give your answer to the nearest £.",
+      answer: { value: 22620, dp: 0, unit: "£" },
+      steps: ["Van: annual investment allowance (limit £1,000,000 x 8/12, ample) = £21,000.", "Car (main pool rate, own column for private use): £18,000 x 18% x 8/12 = £2,160.", "Business share: £2,160 x 75% = £1,620.", "Total = £21,000 + £1,620 = £22,620."],
+      why: "The van gets the AIA; the car gets no AIA, its WDA is scaled by 8/12 for the short period and then cut to the business share of the owner's use.",
+      rev: []
+    },
+    {
+      id: "b3d-18", o: "b3d", type: "mc", marks: 2, diff: 3,
+      stem: "Sven Ekdahl started trading on 1 April 2025 and made up his first accounts for the nine months to 31 December 2025, using the accruals basis. On 1 April 2025 he bought a car with CO2 emissions of 70 g/km for £24,000, which he uses 60% for business. What capital allowance can he claim on the car for the period ended 31 December 2025?",
+      options: ["£864", "£648", "£1,080", "£1,944"],
+      answer: 1,
+      wrong: {
+        "0": "This leaves out the 9/12 scaling for the short period: £24,000 x 6% x 60%.",
+        "2": "This leaves out the restriction for Sven's 40% private use.",
+        "3": "This uses the 18% main pool rate; a car over 50 g/km gets 6%."
+      },
+      why: "£24,000 x 6% (special rate, over 50 g/km) x 9/12 = £1,080; business share 60% = £648.",
+      rev: []
+    },
+    {
+      id: "b3d-19", o: "b3d", type: "num", marks: 2, diff: 3,
+      stem: "Teodora Vlad started a manufacturing trade on 1 October 2025 and made up her first accounts, on the accruals basis, for the six months to 31 March 2026. In November 2025 she bought machinery for £600,000. She bought no other plant and no cars. What are her total capital allowances for the period? Give your answer to the nearest £.",
+      answer: { value: 509000, dp: 0, unit: "£" },
+      steps: ["AIA limit for a 6-month period = £1,000,000 x 6/12 = £500,000.", "Excess to the main pool = £600,000 - £500,000 = £100,000.", "WDA = £100,000 x 18% x 6/12 = £9,000.", "Total = £500,000 + £9,000 = £509,000."],
+      why: "Both the AIA limit and the WDA are scaled for a period shorter than 12 months.",
+      rev: []
+    },
+    {
+      id: "b3d-20", o: "b3d", type: "mc", marks: 2, diff: 2,
+      stem: "Jodie Amankwah's accounts for the year ended 31 March 2026 show repairs and renewals of £14,600. This includes £6,000 for moveable partitions installed to divide her new office into rooms; the rest is for redecoration and repairs to existing assets. How should the £6,000 be treated in working out her tax-adjusted trading profit, on the accruals basis?",
+      options: ["Added back, then given capital allowances as plant", "Allowed as a repair, so no adjustment is needed", "Added back and given structures and buildings allowance", "Added back, with no allowance, as part of the building"],
+      answer: 0,
+      wrong: {
+        "1": "New partitions are capital spending, not a repair of an existing asset.",
+        "2": "Moveable partitions are plant, not a structure.",
+        "3": "Moveable partitions are apparatus with which the business is carried on, so plant, not the setting."
+      },
+      why: "Capital spending inside an expense line is added back; moveable partitions are plant, so they qualify for the AIA.",
+      rev: []
+    },
+    {
+      id: "b3d-21", o: "b3d", type: "match", marks: 2, diff: 1,
+      stem: "Miriam Okafor, a sole trader on the accruals basis, bought these items for her business in 2025/26. For each, does it qualify for capital allowances on plant and machinery?",
+      rows: ["Moveable partitions for her office", "A delivery van", "A car she uses 30% privately", "Computer equipment"],
+      cols: ["Yes", "No"],
+      answer: [0, 0, 0, 0],
+      why: "All four qualify: partitions, vans and computers are plant; a car with private use by the owner qualifies too, with only the business share claimed.",
+      rev: []
     }
   ],
   mtq: [
@@ -2100,6 +2283,157 @@
         }
       ],
       rev: ['solve', 'fact']
+    },
+    {
+      id: "cr-b3-02", area: "b", o: ["b3a", "b3c", "b3d", "b5a", "b5d"],
+      scenario: "Delphine Arkwright, who is single and has always lived in the UK, left her job as a planner with Morland Homes Ltd on 31 August 2025. Her salary from 6 April to 31 August 2025 was £22,000, taxed under PAYE. On 1 September 2025 she started trading as a self-employed garden designer, and she has elected to use the accruals basis. She made up her first accounts for the eight months to 30 April 2026 and will make them up to 30 April each year; her tax-adjusted trading profit for the year ending 30 April 2027 is forecast at £75,000. Her statement of profit or loss for the first period is in the table. The motor expenses are for her own car, which she uses 25% privately; the repairs and renewals include £2,400 for moveable partitions to divide her new studio; the entertaining was for clients; and the rent and other expenses are all allowable. In July 2025, before she started trading, she paid £1,200 for advertising, which is not included in the accounts. On 1 September 2025 she bought a van for £16,500 and a car with CO2 emissions of 45 g/km for £20,000. In 2025/26 Delphine also received building society interest of £1,600 and interest of £300 on a cash ISA, and she paid £1,000 (the amount paid) to a charity under gift aid. She has no other income and makes no pension contributions.",
+      table: {
+        caption: "Delphine Arkwright: statement of profit or loss, eight months to 30 April 2026",
+        head: ["Item", "£"],
+        rows: [
+          ["Revenue", "92,400"],
+          ["Assistant's wages", "(18,600)"],
+          ["Motor expenses", "(4,800)"],
+          ["Depreciation", "(3,100)"],
+          ["Repairs and renewals", "(5,300)"],
+          ["Entertaining clients", "(650)"],
+          ["Rent and other expenses", "(9,150)"],
+          ["Net profit", "50,800"]
+        ]
+      },
+      items: [
+        {
+          id: "cr-b3-02-1", type: "fill", marks: 7, diff: 2,
+          unit: "£",
+          stem: "Calculate Delphine's tax-adjusted trading profit for the eight-month period ended 30 April 2026. Start with the net profit, enter each adjustment as a positive figure under its heading, and enter 0 for any item that needs no adjustment.",
+          lines: [
+            { t: "Net profit per accounts", v: 50800 },
+            { t: "Add back", head: true },
+            {
+              t: "Assistant's wages",
+              gap: { value: 0, dp: 0 }
+            },
+            {
+              t: "Motor expenses",
+              gap: { value: 1200, dp: 0 }
+            },
+            {
+              t: "Depreciation",
+              gap: { value: 3100, dp: 0 }
+            },
+            {
+              t: "Repairs and renewals",
+              gap: { value: 2400, dp: 0 }
+            },
+            {
+              t: "Entertaining clients",
+              gap: { value: 650, dp: 0 }
+            },
+            {
+              t: "Rent and other expenses",
+              gap: { value: 0, dp: 0 }
+            },
+            { t: "Deduct", head: true },
+            {
+              t: "Pre-trading advertising",
+              gap: { value: 1200, dp: 0 }
+            },
+            {
+              t: "Annual investment allowance",
+              gap: { value: 18900, dp: 0 }
+            },
+            {
+              t: "Writing down allowance on the car (business share)",
+              gap: { value: 1800, dp: 0 }
+            },
+            {
+              t: "Tax-adjusted trading profit",
+              gap: { value: 36250, dp: 0 },
+              total: true
+            }
+          ],
+          steps: ["Wages and rent are allowable: 0. Motor expenses: 25% private, £4,800 x 25% = £1,200 added back.", "Depreciation £3,100 added back. The moveable partitions are capital (plant): £2,400 added back. Client entertaining £650 added back.", "Net profit plus additions = £50,800 + £1,200 + £3,100 + £2,400 + £650 = £58,150.", "Pre-trading advertising (within seven years before trade started) is treated as paid on 1 September 2025: deduct £1,200, giving £56,950.", "AIA (limit £1,000,000 x 8/12, ample): van £16,500 + partitions £2,400 = £18,900. The car gets no AIA.", "Car (own column, 18% for 1-50 g/km): £20,000 x 18% x 8/12 = £2,400; business share 75% = £1,800.", "Tax-adjusted trading profit = £56,950 - £18,900 - £1,800 = £36,250."],
+          why: "Private use, depreciation, capital spending and client entertaining are added back; pre-trading costs are deducted as if paid on the first day; the car's allowance is scaled for the 8-month period and for private use.",
+          rev: []
+        },
+        {
+          id: "cr-b3-02-2", type: "fill", marks: 3, diff: 3,
+          unit: "£",
+          stem: "For this task only, take Delphine's tax-adjusted trading profit for the eight months to 30 April 2026 as £48,000; the forecast for the year ending 30 April 2027 is £75,000. Calculate her trading profits taxable in 2025/26 and 2026/27.",
+          lines: [
+            {
+              t: "2025/26: 1 September 2025 to 5 April 2026",
+              gap: { value: 42000, dp: 0 }
+            },
+            { t: "2026/27", head: true },
+            {
+              t: "From the period ended 30 April 2026",
+              gap: { value: 6000, dp: 0 }
+            },
+            {
+              t: "From the year ending 30 April 2027",
+              gap: { value: 68750, dp: 0 }
+            },
+            {
+              t: "Trading profit for 2026/27",
+              gap: { value: 74750, dp: 0 },
+              total: true
+            }
+          ],
+          steps: ["2025/26: September 2025 to March 2026 is 7 of the 8 months of the first period: 7/8 x £48,000 = £42,000.", "2026/27: April 2026 is the last month of the first period: 1/8 x £48,000 = £6,000.", "May 2026 to March 2027 is 11 months of the year to 30 April 2027: 11/12 x £75,000 = £68,750.", "2026/27 total = £6,000 + £68,750 = £74,750."],
+          why: "Under the tax year basis each tax year takes its own months from the periods of account they fall in, apportioned by each period's length.",
+          rev: []
+        },
+        {
+          id: "cr-b3-02-3", type: "fill", marks: 5, diff: 2,
+          unit: "£",
+          stem: "For this task only, take Delphine's trading profit for 2025/26 as £42,000. Calculate her income tax liability for 2025/26.",
+          lines: [
+            { t: "Employment income", v: 22000 },
+            { t: "Trading profit", v: 42000 },
+            {
+              t: "Savings income",
+              gap: { value: 1600, dp: 0 }
+            },
+            {
+              t: "Net income",
+              gap: { value: 65600, dp: 0 },
+              total: true
+            },
+            {
+              t: "Personal allowance",
+              gap: { value: 12570, dp: 0 }
+            },
+            {
+              t: "Taxable income",
+              gap: { value: 53030, dp: 0 },
+              total: true
+            },
+            { t: "Income tax", head: true },
+            {
+              t: "Non-savings income at 20%",
+              gap: { value: 7790, dp: 0 }
+            },
+            {
+              t: "Non-savings income at 40%",
+              gap: { value: 4992, dp: 0 }
+            },
+            {
+              t: "Savings income at 40%",
+              gap: { value: 440, dp: 0 }
+            },
+            {
+              t: "Income tax liability",
+              gap: { value: 13222, dp: 0 },
+              total: true
+            }
+          ],
+          steps: ["Savings income: building society interest £1,600; the ISA interest is exempt.", "Net income = £22,000 + £42,000 + £1,600 = £65,600; full personal allowance £12,570; taxable income £53,030 (non-savings £51,430).", "Gift aid: gross £1,000 x 100/80 = £1,250 extends the basic rate band to £38,950.", "£38,950 x 20% = £7,790; (£51,430 - £38,950) = £12,480 x 40% = £4,992.", "Higher rate taxpayer: £500 of savings at 0%; £1,100 x 40% = £440.", "Liability = £7,790 + £4,992 + £440 = £13,222."],
+          why: "Gift aid is relieved by extending the basic rate band by the gross donation, not by a deduction; a higher rate taxpayer has a £500 savings nil rate band.",
+          rev: []
+        }
+      ],
+      rev: []
     }
   ]
 };

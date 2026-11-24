@@ -1215,6 +1215,33 @@
       wrong: { 0: "Ashridge ranks styles by how far staff share decisions, on one scale.", 2: "Fiedler's LPC score places a leader on one scale, task or relationship, and he saw style as fixed rather than to be improved.", 3: "Adair's three circles are areas of need, not scores on two scales." },
       why: "Blake and Mouton's managerial grid scores concern for production and concern for people from 1 to 9 each; this manager is near 9,1 and is pointed to the 9,9 ideal.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "d1e-19", o: "d1e", type: "match", marks: 2, diff: 2,
+      stem: "According to Blake and Mouton's managerial grid, are the following statements true or false? (The first number is concern for production, the second concern for people.)",
+      rows: [
+        "A 1,1 manager shows low concern for both production and people",
+        "A 9,9 manager shows high concern for both production and people",
+        "A 9,1 manager shows high concern for production and low concern for people"
+      ],
+      cols: ["True", "False"],
+      answer: [0, 0, 0],
+      why: "All three are true. On the grid 1,1 is impoverished management, 9,9 team management and 9,1 task (authority-compliance) management.",
+      rev: []
+    },
+    {
+      id: "d1b-21", o: "d1b", type: "mr", marks: 2, diff: 2,
+      stem: "Mintzberg grouped a manager's roles as interpersonal, informational and decisional. Which TWO of the following are decisional roles?",
+      options: [
+        "Disseminator",
+        "Negotiator",
+        "Figurehead",
+        "Resource allocator"
+      ],
+      answer: [1, 3],
+      wrong: { 0: "Disseminator, passing information on to staff, is an informational role.", 2: "Figurehead, carrying out ceremonial duties, is an interpersonal role." },
+      why: "Mintzberg's decisional roles are entrepreneur, disturbance handler, resource allocator and negotiator.",
+      rev: []
     }
   ],
   mtq: [

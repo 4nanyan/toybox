@@ -130,7 +130,7 @@
         { t: "Seasonal business", d: "A business whose sales rise and fall at the same times each year, such as garden or holiday trade." },
         { t: "Receivables collection period", d: "Trade receivables divided by credit sales, times 365: the average days customers take to pay." },
         { t: "Asset turnover", d: "Revenue divided by capital employed (or net assets): how much revenue each $1 of capital produces." },
-        { t: "Return on capital employed", d: "Operating profit divided by equity plus long-term debt, as a percentage." }
+        { t: "Return on capital employed", d: "Profit before financing and income taxes divided by equity plus long-term debt, as a percentage." }
       ],
       example: {
         scenario: "Pendower Co sells garden furniture; its year ends at its quietest point. Credit sales were $7.3m. Year-end receivables were $0.4m, but the average of its month-end balances was $1.0m.",
@@ -595,14 +595,14 @@
     },
     {
       id: "c1c-04", o: "c1c", type: "num", marks: 2, diff: 2,
-      stem: "Porthleven Co's operating profit for the year was $1.86m. Its capital employed was $12m until two days before the year end, when it bought plant for $3m with a new long-term loan. What is its return on capital employed, using the year-end capital employed? Give your answer as a percentage to one decimal place.",
+      stem: "Porthleven Co's profit before financing and income taxes for the year was $1.86m. Its capital employed was $12m until two days before the year end, when it bought plant for $3m with a new long-term loan. What is its return on capital employed, using the year-end capital employed? Give your answer as a percentage to one decimal place.",
       answer: { value: 12.4, dp: 1, unit: "%" },
       steps: [
         "Year-end capital employed = $12m + $3m = $15m.",
         "ROCE = $1.86m / $15m x 100 = 12.4%."
       ],
       why: "Year-end capital employed includes the new plant, though it earned no profit in the year. On $12m, ROCE would have been 15.5%: the timing makes the ratio untypical.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "c1c-05", o: "c1c", type: "mc", marks: 2, diff: 2,
@@ -942,14 +942,14 @@
         },
         {
           id: "mtq-c1-01-3", type: "num", marks: 2, diff: 2,
-          stem: "What would Polruan's return on capital employed be if the new warehouse, and the loan that paid for it, were left out of capital employed? Use the reported operating profit, and give your answer as a percentage to one decimal place.",
+          stem: "What would Polruan's return on capital employed be if the new warehouse, and the loan that paid for it, were left out of capital employed? Polruan has no investing income, so its reported operating profit is also its profit before financing and income taxes. Give your answer as a percentage to one decimal place.",
           answer: { value: 18.3, dp: 1, unit: "%" },
           steps: [
             "Capital employed without the warehouse = $16.00m - $4.00m = $12.00m.",
             "ROCE = $2.20m / $12.00m x 100 = 18.33%, or 18.3% to one decimal place."
           ],
           why: "The warehouse was bought six days before the year end and earned nothing in the year; leaving it out shows the return on the capital that produced the year's profit.",
-          rev: ['solve', 'fact']
+          rev: []
         },
         {
           id: "mtq-c1-01-4", type: "mr", marks: 2, diff: 2,
@@ -981,7 +981,7 @@
           rev: ['solve', 'fact']
         }
       ],
-      rev: ['solve', 'fact']
+      rev: []
     }
   ]
 };

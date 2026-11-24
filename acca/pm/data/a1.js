@@ -54,7 +54,7 @@
         { h: "Running costs", t: "Licence and cloud fees, **maintenance** and support contracts, extra IT staff, upgrades, security, insurance and consumables. They last for the **whole life** of the system." },
         { h: "Tangible benefits", t: "Benefits that can be measured in money: fewer staff or less overtime, lower inventory holding, fewer errors to correct, lower postage and printing, faster collection of cash." },
         { h: "Intangible benefits", t: "Benefits hard to put a figure on: **better decisions**, happier customers, better staff morale, a stronger competitive position. Estimate them where possible rather than leave them out." },
-        { h: "Intangible costs", t: "Disruption during changeover, staff stress and resistance, and managers' time spent on the project." },
+        { h: "Costs of information", t: "**Direct data capture** (bar codes, scanners, timesheets filled in), **processing** (keying data in, payroll processing) and **indirect** costs: information overload, poorer decisions, staff stress and managers' time." },
         { h: "Relevant costs only", t: "Judge the decision on **future, incremental cash flows**. Money already spent, such as a finished feasibility study, is **sunk** and is left out." },
         { h: "Appraising the project", t: "Compare costs and benefits by **payback** (how fast the outlay is recovered) and **net present value** (discounted net benefits). Benefits usually come later and are less certain than costs." },
         { h: "Value of information", t: "Information is worth the extra profit the better decision brings: **profit with it less profit without it**. Pay no more than that for it." }
@@ -97,6 +97,7 @@
         { wrong: "Leave out benefits that cannot be measured exactly.", right: "Estimate them, or at least list them beside the figures; leaving them out undervalues the system." },
         { wrong: "Include the feasibility study already paid for.", right: "It is sunk: it is the same whatever is decided." },
         { wrong: "Costs stop when the system goes live.", right: "Running costs continue for the system's whole life." },
+        { wrong: "Keying timesheets into the payroll system is a direct data capture cost.", right: "Capture is collecting the data at source (filling in the timesheet, scanning a bar code); keying it in and processing it are processing costs." },
         { wrong: "The value of information is what it costs to produce.", right: "Its value is the extra profit from the better decision; cost is what it must not exceed." }
       ],
       check: {

@@ -501,6 +501,34 @@
       wrong: { 0: "This is true: profit targets can encourage short-term cuts.", 1: "This is true: profit covers one period.", 3: "This is true: depreciation and other policies change profit." },
       why: "Accounting profit deducts no charge for the return shareholders require and says nothing about how risky the profits are, so the third statement is false.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "a2a-16", o: "a2a", type: "mc", marks: 2, diff: 2,
+      stem: "Olvera Foods Co's mission is to become the leading maker of organic baby food in its home market. Its corporate objective is to double market share to 30% within five years, and its corporate strategy is to buy smaller organic producers and build one national brand. The board wants a financial objective that supports this strategy. Which of the following is a financial objective?",
+      options: [
+        "Win a 30% share of the organic baby food market",
+        "Buy two regional organic producers each year",
+        "Grow earnings per share by 6% a year with gearing under 40%",
+        "Launch a single national brand within three years"
+      ],
+      answer: 2,
+      wrong: { 0: "Market share is the corporate objective, not a financial objective.", 1: "Buying producers is the corporate strategy itself, not a financial target.", 3: "Building a brand is a marketing aim within the strategy." },
+      why: "A financial objective is stated in financial terms (earnings, returns, gearing) and supports the corporate objective. Growing EPS while capping gearing limits the risk of funding the acquisitions with debt.",
+      rev: []
+    },
+    {
+      id: "a2b-16", o: "a2b", type: "mr", marks: 2, diff: 2,
+      stem: "The directors of Holvane Co receive a bonus if earnings per share grow by at least 8% this year. To reach the target they plan to fund an expansion entirely with new borrowing rather than new shares, and to cut spending on research and staff training, which would only pay off in later years. Which TWO of the following are weaknesses of EPS growth as Holvane's main financial objective?",
+      options: [
+        "It can be raised by cutting spending that creates value in later years",
+        "It ignores the extra risk to shareholders that higher gearing brings",
+        "It is not affected by the number of shares in issue",
+        "It cannot be compared from one year to the next"
+      ],
+      answer: [0, 1],
+      wrong: { 2: "EPS is earnings divided by the number of shares, so issuing shares lowers it: that is why the directors prefer borrowing.", 3: "EPS is easy to compare over time; that is one reason it is popular." },
+      why: "EPS is an accounting, short-term measure: it can rise while long-term value falls, and it says nothing about risk. Shareholder wealth depends on future cash flows and their risk, which is why EPS growth is a weaker objective.",
+      rev: []
     }
   ],
   mtq: [

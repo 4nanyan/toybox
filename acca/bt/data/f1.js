@@ -715,6 +715,60 @@
       wrong: { 0: "Ruth's own state of mind may be unaffected; the partner's concern is how it looks to others.", 1: "Professional scepticism is a questioning attitude to evidence, not the effect of an interest in a client.", 3: "Competence concerns skill and diligence; nothing suggests Ruth lacks either." },
       why: "Independence in appearance means avoiding situations that would lead an informed third party to doubt the accountant's objectivity. Being unbiased is not enough: the work must also be seen to be unbiased.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "f1b-19", o: "f1b", type: "match", marks: 2, diff: 1,
+      stem: "Is each of the following one of the five fundamental principles of the IESBA Code of Ethics?",
+      rows: [
+        "Integrity",
+        "Objectivity",
+        "Confidentiality",
+        "Professional behaviour"
+      ],
+      cols: ["Yes", "No"],
+      answer: [0, 0, 0, 0],
+      why: "All four are fundamental principles. The five are integrity, objectivity, professional competence and due care, confidentiality, and professional behaviour.",
+      rev: []
+    },
+    {
+      id: "f1b-20", o: "f1b", type: "match", marks: 2, diff: 2,
+      stem: "A trainee has listed the following as fundamental principles of the IESBA Code of Ethics. Is each of them one of the five?",
+      rows: [
+        "Independence",
+        "Loyalty to the employer",
+        "Transparency"
+      ],
+      cols: ["Yes", "No"],
+      answer: [1, 1, 1],
+      why: "None is a fundamental principle. The five are integrity, objectivity, professional competence and due care, confidentiality, and professional behaviour. Independence is required of auditors and supports objectivity, but it is not one of the five.",
+      rev: []
+    },
+    {
+      id: "f1b-21", o: "f1b", type: "match", marks: 2, diff: 2,
+      stem: "Are the following statements about confidentiality true or false?",
+      rows: [
+        "An accountant may disclose confidential information when the law requires it",
+        "An accountant must not use a client's confidential information for personal gain",
+        "The duty of confidentiality continues after the client relationship ends"
+      ],
+      cols: ["True", "False"],
+      answer: [0, 0, 0],
+      why: "All three are true. Confidentiality allows disclosure where the law requires it, forbids using the information for personal advantage, and continues after the relationship ends.",
+      rev: []
+    },
+    {
+      id: "f1a-17", o: "f1a", type: "mr", marks: 2, diff: 1,
+      stem: "Which TWO of the following are reasons business ethics matters to an organisation?",
+      options: [
+        "It removes the need for laws on business conduct",
+        "It guarantees higher profit in the short term",
+        "It protects the organisation's reputation with customers",
+        "It reduces the risk of fines and legal action"
+      ],
+      answer: [2, 3],
+      wrong: { 0: "Ethics works alongside the law; it does not replace it.", 1: "Ethical behaviour may cost money in the short term; no profit is guaranteed." },
+      why: "Acting ethically protects reputation and trust with customers and other stakeholders, and lowers the risk of penalties for breaking the law or regulations.",
+      rev: []
     }
   ],
   mtq: [
