@@ -37,7 +37,7 @@
         { t: "Ex-interest", d: "Without the right to an interest payment about to be made; a bond's price falls when it goes ex-interest." }
       ],
       example: {
-        scenario: "Crombie Co has 5% loan notes, redeemable at par in four years, and 5% convertible loan notes that can be converted in four years into 20 ordinary shares per $100 nominal or redeemed at par. The share price is $4.20 and is expected to grow by 5% a year. Investors require 8% before tax. Discount factors at 8%: year 4, 0.735; years 1-4 annuity, 3.312.",
+        scenario: "Crombex Co has 5% loan notes, redeemable at par in four years, and 5% convertible loan notes that can be converted in four years into 20 ordinary shares per $100 nominal or redeemed at par. The share price is $4.20 and is expected to grow by 5% a year. Investors require 8% before tax. Discount factors at 8%: year 4, 0.735; years 1-4 annuity, 3.312.",
         steps: [
           "Straight loan notes: PV of interest = $5 x 3.312 = $16.56; PV of redemption = $100 x 0.735 = $73.50; value = $90.06.",
           "Convertible: expected share price in four years = $4.20 x 1.05^4 = $5.105.",
@@ -59,15 +59,15 @@
     // f3a
     {
       id: "f3a-01", o: "f3a", type: "num", marks: 2, diff: 1,
-      stem: "Arkholme Co has irredeemable loan notes paying 7% interest a year. Investors require a return of 9% before tax. What is the ex-interest market value per $100 nominal? Give your answer in $ to two decimal places.",
+      stem: "Arkvelo Co has irredeemable loan notes paying 7% interest a year. Investors require a return of 9% before tax. What is the ex-interest market value per $100 nominal? Give your answer in $ to two decimal places.",
       answer: { value: 77.78, dp: 2, unit: "$" },
       steps: ["P0 = annual interest ÷ kd = $7 ÷ 0.09 = $77.78."],
       why: "Irredeemable debt pays interest for ever, so its value is a perpetuity: interest divided by the investors' pre-tax required return.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f3a-02", o: "f3a", type: "num", marks: 2, diff: 2,
-      stem: "Bampton Co has 6% loan notes, redeemable at par in five years. Interest is paid annually and the next payment is in one year. Investors require 8% before tax. Using the discount factors in the tables, what is the ex-interest market value per $100 nominal? Give your answer in $ to two decimal places.",
+      stem: "Bampzo Co has 6% loan notes, redeemable at par in five years. Interest is paid annually and the next payment is in one year. Investors require 8% before tax. Using the discount factors in the tables, what is the ex-interest market value per $100 nominal? Give your answer in $ to two decimal places.",
       answer: { value: 92.06, dp: 2, unit: "$" },
       steps: [
         "PV of interest = $6 x 3.993 (5-year annuity factor at 8%) = $23.958.",
@@ -75,11 +75,11 @@
         "Market value = $23.958 + $68.10 = $92.06."
       ],
       why: "Redeemable debt is worth the PV of its interest and its redemption payment, discounted at the return investors require. The coupon is below 8%, so the value is below par.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f3a-03", o: "f3a", type: "mc", marks: 2, diff: 2,
-      stem: "Cleator Co has 4% loan notes, redeemable at a 5% premium to nominal value in four years. Interest is paid annually. Investors require 6% before tax, and corporation tax is 20%. Using the discount factors in the tables, what is the market value per $100 nominal?",
+      stem: "Cleavix Co has 4% loan notes, redeemable at a 5% premium to nominal value in four years. Interest is paid annually. Investors require 6% before tax, and corporation tax is 20%. Using the discount factors in the tables, what is the market value per $100 nominal?",
       options: ["$93.06", "$97.02", "$94.25", "$66.67"],
       answer: 1,
       wrong: {
@@ -88,33 +88,33 @@
         3: "This treats the loan notes as irredeemable, ignoring redemption in four years."
       },
       why: "Value = $4 x 3.465 + $105 x 0.792 = $13.86 + $83.16 = $97.02. Corporation tax is not relevant to market value.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f3a-04", o: "f3a", type: "num", marks: 2, diff: 1,
-      stem: "Dacre Co has irredeemable 8% preference shares of $1 nominal value. Preference shareholders require a return of 10%. What is the market value of one preference share? Give your answer in $ to two decimal places.",
+      stem: "Dacrova Co has irredeemable 8% preference shares of $1 nominal value. Preference shareholders require a return of 10%. What is the market value of one preference share? Give your answer in $ to two decimal places.",
       answer: { value: 0.8, dp: 2, unit: "$" },
       steps: ["Annual dividend = 8% x $1 = $0.08.", "P0 = $0.08 ÷ 0.10 = $0.80."],
       why: "An irredeemable preference share pays a fixed dividend for ever, so it is valued as a perpetuity: dividend ÷ required return.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f3a-05", o: "f3a", type: "num", marks: 2, diff: 3,
-      stem: "Embleton Co has 5% convertible loan notes. Each $100 nominal can be converted in four years' time into 20 ordinary shares, or redeemed at par then. The share price is $4.20 and is expected to grow by 5% a year. Investors require 8% before tax. Using the discount factors in the tables, what is the market value per $100 nominal? Give your answer in $ to one decimal place.",
-      answer: { value: 91.6, dp: 1, unit: "$" },
+      stem: "Emblaro Co has 6% convertible loan notes, with interest paid annually. Each $100 nominal can be converted in five years' time into 25 ordinary shares, or redeemed at par then. The share price is $3.60 and is expected to grow by 4% a year. Investors require 9% before tax. Using the discount factors in the tables, what is the market value per $100 nominal? Give your answer in $ to one decimal place.",
+      answer: { value: 94.5, dp: 1, unit: "$" },
       steps: [
-        "Share price in four years = $4.20 x 1.05^4 = $5.105.",
-        "Conversion value = 20 x $5.105 = $102.10, above the $100 redemption value, so holders will convert.",
-        "PV of interest = $5 x 3.312 = $16.56.",
-        "PV of conversion value = $102.10 x 0.735 = $75.04.",
-        "Market value = $16.56 + $75.04 = $91.60, or $91.6."
+        "Share price in five years = $3.60 x 1.04^5 = $4.380.",
+        "Conversion value = 25 x $4.380 = $109.50, above the $100 redemption value, so holders will convert.",
+        "PV of interest = $6 x 3.890 (5-year annuity factor at 9%) = $23.34.",
+        "PV of conversion value = $109.50 x 0.650 (year 5 factor at 9%) = $71.17.",
+        "Market value = $23.34 + $71.17 = $94.51, or $94.5."
       ],
       why: "A convertible's terminal value is the higher of its conversion value and its redemption value. Interest and that terminal value are discounted at the investors' required return.",
-      rev: []
+      rev: ["fact"]
     },
     {
       id: "f3a-06", o: "f3a", type: "mc", marks: 2, diff: 2,
-      stem: "Felbrigg Co's convertible loan notes trade at $112 per $100 nominal. Each $100 can be converted now into 25 ordinary shares, which trade at $4.00. Valued as straight debt, the loan notes would be worth $95. What is the conversion premium, as a percentage of the current conversion value?",
+      stem: "Felvrix Co's convertible loan notes trade at $112 per $100 nominal. Each $100 can be converted now into 25 ordinary shares, which trade at $4.00. Valued as straight debt, the loan notes would be worth $95. What is the conversion premium, as a percentage of the current conversion value?",
       options: ["10.7%", "17.9%", "12.0%", "15.2%"],
       answer: 2,
       wrong: {
@@ -123,7 +123,7 @@
         3: "This takes the gap over the floor value and divides it by the market value."
       },
       why: "Conversion value = 25 x $4.00 = $100. Conversion premium = $112 - $100 = $12, which is 12.0% of the conversion value.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f3a-07", o: "f3a", type: "mr", marks: 2, diff: 2,
@@ -142,7 +142,7 @@
         4: "Slower share price growth lowers the expected conversion value, so the value falls or stays the same."
       },
       why: "More interest raises the PV of the cash flows, and a lower discount rate raises the PV of every flow. Both raise the market value.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f3a-08", o: "f3a", type: "match", marks: 2, diff: 2,
@@ -156,11 +156,11 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 0],
       why: "Investors receive gross interest, so the company's tax relief does not change what they will pay; it lowers the company's cost of debt. Values move opposite to required returns, and a high coupon gives a value above par.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f3a-09", o: "f3a", type: "mc", marks: 2, diff: 2,
-      stem: "Gilsland Co has 6% preference shares of $1 nominal value, redeemable at par in three years. Dividends are paid annually. Preference shareholders require 7%. Using the discount factors in the tables, what is the market value of one preference share?",
+      stem: "Gilzano Co has 6% preference shares of $1 nominal value, redeemable at par in three years. Dividends are paid annually. Preference shareholders require 7%. Using the discount factors in the tables, what is the market value of one preference share?",
       options: ["$0.86", "$1.16", "$1.00", "$0.97"],
       answer: 3,
       wrong: {
@@ -169,11 +169,11 @@
         2: "This assumes the shares are worth their nominal value, but the dividend rate is below the 7% required."
       },
       why: "Value = $0.06 x 2.624 + $1 x 0.816 = $0.157 + $0.816 = $0.973, or $0.97. Redeemable preference shares are valued like redeemable debt.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f3a-10", o: "f3a", type: "mc", marks: 2, diff: 3,
-      stem: "Hawkshead Co's irredeemable 6% loan notes pay interest annually, and the next payment is due tomorrow. Investors require 8% before tax. Corporation tax is 20%. What is the cum-interest market value per $100 nominal?",
+      stem: "Hawkvane Co's irredeemable 6% loan notes pay interest annually, and the next payment is due tomorrow. Investors require 8% before tax. Corporation tax is 20%. What is the cum-interest market value per $100 nominal?",
       options: ["$75.00", "$81.00", "$69.00", "$60.00"],
       answer: 1,
       wrong: {
@@ -182,7 +182,7 @@
         3: "This values the interest after tax; investors receive it gross."
       },
       why: "Ex-interest value = $6 ÷ 0.08 = $75. The buyer today also receives tomorrow's $6, so the cum-interest value is $75 + $6 = $81.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f3a-11", o: "f3a", type: "mc", marks: 2, diff: 2,
@@ -195,11 +195,11 @@
         3: "Statement 1 is true: it is the standard valuation of redeemable debt."
       },
       why: "Investors value debt on what they receive, gross interest and redemption, at their own required return. The after-tax cost of debt is used for the WACC, not for market value.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f3a-12", o: "f3a", type: "mc", marks: 2, diff: 3,
-      stem: "Ivegill Co's convertible loan notes can be converted in three years' time into 25 shares per $100 nominal, or redeemed at par then. The share price is $3.50 and is expected to grow by 3% a year. What terminal value per $100 nominal should be used in valuing the loan notes?",
+      stem: "Ivelza Co's convertible loan notes can be converted in three years' time into 25 shares per $100 nominal, or redeemed at par then. The share price is $3.50 and is expected to grow by 3% a year. What terminal value per $100 nominal should be used in valuing the loan notes?",
       options: ["$95.61", "$87.50", "$100.00", "$98.48"],
       answer: 2,
       wrong: {
@@ -208,20 +208,20 @@
         3: "This grows the share price for four years instead of three; even so, it is below $100."
       },
       why: "Expected conversion value = 25 x $3.50 x 1.03^3 = $95.61. Holders take the higher of this and the $100 redemption value, so the terminal value is $100.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f3a-13", o: "f3a", type: "mc", marks: 2, diff: 2,
-      stem: "Jarrow Co has 9% loan notes, redeemable at par in three years. Interest is paid annually. Investors require 6% before tax. Using the discount factors in the tables, what is the market value per $100 nominal?",
+      stem: "Jarvolo Co has 9% loan notes, redeemable at par in three years. Interest is paid annually. Investors require 6% before tax. Using the discount factors in the tables, what is the market value per $100 nominal?",
       options: ["$124.06", "$100.00", "$108.06", "$24.06"],
       answer: 2,
       wrong: { 0: "This adds the $100 redemption without discounting it.", 1: "This discounts at the coupon rate of 9%; at 6% the value is above par.", 3: "This values the interest only and leaves out the redemption payment." },
       why: "Value = $9 x 2.673 + $100 x 0.840 = $24.06 + $84.00 = $108.06. The coupon of 9% is above the 6% investors require, so the bond is worth more than par.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f3a-14", o: "f3a", type: "mc", marks: 2, diff: 2,
-      stem: "Kelda Co's 5% irredeemable loan notes are worth $83.33 per $100 when investors require 6%. Interest rates in the economy then rise, and investors now require 7.5%. What happens to the market value of the loan notes?",
+      stem: "Kelvrin Co's 5% irredeemable loan notes are worth $83.33 per $100 when investors require 6%. Interest rates in the economy then rise, and investors now require 7.5%. What happens to the market value of the loan notes?",
       options: [
         "It rises, because the interest paid is now worth more",
         "It stays at $83.33, because the coupon is fixed",
@@ -235,7 +235,7 @@
         2: "A required return above the coupon pushes the value further below par."
       },
       why: "Value = $5 ÷ 0.075 = $66.67. Fixed-interest values move opposite to required returns: a higher discount rate lowers the present value of the fixed payments.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f3a-15", o: "f3a", type: "mc", marks: 2, diff: 1,
@@ -248,7 +248,7 @@
         3: "Redemption value is the amount repaid at the end, not the value of the bond as debt today."
       },
       why: "The floor value is the PV of the interest and redemption payments at the required return. A convertible should not trade below it, whatever the share price does.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [
@@ -256,9 +256,9 @@
       id: "mtq-f3-01",
       area: "f",
       o: ["f3a"],
-      scenario: "Lorrimer Co is reviewing the market values of its long-term finance, shown below, to update its weighted average cost of capital. Interest and dividends are paid annually, and all values are ex-interest or ex-dividend. Corporation tax is 20%. The finance director notes that the convertible loan notes can be converted in five years' time into 30 ordinary shares per $100 nominal, or redeemed at par then. Lorrimer's share price is $2.90 and is expected to grow by 6% a year.",
+      scenario: "Lorvanta Co is reviewing the market values of its long-term finance, shown below, to update its weighted average cost of capital. Interest and dividends are paid annually, and all values are ex-interest or ex-dividend. Corporation tax is 20%. The finance director notes that the convertible loan notes can be converted in five years' time into 30 ordinary shares per $100 nominal, or redeemed at par then. Lorvanta's share price is $2.90 and is expected to grow by 6% a year.",
       table: {
-        caption: "Lorrimer Co: long-term finance",
+        caption: "Lorvanta Co: long-term finance",
         head: ["Security", "Terms", "Return investors require"],
         rows: [
           ["Irredeemable loan notes", "6% coupon", "7.5%"],
@@ -274,7 +274,7 @@
           answer: { value: 80, dp: 2, unit: "$" },
           steps: ["P0 = $6 ÷ 0.075 = $80.00."],
           why: "Irredeemable debt is a perpetuity of interest, valued at the investors' pre-tax required return.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-f3-01-2", type: "mc", marks: 2, diff: 2,
@@ -283,7 +283,7 @@
           answer: 3,
           wrong: { 0: "This assumes redemption at par instead of at the 5% premium.", 1: "This uses interest after tax at 20%; investors receive interest gross.", 2: "This adds the $105 redemption without discounting it." },
           why: "Value = $8 x 3.791 + $105 x 0.621 = $30.33 + $65.21 = $95.53 at 10%.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-f3-01-3", type: "num", marks: 2, diff: 2,
@@ -294,11 +294,11 @@
             "Conversion value = 30 x $3.8809 = $116.43."
           ],
           why: "The conversion value at the conversion date is the number of shares received times the share price expected then.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-f3-01-4", type: "mc", marks: 2, diff: 2,
-          stem: "What is the market value of one of Lorrimer's preference shares?",
+          stem: "What is the market value of one of Lorvanta's preference shares?",
           options: ["$0.78", "$0.62", "$1.29", "$1.00"],
           answer: 0,
           wrong: {
@@ -307,24 +307,24 @@
             3: "This assumes the share is worth its nominal value, but the dividend rate is below the 9% required."
           },
           why: "Dividend = 7% x $1 = $0.07. P0 = $0.07 ÷ 0.09 = $0.78.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-f3-01-5", type: "match", marks: 2, diff: 2,
-          stem: "Are the following statements about Lorrimer's finance true or false?",
+          stem: "Are the following statements about Lorvanta's finance true or false?",
           rows: [
-            "Holders of the convertible loan notes are expected to convert rather than redeem.",
+            "Holders of the convertible loan notes will choose to convert only if 30 shares are then worth more than the $100 redemption value.",
             "The floor value of the convertible loan notes is their value as straight debt at 10%.",
-            "Lorrimer's 20% tax rate reduces the market value of all its loan notes.",
+            "Lorvanta's 20% tax rate reduces the market value of all its loan notes.",
             "The preference shares would be worth more if the return their holders require rose."
           ],
           cols: ["True", "False"],
           answer: [0, 0, 1, 1],
-          why: "The expected conversion value of $116.43 exceeds the $100 redemption value, so holders convert. The floor is the straight-debt value. Market values use pre-tax returns, and a higher required return lowers value.",
-          rev: []
+          why: "Holders take the higher of the conversion value of 30 shares and the $100 redemption value. The floor is the straight-debt value. Market values use pre-tax returns, and a higher required return lowers value.",
+          rev: ["fact"]
         }
       ],
-      rev: []
+      rev: ["fact"]
     }
   ],
   cr: []

@@ -35,7 +35,7 @@
         { t: "Break-up value", d: "What the owners would receive by selling a business's assets one by one and paying its liabilities." }
       ],
       example: {
-        scenario: "Brannick Co, an unquoted maker of signs, has three family shareholders. One of them, holding 30%, wants to retire and sell her shares to the other two. They ask why they cannot simply use the figure for equity in the statement of financial position.",
+        scenario: "Brannix Co, an unquoted maker of signs, has three family shareholders. One of them, holding 30%, wants to retire and sell her shares to the other two. They ask why they cannot simply use the figure for equity in the statement of financial position.",
         steps: [
           "There is no market price, because the shares are not traded on an exchange, so a value has to be estimated.",
           "The book value of equity reflects historical cost accounting, not what the business is expected to earn.",
@@ -93,14 +93,14 @@
         { t: "Accounting policies", d: "The rules a company chooses for measuring and presenting items in its financial statements." }
       ],
       example: {
-        scenario: "Talgarth Co plans to buy Merriden Co, an unquoted software house. Merriden's managers supply forecasts showing profit growth of 15% a year. Its statement of financial position shows few non-current assets. No listed company does exactly what Merriden does.",
+        scenario: "Talvex Co plans to buy Merivane Co, an unquoted software house. Merivane's managers supply forecasts showing profit growth of 15% a year. Its statement of financial position shows few non-current assets. No listed company does exactly what Merivane does.",
         steps: [
-          "The forecasts come from the seller's managers, who gain from a high price, so Talgarth should test the growth assumptions against past results and the market.",
-          "Merriden's value lies mostly in its software, client contracts and staff, which the statement of financial position does not show, so an asset valuation will understate it.",
+          "The forecasts come from the seller's managers, who gain from a high price, so Talvex should test the growth assumptions against past results and the market.",
+          "Merivane's value lies mostly in its software, client contracts and staff, which the statement of financial position does not show, so an asset valuation will understate it.",
           "A listed proxy's P/E ratio or beta will need adjusting for differences in size, risk and growth.",
           "Due diligence should check key contracts, staff retention and accounting policies, and warranties can cover what cannot be checked."
         ],
-        answer: "Each source of information is weak somewhere, so Talgarth should use several methods, adjust the data it borrows and treat the result as a range."
+        answer: "Each source of information is weak somewhere, so Talvex should use several methods, adjust the data it borrows and treat the result as a range."
       },
       traps: [
         { wrong: "Audited accounts make a valuation reliable.", right: "An audit checks past figures; value depends on the future." },
@@ -120,7 +120,7 @@
     // f1a
     {
       id: "f1a-01", o: "f1a", type: "mc", marks: 2, diff: 1,
-      stem: "Hollin Co is an unquoted family company. One shareholder, who owns 12% of the shares, wishes to sell them to her cousins, who already own the rest. Why does this sale need a valuation of the shares?",
+      stem: "Holvetta Co is an unquoted family company. One shareholder, who owns 12% of the shares, wishes to sell them to her cousins, who already own the rest. Why does this sale need a valuation of the shares?",
       options: [
         "The law requires every share transfer in a company to be valued by its auditor",
         "The shares must be valued at their nominal value",
@@ -134,16 +134,16 @@
         3: "Dividends are set by the directors from profits and cash, not from a share valuation."
       },
       why: "Unquoted shares are not traded on an exchange, so there is no price to observe. Buyer and seller need a valuation to give a fair range for the price they agree.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f1a-02", o: "f1a", type: "mr", marks: 2, diff: 2,
-      stem: "Pellow Co's shares are listed and traded every day. In which TWO of the following situations is the current share price LEAST likely to be a sufficient guide to the value of the shares?",
+      stem: "Pelzar Co's shares are listed and traded every day. In which TWO of the following situations is the current share price LEAST likely to be a sufficient guide to the value of the shares?",
       options: [
         "A bidder plans to buy all the shares and expects savings from combining the two companies",
         "A pension fund buys 2,000 of the shares in the market",
-        "Pellow's board holds price-sensitive information that has not yet been published",
-        "An investor values a small holding in Pellow for a portfolio report",
+        "Pelzar's board holds price-sensitive information that has not yet been published",
+        "An investor values a small holding in Pelzar for a portfolio report",
         "A private investor sells 500 shares through a broker"
       ],
       answer: [0, 2],
@@ -153,7 +153,7 @@
         4: "A small sale through a broker is made at the market price."
       },
       why: "The share price reflects trades in small holdings and published information. A bidder for control values the synergies and control it gains, and the board's unpublished news is not yet in the price.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f1a-03", o: "f1a", type: "match", marks: 2, diff: 1,
@@ -167,11 +167,11 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 0],
       why: "Flotation, security for loans and tax on transfers all need values. A quoted company can still need one, for example when a bidder seeks control or the board judges a bid.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f1a-04", o: "f1a", type: "mc", marks: 2, diff: 2,
-      stem: "Dunmere Co has received a takeover bid of $4.50 a share. Its board has commissioned a valuation of the company. What is the main use of that valuation to the board?",
+      stem: "Dunvexa Co has received a takeover bid of $4.50 a share. Its board has commissioned a valuation of the company. What is the main use of that valuation to the board?",
       options: [
         "To set the price at which the bidder must buy the shares",
         "To fix the maximum price that the bidder is able to pay for the shares",
@@ -185,7 +185,7 @@
         2: "A cost of equity may be an input to the valuation, but it is not what the board needs the valuation for."
       },
       why: "A target board advises its shareholders. Its own valuation tells it whether $4.50 undervalues the shares and supports a case for a higher offer.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f1a-05", o: "f1a", type: "mc", marks: 2, diff: 2,
@@ -198,11 +198,11 @@
         3: "Statement 1 is true: different methods and assumptions give a range."
       },
       why: "Methods based on assets, earnings and cash flows give different figures, so valuations give a range. Buyer and seller then negotiate the price within it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f1a-06", o: "f1a", type: "mc", marks: 2, diff: 1,
-      stem: "The managers of Corsley Division plan to buy the division from its parent company, with the help of a private equity investor. Which of the following describes this deal?",
+      stem: "The managers of Corvisk Division plan to buy the division from its parent company, with the help of a private equity investor. Which of the following describes this deal?",
       options: ["A flotation", "A management buyout", "A rights issue", "A demerger of the division"],
       answer: 1,
       wrong: {
@@ -211,25 +211,25 @@
         3: "A demerger splits a company into separate companies owned by the same shareholders, with no sale to managers."
       },
       why: "A management buyout is the purchase of a business by its own managers, usually with outside finance. Both the parent and the managers need a valuation to agree the price.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f1a-07", o: "f1a", type: "mc", marks: 2, diff: 2,
-      stem: "The owners of Rendcombe Co are thinking of closing the business. Which value sets the lowest price at which they should accept an offer for the whole company, rather than closing it?",
+      stem: "The owners of Renvolt Co would receive $5.0m by closing the business, and will not sell for less. Plimzo Co puts the value of Renvolt to itself at $4.6m; Ketterix Co puts it at $6.2m. Which statement is correct?",
       options: [
-        "The book value of its net assets",
-        "The net realisable value of its assets less its liabilities",
-        "The replacement cost of all its assets less all its liabilities",
-        "The nominal value of its issued shares"
+        "Only Ketterix can agree a price that leaves both it and the owners better off",
+        "Plimzo can buy the company at $4.6m, because that is its value to Plimzo",
+        "Any price between $4.6m and $6.2m suits the owners and either bidder",
+        "The price must be $5.4m, the midpoint of the two bidders' values"
       ],
-      answer: 1,
+      answer: 0,
       wrong: {
-        0: "Book value rests on historical cost and is not what the owners would receive by closing.",
-        2: "Replacement cost is what it would cost to rebuild the assets, which guides a buyer, not what the owners get on closing.",
-        3: "Nominal value is a legal figure with no link to the cash the owners would receive."
+        1: "At $4.6m the owners would get less than the $5.0m they receive by closing, so they would refuse.",
+        2: "Plimzo gains only by paying less than $4.6m, which is below the owners' $5.0m minimum, so no price suits both.",
+        3: "Valuations frame a range; the price is negotiated within it, not fixed at a midpoint."
       },
-      why: "If the owners close the business they receive what the assets realise less the liabilities paid. An offer below this break-up value is worse than closing.",
-      rev: []
+      why: "A deal needs a price between the seller's minimum and the buyer's maximum. With Ketterix the range is $5.0m to $6.2m; Plimzo's maximum of $4.6m is below the owners' $5.0m minimum.",
+      rev: ["fact"]
     },
     {
       id: "f1a-08", o: "f1a", type: "mr", marks: 2, diff: 2,
@@ -248,7 +248,7 @@
         4: "Taxable profit comes from profits, not from the market value of the company's finance."
       },
       why: "The WACC is weighted by market values, and a new issue of shares or debt is priced from what investors pay for the existing ones.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f1a-09", o: "f1a", type: "mc", marks: 2, diff: 2,
@@ -266,7 +266,7 @@
         2: "Book value is a historical cost figure, not the worth of the target to the bidder."
       },
       why: "A bidder gains wealth only if it pays less than the present value of what it acquires, including synergies. That value is its maximum price.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f1a-10", o: "f1a", type: "match", marks: 2, diff: 2,
@@ -280,11 +280,11 @@
       cols: ["The company and its advisers", "A lender", "A court or the parties to a dispute", "A bidder"],
       answer: [0, 1, 2, 3],
       why: "A flotation is priced by the company and its advisers; a lender values security; disputes and divorces need a fair value for the court or the parties; a bidder values a target to set its maximum.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f1a-11", o: "f1a", type: "mc", marks: 2, diff: 3,
-      stem: "Sefton Holdings plans to sell its loss-making packaging subsidiary. A buyer has offered $6m. Sefton estimates the subsidiary's break-up value at $5m and the present value of its future cash flows within the group at $4m. What should Sefton do, on financial grounds?",
+      stem: "Seftrix Holdings plans to sell its loss-making packaging subsidiary. A buyer has offered $6m. Seftrix estimates the subsidiary's break-up value at $5m and the present value of its future cash flows within the group at $4m. What should Seftrix do, on financial grounds?",
       options: [
         "Reject the offer, because break-up value is below it",
         "Keep the subsidiary, because its cash flows are worth $4m",
@@ -294,7 +294,7 @@
       answer: 2,
       wrong: { 0: "A break-up value below the offer is a reason to accept the offer, not reject it.", 1: "Keeping the subsidiary is worth $4m, less than the $6m offered.", 3: "Breaking up gives $5m, which is less than the $6m offer." },
       why: "The seller compares the offer with its own best alternative, here breaking up for $5m. An offer of $6m beats both breaking up and keeping the business.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f1a-12", o: "f1a", type: "mc", marks: 2, diff: 1,
@@ -308,16 +308,16 @@
       answer: 2,
       wrong: { 0: "A sale of unquoted shares needs a valuation, because there is no market price.", 1: "A flotation needs a valuation to set the issue price.", 3: "A bid needs a valuation so the board can judge whether it is fair." },
       why: "Paying suppliers is a working capital matter that does not need a share valuation. Sales of unquoted shares, flotations and bids all do.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f1a-13", o: "f1a", type: "mc", marks: 2, diff: 3,
-      stem: "Amberlow Co has offered $3.20 a share for all the shares of Glaisdale Co, whose shares trade at $2.60. The two companies' managers expect cost savings from combining them. Which statement best explains why Amberlow can offer more than the market price?",
+      stem: "Ambrovex Co has offered $3.20 a share for all the shares of Glazvin Co, whose shares trade at $2.60. The two companies' managers expect cost savings from combining them. Which statement best explains why Ambrovex can offer more than the market price?",
       options: [
-        "The market price undervalues Glaisdale because the stock market is inefficient",
-        "Control and the savings are worth more to Amberlow than to a small investor",
-        "Amberlow must by law pay at least 20% above the market price",
-        "The market price includes the dividend Glaisdale has just paid"
+        "The market price undervalues Glazvin because the stock market is inefficient",
+        "Control and the savings are worth more to Ambrovex than to a small investor",
+        "Ambrovex must by law pay at least 20% above the market price",
+        "The market price includes the dividend Glazvin has just paid"
       ],
       answer: 1,
       wrong: {
@@ -325,8 +325,8 @@
         2: "No legal rule fixes a premium; the premium is set by what control and synergies are worth.",
         3: "A dividend just paid is not in the ex-dividend price and would not explain a 23% premium."
       },
-      why: "The market price values small holdings on Glaisdale's own. A bidder gaining control values the savings it expects, so the target is worth more to it, and it can pay a premium.",
-      rev: []
+      why: "The market price values small holdings on Glazvin's own. A bidder gaining control values the savings it expects, so the target is worth more to it, and it can pay a premium.",
+      rev: ["solve", "fact"]
     },
     {
       id: "f1a-14", o: "f1a", type: "match", marks: 2, diff: 2,
@@ -340,11 +340,11 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Investors compare a bond's value with its price. The WACC uses market values. Equity value = value of the firm less the market value of debt. A fixed nominal value does not make market value fixed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f1a-15", o: "f1a", type: "mc", marks: 2, diff: 2,
-      stem: "Tresham Co is an unquoted company planning a flotation. Its advisers suggest an issue price of $2.00 a share. The directors think the shares are worth $2.40. What is the main risk to existing shareholders if the price is set at $2.00?",
+      stem: "Treskel Co is an unquoted company planning a flotation. Its advisers suggest an issue price of $2.00 a share. The directors think the shares are worth $2.40. What is the main risk to existing shareholders if the price is set at $2.00?",
       options: [
         "The issue may fail because the issue price is set too high",
         "The company may have to pay a higher dividend",
@@ -354,12 +354,12 @@
       answer: 3,
       wrong: { 0: "A price below the shares' worth makes the issue more, not less, likely to succeed.", 1: "The issue price does not fix the dividend, which the directors set later.", 2: "Nominal value is unchanged by the issue price." },
       why: "An issue price below value transfers wealth from existing shareholders to new ones. Too high a price risks a failed issue; the valuation helps balance the two.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // f1b
     {
       id: "f1b-01", o: "f1b", type: "mc", marks: 2, diff: 1,
-      stem: "Kinver Co is valuing Lowick Co, an unquoted company, using Lowick's last three years of published financial statements. What is the main limitation of this information for a valuation?",
+      stem: "Kivrana Co is valuing Lozwen Co, an unquoted company, using Lozwen's last three years of published financial statements. What is the main limitation of this information for a valuation?",
       options: [
         "It has not been prepared under any recognised accounting standards",
         "It shows only cash flows and no profits",
@@ -373,15 +373,15 @@
         3: "Book values can be used as one asset-based measure, though they have limits of their own."
       },
       why: "Value is the worth of future earnings and cash flows. Past statements are a starting point but rest on historical cost and may not predict the future.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f1b-02", o: "f1b", type: "mr", marks: 2, diff: 2,
-      stem: "Hartwell Co is valuing Brockley Co, an unquoted company, by using the P/E ratio of Stanway Co, a listed company in the same industry. Which TWO of the following differences would make Stanway's P/E ratio a weaker guide to Brockley's value?",
+      stem: "Harvex Co is valuing Brozzle Co, an unquoted company, by using the P/E ratio of Stanvik Co, a listed company in the same industry. Which TWO of the following differences would make Stanvik's P/E ratio a weaker guide to Brozzle's value?",
       options: [
-        "Brockley is much smaller than Stanway",
-        "Brockley and Stanway sell to similar customers",
-        "Brockley's earnings have grown much faster than Stanway's",
+        "Brozzle is much smaller than Stanvik",
+        "Brozzle and Stanvik sell to similar customers",
+        "Brozzle's earnings have grown much faster than Stanvik's",
         "Both companies report under the same accounting standards",
         "Both companies operate in the same country"
       ],
@@ -391,15 +391,15 @@
         3: "Using the same standards makes earnings more comparable, which helps.",
         4: "Operating in the same country makes the economic conditions more alike, which helps."
       },
-      why: "A proxy's P/E ratio reflects its own risk, growth and size. Differences in size and growth mean the market would price Brockley's earnings differently, so the ratio must be adjusted.",
-      rev: []
+      why: "A proxy's P/E ratio reflects its own risk, growth and size. Differences in size and growth mean the market would price Brozzle's earnings differently, so the ratio must be adjusted.",
+      rev: ["solve", "fact"]
     },
     {
       id: "f1b-03", o: "f1b", type: "mc", marks: 2, diff: 2,
-      stem: "The managers of Ferrand Co, which is for sale, have given a buyer forecasts showing profits rising by 20% a year. Ferrand's profits have grown by 4% a year over the last five years. What should the buyer do?",
+      stem: "The managers of Ferrolux Co, which is for sale, have given a buyer forecasts showing profits rising by 20% a year. Ferrolux's profits have grown by 4% a year over the last five years. What should the buyer do?",
       options: [
         "Use the forecasts as given, since the managers know the business best",
-        "Ignore all forecasts and value Ferrand on its past profits only",
+        "Ignore all forecasts and value Ferrolux on its past profits only",
         "Test the forecasts' assumptions and adjust any that are unsupported",
         "Use the average of 20% and 4% without further inquiry"
       ],
@@ -410,7 +410,7 @@
         3: "An average is arbitrary; it does not test whether either rate is realistic."
       },
       why: "Information asymmetry and the seller's interest in a high price make forecasts possibly optimistic. Due diligence tests the assumptions against past results and the market.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f1b-04", o: "f1b", type: "match", marks: 2, diff: 2,
@@ -429,7 +429,7 @@
       ],
       answer: [0, 1, 2, 3],
       why: "Accounts look backwards; a proxy differs from the target; sellers' forecasts may be optimistic; statements of financial position omit internally built intangibles such as brands and staff skills.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f1b-05", o: "f1b", type: "mc", marks: 2, diff: 2,
@@ -442,25 +442,25 @@
         3: "Overtrading is trading beyond the working capital available."
       },
       why: "Information asymmetry means one side, here the seller, knows more. Due diligence and warranties help the buyer close the gap.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f1b-06", o: "f1b", type: "mc", marks: 2, diff: 3,
-      stem: "Ashwick Co is valuing Quarley Co. Quarley depreciates its machinery over 15 years; Ashwick depreciates similar machinery over 8 years. Quarley's reported earnings are $2m. How should Ashwick treat Quarley's earnings in an earnings-based valuation?",
+      stem: "Ashvarn Co is valuing Quarlo Co. Quarlo depreciates its machinery over 15 years; Ashvarn depreciates similar machinery over 8 years. Quarlo's reported earnings are $2m. How should Ashvarn treat Quarlo's earnings in an earnings-based valuation?",
       options: [
-        "Use $2m, because Quarley's accounts have been audited",
+        "Use $2m, because Quarlo's accounts have been audited",
         "Add back all depreciation, because it is not a cash flow",
-        "Use Ashwick's own earnings instead of Quarley's",
+        "Use Ashvarn's own earnings instead of Quarlo's",
         "Adjust them to a consistent depreciation policy first"
       ],
       answer: 3,
       wrong: {
         0: "Audited figures can still rest on policies that differ from the buyer's and from the proxy's.",
         1: "Adding back depreciation turns earnings into a cash measure, which a P/E ratio does not use.",
-        2: "Quarley's value depends on its own earnings, not Ashwick's."
+        2: "Quarlo's value depends on its own earnings, not Ashvarn's."
       },
       why: "Different accounting policies make earnings less comparable. A longer useful life lowers depreciation and raises reported earnings, so the buyer adjusts to a consistent basis.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f1b-07", o: "f1b", type: "mc", marks: 2, diff: 2,
@@ -473,11 +473,11 @@
         3: "Statement 1 is true: many intangibles are not recognised in the statements."
       },
       why: "Internally built intangibles such as skills and reputation are rarely recognised. Listed proxies differ in risk, growth and size, so their data is adjusted with judgement.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f1b-08", o: "f1b", type: "mr", marks: 2, diff: 2,
-      stem: "Lenwade Co is buying an unquoted company. Which TWO of the following would best protect Lenwade against the target's information being wrong or incomplete?",
+      stem: "Lenvaro Co is buying an unquoted company. Which TWO of the following would best protect Lenvaro against the target's information being wrong or incomplete?",
       options: [
         "Due diligence on the target's contracts, assets and accounts",
         "Using only the target's last reported earnings",
@@ -488,7 +488,7 @@
       answer: [0, 2],
       wrong: { 1: "Relying on one figure adds to the risk rather than checking it.", 3: "Nominal share capital is unrelated to value and checks nothing.", 4: "Paying before checking removes any chance to adjust the price." },
       why: "Due diligence checks what the seller has said, and warranties give the buyer a claim if it proves untrue. Both reduce the effect of information asymmetry.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f1b-09", o: "f1b", type: "match", marks: 2, diff: 1,
@@ -502,16 +502,16 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Forecasts are uncertain and the wider economy matters. Book values rest on historical cost less depreciation, not sale prices. An audit covers past statements, not forecasts.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f1b-10", o: "f1b", type: "mc", marks: 2, diff: 2,
-      stem: "Selsey Co's main asset is a five-year contract with one customer that supplies 60% of its revenue. The contract has two years left. Why does this matter for a buyer valuing Selsey?",
+      stem: "Selzaro Co's main asset is a five-year contract with one customer that supplies 60% of its revenue. The contract has two years left. Why does this matter for a buyer valuing Selzaro?",
       options: [
         "It does not matter, because past revenue is what counts",
-        "The contract will raise the book value of Selsey's assets",
+        "The contract will raise the book value of Selzaro's assets",
         "Revenue beyond two years is uncertain, raising the risk",
-        "It makes Selsey's earnings more certain than a listed proxy's"
+        "It makes Selzaro's earnings more certain than a listed proxy's"
       ],
       answer: 2,
       wrong: {
@@ -520,7 +520,7 @@
         3: "Dependence on one customer whose contract ends soon makes earnings less certain, not more."
       },
       why: "A valuation needs information on customers and contracts. Heavy dependence on one contract ending in two years means future revenue is at risk, so the buyer adjusts forecasts or the discount rate.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f1b-11", o: "f1b", type: "mc", marks: 2, diff: 2,
@@ -534,11 +534,11 @@
       answer: 3,
       wrong: { 0: "Forecast cash flows are the basis of a DCF valuation.", 1: "Realisable values give the break-up value, the seller's floor.", 2: "Proxy P/E ratios support an earnings-based valuation." },
       why: "Valuations rest on future cash flows, earnings and asset values. The date the shares were first issued tells the buyer nothing about what they are worth now.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f1b-12", o: "f1b", type: "mc", marks: 2, diff: 3,
-      stem: "Ottery Co has valued a target at $18m using a DCF model, $14m using a P/E ratio and $9m on realisable values of its assets. How should Ottery's board use these figures?",
+      stem: "Otterix Co has valued a target at $18m using a DCF model, $14m using a P/E ratio and $9m on realisable values of its assets. How should Otterix's board use these figures?",
       options: [
         "Use $18m, because DCF is the only method that is correct in theory",
         "Use the average, $13.7m, as the price to pay",
@@ -552,7 +552,7 @@
         3: "Asset values ignore future earnings and goodwill, so they set a floor, not the value."
       },
       why: "Each method rests on imperfect information, so the results form a range. Realisable values give the floor below which the seller would rather sell the assets; the value to the bidder caps what it should pay.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f1b-13", o: "f1b", type: "match", marks: 2, diff: 2,
@@ -566,7 +566,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 1, 1],
       why: "Cash is shown at its face value. An internally built brand and staff skills are not recognised, and land at old historical cost is likely to be worth far more now.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f1b-14", o: "f1b", type: "mc", marks: 2, diff: 1,
@@ -579,11 +579,11 @@
         3: "A subsidiary is controlled by a parent; the term does not describe borrowed data."
       },
       why: "When a target has no market data of its own, a valuer borrows it from a similar listed proxy company and adjusts it for differences.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f1b-15", o: "f1b", type: "mc", marks: 2, diff: 2,
-      stem: "Pendock Co is valuing a target in an industry expected to shrink because of new technology. The target's past earnings have been stable. What does this imply for the valuation?",
+      stem: "Pendrix Co is valuing a target in an industry expected to shrink because of new technology. The target's past earnings have been stable. What does this imply for the valuation?",
       options: [
         "Stable past earnings mean the industry outlook can be ignored",
         "The decline affects only the target's book value",
@@ -597,7 +597,7 @@
         2: "Past industry growth is exactly what the new technology will change."
       },
       why: "A valuation needs information on industry prospects as well as the company's history. Where the industry is expected to shrink, past earnings are a poor guide to the future.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [
@@ -605,24 +605,24 @@
       id: "mtq-f1-01",
       area: "f",
       o: ["f1a", "f1b"],
-      scenario: "Wraxall Co is an unquoted company that makes specialist pumps. It is owned by its founder, who holds 70% of the shares, and by four employees, who hold 30%. The founder wishes to retire. Two possible deals are on the table: Cradley Co, a listed competitor, has shown interest in buying all the shares; the four employees, backed by a private equity firm, would like to buy the founder's shares themselves. Wraxall's managers have prepared five-year forecasts showing earnings growth of 12% a year, well above the 5% the industry has averaged. Wraxall's statement of financial position shows land at its cost of 25 years ago and none of the value of its patented designs. No listed company makes the same range of pumps.",
+      scenario: "Wraxlo Co is an unquoted company that makes specialist pumps. It is owned by its founder, who holds 70% of the shares, and by four of its directors, who hold 30%. The founder wishes to retire. Two possible deals are on the table: Cradvik Co, a listed competitor, has shown interest in buying all the shares; the four directors, backed by a private equity firm, would like to buy the founder's shares themselves. Wraxlo's directors have prepared five-year forecasts showing earnings growth of 12% a year, well above the 5% the industry has averaged. Wraxlo's statement of financial position shows land at its cost of 25 years ago and none of the value of its patented designs. No listed company makes the same range of pumps.",
       items: [
         {
           id: "mtq-f1-01-1", type: "mc", marks: 2, diff: 1,
-          stem: "What kind of deal would the purchase of the founder's shares by the four employees be?",
+          stem: "What kind of deal would the purchase of the founder's shares by the four directors be?",
           options: ["A stock market flotation", "A rights issue", "A management buyout", "A hostile takeover"],
           answer: 2,
           wrong: {
-            0: "A flotation offers shares on a stock exchange; this is a private sale to managers.",
+            0: "A flotation offers shares on a stock exchange; this is a private sale to the directors.",
             1: "A rights issue sells new shares to existing shareholders in proportion; this is a sale of existing shares.",
-            3: "A hostile takeover is a bid opposed by the target's board; here the managers themselves buy."
+            3: "A hostile takeover is a bid opposed by the target's board; here the directors themselves buy."
           },
           why: "A purchase of a business by its own managers, with outside backing such as private equity, is a management buyout.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-f1-01-2", type: "mr", marks: 2, diff: 2,
-          stem: "Which TWO of the following explain why Wraxall's statement of financial position is a weak guide to the value of its shares?",
+          stem: "Which TWO of the following explain why Wraxlo's statement of financial position is a weak guide to the value of its shares?",
           options: [
             "The land is shown at a cost of 25 years ago",
             "The statement has been prepared under accounting standards",
@@ -637,55 +637,60 @@
             4: "Using the same currency makes the figures easier to use, not weaker."
           },
           why: "Historical cost land is likely to be far below its current worth, and internally developed patents are left out, so book value understates what the shares are worth.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-f1-01-3", type: "mc", marks: 2, diff: 2,
-          stem: "How should a buyer treat the managers' forecast of 12% annual earnings growth?",
+          stem: "How should a buyer treat the directors' forecast of 12% annual earnings growth?",
           options: [
-            "Accept it, because the managers know the business best",
+            "Accept it, because the directors know the business best",
             "Test it against past results and the industry, and adjust it",
             "Replace it with zero growth, because forecasts are never reliable",
             "Accept it, because the industry average is lower"
           ],
           answer: 1,
           wrong: {
-            0: "Two of the possible buyers are the managers themselves, and forecasts from interested parties need testing.",
+            0: "One of the possible buyers is the directors themselves, and forecasts from interested parties need testing.",
             2: "Zero growth is just as unsupported; the forecast should be tested, not discarded.",
             3: "A forecast far above the industry's average needs more checking, not less."
           },
-          why: "Forecasts from the business's own managers may be biased, here in either direction, since the managers are possible buyers. A buyer tests them against history and the industry.",
-          rev: []
+          why: "Forecasts from the business's own directors may be biased, here in either direction, since the directors are possible buyers. A buyer tests them against history and the industry.",
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-f1-01-4", type: "match", marks: 2, diff: 2,
-          stem: "Are the following statements about valuing Wraxall true or false?",
+          stem: "Are the following statements about valuing Wraxlo true or false?",
           rows: [
-            "Cradley might be willing to pay more than the employees because it expects synergies.",
-            "The value of the shares to Cradley and to the employees must be the same.",
+            "Cradvik might be willing to pay more than the employees because it expects synergies.",
+            "The value of the shares to Cradvik and to the employees must be the same.",
             "Without a listed company making the same pumps, any proxy's data must be adjusted.",
             "The founder's 70% holding gives control, so it may be valued at more per share than a small holding."
           ],
           cols: ["True", "False"],
           answer: [0, 1, 0, 0],
-          why: "Value depends on the buyer: Cradley may gain synergies. Proxies differ from Wraxall and need adjusting. A controlling holding is usually worth more per share than a minority one.",
-          rev: []
+          why: "Value depends on the buyer: Cradvik may gain synergies. Proxies differ from Wraxlo and need adjusting. A controlling holding is usually worth more per share than a minority one.",
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-f1-01-5", type: "mc", marks: 2, diff: 3,
-          stem: "Wraxall's realisable value of assets less liabilities is $8m. Valuations on earnings and cash flows give $11m to $15m. What is the lowest price at which the founder and employees, together, should agree to sell all the shares rather than close the company?",
-          options: ["$8m", "$11m", "$13m", "$15m"],
+          stem: "Which of the two possible buyers faces the greater information asymmetry, and how should it respond?",
+          options: [
+            "Cradvik, as an outside buyer; it should carry out due diligence and seek warranties",
+            "The four directors, as they prepared the forecasts; they should seek warranties from Cradvik",
+            "Cradvik, as a listed company; it should rely on the directors' forecasts as given",
+            "Neither, because Wraxlo's accounts are available; no further checks are needed"
+          ],
           answer: 0,
           wrong: {
-            1: "$11m is the lowest of the going-concern valuations, a reasonable aim, but an offer between $8m and $11m still beats closing.",
-            2: "$13m is a midpoint with no special meaning; it is not the floor.",
-            3: "$15m is the top of the range, nearer a buyer's maximum than the sellers' floor."
+            1: "The directors run the business and prepared the forecasts, so they know far more about it than an outside buyer.",
+            2: "Relying on forecasts from the sellers' side would leave the information gap unclosed.",
+            3: "The accounts show the past at historical cost and leave out the patents and much else a buyer needs to know."
           },
-          why: "Closing and selling the assets would give the owners $8m. Any offer above that beats closing, so the break-up value is the floor of the negotiating range.",
-          rev: []
+          why: "The directors know Wraxlo from the inside, while Cradvik must rely on what it is told. Due diligence checks the information, and warranties from the sellers give Cradvik a claim if it proves untrue.",
+          rev: ["fact"]
         }
       ],
-      rev: []
+      rev: ["fact"]
     }
   ],
   cr: []

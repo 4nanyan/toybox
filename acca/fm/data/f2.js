@@ -30,14 +30,14 @@
         { t: "Goodwill", d: "The value of a business above the value of its separate net assets, from its customers, reputation, staff and other intangibles." }
       ],
       example: {
-        scenario: "Ingleby Co has 1 million ordinary shares. Its non-current assets have a book value of $3.0m and would sell for $2.4m; its current assets have a book value of $1.0m and would realise $0.9m. Liabilities, including a bank loan, total $1.6m. Closing the business would cost $0.1m.",
+        scenario: "Inglevar Co has 1 million ordinary shares. Its non-current assets have a book value of $3.0m and would sell for $2.4m; its current assets have a book value of $1.0m and would realise $0.9m. Liabilities, including a bank loan, total $1.6m. Closing the business would cost $0.1m.",
         steps: [
           "Net book value = $3.0m + $1.0m - $1.6m = $2.4m, or $2.40 a share.",
           "Realisable value of assets = $2.4m + $0.9m = $3.3m.",
           "Net realisable value = $3.3m - $1.6m - $0.1m closing costs = $1.6m.",
           "Per share = $1.6m ÷ 1m shares = $1.60."
         ],
-        answer: "Ingleby's shareholders should not accept less than about $1.60 a share, the break-up value; the book value of $2.40 is not what they could realise."
+        answer: "Inglevar's shareholders should not accept less than about $1.60 a share, the break-up value; the book value of $2.40 is not what they could realise."
       },
       traps: [
         { wrong: "Leave out loans when working out net assets.", right: "Deduct all liabilities, including long-term loans, before dividing by the ordinary shares." },
@@ -83,14 +83,14 @@
         { t: "Sustainable earnings", d: "The earnings a business can expect to keep making, after taking out one-off items." }
       ],
       example: {
-        scenario: "Kelso Co is unquoted and has 3 million shares. Its profit after tax is $1.5m, with no preference shares. A similar listed company has a P/E ratio of 11. The buyer reduces this by 20% because Kelso's shares are unquoted.",
+        scenario: "Kelvaro Co is unquoted and has 3 million shares. Its profit after tax is $1.5m, with no preference shares. A similar listed company has a P/E ratio of 11. The buyer reduces this by 20% because Kelvaro's shares are unquoted.",
         steps: [
           "Adjusted P/E = 11 x (1 - 0.20) = 8.8.",
           "Value of equity = $1.5m x 8.8 = $13.2m.",
           "Per share = $13.2m ÷ 3m = $4.40, or EPS $0.50 x 8.8.",
           "Check with the earnings yield: 1 ÷ 8.8 = 11.36%; $1.5m ÷ 0.1136 = about $13.2m."
         ],
-        answer: "Kelso's equity is worth about $13.2m, or $4.40 a share, on an adjusted P/E of 8.8."
+        answer: "Kelvaro's equity is worth about $13.2m, or $4.40 a share, on an adjusted P/E of 8.8."
       },
       traps: [
         { wrong: "Use the proxy's P/E as it stands.", right: "Adjust it, usually down, for an unquoted target's lower marketability and higher risk." },
@@ -133,7 +133,7 @@
         { t: "Ex-dividend", d: "Without the right to a dividend about to be paid; a share's price falls when it goes ex-dividend." }
       ],
       example: {
-        scenario: "Marlow Co has just paid a dividend of $0.25 a share. Dividends are expected to grow by 6% a year for ever, and shareholders require 11%. Separately, a buyer expects Marlow to generate free cash flows of $1.2m a year for ever, to discount at a WACC of 10%; Marlow's debt has a market value of $4m.",
+        scenario: "Marzell Co has just paid a dividend of $0.25 a share. Dividends are expected to grow by 6% a year for ever, and shareholders require 11%. Separately, a buyer expects Marzell to generate free cash flows of $1.2m a year for ever, to discount at a WACC of 10%; Marzell's debt has a market value of $4m.",
         steps: [
           "Next year's dividend = $0.25 x 1.06 = $0.265.",
           "Value per share = $0.265 ÷ (0.11 - 0.06) = $5.30, ex-dividend.",
@@ -178,20 +178,20 @@
         "Value per share = $3,500,000 ÷ 2,000,000 = $1.75."
       ],
       why: "Net book value of equity is assets less all liabilities, including the loan notes, divided by the number of ordinary shares (share capital ÷ nominal value).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2a-02", o: "f2a", type: "mc", marks: 2, diff: 2,
-      stem: "Quenby Co (non-current assets $4.2m, inventory $0.8m, receivables $0.6m, cash $0.1m, current liabilities $0.7m, loan notes $1.5m, 2 million ordinary shares) is considering closing. Its non-current assets would sell for $3.6m, inventory for $0.65m and receivables would realise $0.57m. Liabilities would be paid in full and closing would cost $0.12m. What is the net realisable value of a share?",
-      options: ["$1.36", "$1.30", "$2.05", "$1.75"],
+      stem: "Quenzo Co (non-current assets $5.2m, inventory $0.9m, receivables $0.7m, cash $0.2m, current liabilities $0.8m, loan notes $2.0m, 2.5 million ordinary shares) is considering closing. Its non-current assets would sell for $4.2m, inventory for $0.72m and receivables would realise $0.63m. Liabilities would be paid in full and closing would cost $0.15m. What is the net realisable value of a share?",
+      options: ["$1.18", "$1.12", "$1.92", "$1.68"],
       answer: 1,
-      wrong: { 0: "This leaves out the $0.12m cost of closing the business.", 2: "This leaves out the loan notes of $1.5m, which must be repaid before shareholders receive anything.", 3: "This is the net book value, not what the assets would realise." },
-      why: "Realisable assets = 3.6 + 0.65 + 0.57 + 0.1 = $4.92m. Less liabilities of $2.2m and closing costs of $0.12m = $2.6m. ÷ 2m shares = $1.30.",
-      rev: []
+      wrong: { 0: "This leaves out the $0.15m cost of closing the business.", 2: "This leaves out the loan notes of $2.0m, which must be repaid before shareholders receive anything.", 3: "This is the net book value, not what the assets would realise." },
+      why: "Realisable assets = 4.2 + 0.72 + 0.63 + 0.2 = $5.75m. Less liabilities of $2.8m and closing costs of $0.15m = $2.8m. ÷ 2.5m shares = $1.12.",
+      rev: ["fact"]
     },
     {
       id: "f2a-03", o: "f2a", type: "mc", marks: 2, diff: 1,
-      stem: "The shareholders of Bratton Co have received an offer for the whole company. Which asset-based value tells them the least they should accept, rather than closing the company themselves?",
+      stem: "The shareholders of Bratvik Co have received an offer for the whole company. Which asset-based value tells them the least they should accept, rather than closing the company themselves?",
       options: ["Net book value", "Net replacement cost", "Net realisable value", "Nominal value of the shares"],
       answer: 2,
       wrong: {
@@ -200,7 +200,7 @@
         3: "Nominal value is a legal figure unrelated to what the business is worth."
       },
       why: "Net realisable value is the break-up value: the cash shareholders would get by selling the assets, paying the liabilities and the closing costs. An offer below it is worse than closing.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2a-04", o: "f2a", type: "mc", marks: 2, diff: 2,
@@ -214,13 +214,13 @@
       answer: 0,
       wrong: { 1: "What the owners receive on closing is the net realisable value.", 2: "The present value of future earnings is a cash-flow or earnings measure, not an asset measure.", 3: "Historical cost less depreciation is net book value." },
       why: "Replacement cost is the cost of acquiring similar assets now, so it tells a buyer what building the tangible business would cost instead of buying it. It still leaves out goodwill.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2a-05", o: "f2a", type: "num", marks: 2, diff: 2,
-      stem: "A buyer has valued the assets of Varden Co at replacement cost, as shown below. Varden has 3 million ordinary shares. What is the value of an ordinary share on a net replacement cost basis? Give your answer in $ to two decimal places.",
+      stem: "A buyer has valued the assets of Vardeno Co at replacement cost, as shown below. Vardeno has 3 million ordinary shares. What is the value of an ordinary share on a net replacement cost basis? Give your answer in $ to two decimal places.",
       table: {
-        caption: "Varden Co: assets at replacement cost and liabilities",
+        caption: "Vardeno Co: assets at replacement cost and liabilities",
         head: ["Item", "$'000"],
         rows: [
           ["Property", "5,400"],
@@ -240,7 +240,7 @@
         "Value per ordinary share = $6,020,000 ÷ 3,000,000 = $2.0067, or $2.01."
       ],
       why: "The value belonging to ordinary shareholders is assets less all liabilities and less the preference shares, which rank ahead of them.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2a-06", o: "f2a", type: "mr", marks: 2, diff: 2,
@@ -259,7 +259,7 @@
         4: "Asset values need no discount rate; that is a weakness of cash-flow methods."
       },
       why: "An asset value adds up separate assets less liabilities. It misses goodwill and the earnings the business will generate, so it usually understates a profitable going concern.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2a-07", o: "f2a", type: "match", marks: 2, diff: 1,
@@ -273,7 +273,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "All liabilities, including loans, are deducted, and closing costs reduce break-up value. Book values rest on historical cost. Preference shares rank ahead of ordinary shares, so they are deducted, not added.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2a-08", o: "f2a", type: "mc", marks: 2, diff: 2,
@@ -282,11 +282,11 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also true: break-up value sets the least the sellers should accept.", 1: "Statement 1 is also true: a property company's value lies mostly in its tangible assets.", 3: "Both statements are true." },
       why: "A property company's worth lies largely in assets that can be valued; a consultancy's lies in staff and clients. Net realisable value sets the floor below which sellers would rather break up.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2a-09", o: "f2a", type: "mc", marks: 2, diff: 2,
-      stem: "Lyndon Co has total equity of $6.4m in its statement of financial position, which includes preference share capital of $0.6m. Its assets include purchased goodwill of $0.9m, which a buyer wishes to exclude. Lyndon has 5 million ordinary shares. What is the net asset value of an ordinary share on this basis?",
+      stem: "Lynzaro Co has total equity of $6.4m in its statement of financial position, which includes preference share capital of $0.6m. Its assets include purchased goodwill of $0.9m, which a buyer wishes to exclude. Lynzaro has 5 million ordinary shares. What is the net asset value of an ordinary share on this basis?",
       options: ["$1.10", "$1.16", "$1.28", "$0.98"],
       answer: 3,
       wrong: {
@@ -295,11 +295,11 @@
         2: "This makes neither adjustment: it is total equity divided by the ordinary shares."
       },
       why: "Ordinary shareholders' net assets = $6.4m - $0.6m preference shares - $0.9m goodwill = $4.9m. ÷ 5m shares = $0.98.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2a-10", o: "f2a", type: "num", marks: 2, diff: 2,
-      stem: "The owners of Harnley Co are thinking of closing it. Its land would sell for $2.8m and its machinery for $0.9m. Inventory would realise $0.4m. Receivables of $0.5m are expected to be collected except for 8%. Cash is $0.06m. Liabilities of $1.3m would be paid in full, and redundancy and other closing costs would be $0.35m. What is Harnley's break-up value? Give your answer in $'000 to the nearest $'000.",
+      stem: "The owners of Harnvik Co are thinking of closing it. Its land would sell for $2.8m and its machinery for $0.9m. Inventory would realise $0.4m. Receivables of $0.5m are expected to be collected except for 8%. Cash is $0.06m. Liabilities of $1.3m would be paid in full, and redundancy and other closing costs would be $0.35m. What is Harnvik's break-up value? Give your answer in $'000 to the nearest $'000.",
       answer: { value: 2970, dp: 0, unit: "$'000" },
       steps: [
         "Receivables collected = $500,000 x 92% = $460,000.",
@@ -307,11 +307,11 @@
         "Break-up value = 4,620 - 1,300 liabilities - 350 closing costs = $2,970,000."
       ],
       why: "Break-up value is what the owners would receive: the realisable value of each asset, less the liabilities and the costs of closing.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2a-11", o: "f2a", type: "mc", marks: 2, diff: 2,
-      stem: "Grenfold Co's shares trade at $1.20. Its assets, sold one by one after paying all liabilities and closing costs, would give shareholders $1.65 a share. What might a bidder plan to do?",
+      stem: "Grenvox Co's shares trade at $1.20. Its assets, sold one by one after paying all liabilities and closing costs, would give shareholders $1.65 a share. What might a bidder plan to do?",
       options: [
         "Buy the company and run it unchanged, because it is fairly priced",
         "Avoid the company, because its share price is above its asset value",
@@ -325,7 +325,7 @@
         2: "Nothing in the figures fixes the book value, and a bid would need to exceed the market price."
       },
       why: "When the market price is below net realisable value, a bidder can profit by buying the company and selling its assets: asset stripping. Break-up value is the floor of the target's worth.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2a-12", o: "f2a", type: "mc", marks: 2, diff: 2,
@@ -339,7 +339,7 @@
       answer: 3,
       wrong: { 0: "Specialised assets are hard to value because there is little market for them.", 1: "Receivables often realise less when a business closes.", 2: "Closing costs must be estimated and deducted." },
       why: "Realisable values are estimates of sale proceeds, not figures in the accounts. Taking figures straight from the accounts describes net book value, which is easy, not a difficulty.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2a-13", o: "f2a", type: "mc", marks: 2, diff: 1,
@@ -348,11 +348,11 @@
       answer: 0,
       wrong: { 1: "Net book value uses historical cost figures from the accounts.", 2: "Replacement value is the cost of buying the assets anew.", 3: "Market capitalisation is the number of shares times the share price." },
       why: "Break-up value, or net realisable value, is what shareholders receive from closing the business: realisable value of assets less liabilities and closing costs.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2a-14", o: "f2a", type: "mc", marks: 2, diff: 3,
-      stem: "Tewin Co, an advertising agency, has net assets of $2m at book value and $1.8m at realisable value. A buyer expects it to earn $1.5m after tax a year. Why might the buyer pay far more than $2m?",
+      stem: "Tewzar Co, an advertising agency, has net assets of $2m at book value and $1.8m at realisable value. A buyer expects it to earn $1.5m after tax a year. Why might the buyer pay far more than $2m?",
       options: [
         "Asset values are always overstated in service companies",
         "Its value lies in staff, clients and reputation",
@@ -362,47 +362,47 @@
       answer: 1,
       wrong: { 0: "Asset values are likely to understate, not overstate, a service company's worth.", 2: "Realisable value is the sellers' floor, not the buyer's maximum.", 3: "Internally built goodwill is not recognised, so book value leaves it out." },
       why: "An agency earns from its people, clients and reputation, which are not recognised as assets. Earnings of $1.5m a year are worth far more than $2m of net assets, so earnings or cash-flow methods fit better.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2a-15", o: "f2a", type: "mc", marks: 2, diff: 3,
-      stem: "Purley Co has 4 million ordinary shares. Its assets have a replacement cost of $9.2m and a realisable value of $7.0m. Liabilities are $3.0m, and closing the business would cost $0.4m. What are the net replacement cost and the net realisable value of a share?",
+      stem: "Purlozan Co has 4 million ordinary shares. Its assets have a replacement cost of $9.2m and a realisable value of $7.0m. Liabilities are $3.0m, and closing the business would cost $0.4m. What are the net replacement cost and the net realisable value of a share?",
       table: { caption: "Possible answers ($ a share)", head: ["Option", "Net replacement cost", "Net realisable value"], rows: [["A", "1.55", "0.90"], ["B", "1.55", "1.00"], ["C", "1.45", "0.90"], ["D", "2.30", "1.75"]] },
       options: ["A", "B", "C", "D"],
       answer: 0,
       wrong: { 1: "This leaves the closing costs out of net realisable value.", 2: "This deducts closing costs from replacement cost too, but they arise only if the business closes.", 3: "These figures leave out the liabilities altogether." },
       why: "Net replacement cost = ($9.2m - $3.0m) ÷ 4m = $1.55. Net realisable value = ($7.0m - $3.0m - $0.4m) ÷ 4m = $0.90. Closing costs belong to break-up value only.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // f2b
     {
       id: "f2b-01", o: "f2b", type: "num", marks: 2, diff: 1,
-      stem: "Selbourne Co has 4 million ordinary shares and earnings after tax of $1.2m. A suitable P/E ratio is 9. What is the value of one share? Give your answer in $ to two decimal places.",
+      stem: "Selvanor Co has 4 million ordinary shares and earnings after tax of $1.2m. A suitable P/E ratio is 9. What is the value of one share? Give your answer in $ to two decimal places.",
       answer: { value: 2.7, dp: 2, unit: "$" },
       steps: ["EPS = $1.2m ÷ 4m = $0.30.", "Value per share = $0.30 x 9 = $2.70."],
       why: "On the P/E method, value per share = EPS x P/E ratio.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2b-02", o: "f2b", type: "mc", marks: 2, diff: 2,
-      stem: "Hexham Co is unquoted. Its earnings after tax are $2.4m. The average P/E ratio of similar listed companies is 12, and the buyer reduces it by 25% because Hexham's shares are unquoted. What is the value of Hexham's equity?",
+      stem: "Hexalo Co is unquoted. Its earnings after tax are $2.4m. The average P/E ratio of similar listed companies is 12, and the buyer reduces it by 25% because Hexalo's shares are unquoted. What is the value of Hexalo's equity?",
       options: ["$28.8m", "$7.2m", "$36.0m", "$21.6m"],
       answer: 3,
       wrong: { 0: "This uses the listed P/E of 12 without the 25% reduction.", 1: "This takes 25% of the unadjusted value instead of reducing the P/E by 25%.", 2: "This raises the P/E by 25%, to 15, instead of reducing it." },
       why: "Adjusted P/E = 12 x 0.75 = 9. Value = $2.4m x 9 = $21.6m. The reduction reflects the lower marketability and higher risk of unquoted shares.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2b-03", o: "f2b", type: "num", marks: 2, diff: 1,
-      stem: "Atherby Co's earnings after tax are $900,000 a year and are not expected to grow. A suitable earnings yield is 12%. What is the value of Atherby's equity on the earnings yield method? Give your answer in $'000 to the nearest $'000.",
+      stem: "Athervik Co's earnings after tax are $900,000 a year and are not expected to grow. A suitable earnings yield is 12%. What is the value of Athervik's equity on the earnings yield method? Give your answer in $'000 to the nearest $'000.",
       answer: { value: 7500, dp: 0, unit: "$'000" },
       steps: ["Value = earnings ÷ earnings yield.", "= $900,000 ÷ 0.12 = $7,500,000."],
       why: "With no growth, value = earnings ÷ earnings yield. An earnings yield of 12% is the same as a P/E ratio of 8.33.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2b-04", o: "f2b", type: "num", marks: 2, diff: 2,
-      stem: "Colwyn Co has just reported earnings of $500,000. Earnings are expected to grow by 3% a year for ever. A suitable earnings yield is 12%. What is the value of Colwyn's equity on the earnings yield method with growth? Give your answer in $'000 to the nearest $'000.",
+      stem: "Colvrin Co has just reported annual earnings after tax of $500,000. Earnings are expected to grow by 3% a year for ever. A suitable earnings yield is 12%. What is the value of Colvrin's equity on the earnings yield method with growth? Give your answer in $'000 to the nearest $'000.",
       answer: { value: 5722, dp: 0, unit: "$'000" },
       steps: [
         "Next year's earnings = $500,000 x 1.03 = $515,000.",
@@ -410,11 +410,11 @@
         "To the nearest $'000: $5,722,000."
       ],
       why: "With constant growth, value = earnings x (1 + g) ÷ (earnings yield - g), the same form as the dividend growth model.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2b-05", o: "f2b", type: "mc", marks: 2, diff: 3,
-      stem: "Rowsley Co's profit after tax for last year was $2.0m. This includes a one-off gain of $0.3m after tax that will not recur. A buyer plans to cut directors' pay by $0.25m a year before tax. Tax is 20%. The buyer will use a P/E ratio of 8. What is Rowsley's value on this basis?",
+      stem: "Rowzell Co's profit after tax for last year was $2.0m. This includes a one-off gain of $0.3m after tax that will not recur. A buyer plans to cut directors' pay by $0.25m a year before tax. Tax is 20%. The buyer will use a P/E ratio of 8. What is Rowzell's value on this basis?",
       options: ["$13.6m", "$15.6m", "$15.2m", "$17.6m"],
       answer: 2,
       wrong: {
@@ -423,34 +423,34 @@
         3: "This adds the saving in pay but leaves in the one-off gain that will not recur."
       },
       why: "Sustainable earnings = $2.0m - $0.3m + $0.25m x (1 - 0.20) = $1.9m. Value = $1.9m x 8 = $15.2m.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2b-06", o: "f2b", type: "mc", marks: 2, diff: 3,
-      stem: "Barnet Co, with earnings of $5m and a P/E ratio of 14, plans to buy Ditton Co, with earnings of $1m and a P/E ratio of 10. Barnet expects synergies to add $0.4m a year to combined earnings and expects the combined company to have a P/E ratio of 13. What is the most Barnet should pay for Ditton?",
-      options: ["$10.0m", "$13.2m", "$18.2m", "$14.0m"],
+      stem: "Barnevo Co, with earnings of $5m and a P/E ratio of 14, plans to buy Ditzo Co, with earnings of $1m and a P/E ratio of 10. Barnevo expects synergies to add $0.5m a year to combined earnings and expects the combined company to have a P/E ratio of 13. What is the most Barnevo should pay for Ditzo?",
+      options: ["$10.0m", "$14.5m", "$19.5m", "$15.0m"],
       answer: 1,
       wrong: {
-        0: "This is Ditton's own value on its P/E, without the synergies or the new P/E.",
-        2: "This applies the combined P/E to Ditton's earnings and synergies only, ignoring the change in the P/E applied to Barnet's own earnings.",
-        3: "This applies Ditton's P/E of 10 to its earnings plus synergies, ignoring the combined P/E."
+        0: "This is Ditzo's own value on its P/E, without the synergies or the new P/E.",
+        2: "This applies the combined P/E to Ditzo's earnings and synergies only, ignoring the change in the P/E applied to Barnevo's own earnings.",
+        3: "This applies Ditzo's P/E of 10 to its earnings plus synergies, ignoring the combined P/E."
       },
-      why: "Combined value = ($5m + $1m + $0.4m) x 13 = $83.2m. Barnet alone = $5m x 14 = $70m. Maximum price = $83.2m - $70m = $13.2m.",
-      rev: []
+      why: "Combined value = ($5m + $1m + $0.5m) x 13 = $84.5m. Barnevo alone = $5m x 14 = $70m. Maximum price = $84.5m - $70m = $14.5m.",
+      rev: ["fact"]
     },
     {
       id: "f2b-07", o: "f2b", type: "mc", marks: 2, diff: 1,
-      stem: "Which P/E ratio is most suitable for valuing Lanark Co, an unquoted maker of garden furniture?",
+      stem: "Which P/E ratio is most suitable for valuing Lanvick Co, an unquoted maker of garden furniture?",
       options: [
         "A listed garden furniture maker's P/E, adjusted",
         "The P/E of the whole stock market, used as it stands",
-        "Lanark's own P/E, from its last share sale",
+        "Lanvick's own P/E, from its last share sale",
         "The P/E of the buyer, whatever its industry"
       ],
       answer: 0,
-      wrong: { 1: "A market-wide P/E mixes industries with very different risk and growth.", 2: "An unquoted company has no market price, so it has no reliable P/E of its own.", 3: "The buyer's P/E reflects the buyer's business, not Lanark's." },
-      why: "A proxy in the same industry has similar risk and growth. Its P/E is then adjusted, usually down, for Lanark's size and the lower marketability of unquoted shares.",
-      rev: []
+      wrong: { 1: "A market-wide P/E mixes industries with very different risk and growth.", 2: "An unquoted company has no market price, so it has no reliable P/E of its own.", 3: "The buyer's P/E reflects the buyer's business, not Lanvick's." },
+      why: "A proxy in the same industry has similar risk and growth. Its P/E is then adjusted, usually down, for Lanvick's size and the lower marketability of unquoted shares.",
+      rev: ["solve", "fact"]
     },
     {
       id: "f2b-08", o: "f2b", type: "mr", marks: 2, diff: 2,
@@ -465,7 +465,7 @@
       answer: [0, 2],
       wrong: { 1: "Faster growth would justify a higher P/E, not a lower one.", 3: "Lower gearing means lower financial risk, which would support a higher P/E.", 4: "A long record of stable profits lowers risk, which supports a higher P/E." },
       why: "Unquoted shares are less marketable, and less public information means more risk for the buyer. Both lower what investors pay for each $1 of earnings.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2b-09", o: "f2b", type: "match", marks: 2, diff: 1,
@@ -479,15 +479,15 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "Earnings yield = EPS ÷ price = 1 ÷ P/E. Investors pay more per $1 of earnings when they expect growth. The P/E method multiplies earnings after tax; valuing dividends is the dividend valuation model.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2b-10", o: "f2b", type: "num", marks: 2, diff: 2,
-      stem: "Shapwick Co, a listed company, has a share price of $5.10 and earnings per share of $0.425. Fenby Co, an unquoted company in the same industry, has earnings per share of $0.28. Using Shapwick's P/E ratio without adjustment, what is the value of a Fenby share? Give your answer in $ to two decimal places.",
+      stem: "Shapzen Co, a listed company, has a share price of $5.10 and earnings per share of $0.425. Fenvaro Co, an unquoted company in the same industry, has earnings per share of $0.28. Using Shapzen's P/E ratio without adjustment, what is the value of a Fenvaro share? Give your answer in $ to two decimal places.",
       answer: { value: 3.36, dp: 2, unit: "$" },
-      steps: ["Shapwick's P/E = $5.10 ÷ $0.425 = 12.", "Fenby's value per share = $0.28 x 12 = $3.36."],
+      steps: ["Shapzen's P/E = $5.10 ÷ $0.425 = 12.", "Fenvaro's value per share = $0.28 x 12 = $3.36."],
       why: "The proxy's P/E is its price divided by its EPS; applied to the target's EPS it gives a value per share.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2b-11", o: "f2b", type: "mc", marks: 2, diff: 2,
@@ -496,7 +496,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also true: earnings must be on a comparable basis.", 1: "Statement 1 is also true: value depends on future earnings.", 3: "Both statements are true." },
       why: "Value rests on future, sustainable earnings, and a proxy's P/E applies only to earnings measured in the same way.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2b-12", o: "f2b", type: "mc", marks: 2, diff: 1,
@@ -509,11 +509,11 @@
         2: "Nominal value is a legal figure with no link to the market's view of earnings."
       },
       why: "Earnings yield = EPS ÷ market price per share, the inverse of the P/E ratio.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2b-13", o: "f2b", type: "mc", marks: 2, diff: 2,
-      stem: "Bowland Co has 6 million ordinary shares. Its profit after tax is $3.2m and it pays a preference dividend of $0.2m. It pays 40% of its earnings to ordinary shareholders as dividends. A suitable P/E ratio is 10. What is the value of an ordinary share?",
+      stem: "Bowlix Co has 6 million ordinary shares. Its profit after tax is $3.2m and it pays a preference dividend of $0.2m. It pays 40% of its earnings to ordinary shareholders as dividends. A suitable P/E ratio is 10. What is the value of an ordinary share?",
       options: ["$5.33", "$2.00", "$5.00", "$5.67"],
       answer: 2,
       wrong: {
@@ -522,7 +522,7 @@
         3: "This adds the preference dividend to profit instead of deducting it."
       },
       why: "EPS = ($3.2m - $0.2m) ÷ 6m = $0.50. Value = $0.50 x 10 = $5.00. The payout ratio does not enter the P/E method.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2b-14", o: "f2b", type: "mc", marks: 2, diff: 2,
@@ -536,43 +536,43 @@
       answer: 0,
       wrong: { 1: "Different policies change reported earnings, which is a limitation.", 2: "An imperfect proxy is a limitation: its P/E needs adjusting with judgement.", 3: "Earnings differ from cash flows, which is a limitation compared with DCF." },
       why: "Speed and the use of public data are strengths of the P/E method. Policy-driven earnings, imperfect proxies and the gap between earnings and cash are its limitations.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2b-15", o: "f2b", type: "num", marks: 2, diff: 2,
-      stem: "Wetherby Co has just reported earnings per share of $0.40, which are expected to grow by 4% a year for ever. A suitable earnings yield is 10%. What is the value of a Wetherby share on the earnings yield method with growth? Give your answer in $ to two decimal places.",
+      stem: "Wethrix Co has just reported earnings per share of $0.40, which are expected to grow by 4% a year for ever. A suitable earnings yield is 10%. What is the value of a Wethrix share on the earnings yield method with growth? Give your answer in $ to two decimal places.",
       answer: { value: 6.93, dp: 2, unit: "$" },
       steps: [
         "Next year's EPS = $0.40 x 1.04 = $0.416.",
         "Value = $0.416 ÷ (0.10 - 0.04) = $0.416 ÷ 0.06 = $6.9333, or $6.93."
       ],
       why: "With constant growth, value per share = EPS x (1 + g) ÷ (earnings yield - g).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // f2c
     {
       id: "f2c-01", o: "f2c", type: "num", marks: 2, diff: 1,
-      stem: "Kirtle Co pays a constant dividend of $0.36 a share each year and expects to do so for ever. Shareholders require a return of 12%. What is the value of a Kirtle share, ex-dividend? Give your answer in $ to two decimal places.",
+      stem: "Kirtalo Co pays a constant dividend of $0.36 a share each year and expects to do so for ever. Shareholders require a return of 12%. What is the value of a Kirtalo share, ex-dividend? Give your answer in $ to two decimal places.",
       answer: { value: 3, dp: 2, unit: "$" },
       steps: ["P0 = D ÷ ke = $0.36 ÷ 0.12 = $3.00."],
       why: "A constant dividend for ever is a perpetuity, so its present value is the dividend divided by the cost of equity.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2c-02", o: "f2c", type: "num", marks: 2, diff: 1,
-      stem: "Moreton Co has just paid a dividend of $0.40 a share. Dividends are expected to grow by 5% a year for ever, and shareholders require a return of 11%. What is the ex-dividend value of a Moreton share? Give your answer in $ to two decimal places.",
+      stem: "Morvex Co has just paid a dividend of $0.40 a share. Dividends are expected to grow by 5% a year for ever, and shareholders require a return of 11%. What is the ex-dividend value of a Morvex share? Give your answer in $ to two decimal places.",
       answer: { value: 7, dp: 2, unit: "$" },
       steps: [
         "Next year's dividend = $0.40 x 1.05 = $0.42.",
         "P0 = $0.42 ÷ (0.11 - 0.05) = $0.42 ÷ 0.06 = $7.00."
       ],
       why: "The dividend growth model: P0 = D0(1 + g) ÷ (ke - g).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2c-03", o: "f2c", type: "mc", marks: 2, diff: 3,
-      stem: "Larbert Co's dividend per share four years ago was $0.400 and the dividend just paid is $0.486. Growth is expected to continue at the same rate, rounded to the nearest whole per cent. Shareholders require 10%. What is the ex-dividend value of a Larbert share?",
-      table: { caption: "Larbert Co: dividends per share", head: ["Year", "Dividend ($)"], rows: [
+      stem: "Larvetta Co's dividend per share four years ago was $0.400 and the dividend just paid is $0.486. Growth is expected to continue at the same rate, rounded to the nearest whole per cent. Shareholders require 10%. What is the ex-dividend value of a Larvetta share?",
+      table: { caption: "Larvetta Co: dividends per share", head: ["Year", "Dividend ($)"], rows: [
   ["4 years ago", "0.400"],
   ["3 years ago", "0.420"],
   ["2 years ago", "0.441"],
@@ -587,20 +587,20 @@
         3: "This adds the growth rate to the cost of equity instead of subtracting it."
       },
       why: "g = (0.486 ÷ 0.400)^(1/4) - 1 = 4.99%, or 5%. P0 = $0.486 x 1.05 ÷ (0.10 - 0.05) = $0.5103 ÷ 0.05 = $10.21.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2c-04", o: "f2c", type: "num", marks: 2, diff: 2,
-      stem: "Inverkip Co has earnings per share of $0.50 and pays out 60% of its earnings as dividends; the dividend has just been paid. It earns a return of 15% on the earnings it retains, and this is expected to continue. Shareholders require 12%. Using Gordon's growth approximation, what is the ex-dividend value of an Inverkip share? Give your answer in $ to two decimal places.",
-      answer: { value: 5.3, dp: 2, unit: "$" },
+      stem: "Invexa Co has earnings per share of $0.60 and pays out 60% of its earnings as dividends; the dividend has just been paid. It earns a return of 15% on the earnings it retains, and this is expected to continue. Shareholders require 12%. Using Gordon's growth approximation, what is the ex-dividend value of an Invexa share? Give your answer in $ to two decimal places.",
+      answer: { value: 6.36, dp: 2, unit: "$" },
       steps: [
         "Retention ratio b = 1 - 0.60 = 0.40.",
         "g = b x re = 0.40 x 15% = 6%.",
-        "D0 = $0.50 x 60% = $0.30; D1 = $0.30 x 1.06 = $0.318.",
-        "P0 = $0.318 ÷ (0.12 - 0.06) = $5.30."
+        "D0 = $0.60 x 60% = $0.36; D1 = $0.36 x 1.06 = $0.3816.",
+        "P0 = $0.3816 ÷ (0.12 - 0.06) = $6.36."
       ],
       why: "Gordon's growth approximation, g = b x re, links growth to the share of earnings reinvested and the return on them; the growth model then gives the value.",
-      rev: []
+      rev: ["fact"]
     },
     {
       id: "f2c-05", o: "f2c", type: "mc", marks: 2, diff: 2,
@@ -613,7 +613,7 @@
         3: "Book value comes from the statement of financial position, not from dividends."
       },
       why: "The model discounts dividends from next year onwards, so the share it values carries no right to the dividend just paid: an ex-dividend value.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2c-06", o: "f2c", type: "mr", marks: 2, diff: 2,
@@ -632,11 +632,11 @@
         4: "The model gives an ex-dividend value, just after a dividend has been paid."
       },
       why: "P0 = D0(1 + g) ÷ (ke - g) needs constant growth for ever and ke above g; otherwise the formula gives no meaningful value.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2c-07", o: "f2c", type: "mc", marks: 2, diff: 2,
-      stem: "Tilbrook Co is expected to generate free cash flows of $4m a year for ever. Its WACC is 10%. The market value of its debt is $12m, and it has 5 million shares. What is the value of a Tilbrook share on a discounted cash flow basis?",
+      stem: "Tilvaro Co is expected to generate free cash flows of $4m a year for ever. Its WACC is 10%. The market value of its debt is $12m, and it has 5 million shares. What is the value of a Tilvaro share on a discounted cash flow basis?",
       options: ["$8.00", "$10.40", "$0.80", "$5.60"],
       answer: 3,
       wrong: {
@@ -645,11 +645,11 @@
         2: "This is one year's free cash flow per share, not the present value of all future ones."
       },
       why: "Value of the firm = $4m ÷ 0.10 = $40m. Equity = $40m - $12m = $28m. Per share = $28m ÷ 5m = $5.60.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2c-08", o: "f2c", type: "num", marks: 2, diff: 3,
-      stem: "A buyer forecasts that Elsdon Co will generate free cash flows of $2.0m in year 1 and $2.5m in year 2. After year 2, free cash flows will grow by 4% a year for ever. Elsdon's WACC is 10%. Using the discount factors in the tables, what is the value of Elsdon as a whole (the firm)? Give your answer in $m to one decimal place.",
+      stem: "A buyer forecasts that Elzdrin Co will generate free cash flows of $2.0m in year 1 and $2.5m in year 2. After year 2, free cash flows will grow by 4% a year for ever. Elzdrin's WACC is 10%. Using the discount factors in the tables, what is the value of Elzdrin as a whole (the firm)? Give your answer in $m to one decimal place.",
       answer: { value: 39.7, dp: 1, unit: "$m" },
       steps: [
         "PV of year 1 = $2.0m x 0.909 = $1.818m.",
@@ -659,7 +659,7 @@
         "Value of the firm = $1.818m + $2.065m + $35.793m = $39.676m, or $39.7m."
       ],
       why: "DCF values the firm as the PV of forecast free cash flows plus the PV of a terminal value found with the growth formula at the end of the forecast period.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2c-09", o: "f2c", type: "match", marks: 2, diff: 2,
@@ -673,16 +673,16 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 0],
       why: "A minority holder receives only dividends; a controlling buyer directs the cash flows. With no dividends the model gives nothing. Because value depends on ke - g, small changes in g move it a lot.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2c-10", o: "f2c", type: "mc", marks: 2, diff: 3,
-      stem: "Arncliffe Co has just paid a dividend of $0.60 a share. Shareholders require 9%. An analyst has raised her estimate of the constant growth rate in dividends from 4% to 5%. What is the value of a share on her new estimate?",
+      stem: "Arnvelle Co has just paid a dividend of $0.60 a share. Shareholders require 9%. An analyst has raised her estimate of the constant growth rate in dividends from 4% to 5%. What is the value of a share on her new estimate?",
       options: ["$15.00", "$12.60", "$15.75", "$12.48"],
       answer: 2,
       wrong: { 0: "This uses the dividend just paid instead of next year's dividend.", 1: "This raises next year's dividend to $0.63 but keeps the old denominator of 0.05.", 3: "This is the value on the old estimate of 4% growth." },
       why: "P0 = $0.60 x 1.05 ÷ (0.09 - 0.05) = $0.63 ÷ 0.04 = $15.75, up from $12.48 at 4%: a small change in g moves the value a lot.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2c-11", o: "f2c", type: "mc", marks: 2, diff: 2,
@@ -695,7 +695,7 @@
         3: "Statement 1 is true: synergies are part of the target's value to the bidder."
       },
       why: "The value to the bidder includes the synergies it gains. Discounting at the bidder's WACC is right only if the target has the same business and financial risk.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2c-12", o: "f2c", type: "match", marks: 2, diff: 2,
@@ -708,22 +708,22 @@
       cols: ["WACC", "Cost of equity", "Cost of debt"],
       answer: [0, 1, 1],
       why: "Cash flows to all investors are discounted at the WACC to value the firm. Cash flows and dividends that belong to shareholders alone are discounted at the cost of equity.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2c-13", o: "f2c", type: "num", marks: 2, diff: 1,
-      stem: "Branksea Co will pay a dividend of $0.20 a share next year. Dividends will then grow by 6% a year for ever. Shareholders require 13%. What is the ex-dividend value of a Branksea share today? Give your answer in $ to two decimal places.",
+      stem: "Branzo Co will pay a dividend of $0.20 a share next year. Dividends will then grow by 6% a year for ever. Shareholders require 13%. What is the ex-dividend value of a Branzo share today? Give your answer in $ to two decimal places.",
       answer: { value: 2.86, dp: 2, unit: "$" },
       steps: [
         "Next year's dividend D1 is given: $0.20.",
         "P0 = D1 ÷ (ke - g) = $0.20 ÷ (0.13 - 0.06) = $0.20 ÷ 0.07 = $2.857, or $2.86."
       ],
       why: "When next year's dividend is given, it replaces D0(1 + g) in the growth model; growing it again would count a year's growth twice.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2c-14", o: "f2c", type: "mc", marks: 2, diff: 2,
-      stem: "In a DCF valuation of Cawston Co, the terminal value makes up 80% of the total. What does this mean for the reliability of the valuation?",
+      stem: "In a DCF valuation of Cawzel Co, the terminal value makes up 80% of the total. What does this mean for the reliability of the valuation?",
       options: [
         "It is highly reliable, because it rests on a formula",
         "It depends heavily on long-term growth and discount rate estimates",
@@ -733,11 +733,11 @@
       answer: 1,
       wrong: { 0: "Using a formula does not make its inputs certain.", 2: "The terminal value is very sensitive to the discount rate, especially through ke - g or WACC - g.", 3: "Cash flows far in the future are the least certain part of a forecast." },
       why: "A terminal value capitalises cash flows far into the future with an assumed growth rate. When it dominates, small changes in growth or the discount rate swing the whole valuation.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f2c-15", o: "f2c", type: "mc", marks: 2, diff: 2,
-      stem: "Hesketh Co has never paid a dividend and does not plan to pay one for at least five years. A buyer of the whole company wants to value it. Which method is LEAST suitable?",
+      stem: "Heskaro Co has never paid a dividend and does not plan to pay one for at least five years. A buyer of the whole company wants to value it. Which method is LEAST suitable?",
       options: [
         "Discounted free cash flows",
         "The P/E method with a listed proxy",
@@ -747,11 +747,11 @@
       answer: 2,
       wrong: {
         0: "DCF values the cash flows the buyer will control, whether or not dividends are paid.",
-        1: "The P/E method works from earnings, which Hesketh has even without dividends.",
+        1: "The P/E method works from earnings, which Heskaro has even without dividends.",
         3: "Net realisable value gives the floor and does not depend on dividends."
       },
       why: "With no dividend, the growth model has nothing to grow from. Methods based on earnings, cash flows or assets still work.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [
@@ -759,9 +759,9 @@
       id: "mtq-f2-01",
       area: "f",
       o: ["f2a", "f2b", "f2c"],
-      scenario: "Corvane Co, a listed company, is considering a bid for all the shares of Tessaly Co, an unquoted company in the same industry. Tessaly has 8 million ordinary shares and no preference shares or debt. Its figures are shown below. Corvane would reduce the sector's average P/E ratio by 20% to allow for the fact that Tessaly's shares are unquoted. Tessaly's latest earnings contain no unusual items.",
+      scenario: "Corvane Co, a listed company, is considering a bid for all the shares of Tezmira Co, an unquoted company in the same industry. Tezmira has 8 million ordinary shares and no preference shares or debt. Its figures are shown below. Corvane would reduce the sector's average P/E ratio by 20% to allow for the fact that Tezmira's shares are unquoted. Tezmira's latest earnings contain no unusual items.",
       table: {
-        caption: "Tessaly Co: information for the valuation",
+        caption: "Tezmira Co: information for the valuation",
         head: ["Item", "Figure"],
         rows: [
           ["Net assets at book value", "$14.0m"],
@@ -770,43 +770,43 @@
           ["Average P/E ratio of listed companies in the sector", "10"],
           ["Dividend per share, just paid", "$0.21"],
           ["Expected constant growth in dividends", "4% a year"],
-          ["Cost of equity for a company like Tessaly", "14%"]
+          ["Cost of equity for a company like Tezmira", "14%"]
         ]
       },
       items: [
         {
           id: "mtq-f2-01-1", type: "num", marks: 2, diff: 1,
-          stem: "What is the value of a Tessaly share on a net realisable value basis? Give your answer in $ to two decimal places.",
+          stem: "What is the value of a Tezmira share on a net realisable value basis? Give your answer in $ to two decimal places.",
           answer: { value: 1.4, dp: 2, unit: "$" },
           steps: ["Value per share = $11.2m ÷ 8m shares = $1.40."],
           why: "Net realisable value, after closing costs, divided by the number of ordinary shares gives the break-up value per share.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-f2-01-2", type: "mc", marks: 2, diff: 2,
-          stem: "What is the value of Tessaly's equity on the P/E method, as Corvane plans to apply it?",
+          stem: "What is the value of Tezmira's equity on the P/E method, as Corvane plans to apply it?",
           options: ["$30.0m", "$36.0m", "$24.0m", "$19.2m"],
           answer: 2,
           wrong: { 0: "This uses the sector P/E of 10 without the 20% reduction.", 1: "This raises the P/E by 20%, to 12, instead of reducing it.", 3: "This applies the 20% reduction twice, giving a P/E of 6.4." },
           why: "Adjusted P/E = 10 x 0.80 = 8. Value = $3.0m x 8 = $24.0m, or $3.00 a share.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-f2-01-3", type: "num", marks: 2, diff: 2,
-          stem: "What is the value of a Tessaly share using the dividend growth model? Give your answer in $ to two decimal places.",
+          stem: "What is the value of a Tezmira share using the dividend growth model? Give your answer in $ to two decimal places.",
           answer: { value: 2.18, dp: 2, unit: "$" },
           steps: [
             "Next year's dividend = $0.21 x 1.04 = $0.2184.",
             "P0 = $0.2184 ÷ (0.14 - 0.04) = $2.184, or $2.18."
           ],
           why: "The dividend growth model: P0 = D0(1 + g) ÷ (ke - g).",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-f2-01-4", type: "mr", marks: 2, diff: 2,
-          stem: "Which TWO of the following statements about these valuations of Tessaly are correct?",
+          stem: "Which TWO of the following statements about these valuations of Tezmira are correct?",
           options: [
-            "The realisable value is the least Tessaly's shareholders should accept",
+            "The realisable value is the least Tezmira's shareholders should accept",
             "The P/E value includes the synergies Corvane expects",
             "The dividend growth model suits a minority holding better than control",
             "The book value of $14.0m is the most reliable guide to the price",
@@ -814,29 +814,29 @@
           ],
           answer: [0, 2],
           wrong: {
-            1: "The P/E value applies an adjusted sector ratio to Tessaly's own earnings; no synergies are included.",
+            1: "The P/E value applies an adjusted sector ratio to Tezmira's own earnings; no synergies are included.",
             3: "Book value rests on historical cost and leaves out goodwill, so it is a weak guide.",
             4: "The model gives an ex-dividend value: the dividend just paid is not included."
           },
-          why: "Break-up value is the shareholders' floor. A minority holder receives only dividends, while Corvane, buying control, can direct Tessaly's cash flows.",
-          rev: []
+          why: "Break-up value is the shareholders' floor. A minority holder receives only dividends, while Corvane, buying control, can direct Tezmira's cash flows.",
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-f2-01-5", type: "match", marks: 2, diff: 2,
-          stem: "Are the following statements about the valuation of Tessaly true or false?",
+          stem: "Are the following statements about the valuation of Tezmira true or false?",
           rows: [
-            "Reducing the sector P/E allows for the lower marketability of Tessaly's shares.",
-            "If Tessaly's earnings had included a one-off gain, it should be left in when applying the P/E ratio.",
+            "Reducing the sector P/E allows for the lower marketability of Tezmira's shares.",
+            "If Tezmira's earnings had included a one-off gain, it should be left in when applying the P/E ratio.",
             "The value from the dividend growth model is sensitive to the estimate of growth.",
-            "The realisable value includes the value of Tessaly's goodwill."
+            "The realisable value includes the value of Tezmira's goodwill."
           ],
           cols: ["True", "False"],
           answer: [0, 1, 0, 1],
           why: "Unquoted shares are harder to sell, so the ratio is cut. One-off gains are removed to find sustainable earnings. The growth model hinges on ke - g. Selling assets one by one realises no goodwill.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   cr: []
