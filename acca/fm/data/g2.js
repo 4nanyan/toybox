@@ -331,7 +331,7 @@
     },
     {
       id: "g2a-15", o: "g2a", type: "mc", marks: 2, diff: 3,
-      stem: "Gilda Marne, an investor, says: 'The forward rate shows the euro at a discount to the dollar, so the market is betting the euro will fall.' What does four-way equivalence say about her view?",
+      stem: "Gilda Nyambura, an investor, says: 'The forward rate shows the euro at a discount to the dollar, so the market is betting the euro will fall.' What does four-way equivalence say about her view?",
       options: [
         "The discount reflects only the bank's dealing margin",
         "The discount reflects the interest difference, which also predicts the expected fall",
@@ -435,7 +435,7 @@
     },
     {
       id: "g2b-09", o: "g2b", type: "num", marks: 2, diff: 3,
-      stem: "Selwick Co, a dollar company, expects a net cash flow of €500,000 from a project in year 2. The spot rate is €1.2500 = $1, and inflation is expected to be 4% a year in the euro area and 2% in the dollar country. Using purchasing power parity to forecast the rate, what is the year 2 cash flow in dollars? Give your answer to the nearest $.",
+      stem: "Pruvenza Co, a dollar company, expects a net cash flow of €500,000 from a project in year 2. The spot rate is €1.2500 = $1, and inflation is expected to be 4% a year in the euro area and 2% in the dollar country. Using purchasing power parity to forecast the rate, what is the year 2 cash flow in dollars? Give your answer to the nearest $.",
       answer: { value: 384763, dp: 0, unit: "$" },
       steps: [
         "Year 2 rate = 1.2500 x (1.04 ÷ 1.02)^2 = 1.299577 euros per $1.",

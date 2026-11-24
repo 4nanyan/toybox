@@ -130,7 +130,7 @@
     },
     {
       id: "g1a-03", o: "g1a", type: "num", marks: 2, diff: 1,
-      stem: "Tamsford Co agreed a sale for €720,000 when the spot rate was €1.2000 = $1. When the customer paid, the spot rate was €1.2500 = $1. By how much did the dollar value of the receipt fall? Give your answer to the nearest $.",
+      stem: "Ilsavrent Co agreed a sale for €720,000 when the spot rate was €1.2000 = $1. When the customer paid, the spot rate was €1.2500 = $1. By how much did the dollar value of the receipt fall? Give your answer to the nearest $.",
       answer: { value: 24000, dp: 0, unit: "$" },
       steps: [
         "Value when agreed = €720,000 ÷ 1.2000 = $600,000.",
@@ -314,8 +314,8 @@
     },
     {
       id: "g1b-03", o: "g1b", type: "num", marks: 2, diff: 2,
-      stem: "Corrick Co has the interest-sensitive items below, all re-pricing in the next three months. If interest rates rise by 0.75% a year, by how much will its net interest fall over a year? Give your answer to the nearest $.",
-      table: { caption: "Corrick Co: items re-pricing in the next three months", head: ["Item", "$m"], rows: [["Floating-rate deposits", "12"], ["Floating-rate bank loans", "30"], ["Short-term loans to be rolled over", "6"]] },
+      stem: "Zelvantor Co has the interest-sensitive items below, all re-pricing in the next three months. If interest rates rise by 0.75% a year, by how much will its net interest fall over a year? Give your answer to the nearest $.",
+      table: { caption: "Zelvantor Co: items re-pricing in the next three months", head: ["Item", "$m"], rows: [["Floating-rate deposits", "12"], ["Floating-rate bank loans", "30"], ["Short-term loans to be rolled over", "6"]] },
       answer: { value: 180000, dp: 0, unit: "$" },
       steps: [
         "Interest-sensitive liabilities = $30m + $6m = $36m.",
@@ -465,14 +465,14 @@
     },
     {
       id: "g1b-15", o: "g1b", type: "mr", marks: 2, diff: 3,
-      stem: "Imogen Vale is preparing a gap analysis for Pellow Co, whose interest-sensitive items re-price as shown below. Which TWO statements are correct?",
-      table: { caption: "Pellow Co: items re-pricing ($m)", head: ["Re-pricing in", "Rate-sensitive assets", "Rate-sensitive liabilities"], rows: [["Month 1", "10", "4"], ["Months 2-3", "3", "12"]] },
+      stem: "Imogen Vale is preparing a gap analysis for Quarmiden Co, whose interest-sensitive items re-price as shown below. Which TWO statements are correct?",
+      table: { caption: "Quarmiden Co: items re-pricing ($m)", head: ["Re-pricing in", "Rate-sensitive assets", "Rate-sensitive liabilities"], rows: [["Month 1", "10", "4"], ["Months 2-3", "3", "12"]] },
       options: [
-        "In month 1, Pellow gains if interest rates rise",
-        "In months 2-3, Pellow has a positive gap",
+        "In month 1, Quarmiden gains if interest rates rise",
+        "In months 2-3, Quarmiden has a positive gap",
         "Over the three months as a whole, rate-sensitive liabilities exceed rate-sensitive assets by $3m",
-        "Pellow's exposure can be judged from the three-month totals alone",
-        "Pellow faces basis risk because the amounts in each period differ"
+        "Quarmiden's exposure can be judged from the three-month totals alone",
+        "Quarmiden faces basis risk because the amounts in each period differ"
       ],
       answer: [0, 2],
       wrong: { 1: "In months 2-3 liabilities of $12m exceed assets of $3m: a negative gap of $9m.", 3: "The totals hide a positive gap in month 1 and a larger negative gap later; the timing of re-pricing matters.", 4: "Unequal amounts re-pricing are gap exposure; basis risk concerns different reference rates." },
@@ -483,12 +483,12 @@
   mtq: [
     {
       id: "mtq-g1-01", area: "g", o: ["g1a", "g1b"],
-      scenario: "Quintara Co is based in a dollar country. It makes garden tools at home and sells about 40% of them in Europe, invoiced in euros on 60-day credit; its main rival makes similar tools in Europe. It owns a sales subsidiary in Europe whose net assets of €15 million are financed by equity from the parent. Quintara's own borrowings, shown below, are all in dollars. Its board has asked the treasurer, Anton Rees, to report on the company's currency and interest rate risks.",
-      table: { caption: "Quintara Co: interest-sensitive items re-pricing in the next three months", head: ["Item", "$m"], rows: [["Floating-rate bank loan (interbank rate plus 2%)", "22"], ["Overdraft (base rate plus 3%)", "4"], ["Floating-rate deposits (base rate)", "9"]] },
+      scenario: "Vexmorin Co is based in a dollar country. It makes garden tools at home and sells about 40% of them in Europe, invoiced in euros on 60-day credit; its main rival makes similar tools in Europe. It owns a sales subsidiary in Europe whose net assets of €15 million are financed by equity from the parent. Vexmorin's own borrowings, shown below, are all in dollars. Its board has asked the treasurer, Anton Mendaro, to report on the company's currency and interest rate risks.",
+      table: { caption: "Vexmorin Co: interest-sensitive items re-pricing in the next three months", head: ["Item", "$m"], rows: [["Floating-rate bank loan (interbank rate plus 2%)", "22"], ["Overdraft (base rate plus 3%)", "4"], ["Floating-rate deposits (base rate)", "9"]] },
       items: [
         {
           id: "mtq-g1-01-1", type: "match", marks: 2, diff: 2,
-          stem: "Match each of Quintara's exposures to the kind of currency risk it creates.",
+          stem: "Match each of Vexmorin's exposures to the kind of currency risk it creates.",
           rows: [
             "Euro invoices awaiting payment from European customers",
             "Reporting the European subsidiary's net assets in the group accounts",
@@ -501,7 +501,7 @@
         },
         {
           id: "mtq-g1-01-2", type: "num", marks: 2, diff: 2,
-          stem: "What is Quintara's interest rate gap for the next three months? Give your answer in $ million as a positive number, to the nearest whole number.",
+          stem: "What is Vexmorin's interest rate gap for the next three months? Give your answer in $ million as a positive number, to the nearest whole number.",
           answer: { value: 17, dp: 0, unit: "$m" },
           steps: [
             "Interest-sensitive liabilities = $22m + $4m = $26m.",
@@ -513,7 +513,7 @@
         },
         {
           id: "mtq-g1-01-3", type: "mc", marks: 2, diff: 2,
-          stem: "Which change in interest rates would harm Quintara, and why?",
+          stem: "Which change in interest rates would harm Vexmorin, and why?",
           options: [
             "A fall, because its deposits would earn less",
             "A rise, because more liabilities than assets re-price",
@@ -527,7 +527,7 @@
         },
         {
           id: "mtq-g1-01-4", type: "mr", marks: 2, diff: 3,
-          stem: "Anton is considering ways to narrow Quintara's interest rate gap for the next three months. Which TWO actions would narrow it?",
+          stem: "Anton is considering ways to narrow Vexmorin's interest rate gap for the next three months. Which TWO actions would narrow it?",
           options: [
             "Fixing the rate on $10m of the bank loan",
             "Using $4m of the deposits to repay the overdraft",
@@ -537,12 +537,12 @@
           ],
           answer: [0, 2],
           wrong: { 1: "Rate-sensitive assets and liabilities both fall by $4m, so the gap is unchanged.", 3: "This removes rate-sensitive assets, widening the gap.", 4: "Invoicing in dollars manages currency risk, not the interest rate gap." },
-          why: "Quintara has more rate-sensitive liabilities than assets. Moving part of the borrowing to fixed rates takes it out of the items that re-price, so the gap narrows.",
+          why: "Vexmorin has more rate-sensitive liabilities than assets. Moving part of the borrowing to fixed rates takes it out of the items that re-price, so the gap narrows.",
           rev: ["fact"]
         },
         {
           id: "mtq-g1-01-5", type: "mc", marks: 2, diff: 2,
-          stem: "Which action would best reduce Quintara's translation risk on its European subsidiary?",
+          stem: "Which action would best reduce Vexmorin's translation risk on its European subsidiary?",
           options: [
             "Invoicing European customers in dollars",
             "Buying forward the euros due from customers",
@@ -550,7 +550,7 @@
             "Fixing the rate on the dollar bank loan"
           ],
           answer: 2,
-          wrong: { 0: "Invoicing in dollars moves transaction risk to customers; the subsidiary's net assets are still in euros.", 1: "Quintara receives euros, so it would sell them forward, and that covers transaction risk only.", 3: "Fixing the dollar loan rate manages interest rate risk, not currency risk." },
+          wrong: { 0: "Invoicing in dollars moves transaction risk to customers; the subsidiary's net assets are still in euros.", 1: "Vexmorin receives euros, so it would sell them forward, and that covers transaction risk only.", 3: "Fixing the dollar loan rate manages interest rate risk, not currency risk." },
           why: "A euro loan is a euro liability that offsets the subsidiary's euro assets when both are translated: matching.",
           rev: ["solve", "fact"]
         }
