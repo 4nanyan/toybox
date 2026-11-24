@@ -251,7 +251,7 @@
       answer: 3,
       wrong: { 0: "Nothing suggests the information is late; the problem is that years cannot be set side by side.", 1: "Each year's figure could still be checked by an expert; the difficulty is comparing the years.", 2: "Each year's statements may be clear on their own; the difficulty lies between the years." },
       why: "Comparability lets users see similarities and differences over time and between entities. Unannounced yearly changes of method, without restatement, stop Ama comparing one year with the next.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2a-17", o: "b2a", type: "mr", marks: 2, diff: 2,
@@ -269,7 +269,7 @@
       answer: [1,3,5,7],
       wrong: { 0: "Relevance is one of the two fundamental qualitative characteristics.", 2: "Prudence supports neutrality, which is part of faithful representation; it is not a characteristic of its own.", 4: "Faithful representation is the other fundamental qualitative characteristic.", 6: "Materiality is an entity-specific aspect of relevance, not an enhancing characteristic." },
       why: "The Conceptual Framework names two fundamental characteristics, relevance and faithful representation, and four that enhance them: comparability, verifiability, timeliness and understandability.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b2a-18", o: "b2a", type: "mr", marks: 2, diff: 3,
@@ -287,7 +287,7 @@
       answer: [1,3,5,7],
       wrong: { 0: "Complex matters are not left out to make information easier; leaving them out would make it incomplete and could mislead.", 2: "Comparability allows for different policies if they are disclosed; uniform policies are not required.", 4: "Timeliness enhances usefulness; the fundamental characteristics are relevance and faithful representation.", 6: "Verifiable means knowledgeable, independent observers could reach consensus; an audit is not required." },
       why: "Relevance is the capacity to make a difference to decisions; faithful representation is complete, neutral and free from error; verifiability means independent observers could agree; information can lose its usefulness if it arrives too late.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: []

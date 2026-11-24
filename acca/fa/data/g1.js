@@ -425,7 +425,7 @@
       answer: 0,
       wrong: { 1: "The statement of financial position shows the position on one date, so it is 'as at', not 'for the year ended'.", 2: "Fforest has no subsidiaries, so its statements are not consolidated.", 3: "A statement of financial position does not cover a period; it is a snapshot at the reporting date." },
       why: "The statement of financial position shows assets, liabilities and equity at a single date, so its title says 'as at' the reporting date. Statements covering a period say 'for the year ended'.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [

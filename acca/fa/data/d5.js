@@ -1202,7 +1202,7 @@
       cols: ["True","False"],
       answer: [0,0,0,0],
       why: "All four are true. Depreciation allocates the depreciable amount over the useful life; land usually has an unlimited life; reducing balance charges more early on; and it is an accounting allocation, not a fund of cash.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: []

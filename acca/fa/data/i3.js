@@ -527,7 +527,7 @@
       answer: 1,
       wrong: { 0: "Gross profit rose by 12%, more slowly than revenue's 20%, so the margin fell.", 2: "The same profit on higher revenue is a lower margin: $96,000 / $960,000 = 10%.", 3: "This divides last year's gross profit by this year's revenue; 20X8's margin is $268,800 / $960,000 = 28%." },
       why: "Gross margin = gross profit / revenue: 20X7 $240,000 / $800,000 = 30%, 20X8 $268,800 / $960,000 = 28%. Revenue rose by $160,000 / $800,000 = 20%. The price cut thinned every margin.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "i3a-17", o: "i3a", type: "mc", marks: 2, diff: 2,
@@ -542,7 +542,7 @@
       answer: 2,
       wrong: { 0: "The current ratio hides the change in its make-up: far more of the current assets are now inventory.", 1: "Current liabilities grew as fast as current assets, so the current ratio stayed at 1.6, and the quick ratio fell.", 3: "This leaves cash out of the quick ratio; cash is included, giving ($32,000 + $2,000) / $65,000 = 0.52." },
       why: "Current ratio: $80,000 / $50,000 = 1.6 and $104,000 / $65,000 = 1.6. Quick ratio (without inventory): $40,000 / $50,000 = 0.8 and $34,000 / $65,000 = 0.52. Liquidity has worsened, as the extra assets are timber, not cash.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "i3b-16", o: "i3b", type: "mc", marks: 2, diff: 2,
@@ -556,7 +556,7 @@
       answer: 3,
       wrong: { 0: "Profit and cash often differ: profit is earned when sales are made, cash comes when customers pay.", 1: "Nothing in the facts mentions tax; the receivables and the machinery explain the fall.", 2: "The facts show machinery being bought, not sold; nothing suggests a gain on disposal." },
       why: "Profit is measured on an accruals basis. Customers taking 75 days rather than 40 left more of the year's sales unpaid, and the machinery used cash without being an expense in full, so cash fell as profit rose.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "i3a-18", o: "i3a", type: "mc", marks: 2, diff: 2,
@@ -570,7 +570,7 @@
       answer: 1,
       wrong: { 0: "This divides debt by equity alone; the bank's measure divides debt by debt plus equity.", 2: "This uses only the new loan of $200,000; gearing uses all the debt, $300,000.", 3: "Equity rose, but debt trebled, so the share of funding from debt rose." },
       why: "20X7: $100,000 / ($100,000 + $600,000) = 14%. 20X8: $300,000 / ($300,000 + $650,000) = 32%. More of Garrow's long-term funding now comes from debt, so the financial risk is higher.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "i3a-19", o: "i3a", type: "mr", marks: 2, diff: 3,
@@ -588,7 +588,7 @@
       answer: [0,2,4,6],
       wrong: { 1: "The quick ratio leaves inventory out, so it is unchanged.", 3: "Receivables and revenue are not affected, so the collection period is unchanged.", 5: "Overstated profit raises equity, so debt is a smaller share of funding: gearing is lower.", 7: "Capital employed is higher with revenue unchanged, so asset turnover is lower." },
       why: "Overstated closing inventory lowers cost of sales, so gross and operating profit and both margins are too high. Current assets rise, so the current ratio rises, and higher inventory over lower cost of sales lengthens the holding period.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "i3a-20", o: "i3a", type: "mr", marks: 2, diff: 2,
@@ -606,7 +606,7 @@
       answer: [0,2,4,6],
       wrong: { 1: "Distribution costs are charged below gross profit, so they do not change the gross margin.", 3: "Interest is a finance cost, below gross profit.", 5: "Lower prices with unchanged costs reduce gross profit per $1 of sales.", 7: "More sales at the same price and cost raise gross profit and revenue in proportion, so the margin is unchanged." },
       why: "Gross margin is gross profit / revenue. It rises when prices rise faster than costs, when the cost of goods falls (cheaper purchases, less loss of inventory) or when the mix moves to higher-margin lines.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: []

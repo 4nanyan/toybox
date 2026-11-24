@@ -684,7 +684,7 @@
         "0.13151 x 365 = 48.0 days."
       ],
       why: "The receivables collection period measures how many days of credit sales are still unpaid at the year end: receivables divided by credit sales, times 365.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "i2a-16", o: "i2a", type: "num", marks: 2, diff: 2,
@@ -697,7 +697,7 @@
         "Current liabilities are not part of capital employed: adding them would give $84,000 / $465,000 = 18.1%."
       ],
       why: "ROCE compares profit before interest and tax with the long-term capital that earns it: equity plus non-current liabilities. Current liabilities are left out.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "i2c-16", o: "i2c", type: "mc", marks: 2, diff: 2,
@@ -711,7 +711,7 @@
       answer: 3,
       wrong: { 0: "This is the 20X7 asset turnover (18% / 10%), not 20X8's.", 1: "This divides the margin by ROCE; asset turnover is ROCE divided by the margin.", 2: "This subtracts the margin from ROCE; the ratios multiply, they do not add." },
       why: "ROCE = operating profit margin x asset turnover, so asset turnover = ROCE / margin = 15% / 10% = 1.5 times. With the margin unchanged, the fall in ROCE came from capital producing less revenue.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: []

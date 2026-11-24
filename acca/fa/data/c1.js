@@ -993,7 +993,7 @@
       answer: 1,
       wrong: { 0: "This adds the oven to capital, but a purchase on credit raises assets and liabilities by the same $6,000, leaving capital unchanged.", 2: "This treats the payment to the supplier as an expense; it lowers cash and payables equally, so capital does not move.", 3: "This adds the drawings to capital; cash taken by the owner reduces capital." },
       why: "Capital = assets - liabilities = $84,000 - $31,000 = $53,000. The credit purchase and the payment to the supplier change assets and liabilities equally; only the drawings of $1,200 reduce capital, to $51,800.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c-17", o: "c1c", type: "num", marks: 2, diff: 2,
@@ -1006,7 +1006,7 @@
         "Paying rent lowers cash and capital; liabilities stay at $42,000."
       ],
       why: "In the accounting equation only transactions that create or settle an obligation move liabilities. Here that is the loan repayment alone; the sale and the rent change assets and capital.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1b-16", o: "c1b", type: "mc", marks: 2, diff: 2,
@@ -1020,7 +1020,7 @@
       answer: 2,
       wrong: { 0: "A debit note is raised by the buyer, and a remittance advice is sent by the customer with a payment, not by the seller.", 1: "This reverses the order: the invoice asks for payment first, and the statement summarises the account at the month end.", 3: "The seller reduces a customer's debt with a credit note; a debit note is the buyer's own document." },
       why: "The seller's invoice asks for payment, its credit note reduces the amount owed after a return, and its statement of account lists the month's invoices, credit notes and the balance due.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1a-16", o: "c1a", type: "mc", marks: 2, diff: 1,
@@ -1034,7 +1034,7 @@
       answer: 1,
       wrong: { 0: "The electricity bill is also on credit: the supply has been received and payment is made later.", 2: "A card payment at the till is a cash sale for the shop: the money is received at once.", 3: "Paying at once by bank transfer is a cash transaction, whatever the method of payment." },
       why: "A credit transaction is one where payment comes later than the goods or service. The sale to the builder and the electricity bill are both settled later; the card sale and the till paid at once are cash transactions.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1d-16", o: "c1d", type: "match", marks: 2, diff: 1,
@@ -1048,7 +1048,7 @@
       cols: ["True","False"],
       answer: [0,0,0,0],
       why: "All four are true. Software held on external servers can be reached from any connected device and is kept up to date by the provider, so the firm depends on the provider's security and uptime; but recording transactions correctly remains the firm's own duty.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: []

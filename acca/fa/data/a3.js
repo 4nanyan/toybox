@@ -424,7 +424,7 @@
       answer: [0,2,4,6],
       wrong: { 1: "A bank loan is an obligation to pay out resources: a liability.", 3: "Pennant does not control its staff's skills, as employees can leave, so they are not its asset.", 5: "Neither side has done anything yet; an order alone gives no present right to economic benefits.", 7: "Share capital is equity, the owners' residual interest, not an asset." },
       why: "An asset is a present economic resource controlled by the entity as a result of past events. Inventory, receivables, a prepayment (a right to next year's use of the premises) and an owned van all qualify.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: []

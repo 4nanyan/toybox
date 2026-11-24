@@ -825,7 +825,7 @@
       answer: [0,2],
       wrong: { 1: "A registered business recovers its input tax, so it records purchases net of sales tax.", 3: "The business collects output tax for the tax authority; it is a liability until paid over, not income." },
       why: "A registered business acts as a collector: output tax is a liability, input tax is reclaimed, so revenue and purchases are both shown net of sales tax, and a credit balance is owed to the tax authority.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1b-17", o: "d1b", type: "match", marks: 2, diff: 1,
@@ -839,7 +839,7 @@
       cols: ["True","False"],
       answer: [0,0,0,0],
       why: "All four are true. A registered business collects output tax for the tax authority and reclaims input tax, so revenue and expenses are net of sales tax, and a credit balance on the account is owed to the authority.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: []

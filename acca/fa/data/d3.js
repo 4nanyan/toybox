@@ -1030,7 +1030,7 @@
       answer: [0,2],
       wrong: { 1: "Selling costs are excluded from the cost of inventory and charged as expenses.", 3: "Storage of finished goods is excluded unless it is needed in the production process." },
       why: "Cost includes the purchase price with carriage inwards, and the costs of conversion, such as direct labour, needed to bring inventory to its present location and condition.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d3b-17", o: "d3b", type: "match", marks: 2, diff: 2,
@@ -1044,7 +1044,7 @@
       cols: ["Yes","No"],
       answer: [1,1,1,1],
       why: "None is included. IAS 2 excludes selling costs, storage not needed in the production process, abnormal wastage and administrative overheads that do not help bring inventory to its present location and condition.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: []

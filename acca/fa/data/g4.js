@@ -512,7 +512,7 @@
       answer: [0,2,4,6],
       wrong: { 1: "The fire is a new condition arising after the year end: a non-adjusting event, disclosed if material.", 3: "A share issue after the year end is a non-adjusting event.", 5: "A fall in market value after the year end reflects conditions that arose later: non-adjusting.", 7: "A plan announced after the year end is a non-adjusting event." },
       why: "Adjusting events give evidence of conditions that existed at the year end: the inventory's net realisable value, the customer's inability to pay, the obligation in the court case and the errors found by the fraud.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g4a-16", o: "g4a", type: "mr", marks: 2, diff: 1,
@@ -526,7 +526,7 @@
       answer: [0,2],
       wrong: { 1: "The start of the audit is not an IAS 10 disclosure.", 3: "The filing date is not required; the window for events after the reporting period ends at authorisation." },
       why: "IAS 10 asks for the date of authorisation for issue and who gave it, because events after that date are not reflected in the statements.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g4b-17", o: "g4b", type: "match", marks: 2, diff: 2,
@@ -540,7 +540,7 @@
       cols: ["Yes","No"],
       answer: [1,1,1,1],
       why: "None is adjusting. Each reflects conditions that arose after the year end, so each is non-adjusting and, if material, disclosed with its nature and estimated effect.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: []

@@ -859,7 +859,7 @@
       answer: [0,2],
       wrong: { 1: "Development costs that meet all the criteria must be recognised as an intangible asset.", 3: "Research can never be capitalised, as future economic benefits cannot be shown at that stage." },
       why: "IAS 38 expenses all research. Development is capitalised once every criterion is met (technical feasibility, intention, ability to use or sell, future benefits, resources and reliable measurement); it is not a choice.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6b-17", o: "d6b", type: "match", marks: 2, diff: 2,
@@ -873,7 +873,7 @@
       cols: ["True","False"],
       answer: [1,1,1,1],
       why: "All four are false. Research is always an expense; development meeting the criteria must be capitalised and amortised from when the product is available for use; and costs once expensed are never reinstated.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: []

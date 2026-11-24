@@ -523,7 +523,7 @@
       answer: [0,2,4,6],
       wrong: { 1: "Who developed an asset is not an IAS 38 disclosure.", 3: "Forecast sales are not required; the note reports what has been capitalised and how it is amortised.", 5: "Planned future spending is not disclosed in the note.", 7: "Internally generated brands cannot be recognised under IAS 38, so they have no carrying amount to disclose." },
       why: "For each class IAS 38 asks whether lives are finite or indefinite, the useful lives or rates and methods of amortisation, and a reconciliation of the carrying amount showing additions, amortisation, impairment losses and disposals.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3b-17", o: "g3b", type: "num", marks: 2, diff: 2,
@@ -535,7 +535,7 @@
         "$305,000 - $48,000 - $22,000 = $235,000."
       ],
       why: "The IAS 38 note reconciles the carrying amount from the start to the end of the year: additions are added, and amortisation and impairment losses are taken off.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3b-18", o: "g3b", type: "mc", marks: 2, diff: 2,
@@ -549,7 +549,7 @@
       answer: 0,
       wrong: { 1: "An asset with an indefinite useful life is not amortised, so there is no rate.", 2: "It is not amortised, so there is no year when amortisation ends.", 3: "An indefinite life cannot be stated in years; that is the point of the judgement." },
       why: "For an intangible asset with an indefinite useful life, IAS 38 requires its carrying amount and the reasons supporting that assessment, as the judgement has a large effect on profit.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3b-19", o: "g3b", type: "mr", marks: 2, diff: 2,
@@ -563,7 +563,7 @@
       answer: [0,2],
       wrong: { 1: "Research costs are never capitalised, so they never enter the carrying amount.", 3: "Advertising is an expense and is never part of an intangible asset's cost." },
       why: "The reconciliation starts with the opening carrying amount and shows additions, disposals, amortisation and impairment losses to reach the closing carrying amount.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3b-20", o: "g3b", type: "match", marks: 2, diff: 2,
@@ -577,7 +577,7 @@
       cols: ["Yes","No"],
       answer: [0,0,0,0],
       why: "All four are required. IAS 16 asks for the reconciliation for every class, and for revalued classes the date of revaluation, whether an independent valuer was involved, and the carrying amount under the cost model.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3b-21", o: "g3b", type: "num", marks: 2, diff: 3,
@@ -590,7 +590,7 @@
         "Carrying amount under the cost model = $500,000 - $80,000 = $420,000."
       ],
       why: "The cost-model figure shows users what the asset would be carried at without the revaluation: historical cost less the depreciation that cost would have borne.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3b-22", o: "g3b", type: "mr", marks: 2, diff: 1,
@@ -604,7 +604,7 @@
       answer: [0,2],
       wrong: { 1: "An offer after the year end is not part of the IAS 16 note.", 3: "Expected future values are not disclosed; the note reports the revaluation made." },
       why: "IAS 16 asks, for revalued items, for the effective date of the revaluation, whether an independent valuer was involved, and the carrying amount under the cost model.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3b-23", o: "g3b", type: "mc", marks: 2, diff: 2,
@@ -618,7 +618,7 @@
       answer: 3,
       wrong: { 0: "The disclosure is of authorisation for issue, which here is the board's on 18 June, even though shareholders approve later.", 1: "The end of the audit is not the date of authorisation.", 2: "Statements are authorised after the year end, once prepared; the year end is not that date." },
       why: "IAS 10 requires the date the statements were authorised for issue and who gave that authorisation, so users know which events up to that date have been reflected.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: []

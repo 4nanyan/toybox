@@ -592,13 +592,13 @@
       answer: 2,
       wrong: { 0: "That is limited liability, which a partnership does not have: the partners' own assets can be claimed.", 1: "Sharing profits equally does not cap each partner's liability for the firm's debts at half.", 3: "A partnership has partners, not shareholders; only a company issues shares." },
       why: "An ordinary partnership is not a separate legal person and its partners have unlimited liability. They are jointly and severally liable, so the supplier can pursue either partner for the whole $40,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1a-16", o: "a1a", type: "match", marks: 2, diff: 1,
       stem: "Are these statements about financial reporting true or false?",
       rows: [
-        "It records the transactions of a business",
+        "It reports on the financial position and performance of a business",
         "It summarises financial data into statements",
         "It gives information to users outside the business",
         "It is used by sole traders as well as companies"
@@ -606,7 +606,7 @@
       cols: ["True","False"],
       answer: [0,0,0,0],
       why: "All four are true. Financial reporting records, analyses and summarises transactions into statements that give owners, lenders and others information, whatever the type of business.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1b-17", o: "a1b", type: "match", marks: 2, diff: 1,
@@ -620,7 +620,7 @@
       cols: ["True","False"],
       answer: [1,1,1,1],
       why: "All four are false. In law a sole trader and the business are one person, with unlimited liability; there is no duty to publish accounts, and only a company can issue shares.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: []

@@ -815,7 +815,7 @@
       cols: ["Yes","No"],
       answer: [0,0,0,0],
       why: "Each one can. Timing differences (unpresented cheques, outstanding lodgements), items the business has not yet recorded (bank charges) and errors by either party all make the two balances differ.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: []

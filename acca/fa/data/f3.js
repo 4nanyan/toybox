@@ -494,7 +494,7 @@
       answer: 2,
       wrong: { 0: "The figure is right but the side is wrong: the credit column was the larger, so the suspense balance was a debit.", 1: "This counts the sales error at $1,500; posting a credit as a debit misstates the difference by twice the amount, $3,000.", 3: "This treats the missing discount entry as a shortfall of debits; a debit posted without its credit makes debits the larger." },
       why: "Error (1) makes debits $260 too high, error (2) $3,000 too high, and error (3) leaves debits $4,800 short. Net, debits are $4,800 - $3,260 = $1,540 short, so a $1,540 debit balance was needed in suspense.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f3a-16", o: "f3a", type: "mr", marks: 2, diff: 2,
@@ -508,7 +508,7 @@
       answer: [0,2],
       wrong: { 1: "An omission leaves out both sides, so debits still equal credits.", 3: "An error of commission posts both sides with the right amount, so the totals still agree." },
       why: "Two debits for one transaction, or different amounts on the two sides, make the trial balance totals differ; the difference goes to suspense. Omissions and errors of commission keep the totals equal.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: []

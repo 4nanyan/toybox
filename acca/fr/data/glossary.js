@@ -300,7 +300,7 @@ window.ACCA_FR_GLOSS = [
   {"t":"Seasonal business","d":"A business whose sales go up and down at the same times every year, such as garden or holiday businesses.","p":"c1","tap":0,"plain":1},
   {"t":"Receivables collection period","d":"Trade receivables divided by credit sales, times 365: the average number of days customers take to pay.","p":"c1","plain":1},
   {"t":"Asset turnover","d":"Revenue divided by capital employed (or net assets): how much revenue each $1 of capital brings in.","p":"c1","plain":1},
-  {"t":"Return on capital employed","d":"Operating profit divided by capital employed (equity plus long-term borrowings), shown as a percentage.","p":"c1","plain":1},
+  {"t":"Return on capital employed","d":"Profit before finance costs and income taxes divided by capital employed (equity plus long-term borrowings), shown as a percentage.","p":"c1","plain":1},
   {"t":"Subsidiary","d":"A company controlled by another company, its parent.","p":"c1","plain":1},
   {"t":"Transfer price","d":"The price charged for goods or services sold between companies in the same group.","p":"c1","plain":1},
   {"t":"Organic growth","d":"Growth from the existing business, leaving out the effect of companies bought or sold.","p":"c1","plain":1},

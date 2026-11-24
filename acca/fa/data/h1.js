@@ -958,7 +958,7 @@
       answer: [0,2],
       wrong: { 1: "Consolidated statements show the group as one economic entity, not the parent's own legal results.", 3: "Control, usually more than half of the voting rights, makes a subsidiary; 75% is not required." },
       why: "A parent controls its subsidiaries; consolidated statements present them as a single economic entity, and the part of a subsidiary's equity the parent does not own is the non-controlling interest.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1d-16", o: "h1d", type: "mc", marks: 2, diff: 1,
@@ -972,7 +972,7 @@
       answer: 0,
       wrong: { 1: "A statement of financial position is a snapshot at one date: 'as at', not 'for the year ended'.", 2: "This is Ardent's own statement; the group's statement, including Bexley, is consolidated.", 3: "Assets, liabilities and equity are in the statement of financial position; and a profit or loss statement covers a year." },
       why: "A parent with a subsidiary presents consolidated statements. The one showing assets, liabilities and equity is the consolidated statement of financial position, as at the reporting date.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1e-16", o: "h1e", type: "match", marks: 2, diff: 2,
@@ -986,7 +986,7 @@
       cols: ["as at 31 December 20X8","for the year ended 31 December 20X8"],
       answer: [0,1,1,0],
       why: "Statements of financial position, the group's or the parent's own, show one date: 'as at'. Statements of performance cover the year: 'for the year ended'. The word 'consolidated' marks the group's statements.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "h1a-17", o: "h1a", type: "match", marks: 2, diff: 1,
@@ -1000,7 +1000,7 @@
       cols: ["True","False"],
       answer: [0,0,0,0],
       why: "All four are true. Control defines a subsidiary and usually comes with more than half the votes, but can come from other rights; the group is presented as one economic entity, with the outside owners' share shown as non-controlling interest.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [
@@ -1596,7 +1596,7 @@
           answer: 0,
           wrong: { 1: "Results build up over a period, so the title is 'for the year ended', not 'as at'.", 2: "This is Tanat's own statement; combining a parent and its subsidiary gives a consolidated statement.", 3: "Results are in the statement of profit or loss; a statement of financial position is 'as at' a date." },
           why: "A group's statement of its results is consolidated and covers the year: 'Consolidated statement of profit or loss for the year ended 31 December 20X8'.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-h1-09-2", type: "num", marks: 3, diff: 2,
@@ -1608,7 +1608,7 @@
             "Less intra-group sales: $1,260,000 - $60,000 = $1,200,000."
           ],
           why: "A subsidiary's results are included only from the date of acquisition, time-apportioned here as they arose evenly, and sales within the group are removed.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-h1-09-3", type: "num", marks: 3, diff: 3,
@@ -1621,7 +1621,7 @@
             "Unrealised profit = $60,000 x 1/3 x 25% = $5,000, added to cost of sales: $696,000 + $5,000 = $701,000."
           ],
           why: "Intra-group purchases come out of cost of sales along with the sales. The profit on goods still held in the group is unrealised, so it is removed by raising cost of sales (lowering closing inventory).",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-h1-09-4", type: "mc", marks: 2, diff: 3,
@@ -1635,7 +1635,7 @@
           answer: 1,
           wrong: { 0: "This takes 20% of Vyrnwy's profit for the whole year; only the nine months since acquisition belong to the group.", 2: "This deducts the unrealised profit from Vyrnwy's profit, but Tanat made the sale, so the adjustment falls on the parent.", 3: "This is the parent's 80% share; the non-controlling interest is the other 20%." },
           why: "NCI = 20% x Vyrnwy's post-acquisition profit = 20% x ($76,800 x 9/12) = 20% x $57,600 = $11,520. The unrealised profit arose on the parent's sale, so it does not reduce the NCI's share.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-h1-09-5", type: "mc", marks: 2, diff: 2,
@@ -1649,7 +1649,7 @@
           answer: 3,
           wrong: { 0: "This adds Vyrnwy's expenses for the three months before the acquisition instead of the nine months after it.", 1: "This adds a full year of Vyrnwy's expenses; only the nine months after acquisition are included.", 2: "This takes the unrealised profit off operating expenses; it is adjusted through cost of sales." },
           why: "Operating expenses = $180,000 + $96,000 x 9/12 = $180,000 + $72,000 = $252,000. The intra-group trading affects revenue and cost of sales only.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-h1-09-6", type: "match", marks: 2, diff: 2,
@@ -1663,7 +1663,7 @@
           cols: ["True","False"],
           answer: [0,1,0,1],
           why: "A subsidiary is consolidated from acquisition; intra-group sales leave both revenue and cost of sales. The parent sold the goods, so the unrealised profit is not charged to the NCI, and dividends within the group cancel out.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-h1-09-7", type: "mc", marks: 2, diff: 2,
@@ -1677,10 +1677,10 @@
           answer: 0,
           wrong: { 1: "This includes a full year of Vyrnwy's tax; only the nine months after acquisition belong to the group.", 2: "This includes Vyrnwy's tax for the three months before acquisition instead of the nine after.", 3: "This leaves out Vyrnwy altogether; the subsidiary's post-acquisition tax is added in full." },
           why: "Income tax = $36,000 + $19,200 x 9/12 = $36,000 + $14,400 = $50,400. Each line of the subsidiary is added in full (not 80%) from the date of acquisition.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     }
   ]
 };

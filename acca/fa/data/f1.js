@@ -519,7 +519,7 @@
       answer: [0,1],
       wrong: { 2: "A one-sided entry leaves debits $400 higher than credits, so the trial balance would not agree.", 3: "Listing one balance wrongly makes the debit column $540 short, so the totals would differ." },
       why: "An error of omission and a complete reversal of entries both keep debits equal to credits, so the trial balance still agrees. One-sided entries and wrongly listed balances make the totals differ.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f1b-16", o: "f1b", type: "num", marks: 2, diff: 2,
@@ -529,10 +529,10 @@
         "Debit balances (assets): $60,000 + $8,400 + $5,100 = $73,500.",
         "Credit balances other than capital: overdraft $2,300 + payables $6,700 + loan $20,000 = $29,000.",
         "Capital is the credit that makes the columns agree: $73,500 - $29,000 = $44,500.",
-        "Treating the overdraft as a debit would give $78,100 - $26,700 = $51,400, which is wrong: an overdraft is owed to the bank."
+        "Treating the overdraft as a debit would give $75,800 - $26,700 = $49,100, which is wrong: an overdraft is owed to the bank."
       ],
       why: "An opening trial balance holds only asset, liability and capital balances. Capital is the difference between the debit balances (assets) and the credit balances (liabilities, including the overdraft).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f1a-17", o: "f1a", type: "match", marks: 2, diff: 1,
@@ -546,7 +546,7 @@
       cols: ["True","False"],
       answer: [1,1,1,1],
       why: "All four are false. Agreeing totals prove only that debits equal credits; omissions, errors of commission and principle, reversals and compensating errors can all remain, so profit may still be wrong.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: []
