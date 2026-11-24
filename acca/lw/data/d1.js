@@ -1038,7 +1038,7 @@
     },
     {
       id: "mtq-d1-02", area: "d", o: ["d1c", "d1d"],
-      scenario: "Since 2021 Ingrid has been the buyer for Hollis Wines Ltd. As buyer she has ordered wine on Hollis's account from two suppliers, Jessop Vintners and Kerrow Estates, and Hollis has paid every invoice. Buyers in the wine trade normally order up to $30,000 at a time. In March, Hollis's board decided that Ingrid could not order more than $10,000 at a time without its approval, and told Kerrow of the new limit by letter, but not Jessop. In April Ingrid ordered $20,000 of wine from Jessop without approval. In June Hollis dismissed Ingrid and wrote to tell Kerrow, but again not Jessop. In July Ingrid, claiming she was still Hollis's buyer, ordered $8,000 of wine from Jessop and $8,000 from Kerrow in Hollis's name, and kept the wine herself.",
+      scenario: "Since 2021 Ingrid has been the buyer for Hollis Wines Ltd. As buyer she has ordered wine on Hollis's account from two suppliers, Jessop Vintners and Kerrow Estates, and Hollis has paid every invoice. Buyers in the wine trade normally order up to $30,000 at a time. In March, Hollis's board decided that Ingrid could not order more than $10,000 at a time without its approval, and told Kerrow of the new limit by letter, but not Jessop. In April Ingrid ordered $20,000 of wine from Jessop without approval. In June Hollis dismissed Ingrid and wrote to tell Kerrow, but again not Jessop. In July Ingrid, claiming she was still Hollis's buyer, ordered $8,000 of wine from Jessop and $8,000 from Kerrow in Hollis's name, and kept the wine herself. Kerrow's sales manager had read Hollis's June letter but took the order without checking.",
       items: [
         {
           id: "mtq-d1-02-1", type: "mc", marks: 2, diff: 2,
@@ -1078,9 +1078,9 @@
             "A letter to Jessop sent after the July order would free Hollis from that order"
           ],
           cols: ["True","False"],
-          answer: [0, 1, 0, 1],
-          why: "Hollis is not bound to Kerrow, so Ingrid, who claimed authority she lacked, is liable to Kerrow. Hollis is bound to Jessop, and notice given after the contract does not undo it; dismissal ended Ingrid's actual authority at once.",
-          rev: []
+          answer: [1, 1, 0, 1],
+          why: "Kerrow knew of the dismissal, so it was not misled and has no claim on the warranty of authority. Hollis is bound to Jessop, and notice given after the contract does not undo it; dismissal ended Ingrid's actual authority at once.",
+          rev: ['fact']
         }
       ],
       rev: []
