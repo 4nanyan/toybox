@@ -116,8 +116,11 @@
     if (Array.isArray(plan.crMarksList) && new Set(plan.crMarksList).size > 1) {
       // (areas not yet in Section B come first, so the paper reaches as much of the syllabus as it can)
       const used = new Set(), areasUsed = new Set(mt.map(x => x.area));
-      for (const want of plan.crMarksList.slice(0, plan.cr || 0)) {
-        const pool = shuffle((bank.cr || []).filter(x => total(x.m) === want && !used.has(x.m.id)), rnd);
+      // (when plan.crAreas has one entry per size, entry i names the areas of question i: TX's 15-mark questions on
+      // income tax and corporation tax, 'b' and 'e'; AA's list of five areas is not one per size and is not used here)
+      const perSize = Array.isArray(plan.crAreas) && plan.crAreas.length === plan.crMarksList.length ? plan.crAreas : null;
+      for (const [i, want] of plan.crMarksList.slice(0, plan.cr || 0).entries()) {
+        const pool = shuffle((bank.cr || []).filter(x => total(x.m) === want && !used.has(x.m.id) && (!perSize || perSize[i].includes(x.area))), rnd);
         const x = pool.find(y => !areasUsed.has(y.area)) || pool[0];
         if (!x) break;
         used.add(x.m.id); areasUsed.add(x.area); cr.push({ m: x.m, area: x.area, section: 'C' });
