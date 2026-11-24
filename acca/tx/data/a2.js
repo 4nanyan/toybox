@@ -285,24 +285,24 @@
     },
     a2d: {
       cap: "Tax across borders",
-      tldr: "Countries tax by residence and by source, so income can be taxed twice; double taxation agreements share taxing rights and give relief.",
+      tldr: "Residence and source rules can tax the same income twice; double taxation agreements share taxing rights and relieve it.",
       icon: "globe",
       points: [
         {
           h: "Residence and source",
-          t: "A **UK resident** is generally taxed on worldwide income and gains; a **non-resident** is taxed only on UK income, such as rent from UK property. Other countries tax in similar ways."
+          t: "Countries tax a person because they **live there** (residence) or because income **arises there** (source). When two countries' rules both reach the same income, it can be taxed **twice**."
         },
         {
-          h: "Why double tax arises",
-          t: "If the country where income arises (the **source** country) taxes it and the UK taxes its resident on it too, the same income bears **two taxes**."
+          h: "Why it matters",
+          t: "Double taxation adds a cost to working, trading and investing across borders, so it **discourages trade and investment** between countries."
         },
         {
           h: "Double taxation agreements",
-          t: "A **double taxation agreement (DTA)** is a treaty between two countries, usually based on the **OECD model**, that decides which country may tax each kind of income and how relief is given."
+          t: "A **double taxation agreement (DTA)** is a treaty between two countries, usually based on the **OECD model**, that decides which country may tax each kind of income and how double tax is relieved."
         },
         {
           h: "Exemption or credit",
-          t: "A DTA either **exempts** the income in one country or lets the residence country give **credit** for the source country's tax, up to its own tax on that income."
+          t: "In general a DTA either gives **one country the sole right** to tax an item, or lets both tax it with the residence country allowing **credit** for the other's tax."
         },
         {
           h: "Dual residence",
@@ -311,20 +311,16 @@
         {
           h: "More than relief",
           t: "DTAs often cut the tax **withheld** on interest and dividends paid across the border, and provide for **exchange of information** between tax authorities, which helps fight evasion."
-        },
-        {
-          h: "No treaty",
-          t: "Where no DTA applies, the UK can still give **unilateral relief**: credit for the overseas tax, limited to the UK tax on the same income."
         }
       ],
       visual: {
         kind: "flow",
-        title: "How double taxation is relieved",
+        title: "Why treaties are needed",
         steps: [
-          { h: "Income arises abroad", t: "The source country taxes it" },
-          { h: "UK resident", t: "The UK taxes worldwide income too" },
+          { h: "Source country", t: "Taxes income arising there" },
+          { h: "Residence country", t: "Taxes the person who lives there" },
           { h: "Double charge", t: "Same income, two taxes" },
-          { h: "DTA or unilateral relief", t: "Exemption, or credit up to the UK tax" }
+          { h: "Treaty", t: "Shares taxing rights and relieves it" }
         ]
       },
       terms: [
@@ -334,40 +330,31 @@
           d: "A treaty between two countries deciding which may tax each kind of income and how relief is given."
         },
         {
-          t: "Credit relief",
-          d: "Relief that deducts overseas tax from the UK tax on the same income, up to that UK tax."
-        },
-        {
-          t: "Unilateral relief",
-          d: "Credit for overseas tax given by the UK under its own law when no treaty applies."
-        },
-        {
           t: "Tie-breaker rules",
           d: "Tests in a treaty that decide a single country of residence for a person resident in both."
         }
       ],
       example: {
-        scenario: "Ottilie Brand, a UK resident higher rate taxpayer, has rental income from a flat overseas. The country where the flat is taxes the rent at 15%; the UK taxes it at her rate of 40%. A DTA gives credit relief. (This shows the principle; TX does not ask for the computation.)",
+        scenario: "Ottilie Brand lives in one country and earns rent from a flat in another. The country where she lives taxes her on it because she is resident there; the country where the flat is taxes it because the rent arises there.",
         steps: [
-          "Rent of £8,000: overseas tax £8,000 x 15% = £1,200.",
-          "UK tax on the rent before relief: £8,000 x 40% = £3,200.",
-          "Credit relief is the lower of the overseas tax (£1,200) and the UK tax on the income (£3,200): £1,200.",
-          "UK tax payable on the rent = £3,200 - £1,200 = £2,000."
+          "Both countries' own rules reach the same rent, so without help it is taxed twice.",
+          "The two countries have a DTA, which decides which of them may tax the rent.",
+          "Where both may tax it, the treaty requires her home country to relieve the double charge."
         ],
-        answer: "Ottilie pays £1,200 overseas and £2,000 in the UK: £3,200 in all, the same as UK tax alone, so the double charge is removed."
+        answer: "The treaty means Ottilie's rent does not bear two full taxes, so letting across the border is not penalised."
       },
       traps: [
         {
-          wrong: "With a DTA, income is taxed in one country only.",
-          right: "Under the credit method both countries tax it, and the residence country gives credit."
+          wrong: "With a DTA, income is always taxed in one country only.",
+          right: "Some treaties let both countries tax an item, with relief given by the residence country."
         },
         {
-          wrong: "Credit relief refunds all overseas tax.",
-          right: "Credit is capped at the UK tax on the same income."
+          wrong: "A DTA sets the two countries' tax rates.",
+          right: "Each country keeps its own rates; the treaty only decides how the two systems meet."
         },
         {
-          wrong: "A non-resident pays no UK tax at all.",
-          right: "A non-resident is taxed on UK income, such as rent from UK property."
+          wrong: "The taxpayer chooses which country taxes them.",
+          right: "The treaty's rules, including tie-breakers, decide."
         }
       ],
       check: {
