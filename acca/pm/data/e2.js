@@ -338,7 +338,7 @@
         3: "Preserving divisional autonomy is one of the aims in a decentralised group."
       },
       why: "A transfer price splits profit between divisions; the system aims at goal congruence, fair measurement and autonomy. Pushing profit to one side helps neither the group nor a fair judgement of the other division.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2a-02", o: "e2a", type: "match", marks: 2, diff: 1,
@@ -352,7 +352,7 @@
       cols: ["Goal congruence", "Autonomy", "Performance measurement", "Motivation"],
       answer: [1, 2, 0, 3],
       why: "Freedom to choose is autonomy; profit that reflects value added is fair performance measurement; divisional choices that suit the group are goal congruence; a sense of fair reward is motivation.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2a-03", o: "e2a", type: "mc", marks: 2, diff: 1,
@@ -370,7 +370,7 @@
         3: "Head office can impose prices that are goal congruent; the loss is the managers' freedom."
       },
       why: "Imposing prices and compulsory internal trade takes decisions away from divisional managers, which undermines autonomy, even if the imposed prices lead to good group decisions.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2a-04", o: "e2a", type: "mr", marks: 2, diff: 2,
@@ -389,7 +389,7 @@
         4: "Using idle capacity for internal work is the decision that suits the group."
       },
       why: "Goal congruence fails when a division's own choice leaves the group worse off: paying an outside price above the group's variable cost, or turning down work that would add to group contribution.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2a-05", o: "e2a", type: "mc", marks: 2, diff: 2,
@@ -402,7 +402,7 @@
         3: "Both statements describe why transfer pricing matters."
       },
       why: "The price is revenue for the seller and a cost for the buyer, so it changes both profits; managers judged on those profits decide whether to trade inside in the light of it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2a-06", o: "e2a", type: "mc", marks: 2, diff: 1,
@@ -415,7 +415,7 @@
         3: "Sub-optimisation is the opposite: a division's choice that harms the group."
       },
       why: "Goal congruence exists when the goals managers pursue for their own division line up with the goals of the organisation.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2a-07", o: "e2a", type: "mc", marks: 2, diff: 2,
@@ -433,7 +433,7 @@
         3: "The transfers are recorded, only at a price that earns Fenzor nothing."
       },
       why: "At variable cost Fenzor earns no contribution on internal sales, so its fixed costs make it look loss-making. Its results do not show its real contribution, which is unfair and demotivating.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2a-08", o: "e2a", type: "match", marks: 2, diff: 1,
@@ -447,7 +447,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "Internal sales and purchases cancel in the group. Services such as IT or maintenance need prices too. An imposed price is goal congruent only if set well, so 'always' is wrong.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2a-09", o: "e2a", type: "mc", marks: 2, diff: 2,
@@ -465,7 +465,7 @@
         2: "Compulsory internal buying removes the buyer's freedom to choose."
       },
       why: "Negotiation leaves the decision with the managers, and limited intervention by head office stops a disagreement from leading to a decision that harms the group.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2a-10", o: "e2a", type: "mr", marks: 2, diff: 1,
@@ -484,7 +484,7 @@
         4: "Divisions still need budgets; transfer prices feed into them."
       },
       why: "Internal transfers must be valued and recorded, and without a price neither division's profit could be measured, so profit and investment centres could not be judged.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2a-11", o: "e2a", type: "mc", marks: 2, diff: 2,
@@ -502,7 +502,7 @@
         3: "The complaint is about understanding the price, not about where the buyer may buy."
       },
       why: "A system should be simple to understand and run; a price managers cannot follow is not accepted, causes disputes and so fails to motivate.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2a-12", o: "e2a", type: "mc", marks: 2, diff: 2,
@@ -520,7 +520,7 @@
         3: "An imposed price is simple and is still recorded; neither aim is in tension here."
       },
       why: "Imposing a price can secure goal congruence, but only by taking the decision away from divisional managers, which reduces their autonomy.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2a-13", o: "e2a", type: "match", marks: 2, diff: 2,
@@ -534,7 +534,7 @@
       cols: ["Yes", "No"],
       answer: [0, 0, 1, 1],
       why: "Standard cost keeps each division responsible for its own efficiency. Buying outside below the supplier's marginal cost saves the group money. Passing on overspending and unexplained changes harm fairness and acceptance.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2a-14", o: "e2a", type: "mc", marks: 2, diff: 2,
@@ -552,7 +552,7 @@
         2: "The buying manager's bonus is better served by buying outside."
       },
       why: "A manager judged on divisional profit buys where it is cheapest for the division, so a price above the outside price sends the purchase outside, whatever the effect on the group.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2a-15", o: "e2a", type: "mc", marks: 2, diff: 3,
@@ -565,7 +565,7 @@
         3: "Statement 1 is true: an unfair split of profit discourages the manager who gets little."
       },
       why: "The price itself cancels out, but it shapes divisional decisions (buy outside, reject orders), so it can change group profit. An unfair split also harms the motivation of the manager who loses out.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2b-01", o: "e2b", type: "mc", marks: 2, diff: 1,
@@ -579,7 +579,7 @@
         3: "Market price is the minimum only at full capacity, when an outside sale is lost."
       },
       why: "With spare capacity no outside contribution is given up, so the minimum is the marginal cost: $14 + $9 + $5 = $28.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2b-02", o: "e2b", type: "num", marks: 2, diff: 2,
@@ -591,7 +591,7 @@
         "Minimum = $30 + $27 = $57 (the same as $62 market price − $5 saved)."
       ],
       why: "At full capacity the minimum is marginal cost plus the contribution lost on the outside sale given up, which equals the market price less the costs saved by selling inside.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2b-03", o: "e2b", type: "mc", marks: 2, diff: 2,
@@ -604,7 +604,7 @@
         3: "The final selling price ignores Clevora's own further costs and its outside option."
       },
       why: "The maximum is the lower of the outside price ($58) and net marginal revenue ($140 − $70 = $70). Clevora would buy outside rather than pay more than $58.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2b-04", o: "e2b", type: "num", marks: 2, diff: 1,
@@ -615,7 +615,7 @@
         "Transfer price = $60 x 1.15 = $69."
       ],
       why: "A full cost plus price adds the mark-up to variable and fixed cost together; using standard cost keeps the supplier's inefficiencies out of the price.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2b-05", o: "e2b", type: "num", marks: 2, diff: 3,
@@ -628,7 +628,7 @@
         "Average = $178,000 ÷ 5,000 = $35.60."
       ],
       why: "Units made from spare capacity need only variable cost; units that replace outside sales also need the lost contribution, so the minimum is a blend.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2b-06", o: "e2b", type: "num", marks: 2, diff: 3,
@@ -639,7 +639,7 @@
         "Minimum = variable cost $20 + opportunity cost $27 = $47."
       ],
       why: "When a scarce resource is fully used, supplying internally gives up the contribution that resource would earn elsewhere, so the minimum is marginal cost plus that lost contribution.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2b-07", o: "e2b", type: "mc", marks: 2, diff: 1,
@@ -657,7 +657,7 @@
         3: "This is also on standard cost, so the supplier's overspending is not passed on."
       },
       why: "An actual cost price rises whenever the supplier overspends, so its waste is charged to the buyer and the supplier has little reason to control costs.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2b-08", o: "e2b", type: "match", marks: 2, diff: 2,
@@ -670,7 +670,7 @@
       cols: ["Variable cost", "Market price", "Market price less $3"],
       answer: [0, 1, 2],
       why: "With spare capacity no contribution is lost, so variable cost is the floor. At full capacity the floor is the market price, less any costs saved by selling inside.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2b-09", o: "e2b", type: "num", marks: 2, diff: 2,
@@ -681,7 +681,7 @@
         "Total = $360,000 + $150,000 fixed fee = $510,000."
       ],
       why: "A two-part tariff charges marginal cost on each unit, so the buyer's decisions use the true variable cost, plus a fixed fee each period towards the supplier's fixed costs and profit.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2b-10", o: "e2b", type: "mc", marks: 2, diff: 2,
@@ -699,7 +699,7 @@
         2: "This is a negotiated transfer price."
       },
       why: "Under dual pricing each division sees a different price: the seller earns a profit and the buyer decides on marginal cost; the difference is held in a group account and removed on consolidation.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2b-11", o: "e2b", type: "mr", marks: 2, diff: 2,
@@ -718,7 +718,7 @@
         4: "In an imperfect market there is no single price, so negotiation is still needed."
       },
       why: "In a perfect market neither division can do better outside, so the market price is fair and goal congruent; costs avoided on internal sales, such as selling costs, are deducted.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2b-12", o: "e2b", type: "num", marks: 2, diff: 3,
@@ -730,7 +730,7 @@
         "Minimum = $42 + $32 = $74."
       ],
       why: "The minimum is the marginal cost of the item actually supplied plus the contribution the supplier loses on the outside sale it gives up.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2b-13", o: "e2b", type: "mc", marks: 2, diff: 2,
@@ -743,7 +743,7 @@
         3: "Both statements are true."
       },
       why: "A full-cost price charges fixed overhead per unit, so to the buyer it varies with units bought. Standard cost is set in advance, so any overspending stays with the supplier.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2b-14", o: "e2b", type: "mc", marks: 2, diff: 2,
@@ -756,7 +756,7 @@
         3: "Well above the outside price, so Idrella would buy outside."
       },
       why: "Any price between the minimum ($25, variable cost, as there is spare capacity) and the maximum ($41, the outside price) leaves both divisions better off trading inside; $34 lies in that range.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2b-15", o: "e2b", type: "num", marks: 2, diff: 2,
@@ -768,7 +768,7 @@
         "Maximum = lower of $47 and $52 = $47."
       ],
       why: "Jarvix would lose money on each product if it paid more than its net marginal revenue, even though the outside price is higher, so the maximum is the lower of the two.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2c-01", o: "e2c", type: "num", marks: 2, diff: 2,
@@ -780,7 +780,7 @@
         "Fall in group profit = $165,000 − $110,000 = $55,000."
       ],
       why: "The transfer price is irrelevant to the group: it compares the outside price with the variable cost of making inside, as Kenvara's spare capacity means no contribution is lost.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2c-02", o: "e2c", type: "num", marks: 2, diff: 3,
@@ -792,7 +792,7 @@
         "Contribution lost = 800 x $35 = $28,000."
       ],
       why: "To the group only variable costs matter; the $95 price turns Nanvolt's fixed costs and profit into a cost for Merovan, so Merovan rejects an order that would add to group contribution.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2c-03", o: "e2c", type: "mc", marks: 2, diff: 1,
@@ -810,7 +810,7 @@
         2: "The supplier gains what the buyer loses, so group profit is unchanged."
       },
       why: "12,000 x $6 = $72,000 moves from the buyer to the supplier. Transfer prices cancel out, so group profit changes only if decisions change.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2c-04", o: "e2c", type: "num", marks: 2, diff: 2,
@@ -822,7 +822,7 @@
         "New ROI = $320,000 ÷ $1,600,000 x 100 = 20.0%."
       ],
       why: "Wexalia's ROI rises from 15% to 20% with no change in its efficiency: a transfer price can make a division look better or worse on its own.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2c-05", o: "e2c", type: "mc", marks: 2, diff: 3,
@@ -840,7 +840,7 @@
         3: "The group's cost of supplying inside ($60) differs from the outside price ($58)."
       },
       why: "Ormvale is at full capacity, so supplying inside costs the group $35 + $25 lost contribution = $60, more than the $58 Pelvaro pays outside. Buying outside gains $2 a unit.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2c-06", o: "e2c", type: "match", marks: 2, diff: 2,
@@ -854,7 +854,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 0],
       why: "The price moves profit, so ROI can change without real change. Group profit rises only if the outside price is below the supplier's marginal plus opportunity cost. Actual cost passes on waste. An imposed price is outside the manager's control.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2c-07", o: "e2c", type: "mr", marks: 2, diff: 2,
@@ -873,7 +873,7 @@
         4: "A high price understates the buyer's profit, not overstates it."
       },
       why: "Full cost plus turns the supplier's fixed costs and profit into a variable cost for the buyer, so it may buy outside or turn down work even where the group would gain.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2c-08", o: "e2c", type: "num", marks: 2, diff: 3,
@@ -885,7 +885,7 @@
         "Gain to the group = 2,500 x $8 = $20,000."
       ],
       why: "At full capacity each internal unit costs the group its variable cost plus the outside contribution given up; when the outside price is lower, buying outside is the goal-congruent choice.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2c-09", o: "e2c", type: "mc", marks: 2, diff: 2,
@@ -898,7 +898,7 @@
         3: "Statement 1 is true: a higher price raises the supplier's profit on each internal sale."
       },
       why: "A higher price raises the supplier's profit and lowers the buyer's by the same amount, so the supplier prefers it while the combined profit stays the same.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2c-10", o: "e2c", type: "mc", marks: 2, diff: 2,
@@ -916,7 +916,7 @@
         3: "Group profit falls by $90,000; the extra cost is real and lands on Shalvek."
       },
       why: "An actual cost price charges the buyer whatever the supplier spends, so Shalvek bears Otravia's waste, and Otravia's manager is not held to account for it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2c-11", o: "e2c", type: "num", marks: 2, diff: 2,
@@ -928,7 +928,7 @@
         "Profit = $170,000 − $60,000 = $110,000."
       ],
       why: "For the buying division the transfer price is a variable cost per unit like any other, so it is deducted in full in working out the division's contribution and profit.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2c-12", o: "e2c", type: "mc", marks: 2, diff: 2,
@@ -941,7 +941,7 @@
         3: "Below $26 the supplier would lose on each part and refuse to supply."
       },
       why: "Between the supplier's minimum (variable cost, as capacity is spare) and the buyer's maximum (its outside price), both divisions gain from trading inside, which is best for the group.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2c-13", o: "e2c", type: "mc", marks: 2, diff: 1,
@@ -959,7 +959,7 @@
         3: "This happens when a low price, often imposed, keeps output inside at a lower return."
       },
       why: "Removing internal sales and purchases on consolidation is normal and does no harm; the damage comes from decisions the price distorts.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2c-14", o: "e2c", type: "match", marks: 2, diff: 3,
@@ -973,7 +973,7 @@
       cols: ["Group better off", "Group worse off"],
       answer: [1, 0, 0, 1],
       why: "With spare capacity the group's cost of making is $30; at full capacity it is $30 + $20 lost contribution = $50. Buying outside helps only when the outside price is below that cost.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2c-15", o: "e2c", type: "mc", marks: 2, diff: 2,
@@ -991,7 +991,7 @@
         3: "ROI is a relative measure; the gap comes from the price, not size."
       },
       why: "A price above market moves profit from Varlune to Upraxa, so neither ROI fairly measures its manager; recalculating at a market-based price shows their real performance.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2d-01", o: "e2d", type: "num", marks: 2, diff: 2,
@@ -1004,7 +1004,7 @@
         "Net saving = $42,000 − $24,000 = $18,000."
       ],
       why: "Lowering the price moves taxable profit from the high-tax seller to the low-tax buyer; the saving is the profit moved times the difference in tax rates (15%).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2d-02", o: "e2d", type: "num", marks: 2, diff: 2,
@@ -1015,7 +1015,7 @@
         "Duty saved = $150,000 x 8% = $12,000."
       ],
       why: "Duty charged on the value of imports falls when the transfer price into that country falls.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2d-03", o: "e2d", type: "mc", marks: 2, diff: 1,
@@ -1033,7 +1033,7 @@
         3: "A low price moves profit into the high-tax country, which raises tax."
       },
       why: "A high price raises the profit of the low-tax seller and cuts the profit of the high-tax buyer, so less tax is paid overall, as long as the price remains defensible at arm's length.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2d-04", o: "e2d", type: "mc", marks: 2, diff: 1,
@@ -1046,7 +1046,7 @@
         2: "Dual pricing gives two prices and is an internal device, not a tax rule."
       },
       why: "Under the arm's length principle, set out in the OECD guidelines, the price should be what unrelated parties would agree for the same goods in the same conditions.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2d-05", o: "e2d", type: "mr", marks: 2, diff: 2,
@@ -1065,7 +1065,7 @@
         4: "A higher price paid by that division lowers its profit."
       },
       why: "Where dividends are blocked, paying a higher price for goods is another way to move funds out, and it leaves less profit to be trapped in the country.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2d-06", o: "e2d", type: "match", marks: 2, diff: 2,
@@ -1079,7 +1079,7 @@
       cols: ["High", "Low"],
       answer: [0, 1, 0, 1],
       why: "A high price cuts profit in a high-tax country and moves cash out of one blocking dividends; a low price cuts duty on value and leaves more profit in a low-tax country.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2d-07", o: "e2d", type: "mc", marks: 2, diff: 2,
@@ -1097,7 +1097,7 @@
         3: "The internal price does not directly change what outside customers pay."
       },
       why: "Moving profit out of a part-owned subsidiary cuts the profit, and so the dividends, of its minority shareholders, which local law or the investors may challenge.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2d-08", o: "e2d", type: "num", marks: 2, diff: 3,
@@ -1111,7 +1111,7 @@
         "Net fall = $40,000 − $10,000 + $5,000 = $35,000."
       ],
       why: "The lower price moves taxable profit to the low-tax country and lowers the value on which duty is charged, so both effects cut the group's payments.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2d-09", o: "e2d", type: "mc", marks: 2, diff: 2,
@@ -1124,7 +1124,7 @@
         3: "Both statements are true."
       },
       why: "The OECD guidelines set out the arm's length principle that most tax authorities use, and prices outside it can be adjusted, with extra tax and penalties.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2d-10", o: "e2d", type: "mc", marks: 2, diff: 3,
@@ -1142,7 +1142,7 @@
         2: "Group profit depends on many divisions and does not isolate her performance."
       },
       why: "Prices set for tax distort divisional results, so a manager should be judged on figures restated at a neutral or market price and on measures within her control.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2d-11", o: "e2d", type: "mr", marks: 2, diff: 2,
@@ -1161,7 +1161,7 @@
         4: "Autonomy matters in any decentralised group, at home or abroad."
       },
       why: "Different tax rates and exchange controls arise only when divisions are in different countries; goal congruence, recording and autonomy apply to every system.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2d-12", o: "e2d", type: "mc", marks: 2, diff: 2,
@@ -1179,7 +1179,7 @@
         3: "A weaker currency makes a price fixed in the other currency dearer, not cheaper."
       },
       why: "The division whose currency is not used for the price bears the exchange risk: Gormexa needs more of its weaker currency to pay a price fixed in Country F's currency.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2d-13", o: "e2d", type: "num", marks: 2, diff: 3,
@@ -1191,7 +1191,7 @@
         "Total tax = $90,000 + $45,000 = $135,000."
       ],
       why: "Each division is taxed on its own profit, which depends on the transfer price: it is Heskara's revenue and part of Ilamora's cost.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2d-14", o: "e2d", type: "mc", marks: 2, diff: 2,
@@ -1209,7 +1209,7 @@
         3: "Stability helps planning and fair measurement, and is consistent with arm's length."
       },
       why: "Moving profit where no value is created breaks the arm's length principle, risks adjustments and penalties, and can damage the group's reputation.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2d-15", o: "e2d", type: "match", marks: 2, diff: 1,
@@ -1223,7 +1223,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 1, 0],
       why: "Duty on value falls with the price. Authorities apply the arm's length rule. Tax-driven prices distort divisional profit and so the judgement of managers. Paying for goods moves cash out where dividends are blocked.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2e-01", o: "e2e", type: "num", marks: 2, diff: 1,
@@ -1231,7 +1231,7 @@
       answer: { value: 16, dp: 1, unit: "%" },
       steps: ["ROI = $432,000 ÷ $2,700,000 x 100 = 16.0%."],
       why: "ROI is controllable profit divided by the capital employed in the division, shown as a percentage.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2e-02", o: "e2e", type: "num", marks: 2, diff: 1,
@@ -1242,7 +1242,7 @@
         "RI = $432,000 − $297,000 = $135,000."
       ],
       why: "Residual income is controllable profit less an imputed interest charge at the cost of capital on the capital employed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2e-03", o: "e2e", type: "mc", marks: 2, diff: 2,
@@ -1260,7 +1260,7 @@
         3: "Under RI the project adds 4% of its capital above the charge, so RI rises."
       },
       why: "The project lowers the division's ROI (16% < 20%) but earns more than the 12% cost of capital, so it raises RI. RI gives the goal-congruent answer.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2e-04", o: "e2e", type: "num", marks: 2, diff: 2,
@@ -1272,7 +1272,7 @@
         "ROI = $700,000 ÷ $4,000,000 x 100 = 17.5% (down from 18.0%)."
       ],
       why: "The project's own ROI is 14%, below the division's 18%, so adding it pulls the division's ROI down.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2e-05", o: "e2e", type: "num", marks: 2, diff: 2,
@@ -1283,7 +1283,7 @@
         "Change in RI = $104,000 − $88,000 = $16,000 increase."
       ],
       why: "A project raises RI whenever its profit exceeds the charge for the capital it uses, here by $16,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2e-06", o: "e2e", type: "mc", marks: 2, diff: 2,
@@ -1296,7 +1296,7 @@
         2: "This adds back the head office share only; ROI uses profit before interest."
       },
       why: "Controllable profit before interest = $390,000 + $30,000 + $80,000 = $500,000; ROI = $500,000 ÷ $4,000,000 = 12.5%.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2e-07", o: "e2e", type: "num", marks: 2, diff: 2,
@@ -1308,7 +1308,7 @@
         "ROI = $60,000 ÷ $300,000 x 100 = 20.0% (only 6.7% in year 1)."
       ],
       why: "With the same profit each year, ROI rises as net book value falls, so an old asset makes a division look better than a new one doing the same work.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2e-08", o: "e2e", type: "mr", marks: 2, diff: 2,
@@ -1327,7 +1327,7 @@
         4: "ROI needs no cost of capital; RI does."
       },
       why: "A project below the current ROI lowers it even if it beats the cost of capital, and falling net book value raises ROI as assets age; both can lead to poor decisions.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2e-09", o: "e2e", type: "mr", marks: 2, diff: 2,
@@ -1346,7 +1346,7 @@
         4: "RI charges imputed interest on capital employed."
       },
       why: "RI is in dollars, so larger divisions show larger RI, and its imputed charge depends on a cost of capital that must be estimated.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2e-10", o: "e2e", type: "mc", marks: 2, diff: 3,
@@ -1359,7 +1359,7 @@
         3: "This is 31% (18% + 13%) of the capital; the rates should not be added."
       },
       why: "ROI does not fall if the project earns at least the current 18%: $600,000 x 18% = $108,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2e-11", o: "e2e", type: "mc", marks: 2, diff: 2,
@@ -1372,7 +1372,7 @@
         3: "Statement 1 is true: the imputed rate can reflect each division's risk."
       },
       why: "RI's imputed charge can use a risk-adjusted rate, but because RI is in dollars it is ROI, a percentage, that compares divisions of different sizes better.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2e-12", o: "e2e", type: "match", marks: 2, diff: 2,
@@ -1386,7 +1386,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 0],
       why: "ROI uses profit before interest; any return above the imputed charge raises RI. Gross book value does not fall with age, which is why it avoids the old-asset problem; net book value does fall.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2e-13", o: "e2e", type: "num", marks: 2, diff: 3,
@@ -1399,7 +1399,7 @@
         "RI = $90,000 − $60,000 = $30,000."
       ],
       why: "RI charges interest on net book value, which falls each year, so RI also rises as the asset ages (from $10,000 in year 1 to $70,000 in year 4 here).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2e-14", o: "e2e", type: "mc", marks: 2, diff: 2,
@@ -1417,7 +1417,7 @@
         3: "17% is above the 14% cost of capital, so the project is worth having."
       },
       why: "ROI makes her reject a project that lowers her division's 22% return, though at 17% it beats the 14% cost of capital: a dysfunctional decision that RI would avoid.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2e-15", o: "e2e", type: "mc", marks: 2, diff: 2,
@@ -1435,7 +1435,7 @@
         2: "An average of falling values still falls each year."
       },
       why: "Gross book value is original cost before depreciation, so it does not shrink as assets age, though it still does not reflect current replacement cost.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2f-01", o: "e2f", type: "num", marks: 2, diff: 2,
@@ -1446,7 +1446,7 @@
         "ROI = $180,000 ÷ $2,400,000 x 100 = 7.5% (against 22.5% on net book value of $800,000)."
       ],
       why: "Gross book value ignores accumulated depreciation, so old assets do not flatter the ROI; Netvora's 22.5% on net book value comes largely from old assets.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2f-02", o: "e2f", type: "mc", marks: 2, diff: 2,
@@ -1465,7 +1465,7 @@
         2: "This reverses both: Oakvanta's ROI is higher and Pinvalla's RI is higher."
       },
       why: "ROI: Oakvanta 20%, Pinvalla 15%. RI: Oakvanta $300,000 − $180,000 = $120,000; Pinvalla $900,000 − $720,000 = $180,000. RI favours the larger division.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2f-03", o: "e2f", type: "num", marks: 2, diff: 1,
@@ -1476,7 +1476,7 @@
         "RI = $1,100,000 − $880,000 = $220,000."
       ],
       why: "RI deducts a charge at the cost of capital on the capital employed; with large capital even a modest ROI (13.75%) gives a large RI.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2f-04", o: "e2f", type: "mr", marks: 2, diff: 2,
@@ -1495,7 +1495,7 @@
         4: "Revenue growth ignores costs and capital, so it cannot replace ROI."
       },
       why: "Different accounting policies change profit and capital employed, and arbitrary head office charges are not controllable, so both should be removed before comparing.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2f-05", o: "e2f", type: "mc", marks: 2, diff: 2,
@@ -1513,7 +1513,7 @@
         3: "Divisions at different stages of life need targets suited to their position."
       },
       why: "Stage of life, asset age and market differ, so the ROIs are not comparable; each division should be judged against its own plan and with non-financial measures.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2f-06", o: "e2f", type: "match", marks: 2, diff: 2,
@@ -1527,7 +1527,7 @@
       cols: ["Asset age", "Transfer pricing", "Accounting policies", "Economic setting"],
       answer: [2, 0, 3, 1],
       why: "A different depreciation method is an accounting policy; written-off machines are asset age; high inflation is the economic setting; buying inside above market is transfer pricing.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2f-07", o: "e2f", type: "num", marks: 2, diff: 2,
@@ -1536,7 +1536,7 @@
       answer: { value: 750000, dp: 0, unit: "$" },
       steps: ["Controllable profit = $2,000,000 − $900,000 − $350,000 = $750,000."],
       why: "The manager is judged only on what they control, so traceable costs set by head office and shared head office costs are left out.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2f-08", o: "e2f", type: "mc", marks: 2, diff: 2,
@@ -1550,7 +1550,7 @@
         3: "This is contribution, before any fixed costs."
       },
       why: "The division is judged on traceable profit: all costs caused by the division, controllable or not ($3,200,000 − $1,500,000 − $600,000 − $380,000 = $720,000), before arbitrary shares of head office costs.",
-      rev: []
+      rev: ["fact"]
     },
     {
       id: "e2f-09", o: "e2f", type: "mc", marks: 2, diff: 2,
@@ -1563,7 +1563,7 @@
         3: "Both statements are true."
       },
       why: "Translating results into the group's currency moves profit and capital with the exchange rate, and benchmarking against similar businesses helps to judge a division in its own market.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2f-10", o: "e2f", type: "mc", marks: 2, diff: 1,
@@ -1581,7 +1581,7 @@
         3: "Group borrowing is a head office decision."
       },
       why: "A manager should be judged only on revenues and costs they can influence, which is controllable profit.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2f-11", o: "e2f", type: "mr", marks: 2, diff: 2,
@@ -1600,7 +1600,7 @@
         4: "Similar size helps; ROI handles size differences anyway."
       },
       why: "Older assets raise ROI on net book value, and a riskier division should earn a higher return, so a plain comparison of ROI can mislead.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2f-12", o: "e2f", type: "num", marks: 2, diff: 2,
@@ -1608,7 +1608,7 @@
       answer: { value: 13.6, dp: 1, unit: "%" },
       steps: ["ROI = $340,000 ÷ $2,500,000 x 100 = 13.6%."],
       why: "Replacement cost puts divisions with old and new assets on a current basis, so their ROIs can be compared more fairly than on net book value.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2f-13", o: "e2f", type: "mc", marks: 2, diff: 2,
@@ -1626,7 +1626,7 @@
         3: "RI can use a different, risk-adjusted rate for each division."
       },
       why: "RI is measured in dollars, so a large division can earn a high RI on a modest return; ROI or RI relative to capital should be read alongside it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2f-14", o: "e2f", type: "match", marks: 2, diff: 2,
@@ -1640,7 +1640,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "Transfer prices and depreciation methods change divisional profit and capital. Non-financial measures show quality and future prospects. A new division's stage of life justifies a different target.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e2f-15", o: "e2f", type: "mc", marks: 2, diff: 2,
@@ -1658,7 +1658,7 @@
         3: "Last year's profit may itself be distorted and ignores size, risk and capital used."
       },
       why: "Common policies and bases remove accounting differences; ROI, RI and non-financial measures against targets suited to each division allow for size, risk and stage of life.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [
@@ -1676,7 +1676,7 @@
             "Variable cost of an internal casting = $52 − $4 selling costs not incurred = $48."
           ],
           why: "With spare capacity the opportunity cost is nil; the minimum is the marginal cost of supplying inside, which excludes selling costs that arise only on outside sales.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-e2-01-2", type: "num", marks: 2, diff: 2,
@@ -1688,7 +1688,7 @@
             "Minimum = $48 + $38 = $86 (the same as $90 − $4 saved)."
           ],
           why: "When an internal sale replaces an outside one, the minimum is marginal cost plus the contribution given up, which equals the market price less costs saved.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-e2-01-3", type: "mc", marks: 2, diff: 2,
@@ -1701,7 +1701,7 @@
             3: "This is the pump's selling price, with Pumps' own costs left in."
           },
           why: "The maximum is the lower of the outside price ($84) and net marginal revenue ($260 − $150 = $110): Pumps would never pay more than $84.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-e2-01-4", type: "mc", marks: 2, diff: 3,
@@ -1719,7 +1719,7 @@
             3: "Compulsion removes autonomy, and Castings would lose contribution on the 5,000 that replace outside sales."
           },
           why: "Within the range from Castings' minimum ($48, spare capacity) to Pumps' maximum ($84), both divisions gain from trading inside; leaving Castings free to refuse the rest keeps those 5,000 outside, as the group wants.",
-          rev: []
+          rev: ["fact"]
         },
         {
           id: "mtq-e2-01-5", type: "match", marks: 2, diff: 2,
@@ -1733,10 +1733,10 @@
           cols: ["True", "False"],
           answer: [0, 0, 1, 1],
           why: "$77 is below the $86 Castings needs when it gives up an outside sale. Fixed overhead is spent either way. A price change only moves profit. An imposed price limits managers' freedom.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["fact"]
     },
     {
       id: "mtq-e2-02", area: "e", o: ["e2e", "e2f"],
@@ -1753,7 +1753,7 @@
             "ROI = $1,360,000 ÷ $7,000,000 x 100 = 19.43% (down from 20.00%)."
           ],
           why: "The line's own ROI is 16%, below Lindoria's 20%, so adding it lowers the division's ROI.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-e2-02-2", type: "num", marks: 2, diff: 2,
@@ -1765,7 +1765,7 @@
             "RI = $1,360,000 − $840,000 = $520,000 (up from $480,000)."
           ],
           why: "The line earns $160,000 against an imputed charge of $120,000 on its capital, so it lifts Lindoria's RI by $40,000.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-e2-02-3", type: "mc", marks: 2, diff: 2,
@@ -1783,7 +1783,7 @@
             2: "The manager would not invest, and investing would in fact suit the group."
           },
           why: "The line's 16% return beats the 12% cost of capital, so it adds value, but it pulls Lindoria's ROI below 20%: the ROI bonus leads to a dysfunctional decision.",
-          rev: []
+          rev: ["fact"]
         },
         {
           id: "mtq-e2-02-4", type: "num", marks: 2, diff: 1,
@@ -1794,7 +1794,7 @@
             "RI = $420,000 − $360,000 = $60,000."
           ],
           why: "RI is controllable profit less a charge at the cost of capital on capital employed.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-e2-02-5", type: "mr", marks: 2, diff: 2,
@@ -1813,10 +1813,10 @@
             4: "A percentage helps compare divisions of different sizes."
           },
           why: "Old, written-down assets raise Lindoria's ROI on net book value, and RI in dollars grows with size, so both measures can flatter Lindoria compared with Marsvel.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["fact"]
     }
   ],
   cr: [
@@ -1857,7 +1857,7 @@
             "Colvenna ROI on gross book value = 1,190 ÷ 10,000 x 100 = 11.9%."
           ],
           why: "Managers are judged on controllable profit, so the recharge they cannot influence is added back. Gross book value removes the effect of asset age on the comparison.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "cr-e2-01-2", type: "fill", marks: 4, diff: 2, unit: "$'000 or %",
@@ -1875,7 +1875,7 @@
             "Brakova RI with the line = 3,192 − 10% x 18,400 = 3,192 − 1,840 = 1,352."
           ],
           why: "The line earns 13%, above the 10% cost of capital but below Brakova's 18%, so it lowers Brakova's ROI while raising its RI.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "cr-e2-01-3", type: "write", marks: 6, diff: 2,
@@ -1893,7 +1893,7 @@
             { p: "The same depreciation and inventory policies remove one source of distortion; still look at the trend over several years, non-financial measures (quality, customers, new products) and benchmarks against similar outside businesses.", m: 1 }
           ],
           model: "On the basis the group uses, ROI on net book value, Brakova looks the better division: 18.0% against Colvenna's 14.0%. Its residual income is also much higher, $1,280,000 against $340,000. Both divisions earn more than the 10% cost of capital, so both add value to the group.\n\nThese figures are not a fair comparison. Most of Brakova's plant is over eight years old and has been heavily depreciated, so its net book value of $16.0m is barely half its cost of $30.0m, while Colvenna's almost new plant is still near cost. On gross book value the ranking reverses: Colvenna earns 11.9% and Brakova only 9.6%. Much of Brakova's apparent advantage comes from old assets, which will soon need replacing, and its ROI will then fall. RI is also misleading as a comparison, because it is an absolute figure: Brakova has nearly twice Colvenna's capital and revenue, so it would show a larger RI on a similar return.\n\nThe divisions also differ in setting. Colvenna is only three years old in a fast-growing market and may still be building sales and investing for later profit, so it should be judged against its own plan rather than against a mature division. Its revenue grew by 35% while Brakova's was flat, and its spending on new products and customers, charged against profit now, should earn returns later; Brakova's manager, for her part, deserves credit for keeping costs tightly controlled. Its market is probably riskier, so a single 10% cost of capital may not be fair. The head office recharge, shared by revenue, is outside both managers' control and has rightly been removed. Both divisions use the same depreciation and inventory policies, so accounting policies do not explain the gap. Before ranking the divisions the group should also look at the trend over several years and at non-financial measures such as quality, customer satisfaction and new products, and compare each with similar outside businesses.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "cr-e2-01-4", type: "write", marks: 4, diff: 2,
@@ -1907,10 +1907,10 @@
             { p: "RI favours larger divisions, so targets should be set per division (for example, an increase in RI against budget).", m: 1 }
           ],
           model: "The line earns $312,000 a year on $2,400,000, a return of 13%, which is above the group's 10% cost of capital; its RI is a positive $72,000 a year. It therefore adds value, and the group would want Brakova to invest. Brakova's manager refuses because 13% is below her division's current ROI of 18.0%: taking the line would cut Brakova's ROI to about 17.3% and cost her the bonus. This is a dysfunctional decision, caused by a measure that is not goal congruent. The problem is made worse by Brakova's old, written-down plant, which makes any new asset at full cost look poor in comparison.\n\nIf bonuses were based on residual income, the decision would change. Any project earning more than the cost of capital raises RI, and with the line Brakova's RI rises from $1,280,000 to $1,352,000, so she would accept. RI does not solve every problem: it still uses one year's accounting profit and net book value, and it favours larger divisions, so targets should be set for each division, such as an increase in RI against budget, and major investments should still be appraised by NPV over their whole life.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "cr-e2-02", area: "e", o: ["e2a", "e2b", "e2c"],
@@ -1948,7 +1948,7 @@
             "For the first 30,000 metres the company's cost of $7.50 is below $13.20, so buy inside; for the other 10,000 its cost of $13.50 is above $13.20, so buy outside: 30,000 metres from Weaving."
           ],
           why: "The minimum is marginal cost plus opportunity cost, which depends on whether Weaving has spare capacity; the maximum is the lower of the outside price and net marginal revenue.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "cr-e2-02-2", type: "fill", marks: 4, diff: 2, unit: "$ a year",
@@ -1964,7 +1964,7 @@
             "Company: 30,000 x ($13.20 − $7.50) = $171,000, which equals $105,000 + $66,000."
           ],
           why: "Using spare capacity saves the company the outside price less Weaving's variable cost; the transfer price only decides how that gain is split between the divisions.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "cr-e2-02-3", type: "write", marks: 6, diff: 2,
@@ -1981,7 +1981,7 @@
             { p: "Buying the last 10,000 metres outside is right, as Weaving would need $13.50, more than $13.20; the policy errs only on the spare 30,000 metres.", m: 1 }
           ],
           model: "The present policy prices all fabric at Weaving's outside price of $14.00. Tailoring can buy the same fabric outside for $13.20, so its manager, judged on Tailoring's profit, rationally buys all 40,000 metres outside. For the company this is a poor decision. Weaving has 30,000 metres of spare capacity, and fabric made with it costs the company only its variable cost of $7.50 a metre, since no outside sale is lost and the $0.50 of selling costs does not arise. The company is paying $13.20 for fabric it could make for $7.50, which costs it $171,000 a year. The policy is therefore not goal congruent. A market price is the right minimum only when the supplier is at full capacity and could sell everything at that price; Weaving cannot, so $14.00 overstates the true cost of supplying from spare capacity. Weaving's manager is therefore wrong to say that any lower price gives away profit: on its idle capacity any price above $7.50 adds to Weaving's contribution, as its $240,000 of fixed costs are paid anyway. For the last 10,000 metres, which would replace outside sales, Weaving would need $13.50, so buying those outside is correct.\n\nThe policy also distorts performance measurement. Weaving's profit is lower than it could be, because it misses the contribution it would earn on internal sales, and its manager is judged on idle capacity that the policy itself prevents her from filling, which is unfair and demotivating. Tailoring's profit looks reasonable, but its manager is rewarded for a decision that harms the company. The managers have full autonomy, yet autonomy without a goal-congruent price leads to sub-optimal decisions, and if head office responds by forcing internal trade, autonomy is lost instead.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "cr-e2-02-4", type: "write", marks: 4, diff: 2,
@@ -1995,10 +1995,10 @@
             { p: "Review the price regularly, as Weaving's spare capacity and the outside prices will change; base costs on standard rather than actual cost.", m: 1 }
           ],
           model: "For fabric made with Weaving's 30,000 metres of spare capacity, the transfer price should lie between Weaving's minimum of $7.50, its variable cost of internal supply, and Tailoring's maximum of $13.20, its outside price. Any price in that range leaves both divisions better off from trading inside; the proposed $11.00 gives Weaving $105,000 and Tailoring $66,000. Fabric beyond 30,000 metres would cost the company $13.50 a metre, so Tailoring should keep buying it outside. The managers should be left to negotiate within this range, with head office stepping in only if they cannot agree, so that autonomy and acceptance are kept. Alternatives are a two-part tariff, charging $7.50 a metre plus a fixed annual fee towards Weaving's fixed costs and profit, or dual pricing, which credits Weaving at a higher price and charges Tailoring $7.50. Both lead Tailoring to the right decision, though dual pricing overstates the divisions' total profit. Whatever method is chosen should use standard costs and be reviewed as capacity and outside prices change.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     }
   ]
 };
