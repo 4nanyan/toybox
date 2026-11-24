@@ -103,11 +103,13 @@
       const n = marks === 2 ? plan.otq2 : plan.otq1, per = share(n, bank.weight);
       // plan.caseShare: the share of Section A that opens with a case in ACCA's specimen (exam.caseShare); shared out
       // over the areas like the questions themselves. Where an area has too few cases, the rest come from its others
-      const cases = plan.caseShare ? share(Math.round(n * plan.caseShare), per) : {};
+      // (a number for both mark sizes, or { 2: share, 1: share } where the specimen differs by size)
+      const cs = plan.caseShare && typeof plan.caseShare === 'object' ? plan.caseShare[marks] || 0 : plan.caseShare || 0;
+      const cases = cs ? share(Math.round(n * cs), per) : {};
       for (const area of Object.keys(per).sort()) {
         const pool = shuffle(bank.questions.filter(x => x.area === area && x.q.marks === marks), rnd);
-        const first = plan.caseShare ? spread(pool.filter(x => isCase(x.q)), cases[area] || 0) : [];
-        let pick = first.concat(spread(pool.filter(x => !plan.caseShare || !isCase(x.q)), per[area] - first.length));
+        const first = cs ? spread(pool.filter(x => isCase(x.q)), cases[area] || 0) : [];
+        let pick = first.concat(spread(pool.filter(x => !cs || !isCase(x.q)), per[area] - first.length));
         if (pick.length < per[area]) { const taken = new Set(pick); pick = pick.concat(spread(pool.filter(x => !taken.has(x)), per[area] - pick.length)); }
         if (pick.length < per[area]) return null;
         pick.forEach(x => items.push({ q: x.q, area, section: 'A' }));

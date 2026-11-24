@@ -45,7 +45,8 @@
         { wrong: "An event after the year end is never adjusted.", right: "It is adjusted if it gives evidence of conditions at the year end." },
         { wrong: "The auditor must keep searching until the statements are issued.", right: "The active duty ends at the report date; after it the auditor acts only on facts that come to light." },
         { wrong: "A dividend declared after the year end is a year-end liability.", right: "It is non-adjusting: disclosed, not recognised." },
-        { wrong: "A new report can keep the old date.", right: "It is dated no earlier than the approval of the amended statements." }
+        { wrong: "A new report can keep the old date.", right: "It is dated no earlier than the approval of the amended statements." },
+        { wrong: "A claim disclosed as contingent at the year end and settled afterwards needs no change.", right: "Settlement confirms the obligation existed at the year end: an adjusting event. Recognise a provision, judging materiality on the amount not yet recognised." }
       ],
       check: {
         q: "Up to which date must the auditor actively perform procedures on subsequent events?",

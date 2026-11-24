@@ -7,8 +7,8 @@
       icon: "money",
       points: [
         { h: "Key assertions", t: "Receivables are an asset, so the main risks are **existence** and **valuation** (overstatement). For revenue, **occurrence** and **cut-off**; **completeness** matters where sales could be left out." },
-        { h: "Confirmation", t: "A **receivables circularisation**: with the client's permission, the auditor sends requests to a sample of customers and **controls the sending and replies**. Replies come straight back to the auditor: strong external evidence of **existence**." },
-        { h: "Positive or negative", t: "A **positive** request asks for a reply in every case. A **negative** one asks for a reply only on disagreement: weaker, used only for many small, similar balances with **low risk** and good controls." },
+        { h: "Confirmation", t: "A **receivables circularisation**: with the client's permission the auditor sends requests to sampled customers and **controls sending and replies**: external evidence of **existence**. **Positive** requests beat **negative** ones, which suit only many small, low-risk balances." },
+        { h: "Other receivables", t: "**Trade discount or rebate due**: recalculate from the supplier agreement and qualifying purchases; agree to the supplier's statement, credit note or after-date receipt. **Insurance claim**: read insurer's letters accepting it; agree cash received after the year end." },
         { h: "No reply or a difference", t: "For **non-replies**, use alternative work: **after-date cash** receipts, sales invoices, dispatch notes and orders. For **differences**, investigate: cash or goods in transit (timing), disputes, or errors." },
         { h: "Valuation", t: "Review the **aged receivables** listing for old balances; test **after-date receipts**; discuss doubtful balances and read correspondence; recalculate the **allowance** and judge it against past write-offs; check credit notes after the year end." },
         { h: "Revenue", t: "**Occurrence**: vouch sales in the ledger back to orders and dispatch notes. **Completeness**: trace dispatch notes forward to invoices and the ledger. **Analytical review**: compare monthly sales, margins and prices with budget and last year." },
@@ -47,7 +47,8 @@
         { wrong: "A confirmation proves the balance will be paid.", right: "It shows the customer accepts the debt (existence), not that it will be paid; after-date cash tests valuation." },
         { wrong: "The client can post the confirmation requests.", right: "The auditor keeps control of sending and receiving so replies cannot be altered." },
         { wrong: "Tracing from the ledger to dispatch notes tests completeness.", right: "That tests occurrence; completeness starts from the dispatch notes." },
-        { wrong: "Negative requests are as strong as positive ones.", right: "Silence may just mean the request was ignored; negative requests are weaker." }
+        { wrong: "Negative requests are as strong as positive ones.", right: "Silence may just mean the request was ignored; negative requests are weaker." },
+        { wrong: "Ask the client's lawyers, or the insurer, to confirm an insurance claim receivable.", right: "Lawyers do not decide what an insurer pays, and insurers rarely confirm an open claim: use the claim correspondence and cash received after the year end." }
       ],
       check: {
         q: "Which procedure gives the best evidence that a year-end receivable will be collected?",
@@ -120,6 +121,7 @@
         { h: "Testing NRV", t: "Compare cost with **sales prices after the year end** less costs to sell; review **aged inventory** and slow-moving reports; follow up damaged and old items noted at the count; discuss obsolete lines with management." },
         { h: "Work in progress", t: "Estimating how complete WIP is takes judgement: compare with production records, observe at the count, or use an **expert** for specialist work such as long contracts." },
         { h: "Held by others", t: "Inventory in a **third party's** warehouse is material? Get an **external confirmation** from the holder, and/or **inspect** it there, or attend its count, review the holder's controls, or inspect documents such as warehouse receipts." },
+        { h: "Close to cost", t: "**Standard cost** or the **retail method** may be used only if the result **approximates cost**. Check standards are reviewed and updated, compare them with recent invoices and payroll, and investigate large **variances**; for the retail method, test the margin used." },
         { h: "Other evidence", t: "Agree the **final listing** to the count records and ledger; cast it and recalculate quantity x price; perform **analytical review** of inventory days and gross margin to spot over- or undervaluation." }
       ],
       visual: {
@@ -271,8 +273,8 @@
       tldr: "Test that assets exist and are owned, additions and disposals are right, depreciation is reasonable and intangibles meet IAS 38.",
       icon: "building",
       points: [
-        { h: "Start with the register", t: "Obtain the **non-current asset register**, cast it and agree its total to the **general ledger** and financial statements. It is the population for most tests." },
-        { h: "Existence and completeness", t: "**Existence**: pick assets from the register and **inspect** them. **Completeness**: pick assets seen on site and trace them to the register." },
+        { h: "Register, existence, completeness", t: "Cast the **non-current asset register** and agree it to the **general ledger**: it is the population. **Existence**: pick assets from the register and **inspect** them. **Completeness**: trace assets seen on site to the register." },
+        { h: "Part exchange", t: "An asset bought by **trading in** an old one costs the **fair value** of all given: cash plus the trade-in. Agree both to the supplier's invoice and bank; remove the old asset, using the allowance as **disposal proceeds**." },
         { h: "Rights", t: "**Ownership**: inspect **title deeds**, vehicle registration documents and purchase invoices in the client's name. Check for assets held under leases and any **charges** in the bank letter." },
         { h: "Additions", t: "Vouch to **invoices** for cost; check they are **capital, not repairs**; check authorisation in **board minutes**; check depreciation starts from the right date." },
         { h: "Disposals", t: "Agree **proceeds** to the sale agreement and bank; check the asset is **removed** from the register; **recalculate** the gain or loss: proceeds less carrying amount." },
@@ -313,7 +315,9 @@
         { wrong: "Inspecting an asset proves the client owns it.", right: "Inspection shows existence; title deeds and invoices show ownership." },
         { wrong: "Register-to-asset tests completeness.", right: "It tests existence; asset-to-register tests completeness." },
         { wrong: "A valuer's report can be accepted as it is.", right: "The auditor assesses the valuer's competence, objectivity and assumptions." },
-        { wrong: "All development spending is an asset.", right: "Only once every IAS 38 criterion is met; before that it is an expense." }
+        { wrong: "All development spending is an asset.", right: "Only once every IAS 38 criterion is met; before that it is an expense." },
+        { wrong: "Depreciation on an addition starts the month after purchase.", right: "Follow the policy: with a full month in the month of purchase, a machine bought on 20 April with a 31 December year end is charged for 9 months." },
+        { wrong: "A part-exchanged asset is recorded at the cash paid.", right: "Its cost is the fair value of the consideration: the cash plus the fair value of the asset traded in." }
       ],
       check: {
         q: "Which document best shows that the client owns a building?",

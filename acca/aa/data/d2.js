@@ -250,7 +250,8 @@
       traps: [
         { wrong: "Testing controls means no substantive work.", right: "Material areas always need substantive procedures." },
         { wrong: "A signature check tests the amount.", right: "It tests that the control was done, not that the figure is right." },
-        { wrong: "Controls tested last year never need testing again.", right: "Each relied-on control is tested at least every third audit, and significant-risk controls every year." }
+        { wrong: "Controls tested last year never need testing again.", right: "Each relied-on control is tested at least every third audit, and significant-risk controls every year." },
+        { wrong: "Reading board minutes for approval of a purchase is a substantive procedure.", right: "Checking that approval happened tests a control. Substantive work tests the amount itself, for example by vouching the purchase to the supplier's invoice." }
       ],
       check: {
         q: "Inspecting purchase invoices for evidence of approval is:",

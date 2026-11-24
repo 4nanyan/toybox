@@ -90,20 +90,21 @@
         { t: "Money market fund", d: "A fund that pools investors' money and invests it in short-term, low-risk money market instruments." }
       ],
       example: {
-        scenario: "Dunmorrow Bank is short of reserves at the end of the day. It sells government securities to another bank for $9,950,000 and agrees to buy them back in 14 days for $9,965,000.",
+        scenario: "Dunmorrow Bank is short of reserves at the end of the day. It sells government securities to another bank for $9,950,000 and agrees to buy them back in 14 days for $9,966,000.",
         steps: [
           "This is a repo: in effect Dunmorrow borrows $9,950,000 for 14 days, secured on the securities.",
-          "Interest cost = $9,965,000 - $9,950,000 = $15,000.",
-          "Simple annual rate = $15,000 ÷ $9,950,000 x 365 ÷ 14 = 3.93%.",
+          "Interest cost = $9,966,000 - $9,950,000 = $16,000; rate for 14 days = $16,000 ÷ $9,950,000 = 0.1608%.",
+          "Effective annual rate, compounding on a 365-day year = (1.001608)^(365 ÷ 14) - 1 = 4.28%. (Simply x 365 ÷ 14 gives 4.19%, which ignores compounding.)",
           "If no bank would lend, the central bank, as lender of last resort, could supply the funds."
         ],
-        answer: "Dunmorrow borrows for two weeks at about 3.93% a year, using its securities as security for the loan."
+        answer: "Dunmorrow borrows for two weeks at an effective 4.28% a year, using its securities as security for the loan."
       },
       traps: [
         { wrong: "Commercial banks set the policy rate.", right: "The central bank sets it; interbank rates follow it." },
         { wrong: "A repo is an outright sale.", right: "It is a sale with a binding buy-back, so in effect a secured loan." },
         { wrong: "Money market funds are banks.", right: "They are investment funds; their units can fall in value and are not deposits." },
-        { wrong: "Only banks deal in money markets.", right: "Companies, governments, funds and insurers all take part." }
+        { wrong: "Only banks deal in money markets.", right: "Companies, governments, funds and insurers all take part." },
+        { wrong: "Annualise a repo's return by x 365 ÷ days.", right: "Compound it: (1 + period rate)^(365 ÷ days) - 1, or 360 ÷ days if the question uses a 360-day year." }
       ],
       check: {
         q: "Which body acts as lender of last resort to the banks?",
@@ -120,7 +121,7 @@
         { h: "Interest-bearing", t: "**Money market deposits** and **certificates of deposit** (CDs) repay the principal **plus interest** at maturity. A CD is **negotiable**: the holder can sell it before maturity. A fixed-term deposit cannot be sold." },
         { h: "Discount instruments", t: "**Treasury bills**, **commercial paper** and **banker's acceptances** pay no interest. They are bought for **less than face value** and repay face value at maturity; the difference is the investor's return." },
         { h: "Commercial paper", t: "**Commercial paper** is short-term, **unsecured** debt of large companies, so only issuers with strong credit ratings can use it. It is usually cheaper than a bank loan." },
-        { h: "Working the numbers", t: "Simple annual yield = (face value - price) ÷ price x 365 ÷ days. Price = face value ÷ (1 + yield x days ÷ 365). CD maturity value = principal x (1 + rate x days ÷ 365)." },
+        { h: "Working the numbers", t: "Period return = (face value - price) ÷ price. **Annual yield = (1 + period return)^(365 ÷ days) - 1**: compound it, using 360 if the question says so. A quoted simple rate gives price = face value ÷ (1 + rate x days ÷ 365)." },
         { h: "Which basis", t: "These yields are measured on the **price paid**, the amount invested. Some markets quote a **discount rate** on face value instead, which gives a slightly different price, so a question always states its basis." },
         { h: "Derivatives", t: "A **derivative** takes its value from something else, such as an interest or exchange rate. **Forwards** and FRAs are tailor-made; **futures** are standardised and exchange-traded with margin; **options** give a right, not an obligation; **swaps** exchange payment streams." },
         { h: "Using derivatives", t: "Derivatives are used to **hedge** (reduce risk on an existing exposure) or to speculate. A company uses them in the money markets mainly to fix future borrowing costs or exchange rates." }
@@ -143,20 +144,21 @@
         { t: "Interest rate swap", d: "An agreement to exchange interest payments, such as fixed for floating, on a notional principal." }
       ],
       example: {
-        scenario: "Moorvantle Co buys a 91-day Treasury bill with a face value of $1,000,000 for $990,200 and holds it to maturity. Yields are quoted as simple annual rates on a 365-day year.",
+        scenario: "Moorvantle Co buys a 91-day Treasury bill with a face value of $1,000,000 for $990,200 and holds it to maturity. It wants the effective annual yield, compounding on a 365-day year.",
         steps: [
           "Return in dollars = face value - price = $1,000,000 - $990,200 = $9,800.",
-          "Return for 91 days = $9,800 ÷ $990,200 = 0.990%.",
-          "Annual yield = 0.990% x 365 ÷ 91 = 3.97%.",
-          "Divide by the price paid, not the face value: the investment is $990,200."
+          "Return for 91 days = $9,800 ÷ $990,200 = 0.9897%. Divide by the price paid, not the face value: the investment is $990,200.",
+          "Annual yield = (1.009897)^(365 ÷ 91) - 1 = 4.03%.",
+          "Multiplying 0.9897% by 365 ÷ 91 gives 3.97%: a simple rate, which ignores interest earned on interest and understates the yield."
         ],
-        answer: "The bill yields 3.97% a year, earned entirely from buying below face value."
+        answer: "The bill yields an effective 4.03% a year, earned entirely from buying below face value."
       },
       traps: [
         { wrong: "A Treasury bill pays a coupon.", right: "It pays no interest; the return is the discount to face value." },
         { wrong: "Divide the discount by face value to get the yield.", right: "Divide by the price paid: that is what was invested." },
         { wrong: "Commercial paper is secured on the issuer's assets.", right: "It is unsecured, which is why only strong issuers can use it." },
-        { wrong: "Futures are tailor-made contracts.", right: "Futures are standardised and exchange-traded; forwards are tailor-made." }
+        { wrong: "Futures are tailor-made contracts.", right: "Futures are standardised and exchange-traded; forwards are tailor-made." },
+        { wrong: "Annual yield = period return x 365 ÷ days.", right: "That is a simple rate. Asked for the annual yield or return, compound: (1 + period return)^(365 ÷ days) - 1, with 360 if stated." }
       ],
       check: {
         q: "Which of these is a discount instrument?",
@@ -525,15 +527,15 @@
     },
     {
       id: "b3b-13", o: "b3b", type: "num", marks: 2, diff: 2,
-      stem: "Fairlowe Bank sells government securities for $7,480,000 and agrees to buy them back in 21 days for $7,498,000. What is the simple annual interest rate implied by this repo, on a 365-day year? Give your answer as a percentage to two decimal places.",
-      answer: { value: 4.18, dp: 2, unit: "%" },
+      stem: "Fairlowe Bank sells government securities for $7,480,000 and agrees to buy them back in 21 days for $7,498,000. What is the effective annual interest rate implied by this repo, compounding on a 365-day year? Give your answer as a percentage to two decimal places.",
+      answer: { value: 4.27, dp: 2, unit: "%" },
       steps: [
         "Interest = $7,498,000 - $7,480,000 = $18,000.",
-        "Rate for 21 days = $18,000 ÷ $7,480,000 = 0.2406%.",
-        "Annual rate = 0.2406% x 365 ÷ 21 = 4.18%."
+        "Rate for 21 days = $18,000 ÷ $7,480,000 = 0.24064%.",
+        "Effective annual rate = (1.0024064)^(365 ÷ 21) - 1 = 4.266%, which is 4.27%. (A simple x 365 ÷ 21 would give 4.18%.)"
       ],
-      why: "A repo is a secured loan: the amount received is the principal and the higher buy-back price includes the interest. Annualise by 365 ÷ days.",
-      rev: ['solve', 'fact']
+      why: "A repo is a secured loan: the amount received is the principal and the higher buy-back price includes the interest. The 21-day rate is compounded over the year: (1 + r)^(365 ÷ days) - 1.",
+      rev: []
     },
     {
       id: "b3b-14", o: "b3b", type: "mc", marks: 2, diff: 2,
@@ -595,15 +597,15 @@
     },
     {
       id: "b3c-03", o: "b3c", type: "num", marks: 2, diff: 2,
-      stem: "Velquarin Co buys a 182-day Treasury bill with a face value of $500,000 for $489,900 and holds it to maturity. What is its simple annual yield on the price paid, on a 365-day year? Give your answer as a percentage to two decimal places.",
-      answer: { value: 4.13, dp: 2, unit: "%" },
+      stem: "Velquarin Co buys a 182-day Treasury bill with a face value of $500,000 for $489,700 and holds it to maturity. What is its effective annual yield on the price paid, compounding on a 365-day year? Give your answer as a percentage to two decimal places.",
+      answer: { value: 4.26, dp: 2, unit: "%" },
       steps: [
-        "Return = $500,000 - $489,900 = $10,100.",
-        "Return for 182 days = $10,100 ÷ $489,900 = 2.0616%.",
-        "Annual yield = 2.0616% x 365 ÷ 182 = 4.13%."
+        "Return = $500,000 - $489,700 = $10,300.",
+        "Return for 182 days = $10,300 ÷ $489,700 = 2.1033%.",
+        "Annual yield = (1.021033)^(365 ÷ 182) - 1 = 4.263%, which is 4.26%."
       ],
-      why: "A discount instrument pays no interest; the return is the difference between price and face value, measured against the price paid and annualised by 365 ÷ days.",
-      rev: ['solve', 'fact']
+      why: "A discount instrument pays no interest; the return is the difference between price and face value, measured against the price paid and compounded over the year: (1 + r)^(365 ÷ days) - 1.",
+      rev: []
     },
     {
       id: "b3c-04", o: "b3c", type: "num", marks: 2, diff: 2,
@@ -737,12 +739,12 @@
     },
     {
       id: "b3c-14", o: "b3c", type: "mc", marks: 2, diff: 2,
-      stem: "Brevaloq Co buys 180-day commercial paper with a face value of $5,000,000 for $4,850,000. What is the simple annual yield on the price paid, on a 365-day year?",
-      options: ["1.53%", "3.09%", "6.08%", "6.27%"],
+      stem: "Brevaloq Co buys 180-day commercial paper with a face value of $5,000,000 for $4,850,000. What is the effective annual yield on the price paid, compounding on a 365-day year?",
+      options: ["3.09%", "6.18%", "6.27%", "6.37%"],
       answer: 3,
-      wrong: { 0: "This multiplies by 180 ÷ 365 instead of 365 ÷ 180.", 1: "This is the return for 180 days, not annualised.", 2: "This divides the discount by face value instead of the price paid." },
-      why: "Return = $150,000. Yield = $150,000 ÷ $4,850,000 x 365 ÷ 180 = 6.27%. The yield is measured against the amount invested and scaled to a 365-day year.",
-      rev: ['solve', 'fact']
+      wrong: { 0: "This is the return for 180 days, not annualised.", 1: "This compounds the discount divided by face value instead of by the price paid.", 2: "This annualises simply, x 365 ÷ 180, ignoring compounding." },
+      why: "Return = $150,000; for 180 days $150,000 ÷ $4,850,000 = 3.093%. Yield = (1.03093)^(365 ÷ 180) - 1 = 6.37%, measured against the amount invested and compounded.",
+      rev: []
     },
     {
       id: "b3c-15", o: "b3c", type: "mc", marks: 2, diff: 2,
@@ -769,7 +771,7 @@
   mtq: [
     {
       id: "mtq-b3-01", area: "b", o: ["b3a", "b3b", "b3c"],
-      scenario: "Caldmere Co has $4,000,000 of cash that it will not need for 91 days, when it must pay a large tax bill. Its treasurer, Odile, has three choices, shown below. All rates are simple annual rates on a 365-day year. Odile also expects Caldmere to borrow $6,000,000 for six months starting in four months, and is worried that interest rates will rise before then.",
+      scenario: "Caldmere Co has $4,000,000 of cash that it will not need for 91 days, when it must pay a large tax bill. Its treasurer, Odile, has three choices, shown below. The certificate of deposit rate and the commercial paper yield are quoted as simple annual rates on a 365-day year. Odile also expects Caldmere to borrow $6,000,000 for six months starting in four months, and is worried that interest rates will rise before then.",
       table: { caption: "Caldmere Co: 91-day investments on offer", head: ["Instrument", "Terms"], rows: [["Certificate of deposit from Okavell Bank", "3.9% a year interest"], ["Government Treasury bill", "Price $990,500 per $1,000,000 face value"], ["Commercial paper of Ressford Co (A-rated)", "Yield 4.1% a year"]] },
       items: [
         {
@@ -785,14 +787,14 @@
         },
         {
           id: "mtq-b3-01-2", type: "num", marks: 2, diff: 2,
-          stem: "What is the simple annual yield on the Treasury bill? Give your answer as a percentage to two decimal places.",
-          answer: { value: 3.85, dp: 2, unit: "%" },
+          stem: "What is the effective annual yield on the Treasury bill, compounding on a 365-day year? Give your answer as a percentage to two decimal places.",
+          answer: { value: 3.90, dp: 2, unit: "%" },
           steps: [
-            "Return per $1,000,000 = $1,000,000 - $990,500 = $9,500.",
-            "Yield = $9,500 ÷ $990,500 x 365 ÷ 91 = 3.847%, which is 3.85%."
+            "Return per $1,000,000 = $1,000,000 - $990,500 = $9,500; for 91 days $9,500 ÷ $990,500 = 0.9591%.",
+            "Yield = (1.009591)^(365 ÷ 91) - 1 = 3.903%, which is 3.90%."
           ],
-          why: "A Treasury bill is a discount instrument: the yield is the discount divided by the price paid, annualised by 365 ÷ days.",
-          rev: ["solve", "fact"]
+          why: "A Treasury bill is a discount instrument: the 91-day return is the discount divided by the price paid, compounded over the year: (1 + r)^(365 ÷ days) - 1.",
+          rev: []
         },
         {
           id: "mtq-b3-01-3", type: "mc", marks: 2, diff: 2,
@@ -833,7 +835,7 @@
           rev: ['solve', 'fact']
         }
       ],
-      rev: ['solve', 'fact']
+      rev: []
     }
   ]
 };

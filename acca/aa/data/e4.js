@@ -109,8 +109,8 @@
       points: [
         { h: "What a misstatement is", t: "A **misstatement** is a difference between an item as reported and as the framework requires: in **amount**, **classification**, **presentation** or **disclosure**." },
         { h: "Three kinds", t: "**Factual**: no doubt about it. **Judgemental**: the auditor thinks management's estimate or policy unreasonable. **Projected**: the auditor's best estimate of errors in a population, from a sample." },
-        { h: "Collect them all", t: "The auditor **accumulates** every misstatement found, except those **clearly trivial**, and asks management to **correct** them." },
-        { h: "If management will not", t: "The auditor asks **why**, considers the reasons, and evaluates whether the uncorrected misstatements are **material**, alone or together." },
+        { h: "Collect, ask, evaluate", t: "The auditor **accumulates** all misstatements except **clearly trivial** ones and asks management to **correct** them. If it will not, the auditor asks **why** and evaluates whether they are **material**, alone or together." },
+        { h: "No offsetting", t: "An **individually material** misstatement is not cancelled by others going the other way: revenue overstated by a material amount stays misstated even if profit is right. The **written representation** has a summary of uncorrected misstatements **attached**." },
         { h: "They add up", t: "Small misstatements can **sum** to a material amount, so their **aggregate** effect matters, including uncorrected ones from **prior periods**." },
         { h: "Signs of more", t: "Misstatements may show **more are undetected**, for example a control failure. If the total nears materiality, the auditor may need **more work**." },
         { h: "Nature counts", t: "Some are material because of their **nature** even if small: they turn a profit into a loss, breach a **covenant**, affect **directors' pay** or suggest **fraud**." },
@@ -143,7 +143,8 @@
       traps: [
         { wrong: "Each misstatement is judged on its own.", right: "They are judged alone and in aggregate." },
         { wrong: "A small misstatement can never be material.", right: "Its nature, such as fraud or a covenant breach, can make it material." },
-        { wrong: "Only factual misstatements count.", right: "Judgemental and projected misstatements are evaluated too." }
+        { wrong: "Only factual misstatements count.", right: "Judgemental and projected misstatements are evaluated too." },
+        { wrong: "A material overstatement is acceptable if other errors reduce profit by a similar amount.", right: "An individually material misstatement cannot be offset: it must be corrected, or the opinion is modified." }
       ],
       check: {
         q: "A misstatement the auditor estimates from errors found in a sample is a:",

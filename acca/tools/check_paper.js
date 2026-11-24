@@ -93,7 +93,7 @@ function checkQ(q, where, partId, inMtq) {
     if (q.wrong) Object.keys(q.wrong).forEach(k => { if (keys.includes(Number(k))) err(where, `a reason given for key ${k}`); });
   };
   // The exam's shapes (ACCA specimen, 2026-11-19): 1 mark: one of 3, True/False or Yes/No (2), or TWO of 3;
-  // 2 marks: one of 4, TWO of 4-5, a grid of 2-4 rows. A multi-task question's items: 2 marks each, a grid of up
+  // 2 marks: one of 4, TWO of 4-5 (FA also FOUR of 8), a grid of 2-4 rows. A multi-task question's items: 2 marks each, a grid of up
   // to 4 rows, a pick of up to FOUR of 8, or one of 3-4
   const TF = o => Array.isArray(o) && o.length === 2 && /^(true|yes)$/i.test(o[0]) && /^(false|no)$/i.test(o[1]);
   if (q.type === 'mc') {
@@ -107,11 +107,13 @@ function checkQ(q, where, partId, inMtq) {
     const len = opts.map(s => s.length), max = Math.max(...len);
     if (len[q.answer] === max && len.filter(l => l === max).length === 1) stats.longestKey++;
   } else if (q.type === 'mr') {
-    const want = inMtq ? [4, 8] : q.marks === 1 ? [3, 3] : [4, 5];
+    // (FA's Section A also asks FOUR of 8 at 2 marks: its examiner's reports, 2025)
+    const four = PAPER === 'fa' && !inMtq && q.marks === 2 && Array.isArray(q.answer) && q.answer.length === 4;
+    const want = inMtq || four ? [4, 8] : q.marks === 1 ? [3, 3] : [4, 5];
     if (!Array.isArray(opts) || opts.length < want[0] || opts.length > want[1] || !opts.every(isStr)) return err(where, `mr at ${q.marks} mark${q.marks > 1 ? 's' : ''} needs ${want[0]}-${want[1]} options`);
     const a = q.answer;
     if (!Array.isArray(a) || a.length < 2 || a.length >= opts.length || !a.every(i => Number.isInteger(i) && i >= 0 && i < opts.length)) return err(where, 'mr answer: 2 or more keys, not all, in range');
-    if (!inMtq && a.length !== 2) err(where, 'Section A asks for TWO only');
+    if (!inMtq && a.length !== 2 && !four) err(where, 'Section A asks for TWO only (FA: or FOUR of 8)');
     if (inMtq && a.length > 4) err(where, 'at most FOUR keys');
     if (a.some((v, i) => i && a[i - 1] >= v)) err(where, 'mr answer must be sorted, no repeats');
     const N = ['', '', 'TWO', 'THREE', 'FOUR', 'FIVE'][a.length];

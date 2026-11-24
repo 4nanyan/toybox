@@ -91,7 +91,8 @@
       traps: [
         { wrong: "An unmodified opinion means the company is doing well.", right: "It is about fair presentation, not performance or survival." },
         { wrong: "Any uncorrected misstatement prevents an unmodified opinion.", right: "Only material ones do; immaterial ones can remain." },
-        { wrong: "Adding an emphasis of matter modifies the opinion.", right: "The opinion stays unmodified; the paragraph only draws attention." }
+        { wrong: "Adding an emphasis of matter modifies the opinion.", right: "The opinion stays unmodified; the paragraph only draws attention." },
+        { wrong: "A clean opinion is an 'unqualified' opinion.", right: "ISA 700's term is 'unmodified'; the exam gives no credit for 'unqualified'." }
       ],
       check: {
         q: "An unmodified opinion means the financial statements:",
