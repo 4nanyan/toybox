@@ -31,7 +31,7 @@
         { t: "Personal guarantee", d: "A promise by an owner to repay a business loan from personal assets if the business cannot." }
       ],
       example: {
-        scenario: "Morwen runs Teasel Bakeries Co, which has traded for two years. She wants $80,000 for ovens that will last six years. Her bank offers an overdraft but no term loan unless she secures it on her house.",
+        scenario: "Amara runs Teasel Bakeries Co, which has traded for two years. She wants $80,000 for ovens that will last six years. Her bank offers an overdraft but no term loan unless she secures it on her house.",
         steps: [
           "The ovens need medium-term finance; an overdraft is short-term and repayable on demand: the maturity gap.",
           "The bank wants a charge on her home because the business has little security of its own.",
@@ -136,14 +136,14 @@
         { t: "Peer-to-peer lending", d: "Lending arranged through an online platform that matches lenders directly with borrowers, without a bank." }
       ],
       example: {
-        scenario: "Pennow Toys Co supplies a large retailer, which pays after 90 days. The retailer joins a supply chain finance scheme: its bank will pay Pennow's approved invoices at once, less interest at 5% a year, based on the retailer's strong credit rating. Pennow's own overdraft costs 12%.",
+        scenario: "Tamsivel Toys Co supplies a large retailer, which pays after 90 days. The retailer joins a supply chain finance scheme: its bank will pay Tamsivel's approved invoices at once, less interest at 5% a year, based on the retailer's strong credit rating. Tamsivel's own overdraft costs 12%.",
         steps: [
           "For a $100,000 invoice paid 90 days early, the charge is $100,000 x 5% x 90 ÷ 365 = $1,233.",
-          "Pennow receives $98,767 now instead of $100,000 in 90 days.",
+          "Tamsivel receives $98,767 now instead of $100,000 in 90 days.",
           "Funding the same 90 days on its overdraft would cost about $100,000 x 12% x 90 ÷ 365 = $2,959.",
-          "The retailer keeps its 90-day terms, and Pennow's cash flow improves."
+          "The retailer keeps its 90-day terms, and Tamsivel's cash flow improves."
         ],
-        answer: "Supply chain finance lets Pennow borrow, in effect, at the retailer's rate rather than its own."
+        answer: "Supply chain finance lets Tamsivel borrow, in effect, at the retailer's rate rather than its own."
       },
       traps: [
         { wrong: "Business angels are venture capital firms.", right: "Angels are individuals investing their own money, usually smaller sums." },
@@ -172,7 +172,7 @@
         3: "A liquidity gap describes a mismatch of cash in and out, not a type of loan that is hard to get."
       },
       why: "Banks readily give overdrafts and secured mortgages, but medium-term loans are hard for SMEs to obtain: the maturity gap.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e5a-02", o: "e5a", type: "mr", marks: 2, diff: 2,
@@ -191,7 +191,7 @@
         4: "Small businesses pay tax on their profits like other companies."
       },
       why: "A short record means lenders know little about the business (information asymmetry), and too little security leaves them exposed if it fails.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e5a-03", o: "e5a", type: "match", marks: 2, diff: 2,
@@ -204,7 +204,7 @@
       cols: ["Too little security", "Funding gap", "Maturity gap"],
       answer: [0, 1, 2],
       why: "A personal charge replaces missing business security; lack of market or venture capital equity is the funding gap; no medium-term loan is the maturity gap.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e5a-04", o: "e5a", type: "mc", marks: 2, diff: 2,
@@ -222,7 +222,7 @@
         3: "Depreciation lowers reported profit; it does not cause a cash shortage."
       },
       why: "Fast growth needs more inventory and receivables, paid for before customers pay: overtrading. SMEs need finance for working capital as well as for assets.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e5a-05", o: "e5a", type: "mc", marks: 2, diff: 2,
@@ -240,11 +240,11 @@
         3: "No rule prevents banks from lending cheaply; the pricing reflects cost and risk."
       },
       why: "Fixed costs of due diligence and monitoring are spread over a small sum, and the borrower is riskier and less transparent, so the rate is higher.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e5a-06", o: "e5a", type: "mc", marks: 2, diff: 2,
-      stem: "Lowri runs Marram Cycles Co. She has funded new workshop equipment with a $60,000 overdraft. What is the main risk of this?",
+      stem: "Priya runs Marram Cycles Co. She has funded new workshop equipment with a $60,000 overdraft. What is the main risk of this?",
       options: [
         "The overdraft carries no interest",
         "The bank can demand repayment at any time",
@@ -258,7 +258,7 @@
         3: "Overdraft interest is a tax-deductible business expense."
       },
       why: "An overdraft is repayable on demand. Using it for a long-term asset is a mismatch: if the bank withdraws the facility, Marram must find the money at once.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e5a-07", o: "e5a", type: "match", marks: 2, diff: 1,
@@ -272,7 +272,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "SMEs also need finance for start-up, working capital and growth. Banks often want owners' guarantees. The funding gap is mainly in equity. Few SMEs are big enough to list.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e5a-08", o: "e5a", type: "mc", marks: 2, diff: 3,
@@ -285,11 +285,11 @@
         3: "Statement 1 is right: small firms publish less audited information and have short records."
       },
       why: "Lenders know much less about small firms. The maturity gap is the shortage of medium-term loans, as banks prefer overdrafts and secured long-term lending.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e5a-09", o: "e5a", type: "mc", marks: 2, diff: 1,
-      stem: "Nantvarren Studio Co is being set up to design websites. Which is it most likely to need finance for first?",
+      stem: "Rastello Studio Co is being set up to design websites. Which is it most likely to need finance for first?",
       options: [
         "Buying back shares from investors",
         "Paying dividends to its owners",
@@ -303,7 +303,7 @@
         2: "A new business has no loan notes to repay."
       },
       why: "A start-up needs finance for its first assets and to cover costs until revenue builds up.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e5a-10", o: "e5a", type: "mc", marks: 2, diff: 2,
@@ -321,11 +321,11 @@
         2: "Lack of security is a standard problem for SMEs."
       },
       why: "Most SMEs are unlisted: they lack a stock market for their shares, which is part of the funding gap. Daily trading would make equity easier to raise, not harder.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e5a-11", o: "e5a", type: "mc", marks: 2, diff: 2,
-      stem: "Owain, owner of Orlop Brewing Co, wants $150,000 to double capacity. He has used up his savings, his family cannot lend more, and venture capitalists say the sum is too small to interest them. Which problem does he face?",
+      stem: "Mateo, owner of Orlop Brewing Co, wants $150,000 to double capacity. He has used up his savings, his family cannot lend more, and venture capitalists say the sum is too small to interest them. Which problem does he face?",
       options: [
         "The funding gap",
         "The maturity gap",
@@ -334,12 +334,12 @@
       ],
       answer: 0,
       wrong: {
-        1: "The maturity gap is about medium-term loans; Owain's problem is a lack of investors.",
+        1: "The maturity gap is about medium-term loans; Mateo's problem is a lack of investors.",
         2: "Tax exhaustion concerns interest exceeding taxable profit.",
         3: "Overcapitalisation is having more finance than the business needs."
       },
       why: "Owners' and family funds have run out, but the sum is too small for venture capital or a market issue: the funding gap.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e5a-12", o: "e5a", type: "mr", marks: 2, diff: 2,
@@ -358,7 +358,7 @@
         4: "The owner's personal mortgage is not a use of business finance."
       },
       why: "Growth needs both working capital, such as more inventory and receivables, and non-current assets, such as equipment.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e5a-13", o: "e5a", type: "mc", marks: 2, diff: 3,
@@ -376,7 +376,7 @@
         3: "A guarantee gives the bank a claim on the owners, not votes."
       },
       why: "A personal guarantee removes the protection of limited liability for that debt: the owners' own assets are at risk if the company cannot repay.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e5a-14", o: "e5a", type: "mc", marks: 2, diff: 2,
@@ -394,11 +394,11 @@
         3: "Personal guarantees are asked by lenders, not by shareholders."
       },
       why: "New shareholders take part of the ownership, votes and future profit; many owners value their independence, which adds to the funding gap.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e5a-15", o: "e5a", type: "match", marks: 2, diff: 2,
-      stem: "Match each need of Quaver Audio Co to the kind of finance that best matches its term.",
+      stem: "Match each need of Brindell Audio Co to the kind of finance that best matches its term.",
       rows: [
         "A seasonal build-up of inventory before the holiday season",
         "A delivery van that will last four years",
@@ -407,7 +407,7 @@
       cols: ["Short-term", "Medium-term", "Long-term"],
       answer: [0, 1, 2],
       why: "Matching: short-term needs suit an overdraft; an asset lasting a few years suits a medium-term loan or lease, which SMEs find hard to get; property suits long-term finance.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // e5b: what governments and institutions do
     {
@@ -426,7 +426,7 @@
         3: "The scheme does not convert the loan into equity."
       },
       why: "The government guarantees a share of the loan, so the bank lends to firms that lack security, knowing part of any loss will be covered.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e5b-02", o: "e5b", type: "mr", marks: 2, diff: 2,
@@ -445,7 +445,7 @@
         4: "Personal guarantees are not banned; schemes aim to reduce the need for them."
       },
       why: "Tax incentives draw equity investors into small firms, and grants provide finance that need not be repaid; both help close the funding gap.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e5b-03", o: "e5b", type: "match", marks: 2, diff: 2,
@@ -459,11 +459,11 @@
       cols: ["Too little security", "Shortage of equity", "Information asymmetry", "Maturity gap"],
       answer: [0, 1, 2, 3],
       why: "A guarantee replaces missing collateral; tax relief draws in equity; better data lowers lenders' uncertainty; medium-term loans close the maturity gap.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e5b-04", o: "e5b", type: "mc", marks: 2, diff: 2,
-      stem: "Rhiannon's company, Salvenna Robotics Co, has received a government grant towards research costs. Which is correct?",
+      stem: "Keiko's company, Salvenna Robotics Co, has received a government grant towards research costs. Which is correct?",
       options: [
         "It must be repaid with interest after five years",
         "It gives the government shares in Salvenna",
@@ -477,7 +477,7 @@
         2: "A grant is not a loan and needs no security."
       },
       why: "A grant is money given for a set purpose; it is not repaid unless its conditions, such as spending it on the agreed project, are broken.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e5b-05", o: "e5b", type: "mc", marks: 2, diff: 2,
@@ -495,7 +495,7 @@
         3: "Tax relief does not change the rules for listing."
       },
       why: "Shares in small unquoted firms are risky and hard to sell; relief raises investors' after-tax return, drawing equity into the funding gap.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e5b-06", o: "e5b", type: "mc", marks: 2, diff: 3,
@@ -508,7 +508,7 @@
         3: "Statement 1 is right: the guarantee stands in for missing collateral."
       },
       why: "The guarantee covers part of the bank's loss if the firm fails, so banks lend where they would not; the firm's obligation to repay is unchanged.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e5b-07", o: "e5b", type: "mc", marks: 2, diff: 2,
@@ -526,7 +526,7 @@
         2: "Development banks fill gaps left by commercial lenders."
       },
       why: "Refusing all loans without a guarantee would make small firms' financing problems worse, not ease them.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e5b-08", o: "e5b", type: "mc", marks: 2, diff: 2,
@@ -544,7 +544,7 @@
         3: "Operating gearing is about fixed costs, not finance."
       },
       why: "Co-investment adds public money to private equity, increasing the equity available to small firms: the funding gap.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e5b-09", o: "e5b", type: "match", marks: 2, diff: 1,
@@ -558,7 +558,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 0],
       why: "Grants are not repaid; guarantees usually carry a premium; government help is limited and conditional; investor tax reliefs aim to draw equity into small firms.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e5b-10", o: "e5b", type: "mc", marks: 2, diff: 1,
@@ -576,11 +576,11 @@
         3: "Many small firms are profitable; the problem is access to finance."
       },
       why: "SMEs matter for employment, competition and innovation, but lenders' lack of information and security leaves sound firms short of finance.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e5b-11", o: "e5b", type: "mc", marks: 2, diff: 2,
-      stem: "Tegid, a bank manager, says that better credit information on small firms would help them borrow more cheaply. Why?",
+      stem: "Kwame, a bank manager, says that better credit information on small firms would help them borrow more cheaply. Why?",
       options: [
         "It would make interest on their loans tax-free",
         "It would reduce the bank's uncertainty",
@@ -594,7 +594,7 @@
         3: "Listing depends on size and market rules, not on credit data."
       },
       why: "Information asymmetry makes lenders cautious and expensive. Better data lets them judge risk more accurately, lowering the rate for sound firms.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e5b-12", o: "e5b", type: "mr", marks: 2, diff: 3,
@@ -613,7 +613,7 @@
         4: "Government help does not give the state control of the business."
       },
       why: "Government help is cheap but rationed: schemes have budgets, eligibility rules and paperwork, so a firm may not get enough, or in time.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e5b-13", o: "e5b", type: "mc", marks: 2, diff: 2,
@@ -626,7 +626,7 @@
         3: "The guarantee covers only 80%; the bank carries the rest."
       },
       why: "The government covers 80% x $250,000 = $200,000, so the bank bears the other 20%: $50,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e5b-14", o: "e5b", type: "mc", marks: 2, diff: 2,
@@ -639,7 +639,7 @@
         3: "Tax relief is the borrower's, not something lenders require."
       },
       why: "A guarantee stands in for collateral: if the firm fails, the government bears part of the loss that security would have covered.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e5b-15", o: "e5b", type: "mc", marks: 2, diff: 3,
@@ -657,7 +657,7 @@
         3: "Leases of equipment are medium-term finance matched to the asset."
       },
       why: "The maturity gap is a shortage of medium-term debt. Investor tax relief draws in equity, easing the funding gap rather than the maturity gap.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // e5c: evaluating sources of finance for small businesses
     {
@@ -676,7 +676,7 @@
         3: "That describes peer-to-peer lending."
       },
       why: "Business angels are wealthy individuals, often former entrepreneurs, who invest their own money, usually for equity, and often give advice too.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e5c-02", o: "e5c", type: "mr", marks: 2, diff: 2,
@@ -695,7 +695,7 @@
         4: "Angels want a return, usually through growth and an eventual sale of their shares."
       },
       why: "Angels fill the part of the funding gap below venture capital: smaller sums, often at start-up or early growth, decided quickly by the individual.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e5c-03", o: "e5c", type: "mc", marks: 2, diff: 2,
@@ -713,7 +713,7 @@
         3: "No government guarantee is involved."
       },
       why: "Supply chain finance (reverse factoring) is led by the buyer: its bank pays approved invoices early, at a cost based on the buyer's stronger credit rating.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e5c-04", o: "e5c", type: "num", marks: 2, diff: 2,
@@ -724,7 +724,7 @@
         "Amount received = $200,000 - $2,465.75 = $197,534.25, so $197,534."
       ],
       why: "The supplier gets cash early at a rate set by the buyer's credit rating; the charge is interest for the 90 days paid early.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e5c-05", o: "e5c", type: "match", marks: 2, diff: 2,
@@ -733,11 +733,11 @@
       cols: ["Shares in the business", "A product or other benefit", "Nothing in return", "Interest and repayment"],
       answer: [0, 1, 2, 3],
       why: "Equity backers become shareholders; reward backers get a product or perk; donors get nothing financial; debt backers are lenders, paid interest and repaid.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e5c-06", o: "e5c", type: "mc", marks: 2, diff: 2,
-      stem: "Xenia runs Yarrow Games Co, which is developing a new board game. She raises money from 900 people online, each of whom will receive a copy of the game when it is made. Apart from the finance, what is a further benefit of this?",
+      stem: "Xenia runs Tindrel Games Co, which is developing a new board game. She raises money from 900 people online, each of whom will receive a copy of the game when it is made. Apart from the finance, what is a further benefit of this?",
       options: [
         "The backers will become shareholders with votes",
         "It shows there is demand for the game before it is made",
@@ -751,7 +751,7 @@
         3: "Pre-orders show demand; they do not guarantee profit."
       },
       why: "Reward crowdfunding is a form of pre-sale: hundreds of backers paying in advance tests and proves demand, and builds a following of early customers.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e5c-07", o: "e5c", type: "mc", marks: 2, diff: 2,
@@ -769,7 +769,7 @@
         2: "Shareholders cannot petition for late payment as creditors can; there is no payment due."
       },
       why: "An angel takes shares, often a seat on the board and a say in big decisions, and will want an exit later: the owners' control is diluted.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e5c-08", o: "e5c", type: "mc", marks: 2, diff: 2,
@@ -782,7 +782,7 @@
         3: "Statement 1 is right: that is what defines peer-to-peer lending."
       },
       why: "Peer-to-peer platforms cut out the bank, which can mean quick decisions and flexible terms, but rates reflect each borrower's risk.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e5c-09", o: "e5c", type: "match", marks: 2, diff: 2,
@@ -796,7 +796,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 0],
       why: "Supply chain finance is priced on the buyer's rating; angels often mentor; equity backers become shareholders; venture capitalists plan an exit through a sale or listing.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e5c-10", o: "e5c", type: "mc", marks: 2, diff: 3,
@@ -814,7 +814,7 @@
         2: "Zandor has no sales invoices to a large buyer to finance."
       },
       why: "High-risk, high-growth firms without cash flows suit equity. $5m is beyond most angels, so venture capital, which seeks a large gain on exit, fits best.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e5c-11", o: "e5c", type: "mr", marks: 2, diff: 2,
@@ -833,11 +833,11 @@
         4: "Equity crowdfunding is used precisely by unlisted firms."
       },
       why: "A public pitch reveals the firm's plans, and hundreds of small shareholders bring communication and administration costs.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e5c-12", o: "e5c", type: "mc", marks: 2, diff: 2,
-      stem: "Arwen runs Brackavel Joinery Co, which has steady profits and good equipment. She needs $40,000 and wants to keep full ownership. Which is most suitable?",
+      stem: "Lucía runs Brackavel Joinery Co, which has steady profits and good equipment. She needs $40,000 and wants to keep full ownership. Which is most suitable?",
       options: [
         "A business angel",
         "Equity crowdfunding",
@@ -851,7 +851,7 @@
         2: "Venture capital takes equity and seeks fast growth, not steady joinery work; and $40,000 is far too small."
       },
       why: "Steady profits can service debt and the equipment gives security, so debt is possible, cheaper than equity and leaves ownership unchanged.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e5c-13", o: "e5c", type: "mc", marks: 2, diff: 2,
@@ -869,7 +869,7 @@
         3: "The supplier is paid early; the buyer still pays the invoice in full, to the bank."
       },
       why: "The buyer has approved the invoice and will pay the bank, so the bank prices the risk on the buyer's credit rating, usually far better than the supplier's.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e5c-14", o: "e5c", type: "mc", marks: 2, diff: 1,
@@ -882,7 +882,7 @@
         3: "Underwriting is a guarantee that a share issue will be taken up."
       },
       why: "Crowdfunding draws small sums from many backers via a platform, for equity, rewards, donations or loans.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e5c-15", o: "e5c", type: "mc", marks: 2, diff: 3,
@@ -900,13 +900,13 @@
         2: "A five-year platform loan matches the asset's life."
       },
       why: "Matching: a five-year asset needs five-year finance. An overdraft is short-term and repayable on demand, so it leaves the business exposed.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [
     {
       id: "mtq-e5-01", area: "e", o: ["e5a", "e5b", "e5c"],
-      scenario: "Cadwen Outdoor Co was set up three years ago by two friends, Ffion and Gethin, and makes waterproof clothing. Sales have grown by 40% a year. It is profitable but often short of cash, and it relies on a $90,000 overdraft. It now needs $300,000: $180,000 for cutting and sealing machines that will last six years, and $120,000 to build up inventory and fund customers' credit as sales grow. Its bank will lend for the machines only if the owners give personal guarantees, which they are unwilling to do. The owners are considering four options: a five-year loan under a government loan guarantee scheme covering 75% of the loan; an investment by a business angel for 30% of the shares; a reward crowdfunding campaign offering jackets to backers; and joining a supply chain finance scheme run by Cadwen's largest customer, a retailer that pays after 75 days.",
+      scenario: "Dalvoren Outdoor Co was set up three years ago by two friends, Ines and Tariq, and makes waterproof clothing. Sales have grown by 40% a year. It is profitable but often short of cash, and it relies on a $90,000 overdraft. It now needs $300,000: $180,000 for cutting and sealing machines that will last six years, and $120,000 to build up inventory and fund customers' credit as sales grow. Its bank will lend for the machines only if the owners give personal guarantees, which they are unwilling to do. The owners are considering four options: a five-year loan under a government loan guarantee scheme covering 75% of the loan; an investment by a business angel for 30% of the shares; a reward crowdfunding campaign offering jackets to backers; and joining a supply chain finance scheme run by Dalvoren's largest customer, a retailer that pays after 75 days.",
       items: [
         {
           id: "mtq-e5-01-1", type: "mc", marks: 2, diff: 1,
@@ -920,15 +920,15 @@
           answer: 0,
           wrong: {
             1: "Tax exhaustion concerns interest exceeding taxable profit.",
-            2: "Overcapitalisation is having more finance than needed; Cadwen is short.",
-            3: "Cadwen's problem is a lack of finance, not too much equity."
+            2: "Overcapitalisation is having more finance than needed; Dalvoren is short.",
+            3: "Dalvoren's problem is a lack of finance, not too much equity."
           },
           why: "The bank asks for guarantees because the business lacks security of its own: a common problem for SMEs.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-e5-01-2", type: "match", marks: 2, diff: 2,
-          stem: "Match each of Cadwen's needs to the term of finance that best matches it.",
+          stem: "Match each of Dalvoren's needs to the term of finance that best matches it.",
           rows: [
             "The $180,000 of machines",
             "The $120,000 for inventory and customers' credit"
@@ -936,22 +936,22 @@
           cols: ["Medium-term", "Short-term or working capital finance"],
           answer: [0, 1],
           why: "Machines lasting six years suit medium-term finance (the maturity gap SMEs face); working capital that rises and falls with sales suits short-term finance such as invoice finance.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-e5-01-3", type: "num", marks: 2, diff: 1,
-          stem: "If Cadwen borrows $180,000 under the loan guarantee scheme and later repays nothing, how much would the bank lose, before any recovery from Cadwen's assets? Give your answer to the nearest $.",
+          stem: "If Dalvoren borrows $180,000 under the loan guarantee scheme and later repays nothing, how much would the bank lose, before any recovery from Dalvoren's assets? Give your answer to the nearest $.",
           answer: { value: 45000, dp: 0, unit: "$" },
           steps: [
             "Government guarantee = 75% x $180,000 = $135,000.",
             "Bank's loss = $180,000 - $135,000 = $45,000."
           ],
           why: "The scheme covers 75% of the loan, so the bank bears only the other 25%, which is why it will lend without personal guarantees.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-e5-01-4", type: "mr", marks: 2, diff: 2,
-          stem: "Which TWO of the following are drawbacks for Ffion and Gethin of the business angel option?",
+          stem: "Which TWO of the following are drawbacks for Ines and Tariq of the business angel option?",
           options: [
             "They would give up 30% of the ownership and future profits",
             "The angel would demand fixed interest each year",
@@ -966,28 +966,28 @@
             4: "Equity is permanent finance with no repayment date."
           },
           why: "Angel finance is equity: the owners share future profits and control, and the angel will look for a way to sell the stake later.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-e5-01-5", type: "mc", marks: 2, diff: 2,
-          stem: "What is the main advantage to Cadwen of joining its largest customer's supply chain finance scheme?",
+          stem: "What is the main advantage to Dalvoren of joining its largest customer's supply chain finance scheme?",
           options: [
             "It provides the $180,000 for the machines",
-            "Cadwen no longer has to deliver goods to the retailer",
+            "Dalvoren no longer has to deliver goods to the retailer",
             "Early payment priced on the retailer's credit rating",
-            "The retailer must pay Cadwen's overdraft interest"
+            "The retailer must pay Dalvoren's overdraft interest"
           ],
           answer: 2,
           wrong: {
             0: "Supply chain finance advances money against invoices; it does not fund machines.",
-            1: "Cadwen must still supply the goods; the scheme only speeds up payment.",
-            3: "The retailer does not take on Cadwen's overdraft."
+            1: "Dalvoren must still supply the goods; the scheme only speeds up payment.",
+            3: "The retailer does not take on Dalvoren's overdraft."
           },
-          why: "The retailer's bank pays approved invoices at once, priced on the retailer's strong rating, easing Cadwen's working capital need cheaply.",
-          rev: []
+          why: "The retailer's bank pays approved invoices at once, priced on the retailer's strong rating, easing Dalvoren's working capital need cheaply.",
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     }
   ]
 };

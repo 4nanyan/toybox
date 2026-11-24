@@ -231,7 +231,7 @@
       cols: ["First", "Second", "Third", "Last"],
       answer: [0, 2, 1, 3],
       why: "The creditor hierarchy: fixed charge holders first, then floating charge holders, then unsecured creditors, with ordinary shareholders last.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3a-02", o: "e3a", type: "mc", marks: 2, diff: 1,
@@ -249,7 +249,7 @@
         3: "Dividends are paid only when the directors declare them; shareholders cannot demand one."
       },
       why: "Shareholders' returns are uncertain and they are paid last in a winding up, so they carry more risk than lenders and require a higher return.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3a-03", o: "e3a", type: "mc", marks: 2, diff: 2,
@@ -267,7 +267,7 @@
         3: "A fixed dividend does not make preference shareholders creditors; they rank after all creditors."
       },
       why: "Preference shareholders are owners, not creditors, so they are paid after all creditors; their preference puts them ahead of ordinary shareholders.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3a-04", o: "e3a", type: "mr", marks: 2, diff: 2,
@@ -286,7 +286,7 @@
         4: "Interest is a contractual obligation; missing it is a default."
       },
       why: "Lenders carry less risk because their return is contractual and they rank first, so they accept less; tax relief on interest lowers the cost of debt further.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3a-05", o: "e3a", type: "mc", marks: 2, diff: 2,
@@ -304,7 +304,7 @@
         3: "Arranging security costs little; the lower risk to the lender is what drives the rate down."
       },
       why: "A fixed charge puts the lender first in the creditor hierarchy for that asset, so its risk and its required return are lower.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3a-06", o: "e3a", type: "mc", marks: 2, diff: 1,
@@ -322,7 +322,7 @@
         2: "Preference shares rank after unsecured debt and give no tax relief, so they cost more."
       },
       why: "Cost follows the creditor hierarchy: the earlier a claim is paid, the lower its risk and cost. Ordinary shares, paid last, are dearest.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3a-07", o: "e3a", type: "match", marks: 2, diff: 2,
@@ -336,7 +336,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Shareholders carry more risk, so they want more. Preference dividends are paid from after-tax profit. A floating charge covers changing assets such as inventory. All creditors rank before any shareholders.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3a-08", o: "e3a", type: "mc", marks: 2, diff: 2,
@@ -354,7 +354,7 @@
         3: "Interest is tax-deductible, so the after-tax cost of debt is 8% x (1 - 0.25)."
       },
       why: "Interest attracts tax relief: 8% x 0.75 = 6%. Dividends come from profit after tax, so the 12% cost of equity is not adjusted.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3a-09", o: "e3a", type: "mc", marks: 2, diff: 2,
@@ -367,7 +367,7 @@
         3: "Statement 1 is right: a fixed, prior claim means lower risk and a lower required return."
       },
       why: "Lenders' fixed, prior claims carry less risk. Preference shareholders rank after all creditors, and their dividends are not tax-deductible, so preference shares cost more than debt.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3a-10", o: "e3a", type: "mc", marks: 2, diff: 3,
@@ -385,7 +385,7 @@
         2: "The size of a claim does not make it riskier; the bank is secured and paid first."
       },
       why: "Ordinary shareholders receive only what is left after every other claim, both each year and on a winding up, so they bear the most risk.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3a-11", o: "e3a", type: "mr", marks: 2, diff: 2,
@@ -404,7 +404,7 @@
         4: "Creditors rank before shareholders on a winding up."
       },
       why: "Debt is less risky for the investor but riskier for the company, which must pay interest whatever its profit; interest is tax-deductible, lowering its cost.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3a-12", o: "e3a", type: "mc", marks: 2, diff: 3,
@@ -422,7 +422,7 @@
         3: "Creditors and shareholders do not share: creditors must be paid in full first."
       },
       why: "The fixed charge holder takes $18m, leaving $12m for the unsecured creditors, who are owed $15m. Shareholders receive nothing.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3a-13", o: "e3a", type: "mc", marks: 2, diff: 1,
@@ -435,7 +435,7 @@
         3: "A more certain return means less risk and a lower required return."
       },
       why: "Investors are paid to carry risk: the greater the risk, the higher the required return and the cost of the finance.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3a-14", o: "e3a", type: "mc", marks: 2, diff: 2,
@@ -453,7 +453,7 @@
         3: "Ordinary shares are normally permanent capital, not repaid at a fixed date."
       },
       why: "There is no contractual dividend, but shareholders still require a return for their risk, and it is higher than lenders' because they rank last.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3a-15", o: "e3a", type: "mc", marks: 2, diff: 3,
@@ -471,7 +471,7 @@
         3: "Subordinated lenders are still creditors, ahead of shareholders; and ranking lower raises the rate."
       },
       why: "Required return follows a claim's place in the creditor hierarchy. Subordinated debt is paid after other creditors, so it is riskier and needs a higher rate.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // e3b: the problems of high gearing
     {
@@ -491,11 +491,11 @@
         4: "Borrowing does not change shareholders' voting rights."
       },
       why: "Fixed interest magnifies swings in profit, so EPS becomes more volatile, and lenders protect themselves with covenants, such as dividend limits.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3b-02", o: "e3b", type: "mc", marks: 2, diff: 2,
-      stem: "Yarrowby Co is already highly geared and wants to borrow more. Its banks offer a loan, but at a rate well above its existing debt. Which problem of high gearing does this show?",
+      stem: "Yarrowby Co is already highly geared, and almost all its property is pledged as security for its existing loans. Its banks will lend only a small further sum, unsecured and at a rate well above its existing debt. Which problem of high gearing does this show?",
       options: [
         "Tax exhaustion",
         "Rising business risk",
@@ -504,12 +504,12 @@
       ],
       answer: 2,
       wrong: {
-        0: "Tax exhaustion is about relief on interest being lost, not about the rate lenders charge.",
+        0: "Tax exhaustion is about relief on interest being lost, not about how much lenders will lend or at what rate.",
         1: "Business risk is not changed by borrowing.",
         3: "Operating gearing depends on fixed operating costs, not on borrowing."
       },
-      why: "As gearing rises the company nears its debt capacity: lenders see more risk of default and charge more, or refuse, so further debt becomes dear or unavailable.",
-      rev: []
+      why: "With its assets already pledged, Yarrowby has used up its debt capacity: lenders see more risk of default and little security, so they lend only small sums at high rates, or refuse.",
+      rev: ["solve", "fact"]
     },
     {
       id: "e3b-03", o: "e3b", type: "mc", marks: 2, diff: 2,
@@ -527,7 +527,7 @@
         3: "Shareholders have limited liability; the company owes the interest."
       },
       why: "Interest of $4m exceeds taxable profit of $3m, so relief on $1m of interest cannot be used: tax exhaustion. The after-tax cost of that debt rises.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3b-04", o: "e3b", type: "match", marks: 2, diff: 2,
@@ -541,7 +541,7 @@
       cols: ["Financial distress costs", "Restrictive covenants", "Volatile shareholder returns", "Tax exhaustion"],
       answer: [0, 1, 2, 3],
       why: "Suppliers tightening terms is a cost of distress; dividend limits are covenants; fixed interest magnifies profit swings for shareholders; interest above taxable profit loses relief.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3b-05", o: "e3b", type: "mc", marks: 2, diff: 2,
@@ -559,7 +559,7 @@
         3: "Tax relief benefits the company; it is not why shareholders demand more."
       },
       why: "Fixed interest ranks before dividends, so more debt makes shareholders' returns more uncertain. They require a higher return for that financial risk.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3b-06", o: "e3b", type: "mc", marks: 2, diff: 3,
@@ -577,7 +577,7 @@
         3: "Operating gearing concerns fixed operating costs, not who bears the risk of a project."
       },
       why: "When gearing is high, shareholders have little to lose and much to gain from risk, at lenders' expense. Lenders respond with covenants and higher interest: agency costs.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3b-07", o: "e3b", type: "mc", marks: 2, diff: 2,
@@ -590,7 +590,7 @@
         3: "Both are standard consequences of high gearing."
       },
       why: "Interest is fixed, so profit after interest moves by a larger percentage than operating profit; lenders protect their position with covenants, including limits on new borrowing.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3b-08", o: "e3b", type: "mc", marks: 2, diff: 2,
@@ -608,29 +608,29 @@
         3: "As debt capacity is used up, more debt becomes hard or dear to raise."
       },
       why: "Debt carries no votes, so borrowing does not dilute control; dilution comes from issuing shares to new investors. The others are all problems of high gearing.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3b-09", o: "e3b", type: "mc", marks: 2, diff: 3,
-      stem: "Two companies, Rowvenna Co and Selsing Co, have the same operating profit, which varies a lot from year to year. Rowvenna has no debt; Selsing is highly geared. Which is correct?",
+      stem: "Two companies, Rowvenna Co and Torvanel Co, have the same operating profit, which varies a lot from year to year. Rowvenna has no debt; Torvanel is highly geared. Which is correct?",
       options: [
-        "Selsing's shareholders face more variable returns and will require a higher return",
+        "Torvanel's shareholders face more variable returns and will require a higher return",
         "Both companies' shareholders face the same risk, as operating profit is the same",
         "Rowvenna's shareholders face more risk, as they have no lenders sharing it",
-        "Selsing's business risk is higher, so its asset beta is higher"
+        "Torvanel's business risk is higher, so its asset beta is higher"
       ],
       answer: 0,
       wrong: {
-        1: "Operating risk is the same, but Selsing's fixed interest adds financial risk for its shareholders.",
-        2: "Lenders take a fixed return and do not share the variability; Selsing's shareholders bear more of it.",
+        1: "Operating risk is the same, but Torvanel's fixed interest adds financial risk for its shareholders.",
+        2: "Lenders take a fixed return and do not share the variability; Torvanel's shareholders bear more of it.",
         3: "Business risk and the asset beta depend on operations, which are the same; only the equity beta differs."
       },
-      why: "Both carry the same business risk, but Selsing's shareholders also bear financial risk from fixed interest, so their returns vary more and they require more.",
-      rev: []
+      why: "Both carry the same business risk, but Torvanel's shareholders also bear financial risk from fixed interest, so their returns vary more and they require more.",
+      rev: ["solve", "fact"]
     },
     {
       id: "e3b-10", o: "e3b", type: "mr", marks: 2, diff: 2,
-      stem: "Ilse, treasurer of Wexcombe Co, is warning the board about raising gearing further. Which TWO of the following could she correctly list as financial distress costs?",
+      stem: "Ilse, treasurer of Ostrabel Co, is warning the board about raising gearing further. Which TWO of the following could she correctly list as financial distress costs?",
       options: [
         "Suppliers refusing credit",
         "Higher tax relief on interest",
@@ -645,7 +645,7 @@
         4: "The share price tends to fall, not rise, as the risk of failure grows."
       },
       why: "Financial distress costs arise as others lose confidence that the company will survive: suppliers tighten terms, customers go elsewhere and staff leave.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3b-11", o: "e3b", type: "mc", marks: 2, diff: 1,
@@ -658,7 +658,7 @@
         3: "Inflation affects all companies and is not caused by gearing."
       },
       why: "Financial risk is the extra variability of shareholders' returns caused by fixed interest. It rises with gearing; business risk does not.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3b-12", o: "e3b", type: "mc", marks: 2, diff: 3,
@@ -676,7 +676,7 @@
         3: "Lenders have no votes, and repaying them does not affect shareholders' votes."
       },
       why: "A large repayment with little cash creates refinancing risk: high gearing may make new debt hard to raise, and failure to repay is a default.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3b-13", o: "e3b", type: "match", marks: 2, diff: 2,
@@ -690,7 +690,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "Beyond a point, the rising costs of equity and debt raise the WACC. Lenders seek more security as risk grows. Fixed interest magnifies changes in EPS. The asset beta reflects business risk only.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3b-14", o: "e3b", type: "mc", marks: 2, diff: 2,
@@ -708,7 +708,7 @@
         3: "Interest on fixed-rate debt does not rise because of a recession."
       },
       why: "Covenants let lenders act on a breach, for example by demanding repayment or raising the rate. A fall in profit could push cover below 3 times.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3b-15", o: "e3b", type: "mc", marks: 2, diff: 2,
@@ -726,7 +726,7 @@
         2: "Lenders protect themselves with covenants as risk rises: a likely result."
       },
       why: "More debt means more fixed payments, so the risk of insolvency rises, not falls. The other three are typical consequences of high gearing.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // e3c: finance, the ratios and lease or buy
     {
@@ -739,7 +739,7 @@
         "Gearing = $8m ÷ $20m x 100 = 40%."
       ],
       why: "Book value equity is share capital plus reserves; gearing as debt ÷ equity compares the loan notes with that total.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3c-02", o: "e3c", type: "num", marks: 2, diff: 2,
@@ -751,7 +751,7 @@
         "Gearing = $11.4m ÷ ($11.4m + $32.0m) x 100 = $11.4m ÷ $43.4m x 100 = 26.27%."
       ],
       why: "At market values, equity is shares in issue x share price, and debt is its nominal value x market price per $100.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3c-03", o: "e3c", type: "mc", marks: 2, diff: 2,
@@ -765,7 +765,7 @@
         3: "This divides by total finance ($9m ÷ $24m) rather than by ordinary equity."
       },
       why: "Prior charge capital is debt plus preference shares: $6m + $3m = $9m. Divided by ordinary equity of $15m, gearing is 60%.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3c-04", o: "e3c", type: "num", marks: 2, diff: 2,
@@ -777,11 +777,11 @@
         "Interest cover = $3.6m ÷ $0.7m = 5.14 times."
       ],
       why: "Interest cover = PBIT ÷ interest. The new loan adds $0.3m of interest, so cover falls from 9.0 to 5.14 times.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3c-05", o: "e3c", type: "num", marks: 2, diff: 2,
-      stem: "Amberlay Co has 10m ordinary shares, PBIT of $5.0m and interest of $0.6m; corporation tax is 25%. A $4m project will raise PBIT by $0.8m. If the project is financed by 8% loan notes, what will EPS be? Give your answer in cents to one decimal place.",
+      stem: "Pelvanto Co has 10m ordinary shares, PBIT of $5.0m and interest of $0.6m; corporation tax is 25%. A $4m project will raise PBIT by $0.8m. If the project is financed by 8% loan notes, what will EPS be? Give your answer in cents to one decimal place.",
       answer: { value: 36.6, dp: 1, unit: "cents" },
       steps: [
         "New PBIT = $5.0m + $0.8m = $5.8m.",
@@ -790,7 +790,7 @@
         "EPS = $3.66m ÷ 10m = 36.6 cents."
       ],
       why: "Debt adds interest but no shares: EPS = (PBIT - interest) x (1 - tax) ÷ shares in issue.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3c-06", o: "e3c", type: "mc", marks: 2, diff: 2,
@@ -803,7 +803,7 @@
         2: "This takes tax off PBIT but forgets to deduct the interest."
       },
       why: "Shares after the issue = 8m + 2m = 10m. Profit after tax = ($4.4m + $0.9m - $0.5m) x 0.80 = $3.84m. EPS = $3.84m ÷ 10m = 38.4 cents.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3c-07", o: "e3c", type: "num", marks: 2, diff: 2,
@@ -815,7 +815,7 @@
         "Operating gearing = $8m ÷ $3m = 2.67 times."
       ],
       why: "Contribution ÷ PBIT shows how far fixed operating costs magnify changes in sales: a 1% change in sales moves PBIT by about 2.67%.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3c-08", o: "e3c", type: "num", marks: 2, diff: 3,
@@ -827,51 +827,51 @@
         "Rise = ($3.4m - $3.0m) ÷ $3.0m x 100 = 13.33%."
       ],
       why: "Fixed interest magnifies the change: the multiplier is PBIT ÷ (PBIT - interest) = 4.0 ÷ 3.0, so a 10% rise in PBIT gives a 13.33% rise after interest (and in EPS).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3c-09", o: "e3c", type: "num", marks: 2, diff: 3,
-      stem: "Marvellan Co has 10m ordinary shares and interest of $0.6m. To raise $4m it can issue 8% loan notes, or 2m new shares in a rights issue. At what level of PBIT would EPS be the same under both options? Give your answer in $'000 to the nearest whole number.",
-      answer: { value: 2520, dp: 0, unit: "$'000" },
+      stem: "Marvellan Co has 6m ordinary shares and interest of $0.4m. To raise $3m it can issue 9% loan notes, or 1.5m new shares in a rights issue. At what level of PBIT would EPS be the same under both options? Give your answer in $'000 to the nearest whole number.",
+      answer: { value: 1750, dp: 0, unit: "$'000" },
       steps: [
-        "Debt: interest = $0.6m + $0.32m = $0.92m, with 10m shares. Equity: interest $0.6m, with 12m shares.",
-        "Tax at the same rate cancels, so set (P - 0.92) ÷ 10 = (P - 0.60) ÷ 12.",
-        "12P - 11.04 = 10P - 6.00, so 2P = 5.04 and P = $2.52m.",
-        "PBIT = $2,520,000, or 2,520 in $'000."
+        "Debt: interest = $0.4m + 9% x $3m = $0.67m, with 6m shares. Equity: interest $0.4m, with 7.5m shares.",
+        "Tax at the same rate cancels, so set (P - 0.67) ÷ 6 = (P - 0.40) ÷ 7.5.",
+        "7.5P - 5.025 = 6P - 2.40, so 1.5P = 2.625 and P = $1.75m.",
+        "PBIT = $1,750,000, or 1,750 in $'000."
       ],
       why: "At the indifference point both options give the same EPS. Above it debt gives the higher EPS, because extra profit is shared among fewer shares.",
-      rev: []
+      rev: ["fact"]
     },
     {
       id: "e3c-10", o: "e3c", type: "num", marks: 2, diff: 2,
-      stem: "Hallovane Co can lease a machine for 4 years at $20,000 a year, paid at the end of each year. The lease payments are tax-deductible at 30%, with the relief received in the same year as each payment. Its pre-tax cost of borrowing is 10%. What is the present value of the after-tax cost of leasing? Give your answer to the nearest $.",
+      stem: "Hallovane Co can lease a machine for 4 years at $20,000 a year, paid at the end of each year. The lease payments are tax-deductible at 30%, with the relief received in the same year as each payment. Its pre-tax cost of borrowing is 10%. What is the present value of the after-tax cost of leasing? Use the annuity factor from the tables and give your answer to the nearest $.",
       answer: { value: 47418, dp: 0, unit: "$" },
       steps: [
         "After-tax payment = $20,000 x (1 - 0.30) = $14,000 a year.",
         "After-tax cost of borrowing = 10% x (1 - 0.30) = 7%.",
-        "4-year annuity factor at 7% = 3.387.",
+        "4-year annuity factor at 7%, from the tables = 3.387.",
         "PV = $14,000 x 3.387 = $47,418."
       ],
       why: "Leasing is compared with borrowing to buy, so its after-tax cash flows are discounted at the after-tax cost of borrowing, not the WACC.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3c-11", o: "e3c", type: "mc", marks: 2, diff: 2,
-      stem: "Danvelle Co has decided to acquire a new delivery fleet and is now deciding whether to lease it or to borrow to buy it. Which discount rate should it use for the comparison?",
+      stem: "Danvelle Co expects its EPS to rise from 40 cents to 45 cents if it finances a new project with loan notes. Its shares now trade on a P/E ratio of 12, but analysts expect the market to apply a P/E ratio of 10 to the riskier earnings. If they are right, what happens to the share price?",
       options: [
-        "Its weighted average cost of capital",
-        "Its pre-tax cost of borrowing",
-        "Its cost of equity",
-        "Its after-tax cost of borrowing"
+        "It rises by 60 cents",
+        "It falls by 30 cents",
+        "It rises by 5 cents",
+        "It falls by 80 cents"
       ],
-      answer: 3,
+      answer: 1,
       wrong: {
-        0: "The investment decision is already made; leasing and buying are two ways of financing it, with the risk of debt.",
-        1: "The cash flows are after tax, so the rate must be after tax too.",
-        2: "Lease payments and loan repayments are contractual, like debt, not equity."
+        0: "This keeps the P/E ratio at 12: 45 cents x 12 = $5.40, against $4.80 now.",
+        2: "This is the rise in EPS, not the change in the share price.",
+        3: "This applies the new P/E ratio to the old EPS: 40 cents x 10 = $4.00."
       },
-      why: "Lease or buy is a financing decision. Lease payments are like debt service, so the after-tax cash flows are discounted at the after-tax cost of borrowing.",
-      rev: []
+      why: "Share price = EPS x P/E ratio. Now: 40 cents x 12 = $4.80. After the loan: 45 cents x 10 = $4.50, a fall of 30 cents. Higher EPS from debt need not raise shareholder wealth if the market values the riskier earnings at a lower multiple.",
+      rev: ["fact"]
     },
     {
       id: "e3c-12", o: "e3c", type: "mr", marks: 2, diff: 2,
@@ -890,7 +890,7 @@
         4: "Debt carries no votes; a share issue to new investors dilutes control."
       },
       why: "Debt adds fixed interest but no shares: above the indifference point EPS is higher, but it varies more with PBIT because of the fixed charge.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3c-13", o: "e3c", type: "match", marks: 2, diff: 2,
@@ -904,7 +904,7 @@
       cols: ["Operating gearing", "Financial gearing"],
       answer: [0, 1, 0, 1],
       why: "Operating gearing reflects fixed operating costs and how PBIT moves with sales; financial gearing reflects fixed-return finance and how profit after interest moves with PBIT.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3c-14", o: "e3c", type: "mc", marks: 2, diff: 2,
@@ -917,7 +917,7 @@
         3: "Statement 1 is right: ratios use profit, but interest and repayments are paid in cash."
       },
       why: "A cash flow forecast tests whether payments can be met on time. Higher EPS is not enough for wealth: the market may value the riskier earnings at a lower multiple.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3c-15", o: "e3c", type: "mc", marks: 2, diff: 2,
@@ -935,7 +935,7 @@
         3: "Lessors keep ownership of the asset as security, so they may lend when banks will not."
       },
       why: "Leasing is not always cheaper; the after-tax PV of each option must be worked out. The other three are genuine reasons to lease.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // e3d: the cost of capital, company value and project-specific rates
     {
@@ -948,7 +948,7 @@
         "βa = 70 ÷ 92.5 x 1.40 = 1.06."
       ],
       why: "Ungearing removes the effect of Larkavel's debt from its equity beta, leaving the asset beta, which measures business risk only. With a debt beta of nil, the second term of the formula drops out.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3d-02", o: "e3d", type: "num", marks: 2, diff: 2,
@@ -960,18 +960,18 @@
         "βe = 0.90 x 90 ÷ 60 = 1.35."
       ],
       why: "Regearing adds back the financial risk of the company's own capital structure, so the beta reflects the risk its shareholders will carry.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3d-03", o: "e3d", type: "num", marks: 2, diff: 1,
-      stem: "A project's regeared equity beta is 1.35. The risk-free rate is 3% and the expected return on the market is 8%. What is the project's cost of equity? Give your answer as a percentage to two decimal places.",
-      answer: { value: 9.75, dp: 2, unit: "%" },
+      stem: "A project's regeared equity beta is 1.24. The risk-free rate is 3% and the expected return on the market is 8%. What is the project's cost of equity? Give your answer as a percentage to two decimal places.",
+      answer: { value: 9.2, dp: 2, unit: "%" },
       steps: [
         "Market risk premium = 8% - 3% = 5%.",
-        "ke = Rf + βe(E(rm) - Rf) = 3% + 1.35 x 5% = 9.75%."
+        "ke = Rf + βe(E(rm) - Rf) = 3% + 1.24 x 5% = 9.20%."
       ],
       why: "The CAPM prices systematic risk: the risk-free rate plus the equity beta times the market risk premium, E(rm) - Rf.",
-      rev: []
+      rev: ["fact"]
     },
     {
       id: "e3d-04", o: "e3d", type: "mc", marks: 2, diff: 3,
@@ -984,7 +984,7 @@
         3: "This ungears and regears without the (1 - T) adjustment to debt."
       },
       why: "βa = 2 ÷ (2 + 1 x 0.8) x 1.50 = 1.071. βe = 1.071 x (4 + 1 x 0.8) ÷ 4 = 1.286. ke = 4% + 1.286 x 5% = 10.43%.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3d-05", o: "e3d", type: "num", marks: 2, diff: 2,
@@ -996,7 +996,7 @@
         "WACC = 8.68% + 1.44% = 10.12%."
       ],
       why: "The project's own cost of equity is combined with the after-tax cost of debt, weighted by the company's market value gearing, which the project leaves unchanged.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3d-06", o: "e3d", type: "num", marks: 2, diff: 3,
@@ -1009,7 +1009,7 @@
         "βa = 0.9455 + 0.0273 = 0.97."
       ],
       why: "When debt carries some systematic risk, the asset beta is the weighted average of the equity and debt betas, with debt weighted after tax.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3d-07", o: "e3d", type: "mc", marks: 2, diff: 2,
@@ -1022,7 +1022,7 @@
         3: "This discounts at the 2% fall in the WACC instead of at the new WACC."
       },
       why: "Value = cash flow ÷ WACC for a perpetuity: $12m ÷ 0.08 = $150m. A lower cost of capital raises the present value of the same cash flows.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3d-08", o: "e3d", type: "mr", marks: 2, diff: 2,
@@ -1041,7 +1041,7 @@
         4: "A new industry means different business risk, which the current WACC does not reflect."
       },
       why: "The WACC reflects the company's present business and financial risk. It suits a project only if neither changes, and the project is small enough not to alter them.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3d-09", o: "e3d", type: "mc", marks: 2, diff: 2,
@@ -1059,7 +1059,7 @@
         3: "Tax relief on interest is in the WACC; the CAPM gives only the cost of equity."
       },
       why: "Kelvarra's WACC reflects the business risk of retailing. A wind farm has different systematic risk, so a rate from a proxy beta, via the CAPM, fits it better.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3d-10", o: "e3d", type: "match", marks: 2, diff: 2,
@@ -1072,7 +1072,7 @@
       cols: ["The proxy company's gearing", "The investing company's gearing", "The risk-free rate and market return"],
       answer: [0, 1, 2],
       why: "The proxy's own gearing is removed to give the asset beta; the investor's gearing is added back; the CAPM then needs Rf and E(rm).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3d-11", o: "e3d", type: "mc", marks: 2, diff: 3,
@@ -1090,7 +1090,7 @@
         2: "A proxy rarely does only what the project does, so this is a real limitation."
       },
       why: "The CAPM measures exactly the project's systematic risk, through its beta; that is why it is used. The other three weaken the estimate of that beta.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3d-12", o: "e3d", type: "num", marks: 2, diff: 3,
@@ -1102,7 +1102,7 @@
         "ke = 5% + 1.0294 x (11% - 5%) = 5% + 6.18% = 11.18%."
       ],
       why: "An all-equity company's shareholders bear business risk only, so the ungeared asset beta is the beta to use in the CAPM.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3d-13", o: "e3d", type: "mc", marks: 2, diff: 2,
@@ -1120,7 +1120,7 @@
         3: "The WACC assumes finance in the existing proportions, not equity alone."
       },
       why: "The WACC assumes the capital structure stays the same. A large debt-financed project changes gearing, so the costs of equity and debt, and the WACC, change too.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3d-14", o: "e3d", type: "mc", marks: 2, diff: 2,
@@ -1138,7 +1138,7 @@
         3: "Replacement values apply to assets, not to a company's equity and debt."
       },
       why: "Betas come from market returns, and the asset beta formula weights equity and debt by their market values, as the WACC does.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3d-15", o: "e3d", type: "match", marks: 2, diff: 2,
@@ -1152,7 +1152,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Value is cash flows discounted at the cost of capital. Gearing adds risk, so the equity beta is at least the asset beta. The CAPM prices systematic risk. Higher risk needs a higher rate.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [
@@ -1162,28 +1162,28 @@
       items: [
         {
           id: "mtq-e3-01-1", type: "mc", marks: 2, diff: 1,
-          stem: "Which discount rate should Corvanna use to compare leasing with borrowing to buy?",
-          options: ["8%", "11%", "6%", "2%"],
+          stem: "If Corvanna borrows to buy the machine, how much tax will it save in total over the four years from tax-allowable depreciation, before discounting?",
+          options: ["$25,000", "$300,000", "$100,000", "$400,000"],
           answer: 2,
           wrong: {
-            0: "The cash flows are after tax, so the borrowing rate must be after tax too.",
-            1: "The decision to acquire the machine is made; this is a financing choice with the risk of debt, not of the business.",
-            3: "This is the tax saved on the interest (8% x 25%), not the after-tax rate."
+            0: "This is the tax saved in year 1 only ($100,000 x 25%).",
+            1: "This is the cost less 25%, not the tax saved on the allowances.",
+            3: "This is the total of the allowances, not the tax they save."
           },
-          why: "Lease or buy is a financing decision, so the cash flows are discounted at the after-tax cost of borrowing: 8% x (1 - 0.25) = 6%.",
-          rev: []
+          why: "With no scrap value, the reducing balance allowances and the year 4 balancing allowance add up to the full cost of $400,000, so they save 25% x $400,000 = $100,000 of tax in total.",
+          rev: ["fact"]
         },
         {
           id: "mtq-e3-01-2", type: "num", marks: 2, diff: 2,
-          stem: "What is the present value of the after-tax cost of leasing, discounted at the after-tax cost of borrowing? Give your answer to the nearest $.",
+          stem: "What is the present value of the after-tax cost of leasing, discounted at the after-tax cost of borrowing? Use the annuity factor from the tables and give your answer to the nearest $.",
           answer: { value: 291060, dp: 0, unit: "$" },
           steps: [
             "After-tax lease payment = $112,000 x (1 - 0.25) = $84,000 a year, years 1-4.",
-            "After-tax cost of borrowing = 8% x 0.75 = 6%; 4-year annuity factor at 6% = 3.465.",
+            "After-tax cost of borrowing = 8% x 0.75 = 6%; 4-year annuity factor at 6%, from the tables = 3.465.",
             "PV = $84,000 x 3.465 = $291,060."
           ],
           why: "Each lease payment is tax-deductible, so its cost is the payment less 25% tax relief; an equal annual sum is discounted with the annuity factor.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-e3-01-3", type: "num", marks: 2, diff: 2,
@@ -1195,7 +1195,7 @@
             "Tax saved in year 2 = $75,000 x 25% = $18,750."
           ],
           why: "Reducing balance allowances are 25% of the written-down value each year, and each saves tax at 25% in the year it is claimed here.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-e3-01-4", type: "num", marks: 2, diff: 1,
@@ -1206,7 +1206,7 @@
             "Gearing = $1.6m ÷ $3.0m x 100 = 53.33%."
           ],
           why: "Borrowing adds to debt but not to equity, so gearing rises from 40% to 53.33%, still inside the 60% limit.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-e3-01-5", type: "match", marks: 2, diff: 2,
@@ -1220,25 +1220,25 @@
           cols: ["True", "False"],
           answer: [0, 0, 1, 1],
           why: "Only the cash flows that differ are compared. Tax relief on depreciation belongs to buying. Discounting at the cost of borrowing already allows for interest, so it is not counted again. The lower PV of cost wins.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["fact"]
     }
   ],
   cr: [
     {
       id: "cr-e3-01", area: "e", o: ["e3c", "e3a", "e3b"],
-      scenario: "Sorvington Co makes kitchen equipment and is listed on a stock exchange. It plans to open a second factory, which will cost $12m and is expected to add $2.4m a year to profit before interest and tax (PBIT) from next year. The directors are considering two ways of raising the $12m. Option 1 is a rights issue of 4m new shares at $3.00 each; the current share price is $4.00. Option 2 is an issue of $12m of 7% loan notes, redeemable in eight years and secured on the new factory. Sorvington's existing 6% loan notes of $15m carry two covenants: interest cover must not fall below 4 times, and gearing, measured as debt ÷ equity at book value, must not exceed 60%. Sorvington has 20m ordinary shares in issue, and the book value of its equity is $40m. Corporation tax is 25%. The finance director expects the shares to keep their current price/earnings ratio of 12 if the rights issue goes ahead, but thinks that the market might apply a lower ratio to the earnings if more debt is issued. The chief executive, Helena Marsh, favours the loan notes: 'Debt is much cheaper than equity, and the shareholders will see a higher EPS.' Some large shareholders have said that they may not be able to take up their rights in full. Ignore issue costs. Assume that the book value of equity rises by the amount raised by a rights issue and that next year's PBIT, before the new factory, will be the same as this year's.",
+      scenario: "Sorvington Co makes kitchen equipment and is listed on a stock exchange. It plans to open a second factory, which will cost $12m and is expected to add $2.4m a year to profit before interest and tax (PBIT) from next year. The directors are considering two ways of raising the $12m. Option 1 is a rights issue of 4m new shares at $3.00 each; the current share price is $4.00. Option 2 is an issue of $12m of 7% loan notes, redeemable in eight years and secured on the new factory. Sorvington's existing 6% loan notes of $15m carry two covenants: interest cover must not fall below 4 times, and gearing, measured as debt ÷ equity at book value, must not exceed 60%. Sorvington has 20m ordinary shares in issue, and the book value of its equity is $40m. Corporation tax is 25%. The finance director expects the market to value next year's earnings at a price/earnings ratio of 12 if the rights issue goes ahead, but thinks that it might apply a lower ratio to the earnings if more debt is issued. The chief executive, Helena Marsh, favours the loan notes: 'Debt is much cheaper than equity, and the shareholders will see a higher EPS.' Some large shareholders have said that they may not be able to take up their rights in full. Ignore issue costs. Assume that the book value of equity rises by the amount raised by a rights issue and that next year's PBIT, before the new factory, will be the same as this year's.",
       table: {
         caption: "Sorvington Co: figures for the current year",
         head: ["Item", "$m"],
         rows: [
-          ["PBIT", "9.00"],
+          ["PBIT", "9.10"],
           ["Interest on 6% loan notes", "(0.90)"],
-          ["Profit before tax", "8.10"],
-          ["Tax at 25%", "(2.03)"],
-          ["Profit after tax", "6.07"],
+          ["Profit before tax", "8.20"],
+          ["Tax at 25%", "(2.05)"],
+          ["Profit after tax", "6.15"],
           ["Book value of equity", "40.00"],
           ["6% loan notes", "15.00"]
         ]
@@ -1249,25 +1249,25 @@
           stem: "Calculate the following for next year under each financing option, including the new factory's PBIT.",
           lines: [
             { t: "Earnings per share", head: true },
-            { t: "Option 1, rights issue (cents, one decimal place)", gap: { value: 32.8, dp: 1 } },
-            { t: "Option 2, loan notes (cents, one decimal place)", gap: { value: 36.2, dp: 1 } },
+            { t: "Option 1, rights issue (cents, one decimal place)", gap: { value: 33.1, dp: 1 } },
+            { t: "Option 2, loan notes (cents, one decimal place)", gap: { value: 36.6, dp: 1 } },
             { t: "Gearing, debt ÷ equity at book value", head: true },
             { t: "Option 1, rights issue (%, one decimal place)", gap: { value: 28.8, dp: 1 } },
             { t: "Option 2, loan notes (%, one decimal place)", gap: { value: 67.5, dp: 1 } },
             { t: "Interest cover", head: true },
-            { t: "Option 1, rights issue (times, two decimal places)", gap: { value: 12.67, dp: 2 } },
-            { t: "Option 2, loan notes (times, two decimal places)", gap: { value: 6.55, dp: 2 } }
+            { t: "Option 1, rights issue (times, two decimal places)", gap: { value: 12.78, dp: 2 } },
+            { t: "Option 2, loan notes (times, two decimal places)", gap: { value: 6.61, dp: 2 } }
           ],
           steps: [
-            "PBIT next year = $9.0m + $2.4m = $11.4m.",
-            "Option 1: interest $0.9m; profit after tax = ($11.4m - $0.9m) x 0.75 = $7.875m; shares 20m + 4m = 24m; EPS = $7.875m ÷ 24m = 32.8 cents.",
-            "Option 2: interest = $0.9m + 7% x $12m = $1.74m; profit after tax = ($11.4m - $1.74m) x 0.75 = $7.245m; EPS = $7.245m ÷ 20m = 36.2 cents.",
+            "PBIT next year = $9.1m + $2.4m = $11.5m.",
+            "Option 1: interest $0.9m; profit after tax = ($11.5m - $0.9m) x 0.75 = $7.95m; shares 20m + 4m = 24m; EPS = $7.95m ÷ 24m = 33.1 cents.",
+            "Option 2: interest = $0.9m + 7% x $12m = $1.74m; profit after tax = ($11.5m - $1.74m) x 0.75 = $7.32m; EPS = $7.32m ÷ 20m = 36.6 cents.",
             "Option 1 gearing = $15m ÷ ($40m + $12m) x 100 = 28.8%.",
             "Option 2 gearing = ($15m + $12m) ÷ $40m x 100 = 67.5%.",
-            "Option 1 interest cover = $11.4m ÷ $0.9m = 12.67 times; Option 2 = $11.4m ÷ $1.74m = 6.55 times."
+            "Option 1 interest cover = $11.5m ÷ $0.9m = 12.78 times; Option 2 = $11.5m ÷ $1.74m = 6.61 times."
           ],
           why: "Debt adds interest but no shares, so it raises EPS and gearing and lowers interest cover; a rights issue adds shares and equity but no interest.",
-          rev: []
+          rev: ["fact"]
         },
         {
           id: "cr-e3-01-2", type: "num", marks: 2, diff: 3,
@@ -1279,8 +1279,8 @@
             "20P - 18.0 = 24P - 41.76, so 4P = 23.76 and P = $5.94m.",
             "PBIT = $5,940,000, or 5,940 in $'000."
           ],
-          why: "Above the indifference point, debt gives the higher EPS; below it, equity does. Expected PBIT of $11.4m is well above $5.94m.",
-          rev: []
+          why: "Above the indifference point, debt gives the higher EPS; below it, equity does. Expected PBIT of $11.5m is well above $5.94m.",
+          rev: ["solve", "fact"]
         },
         {
           id: "cr-e3-01-3", type: "num", marks: 2, diff: 1,
@@ -1292,25 +1292,26 @@
             "TERP = ($80m + $12m) ÷ 24m = $3.83."
           ],
           why: "The theoretical ex-rights price is the market value of the shares before the issue plus the cash raised, divided by the shares in issue after it.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "cr-e3-01-4", type: "write", marks: 6, diff: 2,
           stem: "Evaluate which financing option Sorvington Co should choose, discussing the effects of each on financial risk and shareholder wealth. Use the scenario, and your answers to tasks 1 to 3 where they help.",
           guide: [
-            { p: "Option 2 gives the higher EPS (own task 1 figures: 36.2 cents against 32.8 cents), because expected PBIT of $11.4m is well above the $5.94m indifference point.", m: 1 },
+            { p: "Option 2 gives the higher EPS (own task 1 figures: 36.6 cents against 33.1 cents), because expected PBIT of $11.5m is well above the $5.94m indifference point.", m: 1 },
+            { p: "Option 1 still raises EPS above this year's 30.75 cents ($6.15m ÷ 20m), so the rights issue does not dilute earnings below today's level.", m: 1 },
             { p: "Option 2 raises gearing above the 60% covenant (own task 1 figure: 67.5%) on the existing loan notes: it breaches the covenant and is not possible unless the lenders agree.", m: 1 },
             { p: "A breach could let the existing lenders demand early repayment or raise their rate, or would need costly renegotiation.", m: 1 },
-            { p: "Interest cover under Option 2 (6.55 times) stays above the 4-times covenant, and PBIT could fall by about 39% before it is breached, but cover halves compared with Option 1.", m: 1 },
+            { p: "Interest cover under Option 2 (6.61 times) stays above the 4-times covenant, and PBIT could fall by about 39% before it is breached, but cover is about half that under Option 1 (12.78 times).", m: 1 },
             { p: "Higher gearing adds financial risk: EPS will vary more with PBIT, and shareholders may require a higher return.", m: 1 },
-            { p: "Higher EPS does not mean higher wealth: at a P/E of 12 the share price would be about $4.35 under Option 2, but a lower P/E for riskier earnings could take it below Option 1.", m: 1 },
-            { p: "Under Option 1, at a P/E of 12 the share price would be about $3.94, above the TERP of $3.83, so shareholders who take up their rights gain.", m: 1 },
+            { p: "Higher EPS does not mean higher wealth: at a P/E of 12 the share price would be about $4.39 under Option 2, but a P/E below about 10.9 for the riskier earnings would take it below Option 1.", m: 1 },
+            { p: "Under Option 1, at a P/E of 12 the share price would be about $3.98, above the TERP of $3.83, so shareholders who take up their rights gain.", m: 1 },
             { p: "If large shareholders cannot take up their rights, their control would be diluted; they could sell their rights, and the issue may need underwriting.", m: 1 },
-            { p: "The factory secures the new loan notes; Sorvington's debt capacity and ability to borrow again later would be reduced under Option 2.", m: 1 },
-            { p: "A reasoned conclusion: Option 1 (or a mix of debt and equity that keeps gearing under 60%) is preferable, as Option 2 breaches the covenant.", m: 1 }
+            { p: "The factory secures the new loan notes, reducing Sorvington's debt capacity for later borrowing, and the notes must be repaid or refinanced in eight years.", m: 1 },
+            { p: "A reasoned conclusion: Option 1 (or a mix, for example no more than $9m of new debt, which takes gearing to exactly 60%) is preferable, as Option 2 breaches the covenant.", m: 1 }
           ],
-          model: "Option 2, the loan notes, gives the higher EPS next year: 36.2 cents against 32.8 cents for the rights issue. This is because the expected PBIT of $11.4m is far above the indifference point of $5.94m, so the extra profit is shared among 20m shares rather than 24m, and the fixed interest of $0.84m is small compared with the extra PBIT. On EPS alone, the chief executive is right.\n\nHowever, Option 2 would raise gearing to 67.5% of book equity, above the 60% limit in the covenant on the existing loan notes. Sorvington cannot issue the new debt without breaching that covenant unless the existing lenders agree, which they may do only for a higher rate or tighter terms; a breach could allow them to demand repayment. Interest cover of 6.55 times stays above the 4-times covenant (PBIT could fall by about 39% before that limit is reached), but it is half the 12.67 times under Option 1. More debt adds financial risk: EPS would rise and fall more sharply with PBIT, and shareholders may demand a higher return. The higher EPS may not raise the share price. At a P/E of 12, Option 2 implies a price of about $4.35 against $3.94 under Option 1, but if the market applies a lower ratio to riskier earnings, say below 10.9, Option 2 would leave shareholders worse off. The new loan notes would also use the factory as security, reducing Sorvington's capacity to borrow in future.\n\nOption 1 keeps gearing at a comfortable 28.8%. At a P/E of 12, the share price of about $3.94 is above the theoretical ex-rights price of $3.83, so shareholders who take up their rights gain. The main drawback is that some large shareholders may not be able to take up their rights; they could sell them, but their share of control would fall, and Sorvington may need the issue underwritten.\n\nOn balance, Sorvington should choose the rights issue, or a mix of equity and debt that keeps gearing below 60%, because Option 2 breaches the existing covenant and adds risk that may cancel out its higher EPS.",
-          rev: []
+          model: "Option 2, the loan notes, gives the higher EPS next year: 36.6 cents against 33.1 cents for the rights issue. Both are above this year's 30.75 cents. The gap arises because the expected PBIT of $11.5m is far above the indifference point of $5.94m, so the extra profit is shared among 20m shares rather than 24m, and the fixed interest of $0.84m is small compared with the extra PBIT. On EPS alone, the chief executive is right.\n\nHowever, Option 2 would raise gearing to 67.5% of book equity, above the 60% limit in the covenant on the existing loan notes. Sorvington cannot issue the new debt without breaching that covenant unless the existing lenders agree, which they may do only for a higher rate or tighter terms; a breach could allow them to demand repayment. Interest cover of 6.61 times stays above the 4-times covenant (PBIT could fall by about 39% before that limit is reached), but it is about half the 12.78 times under Option 1. More debt adds financial risk: EPS would rise and fall more sharply with PBIT, and shareholders may demand a higher return. The higher EPS may not raise the share price. At a P/E of 12, Option 2 implies a price of about $4.39 against $3.98 under Option 1, but if the market applies a ratio below about 10.9 to the riskier earnings, Option 2 would leave shareholders worse off. The new loan notes would also use the factory as security, reducing Sorvington's capacity to borrow in future, and would have to be repaid or refinanced in eight years.\n\nOption 1 keeps gearing at a comfortable 28.8%. At a P/E of 12, the share price of about $3.98 is above the theoretical ex-rights price of $3.83, so shareholders who take up their rights gain. The main drawback is that some large shareholders may not be able to take up their rights; they could sell them, but their share of control would fall, and Sorvington may need the issue underwritten.\n\nOn balance, Sorvington should choose the rights issue, or a mix of equity and debt that keeps gearing within 60% (no more than $9m of new debt), because Option 2 breaches the existing covenant and adds risk that may cancel out its higher EPS.",
+          rev: ["fact"]
         },
         {
           id: "cr-e3-01-5", type: "write", marks: 4, diff: 2,
@@ -1321,13 +1322,14 @@
             { p: "Interest is tax-deductible, so the after-tax cost of the 7% notes is only 5.25%; dividends get no tax relief.", m: 1 },
             { p: "More debt raises the financial risk borne by shareholders, so the cost of equity rises, offsetting some or all of the benefit of cheaper debt.", m: 1 },
             { p: "At high gearing the costs of financial distress, covenants and a higher cost of new debt mean the WACC may rise rather than fall.", m: 1 },
+            { p: "In Modigliani and Miller's theory without tax, the rise in the cost of equity exactly cancels the cheaper debt, so the WACC does not fall at all.", m: 1 },
             { p: "Sorvington would also breach its gearing covenant, which could raise the cost of its existing debt.", m: 1 }
           ],
           model: "Debt is cheaper than equity because lenders carry less risk than shareholders. Interest is a contractual payment that Sorvington must make whatever its profit, while dividends are paid only if the directors declare them. Lenders also rank ahead of shareholders in the creditor hierarchy if the company is wound up, and the new loan notes would be secured on the factory, which lowers their risk further. In addition, interest is tax-deductible, so the 7% notes would cost only 7% x 0.75 = 5.25% after tax, whereas dividends are paid out of taxed profit.\n\nBut cheap debt does not make finance cheaper overall in every case. Each extra slice of debt makes shareholders' returns more variable, because interest must be paid first, so shareholders require a higher return and the cost of equity rises, offsetting part of the saving. At high gearing, the risk of financial distress, tighter covenants and higher rates on new debt can make the weighted average cost of capital rise rather than fall. For Sorvington, the new notes would also breach the existing 60% gearing covenant, which could raise the cost of its existing debt.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["fact"]
     }
   ]
 };
