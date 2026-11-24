@@ -39,12 +39,7 @@
         { wrong: "More data is always more valuable.", right: "Value comes only from data that leads to better decisions or actions." },
         { wrong: "Veracity is the variety of sources.", right: "Veracity is whether the data can be trusted." }
       ],
-      check: {
-        q: "Which V of big data is about whether the data can be trusted?",
-        options: ["Velocity", "Veracity", "Variety"],
-        answer: 1,
-        why: "Veracity is the accuracy and trustworthiness of the data."
-      }
+      check: { q: "Which V of big data is about whether the data can be trusted?", options: ["Velocity", "Veracity", "Variety"], answer: 1, why: "Veracity is the accuracy and trustworthiness of the data." }
     },
     a3b: {
       cap: "The data pyramid",
@@ -81,12 +76,7 @@
         { wrong: "Collecting more data creates wisdom.", right: "Wisdom needs processing, understanding and judgement, not just more data." },
         { wrong: "Software takes data all the way to wisdom.", right: "Tools help most at the lower levels; wisdom relies on human judgement." }
       ],
-      check: {
-        q: "Sales figures sorted into a weekly report by store are an example of what?",
-        options: ["Data", "Information", "Wisdom"],
-        answer: 1,
-        why: "The raw sales have been processed and given context, which makes them information."
-      }
+      check: { q: "Sales figures sorted into a weekly report by store are an example of what?", options: ["Data", "Information", "Wisdom"], answer: 1, why: "The raw sales have been processed and given context, which makes them information." }
     },
     a3c: {
       cap: "Using big data",
@@ -126,15 +116,10 @@
         { wrong: "Big data is only useful to marketing.", right: "It helps pricing, operations, risk control, costing and performance measurement too." },
         { wrong: "Analytics guarantees better decisions.", right: "It helps only if the data is sound and the findings are acted on with judgement." }
       ],
-      check: {
-        q: "A supermarket finds that shoppers who buy barbecue charcoal often also buy burgers. Which data mining technique is this?",
-        options: ["Association", "Clustering", "Classification"],
-        answer: 0,
-        why: "Association finds items or events that occur together."
-      }
+      check: { q: "A supermarket finds that shoppers who buy barbecue charcoal often also buy burgers. Which data mining technique is this?", options: ["Association", "Clustering", "Classification"], answer: 0, why: "Association finds items or events that occur together." }
     },
     a3d: {
-      cap: "Four kinds of analytics",
+      cap: "Kinds of analytics",
       tldr: "Descriptive says what happened, diagnostic why, predictive what will happen, and prescriptive what to do about it.",
       icon: "growth",
       points: [
@@ -167,16 +152,11 @@
         { wrong: "Prescriptive analytics is the most common kind.", right: "Descriptive is the most common; prescriptive is the hardest and least used." },
         { wrong: "Predictive analytics tells you what will certainly happen.", right: "It gives what is likely, with uncertainty." }
       ],
-      check: {
-        q: "A report showing last month's sales by region is which kind of analytics?",
-        options: ["Descriptive", "Predictive", "Prescriptive"],
-        answer: 0,
-        why: "It summarises what has happened: descriptive analytics."
-      }
+      check: { q: "A report showing last month's sales by region is which kind of analytics?", options: ["Descriptive", "Predictive", "Prescriptive"], answer: 0, why: "It summarises what has happened: descriptive analytics." }
     },
     a3e: {
       cap: "Big data risks",
-      tldr: "Big data brings cost, skills gaps, poor-quality data, security and privacy risks, ethical questions and the danger of trusting false patterns.",
+      tldr: "Big data brings cost, skills gaps, poor data, security and privacy risks, ethical questions and false patterns.",
       icon: "warning",
       points: [
         { h: "Cost", t: "Storage, processing power, software and specialist staff are expensive, and the benefits are uncertain and often slow to arrive. The project still needs a cost-benefit case." },
@@ -196,7 +176,10 @@
           { h: "Skills", cells: ["Scarce analysts, distrustful managers", "Recruit, train, involve users"] },
           { h: "Quality", cells: ["Errors, bias, systems that clash", "Data governance, cleansing, checks"] },
           { h: "Security", cells: ["Hacking, ransomware, breaches", "Encryption, access control, backups"] },
-          { h: "Privacy and ethics", cells: ["Breaking the law, losing trust", "Consent, purpose limits, ethics review"] },
+          {
+            h: "Privacy and ethics",
+            cells: ["Breaking the law, losing trust", "Consent, purpose limits, ethics review"]
+          },
           { h: "False patterns", cells: ["Acting on chance correlations", "Test causes, apply judgement"] }
         ]
       },
@@ -221,7 +204,6 @@
     }
   },
   questions: [
-    // a3a
     {
       id: "a3a-01", o: "a3a", type: "match", marks: 2, diff: 2,
       stem: "For each feature of the data held by Tolland Rail Ltd, identify which V of big data it chiefly describes.",
@@ -257,7 +239,13 @@
     {
       id: "a3a-04", o: "a3a", type: "mr", marks: 2, diff: 2,
       stem: "Which TWO of the following are examples of unstructured data?",
-      options: ["Customers' reviews written on a website", "A table of invoice numbers and amounts", "Recorded calls to a help line", "A payroll file of employee numbers and pay", "A spreadsheet of stock codes and quantities"],
+      options: [
+        "Customers' reviews written on a website",
+        "A table of invoice numbers and amounts",
+        "Recorded calls to a help line",
+        "A payroll file of employee numbers and pay",
+        "A spreadsheet of stock codes and quantities"
+      ],
       answer: [0, 2],
       wrong: { 1: "A table with set fields is structured data.", 3: "A payroll file in set fields is structured data.", 4: "Codes and quantities in columns are structured." },
       why: "Unstructured data has no set fields: free text and voice recordings must be analysed differently from tables.",
@@ -343,7 +331,7 @@
       options: [
         "Data arriving too fast for ordinary tools",
         "Data in many forms, much of it unstructured",
-        "Data that is reliable because there is so much of it",
+        "Data that is reliable because it is large",
         "Data in amounts too large for a spreadsheet"
       ],
       answer: 2,
@@ -368,7 +356,7 @@
       id: "a3a-14", o: "a3a", type: "mc", marks: 2, diff: 2,
       stem: "What is the main reason ordinary spreadsheets and databases struggle with big data?",
       options: [
-        "Big data is always confidential",
+        "Big data is always confidential and must stay secret",
         "Its volume, speed and variety are beyond them",
         "Big data contains no numbers",
         "Big data is only ever held overseas"
@@ -378,8 +366,6 @@
       why: "Big data is too large, too fast and too varied for traditional tools, which is why it needs new storage and analysis methods.",
       rev: []
     },
-
-    // a3b
     {
       id: "a3b-01", o: "a3b", type: "match", marks: 2, diff: 2,
       stem: "For each item at Rowan Garden Centres Ltd, identify its level in the big data pyramid.",
@@ -473,9 +459,9 @@
       stem: "Thornbury Water Ltd collects millions of sensor readings but its managers say they learn nothing from them. In terms of the big data pyramid, what is the problem?",
       options: [
         "It has too little data at the base",
-        "Its data is not being moved up to information and knowledge",
+        "Its data is not turned into information",
         "It has reached wisdom too quickly",
-        "Its pyramid is the wrong way up"
+        "Its pyramid is the wrong way up, with wisdom at the base"
       ],
       answer: 1,
       wrong: { 0: "Millions of readings is plenty of data.", 2: "Without information and knowledge there can be no wisdom.", 3: "A wide base of data is the normal shape." },
@@ -516,7 +502,7 @@
       stem: "Which of the following is the LEAST accurate statement about the big data pyramid?",
       options: [
         "There is more data than information",
-        "Wisdom is worth more than knowledge",
+        "Wisdom is worth more than knowledge to decision makers",
         "Information is at a higher level than knowledge",
         "Data is the starting point"
       ],
@@ -543,8 +529,6 @@
       why: "Data forms the wide base: a great deal of it supports a little wisdom.",
       rev: []
     },
-
-    // a3c
     {
       id: "a3c-01", o: "a3c", type: "match", marks: 2, diff: 2,
       stem: "For each finding at Ashby Home Stores Ltd, identify the data mining technique that produced it.",
@@ -587,13 +571,13 @@
       id: "a3c-04", o: "a3c", type: "mc", marks: 2, diff: 2,
       stem: "Which of the following best describes data mining?",
       options: [
-        "Searching large data sets for patterns not known in advance",
+        "Copying data to a secure off-site store",
         "Entering data from paper forms into a system",
         "Deleting data that is no longer needed",
-        "Copying data to a secure off-site store"
+        "Searching big data sets for unknown patterns"
       ],
-      answer: 0,
-      wrong: { 1: "Entering data is input, not mining.", 2: "Deleting data is records management.", 3: "Copying off-site is a backup." },
+      answer: 3,
+      wrong: { 0: "Copying off-site is a backup.", 1: "Entering data is input, not mining.", 2: "Deleting data is records management." },
       why: "Data mining uses software to dig through large data sets for patterns and relationships that were not known before.",
       rev: []
     },
@@ -601,13 +585,13 @@
       id: "a3c-05", o: "a3c", type: "mc", marks: 2, diff: 2,
       stem: "Leona, management accountant at Draycott Stores Ltd, wants to use big data to improve the sales budget. Which use is most likely to help?",
       options: [
-        "Forecasting demand by store and product from past sales, weather and local events",
+        "Sending the budget to more people",
         "Keeping every till receipt for ten years",
-        "Asking each manager to add 5% to last year's sales",
-        "Sending the budget to more people"
+        "Asking each store manager to add 5% to last year's sales",
+        "Forecasting demand using sales, weather and events"
       ],
-      answer: 0,
-      wrong: { 1: "Keeping data does nothing unless it is analysed.", 2: "A flat increase ignores the patterns the data could reveal.", 3: "Wider distribution does not improve the forecast." },
+      answer: 3,
+      wrong: { 0: "Wider distribution does not improve the forecast.", 1: "Keeping data does nothing unless it is analysed.", 2: "A flat increase ignores the patterns the data could reveal." },
       why: "Analysing past sales with drivers such as weather and events gives more accurate, detailed demand forecasts for the budget.",
       rev: []
     },
@@ -662,13 +646,13 @@
       id: "a3c-10", o: "a3c", type: "mc", marks: 2, diff: 2,
       stem: "Which use of big data would most help Goldcrest Insurance Ltd control the cost of claims?",
       options: [
-        "Flagging claims whose patterns match known frauds",
         "Storing claim forms for longer",
-        "Sending staff more emails about claims",
+        "Flagging claims whose patterns match known frauds",
+        "Sending claims staff more reminder emails about claims each week",
         "Printing a monthly list of all claims"
       ],
-      answer: 0,
-      wrong: { 1: "Storing forms longer does not reduce claims costs.", 2: "More emails do not detect anything.", 3: "A printed list of all claims overloads readers and finds nothing." },
+      answer: 1,
+      wrong: { 0: "Storing forms longer does not reduce claims costs.", 2: "More emails do not detect anything.", 3: "A printed list of all claims overloads readers and finds nothing." },
       why: "Analytics can compare each claim with patterns of known frauds and flag suspicious ones for investigation, cutting fraudulent payouts.",
       rev: []
     },
@@ -705,13 +689,13 @@
       id: "a3c-13", o: "a3c", type: "mc", marks: 2, diff: 2,
       stem: "A delivery company analyses traffic, weather and past journey data to plan each van's route every morning. What is the main benefit?",
       options: [
-        "Lower fuel and driver costs with more on-time deliveries",
-        "No need for drivers",
         "Vans that never break down",
+        "No further need for any delivery drivers",
+        "Lower costs and more on-time deliveries",
         "Customers paying more for each parcel"
       ],
-      answer: 0,
-      wrong: { 1: "Drivers are still needed; their routes are better.", 2: "Route planning does not prevent breakdowns.", 3: "Better routes cut costs; they do not by themselves raise prices." },
+      answer: 2,
+      wrong: { 0: "Route planning does not prevent breakdowns.", 1: "Drivers are still needed; their routes are better.", 3: "Better routes cut costs; they do not by themselves raise prices." },
       why: "Optimising routes with data cuts mileage and time, saving fuel and labour, and makes deliveries more reliable.",
       rev: []
     },
@@ -724,8 +708,6 @@
       why: "Clustering lets the data reveal its own groups, such as customer segments nobody had defined.",
       rev: []
     },
-
-    // a3d
     {
       id: "a3d-01", o: "a3d", type: "match", marks: 2, diff: 2,
       stem: "For each piece of analysis at Pickering Foods Ltd, identify the kind of analytics it is.",
@@ -855,7 +837,7 @@
       id: "a3d-12", o: "a3d", type: "mc", marks: 2, diff: 2,
       stem: "Which of the following is the LEAST accurate statement about the four kinds of analytics?",
       options: [
-        "Descriptive analytics is the simplest kind",
+        "Descriptive analytics is the simplest kind of the four",
         "Predictive analytics estimates what is likely",
         "Prescriptive analytics is the most commonly used",
         "Diagnostic analytics looks for causes"
@@ -887,8 +869,6 @@
       why: "Prescriptive analytics recommends the best action to reach a goal, such as the price that maximises profit.",
       rev: []
     },
-
-    // a3e
     {
       id: "a3e-01", o: "a3e", type: "mr", marks: 2, diff: 2,
       stem: "Hollins Fashion Ltd plans to bring in big data analytics. Which TWO of the following are challenges it is likely to face?",
@@ -908,13 +888,13 @@
       id: "a3e-02", o: "a3e", type: "mc", marks: 2, diff: 2,
       stem: "Analysis at Wraysbury Ltd shows that stores with more parking spaces have higher sales. Ivan proposes building car parks at every store. What is the main risk in acting on this finding alone?",
       options: [
-        "The correlation may not mean parking causes the sales",
         "The data is too small to analyse",
+        "Parking may not be what causes the sales",
         "Car parks are always unprofitable",
         "Data protection law forbids the analysis"
       ],
-      answer: 0,
-      wrong: { 1: "Nothing suggests too little data.", 2: "Car parks can be worthwhile; the issue is whether they cause sales.", 3: "Analysing store data on parking does not involve personal data." },
+      answer: 1,
+      wrong: { 0: "Nothing suggests too little data.", 2: "Car parks can be worthwhile; the issue is whether they cause sales.", 3: "Analysing store data on parking does not involve personal data." },
       why: "Larger out-of-town stores may have both more parking and more sales. Correlation is not causation; the cause must be tested before spending.",
       rev: []
     },
@@ -936,13 +916,13 @@
       id: "a3e-04", o: "a3e", type: "mc", marks: 2, diff: 2,
       stem: "Selby Cards Ltd uses analytics to raise prices for customers whose data suggests they are unlikely to shop around, many of them elderly. The practice is legal. Which risk does it chiefly raise?",
       options: [
-        "Ethical concerns and damage to reputation",
+        "Higher costs of storing all the customer data",
         "Lower data velocity",
         "Too little data being collected",
-        "Higher storage costs"
+        "Ethical concerns and damage to reputation"
       ],
-      answer: 0,
-      wrong: { 1: "Velocity is about the speed of data, not how it is used.", 2: "The issue is how the data is used, not how much there is.", 3: "Storage cost is not raised by this pricing practice." },
+      answer: 3,
+      wrong: { 0: "Storage cost is not raised by this pricing practice.", 1: "Velocity is about the speed of data, not how it is used.", 2: "The issue is how the data is used, not how much there is." },
       why: "Using data to exploit vulnerable customers may be lawful but unfair; if it becomes known it damages trust and reputation.",
       rev: []
     },
@@ -990,7 +970,7 @@
       options: [
         "Approve it, as all big data projects pay for themselves",
         "Reject it, as intangible benefits never count",
-        "Ask for the benefits to be estimated and the project tested on a small scale",
+        "Ask for estimated benefits and a small pilot",
         "Approve it on condition that no data protection checks are made"
       ],
       answer: 2,
@@ -1016,7 +996,12 @@
         "Data may be used for purposes customers never agreed to",
         "No staff can build the analytics models"
       ],
-      cols: ["Encryption and access control", "Testing causes before acting", "Consent and limits on purpose", "Recruiting and training analysts"],
+      cols: [
+        "Encryption and access control",
+        "Testing causes before acting",
+        "Consent and limits on purpose",
+        "Recruiting and training analysts"
+      ],
       answer: [0, 1, 2, 3],
       why: "Security controls guard against theft; testing causes guards against spurious patterns; consent and purpose limits address privacy; skills gaps need recruitment and training.",
       rev: []
@@ -1025,13 +1010,13 @@
       id: "a3e-11", o: "a3e", type: "mc", marks: 2, diff: 3,
       stem: "Kirkwall Ltd's managers have long run the business on experience and distrust the new analytics team's findings. What is the main risk?",
       options: [
-        "The investment in analytics gives little benefit because findings are ignored",
         "The data will become structured",
+        "Findings are ignored, wasting the investment",
         "The analytics team will collect too little data",
         "The findings will be too accurate"
       ],
-      answer: 0,
-      wrong: { 1: "Whether data is structured has nothing to do with managers' trust.", 2: "Distrust does not reduce data collected.", 3: "Accuracy is not a risk; ignoring accurate findings is." },
+      answer: 1,
+      wrong: { 0: "Whether data is structured has nothing to do with managers' trust.", 2: "Distrust does not reduce data collected.", 3: "Accuracy is not a risk; ignoring accurate findings is." },
       why: "Analytics creates value only if its findings change decisions. A culture that ignores them wastes the investment.",
       rev: []
     },
@@ -1054,13 +1039,13 @@
       id: "a3e-13", o: "a3e", type: "mc", marks: 2, diff: 2,
       stem: "Which of the following is the best way for Danebury Ltd to avoid information overload from its new big data systems?",
       options: [
-        "Start from the decisions managers must make and analyse the data that bears on them",
-        "Send every manager all the data collected",
         "Collect more data from more sources",
+        "Send every manager all of the data that is collected",
+        "Analyse the data that bears on key decisions",
         "Stop using dashboards"
       ],
-      answer: 0,
-      wrong: { 1: "Sending everything is what causes overload.", 2: "More data adds to overload unless it is focused.", 3: "Well-designed dashboards reduce overload." },
+      answer: 2,
+      wrong: { 0: "More data adds to overload unless it is focused.", 1: "Sending everything is what causes overload.", 3: "Well-designed dashboards reduce overload." },
       why: "Analysis focused on the decisions that matter, with summaries and exceptions, keeps the useful information from being buried.",
       rev: []
     },
@@ -1070,7 +1055,7 @@
       options: [
         "The data must be shared with competitors",
         "The data must be kept for at least 20 years",
-        "The data must be used only for purposes it was lawfully collected for",
+        "The data must be used only for its stated purposes",
         "The data must be published on the company's website"
       ],
       answer: 2,
@@ -1090,13 +1075,19 @@
   ],
   mtq: [
     {
-      id: "mtq-a3-01", area: "a", o: ["a3a", "a3b", "a3c", "a3d", "a3e"],
+      id: "mtq-a3-01", area: "a",
+      o: ["a3a", "a3b", "a3c", "a3d", "a3e"],
       scenario: "Brightwater Grocers Ltd runs 60 food stores and a delivery website. It holds five years of till and loyalty-card data, website clicks, delivery-van location data sent every few seconds, and thousands of customer reviews and emails. Some loyalty records are duplicated. Its new analytics team has already shown that sales of salads rise sharply in hot weather, and has built a model that recommends how much fresh produce each store should order each day to keep waste lowest. The board is keen to go further, but Olga, the finance director, is worried about cost, customer privacy and the security of the data.",
       items: [
         {
           id: "mtq-a3-01-1", type: "match", marks: 2, diff: 2,
           stem: "For each feature of Brightwater's data, identify which V of big data it chiefly describes.",
-          rows: ["Van locations sent every few seconds", "Reviews and emails alongside till tables", "Duplicated loyalty records", "Five years of till and click data"],
+          rows: [
+            "Van locations sent every few seconds",
+            "Reviews and emails alongside till tables",
+            "Duplicated loyalty records",
+            "Five years of till and click data"
+          ],
           cols: ["Volume", "Velocity", "Variety", "Veracity"],
           answer: [1, 2, 3, 0],
           why: "Frequent real-time location data is velocity. Free text alongside tables is variety. Duplicates harm trust in the data: veracity. Years of records are volume.",
