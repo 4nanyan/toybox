@@ -294,7 +294,7 @@
       answer: 1,
       wrong: { 0: "A long loan would charge interest all year on money needed for four months.", 2: "Permanent finance for a seasonal need breaks the matching principle and costs more.", 3: "This raises long-term cash and commits the firm to rentals for years." },
       why: "An overdraft charges interest only on the balance drawn, so it follows a short, changing need at the lowest cost: the matching principle.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-02", o: "e1a", type: "mr", marks: 2, diff: 1,
@@ -309,7 +309,7 @@
       answer: [0, 2],
       wrong: { 1: "A repayment schedule is a feature of a loan; an overdraft has a limit, not a schedule.", 3: "Advancing the full sum at once is how a loan works.", 4: "This describes a loan; an overdraft is repayable on demand." },
       why: "An overdraft is a flexible facility: interest runs only on what is drawn, but the bank may call it in on demand.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-03", o: "e1a", type: "match", marks: 2, diff: 2,
@@ -323,7 +323,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 0, 1],
       why: "Lenders usually accept lower rates for shorter terms, but the borrower must refinance. Paying within agreed terms is free credit. A loan charges interest on the whole sum for the whole term, so for a short or changing need it can cost more in $ than a dearer overdraft.",
-      rev: []
+      rev: ['fact']
     },
     {
       id: "e1a-04", o: "e1a", type: "num", marks: 2, diff: 2,
@@ -336,7 +336,7 @@
         "Total overdraft interest = $9,000 + $6,000 = $15,000."
       ],
       why: "Overdraft interest is charged only on the amount drawn and only for as long as it is drawn.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-05", o: "e1a", type: "mc", marks: 2, diff: 3,
@@ -346,7 +346,7 @@
       answer: 2,
       wrong: { 0: "This ignores the interest earned on the $300,000 not needed in months 4-12.", 1: "This credits deposit interest on $300,000 for twelve months instead of nine.", 3: "This credits the surplus with the loan rate of 5% instead of the deposit rate of 2%." },
       why: "Loan interest = $500,000 x 5% = $25,000. The surplus of $300,000 for 9 months earns $300,000 x 2% x 9/12 = $4,500. Net cost = $25,000 - $4,500 = $20,500.",
-      rev: []
+      rev: ['fact']
     },
     {
       id: "e1a-06", o: "e1a", type: "mc", marks: 2, diff: 2,
@@ -360,7 +360,7 @@
       answer: 1,
       wrong: { 0: "The bank is not involved: the extra credit comes from suppliers.", 2: "Late payment to suppliers does not directly change shareholders' required return.", 3: "No discounts are offered, so none is lost." },
       why: "Stretching trade credit beyond terms costs no interest, but suppliers may refuse credit, raise prices or give lower priority, and credit agencies may mark Halvix down.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-07", o: "e1a", type: "mc", marks: 2, diff: 2,
@@ -374,7 +374,7 @@
       answer: 1,
       wrong: { 0: "Taking the longer credit means giving up the discount, which is a real cost.", 2: "The 1.5% is lost for only 30 days' extra credit; as a yearly rate it is far higher.", 3: "No bank is involved; the cost is the discount given up." },
       why: "Paying $98.50 on day 10 or $100 on day 40 costs 1.5 ÷ 98.5 for 30 days: (100 ÷ 98.5)^(365 ÷ 30) - 1 = 20.2% a year.",
-      rev: []
+      rev: ['fact']
     },
     {
       id: "e1a-08", o: "e1a", type: "mc", marks: 2, diff: 2,
@@ -383,7 +383,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: overdraft rates usually move with the bank's base rate.", 1: "Statement 1 is also correct: the bank can call in an overdraft at any time.", 3: "Both statements are correct." },
       why: "An overdraft is repayable on demand, and its rate is usually a margin above base rate, so the cost rises when base rate rises.",
-      rev: []
+      rev: ['fact']
     },
     {
       id: "e1a-09", o: "e1a", type: "mc", marks: 2, diff: 2,
@@ -397,7 +397,7 @@
       answer: 3,
       wrong: { 0: "Rentals spread the cost, so no large outlay is needed: an advantage.", 1: "Maintenance by the lessor is a common advantage of an operating lease.", 2: "A short lease returns the machines to the lessor, who bears obsolescence: an advantage." },
       why: "Under a lease the lessor keeps legal ownership; the lessee only gains the use of the asset for the lease period.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-10", o: "e1a", type: "mc", marks: 2, diff: 2,
@@ -411,7 +411,7 @@
       answer: 1,
       wrong: { 0: "Overdraft interest is tax-deductible like other interest.", 2: "Borrowing does not issue shares, so control is not diluted.", 3: "The source of finance does not force a lease." },
       why: "The matching principle: a long-term asset funded with finance repayable on demand leaves the firm exposed if the bank withdraws or reprices the facility.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-11", o: "e1a", type: "mr", marks: 2, diff: 2,
@@ -426,7 +426,7 @@
       answer: [0, 2],
       wrong: { 1: "Interest only on the amount in use is a feature of an overdraft.", 3: "A varying need suits an overdraft, not a loan.", 4: "A loan charges interest on the full amount." },
       why: "A term loan gives certainty: it is available for the agreed term and its schedule can match the life of the asset it funds.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-12", o: "e1a", type: "match", marks: 2, diff: 2,
@@ -439,7 +439,7 @@
       cols: ["Overdraft", "Trade credit", "Operating lease"],
       answer: [1, 0, 2],
       why: "Supplier terms are trade credit; a fluctuating need suits an overdraft, paid only on what is drawn; a short-term need for an asset suits an operating lease.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-13", o: "e1a", type: "mc", marks: 2, diff: 3,
@@ -453,7 +453,7 @@
       answer: 0,
       wrong: { 1: "Short-term finance is not always secured, and its interest is tax-deductible.", 2: "Lenders receive interest, not a share of profits.", 3: "Borrowing does not dilute control; only issuing shares does." },
       why: "Lenders usually ask a lower rate for a shorter commitment (liquidity preference), but the borrower faces renewal risk: rates may rise or the finance may be refused.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-14", o: "e1a", type: "mc", marks: 2, diff: 2,
@@ -467,7 +467,7 @@
       answer: 2,
       wrong: { 0: "Stretching suppliers to clear a long-term balance would harm supplier relations.", 1: "Equity for a working capital need is costly and needless.", 3: "A higher limit leaves the long-term part on finance repayable on demand." },
       why: "The $150,000 always drawn is a hard core: long-term borrowing that belongs on a term loan. The overdraft then covers only the part that fluctuates.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-15", o: "e1a", type: "mc", marks: 2, diff: 1,
@@ -481,7 +481,7 @@
       answer: 1,
       wrong: { 0: "This describes a finance lease.", 2: "A secured loan is borrowing to buy, not a lease.", 3: "This is a sale and leaseback, usually of property, for the long term." },
       why: "An operating lease is short relative to the asset's life; the lessor keeps the risks and rewards of ownership, often including maintenance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // e1b: long-term finance
@@ -497,7 +497,7 @@
       answer: 1,
       wrong: { 0: "Preference dividends, like ordinary ones, need distributable profits.", 2: "Preference shareholders rank after lenders, which is why they want more.", 3: "Many preference shares are never repaid; there is no rule that they are repaid sooner." },
       why: "Interest is tax-deductible, so 7% interest costs less than 7% after tax; a preference dividend is paid from after-tax profit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-02", o: "e1b", type: "mr", marks: 2, diff: 1,
@@ -512,7 +512,7 @@
       answer: [0, 3],
       wrong: { 1: "Dividends are paid from after-tax profit; it is interest that is deductible.", 2: "Ordinary shareholders rank last.", 4: "Ordinary shares are permanent capital; debt has a redemption date." },
       why: "Dividends are paid at the directors' discretion, but shareholders rank last and carry the most risk, so they require the highest return.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-03", o: "e1b", type: "match", marks: 2, diff: 2,
@@ -526,7 +526,7 @@
       cols: ["Deep discount bond", "Zero coupon bond", "Convertible bond", "Bond with warrants"],
       answer: [3, 1, 2, 0],
       why: "Warrants are separate rights to buy shares; a zero coupon bond pays nothing until redemption; a convertible is exchanged for shares; a deep discount bond pays a low coupon and is issued far below par.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-04", o: "e1b", type: "mc", marks: 2, diff: 2,
@@ -535,7 +535,7 @@
       answer: 1,
       wrong: { 0: "A fixed charge is over a named asset, which cannot be sold without consent.", 2: "A covenant is a condition limiting the borrower, not security over assets.", 3: "A personal guarantee is a promise by a person, such as a director, not a charge on the firm's assets." },
       why: "A floating charge covers a class of changing assets; the firm deals in them freely until a default makes the charge crystallise.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-05", o: "e1b", type: "mc", marks: 2, diff: 1,
@@ -544,7 +544,7 @@
       answer: 0,
       wrong: { 1: "A fixed charge is security over a named asset.", 2: "A warrant is a right to buy shares.", 3: "Pre-emption rights belong to shareholders, in new share issues." },
       why: "Covenants are conditions in a loan agreement that protect the lender by limiting the borrower's actions or setting financial tests.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-06", o: "e1b", type: "mc", marks: 2, diff: 2,
@@ -558,7 +558,7 @@
       answer: 1,
       wrong: { 0: "Security and fixed interest are a lender's terms; venture capital is mainly equity.", 2: "Venture capitalists look for capital growth, not a guaranteed dividend.", 3: "A listing is one of the venture capitalist's main exit routes." },
       why: "Venture capitalists take high risk for high returns: they want influence through board seats and an exit, by sale or listing, typically within three to seven years.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-07", o: "e1b", type: "mc", marks: 2, diff: 3,
@@ -572,7 +572,7 @@
       answer: 0,
       wrong: { 1: "Leasing the property back lets Pinvella keep using it.", 2: "No shares are issued, so control does not change.", 3: "The property is sold at market value, which may exceed book value." },
       why: "Sale and leaseback raises cash while keeping use of the building, but the buyer gains any later rise in value, and Pinvella takes on rentals for many years.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-08", o: "e1b", type: "num", marks: 2, diff: 2,
@@ -583,7 +583,7 @@
         "Conversion premium = $118.00 - $105.00 = $13.00 per $100 nominal."
       ],
       why: "The conversion premium is the market value of the convertible less its current conversion value.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-09", o: "e1b", type: "mc", marks: 2, diff: 2,
@@ -592,7 +592,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: lenders rank ahead of shareholders and often hold security, so they take less risk.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: tax relief lowers the after-tax cost of debt." },
       why: "Debt is cheaper for two reasons: lenders take less risk than shareholders, and the company gets tax relief on interest.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-10", o: "e1b", type: "mc", marks: 2, diff: 2,
@@ -601,7 +601,7 @@
       answer: 1,
       wrong: { 0: "A deep discount bond is defined by its issue price, not its currency or market.", 2: "Nothing suggests the bonds can be turned into shares.", 3: "Preference shares are equity, not bonds." },
       why: "A Eurobond is issued in a currency other than that of the country or countries where it is sold, usually to investors in many countries.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-11", o: "e1b", type: "mc", marks: 2, diff: 3,
@@ -615,7 +615,7 @@
       answer: 3,
       wrong: { 0: "Investors accept a lower coupon for the option to convert: a reason to issue.", 1: "Conversion replaces the debt with shares, so no cash repayment is needed: a reason.", 2: "New shares appear only on conversion, so dilution comes later: a reason." },
       why: "Conversion creates new shares for the bondholders, so existing holders' control may well be diluted in time.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-12", o: "e1b", type: "num", marks: 2, diff: 2,
@@ -627,7 +627,7 @@
         "Cash on exercise = 1,000,000 x $4.00 = $4.0m."
       ],
       why: "Exercising warrants brings in new cash at the exercise price; the bonds stay in issue, unlike a convertible.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-13", o: "e1b", type: "match", marks: 2, diff: 2,
@@ -641,7 +641,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "Preference shares rank ahead of ordinary shares for dividends and, usually, for capital in a liquidation. Only cumulative shares carry arrears forward; a missed non-cumulative dividend is lost. Preference shares usually carry no vote.",
-      rev: []
+      rev: ['fact']
     },
     {
       id: "e1b-14", o: "e1b", type: "mc", marks: 2, diff: 1,
@@ -655,7 +655,7 @@
       answer: 2,
       wrong: { 0: "An overdraft is repayable on demand: a mismatch for a 15-year asset.", 1: "Trade credit lasts weeks, not years.", 3: "Renewing short loans exposes Talvori to refinancing risk for 15 years." },
       why: "Long-term assets should be funded by long-term finance, so the money is not called back before the asset has earned it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-15", o: "e1b", type: "mc", marks: 2, diff: 3,
@@ -669,7 +669,7 @@
       answer: 1,
       wrong: { 0: "A zero coupon bond pays no interest.", 2: "Exchange for shares is a feature of a convertible.", 3: "A right to buy shares is a warrant." },
       why: "All the investor's return is the gain from $68 to $100, so Calzira pays nothing until year 8, which eases cash flow now but needs planning for redemption.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // e1c: raising equity
@@ -683,7 +683,7 @@
         "TERP = $25.80 ÷ 5 = $5.16."
       ],
       why: "TERP = (market value of existing shares + cash raised) ÷ number of shares after the issue.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1c-02", o: "e1c", type: "mc", marks: 2, diff: 2,
@@ -692,7 +692,7 @@
       answer: 2,
       wrong: { 0: "$1.00 is the value of the right to buy one new share; five existing shares carry it.", 1: "This is the cum-rights price less the issue price, per new share, instead of TERP less the issue price.", 3: "This divides the cum-rights price less the issue price by 5, instead of using TERP." },
       why: "TERP = (5 x $4.20 + $3.00) ÷ 6 = $24.00 ÷ 6 = $4.00. Value of a right per new share = $4.00 - $3.00 = $1.00; five existing shares give one new share, so each carries $1.00 ÷ 5 = $0.20.",
-      rev: []
+      rev: ['fact']
     },
     {
       id: "e1c-03", o: "e1c", type: "mc", marks: 2, diff: 2,
@@ -701,7 +701,7 @@
       answer: 1,
       wrong: { 0: "Wealth is kept only if she takes up or sells the rights; doing nothing loses their value.", 2: "This uses the cum-rights price less the issue price, not TERP less the issue price, for each of her 1,000 rights.", 3: "$2,000 is what taking up the rights would cost her, not a loss." },
       why: "TERP = (3 x $3.20 + $2.00) ÷ 4 = $2.90. Her 3,000 shares fall from $9,600 to $8,700, a fall of $900, equal to her 1,000 rights x $0.90.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1c-04", o: "e1c", type: "num", marks: 2, diff: 2,
@@ -713,7 +713,7 @@
         "Issue price = $5.2m ÷ 2m = $2.60."
       ],
       why: "The issue must raise the net amount needed plus the issue costs, spread over the new shares the ratio gives.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1c-05", o: "e1c", type: "mc", marks: 2, diff: 3,
@@ -722,7 +722,7 @@
       answer: 1,
       wrong: { 0: "This is the plain TERP, ignoring the project's NPV.", 2: "This adds the NPV to the old value but ignores the new shares and cash.", 3: "This ignores the $16m of cash raised." },
       why: "New shares 5m raise $16m. Value after = $80m + $16m + $5m NPV = $101m, over 25m shares = $4.04.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1c-06", o: "e1c", type: "num", marks: 2, diff: 3,
@@ -733,7 +733,7 @@
         "$5.60 x 3 = $16.80, so issue price = $16.80 - $12.00 = $4.80."
       ],
       why: "Work the TERP formula backwards: three shares after the issue are worth the two old shares plus the cash paid for the new one.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1c-07", o: "e1c", type: "mr", marks: 2, diff: 2,
@@ -748,7 +748,7 @@
       answer: [0, 2],
       wrong: { 1: "This describes a rights issue.", 3: "A placing issues new shares; an introduction does not.", 4: "Existing holders not in the placing are diluted." },
       why: "A placing sells new shares to chosen, usually institutional, investors: quick and cheap, but it dilutes others' holdings.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1c-08", o: "e1c", type: "mc", marks: 2, diff: 1,
@@ -757,7 +757,7 @@
       answer: 1,
       wrong: { 0: "A dividend right is about income, not new issues.", 2: "A floating charge is a lender's security.", 3: "A conversion right belongs to holders of convertibles." },
       why: "Pre-emption rights require new shares to be offered to existing holders pro rata first, which is why listed firms raise equity by rights issues.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1c-09", o: "e1c", type: "match", marks: 2, diff: 2,
@@ -771,7 +771,7 @@
       cols: ["Rights issue", "Placing", "Initial public offering", "Introduction"],
       answer: [3, 2, 1, 0],
       why: "An introduction raises no cash; an initial public offering sells to the public on listing; a placing goes to chosen investors; a rights issue goes to existing holders.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1c-10", o: "e1c", type: "mc", marks: 2, diff: 2,
@@ -785,7 +785,7 @@
       answer: 3,
       wrong: { 0: "Compliance with listing rules is a real cost of a listing.", 1: "Freely traded shares can be bought by a bidder.", 2: "Analysts and investors watch each set of results." },
       why: "A listing makes it easier, not harder, to raise new equity, because the shares have a market and a known price.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1c-11", o: "e1c", type: "mr", marks: 2, diff: 2,
@@ -800,7 +800,7 @@
       answer: [0, 2],
       wrong: { 1: "Selling shares to the public dilutes the family's control.", 3: "Listed companies must publish more, not less.", 4: "Public shareholders usually expect dividends." },
       why: "Listing opens the market for new equity and gives owners a way to realise part of their investment.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1c-12", o: "e1c", type: "mc", marks: 2, diff: 2,
@@ -809,7 +809,7 @@
       answer: 0,
       wrong: { 1: "A scrip issue gives free shares and raises no cash.", 2: "An introduction lists existing shares and raises no cash.", 3: "A special dividend pays cash out." },
       why: "Underwriters agree, for a fee, to buy any shares not taken up, so the company is sure of the cash. A deeper discount is the other way to reduce the risk.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1c-13", o: "e1c", type: "mc", marks: 2, diff: 3,
@@ -818,7 +818,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: a lower price per share needs more shares for the same cash.", 1: "Statement 1 is also correct: the fall to TERP is offset by the value of the rights.", 3: "Both statements are correct." },
       why: "The price falls to TERP but each right is worth TERP less the issue price, so acting keeps wealth intact; a lower issue price needs more shares.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1c-14", o: "e1c", type: "mc", marks: 2, diff: 2,
@@ -827,7 +827,7 @@
       answer: 0,
       wrong: { 1: "This ignores the issue costs, which must be raised as well.", 2: "This deducts the issue costs from the amount needed instead of adding them.", 3: "This uses the market price of $3.00 instead of the issue price." },
       why: "Gross proceeds = $12m + $0.48m = $12.48m; at $2.40 a share, 12.48 ÷ 2.40 = 5.2 million shares (about 1 for 3.85).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1c-15", o: "e1c", type: "mc", marks: 2, diff: 1,
@@ -841,7 +841,7 @@
       answer: 1,
       wrong: { 0: "That is the issue price, set below the market price.", 2: "That is the cum-rights market price.", 3: "Underwriters buy at the issue price." },
       why: "TERP is the expected price once shares go ex rights: the value of the old shares plus the new cash, over the larger number of shares.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // e1d: Islamic finance
@@ -857,7 +857,7 @@
       answer: 2,
       wrong: { 0: "Profit sharing is how mudaraba and musharaka earn, which is allowed.", 1: "Excessive uncertainty is gharar.", 3: "A mark-up on a real sale is murabaha, which is allowed." },
       why: "Riba is a return for the use of money regardless of how the venture performs; Islamic finance forbids it, as money must not earn money by itself.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1d-02", o: "e1d", type: "match", marks: 2, diff: 2,
@@ -866,7 +866,7 @@
       cols: ["Lease", "Trade credit", "Equity", "Bond"],
       answer: [1, 0, 2, 3],
       why: "Murabaha is a sale on deferred terms (trade credit); ijara a rental (lease); mudaraba profit-sharing with the capital provider bearing losses (equity); sukuk tradeable certificates of asset ownership (bond).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1d-03", o: "e1d", type: "mc", marks: 2, diff: 2,
@@ -875,7 +875,7 @@
       answer: 1,
       wrong: { 0: "In ijara the bank keeps ownership and rents the asset.", 2: "Mudaraba is a profit-sharing venture, not a sale.", 3: "Musharaka is a partnership in which all parties give capital." },
       why: "Murabaha: the bank buys the asset and sells it on at cost plus a mark-up agreed at the start, paid later.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1d-04", o: "e1d", type: "mc", marks: 2, diff: 2,
@@ -884,7 +884,7 @@
       answer: 2,
       wrong: { 0: "Sukuk are certificates of asset ownership held by investors.", 1: "Musharaka is a partnership with shared capital.", 3: "In murabaha the bank sells the asset to the client for a deferred price; here Razeva pays rent for its use." },
       why: "Ijara is the Islamic lease: the financier buys the asset and earns rentals from the client for its use.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1d-05", o: "e1d", type: "mc", marks: 2, diff: 3,
@@ -898,7 +898,7 @@
       answer: 2,
       wrong: { 0: "Equal sharing is not the rule; losses follow capital, and only Fatima gave capital.", 1: "The manager does not bear financial losses unless he was negligent.", 3: "Profits follow the agreed ratio; losses do not." },
       why: "In mudaraba the capital provider (rab al mal) bears financial losses; the manager (mudarib) gives up only the reward for his work.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1d-06", o: "e1d", type: "mc", marks: 2, diff: 2,
@@ -907,7 +907,7 @@
       answer: 1,
       wrong: { 0: "The agreed ratio applies to profits; losses follow capital.", 2: "Both partners gave capital, so both bear losses.", 3: "Both partners gave capital, so both bear losses." },
       why: "In musharaka profits are shared in the ratio agreed, but losses are shared in proportion to the capital each partner contributed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1d-07", o: "e1d", type: "mr", marks: 2, diff: 1,
@@ -922,7 +922,7 @@
       answer: [0, 2],
       wrong: { 1: "A fixed return regardless of outcome is riba.", 3: "Gambling is forbidden (haram), so it cannot be financed.", 4: "Profit-sharing contracts such as mudaraba have returns that depend on results." },
       why: "Islamic finance forbids riba and gharar, and money may be used only for activities allowed by Sharia.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1d-08", o: "e1d", type: "mc", marks: 2, diff: 2,
@@ -936,7 +936,7 @@
       answer: 1,
       wrong: { 0: "Fixed interest would be riba.", 2: "A right to buy shares is a warrant.", 3: "Sukuk are backed by owning an asset, not a loan." },
       why: "Sukuk give holders a share in an asset or project, such as rentals from property, and with it a share of the asset's risks.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1d-09", o: "e1d", type: "mc", marks: 2, diff: 3,
@@ -945,7 +945,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: raising the mark-up for time would be riba.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: the mark-up is fixed at the start." },
       why: "The mark-up is fixed when the sale is agreed. It cannot grow with time, since that would be a return on money; any late-payment charge is usually given to charity.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1d-10", o: "e1d", type: "match", marks: 2, diff: 2,
@@ -959,7 +959,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Ijara is a lease: the financier owns the asset and bears major maintenance and insurance, while day-to-day upkeep falls on the user; rentals can be fixed or variable.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1d-11", o: "e1d", type: "mc", marks: 2, diff: 2,
@@ -968,7 +968,7 @@
       answer: 1,
       wrong: { 0: "Riba is interest; nothing here is a return on lending.", 2: "Ijara is a type of contract, not the principle at stake.", 3: "Mudaraba is a type of contract, not the principle at stake." },
       why: "Gharar is excessive uncertainty or ambiguity in a contract; Islamic finance requires clear terms on what is traded and when.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1d-12", o: "e1d", type: "mc", marks: 2, diff: 2,
@@ -982,7 +982,7 @@
       answer: 3,
       wrong: { 0: "A mark-up on a sale is the return in murabaha.", 1: "Rentals are the return in ijara and many sukuk.", 2: "Profit shares are the return in mudaraba and musharaka." },
       why: "A fixed return on money lent is riba. Islamic returns come from trade, rentals or shared profits linked to real assets.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1d-13", o: "e1d", type: "mc", marks: 2, diff: 2,
@@ -996,7 +996,7 @@
       answer: 1,
       wrong: { 0: "In mudaraba only one party gives capital and the other manages.", 2: "Ijara is a rental, with no profit sharing.", 3: "Murabaha is a sale at a mark-up, with no profit sharing." },
       why: "Both parties give capital and may both manage: musharaka, a joint venture like venture capital, with losses shared in proportion to capital.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1d-14", o: "e1d", type: "mc", marks: 2, diff: 1,
@@ -1010,7 +1010,7 @@
       answer: 1,
       wrong: { 0: "The reason is ethical, not the level of profit.", 2: "Islamic banks finance businesses as well as people.", 3: "Islamic banks do not offer interest-bearing loans." },
       why: "Islamic finance may only support activities allowed by Sharia; gambling, alcohol and similar activities are haram.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1d-15", o: "e1d", type: "mc", marks: 2, diff: 3,
@@ -1024,7 +1024,7 @@
       answer: 0,
       wrong: { 1: "Sukuk, ijara and musharaka can all be long-term.", 2: "Islamic finance is used by companies and investors in many countries.", 3: "Returns depend on the asset or venture; they are not always lower." },
       why: "Islamic finance links the financier's return to trade, ownership or a share in the venture's results, so the financier shares risk instead of earning interest.",
-      rev: []
+      rev: ['solve', 'fact']
     },
 
     // e1e: internal finance and dividend policy
@@ -1035,7 +1035,7 @@
       answer: 1,
       wrong: { 0: "This ignores the $1.5m of the projects funded by debt.", 2: "This is the equity the projects need, not what is left over.", 3: "Paying out all earnings would leave the projects unfunded." },
       why: "Equity needed = $6m x 75% = $4.5m. The residual left for dividends = $8m - $4.5m = $3.5m.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1e-02", o: "e1e", type: "num", marks: 2, diff: 1,
@@ -1046,7 +1046,7 @@
         "Dividend per share = $2.4m ÷ 20m = $0.12 = 12 cents."
       ],
       why: "A constant payout ratio pays the same share of each year's earnings, so the dividend moves with earnings.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1e-03", o: "e1e", type: "num", marks: 2, diff: 3,
@@ -1059,7 +1059,7 @@
         "EPS = $11.64m ÷ 54m = 21.56 cents (up from 20 cents)."
       ],
       why: "A buyback cuts the number of shares, raising EPS, but the cash used no longer earns income, which must come off earnings.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1e-04", o: "e1e", type: "mc", marks: 2, diff: 2,
@@ -1068,7 +1068,7 @@
       answer: 2,
       wrong: { 0: "This is her cash dividend in dollars, not a number of shares.", 1: "This values the dividend at 16 cents a share instead of 20 cents.", 3: "This divides her shares by the $4.00 price, leaving out the dividend per share." },
       why: "Cash dividend = 3,000 x $0.20 = $600; at $4.00 a share, $600 ÷ $4.00 = 150 new shares.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1e-05", o: "e1e", type: "mc", marks: 2, diff: 3,
@@ -1078,7 +1078,7 @@
       answer: 0,
       wrong: { 1: "This adds the revaluation surplus, which is unrealised.", 2: "This adds share premium, which is not distributable.", 3: "This is total equity, most of which is capital." },
       why: "Dividends may be paid only from accumulated realised profits less accumulated realised losses: here the retained earnings of $4.2m.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1e-06", o: "e1e", type: "mc", marks: 2, diff: 2,
@@ -1092,7 +1092,7 @@
       answer: 1,
       wrong: { 0: "M&M assume investors are indifferent between dividends and gains.", 2: "A perfect market has no taxes.", 3: "M&M do not assume full payout; the point is that payout does not matter." },
       why: "In a perfect market the firm's value comes from its investments. A shareholder wanting cash can sell shares (home-made dividends) at no cost.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1e-07", o: "e1e", type: "mr", marks: 2, diff: 2,
@@ -1107,7 +1107,7 @@
       answer: [0, 1],
       wrong: { 2: "A high share price does not limit what may be paid.", 3: "Low tax on dividends would make shareholders more willing to receive them.", 4: "Strong demand supports, rather than limits, a higher dividend." },
       why: "Covenants can set a legal ceiling on dividends, and dividends need cash: a profitable firm may lack the liquidity to pay.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1e-08", o: "e1e", type: "mc", marks: 2, diff: 2,
@@ -1116,7 +1116,7 @@
       answer: 1,
       wrong: { 0: "The clientele effect is about investors choosing firms by policy; it does not explain an immediate fall on news.", 2: "Irrelevance predicts no effect on value.", 3: "The residual theory suggests the cut is sensible, not that the price should fall." },
       why: "Investors take dividend changes as news from managers about future earnings; a surprise cut is read as bad news, whatever the reason.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1e-09", o: "e1e", type: "mc", marks: 2, diff: 2,
@@ -1125,7 +1125,7 @@
       answer: 1,
       wrong: { 0: "Signalling is about the news in a change, not who holds the shares.", 2: "Home-made dividends mean selling shares for income; here investors switch companies.", 3: "No shares are given in place of a dividend." },
       why: "Investors pick companies whose dividend policy suits them; a change in policy changes the clientele, with costs for those who switch.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1e-10", o: "e1e", type: "match", marks: 2, diff: 2,
@@ -1138,7 +1138,7 @@
       cols: ["Scrip dividend", "Share buyback", "Special dividend"],
       answer: [2, 0, 1],
       why: "A special dividend returns surplus cash once; a scrip dividend keeps cash by paying in shares; a buyback returns cash and reduces the number of shares.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1e-11", o: "e1e", type: "mc", marks: 2, diff: 2,
@@ -1147,7 +1147,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: shareholders give up dividends and expect the cost of equity.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: no shares are issued, so there are no issue costs." },
       why: "Retained earnings avoid issue costs and changes in control, but they have an opportunity cost: the return shareholders require, the cost of equity.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1e-12", o: "e1e", type: "num", marks: 2, diff: 2,
@@ -1159,7 +1159,7 @@
         "Retained earnings = $14m - $8.4m = $5.6m."
       ],
       why: "With a steadily growing dividend the payout is set first, so retained earnings, the internal finance left for investment, take up every swing in earnings.",
-      rev: []
+      rev: ['fact']
     },
     {
       id: "e1e-13", o: "e1e", type: "mc", marks: 2, diff: 2,
@@ -1173,7 +1173,7 @@
       answer: 2,
       wrong: { 0: "The residual theory pays out only what investment leaves.", 1: "Irrelevance says payout does not affect value.", 3: "The clientele effect is about investors choosing firms that suit them." },
       why: "The traditional view holds that cash now is more certain than future gains, so investors pay more for shares with higher dividends.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1e-14", o: "e1e", type: "num", marks: 2, diff: 1,
@@ -1184,7 +1184,7 @@
         "Dividend cover = 30 ÷ 12 = 2.5 times (or $9m ÷ $3.6m)."
       ],
       why: "Dividend cover = earnings ÷ dividends: how many times the dividend could be paid from the year's earnings; its inverse is the payout ratio.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1e-15", o: "e1e", type: "mc", marks: 2, diff: 2,
@@ -1198,7 +1198,7 @@
       answer: 3,
       wrong: { 0: "Returning surplus cash is the main reason for a buyback.", 1: "Fewer shares usually means a higher EPS.", 2: "Less equity raises gearing." },
       why: "A buyback pays cash out of the company; it reduces, not increases, the cash available for investment.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -1214,7 +1214,7 @@
           answer: 1,
           wrong: { 0: "This keeps last year's dividend, which leaves the projects $4m short.", 2: "This divides the equity needed, not what is left, by the shares.", 3: "This pays out all earnings, leaving nothing for the projects." },
           why: "Residual = $10m - $8m = $2m; $2m ÷ 50m shares = 4 cents.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e1-01-2", type: "num", marks: 2, diff: 2,
@@ -1225,7 +1225,7 @@
             "Per share = $6m ÷ 50m = $0.12 = 12 cents."
           ],
           why: "The covenant caps dividends at 60% of profit after tax, so last year's 12 cents is the most that can be paid.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e1-01-3", type: "num", marks: 2, diff: 2,
@@ -1237,7 +1237,7 @@
             "New shares = $2.4m ÷ $2.80 = 857,142.86, so 857,143 to the nearest share."
           ],
           why: "Scrip shares = dividend given up ÷ the value set on each new share; the $2.4m stays in the company as finance.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e1-01-4", type: "match", marks: 2, diff: 2,
@@ -1251,7 +1251,7 @@
           cols: ["True", "False"],
           answer: [0, 0, 1, 1],
           why: "Retaining earnings has no issue costs, but a cut may signal bad news. Retained earnings carry the cost of equity. M&M say dividend policy does not affect value in a perfect market.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e1-01-5", type: "mr", marks: 2, diff: 2,
@@ -1266,10 +1266,10 @@
           answer: [0, 3],
           wrong: { 1: "A placing is usually quicker and cheaper.", 2: "Issuing shares needs authority from shareholders either way.", 4: "Rights issues are usually priced at a discount." },
           why: "A rights issue offers new shares pro rata to existing holders, respecting pre-emption rights and letting them keep their percentage.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   cr: [
@@ -1296,7 +1296,7 @@
             "Market capitalisation = 30m x $4.44 = $133.2m (= $115.2m + $18m)."
           ],
           why: "TERP spreads the value of the old shares plus the new cash over all the shares; each right is worth TERP less the issue price.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-e1-01-2", type: "fill", marks: 4, diff: 2, unit: "Ellis Varga",
@@ -1315,7 +1315,7 @@
             "Does nothing: shares worth 10,000 x $4.44 = $44,400; with $7,500 cash, wealth $51,900, $3,600 less."
           ],
           why: "Taking up or selling the rights keeps wealth unchanged; letting them lapse loses their value as the share price falls to TERP.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-e1-01-3", type: "write", marks: 4, diff: 2,
@@ -1329,7 +1329,7 @@
             { p: "Drawback: if the share price falls below $3.00 before the offer closes the issue would fail; Tarnexa needs underwriting to be sure of the $18m, which adds to the cost.", m: 1 }
           ],
           model: "A rights issue offers the new shares to existing shareholders in proportion to their holdings, so it respects their pre-emption rights. A placing with institutions would need shareholders to vote to set those rights aside, and the founding family, with 30% of the shares, is unlikely to agree. The family has said it does not want its stake diluted: under a rights issue it keeps its 30% by taking up its rights, while a placing would dilute both the family and the pension funds. A rights issue can also be priced at a deep discount, $3.00 against a market price of $4.80, because the discount goes to the existing holders through the value of their rights; a placing at a discount would hand that value to new investors instead. The drawbacks are that a rights issue is slower, at about two months, and dearer than a placing, with underwriting fees and the cost of a full offer. Shareholders must find cash or sell their rights: the family would need 30% x $18m = $5.4m to keep its stake, and any holder who does nothing loses value. Finally, if the share price fell below $3.00 before the offer closed the issue would fail, so Tarnexa needs underwriting to be sure of the $18m.",
-          rev: []
+          rev: ['fact']
         },
         {
           id: "cr-e1-01-4", type: "write", marks: 7, diff: 2,
@@ -1348,10 +1348,10 @@
             { p: "A reasoned conclusion, for example: Option 2 if Tarnexa is confident in the factory's profits, given its EPS gain and the family's wishes; or a rights issue, or a mix, if the board puts more weight on the swings in profit and the sector's gearing.", m: 1 }
           ],
           model: "Option 2 adds interest of $18m x 7% = $1.26m, so total interest becomes $3.06m. With operating profit expected to rise to $18.5m, interest cover falls from 8.9 times now to 6.0 times, against 10.3 times under Option 1. That is still above the covenant of 4 times, but operating profit could fall only to $12.24m before the covenant was breached, and the sector's profits have swung widely with the price of steel. Gearing at book value would rise from 50% to 80%, well above the sector average of about 60%, while the rights issue would cut it to about 38% ($30m ÷ $78m). Higher gearing raises financial risk, so shareholders may require a higher return, and lenders may set tighter terms on any future borrowing. In favour of debt, it is cheaper: 7% before tax and 5.25% after tax, well below the cost of equity, and an issue of loan notes costs less than an underwritten rights issue. The effect shows in earnings per share: under Option 2 next year's EPS would be ($18.5m - $3.06m) x 0.75 ÷ 24m = 48.25 cents, against 41.75 cents under Option 1, where the earnings are shared over 30m shares; EPS is about 44.4 cents now. Debt also keeps the founding family's 30% stake intact without the family having to find more cash, which matters given its wish not to be diluted. The loan notes could also be arranged in about a month, against two months for the rights issue. Against that, the loan notes must be repaid in ten years, need security over the new factory and carry interest that must be paid even in a poor year, while dividends can be cut. On balance, if the directors are confident the new factory will deliver the extra $2.5m a year, Option 2 gives higher EPS and respects the family's wishes. If they put more weight on the swings in sector profits and on keeping gearing near the sector average, the rights issue, or a mix of the two, is the safer choice.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['fact']
     }
   ]
 };
