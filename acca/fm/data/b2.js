@@ -1234,7 +1234,7 @@
       answer: [2, 4],
       wrong: { 0: "Aggregation is a key role: banks gather small sums into loans of the size borrowers need.", 1: "Maturity transformation is a key role: savers can withdraw while the bank lends long.", 3: "Risk pooling is a key role: one default hurts the bank's large portfolio far less than it would hurt one saver." },
       why: "Intermediaries such as banks aggregate funds, transform maturities, pool risk and cut the costs of finding and checking borrowers. Setting the policy rate and issuing the currency are jobs of the central bank, not of intermediaries.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2d-15", o: "b2d", type: "mc", marks: 2, diff: 2,
@@ -1248,7 +1248,7 @@
       answer: 3,
       wrong: { 0: "This reverses the company's securities: ordinary shares carry the most risk, so investors want the highest return from them.", 1: "Government Treasury bills carry less risk than any company's debt, so they offer the lowest return.", 2: "Secured loan notes rank before preference shares for interest and on a winding up, so they are less risky and expect less." },
       why: "Expected return rises with risk. Short-term government debt is close to risk-free; secured debt is paid first and has security; preference shares rank after debt; ordinary shares rank last and have the most variable returns.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

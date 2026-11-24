@@ -514,7 +514,7 @@
       answer: 2,
       wrong: { 0: "Market share is the corporate objective, not a financial objective.", 1: "Buying producers is the corporate strategy itself, not a financial target.", 3: "Building a brand is a marketing aim within the strategy." },
       why: "A financial objective is stated in financial terms (earnings, returns, gearing) and supports the corporate objective. Growing EPS while capping gearing limits the risk of funding the acquisitions with debt.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2b-16", o: "a2b", type: "mr", marks: 2, diff: 2,
@@ -528,7 +528,7 @@
       answer: [0, 1],
       wrong: { 2: "EPS is earnings divided by the number of shares, so issuing shares lowers it: that is why the directors prefer borrowing.", 3: "EPS is easy to compare over time; that is one reason it is popular." },
       why: "EPS is an accounting, short-term measure: it can rise while long-term value falls, and it says nothing about risk. Shareholder wealth depends on future cash flows and their risk, which is why EPS growth is a weaker objective.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

@@ -1435,7 +1435,7 @@
       answer: 3,
       wrong: { 0: "This uses the accounting profit, which is after two charges that are not incremental cash flows.", 1: "This adds back depreciation but not the head office share, which is not an extra cost of the project.", 2: "This adds back the head office share but not depreciation, which is not a cash flow." },
       why: "Start from profit and add back the non-cash and non-incremental charges: $180,000 + $75,000 depreciation + $20,000 allocated head office costs = $275,000. The machine's cost is the cash outflow at year 0.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1a-17", o: "d1a", type: "num", marks: 2, diff: 2,
@@ -1447,7 +1447,7 @@
         "Relevant cash flow = $96,000 + $40,000 + $30,000 = $166,000 a year."
       ],
       why: "Profit is turned into a relevant cash flow by adding back non-cash charges. Amortisation spreads a sunk cost over the project's life: the cash has already gone, so the decision cannot change it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1a-18", o: "d1a", type: "mr", marks: 2, diff: 2,
@@ -1461,7 +1461,7 @@
       answer: [0, 2],
       wrong: { 1: "Financing flows are left out altogether: the cost of finance is in the discount rate.", 3: "Wages and power are extra cash costs caused by the depot, so they stay in." },
       why: "Depreciation is not cash; interest is a financing cost already in the discount rate; and the existing salaries do not change. Adding back these three charges leaves only the incremental cash flows.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1a-19", o: "d1a", type: "match", marks: 2, diff: 2,
@@ -1475,7 +1475,7 @@
       cols: ["Yes", "No"],
       answer: [1, 1, 1, 1],
       why: "None is a relevant cash flow. The survey is sunk; depreciation is not cash; interest is a financing cost, allowed for in the discount rate; and the allocated rent does not change. Only future, incremental cash flows go in an NPV.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1c-16", o: "d1c", type: "num", marks: 2, diff: 2,
@@ -1488,7 +1488,7 @@
         "ROCE = $80,000 ÷ $280,000 = 28.57%, which is 28.6%."
       ],
       why: "ROCE uses accounting profit, after depreciation, not cash flow. The average investment includes the scrap value: (initial cost + scrap) ÷ 2.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1d-16", o: "d1d", type: "mc", marks: 2, diff: 2,
@@ -1502,7 +1502,7 @@
       answer: 2,
       wrong: { 0: "The function discounts its first cell by one year, so the outlay would be discounted as if paid at year 1.", 1: "Dividing discounts everything by a further year; the error is that every flow is already a year too late.", 3: "Changing the rate does not fix the timing; it gives a different and wrong NPV." },
       why: "A spreadsheet's NPV function discounts the first value in its range by one year. So it is applied to the flows from year 1 onwards, and the year 0 flow, which has a factor of 1, is added outside the function.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

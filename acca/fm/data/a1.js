@@ -491,7 +491,7 @@
       answer: [1, 2],
       wrong: { 0: "The investment decision, buying the rival chain, was taken last month, not at this week's meeting.", 3: "Nothing at the meeting concerned inventory, receivables, payables or cash; and working capital is not one of the three main decisions." },
       why: "Choosing loan notes over shares is a financing decision; setting the dividend, and so how much of earnings is retained, is the dividend decision. The investment decision had already been made.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1b-16", o: "a1b", type: "mc", marks: 2, diff: 2,
@@ -500,7 +500,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: financial management looks forward, to decisions about investment, finance and dividends.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: the loan decision needs published figures (gearing, covenants) and internal forecasts (costs, cash flows)." },
       why: "Financial management uses the outputs of financial accounting (reported results and position) and management accounting (costs, budgets, forecasts) to make forward-looking decisions; it is not about recording the past.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

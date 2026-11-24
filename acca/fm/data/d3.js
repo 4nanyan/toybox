@@ -1012,7 +1012,7 @@
       answer: 1,
       wrong: { 0: "This divides by the PV of sales revenue: that is the sensitivity to selling price, since a lower price does not cut variable costs.", 2: "This is the sensitivity to fixed costs ($84,000 ÷ $210,000).", 3: "This is the sensitivity to the initial investment ($84,000 ÷ $406,000)." },
       why: "A fall in volume cuts revenue and variable costs together, so it acts on the PV of contribution: $1,400,000 - $700,000 = $700,000. Sensitivity = NPV ÷ PV of contribution = $84,000 ÷ $700,000 = 12.0%.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

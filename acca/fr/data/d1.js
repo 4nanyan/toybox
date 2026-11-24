@@ -959,6 +959,111 @@
           rev: ['solve', 'fact'] }
       ],
       rev: ['solve', 'fact']
+    },
+    {
+      id: "cr-d1-04", area: "d", o: ["d1a", "d1b", "d1d"],
+      scenario: "Wrenfold Co, a manufacturer, is preparing its financial statements for the year ended 31 March 20X7. Its trial balance extract is below ($'000). Notes: (1) On 25 March 20X7 a customer paid $800,000 for goods to be delivered in April 20X7; the receipt was credited to revenue. (2) Plant is depreciated at 15% a year on the reducing balance, charged to cost of sales. The land is not depreciated. (3) On 1 April 20X6 Wrenfold leased a machine for five years, paying $1,252,000 a year in arrears on 31 March. The present value of the payments at the rate implicit in the lease, 8%, was $5,000,000. The payment on 31 March 20X7 was debited to a suspense account; nothing else has been recorded. The right-of-use asset is depreciated over the five years, charged to cost of sales. (4) Cost of sales already includes closing inventory at cost. Items costing $600,000 can now be sold for only $450,000, with selling costs of $30,000. (5) The 6% loan notes were issued at par several years ago and are redeemable at par; the year's interest has been paid. (6) Income tax for the year is estimated at $2,150,000; the debit on the income tax account is last year's under-provision. The deferred tax liability needs to be $1,750,000 at 31 March 20X7. (7) At 1 April 20X6 the equity share capital ($1 shares) was $12,000,000 and share premium $3,000,000. On 1 May 20X6 Wrenfold made a 1 for 12 bonus issue from share premium, and on 1 October 20X6 a rights issue for cash; the trial balance shows the balances after both. The dividend was paid in cash.",
+      table: {
+        caption: "Wrenfold Co: trial balance extract at 31 March 20X7 ($'000)",
+        head: ["Account", "Debit", "Credit"],
+        rows: [
+          ["Revenue", "", "52,400"],
+          ["Cost of sales", "31,200", ""],
+          ["Distribution costs", "4,100", ""],
+          ["Administrative expenses", "5,300", ""],
+          ["Investment income (interest on a bank deposit)", "", "240"],
+          ["Loan note interest paid", "480", ""],
+          ["Dividend paid", "1,500", ""],
+          ["Land at cost; plant at cost", "10,000; 30,000", ""],
+          ["Accumulated depreciation of plant, 1 April 20X6", "", "12,000"],
+          ["Suspense account (lease payment)", "1,252", ""],
+          ["6% loan notes", "", "8,000"],
+          ["Equity shares of $1 each; share premium", "", "15,000; 5,600"],
+          ["Retained earnings, 1 April 20X6", "", "9,800"],
+          ["Income tax; deferred tax, 1 April 20X6", "40", "1,600"]
+        ]
+      },
+      items: [
+        {
+          id: "cr-d1-04-1", type: "fill", marks: 9, diff: 3, unit: "$'000",
+          stem: "Complete the statement of profit or loss of Wrenfold Co for the year ended 31 March 20X7. Enter every figure as a positive number; the labels say which lines are deducted. Show your workings: markers give credit for a correct method on your own figures.",
+          lines: [
+            { t: "Revenue", gap: { value: 51600, dp: 0 } },
+            { t: "Cost of sales (deducted)", gap: { value: 35080, dp: 0 } },
+            { t: "Gross profit", gap: { value: 16520, dp: 0 }, total: true },
+            { t: "Distribution costs (deducted)", v: 4100 },
+            { t: "Administrative expenses (deducted)", v: 5300 },
+            { t: "Operating profit", gap: { value: 7120, dp: 0 }, total: true },
+            { t: "Investment income", v: 240 },
+            { t: "Profit before financing and income taxes", gap: { value: 7360, dp: 0 }, total: true },
+            { t: "Finance costs (deducted)", gap: { value: 880, dp: 0 } },
+            { t: "Profit before tax", gap: { value: 6480, dp: 0 }, total: true },
+            { t: "Income tax expense (deducted)", gap: { value: 2340, dp: 0 } },
+            { t: "Profit for the year", gap: { value: 4140, dp: 0 }, total: true }
+          ],
+          steps: [
+            "Revenue: the $800,000 is a payment in advance, a contract liability: 52,400 − 800 = 51,600.",
+            "Plant depreciation = 15% × (30,000 − 12,000) = 2,700. Right-of-use asset depreciation = 5,000 ÷ 5 = 1,000.",
+            "Inventory: net realisable value = 450 − 30 = 420 against cost 600: write-down 180.",
+            "Cost of sales = 31,200 + 2,700 + 1,000 + 180 = 35,080. Gross profit = 51,600 − 35,080 = 16,520.",
+            "Operating profit = 16,520 − 4,100 − 5,300 = 7,120. Profit before financing and income taxes = 7,120 + 240 = 7,360.",
+            "Finance costs = loan notes 6% × 8,000 = 480 + lease interest 8% × 5,000 = 400: 880. Profit before tax = 7,360 − 880 = 6,480.",
+            "Tax = 2,150 + 40 under-provision + deferred tax increase (1,750 − 1,600 =) 150 = 2,340. Profit for the year = 6,480 − 2,340 = 4,140."
+          ],
+          why: "The advance payment is not yet revenue, depreciation and the inventory write-down go to cost of sales, interest received is investing, and the lease interest joins the loan note interest in financing under IFRS 18.",
+          rev: []
+        },
+        {
+          id: "cr-d1-04-2", type: "fill", marks: 8, diff: 3, unit: "$'000",
+          stem: "Complete these sections of the statement of financial position of Wrenfold Co at 31 March 20X7. After all the notes, the profit for the year is $4,140,000.",
+          lines: [
+            { t: "Non-current assets", head: true },
+            { t: "Property, plant and equipment", gap: { value: 25300, dp: 0 } },
+            { t: "Right-of-use asset", gap: { value: 4000, dp: 0 } },
+            { t: "Equity", head: true },
+            { t: "Equity shares of $1 each", v: 15000 },
+            { t: "Share premium", v: 5600 },
+            { t: "Retained earnings", gap: { value: 12440, dp: 0 } },
+            { t: "Non-current liabilities", head: true },
+            { t: "6% loan notes", v: 8000 },
+            { t: "Lease liability", gap: { value: 3228, dp: 0 } },
+            { t: "Deferred tax", gap: { value: 1750, dp: 0 } },
+            { t: "Current liabilities (extract)", head: true },
+            { t: "Lease liability", gap: { value: 920, dp: 0 } },
+            { t: "Current tax payable", gap: { value: 2150, dp: 0 } },
+            { t: "Contract liability", gap: { value: 800, dp: 0 } }
+          ],
+          steps: [
+            "PPE = land 10,000 + plant (30,000 − 12,000 − 2,700 =) 15,300 = 25,300. Right-of-use asset = 5,000 − 1,000 = 4,000.",
+            "Retained earnings = 9,800 + 4,140 − dividend 1,500 = 12,440.",
+            "Lease liability at 31 March 20X7 = 5,000 + 400 − 1,252 = 4,148. Next year: interest 8% × 4,148 = 331.8; balance at 31 March 20X8 = 4,148 + 331.8 − 1,252 = 3,227.8, about 3,228: the non-current part.",
+            "Current part = 4,148 − 3,227.8 = 920.2, about 920.",
+            "Deferred tax = the required balance, 1,750. Current tax payable = this year’s estimate, 2,150 (the under-provision is an expense, already settled).",
+            "Contract liability = the 800 received for goods not yet delivered."
+          ],
+          why: "Assets are carried after depreciation; the lease liability is split into the capital repaid in the next 12 months and the rest; tax is the amount owed and the required deferred balance; the advance from the customer is a liability until the goods are delivered.",
+          rev: []
+        },
+        {
+          id: "cr-d1-04-3", type: "fill", marks: 3, diff: 3, unit: "$'000",
+          stem: "Complete the financing activities section of Wrenfold Co's statement of cash flows for the year ended 31 March 20X7. Wrenfold presents interest paid in financing activities.",
+          lines: [
+            { t: "Proceeds from the issue of shares", gap: { value: 5600, dp: 0 } },
+            { t: "Lease payments: capital and interest (paid)", gap: { value: 1252, dp: 0 } },
+            { t: "Interest paid on loan notes (paid)", v: 480 },
+            { t: "Dividend paid (paid)", v: 1500 },
+            { t: "Net cash from financing activities", gap: { value: 2368, dp: 0 }, total: true }
+          ],
+          steps: [
+            "Share capital and premium together rose from 12,000 + 3,000 = 15,000 to 15,000 + 5,600 = 20,600; the bonus issue moved 1,000 between them and brought in no cash, so the rights issue raised 20,600 − 15,000 = 5,600.",
+            "Lease payment = 1,252: capital 852 and interest 400, both financing for a manufacturer under IAS 7 as amended by IFRS 18.",
+            "Net cash from financing = 5,600 − 1,252 − 480 − 1,500 = 2,368."
+          ],
+          why: "Share proceeds are found from the combined movement in share capital and premium, which a bonus issue does not change. Lease payments repay a liability, so they are financing, not operating, cash flows.",
+          rev: []
+        }
+      ],
+      rev: []
     }
   ]
 };

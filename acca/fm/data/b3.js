@@ -535,7 +535,7 @@
         "Effective annual rate = (1.0024064)^(365 ÷ 21) - 1 = 4.266%, which is 4.27%. (A simple x 365 ÷ 21 would give 4.18%.)"
       ],
       why: "A repo is a secured loan: the amount received is the principal and the higher buy-back price includes the interest. The 21-day rate is compounded over the year: (1 + r)^(365 ÷ days) - 1.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-14", o: "b3b", type: "mc", marks: 2, diff: 2,
@@ -605,7 +605,7 @@
         "Annual yield = (1.021033)^(365 ÷ 182) - 1 = 4.263%, which is 4.26%."
       ],
       why: "A discount instrument pays no interest; the return is the difference between price and face value, measured against the price paid and compounded over the year: (1 + r)^(365 ÷ days) - 1.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-04", o: "b3c", type: "num", marks: 2, diff: 2,
@@ -744,7 +744,7 @@
       answer: 3,
       wrong: { 0: "This is the return for 180 days, not annualised.", 1: "This compounds the discount divided by face value instead of by the price paid.", 2: "This annualises simply, x 365 ÷ 180, ignoring compounding." },
       why: "Return = $150,000; for 180 days $150,000 ÷ $4,850,000 = 3.093%. Yield = (1.03093)^(365 ÷ 180) - 1 = 6.37%, measured against the amount invested and compounded.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-15", o: "b3c", type: "mc", marks: 2, diff: 2,
@@ -780,7 +780,7 @@
       answer: [1, 3],
       wrong: { 0: "Short-term borrowing and lending, overnight to a year, is the money markets' main function.", 2: "Bills of exchange and banker's acceptances are money market instruments for financing trade.", 4: "Forwards, FRAs and other derivatives used in the money markets help manage these risks." },
       why: "Money markets deal in funds for up to about a year: liquidity, trade finance and hedging. Long-term equity is raised in the capital markets, and 25-year home loans are long-term lending by banks as intermediaries, not money market dealing.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-17", o: "b3c", type: "mc", marks: 2, diff: 3,
@@ -789,7 +789,7 @@
       answer: 3,
       wrong: { 0: "This annualises simply, 0.9591% x 360 ÷ 90, ignoring compounding.", 1: "This compounds the discount divided by face value instead of by the price paid.", 2: "This compounds over a 365-day year, 365 ÷ 90 periods, but the market uses 360." },
       why: "Return for 90 days = $19,000 ÷ $1,981,000 = 0.9591%. With a 360-day year there are 360 ÷ 90 = 4 periods: (1.009591)^4 - 1 = 3.89%.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -818,7 +818,7 @@
             "Yield = (1.009591)^(365 ÷ 91) - 1 = 3.903%, which is 3.90%."
           ],
           why: "A Treasury bill is a discount instrument: the 91-day return is the discount divided by the price paid, compounded over the year: (1 + r)^(365 ÷ days) - 1.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b3-01-3", type: "mc", marks: 2, diff: 2,
@@ -859,7 +859,7 @@
           rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "mtq-b3-02", area: "b", o: ["b3a", "b3b", "b3c", "b2b"],
@@ -875,7 +875,7 @@
             "Effective annual yield = (1.010101)^(365 ÷ 90) - 1 = 4.160%, which is 4.16%."
           ],
           why: "A Treasury bill pays no interest: the return is the discount on the price paid. Compounding it over 365 ÷ 90 periods gives the effective annual yield; a simple x 365 ÷ 90 would give 4.10%.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b3-02-2", type: "mc", marks: 2, diff: 1,
@@ -884,7 +884,7 @@
           answer: 1,
           wrong: { 0: "This uses 90 ÷ 360 (or three months); the rate is quoted on a 365-day year.", 2: "This is a full year's interest, not 90 days'.", 3: "This compounds the quoted rate, (1.044)^(90 ÷ 365); a quoted simple rate is applied simply." },
           why: "A CD pays simple interest at its quoted rate for the days held: $5,000,000 x 0.044 x 90 ÷ 365 = $54,247.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b3-02-3", type: "mr", marks: 2, diff: 2,
@@ -900,7 +900,7 @@
           answer: [0, 2, 4],
           wrong: { 1: "Commercial paper is a discount instrument; it pays no coupon.", 3: "Both are 90-day instruments.", 5: "Nothing says the paper is guaranteed; a bank guarantee would lower the yield, not raise it." },
           why: "Investors demand more for the default risk of an unsecured company and for poorer liquidity than government bills, which are close to risk-free. Even an A-rated issuer pays a premium.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b3-02-4", type: "match", marks: 2, diff: 2,
@@ -914,7 +914,7 @@
           cols: ["Central bank", "Commercial banks"],
           answer: [0, 1, 0, 1],
           why: "The central bank sets the policy rate and is lender of last resort. Commercial banks raise funds with CDs and act as intermediaries, pooling deposits into loans.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b3-02-5", type: "num", marks: 2, diff: 3,
@@ -926,10 +926,10 @@
             "Effective annual return = (1.0032129)^12 - 1 = 3.924%, which is 3.92%."
           ],
           why: "In a repo the buyer of the securities is in effect lending cash, secured on them. The return for 30 days is compounded over the year the market uses: 360 days here, as the case states.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };

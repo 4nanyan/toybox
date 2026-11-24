@@ -500,7 +500,7 @@
       answer: 0,
       wrong: { 1: "A surplus is a means to an end for a charity; its purpose is the service it gives.", 2: "Reserves are a constraint (six months' costs), not the goal; hoarding funds would cut care.", 3: "Donors and the grant-giver are not owners seeking a return." },
       why: "A not-for-profit body exists to provide a service. Its main objective is to give the best service it can with the funds available (value for money); financial objectives, such as keeping reserves, are constraints that support it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4b-16", o: "a4b", type: "match", marks: 2, diff: 2,
@@ -514,7 +514,7 @@
       cols: ["Economy", "Efficiency", "Effectiveness"],
       answer: [0, 1, 2, 1],
       why: "Economy is buying inputs at the lowest cost for the quality (chemicals). Efficiency relates outputs to inputs (cost per swim, staff hours per visit). Effectiveness is how far the objective is met (children who can swim).",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

@@ -728,7 +728,7 @@
       answer: 1,
       wrong: { 0: "Tax is paid one year in arrears, so the saving from the year 1 allowance arises in year 2.", 2: "This is the saving from the usual 25% allowance ($400,000 x 25% = $100,000, x 25% tax); the 100% allowance gives the whole cost.", 3: "The allowance is $400,000, but the cash saved is the allowance x 25%." },
       why: "A 100% first-year allowance gives the whole cost as an allowance in the first year: $400,000 x 25% = $100,000 of tax saved, received one year later, in year 2. No further allowances arise in later years.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2b-17", o: "d2b", type: "mc", marks: 2, diff: 3,
@@ -742,7 +742,7 @@
       answer: 3,
       wrong: { 0: "Proceeds above the tax written-down value give a balancing charge, which is taxed, not an allowance.", 1: "The written-down value is nil, so the $30,000 of proceeds is a balancing charge.", 2: "The balancing charge is $30,000; the tax on it is 25% of that." },
       why: "After a 100% allowance the tax written-down value is nil. Proceeds of $30,000 give a balancing charge of $30,000, taxed at 25%: $7,500 payable in year 5. Allowances over the life still equal cost less proceeds, $210,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2b-18", o: "d2b", type: "match", marks: 2, diff: 2,
@@ -756,7 +756,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 0, 0],
       why: "All are true. Year 1 allowance $40,000, year 2 25% x $120,000 = $30,000. Arrears move each saving a year later, so the last falls in year 5. Allowances plus the balancing allowance equal cost less proceeds: $140,000.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -841,7 +841,7 @@
           answer: 3,
           wrong: { 0: "This is the forecast profit, after two charges that are not incremental cash flows.", 1: "This adds back depreciation but not the head office charge, which does not change in total.", 2: "This adds back the head office charge but not depreciation, which is not cash." },
           why: "Profit $70,000 + depreciation $180,000 + head office charge $30,000 = $280,000, the same as revenue less cash operating costs ($500,000 - $220,000).",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d2-02-2", type: "mc", marks: 2, diff: 2,
@@ -855,7 +855,7 @@
           answer: 1,
           wrong: { 0: "Tax is paid one year in arrears, so the saving from the year 1 allowance comes in year 2.", 2: "This is the saving from the usual 25% allowance ($150,000 x 25%); the scheme allows the whole cost.", 3: "This is the allowance itself; the cash saved is the allowance x 25%." },
           why: "The whole $600,000 is allowed for year 1, saving $600,000 x 25% = $150,000 of tax, received in year 2 because tax is paid a year in arrears.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d2-02-3", type: "num", marks: 2, diff: 3,
@@ -867,7 +867,7 @@
             "Present value = $15,000 x 0.683 = $10,245."
           ],
           why: "Proceeds above the written-down value are a balancing charge, taxed like profit; with tax a year in arrears the year 3 charge is paid in year 4 and discounted with the year 4 factor.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d2-02-4", type: "match", marks: 2, diff: 2,
@@ -881,7 +881,7 @@
           cols: ["True", "False"],
           answer: [0, 1, 0, 0],
           why: "Money flows go with the money rate and real flows with the real rate; mixing them is wrong. Fisher links the rates. Tax savings are fixed in money terms, so with tax the money approach is simpler.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d2-02-5", type: "mc", marks: 2, diff: 2,
@@ -890,10 +890,10 @@
           answer: 2,
           wrong: { 0: "This discounts the tax with the year 2 factor; paid a year in arrears, it falls in year 3.", 1: "This taxes the profit of $110,000; tax is on the operating cash flow, with allowances shown separately.", 3: "This is the PV of the cash flow after tax, not of the tax." },
           why: "Year 2 operating cash flow = $560,000 - $240,000 = $320,000. Tax = $320,000 x 25% = $80,000, paid in year 3: $80,000 x 0.751 = $60,080.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   cr: [
