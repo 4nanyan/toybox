@@ -4,7 +4,7 @@ const { open, ORIGIN } = require('./site.js');
 const PAPER = process.argv[2] || 'bt';
 (async () => { let fail = 0; for (const W of [390, 320]) {
   const { browser, page, errors } = await open({ context: { viewport: { width: W, height: 740 } } });
-  await page.goto(ORIGIN + `/toybox/acca/${PAPER}/study/?set=a1`); await page.waitForSelector('.po-hero');
+  await page.goto(ORIGIN + `/toybox/acca/${PAPER}/study/?mode=mixed`); await page.waitForSelector('.empty, .aq');
   const ids = await page.evaluate(() => { const U = document.body.dataset.paper.toUpperCase(), B = window['ACCA_' + U], D = window['ACCA_' + U + '_DATA'], out = [];
     B.areas.forEach(a => a.parts.forEach(p => p.outcomes.forEach(o => { if (D[p.id] && D[p.id].lessons[o.id]) out.push([p.id, o.id, o.ref, o.text]); }))); return out; });
   const bad = [];

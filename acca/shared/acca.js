@@ -8,7 +8,7 @@
   const E = window.AccaEngine;
   // The version of the ACCA data files: bump it with every change to acca/<paper>/data/ (the service worker keeps a
   // versioned file for good)
-  const DATA_V = '2026-11-24.7';
+  const DATA_V = '2026-11-24.8';
   // (the course id: shared/toybox.js counts the day's reviews per course)
   const GROUP = 'acca';
   // The papers in the app, in ACCA's order (path: the paper's folder under acca/)
@@ -31,12 +31,13 @@
   const put = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
 
   // Progress of a part, saved under its storage key: { mastered: [outcome ids], st: { outcome: [right, wrong] },
-  // last: { outcome: question id last asked } }. mastered is the form every Toybox part saves (shared/toybox.js
-  // and the backup read it)
+  // last: { outcome: question id last asked }, pre: { outcome: 1 once its try before the lesson was shown } }.
+  // mastered is the form every Toybox part saves (shared/toybox.js and the backup read it)
   function progress(key) {
     const v = get(key);
     const o = v && typeof v === 'object' ? v : {};
-    return { mastered: Array.isArray(o.mastered) ? o.mastered.filter(x => typeof x === 'string') : [], st: o.st && typeof o.st === 'object' ? o.st : {}, last: o.last && typeof o.last === 'object' ? o.last : {} };
+    return { mastered: Array.isArray(o.mastered) ? o.mastered.filter(x => typeof x === 'string') : [], st: o.st && typeof o.st === 'object' ? o.st : {}, last: o.last && typeof o.last === 'object' ? o.last : {},
+      pre: o.pre && typeof o.pre === 'object' ? o.pre : {} };
   }
   const saveProgress = (key, p) => put(key, p);
 
@@ -173,5 +174,27 @@
     else { delete p[paper]; skip = skip.filter(x => x !== prefix); }
     put(PASSED, p); put(SKIP, skip);
   }
-  window.Acca = { crMarksOf, examMarksOf, secName, passed, setPassed, gloss, sound, DATA_V, GROUP, PAPERS, PAPER, isPaper, isMine, isBt, get, put, progress, saveProgress, bank, mockWeight, mockPlan, mocks, addMock, replaceLastMock, MOCKS, RUN };
+  // Questions to come back to, kept on this device: { question id: [day, flag] }. flag 2: wrong although the learner
+  // said "Sure" (asked first: an error made with confidence is the one most worth correcting, the hypercorrection
+  // effect, Butterfield and Metcalfe 2001), 1: wrong (not sure, not known, or in a mock), 0: right but not sure. A
+  // question leaves the list when it is answered right and sure on a later day than the one written here (a gap of
+  // a day or more between the miss and the second success: spaced retrieval, Dunlosky et al. 2013). At most 400
+  // are kept, the oldest dropped first
+  const MISSED = `acca-${PAPER}-missed-v1`, CONF = `acca-${PAPER}-conf-v1`;
+  const today = () => { const d = new Date(); return new Date(d.getTime() - d.getTimezoneOffset() * 6e4).toISOString().slice(0, 10); };
+  const missed = () => { const v = get(MISSED); return v && typeof v === 'object' && !Array.isArray(v) ? v : {}; };
+  function miss(qid, flag) {
+    const m = missed(), was = Array.isArray(m[qid]) ? m[qid][1] || 0 : 0;
+    m[qid] = [today(), Math.max(flag, was)];
+    const ids = Object.keys(m);
+    if (ids.length > 400) ids.sort((x, y) => (m[x][0] < m[y][0] ? -1 : 1)).slice(0, ids.length - 400).forEach(id => delete m[id]);
+    put(MISSED, m);
+  }
+  function unmiss(qid) { const m = missed(); if (Array.isArray(m[qid]) && m[qid][0] < today()) { delete m[qid]; put(MISSED, m); return true; } return false; }
+  function dropMissed(ids) { const m = missed(); ids.forEach(id => delete m[id]); put(MISSED, m); }
+  // How sure, how right: [sure and right, sure and wrong, not sure and right, not sure and wrong], for the learner's
+  // own calibration shown on the paper's page
+  const conf = () => { const v = get(CONF); return Array.isArray(v) && v.length === 4 && v.every(n => Number.isFinite(n)) ? v : [0, 0, 0, 0]; };
+  function addConf(sure, ok) { const c = conf(); c[(sure ? 0 : 2) + (ok ? 0 : 1)]++; put(CONF, c); }
+  window.Acca = { today, missed, miss, unmiss, dropMissed, conf, addConf, crMarksOf, examMarksOf, secName, passed, setPassed, gloss, sound, DATA_V, GROUP, PAPERS, PAPER, isPaper, isMine, isBt, get, put, progress, saveProgress, bank, mockWeight, mockPlan, mocks, addMock, replaceLastMock, MOCKS, RUN };
 })();

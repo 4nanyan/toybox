@@ -78,7 +78,10 @@ This repository is public. Never put personal or sensitive information in it:
   (`?mode=review`), group `acca`, because review/ cannot ask its kinds of question; the course's `reviewHref` is
   acca/review/, which goes to the paper with items due. Lessons are decks of cards (acca/shared/lesson.js: big idea,
   points, a picture drawn in the page, flip-card terms, a stepped example, traps, a quick check); questions may carry a
-  table or a chart drawn from data; MA's, PM's and FM's pages offer the exam's formulae and tables and TX's its tax rates (acca/shared/formulae.js). The study
+  table or a chart drawn from data; MA's, PM's and FM's pages offer the exam's formulae and tables and TX's its tax rates (acca/shared/formulae.js). Practice
+  (acca/shared/study.js) follows the research on learning named in ROADMAP.md ("How ACCA practice teaches"): a try before
+  each lesson, answers given as Sure / Not sure / I don't know, misses that come back (keys `acca-<paper>-missed-v1`,
+  `acca-<paper>-conf-v1`); keep these when changing the study page. The study
   pages mark the paper's terms; a tap shows a plain-English definition (acca/shared/gloss.js, data/glossary.js, built
   by acca/tools/build_glossary.js; FORMAT.md "Glossary"); the mock has no such help, like the exam. All
   content is original, written from the syllabus topics: ACCA forbids reproducing its questions and materials, so

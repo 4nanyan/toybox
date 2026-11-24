@@ -74,3 +74,10 @@
 .ap-today.done .ap-today-bar i { background: var(--good); }
 .ap-today em { font-style: normal; font-size: 13px; color: var(--text-2); }
 .ap-pass { display: block; margin-top: 10px; font-size: 13px; color: var(--text-2); }
+/* Mistakes to fix: one row under the three practice buttons, there only while questions wait */
+.ap-fix { display: flex; align-items: center; gap: 10px; margin-top: 8px; padding: 12px 14px; border-radius: 16px; background: var(--surface); box-shadow: var(--shadow-1); color: var(--text); text-decoration: none; font-size: 14px; }
+.ap-fix:active { transform: scale(0.99); }
+.ap-fix b { font-weight: 700; }
+.ap-fix em { margin-left: auto; font-style: normal; font-size: 13px; color: var(--text-2); }
+.ap-fix.hot em { color: var(--bad); font-weight: 700; }
+.ap-fix u { text-decoration: none; min-width: 26px; height: 26px; padding: 0 7px; border-radius: 13px; display: grid; place-items: center; font-size: 13px; font-weight: 800; background: rgba(var(--bad-rgb), 0.1); color: var(--bad); }

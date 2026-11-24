@@ -37,6 +37,10 @@ As of 2026-11-22 (UTC):
   year 2025/26, for exams from June 2026 to March 2027 and June 2027; TX's pages show the exam's tax rates and
   allowances (acca/tx/data/rates.js). A new Finance Act each year means a yearly update: rates.js, the items that use
   changed figures, and the syllabus' exclusions (checked against the 2026-27 study guide).
+- **Practice** (2026-11-24): a try before each lesson, answers given as Sure / Not sure / I don't know, misses that
+  come back (a second try, then "Mistakes to fix" from the next day), and a part loaded from its own file
+  (ROADMAP.md, "How ACCA practice teaches"). Tests: a lesson is opened by its address (`study/?set=<part>&o=<outcome>`),
+  and every part's data is on the page at `study/?mode=mixed`.
 - **Next**: the Strategic Professional papers (SBL, SBR) or AI marking of written answers.
 - **Not verified for any paper**: a real phone or Safari, and difficulty against the real exam (the owner sits
   ACCA's own specimen exam and compares).
