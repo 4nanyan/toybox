@@ -670,7 +670,7 @@
       cols: ["Current asset", "Current liability", "Not working capital"],
       answer: [1, 0, 2, 0],
       why: "Working capital is current assets (inventory, receivables, cash) less current liabilities (payables, overdraft). A loan due in five years is a non-current liability, part of long-term finance, not working capital.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-15", o: "c1b", type: "mr", marks: 2, diff: 2,
@@ -684,7 +684,7 @@
       answer: [0, 2],
       wrong: { 1: "More inventory and receivables absorb cash, so the overdraft is likely to grow, not shrink.", 3: "Longer credit and more stock tend to raise bad debts and the risk of obsolete or damaged goods." },
       why: "Higher inventory and longer credit may win sales, but they tie up cash and add holding, financing and bad debt costs. This is the conflict between liquidity and profitability that working capital management must balance.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

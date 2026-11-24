@@ -968,7 +968,7 @@
       answer: 1,
       wrong: { 0: "The conflict here is between shareholders (principals) and managers (agents), not shareholders and lenders.", 2: "Goal congruence would mean the chief executive gains only when shareholders do; here she gains while they lose.", 3: "Employees are not the issue; the deal transfers value from shareholders to the manager's interests." },
       why: "In agency theory, managers act as agents for shareholders but may follow their own aims, such as size and pay, when these differ from shareholder wealth. Rewards linked to value, and monitoring, reduce this agency problem.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3c-16", o: "a3c", type: "mc", marks: 2, diff: 2,
@@ -977,7 +977,7 @@
       answer: 0,
       wrong: { 1: "This treats the $7.5m nominal value as 7.5m shares; shares in issue = $7.5m ÷ $0.50 = 15m.", 2: "This uses profit before tax; EPS uses profit after tax.", 3: "This uses retained profit after dividends ($2.7m); EPS uses all profit for the year attributable to ordinary shareholders." },
       why: "Shares in issue = share capital ÷ nominal value = $7.5m ÷ $0.50 = 15m. EPS = profit after tax ÷ shares = $4.5m ÷ 15m = $0.30, or 30.0 cents. The share premium does not change the number of shares.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3d-16", o: "a3d", type: "mc", marks: 2, diff: 2,
@@ -986,7 +986,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: if the price falls far below $4.00 the options may become worthless and lose their effect, and directors may also take extra risk.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: an option to buy at $4.00 is worth using only if the market price is higher." },
       why: "Share options reward directors for raising the share price, linking them to shareholders. The link is not complete: options far out of the money motivate little, the general market can move the price, and options reward gains but do not penalise losses.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

@@ -772,7 +772,7 @@
       answer: [0, 1],
       wrong: { 2: "Low inflation does not guarantee full employment; policies that hold inflation down can even raise unemployment for a time.", 3: "Low inflation tends to keep a currency's value up, not weaken it; and helping exporters is not why inflation is targeted." },
       why: "High or unpredictable inflation makes future costs and prices uncertain, discourages investment, erodes savings and fixed incomes and makes exports less competitive. Low, stable inflation removes these costs, which is why it is a main target of policy.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1a-17", o: "b1a", type: "mc", marks: 2, diff: 2,
@@ -786,7 +786,7 @@
       answer: 2,
       wrong: { 0: "Higher interest rates attract foreign funds and tend to strengthen a floating currency.", 1: "A higher policy rate makes borrowing dearer, not cheaper.", 3: "Both policies are contractionary: they cut demand, which slows inflation rather than raising it." },
       why: "A higher interest rate (tight monetary policy) and higher taxes with lower spending (tight fiscal policy) both reduce demand. Spending, output and inflation slow: the price of curbing inflation is slower growth.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1b-16", o: "b1b", type: "match", marks: 2, diff: 2,
@@ -800,7 +800,7 @@
       cols: ["Yes", "No"],
       answer: [0, 0, 0, 0],
       why: "Higher rates raise floating-rate interest, the cost of capital and the cost of buying on credit at home. A stronger home currency makes exports dearer abroad. Every statement is a likely effect, so a business must plan for all of them together.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

@@ -1801,6 +1801,64 @@
         }
       ],
       rev: ["solve", "fact"]
+    },
+    {
+      id: "mtq-d2-03", area: "d", o: ["d2a", "d2b", "d2d", "d2e"],
+      scenario: "On 1 January 20X6 Ashwick Co bought 80% of the 4,000,000 $1 equity shares of Brantley Co for $9,000,000 in cash. The non-controlling interest was measured at its fair value of $2,100,000. At that date Brantley's retained earnings were $3,500,000 and its revaluation surplus $500,000, and its plant was worth $400,000 more than its carrying amount, with four years of life left. On 1 January 20X7 Brantley sold Ashwick a machine for $1,500,000; its carrying amount in Brantley's books was then $1,100,000 and its remaining useful life of four years did not change. On 1 July 20X7 Ashwick bought 25% of the equity shares of Corrin Co for $2,000,000, gaining significant influence. Corrin's profit for the year ended 31 December 20X7 was $1,200,000, earned evenly, and on 31 December 20X7 it paid a dividend of $160,000; Ashwick recorded its $40,000 share in investment income, and so in its retained earnings. Neither the goodwill on Brantley nor the investment in Corrin has been impaired. Extracts from the two companies' statements of financial position at 31 December 20X7 are below.",
+      table: { caption: "Extracts at 31 December 20X7 ($'000)", head: ["Item", "Ashwick Co", "Brantley Co"], rows: [["Equity shares of $1 each", 10000, 4000], ["Revaluation surplus", 1000, 900], ["Retained earnings", 12000, 5300]] },
+      items: [
+        {
+          id: "mtq-d2-03-1", type: "num", marks: 2, diff: 2,
+          stem: "What is the goodwill arising on the acquisition of Brantley Co? Give your answer in $'000.",
+          answer: { value: 2700, dp: 0, unit: "$'000" },
+          steps: [
+            "Net assets at acquisition = share capital 4,000 + retained earnings 3,500 + revaluation surplus 500 + plant uplift 400 = 8,400.",
+            "Goodwill = consideration 9,000 + NCI 2,100 − 8,400 = 2,700."
+          ],
+          why: "Net assets at acquisition are the subsidiary's whole equity then, including its revaluation surplus, plus fair value adjustments, with share capital counted once.",
+          rev: []
+        },
+        {
+          id: "mtq-d2-03-2", type: "mc", marks: 2, diff: 2,
+          stem: "By how much is property, plant and equipment reduced in the consolidated statement of financial position at 31 December 20X7 for the machine Brantley sold to Ashwick?",
+          options: ["$400,000", "$300,000", "$240,000", "$100,000"],
+          answer: 1,
+          wrong: { 0: "This removes the profit on transfer but not the excess depreciation charged on it since.", 2: "The asset is reduced in full; only the effect on reserves is shared with the NCI.", 3: "This is the excess depreciation, which is added back, not the unrealised profit left." },
+          why: "Profit on transfer = 1,500 − 1,100 = 400; excess depreciation for 20X7 = 400 ÷ 4 = 100; unrealised profit left in the asset = 300.",
+          rev: []
+        },
+        {
+          id: "mtq-d2-03-3", type: "num", marks: 2, diff: 3,
+          stem: "What is the non-controlling interest in the consolidated statement of financial position at 31 December 20X7? Give your answer in $'000.",
+          answer: { value: 2440, dp: 0, unit: "$'000" },
+          steps: [
+            "Brantley's post-acquisition retained earnings = 5,300 − 3,500 = 1,800; less extra depreciation on the plant uplift 400 ÷ 4 x 2 years (200) and the unrealised profit on the machine (300): 1,300.",
+            "Post-acquisition revaluation surplus = 900 − 500 = 400.",
+            "NCI = 2,100 + 20% x (1,300 + 400) = 2,100 + 340 = 2,440."
+          ],
+          why: "Brantley made the machine sale, so the unrealised profit cuts its post-acquisition profit and the NCI shares it. The NCI also takes 20% of the rise in Brantley's revaluation surplus since acquisition.",
+          rev: []
+        },
+        {
+          id: "mtq-d2-03-4", type: "mc", marks: 2, diff: 2,
+          stem: "At what amount is the investment in Corrin Co shown in the consolidated statement of financial position at 31 December 20X7?",
+          options: ["$2,260,000", "$2,150,000", "$2,300,000", "$2,110,000"],
+          answer: 3,
+          wrong: { 0: "This takes 25% of the whole year's profit; Corrin has been an associate for six months.", 1: "This leaves the dividend received in; a dividend from an associate reduces the investment.", 2: "This takes a full year's profit and ignores the dividend received." },
+          why: "Investment = cost 2,000 + 25% x 1,200 x 6/12 (150) − dividend received 40 = $2,110,000.",
+          rev: []
+        },
+        {
+          id: "mtq-d2-03-5", type: "mc", marks: 2, diff: 3,
+          stem: "What are the consolidated retained earnings at 31 December 20X7?",
+          options: ["$13,150,000", "$13,190,000", "$13,390,000", "$13,090,000"],
+          answer: 0,
+          wrong: { 1: "This leaves in the $40,000 dividend from Corrin, which the share of its profit replaces.", 2: "This leaves out the unrealised profit on the machine.", 3: "This charges the whole unrealised profit to the parent; Brantley made the sale, so the group bears 80%." },
+          why: "12,000 − dividend from Corrin 40 + share of Corrin's profit 150 + 80% x Brantley's adjusted post-acquisition retained earnings 1,300 (1,040) = $13,150,000.",
+          rev: []
+        }
+      ],
+      rev: []
     }
   ],
   cr: [
@@ -2006,6 +2064,70 @@
         }
       ],
       rev: ["solve", "fact"]
+    },
+    {
+      id: "cr-d2-04", area: "d", o: ["d2b", "d2c", "d2d", "d2e", "d2f"],
+      scenario: "On 1 April 20X7 Quillan Co bought 75% of the equity shares of Rendle Co. The non-controlling interest is measured at fair value. At the acquisition date Rendle's plant was worth $1,600,000 more than its carrying amount, with four years of life left; depreciation is charged to cost of sales. Goodwill on Rendle was impaired by $180,000 at 31 December 20X7, charged to administrative expenses. After the acquisition Rendle sold goods to Quillan for $2,000,000 at a mark-up of 25% on cost; Quillan still held 40% of them at 31 December 20X7. On 30 November 20X7 Rendle paid a dividend of $400,000. On 1 July 20X7 Quillan bought 30% of the equity shares of Sallow Co, gaining significant influence. Sallow's profit for 20X7 was $1,400,000, earned evenly, and on 31 December 20X7 it paid a dividend of $200,000. Quillan's investment income is its share of both dividends and $140,000 of interest on a bank deposit. Rendle's income and expenses arise evenly through the year. On 31 December 20X7 Quillan revalued its head office and Rendle its land, both upwards; neither had been revalued before. Rendle's revaluation is after acquisition. Ignore deferred tax.",
+      table: { caption: "Statements of profit or loss and other comprehensive income, year ended 31 December 20X7 ($'000)", head: ["Item", "Quillan Co", "Rendle Co"], rows: [["Revenue", 40000, 16000], ["Cost of sales", "(26,000)", "(9,600)"], ["Distribution costs", "(2,500)", "(800)"], ["Administrative expenses", "(3,700)", "(1,600)"], ["Operating profit", 7800, 4000], ["Investment income", 500, "-"], ["Profit before financing and income taxes", 8300, 4000], ["Finance costs", "(700)", "(200)"], ["Profit before tax", 7600, 3800], ["Income tax", "(1,800)", "(1,000)"], ["Profit for the year", 5800, 2800], ["Other comprehensive income: gain on revaluation", 1000, 600], ["Total comprehensive income", 6800, 3400]] },
+      items: [
+        {
+          id: "cr-d2-04-1", type: "fill", marks: 15, diff: 3, unit: "$'000",
+          stem: "Complete the consolidated statement of profit or loss and other comprehensive income of the Quillan group for the year ended 31 December 20X7, in the IFRS 18 layout. Enter every figure as a positive number; the labels say which lines are deducted. Show your workings: marks follow a correct method on your own figures.",
+          lines: [
+            { t: "Revenue", gap: { value: 50000, dp: 0 } },
+            { t: "Cost of sales (deducted)", gap: { value: 31660, dp: 0 } },
+            { t: "Gross profit", gap: { value: 18340, dp: 0 }, total: true },
+            { t: "Distribution costs (deducted)", gap: { value: 3100, dp: 0 } },
+            { t: "Administrative expenses (deducted)", gap: { value: 5080, dp: 0 } },
+            { t: "Operating profit", gap: { value: 10160, dp: 0 }, total: true },
+            { t: "Investment income", gap: { value: 140, dp: 0 } },
+            { t: "Share of profit of associate", gap: { value: 210, dp: 0 } },
+            { t: "Profit before financing and income taxes", gap: { value: 10510, dp: 0 }, total: true },
+            { t: "Finance costs (deducted)", gap: { value: 850, dp: 0 } },
+            { t: "Income tax (deducted)", gap: { value: 2550, dp: 0 } },
+            { t: "Profit for the year", gap: { value: 7110, dp: 0 }, total: true },
+            { t: "Other comprehensive income: gains on revaluation", gap: { value: 1600, dp: 0 } },
+            { t: "Total comprehensive income for the year", gap: { value: 8710, dp: 0 }, total: true },
+            { t: "Profit for the year attributable to", head: true },
+            { t: "Owners of Quillan Co", gap: { value: 6745, dp: 0 } },
+            { t: "Non-controlling interest", gap: { value: 365, dp: 0 } },
+            { t: "Total comprehensive income attributable to", head: true },
+            { t: "Owners of Quillan Co", gap: { value: 8195, dp: 0 } },
+            { t: "Non-controlling interest", gap: { value: 515, dp: 0 } }
+          ],
+          steps: [
+            "Rendle is consolidated for nine months (9/12), each line added in full, never scaled to 75%.",
+            "Revenue = 40,000 + 16,000 × 9/12 (12,000) − 2,000 intra-group = 50,000.",
+            "Unrealised profit = 2,000 × 40% × 25/125 = 160 (Rendle sold). Extra depreciation = 1,600 ÷ 4 × 9/12 = 300.",
+            "Cost of sales = 26,000 + 7,200 − 2,000 + 160 + 300 = 31,660; gross profit = 18,340.",
+            "Distribution = 2,500 + 600 = 3,100. Administrative = 3,700 + 1,200 + 180 impairment = 5,080. Operating profit = 18,340 − 3,100 − 5,080 = 10,160.",
+            "Investment income = 500 − dividend from Rendle (75% × 400 = 300) − dividend from Sallow (30% × 200 = 60) = 140.",
+            "Share of profit of associate = 30% × 1,400 × 6/12 = 210. Profit before financing and income taxes = 10,160 + 140 + 210 = 10,510.",
+            "Finance costs = 700 + 150 = 850; profit before tax = 9,660. Tax = 1,800 + 750 = 2,550; profit for the year = 7,110.",
+            "OCI = 1,000 + 600 (all after acquisition) = 1,600; total comprehensive income = 8,710.",
+            "Rendle's adjusted post-acquisition profit = 2,100 − 160 − 300 − 180 = 1,460; NCI share of profit = 25% × 1,460 = 365; owners = 7,110 − 365 = 6,745.",
+            "NCI share of total comprehensive income = 365 + 25% × 600 = 515; owners = 8,710 − 515 = 8,195.",
+            "Check: owners' profit = 5,800 − 300 − 60 + 75% × 1,460 + 210 = 6,745."
+          ],
+          why: "A subsidiary is added line by line from the date of control; intra-group sales, unrealised profit and dividends come out; the associate is one line in the investing category; the NCI shares Rendle's adjusted profit and its post-acquisition other comprehensive income.",
+          rev: []
+        },
+        {
+          id: "cr-d2-04-2", type: "write", marks: 5, diff: 2,
+          stem: "Quillan's finance director asks why Sallow Co's revenue and expenses are not added to the group's, and how Sallow is accounted for in the consolidated financial statements. Explain.",
+          guide: [
+            { p: "Sallow is an associate: a 30% holding gives significant influence (the power to take part in its financial and operating decisions) but not control, so it is not consolidated line by line.", m: 1 },
+            { p: "IAS 28 requires the equity method: the group's share of Sallow's results is shown as one line, share of profit of associate, in the investing category under IFRS 18.", m: 1 },
+            { p: "Only the profit since 1 July 20X7 is included, time-apportioned: 30% × $1,400,000 × 6/12 = $210,000.", m: 1 },
+            { p: "The $60,000 dividend received is not income in the group statements: it is removed from investment income, as the share of profit replaces it, and it reduces the investment.", m: 1 },
+            { p: "In the consolidated statement of financial position the investment is one line at cost plus the group's share of post-acquisition profit less dividends received, less any impairment.", m: 1 },
+            { p: "There is no non-controlling interest in an associate, and trading with it is not cancelled; only the group's share of any unrealised profit is removed.", m: 1 }
+          ],
+          model: "Sallow is not a subsidiary. Quillan's 30% holding gives it significant influence, the power to take part in Sallow's financial and operating policy decisions, but not control, so Sallow's revenue, expenses, assets and liabilities are not added line by line. Instead IAS 28 requires the equity method. In the consolidated statement of profit or loss the group's share of Sallow's profit after tax appears as a single line, share of profit of associate, in the investing category under IFRS 18. As Sallow became an associate on 1 July 20X7, only its profit since then is included: 30% of $1,400,000 for six months, $210,000. The $60,000 dividend Quillan received is not income of the group, because the share of profit already includes the profit from which it was paid; it is removed from investment income and reduces the carrying amount of the investment. In the consolidated statement of financial position the investment in associate is one line, measured at cost plus the group's share of Sallow's post-acquisition profit less dividends received and any impairment. There is no non-controlling interest in an associate, and sales to or from it are not cancelled, though the group's share of any unrealised profit on them would be removed.",
+          rev: []
+        }
+      ],
+      rev: []
     }
   ]
 };

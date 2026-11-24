@@ -1129,6 +1129,88 @@
         }
       ],
       rev: []
+    },
+    {
+      id: "mtq-c2-02", area: "c", o: ["c2a", "c2b", "c2c"],
+      scenario: "Ormsby Co sells outdoor clothing through its own stores; its year ends on 31 March. On 1 April 20X7 it issued $5,500,000 of 6% loan notes, which paid for 30% of the shares of Pennant Co, one of its suppliers, giving Ormsby significant influence, and for part of the fitting-out of six new stores. The new stores opened on 1 January 20X8, each on a ten-year lease: the leases brought right-of-use assets and lease liabilities of $6,000,000 onto the statement of financial position, and one-off pre-opening costs of $500,000 were charged in operating expenses. After a wet summer, Ormsby cleared its summer range at heavy discounts. Ormsby has no investing income other than its share of Pennant's profit. For its ratios, capital employed is equity plus the loan notes and the lease liabilities, and debt for gearing is the loan notes and the lease liabilities. At the board meeting the finance director said that the rent on the new stores was the reason the operating margin fell. Extracts from the financial statements are below.",
+      table: {
+        caption: "Ormsby Co: extracts, years ended 31 March ($'000)",
+        head: ["Item", "20X8", "20X7"],
+        rows: [
+          ["Revenue", "48,000", "40,000"],
+          ["Gross profit", "19,200", "17,200"],
+          ["Operating profit", "4,320", "4,400"],
+          ["Share of profit of associate", "480", "–"],
+          ["Profit before financing and income taxes", "4,800", "4,400"],
+          ["Finance costs", "(660)", "(210)"],
+          ["Equity", "21,000", "18,500"],
+          ["6% loan notes", "9,000", "3,500"],
+          ["Lease liabilities", "6,000", "–"]
+        ]
+      },
+      items: [
+        {
+          id: "mtq-c2-02-1", type: "num", marks: 2, diff: 2,
+          stem: "What is Ormsby's return on capital employed for the year ended 31 March 20X8? Give your answer as a percentage to one decimal place.",
+          answer: { value: 13.3, dp: 1, unit: "%" },
+          steps: [
+            "ROCE uses profit before financing and income taxes: 4,800.",
+            "Capital employed = 21,000 + 9,000 + 6,000 = 36,000.",
+            "ROCE = 4,800 ÷ 36,000 x 100 = 13.33%, or 13.3% (20X7: 4,400 ÷ 22,000 = 20.0%)."
+          ],
+          why: "ROCE takes profit before financing and income taxes, which includes the share of the associate's profit, over the capital employed as defined: equity, loan notes and lease liabilities.",
+          rev: []
+        },
+        {
+          id: "mtq-c2-02-2", type: "mc", marks: 2, diff: 1,
+          stem: "What is Ormsby's operating profit margin for the year ended 31 March 20X8?",
+          options: ["10.0%", "8.6%", "9.0%", "40.0%"],
+          answer: 2,
+          wrong: { 0: "This uses profit before financing and income taxes, which includes the associate's profit earned outside operations.", 1: "This uses profit before tax, after the finance costs.", 3: "This is the gross profit margin." },
+          why: "Operating profit margin = 4,320 ÷ 48,000 x 100 = 9.0%, down from 4,400 ÷ 40,000 = 11.0% in 20X7.",
+          rev: []
+        },
+        {
+          id: "mtq-c2-02-3", type: "num", marks: 2, diff: 2,
+          stem: "What is Ormsby's gearing at 31 March 20X8, measured as debt ÷ equity? Give your answer as a percentage to one decimal place.",
+          answer: { value: 71.4, dp: 1, unit: "%" },
+          steps: [
+            "Debt = loan notes 9,000 + lease liabilities 6,000 = 15,000.",
+            "Gearing = 15,000 ÷ 21,000 x 100 = 71.43%, or 71.4% (20X7: 3,500 ÷ 18,500 = 18.9%)."
+          ],
+          why: "Lease liabilities are interest-bearing debt under IFRS 16 and the scenario counts them as debt, so gearing rises steeply from both the new loan notes and the new leases.",
+          rev: []
+        },
+        {
+          id: "mtq-c2-02-4", type: "mr", marks: 2, diff: 2,
+          stem: "Which TWO of the following statements about Ormsby's results for 20X8 are correct?",
+          options: [
+            "The new store leases add depreciation to operating costs and interest to finance costs, not rent",
+            "The share of Pennant's profit is part of Ormsby's operating profit",
+            "Capital employed includes all of the new lease liabilities, though the stores traded for three months",
+            "Interest cover improved, as profit before financing and income taxes rose"
+          ],
+          answer: [0, 2],
+          wrong: { 1: "Under IFRS 18 the share of an associate's profit is in the investing category, after operating profit.", 3: "Interest cover fell from 21.0 times (4,400 ÷ 210) to 7.3 times (4,800 ÷ 660): finance costs rose far faster than profit." },
+          why: "IFRS 16 replaces rent with depreciation of the right-of-use assets and interest on the lease liabilities. The leases are in year-end capital employed in full, while the stores earned for only a quarter of the year, which depresses ROCE.",
+          rev: []
+        },
+        {
+          id: "mtq-c2-02-5", type: "match", marks: 2, diff: 2,
+          stem: "Does each item help to explain the fall in Ormsby's operating profit margin from 11.0% to 9.0%?",
+          rows: [
+            "The one-off pre-opening costs of the new stores",
+            "The heavy discounts on the summer range",
+            "The share of profit of Pennant",
+            "The interest on the new lease liabilities"
+          ],
+          cols: ["Yes", "No"],
+          answer: [0, 0, 1, 1],
+          why: "Pre-opening costs are operating expenses and the discounts cut the gross margin from 43.0% to 40.0%. The associate's profit is investing and lease interest is financing, both below operating profit, so neither affects the operating margin.",
+          rev: []
+        }
+      ],
+      rev: []
     }
   ],
   cr: [
@@ -1511,6 +1593,192 @@
           ],
           model: "Performance. Revenue fell by 12%, from $30.0m to $26.4m. Equipment sales fell by 40% as customers switched to renting, and the new rental line, which ran for only nine months, brought in $8.4m. The chief executive is right that margins are higher. The gross margin rose from 30.0% to 35.7% because rentals earn 50.0%, against 29.0% on equipment sales, which slipped slightly from 30.0%. The operating margin rose from 14.0% to 16.4%, and operating profit rose a little, from $4.2m to $4.32m.\n\nThe cost of the change is capital. Ferrand now owns a rental fleet with a carrying amount of $17.1m that earned only 0.49 times its value in revenue. Net asset turnover therefore halved, from 1.71 to 0.84 times, and ROCE fell from 23.9% to 13.8%, despite the better margin. Part of this is timing: the fleet is in capital employed in full but earned for only nine months. A full year of rentals would be about $11.2m, and contracts already signed promise $27.6m more over their terms, so revenue should now be more recurring and predictable and ROCE should recover in part. Even so, renting will probably always need more capital for each $1 of revenue than selling.\n\nWorking capital and cash. Collecting by direct debit has cut receivables days from 70 to 50, which supports the claim of fewer bad debts, and inventory days fell from 90 to 75 as fewer machines are held for sale. Payables days fell from 59 to 49. Liquidity remains strong, with a current ratio of 2.81:1. Operating cash flow of $7.87m was high, but part of it came from releasing inventory and receivables, which will not be repeated.\n\nFinancial position. The fleet cost $19.0m and was paid for largely by the new $12.5m loan. Gearing rose from 16.6% to 91.4% and interest cover fell from 16.8 to 4.8 times; profit before tax actually fell, from $3.95m to $3.42m, because of the higher interest. Ferrand is now much more exposed to a fall in profit or a rise in interest rates. The new model also brings new risks: gyms may cancel or fail, machines may wear out or go out of date faster than their depreciation assumes, and Ferrand bears the servicing costs. Shareholders should ask for the contracts' cancellation terms, the fleet's expected life and resale values, and renewal rates.\n\nConclusion. The chief executive's claims about margins and bad debts are supported, but 'a better business' is not yet proven. Return on capital has fallen and financial risk has risen sharply. The change will be justified only if full-year rental income, renewals and the life of the machines bear out the plan.",
           rev: ['solve', 'fact']
+        }
+      ],
+      rev: []
+    },
+    {
+      id: "cr-c2-05", area: "c", o: ["c2a", "c2b", "c2c"],
+      scenario: "Calloway Co makes industrial pumps. It has asked its bank to raise its overdraft limit and to lend a further $5.0m, at 10% a year, for a new production line. The bank has received the draft financial statements for the year ended 31 December 20X7 below. Notes: (1) On 1 January 20X7 Calloway issued $10.0m of 5% convertible loan notes at par. On 31 December 20Y1 holders may convert them into equity shares or be repaid at par. The finance director recorded the whole $10.0m as a non-current liability and charged the 5% coupon paid on 31 December 20X7 as the finance cost. Similar loan notes without the right to convert would carry interest at 8%, and at that rate the liability component at issue is $8.8m. (2) Operating expenses for 20X7 are stated after crediting a foreign exchange gain of $0.9m on a large receivable from an overseas customer, settled in that customer's currency after it rose sharply against the dollar. Calloway rarely sells abroad. (3) The 10% bank loan of $8.0m is repayable in full on 30 June 20X9. (4) Calloway has no investing income, so its operating profit is also its profit before financing and income taxes. (5) Revenue grew mainly from price rises; the price of steel rose during 20X7 and Calloway offered customers longer credit to keep them.",
+      table: {
+        caption: "Calloway Co: draft extracts, years ended 31 December ($'000)",
+        head: ["Item", "20X7", "20X6"],
+        rows: [
+          ["Revenue", "64,000", "56,000"],
+          ["Cost of sales", "(44,800)", "(38,080)"],
+          ["Operating expenses", "(11,500)", "(10,080)"],
+          ["Operating profit", "7,700", "7,840"],
+          ["Finance costs", "(1,300)", "(800)"],
+          ["Equity", "30,000", "28,000"],
+          ["5% convertible loan notes", "10,000", "–"],
+          ["10% bank loan", "8,000", "8,000"],
+          ["Inventory", "9,800", "7,200"],
+          ["Trade receivables", "10,500", "8,000"],
+          ["Cash at bank", "–", "1,100"],
+          ["Trade payables", "7,900", "5,600"],
+          ["Bank overdraft", "2,600", "–"]
+        ]
+      },
+      items: [
+        {
+          id: "cr-c2-05-1", type: "fill", marks: 4, diff: 1, unit: "20X7 as drafted",
+          stem: "Calculate the following ratios for Calloway Co for 20X7 from the draft figures. ROCE uses profit before financing and income taxes, and capital employed is equity plus the convertible loan notes and the bank loan. Gearing is debt ÷ equity, with debt the convertible loan notes and the bank loan.",
+          lines: [
+            { t: "Return on capital employed (%, one decimal place)", gap: { value: 16, dp: 1 } },
+            { t: "Operating profit margin (%, one decimal place)", gap: { value: 12, dp: 1 } },
+            { t: "Gearing, debt ÷ equity (%, one decimal place)", gap: { value: 60, dp: 1 } },
+            { t: "Interest cover (times, one decimal place)", gap: { value: 5.9, dp: 1 } }
+          ],
+          steps: [
+            "Capital employed = 30,000 + 10,000 + 8,000 = 48,000; ROCE = 7,700 ÷ 48,000 x 100 = 16.04%, so 16.0%.",
+            "Operating profit margin = 7,700 ÷ 64,000 x 100 = 12.03%, so 12.0%.",
+            "Gearing = (10,000 + 8,000) ÷ 30,000 x 100 = 60.0%.",
+            "Interest cover = 7,700 ÷ 1,300 = 5.92, so 5.9 times."
+          ],
+          why: "Each ratio uses the formula the task gives; the draft figures still contain the errors and the one-off gain dealt with in task 2.",
+          rev: []
+        },
+        {
+          id: "cr-c2-05-2", type: "fill", marks: 4, diff: 3, unit: "20X7 corrected",
+          stem: "Correct the draft for the convertible loan notes (note 1), using the split at issue and the 8% rate, and then remove the one-off foreign exchange gain (note 2). Calculate the following. Gearing is again debt ÷ equity, with debt the liability component of the convertible notes and the bank loan.",
+          lines: [
+            { t: "Equity component of the convertible loan notes at issue ($'000)", gap: { value: 1200, dp: 0 } },
+            { t: "Liability component at 31 December 20X7 ($'000)", gap: { value: 9004, dp: 0 } },
+            { t: "Corrected gearing, debt ÷ equity (%, one decimal place)", gap: { value: 54.9, dp: 1 } },
+            { t: "Underlying ROCE, without the foreign exchange gain, on corrected capital employed (%, one decimal place)", gap: { value: 14.2, dp: 1 } }
+          ],
+          steps: [
+            "Equity component = 10,000 − 8,800 = 1,200 (Dr loan notes 1,200, Cr equity 1,200).",
+            "Finance cost at 8% = 8% x 8,800 = 704; 500 charged, so a further 204 (Dr finance costs, Cr loan notes). Liability = 8,800 + 704 − 500 = 9,004.",
+            "Corrected equity = 30,000 + 1,200 − 204 = 30,996. Debt = 9,004 + 8,000 = 17,004. Gearing = 17,004 ÷ 30,996 x 100 = 54.86%, so 54.9%.",
+            "Corrected capital employed = 30,996 + 17,004 = 48,000, unchanged by the split. Underlying profit = 7,700 − 900 = 6,800. ROCE = 6,800 ÷ 48,000 x 100 = 14.17%, so 14.2%."
+          ],
+          why: "Under IAS 32 a convertible note is split into a liability (the present value of its payments at the rate for plain debt) and equity (the rest); the liability then carries the 8% effective rate. The one-off gain is removed to show the return Calloway's trade earns.",
+          rev: []
+        },
+        {
+          id: "cr-c2-05-3", type: "write", marks: 12, diff: 3,
+          stem: "Using your answers to tasks 1 and 2, the ratios below and the information in the scenario, assess Calloway Co's performance and financial position for 20X7 compared with 20X6, as the bank would see them, and advise the bank on Calloway's request.",
+          table: {
+            caption: "Calloway Co: ratios (20X7 corrected and without the one-off gain)",
+            head: ["Ratio", "20X7", "20X6"],
+            rows: [
+              ["Return on capital employed", "Your answer to task 2", "21.8%"],
+              ["Gross profit margin", "30.0%", "32.0%"],
+              ["Operating profit margin", "10.6%", "14.0%"],
+              ["Gearing (debt ÷ equity)", "Your answer to task 2", "28.6%"],
+              ["Interest cover", "4.5 times", "9.8 times"],
+              ["Current ratio", "1.93:1", "2.91:1"],
+              ["Inventory holding period", "80 days", "69 days"],
+              ["Receivables collection period", "60 days", "52 days"],
+              ["Payables payment period", "64 days", "54 days"]
+            ]
+          },
+          guide: [
+            { p: "The draft overstates performance: the $0.9m exchange gain is one-off (Calloway rarely sells abroad) and should be excluded; with it out, the operating margin is 10.6%, not 12.0% (own task 1 figure), against 14.0% in 20X6.", m: 2 },
+            { p: "The draft also understates finance costs by $204,000 and puts the whole convertible in debt: corrected, gearing is lower (own task 2 figure against own task 1 figure) but interest cover falls to 4.5 times.", m: 1 },
+            { p: "Revenue grew by 14.3%, mainly from price rises, but the gross margin fell from 32.0% to 30.0%: the price rises did not cover the rise in steel costs.", m: 1 },
+            { p: "Notes the fall in ROCE from 21.8% to the corrected underlying figure (own task 2 figure), from the lower margin; capital employed rose by $12.0m with the convertible issue but profit did not rise with it.", m: 1 },
+            { p: "Liquidity has weakened: the current ratio fell from 2.91:1 to 1.93:1, and cash of $1.1m became an overdraft of $2.6m.", m: 1 },
+            { p: "Working capital absorbed cash: receivables days rose from 52 to 60, consistent with the longer credit offered, and inventory days from 69 to 80, perhaps stock bought ahead of steel price rises.", m: 1 },
+            { p: "Payables days rose from 54 to 64: Calloway seems to be paying suppliers later to fund its working capital, which may strain supply.", m: 1 },
+            { p: "Gearing has roughly doubled from 28.6% (own task 2 figure) and interest cover has halved from 9.8 times; the bank's further $5.0m at 10% would add $0.5m of interest and cut cover to about 3.4 times on 20X7's underlying profit.", m: 1 },
+            { p: "The $8.0m bank loan is repayable on 30 June 20X9, within 18 months: it will be a current liability at 31 December 20X8 and must be refinanced or repaid as well as the new borrowing.", m: 1 },
+            { p: "The convertible notes bring a further risk: if holders do not convert in 20Y1 (for example if the share price is low), $10.0m of cash is needed to repay them.", m: 1 },
+            { p: "The $10.0m raised was not obviously used for long-term assets: the bank should ask where it went, as the year still ended in overdraft.", m: 1 },
+            { p: "Advice: lend only with conditions, for example security over the new production line, covenants on interest cover and gearing, and cash flow forecasts that show how the overdraft, the 20X9 loan and the new loan will be serviced.", m: 1 },
+            { p: "Further information: cash flow statement and forecasts, the expected return on the new line, the age profile of receivables and the plan for passing on steel costs.", m: 1 }
+          ],
+          model: "Performance. The draft figures flatter Calloway. Operating expenses are stated after a $0.9m foreign exchange gain on one receivable from an overseas customer; Calloway rarely sells abroad, so the gain will not recur and should be left out. Without it the operating margin is 10.6%, not the 12.0% the draft shows, against 14.0% in 20X6. The convertible loan notes were also recorded wrongly: the finance cost should be 8% on the $8.8m liability component, $704,000, not the $500,000 coupon, so profit before tax is overstated by $204,000. Revenue grew by 14.3%, mainly from price rises, but the gross margin fell from 32.0% to 30.0%, so the rises did not keep pace with the cost of steel. ROCE on the corrected figures and without the one-off gain fell from 21.8% to 14.2%: capital employed rose by $12.0m, mostly from the convertible issue, while underlying profit fell.\n\nPosition. Liquidity has clearly weakened. The current ratio fell from 2.91:1 to 1.93:1 and a cash balance of $1.1m has become an overdraft of $2.6m. Working capital has absorbed cash: receivables days rose from 52 to 60, as Calloway gave customers longer credit to keep them, and inventory days rose from 69 to 80, perhaps from buying steel ahead of further price rises. Payables days rose from 54 to 64, which suggests Calloway is paying its own suppliers later to make up the shortfall. Splitting the convertible notes correctly puts $1.2m into equity, so corrected gearing is 54.9% rather than the 60.0% the draft shows; even so it has almost doubled from 28.6%. Interest cover on the corrected, underlying figures has halved from 9.8 to 4.5 times. The bank's new loan of $5.0m at 10% would add $0.5m of interest, cutting cover to about 3.4 times on 20X7's profit. The existing $8.0m bank loan is repayable on 30 June 20X9 and will be a current liability within a year; if the convertible holders do not convert in 20Y1, a further $10.0m will be needed. It is also unclear what the $10.0m raised in 20X7 was spent on, since the year still ended in overdraft.\n\nAdvice. Calloway is still profitable, but its underlying performance has fallen, it is short of cash and its borrowing and repayment commitments are growing. The bank should not lend on the strength of the draft figures. It should ask for a cash flow statement and forecasts covering the overdraft, the 20X9 repayment and the new loan, the expected return on the new production line, an aged list of receivables and Calloway's plan to recover steel costs in its prices. Any further lending should be secured on the new line, with covenants on interest cover and gearing, and the overdraft limit should be raised only if the forecasts show it falling as working capital is brought back under control.",
+          rev: []
+        }
+      ],
+      rev: []
+    },
+    {
+      id: "cr-c2-06", area: "c", o: ["c2a", "c2b", "c2c"],
+      scenario: "Brightmere Co makes kitchen appliances and wants to secure its supply of electric motors by buying shares in a motor maker. Its board must choose between two offers. Offer 1: 60% of the equity shares of Ardley Co for $14.0m; Ardley's directors, who own the other 40%, would stay on to run it. Offer 2: 45% of the equity shares of Bexon Co for $13.5m; the other 55% is owned by Corvex Co, an engineering group, which appoints five of Bexon's seven directors and would continue to set Bexon's prices and production plans, while Brightmere would appoint two directors. Both companies make the motors Brightmere needs, and Brightmere's board wants to decide what the company it invests in produces and who it sells to, so that Brightmere's own orders come first. Notes: (1) One customer takes 40% of Ardley's sales, under a contract that ends in 20X9. (2) Ardley's loan of $9.0m is repayable in March 20X9 and will need refinancing. (3) Bexon's investment income is rent on a warehouse it lets to Corvex, in the investing category; 15% of Bexon's revenue is sales to Corvex at prices Corvex sets. Extracts for the year ended 30 June 20X7 are below.",
+      table: {
+        caption: "Extracts for the year ended 30 June 20X7 ($'000)",
+        head: ["Item", "Ardley Co", "Bexon Co"],
+        rows: [
+          ["Revenue", "24,000", "30,000"],
+          ["Cost of sales", "(15,600)", "(21,600)"],
+          ["Operating expenses", "(4,800)", "(5,100)"],
+          ["Operating profit", "3,600", "3,300"],
+          ["Investment income", "–", "300"],
+          ["Profit before financing and income taxes", "3,600", "3,600"],
+          ["Finance costs", "(900)", "(150)"],
+          ["Equity", "12,000", "19,000"],
+          ["Loans (non-current)", "9,000", "1,000"],
+          ["Current assets", "5,200", "6,300"],
+          ["Current liabilities", "4,000", "3,500"]
+        ]
+      },
+      items: [
+        {
+          id: "cr-c2-06-1", type: "fill", marks: 6, diff: 2, unit: "20X7",
+          stem: "Calculate the following ratios for each company. ROCE uses profit before financing and income taxes, and capital employed is equity plus loans. Gearing is debt ÷ equity, with debt the loans.",
+          lines: [
+            { t: "Return on capital employed", head: true },
+            { t: "Ardley (%, one decimal place)", gap: { value: 17.1, dp: 1 } },
+            { t: "Bexon (%, one decimal place)", gap: { value: 18, dp: 1 } },
+            { t: "Operating profit margin", head: true },
+            { t: "Ardley (%, one decimal place)", gap: { value: 15, dp: 1 } },
+            { t: "Bexon (%, one decimal place)", gap: { value: 11, dp: 1 } },
+            { t: "Gearing, debt ÷ equity", head: true },
+            { t: "Ardley (%, one decimal place)", gap: { value: 75, dp: 1 } },
+            { t: "Bexon (%, one decimal place)", gap: { value: 5.3, dp: 1 } }
+          ],
+          steps: [
+            "ROCE: Ardley 3,600 ÷ (12,000 + 9,000) = 3,600 ÷ 21,000 x 100 = 17.14%, so 17.1%; Bexon 3,600 ÷ (19,000 + 1,000) = 3,600 ÷ 20,000 x 100 = 18.0%.",
+            "Operating margin: Ardley 3,600 ÷ 24,000 x 100 = 15.0%; Bexon 3,300 ÷ 30,000 x 100 = 11.0%.",
+            "Gearing: Ardley 9,000 ÷ 12,000 x 100 = 75.0%; Bexon 1,000 ÷ 19,000 x 100 = 5.26%, so 5.3%."
+          ],
+          why: "Bexon's ROCE includes its rental income, which sits in the investing category below operating profit; on operating profit alone it would be 16.5%, below Ardley's.",
+          rev: []
+        },
+        {
+          id: "cr-c2-06-2", type: "write", marks: 4, diff: 2,
+          stem: "Explain whether each offer would give Brightmere control, and how each investment would be shown in Brightmere's consolidated financial statements.",
+          guide: [
+            { p: "Control (IFRS 10) means power over the investee's relevant activities, exposure to variable returns from it, and the ability to use that power to affect those returns.", m: 1 },
+            { p: "60% of Ardley gives a majority of the votes and the power to appoint its board, so Ardley would be a subsidiary.", m: 1 },
+            { p: "Ardley would be consolidated line by line from the date of acquisition, with goodwill and a 40% non-controlling interest.", m: 1 },
+            { p: "At Bexon, Corvex holds 55% and appoints five of seven directors, so Corvex controls Bexon; Brightmere's 45% and two directors give significant influence, not control.", m: 1 },
+            { p: "Bexon would be an associate, equity accounted: one line at cost plus Brightmere's share of post-acquisition profits, and its share of profit in the investing category.", m: 1 },
+            { p: "Only Offer 1 lets Brightmere direct production and sales so that its own orders come first; at Bexon, Corvex sets prices and plans.", m: 1 }
+          ],
+          model: "Under IFRS 10 an investor controls an investee when it has power over the activities that affect the investee's returns, is exposed to variable returns from it and can use its power to affect those returns. Buying 60% of Ardley's shares gives Brightmere a majority of the votes and so the power to appoint Ardley's board and direct its activities. Ardley would be a subsidiary, consolidated line by line from the acquisition date, with goodwill recognised and the 40% held by Ardley's directors shown as a non-controlling interest. At Bexon, Corvex would own 55% and appoint five of the seven directors, so Corvex, not Brightmere, controls Bexon. Brightmere's 45% holding and two board seats would give it significant influence, so Bexon would be an associate. It would be equity accounted: one line in the statement of financial position at cost plus Brightmere's share of Bexon's post-acquisition profits less dividends received, and one line in the investing category for its share of profit. Only Offer 1 would let Brightmere decide what the company produces and who it sells to.",
+          rev: []
+        },
+        {
+          id: "cr-c2-06-3", type: "write", marks: 10, diff: 3,
+          stem: "Using your answers to task 1, the information in the scenario and your answer to task 2, compare the performance and financial position of Ardley Co and Bexon Co, and recommend which offer Brightmere should accept.",
+          table: {
+            caption: "Further ratios for the year ended 30 June 20X7",
+            head: ["Ratio", "Ardley Co", "Bexon Co"],
+            rows: [
+              ["Gross profit margin", "35.0%", "28.0%"],
+              ["Interest cover", "4.0 times", "24.0 times"],
+              ["Current ratio", "1.30:1", "1.80:1"],
+              ["Price paid per 1% of the shares", "$0.23m", "$0.30m"]
+            ]
+          },
+          guide: [
+            { p: "Notes that Bexon's ROCE is higher (own task 1 figures) only because of the $300,000 rent from Corvex; on operating profit alone Bexon earns 16.5%, below Ardley.", m: 2 },
+            { p: "Ardley is more profitable on its trade: gross margin 35.0% against 28.0%, and a higher operating margin (own task 1 figures).", m: 1 },
+            { p: "Bexon's margin may be held down by its sales to Corvex at prices Corvex sets (15% of revenue), so its own figures are partly shaped by its controlling shareholder.", m: 1 },
+            { p: "Ardley is far more highly geared (own task 1 figures) with interest cover of only 4.0 times against 24.0 times, and its $9.0m loan must be refinanced by March 20X9, a risk to its liquidity.", m: 2 },
+            { p: "Ardley's liquidity is weaker: current ratio 1.30:1 against 1.80:1.", m: 1 },
+            { p: "Ardley depends on one customer for 40% of its sales under a contract ending in 20X9; Brightmere's own orders could replace some of that if it controls production.", m: 1 },
+            { p: "Price: Ardley's shares cost less per 1% ($0.23m against $0.30m); Brightmere's share of profit before tax is about $1.62m for $14.0m from Ardley against about $1.55m for $13.5m from Bexon, a similar return.", m: 1 },
+            { p: "Strategic fit: only Ardley gives control (task 2), so only Ardley lets Brightmere put its own supply first, the purpose of the investment.", m: 1 },
+            { p: "A clear recommendation: Offer 1, Ardley, because it gives control and better trading margins, provided the loan refinancing and the main customer's contract are investigated first.", m: 1 },
+            { p: "Further information: cash flow forecasts and refinancing terms for Ardley, the customer contract's renewal prospects, motor quality and capacity, and several years of results for both.", m: 1 }
+          ],
+          model: "Performance. On the reported figures Bexon's ROCE of 18.0% is slightly above Ardley's 17.1%, but Bexon's return includes $300,000 of rent from letting a warehouse to Corvex, which is investing income rather than motor making. On its operating profit alone Bexon earns 16.5%, below Ardley. Ardley is the more profitable manufacturer: its gross margin is 35.0% against 28.0% and its operating margin 15.0% against 11.0%. Bexon's margins may also be shaped by Corvex, which buys 15% of Bexon's output at prices it sets itself.\n\nPosition. Ardley is much riskier financially. Its gearing is 75.0% against Bexon's 5.3%, and its interest cover is only 4.0 times against 24.0 times. Its $9.0m loan must be refinanced by March 20X9, and its current ratio of 1.30:1 is weaker than Bexon's 1.80:1, so Brightmere may need to support Ardley's financing. Ardley also depends on one customer for 40% of its sales under a contract ending in 20X9, although Brightmere's own orders could take up some of that capacity.\n\nPrice and return. Ardley's offer costs about $0.23m for each 1% of the company, against $0.30m at Bexon. Brightmere's share of profit before tax would be about $1.62m for $14.0m at Ardley and about $1.55m for $13.5m at Bexon, so the expected returns are similar.\n\nRecommendation. The decisive point is control. Brightmere wants to decide what its investee produces and who it sells to; only the 60% holding in Ardley gives it that power, while at Bexon Corvex would keep control and set prices and plans. Ardley also has the better trading margins. I recommend Offer 1, provided Brightmere first examines Ardley's cash flow forecasts and refinancing options for the March 20X9 loan and the prospects for its main customer's contract, and confirms that Ardley's motors meet its quality and volume needs.",
+          rev: []
         }
       ],
       rev: []

@@ -1442,7 +1442,7 @@
       answer: 1,
       wrong: { 0: "This adds the payables period; payables shorten the cycle, so they are deducted.", 2: "This works inventory days on revenue (37.5 days) instead of cost of sales.", 3: "This works payables days on revenue (25 days) instead of cost of sales (purchases)." },
       why: "Inventory days = 1,500 ÷ 9,125 x 365 = 60; receivables days = 2,200 ÷ 14,600 x 365 = 55; payables days = 1,000 ÷ 9,125 x 365 = 40. Cycle = 60 + 55 - 40 = 75 days.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-16", o: "c2d", type: "mc", marks: 2, diff: 3,
@@ -1456,7 +1456,7 @@
       answer: 3,
       wrong: { 0: "This charges the discount on all credit sales; only the 40% of sales that take it up get it.", 1: "This charges the 1.5% on the receivables balance; the discount is a cost on the credit sales of the customers who take it.", 2: "This counts the finance saved but leaves out the cost of the discount." },
       why: "Receivables now $24m x 60 ÷ 365 = $3,945,205; after: $9.6m x 15 ÷ 365 + $14.4m x 60 ÷ 365 = $2,761,644. Finance saved = $1,183,562 x 6% = $71,014. Discount = 1.5% x $9.6m = $144,000. Net cost = $72,986.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-17", o: "c2d", type: "mc", marks: 2, diff: 3,
@@ -1470,7 +1470,7 @@
       answer: 1,
       wrong: { 0: "This charges the 1% fee on receivables ($2,000,000) instead of on credit sales.", 2: "This finances all receivables at the factor's 7%; only the 80% advance costs 7%, the rest is on the 5% overdraft.", 3: "This reads 'fall to 40 days' as 'fall by 40 days' (to 20 days), giving receivables of $1,000,000 instead of $2,000,000." },
       why: "Receivables = $18,250,000 x 40 ÷ 365 = $2,000,000. Advance $1,600,000 x 7% = $112,000; rest $400,000 x 5% = $20,000. Fee = 1% x $18,250,000 = $182,500. Total = $314,500.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-18", o: "c2d", type: "match", marks: 2, diff: 2,
@@ -1484,7 +1484,7 @@
       cols: ["True", "False"],
       answer: [1, 1, 1, 1],
       why: "All four are false. With recourse, Lomax keeps the bad debts; only non-recourse factoring passes them on. A discount costs its rate on the sales of the customers who take it. Under invoice discounting Lomax still collects. 2% for 30 days is about 28% a year.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2f-16", o: "c2f", type: "mr", marks: 2, diff: 2,
@@ -1498,7 +1498,7 @@
       answer: [0, 1],
       wrong: { 2: "Centralising takes control of cash away from local managers; that is a drawback, not a benefit.", 3: "The group needs one buffer instead of five, so in total less precautionary cash is held." },
       why: "A central treasury pools balances, so one subsidiary's surplus funds another's deficit instead of borrowing at 9% while lending at 2%. It deals in larger sums at better rates, holds one precautionary buffer and uses expert staff.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2f-17", o: "c2f", type: "mc", marks: 2, diff: 2,
@@ -1507,7 +1507,7 @@
       answer: 2,
       wrong: { 0: "This leaves out the 2 in the formula.", 1: "This uses the monthly need of $300,000 with an annual interest rate.", 3: "This enters the interest rate as 4 instead of 0.04." },
       why: "Baumol: Q = √(2 x cost per transaction x annual cash needed ÷ interest rate) = √(2 x $80 x $3,600,000 ÷ 0.04) = √14,400,000,000 = $120,000. Vesna would sell securities 30 times a year.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2f-18", o: "c2f", type: "mc", marks: 2, diff: 2,
@@ -1521,7 +1521,7 @@
       answer: 1,
       wrong: { 0: "Miller-Orr is designed for cash flows that vary unpredictably, not steady ones.", 2: "Miller-Orr needs the variance of daily cash flows to set the spread.", 3: "Baumol assumes steady, known use of cash; it does not allow for random inflows." },
       why: "The Baumol model treats cash like inventory used at a steady, known rate, which fits Calder. The Miller-Orr model sets limits and a return point for cash flows that fluctuate at random, using their variance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2f-19", o: "c2f", type: "match", marks: 2, diff: 2,
@@ -1535,7 +1535,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 1, 1],
       why: "Only the first is true: transaction cost is in the numerator of the spread formula, so a higher cost widens it. The return point is the lower limit plus one third of the spread; at the lower limit securities are sold to restore cash; and more volatile flows widen the spread.",
-      rev: []
+      rev: ['fact']
     }
   ],
   mtq: [
@@ -1697,7 +1697,7 @@
             "Cycle = 70 + 60 - 40 = 90 days (20X5: 60 + 50 - 50 = 60 days)."
           ],
           why: "The cash operating cycle is the time between paying suppliers and collecting from customers: inventory days plus receivables days less payables days.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c2-03-2", type: "mc", marks: 2, diff: 2,
@@ -1706,7 +1706,7 @@
           answer: 2,
           wrong: { 0: "This is the current ratio, which includes inventory.", 1: "This leaves the overdraft out of current liabilities; an overdraft repayable on demand is a current liability.", 3: "This is the current ratio with the overdraft left out." },
           why: "Quick ratio = (current assets - inventory) ÷ current liabilities = 7.2 ÷ (3.6 + 2.1) = 1.26, down from (5.0 + 0.8) ÷ 3.5 = 1.66 in 20X5.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c2-03-3", type: "mc", marks: 2, diff: 2,
@@ -1715,7 +1715,7 @@
           answer: 3,
           wrong: { 0: "This is the rise in total current assets, which includes the fall in cash.", 1: "This is the swing in cash, from $0.8m in hand to a $2.1m overdraft: the result of the rise, not its size.", 2: "This is the change in net current assets with the overdraft counted, which nets off the finance used." },
           why: "Inventory + receivables - payables: 20X6 6.3 + 7.2 - 3.6 = $9.9m; 20X5 4.2 + 5.0 - 3.5 = $5.7m. The rise of $4.2m had to be financed, mostly by using up cash and the overdraft.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c2-03-4", type: "mr", marks: 2, diff: 2,
@@ -1731,7 +1731,7 @@
           answer: [0, 1, 3],
           wrong: { 2: "An unchanged long-term loan is not itself a sign: the point is that growth was funded short-term.", 4: "Cost of sales grew faster than revenue, by 28.6% against 20%.", 5: "The quick ratio fell, from 1.66 to 1.26." },
           why: "Overtrading is fast growth without enough long-term finance: sales rise, inventory and receivables grow faster still, and the gap is filled with short-term borrowing, so liquidity falls.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c2-03-5", type: "match", marks: 2, diff: 2,
@@ -1745,10 +1745,10 @@
           cols: ["True", "False"],
           answer: [0, 0, 1, 0],
           why: "The higher inventory and receivables are permanent, so funding them with an overdraft is aggressive: cheaper, but repayable on demand. Matching funds permanent assets long-term and fluctuating ones short-term.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   cr: [
@@ -1941,7 +1941,7 @@
             "Cycle = 60 + 50 - 45 = 65 days."
           ],
           why: "The cash operating cycle is the time from paying for goods to receiving cash from customers: inventory days plus receivables days less payables days. Inventory and payables are measured on cost of sales, receivables on credit sales.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-c2-03-2", type: "fill", marks: 6, diff: 2, unit: "$",
@@ -1961,7 +1961,7 @@
             "Cost of not taking it = (1 + 1.5 ÷ 98.5)^(365 ÷ 35) - 1 = 17.1% a year, well above the 8% overdraft rate."
           ],
           why: "Taking a discount means paying sooner, which must be financed. It is worth taking when the discount saved exceeds the extra finance cost, or, the same test, when the annual cost of forgoing it exceeds the cost of borrowing.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-c2-03-3", type: "write", marks: 4, diff: 2,
@@ -1975,7 +1975,7 @@
             { p: "Shortening the cycle too far risks harming customer and supplier relations and liquidity balance; the aim is the best trade-off between liquidity and profitability.", m: 1 }
           ],
           model: "Ferrow's cash operating cycle of 65 days is the time between paying suppliers and collecting cash from customers, so it measures how long Ferrow must fund its own inventory and receivables. At cost, each day of the cycle ties up about $50,000 ($18,250,000 ÷ 365), which costs about $4,000 a year in overdraft interest at 8%, so a shorter cycle releases cash and cuts finance costs. Ferrow could hold less inventory, using better forecasting, economic order quantities or just-in-time deliveries and clearing slow-moving lines, as long as it does not run out of popular items. It could collect from customers faster by checking credit, invoicing promptly and chasing overdue accounts. Paying suppliers later would also shorten the cycle, but the main supplier's discount is worth taking even though Ferrow then pays in 10 days, so delaying should be confined to suppliers that offer no discount, and done without damaging relationships.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-c2-03-4", type: "write", marks: 6, diff: 2,
@@ -1992,10 +1992,10 @@
             { p: "A reasoned conclusion: with two subsidiaries overdrawn while two hold cash, the case is strong; local managers could keep day-to-day budgets and be charged or credited interest at a fair internal rate.", m: 1 }
           ],
           model: "A central treasury would bring Pembury several benefits. The clearest is netting: at present two subsidiaries hold deposits earning 2% while two, including Ferrow, borrow on overdraft at around 8%. Pooling the balances would let one subsidiary's surplus fund another's deficit, saving the gap between the two rates on the amount netted. Dealing centrally in larger amounts should also win better borrowing and deposit rates and lower bank charges than four separate relationships. The group would need only one precautionary cash buffer instead of four, so less cash would sit idle. The subsidiaries' foreign currency purchases for imports could be netted and hedged together, cutting dealing costs, and the group could afford a specialist treasury team with a view of the whole group's cash and risks. There are drawbacks. The subsidiary managing directors would lose control of their cash, as they fear, which could weaken their motivation and blur responsibility for results. Head office may be slower to respond to a local need and know less about local conditions. Setting up the department and its systems has a cost, and if the subsidiaries' cash needs rise and fall together the savings from netting will be smaller. On balance the case for central treasury is strong, given that half the group is borrowing while the other half is lending. To meet the managers' concerns, they could keep control of day-to-day budgets, with interest charged or credited at a fair internal rate so that their results still reflect how well they manage working capital.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };
