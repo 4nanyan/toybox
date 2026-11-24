@@ -533,6 +533,33 @@
       wrong: { 0: "The cost comes from regulation outside her control, so judging her on it is unfair.", 2: "Halving is arbitrary; the issue is controllability, not sharing blame.", 3: "Safety costs she can influence, such as the running of her own checks, should stay in her report." },
       why: "Regulation can impose costs that managers cannot avoid. Under the controllability principle, the budget should be revised for the new law, or the cost shown separately, so Ffion is judged on what she controls.",
       rev: ["solve", "fact"]
+    },
+    {
+      id: "f1b-17", o: "f1b", type: "mr", marks: 2, diff: 2,
+      stem: "Corby Ltd, a manufacturer, is reviewing changes the government has announced for next year. Which TWO of the following will change Corby's operating profit?",
+      options: ["A new tax on the energy used by factories","A rise in the payroll tax employers pay on wages","A rise in the rate of corporation tax","A grant for installing solar panels, which Corby does not plan to do"],
+      answer: [0,1],
+      wrong: {"2":"Corporation tax is charged on profit after operating costs, so operating profit is unchanged.","3":"A grant Corby will not claim changes none of its costs or income."},
+      why: "Taxes on inputs Corby uses, such as energy and labour, raise its operating costs; a tax on profit or a subsidy it does not take up leaves operating profit as it was.",
+      rev: []
+    },
+    {
+      id: "f1b-18", o: "f1b", type: "mc", marks: 2, diff: 2,
+      stem: "The government raises the rate of corporation tax from 20% to 25%. Which of the following measures of Westra Ltd's performance will change as a direct result?",
+      options: ["Return on capital employed based on operating profit","Gross profit margin","Operating profit margin","Profit after tax"],
+      answer: 3,
+      wrong: {"0":"ROCE uses profit before interest and tax, which tax on profit does not reach.","1":"Gross profit is struck before any tax on profit.","2":"Operating profit is before interest and tax."},
+      why: "Corporation tax is a tax on profit, charged after operating costs and interest, so only measures after tax are affected.",
+      rev: []
+    },
+    {
+      id: "f1b-19", o: "f1b", type: "match", marks: 2, diff: 1,
+      stem: "Would each of the following government measures raise the operating costs of a road haulage firm that runs a fleet of diesel lorries?",
+      rows: ["A higher duty on diesel fuel","A rise in the national minimum wage for its drivers","A new tax on waste sent to landfill from its depots"],
+      cols: ["Yes","No"],
+      answer: [0,0,0],
+      why: "All three would: each is a tax or rule on something the firm uses or does in running its business (fuel, labour, waste disposal), so its operating costs rise.",
+      rev: []
     }
   ],
   mtq: [

@@ -959,6 +959,51 @@
       answer: [0, 1, 0],
       why: "Weighing qualitative factors and testing how forecasts change both allow for limits of the figures. Relying only on last year's results ignores that the past may not repeat.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "a1a-16", o: "a1a", type: "mc", marks: 2, diff: 1,
+      stem: "Benedetta, the management accountant at Corvo Ltd, is asked by the sales director for a monthly report on the margin earned by each product line, with a forecast for the next quarter. Which feature of this report shows that it is management accounting rather than financial accounting?",
+      options: ["It records only transactions that have already happened","It must follow International Financial Reporting Standards","It is published to shareholders once a year","It is made for managers, in a form they choose"],
+      answer: 3,
+      wrong: {"0":"The report includes a forecast; management accounting looks forward as well as back.","1":"Accounting standards bind financial statements, not internal reports.","2":"Publication to shareholders is the purpose of financial accounts."},
+      why: "Management accounting serves internal users: it has no required format, may include forecasts and non-financial data, and is prepared as often as managers need it.",
+      rev: []
+    },
+    {
+      id: "a1c-16", o: "a1c", type: "mc", marks: 2, diff: 1,
+      stem: "Every Monday, Owain, the production manager at Glyncoed Ltd, receives a report of machine breakdowns. The figures in it are correct and cover every machine, but each report describes the week that ended three weeks before. By then he has already had to reschedule work without it. Which quality does the information lack?",
+      options: ["Accuracy","Timeliness","Completeness","Understandability"],
+      answer: 1,
+      wrong: {"0":"The figures are said to be correct.","2":"The report covers every machine.","3":"Nothing suggests Owain cannot follow the report."},
+      why: "Information must arrive in time for the decision it serves. A report three weeks late is accurate and complete but cannot help Owain schedule work.",
+      rev: []
+    },
+    {
+      id: "a1d-16", o: "a1d", type: "mc", marks: 2, diff: 2,
+      stem: "Ffion, operations director of Penarth Logistics, is deciding whether to close a small depot. Her report shows that closing it would save $85,000 a year. It says nothing about the effect on drivers' morale or on two long-standing customers who value the depot's local service. Which limit of management information does this show?",
+      options: ["It cannot be checked for accuracy","It is always out of date by the time it is read","It may leave out qualitative factors","It always costs more than it is worth"],
+      answer: 2,
+      wrong: {"0":"The saving can be checked; the problem is what the report omits.","1":"Nothing suggests the figures are late; and 'always' overstates the limit.","3":"Cost against benefit is not the issue raised here."},
+      why: "Management information is mostly financial and quantified. Morale and customer goodwill are hard to put in figures, so they are often missing, though they may decide the outcome.",
+      rev: []
+    },
+    {
+      id: "a1a-17", o: "a1a", type: "match", marks: 2, diff: 1,
+      stem: "Are the following statements about management and financial accounting true or false?",
+      rows: ["Management accounting information is mainly for internal users","Management accounts need not follow accounting standards","Management accounting looks forward as well as back","Limited companies are required by law to prepare financial statements"],
+      cols: ["True","False"],
+      answer: [0,0,0,0],
+      why: "All four are true. Management accounts serve managers, in any format, with forecasts as well as history; financial statements are a legal duty and follow standards.",
+      rev: []
+    },
+    {
+      id: "a1d-17", o: "a1d", type: "mr", marks: 2, diff: 1,
+      stem: "Which TWO of the following are limits of management information as a guide to decisions?",
+      options: ["It often rests on estimates of the future that may prove wrong","It can be prepared only once a year","It must be prepared under accounting standards","It may leave out qualitative factors such as staff morale"],
+      answer: [0,3],
+      wrong: {"1":"It can be prepared as often as managers need it.","2":"Management information has no required standards; that is a feature of financial statements."},
+      why: "Management information is largely quantified and forward-looking, so it may omit qualitative factors and depends on forecasts that can be wrong.",
+      rev: []
     }
   ]
 };

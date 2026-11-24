@@ -1393,11 +1393,7 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "f2a-15",
-      o: "f2a",
-      type: "num",
-      marks: 2,
-      diff: 3,
+      id: "f2a-15", o: "f2a", type: "num", marks: 2, diff: 3,
       stem: "Bramwell Joinery Ltd is registered for VAT and prepares quarterly returns. In the quarter to 31 March 2026 it made standard-rated sales of £84,000 and zero-rated sales of £20,000, both excluding VAT. Its standard-rated purchases and expenses were £30,000 excluding VAT, including £1,500 for entertaining UK customers. It also bought a new car for its sales manager, who uses it privately, for £21,600, and a delivery van for £14,400, both including VAT. What is the VAT payable for the quarter? Give your answer to the nearest £.",
       answer: { value: 8700, dp: 0, unit: "£" },
       steps: [
@@ -1410,36 +1406,20 @@
       rev: []
     },
     {
-      id: "f2a-16",
-      o: "f2a",
-      type: "mc",
-      marks: 2,
-      diff: 1,
+      id: "f2a-16", o: "f2a", type: "mc", marks: 2, diff: 1,
       stem: "Corran Signs Ltd is registered for VAT, prepares quarterly returns and files them through Making Tax Digital software. It has a VAT quarter ending on 30 September 2025, and the managing director wants to know the deadline for that quarter. The company's corporation tax year ends on 31 December. By what date must the return for the quarter be filed and the VAT paid?",
       options: ["7 November 2025", "31 October 2025", "30 November 2025", "31 January 2026"],
       answer: 0,
-      wrong: {
-        "1": "One month after the quarter is too early; the deadline is one month and seven days.",
-        "2": "Two months is the deadline for an annual accounting return, not a quarterly one.",
-        "3": "31 January is the self-assessment date for income tax."
-      },
+      wrong: { 1: "One month after the quarter is too early; the deadline is one month and seven days.", 2: "Two months is the deadline for an annual accounting return, not a quarterly one.", 3: "31 January is the self-assessment date for income tax." },
       why: "A VAT return is filed and paid one month and seven days after the end of the period: 7 November 2025.",
       rev: []
     },
     {
-      id: "f2c-14",
-      o: "f2c",
-      type: "mc",
-      marks: 2,
-      diff: 3,
+      id: "f2c-14", o: "f2c", type: "mc", marks: 2, diff: 3,
       stem: "Penrose Fabrics Ltd sells curtain fabric to a hotel chain at a list price of £6,000, excluding VAT. It gives the chain a 10% trade discount and offers a further 5% discount for payment within 14 days. The hotel chain pays within 14 days and takes the discount. Penrose Fabrics Ltd is registered for VAT and does not use any special scheme. What output VAT is due on the sale?",
-      options: ["£1,080", "£1,200", "£1,026", "£1,140"],
-      answer: 2,
-      wrong: {
-        "0": "This ignores the prompt payment discount, which was taken, so VAT follows the amount actually paid.",
-        "1": "This uses the list price, ignoring both discounts.",
-        "3": "This ignores the trade discount, which always reduces the value of the supply."
-      },
+      options: ["£1,026", "£1,200", "£1,080", "£1,140"],
+      answer: 0,
+      wrong: { 2: "This ignores the prompt payment discount, which was taken, so VAT follows the amount actually paid.", 1: "This uses the list price, ignoring both discounts.", 3: "This ignores the trade discount, which always reduces the value of the supply." },
       why: "Trade discount: £6,000 x 90% = £5,400. The prompt payment discount was taken: £5,400 x 95% = £5,130. Output VAT = £5,130 x 20% = £1,026.",
       rev: []
     }
@@ -1573,9 +1553,7 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "mtq-f2-03",
-      area: "f",
-      o: ["f2a", "f2d", "f2c", "f2f"],
+      id: "mtq-f2-03", area: "f", o: ["f2a", "f2d", "f2c", "f2f"],
       scenario: "Kellbrook Ltd, which makes garden machinery, has been registered for VAT since 2012 and prepares quarterly VAT returns; it does not use any special scheme. Its figures for the quarter to 31 March 2026 are in the table, all excluding VAT unless stated. The standard-rated purchases and expenses include £2,400 for entertaining UK customers. The new car is used by the managing director, partly for private journeys; the leased car is used by a sales manager who also uses it privately. On 12 February 2026 the company sold a machine for £10,000, offering a 3% discount for payment within 14 days; the customer paid within 14 days, and this sale is not in the sales figures. Two debts were written off in the company's records in March 2026: an invoice for £3,600 including VAT, due for payment on 15 August 2025, and one for £1,440 including VAT, due on 30 November 2025. No relief has been claimed for either. The company's turnover is about £680,000 a year. The finance director is worried that the return may be filed or paid late, as the accounts team is short-staffed, and asks what would happen in that case and whether an error found in this return could be put right later.",
       table: {
         caption: "Kellbrook Ltd: quarter to 31 March 2026 (£, excluding VAT)",
@@ -1592,10 +1570,7 @@
       },
       items: [
         {
-          id: "mtq-f2-03-1",
-          type: "num",
-          marks: 2,
-          diff: 2,
+          id: "mtq-f2-03-1", type: "num", marks: 2, diff: 2,
           stem: "What is Kellbrook Ltd's output VAT for the quarter to 31 March 2026? Give your answer to the nearest £.",
           answer: { value: 31540, dp: 0, unit: "£" },
           steps: [
@@ -1607,10 +1582,7 @@
           rev: []
         },
         {
-          id: "mtq-f2-03-2",
-          type: "num",
-          marks: 2,
-          diff: 3,
+          id: "mtq-f2-03-2", type: "num", marks: 2, diff: 3,
           stem: "What input VAT can Kellbrook Ltd reclaim for the quarter, before any bad debt relief? Give your answer to the nearest £.",
           answer: { value: 18770, dp: 0, unit: "£" },
           steps: [
@@ -1623,42 +1595,25 @@
           rev: []
         },
         {
-          id: "mtq-f2-03-3",
-          type: "mc",
-          marks: 2,
-          diff: 2,
+          id: "mtq-f2-03-3", type: "mc", marks: 2, diff: 2,
           stem: "How much bad debt relief can Kellbrook Ltd claim in its return for the quarter to 31 March 2026?",
           options: ["£840", "£0", "£3,600", "£600"],
           answer: 3,
-          wrong: {
-            "0": "The £1,440 debt was due on 30 November 2025, so it is not yet 6 months overdue.",
-            "1": "The £3,600 debt is over 6 months past its due date and written off, so relief is available.",
-            "2": "Relief is for the output VAT on the debt (1/6 of £3,600), not the whole debt."
-          },
+          wrong: { 0: "The £1,440 debt was due on 30 November 2025, so it is not yet 6 months overdue.", 1: "The £3,600 debt is over 6 months past its due date and written off, so relief is available.", 2: "Relief is for the output VAT on the debt (1/6 of £3,600), not the whole debt." },
           why: "Relief needs a debt over 6 months past its due date and written off: only the debt due on 15 August 2025 qualifies, giving £3,600 x 1/6 = £600.",
           rev: []
         },
         {
-          id: "mtq-f2-03-4",
-          type: "mc",
-          marks: 2,
-          diff: 1,
+          id: "mtq-f2-03-4", type: "mc", marks: 2, diff: 1,
           stem: "By what date must Kellbrook Ltd file its return for the quarter to 31 March 2026 and pay the VAT?",
           options: ["30 April 2026", "7 April 2026", "7 May 2026", "31 May 2026"],
           answer: 2,
-          wrong: {
-            "0": "One month after the quarter is too early; the deadline is one month and seven days.",
-            "1": "Seven days after the quarter end leaves out the month.",
-            "3": "The deadline is one month and seven days after the quarter, not two months."
-          },
+          wrong: { 0: "One month after the quarter is too early; the deadline is one month and seven days.", 1: "Seven days after the quarter end leaves out the month.", 3: "The deadline is one month and seven days after the quarter, not two months." },
           why: "Returns and payment are due one month and seven days after the end of the quarter: 7 May 2026.",
           rev: []
         },
         {
-          id: "mtq-f2-03-5",
-          type: "match",
-          marks: 2,
-          diff: 2,
+          id: "mtq-f2-03-5", type: "match", marks: 2, diff: 2,
           stem: "Are the following statements about Kellbrook Ltd's return for the quarter to 31 March 2026 true or false?",
           rows: [
             "If the VAT is paid 20 days late, a late payment penalty of 3% of the VAT then unpaid is charged",

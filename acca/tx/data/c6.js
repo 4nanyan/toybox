@@ -710,11 +710,7 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "c6c-16",
-      o: "c6c",
-      type: "mc",
-      marks: 2,
-      diff: 2,
+      id: "c6c-16", o: "c6c", type: "mc", marks: 2, diff: 2,
       stem: "Wendell Akintola, whose taxable income uses all of his basic rate band every year, plans to sell a holding of quoted shares standing at a gain of £18,000. He has made no other disposals in 2025/26 and expects to make none in 2026/27. He is choosing between selling on 3 April 2026 and on 10 April 2026. Assume the 2025/26 rates and allowances also apply in 2026/27. Which statement about selling on 10 April 2026 is correct?",
       options: [
         "The tax is lower, as the 2026/27 exempt amount is used",
@@ -723,20 +719,12 @@
         "The tax is the same, but is due a year later, by 31 January 2028"
       ],
       answer: 3,
-      wrong: {
-        "0": "He has no other gains in 2025/26, so a sale on 3 April would use the 2025/26 exempt amount instead: the tax is the same.",
-        "1": "A sale on 10 April 2026 falls in 2026/27, so its tax is due by 31 January 2028.",
-        "2": "Capital gains tax is not paid through payments on account; it is due on 31 January after the tax year."
-      },
+      wrong: { 0: "He has no other gains in 2025/26, so a sale on 3 April would use the 2025/26 exempt amount instead: the tax is the same.", 1: "A sale on 10 April 2026 falls in 2026/27, so its tax is due by 31 January 2028.", 2: "Capital gains tax is not paid through payments on account; it is due on 31 January after the tax year." },
       why: "Either way the gain less £3,000 is taxed at 24%: £3,600. A sale after 5 April falls in 2026/27, so the same tax is paid a year later.",
       rev: []
     },
     {
-      id: "c6c-17",
-      o: "c6c",
-      type: "mc",
-      marks: 2,
-      diff: 3,
+      id: "c6c-17", o: "c6c", type: "mc", marks: 2, diff: 3,
       stem: "Annelise Grieve is a higher rate taxpayer in both 2025/26 and 2026/27. In June 2025 she sold an investment property at a gain of £40,000, which used her 2025/26 annual exempt amount. She now plans to sell shares standing at a gain of £15,000, either on 2 April 2026 or on 7 April 2026, and expects no other disposals in 2026/27. Assume the 2025/26 rates and allowances also apply in 2026/27. What is the capital gains tax on the shares if she sells on 7 April 2026, and when is it due?",
       options: [
         "£3,600, due by 31 January 2028",
@@ -745,20 +733,12 @@
         "£2,160, due by 31 January 2028"
       ],
       answer: 1,
-      wrong: {
-        "0": "£3,600 (£15,000 x 24%) is the tax on a sale on 2 April, when no exempt amount is left; a sale in 2026/27 gets that year's £3,000.",
-        "2": "The tax on a 2026/27 disposal is due by 31 January 2028, not 2027.",
-        "3": "Only the 2026/27 exempt amount is available; the 2025/26 amount is already used and cannot be carried forward."
-      },
+      wrong: { 0: "£3,600 (£15,000 x 24%) is the tax on a sale on 2 April, when no exempt amount is left; a sale in 2026/27 gets that year's £3,000.", 2: "The tax on a 2026/27 disposal is due by 31 January 2028, not 2027.", 3: "Only the 2026/27 exempt amount is available; the 2025/26 amount is already used and cannot be carried forward." },
       why: "A sale on 7 April 2026 falls in 2026/27: (£15,000 - £3,000) x 24% = £2,880, due by 31 January 2028. Selling on 2 April would cost £3,600, due a year earlier.",
       rev: []
     },
     {
-      id: "c6c-18",
-      o: "c6c",
-      type: "match",
-      marks: 2,
-      diff: 2,
+      id: "c6c-18", o: "c6c", type: "match", marks: 2, diff: 2,
       stem: "Sabine Holloway, a higher rate taxpayer, has made no disposals so far in 2025/26 and plans to sell a share holding at a large gain in April 2026. She pays income tax through payments on account. Are the following statements about the timing of the sale true or false?",
       rows: [
         "A sale on 5 April 2026 has its capital gains tax due by 31 January 2028",

@@ -580,6 +580,24 @@
       },
       why: "Sales rise by 2,000 units a year, so the 2026 forecast is 26,000 + 2,000 = 28,000 units. Revenue = 28,000 x $15 = $420,000.",
       rev: ["solve", "fact"]
+    },
+    {
+      id: "d1a-16", o: "d1a", type: "match", marks: 2, diff: 1,
+      stem: "Are the following statements about the purposes of budgets true or false?",
+      rows: ["A budget can coordinate the plans of different departments","A budget gives a basis for comparing actual results","A budget can tell managers what is expected of them"],
+      cols: ["True","False"],
+      answer: [0,0,0],
+      why: "All three are true: coordination, control (comparison with actual) and communication are among the purposes of budgeting, with planning, motivation and authorisation.",
+      rev: []
+    },
+    {
+      id: "d1b-17", o: "d1b", type: "mr", marks: 2, diff: 1,
+      stem: "Which TWO of the following are tasks of a budget committee?",
+      options: ["Reviewing and approving the budgets submitted","Coordinating the preparation of the functional budgets","Setting each day's production schedule","Preparing every functional budget itself"],
+      answer: [0,1],
+      wrong: {"2":"Day-to-day scheduling is an operational task, not budgeting.","3":"Functional budgets are prepared by the managers responsible for them."},
+      why: "The committee oversees the budget process: it coordinates, reviews, approves and monitors, while budget holders prepare their own budgets.",
+      rev: []
     }
   ],
   mtq: [

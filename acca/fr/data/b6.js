@@ -6,6 +6,7 @@
       tldr: "A lessee shows a right-of-use asset and a lease liability at the present value of the payments, then depreciates one and unwinds the other.",
       icon: "layers",
       points: [
+        { h: "What is a lease", t: "A contract that gives the right to **control the use** of an **identified asset** (the supplier has no real right to swap it) for a **period**, which may be an amount of use, for consideration." },
         { h: "One model for lessees", t: "Under IFRS 16 a lessee brings almost every lease into the statement of financial position: a **right-of-use asset** and a **lease liability**." },
         { h: "The lease liability", t: "The **present value** of the lease payments not yet paid at the commencement date: fixed payments less incentives receivable, index-linked payments, residual value guarantees expected to be paid, and a purchase option reasonably certain to be used." },
         { h: "The discount rate", t: "The **rate implicit in the lease**; if that cannot be readily determined, the lessee's **incremental borrowing rate**." },

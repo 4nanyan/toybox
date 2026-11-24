@@ -661,6 +661,24 @@
       answer: [1, 0, 1],
       why: "A new business with managers who lack budgeting skill, and a crisis that needs quick decisions, both suit budgets set from the top. A large group with experienced managers in varied markets benefits from their local knowledge.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "d6b-16", o: "d6b", type: "mr", marks: 2, diff: 2,
+      stem: "Which TWO of the following are problems with bonus schemes based on a division's annual profit?",
+      options: ["Managers may cut training or maintenance to raise this year's profit","They cannot be linked to a target","Profit may be moved by events outside the manager's control","They give the manager no reason to control costs"],
+      answer: [0,2],
+      wrong: {"1":"A profit bonus is usually set against a budgeted profit target.","3":"Lower costs raise profit, so a profit bonus does reward cost control."},
+      why: "A short-term profit target invites short-termism, and profit reflects uncontrollable factors as well as the manager's effort.",
+      rev: []
+    },
+    {
+      id: "d6c-16", o: "d6c", type: "match", marks: 2, diff: 2,
+      stem: "Are the following statements about participative and imposed budgets true or false?",
+      rows: ["Imposed budgets always motivate managers more than participative ones","Participative budgets are quicker to prepare","Participation removes the risk of budgetary slack"],
+      cols: ["True","False"],
+      answer: [1,1,1],
+      why: "All three are false. Imposed budgets can demotivate; participation takes longer because of discussion; and managers who set their own targets may build in slack.",
+      rev: []
     }
   ],
   mtq: [

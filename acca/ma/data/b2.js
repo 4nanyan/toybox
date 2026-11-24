@@ -5442,6 +5442,15 @@
         "solve",
         "fact"
       ]
+    },
+    {
+      id: "b2h-16", o: "b2h", type: "mc", marks: 2, diff: 3,
+      stem: "Varley Ltd buys two materials. Last year (the base year) it bought 100 kg of Alpha at $5 a kg and 80 kg of Beta at $10 a kg. This year Alpha costs $6 a kg and Beta $11 a kg. Using base-year quantities as weights, what is this year's price index for the two materials, to one decimal place?",
+      options: ["113.8","115.0","113.3","87.8"],
+      answer: 0,
+      wrong: {"1":"This is the simple average of the two price relatives (120 and 110), with no weights.","2":"This adds the prices per kg ($17 / $15) and ignores the quantities.","3":"This divides base-year cost by this year's cost: the ratio upside down."},
+      why: "Laspeyres index = sum of (base quantity x current price) / sum of (base quantity x base price) x 100 = (600 + 880) / (500 + 800) x 100 = 113.8.",
+      rev: []
     }
   ]
 };

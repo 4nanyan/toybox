@@ -905,7 +905,7 @@
       stem: "Tamsworth Co's revenue has grown by 6% a year for five years, reaching $40m in the year ended 31 December 20X7. In January 20X8 a competitor opened a large plant nearby and cut its prices by 15%, and the price of Tamsworth's main raw material rose by a fifth. An investor plans to forecast Tamsworth's 20X8 revenue by adding 6% to the 20X7 figure. Which statement best describes the investor's approach?",
       options: [
         "It is sound, as five years of steady growth make a reliable trend",
-        "It is weak, as events since the year end change the conditions behind the trend",
+        "It is weak, as events since the year end change the conditions behind it",
         "It is sound, provided the 20X7 statements received an unmodified audit opinion",
         "It is weak, as IFRS Accounting Standards do not apply to revenue forecasts"
       ],
@@ -932,7 +932,7 @@
       options: [
         "Lark is a safe customer, as the group's current ratio of 1.6:1 covers its debts",
         "Lark's own gross margin is about 30%, the same as the group's",
-        "Little: Lark is a separate company, and group totals mix its results with Kite's",
+        "Little: Lark is a separate company, and the totals mix its results with Kite's",
         "Lark is a safe customer, as the parent must by law pay its subsidiaries' debts"
       ],
       answer: 2,

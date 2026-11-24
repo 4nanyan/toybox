@@ -1263,6 +1263,37 @@
       steps: ["z = (19.5 − 30) / 6 = −1.75.", "Table at z = 1.75: 0.4599 (between 19.5 and 30 days).", "Area below 19.5 days = 0.5 − 0.4599 = 0.0401, or 4.01%."],
       why: "A negative z is read from the table as positive because the curve is symmetrical; the tail below is 0.5 less the table area.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "b3b-16", o: "b3b", type: "mr", marks: 2, diff: 1,
+      stem: "Which TWO of the following are discrete data?",
+      options: ["The number of staff in each branch","The time taken to serve each customer","The weight of each bag of flour packed","The number of faulty items in each batch"],
+      answer: [0,3],
+      wrong: {"1":"Time is measured on a continuous scale.","2":"Weight can take any value in a range: continuous data."},
+      why: "Discrete data can take only set values, usually whole numbers that are counted; continuous data is measured and can take any value in a range.",
+      rev: []
+    },
+    {
+      id: "b3e-16", o: "b3e", type: "num", marks: 2, diff: 1,
+      stem: "Tarn Events is deciding whether to hire a marquee for an outdoor fair next month. Its manager, Kofi, estimates the profit from hiring it as $18,000 if the day is sunny, $9,000 if the weather is mixed and a loss of $4,000 if it is wet. The chances are 0.5 sunny, 0.3 mixed and 0.2 wet. What is the expected profit from hiring the marquee? Give your answer to the nearest $.",
+      answer: {"value":10900,"dp":0,"unit":"$"},
+      steps: [
+        "Sunny: 0.5 x $18,000 = $9,000.",
+        "Mixed: 0.3 x $9,000 = $2,700.",
+        "Wet: 0.2 x -$4,000 = -$800.",
+        "Expected profit = $9,000 + $2,700 - $800 = $10,900."
+      ],
+      why: "An expected value weights each outcome by its probability and adds the results; a loss enters as a negative.",
+      rev: []
+    },
+    {
+      id: "b3f-16", o: "b3f", type: "match", marks: 2, diff: 1,
+      stem: "Are the following statements about the normal distribution true or false?",
+      rows: ["It is symmetrical about its mean","Its mean, median and mode are equal","About 68% of values lie within one standard deviation of the mean","The total area under the curve is 1"],
+      cols: ["True","False"],
+      answer: [0,0,0,0],
+      why: "All four are true: the bell curve is symmetrical, so mean, median and mode coincide; 68.26% lies within one standard deviation each side; the whole area is the total probability, 1.",
+      rev: []
     }
   ]
 };

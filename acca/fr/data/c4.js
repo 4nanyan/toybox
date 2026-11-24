@@ -259,7 +259,7 @@
         "Its return on capital employed against leisure companies",
         "Its surplus as a percentage of income, the higher the better",
         "Its earnings per share against the previous year",
-        "The number of residents' visits and the cost to the council per visit"
+        "Residents' visits and the council's cost per visit"
       ],
       answer: 3,
       wrong: { 0: "The Trust is not run to earn a return for owners, so a return measure built for companies does not test its aims.", 1: "A not-for-profit body aims to spend its income on its purpose; a large surplus may mean it is doing too little.", 2: "The Trust has no shareholders and no earnings per share." },

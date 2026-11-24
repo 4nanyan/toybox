@@ -227,7 +227,10 @@
       traps: [
         { wrong: "Revenue rose, so performance improved.", right: "Check margins, like-for-like figures and cash before concluding." },
         { wrong: "List every ratio's movement.", right: "Explain the important ones, with causes from the scenario." },
-        { wrong: "Suggestions can be general.", right: "Each should fix a weakness actually found in that business." }
+        { wrong: "Suggestions can be general.", right: "Each should fix a weakness actually found in that business." },
+        { wrong: "Revenue fell 9%, so the business did badly.", right: "Compare with the market: in a market down 12%, a 9% fall means market share was gained." },
+        { wrong: "Restating a figure earns the mark.", right: "The marks are for the cause from the scenario and what it means; the figure is already in front of the marker." },
+        { wrong: "Explain, discuss and evaluate ask for the same thing.", right: "Explain: cause and effect in context. Discuss: points on both sides. Evaluate: weigh them and conclude." }
       ],
       check: {
         q: "Revenue rose 10% but all of the growth came from a branch bought during the year. What does this suggest?",
@@ -398,7 +401,8 @@
           wrong: "Equity is a reward quality.",
           right: "Equity, ownership and achievability are standards; clarity, motivation and controllability are rewards."
         },
-        { wrong: "Group profit is a fair basis for a branch bonus.", right: "A branch manager cannot control it: controllability fails." }
+        { wrong: "Group profit is a fair basis for a branch bonus.", right: "A branch manager cannot control it: controllability fails." },
+        { wrong: "Analyse under headings of your own choosing.", right: "When the requirement names the four perspectives as headings, use them: the marker looks for points under each." }
       ],
       check: {
         q: "Which is one of the four perspectives of the balanced scorecard?",

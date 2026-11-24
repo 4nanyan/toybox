@@ -1828,6 +1828,45 @@
       ],
       why: "A cumulative total of the undiscounted cash flows shows when the outlay is recovered; with even flows within a year, the fraction is the amount left over that year's inflow.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "d4d-18", o: "d4d", type: "match", marks: 2, diff: 2,
+      stem: "Are the following relevant cash flows in appraising a new machine?",
+      rows: ["Depreciation on the machine","Market research paid for last year","Head office costs apportioned to the project that will not change","Interest on the loan to buy the machine, when the flows are discounted at the cost of capital"],
+      cols: ["Yes","No"],
+      answer: [1,1,1,1],
+      why: "None is relevant. Depreciation is not a cash flow; past research is sunk; unchanged apportioned costs are not incremental; financing costs are reflected in the discount rate, so counting interest too would count them twice.",
+      rev: []
+    },
+    {
+      id: "d4f-17", o: "d4f", type: "num", marks: 2, diff: 2,
+      stem: "Rhosneigr Ltd's finance team has worked out that a project has a net present value of $18,400 at a cost of capital of 8%. Their analysis shows that the NPV falls by about $4,000 for each 1% rise in the cost of capital. What is the project's estimated internal rate of return? Give your answer as a percentage to one decimal place.",
+      answer: {"value":12.6,"dp":1,"unit":"%"},
+      steps: [
+        "The NPV must fall by $18,400 to reach nil.",
+        "Rise in rate needed = $18,400 / $4,000 = 4.6%.",
+        "IRR = 8% + 4.6% = 12.6%."
+      ],
+      why: "The IRR is the rate at which NPV is nil. If NPV falls by a steady amount per 1%, divide the NPV by that fall to find how far above the current rate the IRR lies.",
+      rev: []
+    },
+    {
+      id: "d4f-18", o: "d4f", type: "mc", marks: 2, diff: 2,
+      stem: "A project has an NPV of -$6,300 at a cost of capital of 10%. Its NPV rises by about $2,100 for each 1% fall in the cost of capital. What is its estimated IRR?",
+      options: ["7.0%","13.0%","3.0%","9.7%"],
+      answer: 0,
+      wrong: {"1":"A negative NPV means the IRR is below 10%: the rate must fall, not rise.","2":"3% is how far the rate must fall, not the IRR itself.","3":"This divides $2,100 by $6,300, the ratio upside down."},
+      why: "NPV must rise by $6,300 to reach nil: $6,300 / $2,100 = 3% lower, so IRR = 10% - 3% = 7%.",
+      rev: []
+    },
+    {
+      id: "d4f-19", o: "d4f", type: "mc", marks: 2, diff: 3,
+      stem: "A project's NPV is $12,000 at 9% and $3,000 at 12%, and it falls evenly as the rate rises. What is the fall in NPV for each 1% rise in the rate, and the estimated IRR?",
+      options: ["$5,000 per 1%; IRR 11.4%","$4,500 per 1%; IRR 12.7%","$3,000 per 1%; IRR 13%","$3,000 per 1%; IRR 11%"],
+      answer: 2,
+      wrong: {"0":"This adds the two NPVs, as if one were negative.","1":"This divides the $9,000 fall by 2 instead of by the 3% between the two rates.","3":"NPV is still positive at 12%, so the IRR lies above 12%, not below it."},
+      why: "Fall per 1% = ($12,000 - $3,000) / 3 = $3,000. At 12% the NPV is $3,000, one more 1% step: IRR = 13%.",
+      rev: []
     }
   ],
   mtq: [

@@ -500,6 +500,50 @@
       wrong: { 0: "This takes 95% of the $230,000 total, flexing the overhead's fixed part and administration too.", 2: "This treats production overhead as wholly variable ($60,000 x 0.95 = $57,000).", 3: "This flexes the whole 80% total in proportion ($194,000 x 19 ÷ 16), treating every cost as variable." },
       why: "Materials $4 and labour $3 a unit: 19,000 x $7 = $133,000. Overhead: rate = $8,000 ÷ 4,000 = $2, fixed $20,000, so $58,000. Administration $30,000. Total = $221,000.",
       rev: ["solve", "fact"]
+    },
+    {
+      id: "d3a-16", o: "d3a", type: "match", marks: 2, diff: 2,
+      stem: "Are the following statements about fixed and flexible budgets true or false?",
+      rows: ["A fixed budget is the best basis for controlling variable costs when output changes","Flexing a budget replaces budgeted prices with actual prices","A flexible budget can be prepared only after the period has ended"],
+      cols: ["True","False"],
+      answer: [1,1,1],
+      why: "All three are false. When output changes, only a flexed budget compares like with like; flexing changes volumes, not prices; flexible budgets can be drawn up in advance for several activity levels.",
+      rev: []
+    },
+    {
+      id: "d3b-17", o: "d3b", type: "num", marks: 2, diff: 2,
+      stem: "Harlow Print budgets ink at $2.00 a unit for the first 10,000 units in a month. Above that level its supplier charges $2.50 for each unit beyond 10,000. Direct labour is $4 a unit and fixed costs are $18,000 a month. In March it made 13,000 units. What is the flexed budget cost for March? Give your answer to the nearest $.",
+      answer: {"value":97500,"dp":0,"unit":"$"},
+      steps: [
+        "Ink: 10,000 x $2.00 + 3,000 x $2.50 = $20,000 + $7,500 = $27,500.",
+        "Labour: 13,000 x $4 = $52,000.",
+        "Fixed costs: $18,000.",
+        "Flexed cost = $27,500 + $52,000 + $18,000 = $97,500."
+      ],
+      why: "The higher rate applies only to the units above the 10,000 threshold; fixed costs do not flex.",
+      rev: []
+    },
+    {
+      id: "d3b-18", o: "d3b", type: "mc", marks: 2, diff: 3,
+      stem: "Mendip Assembly's budget allows labour at $5 a unit. Above 6,000 units in a month, overtime raises the rate to $6 a unit for the units above 6,000 only. In April output was 7,500 units and labour cost $40,100. What is the labour variance against the flexed budget?",
+      options: ["$1,100 (F)","$4,900 (F)","$2,600 (A)","$1,100 (A)"],
+      answer: 3,
+      wrong: {"0":"Actual cost exceeded the allowance, so the variance is adverse.","1":"This charges all 7,500 units at $6, though the higher rate applies only above 6,000.","2":"This flexes every unit at $5 and ignores the overtime rate."},
+      why: "Allowance = 6,000 x $5 + 1,500 x $6 = $39,000. Actual $40,100 is $1,100 more, so adverse.",
+      rev: []
+    },
+    {
+      id: "d3b-19", o: "d3b", type: "num", marks: 2, diff: 2,
+      stem: "Corrie Mills' power cost is $6,000 a month plus $1.20 a unit for the first 20,000 units, and $1.50 for each unit made beyond 20,000. The production manager, Nadia, made 26,000 units in May. What is the budget cost allowance for power in May? Give your answer to the nearest $.",
+      answer: {"value":39000,"dp":0,"unit":"$"},
+      steps: [
+        "Fixed part: $6,000.",
+        "First 20,000 units: 20,000 x $1.20 = $24,000.",
+        "Units above 20,000: 6,000 x $1.50 = $9,000.",
+        "Allowance = $6,000 + $24,000 + $9,000 = $39,000."
+      ],
+      why: "A semi-variable cost flexes only its variable part, and a step up in the rate applies only to the units beyond the threshold.",
+      rev: []
     }
   ],
   mtq: [

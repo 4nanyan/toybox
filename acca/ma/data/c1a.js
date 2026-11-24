@@ -1654,6 +1654,24 @@
       wrong: { 0: "Storage adds cost but nothing the customer pays for, so JIT treats it as waste.", 1: "Moving parts adds cost but no value; JIT uses cell layouts to cut it.", 3: "JIT builds quality in at each step rather than inspecting faults out afterwards." },
       why: "JIT counts as value only what changes the product in a way the customer wants. Storage, moves and after-the-event inspection are waste to be cut.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "c1a4-16", o: "c1a4", type: "match", marks: 2, diff: 2,
+      stem: "Are the following statements about the economic order quantity (EOQ) true or false?",
+      rows: ["The EOQ is the order size that minimises total ordering and holding costs","At the EOQ, annual ordering cost equals annual holding cost","A higher holding cost per unit gives a lower EOQ","Doubling annual demand less than doubles the EOQ"],
+      cols: ["True","False"],
+      answer: [0,0,0,0],
+      why: "All four are true. EOQ = square root of (2 x order cost x demand / holding cost): holding cost is below the line, and demand under the root means double demand raises EOQ only by the square root of 2.",
+      rev: []
+    },
+    {
+      id: "c1a8-16", o: "c1a8", type: "mr", marks: 2, diff: 1,
+      stem: "Which TWO of the following are features of just-in-time (JIT) inventory management?",
+      options: ["Close links with a few reliable suppliers","Small, frequent deliveries of materials","Long production runs to spread set-up costs","Large buffer inventories against delays"],
+      answer: [0,1],
+      wrong: {"2":"JIT makes in small batches to demand, cutting set-up times instead.","3":"JIT aims to hold almost no inventory; buffers are waste."},
+      why: "JIT buys and makes only when needed, so it relies on dependable suppliers delivering small quantities often.",
+      rev: []
     }
   ],
   mtq: []

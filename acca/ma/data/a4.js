@@ -561,6 +561,45 @@
       wrong: { 0: "Month 2 is $3,000 over budget, less than month 4's gap.", 1: "Month 5 has the highest actual cost, but is only $3,000 over budget.", 2: "Month 6 is only $1,000 under budget." },
       why: "Gaps (actual - budget, $000): -2, +3, +1, -4, +3, -1. Month 4 is $4,000 under budget, the largest gap either way. The highest point on a line is not the largest gap.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "a4b-17", o: "a4b", type: "num", marks: 2, diff: 1,
+      stem: "Larkspur Foods' sales director wants a pie chart of last year's revenue by region for the annual review. Revenue was $252,000 in the North, $378,000 in the South, $162,000 in the East and $108,000 in the West, and the chart will have one slice for each region. What angle should the South region's slice have? Give your answer to the nearest whole degree.",
+      answer: {"value":151,"dp":0,"unit":"°"},
+      steps: [
+        "Total revenue = $252,000 + $378,000 + $162,000 + $108,000 = $900,000.",
+        "South's share = $378,000 / $900,000 = 0.42.",
+        "Angle = 0.42 x 360° = 151.2°, so 151° to the nearest degree."
+      ],
+      why: "A slice's angle is its share of the total multiplied by the 360° of the full circle.",
+      rev: []
+    },
+    {
+      id: "a4b-18", o: "a4b", type: "mc", marks: 2, diff: 2,
+      stem: "Brackley Ltd's annual report shows its total costs of $480,000 as a pie chart. The labour slice has an angle of 81°. What were Brackley's labour costs?",
+      options: ["$108,000","$388,800","$216,000","$372,000"],
+      answer: 0,
+      wrong: {"1":"This treats the 81° as if it were 81% of the total.","2":"This divides by 180°, as if the whole pie were a half circle.","3":"This is the rest of the pie: total costs less the labour slice."},
+      why: "Value = angle / 360° x total = 81 / 360 x $480,000 = $108,000. The full circle of 360° stands for the whole total.",
+      rev: []
+    },
+    {
+      id: "a4b-19", o: "a4b", type: "mc", marks: 2, diff: 2,
+      stem: "Ferndale Council spent $2.4 million on its services last year, of which $0.4 million was paid for by government grants. Its finance officer, Ruth, is drawing a pie chart of total spending by service for the council's website. Parks cost $360,000. What angle should the parks slice have?",
+      options: ["64.8°","15.0°","27.0°","54.0°"],
+      answer: 3,
+      wrong: {"0":"This divides by the $2.0 million net of grants, but the chart shows total spending.","1":"15% is the share of spending; it must be multiplied by 360°, not shown as degrees.","2":"This multiplies the 15% share by 180° instead of the full 360°."},
+      why: "Parks' share of total spending = $360,000 / $2,400,000 = 15%; 15% x 360° = 54°. The grants do not change the total being drawn.",
+      rev: []
+    },
+    {
+      id: "a4b-20", o: "a4b", type: "match", marks: 2, diff: 2,
+      stem: "Are the following statements about pie charts true or false?",
+      rows: ["A slice with an angle of 90° shows 90% of the total","A pie chart is the clearest way to show how one cost changed over twelve months","Two pie charts drawn the same size show which year's total was larger","A slice's angle is its value divided by the total, multiplied by 100"],
+      cols: ["True","False"],
+      answer: [1,1,1,1],
+      why: "All four are false. 90° is a quarter (25%) of the circle; a trend needs a line graph; same-sized pies hide the size of each total; the angle is share x 360°, not x 100.",
+      rev: []
     }
   ]
 };

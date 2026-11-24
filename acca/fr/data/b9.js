@@ -10,7 +10,8 @@
         { h: "Why shown apart", t: "Users forecast from the **continuing operations**. Showing the results of a part being sold or closed on their own line tells them what the business will earn from what it keeps." },
         { h: "Discontinued operation", t: "A **component** disposed of or held for sale that is a separate major line of business or geographical area, part of one plan to dispose of one, or a subsidiary bought only to resell." },
         { h: "Held for sale", t: "Available for **immediate sale** in its present condition, and the sale **highly probable**: management committed, a buyer search begun, a reasonable asking price, completion expected within **12 months**." },
-        { h: "Measure it", t: "First bring the carrying amount up to date (depreciation to the date of classification). Then hold the asset at the **lower** of carrying amount and **fair value less costs to sell**; a write-down is an impairment loss." },
+        { h: "Measure it", t: "First update the carrying amount under its own standard: depreciate to the classification date, and **revalue** an asset on the revaluation model (gain to OCI). Then take the **lower** of that and **fair value less costs to sell**." },
+        { h: "Write-downs and later rises", t: "A write-down to fair value less costs to sell is an **impairment loss** in profit or loss, even for a revalued asset. A later rise is a gain only up to losses **already recognised**: no higher than at classification." },
         { h: "Stop depreciating", t: "An asset held for sale is **not depreciated**. It is shown on its own line, separately from other assets; a disposal group's liabilities are shown separately from other liabilities." },
         { h: "One line in profit", t: "Profit or loss shows one figure in IFRS 18's **discontinued operations** category: the **post-tax** result plus the post-tax loss or gain on remeasurement or disposal. Comparatives are re-presented." },
         { h: "Abandoned is not sold", t: "An asset to be **abandoned** is not held for sale, because it will not be recovered by sale. A component that is closed can still be a discontinued operation once it has closed." }
@@ -48,7 +49,8 @@
         { wrong: "Use fair value less costs to sell when it is higher.", right: "Take the lower of it and the carrying amount: no gain on classification." },
         { wrong: "A plant to be closed down is held for sale.", right: "An asset to be abandoned is not sold, so it is not held for sale." },
         { wrong: "A discontinued operation is shown line by line.", right: "The face shows one post-tax figure; the analysis can go in the notes." },
-        { wrong: "Criteria met after the year end count.", right: "If they are met only after the reporting date, the asset is not held for sale at that date." }
+        { wrong: "Criteria met after the year end count.", right: "If they are met only after the reporting date, the asset is not held for sale at that date." },
+        { wrong: "A later rise in fair value less costs to sell is a gain in full.", right: "Only up to the impairment losses already recognised, so the asset goes no higher than its amount at classification." }
       ],
       check: {
         q: "How is a non-current asset held for sale measured?",
@@ -68,7 +70,8 @@
         { h: "Typical items", t: "Write-downs of **inventory** to net realisable value or of property, plant and equipment to recoverable amount, and their reversals; **restructuring** costs; disposals of assets and investments." },
         { h: "More typical items", t: "Settlements of **litigation** and other **reversals of provisions**." },
         { h: "Still in profit or loss", t: "These items stay in profit or loss for the period. They are shown apart so users see them, not moved to other comprehensive income or retained earnings." },
-        { h: "Still in its category", t: "A material item stays in its IFRS 18 **category**: an inventory write-down or a gain on selling a factory is in the **operating** category, so it is part of operating profit." }
+        { h: "Still in its category", t: "A material item stays in its IFRS 18 **category**: an inventory write-down or a gain on selling a factory is in the **operating** category, so it is part of operating profit." },
+        { h: "By nature or function", t: "Operating expenses are shown by **nature**, by **function** (cost of sales, selling, administration) or a mix. Shown by function, a single note gives depreciation, amortisation, employee benefits, impairments and inventory write-downs." }
       ],
       visual: {
         kind: "compare", title: "Disclosed on its own or not?",

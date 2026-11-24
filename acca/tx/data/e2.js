@@ -1537,11 +1537,7 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "e2b-16",
-      o: "e2b",
-      type: "num",
-      marks: 2,
-      diff: 3,
+      id: "e2b-16", o: "e2b", type: "num", marks: 2, diff: 3,
       stem: "Thornvale Ltd prepares accounts to 31 March. For the year ended 31 March 2026 its main pool was £40,000 at the start of the year, and it bought no assets shown as additions in its accounts. However, its repairs and renewals of £75,000 include £30,000 for new moveable partitions for its offices; the rest is repainting. Its office costs include £60,000 for a new air-conditioning system, an integral feature. The company claims the maximum capital allowances. What are Thornvale Ltd's capital allowances for the year? Give your answer to the nearest £.",
       answer: { value: 97200, dp: 0, unit: "£" },
       steps: [
@@ -1554,11 +1550,7 @@
       rev: []
     },
     {
-      id: "e2b-17",
-      o: "e2b",
-      type: "mc",
-      marks: 2,
-      diff: 2,
+      id: "e2b-17", o: "e2b", type: "mc", marks: 2, diff: 2,
       stem: "Quarrelton Ltd's statement of profit or loss for the year ended 31 March 2026 shows repairs of £22,000. Of this, £14,000 was spent on second-hand moveable partitions to divide its open-plan office, and £8,000 on repainting the office. The company has made no other purchases of plant in the year and claims the maximum capital allowances. How should the £14,000 be treated in working out its tax-adjusted trading profit?",
       options: [
         "Add back £14,000 and claim full expensing of £14,000",
@@ -1567,37 +1559,21 @@
         "Add back £14,000 and claim the AIA on £14,000"
       ],
       answer: 3,
-      wrong: {
-        "0": "Full expensing is only for new and unused plant; these partitions are second-hand.",
-        "1": "Repainting is a revenue repair and stays deductible; only the partitions are capital.",
-        "2": "Buying partitions is buying new plant, a capital item, not a repair of an existing asset."
-      },
+      wrong: { 0: "Full expensing is only for new and unused plant; these partitions are second-hand.", 1: "Repainting is a revenue repair and stays deductible; only the partitions are capital.", 2: "Buying partitions is buying new plant, a capital item, not a repair of an existing asset." },
       why: "Moveable partitions are plant, so their cost is capital and added back; second-hand plant gets the annual investment allowance.",
       rev: []
     },
     {
-      id: "e2b-18",
-      o: "e2b",
-      type: "mc",
-      marks: 2,
-      diff: 3,
+      id: "e2b-18", o: "e2b", type: "mc", marks: 2, diff: 3,
       stem: "Kestrova Ltd began trading on 1 July 2025 and prepared its first accounts for the nine months to 31 March 2026. In that period it bought new, unused machinery for £200,000 and new, unused integral features for its factory for £790,000. It made no other purchases of plant and claims the maximum capital allowances for the period. What are Kestrova Ltd's capital allowances for the period ended 31 March 2026?",
       options: ["£965,000", "£990,000", "£970,000", "£920,000"],
       answer: 2,
-      wrong: {
-        "0": "This scales the 50% first-year allowance by 9/12; first-year allowances are never cut for a short period.",
-        "1": "This gives an AIA of £790,000; the AIA limit is cut to £1,000,000 x 9/12 = £750,000.",
-        "3": "This scales full expensing by 9/12; only the AIA limit and WDAs are cut."
-      },
+      wrong: { 0: "This scales the 50% first-year allowance by 9/12; first-year allowances are never cut for a short period.", 1: "This gives an AIA of £790,000; the AIA limit is cut to £1,000,000 x 9/12 = £750,000.", 3: "This scales full expensing by 9/12; only the AIA limit and WDAs are cut." },
       why: "Full expensing £200,000; AIA limit £750,000 on the integral features; the other £40,000 gets the 50% FYA of £20,000. Total £970,000.",
       rev: []
     },
     {
-      id: "e2b-19",
-      o: "e2b",
-      type: "num",
-      marks: 2,
-      diff: 3,
+      id: "e2b-19", o: "e2b", type: "num", marks: 2, diff: 3,
       stem: "Lindorra Ltd changed its accounting date and prepared accounts for the six months to 31 December 2025. Its main pool at 1 July 2025 was £60,000. In the period it bought new, unused machinery for £80,000 and a second-hand lorry for £540,000. It made no disposals and claims the maximum capital allowances. What are Lindorra Ltd's capital allowances for the six months to 31 December 2025? Give your answer to the nearest £.",
       answer: { value: 589000, dp: 0, unit: "£" },
       steps: [

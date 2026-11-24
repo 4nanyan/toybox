@@ -308,20 +308,21 @@
         { t: "Share of profit of associate", d: "The investor's percentage of the associate's profit after tax for the period it was held." }
       ],
       example: {
-        scenario: "Talbira Co bought 30% of Undari Co for $800,000 when Undari's retained earnings were $500,000. At the reporting date they are $900,000. The investment is impaired by $40,000. Undari's profit after tax for the year was $250,000.",
+        scenario: "Talbira Co bought 30% of Undari Co for $800,000 on 1 April 20X6. Undari's profit after tax for the year to 31 December 20X6 was $400,000, earned evenly, and on 30 November it paid a dividend of $100,000. At the year end the investment is impaired by $20,000.",
         steps: [
-          "Post-acquisition retained earnings = $900,000 − $500,000 = $400,000.",
-          "Talbira's share = 30% x $400,000 = $120,000.",
-          "Investment = $800,000 + $120,000 − $40,000 = $880,000.",
-          "Share of profit for the year = 30% x $250,000 = $75,000, less this year's impairment if any."
+          "Profit since acquisition = $400,000 x 9/12 = $300,000 (1 April to 31 December).",
+          "Share of profit = 30% x $300,000 = $90,000; after this year's impairment of $20,000, profit or loss shows $70,000.",
+          "Dividend received = 30% x $100,000 = $30,000: not income, it reduces the investment.",
+          "Investment = $800,000 + $90,000 − $30,000 − $20,000 = $840,000."
         ],
-        answer: "Investment in associate $880,000 in non-current assets; one line of share of profit in profit or loss."
+        answer: "Share of profit of associate $70,000 (after the impairment); investment in associate $840,000 in non-current assets."
       },
       traps: [
         { wrong: "An associate's assets are added line by line.", right: "Only a single investment line and a single profit line appear." },
         { wrong: "Dividends from the associate are group income.", right: "The share of its profit already includes them; they reduce the investment." },
         { wrong: "All unrealised profit on sales to an associate is removed.", right: "Only the investor's share is removed." },
-        { wrong: "20% is a fixed line.", right: "It is a presumption: influence decides, not the percentage." }
+        { wrong: "20% is a fixed line.", right: "It is a presumption: influence decides, not the percentage." },
+        { wrong: "Take a full year's share of profit.", right: "Bought part-way through the year: share only the profit earned since acquisition." }
       ],
       check: { q: "Iltan Co holds 25% of Jiltor Co's votes and has a seat on its board. What is Jiltor?", options: ["A subsidiary", "An associate", "A simple investment"], answer: 1, why: "25% with a board seat gives significant influence but not control, so Jiltor is an associate." }
     }

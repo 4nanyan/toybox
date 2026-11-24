@@ -700,11 +700,7 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "d1c-13",
-      o: "d1c",
-      type: "mc",
-      marks: 2,
-      diff: 3,
+      id: "d1c-13", o: "d1c", type: "mc", marks: 2, diff: 3,
       stem: "Cosima Ardley owns 7,000 of the 10,000 ordinary shares in Barrowdene Ltd, an unquoted company that holds let property. On 1 August 2025 she gave 3,000 shares to her son. Values per share at that date: a 70% holding £50, a 40% holding £22 and a 30% holding £15. Which are the deemed proceeds for capital gains tax and the transfer of value for inheritance tax, before any exemptions?",
       options: [
         "CGT £262,000; IHT £45,000",
@@ -713,20 +709,12 @@
         "CGT £45,000; IHT £45,000"
       ],
       answer: 2,
-      wrong: {
-        "0": "The two values are the wrong way round: CGT uses the market value of the shares given, IHT the fall in her estate.",
-        "1": "The 3,000 shares given are a 30% holding and are valued at £15, not at the 70% price of £50.",
-        "3": "IHT does not use the value of the shares given; it uses the fall in value of Cosima's estate."
-      },
+      wrong: { 0: "The two values are the wrong way round: CGT uses the market value of the shares given, IHT the fall in her estate.", 1: "The 3,000 shares given are a 30% holding and are valued at £15, not at the 70% price of £50.", 3: "IHT does not use the value of the shares given; it uses the fall in value of Cosima's estate." },
       why: "CGT: 3,000 shares (a 30% holding) x £15 = £45,000. IHT: 7,000 x £50 = £350,000 before, less 4,000 x £22 = £88,000 after: a fall of £262,000.",
       rev: []
     },
     {
-      id: "d1c-14",
-      o: "d1c",
-      type: "num",
-      marks: 2,
-      diff: 3,
+      id: "d1c-14", o: "d1c", type: "num", marks: 2, diff: 3,
       stem: "Lysander Quayle owns 6,000 of the 10,000 ordinary shares in Kelderwick Ltd, an unquoted property investment company; he bought them all in 2010 for £18,000. On 1 November 2025 he gave 1,500 shares to his niece. Values per share at that date: a 60% holding £45, a 45% holding £20 and a 15% holding £8. Gift holdover relief is not available. What is Lysander's chargeable gain on the gift? Give your answer to the nearest £.",
       answer: { value: 7500, dp: 0, unit: "£" },
       steps: [
@@ -739,11 +727,7 @@
       rev: []
     },
     {
-      id: "d1c-15",
-      o: "d1c",
-      type: "num",
-      marks: 2,
-      diff: 2,
+      id: "d1c-15", o: "d1c", type: "num", marks: 2, diff: 2,
       stem: "On 1 December 2025 Marguerite Oyelaran gave 2,500 of her 5,500 ordinary shares in Thornbury Holdings Ltd, an unquoted company with 10,000 shares, to her son. Values per share: a 55% holding £36, a 30% holding £14 and a 25% holding £10. Her accountant has worked out the deemed proceeds for capital gains tax as £25,000. She made no other gifts in 2024/25 or 2025/26. What is the value of the potentially exempt transfer? Give your answer to the nearest £.",
       answer: { value: 150000, dp: 0, unit: "£" },
       steps: [
@@ -756,11 +740,7 @@
       rev: []
     },
     {
-      id: "d1c-16",
-      o: "d1c",
-      type: "match",
-      marks: 2,
-      diff: 2,
+      id: "d1c-16", o: "d1c", type: "match", marks: 2, diff: 2,
       stem: "Tobiah Fennimore is giving part of his controlling holding of unquoted shares to his daughter. Does each of the following apply in working out his capital gains tax or his inheritance tax on the gift?",
       rows: [
         "The value is the fall in the value of his estate",
@@ -837,16 +817,11 @@
   ],
   cr: [
     {
-      id: "cr-d1-01",
-      area: "d",
-      o: ["d1c", "d2a", "d4a", "c4a", "c5a"],
+      id: "cr-d1-01", area: "d", o: ["d1c", "d2a", "d4a", "c4a", "c5a"],
       scenario: "Rosalind Thackeray is a UK resident and long-term UK resident consultant whose income, mainly from her salary, is over £180,000 a year and will stay at about that level. She owns 8,000 of the 10,000 ordinary shares in Corbel Estates Ltd, an unquoted company that owns and lets commercial property; she bought them all in 2012 for £64,000. Corbel Estates Ltd pays a dividend of £4 a share each year. Rosalind also receives dividends of about £5,000 a year from quoted shares, which use her dividend nil rate band. On 1 December 2025 Rosalind gave 3,000 of her Corbel Estates Ltd shares to a trust for her grandchildren, and she agreed to pay any inheritance tax due on the gift. Values per share of Corbel Estates Ltd on 1 December 2025: an 80% holding £60, a 50% holding £30 and a 30% holding £22. Rosalind's only earlier gifts were £140,000 (gross, after exemptions) to another trust on 1 June 2020, on which no lifetime tax was due, and £10,000 to her son on 1 January 2025. She made no other disposals for capital gains tax in 2025/26 and has no capital losses. Her son has asked why the gift is valued at different amounts for capital gains tax and for inheritance tax, and why Rosalind cannot avoid capital gains tax on the gift.",
       items: [
         {
-          id: "cr-d1-01-1",
-          type: "num",
-          marks: 3,
-          diff: 2,
+          id: "cr-d1-01-1", type: "num", marks: 3, diff: 2,
           stem: "Calculate Rosalind's capital gains tax liability for 2025/26 on the gift of the Corbel Estates Ltd shares. Give your answer to the nearest £.",
           answer: { value: 9360, dp: 0, unit: "£" },
           steps: [
@@ -859,10 +834,7 @@
           rev: []
         },
         {
-          id: "cr-d1-01-2",
-          type: "num",
-          marks: 3,
-          diff: 3,
+          id: "cr-d1-01-2", type: "num", marks: 3, diff: 3,
           stem: "Calculate the lifetime inheritance tax payable by Rosalind on the gift of 1 December 2025. Give your answer to the nearest £.",
           answer: { value: 35500, dp: 0, unit: "£" },
           steps: [
@@ -875,10 +847,7 @@
           rev: []
         },
         {
-          id: "cr-d1-01-3",
-          type: "num",
-          marks: 2,
-          diff: 2,
+          id: "cr-d1-01-3", type: "num", marks: 2, diff: 2,
           stem: "Calculate the reduction in Rosalind's income tax liability for 2026/27 because she no longer receives dividends on the 3,000 shares given away. Assume the 2025/26 rates and allowances apply in 2026/27. Give your answer to the nearest £.",
           answer: { value: 4722, dp: 0, unit: "£" },
           steps: [
@@ -890,10 +859,7 @@
           rev: []
         },
         {
-          id: "cr-d1-01-4",
-          type: "write",
-          marks: 2,
-          diff: 2,
+          id: "cr-d1-01-4", type: "write", marks: 2, diff: 2,
           stem: "Explain to Rosalind's son why the gift is valued differently for capital gains tax and inheritance tax, and why gift holdover relief is not available.",
           guide: [
             {

@@ -989,6 +989,87 @@
       answer: [0, 2, 1, 0],
       why: "New accounts 3,920 / 4,000 = 98% (green); loans 960 / 1,200 = 80% (red); service 1,780 / 2,000 = 89% (amber); calls 8,640 / 9,000 = 96% (green).",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "f4a-16", o: "f4a", type: "match", marks: 2, diff: 1,
+      stem: "Are the following statements about performance measures true or false?",
+      rows: ["Non-financial measures can give early warning of financial problems","Short-term profit targets can lead managers to cut spending on training","Measures of long-term performance help to discourage short-termism"],
+      cols: ["True","False"],
+      answer: [0,0,0],
+      why: "All three are true: falling quality or satisfaction shows up before profit falls; annual profit targets reward cuts that harm the future; long-term measures balance them.",
+      rev: []
+    },
+    {
+      id: "f4b-16", o: "f4b", type: "mr", marks: 2, diff: 2,
+      stem: "Linfield General Hospital is funded by the government and treats patients free of charge. Its board says the hospital's performance is hard to measure. Which TWO of the following are reasons for this?",
+      options: ["It has no stakeholders to report to","It has no way of recording what it spends","Its outputs, such as treatments, have no market price","Its objectives, such as shorter waits and lower cost, may conflict"],
+      answer: [2,3],
+      wrong: {"0":"It has many stakeholders: patients, staff, government and taxpayers.","1":"Costs can be recorded; the difficulty is valuing what the spending achieves."},
+      why: "With no price for outputs there is no profit to measure, and several objectives that pull against each other mean no single measure shows success.",
+      rev: []
+    },
+    {
+      id: "f4b-17", o: "f4b", type: "mc", marks: 2, diff: 2,
+      stem: "Linfield General Hospital wants a measure of the effectiveness of its knee surgery unit, which treats patients free of charge. Which of the following would measure its effectiveness?",
+      options: ["Cost per bed-day in the unit","Patients who recover full movement, as a % of those treated","Price paid per box of surgical gloves","Revenue earned per patient treated"],
+      answer: 1,
+      wrong: {"0":"Cost per bed-day relates output to input: efficiency.","2":"The price paid for inputs measures economy.","3":"Patients are treated free, so there is no revenue to measure."},
+      why: "Effectiveness is whether the unit achieves its objective; for surgery, how many patients recover is the outcome that matters.",
+      rev: []
+    },
+    {
+      id: "f4c-16", o: "f4c", type: "mr", marks: 2, diff: 2,
+      stem: "Head office of the Arncliffe group compares the return on capital employed (ROCE) of two of its companies. Which TWO of the following differences should it adjust for before comparing the two managers' performance?",
+      options: ["One manager has negotiated lower prices from suppliers","One manager has cut selling prices to win market share","One company uses straight-line depreciation, the other reducing balance","One company has revalued its property, the other holds it at cost"],
+      answer: [2,3],
+      wrong: {"0":"Buying more cheaply is the manager's own performance, which the comparison is meant to show.","1":"Pricing is the manager's decision; adjusting it away would hide the manager's own results."},
+      why: "Differences in accounting policy distort ROCE without any difference in performance, so they are adjusted for. Decisions the managers control are left in: they are what is being judged.",
+      rev: []
+    },
+    {
+      id: "f4c-17", o: "f4c", type: "mc", marks: 2, diff: 3,
+      stem: "Kenyon plc judges its divisional managers on ROCE based on net book value. Division X earns $90,000 on assets with a net book value of $450,000 (cost $1,200,000); Division Y earns $150,000 on assets with a net book value of $1,000,000 (cost $1,250,000). X's assets are much older. What are the two divisions' returns measured on the gross cost of their assets?",
+      options: ["X 7.5%; Y 12.0%","X 20.0%; Y 15.0%","X 7.5%; Y 15.0%","X 20.0%; Y 12.0%"],
+      answer: 0,
+      wrong: {"1":"These use net book value, which flatters X's older, written-down assets.","2":"Only X is adjusted; Y must be measured on gross cost too.","3":"Only Y is adjusted; X must be measured on gross cost too."},
+      why: "X: $90,000 / $1,200,000 = 7.5%; Y: $150,000 / $1,250,000 = 12.0%. On net book value X looks better (20% against 15%) only because its assets are old.",
+      rev: []
+    },
+    {
+      id: "f4c-18", o: "f4c", type: "mc", marks: 2, diff: 2,
+      stem: "Head office of Brigstock plc is comparing the results of its two overseas subsidiaries before deciding the managers' bonuses. Which of the following should it NOT adjust for, because it reflects the manager's own performance?",
+      options: ["Head office costs apportioned on a different basis","Assets bought when inflation was much higher","A depreciation policy set by the group for that country","Overtime costs the manager chose to authorise"],
+      answer: 3,
+      wrong: {"0":"Apportioned head office costs are not controlled by the manager.","1":"Asset age and inflation distort ROCE but are not the manager's doing.","2":"A policy the group set is outside the manager's control."},
+      why: "A fair comparison removes distortions the manager cannot control, but leaves in the effects of the manager's own decisions, such as authorising overtime.",
+      rev: []
+    },
+    {
+      id: "f4d-16", o: "f4d", type: "mc", marks: 2, diff: 2,
+      stem: "Ravensworth Hospital Trust wants to cut the time it takes to send appointment letters to patients. Its administration team visits a mail-order clothing retailer, known for dispatching orders on the day they are placed, to compare the two organisations' processes. Which type of benchmarking is this?",
+      options: ["Functional benchmarking","Competitive benchmarking","Internal benchmarking","Strategic benchmarking"],
+      answer: 0,
+      wrong: {"1":"Competitive benchmarking compares with a direct rival; a clothing retailer is not one.","2":"Internal benchmarking compares units within the same organisation.","3":"Strategic benchmarking compares long-term strategy, not one operating process."},
+      why: "Functional benchmarking compares one function or process with the best performer of that function, even in an unrelated industry.",
+      rev: []
+    },
+    {
+      id: "f4d-17", o: "f4d", type: "mc", marks: 2, diff: 1,
+      stem: "Which of the following is an example of functional benchmarking by a bank?",
+      options: ["Comparing its long-term plans with those of the leading bank","Comparing its call handling with a rival bank's","Comparing call handling across its own regional centres","Comparing its call handling with an airline's call centre"],
+      answer: 3,
+      wrong: {"0":"Comparing long-term plans is strategic benchmarking.","1":"Comparing with a rival in the same industry is competitive benchmarking.","2":"Comparing its own units is internal benchmarking."},
+      why: "Functional benchmarking looks for the best practice in one function wherever it is found, often in an unrelated industry.",
+      rev: []
+    },
+    {
+      id: "f4d-18", o: "f4d", type: "match", marks: 2, diff: 2,
+      stem: "Is each of the following an example of functional benchmarking?",
+      rows: ["A hotel chain compares its laundry with that of a large hospital","A brewer compares its delivery scheduling with a parcel courier's","A university compares its payroll processing with a retailer's"],
+      cols: ["Yes","No"],
+      answer: [0,0,0],
+      why: "All three are: each compares one function (laundry, delivery scheduling, payroll) with an organisation in a different industry that performs it well.",
+      rev: []
     }
   ],
   mtq: [

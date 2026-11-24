@@ -101,7 +101,8 @@
         { wrong: "Public bodies have one aim: saving money.", right: "Cost is one aim among several, with quality, access and fairness." },
         { wrong: "Every objective can be maximised at once.", right: "Objectives conflict; bodies usually satisfice." },
         { wrong: "Priorities, once set, stay fixed.", right: "They can change with politics, funding and public opinion." },
-        { wrong: "A manager hitting one target is doing well.", right: "Other objectives may have been sacrificed to hit it." }
+        { wrong: "A manager hitting one target is doing well.", right: "Other objectives may have been sacrificed to hit it." },
+        { wrong: "Asked about problems of measuring performance, say how well the body did.", right: "Answer the measure asked about: why measuring is hard here (conflicting aims, no profit yardstick), not whether results were good." }
       ],
       check: {
         q: "What makes multiple objectives harder to manage in a public body than in a company?",
@@ -166,16 +167,17 @@
     },
     e3d: {
       cap: "Value for money",
-      tldr: "Value for money means economy (spending less on inputs), efficiency (more output per input) and effectiveness (meeting the objectives).",
+      tldr: "Value for money: economy (right inputs at the lowest cost), efficiency (most output per input) and effectiveness (objectives achieved).",
       icon: "target",
       points: [
         { h: "Value for money", t: "The public sector's stand-in for profit: the best mix of services from the resources available. It is judged through the **three Es**." },
-        { h: "Economy", t: "**Spending less**: getting inputs of the right quality at the lowest cost. Measures: price paid per unit of input against budget or other buyers." },
-        { h: "Efficiency", t: "**Spending well**: the most output from the inputs used. Measures: output per input (patients per nurse) or cost per unit of output." },
-        { h: "Effectiveness", t: "**Spending wisely**: how far outputs achieve the objectives. Measures: outcomes such as recovery rates or falls in crime." },
+        { h: "Economy", t: "Acquiring inputs of the **right quality and quantity at the lowest cost** (spending less, but not at any price). Measures: price paid per unit of input against budget or other buyers." },
+        { h: "Efficiency", t: "The relationship between **outputs and inputs**: the most output from the inputs used (spending well). Measures: output per input (patients per nurse) or cost per unit of output." },
+        { h: "Effectiveness", t: "How far outputs **achieve the objectives** (spending wisely). Measures: outcomes such as recovery rates or falls in crime." },
         { h: "The Es can conflict", t: "Cheaper inputs can harm effectiveness; pushing efficiency can lower quality. Value for money needs **all three** together." },
         { h: "Judging value for money", t: "Compare with **budget**, earlier years and similar bodies; external auditors may review value for money." },
-        { h: "Limits", t: "Effectiveness is the **hardest** to measure, outside factors affect outcomes, and the Es can be gamed one at a time." }
+        { h: "Limits", t: "Effectiveness is the **hardest** to measure, outside factors affect outcomes, and the Es can be gamed one at a time." },
+        { h: "One measure, two Es", t: "Some measures fit more than one E. Time from referral to treatment can be **efficiency** (how fast resources reach users) or **effectiveness** (a prompt-treatment objective): say which and why." }
       ],
       visual: {
         kind: "flow", title: "The three Es",
@@ -207,7 +209,9 @@
         { wrong: "Value for money means spending as little as possible.", right: "That is economy alone; efficiency and effectiveness matter too." },
         { wrong: "Cost per unit of output is an economy measure.", right: "It relates inputs to outputs, so it measures efficiency." },
         { wrong: "An efficient service is effective.", right: "A service can produce much output that does not meet its objectives." },
-        { wrong: "Effectiveness is easy to measure.", right: "Outcomes are often hard to measure and affected by outside factors." }
+        { wrong: "Effectiveness is easy to measure.", right: "Outcomes are often hard to measure and affected by outside factors." },
+        { wrong: "Economy is minimising cost.", right: "Incomplete, so it scores nothing: economy is acquiring inputs of the right quality and quantity at the lowest cost." },
+        { wrong: "Use your own headings when the question gives some.", right: "Asked to use economy, efficiency and effectiveness as headings, put every point under one of them." }
       ],
       check: {
         q: "Which of the three Es is about the price paid for inputs?",
@@ -1417,7 +1421,7 @@
             { p: "Economy improved on premises: other running costs fell from $480,000 to $420,000 after the move to cheaper premises.", m: 1 },
             { p: "Efficiency improved: cost per session fell from $50.00 to about $45.00 and sessions per therapist rose from 1,200 to about 1,333.", m: 1 },
             { p: "But the efficiency gain comes largely from shorter sessions (30 rather than 45 minutes): a session is not the same output as before, so the comparison flatters 20X6.", m: 1 },
-            { p: "Effectiveness on waiting improved: the average wait fell from 7 to 5 weeks, now within the 6-week target.", m: 1 },
+            { p: "Waiting improved: the average wait fell from 7 to 5 weeks, now within the 6-week target. Credit it under effectiveness (the objective of prompt treatment) or efficiency (how quickly the service's resources reach patients), with the reason given.", m: 1 },
             { p: "Effectiveness on mobility fell: the share meeting their goal dropped from 80.0% to about 73.0%, below the 80% target; fewer patients met their goal (4,672 against 4,800) although more were treated.", m: 1 },
             { p: "Sessions per patient rose from 8.0 to 8.75: patients needed more, shorter sessions, which suggests treatment is less effective per session.", m: 1 },
             { p: "Cost per patient discharged barely fell ($400 to about $394), and cost per patient meeting their mobility goal rose from $500 to about $539: each successful outcome cost more.", m: 1 },
@@ -1426,8 +1430,8 @@
             { p: "Total spending of $2,520,000 exceeded the $2,500,000 budget by $20,000 in 20X6, whereas 20X5's $2,400,000 was within its $2,450,000 budget.", m: 1 },
             { p: "Conclusion: the chair's claim is not supported; it rests on the published waiting time and cost per session (outputs), while effectiveness on the main health objective, the most important E, has fallen.", m: 1 }
           ],
-          model: "Economy is mixed. Average pay per therapist rose from $48,000 to $50,000 because the extra therapists had to be recruited on a higher pay scale, so staff inputs cost more. Against this, premises and other running costs fell from $480,000 to $420,000 after the move to cheaper premises. Total spending rose to $2,520,000, $20,000 over the budget of $2,500,000, whereas in 20X5 the service spent $2,400,000 against a budget of $2,450,000.\n\nEfficiency appears to have improved strongly: cost per session fell from $50.00 to $45.00 and each therapist delivered 1,333 sessions instead of 1,200. However, much of this comes from cutting sessions from 45 to 30 minutes. A shorter session is a smaller unit of output, so the figures overstate the real gain. Patients now need 8.75 sessions each on average, against 8.0 before, so cost per patient discharged fell only from $400 to about $394, and cost per patient who met their mobility goal rose from $500 to about $539.\n\nEffectiveness is where the picture worsens. The average wait fell from 7 to 5 weeks, meeting the 6-week target, which is a real improvement. But the share of patients meeting their mobility goal fell from 80.0% to 73.0%, below the 80% target; in absolute terms 4,672 patients met their goal against 4,800 the year before, even though 400 more were discharged. Complaints rose from 60 to 96, or from 10 to 15 per 1,000 patients, which supports the patient groups' concerns about session length and access. Therapists' time on paperwork and the loss of two experienced therapists suggest quality may fall further.\n\nThe chair's claim is therefore not supported. It rests on the waiting time the league table publishes and on cost per session, both outputs. The service is cheaper per session and quicker to reach, but it restores mobility less well, which is its main purpose. Value for money requires economy, efficiency and effectiveness together, and the fall in effectiveness outweighs the efficiency gain.",
-          rev: ["solve", "fact"]
+          model: "Economy is mixed. Average pay per therapist rose from $48,000 to $50,000 because the extra therapists had to be recruited on a higher pay scale, so staff inputs cost more. Against this, premises and other running costs fell from $480,000 to $420,000 after the move to cheaper premises. Total spending rose to $2,520,000, $20,000 over the budget of $2,500,000, whereas in 20X5 the service spent $2,400,000 against a budget of $2,450,000.\n\nEfficiency appears to have improved strongly: cost per session fell from $50.00 to $45.00 and each therapist delivered 1,333 sessions instead of 1,200. However, much of this comes from cutting sessions from 45 to 30 minutes. A shorter session is a smaller unit of output, so the figures overstate the real gain. Patients now need 8.75 sessions each on average, against 8.0 before, so cost per patient discharged fell only from $400 to about $394, and cost per patient who met their mobility goal rose from $500 to about $539.\n\nEffectiveness is where the picture worsens. The average wait fell from 7 to 5 weeks, meeting the 6-week target, which is a real improvement; I treat it as effectiveness because prompt treatment is one of the board's objectives, though it can also be seen as efficiency, since it shows how quickly the service's resources reach patients. But the share of patients meeting their mobility goal fell from 80.0% to 73.0%, below the 80% target; in absolute terms 4,672 patients met their goal against 4,800 the year before, even though 400 more were discharged. Complaints rose from 60 to 96, or from 10 to 15 per 1,000 patients, which supports the patient groups' concerns about session length and access. Therapists' time on paperwork and the loss of two experienced therapists suggest quality may fall further.\n\nThe chair's claim is therefore not supported. It rests on the waiting time the league table publishes and on cost per session, both outputs. The service is cheaper per session and quicker to reach, but it restores mobility less well, which is its main purpose. Value for money requires economy, efficiency and effectiveness together, and the fall in effectiveness outweighs the efficiency gain.",
+          rev: []
         },
         {
           id: "cr-e3-01-3", type: "write", marks: 6, diff: 2,
@@ -1449,7 +1453,7 @@
           rev: ["solve", "fact"]
         }
       ],
-      rev: ["solve", "fact"]
+      rev: []
     },
     {
       id: "cr-e3-02", area: "e", o: ["e3a", "e3b", "e3c", "e3d"],

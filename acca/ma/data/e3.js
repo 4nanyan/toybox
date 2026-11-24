@@ -511,6 +511,74 @@
       wrong: { 0: "An adverse sales volume variance means fewer units were sold than budgeted, not more.", 1: "This divides by the budgeted profit per unit of $7.50 instead of the contribution per unit.", 2: "This divides by the fixed overhead per unit of $12.50 instead of the contribution per unit." },
       why: "Budgeted contribution = $30,000 + $50,000 = $80,000, or $20 a unit. The variance is 300 units ($6,000 ÷ $20), adverse, so sales were 4,000 - 300 = 3,700 units.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "e3a-20", o: "e3a", type: "num", marks: 2, diff: 2,
+      stem: "Ardley Ltd uses standard absorption costing. Its operating statement for June shows an actual profit of $51,300. The selling price variance was $3,600 (F) and the cost variances, fixed overhead volume included, totalled $9,900 (A). The statement shows standard profit on actual sales as a subtotal. What was the standard profit on actual sales? Give your answer to the nearest $.",
+      answer: {"value":57600,"dp":0,"unit":"$"},
+      steps: [
+        "Working back from actual profit, reverse each variance.",
+        "Take off the favourable price variance: $51,300 - $3,600 = $47,700.",
+        "Add back the adverse cost variances: $47,700 + $9,900 = $57,600."
+      ],
+      why: "Standard profit on actual sales + selling price variance + cost variances = actual profit. Working backwards, deduct what was added (favourable) and add back what was deducted (adverse).",
+      rev: []
+    },
+    {
+      id: "e3a-21", o: "e3a", type: "mc", marks: 2, diff: 2,
+      stem: "Holbeck Ltd uses standard absorption costing and makes one product, with a standard profit of $14 a unit. Its operating statement shows a standard profit on actual sales of $91,000 and a sales volume profit variance of $7,000 (F). How many units did Holbeck budget to sell?",
+      options: ["7,000","6,000","6,500","500"],
+      answer: 1,
+      wrong: {"0":"This adds the favourable variance to reach budgeted profit; budgeted profit is standard profit on actual sales less a favourable volume variance.","2":"This is the number of units actually sold ($91,000 / $14).","3":"This is only the difference between actual and budgeted units."},
+      why: "Actual units = $91,000 / $14 = 6,500. A favourable volume variance of $7,000 is 500 units above budget, so budgeted sales were 6,000 units.",
+      rev: []
+    },
+    {
+      id: "e3a-22", o: "e3a", type: "num", marks: 2, diff: 2,
+      stem: "Calver Ltd uses standard absorption costing. Its actual profit for August was $47,250, and its variances are shown below. What was its budgeted profit for August? Give your answer to the nearest $.",
+      table: {"caption":"Calver Ltd: variances for August","head":["Variance","$"],"rows":[["Selling price","2,250 (A)"],["Sales volume profit","3,000 (F)"],["Materials (total)","1,800 (F)"],["Labour (total)","4,200 (A)"],["Fixed overhead expenditure","1,500 (A)"],["Fixed overhead volume","2,000 (F)"]]},
+      answer: {"value":48400,"dp":0,"unit":"$"},
+      steps: [
+        "Favourable: $3,000 + $1,800 + $2,000 = $6,800.",
+        "Adverse: $2,250 + $4,200 + $1,500 = $7,950.",
+        "Net variance = $1,150 adverse.",
+        "Budgeted profit = actual profit + net adverse variance = $47,250 + $1,150 = $48,400."
+      ],
+      why: "Budgeted profit + favourable - adverse variances = actual profit, so budgeted profit = actual profit - favourable + adverse.",
+      rev: []
+    },
+    {
+      id: "e3b-20", o: "e3b", type: "mc", marks: 2, diff: 3,
+      stem: "Dinas Ltd uses standard marginal costing. Its actual contribution for the quarter was $126,400. Its variances were: selling price $4,800 (F), materials $2,100 (A), labour $3,500 (F), variable overhead $900 (A) and fixed overhead expenditure $2,000 (A). What was the standard contribution on actual sales?",
+      options: ["$131,700","$123,100","$121,100","$121,600"],
+      answer: 2,
+      wrong: {"0":"This reverses every variance's direction.","1":"This also adds back the fixed overhead expenditure variance, which comes after actual contribution.","3":"This reverses the selling price variance only and ignores the variable cost variances."},
+      why: "Working back from actual contribution: $126,400 - $4,800 + $2,100 - $3,500 + $900 = $121,100. The fixed overhead variance is ignored: fixed overhead is deducted below actual contribution.",
+      rev: []
+    },
+    {
+      id: "e3b-21", o: "e3b", type: "num", marks: 2, diff: 2,
+      stem: "Elwick Ltd uses standard marginal costing. Its budgeted profit for the year is $30,000, its budgeted fixed overhead is $45,000 and its standard contribution is $15 a unit. It sold 4,800 units. What is the size of the sales volume contribution variance? Give your answer to the nearest $.",
+      answer: {"value":3000,"dp":0,"unit":"$"},
+      steps: [
+        "Budgeted contribution = $30,000 + $45,000 = $75,000.",
+        "Budgeted sales = $75,000 / $15 = 5,000 units.",
+        "Variance = (4,800 - 5,000) x $15 = $3,000 (adverse)."
+      ],
+      why: "Budgeted units come from budgeted contribution, which is budgeted profit plus fixed overhead. The volume variance values the shortfall at standard contribution.",
+      rev: []
+    },
+    {
+      id: "e3b-22", o: "e3b", type: "num", marks: 2, diff: 3,
+      stem: "Fforde Ltd uses standard marginal costing, with a standard contribution of $12 a unit. For October its actual profit was $22,600 and its actual fixed overhead $48,000 (budget $50,000). The selling price variance was $1,800 (F) and the variable cost variances totalled $3,800 (A). How many units did Fforde sell in October? Give your answer to the nearest unit.",
+      answer: {"value":6050,"dp":0,"unit":"units"},
+      steps: [
+        "Actual contribution = actual profit + actual fixed overhead = $22,600 + $48,000 = $70,600.",
+        "Standard contribution on actual sales = $70,600 - $1,800 + $3,800 = $72,600.",
+        "Units sold = $72,600 / $12 = 6,050."
+      ],
+      why: "Standard contribution on actual sales = actual units x standard contribution. Work back to it from actual contribution, leaving out the fixed overhead expenditure variance.",
+      rev: []
     }
   ],
   mtq: [
