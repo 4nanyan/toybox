@@ -252,7 +252,7 @@
         "Net = $10,000 - $9,000 - $3,600 = $2,600 A: profit fell by $2,600."
       ],
       why: "Variances caused by one decision are judged together. The favourable price variance is more than offset by the usage and efficiency variances it caused.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7a-02", o: "d7a", type: "num", marks: 2, diff: 2,
@@ -264,7 +264,7 @@
         "Net = $20,000 - $22,000 = $2,000 A."
       ],
       why: "A price cut gives an adverse price variance and a favourable volume variance; judged together, the extra volume did not pay for the lower price.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7a-03", o: "d7a", type: "mr", marks: 2, diff: 2,
@@ -278,7 +278,7 @@
         4: "$400 is 4% of $10,000, under the 5% limit."
       },
       why: "Material price is $3,900 ÷ $60,000 = 6.5% and labour efficiency $2,200 ÷ $40,000 = 5.5%, both above 5%. Significance is judged against the standard cost, not by dollar size alone.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7a-04", o: "d7a", type: "mc", marks: 2, diff: 2,
@@ -291,7 +291,7 @@
         3: "This is only the fall in the budget caused by lower output, not a measure of control."
       },
       why: "Flexed budget = 9,000 x $10 = $90,000. Actual $94,500 is $4,500 more: an adverse variance. Comparing with the fixed budget would hide overspending behind lower volume.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7a-05", o: "d7a", type: "num", marks: 2, diff: 1,
@@ -302,7 +302,7 @@
         "Percentage = $5,400 ÷ $90,000 x 100 = 6.0%."
       ],
       why: "Expressing a variance as a percentage of the standard cost of actual output shows its significance better than its dollar size.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7a-06", o: "d7a", type: "mc", marks: 2, diff: 2,
@@ -320,7 +320,7 @@
         3: "The rate variance is only one of three effects of the change."
       },
       why: "Trainees cost less an hour but work more slowly and waste more: $3,000 F - $4,500 A - $2,000 A = $3,500 A overall. Linked variances are judged together.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7a-07", o: "d7a", type: "match", marks: 2, diff: 2,
@@ -334,7 +334,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Flexing removes the effect of volume, and trends matter as well as size. Favourable variances may come from loose standards or poor practice, and planning variances are outside the manager's control.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7a-08", o: "d7a", type: "mc", marks: 2, diff: 2,
@@ -352,7 +352,7 @@
         3: "Waiting lets the cost of the problem keep growing."
       },
       why: "A variance that doubles each month points to a growing cause, such as machine wear, even while each monthly figure is under the limit. Trends are part of judging significance.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7a-09", o: "d7a", type: "mc", marks: 2, diff: 2,
@@ -370,7 +370,7 @@
         2: "Yorvessa chose the standard; the fix is a realistic standard, not relabelling the variance."
       },
       why: "An ideal standard cannot be met, so an adverse efficiency variance is built in. Before judging staff, the standard should be made attainable.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7a-10", o: "d7a", type: "mc", marks: 2, diff: 1,
@@ -388,7 +388,7 @@
         3: "Usage is mainly production's responsibility, though her buying can affect it."
       },
       why: "The operational variance compares what she paid with the revised market price, so it measures only what she controlled.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7a-11", o: "d7a", type: "mr", marks: 2, diff: 2,
@@ -407,7 +407,7 @@
         4: "Dollar size alone ignores the size of the cost it relates to."
       },
       why: "Investigation is worth it when a variance is significant relative to its standard, and when the likely saving from correcting it is greater than the cost of looking into it. Controllability and trend also matter.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7a-12", o: "d7a", type: "mc", marks: 2, diff: 2,
@@ -420,7 +420,7 @@
         3: "Statement 2 is true: variances are often interdependent."
       },
       why: "Favourable variances need questioning as much as adverse ones, and interdependent variances must be linked to judge the decisions behind them.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7a-13", o: "d7a", type: "mc", marks: 2, diff: 2,
@@ -438,7 +438,7 @@
         3: "The market size is outside her control."
       },
       why: "The adverse market size variance is a planning matter. The favourable market share variance shows she won more than the budgeted share of the actual market.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7a-14", o: "d7a", type: "mc", marks: 2, diff: 3,
@@ -456,7 +456,7 @@
         3: "Pay rates affect the rate variance, not efficiency."
       },
       why: "A favourable variance can come from deferring spending. Here the saving in maintenance has shown up as lost time in production, so the favourable variance is not good performance.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7a-15", o: "d7a", type: "mc", marks: 2, diff: 3,
@@ -474,7 +474,7 @@
         3: "This ignores the planning variance caused by the harder design."
       },
       why: "Planning + operational = total, so operational = $3,000 A - $5,000 A = $2,000 F. Against a fair, revised standard the workforce did well.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7b-01", o: "d7b", type: "num", marks: 2, diff: 1,
@@ -485,7 +485,7 @@
         "Saving over 12 months = $4,800 x 12 = $57,600."
       ],
       why: "An operational variance measures avoidable cost against a fair standard, so removing its cause saves the variance for each future period.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7b-02", o: "d7b", type: "mc", marks: 2, diff: 2,
@@ -498,7 +498,7 @@
         2: "This revises the price but keeps the old quantity."
       },
       why: "Lasting planning changes should be built into future budgets: 6,000 x 2.4 kg x $5.50 = $79,200.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7b-03", o: "d7b", type: "num", marks: 2, diff: 2,
@@ -509,7 +509,7 @@
         "Saving = 2,000 x 0.4 x $20 = $16,000."
       ],
       why: "The operational efficiency variance puts a value on the excess time, which is what the training would save; it can then be compared with the cost of the training.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7b-04", o: "d7b", type: "num", marks: 2, diff: 2,
@@ -520,7 +520,7 @@
         "Contribution regained = 1,000 x $40 = $40,000."
       ],
       why: "The adverse market share variance of $40,000 is the contribution a return to the budgeted share would win back.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7b-05", o: "d7b", type: "mc", marks: 2, diff: 1,
@@ -533,7 +533,7 @@
         3: "Investigation looks into a variance that has already arisen."
       },
       why: "Feed-forward control compares a forecast with the plan and acts before the problem happens.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7b-06", o: "d7b", type: "match", marks: 2, diff: 2,
@@ -547,7 +547,7 @@
       cols: ["Training", "Preventive maintenance", "Faster order fulfilment", "Planned, contracted buying"],
       answer: [1, 3, 0, 2],
       why: "Each action removes the root cause: maintenance prevents breakdowns, planned buying avoids premium prices, training cuts waste by new operators, and faster fulfilment wins back customers lost on delivery.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7b-07", o: "d7b", type: "mr", marks: 2, diff: 2,
@@ -566,7 +566,7 @@
         4: "More of the same poor material would make the problem worse."
       },
       why: "Fixing the source of the poor material, and catching faulty batches before use, removes the root cause of the adverse usage.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7b-08", o: "d7b", type: "mc", marks: 2, diff: 2,
@@ -579,7 +579,7 @@
         3: "Statement 1 is true: planning variances measure forecasting errors."
       },
       why: "Planning variances measure how far the plan was wrong, so they guide future forecasts. Operational variances call for action on their causes, not just an explanation.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7b-09", o: "d7b", type: "mc", marks: 2, diff: 2,
@@ -597,7 +597,7 @@
         3: "The team's own way of working is controllable, so it is operational."
       },
       why: "A lasting favourable variance in one team, but not others, suggests a better method that could improve everyone's performance; standards could later be tightened.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7b-10", o: "d7b", type: "mc", marks: 2, diff: 2,
@@ -615,7 +615,7 @@
         3: "Last year's actuals build in last year's inefficiencies."
       },
       why: "Raising attainable standards gradually keeps targets demanding but within reach, so each improvement becomes the base for the next.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7b-11", o: "d7b", type: "mr", marks: 2, diff: 3,
@@ -634,7 +634,7 @@
         4: "The variance is useful once the standard is right."
       },
       why: "The planning variance showed the standard ignored learning. Next year's standard should follow the curve, and stop falling when the learning effect ends.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7b-12", o: "d7b", type: "mc", marks: 2, diff: 1,
@@ -652,7 +652,7 @@
         3: "Valuing the saving shows whether an action is worth its cost."
       },
       why: "Variances used to blame make people hide problems and resist targets; used to learn, they point to causes and actions.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7b-13", o: "d7b", type: "mc", marks: 2, diff: 3,
@@ -670,7 +670,7 @@
         3: "The cause is known and the saving clear, so waiting only adds cost."
       },
       why: "The excess cost is $6,000 x 12 = $72,000 a year, so a $50,000 contract that removes it saves about $22,000, before any gain in quality or delivery.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7b-14", o: "d7b", type: "match", marks: 2, diff: 2,
@@ -684,7 +684,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Lasting changes belong in future standards, and repeated favourable variances may reveal slack. Feedback acts after the event; feed-forward acts before. A known cause still has to be removed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7c-01", o: "d7c", type: "mc", marks: 2, diff: 2,
@@ -702,7 +702,7 @@
         3: "She sees the target as impossible, not easy."
       },
       why: "A target seen as unattainable lowers a person's aspiration level; with no say in setting it, she has no reason to accept it and gives up.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7c-02", o: "d7c", type: "mr", marks: 2, diff: 2,
@@ -721,7 +721,7 @@
         4: "Participation does not remove competing interests between departments."
       },
       why: "People who help set targets tend to own them, but those who will be judged on the targets have a reason to make them easy.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7c-03", o: "d7c", type: "match", marks: 2, diff: 2,
@@ -735,7 +735,7 @@
       cols: ["Feedback", "Personal goals", "Group norms", "Controllability"],
       answer: [3, 0, 2, 1],
       why: "Blame for an uncontrollable event is a controllability problem; late reports are poor feedback; peer pressure is a group norm; a manager pursuing his own financial need over the firm's is a matter of personal goals.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7c-04", o: "d7c", type: "mc", marks: 2, diff: 1,
@@ -748,7 +748,7 @@
         3: "Management by exception is focusing on significant variances."
       },
       why: "Goal congruence is the aim of a performance system: people acting in their own interest also act in the organisation's interest.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7c-05", o: "d7c", type: "mc", marks: 2, diff: 2,
@@ -766,7 +766,7 @@
         3: "Feed-forward control is acting on forecasts, not withholding them."
       },
       why: "Tariq knows more than his director about what is achievable, and uses that knowledge to secure an easy target: budget slack made possible by information asymmetry.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7c-06", o: "d7c", type: "mc", marks: 2, diff: 2,
@@ -779,7 +779,7 @@
         3: "Statement 1 is true: a demanding, attainable target raises effort."
       },
       why: "Performance rises with difficulty up to the point where the target is still seen as attainable; beyond it, people reject the target and effort falls.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7c-07", o: "d7c", type: "mc", marks: 2, diff: 2,
@@ -797,7 +797,7 @@
         2: "Managers protect their own figures rather than help other departments."
       },
       why: "A rigid, budget-driven style creates fear of missing targets, so managers protect themselves by making the targets easy and hiding problems.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7c-08", o: "d7c", type: "mr", marks: 2, diff: 2,
@@ -816,7 +816,7 @@
         4: "Blame for uncontrollable changes feels unfair and demotivates."
       },
       why: "Controllable targets feel fair, and prompt, clear feedback lets managers see their progress and correct problems in time.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7c-09", o: "d7c", type: "mc", marks: 2, diff: 2,
@@ -834,7 +834,7 @@
         3: "One case cannot show that recognition always beats pay."
       },
       why: "Recognition, status and responsibility meet personal needs and can motivate as effectively as a bonus.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7c-10", o: "d7c", type: "match", marks: 2, diff: 2,
@@ -848,7 +848,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "Participation helps acceptance and rewards steer effort. Culture shapes how budgets are set and used, and late feedback has much less effect than prompt feedback.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7c-11", o: "d7c", type: "mc", marks: 2, diff: 3,
@@ -866,7 +866,7 @@
         3: "Nothing in the scheme rewards early reporting."
       },
       why: "With an all-or-nothing reward and the bonus already lost, the manager gains by moving costs into this year (or income into next) to make next year's target easier: rewards shape behaviour.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7c-12", o: "d7c", type: "mc", marks: 2, diff: 1,
@@ -884,7 +884,7 @@
         2: "Rewards linked to targets focus effort on them."
       },
       why: "An accounting policy for buildings has no direct bearing on behaviour; participation, difficulty and rewards are central influences.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7c-13", o: "d7c", type: "mc", marks: 2, diff: 2,
@@ -902,7 +902,7 @@
         3: "Managers cannot act on information they do not see."
       },
       why: "A flexible style that weighs variances alongside other evidence of performance encourages honesty and long-term thinking.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7c-14", o: "d7c", type: "mc", marks: 2, diff: 2,
@@ -920,7 +920,7 @@
         3: "Nothing suggests his costs are uncontrollable."
       },
       why: "People's own needs, here job security, shape the targets they seek and how they behave towards them.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7d-01", o: "d7d", type: "mc", marks: 2, diff: 1,
@@ -938,7 +938,7 @@
         3: "Small daily orders usually lose bulk discounts and raise the price paid."
       },
       why: "A target on price alone rewards a low price, so cheaper, poorer material may be bought; the cost appears later as waste and rework.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7d-02", o: "d7d", type: "mr", marks: 2, diff: 2,
@@ -957,7 +957,7 @@
         4: "Sharing good methods benefits the whole business."
       },
       why: "An efficiency target can lead to rushed, lower-quality work and to skipping training that would pay off later, both of which harm the business.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7d-03", o: "d7d", type: "num", marks: 2, diff: 2,
@@ -968,7 +968,7 @@
         "= (22,000 - 20,000) x $5 = $10,000 favourable."
       ],
       why: "Making more than budget over-absorbs fixed overhead, giving a favourable volume variance, though no cost was saved and 2,000 unsold units now sit in inventory.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7d-04", o: "d7d", type: "match", marks: 2, diff: 2,
@@ -977,7 +977,7 @@
       cols: ["Producing more than demand", "Buying cheap, poor material", "Postponing servicing"],
       answer: [1, 0, 2],
       why: "Price targets reward cheap buying, volume targets reward extra output whether or not it sells, and expenditure targets reward cutting spending such as servicing now at the cost of later breakdowns.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7d-05", o: "d7d", type: "mc", marks: 2, diff: 2,
@@ -995,7 +995,7 @@
         3: "Constant adverse variances tend to make people defensive, not open."
       },
       why: "Ideal standards cannot be met, so variances are always adverse; staff see targets as unfair and morale and effort fall.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7d-06", o: "d7d", type: "mc", marks: 2, diff: 2,
@@ -1008,7 +1008,7 @@
         3: "Both statements describe how variances affect motivation."
       },
       why: "Variances motivate when they are fair and timely, and demotivate when they blame people for what they cannot control.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7d-07", o: "d7d", type: "mc", marks: 2, diff: 3,
@@ -1026,7 +1026,7 @@
         3: "An underspend in his own department is operational, not planning."
       },
       why: "If underspending is punished by a lower budget, managers spend up to budget whether or not the spending is needed: a common dysfunctional result of expenditure targets.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7d-08", o: "d7d", type: "mr", marks: 2, diff: 2,
@@ -1045,7 +1045,7 @@
         4: "Unrevised budgets blame managers for uncontrollable changes."
       },
       why: "Judging linked variances together stops one manager gaining at another's expense, and quality measures stop cost targets being met by cutting quality.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7d-09", o: "d7d", type: "mc", marks: 2, diff: 2,
@@ -1063,7 +1063,7 @@
         3: "Efficiency variances use a flexed standard for actual output."
       },
       why: "When a manager sets the standards he is rewarded against, padding them is the easiest route to favourable variances; the variances then show slack, not good work.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7d-10", o: "d7d", type: "match", marks: 2, diff: 2,
@@ -1077,7 +1077,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 0],
       why: "Over-production over-absorbs overhead, blame breeds concealment, and cutting maintenance cuts spending now. Separate departmental targets often lead managers to protect their own figures rather than co-operate.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7d-11", o: "d7d", type: "mc", marks: 2, diff: 2,
@@ -1095,7 +1095,7 @@
         2: "Pay rates are not affected by how material is bought."
       },
       why: "Bulk buying for a price variance builds stock, which costs money to hold, ties up cash and may spoil or become obsolete.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7d-12", o: "d7d", type: "mc", marks: 2, diff: 1,
@@ -1113,7 +1113,7 @@
         2: "Controllable targets feel fair."
       },
       why: "Standards set at perfect (ideal) conditions are never met, so they tend to demotivate rather than motivate.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7d-13", o: "d7d", type: "mc", marks: 2, diff: 3,
@@ -1131,7 +1131,7 @@
         3: "Inspection may be justified if the batches are poor."
       },
       why: "Each manager protects his own variance: the buyer by buying cheap, production by rejecting batches. Separate narrow targets can create conflict instead of co-operation.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7d-14", o: "d7d", type: "mc", marks: 2, diff: 2,
@@ -1149,7 +1149,7 @@
         2: "A share of long-term profit would encourage the new method."
       },
       why: "Short-term efficiency targets punish the early slowdown of a new method, so staff resist changes that would help the business later: short-termism.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7d-15", o: "d7d", type: "mr", marks: 2, diff: 2,
@@ -1168,7 +1168,7 @@
         4: "A volume target encourages producing more, not better."
       },
       why: "Quality measures alongside the efficiency variance stop the team gaining on speed at the expense of faults that cost the business more.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7e-01", o: "d7e", type: "mc", marks: 2, diff: 1,
@@ -1186,7 +1186,7 @@
         3: "A favourable variance suggests a standard that is high, not low."
       },
       why: "JIT aims to hold almost no stock, so a discount won by bulk buying works against it, however good it makes the price variance look.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7e-02", o: "d7e", type: "mr", marks: 2, diff: 2,
@@ -1205,7 +1205,7 @@
         4: "Most standards are attainable, allowing for normal loss, not zero defects."
       },
       why: "TQM aims for zero defects and constant improvement, so standards that accept some loss, and that are fixed for a year, conflict with it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7e-03", o: "d7e", type: "match", marks: 2, diff: 2,
@@ -1219,7 +1219,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Under JIT, idle time beats making unwanted stock, and reliable small deliveries may cost more. A favourable volume variance may mean overproduction, and a JIT line needs faster, non-financial information.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7e-04", o: "d7e", type: "mc", marks: 2, diff: 2,
@@ -1237,7 +1237,7 @@
         3: "The rate of pay does not affect the efficiency variance."
       },
       why: "Under JIT, producing without orders builds the inventory JIT seeks to avoid; useful work such as maintenance is a better use of idle time, even though the variance is adverse.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7e-05", o: "d7e", type: "mc", marks: 2, diff: 2,
@@ -1250,7 +1250,7 @@
         2: "This adds the saving to the rework cost instead of setting one against the other."
       },
       why: "Saving = $0.30 x 10,000 = $3,000; less rework $4,500 = $1,500 worse. TQM looks at the whole cost of quality, not the purchase price alone.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7e-06", o: "d7e", type: "mc", marks: 2, diff: 1,
@@ -1263,7 +1263,7 @@
         3: "Marginal costing charges only variable costs to units."
       },
       why: "Kaizen costing builds in continuous improvement by setting a reduction target each period, which suits TQM better than a fixed standard.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7e-07", o: "d7e", type: "mc", marks: 2, diff: 2,
@@ -1276,7 +1276,7 @@
         3: "Both describe conflicts between variances and JIT or TQM."
       },
       why: "Both show why traditional variances can mislead in a modern business: one penalises reliable buying, the other accepts waste TQM seeks to remove.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7e-08", o: "d7e", type: "mr", marks: 2, diff: 2,
@@ -1295,7 +1295,7 @@
         4: "A larger loss allowance accepts more waste, against TQM."
       },
       why: "TQM needs measures of quality itself (defect rates) and of the cost of getting quality wrong and right (prevention, appraisal and failure costs).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7e-09", o: "d7e", type: "mc", marks: 2, diff: 2,
@@ -1313,7 +1313,7 @@
         3: "Variance reports are mainly financial, which is part of the problem."
       },
       why: "A JIT line holds no buffer stock, so problems must be seen and fixed at once; a report weeks later is too slow and organised by department rather than by process.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7e-10", o: "d7e", type: "match", marks: 2, diff: 2,
@@ -1322,7 +1322,7 @@
       cols: ["Output only to demand", "Reliable, quality supply", "Zero defects"],
       answer: [1, 0, 2],
       why: "Price variances reward cheap buying where JIT wants reliable quality; efficiency variances reward output where JIT wants production to demand; normal loss accepts waste where TQM wants zero defects.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7e-11", o: "d7e", type: "mc", marks: 2, diff: 3,
@@ -1340,7 +1340,7 @@
         3: "Cells under JIT are designed to need less inventory."
       },
       why: "In a JIT cell the aim is smooth flow to meet demand; measuring each task separately rewards local speed and ignores how the cell performs as a whole.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7e-12", o: "d7e", type: "mc", marks: 2, diff: 2,
@@ -1358,7 +1358,7 @@
         2: "Fixed annual standards go stale as processes improve."
       },
       why: "Comparing actual with planned cost is simply what a variance is; the harm comes from what the standards accept and what the variances leave out.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7e-13", o: "d7e", type: "mc", marks: 2, diff: 2,
@@ -1376,7 +1376,7 @@
         3: "There is no reason new products give favourable variances."
       },
       why: "Standard costing suits stable, repetitive output. With customised products and short life cycles there is no settled standard to measure against.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7e-14", o: "d7e", type: "mr", marks: 2, diff: 3,
@@ -1395,13 +1395,13 @@
         4: "A larger loss allowance accepts more waste, against TQM."
       },
       why: "JIT needs measures of flow and delivery, and TQM needs targets that keep improving; both replace rewards that encourage stock and accept waste.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [
     {
       id: "mtq-d7-01", area: "d", o: ["d7a", "d7b", "d7d", "d7e"],
-      scenario: "Brennick Kitchens makes fitted kitchen units. To cut costs, Nadia Vell, the purchasing manager, switched in March to a cheaper grade of timber. The production manager, Colm Dray, says the timber splits more often: all of the material usage variance for the month came from offcuts and splits, and 300 of the extra labour hours were spent reworking split panels. Brennick investigates any variance, favourable or adverse, greater than 5% of the related standard cost of actual output. Nadia earns a bonus for favourable price variances. The board is also considering a move to just-in-time production and total quality management next year.",
+      scenario: "Brennick Kitchens makes fitted kitchen units. To cut costs, Nadia Vell, the purchasing manager, switched in March to a cheaper grade of timber. The production manager, Colm Dray, says the timber splits more often: all of the material usage variance for the month came from offcuts and splits, and 300 of the extra labour hours were spent reworking split panels. The labour rate variance and the other extra hours had causes unrelated to the timber, and the market price of each grade of timber did not change during the month. Brennick investigates any variance, favourable or adverse, greater than 5% of the related standard cost of actual output. Nadia earns a bonus for favourable price variances. The board is also considering a move to just-in-time production and total quality management next year.",
       table: { caption: "Brennick Kitchens: variances for March", head: ["Variance", "Amount", "Standard cost of actual output"], rows: [["Material price", "$6,000 F", "$150,000"], ["Material usage", "$9,500 A", "$150,000"], ["Labour rate", "$1,200 A", "$96,000"], ["Labour efficiency", "$5,600 A", "$96,000"], ["Standard labour rate", "$16 an hour", ""]] },
       items: [
         {
@@ -1415,7 +1415,7 @@
             "Net = $6,000 - $9,500 - $4,800 = $8,300 adverse."
           ],
           why: "Linked variances are judged together: the saving on price was outweighed by the extra timber and the rework time it caused.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d7-01-2", type: "mr", marks: 2, diff: 2,
@@ -1427,7 +1427,7 @@
             2: "$1,200 is 1.25% of $96,000, under the limit."
           },
           why: "Material usage is $9,500 ÷ $150,000 = 6.3% and labour efficiency $5,600 ÷ $96,000 = 5.8%, both above 5%; the rule judges size against the standard cost.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d7-01-3", type: "mc", marks: 2, diff: 2,
@@ -1445,7 +1445,7 @@
             2: "She chose the cheaper grade; the market price did not change, so it is operational."
           },
           why: "Judged on all the variances it caused, the switch cost more than it saved. Her favourable price variance hides an adverse result for the business.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d7-01-4", type: "match", marks: 2, diff: 2,
@@ -1459,7 +1459,7 @@
           cols: ["True", "False"],
           answer: [0, 1, 0, 1],
           why: "Price bonuses reward cheap or bulk buying, against JIT, and idle time beats making stock. A normal loss allowance accepts waste that TQM seeks to remove, and monthly reports are too slow for a JIT line.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d7-01-5", type: "mc", marks: 2, diff: 2,
@@ -1477,10 +1477,10 @@
             3: "Labour efficiency is mainly production's responsibility."
           },
           why: "Measuring the whole material cost, usage included, with a quality measure such as the split rate, makes her weigh the price saving against the waste and rework it causes.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   cr: []

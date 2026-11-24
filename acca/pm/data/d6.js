@@ -204,7 +204,7 @@
         "Revised flexed cost = 2,000 x $30 = $60,000."
       ],
       why: "The revised budget uses the ex post standard price for the actual output: revised standard quantity x revised standard price x actual units.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6a-02", o: "d6a", type: "mc", marks: 2, diff: 2,
@@ -217,7 +217,7 @@
         3: "This applies the actual share of 16% to the forecast market, the wrong way round."
       },
       why: "Revised budgeted volume = actual market size x budgeted share = 180,000 x 15% = 27,000 units. The share is kept because it is what management planned to win.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6a-03", o: "d6a", type: "num", marks: 2, diff: 3,
@@ -229,7 +229,7 @@
         "Revised standard hours = 8 x 5.12 = 40.96 hours."
       ],
       why: "With learning, total time is the cumulative average time per unit times the number of units; at 80%, the average falls to 80% of its level at each doubling of output.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6a-04", o: "d6a", type: "mc", marks: 2, diff: 3,
@@ -242,7 +242,7 @@
         3: "This is the original budget, with neither revision made."
       },
       why: "Both uncontrollable changes go into the revised budget: 9,000 units (10% fewer, the budgeted share of a smaller market) x $28 = $252,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6a-05", o: "d6a", type: "mc", marks: 2, diff: 1,
@@ -260,7 +260,7 @@
         3: "That describes a rolling budget, a different budgeting method."
       },
       why: "The revised (ex post) budget is set after the period, with hindsight, showing what the standards should have been in the conditions that actually arose.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6a-06", o: "d6a", type: "num", marks: 2, diff: 2,
@@ -272,7 +272,7 @@
         "Revised flexed variable cost = 1,500 x $47 = $70,500."
       ],
       why: "Each line of the revised standard is revised quantity x revised price; the total is then flexed to actual output.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6a-07", o: "d6a", type: "mc", marks: 2, diff: 2,
@@ -285,7 +285,7 @@
         3: "This divides 2.5 kg by 0.8 instead of adding 20%: 3.125 kg a unit."
       },
       why: "Revised usage = 2.5 x 1.2 = 3 kg; revised flexed cost = 4,000 x 3 kg x $4 = $48,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6a-08", o: "d6a", type: "match", marks: 2, diff: 2,
@@ -294,7 +294,7 @@
       cols: ["Used", "Not used"],
       answer: [0, 1, 0, 1],
       why: "The revised flexed budget is revised standard quantity x revised standard price x actual output. The actual price is compared with it later; budgeted output is replaced by actual output when flexing.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6a-09", o: "d6a", type: "mc", marks: 2, diff: 2,
@@ -307,7 +307,7 @@
         3: "Both statements describe how a revised budget is built."
       },
       why: "The revised budget changes the standards only for uncontrollable events, and like any budget used for control it is flexed to the actual output.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6a-10", o: "d6a", type: "num", marks: 2, diff: 1,
@@ -318,7 +318,7 @@
         "Revised standard labour cost = 1.5 x $12.10 = $18.15."
       ],
       why: "A legal minimum wage that applies to every employer is outside management's control, so the rate in the standard is revised; the hours are unchanged.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6a-11", o: "d6a", type: "mc", marks: 2, diff: 2,
@@ -331,7 +331,7 @@
         3: "This average mixes the market rise with Lauren's late buying."
       },
       why: "The revised standard reflects the uncontrollable market price of $5.40. The gap between that and $5.70 is the buyer's operational variance.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6a-12", o: "d6a", type: "mr", marks: 2, diff: 2,
@@ -350,7 +350,7 @@
         4: "It uses revised standard prices; actual prices are what it is compared with."
       },
       why: "The revised budget is an ex post target: the planning variance is the gap between it and the original budget, and the operational variance the gap between it and actual.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6a-13", o: "d6a", type: "mc", marks: 2, diff: 2,
@@ -368,7 +368,7 @@
         3: "It uses revised standard costs, not actual costs."
       },
       why: "By removing the effect of uncontrollable changes, the revised budget compares actual results with what a competent manager could have achieved in the actual conditions.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6a-14", o: "d6a", type: "num", marks: 2, diff: 1,
@@ -379,7 +379,7 @@
         "Revised budgeted volume = 57,600 x 25% = 14,400 units."
       ],
       why: "The revised budget keeps the budgeted share and applies it to the actual size of the market.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6a-15", o: "d6a", type: "mc", marks: 2, diff: 2,
@@ -392,7 +392,7 @@
         2: "This is the cumulative average time per unit, not the total for 4 units."
       },
       why: "Average time per unit for 4 units = 100 x 0.9 x 0.9 = 81 hours; total = 4 x 81 = 324 hours.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6b-01", o: "d6b", type: "match", marks: 2, diff: 2,
@@ -406,7 +406,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 0, 1],
       why: "A market-wide price rise and a new legal requirement are outside management's control, so they are planning changes. A missed contract renewal and an unfilled supervisor post are management failures and stay operational.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6b-02", o: "d6b", type: "mc", marks: 2, diff: 1,
@@ -424,7 +424,7 @@
         3: "The manager chose to pay the bonus, so its cost is operational."
       },
       why: "An industry-wide pay award is imposed from outside and could not have been avoided, so the standard rate is revised and the change is a planning variance.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6b-03", o: "d6b", type: "mr", marks: 2, diff: 2,
@@ -443,7 +443,7 @@
         4: "A clear error in the original standard makes it an unfair target, so it can be corrected."
       },
       why: "Late servicing and a buyer's own choice of supplier are controllable management decisions, so their costs stay in the operational variances.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6b-04", o: "d6b", type: "mc", marks: 2, diff: 2,
@@ -461,7 +461,7 @@
         2: "Who approves matters, but the request fails on its cause, whoever decides."
       },
       why: "The higher cost came from a choice Tomas made, not from the market, so it is controllable and stays in his operational price variance; any delivery benefit can be weighed separately.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6b-05", o: "d6b", type: "mc", marks: 2, diff: 1,
@@ -479,7 +479,7 @@
         3: "Favourable uncontrollable changes are revised too, not only adverse ones."
       },
       why: "Planning variances isolate the effect of events managers could not control, so the revision test is about the cause of the change.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6b-06", o: "d6b", type: "match", marks: 2, diff: 2,
@@ -493,7 +493,7 @@
       cols: ["Planning", "Operational"],
       answer: [0, 1, 0, 1],
       why: "Weather that shrinks the whole market and a market-wide price fall are outside Isomarre's control. A website failure and unauthorised discounts are management matters and belong in the operational variances.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6b-07", o: "d6b", type: "mc", marks: 2, diff: 2,
@@ -506,7 +506,7 @@
         3: "Statement 1 is true: an erroneous standard was never a fair target."
       },
       why: "An error in the original standard means it was never a fair target, so it can be corrected. Whether a variance is large says nothing about whether it was controllable.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6b-08", o: "d6b", type: "mr", marks: 2, diff: 2,
@@ -525,7 +525,7 @@
         4: "A dispute handled badly by the firm is an internal, controllable matter."
       },
       why: "A customer's design change is imposed from outside, and a standard that ignored learning was faulty from the start: both justify revised standard hours.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6b-09", o: "d6b", type: "mc", marks: 2, diff: 2,
@@ -538,7 +538,7 @@
         2: "The market-wide rise was outside the buyer's control and should be separated."
       },
       why: "Only the uncontrollable part of a variance is planning. The $3,000 from short-notice buying stays in the buyer's operational price variance.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6b-10", o: "d6b", type: "mc", marks: 2, diff: 1,
@@ -556,21 +556,21 @@
         3: "Last year's variance says nothing about market prices this period."
       },
       why: "A revision should rest on independent, external evidence of what the market price was, so that only the uncontrollable change is taken out.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6b-11", o: "d6b", type: "match", marks: 2, diff: 2,
       stem: "Are the following statements about revising standards true or false?",
       rows: [
         "A favourable change outside management's control should also lead to a revision.",
-        "Higher costs from a strike at the firm's own plant always justify a revision.",
+        "Higher costs from a strike at the firm's own plant, caused by management's handling of a pay claim, justify a revision.",
         "A revision should be supported by evidence from outside the department judged.",
         "Once a standard is revised, the original standard is no longer needed."
       ],
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
-      why: "Revisions remove uncontrollable effects in either direction and need independent support. A strike at the firm's own plant may stem from how management handled it, so it is not automatically a planning matter. The original standard is still needed to measure planning variances.",
-      rev: []
+      why: "Revisions remove uncontrollable effects in either direction and need independent support. A strike caused by management's own handling of a pay claim is controllable, so it is an operational matter. The original standard is still needed to measure planning variances.",
+      rev: ["solve", "fact"]
     },
     {
       id: "d6b-12", o: "d6b", type: "mc", marks: 2, diff: 3,
@@ -588,7 +588,7 @@
         2: "Revising the share to the actual share would hide the effect of the slow deliveries."
       },
       why: "The market size change is a planning matter, so the budgeted volume is revised for it. The share is kept at budget, so the share lost through slow delivery shows as an operational market share variance.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6b-13", o: "d6b", type: "mc", marks: 2, diff: 2,
@@ -606,7 +606,7 @@
         2: "A component left out of the original figure is an error in the standard."
       },
       why: "Careless cutting is an operational inefficiency: it is exactly what the operational usage variance should show, so it is no reason to change the standard.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6b-14", o: "d6b", type: "mc", marks: 2, diff: 3,
@@ -624,7 +624,7 @@
         3: "Managers are judged on operational variances, not planning variances."
       },
       why: "The failure to meet a standard is the variance, not its cause. A revision needs evidence of a change outside the manager's control, such as a design change or a faulty standard.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6c-01", o: "d6c", type: "num", marks: 2, diff: 1,
@@ -635,7 +635,7 @@
         "= ($5.00 - $5.60) x 12,000 = $7,200 adverse."
       ],
       why: "The planning price variance values the change from the original to the revised standard price on the actual quantity bought.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6c-02", o: "d6c", type: "mc", marks: 2, diff: 2,
@@ -648,7 +648,7 @@
         2: "This is the planning variance: ($20 - $18) x 3,000."
       },
       why: "Operational price variance = (revised std price - actual price) x actual quantity = ($18 - $18.50) x 3,000 = $1,500 adverse. The buyer paid more than the market price.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6c-03", o: "d6c", type: "num", marks: 2, diff: 2,
@@ -660,7 +660,7 @@
         "Usage planning variance = (10,000 - 12,000) x $10 = $20,000 adverse."
       ],
       why: "The usage planning variance compares the original and revised standard quantities for the actual output, valued at the original standard price.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6c-04", o: "d6c", type: "mc", marks: 2, diff: 2,
@@ -673,7 +673,7 @@
         3: "This is the planning variance: (10,500 - 12,000) x $6."
       },
       why: "Revised standard quantity = 3,000 x 4 = 12,000 kg. Operational usage variance = (12,000 - 11,700) x $6 = $1,800 favourable.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6c-05", o: "d6c", type: "num", marks: 2, diff: 3,
@@ -685,7 +685,7 @@
         "Planning variance = (200 - 128) x $20 = $1,440 favourable."
       ],
       why: "The planning efficiency variance compares the original standard hours with the revised hours that allow for learning, valued at the standard rate. The original standard was too generous.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6c-06", o: "d6c", type: "mc", marks: 2, diff: 3,
@@ -698,7 +698,7 @@
         3: "The size is right, but taking longer than the revised hours is adverse."
       },
       why: "Average time for 4 units = 20 x 0.9 x 0.9 = 16.2 hours; revised hours = 64.8. Operational variance = (64.8 - 70) x $15 = $78 adverse.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6c-07", o: "d6c", type: "num", marks: 2, diff: 2,
@@ -710,7 +710,7 @@
         "Market size variance = (7,200 - 8,000) x $25 = $20,000 adverse."
       ],
       why: "The market size (planning) variance compares the revised with the original budgeted volume, at the budgeted share, valued at standard contribution per unit.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6c-08", o: "d6c", type: "mc", marks: 2, diff: 3,
@@ -723,7 +723,7 @@
         3: "This values the 300 units at the selling price instead of standard contribution."
       },
       why: "Revised budgeted volume = 24,000 x 30% = 7,200 units. Market share variance = (6,900 - 7,200) x $50 = $15,000 adverse: Lumbrell won only 28.75% of the market.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6c-09", o: "d6c", type: "match", marks: 2, diff: 2,
@@ -737,7 +737,7 @@
       cols: ["Planning", "Operational"],
       answer: [0, 1, 0, 1],
       why: "A duty rise for every importer and an error in the original standard are planning matters. A lost discount and a rush order from poor records are within the business's control, so they are operational.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6c-10", o: "d6c", type: "mc", marks: 2, diff: 2,
@@ -750,7 +750,7 @@
         2: "The size is right, but selling above the revised price is favourable."
       },
       why: "Operational sales price variance = (actual price - revised std price) x actual units = ($38 - $37) x 5,000 = $5,000 favourable.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6c-11", o: "d6c", type: "num", marks: 2, diff: 1,
@@ -761,7 +761,7 @@
         "= ($14.00 - $15.00) x 6,000 = $6,000 adverse."
       ],
       why: "As with the material price variance, the planning rate variance values the change in the standard rate on the actual hours paid.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6c-12", o: "d6c", type: "mr", marks: 2, diff: 2,
@@ -780,7 +780,7 @@
         4: "Usage variances, planning and operational, are based on actual output."
       },
       why: "The split divides the ordinary variance into a planning part (original v revised) and an operational part (revised v actual); for sales volume these are market size and market share.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6c-13", o: "d6c", type: "num", marks: 2, diff: 2,
@@ -792,7 +792,7 @@
         "Operational price variance = $132,000 - $129,600 = $2,400 favourable."
       ],
       why: "The buyer paid $0.06 a kg less than the revised market price, a favourable operational variance, even though the ordinary variance against $3.00 is adverse.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6c-14", o: "d6c", type: "mc", marks: 2, diff: 2,
@@ -810,7 +810,7 @@
         3: "An adverse planning variance means the original price was too low, not too high."
       },
       why: "The adverse planning variance shows an uncontrollable rise in market prices; the favourable operational variance shows the buyer did better than the new market price.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6c-15", o: "d6c", type: "match", marks: 2, diff: 3,
@@ -819,7 +819,7 @@
       cols: ["Favourable", "Adverse"],
       answer: [1, 0, 0, 1],
       why: "Actual price = $11,280 ÷ 4,800 = $2.35. Price planning ($2.00 - $2.40) x 4,800 = $1,920 A; operational ($2.40 - $2.35) x 4,800 = $240 F; usage (5,000 - 4,800) x $2 = $400 F; total $10,000 - $11,280 = $1,280 A.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6c-16", o: "d6c", type: "mc", marks: 2, diff: 1,
@@ -837,7 +837,7 @@
         3: "Usage variances use actual output, and this compares actual with the original standard."
       },
       why: "The usage planning variance measures the change in the standard quantity itself, for the output actually made, at the original standard price.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6d-01", o: "d6d", type: "mc", marks: 2, diff: 2,
@@ -855,7 +855,7 @@
         3: "Buying too little is not encouraged by a bonus on price variances."
       },
       why: "A higher revised price moves cost into the planning variance and makes the buyer's operational variance look better, so a buyer who sets the revision has a reason to overstate it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6d-02", o: "d6d", type: "mr", marks: 2, diff: 2,
@@ -874,7 +874,7 @@
         4: "Independent approval is a control against manipulation."
       },
       why: "Overstating an uncontrollable change flatters a manager's operational results; tightening a revised standard after the event can make them look worse. Revisions can be bent either way.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6d-03", o: "d6d", type: "mc", marks: 2, diff: 1,
@@ -892,7 +892,7 @@
         3: "Hiding planning variances removes the check on revisions and on forecasting."
       },
       why: "Revisions approved by someone other than the manager judged, and supported by independent evidence such as indices or published agreements, are hard to bend.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6d-04", o: "d6d", type: "match", marks: 2, diff: 2,
@@ -906,7 +906,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Hindsight and judgement leave room for bias, and frequent revisions turn effort into lobbying. Senior managers can manipulate revisions too. Moving more into planning makes operational results look better, not worse.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6d-05", o: "d6d", type: "mc", marks: 2, diff: 2,
@@ -924,7 +924,7 @@
         3: "Without the share variance her selling performance would not be measured at all."
       },
       why: "If Ingrid understates the market, more of the shortfall becomes planning and her share variance looks better. Independent market data remove that scope.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6d-06", o: "d6d", type: "mc", marks: 2, diff: 2,
@@ -937,7 +937,7 @@
         3: "Both describe real ways revisions are manipulated."
       },
       why: "Manipulation can flatter a manager (overstating planning changes) or punish one (tightening revised standards); both are risks of setting targets after the event.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6d-07", o: "d6d", type: "mc", marks: 2, diff: 2,
@@ -950,7 +950,7 @@
         3: "This is the planning variance using the index: $0.40 x 20,000."
       },
       why: "Under his claim planning = $0.65 x 20,000 = $13,000 A, leaving $14,000 - $13,000 = $1,000 A operational, against $6,000 A on the index: his claim would hide $5,000 of his own variance.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6d-08", o: "d6d", type: "mr", marks: 2, diff: 2,
@@ -969,7 +969,7 @@
         4: "This would hold managers to blame for uncontrollable changes, which is unfair and demotivating."
       },
       why: "A clear rule on which causes qualify, with reasons and evidence recorded, makes each revision open to challenge and review.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6d-09", o: "d6d", type: "mc", marks: 2, diff: 3,
@@ -987,7 +987,7 @@
         3: "Planning variances have grown, since adverse variances are being moved into them."
       },
       why: "When any shortfall can be revised away, the standard stops being a target; managers have little reason to improve and may put their effort into arguing for revisions.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6d-10", o: "d6d", type: "mc", marks: 2, diff: 1,
@@ -1005,7 +1005,7 @@
         2: "Reviewing planning variances shows whether revisions are reasonable."
       },
       why: "A manager who both proposes and approves revisions to his own targets can move adverse results into planning unchecked.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6d-11", o: "d6d", type: "mc", marks: 2, diff: 2,
@@ -1018,7 +1018,7 @@
         3: "Flexing adjusts for output; it does not by itself invite this argument."
       },
       why: "Revisions are made after the event, when it is easy to explain problems as unforeseeable; this hindsight is what gives room for manipulation.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6d-12", o: "d6d", type: "match", marks: 2, diff: 2,
@@ -1032,7 +1032,7 @@
       cols: ["Yes", "No"],
       answer: [0, 0, 1, 1],
       why: "A self-made estimate and a tightening after the results are known both bend revisions to suit someone. A pre-agreed index and regular review of planning variances are controls.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6d-13", o: "d6d", type: "mc", marks: 2, diff: 3,
@@ -1050,7 +1050,7 @@
         2: "Using actual usage builds in whatever inefficiency exists."
       },
       why: "Repeated large adverse planning variances alongside good operational results suggest revised standards may be too generous. The revisions should be tested against independent evidence.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d6d-14", o: "d6d", type: "num", marks: 2, diff: 2,
@@ -1062,7 +1062,7 @@
         "Understatement = $3,000 - $600 = $2,400."
       ],
       why: "The extra $0.20 an hour claimed moves $0.20 x 12,000 = $2,400 out of the operational variance and into planning, flattering the manager's results.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [
@@ -1080,7 +1080,7 @@
             "Market size variance = (8,000 - 10,000) x $120 = $240,000 adverse."
           ],
           why: "The market size variance is the planning part of the sales volume variance: the budgeted share of the actual market against the original budget, at standard contribution.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d6-01-2", type: "mc", marks: 2, diff: 2,
@@ -1093,7 +1093,7 @@
             3: "This values the extra 800 scooters at the standard selling price instead of contribution."
           },
           why: "Market share variance = (actual volume - revised budgeted volume) x standard contribution = (8,800 - 8,000) x $120 = $96,000 favourable: Delvoran won 22% of the market against 20% budgeted.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d6-01-3", type: "num", marks: 2, diff: 2,
@@ -1104,7 +1104,7 @@
             "= ($870 - $860) x 8,800 = $88,000 favourable."
           ],
           why: "Against the revised price of $860, which reflects the market-wide price fall, Delvoran sold $10 a scooter higher; the $40 fall from $900 to $860 is a planning variance.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d6-01-4", type: "mr", marks: 2, diff: 2,
@@ -1123,7 +1123,7 @@
             4: "Unauthorised discounts are Owen's own decisions, so they belong in the operational price variance."
           },
           why: "Planning variances isolate events outside management's control: a government decision that shrank the whole market and a new entrant that cut prices for every seller.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d6-01-5", type: "mc", marks: 2, diff: 3,
@@ -1141,10 +1141,10 @@
             2: "His bonus is on operational variances, which use the revised price."
           },
           why: "The lower the revised price, the larger the favourable operational price variance against it. A revision set by the person judged invites manipulation; it should use independent market evidence.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   cr: [
@@ -1180,46 +1180,49 @@
             "Check: $160,000 + $27,120 + $16,000 + $4,520 + $4,800 = $212,440."
           ],
           why: "Planning variances compare the original with the revised standard; operational variances compare the revised standard with actual. Price variances use the actual quantity, usage variances the actual output, and together they reconcile the flexed original cost with actual.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "cr-d6-01-2", type: "write", marks: 6, diff: 2,
-          stem: "Assess the performance of Ines Hollow and Dario Mallen in the quarter, using the planning and operational variances and the other information given.",
+          stem: "Assess the performance of Ines Hollow and Dario Mallen in the quarter, using the planning and operational variances and the other information given. Points made correctly on your own figures from the first task earn the marks, even if those figures are wrong.",
           guide: [
-            { p: "Planning variances of $43,120 A are about 82% of the $52,440 A total and were outside both managers' control: against the original standard both look far worse than they performed.", m: 1 },
-            { p: "Ines's operational price variance is $4,520 A: she paid $0.20 a kg (about 2%) above the market price of $9.20.", m: 1 },
+            { p: "Planning variances ($43,120 A on the correct figures, about 82% of the $52,440 A total) were outside both managers' control: against the original standard both look far worse than they performed.", m: 1 },
+            { p: "Ines's operational price variance is adverse ($4,520 A on the correct figures): she paid $9.40, $0.20 a kg (about 2%) above the market price of $9.20, so her claim is fair in size.", m: 1 },
             { p: "The extra cost was avoidable: ordering late, after the rise was known, from a new supplier at short notice; earlier or contracted buying could have secured the market price.", m: 1 },
             { p: "Her decision may also have cost more than the price variance shows: uneven resin that splits in the moulds adds to the adverse usage variance.", m: 1 },
-            { p: "Dario's operational usage variance is $4,800 A: 600 kg (about 2.7%) more than the revised 22,000 kg.", m: 1 },
+            { p: "Dario's operational usage variance is adverse ($4,800 A on the correct figures): 600 kg (about 2.7%) more than the revised 22,000 kg.", m: 1 },
             { p: "Part of the excess usage is his responsibility: he chose not to retrain operators for the new design.", m: 1 },
             { p: "Part may be a learning effect in the first quarter of the new design, which should fall in later quarters; the trend should be watched.", m: 1 },
             { p: "Responsibility for the extra usage is shared between poor resin (Ines) and untrained operators (Dario); records of splits by supplier would show the split before blame is given.", m: 1 },
-            { p: "Total operational variances of $9,320 A are about 4.6% of the revised standard cost of $202,400: modest, but neither manager met a fair target.", m: 1 },
+            { p: "Total operational variances ($9,320 A on the correct figures) are about 4.6% of the revised standard cost of $202,400: modest, but neither manager met a fair target.", m: 1 },
+            { p: "The planning variances also show that the standard set in September was soon out of date: forecasting, not these managers, should be reviewed, and the revised standard used for later quarters if the changes last.", m: 1 },
             { p: "Lower output than budget (4,000 against 4,500) does not affect the judgement: the variances use a budget flexed to actual output.", m: 1 }
           ],
           model: "Measured against the original standard, the resin cost $52,440 more than it should have, but $43,120 of this (about 82%) is planning variances: $27,120 from the world price rise after the fire and $16,000 from the safety rules that require a thicker base. Neither manager could control these, so judged on the original standard both would look far worse than they actually performed. Against the revised standard the operational variances total $9,320 adverse, about 4.6% of the revised standard cost of $202,400.\n\nInes's operational price variance is $4,520 adverse. She paid $9.40 against a market price of $9.20, $0.20 a kg or about 2% more, so her claim that she was only a little above the market is fair in size. But the extra cost was avoidable: she ordered late, after the rise was known, and bought at short notice from a new supplier. Earlier ordering or a contract with an established supplier should have secured the market price. Her decision may also have cost more than the price variance shows, because the uneven resin split in the moulds and so added to the usage variance.\n\nDario's operational usage variance is $4,800 adverse: 600 kg, about 2.7%, more than the revised 22,000 kg. Some of this may come from Ines's poor resin, some from his own decision not to retrain the operators for the new design, and some may be learning in the first quarter of a new product, which should fall away. Records of splits by supplier would show how much belongs to each. Overall, both managers were hit hard by events outside their control, but each also made a decision that added avoidable cost.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "cr-d6-01-3", type: "write", marks: 6, diff: 3,
-          stem: "Discuss how the present bonus scheme, and Dario's request to treat the whole adverse variance as a planning variance, are likely to affect the behaviour of the two managers, and recommend how the bonus should be based.",
+          stem: "Discuss how the present bonus scheme, and Dario's request to treat the whole adverse variance as a planning variance, are likely to affect the behaviour of the two managers, and recommend how the bonus should be based. Points made correctly on your own figures from the first task earn the marks, even if those figures are wrong.",
           guide: [
-            { p: "The scheme holds both managers responsible for the $43,120 of uncontrollable planning variances: it is unfair and likely to demotivate them.", m: 1 },
+            { p: "The scheme holds both managers responsible for the uncontrollable planning variances ($43,120 A on the correct figures): it is unfair and likely to demotivate them.", m: 1 },
+            { p: "The reverse also applies: in a quarter when market prices fall, favourable planning variances would pay bonuses that no effort earned.", m: 1 },
             { p: "Once a large uncontrollable variance puts the bonus out of reach, there is nothing left to gain from effort for the rest of the period.", m: 1 },
             { p: "A bonus on the joint total variance makes each manager depend on the other (Ines's resin affects Dario's usage), which can lead to blame and conflict.", m: 1 },
             { p: "A price-based target may lead Ines to buy cheaper, poorer resin in future, raising usage and wastage, or to buy in bulk when prices are low.", m: 1 },
             { p: "A usage target may lead Dario to skimp on resin, risking the quality of the thicker base the safety rules require.", m: 1 },
             { p: "Managers judged against the original standard may press for loose standards when the next ones are set in September.", m: 1 },
-            { p: "Accepting Dario's request would move the $9,320 of operational variances into planning, hiding avoidable costs and paying bonuses that were not earned.", m: 1 },
+            { p: "Accepting Dario's request would move the operational variances ($9,320 A on the correct figures) into planning, hiding avoidable costs and paying bonuses that were not earned.", m: 1 },
             { p: "It would set a precedent: managers would learn to argue for revisions rather than improve, and the budget would lose its force as a target.", m: 1 },
             { p: "Recommend revising only for the two uncontrollable causes, using the trade index and the independent assessor, approved by the finance director and documented.", m: 1 },
-            { p: "Recommend separate bonuses on each manager's own operational variance (Ines on price, Dario on usage), with quality measures such as the split rate alongside.", m: 1 }
+            { p: "Recommend separate bonuses on each manager's own operational variance (Ines on price, Dario on usage), with quality measures such as the split rate alongside.", m: 1 },
+            { p: "Recommend a graded bonus rather than all-or-nothing, or a shared element for the joint resin-quality problem, so that effort still pays when a target is narrowly missed and the two managers co-operate.", m: 1 }
           ],
-          model: "The present scheme judges both managers against the original standard, so it holds them responsible for $43,120 of planning variances that neither could control. This is unfair, and it is likely to demotivate them: once the price rise and the new rules had made the variance adverse, the bonus was lost whatever they did, so there was no reason to make an effort for the rest of the quarter. Because the bonus rests on one total, each manager also depends on the other; Ines's uneven resin raised Dario's usage, which invites blame rather than co-operation. Targets on cost variances can also lead to harmful behaviour. To earn a favourable price variance Ines might buy cheaper, poorer resin, which would raise wastage, and Dario might skimp on resin and risk the quality of the thicker base the safety rules require. Managers who expect to be judged against standards they cannot meet may also press for loose standards next September.\n\nDario's request would make matters worse. Treating the whole $52,440 as planning would move $9,320 of operational variances, which came from late buying, poor resin and untrained operators, out of sight, and bonuses would be paid for results that were not achieved. It would also set a precedent: managers would learn that arguing for revisions pays better than improving, and the budget would lose its value as a target.\n\nTamberlo should revise the standard only for the two causes outside management's control, using the trade price index and the independent assessor's figure, with the revision approved and recorded by the finance director. Each manager should then be rewarded on the operational variance he or she controls: Ines on the price variance and Dario on the usage variance, with a quality measure such as the rate of splits alongside, so that neither gains by passing problems to the other.",
-          rev: []
+          model: "The present scheme judges both managers against the original standard, so it holds them responsible for $43,120 of planning variances that neither could control. This is unfair, and it is likely to demotivate them: once the price rise and the new rules had made the variance adverse, the bonus was lost whatever they did, so there was no reason to make an effort for the rest of the quarter. Because the bonus rests on one total, each manager also depends on the other; Ines's uneven resin raised Dario's usage, which invites blame rather than co-operation. Targets on cost variances can also lead to harmful behaviour. To earn a favourable price variance Ines might buy cheaper, poorer resin, which would raise wastage, and Dario might skimp on resin and risk the quality of the thicker base the safety rules require. Managers who expect to be judged against standards they cannot meet may also press for loose standards next September. The scheme works the other way too: in a quarter when resin prices fall, the bonus would be paid for a windfall that no one earned.\n\nDario's request would make matters worse. Treating the whole $52,440 as planning would move $9,320 of operational variances, which came from late buying, poor resin and untrained operators, out of sight, and bonuses would be paid for results that were not achieved. It would also set a precedent: managers would learn that arguing for revisions pays better than improving, and the budget would lose its value as a target.\n\nTamberlo should revise the standard only for the two causes outside management's control, using the trade price index and the independent assessor's figure, with the revision approved and recorded by the finance director. Each manager should then be rewarded on the operational variance he or she controls: Ines on the price variance and Dario on the usage variance, with a quality measure such as the rate of splits alongside, so that neither gains by passing problems to the other.",
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     }
   ]
 };
