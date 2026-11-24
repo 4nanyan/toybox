@@ -310,6 +310,17 @@
     .tkey.tdel { font-size: 20px; color: var(--text-2); }
     .tkey:disabled { opacity: 0.45; }
     .tnote { display: block; margin-top: 6px; font-size: 14px; color: var(--text-2); }
+    .tworst { margin: 8px 0 0; text-align: center; font-size: 13px; color: var(--text-2); }
+    .sayit { margin-top: 8px; display: grid; gap: 6px; justify-items: center; }
+    .say-btn { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 18px; }
+    .say-btn svg { width: 18px; height: 18px; }
+    .pitch-svg { width: 100%; max-width: 360px; height: auto; display: block; }
+    .pgrid { stroke: var(--line, rgba(0, 0, 0, 0.1)); stroke-width: 1; }
+    .pshape { fill: none; stroke: var(--c); stroke-width: 3; stroke-dasharray: 6 5; stroke-linecap: round; stroke-linejoin: round; opacity: 0.7; }
+    .pvoice { fill: none; stroke: #d35400; stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; }
+    .plabel { font-size: 13px; font-weight: 700; fill: var(--text-2); }
+    .pnote { margin: 0; font-size: 13px; color: var(--text-2); text-align: center; }
+    .pnote.rec { color: #d35400; font-weight: 700; }
 </style>
   <link rel="stylesheet" href="../../shared/study.css?v=2026-11-15.1">
   <script src="../../shared/study.js?v=2026-11-12.40" defer></script>
@@ -331,10 +342,10 @@
   </header>
   <main class="page" id="page"><p class="msg">…</p></main>
 
-  <script src="i18n.js?v=2026-11-24.13"></script>
+  <script src="i18n.js?v=2026-11-24.14"></script>
   <script src="../data/word-notes.js?v=2026-11-12.50"></script>
   <script src="../../shared/review.js?v=2026-11-11.21"></script>
-  <script src="../../shared/app.js?v=2026-11-24.10"></script>
+  <script src="../../shared/app.js?v=2026-11-24.11"></script>
   <script>
   (() => {
     'use strict';
@@ -348,6 +359,7 @@
 
     const ICON_CHECK = '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7"/></svg>';
     const ICON_SPEAK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>';
+    const ICON_MIC = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>';
     const ICON_SOUND_ON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/></svg>';
     const ICON_SOUND_OFF = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4V5z"/><path d="m16 9 5 6M21 9l-5 6"/></svg>';
 
@@ -587,6 +599,15 @@
     function fillActive() {
       qz.active = qz.active.filter(k => !mastered.has(k));
       const pool = shuffle(items.filter(it => !mastered.has(it.key) && !qz.active.includes(it.key)).map(it => it.key));
+      // Tone drill: words with the tones the learner gets wrong most come in first (weighted draw)
+      if (kind === 'tonedrill') {
+        while (qz.active.length < ACTIVE_SIZE && pool.length) {
+          const w = pool.map(k => toneWeight(items.find(it => it.key === k))), sum = w.reduce((a, b) => a + b, 0);
+          let r = Math.random() * sum, i = 0; while (i < w.length - 1 && (r -= w[i]) > 0) i++;
+          qz.active.push(pool.splice(i, 1)[0]);
+        }
+        return;
+      }
       while (qz.active.length < ACTIVE_SIZE && pool.length) qz.active.push(pool.pop());
     }
 
@@ -674,13 +695,41 @@
       const at = /a/.test(bare) ? bare.indexOf('a') : /o/.test(bare) ? bare.indexOf('o') : /e/.test(bare) ? bare.indexOf('e') : /iu/.test(bare) ? bare.indexOf('iu') + 1 : /ui/.test(bare) ? bare.indexOf('ui') + 1 : bare.search(/[iuü]/);
       return at < 0 ? bare : bare.slice(0, at) + row[bare[at]][t - 1] + bare.slice(at + 1);
     }
+    // The tones the learner mixes up, kept on this device (key TONE_ERR): for each tone as written, how often it was
+    // asked and how often answered as another ('3' -> { n, miss: { '2': 4 } }), over every tone drill part
+    const TONE_ERR = 'zh-tone-errors-v1';
+    function noteTones(it, keys) {
+      const rec = store.get(TONE_ERR) || {}, s = sylOf(it);
+      s.forEach((x, i) => {
+        const r = rec[x.t] = rec[x.t] || { n: 0, miss: {} };
+        r.n++;
+        if (!okAt(s, i, keys[i])) r.miss[keys[i]] = (r.miss[keys[i]] || 0) + 1;
+      });
+      store.set(TONE_ERR, rec);
+    }
+    // How often the learner misses a tone (with one miss in four assumed before anything is known, so that a tone
+    // asked once is not judged on it: a prior, not a measured value)
+    function missRate(t) {
+      const r = (store.get(TONE_ERR) || {})[t];
+      const miss = r ? Object.values(r.miss).reduce((a, b) => a + b, 0) : 0;
+      return (miss + 1) / ((r ? r.n : 0) + 4);
+    }
+    // A word's weight in the draw: 1 plus the miss rate of each of its tones
+    const toneWeight = it => 1 + (sylOf(it) || []).reduce((a, x) => a + missRate(x.t), 0);
+    // The pair the learner mixes up most (written -> typed), once there are enough answers to say so
+    function worstPair() {
+      const rec = store.get(TONE_ERR) || {};
+      let best = null;
+      Object.entries(rec).forEach(([t, r]) => Object.entries(r.miss).forEach(([k, n]) => { if (r.n >= 10 && n >= 3 && (!best || n / r.n > best.rate)) best = { t: Number(t), k: Number(k), rate: n / r.n }; }));
+      return best;
+    }
     function keyTone(t) {
       if (qz.answered || !/^tone-(key|hear)$/.test(qz.type)) return;
       const s = sylOf(qz.current);
       if (t === 'del') { qz.keys.pop(); render(); return; }
       if (qz.keys.length >= s.length) return;
       qz.keys.push(t);
-      if (qz.keys.length === s.length) settle(toneOk(qz.current, qz.keys)); else render();
+      if (qz.keys.length === s.length) { noteTones(qz.current, qz.keys); settle(toneOk(qz.current, qz.keys)); } else render();
     }
     function toneSlotsHtml(it) {
       const s = sylOf(it);
@@ -695,7 +744,85 @@
       const off = qz.answered ? 'disabled' : '';
       const keys = [[1, 'ˉ'], [2, 'ˊ'], [3, 'ˇ'], [4, 'ˋ'], [0, '·']];
       return `<div class="tkeys">${keys.map(([t, g]) => `<button type="button" class="tkey" data-tone-key="${t}" aria-label="${esc(t ? T.toneN(t) : T.toneLight)}" ${off}><b>${t || '0'}</b><span>${g}</span></button>`).join('')}
-        <button type="button" class="tkey tdel" data-tone-key="del" aria-label="${esc(T.toneDel)}" ${off || (qz.keys && qz.keys.length ? '' : 'disabled')}>⌫</button></div>`;
+        <button type="button" class="tkey tdel" data-tone-key="del" aria-label="${esc(T.toneDel)}" ${off || (qz.keys && qz.keys.length ? '' : 'disabled')}>⌫</button></div>${(w => (w ? `<p class="tworst">${esc(T.toneWorst(w.t, w.k))}</p>` : ''))(worstPair())}`;
+    }
+
+    // ---------- Say it and see the pitch ----------
+    // The learner says the word into the microphone; its pitch line is drawn over the tone shapes (Chao's five-level
+    // numbers: 1st 55, 2nd 35, 3rd 214, 4th 51, the light tone short and mid). The sound is read on this device only,
+    // nothing is kept or sent, and the microphone is opened only on a tap. A phone microphone gives a rough line
+    const SHAPE = { 1: [5, 5], 2: [3, 5], 3: [2, 1, 4], 4: [5, 1], 0: [3, 3] };
+    // Pitch of one frame by autocorrelation (70-500 Hz, the range of speaking voices), or 0 when unvoiced
+    function pitchOf(buf, rate) {
+      let rms = 0; for (let i = 0; i < buf.length; i++) rms += buf[i] * buf[i];
+      if (Math.sqrt(rms / buf.length) < 0.01) return 0;
+      const lo = Math.floor(rate / 500), hi = Math.floor(rate / 70), n = buf.length - hi;
+      let best = 0, at = 0, zero = 0;
+      for (let i = 0; i < n; i++) zero += buf[i] * buf[i];
+      for (let lag = lo; lag <= hi; lag++) {
+        let c = 0, e = 0;
+        for (let i = 0; i < n; i++) { c += buf[i] * buf[i + lag]; e += buf[i + lag] * buf[i + lag]; }
+        const r = c / Math.sqrt(zero * e || 1);
+        if (r > best) { best = r; at = lag; }
+      }
+      return best > 0.6 ? rate / at : 0;
+    }
+    let micBusy = false;
+    async function sayIt(it) {
+      const box = $('pitch');
+      if (micBusy || !box) return;
+      if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) { box.innerHTML = `<p class="pnote">${esc(T.micNo)}</p>`; return; }
+      micBusy = true;
+      let stream = null, ctx = null;
+      try {
+        stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true } });
+        ctx = new (window.AudioContext || window.webkitAudioContext)();
+        const src = ctx.createMediaStreamSource(stream), an = ctx.createAnalyser();
+        an.fftSize = 2048; src.connect(an);
+        const buf = new Float32Array(an.fftSize), track = [], ms = 600 + 550 * sylOf(it).length, t0 = performance.now();
+        box.innerHTML = `<p class="pnote rec">${esc(T.micListening)}</p>`;
+        await new Promise(done => {
+          const step = () => {
+            an.getFloatTimeDomainData(buf); track.push(pitchOf(buf, ctx.sampleRate));
+            if (performance.now() - t0 < ms) requestAnimationFrame(step); else done();
+          };
+          step();
+        });
+        box.innerHTML = pitchSvg(it, track);
+      } catch (e) {
+        box.innerHTML = `<p class="pnote">${esc(T.micNo)}</p>`;
+      } finally {
+        if (stream) stream.getTracks().forEach(t => t.stop());
+        if (ctx) ctx.close();
+        micBusy = false;
+      }
+    }
+    // The tone shapes (dashed, one per syllable, as said: 3-3 drawn 2-3) and the learner's line, both on the five levels.
+    // The voice is scaled to its own range (the 10th to the 90th centile of the frames with a pitch, in semitones)
+    function pitchSvg(it, track) {
+      const W = 320, H = 150, P = 14, s = sylOf(it), y = v => P + (5 - v) * (H - 2 * P) / 4;
+      const said = s.map((x, i) => (x.t === 3 && s[i + 1] && s[i + 1].t === 3 ? 2 : x.t));
+      const seg = (W - 2 * P) / s.length;
+      const shapes = said.map((t, i) => {
+        const pts = SHAPE[t], len = t === 0 ? 0.5 : 1;
+        return `<polyline class="pshape" points="${pts.map((v, k) => `${(P + seg * i + seg * 0.1 + (seg * 0.8 * len) * k / (pts.length - 1)).toFixed(1)},${y(v).toFixed(1)}`).join(' ')}"/>`;
+      }).join('');
+      const first = track.findIndex(f => f > 0), last = track.length - 1 - [...track].reverse().findIndex(f => f > 0);
+      const voiced = first < 0 ? [] : track.slice(first, last + 1);
+      const st = voiced.filter(f => f > 0).map(f => 12 * Math.log2(f / 100)).sort((a, b) => a - b);
+      let line = '';
+      if (st.length >= 6) {
+        const lo = st[Math.floor(st.length * 0.1)], hi = st[Math.floor(st.length * 0.9)], span = Math.max(3, hi - lo);
+        const lvl = f => Math.max(0.6, Math.min(5.4, 1 + 4 * (12 * Math.log2(f / 100) - lo) / span));
+        const parts = []; let cur = [];
+        voiced.forEach((f, i) => { const x = P + (W - 2 * P) * i / Math.max(1, voiced.length - 1); if (f > 0) cur.push(`${x.toFixed(1)},${y(lvl(f)).toFixed(1)}`); else if (cur.length) { parts.push(cur); cur = []; } });
+        if (cur.length) parts.push(cur);
+        line = parts.filter(p => p.length > 1).map(p => `<polyline class="pvoice" points="${p.join(' ')}"/>`).join('');
+      }
+      const grid = [1, 2, 3, 4, 5].map(v => `<line class="pgrid" x1="${P}" x2="${W - P}" y1="${y(v)}" y2="${y(v)}"/>`).join('');
+      const labels = s.map((x, i) => `<text class="plabel" x="${(P + seg * i + seg / 2).toFixed(1)}" y="${H - 1}" text-anchor="middle">${esc(marked(x.bare, said[i]))}</text>`).join('');
+      return `<svg class="pitch-svg" viewBox="0 0 ${W} ${H + 6}" role="img" aria-label="${esc(T.pitchLabel)}">${grid}${shapes}${line}${labels}</svg>
+        <p class="pnote">${esc(line ? T.pitchNote : T.pitchNone)}</p>`;
     }
     // What the learner should know about how the word is said: 3-3 said 2-3, 一 and 不 changing
     function sandhiNote(it) {
@@ -1164,7 +1291,8 @@
           ${opts ? `<ul class="opt-gloss">${opts}</ul>` : ''}
         </div>`;
       }
-      return `<div class="after"><span><span class="zh" lang="zh-CN">${esc(it.zh)}</span> ${esc(it.py)} · ${esc(meanOf(it))}</span>${kind === 'tonedrill' ? sandhiNote(it) : ''}${tradHtml(it)}${notesHtml(it.zh)}</div>`;
+      const say = kind === 'tonedrill' ? `<div class="sayit"><button type="button" class="btn-soft say-btn" id="say-it">${ICON_MIC}${esc(T.sayIt)}</button><div id="pitch"></div></div>` : '';
+      return `<div class="after"><span><span class="zh" lang="zh-CN">${esc(it.zh)}</span> ${esc(it.py)} · ${esc(meanOf(it))}</span>${kind === 'tonedrill' ? sandhiNote(it) : ''}${tradHtml(it)}${notesHtml(it.zh)}${say}</div>`;
     }
 
     // One dot per correct answer still needed to master this item (2, or 3 after a miss)
@@ -1431,6 +1559,7 @@
       if (e.target.closest('#clear')) { qz.built = qz.anchor >= 0 ? [qz.anchor] : []; render(); return; }
       if (e.target.closest('#check')) { checkOrder(); syncChrome(); return; }
       if (e.target.closest('#next')) { next(); return; }
+      if (e.target.closest('#say-it')) { qz.seq++; sayIt(qz.current); return; }
       if (e.target.closest('#review')) { startReview(qz.review && qz.review.missed.size ? items.filter(it => qz.review.missed.has(it.key)) : items); return; }
       const tg = e.target.closest('.tone-g');
       if (tg) runTone(tg);
