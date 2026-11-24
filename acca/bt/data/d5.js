@@ -694,7 +694,7 @@
       cols: ["Yes", "No"],
       answer: [0, 0, 0, 0],
       why: "All four are Honey and Mumford's learning styles: activists learn by doing, reflectors by watching and thinking, theorists by building models and pragmatists by trying ideas out in practice.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

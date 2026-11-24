@@ -752,6 +752,64 @@
       },
       why: "With no dividend, the growth model has nothing to grow from. Methods based on earnings, cash flows or assets still work.",
       rev: ["solve", "fact"]
+    },
+    {
+      id: "f2b-16", o: "f2b", type: "num", marks: 2, diff: 2,
+      stem: "Lorrimer Co's shares are quoted at $3.60. The financial press reports a dividend yield of 5.0% and an earnings yield of 12.5% on the shares. An investor, Clive, wants Lorrimer's earnings per share so that he can compare it with a rival's. What is Lorrimer's earnings per share? Give your answer in cents to one decimal place.",
+      answer: { value: 45, dp: 1, unit: "cents" },
+      steps: [
+        "Earnings yield = EPS ÷ share price, so EPS = 12.5% x $3.60 = $0.45, or 45.0 cents.",
+        "Check: dividend per share = 5.0% x $3.60 = 18 cents; dividend cover = 12.5% ÷ 5.0% = 2.5; 18 x 2.5 = 45.0 cents."
+      ],
+      why: "Each yield is a figure per share divided by the share price: EPS = earnings yield x price, and DPS = dividend yield x price. Dividing one yield by the other gives the dividend cover, not EPS.",
+      rev: []
+    },
+    {
+      id: "f2b-17", o: "f2b", type: "mc", marks: 2, diff: 3,
+      stem: "Gorvan Co has ordinary share capital of $9m, in shares with a nominal value of $0.25 each. It has just paid dividends totalling $2.88m. Its shares are quoted ex div on a dividend yield of 4.0% and an earnings yield of 10.0%. A buyer wants to check Gorvan's earnings per share before making an offer. What is Gorvan's earnings per share?",
+      options: ["80.0 cents", "3.2 cents", "20.0 cents", "8.0 cents"],
+      answer: 2,
+      wrong: { 0: "This takes the $9m of share capital as 9m shares: DPS 32 cents, price $8.00, EPS 80 cents. There are 36m shares.", 1: "This divides the yields the wrong way round (8 x 4 ÷ 10); earnings are 10 ÷ 4 = 2.5 times the dividend.", 3: "This is the dividend per share; with an earnings yield of 10% against a dividend yield of 4%, EPS is 2.5 times DPS." },
+      why: "Shares = $9m ÷ $0.25 = 36m; DPS = $2.88m ÷ 36m = 8 cents. Price = 8 cents ÷ 4% = $2.00. EPS = 10% x $2.00 = 20.0 cents (or DPS x 10 ÷ 4).",
+      rev: []
+    },
+    {
+      id: "f2b-18", o: "f2b", type: "mc", marks: 2, diff: 2,
+      stem: "Lindqvist Co, an unquoted company, made a profit after tax of $6.0m for the year and paid dividends of $2.5m, so its retained profit for the year was $3.5m. It has no preference shares, and its earnings are expected to grow by 4% a year. A buyer will value Lindqvist's equity on a P/E ratio of 9, taken from similar listed companies and already adjusted for Lindqvist's lack of a quotation. What value does the P/E method give?",
+      options: ["$31.5m", "$56.2m", "$54.0m", "$22.5m"],
+      answer: 2,
+      wrong: { 0: "This applies the P/E ratio to retained profit; it is applied to the whole profit for the year, before dividends.", 1: "This raises the earnings by 4% growth first; the P/E ratio already reflects the growth the market expects.", 3: "This applies the P/E ratio to the dividends instead of the earnings." },
+      why: "Value = earnings x P/E = $6.0m x 9 = $54.0m. The ratio is a multiple of the year's profit after tax and preference dividends, and it already prices in expected growth, so the earnings are not uplifted.",
+      rev: []
+    },
+    {
+      id: "f2b-19", o: "f2b", type: "mc", marks: 2, diff: 1,
+      stem: "Ashgrove Co's ordinary share capital is $4m, in shares with a nominal value of $0.50 each. Its earnings after tax are $2.4m and it has no preference shares. A suitable P/E ratio, already adjusted for Ashgrove's risk and marketability, is 10. A shareholder who owns 5% of the company wants to know what one share is worth. What is the value of one Ashgrove share on the P/E method?",
+      options: ["$6.00", "$0.30", "$3.00", "$0.60"],
+      answer: 2,
+      wrong: { 0: "This takes the $4m of share capital as 4m shares; there are $4m ÷ $0.50 = 8m shares.", 1: "This is the EPS ($2.4m ÷ 8m), not multiplied by the P/E ratio.", 3: "This is the EPS worked on 4m shares, and not multiplied by the P/E ratio." },
+      why: "Shares = $4m ÷ $0.50 = 8m. Value of equity = $2.4m x 10 = $24m, so one share is worth $24m ÷ 8m = $3.00 (or EPS 30 cents x 10).",
+      rev: []
+    },
+    {
+      id: "f2c-16", o: "f2c", type: "mc", marks: 2, diff: 2,
+      stem: "Merrow Co will pay a dividend of $0.30 a share in a few days' time, and its shares are currently traded cum div. After this dividend, dividends are expected to grow by 4% a year, and shareholders require a return of 12%. Using the dividend growth model, what should Merrow's share price be today?",
+      options: ["$3.75", "$4.05", "$3.90", "$4.20"],
+      answer: 3,
+      wrong: { 0: "This is $0.30 ÷ (0.12 - 0.04), with no growth in the dividend, and it is ex div.", 1: "This adds the $0.30 to a value that leaves out growth: $3.75 + $0.30.", 2: "This is the ex-div value; the share is quoted cum div, so add the $0.30 about to be paid." },
+      why: "Ex-div value = D0(1 + g) ÷ (ke - g) = 0.30 x 1.04 ÷ 0.08 = $3.90. Cum div, a buyer also receives the $0.30 about to be paid: $3.90 + $0.30 = $4.20.",
+      rev: []
+    },
+    {
+      id: "f2c-17", o: "f2c", type: "num", marks: 2, diff: 2,
+      stem: "Pantile Co is about to pay a dividend of $0.25 a share, and its shares are quoted cum div. Dividends will then grow at 5% a year, and the cost of equity is 10%. What is the cum-div value of a Pantile share using the dividend growth model? Give your answer in $ to two decimal places.",
+      answer: { value: 5.5, dp: 2, unit: "$" },
+      steps: [
+        "Ex-div value = 0.25 x 1.05 ÷ (0.10 - 0.05) = 0.2625 ÷ 0.05 = $5.25.",
+        "Cum-div value = ex-div value + the dividend about to be paid = $5.25 + $0.25 = $5.50."
+      ],
+      why: "The growth model gives the ex-div value. A cum-div share also carries the dividend about to be paid, D0, so cum-div value = ex-div value + D0.",
+      rev: []
     }
   ],
   mtq: [
@@ -837,6 +895,84 @@
         }
       ],
       rev: ["solve", "fact"]
+    },
+    {
+      id: "mtq-f2-02", area: "f", o: ["f2b", "f2c", "f3a", "f4c"],
+      scenario: "Halvard Co is a listed company that makes garden tools. Its board is reviewing how the market values its securities and has asked the finance director, Freya, for figures and comments. An extract from Halvard's statement of financial position and some market data are shown below. The 7% loan notes pay interest once a year and will be redeemed at a premium of 5% in three years' time; the next interest payment is due in one year, and investors require a pre-tax return of 8% on them. Corporation tax is 25%. Freya plans to check the share price with the dividend growth model. Last month Halvard's share price rose by 18% in four days after an anonymous online post predicted a takeover bid. No bid came, no new information about Halvard's cash flows was published, and the price then fell back. The chairman, Owen, has heard that such moves are caused by noise traders and wants to understand what this means.",
+      table: {
+        caption: "Halvard Co: extract from the statement of financial position, and market data",
+        head: ["Item", "Figure"],
+        rows: [
+          ["Ordinary shares of $0.25 each", "$6.0m"],
+          ["Retained earnings", "$38.0m"],
+          ["7% loan notes", "$12.0m"],
+          ["Ordinary share price, ex div", "$2.85"],
+          ["Earnings yield", "12.0%"],
+          ["Dividend yield", "5.0%"]
+        ]
+      },
+      items: [
+        {
+          id: "mtq-f2-02-1", type: "num", marks: 2, diff: 1,
+          stem: "What is the market value of Halvard's ordinary shares? Give your answer in $m to one decimal place.",
+          answer: { value: 68.4, dp: 1, unit: "$m" },
+          steps: ["Shares in issue = $6.0m ÷ $0.25 = 24m.", "Market value = 24m x $2.85 = $68.4m."],
+          why: "Market value of equity = number of shares x share price. The share count comes from the nominal value, and retained earnings are not added: the share price already values them.",
+          rev: []
+        },
+        {
+          id: "mtq-f2-02-2", type: "mc", marks: 2, diff: 2,
+          stem: "What is Halvard's earnings per share, as implied by the market data?",
+          options: ["14.3 cents", "23.8 cents", "3.0 cents", "34.2 cents"],
+          answer: 3,
+          wrong: { 0: "This applies the dividend yield, so it is the dividend per share.", 1: "This treats 12 as a P/E ratio ($2.85 ÷ 12); an earnings yield of 12% is a P/E ratio of 8.33.", 2: "This applies the yield to the $0.25 nominal value; yields are worked on the market price." },
+          why: "Earnings yield = EPS ÷ price, so EPS = 12.0% x $2.85 = 34.2 cents. The dividend per share is 5% x $2.85 = 14.25 cents, so dividend cover is 12 ÷ 5 = 2.4 times.",
+          rev: []
+        },
+        {
+          id: "mtq-f2-02-3", type: "num", marks: 2, diff: 2,
+          stem: "What is the market value of Halvard's loan notes per $100 nominal? Use the discount and annuity factors from the tables, and give your answer in $ to two decimal places.",
+          answer: { value: 101.41, dp: 2, unit: "$" },
+          steps: [
+            "Interest = $7 a year for three years; redemption = $100 x 1.05 = $105 in year 3.",
+            "At the investors' pre-tax 8%: $7 x 2.577 = $18.04; $105 x 0.794 = $83.37.",
+            "Market value = $18.039 + $83.370 = $101.41 per $100 nominal."
+          ],
+          why: "Market value is the PV of what investors receive, at their pre-tax required return: gross interest and the redemption value including the 5% premium. Redeeming at par would give $97.44.",
+          rev: []
+        },
+        {
+          id: "mtq-f2-02-4", type: "mr", marks: 2, diff: 2,
+          stem: "Which THREE of the following are limitations of the dividend growth model that Freya should bear in mind?",
+          options: [
+            "The future cost of equity is hard to estimate, yet the value is very sensitive to it",
+            "It gives a cum-dividend value, so the dividend just paid must be deducted",
+            "It cannot value a company that has never paid a dividend",
+            "It can be used only when growth is higher than the cost of equity",
+            "Cash returned to shareholders through share buybacks is left out",
+            "It ignores the time value of money"
+          ],
+          answer: [0, 2, 4],
+          wrong: { 1: "The model gives an ex-dividend value: the dividend just paid, D0, is not part of it.", 3: "The reverse: the model works only when the cost of equity is higher than growth.", 5: "It discounts every future dividend at the cost of equity, so it allows for the time value of money." },
+          why: "Small changes in ke or g swing the value; the model needs a dividend record to work from; and it counts only dividends, so cash returned by buybacks is missed. It also assumes growth that the cash retained can sustain.",
+          rev: []
+        },
+        {
+          id: "mtq-f2-02-5", type: "mr", marks: 2, diff: 2,
+          stem: "Which TWO of the following statements about noise traders, and last month's movement in Halvard's share price, are correct?",
+          options: [
+            "Noise traders trade on rumour and trends, not on fundamental data about value",
+            "The rise and fall show that the market in Halvard's shares is strong-form efficient",
+            "Noise traders tend to overreact to news and to time their trades badly",
+            "As the price fell back, the episode shows that noise traders cannot move prices"
+          ],
+          answer: [0, 2],
+          wrong: { 1: "A price that rose with no new information and then fell back points to inefficiency, not to strong-form efficiency.", 3: "The price did move 18% for four days: noise traders moved it away from value, even if only for a time." },
+          why: "Noise traders act without fundamental information, follow trends, overreact to good and bad news and buy and sell at the wrong times. That they can push prices away from value implies the market is not fully efficient.",
+          rev: []
+        }
+      ],
+      rev: []
     }
   ],
   cr: []

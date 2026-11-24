@@ -1275,7 +1275,7 @@
       answer: [1, 3],
       wrong: { 0: "Sharing needs a lawful basis and a compatible purpose, even inside a group; free sharing breaks purpose limitation.", 2: "Storage limitation sets no fixed period: data is kept as long as its purpose needs, which may be more or less than a year." },
       why: "Storage limitation (keep data no longer than necessary) and purpose limitation (collect for specified, explicit and legitimate purposes) are both principles of data protection.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

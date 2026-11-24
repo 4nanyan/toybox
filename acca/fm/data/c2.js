@@ -1920,6 +1920,82 @@
         }
       ],
       rev: ['solve', 'fact']
+    },
+    {
+      id: "cr-c2-03", area: "c", o: ["c2a", "c2b", "c2e", "c2f"],
+      scenario: "Pembury Group has four trading subsidiaries, each with its own finance team and bank accounts. The largest, Ferrow Co, distributes plumbing supplies. Its latest annual figures are: revenue $29,200,000 (all on credit), cost of sales $18,250,000, and at the year end inventory of $3,000,000, trade receivables of $4,000,000 and trade payables of $2,250,000. Purchases may be taken to equal cost of sales, and a year has 365 days. Ferrow's main supplier, from which it buys $7,300,000 a year, has offered a discount of 1.5% for payment within 10 days; Ferrow now pays this supplier in 45 days. Ferrow's overdraft costs 8% a year. Across the group, Ferrow and one other subsidiary are usually overdrawn, while the other two hold cash on deposit earning 2% a year. Each subsidiary keeps its own cash buffer, borrows from its own bank and deals separately in foreign currency for its imports. The group finance director, Marisol, proposes a central treasury department at head office to manage the cash, borrowing, investment and currency dealing of all four subsidiaries. The subsidiary managing directors are worried that they will lose control of their own cash.",
+      items: [
+        {
+          id: "cr-c2-03-1", type: "fill", marks: 4, diff: 1, unit: "days",
+          stem: "Complete the cash operating cycle of Ferrow Co, using the year-end figures, to the nearest day.",
+          lines: [
+            { t: "Inventory holding period", gap: { value: 60, dp: 0 } },
+            { t: "Receivables collection period", gap: { value: 50, dp: 0 } },
+            { t: "Payables payment period", gap: { value: 45, dp: 0 } },
+            { t: "Cash operating cycle", gap: { value: 65, dp: 0 }, total: true }
+          ],
+          steps: [
+            "Inventory: $3,000,000 ÷ $18,250,000 x 365 = 60 days.",
+            "Receivables: $4,000,000 ÷ $29,200,000 x 365 = 50 days.",
+            "Payables: $2,250,000 ÷ $18,250,000 x 365 = 45 days.",
+            "Cycle = 60 + 50 - 45 = 65 days."
+          ],
+          why: "The cash operating cycle is the time from paying for goods to receiving cash from customers: inventory days plus receivables days less payables days. Inventory and payables are measured on cost of sales, receivables on credit sales.",
+          rev: []
+        },
+        {
+          id: "cr-c2-03-2", type: "fill", marks: 6, diff: 2, unit: "$",
+          stem: "Evaluate the supplier's early settlement discount for Ferrow Co. Base the change in payables on purchases before the discount, and give amounts to the nearest $.",
+          lines: [
+            { t: "Annual saving from the discount", gap: { value: 109500, dp: 0 } },
+            { t: "Fall in trade payables", gap: { value: 700000, dp: 0 } },
+            { t: "Extra overdraft interest a year", gap: { value: 56000, dp: 0 } },
+            { t: "Net annual benefit of taking the discount", gap: { value: 53500, dp: 0 }, total: true },
+            { t: "Annual percentage cost of not taking the discount (compound, %, one decimal place)", gap: { value: 17.1, dp: 1 } }
+          ],
+          steps: [
+            "Saving = 1.5% x $7,300,000 = $109,500.",
+            "Payables now $7,300,000 x 45 ÷ 365 = $900,000; paying in 10 days, $7,300,000 x 10 ÷ 365 = $200,000; fall = $700,000.",
+            "The $700,000 is financed by the overdraft: $700,000 x 8% = $56,000 a year.",
+            "Net benefit = $109,500 - $56,000 = $53,500.",
+            "Cost of not taking it = (1 + 1.5 ÷ 98.5)^(365 ÷ 35) - 1 = 17.1% a year, well above the 8% overdraft rate."
+          ],
+          why: "Taking a discount means paying sooner, which must be financed. It is worth taking when the discount saved exceeds the extra finance cost, or, the same test, when the annual cost of forgoing it exceeds the cost of borrowing.",
+          rev: []
+        },
+        {
+          id: "cr-c2-03-3", type: "write", marks: 4, diff: 2,
+          stem: "Explain why the length of Ferrow Co's cash operating cycle matters, and how Ferrow could shorten it.",
+          guide: [
+            { p: "The 65-day cycle is the time for which Ferrow must finance its own inventory and receivables; a longer cycle needs more working capital, here funded by an overdraft at 8%.", m: 1 },
+            { p: "Each day of cycle ties up about $50,000 at cost (cost of sales $18,250,000 ÷ 365), costing about $4,000 a year in overdraft interest.", m: 1 },
+            { p: "Inventory: hold less through better forecasting, an EOQ or just-in-time ordering, and clear slow-moving lines; but avoid stock-outs that lose sales.", m: 1 },
+            { p: "Receivables: credit checks, prompt invoicing, chasing overdue accounts, or early settlement discounts or factoring for customers.", m: 1 },
+            { p: "Payables: taking longer to pay lengthens the payables period and shortens the cycle, but here taking the supplier's discount (paying in 10 days) is worth more, so not every supplier should be stretched.", m: 1 },
+            { p: "Shortening the cycle too far risks harming customer and supplier relations and liquidity balance; the aim is the best trade-off between liquidity and profitability.", m: 1 }
+          ],
+          model: "Ferrow's cash operating cycle of 65 days is the time between paying suppliers and collecting cash from customers, so it measures how long Ferrow must fund its own inventory and receivables. At cost, each day of the cycle ties up about $50,000 ($18,250,000 ÷ 365), which costs about $4,000 a year in overdraft interest at 8%, so a shorter cycle releases cash and cuts finance costs. Ferrow could hold less inventory, using better forecasting, economic order quantities or just-in-time deliveries and clearing slow-moving lines, as long as it does not run out of popular items. It could collect from customers faster by checking credit, invoicing promptly and chasing overdue accounts. Paying suppliers later would also shorten the cycle, but the main supplier's discount is worth taking even though Ferrow then pays in 10 days, so delaying should be confined to suppliers that offer no discount, and done without damaging relationships.",
+          rev: []
+        },
+        {
+          id: "cr-c2-03-4", type: "write", marks: 6, diff: 2,
+          stem: "Discuss the benefits and the drawbacks for Pembury Group of setting up the central treasury department that Marisol proposes.",
+          guide: [
+            { p: "Netting: the two subsidiaries with deposits earning 2% could fund the two that are overdrawn at about 8%, cutting the group's net interest cost.", m: 1 },
+            { p: "Better terms: borrowing and investing larger amounts centrally can win lower rates, higher deposit rates and lower bank charges than four separate deals.", m: 1 },
+            { p: "One precautionary buffer for the group in place of four, so less idle cash is held in total.", m: 1 },
+            { p: "Currency: the subsidiaries' foreign currency needs for imports can be netted and hedged together, cutting dealing costs.", m: 1 },
+            { p: "Expertise: a specialist team can be afforded centrally and gives a group-wide view of cash and risk.", m: 1 },
+            { p: "Drawback: subsidiary managers lose control of their cash, which may weaken their motivation and their accountability for results.", m: 1 },
+            { p: "Drawback: head office may be slower to respond to local needs or less aware of local banking and conditions.", m: 1 },
+            { p: "Drawback: costs of setting up the department, systems and transfers between subsidiaries; and the benefit is limited if the subsidiaries' cash needs move together.", m: 1 },
+            { p: "A reasoned conclusion: with two subsidiaries overdrawn while two hold cash, the case is strong; local managers could keep day-to-day budgets and be charged or credited interest at a fair internal rate.", m: 1 }
+          ],
+          model: "A central treasury would bring Pembury several benefits. The clearest is netting: at present two subsidiaries hold deposits earning 2% while two, including Ferrow, borrow on overdraft at around 8%. Pooling the balances would let one subsidiary's surplus fund another's deficit, saving the gap between the two rates on the amount netted. Dealing centrally in larger amounts should also win better borrowing and deposit rates and lower bank charges than four separate relationships. The group would need only one precautionary cash buffer instead of four, so less cash would sit idle. The subsidiaries' foreign currency purchases for imports could be netted and hedged together, cutting dealing costs, and the group could afford a specialist treasury team with a view of the whole group's cash and risks. There are drawbacks. The subsidiary managing directors would lose control of their cash, as they fear, which could weaken their motivation and blur responsibility for results. Head office may be slower to respond to a local need and know less about local conditions. Setting up the department and its systems has a cost, and if the subsidiaries' cash needs rise and fall together the savings from netting will be smaller. On balance the case for central treasury is strong, given that half the group is borrowing while the other half is lending. To meet the managers' concerns, they could keep control of day-to-day budgets, with interest charged or credited at a fair internal rate so that their results still reflect how well they manage working capital.",
+          rev: []
+        }
+      ],
+      rev: []
     }
   ]
 };

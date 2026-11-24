@@ -598,6 +598,21 @@
       },
       why: "A valuation needs information on industry prospects as well as the company's history. Where the industry is expected to shrink, past earnings are a poor guide to the future.",
       rev: ["solve", "fact"]
+    },
+    {
+      id: "f1b-16", o: "f1b", type: "mr", marks: 2, diff: 2,
+      stem: "Marisol is valuing Ressel Co, an unquoted family company, for a possible purchase. She has its audited financial statements for the year that ended eleven months ago, the managers' forecasts for the next three years, and the P/E ratios of three listed companies in the same industry, all much larger than Ressel. Which TWO of the following are the most important limitations of this information for her valuation?",
+      options: [
+        "The statements are eleven months old and based on historical cost",
+        "Listed P/E ratios can never be used for an unquoted company",
+        "The forecasts come from managers who may want a high price",
+        "The listed companies' financial statements are not audited",
+        "Forecasts are less reliable than past figures for every purpose"
+      ],
+      answer: [0, 2],
+      wrong: { 1: "They can be used once adjusted, usually down, for Ressel's smaller size, higher risk and lower marketability.", 3: "Listed companies' financial statements must be audited.", 4: "A valuation needs future earnings or cash flows; forecasts are uncertain, but past figures are not better for every purpose." },
+      why: "Historical cost statements are out of date and leave out the current value of assets and goodwill. Forecasts prepared by the sellers' managers may be optimistic, so they need checking against past performance and market data.",
+      rev: []
     }
   ],
   mtq: [

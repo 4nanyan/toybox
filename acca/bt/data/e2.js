@@ -243,7 +243,7 @@
       answer: [2, 3],
       wrong: { 0: "Open debate before agreement is a sign of a healthy, effective team.", 1: "Matching work to skills is a feature of an effective team." },
       why: "Ineffective teams show poor output (missed deadlines, low quality) and poor morale, seen in high absence and staff turnover.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

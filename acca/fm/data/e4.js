@@ -1150,6 +1150,29 @@
       },
       why: "Pecking order theory explains the order of finance by issue costs and the signals sent when managers know more than investors.",
       rev: ["solve", "fact"]
+    },
+    {
+      id: "e4b-16", o: "e4b", type: "mc", marks: 2, diff: 2,
+      stem: "Hollis Co and Marne Co are identical in every way except their finance. Marne is financed entirely by equity, which is worth $80m. Hollis has $20m of irredeemable debt, which it will keep in perpetuity, as well as equity. Corporation tax is 25%. According to Modigliani and Miller's theory with corporate tax, what is the total value of Hollis Co?",
+      options: ["$80m", "$100m", "$65m", "$85m"],
+      answer: 3,
+      wrong: { 0: "This is Modigliani and Miller's answer without tax; with tax, debt adds the value of the tax shield.", 1: "This adds the whole of the debt; only the tax shield, 25% x $20m, is added to the ungeared value.", 2: "This is the value of Hollis's equity ($85m - $20m); the question asks for the total value." },
+      why: "With corporate tax, Vg = Vu + TD = $80m + 25% x $20m = $85m. The tax relief on interest paid in perpetuity is worth TD, so the geared company is worth more than the ungeared one.",
+      rev: []
+    },
+    {
+      id: "e4d-16", o: "e4d", type: "mc", marks: 2, diff: 1,
+      stem: "Selbourne Co needs $6m for a new plant. It has $2m of surplus cash, unused bank borrowing capacity of $3m, and could also make a rights issue. Its finance director, Lucia, follows pecking order theory when choosing how to finance projects. In what order should she use these sources to raise the $6m?",
+      options: [
+        "Rights issue, then bank borrowing, then surplus cash",
+        "Bank borrowing, then surplus cash, then a rights issue",
+        "Surplus cash, then bank borrowing, then a rights issue",
+        "Surplus cash, then a rights issue, then bank borrowing"
+      ],
+      answer: 2,
+      wrong: { 0: "This is the pecking order reversed: new equity is the last resort, not the first.", 1: "Internal funds come before any external finance, as they have no issue costs and need no disclosure.", 3: "Debt comes before new equity: an equity issue may signal that managers think the shares are overvalued." },
+      why: "Pecking order: internal funds first ($2m), then debt ($3m), then new equity last ($1m by rights issue), because of issue costs and the signals that external finance sends to less-informed investors.",
+      rev: []
     }
   ],
   mtq: [

@@ -944,6 +944,45 @@
       wrong: { 0: "Leaving the loan out would ignore finance the company uses.", 2: "Interest is the cost, not the value of the finance.", 3: "Share value is the weight for equity, not the loan." },
       why: "A bank loan is not traded, so its book value, the amount owed, is taken as its market value.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "e2a-16", o: "e2a", type: "mc", marks: 2, diff: 2,
+      stem: "Fenwick Co's shares are quoted at $3.40 cum div. A dividend of $0.20 a share is about to be paid, and dividends are then expected to grow by 4% a year for the foreseeable future. The finance director, Nadia, wants an estimate of the cost of equity for a review of Fenwick's discount rate. Using the dividend growth model, what is Fenwick's cost of equity?",
+      options: ["10.12%", "9.88%", "10.25%", "10.50%"],
+      answer: 3,
+      wrong: { 0: "This uses the cum-div price of $3.40; the model needs the ex-div price, $3.40 - $0.20 = $3.20.", 1: "This uses the cum-div price and does not grow the dividend: 0.20 ÷ 3.40 + 4%.", 2: "This uses the ex-div price but does not grow the dividend: 0.20 ÷ 3.20 + 4%." },
+      why: "Ex-div price = $3.40 - $0.20 = $3.20. ke = D0(1 + g) ÷ P0 + g = (0.20 x 1.04) ÷ 3.20 + 0.04 = 0.065 + 0.04 = 10.50%.",
+      rev: []
+    },
+    {
+      id: "e2c-16", o: "e2c", type: "mc", marks: 2, diff: 2,
+      stem: "Larchfield Co has 8% irredeemable preference shares with a nominal value of $0.50 each. They are quoted at $0.62 cum div, and this year's preference dividend is about to be paid. Corporation tax is 25%. The finance director needs the cost of the preference shares for a WACC calculation. What is Larchfield's cost of preference shares?",
+      options: ["6.90%", "6.45%", "8.00%", "5.17%"],
+      answer: 0,
+      wrong: { 1: "This divides by the cum-div price; take off the dividend about to be paid first: $0.62 - $0.04 = $0.58.", 2: "8% is the dividend as a share of nominal value, not the return investors require at today's price.", 3: "This takes off tax; preference dividends are paid out of profit after tax and get no tax relief." },
+      why: "Dividend = 8% x $0.50 = $0.04. Ex-div price = $0.62 - $0.04 = $0.58. kp = 0.04 ÷ 0.58 = 6.90%. There is no tax adjustment, because preference dividends are not tax-deductible.",
+      rev: []
+    },
+    {
+      id: "e2c-17", o: "e2c", type: "num", marks: 2, diff: 2,
+      stem: "Mossgate Co's 6% irredeemable preference shares have a nominal value of $1.00 each. They are quoted at $0.84 cum div, and this year's dividend will be paid next week. What is Mossgate's cost of preference shares? Give your answer as a percentage to two decimal places.",
+      answer: { value: 7.69, dp: 2, unit: "%" },
+      steps: [
+        "Dividend = 6% x $1.00 = $0.06 a share.",
+        "Ex-div price = $0.84 - $0.06 = $0.78.",
+        "kp = 0.06 ÷ 0.78 = 0.07692, or 7.69%."
+      ],
+      why: "kp = dividend ÷ ex-div price. A cum-div price includes the dividend about to be paid, so deduct it first; using $0.84 would give 7.14%. No tax adjustment applies to preference dividends.",
+      rev: []
+    },
+    {
+      id: "e2d-16", o: "e2d", type: "mc", marks: 2, diff: 2,
+      stem: "Draycott Co has ordinary share capital of $8m in shares with a nominal value of $0.50 each, quoted at $2.50, and a cost of equity of 12%. It also has $10m (nominal) of irredeemable loan notes quoted at $95 per $100 nominal, with a pre-tax cost of 7%. Corporation tax is 25%. What is Draycott's weighted average cost of capital, using market values?",
+      options: ["9.83%", "10.70%", "11.04%", "10.65%"],
+      answer: 1,
+      wrong: { 0: "This takes the $8m of share capital as 8m shares; there are $8m ÷ $0.50 = 16m shares, worth $40m.", 2: "This uses the pre-tax cost of debt; interest is tax-deductible, so use 7% x 0.75 = 5.25%.", 3: "This weights the debt at its nominal $10m; market values put it at $95 per $100, or $9.5m." },
+      why: "Equity = 16m x $2.50 = $40m; debt = $10m x 0.95 = $9.5m. WACC = (40 x 12% + 9.5 x 5.25%) ÷ 49.5 = (4.8 + 0.499) ÷ 49.5 = 10.70%.",
+      rev: []
     }
   ],
   mtq: [

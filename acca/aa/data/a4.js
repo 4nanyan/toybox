@@ -1201,14 +1201,14 @@
       options: [
         "An advocacy threat, as the firm would be promoting Dunwell",
         "A self-review threat, as the firm would judge its own work",
-        "A confidentiality issue, with an intimidation threat over the fee",
+        "Confidentiality, plus an intimidation threat over the fee",
         "A familiarity threat, as the senior knows both clients well"
       ],
       answer: 2,
       wrong: {
-        "0": "Advocacy means taking the client's side in public, such as in a dispute; passing on information is not that.",
-        "1": "Self-review needs the firm to evaluate work it did earlier; nothing here asks for that.",
-        "3": "Nothing suggests a long or close relationship with either client."
+        0: "Advocacy means taking the client's side in public, such as in a dispute; passing on information is not that.",
+        1: "Self-review needs the firm to evaluate work it did earlier; nothing here asks for that.",
+        3: "Nothing suggests a long or close relationship with either client."
       },
       why: "Information about Ashgrove gained on its audit is confidential and may not be passed to Dunwell. The threat to review the fee is pressure on the firm: an intimidation threat.",
       rev: []
@@ -1324,14 +1324,14 @@
           options: [
             "Advocacy, as the firm is asked to support Breckmoor against Penwith",
             "Confidentiality, with an intimidation threat in the remark on the fee",
-            "Self-review, as the firm would rely on its own audit work on Penwith",
+            "Self-review, as the firm would be relying on its own audit work on Penwith",
             "Familiarity, as the firm knows both companies and their directors"
           ],
           answer: 1,
           wrong: {
-            "0": "Advocacy is promoting the client's position, as in a dispute; being asked for information about another client is not that.",
-            "2": "Self-review needs the firm to evaluate its own earlier work in Breckmoor's statements; nothing here does.",
-            "3": "Nothing in the matter shows a long or close relationship."
+            0: "Advocacy is promoting the client's position, as in a dispute; being asked for information about another client is not that.",
+            2: "Self-review needs the firm to evaluate its own earlier work in Breckmoor's statements; nothing here does.",
+            3: "Nothing in the matter shows a long or close relationship."
           },
           why: "What the firm learns on Penwith's audit is confidential and cannot be passed to Breckmoor. Linking the fee to the firm's help is pressure: an intimidation threat.",
           rev: []
@@ -1345,9 +1345,9 @@
           options: ["1 and 2 only", "1 and 3 only", "2 and 3 only", "3 and 4 only"],
           answer: 1,
           wrong: {
-            "0": "A client's wish for continuity is not a ground to extend the seven-year limit for a listed entity.",
-            "2": "Statement 2 is wrong: the limit is not extended because the client asks.",
-            "3": "During the cooling-off period the partner may not be the engagement quality reviewer or influence the audit."
+            0: "A client's wish for continuity is not a ground to extend the seven-year limit for a listed entity.",
+            2: "Statement 2 is wrong: the limit is not extended because the client asks.",
+            3: "During the cooling-off period the partner may not be the engagement quality reviewer or influence the audit."
           },
           why: "Breckmoor is listed, so it is a public interest entity: a key audit partner serves at most seven years, and the engagement partner then cools off for five years, taking no part in the audit.",
           rev: []
@@ -1366,9 +1366,9 @@
           ],
           answer: 2,
           wrong: {
-            "0": "Resigning is the last resort; the threat can be dealt with by requiring payment first.",
-            "1": "The 15% test is about fee dependence, not overdue fees; an unpaid fee is a self-interest threat whatever its size.",
-            "3": "Cutting the fee does not remove the debt and may itself affect the quality of the work."
+            0: "Resigning is the last resort; the threat can be dealt with by requiring payment first.",
+            1: "The 15% test is about fee dependence, not overdue fees; an unpaid fee is a self-interest threat whatever its size.",
+            3: "Cutting the fee does not remove the debt and may itself affect the quality of the work."
           },
           why: "A significant overdue fee acts like a loan to the client. The usual safeguard is an action: the fee must be paid before the next auditor's report is issued.",
           rev: []

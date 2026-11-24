@@ -598,7 +598,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 0],
       why: "All three are true. More older people need more health care; fewer births now mean fewer school leavers later; and working-age migrants add to the labour force.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

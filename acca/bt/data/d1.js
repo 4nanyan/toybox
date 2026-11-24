@@ -1227,7 +1227,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 0],
       why: "All three are true. On the grid 1,1 is impoverished management, 9,9 team management and 9,1 task (authority-compliance) management.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1b-21", o: "d1b", type: "mr", marks: 2, diff: 2,
@@ -1241,7 +1241,7 @@
       answer: [1, 3],
       wrong: { 0: "Disseminator, passing information on to staff, is an informational role.", 2: "Figurehead, carrying out ceremonial duties, is an interpersonal role." },
       why: "Mintzberg's decisional roles are entrepreneur, disturbance handler, resource allocator and negotiator.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

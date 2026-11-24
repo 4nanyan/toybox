@@ -519,21 +519,21 @@
       cols: ["True", "False"],
       answer: [0, 0, 0],
       why: "All three are true. Jargon and overload are barriers to communication, and feedback is the way a sender checks that the message was received as meant.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e5a-19", o: "e5a", type: "mr", marks: 2, diff: 2,
       stem: "Rosalind, managing director of Fennel Foods, must tell 300 staff at four sites that the company will close its oldest plant next year. She wants every employee to hear the same wording on the same morning and to be able to ask questions straight away. Which TWO of the following methods would meet both of her aims?",
       options: [
         "A live video briefing to all four sites, followed by questions",
-        "A meeting at each site where a manager reads the same prepared statement and takes questions",
+        "Meetings at all four sites at the same time that morning, where each manager reads the same prepared statement and takes questions",
         "A notice pinned on each site's staff board",
         "Letting site managers pass the news on in their own words when convenient"
       ],
       answer: [0, 1],
       wrong: { 2: "A notice gives the same wording but no chance to ask questions straight away.", 3: "Managers' own words, at their own time, change both the wording and the timing." },
       why: "Both aims, identical wording at the same time and immediate questions, are met by face-to-face or live two-way methods using one prepared message.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

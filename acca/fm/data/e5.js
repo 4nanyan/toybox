@@ -901,6 +901,33 @@
       },
       why: "Matching: a five-year asset needs five-year finance. An overdraft is short-term and repayable on demand, so it leaves the business exposed.",
       rev: ["solve", "fact"]
+    },
+    {
+      id: "e5a-16", o: "e5a", type: "mc", marks: 2, diff: 2,
+      stem: "Lowfield Co, a small unlisted company owned by its two founders, has grown fast and needs $400,000 for machinery that will last eight years. Its bank, which knows the business well, has offered to lend at its standard business rate, but only as a one-year overdraft that is repayable on demand. Which financing problem of small businesses does the bank's offer show most clearly?",
+      options: ["The funding gap", "The cost of lending", "Information asymmetry", "The maturity gap"],
+      answer: 3,
+      wrong: { 0: "The funding gap is a shortage of equity and long-term finance from any source; Lowfield is offered finance, but on the wrong term.", 1: "The bank offers its standard rate, so the price of the loan is not the problem here.", 2: "The bank knows the business well; the problem is the term it will lend for." },
+      why: "The maturity gap: banks readily give short-term overdrafts but small firms struggle to get medium-term loans that match assets lasting several years. Funding eight-year machinery with an overdraft repayable on demand is a mismatch.",
+      rev: []
+    },
+    {
+      id: "e5b-16", o: "e5b", type: "mc", marks: 2, diff: 1,
+      stem: "Daniela runs Brookvale Co, a two-year-old engineering firm with a sound business plan. Her bank will not lend the $250,000 she needs, because the company has too few assets to secure the loan and she will not pledge her home. Under a government scheme, the bank could lend, with the government covering 75% of any loss on the loan in return for a small premium paid by Brookvale. What is this scheme?",
+      options: ["A loan guarantee scheme", "A government grant", "Supply chain finance", "A tax relief for investors"],
+      answer: 0,
+      wrong: { 1: "A grant is money given that need not be repaid; here the bank lends and Brookvale must repay.", 2: "Supply chain finance is arranged by a large buyer to pay its suppliers early; no buyer is involved here.", 3: "Tax reliefs encourage individuals to buy shares in small firms; this is a bank loan." },
+      why: "A loan guarantee scheme makes the government guarantor of part of a bank loan to a small firm that lacks security. The bank's risk falls, so it lends; the borrower pays a premium and still repays the loan.",
+      rev: []
+    },
+    {
+      id: "e5c-16", o: "e5c", type: "mc", marks: 2, diff: 2,
+      stem: "Fernhill Co, a small packaging maker, sells mainly to Corwell plc, a large retailer with a strong credit rating that pays its suppliers after 90 days. Corwell has arranged with its bank that suppliers can have their approved invoices paid within ten days, for a charge based on Corwell's credit rating. Fernhill's own overdraft costs much more. Which source of finance is Fernhill being offered?",
+      options: ["Factoring with recourse", "Supply chain finance", "Invoice discounting", "Peer-to-peer lending"],
+      answer: 1,
+      wrong: { 0: "Factoring is arranged by the supplier for its sales ledger, and with recourse the supplier bears bad debts; here the buyer sets it up for approved invoices.", 2: "In invoice discounting the supplier borrows against its own invoices from its own lender; here the buyer's bank pays.", 3: "Peer-to-peer lending matches borrowers with individual lenders on a platform; no platform is involved." },
+      why: "Supply chain finance (reverse factoring): a large buyer arranges for a bank to pay its suppliers' approved invoices early, at a cost based on the buyer's stronger credit rating, cheaper than the supplier could borrow alone.",
+      rev: []
     }
   ],
   mtq: [
@@ -988,6 +1015,96 @@
         }
       ],
       rev: ["solve", "fact"]
+    }
+  ],
+  cr: [
+    {
+      id: "cr-e5-01", area: "e", o: ["e5a", "e5c", "e3c", "e1e"],
+      scenario: "Ferrisby Co is a small private company that makes made-to-measure kitchens. It is owned and run by two sisters, Alys and Megan Ferris, who take a large dividend each year as their main income. Ferrisby has traded for six years and has grown quickly, but its premises and most of its machinery are leased, so it owns few assets. Its only borrowing is a bank overdraft, repayable on demand, which averaged about $2.7m during the latest year; the bank charges interest of 1.8% a quarter on it, compounded quarterly.\n\nThe sisters want to open a second workshop, costing $2.4m, with machinery that will last about seven years. It is expected to add $0.5m a year to operating profit from next year. Ferrisby's bank has offered a seven-year loan of $2.4m at 7% a year, secured on the new machinery and on personal guarantees from both sisters, with a covenant that dividends must not exceed 50% of profit after tax. The sisters had hoped to pay themselves dividends of $0.6m next year. They have also been approached by a business angel, and Megan has read about crowdfunding. Corporation tax is 20%. Assume that next year's results will be those of the latest year, plus the new workshop's operating profit and the interest on the new loan, and that the overdraft interest will not change.",
+      table: {
+        caption: "Ferrisby Co: statement of profit or loss for the latest year",
+        head: ["Item", "$'000"],
+        rows: [
+          ["Revenue", "9,000"],
+          ["Variable cost of sales", "(4,500)"],
+          ["Variable distribution costs", "(900)"],
+          ["Fixed operating costs", "(2,400)"],
+          ["Operating profit", "1,200"],
+          ["Interest on the overdraft", "(200)"],
+          ["Profit before tax", "1,000"],
+          ["Tax at 20%", "(200)"],
+          ["Profit after tax", "800"]
+        ]
+      },
+      items: [
+        {
+          id: "cr-e5-01-1", type: "fill", marks: 6, diff: 2, unit: "Ferrisby Co",
+          stem: "Complete the following for Ferrisby Co.",
+          lines: [
+            { t: "Contribution in the latest year ($'000)", gap: { value: 3600, dp: 0 } },
+            { t: "Operating gearing in the latest year, contribution ÷ operating profit (times, two decimal places)", gap: { value: 3, dp: 2 } },
+            { t: "Interest cover in the latest year (times, two decimal places)", gap: { value: 6, dp: 2 } },
+            { t: "Interest cover next year, with the bank loan (times, two decimal places)", gap: { value: 4.62, dp: 2 } },
+            { t: "Effective annual interest rate on the overdraft (%, two decimal places)", gap: { value: 7.4, dp: 2 } },
+            { t: "Largest dividend the covenant allows next year ($'000, to the nearest $'000)", gap: { value: 533, dp: 0 } }
+          ],
+          steps: [
+            "Contribution = revenue less all variable costs = 9,000 - 4,500 - 900 = 3,600.",
+            "Operating gearing = 3,600 ÷ 1,200 = 3.00 times.",
+            "Interest cover = 1,200 ÷ 200 = 6.00 times.",
+            "Next year: operating profit = 1,200 + 500 = 1,700; interest = 200 + 7% x 2,400 = 200 + 168 = 368; cover = 1,700 ÷ 368 = 4.62 times.",
+            "Effective rate = 1.018^4 - 1 = 1.073967 - 1 = 7.40%.",
+            "Profit after tax next year = (1,700 - 368) x 0.80 = 1,065.6; covenant limit = 50% x 1,065.6 = 532.8, or 533."
+          ],
+          why: "Contribution deducts every variable cost, including distribution. Interest cover uses profit before interest and tax. A quarterly rate compounds over four quarters. The covenant limits dividends to half of profit after tax, after the new interest.",
+          rev: []
+        },
+        {
+          id: "cr-e5-01-2", type: "write", marks: 4, diff: 2,
+          stem: "Explain what Ferrisby's operating gearing and interest cover show about the risk carried by the bank and by the sisters, and comment on the dividend the sisters hope to pay next year.",
+          guide: [
+            { p: "Operating gearing of 3.00 times means a 10% fall in revenue would cut operating profit by about 30%, because the fixed costs of $2.4m do not fall with sales.", m: 1 },
+            { p: "The new loan adds financial gearing on top of high operating gearing, so the sisters' profit after interest would swing even more with sales.", m: 1 },
+            { p: "Interest cover falls from 6.00 to 4.62 times (own figures); still adequate, but with high operating gearing a fall in sales would erode it quickly, which is the bank's risk.", m: 1 },
+            { p: "The covenant caps next year's dividend at about $533,000 (own figure), below the $600,000 the sisters want, so they must accept less or breach the covenant.", m: 1 },
+            { p: "The dividend is also limited by cash, not just profit: the overdraft is repayable on demand and the workshop needs cash before it earns any.", m: 1 },
+            { p: "The personal guarantees put the sisters' own assets at risk if Ferrisby cannot repay, so they carry much of the bank's risk themselves.", m: 1 }
+          ],
+          model: "Ferrisby's operating gearing of 3.00 times shows that its profit is sensitive to sales: because its fixed costs of $2.4m do not fall when sales do, a 10% fall in revenue would cut operating profit by about 30%. The new loan adds financial gearing on top, so the profit left for the sisters after interest would swing even more. Interest cover would fall from 6.00 to 4.62 times. That is still a reasonable margin for the bank, but with high operating gearing a downturn in sales would erode it quickly, and the bank has asked for personal guarantees, which put the sisters' own assets at risk if Ferrisby cannot pay.\n\nThe sisters hope to take $600,000 in dividends, but the covenant would cap them at about $533,000, half of next year's expected profit after tax. They would have to accept less or breach the loan terms. Cash matters too: profit is not cash, the overdraft can be withdrawn at any time, and the workshop will use cash before it earns any.",
+          rev: []
+        },
+        {
+          id: "cr-e5-01-3", type: "write", marks: 6, diff: 2,
+          stem: "Discuss the problems that small businesses such as Ferrisby Co face in raising finance, with reference to Ferrisby's situation.",
+          guide: [
+            { p: "Funding gap: Ferrisby is too small to issue shares on a stock market, the sisters' own funds are limited, and a $2.4m deal is small for most venture capitalists.", m: 1 },
+            { p: "Maturity gap: banks lend readily on overdraft but less readily for the medium term; Ferrisby has been funding growth with an overdraft.", m: 1 },
+            { p: "Funding long-term growth with an overdraft repayable on demand, at an effective 7.40% (own figure), is a mismatch: the bank could withdraw it at any time.", m: 1 },
+            { p: "Too little security: with leased premises and machinery Ferrisby owns few assets, so the bank wants a charge on the new machinery and personal guarantees.", m: 1 },
+            { p: "Information asymmetry: a private company with six years' trading, unaudited or limited information and two key people looks risky to lenders.", m: 1 },
+            { p: "Cost: the cost of assessing and monitoring a loan is much the same whatever its size, so small firms pay higher rates and fees relative to the sum borrowed.", m: 1 },
+            { p: "Covenants restrict the dividends the sisters rely on as income, a conflict between the owners' needs and the lender's protection.", m: 1 },
+            { p: "The seven-year loan does match the machinery's life of about seven years, which eases the maturity problem if Ferrisby accepts the terms.", m: 1 }
+          ],
+          model: "Small businesses find finance hard to raise because they look risky to lenders and investors. Ferrisby shows most of the usual problems. It faces a funding gap: it is far too small to issue shares on a stock market, the sisters' own money is limited, and a $2.4m deal is too small to interest most venture capital funds, so equity is hard to find.\n\nIt also shows the maturity gap. Banks readily offer overdrafts but are less keen to lend for the medium term, and Ferrisby has been funding its growth with an overdraft that averaged $2.7m, repayable on demand and costing an effective 7.40% a year. Funding long-term needs this way is risky, because the bank could withdraw the facility at any time. The seven-year loan now offered would match the machinery's life, which is a better fit.\n\nSecurity is a further problem. Ferrisby leases its premises and most of its machinery, so it owns few assets to offer, and the bank wants a charge on the new machinery and personal guarantees from both sisters. Lenders also know little about a six-year-old private company that depends on two people, and the cost of assessing a small loan is high relative to its size, so rates and fees are higher. Finally, the covenant on dividends clashes with the sisters' need for income, showing how lenders protect themselves by restricting the owners.",
+          rev: []
+        },
+        {
+          id: "cr-e5-01-4", type: "write", marks: 4, diff: 2,
+          stem: "Discuss TWO sources of finance, other than the bank loan, that Ferrisby Co could use for the new workshop.",
+          guide: [
+            { p: "Business angel: a wealthy individual investing their own money for equity, who decides quickly and brings experience and contacts.", m: 1 },
+            { p: "Applied: the sisters would give up part of the ownership and some control, and the angel would want an exit and a high return; but there is no interest and no dividend covenant.", m: 1 },
+            { p: "Crowdfunding: raising money from many people through an online platform, as equity or loans; for a consumer business it can also build a following and test demand.", m: 1 },
+            { p: "Applied: platform fees, public disclosure of Ferrisby's plans, no certainty of raising the full $2.4m, and many small shareholders to manage.", m: 1 },
+            { p: "A government loan guarantee scheme could reduce the need for personal guarantees, as the government would cover part of the bank's loss.", m: 1 },
+            { p: "Leasing the new machinery, as Ferrisby already does, secures the finance on the asset itself and matches its seven-year life.", m: 1 }
+          ],
+          model: "A business angel is a wealthy individual who invests their own money, usually for equity, in a growing private company. An angel could decide quickly and bring business experience and contacts. For Ferrisby the cost is ownership and control: the sisters would have to share profits and decisions, and the angel would want a high return and a way to sell the stake within a few years. In return there would be no interest to pay and no covenant on dividends, which would ease the pressure on the sisters' income.\n\nCrowdfunding raises money from many people through an online platform, either for shares or as loans. Ferrisby sells kitchens to households, so a campaign could also build a following and test demand for the second workshop. But the platform charges fees, Ferrisby would have to publish its plans, there is no certainty of raising the full $2.4m, and an equity campaign would leave many small shareholders to manage. A business angel looks the more suitable of the two for a sum of this size.",
+          rev: []
+        }
+      ],
+      rev: []
     }
   ]
 };

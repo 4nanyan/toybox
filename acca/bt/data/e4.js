@@ -273,7 +273,7 @@
       answer: [0, 3],
       wrong: { 1: "Avoiding is low in both assertiveness and cooperativeness.", 2: "Accommodating is cooperative but unassertive: giving way to the other party." },
       why: "Thomas and Kilmann place styles by assertiveness and cooperativeness. Competing (assertive, uncooperative) and collaborating (assertive and cooperative) are the two high-assertiveness styles.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

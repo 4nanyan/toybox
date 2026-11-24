@@ -989,7 +989,7 @@
       cols: ["True", "False"],
       answer: [1, 1, 1],
       why: "All three are false. Mendelow: low power and low interest needs minimal effort; low power and high interest, keep informed; high power and low interest, keep satisfied; high power and high interest are key players, managed closely.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

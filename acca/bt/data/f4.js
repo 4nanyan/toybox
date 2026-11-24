@@ -521,7 +521,7 @@
       cols: ["True", "False"],
       answer: [1, 1, 1],
       why: "All three are false. Threats of legal action are an intimidation threat; holding shares in a client is a self-interest threat; checking one's own work is a self-review threat. Advocacy is promoting a client's position.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4c-19", o: "f4c", type: "mr", marks: 2, diff: 2,
@@ -535,11 +535,11 @@
       answer: [0, 2],
       wrong: { 1: "CPD requirements are set by the profession or regulator, not the employer.", 3: "Disciplinary powers belong to the professional body, a safeguard created by the profession." },
       why: "Safeguards come from the profession, legislation or regulation, and from the work environment. An internal ethics helpline and staff rotation are put in place by the employer.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4a-20", o: "f4a", type: "mr", marks: 2, diff: 2,
-      stem: "Bogdan is a management accountant at Halvard Retail. He is preparing a report comparing bids from three firms that want to become Halvard's main supplier. One of the firms is owned by his sister, and the finance director has told Bogdan that his job depends on that firm's bid looking good in the report. Which TWO threats to Bogdan's objectivity does this situation create?",
+      stem: "Bogdan is a management accountant at Halvard Retail. He is preparing a report comparing bids from three firms that want to become Halvard's main supplier. His sister is the sales director of one of the firms, and the finance director has told Bogdan that his job depends on that firm's bid looking good in the report. Which TWO threats to Bogdan's objectivity does this situation create?",
       options: [
         "Self-review",
         "Familiarity",
@@ -547,9 +547,9 @@
         "Intimidation"
       ],
       answer: [1, 3],
-      wrong: { 0: "A self-review threat needs Bogdan to be checking his own earlier work; he is not.", 2: "Advocacy means promoting a party's position; Bogdan is asked to compare bids, not to act for one firm." },
-      why: "A close family relationship with a bidder creates a familiarity threat, and pressure through a threat to his job is an intimidation threat.",
-      rev: []
+      wrong: { 0: "A self-review threat needs Bogdan to be checking his own earlier work; he is not.", 2: "Advocacy arises when Bogdan himself takes on the role of promoting a party's case; here he is being pressured into a biased report, which is intimidation." },
+      why: "A close family relationship with a senior person at a bidder creates a familiarity threat, and pressure through a threat to his job is an intimidation threat.",
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

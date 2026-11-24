@@ -753,7 +753,7 @@
       answer: [0, 2],
       wrong: { 1: "Reviewing an aged listing monthly is good credit control practice, not a weakness.", 3: "Chasing overdue debts promptly is a sign of good credit control." },
       why: "Rising receivables days show customers are paying more slowly, and giving credit without checks lets in customers who may not pay: both are weaknesses in credit control.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

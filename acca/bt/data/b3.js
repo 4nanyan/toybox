@@ -783,7 +783,7 @@
       cols: ["True", "False"],
       answer: [1, 1, 1],
       why: "All three are false: each describes a different dimension. Power distance is acceptance of unequal power; uncertainty avoidance is the preference for rules and structure; individualism is looking after oneself rather than the group.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

@@ -334,7 +334,7 @@
       answer: [1, 2],
       wrong: { 0: "A finer scale changes the form, not the process; Petra still has no say and no follow-up.", 3: "Excluding Petra makes the appraisal less participative and less useful, not more." },
       why: "An effective appraisal is a two-way process: self-appraisal gives the appraisee a voice, and agreed targets with follow-up during the year turn the review into action.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

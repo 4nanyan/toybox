@@ -1153,6 +1153,76 @@
       answer: [0, 1, 0, 1],
       why: "Value is cash flows discounted at the cost of capital. Gearing adds risk, so the equity beta is at least the asset beta. The CAPM prices systematic risk. Higher risk needs a higher rate.",
       rev: ["solve", "fact"]
+    },
+    {
+      id: "e3c-16", o: "e3c", type: "mc", marks: 2, diff: 2,
+      stem: "Rushmere Co's finance director must report its gearing to the bank, measured as debt ÷ equity at book value. Extracts from the statement of financial position are shown below. The overdraft is a short-term facility and is not part of Rushmere's long-term finance. What is Rushmere's gearing on the bank's measure?",
+      table: {
+        caption: "Rushmere Co: extracts from the statement of financial position",
+        head: ["Item", "$m"],
+        rows: [
+          ["Ordinary shares of $0.50 each", "10.0"],
+          ["Retained earnings", "22.0"],
+          ["6% loan notes, redeemable in 2032", "12.0"],
+          ["Bank loan, repayable in 2030", "4.0"],
+          ["Trade payables", "7.0"],
+          ["Overdraft", "1.5"]
+        ]
+      },
+      options: ["54.7%", "76.6%", "50.0%", "33.3%"],
+      answer: 2,
+      wrong: { 0: "This includes the overdraft, which is short-term finance and is left out unless the question says it is used as long-term finance.", 1: "This adds the trade payables and the overdraft; gearing measures long-term debt, not current liabilities.", 3: "This is debt ÷ (debt + equity), $16m ÷ $48m; the bank asked for debt ÷ equity." },
+      why: "Debt = loan notes $12m + bank loan $4m = $16m. Equity = share capital $10m + retained earnings $22m = $32m. Gearing = $16m ÷ $32m = 50.0%.",
+      rev: []
+    },
+    {
+      id: "e3c-17", o: "e3c", type: "mc", marks: 2, diff: 2,
+      stem: "Kestrel Co has ordinary share capital of $10m, in shares with a nominal value of $0.25 each, and reserves of $35m. Its shares are quoted at $2.50. It also has $30m (nominal) of 5% loan notes, which are quoted at $92 per $100 nominal. The board wants to compare Kestrel's gearing with the sector's. What is Kestrel's gearing, measured as debt ÷ equity at market values?",
+      options: ["27.6%", "30.0%", "110.4%", "21.6%"],
+      answer: 0,
+      wrong: { 1: "This values the loan notes at nominal; at $92 per $100 their market value is $27.6m.", 2: "This takes the $10m of share capital as 10m shares; there are $10m ÷ $0.25 = 40m shares.", 3: "This is debt ÷ (debt + equity), $27.6m ÷ $127.6m; the question asks for debt ÷ equity." },
+      why: "Equity = 40m shares x $2.50 = $100m; reserves are not added, as the share price already values them. Debt = $30m x 0.92 = $27.6m. Gearing = $27.6m ÷ $100m = 27.6%.",
+      rev: []
+    },
+    {
+      id: "e3c-18", o: "e3c", type: "mc", marks: 2, diff: 3,
+      stem: "Tolland Co has 20m ordinary shares quoted at $3.20, 16m 6% preference shares of $0.50 each quoted at $0.45, and $20m (nominal) of 7% loan notes quoted at $105 per $100 nominal. Its loan agreement measures gearing as prior charge capital ÷ (prior charge capital + ordinary equity), at market values. What is Tolland's gearing on this measure?",
+      options: ["44.1%", "24.7%", "30.4%", "30.6%"],
+      answer: 3,
+      wrong: { 0: "This is prior charge capital ÷ ordinary equity; the agreement adds equity to the denominator.", 1: "This leaves out the preference shares, which are prior charge capital.", 2: "This takes the preference shares and loan notes at nominal value; the agreement uses market values." },
+      why: "Preference shares = 16m x $0.45 = $7.2m; loan notes = $20m x 1.05 = $21.0m; prior charge capital = $28.2m. Equity = 20m x $3.20 = $64.0m. Gearing = 28.2 ÷ 92.2 = 30.6%.",
+      rev: []
+    },
+    {
+      id: "e3c-19", o: "e3c", type: "mc", marks: 2, diff: 2,
+      stem: "Wendlow Co's statement of profit or loss for the year is summarised below. The finance director, Ahmed, wants to measure its operating gearing as contribution ÷ profit before interest and tax, to show the bank how sensitive profit is to sales. What is Wendlow's operating gearing on this measure?",
+      table: {
+        caption: "Wendlow Co: statement of profit or loss",
+        head: ["Item", "$m"],
+        rows: [
+          ["Revenue", "20.0"],
+          ["Variable cost of sales", "(9.0)"],
+          ["Variable selling and distribution costs", "(2.0)"],
+          ["Fixed operating costs", "(5.0)"],
+          ["Operating profit", "4.0"],
+          ["Interest", "(1.0)"],
+          ["Profit before tax", "3.0"]
+        ]
+      },
+      options: ["2.75 times", "2.25 times", "3.00 times", "0.45 times"],
+      answer: 1,
+      wrong: { 0: "This leaves out the variable selling and distribution costs; contribution is revenue less all variable costs.", 2: "This divides by profit before tax; operating gearing uses profit before interest and tax, $4.0m.", 3: "This is fixed costs ÷ variable costs, a different measure from the one Ahmed asked for." },
+      why: "Contribution = $20.0m - $9.0m - $2.0m = $9.0m. Operating gearing = $9.0m ÷ $4.0m (the operating profit given) = 2.25 times: a 1% change in revenue changes PBIT by about 2.25%.",
+      rev: []
+    },
+    {
+      id: "e3c-20", o: "e3c", type: "mc", marks: 2, diff: 2,
+      stem: "Bramcote Co has ordinary share capital of $6m, made up of shares with a nominal value of $0.50 each, and $4m of 5% preference shares. Its profit after tax for the year is $4.4m. The directors want to compare Bramcote's earnings per share with the sector average of 30 cents before deciding how to finance an expansion. What is Bramcote's earnings per share for the year?",
+      options: ["70.0 cents", "36.7 cents", "35.0 cents", "73.3 cents"],
+      answer: 2,
+      wrong: { 0: "This takes the $6m of share capital as 6m shares; there are $6m ÷ $0.50 = 12m shares.", 1: "This leaves the $0.2m preference dividend in the earnings for ordinary shareholders.", 3: "This makes both mistakes: 6m shares and no deduction for the preference dividend." },
+      why: "Shares = $6m ÷ $0.50 = 12m. Earnings for ordinary shareholders = $4.4m - (5% x $4m) = $4.2m. EPS = $4.2m ÷ 12m = 35.0 cents.",
+      rev: []
     }
   ],
   mtq: [
@@ -1224,6 +1294,96 @@
         }
       ],
       rev: ['solve', 'fact']
+    },
+    {
+      id: "mtq-e3-02", area: "e", o: ["e3c", "e1e", "e2a", "e4d"],
+      scenario: "Pennard Co, a listed maker of office furniture, plans a $12m expansion of its main factory. Extracts from its latest financial statements are shown below. All of Pennard's cost of sales and its selling and distribution costs are variable; its other operating costs are fixed. The bank overdraft is a short-term facility used to manage day-to-day cash. The chief executive, Rhys, has made two suggestions. First, because retained earnings stand at $30.0m, the expansion can be paid for out of retained earnings without new finance. Second, the cost of equity should be estimated with the dividend growth model, because Pennard has paid a rising dividend for many years. The finance director, Bethan, prefers to follow the pecking order: she would use internal funds first, then new borrowing, and would issue new shares only as a last resort. Pennard's bank requires gearing, measured as long-term debt ÷ equity at book value, to stay below 60%.",
+      table: {
+        caption: "Pennard Co: extracts from the latest financial statements",
+        head: ["Item", "$m"],
+        rows: [
+          ["Revenue", "48.0"],
+          ["Cost of sales", "(26.4)"],
+          ["Selling and distribution costs", "(4.8)"],
+          ["Other operating costs (fixed)", "(10.8)"],
+          ["Operating profit", "6.0"],
+          ["Finance costs", "(1.2)"],
+          ["Ordinary shares of $0.50 each", "10.0"],
+          ["Retained earnings", "30.0"],
+          ["8% loan notes", "15.0"],
+          ["Bank loan, repayable in five years", "5.0"],
+          ["Trade payables", "6.2"],
+          ["Bank overdraft", "1.8"],
+          ["Cash", "0.4"]
+        ]
+      },
+      items: [
+        {
+          id: "mtq-e3-02-1", type: "mc", marks: 2, diff: 1,
+          stem: "What is Pennard's gearing on the bank's measure?",
+          options: ["54.5%", "50.0%", "70.0%", "33.3%"],
+          answer: 1,
+          wrong: { 0: "This includes the overdraft, a short-term facility; the bank measures long-term debt.", 2: "This adds the trade payables and the overdraft; current liabilities are not part of gearing.", 3: "This is debt ÷ (debt + equity), $20m ÷ $60m; the bank uses debt ÷ equity." },
+          why: "Long-term debt = $15.0m + $5.0m = $20.0m. Equity = $10.0m + $30.0m = $40.0m. Gearing = $20.0m ÷ $40.0m = 50.0%.",
+          rev: []
+        },
+        {
+          id: "mtq-e3-02-2", type: "num", marks: 2, diff: 2,
+          stem: "What is Pennard's operating gearing, measured as contribution ÷ operating profit? Give your answer in times to two decimal places.",
+          answer: { value: 2.8, dp: 2, unit: "times" },
+          steps: [
+            "Contribution = revenue less all variable costs = $48.0m - $26.4m - $4.8m = $16.8m.",
+            "Operating gearing = $16.8m ÷ $6.0m = 2.80 times."
+          ],
+          why: "Contribution deducts every variable cost, including the variable selling and distribution costs; leaving those in would give 3.60 times. The operating profit given is the PBIT to use.",
+          rev: []
+        },
+        {
+          id: "mtq-e3-02-3", type: "mr", marks: 2, diff: 1,
+          stem: "Which TWO of the following are correct responses to Rhys's first suggestion?",
+          options: [
+            "Retained earnings are part of equity, not a fund of cash",
+            "Pennard has only $0.4m of cash and is using an overdraft",
+            "Retained earnings can be spent once shareholders approve it",
+            "Retained earnings cost nothing, as no dividend is paid on them"
+          ],
+          answer: [0, 1],
+          wrong: { 2: "No approval turns a reserve into cash: the profits retained have already been invested in assets.", 3: "Retained earnings have an opportunity cost: shareholders gave up dividends and expect the cost of equity on them." },
+          why: "Retained earnings record profits kept in the business since it began; they are matched by assets, not by cash. Pennard's cash is $0.4m, so the $12m must come from new finance or released working capital.",
+          rev: []
+        },
+        {
+          id: "mtq-e3-02-4", type: "mr", marks: 2, diff: 2,
+          stem: "Which THREE of the following are limitations of the dividend growth model for estimating Pennard's cost of equity?",
+          options: [
+            "It assumes dividends will grow at a constant rate for ever",
+            "It needs a share price, and Pennard's shares are not quoted",
+            "Past growth may not continue, and future growth is hard to estimate",
+            "It ignores whether enough profit is retained to fund the growth",
+            "It cannot be used by a company that pays dividends",
+            "It always gives a cost of equity below the cost of debt"
+          ],
+          answer: [0, 2, 3],
+          wrong: { 1: "Pennard is listed, so its ex-div share price is available.", 4: "The model needs a dividend record; it is companies that pay no dividends that it cannot handle.", 5: "Shareholders carry more risk than lenders, so the cost of equity is above the cost of debt; nothing in the model reverses that." },
+          why: "The model assumes constant growth for ever, rests on a growth estimate that past dividends may not support, and does not check that enough is retained, at a good enough return, to fund that growth. Small errors in g change the cost of equity a lot.",
+          rev: []
+        },
+        {
+          id: "mtq-e3-02-5", type: "match", marks: 2, diff: 2,
+          stem: "Are the following statements about Bethan's preference for the pecking order true or false?",
+          rows: [
+            "Pecking order theory says that the order Bethan proposes gives Pennard its optimal capital structure.",
+            "Internal funds come first because they need no issue costs and release no new information to investors.",
+            "Issuing new shares last avoids the signal that managers think the shares are overvalued.",
+            "Following the pecking order, Pennard would borrow before using its own cash."
+          ],
+          cols: ["True", "False"],
+          answer: [1, 0, 0, 1],
+          why: "Pecking order explains the order firms choose finance in, from information asymmetry and issue costs; it does not claim an optimal structure. Internal funds come first, then debt, and new equity last, because an issue may signal overvaluation.",
+          rev: []
+        }
+      ],
+      rev: []
     }
   ],
   cr: [

@@ -244,7 +244,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 0],
       why: "All three are true. Prioritising by urgency and importance is a core time-management technique, interruptions are a typical barrier, and technology such as shared calendars helps personal effectiveness.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

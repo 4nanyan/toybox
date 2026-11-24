@@ -721,7 +721,7 @@
       cols: ["True", "False"],
       answer: [1, 1, 1],
       why: "All three are false. Pay is a hygiene factor; putting hygiene factors right only removes dissatisfaction, it does not motivate; recognition is a motivator, along with achievement, responsibility and the work itself.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4b-20", o: "d4b", type: "mr", marks: 2, diff: 2,
@@ -735,7 +735,7 @@
       answer: [0, 2],
       wrong: { 1: "Seeking responsibility when committed is a Theory Y belief, the opposite of Ingrid's.", 3: "Theory Y assumes people like work and accept responsibility, which Ingrid does not believe." },
       why: "McGregor's Theory X assumes people dislike work, avoid responsibility and must be directed and controlled. Ingrid's beliefs and close control fit Theory X.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

@@ -1170,7 +1170,7 @@
       answer: [0, 2],
       wrong: { 1: "Brand loyalty is a barrier to entry: it lowers the threat of new entrants.", 3: "Patents keep newcomers from using the processes, so they are a barrier to entry." },
       why: "Porter's threat of new entrants is high when barriers to entry are low. Low capital needs and few economies of scale for existing firms are low barriers; brand loyalty and patents are high barriers.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

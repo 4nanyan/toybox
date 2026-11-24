@@ -1700,9 +1700,9 @@
           options: ["1, 2 and 3 only", "1, 3 and 4 only", "2, 3 and 4 only", "1, 2, 3 and 4"],
           answer: 3,
           wrong: {
-            "0": "Fact (4) is also a deficiency: re-electing two directors a year leaves most directors unchallenged for years; good practice is annual re-election of every director.",
-            "1": "Fact (2) is also a deficiency: the finance director is an executive and should not sit on, let alone chair, the audit committee.",
-            "2": "Fact (1) is also a deficiency: one person as chair and chief executive concentrates power."
+            0: "Fact (4) is also a deficiency: re-electing two directors a year leaves most directors unchallenged for years; good practice is annual re-election of every director.",
+            1: "Fact (2) is also a deficiency: the finance director is an executive and should not sit on, let alone chair, the audit committee.",
+            2: "Fact (1) is also a deficiency: one person as chair and chief executive concentrates power."
           },
           why: "All four are deficiencies: concentrated power at the top, an audit committee led by an executive and without financial expertise, executives setting their own short-term pay, and too infrequent re-election.",
           rev: []
@@ -1738,9 +1738,9 @@
           ],
           answer: 1,
           wrong: {
-            "0": "Leaving employment two years ago is recent; past employment still affects independence for some years.",
-            "2": "Being a NED is a role, not independence; many NEDs are not independent.",
-            "3": "Detailed knowledge from a former executive role is a reason he is not independent, not a reason he is."
+            0: "Leaving employment two years ago is recent; past employment still affects independence for some years.",
+            2: "Being a NED is a role, not independence; many NEDs are not independent.",
+            3: "Detailed knowledge from a former executive role is a reason he is not independent, not a reason he is."
           },
           why: "Recent employment by the company, and here a role at a supplier, make a NED unlikely to be independent, as he may be reluctant to challenge decisions he once shared in.",
           rev: []
@@ -1759,9 +1759,9 @@
           ],
           answer: 0,
           wrong: {
-            "1": "Four years without facing shareholders is too long; good practice is annual re-election.",
-            "2": "NEDs as well as executives should be accountable to shareholders every year.",
-            "3": "Waiting until a term ends leaves NEDs unaccountable for years."
+            1: "Four years without facing shareholders is too long; good practice is annual re-election.",
+            2: "NEDs as well as executives should be accountable to shareholders every year.",
+            3: "Waiting until a term ends leaves NEDs unaccountable for years."
           },
           why: "Annual re-election of all directors lets shareholders hold each director to account every year; two directors a year by rotation is too infrequent.",
           rev: []
@@ -1780,9 +1780,9 @@
           ],
           answer: 3,
           wrong: {
-            "0": "For a listed client the external auditor cannot provide internal audit services that create a self-review threat.",
-            "1": "Internal audit should report to the audit committee, not to the finance director whose area it reviews.",
-            "2": "A large, growing company with 140 shops and a new system needs internal audit now; delay leaves the risks unmonitored."
+            0: "For a listed client the external auditor cannot provide internal audit services that create a self-review threat.",
+            1: "Internal audit should report to the audit committee, not to the finance director whose area it reviews.",
+            2: "A large, growing company with 140 shops and a new system needs internal audit now; delay leaves the risks unmonitored."
           },
           why: "The audit committee should consider each year whether internal audit is needed; with 140 shops, an acquisition and a new system, the need is clear now, reporting to the committee.",
           rev: []

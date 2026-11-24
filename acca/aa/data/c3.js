@@ -1869,7 +1869,7 @@
       id: "mtq-c3-03",
       area: "c",
       o: ["c3b", "c3g", "c2b", "c4b"],
-      scenario: "Hollinbrook Co runs a fleet of about 60 delivery vans from three depots. You are carrying out the interim audit for the year ending 30 June 20X7 and have recorded the following about the controls over vans, which are held as property, plant and equipment.\n\n(1) A depot manager may order a replacement van costing up to $40,000. Larger purchases need the approval of the board, recorded in the board minutes with a minute reference.\n\n(2) The assistant accountant, Bea Lunt, keeps the non-current asset register. She also posts all purchase invoices and prepares and makes the supplier payments.\n\n(3) The register is never compared with the vans actually held at the depots. The last physical check was made three years ago.\n\n(4) A van that is sold is removed from the register when the sale proceeds are received. Vans that are scrapped bring in no proceeds.\n\nVans are often moved between depots to meet demand. You have selected four vans bought this year and noted the approval recorded for each, as shown in the extract below.",
+      scenario: "Hollinbrook Co runs a fleet of about 60 delivery vans from three depots. You are carrying out the interim audit for the year ending 30 June 20X7 and have recorded the following about the controls over vans, which are held as property, plant and equipment.\n\n(1) A depot manager may order a replacement van costing up to $40,000. Larger purchases need the approval of the board, recorded in the board minutes with a minute reference.\n\n(2) The assistant accountant, Bea Lunt, keeps the non-current asset register. She also posts all purchase invoices and prepares and makes the supplier payments.\n\n(3) The register is never compared with the vans actually held at the depots. The last physical check was made three years ago.\n\n(4) A van that is sold is removed from the register when the sale proceeds are received. Vans that are scrapped bring in no proceeds.\n\nVans are often moved between depots to meet demand. The finance director, Rhys Olawale, believes the controls are adequate because every van is fully insured. You have selected four vans bought this year and noted the approval recorded for each, as shown in the extract below.",
       table: {
         caption: "Vans bought in the year: extract from the register and approvals",
         head: ["Van", "Cost ($)", "Approved by", "Board minute ref"],
@@ -1902,9 +1902,9 @@
           options: ["1 and 2 only", "1, 3 and 4 only", "2 and 3 only", "2, 3 and 4 only"],
           answer: 3,
           wrong: {
-            "0": "Fact (1) describes a control (authorisation limits); fact (3) and fact (4) are deficiencies that are missed.",
-            "1": "Fact (1) is a control, not a deficiency, and fact (2) is a deficiency: one person keeps the register and makes payments.",
-            "2": "Fact (4) is also a deficiency: scrapped vans, with no proceeds, are never removed from the register."
+            0: "Fact (1) describes a control (authorisation limits); fact (3) and fact (4) are deficiencies that are missed.",
+            1: "Fact (1) is a control, not a deficiency, and fact (2) is a deficiency: one person keeps the register and makes payments.",
+            2: "Fact (4) is also a deficiency: scrapped vans, with no proceeds, are never removed from the register."
           },
           why: "Fact (1) sets authorisation limits, a control. Facts (2) to (4) are deficiencies: no segregation of duties, no physical check of the register, and disposals recorded only when cash arrives.",
           rev: []
@@ -1919,13 +1919,13 @@
             "Recommendation: vans should be checked to the register regularly. Test: observe staff checking vans.",
             "Recommendation: stop moving vans between depots so that the register stays right. Test: inspect transfers.",
             "Recommendation: someone outside finance checks vans to the register quarterly and signs. Test: inspect the signed checks.",
-            "Recommendation: the external auditor counts every van at the year end. Test: attend the count and trace to the register."
+            "Recommendation: the external auditor counts every van at the year end. Test: attend the count and trace every van to the register."
           ],
           answer: 2,
           wrong: {
-            "0": "This only restates the deficiency, with no who or when, and observation gives weaker evidence than inspecting a signed record.",
-            "1": "The scenario says moving vans is needed; the movement should be controlled, not stopped.",
-            "3": "The recommendation must be a control the client runs; the auditor's own count is a substantive procedure."
+            0: "This only restates the deficiency, with no who or when, and observation gives weaker evidence than inspecting a signed record.",
+            1: "The scenario says moving vans is needed; the movement should be controlled, not stopped.",
+            3: "The recommendation must be a control the client runs; the auditor's own count is a substantive procedure."
           },
           why: "A good recommendation names who does what and when; the test of control gives evidence that the recommended control operated, here by inspecting the signed quarterly checks and the follow-up of differences.",
           rev: []
@@ -1954,16 +1954,16 @@
           diff: 1,
           stem: "Which is the best test of the authorisation control in fact (1)?",
           options: [
-            "Ask Bea Lunt whether large van purchases are approved by the board",
+            "Ask Bea Lunt whether all large van purchases are approved by the board",
             "For vans over $40,000, inspect the board minutes for their approval",
             "Observe a depot manager placing an order for a replacement van",
             "Agree a sample of vans in the register to their purchase invoices"
           ],
           answer: 1,
           wrong: {
-            "0": "Enquiry alone is never enough evidence that a control operated.",
-            "2": "Watching one order shows little, and a manager may act differently when observed; it does not test board approval.",
-            "3": "Agreeing cost to invoices tests the amounts: a substantive procedure, not a test of the approval."
+            0: "Enquiry alone is never enough evidence that a control operated.",
+            2: "Watching one order shows little, and a manager may act differently when observed; it does not test board approval.",
+            3: "Agreeing cost to invoices tests the amounts: a substantive procedure, not a test of the approval."
           },
           why: "Inspecting the board minutes for each van over the limit gives documentary evidence that the authorisation control operated over the period.",
           rev: []

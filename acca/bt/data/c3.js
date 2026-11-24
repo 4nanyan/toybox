@@ -1141,7 +1141,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 0],
       why: "All three are true. Teeming and lading is a classic cash theft concealed by later receipts; lack of segregation of duties creates opportunity for fraud; and misstating assets to inflate profit is manipulating the financial statements.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3i-18", o: "c3i", type: "match", marks: 2, diff: 1,
@@ -1154,7 +1154,7 @@
       cols: ["Yes", "No"],
       answer: [0, 0, 0],
       why: "All three are the stages of money laundering: placement, layering and integration, in that order.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

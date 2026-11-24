@@ -503,7 +503,7 @@
       answer: [2, 3],
       wrong: { 0: "Paying on time is a responsibility to suppliers, a connected stakeholder, not to employees.", 1: "Cutting emissions is a responsibility to the community and the environment, external stakeholders." },
       why: "Social responsibility to employees, internal stakeholders, includes going beyond legal minimums on health and safety and investing in their skills and development.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
