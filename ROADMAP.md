@@ -2008,6 +2008,24 @@ pronunciation, so mark where southern British differs). Wiktionary is CC BY-SA (
 Audio: the browser's speech voices do not reliably follow pitch accent or contrastive stress, so listening drills
 need recorded or carefully checked audio; until then only the marks and lessons ship.
 
+## Chinese tone mode (booked 2026-11-24, UTC; owner: next after the ACCA calibration)
+
+Why: the owner knows many words but reads them by their pinyin letters without the tones, and is corrected for it
+in class. A step that drills tones only, on words the learner already knows, so that the tone becomes part of the
+word. Words-first rule: it makes known words come out right, so it belongs to the core.
+Basis: high-variability perception training (Wang, Spence, Jongman and Sereno 1999; Wang et al. 2003: tone
+identification up by about 20 points after two weeks, carried over to new words and to production; well replicated);
+practice on two-syllable words, since most words are two syllables and the common errors are tone 2 against tone 3,
+third-tone sandhi and 一 / 不; visual pitch feedback for one's own voice (moderate evidence).
+Plan:
+- Hear and tell: a known word is played (every zh-CN voice the device has, turn by turn); the learner picks its tone
+  pattern (e.g. 2-3); errors weighted to the pairs the learner confuses; sandhi shown as written and as said.
+- Say and see: the learner records the word; its pitch line is drawn over the voice's (Web Audio, on the device only:
+  nothing is sent or kept beyond the attempt).
+- Its own spaced review per word (tones only), drawn from the words mastered in the HSK steps and from ?learn=1.
+- Limits to state: only the device's built-in voices (fewer speakers than the studies used); a pitch line from a
+  phone microphone is rough.
+
 ## Completing Chinese (in progress)
 
 Goal: cover the HSK exam and everyday and work use. Order, one level at a time:
