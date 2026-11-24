@@ -599,7 +599,7 @@
       answer: 1,
       wrong: { 0: "A decision support system models options for a manager; it does not record routine sales.", 2: "An executive information system gives senior managers summaries; it does not record each sale." },
       why: "A transaction processing system records the routine, high-volume transactions of the business, such as sales and purchases, and keeps the records they affect up to date.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a7a-17", o: "a7a", type: "mc", marks: 1, diff: 1,
@@ -608,7 +608,7 @@
       answer: 2,
       wrong: { 0: "A management information system produces regular summary reports; it does not let the user test options.", 1: "Office automation handles documents, email and calendars, not decision models." },
       why: "A decision support system gives managers models and what-if analysis to explore options for semi-structured decisions. The manager still makes the decision.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a7a-18", o: "a7a", type: "match", marks: 2, diff: 2,
@@ -617,7 +617,7 @@
       cols: ["Transaction processing", "Management information", "Decision support", "Executive information"],
       answer: [3, 1, 0, 2],
       why: "Transaction processing systems record routine transactions; management information systems summarise them into regular reports for middle managers; decision support systems model options; executive information systems give senior managers summarised internal and external data.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a7a-19", o: "a7a", type: "mc", marks: 2, diff: 2,
@@ -626,7 +626,7 @@
       answer: 3,
       wrong: { 0: "A transaction processing system records individual bookings, the detail Priya does not want.", 1: "A management information system gives middle managers regular internal reports; it is not built around external data and drill-down for the top.", 2: "An expert system gives advice in a narrow specialist field from stored rules." },
       why: "An executive information system serves senior managers: it summarises internal and external data into key figures, usually on a dashboard, and lets the user drill down into the detail behind them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a7a-20", o: "a7a", type: "mc", marks: 2, diff: 3,
@@ -635,7 +635,7 @@
       answer: 1,
       wrong: { 0: "A management information system gives regular reports in a set format; Tomasz is building and testing his own scenarios.", 2: "A transaction processing system records routine sales and purchases.", 3: "An expert system applies stored specialist rules to recommend an answer; here Tomasz explores options and judges." },
       why: "A decision support system lets a manager model a semi-structured problem and test what-if options. It supports judgement: the manager, not the system, takes the decision.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a7a-21", o: "a7a", type: "mc", marks: 2, diff: 2,
@@ -644,7 +644,7 @@
       answer: 0,
       wrong: { 1: "The tills are the transaction processing system; the weekly summary built from their data is management information.", 2: "An executive information system serves senior managers with internal and external data and drill-down.", 3: "A decision support system lets the user change inputs and test options; this report is fixed." },
       why: "A management information system turns transaction data into regular, summarised reports, often comparing results with budget and highlighting exceptions, for middle managers who control performance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a7a-22", o: "a7a", type: "mr", marks: 2, diff: 3,
@@ -653,7 +653,7 @@
       answer: [1, 3],
       wrong: { 0: "System 1 records individual transactions; a management information system summarises them into reports.", 2: "Calendars, email and document software are office automation, not decision models.", 4: "System 3 supports office staff with documents and communication; it gives the board no summarised data." },
       why: "Recording premiums and claims is transaction processing. A system that holds specialists' knowledge as rules and gives advice in a narrow field is an expert system. System 3 is office automation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a7a-23", o: "a7a", type: "match", marks: 2, diff: 2,
@@ -662,7 +662,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 1, 0],
       why: "MIS reports summarise transaction data. An EIS gives senior managers summarised internal and external data, not detail. A DSS models options but the manager decides. An expert system applies stored specialist rules.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

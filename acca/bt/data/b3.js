@@ -725,7 +725,7 @@
       answer: 1,
       wrong: { 0: "Both teams share the mission and pride in the reputation, so something is shared.", 2: "Structure is the formal pattern of roles; the difference here is in how people behave.", 3: "Nothing suggests power sits with one person at the centre." },
       why: "Departments often build subcultures of their own, with different norms and habits, inside a wider culture whose core values they still share.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-16", o: "b3b", type: "mc", marks: 2, diff: 2,
@@ -734,7 +734,7 @@
       answer: 3,
       wrong: { 0: "The case says nothing about either founder.", 1: "Both are in the same city, so national culture is the same.", 2: "The two organisations are of much the same size." },
       why: "The nature of the work shapes culture: work where mistakes cost lives breeds rule-following and checking, while creative work breeds informality.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3b-17", o: "b3b", type: "mr", marks: 2, diff: 2,
@@ -743,7 +743,7 @@
       answer: [1, 3],
       wrong: { 0: "Rewarding sales volume alone would push advisers to sell rather than help.", 2: "Ignoring attitude brings in people who may not share the values.", 4: "A shorter induction gives newcomers less chance to learn the culture." },
       why: "Culture is passed on by induction (socialisation) and reinforced by what is rewarded and celebrated. Shadowing role models and an award for helpfulness both teach and reward the customer-first values.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-20", o: "b3c", type: "mc", marks: 2, diff: 2,
@@ -752,7 +752,7 @@
       answer: 2,
       wrong: { 0: "In a power culture influence flows from one person at the centre, not from expertise.", 1: "In a role culture power comes from position and set procedures.", 3: "In a person culture the organisation exists to serve its individual members." },
       why: "Handy's task culture forms teams around projects, gives power to those with expertise and judges people by results: a net of shifting teams.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-21", o: "b3c", type: "match", marks: 2, diff: 3,
@@ -761,7 +761,7 @@
       cols: ["Artefacts", "Espoused values", "Basic underlying assumptions"],
       answer: [1, 0, 2, 0],
       why: "What can be seen, such as dining rooms and dress, are artefacts. What the organisation says it believes, as in a code, is an espoused value. Unspoken beliefs that really drive behaviour are basic assumptions.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-22", o: "b3c", type: "mc", marks: 2, diff: 3,
@@ -770,7 +770,7 @@
       answer: 3,
       wrong: { 0: "The case is about how staff treat those above them, not about loyalty to self or group.", 1: "Nothing in the case concerns comfort with ambiguity or a need for rules.", 2: "Nothing concerns competitiveness against caring or quality of life." },
       why: "Power distance is how far people accept unequal power. Titles, unquestioned decisions and unease at commenting before seniors show high power distance in Country Y; Country X is low.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

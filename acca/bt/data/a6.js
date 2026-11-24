@@ -585,7 +585,7 @@
       answer: [1, 3],
       wrong: { 0: "More older people and fewer workers coming through raise the dependency ratio.", 2: "A falling birth rate means fewer children, so demand for children's goods falls.", 4: "Net migration is close to zero, so immigration will not add to the labour supply." },
       why: "A falling birth rate shrinks the number of young people reaching working age, and longer lives raise the number of older people needing care: an ageing population changes both demand and the supply of labour.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

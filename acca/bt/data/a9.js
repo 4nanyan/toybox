@@ -655,7 +655,7 @@
       answer: 2,
       wrong: { 0: "This puts reuse (1) above reduction (3); reducing waste at source comes first.", 1: "This puts reduction (3) last, when it is the most preferred option.", 3: "This puts recycling (2) above reuse (1); reuse keeps the item whole and ranks higher." },
       why: "The waste hierarchy runs: prevent or reduce, reuse, recycle, recover energy, dispose. Using less cardboard (3) reduces, refilling kegs (1) reuses, and pulping cardboard into new cases (2) recycles.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a9c-18", o: "a9c", type: "mr", marks: 2, diff: 2,
@@ -664,7 +664,7 @@
       answer: [2, 3],
       wrong: { 0: "The board is right that costs come first; the savings arrive over several years.", 1: "No investment exempts a firm from the law; it only makes compliance easier.", 4: "No share price rise is guaranteed; the gains build over the long term." },
       why: "Economic sustainability brings lasting savings from using less energy and materials, and lowers risk, such as exposure to rising resource prices. Many benefits arrive over several years, so they are judged over the long term.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

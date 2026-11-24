@@ -1153,7 +1153,7 @@
       answer: 3,
       wrong: { 0: "Who pays does not decide the sector: a private firm paid under a government contract stays private.", 1: "A partnership contract does not move a firm out of a sector; the private partner stays in the private sector.", 2: "Regulation after privatisation does not change ownership; regulated firms are private." },
       why: "The sector depends on ownership and control. After privatisation Harbourside is owned by Tavira Holdings, so it is in the private sector, even though it receives a government payment and its fares are regulated.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
