@@ -929,7 +929,7 @@
       answer: 0,
       wrong: { 1: "A conceptual framework is not a standard and does not override standards; it guides where no standard applies.", 2: "Standards are still needed; the framework is the base on which they are written.", 3: "A framework in one country cannot make other countries account the same way." },
       why: "A conceptual framework sets out the principles (objective, qualitative characteristics, elements, recognition and measurement) from which a consistent treatment can be worked out when no rule covers a transaction.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1d-15", o: "a1d", type: "mc", marks: 2, diff: 2,
@@ -938,7 +938,7 @@
       answer: 1,
       wrong: { 0: "Complex matters must not be left out to make the statements easier to read: that would make them incomplete and possibly misleading.", 2: "Statement 1 is wrong: understandability does not allow complex but relevant information to be omitted.", 3: "Statement 2 is right: different knowledgeable, independent observers reaching close agreement is what verifiability means." },
       why: "Understandability assumes users with reasonable knowledge who study the information with care; complex items are explained, not left out. Verifiability means independent, knowledgeable observers could reach consensus, though not necessarily complete agreement.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1b-16", o: "a1b", type: "match", marks: 2, diff: 2,
@@ -947,7 +947,7 @@
       cols: ["Yes", "No"],
       answer: [0, 0, 0, 0],
       why: "The Conceptual Framework names exactly four enhancing qualitative characteristics: comparability, verifiability, timeliness and understandability. Relevance and faithful representation are the two fundamental ones.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

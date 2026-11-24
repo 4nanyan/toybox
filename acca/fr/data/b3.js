@@ -788,7 +788,7 @@
       answer: 2,
       wrong: { 0: "This compares the carrying amount with fair value less costs of disposal ($385,000), the lower of the two measures; recoverable amount is the higher.", 1: "This uses fair value without deducting the costs of disposal, and ignores value in use.", 3: "This adds the costs of disposal to fair value instead of deducting them." },
       why: "Recoverable amount is the higher of fair value less costs of disposal ($385,000) and value in use ($430,000), so $430,000. The impairment loss is $480,000 - $430,000 = $50,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b3c-15", o: "b3c", type: "num", marks: 2, diff: 3,
@@ -802,7 +802,7 @@
         "PPE = $600,000 - $80,000 = $520,000, or 520 in $'000."
       ],
       why: "IAS 36 allocates a unit's impairment loss first to goodwill, then to the other assets pro rata to their carrying amounts; an asset already at its recoverable amount, such as receivables, is not written down.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

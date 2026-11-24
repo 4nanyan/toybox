@@ -971,7 +971,7 @@
         "Borrowing costs capitalised = $350,000 - $25,000 = $325,000."
       ],
       why: "IAS 23 capitalises borrowing costs on a qualifying asset only while it is being built, net of income from investing the specific borrowings temporarily. Interest for January and December is an expense.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1c-16", o: "b1c", type: "mc", marks: 2, diff: 2,
@@ -985,7 +985,7 @@
       answer: 1,
       wrong: { 0: "This ignores the earlier decrease charged to profit or loss, which must be reversed through profit or loss first.", 2: "Only the reversal of the earlier loss goes to profit or loss; the rise above the original cost goes to the revaluation surplus.", 3: "This reverses the split: the earlier loss was $150,000, so that is the amount credited to profit or loss." },
       why: "Under IAS 16 a revaluation increase is credited to profit or loss to the extent it reverses a decrease previously charged there ($150,000); the rest ($100,000) goes to other comprehensive income and the revaluation surplus.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1d-16", o: "b1d", type: "num", marks: 2, diff: 2,
@@ -998,7 +998,7 @@
         "Total = $1,600,000 + $500,000 + $720,000 = $2,820,000, or 2,820 in $'000."
       ],
       why: "IAS 16 depreciates each significant part of an asset with a different useful life separately, so each component is spread over its own life.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1e-16", o: "b1e", type: "mc", marks: 2, diff: 3,
@@ -1012,7 +1012,7 @@
       answer: 3,
       wrong: { 0: "The rise up to the date of transfer is an IAS 16 revaluation, so it goes to other comprehensive income, not profit.", 1: "After the transfer, fair value changes of investment property go to profit or loss.", 2: "This measures the revaluation from cost, $2,000,000, instead of from the carrying amount of $1,700,000." },
       why: "Carrying amount at 1 January 20X7 = $2,000,000 - 6 x $50,000 = $1,700,000. On transfer it is revalued under IAS 16 to $2,600,000 ($900,000 to OCI). The later rise to $2,750,000 ($150,000) is a fair value gain in profit or loss.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1c-17", o: "b1c", type: "match", marks: 2, diff: 2,
@@ -1026,7 +1026,7 @@
       cols: ["True", "False"],
       answer: [1, 1, 1, 1],
       why: "All four are false. A first gain goes to other comprehensive income; the whole class is revalued; depreciation continues on the revalued amount; the surplus is transferred to retained earnings as the asset is used or on disposal, never on revaluation.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -1108,7 +1108,7 @@
             "Revaluation gain = $4,500,000 - $3,200,000 = $1,300,000, to OCI and the revaluation surplus."
           ],
           why: "A first revaluation increase, with no earlier decrease on the asset in profit or loss, goes to other comprehensive income and builds up the revaluation surplus.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b1-02-2", type: "mc", marks: 2, diff: 2,
@@ -1117,7 +1117,7 @@
           answer: 0,
           wrong: { 1: "This is the whole depreciation charge on the revalued amount, not the excess over the charge on the old carrying amount.", 2: "This is the depreciation the building would have had at cost, not the excess.", 3: "This moves the whole surplus; only the year's excess depreciation is transferred as the building is used." },
           why: "Depreciation on the revalued amount = $4,500,000 / 25 = $180,000; on the old carrying amount = $3,200,000 / 25 = $128,000. The excess, $52,000, is moved within equity each year.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b1-02-3", type: "num", marks: 2, diff: 3,
@@ -1130,7 +1130,7 @@
             "Total = $60,000 + $96,000 = $156,000."
           ],
           why: "Cost includes the purchase price after discounts and the costs of bringing the asset to working condition, not training or general overheads. Significant parts with different lives are depreciated separately.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b1-02-4", type: "num", marks: 2, diff: 2,
@@ -1143,7 +1143,7 @@
             "Loss = $700,000 - $520,000 = $180,000."
           ],
           why: "The gain or loss on disposal is the proceeds less the carrying amount at the date of disposal, after depreciation up to that date.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b1-02-5", type: "match", marks: 2, diff: 2,
@@ -1157,10 +1157,10 @@
           cols: ["True", "False"],
           answer: [1, 0, 0, 0],
           why: "Repainting maintains the building and is an expense. IAS 16 revalues a whole class, so all land and buildings are revalued. Training is not a cost of the asset. The surplus is part of equity until it is transferred to retained earnings.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   cr: []

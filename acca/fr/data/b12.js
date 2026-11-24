@@ -493,7 +493,7 @@
       answer: 3,
       wrong: { 0: "This counts only the loss on retranslating the unpaid balance and leaves out the gain on the part paid.", 1: "This counts only the gain on the part paid and leaves out the loss on the unpaid balance.", 2: "This treats the gain on the part paid as a loss as well." },
       why: "Purchase recorded at $120,000. Half paid: 120,000 / 2.4 = $50,000 against $60,000, a gain of $10,000. The unpaid payable is retranslated: 120,000 / 1.6 = $75,000 against $60,000, a loss of $15,000. Net loss $5,000; the inventory is not retranslated.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

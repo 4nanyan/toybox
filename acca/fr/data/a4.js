@@ -1265,7 +1265,7 @@
         "The dividend received (30% x $200,000 = $60,000) is not added: it reduces the investment, not the share of profit."
       ],
       why: "Under the equity method the investor takes its share of the associate's profit after tax earned since acquisition, so a mid-year purchase time-apportions the profit. Dividends from the associate are not also income.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4g-17", o: "a4g", type: "mc", marks: 2, diff: 2,
@@ -1274,7 +1274,7 @@
       answer: 3,
       wrong: { 0: "This adds the share of profit but does not deduct the dividend Dawlish received.", 1: "This deducts the whole dividend; Dawlish received only its 40% share, $40,000.", 2: "This takes a full year's share of profit ($320,000), though Elmsted was held for only six months." },
       why: "Cost $1,500,000 + share of post-acquisition profit 40% x $800,000 x 6/12 = $160,000 - dividend received 40% x $100,000 = $40,000 gives $1,620,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4b-15", o: "a4b", type: "mc", marks: 2, diff: 3,
@@ -1288,7 +1288,7 @@
       answer: 1,
       wrong: { 0: "Control does not need a majority of votes; a large holding among many small, scattered holders can give power.", 2: "Joint control needs a contractual arrangement and unanimous consent; there is none here.", 3: "Ostrava's holding gives it much more than a passive interest: it directs the board." },
       why: "Under IFRS 10 an investor with less than half the votes can have power when its holding is large compared with other holdings that are widely dispersed, so that it can direct the relevant activities in practice.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4b-16", o: "a4b", type: "match", marks: 2, diff: 2,
@@ -1302,7 +1302,7 @@
       cols: ["Yes", "No"],
       answer: [1, 1, 1, 1],
       why: "None is a subsidiary. A single 55% holder controls the first; 30% with a minority of the board is significant influence; non-voting shares give no power; contractual joint control makes a joint venture, not a subsidiary.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

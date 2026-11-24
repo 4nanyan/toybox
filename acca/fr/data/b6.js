@@ -709,7 +709,7 @@
       answer: 3,
       wrong: { 0: "The length of the contract matters only once there is an identified asset; here there is none.", 2: "A lease need not cover an asset's whole life.", 1: "Directing the use matters only for an identified asset; Selby's practical, beneficial right to swap vans means there is none." },
       why: "A lease needs an identified asset. A supplier's right to substitute the asset throughout the period is substantive when it is practically able to swap it and benefits from doing so; then the contract is for a service, not a lease.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6a-17", o: "b6a", type: "mr", marks: 2, diff: 3,
@@ -723,7 +723,7 @@
       answer: [0, 1],
       wrong: { 2: "A part of an asset's capacity that is not physically distinct is not an identified asset unless it is substantially all of the capacity.", 3: "The supplier chooses the servers, so no asset is identified." },
       why: "The turbine and the floors are identified, physically distinct assets, and Tolmer gets substantially all their benefits and directs their use. A small share of a pipeline's capacity and unspecified servers are not identified assets.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6a-18", o: "b6a", type: "num", marks: 2, diff: 3,
@@ -736,7 +736,7 @@
         "Liability at 31 December 20X7 = $84,675 + $5,927 = $90,602."
       ],
       why: "With payments in advance the payment at commencement comes off before interest runs; the liability then grows by interest until the next payment.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b6c-16", o: "b6c", type: "num", marks: 2, diff: 3,
@@ -748,7 +748,7 @@
         "(The gain recognised is on the rights transferred only: $1,600,000 x 62.5% = $1,000,000.)"
       ],
       why: "In a sale and leaseback at fair value the seller-lessee measures the right-of-use asset at the part of the old carrying amount that relates to the right of use it keeps.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -831,7 +831,7 @@
           cols: ["Yes", "No"],
           answer: [0, 1, 0, 1],
           why: "The robot and the tanker are identified assets whose use Ivelet directs and whose benefits it takes. In the storage and shipping contracts the supplier chooses the space or ships, so no asset is identified: they are services.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b6-02-2", type: "mc", marks: 2, diff: 2,
@@ -840,7 +840,7 @@
           answer: 2,
           wrong: { 0: "This is the lease liability alone, leaving out the initial direct costs and the incentive.", 1: "This adds the incentive received instead of deducting it.", 3: "This adds the initial direct costs but does not deduct the incentive received." },
           why: "Lease liability = $60,000 x 3.465 = $207,900. Right-of-use asset = $207,900 + initial direct costs $4,100 - incentive received $5,000 = $207,000.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b6-02-3", type: "num", marks: 2, diff: 2,
@@ -852,7 +852,7 @@
             "Less payment on 31 December: $220,374 - $60,000 = $160,374."
           ],
           why: "With payments in arrears, interest is added on the opening balance and the year's payment then reduces the liability.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b6-02-4", type: "mr", marks: 2, diff: 2,
@@ -861,7 +861,7 @@
           answer: [1, 2],
           wrong: { 0: "A four-year lease of a robot is neither short-term nor of a low-value asset.", 3: "A two-year lease of a road tanker is neither short-term nor of a low-value asset." },
           why: "A lease of 12 months or less with no purchase option (the crane) is short-term, and laptops costing $900 new are low-value assets; Ivelet may expense their payments over the lease.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b6-02-5", type: "num", marks: 2, diff: 3,
@@ -873,10 +873,10 @@
             "Gain recognised = $3,000,000 x 60% = $1,800,000."
           ],
           why: "In a sale and leaseback at fair value the seller-lessee recognises only the gain on the rights transferred to the buyer; the part relating to the right of use kept is not recognised.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   cr: []

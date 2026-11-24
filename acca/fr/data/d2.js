@@ -1545,7 +1545,7 @@
         "Goodwill = 9,500 + 2,350 - 9,400 = 2,450."
       ],
       why: "Net assets at acquisition are the subsidiary's equity, share capital plus reserves, plus fair value adjustments. Share capital is counted once; adding it again overstates net assets and understates goodwill.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2b-16", o: "d2b", type: "num", marks: 2, diff: 3,
@@ -1557,7 +1557,7 @@
         "Investment in associate = 3,000 + 360 - 120 = 3,240."
       ],
       why: "Under the equity method the investment is cost plus the group's share of the associate's profit since acquisition, time-apportioned in the year of purchase, less dividends received from it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2b-17", o: "d2b", type: "num", marks: 2, diff: 2,
@@ -1569,7 +1569,7 @@
         "Group revaluation surplus = 2,000 + 720 = 2,720."
       ],
       why: "The subsidiary's surplus at acquisition is pre-acquisition and goes into the goodwill working; only the rise since acquisition is shared, the group's 80% to the group surplus and 20% to the NCI.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2b-18", o: "d2b", type: "mc", marks: 2, diff: 3,
@@ -1578,7 +1578,7 @@
       answer: 1,
       wrong: { 0: "This leaves out the NCI's 30% of the post-acquisition revaluation surplus.", 2: "This leaves out the NCI's 30% share of the goodwill impairment, borne by it under the fair value method.", 3: "This charges the whole impairment to the NCI instead of its 30% share." },
       why: "NCI = 3,000 + 30% x (retained earnings 1,600 + revaluation surplus 500) - 30% x 200 = 3,000 + 630 - 60 = $3,570,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2c-16", o: "d2c", type: "mc", marks: 2, diff: 2,
@@ -1587,7 +1587,7 @@
       answer: 0,
       wrong: { 1: "This takes 40% of the whole year's profit; only the six months since acquisition count.", 2: "This deducts the dividend received; dividends reduce the investment, not the share of profit.", 3: "This adds the dividend received, which is removed from investment income and not added to the share of profit." },
       why: "Share of profit = 40% x $2,400,000 x 6/12 = $480,000, in the investing category. The $200,000 dividend is taken out of investment income, as the share of profit replaces it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2c-17", o: "d2c", type: "num", marks: 2, diff: 3,
@@ -1599,7 +1599,7 @@
         "NCI = 40% x 1,800 = 720 (profit 560 and other comprehensive income 160)."
       ],
       why: "Total comprehensive income is split between owners of the parent and the NCI. The NCI takes its share of the subsidiary's adjusted profit and of its other comprehensive income.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2c-18", o: "d2c", type: "mc", marks: 2, diff: 1,
@@ -1608,7 +1608,7 @@
       answer: 2,
       wrong: { 0: "This is the trainee's method: a subsidiary's lines are added in full, never at the group's share.", 1: "This leaves in the $2m of intra-group sales, which the group cannot make to itself.", 3: "This takes 75% of both Gale's revenue and the intra-group sales; both are taken in full." },
       why: "Revenue = $40m + 100% of $16m - $2m intra-group = $54m. The 25% owned outside the group is shown only as the NCI's share of profit, never by scaling down the lines.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2d-16", o: "d2d", type: "num", marks: 2, diff: 3,
@@ -1620,7 +1620,7 @@
         "Consolidated retained earnings = 10,000 + 80% x 1,760 = 10,000 + 1,408 = 11,408."
       ],
       why: "When the subsidiary is the seller, the profit on transfer, less the extra depreciation added back, adjusts its post-acquisition profit, so the group bears only 80% and the NCI the rest.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2d-17", o: "d2d", type: "mc", marks: 2, diff: 3,
@@ -1629,7 +1629,7 @@
       answer: 3,
       wrong: { 0: "This makes no adjustment for the profit on the plant, which Kemble made as seller.", 1: "This removes the $200,000 profit but not the $50,000 of excess depreciation added back.", 2: "This charges the whole net adjustment of $150,000 to the NCI instead of its 30% share." },
       why: "Unrealised profit = 200 - 200 / 4 = 150, made by Kemble. NCI = 2,400 + 30% x (1,500 - 150) = 2,400 + 405 = $2,805,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2d-18", o: "d2d", type: "mc", marks: 2, diff: 3,
@@ -1643,7 +1643,7 @@
       answer: 0,
       wrong: { 1: "This takes a full year's excess depreciation; the vehicle has been in the group's use for six months.", 2: "Morland sold the vehicle, so the net adjustment cuts its profit and the NCI shares it.", 3: "The whole gain is removed: a sale within the group creates no profit for the group." },
       why: "Excess depreciation = $60,000 / 3 x 6/12 = $10,000. The net $50,000 reduces Morland's profit, so the NCI's share falls by 25% x $50,000 = $12,500.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2e-16", o: "d2e", type: "num", marks: 2, diff: 2,
@@ -1655,7 +1655,7 @@
         "Adjusted profit = 2,000 - 150 - 60 = 1,790; NCI = 20% x 1,790 = 358."
       ],
       why: "Fair value uplifts reverse through the subsidiary's post-acquisition profit, as cost of sales when the inventory is sold and as extra depreciation, so the NCI shares them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2f-16", o: "d2f", type: "mc", marks: 2, diff: 2,
@@ -1664,7 +1664,7 @@
       answer: 2,
       wrong: { 0: "This leaves out the NCI's share of the impairment, which it bears under the fair value method.", 1: "This charges the NCI with 60% of the impairment, the parent's share, not its own 40%.", 3: "This charges the whole impairment to the NCI." },
       why: "NCI = 4,000 + 40% x 1,000 - 40% x 500 = 4,000 + 400 - 200 = $4,200,000. With the NCI at fair value, the impairment is shared by holdings.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2h-15", o: "d2h", type: "num", marks: 2, diff: 2,
@@ -1675,7 +1675,7 @@
         "Gain = proceeds 12,000 - 10,000 = 2,000."
       ],
       why: "The group's gain compares the proceeds with the group's share of what leaves the group: the subsidiary's net assets and goodwill, less the part owned by the NCI.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -1816,7 +1816,7 @@
             "Goodwill = consideration 9,000 + NCI 2,100 − 8,400 = 2,700."
           ],
           why: "Net assets at acquisition are the subsidiary's whole equity then, including its revaluation surplus, plus fair value adjustments, with share capital counted once.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d2-03-2", type: "mc", marks: 2, diff: 2,
@@ -1825,7 +1825,7 @@
           answer: 1,
           wrong: { 0: "This removes the profit on transfer but not the excess depreciation charged on it since.", 2: "The asset is reduced in full; only the effect on reserves is shared with the NCI.", 3: "This is the excess depreciation, which is added back, not the unrealised profit left." },
           why: "Profit on transfer = 1,500 − 1,100 = 400; excess depreciation for 20X7 = 400 ÷ 4 = 100; unrealised profit left in the asset = 300.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d2-03-3", type: "num", marks: 2, diff: 3,
@@ -1837,7 +1837,7 @@
             "NCI = 2,100 + 20% x (1,300 + 400) = 2,100 + 340 = 2,440."
           ],
           why: "Brantley made the machine sale, so the unrealised profit cuts its post-acquisition profit and the NCI shares it. The NCI also takes 20% of the rise in Brantley's revaluation surplus since acquisition.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d2-03-4", type: "mc", marks: 2, diff: 2,
@@ -1846,7 +1846,7 @@
           answer: 3,
           wrong: { 0: "This takes 25% of the whole year's profit; Corrin has been an associate for six months.", 1: "This leaves the dividend received in; a dividend from an associate reduces the investment.", 2: "This takes a full year's profit and ignores the dividend received." },
           why: "Investment = cost 2,000 + 25% x 1,200 x 6/12 (150) − dividend received 40 = $2,110,000.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d2-03-5", type: "mc", marks: 2, diff: 3,
@@ -1855,10 +1855,10 @@
           answer: 0,
           wrong: { 1: "This leaves in the $40,000 dividend from Corrin, which the share of its profit replaces.", 2: "This leaves out the unrealised profit on the machine.", 3: "This charges the whole unrealised profit to the parent; Brantley made the sale, so the group bears 80%." },
           why: "12,000 − dividend from Corrin 40 + share of Corrin's profit 150 + 80% x Brantley's adjusted post-acquisition retained earnings 1,300 (1,040) = $13,150,000.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   cr: [
@@ -2110,7 +2110,7 @@
             "Check: owners' profit = 5,800 − 300 − 60 + 75% × 1,460 + 210 = 6,745."
           ],
           why: "A subsidiary is added line by line from the date of control; intra-group sales, unrealised profit and dividends come out; the associate is one line in the investing category; the NCI shares Rendle's adjusted profit and its post-acquisition other comprehensive income.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-d2-04-2", type: "write", marks: 5, diff: 2,
@@ -2124,10 +2124,10 @@
             { p: "There is no non-controlling interest in an associate, and trading with it is not cancelled; only the group's share of any unrealised profit is removed.", m: 1 }
           ],
           model: "Sallow is not a subsidiary. Quillan's 30% holding gives it significant influence, the power to take part in Sallow's financial and operating policy decisions, but not control, so Sallow's revenue, expenses, assets and liabilities are not added line by line. Instead IAS 28 requires the equity method. In the consolidated statement of profit or loss the group's share of Sallow's profit after tax appears as a single line, share of profit of associate, in the investing category under IFRS 18. As Sallow became an associate on 1 July 20X7, only its profit since then is included: 30% of $1,400,000 for six months, $210,000. The $60,000 dividend Quillan received is not income of the group, because the share of profit already includes the profit from which it was paid; it is removed from investment income and reduces the carrying amount of the investment. In the consolidated statement of financial position the investment in associate is one line, measured at cost plus the group's share of Sallow's post-acquisition profit less dividends received and any impairment. There is no non-controlling interest in an associate, and sales to or from it are not cancelled, though the group's share of any unrealised profit on them would be removed.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };

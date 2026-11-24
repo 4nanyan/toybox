@@ -1497,7 +1497,7 @@
         "They are then held at the lower of $1,300,000 and fair value less costs to sell of $1,260,000: the $40,000 costs to sell are an impairment loss in profit or loss."
       ],
       why: "IFRS 5 first measures the asset under its own standard just before classification, so a revalued asset is depreciated and revalued then (gain to OCI). Only the write-down to fair value less costs to sell goes to profit or loss.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b9a-17", o: "b9a", type: "mc", marks: 2, diff: 3,
@@ -1506,7 +1506,7 @@
       answer: 2,
       wrong: { 0: "A gain is recognised only up to the impairment losses already recognised; the machine cannot be lifted to $530,000.", 1: "A later rise in fair value less costs to sell is recognised, up to the $40,000 loss already taken.", 3: "This keeps depreciating the machine after classification, which IFRS 5 forbids." },
       why: "IFRS 5 recognises a gain for a later increase in fair value less costs to sell, but not beyond the cumulative impairment loss already recognised ($40,000). The machine goes back to $500,000, its carrying amount at classification.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b9a-18", o: "b9a", type: "mc", marks: 2, diff: 3,
@@ -1515,7 +1515,7 @@
       answer: 0,
       wrong: { 1: "This charges the fall to fair value to profit or loss; it is set against the revaluation surplus in OCI.", 2: "This leaves out the depreciation to 1 April and charges the fall to fair value to profit or loss.", 3: "This leaves out the depreciation up to the date of classification." },
       why: "Depreciation to 1 April = $750,000 / 25 x 3/12 = $7,500, leaving $742,500. Revaluing to $720,000 is a fall of $22,500, debited to the surplus in OCI. The $12,000 costs to sell are an impairment loss. Profit or loss: $7,500 + $12,000 = $19,500.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b9b-15", o: "b9b", type: "mc", marks: 2, diff: 2,
@@ -1529,7 +1529,7 @@
       answer: 2,
       wrong: { 0: "The face can show one classification; the by-nature amounts go in a note, not a second analysis on the face.", 1: "Selling expenses arise from main business activities, so they are in the operating category.", 3: "Expenses are not offset against revenue." },
       why: "IFRS 18 lets operating expenses be presented by nature, by function or a mix, whichever gives the most useful summary. An entity presenting by function discloses in a single note amounts such as depreciation, amortisation, employee benefits, impairment losses and inventory write-downs.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b9c-16", o: "b9c", type: "num", marks: 2, diff: 3,
@@ -1543,7 +1543,7 @@
         "Cost of sales = $4,200,000 - $40,000 + $55,000 = $4,215,000."
       ],
       why: "A change of cost formula is a change of accounting policy applied retrospectively, so opening inventory is restated as well as closing; this year's cost of sales changes by the net effect of both.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b9d-16", o: "b9d", type: "num", marks: 2, diff: 3,
@@ -1556,7 +1556,7 @@
         "Weighted average = 9,375,000; EPS = $3,600,000 / 9,375,000 = 38.4 cents."
       ],
       why: "Shares issued at full price are time-weighted from their issue date. A bonus issue brings in no resources, so it is treated as if it had happened at the start of the year: every earlier period is multiplied by 5/4.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b9e-16", o: "b9e", type: "mc", marks: 2, diff: 2,
@@ -1565,7 +1565,7 @@
       answer: 2,
       wrong: { 0: "This is basic EPS; the options are dilutive because their exercise price is below the market price.", 1: "This adds all 1,000,000 option shares; only the shares treated as issued for nothing are added.", 3: "This adds 600,000 shares, the shares that the cash paid would buy, instead of the free shares." },
       why: "Cash on exercise $3,000,000 would buy 600,000 shares at $5.00, so 400,000 shares are issued for nothing. Diluted EPS = $2,400,000 / 10,400,000 = 23.1c.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b9f-15", o: "b9f", type: "mc", marks: 2, diff: 2,
@@ -1579,7 +1579,7 @@
       answer: 0,
       wrong: { 1: "Climate is covered by IFRS S2; IFRS S1 covers all sustainability-related risks and opportunities, reported with the financial statements.", 2: "IFRS S1 is aimed at investors: it asks for what could reasonably be expected to affect the entity's cash flows, access to finance or cost of capital.", 3: "IFRS S1 is a disclosure standard; it does not change recognition or measurement in the financial statements." },
       why: "IFRS S1 asks for material information about sustainability-related risks and opportunities that could reasonably be expected to affect the entity's prospects, reported for the same period and at the same time as the financial statements.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

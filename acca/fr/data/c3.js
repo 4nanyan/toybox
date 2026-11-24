@@ -413,7 +413,7 @@
         "ROCE = $3.1m / $18.8m x 100 = 16.49%, or 16.5% to one decimal place."
       ],
       why: "Revaluing raises capital employed and depreciation together, so ROCE falls from 22.0% at cost to 16.5% without any change in the business.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3b-03", o: "c3b", type: "match", marks: 2, diff: 2,
@@ -938,7 +938,7 @@
         "ROCE = $4.0m / $26.0m x 100 = 15.38%, or 15.4% to one decimal place (against 12.0% as reported)."
       ],
       why: "A longer useful life lowers depreciation, raising both profit and the carrying amount of the assets. Comparing the two companies needs both put on the same policy first.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3c-14", o: "c3c", type: "mc", marks: 2, diff: 2,
@@ -947,7 +947,7 @@
       answer: 0,
       wrong: { 1: "This adds back depreciation but ignores the $4.0m of cash tied up in receivables and inventory.", 2: "This adds the rises in receivables and inventory instead of deducting them.", 3: "This deducts depreciation instead of adding it back: depreciation reduced profit but used no cash." },
       why: "Cash generated from operations = $5.0m + $1.0m depreciation - $2.4m - $1.6m = $2.0m: only 40% of the profit became cash, a warning the profit figure alone does not give.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -977,7 +977,7 @@
             "ROCE = 4,000 / 24,300 x 100 = 16.46%, or 16.5% to one decimal place."
           ],
           why: "Reported ROCE is 3,700 / 30,000 = 12.3%; on Cranwell's cost basis it is 16.5%, close to Cranwell's 3,520 / 22,000 = 16.0%. The policy, not performance, made most of the gap.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c3-01-2", type: "mc", marks: 2, diff: 3,
@@ -1029,7 +1029,7 @@
           rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };

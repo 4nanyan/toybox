@@ -705,7 +705,7 @@
         "The liability at 31 December 20X7 is $510,000; the $25,000 does not stay in it, as 20X6 was paid in full."
       ],
       why: "An under-provision for an earlier year is a change in an accounting estimate, added to this year's tax expense; the year's estimate is the current tax liability.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b8b-16", o: "b8b", type: "mr", marks: 2, diff: 2,
@@ -719,7 +719,7 @@
       answer: [0, 2],
       wrong: { 1: "A liability whose cost is deductible later has a tax base of nil: a deductible temporary difference, giving a deferred tax asset.", 3: "A cost that is never deductible is a permanent difference; no deferred tax arises." },
       why: "An asset carried above its tax base will be taxed more in future: the machine (tax depreciation ahead of accounting) and the interest receivable (tax base nil) both give taxable temporary differences.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b8c-16", o: "b8c", type: "mc", marks: 2, diff: 3,
@@ -728,7 +728,7 @@
       answer: 1,
       wrong: { 0: "This charges the whole increase in the liability to profit or loss, including the part on the revaluation, which goes to OCI.", 2: "This is the closing liability, not the movement in the year.", 3: "This adds the tax on the revaluation to the whole increase, counting it twice." },
       why: "Closing liability = $1,000,000 x 25% = $250,000; increase $87,500. Tax on the revaluation, $200,000 x 25% = $50,000, goes to OCI with the gain, leaving $37,500 in profit or loss.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
