@@ -334,13 +334,13 @@
       id: "c2a-01", o: "c2a", type: "mc", marks: 2, diff: 1,
       stem: "What does the cash operating cycle measure?",
       options: [
+        "The time from paying suppliers to being paid",
         "The time taken to make one batch of goods",
         "The average age of the company's non-current assets",
-        "The time between paying for goods and receiving cash from selling them",
         "The time between ordering goods and their delivery"
       ],
-      answer: 2,
-      wrong: { 0: "Production time is only one part of the cycle (work in progress days).", 1: "Non-current assets are not part of working capital.", 3: "The time from order to delivery is the lead time, used for reorder levels." },
+      answer: 0,
+      wrong: { 1: "Production time is only one part of the cycle (work in progress days).", 2: "Non-current assets are not part of working capital.", 3: "The time from order to delivery is the lead time, used for reorder levels." },
       why: "The cycle is inventory days plus receivables days less payables days: the period for which the business must finance its own working capital.",
       rev: []
     },
@@ -433,7 +433,7 @@
         "It must borrow to finance 52 days of trade",
         "It is overtrading and short of cash",
         "It should pay suppliers sooner to shorten its cycle",
-        "Its suppliers finance its inventory, giving a cycle of -28 days"
+        "Its cycle is -28 days, so suppliers fund its stock"
       ],
       answer: 3,
       wrong: { 0: "Payables days are deducted, not added: 12 + 0 - 40 = -28 days.", 1: "Nothing here shows overtrading; supplier credit is normal for a cash retailer.", 2: "Paying sooner would lengthen, not shorten, the cycle." },
@@ -498,9 +498,9 @@
       id: "c2a-15", o: "c2a", type: "mc", marks: 2, diff: 3,
       stem: "Ingrid, finance director of Coldharbour Co, plans to cut the cash operating cycle by taking 30 extra days to pay its suppliers, most of whom are small firms. Which is the main risk of her plan?",
       options: [
-        "Its inventory days will rise",
+        "Its inventory days will rise as a result",
         "Its receivables days will rise",
-        "Suppliers may stop supplying or raise prices",
+        "Suppliers may stop supplying it",
         "Its cycle will become longer"
       ],
       answer: 2,
@@ -618,7 +618,7 @@
         "Year-end balances may not be typical of the year",
         "Norms differ widely between industries",
         "Revenue may include cash sales as well as credit sales",
-        "The ratios use figures from the statement of financial position"
+        "The ratios are built from balance sheet figures"
       ],
       answer: 3,
       wrong: { 0: "Seasonal or window-dressed year-end balances can distort the ratios.", 1: "A ratio that is weak in one industry can be normal in another.", 2: "Mixing cash sales into revenue understates receivables days." },
@@ -629,13 +629,13 @@
       id: "c2b-11", o: "c2b", type: "mc", marks: 2, diff: 3,
       stem: "Over two years Pennard Co's receivables collection period has risen from 42 to 61 days, while its credit terms stayed at 30 days and revenue was flat. Which is the most likely explanation?",
       options: [
-        "Customers are paying faster than the terms",
         "Credit control has weakened or customers are in difficulty",
+        "Customers are paying faster than the terms",
         "Cash sales have risen as a share of revenue",
         "Inventory is being sold more quickly"
       ],
-      answer: 1,
-      wrong: { 0: "The period is twice the terms and rising, so customers are paying slower.", 2: "More cash sales would cut, not raise, receivables against revenue.", 3: "Inventory turnover does not change how long customers take to pay." },
+      answer: 0,
+      wrong: { 1: "The period is twice the terms and rising, so customers are paying slower.", 2: "More cash sales would cut, not raise, receivables against revenue.", 3: "Inventory turnover does not change how long customers take to pay." },
       why: "A collection period far above the terms and rising with flat sales means debts are being collected more slowly: weaker chasing, looser credit checks, or customers struggling to pay.",
       rev: []
     },
@@ -669,7 +669,7 @@
       options: [
         "Fenmoor is in serious liquidity trouble",
         "Fenmoor is over-capitalised",
-        "Fenmoor's working capital is in line with its industry",
+        "Its ratios are in line with its industry",
         "Fenmoor should give customers longer credit"
       ],
       answer: 2,
@@ -807,7 +807,7 @@
         "Adopt JIT at once, since holding costs will fall",
         "Adopt JIT and hold no buffer, to save the most",
         "Use JIT only for the timber from the overseas supplier",
-        "Keep buffer stocks until supply and demand are more reliable"
+        "Keep buffer stocks until supply is reliable"
       ],
       answer: 3,
       wrong: { 0: "Lower holding costs would be outweighed by stock-outs and lost sales.", 1: "No buffer with late deliveries would stop production.", 2: "The unreliable overseas timber is the item least suited to JIT." },
@@ -942,13 +942,13 @@
       id: "c2d-06", o: "c2d", type: "mc", marks: 2, diff: 1,
       stem: "What is the main difference between factoring with recourse and factoring without recourse?",
       options: [
-        "Only factoring with recourse includes a cash advance",
         "Without recourse, the factor bears the loss on bad debts",
+        "Only factoring with recourse includes a cash advance",
         "With recourse, customers pay the company directly",
         "Without recourse, the company keeps its sales ledger"
       ],
-      answer: 1,
-      wrong: { 0: "Either kind may include a cash advance against invoices.", 2: "In both kinds the factor usually collects from customers.", 3: "In both kinds the factor usually runs the sales ledger." },
+      answer: 0,
+      wrong: { 1: "Either kind may include a cash advance against invoices.", 2: "In both kinds the factor usually collects from customers.", 3: "In both kinds the factor usually runs the sales ledger." },
       why: "With recourse, unpaid debts are passed back to the company; without recourse, the factor takes the credit risk and charges more for it.",
       rev: []
     },
@@ -1032,7 +1032,7 @@
       options: [
         "Sell the debts to a debt collection agency",
         "Start legal action against each customer",
-        "Contact the customers and stop further credit until they pay",
+        "Chase them and stop further credit",
         "Write the balances off as bad debts"
       ],
       answer: 2,
@@ -1123,13 +1123,13 @@
       id: "c2e-05", o: "c2e", type: "mc", marks: 2, diff: 1,
       stem: "Trade credit taken within the agreed terms is a cheap source of finance because ________. Which words correctly complete this sentence?",
       options: [
-        "suppliers always offer discounts",
         "it carries no interest and needs no security",
+        "suppliers always offer discounts",
         "it lengthens the cash operating cycle",
         "it is repayable only after a year"
       ],
-      answer: 1,
-      wrong: { 0: "Many suppliers offer no discount; when they do, refusing it has a cost.", 2: "Trade credit shortens the cycle.", 3: "Trade payables are usually due within one or two months." },
+      answer: 0,
+      wrong: { 1: "Many suppliers offer no discount; when they do, refusing it has a cost.", 2: "Trade credit shortens the cycle.", 3: "Trade payables are usually due within one or two months." },
       why: "Within its terms, trade credit costs nothing directly and needs no security; it becomes costly only when a discount is given up or terms are broken.",
       rev: []
     },
@@ -1175,7 +1175,7 @@
         "Paying on the last day allowed by the terms",
         "Comparing the cost of discounts with the overdraft rate",
         "Keeping good relations with key suppliers",
-        "Paying all suppliers as late as possible, whatever the terms"
+        "Paying every supplier late, whatever the terms"
       ],
       answer: 3,
       wrong: { 0: "Using the full credit period agreed is sensible cash management.", 1: "This decides whether a discount is worth taking.", 2: "Good relations secure supplies, credit and fair prices." },
@@ -1240,7 +1240,7 @@
       id: "c2e-14", o: "c2e", type: "mc", marks: 2, diff: 2,
       stem: "Which of the following is a reason a company might choose NOT to take a supplier's early settlement discount, even though refusing it costs more than its overdraft rate?",
       options: [
-        "Its overdraft is at its limit, so it cannot fund early payment",
+        "Its overdraft is at its limit",
         "The discount would reduce its cost of sales",
         "Taking the discount would improve supplier goodwill",
         "Its cash operating cycle would become shorter"
@@ -1424,7 +1424,7 @@
       stem: "Oliver, finance manager of Pyrford Co, finds that the company keeps $3m in a current account paying no interest 'just in case', while its daily cash flows vary only a little. What should he recommend?",
       options: [
         "Keep the cash, since a larger buffer is always safer",
-        "Lower the precautionary balance and invest the surplus short term",
+        "Invest the surplus short term, keeping a small buffer",
         "Invest the whole $3m in long-dated bonds",
         "Use the cash to pay suppliers before their terms are up"
       ],
@@ -1527,7 +1527,7 @@
             "Refuse it, because 2% is less than the 9% overdraft rate",
             "Refuse it, because paying early lengthens the cash operating cycle",
             "Take it only if it can pay from cash it already holds",
-            "Take it, because refusing costs about 28% a year, more than the overdraft"
+            "Take it: refusing costs about 28% a year"
           ],
           answer: 3,
           wrong: { 0: "2% is earned for 30 days; annualised it is about 28%, not 2%.", 1: "The cycle lengthens a little, but the cost of refusing is far above the cost of borrowing.", 2: "The overdraft has room, and borrowing at 9% to earn about 28% pays." },
