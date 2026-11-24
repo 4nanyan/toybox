@@ -114,7 +114,8 @@
     // where it can
     const cr = [], total = m => m.items.reduce((s, q) => s + q.marks, 0);
     if (Array.isArray(plan.crMarksList) && new Set(plan.crMarksList).size > 1) {
-      const used = new Set(), areasUsed = new Set();
+      // (areas not yet in Section B come first, so the paper reaches as much of the syllabus as it can)
+      const used = new Set(), areasUsed = new Set(mt.map(x => x.area));
       for (const want of plan.crMarksList.slice(0, plan.cr || 0)) {
         const pool = shuffle((bank.cr || []).filter(x => total(x.m) === want && !used.has(x.m.id)), rnd);
         const x = pool.find(y => !areasUsed.has(y.area)) || pool[0];

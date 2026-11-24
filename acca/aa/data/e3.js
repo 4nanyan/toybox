@@ -613,10 +613,10 @@
           answer: 0,
           wrong: { 1: "The supplier can confirm the holding, not the directors' intention to keep it.", 2: "The certificate shows ownership, not how long the shares will be held.", 3: "A dividend shows income received, not the directors' plans." },
           why: "An intention is known mainly from management, so the auditor looks for records consistent with it, such as board minutes; ownership evidence does not show intention.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         }
       ],
-      rev: ['fact']
+      rev: ['solve', 'fact']
     }
   ]
 };

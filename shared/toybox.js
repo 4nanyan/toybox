@@ -560,7 +560,7 @@
           ['d5', 'D5', 2, 'Data analytics and audit software'], ['d6', 'D6', 4, 'Relying on the work of others'], ['d7', 'D7', 1, 'Auditing not-for-profit organisations'], ['e1', 'E1', 2, 'Events after the year end'],
           ['e2', 'E2', 6, 'Going concern'], ['e3', 'E3', 3, 'Written representations'], ['e4', 'E4', 4, 'Final review and uncorrected misstatements'], ['e5', 'E5', 5, 'The auditor’s report']
         ];
-  const ACCA_AA_LIVE = [];
+  const ACCA_AA_LIVE = ['a1', 'a2', 'a3', 'a4', 'b1', 'b2', 'b3', 'b4', 'b5', 'b6', 'c1', 'c2', 'c3', 'c4', 'c5', 'c6', 'd1', 'd2', 'd3', 'd4', 'd5', 'd6', 'd7', 'e1', 'e2', 'e3', 'e4', 'e5'];
   const ACCA_FR_LIVE = ['a1', 'a2', 'a3', 'a4', 'b1', 'b2', 'b3', 'b4', 'b5', 'b6', 'b7', 'b8', 'b9', 'b10', 'b11', 'b12', 'c1', 'c2', 'c3', 'c4', 'd1', 'd2'];
   const ACCA_LW_LIVE = ['a1', 'a2', 'a3', 'b1', 'b2', 'c1', 'd1', 'd2', 'd3', 'd4', 'e1', 'e2', 'e3', 'f1', 'f2', 'f3', 'g1', 'h1'];
   const COURSES = [

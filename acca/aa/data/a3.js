@@ -1076,7 +1076,7 @@
       answer: 1,
       wrong: { 0: "A bonus does nothing to find or prepare a successor.", 2: "Impractical: the board appoints executives, on the nomination committee's lead.", 3: "This only delays the problem and keeps power with one person." },
       why: "A specific, practical recommendation names the change: the nomination committee should keep a succession plan for the board and senior management, so key roles can be filled in an orderly way.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "a3d-12", o: "a3d", type: "mc", marks: 2, diff: 2,

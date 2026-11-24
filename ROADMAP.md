@@ -927,6 +927,24 @@ from September 2025 (ACCA's technical article), so statements use its categories
   sideways scroll, a written task drawn and marked at 390 px; smoke tests for BT, MA, FA, LW and mock tests for MA and
   FA after the engine change. Not tested: a real phone, Safari/iOS, difficulty against ACCA's own specimen exam.
 
+**Audit and Assurance (AA), the sixth paper (2026-11-24, UTC).** Source: ACCA's AA syllabus and study guide for
+September 2026 to June 2027, under the ISAs, ISQM 1 and 2 and the IESBA Code as ACCA examines them now. The exam: 180
+minutes, pass mark 50%; Section A 3 cases of five 2-mark questions; Section B one 30-mark and two 20-mark
+constructed-response questions. ACCA calls these Sections A and B, so the engine's B and C are named by
+`exam.sections`, and `exam.crMarksList` (30, 20, 20) gives the mock one question of each size from different areas;
+the mock now prefers areas Section A has not used, so a paper reaches all five areas.
+- Content: 28 parts, 119 outcomes, 119 lessons, 1,782 questions (1,256 mc, 253 TWO-of, 239 grids, 34 numbers), 35
+  Section A cases, 13 Section B questions (4 of 30 marks, 9 of 20) with 43 written tasks and 2 fill tasks. Written by
+  eight agents, solved blind part by part (one key in dispute, the row reworded), fact-checked (rules brought to the
+  current IESBA Code: fee dependence and its public disclosure, key partner cooling-off; ISA 330's rotation of
+  controls testing; repeated points between questions and cases replaced; marking guides widened to credit every
+  valid point the solver made), changed items solved blind again (all agreed), then stamped. Glossary: 400 terms in
+  plain English, reviewed (26 definitions corrected).
+- Tested in headless Chromium: AA smoke and mock (the keys and a fully ticked guide score 100%, 100 marks; all five
+  areas in six mocks out of six), gloss and underline tests, every lesson at 390 and 320 px and tablet size, every AA
+  screen at 320 px without sideways scroll; smoke tests for BT, MA, FA, LW, FR and mock tests for BT and FR after the
+  engine change. Not tested: a real phone, Safari/iOS, difficulty against ACCA's own specimen exam.
+
 ## Arcade (`arcade/`): the club game (rebuilt 2026-11-16, UTC)
 
 Owner, 2026-11-16: what had been built so far showed the idea and was a demo; rebuild all of it on that idea,
