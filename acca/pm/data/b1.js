@@ -690,19 +690,19 @@
         {
           id: "mtq-b1-01-3", type: "mc", marks: 2, diff: 2,
           stem: "What is the total overhead per Kestrel under activity-based costing?",
-          options: ["$43.67", "$52.40", "$25.00", "$34.75"],
+          options: ["$31.00", "$52.40", "$25.00", "$34.75"],
           answer: 3,
-          wrong: { 0: "This is the traditional cost: $262,000 ÷ 6,000 hours × 1 hour.", 1: "This spreads all $262,000 over all 5,000 units.", 2: "This includes machining only and leaves out set-ups and purchasing." },
+          wrong: { 0: "This leaves out purchasing: ($100,000 + $24,000) ÷ 4,000.", 1: "This spreads all $262,000 over all 5,000 units.", 2: "This includes machining only and leaves out set-ups and purchasing." },
           why: "Kestrel: 4,000 × $25 + 8 × $3,000 + 30 × $500 = $100,000 + $24,000 + $15,000 = $139,000, over 4,000 units = $34.75.",
           rev: []
         },
         {
-          id: "mtq-b1-01-4", type: "mc", marks: 2, diff: 2,
-          stem: "Compared with activity-based costing, what does Wexley's current machine hour rate do to the overhead per Osprey?",
-          options: ["Too low by $35.67", "Too high by $35.67", "Too low by $8.92", "Too high by $8.92"],
-          answer: 0,
-          wrong: { 1: "The traditional figure of $87.33 is below the ABC figure of $123, so it is under-costed.", 2: "$8.92 is the Kestrel's difference, not the Osprey's.", 3: "This is the Kestrel's result: it is over-costed by $8.92." },
-          why: "Traditional rate = $262,000 ÷ 6,000 = $43.67 an hour, so an Osprey carries 2 × $43.67 = $87.33. ABC charges $123, so the machine hour rate under-costs it by $35.67.",
+          id: "mtq-b1-01-4", type: "mc", marks: 2, diff: 1,
+          stem: "What overhead per Osprey does Wexley's current single machine hour rate give?",
+          options: ["$43.67", "$87.33", "$52.40", "$50.00"],
+          answer: 1,
+          wrong: { 0: "This is the rate for one machine hour, but an Osprey takes 2 hours.", 2: "This spreads $262,000 over all 5,000 units, a rate per unit, not per machine hour.", 3: "This charges only the machining pool at $25 an hour; the current rate absorbs all $262,000." },
+          why: "Machine hours = 4,000 × 1 + 1,000 × 2 = 6,000. Rate = $262,000 ÷ 6,000 = $43.67 an hour, and an Osprey takes 2 hours: $87.33.",
           rev: []
         },
         {
