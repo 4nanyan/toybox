@@ -1684,7 +1684,189 @@
         }
       ],
       rev: ['solve', 'fact']
+    },
+    {
+      id: "mtq-a3-03",
+      area: "a",
+      o: ["a3d", "a3e"],
+      scenario: "Tamberlin Co is a listed retailer of home furnishings with 140 shops and a central warehouse. Its revenue grew by 30% last year after it bought a rival chain. The board has eight members: five executive directors and three non-executive directors (NEDs). You are reviewing its governance and have noted the following.\n\n(1) Alan Rees has been both chair and chief executive for six years.\n\n(2) The audit committee has three members: two NEDs and the finance director, Mia Holt, who chairs it. Neither NED has any financial background.\n\n(3) The executive directors decide their own pay each year, and their bonuses are based only on that year's profit.\n\n(4) At each annual general meeting two directors retire by rotation and stand for re-election.\n\nOne of the NEDs, Jonas Pell, was Tamberlin's finance director until two years ago and now also chairs the board of a supplier. Tamberlin has no internal audit function, and staff have no confidential way to raise concerns about wrongdoing. The board has said it will consider internal audit 'once the new IT system is in', which is expected in about two years. Board papers often reach directors on the morning of the meeting, and the board has never assessed its own performance.",
+      items: [
+        {
+          id: "mtq-a3-03-1",
+          type: "mc",
+          marks: 2,
+          diff: 2,
+          stem: "Which of the facts numbered (1) to (4) show a deficiency in Tamberlin's corporate governance?",
+          options: ["1, 2 and 3 only", "1, 3 and 4 only", "2, 3 and 4 only", "1, 2, 3 and 4"],
+          answer: 3,
+          wrong: {
+            "0": "Fact (4) is also a deficiency: re-electing two directors a year leaves most directors unchallenged for years; good practice is annual re-election of every director.",
+            "1": "Fact (2) is also a deficiency: the finance director is an executive and should not sit on, let alone chair, the audit committee.",
+            "2": "Fact (1) is also a deficiency: one person as chair and chief executive concentrates power."
+          },
+          why: "All four are deficiencies: concentrated power at the top, an audit committee led by an executive and without financial expertise, executives setting their own short-term pay, and too infrequent re-election.",
+          rev: []
+        },
+        {
+          id: "mtq-a3-03-2",
+          type: "mr",
+          marks: 2,
+          diff: 1,
+          stem: "Which TWO recommendations would deal with the weaknesses in Tamberlin's audit committee set out in fact (2)?",
+          options: [
+            "Replace Mia Holt on the committee with an independent NED",
+            "Appoint Jonas Pell to chair the committee, given his finance experience",
+            "Make sure at least one member has recent and relevant financial experience",
+            "Make the chief executive a member so the board's view is heard"
+          ],
+          answer: [0, 2],
+          wrong: { "1": "Jonas Pell was finance director until recently and chairs a supplier's board, so he is unlikely to be independent.", "3": "Executives may attend by invitation but should not be members of the committee." },
+          why: "The audit committee should be made up of independent NEDs only, at least one with recent and relevant financial experience, so that reporting and the auditor are overseen objectively.",
+          rev: []
+        },
+        {
+          id: "mtq-a3-03-3",
+          type: "mc",
+          marks: 2,
+          diff: 1,
+          stem: "Which words correctly complete this sentence?\nJonas Pell is ________ to be regarded as an independent NED, because he ________.",
+          options: [
+            "likely / no longer works for Tamberlin as an employee",
+            "unlikely / was employed by Tamberlin until recently",
+            "unlikely / is a non-executive rather than an executive",
+            "likely / knows Tamberlin's finances in detail"
+          ],
+          answer: 1,
+          wrong: {
+            "0": "Leaving employment two years ago is recent; past employment still affects independence for some years.",
+            "2": "Being a NED is a role, not independence; many NEDs are not independent.",
+            "3": "Detailed knowledge from a former executive role is a reason he is not independent, not a reason he is."
+          },
+          why: "Recent employment by the company, and here a role at a supplier, make a NED unlikely to be independent, as he may be reluctant to challenge decisions he once shared in.",
+          rev: []
+        },
+        {
+          id: "mtq-a3-03-4",
+          type: "mc",
+          marks: 2,
+          diff: 2,
+          stem: "What should Tamberlin's board do about fact (4)?",
+          options: [
+            "Have every director stand for re-election at each AGM",
+            "Keep rotation, as every director stands at least once in four years",
+            "Have only the executive directors stand for re-election each year",
+            "Have NEDs stand for re-election only when their term of office ends"
+          ],
+          answer: 0,
+          wrong: {
+            "1": "Four years without facing shareholders is too long; good practice is annual re-election.",
+            "2": "NEDs as well as executives should be accountable to shareholders every year.",
+            "3": "Waiting until a term ends leaves NEDs unaccountable for years."
+          },
+          why: "Annual re-election of all directors lets shareholders hold each director to account every year; two directors a year by rotation is too infrequent.",
+          rev: []
+        },
+        {
+          id: "mtq-a3-03-5",
+          type: "mc",
+          marks: 2,
+          diff: 2,
+          stem: "Which recommendation best deals with the lack of internal audit at Tamberlin?",
+          options: [
+            "Ask the external auditor to carry out internal audit work as well",
+            "Set up an internal audit team now that reports to the finance director",
+            "Wait until the new IT system is in, as the board has proposed",
+            "Have the audit committee review the need and set up internal audit now"
+          ],
+          answer: 3,
+          wrong: {
+            "0": "For a listed client the external auditor cannot provide internal audit services that create a self-review threat.",
+            "1": "Internal audit should report to the audit committee, not to the finance director whose area it reviews.",
+            "2": "A large, growing company with 140 shops and a new system needs internal audit now; delay leaves the risks unmonitored."
+          },
+          why: "The audit committee should consider each year whether internal audit is needed; with 140 shops, an acquisition and a new system, the need is clear now, reporting to the committee.",
+          rev: []
+        }
+      ],
+      rev: []
     }
   ],
-  cr: []
+  cr: [
+    {
+      id: "cr-a3-01",
+      area: "a",
+      o: ["a3d", "a3e", "a4b", "a4c"],
+      scenario: "Vellacott Co is a listed company that designs and makes pumps for the water industry. Its revenue is $410m and it employs 2,600 people at four sites. Your firm, Ashby Quarrell & Co, has audited Vellacott for three years, and you are the audit manager. While planning this year's audit you have reviewed Vellacott's governance arrangements and noted the following.\n\nThe board. Oliver Vellacott, whose family founded the company, is both chair and chief executive. The board has six members: four executive directors and two non-executive directors (NEDs). One NED, Daniel Vellacott, is Oliver's brother; the other, Priya Nair, also sits on the boards of five other listed companies. There is no senior independent director. Board papers are sent out on the day of each meeting, and the board has never formally assessed its own performance or that of individual directors.\n\nPay. There is no remuneration committee. Each year the executive directors agree their own salaries and bonuses at a board meeting. Bonuses are paid in cash and are based only on that year's profit before tax; once paid, they cannot be recovered even if profit is later restated.\n\nAudit committee. The audit committee is made up of Daniel Vellacott, Priya Nair and the finance director, Grant Ellis, who chairs it. None of the members has recent financial experience apart from Grant Ellis. The committee meets once a year, just before the financial statements are approved.\n\nRe-election. Under the company's articles, two directors retire by rotation at each annual general meeting and stand for re-election.\n\nInternal audit and whistleblowing. Vellacott has no internal audit function; the board says the external audit gives it all the assurance it needs. Staff who are worried about wrongdoing have been told to raise it with their line manager.\n\nEthical matters. Oliver Vellacott has invited the audit engagement partner, Simone Clarke, to join the board as a NED once Daniel retires next year, because of her knowledge of the business. Grant Ellis has also offered the members of the audit team the free use of the company's holiday villa in Spain for a week each this summer, as thanks for their hard work.",
+      items: [
+        {
+          id: "cr-a3-01-1",
+          type: "write",
+          marks: 12,
+          diff: 2,
+          stem: "Identify and explain SIX corporate governance deficiencies at Vellacott Co and recommend a change to address each. (1 mark for each deficiency explained and 1 mark for each recommendation.)",
+          guide: [
+            { p: "Deficiency: Oliver Vellacott is both chair and chief executive, so power is concentrated in one person and no one leads the board in challenging him.", m: 1 },
+            { p: "Recommendation: split the roles; appoint an independent NED as chair, with Oliver remaining chief executive.", m: 1 },
+            { p: "Deficiency: only two of six directors are NEDs and neither is independent (Daniel is Oliver's brother), so the executives face little independent challenge.", m: 1 },
+            { p: "Recommendation: appoint more independent NEDs so that at least half the board, excluding the chair, is independent; Daniel should not be counted as independent.", m: 1 },
+            { p: "Deficiency: Priya Nair sits on five other listed boards, so she may not have enough time to carry out her role.", m: 1 },
+            { p: "Recommendation: the nomination committee should confirm she can commit enough time, or replace her with a NED who can.", m: 1 },
+            { p: "Deficiency: there is no senior independent director, so shareholders and directors have no one other than the chair to take concerns to.", m: 1 },
+            { p: "Recommendation: appoint an independent NED as senior independent director, who also leads the yearly appraisal of the chair.", m: 1 },
+            { p: "Deficiency: there is no remuneration committee and the executives set their own pay, so pay may be excessive and not linked to performance.", m: 1 },
+            { p: "Recommendation: set up a remuneration committee of independent NEDs to set executive pay; no director should decide their own pay.", m: 1 },
+            { p: "Deficiency: bonuses are cash, based only on one year's profit, with no clawback, encouraging short-term decisions and manipulation of profit.", m: 1 },
+            { p: "Recommendation: link part of the bonus to longer-term measures, defer part of it (for example in shares) and add clawback if results are restated.", m: 1 },
+            { p: "Deficiency: the finance director is a member and chair of the audit committee and the NED members are not independent or financially experienced, so there is no independent oversight of reporting or the auditor.", m: 1 },
+            { p: "Recommendation: the committee should consist only of independent NEDs, with at least one having recent and relevant financial experience; the finance director attends by invitation only.", m: 1 },
+            { p: "Deficiency: the audit committee meets only once a year, just before approval, too late to oversee the audit or controls during the year.", m: 1 },
+            { p: "Recommendation: the committee should meet at least three or four times a year, timed around the audit plan, interim results and the financial statements.", m: 1 },
+            { p: "Deficiency: only two directors stand for re-election each year by rotation, so directors may go several years without facing shareholders.", m: 1 },
+            { p: "Recommendation: every director should stand for re-election at each annual general meeting.", m: 1 },
+            { p: "Deficiency: no internal audit function in a large listed company with four sites; the external audit is not designed to give assurance on controls to the board.", m: 1 },
+            { p: "Recommendation: the audit committee should review the need for internal audit and set up a function (in-house or outsourced) reporting to the committee.", m: 1 },
+            { p: "Deficiency: staff can only raise concerns with their line manager, who may be involved, so wrongdoing may go unreported.", m: 1 },
+            { p: "Recommendation: set up confidential whistleblowing arrangements, such as a hotline to the audit committee chair, reviewed by the committee.", m: 1 },
+            { p: "Deficiency: board papers arrive on the day of the meeting and the board is never evaluated, so directors cannot prepare and weaknesses go unaddressed.", m: 1 },
+            { p: "Recommendation: send papers about a week before each meeting and carry out a formal annual evaluation of the board, its committees and each director.", m: 1 }
+          ],
+          model: "1 Deficiency: Oliver Vellacott is both chair and chief executive. One person runs the company and leads the board that should challenge him, so his decisions are unlikely to be questioned. Recommendation: the roles should be split, with an independent NED appointed as chair.\n\n2 Deficiency: only two of the six directors are NEDs, and Daniel Vellacott, the chief executive's brother, cannot be regarded as independent. The executives therefore dominate the board. Recommendation: Vellacott should appoint further independent NEDs so that at least half of the board, excluding the chair, is independent.\n\n3 Deficiency: there is no remuneration committee and the executives agree their own pay, with cash bonuses based on one year's profit and no clawback. This encourages excessive pay and short-term decisions, and gives directors a reason to overstate profit. Recommendation: a remuneration committee of independent NEDs should set executive pay, with part of any bonus based on longer-term targets, deferred in shares and subject to clawback.\n\n4 Deficiency: the finance director chairs the audit committee, and its NED members are neither independent nor financially experienced. The person responsible for the financial statements is overseeing their audit, so there is no independent oversight. Recommendation: the committee should be made up only of independent NEDs, at least one with recent and relevant financial experience; the finance director should attend only by invitation.\n\n5 Deficiency: two directors retire by rotation each year, so most directors go years without facing shareholders. Recommendation: every director should stand for re-election at each annual general meeting.\n\n6 Deficiency: there is no internal audit function, although Vellacott is a large listed company with four sites, and staff can raise concerns only with their line managers. The board has no independent assurance on its controls, and wrongdoing may go unreported. Recommendation: the audit committee should review the need for internal audit and set up a function reporting to it, and the company should set up a confidential whistleblowing line to the audit committee chair.",
+          rev: []
+        },
+        {
+          id: "cr-a3-01-2",
+          type: "write",
+          marks: 4,
+          diff: 1,
+          stem: "Explain FOUR benefits to Vellacott Co of having an effective audit committee.",
+          guide: [
+            { p: "It oversees financial reporting, so the financial statements are more likely to be reliable, increasing shareholders' and lenders' confidence.", m: 1 },
+            { p: "It strengthens the external auditor's independence: it recommends the auditor's appointment and fee, reviews non-audit services and gives the auditor a channel that bypasses the executives.", m: 1 },
+            { p: "It reviews the effectiveness of internal control and risk management, helping the board meet its responsibility for them.", m: 1 },
+            { p: "It oversees internal audit, approving its plan and receiving its reports, which protects internal audit's independence.", m: 1 },
+            { p: "It allows NEDs with relevant expertise to spend time on complex reporting issues, freeing the full board's time.", m: 1 },
+            { p: "It can oversee whistleblowing arrangements so that staff concerns are investigated independently.", m: 1 }
+          ],
+          model: "An effective audit committee would oversee Vellacott's financial reporting, so that judgements such as provisions and revenue recognition are challenged by independent directors, making the statements more reliable for shareholders. It would strengthen the external auditor's independence, as the committee rather than the executives would recommend the appointment and fee of the auditor and approve any non-audit services, and the auditor could raise concerns with it directly. It would review internal control and risk management and report on them to the board, helping the directors meet their responsibilities. It would also oversee internal audit and whistleblowing, approving internal audit's plan and receiving its reports, which protects its independence from the managers whose areas it reviews.",
+          rev: []
+        },
+        {
+          id: "cr-a3-01-3",
+          type: "write",
+          marks: 4,
+          diff: 2,
+          stem: "Identify and explain the ethical threat raised by each of the two ethical matters, and describe how Ashby Quarrell & Co should respond to each.",
+          guide: [
+            { p: "Simone Clarke joining Vellacott's board: a self-review threat (she would take part in decisions and statements her firm audits) and a familiarity threat with the directors; she would also take on management responsibility.", m: 1 },
+            { p: "No safeguard can reduce this to an acceptable level: she must decline while the firm is auditor (or the firm must resign if she accepts); if she later joins, a cooling-off period applies.", m: 1 },
+            { p: "The free use of the villa: a self-interest threat (and possibly familiarity or intimidation), as the team may be reluctant to challenge the finance director who gave a valuable gift.", m: 1 },
+            { p: "A week's free holiday is not trivial and inconsequential, so the offer must be declined, and the matter reported to the engagement partner and noted on file.", m: 1 }
+          ],
+          model: "The invitation to Simone Clarke to join Vellacott's board creates a self-review threat, as she would share in decisions and approve financial statements that her firm audits, and a familiarity threat, as she would become part of the board whose work the audit examines. No safeguard could reduce this to an acceptable level, so she must decline the invitation while the firm is Vellacott's auditor; if she accepted, the firm could not continue as auditor.\n\nThe offer of a week in the company villa to each team member creates a self-interest threat, as the team may be reluctant to challenge the finance director who has given them a valuable benefit. A week's free holiday is not trivial and inconsequential, so the team must decline it, and the offer should be reported to the engagement partner and recorded on the audit file.",
+          rev: []
+        }
+      ],
+      rev: []
+    }
+  ]
 };

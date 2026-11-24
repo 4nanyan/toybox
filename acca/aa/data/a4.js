@@ -1190,6 +1190,28 @@
       wrong: { 0: "Fees are not part of the required communication on a breach.", 2: "Breaches are found by the firm; no shareholder report is involved.", 3: "Views on directors are not part of the communication." },
       why: "The firm explains the breach and its significance, the action taken or proposed, and why that action satisfactorily addresses the consequences so that the firm can still issue its report.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "a4b-16",
+      o: "a4b",
+      type: "mc",
+      marks: 2,
+      diff: 2,
+      stem: "Rowan Tey is the audit senior on Dunwell Co. Dunwell's finance director tells her that Dunwell's largest customer, Ashgrove Co, is also audited by Rowan's firm. She asks Rowan to find out whether Ashgrove's audit team has any doubts about Ashgrove's going concern, and adds that Dunwell's audit fee will be 'looked at again' if the firm is unhelpful. Which of the following best describes the ethical issues raised?",
+      options: [
+        "An advocacy threat, as the firm would be promoting Dunwell",
+        "A self-review threat, as the firm would judge its own work",
+        "A confidentiality issue, with an intimidation threat over the fee",
+        "A familiarity threat, as the senior knows both clients well"
+      ],
+      answer: 2,
+      wrong: {
+        "0": "Advocacy means taking the client's side in public, such as in a dispute; passing on information is not that.",
+        "1": "Self-review needs the firm to evaluate work it did earlier; nothing here asks for that.",
+        "3": "Nothing suggests a long or close relationship with either client."
+      },
+      why: "Information about Ashgrove gained on its audit is confidential and may not be passed to Dunwell. The threat to review the fee is pressure on the firm: an intimidation threat.",
+      rev: []
     }
   ],
   mtq: [
@@ -1270,6 +1292,106 @@
         }
       ],
       rev: ['solve', 'fact']
+    },
+    {
+      id: "mtq-a4-02",
+      area: "a",
+      o: ["a4b", "a4c", "a2b"],
+      scenario: "Larkspur & Venn is the external auditor of Breckmoor Co, a listed manufacturer of farm machinery, and you are the audit manager. Breckmoor's fees make up 6% of the firm's total fee income. While planning the audit for the year ending 30 September 20X7, you note the following matters.\n\n(1) The engagement partner, Huw Talbot, has led the audit for seven years. Breckmoor's finance director has asked that he stay on for one more year because 'he understands the business'.\n\n(2) The finance director, Carys Oduya, has told the audit senior that Breckmoor's main supplier, Penwith Co, is also an audit client of Larkspur & Venn. She has asked the senior to find out whether Penwith's audit team has any doubts about Penwith's going concern, and said that this year's audit fee will be 'reconsidered' if the firm cannot help.\n\n(3) Breckmoor has asked Larkspur & Venn to value its brands, which are material, so that they can be included in this year's financial statements.\n\n(4) Last year's audit fee of $86,000 has not been paid. Breckmoor has said it will pay once this year's auditor's report has been signed.\n\nThe board is unhappy with the firm's proposed fee for this year, and some directors have suggested that the shareholders be asked to remove Larkspur & Venn before its term of office ends.",
+      items: [
+        {
+          id: "mtq-a4-02-1",
+          type: "match",
+          marks: 2,
+          diff: 1,
+          stem: "What is the main threat to objectivity created by each of matters (1), (3) and (4)?",
+          rows: [
+            "Matter (1): the partner's seven years on the audit",
+            "Matter (3): valuing the brands",
+            "Matter (4): last year's unpaid fee"
+          ],
+          cols: ["Familiarity", "Self-review", "Self-interest"],
+          answer: [0, 1, 2],
+          why: "A long association makes the partner too close to the client (familiarity); the firm would audit a valuation it made (self-review); an unpaid fee acts like a loan, so the firm has an interest in the client (self-interest).",
+          rev: []
+        },
+        {
+          id: "mtq-a4-02-2",
+          type: "mc",
+          marks: 2,
+          diff: 2,
+          stem: "Which of the following best describes the ethical issue raised by matter (2)?",
+          options: [
+            "Advocacy, as the firm is asked to support Breckmoor against Penwith",
+            "Confidentiality, with an intimidation threat in the remark on the fee",
+            "Self-review, as the firm would rely on its own audit work on Penwith",
+            "Familiarity, as the firm knows both companies and their directors"
+          ],
+          answer: 1,
+          wrong: {
+            "0": "Advocacy is promoting the client's position, as in a dispute; being asked for information about another client is not that.",
+            "2": "Self-review needs the firm to evaluate its own earlier work in Breckmoor's statements; nothing here does.",
+            "3": "Nothing in the matter shows a long or close relationship."
+          },
+          why: "What the firm learns on Penwith's audit is confidential and cannot be passed to Breckmoor. Linking the fee to the firm's help is pressure: an intimidation threat.",
+          rev: []
+        },
+        {
+          id: "mtq-a4-02-3",
+          type: "mc",
+          marks: 2,
+          diff: 2,
+          stem: "Consider these statements about matter (1).\n(1) Huw Talbot must be rotated off the audit now.\n(2) Huw Talbot may serve one more year because the finance director has asked for it.\n(3) Huw Talbot may not return as engagement partner on Breckmoor for five years.\n(4) Huw Talbot may act as engagement quality reviewer on Breckmoor next year.\nWhich of the statements are correct?",
+          options: ["1 and 2 only", "1 and 3 only", "2 and 3 only", "3 and 4 only"],
+          answer: 1,
+          wrong: {
+            "0": "A client's wish for continuity is not a ground to extend the seven-year limit for a listed entity.",
+            "2": "Statement 2 is wrong: the limit is not extended because the client asks.",
+            "3": "During the cooling-off period the partner may not be the engagement quality reviewer or influence the audit."
+          },
+          why: "Breckmoor is listed, so it is a public interest entity: a key audit partner serves at most seven years, and the engagement partner then cools off for five years, taking no part in the audit.",
+          rev: []
+        },
+        {
+          id: "mtq-a4-02-4",
+          type: "mc",
+          marks: 2,
+          diff: 2,
+          stem: "Which is the most appropriate action for Larkspur & Venn in response to matter (4)?",
+          options: [
+            "Resign from the audit at once, as the fee is overdue",
+            "Accept Breckmoor's plan, as its fees are under 15% of the firm's income",
+            "Require last year's fee to be paid before this year's report is signed",
+            "Reduce this year's fee so that the total owed stays the same"
+          ],
+          answer: 2,
+          wrong: {
+            "0": "Resigning is the last resort; the threat can be dealt with by requiring payment first.",
+            "1": "The 15% test is about fee dependence, not overdue fees; an unpaid fee is a self-interest threat whatever its size.",
+            "3": "Cutting the fee does not remove the debt and may itself affect the quality of the work."
+          },
+          why: "A significant overdue fee acts like a loan to the client. The usual safeguard is an action: the fee must be paid before the next auditor's report is issued.",
+          rev: []
+        },
+        {
+          id: "mtq-a4-02-5",
+          type: "mr",
+          marks: 2,
+          diff: 1,
+          stem: "If a resolution to remove Larkspur & Venn is put to Breckmoor's shareholders, which TWO of the following rights does the firm have?",
+          options: [
+            "To block the resolution while any fee is unpaid",
+            "To make written representations to be sent to the shareholders",
+            "To insist on staying in office until its term ends",
+            "To attend and speak at the meeting where removal is proposed"
+          ],
+          answer: [1, 3],
+          wrong: { "0": "An auditor cannot block its removal; unpaid fees give it no such right.", "2": "Shareholders may remove an auditor before its term ends by ordinary resolution." },
+          why: "An auditor facing removal may have written representations circulated to the members and may attend and speak at the meeting, so the shareholders hear its side.",
+          rev: []
+        }
+      ],
+      rev: []
     }
   ],
   cr: [

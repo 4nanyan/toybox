@@ -1896,7 +1896,190 @@
         }
       ],
       rev: ['solve', 'fact']
+    },
+    {
+      id: "mtq-b6-03",
+      area: "b",
+      o: ["b6b", "b6e", "b6f", "b5b"],
+      scenario: "You are an audit senior at Gorsefield & Co, planning the audit of Ellerby Co, a wholesaler of building materials, for the year ending 31 December 20X7. This is the firm's second year as auditor. The audit manager, Nadia Brook, has given you these notes from the planning meeting.\n\n(1) An interim audit will take place in October. The team will update the systems notes and test the controls over purchases and payroll, which the firm plans to rely on.\n\n(2) Last year, a junior's working papers on payroll did not record which employees had been tested, and the reviewer's sign-off was missing from two files.\n\n(3) Ellerby's managing director, Ravi Sandhu, suspects that warehouse staff are stealing goods. He has asked the audit team to 'find out who is doing it' during the audit.\n\n(4) Ellerby wants the auditor's report signed by 15 February 20X8, three weeks earlier than last year, because its bank needs the audited financial statements sooner.\n\nNadia has asked you to draft the overall audit strategy, to set up the current audit file, and to brief the team on what to record. The firm's policy is to keep audit files for at least five years after the report date.",
+      items: [
+        {
+          id: "mtq-b6-03-1",
+          type: "mr",
+          marks: 2,
+          diff: 1,
+          stem: "Which TWO of the following are purposes of audit documentation?",
+          options: [
+            "To give evidence that the audit was planned and performed in line with ISAs",
+            "To stand in for Ellerby's own records of the items the auditor tested",
+            "To help the engagement team be directed, supervised and reviewed",
+            "To show Ellerby's management how it should correct its controls"
+          ],
+          answer: [0, 2],
+          wrong: { "1": "Working papers belong to the firm and are no substitute for the client's accounting records.", "3": "Advice on controls goes in the report to management; it is not why audit work is documented." },
+          why: "Documentation is evidence of the basis for the auditor's conclusions and of compliance with ISAs, and it lets seniors direct, supervise and review the work.",
+          rev: []
+        },
+        {
+          id: "mtq-b6-03-2",
+          type: "mc",
+          marks: 2,
+          diff: 2,
+          stem: "In the light of fact (2), which of the following should every payroll working paper this year include?\n(1) The identifying characteristics of the items tested, such as employee numbers\n(2) Who reviewed the work, and when\n(3) Every superseded draft of the working paper\n(4) The client's original payroll records for the months tested\nWhich of the items are required?",
+          options: ["1 and 2 only", "1 and 3 only", "2 and 4 only", "3 and 4 only"],
+          answer: 0,
+          wrong: {
+            "1": "Superseded drafts need not be kept.",
+            "2": "The client's original records stay with the client; the paper records what was inspected.",
+            "3": "Neither drafts nor the client's original records are required on the file."
+          },
+          why: "ISA 230 requires the identifying characteristics of items tested, who did the work and when, and who reviewed it and when, so that an experienced auditor can follow what was done.",
+          rev: []
+        },
+        {
+          id: "mtq-b6-03-3",
+          type: "mc",
+          marks: 2,
+          diff: 2,
+          stem: "Which words correctly complete this sentence?\nIf the October tests show the purchases controls operated effectively, the final audit may use ________ substantive testing of purchases, after ________.",
+          options: [
+            "no / confirming the controls by asking staff at the year end",
+            "more / testing the same controls again for the whole year",
+            "less / no further work, as the interim tests cover the year",
+            "less / obtaining evidence on the controls for the remaining months"
+          ],
+          answer: 3,
+          wrong: {
+            "0": "Effective controls reduce substantive work but never remove it, and enquiry alone is not enough evidence.",
+            "1": "Effective controls allow less substantive work, not more; the controls need not be retested for the months already covered.",
+            "2": "Interim tests cover only the months tested; evidence is needed for the period from October to the year end."
+          },
+          why: "Controls found effective at the interim audit allow reduced substantive work, but the auditor must obtain evidence that they continued to operate, and about any changes, for the rest of the year.",
+          rev: []
+        },
+        {
+          id: "mtq-b6-03-4",
+          type: "mc",
+          marks: 2,
+          diff: 2,
+          stem: "How should Gorsefield & Co respond to Ravi Sandhu's request in fact (3)?",
+          options: [
+            "Agree, as ISA 240 requires the auditor to find every fraud",
+            "Refuse to consider fraud at all, as it is management's job",
+            "Agree, and add the work to the audit at no extra fee",
+            "Explain the auditor's duty, and offer a separate engagement"
+          ],
+          answer: 3,
+          wrong: {
+            "0": "The auditor seeks reasonable assurance that the statements are free from material misstatement, including by fraud; it is not required to find every fraud.",
+            "1": "The auditor must still consider the risk of material misstatement due to fraud, such as theft of inventory.",
+            "2": "An investigation is outside the audit and needs its own terms; doing it free affects scope and fees."
+          },
+          why: "Preventing and detecting fraud is the responsibility of management and those charged with governance. The auditor explains its own limited duty under ISA 240 and can offer a fraud investigation as a separate engagement.",
+          rev: []
+        },
+        {
+          id: "mtq-b6-03-5",
+          type: "mr",
+          marks: 2,
+          diff: 2,
+          stem: "Fact (4) will most directly change which TWO matters set out in the overall audit strategy?",
+          options: [
+            "The financial reporting framework Ellerby applies",
+            "The timing of the audit work and of reporting",
+            "Materiality for the financial statements as a whole",
+            "The team members assigned and when they are needed"
+          ],
+          answer: [1, 3],
+          wrong: { "0": "An earlier deadline does not change the framework the statements are prepared under.", "2": "Materiality depends on the figures and users, not on the reporting date." },
+          why: "An earlier report date changes the reporting timetable and when work is done, and means more staff, or staff available earlier, must be planned for.",
+          rev: []
+        }
+      ],
+      rev: []
     }
   ],
-  cr: []
+  cr: [
+    {
+      id: "cr-b6-01",
+      area: "b",
+      o: ["b6b", "b6c", "b6e", "b6f", "b3b"],
+      scenario: "Oakhurst Lewin & Co has just been appointed auditor of Pellbridge Co, a chain of 28 garden and home stores, for the year ending 31 January 20X8. You are the audit senior and have been asked to help the audit manager, Tom Eardley, plan the audit. Pellbridge's previous auditor gave an unmodified opinion last year.\n\nFrom a meeting with the finance director, Lena Morrow, you have noted the following.\n\nPellbridge's year end falls just after its busiest period for indoor goods, and inventory is counted at every store on 31 January by store staff. The company's internal audit team of three attends the counts at six stores each year and reports to the audit committee.\n\nIn September 20X7 Pellbridge opened four new stores, two of them on sites bought for $6.2m in total. The fitting-out of the new stores cost a further $1.9m, which has been capitalised.\n\nPellbridge introduced a loyalty scheme in March 20X7: customers earn points worth 2% of what they spend, which they can use against future purchases. Lena expects about 70% of points to be used.\n\nThe board wants the audited financial statements published by 31 March 20X8, a month earlier than last year, ahead of a planned share issue to raise funds for more stores.\n\nTom intends to carry out an interim audit in November 20X7, testing controls over purchases and payroll, and the final audit in February and March 20X8. He has reminded the team that last year the firm's internal review of another client's file found working papers with no record of who had reviewed them.",
+      items: [
+        {
+          id: "cr-b6-01-1",
+          type: "write",
+          marks: 3,
+          diff: 1,
+          stem: "Explain THREE purposes of audit documentation.",
+          guide: [
+            { p: "It gives evidence of the auditor's basis for its conclusions on the overall objectives, and so supports the opinion.", m: 1 },
+            { p: "It gives evidence that the audit was planned and performed in line with ISAs and legal and regulatory requirements.", m: 1 },
+            { p: "It helps the engagement team plan and perform the audit, and helps seniors direct, supervise and review the work.", m: 1 },
+            { p: "It makes the team accountable for its work, and lets quality reviews and external inspections be carried out.", m: 1 },
+            { p: "It keeps a record of matters of continuing importance for future audits.", m: 1 }
+          ],
+          model: "Audit documentation provides evidence of the basis for the auditor's conclusions, so that the opinion is supported by the work recorded. It provides evidence that the audit was planned and performed in accordance with ISAs and the law, which matters if the work is later challenged or inspected. It also helps the team plan and perform the audit and allows the manager and partner to direct, supervise and review the work, as recording who reviewed each paper shows; and it lets the firm carry out quality reviews and keeps a record of matters of continuing importance for later audits.",
+          rev: []
+        },
+        {
+          id: "cr-b6-01-2",
+          type: "write",
+          marks: 5,
+          diff: 2,
+          stem: "Describe FIVE matters that should be set out in the overall audit strategy for Pellbridge Co, using the information above where relevant.",
+          guide: [
+            { p: "The characteristics of the engagement that define its scope: the financial reporting framework (for example IFRS), the 28 stores and locations to visit, and the need to audit opening balances as a new client.", m: 1 },
+            { p: "The reporting objectives and timing: the deadline of 31 March 20X8, a month earlier than last year, the dates of the interim (November) and final audits, and key meetings with management and the audit committee.", m: 1 },
+            { p: "Significant factors that direct the team's work: materiality, the areas of higher risk identified (new stores, loyalty scheme, inventory counts), and the planned share issue.", m: 1 },
+            { p: "The results of preliminary engagement activities, such as communication with the previous auditor and knowledge gained on accepting the client.", m: 1 },
+            { p: "The nature, timing and extent of resources: experienced staff for risky areas, numbers of staff to attend counts at selected stores, and any experts (for example for property valuation).", m: 1 },
+            { p: "The planned approach: reliance on controls over purchases and payroll tested at the interim audit, and whether the work of internal audit will be used.", m: 1 }
+          ],
+          model: "The overall audit strategy should set out the scope of the engagement: the reporting framework, the 28 stores and which will be visited, and the extra work on opening balances because this is the firm's first year. It should record the reporting timetable, including the deadline of 31 March 20X8, a month earlier than before, the timing of the November interim audit and the final audit, and when the team will meet management and the audit committee. It should set out the significant factors that direct the work, including materiality and the areas of higher risk such as the new stores, the loyalty scheme and the inventory counts. It should describe the resources needed, such as experienced staff for the risky areas and enough staff to attend counts at a sample of stores on 31 January. Finally, it should set out the approach, including reliance on controls over purchases and payroll and whether internal audit's count work will be used.",
+          rev: []
+        },
+        {
+          id: "cr-b6-01-3",
+          type: "write",
+          marks: 4,
+          diff: 2,
+          stem: "Explain how the results of the tests of controls at the November interim audit will affect the final audit of Pellbridge Co.",
+          guide: [
+            { p: "If the controls over purchases and payroll are found to operate effectively, control risk is assessed as lower and the extent of substantive procedures at the final audit can be reduced (for example smaller samples, more analytical procedures).", m: 1 },
+            { p: "If deviations are found, the controls cannot be relied on: control risk is higher, so substantive testing at the final audit must be increased.", m: 1 },
+            { p: "Deficiencies found at the interim audit should be reported to management and those charged with governance, and the final audit should check whether they have been put right.", m: 1 },
+            { p: "The interim tests cover only part of the year, so at the final audit the auditor must obtain evidence that the controls continued to operate from November to 31 January, and about any changes.", m: 1 },
+            { p: "Some substantive procedures are always needed for material balances, whatever the results of the tests of controls.", m: 1 }
+          ],
+          model: "If the interim tests show that the purchases and payroll controls operated effectively, the auditor can assess control risk as lower and reduce the extent of substantive work at the final audit, for example by using smaller samples or more substantive analytical procedures. However, the interim tests cover only the months to November, so at the final audit the team must obtain evidence that the controls kept operating to 31 January and find out whether they changed. If the tests found deviations, the auditor cannot rely on the controls and must carry out more substantive testing at the final audit, and the deficiencies should be reported to management and the audit committee. Even with effective controls, substantive procedures are still needed on each material balance.",
+          rev: []
+        },
+        {
+          id: "cr-b6-01-4",
+          type: "write",
+          marks: 8,
+          diff: 2,
+          stem: "Describe FOUR audit risks and explain the auditor's response to each in planning the audit of Pellbridge Co. (1 mark for each risk and 1 mark for each response.)",
+          guide: [
+            { p: "Risk: this is a first-year audit, so opening balances may be misstated and comparatives wrong, with less knowledge of the client.", m: 1 },
+            { p: "Response: contact the previous auditor and, with permission, review its working papers on opening balances; perform extra procedures on opening balances such as after-date receipts and payments.", m: 1 },
+            { p: "Risk: inventory is counted at 28 stores by store staff at the busy year end, so inventory may be misstated (existence) if counts are inaccurate.", m: 1 },
+            { p: "Response: review the count instructions, attend counts at a sample of stores, chosen by risk, performing test counts in both directions and cut-off checks.", m: 1 },
+            { p: "Risk: relying on internal audit's attendance at six stores is a detection risk, as its work may not be adequate.", m: 1 },
+            { p: "Response: evaluate internal audit's objectivity and competence, review its count reports and reperform some of its work before using it.", m: 1 },
+            { p: "Risk: $1.9m of fitting-out costs have been capitalised, which may include repairs or other costs that are not capital, so PPE may be overstated; the new sites also need correct split of land and buildings for depreciation.", m: 1 },
+            { p: "Response: agree a sample of capitalised costs to invoices and check each is directly attributable to bringing the stores into use; agree the purchase of the sites to completion documents and check the split of land and buildings.", m: 1 },
+            { p: "Risk: under IFRS 15 part of the revenue on sales earning loyalty points should be deferred for points expected to be used; if all is recognised, revenue is overstated and contract liabilities understated.", m: 1 },
+            { p: "Response: discuss the accounting with Lena Morrow, recalculate the deferred revenue using points issued and the 70% expected use, and compare the 70% with actual use of points so far.", m: 1 },
+            { p: "Risk: the planned share issue and earlier deadline give management a reason to overstate profit and less time to prepare and audit the statements, increasing the risk of error.", m: 1 },
+            { p: "Response: plan the timetable with management early, assign enough experienced staff, and pay particular attention to judgements that increase profit.", m: 1 }
+          ],
+          model: "1 First-year audit. As this is the firm's first audit of Pellbridge, opening balances may be misstated and the team has less knowledge of the client. Response: contact the previous auditor and, with permission, review its files on opening balances, and carry out extra procedures such as reviewing cash received and paid after last year end.\n\n2 Inventory counts. Inventory is counted at 28 stores by store staff just after the busiest season, so counting errors may misstate inventory. Response: review the count instructions, attend counts at a sample of higher-risk stores, and make test counts from the floor to the sheets and from the sheets to the floor, recording cut-off details.\n\n3 Fitting-out costs. $1.9m of fitting-out costs have been capitalised, and some, such as repairs or opening events, may not be capital, overstating PPE. Response: agree a sample of costs to invoices and confirm that each is directly attributable to bringing the stores into use; any other cost should be expensed.\n\n4 Loyalty scheme. Revenue relating to points expected to be used should be deferred. If all revenue has been recognised at the point of sale, revenue is overstated and liabilities understated. Response: discuss the accounting with the finance director, recalculate the deferral using points issued and the 70% expected redemption, and compare that rate with actual redemptions to date.",
+          rev: []
+        }
+      ],
+      rev: []
+    }
+  ]
 };

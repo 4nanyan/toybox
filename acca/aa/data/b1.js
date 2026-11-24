@@ -1040,6 +1040,24 @@
       wrong: { 0: "The auditor never takes over management's responsibilities.", 1: "Audit procedures are the auditor's decision.", 2: "Fee liability is a separate commercial term." },
       why: "Recording management's responsibilities for the statements, internal control and access confirms the premise of the audit and makes clear the auditor does not take them on.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "b1d-16",
+      o: "b1d",
+      type: "match",
+      marks: 2,
+      diff: 1,
+      stem: "Is each of the following normally set out in an audit engagement letter?",
+      rows: [
+        "The objective and scope of the audit",
+        "The auditor's responsibilities",
+        "Management's responsibilities, such as for preparing the financial statements",
+        "The expected form and content of the auditor's report"
+      ],
+      cols: ["Yes", "No"],
+      answer: [0, 0, 0, 0],
+      why: "ISA 210 requires the agreed terms to include the objective and scope of the audit, the auditor's and management's responsibilities, the reporting framework and the expected form of the report.",
+      rev: []
     }
   ],
   mtq: [

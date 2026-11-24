@@ -931,6 +931,64 @@
         }
       ],
       rev: ["solve", "fact"]
+    },
+    {
+      id: "cr-c4-02",
+      area: "c",
+      o: ["c1a", "c2a", "c3b", "c3d", "c4b"],
+      scenario: "Marlcombe Co wholesales tools and hardware to builders' merchants from one large warehouse. Its year ends on 31 December 20X7. You are an audit senior at Fenwick Dorey & Co and are preparing for the interim audit. The audit manager intends to rely on the controls over purchases and payables if they are working, and you have recorded the system as follows.\n\nOrdering. Any of the eight warehouse supervisors may raise a purchase order on the system for any amount when they see that stock of a line is low. Orders are not reviewed by anyone else before they are sent to the supplier.\n\nReceiving goods. When goods arrive, a warehouse assistant checks the number of boxes against the supplier's delivery note, signs the note and files it. No goods received note is raised, and the goods are not checked against the purchase order or for damage.\n\nSuppliers. New suppliers are set up on the system by the purchase ledger clerk, Josh Merrin, who also processes invoices and prepares the weekly payment run. Requests from suppliers to change their bank details are received by email and actioned by Josh on the same day.\n\nInvoices. Josh matches each invoice over $1,000 with the purchase order before posting it; invoices under $1,000 are posted without matching. Each day he counts the invoices in the batch he has input and agrees the count with the number of invoices shown by the system, to make sure the amounts have been input correctly.\n\nPayments. Each Friday Josh prepares a list of invoices to be paid, and the finance director, Maria Penn, authorises the bank transfer by signing the list. She does not see the invoices.\n\nPayables. The payables ledger is not reconciled with supplier statements, which are filed when they arrive. The payables ledger control account is reconciled with the ledger each month by Josh.",
+      items: [
+        {
+          id: "cr-c4-02-1",
+          type: "write",
+          marks: 5,
+          diff: 1,
+          stem: "(i) Explain why the auditor must obtain an understanding of Marlcombe Co's internal control (2 marks); and (ii) describe THREE methods the auditor could use to document the purchases system, giving one advantage of each (3 marks).",
+          guide: [
+            { p: "ISA 315 requires an understanding of internal control relevant to the financial statements, to identify and assess the risks of material misstatement (including control risk).", m: 1 },
+            { p: "The understanding lets the auditor design further procedures: whether to rely on and test controls or take a substantive approach, and the nature, timing and extent of testing.", m: 1 },
+            { p: "It helps the auditor identify deficiencies to report to management and those charged with governance.", m: 1 },
+            { p: "Narrative notes: a written description of the system; quick and simple to prepare and easy to update for a small system.", m: 1 },
+            { p: "Flowcharts: a diagram of the flow of documents and controls; shows the system at a glance and makes missing controls or poor segregation easy to spot.", m: 1 },
+            { p: "Internal control questionnaire (or evaluation questionnaire): standard yes/no questions for each control objective; quick to complete and helps ensure no key control is overlooked.", m: 1 }
+          ],
+          model: "(i) ISA 315 requires the auditor to understand the parts of Marlcombe's internal control that are relevant to the financial statements so that it can identify and assess the risks of material misstatement, including control risk. That understanding tells the auditor whether it can plan to rely on controls, such as those over purchases, and test them, or must take a mainly substantive approach, and so shapes the nature, timing and extent of its further procedures.\n\n(ii) Narrative notes describe the system in words; they are quick to prepare and easy to update for a simple system like Marlcombe's. A flowchart shows the documents, processes and controls as a diagram; it shows the flow at a glance and makes gaps, such as the lack of a goods received note, easy to see. An internal control questionnaire asks a standard set of yes/no questions about controls for each objective; it is quick to complete and makes sure no key control is overlooked.",
+          rev: []
+        },
+        {
+          id: "cr-c4-02-2",
+          type: "write",
+          marks: 15,
+          diff: 2,
+          stem: "Identify and explain FIVE deficiencies in Marlcombe Co's purchases and payables system, recommend a control to address each, and describe a test of control the auditor would perform to assess whether each recommended control, if put in place, is operating effectively. Set out your answer in three columns: control deficiency, control recommendation and test of control. (1 mark for each.)",
+          guide: [
+            { p: "Deficiency: supervisors raise orders for any amount with no authorisation, so goods not needed, or at poor prices, may be bought, and orders could be raised for personal use.", m: 1 },
+            { p: "Recommendation: set authorisation limits; orders above a set amount (for example $5,000) are approved on the system by the purchasing manager before they are sent.", m: 1 },
+            { p: "Test of control: for a sample of orders above the limit, inspect the system record for the purchasing manager's approval before the order date.", m: 1 },
+            { p: "Deficiency: goods are checked only against the supplier's delivery note, not the order or for damage, and no GRN is raised, so Marlcombe may accept and pay for wrong or faulty goods, and goods received but not invoiced cannot be identified for accruals.", m: 1 },
+            { p: "Recommendation: on arrival the goods are counted and checked to the purchase order and for condition, and recorded on a sequentially numbered GRN signed by the assistant.", m: 1 },
+            { p: "Test of control: for a sample of deliveries, inspect the GRN for a signature and agreement to the order; review the GRN sequence for gaps and follow them up.", m: 1 },
+            { p: "Deficiency: Josh sets up suppliers and changes bank details from emails, and also processes invoices and payments, so he could create a fictitious supplier and pay it, or fraudsters could redirect payments.", m: 1 },
+            { p: "Recommendation: changes to supplier details are authorised by the financial controller, who does not process payments, after confirming bank detail changes by phone to a known contact; a monthly report of changes is reviewed.", m: 1 },
+            { p: "Test of control: inspect the system report of master file changes and agree a sample to authorised change forms and evidence of call-backs.", m: 1 },
+            { p: "Deficiency: invoices under $1,000 are posted without matching to an order or GRN, so Marlcombe may pay for goods never ordered or received, overstating purchases.", m: 1 },
+            { p: "Recommendation: every invoice is matched to its purchase order and GRN (a three-way match, by the system where possible) before posting, with differences investigated.", m: 1 },
+            { p: "Test of control: for a sample of posted invoices of all sizes, inspect for evidence of the three-way match, such as the clerk's stamp or the system match record.", m: 1 },
+            { p: "Deficiency: the daily invoice count only proves that all invoices were input (completeness), not that the amounts are accurate, so input errors in amounts would not be found.", m: 1 },
+            { p: "Recommendation: a batch total of invoice values is prepared before input and agreed to the total posted by the system, with differences investigated and signed off.", m: 1 },
+            { p: "Test of control: inspect a sample of batch control sheets for the value total agreed to the system report and a signature.", m: 1 },
+            { p: "Deficiency: Maria Penn signs the payment list without seeing the invoices, so payments for invalid or duplicated invoices could be authorised.", m: 1 },
+            { p: "Recommendation: the payment list is sent to Maria with the matched invoices and GRNs; she reviews them, and paid invoices are stamped 'paid' to prevent paying twice.", m: 1 },
+            { p: "Test of control: for a sample of payment runs, inspect the list for Maria's signature and agree a sample of payments to approved, matched invoices stamped paid.", m: 1 },
+            { p: "Deficiency: supplier statements are not reconciled, and Josh reconciles the control account he posts himself, so errors and omissions in payables go unnoticed.", m: 1 },
+            { p: "Recommendation: someone independent of Josh, such as the financial controller, reconciles statements for major suppliers each month and reviews and signs the control account reconciliation.", m: 1 },
+            { p: "Test of control: inspect a sample of monthly supplier statement reconciliations and control account reconciliations for evidence of independent preparation and review.", m: 1 }
+          ],
+          model: "1 Deficiency: any supervisor can order goods of any value without approval, so goods that are not needed, or are bought at high prices or for personal use, could be ordered. Recommendation: orders above $5,000 should be approved on the system by the purchasing manager before they are sent. Test of control: for a sample of orders above $5,000, inspect the system for the purchasing manager's approval dated before the order was sent.\n\n2 Deficiency: goods are checked only to the supplier's delivery note, not to the order or for damage, and no goods received note is raised. Marlcombe may accept wrong or faulty goods, and goods received but not yet invoiced cannot be identified, so payables may be understated. Recommendation: the warehouse assistant should count and inspect goods, check them to the purchase order and record them on a sequentially numbered GRN that they sign. Test of control: inspect a sample of GRNs for a signature and agreement to the order, and review the sequence for gaps.\n\n3 Deficiency: Josh sets up suppliers and acts on emailed bank detail changes, as well as processing invoices and payments. He could set up a fictitious supplier and pay it, or a fraudster could redirect payments. Recommendation: supplier changes should be authorised by the financial controller, who does not process payments, after a call to a known contact at the supplier. Test of control: inspect the monthly report of master file changes and agree a sample to authorised forms with evidence of the call-back.\n\n4 Deficiency: invoices under $1,000 are posted without being matched. Marlcombe could pay for goods never ordered or received. Recommendation: all invoices should be matched to an order and GRN before posting. Test of control: inspect a sample of posted invoices, including small ones, for evidence of the three-way match.\n\n5 Deficiency: the daily count of invoices proves only that all invoices were input, not that their amounts were input correctly. Recommendation: Josh should prepare a value total of each batch before input and agree it to the total posted, and a supervisor should sign the batch sheet. Test of control: inspect a sample of batch sheets for the agreed value total and the supervisor's signature.\n\nOther deficiencies: the finance director authorises payments without seeing the invoices, and supplier statements are not reconciled while Josh reconciles his own control account.",
+          rev: []
+        }
+      ],
+      rev: []
     }
   ]
 };
