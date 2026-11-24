@@ -213,7 +213,7 @@
       answer: 0,
       wrong: { 1: "Drevandale receives a fixed number of dollars, so it bears no transaction risk.", 2: "Nothing in the deal shares the risk; it falls wholly on the one paying in a foreign currency.", 3: "The customer must still buy dollars at an unknown future rate." },
       why: "Invoicing in the seller's home currency passes transaction risk to the buyer, who must convert its own currency into dollars at the payment date.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3a-02", o: "g3a", type: "mc", marks: 2, diff: 1,
@@ -223,7 +223,7 @@
       answer: 1,
       wrong: { 0: "C's payments of $420,000 exceed its receipts of $310,000, so C pays the net amount, not receives it.", 2: "This is C's gross payment to D; netting sets C's receipts against it.", 3: "This is D's net receipt, not C's position." },
       why: "C receives 120 from A + 190 from B = $310,000 and pays $420,000 to D, so it pays a net $110,000. Netting sets each company's receipts against its payments.",
-      rev: []
+      rev: ["fact"]
     },
     {
       id: "g3a-03", o: "g3a", type: "mc", marks: 2, diff: 2,
@@ -237,7 +237,7 @@
       answer: 1,
       wrong: { 0: "Paying early would buy pesos before they become cheaper.", 2: "The supplier invoices Hallovane, not the other way round, and the invoice is already in pesos.", 3: "Buying now is the same as leading: it gives up the expected fall." },
       why: "If the peso is expected to weaken, each peso will cost fewer dollars later, so Hallovane delays (lags) the payment as long as the terms allow.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3a-04", o: "g3a", type: "match", marks: 2, diff: 2,
@@ -251,7 +251,7 @@
       cols: ["Matching", "Leading and lagging", "Asset and liability management", "Netting"],
       answer: [0, 1, 2, 3],
       why: "Using currency receipts to pay currency debts is matching; paying early on a forecast is leading; matching foreign assets with foreign liabilities is asset and liability management; settling net balances is netting.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3a-05", o: "g3a", type: "num", marks: 2, diff: 2,
@@ -262,7 +262,7 @@
         "Dollars fixed = €250,000 ÷ 1.2500 = $200,000."
       ],
       why: "Matching uses the euro receipts to pay the euro debts, so only the net €250,000 needs a forward contract.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3a-06", o: "g3a", type: "mc", marks: 2, diff: 2,
@@ -271,7 +271,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: net balances can still be in foreign currencies and exposed.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: fewer and smaller payments mean fewer conversions." },
       why: "Netting cuts the number and size of payments, so less currency is bought and sold, but any net balance owed with outside parties or in a foreign currency remains exposed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3a-07", o: "g3a", type: "num", marks: 2, diff: 3,
@@ -284,7 +284,7 @@
         "Saving from leading = $170,648 - $169,453 = $1,195."
       ],
       why: "Leading must be judged with the interest cost of paying early. Here the discount outweighs the interest, so leading is slightly cheaper.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3a-08", o: "g3a", type: "mr", marks: 2, diff: 2,
@@ -299,7 +299,7 @@
       answer: [0, 2],
       wrong: { 1: "Invoicing in the home currency passes transaction risk to the customer.", 3: "With a home-currency invoice, the seller has no foreign flow to hedge.", 4: "Netting concerns balances within a group, not invoicing to outside customers." },
       why: "Home-currency invoicing pushes risk onto customers, which can lose sales, and a strong home currency still makes the goods dearer for them over time.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3a-09", o: "g3a", type: "mc", marks: 2, diff: 2,
@@ -313,7 +313,7 @@
       answer: 3,
       wrong: { 0: "Fewer, smaller payments mean less dealing cost, so this is a benefit.", 1: "Only net balances are paid, so less money moves.", 2: "A central treasury sees and controls the flows, so this is a benefit." },
       why: "Netting works on balances within the group. Amounts owed to outside suppliers in foreign currencies are untouched and still need managing.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3a-10", o: "g3a", type: "mc", marks: 2, diff: 3,
@@ -327,7 +327,7 @@
       answer: 2,
       wrong: { 0: "Lagging fixes nothing: it leaves the rate open.", 1: "Lagging within the credit terms is allowed with any supplier; beyond them it risks penalties.", 3: "Translation risk concerns group accounts, not the timing of a payment." },
       why: "Leading and lagging are bets on the rate: if the forecast is wrong the payment costs more. Paying late can also lose discounts and goodwill.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3a-11", o: "g3a", type: "match", marks: 2, diff: 2,
@@ -341,7 +341,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 0, 1],
       why: "Paying early beats a rise in the currency. Matching needs the same currency and similar timing. A foreign loan offsets a foreign asset when translated. Paying early always uses money that could earn or save interest.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3a-12", o: "g3a", type: "mc", marks: 2, diff: 2,
@@ -355,7 +355,7 @@
       answer: 3,
       wrong: { 0: "This adds the debts instead of setting one off against the other.", 1: "Ravolta owes the larger amount, so Ravolta pays.", 2: "That is settling both gross amounts, which netting avoids." },
       why: "Bilateral netting sets off the two debts: $420,000 - $260,000 = $160,000, paid by Ravolta, which owes more.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3a-13", o: "g3a", type: "mc", marks: 2, diff: 1,
@@ -364,7 +364,7 @@
       answer: 3,
       wrong: { 0: "Lagging is paying late.", 1: "Netting sets debts off against each other.", 2: "Matching uses receipts in a currency to meet payments in it." },
       why: "Leading means paying early to avoid paying more if the currency strengthens.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3a-14", o: "g3a", type: "mr", marks: 2, diff: 3,
@@ -379,7 +379,7 @@
       answer: [0, 3],
       wrong: { 1: "A three-month forward covers short-term flows, not the long-term mismatch.", 2: "Paying in dollars changes who bears risk on one payment; the dinar asset remains.", 4: "Leading dividends is a timing bet, not matching assets with liabilities." },
       why: "A dinar loan matches the dinar asset, and repaying it from dinar income matches cash flows, so movements in the dinar affect both sides.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3a-15", o: "g3a", type: "mc", marks: 2, diff: 2,
@@ -393,7 +393,7 @@
       answer: 0,
       wrong: { 1: "External bank loans are not affected by intra-group netting.", 2: "Netting settles cash balances; it does not change how net assets are translated.", 3: "Long-term competitiveness is not changed by netting intra-group balances." },
       why: "Only $250,000 moves instead of $1.4 million, so the group avoids converting and exposing $1.15 million of payments.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // g3b: forward contracts and money market hedges
     {
@@ -405,7 +405,7 @@
         "Dollars = €2,400,000 ÷ 1.2010 = $1,998,335."
       ],
       why: "With a euros-per-dollar quote, the customer selling euros divides by the higher figure, so it receives fewer dollars.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3b-02", o: "g3b", type: "mc", marks: 2, diff: 1,
@@ -414,7 +414,7 @@
       answer: 1,
       wrong: { 0: "This divides by the higher figure, the rate for selling euros, not buying them.", 2: "This multiplies by the rate instead of dividing.", 3: "This multiplies by the higher figure instead of dividing." },
       why: "Buying euros, Cardovan gets fewer euros per $1, so it divides by the lower figure: €900,000 ÷ 1.1620 = $774,527.",
-      rev: []
+      rev: ["fact"]
     },
     {
       id: "g3b-03", o: "g3b", type: "mc", marks: 2, diff: 2,
@@ -423,7 +423,7 @@
       answer: 1,
       wrong: { 0: "This converts at €1.1500, the rate for buying euros, not selling them.", 2: "This uses the annual interest rates instead of six-month rates.", 3: "This converts the full receipt at spot, leaving out the loan and the deposit." },
       why: "Borrow €2,000,000 ÷ 1.025 = €1,951,220; convert at 1.1540 = $1,690,831; deposit at 1.6% = $1,717,885 (working from unrounded figures).",
-      rev: []
+      rev: ["fact"]
     },
     {
       id: "g3b-04", o: "g3b", type: "num", marks: 2, diff: 2,
@@ -436,7 +436,7 @@
         "Repay the dollar loan in three months: $505,945 x 1.015 = $513,534."
       ],
       why: "For a payment, deposit the present value of the euros now, bought at spot with borrowed dollars; the loan plus interest is the hedged cost.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3b-05", o: "g3b", type: "num", marks: 2, diff: 1,
@@ -447,7 +447,7 @@
         "Borrow €900,000 ÷ 1.009 = €891,972."
       ],
       why: "It borrows the present value of the receipt, so the €900,000 received repays the loan and its interest exactly.",
-      rev: []
+      rev: ["fact"]
     },
     {
       id: "g3b-06", o: "g3b", type: "mc", marks: 2, diff: 2,
@@ -461,7 +461,7 @@
       answer: 0,
       wrong: { 1: "This is the money market hedge for a payment, not a receipt.", 2: "This is a forward contract.", 3: "This would add to the exposure, not hedge it." },
       why: "For a receipt the firm creates a matching foreign liability: it borrows foreign currency, which the receipt will repay, and converts it now at the known spot rate.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3b-07", o: "g3b", type: "match", marks: 2, diff: 2,
@@ -475,7 +475,7 @@
       cols: ["The lower figure", "The higher figure"],
       answer: [1, 0, 1, 0],
       why: "The bank gives the customer the worse rate: fewer dollars when the customer sells euros (divide by the higher figure) and fewer euros per $1 when it buys them (the lower figure).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3b-08", o: "g3b", type: "mc", marks: 2, diff: 3,
@@ -484,7 +484,7 @@
       answer: 2,
       wrong: { 0: "This is the spot rate used for conversion, before interest.", 1: "This is the other side of the spot quote.", 3: "This divides dollars by euros, giving dollars per euro in the wrong form." },
       why: "Effective rate = foreign amount ÷ dollar amount = €750,000 ÷ $618,000 = €1.2136 per $1.",
-      rev: []
+      rev: ["fact"]
     },
     {
       id: "g3b-09", o: "g3b", type: "mc", marks: 2, diff: 2,
@@ -493,7 +493,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: forwards are tailored with the bank.", 1: "Statement 1 is also correct: a forward is binding.", 3: "Both statements are correct." },
       why: "A forward is a binding over-the-counter contract, so it is tailored to the amount and date but gives up any gain from a better spot rate.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3b-10", o: "g3b", type: "num", marks: 2, diff: 2,
@@ -505,7 +505,7 @@
         "Cost = £500,000 x 1.3040 = $652,000."
       ],
       why: "With a dollars-per-pound quote, a customer buying pounds pays the higher figure; one selling pounds would receive the lower.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3b-11", o: "g3b", type: "mr", marks: 2, diff: 2,
@@ -520,7 +520,7 @@
       answer: [0, 2],
       wrong: { 1: "Borrowing foreign currency is the hedge for a receipt.", 3: "Selling foreign currency at spot is the step for a receipt.", 4: "A forward contract is a different hedge." },
       why: "To fix a payment, buy at spot the present value of the foreign amount and deposit it, so it grows to the amount due.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3b-12", o: "g3b", type: "mc", marks: 2, diff: 3,
@@ -534,7 +534,7 @@
       answer: 2,
       wrong: { 0: "Annual rates would give about $335,534.", 1: "The wrong side would give about $322,423.", 3: "Leaving out the dollar interest would give about $317,618." },
       why: "€400,000 ÷ 1.2500 x 1.02 = $326,400: the colleague bought the full €400,000 instead of €400,000 ÷ 1.0075, so the deposit would grow to more than needed. The correct cost is about $323,970.",
-      rev: []
+      rev: ["fact"]
     },
     {
       id: "g3b-13", o: "g3b", type: "mc", marks: 2, diff: 1,
@@ -543,7 +543,7 @@
       answer: 2,
       wrong: { 0: "An option is a right, not an obligation.", 1: "A future is standardised and traded on an exchange, not agreed directly with a bank.", 3: "A swap exchanges principal and interest flows over a period." },
       why: "A forward exchange contract is a binding, tailored agreement with a bank that fixes the rate for a future date.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3b-14", o: "g3b", type: "match", marks: 2, diff: 2,
@@ -557,7 +557,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 0],
       why: "Period rates are used. The amount borrowed is the present value of the receipt. Because every rate is fixed today, the outcome is certain, and only spot and money markets are needed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3b-15", o: "g3b", type: "num", marks: 2, diff: 3,
@@ -570,7 +570,7 @@
         "Deposit: $485,378 x 1.01 = $490,232."
       ],
       why: "Borrow the present value of the receipt in pesos, convert at the rate worse for Fenzara, and deposit the dollars for three months.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // g3c: comparing and evaluating traditional methods
     {
@@ -585,7 +585,7 @@
       answer: 0,
       wrong: { 1: "Both hedges are binding once set up; that does not favour the forward.", 2: "The spot rate on the day is unknown; the choice is between certain outcomes.", 3: "Needing no borrowing matters only if Thorvina lacks borrowing capacity, which is not stated." },
       why: "Both hedges remove the risk, so the receiver chooses the one that fixes more dollars: $5,800 more from the money market hedge.",
-      rev: []
+      rev: ["fact"]
     },
     {
       id: "g3c-02", o: "g3c", type: "mr", marks: 2, diff: 2,
@@ -600,7 +600,7 @@
       answer: [0, 2],
       wrong: { 1: "Margins apply to exchange-traded futures, not to forwards with a bank.", 3: "Forwards are tailored to any amount; standard sizes are a feature of futures.", 4: "A forward fixes the rate today." },
       why: "A forward fixes the rate both ways, giving up any upside, and it must be settled even if the underlying foreign cash flow is delayed or never arrives.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3c-03", o: "g3c", type: "mc", marks: 2, diff: 3,
@@ -614,7 +614,7 @@
       answer: 2,
       wrong: { 0: "The money market hedge needs Larvenna to borrow dollars now, which it cannot.", 1: "Leaving it unhedged keeps the risk when a hedge is available.", 3: "Leading also needs money now, which Larvenna cannot borrow." },
       why: "The money market hedge is cheaper, but it needs a dollar loan to buy the euros now. With no borrowing capacity, the forward is the practical way to fix the cost.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3c-04", o: "g3c", type: "mc", marks: 2, diff: 2,
@@ -623,7 +623,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: the money market hedge needs only spot and money markets.", 1: "Statement 1 is also correct: IRP is how forwards are priced from interest rates.", 3: "Both statements are correct." },
       why: "Forwards are priced from spot and interest rates, so with no spreads the two would match; in practice spreads and rates make one better.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3c-05", o: "g3c", type: "mc", marks: 2, diff: 2,
@@ -637,7 +637,7 @@
       answer: 3,
       wrong: { 0: "Small exposures may not justify hedging costs, so this is a reasonable reason.", 1: "A naturally matched flow is already hedged.", 2: "A firm able to bear swings may sensibly save hedging costs." },
       why: "Not hedging on the strength of a forecast is speculation: forward rates already reflect market expectations, and a wrong forecast leaves the full loss.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3c-06", o: "g3c", type: "match", marks: 2, diff: 2,
@@ -651,7 +651,7 @@
       cols: ["Netting", "Matching", "Money market hedge", "Forward contract"],
       answer: [0, 1, 2, 3],
       why: "Intra-group balances suit netting; offsetting flows in one currency suit matching; without a forward market, a money market hedge can fix the rate; a forward is the simplest bank hedge.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3c-07", o: "g3c", type: "mc", marks: 2, diff: 2,
@@ -665,7 +665,7 @@
       answer: 3,
       wrong: { 0: "If the money arrives in month three, Bryvanne would have to deliver currency it does not yet have.", 1: "Lagging is a choice about paying; Bryvanne is the one being paid.", 2: "Invoicing in the foreign currency is what creates the exposure." },
       why: "An option date forward fixes the rate but lets Bryvanne settle on any date within the agreed window, matching the uncertain timing.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3c-08", o: "g3c", type: "num", marks: 2, diff: 3,
@@ -676,7 +676,7 @@
         "Difference = $1,352,500 - $1,346,801 = $5,699."
       ],
       why: "Compare the certain outcomes of the two hedges; the forward for a receipt uses the higher figure of the quote.",
-      rev: []
+      rev: ["fact"]
     },
     {
       id: "g3c-09", o: "g3c", type: "mc", marks: 2, diff: 2,
@@ -690,7 +690,7 @@
       answer: 3,
       wrong: { 0: "Paying early has an interest cost, so this is a drawback.", 1: "Paying late can cost discounts and harm relationships, so this is a drawback.", 2: "Leading and lagging are bets on the rate, so this is a drawback." },
       why: "Leading and lagging only change when a payment is made; they need no forward market. Their drawbacks are cost, goodwill and reliance on a forecast.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3c-10", o: "g3c", type: "mc", marks: 2, diff: 3,
@@ -704,7 +704,7 @@
       answer: 1,
       wrong: { 0: "Two forwards pay the bank's spread twice on amounts that offset.", 2: "They do not cancel exactly: €0.5 million remains exposed.", 3: "Timing changes are bets on the rate and do not address the net exposure." },
       why: "Internal methods come first: matching covers €1.5 million at no bank cost, leaving only the net €0.5 million for a forward or money market hedge.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3c-11", o: "g3c", type: "match", marks: 2, diff: 2,
@@ -718,7 +718,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 0],
       why: "A forward is binding, so it has no upside. A money market hedge needs a loan. The better hedge for a receipt fixes more home currency. Customers may prefer suppliers who bear the risk.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3c-12", o: "g3c", type: "mc", marks: 2, diff: 1,
@@ -732,7 +732,7 @@
       answer: 0,
       wrong: { 1: "Hedging reduces risk; profiting from movements is speculation.", 2: "A forward covers one short-term flow, not long-term economic risk.", 3: "Forwards carry a cost in the bank's spread." },
       why: "The purpose of hedging transaction risk is certainty: the home-currency amount is fixed today, whatever happens to spot.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3c-13", o: "g3c", type: "mc", marks: 2, diff: 3,
@@ -746,7 +746,7 @@
       answer: 3,
       wrong: { 0: "Today's spot is not available for a receipt in the future, so there is no $15,000 to waste.", 1: "Only one hedge is described, and waiting leaves the full risk.", 2: "Junivera does not have the currency yet, so it cannot sell it at spot today without borrowing (a money market hedge)." },
       why: "The relevant choice is between a fixed future amount and the unknown future spot. The forward differs from spot because of interest rates, not because it loses money.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3c-14", o: "g3c", type: "mr", marks: 2, diff: 2,
@@ -761,7 +761,7 @@
       answer: [0, 2],
       wrong: { 1: "A money market hedge needs borrowing, so tight limits favour the forward.", 3: "Neither hedge keeps the upside; an option would.", 4: "For a small amount, the extra work of a money market hedge is less worthwhile." },
       why: "A money market hedge is chosen when it gives the better fixed result, or when a forward is not available.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3c-15", o: "g3c", type: "mc", marks: 2, diff: 2,
@@ -775,7 +775,7 @@
       answer: 1,
       wrong: { 0: "For a payment the lower cost is better, and that is the forward.", 2: "This doubles the difference and picks the dearer hedge.", 3: "This halves the difference, as if it were a six-month rate." },
       why: "For a payment, the better hedge fixes the lower cost: $635,240 - $631,579 = $3,661 saved with the forward.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // g3d: currency derivatives (no calculations)
     {
@@ -785,7 +785,7 @@
       answer: 3,
       wrong: { 0: "A future is binding unless closed out with an opposite contract.", 1: "A forward is a binding agreement.", 2: "A swap commits both parties to the exchanges." },
       why: "An option is a right, bought for a premium, which the holder exercises only if it is better than spot.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3d-02", o: "g3d", type: "mr", marks: 2, diff: 2,
@@ -800,7 +800,7 @@
       answer: [0, 2],
       wrong: { 1: "Futures come in standard sizes; tailoring is a feature of forwards and OTC options.", 3: "An initial margin is paid, and gains and losses are settled daily.", 4: "Futures are binding; lapsing is a feature of options." },
       why: "Futures are standardised exchange-traded contracts; the clearing house stands between the parties and collects margins.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3d-03", o: "g3d", type: "mc", marks: 2, diff: 2,
@@ -814,7 +814,7 @@
       answer: 0,
       wrong: { 1: "If the bid fails, Mistrova would have to deliver currency it does not have.", 2: "Futures are also binding, so a failed bid leaves an open position.", 3: "Borrowing now against a receipt that may never come could leave a foreign loan unpaid." },
       why: "An option can be left to lapse if the bid fails, so Mistrova is never forced to deliver currency it does not receive; the cost is the premium.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3d-04", o: "g3d", type: "match", marks: 2, diff: 2,
@@ -828,7 +828,7 @@
       cols: ["Currency futures", "Currency options", "Currency swaps"],
       answer: [2, 1, 0, 0],
       why: "Swaps exchange and re-exchange principal; options cost a premium for a right; futures are marked to market daily and usually closed out.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3d-05", o: "g3d", type: "mc", marks: 2, diff: 2,
@@ -837,7 +837,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: futures prices and spot do not move exactly together.", 1: "Statement 1 is also correct: contracts come in fixed sizes.", 3: "Both statements are correct." },
       why: "Futures are imperfect hedges: fixed sizes leave part of the exposure over- or under-hedged, and basis risk means the gain on the future may not match the loss on spot.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3d-06", o: "g3d", type: "mc", marks: 2, diff: 1,
@@ -846,7 +846,7 @@
       answer: 3,
       wrong: { 0: "Margin is the deposit lodged for futures.", 1: "The exercise price (strike) is the exchange rate in the option.", 2: "Basis is the gap between futures and spot prices." },
       why: "The premium is the price of the option: the cost of protection while keeping the upside.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3d-07", o: "g3d", type: "mc", marks: 2, diff: 3,
@@ -855,7 +855,7 @@
       answer: 0,
       wrong: { 1: "Futures are short-term and cannot provide long-term finance.", 2: "Traded options are short-term and give no access to finance.", 3: "A three-month forward is far too short to cover a ten-year loan." },
       why: "A currency swap lets Haldrex borrow dollars where it is known, swap them for the foreign currency, and pay foreign interest, matching the foreign asset over ten years.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3d-08", o: "g3d", type: "match", marks: 2, diff: 2,
@@ -869,7 +869,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 0],
       why: "The holder chooses whether to exercise and lets it lapse if spot is better. OTC options are tailored. Options suit uncertain flows. Standard traded options are cheaper than tailored ones.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3d-09", o: "g3d", type: "mc", marks: 2, diff: 2,
@@ -883,7 +883,7 @@
       answer: 0,
       wrong: { 1: "Contract size does not remove the risk of default.", 2: "Margin is paid at the start and daily, which is how the risk is controlled.", 3: "Closing out a future crystallises a gain or loss and has dealing costs." },
       why: "The clearing house is the other party to every trade and protects itself with margins, so the risk of a counterparty failing is small.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3d-10", o: "g3d", type: "mr", marks: 2, diff: 2,
@@ -898,7 +898,7 @@
       answer: [0, 2],
       wrong: { 1: "Options keep the upside; that is their advantage over forwards.", 3: "Options are not binding on the holder.", 4: "Options do protect against adverse movements, through the strike rate." },
       why: "Options cost a premium, paid whatever happens, and traded options come in fixed sizes and dates (tailored OTC options cost more).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3d-11", o: "g3d", type: "mc", marks: 2, diff: 2,
@@ -912,7 +912,7 @@
       answer: 3,
       wrong: { 0: "Principal is usually exchanged at the start.", 1: "Each party pays interest on the currency it received.", 2: "Principal is swapped back at the end, usually at the original rate." },
       why: "A swap is binding on both parties. Paying a premium for the right to walk away describes an option.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3d-12", o: "g3d", type: "mc", marks: 2, diff: 2,
@@ -926,7 +926,7 @@
       answer: 2,
       wrong: { 0: "The futures are set up to gain when the payment costs more.", 1: "A stronger foreign currency makes the payment dearer, not cheaper.", 3: "Futures are binding and do not lapse." },
       why: "A hedge is set so that the futures gain when spot moves against the company; basis risk and contract sizes mean the offset is usually close but not exact.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3d-13", o: "g3d", type: "mc", marks: 2, diff: 1,
@@ -935,7 +935,7 @@
       answer: 0,
       wrong: { 1: "Marked to market means gains and losses are settled daily, as with futures.", 2: "Exchange-traded contracts are standardised.", 3: "Closing out ends a futures position with an opposite trade." },
       why: "Over-the-counter contracts, such as forwards and tailored options, are made directly with a bank.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3d-14", o: "g3d", type: "mc", marks: 2, diff: 3,
@@ -949,7 +949,7 @@
       answer: 2,
       wrong: { 0: "Futures fix the rate, so a rise would be offset by a loss on the futures.", 1: "A forward fixes the rate and gives up the upside.", 3: "A money market hedge fixes the outcome and gives up the upside." },
       why: "Only an option sets a worst-case rate while keeping the benefit of a favourable move, in return for the premium.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g3d-15", o: "g3d", type: "match", marks: 2, diff: 2,
@@ -958,7 +958,7 @@
       cols: ["Yes, binding", "No, the holder chooses"],
       answer: [0, 1, 0, 1],
       why: "Futures and swaps bind both parties. An option's holder, whether traded or OTC, chooses whether to exercise.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [
@@ -976,7 +976,7 @@
             "Selling euros, use the higher figure: €2,000,000 ÷ 1.1550 = $1,731,602."
           ],
           why: "Matching leaves €2,000,000 to hedge; the bank gives the rate worse for Larkvane.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-g3-01-2", type: "num", marks: 2, diff: 2,
@@ -989,7 +989,7 @@
             "Deposit: $1,692,821 x 1.018 = $1,723,292."
           ],
           why: "For a receipt: borrow the present value in euros, convert at spot, and deposit the dollars for six months.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-g3-01-3", type: "mc", marks: 2, diff: 2,
@@ -1003,7 +1003,7 @@
           answer: 1,
           wrong: { 0: "The money market hedge fixes fewer dollars, so it is the worse choice for a receipt.", 2: "This doubles the difference between the two outcomes.", 3: "Both are certain, so the one fixing more dollars is better." },
           why: "Both hedges give a certain amount, so for a receipt the better one fixes more dollars: the forward, by $1,412,600 - $1,405,300 = $7,300.",
-          rev: []
+          rev: ["fact"]
         },
         {
           id: "mtq-g3-01-4", type: "mr", marks: 2, diff: 2,
@@ -1018,7 +1018,7 @@
           answer: [0, 2],
           wrong: { 1: "The net €2,000,000 is still exposed and needs a hedge.", 3: "Leading and lagging change when payments are made; matching offsets flows.", 4: "The customer still pays in euros." },
           why: "The euro receipt pays the euro debt, so only the net amount is converted and hedged, saving spread on the matched part.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-g3-01-5", type: "match", marks: 2, diff: 2,
@@ -1031,10 +1031,10 @@
           cols: ["Currency futures", "Currency options", "Currency swaps"],
           answer: [1, 2, 0],
           why: "An option can lapse if the tender is lost; a swap covers long-term principal and interest flows; futures fix the rate on a definite flow through an exchange.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["fact"]
     }
   ]
 };

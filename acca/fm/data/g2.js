@@ -159,7 +159,7 @@
       answer: 1,
       wrong: { 0: "Paying for imports means selling the currency, which pushes it down, not up.", 2: "A floating currency moves with supply and demand.", 3: "Trade flows affect the currency directly through supply and demand, whatever inflation does." },
       why: "A current account deficit means more of the currency is supplied to buy imports than is demanded for exports; without capital inflows to fill the gap, it weakens.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g2a-02", o: "g2a", type: "num", marks: 2, diff: 1,
@@ -170,7 +170,7 @@
         "i = 1.066 - 1 = 0.066, or 6.60%."
       ],
       why: "The Fisher formula compounds the real rate and inflation; simply adding them gives 6.5%, which ignores the cross term.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g2a-03", o: "g2a", type: "mc", marks: 2, diff: 2,
@@ -179,7 +179,7 @@
       answer: 0,
       wrong: { 1: "Different interest rates make the forward rate differ from spot.", 2: "A premium would let investors earn the higher interest and gain on the currency too, which arbitrage removes.", 3: "IRP is a market relationship, not a central bank decision." },
       why: "Under IRP the forward discount on the high-interest currency offsets its extra interest, so a hedged investment earns the same in either currency.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g2a-04", o: "g2a", type: "mr", marks: 2, diff: 2,
@@ -194,7 +194,7 @@
       answer: [1, 3],
       wrong: { 0: "Higher inflation erodes purchasing power, so PPP expects the currency to weaken.", 2: "Selling its own currency adds to supply and pushes it down.", 4: "A worse trade balance means more of the currency is sold than bought." },
       why: "Higher real returns attract capital inflows, and foreigners buying exports must buy the currency: both raise demand for it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g2a-05", o: "g2a", type: "match", marks: 2, diff: 2,
@@ -208,7 +208,7 @@
       cols: ["Purchasing power parity", "Interest rate parity", "Fisher effect", "Expectations theory"],
       answer: [2, 1, 0, 3],
       why: "Fisher links nominal and real rates with inflation; IRP sets the forward rate from interest rates; PPP moves spot with inflation; the expectations link says forward equals expected spot, completing four-way equivalence.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g2a-06", o: "g2a", type: "mc", marks: 2, diff: 2,
@@ -217,7 +217,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: PPP is a long-term tendency; short-term rates are driven by capital flows and speculation.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct: arbitrage keeps forward rates in line with interest rates." },
       why: "IRP is enforced by arbitrage and how banks price forwards. PPP is broken in the short run by trade barriers, transport costs, non-traded goods and capital flows.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g2a-07", o: "g2a", type: "num", marks: 2, diff: 2,
@@ -228,7 +228,7 @@
         "r = 0.028846, or 2.88% to two decimal places."
       ],
       why: "Rearranging the Fisher formula gives the real rate; subtracting inflation from the nominal rate (3%) is only an approximation.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g2a-08", o: "g2a", type: "mc", marks: 2, diff: 3,
@@ -242,7 +242,7 @@
       answer: 2,
       wrong: { 0: "Capital is attracted by higher real returns; here the extra interest only matches inflation.", 1: "Higher inflation erodes purchasing power, so PPP expects the currency to fall.", 3: "A higher interest rate gives a forward discount, not a premium." },
       why: "With real rates equal, the interest difference mirrors the inflation difference, and PPP expects the higher-inflation currency to weaken; its forward rate shows a discount.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g2a-09", o: "g2a", type: "mc", marks: 2, diff: 1,
@@ -256,7 +256,7 @@
       answer: 3,
       wrong: { 0: "Transport costs stop prices being equalised, so they are a reason PPP fails.", 1: "Trade barriers block the arbitrage PPP needs.", 2: "Housing and haircuts cannot be traded, so their prices are not equalised." },
       why: "PPP rests on the law of one price, which free trade in identical goods supports. Costs, barriers and non-traded goods are what push rates away from PPP.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g2a-10", o: "g2a", type: "match", marks: 2, diff: 2,
@@ -270,7 +270,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 0],
       why: "A surplus means more demand for the currency. If forward rates equal expected spot rates, forwards neither gain nor lose on average. Speculative capital flows can dominate for long periods. IRP gives the high-interest currency a forward discount.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g2a-11", o: "g2a", type: "mc", marks: 2, diff: 2,
@@ -284,7 +284,7 @@
       answer: 1,
       wrong: { 0: "Real rates are assumed equal, so their difference is nil.", 2: "Growth rates are not part of the four-way relationships.", 3: "Trade balances affect supply and demand, but are not the international Fisher relationship." },
       why: "With equal real rates, nominal interest differences reflect inflation differences, which PPP says drive the change in the spot rate.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g2a-12", o: "g2a", type: "mr", marks: 2, diff: 3,
@@ -299,7 +299,7 @@
       answer: [0, 2],
       wrong: { 1: "Creating money adds to supply and tends to weaken the currency.", 3: "Lower rates reduce the return on the currency and tend to push it down.", 4: "More investment abroad means residents sell the currency." },
       why: "Higher rates attract capital, and buying the currency adds to demand for it: both support its value.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g2a-13", o: "g2a", type: "mc", marks: 2, diff: 2,
@@ -313,7 +313,7 @@
       answer: 0,
       wrong: { 1: "Higher inflation erodes the pound's purchasing power, so it is expected to weaken.", 2: "Nominal rates add inflation to the real rate, so they differ.", 3: "The dollar has the lower inflation, so the lower nominal rate, and is expected to strengthen." },
       why: "By Fisher, the pound's nominal rate is about 6.6% against the dollar's 3.5%. By PPP, the higher-inflation pound weakens.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g2a-14", o: "g2a", type: "mc", marks: 2, diff: 2,
@@ -327,7 +327,7 @@
       answer: 3,
       wrong: { 0: "Forward rates are set by banks and the market, not by law.", 1: "IRP uses interest rates and needs no view of inflation.", 2: "Trade balances do not set forward rates." },
       why: "If a forward rate gave a risk-free gain, dealers would borrow, convert, invest and sell forward until the gain vanished.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g2a-15", o: "g2a", type: "mc", marks: 2, diff: 3,
@@ -341,7 +341,7 @@
       answer: 1,
       wrong: { 0: "The margin is the bid-offer spread; the discount comes from interest rates.", 2: "The forward is an unbiased forecast in theory, not a certain outcome.", 3: "A forward discount means the euro has the higher interest rate." },
       why: "The forward discount comes from the interest difference (IRP). With four-way equivalence, the same difference predicts the expected change in spot, so the forward is an unbiased forecast, not a guarantee.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // g2b: forecasting with PPP and IRP
     {
@@ -354,7 +354,7 @@
         "S1 = 1.235294, or €1.2353 = $1."
       ],
       why: "The euro has the higher inflation, so more euros are needed per $1 in a year: it is expected to weaken.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g2b-02", o: "g2b", type: "mc", marks: 2, diff: 2,
@@ -363,7 +363,7 @@
       answer: 3,
       wrong: { 0: "This is the forecast for one year only.", 1: "This adds the 7% difference twice instead of applying the ratio twice.", 2: "This puts the dollar's inflation on top, so the peso wrongly strengthens." },
       why: "S2 = 8.4000 x (1.09 ÷ 1.02)^2 = 9.5925 pesos per $1: the ratio is applied once for each year.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g2b-03", o: "g2b", type: "num", marks: 2, diff: 1,
@@ -375,7 +375,7 @@
         "F0 = €1.1281 = $1."
       ],
       why: "The dollar has the higher interest rate, so it trades at a forward discount: fewer euros per $1 forward than at spot.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g2b-04", o: "g2b", type: "mc", marks: 2, diff: 2,
@@ -384,7 +384,7 @@
       answer: 0,
       wrong: { 1: "This uses the annual rates without halving them for six months.", 2: "This puts the dollar rate on top, after halving.", 3: "This puts the dollar rate on top and uses annual rates." },
       why: "Six-month rates are 3% and 1%: F0 = 1.5000 x 1.03 ÷ 1.01 = 1.5297 francs per $1.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g2b-05", o: "g2b", type: "mc", marks: 2, diff: 1,
@@ -398,7 +398,7 @@
       answer: 2,
       wrong: { 0: "The dinar has the lower inflation, so it gains value, not loses it.", 1: "Different inflation rates mean the rate is expected to change.", 3: "The dollar has the higher inflation, so it is expected to weaken." },
       why: "S1 = 4.0000 x 1.03 ÷ 1.06 = 3.8868: fewer dinars per $1, so the lower-inflation dinar strengthens.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g2b-06", o: "g2b", type: "num", marks: 2, diff: 2,
@@ -410,7 +410,7 @@
         "hc = 6.08%."
       ],
       why: "Rearranging the PPP formula gives the implied inflation; adding the 4% rise in the rate to 2% (6%) is only an approximation.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g2b-07", o: "g2b", type: "mc", marks: 2, diff: 3,
@@ -419,7 +419,7 @@
       answer: 2,
       wrong: { 0: "This subtracts the 2% forward discount from 4%, an approximation.", 1: "This divides spot by forward, inverting the formula.", 3: "This takes the discount as a share of the forward rate (2.04%) and subtracts it from 4%." },
       why: "(1 + ic) = F0 ÷ S0 x (1 + ib) = 1.3720 ÷ 1.4000 x 1.04 = 1.0192, so the franc rate is 1.92%.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g2b-08", o: "g2b", type: "num", marks: 2, diff: 2,
@@ -431,7 +431,7 @@
         "F0 = 3.2317 dinars = $1."
       ],
       why: "IRP uses the interest rates for the forward period, so annual rates are divided by four for three months.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g2b-09", o: "g2b", type: "num", marks: 2, diff: 3,
@@ -442,7 +442,7 @@
         "Dollar cash flow = €500,000 ÷ 1.299577 = $384,763."
       ],
       why: "Forecast the year's spot rate with PPP, applying the inflation ratio once a year, then divide the euro flow by the euros-per-dollar rate.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g2b-10", o: "g2b", type: "mc", marks: 2, diff: 2,
@@ -451,7 +451,7 @@
       answer: 0,
       wrong: { 1: "This adds the 4% difference three times instead of compounding the ratio.", 2: "This puts the dollar's inflation on top, so the rand wrongly strengthens.", 3: "This is the forecast for two years, not three." },
       why: "S3 = 15.0000 x (1.07 ÷ 1.03)^3 = 16.8163 rand per $1.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g2b-11", o: "g2b", type: "match", marks: 2, diff: 2,
@@ -465,7 +465,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Higher euro rates give more euros per $1 forward. Higher dollar inflation weakens the dollar, so fewer euros per $1. Period rates are used. Fewer euros per $1 forward means the dollar is at a forward discount.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g2b-12", o: "g2b", type: "mc", marks: 2, diff: 2,
@@ -474,7 +474,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: nine months is three-quarters of a year.", 1: "Statement 1 is also correct: the ratio compounds once a year.", 3: "Both statements describe the methods correctly." },
       why: "PPP forecasts compound year by year; IRP uses the interest rate for the period of the forward, here 9/12 of the annual rate (simple interest, as usual for short periods).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g2b-13", o: "g2b", type: "num", marks: 2, diff: 2,
@@ -485,7 +485,7 @@
         "F0 = 7.6522 pesos = $1."
       ],
       why: "The peso has the higher interest rate, so more pesos are given per $1 forward: the peso trades at a forward discount.",
-      rev: []
+      rev: ["fact"]
     },
     {
       id: "g2b-14", o: "g2b", type: "mc", marks: 2, diff: 2,
@@ -499,7 +499,7 @@
       answer: 3,
       wrong: { 0: "Errors in forecast inflation carry straight into the forecast rate, so this is a limitation.", 1: "Rates often depart from PPP for years, so this is a limitation.", 2: "Intervention can stop rates following inflation, so this is a limitation." },
       why: "Starting from today's known spot rate is a strength, not a weakness; the limitations are uncertain inflation and the many forces that push rates away from PPP.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g2b-15", o: "g2b", type: "mc", marks: 2, diff: 3,
@@ -508,7 +508,7 @@
       answer: 1,
       wrong: { 0: "This treats the dollar as the base currency, but the quote is dollars per one pound, so the pound is the base.", 2: "This adds the 2% inflation difference to the rate, moving it the wrong way.", 3: "This applies the pound's inflation only, ignoring dollar inflation." },
       why: "Here the pound is the base b and the dollar the counter c: S1 = 1.3000 x 1.02 ÷ 1.04 = 1.2750. The higher-inflation pound buys fewer dollars.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // g2c: the term structure and yield curves
     {
@@ -518,7 +518,7 @@
       answer: 0,
       wrong: { 1: "The capital market line relates the return on portfolios to their total risk.", 2: "The security market line relates the return on a security to its beta.", 3: "The efficient frontier shows the best portfolios for each level of risk." },
       why: "The yield curve shows the term structure of interest rates: yields on similar debt for different maturities.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g2c-02", o: "g2c", type: "mc", marks: 2, diff: 2,
@@ -527,7 +527,7 @@
       answer: 2,
       wrong: { 0: "Market segmentation explains the curve by separate investor groups in each maturity range.", 1: "Expectations theory explains the curve by expected future short-term rates.", 3: "Interest rate parity links forward exchange rates to interest rates, not the yield curve." },
       why: "Liquidity preference theory says investors need a premium to give up liquidity for longer, giving the normal upward slope.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g2c-03", o: "g2c", type: "mc", marks: 2, diff: 2,
@@ -541,7 +541,7 @@
       answer: 0,
       wrong: { 1: "Expected rises would push long yields above short ones.", 2: "A liquidity premium would make long yields higher, not lower.", 3: "Scarce long-term debt would be a market segmentation explanation, not expectations theory." },
       why: "An inverted curve under expectations theory means long yields average expected future short rates, which are expected to be lower than today's.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g2c-04", o: "g2c", type: "match", marks: 2, diff: 2,
@@ -554,7 +554,7 @@
       cols: ["Expectations theory", "Liquidity preference theory", "Market segmentation theory"],
       answer: [2, 0, 1],
       why: "Separate investor groups in each maturity range is segmentation; expected future short rates is expectations theory; a premium for longer lending is liquidity preference.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g2c-05", o: "g2c", type: "mc", marks: 2, diff: 2,
@@ -563,7 +563,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: heavy demand in one segment lowers its yield, giving a kink.", 1: "Statement 1 is also correct: the liquidity premium gives the upward slope.", 3: "Both statements are correct." },
       why: "A liquidity premium raises long yields, giving the normal slope. If supply and demand are set separately in each segment, one segment can be out of line with its neighbours.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g2c-06", o: "g2c", type: "mr", marks: 2, diff: 2,
@@ -578,7 +578,7 @@
       answer: [0, 1],
       wrong: { 2: "A stronger liquidity premium would steepen the normal slope, not invert it.", 3: "An inverted curve points to expected falls, and nothing is certain.", 4: "Expected higher inflation would push long yields up, steepening the curve." },
       why: "An inverted curve means long yields are below short yields, so long-term fixed debt costs less now, and expectations theory reads it as a forecast of falling short-term rates.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g2c-07", o: "g2c", type: "mc", marks: 2, diff: 1,
@@ -587,7 +587,7 @@
       answer: 1,
       wrong: { 0: "Long yields depend more on expected future rates, inflation and bond supply.", 2: "The very long end is the part least tied to today's policy rate.", 3: "The policy rate is the anchor for short-term market rates." },
       why: "The policy rate sets the cost of overnight and short-term money, so it anchors the short end of the curve.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g2c-08", o: "g2c", type: "mc", marks: 2, diff: 3,
@@ -601,7 +601,7 @@
       answer: 3,
       wrong: { 0: "Floating-rate debt would cost more as the expected rises happen.", 1: "Rolling over short-term debt would pay the higher future rates.", 2: "Waiting would mean borrowing after rates have risen." },
       why: "If short rates are expected to rise, fixing the rate now locks in today's ten-year yield and protects against the rises.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g2c-09", o: "g2c", type: "match", marks: 2, diff: 2,
@@ -615,7 +615,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Government debt is the usual benchmark. Inverted means short yields are higher. With no expected change, expectations theory gives a flat curve. Segmentation says investors keep to their own maturity ranges.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g2c-10", o: "g2c", type: "mc", marks: 2, diff: 2,
@@ -629,7 +629,7 @@
       answer: 0,
       wrong: { 1: "Buying bonds raises their prices, which lowers their yields.", 2: "Buying long bonds acts on long yields; it does not directly lift short yields.", 3: "Supply and demand in each segment also affect yields." },
       why: "Extra demand raises the price of long-dated bonds and so lowers their yield, which flattens a rising curve.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g2c-11", o: "g2c", type: "mc", marks: 2, diff: 2,
@@ -638,7 +638,7 @@
       answer: 3,
       wrong: { 0: "Expectations theory explains the curve by expected future short rates.", 1: "Liquidity preference explains the upward slope.", 2: "Market segmentation explains the curve by separate investor groups." },
       why: "Purchasing power parity explains exchange rate movements through inflation, not the term structure of interest rates.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g2c-12", o: "g2c", type: "mc", marks: 2, diff: 3,
@@ -652,7 +652,7 @@
       answer: 1,
       wrong: { 0: "With a liquidity premium, unchanged rates would give a rising curve, not a flat one.", 2: "Expected rises plus a premium would give a rising curve.", 3: "Sharp expected rises would give a steeply rising curve." },
       why: "Long yields include a premium for liquidity. For the curve to be flat, expected future short rates must be a little lower than today's, cancelling the premium.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g2c-13", o: "g2c", type: "mr", marks: 2, diff: 2,
@@ -667,7 +667,7 @@
       answer: [0, 2],
       wrong: { 1: "A credit rating is set by an agency; the curve is for government debt.", 3: "The cost of equity comes from models such as CAPM, not the yield curve.", 4: "Forward exchange rates come from interest rate parity, not the yield curve itself." },
       why: "The curve shows benchmark yields by term, a guide to the cost of debt of each length, and its shape hints at expected rate changes, which helps choose fixed or floating debt.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g2c-14", o: "g2c", type: "mc", marks: 2, diff: 2,
@@ -681,7 +681,7 @@
       answer: 2,
       wrong: { 0: "Segmentation means demand in one segment has little effect on others.", 1: "Extra demand raises bond prices, so yields fall, not rise.", 3: "The theory says segments move separately, not together." },
       why: "In a segmented market, demand from long-term investors sets long yields: more demand raises prices and lowers yields at the long end only.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "g2c-15", o: "g2c", type: "mc", marks: 2, diff: 1,
@@ -690,7 +690,7 @@
       answer: 2,
       wrong: { 0: "A downward slope is an inverted curve, which is unusual.", 1: "A flat curve is a passing state, not the normal shape.", 3: "A dip and rise is an occasional kink, not the normal shape." },
       why: "Normally longer-term debt pays higher yields, mainly because of the liquidity premium, so the curve slopes upwards.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [
@@ -708,7 +708,7 @@
             "S1 = 5.1961 dinars = $1."
           ],
           why: "The dinar has the higher inflation, so PPP expects more dinars per $1 in a year.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-g2-01-2", type: "mc", marks: 2, diff: 2,
@@ -717,7 +717,7 @@
           answer: 1,
           wrong: { 0: "This puts the dollar rate on top of the ratio.", 2: "This adds the 4% difference to spot instead of using the ratio.", 3: "This applies the dinar interest rate only, ignoring the dollar rate." },
           why: "F0 = 5.0000 x 1.07 ÷ 1.03 = 5.1942 dinars per $1.",
-          rev: []
+          rev: ["fact"]
         },
         {
           id: "mtq-g2-01-3", type: "num", marks: 2, diff: 3,
@@ -728,7 +728,7 @@
             "Dollar cash flow = 2,600,000 ÷ 5.605536 = $463,827."
           ],
           why: "Apply the inflation ratio once a year to forecast the year 2 rate, then divide the dinar flow by it.",
-          rev: []
+          rev: ["fact"]
         },
         {
           id: "mtq-g2-01-4", type: "match", marks: 2, diff: 2,
@@ -742,7 +742,7 @@
           cols: ["True", "False"],
           answer: [0, 0, 1, 0],
           why: "The dinar rate is 7% against 3%. More dinars per $1 forward is a dinar discount. The higher-inflation dinar is expected to weaken. Four-way equivalence sets the forward rate equal to the expected future spot rate.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-g2-01-5", type: "mc", marks: 2, diff: 2,
@@ -756,10 +756,10 @@
           answer: 1,
           wrong: { 0: "A bigger liquidity premium would steepen a rising curve, not invert it.", 2: "The yield curve concerns interest rates over time, not this exchange rate.", 3: "An inverted curve means long-term yields are below short-term yields." },
           why: "Under expectations theory, long yields below short yields mean short-term rates are expected to fall.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["fact"]
     }
   ]
 };
