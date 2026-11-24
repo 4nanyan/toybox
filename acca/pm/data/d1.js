@@ -442,12 +442,12 @@
     // d1a: budgets in the performance hierarchy, and their information
     {
       id: "d1a-01", o: "d1a", type: "mc", marks: 2, diff: 1,
-      stem: "Palworth Co's annual budget turns the next year of its five-year strategy into a plan in money for each department, set by middle managers. In the performance hierarchy, which level of planning is this?",
+      stem: "Palworth Co's annual budget turns the next year of its five-year strategy into a plan in money for each department. In the performance hierarchy, which level of planning is this?",
       options: ["Strategic planning", "Mission setting", "Operational planning", "Tactical planning"],
       answer: 3,
       wrong: { 0: "Strategic plans set long-term aims for the whole organisation; the budget carries out the next year of them.", 1: "The mission states purpose; it contains no figures for a year.", 2: "Operational plans are day-to-day targets for front-line staff, which the budget's detail feeds into; a year's departmental plan in money is above that level." },
       why: "The budget translates the strategy into a quantified plan for the coming year, which is tactical planning. Its detail is then used to set operational targets.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1a-02", o: "d1a", type: "match", marks: 2, diff: 1,
@@ -460,7 +460,7 @@
       cols: ["Strategic", "Tactical", "Operational"],
       answer: [0, 1, 2],
       why: "A long-term aim for the whole business is strategic; a one-year budget for a department is tactical; a weekly target for one line is operational.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1a-03", o: "d1a", type: "mr", marks: 2, diff: 1,
@@ -475,7 +475,7 @@
       answer: [1, 3],
       wrong: { 0: "The company's own records are an internal source.", 2: "The order book is kept inside the organisation, so it is internal.", 4: "The organisation's own managers are an internal source of knowledge." },
       why: "External information comes from outside the organisation, such as industry forecasts and economic data. Records, order books and managers' views are internal.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1a-04", o: "d1a", type: "mc", marks: 2, diff: 2,
@@ -489,7 +489,7 @@
       answer: 0,
       wrong: { 1: "An operational plan should support the budget and strategy; this one works against the strategy.", 2: "Budgets should be set to carry out the strategy, not the other way round.", 3: "The problem is its direction, not its level of detail." },
       why: "Each level of the hierarchy should support the level above. A budget that slows delivery cuts cost but works against a strategy built on speed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1a-05", o: "d1a", type: "match", marks: 2, diff: 2,
@@ -503,7 +503,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 0],
       why: "Outside information is often harder to verify than the firm's own records. Past data needs adjusting for known changes, information must be worth its cost, and managers' knowledge is an internal source.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1a-06", o: "d1a", type: "mc", marks: 2, diff: 1,
@@ -517,7 +517,7 @@
       answer: 1,
       wrong: { 0: "That is the strategic plan; the budget covers a shorter period.", 2: "Operational targets remain; they are drawn from the budget.", 3: "Who prepares the budget does not explain its link between levels." },
       why: "The budget quantifies the next year of the strategy, and its detail gives operational targets, so it sits between the two.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1a-07", o: "d1a", type: "mr", marks: 2, diff: 2,
@@ -532,7 +532,7 @@
       answer: [0, 2],
       wrong: { 1: "The mission is set at the top of the hierarchy, above the budget.", 3: "Management accounts are still needed to compare actual results with budget.", 4: "Recording transactions is the job of the accounting system, not the budget." },
       why: "Budgets plan, co-ordinate, communicate, authorise, motivate, control and evaluate. Co-ordination and authorisation are two of these purposes.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1a-08", o: "d1a", type: "mc", marks: 2, diff: 2,
@@ -541,7 +541,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: operational targets should come from the budget so that every level pulls the same way.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: a budget not drawn from the strategy can be met while the strategy fails." },
       why: "Budgets must be derived from the strategy, or meeting them proves little. Operational targets in turn come from the budget.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1a-09", o: "d1a", type: "mc", marks: 2, diff: 2,
@@ -555,7 +555,7 @@
       answer: 0,
       wrong: { 1: "Petrol mower sales show a different product's demand, which may be falling.", 2: "Capacity limits what can be made, not what customers will buy.", 3: "A past budget for all products says little about a new range." },
       why: "With no history for the product, external market research is the best guide to demand; internal records for other products are less relevant.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1a-10", o: "d1a", type: "mc", marks: 2, diff: 1,
@@ -569,7 +569,7 @@
       answer: 3,
       wrong: { 0: "Motivation is one of the purposes of a budget.", 1: "Budgets communicate the plan through the organisation.", 2: "Actual results are compared with budget to evaluate managers." },
       why: "A budget is an internal planning and control tool. Results are reported to shareholders in the financial statements, not in the budget.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1a-11", o: "d1a", type: "mc", marks: 2, diff: 2,
@@ -583,7 +583,7 @@
       answer: 0,
       wrong: { 1: "Restating the aim does not turn it into a plan for the year.", 2: "A daily reading by an operator is an operational control.", 3: "Brand spending does not carry the emissions aim into the plan." },
       why: "A tactical plan sets out what must be achieved this year towards the strategy; a site-level energy target for the year does that.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1a-12", o: "d1a", type: "match", marks: 2, diff: 2,
@@ -597,7 +597,7 @@
       cols: ["Internal", "External"],
       answer: [1, 0, 1, 0],
       why: "Price lists and government statistics come from outside the organisation. Time records and maintenance logs are the organisation's own.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1a-13", o: "d1a", type: "mc", marks: 2, diff: 3,
@@ -611,7 +611,7 @@
       answer: 3,
       wrong: { 0: "Internal data is often the most reliable source; it just needs updating here.", 1: "Internal data is still useful once adjusted for the known changes.", 2: "The strategic plan does not set unit material costs." },
       why: "Past data is a starting point, but it must be adjusted for known changes in prices and methods, or the budget will be wrong.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1a-14", o: "d1a", type: "mc", marks: 2, diff: 2,
@@ -625,7 +625,7 @@
       answer: 0,
       wrong: { 1: "Authorisation does not pull against another purpose here.", 2: "Comparing actual with budget is the normal control use.", 3: "Co-ordination is a purpose that sits easily with planning." },
       why: "A motivating target is usually set above what is expected, while planning needs the most likely figure, so one budget cannot serve both well.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // d1b: choosing a budgeting system
     {
@@ -635,7 +635,7 @@
       answer: 2,
       wrong: { 0: "Incremental budgeting starts from last period's figures.", 1: "Rolling budgeting adds a new period as each ends; it does not start from nil.", 3: "Activity-based budgeting budgets by cost driver but need not start from nil." },
       why: "Zero-based budgeting assumes no activity has a right to funds: each is described in a decision package, justified and ranked before it is funded.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1b-02", o: "d1b", type: "mc", marks: 2, diff: 2,
@@ -644,7 +644,7 @@
       answer: 1,
       wrong: { 0: "Incremental budgeting would cut across the board without asking which services give most value.", 2: "Flexing adjusts for activity levels; it does not rank services.", 3: "A rolling budget keeps plans current but does not question what should be funded." },
       why: "Zero-based budgeting makes every service justify its cost and ranks them, so limited funds go to the activities that give most value. It suits discretionary public spending.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1b-03", o: "d1b", type: "mc", marks: 2, diff: 2,
@@ -653,7 +653,7 @@
       answer: 2,
       wrong: { 0: "Building on last year does not keep the plan up to date during the year.", 1: "A fixed annual budget is what is already going out of date.", 3: "Who sets the budget does not solve its going out of date." },
       why: "A rolling budget is updated each period and always looks a full year ahead, so plans stay realistic in a fast-changing market.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1b-04", o: "d1b", type: "match", marks: 2, diff: 2,
@@ -667,7 +667,7 @@
       cols: ["Incremental", "Zero-based", "Activity-based", "Rolling"],
       answer: [0, 1, 2, 3],
       why: "Stable, well-known costs suit incremental budgets; unreviewed discretionary spend suits zero-based; activity-driven overheads suit activity-based; rapid change suits rolling budgets.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1b-05", o: "d1b", type: "mc", marks: 2, diff: 2,
@@ -681,7 +681,7 @@
       answer: 2,
       wrong: { 0: "Comparing actual with budget after the event is feedback control.", 1: "Using past variances to set the next budget is still feedback.", 3: "Investigating a variance already incurred is feedback control." },
       why: "Feed-forward control compares the forecast outcome with the target before it happens and acts to prevent the gap.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1b-06", o: "d1b", type: "mr", marks: 2, diff: 2,
@@ -696,7 +696,7 @@
       answer: [0, 3],
       wrong: { 1: "Local knowledge is an argument for involving budget holders.", 2: "Experienced managers in a decentralised firm suit participation.", 4: "Ownership comes from participation, not from an imposed budget." },
       why: "An imposed budget is quick and keeps control at the top, which suits a crisis, and avoids relying on managers who lack budgeting skills.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1b-07", o: "d1b", type: "mc", marks: 2, diff: 1,
@@ -705,7 +705,7 @@
       answer: 3,
       wrong: { 0: "A cost pool groups overheads by activity in activity-based costing.", 1: "A budget manual sets out procedures for the whole budget process.", 2: "A functional budget covers one function, such as production." },
       why: "Decision packages describe each activity and its alternatives so they can be ranked and funded in order.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1b-08", o: "d1b", type: "mc", marks: 2, diff: 3,
@@ -719,7 +719,7 @@
       answer: 0,
       wrong: { 1: "An incremental figure keeps the weak link between overhead and its causes.", 2: "Sales revenue is no better a driver of set-ups and checks than labour.", 3: "Who sets the budget does not fix how overheads are estimated." },
       why: "Activity-based budgeting links overheads to their drivers (set-ups, inspections, moves), which suits large, varied overheads that do not follow labour cost.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1b-09", o: "d1b", type: "mc", marks: 2, diff: 2,
@@ -728,7 +728,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: stable, well-understood costs can be budgeted incrementally at low cost.", 1: "Statement 1 is also correct: discretionary costs can be cut or changed, so challenging them pays.", 3: "Both statements are correct." },
       why: "Zero-based budgeting adds value where spend can be varied, such as marketing or training. Incremental budgets are quick and adequate where nothing much changes.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1b-10", o: "d1b", type: "match", marks: 2, diff: 2,
@@ -742,7 +742,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Bottom-up budgets start with budget holders. Rolling budgets are updated each period. Feed-forward uses forecasts. Zero-based budgeting assumes nothing about past spending.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1b-11", o: "d1b", type: "mc", marks: 2, diff: 2,
@@ -756,7 +756,7 @@
       answer: 1,
       wrong: { 0: "He lacks the time to do this every year for all departments.", 2: "A flat cut does not question whether each activity is needed.", 3: "A rolling budget keeps plans current but does not challenge each activity." },
       why: "A common way to get zero-based budgeting's challenge without its yearly cost is to review areas in rotation and budget incrementally in between.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1b-12", o: "d1b", type: "mc", marks: 2, diff: 2,
@@ -770,7 +770,7 @@
       answer: 2,
       wrong: { 0: "Marketing is discretionary spend, a classic area for zero-based budgeting.", 1: "A charity's grants are discretionary and suit ranking.", 3: "Head office administration is a support cost well suited to zero-based review." },
       why: "Direct material cost is set by output and the product specification, so there is little to justify from nil. Zero-based budgeting adds most to discretionary costs.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1b-13", o: "d1b", type: "mr", marks: 2, diff: 2,
@@ -785,7 +785,7 @@
       answer: [0, 3],
       wrong: { 1: "A stable business gains little from updating its budget each period.", 2: "Small fixed overheads say nothing for or against a rolling budget.", 4: "Challenging each department's existence points to zero-based budgeting." },
       why: "Rolling budgets suit uncertainty: when prices move often and the annual plan goes stale, updating each period keeps budgets realistic.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1b-14", o: "d1b", type: "mc", marks: 2, diff: 3,
@@ -799,7 +799,7 @@
       answer: 2,
       wrong: { 0: "Imposing the budget wastes managers' knowledge and lowers commitment.", 1: "Accepting drafts as submitted risks slack and missing the group target.", 3: "Last year's figures use neither managers' knowledge nor the new target." },
       why: "A negotiated approach combines the two: the board sets the overall target and managers build the detail from their knowledge, then the two are reconciled.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // d1c: uses and problems of each type of budget
     {
@@ -814,7 +814,7 @@
       answer: 3,
       wrong: { 0: "A fixed budget includes fixed costs; the issue is variable costs set for the wrong volume.", 1: "Timing is not the weakness; the activity level is.", 2: "A fixed budget can show favourable variances, but they may be due only to lower output." },
       why: "Variable costs in a fixed budget are set for the planned output, so if output differs, cost variances mix the effect of volume with that of control.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1c-02", o: "d1c", type: "mr", marks: 2, diff: 2,
@@ -829,7 +829,7 @@
       answer: [0, 2],
       wrong: { 1: "Incremental budgeting is quick; heavy management time is a problem of zero-based budgeting.", 3: "Cost driver data is needed for activity-based budgeting.", 4: "Updating each period describes a rolling budget." },
       why: "Building on last year carries past waste and slack forward, and managers who fear a cut spend what is left at the year end.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1c-03", o: "d1c", type: "mc", marks: 2, diff: 2,
@@ -843,7 +843,7 @@
       answer: 2,
       wrong: { 0: "Preparing and ranking decision packages is time-consuming and needs skill.", 1: "Benefits that are easy to measure, often short-term, can win rankings.", 3: "Justifying an activity from nil can feel like a threat to jobs." },
       why: "Carrying forward past waste is a weakness of incremental budgeting; zero-based budgeting starts from nil precisely to avoid it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1c-04", o: "d1c", type: "match", marks: 2, diff: 2,
@@ -857,7 +857,7 @@
       cols: ["Rolling", "Zero-based", "Incremental", "Activity-based"],
       answer: [0, 1, 2, 3],
       why: "Moving targets come with rolling budgets; heavy time with zero-based; carried-forward slack with incremental; and finding drivers is the difficulty of activity-based budgets.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1c-05", o: "d1c", type: "mc", marks: 2, diff: 1,
@@ -871,7 +871,7 @@
       answer: 1,
       wrong: { 0: "These are functional budgets, which the master budget summarises.", 2: "The principal budget factor's budget is drawn up first; it is not the master budget.", 3: "The master budget comes last, after the functional budgets." },
       why: "The master budget summarises all the functional budgets in a budgeted statement of profit or loss, statement of financial position and cash budget.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1c-06", o: "d1c", type: "num", marks: 2, diff: 2,
@@ -883,7 +883,7 @@
         "Variance = $246,500 - $246,000 = $500 (adverse)."
       ],
       why: "Against the fixed budget of $225,000 the overspend looks like $21,500, but almost all of it is the extra output. Flexed, costs are only $500 over.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1c-07", o: "d1c", type: "mc", marks: 2, diff: 2,
@@ -892,7 +892,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: a fixed budget sets the plan and limits for costs that do not vary with output.", 1: "Statement 1 is also correct: flexing allows fair comparison of actual with budget.", 3: "Both statements are correct." },
       why: "Fixed budgets serve planning and authorisation; flexible budgets allow like-for-like comparison for control once actual activity is known.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1c-08", o: "d1c", type: "mc", marks: 2, diff: 2,
@@ -906,7 +906,7 @@
       answer: 2,
       wrong: { 0: "Slack is mainly a problem of participative budgets, where managers set their own targets.", 1: "Imposed budgets are usually quick to prepare.", 3: "Changing quarterly targets is a feature of rolling budgets." },
       why: "Top-down budgets can be unrealistic because they ignore the budget holder's knowledge, and staff feel little commitment to targets they had no say in.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1c-09", o: "d1c", type: "match", marks: 2, diff: 2,
@@ -920,7 +920,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "Rolling budgets always look ahead; activity-based budgets link overheads to drivers. Functional budgets come before the master budget, and bottom-up drafts must be reviewed for slack and fit with strategy.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1c-10", o: "d1c", type: "mc", marks: 2, diff: 3,
@@ -934,7 +934,7 @@
       answer: 0,
       wrong: { 1: "Starting from nil is meant to remove past inefficiencies.", 2: "Zero-based budgets do not build in automatic increases.", 3: "Absorption of overheads is a costing matter, not the ranking risk here." },
       why: "Ranking on benefits within the year favours quick wins, so research whose benefits come later may lose out, harming the business in the long run.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1c-11", o: "d1c", type: "mr", marks: 2, diff: 2,
@@ -949,7 +949,7 @@
       answer: [0, 2],
       wrong: { 1: "They take more time, because the budget is revised every period.", 3: "Targets move as the budget rolls, which is one of its problems.", 4: "Each new period needs a fresh forecast." },
       why: "Updating the budget each period keeps it realistic and keeps managers looking a full year ahead; the price is more frequent budgeting work.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1c-12", o: "d1c", type: "mc", marks: 2, diff: 2,
@@ -963,7 +963,7 @@
       answer: 0,
       wrong: { 1: "That is a flexible budget.", 2: "That is the master budget.", 3: "That is the cash budget." },
       why: "A functional budget covers one function or department; the functional budgets are then brought together in the master budget.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1c-13", o: "d1c", type: "mc", marks: 2, diff: 3,
@@ -977,7 +977,7 @@
       answer: 3,
       wrong: { 0: "With a bonus for beating it, he has every reason to set it low.", 1: "Speed is an advantage of imposed budgets, not a risk here.", 2: "A bottom-up budget uses his knowledge; that is its strength." },
       why: "When rewards depend on beating a target the manager sets, he has a motive to build in slack by understating expected sales.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1c-14", o: "d1c", type: "num", marks: 2, diff: 2,
@@ -989,7 +989,7 @@
         "Flexed profit = $168,000 - $120,000 = $48,000."
       ],
       why: "Flexing changes revenue and variable costs with volume and leaves fixed costs as budgeted. The fixed budget profit of $72,000 is not the right yardstick at 7,000 units.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // d1d: preparing flexed, incremental, rolling and activity-based budgets
     {
@@ -1005,7 +1005,7 @@
         "Total = $73,500 + $52,500 + $19,650 + $45,000 = $190,650."
       ],
       why: "Variable costs are flexed in line with output, fixed costs stay as budgeted, and the semi-variable cost is split first so only its variable part changes.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1d-02", o: "d1d", type: "mc", marks: 2, diff: 2,
@@ -1014,7 +1014,7 @@
       answer: 2,
       wrong: { 0: "This scales the 6,000-unit figure in proportion (x 0.9), flexing the fixed part as if it were variable.", 1: "This scales the 4,000-unit figure in proportion (x 1.35), treating the whole cost as variable.", 3: "This is the variable part only ($3.50 x 5,400), leaving out the $12,000 fixed part." },
       why: "Variable rate = ($33,000 - $26,000) ÷ 2,000 = $3.50; fixed = $33,000 - $21,000 = $12,000. Flexed = $12,000 + $3.50 x 5,400 = $30,900.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1d-03", o: "d1d", type: "num", marks: 2, diff: 2,
@@ -1026,7 +1026,7 @@
         "Add the new post: $234,000 + $8,000 = $242,000."
       ],
       why: "An incremental budget starts from this year's figure, removes items that will not recur, adjusts for inflation and then adds known new costs.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1d-04", o: "d1d", type: "num", marks: 2, diff: 3,
@@ -1040,7 +1040,7 @@
         "Total = $123,984 + $43,260 = $167,244."
       ],
       why: "The new quarter of a rolling budget is built from the latest actuals, adjusted for expected growth and price changes; fixed costs take the price change only.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1d-05", o: "d1d", type: "num", marks: 2, diff: 2,
@@ -1052,7 +1052,7 @@
         "Add the fixed team cost: $51,300 + $24,000 = $75,300."
       ],
       why: "Activity-based budgeting budgets each activity as its expected driver volume times the cost per driver, plus any part of the activity's cost that does not vary with the driver.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1d-06", o: "d1d", type: "mc", marks: 2, diff: 2,
@@ -1062,7 +1062,7 @@
       answer: 1,
       wrong: { 0: "This leaves out the purchasing cost of 120 orders x $45 = $5,400.", 2: "This applies the set-up rate to orders and the order rate to set-ups.", 3: "This leaves out the machining cost of 900 hours x $12 = $10,800." },
       why: "Overhead = 40 x $400 + 120 x $45 + 900 x $12 = $16,000 + $5,400 + $10,800 = $32,200.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1d-07", o: "d1d", type: "mc", marks: 2, diff: 1,
@@ -1076,7 +1076,7 @@
       answer: 3,
       wrong: { 0: "Only variable costs change in proportion to activity.", 1: "Fixed costs are part of the flexed budget's total cost.", 2: "The flexed budget shows what should have been spent; actual is compared with it." },
       why: "A fixed cost does not vary with activity, so the flexed budget keeps the original amount; any difference from actual is a spending variance.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1d-08", o: "d1d", type: "num", marks: 2, diff: 2,
@@ -1089,7 +1089,7 @@
         "Total = $28,800 + $27,000 = $55,800."
       ],
       why: "A stepped cost is flexed by the number of steps the actual activity needs, rounded up, not in proportion to units.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1d-09", o: "d1d", type: "mc", marks: 2, diff: 3,
@@ -1098,7 +1098,7 @@
       answer: 3,
       wrong: { 0: "This applies the 10% volume growth to the fixed costs as well as the variable ones.", 1: "This adds the percentages for the variable costs (x 1.14) instead of multiplying them (x 1.144).", 2: "This applies inflation only and leaves out the growth in volume." },
       why: "Variable: $120,000 x 1.10 x 1.04 = $137,280. Fixed: $60,000 x 1.04 = $62,400. Total $199,680. Volume affects only variable costs, and the changes are multiplied.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1d-10", o: "d1d", type: "match", marks: 2, diff: 2,
@@ -1112,7 +1112,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "A rolling budget drops the past quarter, adds a new one and reviews the quarters in between in the light of the latest information, so it always covers 12 months.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1d-11", o: "d1d", type: "mr", marks: 2, diff: 2,
@@ -1127,7 +1127,7 @@
       answer: [0, 2],
       wrong: { 1: "A stepped cost changes only by whole steps.", 3: "Variable costs are recalculated for the actual activity.", 4: "Fixed costs stay at the budgeted amount." },
       why: "The flexed budget shows what results should have been at the actual volume: revenue and variable costs at budgeted rates for actual units, fixed costs unchanged.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1d-12", o: "d1d", type: "mc", marks: 2, diff: 2,
@@ -1141,7 +1141,7 @@
       answer: 3,
       wrong: { 0: "Listing activities is the starting point of activity-based budgeting.", 1: "Each activity needs a cost driver to link its cost to its cause.", 2: "Driver volumes times cost per driver give the budget." },
       why: "Activity-based budgeting replaces a single volume-based absorption rate, such as labour hours, with activities and their own cost drivers.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1d-13", o: "d1d", type: "mc", marks: 2, diff: 2,
@@ -1150,7 +1150,7 @@
       answer: 1,
       wrong: { 0: "This adds the two percentages (x 1.06) instead of multiplying them.", 2: "This allows for the volume growth but not the price rise.", 3: "This allows for the price rise but not the volume growth." },
       why: "Revenue = 6,000 x 1.04 x $50 x 1.02 = 6,240 x $51 = $318,240.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1d-14", o: "d1d", type: "mc", marks: 2, diff: 1,
@@ -1164,7 +1164,7 @@
       answer: 0,
       wrong: { 1: "Fixed costs recur, so they stay in the base.", 2: "Bonuses are not a step in building the base.", 3: "A flat cut is a policy choice, not a step in building the base." },
       why: "One-off items in this year's figure would be wrongly built into next year, so they are removed before adjusting for volume and inflation.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1d-15", o: "d1d", type: "mc", marks: 2, diff: 2,
@@ -1173,7 +1173,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: a flexed budget is drawn up after the period, once the actual activity is known.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: part of a step still needs a whole extra step of cost." },
       why: "A flexed budget recalculates the flexible budget for the actual activity, so it can only be prepared once that activity is known; stepped costs take whole steps.",
-      rev: []
+      rev: ["fact"]
     },
     // d1e: beyond budgeting
     {
@@ -1188,7 +1188,7 @@
       answer: 1,
       wrong: { 0: "Beyond budgeting removes the fixed annual budget rather than adding detail to it.", 2: "Splitting the budget by product keeps the fixed annual budget.", 3: "It devolves decisions; it does not impose budgets from the centre." },
       why: "Beyond budgeting replaces the fixed annual budget with relative targets, rolling forecasts, resources on demand and devolved decision-making.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1e-02", o: "d1e", type: "mr", marks: 2, diff: 2,
@@ -1203,7 +1203,7 @@
       answer: [0, 2],
       wrong: { 1: "Beyond budgeting makes resources available on demand, not fixed a year ahead.", 3: "Rewards are based on relative performance judged after the event.", 4: "Decisions are devolved to front-line managers." },
       why: "Relative targets and rolling forecasts are two of the model's process principles, replacing fixed targets and the annual budget cycle.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1e-03", o: "d1e", type: "mc", marks: 2, diff: 2,
@@ -1217,7 +1217,7 @@
       answer: 3,
       wrong: { 0: "Fixed targets agreed in advance are what the model removes.", 1: "There is no fixed budget from head office to compare with.", 2: "Last year can be one benchmark, but performance is judged relative to peers and conditions." },
       why: "Beyond budgeting uses relative targets and judges results after the event, so a manager is rewarded for doing well against others in the same conditions.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1e-04", o: "d1e", type: "match", marks: 2, diff: 2,
@@ -1231,7 +1231,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Hope and Fraser promoted the model. Planning continues through rolling forecasts. With no fixed figure to negotiate, there is less point in slack. It needs devolved decisions.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1e-05", o: "d1e", type: "mc", marks: 2, diff: 2,
@@ -1245,7 +1245,7 @@
       answer: 0,
       wrong: { 1: "It removes fixed targets.", 2: "It replaces the annual budget round, saving time.", 3: "Performance is still measured, with KPIs and relative targets." },
       why: "The model depends on devolving decisions and trusting managers, a big change for organisations used to central control through budgets.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1e-06", o: "d1e", type: "mc", marks: 2, diff: 3,
@@ -1259,7 +1259,7 @@
       answer: 1,
       wrong: { 0: "Nothing suggests its staff lack ability; clinical staff often run their own areas.", 2: "It can benchmark against other hospitals.", 3: "Rolling forecasts can be prepared by any organisation." },
       why: "Beyond budgeting gives resources on demand, but a public body funded by a fixed grant must set and keep to an approved budget, which limits how far the model can go.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1e-07", o: "d1e", type: "mc", marks: 2, diff: 1,
@@ -1268,7 +1268,7 @@
       answer: 0,
       wrong: { 1: "Zero-based budgeting still fixes allocations in the budget round.", 2: "Incremental funding builds on last year's allocation.", 3: "Feedback control compares actual with plan after the event." },
       why: "Resources on demand is one of the model's process principles: funds are released when needed and justified, not locked in a year ahead.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1e-08", o: "d1e", type: "mc", marks: 2, diff: 2,
@@ -1277,7 +1277,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: performance is measured with KPIs and relative targets.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: keeping forecasts apart from targets keeps them honest." },
       why: "If a forecast became a target, managers would game it as they game budgets, so the model keeps forecasting separate from targets and rewards.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1e-09", o: "d1e", type: "mr", marks: 2, diff: 2,
@@ -1292,7 +1292,7 @@
       answer: [0, 2],
       wrong: { 1: "The model drops fixed targets.", 3: "It devolves control to front-line managers.", 4: "It needs good, timely information to run rolling forecasts and relative measures." },
       why: "With devolved decisions and rolling forecasts, managers can react quickly, and with no fixed annual figure to argue over, the budget round is shorter.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1e-10", o: "d1e", type: "mc", marks: 2, diff: 2,
@@ -1306,7 +1306,7 @@
       answer: 3,
       wrong: { 0: "Resources on demand concerns how funds are allocated, not how stores are rewarded.", 1: "Dynamic co-ordination concerns linking units across the firm, not bonuses.", 2: "Ranking stores is not a forecast." },
       why: "Ranking stores against each other and paying on their position rewards relative performance, judged after the event.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1e-11", o: "d1e", type: "mc", marks: 2, diff: 2,
@@ -1320,7 +1320,7 @@
       answer: 2,
       wrong: { 0: "Expert team leaders in a decentralised firm suit devolved decisions.", 1: "Comparable stores make relative targets easy.", 3: "A fast-changing market is where fixed budgets fail most." },
       why: "Beyond budgeting gains most where change is fast and decisions can be devolved; a stable, centrally run business has less to gain and more culture to change.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1e-12", o: "d1e", type: "match", marks: 2, diff: 3,
@@ -1334,7 +1334,7 @@
       cols: ["Leadership principle", "Process principle"],
       answer: [0, 1, 0, 1],
       why: "Leadership principles concern culture: devolved decisions, values and trust. Process principles replace budget processes: relative targets, rewards, forecasts and resources on demand.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1e-13", o: "d1e", type: "mc", marks: 2, diff: 2,
@@ -1348,7 +1348,7 @@
       answer: 0,
       wrong: { 1: "Relative targets change how performance is judged, not when she can act.", 2: "Rewards after the event do not release funds for the opportunity.", 3: "Benchmarking measures results; it does not give her authority to act." },
       why: "Devolving decisions and providing resources when a good case arises let managers act on opportunities without waiting for the next budget round.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1e-14", o: "d1e", type: "mc", marks: 2, diff: 3,
@@ -1362,7 +1362,7 @@
       answer: 2,
       wrong: { 0: "Imposing targets is not beyond budgeting, which devolves decisions.", 1: "Longer fixed targets would still be negotiated and gamed.", 3: "The model keeps rewards, based on relative performance." },
       why: "Arguing for a low target pays only when results are judged against a fixed number agreed in advance; relative targets judged afterwards remove the gain.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // d1f: how hard to set targets, and participation
     {
@@ -1377,7 +1377,7 @@
       answer: 2,
       wrong: { 0: "An easy target asks for little effort and builds in slack.", 1: "A target seen as unreachable tends to demotivate.", 3: "Without a target there is nothing to aim at or measure against." },
       why: "Performance tends to rise as targets get harder, up to the point where they stop being seen as attainable; beyond it, effort falls away.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1f-02", o: "d1f", type: "mr", marks: 2, diff: 2,
@@ -1392,7 +1392,7 @@
       answer: [0, 2],
       wrong: { 1: "Participation takes longer, because budgets are drafted and negotiated.", 3: "Participation tends to invite slack rather than remove it.", 4: "Managers' targets may not match the strategy unless senior managers review them." },
       why: "Involving budget holders brings in local knowledge and builds ownership, which tends to raise commitment and morale.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1f-03", o: "d1f", type: "mc", marks: 2, diff: 2,
@@ -1401,7 +1401,7 @@
       answer: 3,
       wrong: { 0: "Real participation means managers' views shape the budget.", 1: "Feed-forward control compares forecasts with targets.", 2: "Zero-based budgeting is about justifying each activity from nil." },
       why: "Appearing to involve managers while ignoring their input is pseudo-participation, which tends to demotivate more than an openly imposed budget.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1f-04", o: "d1f", type: "mc", marks: 2, diff: 2,
@@ -1410,7 +1410,7 @@
       answer: 1,
       wrong: { 0: "The aspirations budget is the harder one, used to motivate.", 2: "A flexed budget is adjusted for actual activity after the event.", 3: "Zero-based describes how a budget is built, not its purpose." },
       why: "The expectations budget shows the most likely results, which planning and cash management need; the aspirations budget is the stretch target.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1f-05", o: "d1f", type: "match", marks: 2, diff: 2,
@@ -1424,7 +1424,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "Impossible targets demotivate and easy ones ask little. Results peak at a hard but attainable level, and cash planning needs expected figures, not stretch ones.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1f-06", o: "d1f", type: "mc", marks: 2, diff: 2,
@@ -1438,7 +1438,7 @@
       answer: 0,
       wrong: { 1: "Ownership is a benefit of participation.", 2: "Participation uses local knowledge.", 3: "Participation takes longer, not less time." },
       why: "Managers who set their own targets, especially when rewards depend on them, have a motive to overstate costs or understate revenue.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1f-07", o: "d1f", type: "mc", marks: 2, diff: 3,
@@ -1452,7 +1452,7 @@
       answer: 3,
       wrong: { 0: "Participation is slow and relies on managers who are new to their roles.", 1: "Accepting proposals as made does not ensure the cuts the crisis needs.", 2: "This year's spending is what has created the crisis." },
       why: "In a crisis with inexperienced managers, an imposed budget is quicker and lets senior management make the cuts needed; participation can follow later.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1f-08", o: "d1f", type: "mc", marks: 2, diff: 2,
@@ -1461,7 +1461,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: participation adds most where budget holders know more than senior managers.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: decentralised firms already devolve decisions, so participation fits." },
       why: "Participation gains from managers' knowledge and fits a culture where they already have authority; it adds little where they know little.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1f-09", o: "d1f", type: "mr", marks: 2, diff: 2,
@@ -1476,7 +1476,7 @@
       answer: [0, 2],
       wrong: { 1: "Rewarding only the beating of a self-set budget increases the motive for slack.", 3: "Without comparison, slack would go unnoticed.", 4: "Accepting proposals unchallenged lets slack through." },
       why: "Checking proposals against benchmarks and challenging them in review limits slack while keeping the benefits of participation.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1f-10", o: "d1f", type: "mc", marks: 2, diff: 2,
@@ -1490,7 +1490,7 @@
       answer: 1,
       wrong: { 0: "A target this far above the market is unlikely to be met or accepted.", 2: "The teams did not set it, so they cannot build slack into it.", 3: "Planning cash on a target far above expectation would overstate receipts." },
       why: "Beyond the point where a target seems attainable, it stops motivating; teams may give up or look for ways to manipulate results.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1f-11", o: "d1f", type: "match", marks: 2, diff: 2,
@@ -1504,7 +1504,7 @@
       cols: ["Benefit", "Problem"],
       answer: [0, 1, 1, 0],
       why: "Participation improves communication and morale, but takes time and may produce targets that do not match the strategy unless reviewed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1f-12", o: "d1f", type: "mc", marks: 2, diff: 3,
@@ -1518,7 +1518,7 @@
       answer: 0,
       wrong: { 1: "A bigger reward for beating the budget strengthens the motive to pad it.", 2: "Imposing the budget removes slack but loses his knowledge and commitment.", 3: "Counting lines under budget still rewards padding them." },
       why: "If a manager is also rewarded for forecasting accurately, padding the budget costs him as well as helping him, so the motive for slack falls.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1f-13", o: "d1f", type: "mc", marks: 2, diff: 1,
@@ -1532,7 +1532,7 @@
       answer: 1,
       wrong: { 0: "Equal budgets have nothing to do with aligned goals.", 2: "Imposed budgets may or may not bring goal congruence.", 3: "Results matching budget does not show that goals are aligned." },
       why: "Goal congruence exists when the targets and rewards that drive managers lead them to act in the organisation's best interests.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1f-14", o: "d1f", type: "mc", marks: 2, diff: 2,
@@ -1546,7 +1546,7 @@
       answer: 3,
       wrong: { 0: "A lack of skill undermines the value of managers' drafts.", 1: "Ignoring their views is pseudo-participation, which demotivates.", 2: "Easy targets built in for bonuses are budgetary slack." },
       why: "Managers' local knowledge is the main reason participation can help; the other three are ways it can go wrong.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // d1g: changing a budgeting system; budgeting in uncertainty
     {
@@ -1562,7 +1562,7 @@
       answer: [0, 1],
       wrong: { 2: "Any budgeting system needs information, often more than before.", 3: "A new system usually makes past budgets less comparable.", 4: "Budgets still need approval under a new system." },
       why: "A change of system meets resistance from those who may lose out and needs time, money and training before it works.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1g-02", o: "d1g", type: "mc", marks: 2, diff: 2,
@@ -1576,7 +1576,7 @@
       answer: 3,
       wrong: { 0: "A sudden, unexplained change invites resistance and mistakes.", 1: "Rewards tied to the old system work against the new one.", 2: "Secrecy fuels fear and resistance." },
       why: "A pilot shows how the system works and lets problems be fixed, and training gives budget holders the skills it needs.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1g-03", o: "d1g", type: "mc", marks: 2, diff: 2,
@@ -1590,7 +1590,7 @@
       answer: 2,
       wrong: { 0: "Flexing adjusts for volume, but leaves price and other forecast errors in the variances.", 1: "Incremental budgeting is a way of building the budget, not of analysing variances.", 3: "Activity-based budgeting links overheads to drivers; it does not split variances." },
       why: "Planning variances show the effect of revising the original budget to what it should have been; operational variances compare actual with the revised budget.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1g-04", o: "d1g", type: "match", marks: 2, diff: 2,
@@ -1604,7 +1604,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 0, 1],
       why: "Scenarios and rolling updates prepare for and react to change. A fixed budget that cannot change, or last year's cost unadjusted, ignores the uncertainty.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1g-05", o: "d1g", type: "mc", marks: 2, diff: 1,
@@ -1618,7 +1618,7 @@
       answer: 0,
       wrong: { 1: "Cost behaviour does not change because the budget is old.", 2: "Workload is not the problem; the plan's relevance is.", 3: "It becomes less accurate as conditions move away from its assumptions." },
       why: "Assumptions about prices, demand and costs stop holding, so targets become unfair and variances explain little.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1g-06", o: "d1g", type: "mc", marks: 2, diff: 2,
@@ -1627,7 +1627,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: flexing deals only with changes in volume, not prices or methods.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct: scenario planning builds plans for different combinations of assumptions." },
       why: "Flexing adjusts for activity alone, so price or method changes still distort variances; scenario planning is one way to prepare for several outcomes.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1g-07", o: "d1g", type: "mc", marks: 2, diff: 3,
@@ -1641,7 +1641,7 @@
       answer: 3,
       wrong: { 0: "He already prepares budgets that are agreed easily.", 1: "Wanting more frequent changes would point to rolling budgets, not resistance.", 2: "Believing it cheaper would be a reason to support it." },
       why: "A manager whose budget is agreed easily may have slack in it; a system that links cost to activity would expose it, so he has reason to resist.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1g-08", o: "d1g", type: "mr", marks: 2, diff: 2,
@@ -1656,7 +1656,7 @@
       answer: [0, 2],
       wrong: { 1: "A longer fixed period would go out of date even more.", 3: "Non-financial measures often give earlier warning of change.", 4: "Last year's results reflect last year's conditions, not the new ones." },
       why: "Rolling forecasts keep plans current, and sensitivity analysis shows which assumptions matter most and how results move if they change.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1g-09", o: "d1g", type: "mc", marks: 2, diff: 2,
@@ -1670,7 +1670,7 @@
       answer: 3,
       wrong: { 0: "Training costs time and money.", 1: "New software is often needed.", 2: "Running two systems in parallel adds work during the change." },
       why: "A new system usually needs more management time, not less, at least during the change; the other three are its costs.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1g-10", o: "d1g", type: "mc", marks: 2, diff: 2,
@@ -1684,7 +1684,7 @@
       answer: 1,
       wrong: { 0: "Tighter fixed budgets would be even more affected by the weather.", 2: "Performance still needs measuring; the yardstick needs fixing.", 3: "Last year's weather will not repeat, so the problem stays." },
       why: "Judging managers against a budget revised for conditions outside their control, as with planning and operational variances, makes the comparison fair.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1g-11", o: "d1g", type: "match", marks: 2, diff: 2,
@@ -1698,7 +1698,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "Change needs support from the top and meets resistance from those with most to lose. It breaks comparability with past budgets, and rewards must be aligned with the new system.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1g-12", o: "d1g", type: "mc", marks: 2, diff: 3,
@@ -1712,7 +1712,7 @@
       answer: 1,
       wrong: { 0: "Zero-based budgeting questions spending but is still fixed for the year.", 2: "Preparing it earlier makes it even more out of date.", 3: "A longer fixed budget suits stable conditions, not seasonal change." },
       why: "Rolling budgets update plans as each season's information arrives, and scenarios prepare for different levels of demand.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1g-13", o: "d1g", type: "mc", marks: 2, diff: 2,
@@ -1726,7 +1726,7 @@
       answer: 0,
       wrong: { 1: "Actual results are recorded as before.", 2: "Variances can still be calculated against the new budgets.", 3: "Any system can allow for inflation." },
       why: "If this year's budget is zero-based or activity-based and last year's was incremental, trends in budgeted figures partly reflect the change of method.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1g-14", o: "d1g", type: "mc", marks: 2, diff: 2,
@@ -1740,7 +1740,7 @@
       answer: 1,
       wrong: { 0: "Assuming it continues leaves the firm unprepared if it is cancelled.", 2: "Ignoring it leaves the firm unprepared if it continues.", 3: "Last year's level ignores the risk entirely." },
       why: "Scenario planning prepares budgets for each likely outcome, so the firm knows in advance what it would do if the contract were lost or kept.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // d1h: ethics and sustainability in budgeting
     {
@@ -1750,7 +1750,7 @@
       answer: 1,
       wrong: { 0: "Confidentiality concerns not disclosing information, which is not the issue here.", 2: "The problem is not a lack of skill or care but deliberate misstatement.", 3: "Independence is required of auditors and is not one of the five fundamental principles; the issue here is honesty." },
       why: "Integrity means being straightforward and honest. Padding a budget on purpose gives a misleading picture of expected costs.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1h-02", o: "d1h", type: "mr", marks: 2, diff: 2,
@@ -1765,7 +1765,7 @@
       answer: [0, 2],
       wrong: { 1: "Negotiating better prices is a genuine saving.", 3: "Less scrap through training is a real improvement.", 4: "Saving energy on idle machines is a real and sustainable saving." },
       why: "Delaying safety work puts people at risk, and moving costs into the next period misstates results; both meet the budget without real improvement.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1h-03", o: "d1h", type: "mc", marks: 2, diff: 2,
@@ -1774,7 +1774,7 @@
       answer: 3,
       wrong: { 0: "Slack is padding the budget when it is set; this is spending at the end.", 1: "Zero-based budgeting is a way of building budgets that discourages this.", 2: "Feed-forward control acts on forecasts to meet a target, not to protect a budget." },
       why: "Spending what is left at the year end so that the next budget is not reduced wastes resources; incremental budgets in particular encourage it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1h-04", o: "d1h", type: "match", marks: 2, diff: 2,
@@ -1788,7 +1788,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 0],
       why: "Environmental costs are real and should be planned. Short-term cuts shift costs into the future. Non-financial targets, such as emissions or safety, help keep budgets balanced.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1h-05", o: "d1h", type: "mc", marks: 2, diff: 2,
@@ -1802,7 +1802,7 @@
       answer: 2,
       wrong: { 0: "Seniority does not override his duty of integrity and objectivity.", 1: "A note does not cure a figure he believes is false.", 3: "The forecast must reflect his own honest judgement, not what a lender wants." },
       why: "Integrity and objectivity require forecasts to be his honest view; he should refuse to mislead the bank and raise the matter through the proper channels.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1h-06", o: "d1h", type: "mc", marks: 2, diff: 1,
@@ -1811,7 +1811,7 @@
       answer: 0,
       wrong: { 1: "Goal congruence is when managers' actions serve the organisation's aims; this harms them.", 2: "Benchmarking compares performance with others.", 3: "Participation concerns who sets the budget." },
       why: "Short-termism puts this period's results before the organisation's long-term interests, often because targets and rewards look only at the current year.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1h-07", o: "d1h", type: "mc", marks: 2, diff: 2,
@@ -1825,7 +1825,7 @@
       answer: 3,
       wrong: { 0: "Tighter cost targets increase the pressure to cut.", 1: "Costs nobody manages are not controlled and may be ignored.", 2: "Rewarding savings alone strengthens the motive to cut." },
       why: "If managers are judged on environmental results as well as cost, cutting environmental spending stops being a free way to meet targets.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1h-08", o: "d1h", type: "mc", marks: 2, diff: 2,
@@ -1834,7 +1834,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: ACCA members are bound by the principles in all their work.", 1: "Statement 1 is also correct: slack gives a false picture of expected results.", 3: "Both statements are correct." },
       why: "Slack misstates the plan and ties up resources, so it raises integrity issues, and ACCA members preparing budgets must follow the fundamental principles.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1h-09", o: "d1h", type: "mr", marks: 2, diff: 2,
@@ -1849,7 +1849,7 @@
       answer: [0, 2],
       wrong: { 1: "Profit alone encourages cutting sustainable spending.", 3: "Ignoring future costs understates the true cost of operating.", 4: "Cutting training to meet cost targets is short-termism." },
       why: "Budgeting environmental costs makes them visible and controllable, and non-financial resource targets balance purely financial ones.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1h-10", o: "d1h", type: "mc", marks: 2, diff: 3,
@@ -1863,7 +1863,7 @@
       answer: 1,
       wrong: { 0: "Pulling orders forward lowers next year's sales, and the discounts reduce margin.", 2: "Discounts are normal; the problem is their purpose here.", 3: "The issue is her manipulation, not how the budget was set." },
       why: "Bringing sales forward with discounts shifts profit into this year, earns her bonus and costs the company margin, putting her interest above the organisation's.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1h-11", o: "d1h", type: "mc", marks: 2, diff: 2,
@@ -1877,7 +1877,7 @@
       answer: 2,
       wrong: { 0: "Several measures make it harder to look good on one by harming another.", 1: "Reviewing year-end timing detects costs delayed or sales brought forward.", 3: "Longer horizons reduce the gain from shifting results between years." },
       why: "Large rewards tied to one figure increase the temptation to manipulate it; the other three reduce the gain or make manipulation easier to detect.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1h-12", o: "d1h", type: "match", marks: 2, diff: 2,
@@ -1891,7 +1891,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 0, 1],
       why: "Honest forecasts and budgeting real compliance costs are proper. Padding labour costs and delaying invoices to meet a target misstate results.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1h-13", o: "d1h", type: "mc", marks: 2, diff: 2,
@@ -1905,7 +1905,7 @@
       answer: 1,
       wrong: { 0: "Leaving out a cost understates, not overstates, the total.", 2: "The company is responsible for the land it uses and often has a legal duty to restore it.", 3: "Extraction costs are a real cost of operating the quarry." },
       why: "Leaving out a known future cost makes the quarry look more profitable than it is and leaves the cost to later managers and other stakeholders.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d1h-14", o: "d1h", type: "mc", marks: 2, diff: 1,
@@ -1914,7 +1914,7 @@
       answer: 2,
       wrong: { 0: "Integrity is a fundamental principle.", 1: "Objectivity is a fundamental principle.", 3: "Confidentiality is a fundamental principle." },
       why: "The five fundamental principles are integrity, objectivity, professional competence and due care, confidentiality and professional behaviour. Profitability is not one.",
-      rev: []
+      rev: ["solve", "fact"]
     },
   ],
   mtq: [
@@ -1933,7 +1933,7 @@
             "Flexed = $24,000 + $1.60 x 13,500 = $45,600."
           ],
           why: "A semi-variable cost is split first; only its variable part changes with output.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d1-01-2", type: "num", marks: 2, diff: 2,
@@ -1946,7 +1946,7 @@
             "Profit = $810,000 - $243,000 - $162,000 - $45,600 - $210,000 = $149,400."
           ],
           why: "The flexed budget applies budgeted prices and costs to the actual 13,500 units, with fixed overheads as budgeted.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d1-01-3", type: "mc", marks: 2, diff: 2,
@@ -1955,7 +1955,7 @@
           answer: 1,
           wrong: { 0: "This compares actual with the fixed budget, where the saving is due to lower output.", 2: "Actual $247,000 is above the flexed $243,000, so the variance is adverse.", 3: "Against the fixed budget the difference is favourable, and the flexed budget is the fair comparison." },
           why: "Flexed materials = $18 x 13,500 = $243,000. Actual $247,000 is $4,000 more, an adverse variance.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d1-01-4", type: "match", marks: 2, diff: 3,
@@ -1969,7 +1969,7 @@
           cols: ["True", "False"],
           answer: [0, 1, 0, 1],
           why: "The flexed profit ($149,400) is $42,600 below the fixed budget, all from volume; actual ($150,300) is $900 above it. Price: $823,500 - $810,000 = $13,500 F. Labour cost $166,000 against a flexed $162,000: $4,000 adverse.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d1-01-5", type: "mr", marks: 2, diff: 2,
@@ -1984,10 +1984,10 @@
           answer: [0, 2],
           wrong: { 1: "Fixed overheads stay at the budgeted amount when a budget is flexed.", 3: "Actual results are shown at actual prices; the flexed budget uses budgeted ones.", 4: "Whether revenue is shown does not affect the judgement of cost control." },
           why: "The fixed budget makes every cost look under budget only because output fell. Flexed, materials ($4,000), labour ($4,000) and power ($600) are all adverse.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "mtq-d1-02", area: "d", o: ["d1b", "d1e", "d1f", "d1g"],
@@ -2005,7 +2005,7 @@
           answer: 2,
           wrong: { 0: "Managers have no say and budgets build on this year's, so it is neither bottom-up nor zero-based.", 1: "The budget is set once a year, not rolled forward each period.", 3: "The board sets the budgets without discussion, so it is not bottom-up." },
           why: "Budgets imposed by the board are top-down, and this year's budget plus 3% is incremental.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d1-02-2", type: "match", marks: 2, diff: 2,
@@ -2018,7 +2018,7 @@
           cols: ["Rolling budgets", "Zero-based budgeting", "Relative targets"],
           answer: [0, 1, 2],
           why: "Rolling budgets keep plans current; zero-based budgeting makes each support cost justify itself; relative targets judged after the event remove the gain from arguing for a low fixed figure.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d1-02-3", type: "mr", marks: 2, diff: 2,
@@ -2033,7 +2033,7 @@
           answer: [0, 2],
           wrong: { 1: "Participation takes longer, as budgets are drafted and negotiated.", 3: "With bonuses tied to beating the budget, participation makes slack more likely, not less.", 4: "Managers' figures still need review against the strategy." },
           why: "Participation brings in local knowledge and builds ownership; it does not by itself remove slack or speed things up.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d1-02-4", type: "mc", marks: 2, diff: 2,
@@ -2047,7 +2047,7 @@
           answer: 2,
           wrong: { 0: "That is the current incremental budget, which the model would replace.", 1: "Fixed targets agreed in advance are what beyond budgeting removes.", 3: "Beyond budgeting devolves decisions and drops the board's fixed budget." },
           why: "Beyond budgeting uses relative targets and judges performance after the event, so there is no fixed figure to argue over.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d1-02-5", type: "mc", marks: 2, diff: 2,
@@ -2061,10 +2061,10 @@
           answer: 1,
           wrong: { 0: "A sudden change without preparation increases fear and mistakes.", 2: "A bonus tied to the old fixed budget works against the new system.", 3: "Replacing experienced managers loses their knowledge and is not needed to manage change." },
           why: "Resistance falls when people understand why the change is made, have the skills it needs and can see it work in a pilot first.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   cr: [
@@ -2097,7 +2097,7 @@
             "Expected extra contribution = $620,000 + $198,000 + $374,000 = $1,192,000."
           ],
           why: "Zero-based budgeting funds the base package and then each discretionary package whose benefit exceeds its cost; the catalogue and sponsorship cost more than they bring in.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "cr-d1-01-2", type: "num", marks: 2, diff: 2,
@@ -2110,7 +2110,7 @@
             "Total = $1,635,228 + $418,200 = $2,053,428."
           ],
           why: "The new quarter is built from the latest actual volume, adjusted for growth, with each cost adjusted for its expected price change.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "cr-d1-01-3", type: "write", marks: 7, diff: 2,
@@ -2131,7 +2131,7 @@
             { p: "A balanced view: use zero-based budgeting for marketing, perhaps every few years or in rotation with incremental budgets between, and check the contribution estimates.", m: 1 }
           ],
           model: "Zero-based budgeting would make the marketing department justify each activity from nil rather than adding 4% to this year's budget. On Owen's packages it funds the core team, digital advertising, trade fairs and the loyalty scheme, a budget of $1,230,000 against $1,300,000 under the present method, saving $70,000. It drops the printed catalogue and the sponsorship, each of which is expected to bring in less contribution than it costs, so money goes to the activities that add most value. Marketing is a good area for the method because its spend is discretionary and can be changed, unlike production costs that follow output. It should also end the December spending to protect the budget, because next year's budget would no longer be based on this year's spending, and it makes the team think about what each activity achieves and whether it could be done another way.\n\nThere are drawbacks. The method is time-consuming: the packages took three weeks to prepare, and the board must review and rank them each year. The decisions rest on the expected contributions, which for marketing are hard to estimate; trade fairs pass the rule by only $18,000, so a small change in that estimate or the sponsorship estimate would change the result. Each package is also judged on its own, although they may depend on each other: the catalogue may support the loyalty scheme, so dropping it could reduce another package's contribution. The funding rule looks only at next year's contribution, so activities whose benefits come later, such as sponsorship that builds the brand, may be cut when they are worth keeping. Owen is worried about his team's jobs, and that fear may lead to resistance or to optimistic estimates. Managers need training to prepare good packages, and the base package should be challenged too.\n\nOn balance, zero-based budgeting suits the marketing department and should be adopted, but its estimates must be checked, longer-term benefits allowed for, and it may be best carried out every few years, with incremental budgets in between, to limit the cost.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "cr-d1-01-4", type: "write", marks: 5, diff: 2,
@@ -2150,10 +2150,10 @@
             { p: "Some heads may lack the skills to prepare budgets, so training and guidance would be needed.", m: 1 }
           ],
           model: "A quarterly rolling budget suits Quillon's production. Material prices have changed sharply and the October budget was out of date by March, so a budget updated each quarter, built from the latest actual volume and expected prices, would keep production targets realistic and keep managers planning a year ahead. The cost is more work each quarter and the need for good information systems, and managers may find targets that keep moving less clear for judging their performance, so appraisal should allow for this. Basing each quarter on the latest actual volume also risks rolling forward any inefficiency in that quarter, so the base still needs challenge.\n\nLetting department heads draft their budgets would use their knowledge of their own areas, which they feel the board ignores, and should raise their commitment to the targets. However, their bonuses are paid for spending less than budget, which gives them a reason to build slack into their drafts. The board should challenge the drafts against past results and benchmarks and consider rewarding accurate budgets as well as savings. Some heads may need training to prepare budgets. Participation takes longer, and drafts may not fit the board's plans, so a real negotiation stage is needed; if the heads' views are then ignored, the result may be worse than the present system.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     }
   ]
 };
