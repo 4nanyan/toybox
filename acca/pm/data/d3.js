@@ -421,13 +421,13 @@
       id: "d3a-12", o: "d3a", type: "match", marks: 2, diff: 2,
       stem: "Match each activity to the use of standard costs it shows.",
       rows: [
-        "Multiplying planned output by the cost per unit to set the materials budget",
-        "Reporting the difference between actual and standard labour cost",
         "Showing closing finished goods at cost per unit times units held",
-        "Adding a 30% mark-up to the cost per unit to set a price"
+        "Multiplying planned output by the cost per unit to set the materials budget",
+        "Adding a 30% mark-up to the cost per unit to set a price",
+        "Reporting the difference between actual and standard labour cost"
       ],
       cols: ["Planning", "Control", "Inventory valuation", "Pricing"],
-      answer: [0, 1, 2, 3],
+      answer: [2, 0, 3, 1],
       why: "Budget building is planning, variances are control, valuing units held is inventory valuation, and a mark-up on cost is pricing.",
       rev: []
     },
@@ -490,13 +490,13 @@
       id: "d3b-03", o: "d3b", type: "match", marks: 2, diff: 1,
       stem: "Match each description to the type of standard.",
       rows: [
-        "No allowance for waste, idle time or breakdowns",
         "Allows for normal waste; reachable with efficient work",
-        "Based on today's conditions, inefficiencies and all",
-        "Unchanged for years so trends can be followed"
+        "Unchanged for years so trends can be followed",
+        "No allowance for waste, idle time or breakdowns",
+        "Based on today's conditions, inefficiencies and all"
       ],
       cols: ["Ideal", "Attainable", "Current", "Basic"],
-      answer: [0, 1, 2, 3],
+      answer: [1, 3, 0, 2],
       why: "Ideal assumes perfection; attainable allows normal losses; current reflects present conditions; basic is kept unchanged to show trends.",
       rev: []
     },
@@ -798,13 +798,13 @@
       stem: "Are the following statements about flexed budgets true or false?",
       rows: [
         "Fixed costs stay at the budgeted total in a flexed budget.",
-        "The flexed budget is prepared before the period starts.",
+        "A flexed budget keeps variable costs at their budgeted totals.",
         "Fixed budget profit less flexed budget profit is the sales volume variance.",
         "A semi-variable cost is flexed in full."
       ],
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
-      why: "A flexed budget is drawn up after the period, at actual activity. Fixed costs stay unchanged; the difference from the fixed budget is the volume effect; only the variable part of a semi-variable cost is flexed.",
+      why: "Variable costs are flexed to actual activity, while fixed costs stay unchanged; the difference from the fixed budget is the volume effect; only the variable part of a semi-variable cost is flexed.",
       rev: []
     },
     {
@@ -1035,13 +1035,13 @@
       id: "d3d-12", o: "d3d", type: "match", marks: 2, diff: 2,
       stem: "Which manager can usually control each variance?",
       rows: [
-        "Material price variance from choosing a supplier",
+        "Fixed overhead expenditure variance on factory rent",
         "Labour efficiency variance from the way work is organised",
-        "Sales price variance from discounts offered",
-        "Fixed overhead expenditure variance on factory rent"
+        "Material price variance from choosing a supplier",
+        "Sales price variance from discounts offered"
       ],
       cols: ["Purchasing manager", "Production manager", "Sales manager", "None of these three"],
-      answer: [0, 1, 2, 3],
+      answer: [3, 1, 0, 2],
       why: "Buyers choose suppliers, production organises work and sales sets discounts; factory rent is usually fixed by a lease agreed by senior management.",
       rev: []
     },
@@ -1159,13 +1159,13 @@
       id: "d3e-05", o: "d3e", type: "match", marks: 2, diff: 2,
       stem: "Match each behaviour to the standard costing pressure that encourages it.",
       rows: [
-        "Building extra time into labour standards when helping set them",
-        "Buying cheap, low-grade material",
         "Making more units than needed to use spare capacity",
-        "Blaming other departments for shared variances"
+        "Building extra time into labour standards when helping set them",
+        "Blaming other departments for shared variances",
+        "Buying cheap, low-grade material"
       ],
       cols: ["Budget slack", "Price variance target", "Efficiency or volume target", "Blame culture"],
-      answer: [0, 1, 2, 3],
+      answer: [2, 0, 3, 1],
       why: "Managers set easy standards when they help set them, chase price variances with cheap material, chase efficiency or volume with excess output, and protect themselves where variances are used to blame.",
       rev: []
     },
