@@ -741,7 +741,7 @@
       options: ["Yes, £175,000 against the gift of the home", "Yes, £175,000 against his estate", "No, as the home is not part of his estate at death", "Yes, but only after seven years"],
       answer: 2,
       wrong: { 0: "The residence band is never available against lifetime gifts.", 1: "His estate contains no residence, so there is nothing for the band to apply to.", 3: "Survival does not create a residence band; it makes the PET exempt." },
-      why: "The residence nil rate band applies only to a home that is part of the estate at death and passes to direct descendants.",
+      why: "Mortimer's estate at death holds no home, and all of it passes to his nephew, who is not a direct descendant, so there is nothing for a residence nil rate band to apply to.",
       rev: ['solve', 'fact']
     },
     {
