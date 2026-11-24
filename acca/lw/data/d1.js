@@ -941,7 +941,7 @@
       cols: ["True","False"],
       answer: [1, 1, 1, 1],
       why: "All four are false. The principal must have existed when the contract was made; necessity needs a real emergency; agency may be agreed orally or implied from conduct; and ratification is of the whole contract.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1c-16", o: "d1c", type: "mc", marks: 1, diff: 2,
@@ -954,7 +954,7 @@
       answer: 0,
       wrong: { 1: "The end of actual authority does not affect a third party that was never told of it.", 2: "Ratification is not needed where apparent authority already binds the principal." },
       why: "Brigstock had held Alvar out to Corran as its buyer. Until Corran is told that his authority has ended, it may rely on his apparent authority, so Brigstock is bound and may claim from Alvar.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1c-17", o: "d1c", type: "mc", marks: 2, diff: 3,
@@ -968,7 +968,7 @@
       answer: 3,
       wrong: { 0: "Revocation ends actual authority, but apparent authority continues towards a third party that was not told.", 1: "The written authority was revoked on 3 June, and Fenwick knew it.", 2: "This reverses the rule: the dealer that was told cannot rely on apparent authority." },
       why: "Revoking authority ends it between principal and agent at once. A third party to whom the principal held out the agent may rely on apparent authority until told of the revocation: Gaskell was not told, Fenwick was.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1c-18", o: "d1c", type: "mr", marks: 2, diff: 2,
@@ -982,7 +982,7 @@
       answer: [0, 2],
       wrong: { 1: "Apparent authority needs a representation by the principal; an agent's own claim is not enough.", 3: "A third party that knows of the limit cannot rely on an appearance of wider authority." },
       why: "Apparent authority rests on the principal's own representation to the third party: keeping silent after revoking the authority of an agent it held out, or letting the agent act in a role with a usual authority.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -1052,7 +1052,7 @@
           answer: 3,
           wrong: { 0: "Lack of actual authority does not matter where apparent authority binds Hollis.", 1: "The contract binds on its own terms; it is not cut down to the secret limit.", 2: "Ratification is not needed where Ingrid had apparent authority." },
           why: "Hollis presented Ingrid to Jessop as its buyer, with the usual authority of up to $30,000. Jessop did not know of the board's limit, so Hollis is bound, though Ingrid broke her instructions.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d1-02-2", type: "mc", marks: 2, diff: 3,
@@ -1066,7 +1066,7 @@
           answer: 2,
           wrong: { 0: "Kerrow had been told of the dismissal, so it could no longer rely on Ingrid's apparent authority.", 1: "This reverses the rule: the supplier that was told is the one that cannot rely on apparent authority.", 3: "Dismissal ends actual authority, but not apparent authority towards a supplier that was never told." },
           why: "Hollis had held Ingrid out to both suppliers. Jessop was never told of her dismissal, so it may rely on her apparent authority; Kerrow was told, so it cannot.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d1-02-3", type: "match", marks: 2, diff: 2,
@@ -1083,7 +1083,7 @@
           rev: ['fact']
         }
       ],
-      rev: []
+      rev: ['fact']
     }
   ]
 };

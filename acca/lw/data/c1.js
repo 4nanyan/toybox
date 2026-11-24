@@ -1708,7 +1708,7 @@
       answer: 3,
       wrong: { 0: "The obligation arises on acceptance, but payment is not due until the execution date begins.", 1: "Vantor's obligation is owed to its own receiving bank and arises when that bank accepts, not when a later bank does.", 2: "A sender pays its own receiving bank, Melk Bank, not the beneficiary's bank." },
       why: "Article 5(6): the sender becomes obliged to pay the receiving bank for the order when that bank accepts it, but payment is not due until the beginning of the execution date.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c-17", o: "c1c", type: "mc", marks: 1, diff: 2,
@@ -1717,7 +1717,7 @@
       answer: 1,
       wrong: { 0: "The beneficiary's bank is the last bank in the chain; the sender's obligation is owed to its own receiving bank.", 2: "The beneficiary does not accept payment orders; banks do." },
       why: "The sender's obligation to pay arises when its receiving bank accepts the order, and payment falls due at the start of the execution date.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1d-15", o: "c1d", type: "mr", marks: 2, diff: 2,
@@ -1731,7 +1731,7 @@
       answer: [0, 2],
       wrong: { 1: "An unconditional order to pay is a bill of exchange, not a note.", 3: "Three parties is the shape of a bill of exchange." },
       why: "A promissory note is the maker's written unconditional promise to pay a definite sum to the payee, so it starts with two parties.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1e-16", o: "c1e", type: "mc", marks: 1, diff: 1,
@@ -1740,7 +1740,7 @@
       answer: 1,
       wrong: { 0: "Six months is not the Convention's limit for a demand instrument.", 2: "Three years is too long; the limit is one year from the date of the instrument." },
       why: "An instrument payable on demand must be presented for payment within one year of its date; otherwise the drawer and endorsers are discharged.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1e-17", o: "c1e", type: "mc", marks: 1, diff: 2,
@@ -1753,7 +1753,7 @@
       answer: 0,
       wrong: { 1: "Their liability on dishonour depends on the bill being duly presented, and it was not.", 2: "An endorser is discharged in the same way as the drawer when the bill is not duly presented." },
       why: "A demand instrument must be presented within one year of its date. If it is not duly presented, the drawer and the endorsers are not liable on it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1e-18", o: "c1e", type: "mc", marks: 2, diff: 3,
@@ -1767,7 +1767,7 @@
       answer: 3,
       wrong: { 0: "Late presentment discharges the endorsers; acceptance keeps only the acceptor liable.", 1: "Failure to present duly does not discharge the acceptor.", 2: "This reverses the rule: the acceptor stays liable and the endorser is freed." },
       why: "A bill payable at a definite time is presented on its maturity date or within the two business days after. Presented late, it no longer binds the drawer and endorsers, but the acceptor stays liable.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1f-27", o: "c1f", type: "match", marks: 2, diff: 2,
@@ -1781,7 +1781,7 @@
       cols: ["True","False"],
       answer: [0, 0, 0, 0],
       why: "All four are true. A credit is a promise to pay against complying documents, independent of the sale contract; an irrevocable credit can be changed only with the agreement of those bound by it; and a confirming bank adds its own undertaking.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

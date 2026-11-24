@@ -2086,7 +2086,7 @@
       answer: 1,
       wrong: { 0: "A person who knowingly gets inside information from an inside source is an insider too.", 2: "Inside information about a bid affects the target's shares, so dealing in Gorse's shares is covered." },
       why: "A person has information as an insider if they know it is inside information and got it, directly or indirectly, from an inside source such as a director. Dealing in price-affected shares on it is insider dealing.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1c-18", o: "h1c", type: "mc", marks: 2, diff: 1,
@@ -2095,7 +2095,7 @@
       answer: 2,
       wrong: { 0: "Placement is putting the cash into the financial system: mixing it with the takings.", 1: "Layering is moving the funds about to hide their source: the transfers between countries.", 3: "Tipping off is the offence of alerting a suspect to a report or investigation, not a stage of laundering." },
       why: "Integration is the last stage: the funds return to the legitimate economy looking clean, for example as the purchase of property or a business.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1e-17", o: "h1e", type: "match", marks: 2, diff: 2,
@@ -2109,7 +2109,7 @@
       cols: ["True","False"],
       answer: [1, 1, 1, 1],
       why: "All four are false. Due diligence applies however a customer pays; a firm that relies on another stays responsible; records are kept for five years after the relationship ends; and politically exposed persons need enhanced checks.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1f-20", o: "h1f", type: "mr", marks: 2, diff: 2,
@@ -2123,7 +2123,7 @@
       answer: [0, 2],
       wrong: { 1: "An employee who pays a bribe commits the s.1 offence; s.7 is the organisation's offence.", 3: "The organisation is liable without any director knowing; its defence is adequate procedures." },
       why: "Section 7 makes a commercial organisation liable when a person associated with it bribes to win or keep business for it, unless it had adequate procedures to prevent bribery.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1g-19", o: "h1g", type: "mc", marks: 2, diff: 3,
@@ -2137,7 +2137,7 @@
       answer: 3,
       wrong: { 0: "The body need not have known of the fraud to be liable.", 1: "Adequate procedures to prevent bribery is the Bribery Act defence; this offence needs reasonable procedures to prevent fraud.", 2: "The offence makes a large body liable for fraud by an associated person intended to benefit it." },
       why: "A large organisation commits the failure-to-prevent-fraud offence when an associated person, such as an employee, commits fraud intending to benefit it, unless it had reasonable prevention procedures.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "h1h-20", o: "h1h", type: "match", marks: 2, diff: 2,
@@ -2151,7 +2151,7 @@
       cols: ["True","False"],
       answer: [0, 0, 0, 0],
       why: "All four are true: fraudulent trading is also a crime (Companies Act 2006 s.993); wrongful trading is judged without dishonesty; any knowing party may be liable for fraudulent trading; and either may lead to disqualification.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

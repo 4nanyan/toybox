@@ -1292,7 +1292,7 @@
       answer: 0,
       wrong: { 1: "A limit in the agreement does not bind an outsider who did not know of it.", 2: "No approval is needed where the partner acted in the usual way of the firm's business." },
       why: "A partner binds the firm when acting in the usual way of its business, unless the third party knew the partner lacked authority. Olsen did not know of the limit, so the firm is bound; Nuala must indemnify her partners.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2d-16", o: "d2d", type: "mc", marks: 2, diff: 3,
@@ -1306,21 +1306,21 @@
       answer: 2,
       wrong: { 0: "A person who never knew the retired partner was a partner cannot hold her liable (Tower Cabinet v Ingram).", 1: "Earlier customers need actual notice; a public notice is not enough for Rowan.", 3: "This reverses the rule: the old customer needed actual notice, the new supplier did not." },
       why: "A retiring partner stays liable to those who dealt with the firm before unless they receive actual notice. Rowan had none. Sefton never knew Priya was a partner, so she is not liable to him.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2d-17", o: "d2d", type: "mr", marks: 2, diff: 2,
       stem: "Which TWO statements about the liability of partners in an ordinary partnership are correct?",
       options: [
-        "A new partner is liable for debts incurred after joining, but not before, unless it agrees",
-        "A new partner is liable for debts incurred before joining, but not after, unless it agrees",
+        "A new partner is liable for debts incurred after joining, but not before, unless they agree",
+        "A new partner is liable for debts incurred before joining, but not after, unless they agree",
         "A retiring partner stays liable for debts incurred while a partner",
         "A retiring partner stops being liable for debts incurred while a partner once public notice is given"
       ],
       answer: [0, 2],
       wrong: { 1: "This reverses the rule: earlier debts are the ones a new partner is free of.", 3: "Notice protects against later debts; only an agreement with the creditor, such as a novation, ends liability for earlier ones." },
-      why: "A new partner is liable only for debts incurred after joining, unless it takes on earlier ones. Retiring does not end liability for debts incurred while a partner.",
-      rev: []
+      why: "A new partner is liable only for debts incurred after joining, unless they take on earlier ones. Retiring does not end liability for debts incurred while a partner.",
+      rev: ['solve', 'fact']
     },
     {
       id: "d2e-16", o: "d2e", type: "match", marks: 2, diff: 2,
@@ -1334,7 +1334,7 @@
       cols: ["True","False"],
       answer: [0, 0, 0, 0],
       why: "All four are true: notice ends a partnership at will, illegality dissolves the firm automatically, outside debts come before partners' capital, and authority continues only to wind the firm up.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

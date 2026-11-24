@@ -974,7 +974,7 @@
       answer: 1,
       wrong: { 0: "The notice of an AGM must say that the meeting is an annual general meeting.", 2: "A public company's AGM needs 21 clear days unless every member entitled to vote agrees to less." },
       why: "A public company's AGM needs at least 21 clear days' notice, and the notice must state that the meeting is the annual general meeting.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3b-20", o: "f3b", type: "mc", marks: 2, diff: 3,
@@ -988,7 +988,7 @@
       answer: 2,
       wrong: { 0: "A written resolution counts the votes of all eligible members, not only those who reply.", 1: "More than half is enough for an ordinary resolution, but changing the articles needs a special resolution.", 3: "A private company may pass a special resolution in writing; only removing a director or an auditor cannot be done that way." },
       why: "Changing the articles needs a special resolution. In writing, that needs 75% of the total voting rights of eligible members: 750 of 1,000. 700 agreed, 70%, so it fails.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3c-18", o: "f3c", type: "match", marks: 2, diff: 2,
@@ -1002,7 +1002,7 @@
       cols: ["True","False"],
       answer: [0, 0, 0, 0],
       why: "All four are true: 5% may require a meeting (s.303), the directors call it within 21 days (s.304), 14 clear days is the general minimum (s.307), and the court may order a meeting (s.306).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3d-15", o: "f3d", type: "mr", marks: 2, diff: 2,
@@ -1016,7 +1016,7 @@
       answer: [0, 2],
       wrong: { 1: "A proxy may attend, speak and vote for the member.", 3: "A proxy need not be a member." },
       why: "Every member entitled to vote may appoint a proxy, who need not be a member, to attend, speak and vote, including on a show of hands.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

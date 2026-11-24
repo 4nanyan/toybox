@@ -1400,7 +1400,7 @@
       answer: [0, 2],
       wrong: { 1: "Machine parts sold between businesses are goods within the Convention.", 3: "Goods to be manufactured are a sale unless the buyer supplies a substantial part of the materials." },
       why: "Article 2 excludes sales of shares, securities, negotiable instruments and money, and sales of ships, vessels, hovercraft and aircraft.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b1c-16", o: "b1c", type: "match", marks: 2, diff: 2,
@@ -1414,7 +1414,7 @@
       cols: ["True","False"],
       answer: [1, 1, 1, 1],
       why: "All four are false. An offer takes effect when it reaches the offeree; even an irrevocable offer may be withdrawn by a withdrawal that arrives first or with it; a rejection ends any offer; and a public advertisement is generally only an invitation to make offers.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

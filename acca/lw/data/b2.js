@@ -1922,11 +1922,11 @@
       answer: 0,
       wrong: { 1: "Failing to mitigate never increases damages; the extra loss from waiting is Ravello's own.", 2: "The party in breach may claim a reduction where the other party failed to take reasonable measures to reduce its loss." },
       why: "Article 77: the party relying on the breach must take reasonable measures to mitigate the loss. If it does not, the party in breach may claim a reduction equal to the loss that should have been avoided.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2g-17", o: "b2g", type: "mc", marks: 2, diff: 3,
-      stem: "Larkfield Machines, in one CISG Contracting State, agreed to build a press to the specification of Moreau Industries, in another, for $600,000. Before delivery Moreau said it no longer wanted the press, and Larkfield avoided the contract. Within a month Larkfield resold the press, in a reasonable way, to another buyer for $540,000, and spent $8,000 on transport and an agent's commission to make that sale. Larkfield had spent $450,000 building the press. What damages can Larkfield recover, assuming all the loss was foreseeable?",
+      stem: "Larkfield Machines, in one CISG Contracting State, agreed to build a press to the specification of Moreau Industries, in another, for $600,000, with Moreau to collect it from Larkfield's works. Before delivery Moreau said it no longer wanted the press, and Larkfield avoided the contract. Within a month Larkfield resold the press, in a reasonable way, to another buyer for $540,000, and spent $8,000 on transport and an agent's commission to make that sale. Larkfield had spent $450,000 building the press. What damages can Larkfield recover, assuming all the loss was foreseeable?",
       options: ["$52,000", "$60,000", "$68,000", "$150,000"],
       answer: 2,
       steps: [
@@ -1937,7 +1937,7 @@
       ],
       wrong: { 0: "This deducts the resale costs instead of adding them as further loss.", 1: "This leaves out the further loss that Article 75 allows on top of the price difference.", 3: "This is the profit Larkfield expected over its building costs, ignoring that the resale recovered most of the price." },
       why: "After avoidance and a reasonable resale, the seller recovers the contract price less the resale price, plus further foreseeable loss such as the costs of the resale: $60,000 + $8,000 = $68,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2g-18", o: "b2g", type: "mr", marks: 2, diff: 2,
@@ -1951,7 +1951,7 @@
       answer: [0, 2],
       wrong: { 1: "The duty rests on the party that suffers the breach and claims for it, not on the party in breach.", 3: "Failing to mitigate only reduces the damages; other remedies are not lost." },
       why: "Article 77 puts the duty on the party relying on the breach. If it fails to take reasonable measures, the party in breach may claim a reduction of the damages by the loss that should have been mitigated.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b2i-17", o: "b2i", type: "match", marks: 2, diff: 2,
@@ -1964,8 +1964,8 @@
       ],
       cols: ["True","False"],
       answer: [0, 0, 0, 0],
-      why: "All four are true: Articles 66 and 67 pass risk to the buyer on handover to the first carrier, whatever the seller does with the documents, once the goods are identified; after that the buyer pays unless the seller caused the loss.",
-      rev: []
+      why: "All four are true: Article 67 passes risk to the buyer on handover to the first carrier, whatever the seller does with the documents, once the goods are identified; under Article 66 the buyer then pays unless the seller caused the loss.",
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -2113,7 +2113,7 @@
           answer: [0, 3],
           wrong: { 1: "Article 72 allows avoidance before the date for performance when it is clear that the other party will commit a fundamental breach.", 2: "Article 74 caps damages at the loss the party in breach foresaw or ought to have foreseen.", 4: "A customer's cancellation is an ordinary business risk, not an impediment beyond Haldane's control." },
           why: "Haldane's clear refusal before delivery was an anticipatory fundamental breach, so Corvina could avoid at once (Article 72). Article 77 then required Corvina, as the party relying on the breach, to mitigate its loss.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b2-04-2", type: "mc", marks: 2, diff: 3,
@@ -2128,7 +2128,7 @@
           ],
           wrong: { 0: "Failing to mitigate reduces the damages; it does not take them away altogether.", 2: "This ignores the reduction for the loss Corvina could have avoided by accepting $185,000.", 3: "This is the whole price, though Corvina kept and resold the cloth." },
           why: "Corvina's damages are reduced by the loss it should have avoided (Article 77). A reasonable resale at $185,000 would have left a loss of $15,000, which is what it recovers.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b2-04-3", type: "match", marks: 2, diff: 2,
@@ -2142,10 +2142,10 @@
           cols: ["True","False"],
           answer: [0, 0, 1, 1],
           why: "Article 77 lets the party in breach claim the reduction, and Article 75 gives a seller that resells reasonably the price difference. Avoidance keeps the right to damages (Article 81), and an unreasonable delay in reselling is not charged to Haldane.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };

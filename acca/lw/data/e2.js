@@ -1351,7 +1351,7 @@
       cols: ["True","False"],
       answer: [1, 1, 1, 1],
       why: "All four are false. What counts is whether the company may deal freely with the assets; until it crystallises a floating charge leaves the company free to sell them; a fixed charge ranks ahead of a floating one; and a floating charge covers future assets too.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2e-15", o: "e2e", type: "mc", marks: 1, diff: 2,
@@ -1364,7 +1364,7 @@
       answer: 1,
       wrong: { 0: "Order of creation decides only between charges of the same kind.", 2: "Registered charges over the same asset do not rank equally; a fixed charge comes first." },
       why: "Over the same asset a fixed charge ranks ahead of a floating charge, even one created earlier, unless a negative pledge clause binds a lender that knew of it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2f-17", o: "e2f", type: "mr", marks: 2, diff: 2,
@@ -1378,7 +1378,7 @@
       answer: [0, 2],
       wrong: { 1: "Between the company and the lender alone the charge stays valid.", 3: "The debt is still owed, but unsecured." },
       why: "An unregistered charge is void against a liquidator, an administrator and creditors, and the money it secures becomes repayable at once. The debt itself survives as an unsecured debt.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

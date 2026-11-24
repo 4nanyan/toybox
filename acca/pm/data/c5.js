@@ -1215,7 +1215,7 @@
           rev: ["solve", "fact"]
         }
       ],
-      rev: ["solve", "fact"]
+      rev: ["fact"]
     }
   ]
 };

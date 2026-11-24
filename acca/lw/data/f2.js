@@ -690,7 +690,7 @@
       answer: 0,
       wrong: { 1: "The auditor's access extends to all the company's books and records, minutes included.", 2: "An auditor may receive notice of, attend and speak at general meetings without being a member." },
       why: "An auditor has a right of access at all times to the company's books, accounts and vouchers, and a right to receive notice of, attend and be heard at general meetings.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2c-16", o: "f2c", type: "match", marks: 2, diff: 2,
@@ -704,7 +704,7 @@
       cols: ["True","False"],
       answer: [0, 0, 0, 0],
       why: "All four are true: the members remove by ordinary resolution with special notice, the auditor may put its case to them, compensation rights survive, and a resigning auditor may require a meeting to explain.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

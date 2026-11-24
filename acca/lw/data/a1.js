@@ -1214,7 +1214,7 @@
       cols: ["True","False"],
       answer: [1, 1, 1, 1],
       why: "All four are false. A civil case is brought by the claimant and decided on the balance of probabilities, and usually ends in compensation. A criminal case is brought by the state's prosecution, proved beyond reasonable doubt, and aims to punish.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1d-22", o: "a1d", type: "mc", marks: 2, diff: 2,
@@ -1228,7 +1228,7 @@
       answer: 3,
       wrong: { 0: "Obiter dicta are remarks by the way; they persuade but never bind.", 1: "That describes earlier decisions in a civil law system, not precedent under stare decisis.", 2: "Case law binds by itself in a common law system; no statute is needed." },
       why: "Under stare decisis a lower court must follow the ratio decidendi of a higher court's earlier decision on materially the same facts.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1e-16", o: "a1e", type: "match", marks: 2, diff: 1,
@@ -1242,7 +1242,7 @@
       cols: ["True","False"],
       answer: [0, 0, 0, 0],
       why: "All four are true: the Qur'an comes first and the Sunnah second; ijma (scholars' consensus) and qiyas (reasoning by analogy) follow.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

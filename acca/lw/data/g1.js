@@ -1720,7 +1720,7 @@
       cols: ["True","False"],
       answer: [1, 1, 1, 1],
       why: "All four are false. A members' voluntary liquidation is for a solvent company; the directors declare that its debts will be paid in full within at most 12 months; and the members appoint the liquidator.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1c-21", o: "g1c", type: "mc", marks: 1, diff: 2,
@@ -1733,7 +1733,7 @@
       answer: 1,
       wrong: { 0: "The order is made later, but the winding up is dated back to the petition.", 2: "The Official Receiver takes office on the order, which is not when the winding up is treated as starting." },
       why: "Under the Insolvency Act 1986 s.129 a compulsory winding up is treated as starting when the petition was presented, not when the order was made.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1c-22", o: "g1c", type: "mc", marks: 2, diff: 3,
@@ -1747,7 +1747,7 @@
       answer: 3,
       wrong: { 0: "The winding up dates back to the petition, so the sale falls inside it.", 1: "Full value may persuade the court to approve the sale, but without approval it is void.", 2: "The sale came before the order; what matters is that it came after the petition." },
       why: "A compulsory winding up starts at the petition (s.129), and any disposition of the company's property after that is void unless the court orders otherwise (s.127).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "g1d-16", o: "g1d", type: "mr", marks: 2, diff: 2,
@@ -1761,7 +1761,7 @@
       answer: [0, 2],
       wrong: { 1: "Members, preference holders included, are paid only after every creditor.", 3: "Ordinary shareholders come last of all." },
       why: "Out of floating charge assets, the costs of the liquidation and the preferential debts are paid before the floating charge holder. Members come after all creditors.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -1860,7 +1860,7 @@
           answer: 0,
           wrong: { 1: "The demand must stay unpaid for three weeks, not 14 days; here it was unpaid for 27 days.", 2: "Nothing suggests a just and equitable ground; Abernethy is an unpaid creditor.", 3: "An unpaid debt alone is not enough; the statutory demand and three weeks are what prove inability to pay." },
           why: "Under the Insolvency Act 1986 s.123 a company is deemed unable to pay its debts if a statutory demand for more than £750 stays unpaid for three weeks, a ground under s.122(1)(f).",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-g1-03-2", type: "match", marks: 2, diff: 2,
@@ -1874,7 +1874,7 @@
           cols: ["True","False"],
           answer: [0, 0, 0, 1],
           why: "The winding up dates back to the petition (s.129), so later dispositions are void without the court's approval (s.127). The Official Receiver becomes liquidator on the order, and the order, not the petition, acts as notice of dismissal.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-g1-03-3", type: "mr", marks: 2, diff: 3,
@@ -1889,10 +1889,10 @@
           answer: [0, 2],
           wrong: { 1: "The payment came after the petition, so it is void unless the court approves it.", 3: "Fixed charge holders are paid from their assets first; Abernethy is an unsecured creditor.", 4: "A creditor petitions in its own right; no member's consent is needed." },
           why: "After a winding-up order, actions against the company need the court's permission, and between petition and order the court may appoint a provisional liquidator to protect the assets.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };
