@@ -316,7 +316,7 @@
       answer: 0,
       wrong: { 1: "Absorbing costs into units is absorption costing, not CVP.", 2: "Sharing overheads between cost centres is apportionment.", 3: "Comparing actual and standard costs is variance analysis." },
       why: "CVP analysis uses contribution to show how profit responds to changes in volume, price and costs, for example to find break-even.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2a-02", o: "c2a", type: "mr", marks: 2, diff: 1,
@@ -331,7 +331,7 @@
       answer: [1, 3],
       wrong: { 0: "CVP assumes a constant selling price; a falling price is one of its limits.", 2: "CVP assumes production equals sales, so inventory does not change.", 4: "Fixed cost per unit falls as output rises, because the total is constant." },
       why: "CVP assumes straight-line behaviour: fixed costs constant in total and variable cost per unit constant, within the relevant range.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2a-03", o: "c2a", type: "match", marks: 2, diff: 2,
@@ -345,11 +345,11 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 0],
       why: "Contribution per unit is constant, but profit per unit changes because fixed costs are spread over more or fewer units. Every cost must be fixed or variable, and production is assumed to equal sales.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2a-04", o: "c2a", type: "num", marks: 2, diff: 1,
-      stem: "Aldrex Co sells one product at $40 a unit. Variable cost is $24 a unit and fixed costs are $50,000 a year. What profit will Aldrex make if it sells 5,000 units? Give your answer to the nearest $.",
+      stem: "Aldrevan Co sells one product at $40 a unit. Variable cost is $24 a unit and fixed costs are $50,000 a year. What profit will Aldrevan make if it sells 5,000 units? Give your answer to the nearest $.",
       answer: { value: 30000, dp: 0, unit: "$" },
       steps: [
         "Contribution per unit = $40 - $24 = $16.",
@@ -357,7 +357,7 @@
         "Profit = $80,000 - $50,000 = $30,000."
       ],
       why: "Profit = total contribution - fixed costs. Each unit contributes $16 towards the fixed costs of $50,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2a-05", o: "c2a", type: "mc", marks: 2, diff: 2,
@@ -366,7 +366,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: fixed costs are constant in total, so per unit they fall as volume rises.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: multi-product CVP relies on a constant mix." },
       why: "Multi-product CVP works with a weighted average, which needs a constant mix. It is total fixed cost that is constant, not fixed cost per unit.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2a-06", o: "c2a", type: "mc", marks: 2, diff: 1,
@@ -380,7 +380,7 @@
       answer: 2,
       wrong: { 0: "Costs rising in proportion to output are variable costs.", 1: "Fixed cost per unit falls as output rises, not the total.", 3: "Stepped fixed costs are a limit of CVP, not its assumption within a range." },
       why: "CVP treats fixed costs as constant in total within the relevant range, so they can be set against total contribution.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2a-07", o: "c2a", type: "mc", marks: 2, diff: 2,
@@ -394,7 +394,7 @@
       answer: 3,
       wrong: { 0: "A constant selling price is assumed, which makes revenue a straight line.", 1: "Every cost is assumed to be either fixed or variable.", 2: "CVP assumes no change in inventory." },
       why: "CVP assumes the variable cost per unit is constant. Unit costs that fall with volume, as with bulk discounts, break the straight-line assumption.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2a-08", o: "c2a", type: "mc", marks: 2, diff: 2,
@@ -408,7 +408,7 @@
       answer: 1,
       wrong: { 0: "The discount changes material cost per unit, a variable cost, not fixed costs.", 2: "The discount is on a cost Bonniver pays, not on its selling price.", 3: "Nothing in the scenario changes the mix of products sold." },
       why: "A bulk discount makes material cost per unit lower at higher volumes, so the variable cost line is no longer straight.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2a-09", o: "c2a", type: "mc", marks: 2, diff: 2,
@@ -422,7 +422,7 @@
       answer: 1,
       wrong: { 0: "Customers' price limits are about demand, not the range in which CVP holds.", 2: "Relevant costs are a decision-making idea, not a range of output.", 3: "Sales between break-even and budget are the margin of safety." },
       why: "The relevant range is the band of activity within which fixed costs stay fixed and price and unit variable cost stay constant, so CVP gives reliable answers.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2a-10", o: "c2a", type: "num", marks: 2, diff: 2,
@@ -434,7 +434,7 @@
         "Profit = $108,000 - $60,000 = $48,000."
       ],
       why: "With fixed costs unchanged, every extra unit adds its full contribution to profit: 1,200 more units add $18,000 to the old profit of $30,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2a-11", o: "c2a", type: "mc", marks: 2, diff: 3,
@@ -448,7 +448,7 @@
       answer: 2,
       wrong: { 0: "CVP charges all fixed costs of the period against contribution, not just those of units sold.", 1: "CVP deals with sales volume; variable costs of unsold units are not the cause of the difference.", 3: "Absorption costing absorbs fixed overhead at a predetermined rate; the issue is how much sits in inventory." },
       why: "CVP assumes production equals sales and charges all fixed costs to the period. When inventory rises, absorption costing defers some fixed overhead in inventory, so its profit is higher.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2a-12", o: "c2a", type: "mc", marks: 2, diff: 1,
@@ -462,7 +462,7 @@
       answer: 2,
       wrong: { 0: "Revenue of $25 must first pay the $15 variable cost.", 1: "The order is the other way: contribution covers fixed costs first, then adds to profit.", 3: "$15 is the variable cost; contribution is $25 - $15 = $10." },
       why: "Contribution per unit is $10. Up to break-even it pays off the fixed costs; after that each unit adds $10 to profit.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2a-13", o: "c2a", type: "match", marks: 2, diff: 2,
@@ -476,7 +476,7 @@
       cols: ["Constant selling price", "Constant fixed costs", "Constant sales mix", "Constant variable cost per unit"],
       answer: [0, 1, 2, 3],
       why: "Price cuts change revenue per unit; a new shift steps up fixed costs; switching models changes the mix; overtime premiums raise labour cost per unit near capacity.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2a-14", o: "c2a", type: "mc", marks: 2, diff: 2,
@@ -490,7 +490,7 @@
       answer: 3,
       wrong: { 0: "In the long term all costs become variable; in the short term some are fixed.", 1: "Inventory can change in any period; CVP assumes it does not.", 2: "Sales are never certain; CVP simply treats them as known." },
       why: "CVP's assumptions of fixed costs, constant price and constant unit cost are closest to true over a short period and a narrow range of activity.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2a-15", o: "c2a", type: "num", marks: 2, diff: 3,
@@ -503,7 +503,7 @@
         "Profit at 5,000 units = 5,000 x $12 - $40,000 = $20,000."
       ],
       why: "CVP needs costs split into fixed and variable parts; the high-low method does this from two activity levels. Then profit = contribution - fixed costs.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // c2b: break-even point and margin of safety
     {
@@ -515,7 +515,7 @@
         "Break-even = $84,000 ÷ $12 = 7,000 units."
       ],
       why: "At break-even, total contribution just covers fixed costs, so break-even units = fixed costs ÷ contribution per unit.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2b-02", o: "c2b", type: "mc", marks: 2, diff: 2,
@@ -524,7 +524,7 @@
       answer: 2,
       wrong: { 0: "This divides by 60%, the variable cost ratio, instead of the C/S ratio.", 1: "This multiplies fixed costs by the C/S ratio instead of dividing.", 3: "This adds 40% to fixed costs as if it were a mark-up." },
       why: "Break-even revenue = fixed costs ÷ C/S ratio = $120,000 ÷ 0.40 = $300,000. Each $1 of sales contributes 40 cents.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2b-03", o: "c2b", type: "num", marks: 2, diff: 1,
@@ -535,7 +535,7 @@
         "As a percentage = 2,500 ÷ 10,000 x 100 = 25%."
       ],
       why: "The margin of safety is measured against budgeted sales: sales can fall 25% before a loss.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2b-04", o: "c2b", type: "num", marks: 2, diff: 2,
@@ -547,7 +547,7 @@
         "Margin of safety = 10,000 - 8,500 = 1,500 units."
       ],
       why: "Margin of safety = budgeted sales - break-even sales. Break-even comes first, from fixed costs ÷ contribution per unit.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2b-05", o: "c2b", type: "mc", marks: 2, diff: 1,
@@ -561,28 +561,28 @@
       answer: 1,
       wrong: { 0: "The margin of safety measures sales headroom, not the profit margin.", 2: "Break-even sales would be 70% of budget.", 3: "The C/S ratio is contribution ÷ revenue, a different measure." },
       why: "The margin of safety is the fall in sales from budget that would bring the business to break-even; beyond it, a loss is made.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2b-06", o: "c2b", type: "num", marks: 2, diff: 2,
-      stem: "Marovex Co sells one product at $45 with a variable cost of $27, and its fixed costs are $180,000. It plans to rent extra premises, adding $36,000 to fixed costs, with price and unit cost unchanged. What will the new break-even point be in units? Give your answer to the nearest unit.",
-      answer: { value: 12000, dp: 0, unit: "units" },
+      stem: "Marovex Co sells one product at $50 with a variable cost of $30, and its fixed costs are $180,000. It plans to rent extra premises, adding $40,000 to fixed costs, with price and unit cost unchanged. What will the new break-even point be in units? Give your answer to the nearest unit.",
+      answer: { value: 11000, dp: 0, unit: "units" },
       steps: [
-        "Contribution per unit = $45 - $27 = $18.",
-        "New fixed costs = $180,000 + $36,000 = $216,000.",
-        "New break-even = $216,000 ÷ $18 = 12,000 units (up from 10,000)."
+        "Contribution per unit = $50 - $30 = $20.",
+        "New fixed costs = $180,000 + $40,000 = $220,000.",
+        "New break-even = $220,000 ÷ $20 = 11,000 units (up from 9,000)."
       ],
-      why: "Higher fixed costs need more contribution to cover them, so break-even rises by $36,000 ÷ $18 = 2,000 units.",
-      rev: []
+      why: "Higher fixed costs need more contribution to cover them, so break-even rises by $40,000 ÷ $20 = 2,000 units.",
+      rev: ["fact"]
     },
     {
       id: "c2b-07", o: "c2b", type: "mc", marks: 2, diff: 2,
-      stem: "Norvell Co sells one product at $40 with a variable cost of $24 and fixed costs of $96,000, so it breaks even at 6,000 units. It plans to cut the selling price by 10%, with costs unchanged. What will the new break-even point be?",
+      stem: "Norvessa Co sells one product at $40 with a variable cost of $24 and fixed costs of $96,000, so it breaks even at 6,000 units. It plans to cut the selling price by 10%, with costs unchanged. What will the new break-even point be?",
       options: ["6,600 units", "2,667 units", "6,000 units", "8,000 units"],
       answer: 3,
       wrong: { 0: "This raises the old break-even by 10%, but contribution falls by 25%, not 10%.", 1: "This divides fixed costs by the new price instead of the new contribution.", 2: "This is the old break-even; a lower price cuts contribution per unit." },
       why: "New price = $36, so contribution = $36 - $24 = $12. Break-even = $96,000 ÷ $12 = 8,000 units.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2b-08", o: "c2b", type: "mc", marks: 2, diff: 1,
@@ -591,7 +591,7 @@
       answer: 3,
       wrong: { 0: "The base is the budget, the level from which sales would fall.", 1: "Contribution is not the base of the margin of safety.", 2: "Fixed costs are used for break-even itself, not the margin of safety." },
       why: "The margin of safety shows how far sales can fall from budget, so it is expressed as a share of budgeted sales.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2b-09", o: "c2b", type: "num", marks: 2, diff: 2,
@@ -603,7 +603,7 @@
         "Units of B = 1,200 x 2 = 2,400."
       ],
       why: "With a constant mix, treat a batch in the mix ratio as one unit. Break-even batches times B's share of each batch gives B's units.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2b-10", o: "c2b", type: "match", marks: 2, diff: 2,
@@ -617,7 +617,7 @@
       cols: ["Rises", "Falls", "No change"],
       answer: [0, 1, 0, 2],
       why: "Break-even = fixed costs ÷ (price - variable cost). Higher fixed costs or unit cost raise it; a higher price lowers it. Budgeted volume affects the margin of safety, not break-even.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2b-11", o: "c2b", type: "mc", marks: 2, diff: 2,
@@ -626,7 +626,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: a margin of safety is relative; a small firm can have a wide margin and a small profit.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: for one product, units x price gives revenue." },
       why: "For one product, break-even revenue = break-even units x price. The margin of safety measures risk, not the size of profit.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2b-12", o: "c2b", type: "mc", marks: 2, diff: 2,
@@ -640,7 +640,7 @@
       answer: 2,
       wrong: { 0: "A smaller margin of safety means more exposure, not less.", 1: "The margin of safety is not a profit margin.", 3: "The margin of safety compares break-even with budget; it says nothing about timing." },
       why: "With a 5% margin of safety, sales only need to fall 5% below budget for Quarrin to make a loss: higher fixed costs have raised its risk.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2b-13", o: "c2b", type: "num", marks: 2, diff: 2,
@@ -653,7 +653,7 @@
         "In revenue = 1,500 x $60 = $90,000."
       ],
       why: "The margin of safety in revenue is the margin in units times the selling price, or budgeted revenue less break-even revenue ($540,000 - $450,000).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2b-14", o: "c2b", type: "mc", marks: 2, diff: 2,
@@ -662,7 +662,7 @@
       answer: 1,
       wrong: { 0: "This divides the margin of 2,000 units by break-even sales of 8,000 instead of budget.", 2: "This is break-even as a share of budget, not the margin of safety.", 3: "This is the contribution per unit, not a percentage of sales." },
       why: "Break-even = $64,000 ÷ $8 = 8,000 units, so the margin is 2,000 units: 2,000 ÷ 10,000 = 20% of budgeted sales.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2b-15", o: "c2b", type: "num", marks: 2, diff: 3,
@@ -675,7 +675,7 @@
         "Break-even point = 6,500 units."
       ],
       why: "With stepped fixed costs, work out break-even with each level of fixed cost and keep only an answer that falls inside its own range.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // c2c: the C/S ratio
     {
@@ -687,7 +687,7 @@
         "C/S ratio = $28 ÷ $80 x 100 = 35%."
       ],
       why: "The C/S ratio is contribution divided by sales revenue; per unit it is unit contribution ÷ selling price.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2c-02", o: "c2c", type: "num", marks: 2, diff: 2,
@@ -699,7 +699,7 @@
         "Weighted C/S ratio = ($100,000 + $55,000) ÷ $500,000 x 100 = 31%."
       ],
       why: "The weighted ratio is total contribution over total revenue, so X, with four times Y's revenue, carries four times the weight; a simple average would give 40%.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2c-03", o: "c2c", type: "mc", marks: 2, diff: 2,
@@ -708,7 +708,7 @@
       answer: 1,
       wrong: { 0: "This is a simple average of 20% and 60%, ignoring that P has three times Q's revenue.", 2: "This adds the two ratios together.", 3: "This weights each ratio by the other product's revenue, the wrong way round." },
       why: "Contribution = $150,000 x 20% + $50,000 x 60% = $30,000 + $30,000 = $60,000. C/S ratio = $60,000 ÷ $200,000 = 30%.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2c-04", o: "c2c", type: "num", marks: 2, diff: 1,
@@ -719,7 +719,7 @@
         "= $117,000 ÷ 0.36 = $325,000."
       ],
       why: "Each $1 of sales in the mix contributes 36 cents, so $325,000 of sales contributes exactly the $117,000 of fixed costs.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2c-05", o: "c2c", type: "mc", marks: 2, diff: 2,
@@ -733,7 +733,7 @@
       answer: 3,
       wrong: { 0: "A larger share of the higher-ratio product raises contribution per $1 of sales.", 1: "More H raises the weighted ratio, it does not lower it.", 2: "Break-even revenue depends on the C/S ratio as well as fixed costs." },
       why: "Shifting the mix towards the product with the higher C/S ratio raises the weighted ratio, so less revenue is needed to cover the same fixed costs.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2c-06", o: "c2c", type: "num", marks: 2, diff: 1,
@@ -744,7 +744,7 @@
         "Profit = $70,000 - $50,000 = $20,000."
       ],
       why: "Contribution = revenue x C/S ratio; profit is what is left after fixed costs.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2c-07", o: "c2c", type: "mc", marks: 2, diff: 1,
@@ -753,7 +753,7 @@
       answer: 2,
       wrong: { 0: "Fixed costs ÷ C/S ratio gives break-even revenue; they are not its base.", 1: "Contribution ÷ variable costs is not a CVP measure.", 3: "Contribution ÷ profit is not a CVP measure." },
       why: "The contribution to sales ratio is contribution ÷ sales revenue: the contribution earned on each $1 of sales.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2c-08", o: "c2c", type: "num", marks: 2, diff: 3,
@@ -766,7 +766,7 @@
         "C/S ratio = $35,000 ÷ $100,000 x 100 = 35%."
       ],
       why: "With fixed costs unchanged, a change in profit equals the change in contribution, so change in profit ÷ change in revenue gives the C/S ratio.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2c-09", o: "c2c", type: "num", marks: 2, diff: 2,
@@ -778,7 +778,7 @@
         "C/S ratio = $41 ÷ $90 x 100 = 45.56%, so 45.6%."
       ],
       why: "With a mix in units, build a batch in the mix ratio and divide its contribution by its revenue.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2c-10", o: "c2c", type: "mc", marks: 2, diff: 2,
@@ -787,7 +787,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: the C/S ratio uses contribution, which fixed costs do not affect.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct: contribution stays the same while revenue per unit rises." },
       why: "Fixed costs do not enter the C/S ratio. If price and unit cost rise by the same amount, contribution per unit is unchanged but price is higher, so the ratio falls.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2c-11", o: "c2c", type: "mr", marks: 2, diff: 2,
@@ -802,7 +802,7 @@
       answer: [0, 2],
       wrong: { 1: "Fixed costs do not enter the C/S ratio.", 3: "Volume changes total contribution and revenue in proportion, so the ratio is unchanged.", 4: "Higher unit cost lowers contribution per $1 of sales." },
       why: "C/S ratio = (price - unit variable cost) ÷ price. A higher price or a lower unit variable cost raises it; fixed costs and volume do not change it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2c-12", o: "c2c", type: "mc", marks: 2, diff: 2,
@@ -816,19 +816,19 @@
       answer: 1,
       wrong: { 0: "The aim is the most extra contribution, which comes from the higher ratio.", 2: "$41,000 is G's whole extra contribution, not the difference from F.", 3: "The same revenue earns different contribution at different C/S ratios." },
       why: "$100,000 of extra revenue adds $41,000 of contribution for G and $32,000 for F, so G adds $9,000 more.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2c-13", o: "c2c", type: "num", marks: 2, diff: 2,
-      stem: "Felbrandt Co sells a product for $60, with a variable cost of $36, giving a C/S ratio of 40%. Its supplier will raise material prices next year, adding $3 to the variable cost per unit. The selling price will not change. What will the new C/S ratio be? Give your answer as a percentage, to the nearest whole number.",
-      answer: { value: 35, dp: 0, unit: "%" },
+      stem: "Felbrandt Co sells a product for $75, with a variable cost of $45, giving a C/S ratio of 40%. Its supplier will raise material prices next year, adding $6 to the variable cost per unit. The selling price will not change. What will the new C/S ratio be? Give your answer as a percentage, to the nearest whole number.",
+      answer: { value: 32, dp: 0, unit: "%" },
       steps: [
-        "New variable cost = $36 + $3 = $39.",
-        "New contribution = $60 - $39 = $21.",
-        "New C/S ratio = $21 ÷ $60 x 100 = 35%."
+        "New variable cost = $45 + $6 = $51.",
+        "New contribution = $75 - $51 = $24.",
+        "New C/S ratio = $24 ÷ $75 x 100 = 32%."
       ],
-      why: "A higher unit variable cost at the same price cuts contribution per $1 of sales from 40 cents to 35 cents.",
-      rev: []
+      why: "A higher unit variable cost at the same price cuts contribution per $1 of sales from 40 cents to 32 cents.",
+      rev: ["fact"]
     },
     {
       id: "c2c-14", o: "c2c", type: "match", marks: 2, diff: 2,
@@ -842,7 +842,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "The C/S ratio is the P/V ratio and is constant for one product under CVP's assumptions. A mix's ratio is weighted by revenue, and break-even revenue is fixed costs divided by the ratio.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2c-15", o: "c2c", type: "mc", marks: 2, diff: 3,
@@ -851,7 +851,7 @@
       answer: 1,
       wrong: { 0: "This is the total break-even revenue of the mix, not Q's share.", 2: "This divides fixed costs by Q's ratio alone, as if only Q were sold.", 3: "This is P's share of break-even revenue." },
       why: "Weighted C/S = (1 x 50% + 3 x 30%) ÷ 4 = 35%. Break-even revenue = $70,000 ÷ 0.35 = $200,000, of which Q earns three quarters: $150,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // c2d: target profit
     {
@@ -863,7 +863,7 @@
         "Units needed = $120,000 ÷ $15 = 8,000 units."
       ],
       why: "Contribution must cover fixed costs and then provide the target profit: units = (fixed costs + target profit) ÷ contribution per unit.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2d-02", o: "c2d", type: "num", marks: 2, diff: 1,
@@ -874,7 +874,7 @@
         "Revenue needed = $210,000 ÷ 0.35 = $600,000."
       ],
       why: "Revenue for a target = (fixed costs + target profit) ÷ C/S ratio.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2d-03", o: "c2d", type: "mc", marks: 2, diff: 3,
@@ -883,7 +883,7 @@
       answer: 3,
       wrong: { 0: "This uses the after-tax target without grossing it up for tax.", 1: "This covers fixed costs only: it is the break-even point.", 2: "This covers the pre-tax profit only, ignoring fixed costs." },
       why: "Pre-tax profit = $45,000 ÷ (1 - 0.25) = $60,000. Units = ($100,000 + $60,000) ÷ $20 = 8,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2d-04", o: "c2d", type: "num", marks: 2, diff: 2,
@@ -895,7 +895,7 @@
         "Price = $18 + $17 = $35."
       ],
       why: "Turn the target formula round: the contribution each unit must earn, plus its variable cost, gives the price.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2d-05", o: "c2d", type: "num", marks: 2, diff: 2,
@@ -907,7 +907,7 @@
         "Units of B = 2,000 x 3 = 6,000."
       ],
       why: "With a constant mix in units, find the batches needed for the target, then multiply by B's number in each batch.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2d-06", o: "c2d", type: "mc", marks: 2, diff: 3,
@@ -916,7 +916,7 @@
       answer: 3,
       wrong: { 0: "This is break-even revenue, ignoring the profit target.", 1: "This divides by the profit margin alone.", 2: "This adds the margin to the C/S ratio instead of deducting it." },
       why: "Profit = 0.45R - $100,000 = 0.20R, so 0.25R = $100,000 and R = $400,000. A margin target comes off the C/S ratio.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2d-07", o: "c2d", type: "num", marks: 2, diff: 1,
@@ -927,7 +927,7 @@
         "Extra units = $24,000 ÷ $8 = 3,000 units."
       ],
       why: "A fixed cost is covered by contribution, so the campaign must generate $24,000 of extra contribution: 3,000 units at $8.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2d-08", o: "c2d", type: "mc", marks: 2, diff: 1,
@@ -936,7 +936,7 @@
       answer: 3,
       wrong: { 0: "Variable costs are already deducted in contribution per unit.", 1: "Break-even units are an answer, not part of the required contribution.", 2: "The selling price is already in contribution per unit." },
       why: "Contribution must cover fixed costs and then the target profit, so the two are added before dividing.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2d-09", o: "c2d", type: "num", marks: 2, diff: 2,
@@ -947,7 +947,7 @@
         "Revenue needed = $250,000 ÷ 0.40 = $625,000."
       ],
       why: "For a constant mix, the weighted C/S ratio converts the required contribution into revenue.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2d-10", o: "c2d", type: "mc", marks: 2, diff: 2,
@@ -956,7 +956,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: an after-tax target must be grossed up to pre-tax profit.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: with a target of nil the formula gives break-even." },
       why: "The target formula with a target of nil is the break-even formula. Contribution and fixed costs are pre-tax, so an after-tax target must be grossed up.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2d-11", o: "c2d", type: "num", marks: 2, diff: 2,
@@ -968,7 +968,7 @@
         "Units needed = $240,000 ÷ $15 = 16,000 units."
       ],
       why: "With fixed costs unchanged, keeping profit the same means keeping total contribution at $240,000 at the lower unit contribution.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2d-12", o: "c2d", type: "num", marks: 2, diff: 2,
@@ -980,7 +980,7 @@
         "Units needed = $200,000 ÷ $25 = 8,000 units."
       ],
       why: "A target return on capital is turned into a target profit first, then added to fixed costs.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2d-13", o: "c2d", type: "match", marks: 2, diff: 2,
@@ -994,7 +994,7 @@
       cols: ["More units", "Fewer units", "No change"],
       answer: [0, 1, 0, 0],
       why: "Units = (fixed costs + target) ÷ contribution per unit. A higher target or fixed costs raise the numerator; a lower price cuts contribution; a lower unit cost raises it, so fewer units are needed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2d-14", o: "c2d", type: "mc", marks: 2, diff: 2,
@@ -1008,7 +1008,7 @@
       answer: 0,
       wrong: { 1: "Multiplying by the C/S ratio gives a smaller number, not the revenue needed.", 2: "This converts only fixed costs into revenue; the target also needs revenue at the C/S ratio.", 3: "The target adds to what contribution must cover; it is not deducted." },
       why: "Each $1 of sales earns contribution equal to the C/S ratio, so the revenue needed is the required contribution divided by the ratio.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2d-15", o: "c2d", type: "num", marks: 2, diff: 2,
@@ -1020,7 +1020,7 @@
         "Revenue needed = $100,000 ÷ 0.40 = $250,000 (10,000 units at $25)."
       ],
       why: "Revenue for a target = (fixed costs + target profit) ÷ C/S ratio; the same answer comes from 10,000 units x $25.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // c2e: break-even and profit-volume charts
     {
@@ -1030,7 +1030,7 @@
       answer: 2,
       wrong: { 0: "Revenue and variable cost start at the origin; total cost includes fixed costs even with no output.", 1: "Break-even is where total cost meets the revenue line, not the axis.", 3: "Variable costs are nil at zero output." },
       why: "At zero output there are no variable costs, so total cost equals fixed costs, which is where the line starts.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2e-02", o: "c2e", type: "num", marks: 2, diff: 2,
@@ -1044,7 +1044,7 @@
         "Break-even = $120,000 ÷ $16 = 7,500 units, where the two lines cross."
       ],
       why: "The lines cross where revenue equals total cost. The chart's figures give fixed costs, price and unit cost, and break-even = fixed costs ÷ contribution per unit.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2e-03", o: "c2e", type: "num", marks: 2, diff: 2,
@@ -1057,7 +1057,7 @@
         "C/S ratio = slope = $150,000 ÷ $500,000 x 100 = 30%."
       ],
       why: "When the horizontal axis is revenue, the slope of the profit line is the contribution per $1 of sales, the C/S ratio.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2e-04", o: "c2e", type: "num", marks: 2, diff: 2,
@@ -1070,7 +1070,7 @@
         "Break-even revenue = $48,000 ÷ 0.25 = $192,000."
       ],
       why: "The P/V line starts at minus fixed costs and its slope is the C/S ratio; it crosses zero at fixed costs ÷ C/S ratio.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2e-05", o: "c2e", type: "mc", marks: 2, diff: 2,
@@ -1084,7 +1084,7 @@
       answer: 2,
       wrong: { 0: "Each unit sold adds its price less its variable cost to profit, not its whole price.", 1: "The variable cost is a cost; profit rises by what is left after it.", 3: "Fixed costs are where the line starts, not its slope." },
       why: "Each extra unit sold adds its contribution to profit, so against units the slope is contribution per unit; against revenue it is the C/S ratio.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2e-06", o: "c2e", type: "mc", marks: 2, diff: 2,
@@ -1098,7 +1098,7 @@
       answer: 0,
       wrong: { 1: "That describes a profit-volume chart.", 2: "That describes a multi-product profit-volume chart.", 3: "A basic break-even chart usually shows this fixed cost line; a contribution chart replaces it with variable cost." },
       why: "A contribution chart draws variable cost from the origin with total cost parallel above it, so the gap between revenue and variable cost, contribution, is visible.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2e-07", o: "c2e", type: "match", marks: 2, diff: 2,
@@ -1112,7 +1112,7 @@
       cols: ["Break-even revenue", "Fixed costs, as a loss", "C/S ratio", "Margin of safety"],
       answer: [0, 1, 2, 3],
       why: "The line starts at minus fixed costs, rises at the C/S ratio and crosses zero at break-even; the gap from there to budget is the margin of safety.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2e-08", o: "c2e", type: "mc", marks: 2, diff: 2,
@@ -1121,7 +1121,7 @@
       answer: 0,
       wrong: { 1: "This is the order they are listed, not the order of C/S ratio.", 2: "This is lowest ratio first, the reverse of the rule.", 3: "R has the lowest ratio, so it comes last, not second." },
       why: "Products are plotted from the highest C/S ratio to the lowest, so the line is steepest first: Q (50%), P (35%), R (20%).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2e-09", o: "c2e", type: "num", marks: 2, diff: 3,
@@ -1135,7 +1135,7 @@
         "Break-even on the plotted line = $200,000 + $75,000 = $275,000."
       ],
       why: "On the multi-product chart, products are added highest C/S ratio first; break-even falls inside C's segment, after B's revenue plus enough of C's.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2e-10", o: "c2e", type: "mc", marks: 2, diff: 3,
@@ -1149,7 +1149,7 @@
       answer: 0,
       wrong: { 1: "Selling only the best product is shown by the first, steepest segment.", 2: "Fixed costs are shown at the start of the line, not by its slope.", 3: "Selling in order of C/S ratio is what the bent line shows." },
       why: "The straight line has the slope of the weighted C/S ratio, so it shows profit as revenue grows with every product in its budgeted share.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2e-11", o: "c2e", type: "mc", marks: 2, diff: 1,
@@ -1163,7 +1163,7 @@
       answer: 1,
       wrong: { 0: "This is the distance to break-even, the loss-making range.", 2: "The gap between these lines is a vertical distance: variable cost.", 3: "The vertical gap between these lines is profit or loss." },
       why: "The margin of safety is how far sales can fall from budget to break-even, read along the volume axis.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2e-12", o: "c2e", type: "num", marks: 2, diff: 3,
@@ -1177,7 +1177,7 @@
         "Margin of safety = (6,500 - 5,000) ÷ 6,500 x 100 = 23.08%, so 23.1%."
       ],
       why: "Read fixed costs, price and unit cost from the chart, find break-even, then compare it with budgeted sales.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2e-13", o: "c2e", type: "mc", marks: 2, diff: 3,
@@ -1186,7 +1186,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: the constant-mix break-even is on the straight line, and comes later.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: the highest ratio gives the steepest slope." },
       why: "Plotting highest C/S ratio first makes the line steepest at the start. Its break-even assumes the best products sell first; a constant mix follows the straight line.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2e-14", o: "c2e", type: "mc", marks: 2, diff: 2,
@@ -1200,7 +1200,7 @@
       answer: 3,
       wrong: { 0: "The slope is contribution per unit, which has not changed.", 1: "Higher fixed costs mean a bigger loss at nil sales, so the line moves down.", 2: "The slope is unchanged; only the starting point moves." },
       why: "Higher fixed costs lower the starting point; the slope, contribution per unit, stays the same, so the line crosses zero at a higher volume.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2e-15", o: "c2e", type: "mc", marks: 2, diff: 2,
@@ -1214,7 +1214,7 @@
       answer: 3,
       wrong: { 0: "Revenue rises faster than total cost, so the lines cross at break-even.", 1: "Revenue rises with volume; fixed cost does not.", 2: "Revenue rises by the price per unit and variable cost by less, so they spread apart." },
       why: "Total cost is variable cost plus a constant fixed cost, so the two lines rise at the same rate, a fixed cost apart.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // c2f: limits of CVP
     {
@@ -1230,11 +1230,11 @@
       answer: [1, 3],
       wrong: { 0: "Finding profit at a planned volume is what CVP does.", 2: "Multi-product CVP works with a weighted average, given a constant mix.", 4: "Contribution is the basis of CVP." },
       why: "CVP assumes a constant price and fixed costs that do not change. In practice prices fall to win volume and fixed costs step up with capacity.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2f-02", o: "c2f", type: "mc", marks: 2, diff: 2,
-      stem: "Aurelle Co's break-even analysis assumes a selling price of $20 at every volume. Its marketing manager says that to sell more than 30,000 units, the price would have to fall to $17. Budgeted sales are 40,000 units. What is the main problem with the analysis?",
+      stem: "Aurevanta Co's break-even analysis for its only product assumes a selling price of $20 at every volume. Its marketing manager says that to sell more than 30,000 units, the price would have to fall to $17. Budgeted sales are 40,000 units. What is the main problem with the analysis?",
       options: [
         "The C/S ratio will be overstated above 30,000 units",
         "Fixed costs will be understated above 30,000 units",
@@ -1242,9 +1242,9 @@
         "The sales mix will change above 30,000 units"
       ],
       answer: 0,
-      wrong: { 1: "The price change affects revenue, not fixed costs.", 2: "Below 30,000 units the $20 price holds, so the analysis is right there.", 3: "Aurelle sells one product, so there is no mix." },
+      wrong: { 1: "The price change affects revenue, not fixed costs.", 2: "Below 30,000 units the $20 price holds, so the analysis is right there.", 3: "Aurevanta sells one product, so there is no mix." },
       why: "A lower price above 30,000 units means contribution per unit, and the C/S ratio, are lower than the analysis assumes: revenue is not a straight line.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2f-03", o: "c2f", type: "mc", marks: 2, diff: 2,
@@ -1258,7 +1258,7 @@
       answer: 2,
       wrong: { 0: "CVP can give profit at any volume, but the answer depends on its assumptions holding.", 1: "Unit costs may fall or rise at high volume; nothing says the ratio must be lower.", 3: "Fixed cost per unit usually falls with volume; the issue is that total fixed costs will step up." },
       why: "Cost behaviour was measured between 20,000 and 30,000 units. A second factory steps up fixed costs and may change unit costs, so the straight lines no longer hold.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2f-04", o: "c2f", type: "mc", marks: 2, diff: 2,
@@ -1272,7 +1272,7 @@
       answer: 3,
       wrong: { 0: "Break-even depends on the C/S ratio and fixed costs, not on how much is sold.", 1: "More units widen the margin of safety; they do not move break-even.", 2: "Break-even revenue also depends on the mix through the weighted C/S ratio." },
       why: "Multi-product CVP assumes a constant mix. A shift towards the low-margin product lowers the weighted C/S ratio, so more revenue is needed to break even.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2f-05", o: "c2f", type: "match", marks: 2, diff: 2,
@@ -1286,7 +1286,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 0],
       why: "CVP is a single-period model with no discounting. It needs costs split into fixed and variable parts, so errors flow through; stepped fixed costs create several break-even points; and it treats figures as certain.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2f-06", o: "c2f", type: "mc", marks: 2, diff: 2,
@@ -1295,7 +1295,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: CVP takes the price and volume as given and models no reactions.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: small changes stay within the relevant range." },
       why: "A small change is likely to stay inside the relevant range where CVP's straight lines hold. CVP models no market reactions; they must be judged separately.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2f-07", o: "c2f", type: "mc", marks: 2, diff: 1,
@@ -1304,7 +1304,7 @@
       answer: 2,
       wrong: { 0: "There is no 'competitive range' in CVP.", 1: "The budget is one volume; CVP holds over a range around current activity.", 3: "CVP applies to losses as well as profits." },
       why: "The relevant range is the band of activity over which fixed costs stay fixed and price and unit variable cost stay constant.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2f-08", o: "c2f", type: "mc", marks: 2, diff: 2,
@@ -1318,7 +1318,7 @@
       answer: 2,
       wrong: { 0: "A constant mix rarely holds, so this is a limitation.", 1: "Inventory changes do occur, so this is a limitation.", 3: "Many costs are semi-variable or stepped, so this is a limitation." },
       why: "Showing how a price change affects profit and break-even is one of CVP's uses, not a weakness.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2f-09", o: "c2f", type: "mc", marks: 2, diff: 2,
@@ -1332,7 +1332,7 @@
       answer: 1,
       wrong: { 0: "Picking the best case hides the risk instead of showing it.", 2: "Break-even cannot be found without variable cost.", 3: "Absorption costing does not remove uncertainty and blurs fixed and variable costs." },
       why: "CVP treats figures as certain. Sensitivity analysis, re-working break-even across the possible costs, shows how much the answer depends on the estimate.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2f-10", o: "c2f", type: "mc", marks: 2, diff: 2,
@@ -1346,7 +1346,7 @@
       answer: 1,
       wrong: { 0: "Cleaning, laundry and energy are partly variable.", 2: "Hotel prices often vary by season and demand, which is a further limitation.", 3: "CVP applies to any business with fixed and variable costs." },
       why: "Semi-variable costs must be split by an estimate such as the high-low method. If the split is wrong, contribution per guest and break-even are wrong too.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2f-11", o: "c2f", type: "mc", marks: 2, diff: 2,
@@ -1360,7 +1360,7 @@
       answer: 0,
       wrong: { 1: "Contribution does not disappear over time.", 2: "A break-even level of activity still exists, but its inputs change.", 3: "Over the long term all costs become variable, not fixed." },
       why: "CVP is a short-term, single-period model. Over years, capacity and fixed costs change and cash flows need discounting, which CVP does not do.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2f-12", o: "c2f", type: "num", marks: 2, diff: 3,
@@ -1372,7 +1372,7 @@
         "Under the budgeted 1:1 mix it was $180,000 ÷ $24 = 7,500 units."
       ],
       why: "Multi-product break-even holds only for the mix assumed. A shift towards the lower-contribution product lowers the average and raises break-even.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2f-13", o: "c2f", type: "match", marks: 2, diff: 2,
@@ -1386,7 +1386,7 @@
       cols: ["Production equals sales", "Constant selling price", "Constant variable cost per unit", "Constant sales mix"],
       answer: [0, 1, 2, 3],
       why: "Rising inventory breaks production equals sales; volume discounts on price break constant price; overtime premiums raise unit labour cost; a move to a cheaper range changes the mix.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2f-14", o: "c2f", type: "mc", marks: 2, diff: 3,
@@ -1400,7 +1400,7 @@
       answer: 1,
       wrong: { 0: "Absorbed overhead per unit does not change total fixed costs or the decision.", 2: "Last year's break-even is history; the question is what happens next.", 3: "The current C/S ratio is already in the analysis." },
       why: "CVP takes the 30% rise in volume as given. Whether it happens depends on demand's response to price and on competitors, which CVP does not model.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c2f-15", o: "c2f", type: "mc", marks: 2, diff: 2,
@@ -1414,7 +1414,7 @@
       answer: 0,
       wrong: { 1: "A supervisor is a fixed cost; contribution per unit is unchanged.", 2: "The C/S ratio is unaffected by fixed costs.", 3: "It can be calculated once the right level of fixed cost is used." },
       why: "Stepped fixed costs mean each step needs more contribution, so profit can fall back below zero after a step and break-even can occur more than once.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [
@@ -1432,7 +1432,7 @@
             "Break-even = $216,000 ÷ $18 = 12,000 units."
           ],
           why: "Break-even units = fixed costs ÷ contribution per unit.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-c2-01-2", type: "num", marks: 2, diff: 1,
@@ -1444,7 +1444,7 @@
             "As a percentage = 3,000 ÷ 15,000 x 100 = 20%."
           ],
           why: "The margin of safety is budgeted sales less break-even sales, measured against budgeted sales.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-c2-01-3", type: "mc", marks: 2, diff: 2,
@@ -1453,7 +1453,7 @@
           answer: 1,
           wrong: { 0: "This divides fixed costs by 60%, the variable cost ratio, instead of the C/S ratio of 40%.", 2: "This values break-even units at variable cost, not selling price.", 3: "This is budgeted revenue, not break-even revenue." },
           why: "C/S ratio = $18 ÷ $45 = 40%. Break-even revenue = $216,000 ÷ 0.40 = $540,000, the same as 12,000 units x $45.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-c2-01-4", type: "mc", marks: 2, diff: 3,
@@ -1462,7 +1462,7 @@
           answer: 3,
           wrong: { 0: "This applies the higher volume at the old price, ignoring the price cut.", 1: "This applies the price cut to budgeted volume, ignoring the rise in sales.", 2: "This cuts contribution per unit by 10% instead of the price." },
           why: "New price = $40.50; contribution = $40.50 - $27 = $13.50. Volume = 15,000 x 1.2 = 18,000. Profit = 18,000 x $13.50 - $216,000 = $27,000, down from $54,000.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-c2-01-5", type: "match", marks: 2, diff: 2,
@@ -1476,10 +1476,10 @@
           cols: ["True", "False"],
           answer: [0, 0, 1, 0],
           why: "A lower price cuts contribution, so break-even rises (to 16,000 units). CVP assumes a constant price and that production equals sales. Fixed costs do not enter the C/S ratio.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "mtq-c2-02", area: "c", o: ["c2c", "c2d", "c2e", "c2f"],
@@ -1496,7 +1496,7 @@
             "Weighted C/S ratio = $380,000 ÷ $1,000,000 x 100 = 38%."
           ],
           why: "The weighted ratio is total contribution ÷ total revenue in the budgeted mix.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-c2-02-2", type: "num", marks: 2, diff: 2,
@@ -1507,7 +1507,7 @@
             "Break-even revenue = $266,000 ÷ 0.38 = $700,000."
           ],
           why: "Break-even revenue for a constant mix = fixed costs ÷ weighted C/S ratio.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-c2-02-3", type: "num", marks: 2, diff: 2,
@@ -1519,7 +1519,7 @@
             "Revenue needed = $418,000 ÷ 0.38 = $1,100,000."
           ],
           why: "Revenue for a target = (fixed costs + target profit) ÷ weighted C/S ratio.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-c2-02-4", type: "mc", marks: 2, diff: 3,
@@ -1528,7 +1528,7 @@
           answer: 2,
           wrong: { 0: "This is break-even in the constant mix, which the straight line shows.", 1: "This divides fixed costs by Lark's ratio, as if Lark's sales had no limit.", 3: "This divides fixed costs by Finch's ratio, treating it as the average." },
           why: "Order: Lark (50%), Finch (40%), Wren (30%). After Lark and Finch: revenue $500,000, profit -$266,000 + $230,000 = -$36,000. Wren needs $36,000 ÷ 0.30 = $120,000, so $620,000.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-c2-02-5", type: "mr", marks: 2, diff: 2,
@@ -1543,16 +1543,16 @@
           answer: [0, 2],
           wrong: { 1: "The chart only presents the figures; it does not change them.", 3: "Making a profit does not undermine the analysis.", 4: "Different ratios are allowed for by weighting; the problem is if the weights change." },
           why: "The weighted C/S ratio holds only for the budgeted mix, so a switch to low-ratio Wren changes break-even. A step in fixed costs breaks the assumption of constant fixed costs.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   cr: [
     {
       id: "cr-c2-01", area: "c", o: ["c2b", "c2c", "c2d", "c2f"],
-      scenario: "Kordavi Co makes three products for garden centres: Fern, a planter; Ivy, a trellis; and Moss, a seed tray. The products are sold together through the same garden centres, and the budget assumes they sell in the constant mix shown below. All three are made in the same factory by the same staff. Fixed costs are $192,000 a year and do not differ between products. Kordavi has made a profit in each of the last three years, but the board is concerned that rising costs have narrowed its cushion against a poor season. The board has asked for the budget's break-even point and margin of safety, and for the sales revenue needed to earn a profit of $100,000, which the shareholders expect. Notes: (1) The sales director plans to promote Ivy heavily next year. She expects that, if the promotion succeeds, revenue will come 30% from Fern, 60% from Ivy and 10% from Moss, with selling prices and unit costs unchanged. (2) Ivy's main material is bought from one supplier, who gives a discount of 6% on orders above 4,000 units a year. The budget uses the full price. (3) The factory can make up to 17,000 units a year in total. Beyond that, a second shift would be needed, with an extra supervisor and higher heating and security costs. (4) Garden centres buy most of their stock in spring. Kordavi makes evenly through the year and holds the products in inventory until they are sold. (5) A competitor has launched a cheaper trellis, and the sales director thinks Ivy's price may have to fall if sales are to grow as planned.",
+      scenario: "Kordavi Co makes three products for garden centres: Fern, a planter; Ivy, a trellis; and Moss, a seed tray. The products are sold together through the same garden centres, and the budget assumes they sell in the constant mix shown below. All three are made in the same factory by the same staff. Fixed costs are $192,000 a year and do not differ between products. Kordavi has made a profit in each of the last three years, but the board is concerned that rising costs have narrowed its cushion against a poor season. The board has asked for the budget's break-even point and margin of safety, and for the sales revenue needed to earn a profit of $100,000, which the shareholders expect. Notes: (1) The sales director plans to promote Ivy heavily next year. She expects that, if the promotion succeeds, revenue will come 30% from Fern, 60% from Ivy and 10% from Moss, with selling prices and unit costs unchanged. (2) Ivy's main material is bought from one supplier, who gives a discount of 6% on orders above 4,000 units a year. The budget uses the full price. (3) The factory can make up to 18,000 units a year in total. Beyond that, a second shift would be needed, with an extra supervisor and higher heating and security costs. (4) Garden centres buy most of their stock in spring. Kordavi makes evenly through the year and holds the products in inventory until they are sold. (5) A competitor has launched a cheaper trellis, and the sales director thinks Ivy's price may have to fall if sales are to grow as planned.",
       table: { caption: "Kordavi Co: budget for next year", head: ["Product", "Units", "Price per unit ($)", "Variable cost per unit ($)"], rows: [["Fern", "6,000", "40.00", "24.00"], ["Ivy", "5,000", "60.00", "42.00"], ["Moss", "4,000", "25.00", "7.50"]] },
       items: [
         {
@@ -1575,7 +1575,7 @@
             "Margin of safety = ($640,000 - $480,000) ÷ $640,000 = 25.0%."
           ],
           why: "With a constant mix, the weighted C/S ratio gives break-even revenue, which is shared between products in the budgeted proportions; the margin of safety compares it with budgeted revenue.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "cr-c2-01-2", type: "num", marks: 3, diff: 2,
@@ -1587,31 +1587,32 @@
             "Revenue needed = $292,000 ÷ 0.40 = $730,000."
           ],
           why: "Revenue for a target profit = (fixed costs + target profit) ÷ weighted C/S ratio. It is 14% above budgeted revenue of $640,000.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "cr-c2-01-3", type: "write", marks: 5, diff: 2,
-          stem: "Explain what the budgeted break-even point and margin of safety tell Kordavi's board, and explain, with a supporting calculation, how the change in mix described in note 1 would affect break-even revenue.",
+          stem: "Explain what the budgeted break-even point and margin of safety tell Kordavi's board, and explain, with a supporting calculation, how the change in mix described in note 1 would affect break-even revenue. Points made correctly on your own figures from the first task earn the marks, even if those figures are wrong.",
           guide: [
-            { p: "Break-even revenue of $480,000 is the sales, in the budgeted mix, at which contribution just covers fixed costs of $192,000.", m: 1 },
+            { p: "Break-even revenue of $480,000 is the sales, in the budgeted mix, at which contribution just covers fixed costs of $192,000 (credit correct reasoning on the learner's own figures from the first task).", m: 1 },
             { p: "A margin of safety of 25% means sales could fall a quarter below budget (to $480,000) before Kordavi makes a loss: a reasonable cushion, but not a large one.", m: 1 },
-            { p: "Budgeted profit is only $64,000 against the $100,000 shareholders expect, so the budget does not meet the target without about $90,000 more revenue.", m: 1 },
+            { p: "Budgeted profit is only $64,000 ($256,000 contribution less $192,000 fixed costs), well short of the $100,000 shareholders expect, so the budget alone does not meet the target.", m: 1 },
             { p: "The new mix has a weighted C/S ratio of 30% x 40% + 60% x 30% + 10% x 70% = 37%.", m: 1 },
             { p: "Break-even revenue would rise to $192,000 ÷ 0.37 = about $519,000.", m: 1 },
             { p: "Explains why: Ivy has the lowest C/S ratio (30%) and Moss the highest (70%); shifting revenue to Ivy and away from Moss lowers contribution per $1 of sales.", m: 1 },
-            { p: "So the promotion must raise total revenue enough to outweigh the lower ratio, or profit falls even if sales grow; the board should not judge it on revenue alone.", m: 1 }
+            { p: "So the promotion must raise total revenue enough to outweigh the lower ratio, or profit falls even if sales grow; the board should judge it on contribution, not revenue, and might do better promoting a high-ratio product such as Moss.", m: 1 }
           ],
-          model: "At the budgeted mix, Kordavi earns 40 cents of contribution on each $1 of sales, so it must sell $480,000 to cover its fixed costs of $192,000. Budgeted revenue is $640,000, giving a margin of safety of 25%: sales could fall by a quarter before a loss is made. That is a reasonable cushion, but the budgeted profit of $64,000 is well short of the $100,000 shareholders expect, which needs revenue of $730,000. The break-even point holds only for the budgeted mix. If the promotion succeeds and revenue comes 30% from Fern, 60% from Ivy and 10% from Moss, the weighted C/S ratio becomes 30% x 40% + 60% x 30% + 10% x 70% = 37%, so break-even revenue rises to $192,000 ÷ 0.37, about $519,000. This is because Ivy earns the lowest C/S ratio, 30%, while Moss, which loses share, earns 70%. Each $1 of sales moved from Moss to Ivy loses 40 cents of contribution. The board should therefore judge the promotion by the total contribution it adds, not by the growth in revenue: unless total sales rise enough to make up for the poorer mix, profit and the margin of safety will both fall.",
-          rev: []
+          model: "At the budgeted mix, Kordavi earns 40 cents of contribution on each $1 of sales, so it must sell $480,000 to cover its fixed costs of $192,000. Budgeted revenue is $640,000, giving a margin of safety of 25%: sales could fall by a quarter before a loss is made. That is a reasonable cushion, but the budgeted profit of $64,000 ($256,000 of contribution less $192,000 of fixed costs) is well short of the $100,000 shareholders expect. The break-even point holds only for the budgeted mix. If the promotion succeeds and revenue comes 30% from Fern, 60% from Ivy and 10% from Moss, the weighted C/S ratio becomes 30% x 40% + 60% x 30% + 10% x 70% = 37%, so break-even revenue rises to $192,000 ÷ 0.37, about $519,000. This is because Ivy earns the lowest C/S ratio, 30%, while Moss, which loses share, earns 70%. Each $1 of sales moved from Moss to Ivy loses 40 cents of contribution. The board should therefore judge the promotion by the total contribution it adds, not by the growth in revenue: unless total sales rise enough to make up for the poorer mix, profit and the margin of safety will both fall.",
+          rev: ["solve", "fact"]
         },
         {
           id: "cr-c2-01-4", type: "write", marks: 6, diff: 2,
-          stem: "Discuss the limitations of cost-volume-profit analysis as a basis for Kordavi's planning, referring to notes 2 to 5.",
+          stem: "Discuss the limitations of cost-volume-profit analysis as a basis for Kordavi's planning, referring to notes 2 to 5. Points made correctly on your own figures from the earlier tasks earn the marks, even if those figures are wrong.",
           guide: [
             { p: "CVP assumes a constant variable cost per unit; the 6% discount on Ivy's material above 4,000 units means Ivy's unit cost falls with volume, so its contribution is understated in the budget.", m: 1 },
             { p: "The discount also means CVP's straight lines do not hold across all volumes: break-even and the target revenue would be slightly lower than calculated.", m: 1 },
-            { p: "CVP assumes fixed costs stay constant; output for the $100,000 target is about 17,100 units, above the 17,000 capacity, so a second shift would step up fixed costs.", m: 1 },
-            { p: "Stepped fixed costs mean the target revenue is understated and there may be more than one break-even point; CVP is valid only within the relevant range.", m: 1 },
+            { p: "CVP assumes fixed costs stay constant; the $100,000 target needs about 17,100 units in the budgeted mix (credit the learner's own target figure), close to the 18,000-unit capacity, so any further growth, such as from the promotion, would need a second shift and step up fixed costs.", m: 1 },
+            { p: "Beyond capacity, stepped fixed costs would make the calculated revenues too low and could give more than one break-even point; CVP is valid only within the relevant range.", m: 1 },
+            { p: "CVP depends on an accurate split of costs into fixed and variable, and is a short-term, single-period model that ignores the time value of money.", m: 1 },
             { p: "CVP assumes production equals sales; Kordavi builds inventory through the year, so under absorption costing reported profit by period will differ from the CVP figure.", m: 1 },
             { p: "Seasonal sales mean break-even is reached late in the year; an annual CVP figure says nothing about cash flow or monthly losses.", m: 1 },
             { p: "CVP assumes a constant selling price; competition may force Ivy's price down, lowering its C/S ratio and raising break-even.", m: 1 },
@@ -1619,11 +1620,11 @@
             { p: "CVP treats figures as certain; sensitivity analysis on Ivy's price, the mix and costs would show which estimates matter most.", m: 1 },
             { p: "It ignores qualitative factors, such as the effect on garden centres if Moss is under-promoted, and treats fixed costs as shared, giving no view of each product's own profit.", m: 1 }
           ],
-          model: "Cost-volume-profit analysis gives Kordavi a quick view of its break-even point and the sales it needs, but its assumptions fit Kordavi's position only partly. It assumes a constant variable cost per unit, yet Ivy's material carries a 6% discount on orders above 4,000 units a year. Ivy's budgeted 5,000 units qualify, so its contribution is understated and the break-even and target revenues are a little too high; more importantly, costs are not straight lines across all volumes. CVP also assumes fixed costs are constant. The $100,000 target needs revenue of $730,000, about 17,100 units in the budgeted mix, just over the factory's capacity of 17,000 units. A second shift would step up fixed costs for the supervisor, heating and security, so the true revenue needed is higher than calculated, and there could be more than one break-even point. The analysis is valid only within the relevant range. CVP assumes production equals sales, but Kordavi makes evenly and sells mainly in spring, so inventory builds up for much of the year. Under absorption costing, profit reported period by period will differ from the CVP figure, and an annual break-even point says nothing about when cash comes in. The model assumes a constant selling price, but the competitor's cheaper trellis may force Ivy's price down, cutting its C/S ratio and raising break-even. It assumes a constant mix, yet the promotion is designed to change it. Finally, CVP treats every figure as certain. Kordavi should test its results with sensitivity analysis on Ivy's price, the mix and costs, and weigh factors the model leaves out, such as how garden centres respond to the change of emphasis.",
-          rev: []
+          model: "Cost-volume-profit analysis gives Kordavi a quick view of its break-even point and the sales it needs, but its assumptions fit Kordavi's position only partly. It assumes a constant variable cost per unit, yet Ivy's material carries a 6% discount on orders above 4,000 units a year. Ivy's budgeted 5,000 units qualify, so its contribution is understated and the break-even and target revenues are a little too high; more importantly, costs are not straight lines across all volumes. CVP also assumes fixed costs are constant. The $100,000 target needs revenue of $730,000, about 17,100 units in the budgeted mix, close to the factory's capacity of 18,000 units. If the promotion or later growth took output past that level, a second shift would step up fixed costs for the supervisor, heating and security, so the revenue needed would be higher than calculated, and there could be more than one break-even point. The analysis is valid only within the relevant range. CVP assumes production equals sales, but Kordavi makes evenly and sells mainly in spring, so inventory builds up for much of the year. Under absorption costing, profit reported period by period will differ from the CVP figure, and an annual break-even point says nothing about when cash comes in. The model assumes a constant selling price, but the competitor's cheaper trellis may force Ivy's price down, cutting its C/S ratio and raising break-even. It assumes a constant mix, yet the promotion is designed to change it. Finally, CVP treats every figure as certain. Kordavi should test its results with sensitivity analysis on Ivy's price, the mix and costs, and weigh factors the model leaves out, such as how garden centres respond to the change of emphasis.",
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     }
   ]
 };

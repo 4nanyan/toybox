@@ -177,7 +177,7 @@
       answer: 2,
       wrong: { 0: "A cost already paid is sunk: no decision now can change it.", 1: "A full cost card includes absorbed fixed overheads and other items that may not change.", 3: "A variable cost is relevant only if the decision changes it; a fixed cost can be relevant too." },
       why: "A relevant cost is future, a cash flow and incremental: it arises because of the decision. Sunk, committed and non-cash costs fail these tests.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1a-02", o: "c1a", type: "mr", marks: 2, diff: 1,
@@ -192,7 +192,7 @@
       answer: [1, 3],
       wrong: { 0: "Head office rent is paid whatever is decided; an apportioned share is not an extra cost.", 2: "Depreciation is a book entry, not a cash flow.", 4: "The survey has already been paid for, so it is sunk." },
       why: "Overtime is an extra cash payment caused by the order, and the lost rent is an opportunity cost: both change because of the decision.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1a-03", o: "c1a", type: "match", marks: 2, diff: 2,
@@ -206,7 +206,7 @@
       cols: ["Relevant", "Not relevant"],
       answer: [1, 0, 0, 1],
       why: "The machine's price is sunk and the supervisor is paid either way. Extra electricity and the designer's fee arise only if the product is launched, so both are incremental, even though the fee is fixed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1a-04", o: "c1a", type: "num", marks: 2, diff: 2,
@@ -223,7 +223,7 @@
         "Relevant cost = $6,400 + $350 = $6,750."
       ],
       why: "Only future cash flows caused by the job count: the components and the extra power. Sunk, committed, apportioned and non-cash items are left out.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1a-05", o: "c1a", type: "mc", marks: 2, diff: 2,
@@ -232,7 +232,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: a committed cost will be paid whatever is decided, so it does not change with the decision.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct: depreciation spreads a past cost and involves no new cash." },
       why: "Being in the future is not enough: a relevant cost must also change because of the decision, which a committed cost does not. Depreciation is a non-cash book entry, so it is excluded.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1a-06", o: "c1a", type: "mc", marks: 2, diff: 1,
@@ -241,7 +241,7 @@
       answer: 2,
       wrong: { 0: "A committed cost is still to be paid in the future, under an earlier agreement.", 1: "An opportunity cost is a benefit given up, not money already spent.", 3: "An avoidable cost can still be saved, the opposite of money already spent." },
       why: "Money already spent is sunk. No decision now can change it, so it is never relevant.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1a-07", o: "c1a", type: "mc", marks: 2, diff: 1,
@@ -255,7 +255,7 @@
       answer: 3,
       wrong: { 0: "Being in the future is one of the tests: past costs are sunk.", 1: "Being a cash flow is one of the tests: depreciation and notional costs fail it.", 2: "Being incremental is one of the tests: costs that are the same either way do not matter." },
       why: "Relevant costs are future, cash and incremental. Whether a cost has been recorded in past accounts says nothing about whether the decision changes it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1a-08", o: "c1a", type: "mc", marks: 2, diff: 2,
@@ -269,7 +269,7 @@
       answer: 1,
       wrong: { 0: "The $40,000 has been spent whatever is decided, so the price need not cover it.", 2: "The $27,000 loss includes the sunk $40,000; on future cash flows the order gains.", 3: "This still treats the sunk $40,000 as if accepting could change it." },
       why: "Only future cash flows matter: $65,000 received less $52,000 to complete gives a gain of $13,000. The $40,000 already spent is sunk.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1a-09", o: "c1a", type: "mc", marks: 2, diff: 2,
@@ -278,7 +278,7 @@
       answer: 1,
       wrong: { 0: "This adds the absorbed fixed overhead of $2,500 to the variable cost and leaves out the hire.", 2: "This includes the absorbed fixed overhead of $2,500, which will not change.", 3: "This leaves out the machine hire, a fixed cost caused by the order." },
       why: "Relevant cost = variable cost 500 x $12 = $6,000 + machine hire $1,400 = $7,400. The absorbed overhead is not extra spending.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1a-10", o: "c1a", type: "mc", marks: 2, diff: 2,
@@ -287,7 +287,7 @@
       answer: 0,
       wrong: { 1: "This is three months' notional charge; no extra cash is paid and nothing is given up.", 2: "This is one month's notional charge, which is not a cash flow.", 3: "This is a year's notional charge, which is neither cash nor caused by the project." },
       why: "Notional rent is an internal charge, not a cash flow. The space would otherwise be empty, so using it gives up nothing: the relevant cost is nil.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1a-11", o: "c1a", type: "mc", marks: 2, diff: 2,
@@ -301,7 +301,7 @@
       answer: 0,
       wrong: { 1: "Head office costs continue; only the share charged to T would move to other products.", 2: "Depreciation is not a cash flow, and the machine is still used for other products.", 3: "The factory is still needed for the other products, so its rent continues." },
       why: "An avoidable cost would no longer be paid if the activity stopped. Material bought only for T would stop; shared and non-cash costs would not.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1a-12", o: "c1a", type: "mc", marks: 2, diff: 2,
@@ -315,7 +315,7 @@
       answer: 0,
       wrong: { 1: "A fixed cost caused by the decision, such as a new supervisor, is relevant.", 2: "How often a cost is paid does not decide relevance; whether the decision changes it does.", 3: "Absorbed overheads share out costs paid anyway; the total does not change." },
       why: "Relevance turns on whether the decision changes the cash spent. A fixed cost that arises only because of the decision is incremental and relevant.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1a-13", o: "c1a", type: "match", marks: 2, diff: 2,
@@ -329,7 +329,7 @@
       cols: ["Sunk", "Committed", "Opportunity", "Incremental"],
       answer: [0, 2, 1, 3],
       why: "Fees paid are sunk; lost rent is a benefit given up, an opportunity cost; lease payments that must be made are committed; staff hired only for the project are an incremental cost.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1a-14", o: "c1a", type: "mr", marks: 2, diff: 3,
@@ -344,7 +344,7 @@
       answer: [1, 3],
       wrong: { 0: "Fixed overheads are paid either way; the contract still adds $4,000.", 2: "Depreciation is rightly left out: it is not a cash flow.", 4: "The quote cost is sunk and does not affect the choice." },
       why: "Relevant costing is short-term and leaves out effects on future prices and on later orders. Knock-on price cuts and capacity needed for a better order are real reasons to think again.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1a-15", o: "c1a", type: "num", marks: 2, diff: 2,
@@ -357,7 +357,7 @@
         "Completing is better by $15,000 - $10,000 = $5,000."
       ],
       why: "Compare only future cash flows: completing nets $15,000 against $10,000 from selling now. The $80,000 spent is sunk and ignored.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // c1b: identify and calculate relevant costs
     {
@@ -370,7 +370,7 @@
         "Relevant cost = 800 x $5 = $4,000."
       ],
       why: "Material in regular use is valued at its replacement cost, even the part already held. The original cost of $4 and the resale value of $3 are not what using it gives up.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1b-02", o: "c1b", type: "mc", marks: 2, diff: 2,
@@ -379,7 +379,7 @@
       answer: 2,
       wrong: { 0: "This uses the resale value, but using Y in place of Z is worth more.", 1: "This uses the original cost, which is sunk.", 3: "This uses the replacement cost, but Y is not in regular use and would not be replaced." },
       why: "Y is not needed for regular work, so its relevant cost is the higher of its resale value ($2.50) and its value in another use ($3.20): 300 x $3.20 = $960.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1b-03", o: "c1b", type: "num", marks: 2, diff: 2,
@@ -391,7 +391,7 @@
         "Relevant cost = $900 + $1,360 = $2,260."
       ],
       why: "Material held with no other use is valued at its resale value; material that must be bought is valued at its purchase price. The original $3 a kg is sunk.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1b-04", o: "c1b", type: "mc", marks: 2, diff: 2,
@@ -400,7 +400,7 @@
       answer: 1,
       wrong: { 0: "This charges all 250 hours at the basic rate, but 200 of them are paid anyway.", 2: "This charges all 250 hours at the overtime rate.", 3: "This charges the 50 overtime hours at the basic rate, leaving out the premium." },
       why: "The 200 idle hours cost nothing extra. Only the 50 overtime hours add cost: 50 x $18 x 1.5 = $1,350.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1b-05", o: "c1b", type: "num", marks: 2, diff: 2,
@@ -412,7 +412,7 @@
         "Relevant cost = 100 x $35 = $3,500."
       ],
       why: "When scarce labour is taken from other work, the business pays the wage and also loses that work's contribution. P's contribution is after labour, so the wage is added back.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1b-06", o: "c1b", type: "mc", marks: 2, diff: 3,
@@ -421,7 +421,7 @@
       answer: 2,
       wrong: { 0: "This takes staff off Q at $22 + $12 = $34 an hour, dearer than the agency.", 1: "This charges only the wage of own staff, ignoring the contribution lost on Q.", 3: "This charges only the contribution lost on Q, without the wage." },
       why: "Moving own staff costs $22 + $36 ÷ 3 = $34 an hour; agency staff cost $31. The cheaper way is relevant: 120 x $31 = $3,720.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1b-07", o: "c1b", type: "num", marks: 2, diff: 2,
@@ -434,7 +434,7 @@
         "Relevant overhead = $1,800 + $450 = $2,250."
       ],
       why: "Variable overhead and any extra fixed spending caused by the contract are relevant. Absorbing existing fixed overhead adds no cash.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1b-08", o: "c1b", type: "num", marks: 2, diff: 2,
@@ -447,7 +447,7 @@
         "Relevant cost = $3,000 + $200 = $3,200."
       ],
       why: "The machine's relevant cost is the hire income given up, an opportunity cost, plus the extra cash its use causes. Depreciation is ignored.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1b-09", o: "c1b", type: "mc", marks: 2, diff: 2,
@@ -456,7 +456,7 @@
       answer: 2,
       wrong: { 0: "This is the net cost of buying and selling, dearer than hiring.", 1: "This ignores the $15,000 received when the machine is sold.", 3: "This is the difference between the two options, not the cost of either." },
       why: "Buying costs $24,000 - $15,000 = $9,000 net; hiring costs 3 x $2,500 = $7,500. The business will choose the cheaper, so the relevant cost is $7,500.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1b-10", o: "c1b", type: "match", marks: 2, diff: 2,
@@ -470,7 +470,7 @@
       cols: ["Replacement cost", "Historical cost", "Higher of resale and other-use value"],
       answer: [2, 0, 0, 2],
       why: "Material used regularly or bought in must be paid for at today's price. Material with no regular use gives up its best other value: resale or another use. Historical cost is never relevant.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1b-11", o: "c1b", type: "mc", marks: 2, diff: 2,
@@ -479,7 +479,7 @@
       answer: 0,
       wrong: { 1: "This adds the salaried hours at $25, but those staff are paid anyway.", 2: "This charges all 80 hours at the salary rate, though only the casual hours cost extra.", 3: "This charges all 80 hours at the casual rate, though only 30 hours are hired." },
       why: "Salaried staff with spare time cost nothing extra. Only the casual staff are an extra cost: 30 x $21 = $630.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1b-12", o: "c1b", type: "mc", marks: 2, diff: 3,
@@ -488,7 +488,7 @@
       answer: 3,
       wrong: { 0: "This is the original cost, which is sunk.", 1: "This ignores the disposal cost that using the material avoids.", 2: "This treats the disposal cost as a cost of using the material; using it avoids that cost." },
       why: "Without the contract Kelvane pays 400 x $0.50 = $200 to dispose of the material. Using it avoids that payment, so the relevant cost is a benefit of $200.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1b-13", o: "c1b", type: "mc", marks: 2, diff: 2,
@@ -502,7 +502,7 @@
       answer: 3,
       wrong: { 0: "The premium is extra cash paid because of the contract.", 1: "Lost contribution is an opportunity cost of the contract.", 2: "Material in regular use must be replaced, so its replacement cost is relevant." },
       why: "Time-based depreciation would be charged whether or not the contract went ahead, and it is not a cash flow, so it is not relevant.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1b-14", o: "c1b", type: "num", marks: 2, diff: 2,
@@ -517,7 +517,7 @@
         "Minimum price = $1,800 + $1,250 + $80 = $3,130."
       ],
       why: "The minimum price equals the contract's relevant cost: replacement cost for regularly used material, the temporary staff's wages and the extra running cost. Apportioned overhead is not extra.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1b-15", o: "c1b", type: "mc", marks: 2, diff: 2,
@@ -531,7 +531,7 @@
       answer: 3,
       wrong: { 0: "Time-based depreciation is charged anyway and is not a cash flow.", 1: "The machine will not be sold, so no resale value is given up.", 2: "The original cost is sunk, however it is spread." },
       why: "The machine is idle and kept either way, so using it gives up nothing. Only cash costs the contract causes, such as power and maintenance, are relevant.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // c1c: opportunity cost
     {
@@ -546,7 +546,7 @@
       answer: 1,
       wrong: { 0: "Original price is historical cost, which is never relevant.", 2: "That describes a sunk cost.", 3: "Only one alternative could have been chosen, so only the best one is given up." },
       why: "An opportunity cost is the benefit of the next best alternative forgone when a resource is used one way rather than another.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c-02", o: "c1c", type: "num", marks: 2, diff: 1,
@@ -558,7 +558,7 @@
         "Opportunity cost = 6 x $1,500 = $9,000."
       ],
       why: "Using the storeroom gives up the rent it would earn. That forgone rent is a relevant cost of the contract, though no cash is paid out.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c-03", o: "c1c", type: "num", marks: 2, diff: 2,
@@ -569,7 +569,7 @@
         "Opportunity cost = 60 x $10 = $600."
       ],
       why: "Each machine hour taken from Q loses $10 of contribution, so 60 hours give up $600.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c-04", o: "c1c", type: "mc", marks: 2, diff: 1,
@@ -583,7 +583,7 @@
       answer: 3,
       wrong: { 0: "Depreciation is not a cash flow and is charged anyway.", 1: "Skelvanta has no one to hire the machine to, so no hire income is given up.", 2: "Absorbing overhead does not change spending, and nothing is given up." },
       why: "The hours have no other use, so using them gives nothing up. Spare capacity has no opportunity cost.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c-05", o: "c1c", type: "mr", marks: 2, diff: 2,
@@ -598,7 +598,7 @@
       answer: [0, 3],
       wrong: { 1: "Depreciation is a book entry, not a benefit given up.", 2: "The purchase price is sunk.", 4: "The insurance is paid either way, so nothing changes." },
       why: "Rent offered and contribution from another use are benefits that using the warehouse for the new line gives up.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c-06", o: "c1c", type: "num", marks: 2, diff: 2,
@@ -610,7 +610,7 @@
         "Opportunity cost = $32,000."
       ],
       why: "The benefit given up is the net rent: the rent less the upkeep that letting would need and the project avoids.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c-07", o: "c1c", type: "num", marks: 2, diff: 2,
@@ -622,7 +622,7 @@
         "Opportunity cost of M = $720."
       ],
       why: "M's best other use saves buying 120 kg of N. Using M on the new contract loses that saving, $720.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c-08", o: "c1c", type: "mc", marks: 2, diff: 2,
@@ -631,7 +631,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: with no other use, nothing is given up.", 1: "Statement 1 is also correct: a benefit forgone is a real cost of the decision.", 3: "Both statements are correct." },
       why: "An opportunity cost is a cash benefit given up, so it is relevant without any payment. A resource with no other use gives nothing up, so its opportunity cost is nil.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c-09", o: "c1c", type: "mc", marks: 2, diff: 2,
@@ -645,7 +645,7 @@
       answer: 0,
       wrong: { 1: "Historical cost is sunk.", 2: "Fixed overheads are paid anyway; sharing them out adds no cost.", 3: "Fixed overheads do not change when work is moved, so the loss is contribution, not profit." },
       why: "Moving a scarce resource costs its cash cost plus the contribution the displaced work would have earned per unit of that resource.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c-10", o: "c1c", type: "num", marks: 2, diff: 2,
@@ -658,7 +658,7 @@
         "Change in profit = $20,000 - $12,000 - $6,500 = $1,500 increase."
       ],
       why: "At full capacity the contract displaces regular sales, so their lost contribution is a cost of the contract. It still gains $1,500.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c-11", o: "c1c", type: "mc", marks: 2, diff: 2,
@@ -667,7 +667,7 @@
       answer: 1,
       wrong: { 0: "Selling is not the best alternative: Project X gives up more.", 2: "This is the difference between the two alternatives, not the benefit given up.", 3: "This adds both alternatives, but only one could have been chosen." },
       why: "Using the components on Project Y gives up the best alternative, the $6,500 saving on Project X. That is the opportunity cost.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c-12", o: "c1c", type: "mc", marks: 2, diff: 2,
@@ -681,7 +681,7 @@
       answer: 3,
       wrong: { 0: "This ignores the $38,000 salary she gives up to run the café.", 1: "Her time has an opportunity cost: the salary she could earn elsewhere.", 2: "This adds the café's profit to the salary, but she cannot have both." },
       why: "Running the café gives up a $38,000 salary, its opportunity cost. The café earns $30,000, so it leaves her $8,000 a year worse off.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c-13", o: "c1c", type: "match", marks: 2, diff: 2,
@@ -695,7 +695,7 @@
       cols: ["Yes", "No"],
       answer: [1, 0, 0, 1],
       why: "Staff taken from other work and space that could be let both give up a benefit. An idle machine and useless material give nothing up.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c-14", o: "c1c", type: "mc", marks: 2, diff: 3,
@@ -709,7 +709,7 @@
       answer: 0,
       wrong: { 1: "Opportunity costs are benefits forgone, so they are never recorded.", 2: "An opportunity cost may be small or nil, for example with spare capacity.", 3: "Head office charges are apportioned costs, not opportunity costs." },
       why: "Ignoring benefits given up makes a use of a scarce resource look profitable even when another use would earn more, so resources drift to poorer work.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c1c-15", o: "c1c", type: "num", marks: 2, diff: 3,
@@ -722,7 +722,7 @@
         "Opportunity cost = 90 x $10 = $900."
       ],
       why: "Each skilled hour moved from R loses $10 of contribution after labour. The wage itself is paid either way; the opportunity cost is the lost contribution, $900.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [
@@ -740,7 +740,7 @@
             "Relevant cost = 500 x $10 = $5,000."
           ],
           why: "Material in regular use must be replaced, so the 300 kg held are valued at $10 like the 200 kg bought; the $8 paid is sunk.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-c1-01-2", type: "mc", marks: 2, diff: 2,
@@ -749,7 +749,7 @@
           answer: 0,
           wrong: { 1: "This uses the original cost, which is sunk.", 2: "This uses the resale value, but using Q in place of S is worth more.", 3: "This adds the resale value to the saving, but Q can only be used one way." },
           why: "Q has no regular use, so its relevant cost is the higher of resale ($1 a kg) and other use ($2.50 a kg): 200 x $2.50 = $500.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-c1-01-3", type: "num", marks: 2, diff: 2,
@@ -760,7 +760,7 @@
             "Relevant cost = 120 x $32 = $3,840."
           ],
           why: "Skilled staff must be taken from work that earns $12 an hour after wages, so each hour costs its wage plus that lost contribution.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-c1-01-4", type: "num", marks: 2, diff: 2,
@@ -772,7 +772,7 @@
             "Relevant cost = 20 x $22.50 = $450."
           ],
           why: "Idle time paid anyway costs nothing extra; only the overtime hours, at the overtime rate, are relevant.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-c1-01-5", type: "match", marks: 2, diff: 2,
@@ -786,10 +786,10 @@
           cols: ["Yes", "No"],
           answer: [1, 0, 1, 1],
           why: "Running costs are extra cash caused by the contract. Depreciation is not a cash flow, absorbed overhead does not change spending, and the original cost of P is sunk.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   cr: [
@@ -826,7 +826,7 @@
             "Total = 15,000 + 3,600 + 12,600 + 32,400 + 6,000 + 4,500 + 7,500 + 4,200 = $85,800, below the $90,000 offered by $4,200."
           ],
           why: "Each resource is valued at what using it gives up or adds in cash: replacement cost, the best other value of the glass, wages plus lost contribution, overtime only, and hire income lost. Sunk, absorbed and non-cash items are left out.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "cr-c1-01-2", type: "write", marks: 5, diff: 2,
@@ -839,16 +839,16 @@
             { p: "Timber and glass are priced at historical cost; timber in regular use must be replaced at $7.50, and the glass is worth only its best alternative ($9 resale).", m: 1 },
             { p: "Labour at basic rates ignores both the idle semi-skilled hours (no extra cost) and the contribution lost by moving skilled staff from other work.", m: 1 },
             { p: "The estimate leaves out opportunity costs (lost contribution and hire income) because they are not in the accounts, yet they are real costs of accepting.", m: 1 },
-            { p: "So the estimate's loss of $3,700 is misleading: on a relevant cost basis the contract adds cash, and refusing it would leave Merivane worse off.", m: 1 }
+            { p: "So the estimate's loss of $3,700 is misleading: once sunk, non-cash and absorbed items are removed and opportunity costs added, the true cost of the contract may well be below $90,000, and refusing it could leave Merivane worse off.", m: 1 }
           ],
           model: "The trainee's estimate is a full cost, built from accounting records, whereas the decision should rest on relevant costs: the future cash flows that change only because the contract is accepted. Several items fail that test. The $3,000 of design work has already been paid, so it is a sunk cost that the decision cannot change. Machine depreciation of $2,000 is a book entry, not a cash flow; the real cost of using the machine is the $1,500 a month of hire income that Merivane would give up. Fixed overhead of $18,000 is absorbed at $12 an hour, but Merivane pays its fixed overheads whatever it decides; only the supervisor, at $4,200, is extra spending. The materials are priced at what they cost in the past, not at what using them gives up: timber in regular use must be replaced at $7.50 a metre, while the glass, which is not needed, is worth only its best alternative. Labour is charged at basic rates, which ignores that 350 semi-skilled hours are idle and cost nothing extra, and that moving skilled staff loses $14 of contribution an hour. Because the estimate mixes sunk, non-cash and apportioned costs with the real ones, its loss of $3,700 is misleading, and following it could lead Merivane to turn down a contract that adds to its cash.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "cr-c1-01-3", type: "write", marks: 6, diff: 2,
-          stem: "Discuss the other factors, financial and non-financial, that Merivane should consider before deciding whether to accept the museum's offer.",
+          stem: "Discuss the other factors, financial and non-financial, that Merivane should consider before deciding whether to accept the museum's offer. Points made correctly on your own figures from the first task earn the marks, even if those figures are wrong.",
           guide: [
-            { p: "The margin over relevant cost is small (about $4,200 on $90,000, under 5%), so a small error in the estimates, such as more skilled hours, could remove the gain.", m: 1 },
+            { p: "The margin over relevant cost is small ($4,200 on $90,000, under 5%, on the correct figures; credit correct reasoning on the learner's own figures from the first task), so a small error in the estimates, such as more skilled hours, could remove the gain.", m: 1 },
             { p: "Skilled labour is fully employed: moving 900 hours may delay other customers' orders and harm those relationships, a cost wider than the lost contribution.", m: 1 },
             { p: "Using the agency instead (at $40 an hour) would protect other work but cost $3,600 more, leaving little gain; quality of agency staff is also a risk.", m: 1 },
             { p: "A museum gallery is a prestigious showcase: it may bring future orders and reputation, which could justify a low margin.", m: 1 },
@@ -856,14 +856,14 @@
             { p: "Quality and reputation risk: high-quality cabinets must meet the museum's standard; late or poor work could damage Merivane's name.", m: 1 },
             { p: "Staff: three months of overtime for semi-skilled staff may cause fatigue or errors; the idle time may be better used for training.", m: 1 },
             { p: "Whether the machine's hire customer and the glass buyer are reliable alternatives, since the opportunity costs depend on them.", m: 1 },
-            { p: "Payment terms and the museum's ability to pay on time, and whether it might negotiate the price further.", m: 1 },
+            { p: "Payment terms (a deposit, the museum's ability to pay on time), any penalty clauses for late delivery, and whether the price could be negotiated.", m: 1 },
             { p: "Relevant costing is short-term: in the long run prices must cover fixed overheads, so Merivane cannot price all its work this way.", m: 1 }
           ],
           model: "The relevant cost statement shows a gain of about $4,200, but this is under 5% of the price, so the decision is sensitive to the estimates. If the skilled work took 10% longer than planned, or timber prices rose, the gain could disappear. Skilled staff are fully employed, so taking 900 hours from other work does more than lose $14 of contribution an hour: other customers' orders may be late, which could damage those relationships. Hiring agency staff would avoid this but cost $3,600 more, leaving almost no gain, and agency staff may not work to Merivane's quality standard. On the other hand, a museum gallery is a highly visible showcase for a maker of quality cabinets, and the reputation and future orders it brings could justify a thin margin. There is a risk the other way too: accepting a low price may lead the museum, and others who hear of it, to expect similar prices in future. Merivane must be sure it can deliver on time and to the museum's standard, since a poor result would harm its name. The semi-skilled staff would work 250 hours of overtime over the three months, which may cause tiredness and errors. The opportunity costs used for the machine and the glass assume the hire customer and the glass buyer are real and reliable. Finally, Merivane should check the museum's payment terms, and remember that relevant cost pricing is a short-term tool: its normal prices must still cover fixed overheads in the long run.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     }
   ]
 };
