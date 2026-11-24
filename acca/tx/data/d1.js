@@ -3,25 +3,22 @@
   lessons: {
     d1a: {
       cap: "Who is chargeable",
-      tldr: "Inheritance tax falls on individuals: long-term UK residents on assets worldwide, everyone else on UK assets only.",
+      tldr: "Inheritance tax falls on individuals: a long-term UK resident is charged on assets worldwide.",
       icon: "people",
       points: [
         { h: "Individuals only", t: "Inheritance tax (IHT) is charged on **transfers of value made by individuals**: gifts in their lifetime and the estate they leave at death. A company that gives an asset away does not pay IHT." },
         { h: "Two occasions", t: "IHT can arise **in lifetime**, on a gift into a trust when it is made, and **on death**, on the estate and on gifts made in the seven years before death." },
         { h: "Long-term UK residents", t: "From 6 April 2025 the test is **long-term UK residence**, which replaced domicile. A long-term UK resident is charged on **worldwide** assets, wherever they are." },
-        { h: "Everyone else", t: "An individual who is **not** long-term UK resident is charged only on assets **situated in the UK**, such as a UK house, a UK bank account or shares in a UK company." },
         { h: "The test itself", t: "Broadly, long-term residence means UK residence in at least 10 of the previous 20 tax years. The detailed rules are outside TX: a question says whether a person is long-term UK resident." },
         { h: "Each person separately", t: "Spouses and civil partners are taxed **separately**: each has an own estate, own exemptions and own nil rate band, though gifts between them are exempt." }
       ],
       visual: {
-        kind: "compare", title: "What is within the charge",
-        cols: ["Long-term UK resident", "Not long-term UK resident"],
+        kind: "compare", title: "A long-term UK resident's assets",
+        cols: ["In the UK", "Abroad"],
         rows: [
-          { h: "House in the UK", cells: ["Chargeable", "Chargeable"] },
-          { h: "UK bank account", cells: ["Chargeable", "Chargeable"] },
-          { h: "Shares in a UK company", cells: ["Chargeable", "Chargeable"] },
-          { h: "Villa abroad", cells: ["Chargeable", "Outside the charge"] },
-          { h: "Overseas bank account", cells: ["Chargeable", "Outside the charge"] }
+          { h: "A house or flat", cells: ["Chargeable", "Chargeable"] },
+          { h: "A bank account", cells: ["Chargeable", "Chargeable"] },
+          { h: "Shares in a company", cells: ["Chargeable", "Chargeable"] }
         ]
       },
       terms: [
@@ -30,18 +27,16 @@
         { t: "Estate", d: "Everything a person owns, less what they owe, at a given time; on death it is taxed as a final transfer." }
       ],
       example: {
-        scenario: "Aurelio died in January 2026. He was not long-term UK resident. He owned a flat in the UK worth £380,000, a holiday home abroad worth £210,000, a UK bank account of £45,000 and shares in an overseas company worth £90,000.",
+        scenario: "Aurelio died in January 2026. He was long-term UK resident. He owned a flat in the UK worth £380,000, a holiday home abroad worth £210,000, a UK bank account of £45,000 and shares in an overseas company worth £90,000. His wife owns their family home in her own name.",
         steps: [
-          "Aurelio is not long-term UK resident, so only his UK assets are within the charge.",
-          "UK flat £380,000 + UK bank account £45,000 = £425,000.",
-          "The holiday home abroad and the overseas shares are outside the charge.",
-          "Had he been long-term UK resident, all four assets would count: £725,000."
+          "Aurelio is long-term UK resident, so his worldwide assets are within the charge.",
+          "UK flat £380,000 + holiday home abroad £210,000 + UK bank account £45,000 + overseas shares £90,000 = £725,000.",
+          "His wife's home is in her own estate, not his: spouses are taxed separately."
         ],
-        answer: "£425,000 of Aurelio's assets are within the charge to inheritance tax."
+        answer: "All £725,000 of Aurelio's own assets are within the charge to inheritance tax."
       },
       traps: [
         { wrong: "Domicile decides whether assets abroad are taxed.", right: "From 6 April 2025 the test is long-term UK residence." },
-        { wrong: "Someone not long-term UK resident pays no IHT.", right: "They are still charged on their UK assets." },
         { wrong: "Companies pay IHT on gifts they make.", right: "IHT is a tax on individuals' transfers; a company's disposals fall under corporation tax." },
         { wrong: "A married couple has one joint estate.", right: "Each spouse has their own estate and nil rate band." }
       ],
@@ -214,31 +209,31 @@
       stem: "Harriet, who is long-term UK resident, died in December 2025. She owned a house in the UK, a villa abroad and a bank account with an overseas bank. Which of these assets are within the charge to inheritance tax on her death?",
       options: ["The UK house only", "The UK house and the overseas bank account only", "All three assets", "The villa and the overseas bank account only"],
       answer: 2,
-      wrong: { 0: "A long-term UK resident is charged on assets abroad too, not just UK assets.", 1: "The villa abroad is also charged: worldwide assets count for a long-term UK resident.", 3: "The UK house is chargeable for everyone; assets abroad are added for a long-term UK resident." },
+      wrong: { 0: "A long-term UK resident is charged on assets abroad too, not just UK assets.", 1: "The villa abroad is also charged: worldwide assets count for a long-term UK resident.", 3: "The UK house is chargeable too: a long-term UK resident is charged on UK assets as well as those abroad." },
       why: "Harriet is long-term UK resident, so her worldwide estate is within the charge to inheritance tax, wherever each asset is situated.",
       rev: ['solve', 'fact']
     },
     {
       id: "d1a-02", o: "d1a", type: "mc", marks: 2, diff: 1,
-      stem: "Teodor is not long-term UK resident. He owns a flat in London, shares in an overseas company and a deposit account with a UK bank. Which of his assets are within the charge to inheritance tax?",
-      options: ["The flat and the UK deposit account only", "All three assets", "The flat only", "None, as he is not long-term UK resident"],
+      stem: "Teodor and his wife Amaka are both long-term UK resident. Teodor owns a flat in London in his sole name, and the couple own a house abroad in equal shares. Teodor dies in 2026. Which assets are within the charge to inheritance tax on his death?",
+      options: ["The flat and half of the house abroad", "The flat only", "The flat and the whole house abroad", "Half of the house abroad only"],
       answer: 0,
-      wrong: { 1: "Overseas shares are outside the charge for someone who is not long-term UK resident.", 2: "A UK bank account is a UK asset, so it is also chargeable.", 3: "Someone who is not long-term UK resident is still charged on UK assets." },
-      why: "An individual who is not long-term UK resident is charged to inheritance tax only on assets situated in the UK: the London flat and the UK bank account.",
-      rev: ['solve', 'fact']
+      wrong: { 1: "A long-term UK resident is charged on assets abroad too, so his share of the house counts.", 2: "Amaka's half of the house is in her own estate, not Teodor's.", 3: "The London flat is his and is chargeable as well." },
+      why: "Spouses are taxed separately, each on their own estate. As a long-term UK resident Teodor is charged on his worldwide assets: his flat and his half share of the house abroad.",
+      rev: ['fact']
     },
     {
       id: "d1a-03", o: "d1a", type: "num", marks: 2, diff: 2,
-      stem: "Ilse died in February 2026. She was not long-term UK resident. Her assets at death are shown below. What is the total value of her assets within the charge to inheritance tax? Give your answer to the nearest £.",
-      table: { caption: "Ilse: assets at death", head: ["Asset", "Value (£)"], rows: [["Flat in the UK", "400,000"], ["House abroad", "250,000"], ["Shares in a UK company", "60,000"], ["Account with an overseas bank", "30,000"]] },
-      answer: { value: 460000, dp: 0, unit: "£" },
+      stem: "Ilse died in February 2026. She was long-term UK resident. The assets she and her husband owned at her death are shown below. What is the total value of Ilse's assets within the charge to inheritance tax? Give your answer to the nearest £.",
+      table: { caption: "Ilse and her husband: assets at her death", head: ["Asset", "Value (£)"], rows: [["Flat in the UK, owned by Ilse", "400,000"], ["House abroad, owned by Ilse", "250,000"], ["Shares in a UK company, owned by Ilse", "60,000"], ["Account with an overseas bank, in Ilse's name", "30,000"], ["Car, owned by her husband", "20,000"]] },
+      answer: { value: 740000, dp: 0, unit: "£" },
       steps: [
-        "Ilse is not long-term UK resident, so only UK assets count.",
-        "UK flat £400,000 + UK company shares £60,000 = £460,000.",
-        "The house abroad and the overseas bank account are outside the charge."
+        "Ilse is long-term UK resident, so all her own assets count, in the UK and abroad.",
+        "£400,000 + £250,000 + £60,000 + £30,000 = £740,000.",
+        "Her husband's car is in his own estate, not hers."
       ],
-      why: "Only UK-situated assets are charged for an individual who is not long-term UK resident; shares in a UK company are UK assets.",
-      rev: ['solve', 'fact']
+      why: "A long-term UK resident is charged on worldwide assets, so the house abroad and the overseas account count. Spouses are taxed separately, so the husband's car is left out.",
+      rev: ['fact']
     },
     {
       id: "d1a-04", o: "d1a", type: "mr", marks: 2, diff: 1,
@@ -261,13 +256,13 @@
       rows: [
         "A company that gives an asset away pays inheritance tax on it.",
         "A long-term UK resident is charged on assets abroad as well as in the UK.",
-        "An individual who is not long-term UK resident is outside inheritance tax altogether.",
+        "Inheritance tax can only arise on an individual's death.",
         "A husband and wife each have their own estate for inheritance tax."
       ],
       cols: ["True", "False"],
       answer: [1, 0, 1, 0],
-      why: "Inheritance tax falls on individuals. Long-term UK residents are charged on worldwide assets, others on UK assets only. Spouses are taxed separately, each with an own estate.",
-      rev: ['solve', 'fact']
+      why: "Inheritance tax falls on individuals, in lifetime on gifts into trusts as well as on death. Long-term UK residents are charged on worldwide assets. Spouses are taxed separately, each with an own estate.",
+      rev: ['fact']
     },
     {
       id: "d1a-06", o: "d1a", type: "mc", marks: 2, diff: 2,
@@ -298,12 +293,12 @@
     },
     {
       id: "d1a-09", o: "d1a", type: "mc", marks: 2, diff: 2,
-      stem: "Rowan is not long-term UK resident. Which of the following assets owned by Rowan is NOT within the charge to inheritance tax?",
-      options: ["A house in the UK", "A current account with a UK bank", "Shares in an overseas company", "Shares in a UK company"],
+      stem: "Rowan is long-term UK resident. Which of the following is NOT within the charge to inheritance tax on Rowan's death?",
+      options: ["A house abroad in Rowan's name", "Shares in an overseas company owned by Rowan", "A house in the UK owned by Rowan's wife alone", "A current account with a UK bank in Rowan's name"],
       answer: 2,
-      wrong: { 0: "A UK house is a UK asset and is chargeable.", 1: "A UK bank account is a UK asset and is chargeable.", 3: "Shares in a UK company are UK assets and are chargeable." },
-      why: "For an individual who is not long-term UK resident, only UK-situated assets are charged; shares in an overseas company are outside the charge.",
-      rev: ['solve', 'fact']
+      wrong: { 0: "A long-term UK resident is charged on assets abroad too.", 1: "Overseas shares are part of a long-term UK resident's worldwide estate.", 3: "A UK bank account in his name is part of his estate." },
+      why: "Rowan is charged on his own worldwide assets. Spouses are taxed separately, so a house owned by his wife alone is in her estate, not his.",
+      rev: ['fact']
     },
     {
       id: "d1a-10", o: "d1a", type: "mc", marks: 2, diff: 1,
@@ -311,18 +306,18 @@
       table: { caption: "Quentin: assets at death", head: ["Asset", "Value (£)"], rows: [["House in the UK", "350,000"], ["Shares in an overseas company", "80,000"], ["Apartment abroad", "120,000"], ["Cash in a UK bank", "15,000"]] },
       options: ["£365,000", "£565,000", "£445,000", "£200,000"],
       answer: 1,
-      wrong: { 0: "This counts UK assets only, the rule for someone who is not long-term UK resident.", 2: "This leaves out the apartment abroad.", 3: "This counts only the overseas assets." },
+      wrong: { 0: "This counts UK assets only; a long-term UK resident is charged on assets abroad too.", 2: "This leaves out the apartment abroad.", 3: "This counts only the overseas assets." },
       why: "A long-term UK resident is charged on worldwide assets: £350,000 + £80,000 + £120,000 + £15,000 = £565,000.",
       rev: ['solve', 'fact']
     },
     {
       id: "d1a-11", o: "d1a", type: "match", marks: 2, diff: 1,
       stem: "Match each of the following to the assets on which it is charged to inheritance tax.",
-      rows: ["An individual who is long-term UK resident", "An individual who is not long-term UK resident", "A UK-resident company"],
+      rows: ["An individual who is long-term UK resident", "A wife who is long-term UK resident, on assets in her own name", "A UK-resident company"],
       cols: ["Worldwide assets", "UK assets only", "Not chargeable"],
-      answer: [0, 1, 2],
-      why: "Long-term UK residents are charged on worldwide assets, other individuals on UK assets only. Companies are not chargeable to inheritance tax.",
-      rev: ['solve', 'fact']
+      answer: [0, 0, 2],
+      why: "Long-term UK residents are charged on worldwide assets, and a wife is taxed separately on her own estate in the same way. Companies are not chargeable to inheritance tax.",
+      rev: ['fact']
     },
     // d1b: transfers of value, PETs and CLTs
     {
