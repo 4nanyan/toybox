@@ -1298,7 +1298,7 @@
         "Hours worked = $333,200 / $14 = 23,800 hours."
       ],
       why: "Over-absorbed overhead is credited to the under- and over-absorbed account (and on to profit). Absorbed overhead = OAR x actual hours, so dividing absorbed overhead by the OAR gives the hours.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c5-17", o: "c1c5", type: "mc", marks: 2, diff: 2,
@@ -1308,7 +1308,7 @@
       answer: 3,
       wrong: {"0":"Nothing more goes to work in progress; it took absorbed overhead only.","1":"The transfer sits on the credit side of this account, but that is because actual overhead ($60,000) exceeded absorbed ($56,400).","2":"Under-absorbed overhead is an extra cost, so it is debited to profit or loss."},
       why: "Actual overhead $60,000 less absorbed $56,400 leaves $3,600 under-absorbed. It is credited to the control account to clear it and debited to profit or loss, lowering profit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1c5-18", o: "c1c5", type: "num", marks: 2, diff: 2,
@@ -1320,7 +1320,7 @@
         "Actual overhead = $136,800 + $2,880 = $139,680."
       ],
       why: "Under-absorbed overhead means actual overhead exceeded the amount absorbed, so actual = absorbed + under-absorbed.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: []

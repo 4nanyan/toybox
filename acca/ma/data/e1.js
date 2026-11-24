@@ -544,7 +544,7 @@
       cols: ["True","False"],
       answer: [0,0,0,0],
       why: "All four are true: standards are benchmarks for control; ideal standards assume perfect conditions; standard costing fits repetitive output; attainable standards build in normal inefficiencies.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-17", o: "e1a", type: "mr", marks: 2, diff: 1,
@@ -553,7 +553,7 @@
       answer: [1,2],
       wrong: {"0":"Time and motion studies set standard labour times, not material prices.","3":"A labour variance says nothing about what material will cost."},
       why: "A material price standard rests on what suppliers will charge: quotations, price lists, expected discounts and forecast inflation.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

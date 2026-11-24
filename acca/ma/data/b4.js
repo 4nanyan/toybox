@@ -249,7 +249,7 @@
       cols: ["True","False"],
       answer: [1,1,1],
       why: "All three are false. $B$1 is absolute and stays fixed; a relative formula copied one row down becomes =B3*C3; a cell shows the result, with the formula in the formula bar.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };

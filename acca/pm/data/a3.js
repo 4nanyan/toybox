@@ -379,7 +379,7 @@
       cols: ["Data", "Information", "Knowledge", "Wisdom"],
       answer: [0, 1, 2, 3],
       why: "Raw transactions are data; analysis that reveals a pattern is information; working out how the link can be applied is knowledge; the decision that uses it is wisdom, where value is added.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-02", o: "a3b", type: "mc", marks: 2, diff: 1,
@@ -406,7 +406,7 @@
       answer: 1,
       wrong: { 0: "Data is the raw delivery records before analysis.", 2: "Knowledge would go further, establishing how the link can be applied: which routes and shifts, and what to change.", 3: "Wisdom would be the decision that uses the insight, such as hiring drivers." },
       why: "Analysing raw data to find relationships, trends or patterns, here a link between driver shortages and late deliveries, is the information stage.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-05", o: "a3b", type: "mc", marks: 2, diff: 1,
@@ -444,7 +444,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 0],
       why: "Wisdom is the smallest level, at the top. Analysis that finds relationships and patterns gives information; knowledge establishes how to apply them; each step up relies more on people.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-08", o: "a3b", type: "mc", marks: 2, diff: 2,
@@ -1085,7 +1085,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 0, 0],
       why: "All four are true. Raw records are data; analysis that reveals a relationship gives information; working out how to apply it is knowledge; using that insight to decide is wisdom, which adds value.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3e-16", o: "a3e", type: "mr", marks: 2, diff: 2,
@@ -1099,7 +1099,7 @@
       answer: [0, 1],
       wrong: { 2: "Velocity is not the issue: the data is ten years of stored claims.", 3: "Ten years of claims is plenty of data; the problem is what is read into it." },
       why: "A link between surnames and claims is almost certainly chance: correlation is not causation. Duplicates from merged systems are a veracity problem that can distort any finding.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [
@@ -1138,7 +1138,7 @@
           answer: 1,
           wrong: { 0: "Data would be the raw till and weather records.", 2: "Knowledge would establish how the link can be applied: which stores, which salads, how far ahead to order.", 3: "Wisdom would be the decision that uses the insight, such as ordering more salad before a heatwave." },
           why: "Analysing data to find relationships, trends or patterns, here between weather and salad sales, is the information stage of the pyramid.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-a3-01-4", type: "mr", marks: 2, diff: 2,
@@ -1165,7 +1165,7 @@
           rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   cr: []

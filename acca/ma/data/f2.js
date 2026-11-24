@@ -2507,7 +2507,7 @@
       answer: 0,
       wrong: {"1":"This is the current ratio: it includes inventory.","2":"This leaves the overdraft out of current liabilities.","3":"This is the current ratio with the overdraft left out."},
       why: "Quick ratio = (current assets - inventory) / current liabilities = ($96,000 + $16,000) / ($120,000 + $30,000) = 0.75.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2b-25", o: "f2b", type: "mc", marks: 2, diff: 2,
@@ -2516,7 +2516,7 @@
       answer: 2,
       wrong: {"0":"A long holding period is the opposite of efficient management.","1":"Fresh produce would rot long before 438 days; the figure points to a mistake, not a fact.","3":"No fresh-food business can hold produce for over a year."},
       why: "Every ratio should be checked against what the business does. Fresh food is held for days, so 438 days suggests an error, such as dividing by a monthly figure or using the wrong data.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2h-27", o: "f2h", type: "num", marks: 2, diff: 2,
@@ -2529,7 +2529,7 @@
         "Residual income = $410,000 - $348,000 = $62,000."
       ],
       why: "Residual income = profit - cost of capital x net assets. The project earns 14%, above 12%, so RI rises from $52,000 to $62,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2c-15", o: "f2c", type: "match", marks: 2, diff: 1,
@@ -2538,7 +2538,7 @@
       cols: ["Yes","No"],
       answer: [0,0,0,0],
       why: "All four are: the balanced scorecard looks at performance from the financial, customer, internal business process and innovation and learning perspectives.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2d-15", o: "f2d", type: "mr", marks: 2, diff: 1,
@@ -2547,7 +2547,7 @@
       answer: [0,1],
       wrong: {"2":"Many CSFs, such as quality or speed of delivery, are non-financial.","3":"CSFs depend on each organisation's own strategy, so rivals can differ."},
       why: "CSFs are the few things that must go right for the strategy to work; KPIs measure how well each is being achieved.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2e-15", o: "f2e", type: "match", marks: 2, diff: 2,
@@ -2556,7 +2556,7 @@
       cols: ["True","False"],
       answer: [1,1,1],
       why: "All three are false: each describes another E. Economy is buying inputs cheaply; efficiency is output per unit of input; effectiveness is achieving objectives.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

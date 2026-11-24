@@ -5450,7 +5450,7 @@
       answer: 0,
       wrong: {"1":"This is the simple average of the two price relatives (120 and 110), with no weights.","2":"This adds the prices per kg ($17 / $15) and ignores the quantities.","3":"This divides base-year cost by this year's cost: the ratio upside down."},
       why: "Laspeyres index = sum of (base quantity x current price) / sum of (base quantity x base price) x 100 = (600 + 880) / (500 + 800) x 100 = 113.8.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };

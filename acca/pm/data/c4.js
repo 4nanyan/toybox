@@ -1614,7 +1614,7 @@
         "P = 400 − 0.04 × 3,800 = 400 − 152 = $248."
       ],
       why: "Profit is highest where marginal revenue equals marginal cost. With P = a − bQ, MR = a − 2bQ; the variable cost of $96 is the marginal cost.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4f-16", o: "c4f", type: "mc", marks: 2, diff: 2,
@@ -1628,7 +1628,7 @@
       answer: 3,
       wrong: { 0: "Cost-plus ignores demand, so it does not find the profit-maximising price.", 1: "Cost-plus starts from cost, not from rivals' prices.", 2: "Full cost-plus includes overheads; marginal cost-plus is the one that leaves them out." },
       why: "With thousands of lines, researching demand for each costs more than it gains. A standard mark-up on full cost is simple, consistent and, at budgeted volumes, recovers all costs: why retailers use it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4f-17", o: "c4f", type: "mr", marks: 2, diff: 2,
@@ -1642,7 +1642,7 @@
       answer: [0, 1],
       wrong: { 2: "Cost-plus looks only at cost; rivals' prices must be watched separately.", 3: "Full cost includes absorbed overheads, so a different absorption basis gives different prices." },
       why: "Full cost-plus is quick to apply across many lines and, if volumes are as budgeted, recovers every cost. It ignores demand and rivals, and depends on how overheads are absorbed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c4g-16", o: "c4g", type: "num", marks: 2, diff: 2,
@@ -1654,7 +1654,7 @@
         "Price = $3,740 × 1.25 = $4,675."
       ],
       why: "Full cost-plus adds the mark-up to the full cost, including administration overhead. A 25% mark-up on cost multiplies cost by 1.25; it is not a 25% margin on price ($4,986.67).",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [

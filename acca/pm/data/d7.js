@@ -1414,7 +1414,7 @@
         3: "Output was as budgeted, and variances are calculated on actual output, so higher output does not create them."
       },
       why: "Variances are often linked: a favourable price variance from cheaper materials can cause adverse usage (more waste) and labour efficiency (harder to work). In October the $6,400 saving is outweighed by $12,900 of adverse variances.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7d-16", o: "d7d", type: "mc", marks: 2, diff: 2,
@@ -1432,7 +1432,7 @@
         3: "Usage depends on how much is used per unit of output, not on how much is held in store."
       },
       why: "Rewarding one variance makes managers chase it: bulk buying earns the bonus but raises storage, finance and expiry costs that the price variance does not report.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d7e-15", o: "d7e", type: "mr", marks: 2, diff: 2,
@@ -1451,7 +1451,7 @@
         4: "Close links with a few reliable suppliers are what just-in-time wants, and price variances tend to work against them."
       },
       why: "Under JIT and TQM the aims are small, frequent deliveries and right-first-time quality. Praising favourable price variances rewards bulk buying and cheap parts, which work against both.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [

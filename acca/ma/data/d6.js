@@ -669,7 +669,7 @@
       answer: [0,2],
       wrong: {"1":"A profit bonus is usually set against a budgeted profit target.","3":"Lower costs raise profit, so a profit bonus does reward cost control."},
       why: "A short-term profit target invites short-termism, and profit reflects uncontrollable factors as well as the manager's effort.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6c-16", o: "d6c", type: "match", marks: 2, diff: 2,
@@ -678,7 +678,7 @@
       cols: ["True","False"],
       answer: [1,1,1],
       why: "All three are false. Imposed budgets can demotivate; participation takes longer because of discussion; and managers who set their own targets may build in slack.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

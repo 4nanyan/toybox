@@ -1181,7 +1181,7 @@
       answer: [0, 1],
       wrong: { 2: "Keying data into a system after it has been collected is a processing cost.", 3: "Working on data already collected, here payroll's handling of claims, is a processing cost." },
       why: "Direct data capture collects data at source for a set purpose, with no separate entry step: scanning bar codes and filling in log sheets. Keying data in and processing it are processing costs.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1b-17", o: "a1b", type: "mc", marks: 2, diff: 2,
@@ -1190,7 +1190,7 @@
       answer: 2,
       wrong: { 0: "Capture costs arise in collecting data at source, such as scanning or timesheets.", 1: "Processing costs are those of keying in and working on the data, not of using too much of it.", 3: "Initial costs, such as hardware and training, arise before the system goes live." },
       why: "Indirect costs of information include information overload: managers' wasted time, lower motivation to use reports and poorer decisions made because the right figures were missed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1d-15", o: "a1d", type: "mc", marks: 2, diff: 2,
@@ -1204,7 +1204,7 @@
       answer: 3,
       wrong: { 0: "Operational control is the reception staff's check of tonight's bookings.", 1: "Management control is the regional managers' monthly review against budget.", 2: "The level is right, but strategic information is mainly external, summarised and about the future." },
       why: "A five-year decision on entering new markets is strategic planning (Anthony). It needs information that is largely external, summarised, forward-looking and uncertain.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [

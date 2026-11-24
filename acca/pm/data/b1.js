@@ -667,7 +667,7 @@
         "Studio overhead = $96,000 + $60,000 = $156,000; ÷ 12,000 m² = $13.00."
       ],
       why: "Each pool is divided by its own driver and charged to Studio for the runs and deliveries it causes. Spreading on square metres would give Studio only $3.33, hiding the cost of its short runs.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b1b-16", o: "b1b", type: "mc", marks: 2, diff: 3,
@@ -676,7 +676,7 @@
       answer: 1,
       wrong: { 0: "This leaves out order processing: set-ups alone give $28.00 a unit, $20.00 above the present $8.00.", 2: "This compares ABC with absorption on units ($240,000 ÷ 25,000 = $9.60), not on labour hours.", 3: "This is Poster's full ABC overhead per unit, not the rise from $8.00." },
       why: "Now: $240,000 ÷ 12,000 hours = $20 an hour × 0.4 = $8.00. ABC: set-ups $180,000 ÷ 90 = $2,000 × 70 = $140,000; orders $60,000 ÷ 400 = $150 × 300 = $45,000; $185,000 ÷ 5,000 = $37.00. Rise $29.00.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b1c-15", o: "b1c", type: "mc", marks: 2, diff: 2,
@@ -690,7 +690,7 @@
       answer: 2,
       wrong: { 0: "This is the wrong way round: set-ups, design and inspection are caused mostly by the many small custom runs.", 1: "ABC shares out the same overhead differently; it does not by itself reduce it.", 3: "Set-up, design and inspection costs are driven by runs, designs and inspections, not machine hours." },
       why: "Absorbing on machine hours loads the high-volume valve with costs that the low-volume custom work causes. ABC charges custom valves for their set-ups, designs and inspections, so their cost rises and the standard valve's falls.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b1c-16", o: "b1c", type: "match", marks: 2, diff: 2,
@@ -704,7 +704,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 0, 0],
       why: "All four are true. ABC pays where overheads are high and products differ in the activities they use; small batches carry more set-ups per unit; the system is costly to set up and run; and facility-level costs still have no clear driver.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [

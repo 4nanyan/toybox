@@ -1194,7 +1194,7 @@
         "Expected profit = $16,800 + $9,000 − $3,000 = $22,800."
       ],
       why: "An expected value weights each outcome by its probability and adds them, keeping the loss as a negative. It is the average profit over many such festivals, not what one festival will make.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c6c-16", o: "c6c", type: "mc", marks: 2, diff: 2,
@@ -1204,7 +1204,7 @@
       answer: 1,
       wrong: { 0: "Plan 1 has the best worst outcome ($50,000): that is the maximin choice, and its regret if demand is high is $60,000.", 2: "Plan 3 has the best possible outcome: that is the maximax choice, with a regret of $40,000 if demand is low.", 3: "Plan 4's largest regret is $50,000, if demand is high." },
       why: "Regret = best profit in that state less the plan's profit. Largest regrets: Plan 1 $60,000, Plan 2 $30,000 (high: 150 − 120), Plan 3 $40,000, Plan 4 $50,000. The smallest maximum regret is Plan 2.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c6e-16", o: "c6e", type: "num", marks: 2, diff: 2,
@@ -1216,7 +1216,7 @@
         "Value of perfect information = 114 − 98 = 16, so $16,000."
       ],
       why: "The value of perfect information is the expected profit when the best choice can be made for each outcome, less the expected profit of the best choice made without it.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [
@@ -1299,7 +1299,7 @@
             "Rhys's expected value rule chooses medium: 150, so $150,000."
           ],
           why: "Rhys is risk-neutral: he would choose the package with the highest expected value, which suits a decision repeated every season.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-c6-02-2", type: "mc", marks: 2, diff: 1,
@@ -1308,7 +1308,7 @@
           answer: 2,
           wrong: { 0: "Maximax, choosing the best possible outcome, is Anya's approach.", 1: "Expected value is Rhys's approach.", 3: "Medium's worst outcome is $80,000, below small's $120,000." },
           why: "Tom wants the best worst case: maximin. The worst outcomes are small $120,000, medium $80,000 and large $30,000, so small is chosen.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-c6-02-3", type: "mc", marks: 2, diff: 2,
@@ -1317,7 +1317,7 @@
           answer: 1,
           wrong: { 0: "Small's largest regret is $140,000, if demand is high, which is the highest of the three.", 2: "Large's largest regret is $90,000, if demand is low, more than medium's.", 3: "$60,000 is small's regret only if demand is medium; its largest regret is $140,000." },
           why: "Regrets: low (best 120) small 0, medium 40, large 90; medium (best 180) small 60, medium 0, large 40; high (best 260) small 140, medium 80, large 0. The smallest largest regret is medium's $80,000.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-c6-02-4", type: "mc", marks: 2, diff: 3,
@@ -1326,7 +1326,7 @@
           answer: 1,
           wrong: { 0: "$178,000 is the expected profit with perfect information, not the value of the information.", 2: "This compares with the large package's EV of $131,000; the best choice without information is medium, $150,000.", 3: "This compares with an EV of $170,000, which no package has." },
           why: "With perfect information: 0.3 × 120 + 0.5 × 180 + 0.2 × 260 = 36 + 90 + 52 = 178. Without it the best EV is 150. The information is worth $28,000, less than its $30,000 cost.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-c6-02-5", type: "match", marks: 2, diff: 2,
@@ -1335,10 +1335,10 @@
           cols: ["Risk-averse", "Risk-seeking", "Risk-neutral"],
           answer: [0, 1, 2],
           why: "Tom guards against the worst outcome (risk-averse, maximin); Anya chases the best outcome (risk-seeking, maximax); Rhys accepts the average over many seasons (risk-neutral, expected value).",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   cr: [

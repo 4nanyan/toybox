@@ -868,7 +868,7 @@
         "TPAR = $144 ÷ $112.50 = 1.28."
       ],
       why: "The TPAR compares the return per bottleneck hour (price less materials, per hour) with the factory cost per bottleneck hour. Above 1, Indigo earns more than it costs to run the factory for that time.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b4d-14", o: "b4d", type: "mc", marks: 2, diff: 3,
@@ -877,7 +877,7 @@
       answer: 2,
       wrong: { 0: "This ranks by throughput per unit (Gamma $90 is highest) instead of per bottleneck hour.", 1: "Gamma is ranked last, but the 250 hours left after Beta and Alpha should still be used on it.", 3: "This charges Alpha 0.25 hours a unit; Alpha needs 0.5 hours, so only 250 hours remain." },
       why: "Throughput per cutter hour: Beta $50 ÷ 0.25 = $200, Alpha $60 ÷ 0.5 = $120, Gamma $90 ÷ 1.25 = $72. Beta 750 hours, Alpha 1,000 hours, leaving 250 hours ÷ 1.25 = 200 Gamma.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b4a-15", o: "b4a", type: "match", marks: 2, diff: 2,
@@ -891,7 +891,7 @@
       cols: ["True", "False"],
       answer: [1, 1, 1, 1],
       why: "All four are false. Other departments should work to the press's pace; an hour lost at a non-bottleneck costs nothing in throughput; inventory before the press is waste; and once the press is elevated, another resource usually becomes the constraint.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [

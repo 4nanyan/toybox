@@ -895,7 +895,7 @@
       answer: 1,
       wrong: { 0: "Conventional costs are the everyday materials, energy and capital costs of running the site.", 2: "Contingent costs may or may not arise in future, such as the fine if the tank leaks.", 3: "Image and relationship costs include the community events, spent to protect the company's standing." },
       why: "Monitoring, testing and permits are regulatory costs that the EPA classes as potentially hidden: they are real and recurring but buried in general overheads, where nobody who causes them sees them.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b5b-14", o: "b5b", type: "num", marks: 2, diff: 2,
@@ -908,7 +908,7 @@
         "Total cost of material loss = $9,600 + $14,400 + $6,000 = $30,000."
       ],
       why: "Flow cost accounting values the loss with its share of all three cost groups: material, system, and delivery and disposal. The pulp thrown away is under a third of what the waste really costs.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [

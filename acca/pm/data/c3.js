@@ -1230,7 +1230,7 @@
         "Contribution = 2,000 × $36 + 1,500 × $40 + 600 × $90 = $72,000 + $60,000 + $54,000 = $186,000."
       ],
       why: "With one scarce resource, rank products by contribution per unit of that resource and make them in that order up to demand. Ranking by contribution per unit (desks first) would give only $180,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3d-16", o: "c3d", type: "mc", marks: 2, diff: 3,
@@ -1239,7 +1239,7 @@
       answer: 3,
       wrong: { 0: "$2.40 is the shadow price: the most it should pay above the normal price, not in total.", 1: "This is the normal price; paying a little more would still add contribution.", 2: "This deducts the normal price from the shadow price, but the contribution is already after charging flour." },
       why: "An extra kg earns $2.40 of contribution after its normal $1.10 cost, so the shadow price is $2.40. Oakhurst can pay up to $1.10 + $2.40 = $3.50 a kg and be no worse off.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3e-16", o: "c3e", type: "match", marks: 2, diff: 3,
@@ -1253,7 +1253,7 @@
       cols: ["Yes", "No"],
       answer: [1, 0, 0, 1],
       why: "Mixing: 800 + 900 = 1,700, binding, no slack. Packing: 700 of 800 hours, slack 100. Emulsion: 300 of 500, slack 200. A resource with slack has a shadow price of zero.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [

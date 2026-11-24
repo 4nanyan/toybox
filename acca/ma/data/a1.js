@@ -967,7 +967,7 @@
       answer: 3,
       wrong: {"0":"The report includes a forecast; management accounting looks forward as well as back.","1":"Accounting standards bind financial statements, not internal reports.","2":"Publication to shareholders is the purpose of financial accounts."},
       why: "Management accounting serves internal users: it has no required format, may include forecasts and non-financial data, and is prepared as often as managers need it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1c-16", o: "a1c", type: "mc", marks: 2, diff: 1,
@@ -976,7 +976,7 @@
       answer: 1,
       wrong: {"0":"The figures are said to be correct.","2":"The report covers every machine.","3":"Nothing suggests Owain cannot follow the report."},
       why: "Information must arrive in time for the decision it serves. A report three weeks late is accurate and complete but cannot help Owain schedule work.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1d-16", o: "a1d", type: "mc", marks: 2, diff: 2,
@@ -985,7 +985,7 @@
       answer: 2,
       wrong: {"0":"The saving can be checked; the problem is what the report omits.","1":"Nothing suggests the figures are late; and 'always' overstates the limit.","3":"Cost against benefit is not the issue raised here."},
       why: "Management information is mostly financial and quantified. Morale and customer goodwill are hard to put in figures, so they are often missing, though they may decide the outcome.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1a-17", o: "a1a", type: "match", marks: 2, diff: 1,
@@ -994,7 +994,7 @@
       cols: ["True","False"],
       answer: [0,0,0,0],
       why: "All four are true. Management accounts serve managers, in any format, with forecasts as well as history; financial statements are a legal duty and follow standards.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1d-17", o: "a1d", type: "mr", marks: 2, diff: 1,
@@ -1003,7 +1003,7 @@
       answer: [0,3],
       wrong: {"1":"It can be prepared as often as managers need it.","2":"Management information has no required standards; that is a feature of financial statements."},
       why: "Management information is largely quantified and forward-looking, so it may omit qualitative factors and depends on forecasts that can be wrong.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };

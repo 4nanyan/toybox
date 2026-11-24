@@ -1039,7 +1039,7 @@
       cols: ["True","False"],
       answer: [1,1,1],
       why: "All three are false. Piecework pays per unit made; time-based pay is the same however fast the work; the guarantee is a floor, and a fast worker earns above it.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: []

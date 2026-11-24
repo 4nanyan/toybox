@@ -612,7 +612,7 @@
         "Life-cycle cost per unit = $6,300,000 ÷ 100,000 = $63.00."
       ],
       why: "Life-cycle costing gathers every cost from development to closure and spreads it over all the units sold in the life, not just the production cost of one year.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b3c-14", o: "b3c", type: "mc", marks: 2, diff: 2,
@@ -626,7 +626,7 @@
       answer: 1,
       wrong: { 0: "Target costing starts from a market price to set a cost limit; Ines is gathering actual whole-life costs.", 2: "Life-cycle costing can be applied to services, projects and customers, not only to products.", 3: "Throughput accounting measures return per bottleneck hour, not whole-life customer cost." },
       why: "Setting the costs of winning, serving and losing a customer against the revenue over the whole relationship is life-cycle costing applied to customers. It shows which customers are really profitable.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "b3c-15", o: "b3c", type: "match", marks: 2, diff: 1,
@@ -640,7 +640,7 @@
       cols: ["Winning the customer", "Serving the customer", "Losing the customer"],
       answer: [0, 1, 2, 0],
       why: "Customers, like products, have a life cycle: costs to win them (marketing, checks, bonuses), costs to serve them while they stay, and costs when they leave. Costing all three shows each customer's lifetime profit.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [

@@ -1662,7 +1662,7 @@
       cols: ["True","False"],
       answer: [0,0,0,0],
       why: "All four are true. EOQ = square root of (2 x order cost x demand / holding cost): holding cost is below the line, and demand under the root means double demand raises EOQ only by the square root of 2.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a8-16", o: "c1a8", type: "mr", marks: 2, diff: 1,
@@ -1671,7 +1671,7 @@
       answer: [0,1],
       wrong: {"2":"JIT makes in small batches to demand, cutting set-up times instead.","3":"JIT aims to hold almost no inventory; buffers are waste."},
       why: "JIT buys and makes only when needed, so it relies on dependable suppliers delivering small quantities often.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: []

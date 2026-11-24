@@ -948,7 +948,7 @@
       answer: 0,
       wrong: {"1":"Month 2 leaves out the $8,000 under-absorbed overhead: only 4,000 units absorbed $8 each.","2":"This reverses the inventory adjustment: profit is higher under absorption costing when inventory rises.","3":"These are the marginal costing profits."},
       why: "OAR = $8. Marginal: month 1 4,000 x $18 - $50,000 = $22,000; month 2 5,000 x $18 - $50,000 = $40,000. Absorption adds 1,000 x $8 in month 1 ($30,000) and deducts it in month 2 ($32,000).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-17", o: "c2c", type: "mc", marks: 2, diff: 3,
@@ -957,7 +957,7 @@
       answer: 3,
       wrong: {"0":"Month 2 is left at the marginal result, though inventory fell by 1,000 units.","1":"These are the marginal costing results.","2":"This adjusts the marginal results the wrong way: building inventory raises absorption profit."},
       why: "OAR = $10. Marginal: month 1 5,000 x $10 - $68,000 = -$18,000; month 2 7,000 x $10 - $68,000 = $2,000. Absorption: -$18,000 + $10,000 = -$8,000, and $2,000 - $10,000 = -$8,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-18", o: "c2c", type: "num", marks: 2, diff: 1,
@@ -969,7 +969,7 @@
         "Absorption profit = $14,500 - $3,000 = $11,500."
       ],
       why: "When inventory falls, absorption costing charges this period with fixed overhead carried in from earlier periods, so its profit is lower than marginal profit by the change in units x the fixed overhead rate.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-19", o: "c2c", type: "mc", marks: 2, diff: 2,
@@ -978,7 +978,7 @@
       answer: 1,
       wrong: {"0":"This adds the January adjustment back but ignores the February reversal.","2":"This deducts January's 800 x $7 but forgets it is reversed in February.","3":"This deducts the adjustment for both months instead of letting them cancel."},
       why: "Over the two months inventory starts and ends at nil, so all fixed overhead is charged in the period under both methods: the profits are the same.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-16", o: "c2d", type: "match", marks: 2, diff: 1,
@@ -987,7 +987,7 @@
       cols: ["True","False"],
       answer: [0,0,0],
       why: "All three are true. Marginal costing charges fixed overhead in full each period, so making extra units does not shift it into inventory; IAS 2 requires production overhead in inventory; contribution is the basis of short-term decisions.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: []

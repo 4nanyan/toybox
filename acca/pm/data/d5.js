@@ -533,7 +533,7 @@
         "Mix variance = $6,000 - $4,000 = $2,000 adverse."
       ],
       why: "Customers trading down to the lower-margin Lite gave a weaker blend than budgeted, valued at standard contributions: an adverse mix variance.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5a-17", o: "d5a", type: "mc", marks: 2, diff: 3,
@@ -546,7 +546,7 @@
         3: "This values the 200 extra units at the Rake's profit of $8; use the weighted average standard profit."
       },
       why: "Weighted average standard profit = ($8,000 + $4,000) ÷ 2,000 = $6. Quantity variance = (2,200 - 2,000) x $6 = $1,200 favourable.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5a-18", o: "d5a", type: "mc", marks: 2, diff: 2,
@@ -564,7 +564,7 @@
         3: "Total units sold equalled the budget, so there is no quantity variance."
       },
       why: "With total units as budgeted, the quantity variance is nil. A shift from the premium range to the lower-margin standard range gives an adverse mix variance.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d5b-14", o: "d5b", type: "mc", marks: 2, diff: 2,
@@ -577,7 +577,7 @@
         3: "This subtracts the sizes, ignoring the directions."
       },
       why: "Sales volume variance = mix + quantity. $3,000 A = mix + $9,000 F, so mix = $12,000 A: more bikes were sold, but the blend favoured lower-margin models.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [
@@ -669,7 +669,7 @@
   cr: [
     {
       id: "cr-d5-01", area: "d", o: ["d5a", "d5b", "d7a", "d7d"],
-      scenario: "Halvard Drinks Co makes a single brand of chilled fruit juice, sold to supermarkets in three bottle sizes: Small, Medium and Large. Customers choose between the sizes, so sales of one affect sales of the others, and the budget is built on a planned sales mix. Halvard uses standard marginal costing. Its budget and actual results for the year just ended are below; actual variable costs per bottle were equal to standard. During the summer the sales director, Imogen, ran a promotion that cut the price of the Small bottle by 5%, and sales of the Small size rose sharply, partly at the expense of the Medium size. In the spring a competitor launched a family-size carton at a lower price than Halvard's Large bottle, and Halvard's Large sales fell from then on, even though Halvard raised the Large price slightly to cover a rise in glass costs. Industry data show that the total market for chilled juice grew by 8% in volume during the year, helped by a hot summer. Imogen is paid a bonus based on the number of bottles sold. In her report to the board she says: 'We sold 105,000 bottles against a budget of 100,000, 5% above target. This has been an excellent year for the sales team, and my bonus reflects it.' The finance director, Anders, has noted that total contribution was below budget, and has asked for an analysis of the sales variances before the bonus is approved. The board is also reviewing how the sales director should be rewarded in future, and has asked what the figures show about the sales team's performance.",
+      scenario: "Halvard Drinks Co makes a single brand of chilled fruit juice, sold to supermarkets in three bottle sizes: Small, Medium and Large. Customers choose between the sizes, so sales of one affect sales of the others, and the budget is built on a planned sales mix. Halvard uses standard marginal costing. Its budget and actual results for the year just ended are below; actual variable costs per bottle were equal to standard. During the summer the sales director, Imogen, ran a promotion that cut the price of the Small bottle by 5%, and sales of the Small size rose sharply, partly at the expense of the Medium size. In the spring a competitor launched a family-size carton at a lower price than Halvard's Large bottle, and Halvard's Large sales fell from then on, even though Halvard raised the Large price slightly when glass prices rose across the industry (Halvard's own glass was bought at a price fixed for the year, so its variable costs did not change). Industry data show that the total market for chilled juice grew by 8% in volume during the year, helped by a hot summer. Imogen is paid a bonus based on the number of bottles sold. In her report to the board she says: 'We sold 105,000 bottles against a budget of 100,000, 5% above target. This has been an excellent year for the sales team, and my bonus reflects it.' The finance director, Anders, has noted that total contribution was below budget, and has asked for an analysis of the sales variances before the bonus is approved. The board is also reviewing how the sales director should be rewarded in future, and has asked what the figures show about the sales team's performance.",
       table: { caption: "Halvard Drinks Co: sales for the year", head: ["Size", "Budgeted bottles", "Standard price ($)", "Standard contribution ($)", "Actual bottles", "Actual price ($)"], rows: [["Small", "30,000", "2.00", "0.80", "42,000", "1.90"], ["Medium", "50,000", "3.00", "1.40", "48,000", "3.00"], ["Large", "20,000", "5.00", "2.60", "15,000", "5.10"], ["Total", "100,000", "", "", "105,000", ""]] },
       items: [
         {
@@ -701,7 +701,7 @@
             "Price: Small ($1.90 - $2.00) x 42,000 = $4,200 A; Medium nil; Large ($5.10 - $5.00) x 15,000 = $1,500 F; total $2,700 A."
           ],
           why: "Mix and quantity variances are valued at standard contribution, using the budgeted mix and the weighted average contribution; together they make the sales volume variance. Price variances use actual bottles sold.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "cr-d5-01-2", type: "write", marks: 5, diff: 2,
@@ -717,7 +717,7 @@
           ],
           model: "The sales quantity variance of $7,300 favourable shows that Halvard sold 5,000 more bottles than budgeted; had they been sold in the budgeted mix, contribution would have been $7,300 higher. This looks good, but the market for chilled juice grew by 8% in volume while Halvard's sales grew by only 5%, so Halvard's share of the market actually fell. Much of the extra volume came from the hot summer, not from the sales team.\n\nThe sales mix variance of $13,500 adverse shows that the bottles sold were weighted towards the Small size, which earns only $0.80 a bottle, and away from the Medium ($1.40) and Large ($2.60) sizes. Two causes stand out. The Small promotion raised Small sales 10,500 bottles above their budgeted share, but partly by taking sales from the Medium size, so customers moved to a bottle earning less. The competitor's cheaper family carton left Large sales 6,000 bottles below their share, the largest effect at $15,600 adverse, and the price rise on the Large bottle may have made this worse. Because customers choose between the sizes, the mix variance is a meaningful measure here.\n\nTaken together, the adverse mix outweighs the favourable quantity, giving a sales volume variance of $6,200 adverse, and with the $2,700 adverse price variance the sales function earned $8,900 less contribution than budgeted.",
           why: "Explain means saying what each variance shows and why it arose in Halvard's case, with its effect on contribution; restating the figures alone earns nothing.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "cr-d5-01-3", type: "write", marks: 6, diff: 2,
@@ -735,10 +735,10 @@
           ],
           model: "Imogen's claim rests on units sold. Halvard sold 105,000 bottles against a budget of 100,000, 5% above target, but the bottles earned less than planned: the sales volume variance is $6,200 adverse and the price variance $2,700 adverse, so the sales function earned $8,900 less contribution than budgeted. The extra volume also needs to be set against the market, which grew by 8%; a 5% rise means Halvard lost share, and much of the growth came from the hot summer.\n\nThe promotion explains part of the weak result. It sold more Small bottles at a lower price, and drew customers away from the more profitable Medium size, so volume was bought at the expense of contribution. Some of the shortfall was outside Imogen's control, such as the competitor's new carton and the rise in glass costs, and a fair appraisal would separate these, for example with a revised budget. But the promotion and the response to the competitor were her decisions, so the claim that the year was excellent is not supported.\n\nA bonus based on bottles sold is not appropriate. It rewards volume whatever the margin, so it encourages discounts and the selling of low-margin sizes, which is exactly what happened. The bonus should be tied to what Halvard wants, such as contribution against a budget flexed or revised for the market, market share, or the mix variance, and should exclude factors the director cannot control. A small balanced set of measures, agreed in advance and clearly explained, would motivate the director without rewarding sales that reduce profit.",
           why: "Evaluate means weighing the claim against the evidence and reaching a judgement; discuss means giving points on both sides. Use the variances and the market data, not general points about bonuses.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     }
   ]
 };

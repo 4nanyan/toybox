@@ -257,7 +257,7 @@
       cols: ["True","False"],
       answer: [0,0,0],
       why: "All three are true: ABC absorbs each activity's cost by its driver; target cost = target price - target profit; life-cycle costing covers design and development through to decommissioning.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: []

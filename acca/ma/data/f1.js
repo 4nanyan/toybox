@@ -542,7 +542,7 @@
       answer: [0,1],
       wrong: {"2":"Corporation tax is charged on profit after operating costs, so operating profit is unchanged.","3":"A grant Corby will not claim changes none of its costs or income."},
       why: "Taxes on inputs Corby uses, such as energy and labour, raise its operating costs; a tax on profit or a subsidy it does not take up leaves operating profit as it was.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1b-18", o: "f1b", type: "mc", marks: 2, diff: 2,
@@ -551,7 +551,7 @@
       answer: 3,
       wrong: {"0":"ROCE uses profit before interest and tax, which tax on profit does not reach.","1":"Gross profit is struck before any tax on profit.","2":"Operating profit is before interest and tax."},
       why: "Corporation tax is a tax on profit, charged after operating costs and interest, so only measures after tax are affected.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1b-19", o: "f1b", type: "match", marks: 2, diff: 1,
@@ -560,7 +560,7 @@
       cols: ["Yes","No"],
       answer: [0,0,0],
       why: "All three would: each is a tax or rule on something the firm uses or does in running its business (fuel, labour, waste disposal), so its operating costs rise.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
