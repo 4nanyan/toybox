@@ -289,3 +289,22 @@ practice (2 marks, BT's word shapes, a few calculations: materiality, sample siz
   safeguards; going concern indicators; the auditor's report and its modifications), with marking guides that credit
   points as ACCA's do (e.g. 1 mark a well-described procedure; half for the risk and half for the response).
 - ISAs as ACCA examines them; no ISA paragraph numbers needed; current IESBA Code for ethics.
+
+## PM (Performance Management)
+
+The exam (ACCA's PM syllabus and study guide, September 2026 to June 2027; read 2026-11-24, UTC): 180 minutes, 100
+marks, pass mark 50%. Section A: 15 objective test questions of 2 marks. Section B: 3 objective test cases of 10
+marks, each five 2-mark questions on one scenario. Sections A and B may come from any area. Section C: 2
+constructed-response questions of 20 marks: one from performance measurement and control (area E), the other from
+decision-making techniques and/or budgeting and control (areas C and D), either possibly touching area A or B5
+(`crAreas: ['e', 'cd']`: one question from each entry; an entry may name several areas). The exam gives a formulae
+sheet (regression, the learning curve, the demand curve) and no tables: acca/shared/formulae.js shows PM's sheet on
+PM's pages (`<body data-paper="pm">`). MA and FR's calculation rules apply (2-mark Section A questions, `num` and
+number-option `mc`, data in `table`).
+- Section C questions mix calculations (`fill` for a statement or schedule to complete, `num`) and discussion
+  (`write`: explain, evaluate, advise, with a marking guide of 1-mark points, more points than marks, and a full model
+  answer specific to the scenario). Typical shapes: a divisional performance appraisal (ROI, RI, ratios, then
+  comment), transfer pricing between divisions, a balanced scorecard or non-financial measures, variance
+  reconciliation with planning and operational variances, mix and yield, budgeting methods, CVP with several
+  products, limiting factors and linear programming, pricing with the demand curve, relevant costing, decisions under
+  risk (expected values, maximin, maximax, minimax regret).

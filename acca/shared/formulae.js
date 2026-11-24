@@ -4,6 +4,8 @@
 // 2026-11-21, UTC). The formulae are written here in this app's own notation, and every table value is worked out
 // in this file (they are mathematics, rounded as the exam's tables are: 3 decimal places for discount factors, 4 for
 // the normal distribution), so nothing is copied. AccaFormulae.open() shows them in a sheet over the page.
+// PM (<body data-paper="pm">): its formulae sheet gives regression, the learning curve and the demand curve, and no
+// tables (as on ACCA's PM mock exams; read 2026-11-24, UTC).
 (() => {
   'use strict';
   const RATES = Array.from({ length: 20 }, (_, i) => i + 1), YEARS = Array.from({ length: 15 }, (_, i) => i + 1);
@@ -39,6 +41,13 @@
     ['Coefficient of variation', [`CV = ${frac('σ', 'x̄')}`]],
     ['Expected value', [`EV = ${S}px`]]
   ];
+  const PM = document.body && document.body.dataset.paper === 'pm';
+  const PM_FORMULAE = [
+    FORMULAE[0],
+    ['Learning curve', ['Y = ax<sup>b</sup>', `b = ${frac('log LR', 'log 2')}`]],
+    ['Demand curve', ['P = a − bQ', `b = ${frac('change in price', 'change in quantity')}`, 'a = price when Q = 0', 'MR = a − 2bQ']]
+  ];
+  const PM_KEY = 'Y: cumulative average time per unit to produce x units · a: time for the first unit · x: cumulative number of units · LR: learning rate as a decimal · P: price · Q: quantity demanded · MR: marginal revenue';
   const KEY = 'C<sub>o</sub>: cost of placing one order · D: demand a year · C<sub>h</sub>: cost of holding one unit for a year · R: production a year · p: probability';
 
   function discountTable(title, note, fn) {
@@ -56,14 +65,14 @@
   function build() {
     const el = document.createElement('div');
     el.className = 'fx-sheet'; el.setAttribute('role', 'dialog'); el.setAttribute('aria-modal', 'true'); el.setAttribute('aria-labelledby', 'fx-h'); el.lang = 'en';
-    el.innerHTML = `<div class="fx-in"><header class="fx-head"><h2 id="fx-h">Formulae and tables</h2><button type="button" class="icon-btn" id="fx-close" aria-label="Close">
+    el.innerHTML = `<div class="fx-in"><header class="fx-head"><h2 id="fx-h">${PM ? 'Formulae' : 'Formulae and tables'}</h2><button type="button" class="icon-btn" id="fx-close" aria-label="Close">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header>
-      <nav class="fx-tabs"><a href="#fx-f">Formulae</a><a href="#fx-pv">Present value</a><a href="#fx-an">Annuity</a><a href="#fx-nd">Normal</a></nav>
+      ${PM ? '' : '<nav class="fx-tabs"><a href="#fx-f">Formulae</a><a href="#fx-pv">Present value</a><a href="#fx-an">Annuity</a><a href="#fx-nd">Normal</a></nav>'}
       <div class="fx-body">
-        <section class="fx-sec" id="fx-f"><h3>Formulae</h3>${FORMULAE.map(([h, lines]) => `<div class="fx-f"><h4>${esc(h)}</h4>${lines.map(l => `<p>${l}</p>`).join('')}</div>`).join('')}<p class="fx-note">${KEY}</p></section>
-        <div id="fx-pv">${discountTable('Present value of 1', 'The value today of 1 received after n periods at a discount rate r: (1 + r)<sup>−n</sup>', pv)}</div>
+        <section class="fx-sec" id="fx-f"><h3>Formulae</h3>${(PM ? PM_FORMULAE : FORMULAE).map(([h, lines]) => `<div class="fx-f"><h4>${esc(h)}</h4>${lines.map(l => `<p>${l}</p>`).join('')}</div>`).join('')}<p class="fx-note">${PM ? PM_KEY : KEY}</p></section>
+        ${PM ? '' : `<div id="fx-pv">${discountTable('Present value of 1', 'The value today of 1 received after n periods at a discount rate r: (1 + r)<sup>−n</sup>', pv)}</div>
         <div id="fx-an">${discountTable('Present value of an annuity of 1', 'The value today of 1 received at the end of each of n periods at a discount rate r: (1 − (1 + r)<sup>−n</sup>) / r', annuity)}</div>
-        <div id="fx-nd">${normalTable()}</div>
+        <div id="fx-nd">${normalTable()}</div>`}
       </div></div>`;
     el.addEventListener('click', e => {
       if (e.target === el || e.target.closest('#fx-close')) close();

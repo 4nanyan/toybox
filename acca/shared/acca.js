@@ -18,7 +18,8 @@
     { id: 'fa', code: 'FA', name: 'Financial Accounting', path: 'fa/' },
     { id: 'lw', code: 'LW', name: 'Corporate and Business Law', path: 'lw/' },
     { id: 'fr', code: 'FR', name: 'Financial Reporting', path: 'fr/' },
-    { id: 'aa', code: 'AA', name: 'Audit and Assurance', path: 'aa/' }
+    { id: 'aa', code: 'AA', name: 'Audit and Assurance', path: 'aa/' },
+    { id: 'pm', code: 'PM', name: 'Performance Management', path: 'pm/' }
   ];
   const PAPER = (document.body && document.body.dataset.paper) || 'bt';
   // Review items of a paper: its parts' storage keys are acca-<paper>-<part>-v1
@@ -91,14 +92,15 @@
   // (exam.mtqAreas; every area when not named: BT)
   function mockPlan(b) {
     const P = b.P, X = P.meta.exam, w = mockWeight(b), areas = Object.keys(w), mtqAreas = X.mtqAreas || P.areas.map(a => a.id);
-    // (Section C, Applied Skills: exam.cr constructed-response questions of exam.crMarks, one from each of exam.crAreas;
+    // (Section C, Applied Skills: exam.cr constructed-response questions of exam.crMarks, one from each entry of exam.crAreas
+    // (an entry such as 'cd' names several areas: one question from any of them);
     // or of the marks in exam.crMarksList when they differ, as AA's 30 + 20 + 20)
     const crAreas = X.crAreas || [], crList = crMarksOf(X);
     const examMarks = X.otq2 * 2 + X.otq1 + X.mtq * X.mtqMarks + crList.reduce((s, m) => s + m, 0);
     if (areas.length === P.areas.length) return { full: true, otq2: X.otq2, otq1: X.otq1, mtq: X.mtq, cr: X.cr || 0, crMarksList: crList, minutes: X.minutes, weight: w, mtqAreas, crAreas };
     const share = areas.length / P.areas.length;
     const otq2 = X.otq2 ? Math.max(1, Math.round(X.otq2 * share)) : 0, otq1 = X.otq1 ? Math.max(1, Math.round(X.otq1 * share)) : 0;
-    const mtq = Math.min(X.mtq, areas.filter(a => mtqAreas.includes(a)).length), cr = Math.min(X.cr || 0, areas.filter(a => crAreas.includes(a)).length);
+    const mtq = Math.min(X.mtq, areas.filter(a => mtqAreas.includes(a)).length), cr = Math.min(X.cr || 0, crAreas.filter(g => areas.some(a => g.includes(a))).length);
     const crPart = crList.slice(0, cr), marks = otq2 * 2 + otq1 + mtq * X.mtqMarks + crPart.reduce((s, m) => s + m, 0);
     return { full: false, otq2, otq1, mtq, cr, crMarksList: crPart, minutes: Math.round(X.minutes * marks / examMarks), weight: w, mtqAreas, crAreas };
   }

@@ -560,6 +560,17 @@
           ['d5', 'D5', 2, 'Data analytics and audit software'], ['d6', 'D6', 4, 'Relying on the work of others'], ['d7', 'D7', 1, 'Auditing not-for-profit organisations'], ['e1', 'E1', 2, 'Events after the year end'],
           ['e2', 'E2', 6, 'Going concern'], ['e3', 'E3', 3, 'Written representations'], ['e4', 'E4', 4, 'Final review and uncorrected misstatements'], ['e5', 'E5', 5, 'The auditor’s report']
         ];
+  // ACCA PM, the same way (acca/pm/data/outcomes.js)
+  const ACCA_PM_PARTS = [
+          ['a1', 'A1', 5, 'Information systems'], ['a2', 'A2', 4, 'Using and controlling information'], ['a3', 'A3', 5, 'Big data and analytics'],
+          ['b1', 'B1', 3, 'Activity-based costing'], ['b2', 'B2', 3, 'Target costing'], ['b3', 'B3', 3, 'Life-cycle costing'], ['b4', 'B4', 4, 'Throughput accounting'],
+          ['b5', 'B5', 4, 'Environmental accounting'], ['c1', 'C1', 3, 'Relevant costs'], ['c2', 'C2', 6, 'Break-even analysis'], ['c3', 'C3', 5, 'Scarce resources'],
+          ['c4', 'C4', 7, 'Pricing decisions'], ['c5', 'C5', 4, 'Make or buy'], ['c6', 'C6', 5, 'Risk and uncertainty'], ['d1', 'D1', 8, 'Budget systems'],
+          ['d2', 'D2', 5, 'Forecasting and learning curves'], ['d3', 'D3', 5, 'Standard costing'], ['d4', 'D4', 4, 'Mix and yield variances'], ['d5', 'D5', 2, 'Sales mix variances'],
+          ['d6', 'D6', 4, 'Planning and operational variances'], ['d7', 'D7', 5, 'Variances and behaviour'], ['e1', 'E1', 7, 'Performance measures'],
+          ['e2', 'E2', 6, 'Divisions and transfer prices'], ['e3', 'E3', 4, 'Public and not-for-profit']
+        ];
+  const ACCA_PM_LIVE = [];
   const ACCA_AA_LIVE = ['a1', 'a2', 'a3', 'a4', 'b1', 'b2', 'b3', 'b4', 'b5', 'b6', 'c1', 'c2', 'c3', 'c4', 'c5', 'c6', 'd1', 'd2', 'd3', 'd4', 'd5', 'd6', 'd7', 'e1', 'e2', 'e3', 'e4', 'e5'];
   const ACCA_FR_LIVE = ['a1', 'a2', 'a3', 'a4', 'b1', 'b2', 'b3', 'b4', 'b5', 'b6', 'b7', 'b8', 'b9', 'b10', 'b11', 'b12', 'c1', 'c2', 'c3', 'c4', 'd1', 'd2'];
   const ACCA_LW_LIVE = ['a1', 'a2', 'a3', 'b1', 'b2', 'c1', 'd1', 'd2', 'd3', 'd4', 'e1', 'e2', 'e3', 'f1', 'f2', 'f3', 'g1', 'h1'];
@@ -962,6 +973,13 @@
             href: `acca/aa/study/?set=${id}`, soon: !ACCA_AA_LIVE.includes(id), title: { en: `${code} · ${title}` } })),
           name: { en: 'Audit and Assurance (AA)', fr: 'Audit and Assurance (AA)', 'zh-Hans': 'Audit and Assurance (AA)', ja: 'Audit and Assurance (AA)', ko: 'Audit and Assurance (AA)', de: 'Audit and Assurance (AA)' },
           desc: { en: 'Applied Skills · audit planning, internal control, evidence, reporting', fr: 'Compétences appliquées · planification, contrôle interne, éléments probants, rapport', 'zh-Hans': '应用技能 · 审计计划、内部控制、审计证据、审计报告', ja: '応用スキル · 監査計画、内部統制、監査証拠、監査報告', ko: '응용 기술 · 감사 계획, 내부통제, 감사 증거, 감사 보고', de: 'Angewandte Fähigkeiten · Prüfungsplanung, internes Kontrollsystem, Prüfungsnachweise, Bestätigungsvermerk' }
+        },
+        {
+          id: 'acca-pm', href: 'acca/pm/', group: 'papers',
+          parts: ACCA_PM_PARTS.map(([id, code, total, title], i) => ({ kind: 'outcomes', n: i + 1, total, storageKey: `acca-pm-${id}-v1`,
+            href: `acca/pm/study/?set=${id}`, soon: !ACCA_PM_LIVE.includes(id), title: { en: `${code} · ${title}` } })),
+          name: { en: 'Performance Management (PM)', fr: 'Performance Management (PM)', 'zh-Hans': 'Performance Management (PM)', ja: 'Performance Management (PM)', ko: 'Performance Management (PM)', de: 'Performance Management (PM)' },
+          desc: { en: 'Applied Skills · costing, decisions, budgets, performance', fr: 'Compétences appliquées · coûts, décisions, budgets, performance', 'zh-Hans': '应用技能 · 成本核算、决策、预算、绩效', ja: '応用スキル · 原価計算、意思決定、予算、業績', ko: '응용 기술 · 원가계산, 의사결정, 예산, 성과', de: 'Angewandte Fähigkeiten · Kostenrechnung, Entscheidungen, Budgets, Leistung' }
         }
       ]
     }
