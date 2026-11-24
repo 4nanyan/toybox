@@ -112,7 +112,7 @@
         { h: "Constraints", t: "Write each scarce resource as an inequality, such as **2x + 4y ≤ 1,000** labour hours. Add demand limits (y ≤ 200), any minimums (x ≥ 100) and **non-negativity**: x, y ≥ 0." },
         { h: "Draw the region", t: "Plot each constraint as a line through its intercepts (set x = 0, then y = 0). The **feasible region** is the area that satisfies every constraint at once." },
         { h: "Iso-contribution line", t: "Draw a line of equal contribution (for example where C = 6,000) and slide it outwards, parallel. The **last corner of the region** it touches is the optimum." },
-        { h: "Or test the corners", t: "The optimum is always at a **corner** (vertex) of the feasible region. Find each corner's x and y and its contribution; the highest wins." },
+        { h: "Or test the corners", t: "An optimal solution can always be found at a **corner** (vertex) of the feasible region. Find each corner's x and y and its contribution; the highest wins." },
         { h: "Simultaneous equations", t: "A corner where two constraints cross is found by solving their equations together, for example by multiplying one so a variable cancels." },
         { h: "Assumptions", t: "LP assumes **linear** relationships, constant contribution per unit, divisible output, certain figures, one objective and fixed costs unchanged." }
       ],
@@ -269,7 +269,7 @@
       answer: 3,
       wrong: { 0: "Labour needed is 1,500 x 3 + 2,500 x 2 = 9,500 hours, within the 10,000 available.", 1: "Material needed is 13,000 kg, more than the 12,000 kg available.", 2: "Labour is not short, so only one resource limits output." },
       why: "Compare need with availability: material needed = 1,500 x 2 + 2,500 x 4 = 13,000 kg against 12,000 kg, a shortfall; labour needs 9,500 of 10,000 hours.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3a-02", o: "c3a", type: "mc", marks: 2, diff: 1,
@@ -283,7 +283,7 @@
       answer: 2,
       wrong: { 0: "Contribution per unit ignores how much scarce resource each product uses.", 1: "Ranking on labour alone may give a plan that needs more machine hours than are available.", 3: "Break-even analysis finds the sales needed to cover fixed costs, not the best mix." },
       why: "With two scarce resources, a ranking on one may break the other. Linear programming finds the best mix that meets both constraints.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3a-03", o: "c3a", type: "mc", marks: 2, diff: 1,
@@ -297,7 +297,7 @@
       answer: 2,
       wrong: { 0: "A product with a high unit contribution may use a lot of the scarce resource.", 1: "Fixed overheads do not change with the mix, and profit per unit depends on how they are absorbed.", 3: "Price ignores variable costs; contribution is what is earned." },
       why: "The scarce resource is what limits output, so the best use of it is the product that earns most contribution for each unit of it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3a-04", o: "c3a", type: "mc", marks: 2, diff: 2,
@@ -306,7 +306,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: fixed costs do not change with the product mix, so ranking uses contribution.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: if every resource is enough, only demand limits output." },
       why: "If resources are sufficient, the business makes everything demanded. Fixed costs stay the same whatever the mix, so they play no part in the ranking.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3a-05", o: "c3a", type: "mc", marks: 2, diff: 1,
@@ -320,7 +320,7 @@
       answer: 1,
       wrong: { 0: "A large cost need not be in short supply.", 2: "A product is not a resource; it may be ranked last because of a limit.", 3: "Fixed costs do not limit output." },
       why: "A limiting factor caps activity: a scarce resource such as labour, material or machine time, or demand itself.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3a-06", o: "c3a", type: "num", marks: 2, diff: 2,
@@ -333,7 +333,7 @@
         "Shortfall = 9,000 - 7,500 = 1,500 hours."
       ],
       why: "A resource is scarce when what full demand needs exceeds what is available; here machine time is short by 1,500 hours.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3a-07", o: "c3a", type: "match", marks: 2, diff: 2,
@@ -347,7 +347,7 @@
       cols: ["Contribution per unit of scarce resource", "Extra cost of buying per unit of scarce resource", "Linear programming"],
       answer: [0, 2, 1, 2],
       why: "One scarce resource: rank by contribution per unit of it, or by the saving from making per unit of it if buying in is possible. Two or more scarce resources need linear programming; a demand limit is one more constraint.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3a-08", o: "c3a", type: "mc", marks: 2, diff: 2,
@@ -361,7 +361,7 @@
       answer: 2,
       wrong: { 0: "A shortage of skilled staff caps output.", 1: "A partial delivery means material is short.", 3: "Fully booked machines cap output." },
       why: "A higher rent raises fixed costs but does not stop any extra unit being made or sold, so it is not a limiting factor.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3a-09", o: "c3a", type: "mc", marks: 2, diff: 2,
@@ -375,7 +375,7 @@
       answer: 1,
       wrong: { 0: "A high unit contribution may need many scarce hours, earning less per hour.", 2: "Fixed overheads do not change with the mix.", 3: "Equal numbers ignore which product earns most from the scarce hours." },
       why: "With labour short, the aim is the most contribution from the hours available, so products are ranked by contribution per labour hour.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3a-10", o: "c3a", type: "mc", marks: 2, diff: 2,
@@ -389,7 +389,7 @@
       answer: 3,
       wrong: { 0: "Most fixed costs are paid in cash; the point is that they do not change.", 1: "Fixed costs can be very large; size is not the reason.", 2: "Prices may cover fixed costs, but that does not make them relevant to the mix." },
       why: "In the short term, fixed costs are the same whatever is made, so the best plan is simply the one with the most contribution.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3a-11", o: "c3a", type: "mr", marks: 2, diff: 2,
@@ -404,7 +404,7 @@
       answer: [0, 2],
       wrong: { 1: "The analysis assumes fixed costs are the same whatever the mix.", 3: "Demand limits are part of the analysis: each product is made only up to its demand.", 4: "If the resource could be bought freely it would not be scarce." },
       why: "Ranking assumes constant contribution per unit and that output is divisible up to demand; fixed costs are assumed unchanged.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3a-12", o: "c3a", type: "match", marks: 2, diff: 2,
@@ -419,7 +419,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 1, 0],
       why: "Labour needed = 4,000 + 4,000 = 8,000 hours, within 8,500. Machine hours needed = 1,000 + 1,600 = 2,600, more than 2,400. Only one resource is short, so ranking by contribution per machine hour is enough.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3a-13", o: "c3a", type: "mc", marks: 2, diff: 3,
@@ -433,7 +433,7 @@
       answer: 0,
       wrong: { 1: "Fixed overheads are not changed by the mix in the short term.", 2: "Price alone does not decide the ranking or the effect on other sales.", 3: "Material is not the scarce resource here." },
       why: "Limiting factor ranking treats products as independent. If the kettle supports toaster sales, dropping it could lose contribution the ranking does not show.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3a-14", o: "c3a", type: "mc", marks: 2, diff: 2,
@@ -447,7 +447,7 @@
       answer: 3,
       wrong: { 0: "Ranking is needed only when a resource is scarce.", 1: "There is no reason to limit any product below its demand.", 2: "Linear programming is needed only when two or more resources are scarce." },
       why: "With no scarce resource, demand is the only limit, so every product with a positive contribution should be made up to its demand.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3a-15", o: "c3a", type: "num", marks: 2, diff: 2,
@@ -460,7 +460,7 @@
         "Demand is 2,800. The lowest is 2,500, set by material."
       ],
       why: "Output is capped by whatever allows the fewest units; here material, at 2,500 units, is below demand and the other resources.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // c3b: one limiting factor, and make or buy
     {
@@ -476,7 +476,7 @@
         "Contribution = 1,500 x $18 + 1,000 x $24 + 500 x $30 = $66,000."
       ],
       why: "With one scarce resource, rank by contribution per labour hour and make each product up to demand in that order until the hours run out.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3b-02", o: "c3b", type: "mc", marks: 2, diff: 1,
@@ -485,7 +485,7 @@
       answer: 3,
       wrong: { 0: "This ranks by contribution per unit, ignoring the material each uses.", 1: "R earns only $5 a kg, the least.", 2: "P earns $8 a kg, less than Q's $10 a kg." },
       why: "Contribution per kg: P $8, Q $10, R $5. With material scarce, rank Q, P, R.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3b-03", o: "c3b", type: "mc", marks: 2, diff: 2,
@@ -495,7 +495,7 @@
       answer: 2,
       wrong: { 0: "This ranks M first by contribution per unit and meets its full demand.", 1: "This gives all 4,000 hours to M, ignoring its demand and the other products.", 3: "This divides the 1,500 hours left by K's 3 hours a unit instead of M's 5." },
       why: "Per hour: K $12, L $20, M $9; rank L, K, M. L uses 1,000 hours and K 1,500, leaving 1,500 hours: 1,500 ÷ 5 = 300 units of M.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3b-04", o: "c3b", type: "num", marks: 2, diff: 3,
@@ -510,7 +510,7 @@
         "Cost = 2,000 x $14 + 2,000 x $10 + 2,000 x $14 = $76,000."
       ],
       why: "Make the items that save most per scarce hour by being made in-house. L saves only $2 an hour, so it is the one to buy.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3b-05", o: "c3b", type: "mc", marks: 2, diff: 2,
@@ -524,7 +524,7 @@
       answer: 2,
       wrong: { 0: "A cheap item may save little by being made, or use many hours.", 1: "The buy-in price alone ignores what making costs and the hours used.", 3: "The saving per unit ignores how many scarce hours each item uses." },
       why: "Each scarce hour should save as much as possible. Rank by the extra cost of buying divided by the machine hours needed to make one.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3b-06", o: "c3b", type: "mc", marks: 2, diff: 2,
@@ -533,7 +533,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: the resource usually runs out part-way through a product.", 1: "Statement 1 is also correct: commitments take the resource first.", 3: "Both statements are correct." },
       why: "Contracted units must be supplied, so they take the scarce resource first. The rest is allocated in rank order, and the resource often runs out part-way through a product.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3b-07", o: "c3b", type: "mc", marks: 2, diff: 1,
@@ -547,7 +547,7 @@
       answer: 3,
       wrong: { 0: "Per unit ignores how much of the scarce resource each item uses.", 1: "This compares the saving with the price, not with the resource.", 2: "Fixed overhead is not the limit." },
       why: "Making uses scarce resource and saves the extra cost of buying; the best use of the resource saves most per unit of it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3b-08", o: "c3b", type: "num", marks: 2, diff: 2,
@@ -561,7 +561,7 @@
         "Profit = $64,000 - $30,000 = $34,000."
       ],
       why: "Rank by contribution per hour, allocate the hours, then deduct fixed costs, which do not affect the plan.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3b-09", o: "c3b", type: "num", marks: 2, diff: 3,
@@ -574,7 +574,7 @@
         "Total X = 200 + 600 = 800 units."
       ],
       why: "Committed units take the scarce hours first; the rest go to products in order of contribution per hour.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3b-10", o: "c3b", type: "mc", marks: 2, diff: 2,
@@ -588,7 +588,7 @@
       answer: 2,
       wrong: { 0: "Using few hours does not help: each unit loses $2 of contribution.", 1: "Even with spare hours, each unit of W reduces profit.", 3: "The ranking depends on contribution, which is negative." },
       why: "W's contribution is -$2 a unit, so every unit made cuts profit, whatever resources are spare. Only qualitative reasons could justify making it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3b-11", o: "c3b", type: "match", marks: 2, diff: 2,
@@ -598,7 +598,7 @@
       cols: ["1st", "2nd", "3rd"],
       answer: [2, 0, 1],
       why: "Contribution per kg: P $5, Q $12, R $9. So Q first, R second, P third, although P and R earn more per unit than Q.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3b-12", o: "c3b", type: "mr", marks: 2, diff: 2,
@@ -613,7 +613,7 @@
       answer: [0, 3],
       wrong: { 1: "Fixed overheads do not change with the mix.", 2: "Price alone is not a reason; contribution per scarce unit has been considered.", 4: "Contribution per unit is not the basis of the ranking." },
       why: "The ranking ignores links between products, such as spares supporting machine sales, and takes the resource limit as fixed when it might be eased.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3b-13", o: "c3b", type: "mc", marks: 2, diff: 2,
@@ -627,7 +627,7 @@
       answer: 0,
       wrong: { 1: "A price change alters that product's contribution per hour and possibly the ranking.", 2: "Fewer hours mean less of the lowest products can be made.", 3: "More demand for the top product takes more hours from the others." },
       why: "Fixed costs are the same whatever the mix, so they lower profit but leave the ranking and the plan unchanged.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3b-14", o: "c3b", type: "num", marks: 2, diff: 2,
@@ -640,7 +640,7 @@
         "Contribution lost = 1,000 x $21 = $21,000."
       ],
       why: "The plan meets U in full and half of V. The shortfall falls on the lowest-ranked product, V, whose lost units each carry $21.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3b-15", o: "c3b", type: "mc", marks: 2, diff: 2,
@@ -654,7 +654,7 @@
       answer: 1,
       wrong: { 0: "The $8 saving uses 2 hours that would earn $10 elsewhere.", 2: "This ignores the opportunity cost of the scarce hours.", 3: "A higher buy-in price is a reason to make, not to buy; the reason to buy is the hours." },
       why: "Making saves $8 for 2 hours, $4 an hour, while the hours earn $5 an hour elsewhere. Including the opportunity cost, making costs $22 + $10 = $32, more than $30.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // c3c: linear programming
     {
@@ -669,7 +669,7 @@
       answer: 1,
       wrong: { 0: "This attaches each product's contribution to the wrong variable.", 2: "The aim is to make contribution as large as possible, not as small.", 3: "This assumes both products earn $50 each." },
       why: "The objective is to maximise total contribution: $20 for each unit of X plus $30 for each unit of Y.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3c-02", o: "c3c", type: "mc", marks: 2, diff: 1,
@@ -678,7 +678,7 @@
       answer: 3,
       wrong: { 0: "Hours used cannot exceed hours available, so the sign is ≤.", 1: "This attaches the hours to the wrong products.", 2: "This counts units, not hours used." },
       why: "Hours used, 2 per X and 4 per Y, must not exceed the 1,000 hours available.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3c-03", o: "c3c", type: "num", marks: 2, diff: 3,
@@ -692,7 +692,7 @@
         "Maximum contribution = $8,500."
       ],
       why: "The optimum is at a corner of the feasible region. Test each corner, using simultaneous equations for the one where both constraints bind.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3c-04", o: "c3c", type: "mc", marks: 2, diff: 2,
@@ -706,7 +706,7 @@
       answer: 1,
       wrong: { 0: "Moving towards the origin lowers contribution.", 2: "The centre of the region is never better than a corner.", 3: "Crossing a constraint can put the line outside the feasible region." },
       why: "Every point on the line gives the same contribution; moving it outwards raises contribution, so the last feasible corner it touches is the best.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3c-05", o: "c3c", type: "mr", marks: 2, diff: 2,
@@ -721,7 +721,7 @@
       answer: [0, 3],
       wrong: { 1: "LP assumes output is divisible, so fractions are allowed.", 2: "LP assumes fixed costs are unchanged by the mix.", 4: "LP pursues a single objective, usually contribution." },
       why: "Linear programming needs straight-line relationships: constant contribution per unit and constant resource use per unit.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3c-06", o: "c3c", type: "mc", marks: 2, diff: 1,
@@ -730,13 +730,13 @@
       answer: 1,
       wrong: { 0: "The optimum is a point in the region, not the region itself.", 2: "Binding describes a constraint that is fully used at the optimum.", 3: "Marginal is not a term for the region." },
       why: "The feasible region is the set of output combinations that satisfy every constraint, including non-negativity.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3c-07", o: "c3c", type: "match", marks: 2, diff: 2,
       stem: "Are the following statements about solving a linear programming problem by graph true or false?",
       rows: [
-        "The optimal solution always lies at a corner of the feasible region.",
+        "An optimal solution can always be found at a corner of the feasible region.",
         "A constraint line is drawn by finding where it meets each axis.",
         "The slope of the iso-contribution line depends on the resources available.",
         "Non-negativity constraints keep the solution on or above both axes."
@@ -744,7 +744,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 0],
       why: "Contribution is linear, so it peaks at a vertex; constraint lines are drawn through their intercepts. The iso-contribution line's slope depends on the products' contributions, not on resources.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3c-08", o: "c3c", type: "num", marks: 2, diff: 3,
@@ -757,7 +757,7 @@
         "The optimum is x = 300, y = 400."
       ],
       why: "Solve the two binding constraints together for the crossing point, then confirm it gives more contribution than the other corners.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3c-09", o: "c3c", type: "mc", marks: 2, diff: 1,
@@ -771,7 +771,7 @@
       answer: 3,
       wrong: { 0: "They say nothing about profit.", 1: "The iso-contribution line is drawn wherever it is useful.", 2: "Fixed costs are not part of the constraints." },
       why: "Non-negativity constraints rule out negative quantities, which would be meaningless, so the feasible region stays on or above both axes.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3c-10", o: "c3c", type: "mc", marks: 2, diff: 2,
@@ -780,7 +780,7 @@
       answer: 1,
       wrong: { 0: "This would force at least 200 units, the opposite of a sales limit.", 2: "The limit applies to Y alone, not to both products.", 3: "This forces exactly 200 units, though fewer may be best." },
       why: "A maximum demand is an upper limit on y, so it is a ≤ constraint: a horizontal line at y = 200 on the graph.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3c-11", o: "c3c", type: "mc", marks: 2, diff: 3,
@@ -794,7 +794,7 @@
       answer: 3,
       wrong: { 0: "A feasible region still exists.", 1: "The edge's constraint is binding along its length.", 2: "The origin gives nil contribution." },
       why: "If the line is parallel to an edge, it touches the whole edge last, so every point on it, both end corners included, is optimal.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3c-12", o: "c3c", type: "mc", marks: 2, diff: 2,
@@ -804,16 +804,16 @@
       answer: 3,
       wrong: { 0: "A makes the most of y, the product with the higher unit contribution, but gives $7,500.", 1: "D makes the most x but gives only $5,250.", 2: "C gives $4,500 + $2,500 = $7,000." },
       why: "Contribution: A $7,500; B $2,250 + $6,250 = $8,500; C $7,000; D $5,250. B gives the most.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3c-13", o: "c3c", type: "mc", marks: 2, diff: 2,
-      stem: "Consider these two statements. (1) Linear programming can be solved by graph only when there are two products. (2) Linear programming finds the plan that maximises profit after fixed costs as well as contribution. Which is correct?",
+      stem: "Consider these two statements. (1) The graphical method of linear programming can be used only when there are two products (two variables). (2) Fixed costs must be included in the objective function, because the aim is the highest profit. Which is correct?",
       options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
-      answer: 2,
-      wrong: { 0: "Statement 2 is also correct: fixed costs do not change with the mix, so the same plan maximises both.", 1: "Statement 1 is also correct: a graph has two axes, one per product.", 3: "Both statements are correct." },
-      why: "A graph has one axis per product, so it handles two. Since fixed costs are unchanged by the mix, the plan with most contribution also gives most profit.",
-      rev: []
+      answer: 0,
+      wrong: { 1: "Statement 2 is wrong: fixed costs do not change with the mix, so the objective is contribution.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: a graph has two axes, one per product." },
+      why: "A graph has one axis per product, so it handles two. Fixed costs are the same whatever the mix, so they are left out of the objective: the plan with most contribution also gives most profit.",
+      rev: ["fact"]
     },
     {
       id: "c3c-14", o: "c3c", type: "mc", marks: 2, diff: 3,
@@ -823,7 +823,7 @@
       answer: 2,
       wrong: { 0: "This corner gives $3,200, less than where the lines cross.", 1: "This corner gives $2,000.", 3: "This point breaks the labour constraint: 2 x 600 = 1,200 hours." },
       why: "Subtracting the labour equation from the machine one gives 2x = 400, so x = 200 and y = 300, contribution $1,000 + $2,400 = $3,400, more than the other corners.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3c-15", o: "c3c", type: "mc", marks: 2, diff: 2,
@@ -837,7 +837,7 @@
       answer: 0,
       wrong: { 1: "Plotting constraints gives the feasible region.", 2: "Defining x, y and the objective is the first step.", 3: "This identifies the optimal point." },
       why: "Ranking by one resource is the technique for a single limiting factor. LP replaces it when several resources are scarce.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // c3d: shadow prices
     {
@@ -852,21 +852,21 @@
       answer: 0,
       wrong: { 1: "The normal price is a cost already in contribution, not the shadow price.", 2: "Holding costs are not the shadow price.", 3: "The market price is what it costs, not what it is worth to the business." },
       why: "The shadow price measures how much total contribution would rise if one more unit of the scarce resource were available.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3d-02", o: "c3d", type: "num", marks: 2, diff: 3,
-      stem: "Stanvarix Co maximises C = 20x + 30y, subject to labour 2x + 4y ≤ 1,000 hours, material 3x + 2y ≤ 900 kg, and x, y ≥ 0. Both constraints bind at the optimum. What is the shadow price of one labour hour? Give your answer to two decimal places.",
-      answer: { value: 6.25, dp: 2, unit: "$" },
+      stem: "Stanvarix Co maximises C = 18x + 22y, subject to labour 2x + 3y ≤ 2,400 hours, material 4x + 2y ≤ 3,200 kg, and x, y ≥ 0. Both constraints bind at the optimum. What is the shadow price of one labour hour? Give your answer to two decimal places.",
+      answer: { value: 6.5, dp: 2, unit: "$" },
       steps: [
-        "Optimum: x = 200, y = 150, C = $8,500.",
-        "Add one hour: 2x + 4y = 1,001 and 3x + 2y = 900.",
-        "Double the second: 6x + 4y = 1,800. Subtract: 4x = 799, so x = 199.75; y = (900 - 599.25) ÷ 2 = 150.375.",
-        "New C = 20 x 199.75 + 30 x 150.375 = $3,995 + $4,511.25 = $8,506.25.",
-        "Shadow price = $8,506.25 - $8,500 = $6.25."
+        "Optimum: double the labour equation (4x + 6y = 4,800) and subtract the material one: 4y = 1,600, so y = 400 and x = 600; C = $10,800 + $8,800 = $19,600.",
+        "Add one hour: 2x + 3y = 2,401 and 4x + 2y = 3,200.",
+        "Double the first: 4x + 6y = 4,802. Subtract the second: 4y = 1,602, so y = 400.5; x = (2,401 - 1,201.5) ÷ 2 = 599.75.",
+        "New C = 18 x 599.75 + 22 x 400.5 = $10,795.50 + $8,811 = $19,606.50.",
+        "Shadow price = $19,606.50 - $19,600 = $6.50."
       ],
       why: "Re-solve the binding constraints with one more hour and compare contributions; the rise is the shadow price.",
-      rev: []
+      rev: ["fact"]
     },
     {
       id: "c3d-03", o: "c3d", type: "mc", marks: 2, diff: 1,
@@ -875,7 +875,7 @@
       answer: 0,
       wrong: { 1: "Running cost is a cost, not the value of an extra hour.", 2: "Extra hours cannot raise output, since 300 are already spare.", 3: "Fixed overhead does not change with the hours available." },
       why: "Machine time is not binding, so one more hour adds nothing to contribution: its shadow price is nil.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3d-04", o: "c3d", type: "num", marks: 2, diff: 3,
@@ -890,16 +890,16 @@
         "Shadow price = $7.00."
       ],
       why: "With one limiting factor, an extra hour goes to the marginal product, the one only partly made, so the shadow price is its contribution per hour.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3d-05", o: "c3d", type: "mc", marks: 2, diff: 2,
-      stem: "Venikor Co's shadow price for labour is $6.25 an hour. Labour is normally paid $12 an hour, and contribution is worked out after this cost. What is the most Venikor should pay for an extra hour of labour?",
-      options: ["$6.25", "$12.00", "$18.25", "$5.75"],
+      stem: "Venikor Co's shadow price for labour is $5.50 an hour. Labour is normally paid $14 an hour, and contribution is worked out after this cost. What is the most Venikor should pay for an extra hour of labour?",
+      options: ["$5.50", "$14.00", "$19.50", "$8.50"],
       answer: 2,
       wrong: { 0: "This is the premium above the normal rate, not the total hourly rate.", 1: "This is the normal rate, ignoring the extra contribution an hour earns.", 3: "This is the difference between the rate and the shadow price." },
-      why: "Contribution already allows for the $12 rate, so an extra hour is worth $12 + $6.25 = $18.25 in total.",
-      rev: []
+      why: "Contribution already allows for the $14 rate, so an extra hour is worth $14 + $5.50 = $19.50 in total.",
+      rev: ["fact"]
     },
     {
       id: "c3d-06", o: "c3d", type: "mc", marks: 2, diff: 2,
@@ -913,7 +913,7 @@
       answer: 3,
       wrong: { 0: "Shadow prices change when the constraints change, not with the calendar.", 1: "Any scarce resource can have a shadow price.", 2: "The normal price is a separate matter from the extra contribution earned." },
       why: "The shadow price holds only while the same constraints bind. Add enough material and another resource, or demand, becomes the limit.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3d-07", o: "c3d", type: "mc", marks: 2, diff: 2,
@@ -922,7 +922,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: a shadow price is an internal opportunity cost, never recorded.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: a binding resource holds contribution back." },
       why: "A fully used resource limits contribution, so more of it has value. Shadow prices are decision values, not transactions.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3d-08", o: "c3d", type: "mc", marks: 2, diff: 1,
@@ -931,7 +931,7 @@
       answer: 3,
       wrong: { 0: "A standard price is a planned cost per unit of input.", 1: "A transfer price is charged between divisions.", 2: "A market price is set outside the business." },
       why: "In linear programming, shadow prices come from the dual of the problem, so they are also called dual prices.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3d-09", o: "c3d", type: "mc", marks: 2, diff: 2,
@@ -945,21 +945,21 @@
       answer: 0,
       wrong: { 1: "Paying above the normal rate is worth it up to $18.25.", 2: "The $6.25 is before paying the $6 premium.", 3: "This compares the shadow price with the full rate of $12." },
       why: "Overtime costs $18 an hour; an hour is worth $12 + $6.25 = $18.25. Each hour gains $0.25, provided labour stays binding for all 100 hours.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3d-10", o: "c3d", type: "num", marks: 2, diff: 3,
-      stem: "Zenavo Co maximises C = 12x + 16y, subject to material 4x + 2y ≤ 2,000 kg, labour x + 3y ≤ 1,500 hours, and x, y ≥ 0. Both constraints bind at the optimum, x = 300 and y = 400. What is the shadow price of one labour hour? Give your answer to two decimal places.",
-      answer: { value: 4, dp: 2, unit: "$" },
+      stem: "Zenavo Co maximises C = 10x + 8y, subject to material 5x + 2y ≤ 3,000 kg, labour x + 2y ≤ 1,400 hours, and x, y ≥ 0. Both constraints bind at the optimum, x = 400 and y = 500. What is the shadow price of one labour hour? Give your answer to two decimal places.",
+      answer: { value: 2.5, dp: 2, unit: "$" },
       steps: [
-        "Current contribution = 12 x 300 + 16 x 400 = $10,000.",
-        "Add one hour: x + 3y = 1,501 and 4x + 2y = 2,000.",
-        "From the first, x = 1,501 - 3y. Substitute: 6,004 - 10y = 2,000, so y = 400.4 and x = 299.8.",
-        "New contribution = 12 x 299.8 + 16 x 400.4 = $3,597.60 + $6,406.40 = $10,004.",
-        "Shadow price = $4.00 an hour."
+        "Current contribution = 10 x 400 + 8 x 500 = $8,000.",
+        "Add one hour: x + 2y = 1,401 and 5x + 2y = 3,000.",
+        "Subtract the first from the second: 4x = 1,599, so x = 399.75; then 2y = 1,401 - 399.75, so y = 500.625.",
+        "New contribution = 10 x 399.75 + 8 x 500.625 = $3,997.50 + $4,005 = $8,002.50.",
+        "Shadow price = $2.50 an hour."
       ],
-      why: "One more hour moves the optimal corner slightly; the rise in contribution, $4, is the value of an extra labour hour.",
-      rev: []
+      why: "One more hour moves the optimal corner slightly; the rise in contribution, $2.50, is the value of an extra labour hour.",
+      rev: ["fact"]
     },
     {
       id: "c3d-11", o: "c3d", type: "match", marks: 2, diff: 2,
@@ -973,7 +973,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "When the normal cost is already in contribution, the shadow price is the most worth paying extra, and the highest one shows the bottleneck to ease. Resources with slack have nil shadow prices, and prices hold only within a range.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3d-12", o: "c3d", type: "mr", marks: 2, diff: 2,
@@ -988,7 +988,7 @@
       answer: [0, 2],
       wrong: { 1: "Inventory is valued at cost or net realisable value, not at shadow prices.", 3: "Depreciation has nothing to do with shadow prices.", 4: "Break-even uses contribution and fixed costs, not shadow prices." },
       why: "Shadow prices value scarce resources at what they earn, so they show the true cost of wasting them and cap what is worth paying for more.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3d-13", o: "c3d", type: "mc", marks: 2, diff: 2,
@@ -1002,7 +1002,7 @@
       answer: 0,
       wrong: { 1: "Up to $9 a kg is worth paying: $5 plus the $4 shadow price.", 2: "A wasted kg costs its $5 price plus the $4 of contribution lost.", 3: "The shadow price says nothing about the market price." },
       why: "The shadow price is the extra contribution from one more kg after paying its normal $5 cost; at $9 a kg the business would just break even on it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3d-14", o: "c3d", type: "num", marks: 2, diff: 2,
@@ -1014,7 +1014,7 @@
         "Rise in contribution = 50 x $3.50 = $175."
       ],
       why: "Within the range where the same constraints bind, each extra unit of a resource adds its shadow price to contribution.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3d-15", o: "c3d", type: "mc", marks: 2, diff: 2,
@@ -1028,7 +1028,7 @@
       answer: 2,
       wrong: { 0: "This is true: spare resources have a nil shadow price.", 1: "This is true: they value what an extra unit would earn.", 3: "This is true: another constraint may take over." },
       why: "Shadow prices are internal decision values, not recorded costs. The accounts record what resources actually cost.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // c3e: slack
     {
@@ -1043,7 +1043,7 @@
       answer: 0,
       wrong: { 1: "A shortfall is what makes a resource scarce, the opposite of slack.", 2: "That is the shadow price.", 3: "That is a volume variance, not slack." },
       why: "Slack is the unused amount of a ≤ constraint at the optimum: what is available less what the optimal plan uses.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3e-02", o: "c3e", type: "num", marks: 2, diff: 2,
@@ -1054,7 +1054,7 @@
         "Slack = 400 - 350 = 50 hours."
       ],
       why: "Put the optimal quantities into the constraint, then deduct the hours used from those available.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3e-03", o: "c3e", type: "num", marks: 2, diff: 2,
@@ -1066,7 +1066,7 @@
         "Slack = 350 - 300 = 50 units of demand left unmet."
       ],
       why: "Slack on a demand constraint is demand not met at the optimum; other constraints bind before demand does.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3e-04", o: "c3e", type: "mc", marks: 2, diff: 2,
@@ -1080,7 +1080,7 @@
       answer: 1,
       wrong: { 0: "Spare units cannot raise output, so their value is nil.", 2: "A binding resource limits contribution, so it usually has a positive shadow price.", 3: "Each constraint has either slack or a shadow price, so they are linked." },
       why: "If some of a resource is unused, more of it adds nothing: its shadow price is nil. A binding resource has nil slack.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3e-05", o: "c3e", type: "mc", marks: 2, diff: 2,
@@ -1089,7 +1089,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: a binding constraint is fully used, so its slack is nil.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: the optimum lies inside that constraint's limit." },
       why: "If the optimal point is not on a constraint's line, the plan uses less than that limit: the constraint has slack. Binding constraints have none.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3e-06", o: "c3e", type: "mc", marks: 2, diff: 1,
@@ -1098,7 +1098,7 @@
       answer: 1,
       wrong: { 0: "Slack is the unused part of a ≤ constraint.", 2: "The shadow price is the value of an extra unit.", 3: "A shortfall would mean the minimum is not met, which is not feasible." },
       why: "Surplus is the ≥ counterpart of slack: how far the plan goes beyond a required minimum.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3e-07", o: "c3e", type: "mc", marks: 2, diff: 2,
@@ -1112,7 +1112,7 @@
       answer: 0,
       wrong: { 1: "The hours are spare: the plan does not need them.", 2: "Spare hours have a shadow price of nil.", 3: "An optimal plan often leaves non-binding resources unused." },
       why: "Machine time has slack, so it limits nothing. Hiring out up to 600 hours adds income without reducing the optimal plan.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3e-08", o: "c3e", type: "mc", marks: 2, diff: 3,
@@ -1126,7 +1126,7 @@
       answer: 1,
       wrong: { 0: "The idle time is caused by the material limit, not by poor management.", 2: "Labour has slack, so its shadow price is nil.", 3: "Material is binding, not slack." },
       why: "Slack on labour is built into the optimal plan. Fair control separates idle time the plan creates from idle time the manager could have avoided, and looks to redeploy the hours.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3e-09", o: "c3e", type: "num", marks: 2, diff: 2,
@@ -1138,7 +1138,7 @@
         "Surplus = 200 - 100 = 100 units."
       ],
       why: "For a ≥ constraint, the amount by which the plan exceeds the minimum is the surplus; here the contract does not limit the plan.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3e-10", o: "c3e", type: "match", marks: 2, diff: 2,
@@ -1148,7 +1148,7 @@
       cols: ["Binding", "Has slack"],
       answer: [0, 1, 0, 1],
       why: "Labour uses 1,000 + 1,000 = 2,000 and machines 500 + 200 = 700: both fully used. Material uses 2,000 + 200 = 2,200 of 2,400, and demand allows 250 against 200 made.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3e-11", o: "c3e", type: "mr", marks: 2, diff: 2,
@@ -1163,7 +1163,7 @@
       answer: [0, 2],
       wrong: { 1: "The material is already spare; more of it adds nothing.", 3: "The plan is already optimal; other constraints stop more output.", 4: "With slack, the material's shadow price is nil." },
       why: "Slack means the material does not limit output. Buying only what is needed and finding a use for the rest saves money without cutting contribution.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3e-12", o: "c3e", type: "num", marks: 2, diff: 2,
@@ -1174,7 +1174,7 @@
         "Slack = 1,800 - 1,550 = 250 kg."
       ],
       why: "Slack is available less used at the optimal quantities. Material is not binding, so its shadow price is nil.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3e-13", o: "c3e", type: "mc", marks: 2, diff: 1,
@@ -1188,7 +1188,7 @@
       answer: 1,
       wrong: { 0: "A constraint away from the optimum is not fully used, so it has slack.", 2: "Demand may or may not be met in full.", 3: "x ≥ 0 binds only if the plan makes none of x." },
       why: "A constraint whose line passes through the optimal point is used up exactly there: it is binding, with nil slack.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3e-14", o: "c3e", type: "mc", marks: 2, diff: 2,
@@ -1202,7 +1202,7 @@
       answer: 2,
       wrong: { 0: "Any ≤ constraint can have slack.", 1: "That is how slack is calculated.", 3: "Slack is spare capacity at the optimum." },
       why: "A resource with slack has a shadow price of nil: more of it would add no contribution, so paying a premium for it wastes money.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "c3e-15", o: "c3e", type: "num", marks: 2, diff: 3,
@@ -1216,7 +1216,7 @@
         "Slack = 2,400 - 2,000 = 400 hours."
       ],
       why: "First find the optimum by testing corners; then put it into the labour constraint. Labour does not bind, so it has slack and a nil shadow price.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [
@@ -1232,7 +1232,7 @@
           answer: 1,
           wrong: { 0: "This attaches the kg to the wrong products.", 2: "Material used cannot exceed material available, so the sign is ≤.", 3: "These are the labour hours per unit." },
           why: "A uses 1 kg and B 2 kg, and no more than 1,000 kg can be used: x + 2y ≤ 1,000.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-c3-01-2", type: "num", marks: 2, diff: 2,
@@ -1244,7 +1244,7 @@
             "Contribution = 400 x $30 + 300 x $40 = $12,000 + $12,000 = $24,000."
           ],
           why: "Solve the two binding constraints together for the optimal corner, then value it with the objective function.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-c3-01-3", type: "num", marks: 2, diff: 3,
@@ -1257,7 +1257,7 @@
             "Shadow price = $15.00 a kg."
           ],
           why: "One more kg shifts the optimal corner; the rise in contribution is the most worth paying above material's normal price.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-c3-01-4", type: "num", marks: 2, diff: 2,
@@ -1269,7 +1269,7 @@
             "Slack = 800 - 700 = 100 hours."
           ],
           why: "Machine time is not binding at the optimum, so some is left unused; its shadow price is nil.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-c3-01-5", type: "match", marks: 2, diff: 2,
@@ -1283,10 +1283,10 @@
           cols: ["True", "False"],
           answer: [1, 0, 0, 1],
           why: "Machine time has slack, so it is worth nil extra. B's demand of 450 exceeds the 300 made. Labour is binding (its shadow price is $5). Fixed costs do not change with the mix.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   cr: [
@@ -1315,7 +1315,7 @@
             "Machines used = 1,000 + 2,400 = 3,400 of 4,000: slack 600 hours. Cora demand: 1,500 - 1,200 = 300 unmet."
           ],
           why: "Two resources are short, so ranking fails; the optimum is at the corner where labour and hardwood bind, and the other two constraints have slack.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "cr-c3-01-2", type: "fill", marks: 4, diff: 3, unit: "$",
@@ -1334,13 +1334,13 @@
             "Contribution is after paying $14 an hour and $5 a kg, so the most worth paying = $14 + $6 = $20.00 an hour, and $5 + $4 = $9.00 a kg."
           ],
           why: "A shadow price is the extra contribution from one more unit of a binding resource. Since normal costs are already in contribution, the most worth paying is the normal cost plus the shadow price.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "cr-c3-01-3", type: "write", marks: 5, diff: 2,
-          stem: "Advise the board on the two offers, and explain what the shadow prices and slack mean for the way Tavrossa's managers and their performance are managed.",
+          stem: "Advise the board on the two offers, and explain what the shadow prices and slack mean for the way Tavrossa's managers and their performance are managed. Points made correctly on your own figures from the earlier tasks earn the marks, even if those figures are wrong.",
           guide: [
-            { p: "Agency labour at $22 an hour costs more than the $20 an extra hour is worth ($14 + $6 shadow price), so each hour would cut contribution by $2: reject the offer.", m: 1 },
+            { p: "Agency labour at $22 an hour costs more than the $20 an extra hour is worth ($14 + $6 shadow price; credit correct reasoning on the learner's own shadow prices), so each hour would cut contribution by $2: reject the offer unless the rate can be cut below $20.", m: 1 },
             { p: "Extra hardwood at $8.50 a kg is below the $9 it is worth ($5 + $4), so each kg adds $0.50, about $500 for 1,000 kg: accept, provided hardwood stays binding over the 1,000 kg.", m: 1 },
             { p: "Shadow prices hold only while the same constraints bind; with more hardwood, machine hours, demand or labour may become binding and the value changes, so the plan should be re-solved.", m: 1 },
             { p: "The production director's ranking by labour hour alone is no longer right: with two scarce resources the best mix comes from linear programming.", m: 1 },
@@ -1351,11 +1351,11 @@
             { p: "Easing the binding constraints (recruiting and training staff, finding more hardwood suppliers) adds the most value and should be a priority.", m: 1 }
           ],
           model: "The agency's labour should be declined. An extra skilled hour is worth its normal cost of $14 plus its shadow price of $6, $20 in total, but the agency charges $22, so every hour bought would reduce contribution by $2. The second hardwood supplier's offer should be accepted. An extra kg is worth $5 plus $4, $9, and the supplier charges $8.50, so each kg adds $0.50 of contribution. This assumes labour and hardwood stay binding over the full 1,000 kg. As more hardwood arrives the mix moves towards Vela benches, which use more hardwood and fewer hours, and with 1,000 kg more the plan becomes about 1,357 Vela and 914 Cora with the same two constraints binding, so the gain of about $500 holds; the plan should still be re-solved before signing. The results also show that ranking by contribution per labour hour is no longer right, because two resources are short at once. For performance management, the shadow prices show what the scarce resources are really worth: wasting an hour of skilled labour costs Tavrossa $20 and a kg of hardwood $9, so efficiency and waste in these areas matter most and should be reported first, and the value could be used in internal charges so managers see it. Machine time has 600 hours of slack and a shadow price of nil: managers should not be held to account for idle machine time that the plan itself creates, and the spare hours could be hired out or used for maintenance. Equally, the 300 Cora tables of unmet demand are a planned result, not a sales failure. The biggest gains will come from easing the binding constraints, by recruiting and training skilled staff and finding further hardwood supplies.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "cr-c3-01-4", type: "write", marks: 5, diff: 2,
-          stem: "Discuss the limitations of linear programming as a basis for Tavrossa's production plan for the quarter.",
+          stem: "Discuss the limitations of linear programming as a basis for Tavrossa's production plan for the quarter. Points made correctly on your own figures from the earlier tasks earn the marks, even if those figures are wrong.",
           guide: [
             { p: "LP assumes a constant contribution per unit; in practice the price may have to fall to sell more Vela benches, or hardwood bought in bulk may cost less, so the relationships are not linear.", m: 1 },
             { p: "It assumes resource use per unit is constant: labour hours may fall as staff learn, or rise with overtime and fatigue.", m: 1 },
@@ -1367,10 +1367,10 @@
             { p: "Only two products can be solved by graph; more products would need computer methods (the simplex method).", m: 1 }
           ],
           model: "Linear programming gives Tavrossa a clear plan, 1,000 Vela benches and 1,200 Cora tables, but it rests on assumptions that may not hold. It assumes each product's contribution per unit is constant, yet garden furniture is a competitive market: selling more benches may require price cuts, and buying hardwood in bulk may bring discounts, so the real relationships are not straight lines. It assumes each unit uses a fixed amount of labour and hardwood, but staff may become quicker with experience, or slower when working long hours. All the figures are treated as certain, when the demand limit of 1,500 tables and the supplies of labour and hardwood are only estimates; because the optimum lies where two constraints cross, quite small changes could move it to another corner. The model treats the two products as independent, but customers may buy benches and tables as sets, so leaving 300 tables of demand unmet could also lose bench sales. It pursues a single objective, contribution, and so ignores quality, customer relationships and the effect on staff of the plan, and it assumes fixed costs do not change with the mix. It is a single-period model that ignores the chance of building inventory for later quarters in a seasonal market. Finally, output is assumed divisible; here the answer happens to be in whole units, but in general it would need rounding. The plan is a sound starting point, but the board should test it with sensitivity analysis and weigh these wider factors.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     }
   ]
 };
