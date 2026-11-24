@@ -163,7 +163,7 @@
         { h: "Steady state", t: "Learning stops at some point: machines limit speed, or the task is mastered. After the last learning unit, each further unit takes **the time of that last unit**, not the cumulative average." },
         { h: "Time of the last learning unit", t: "Find it as total for n units - total for (n - 1) units, using the formula for the units that are not a power of 2." },
         { h: "Effects on the budget", t: "Learning cuts labour hours and cost, variable overhead linked to hours, and the **labour and capacity** needed; it changes the **cash** budget and may allow lower **prices** or quicker delivery." },
-        { h: "Standards and variances", t: "Standard times must allow for learning, or efficiency variances will be **favourable** for reasons that are not good management. Once steady state is reached, standards can be set at the steady time." },
+        { h: "Standards and variances", t: "Standard times must allow for learning: a standard set from the **first units' times** will give **favourable** efficiency variances for reasons that are not good management. Once steady state is reached, standards can be set at the steady time." },
         { h: "Pricing", t: "A price based on the first unit's cost may lose orders; one based on the long-run cost may lose money early. Learning shows how cost falls with volume." }
       ],
       visual: {
@@ -187,11 +187,11 @@
         steps: [
           "Total for 32 hulls = 32 x 200 x 0.8^5 = 32 x 65.536 = 2,097.15 hours.",
           "Total for 31 hulls = 31 x 200 x 31^-0.3219 = 2,052.49 hours.",
-          "Time for the 32nd hull = 2,097.15 - 2,052.49 = 44.66 hours.",
-          "Hulls 33 to 40: 8 x 44.66 = 357.28 hours.",
-          "Total hours = 2,097.15 + 357.28 = 2,454.43; labour cost = 2,454.43 x $25 = $61,361 to the nearest $."
+          "Time for the 32nd hull = 2,097.15 - 2,052.49 = 44.66 hours (44.665 unrounded).",
+          "Hulls 33 to 40: 8 x 44.665 = 357.32 hours.",
+          "Total hours = 2,097.15 + 357.32 = 2,454.47; labour cost = 2,454.47 x $25 = $61,362 to the nearest $."
         ],
-        answer: "The 40 hulls need about 2,454 hours, costing about $61,361; after the 32nd hull each takes 44.66 hours."
+        answer: "The 40 hulls need about 2,454 hours, costing about $61,362; after the 32nd hull each takes 44.66 hours."
       },
       traps: [
         { wrong: "Price a later order from unit 1 again.", right: "Learning carries on from the units already made: use total after less total before." },
@@ -272,7 +272,7 @@
         "Variable cost per unit = ($97,400 - $72,600) ÷ (7,200 - 4,100) = $24,800 ÷ 3,100 = $8.00."
       ],
       why: "The high-low method uses the highest and lowest activity levels; the difference in cost between them is the variable cost of the extra units.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2a-02", o: "d2a", type: "mc", marks: 2, diff: 2,
@@ -282,7 +282,7 @@
       answer: 2,
       wrong: { 0: "This uses July, the highest cost, instead of June, the highest activity.", 1: "This deducts the variable cost of the low point from the high point's total.", 3: "This is the variable cost at the high point, 2,900 x $9, not the fixed cost." },
       why: "High activity June (2,900 h, $45,900), low August (1,800 h, $36,000): variable = $9,900 ÷ 1,100 = $9 an hour. Fixed = $36,000 - 1,800 x $9 = $19,800.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2a-03", o: "d2a", type: "num", marks: 2, diff: 2,
@@ -294,7 +294,7 @@
         "Cost at 7,500 units = $51,000 + 7,500 x $9 = $118,500."
       ],
       why: "Split the cost into fixed and variable parts, then apply them to the forecast activity, which here lies inside the range of the data.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2a-04", o: "d2a", type: "num", marks: 2, diff: 3,
@@ -305,7 +305,7 @@
         "Variable cost per unit = ($40,800 - $30,000) ÷ (3,000 - 2,000) = $10.80."
       ],
       why: "Costs at different price levels must be restated to one level before splitting, or part of the inflation is wrongly treated as variable cost.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2a-05", o: "d2a", type: "mc", marks: 2, diff: 3,
@@ -314,7 +314,7 @@
       answer: 3,
       wrong: { 0: "This removes the step to find the rates but forgets to add it back above 5,000 units.", 1: "This ignores the step: it gives a variable rate of $10.50, which is overstated.", 2: "This adds the $6,000 step twice." },
       why: "Remove the step: $81,000 - $6,000 = $75,000. Variable = ($75,000 - $39,000) ÷ 4,000 = $9; fixed = $39,000 - $27,000 = $12,000. At 6,000 units: $12,000 + $6,000 + 6,000 x $9 = $72,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2a-06", o: "d2a", type: "mr", marks: 2, diff: 2,
@@ -329,7 +329,7 @@
       answer: [0, 2],
       wrong: { 1: "It is simple enough to work by hand.", 3: "Splitting semi-variable costs is exactly what it is for.", 4: "Using every observation is a strength of regression, which high-low lacks." },
       why: "High-low relies on two points and a straight line between them; if either point is unusual or cost is not linear, the estimate is poor.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2a-07", o: "d2a", type: "match", marks: 2, diff: 2,
@@ -343,7 +343,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "The points are chosen by activity, not cost. Both points give the same fixed cost. Inflation must be removed first. Extrapolating beyond the data is less reliable.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2a-08", o: "d2a", type: "num", marks: 2, diff: 3,
@@ -357,7 +357,7 @@
         "At index 115: $205,000 x 1.15 = $235,750."
       ],
       why: "Remove inflation before splitting the cost, then inflate the forecast to the price level of the period being forecast.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2a-09", o: "d2a", type: "mc", marks: 2, diff: 1,
@@ -371,7 +371,7 @@
       answer: 1,
       wrong: { 0: "The highest cost may come from an unusual event rather than high activity.", 2: "Recent periods may not span the range of activity.", 3: "Points close together give an unreliable slope." },
       why: "The method explains cost by activity, so it uses the periods with the highest and lowest activity and the costs that go with them.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2a-10", o: "d2a", type: "mc", marks: 2, diff: 2,
@@ -380,7 +380,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: regression uses all the data, so it is usually more reliable.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: with only two points, an unusual one distorts the result." },
       why: "High-low rests on two observations, so an unusual one distorts it; regression uses every observation and is usually more reliable.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2a-11", o: "d2a", type: "num", marks: 2, diff: 2,
@@ -392,7 +392,7 @@
         "Check: $63,400 - 14,000 x $2.50 = $28,400."
       ],
       why: "Once the variable rate is known, the fixed cost is the total cost at either point less its variable part.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2a-12", o: "d2a", type: "mc", marks: 2, diff: 2,
@@ -406,7 +406,7 @@
       answer: 0,
       wrong: { 1: "Dropping a year throws away data and may lose the true high or low point.", 2: "Adjusting afterwards does not remove inflation already mixed into the slope.", 3: "The points are chosen by activity, not cost." },
       why: "If the high and low points are at different price levels, part of the cost difference is inflation, not activity; restating first removes it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2a-13", o: "d2a", type: "mc", marks: 2, diff: 2,
@@ -420,7 +420,7 @@
       answer: 3,
       wrong: { 0: "The method draws a straight line between the two points.", 1: "If either point is untypical, the estimate is distorted.", 2: "The difference in cost is taken as all variable, so fixed costs must be equal." },
       why: "High-low uses only the highest and lowest activity points and ignores the rest; using every point is what regression does.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2a-14", o: "d2a", type: "mc", marks: 2, diff: 2,
@@ -434,7 +434,7 @@
       answer: 3,
       wrong: { 0: "6,500 miles is inside the range of the data.", 1: "9,000 miles is inside the range of the data.", 2: "10,500 miles is inside the range of the data." },
       why: "20,000 miles is far beyond the data: cost behaviour may change (more vehicles, overtime), so this extrapolation is least reliable.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2a-15", o: "d2a", type: "mc", marks: 2, diff: 3,
@@ -444,7 +444,7 @@
       answer: 1,
       wrong: { 0: "This uses the abnormal strike quarter as the low point.", 2: "This is the average total cost per unit in quarter 2, $155,500 ÷ 11,000, which includes fixed costs.", 3: "This is the average total cost per unit in quarter 4, $125,500 ÷ 8,000." },
       why: "Excluding quarter 3: high quarter 2 (11,000, $155,500), low quarter 4 (8,000, $125,500). Variable = $30,000 ÷ 3,000 = $10.00 a unit.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // d2b: correlation, regression and time series
     {
@@ -458,7 +458,7 @@
         "b = 355 ÷ 100 = 3.55."
       ],
       why: "b = (nΣxy - ΣxΣy) ÷ (nΣx² - (Σx)²), from the formulae sheet. Here each extra $1,000 of advertising goes with about $3,550 more sales.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2b-02", o: "d2b", type: "num", marks: 2, diff: 2,
@@ -469,7 +469,7 @@
         "a = mean y - b x mean x = 76 - 3.45 x 14 = 76 - 48.30 = 27.70."
       ],
       why: "a = Σy ÷ n - b(Σx ÷ n): the regression line passes through the point of the two means. Here a is the fixed overhead, about $27,700 a month.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2b-03", o: "d2b", type: "mc", marks: 2, diff: 1,
@@ -478,7 +478,7 @@
       answer: 2,
       wrong: { 0: "This swaps a and b: 3.55 + 22.65 x 7.", 1: "This leaves out a, the sales expected with no advertising.", 3: "This adds a and b without multiplying b by the advertising spend." },
       why: "y = 22.65 + 3.55 x 7 = 22.65 + 24.85 = 47.50, that is $47,500 of sales.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2b-04", o: "d2b", type: "num", marks: 2, diff: 3,
@@ -492,7 +492,7 @@
         "r = 114 ÷ √(105 x 224) = 114 ÷ √23,520 = 114 ÷ 153.36 = 0.74."
       ],
       why: "r = (nΣxy - ΣxΣy) ÷ √[(nΣx² - (Σx)²)(nΣy² - (Σy)²)]. At 0.74 there is fairly strong positive correlation; r² shows about 55% of the variation is explained.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2b-05", o: "d2b", type: "mc", marks: 2, diff: 2,
@@ -506,7 +506,7 @@
       answer: 1,
       wrong: { 0: "The share explained is r², not r.", 2: "Correlation shows association, not proof of cause, and r is not a share of cost.", 3: "The cost per mile is the regression slope b, not r." },
       why: "The coefficient of determination is r² = 0.9² = 0.81, so 81% of the variation in cost is explained by variation in miles.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2b-06", o: "d2b", type: "mc", marks: 2, diff: 1,
@@ -520,7 +520,7 @@
       answer: 0,
       wrong: { 1: "No linear relationship is r = 0.", 2: "-1 is the strongest possible negative correlation, not a weak one.", 3: "Correlation, however strong, does not prove cause." },
       why: "r = -1 means all points lie exactly on a downward-sloping straight line: as one variable rises, the other falls in exact proportion.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2b-07", o: "d2b", type: "match", marks: 2, diff: 2,
@@ -534,7 +534,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "b is the slope and the line passes through the means. r = 0 rules out only a linear link, and r² is a square, so it is never negative.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2b-08", o: "d2b", type: "num", marks: 2, diff: 1,
@@ -546,7 +546,7 @@
         "(141 + 128 + 150) ÷ 3 = 419 ÷ 3 = 139.7."
       ],
       why: "A moving average over one full cycle removes the seasonal effect; with an odd number of periods it is centred on the middle period.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2b-09", o: "d2b", type: "num", marks: 2, diff: 2,
@@ -557,7 +557,7 @@
         "Add the seasonal variation: 588 - 35 = 553 thousand units."
       ],
       why: "With an additive model, forecast = trend + seasonal variation; a negative variation means that quarter is usually below trend.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2b-10", o: "d2b", type: "mc", marks: 2, diff: 2,
@@ -566,7 +566,7 @@
       answer: 1,
       wrong: { 0: "This uses an index of 1.08 instead of 0.92, treating the quarter as above trend.", 2: "This uses the trend for t = 13 instead of t = 14.", 3: "This adds the index to the trend instead of multiplying." },
       why: "Trend at t = 14 = 420 + 168 = 588. Forecast = 588 x 0.92 = 540.96, that is $540,960.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2b-11", o: "d2b", type: "mr", marks: 2, diff: 2,
@@ -581,7 +581,7 @@
       answer: [0, 1],
       wrong: { 2: "Regression fits a best line to imperfect data; r need not be 1.", 3: "Simple regression explains cost by one variable only.", 4: "Forecasting well outside the data is a risk, not an assumption the method makes." },
       why: "Simple linear regression assumes a straight-line link between one x and y, and that the relationship found in past data still holds.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2b-12", o: "d2b", type: "mc", marks: 2, diff: 2,
@@ -590,7 +590,7 @@
       answer: 3,
       wrong: { 0: "The trend is the underlying long-term movement.", 1: "Seasonal variations repeat within each year, month or week.", 2: "Random (residual) variations are what is left over." },
       why: "A time series is made up of the trend, seasonal, cyclical and random variations. Correlation measures the link between two variables.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2b-13", o: "d2b", type: "mc", marks: 2, diff: 3,
@@ -599,7 +599,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: averaging over a full cycle cancels the seasonal ups and downs.", 1: "Statement 1 is also correct: an even-period average falls between two quarters.", 3: "Both statements are correct." },
       why: "Averaging over one complete cycle removes seasonality; with four quarters the average sits between quarters, so two averages are averaged to centre it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2b-14", o: "d2b", type: "mc", marks: 2, diff: 3,
@@ -608,7 +608,7 @@
       answer: 2,
       wrong: { 0: "This is the unadjusted figure; the variations sum to +4, not nil.", 1: "This adds the adjustment instead of deducting it.", 3: "This deducts the whole excess of 4 from one quarter instead of sharing it." },
       why: "The variations sum to +4, so each is reduced by 4 ÷ 4 = 1. Quarter 2 becomes -12 - 1 = -13.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2b-15", o: "d2b", type: "mc", marks: 2, diff: 2,
@@ -622,7 +622,7 @@
       answer: 3,
       wrong: { 0: "r = 0.95 is strong correlation.", 1: "Regression can forecast sales as well as costs.", 2: "More data, if still relevant, usually helps." },
       why: "The line is reliable only within the data; at 150,000 visits the relationship may change, so the forecast is an unreliable extrapolation.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // d2c: the learning rate and the effect of learning
     {
@@ -635,7 +635,7 @@
         "LR² = 36.125 ÷ 50 = 0.7225; LR = √0.7225 = 0.85, that is 85%."
       ],
       why: "Each doubling multiplies the cumulative average by the learning rate, so over two doublings the average falls to LR² of the first batch's time.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2c-02", o: "d2c", type: "num", marks: 2, diff: 3,
@@ -647,7 +647,7 @@
         "LR³ = 125 ÷ 200 = 0.625; LR = 0.625^(1/3) = 0.855, that is 85.5%."
       ],
       why: "Over n doublings the cumulative average falls to LR to the power n of the first unit's time, so the rate is the nth root of the ratio.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2c-03", o: "d2c", type: "num", marks: 2, diff: 2,
@@ -659,7 +659,7 @@
         "Total time = 16 x 164.025 = 2,624.4, so 2,624 hours."
       ],
       why: "The learning curve gives the cumulative average time per unit; multiply it by the number of units for the total.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2c-04", o: "d2c", type: "mc", marks: 2, diff: 3,
@@ -668,7 +668,7 @@
       answer: 1,
       wrong: { 0: "This is the cumulative average time for 8 units (51.2 hours), not the time of the 8th unit.", 2: "This is the cumulative average for 4 units.", 3: "This is the average time of units 5 to 8 (153.6 ÷ 4), not of the 8th alone." },
       why: "Total for 8 units = 8 x 51.2 = 409.6 hours. Total for 7 = 7 x 100 x 7^-0.3219 = 374.1 hours. The 8th unit takes 409.6 - 374.1 = 35.5, about 35 hours.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2c-05", o: "d2c", type: "mc", marks: 2, diff: 1,
@@ -682,7 +682,7 @@
       answer: 1,
       wrong: { 0: "The rule is about the cumulative average at each doubling, not each unit against the one before.", 2: "The fall is 10% at each doubling, not 90% in total.", 3: "The learning rate is not a measure of efficiency against a standard." },
       why: "The learning curve says the cumulative average time per unit falls to a fixed percentage of its previous level every time cumulative output doubles.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2c-06", o: "d2c", type: "mc", marks: 2, diff: 2,
@@ -691,7 +691,7 @@
       answer: 3,
       wrong: { 0: "This is log 0.85 alone, without dividing by log 2.", 1: "This is simply 0.85 - 1, which is not the index.", 2: "This divides log 2 by log 0.85, the wrong way round." },
       why: "b = log 0.85 ÷ log 2 = -0.0706 ÷ 0.3010 = -0.2345.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2c-07", o: "d2c", type: "match", marks: 2, diff: 2,
@@ -705,7 +705,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 0, 1],
       why: "Learning needs repeated, labour-intensive work by the same people without long breaks. Machines set their own pace, and breaks cause skills to be forgotten.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2c-08", o: "d2c", type: "mr", marks: 2, diff: 2,
@@ -720,7 +720,7 @@
       answer: [0, 2],
       wrong: { 1: "Material per unit is set by the design, so it usually does not fall with learning.", 3: "Rent is fixed in total and does not depend on labour time.", 4: "Commission depends on price, not on labour time." },
       why: "Learning cuts the labour hours per unit, so labour cost falls, and so does any overhead that varies with labour hours.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2c-09", o: "d2c", type: "num", marks: 2, diff: 3,
@@ -732,7 +732,7 @@
         "Y = 60 x 0.5828 = 34.97, so 35.0 hours."
       ],
       why: "When output is not a power of 2, use the formula Y = ax^b for the cumulative average, with b = log 0.85 ÷ log 2.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2c-10", o: "d2c", type: "mc", marks: 2, diff: 2,
@@ -741,7 +741,7 @@
       answer: 2,
       wrong: { 0: "This is the total for all 8 units.", 1: "This is the cumulative average for 8 units times 4, not the extra time for units 5 to 8.", 3: "This is the total for the first 4 units." },
       why: "Total for 8 = 8 x 80 x 0.75³ = 270 hours; total for 4 = 4 x 80 x 0.75² = 180 hours. Units 5 to 8 take 270 - 180 = 90 hours.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2c-11", o: "d2c", type: "mc", marks: 2, diff: 2,
@@ -750,7 +750,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: the rule applies to the cumulative average time, not to the latest unit's time.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: a lower rate means times fall further at each doubling." },
       why: "At 70% the average falls by 30% each doubling, against 15% at 85%. The rule concerns the cumulative average per unit.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2c-12", o: "d2c", type: "mc", marks: 2, diff: 1,
@@ -764,7 +764,7 @@
       answer: 0,
       wrong: { 1: "The xth unit's time is total for x less total for x - 1.", 2: "The total is Y multiplied by x.", 3: "The first unit's time is a." },
       why: "Y is the cumulative average time per unit when x units have been made; a is the first unit's time and b the learning index.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2c-13", o: "d2c", type: "mc", marks: 2, diff: 2,
@@ -773,7 +773,7 @@
       answer: 1,
       wrong: { 0: "This compares the second batch's time with the first's; the rule uses cumulative averages.", 2: "72 hours is the cumulative average for 2 batches, not the rate.", 3: "This divides the first batch's time by the second's, the wrong way round." },
       why: "Total for 2 batches = 80 + 64 = 144 hours; cumulative average = 72 hours. Learning rate = 72 ÷ 80 = 90%.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2c-14", o: "d2c", type: "mc", marks: 2, diff: 2,
@@ -787,7 +787,7 @@
       answer: 3,
       wrong: { 0: "This is exactly how the time for one unit is found.", 1: "Average x units gives the totals, so this is the same method.", 2: "This uses the formula to find the same two totals." },
       why: "The cumulative average for 20 units is the average of all 20, which is higher than the time of the 20th unit itself.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2c-15", o: "d2c", type: "mc", marks: 2, diff: 3,
@@ -801,7 +801,7 @@
       answer: 2,
       wrong: { 0: "From 4 to 8 units the average fell to 90%, not 80%.", 1: "From 2 to 4 units the average fell to 80%, not 90%.", 3: "The rate moved from 80% to 90%, which is slower learning, not faster." },
       why: "96 ÷ 120 = 80% for the first doubling; 86.4 ÷ 96 = 90% for the next. A higher rate means less improvement, so learning has slowed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // d2d: the learning curve in budgets, and steady state
     {
@@ -811,7 +811,7 @@
       answer: 2,
       wrong: { 0: "This allows for only three doublings (0.8³); 16 units is four doublings from 1.", 1: "This ignores learning: 16 x 400 hours x $15.", 3: "This allows for five doublings (0.8⁵), one too many." },
       why: "Cumulative average for 16 units = 400 x 0.8⁴ = 163.84 hours; total = 16 x 163.84 = 2,621.44 hours; cost = 2,621.44 x $15 = $39,322.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2d-02", o: "d2d", type: "num", marks: 2, diff: 3,
@@ -823,7 +823,7 @@
         "32nd unit = 2,097.15 - 2,052.49 = 44.66, so 45 hours."
       ],
       why: "The time for one unit is the difference between two totals; this unit's time then applies to every unit made after learning stops.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2d-03", o: "d2d", type: "mc", marks: 2, diff: 3,
@@ -832,7 +832,7 @@
       answer: 3,
       wrong: { 0: "This is the cost of the first 8 batches, as if learning started again.", 1: "This is the cost of all 16 batches, including the 8 already made.", 2: "This multiplies the cumulative average for 16 batches by 8, not the extra time." },
       why: "Total for 16 = 16 x 120 x 0.9⁴ = 1,259.71 hours; total for 8 = 8 x 120 x 0.9³ = 699.84 hours. New order = 559.87 hours x $20 = $11,197.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2d-04", o: "d2d", type: "mc", marks: 2, diff: 2,
@@ -841,7 +841,7 @@
       answer: 3,
       wrong: { 0: "This is the labour cost only, leaving out variable overhead.", 1: "This ignores learning: 8 x 30 hours x $20.", 2: "This allows for two doublings (0.85²); 8 batches is three." },
       why: "Total hours = 8 x 30 x 0.85³ = 8 x 18.42 = 147.39 hours. Cost = 147.39 x ($14 + $6) = $2,948. Overhead charged per labour hour falls with learning too.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2d-05", o: "d2d", type: "num", marks: 2, diff: 2,
@@ -853,7 +853,7 @@
         "Total = 2,097 + 804.6 = 2,901.6, so 2,902 hours."
       ],
       why: "Once learning stops, each further unit takes the time of the last learning unit, not the cumulative average.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2d-06", o: "d2d", type: "mr", marks: 2, diff: 2,
@@ -868,7 +868,7 @@
       answer: [0, 2],
       wrong: { 1: "Material per unit usually stays the same, as the design does not change.", 3: "Fixed costs do not depend on labour hours.", 4: "Labour cost per unit falls, so there is no pressure to raise price." },
       why: "Learning cuts hours per unit, so the labour budget and the standards used to judge efficiency must reflect it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2d-07", o: "d2d", type: "match", marks: 2, diff: 2,
@@ -876,13 +876,13 @@
       rows: [
         "A later order is costed as total time after it less total time before it.",
         "After steady state, each unit takes the cumulative average time.",
-        "A standard that ignores learning will tend to give favourable efficiency variances.",
+        "A standard time set from the first unit's time, ignoring learning, will tend to give favourable efficiency variances.",
         "Learning affects the cash budget for labour."
       ],
       cols: ["True", "False"],
       answer: [0, 1, 0, 0],
-      why: "Later orders take the extra time; in steady state each unit takes the last learning unit's time. Ignoring learning sets standards too loose, and fewer hours mean less cash paid.",
-      rev: []
+      why: "Later orders take the extra time; in steady state each unit takes the last learning unit's time. A standard based on the first unit ignores learning and is too loose, and fewer hours mean less cash paid.",
+      rev: ["solve", "fact"]
     },
     {
       id: "d2d-08", o: "d2d", type: "mc", marks: 2, diff: 1,
@@ -896,7 +896,7 @@
       answer: 0,
       wrong: { 1: "Learning applies from the start; steady state is when it ends.", 2: "The cumulative average keeps falling for a while even after unit times are steady.", 3: "Steady state follows a period of learning; it is not the absence of learning from the start." },
       why: "In steady state no further learning happens: the task is mastered or machine speed limits it, so each unit takes the time of the last learning unit.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2d-09", o: "d2d", type: "num", marks: 2, diff: 3,
@@ -910,7 +910,7 @@
         "Total = 634.23 + 809.86 = 1,444.09, so 1,444 hours."
       ],
       why: "Use the formula up to the last learning unit, find that unit's time from two totals, then apply it to every later unit.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2d-10", o: "d2d", type: "mc", marks: 2, diff: 2,
@@ -919,7 +919,7 @@
       answer: 1,
       wrong: { 0: "This uses the cumulative average for 32 units, which includes the slower early units.", 2: "This uses the first unit's time, ignoring all learning.", 3: "This assumes learning carries on to 64 units and uses a cumulative average." },
       why: "After steady state each unit takes the 32nd unit's time: 44.66 hours x $18 = $804.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2d-11", o: "d2d", type: "mc", marks: 2, diff: 1,
@@ -933,7 +933,7 @@
       answer: 3,
       wrong: { 0: "Learning carries on from units already made; it does not restart.", 1: "This ignores learning entirely.", 2: "The first order's average includes slower early units." },
       why: "Learning continues across orders, so the new order's time is the extra time on the cumulative curve.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2d-12", o: "d2d", type: "mc", marks: 2, diff: 2,
@@ -942,7 +942,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: the average keeps falling slowly as steady units, quicker than the average, are added.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: without learning, hours are budgeted at early, slower times." },
       why: "Ignoring learning budgets every unit at an early time. In steady state each new unit is quicker than the average, so the average still drifts down.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2d-13", o: "d2d", type: "mc", marks: 2, diff: 2,
@@ -956,7 +956,7 @@
       answer: 3,
       wrong: { 0: "Labour hours fall with learning, so the labour plan depends on it.", 1: "Standards must allow for learning or variances mislead.", 2: "Later orders cost less, which affects quotes." },
       why: "An automated line runs at machine speed with little human learning, and material usage is set by design; the curve is for labour-intensive work.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2d-14", o: "d2d", type: "mc", marks: 2, diff: 3,
@@ -970,7 +970,7 @@
       answer: 1,
       wrong: { 0: "Possible, but a standard based on the first unit will be beaten as soon as any learning occurs.", 2: "A lower pay rate gives a rate variance, not an efficiency variance.", 3: "Efficiency variances compare hours with standard hours for actual output, so volume alone does not create them." },
       why: "A standard set at the first unit's time ignores learning, so later units beat it and the variance looks favourable without any real improvement.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2d-15", o: "d2d", type: "mc", marks: 2, diff: 2,
@@ -979,7 +979,7 @@
       answer: 2,
       wrong: { 0: "This is the cost of all 8 units.", 1: "This is the cost of the first 4 units.", 3: "This multiplies the cumulative average for 8 units by 4, not the extra time." },
       why: "Total for 8 = 8 x 500 x 0.85³ = 2,456.5 hours; total for 4 = 4 x 500 x 0.85² = 1,445 hours. Next 4 = 1,011.5 hours x $12 = $12,138.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // d2e: strengths and limits of forecasting methods and the learning curve
     {
@@ -995,7 +995,7 @@
       answer: [0, 2],
       wrong: { 1: "Simple regression assumes a straight line, as high-low does.", 3: "Extrapolation is unreliable whatever method is used.", 4: "No statistical method proves cause." },
       why: "Regression fits the best line through every observation, and r² shows how much of the variation the line explains.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2e-02", o: "d2e", type: "mc", marks: 2, diff: 2,
@@ -1009,7 +1009,7 @@
       answer: 1,
       wrong: { 0: "Correlation does not show cause; there is no reason one would cause the other.", 2: "The data may be correct; the link is real but not causal.", 3: "There is no causal link this way either." },
       why: "A strong correlation can arise because both variables respond to a third factor. Here hot weather raises both, so neither causes the other.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2e-03", o: "d2e", type: "mc", marks: 2, diff: 2,
@@ -1023,7 +1023,7 @@
       answer: 1,
       wrong: { 0: "Ten years is plenty; if anything, early years may be out of date.", 2: "Time series analysis separates out seasonal variations.", 3: "Accuracy in the past is not the problem; relevance to the future is." },
       why: "Time series forecasts assume the trend and seasonal pattern carry on; a change such as a new competitor can break the pattern.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2e-04", o: "d2e", type: "match", marks: 2, diff: 2,
@@ -1037,7 +1037,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 0],
       why: "Errors grow over time and outliers pull the line. One-off events are random and cannot be forecast from the pattern. r near 0 means no linear relationship was found.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2e-05", o: "d2e", type: "mc", marks: 2, diff: 2,
@@ -1051,7 +1051,7 @@
       answer: 0,
       wrong: { 1: "New staff start at the beginning of the curve, so average time rises.", 2: "Staff turnover does not reduce material usage.", 3: "Turnover affects labour time, not fixed overheads directly." },
       why: "The learning curve assumes a stable workforce; new staff must learn the task afresh, so actual hours exceed the budget built on the curve.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2e-06", o: "d2e", type: "mr", marks: 2, diff: 2,
@@ -1066,7 +1066,7 @@
       answer: [0, 2],
       wrong: { 1: "It applies best to labour-intensive work, not automated work.", 3: "Labour time and cost are exactly what it models.", 4: "It is used for products and services alike, wherever work is repetitive." },
       why: "The rate is an estimate until actual times are recorded, and real learning is rarely smooth: it slows, stops or is broken by changes.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2e-07", o: "d2e", type: "mc", marks: 2, diff: 2,
@@ -1075,7 +1075,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: frequent changes keep restarting the learning, so the curve is less useful.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: after a long break, workers lose some skill and times rise." },
       why: "Learning needs continuous, repeated work on a stable task; long breaks and design changes both interrupt it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2e-08", o: "d2e", type: "mc", marks: 2, diff: 1,
@@ -1084,7 +1084,7 @@
       answer: 3,
       wrong: { 0: "Interpolation is forecasting within the data range.", 1: "Correlation measures how closely two variables move together.", 2: "Regression is the method of fitting the line." },
       why: "Extrapolation assumes the relationship holds outside the observed range, which is why it is less reliable than interpolation.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2e-09", o: "d2e", type: "mc", marks: 2, diff: 3,
@@ -1098,7 +1098,7 @@
       answer: 1,
       wrong: { 0: "r = 0.35 is positive, not negative.", 2: "r rarely equals 1; a high r such as 0.9 is usually good enough.", 3: "Regression is commonly used to estimate overheads." },
       why: "r² = 0.35² = 0.1225, so machine hours explain only about 12% of the change in cost; other factors drive most of it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2e-10", o: "d2e", type: "mc", marks: 2, diff: 2,
@@ -1112,7 +1112,7 @@
       answer: 2,
       wrong: { 0: "Motivation affects how fast workers improve.", 1: "Design changes restart parts of the learning.", 3: "New staff start at the top of the curve." },
       why: "A material price rise changes material cost, not the speed at which workers learn; the other three all change labour times.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2e-11", o: "d2e", type: "match", marks: 2, diff: 2,
@@ -1125,7 +1125,7 @@
       cols: ["High-low method", "Time series analysis", "Learning curve"],
       answer: [0, 1, 2],
       why: "High-low uses the highest and lowest points only; time series projects past trend and seasonality; the learning curve assumes a constant learning rate.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2e-12", o: "d2e", type: "mc", marks: 2, diff: 2,
@@ -1139,7 +1139,7 @@
       answer: 2,
       wrong: { 0: "A curved relationship is fitted poorly by a straight line.", 1: "Simple regression ignores other factors that may drive cost.", 3: "Extreme values pull the line towards them." },
       why: "Using every observation is regression's strength over the high-low method, not a limitation.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2e-13", o: "d2e", type: "mc", marks: 2, diff: 3,
@@ -1153,7 +1153,7 @@
       answer: 0,
       wrong: { 1: "A 100% rate means no learning, which is unlikely for a new labour-intensive task.", 2: "Contracts of repeated units are a common use of the curve.", 3: "Learning is usually strongest over the first units." },
       why: "The curve is anchored on the first unit's time; if that unit was untypical, every later estimate is based on the wrong starting point.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "d2e-14", o: "d2e", type: "mc", marks: 2, diff: 2,
@@ -1167,7 +1167,7 @@
       answer: 0,
       wrong: { 1: "Two quarters cannot show a trend or a seasonal pattern.", 2: "Leaving out seasonality makes each quarter's forecast less accurate.", 3: "Random variations cannot be forecast; assuming large ones adds no information." },
       why: "Time series only project the past; adding management judgement and market information about known changes makes the forecast more realistic.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [
@@ -1186,16 +1186,16 @@
             "b = 624 ÷ 204 = 3.06."
           ],
           why: "b = (nΣxy - ΣxΣy) ÷ (nΣx² - (Σx)²): about $3,060 of overhead for each extra thousand machine hours.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d2-01-2", type: "mc", marks: 2, diff: 2,
-          stem: "The regression line is y = 14.53 + 3.06x. What overhead is forecast for a month with 9,000 machine hours?",
-          options: ["$133,830", "$42,070", "$27,540", "$39,000"],
+          stem: "Morvellan's management accountant has also fitted a regression line to the last 24 months of data, which covers the same range of machine hours: y = 15.20 + 2.95x, with x in thousands of machine hours and y in $'000. Using this line, what overhead is forecast for a month with 9,000 machine hours?",
+          options: ["$139,750", "$41,750", "$26,550", "$18,150"],
           answer: 1,
-          wrong: { 0: "This swaps a and b: 3.06 + 14.53 x 9.", 2: "This leaves out the fixed overhead a.", 3: "This is the average monthly overhead (234 ÷ 6), which ignores the machine hours expected." },
-          why: "x is in thousands, so x = 9: y = 14.53 + 3.06 x 9 = 14.53 + 27.54 = 42.07, that is $42,070.",
-          rev: []
+          wrong: { 0: "This swaps a and b: 2.95 + 15.20 x 9.", 2: "This leaves out the fixed overhead a.", 3: "This adds a and b without multiplying b by the machine hours." },
+          why: "x is in thousands, so x = 9: y = 15.20 + 2.95 x 9 = 15.20 + 26.55 = 41.75, that is $41,750.",
+          rev: ["fact"]
         },
         {
           id: "mtq-d2-01-3", type: "num", marks: 2, diff: 2,
@@ -1207,7 +1207,7 @@
             "Total = 8 x 73.695 = 589.56, so 590 hours."
           ],
           why: "The learning curve gives the cumulative average time per batch; multiply by the number of batches for the total.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d2-01-4", type: "mc", marks: 2, diff: 3,
@@ -1216,7 +1216,7 @@
           answer: 2,
           wrong: { 0: "This is the cost of all 16 batches.", 1: "This is the cost of the first 8 batches, as if learning started again.", 3: "This multiplies the cumulative average for 16 batches by 8, not the extra time." },
           why: "Total for 16 = 16 x 120 x 0.85⁴ = 1,002.25 hours; total for 8 = 589.56 hours. Extra = 412.69 hours x $22 = $9,079.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-d2-01-5", type: "match", marks: 2, diff: 2,
@@ -1230,10 +1230,10 @@
           cols: ["True", "False"],
           answer: [0, 1, 1, 0],
           why: "r² = 0.979² = 0.958. Learning cuts labour time, not material. 25,000 hours is far outside the 5,000-12,000 range. New staff restart the curve, so hours rise.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["fact"]
     }
   ],
   cr: [
@@ -1248,8 +1248,8 @@
             { t: "Cumulative average time per scanner for the first 16 scanners (hours, two decimal places)", gap: { value: 262.44, dp: 2 } },
             { t: "Total time for the first 16 scanners (hours, nearest hour)", gap: { value: 4199, dp: 0 } },
             { t: "Total time for the first 15 scanners (hours, nearest hour)", gap: { value: 3975, dp: 0 } },
-            { t: "Time for the 16th scanner (hours, two decimal places)", gap: { value: 223.63, dp: 2 } },
-            { t: "Time for scanners 17 to 32 (hours, nearest hour)", gap: { value: 3578, dp: 0 } },
+            { t: "Time for the 16th scanner, from the unrounded totals for 16 and 15 scanners (hours, two decimal places)", gap: { value: 223.63, dp: 2 } },
+            { t: "Time for scanners 17 to 32, from the unrounded time of the 16th scanner (hours, nearest hour)", gap: { value: 3578, dp: 0 } },
             { t: "Total time for 32 scanners (hours, nearest hour)", gap: { value: 7777, dp: 0 }, total: true },
             { t: "Direct labour cost at $28 an hour ($, nearest $)", gap: { value: 217756, dp: 0 } },
             { t: "Variable production overhead at $12 an hour ($, nearest $)", gap: { value: 93324, dp: 0 } },
@@ -1259,13 +1259,13 @@
             "16 scanners is four doublings: cumulative average = 400 x 0.9⁴ = 400 x 0.6561 = 262.44 hours.",
             "Total for 16 = 16 x 262.44 = 4,199.04, so 4,199 hours.",
             "Total for 15 = 15 x 400 x 15^-0.152 = 15 x 265.03 = 3,975.4, so 3,975 hours.",
-            "16th scanner = 4,199.04 - 3,975.41 = 223.63 hours.",
+            "16th scanner = 4,199.04 - 3,975.41 = 223.63 hours (from the rounded totals, 4,199 - 3,975 = 224 would be wrong at two decimal places).",
             "Scanners 17 to 32 = 16 x 223.63 = 3,578.1, so 3,578 hours.",
             "Total = 4,199.04 + 3,578.11 = 7,777.15, so 7,777 hours.",
             "Labour = 7,777 x $28 = $217,756; variable overhead = 7,777 x $12 = $93,324; total = $311,080."
           ],
           why: "The curve applies to the cumulative average until steady state; the last learning unit's time is the difference between two totals, and every later unit takes that time.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "cr-d2-01-2", type: "num", marks: 3, diff: 2,
@@ -1278,14 +1278,15 @@
             "LR = 0.7619^(1/3) = 0.9134, that is 91.3%."
           ],
           why: "Over three doublings the cumulative average falls to LR³ of the first unit's time, so the actual rate is the cube root of the ratio of the two times.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "cr-d2-01-3", type: "write", marks: 9, diff: 3,
           stem: "Using the scenario and your answers above, discuss the effect of the learning curve on Orrin's budgets for the Halcyon contract, and the limitations of using the learning curve model here, including whether the budgeted labour cost should be used to price the new tender.",
           guide: [
-            { p: "Learning has a large effect on the budget: without it, 32 scanners at 400 hours would need 12,800 hours, against about 7,777 budgeted, so learning drives the contract price and the labour plan.", m: 1 },
+            { p: "Learning has a large effect on the budget: without it, 32 scanners at 400 hours would need 12,800 hours, against about 7,777 budgeted (about 39% fewer), so learning drives the contract price and the labour plan (credit correct reasoning on the learner's own figures from tasks 1 and 2).", m: 1 },
             { p: "Labour and variable overhead fall with learning, so the cash budget, the number of technicians needed and the delivery schedule all depend on the rate assumed.", m: 1 },
+            { p: "The first 8 scanners took 2,560 hours against 2,333 budgeted (8 x 400 x 0.9³), about 227 hours or 10% over.", m: 1 },
             { p: "Actual learning (about 91%) is slower than the 90% budgeted and the first scanner took 420 not 400 hours, so actual hours will exceed the budget and the fixed-price contract will earn less than planned.", m: 1 },
             { p: "The adverse efficiency variances partly reflect a budget built on estimates that proved optimistic, a planning error, not only poor performance by the technicians.", m: 1 },
             { p: "The standard time per scanner should be revised to the learning actually achieved, or variances should be split into planning and operational parts, so reports are fair and useful.", m: 1 },
@@ -1294,16 +1295,18 @@
             { p: "The model assumes continuous work: the two-week stoppage in April may have caused skills to be lost, raising times afterwards.", m: 1 },
             { p: "The model assumes the task is unchanged: the two design changes after the third scanner mean part of the learning began again.", m: 1 },
             { p: "The point at which steady state is reached (the 16th scanner) is also an estimate; learning may stop earlier or later.", m: 1 },
+            { p: "Hand assembly by a skilled team is labour-intensive, repetitive work, so the model is a reasonable basis here, but the results are sensitive to small changes in the rate (91.3% against 90%).", m: 1 },
             { p: "The actual rate of 91.3% is based on only 8 scanners and on disrupted conditions, so it may not show the true underlying rate either.", m: 1 },
             { p: "Pricing the new tender on the contract's budgeted labour cost would be wrong: the budget's assumptions have proved optimistic, so the price could be too low to cover cost.", m: 1 },
             { p: "If the new scanners follow the current contract, the team will already be in or near steady state, so their time per unit would be close to the steady-state time, well below the contract's average; pricing on the average could overprice and lose the tender.", m: 1 },
+            { p: "A gap between the two contracts, or design changes wanted by the hospital, would mean some learning is lost and the early hospital scanners take longer than the steady-state time.", m: 1 },
             { p: "The tender should be costed from updated actual data (revised rate and steady-state time), with a margin for risk, and the effects of labour turnover and further design changes considered.", m: 1 }
           ],
-          model: "Effect on the budget. Learning has a very large effect on the Halcyon budget. Without it, 32 scanners at 400 hours each would need 12,800 hours; with a 90% curve to the 16th scanner and steady state after, the budget needs only about 7,777 hours, costing $311,080 in labour and variable overhead. The contract price, the number of technicians, the delivery schedule and the cash budget were all built on that figure. The first 8 scanners show that the estimates were optimistic: the first took 420 hours, not 400, and the rate achieved is about 91.3%, slower than 90%. Actual hours will therefore exceed the budget, and on a fixed-price contract the margin will fall. The large adverse efficiency variances are partly the result of this: the standard was set from estimates that proved wrong, so the variances mix a planning error with operational performance. Orrin should revise the standard time to the learning actually achieved, or split the variances into planning and operational parts, so that the technicians are judged fairly.\n\nLimitations. The learning rate and first-unit time for a new model are only estimates. The model also assumes conditions that did not hold. It needs a stable workforce, but three of the twelve technicians left and their replacements had to start learning again. It needs continuous work, but the two-week stoppage in April is likely to have cost some of the skill gained. It needs an unchanged task, but two design changes after the third scanner restarted part of the learning. The point at which steady state is reached is also uncertain. Even the actual rate of 91.3% rests on only 8 scanners made in disrupted conditions, so it may not be the true underlying rate.\n\nPricing the tender. The sales director should not simply use the budgeted cost per scanner. Its assumptions have already proved optimistic, so a price based on it could fail to cover cost. On the other hand, if the hospital's scanners are made after this contract, the team will already be at or near steady state, so each scanner should take about the steady-state time, well below the contract's average; a price based on the average could be too high and lose the tender. Orrin should cost the tender from updated figures: the learning rate and steady-state time actually being achieved, an allowance for further staff turnover or design changes, and a margin for the risk that remains.",
-          rev: []
+          model: "Effect on the budget. Learning has a very large effect on the Halcyon budget. Without it, 32 scanners at 400 hours each would need 12,800 hours; with a 90% curve to the 16th scanner and steady state after, the budget needs only about 7,777 hours, costing $311,080 in labour and variable overhead. The contract price, the number of technicians, the delivery schedule and the cash budget were all built on that figure. The first 8 scanners show that the estimates were optimistic: they took 2,560 hours against 2,333 budgeted (8 x 400 x 0.9³), about 10% over; the first took 420 hours, not 400, and the rate achieved is about 91.3%, slower than 90%. Actual hours will therefore exceed the budget, and on a fixed-price contract the margin will fall. The large adverse efficiency variances are partly the result of this: the standard was set from estimates that proved wrong, so the variances mix a planning error with operational performance. Orrin should revise the standard time to the learning actually achieved, or split the variances into planning and operational parts, so that the technicians are judged fairly.\n\nLimitations. The learning rate and first-unit time for a new model are only estimates. The model also assumes conditions that did not hold. It needs a stable workforce, but three of the twelve technicians left and their replacements had to start learning again. It needs continuous work, but the two-week stoppage in April is likely to have cost some of the skill gained. It needs an unchanged task, but two design changes after the third scanner restarted part of the learning. The point at which steady state is reached is also uncertain. Hand assembly is the kind of repetitive, labour-intensive work the model suits, but its results are sensitive to small changes in the rate. Even the actual rate of 91.3% rests on only 8 scanners made in disrupted conditions, so it may not be the true underlying rate.\n\nPricing the tender. The sales director should not simply use the budgeted cost per scanner. Its assumptions have already proved optimistic, so a price based on it could fail to cover cost. On the other hand, if the hospital's scanners are made after this contract, the team will already be at or near steady state, so each scanner should take about the steady-state time, well below the contract's average; a price based on the average could be too high and lose the tender. A gap between the contracts, or design changes for the hospital, would cost some of that learning. Orrin should cost the tender from updated figures: the learning rate and steady-state time actually being achieved, an allowance for further staff turnover or design changes, and a margin for the risk that remains.",
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     }
   ]
 };
