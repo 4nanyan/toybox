@@ -83,11 +83,22 @@
     const X = b.P.meta.exam, due = R ? R.todayCount(A.isMine, A.GROUP) : 0, more = R ? R.moreCount(A.isMine) : 0;
     const plan = A.mockPlan(b), marks = plan.otq2 * 2 + plan.otq1 + plan.mtq * X.mtqMarks + (plan.crMarksList || []).reduce((s, m) => s + m, 0);
     const act = (href, pic, name, line, hot) => `<a class="ap-act${hot ? ' hot' : ''}" href="${href}"><i>${icon(pic)}</i><b>${name}</b><em>${line}</em></a>`;
+    // Mistakes to fix (acca.js, missed): the questions missed or right without being sure; due from the day after
+    const m = A.missed(), ids = Object.keys(m), day = A.today(), waiting = ids.filter(id => Array.isArray(m[id]) && m[id][0] < day).length;
     return `<nav class="acca-panel ap-actions" lang="en" aria-label="Practice">
       ${act(`study/?mode=review${due ? '' : '&amp;more=1'}`, '<path d="M20 12a8 8 0 1 1-3-6.2"/><path d="M20 4v5h-5"/>', 'Review', due ? `${due} due today` : more ? `${more} more` : 'Nothing due', due > 0)}
       ${act('study/?mode=mixed', '<path d="M4 7h11l-3-3M20 17H9l3 3"/>', 'Mixed practice', 'Weak spots first')}
       ${act('mock/', '<circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/>', plan.full ? 'Mock exam' : 'Mini mock', `${marks} marks · ${plan.minutes} min`)}
-    </nav>`;
+    </nav>${ids.length ? `<a class="acca-panel ap-fix${waiting ? ' hot' : ''}" lang="en" href="study/?mode=missed"><u>${ids.length}</u><b>Mistakes to fix</b><em>${waiting ? `${waiting} due today` : 'from tomorrow'}</em></a>` : ''}`;
+  }
+  // How sure, how right (acca.js, conf): shown once 20 answers were given as "Sure". Knowing how far one's own
+  // "sure" can be trusted is what tells a learner where to spend the time left
+  function calibration() {
+    const [sr, sw, ur, uw] = A.conf(), sure = sr + sw, not = ur + uw;
+    if (sure < 20) return '';
+    const p = Math.round(100 * sr / sure);
+    return `<div class="ap-card"><h2>How sure, how right <span class="ap-met${p >= 85 ? ' all' : ''}">${p}%</span></h2>
+      <p class="ap-plan-line">When you answer <b>Sure</b>, you are right ${p}% of the time (${sure} answers)${not >= 5 ? `; when <b>Not sure</b>, ${Math.round(100 * ur / not)}% (${not})` : ''}. ${sw ? 'The ones you were sure of and missed come first in Mistakes to fix.' : ''}</p></div>`;
   }
   // Outcomes learnt and in all
   function learnt(b) { let done = 0, all = 0; b.P.areas.forEach(a => a.parts.forEach(p => { all += p.outcomes.length; done += A.progress(p.storageKey).mastered.filter(id => p.outcomes.some(o => o.id === id)).length; })); return [done, all]; }
@@ -112,6 +123,7 @@
         <h2>Ready for the exam? <span class="ap-met${met === checks.length ? ' all' : ''}">${met} of ${checks.length}</span></h2>
         <ul class="ap-ready">${checks.map(([ok, t]) => `<li class="${ok ? 'ok' : ''}"><span aria-hidden="true">${ok ? '✓' : ''}</span>${esc(t)}</li>`).join('')}</ul>
       </div>
+      ${calibration()}
       ${mocks.length ? `<div class="ap-card"><h2>Mock exams</h2><ol class="ap-mocks">${mocks.slice(-6).reverse().map(m => `<li><span>${esc(m.date)} · ${m.full ? 'Full' : 'Mini'}</span><i aria-hidden="true"><u class="${m.pct >= X.passMark ? 'pass' : ''}" style="width:${Math.max(0, Math.min(100, m.pct))}%"></u></i><b class="${m.pct >= X.passMark ? 'pass' : 'fail'}">${m.pct}%</b></li>`).join('')}</ol></div>` : ''}
       <p class="ap-note">The exam: ${X.minutes} minutes, ${A.examMarksOf(X)} marks, pass mark ${X.passMark}%. ${X.otq2 + X.otq1 ? `Section A: ${X.otq2 + X.otq1} objective test questions (${X.otq1 ? `${X.otq2} of 2 marks, ${X.otq1} of 1` : '2 marks each'}); ` : ''}Section ${A.secName(X, 'B')}: ${X.mtq} ${X.cr ? 'case' : 'multi-task question'}s of ${X.mtqMarks} marks, ${X.mtqAreas ? `one each from area ${X.mtqAreas.map(a => a.toUpperCase()).join(', ')}` : X.cr ? 'from any area' : 'one per area'}.${X.cr ? ` Section ${A.secName(X, 'C')}: ${X.cr} constructed-response questions of ${[...new Set(A.crMarksOf(X))].length > 1 ? A.crMarksOf(X).join(', ') : X.crMarks} marks.` : ''} The syllabus follows ACCA's study guide for ${esc(P.meta.syllabus.replace('/', ' to '))}; every question is written for this app.</p>
     </section>`;

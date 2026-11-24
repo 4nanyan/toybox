@@ -7,11 +7,10 @@ vm.runInContext(fs.readFileSync(require('path').join(__dirname, '..', '..', pape
 (async () => { const { browser, page } = await open({ context: { viewport: { width: 390, height: 844 } } }); let bad = [], n = 0;
 for (const p of parts) {
   await page.goto(ORIGIN + `/toybox/acca/${paper}/study/?set=${p}`); await page.waitForSelector('.po-hero');
-  const os = await page.evaluate(() => [...document.querySelectorAll('.po-row')].length);
-  for (let i = 0; i < os; i++) {
-    await page.goto(ORIGIN + `/toybox/acca/${paper}/study/?set=${p}`); await page.waitForSelector('.po-hero');
-    await page.locator('.po-row .po-head').nth(i).click(); const l = page.locator('.po-row').nth(i).locator('[data-act="lesson"]');
-    if (!(await l.count())) continue; await l.click(); await page.waitForTimeout(500);
+  const os = await page.$$eval('.po-row', r => r.map(x => x.dataset.o));
+  for (const o of os) {
+    // (the outcome's lesson by its own address: no try before the lesson on the way)
+    await page.goto(ORIGIN + `/toybox/acca/${paper}/study/?set=${p}&o=${o}`); await page.waitForSelector('.lc'); await page.waitForTimeout(500);
     const r = await page.evaluate(() => { document.querySelectorAll('[hidden]').forEach(e => { if (e.closest('.lc')) e.hidden = false; }); const out = []; let k = 0;
       const rgb = s => (s.match(/[\d.]+/g) || []).slice(0, 3).join(',');
       document.querySelectorAll('.lc .gl').forEach(g => { k++; let e = g, bg = 'rgba(0, 0, 0, 0)'; while (e && (bg = getComputedStyle(e).backgroundColor) && /rgba\(.*, 0\)$/.test(bg)) e = e.parentElement;

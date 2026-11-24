@@ -162,6 +162,8 @@
     const X = b.P.meta.exam, res = E.scoreMock(paper, run.resps, X.passMark);
     const rec = { date: new Date().toISOString().slice(0, 10), full: !!run.full, ...(run.kind ? { kind: run.kind } : {}), pct: res.pct, got: res.got, max: res.max, area: res.area, section: res.section, timeUp: !!timeUp };
     A.addMock(rec);
+    // (the single questions missed in the paper come back in Mistakes to fix on the paper's page: acca.js, missed)
+    paper.items.forEach((it, i) => { if (it.section === 'A' && !E.right(it.q, run.resps[i])) A.miss(it.q.id, 1); });
     A.sound.done(res.pass);
     const done = { paper, resps: run.resps, rec };
     run = null; A.put(A.RUN, null);

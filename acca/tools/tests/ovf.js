@@ -20,12 +20,15 @@ const PAPER = process.argv[2] || 'bt', W = Number(process.argv[3] || 320), H = N
     Object.keys(D).forEach(p => { const os = Object.keys(D[p].lessons || {}); if (os.length) out.push([p, os[os.length - 1]]); }); return out; });
   for (const [p, last] of outs) {
     await page.goto(U + `study/?set=${p}`); await page.waitForSelector('.po-hero'); await check('overview ' + p);
+    // (the try before the lesson, then back to the part's page)
+    if (await page.locator('#po-next').count()) { await page.click('#po-next'); if (await page.locator('.aq-pre').count()) { await check('before the lesson ' + p); await page.click('#idk'); await page.waitForSelector('#sheet.up'); await page.waitForTimeout(300); await check('before the lesson, answered ' + p); }
+      await page.goto(U + `study/?set=${p}`); await page.waitForSelector('.po-hero'); }
     // an outcome outside the syllabus (off) keeps its lesson but has no row: take the part's last shown outcome
     const o = await page.evaluate(x => document.querySelector(`.po-row[data-o="${x}"]`) ? x : [...document.querySelectorAll('.po-row')].pop().dataset.o, last);
     await page.click(`.po-row[data-o="${o}"] .po-head`); await page.click(`.po-row[data-o="${o}"] [data-act="questions"]`);
     for (let k = 0; k < 4; k++) { await page.waitForSelector('.aq'); await check('q ' + o + ' ' + k);
       const type = await page.evaluate(() => document.querySelector('.ac-num') ? 'num' : document.querySelector('.ac-seg') ? 'match' : document.querySelector('.ac-opts.multi') ? 'mr' : 'mc');
-      if (type === 'mc') await page.locator('#ans .ac-opt').first().click();
+      if (type === 'mc') { await page.locator('#ans .ac-opt').first().click(); await check('chosen ' + o + ' ' + k); await page.click('#check'); }
       else if (type === 'mr') { const need = Number((await page.textContent('#aq-count')).match(/of (\d+)/)[1]); for (let j = 0; j < need; j++) await page.locator('#ans .ac-opt').nth(j).click(); await page.click('#check'); }
       else if (type === 'match') { const rows = await page.locator('.ac-mrow').count(); for (let j = 0; j < rows; j++) await page.locator('.ac-mrow').nth(j).locator('.ac-seg button').first().click(); await page.click('#check'); }
       else { await page.fill('.ac-num input', '12'); await page.click('#check'); }

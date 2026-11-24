@@ -927,6 +927,29 @@ from September 2025 (ACCA's technical article), so statements use its categories
   sideways scroll, a written task drawn and marked at 390 px; smoke tests for BT, MA, FA, LW and mock tests for MA and
   FA after the engine change. Not tested: a real phone, Safari/iOS, difficulty against ACCA's own specimen exam.
 
+**How ACCA practice teaches (2026-11-24, UTC; owner: build on what research on learning supports).** Basis:
+Dunlosky et al. 2013 (practice testing and distributed practice rated high; interleaving moderate), the pretesting
+effect (Richland, Kornell and Kao 2009) and the hypercorrection effect (Butterfield and Metcalfe 2001). Already there:
+retrieval after each lesson, the spaced review, mixed practice weighted to weak outcomes. Added in acca/shared/study.js:
+- A try before the lesson: one easy question, once per outcome, never counted; only the verdict and answer are
+  shown, the lesson is the explanation (`pre` in the part's progress).
+- One row to answer with: "I don't know", "Not sure", "Sure" (the last two check the answer; a tap on an option now
+  only chooses it). Right but not sure does not build the run of three and comes back another day; wrong while sure
+  is met again first. The paper's page shows "How sure, how right" once 20 answers were given as Sure
+  (`acca-<paper>-conf-v1`).
+- Misses come back: in a part after two other questions ("Second try"), in a list at its end, and from the next day
+  in "Mistakes to fix" on the paper's page (`study/?mode=missed`, `acca-<paper>-missed-v1`; the mock's missed single
+  questions join it). A question leaves the list when answered right and sure on a later day.
+- A part is learnt from its own data file alone (`Acca.bank(path, [part])`): TX's part B3 is 148 kB against 2.0 MB
+  for the whole paper.
+- Not built, as the evidence is against them: learning-style matching (Pashler et al. 2008), highlighting and
+  rereading aids (rated low by Dunlosky et al.), decorative animation (Mayer's coherence principle).
+- Tested in headless Chromium: the nine papers' smoke tests with the new steps (the try before the lesson keeps
+  nothing; a sure miss is kept and comes back as a second try; not sure but right is kept and counted; mistakes wait
+  a day, then the sure-and-wrong one comes first and leaves once right), gloss, 320 px overflow (every answer still
+  reachable), lessons at 390/320 px and tablet. Not tested: a real phone, Safari/iOS; whether learners find the extra
+  tap on single-answer questions worth it (the owner's own use will tell).
+
 **Taxation (TX-UK), the ninth paper (2026-11-24, UTC).** Source: ACCA's TX-UK syllabus and study guide for June 2026 to
 June 2027, its examinable documents and tax tables (Finance Act 2025, tax year 2025/26). The exam: 180 minutes, pass mark
 50%; Sections A and B as FM; Section C one 10-mark question (any area) and two 15-mark questions, on income tax and on

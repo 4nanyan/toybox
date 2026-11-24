@@ -19,19 +19,21 @@ overrides['shared/toybox.js'] = `${OUT}/toybox.js`;
 const PART = process.argv[3] || parts[0];
 let fails = 0; const ok = (c, m) => { console.log((c ? 'ok   ' : 'FAIL ') + m); if (!c) fails++; };
 
-// Answers whatever question is on screen with its key (or wrong if bad=true); returns the question id
-async function answer(page, bad) {
-  return page.evaluate(async bad => {
+// Answers whatever question is on screen with its key (or wrong if bad=true), as "Sure" (or "Not sure" with
+// how='unsure'); returns the question id
+async function answer(page, bad, how) {
+  return page.evaluate(async ([bad, how]) => {
     const D = window['ACCA_' + document.body.dataset.paper.toUpperCase() + '_DATA'], nz = t => t.replace(/_+/g, '').replace(/\s+/g, ''), stem = nz(document.querySelector('.aq-stem').textContent);
     let q = null; Object.values(D).forEach(d => (d.questions || []).forEach(x => { if (nz(x.stem) === stem) q = x; }));
     if (!q) return 'none';
     const click = el => el.dispatchEvent(new MouseEvent('click', { bubbles: true }));
     if (q.type === 'mc') { const want = bad ? (q.answer + 1) % q.options.length : q.answer; click(document.querySelector(`.ac-opt[data-i="${want}"]`)); }
-    else if (q.type === 'mr') { (bad ? [q.answer[0]] : q.answer).forEach(i => click(document.querySelector(`.ac-opt[data-i="${i}"]`))); click(document.getElementById('check')); }
-    else if (q.type === 'match') { q.rows.forEach((_, r) => click(document.querySelector(`.ac-seg button[data-r="${r}"][data-c="${bad ? (q.answer[r] + 1) % q.cols.length : q.answer[r]}"]`))); click(document.getElementById('check')); }
-    else if (q.type === 'num') { const i = document.querySelector('.ac-num input'); i.value = String(bad ? q.answer.value + 1 : q.answer.value); i.dispatchEvent(new Event('input', { bubbles: true })); click(document.getElementById('check')); }
+    else if (q.type === 'mr') (bad ? [q.answer[0]] : q.answer).forEach(i => click(document.querySelector(`.ac-opt[data-i="${i}"]`)));
+    else if (q.type === 'match') q.rows.forEach((_, r) => click(document.querySelector(`.ac-seg button[data-r="${r}"][data-c="${bad ? (q.answer[r] + 1) % q.cols.length : q.answer[r]}"]`)));
+    else if (q.type === 'num') { const i = document.querySelector('.ac-num input'); i.value = String(bad ? q.answer.value + 1 : q.answer.value); i.dispatchEvent(new Event('input', { bubbles: true })); }
+    click(document.getElementById(how === 'unsure' ? 'unsure' : 'check'));
     return q.id;
-  }, bad);
+  }, [bad, how]);
 }
 
 (async () => {
@@ -45,6 +47,15 @@ async function answer(page, bad) {
   await page.waitForSelector('.po-hero');
   await page.screenshot({ path: SHOTS + '/overview.png' });
   await page.click('#po-next');
+  // A try before the lesson: one question, nothing kept, no explanation; then the lesson
+  await page.waitForSelector('.aq-pre');
+  ok(await page.locator('#check').isDisabled() && await page.locator('#unsure').isDisabled(), 'Sure and Not sure wait for an answer');
+  await page.locator('#ans .ac-opt').first().click();
+  ok(!(await page.locator('#sheet.up').count()) && !(await page.locator('#check').isDisabled()), 'a tap on an option only chooses it');
+  await page.click('#check'); await page.waitForSelector('#sheet.up');
+  const pre = await page.evaluate(([p, paper]) => ({ why: document.querySelectorAll('#sheet .aq-why, #sheet .ac-steps').length, prog: JSON.parse(localStorage.getItem(`acca-${paper}-${p}-v1`)), miss: localStorage.getItem(`acca-${paper}-missed-v1`), conf: localStorage.getItem(`acca-${paper}-conf-v1`) }), [PART, PAPER]);
+  ok(pre.why === 0 && pre.prog && Object.keys(pre.prog.pre || {}).length === 1 && !Object.keys(pre.prog.st || {}).length && !pre.miss && !pre.conf, 'the try before the lesson explains nothing and counts for nothing');
+  await page.click('#next');
   await page.waitForSelector('.deck');
   await page.screenshot({ path: SHOTS + '/lesson.png' });
   await page.evaluate(() => { const d = document.querySelectorAll('.deck-dots button'); d[d.length - 1].click(); });
@@ -59,9 +70,12 @@ async function answer(page, bad) {
   const noScroll = await page.evaluate(() => document.documentElement.scrollHeight <= innerHeight + 1);
   ok(noScroll, 'the practice screen does not scroll');
   await page.click('#next');
-  let learnt = false;
+  const missed1 = await page.evaluate(paper => JSON.parse(localStorage.getItem(`acca-${paper}-missed-v1`) || '{}'), PAPER);
+  ok(Object.values(missed1).length === 1 && Object.values(missed1)[0][1] === 2, 'a miss made as "Sure" is kept to come back first');
+  let learnt = false, again = false;
   for (let k = 0; k < 8 && !learnt; k++) {
     await page.waitForSelector('.aq-ask');
+    again = again || (await page.locator('.chip.again').count()) > 0;
     const id = await answer(page, false);
     await page.waitForSelector('#sheet.up');
     const t = await page.textContent('#next');
@@ -70,6 +84,7 @@ async function answer(page, bad) {
     await page.click('#next');
   }
   ok(learnt, 'the outcome is learnt after a run of right answers');
+  ok(again, 'the missed question came back for a second try');
   const st = await page.evaluate(([p, paper]) => ({ prog: JSON.parse(localStorage.getItem(`acca-${paper}-${p}-v1`)), rev: JSON.parse(localStorage.getItem('toybox-review-v1')) }), [PART, PAPER]);
   ok(st.prog && st.prog.mastered.length === 1, 'progress saved: 1 outcome mastered');
   ok(st.rev && Object.keys(st.rev.items).some(id => id.startsWith(`acca-${PAPER}-${PART}-v1|`)), 'the outcome is in the spaced review');
@@ -77,8 +92,23 @@ async function answer(page, bad) {
   // Mixed practice
   await page.goto(ORIGIN + `/toybox/acca/${PAPER}/study/?mode=mixed`);
   await page.waitForSelector('.aq-ask');
-  await answer(page, false); await page.waitForSelector('#sheet.up');
+  const unsureId = await answer(page, false, 'unsure'); await page.waitForSelector('#sheet.up');
   ok((await page.textContent('.aq-verdict')).includes('Right'), 'mixed practice asks and marks');
+  const m2 = await page.evaluate(paper => ({ m: JSON.parse(localStorage.getItem(`acca-${paper}-missed-v1`) || '{}'), c: JSON.parse(localStorage.getItem(`acca-${paper}-conf-v1`) || '[]') }), PAPER);
+  ok(m2.m[unsureId] && m2.c[2] === 1 && m2.c[1] === 1, 'right but not sure: kept to come back, and counted in how sure, how right');
+  // Mistakes: nothing is due on the day of the miss; from the next day the questions come back, the sure-and-wrong
+  // one first, and one answered right and sure leaves the list
+  await page.goto(ORIGIN + `/toybox/acca/${PAPER}/study/?mode=missed`);
+  await page.waitForSelector('.empty');
+  ok(/wait/.test(await page.textContent('.empty h2')), 'mistakes wait for the next day');
+  const firstId = await page.evaluate(paper => { const k = `acca-${paper}-missed-v1`, m = JSON.parse(localStorage.getItem(k)); Object.keys(m).forEach(id => { m[id][0] = '2000-01-01'; }); localStorage.setItem(k, JSON.stringify(m)); return Object.keys(m).find(id => m[id][1] === 2); }, PAPER);
+  await page.goto(ORIGIN + `/toybox/acca/${PAPER}/`); await page.waitForSelector('.ap-fix');
+  ok(/due today/.test(await page.textContent('.ap-fix')), 'the paper\'s page shows the mistakes to fix');
+  await page.goto(ORIGIN + `/toybox/acca/${PAPER}/study/?mode=missed`);
+  await page.waitForSelector('.aq-ask');
+  const got = await answer(page, false); await page.waitForSelector('#sheet.up');
+  const m3 = await page.evaluate(paper => JSON.parse(localStorage.getItem(`acca-${paper}-missed-v1`) || '{}'), PAPER);
+  ok(got === firstId && !m3[firstId], 'the sure-and-wrong question comes first and leaves the list once right and sure');
 
   // Mock with the keys
   await page.goto(ORIGIN + `/toybox/acca/${PAPER}/mock/`);
