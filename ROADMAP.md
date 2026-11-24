@@ -2040,7 +2040,21 @@ pronunciation, so mark where southern British differs). Wiktionary is CC BY-SA (
 Audio: the browser's speech voices do not reliably follow pitch accent or contrastive stress, so listening drills
 need recorded or carefully checked audio; until then only the marks and lessons ship.
 
-## Chinese tone mode (booked 2026-11-24, UTC; owner: next after the ACCA calibration)
+## Chinese tone mode (booked 2026-11-24, UTC; first step live the same day)
+
+**Live: the tone drill (`tonedrill` parts).** Owner: tones only and fast, on any word (the owner skipped HSK 1-3 as
+known and still gets the tones wrong). Each HSK level page has a "Tone drill" part for each word part (the same words,
+names shared; open whether or not the words were learnt; storage `zh-hsk<N>-tonedrill-<n>-v1`, joins the review).
+chinese/study: the characters and the meaning, a slot per syllable; the learner types each tone (keys 1-4, 0 for the
+light tone, ⌫; or the number keys); with a voice, 4 in 10 questions are by ear alone. A right answer moves on by itself.
+The tone as written and the tone as said both count (3-3 said 2-3; 一 and 不 by what follows), and the answer says
+which applies. Pinyin is cut into syllables by a pattern checked against all 5,181 HSK words (every one lines up with
+its characters). The review asks it as "Which tones?" with the pinyin among one-syllable changes.
+Tested in headless Chromium: the level page in six languages, a right answer by tapping, a wrong one by keyboard with
+a take-back, no scrolling at 390 and 320 px, the review item. Not tested: a real phone, Safari, any device voice
+(headless Chromium has none, so the by-ear questions were not run). Still to build from the plan below: the pitch line
+of one's own voice, and errors weighted to the tone pairs a learner confuses.
+
 
 Why: the owner knows many words but reads them by their pinyin letters without the tones, and is corrected for it
 in class. A step that drills tones only, on words the learner already knows, so that the tone becomes part of the
