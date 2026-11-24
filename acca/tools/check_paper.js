@@ -254,7 +254,7 @@ for (const f of partFiles) {
     if (!m || !/^cr-[a-i]\d+[a-z]?-\d{2}$/.test(m.id)) return err(where, 'cr id cr-<part>-NN');
     if (m.table != null) checkTable(m.table, where);
     if (m.chart != null) checkChart(m.chart, where);
-    if (X.crAreas && !X.crAreas.includes(parts.get(id).area)) err(where, `Section C questions come from area ${X.crAreas.join(', ')}`);
+    if (X.crAreas && !X.crAreas.some(g => g.includes(parts.get(id).area))) err(where, `Section C questions come from area ${X.crAreas.join(', ')}`);
     if (ids.has(m.id)) err(where, 'id twice'); ids.add(m.id);
     if (m.area !== parts.get(id).area) err(where, 'area');
     if (!Array.isArray(m.o) || !m.o.length || !m.o.every(x => outcomes.has(x))) err(where, 'outcomes');
