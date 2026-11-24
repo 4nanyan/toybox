@@ -953,7 +953,7 @@
       answer: 3,
       wrong: { 0: "This uses the cum-div price of $3.40; the model needs the ex-div price, $3.40 - $0.20 = $3.20.", 1: "This uses the cum-div price and does not grow the dividend: 0.20 ÷ 3.40 + 4%.", 2: "This uses the ex-div price but does not grow the dividend: 0.20 ÷ 3.20 + 4%." },
       why: "Ex-div price = $3.40 - $0.20 = $3.20. ke = D0(1 + g) ÷ P0 + g = (0.20 x 1.04) ÷ 3.20 + 0.04 = 0.065 + 0.04 = 10.50%.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2c-16", o: "e2c", type: "mc", marks: 2, diff: 2,
@@ -962,7 +962,7 @@
       answer: 0,
       wrong: { 1: "This divides by the cum-div price; take off the dividend about to be paid first: $0.62 - $0.04 = $0.58.", 2: "8% is the dividend as a share of nominal value, not the return investors require at today's price.", 3: "This takes off tax; preference dividends are paid out of profit after tax and get no tax relief." },
       why: "Dividend = 8% x $0.50 = $0.04. Ex-div price = $0.62 - $0.04 = $0.58. kp = 0.04 ÷ 0.58 = 6.90%. There is no tax adjustment, because preference dividends are not tax-deductible.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2c-17", o: "e2c", type: "num", marks: 2, diff: 2,
@@ -974,7 +974,7 @@
         "kp = 0.06 ÷ 0.78 = 0.07692, or 7.69%."
       ],
       why: "kp = dividend ÷ ex-div price. A cum-div price includes the dividend about to be paid, so deduct it first; using $0.84 would give 7.14%. No tax adjustment applies to preference dividends.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2d-16", o: "e2d", type: "mc", marks: 2, diff: 2,
@@ -983,7 +983,7 @@
       answer: 1,
       wrong: { 0: "This takes the $8m of share capital as 8m shares; there are $8m ÷ $0.50 = 16m shares, worth $40m.", 2: "This uses the pre-tax cost of debt; interest is tax-deductible, so use 7% x 0.75 = 5.25%.", 3: "This weights the debt at its nominal $10m; market values put it at $95 per $100, or $9.5m." },
       why: "Equity = 16m x $2.50 = $40m; debt = $10m x 0.95 = $9.5m. WACC = (40 x 12% + 9.5 x 5.25%) ÷ 49.5 = (4.8 + 0.499) ÷ 49.5 = 10.70%.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

@@ -1197,21 +1197,21 @@
       type: "mc",
       marks: 2,
       diff: 2,
-      stem: "Nadia Brook has been the audit manager on Corriemoor Foods Co for two years. Corriemoor has just appointed her sister, Leila, as its financial controller, responsible for the accounting records and for preparing the draft financial statements. Nadia holds no shares in Corriemoor, and no one has disputed the audit or its fee. Which threat does Leila's appointment mainly create?",
+      stem: "Tessa Varley has been the audit manager on Harrowdene Foods Co for two years. Harrowdene has just appointed her sister, Leila, as its financial controller, responsible for the accounting records and for preparing the draft financial statements. Tessa holds no shares in Harrowdene, and no one has disputed the audit or its fee. Which threat does Leila's appointment mainly create?",
       options: [
         "Familiarity, as a close relative holds a key post at the client",
-        "Self-review, as Nadia would be auditing records she prepared herself",
-        "Advocacy, as Nadia would be promoting Corriemoor's position to others",
-        "Intimidation, as Corriemoor is pressing the firm over the audit or fee"
+        "Self-review, as Tessa would be auditing records she prepared herself",
+        "Advocacy, as Tessa would be promoting Harrowdene's position to others",
+        "Intimidation, as Harrowdene is pressing the firm over the audit or fee"
       ],
       answer: 0,
       wrong: {
-        1: "Leila, not Nadia, prepares the records; self-review needs the firm to evaluate its own earlier work.",
-        2: "Nothing asks Nadia to act for Corriemoor or promote it, as in a dispute or a share issue.",
+        1: "Leila, not Tessa, prepares the records; self-review needs the firm to evaluate its own earlier work.",
+        2: "Nothing asks Tessa to act for Harrowdene or promote it, as in a dispute or a share issue.",
         3: "No pressure is described: there is no dispute and no threat over the fee."
       },
-      why: "A close family member in a post that influences the financial statements may make Nadia too sympathetic to, or too accepting of, her sister's work: a familiarity threat. The usual response is to remove Nadia from the audit team.",
-      rev: []
+      why: "A close family member in a post that influences the financial statements may make Tessa too sympathetic to, or too accepting of, her sister's work: a familiarity threat. The usual response is to remove Tessa from the audit team.",
+      rev: ['fact']
     }
   ],
   mtq: [
@@ -1313,7 +1313,7 @@
           cols: ["Familiarity", "Self-review", "Self-interest"],
           answer: [0, 1, 2],
           why: "A long association makes the partner too close to the client (familiarity); the firm would audit a valuation it made (self-review); an unpaid fee acts like a loan, so the firm has an interest in the client (self-interest).",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-a4-02-2",
@@ -1334,7 +1334,7 @@
             3: "Nothing in the matter shows a long or close relationship."
           },
           why: "What the firm learns on Penwith's audit is confidential and cannot be passed to Breckmoor. Linking the fee to the firm's help is pressure: an intimidation threat.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-a4-02-3",
@@ -1350,7 +1350,7 @@
             3: "During the cooling-off period the partner may not be the engagement quality reviewer or influence the audit."
           },
           why: "Breckmoor is listed, so it is a public interest entity: a key audit partner serves at most seven years, and the engagement partner then cools off for five years, taking no part in the audit.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-a4-02-4",
@@ -1371,7 +1371,7 @@
             3: "Cutting the fee does not remove the debt and may itself affect the quality of the work."
           },
           why: "A significant overdue fee acts like a loan to the client. The usual safeguard is an action: the fee must be paid before the next auditor's report is issued.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-a4-02-5",
@@ -1388,10 +1388,10 @@
           answer: [1, 3],
           wrong: { "0": "An auditor cannot block its removal; unpaid fees give it no such right.", "2": "Shareholders may remove an auditor before its term ends by ordinary resolution." },
           why: "An auditor facing removal may have written representations circulated to the members and may attend and speak at the meeting, so the shareholders hear its side.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   cr: [

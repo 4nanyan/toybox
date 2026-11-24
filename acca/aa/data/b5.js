@@ -805,7 +805,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 0, 0],
       why: "All four are true under ISA 250: compliance is management's duty; the auditor gets evidence on laws with a direct effect on amounts, performs limited procedures on others, and discusses suspected breaches unless that would tip off those involved.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

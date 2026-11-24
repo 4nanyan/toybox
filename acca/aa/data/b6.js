@@ -1918,7 +1918,7 @@
           answer: [0, 2],
           wrong: { "1": "Working papers belong to the firm and are no substitute for the client's accounting records.", "3": "Advice on controls goes in the report to management; it is not why audit work is documented." },
           why: "Documentation is evidence of the basis for the auditor's conclusions and of compliance with ISAs, and it lets seniors direct, supervise and review the work.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b6-03-2",
@@ -1934,7 +1934,7 @@
             3: "Neither drafts nor the client's original records are required on the file."
           },
           why: "ISA 230 requires the identifying characteristics of items tested, who did the work and when, and who reviewed it and when, so that an experienced auditor can follow what was done.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b6-03-3",
@@ -1955,7 +1955,7 @@
             2: "Interim tests cover only the months tested; evidence is needed for the period from October to the year end."
           },
           why: "Controls found effective at the interim audit allow reduced substantive work, but the auditor must obtain evidence that they continued to operate, and about any changes, for the rest of the year.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b6-03-4",
@@ -1976,7 +1976,7 @@
             2: "An investigation is outside the audit and needs its own terms; doing it free affects scope and fees."
           },
           why: "Preventing and detecting fraud is the responsibility of management and those charged with governance. The auditor explains its own limited duty under ISA 240 and can offer a fraud investigation as a separate engagement.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b6-03-5",
@@ -1993,10 +1993,10 @@
           answer: [1, 3],
           wrong: { "0": "An earlier deadline does not change the framework the statements are prepared under.", "2": "Materiality depends on the figures and users, not on the reporting date." },
           why: "An earlier report date changes the reporting timetable and when work is done, and means more staff, or staff available earlier, must be planned for.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   cr: [
@@ -2020,7 +2020,7 @@
             { p: "It keeps a record of matters of continuing importance for future audits.", m: 1 }
           ],
           model: "Audit documentation provides evidence of the basis for the auditor's conclusions, so that the opinion is supported by the work recorded. It provides evidence that the audit was planned and performed in accordance with ISAs and the law, which matters if the work is later challenged or inspected. It also helps the team plan and perform the audit and allows the manager and partner to direct, supervise and review the work, as recording who reviewed each paper shows; and it lets the firm carry out quality reviews and keeps a record of matters of continuing importance for later audits.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-b6-01-2",
@@ -2037,7 +2037,7 @@
             { p: "The planned approach: reliance on controls over purchases and payroll tested at the interim audit, and whether the work of internal audit will be used.", m: 1 }
           ],
           model: "The overall audit strategy should set out the scope of the engagement: the reporting framework, the 28 stores and which will be visited, and the extra work on opening balances because this is the firm's first year. It should record the reporting timetable, including the deadline of 31 March 20X8, a month earlier than before, the timing of the November interim audit and the final audit, and when the team will meet management and the audit committee. It should set out the significant factors that direct the work, including materiality and the areas of higher risk such as the new stores, the loyalty scheme and the inventory counts. It should describe the resources needed, such as experienced staff for the risky areas and enough staff to attend counts at a sample of stores on 31 January. Finally, it should set out the approach, including reliance on controls over purchases and payroll and whether internal audit's count work will be used.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-b6-01-3",
@@ -2053,7 +2053,7 @@
             { p: "Some substantive procedures are always needed for material balances, whatever the results of the tests of controls.", m: 1 }
           ],
           model: "If the interim tests show that the purchases and payroll controls operated effectively, the auditor can assess control risk as lower and reduce the extent of substantive work at the final audit, for example by using smaller samples or more substantive analytical procedures. However, the interim tests cover only the months to November, so at the final audit the team must obtain evidence that the controls kept operating to 31 January and find out whether they changed. If the tests found deviations, the auditor cannot rely on the controls and must carry out more substantive testing at the final audit, and the deficiencies should be reported to management and the audit committee. Even with effective controls, substantive procedures are still needed on each material balance.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-b6-01-4",
@@ -2076,10 +2076,10 @@
             { p: "Response: plan the timetable with management early, assign enough experienced staff, and pay particular attention to judgements that increase profit.", m: 1 }
           ],
           model: "1 First-year audit. As this is the firm's first audit of Pellbridge, opening balances may be misstated and the team has less knowledge of the client. Response: contact the previous auditor and, with permission, review its files on opening balances, and carry out extra procedures such as reviewing cash received and paid after last year end.\n\n2 Inventory counts. Inventory is counted at 28 stores by store staff just after the busiest season, so counting errors may misstate inventory. Response: review the count instructions, attend counts at a sample of higher-risk stores, and make test counts from the floor to the sheets and from the sheets to the floor, recording cut-off details.\n\n3 Fitting-out costs. $1.9m of fitting-out costs have been capitalised, and some, such as repairs or opening events, may not be capital, overstating PPE. Response: agree a sample of costs to invoices and confirm that each is directly attributable to bringing the stores into use; any other cost should be expensed.\n\n4 Loyalty scheme. Revenue relating to points expected to be used should be deferred. If all revenue has been recognised at the point of sale, revenue is overstated and liabilities understated. Response: discuss the accounting with the finance director, recalculate the deferral using points issued and the 70% expected redemption, and compare that rate with actual redemptions to date.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };

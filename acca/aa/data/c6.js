@@ -478,7 +478,7 @@
       answer: [0, 2],
       wrong: { 1: "Flexibility is an advantage.", 3: "Greater objectivity is an advantage.", 4: "Up-to-date practice is an advantage." },
       why: "Provider staff start without knowledge of the company's own systems and controls, and any in-house team may face redundancy, hurting morale and losing skills. The other three are benefits.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6b-03", o: "c6b", type: "mc", marks: 2, diff: 2,
@@ -585,7 +585,7 @@
       answer: 2,
       wrong: { 0: "Objectivity is an advantage, not a drawback.", 1: "Loss of in-house skills concerns the company's own staff, not the provider's changing staff.", 3: "A conflict needs a competing interest, which the facts do not show." },
       why: "Changing provider staff lose knowledge between visits, so each visit starts again and work takes longer: a lack of continuity.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c6b-12", o: "c6b", type: "match", marks: 2, diff: 2,
@@ -636,7 +636,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: the provider's availability affects timing.", 1: "Statement 1 is also correct: the work needs access to records.", 3: "Both statements are correct." },
       why: "The provider needs access to records to do its work, and the work is done when the provider's own staff are available, so timing is less in the company's control.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // c6c: kinds of assignment
     {
@@ -1306,7 +1306,7 @@
           answer: [0, 2],
           wrong: { "1": "Provider staff must first learn the company's own systems and controls; that is a drawback, not an advantage.", "3": "An outsourced provider needs access to the records it reviews." },
           why: "An outside provider can start at once, filling the gap while staff leave, and can supply specialist IT skills that the in-house team lacked.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c6-02-2",
@@ -1322,7 +1322,7 @@
             3: "Statement 4 is contradicted by the scenario: Cordell has a team that works only with hotel clients."
           },
           why: "The provider starts without knowledge of the company's own systems, and Brannock loses control of timing and staffing as Cordell sends whoever is free. Confidentiality and industry knowledge are not valid drawbacks here.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c6-02-3",
@@ -1343,7 +1343,7 @@
             3: "The external auditor's work is aimed at the financial statements, and doing internal audit work creates a self-review threat."
           },
           why: "Internal audit is independent only if it reports to the audit committee, which approves its plan and scope, so that no executive can block reviews of the areas they run.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c6-02-4",
@@ -1364,7 +1364,7 @@
             3: "The main threat is self-review, and the service is not banned for an entity that is not a public interest entity."
           },
           why: "The external auditor would later rely on controls and work it reviewed itself: a self-review threat. For a non-public interest entity, safeguards such as a separate team and management owning the decisions can reduce it.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c6-02-5",
@@ -1381,10 +1381,10 @@
           cols: ["Internal audit", "External audit"],
           answer: [1, 0, 1, 0],
           why: "External audit is required by law, reports to shareholders and gives an opinion on the statements. Internal audit serves management and the audit committee, which set its scope, and can review operations.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   cr: [
@@ -1411,7 +1411,7 @@
             { p: "Disadvantage: daily fees may be high and may rise over time, so the cost may exceed that of an in-house team.", m: 1 }
           ],
           model: "Outsourcing would let Ravensby have an internal audit service straight away, instead of waiting months to recruit and train a new team after the office move. It would also give access to specialists, such as IT and fraud specialists, only when they are needed, which a team of four could not provide.\n\nHowever, Halbury's staff would at first lack knowledge of Ravensby's own systems and controls, so early assignments would take longer and cost more. Ravensby would also have less control over the timing of the work and over which staff Halbury sends, and the change may lead to the redundancy of the remaining internal auditor, harming morale and losing the company's own internal audit skills.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-c6-01-2",
@@ -1428,7 +1428,7 @@
             { p: "Report: the external auditor's report is public; internal audit reports are private to the company.", m: 1 }
           ],
           model: "The external audit exists to give an opinion on whether the financial statements give a true and fair view, whereas internal audit helps management and the audit committee by reviewing risk management, controls and operations. The external auditor reports to the shareholders, while internal audit reports to management and the audit committee. The scope of an external audit is set by law and ISAs, while internal audit's scope is set by the company and can cover any area, such as the efficiency of the pharmacies. Finally, the external auditor must be independent of the company, while internal auditors are often its employees; and external audit is required by law, while internal audit is usually voluntary.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-c6-01-3",
@@ -1454,10 +1454,10 @@
             { p: "Test of control: inspect the key-holder list and, on a visit, check that the stock room is locked during opening hours.", m: 1 }
           ],
           model: "1 Deficiency: the pharmacy manager, who orders and receives inventory, counts it alone and enters the differences, so theft or errors could be hidden and inventory misstated. Recommendation: counts should be carried out by staff from outside the pharmacy, such as the area manager, and the area manager should approve count differences before they are entered. Test of control: inspect a sample of count sheets for the signatures of independent counters, and the difference reports for the area manager's approval.\n\n2 Deficiency: transfers are recorded on unnumbered forms and the receiving pharmacy does not confirm receipt, so goods could go missing in transit unnoticed. Recommendation: as transfers are needed, they should be recorded on the system with sequential numbers and confirmed by the receiving pharmacy, with a weekly report of unconfirmed transfers followed up by the area manager. Test of control: inspect a sample of weekly reports of unconfirmed transfers for evidence of follow-up, and review the sequence for gaps.\n\n3 Deficiency: staff share a log-in and any of them can change prices and quantities, so changes cannot be traced and theft or errors can be hidden. Recommendation: each user should have a personal log-in, with rights to change quantities limited to the pharmacy manager and price changes made only by head office; a weekly report of changes should be reviewed. Test of control: inspect the user access list for personal log-ins and restricted rights, and a sample of change reports for evidence of review.\n\n4 Deficiency: there is no report of goods near expiry and expired goods are thrown away without record, so inventory includes items of no value. Recommendation: the system should produce a monthly report of items near expiry, and expired goods should be recorded on a disposal form signed by the pharmacist and removed from the system. Test of control: inspect a sample of expiry reports for evidence of action and agree disposal forms to system adjustments.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };

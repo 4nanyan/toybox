@@ -778,7 +778,7 @@
       cols: ["Yes", "No"],
       answer: [0, 0, 0, 0],
       why: "All four are control activities: authorisation, a review of a reconciliation, a physical control over assets, and segregation of duties.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

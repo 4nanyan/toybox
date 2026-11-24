@@ -1520,7 +1520,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 0, 0],
       why: "All four are true: a review gives limited assurance, reported in negative form, from mainly enquiry and analytical procedures, so it gives less assurance than an audit's reasonable assurance.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

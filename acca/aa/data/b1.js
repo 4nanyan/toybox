@@ -1057,7 +1057,7 @@
       cols: ["Yes", "No"],
       answer: [0, 0, 0, 0],
       why: "ISA 210 requires the agreed terms to include the objective and scope of the audit, the auditor's and management's responsibilities, the reporting framework and the expected form of the report.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

@@ -258,7 +258,7 @@
       answer: 3,
       wrong: { 0: "This assumes a nominal value of $1.00, so a dividend of 6 cents; at $0.50 nominal the dividend is 3 cents a share.", 1: "This inverts the ratio, valuing the shares at nominal x 8% ÷ 6%; a higher required return lowers the value.", 2: "This is the holding's nominal value; market value depends on the dividend and the return investors require." },
       why: "Dividend = 6% x $0.50 = $0.03 a share. Value per share = $0.03 ÷ 0.08 = $0.375. Holding = 400,000 x $0.375 = $150,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f3a-17", o: "f3a", type: "mc", marks: 2, diff: 2,
@@ -267,7 +267,7 @@
       answer: 1,
       wrong: { 0: "This redeems the notes at par; the 5% premium means $105 is received in year 3.", 2: "This adds the $5 premium without discounting it: $94.86 + $5.00.", 3: "This discounts at 6%, the 8% after tax; investors value gross interest at their pre-tax return." },
       why: "Market value = PV of interest and redemption at the investors' pre-tax 8%: $6 x 2.577 + $105 x 0.794 = $15.46 + $83.37 = $98.83.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
