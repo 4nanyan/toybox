@@ -12,6 +12,7 @@
         { h: "Dividend decisions", t: "How much of each year's earnings to pay out and how much to **retain**. Retained earnings are the largest source of finance for many companies." },
         { h: "Decisions are linked", t: "A larger dividend leaves less retained cash, so more **external finance** may be needed for the same investment. A new project must be paid for. The three decisions are taken together." },
         { h: "Short term too", t: "**Working capital management** (inventory, receivables, payables and cash) is part of financial management: it keeps the business able to pay its debts as they fall due." },
+        { h: "Strategic and operational", t: "**Strategic** financial decisions shape the business for years: major investments, the long-term mix of debt and equity, dividend policy. **Operational** ones are short-term and routine, such as which supplier invoices to pay this week." },
         { h: "Planning and control", t: "**Financial planning** makes sure funds are there when needed (forecasts, facilities arranged in advance). **Financial control** checks that funds are used as planned and well." }
       ],
       visual: {
@@ -115,7 +116,7 @@
       answer: 2,
       wrong: { 0: "Choosing which assets and projects to fund is one of the three main decisions.", 1: "Choosing the sources of funds is one of the three main decisions.", 3: "Choosing how much of earnings to pay out is one of the three main decisions." },
       why: "Financial management is built on the investment, financing and dividend decisions. Setting selling prices is a marketing and management accounting matter.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1a-02", o: "a1a", type: "mr", marks: 2, diff: 1,
@@ -130,7 +131,7 @@
       answer: [0, 2],
       wrong: { 1: "Changing the source of funds is a financing decision.", 3: "How much to pay out to shareholders is a dividend decision.", 4: "Repaying debt changes how the company is funded: a financing decision." },
       why: "Investment decisions are about which assets to put funds into: a factory and new equipment. Bonds and loan repayments are financing decisions; the dividend cut is a dividend decision.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1a-03", o: "a1a", type: "match", marks: 2, diff: 1,
@@ -144,7 +145,7 @@
       cols: ["Investment", "Financing", "Dividend"],
       answer: [1, 0, 2, 1],
       why: "The source and mix of funds are financing decisions, buying a machine is an investment decision, and the payout is the dividend decision.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1a-04", o: "a1a", type: "mc", marks: 2, diff: 2,
@@ -158,7 +159,7 @@
       answer: 1,
       wrong: { 0: "The project's NPV depends on its own cash flows, not on how much dividend is paid.", 2: "A higher payout leaves less cash in the business; it does not make borrowing cheaper.", 3: "Dividends are paid in cash, so a larger dividend leaves less cash to invest." },
       why: "Retained earnings are a source of finance. Paying $3m more in dividends leaves $3m less retained, so that much more must be raised from new shares or debt: the dividend, financing and investment decisions are linked.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1a-05", o: "a1a", type: "mc", marks: 2, diff: 1,
@@ -167,7 +168,7 @@
       answer: 3,
       wrong: { 0: "Financial control checks how funds are used once plans are in place.", 1: "Financial reporting presents past results to external users.", 2: "Dividend policy is about how much of earnings to pay out." },
       why: "Financial planning makes sure the organisation will have the funds it needs, when it needs them, by forecasting and arranging finance in advance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1a-06", o: "a1a", type: "mc", marks: 2, diff: 1,
@@ -176,16 +177,16 @@
       answer: 0,
       wrong: { 1: "Planning comes first: forecasting needs and arranging funds before they are spent.", 2: "No choice of funding source is being made.", 3: "Nothing here concerns payments to shareholders." },
       why: "Financial control monitors whether funds are being used as planned and efficiently, and acts on differences.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1a-07", o: "a1a", type: "mc", marks: 2, diff: 1,
-      stem: "Consider these statements. 1: Financial management is concerned both with raising funds and with how they are used. 2: Financial management covers only long-term decisions, leaving the management of cash and receivables to others. Which is correct?",
+      stem: "Consider these statements. 1: A company's financial management decisions should be judged by their effect on shareholder wealth. 2: Financial management covers only long-term decisions, leaving the management of cash and receivables to others. Which is correct?",
       options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
       answer: 0,
-      wrong: { 1: "Statement 2 is wrong: working capital management, including cash and receivables, is part of financial management.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: raising and using funds are both part of financial management." },
-      why: "Financial management covers raising and using funds, over the long term (investment, financing, dividends) and the short term (working capital).",
-      rev: []
+      wrong: { 1: "Statement 2 is wrong: working capital management, including cash and receivables, is part of financial management.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: for a company, financial management serves the aim of maximising shareholder wealth." },
+      why: "For a company, financial management aims to maximise shareholder wealth, and it covers the short term (working capital) as well as the long term (investment, financing, dividends).",
+      rev: ['fact']
     },
     {
       id: "a1a-08", o: "a1a", type: "mr", marks: 2, diff: 2,
@@ -200,7 +201,7 @@
       answer: [0, 1],
       wrong: { 2: "The NPV was part of the investment decision, already taken.", 3: "Payback is an investment appraisal measure, not a financing matter.", 4: "Where to build is part of the investment decision." },
       why: "The financing decision compares sources of funds on their cost and on what they do to the company's gearing and risk; whether and where to invest has already been decided.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1a-09", o: "a1a", type: "mc", marks: 2, diff: 1,
@@ -209,7 +210,7 @@
       answer: 0,
       wrong: { 2: "Capital structure is the long-term mix of debt and equity.", 1: "Investment appraisal judges long-term projects.", 3: "Dividend policy is about payments to shareholders." },
       why: "Working capital management is the short-term side of financial management: current assets and current liabilities, and the cash cycle between them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1a-10", o: "a1a", type: "match", marks: 2, diff: 1,
@@ -217,13 +218,13 @@
       rows: [
         "Financial management covers decisions about obtaining funds and about using them.",
         "The investment, financing and dividend decisions can each be taken without affecting the others.",
-        "Working capital management is part of financial management.",
+        "Financial management is concerned with the timing of cash flows as well as their amount.",
         "Financial management is relevant only to companies listed on a stock exchange."
       ],
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
-      why: "Raising and using funds, long and short term, are all financial management. The three decisions are linked through retained earnings, and every organisation that has funds needs to manage them.",
-      rev: []
+      why: "Financial management covers raising and using funds, and it judges decisions on future cash flows and when they arrive. The three decisions are linked through retained earnings, and every organisation that has funds needs to manage them.",
+      rev: ['fact']
     },
     {
       id: "a1a-11", o: "a1a", type: "mc", marks: 2, diff: 2,
@@ -237,7 +238,7 @@
       answer: 3,
       wrong: { 0: "Depreciation policy is a financial accounting matter.", 2: "Product costing methods belong to management accounting.", 1: "Appointing auditors is a governance matter for shareholders and the board." },
       why: "Once an investment is approved, the financing decision follows: from which sources, at what cost and with what effect on gearing the funds will be raised.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1a-12", o: "a1a", type: "mc", marks: 2, diff: 2,
@@ -251,7 +252,7 @@
       answer: 2,
       wrong: { 0: "A long-term target for the mix of debt and equity is a strategic decision.", 1: "A major acquisition shapes the whole business: strategic.", 3: "A dividend policy over several years is a long-term decision." },
       why: "Operational decisions are short-term and routine, such as day-to-day cash and payables management. Long-term gearing, acquisitions and dividend policy are strategic.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1a-13", o: "a1a", type: "mc", marks: 2, diff: 1,
@@ -265,11 +266,11 @@
       answer: 3,
       wrong: { 0: "Cash forecasting is central to financial planning.", 1: "Raising funds is the financing decision.", 2: "Judging projects is the investment decision." },
       why: "The audit opinion is given by independent external auditors, not by the company's own managers. Forecasting, raising funds and appraising projects are the financial manager's core work.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1a-14", o: "a1a", type: "mc", marks: 2, diff: 2,
-      stem: "Pellinor Co has $15m of surplus cash. Its directors have searched hard and can find no project with a positive net present value, and expect none in the foreseeable future. What is the best use of the cash from a financial management point of view?",
+      stem: "Pellavon Co has $15m of surplus cash. Its directors have searched hard and can find no project with a positive net present value, and expect none in the foreseeable future. What is the best use of the cash from a financial management point of view?",
       options: [
         "Invest in the best available projects, even with negative NPVs",
         "Return it to shareholders, for example by a special dividend",
@@ -279,7 +280,7 @@
       answer: 1,
       wrong: { 0: "Negative-NPV projects reduce shareholder wealth.", 2: "Idle cash earns nothing that shareholders could not earn better themselves.", 3: "Buying a business is worthwhile only if the price leaves a positive NPV." },
       why: "If the company cannot invest the funds at a return at least equal to what shareholders require, it adds most to their wealth by giving the cash back so they can invest it elsewhere.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1a-15", o: "a1a", type: "mc", marks: 2, diff: 2,
@@ -288,12 +289,12 @@
       answer: 1,
       wrong: { 0: "No problem with payments to shareholders is described.", 2: "The mix of long-term debt and equity is not the cause.", 3: "No long-term project is involved." },
       why: "Profit does not pay bills: cash does. Managing inventory, receivables, payables and cash so that debts can be paid on time is working capital management.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // a1b: financial management, financial accounting and management accounting
     {
       id: "a1b-01", o: "a1b", type: "match", marks: 2, diff: 1,
-      stem: "Match each task carried out at Linmere Co to the discipline it belongs to.",
+      stem: "Match each task carried out at Linvaret Co to the discipline it belongs to.",
       rows: [
         "Preparing the annual statement of financial position to IFRS",
         "Setting standard costs and analysing variances",
@@ -303,7 +304,7 @@
       cols: ["Financial accounting", "Management accounting", "Financial management"],
       answer: [0, 1, 2, 0],
       why: "Published statements are financial accounting; standard costs and variances are management accounting; choosing how to finance an investment is financial management.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1b-02", o: "a1b", type: "mc", marks: 2, diff: 1,
@@ -317,7 +318,7 @@
       answer: 1,
       wrong: { 0: "Raising and investing funds is financial management.", 2: "Information for managers' decisions is management accounting.", 3: "Bank relationships are part of treasury, within financial management." },
       why: "Financial accounting records transactions and reports the entity's past performance and position to shareholders, lenders and others outside it, following law and accounting standards.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1b-03", o: "a1b", type: "mc", marks: 2, diff: 2,
@@ -331,7 +332,7 @@
       answer: 2,
       wrong: { 0: "All three are concerned with money.", 1: "All three use past information to some extent.", 3: "Directors use all three, including the published accounts." },
       why: "Financial accounting for external reporting must follow law and accounting standards. Management accounting and financial management produce whatever information decisions need, in any form.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1b-04", o: "a1b", type: "mr", marks: 2, diff: 2,
@@ -346,16 +347,16 @@
       answer: [0, 1],
       wrong: { 2: "Profit can be higher or lower than cash flow in any year.", 3: "The published profit is audited; cash flow forecasts are not.", 4: "Profit deducts interest on debt but no charge for the cost of equity." },
       why: "Profit depends on accounting policies and non-cash items. The value of a business to its owners comes from the cash it generates, so financial management discounts future cash flows.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1b-05", o: "a1b", type: "mc", marks: 2, diff: 1,
-      stem: "Jonas is studying Fenmoor Co. Its statement of financial position shows equity of $50m. It has 40m shares in issue, trading at $3.00 each. For financial management purposes, what is the value of the shareholders' stake in the company?",
+      stem: "Jonas is studying Fenvarrow Co. Its statement of financial position shows equity of $50m. It has 40m shares in issue, trading at $3.00 each. For financial management purposes, what is the value of the shareholders' stake in the company?",
       options: ["$50m", "$40m", "$120m", "$170m"],
       answer: 2,
       wrong: { 0: "This is the book value of equity, based on accounting figures.", 1: "This is the number of shares, not their value.", 3: "This adds book value to market value, counting the stake twice." },
       why: "Financial management measures shareholder wealth at market value: 40m shares x $3.00 = $120m. Book value reflects historical accounting figures, not what investors think the shares are worth.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1b-06", o: "a1b", type: "mc", marks: 2, diff: 2,
@@ -364,7 +365,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: appraisal needs forecasts of costs and revenues.", 1: "Statement 1 is also correct: investors rely on published results.", 3: "Both statements describe how the disciplines connect." },
       why: "The disciplines feed each other: financial accounts inform investors and lenders, which affects the terms of finance, and management accounting supplies the forecasts that financial managers turn into cash flows.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1b-07", o: "a1b", type: "mc", marks: 2, diff: 1,
@@ -373,7 +374,7 @@
       answer: 1,
       wrong: { 0: "Financial accounting reports past results to outsiders.", 2: "External auditors give an opinion on published accounts.", 3: "Investor relations deals with communication with shareholders." },
       why: "Management accounting provides costing and forecasting information for managers' decisions; the financial manager then uses it in the investment appraisal.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1b-08", o: "a1b", type: "match", marks: 2, diff: 1,
@@ -381,13 +382,13 @@
       rows: [
         "Financial accounting is mainly concerned with past transactions.",
         "Management accounting reports must follow IFRS.",
-        "Financial management is concerned with obtaining and using funds to create value.",
+        "Management accounting may report on a single product or department.",
         "Financial accounting information is of no use to a financial manager."
       ],
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
-      why: "Financial accounting reports the past; management accounting has no required format; financial management raises and uses funds. Published accounts matter to financial managers because investors and lenders use them.",
-      rev: []
+      why: "Financial accounting reports the past; management accounting has no required format and can cover any part of the business. Published accounts matter to financial managers because investors and lenders use them.",
+      rev: ['fact']
     },
     {
       id: "a1b-09", o: "a1b", type: "mc", marks: 2, diff: 1,
@@ -396,7 +397,7 @@
       answer: 3,
       wrong: { 0: "Financial accounting reports to external users.", 1: "Financial management takes funding and investment decisions; it uses such information rather than providing it.", 2: "Statutory reporting is the legally required external reporting." },
       why: "Management accounting serves internal users: managers who plan, control and decide.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1b-10", o: "a1b", type: "mc", marks: 2, diff: 2,
@@ -410,7 +411,7 @@
       answer: 2,
       wrong: { 0: "Published profit is audited.", 1: "Profit is revenue less expenses, so it does not ignore revenue.", 3: "Profit deducts no charge for the cost of equity." },
       why: "Past profit describes the whole company's history. A project is judged on the extra cash flows it will cause in future, discounted for their timing and risk.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1b-11", o: "a1b", type: "mc", marks: 2, diff: 2,
@@ -424,7 +425,7 @@
       answer: 3,
       wrong: { 0: "This is a true difference in users.", 1: "This is a true difference in rules.", 2: "This is a true difference in scope." },
       why: "Management accounting uses money measures heavily (costs, budgets, variances) as well as non-financial ones, so the last statement is false.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1b-12", o: "a1b", type: "mc", marks: 2, diff: 2,
@@ -438,7 +439,7 @@
       answer: 0,
       wrong: { 1: "Listed companies need all three.", 2: "Checking accounts is the work of auditors.", 3: "It is a separate discipline that looks forward, not part of reporting." },
       why: "Financial accounting and management accounting provide information; financial management uses it, with market information, to decide how to raise, invest and return funds.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1b-13", o: "a1b", type: "mc", marks: 2, diff: 1,
@@ -452,7 +453,7 @@
       answer: 0,
       wrong: { 1: "Reporting the year just ended is financial accounting.", 2: "Monthly budgetary control is a management accounting focus.", 3: "Historical records are the domain of financial accounting." },
       why: "Financial management decides on investments, finance and dividends whose effects run for years, so it works with forecasts of future cash flows.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1b-14", o: "a1b", type: "mr", marks: 2, diff: 1,
@@ -467,16 +468,16 @@
       answer: [0, 1],
       wrong: { 2: "The cost of capital is used in investment and financing decisions: financial management.", 3: "The dividend decision is financial management.", 4: "Lease or buy is a financing decision: financial management." },
       why: "Recording transactions and preparing the published accounts are financial accounting. The cost of capital, dividends and lease or buy are financial management decisions.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a1b-15", o: "a1b", type: "mc", marks: 2, diff: 2,
-      stem: "Amara is the new treasurer of Wexcombe Co. Her role is to raise funds from banks and bond investors, manage the company's cash and deal with its interest rate and currency risks. To which discipline does her role belong?",
+      stem: "Amara is the new treasurer of Wexalder Co. Her role is to raise funds from banks and bond investors, manage the company's cash and deal with its interest rate and currency risks. To which discipline does her role belong?",
       options: ["Financial accounting", "Management accounting", "Internal audit", "Financial management"],
       answer: 3,
       wrong: { 0: "She is not recording transactions or preparing reports for outsiders.", 1: "She is not providing cost or budget information for managers.", 2: "Internal audit reviews controls; it does not raise funds." },
       why: "Treasury raises and manages funds and their risks: it is part of financial management.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -496,7 +497,7 @@
           cols: ["Financial accounting", "Management accounting", "Financial management"],
           answer: [0, 2, 1, 2],
           why: "Year-end accounts are financial accounting; cost forecasts for managers are management accounting; how to fund the extension and what dividend to pay are financial management decisions.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-a1-01-2", type: "mc", marks: 2, diff: 1,
@@ -505,21 +506,21 @@
           answer: 0,
           wrong: { 1: "How to fund the extension is still to be decided.", 2: "The dividend is still to be decided.", 3: "The extension is a long-term asset, not working capital." },
           why: "Approving the $30m extension is a decision to invest in an asset; the financing and dividend decisions are still open.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-a1-01-3", type: "mc", marks: 2, diff: 2,
-          stem: "If Kestrova pays a larger dividend after listing, what is the most likely effect on the funding of the factory extension?",
+          stem: "Which of the following matters at Kestrova is an operational, rather than a strategic, financial decision?",
           options: [
-            "None, as the extension has already been approved",
-            "Less would need to be borrowed or raised from new shares",
-            "More would need to be raised from outside the company",
-            "The extension's cost would rise by the extra dividend"
+            "Choosing between a bank loan and new shares for the extension",
+            "Setting the dividend policy to follow after listing",
+            "Deciding to build the $30m factory extension",
+            "Arranging this month's overdraft so that suppliers are paid on time"
           ],
-          answer: 2,
-          wrong: { 0: "Approval does not pay for the extension; the funds must still be found.", 1: "A larger dividend leaves less retained cash, not more.", 3: "The cost of the asset does not depend on the dividend." },
-          why: "A larger dividend leaves less in retained earnings, so a larger share of the $30m must come from a loan or a share issue. The dividend and financing decisions are linked.",
-          rev: []
+          answer: 3,
+          wrong: { 0: "The long-term funding mix affects gearing for years: a strategic decision.", 1: "A dividend policy runs for years: a strategic decision.", 2: "A major long-term investment is a strategic decision." },
+          why: "Operational decisions are short-term and routine, such as managing the overdraft and paying suppliers. The extension, how it is funded and the dividend policy shape the company for years.",
+          rev: ['fact']
         },
         {
           id: "mtq-a1-01-4", type: "mc", marks: 2, diff: 2,
@@ -528,7 +529,7 @@
           answer: 0,
           wrong: { 1: "Statement 2 is wrong: profit is not cash, as the overdraft extensions show.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: paying suppliers on time is a working capital matter." },
           why: "A profitable company can run short of cash. Managing cash, inventory, receivables and payables so that debts are paid on time is working capital management, part of financial management.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-a1-01-5", type: "mr", marks: 2, diff: 2,
@@ -543,10 +544,10 @@
           answer: [0, 2],
           wrong: { 1: "Book value is based on accounting figures, not on what investors think the shares are worth.", 3: "Past profit depends on accounting policies and looks backwards.", 4: "Volume of bookkeeping says nothing about value." },
           why: "Financial management judges value by market values and future cash flows, which is what shareholders' wealth depends on.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['fact']
     }
   ]
 };

@@ -32,7 +32,7 @@
         { t: "Surplus", d: "The excess of income over spending in a not-for-profit body, kept for its purpose rather than paid to owners." }
       ],
       example: {
-        scenario: "Hollin Trust runs hospices. It receives a council grant of $3.0m and expects donations of $1.4m. Its trustees want to open a new 10-bed unit costing $0.9m a year.",
+        scenario: "Hollivar Trust runs hospices. It receives a council grant of $3.0m and expects donations of $1.4m. Its trustees want to open a new 10-bed unit costing $0.9m a year.",
         steps: [
           "Primary objective: care for more patients at the end of life, not profit.",
           "Financial constraint: total spending must stay within about $4.4m of income.",
@@ -84,7 +84,7 @@
         { t: "Outcome", d: "The result an activity achieves for people, such as improved health, rather than the activity itself." }
       ],
       example: {
-        scenario: "Ravensmere Council's road team spent $1.82m last year repairing 2,600 potholes, against a budget of $1.95m. Its target is that 90% of repairs last at least two years; 2,236 did.",
+        scenario: "Corvane Council's road team spent $1.82m last year repairing 2,600 potholes, against a budget of $1.95m. Its target is that 90% of repairs last at least two years; 2,236 did.",
         steps: [
           "Economy: spending was $0.13m (6.7%) below budget.",
           "Efficiency: cost per repair = $1.82m ÷ 2,600 = $700.",
@@ -111,7 +111,7 @@
     // a4a: how being not-for-profit shapes objectives
     {
       id: "a4a-01", o: "a4a", type: "mc", marks: 2, diff: 1,
-      stem: "Pinecroft Trust is a charity that runs shelters for homeless people. What role do financial objectives such as 'spend no more than income' play for it?",
+      stem: "Pinevarrow Trust is a charity that runs shelters for homeless people. What role do financial objectives such as 'spend no more than income' play for it?",
       options: [
         "They are its primary objective",
         "They measure the wealth of its owners",
@@ -121,7 +121,7 @@
       answer: 3,
       wrong: { 0: "Its primary objective is to help homeless people.", 1: "A charity has no owners whose wealth it maximises.", 2: "It must still live within its funding, so financial objectives matter." },
       why: "A not-for-profit body pursues a service aim; money is the means and the limit. Spending within income keeps the charity able to go on providing shelter.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4a-02", o: "a4a", type: "mr", marks: 2, diff: 1,
@@ -136,7 +136,7 @@
       answer: [0, 2],
       wrong: { 1: "A not-for-profit body has no shareholders to pay.", 3: "It has no share price.", 4: "It is limited by its funding." },
       why: "Not-for-profit bodies exist to provide a service and answer to funders, users, staff and the public, whose aims can conflict.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4a-03", o: "a4a", type: "mc", marks: 2, diff: 1,
@@ -150,7 +150,7 @@
       answer: 1,
       wrong: { 0: "A surplus is a means, not the aim.", 2: "Staff numbers are an input, not an objective.", 3: "A state-funded hospital exists to care for patients, not to raise fees." },
       why: "The hospital's purpose is patient care; its budget sets the limit within which it pursues it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4a-04", o: "a4a", type: "match", marks: 2, diff: 1,
@@ -164,7 +164,7 @@
       cols: ["Financial", "Non-financial"],
       answer: [0, 1, 0, 1],
       why: "Donations and costs within the grant are money targets; school visits and satisfaction are service measures.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4a-05", o: "a4a", type: "mc", marks: 2, diff: 1,
@@ -173,7 +173,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: most have no share capital and rely on grants, donations and fees.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: they must live within their funding." },
       why: "A not-for-profit body still has to manage its money, but it usually cannot raise equity, which makes its funding a tight limit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4a-06", o: "a4a", type: "mc", marks: 2, diff: 2,
@@ -187,7 +187,7 @@
       answer: 0,
       wrong: { 1: "The trust has no shareholders.", 2: "The trust has no shareholders; the conflict is among donors, users and staff.", 3: "No purchasing decision is described." },
       why: "Not-for-profit bodies serve many stakeholders whose aims compete for the same limited funds, so trustees must balance them.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4a-07", o: "a4a", type: "mc", marks: 2, diff: 2,
@@ -201,21 +201,21 @@
       answer: 0,
       wrong: { 2: "They have costs like any organisation.", 1: "Most publish accounts, and many must by law.", 3: "Many employ paid staff." },
       why: "Outcomes such as better health or education are not sold at a price, so there is no single money measure like profit or share price.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4a-08", o: "a4a", type: "match", marks: 2, diff: 1,
       stem: "Are the following statements about not-for-profit organisations true or false?",
       rows: [
-        "A surplus is kept for the organisation's purpose rather than paid to owners.",
-        "Their main objective is to maximise the wealth of their owners.",
+        "Many charities earn part of their income from trading, such as shops or cafés.",
+        "Their objectives are set by shareholders at an annual general meeting.",
         "Their objectives may change with government policy.",
         "They have no need to control costs."
       ],
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
-      why: "Surpluses go to reserves or the purpose; there are no owners to enrich; public bodies' aims follow policy; limited funding makes cost control essential.",
-      rev: []
+      why: "Trading income, with grants, donations and fees, funds many charities; they have no shareholders to set their objectives; public bodies' aims follow policy; limited funding makes cost control essential.",
+      rev: ['fact']
     },
     {
       id: "a4a-09", o: "a4a", type: "mc", marks: 2, diff: 1,
@@ -224,11 +224,11 @@
       answer: 0,
       wrong: { 1: "Charities pay no dividends.", 2: "A surplus adds to reserves; it is not a debt.", 3: "Charities have no owners to receive a return." },
       why: "A surplus builds reserves and funds future services: it is a means to the charitable aim.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4a-10", o: "a4a", type: "mc", marks: 2, diff: 1,
-      stem: "Westerly Primary School is run by its local council. Which financial objective is it most likely to have?",
+      stem: "Wendlemoor Primary School is run by its local council. Which financial objective is it most likely to have?",
       options: [
         "Maximise the surplus it reports to the council each year",
         "Grow earnings per pupil each year",
@@ -238,7 +238,7 @@
       answer: 3,
       wrong: { 0: "A school's aim is education; a large surplus would mean money not spent on pupils.", 1: "Earnings per share has no meaning for a school.", 2: "Public schools pay no dividends." },
       why: "A public body usually works within a budget or cash limit set by its funder, while pursuing its service aims.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4a-11", o: "a4a", type: "mr", marks: 2, diff: 1,
@@ -253,7 +253,7 @@
       answer: [0, 2],
       wrong: { 1: "Most not-for-profit bodies have no shares to issue.", 3: "Venture capitalists invest for an equity return, which such bodies cannot offer.", 4: "They pay no dividends to retain." },
       why: "Grants and donations, with fees and trading income, are the main funding of not-for-profit bodies.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4a-12", o: "a4a", type: "mc", marks: 2, diff: 2,
@@ -267,7 +267,7 @@
       answer: 0,
       wrong: { 1: "Public bodies have no shareholders.", 2: "The change of priority shows they are not fixed.", 3: "Waiting times and preventive care are non-financial aims." },
       why: "Public bodies answer to government, so their objectives can shift when policy or the party in power changes.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4a-13", o: "a4a", type: "mc", marks: 2, diff: 1,
@@ -281,7 +281,7 @@
       answer: 2,
       wrong: { 0: "Living within funding is a typical financial objective.", 1: "Serving users is its purpose.", 3: "Low overheads leave more for the service." },
       why: "Not-for-profit bodies have no owners whose wealth they seek to maximise.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4a-14", o: "a4a", type: "mc", marks: 2, diff: 2,
@@ -295,7 +295,7 @@
       answer: 1,
       wrong: { 0: "Paying the surplus out as a bonus diverts it from the charity's aim.", 2: "Trustees cannot take the charity's surplus for themselves.", 3: "Donations are gifts; surpluses are not returned to donors." },
       why: "Trading income is a means of funding the charity's purpose; any surplus is spent on that purpose or kept as reserves.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4a-15", o: "a4a", type: "mc", marks: 2, diff: 3,
@@ -309,7 +309,7 @@
       answer: 1,
       wrong: { 0: "Income is a means; the main aim is reaching young people.", 2: "Ease of measurement does not make an objective more important.", 3: "Equal cost does not make the outcomes equal." },
       why: "The service aim comes first, so A serves it better; financial objectives act as constraints, so B's income would matter only if the trust needed it to stay within its funding.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // a4b: value for money and measuring success
     {
@@ -323,17 +323,17 @@
       cols: ["Economy", "Efficiency", "Effectiveness"],
       answer: [0, 1, 2],
       why: "Cheaper inputs of the same quality are economy; more output per input is efficiency; better results against the objective are effectiveness.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4b-02", o: "a4b", type: "num", marks: 2, diff: 1,
-      stem: "Thornlea Academy spent $4.68m last year and taught 1,200 pupils. What was its cost per pupil? Give your answer to the nearest $.",
+      stem: "Thornavel Academy spent $4.68m last year and taught 1,200 pupils. What was its cost per pupil? Give your answer to the nearest $.",
       answer: { value: 3900, dp: 0, unit: "$" },
       steps: [
         "Cost per pupil = $4,680,000 ÷ 1,200 = $3,900."
       ],
       why: "Cost per unit of output relates inputs (money spent) to outputs (pupils taught): an efficiency measure.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4b-03", o: "a4b", type: "mc", marks: 2, diff: 2,
@@ -343,7 +343,7 @@
       answer: 3,
       wrong: { 0: "Treating more patients in total does not make B more efficient: its cost per patient is higher.", 1: "This divides the $0.5m difference in total cost by B's 8,000 patients.", 2: "This divides the $0.5m difference in total cost by A's 7,000 patients." },
       why: "Cost per patient: A = $2.1m ÷ 7,000 = $300; B = $2.6m ÷ 8,000 = $325. A is more efficient by $25 a patient.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4b-04", o: "a4b", type: "mc", marks: 2, diff: 2,
@@ -357,7 +357,7 @@
       answer: 0,
       wrong: { 2: "The cost of inputs measures economy.", 1: "Output per staff member measures efficiency.", 3: "Total spending says nothing about results." },
       why: "Effectiveness asks whether the service achieves its objective; reaching emergencies quickly is central to saving lives and property.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4b-05", o: "a4b", type: "mr", marks: 2, diff: 2,
@@ -372,7 +372,7 @@
       answer: [0, 2],
       wrong: { 1: "Their costs are recorded like any organisation's.", 3: "Most set targets, often several.", 4: "Economy can be measured by comparing input prices with budgets." },
       why: "Qualitative outcomes and conflicting objectives make it hard to sum up performance in one figure.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4b-06", o: "a4b", type: "mc", marks: 2, diff: 2,
@@ -381,7 +381,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: that is the definition of efficiency.", 1: "Statement 1 is also correct: savings on inputs can damage results.", 3: "Both statements are correct." },
       why: "The three Es can pull apart: a cheaper input can weaken the result. Efficiency is output per unit of input.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4b-07", o: "a4b", type: "num", marks: 2, diff: 1,
@@ -391,11 +391,11 @@
         "Percentage = 11,382 ÷ 12,600 x 100 = 90.3%."
       ],
       why: "The share of calls reached in time measures effectiveness: how far the output meets the service's objective.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4b-08", o: "a4b", type: "mc", marks: 2, diff: 2,
-      stem: "Brackwell Council switched to a cheaper road repair material. Spending on materials fell by 20%, but the repaired roads now need repairing twice as often. What has happened to value for money?",
+      stem: "Bracklow Council switched to a cheaper road repair material. Spending on materials fell by 20%, but the repaired roads now need repairing twice as often. What has happened to value for money?",
       options: [
         "Economy and effectiveness have both improved",
         "Efficiency improved and economy worsened",
@@ -405,7 +405,7 @@
       answer: 3,
       wrong: { 0: "Repairs that fail sooner are less effective.", 1: "Cheaper inputs are an improvement in economy, not a worsening.", 2: "The repairs achieve their aim less well, so effectiveness fell." },
       why: "Paying less for inputs is economy; repairs that last only half as long achieve their objective less well. Overall value for money may have fallen.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4b-09", o: "a4b", type: "num", marks: 2, diff: 2,
@@ -416,7 +416,7 @@
         "Total saving = 3,000 x $2.20 = $6,600."
       ],
       why: "Economy compares the price paid for inputs with the budget; the same hours bought at a lower rate save money.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4b-10", o: "a4b", type: "mc", marks: 2, diff: 1,
@@ -425,7 +425,7 @@
       answer: 1,
       wrong: { 0: "Economy is about the cost of inputs.", 2: "Efficiency is about outputs per unit of input.", 3: "Expenditure is the money spent, the input itself, not one of the three Es." },
       why: "Effectiveness links outputs to objectives: did the service achieve what it was for?",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4b-11", o: "a4b", type: "match", marks: 2, diff: 1,
@@ -439,7 +439,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 1, 0],
       why: "Value for money needs all three Es. Cost per patient relates input to output (efficiency). Cheaper inputs can harm results. Benchmarking gives context.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4b-12", o: "a4b", type: "mc", marks: 2, diff: 2,
@@ -448,7 +448,7 @@
       answer: 2,
       wrong: { 0: "This is the rise in total loans, ignoring the extra staff.", 1: "This is the rise in staff numbers, shown as a fall.", 3: "This divides last year's figure by this year's, the wrong way round." },
       why: "Loans per staff member fell from 48,000 ÷ 12 = 4,000 to 50,400 ÷ 14 = 3,600: a fall of 400 ÷ 4,000 = 10.0%. Efficiency fell.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4b-13", o: "a4b", type: "mc", marks: 2, diff: 1,
@@ -462,7 +462,7 @@
       answer: 3,
       wrong: { 0: "Low spending alone is economy, and can harm results.", 1: "A surplus is not the aim of a public body.", 2: "Meeting the budget says nothing about what was achieved." },
       why: "Value for money combines buying inputs well, using them well and achieving the objectives.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4b-14", o: "a4b", type: "mc", marks: 2, diff: 2,
@@ -476,7 +476,7 @@
       answer: 3,
       wrong: { 0: "Operations are what the hospital does: an output.", 1: "Beds are an input or capacity measure.", 2: "Theatre time is an input." },
       why: "An outcome measures what the activity achieves for patients; health a year later shows whether the operations met the objective.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a4b-15", o: "a4b", type: "num", marks: 2, diff: 2,
@@ -486,7 +486,7 @@
         "Cost per person in work = $1,350,000 ÷ 432 = $3,125."
       ],
       why: "Dividing cost by successful outcomes, rather than by people trained, links spending to the objective: getting people into work.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -503,7 +503,7 @@
             "Spending per patient = $8,100,000 ÷ 28,350 = $285.71."
           ],
           why: "Spending per patient relates inputs to outputs, an efficiency measure; it was $300.00 in Year 1.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-a4-01-2", type: "mc", marks: 2, diff: 2,
@@ -512,11 +512,11 @@
           answer: 2,
           wrong: { 0: "This is the rise in total patients, ignoring the extra nurses.", 1: "This is the rise in the number of nurses.", 3: "This divides Year 1's figure by Year 2's, the wrong way round." },
           why: "Patients per nurse rose from 26,000 ÷ 130 = 200 to 28,350 ÷ 135 = 210, a rise of 5.0%.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-a4-01-3", type: "match", marks: 2, diff: 2,
-          stem: "Match each of the trust's measures to the part of value for money it shows.",
+          stem: "Here economy means the cost of inputs, efficiency the output achieved for the inputs used (counted in staff or in money), and effectiveness how far the outputs meet the aim of care. Match each of the trust's measures to the part of value for money it shows.",
           rows: [
             "The hourly rate paid for agency nurses",
             "Patients treated per nurse",
@@ -526,7 +526,7 @@
           cols: ["Economy", "Efficiency", "Effectiveness"],
           answer: [0, 1, 2, 1],
           why: "The price of an input is economy; output per input, in staff or in money, is efficiency; recovery against the aim of care is effectiveness.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-a4-01-4", type: "mr", marks: 2, diff: 1,
@@ -541,24 +541,21 @@
           answer: [0, 1],
           wrong: { 2: "Unspent budget is care not given; the aim is care within the budget.", 3: "Recovery and other outcomes are needed too.", 4: "A government grant earns no return; it funds the service." },
           why: "A public health body exists to care for patients; staying within budget is a constraint it must meet.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
-          id: "mtq-a4-01-5", type: "mc", marks: 2, diff: 2,
-          stem: "What is the best overall conclusion about the trust's value for money in Year 2?",
-          options: [
-            "It worsened, because total spending rose by $0.3m",
-            "It improved: lower cost per patient, more patients per nurse and more recoveries",
-            "It cannot be judged, because the budget changed",
-            "It improved on economy only"
+          id: "mtq-a4-01-5", type: "num", marks: 2, diff: 1,
+          stem: "By what percentage of its budget did the trust underspend in Year 2? Give your answer to one decimal place.",
+          answer: { value: 3.6, dp: 1, unit: "%" },
+          steps: [
+            "Underspend = $8.4m - $8.1m = $0.3m.",
+            "As a percentage of budget = $0.3m ÷ $8.4m x 100 = 3.6%."
           ],
-          answer: 1,
-          wrong: { 0: "Spending rose, but more patients were treated at a lower cost each.", 2: "The measures can still be compared year on year.", 3: "Efficiency and effectiveness also improved." },
-          why: "Spending per patient fell from $300.00 to $285.71, patients per nurse rose from 200 to 210, the recovery rate rose from 80% to 82%, and the nurse rate fell: all three Es improved.",
-          rev: []
+          why: "Staying within budget meets the trust's financial constraint. The underspend alone does not show value for money: unspent funds are care not given, so results must be judged too.",
+          rev: ['fact']
         }
       ],
-      rev: []
+      rev: ['fact']
     }
   ]
 };
