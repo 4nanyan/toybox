@@ -381,7 +381,7 @@
         "The engager must offer work and the worker must accept it",
         "Both parties must sign a written contract",
         "The worker and the engager share any losses",
-        "Either party may end the contract at any time"
+        "Either party may end the contract at any time without notice"
       ],
       answer: 0,
       wrong: { 1: "Status does not depend on a written contract.", 2: "Sharing losses would describe a partnership, not this test.", 3: "Notice terms are a separate matter from mutual obligation." },
@@ -408,7 +408,7 @@
       options: [
         "He is paid weekly",
         "He works only on weekdays",
-        "He drives a vehicle his engager owns",
+        "He drives a lorry his engager owns and insures",
         "He owns the lorry and pays its running costs"
       ],
       answer: 3,
@@ -464,7 +464,7 @@
       options: [
         "The worker is paid a fixed salary",
         "The worker must fix faulty work in their own time without pay",
-        "The worker's expenses are refunded by the engager",
+        "The worker's expenses are all refunded by the engager each month",
         "The worker is paid overtime for extra hours"
       ],
       answer: 1,
@@ -763,7 +763,7 @@
         "Yes, because he will return to his old office",
         "Yes, for the first 24 months only",
         "No, because a posting expected to last over 24 months is not temporary",
-        "No, because travel to any office of the employer is commuting"
+        "No, because travel to any office of his employer is always ordinary commuting"
       ],
       answer: 2,
       wrong: { 0: "Returning later does not help: the expected length of the posting decides.", 1: "If the posting is expected from the start to exceed 24 months, no part of it qualifies.", 3: "Travel to another office can be business travel if the posting is temporary." },
@@ -945,7 +945,7 @@
         "So that tax on the benefit is collected through PAYE during the year",
         "So that the employer pays the tax on the benefit",
         "So that the benefit becomes exempt",
-        "So that the employee pays class 1A NIC on it"
+        "So that the employee pays the class 1A NIC that is due on it"
       ],
       answer: 0,
       wrong: { 1: "The tax is still the employee's; the code collects it from their pay.", 2: "Adjusting the code does not change whether the benefit is taxable.", 3: "Class 1A NIC is paid by the employer, not the employee." },
@@ -1194,8 +1194,8 @@
       options: [
         "It is used by several employees, private use is only incidental, and it is not normally kept at an employee's home overnight",
         "It is used mainly for business by one employee",
-        "It has zero CO2 emissions",
-        "The employee pays for all private fuel"
+        "It has zero CO2 emissions and is used by one employee mainly for business journeys",
+        "The employee pays for all private fuel used in the car"
       ],
       answer: 0,
       wrong: { 1: "A car used by one employee, even mainly for business, is taxed as that employee's car.", 2: "A zero emission car is taxed at 3% of list price, not exempt.", 3: "Paying for all private fuel removes the fuel benefit, not the car benefit." },
@@ -1297,7 +1297,7 @@
   cr: [
     {
       id: "cr-b2-01", area: "b", o: ["b2b", "b2c", "b2e"],
-      scenario: "Odessa Varley is employed as operations director of Brindlecombe Ltd, whose accounting year ends on 31 December. She has no other employment. Her salary for 2025/26 is £64,000. Her bonus of £5,000 for the year ended 31 December 2024 was determined, credited to her and paid on 30 April 2025, and will receive a bonus of £6,500 for the year ended 31 December 2025 on 30 April 2026; the board determined that bonus on 20 April 2026. Brindlecombe provides the benefits set out in the table below. Odessa pays £75 a month for her private use of the car. Brindlecombe also gives her a workplace parking space and one mobile phone, and holds an annual staff party costing £130 a head, which she attends. She pays an annual subscription of £320 to an HMRC-approved professional body relevant to her job; Brindlecombe does not refund it. Odessa's other income for 2025/26 is bank interest of £1,800 and dividends of £2,600. She makes no pension contributions or gift aid donations. Odessa is thinking of asking Brindlecombe to change her car arrangements from 2026/27, as she feels her taxable benefits are high, and she has asked why the improvement made to her house in January 2026 has not been taken into account. The accommodation is not job-related: Odessa's duties do not require her to live in it, and it is not provided for security.",
+      scenario: "Odessa Varley is employed as operations director of Brindlecombe Ltd, whose accounting year ends on 31 December. She has no other employment. Her salary for 2025/26 is £64,000. Her bonus of £5,000 for the year ended 31 December 2024 was determined, credited to her and paid on 30 April 2025, and will receive a bonus of £6,500 for the year ended 31 December 2025 on 30 April 2026; the board determined that bonus on 20 April 2026. Brindlecombe provides the benefits set out in the table below. It also pays all the running costs of the car, including insurance and servicing, and made the loan to help Odessa refit her kitchen; she pays no interest on it. Odessa pays £75 a month for her private use of the car. Brindlecombe also gives her a workplace parking space and one mobile phone, and holds an annual staff party costing £130 a head, which she attends. She pays an annual subscription of £320 to an HMRC-approved professional body relevant to her job; Brindlecombe does not refund it. Odessa's other income for 2025/26 is bank interest of £1,800 and dividends of £2,600. She makes no pension contributions or gift aid donations. Odessa is thinking of asking Brindlecombe to change her car arrangements from 2026/27, as she feels her taxable benefits are high, and she has asked why the improvement made to her house in January 2026 has not been taken into account. The accommodation is not job-related: Odessa's duties do not require her to live in it, and it is not provided for security.",
       table: {
         caption: "Odessa Varley: benefits provided by Brindlecombe Ltd in 2025/26",
         head: ["Benefit", "Details"],

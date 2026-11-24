@@ -217,7 +217,7 @@
     },
     b3e: {
       cap: "Buildings and pools",
-      tldr: "Structures get 3% a year on cost; short-life assets can be kept apart for a balancing allowance; integral features go to the special rate pool.",
+      tldr: "Structures get 3% a year of cost; short-life assets can be kept apart for a balancing allowance; integral features get 6%.",
       icon: "building",
       points: [
         { h: "Structures and buildings allowance", t: "**SBA: 3% a year, straight line,** on the cost of building a new non-residential structure (offices, shops, factories), from when it is brought into use. **Land** is excluded, and so are homes." },
@@ -268,7 +268,7 @@
     },
     b3f: {
       cap: "Trading loss relief",
-      tldr: "A trading loss can be set against total income of the loss year or the year before, extended to gains, or carried forward against the same trade.",
+      tldr: "A trading loss goes against total income of the loss year or the year before, then gains, or forward against the same trade.",
       icon: "arrows",
       points: [
         { h: "The loss of a tax year", t: "Under the tax year basis, the **loss of a tax year** is worked out like a profit: apportion the losses of the periods of account that overlap it." },
@@ -317,8 +317,8 @@
       }
     },
     b3g: {
-      cap: "Opening and closing losses",
-      tldr: "Losses of the first four tax years go back three years, earliest first; a terminal loss goes back three years against trading profits, latest first.",
+      cap: "New and final losses",
+      tldr: "Early losses go back three years against total income, earliest first; a terminal loss goes back against trade profits, latest first.",
       icon: "cycle",
       points: [
         { h: "Early years relief", t: "A loss in any of the **first four tax years** of a trade may be set against **total income** of the **three tax years before** the loss year, **earliest first**." },
@@ -367,7 +367,7 @@
     },
     b3h: {
       cap: "Partnerships",
-      tldr: "A partnership's profit is shared out by the agreement in force; each partner is taxed on their share as if a sole trader, with their own reliefs.",
+      tldr: "Partnership profit is shared under the agreement in force; each partner is taxed on their share like a sole trader, with own reliefs.",
       icon: "handshake",
       points: [
         { h: "Not a taxpayer itself", t: "A partnership pays no income tax. Its tax-adjusted profit is **shared among the partners**, and each pays income tax and class 4 NIC on their share." },
@@ -540,7 +540,7 @@
       options: [
         "Income is taxed when it is received",
         "Expenses are deducted when they are paid",
-        "Amounts owed by customers at the year end are taxed as income",
+        "Year-end receivables are taxed as income",
         "Capital allowances are still given on cars"
       ],
       answer: 2,
@@ -708,7 +708,7 @@
         "Trading income is exempt from tax",
         "Trading income bears income tax and class 4 NIC; a capital gain bears capital gains tax",
         "A capital gain is taxed at higher rates than trading income",
-        "Only trading income is reported on a tax return"
+        "Only trading income has to be reported on a tax return each year"
       ],
       answer: 1,
       wrong: { 0: "Trading income is taxable.", 2: "Capital gains tax rates are lower than the higher income tax rates, and there is an annual exempt amount.", 3: "Both trading income and capital gains are reported." },
@@ -834,7 +834,7 @@
         "£5,600 is deducted on 1 July 2025",
         "Nothing is deductible, as it was spent before trading",
         "£4,800 is deducted, treated as incurred on 1 July 2025",
-        "£4,800 is deducted in the tax years it was paid"
+        "£4,800 is deducted in the tax years in which it was paid"
       ],
       answer: 2,
       wrong: { 0: "The 2016 survey was more than 7 years before trading began.", 1: "Pre-trading revenue costs of the last 7 years are allowable.", 3: "Pre-trading costs are treated as incurred on the first day of trading, not when paid." },
@@ -1180,7 +1180,7 @@
         "To claim the annual investment allowance on it",
         "To raise its writing down allowance to 100%",
         "To get a balancing allowance if it is sold within 8 years for less than its written down value",
-        "To avoid a balancing charge if it is sold at a profit"
+        "To avoid a balancing charge if it is later sold at a profit"
       ],
       answer: 2,
       wrong: { 0: "The AIA does not depend on the election.", 1: "A short-life asset still gets an 18% WDA.", 3: "A balancing charge can still arise on a short-life asset sold for more than its written down value." },
@@ -1384,7 +1384,7 @@
         "Only after claiming relief against her total income of 2025/26",
         "At any time, instead of claiming against income",
         "Only against gains of a later year",
-        "Never: trading losses are relieved only against income"
+        "Never, because trading losses are relieved only against income"
       ],
       answer: 0,
       wrong: { 1: "Relief against gains is an extension of the claim against total income, which must come first.", 2: "The extension applies to gains of the same year as the income claim.", 3: "A loss can be extended to gains once the income claim is made." },
@@ -1495,10 +1495,10 @@
       id: "b3g-01", o: "b3g", type: "mc", marks: 2, diff: 1,
       stem: "Which of the following best describes early years loss relief?",
       options: [
-        "A loss in the first four tax years of a trade set against total income of the three previous tax years, earliest first",
-        "A loss in the first three tax years set against total income of the four previous tax years, latest first",
-        "A loss in the first year of a trade carried forward against later profits",
-        "A loss in the first four tax years set against trading profits only of the previous three years"
+        "First four tax years' losses, against total income of the previous three years, earliest first",
+        "First three tax years' losses, against total income of the previous four years, latest first",
+        "First tax year's loss, carried forward against the trade's profits of later tax years",
+        "First four tax years' losses, against trading profits only of the previous three years, earliest first"
       ],
       answer: 0,
       wrong: { 1: "This swaps the numbers and the order.", 2: "Carry forward is a separate relief.", 3: "Early years relief goes against total income, not only trading profits." },
@@ -1731,7 +1731,7 @@
       stem: "Kestrel and Linnet have been partners for years, with accounts to 31 March. Linnet leaves on 31 October 2025; Kestrel carries on. Which is correct for Linnet?",
       options: [
         "Her final tax year is 2025/26, covering 6 April to 31 October 2025",
-        "Her share of the whole year to 31 March 2026 is taxed in 2025/26",
+        "Her share of the whole year to 31 March 2026 is taxed in 2025/26 as usual",
         "The partnership must stop trading for tax purposes",
         "Her final tax year is 2024/25"
       ],
@@ -1746,7 +1746,7 @@
       options: [
         "None, as the firm is not a new business",
         "Only carry forward relief, as the partners must all claim the same",
-        "Early years loss relief, as the loss falls in her own first four tax years",
+        "Early years loss relief for her own first four tax years",
         "Terminal loss relief, as the other partners' shares are profits"
       ],
       answer: 2,
@@ -1965,7 +1965,7 @@
           options: [
             "Relief against total income of 2026/27 and 2025/26",
             "Carry forward against later profits of the trade",
-            "Early years loss relief against total income of the three previous tax years",
+            "Early years loss relief, back three tax years",
             "Terminal loss relief"
           ],
           answer: 2,
