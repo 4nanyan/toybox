@@ -662,6 +662,29 @@
       wrong: { 0: "Target-chasing at the expense of quality is a known risk of PRP.", 2: "Measuring individual output fairly is a real difficulty where work is shared.", 3: "Perceived unfairness in ratings can demotivate." },
       why: "Linking pay to wanted results is the purpose and main benefit of PRP, not a problem. The other options are its typical drawbacks.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "d4b-16", o: "d4b", type: "mc", marks: 2, diff: 2,
+      stem: "Jonas works in a warehouse at Stanmore Foods on a temporary contract that is renewed one month at a time. His manager offers him a place on a course leading to a team leader post and praises his work in front of the team. Jonas says that what he really wants is a permanent contract.\nAccording to Maslow, which need is driving Jonas?",
+      options: ["Physiological", "Safety", "Esteem", "Self-actualisation"],
+      answer: 1,
+      wrong: { 0: "He is paid and the need he names is security, not food or shelter.", 2: "Praise and promotion meet esteem needs, which will not motivate until safety is met.", 3: "Growth and potential matter only once lower needs are largely met." },
+      why: "Job security is a safety need. According to Maslow, a lower need must be largely met before higher ones such as esteem motivate.",
+      rev: []
+    },
+    {
+      id: "d4c-16", o: "d4c", type: "mc", marks: 2, diff: 2,
+      stem: "Fairlie Electrical replaced individual bonuses for its installers with a single bonus shared equally by each team that meets its monthly target. Cooperation and sharing of jobs improved. However, two of the most productive electricians complain that a colleague who does little receives exactly the same bonus as they do.\nWhich drawback of the scheme does their complaint describe?",
+      options: [
+        "Short-term targets that hurt quality",
+        "A free rider sharing the reward",
+        "A weak link to company profit",
+        "Unfair ratings of each person"
+      ],
+      answer: 1,
+      wrong: { 0: "Nothing suggests quality is falling; the issue is who shares the bonus.", 2: "This bonus is tied to the team's target, not to company-wide results.", 3: "No individual ratings are made in a shared team bonus." },
+      why: "A team bonus encourages cooperation, but a free rider benefits from others' effort, and strong performers may resent sharing equally.",
+      rev: []
     }
   ],
   mtq: [

@@ -187,8 +187,25 @@
     if (!c.length) c = pool;
     const fresh = c.filter(q => !asked.has(q.id));
     if (fresh.length) c = fresh;
-    if (mode === 'set' && streak.length === NEED - 1 && !streak.some(id => pool.find(q => q.id === id).marks === 2)) { const two = c.filter(q => q.marks === 2); if (two.length) c = two; }
+    if (mode === 'set') {
+      // (what the run still lacks, given the places left in it: a 2-mark question, and a case where the exam has them)
+      const lack = runLacks(o, streak), left = NEED - streak.length;
+      if (lack.length && left <= lack.length) {
+        const fit = q => lack.filter(f => f(q)).length, best = Math.max(...c.map(fit));
+        if (best > 0) c = c.filter(q => fit(q) === best);
+      }
+    }
     return c[Math.floor(Math.random() * c.length)];
+  }
+  // What a run of right answers on an outcome must hold besides its length: a 2-mark question, and, for a paper whose
+  // exam opens a share of its questions with a case (exam.caseShare), one case question when the outcome has any.
+  // Returns the tests the run does not yet pass
+  function runLacks(o, run) {
+    const pool = poolOf(o), got = run.map(id => pool.find(q => q.id === id)).filter(Boolean), out = [];
+    const two = q => q.marks === 2, kase = q => E.isCase(q);
+    if (!got.some(two) && pool.some(two)) out.push(two);
+    if (b.P.meta.exam.caseShare && !got.some(kase) && pool.some(kase)) out.push(kase);
+    return out;
   }
   // Questions on the outcome until three different ones are right and sure in a row (one worth 2 marks). A right
   // answer given as "not sure" leaves the run where it is; a miss starts it again and comes back for a second try
@@ -202,7 +219,7 @@
     asked.add(q.id); count++;
     question(q, (ok, how) => {
       if (!ok) { streak = []; again.push({ q, at: count + 2 }); } else if (how === 'sure') streak.push(q.id);
-      const pool = poolOf(cur.id), done = streak.length >= NEED && streak.some(id => pool.find(x => x.id === id).marks === 2);
+      const done = streak.length >= NEED && !runLacks(cur.id, streak).length;
       if (done && !was) {
         const p = A.progress(part.storageKey);
         if (!p.mastered.includes(cur.id)) p.mastered.push(cur.id);
@@ -243,7 +260,8 @@
     const ids = R ? R.session(A.isMine, qs.get('more') === '1', A.GROUP) : [];
     const items = ids.map(id => { const o = id.slice(id.indexOf('|') + 1); return b.outcome[o] ? { id, o } : null; }).filter(Boolean).filter(x => poolOf(x.o).length);
     if (!items.length) { page.innerHTML = empty('calm', 'Nothing is due today', 'Each outcome you learn comes back on its day, at growing gaps. Until then, learn a new one.', `<a class="btn-solid" href="../">Back to ${esc(b.P.meta.paper)}</a>`); return; }
-    run(items.map(x => pickFor(x.o, new Set())), 'Review done', (q, ok) => R.grade(`${keyOfOutcome(q.o)}|${q.o}`, ok, A.GROUP));
+    // (right but not sure moves nothing: the outcome stays due and comes back at the next review)
+    run(items.map(x => pickFor(x.o, new Set())), 'Review done', (q, ok, how) => { if (!ok || how !== 'unsure') R.grade(`${keyOfOutcome(q.o)}|${q.o}`, ok, A.GROUP); });
   }
 
   // ---------- Mistakes ----------
@@ -286,9 +304,9 @@
       }
       const q = list[i];
       sub.textContent = second ? `Second try · ${i + 1} of ${list.length}` : `${i + 1} of ${list.length}`;
-      question(q, ok => {
+      question(q, (ok, how) => {
         note(q.o, ok, q.id);
-        if (second) { if (ok) fixed++; } else { if (ok) right++; else retry.push(q); if (after) after(q, ok); }
+        if (second) { if (ok) fixed++; } else { if (ok) right++; else retry.push(q); if (after) after(q, ok, how); }
         i++;
         const end = i >= list.length && (second || !retry.length);
         return { next: end ? 'See the result' : i >= list.length ? 'Second tries' : 'Next question', go: one, quiet: end };

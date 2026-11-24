@@ -679,6 +679,71 @@
       wrong: { 0: "Credit terms to customers do not change what suppliers charge.", 1: "Credit terms affect when customers pay, not how long inventory is held.", 2: "Credit terms do not change sales staff pay." },
       why: "Longer credit doubles the time customers take to pay, so receivables, their financing cost and the risk of bad debts rise. Finance weighs these against the profit on extra orders.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "c1a-16", o: "c1a", type: "mc", marks: 2, diff: 2,
+      stem: "Marketing at Ardley Ovens plans a spring promotion expected to double sales of one model for six weeks. Production can meet the demand only by building up inventory from January, and the treasurer warns that the overdraft is already close to its limit in February. Each of the three managers wants next year's plan written their own way.\nWhat is the accounting function's main part in settling this?",
+      options: [
+        "Deciding alone whether the promotion goes ahead",
+        "Leaving production and marketing to agree it",
+        "Replacing marketing's sales forecast with its own",
+        "Coordinating a budget that shows the cash effect"
+      ],
+      answer: 3,
+      wrong: { 0: "Budgets are prepared with the functions; accounting coordinates and checks the figures, it does not decide for them.", 1: "The three aims conflict, so someone must bring the figures together; leaving it to two of them ignores the cash problem.", 2: "Marketing knows the market and sets the sales forecast; accounting checks it rather than replacing it." },
+      why: "Production, marketing and finance pull apart. Accounting coordinates a budget built with each function and shows what the inventory build-up does to cash, so the conflict is settled on the figures.",
+      rev: []
+    },
+    {
+      id: "c1b-16", o: "c1b", type: "mc", marks: 2, diff: 2,
+      stem: "At Pemberton Glassware, about 4% of vases crack in the kiln and are smashed before packing. Last year customers also returned 900 vases that broke within a month, and two large stores stopped stocking the range. The operations director now proposes spending $40,000 on training kiln staff and redesigning the cooling process.\nWhich cost of quality is the director's proposed spending?",
+      options: ["Internal failure", "Appraisal", "Prevention", "External failure"],
+      answer: 2,
+      wrong: { 0: "Internal failure is the cost of the vases smashed before packing, not the spending to stop it.", 1: "Appraisal is inspection and testing; training and redesign stop faults rather than find them.", 3: "External failure is the cost of returns and lost stores, which the spending aims to reduce." },
+      why: "Training and better design are spent before production to stop faults happening: prevention costs. The cracked vases are internal failure and the returns and lost customers are external failure.",
+      rev: []
+    },
+    {
+      id: "c1b-17", o: "c1b", type: "mc", marks: 2, diff: 3,
+      stem: "Tarrant Valves can make a rubber seal for $9 a unit of extra materials and labour. Its costing system also charges each seal $4 of factory rent, which will be paid whatever the company decides. A supplier offers the same seal for $11 a unit, and the factory has spare capacity to make it.\nOn cost alone, what should Tarrant do?",
+      options: [
+        "Buy, saving $2 a seal",
+        "Make, saving $2 a seal",
+        "Make, saving $4 a seal",
+        "Buy, avoiding $4 of rent"
+      ],
+      answer: 1,
+      steps: [
+        "Relevant cost of making: the extra $9 a unit; the rent is paid either way, so it is not relevant.",
+        "Cost of buying: $11 a unit.",
+        "Making saves $11 - $9 = $2 a seal."
+      ],
+      wrong: { 0: "This compares $13 (including the rent) with $11; the rent does not change with the decision.", 2: "The $4 is the rent charge, not the difference between making and buying.", 3: "The rent is paid whatever Tarrant decides, so buying does not avoid it." },
+      why: "In make-or-buy, compare the supplier's price with the extra cost of making. The rent is paid either way, so making at $9 against buying at $11 saves $2 a seal.",
+      rev: []
+    },
+    {
+      id: "c1c-17", o: "c1c", type: "mc", marks: 2, diff: 2,
+      stem: "Fenwold Audio is launching wireless earbuds into a crowded market where five rivals sell similar models at about $60. It sets a price of $39 for the first year, accepting a thin margin, so that it wins buyers quickly and builds sales volume. It plans to raise the price once it has a large base of customers.\nWhich pricing method is Fenwold using?",
+      options: ["Skimming", "Competitive", "Cost-plus", "Penetration"],
+      answer: 3,
+      wrong: { 0: "Skimming starts high and lowers the price as rivals arrive, the reverse of Fenwold's plan.", 1: "Competitive pricing matches rivals' $60; Fenwold prices well below them.", 2: "Cost-plus adds a mark-up to cost; Fenwold's price is set to win market share." },
+      why: "Penetration pricing sets a low launch price to win market share quickly, accepting a thin margin at first and raising the price later.",
+      rev: []
+    },
+    {
+      id: "c1c-18", o: "c1c", type: "mr", marks: 2, diff: 3,
+      stem: "Ballard Foods' largest customer by sales is a chain of convenience stores. It orders small quantities every day for delivery to 40 separate shops and receives a 12% discount on list prices. Like Ballard's other customers, it pays within 30 days and returns very few goods. Customer profitability analysis shows that the chain makes a loss.\nWhich TWO features of this customer most explain the loss?",
+      options: [
+        "Its 30-day payment terms",
+        "Daily deliveries of small orders",
+        "Its high total sales value",
+        "The 12% discount on its prices"
+      ],
+      answer: [1, 3],
+      wrong: { 0: "Every customer pays within 30 days, so the credit terms do not set this one apart.", 2: "High sales raise revenue; the loss comes from the cost of serving it." },
+      why: "Customer profitability analysis sets revenue against the cost of serving each customer. Many small deliveries and a large discount raise those costs, so a big customer by sales can make a loss.",
+      rev: []
     }
   ],
   mtq: [

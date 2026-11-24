@@ -161,8 +161,12 @@
   function learnt(b) { let done = 0, all = 0; b.P.areas.forEach(a => a.parts.forEach(p => { all += p.outcomes.length; done += A.progress(p.storageKey).mastered.filter(id => p.outcomes.some(o => o.id === id)).length; })); return [done, all]; }
   function info(b) {
     const P = b.P, X = P.meta.exam, mocks = A.mocks().filter(m => !m.kind);
-    let done = 0, all = 0;
-    P.areas.forEach(a => a.parts.forEach(p => { all += p.outcomes.length; done += A.progress(p.storageKey).mastered.filter(id => p.outcomes.some(o => o.id === id)).length; }));
+    let done = 0, all = 0, kept = 0;
+    // (kept: learnt and then recalled right on a later day: its review box is past the first. A run of right answers
+    // straight after a lesson shows it was understood; only a recall days later shows it stayed. Rawson and Dunlosky
+    // 2011: an outcome is durable after relearning sessions, not after the first one)
+    const boxOf = R ? Object.fromEntries(R.boxes(id => id.startsWith(`acca-${A.PAPER}-`))) : {};
+    P.areas.forEach(a => a.parts.forEach(p => { all += p.outcomes.length; A.progress(p.storageKey).mastered.filter(id => p.outcomes.some(o => o.id === id)).forEach(id => { done++; if ((boxOf[`${p.storageKey}|${id}`] || 0) >= 2) kept++; }); }));
     // Ready to sit the exam: the whole syllabus learnt, the last three full mocks at READY % or more (a margin
     // chosen above the 50% pass mark; no standard exists), and no area under the pass mark in the last one
     const READY = 65;
@@ -171,6 +175,7 @@
     const checks = [
       [syllabusIn, `The whole syllabus is in the app (areas ${P.areas[0].letter} to ${P.areas[P.areas.length - 1].letter})`],
       [syllabusIn && done === all, `Every outcome learnt (${done}/${all})`],
+      [syllabusIn && kept === all, `Every outcome recalled again on a later day (${kept}/${all})`],
       [last3.length === 3 && last3.every(m => m.pct >= READY), `The last 3 full mock exams at ${READY}% or more`],
       [!!last && Object.values(last.area || {}).every(([g, mx]) => !mx || 100 * g / mx >= X.passMark), `No area under ${X.passMark}% in the last mock`]
     ];

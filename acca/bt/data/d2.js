@@ -244,6 +244,30 @@
       wrong: { 0: "Uniqueness is the idiographic view.", 1: "Neither approach claims this; the idiographic view sees gradual development, not change with each job.", 3: "Norms influence behaviour, but neither approach says they alone decide personality." },
       why: "The nomothetic approach treats personality as fixed traits that can be measured and compared, as in personality tests used in selection.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "d2a-17", o: "d2a", type: "mr", marks: 2, diff: 2,
+      stem: "The board of Larkspur Homes has worked together for twelve years. While approving a large land purchase, directors who had doubts kept quiet, the chair called one director's concerns 'disloyal', and everyone left believing the vote had been unanimous. The purchase later proved a costly mistake.\nWhich TWO steps would most help the board avoid this in future?",
+      options: [
+        "Asking a director to act as devil's advocate",
+        "More social events to build cohesion",
+        "Having the chair give his view first",
+        "Inviting outside experts to challenge plans",
+        "Shorter meetings to reach decisions faster"
+      ],
+      answer: [0, 3],
+      wrong: { 1: "More cohesion feeds groupthink rather than curing it.", 2: "A chair who speaks first steers the rest; the leader should speak last.", 4: "Rushing leaves even less room for doubts to be raised." },
+      why: "This is Janis's groupthink: agreement put before judgement. A devil's advocate and outside experts bring in challenge that the cohesive group suppresses.",
+      rev: []
+    },
+    {
+      id: "d2a-18", o: "d2a", type: "mc", marks: 2, diff: 2,
+      stem: "When recruiting for her sales team at Arden Paints, Hana was impressed by a candidate's polished presentation and confident manner. She assumed that he would also be organised, reliable and good with numbers, and did not check his references. Within months his reports were late and full of errors.\nWhich error of perception did Hana make?",
+      options: ["Projection", "Stereotyping", "Halo effect", "Selective perception"],
+      answer: 2,
+      wrong: { 0: "Projection is seeing one's own feelings in others.", 1: "Stereotyping judges a person by a group they belong to; Hana judged from one of his own traits.", 3: "Selective perception notices only what fits a view; Hana let one strong trait colour the rest." },
+      why: "The halo effect is letting one good trait, here a polished presentation, colour the whole view of a person.",
+      rev: []
     }
   ],
   mtq: [

@@ -1136,6 +1136,76 @@
       wrong: { 0: "Encryption scrambles data; it does not check who is logging in.", 1: "A firewall filters network traffic." },
       why: "Multi-factor authentication needs two or more proofs of identity, so a stolen password on its own is not enough.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "c7a-16", o: "c7a", type: "mc", marks: 1, diff: 2,
+      stem: "Pinto & Hale, a firm of accountants, wants its two developers to build a budgeting app for clients. They will use a cloud provider's development tools and run the app on the provider's systems, without buying, setting up or maintaining any servers or operating systems of their own.\nWhich cloud service model fits?",
+      options: ["Software as a service", "Infrastructure as a service", "Platform as a service"],
+      answer: 2,
+      wrong: { 0: "SaaS gives a ready-made application to use; the firm wants to build its own.", 1: "IaaS rents servers and storage, which the firm would still have to set up and run." },
+      why: "Platform as a service gives tools to build and run your own applications, with the provider managing the servers and operating systems underneath.",
+      rev: []
+    },
+    {
+      id: "c7b-16", o: "c7b", type: "mc", marks: 2, diff: 2,
+      stem: "Corley Insurance receives about 3,000 claim emails a week, each written freely by customers in their own words. It wants software that reads each email, works out what kind of claim it is and which team should handle it, and becomes more accurate as it sees more examples over time.\nWhich technology best fits this need?",
+      options: [
+        "Robotic process automation",
+        "A rule-based macro",
+        "Machine learning",
+        "A distributed ledger"
+      ],
+      answer: 2,
+      wrong: { 0: "RPA copies fixed steps on structured data and does not learn from examples.", 1: "A fixed macro cannot handle free text written in many different ways, and does not improve.", 3: "A distributed ledger records transactions; it does not read or sort text." },
+      why: "Machine learning learns patterns from data and improves with more examples; with natural language processing it can handle unstructured text such as emails.",
+      rev: []
+    },
+    {
+      id: "c7c-16", o: "c7c", type: "mc", marks: 2, diff: 3,
+      stem: "An audit team uses software to test all 280,000 sales transactions of Fenmore Retail. It flags 63 entries posted at 3am by a user who normally works days. The audit senior, Kwame, says the flags prove that a fraud took place, so the team needs no further work on sales.\nWhich statement about Kwame's view is correct?",
+      options: [
+        "He is right: flags in the whole population prove fraud",
+        "He is wrong: the 63 items are false alarms to ignore",
+        "He is right: testing everything removes audit risk",
+        "He is wrong: the flags show where to look, not why"
+      ],
+      answer: 3,
+      wrong: { 0: "Analytics finds unusual items; it cannot by itself prove intent or fraud.", 1: "Unusual items need following up; they cannot be dismissed without enquiry.", 2: "Whole-population testing does not remove audit risk or the need for scepticism." },
+      why: "Analytics points to where to look; the auditor must still investigate the exceptions and judge what they mean, with professional scepticism.",
+      rev: []
+    },
+    {
+      id: "c7d-16", o: "c7d", type: "mc", marks: 2, diff: 2,
+      stem: "Harlow Grain and a chain of bakeries record every delivery on a blockchain that only the two companies and their bank may join. When the bakery's warehouse scans a delivery as received, payment for it is released from the bakery's account at once, with no invoice approval by staff.\nWhat releases the payment?",
+      options: ["Proof of work", "A public blockchain", "A consensus mechanism", "A smart contract"],
+      answer: 3,
+      wrong: { 0: "Proof of work is a way of agreeing that blocks are valid; it does not pay anyone.", 1: "Only approved parties may join, so the blockchain is permissioned, not public.", 2: "Consensus confirms new blocks; it does not carry out the payment terms." },
+      why: "A smart contract is a program on the blockchain that carries out an agreement automatically when set conditions are met, such as paying when a delivery is recorded.",
+      rev: []
+    },
+    {
+      id: "c7e-16", o: "c7e", type: "mc", marks: 2, diff: 2,
+      stem: "On the busiest day of its winter sale, the website of Tilbury Outdoor slows and then stops responding. Its IT team finds that thousands of computers around the world, most of them hijacked home devices, are all sending requests to the site at the same time. No data has been taken or changed.\nWhich type of attack is this?",
+      options: ["Ransomware", "Spear phishing", "A DDoS attack", "Spyware"],
+      answer: 2,
+      wrong: { 0: "Ransomware encrypts files and demands payment; nothing has been locked here.", 1: "Spear phishing is a targeted message to trick a person, not a flood of traffic.", 3: "Spyware secretly gathers information, and no data has been taken." },
+      why: "A denial of service attack floods a system so genuine users cannot reach it; when the traffic comes from many hijacked computers (a botnet) it is distributed (DDoS).",
+      rev: []
+    },
+    {
+      id: "c7e-17", o: "c7e", type: "mr", marks: 2, diff: 2,
+      stem: "Brindle Dental's patient files were encrypted by ransomware that arrived when a receptionist opened an attachment to an email claiming to be from a supplier. The practice's only back-up was on a drive connected to the same network, and it was encrypted too. The practice manager asks how to reduce the harm of a repeat attack.\nWhich TWO measures would help most?",
+      options: [
+        "More server capacity for heavy traffic",
+        "Training staff to spot suspect attachments",
+        "A larger back-up drive on the network",
+        "Paying any future ransom at once",
+        "Back-ups kept offline, off the network"
+      ],
+      answer: [1, 4],
+      wrong: { 0: "Extra capacity answers a denial of service attack, not ransomware.", 2: "A drive on the same network would be encrypted again, whatever its size.", 3: "Paying gives no assurance the files return and invites further attacks." },
+      why: "Training cuts the chance that staff open the malware, and offline back-ups out of the attackers' reach are the main route to recovery from ransomware.",
+      rev: []
     }
   ],
   mtq: [
