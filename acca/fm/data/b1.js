@@ -11,7 +11,7 @@
         { h: "The budget balance", t: "When spending exceeds tax revenue the government runs a **budget deficit** and must borrow, for example by issuing bonds. A surplus lets it repay debt." },
         { h: "Monetary policy", t: "**Monetary policy** works on the money supply and the price of money. Central banks set a **policy interest rate**, buy or sell government securities (open market operations) and may buy bonds on a large scale (quantitative easing)." },
         { h: "Interest rates", t: "Higher interest rates make borrowing dearer and saving more attractive, so spending and investment fall and inflation eases. Lower rates do the opposite. Many central banks target an inflation rate." },
-        { h: "Exchange rate policy", t: "A currency may **float** (set by supply and demand), be **fixed** to another currency, or be **managed** within a band. A weaker currency makes exports cheaper abroad and imports dearer at home." },
+        { h: "Exchange rate policy", t: "A currency may **float** (set by supply and demand), be **fixed** to another currency, or be **managed** within a band. To stop a currency falling through its band, the central bank **buys its own currency** with its foreign currency reserves (or raises interest rates); to stop it rising, it sells. A weaker currency makes exports cheaper abroad and imports dearer at home." },
         { h: "Targets can clash", t: "Pushing unemployment down can raise wage and price inflation; raising interest rates to curb inflation can slow growth and strengthen the currency, hurting exporters." },
         { h: "Real and nominal", t: "The **Fisher formula** links them: (1 + nominal rate) = (1 + real rate) x (1 + inflation). A nominal rate of 6% with inflation of 4% is a real rate of about 1.9%, not exactly 2%." }
       ],
@@ -142,7 +142,7 @@
       example: {
         scenario: "Carrowby Co is appraising a factory in a development zone at a discount rate of 10%. Without help the project has an NPV of -$180,000. The government offers a grant of $250,000, paid one year after the start, provided 60 jobs are kept for five years.",
         steps: [
-          "Present value of the grant = $250,000 x 0.909 (the 10%, one-year factor) = $227,250.",
+          "Present value of the grant = $250,000 x 0.909 (the 10%, year 1 factor from the present value tables) = $227,250.",
           "NPV with the grant = -$180,000 + $227,250 = $47,250.",
           "The grant turns a negative NPV positive, so it changes the decision.",
           "Check the condition: if Carrowby may cut jobs within five years, it risks repaying the grant, which would make the NPV negative again."
@@ -338,17 +338,17 @@
       rev: []
     },
     {
-      id: "b1a-14", o: "b1a", type: "mc", marks: 2, diff: 1,
-      stem: "Which of the following is NOT a tool of monetary policy?",
+      id: "b1a-14", o: "b1a", type: "mc", marks: 2, diff: 2,
+      stem: "The central bank of Morvany keeps its currency within a band against the currencies of its main trading partners. The currency is falling towards the bottom of the band. What is the central bank most likely to do?",
       options: [
-        "Changing the central bank's policy interest rate",
-        "Buying and selling government securities",
-        "Changing the rate of corporation tax",
-        "Setting the reserves banks must hold"
+        "Sell its own currency in exchange for foreign currency",
+        "Buy its own currency using its foreign currency reserves",
+        "Cut its policy interest rate",
+        "Buy government bonds from the banks"
       ],
-      answer: 2,
-      wrong: { 0: "The policy rate is the main monetary tool of most central banks.", 1: "Open market operations in government securities are monetary policy.", 3: "Reserve requirements limit how much banks can lend: a monetary tool." },
-      why: "Corporation tax is a tax, so changing it is fiscal policy, decided by the government. The other three are run by the central bank to influence money and credit.",
+      answer: 1,
+      wrong: { 0: "Selling its own currency adds to the supply of it and pushes it down further: the action to stop it rising above the band.", 2: "A rate cut makes deposits in the currency less attractive, so it would weaken further.", 3: "Buying bonds adds money to the banking system and tends to lower interest rates, which weakens the currency." },
+      why: "Under a managed rate the central bank buys its own currency with its reserves when it nears the floor of the band. The extra demand holds the price up; raising interest rates would help in the same direction.",
       rev: []
     },
     {
@@ -591,12 +591,12 @@
     },
     {
       id: "b1c-03", o: "b1c", type: "num", marks: 2, diff: 2,
-      stem: "Tamberley Co is appraising a project at a cost of capital of 10%. Without help, its NPV is -$180,000. The government offers a grant of $250,000, to be received one year after the project starts. What is the project's NPV with the grant? Give your answer to the nearest $.",
-      answer: { value: 47250, dp: 0, unit: "$" },
+      stem: "Tamberley Co is appraising a project at a cost of capital of 10%. Without help, its NPV is -$140,000. The government offers a grant of $200,000, to be received two years after the project starts. Using the 10% discount factor for year 2 from the present value tables (0.826), what is the project's NPV with the grant? Give your answer to the nearest $.",
+      answer: { value: 25200, dp: 0, unit: "$" },
       steps: [
-        "10%, one-year discount factor = 0.909.",
-        "Present value of the grant = $250,000 x 0.909 = $227,250.",
-        "NPV = -$180,000 + $227,250 = $47,250."
+        "10% discount factor for year 2 = 0.826.",
+        "Present value of the grant = $200,000 x 0.826 = $165,200.",
+        "NPV = -$140,000 + $165,200 = $25,200."
       ],
       why: "Government help is a cash flow of the project and is discounted like any other. Here the grant turns the NPV positive, so it changes the decision.",
       rev: []
@@ -656,11 +656,11 @@
     },
     {
       id: "b1c-08", o: "b1c", type: "mc", marks: 2, diff: 2,
-      stem: "Consider these two statements. (1) Governance rules requiring independent non-executive directors add cost, but can make investors more willing to provide finance. (2) Government grants are normally given without any conditions. Which is correct?",
+      stem: "Consider these two statements. (1) A competition authority can fine companies that agree with their rivals to fix prices. (2) Government grants are normally given without any conditions. Which is correct?",
       options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
       answer: 0,
-      wrong: { 1: "Statement 2 is wrong: grants usually require jobs, a location or spending to be kept for a period.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: stronger oversight reduces investors' agency risk." },
-      why: "Independent oversight reduces the risk that managers act against shareholders, which can lower the cost of capital. Grants usually carry conditions, and breaking them can mean repaying the money.",
+      wrong: { 1: "Statement 2 is wrong: grants usually require jobs, a location or spending to be kept for a period.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: price fixing is an anti-competitive agreement, which competition law punishes with fines." },
+      why: "Price fixing between rivals is an anti-competitive agreement, and authorities can fine the companies involved. Grants usually carry conditions, and breaking them can mean repaying the money.",
       rev: []
     },
     {
@@ -818,11 +818,11 @@
             "The carbon tax is an example of fiscal policy used for a green aim.",
             "The rate rise is likely to raise demand for Corvane's appliances at home.",
             "Fixing the rate on its loan now would protect Corvane from the expected rise.",
-            "A stronger home currency makes Corvane's exports cheaper for Daralian buyers."
+            "At today's loan rate of 5.5% and inflation of 6%, the real cost of Corvane's loan is negative."
           ],
           cols: ["True", "False"],
-          answer: [0, 1, 0, 1],
-          why: "A carbon tax is a tax, a fiscal tool, used for an environmental aim. Higher rates cut demand for goods often bought on credit. A fixed rate locks in today's cost. A stronger currency makes exports dearer abroad.",
+          answer: [0, 1, 0, 0],
+          why: "A carbon tax is a tax, a fiscal tool, used for an environmental aim. Higher rates cut demand for goods often bought on credit. A fixed rate locks in today's cost. By the Fisher formula, 1.055 ÷ 1.06 = 0.9953, a real rate of about -0.47%.",
           rev: []
         }
       ],

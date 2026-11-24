@@ -102,31 +102,31 @@
     // g4a: matching, smoothing, asset and liability management, forward rate agreements
     {
       id: "g4a-01", o: "g4a", type: "num", marks: 2, diff: 1,
-      stem: "Prestova Co will borrow $8 million in four months for six months and has bought a 4-10 FRA at 4.60%. When the loan starts, the reference rate is 5.50%. How much will the bank pay Prestova under the FRA? Ignore the timing of the settlement. Give your answer to the nearest $.",
-      answer: { value: 36000, dp: 0, unit: "$" },
+      stem: "Prestova Co will borrow $6 million in three months for nine months and has bought a 3-12 FRA at 3.80%. When the loan starts, the reference rate is 4.40%. How much will the bank pay Prestova under the FRA? Ignore the timing of the settlement. Give your answer to the nearest $.",
+      answer: { value: 27000, dp: 0, unit: "$" },
       steps: [
-        "Difference = 5.50% - 4.60% = 0.90%.",
-        "Settlement = 0.90% x $8,000,000 x 6/12 = $36,000, paid by the bank."
+        "Difference = 4.40% - 3.80% = 0.60%.",
+        "Settlement = 0.60% x $6,000,000 x 9/12 = $27,000, paid by the bank."
       ],
-      why: "With the reference rate above the FRA rate, the bank pays the difference on the notional amount for the six-month period.",
+      why: "With the reference rate above the FRA rate, the bank pays the difference on the notional amount for the nine-month period.",
       rev: []
     },
     {
       id: "g4a-02", o: "g4a", type: "mc", marks: 2, diff: 2,
-      stem: "Kirvane Co will borrow at the reference rate plus 1.2% and has bought an FRA at 4.60%. When the loan starts, the reference rate is 5.50%. What is Kirvane's effective annual borrowing rate?",
-      options: ["6.70%", "5.80%", "4.60%", "5.50%"],
+      stem: "Kirvane Co will borrow at the reference rate plus 0.9% and has bought an FRA at 5.25%. When the loan starts, the reference rate is 4.70%. What is Kirvane's effective annual borrowing rate?",
+      options: ["5.60%", "6.15%", "5.25%", "4.70%"],
       answer: 1,
-      wrong: { 0: "This is the loan rate before the FRA settlement is set off.", 2: "This is the FRA rate alone, leaving out the 1.2% margin.", 3: "This is the reference rate, which the FRA hedges away." },
-      why: "The FRA fixes the reference rate at 4.60%; the margin of 1.2% stays, so the effective rate is 5.80%.",
+      wrong: { 0: "This is the loan rate before the FRA settlement is set off.", 2: "This is the FRA rate alone, leaving out the 0.9% margin.", 3: "This is the reference rate, which the FRA hedges away." },
+      why: "The FRA fixes the reference rate at 5.25%: Kirvane pays the bank the 0.55% shortfall. The margin of 0.9% stays, so the effective rate is 6.15%.",
       rev: []
     },
     {
       id: "g4a-03", o: "g4a", type: "num", marks: 2, diff: 2,
-      stem: "Hexovar Co will borrow $8 million in four months for six months and has bought a 4-10 FRA at 4.60%. When the loan starts, the reference rate is 3.90%. How much must Hexovar pay the bank under the FRA? Ignore the timing of the settlement. Give your answer to the nearest $.",
-      answer: { value: 28000, dp: 0, unit: "$" },
+      stem: "Hexovar Co will borrow $10 million in two months for three months and has bought a 2-5 FRA at 4.20%. When the loan starts, the reference rate is 3.65%. How much must Hexovar pay the bank under the FRA? Ignore the timing of the settlement. Give your answer to the nearest $.",
+      answer: { value: 13750, dp: 0, unit: "$" },
       steps: [
-        "Difference = 4.60% - 3.90% = 0.70%.",
-        "Settlement = 0.70% x $8,000,000 x 6/12 = $28,000, paid by Hexovar."
+        "Difference = 4.20% - 3.65% = 0.55%.",
+        "Settlement = 0.55% x $10,000,000 x 3/12 = $13,750, paid by Hexovar."
       ],
       why: "With the reference rate below the FRA rate, the borrower pays the bank, giving up the benefit of the fall: its rate stays fixed.",
       rev: []
@@ -403,8 +403,8 @@
         "Enter a swap to pay fixed and receive floating"
       ],
       answer: 0,
-      wrong: { 1: "A cap protects floating-rate borrowers against rises; Alder's rate is fixed.", 2: "Selling futures gains when rates rise, the opposite of what she expects.", 3: "Paying fixed would leave Alder with a fixed cost, gaining nothing from falls." },
-      why: "Receiving fixed covers the 7% on the debt, leaving Alder paying floating, which falls if rates fall.",
+      wrong: { 1: "A cap protects floating-rate borrowers against rises; Aldervane's rate is fixed.", 2: "Selling futures gains when rates rise, the opposite of what she expects.", 3: "Paying fixed would leave Aldervane with a fixed cost, gaining nothing from falls." },
+      why: "Receiving fixed covers the 7% on the debt, leaving Aldervane paying floating, which falls if rates fall.",
       rev: []
     },
     {
@@ -477,28 +477,25 @@
       items: [
         {
           id: "mtq-g4-01-1", type: "mc", marks: 2, diff: 1,
-          stem: "Which FRA and rate should Bethan use to fix Gorvessa's borrowing?",
-          options: ["6-12 at 5.10%", "6-12 at 4.80%", "6-9 at 4.95%", "9-12 at 5.25%"],
+          stem: "Gorvessa also expects to place $4 million of surplus cash on deposit from month 6 to month 9. Which FRA and rate would fix the rate on this deposit?",
+          options: ["6-9 at 4.65%", "6-9 at 4.95%", "6-12 at 4.80%", "9-12 at 4.95%"],
           answer: 0,
-          wrong: { 1: "4.80% is the rate for a depositor, not a borrower.", 2: "A 6-9 FRA covers only three months of the six-month loan.", 3: "A 9-12 FRA starts too late and covers only three months." },
-          why: "The loan runs from month 6 to month 12, so a 6-12 FRA, and a borrower fixes at the higher rate of the quote.",
+          wrong: { 1: "4.95% is the rate for a borrower; a depositor fixes at the lower rate.", 2: "A 6-12 FRA covers six months, but the deposit lasts three.", 3: "A 9-12 FRA starts in month 9, after the deposit has begun." },
+          why: "The deposit runs from month 6 to month 9, so a 6-9 FRA, and a depositor fixes at the lower rate of the quote.",
           rev: []
         },
         {
-          id: "mtq-g4-01-2", type: "num", marks: 2, diff: 2,
-          stem: "Bethan takes the FRA. When the loan starts, the reference rate is 4.20%. How much will Gorvessa pay or receive under the FRA? Ignore the timing of the settlement. Give your answer as a positive number to the nearest $.",
-          answer: { value: 67500, dp: 0, unit: "$" },
-          steps: [
-            "FRA rate for a borrower = 5.10%.",
-            "Difference = 5.10% - 4.20% = 0.90%; the rate is below the FRA rate, so Gorvessa pays.",
-            "Settlement = 0.90% x $15,000,000 x 6/12 = $67,500."
-          ],
-          why: "When the reference rate is below the FRA rate, the borrower pays the bank the difference on the notional amount.",
+          id: "mtq-g4-01-2", type: "mc", marks: 2, diff: 2,
+          stem: "Bethan fixes the loan's reference rate with a 6-12 FRA at 5.10%. When the loan starts, the reference rate is 4.20%. What is the FRA settlement? Ignore the timing of the settlement.",
+          options: ["Gorvessa pays the bank $67,500", "The bank pays Gorvessa $67,500", "Gorvessa pays the bank $135,000", "Gorvessa pays the bank $33,750"],
+          answer: 0,
+          wrong: { 1: "The reference rate is below the FRA rate, so the borrower pays the bank, not the other way round.", 2: "This uses the full year instead of the six-month period of the loan.", 3: "This uses three months instead of the six-month period of the loan." },
+          why: "Difference = 5.10% - 4.20% = 0.90%; 0.90% x $15,000,000 x 6/12 = $67,500. Below the FRA rate, the borrower pays the bank the difference.",
           rev: []
         },
         {
           id: "mtq-g4-01-3", type: "num", marks: 2, diff: 2,
-          stem: "With the FRA in place, what is Gorvessa's total interest cost for the six months, whatever the reference rate turns out to be? Give your answer to the nearest $.",
+          stem: "Bethan fixes the loan's reference rate with a 6-12 FRA at 5.10%. With the FRA in place, what is Gorvessa's total interest cost for the six months, whatever the reference rate turns out to be? Give your answer to the nearest $.",
           answer: { value: 495000, dp: 0, unit: "$" },
           steps: [
             "Effective rate = 5.10% + 1.5% = 6.60%.",

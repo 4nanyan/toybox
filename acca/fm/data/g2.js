@@ -478,11 +478,11 @@
     },
     {
       id: "g2b-13", o: "g2b", type: "num", marks: 2, diff: 2,
-      stem: "The spot rate is 6.0000 pesos = $1. One-year interest rates are 9% in pesos and 4% in dollars. Using interest rate parity, what is the one-year forward rate? Give your answer in pesos per $1 to four decimal places.",
-      answer: { value: 6.2885, dp: 4, unit: "pesos per $1" },
+      stem: "The spot rate is 7.2000 pesos = $1. One-year interest rates are 10% in pesos and 3.5% in dollars. Using interest rate parity, what is the one-year forward rate? Give your answer in pesos per $1 to four decimal places.",
+      answer: { value: 7.6522, dp: 4, unit: "pesos per $1" },
       steps: [
-        "F0 = 6.0000 x 1.09 ÷ 1.04 = 6.288462.",
-        "F0 = 6.2885 pesos = $1."
+        "F0 = 7.2000 x 1.10 ÷ 1.035 = 7.652174.",
+        "F0 = 7.6522 pesos = $1."
       ],
       why: "The peso has the higher interest rate, so more pesos are given per $1 forward: the peso trades at a forward discount.",
       rev: []
@@ -713,19 +713,19 @@
         {
           id: "mtq-g2-01-2", type: "mc", marks: 2, diff: 2,
           stem: "Using interest rate parity, what is the one-year forward rate?",
-          options: ["4.8131 dinars = $1", "5.1942 dinars = $1", "5.2000 dinars = $1", "5.1961 dinars = $1"],
+          options: ["4.8131 dinars = $1", "5.1942 dinars = $1", "5.2000 dinars = $1", "5.3500 dinars = $1"],
           answer: 1,
-          wrong: { 0: "This puts the dollar rate on top of the ratio.", 2: "This adds the 4% difference to spot instead of using the ratio.", 3: "This is the PPP forecast, which uses inflation, not interest rates." },
+          wrong: { 0: "This puts the dollar rate on top of the ratio.", 2: "This adds the 4% difference to spot instead of using the ratio.", 3: "This applies the dinar interest rate only, ignoring the dollar rate." },
           why: "F0 = 5.0000 x 1.07 ÷ 1.03 = 5.1942 dinars per $1.",
           rev: []
         },
         {
           id: "mtq-g2-01-3", type: "num", marks: 2, diff: 3,
-          stem: "The project is expected to generate 2,600,000 dinars in year 2. Using purchasing power parity to forecast the rate, what is this cash flow in dollars? Give your answer to the nearest $.",
-          answer: { value: 481495, dp: 0, unit: "$" },
+          stem: "Ines also tests a higher-inflation case: dinar inflation of 8% a year from now on, with dollar inflation still 2% and spot still 5.0000 dinars = $1. The project is expected to generate 2,600,000 dinars in year 2. Using purchasing power parity to forecast the rate in this case, what is this cash flow in dollars? Give your answer to the nearest $.",
+          answer: { value: 463827, dp: 0, unit: "$" },
           steps: [
-            "Year 2 rate = 5.0000 x (1.06 ÷ 1.02)^2 = 5.399846 dinars per $1.",
-            "Dollar cash flow = 2,600,000 ÷ 5.399846 = $481,495."
+            "Year 2 rate = 5.0000 x (1.08 ÷ 1.02)^2 = 5.605536 dinars per $1.",
+            "Dollar cash flow = 2,600,000 ÷ 5.605536 = $463,827."
           ],
           why: "Apply the inflation ratio once a year to forecast the year 2 rate, then divide the dinar flow by it.",
           rev: []
@@ -737,11 +737,11 @@
             "The dinar has the higher nominal interest rate.",
             "The dinar trades at a forward discount to the dollar.",
             "Four-way equivalence expects the dinar to strengthen.",
-            "If four-way equivalence held exactly, the forward rate would equal the PPP forecast."
+            "Four-way equivalence treats the forward rate as an unbiased predictor of the future spot rate."
           ],
           cols: ["True", "False"],
           answer: [0, 0, 1, 0],
-          why: "The dinar rate is 7% against 3%. More dinars per $1 forward is a dinar discount. The higher-inflation dinar is expected to weaken. With exact equivalence, forward equals expected spot.",
+          why: "The dinar rate is 7% against 3%. More dinars per $1 forward is a dinar discount. The higher-inflation dinar is expected to weaken. Four-way equivalence sets the forward rate equal to the expected future spot rate.",
           rev: []
         },
         {

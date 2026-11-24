@@ -116,7 +116,7 @@
         { h: "Stock market: primary role", t: "A **stock market** lets companies raise equity by selling new shares: an **initial public offering** (IPO) or **placing** when coming to market, and later **rights issues** to existing shareholders." },
         { h: "Stock market: secondary role", t: "It also lets investors **trade** existing shares. Trading gives **liquidity** and a **market price**, a public measure of the company's value." },
         { h: "Listing: benefits", t: "A listing gives access to a wide pool of equity finance, makes shares easier to sell and value, lets founders realise their investment and raises the company's profile." },
-        { h: "Listing: drawbacks", t: "Costs of joining and staying listed, more **disclosure** and regulation, pressure for short-term results, and greater exposure to **takeover** as shares can be bought on the market." },
+        { h: "Listing: drawbacks", t: "Costs of joining and staying listed, more **disclosure** and regulation, pressure for short-term results, and greater exposure to **takeover** as shares can be bought on the market. New shares sold to outsiders also **dilute** the founders' share of the votes: their shares ÷ total shares after the issue." },
         { h: "Junior markets", t: "Many exchanges run a **second-tier market** with lighter rules and lower costs for smaller, growing companies." },
         { h: "Corporate bond market", t: "Companies issue **corporate bonds**: tradeable debt securities that pay interest (the **coupon**) and repay the nominal value at **redemption**. They may be secured on assets and are often given a **credit rating**." },
         { h: "Bond prices and yields", t: "A bond's market value is the present value of its interest and redemption at investors' required yield. When market rates **rise**, prices of existing fixed-coupon bonds **fall**. Interest yield = coupon ÷ market price." }
@@ -227,7 +227,7 @@
         { h: "Peer-to-peer lending", t: "**Peer-to-peer (P2P) lending** platforms match lenders directly with personal or business borrowers online. Lenders' money is usually **not covered** by deposit protection schemes." },
         { h: "Crowdfunding", t: "**Crowdfunding** raises small sums from many people online: **reward** (a product or perk), **equity** (shares in the business) or **debt** (a loan repaid with interest)." },
         { h: "Payments", t: "Mobile wallets, instant payment systems and **open banking** (customers sharing their bank data with other providers through secure links) make payments faster and cheaper, including across borders." },
-        { h: "Distributed ledgers", t: "A **blockchain** is a shared record kept on many computers that is very hard to alter. **Smart contracts** run automatically when set conditions are met, for example in trade finance." },
+        { h: "Distributed ledgers", t: "A **blockchain** is a shared record kept on many computers that is very hard to alter. **Smart contracts** run automatically when set conditions are met, for example in trade finance. A fault in the code runs just as automatically, and payments recorded on a blockchain are hard to reverse." },
         { h: "Cryptocurrencies", t: "**Cryptocurrencies** are digital assets recorded on a blockchain. Their prices are highly **volatile**, so a business that holds them takes on large risk." },
         { h: "Effects on markets", t: "Fintech **disintermediates** banks, increases competition, lowers costs and speeds decisions (AI credit scoring, robo-advisers). It also brings **cyber risk**, platform failure and gaps in regulation." }
       ],
@@ -914,14 +914,14 @@
     },
     {
       id: "b2d-06", o: "b2d", type: "num", marks: 2, diff: 2,
-      stem: "An investor bought shares in Caldrebrook Co at $3.20 each. Over the next year she received a dividend of $0.16 a share, and at the end of the year the share price was $3.48. What was her total return for the year? Give your answer as a percentage to two decimal places.",
-      answer: { value: 13.75, dp: 2, unit: "%" },
+      stem: "An investor bought shares in Caldrebrook Co at $4.50 each. Over the next year she received a dividend of $0.20 a share, and at the end of the year the share price was $4.32. What was her total return for the year? Give your answer as a percentage to two decimal places.",
+      answer: { value: 0.44, dp: 2, unit: "%" },
       steps: [
-        "Capital gain = $3.48 - $3.20 = $0.28.",
-        "Total return = $0.16 + $0.28 = $0.44.",
-        "As a percentage = $0.44 ÷ $3.20 x 100 = 13.75%."
+        "Capital loss = $4.32 - $4.50 = -$0.18.",
+        "Total return = $0.20 - $0.18 = $0.02.",
+        "As a percentage = $0.02 ÷ $4.50 x 100 = 0.444%, which is 0.44%."
       ],
-      why: "A shareholder's return is the dividend plus the change in share price, measured against the price at the start: total shareholder return.",
+      why: "A shareholder's return is the dividend plus the change in share price, measured against the price at the start: total shareholder return. A fall in price is a capital loss that offsets the dividend.",
       rev: []
     },
     {
@@ -1164,11 +1164,16 @@
     },
     {
       id: "b2e-11", o: "b2e", type: "mc", marks: 2, diff: 1,
-      stem: "An agreement written in computer code on a blockchain, which makes a payment automatically once set conditions are met, is called a ________. Which words correctly complete this sentence?",
-      options: ["robo-adviser", "smart contract", "digital wallet", "crypto token"],
-      answer: 1,
-      wrong: { 0: "A robo-adviser gives automated investment advice.", 2: "A digital wallet stores payment details or digital assets.", 3: "A token is a digital asset; it does not by itself carry out an agreement." },
-      why: "A smart contract runs its own terms: for example, paying a supplier once a shipment is recorded as delivered, without either party acting.",
+      stem: "Dannet Co plans to settle its suppliers' invoices through smart contracts on a blockchain. Which of the following is a risk it takes on?",
+      options: [
+        "A fault in the code may make payments that are hard to reverse",
+        "Each payment must first be approved by the central bank",
+        "A supplier can rewrite the terms alone after the contract has run",
+        "Payments will take longer to arrive than by cheque"
+      ],
+      answer: 0,
+      wrong: { 1: "Smart contracts run on the network without approval from a central bank.", 2: "A blockchain record is very hard to alter, and no single party can change it alone.", 3: "Automatic payment is faster than posting and clearing a cheque." },
+      why: "A smart contract carries out its coded terms automatically. If the code is wrong it pays wrongly just as automatically, and a payment recorded on a blockchain is hard to undo.",
       rev: []
     },
     {
@@ -1218,7 +1223,7 @@
   mtq: [
     {
       id: "mtq-b2-01", area: "b", o: ["b2a", "b2b", "b2c", "b2d", "b2e"],
-      scenario: "Pellerin Co is a private company that makes outdoor furniture. Its board is considering its finance for the next few years. Each spring it needs about $3m for four months to build up stock. It also plans a new factory costing $60m, expected to last 25 years. The finance director has three ideas: a stock market listing with an issue of new shares; a ten-year bond with a coupon of 5%, which advisers expect to trade at $95 per $100 nominal; and, for the spring stock, either a bank facility or a peer-to-peer platform. The founders, who own 80% of the shares, are worried about losing control.",
+      scenario: "Pellerin Co is a private company that makes outdoor furniture. Its board is considering its finance for the next few years. Each spring it needs about $3m for four months to build up stock. It also plans a new factory costing $60m, expected to last 25 years. The finance director has three ideas: a stock market listing with an issue of new shares; a ten-year bond with a coupon of 5%, which advisers expect to trade at $95 per $100 nominal; and, for the spring stock, either a bank facility or a peer-to-peer platform. The founders own 8 million of Pellerin's 10 million shares and are worried about losing control; the listing would issue 7 million new shares to outside investors.",
       items: [
         {
           id: "mtq-b2-01-1", type: "match", marks: 2, diff: 1,
@@ -1233,18 +1238,14 @@
           rev: []
         },
         {
-          id: "mtq-b2-01-2", type: "mr", marks: 2, diff: 2,
-          stem: "Which TWO of the following are drawbacks for Pellerin's founders of a stock market listing?",
-          options: [
-            "Listing costs and continuing disclosure duties",
-            "Shares that are harder to sell",
-            "Less access to equity in future",
-            "A greater risk of a takeover if they sell down",
-            "Losing limited liability"
+          id: "mtq-b2-01-2", type: "num", marks: 2, diff: 2,
+          stem: "If the listing goes ahead and the founders buy none of the new shares, what percentage of Pellerin's shares will they own afterwards? Give your answer as a percentage to two decimal places.",
+          answer: { value: 47.06, dp: 2, unit: "%" },
+          steps: [
+            "Shares after the issue = 10 million + 7 million = 17 million.",
+            "Founders' holding = 8 million ÷ 17 million x 100 = 47.059%, which is 47.06%."
           ],
-          answer: [0, 3],
-          wrong: { 1: "A listing makes shares easier to sell.", 2: "A listing widens access to equity.", 4: "Listed companies keep limited liability." },
-          why: "A listing brings fees and disclosure, and once shares trade freely a bidder can buy a stake, which matters to founders worried about control.",
+          why: "New shares sold to outsiders dilute existing holders. The founders fall from 80% to below half of the votes, so they lose control of general meetings.",
           rev: []
         },
         {
@@ -1274,16 +1275,16 @@
         },
         {
           id: "mtq-b2-01-5", type: "mc", marks: 2, diff: 2,
-          stem: "Which statement about using a peer-to-peer platform, rather than a bank, for the spring stock is correct?",
+          stem: "If Pellerin borrows the spring stock money through a peer-to-peer platform, who usually bears the loss if Pellerin fails to repay?",
           options: [
-            "It is an example of disintermediation",
-            "The platform takes deposits and lends them, like a bank",
-            "Pellerin's founders would have to give up shares",
-            "The lenders' money is covered by deposit protection"
+            "The lenders who funded the loan through the platform",
+            "The platform, out of its own capital",
+            "The national deposit protection scheme",
+            "Pellerin's founders, from their own assets"
           ],
           answer: 0,
-          wrong: { 1: "The platform matches lenders and borrowers; it does not take deposits and lend them as a bank does.", 2: "P2P lending is debt, so no shares are given up.", 3: "P2P lenders are usually not covered by deposit protection." },
-          why: "Borrowing from lenders through an online platform bypasses the bank as intermediary: disintermediation, one of the main effects of fintech.",
+          wrong: { 1: "The platform matches lenders and borrowers; it does not lend its own money, so the loan is not on its books.", 2: "Deposit protection covers bank deposits; money lent through P2P platforms is usually not covered.", 3: "Pellerin is a company, so its founders have limited liability unless they give personal guarantees." },
+          why: "A P2P platform lends the lenders' own money directly to the borrower, so the lenders, not the platform or a bank, bear the credit risk.",
           rev: []
         }
       ],

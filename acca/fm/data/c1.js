@@ -30,13 +30,13 @@
         { t: "Current liabilities", d: "Amounts due for payment within a year, such as trade payables, accruals and a bank overdraft." }
       ],
       example: {
-        scenario: "Brellmoor Co holds inventory of $310,000, trade receivables of $260,000 and cash of $40,000. It owes trade payables of $220,000 and has an overdraft of $90,000. A bank loan of $500,000 is repayable in four years.",
+        scenario: "Brelloxa Co holds inventory of $310,000, trade receivables of $260,000 and cash of $40,000. It owes trade payables of $220,000 and has an overdraft of $90,000. A bank loan of $500,000 is repayable in four years.",
         steps: [
           "Current assets = $310,000 + $260,000 + $40,000 = $610,000 (gross working capital).",
           "Current liabilities = $220,000 + $90,000 = $310,000. The loan is due in four years, so it is not current.",
           "Net working capital = $610,000 - $310,000 = $300,000."
         ],
-        answer: "Brellmoor's net working capital is $300,000; the four-year loan is long-term finance, not part of it."
+        answer: "Brelloxa's net working capital is $300,000; the four-year loan is long-term finance, not part of it."
       },
       traps: [
         { wrong: "The overdraft is long-term finance because it is renewed every year.", right: "It is repayable on demand, so it is a current liability." },
@@ -76,7 +76,7 @@
         { t: "Shortage costs", d: "The costs of holding too little working capital, such as lost sales, lost discounts and emergency borrowing." }
       ],
       example: {
-        scenario: "Pellacott Co keeps a cash balance of $800,000 earning 1% a year, while it pays 7% on an overdraft of $600,000 that it could repay. Its finance director wants to use $600,000 of the cash to repay the overdraft.",
+        scenario: "Pellazio Co keeps a cash balance of $800,000 earning 1% a year, while it pays 7% on an overdraft of $600,000 that it could repay. Its finance director wants to use $600,000 of the cash to repay the overdraft.",
         steps: [
           "Interest lost on the cash used = $600,000 x 1% = $6,000 a year.",
           "Interest saved on the overdraft = $600,000 x 7% = $42,000 a year.",
@@ -123,7 +123,7 @@
         { t: "Insolvency", d: "Being unable to pay debts as they fall due." }
       ],
       example: {
-        scenario: "Thorncastle Co has annual revenue of $14.6m, all on credit. Its customers take 50 days to pay on average. A new credit controller expects to bring this down to 40 days. Thorncastle's overdraft costs 9% a year.",
+        scenario: "Thornavex Co has annual revenue of $14.6m, all on credit. Its customers take 50 days to pay on average. A new credit controller expects to bring this down to 40 days. Thornavex's overdraft costs 9% a year.",
         steps: [
           "Receivables now = $14.6m x 50 ÷ 365 = $2,000,000.",
           "Receivables at 40 days = $14.6m x 40 ÷ 365 = $1,600,000.",
@@ -163,8 +163,8 @@
     },
     {
       id: "c1a-02", o: "c1a", type: "num", marks: 2, diff: 1,
-      stem: "The figures below come from the statement of financial position of Quillbrook Co. What is Quillbrook's net working capital? Give your answer to the nearest $.",
-      table: { caption: "Quillbrook Co: extracts", head: ["Item", "$"], rows: [["Inventory", "185,000"], ["Trade receivables", "142,000"], ["Cash at bank", "23,000"], ["Trade payables", "116,000"], ["Accruals", "14,000"], ["Bank loan repayable in 20X9 (five years away)", "250,000"]] },
+      stem: "The figures below come from the statement of financial position of Quilvaro Co. What is Quilvaro's net working capital? Give your answer to the nearest $.",
+      table: { caption: "Quilvaro Co: extracts", head: ["Item", "$"], rows: [["Inventory", "185,000"], ["Trade receivables", "142,000"], ["Cash at bank", "23,000"], ["Trade payables", "116,000"], ["Accruals", "14,000"], ["Bank loan repayable in 20X9 (five years away)", "250,000"]] },
       answer: { value: 220000, dp: 0, unit: "$" },
       steps: [
         "Current assets = $185,000 + $142,000 + $23,000 = $350,000.",
@@ -223,7 +223,7 @@
     },
     {
       id: "c1a-07", o: "c1a", type: "mc", marks: 2, diff: 2,
-      stem: "Rhiannon runs Velloway Co, a consultancy that bills clients when each project ends, usually three months after it starts, and gives them 30 days to pay. It holds almost no inventory. Which current asset is likely to be Velloway's largest?",
+      stem: "Rhiannon runs Vellora Co, a consultancy that bills clients when each project ends, usually three months after it starts, and gives them 30 days to pay. It holds almost no inventory. Which current asset is likely to be Vellora's largest?",
       options: [
         "Raw materials held for projects",
         "Finished goods awaiting delivery",
@@ -265,7 +265,7 @@
     },
     {
       id: "c1a-10", o: "c1a", type: "mc", marks: 2, diff: 2,
-      stem: "Sorrelby Co runs a chain of food supermarkets. Customers pay at the till, goods sell within days, and suppliers are paid after 45 days. Which best describes Sorrelby's working capital?",
+      stem: "Sorvelli Co runs a chain of food supermarkets. Customers pay at the till, goods sell within days, and suppliers are paid after 45 days. Which best describes Sorvelli's working capital?",
       options: [
         "Large receivables, financed by a bank overdraft",
         "Net current liabilities, financed by suppliers",
@@ -279,7 +279,7 @@
     },
     {
       id: "c1a-11", o: "c1a", type: "num", marks: 2, diff: 2,
-      stem: "Hatherlow Co's net working capital is $180,000. Its current assets are inventory of $95,000, trade receivables of $160,000 and cash. Its current liabilities are trade payables of $110,000 and an overdraft of $20,000. How much cash does Hatherlow hold? Give your answer to the nearest $.",
+      stem: "Hathrino Co's net working capital is $180,000. Its current assets are inventory of $95,000, trade receivables of $160,000 and cash. Its current liabilities are trade payables of $110,000 and an overdraft of $20,000. How much cash does Hathrino hold? Give your answer to the nearest $.",
       answer: { value: 55000, dp: 0, unit: "$" },
       steps: [
         "Current liabilities = $110,000 + $20,000 = $130,000.",
@@ -329,7 +329,7 @@
     },
     {
       id: "c1b-02", o: "c1b", type: "mc", marks: 2, diff: 2,
-      stem: "Graeme, finance director of Kestwick Co, proposes to double the company's buffer inventory so it never runs out of parts. What is the most likely effect?",
+      stem: "Graeme, finance director of Kelvasto Co, proposes to double the company's buffer inventory so it never runs out of parts. What is the most likely effect?",
       options: [
         "Liquidity falls and profitability rises",
         "Both liquidity and profitability rise",
@@ -405,7 +405,7 @@
     },
     {
       id: "c1b-08", o: "c1b", type: "num", marks: 2, diff: 2,
-      stem: "Lindenfold Co holds $750,000 in a current account earning 0.5% a year. It also has a bank overdraft of $500,000 costing 8% a year. If it uses $500,000 of the cash to repay the overdraft, by how much will its annual profit before tax rise? Give your answer to the nearest $.",
+      stem: "Lindovar Co holds $750,000 in a current account earning 0.5% a year. It also has a bank overdraft of $500,000 costing 8% a year. If it uses $500,000 of the cash to repay the overdraft, by how much will its annual profit before tax rise? Give your answer to the nearest $.",
       answer: { value: 37500, dp: 0, unit: "$" },
       steps: [
         "Interest saved on the overdraft = $500,000 x 8% = $40,000.",
@@ -431,7 +431,7 @@
     },
     {
       id: "c1b-10", o: "c1b", type: "mc", marks: 2, diff: 2,
-      stem: "Branlow Co made a record profit last year but has just failed to pay its main supplier on time. Which is the most likely explanation?",
+      stem: "Brivenko Co made a record profit last year but has just failed to pay its main supplier on time. Which is the most likely explanation?",
       options: [
         "Its profit was overstated by depreciation",
         "Its gearing is too low to borrow",
@@ -459,7 +459,7 @@
     },
     {
       id: "c1b-12", o: "c1b", type: "num", marks: 2, diff: 3,
-      stem: "Morvane Co earns operating profit of $1,350,000 on capital employed of $9,000,000. It plans to cut its inventory by $500,000 without affecting profit, using the cash to repay part of its long-term loans, so capital employed falls by the same amount. What will its return on capital employed be? Give your answer as a percentage to one decimal place.",
+      stem: "Morvanta Co earns operating profit of $1,350,000 on capital employed of $9,000,000. It plans to cut its inventory by $500,000 without affecting profit, using the cash to repay part of its long-term loans, so capital employed falls by the same amount. What will its return on capital employed be? Give your answer as a percentage to one decimal place.",
       answer: { value: 15.9, dp: 1, unit: "%" },
       steps: [
         "New capital employed = $9,000,000 - $500,000 = $8,500,000.",
@@ -470,7 +470,7 @@
     },
     {
       id: "c1b-13", o: "c1b", type: "mc", marks: 2, diff: 3,
-      stem: "Tegan, treasurer of Ashcombe Co, notes that revenue has doubled in two years, the overdraft is at its limit, suppliers are paid after 75 days instead of 40, and no new equity or loans have been raised. What should she advise first?",
+      stem: "Tegan, treasurer of Aldovane Co, notes that revenue has doubled in two years, the overdraft is at its limit, suppliers are paid after 75 days instead of 40, and no new equity or loans have been raised. What should she advise first?",
       options: [
         "Raise long-term finance for the larger business",
         "Increase dividends to reward the growth",
@@ -542,7 +542,7 @@
     },
     {
       id: "c1c-04", o: "c1c", type: "num", marks: 2, diff: 2,
-      stem: "Selbourne Co has annual credit sales of $9,125,000 and collects its receivables in 55 days on average. If it collects in 45 days instead and uses the cash released to reduce its overdraft, which costs 6% a year, how much interest will it save each year? Use a 365-day year and give your answer to the nearest $.",
+      stem: "Selbrina Co has annual credit sales of $9,125,000 and collects its receivables in 55 days on average. If it collects in 45 days instead and uses the cash released to reduce its overdraft, which costs 6% a year, how much interest will it save each year? Use a 365-day year and give your answer to the nearest $.",
       answer: { value: 15000, dp: 0, unit: "$" },
       steps: [
         "Receivables at 55 days = $9,125,000 x 55 ÷ 365 = $1,375,000.",
@@ -577,7 +577,7 @@
     },
     {
       id: "c1c-07", o: "c1c", type: "mc", marks: 2, diff: 2,
-      stem: "Imogen joins Crestmarsh Co, a builders' merchant, as financial controller. Inventory and receivables together are 60% of total assets, and the overdraft funds most of them. Which should she treat as her most pressing working capital concern?",
+      stem: "Imogen joins Crestavio Co, a builders' merchant, as financial controller. Inventory and receivables together are 60% of total assets, and the overdraft funds most of them. Which should she treat as her most pressing working capital concern?",
       options: [
         "The depreciation policy for the company's warehouses",
         "The dividend paid to shareholders last year",
@@ -619,7 +619,7 @@
     },
     {
       id: "c1c-10", o: "c1c", type: "num", marks: 2, diff: 3,
-      stem: "Farrowdale Co's cost of sales is $5,840,000 a year and it holds inventory for 60 days. A new ordering system will cut this to 48 days with no effect on sales. Holding costs other than finance are 4% of the value of inventory a year, and finance costs 9% a year. How much will Farrowdale save each year? Use a 365-day year and give your answer to the nearest $.",
+      stem: "Farvenni Co's cost of sales is $5,840,000 a year and it holds inventory for 60 days. A new ordering system will cut this to 48 days with no effect on sales. Holding costs other than finance are 4% of the value of inventory a year, and finance costs 9% a year. How much will Farvenni save each year? Use a 365-day year and give your answer to the nearest $.",
       answer: { value: 24960, dp: 0, unit: "$" },
       steps: [
         "Inventory at 60 days = $5,840,000 x 60 ÷ 365 = $960,000.",
@@ -632,7 +632,7 @@
     },
     {
       id: "c1c-11", o: "c1c", type: "mc", marks: 2, diff: 3,
-      stem: "Davron Co could use $400,000 of cash released from its receivables either to repay an overdraft costing 7% or to fund a project with a positive net present value at the company's cost of capital. In terms of the primary financial objective, which statement is correct?",
+      stem: "Davrello Co could use $400,000 of cash released from its receivables either to repay an overdraft costing 7% or to fund a project with a positive net present value at the company's cost of capital. In terms of the primary financial objective, which statement is correct?",
       options: [
         "Repaying the overdraft is always better, because it lowers the company's risk",
         "Working capital decisions have no effect on shareholder wealth",
@@ -662,12 +662,12 @@
   mtq: [
     {
       id: "mtq-c1-01", area: "c", o: ["c1a", "c1b", "c1c"],
-      scenario: "Harrowgate Co makes office furniture. Its finance director, Orla, is reviewing working capital ahead of a meeting with the bank. Extracts from the latest statement of financial position are shown below. Orla notes that the company keeps a large cash balance earning almost no interest, while customers are allowed 60 days' credit although the industry norm is 40 days. The managing director wants to keep the cash 'for safety' and argues that 'a high current ratio shows we are well run'.",
-      table: { caption: "Harrowgate Co: extracts at the year end", head: ["Item", "$'000"], rows: [["Raw materials", "420"], ["Finished goods", "510"], ["Trade receivables", "1,240"], ["Cash", "830"], ["Trade payables", "560"], ["Accruals", "90"], ["Loan repayable in six years", "1,500"]] },
+      scenario: "Harvessa Co makes office furniture. Its finance director, Orla, is reviewing working capital ahead of a meeting with the bank. Extracts from the latest statement of financial position are shown below. Orla notes that the company keeps a large cash balance earning almost no interest, while customers are allowed 60 days' credit although the industry norm is 40 days. The managing director wants to keep the cash 'for safety' and argues that 'a high current ratio shows we are well run'.",
+      table: { caption: "Harvessa Co: extracts at the year end", head: ["Item", "$'000"], rows: [["Raw materials", "420"], ["Finished goods", "510"], ["Trade receivables", "1,240"], ["Cash", "830"], ["Trade payables", "560"], ["Accruals", "90"], ["Loan repayable in six years", "1,500"]] },
       items: [
         {
           id: "mtq-c1-01-1", type: "num", marks: 2, diff: 1,
-          stem: "What is Harrowgate's net working capital? Give your answer in $'000, to the nearest $'000.",
+          stem: "What is Harvessa's net working capital? Give your answer in $'000, to the nearest $'000.",
           answer: { value: 2350, dp: 0, unit: "$'000" },
           steps: [
             "Current assets = 420 + 510 + 1,240 + 830 = $3,000k.",
@@ -679,7 +679,7 @@
         },
         {
           id: "mtq-c1-01-2", type: "mc", marks: 2, diff: 1,
-          stem: "What is Harrowgate's current ratio, to two decimal places?",
+          stem: "What is Harvessa's current ratio, to two decimal places?",
           options: ["4.62:1", "1.40:1", "3.18:1", "5.36:1"],
           answer: 0,
           wrong: { 1: "This counts the six-year loan as a current liability: 3,000 ÷ 2,150.", 2: "This is the quick ratio: it leaves out the inventory, 2,070 ÷ 650.", 3: "This leaves out the accruals: 3,000 ÷ 560." },
@@ -688,16 +688,16 @@
         },
         {
           id: "mtq-c1-01-3", type: "mc", marks: 2, diff: 2,
-          stem: "Which term best describes Harrowgate's working capital position?",
+          stem: "Which term best describes Harvessa's working capital position?",
           options: ["Overtrading", "Over-capitalisation", "Net current liabilities", "Insolvency"],
           answer: 1,
-          wrong: { 0: "Overtrading means too little working capital; Harrowgate has a large surplus.", 2: "Current assets far exceed current liabilities.", 3: "Harrowgate can easily pay its current liabilities." },
+          wrong: { 0: "Overtrading means too little working capital; Harvessa has a large surplus.", 2: "Current assets far exceed current liabilities.", 3: "Harvessa can easily pay its current liabilities." },
           why: "A large idle cash balance and credit well above the industry norm mean more working capital than the business needs: over-capitalisation, with a low return on the funds tied up.",
           rev: []
         },
         {
           id: "mtq-c1-01-4", type: "mr", marks: 2, diff: 2,
-          stem: "Which TWO actions would most improve Harrowgate's profitability without putting its liquidity at serious risk?",
+          stem: "Which TWO actions would most improve Harvessa's profitability without putting its liquidity at serious risk?",
           options: [
             "Reducing customer credit towards the industry norm of 40 days",
             "Placing surplus cash on short-term deposit or repaying debt",
