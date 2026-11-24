@@ -111,12 +111,12 @@
       tldr: "Margins and working capital days, compared year on year, show where balances may be misstated and where to look harder.",
       icon: "target",
       points: [
-        { h: "Margins", t: "**Gross margin** = gross profit ÷ revenue x 100; **operating margin** = operating profit ÷ revenue x 100. An unexplained **rise** can mean overstated revenue or inventory, or understated costs." },
-        { h: "Receivables days", t: "**Receivables days** = trade receivables ÷ credit sales x 365. A **rise** with no change in terms points to doubtful debts: **valuation** of receivables, or fictitious sales." },
-        { h: "Inventory days", t: "**Inventory days** = inventory ÷ cost of sales x 365. A **rise** points to slow-moving or obsolete goods: inventory may be above **net realisable value**, or overstated by count errors." },
-        { h: "Payables days", t: "**Payables days** = trade payables ÷ purchases (or cost of sales) x 365. A **fall** with no change in terms may mean **unrecorded liabilities**: completeness of payables." },
+        { h: "Margins", t: "**Gross margin** = gross profit ÷ revenue x 100; **operating profit margin** = operating profit ÷ revenue x 100. An unexplained **rise** can mean overstated revenue or inventory, or understated costs." },
+        { h: "Receivables collection period", t: "**Receivables collection period** (receivables days) = trade receivables ÷ credit sales x 365. A **rise** with no change in terms points to doubtful debts: **valuation** of receivables, or fictitious sales." },
+        { h: "Inventory holding period", t: "**Inventory holding period** (inventory days) = inventory ÷ cost of sales x 365. A **rise** points to slow-moving or obsolete goods: inventory may be above **net realisable value**, or overstated by count errors." },
+        { h: "Payables payment period", t: "**Payables payment period** (payables days) = trade payables ÷ purchases (or cost of sales) x 365. A **fall** with no change in terms may mean **unrecorded liabilities**: completeness of payables." },
         { h: "Liquidity", t: "**Current ratio** = current assets ÷ current liabilities; **quick ratio** leaves out inventory. Falling ratios and a growing overdraft point to **going concern** risk." },
-        { h: "Gearing and cover", t: "**Interest cover** = operating profit ÷ finance costs; **gearing** compares debt with equity. Low cover or a covenant near breach raise **going concern** and **classification** risks." },
+        { h: "Returns, gearing and cover", t: "**ROCE** = operating profit ÷ (equity + long-term debt); **asset turnover** = revenue ÷ capital employed; **interest cover** = operating profit ÷ finance costs; **gearing** = debt ÷ equity. Low cover or a covenant near breach raise **going concern** and **classification** risks." },
         { h: "Reading a ratio", t: "Compare with last year, budget and the industry; link the movement to a **fact** in the scenario; then say which **balance** and **assertion** may be misstated." }
       ],
       visual: {
@@ -135,7 +135,12 @@
         { t: "Receivables days", d: "How long customers take to pay, on average: trade receivables divided by credit sales, times 365." },
         { t: "Inventory days", d: "How long goods are held before sale, on average: inventory divided by cost of sales, times 365." },
         { t: "Payables days", d: "How long the entity takes to pay suppliers, on average: trade payables divided by purchases, times 365." },
-        { t: "Current ratio", d: "Current assets divided by current liabilities: a measure of the ability to pay short-term debts." }
+        { t: "Current ratio", d: "Current assets divided by current liabilities: a measure of the ability to pay short-term debts." },
+        { t: "Operating profit margin", d: "Operating profit (profit before interest and tax) as a percentage of revenue." },
+        { t: "Receivables collection period", d: "ACCA's name for receivables days: trade receivables divided by credit sales, times 365." },
+        { t: "Payables payment period", d: "ACCA's name for payables days: trade payables divided by purchases or cost of sales, times 365." },
+        { t: "Return on capital employed", d: "Operating profit as a percentage of capital employed (equity plus long-term borrowings)." },
+        { t: "Asset turnover", d: "Revenue divided by capital employed: how many dollars of sales each dollar of capital produces." }
       ],
       example: {
         scenario: "Pembury Holt Co sells garden tools on credit with 30-day terms. Revenue is $7.3m (last year $7.0m); trade receivables are $1.2m (last year $0.7m). Cost of sales is $4.38m and inventory $0.96m (last year $0.48m on cost of sales of $4.2m).",

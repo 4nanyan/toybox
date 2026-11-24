@@ -65,7 +65,7 @@
         { h: "Strong signs", t: "**Fraud** by senior management of any size, significant deficiencies reported before but **not fixed**, ineffective **oversight** by those charged with governance, and misstatements found by the auditor that controls **did not catch**." },
         { h: "Who is told, and how", t: "ISA 265: significant deficiencies go **in writing** to **those charged with governance**, on a **timely** basis, and to management. Other deficiencies worth management's attention go to **management**." },
         { h: "What the letter says", t: "A **description** of each deficiency and its **possible effects**, and that the audit aimed at an opinion on the statements, **not** on controls, so only deficiencies **found** are reported." },
-        { h: "Answering in the exam", t: "For each point: the **deficiency** (the fact), the **implication** (what could go wrong in the statements or the business) and a **recommendation** that is practical and names who does what." },
+        { h: "Answering in the exam", t: "Per point: the **deficiency** (the fact), its **implication** and a practical **recommendation** naming who does what. Find the deficiency in what is **not** done; never assume one the facts do not show." },
         { h: "Tests of controls", t: "For a control that exists, a **test of control** checks it worked: inspect evidence of approval, re-perform a check, observe the control, or use test data, on a sample across the period." }
       ],
       visual: {
