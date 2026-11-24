@@ -275,7 +275,7 @@
       }
     },
     d1f: {
-      cap: "Targets and taking part",
+      cap: "Setting targets",
       tldr: "Targets should be hard but reachable; letting staff help set them builds commitment but takes time and invites slack.",
       icon: "people",
       points: [
@@ -359,7 +359,7 @@
         { t: "Resistance to change", d: "Opposition from people affected by a change, often from fear of losing status, security or familiar ways of working." }
       ],
       example: {
-        scenario: "Ormside Co sells holiday packages. Fuel prices and exchange rates now swing widely, and its fixed annual budget was wrong within two months last year. It plans to move from incremental budgeting to a quarterly rolling budget.",
+        scenario: "Ormavel Co sells holiday packages. Fuel prices and exchange rates now swing widely, and its fixed annual budget was wrong within two months last year. It plans to move from incremental budgeting to a quarterly rolling budget.",
         steps: [
           "Uncertainty: fuel and currency swings make a fixed annual budget unrealistic.",
           "Rolling budgets keep plans current, with scenarios for fuel and currency added each quarter.",
@@ -367,7 +367,7 @@
           "Resistance: managers who liked a fixed target may worry about moving targets; involve them and change appraisal.",
           "Pilot in one division first, then extend."
         ],
-        answer: "A rolling budget fits Ormside's uncertain conditions, but the move needs training, systems and support from the top to succeed."
+        answer: "A rolling budget fits Ormavel's uncertain conditions, but the move needs training, systems and support from the top to succeed."
       },
       traps: [
         { wrong: "A better system can be switched on overnight.", right: "Change needs training, systems, time and support, and often a pilot." },
@@ -443,9 +443,9 @@
     {
       id: "d1a-01", o: "d1a", type: "mc", marks: 2, diff: 1,
       stem: "In the performance hierarchy, which level of planning is the annual budget mainly part of?",
-      options: ["Strategic planning", "Tactical planning", "Operational planning", "Mission setting"],
-      answer: 1,
-      wrong: { 0: "Strategic plans set long-term aims for the whole organisation; the budget carries out the next year of them.", 2: "Operational plans are day-to-day targets, which the budget's detail feeds into.", 3: "The mission states purpose; it contains no figures for a year." },
+      options: ["Strategic planning", "Mission setting", "Operational planning", "Tactical planning"],
+      answer: 3,
+      wrong: { 0: "Strategic plans set long-term aims for the whole organisation; the budget carries out the next year of them.", 1: "The mission states purpose; it contains no figures for a year.", 2: "Operational plans are day-to-day targets, which the budget's detail feeds into." },
       why: "The budget translates the strategy into a quantified plan for the coming year, which is tactical planning. Its detail is then used to set operational targets.",
       rev: []
     },
@@ -547,13 +547,13 @@
       id: "d1a-09", o: "d1a", type: "mc", marks: 2, diff: 2,
       stem: "Priya is preparing the sales budget for Halvering Garden Co, which launches a new range of electric mowers next year. The company has no sales history for the range. Which source of information is MOST useful for the volume forecast?",
       options: [
-        "The company's sales of petrol mowers over the last five years",
         "Market research on demand for electric mowers",
+        "The company's sales of petrol mowers over the last five years",
         "The production manager's estimate of factory capacity",
         "Last year's budgeted sales for the whole company"
       ],
-      answer: 1,
-      wrong: { 0: "Petrol mower sales show a different product's demand, which may be falling.", 2: "Capacity limits what can be made, not what customers will buy.", 3: "A past budget for all products says little about a new range." },
+      answer: 0,
+      wrong: { 1: "Petrol mower sales show a different product's demand, which may be falling.", 2: "Capacity limits what can be made, not what customers will buy.", 3: "A past budget for all products says little about a new range." },
       why: "With no history for the product, external market research is the best guide to demand; internal records for other products are less relevant.",
       rev: []
     },
@@ -604,12 +604,12 @@
       stem: "Selbrin Co's budget uses last year's actual material cost per unit. Since then, a cheaper supplier has been found and the product has been redesigned to use less material. What is the main weakness of the budget figure?",
       options: [
         "Internal data is never reliable enough for budgets",
-        "The figure is out of date and should be adjusted",
+        "Only external data should be used for material costs",
         "Material cost should be set by the strategic plan",
-        "Only external data should be used for material costs"
+        "The figure is out of date and should be adjusted"
       ],
-      answer: 1,
-      wrong: { 0: "Internal data is often the most reliable source; it just needs updating here.", 2: "The strategic plan does not set unit material costs.", 3: "Internal data is still useful once adjusted for the known changes." },
+      answer: 3,
+      wrong: { 0: "Internal data is often the most reliable source; it just needs updating here.", 1: "Internal data is still useful once adjusted for the known changes.", 2: "The strategic plan does not set unit material costs." },
       why: "Past data is a starting point, but it must be adjusted for known changes in prices and methods, or the budget will be wrong.",
       rev: []
     },
@@ -671,7 +671,7 @@
     },
     {
       id: "d1b-05", o: "d1b", type: "mc", marks: 2, diff: 2,
-      stem: "Which of the following is an example of feed-forward control?",
+      stem: "Haldane Co's finance team takes the actions below. Which of them is feed-forward control?",
       options: [
         "Comparing June's actual costs with June's budget",
         "Revising next year's budget after this year's variances",
@@ -701,9 +701,9 @@
     {
       id: "d1b-07", o: "d1b", type: "mc", marks: 2, diff: 1,
       stem: "In zero-based budgeting, a document setting out an activity, its cost, its benefits and other ways of doing it is called ________. Which words correctly complete this sentence?",
-      options: ["a cost pool", "a decision package", "a functional budget", "a budget manual"],
-      answer: 1,
-      wrong: { 0: "A cost pool groups overheads by activity in activity-based costing.", 2: "A functional budget covers one function, such as production.", 3: "A budget manual sets out procedures for the whole budget process." },
+      options: ["a cost pool", "a budget manual", "a functional budget", "a decision package"],
+      answer: 3,
+      wrong: { 0: "A cost pool groups overheads by activity in activity-based costing.", 1: "A budget manual sets out procedures for the whole budget process.", 2: "A functional budget covers one function, such as production." },
       why: "Decision packages describe each activity and its alternatives so they can be ranked and funded in order.",
       rev: []
     },
@@ -807,12 +807,12 @@
       stem: "What is the main problem with judging a production manager's cost control against a fixed budget when output differs from plan?",
       options: [
         "Fixed budgets ignore fixed costs",
-        "Costs for different activity levels are compared",
+        "Fixed budgets are prepared too late in the year",
         "Fixed budgets cannot show favourable variances",
-        "Fixed budgets are prepared too late in the year"
+        "Costs for different activity levels are compared"
       ],
-      answer: 1,
-      wrong: { 0: "A fixed budget includes fixed costs; the issue is variable costs set for the wrong volume.", 2: "A fixed budget can show favourable variances, but they may be due only to lower output.", 3: "Timing is not the weakness; the activity level is." },
+      answer: 3,
+      wrong: { 0: "A fixed budget includes fixed costs; the issue is variable costs set for the wrong volume.", 1: "Timing is not the weakness; the activity level is.", 2: "A fixed budget can show favourable variances, but they may be due only to lower output." },
       why: "Variable costs in a fixed budget are set for the planned output, so if output differs, cost variances mix the effect of volume with that of control.",
       rev: []
     },
@@ -970,12 +970,12 @@
       stem: "Rhys, a sales manager at Penrose Co, sets his own sales target. His bonus is paid when actual sales exceed the target. Which problem of this bottom-up budget is MOST likely?",
       options: [
         "The target will be set too high to reach",
-        "Sales will be understated to make the target easy",
+        "The budget will be prepared too quickly",
         "The budget will ignore his knowledge of the market",
-        "The budget will be prepared too quickly"
+        "Sales will be understated to make the target easy"
       ],
-      answer: 1,
-      wrong: { 0: "With a bonus for beating it, he has every reason to set it low.", 2: "A bottom-up budget uses his knowledge; that is its strength.", 3: "Speed is an advantage of imposed budgets, not a risk here." },
+      answer: 3,
+      wrong: { 0: "With a bonus for beating it, he has every reason to set it low.", 1: "Speed is an advantage of imposed budgets, not a risk here.", 2: "A bottom-up budget uses his knowledge; that is its strength." },
       why: "When rewards depend on beating a target the manager sets, he has a motive to build in slack by understating expected sales.",
       rev: []
     },
@@ -1069,12 +1069,12 @@
       stem: "When a budget is flexed to the actual level of activity, how is a fixed cost treated?",
       options: [
         "It is changed in proportion to activity",
-        "It is left at the budgeted amount",
+        "It is left out of the flexed budget",
         "It is replaced by the actual cost incurred",
-        "It is left out of the flexed budget"
+        "It is left at the budgeted amount"
       ],
-      answer: 1,
-      wrong: { 0: "Only variable costs change in proportion to activity.", 2: "The flexed budget shows what should have been spent; actual is compared with it.", 3: "Fixed costs are part of the flexed budget's total cost." },
+      answer: 3,
+      wrong: { 0: "Only variable costs change in proportion to activity.", 1: "Fixed costs are part of the flexed budget's total cost.", 2: "The flexed budget shows what should have been spent; actual is compared with it." },
       why: "A fixed cost does not vary with activity, so the flexed budget keeps the original amount; any difference from actual is a spending variance.",
       rev: []
     },
@@ -1210,12 +1210,12 @@
       stem: "Under beyond budgeting, how is a branch manager's performance judged?",
       options: [
         "Against a fixed profit target agreed at the start of the year",
-        "Against other branches and benchmarks, after the period",
+        "Against the budget set by head office",
         "Against last year's actual results only",
-        "Against the budget set by head office"
+        "Against other branches and benchmarks, after the period"
       ],
-      answer: 1,
-      wrong: { 0: "Fixed targets agreed in advance are what the model removes.", 2: "Last year can be one benchmark, but performance is judged relative to peers and conditions.", 3: "There is no fixed budget from head office to compare with." },
+      answer: 3,
+      wrong: { 0: "Fixed targets agreed in advance are what the model removes.", 1: "There is no fixed budget from head office to compare with.", 2: "Last year can be one benchmark, but performance is judged relative to peers and conditions." },
       why: "Beyond budgeting uses relative targets and judges results after the event, so a manager is rewarded for doing well against others in the same conditions.",
       rev: []
     },
@@ -1299,12 +1299,12 @@
       stem: "Kirvane Retail ranks its 40 stores each quarter on sales growth and customer satisfaction, and pays bonuses on each store's place in the ranking. Which beyond budgeting principle does this apply?",
       options: [
         "Resources on demand",
-        "Rewards based on relative performance",
+        "Dynamic co-ordination",
         "Rolling forecasts",
-        "Dynamic co-ordination"
+        "Rewards based on relative performance"
       ],
-      answer: 1,
-      wrong: { 0: "Resources on demand concerns how funds are allocated, not how stores are rewarded.", 2: "Ranking stores is not a forecast.", 3: "Dynamic co-ordination concerns linking units across the firm, not bonuses." },
+      answer: 3,
+      wrong: { 0: "Resources on demand concerns how funds are allocated, not how stores are rewarded.", 1: "Dynamic co-ordination concerns linking units across the firm, not bonuses.", 2: "Ranking stores is not a forecast." },
       why: "Ranking stores against each other and paying on their position rewards relative performance, judged after the event.",
       rev: []
     },
@@ -1340,13 +1340,13 @@
       id: "d1e-13", o: "d1e", type: "mc", marks: 2, diff: 2,
       stem: "Megan, a store manager, says that under the old budget she would delay a good opportunity if it had not been in the annual plan. Which feature of beyond budgeting addresses this?",
       options: [
-        "Relative targets",
         "Resources on demand and devolved decisions",
+        "Relative targets",
         "Rewards judged after the event",
         "Benchmarking against competitors"
       ],
-      answer: 1,
-      wrong: { 0: "Relative targets change how performance is judged, not when she can act.", 2: "Rewards after the event do not release funds for the opportunity.", 3: "Benchmarking measures results; it does not give her authority to act." },
+      answer: 0,
+      wrong: { 1: "Relative targets change how performance is judged, not when she can act.", 2: "Rewards after the event do not release funds for the opportunity.", 3: "Benchmarking measures results; it does not give her authority to act." },
       why: "Devolving decisions and providing resources when a good case arises let managers act on opportunities without waiting for the next budget round.",
       rev: []
     },
@@ -1397,9 +1397,9 @@
     {
       id: "d1f-03", o: "d1f", type: "mc", marks: 2, diff: 2,
       stem: "Ellis Co asks its managers for budget proposals each year, then sets figures that ignore them. What is this an example of?",
-      options: ["Participative budgeting", "Pseudo-participation", "Zero-based budgeting", "Feed-forward control"],
-      answer: 1,
-      wrong: { 0: "Real participation means managers' views shape the budget.", 2: "Zero-based budgeting is about justifying each activity from nil.", 3: "Feed-forward control compares forecasts with targets." },
+      options: ["Participative budgeting", "Feed-forward control", "Zero-based budgeting", "Pseudo-participation"],
+      answer: 3,
+      wrong: { 0: "Real participation means managers' views shape the budget.", 1: "Feed-forward control compares forecasts with targets.", 2: "Zero-based budgeting is about justifying each activity from nil." },
       why: "Appearing to involve managers while ignoring their input is pseudo-participation, which tends to demotivate more than an openly imposed budget.",
       rev: []
     },
@@ -1430,13 +1430,13 @@
       id: "d1f-06", o: "d1f", type: "mc", marks: 2, diff: 2,
       stem: "Which of the following is the MOST likely problem of participative budgeting?",
       options: [
-        "Managers lack ownership of the targets",
         "Managers build slack into their budgets",
+        "Managers lack ownership of the targets",
         "Local knowledge is ignored",
         "The budget is set too quickly"
       ],
-      answer: 1,
-      wrong: { 0: "Ownership is a benefit of participation.", 2: "Participation uses local knowledge.", 3: "Participation takes longer, not less time." },
+      answer: 0,
+      wrong: { 1: "Ownership is a benefit of participation.", 2: "Participation uses local knowledge.", 3: "Participation takes longer, not less time." },
       why: "Managers who set their own targets, especially when rewards depend on them, have a motive to overstate costs or understate revenue.",
       rev: []
     },
@@ -1445,12 +1445,12 @@
       stem: "Selina, the new chief executive of Varley Co, has found that the company will run out of cash within six months unless costs fall sharply. Most budget holders were appointed in the last year. Which approach to setting next year's budget is MOST suitable?",
       options: [
         "A fully participative budget built up by the budget holders",
-        "An imposed budget set by senior management",
+        "A budget set to whatever the managers propose, then flexed",
         "An incremental budget based on this year's spending",
-        "A budget set to whatever the managers propose, then flexed"
+        "An imposed budget set by senior management"
       ],
-      answer: 1,
-      wrong: { 0: "Participation is slow and relies on managers who are new to their roles.", 2: "This year's spending is what has created the crisis.", 3: "Accepting proposals as made does not ensure the cuts the crisis needs." },
+      answer: 3,
+      wrong: { 0: "Participation is slow and relies on managers who are new to their roles.", 1: "Accepting proposals as made does not ensure the cuts the crisis needs.", 2: "This year's spending is what has created the crisis." },
       why: "In a crisis with inexperienced managers, an imposed budget is quicker and lets senior management make the cuts needed; participation can follow later.",
       rev: []
     },
@@ -1569,12 +1569,12 @@
       stem: "Brackenbury Co plans to move all departments from incremental to zero-based budgeting next year. Which step would MOST improve its chance of success?",
       options: [
         "Introduce it in all departments at once without notice",
-        "Pilot it in one department and train budget holders first",
+        "Leave the reward system based on the old budgets",
         "Keep the change secret from department heads until it starts",
-        "Leave the reward system based on the old budgets"
+        "Pilot it in one department and train budget holders first"
       ],
-      answer: 1,
-      wrong: { 0: "A sudden, unexplained change invites resistance and mistakes.", 2: "Secrecy fuels fear and resistance.", 3: "Rewards tied to the old system work against the new one." },
+      answer: 3,
+      wrong: { 0: "A sudden, unexplained change invites resistance and mistakes.", 1: "Rewards tied to the old system work against the new one.", 2: "Secrecy fuels fear and resistance." },
       why: "A pilot shows how the system works and lets problems be fixed, and training gives budget holders the skills it needs.",
       rev: []
     },
@@ -1583,12 +1583,12 @@
       stem: "Which method separates the part of a variance caused by an unrealistic budget from the part caused by performance?",
       options: [
         "Flexing the budget",
-        "Planning and operational variances",
         "Incremental budgeting",
+        "Planning and operational variances",
         "Activity-based budgeting"
       ],
-      answer: 1,
-      wrong: { 0: "Flexing adjusts for volume, but leaves price and other forecast errors in the variances.", 2: "Incremental budgeting is a way of building the budget, not of analysing variances.", 3: "Activity-based budgeting links overheads to drivers; it does not split variances." },
+      answer: 2,
+      wrong: { 0: "Flexing adjusts for volume, but leaves price and other forecast errors in the variances.", 1: "Incremental budgeting is a way of building the budget, not of analysing variances.", 3: "Activity-based budgeting links overheads to drivers; it does not split variances." },
       why: "Planning variances show the effect of revising the original budget to what it should have been; operational variances compare actual with the revised budget.",
       rev: []
     },
@@ -1634,12 +1634,12 @@
       stem: "Oliver, head of operations at Penhallick Co, opposes a move to activity-based budgeting. He says his department's budget has always been agreed easily. Which reason for resistance does this MOST suggest?",
       options: [
         "He lacks the information to prepare a budget",
-        "He fears the new system will expose slack in his budget",
+        "He wants his targets to change more often",
         "He believes activity-based budgeting is cheaper",
-        "He wants his targets to change more often"
+        "He fears the new system will expose slack in his budget"
       ],
-      answer: 1,
-      wrong: { 0: "He already prepares budgets that are agreed easily.", 2: "Believing it cheaper would be a reason to support it.", 3: "Wanting more frequent changes would point to rolling budgets, not resistance." },
+      answer: 3,
+      wrong: { 0: "He already prepares budgets that are agreed easily.", 1: "Wanting more frequent changes would point to rolling budgets, not resistance.", 2: "Believing it cheaper would be a reason to support it." },
       why: "A manager whose budget is agreed easily may have slack in it; a system that links cost to activity would expose it, so he has reason to resist.",
       rev: []
     },
@@ -1770,9 +1770,9 @@
     {
       id: "d1h-03", o: "d1h", type: "mc", marks: 2, diff: 2,
       stem: "In March, near the year end, the head of Wexmere Council's events team spends the rest of her budget on equipment the team does not need, so that next year's budget is not cut. What is this called?",
-      options: ["Budgetary slack", "Spend it or lose it", "Feed-forward control", "Zero-based budgeting"],
-      answer: 1,
-      wrong: { 0: "Slack is padding the budget when it is set; this is spending at the end.", 2: "Feed-forward control acts on forecasts to meet a target, not to protect a budget.", 3: "Zero-based budgeting is a way of building budgets that discourages this." },
+      options: ["Budgetary slack", "Zero-based budgeting", "Feed-forward control", "Spend it or lose it"],
+      answer: 3,
+      wrong: { 0: "Slack is padding the budget when it is set; this is spending at the end.", 1: "Zero-based budgeting is a way of building budgets that discourages this.", 2: "Feed-forward control acts on forecasts to meet a target, not to protect a budget." },
       why: "Spending what is left at the year end so that the next budget is not reduced wastes resources; incremental budgets in particular encourage it.",
       rev: []
     },
@@ -1807,9 +1807,9 @@
     {
       id: "d1h-06", o: "d1h", type: "mc", marks: 2, diff: 1,
       stem: "Cutting training, research or maintenance to meet this year's profit budget at the expense of later years is an example of ________. Which word correctly completes this sentence?",
-      options: ["goal congruence", "short-termism", "benchmarking", "participation"],
-      answer: 1,
-      wrong: { 0: "Goal congruence is when managers' actions serve the organisation's aims; this harms them.", 2: "Benchmarking compares performance with others.", 3: "Participation concerns who sets the budget." },
+      options: ["short-termism", "goal congruence", "benchmarking", "participation"],
+      answer: 0,
+      wrong: { 1: "Goal congruence is when managers' actions serve the organisation's aims; this harms them.", 2: "Benchmarking compares performance with others.", 3: "Participation concerns who sets the budget." },
       why: "Short-termism puts this period's results before the organisation's long-term interests, often because targets and rewards look only at the current year.",
       rev: []
     },
@@ -1818,12 +1818,12 @@
       stem: "Which change to Oldravel Co's budget system would BEST reduce the pressure on managers to cut environmental spending to meet cost targets?",
       options: [
         "Tighten the cost targets",
-        "Add environmental targets to the measures managers are judged on",
+        "Budget environmental costs in a central account that no one manages",
         "Pay bonuses only on cost savings",
-        "Budget environmental costs in a central account that no one manages"
+        "Add environmental targets to the measures managers are judged on"
       ],
-      answer: 1,
-      wrong: { 0: "Tighter cost targets increase the pressure to cut.", 2: "Rewarding savings alone strengthens the motive to cut.", 3: "Costs nobody manages are not controlled and may be ignored." },
+      answer: 3,
+      wrong: { 0: "Tighter cost targets increase the pressure to cut.", 1: "Costs nobody manages are not controlled and may be ignored.", 2: "Rewarding savings alone strengthens the motive to cut." },
       why: "If managers are judged on environmental results as well as cost, cutting environmental spending stops being a free way to meet targets.",
       rev: []
     },
@@ -1998,12 +1998,12 @@
           stem: "Which of the following describes Quorley's current budgeting system?",
           options: [
             "Bottom-up and zero-based",
-            "Top-down and incremental",
             "Top-down and rolling",
+            "Top-down and incremental",
             "Bottom-up and incremental"
           ],
-          answer: 1,
-          wrong: { 0: "Managers have no say and budgets build on this year's, so it is neither bottom-up nor zero-based.", 2: "The budget is set once a year, not rolled forward each period.", 3: "The board sets the budgets without discussion, so it is not bottom-up." },
+          answer: 2,
+          wrong: { 0: "Managers have no say and budgets build on this year's, so it is neither bottom-up nor zero-based.", 1: "The budget is set once a year, not rolled forward each period.", 3: "The board sets the budgets without discussion, so it is not bottom-up." },
           why: "Budgets imposed by the board are top-down, and this year's budget plus 3% is incremental.",
           rev: []
         },

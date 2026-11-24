@@ -398,13 +398,13 @@
       id: "d2a-12", o: "d2a", type: "mc", marks: 2, diff: 2,
       stem: "Bethany uses the high-low method on two years of monthly data for Carravane Co. Prices rose by about 6% between the two years. What should she do before splitting the costs?",
       options: [
-        "Use only the data from the second year",
         "Restate all costs to the same price level",
+        "Use only the data from the second year",
         "Add 6% to the variable cost she finds",
         "Use the two highest-cost months"
       ],
-      answer: 1,
-      wrong: { 0: "Dropping a year throws away data and may lose the true high or low point.", 2: "Adjusting afterwards does not remove inflation already mixed into the slope.", 3: "The points are chosen by activity, not cost." },
+      answer: 0,
+      wrong: { 1: "Dropping a year throws away data and may lose the true high or low point.", 2: "Adjusting afterwards does not remove inflation already mixed into the slope.", 3: "The points are chosen by activity, not cost." },
       why: "If the high and low points are at different price levels, part of the cost difference is inflation, not activity; restating first removes it.",
       rev: []
     },
@@ -473,7 +473,7 @@
     },
     {
       id: "d2b-03", o: "d2b", type: "mc", marks: 2, diff: 1,
-      stem: "Halsworth Co's regression line is y = 22.65 + 3.55x, where y is monthly sales and x is advertising spend, both in $'000. What sales are forecast for a month with advertising of $7,000?",
+      stem: "Tolvane Co's regression line is y = 22.65 + 3.55x, where y is monthly sales and x is advertising spend, both in $'000. What sales are forecast for a month with advertising of $7,000?",
       options: ["$162,100", "$24,850", "$47,500", "$26,200"],
       answer: 2,
       wrong: { 0: "This swaps a and b: 3.55 + 22.65 x 7.", 1: "This leaves out a, the sales expected with no advertising.", 3: "This adds a and b without multiplying b by the advertising spend." },
@@ -512,13 +512,13 @@
       id: "d2b-06", o: "d2b", type: "mc", marks: 2, diff: 1,
       stem: "A correlation coefficient of -1 means that ________. Which words correctly complete this sentence?",
       options: [
-        "there is no relationship between the variables",
         "the variables have a perfect negative linear relationship",
+        "there is no relationship between the variables",
         "the variables have a weak negative relationship",
         "one variable causes the other to fall"
       ],
-      answer: 1,
-      wrong: { 0: "No linear relationship is r = 0.", 2: "-1 is the strongest possible negative correlation, not a weak one.", 3: "Correlation, however strong, does not prove cause." },
+      answer: 0,
+      wrong: { 1: "No linear relationship is r = 0.", 2: "-1 is the strongest possible negative correlation, not a weak one.", 3: "Correlation, however strong, does not prove cause." },
       why: "r = -1 means all points lie exactly on a downward-sloping straight line: as one variable rises, the other falls in exact proportion.",
       rev: []
     },
@@ -615,12 +615,12 @@
       stem: "Oona finds that Penwarne Co's monthly sales and the number of website visits have r = 0.95 over two years, with visits between 20,000 and 60,000 a month. Next month a campaign is expected to bring 150,000 visits. What is the main problem in using the regression line to forecast sales?",
       options: [
         "The correlation is too weak to use",
-        "150,000 visits is far outside the range of the data",
+        "Regression cannot be used for sales",
         "Two years of data is too much",
-        "Regression cannot be used for sales"
+        "150,000 visits is far outside the range of the data"
       ],
-      answer: 1,
-      wrong: { 0: "r = 0.95 is strong correlation.", 2: "More data, if still relevant, usually helps.", 3: "Regression can forecast sales as well as costs." },
+      answer: 3,
+      wrong: { 0: "r = 0.95 is strong correlation.", 1: "Regression can forecast sales as well as costs.", 2: "More data, if still relevant, usually helps." },
       why: "The line is reliable only within the data; at 150,000 visits the relationship may change, so the forecast is an unreliable extrapolation.",
       rev: []
     },
@@ -756,13 +756,13 @@
       id: "d2c-12", o: "d2c", type: "mc", marks: 2, diff: 1,
       stem: "In the learning curve formula Y = ax^b, Y is ________. Which words correctly complete this sentence?",
       options: [
-        "the time taken for the xth unit",
         "the cumulative average time per unit for x units",
+        "the time taken for the xth unit",
         "the total time for x units",
         "the time taken for the first unit"
       ],
-      answer: 1,
-      wrong: { 0: "The xth unit's time is total for x less total for x - 1.", 2: "The total is Y multiplied by x.", 3: "The first unit's time is a." },
+      answer: 0,
+      wrong: { 1: "The xth unit's time is total for x less total for x - 1.", 2: "The total is Y multiplied by x.", 3: "The first unit's time is a." },
       why: "Y is the cumulative average time per unit when x units have been made; a is the first unit's time and b the learning index.",
       rev: []
     },
@@ -926,12 +926,12 @@
       stem: "When pricing a second order for a product already in production, the labour time should be found as ________. Which words correctly complete this sentence?",
       options: [
         "the time for the same number of units starting again from the first unit",
-        "total time for all units after the order less total time before it",
+        "the time of the first unit times the new quantity",
         "the cumulative average for the first order times the new quantity",
-        "the time of the first unit times the new quantity"
+        "total time for all units after the order less total time before it"
       ],
-      answer: 1,
-      wrong: { 0: "Learning carries on from units already made; it does not restart.", 2: "The first order's average includes slower early units.", 3: "This ignores learning entirely." },
+      answer: 3,
+      wrong: { 0: "Learning carries on from units already made; it does not restart.", 1: "This ignores learning entirely.", 2: "The first order's average includes slower early units." },
       why: "Learning continues across orders, so the new order's time is the extra time on the cumulative curve.",
       rev: []
     },
@@ -1043,13 +1043,13 @@
       id: "d2e-05", o: "d2e", type: "mc", marks: 2, diff: 2,
       stem: "Roskelly Builders uses an 80% learning curve to budget a contract for 40 timber-frame houses. During the contract, a third of its carpenters leave and are replaced. What effect is this MOST likely to have?",
       options: [
-        "Learning will speed up, as new staff are keen",
         "The learning effect will be weaker than budgeted",
+        "Learning will speed up, as new staff are keen",
         "Material costs will fall below budget",
         "Fixed overheads will rise"
       ],
-      answer: 1,
-      wrong: { 0: "New staff start at the beginning of the curve, so average time rises.", 2: "Staff turnover does not reduce material usage.", 3: "Turnover affects labour time, not fixed overheads directly." },
+      answer: 0,
+      wrong: { 1: "New staff start at the beginning of the curve, so average time rises.", 2: "Staff turnover does not reduce material usage.", 3: "Turnover affects labour time, not fixed overheads directly." },
       why: "The learning curve assumes a stable workforce; new staff must learn the task afresh, so actual hours exceed the budget built on the curve.",
       rev: []
     },
@@ -1080,9 +1080,9 @@
     {
       id: "d2e-08", o: "d2e", type: "mc", marks: 2, diff: 1,
       stem: "Forecasting beyond the range of the data used to build a model is called ________. Which word correctly completes this sentence?",
-      options: ["interpolation", "extrapolation", "regression", "correlation"],
-      answer: 1,
-      wrong: { 0: "Interpolation is forecasting within the data range.", 2: "Regression is the method of fitting the line.", 3: "Correlation measures how closely two variables move together." },
+      options: ["interpolation", "correlation", "regression", "extrapolation"],
+      answer: 3,
+      wrong: { 0: "Interpolation is forecasting within the data range.", 1: "Correlation measures how closely two variables move together.", 2: "Regression is the method of fitting the line." },
       why: "Extrapolation assumes the relationship holds outside the observed range, which is why it is less reliable than interpolation.",
       rev: []
     },
@@ -1159,13 +1159,13 @@
       id: "d2e-14", o: "d2e", type: "mc", marks: 2, diff: 2,
       stem: "Bryony at Carvellan Co wants to improve a sales forecast built from a time series. Which step would MOST improve it?",
       options: [
-        "Use only the last two quarters of data",
         "Adjust the projection for known changes in the market",
+        "Use only the last two quarters of data",
         "Remove the seasonal variations from the forecast",
         "Assume random variations will be large every quarter"
       ],
-      answer: 1,
-      wrong: { 0: "Two quarters cannot show a trend or a seasonal pattern.", 2: "Leaving out seasonality makes each quarter's forecast less accurate.", 3: "Random variations cannot be forecast; assuming large ones adds no information." },
+      answer: 0,
+      wrong: { 1: "Two quarters cannot show a trend or a seasonal pattern.", 2: "Leaving out seasonality makes each quarter's forecast less accurate.", 3: "Random variations cannot be forecast; assuming large ones adds no information." },
       why: "Time series only project the past; adding management judgement and market information about known changes makes the forecast more realistic.",
       rev: []
     }

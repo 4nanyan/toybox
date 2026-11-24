@@ -1380,7 +1380,7 @@
       rows: [
         "Profit used for ROI is measured before interest.",
         "A project earning more than the cost of capital raises the division's RI.",
-        "Using gross book value as capital employed makes ROI rise as assets age.",
+        "With profit unchanged, using gross book value as capital employed makes ROI rise as assets age.",
         "ROI and RI on net book value both rise as assets depreciate, other things equal."
       ],
       cols: ["True", "False"],
@@ -1540,16 +1540,16 @@
     },
     {
       id: "e2f-08", o: "e2f", type: "mc", marks: 2, diff: 2,
-      stem: "Using the same figures for Division Tadvessa, what profit should head office use to judge Tadvessa as an investment, separately from its manager?",
-      table: { caption: "Tadvessa: results for the year", head: ["Item", "$"], rows: [["Revenue", "2,000,000"], ["Variable costs", "900,000"], ["Fixed costs the manager controls", "350,000"], ["Fixed costs traceable to Tadvessa but set by head office", "210,000"], ["Share of head office costs", "140,000"]] },
-      options: ["$400,000", "$540,000", "$750,000", "$1,100,000"],
+      stem: "The table shows Division Velmara's results for the year. What profit should head office use to judge Velmara as an investment, separately from its manager?",
+      table: { caption: "Velmara: results for the year", head: ["Item", "$"], rows: [["Revenue", "3,200,000"], ["Variable costs", "1,500,000"], ["Fixed costs the manager controls", "600,000"], ["Fixed costs traceable to Velmara but set by head office", "380,000"], ["Share of head office costs", "250,000"]] },
+      options: ["$470,000", "$720,000", "$1,100,000", "$1,700,000"],
       answer: 1,
       wrong: {
-        0: "This also deducts the shared head office costs, which would arise even without Tadvessa.",
+        0: "This also deducts the shared head office costs, which would arise even without Velmara.",
         2: "This is controllable profit, used for the manager, not for the division as a whole.",
         3: "This is contribution, before any fixed costs."
       },
-      why: "The division is judged on traceable profit: all costs caused by the division, controllable or not ($2,000,000 − $900,000 − $350,000 − $210,000 = $540,000), before arbitrary shares of head office costs.",
+      why: "The division is judged on traceable profit: all costs caused by the division, controllable or not ($3,200,000 − $1,500,000 − $600,000 − $380,000 = $720,000), before arbitrary shares of head office costs.",
       rev: []
     },
     {
@@ -1705,20 +1705,20 @@
         },
         {
           id: "mtq-e2-01-4", type: "mc", marks: 2, diff: 3,
-          stem: "From the group's point of view, how should Pumps obtain its 15,000 castings a year?",
+          stem: "Head office is reviewing how the transfer price should be set in future. Which arrangement would best lead the managers, acting in their own interests, to the result that is best for the group, while keeping their autonomy?",
           options: [
-            "All 15,000 from Castings",
-            "5,000 from Castings and 10,000 outside",
-            "10,000 from Castings and 5,000 outside",
-            "All 15,000 outside"
+            "A negotiated price of $48 to $84 for spare-capacity castings; Castings may refuse more",
+            "An imposed full cost of $70, with Pumps made to buy all 15,000 inside",
+            "Every transfer priced at Castings' outside selling price of $90",
+            "Castings made to supply all 15,000 at its variable cost of $52"
           ],
-          answer: 2,
+          answer: 0,
           wrong: {
-            0: "The last 5,000 would cost the group $86 each in variable cost and lost contribution, more than the $84 outside price.",
-            1: "Castings has spare capacity for 10,000, which cost the group only $48 each.",
-            3: "Buying outside at $84 when 10,000 can be made inside for $48 wastes $36 a casting."
+            1: "Compulsory trade removes autonomy, and the last 5,000 castings would cost the group $86 each against $84 outside.",
+            2: "At $90 Pumps would buy every casting outside at $84, leaving Castings' spare capacity idle.",
+            3: "Compulsion removes autonomy, and Castings would lose contribution on the 5,000 that replace outside sales."
           },
-          why: "The 10,000 from spare capacity cost the group $48 each, below $84 outside; the other 5,000 would cost $86 each, so buying them outside saves the group $2 a casting.",
+          why: "Within the range from Castings' minimum ($48, spare capacity) to Pumps' maximum ($84), both divisions gain from trading inside; leaving Castings free to refuse the rest keeps those 5,000 outside, as the group wants.",
           rev: []
         },
         {
@@ -1769,7 +1769,7 @@
         },
         {
           id: "mtq-e2-02-3", type: "mc", marks: 2, diff: 2,
-          stem: "Under the current bonus scheme, what is Lindoria's manager likely to decide about the new line, and is that in the group's interest?",
+          stem: "Lindoria's current ROI is 20%. The new line on its own would earn $160,000 on $1,000,000, a return of 16%. Under the current bonus scheme, what is Lindoria's manager likely to decide about the new line, and is that in the group's interest?",
           options: [
             "Invest, which is in the group's interest",
             "Not invest, which is in the group's interest",
@@ -1778,7 +1778,7 @@
           ],
           answer: 3,
           wrong: {
-            0: "The line lowers Lindoria's ROI, so a manager paid on ROI is unlikely to invest.",
+            0: "A 16% line pulls a 20% ROI down, so a manager paid on ROI is unlikely to invest.",
             1: "The line earns 16%, above the 12% cost of capital, so the group wants it.",
             2: "The manager would not invest, and investing would in fact suit the group."
           },
@@ -1802,7 +1802,7 @@
           options: [
             "Lindoria's older assets have a much lower net book value for the profit they earn",
             "Both divisions are judged on controllable profit",
-            "Lindoria's larger size gives it a larger RI on a similar return",
+            "Lindoria's larger capital base would give it a larger RI even at the same return as Marsvel",
             "Both divisions are charged the same 12% cost of capital",
             "ROI is expressed as a percentage"
           ],
@@ -1827,7 +1827,7 @@
         caption: "Calvexa Group: divisional results for the year ($'000)",
         head: ["Item", "Brakova", "Colvenna"],
         rows: [
-          ["Revenue", "18,400", "9,600"],
+          ["Revenue", "18,000", "9,500"],
           ["Profit after head office recharge", "2,520", "1,000"],
           ["Head office recharge", "360", "190"],
           ["Net book value of assets", "16,000", "8,500"],
@@ -1879,30 +1879,31 @@
         },
         {
           id: "cr-e2-01-3", type: "write", marks: 6, diff: 2,
-          stem: "Using the figures you have calculated and the information in the scenario, discuss the relative performance of Brakova and Colvenna, and the problems in comparing them.",
+          stem: "Using the figures you have calculated and the information in the scenario, discuss the relative performance of Brakova and Colvenna, and the problems in comparing them. Points made correctly on your own figures from the earlier tasks earn the marks, even if those figures are wrong.",
           guide: [
-            { p: "On net book value Brakova looks stronger (ROI about 18% against 14%); notes the figures from task 1.", m: 1 },
+            { p: "On net book value Brakova looks stronger (ROI 18.0% against 14.0%, or the learner's own task 1 figures).", m: 1 },
             { p: "On gross book value the ranking reverses (Colvenna about 11.9%, Brakova 9.6%): Brakova's high ROI comes mainly from old, heavily depreciated plant.", m: 1 },
             { p: "Brakova's RI (about $1.28m) is far higher than Colvenna's (about $0.34m), but RI is absolute and favours the larger division (Brakova has almost twice the capital and revenue).", m: 1 },
             { p: "Both divisions earn more than the 10% cost of capital, so both add value.", m: 1 },
             { p: "Colvenna is three years old in a growing market: its low current return may reflect start-up and investment for future profit; it should be judged against its own plan.", m: 1 },
+            { p: "Colvenna's revenue grew by 35% while Brakova's was flat: Colvenna's spending on new products and customers is cut from profit now but builds future profit; Brakova's manager deserves credit for tight cost control in a mature market.", m: 1 },
             { p: "The head office recharge is shared by revenue and outside managers' control, so it should be excluded when judging managers (controllable profit used).", m: 1 },
             { p: "The divisions face different markets and risks; one cost of capital of 10% for both may not be fair to the riskier, growing division.", m: 1 },
             { p: "Brakova's old plant will need replacing; its current ROI is not sustainable and flatters the manager.", m: 1 },
-            { p: "Other differences to check: depreciation and other accounting policies; non-financial measures (quality, customers, innovation) and benchmarks against similar outside businesses.", m: 1 }
+            { p: "The same depreciation and inventory policies remove one source of distortion; still look at the trend over several years, non-financial measures (quality, customers, new products) and benchmarks against similar outside businesses.", m: 1 }
           ],
-          model: "On the basis the group uses, ROI on net book value, Brakova looks the better division: 18.0% against Colvenna's 14.0%. Its residual income is also much higher, $1,280,000 against $340,000. Both divisions earn more than the 10% cost of capital, so both add value to the group.\n\nThese figures are not a fair comparison. Most of Brakova's plant is over eight years old and has been heavily depreciated, so its net book value of $16.0m is barely half its cost of $30.0m, while Colvenna's almost new plant is still near cost. On gross book value the ranking reverses: Colvenna earns 11.9% and Brakova only 9.6%. Much of Brakova's apparent advantage comes from old assets, which will soon need replacing, and its ROI will then fall. RI is also misleading as a comparison, because it is an absolute figure: Brakova has nearly twice Colvenna's capital and revenue, so it would show a larger RI on a similar return.\n\nThe divisions also differ in setting. Colvenna is only three years old in a fast-growing market and may still be building sales and investing for later profit, so it should be judged against its own plan rather than against a mature division. Its market is probably riskier, so a single 10% cost of capital may not be fair. The head office recharge, shared by revenue, is outside both managers' control and has rightly been removed. Before ranking the divisions the group should check that their accounting policies match and look at non-financial measures such as quality, customer satisfaction and new products, and compare each with similar outside businesses.",
+          model: "On the basis the group uses, ROI on net book value, Brakova looks the better division: 18.0% against Colvenna's 14.0%. Its residual income is also much higher, $1,280,000 against $340,000. Both divisions earn more than the 10% cost of capital, so both add value to the group.\n\nThese figures are not a fair comparison. Most of Brakova's plant is over eight years old and has been heavily depreciated, so its net book value of $16.0m is barely half its cost of $30.0m, while Colvenna's almost new plant is still near cost. On gross book value the ranking reverses: Colvenna earns 11.9% and Brakova only 9.6%. Much of Brakova's apparent advantage comes from old assets, which will soon need replacing, and its ROI will then fall. RI is also misleading as a comparison, because it is an absolute figure: Brakova has nearly twice Colvenna's capital and revenue, so it would show a larger RI on a similar return.\n\nThe divisions also differ in setting. Colvenna is only three years old in a fast-growing market and may still be building sales and investing for later profit, so it should be judged against its own plan rather than against a mature division. Its revenue grew by 35% while Brakova's was flat, and its spending on new products and customers, charged against profit now, should earn returns later; Brakova's manager, for her part, deserves credit for keeping costs tightly controlled. Its market is probably riskier, so a single 10% cost of capital may not be fair. The head office recharge, shared by revenue, is outside both managers' control and has rightly been removed. Both divisions use the same depreciation and inventory policies, so accounting policies do not explain the gap. Before ranking the divisions the group should also look at the trend over several years and at non-financial measures such as quality, customer satisfaction and new products, and compare each with similar outside businesses.",
           rev: []
         },
         {
           id: "cr-e2-01-4", type: "write", marks: 4, diff: 2,
-          stem: "Explain whether Brakova's manager is acting in the group's interest by refusing the assembly line, and whether basing bonuses on residual income would change her decision.",
+          stem: "Explain whether Brakova's manager is acting in the group's interest by refusing the assembly line, and whether basing bonuses on residual income would change her decision. Points made correctly on your own figures from the earlier tasks earn the marks, even if those figures are wrong.",
           guide: [
             { p: "The line earns 13%, above the 10% cost of capital, so it adds value and is in the group's interest (positive RI of $72,000).", m: 1 },
             { p: "It lowers Brakova's ROI (from 18.0% to about 17.3%) because 13% is below the division's current ROI, so a manager paid on ROI rejects it: a dysfunctional, not goal-congruent, decision.", m: 1 },
             { p: "Under RI any project earning above the cost of capital raises RI (Brakova's RI rises to about $1.35m), so she would accept: RI is more goal congruent.", m: 1 },
             { p: "Brakova's high ROI on old assets makes the problem worse: new assets at full cost look poor against written-down ones.", m: 1 },
-            { p: "Limits of RI: still based on one year's accounting profit and net book value; long-term investments should be appraised by NPV over their life.", m: 1 },
+            { p: "Limits of RI: still based on one year's accounting profit and net book value (the line's ROI and RI rise as it is depreciated); long-term investments should be appraised by NPV over their six-year life.", m: 1 },
             { p: "RI favours larger divisions, so targets should be set per division (for example, an increase in RI against budget).", m: 1 }
           ],
           model: "The line earns $312,000 a year on $2,400,000, a return of 13%, which is above the group's 10% cost of capital; its RI is a positive $72,000 a year. It therefore adds value, and the group would want Brakova to invest. Brakova's manager refuses because 13% is below her division's current ROI of 18.0%: taking the line would cut Brakova's ROI to about 17.3% and cost her the bonus. This is a dysfunctional decision, caused by a measure that is not goal congruent. The problem is made worse by Brakova's old, written-down plant, which makes any new asset at full cost look poor in comparison.\n\nIf bonuses were based on residual income, the decision would change. Any project earning more than the cost of capital raises RI, and with the line Brakova's RI rises from $1,280,000 to $1,352,000, so she would accept. RI does not solve every problem: it still uses one year's accounting profit and net book value, and it favours larger divisions, so targets should be set for each division, such as an increase in RI against budget, and major investments should still be appraised by NPV over their whole life.",
@@ -1972,13 +1973,14 @@
             { p: "At $14.00 the price is above Tailoring's outside price of $13.20, so Tailoring rationally buys all its fabric outside.", m: 1 },
             { p: "Weaving has 30,000 metres of spare capacity costing only $7.50 a metre to make, so the company pays $13.20 for fabric it could make for $7.50: a loss of $171,000 a year. Not goal congruent.", m: 1 },
             { p: "Market price is the right floor only at full capacity; with spare capacity the opportunity cost is nil and the minimum is $7.50, so the $14.00 price overstates Weaving's real cost.", m: 1 },
+            { p: "Weaving's manager is wrong that any price below $14.00 gives away profit: on its 30,000 idle metres any price above $7.50 adds to Weaving's contribution and profit, as fixed costs of $240,000 are paid anyway.", m: 1 },
             { p: "The outside market is not perfect for Weaving: it cannot sell all it makes at $14.00, so $14.00 is not a market price for the spare 30,000 metres.", m: 1 },
             { p: "Weaving's profit is understated by the contribution it could earn on internal sales; its manager is judged on idle capacity she cannot fill, which is unfair and demotivating.", m: 1 },
             { p: "Tailoring's profit is fair at the outside price, but its manager has no reason to consider the company's position: the policy rewards a decision bad for the company.", m: 1 },
             { p: "Managers keep their autonomy (free to buy outside), but autonomy without a goal-congruent price leads to sub-optimal decisions; head office may be tempted to intervene, which removes autonomy.", m: 1 },
             { p: "Buying the last 10,000 metres outside is right, as Weaving would need $13.50, more than $13.20; the policy errs only on the spare 30,000 metres.", m: 1 }
           ],
-          model: "The present policy prices all fabric at Weaving's outside price of $14.00. Tailoring can buy the same fabric outside for $13.20, so its manager, judged on Tailoring's profit, rationally buys all 40,000 metres outside. For the company this is a poor decision. Weaving has 30,000 metres of spare capacity, and fabric made with it costs the company only its variable cost of $7.50 a metre, since no outside sale is lost and the $0.50 of selling costs does not arise. The company is paying $13.20 for fabric it could make for $7.50, which costs it $171,000 a year. The policy is therefore not goal congruent. A market price is the right minimum only when the supplier is at full capacity and could sell everything at that price; Weaving cannot, so $14.00 overstates the true cost of supplying from spare capacity. For the last 10,000 metres, which would replace outside sales, Weaving would need $13.50, so buying those outside is correct.\n\nThe policy also distorts performance measurement. Weaving's profit is lower than it could be, because it misses the contribution it would earn on internal sales, and its manager is judged on idle capacity that the policy itself prevents her from filling, which is unfair and demotivating. Tailoring's profit looks reasonable, but its manager is rewarded for a decision that harms the company. The managers have full autonomy, yet autonomy without a goal-congruent price leads to sub-optimal decisions, and if head office responds by forcing internal trade, autonomy is lost instead.",
+          model: "The present policy prices all fabric at Weaving's outside price of $14.00. Tailoring can buy the same fabric outside for $13.20, so its manager, judged on Tailoring's profit, rationally buys all 40,000 metres outside. For the company this is a poor decision. Weaving has 30,000 metres of spare capacity, and fabric made with it costs the company only its variable cost of $7.50 a metre, since no outside sale is lost and the $0.50 of selling costs does not arise. The company is paying $13.20 for fabric it could make for $7.50, which costs it $171,000 a year. The policy is therefore not goal congruent. A market price is the right minimum only when the supplier is at full capacity and could sell everything at that price; Weaving cannot, so $14.00 overstates the true cost of supplying from spare capacity. Weaving's manager is therefore wrong to say that any lower price gives away profit: on its idle capacity any price above $7.50 adds to Weaving's contribution, as its $240,000 of fixed costs are paid anyway. For the last 10,000 metres, which would replace outside sales, Weaving would need $13.50, so buying those outside is correct.\n\nThe policy also distorts performance measurement. Weaving's profit is lower than it could be, because it misses the contribution it would earn on internal sales, and its manager is judged on idle capacity that the policy itself prevents her from filling, which is unfair and demotivating. Tailoring's profit looks reasonable, but its manager is rewarded for a decision that harms the company. The managers have full autonomy, yet autonomy without a goal-congruent price leads to sub-optimal decisions, and if head office responds by forcing internal trade, autonomy is lost instead.",
           rev: []
         },
         {

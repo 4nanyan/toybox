@@ -61,7 +61,7 @@
         { h: "Step 2: per scarce unit", t: "Divide by the scarce resource each product uses: **contribution per labour hour**, per kg or per machine hour." },
         { h: "Step 3: rank and allocate", t: "Make the highest-ranked product up to its demand, then the next, until the resource runs out. The last product made may only be partly made." },
         { h: "Commitments first", t: "If some units must be made (a contract, a minimum order), allocate the resource to them **first**, then rank the rest." },
-        { h: "Making or buying", t: "If items can be bought in, find the **extra cost of buying** per unit (buy price less variable cost to make) and divide by the scarce resource used to make one. Make those with the **highest saving per unit of resource**; buy the rest." },
+        { h: "Making or buying", t: "If items can be bought in, divide the **extra cost of buying** (buy price less variable cost to make) by the scarce resource making one uses. Make those with the **highest saving per unit of resource**; buy the rest." },
         { h: "Beyond the ranking", t: "Dropping a low-ranked product may lose customers who buy the range, harm quality or reliance on a supplier. The ranking is short-term and assumes contribution per unit is constant." }
       ],
       visual: {
@@ -265,9 +265,9 @@
       id: "c3a-01", o: "c3a", type: "mc", marks: 2, diff: 2,
       stem: "Thrandova Co makes products A and B. Using the data below, which resource or resources limit its output next month?",
       table: { caption: "Thrandova Co: next month", head: ["Item", "Product A", "Product B", "Available"], rows: [["Demand (units)", "1,500", "2,500", "-"], ["Labour hours per unit", "3", "2", "10,000 hours"], ["Material per unit", "2 kg", "4 kg", "12,000 kg"]] },
-      options: ["Labour only", "Material only", "Both labour and material", "Neither: demand is the limit"],
-      answer: 1,
-      wrong: { 0: "Labour needed is 1,500 x 3 + 2,500 x 2 = 9,500 hours, within the 10,000 available.", 2: "Labour is not short, so only one resource limits output.", 3: "Material needed is 13,000 kg, more than the 12,000 kg available." },
+      options: ["Labour only", "Neither: demand is the limit", "Both labour and material", "Material only"],
+      answer: 3,
+      wrong: { 0: "Labour needed is 1,500 x 3 + 2,500 x 2 = 9,500 hours, within the 10,000 available.", 1: "Material needed is 13,000 kg, more than the 12,000 kg available.", 2: "Labour is not short, so only one resource limits output." },
       why: "Compare need with availability: material needed = 1,500 x 2 + 2,500 x 4 = 13,000 kg against 12,000 kg, a shortfall; labour needs 9,500 of 10,000 hours.",
       rev: []
     },
@@ -382,12 +382,12 @@
       stem: "Why are fixed costs ignored when deciding the product mix with a limiting factor?",
       options: [
         "Because they are never paid in cash",
-        "Because they do not change whichever mix is chosen",
+        "Because they are always small compared with variable costs",
         "Because they are included in the selling price",
-        "Because they are always small compared with variable costs"
+        "Because they do not change whichever mix is chosen"
       ],
-      answer: 1,
-      wrong: { 0: "Most fixed costs are paid in cash; the point is that they do not change.", 2: "Prices may cover fixed costs, but that does not make them relevant to the mix.", 3: "Fixed costs can be very large; size is not the reason." },
+      answer: 3,
+      wrong: { 0: "Most fixed costs are paid in cash; the point is that they do not change.", 1: "Fixed costs can be very large; size is not the reason.", 2: "Prices may cover fixed costs, but that does not make them relevant to the mix." },
       why: "In the short term, fixed costs are the same whatever is made, so the best plan is simply the one with the most contribution.",
       rev: []
     },
@@ -426,7 +426,7 @@
       stem: "Xantillo Co's ranking by contribution per scarce labour hour puts its basic kettle last, so the plan makes none. Retailers buy the kettle together with Xantillo's toasters, which rank first. What should Xantillo consider before dropping the kettle?",
       options: [
         "Whether retailers would stop buying the toasters without the kettle",
-        "Whether the kettle's fixed overheads would be saved",
+        "Whether the kettle's share of fixed overheads would be saved by dropping it",
         "Whether the kettle has the lowest selling price",
         "Whether the kettle uses the most material"
       ],
@@ -440,12 +440,12 @@
       stem: "Yarnessa Co finds it has more than enough labour, material and machine time to meet demand for all its products next year. What is the best production plan?",
       options: [
         "Make only the product with the highest contribution per labour hour",
-        "Make every product up to its full demand",
+        "Make equal quantities of every product",
         "Use linear programming to choose the mix",
-        "Make equal quantities of every product"
+        "Make every product up to its full demand"
       ],
-      answer: 1,
-      wrong: { 0: "Ranking is needed only when a resource is scarce.", 2: "Linear programming is needed only when two or more resources are scarce.", 3: "There is no reason to limit any product below its demand." },
+      answer: 3,
+      wrong: { 0: "Ranking is needed only when a resource is scarce.", 1: "There is no reason to limit any product below its demand.", 2: "Linear programming is needed only when two or more resources are scarce." },
       why: "With no scarce resource, demand is the only limit, so every product with a positive contribution should be made up to its demand.",
       rev: []
     },
@@ -481,9 +481,9 @@
     {
       id: "c3b-02", o: "c3b", type: "mc", marks: 2, diff: 1,
       stem: "Bramtesk Co's material is in short supply. P earns a contribution of $40 a unit using 5 kg; Q earns $30 using 3 kg; R earns $50 using 10 kg. In what order should it make them?",
-      options: ["R, P, Q", "Q, P, R", "P, Q, R", "R, Q, P"],
-      answer: 1,
-      wrong: { 0: "This ranks by contribution per unit, ignoring the material each uses.", 2: "P earns $8 a kg, less than Q's $10 a kg.", 3: "R earns only $5 a kg, the least." },
+      options: ["R, P, Q", "R, Q, P", "P, Q, R", "Q, P, R"],
+      answer: 3,
+      wrong: { 0: "This ranks by contribution per unit, ignoring the material each uses.", 1: "R earns only $5 a kg, the least.", 2: "P earns $8 a kg, less than Q's $10 a kg." },
       why: "Contribution per kg: P $8, Q $10, R $5. With material scarce, rank Q, P, R.",
       rev: []
     },
@@ -519,7 +519,7 @@
         "Make those with the lowest variable cost to make",
         "Make those with the highest buy-in price",
         "Make those with the highest extra cost of buying per machine hour",
-        "Make those with the largest extra cost of buying per unit"
+        "Make those with the largest extra cost of buying per unit of component"
       ],
       answer: 2,
       wrong: { 0: "A cheap item may save little by being made, or use many hours.", 1: "The buy-in price alone ignores what making costs and the hours used.", 3: "The saving per unit ignores how many scarce hours each item uses." },
@@ -540,12 +540,12 @@
       stem: "When some components can be bought in and a resource is scarce, items are ranked by the extra cost of buying per ________. Which words correctly complete this sentence?",
       options: [
         "unit of the component",
-        "$1 of buy-in price",
-        "unit of the scarce resource",
-        "unit of fixed overhead"
+        "$1 of the component's buy-in price",
+        "unit of fixed overhead",
+        "unit of the scarce resource"
       ],
-      answer: 2,
-      wrong: { 0: "Per unit ignores how much of the scarce resource each item uses.", 1: "This compares the saving with the price, not with the resource.", 3: "Fixed overhead is not the limit." },
+      answer: 3,
+      wrong: { 0: "Per unit ignores how much of the scarce resource each item uses.", 1: "This compares the saving with the price, not with the resource.", 2: "Fixed overhead is not the limit." },
       why: "Making uses scarce resource and saves the extra cost of buying; the best use of the resource saves most per unit of it.",
       rev: []
     },
@@ -619,13 +619,13 @@
       id: "c3b-13", o: "c3b", type: "mc", marks: 2, diff: 2,
       stem: "Jedrosa Co makes three products and labour is its only limiting factor. Which of the following would NOT change its optimal production plan?",
       options: [
-        "A rise in the selling price of one product",
         "A rise in the company's fixed costs",
+        "A rise in the selling price of one product",
         "A fall in the labour hours available",
         "A rise in demand for the top-ranked product"
       ],
-      answer: 1,
-      wrong: { 0: "A price change alters that product's contribution per hour and possibly the ranking.", 2: "Fewer hours mean less of the lowest products can be made.", 3: "More demand for the top product takes more hours from the others." },
+      answer: 0,
+      wrong: { 1: "A price change alters that product's contribution per hour and possibly the ranking.", 2: "Fewer hours mean less of the lowest products can be made.", 3: "More demand for the top product takes more hours from the others." },
       why: "Fixed costs are the same whatever the mix, so they lower profit but leave the ranking and the plan unchanged.",
       rev: []
     },
@@ -674,9 +674,9 @@
     {
       id: "c3c-02", o: "c3c", type: "mc", marks: 2, diff: 1,
       stem: "Each unit of X needs 2 labour hours and each unit of Y needs 4. 1,000 labour hours are available. Which constraint represents labour?",
-      options: ["2x + 4y ≥ 1,000", "4x + 2y ≤ 1,000", "2x + 4y ≤ 1,000", "x + y ≤ 1,000"],
-      answer: 2,
-      wrong: { 0: "Hours used cannot exceed hours available, so the sign is ≤.", 1: "This attaches the hours to the wrong products.", 3: "This counts units, not hours used." },
+      options: ["2x + 4y ≥ 1,000", "4x + 2y ≤ 1,000", "x + y ≤ 1,000", "2x + 4y ≤ 1,000"],
+      answer: 3,
+      wrong: { 0: "Hours used cannot exceed hours available, so the sign is ≤.", 1: "This attaches the hours to the wrong products.", 2: "This counts units, not hours used." },
       why: "Hours used, 2 per X and 4 per Y, must not exceed the 1,000 hours available.",
       rev: []
     },
@@ -698,7 +698,7 @@
       id: "c3c-04", o: "c3c", type: "mc", marks: 2, diff: 2,
       stem: "On a linear programming graph, how is the optimal point found using the iso-contribution line?",
       options: [
-        "Move the line towards the origin until it meets the feasible region",
+        "Move the line towards the origin until it first meets the feasible region at a corner",
         "Move the line outwards, parallel, to the last corner of the feasible region it touches",
         "Draw the line through the centre of the feasible region",
         "Find where the line crosses the steepest constraint"
@@ -764,12 +764,12 @@
       stem: "Why are the constraints x ≥ 0 and y ≥ 0 included in a linear programming model?",
       options: [
         "To show that each product must make a profit",
-        "To stop the model planning negative output",
+        "To make the iso-contribution line pass through the origin",
         "To show that fixed costs must be covered",
-        "To make the iso-contribution line pass through the origin"
+        "To stop the model planning negative output"
       ],
-      answer: 1,
-      wrong: { 0: "They say nothing about profit.", 2: "Fixed costs are not part of the constraints.", 3: "The iso-contribution line is drawn wherever it is useful." },
+      answer: 3,
+      wrong: { 0: "They say nothing about profit.", 1: "The iso-contribution line is drawn wherever it is useful.", 2: "Fixed costs are not part of the constraints." },
       why: "Non-negativity constraints rule out negative quantities, which would be meaningless, so the feasible region stays on or above both axes.",
       rev: []
     },
@@ -787,12 +787,12 @@
       stem: "In a linear programming problem, the iso-contribution line turns out to be parallel to the binding constraint that forms one edge of the feasible region. What does this mean?",
       options: [
         "There is no feasible solution",
-        "Every point along that edge gives the same, maximum contribution",
+        "The constraint that forms that edge must have slack at the optimum",
         "The optimal point is at the origin",
-        "The constraint has slack"
+        "Every point along that edge gives the same, maximum contribution"
       ],
-      answer: 1,
-      wrong: { 0: "A feasible region still exists.", 2: "The origin gives nil contribution.", 3: "The edge's constraint is binding along its length." },
+      answer: 3,
+      wrong: { 0: "A feasible region still exists.", 1: "The edge's constraint is binding along its length.", 2: "The origin gives nil contribution." },
       why: "If the line is parallel to an edge, it touches the whole edge last, so every point on it, both end corners included, is optimal.",
       rev: []
     },
@@ -800,9 +800,9 @@
       id: "c3c-12", o: "c3c", type: "mc", marks: 2, diff: 2,
       stem: "Quillanto Co wishes to maximise C = 15x + 25y. The corners of its feasible region are shown below. Which corner is optimal?",
       table: { caption: "Quillanto Co: corners of the feasible region", head: ["Corner", "x", "y"], rows: [["A", "0", "300"], ["B", "150", "250"], ["C", "300", "100"], ["D", "350", "0"]] },
-      options: ["A", "B", "C", "D"],
-      answer: 1,
-      wrong: { 0: "A makes the most of y, the product with the higher unit contribution, but gives $7,500.", 2: "C gives $4,500 + $2,500 = $7,000.", 3: "D makes the most x but gives only $5,250." },
+      options: ["A", "D", "C", "B"],
+      answer: 3,
+      wrong: { 0: "A makes the most of y, the product with the higher unit contribution, but gives $7,500.", 1: "D makes the most x but gives only $5,250.", 2: "C gives $4,500 + $2,500 = $7,000." },
       why: "Contribution: A $7,500; B $2,250 + $6,250 = $8,500; C $7,000; D $5,250. B gives the most.",
       rev: []
     },
@@ -829,13 +829,13 @@
       id: "c3c-15", o: "c3c", type: "mc", marks: 2, diff: 2,
       stem: "Which of the following is NOT a step in solving a linear programming problem by graph?",
       options: [
-        "Defining the variables and the objective function",
-        "Plotting each constraint and shading the feasible region",
         "Ranking the products by contribution per unit of one resource",
+        "Plotting each constraint and shading the feasible region",
+        "Defining the variables and the objective function",
         "Finding the corner where the iso-contribution line last touches the region"
       ],
-      answer: 2,
-      wrong: { 0: "Defining x, y and the objective is the first step.", 1: "Plotting constraints gives the feasible region.", 3: "This identifies the optimal point." },
+      answer: 0,
+      wrong: { 1: "Plotting constraints gives the feasible region.", 2: "Defining x, y and the objective is the first step.", 3: "This identifies the optimal point." },
       why: "Ranking by one resource is the technique for a single limiting factor. LP replaces it when several resources are scarce.",
       rev: []
     },
@@ -844,13 +844,13 @@
       id: "c3d-01", o: "c3d", type: "mc", marks: 2, diff: 1,
       stem: "What is the shadow price of a scarce resource?",
       options: [
-        "Its normal purchase price",
         "The extra contribution one more unit of it would earn",
+        "Its normal purchase price",
         "The fixed cost of holding it",
-        "Its price on the open market"
+        "Its price on the open market, set by outside suppliers"
       ],
-      answer: 1,
-      wrong: { 0: "The normal price is a cost already in contribution, not the shadow price.", 2: "Holding costs are not the shadow price.", 3: "The market price is what it costs, not what it is worth to the business." },
+      answer: 0,
+      wrong: { 1: "The normal price is a cost already in contribution, not the shadow price.", 2: "Holding costs are not the shadow price.", 3: "The market price is what it costs, not what it is worth to the business." },
       why: "The shadow price measures how much total contribution would rise if one more unit of the scarce resource were available.",
       rev: []
     },
@@ -906,12 +906,12 @@
       stem: "A shadow price of $4 a kg has been worked out for material at Wexantra Co. Why might it not apply if the company obtained a further 10,000 kg?",
       options: [
         "Because shadow prices change every month",
-        "Because another constraint may become binding before 10,000 kg are used",
-        "Because the normal price of material would change",
-        "Because shadow prices apply only to labour"
+        "Because shadow prices apply only to labour",
+        "Because the normal purchase price of the material would rise with the extra order",
+        "Because another constraint may become binding before 10,000 kg are used"
       ],
-      answer: 1,
-      wrong: { 0: "Shadow prices change when the constraints change, not with the calendar.", 2: "The normal price is a separate matter from the extra contribution earned.", 3: "Any scarce resource can have a shadow price." },
+      answer: 3,
+      wrong: { 0: "Shadow prices change when the constraints change, not with the calendar.", 1: "Any scarce resource can have a shadow price.", 2: "The normal price is a separate matter from the extra contribution earned." },
       why: "The shadow price holds only while the same constraints bind. Add enough material and another resource, or demand, becomes the limit.",
       rev: []
     },
@@ -927,9 +927,9 @@
     {
       id: "c3d-08", o: "c3d", type: "mc", marks: 2, diff: 1,
       stem: "A shadow price is also known as a ________ price. Which word correctly completes this sentence?",
-      options: ["standard", "transfer", "dual", "market"],
-      answer: 2,
-      wrong: { 0: "A standard price is a planned cost per unit of input.", 1: "A transfer price is charged between divisions.", 3: "A market price is set outside the business." },
+      options: ["standard", "transfer", "market", "dual"],
+      answer: 3,
+      wrong: { 0: "A standard price is a planned cost per unit of input.", 1: "A transfer price is charged between divisions.", 2: "A market price is set outside the business." },
       why: "In linear programming, shadow prices come from the dual of the problem, so they are also called dual prices.",
       rev: []
     },
@@ -1035,13 +1035,13 @@
       id: "c3e-01", o: "c3e", type: "mc", marks: 2, diff: 1,
       stem: "In linear programming, what is slack?",
       options: [
-        "The amount by which a resource falls short of what is needed",
         "The amount of a resource left unused at the optimal solution",
+        "The amount by which a resource falls short of what is needed",
         "The extra contribution from one more unit of a resource",
         "The gap between budgeted and actual output"
       ],
-      answer: 1,
-      wrong: { 0: "A shortfall is what makes a resource scarce, the opposite of slack.", 2: "That is the shadow price.", 3: "That is a volume variance, not slack." },
+      answer: 0,
+      wrong: { 1: "A shortfall is what makes a resource scarce, the opposite of slack.", 2: "That is the shadow price.", 3: "That is a volume variance, not slack." },
       why: "Slack is the unused amount of a ≤ constraint at the optimum: what is available less what the optimal plan uses.",
       rev: []
     },
@@ -1120,7 +1120,7 @@
       options: [
         "The manager should be blamed for the idle hours",
         "The idle hours result from the plan, so the manager should not be blamed for them",
-        "Labour has a high shadow price, so overtime should be worked",
+        "Labour has a high shadow price, so the manager should arrange paid overtime at once",
         "Material has slack, so more material should be bought"
       ],
       answer: 1,
@@ -1292,7 +1292,7 @@
   cr: [
     {
       id: "cr-c3-01", area: "c", o: ["c3a", "c3c", "c3d", "c3e"],
-      scenario: "Tavrossa Co makes two garden furniture ranges: the Vela bench and the Cora table. Both use the same skilled labour, a special hardwood and the same finishing machines. For the next quarter, the skilled labour available is limited to 10,000 hours, because the company cannot recruit more trained staff in time, and its hardwood supplier can deliver only 10,800 kg. Finishing machines are available for 4,000 hours. The sales director believes no more than 1,500 Cora tables can be sold in the quarter; demand for the Vela is not limited. Fixed costs for the quarter are $60,000. The production director has always planned output by ranking the two products by contribution per labour hour, and wants to know whether that is still right now that hardwood is also short. The board has asked for the production plan that maximises profit, for advice on two offers, and for an explanation of what the results mean for managing performance. Offers: (1) an agency can supply up to 500 hours of skilled labour at $22 an hour; (2) a second hardwood supplier can deliver up to 1,000 kg at $8.50 a kg. Data per unit are below; labour is normally paid $14 an hour and hardwood costs $5 a kg.",
+      scenario: "Tavrossa Co makes two garden furniture ranges: the Vela bench and the Cora table. Both use the same skilled labour, a special hardwood and the same finishing machines. For the next quarter, the skilled labour available is limited to 10,000 hours, because the company cannot recruit more trained staff in time, and its hardwood supplier can deliver only 10,800 kg. Finishing machines are available for 4,000 hours. The sales director believes no more than 1,500 Cora tables can be sold in the quarter; demand for the Vela is not limited. Fixed costs for the quarter are $60,000. Tavrossa sells mainly to garden centres, which often order benches and tables together as sets, and its sales are strongest in spring and summer. Skilled staff are paid only for the hours they work, and the finishing machines are owned outright. The production director has always planned output by ranking the two products by contribution per labour hour, and wants to know whether that is still right now that hardwood is also short. The board has asked for the production plan that maximises profit, for advice on two offers, and for an explanation of what the results mean for managing performance. Offers: (1) an agency can supply up to 500 hours of skilled labour at $22 an hour; (2) a second hardwood supplier can deliver up to 1,000 kg at $8.50 a kg. Data per unit are below; labour is normally paid $14 an hour and hardwood costs $5 a kg.",
       table: { caption: "Tavrossa Co: per unit", head: ["Item", "Vela ($)", "Cora ($)"], rows: [["Selling price", "144", "148"], ["Hardwood (Vela 6 kg, Cora 4 kg at $5)", "30", "20"], ["Skilled labour (Vela 4 hours, Cora 5 hours at $14)", "56", "70"], ["Variable overhead", "10", "12"], ["Contribution", "48", "46"], ["Machine hours per unit", "1", "2"]] },
       items: [
         {
