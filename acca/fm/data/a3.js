@@ -705,7 +705,7 @@
     },
     {
       id: "a3c-11", o: "a3c", type: "match", marks: 2, diff: 1,
-      stem: "Are the following statements true or false?",
+      stem: "Are the following statements about these performance measures true or false?",
       rows: [
         "Return on equity is based on profit after tax.",
         "Return on capital employed uses profit after interest.",
@@ -821,7 +821,7 @@
       options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: listing rules apply to listed companies.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: codes often allow departures that are explained." },
-      why: "Codes such as many national corporate governance codes are principles-based: comply or explain. Listing rules are the conditions a stock exchange sets for the companies it lists.",
+      why: "Many national corporate governance codes are principles-based: comply or explain. Listing rules are the conditions a stock exchange sets for the companies it lists.",
       rev: []
     },
     {

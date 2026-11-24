@@ -514,7 +514,7 @@
     {
       id: "f2b-13", o: "f2b", type: "mc", marks: 2, diff: 2,
       stem: "Bowland Co has 6 million ordinary shares. Its profit after tax is $3.2m and it pays a preference dividend of $0.2m. It pays 40% of its earnings to ordinary shareholders as dividends. A suitable P/E ratio is 10. What is the value of an ordinary share?",
-      options: ["$5.33", "$2.00", "$5.00", "$6.00"],
+      options: ["$5.33", "$2.00", "$5.00", "$5.67"],
       answer: 2,
       wrong: {
         0: "This ignores the preference dividend, which does not belong to ordinary shareholders.",

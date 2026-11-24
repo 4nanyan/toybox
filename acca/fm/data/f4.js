@@ -175,10 +175,10 @@
     {
       id: "f4a-01", o: "f4a", type: "mc", marks: 2, diff: 1,
       stem: "Raoul, an investor, studies charts of past share prices to spot patterns that tell him when to buy and sell. What is the weakest form of market efficiency that, if it holds, would make his method unable to earn abnormal returns consistently?",
-      options: ["Semi-strong form", "Weak form", "Strong form", "None, because charts always work"],
-      answer: 1,
+      options: ["Weak form", "Semi-strong form", "Strong form", "None, because charts always work"],
+      answer: 0,
       wrong: {
-        0: "Semi-strong efficiency would also defeat charting, but it is not the weakest form that does.",
+        1: "Semi-strong efficiency would also defeat charting, but it is not the weakest form that does.",
         2: "Strong efficiency would defeat charting, but the weak form is enough.",
         3: "If even weak-form efficiency holds, charts of past prices cannot beat the market consistently."
       },
@@ -203,15 +203,15 @@
       stem: "A director of Dornoch Co bought shares a week before the company announced a large new contract and sold them at a large profit after the announcement. What does this suggest about the market for Dornoch's shares?",
       options: [
         "It is not weak-form efficient",
-        "It is not strong-form efficient",
         "It is strong-form efficient",
-        "It is not efficient in any form"
+        "It is not efficient in any form",
+        "It is not strong-form efficient"
       ],
-      answer: 1,
+      answer: 3,
       wrong: {
         0: "The director used private information, not past prices, so the case says nothing against weak-form efficiency.",
-        2: "In a strong-form efficient market, inside information would already be in the price, so no profit could be made.",
-        3: "Profiting from private information shows only that the strong form fails; the weaker forms may still hold."
+        1: "In a strong-form efficient market, inside information would already be in the price, so no profit could be made.",
+        2: "Profiting from private information shows only that the strong form fails; the weaker forms may still hold."
       },
       why: "Profit from information that was not yet public shows that prices did not reflect it: the market is not strong-form efficient. This is why insider dealing is illegal.",
       rev: []
@@ -265,14 +265,14 @@
         ]
       },
       options: [
+        "Semi-strong, as the price adjusted at once with no drift",
         "Weak form only, because prices react after the news",
-        "Semi-strong form, because the price adjusted at once and did not drift",
         "Strong form, because the price moved before the announcement",
         "No form, because the price moved by a large amount"
       ],
-      answer: 1,
+      answer: 0,
       wrong: {
-        0: "A weak-form only market could react slowly; this one reacted completely on the day.",
+        1: "A weak-form only market could react slowly; this one reacted completely on the day.",
         2: "The price did not move before day 0, so there is no sign that private information was already reflected.",
         3: "A large move in response to large news is exactly what an efficient market shows."
       },
@@ -297,14 +297,14 @@
       options: [
         "The market is strong-form efficient for this news",
         "The market is semi-strong efficient for this news",
-        "Investors trading on the announcement could have earned abnormal returns",
-        "The price reflected the news before it was announced"
+        "The price reflected the news before it was announced",
+        "Trading after the news could earn abnormal returns"
       ],
-      answer: 2,
+      answer: 3,
       wrong: {
         0: "A strong-form market would have priced the news before it became public; here the price was flat before day 0.",
         1: "In a semi-strong market the price would have adjusted at once, not drifted up for five days.",
-        3: "The price was flat before day 0, so the news was not reflected before the announcement."
+        2: "The price was flat before day 0, so the news was not reflected before the announcement."
       },
       why: "The price kept rising for days after the public announcement, so buying after the news earned abnormal returns. That is inconsistent with semi-strong efficiency.",
       rev: []
@@ -335,15 +335,15 @@
       id: "f4a-10", o: "f4a", type: "mc", marks: 2, diff: 2,
       stem: "What does most research find about the efficiency of the major stock markets?",
       options: [
+        "Broadly semi-strong, not strong-form, efficient",
         "They are strong-form efficient",
         "They are not even weak-form efficient",
-        "They are broadly semi-strong but not strong-form efficient",
         "They are strong-form but not weak-form efficient"
       ],
-      answer: 2,
+      answer: 0,
       wrong: {
-        0: "Insiders have been shown to profit from private information, so the strong form does not hold.",
-        1: "Studies find past prices give little or no edge, so the weak form broadly holds.",
+        1: "Insiders have been shown to profit from private information, so the strong form does not hold.",
+        2: "Studies find past prices give little or no edge, so the weak form broadly holds.",
         3: "The forms nest: a strong-form efficient market must also be weak-form efficient."
       },
       why: "Prices generally react quickly to published news and past prices give no reliable edge, but insiders can profit, so major markets are seen as semi-strong efficient.",
@@ -373,14 +373,14 @@
       options: [
         "Share prices react within minutes to an earnings announcement",
         "Directors can profit from information not yet published",
-        "Share prices drift for several weeks after an earnings announcement",
-        "Charting of past prices gives no consistent advantage"
+        "Charting of past prices gives no consistent advantage",
+        "Prices drift for weeks after an earnings announcement"
       ],
-      answer: 2,
+      answer: 3,
       wrong: {
         0: "A quick reaction to published news is what semi-strong efficiency predicts.",
         1: "Semi-strong efficiency does not cover private information, so insiders may still profit.",
-        3: "A semi-strong market is also weak-form efficient, so charting gives no edge."
+        2: "A semi-strong market is also weak-form efficient, so charting gives no edge."
       },
       why: "In a semi-strong market published news is reflected at once. A drift for weeks after an announcement would let investors earn abnormal returns from public information.",
       rev: []
@@ -440,13 +440,13 @@
       id: "f4b-01", o: "f4b", type: "mc", marks: 2, diff: 1,
       stem: "A valuer reduces the value of a holding in Jesmond Co, an unquoted company, below the value of similar listed shares. What is the main reason?",
       options: [
-        "Unquoted shares always pay lower dividends",
         "Unquoted shares are harder to sell",
+        "Unquoted shares always pay lower dividends",
         "Unquoted companies pay more corporation tax",
         "Unquoted shares have a higher nominal value"
       ],
-      answer: 1,
-      wrong: { 0: "Unquoted companies' dividends can be as high as listed ones'; the issue is selling the shares.", 2: "Being unquoted does not in itself change the tax rate.", 3: "Nominal value has no bearing on what shares are worth." },
+      answer: 0,
+      wrong: { 1: "Unquoted companies' dividends can be as high as listed ones'; the issue is selling the shares.", 2: "Being unquoted does not in itself change the tax rate.", 3: "Nominal value has no bearing on what shares are worth." },
       why: "Without a stock market listing, there is no ready market for the shares, so they lack marketability. Buyers want a lower price to compensate.",
       rev: []
     },
@@ -473,9 +473,9 @@
     {
       id: "f4b-04", o: "f4b", type: "mc", marks: 2, diff: 1,
       stem: "A study finds that, over many years, shares of the smallest listed companies earned higher returns than shares of the largest, even after allowing for their measured risk. Which pricing anomaly is this?",
-      options: ["The January effect", "The size effect", "The weekend effect", "The momentum effect"],
-      answer: 1,
-      wrong: { 0: "The January effect is a pattern of high returns in one month of the year.", 2: "The weekend effect is a pattern of low returns from Friday to Monday.", 3: "Momentum is the tendency of recent winners to keep winning for a while." },
+      options: ["The January effect", "The weekend effect", "The momentum effect", "The size effect"],
+      answer: 3,
+      wrong: { 0: "The January effect is a pattern of high returns in one month of the year.", 1: "The weekend effect is a pattern of low returns from Friday to Monday.", 2: "Momentum is the tendency of recent winners to keep winning for a while." },
       why: "The size effect is the finding that small companies' shares have earned higher returns than large ones', more than their measured risk explains.",
       rev: []
     },
@@ -526,15 +526,15 @@
       id: "f4b-08", o: "f4b", type: "mc", marks: 2, diff: 2,
       stem: "Shares in Oldcastle Co, a small listed company, trade only a few times a week. A pension fund wants to sell 12% of the company's shares this week. What price is it likely to achieve?",
       options: [
+        "Below the quoted price, as buyers are few",
         "Exactly the last quoted price",
         "A higher price, because a large holding is scarce",
-        "A price below the quoted price, because buyers are few",
         "A price set by the stock exchange for large sales"
       ],
-      answer: 2,
+      answer: 0,
       wrong: {
-        0: "The last price reflects small trades; a large sale in a thin market will move it.",
-        1: "Without control, a 12% stake does not command a premium, and few buyers means the price falls.",
+        1: "The last price reflects small trades; a large sale in a thin market will move it.",
+        2: "Without control, a 12% stake does not command a premium, and few buyers means the price falls.",
         3: "Stock exchanges do not set prices for large sales; buyers and sellers do."
       },
       why: "Thinly traded shares are illiquid: selling a large block quickly means accepting a lower price to attract buyers.",
@@ -590,12 +590,12 @@
       stem: "Which of the following is NOT a practical problem in valuing the shares of an unquoted company?",
       options: [
         "There is no market price to start from",
-        "Its share price changes many times a day",
         "Less information about it is published",
-        "Its shares would be hard to sell"
+        "Its shares would be hard to sell",
+        "Its price changes many times a day"
       ],
-      answer: 1,
-      wrong: { 0: "Having no market price is a central problem in valuing unquoted shares.", 2: "Limited published information adds to the buyer's risk.", 3: "Lack of marketability lowers the value and must be allowed for." },
+      answer: 3,
+      wrong: { 0: "Having no market price is a central problem in valuing unquoted shares.", 1: "Limited published information adds to the buyer's risk.", 2: "Lack of marketability lowers the value and must be allowed for." },
       why: "An unquoted company's shares are not traded on an exchange, so they have no price changing through the day; that describes a listed share.",
       rev: []
     },
@@ -613,9 +613,9 @@
     {
       id: "f4b-14", o: "f4b", type: "mc", marks: 2, diff: 1,
       stem: "Which phrase correctly completes this sentence? \"The number of a company's ordinary shares in issue multiplied by their market price gives its ________.\"",
-      options: ["enterprise value", "net asset value", "market capitalisation", "earnings yield"],
-      answer: 2,
-      wrong: { 0: "Enterprise value adds debt to the value of equity.", 1: "Net asset value comes from the statement of financial position, not the share price.", 3: "Earnings yield is EPS divided by the share price, a ratio, not a total value." },
+      options: ["market capitalisation", "enterprise value", "total net asset value", "earnings yield"],
+      answer: 0,
+      wrong: { 1: "Enterprise value adds debt to the value of equity.", 2: "Net asset value comes from the statement of financial position, not the share price.", 3: "Earnings yield is EPS divided by the share price, a ratio, not a total value." },
       why: "Market capitalisation is the market value of all the ordinary shares: shares in issue times the share price.",
       rev: []
     },
@@ -624,15 +624,15 @@
       stem: "An investment manager notices that Tarvin Co's shares have risen in January in each of the last five years and plans to buy every December. What is the main caution?",
       options: [
         "Calendar effects are illegal to trade on",
-        "The pattern may fade once known, or not survive dealing costs",
         "January returns are always negative in efficient markets",
-        "Past patterns guarantee the effect will continue"
+        "Past patterns guarantee the effect will continue",
+        "The pattern may fade, or not survive dealing costs"
       ],
-      answer: 1,
+      answer: 3,
       wrong: {
         0: "Trading on a public pattern is legal; the issue is whether it will last.",
-        2: "Efficient markets predict no reliable pattern in any month, not negative January returns.",
-        3: "Past patterns guarantee nothing; that is the point of the caution."
+        1: "Efficient markets predict no reliable pattern in any month, not negative January returns.",
+        2: "Past patterns guarantee nothing; that is the point of the caution."
       },
       why: "Anomalies such as the January effect often shrink once investors trade on them, and small gains may vanish after dealing costs. Five years of one share is also little evidence.",
       rev: []
@@ -641,12 +641,12 @@
     {
       id: "f4c-01", o: "f4c", type: "mc", marks: 2, diff: 1,
       stem: "Tomasz has no view of his own on shares in electric vehicle makers, but buys them because everyone at his office has been buying. Which behaviour does this show?",
-      options: ["Anchoring", "Herding", "Loss aversion", "Mental accounting"],
-      answer: 1,
+      options: ["Anchoring", "Loss aversion", "Mental accounting", "Herding"],
+      answer: 3,
       wrong: {
         0: "Anchoring is fixing on a reference figure such as a purchase price.",
-        2: "Loss aversion is feeling losses more than equal gains.",
-        3: "Mental accounting is treating money differently depending on where it came from or what it is for."
+        1: "Loss aversion is feeling losses more than equal gains.",
+        2: "Mental accounting is treating money differently depending on where it came from or what it is for."
       },
       why: "Herding is copying what others do instead of acting on one's own analysis. Herding can feed bubbles as more buyers follow a rising price.",
       rev: []
@@ -654,9 +654,9 @@
     {
       id: "f4c-02", o: "f4c", type: "mc", marks: 2, diff: 2,
       stem: "Ulrika trades shares several times a day, holds only three companies, and believes her research gives her an edge over professional analysts. Which bias best explains her behaviour?",
-      options: ["Herding", "Anchoring", "Loss aversion", "Overconfidence"],
-      answer: 3,
-      wrong: { 0: "She acts on her own view, not by copying others.", 1: "Nothing suggests she is fixed on a reference figure.", 2: "Her behaviour is driven by belief in her skill, not by fear of losses." },
+      options: ["Overconfidence", "Herding", "Anchoring", "Confirmation bias"],
+      answer: 0,
+      wrong: { 1: "She acts on her own view, not by copying others.", 2: "Nothing suggests she is fixed on a reference figure.", 3: "She is not described as filtering evidence; her trading reflects belief in her own skill." },
       why: "Overconfidence leads investors to overrate their skill and information, so they trade too often and diversify too little.",
       rev: []
     },
@@ -737,12 +737,12 @@
     {
       id: "f4c-09", o: "f4c", type: "mc", marks: 2, diff: 1,
       stem: "Which word correctly completes this sentence? \"Buying shares in the hope of selling them soon at a higher price, rather than for the income they pay, is ________.\"",
-      options: ["hedging", "speculation", "diversification", "arbitrage"],
-      answer: 1,
+      options: ["hedging", "diversification", "arbitrage", "speculation"],
+      answer: 3,
       wrong: {
         0: "Hedging reduces an existing risk; it does not seek gains from price moves.",
-        2: "Diversification spreads money across many investments to reduce risk.",
-        3: "Arbitrage profits from a price difference for the same asset in two places, with little risk."
+        1: "Diversification spreads money across many investments to reduce risk.",
+        2: "Arbitrage profits from a price difference for the same asset in two places, with little risk."
       },
       why: "Speculation is trading to profit from short-term price changes. It adds liquidity but can drive prices away from value.",
       rev: []
@@ -770,15 +770,15 @@
       stem: "After a market-wide panic, Zennor Co's share price has fallen 35%, although nothing has changed in its own forecasts. The board needs new equity finance this year. What does behavioural finance suggest?",
       options: [
         "Issue at once, because the price now equals fundamental value",
-        "A share issue now may sell shares below their fundamental value",
         "The fall reflects new information, so the issue price is fair",
-        "Panic selling has no effect on share prices in practice"
+        "Panic selling has no effect on share prices in practice",
+        "Issuing now may sell shares below fundamental value"
       ],
-      answer: 1,
+      answer: 3,
       wrong: {
         0: "Behavioural finance suggests the panic may have pushed the price below value, not to it.",
-        2: "Zennor's own forecasts are unchanged, so the fall is not explained by new information about it.",
-        3: "Panics are one of the main ways behaviour moves prices away from value."
+        1: "Zennor's own forecasts are unchanged, so the fall is not explained by new information about it.",
+        2: "Panics are one of the main ways behaviour moves prices away from value."
       },
       why: "Herding in a panic can push prices below fundamental value. Issuing shares then transfers value to new investors, so the board may delay or use other finance.",
       rev: []
@@ -800,9 +800,9 @@
     {
       id: "f4c-13", o: "f4c", type: "mc", marks: 2, diff: 2,
       stem: "Annika is sure Bexley Co's shares will rise. She reads every positive article about the company but skips its profit warning and two critical analyst reports. Which bias does this show?",
-      options: ["Herding", "Anchoring", "Confirmation bias", "Loss aversion"],
-      answer: 2,
-      wrong: { 0: "She is acting on her own view, not copying others.", 1: "She is not fixed on a reference figure such as a price.", 3: "She is not avoiding realising a loss; she is filtering evidence." },
+      options: ["Confirmation bias", "Herding", "Anchoring", "Representativeness"],
+      answer: 0,
+      wrong: { 1: "She is acting on her own view, not copying others.", 2: "She is not fixed on a reference figure such as a price.", 3: "She is not extrapolating a recent trend; she is filtering the evidence she reads." },
       why: "Confirmation bias is seeking and trusting evidence that supports what one already believes, and discounting evidence against it.",
       rev: []
     },
@@ -829,7 +829,7 @@
       id: "f4c-15", o: "f4c", type: "mc", marks: 2, diff: 2,
       stem: "Which of the following best describes behavioural finance?",
       options: [
-        "The study of how psychology affects investors' decisions and prices",
+        "How psychology shapes investors' decisions and prices",
         "The theory that prices reflect all available information",
         "A method of valuing shares from their dividends",
         "The study of how companies choose their dividend policy"
@@ -876,16 +876,16 @@
           id: "mtq-f4-01-2", type: "mc", marks: 2, diff: 2,
           stem: "What does the senior manager's profit suggest?",
           options: [
-            "The market is not weak-form efficient",
-            "The market is not strong-form efficient",
+            "The market is not even weak-form efficient",
             "The market is strong-form efficient",
-            "Chart reading earns abnormal returns"
+            "Chart reading earns abnormal returns",
+            "The market is not strong-form efficient"
           ],
-          answer: 1,
+          answer: 3,
           wrong: {
             0: "The manager used private information, not past prices, so weak-form efficiency is not tested.",
-            2: "Profit from secret information means the price did not reflect it, which strong-form efficiency rules out.",
-            3: "The manager did not use charts; the profit came from inside information."
+            1: "Profit from secret information means the price did not reflect it, which strong-form efficiency rules out.",
+            2: "The manager did not use charts; the profit came from inside information."
           },
           why: "Profiting from information that was not public shows that prices did not reflect all information: the strong form does not hold. Such trading is also illegal insider dealing.",
           rev: []

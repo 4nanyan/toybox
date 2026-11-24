@@ -131,7 +131,7 @@
     },
     {
       id: "a2a-02", o: "a2a", type: "mc", marks: 2, diff: 1,
-      stem: "In what order are the following usually set?",
+      stem: "In what order are an organisation's mission, corporate objectives, strategy and operational plans usually set?",
       options: [
         "Strategy, mission, corporate objectives, operational plans",
         "Corporate objectives, mission, operational plans, strategy",
@@ -225,7 +225,7 @@
     },
     {
       id: "a2a-09", o: "a2a", type: "match", marks: 2, diff: 1,
-      stem: "Are the following statements true or false?",
+      stem: "Are the following statements about objectives and strategy true or false?",
       rows: [
         "Financial objectives are usually expressed in figures.",
         "A mission statement normally sets quantified targets.",
