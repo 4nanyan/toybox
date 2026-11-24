@@ -54,7 +54,7 @@
       }
     },
     d7b: {
-      cap: "Improving future results",
+      cap: "Improving results",
       tldr: "Use variances to fix causes, update standards with what planning variances showed, and set targets that push for improvement.",
       icon: "growth",
       points: [
@@ -146,7 +146,7 @@
       }
     },
     d7d: {
-      cap: "Variances and motivation",
+      cap: "Motivation effects",
       tldr: "Variance targets motivate when fair and attainable, but can lead staff to chase favourable variances in ways that harm the business.",
       icon: "target",
       points: [
@@ -197,7 +197,7 @@
       }
     },
     d7e: {
-      cap: "Variances in JIT and TQM",
+      cap: "JIT, TQM and variances",
       tldr: "Traditional variances can push against JIT and TQM by rewarding bulk buying, overproduction, accepted waste and cost over quality.",
       icon: "cycle",
       points: [
@@ -343,7 +343,7 @@
         "Nothing, as each month is under the 5% limit",
         "Revise the standard usage upwards at once",
         "Investigate, because the variance is rising each month",
-        "Wait until the variance turns favourable"
+        "Wait until the variance turns favourable again on its own"
       ],
       answer: 2,
       wrong: {
@@ -359,15 +359,15 @@
       stem: "Yorvessa Co sets its standard times assuming no idle time, no breakdowns and the fastest pace ever recorded. Its labour efficiency variance has been adverse every month for two years. What does this most likely show?",
       options: [
         "The workforce is getting less efficient each year",
-        "The standard is unattainable, so the variance says little",
         "The labour rate in the standard is too low",
-        "The variances should be reported as planning variances"
+        "The variances should all be reported as planning variances",
+        "The standard is unattainable, so the variance says little"
       ],
-      answer: 1,
+      answer: 3,
       wrong: {
         0: "A constant adverse variance against an ideal standard does not show a decline.",
-        2: "Efficiency variances are about time, not the rate of pay.",
-        3: "Yorvessa chose the standard; the fix is a realistic standard, not relabelling the variance."
+        1: "Efficiency variances are about time, not the rate of pay.",
+        2: "Yorvessa chose the standard; the fix is a realistic standard, not relabelling the variance."
       },
       why: "An ideal standard cannot be met, so an adverse efficiency variance is built in. Before judging staff, the standard should be made attainable.",
       rev: []
@@ -460,7 +460,7 @@
     },
     {
       id: "d7a-15", o: "d7a", type: "mc", marks: 2, diff: 3,
-      stem: "Questrel Co's total labour efficiency variance against the original standard is $3,000 A. Because a new design was harder to make than planned, the standard hours were revised, giving a planning efficiency variance of $5,000 A. What is the operational efficiency variance, and what does it show?",
+      stem: "Questrel Co's total labour efficiency variance against the original standard is $3,000 A. Because a customer's change to the design made the product harder to make, the standard hours were revised, giving a planning efficiency variance of $5,000 A. What is the operational efficiency variance, and what does it show?",
       options: [
         "$2,000 A: staff were slower than the revised standard",
         "$8,000 A: staff were slower than both standards",
@@ -585,15 +585,15 @@
       id: "d7b-09", o: "d7b", type: "mc", marks: 2, diff: 2,
       stem: "Hesterix Ltd's assembly team has shown a favourable operational efficiency variance for four quarters, while other teams on the same work have not. What should management do?",
       options: [
-        "Find out how the team works and spread it to other teams",
         "Lower the team's targets to keep them motivated",
         "Ignore it, as favourable variances need no action",
-        "Treat it as a planning variance"
+        "Find out how the team works and spread it to other teams",
+        "Treat it as a planning variance and revise the team's standard"
       ],
-      answer: 0,
+      answer: 2,
       wrong: {
-        1: "The team is already beating its target; lowering it makes no sense.",
-        2: "Favourable variances can reveal good practice worth using elsewhere.",
+        0: "The team is already beating its target; lowering it makes no sense.",
+        1: "Favourable variances can reveal good practice worth using elsewhere.",
         3: "The team's own way of working is controllable, so it is operational."
       },
       why: "A lasting favourable variance in one team, but not others, suggests a better method that could improve everyone's performance; standards could later be tightened.",
@@ -1083,16 +1083,16 @@
       id: "d7d-11", o: "d7d", type: "mc", marks: 2, diff: 2,
       stem: "Priya, the buyer at Cestaro Co, bought a year's supply of material at once to win a large discount, giving a big favourable price variance. What is the most likely cost to the business?",
       options: [
-        "Higher storage, insurance and obsolescence costs",
         "An adverse sales price variance",
-        "A lower standard price next year",
-        "An adverse labour rate variance"
+        "A lower standard price set for the material next year",
+        "An adverse labour rate variance",
+        "Higher storage, insurance and obsolescence costs"
       ],
-      answer: 0,
+      answer: 3,
       wrong: {
-        1: "Buying decisions do not set selling prices.",
-        2: "The standard price is set on market prices, not on one bulk buy, and would not be a cost.",
-        3: "Pay rates are not affected by how material is bought."
+        0: "Buying decisions do not set selling prices.",
+        1: "The standard price is set on market prices, not on one bulk buy, and would not be a cost.",
+        2: "Pay rates are not affected by how material is bought."
       },
       why: "Bulk buying for a price variance builds stock, which costs money to hold, ties up cash and may spoil or become obsolete.",
       rev: []
@@ -1137,16 +1137,16 @@
       id: "d7d-14", o: "d7d", type: "mc", marks: 2, diff: 2,
       stem: "Jonas's team at Senvarro Co resists a new method that would cut costs in the long run, because it will slow output for the first few months. What is the most likely cause?",
       options: [
-        "The team is judged on monthly efficiency variances",
         "The team is judged on market share",
-        "The team's standards are revised every year",
-        "The team has a share of long-term profit"
+        "The team's standards are revised at the start of every year",
+        "The team has a share of long-term profit",
+        "The team is judged on monthly efficiency variances"
       ],
-      answer: 0,
+      answer: 3,
       wrong: {
-        1: "Market share is a sales measure and would not apply to a production team.",
-        2: "Annual revision of standards does not itself cause short-term resistance.",
-        3: "A share of long-term profit would encourage the new method."
+        0: "Market share is a sales measure and would not apply to a production team.",
+        1: "Annual revision of standards does not itself cause short-term resistance.",
+        2: "A share of long-term profit would encourage the new method."
       },
       why: "Short-term efficiency targets punish the early slowdown of a new method, so staff resist changes that would help the business later: short-termism.",
       rev: []
@@ -1174,15 +1174,15 @@
       id: "d7e-01", o: "d7e", type: "mc", marks: 2, diff: 1,
       stem: "Under just-in-time, why can a favourable material price variance be a warning sign?",
       options: [
-        "It may come from bulk buying that builds up inventory",
         "It shows the supplier was paid too much",
         "It is calculated on sales, not purchases",
-        "It means the standard price was set too low"
+        "It may come from bulk buying that builds up inventory",
+        "It means the standard price was set too low for the period"
       ],
-      answer: 0,
+      answer: 2,
       wrong: {
-        1: "A favourable variance means the price paid was below standard.",
-        2: "Price variances are based on purchases.",
+        0: "A favourable variance means the price paid was below standard.",
+        1: "Price variances are based on purchases.",
         3: "A favourable variance suggests a standard that is high, not low."
       },
       why: "JIT aims to hold almost no stock, so a discount won by bulk buying works against it, however good it makes the price variance look.",
@@ -1301,15 +1301,15 @@
       id: "d7e-09", o: "d7e", type: "mc", marks: 2, diff: 2,
       stem: "Why do monthly departmental variance reports suit a JIT production line poorly?",
       options: [
-        "They arrive too late to act on problems as they happen",
-        "They are always prepared on a marginal costing basis",
+        "They are always prepared on a marginal costing basis only",
         "They show only favourable variances",
+        "They arrive too late to act on problems as they happen",
         "They include too much non-financial information"
       ],
-      answer: 0,
+      answer: 2,
       wrong: {
-        1: "Reports can use either costing basis; that is not the problem.",
-        2: "Variance reports show favourable and adverse variances.",
+        0: "Reports can use either costing basis; that is not the problem.",
+        1: "Variance reports show favourable and adverse variances.",
         3: "Variance reports are mainly financial, which is part of the problem."
       },
       why: "A JIT line holds no buffer stock, so problems must be seen and fixed at once; a report weeks later is too slow and organised by department rather than by process.",
@@ -1401,12 +1401,12 @@
   mtq: [
     {
       id: "mtq-d7-01", area: "d", o: ["d7a", "d7b", "d7d", "d7e"],
-      scenario: "Oakhurst Kitchens makes fitted kitchen units. To cut costs, Nadia Vell, the purchasing manager, switched in March to a cheaper grade of timber. The production manager, Colm Dray, says the timber splits more often: all of the material usage variance for the month came from offcuts and splits, and 300 of the extra labour hours were spent reworking split panels. Oakhurst investigates any variance, favourable or adverse, greater than 5% of the related standard cost of actual output. Nadia earns a bonus for favourable price variances. The board is also considering a move to just-in-time production and total quality management next year.",
-      table: { caption: "Oakhurst Kitchens: variances for March", head: ["Variance", "Amount", "Standard cost of actual output"], rows: [["Material price", "$6,000 F", "$150,000"], ["Material usage", "$9,500 A", "$150,000"], ["Labour rate", "$1,200 A", "$96,000"], ["Labour efficiency", "$5,600 A", "$96,000"], ["Standard labour rate", "$16 an hour", ""]] },
+      scenario: "Brennick Kitchens makes fitted kitchen units. To cut costs, Nadia Vell, the purchasing manager, switched in March to a cheaper grade of timber. The production manager, Colm Dray, says the timber splits more often: all of the material usage variance for the month came from offcuts and splits, and 300 of the extra labour hours were spent reworking split panels. Brennick investigates any variance, favourable or adverse, greater than 5% of the related standard cost of actual output. Nadia earns a bonus for favourable price variances. The board is also considering a move to just-in-time production and total quality management next year.",
+      table: { caption: "Brennick Kitchens: variances for March", head: ["Variance", "Amount", "Standard cost of actual output"], rows: [["Material price", "$6,000 F", "$150,000"], ["Material usage", "$9,500 A", "$150,000"], ["Labour rate", "$1,200 A", "$96,000"], ["Labour efficiency", "$5,600 A", "$96,000"], ["Standard labour rate", "$16 an hour", ""]] },
       items: [
         {
           id: "mtq-d7-01-1", type: "num", marks: 2, diff: 2,
-          stem: "What was the net cost to Oakhurst of the switch to cheaper timber in March, taking into account all the variances it caused? Give your answer to the nearest $.",
+          stem: "What was the net cost to Brennick of the switch to cheaper timber in March, taking into account all the variances it caused? Give your answer to the nearest $.",
           answer: { value: 8300, dp: 0, unit: "$" },
           steps: [
             "Material price variance = $6,000 F.",
@@ -1419,7 +1419,7 @@
         },
         {
           id: "mtq-d7-01-2", type: "mr", marks: 2, diff: 2,
-          stem: "Under Oakhurst's 5% rule, which TWO variances should be investigated?",
+          stem: "Under Brennick's 5% rule, which TWO variances should be investigated?",
           options: ["Material price", "Material usage", "Labour rate", "Labour efficiency"],
           answer: [1, 3],
           wrong: {
@@ -1449,7 +1449,7 @@
         },
         {
           id: "mtq-d7-01-4", type: "match", marks: 2, diff: 2,
-          stem: "If Oakhurst moves to just-in-time production and total quality management, are the following statements true or false?",
+          stem: "If Brennick moves to just-in-time production and total quality management, are the following statements true or false?",
           rows: [
             "Nadia's bonus on price variances would conflict with JIT's need for reliable, quality supply.",
             "An allowance for normal loss in the timber standard fits TQM's aim of zero defects.",

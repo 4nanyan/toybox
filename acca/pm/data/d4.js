@@ -479,13 +479,13 @@
       id: "d4b-04", o: "d4b", type: "match", marks: 2, diff: 2,
       stem: "A switch to a cheaper material mix causes each effect below. Which variance is each most likely to appear in?",
       rows: [
-        "The cheaper blend is harder to work and takes longer to process.",
-        "Fewer kg of good output come from each batch.",
         "Customers will only pay less for the lower-grade product.",
-        "Customers buy fewer units."
+        "The cheaper blend is harder to work and takes longer to process.",
+        "Customers buy fewer units.",
+        "Fewer kg of good output come from each batch."
       ],
       cols: ["Labour efficiency", "Material yield", "Sales price", "Sales volume"],
-      answer: [0, 1, 2, 3],
+      answer: [2, 0, 3, 1],
       why: "Slower processing shows in labour efficiency; less output from input is yield; lower prices are the sales price variance; fewer units sold is the sales volume variance.",
       rev: []
     },
@@ -609,7 +609,7 @@
     },
     {
       id: "d4b-12", o: "d4b", type: "mc", marks: 2, diff: 2,
-      stem: "Lanthorn Bakeries changes to a cheaper flour blend. The dough is wetter and machines must run more slowly. Which variance is the slower running most likely to make adverse?",
+      stem: "Lanthorn Bakeries changes to a cheaper flour blend. The dough is wetter and machines must run more slowly. Variable overhead is charged per machine hour. Which variance is the slower running most likely to make adverse?",
       options: [
         "Direct labour rate variance for the month",
         "Variable overhead efficiency variance",
@@ -873,13 +873,13 @@
       id: "d4d-02", o: "d4d", type: "match", marks: 2, diff: 2,
       stem: "Match each production problem to the control best suited to it.",
       rows: [
-        "Poor-quality material from suppliers lowers yield.",
         "Machines break down and spoil part-finished batches.",
-        "Operators measure ingredients inconsistently.",
-        "Small faults keep recurring and staff have ideas to fix them."
+        "Small faults keep recurring and staff have ideas to fix them.",
+        "Poor-quality material from suppliers lowers yield.",
+        "Operators measure ingredients inconsistently."
       ],
       cols: ["Supplier quality agreements", "Preventive maintenance", "Training and set procedures", "Quality circles"],
-      answer: [0, 1, 2, 3],
+      answer: [1, 3, 0, 2],
       why: "Controls should fit causes: input quality through suppliers, breakdowns through maintenance, inconsistent work through training and procedures, recurring faults through staff-led improvement groups.",
       rev: []
     },
@@ -1160,7 +1160,7 @@
   cr: [
     {
       id: "cr-d4-01", area: "d", o: ["d4a", "d4b", "d4c", "d4d"],
-      scenario: "Quillfern Co makes an exterior masonry paint, sold mainly to builders' merchants under the Quillfern brand, which is known for covering well in one coat. The paint is made in batches by blending three ingredients that can partly be substituted for each other: a filler, a pigment and a resin. The standard cost card for a batch is shown in the first table; 100 litres of input should give 90 litres of paint, because some is lost in normal mixing and filtering.\n\nIn October a new production manager, Dario, joined. His bonus is 10% of any favourable total of the material variances each month. He changed the blend to use more filler and less resin than the recipe sets, saying the paint was 'just as good'. The purchasing manager, Hana, buys all three ingredients and is judged on the price variances; the price of filler rose in October because Quillfern had to buy extra quantities at short notice.\n\nOctober's actual figures are in the second table. In the same month the quality team found that the paint's thickness was below specification on 14 of the 40 batches tested, the customer service team logged 38 complaints that the paint needed a second coat (against about 5 in a normal month), and one large merchant asked for a 4% discount on its next order before it would buy again. The finance director wants to understand the material variances and to decide whether the new blend should be kept.",
+      scenario: "Quillfern Co makes an exterior masonry paint, sold mainly to builders' merchants under the Quillfern brand, which is known for covering well in one coat. The paint is made in batches by blending three ingredients that can partly be substituted for each other: a filler, a pigment and a resin. The standard cost card for a batch is shown in the first table; 100 litres of input should give 90 litres of paint, because some is lost in normal mixing and filtering.\n\nIn October a new production manager, Dario, joined. His bonus is 10% of any favourable total of the material variances each month. He changed the blend to use more filler and less resin than the recipe sets, saying the paint was 'just as good'. The purchasing manager, Hana, buys all three ingredients and is judged on the price variances; the price of filler rose in October because Quillfern had to buy extra quantities at short notice.\n\nOctober's actual figures are in the second table. In the same month the quality team found that the paint's thickness was below specification on 14 of the 40 batches tested, the customer service team logged 38 complaints that the paint needed a second coat (against about 5 in a normal month), and one large merchant asked for a 4% discount on its next order before it would buy again. The finance director wants to understand the material variances and to decide whether the new blend should be kept. At present the only production report she receives is the monthly variance statement, issued about ten days after each month ends.",
       table: {
         caption: "Quillfern Co: standard batch (100 litres of input give 90 litres of paint) and actual results for October",
         head: ["Ingredient", "Standard litres per batch", "Standard price per litre", "Actual litres used", "Actual cost"],

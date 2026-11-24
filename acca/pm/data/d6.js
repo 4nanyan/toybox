@@ -99,7 +99,7 @@
       }
     },
     d6c: {
-      cap: "Planning and operational",
+      cap: "Splitting variances",
       tldr: "Split each variance into planning (original v revised standard) and operational (revised standard v actual) for materials, labour and sales.",
       icon: "arrows",
       points: [
@@ -415,7 +415,7 @@
         "Overtime worked because jobs were poorly scheduled",
         "A national pay award binding every firm in the industry",
         "Agency staff hired after the firm's own staff resigned",
-        "A bonus the manager agreed to clear a backlog"
+        "A one-off bonus the manager agreed to pay to clear a backlog"
       ],
       answer: 1,
       wrong: {
@@ -843,7 +843,7 @@
       id: "d6d-01", o: "d6d", type: "mc", marks: 2, diff: 2,
       stem: "Sarvello Co pays its buyer a bonus based on the operational material price variance. The buyer also proposes the revised standard price each quarter. What is the main risk?",
       options: [
-        "The buyer will report the planning variance too early",
+        "The buyer will report the planning variance before the quarter has ended",
         "The buyer will propose a revised price above the true market price",
         "The original standard price will be set too high",
         "The buyer will buy too little material to meet output"
@@ -883,7 +883,7 @@
         "Letting each manager set the revised standards for their own area",
         "Revising standards whenever a variance exceeds 10% of budget",
         "Approval of revisions by an independent party, based on external evidence",
-        "Reporting only the operational variances to senior management"
+        "Reporting only the operational variances, not planning ones, to senior management"
       ],
       answer: 2,
       wrong: {
@@ -995,7 +995,7 @@
       options: [
         "Independent evidence for each revision",
         "Approval by the budget committee",
-        "Review of planning variances by the board",
+        "Regular review of planning variances by the full board each quarter",
         "Revisions proposed and approved by the manager judged"
       ],
       answer: 3,
