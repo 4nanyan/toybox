@@ -489,6 +489,35 @@
       why: "Variability and simultaneity mean each job differs and is delivered as it is used, so defining and costing a standard unit to target is the real difficulty.",
       rev: []
     },
+    {
+      id: "b2b-13", o: "b2b", type: "mc", marks: 2, diff: 2,
+      stem: "Pollard Eye Clinic wants to apply target costing to its routine eye test, but each optician runs the test differently. Which change would help most?",
+      options: [
+        "Letting each optician keep their own method",
+        "Pricing each test after it has been carried out",
+        "Recording only the clinic's total annual cost",
+        "Defining a standard test with set steps and times"
+      ],
+      answer: 3,
+      wrong: { 0: "Different methods keep the variability that makes a unit cost hard to set.", 1: "Pricing after the event gives no target price to work back from.", 2: "A total annual cost cannot show the cost of one test." },
+      why: "A standard test with defined steps and times reduces variability, so the service has a unit whose cost can be estimated and compared with a target cost.",
+      rev: []
+    },
+    {
+      id: "b2b-14", o: "b2b", type: "mr", marks: 2, diff: 2,
+      stem: "Skylane, a budget airline, uses target costing for its seats. Which TWO features of its service make target costing easier than for most services?",
+      options: [
+        "Its seats and routes are standard and repeated every day",
+        "Every flight is designed afresh for each passenger",
+        "Rivals publish fares, giving a clear market price",
+        "It faces no competition on any route",
+        "Its costs are almost all raw materials"
+      ],
+      answer: [0, 2],
+      wrong: { 1: "Flights are standard, not bespoke; bespoke design would make target costing harder.", 3: "Budget airlines compete hard on price.", 4: "Airline costs are mostly fuel, staff, aircraft and airport charges, not raw materials." },
+      why: "A standard, repeated service gives a clear unit to cost, and published rival fares give the market price from which a target cost is worked back.",
+      rev: []
+    },
 
     // b2c: closing a target cost gap
     {

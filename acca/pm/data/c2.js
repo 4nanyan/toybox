@@ -132,7 +132,7 @@
         { t: "Weighted C/S ratio", d: "The C/S ratio of several products together, total contribution divided by total revenue in the planned mix." }
       ],
       example: {
-        scenario: "Nethercott Co sells two products. Budgeted revenue is $200,000 for Product A, with a C/S ratio of 30%, and $300,000 for Product B, with a C/S ratio of 45%. Fixed costs are $156,000.",
+        scenario: "Nethervex Co sells two products. Budgeted revenue is $200,000 for Product A, with a C/S ratio of 30%, and $300,000 for Product B, with a C/S ratio of 45%. Fixed costs are $156,000.",
         steps: [
           "Contribution of A = $200,000 x 30% = $60,000.",
           "Contribution of B = $300,000 x 45% = $135,000.",
@@ -279,14 +279,14 @@
         { t: "Sensitivity analysis", d: "Testing how much an answer changes when one estimate changes, to see which estimates matter most." }
       ],
       example: {
-        scenario: "Lanmore Co sells products L and M. L earns a contribution of $10 a unit and M $30. Fixed costs are $120,000. The budget assumes a 1:1 mix in units, but sales staff expect a 3:1 mix in favour of L.",
+        scenario: "Lanvorra Co sells products L and M. L earns a contribution of $10 a unit and M $30. Fixed costs are $120,000. The budget assumes a 1:1 mix in units, but sales staff expect a 3:1 mix in favour of L.",
         steps: [
           "1:1 mix: average contribution = ($10 + $30) ÷ 2 = $20; break-even = $120,000 ÷ $20 = 6,000 units.",
           "3:1 mix: average contribution = (3 x $10 + $30) ÷ 4 = $15.",
           "Break-even = $120,000 ÷ $15 = 8,000 units.",
           "The same fixed costs need a third more units, purely because the mix moved."
         ],
-        answer: "Lanmore's break-even rises from 6,000 to 8,000 units if the mix shifts to L, so a CVP answer holds only for the mix assumed."
+        answer: "Lanvorra's break-even rises from 6,000 to 8,000 units if the mix shifts to L, so a CVP answer holds only for the mix assumed."
       },
       traps: [
         { wrong: "Break-even is a fixed fact about the business.", right: "It changes with price, cost, fixed costs and the mix, and is an estimate." },
@@ -508,7 +508,7 @@
     // c2b: break-even point and margin of safety
     {
       id: "c2b-01", o: "c2b", type: "num", marks: 2, diff: 1,
-      stem: "Hathery Co sells one product at $30 a unit. Variable cost is $18 a unit and fixed costs are $84,000 a year. What is the break-even point in units? Give your answer to the nearest unit.",
+      stem: "Hathrova Co sells one product at $30 a unit. Variable cost is $18 a unit and fixed costs are $84,000 a year. What is the break-even point in units? Give your answer to the nearest unit.",
       answer: { value: 7000, dp: 0, unit: "units" },
       steps: [
         "Contribution per unit = $30 - $18 = $12.",
@@ -565,7 +565,7 @@
     },
     {
       id: "c2b-06", o: "c2b", type: "num", marks: 2, diff: 2,
-      stem: "Marrick Co sells one product at $45 with a variable cost of $27, and its fixed costs are $180,000. It plans to rent extra premises, adding $36,000 to fixed costs, with price and unit cost unchanged. What will the new break-even point be in units? Give your answer to the nearest unit.",
+      stem: "Marovex Co sells one product at $45 with a variable cost of $27, and its fixed costs are $180,000. It plans to rent extra premises, adding $36,000 to fixed costs, with price and unit cost unchanged. What will the new break-even point be in units? Give your answer to the nearest unit.",
       answer: { value: 12000, dp: 0, unit: "units" },
       steps: [
         "Contribution per unit = $45 - $27 = $18.",
@@ -703,7 +703,7 @@
     },
     {
       id: "c2c-03", o: "c2c", type: "mc", marks: 2, diff: 2,
-      stem: "Yarrowby Co sells product P (revenue $150,000, C/S ratio 20%) and product Q (revenue $50,000, C/S ratio 60%) in a constant mix. What is the C/S ratio of the mix?",
+      stem: "Yarrovia Co sells product P (revenue $150,000, C/S ratio 20%) and product Q (revenue $50,000, C/S ratio 60%) in a constant mix. What is the C/S ratio of the mix?",
       options: ["40%", "30%", "80%", "50%"],
       answer: 1,
       wrong: { 0: "This is a simple average of 20% and 60%, ignoring that P has three times Q's revenue.", 2: "This adds the two ratios together.", 3: "This weights each ratio by the other product's revenue, the wrong way round." },
@@ -723,7 +723,7 @@
     },
     {
       id: "c2c-05", o: "c2c", type: "mc", marks: 2, diff: 2,
-      stem: "Ashbridge Vale Co sells two products in a constant mix. Product H has a C/S ratio of 50% and product J a C/S ratio of 25%. If the mix shifts so that a larger share of revenue comes from H, with fixed costs unchanged, what happens to break-even revenue?",
+      stem: "Ashbravia Co sells two products in a constant mix. Product H has a C/S ratio of 50% and product J a C/S ratio of 25%. If the mix shifts so that a larger share of revenue comes from H, with fixed costs unchanged, what happens to break-even revenue?",
       options: [
         "It rises, because H is the larger product",
         "It falls, because the weighted C/S ratio rises",
@@ -737,7 +737,7 @@
     },
     {
       id: "c2c-06", o: "c2c", type: "num", marks: 2, diff: 1,
-      stem: "Brixendale Co expects sales revenue of $250,000, earned at a C/S ratio of 28%. Fixed costs are $50,000. What profit does it expect? Give your answer to the nearest $.",
+      stem: "Brixvento Co expects sales revenue of $250,000, earned at a C/S ratio of 28%. Fixed costs are $50,000. What profit does it expect? Give your answer to the nearest $.",
       answer: { value: 20000, dp: 0, unit: "$" },
       steps: [
         "Contribution = $250,000 x 28% = $70,000.",
@@ -770,7 +770,7 @@
     },
     {
       id: "c2c-09", o: "c2c", type: "num", marks: 2, diff: 2,
-      stem: "Dunmallow Co sells products A and B in a constant ratio of 2 units of A to 1 unit of B. A sells for $20 with a variable cost of $12; B sells for $50 with a variable cost of $25. What is the C/S ratio of the mix? Give your answer as a percentage, to one decimal place.",
+      stem: "Dunmavex Co sells products A and B in a constant ratio of 2 units of A to 1 unit of B. A sells for $20 with a variable cost of $12; B sells for $50 with a variable cost of $25. What is the C/S ratio of the mix? Give your answer as a percentage, to one decimal place.",
       answer: { value: 45.6, dp: 1, unit: "%" },
       steps: [
         "Revenue per batch (2 A + 1 B) = 2 x $20 + $50 = $90.",
@@ -806,7 +806,7 @@
     },
     {
       id: "c2c-12", o: "c2c", type: "mc", marks: 2, diff: 2,
-      stem: "Leila, sales director of Elmbrook Vale Co, must choose which of two products to promote with an advertising campaign expected to add $100,000 of revenue to whichever is chosen. Product F has a C/S ratio of 32% and product G a C/S ratio of 41%. Fixed costs are unaffected. Which statement is correct?",
+      stem: "Leila, sales director of Elmbrisa Co, must choose which of two products to promote with an advertising campaign expected to add $100,000 of revenue to whichever is chosen. Product F has a C/S ratio of 32% and product G a C/S ratio of 41%. Fixed costs are unaffected. Which statement is correct?",
       options: [
         "Promote F: it has the lower C/S ratio, so it needs more help",
         "Promote G: the extra revenue would add $9,000 more contribution",
@@ -820,7 +820,7 @@
     },
     {
       id: "c2c-13", o: "c2c", type: "num", marks: 2, diff: 2,
-      stem: "Felbrigg Moor Co sells a product for $60, with a variable cost of $36, giving a C/S ratio of 40%. Its supplier will raise material prices next year, adding $3 to the variable cost per unit. The selling price will not change. What will the new C/S ratio be? Give your answer as a percentage, to the nearest whole number.",
+      stem: "Felbrandt Co sells a product for $60, with a variable cost of $36, giving a C/S ratio of 40%. Its supplier will raise material prices next year, adding $3 to the variable cost per unit. The selling price will not change. What will the new C/S ratio be? Give your answer as a percentage, to the nearest whole number.",
       answer: { value: 35, dp: 0, unit: "%" },
       steps: [
         "New variable cost = $36 + $3 = $39.",
@@ -846,7 +846,7 @@
     },
     {
       id: "c2c-15", o: "c2c", type: "mc", marks: 2, diff: 3,
-      stem: "Garnwell Co sells products P and Q in a constant mix in which Q's revenue is three times P's. P has a C/S ratio of 50% and Q 30%. Fixed costs are $70,000. How much revenue from Q is earned at the break-even point?",
+      stem: "Garnivo Co sells products P and Q in a constant mix in which Q's revenue is three times P's. P has a C/S ratio of 50% and Q 30%. Fixed costs are $70,000. How much revenue from Q is earned at the break-even point?",
       options: ["$200,000", "$150,000", "$233,333", "$50,000"],
       answer: 1,
       wrong: { 0: "This is the total break-even revenue of the mix, not Q's share.", 2: "This divides fixed costs by Q's ratio alone, as if only Q were sold.", 3: "This is P's share of break-even revenue." },
@@ -856,7 +856,7 @@
     // c2d: target profit
     {
       id: "c2d-01", o: "c2d", type: "num", marks: 2, diff: 1,
-      stem: "Harnmoor Co sells one product with a contribution of $15 a unit. Fixed costs are $90,000 and it wants a profit of $30,000. How many units must it sell? Give your answer to the nearest unit.",
+      stem: "Harnovex Co sells one product with a contribution of $15 a unit. Fixed costs are $90,000 and it wants a profit of $30,000. How many units must it sell? Give your answer to the nearest unit.",
       answer: { value: 8000, dp: 0, unit: "units" },
       steps: [
         "Required contribution = $90,000 + $30,000 = $120,000.",
@@ -867,7 +867,7 @@
     },
     {
       id: "c2d-02", o: "c2d", type: "num", marks: 2, diff: 1,
-      stem: "Inchgarve Co has a C/S ratio of 35% and fixed costs of $150,000. What sales revenue does it need to make a profit of $60,000? Give your answer to the nearest $.",
+      stem: "Inchavo Co has a C/S ratio of 35% and fixed costs of $150,000. What sales revenue does it need to make a profit of $60,000? Give your answer to the nearest $.",
       answer: { value: 600000, dp: 0, unit: "$" },
       steps: [
         "Required contribution = $150,000 + $60,000 = $210,000.",
@@ -887,7 +887,7 @@
     },
     {
       id: "c2d-04", o: "c2d", type: "num", marks: 2, diff: 2,
-      stem: "Kellbrook Co plans to sell 10,000 units next year. Variable cost is $18 a unit, fixed costs are $120,000 and it wants a profit of $50,000. What selling price per unit does it need? Give your answer to the nearest $.",
+      stem: "Kelvorin Co plans to sell 10,000 units next year. Variable cost is $18 a unit, fixed costs are $120,000 and it wants a profit of $50,000. What selling price per unit does it need? Give your answer to the nearest $.",
       answer: { value: 35, dp: 0, unit: "$" },
       steps: [
         "Required contribution = $120,000 + $50,000 = $170,000.",
@@ -899,7 +899,7 @@
     },
     {
       id: "c2d-05", o: "c2d", type: "num", marks: 2, diff: 2,
-      stem: "Lissendale Co sells products A and B in a constant ratio of 1 A to 3 B. A earns a contribution of $20 a unit and B $12. Fixed costs are $84,000 and the target profit is $28,000. How many units of B must be sold? Give your answer to the nearest unit.",
+      stem: "Lissavant Co sells products A and B in a constant ratio of 1 A to 3 B. A earns a contribution of $20 a unit and B $12. Fixed costs are $84,000 and the target profit is $28,000. How many units of B must be sold? Give your answer to the nearest unit.",
       answer: { value: 6000, dp: 0, unit: "units" },
       steps: [
         "Contribution per batch (1 A + 3 B) = $20 + 3 x $12 = $56.",
@@ -920,7 +920,7 @@
     },
     {
       id: "c2d-07", o: "c2d", type: "num", marks: 2, diff: 1,
-      stem: "Nantwell Co earns a contribution of $8 a unit. It is planning an advertising campaign costing $24,000, with price and unit cost unchanged. How many extra units must it sell to pay for the campaign? Give your answer to the nearest unit.",
+      stem: "Nantrova Co earns a contribution of $8 a unit. It is planning an advertising campaign costing $24,000, with price and unit cost unchanged. How many extra units must it sell to pay for the campaign? Give your answer to the nearest unit.",
       answer: { value: 3000, dp: 0, unit: "units" },
       steps: [
         "The campaign adds $24,000 to fixed costs.",
@@ -940,7 +940,7 @@
     },
     {
       id: "c2d-09", o: "c2d", type: "num", marks: 2, diff: 2,
-      stem: "Orrinford Co sells several products in a constant mix with a weighted C/S ratio of 40%. Fixed costs are $200,000. What sales revenue does it need to earn a profit of $50,000? Give your answer to the nearest $.",
+      stem: "Orrinvex Co sells several products in a constant mix with a weighted C/S ratio of 40%. Fixed costs are $200,000. What sales revenue does it need to earn a profit of $50,000? Give your answer to the nearest $.",
       answer: { value: 625000, dp: 0, unit: "$" },
       steps: [
         "Required contribution = $200,000 + $50,000 = $250,000.",
@@ -960,7 +960,7 @@
     },
     {
       id: "c2d-11", o: "c2d", type: "num", marks: 2, diff: 2,
-      stem: "Owen, owner of Pendlecombe Co, sells 12,000 units a year at $50 each, with a variable cost of $30. He plans to cut the price to $45 to win market share. Fixed costs will not change. How many units must he sell at the new price to keep total profit the same? Give your answer to the nearest unit.",
+      stem: "Owen, owner of Pendlora Co, sells 12,000 units a year at $50 each, with a variable cost of $30. He plans to cut the price to $45 to win market share. Fixed costs will not change. How many units must he sell at the new price to keep total profit the same? Give your answer to the nearest unit.",
       answer: { value: 16000, dp: 0, unit: "units" },
       steps: [
         "Current contribution = 12,000 x ($50 - $30) = $240,000.",
@@ -972,7 +972,7 @@
     },
     {
       id: "c2d-12", o: "c2d", type: "num", marks: 2, diff: 2,
-      stem: "Quenby Co has capital employed of $500,000 and wants a return of 12% on it. Its product earns a contribution of $25 a unit and fixed costs are $140,000. How many units must it sell? Give your answer to the nearest unit.",
+      stem: "Quenvalo Co has capital employed of $500,000 and wants a return of 12% on it. Its product earns a contribution of $25 a unit and fixed costs are $140,000. How many units must it sell? Give your answer to the nearest unit.",
       answer: { value: 8000, dp: 0, unit: "units" },
       steps: [
         "Target profit = $500,000 x 12% = $60,000.",
@@ -984,7 +984,7 @@
     },
     {
       id: "c2d-13", o: "c2d", type: "match", marks: 2, diff: 2,
-      stem: "Rathmoor Co has a target profit for next year. What happens to the number of units it must sell to reach it if each of the following changes alone?",
+      stem: "Rathvenna Co has a target profit for next year. What happens to the number of units it must sell to reach it if each of the following changes alone?",
       rows: [
         "The target profit is raised",
         "Variable cost per unit falls",
@@ -1012,7 +1012,7 @@
     },
     {
       id: "c2d-15", o: "c2d", type: "num", marks: 2, diff: 2,
-      stem: "Selbourne Hythe Co sells a product for $25 with a variable cost of $15. Fixed costs are $64,000 and the target profit is $36,000. What sales revenue is needed? Give your answer to the nearest $.",
+      stem: "Selvarith Co sells a product for $25 with a variable cost of $15. Fixed costs are $64,000 and the target profit is $36,000. What sales revenue is needed? Give your answer to the nearest $.",
       answer: { value: 250000, dp: 0, unit: "$" },
       steps: [
         "C/S ratio = ($25 - $15) ÷ $25 = 40%.",
@@ -1034,8 +1034,8 @@
     },
     {
       id: "c2e-02", o: "c2e", type: "num", marks: 2, diff: 2,
-      stem: "The break-even chart below is for Tarrowby Co's only product. What is its break-even point? Give your answer in units, to the nearest unit.",
-      chart: { kind: "line", title: "Tarrowby Co: break-even chart", x: "Units sold", y: "$", series: [{ label: "Sales revenue", points: [[0, 0], [5000, 200000], [10000, 400000]] }, { label: "Total cost", points: [[0, 120000], [5000, 240000], [10000, 360000]] }] },
+      stem: "The break-even chart below is for Tarrovin Co's only product. What is its break-even point? Give your answer in units, to the nearest unit.",
+      chart: { kind: "line", title: "Tarrovin Co: break-even chart", x: "Units sold", y: "$", series: [{ label: "Sales revenue", points: [[0, 0], [5000, 200000], [10000, 400000]] }, { label: "Total cost", points: [[0, 120000], [5000, 240000], [10000, 360000]] }] },
       answer: { value: 7500, dp: 0, unit: "units" },
       steps: [
         "Fixed costs = total cost at zero output = $120,000.",
@@ -1048,8 +1048,8 @@
     },
     {
       id: "c2e-03", o: "c2e", type: "num", marks: 2, diff: 2,
-      stem: "The profit-volume chart below is for Ulverbrook Co. What is its C/S ratio? Give your answer as a percentage, to the nearest whole number.",
-      chart: { kind: "line", title: "Ulverbrook Co: profit-volume chart", x: "Sales revenue ($)", y: "Profit ($)", series: [{ label: "Profit", points: [[0, -60000], [250000, 15000], [500000, 90000]] }] },
+      stem: "The profit-volume chart below is for Ulbrenta Co. What is its C/S ratio? Give your answer as a percentage, to the nearest whole number.",
+      chart: { kind: "line", title: "Ulbrenta Co: profit-volume chart", x: "Sales revenue ($)", y: "Profit ($)", series: [{ label: "Profit", points: [[0, -60000], [250000, 15000], [500000, 90000]] }] },
       answer: { value: 30, dp: 0, unit: "%" },
       steps: [
         "Profit rises from -$60,000 at nil revenue to $90,000 at $500,000.",
@@ -1061,8 +1061,8 @@
     },
     {
       id: "c2e-04", o: "c2e", type: "num", marks: 2, diff: 2,
-      stem: "The profit-volume chart below is for Vennacott Co. What is its break-even revenue? Give your answer to the nearest $.",
-      chart: { kind: "line", title: "Vennacott Co: profit-volume chart", x: "Sales revenue ($)", y: "Profit ($)", series: [{ label: "Profit", points: [[0, -48000], [200000, 2000], [400000, 52000]] }] },
+      stem: "The profit-volume chart below is for Vennaro Co. What is its break-even revenue? Give your answer to the nearest $.",
+      chart: { kind: "line", title: "Vennaro Co: profit-volume chart", x: "Sales revenue ($)", y: "Profit ($)", series: [{ label: "Profit", points: [[0, -48000], [200000, 2000], [400000, 52000]] }] },
       answer: { value: 192000, dp: 0, unit: "$" },
       steps: [
         "Fixed costs = loss at nil revenue = $48,000.",
@@ -1116,7 +1116,7 @@
     },
     {
       id: "c2e-08", o: "c2e", type: "mc", marks: 2, diff: 2,
-      stem: "Wraxton Co sells three products. Product P has a C/S ratio of 35%, Q 50% and R 20%. In what order are they plotted on a multi-product profit-volume chart?",
+      stem: "Wraxelle Co sells three products. Product P has a C/S ratio of 35%, Q 50% and R 20%. In what order are they plotted on a multi-product profit-volume chart?",
       options: ["P, Q, R", "Q, P, R", "R, P, Q", "Q, R, P"],
       answer: 1,
       wrong: { 0: "This is the order they are listed, not the order of C/S ratio.", 2: "This is lowest ratio first, the reverse of the rule.", 3: "R has the lowest ratio, so it comes last, not second." },
@@ -1190,7 +1190,7 @@
     },
     {
       id: "c2e-14", o: "c2e", type: "mc", marks: 2, diff: 2,
-      stem: "Ambervale Co draws a profit-volume chart, with units on the horizontal axis. Fixed costs then rise, with price and unit variable cost unchanged. How does the profit line change?",
+      stem: "Ambravo Co draws a profit-volume chart, with units on the horizontal axis. Fixed costs then rise, with price and unit variable cost unchanged. How does the profit line change?",
       options: [
         "It becomes steeper and break-even moves left",
         "It shifts down, keeping its slope, and break-even moves right",
@@ -1262,7 +1262,7 @@
     },
     {
       id: "c2f-04", o: "c2f", type: "mc", marks: 2, diff: 2,
-      stem: "Calderwick Co sells two products. Its break-even revenue is based on a budgeted mix in which 60% of revenue comes from its high-margin product. Sales of the low-margin product are now growing faster. What will happen to the true break-even revenue?",
+      stem: "Calderix Co sells two products. Its break-even revenue is based on a budgeted mix in which 60% of revenue comes from its high-margin product. Sales of the low-margin product are now growing faster. What will happen to the true break-even revenue?",
       options: [
         "It will fall, because total revenue is growing",
         "It will rise, because the weighted C/S ratio falls",
@@ -1322,7 +1322,7 @@
     },
     {
       id: "c2f-09", o: "c2f", type: "mc", marks: 2, diff: 2,
-      stem: "Ravi, management accountant at Dornhallow Co, is unsure of next year's variable cost per unit, which could be anywhere between $14 and $18. How can he best make the break-even analysis useful despite this?",
+      stem: "Ravi, management accountant at Dornavic Co, is unsure of next year's variable cost per unit, which could be anywhere between $14 and $18. How can he best make the break-even analysis useful despite this?",
       options: [
         "Use the lowest cost, so that break-even is as low as possible",
         "Work out break-even at several costs to see how sensitive it is",
@@ -1336,7 +1336,7 @@
     },
     {
       id: "c2f-10", o: "c2f", type: "mc", marks: 2, diff: 2,
-      stem: "Elstrow Gate Co runs a hotel. Most of its costs are fixed, but cleaning, laundry and energy rise partly with the number of guests. What is the main risk in using cost-volume-profit analysis to find its break-even occupancy?",
+      stem: "Elstrova Co runs a hotel. Most of its costs are fixed, but cleaning, laundry and energy rise partly with the number of guests. What is the main risk in using cost-volume-profit analysis to find its break-even occupancy?",
       options: [
         "Hotels have no variable costs, so CVP cannot apply",
         "The split of semi-variable costs into fixed and variable parts may be wrong",
@@ -1364,7 +1364,7 @@
     },
     {
       id: "c2f-12", o: "c2f", type: "num", marks: 2, diff: 3,
-      stem: "Fenmarch Co sells products L and M. L earns a contribution of $12 a unit and M $36. Fixed costs are $180,000. Its break-even analysis assumes the two sell in equal numbers, but the mix is expected to become 3 units of L to 1 unit of M. What will the break-even point be in total units under the new mix? Give your answer to the nearest unit.",
+      stem: "Fenmarra Co sells products L and M. L earns a contribution of $12 a unit and M $36. Fixed costs are $180,000. Its break-even analysis assumes the two sell in equal numbers, but the mix is expected to become 3 units of L to 1 unit of M. What will the break-even point be in total units under the new mix? Give your answer to the nearest unit.",
       answer: { value: 10000, dp: 0, unit: "units" },
       steps: [
         "New mix: contribution per batch (3 L + 1 M) = 3 x $12 + $36 = $72, so $18 a unit.",
@@ -1376,7 +1376,7 @@
     },
     {
       id: "c2f-13", o: "c2f", type: "match", marks: 2, diff: 2,
-      stem: "Gallowmere Co's directors have raised the concerns below about its CVP analysis. Match each concern to the assumption it questions.",
+      stem: "Gallovenna Co's directors have raised the concerns below about its CVP analysis. Match each concern to the assumption it questions.",
       rows: [
         "We hold far more finished goods at year end than at the start",
         "Our biggest customer wants a discount on orders over 1,000 units",
@@ -1390,7 +1390,7 @@
     },
     {
       id: "c2f-14", o: "c2f", type: "mc", marks: 2, diff: 3,
-      stem: "Harbledown Co's CVP analysis shows that a price cut of 10% would raise profit if sales volume rose by 30%. Which further information would be most useful before deciding?",
+      stem: "Harblenzo Co's CVP analysis shows that a price cut of 10% would raise profit if sales volume rose by 30%. Which further information would be most useful before deciding?",
       options: [
         "The fixed overhead absorption rate per unit",
         "Evidence on how far demand responds to price, and on competitors' likely reaction",
@@ -1404,7 +1404,7 @@
     },
     {
       id: "c2f-15", o: "c2f", type: "mc", marks: 2, diff: 2,
-      stem: "Inverbrae Co hires an extra supervisor for every 5,000 units of output above 10,000 units. What does this mean for its cost-volume-profit analysis?",
+      stem: "Invrella Co hires an extra supervisor for every 5,000 units of output above 10,000 units. What does this mean for its cost-volume-profit analysis?",
       options: [
         "There may be more than one break-even point",
         "Contribution per unit rises with output",

@@ -1016,8 +1016,8 @@
       stem: "Amara forecasts Lanvarro Co's sales for the next eight quarters by extending a trend found from ten years of data. A new competitor entered the market last month. What is the main weakness of her forecast?",
       options: [
         "Ten years of data is too little",
-        "It assumes the past pattern will continue despite the new competitor",
-        "Time series cannot show seasonal variations",
+        "It assumes the past pattern continues despite the rival",
+        "Time series analysis cannot show seasonal variations in sales",
         "The trend is too accurate to be useful"
       ],
       answer: 1,
@@ -1091,8 +1091,8 @@
       stem: "Penmorva Co's regression of overhead cost on machine hours gives r = 0.35. Its management accountant says the line should not be used for budgeting. Why?",
       options: [
         "r is negative, so cost falls as hours rise",
-        "Only about 12% of the variation in cost is explained by machine hours",
-        "r must be exactly 1 before a line can be used",
+        "Machine hours explain only about 12% of cost changes",
+        "r must be exactly 1 before any regression line can be used",
         "Regression lines cannot be used for overheads"
       ],
       answer: 1,

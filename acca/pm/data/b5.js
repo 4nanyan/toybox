@@ -679,6 +679,34 @@
       why: "The usual definition, from the Brundtland report, is development that meets present needs without compromising the ability of future generations to meet their own.",
       rev: []
     },
+    {
+      id: "b5c-13", o: "b5c", type: "mc", marks: 2, diff: 2,
+      stem: "Holmwood Foods can measure its water use and waste reliably, but cannot value their effect on the local area in money with any confidence. How should it report them to its board?",
+      options: [
+        "Report the physical measures, with any money values and their assumptions",
+        "Leave them out until a money value is certain",
+        "Show a single money figure with no explanation",
+        "Report only the measures that show an improvement"
+      ],
+      answer: 0,
+      wrong: { 1: "A money value may never be certain; leaving them out hides real effects.", 2: "A bare figure hides the judgement behind it and may mislead.", 3: "Reporting only good news is selective and misleading." },
+      why: "Physical measures are reliable and decision-useful; where money values rest on estimates, stating the assumptions lets the board judge them.",
+      rev: []
+    },
+    {
+      id: "b5c-14", o: "b5c", type: "mc", marks: 2, diff: 3,
+      stem: "Tarnby Council wants to compare its carbon emissions per resident with a neighbouring council's. What must be consistent for the comparison to mean anything?",
+      options: [
+        "The number of staff each council employs",
+        "The councils' total budgets",
+        "The scope and method used to measure emissions",
+        "The date each council was founded"
+      ],
+      answer: 2,
+      wrong: { 0: "Staff numbers do not make two emission figures comparable.", 1: "Budgets differ, but the issue is how emissions are measured.", 3: "Age has no bearing on how emissions are measured." },
+      why: "Sustainability figures are comparable only if they cover the same activities and are measured the same way; differing scopes and methods are a key problem in this area.",
+      rev: []
+    },
 
     // b5d: the management accountant's role
     {
@@ -829,6 +857,35 @@
       answer: 0,
       wrong: { 1: "Marginal costing deals with short-run variable costs, not end-of-life costs.", 2: "Variance analysis compares past results with standards.", 3: "A cash budget plans receipts and payments for the year." },
       why: "Life-cycle costing covers a product's costs from design to disposal, so recycling costs can be reduced while the design can still change.",
+      rev: []
+    },
+    {
+      id: "b5d-13", o: "b5d", type: "mc", marks: 2, diff: 2,
+      stem: "The manager of Sefton Hotels wants to cut water use across its hotels. What should the management accountant set up?",
+      options: [
+        "A single annual figure for the group's water bill",
+        "A rule that water costs stay in general overheads",
+        "A target cut in staff numbers at each hotel",
+        "A budget of litres per occupied room, reported monthly by hotel"
+      ],
+      answer: 3,
+      wrong: { 0: "One group figure does not show which hotels to act on.", 1: "Costs in general overheads are seen by nobody who causes them.", 2: "Staff cuts do not target water use." },
+      why: "A physical budget per occupied room allows for how busy each hotel is, and monthly reporting by hotel shows managers where to act.",
+      rev: []
+    },
+    {
+      id: "b5d-14", o: "b5d", type: "mr", marks: 2, diff: 2,
+      stem: "Owen, the management accountant at Bracken Ltd, supplies data for its external sustainability report. Which TWO actions make the report more reliable?",
+      options: [
+        "Using the same definitions and methods each year",
+        "Changing the measures each year to show the best result",
+        "Putting controls over how the data is collected and checked",
+        "Leaving out sites where results were poor",
+        "Using estimates without stating the assumptions"
+      ],
+      answer: [0, 2],
+      wrong: { 1: "Changing measures to flatter results prevents comparison and misleads.", 3: "Leaving out poor sites gives a selective picture.", 4: "Unstated assumptions cannot be checked." },
+      why: "Consistent methods allow results to be compared over time, and controls over data collection make the figures accurate and checkable.",
       rev: []
     }
   ],
