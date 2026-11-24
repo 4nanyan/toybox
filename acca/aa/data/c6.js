@@ -62,8 +62,8 @@
         { h: "Skills on demand", t: "The provider brings **specialist skills** (IT, fraud, treasury) and **up-to-date practice** that a small in-house team may lack." },
         { h: "Flexibility and cost", t: "Work can be bought **when needed**; there is **no cost of recruiting, training** or keeping a permanent team, and set-up is quick." },
         { h: "Objectivity", t: "Outsiders are **not employees** and are less tied to managers, which can make them **more objective**." },
-        { h: "Drawbacks: knowledge", t: "Provider staff may **lack knowledge** of the business and its culture, and **staff may change** from visit to visit, losing continuity." },
-        { h: "Drawbacks: control and cost", t: "The company has **less control** over timing and staff; fees may **rise** over time, and there are **confidentiality** risks in giving data to outsiders." },
+        { h: "Drawbacks: knowledge", t: "Provider staff **lack knowledge of the company's own systems and controls at first**, so early visits take longer, and **staff may change** from visit to visit, losing continuity." },
+        { h: "Drawbacks: control, cost, people", t: "The company has **less control** over timing and staff; fees may **rise**; any in-house auditors may face **redundancy**, hurting **morale**, and internal audit **skills are lost** to the company." },
         { h: "If it is the external auditor", t: "Buying internal audit from the **external audit firm** creates a **self-review threat**. For a **public interest entity**, the current IESBA Code bars internal audit services that might create one." },
         { h: "Keep responsibility in-house", t: "Management must stay **responsible** for internal control and appoint a **competent person** to oversee the provider and act on its findings." }
       ],
@@ -71,11 +71,11 @@
         kind: "compare", title: "Outsourcing weighed",
         cols: ["Advantages", "Drawbacks"],
         rows: [
-          { h: "Skills", cells: ["Specialists when needed", "Less knowledge of the business"] },
+          { h: "Skills", cells: ["Specialists when needed", "Must learn the systems first"] },
           { h: "Cost", cells: ["No recruiting or training", "Fees may rise over time"] },
           { h: "Staff", cells: ["Quick to start, flexible", "Changing staff, little continuity"] },
           { h: "Independence", cells: ["Outsiders more objective", "Conflict if external auditor provides it"] },
-          { h: "Control", cells: ["Management time freed", "Less control over timing, confidentiality risk"] }
+          { h: "Control", cells: ["Management time freed", "Less control; redundancies, lost skills"] }
         ]
       },
       terms: [
@@ -97,7 +97,8 @@
       traps: [
         { wrong: "Outsourcing always costs less.", right: "It avoids fixed staff costs, but daily fees can be high and may rise." },
         { wrong: "An outsourced provider takes responsibility for controls.", right: "Management keeps responsibility and must oversee the provider." },
-        { wrong: "The external auditor can always do internal audit.", right: "It creates a self-review threat and is barred for public interest entities where that threat arises." }
+        { wrong: "The external auditor can always do internal audit.", right: "It creates a self-review threat and is barred for public interest entities where that threat arises." },
+        { wrong: "Confidentiality and lack of industry knowledge are its main drawbacks.", right: "Providers are bound by confidentiality and often know the industry well; what they lack at first is knowledge of this company's systems." }
       ],
       check: {
         q: "Which is an advantage of outsourcing internal audit?",
@@ -468,16 +469,16 @@
       id: "c6b-02", o: "c6b", type: "mr", marks: 2, diff: 1,
       stem: "Which TWO of the following are disadvantages of outsourcing internal audit?",
       options: [
-        "Provider staff may not understand the business well",
+        "Provider staff must first learn the company's own systems",
         "The work can be bought only when needed",
-        "Confidential data is shared with an outside firm",
+        "In-house internal audit staff may be made redundant",
         "Outside staff may be more objective",
         "The provider may bring current best practice"
       ],
       answer: [0, 2],
       wrong: { 1: "Flexibility is an advantage.", 3: "Greater objectivity is an advantage.", 4: "Up-to-date practice is an advantage." },
-      why: "Outsiders may lack knowledge of the business, and handing data to another firm raises confidentiality risk. The other three are benefits.",
-      rev: ['solve', 'fact']
+      why: "Provider staff start without knowledge of the company's own systems and controls, and any in-house team may face redundancy, hurting morale and losing skills. The other three are benefits.",
+      rev: []
     },
     {
       id: "c6b-03", o: "c6b", type: "mc", marks: 2, diff: 2,
@@ -580,11 +581,11 @@
     {
       id: "c6b-11", o: "c6b", type: "mc", marks: 2, diff: 2,
       stem: "Lynchgrove Co has outsourced internal audit, and each visit is staffed by different people who need time to learn its systems. Which drawback of outsourcing does this show?",
-      options: ["Higher objectivity", "Confidentiality risk", "Lack of continuity", "Conflict of interest"],
+      options: ["Higher objectivity", "Loss of in-house skills", "Lack of continuity", "Conflict of interest"],
       answer: 2,
-      wrong: { 0: "Objectivity is an advantage, not a drawback.", 1: "Confidentiality concerns data, not changing staff.", 3: "A conflict needs a competing interest, which the facts do not show." },
+      wrong: { 0: "Objectivity is an advantage, not a drawback.", 1: "Loss of in-house skills concerns the company's own staff, not the provider's changing staff.", 3: "A conflict needs a competing interest, which the facts do not show." },
       why: "Changing provider staff lose knowledge between visits, so each visit starts again and work takes longer: a lack of continuity.",
-      rev: ['solve', 'fact']
+      rev: []
     },
     {
       id: "c6b-12", o: "c6b", type: "match", marks: 2, diff: 2,
@@ -634,8 +635,8 @@
       options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: the provider's availability affects timing.", 1: "Statement 1 is also correct: the work needs access to records.", 3: "Both statements are correct." },
-      why: "The provider needs access to records to do its work, which creates confidentiality risk, and its timetable depends on its own staff availability.",
-      rev: ['solve', 'fact']
+      why: "The provider needs access to records to do its work, and the work is done when the provider's own staff are available, so timing is less in the company's control.",
+      rev: []
     },
     // c6c: kinds of assignment
     {

@@ -11,7 +11,7 @@
         { h: "Inherent risk", t: "**Inherent risk** is how open an assertion is to a material misstatement **before** any controls. ISA 315 names factors: **complexity**, **subjectivity**, **change**, **uncertainty**, and openness to **management bias or fraud**." },
         { h: "Control risk", t: "**Control risk** is the risk that the entity's **internal control** fails to prevent, or detect and correct, a material misstatement in time. It is never nil, as every control system has **inherent limitations**." },
         { h: "Assessed separately", t: "The auditor assesses **inherent risk and control risk separately**. If it does not plan to test controls, the risk of material misstatement is assessed as equal to **inherent risk**." },
-        { h: "Detection risk", t: "**Detection risk** is the risk that the auditor's own procedures **fail to find** a material misstatement. It splits into **sampling risk** and **non-sampling risk** (wrong procedures, misread evidence)." },
+        { h: "Detection risk", t: "**Detection risk** is the risk that the auditor's own procedures **fail to find** a material misstatement: **sampling** or **non-sampling** risk (wrong procedures, misread evidence). **Relying on internal audit's work** is a detection risk too." },
         { h: "The inverse link", t: "The higher the risk of material misstatement, the **lower** detection risk must be: so **more** substantive work, more reliable evidence, larger samples and work **closer to the year end**." },
         { h: "Two levels", t: "Risks are assessed at the **financial statement level** (pervasive, such as weak management) and at the **assertion level** (one balance, class of transactions or disclosure). A risk near the top of the inherent risk spectrum is a **significant risk**." }
       ],
@@ -101,7 +101,10 @@
       traps: [
         { wrong: "Every business risk is an audit risk.", right: "Only one that could misstate the financial statements is an audit risk." },
         { wrong: "Tell the client to fix its controls.", right: "An audit response is the auditor's own procedure; advice to the client is not a response." },
-        { wrong: "A vague 'more testing' is enough.", right: "A response names what will be done, to what evidence, for which balance." },
+        { wrong: "A vague 'more testing' or 'discuss with management' is enough.", right: "A response names what will be done, to what evidence, for which balance: what is asked of whom, and the document that backs the answer." },
+        { wrong: "More professional scepticism is a response.", right: "Scepticism alone earns half a mark at most; give a specific procedure." },
+        { wrong: "'Assets may be misstated' or 'over or under'.", right: "Name the exact line (PPE, depreciation expense) and the direction; 'misstated' only when the direction is truly unclear." },
+        { wrong: "A bonus issue, or no dividend, is a going concern risk.", right: "Neither uses cash the business needs, so neither points to going concern doubt." },
         { wrong: "A first-year audit needs no extra work.", right: "Opening balances must be checked, as no prior year audit work of the firm supports them." }
       ],
       check: {

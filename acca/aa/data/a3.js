@@ -184,7 +184,7 @@
         { h: "Pay", t: "Executives set **their own pay**, bonuses reward **short-term** profit and cannot be **recovered**, or **notice periods** are long. Fix: a **remuneration committee** of independent NEDs; long-term measures, **deferral and clawback**; notice of **one year or less**." },
         { h: "Audit oversight", t: "**No audit committee**, or the **finance director** or **board chair** sits on it. Risk: reporting and the auditor lack independent oversight. Fix: **independent NEDs** only, one with **financial expertise**." },
         { h: "Internal audit and whistleblowing", t: "**No internal audit** in a large or complex company, or no **confidential way** for staff to raise concerns. Fix: the audit committee **considers each year** whether internal audit is needed; set up **whistleblowing arrangements** that are reviewed." },
-        { h: "Re-election, evaluation, succession", t: "Directors **never stand for re-election**, the board **never evaluates** itself, or no one plans for **replacing key directors**. Fix: regular re-election, a formal **annual evaluation** and a **succession plan** kept by the nomination committee." }
+        { h: "Re-election, evaluation, succession", t: "Directors **never stand for re-election**, or only **two retire by rotation** each AGM; no board **evaluation**; no plan for **replacing key directors**. Fix: **every director re-elected annually**, a formal **annual evaluation** and a nomination committee's **succession plan**." }
       ],
       visual: {
         kind: "flow",

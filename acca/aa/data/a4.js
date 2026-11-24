@@ -156,7 +156,8 @@
         { wrong: "Any threat can be cured by a second-partner review.", right: "Some, like a contingent audit fee, cannot be reduced by any safeguard." },
         { wrong: "Gifts are fine below a set amount.", right: "The test is trivial and inconsequential, judged by an informed third party." },
         { wrong: "The 15% fee rule applies to every client.", right: "The two-year 15% rule is for public interest entities." },
-        { wrong: "A rotated partner may return after a year.", right: "For a public interest entity the engagement partner cools off for five years." }
+        { wrong: "A rotated partner may return after a year.", right: "For a public interest entity the engagement partner cools off for five years." },
+        { wrong: "A safeguard is a rule, or simply resigning.", right: "A safeguard is an action, such as telling the client the fee will be based on the work done; resigning is the last resort." }
       ],
       check: {
         q: "Which of these is a safeguard against a self-review threat from bookkeeping work?",

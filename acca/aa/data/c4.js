@@ -66,10 +66,11 @@
         { h: "Recommendation: practical", t: "Say **who** should do **what** and **when**: 'the credit controller should approve every new customer after a credit check'. It must fit the client's size and cost no more than the risk." },
         { h: "Answers the deficiency", t: "The recommendation must deal with the **cause** of the weakness, not restate it. 'Improve controls' or 'be more careful' earns nothing." },
         { h: "Management's response", t: "The report usually leaves room for **management's response** and a timetable; the auditor follows up next year and reports again any point still not fixed." },
-        { h: "The exam's three columns", t: "In the exam, a table of **deficiency, implication, recommendation** keeps each point together and makes sure none of the three parts is left out." }
+        { h: "The exam's three columns", t: "The exam's table is **control deficiency, control recommendation, test of control**. Explain the **implication inside the deficiency column**; the test of control gives evidence that the **recommended** control works." },
+        { h: "Who, and how it is found", t: "Name **who** acts and **what record** shows the problem: 'the credit controller reviews the aged receivables listing monthly'. Do not just write the **converse** of the deficiency, or stop a movement the business needs." }
       ],
       visual: {
-        kind: "compare", title: "One point, three columns",
+        kind: "compare", title: "One point, three parts",
         cols: ["Deficiency", "Implication", "Recommendation"],
         rows: [
           { h: "Credit", cells: ["Sales staff set credit limits", "Bad debts; receivables overstated", "Credit controller sets limits after checks"] },
@@ -90,7 +91,8 @@
           "Implication: a cashier could take cash and record a lower count, so revenue and cash are lost and understated.",
           "Recommendation: the shop manager counts the takings with the cashier each evening, agrees them to the till total and signs the record.",
           "Deficiency 2: takings are banked weekly.",
-          "Implication and recommendation: cash on site is at risk of theft; bank daily and keep cash in a safe until banked."
+          "Implication and recommendation: cash on site is at risk of theft; bank daily and keep cash in a safe until banked.",
+          "In the exam's three columns, deficiency 1 reads: deficiency (with its implication) / the manager counts with the cashier and signs the record / inspect a sample of daily cash records for both signatures."
         ],
         answer: "Each point names the weakness, its effect and a control a five-person shop can actually run; an internal audit team would not be practical."
       },
@@ -98,7 +100,9 @@
         { wrong: "'Controls should be improved' is a recommendation.", right: "A recommendation says who does what, so that it can be put in place." },
         { wrong: "The implication is the deficiency in other words.", right: "The implication is the consequence: a misstatement, a loss or a breach." },
         { wrong: "The best recommendation is the strongest possible control.", right: "It must be practical for the client and cost no more than the risk." },
-        { wrong: "Any recommendation for the same system will do.", right: "It must deal with the specific deficiency described." }
+        { wrong: "Any recommendation for the same system will do.", right: "It must deal with the specific deficiency described." },
+        { wrong: "The converse of the deficiency is a recommendation.", right: "'Overtime should be approved' earns little; say who approves it, on what document, before payment." },
+        { wrong: "Ban the risky activity.", right: "If the scenario says the movement is needed (such as stock transfers between shops), control it rather than stop it." }
       ],
       check: {
         q: "Which part of a report point explains what could go wrong?",

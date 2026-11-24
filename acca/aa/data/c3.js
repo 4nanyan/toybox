@@ -45,7 +45,8 @@
         { wrong: "Passwords are application controls.", right: "Access controls over the IT environment are general controls." },
         { wrong: "A range check proves data is correct.", right: "It only proves data is within limits; a wrong figure inside the limits gets through." },
         { wrong: "Application controls are always automated.", right: "They may be manual, such as a clerk reviewing an exception report." },
-        { wrong: "Strong application controls make general controls unimportant.", right: "Application controls rely on sound general controls to keep working as designed." }
+        { wrong: "Strong application controls make general controls unimportant.", right: "Application controls rely on sound general controls to keep working as designed." },
+        { wrong: "A document count or batch count proves accuracy.", right: "Counts show every document was input (completeness); only a total of values checks the amounts." }
       ],
       check: {
         q: "Which of these is a general IT control?",
@@ -102,7 +103,8 @@
         { wrong: "Asking staff is enough to test a control.", right: "Enquiry must be combined with inspection, observation or reperformance." },
         { wrong: "A walkthrough proves a control worked all year.", right: "It confirms design and implementation, not operating effectiveness over the period." },
         { wrong: "Effective controls mean no substantive work.", right: "Some substantive procedures are always needed for each material class, balance and disclosure." },
-        { wrong: "A control objective is the check itself.", right: "The objective is what must be achieved; the activity is the check that achieves it." }
+        { wrong: "A control objective is the check itself.", right: "The objective is what must be achieved; the activity is the check that achieves it." },
+        { wrong: "'Check the control' or observation is the best test.", right: "Say what is inspected for what evidence; inspection of signed records beats observation, and the test must evidence the control recommended." }
       ],
       check: {
         q: "What does a test of controls give evidence about?",
@@ -172,7 +174,7 @@
       icon: "factory",
       points: [
         { h: "Authorised buying", t: "Objective: only goods the business needs are bought. Controls: **purchase requisitions** and **orders authorised** within set limits, and buying only from an **approved supplier list**." },
-        { h: "Goods received", t: "Objective: goods received match the order. Controls: goods counted and inspected on arrival and recorded on a **sequentially numbered goods received note** (GRN)." },
+        { h: "Goods received", t: "Objective: goods received match the order. Controls: goods counted, checked to the **order** and for **quality** on arrival, and recorded on a numbered **GRN**. Checking only to the delivery note is a deficiency." },
         { h: "Three-way match", t: "Each supplier invoice is matched with its **purchase order** and **GRN** before it is approved for posting, so only goods ordered and received are paid for, at the agreed price." },
         { h: "Every liability recorded", t: "Objective: completeness of payables. Controls: GRNs checked for **sequence**, **unmatched GRNs** reviewed at the period end and accrued, and **supplier statements reconciled** to the ledger." },
         { h: "Supplier master file", t: "Adding suppliers or changing their bank details needs **authorisation** by someone outside the buying and payments team, with a change report reviewed." },
