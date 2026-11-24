@@ -33,7 +33,7 @@
         { t: "Taxable gains", d: "Net chargeable gains after losses and the annual exempt amount, on which capital gains tax is charged." }
       ],
       example: {
-        scenario: "In October 2025 Salome Twyford sold a small industrial unit she had let out for £214,000, paying agent's and legal fees of £4,300. She had bought it in 2013 for £118,000 plus legal fees of £2,200, later added a mezzanine floor for £16,500 (still there) and spent £3,800 repainting it. Her taxable income is £52,000 and she made no other disposals.",
+        scenario: "In October 2025 Salome Bergqvist sold a small industrial unit she had let out for £214,000, paying agent's and legal fees of £4,300. She had bought it in 2013 for £118,000 plus legal fees of £2,200, later added a mezzanine floor for £16,500 (still there) and spent £3,800 repainting it. Her taxable income is £52,000 and she made no other disposals.",
         steps: [
           "Net proceeds = £214,000 - £4,300 = £209,700.",
           "Less cost and buying fees: £118,000 + £2,200 = £120,200, leaving £89,500.",
@@ -84,7 +84,7 @@
         { t: "Loss brought forward", d: "An unused capital loss of an earlier year, used only to reduce net gains to the annual exempt amount." }
       ],
       example: {
-        scenario: "In 2025/26 Barnaby Ruthven made gains of £16,400 and £5,200 and a loss of £4,100. He has a loss of £22,000 brought forward from 2023/24.",
+        scenario: "In 2025/26 Barnaby Oyelowo made gains of £16,400 and £5,200 and a loss of £4,100. He has a loss of £22,000 brought forward from 2023/24.",
         steps: [
           "Net gains of the year = £16,400 + £5,200 - £4,100 = £17,500 (the current-year loss is used in full).",
           "Loss brought forward used = £17,500 - £3,000 = £14,500, leaving exactly £3,000 of gains.",
@@ -133,7 +133,7 @@
         { t: "Civil partner", d: "A partner in a registered civil partnership, treated for tax in the same way as a spouse." }
       ],
       example: {
-        scenario: "Leopold Arkwright bought shares for £14,000 in 2016. In 2023, when they were worth £27,000, he gave them to his wife Ines, who lives with him. Ines sold them in December 2025 for £36,500.",
+        scenario: "Leopold Ferrante bought shares for £14,000 in 2016. In 2023, when they were worth £27,000, he gave them to his wife Ines, who lives with him. Ines sold them in December 2025 for £36,500.",
         steps: [
           "Leopold's gift to Ines is at no gain, no loss: he has no gain in 2023.",
           "Ines takes over Leopold's cost of £14,000; the value of £27,000 at the gift is ignored.",
@@ -181,7 +181,7 @@
         { t: "A ÷ (A + B)", d: "The fraction of an asset's cost given against a part disposal: A is the value of the part sold, B the value of the part kept." }
       ],
       example: {
-        scenario: "Rhiannon Goldthorpe bought a 20-acre field in 2014 for £84,000, paying legal fees of £1,500. In 2025/26 she sold 5 acres for £48,000, paying selling fees of £1,100. The 15 acres she kept were then worth £112,000.",
+        scenario: "Rhiannon Batista bought a 20-acre field in 2014 for £84,000, paying legal fees of £1,500. In 2025/26 she sold 5 acres for £48,000, paying selling fees of £1,100. The 15 acres she kept were then worth £112,000.",
         steps: [
           "Cost of the whole = £84,000 + £1,500 = £85,500.",
           "Cost of the part sold = £85,500 x £48,000 ÷ (£48,000 + £112,000) = £85,500 x 0.3 = £25,650.",
@@ -231,7 +231,7 @@
         { t: "Replacement relief for destroyed assets", d: "A claim to deduct the gain on a destroyed asset from the cost of a replacement bought within 12 months with the compensation." }
       ],
       example: {
-        scenario: "A painting owned by Clement Faraday, bought for £31,000, was destroyed in a flood. In August 2025 his insurer paid him £54,000. In March 2026 he bought a replacement painting for £49,000 and made the claim.",
+        scenario: "A painting owned by Clement Abiodun, bought for £31,000, was destroyed in a flood. In August 2025 his insurer paid him £54,000. In March 2026 he bought a replacement painting for £49,000 and made the claim.",
         steps: [
           "Gain on the destroyed painting = £54,000 - £31,000 = £23,000.",
           "Money not reinvested = £54,000 - £49,000 = £5,000: taxed now, as it is less than the gain.",
@@ -267,13 +267,13 @@
         "Chargeable gain = £29,450."
       ],
       why: "The incidental costs of buying and selling and the enhancement expenditure still reflected in the asset are all deducted from the proceeds.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-02", o: "c2a", type: "mc", marks: 2, diff: 2,
-      stem: "Ambrose Kilbride sold a let flat in 2025/26. What is his chargeable gain?",
+      stem: "Ambrose Nwosu sold a let flat in 2025/26. What is his chargeable gain?",
       table: {
-        caption: "Ambrose Kilbride: sale of a flat",
+        caption: "Ambrose Nwosu: sale of a flat",
         head: ["Item", "£"],
         rows: [
           ["Sale price", "120,000"],
@@ -287,7 +287,7 @@
       answer: 2,
       wrong: { 0: "This also deducts the redecoration, a revenue cost that is not allowable.", 1: "This leaves out the conservatory, which is enhancement expenditure.", 3: "This leaves out the estate agent's fee, an incidental cost of disposal." },
       why: "£120,000 - £2,400 - £55,000 - £18,000 = £44,600. The conservatory is enhancement still reflected in the flat; redecoration is not allowable.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-03", o: "c2a", type: "mr", marks: 2, diff: 1,
@@ -302,11 +302,11 @@
       answer: [0, 3],
       wrong: { 1: "Interest is a revenue cost, not part of the cost of the asset.", 2: "Regular repainting is maintenance, a revenue cost.", 4: "Insurance is a running cost, not allowable in a gain." },
       why: "Incidental costs of acquisition and disposal, such as legal fees and agent's commission, are allowable; running costs are not.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-04", o: "c2a", type: "match", marks: 2, diff: 2,
-      stem: "Hortense Valcourt sold a commercial building she had let. Is each of the following costs allowable in working out her gain?",
+      stem: "Hortense Ndiaye sold a commercial building she had let. Is each of the following costs allowable in working out her gain?",
       rows: [
         "A loading bay built in 2018 and still in use",
         "A storage shed built in 2015 and pulled down in 2020",
@@ -316,7 +316,7 @@
       cols: ["Allowable", "Not allowable"],
       answer: [0, 1, 1, 0],
       why: "Enhancement must still be reflected in the asset when it is sold, so the demolished shed is not allowable; redecoration is revenue. Costs of defending title are allowable.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-05", o: "c2a", type: "mc", marks: 2, diff: 2,
@@ -325,11 +325,11 @@
       answer: 0,
       wrong: { 1: "Individuals get no indexation allowance, and statement 1 is right.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: enhancement must still be reflected in the asset." },
       why: "Only enhancement still reflected in the asset is allowable. Individuals are taxed on the full money gain, with no indexation allowance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-06", o: "c2a", type: "num", marks: 2, diff: 2,
-      stem: "In 2025/26 Caspian Dunmore gave a plot of land to his nephew when it was worth £64,000. Caspian paid £800 in legal fees for the transfer. He had bought the land for £23,500. What is Caspian's chargeable gain? Give your answer to the nearest £.",
+      stem: "In 2025/26 Caspian Rahimi gave a plot of land to his nephew when it was worth £64,000. Caspian paid £800 in legal fees for the transfer. He had bought the land for £23,500. What is Caspian's chargeable gain? Give your answer to the nearest £.",
       answer: { value: 39700, dp: 0, unit: "£" },
       steps: [
         "A gift is a disposal at market value: £64,000.",
@@ -338,25 +338,25 @@
         "Chargeable gain = £64,000 - £800 - £23,500 = £39,700."
       ],
       why: "The deemed proceeds of a gift are its market value; the donor's own incidental costs of disposal are still deductible.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-07", o: "c2a", type: "mc", marks: 2, diff: 1,
-      stem: "Delphine Arbuthnot has chargeable gains of £25,600 in 2025/26, no capital losses and taxable income of £20,000. What are her taxable gains?",
+      stem: "Delphine Okoye has chargeable gains of £25,600 in 2025/26, no capital losses and taxable income of £20,000. What are her taxable gains?",
       options: ["£13,030", "£22,600", "£25,600", "£10,030"],
       answer: 1,
       wrong: { 0: "This deducts the personal allowance of £12,570, which is set against income, not gains.", 2: "This leaves out the annual exempt amount of £3,000.", 3: "This deducts both the personal allowance and the annual exempt amount." },
       why: "Taxable gains = net chargeable gains less the annual exempt amount: £25,600 - £3,000 = £22,600.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-08", o: "c2a", type: "mc", marks: 2, diff: 2,
-      stem: "Tiberius Marlowe has taxable income of £58,000 in 2025/26. His only disposal gave a chargeable gain of £13,000, on quoted shares. What is his capital gains tax liability?",
+      stem: "Tiberius Nakashima has taxable income of £58,000 in 2025/26. His only disposal gave a chargeable gain of £13,000, on quoted shares. What is his capital gains tax liability?",
       options: ["£1,800", "£3,120", "£4,000", "£2,400"],
       answer: 3,
       wrong: { 0: "This uses the 18% rate, but his income uses all his basic rate band.", 1: "This leaves out the annual exempt amount.", 2: "This uses the 40% income tax rate instead of the 24% gains rate." },
       why: "Taxable gains = £13,000 - £3,000 = £10,000. His taxable income exceeds £37,700, so all of it is taxed at 24%: £2,400.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-09", o: "c2a", type: "mc", marks: 2, diff: 1,
@@ -365,7 +365,7 @@
       answer: 1,
       wrong: { 0: "31 July is the date of the second payment on account of income tax, not the CGT date.", 2: "31 October is the paper return deadline, not a payment date.", 3: "5 April 2026 is the end of the tax year." },
       why: "Capital gains tax is paid in one sum by 31 January following the end of the tax year: 31 January 2027 for 2025/26. It is not part of payments on account.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-10", o: "c2a", type: "num", marks: 2, diff: 2,
@@ -377,16 +377,16 @@
         "Gain = £24,700 - £9,200 = £15,500. Cost and proceeds both exceed £6,000, so the chattel rules do not change it."
       ],
       why: "Auctioneer's commission is an incidental cost of disposal; the buyer's premium paid on purchase is part of the cost.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-11", o: "c2a", type: "mc", marks: 2, diff: 3,
-      stem: "Octavian Sale sold a house he had let out for £210,000 in 2025/26. It cost £140,000. In 2016 he built a garage for £15,000, which he demolished in 2022, and in 2023 added a conservatory for £22,000, still in place. Ignore selling costs. What is his chargeable gain?",
+      stem: "Octavian Nakamura sold a house he had let out for £210,000 in 2025/26. It cost £140,000. In 2016 he built a garage for £15,000, which he demolished in 2022, and in 2023 added a conservatory for £22,000, still in place. Ignore selling costs. What is his chargeable gain?",
       options: ["£33,000", "£48,000", "£70,000", "£55,000"],
       answer: 1,
       wrong: { 0: "This also deducts the garage, which is no longer reflected in the house.", 2: "This leaves out the conservatory, which is allowable enhancement.", 3: "This deducts the demolished garage instead of the conservatory." },
       why: "Only enhancement still reflected in the asset at disposal is allowable: £210,000 - £140,000 - £22,000 = £48,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-12", o: "c2a", type: "mc", marks: 2, diff: 1,
@@ -400,7 +400,7 @@
       answer: 2,
       wrong: { 0: "Commission on the sale is an incidental cost of disposal.", 1: "A valuation for the sale is an incidental cost of disposal.", 3: "The price paid is the cost of acquisition, the main deduction." },
       why: "Insurance is a running cost of owning the asset, not a cost of acquiring, enhancing or disposing of it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-13", o: "c2a", type: "match", marks: 2, diff: 2,
@@ -414,11 +414,11 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 0],
       why: "Gains are taxed at capital gains tax rates of 18% and 24%, using what remains of the basic rate band; the £3,000 exempt amount is per person and comes off net gains.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-14", o: "c2a", type: "num", marks: 2, diff: 2,
-      stem: "Evander Thorncliffe sold land in 2025/26 for £150,000, paying selling costs of £3,200. He had bought it for £72,000 and later spent £4,500 on legal costs to defend his title to the land against a neighbour's claim. What is his chargeable gain? Give your answer to the nearest £.",
+      stem: "Evander Mokoena sold land in 2025/26 for £150,000, paying selling costs of £3,200. He had bought it for £72,000 and later spent £4,500 on legal costs to defend his title to the land against a neighbour's claim. What is his chargeable gain? Give your answer to the nearest £.",
       answer: { value: 70300, dp: 0, unit: "£" },
       steps: [
         "Net proceeds = £150,000 - £3,200 = £146,800.",
@@ -427,21 +427,21 @@
         "Chargeable gain = £70,300."
       ],
       why: "Expenditure on establishing, preserving or defending title to an asset is allowable, like enhancement expenditure.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2a-15", o: "c2a", type: "mc", marks: 2, diff: 3,
-      stem: "Morwenna Hale has taxable income of £30,200 in 2025/26 and taxable gains (after the annual exempt amount) of £12,000, none qualifying for any relief. What is her capital gains tax liability?",
+      stem: "Morwenna Sato has taxable income of £30,200 in 2025/26 and taxable gains (after the annual exempt amount) of £12,000, none qualifying for any relief. What is her capital gains tax liability?",
       options: ["£2,160", "£2,880", "£1,350", "£2,430"],
       answer: 3,
       wrong: { 0: "This taxes all the gains at 18%, but only £7,500 of basic rate band is left.", 1: "This taxes all the gains at 24%, ignoring the unused basic rate band.", 2: "This taxes only the gains within the basic rate band and leaves out the rest." },
       why: "Unused basic rate band = £37,700 - £30,200 = £7,500: £7,500 x 18% = £1,350, plus £4,500 x 24% = £1,080. Total £2,430.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // c2b: capital losses
     {
       id: "c2b-01", o: "c2b", type: "num", marks: 2, diff: 1,
-      stem: "In 2025/26 Lucian Penhallow made chargeable gains of £14,000 and £9,500 and a capital loss of £6,200. He has no losses brought forward. What are his taxable gains for 2025/26? Give your answer to the nearest £.",
+      stem: "In 2025/26 Lucian Petrov made chargeable gains of £14,000 and £9,500 and a capital loss of £6,200. He has no losses brought forward. What are his taxable gains for 2025/26? Give your answer to the nearest £.",
       answer: { value: 14300, dp: 0, unit: "£" },
       steps: [
         "Net gains = £14,000 + £9,500 - £6,200 = £17,300.",
@@ -449,7 +449,7 @@
         "Taxable gains = £14,300."
       ],
       why: "Current-year losses are deducted from current-year gains before the annual exempt amount.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-02", o: "c2b", type: "mc", marks: 2, diff: 2,
@@ -458,7 +458,7 @@
       answer: 2,
       wrong: { 0: "This sets the loss against the whole gain, wasting the annual exempt amount.", 1: "This is the loss used in 2025/26, not the loss carried forward.", 3: "This deducts the annual exempt amount from the loss instead of from the gain." },
       why: "Loss used = £12,400 - £3,000 = £9,400, leaving gains equal to the annual exempt amount. Loss carried forward = £15,000 - £9,400 = £5,600.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-03", o: "c2b", type: "num", marks: 2, diff: 3,
@@ -470,7 +470,7 @@
         "Loss carried forward = £4,000 (and £1,000 of the exempt amount is wasted)."
       ],
       why: "Current-year losses must be used in full even if the annual exempt amount is wasted; brought forward losses are used only to reduce gains to £3,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-04", o: "c2b", type: "mc", marks: 2, diff: 2,
@@ -479,7 +479,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: current-year losses are set off in full.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct: that is how brought forward losses are used." },
       why: "Only brought forward losses are restricted to protect the annual exempt amount; current-year losses are set off in full.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-05", o: "c2b", type: "num", marks: 2, diff: 2,
@@ -492,7 +492,7 @@
         "Taxable gains = £6,500."
       ],
       why: "Current-year losses come off first, then brought forward losses (here all of them), then the annual exempt amount.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-06", o: "c2b", type: "match", marks: 2, diff: 2,
@@ -506,20 +506,20 @@
       cols: ["True", "False"],
       answer: [1, 0, 1, 0],
       why: "Capital losses are carried forward indefinitely against future gains, once claimed within four years. They are not carried back during life and not set against income.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-07", o: "c2b", type: "mc", marks: 2, diff: 3,
-      stem: "In 2025/26 Corwin Blakesley sold land to his brother, making a loss of £6,000 (worked at market value). He also sold quoted shares through a broker at a gain of £10,000. He made no other disposals. What are his taxable gains for 2025/26?",
+      stem: "In 2025/26 Corwin Ilunga sold land to his brother, making a loss of £6,000 (worked at market value). He also sold quoted shares through a broker at a gain of £10,000. He made no other disposals. What are his taxable gains for 2025/26?",
       options: ["£1,000", "£4,000", "£10,000", "£7,000"],
       answer: 3,
       wrong: { 0: "This sets the loss against the share gain; a loss on a disposal to a connected person can only be set against gains on disposals to that person.", 1: "This sets the loss against the share gain and leaves out the annual exempt amount.", 2: "This leaves out the annual exempt amount." },
       why: "A loss on a disposal to a connected person is ring-fenced against gains on disposals to the same person. So £10,000 - £3,000 = £7,000; the £6,000 loss is carried forward.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-08", o: "c2b", type: "mr", marks: 2, diff: 2,
-      stem: "Rafferty Collingwood made a capital loss of £12,000 in 2025/26 and gains of £9,000 in the same year. Which TWO of the following statements are correct?",
+      stem: "Rafferty Osei made a capital loss of £12,000 in 2025/26 and gains of £9,000 in the same year. Which TWO of the following statements are correct?",
       options: [
         "His net gains for 2025/26 are nil and his loss to carry forward is £3,000",
         "He can choose to use only £6,000 of the loss to keep his annual exempt amount",
@@ -530,7 +530,7 @@
       answer: [0, 2],
       wrong: { 1: "Current-year losses must be set off in full; there is no choice.", 3: "Capital losses cannot be set against income.", 4: "This would require him to restrict the current-year loss, which is not allowed." },
       why: "The current-year loss is set against the £9,000 of gains in full, leaving £3,000 of loss to carry forward and no gains for the annual exempt amount to cover.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-09", o: "c2b", type: "num", marks: 2, diff: 2,
@@ -543,21 +543,21 @@
         "Taxable gains = £8,200."
       ],
       why: "A loss is worked out like a gain, with selling costs increasing it; it is then set against the year's gains in full.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-10", o: "c2b", type: "mc", marks: 2, diff: 1,
-      stem: "Capital losses brought forward from earlier years are set against an individual's net gains only to the extent needed to reduce them to ________. Which words correctly complete this sentence?",
+      stem: "When an asset is sold for less than its allowable cost, the incidental costs of selling it ________ the capital loss. Which words correctly complete this sentence?",
       options: [
-        "nil",
-        "the personal allowance",
-        "the annual exempt amount",
-        "the unused basic rate band"
+        "increase",
+        "reduce",
+        "have no effect on",
+        "are carried forward separately from"
       ],
-      answer: 2,
-      wrong: { 0: "Reducing gains to nil would waste the annual exempt amount; that is the rule for current-year losses only.", 1: "The personal allowance is set against income, not gains.", 3: "The basic rate band decides the rate of tax, not the use of losses." },
-      why: "Brought forward losses are only used to bring net gains down to the annual exempt amount of £3,000, so it is not wasted.",
-      rev: []
+      answer: 0,
+      wrong: { 1: "Selling costs are deducted from the proceeds, so they make a loss larger, not smaller.", 2: "Selling costs are allowable in a loss computation just as in a gain.", 3: "They are part of the one computation of the loss, not a separate amount." },
+      why: "A loss is worked out like a gain: net proceeds (after selling costs) less allowable cost. Deducting the selling costs lowers the net proceeds, so the loss grows.",
+      rev: ['fact']
     },
     {
       id: "c2b-11", o: "c2b", type: "mc", marks: 2, diff: 2,
@@ -571,7 +571,7 @@
       answer: 3,
       wrong: { 0: "This is correct: such losses are ring-fenced.", 1: "This is correct: cars are exempt, so their losses are not allowable.", 2: "This is correct: current-year losses come first." },
       why: "The order is current-year losses first (in full), then losses brought forward (restricted), then the annual exempt amount.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-12", o: "c2b", type: "mc", marks: 2, diff: 3,
@@ -580,7 +580,7 @@
       answer: 0,
       wrong: { 1: "This sets the brought forward loss against all the net gains, wasting the annual exempt amount.", 2: "This is the brought forward loss used, not the loss carried forward.", 3: "This ignores the current-year loss of £1,200." },
       why: "Net gains = £8,500 - £1,200 = £7,300. Brought forward loss used = £7,300 - £3,000 = £4,300. Carried forward = £10,000 - £4,300 = £5,700.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-13", o: "c2b", type: "num", marks: 2, diff: 3,
@@ -593,7 +593,7 @@
         "Taxable gains for 2025/26 = £1,000."
       ],
       why: "In 2024/25 the current-year loss had to be used in full against the £2,000 gain, so only £7,000 was carried forward.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-14", o: "c2b", type: "match", marks: 2, diff: 2,
@@ -606,7 +606,7 @@
       cols: ["First", "Second", "Third"],
       answer: [2, 1, 0],
       why: "Current-year losses come off first, in full; then brought forward losses, only as far as needed; then the annual exempt amount.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-15", o: "c2b", type: "mc", marks: 2, diff: 2,
@@ -615,28 +615,28 @@
       answer: 3,
       wrong: { 0: "This sets the loss against the gain, which is already covered by the annual exempt amount.", 1: "This deducts both the gain and the annual exempt amount from the loss.", 2: "This deducts the annual exempt amount from the loss." },
       why: "The gain of £2,500 is below the annual exempt amount, so no brought forward loss is used; all £6,000 is carried forward.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // c2c: spouses and civil partners
     {
       id: "c2c-01", o: "c2c", type: "mc", marks: 2, diff: 1,
-      stem: "In 2025/26 Hamish Galbraith gave his wife Moira, who lives with him, shares that cost him £12,000 and were worth £30,000 at the gift. What is Hamish's chargeable gain on the gift?",
+      stem: "In 2025/26 Hamish Dube gave his wife Moira, who lives with him, shares that cost him £12,000 and were worth £30,000 at the gift. What is Hamish's chargeable gain on the gift?",
       options: ["£18,000", "Nil", "£30,000", "£12,000"],
       answer: 1,
       wrong: { 0: "This treats the gift as made at market value, as for a gift to anyone else.", 2: "This is the market value, not a gain.", 3: "This is his cost, not a gain." },
       why: "Transfers between spouses living together are at no gain, no loss. Moira takes over his cost of £12,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-02", o: "c2c", type: "num", marks: 2, diff: 1,
-      stem: "In 2022 Bertrand Lisle gave his wife Agathe, who lives with him, a painting he had bought for £12,000. It was worth £21,000 at the time. In 2025/26 Agathe sold it for £34,500, with no selling costs. What is Agathe's chargeable gain? Give your answer to the nearest £.",
+      stem: "In 2022 Bertrand Kimura gave his wife Agathe, who lives with him, a painting he had bought for £12,000. It was worth £21,000 at the time. In 2025/26 Agathe sold it for £34,500, with no selling costs. What is Agathe's chargeable gain? Give your answer to the nearest £.",
       answer: { value: 22500, dp: 0, unit: "£" },
       steps: [
         "The gift to Agathe was at no gain, no loss: she took over Bertrand's cost of £12,000.",
         "Gain = £34,500 - £12,000 = £22,500."
       ],
       why: "The receiving spouse's cost is the giver's original cost, not the market value at the transfer. Proceeds and cost both exceed £6,000, so the chattel rules do not apply.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-03", o: "c2c", type: "mc", marks: 2, diff: 2,
@@ -645,11 +645,11 @@
       answer: 0,
       wrong: { 1: "Statement 1 is correct, and statement 2 is wrong: the receiver takes the giver's cost.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: the transfer is at no gain, no loss." },
       why: "The gift is at no gain, no loss, so the giver has no gain and the receiver inherits the giver's original cost.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-04", o: "c2c", type: "mc", marks: 2, diff: 1,
-      stem: "Rory Ashdown and Kit Penmarric are civil partners who live together. Rory gives Kit a holiday cottage that cost £140,000 and is now worth £230,000. How is the gift treated for capital gains tax?",
+      stem: "Rory Lindholm and Kit Penmarric are civil partners who live together. Rory gives Kit a holiday cottage that cost £140,000 and is now worth £230,000. How is the gift treated for capital gains tax?",
       options: [
         "A disposal at market value, giving Rory a gain of £90,000",
         "An exempt disposal, so Kit's cost is nil",
@@ -659,18 +659,18 @@
       answer: 2,
       wrong: { 0: "Civil partners living together are treated like spouses, not like other connected persons.", 1: "The transfer is not exempt; Kit takes over Rory's cost.", 3: "The receiving partner takes over the giver's cost, not the market value." },
       why: "Civil partners living together are treated in the same way as spouses: no gain, no loss, with the cost passing over.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-05", o: "c2c", type: "num", marks: 2, diff: 2,
-      stem: "Quentin Ravel and Harriet Bloom live together but are not married or in a civil partnership. In 2025/26 Quentin gave Harriet shares worth £26,000 that had cost him £9,800. What is Quentin's chargeable gain? Give your answer to the nearest £.",
+      stem: "Quentin Abara and Harriet Bloom live together but are not married or in a civil partnership. In 2025/26 Quentin gave Harriet shares worth £26,000 that had cost him £9,800. What is Quentin's chargeable gain? Give your answer to the nearest £.",
       answer: { value: 16200, dp: 0, unit: "£" },
       steps: [
         "Unmarried partners get no special treatment: a gift is a disposal at market value.",
         "Gain = £26,000 - £9,800 = £16,200."
       ],
       why: "The no gain, no loss rule applies only to spouses and civil partners. Any other gift is a disposal at market value.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-06", o: "c2c", type: "num", marks: 2, diff: 2,
@@ -682,7 +682,7 @@
         "Gain = £65,000 - £25,000 = £40,000."
       ],
       why: "The price Liesl paid is ignored: she takes over Ulrich's original cost.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-07", o: "c2c", type: "mc", marks: 2, diff: 2,
@@ -691,7 +691,7 @@
       answer: 0,
       wrong: { 1: "This uses the value at the gift as his cost; he takes over Imogen's cost of £20,000.", 2: "The no gain, no loss rule applies to the gift between them, not to his later sale.", 3: "This is the fall in value up to the gift, which was not a loss to Imogen." },
       why: "Her husband's cost is £20,000, so his sale for £11,000 gives an allowable loss of £9,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-08", o: "c2c", type: "match", marks: 2, diff: 1,
@@ -705,7 +705,7 @@
       cols: ["No gain, no loss", "Market value"],
       answer: [0, 1, 1, 1],
       why: "Only gifts to a spouse or civil partner living with the giver are at no gain, no loss. Gifts to anyone else, relatives included, are at market value.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-09", o: "c2c", type: "mr", marks: 2, diff: 2,
@@ -720,21 +720,21 @@
       answer: [0, 3],
       wrong: { 1: "Any transfer between spouses living together is at no gain, no loss, whatever the price.", 2: "Each spouse has their own bands; spouses are taxed separately.", 4: "The asset stays chargeable; the receiver takes over the giver's cost." },
       why: "Spouses are taxed separately, each with an annual exempt amount. Because the cost passes over, the whole growth since the giver bought the asset is taxed when the receiver sells.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-10", o: "c2c", type: "mc", marks: 2, diff: 1,
-      stem: "When an asset is transferred between spouses who live together, the receiving spouse's cost for capital gains tax is ________. Which words correctly complete this sentence?",
+      stem: "The no gain, no loss rule applies to disposals between spouses or civil partners who ________. Which words correctly complete this sentence?",
       options: [
-        "the market value at the transfer",
-        "nil, as no money is paid",
-        "the price, if any, actually paid",
-        "the giving spouse's original cost"
+        "have been married for at least a year",
+        "both pay tax at the basic rate",
+        "each own half of the asset",
+        "are living together"
       ],
       answer: 3,
-      wrong: { 0: "Market value is used for gifts to anyone other than a spouse or civil partner.", 1: "The receiving spouse's cost is not nil; the giver's cost passes over.", 2: "Any price paid between spouses is ignored." },
-      why: "The transfer is deemed to be at a figure giving no gain and no loss, which is the giver's cost, and that becomes the receiver's cost.",
-      rev: []
+      wrong: { 0: "There is no minimum length of marriage or civil partnership.", 1: "The rule does not depend on the rate of tax either spouse pays.", 2: "Any asset can pass between them, whoever owns it." },
+      why: "Disposals between spouses or civil partners living together are at no gain, no loss, whatever their income, the length of the marriage or the asset.",
+      rev: ['fact']
     },
     {
       id: "c2c-11", o: "c2c", type: "num", marks: 2, diff: 2,
@@ -745,16 +745,16 @@
         "Gain = £52,000 - £25,000 = £27,000."
       ],
       why: "The deemed proceeds on a transfer between spouses equal the giver's total allowable cost, including enhancement, which becomes the receiver's cost.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-12", o: "c2c", type: "mc", marks: 2, diff: 2,
-      stem: "In 2015 Fergus Ilsley bought a let flat for £30,000. In 2020, when it was worth £45,000, he gave it to his wife Nell, who lives with him. Nell sold it in 2025/26 for £70,000. Ignore costs. What is Nell's chargeable gain?",
+      stem: "In 2015 Fergus Okada bought a let flat for £30,000. In 2020, when it was worth £45,000, he gave it to his wife Nell, who lives with him. Nell sold it in 2025/26 for £70,000. Ignore costs. What is Nell's chargeable gain?",
       options: ["£25,000", "£40,000", "£70,000", "£15,000"],
       answer: 1,
       wrong: { 0: "This uses the value at the gift as Nell's cost.", 2: "This deducts no cost at all.", 3: "This is the growth up to the gift, which is not taxed then." },
       why: "Nell takes over Fergus's cost of £30,000, so her gain is £70,000 - £30,000 = £40,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-13", o: "c2c", type: "mc", marks: 2, diff: 2,
@@ -768,7 +768,7 @@
       answer: 3,
       wrong: { 0: "A sale between spouses living together is at no gain, no loss, whatever the price.", 1: "Civil partners living together are treated like spouses.", 2: "A gift between spouses living together is at no gain, no loss." },
       why: "A brother is a connected person, but not a spouse: the gift is a disposal at market value.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-14", o: "c2c", type: "num", marks: 2, diff: 3,
@@ -781,7 +781,7 @@
         "Taxable gains = £1,000."
       ],
       why: "The cost passes to the receiving spouse; her own losses brought forward are then set against her gain, leaving her annual exempt amount to cover most of the rest.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // c2d: part disposals
     {
@@ -793,16 +793,16 @@
         "Gain = £60,000 - £27,000 = £33,000."
       ],
       why: "On a part disposal the cost is shared by value: cost x A ÷ (A + B), with A the proceeds of the part sold and B the value of the part kept.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-02", o: "c2d", type: "mc", marks: 2, diff: 2,
-      stem: "Cosima Redfern bought a 12-acre field for £72,000. In 2025/26 she sold 4 acres for £45,000, paying selling costs of £1,500. The 8 acres she kept were worth £105,000. What is her chargeable gain?",
+      stem: "Cosima Duarte bought a 12-acre field for £72,000. In 2025/26 she sold 4 acres for £45,000, paying selling costs of £1,500. The 8 acres she kept were worth £105,000. What is her chargeable gain?",
       options: ["£19,500", "£22,409", "£12,643", "£21,900"],
       answer: 3,
       wrong: { 0: "This shares the cost by area (4 of 12 acres) instead of by value.", 1: "This uses the net proceeds of £43,500 as A instead of the gross proceeds.", 2: "This divides by B alone instead of by A + B." },
       why: "Cost of the part = £72,000 x 45,000 ÷ 150,000 = £21,600. Gain = £45,000 - £1,500 - £21,600 = £21,900.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-03", o: "c2d", type: "num", marks: 2, diff: 2,
@@ -813,21 +813,21 @@
         "Cost of the remainder = £84,000 - £21,000 = £63,000."
       ],
       why: "The cost not given against the part disposal stays with the remainder for its later disposal.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-04", o: "c2d", type: "match", marks: 2, diff: 2,
       stem: "Are the following statements about a part disposal true or false?",
       rows: [
         "A in the formula is the proceeds of the part sold before deducting selling costs",
-        "B in the formula is the original cost of the part kept",
+        "B in the formula is the market value of the part kept when the whole asset was bought",
         "Selling costs of the part sold are apportioned by A ÷ (A + B)",
         "Legal fees paid on buying the whole asset are apportioned with its cost"
       ],
       cols: ["True", "False"],
       answer: [0, 1, 1, 0],
-      why: "A is the gross proceeds and B the market value of the part kept. Costs of buying the whole are apportioned; selling costs of the part are deducted in full.",
-      rev: []
+      why: "A is the gross proceeds and B the market value of the part kept at the date of the part disposal. Costs of buying the whole are apportioned; selling costs of the part are deducted in full.",
+      rev: ['fact']
     },
     {
       id: "c2d-05", o: "c2d", type: "num", marks: 2, diff: 3,
@@ -839,7 +839,7 @@
         "Gain = £40,000 - £16,667 - £6,000 = £17,333."
       ],
       why: "Only the cost of the whole is apportioned; enhancement wholly on the part sold is deducted in full on that disposal.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-06", o: "c2d", type: "mc", marks: 2, diff: 1,
@@ -853,7 +853,7 @@
       answer: 1,
       wrong: { 0: "The original cost is the figure being shared out, not B.", 2: "The proceeds of the part sold are A.", 3: "Values at the date of the part disposal are used, not values when bought." },
       why: "B is the market value of the remainder at the date of the part disposal; A + B is then the value of the whole at that date.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-07", o: "c2d", type: "mc", marks: 2, diff: 2,
@@ -862,7 +862,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: the cost is shared by value, and statement 2 is right.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct: sharing by value gives more cost to a more valuable part." },
       why: "The A ÷ (A + B) formula shares cost by market value, so a more valuable part carries more of the cost than its area suggests.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-08", o: "c2d", type: "mc", marks: 2, diff: 2,
@@ -876,7 +876,7 @@
       answer: 3,
       wrong: { 0: "The proceeds of the part sold are A.", 1: "The value of the part kept is B.", 2: "The original cost is apportioned by the formula." },
       why: "The cost is apportioned by value using A ÷ (A + B); areas play no part.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-09", o: "c2d", type: "num", marks: 2, diff: 2,
@@ -888,7 +888,7 @@
         "Gain = £50,000 - £24,000 = £26,000."
       ],
       why: "For a part gift, A is the market value of the part given; the cost is then shared by value as for a sale.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-10", o: "c2d", type: "mc", marks: 2, diff: 3,
@@ -897,11 +897,11 @@
       answer: 2,
       wrong: { 0: "This deducts the whole original cost, part of which was used in 2023/24.", 1: "This deducts only the cost given against the 2023/24 part disposal.", 3: "This deducts the 2023/24 proceeds instead of a cost." },
       why: "Cost used in 2023/24 = £150,000 x 40,000 ÷ 200,000 = £30,000, leaving £120,000. Gain = £205,000 - £120,000 = £85,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-11", o: "c2d", type: "mr", marks: 2, diff: 2,
-      stem: "Tamsin Raleigh sold 3 of her 10 acres of land in 2025/26. Which TWO figures does she need, besides the original cost, to work out the cost of the 3 acres sold?",
+      stem: "Tamsin Oduya sold 3 of her 10 acres of land in 2025/26. Which TWO figures does she need, besides the original cost, to work out the cost of the 3 acres sold?",
       options: [
         "The gross proceeds of the 3 acres",
         "The proceeds of the 3 acres after selling costs",
@@ -912,11 +912,11 @@
       answer: [0, 2],
       wrong: { 1: "A is the gross proceeds; selling costs are deducted afterwards.", 3: "Values at the date of the part disposal are used.", 4: "The cost is shared by value, not by area." },
       why: "Cost of the part sold = cost x A ÷ (A + B): A the gross proceeds of the part sold and B the market value of the remainder at that date.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-12", o: "c2d", type: "num", marks: 2, diff: 2,
-      stem: "Wilhelmina Strand bought land for £64,000, paying legal fees of £2,000. In 2025/26 she sold part for £33,000, paying selling costs of £900, when the rest was worth £99,000. What is her chargeable gain? Give your answer to the nearest £.",
+      stem: "Wilhelmina Voskuil bought land for £64,000, paying legal fees of £2,000. In 2025/26 she sold part for £33,000, paying selling costs of £900, when the rest was worth £99,000. What is her chargeable gain? Give your answer to the nearest £.",
       answer: { value: 15600, dp: 0, unit: "£" },
       steps: [
         "Cost of the whole = £64,000 + £2,000 = £66,000.",
@@ -924,7 +924,7 @@
         "Gain = £33,000 - £900 - £16,500 = £15,600."
       ],
       why: "Legal fees on buying the whole are part of its cost and are apportioned; the selling costs of the part are deducted in full.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-13", o: "c2d", type: "mc", marks: 2, diff: 2,
@@ -938,7 +938,7 @@
       answer: 2,
       wrong: { 0: "Areas can be measured; the point is that value per acre can differ.", 1: "The share follows a statutory formula, not an HMRC decision.", 3: "There is no choice: the formula must be used." },
       why: "A ÷ (A + B) matches the cost to the value given up, so a valuable part, such as one with planning permission, carries more of the cost.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-14", o: "c2d", type: "mc", marks: 2, diff: 3,
@@ -947,11 +947,11 @@
       answer: 1,
       wrong: { 0: "This leaves out the selling costs of £2,000.", 2: "This uses the net proceeds of £73,000 as A instead of the gross proceeds.", 3: "This divides by B alone instead of A + B, giving a loss." },
       why: "Cost of the part = £200,000 x 75,000 ÷ 250,000 = £60,000. Gain = £75,000 - £2,000 - £60,000 = £13,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-15", o: "c2d", type: "match", marks: 2, diff: 3,
-      stem: "Odette Fairbanks sold part of a plot of land in 2025/26. How is each cost treated in working out the gain on the part sold?",
+      stem: "Odette Varnier sold part of a plot of land in 2025/26. How is each cost treated in working out the gain on the part sold?",
       rows: [
         "The estate agent's fee on the sale of the part",
         "The price paid for the whole plot",
@@ -961,7 +961,7 @@
       cols: ["Deducted in full", "Apportioned", "Not deducted"],
       answer: [0, 1, 2, 1],
       why: "Costs of the whole are apportioned by A ÷ (A + B); costs wholly of the part sold are deducted in full; costs wholly of the part kept wait for its disposal.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // c2e: assets damaged, lost or destroyed
     {
@@ -973,49 +973,49 @@
         "Gain = £45,000 - £28,000 = £17,000."
       ],
       why: "With no replacement bought, the compensation is simply the proceeds of the disposal.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2e-02", o: "c2e", type: "num", marks: 2, diff: 2,
-      stem: "An antique cabinet owned by Lorenzo Basset, bought for £28,000, was destroyed in a flood. In June 2025 he received insurance of £45,000 and in November 2025 spent £50,000 on a replacement cabinet. He makes the claim to defer the gain. What is the cost of the replacement cabinet for capital gains tax? Give your answer to the nearest £.",
-      answer: { value: 33000, dp: 0, unit: "£" },
+      stem: "An antique cabinet owned by Lorenzo Basset, bought for £31,500, was destroyed in a flood. In June 2025 he received insurance of £52,000 and in November 2025 spent £58,000 on a replacement cabinet. He makes the claim to defer the gain. What is the cost of the replacement cabinet for capital gains tax? Give your answer to the nearest £.",
+      answer: { value: 37500, dp: 0, unit: "£" },
       steps: [
-        "Gain on the destroyed cabinet = £45,000 - £28,000 = £17,000.",
+        "Gain on the destroyed cabinet = £52,000 - £31,500 = £20,500.",
         "All the insurance was reinvested within 12 months, so the whole gain is deferred.",
-        "Cost of the replacement = £50,000 - £17,000 = £33,000."
+        "Cost of the replacement = £58,000 - £20,500 = £37,500."
       ],
       why: "When all the compensation is spent on a replacement within 12 months, the gain is deducted from the replacement's cost and taxed when it is sold.",
-      rev: []
+      rev: ['fact']
     },
     {
       id: "c2e-03", o: "c2e", type: "num", marks: 2, diff: 2,
-      stem: "A sculpture owned by Henrietta Mowbray, bought for £28,000, was stolen. In 2025/26 she received insurance of £45,000 and within 12 months bought a replacement for £40,000, claiming relief. What chargeable gain is taxed in 2025/26? Give your answer to the nearest £.",
-      answer: { value: 5000, dp: 0, unit: "£" },
+      stem: "A sculpture owned by Henrietta Basaran, bought for £21,000, was stolen. In 2025/26 she received insurance of £36,000 and within 12 months bought a replacement for £33,500, claiming relief. What chargeable gain is taxed in 2025/26? Give your answer to the nearest £.",
+      answer: { value: 2500, dp: 0, unit: "£" },
       steps: [
-        "Gain = £45,000 - £28,000 = £17,000.",
-        "Money not reinvested = £45,000 - £40,000 = £5,000.",
-        "£5,000 is less than the gain, so £5,000 is taxed now and £12,000 is deferred."
+        "Gain = £36,000 - £21,000 = £15,000.",
+        "Money not reinvested = £36,000 - £33,500 = £2,500.",
+        "£2,500 is less than the gain, so £2,500 is taxed now and £12,500 is deferred."
       ],
       why: "With only part of the compensation reinvested, the amount not reinvested is taxed immediately, up to the amount of the gain.",
-      rev: []
+      rev: ['fact']
     },
     {
       id: "c2e-04", o: "c2e", type: "mc", marks: 2, diff: 3,
-      stem: "A painting owned by Aldous Penrose, bought for £35,000, was destroyed. In 2025/26 he received insurance of £60,000 and within 12 months bought a replacement for £52,000, claiming relief. What is the cost of the replacement painting for capital gains tax?",
+      stem: "A painting owned by Aldous Kamara, bought for £35,000, was destroyed. In 2025/26 he received insurance of £60,000 and within 12 months bought a replacement for £52,000, claiming relief. What is the cost of the replacement painting for capital gains tax?",
       options: ["£27,000", "£35,000", "£44,000", "£52,000"],
       answer: 1,
       wrong: { 0: "This deducts the whole gain of £25,000; £8,000 of it was taxed now and is not deferred.", 2: "This deducts only the £8,000 taxed now, not the £17,000 deferred.", 3: "This ignores the deferred gain." },
       why: "Gain £25,000; £8,000 not reinvested is taxed now, so £17,000 is deferred. Replacement cost = £52,000 - £17,000 = £35,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2e-05", o: "c2e", type: "mc", marks: 2, diff: 2,
-      stem: "An antique dresser owned by Clementine Ashby, bought for £18,000, was damaged by a burst pipe. In 2025/26 she received insurance of £7,000 and spent £7,500 on restoring it, electing that there is no disposal. What is the dresser's cost for a later disposal?",
+      stem: "An antique dresser owned by Clementine Varela, bought for £18,000, was damaged by a burst pipe. In 2025/26 she received insurance of £7,000 and spent £7,500 on restoring it, electing that there is no disposal. What is the dresser's cost for a later disposal?",
       options: ["£25,500", "£18,000", "£11,000", "£18,500"],
       answer: 3,
       wrong: { 0: "This adds the restoration cost but does not deduct the insurance money.", 1: "This ignores both the insurance money and the restoration.", 2: "This deducts the insurance money but does not add the restoration cost." },
       why: "On the election, the compensation is deducted from cost and the restoration is added as enhancement: £18,000 - £7,000 + £7,500 = £18,500.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2e-06", o: "c2e", type: "num", marks: 2, diff: 3,
@@ -1027,7 +1027,7 @@
         "Gain = £12,000 - £8,000 = £4,000."
       ],
       why: "Compensation for damage that is not used to restore the asset is treated as a part disposal, with B the value of the damaged asset.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2e-07", o: "c2e", type: "mc", marks: 2, diff: 1,
@@ -1041,7 +1041,7 @@
       answer: 0,
       wrong: { 1: "Three years is part of the rollover relief period for business assets, not this relief.", 2: "The period runs from receipt of the money, not to the end of the tax year.", 3: "That is the rollover relief period for business assets." },
       why: "The replacement must be bought within 12 months of receiving the compensation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2e-08", o: "c2e", type: "mc", marks: 2, diff: 2,
@@ -1050,7 +1050,7 @@
       answer: 0,
       wrong: { 1: "Statement 1 is correct, and statement 2 is wrong: the amount not reinvested is taxed now.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: a capital sum derived from an asset is a disposal." },
       why: "Receiving compensation is a disposal. With partial reinvestment, the amount not reinvested is taxed now, up to the gain.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2e-09", o: "c2e", type: "match", marks: 2, diff: 2,
@@ -1064,7 +1064,7 @@
       cols: ["Gain taxed now", "No gain now"],
       answer: [0, 1, 0, 1],
       why: "A replacement within 12 months defers the gain, and restoring a damaged asset with all the money allows an election for no disposal. Money kept, or a replacement too late, leaves the gain taxed now.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2e-10", o: "c2e", type: "mc", marks: 2, diff: 1,
@@ -1078,11 +1078,11 @@
       answer: 1,
       wrong: { 0: "Compensation for a capital asset is never taxed as income.", 2: "It is not ignored: it reduces the cost, so more gain arises on a later sale.", 3: "A part disposal is the treatment when no election is made." },
       why: "On the election there is no disposal now; the compensation reduces the asset's cost, and the restoration cost is added as enhancement.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2e-11", o: "c2e", type: "mr", marks: 2, diff: 2,
-      stem: "A painting owned by Valentine Ormsby, bought for £22,000, was destroyed. In 2025/26 he received £34,000 of insurance and within 12 months bought a replacement for £30,000, claiming relief. Which TWO statements are correct?",
+      stem: "A painting owned by Valentine Rossi, bought for £22,000, was destroyed. In 2025/26 he received £34,000 of insurance and within 12 months bought a replacement for £30,000, claiming relief. Which TWO statements are correct?",
       options: [
         "£4,000 of the gain is taxed in 2025/26",
         "None of the gain is taxed in 2025/26",
@@ -1093,7 +1093,7 @@
       answer: [0, 2],
       wrong: { 1: "£4,000 of the money was not reinvested, so £4,000 is taxed now.", 3: "This deducts the whole gain of £12,000; only £8,000 is deferred.", 4: "Only the amount not reinvested is taxed now, not the whole gain." },
       why: "Gain £12,000; £4,000 not reinvested is taxed now; £8,000 is deferred. Replacement cost = £30,000 - £8,000 = £22,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2e-12", o: "c2e", type: "mc", marks: 2, diff: 2,
@@ -1107,11 +1107,11 @@
       answer: 2,
       wrong: { 0: "This is correct: money kept for damage is a part disposal.", 1: "This is correct: the compensation is A.", 3: "This is correct: the cost given against the part disposal reduces the cost carried forward." },
       why: "B is the value of the asset in its damaged state, the part the owner still has.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2e-13", o: "c2e", type: "num", marks: 2, diff: 3,
-      stem: "An antique vase owned by Phineas Goodall, bought for £25,000, was destroyed. In 2025/26 he received insurance of £30,000 and within 12 months bought a replacement for £20,000, claiming relief. What chargeable gain is taxed in 2025/26? Give your answer to the nearest £.",
+      stem: "An antique vase owned by Phineas Oyama, bought for £25,000, was destroyed. In 2025/26 he received insurance of £30,000 and within 12 months bought a replacement for £20,000, claiming relief. What chargeable gain is taxed in 2025/26? Give your answer to the nearest £.",
       answer: { value: 5000, dp: 0, unit: "£" },
       steps: [
         "Gain = £30,000 - £25,000 = £5,000.",
@@ -1119,7 +1119,7 @@
         "So the whole gain of £5,000 is taxed now; nothing is deferred."
       ],
       why: "The amount taxed now is the money not reinvested, but never more than the gain; when it exceeds the gain, no relief is available.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2e-14", o: "c2e", type: "num", marks: 2, diff: 2,
@@ -1130,24 +1130,24 @@
         "Gain on sale = £41,000 - £24,600 = £16,400."
       ],
       why: "The election reduces the cost by the compensation and adds the restoration as enhancement, so the effect of the insurance is taxed when the asset is sold.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2e-15", o: "c2e", type: "mc", marks: 2, diff: 3,
-      stem: "In 2023 Leander Croft's painting was destroyed and he spent all the insurance money on a replacement costing £50,000, deferring a gain of £17,000. In 2025/26 he sold the replacement for £61,000. Ignore costs of sale. What is his chargeable gain in 2025/26?",
+      stem: "In 2023 Leander Haugen's painting was destroyed and he spent all the insurance money on a replacement costing £50,000, deferring a gain of £17,000. In 2025/26 he sold the replacement for £61,000. Ignore costs of sale. What is his chargeable gain in 2025/26?",
       options: ["£11,000", "£45,000", "£33,000", "£28,000"],
       answer: 3,
       wrong: { 0: "This ignores the deferred gain, which reduced the replacement's cost.", 1: "This adds the deferred gain to the cost instead of deducting it.", 2: "This is the replacement's cost after relief, not the gain." },
       why: "The replacement's cost is £50,000 - £17,000 = £33,000, so the gain is £61,000 - £33,000 = £28,000: the deferred gain is taxed now.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
     {
       id: "mtq-c2-01", area: "c", o: ["c2a", "c2b", "c2c", "c2d", "c2e"],
-      scenario: "Gideon Larchmont made the disposals below in 2025/26. He has a capital loss of £4,000 brought forward from 2023/24 and taxable income of £50,000. The land was bought as one plot; the part sold was 6 of its 20 acres, and the part he kept was worth £84,000 when he sold. The shares were given to him in 2021 by his wife, who lives with him: they cost her £14,000 and were worth £20,000 at the gift. The desk, bought by Gideon for £12,000, was destroyed in a fire in May 2025; he kept the insurance money. None of the gains qualifies for any relief.",
+      scenario: "Gideon Haddad made the disposals below in 2025/26. He has a capital loss of £4,000 brought forward from 2023/24 and taxable income of £50,000. The land was bought as one plot; the part sold was 6 of its 20 acres, and the part he kept was worth £84,000 when he sold. The shares were given to him in 2021 by his wife, who lives with him: they cost her £14,000 and were worth £20,000 at the gift. The desk, bought by Gideon for £12,000, was destroyed in a fire in May 2025; he kept the insurance money. None of the gains qualifies for any relief.",
       table: {
-        caption: "Gideon Larchmont: disposals in 2025/26",
+        caption: "Gideon Haddad: disposals in 2025/26",
         head: ["Asset", "Proceeds (£)", "Selling costs (£)", "Cost (£)"],
         rows: [
           ["Part of a plot of land", "36,000", "1,200", "60,000 for the whole plot"],
@@ -1166,7 +1166,7 @@
             "Gain = £36,000 - £1,200 - £18,000 = £16,800."
           ],
           why: "The cost is shared by value, A ÷ (A + B), not by area (6 of 20 acres); the selling costs are deducted in full.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c2-01-2", type: "mc", marks: 2, diff: 2,
@@ -1175,7 +1175,7 @@
           answer: 1,
           wrong: { 0: "This uses the value at the gift as his cost.", 2: "This deducts no cost.", 3: "This is the growth up to the gift, which was not taxed then." },
           why: "The gift was at no gain, no loss, so Gideon took over his wife's cost: £25,500 - £14,000 = £11,500.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c2-01-3", type: "match", marks: 2, diff: 2,
@@ -1189,7 +1189,7 @@
           cols: ["True", "False"],
           answer: [0, 0, 1, 1],
           why: "Compensation for a destroyed asset is a disposal in the year it is received (2025/26): £19,000 - £12,000 = £7,000. Spending it all on a replacement within 12 months would defer the gain.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c2-01-4", type: "num", marks: 2, diff: 3,
@@ -1202,27 +1202,27 @@
             "Less annual exempt amount £3,000: taxable gains £23,000."
           ],
           why: "Current-year losses are set off first in full, then brought forward losses as far as needed to leave £3,000, then the annual exempt amount.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c2-01-5", type: "mc", marks: 2, diff: 2,
-          stem: "Gideon's taxable income uses all of his basic rate band. Taking his taxable gains as worked out from the scenario, what is his capital gains tax liability for 2025/26?",
-          options: ["£4,140", "£5,520", "£6,240", "£7,200"],
+          stem: "For this task only, assume Gideon's taxable gains for 2025/26, after losses and the annual exempt amount, are £18,500. With his taxable income of £50,000, what would his capital gains tax liability be?",
+          options: ["£3,330", "£4,440", "£3,720", "£2,790"],
           answer: 1,
-          wrong: { 0: "This taxes the gains at 18%, but his income uses all of the basic rate band.", 2: "This leaves out the annual exempt amount.", 3: "This leaves out both the loss brought forward and the annual exempt amount." },
-          why: "Taxable gains are £23,000, all taxed at 24% because no basic rate band is left: £23,000 x 24% = £5,520.",
-          rev: []
+          wrong: { 0: "This taxes the gains at 18%, but his taxable income of £50,000 uses all of the basic rate band.", 2: "This deducts the annual exempt amount a second time; the £18,500 is already after it.", 3: "This deducts the annual exempt amount again and uses 18%." },
+          why: "Taxable income of £50,000 exceeds the £37,700 basic rate band, so no band is left and all £18,500 is taxed at 24%: £4,440.",
+          rev: ['fact']
         }
       ],
-      rev: []
+      rev: ['fact']
     }
   ],
   cr: [
     {
       id: "cr-c2-01", area: "c", o: ["c2a", "c2b", "c2c", "c2d"],
-      scenario: "Ottilie Brackenridge is a UK resident employee. Her taxable income for 2025/26, after her personal allowance, is £31,200. During 2025/26 she also paid a personal pension contribution of £2,400 (the amount she paid, after basic rate relief at source). She has a capital loss of £9,800 brought forward from 2024/25 and made the four disposals below in 2025/26, none of which qualifies for any relief.\n\n(1) On 1 July 2025 she sold part of a plot of land for £72,000, paying legal fees of £1,800. She had bought the whole plot in 2016 for £96,000. On 1 July 2025 the part she kept was worth £168,000.\n\n(2) On 15 September 2025 she sold a painting at auction for £26,000. The auctioneer charged commission of 4% of the price. Her husband Lucas, who lives with her, had given her the painting in 2022, when it was worth £15,000; Lucas had bought it in 2012 for £8,500.\n\n(3) On 3 November 2025 she sold her whole holding of shares in a listed company for £13,400. She had bought them in one purchase in 2018 for £19,750. The shares were not held in an ISA.\n\n(4) On 20 February 2026 she sold her classic sports car, which she had bought for £22,000, for £31,000.\n\nOttilie wants to know her capital gains tax liability for 2025/26, how her losses have been treated and when the tax must be paid.",
+      scenario: "Ottilie Yamamoto is a UK resident employee. Her taxable income for 2025/26, after her personal allowance, is £31,200. During 2025/26 she also paid a personal pension contribution of £2,400 (the amount she paid, after basic rate relief at source). She has a capital loss of £9,800 brought forward from 2024/25 and made the four disposals below in 2025/26, none of which qualifies for any relief.\n\n(1) On 1 July 2025 she sold part of a plot of land for £72,000, paying legal fees of £1,800. She had bought the whole plot in 2016 for £96,000. On 1 July 2025 the part she kept was worth £168,000.\n\n(2) On 15 September 2025 she sold a painting at auction for £26,000. The auctioneer charged commission of 4% of the price. Her husband Lucas, who lives with her, had given her the painting in 2022, when it was worth £15,000; Lucas had bought it in 2012 for £8,500.\n\n(3) On 3 November 2025 she sold her whole holding of shares in a listed company for £13,400. She had bought them in one purchase in 2018 for £19,750. The shares were not held in an ISA.\n\n(4) On 20 February 2026 she sold her classic sports car, which she had bought for £22,000, for £31,000.\n\nOttilie wants to know her capital gains tax liability for 2025/26, how her losses have been treated and when the tax must be paid.",
       table: {
-        caption: "Ottilie Brackenridge: disposals in 2025/26",
+        caption: "Ottilie Yamamoto: disposals in 2025/26",
         head: ["Disposal", "Date", "Proceeds (£)", "Cost (£)"],
         rows: [
           ["Part of a plot of land", "1 July 2025", "72,000", "96,000 for the whole plot"],
@@ -1259,7 +1259,7 @@
             "CGT: £9,500 x 18% = £1,710; (£38,710 - £9,500) = £29,210 x 24% = £7,010. Total £8,720."
           ],
           why: "Gains are worked out disposal by disposal, current-year losses and then brought forward losses are deducted, then the annual exempt amount; the gains use what is left of the basic rate band, extended by the gross personal pension contribution.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-c2-01-2", type: "write", marks: 3, diff: 2,
@@ -1272,10 +1272,10 @@
             { p: "The capital gains tax of £8,720 is due by 31 January 2027, in one payment; it is not part of her payments on account.", m: 1 }
           ],
           model: "Ottilie's loss of £6,350 on the listed shares was made in 2025/26, so it has to be set against her gains of the same year in full; there is no choice to restrict it. Her loss of £9,800 brought forward from 2024/25 is used next, but only as far as needed to bring her net gains down to the annual exempt amount of £3,000. Because her net gains of £51,510 are far above that, the whole £9,800 is used and no loss is left to carry forward to 2026/27. Her car is an exempt asset, so its gain is ignored (and a loss on it would not have been allowable). Her capital gains tax of £8,720 for 2025/26 must be paid in one sum by 31 January 2027; capital gains tax is not included in payments on account.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };

@@ -126,11 +126,11 @@
       answer: [0, 2],
       wrong: { 1: "A company pays corporation tax on its chargeable gains, not capital gains tax.", 3: "A partnership is not taxed as a body: its gains are shared among the partners, who pay the tax.", 4: "A charity's gains applied to charitable purposes are exempt." },
       why: "Individuals pay capital gains tax, including a partner on her share of a partnership gain. Companies pay corporation tax on gains.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-02", o: "c1a", type: "mc", marks: 2, diff: 1,
-      stem: "Hesper Quarrington made the following transfers in 2025/26. Which of them is a chargeable disposal for capital gains tax?",
+      stem: "Hesper Okonkwo made the following transfers in 2025/26. Which of them is a chargeable disposal for capital gains tax?",
       options: [
         "A gift of quoted shares to a registered charity",
         "The purchase of a holiday cottage",
@@ -140,11 +140,11 @@
       answer: 2,
       wrong: { 0: "A gift to a charity is an exempt disposal.", 1: "Buying an asset is an acquisition, not a disposal.", 3: "Assets passing on death are not a disposal for capital gains tax." },
       why: "A lifetime gift is a chargeable disposal, taxed at the asset's market value, even though the donor receives nothing.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-03", o: "c1a", type: "mc", marks: 2, diff: 2,
-      stem: "Lorcan Abbotsley sold a plot of land to an unconnected buyer. Contracts were exchanged unconditionally on 24 March 2026 and the sale was completed on 12 April 2026, when he received the money. In which tax year is the disposal, and why?",
+      stem: "Lorcan Ferreira sold a plot of land to an unconnected buyer. Contracts were exchanged unconditionally on 24 March 2026 and the sale was completed on 12 April 2026, when he received the money. In which tax year is the disposal, and why?",
       options: [
         "2026/27, because the money was received on completion day",
         "2025/26, because the contract became unconditional then",
@@ -154,7 +154,7 @@
       answer: 1,
       wrong: { 0: "The date the money is received does not fix the date of disposal.", 2: "Completion is not the date of disposal when the contract was already unconditional.", 3: "The right year, but the rule is the date the contract became unconditional, not when a sale was agreed." },
       why: "The date of disposal is the date the contract becomes unconditional, here 24 March 2026, which falls in the tax year 2025/26 (6 April 2025 to 5 April 2026).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-04", o: "c1a", type: "mc", marks: 2, diff: 3,
@@ -163,11 +163,11 @@
       answer: 3,
       wrong: { 0: "The contract was conditional, so signing it does not fix the date.", 1: "The end of the tax year has no part in the date of disposal.", 2: "Completion is not the date of disposal; the condition was met earlier." },
       why: "For a conditional contract, the date of disposal is the date the condition is satisfied: 18 April 2026, in the tax year 2026/27.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-05", o: "c1a", type: "num", marks: 2, diff: 1,
-      stem: "In June 2025 Garrick Holloway gave his daughter quoted shares worth £47,500. He had bought them in 2014 for £18,200. What is Garrick's chargeable gain on the gift? Give your answer to the nearest £.",
+      stem: "In June 2025 Garrick Tanaka gave his daughter quoted shares worth £47,500. He had bought them in 2014 for £18,200. What is Garrick's chargeable gain on the gift? Give your answer to the nearest £.",
       answer: { value: 29300, dp: 0, unit: "£" },
       steps: [
         "A gift is a disposal at market value: deemed proceeds £47,500.",
@@ -175,7 +175,7 @@
         "Chargeable gain = £47,500 - £18,200 = £29,300."
       ],
       why: "A gift, and any disposal to a connected person such as a daughter, is treated as a sale at market value, so Garrick is taxed although he received nothing.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-06", o: "c1a", type: "mc", marks: 2, diff: 2,
@@ -184,7 +184,7 @@
       answer: 2,
       wrong: { 0: "This uses the price her brother paid; a sale to a connected person is taxed at market value.", 1: "This is the undervalue (£38,000 - £21,000), not the gain.", 3: "This is the market value without deducting her cost." },
       why: "Her brother is a connected person, so market value replaces the price paid: £38,000 - £14,500 = £23,500.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-07", o: "c1a", type: "match", marks: 2, diff: 2,
@@ -198,7 +198,7 @@
       cols: ["Connected", "Not connected"],
       answer: [0, 1, 0, 1],
       why: "Connected persons include a spouse, the relatives (brothers, sisters, ancestors and lineal descendants) of the individual and of the spouse, and those relatives' spouses. Cousins and friends are not connected.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-08", o: "c1a", type: "num", marks: 2, diff: 2,
@@ -210,7 +210,7 @@
         "Chargeable gain = £128,900 - £118,000 = £10,900."
       ],
       why: "On death there is no capital gains tax and the heir takes the asset at probate value, so the rise in value before death is never taxed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-09", o: "c1a", type: "mc", marks: 2, diff: 2,
@@ -219,16 +219,16 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: a gift to a charity is an exempt disposal, and statement 1 is right.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: a UK resident is chargeable on gains wherever the asset is." },
       why: "UK resident individuals are chargeable on worldwide gains. Gifts to charities are exempt disposals, so no gain arises.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-10", o: "c1a", type: "mc", marks: 2, diff: 2,
-      stem: "Thaddeus Brimley sold a sculpture at auction to an unconnected bidder for £16,000, a fair arm's length price on the day. A month later an expert valued it at £29,000. He had bought it for £9,500. What is his chargeable gain?",
+      stem: "Thaddeus Mwangi sold a sculpture at auction to an unconnected bidder for £16,000, a fair arm's length price on the day. A month later an expert valued it at £29,000. He had bought it for £9,500. What is his chargeable gain?",
       options: ["£19,500", "£13,000", "£6,500", "£29,000"],
       answer: 2,
       wrong: { 0: "Market value replaces the price only for gifts, connected persons and deals not at arm's length; this sale was at arm's length.", 1: "This is the later valuation less the price, not a gain.", 3: "This is the later valuation, neither the proceeds nor a gain." },
       why: "A genuine arm's length sale to an unconnected person uses the actual proceeds, even if it proves a poor bargain: £16,000 - £9,500 = £6,500.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-11", o: "c1a", type: "mc", marks: 2, diff: 1,
@@ -242,7 +242,7 @@
       answer: 3,
       wrong: { 0: "Companies do not pay capital gains tax.", 1: "Shareholders are taxed only when they dispose of their own shares.", 2: "A company's gain is not the directors' income." },
       why: "A company's chargeable gains are included in its taxable total profits and charged to corporation tax; capital gains tax applies to individuals.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-12", o: "c1a", type: "match", marks: 2, diff: 2,
@@ -256,7 +256,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 0, 0],
       why: "The destruction of an asset with a capital sum received, a part disposal and an exchange are all disposals. A transfer on death is not a disposal, and Mirela is the one receiving.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-13", o: "c1a", type: "mc", marks: 2, diff: 1,
@@ -270,11 +270,11 @@
       answer: 2,
       wrong: { 0: "A gift is not a disposal for nil: market value is used.", 1: "Cost is deducted from the proceeds; it is not the deemed proceeds.", 3: "Value at death is the heir's cost when assets pass on death, not the value of a lifetime gift." },
       why: "Gifts are deemed disposals at market value at the date of the gift, so the donor pays tax on the growth in value.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-14", o: "c1a", type: "num", marks: 2, diff: 2,
-      stem: "Kestrel Vane and Odile Farrant run a partnership, sharing profits and gains equally. In 2025/26 the partnership sold its workshop for £240,000; it had cost £150,000. The partners have made no other disposals. What chargeable gain is taxed on Kestrel? Give your answer to the nearest £.",
+      stem: "Kestrel Vane and Odile Farrant run a partnership, sharing profits and gains equally. In 2025/26 the partnership sold its workshop for £240,000; it had cost £150,000. The partners have made no other disposals. What chargeable gain is taxed on Kestrel, before his annual exempt amount? Give your answer to the nearest £.",
       answer: { value: 45000, dp: 0, unit: "£" },
       steps: [
         "Gain on the workshop = £240,000 - £150,000 = £90,000.",
@@ -282,7 +282,7 @@
         "Kestrel's share = £90,000 x 50% = £45,000."
       ],
       why: "Partnerships are transparent for capital gains tax: each partner is treated as owning a share of the partnership's assets and is taxed on that share of the gain.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1a-15", o: "c1a", type: "mc", marks: 2, diff: 2,
@@ -296,12 +296,12 @@
       answer: 3,
       wrong: { 0: "Receiving a capital sum for an asset, such as insurance money, is a disposal.", 1: "Selling part of a holding is a disposal of those shares.", 2: "A lifetime gift is a disposal at market value." },
       why: "Assets that pass on death are not disposed of for capital gains tax; the grandson takes the cottage at its probate value.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // c1b: exempt assets
     {
       id: "c1b-01", o: "c1b", type: "mr", marks: 2, diff: 1,
-      stem: "Rosalind Teversham sold the following assets in 2025/26, each at a gain. Which TWO of the disposals are exempt from capital gains tax?",
+      stem: "Rosalind Mbatha sold the following assets in 2025/26, each at a gain. Which TWO of the disposals are exempt from capital gains tax?",
       options: [
         "A classic sports car, sold for £68,000",
         "Shares in an unquoted trading company",
@@ -312,13 +312,13 @@
       answer: [0, 2],
       wrong: { 1: "Shares, quoted or unquoted, are chargeable assets.", 3: "Land is a chargeable asset.", 4: "A painting is a non-wasting chattel and was sold for more than £6,000, so it is chargeable." },
       why: "Motor cars, of whatever value, and gilt-edged securities are exempt assets for individuals.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-02", o: "c1b", type: "num", marks: 2, diff: 2,
-      stem: "Peregrine Ashcombe made the disposals below in 2025/26. What are his total chargeable gains for the year, before any annual exempt amount? Give your answer to the nearest £.",
+      stem: "Peregrine Szabo made the disposals below in 2025/26. What are his total chargeable gains for the year, before any annual exempt amount? Give your answer to the nearest £.",
       table: {
-        caption: "Peregrine Ashcombe: disposals in 2025/26",
+        caption: "Peregrine Szabo: disposals in 2025/26",
         head: ["Asset", "Gain or (loss)"],
         rows: [
           ["Vintage motor car", "£15,400"],
@@ -335,7 +335,7 @@
         "Total chargeable gains = £12,750 + £31,600 = £44,350."
       ],
       why: "Gains on exempt assets are ignored, and losses on exempt assets are not allowable, so only the shares outside the ISA and the cottage count.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-03", o: "c1b", type: "mc", marks: 2, diff: 2,
@@ -349,7 +349,7 @@
       answer: 2,
       wrong: { 0: "A racehorse is not a chargeable asset, so no gain is computed.", 1: "The 5/3 restriction applies to non-wasting chattels; a racehorse is a wasting chattel and fully exempt.", 3: "Business use does not make an asset exempt; the horse is exempt because it is a wasting chattel." },
       why: "A living animal has a predictable life of 50 years or less, so a racehorse is a wasting chattel and exempt, however large the gain.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-04", o: "c1b", type: "mc", marks: 2, diff: 2,
@@ -358,7 +358,7 @@
       answer: 3,
       wrong: { 0: "A car is an exempt asset, so its loss is not allowable.", 1: "Gilts are exempt, so their loss is not an allowable loss to carry forward.", 2: "Both losses are on exempt assets, so neither statement is right." },
       why: "Losses on exempt assets are not allowable: they cannot be set against gains or carried forward. Cars and gilts are both exempt.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-05", o: "c1b", type: "match", marks: 2, diff: 1,
@@ -372,7 +372,7 @@
       cols: ["Exempt", "Chargeable"],
       answer: [0, 1, 1, 0],
       why: "ISA investments and premium bonds are exempt. Land and buildings (other than a home covered by relief) and goodwill are chargeable assets.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-06", o: "c1b", type: "mc", marks: 2, diff: 2,
@@ -386,7 +386,7 @@
       answer: 3,
       wrong: { 0: "The exemption does not cover a decoration acquired by purchase.", 1: "The size of a gain has no bearing on the exemption.", 2: "This reverses the rule: purchase removes the exemption, inheritance does not." },
       why: "Decorations for valour are exempt unless acquired by purchase. A medal inherited keeps the exemption; one bought as an investment is chargeable.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-07", o: "c1b", type: "mc", marks: 2, diff: 1,
@@ -400,7 +400,7 @@
       answer: 3,
       wrong: { 0: "Qualifying corporate bonds are exempt for individuals.", 1: "Foreign currency for personal spending abroad is exempt.", 2: "Betting and lottery winnings are exempt." },
       why: "Quoted shares are chargeable assets unless held in an ISA; the other three are exempt.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-08", o: "c1b", type: "num", marks: 2, diff: 2,
@@ -413,7 +413,7 @@
         "Chargeable gains = £41,100."
       ],
       why: "The loss on an exempt asset such as a car cannot be set off; only the chargeable disposals count.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-09", o: "c1b", type: "mc", marks: 2, diff: 1,
@@ -427,11 +427,11 @@
       answer: 2,
       wrong: { 0: "Only allowable losses are set against gains; a loss on an exempt asset is not one.", 1: "There is nothing to carry forward, as the loss is not allowable.", 3: "A capital loss on gilts cannot be set against income." },
       why: "Exemption works both ways: gains on exempt assets are not taxed and losses on them are not allowable.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-10", o: "c1b", type: "mc", marks: 2, diff: 2,
-      stem: "Juniper Castellane sold a motor cruiser she had used for holidays, with a useful life of about 30 years, at a gain of £14,000. How is the gain treated for capital gains tax?",
+      stem: "Juniper Halloran sold a motor cruiser she had used for holidays, with a useful life of about 30 years, at a gain of £14,000. How is the gain treated for capital gains tax?",
       options: [
         "Chargeable in full, as a boat is not a car",
         "Exempt, as a wasting chattel",
@@ -441,7 +441,7 @@
       answer: 1,
       wrong: { 0: "Boats are not cars, but the cruiser is still exempt, as a wasting chattel.", 2: "The 5/3 limit is for non-wasting chattels; a boat with a 30-year life is wasting.", 3: "The £6,000 rule is for non-wasting chattels; a wasting chattel is exempt at any price." },
       why: "A chattel with a predictable life of 50 years or less is a wasting chattel and exempt, unless used in a business with capital allowances available.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-11", o: "c1b", type: "mr", marks: 2, diff: 2,
@@ -456,27 +456,27 @@
       answer: [0, 2],
       wrong: { 1: "A car is exempt, so its loss is not allowable.", 3: "Gilts are exempt, so their loss is not allowable.", 4: "ISA investments are exempt, so their loss is not allowable." },
       why: "Losses on chargeable assets are allowable. The listed shares and the antique (a non-wasting chattel, with cost and proceeds over £6,000) are chargeable.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-12", o: "c1b", type: "match", marks: 2, diff: 2,
-      stem: "Emrys Kittering won £8,000 on a horse race and used it, with savings, to buy assets. For each statement, is it true or false?",
+      stem: "Emrys Lindqvist won £8,000 on a horse race and used it, with savings, to buy assets. For each statement, is it true or false?",
       rows: [
         "The £8,000 betting win is exempt from capital gains tax",
-        "A later gain on selling a holiday caravan bought with the money is exempt",
+        "A later gain on selling a touring caravan, with a useful life of about 20 years, bought with the money is exempt",
         "A later gain on selling quoted shares bought with the money is exempt",
         "A later loss on selling gilts bought with the money is allowable"
       ],
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
-      why: "Betting winnings are exempt. A caravan is a wasting chattel, so exempt. Quoted shares are chargeable. Gilts are exempt, so a loss on them is not allowable.",
-      rev: []
+      why: "Betting winnings are exempt. A caravan with a life of 50 years or less is a wasting chattel, so exempt. Quoted shares are chargeable. Gilts are exempt, so a loss on them is not allowable.",
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-13", o: "c1b", type: "mc", marks: 2, diff: 3,
-      stem: "Florian Westacre sold the assets below in 2025/26. What are his chargeable gains for the year, before the annual exempt amount?",
+      stem: "Florian Iwasaki sold the assets below in 2025/26. What are his chargeable gains for the year, before the annual exempt amount?",
       table: {
-        caption: "Florian Westacre: disposals in 2025/26",
+        caption: "Florian Iwasaki: disposals in 2025/26",
         head: ["Asset", "Gain or (loss)"],
         rows: [
           ["Shares in an unquoted company", "£18,900"],
@@ -489,7 +489,7 @@
       answer: 0,
       wrong: { 1: "This deducts the car loss as well as the land loss and adds the bond gain; the car and the bonds are both exempt.", 2: "This adds the exempt bond gain and deducts the land loss.", 3: "This deducts the loss on the car, which is exempt, as well as the land loss." },
       why: "Only the shares (£18,900) and the land loss (£4,100) are chargeable; the bonds and the car are exempt. Net gains = £18,900 - £4,100 = £14,800.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-14", o: "c1b", type: "mc", marks: 2, diff: 2,
@@ -503,7 +503,7 @@
       answer: 0,
       wrong: { 1: "Premium bonds and their prizes are exempt.", 2: "Sterling currency is not a chargeable asset.", 3: "Decorations for valour are exempt unless bought." },
       why: "Paintings are non-wasting chattels; sold for more than £6,000 they are chargeable. The other items are exempt.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-15", o: "c1b", type: "mc", marks: 2, diff: 2,
@@ -517,7 +517,7 @@
       answer: 2,
       wrong: { 0: "A home is not on the list of exempt assets; the gain is removed by a relief.", 1: "Private residence relief covers the whole period she lived there.", 3: "Private residence relief does not depend on buying another home." },
       why: "A dwelling is a chargeable asset, but private residence relief exempts the gain for periods of occupation; occupied throughout, the whole gain is relieved.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -548,7 +548,7 @@
           answer: 0,
           wrong: { 1: "Completion does not fix the date of disposal under an unconditional contract.", 2: "Receipt of money is not the test.", 3: "Inheriting the land was her acquisition, not a disposal." },
           why: "The date of disposal is the date the contract became unconditional, 30 March 2026, in 2025/26.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c1-01-2", type: "num", marks: 2, diff: 2,
@@ -559,7 +559,7 @@
             "Gain = £95,000 - £72,000 = £23,000."
           ],
           why: "An heir's cost is the probate value; the aunt's original cost of £30,000 is irrelevant, because death is not a disposal.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c1-01-3", type: "mc", marks: 2, diff: 2,
@@ -568,7 +568,7 @@
           answer: 2,
           wrong: { 0: "A gift is a disposal at market value, not for nil.", 1: "This is her cost, not her gain.", 3: "This is the market value without deducting her cost." },
           why: "A gift to her son, a connected person, is a disposal at market value: £26,000 - £11,500 = £14,500.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c1-01-4", type: "mc", marks: 2, diff: 2,
@@ -582,7 +582,7 @@
           answer: 3,
           wrong: { 0: "The spouse of a relative is also a connected person.", 1: "Market value replaces the price for a disposal to a connected person.", 2: "This is the undervalue (£19,000 - £8,000), not the proceeds." },
           why: "Connected persons include a relative's spouse, so the sale to her sister's husband is treated as made at market value, £19,000.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c1-01-5", type: "match", marks: 2, diff: 2,
@@ -594,10 +594,10 @@
           cols: ["Chargeable gain", "Allowable loss", "Exempt"],
           answer: [2, 2],
           why: "Motor cars and gilt-edged securities are exempt assets: the car's gain is not taxed and the gilts' loss is not allowable.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   cr: []

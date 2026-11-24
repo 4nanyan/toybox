@@ -33,14 +33,14 @@
         { t: "Deemed proceeds", d: "A figure used in place of the actual proceeds, such as £6,000 for a chattel sold at a loss for less than that." }
       ],
       example: {
-        scenario: "In 2025/26 Theodora Wilmot sold an antique mirror for £9,900, paying 5% commission. It had cost her £2,500. She also sold a silver bowl for £3,800 that had cost her £8,200.",
+        scenario: "In 2025/26 Theodora Wilmot sold an antique mirror for £9,300, paying 5% commission. It had cost her £1,800. She also sold a silver bowl for £3,800 that had cost her £8,200.",
         steps: [
-          "Mirror: commission = £495. Normal gain = £9,900 - £495 - £2,500 = £6,905.",
-          "Mirror: limit = 5/3 x (£9,900 - £6,000) = £6,500, using gross proceeds. Gain = lower = £6,500.",
+          "Mirror: commission = £465. Normal gain = £9,300 - £465 - £1,800 = £7,035.",
+          "Mirror: limit = 5/3 x (£9,300 - £6,000) = £5,500, using gross proceeds. Gain = lower = £5,500.",
           "Bowl: cost over £6,000, proceeds under, so deemed proceeds are £6,000.",
           "Bowl: allowable loss = £6,000 - £8,200 = £(2,200), not £(4,400)."
         ],
-        answer: "Theodora has a gain of £6,500 on the mirror and an allowable loss of £2,200 on the bowl."
+        answer: "Theodora has a gain of £5,500 on the mirror and an allowable loss of £2,200 on the bowl."
       },
       traps: [
         { wrong: "Use net proceeds in the 5/3 limit.", right: "The limit uses gross proceeds less £6,000." },
@@ -120,16 +120,16 @@
         "Chargeable gain = the lower figure, £6,500."
       ],
       why: "A non-wasting chattel sold for over £6,000 that cost £6,000 or less: the gain is the lower of the normal gain and 5/3 of the gross proceeds above £6,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3a-02", o: "c3a", type: "mc", marks: 2, diff: 2,
-      stem: "Mathilde Corran sold a piece of jewellery in 2025/26 for £8,400, paying selling costs of £420. It had cost her £3,000. What is her chargeable gain?",
+      stem: "Mathilde Esteban sold a piece of jewellery in 2025/26 for £8,400, paying selling costs of £420. It had cost her £3,000. What is her chargeable gain?",
       options: ["£4,980", "£3,300", "£2,400", "£4,000"],
       answer: 3,
       wrong: { 0: "This is the normal gain, but the 5/3 limit is lower.", 1: "This applies the 5/3 limit to the net proceeds; the limit uses gross proceeds.", 2: "This leaves out the 5/3 multiple." },
       why: "Normal gain = £8,400 - £420 - £3,000 = £4,980. Limit = 5/3 x (£8,400 - £6,000) = £4,000. The gain is the lower, £4,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3a-03", o: "c3a", type: "num", marks: 2, diff: 2,
@@ -140,11 +140,11 @@
         "Loss = £6,000 - £200 - £9,000 = £(3,200)."
       ],
       why: "For a non-wasting chattel bought for over £6,000 and sold for less than £6,000, the loss is restricted by deeming the gross proceeds to be £6,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3a-04", o: "c3a", type: "mc", marks: 2, diff: 1,
-      stem: "Philomena Tarrant sold a watercolour in 2025/26 for £5,800. She had bought it for £1,200. How is the sale treated for capital gains tax?",
+      stem: "Philomena Adjei sold a watercolour in 2025/26 for £5,800. She had bought it for £1,200. How is the sale treated for capital gains tax?",
       options: [
         "A chargeable gain of £4,600",
         "A gain limited to 5/3 of the proceeds",
@@ -154,7 +154,7 @@
       answer: 2,
       wrong: { 0: "A non-wasting chattel with both cost and proceeds of £6,000 or less is exempt, so no gain is taxed.", 1: "The 5/3 limit applies only when proceeds exceed £6,000.", 3: "A painting is not wasting; it is exempt under the £6,000 rule." },
       why: "Non-wasting chattels are exempt when both the gross proceeds and the cost are £6,000 or less.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3a-05", o: "c3a", type: "mc", marks: 2, diff: 2,
@@ -168,11 +168,11 @@
       answer: 1,
       wrong: { 0: "A boat has a predictable life of 50 years or less, so it is not chargeable.", 2: "The 5/3 limit applies only to non-wasting chattels.", 3: "A holiday boat was not his main residence." },
       why: "Boats are wasting chattels; a wasting chattel not used in a business with capital allowances is exempt.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3a-06", o: "c3a", type: "match", marks: 2, diff: 3,
-      stem: "Rowena Cheverell sold the following chattels in 2025/26. How is each sale treated?",
+      stem: "Rowena Takeda sold the following chattels in 2025/26. How is each sale treated?",
       rows: [
         "A painting bought for £4,000 and sold for £5,500",
         "A painting bought for £7,000 and sold for £15,000",
@@ -182,7 +182,7 @@
       cols: ["Exempt", "Normal gain", "Gain limited by the 5/3 rule"],
       answer: [0, 1, 2, 0],
       why: "Both figures £6,000 or less: exempt. Both over £6,000: normal. The vase's normal gain of £6,200 exceeds 5/3 x £1,200 = £2,000. A clock is machinery, so a wasting chattel and exempt.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3a-07", o: "c3a", type: "mc", marks: 2, diff: 2,
@@ -191,11 +191,11 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: a wasting chattel has a life of 50 years or less; statement 2 is right.", 2: "Statement 1 is wrong, so both cannot be correct.", 3: "Statement 2 is correct: the loss is restricted by deemed proceeds of £6,000." },
       why: "Wasting chattels have a predictable life of 50 years or less. Losses on non-wasting chattels are restricted by deemed gross proceeds of £6,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3a-08", o: "c3a", type: "num", marks: 2, diff: 3,
-      stem: "Jasper Kindell owned a pair of matching antique candlesticks, which cost him £1,500 each. In 2025/26 he sold one to a collector for £4,000, and two months later sold the other to the same collector for £4,000. Ignore selling costs. What is his total chargeable gain? Give your answer to the nearest £.",
+      stem: "Jasper Kindell owned a pair of matching antique candlesticks, which form a set and cost him £1,500 each. In 2025/26 he sold one to a collector for £4,000, and two months later sold the other to the same collector for £4,000. Ignore selling costs. What is his total chargeable gain? Give your answer to the nearest £.",
       answer: { value: 3333, dp: 0, unit: "£" },
       steps: [
         "Parts of a set sold to the same person are treated as one chattel: proceeds £8,000, cost £3,000.",
@@ -204,11 +204,11 @@
         "Chargeable gain = the lower, £3,333."
       ],
       why: "Selling a set piece by piece to the same buyer does not get round the £6,000 limit: the pieces are treated as one asset.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3a-09", o: "c3a", type: "mc", marks: 2, diff: 3,
-      stem: "Imelda Strachan, a sole trader, sold a machine used in her trade for £8,000 in 2025/26. It had cost £20,000 and she had claimed capital allowances on it. What is the capital gains result?",
+      stem: "Imelda Sorensen, a sole trader, sold a machine used in her trade for £8,000 in 2025/26. It had cost £20,000 and she had claimed capital allowances on it. What is the capital gains result?",
       options: [
         "An allowable loss of £12,000",
         "No gain and no loss",
@@ -218,7 +218,7 @@
       answer: 1,
       wrong: { 0: "The loss is relieved through capital allowances, so the cost is reduced and no capital loss arises.", 2: "Deemed proceeds of £6,000 are not used here, as the proceeds exceed £6,000; in any case the capital allowances remove the loss.", 3: "A wasting chattel on which capital allowances were available is not exempt." },
       why: "For a business chattel that qualified for capital allowances, the allowable cost is reduced by the allowances, so a sale at a loss gives no gain and no loss.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3a-10", o: "c3a", type: "mc", marks: 2, diff: 1,
@@ -232,7 +232,7 @@
       answer: 1,
       wrong: { 0: "The limit is 50 years, not 10.", 2: "More than 50 years makes a chattel non-wasting.", 3: "The limit is 50 years, not 100." },
       why: "A predictable life of 50 years or less makes a chattel wasting, and wasting chattels not used in a business with capital allowances are exempt.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3a-11", o: "c3a", type: "mc", marks: 2, diff: 2,
@@ -246,7 +246,7 @@
       answer: 3,
       wrong: { 0: "Jewellery is tangible movable property.", 1: "A caravan is a chattel, a wasting one.", 2: "Books are tangible movable property." },
       why: "A chattel is tangible movable property; land is immovable, so it is never a chattel.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3a-12", o: "c3a", type: "num", marks: 2, diff: 2,
@@ -257,7 +257,7 @@
         "Loss = £6,000 - £150 - £7,500 = £(1,650)."
       ],
       why: "The selling costs are still deducted from the deemed proceeds of £6,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3a-13", o: "c3a", type: "mr", marks: 2, diff: 2,
@@ -272,7 +272,7 @@
       answer: [0, 3],
       wrong: { 1: "A non-wasting chattel sold for more than £6,000: a gain, limited by the 5/3 rule.", 2: "Cost and proceeds both exceed £6,000, so the loss is computed normally.", 4: "Proceeds exceed £6,000, so the gain is chargeable, limited by the 5/3 rule." },
       why: "Racehorses and clocks (machinery) are wasting chattels and exempt, whatever the price.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3a-14", o: "c3a", type: "mc", marks: 2, diff: 3,
@@ -281,7 +281,7 @@
       answer: 0,
       wrong: { 1: "This is the 5/3 limit, but the gain is the lower of the limit and the normal gain.", 2: "This is the excess of proceeds over £6,000, without the 5/3 multiple and without comparison.", 3: "This deducts no cost." },
       why: "Normal gain = £14,000 - £1,000 = £13,000. Limit = 5/3 x £8,000 = £13,333. The gain is the lower: £13,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3a-15", o: "c3a", type: "match", marks: 2, diff: 2,
@@ -295,7 +295,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "The limit uses gross proceeds. Boats are wasting. With cost and proceeds both £6,000 or less, a disposal is exempt, so neither the painting's gain nor the £2,000 loss counts.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // c3b: private residence relief
     {
@@ -309,7 +309,7 @@
         "Chargeable gain = £180,000 x 39 ÷ 120 = £58,500."
       ],
       why: "The final 9 months always count. Letting relief is not available because she did not share occupation with the tenants.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3b-02", o: "c3b", type: "mc", marks: 2, diff: 2,
@@ -318,7 +318,7 @@
       answer: 3,
       wrong: { 0: "This makes the whole 5 years chargeable; 3 years count as deemed occupation.", 1: "Only 3 years of absence for any reason are deemed occupation, not 5.", 2: "This makes 3 years chargeable instead of 2." },
       why: "He occupied the house before and after the absence, so 3 of the 5 years are deemed occupation. 2 years (24 of 144 months) are chargeable: £240,000 x 24 ÷ 144 = £40,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3b-03", o: "c3b", type: "mc", marks: 2, diff: 3,
@@ -327,7 +327,7 @@
       answer: 2,
       wrong: { 0: "The year beyond the 4-year UK employment allowance is covered by the 3-year allowance for any reason.", 1: "Deemed occupation for UK employment is 4 years, and the allowances add together.", 3: "Absences for work elsewhere in the UK count as occupation up to 4 years." },
       why: "Up to 4 years working elsewhere in the UK, plus up to 3 years for any reason, are deemed occupation, as she lived there before and after. All 5 years are covered.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3b-04", o: "c3b", type: "num", marks: 2, diff: 3,
@@ -339,7 +339,7 @@
         "Chargeable gain = £60,000 - £40,000 = £20,000."
       ],
       why: "Because Barnabas shared occupation with his tenant, letting relief applies, capped at £40,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3b-05", o: "c3b", type: "mc", marks: 2, diff: 2,
@@ -353,7 +353,7 @@
       answer: 2,
       wrong: { 0: "Letting relief now applies only where the owner shares occupation with the tenant.", 1: "There is no per-tenant limit, and the relief is not available here.", 3: "The relief still exists, but only for shared occupation." },
       why: "Since April 2020, letting relief is given only where the owner lives in the property at the same time as the tenant.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3b-06", o: "c3b", type: "num", marks: 2, diff: 2,
@@ -364,16 +364,16 @@
         "Chargeable gain = £150,000 x 20% = £30,000."
       ],
       why: "Private residence relief covers only the part of the house used as the residence; a part used exclusively for business throughout is chargeable.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3b-07", o: "c3b", type: "mc", marks: 2, diff: 2,
-      stem: "Florence Ingham bought a flat on 1 April 2021 and lived in it until 31 March 2024, when she bought and moved into a new home. She sold the flat on 31 March 2026 at a gain of £90,000. What is her chargeable gain after private residence relief?",
+      stem: "Florence Otieno bought a flat on 1 April 2021 and lived in it until 31 March 2024, when she bought and moved into a new home. She sold the flat on 31 March 2026 at a gain of £90,000. What is her chargeable gain after private residence relief?",
       options: ["£36,000", "Nil", "£67,500", "£22,500"],
       answer: 3,
       wrong: { 0: "This leaves out the final 9 months, which always count as occupation.", 1: "This treats the final 36 months as exempt; the period is 9 months.", 2: "This is the relief, not the chargeable gain." },
       why: "Ownership 60 months; occupation 36 + 9 = 45 months. Chargeable = £90,000 x 15 ÷ 60 = £22,500.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3b-08", o: "c3b", type: "mc", marks: 2, diff: 2,
@@ -382,7 +382,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: an absence for any reason needs actual occupation afterwards; statement 1 is right.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: there is no time limit for work abroad." },
       why: "Employment abroad counts without limit. Deemed occupation for any reason needs actual occupation both before and after the absence.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3b-09", o: "c3b", type: "match", marks: 2, diff: 2,
@@ -396,7 +396,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 0],
       why: "The final 9 months always count once the house has been the main residence, even if the owner has moved out. The other statements are the rules as they apply.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3b-10", o: "c3b", type: "mc", marks: 2, diff: 1,
@@ -405,7 +405,7 @@
       answer: 1,
       wrong: { 0: "The period is 9 months.", 2: "18 months was an earlier rule.", 3: "36 months is only for owners who are disabled or in long-term care, and was the general rule long ago." },
       why: "The final 9 months of ownership always qualify for private residence relief.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3b-11", o: "c3b", type: "num", marks: 2, diff: 3,
@@ -430,7 +430,7 @@
         "Chargeable gain = £372,000 x 15 ÷ 186 = £30,000."
       ],
       why: "Work abroad counts in full; travel counts up to 3 years, as she lived there before and after; the final 9 months always count.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3b-12", o: "c3b", type: "mr", marks: 2, diff: 2,
@@ -445,7 +445,7 @@
       answer: [0, 2],
       wrong: { 1: "Only 3 years of absence for any reason count, not 5.", 3: "Only 4 years for work elsewhere in the UK plus 3 years for any reason, 7 in all, can count, not 8.", 4: "Only 3 of the 4 years count, under the any-reason allowance." },
       why: "Work abroad counts without limit and up to 4 years working elsewhere in the UK count, as long as the owner lived there before and after.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3b-13", o: "c3b", type: "mc", marks: 2, diff: 2,
@@ -459,36 +459,36 @@
       answer: 3,
       wrong: { 0: "This is a rule of the relief.", 1: "This is a condition of deemed occupation.", 2: "This is a rule of the relief." },
       why: "Private residence relief does not depend on buying another home; it depends on occupation of the house sold.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3b-14", o: "c3b", type: "mc", marks: 2, diff: 3,
-      stem: "Rupert Ellingham bought a house and lived in it for 2 years. He then went travelling for 4 years and sold the house while still abroad, never having returned, at a gain of £144,000. What is his chargeable gain after private residence relief?",
+      stem: "Rupert Sandoval bought a house and lived in it for 2 years. He then went travelling for 4 years and sold the house while still abroad, never having returned, at a gain of £144,000. What is his chargeable gain after private residence relief?",
       options: ["£6,000", "£96,000", "£78,000", "Nil"],
       answer: 2,
       wrong: { 0: "This treats 3 years of travel as deemed occupation, but he never lived there again.", 1: "This leaves out the final 9 months, which always count.", 3: "Most of the absence is chargeable, as he never returned." },
       why: "Ownership 72 months; the travel is not deemed occupation because he did not return. Exempt = 24 + 9 = 33 months. Chargeable = £144,000 x 39 ÷ 72 = £78,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3b-15", o: "c3b", type: "num", marks: 2, diff: 2,
-      stem: "Adelaide Prowse owned her house for 12 years, making a gain of £240,000 on its sale in 2025/26. She lived there throughout, but for 5 of those years she let 30% of the house to a tenant while she lived in the rest, sharing occupation with the tenant. The let part was not her residence during those years. What is her letting relief? Give your answer to the nearest £.",
-      answer: { value: 30000, dp: 0, unit: "£" },
+      stem: "Adelaide Prowse owned her house for 14 years, making a gain of £336,000 on its sale in 2025/26. She lived there throughout, but for 4 of those years she let 35% of the house to a tenant while she lived in the rest, sharing occupation with the tenant. The let part was not her residence during those years. What is her letting relief? Give your answer to the nearest £.",
+      answer: { value: 33600, dp: 0, unit: "£" },
       steps: [
-        "Gain on the let part = £240,000 x 30% x 5 ÷ 12 = £30,000.",
-        "Private residence relief = £240,000 - £30,000 = £210,000.",
-        "Letting relief = lowest of £210,000, £40,000 and £30,000 = £30,000, leaving no chargeable gain."
+        "Gain on the let part = £336,000 x 35% x 4 ÷ 14 = £33,600.",
+        "Private residence relief = £336,000 - £33,600 = £302,400.",
+        "Letting relief = lowest of £302,400, £40,000 and £33,600 = £33,600, leaving no chargeable gain."
       ],
       why: "Letting relief is the lowest of the private residence relief, £40,000 and the gain on the let part.",
-      rev: []
+      rev: ['fact']
     }
   ],
   mtq: [
     {
       id: "mtq-c3-01", area: "c", o: ["c3a", "c3b"],
-      scenario: "Leontyne Harbottle sold her house on 31 March 2026 for £427,000, paying selling costs of £6,000. She had bought it on 1 October 2011 for £160,000. Her use of the house is set out below. She has no other home that she owns. In 2025/26 she also sold an antique painting for £8,700, paying 5% commission; it had cost her £2,100. She also sold an antique grandfather clock for £15,000 that had cost her £3,000.",
+      scenario: "Leontyne Mutasa sold her house on 31 March 2026 for £427,000, paying selling costs of £6,000. She had bought it on 1 October 2011 for £160,000. Her use of the house is set out below. She has no other home that she owns. In 2025/26 she also sold an antique painting for £8,700, paying 5% commission; it had cost her £2,100. She also sold an antique grandfather clock for £15,000 that had cost her £3,000.",
       table: {
-        caption: "Leontyne Harbottle: use of the house",
+        caption: "Leontyne Mutasa: use of the house",
         head: ["Period", "Months", "Use"],
         rows: [
           ["1 Oct 2011 - 30 Sep 2014", "36", "Lived in the house"],
@@ -507,20 +507,20 @@
           answer: 2,
           wrong: { 0: "48 months is the UK employment allowance, but the other 12 months fall within the 3-year allowance for any reason.", 1: "36 months is the any-reason allowance alone.", 3: "She lived there before and after, so the absence qualifies." },
           why: "48 months count for working elsewhere in the UK and the remaining 12 months under the 3-year allowance for any reason.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c3-01-2", type: "num", marks: 2, diff: 3,
-          stem: "What is Leontyne's chargeable gain on the house after private residence relief? Give your answer to the nearest £.",
+          stem: "For this task only, ignore the absences and assume Leontyne lived in the house throughout from 1 October 2011 to 30 June 2024. What is her chargeable gain on the house after private residence relief? Give your answer to the nearest £.",
           answer: { value: 18000, dp: 0, unit: "£" },
           steps: [
             "Gain = £427,000 - £6,000 - £160,000 = £261,000.",
-            "Ownership 174 months. The UK work (60) uses 12 months of the 36-month any-reason allowance, so the 24 months of travel are covered by the other 24.",
+            "Ownership 174 months; the 153 months to 30 June 2024 are occupation.",
             "Last 21 months: the final 9 count; 12 are chargeable.",
             "Chargeable gain = £261,000 x 12 ÷ 174 = £18,000."
           ],
-          why: "The deemed occupation allowances add together; only the period after she moved out, beyond the final 9 months, is chargeable.",
-          rev: []
+          why: "The final 9 months always count as occupation, so only the 12 months after she moved out and before those 9 are chargeable; the gain is shared by months of ownership.",
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c3-01-3", type: "match", marks: 2, diff: 2,
@@ -533,7 +533,7 @@
           cols: ["True", "False"],
           answer: [0, 1, 1],
           why: "Deemed occupation for any reason needs actual occupation afterwards. Only the final 9 months of the last 21 are covered. Letting relief needs shared occupation with the tenant.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c3-01-4", type: "num", marks: 2, diff: 2,
@@ -545,7 +545,7 @@
             "Chargeable gain = the lower, £4,500."
           ],
           why: "A non-wasting chattel sold for over £6,000 that cost £6,000 or less: the gain is limited to 5/3 of the gross proceeds above £6,000.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c3-01-5", type: "mc", marks: 2, diff: 2,
@@ -559,10 +559,10 @@
           answer: 2,
           wrong: { 0: "A clock is a wasting chattel, so no chargeable gain arises.", 1: "The 5/3 limit is for non-wasting chattels.", 3: "Age is not the test: the test is predictable life, and machinery is always treated as wasting." },
           why: "Machinery, including clocks, is always treated as having a predictable life of 50 years or less, so the clock is an exempt wasting chattel.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   cr: []

@@ -30,7 +30,7 @@
         { t: "Capital gains tax", d: "The tax individuals pay on their taxable gains, at 18% and 24% in 2025/26." }
       ],
       example: {
-        scenario: "In 2025/26 Rosalyn Abernethy has taxable income of £34,200 and made gains of £21,500. She paid £2,000 to a charity under gift aid.",
+        scenario: "In 2025/26 Rosalyn Chaudhry has taxable income of £34,200 and made gains of £21,500. She paid £2,000 to a charity under gift aid.",
         steps: [
           "Taxable gains = £21,500 - £3,000 = £18,500.",
           "Gross gift aid = £2,000 x 100/80 = £2,500, so her basic rate band is £37,700 + £2,500 = £40,200.",
@@ -121,7 +121,7 @@
         "CGT = £3,498."
       ],
       why: "Taxable gains use up what is left of the basic rate band at 18%; the excess is taxed at 24%.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5a-02", o: "c5a", type: "mc", marks: 2, diff: 1,
@@ -130,7 +130,7 @@
       answer: 3,
       wrong: { 0: "This uses 18%, but her taxable income uses all of the basic rate band.", 1: "This leaves out the annual exempt amount.", 2: "This uses the 40% income tax rate instead of the 24% capital gains tax rate." },
       why: "Taxable gains = £15,500 - £3,000 = £12,500, all at 24% as no basic rate band is left: £3,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5a-03", o: "c5a", type: "num", marks: 2, diff: 2,
@@ -143,7 +143,7 @@
         "CGT = £2,118."
       ],
       why: "The basic rate band is extended by the gross gift aid donation, so more of the gains are taxed at 18%.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5a-04", o: "c5a", type: "mc", marks: 2, diff: 3,
@@ -152,7 +152,7 @@
       answer: 1,
       wrong: { 0: "This does not extend the basic rate band by the pension contribution.", 2: "This extends the band by the £4,000 paid instead of the gross £5,000.", 3: "This taxes all the gains at 18%." },
       why: "Band = £37,700 + £5,000 gross = £42,700; unused £6,500. £6,500 x 18% = £1,170 plus £1,500 x 24% = £360: £1,530.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5a-05", o: "c5a", type: "mc", marks: 2, diff: 1,
@@ -166,7 +166,7 @@
       answer: 2,
       wrong: { 0: "The band is shared with taxable income, which uses it first.", 1: "The personal allowance is set against income; it does not decide the rate on gains.", 3: "Gains within the annual exempt amount are not taxed at all." },
       why: "Gains are treated as the top slice above taxable income, so only the part of the basic rate band that income leaves free is available at 18%.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5a-06", o: "c5a", type: "match", marks: 2, diff: 2,
@@ -180,7 +180,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "In 2025/26 all gains are taxed at 18% and 24%. The exempt amount is lost if unused. Gross personal pension contributions extend the band. CGT is paid in one sum, not by payments on account.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5a-07", o: "c5a", type: "num", marks: 2, diff: 2,
@@ -193,7 +193,7 @@
         "CGT = £7,818."
       ],
       why: "The basic rate band available for gains is what taxable income leaves unused; with no taxable income, all of it is available.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5a-08", o: "c5a", type: "mc", marks: 2, diff: 3,
@@ -202,7 +202,7 @@
       answer: 2,
       wrong: { 0: "This measures the band against total income of £20,000 instead of taxable income.", 1: "This taxes all the gains at 18%.", 3: "This taxes all the gains at 24%." },
       why: "Taxable income = £20,000 - £12,570 = £7,430; unused band £30,270. £30,270 x 18% = £5,449, plus £4,730 x 24% = £1,135: £6,584.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5a-09", o: "c5a", type: "mc", marks: 2, diff: 2,
@@ -211,7 +211,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: an unused exempt amount is lost; statement 1 is right.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: it may be set against the gains taxed at the highest rate." },
       why: "The exempt amount, like losses, can be allocated to the gains that would bear the most tax, but it is lost if not used in the year.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5a-10", o: "c5a", type: "mc", marks: 2, diff: 2,
@@ -225,7 +225,7 @@
       answer: 3,
       wrong: { 0: "Taxable income uses the basic rate band first.", 1: "Gross gift aid extends the basic rate band.", 2: "Gross personal pension contributions extend the basic rate band." },
       why: "Losses carried forward are unused losses; they change no figure in the current year's rate calculation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5a-11", o: "c5a", type: "mr", marks: 2, diff: 2,
@@ -240,7 +240,7 @@
       answer: [0, 2],
       wrong: { 1: "More income uses more of the basic rate band, leaving less for gains.", 3: "A further gain adds to the gains taxed, but does not widen the band.", 4: "A bonus is income and uses more of the basic rate band." },
       why: "Gift aid and personal pension payments extend the basic rate band by their gross amount, leaving more room for gains at 18%.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5a-12", o: "c5a", type: "num", marks: 2, diff: 2,
@@ -252,16 +252,16 @@
         "Her income uses all of the basic rate band: £21,000 x 24% = £5,040."
       ],
       why: "Losses come off before the annual exempt amount; then the rate depends on the band left by taxable income.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5a-13", o: "c5a", type: "mc", marks: 2, diff: 2,
-      stem: "Hector Ingleby has taxable income of £30,000 and taxable gains of £12,000 in 2025/26. How much of his taxable gains is taxed at 24%?",
+      stem: "Hector Banerjee has taxable income of £30,000 and taxable gains of £12,000 in 2025/26. How much of his taxable gains is taxed at 24%?",
       options: ["£7,700", "£12,000", "£4,300", "Nil"],
       answer: 2,
       wrong: { 0: "This is the unused band, which is taxed at 18%.", 1: "Part of the gains falls within the unused basic rate band.", 3: "The gains exceed the unused band of £7,700, so some are at 24%." },
       why: "Unused band = £37,700 - £30,000 = £7,700 at 18%; the other £12,000 - £7,700 = £4,300 is taxed at 24%.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5a-14", o: "c5a", type: "num", marks: 2, diff: 1,
@@ -272,7 +272,7 @@
         "No basic rate band is left: £6,800 x 24% = £1,632."
       ],
       why: "There is no separate additional rate for gains: once the basic rate band is used, all gains pay 24%, and the annual exempt amount is available whatever the income.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5a-15", o: "c5a", type: "match", marks: 2, diff: 2,
@@ -286,7 +286,7 @@
       cols: ["18%", "24%", "Partly 18%, partly 24%"],
       answer: [0, 1, 0, 2],
       why: "Unused bands: £27,700, nil, £37,700 and £700. Gains of £5,000 fit within the first and third; the fourth has only £700 at 18%.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // c5b: business asset disposal relief and investors' relief
     {
@@ -299,11 +299,11 @@
         "CGT = £447,000 x 14% = £62,580."
       ],
       why: "With no other gains, the annual exempt amount is set against the qualifying gains; the rest is taxed at 14%.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5b-02", o: "c5b", type: "mc", marks: 2, diff: 2,
-      stem: "In 2025/26 Rufus Hallam sold his 4% holding of ordinary shares in Brackwyn Ltd, an unquoted trading company where he has been sales director for 9 years. Does the gain qualify for business asset disposal relief?",
+      stem: "In 2025/26 Rufus Okeke sold his 4% holding of ordinary shares in Brackwyn Ltd, an unquoted trading company where he has been sales director for 9 years. Does the gain qualify for business asset disposal relief?",
       options: [
         "Yes, because he has been a director for at least 2 years",
         "No, because he holds less than 5% of the shares",
@@ -313,7 +313,7 @@
       answer: 1,
       wrong: { 0: "Being an officer is only one condition; he must also hold at least 5%.", 2: "The company must also be his personal company, with at least 5% held by him.", 3: "Directors and employees can claim; in fact being an officer or employee is a condition." },
       why: "For shares, the individual must hold at least 5% of the ordinary shares and votes and be an officer or employee, for 2 years before the disposal.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5b-03", o: "c5b", type: "mr", marks: 2, diff: 2,
@@ -328,7 +328,7 @@
       answer: [0, 2],
       wrong: { 1: "One asset of a continuing business does not qualify.", 3: "The shareholder must be an officer or employee.", 4: "Assets of a ceased business qualify only if sold within 3 years of the cessation." },
       why: "A whole business owned for 2 years qualifies, and so do shares held at 5% or more by an officer or employee for 2 years.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5b-04", o: "c5b", type: "num", marks: 2, diff: 3,
@@ -341,16 +341,16 @@
         "Total = £78,000."
       ],
       why: "Only gains up to the £1,000,000 lifetime limit get the 14% rate; any excess is taxed at 18% or 24%.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5b-05", o: "c5b", type: "mc", marks: 2, diff: 3,
       stem: "Lucinda Fenimore has taxable income of £20,000 in 2025/26. She made a gain of £100,000 qualifying for business asset disposal relief and a gain of £23,000 on quoted shares that does not qualify. What is her capital gains tax liability?",
-      options: ["£17,738", "£19,100", "£16,380", "£18,800"],
+      options: ["£17,738", "£19,100", "£16,800", "£18,800"],
       answer: 3,
-      wrong: { 0: "This lets the share gain use the unused basic rate band, but qualifying gains use it first.", 1: "This sets the annual exempt amount against the qualifying gain instead of the gain taxed at 24%.", 2: "This taxes all the gains at 14%." },
+      wrong: { 0: "This lets the share gain use the unused basic rate band, but qualifying gains use it first.", 1: "This sets the annual exempt amount against the qualifying gain instead of the gain taxed at 24%.", 2: "This taxes all the gains, after the exempt amount, at 14%." },
       why: "Exempt amount against the share gain: £20,000. Qualifying gain: £100,000 x 14% = £14,000, using the £17,700 unused band. Share gain: £20,000 x 24% = £4,800. Total £18,800.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5b-06", o: "c5b", type: "mc", marks: 2, diff: 1,
@@ -359,7 +359,7 @@
       answer: 1,
       wrong: { 0: "10% was the rate for disposals before 6 April 2025.", 2: "18% is the lower rate for gains without the relief.", 3: "24% is the higher rate for gains without the relief." },
       why: "For 2025/26 the rate for business asset disposal relief, and for investors' relief, is 14%, up to the lifetime limit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5b-07", o: "c5b", type: "mc", marks: 2, diff: 2,
@@ -368,7 +368,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: the exempt amount may be set against the gains taxed at the highest rate; statement 1 is right.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: qualifying gains use the band first." },
       why: "Qualifying gains take the basic rate band first; the exempt amount and losses are best set against the other gains, which bear 18% or 24%.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5b-08", o: "c5b", type: "match", marks: 2, diff: 2,
@@ -382,11 +382,11 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 0, 1],
       why: "A whole business owned for 2 years and shares of at least 5% held by an officer for 2 years qualify. One asset of a continuing trade, and shares held by someone who is not an officer or employee, do not.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5b-09", o: "c5b", type: "num", marks: 2, diff: 2,
-      stem: "In 2019 Ingrid Selwyn subscribed in cash for new ordinary shares in Halvoro Ltd, an unlisted trading company. She has never worked for it. In 2025/26 she sold the shares at a gain of £80,000, her only disposal, and claimed investors' relief. What is her capital gains tax liability? Give your answer to the nearest £.",
+      stem: "In 2019 Ingrid Matsuda subscribed in cash for new ordinary shares in Halvoro Ltd, an unlisted trading company. She has never worked for it. In 2025/26 she sold the shares at a gain of £80,000, her only disposal, and claimed investors' relief. What is her capital gains tax liability? Give your answer to the nearest £.",
       answer: { value: 10780, dp: 0, unit: "£" },
       steps: [
         "The shares qualify: new shares subscribed for in an unlisted trading company, held over 3 years, by a non-employee.",
@@ -394,7 +394,7 @@
         "CGT = £77,000 x 14% = £10,780."
       ],
       why: "Investors' relief taxes qualifying gains at 14%, within its own £1,000,000 lifetime limit; there is no minimum shareholding.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5b-10", o: "c5b", type: "mc", marks: 2, diff: 2,
@@ -408,7 +408,7 @@
       answer: 3,
       wrong: { 0: "The period is 3 years after cessation, not 1.", 1: "The end of the tax year has no part in the rule.", 2: "The period is 3 years after cessation, not 2." },
       why: "Assets in use in a business when it ceased qualify if they are disposed of within 3 years of the cessation, here by 30 June 2027.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5b-11", o: "c5b", type: "mc", marks: 2, diff: 2,
@@ -422,7 +422,7 @@
       answer: 3,
       wrong: { 0: "This is a condition.", 1: "This is a condition.", 2: "This is a condition." },
       why: "Listing does not matter for business asset disposal relief: shares in a listed or unlisted trading company can qualify if the other conditions are met for 2 years.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5b-12", o: "c5b", type: "mr", marks: 2, diff: 2,
@@ -437,7 +437,7 @@
       answer: [0, 2],
       wrong: { 1: "Investors' relief has no minimum shareholding.", 3: "The investor must generally not be an officer or employee.", 4: "The holding period is 3 years, not 2." },
       why: "Investors' relief is for outside investors who subscribe for new shares in an unlisted trading company and hold them for 3 years.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5b-13", o: "c5b", type: "mc", marks: 2, diff: 2,
@@ -446,11 +446,11 @@
       answer: 2,
       wrong: { 0: "This is the payment date for 2025/26 tax, not the claim deadline.", 1: "The deadline is not tied to 5 April.", 3: "Four years from the disposal is not the rule for this claim." },
       why: "The claim must be made by the first anniversary of 31 January following the tax year of disposal: for 2025/26, by 31 January 2028.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5b-14", o: "c5b", type: "num", marks: 2, diff: 3,
-      stem: "Osric Pemberton has taxable income of £60,000 in 2025/26. He sold his 10% holding in Vellacourt Ltd, a trading company of which he has been a director since 2012, at a gain of £260,000. He also sold a plot of land held as an investment at a gain of £12,000. He has made no earlier claims for business asset disposal relief. What is his capital gains tax liability? Give your answer to the nearest £.",
+      stem: "Osric Lindgren has taxable income of £60,000 in 2025/26. He sold his 10% holding in Vellacourt Ltd, a trading company of which he has been a director since 2012, at a gain of £260,000. He also sold a plot of land held as an investment at a gain of £12,000. He has made no earlier claims for business asset disposal relief. What is his capital gains tax liability? Give your answer to the nearest £.",
       answer: { value: 38560, dp: 0, unit: "£" },
       steps: [
         "Shares qualify for business asset disposal relief: £260,000 x 14% = £36,400.",
@@ -459,7 +459,7 @@
         "CGT = £36,400 + £2,160 = £38,560."
       ],
       why: "The exempt amount is set against the gain taxed at 24%, which saves more than setting it against the 14% gain.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c5b-15", o: "c5b", type: "match", marks: 2, diff: 2,
@@ -473,7 +473,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "The relief must be claimed and covers £1,000,000 of gains in a lifetime; investors' relief has its own separate £1,000,000 limit. A partnership interest is part of a business.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
@@ -493,7 +493,7 @@
           answer: 0,
           wrong: { 1: "Unquoted trading companies can qualify.", 2: "Shares in a personal trading company can qualify.", 3: "If the conditions are met, the whole holding qualifies." },
           why: "She has held at least 5% of the shares and votes and been an officer of the trading company for the 2 years before the sale.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c5-01-2", type: "num", marks: 2, diff: 1,
@@ -504,7 +504,7 @@
             "CGT on the shares = £180,000 x 14% = £25,200."
           ],
           why: "Qualifying gains are taxed at 14%; it saves tax to set losses and the exempt amount against the other gain.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c5-01-3", type: "mc", marks: 2, diff: 3,
@@ -513,7 +513,7 @@
           answer: 3,
           wrong: { 0: "This taxes £12,000 at 18%, but the qualifying share gain uses the unused basic rate band first.", 1: "This leaves out the annual exempt amount.", 2: "This leaves out the loss brought forward and the exempt amount." },
           why: "£41,000 - £6,000 loss - £3,000 exempt amount = £32,000. The share gain uses the £12,000 unused band, so all £32,000 is at 24%: £7,680.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c5-01-4", type: "mc", marks: 2, diff: 2,
@@ -522,24 +522,24 @@
           answer: 1,
           wrong: { 0: "This is the payment date for the 2025/26 tax.", 2: "Four years from the end of the tax year is not the deadline for this relief.", 3: "This is the paper return deadline for 2025/26." },
           why: "The claim is due by the first anniversary of 31 January after the tax year: 31 January 2028 for a 2025/26 disposal.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c5-01-5", type: "match", marks: 2, diff: 2,
           stem: "Are the following statements about Persephone's position true or false?",
           rows: [
-            "£820,000 of her business asset disposal relief lifetime limit remains for future claims",
+            "The gain on the let commercial unit also qualifies for business asset disposal relief",
             "Setting the loss brought forward against the unit's gain is the best use of it",
             "The relief would still be available had she resigned as director a year before the sale",
             "Investors' relief would apply to these shares if she did not claim business asset disposal relief"
           ],
           cols: ["True", "False"],
-          answer: [0, 0, 1, 1],
-          why: "£1,000,000 - £180,000 = £820,000 remains. The loss saves 24% against the unit. She must be an officer or employee throughout the 2 years before the sale. Investors' relief is barred for officers and needs subscribed shares.",
-          rev: []
+          answer: [1, 0, 1, 1],
+          why: "A single let investment asset is not a business or part of one. The loss saves 24% against the unit. She must be an officer or employee throughout the 2 years before the sale. Investors' relief is barred for officers and needs subscribed shares.",
+          rev: ['fact']
         }
       ],
-      rev: []
+      rev: ['fact']
     }
   ],
   cr: []
