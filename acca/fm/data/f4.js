@@ -35,7 +35,7 @@
         { t: "Insider dealing", d: "Trading in shares using price-sensitive information that has not been made public, which is illegal." }
       ],
       example: {
-        scenario: "At 09:00 on Monday, Brightwell Co announces that it has won a large contract, which its board agreed in secret the Friday before. Its shares had traded at $3.00 for weeks.",
+        scenario: "At 09:00 on Monday, Brivantel Co announces that it has won a large contract, which its board agreed in secret the Friday before. Its shares had traded at $3.00 for weeks.",
         steps: [
           "Strong form: the price would already have moved on Friday, when the board knew, because prices reflect even private information.",
           "Semi-strong form: the price jumps to its new level within minutes of the 09:00 announcement, then stays there.",
@@ -95,14 +95,14 @@
         { t: "Thin trading", d: "Trading in a share that happens rarely and in small amounts, so its price may be unreliable." }
       ],
       example: {
-        scenario: "Farleigh Co has 20 million listed shares at $2.50. A bidder offers $3.10 a share. Separately, a family investor owns 40,000 shares in Coldridge Co, an unquoted company; similar listed shares are worth $5.00, and a 30% discount is applied for lack of marketability.",
+        scenario: "Farlexo Co has 20 million listed shares at $2.50. A bidder offers $3.10 a share. Separately, a family investor owns 40,000 shares in Colvazzi Co, an unquoted company; similar listed shares are worth $5.00, and a 30% discount is applied for lack of marketability.",
         steps: [
-          "Farleigh's market capitalisation = 20m x $2.50 = $50m.",
+          "Farlexo's market capitalisation = 20m x $2.50 = $50m.",
           "Bid value = 20m x $3.10 = $62m; premium = $12m, or $0.60 ÷ $2.50 = 24%.",
-          "Coldridge value per share = $5.00 x (1 - 0.30) = $3.50.",
+          "Colvazzi value per share = $5.00 x (1 - 0.30) = $3.50.",
           "Value of the family holding = 40,000 x $3.50 = $140,000."
         ],
-        answer: "The bid values Farleigh at a 24% premium to its market capitalisation; the unquoted holding is worth about $140,000 after the discount for marketability."
+        answer: "The bid values Farlexo at a 24% premium to its market capitalisation; the unquoted holding is worth about $140,000 after the discount for marketability."
       },
       traps: [
         { wrong: "Market capitalisation includes the company's debt.", right: "It is the market value of the ordinary shares only." },
@@ -183,7 +183,7 @@
         3: "If even weak-form efficiency holds, charts of past prices cannot beat the market consistently."
       },
       why: "Weak-form efficiency means prices already reflect all past price information and follow a random walk, so technical analysis of past prices cannot earn abnormal returns consistently.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f4a-02", o: "f4a", type: "mc", marks: 2, diff: 2,
@@ -196,29 +196,29 @@
         3: "Semi-strong efficiency would defeat her, so one of the forms does."
       },
       why: "Semi-strong efficiency means prices reflect all published information, so fundamental analysis of public data cannot beat the market consistently.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f4a-03", o: "f4a", type: "mc", marks: 2, diff: 2,
-      stem: "A director of Dornoch Co bought shares a week before the company announced a large new contract and sold them at a large profit after the announcement. What does this suggest about the market for Dornoch's shares?",
+      stem: "On Monday the board of Dorvesk Co decides, in secret, to cut next year's dividend sharply. The decision is announced on Thursday. If the market were strong-form efficient, when would Dorvesk's share price fall to reflect the decision?",
       options: [
-        "It is not weak-form efficient",
-        "It is strong-form efficient",
-        "It is not efficient in any form",
-        "It is not strong-form efficient"
+        "On Monday, when the board made the decision",
+        "On Thursday, as soon as the decision is announced",
+        "Gradually over the days after Thursday",
+        "Only when the lower dividend is paid"
       ],
-      answer: 3,
+      answer: 0,
       wrong: {
-        0: "The director used private information, not past prices, so the case says nothing against weak-form efficiency.",
-        1: "In a strong-form efficient market, inside information would already be in the price, so no profit could be made.",
-        2: "Profiting from private information shows only that the strong form fails; the weaker forms may still hold."
+        1: "An immediate move on the announcement is what semi-strong efficiency predicts; the strong form reflects the decision before it is public.",
+        2: "A slow drift after public news is not consistent even with semi-strong efficiency.",
+        3: "Prices reflect expected future dividends, so they move when the news is known, not when the dividend is paid."
       },
-      why: "Profit from information that was not yet public shows that prices did not reflect it: the market is not strong-form efficient. This is why insider dealing is illegal.",
-      rev: []
+      why: "In a strong-form efficient market prices reflect all information, private as well as public, so the price would fall as soon as the board decided. Real markets are not strong-form efficient, which is why insider dealing is illegal.",
+      rev: ["fact"]
     },
     {
       id: "f4a-04", o: "f4a", type: "mr", marks: 2, diff: 2,
-      stem: "The stock market on which Ellerby Co's shares trade is semi-strong efficient. Which TWO of the following follow for Ellerby's managers?",
+      stem: "The stock market on which Ellvaro Co's shares trade is semi-strong efficient. Which TWO of the following follow for Ellvaro's managers?",
       options: [
         "A change in depreciation policy that raises reported profit will not raise the share price",
         "Shares should be issued after a run of price rises, because prices tend to keep rising",
@@ -233,7 +233,7 @@
         4: "If published data showed a target to be cheap, the price would already have adjusted."
       },
       why: "In a semi-strong market prices see through cosmetic accounting changes and react at once to published news of real value, such as a positive-NPV project.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f4a-05", o: "f4a", type: "match", marks: 2, diff: 1,
@@ -247,14 +247,14 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "The forms nest, and the strong form includes inside information. The weak form covers only past prices. Some investors beat the market by luck; efficiency means no one can do so consistently.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f4a-06", o: "f4a", type: "mc", marks: 2, diff: 2,
-      stem: "Fenwick Co announced unexpectedly good results at the start of day 0. Its share price around the announcement is shown in the chart. Which form of efficiency is this price behaviour consistent with?",
+      stem: "Fenzaro Co announced unexpectedly good results at the start of day 0. Its share price around the announcement is shown in the chart. Which form of efficiency is this price behaviour consistent with?",
       chart: {
         kind: "line",
-        title: "Fenwick Co: share price around the announcement",
+        title: "Fenzaro Co: share price around the announcement",
         x: "Trading day (0 = announcement)",
         y: "Share price ($)",
         series: [
@@ -277,14 +277,14 @@
         3: "A large move in response to large news is exactly what an efficient market shows."
       },
       why: "The price jumped to its new level on the day the news became public and stayed there, so no one could profit by trading on the published news afterwards: consistent with semi-strong efficiency.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f4a-07", o: "f4a", type: "mc", marks: 2, diff: 3,
-      stem: "Grizedale Co announced a large contract win at the start of day 0. Its share price is shown in the chart. What does the pattern after the announcement suggest?",
+      stem: "Grizvel Co announced a large contract win at the start of day 0. Its share price is shown in the chart. What does the pattern after the announcement suggest?",
       chart: {
         kind: "line",
-        title: "Grizedale Co: share price around the announcement",
+        title: "Grizvel Co: share price around the announcement",
         x: "Trading day (0 = announcement)",
         y: "Share price ($)",
         series: [
@@ -307,7 +307,7 @@
         2: "The price was flat before day 0, so the news was not reflected before the announcement."
       },
       why: "The price kept rising for days after the public announcement, so buying after the news earned abnormal returns. That is inconsistent with semi-strong efficiency.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f4a-08", o: "f4a", type: "mc", marks: 2, diff: 2,
@@ -316,7 +316,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also true: published information is already in the price.", 1: "Statement 1 is also true: price changes follow a random walk.", 3: "Both statements describe the forms correctly." },
       why: "Weak-form efficiency implies a random walk: past changes do not predict future ones. Semi-strong efficiency means published information is already reflected, so analysing it gives no consistent edge.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f4a-09", o: "f4a", type: "mc", marks: 2, diff: 1,
@@ -329,7 +329,7 @@
         3: "Allocative efficiency is about channelling funds to their best uses, not about information in prices."
       },
       why: "Only strong-form efficiency means prices reflect all information, private as well as public, so inside information gives no advantage.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f4a-10", o: "f4a", type: "mc", marks: 2, diff: 2,
@@ -347,11 +347,11 @@
         3: "The forms nest: a strong-form efficient market must also be weak-form efficient."
       },
       why: "Prices generally react quickly to published news and past prices give no reliable edge, but insiders can profit, so major markets are seen as semi-strong efficient.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f4a-11", o: "f4a", type: "mc", marks: 2, diff: 2,
-      stem: "Hepburn Co's finance director wants to delay a planned share issue because the share price has fallen for three weeks and 'must be due a rebound'. The market is at least weak-form efficient. What is the best response?",
+      stem: "Hepvane Co's finance director wants to delay a planned share issue because the share price has fallen for three weeks and 'must be due a rebound'. The market is at least weak-form efficient. What is the best response?",
       options: [
         "Agree, because prices that fall for three weeks usually rise next",
         "Disagree, because past price moves do not predict future ones",
@@ -365,11 +365,11 @@
         3: "Predicting further falls from past falls is just as unsupported as predicting a rebound."
       },
       why: "Weak-form efficiency means past prices carry no information about future changes, so the timing of the issue should not rest on recent price movements.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f4a-12", o: "f4a", type: "mc", marks: 2, diff: 2,
-      stem: "Which of the following is NOT consistent with a semi-strong efficient market?",
+      stem: "A stock market is semi-strong but not strong-form efficient. Which of the following would you NOT expect to see in it?",
       options: [
         "Share prices react within minutes to an earnings announcement",
         "Directors can profit from information not yet published",
@@ -379,11 +379,11 @@
       answer: 3,
       wrong: {
         0: "A quick reaction to published news is what semi-strong efficiency predicts.",
-        1: "Semi-strong efficiency does not cover private information, so insiders may still profit.",
+        1: "Prices in such a market do not reflect unpublished information, so insiders may still profit.",
         2: "A semi-strong market is also weak-form efficient, so charting gives no edge."
       },
       why: "In a semi-strong market published news is reflected at once. A drift for weeks after an announcement would let investors earn abnormal returns from public information.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f4a-13", o: "f4a", type: "match", marks: 2, diff: 1,
@@ -396,25 +396,25 @@
       cols: ["Weak form", "Semi-strong form", "Strong form"],
       answer: [0, 1, 2],
       why: "Weak-form prices reflect past prices; semi-strong adds all published information; strong adds private information such as an unannounced board decision.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f4a-14", o: "f4a", type: "mc", marks: 2, diff: 3,
-      stem: "Iredale Co plans to bid for a listed company at a 30% premium to its share price, saying the target is 'undervalued by the market' on the basis of its published accounts. The market is semi-strong efficient. What should Iredale's shareholders conclude?",
+      stem: "Irzavo Co plans to bid for a listed company at a 30% premium to its share price, saying the target is 'undervalued by the market' on the basis of its published accounts. The market is semi-strong efficient. What should Irzavo's shareholders conclude?",
       options: [
         "The premium is justified, because published accounts reveal undervaluation",
         "The premium needs justifying by synergies or control gains",
         "The bid will cost nothing, because markets are efficient",
-        "The target's price will already include Iredale's synergies"
+        "The target's price will already include Irzavo's synergies"
       ],
       answer: 1,
       wrong: {
         0: "In a semi-strong market, published accounts are already reflected in the price, so they cannot reveal undervaluation.",
         2: "Paying 30% above a fair price is a real cost if nothing extra is gained.",
-        3: "Synergies arise only if Iredale buys the target, and its plans were not public, so they are not in the price."
+        3: "Synergies arise only if Irzavo buys the target, and its plans were not public, so they are not in the price."
       },
-      why: "If the market is semi-strong efficient, the target's price is a fair value on public information. A premium only adds wealth for Iredale if synergies or control gains exceed it.",
-      rev: []
+      why: "If the market is semi-strong efficient, the target's price is a fair value on public information. A premium only adds wealth for Irzavo if synergies or control gains exceed it.",
+      rev: ["solve", "fact"]
     },
     {
       id: "f4a-15", o: "f4a", type: "mr", marks: 2, diff: 2,
@@ -433,12 +433,12 @@
         4: "Infrequent publication leaves less information to be reflected in prices."
       },
       why: "Efficiency comes from many informed investors competing to act on information that is cheap and quickly available, so prices adjust at once.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // f4b
     {
       id: "f4b-01", o: "f4b", type: "mc", marks: 2, diff: 1,
-      stem: "A valuer reduces the value of a holding in Jesmond Co, an unquoted company, below the value of similar listed shares. What is the main reason?",
+      stem: "A valuer reduces the value of a holding in Jezmira Co, an unquoted company, below the value of similar listed shares. What is the main reason?",
       options: [
         "Unquoted shares are harder to sell",
         "Unquoted shares always pay lower dividends",
@@ -448,27 +448,27 @@
       answer: 0,
       wrong: { 1: "Unquoted companies' dividends can be as high as listed ones'; the issue is selling the shares.", 2: "Being unquoted does not in itself change the tax rate.", 3: "Nominal value has no bearing on what shares are worth." },
       why: "Without a stock market listing, there is no ready market for the shares, so they lack marketability. Buyers want a lower price to compensate.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f4b-02", o: "f4b", type: "num", marks: 2, diff: 1,
-      stem: "Kenmore Co has 25 million ordinary shares in issue, trading at $3.40 each, and loan notes with a market value of $30m. What is Kenmore's market capitalisation? Give your answer in $m to the nearest $m.",
+      stem: "Kenvallo Co has 25 million ordinary shares in issue, trading at $3.40 each, and loan notes with a market value of $30m. What is Kenvallo's market capitalisation? Give your answer in $m to the nearest $m.",
       answer: { value: 85, dp: 0, unit: "$m" },
       steps: [
         "Market capitalisation = number of shares x share price.",
         "= 25m x $3.40 = $85m. The loan notes are not part of it."
       ],
       why: "Market capitalisation is the market value of the ordinary shares only; debt is a separate claim on the business.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f4b-03", o: "f4b", type: "mc", marks: 2, diff: 2,
-      stem: "Lamberhurst Co's shares trade at $3.40 and it has 25 million shares. A bidder offers $4.08 a share. What premium does the bid offer over the market price?",
-      options: ["16.7%", "20.0%", "83.3%", "120.0%"],
+      stem: "Lambrozi Co's shares trade at $2.50 and it has 18 million shares. A bidder offers $3.15 a share. What premium does the bid offer over the market price?",
+      options: ["20.6%", "26.0%", "79.4%", "126.0%"],
       answer: 1,
-      wrong: { 0: "This divides the $0.68 premium by the bid price instead of the market price.", 2: "This is the market price as a percentage of the bid price.", 3: "This is the bid price as a percentage of the market price, not the premium." },
-      why: "Premium = ($4.08 - $3.40) ÷ $3.40 = $0.68 ÷ $3.40 = 20%. On 25m shares the bid is worth $102m against a market capitalisation of $85m.",
-      rev: []
+      wrong: { 0: "This divides the $0.65 premium by the bid price instead of the market price.", 2: "This is the market price as a percentage of the bid price.", 3: "This is the bid price as a percentage of the market price, not the premium." },
+      why: "Premium = ($3.15 - $2.50) ÷ $2.50 = $0.65 ÷ $2.50 = 26%. On 18m shares the bid is worth $56.7m against a market capitalisation of $45m.",
+      rev: ["fact"]
     },
     {
       id: "f4b-04", o: "f4b", type: "mc", marks: 2, diff: 1,
@@ -477,7 +477,7 @@
       answer: 3,
       wrong: { 0: "The January effect is a pattern of high returns in one month of the year.", 1: "The weekend effect is a pattern of low returns from Friday to Monday.", 2: "Momentum is the tendency of recent winners to keep winning for a while." },
       why: "The size effect is the finding that small companies' shares have earned higher returns than large ones', more than their measured risk explains.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f4b-05", o: "f4b", type: "match", marks: 2, diff: 2,
@@ -491,11 +491,11 @@
       cols: ["January effect", "Weekend effect", "Momentum", "Overreaction"],
       answer: [0, 1, 2, 3],
       why: "Calendar effects (January, weekend) tie returns to dates; momentum is the continuation of recent trends; overreaction is a move too far followed by correction.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f4b-06", o: "f4b", type: "mr", marks: 2, diff: 2,
-      stem: "Morwenna holds 5% of the shares of Netherby Co, an unquoted company. Which TWO of the following explain why her holding is worth less per share than the market price of similar listed shares?",
+      stem: "Morwenna holds 5% of the shares of Nethrova Co, an unquoted company. Which TWO of the following explain why her holding is worth less per share than the market price of similar listed shares?",
       options: [
         "She cannot easily find a buyer for the shares",
         "She cannot decide the dividend or the company's strategy",
@@ -506,7 +506,7 @@
       answer: [0, 1],
       wrong: { 2: "Unquoted companies can and do pay dividends.", 3: "Nominal value has no link to the worth of the shares.", 4: "Unquoted companies can borrow; this is not a reason for a lower value." },
       why: "Her shares lack marketability, and a 5% holding gives no control over dividends or strategy. Both lower their value per share.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f4b-07", o: "f4b", type: "match", marks: 2, diff: 1,
@@ -520,11 +520,11 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Market capitalisation is the market value of equity only. Small-cap shares tend to trade less. Market and book values differ because book values rest on historical cost.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f4b-08", o: "f4b", type: "mc", marks: 2, diff: 2,
-      stem: "Shares in Oldcastle Co, a small listed company, trade only a few times a week. A pension fund wants to sell 12% of the company's shares this week. What price is it likely to achieve?",
+      stem: "Shares in Oldvarro Co, a small listed company, trade only a few times a week. A pension fund wants to sell 12% of the company's shares this week. What price is it likely to achieve?",
       options: [
         "Below the quoted price, as buyers are few",
         "Exactly the last quoted price",
@@ -538,7 +538,7 @@
         3: "Stock exchanges do not set prices for large sales; buyers and sellers do."
       },
       why: "Thinly traded shares are illiquid: selling a large block quickly means accepting a lower price to attract buyers.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f4b-09", o: "f4b", type: "mc", marks: 2, diff: 3,
@@ -547,14 +547,14 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also true: extra return may be reward for risk the model misses.", 1: "Statement 1 is also true: persistent abnormal returns contradict efficiency.", 3: "Both statements are true." },
       why: "Lasting abnormal returns after costs go against efficiency, but measured abnormal returns depend on the risk model; if it misses a risk, the 'anomaly' may be fair reward.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f4b-10", o: "f4b", type: "mc", marks: 2, diff: 2,
-      stem: "Penrith Holdings is buying 60% of the shares of Quernmore Co, a company with no other large shareholder. Why might it pay more per share than an investor buying 2%?",
+      stem: "Penvarra Holdings is buying 60% of the shares of Quernalo Co, a company with no other large shareholder. Why might it pay more per share than an investor buying 2%?",
       options: [
         "A larger holding always pays a higher dividend per share",
-        "Control lets it direct Quernmore's cash flows and policies",
+        "Control lets it direct Quernalo's cash flows and policies",
         "Buying more shares lowers the dealing costs per share to nil",
         "The law requires a buyer of 60% to pay a premium"
       ],
@@ -565,11 +565,11 @@
         3: "The premium comes from the value of control, not from a fixed legal rule."
       },
       why: "A controlling holding lets the owner set dividends, strategy and how cash is used, so it is worth more per share than a minority holding that has no say.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f4b-11", o: "f4b", type: "mc", marks: 2, diff: 2,
-      stem: "Redesdale Co is valuing two targets with similar earnings: one listed, one unquoted. The unquoted target publishes only the minimum accounts the law requires. How should this affect the valuation of the unquoted target?",
+      stem: "Redzavo Co is valuing two targets with similar earnings: one listed, one unquoted. The unquoted target publishes only the minimum accounts the law requires. How should this affect the valuation of the unquoted target?",
       options: [
         "A higher required return or a lower P/E, for the extra risk",
         "No change, because the law sets the accounts' content",
@@ -583,7 +583,7 @@
         3: "Simpler accounts with less detail raise risk, so the discount rate should rise, not fall."
       },
       why: "Less information means more uncertainty for the buyer. It responds with more due diligence and a lower value: a higher discount rate or a lower P/E.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f4b-12", o: "f4b", type: "mc", marks: 2, diff: 1,
@@ -597,18 +597,18 @@
       answer: 3,
       wrong: { 0: "Having no market price is a central problem in valuing unquoted shares.", 1: "Limited published information adds to the buyer's risk.", 2: "Lack of marketability lowers the value and must be allowed for." },
       why: "An unquoted company's shares are not traded on an exchange, so they have no price changing through the day; that describes a listed share.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f4b-13", o: "f4b", type: "num", marks: 2, diff: 2,
-      stem: "Rhoswen owns 50,000 shares in Stainmore Co, an unquoted company. Using a listed proxy, a valuer estimates the shares at $4.00 each before allowing for marketability. The valuer then applies a discount of 30% for lack of marketability. What is the value of Rhoswen's holding? Give your answer to the nearest $.",
-      answer: { value: 140000, dp: 0, unit: "$" },
+      stem: "Rhoswen owns 60,000 shares in Stanzira Co, an unquoted company. Using a listed proxy, a valuer estimates the shares at $4.50 each before allowing for marketability. The valuer then applies a discount of 25% for lack of marketability. What is the value of Rhoswen's holding? Give your answer to the nearest $.",
+      answer: { value: 202500, dp: 0, unit: "$" },
       steps: [
-        "Value per share after the discount = $4.00 x (1 - 0.30) = $2.80.",
-        "Value of the holding = 50,000 x $2.80 = $140,000."
+        "Value per share after the discount = $4.50 x (1 - 0.25) = $3.375.",
+        "Value of the holding = 60,000 x $3.375 = $202,500."
       ],
       why: "A discount for lack of marketability lowers the value per share taken from a listed proxy, because unquoted shares are harder to sell.",
-      rev: []
+      rev: ["fact"]
     },
     {
       id: "f4b-14", o: "f4b", type: "mc", marks: 2, diff: 1,
@@ -617,11 +617,11 @@
       answer: 0,
       wrong: { 1: "Enterprise value adds debt to the value of equity.", 2: "Net asset value comes from the statement of financial position, not the share price.", 3: "Earnings yield is EPS divided by the share price, a ratio, not a total value." },
       why: "Market capitalisation is the market value of all the ordinary shares: shares in issue times the share price.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f4b-15", o: "f4b", type: "mc", marks: 2, diff: 3,
-      stem: "An investment manager notices that Tarvin Co's shares have risen in January in each of the last five years and plans to buy every December. What is the main caution?",
+      stem: "An investment manager notices that Tarvello Co's shares have risen in January in each of the last five years and plans to buy every December. What is the main caution?",
       options: [
         "Calendar effects are illegal to trade on",
         "January returns are always negative in efficient markets",
@@ -635,7 +635,7 @@
         2: "Past patterns guarantee nothing; that is the point of the caution."
       },
       why: "Anomalies such as the January effect often shrink once investors trade on them, and small gains may vanish after dealing costs. Five years of one share is also little evidence.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     // f4c
     {
@@ -649,7 +649,7 @@
         2: "Mental accounting is treating money differently depending on where it came from or what it is for."
       },
       why: "Herding is copying what others do instead of acting on one's own analysis. Herding can feed bubbles as more buyers follow a rising price.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f4c-02", o: "f4c", type: "mc", marks: 2, diff: 2,
@@ -658,16 +658,16 @@
       answer: 0,
       wrong: { 1: "She acts on her own view, not by copying others.", 2: "Nothing suggests she is fixed on a reference figure.", 3: "She is not described as filtering evidence; her trading reflects belief in her own skill." },
       why: "Overconfidence leads investors to overrate their skill and information, so they trade too often and diversify too little.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f4c-03", o: "f4c", type: "mc", marks: 2, diff: 2,
-      stem: "Vikram bought shares at $5.00. They now trade at $3.60 after bad news that analysts agree has lowered the company's value for good. He refuses to sell 'until they get back to $5.00'. Which bias does this show most clearly?",
+      stem: "Shares in Varlo Co fell from $5.00 to $3.60 after bad news that analysts agree has lowered the company's value for good. Vikram, who has never owned the shares, now buys some, saying they are 'a bargain compared with $5.00'. Which bias does this show most clearly?",
       options: ["Anchoring", "Herding", "Overconfidence", "Confirmation bias"],
       answer: 0,
-      wrong: { 1: "He is not copying other investors; most would be selling.", 2: "He is not claiming special skill; he is fixed on a figure.", 3: "He is not seeking evidence for a view; he is tied to his purchase price." },
-      why: "Anchoring is relying on a reference figure, here the price he paid, and adjusting too little to new information about value.",
-      rev: []
+      wrong: { 1: "He is not copying other investors; he is buying after bad news.", 2: "He is not claiming special skill; he is judging the price against an old figure.", 3: "He is not filtering evidence for a view; he is tied to the old price of $5.00." },
+      why: "Anchoring is relying on a reference figure, here the old price of $5.00, and adjusting too little to new information about value.",
+      rev: ["fact"]
     },
     {
       id: "f4c-04", o: "f4c", type: "mc", marks: 2, diff: 2,
@@ -676,7 +676,7 @@
       answer: 2,
       wrong: { 0: "He is not copying the crowd.", 1: "He is not overrating his skill; he is avoiding realising losses.", 3: "Representativeness is expecting a recent pattern to continue." },
       why: "Loss aversion makes realising a loss feel worse than an equal gain feels good, so investors sell winners too soon and hold losers too long: the disposition effect.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f4c-05", o: "f4c", type: "match", marks: 2, diff: 2,
@@ -690,7 +690,7 @@
       cols: ["Confirmation bias", "Representativeness", "Loss aversion", "Anchoring"],
       answer: [0, 1, 2, 3],
       why: "Seeking only supporting evidence is confirmation bias; extrapolating a recent trend is representativeness; feeling losses more is loss aversion; fixing on a past figure is anchoring.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f4c-06", o: "f4c", type: "mr", marks: 2, diff: 2,
@@ -705,7 +705,7 @@
       answer: [0, 2],
       wrong: { 1: "Speculation can drive prices away from value; it does not guarantee they match it.", 3: "Speculation adds to, or redistributes, risk; it does not remove it.", 4: "Speculators trade on short-term price changes, which keep happening." },
       why: "Speculators add trading and liquidity, but when they buy because they expect prices to keep rising, prices can move well above fundamental value until a crash.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f4c-07", o: "f4c", type: "match", marks: 2, diff: 1,
@@ -719,7 +719,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Bubbles are kept going by expected further rises, and herding draws in more buyers. Behavioural finance studies departures from rational behaviour. Speculators seek short-term price gains, not income.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f4c-08", o: "f4c", type: "mc", marks: 2, diff: 2,
@@ -732,7 +732,7 @@
         3: "Statement 1 is true: biases such as herding and representativeness can cause overreaction."
       },
       why: "Behavioural finance explains overreaction, bubbles and anomalies through investors' biases. These are departures from efficiency, so it does not support strong-form efficiency.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f4c-09", o: "f4c", type: "mc", marks: 2, diff: 1,
@@ -745,11 +745,11 @@
         2: "Arbitrage profits from a price difference for the same asset in two places, with little risk."
       },
       why: "Speculation is trading to profit from short-term price changes. It adds liquidity but can drive prices away from value.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f4c-10", o: "f4c", type: "mc", marks: 2, diff: 3,
-      stem: "Shares in Yarrowby Co, a software company, trade at 60 times earnings after three years of 40% annual profit growth. Analysts expect growth to slow sharply as competitors enter the market. Which bias would best explain investors paying this price?",
+      stem: "Shares in Yarrovix Co, a software company, trade at 60 times earnings after three years of 40% annual profit growth. Analysts expect growth to slow sharply as competitors enter the market. Which bias would best explain investors paying this price?",
       options: [
         "Loss aversion, because investors fear selling at a loss",
         "Representativeness, because investors expect recent growth to continue",
@@ -763,11 +763,11 @@
         3: "Panic selling would push the price down, not keep it at 60 times earnings."
       },
       why: "Representativeness leads investors to treat a recent run of fast growth as typical of the future, so they pay for growth that analysts expect to fade.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f4c-11", o: "f4c", type: "mc", marks: 2, diff: 3,
-      stem: "After a market-wide panic, Zennor Co's share price has fallen 35%, although nothing has changed in its own forecasts. The board needs new equity finance this year. What does behavioural finance suggest?",
+      stem: "After a market-wide panic, Zenvarra Co's share price has fallen 35%, although nothing has changed in its own forecasts. The board needs new equity finance this year. What does behavioural finance suggest?",
       options: [
         "Issue at once, because the price now equals fundamental value",
         "The fall reflects new information, so the issue price is fair",
@@ -777,11 +777,11 @@
       answer: 3,
       wrong: {
         0: "Behavioural finance suggests the panic may have pushed the price below value, not to it.",
-        1: "Zennor's own forecasts are unchanged, so the fall is not explained by new information about it.",
+        1: "Zenvarra's own forecasts are unchanged, so the fall is not explained by new information about it.",
         2: "Panics are one of the main ways behaviour moves prices away from value."
       },
       why: "Herding in a panic can push prices below fundamental value. Issuing shares then transfers value to new investors, so the board may delay or use other finance.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f4c-12", o: "f4c", type: "mc", marks: 2, diff: 2,
@@ -795,16 +795,16 @@
       answer: 2,
       wrong: { 0: "Holding losers to avoid admitting a loss is loss aversion.", 1: "Buying because others have done well is herding.", 3: "Ignoring contrary evidence is confirmation bias." },
       why: "Selling to meet a real need for cash is a rational choice, not a bias. The other choices show loss aversion, herding and confirmation bias.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f4c-13", o: "f4c", type: "mc", marks: 2, diff: 2,
-      stem: "Annika is sure Bexley Co's shares will rise. She reads every positive article about the company but skips its profit warning and two critical analyst reports. Which bias does this show?",
+      stem: "Annika is sure Bexalo Co's shares will rise. She reads every positive article about the company but skips its profit warning and two critical analyst reports. Which bias does this show?",
       options: ["Confirmation bias", "Herding", "Anchoring", "Representativeness"],
       answer: 0,
       wrong: { 1: "She is acting on her own view, not copying others.", 2: "She is not fixed on a reference figure such as a price.", 3: "She is not extrapolating a recent trend; she is filtering the evidence she reads." },
       why: "Confirmation bias is seeking and trusting evidence that supports what one already believes, and discounting evidence against it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f4c-14", o: "f4c", type: "mr", marks: 2, diff: 2,
@@ -823,7 +823,7 @@
         4: "Forecast cash flows barely changed, so fundamental analysis cannot explain the swing."
       },
       why: "A rise far beyond what cash flows justify, followed by a crash, is a bubble: herding and speculation drive prices up until confidence breaks.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "f4c-15", o: "f4c", type: "mc", marks: 2, diff: 2,
@@ -837,7 +837,7 @@
       answer: 0,
       wrong: { 1: "That is the efficient market hypothesis, which behavioural finance challenges.", 2: "Valuing shares from dividends is the dividend valuation model.", 3: "Dividend policy is a separate topic in business finance." },
       why: "Behavioural finance studies how biases such as overconfidence, herding and anchoring lead investors away from rational decisions, and so move prices.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [
@@ -845,10 +845,10 @@
       id: "mtq-f4-01",
       area: "f",
       o: ["f4a", "f4b", "f4c"],
-      scenario: "Ardwick Co has 40 million shares listed on a large stock exchange. At the start of day 0 it announced a new long-term supply contract; its share price is shown in the chart. The finance director has noticed three things. A senior manager bought shares two weeks before the announcement, while the contract was secret, and has since sold at a profit. An investor who reads charts of past prices says he 'saw the rise coming'. And several large investors comment on the share in the press.",
+      scenario: "Ardvane Co has 40 million shares listed on a large stock exchange. At the start of day 0 it announced a new long-term supply contract; its share price is shown in the chart. The finance director has noticed three things. A senior manager bought shares two weeks before the announcement, while the contract was secret, and has since sold at a profit. An investor who reads charts of past prices says he 'saw the rise coming'. And several large investors comment on the share in the press.",
       chart: {
         kind: "line",
-        title: "Ardwick Co: share price around the announcement",
+        title: "Ardvane Co: share price around the announcement",
         x: "Trading day (0 = announcement)",
         y: "Share price ($)",
         series: [
@@ -861,16 +861,21 @@
       items: [
         {
           id: "mtq-f4-01-1", type: "mc", marks: 2, diff: 2,
-          stem: "Which form of market efficiency is the price behaviour in the chart consistent with?",
-          options: ["Weak form only", "Semi-strong form", "Strong form", "None of the three forms"],
-          answer: 1,
+          stem: "An investor read the announcement on day 0 and bought shares at that day's closing price, expecting further rises. What does the chart suggest about her trade?",
+          options: [
+            "It earned no abnormal return, as the price had already adjusted on day 0",
+            "It earned an abnormal return, as the price kept rising after day 0",
+            "It used inside information, as she bought on the day of the announcement",
+            "It shows that the market is strong-form efficient"
+          ],
+          answer: 0,
           wrong: {
-            0: "The price adjusted fully on the day of the announcement, which goes beyond weak-form efficiency.",
-            2: "The price did not move while the contract was secret, so it did not reflect private information.",
-            3: "The quick, complete reaction to public news is consistent with semi-strong efficiency."
+            1: "The price stayed at about $2.80 after day 0; there was no drift to profit from.",
+            2: "The announcement was public by then, so she traded on published information.",
+            3: "Her trade used public news; it says nothing about whether prices reflect private information."
           },
-          why: "The price jumped to its new level when the news became public and did not drift afterwards: consistent with semi-strong efficiency. It did not move earlier, so strong form is not shown.",
-          rev: []
+          why: "The price jumped to its new level on day 0 and stayed there, so buying after the news gave no abnormal return: published information was already in the price, as semi-strong efficiency predicts.",
+          rev: ["fact"]
         },
         {
           id: "mtq-f4-01-2", type: "mc", marks: 2, diff: 2,
@@ -888,7 +893,7 @@
             2: "The manager did not use charts; the profit came from inside information."
           },
           why: "Profiting from information that was not public shows that prices did not reflect all information: the strong form does not hold. Such trading is also illegal insider dealing.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-f4-01-3", type: "mr", marks: 2, diff: 2,
@@ -907,34 +912,34 @@
             4: "Past prices before day 0 could not reflect a contract that was secret."
           },
           why: "Prices were flat before the announcement, so they held no pattern pointing to the rise, and weak-form efficiency says past prices cannot predict future changes. His claim is likely hindsight.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-f4-01-4", type: "num", marks: 2, diff: 1,
-          stem: "Using the closing prices on day -1 and day 0 in the chart, by how much did Ardwick's market capitalisation rise on the day of the announcement? Give your answer in $m to the nearest $m.",
+          stem: "Using the closing prices on day -1 and day 0 in the chart, by how much did Ardvane's market capitalisation rise on the day of the announcement? Give your answer in $m to the nearest $m.",
           answer: { value: 12, dp: 0, unit: "$m" },
           steps: [
             "Rise in share price = $2.80 - $2.50 = $0.30.",
             "Rise in market capitalisation = 40m shares x $0.30 = $12m."
           ],
           why: "Market capitalisation is shares in issue times the share price, so its change is the number of shares times the change in price.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-f4-01-5", type: "match", marks: 2, diff: 2,
           stem: "The press quotes three of the large investors, as listed below. Which bias does each quote show?",
           rows: [
-            "\"Everyone is buying Ardwick now, so we have added to our holding.\"",
-            "\"We bought at $3.20 last year and will not sell for less than that.\"",
+            "\"Everyone is buying Ardvane now, so we have added to our holding.\"",
+            "\"The share traded at $3.20 last year, so even at $2.80 it is cheap.\"",
             "\"Our research is better than the market's; we can always spot the winners.\""
           ],
           cols: ["Herding", "Anchoring", "Overconfidence"],
           answer: [0, 1, 2],
-          why: "Buying because everyone else is buying is herding; fixing on the price paid is anchoring; believing one can always beat the market is overconfidence.",
-          rev: []
+          why: "Buying because everyone else is buying is herding; judging the price against last year's figure is anchoring; believing one can always beat the market is overconfidence.",
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["fact"]
     }
   ],
   cr: []
