@@ -338,7 +338,7 @@
       id: "g1b-05", o: "g1b", type: "match", marks: 2, diff: 2,
       stem: "Are the following statements about interest rate risk true or false?",
       rows: [
-        "A company with only fixed-rate debt can still suffer from a change in interest rates.",
+        "A company with only fixed-rate debt still faces interest rate risk: if market rates fall, it bears an opportunity cost and the fair value of its debt changes.",
         "A positive gap loses when interest rates rise.",
         "Gap analysis groups items by the date their interest rate is reset.",
         "Basis risk can arise when a hedge and the rate it covers move differently."
@@ -465,17 +465,18 @@
     },
     {
       id: "g1b-15", o: "g1b", type: "mr", marks: 2, diff: 3,
-      stem: "Imogen Vale is assessing the interest rate risk of Pellow Co, which has floating-rate loans linked to an interbank rate and floating-rate deposits of the same amount linked to the central bank's base rate, all re-pricing monthly. Which TWO statements are correct?",
+      stem: "Imogen Vale is preparing a gap analysis for Pellow Co, whose interest-sensitive items re-price as shown below. Which TWO statements are correct?",
+      table: { caption: "Pellow Co: items re-pricing ($m)", head: ["Re-pricing in", "Rate-sensitive assets", "Rate-sensitive liabilities"], rows: [["Month 1", "10", "4"], ["Months 2-3", "3", "12"]] },
       options: [
-        "Pellow has no gap exposure on these items",
-        "Pellow has no interest rate risk on these items",
-        "Pellow faces basis risk on these items",
-        "Pellow has a negative gap on these items",
-        "Pellow faces translation risk on these items"
+        "In month 1, Pellow gains if interest rates rise",
+        "In months 2-3, Pellow has a positive gap",
+        "Over the three months as a whole, rate-sensitive liabilities exceed rate-sensitive assets by $3m",
+        "Pellow's exposure can be judged from the three-month totals alone",
+        "Pellow faces basis risk because the amounts in each period differ"
       ],
       answer: [0, 2],
-      wrong: { 1: "Basis risk remains, because the two rates may move differently.", 3: "The amounts and re-pricing dates are equal, so there is no gap.", 4: "Translation risk concerns foreign subsidiaries' figures, not interest rates." },
-      why: "Equal amounts re-pricing at the same time leave no gap, but the two different reference rates can diverge: basis risk.",
+      wrong: { 1: "In months 2-3 liabilities of $12m exceed assets of $3m: a negative gap of $9m.", 3: "The totals hide a positive gap in month 1 and a larger negative gap later; the timing of re-pricing matters.", 4: "Unequal amounts re-pricing are gap exposure; basis risk concerns different reference rates." },
+      why: "Month 1 has a positive gap of $6m, so a rise in rates adds more to income than to cost. Across the three months, liabilities of $16m exceed assets of $13m by $3m. Gap analysis groups items by re-pricing period.",
       rev: []
     }
   ],
@@ -526,17 +527,17 @@
         },
         {
           id: "mtq-g1-01-4", type: "mr", marks: 2, diff: 3,
-          stem: "Anton notes that Quintara's bank loan is linked to an interbank rate while its deposits earn the base rate. Which TWO statements about this are correct?",
+          stem: "Anton is considering ways to narrow Quintara's interest rate gap for the next three months. Which TWO actions would narrow it?",
           options: [
-            "It creates basis risk",
-            "It removes the gap exposure",
-            "The spread between the two rates may change",
-            "It creates translation risk",
-            "It means Quintara has no interest rate risk"
+            "Fixing the rate on $10m of the bank loan",
+            "Using $4m of the deposits to repay the overdraft",
+            "Replacing the overdraft with a three-year fixed-rate term loan",
+            "Moving the deposits into a three-year fixed-rate bond",
+            "Invoicing European customers in dollars"
           ],
           answer: [0, 2],
-          wrong: { 1: "The amounts still differ, so the gap remains; the different rates add a further risk.", 3: "Translation risk concerns foreign figures, and these items are all in dollars.", 4: "Quintara has both gap exposure and basis risk." },
-          why: "Items linked to different reference rates are exposed to basis risk: the two rates may not move together.",
+          wrong: { 1: "Rate-sensitive assets and liabilities both fall by $4m, so the gap is unchanged.", 3: "This removes rate-sensitive assets, widening the gap.", 4: "Invoicing in dollars manages currency risk, not the interest rate gap." },
+          why: "Quintara has more rate-sensitive liabilities than assets. Moving part of the borrowing to fixed rates takes it out of the items that re-price, so the gap narrows.",
           rev: []
         },
         {

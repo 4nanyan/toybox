@@ -216,16 +216,13 @@
       rev: []
     },
     {
-      id: "g3a-02", o: "g3a", type: "num", marks: 2, diff: 1,
-      stem: "The four companies of the Tressel group owe each other the amounts below. Under multilateral netting, how much will company C pay (or receive) in total? Give your answer in $000 as a positive number.",
-      table: { caption: "Tressel group: balances owed ($000)", head: ["Payer", "Receiver", "Amount"], rows: [["A", "B", 300], ["A", "C", 150], ["B", "C", 200], ["B", "D", 100], ["C", "D", 400], ["D", "A", 250]] },
-      answer: { value: 50, dp: 0, unit: "$000" },
-      steps: [
-        "C receives 150 from A + 200 from B = 350.",
-        "C pays 400 to D.",
-        "Net = 350 - 400 = -50: C pays a net $50,000."
-      ],
-      why: "Multilateral netting sets each company's receipts against its payments, so only the net balance moves.",
+      id: "g3a-02", o: "g3a", type: "mc", marks: 2, diff: 1,
+      stem: "The four companies of the Tressel group owe each other the amounts below. Under multilateral netting, what is company C's net settlement?",
+      table: { caption: "Tressel group: balances owed ($000)", head: ["Payer", "Receiver", "Amount"], rows: [["A", "B", 280], ["A", "C", 120], ["B", "C", 190], ["B", "D", 110], ["C", "D", 420], ["D", "A", 230]] },
+      options: ["C receives a net $110,000", "C pays a net $110,000", "C pays $420,000", "C receives a net $300,000"],
+      answer: 1,
+      wrong: { 0: "C's payments of $420,000 exceed its receipts of $310,000, so C pays the net amount, not receives it.", 2: "This is C's gross payment to D; netting sets C's receipts against it.", 3: "This is D's net receipt, not C's position." },
+      why: "C receives 120 from A + 190 from B = $310,000 and pays $420,000 to D, so it pays a net $110,000. Netting sets each company's receipts against its payments.",
       rev: []
     },
     {
@@ -278,7 +275,7 @@
     },
     {
       id: "g3a-07", o: "g3a", type: "num", marks: 2, diff: 3,
-      stem: "Varnox Co, a dollar company, owes €200,000 in three months. If it pays now, the supplier gives a 1.5% discount. Spot is €1.1800 = $1, Varnox would borrow dollars at 6% a year to pay now, and the three-month forward rate is €1.1720 = $1. By how much is leading the payment cheaper than paying in three months with a forward, measured in dollars at the end of three months? Give your answer to the nearest $.",
+      stem: "Varnox Co, a dollar company, owes €200,000 in three months. If it pays now, the supplier gives a 1.5% discount. Spot is €1.1800 = $1, Varnox would borrow dollars at 6% a year simple interest (1.5% for the three months) to pay now, and the three-month forward rate is €1.1720 = $1. By how much is leading the payment cheaper than paying in three months with a forward, measured in dollars at the end of three months? Give your answer to the nearest $.",
       answer: { value: 1195, dp: 0, unit: "$" },
       steps: [
         "Pay now: €200,000 x 0.985 = €197,000 ÷ 1.1800 = $166,949.",
@@ -412,20 +409,20 @@
     },
     {
       id: "g3b-02", o: "g3b", type: "mc", marks: 2, diff: 1,
-      stem: "Cardovan Co, a dollar company, must pay a supplier €900,000 in three months and takes out a forward contract. The three-month forward rate is €1.1950 - €1.2010 = $1. What will the payment cost?",
-      options: ["$749,376", "$753,138", "$1,075,500", "$1,080,900"],
+      stem: "Cardovan Co, a dollar company, must pay a supplier €900,000 in three months and takes out a forward contract. The three-month forward rate is €1.1620 - €1.1680 = $1. What will the payment cost?",
+      options: ["$770,548", "$774,527", "$1,045,800", "$1,051,200"],
       answer: 1,
       wrong: { 0: "This divides by the higher figure, the rate for selling euros, not buying them.", 2: "This multiplies by the rate instead of dividing.", 3: "This multiplies by the higher figure instead of dividing." },
-      why: "Buying euros, Cardovan gets fewer euros per $1, so it divides by the lower figure: €900,000 ÷ 1.1950 = $753,138.",
+      why: "Buying euros, Cardovan gets fewer euros per $1, so it divides by the lower figure: €900,000 ÷ 1.1620 = $774,527.",
       rev: []
     },
     {
       id: "g3b-03", o: "g3b", type: "mc", marks: 2, diff: 2,
-      stem: "Ashvarra Co, a dollar company, will receive €1,500,000 in six months. Spot is €1.2000 - €1.2040 = $1. It can borrow euros at 4% a year and deposit dollars at 3% a year. What does a money market hedge fix the receipt at?",
-      options: ["$1,243,873", "$1,239,740", "$1,233,868", "$1,245,847"],
+      stem: "Ashvarra Co, a dollar company, will receive €2,000,000 in six months. Spot is €1.1500 - €1.1540 = $1. It can borrow euros at 5% a year and deposit dollars at 3.2% a year. What does a money market hedge fix the receipt at?",
+      options: ["$1,723,860", "$1,717,885", "$1,703,392", "$1,733,102"],
       answer: 1,
-      wrong: { 0: "This converts at €1.2000, the rate for buying euros, not selling them.", 2: "This uses the annual interest rates instead of six-month rates.", 3: "This converts the full receipt at spot, leaving out the loan and the deposit." },
-      why: "Borrow €1,500,000 ÷ 1.02 = €1,470,588; convert at 1.2040 = $1,221,419; deposit at 1.5% = $1,239,740.",
+      wrong: { 0: "This converts at €1.1500, the rate for buying euros, not selling them.", 2: "This uses the annual interest rates instead of six-month rates.", 3: "This converts the full receipt at spot, leaving out the loan and the deposit." },
+      why: "Borrow €2,000,000 ÷ 1.025 = €1,951,220; convert at 1.1540 = $1,690,831; deposit at 1.6% = $1,717,885 (working from unrounded figures).",
       rev: []
     },
     {
@@ -443,13 +440,13 @@
     },
     {
       id: "g3b-05", o: "g3b", type: "num", marks: 2, diff: 1,
-      stem: "Linvarra Co will receive €1,500,000 in six months and plans a money market hedge. It can borrow euros at 4% a year. How many euros should it borrow now? Give your answer to the nearest €.",
-      answer: { value: 1470588, dp: 0, unit: "€" },
+      stem: "Linvarra Co will receive €900,000 in three months and plans a money market hedge. It can borrow euros at 3.6% a year. How many euros should it borrow now? Give your answer to the nearest €.",
+      answer: { value: 891972, dp: 0, unit: "€" },
       steps: [
-        "Six-month borrowing rate = 4% ÷ 2 = 2%.",
-        "Borrow €1,500,000 ÷ 1.02 = €1,470,588."
+        "Three-month borrowing rate = 3.6% ÷ 4 = 0.9%.",
+        "Borrow €900,000 ÷ 1.009 = €891,972."
       ],
-      why: "It borrows the present value of the receipt, so the €1,500,000 received repays the loan and its interest exactly.",
+      why: "It borrows the present value of the receipt, so the €900,000 received repays the loan and its interest exactly.",
       rev: []
     },
     {
@@ -482,11 +479,11 @@
     },
     {
       id: "g3b-08", o: "g3b", type: "mc", marks: 2, diff: 3,
-      stem: "Talvessa Co will receive €1,500,000 in six months. A money market hedge would give $1,239,740. What effective exchange rate does this represent, to four decimal places?",
-      options: ["€1.2040 = $1", "€1.2000 = $1", "€1.2099 = $1", "€0.8265 = $1"],
+      stem: "Talvessa Co will receive €750,000 in six months. Spot is €1.2050 - €1.2090 = $1, and a money market hedge would fix the receipt at $618,000. What effective exchange rate does the hedge represent, to four decimal places?",
+      options: ["€1.2090 = $1", "€1.2050 = $1", "€1.2136 = $1", "€0.8240 = $1"],
       answer: 2,
       wrong: { 0: "This is the spot rate used for conversion, before interest.", 1: "This is the other side of the spot quote.", 3: "This divides dollars by euros, giving dollars per euro in the wrong form." },
-      why: "Effective rate = foreign amount ÷ dollar amount = €1,500,000 ÷ $1,239,740 = €1.2099 per $1.",
+      why: "Effective rate = foreign amount ÷ dollar amount = €750,000 ÷ $618,000 = €1.2136 per $1.",
       rev: []
     },
     {
@@ -527,7 +524,7 @@
     },
     {
       id: "g3b-12", o: "g3b", type: "mc", marks: 2, diff: 3,
-      stem: "Quorvane Co's money market hedge for a payment of €600,000 in three months needs euros bought at a spot rate of €1.1800 = $1, with euro deposits at 2% a year and dollar borrowing at 6% a year. A colleague gets $516,102. What did the colleague do wrong?",
+      stem: "Quorvane Co plans a money market hedge for a payment of €400,000 in three months. Spot is €1.2500 - €1.2560 = $1; it can deposit euros at 3% a year and borrow dollars at 8% a year. A colleague gets a dollar cost of $326,400. What did the colleague do wrong?",
       options: [
         "Used the annual interest rates",
         "Converted at the wrong side of the spot quote",
@@ -535,8 +532,8 @@
         "Left out the interest on the dollar loan"
       ],
       answer: 2,
-      wrong: { 0: "Annual rates would give about $528,415.", 1: "The wrong side would give about $511,799.", 3: "Leaving out the dollar interest would give about $505,945." },
-      why: "€600,000 ÷ 1.1800 x 1.015 = $516,102: the colleague bought the full €600,000 instead of €600,000 ÷ 1.005, so the deposit would grow to more than needed.",
+      wrong: { 0: "Annual rates would give about $335,534.", 1: "The wrong side would give about $322,423.", 3: "Leaving out the dollar interest would give about $317,618." },
+      why: "€400,000 ÷ 1.2500 x 1.02 = $326,400: the colleague bought the full €400,000 instead of €400,000 ÷ 1.0075, so the deposit would grow to more than needed. The correct cost is about $323,970.",
       rev: []
     },
     {
@@ -578,7 +575,7 @@
     // g3c: comparing and evaluating traditional methods
     {
       id: "g3c-01", o: "g3c", type: "mc", marks: 2, diff: 2,
-      stem: "Thorvina Co will receive €1,000,000 in three months. A forward contract would give $836,120 and a money market hedge $842,433. Which should Thorvina choose, and why?",
+      stem: "Thorvina Co will receive €900,000 in three months. A forward contract would give $752,300 and a money market hedge $758,100. Which should Thorvina choose, and why?",
       options: [
         "The money market hedge, because it fixes the larger receipt",
         "The forward, because it is binding",
@@ -587,7 +584,7 @@
       ],
       answer: 0,
       wrong: { 1: "Both hedges are binding once set up; that does not favour the forward.", 2: "The spot rate on the day is unknown; the choice is between certain outcomes.", 3: "Needing no borrowing matters only if Thorvina lacks borrowing capacity, which is not stated." },
-      why: "Both hedges remove the risk, so the receiver chooses the one that fixes more dollars: $6,313 more from the money market hedge.",
+      why: "Both hedges remove the risk, so the receiver chooses the one that fixes more dollars: $5,800 more from the money market hedge.",
       rev: []
     },
     {
@@ -672,11 +669,11 @@
     },
     {
       id: "g3c-08", o: "g3c", type: "num", marks: 2, diff: 3,
-      stem: "Mardessa Co will receive €1,000,000 in three months. The three-month forward rate is €1.1900 - €1.1960 = $1. A money market hedge would fix the receipt at $842,433. By how much does the money market hedge beat the forward? Give your answer to the nearest $.",
-      answer: { value: 6313, dp: 0, unit: "$" },
+      stem: "Mardessa Co will receive €1,600,000 in three months. The three-month forward rate is €1.1820 - €1.1880 = $1. A money market hedge would fix the receipt at $1,352,500. By how much does the money market hedge beat the forward? Give your answer to the nearest $.",
+      answer: { value: 5699, dp: 0, unit: "$" },
       steps: [
-        "Forward: €1,000,000 ÷ 1.1960 = $836,120 (from unrounded figures, $836,120.40).",
-        "Difference = $842,433 - $836,120 = $6,313."
+        "Forward: €1,600,000 ÷ 1.1880 = $1,346,801 (unrounded, $1,346,801.35).",
+        "Difference = $1,352,500 - $1,346,801 = $5,699."
       ],
       why: "Compare the certain outcomes of the two hedges; the forward for a receipt uses the higher figure of the quote.",
       rev: []
@@ -996,16 +993,16 @@
         },
         {
           id: "mtq-g3-01-3", type: "mc", marks: 2, diff: 2,
-          stem: "Which hedge should Larkvane choose for the net receipt, on the figures alone?",
+          stem: "For another euro receipt due in six months, Maren finds that a forward contract would fix $1,412,600 and a money market hedge $1,405,300. Which hedge should Larkvane choose for it, on the figures alone?",
           options: [
-            "The money market hedge, by about $8,310",
-            "The forward contract, by about $8,310",
-            "The forward contract, by about $16,620",
-            "Either, as they give the same result"
+            "The money market hedge, by $7,300",
+            "The forward contract, by $7,300",
+            "The forward contract, by $14,600",
+            "Either, as both fix the rate"
           ],
           answer: 1,
-          wrong: { 0: "The money market hedge gives fewer dollars, so it is the worse choice for a receipt.", 2: "This doubles the difference between the two outcomes.", 3: "Spreads and interest rates make the outcomes differ." },
-          why: "The forward fixes $1,731,602 against $1,723,292 from the money market hedge: about $8,310 more.",
+          wrong: { 0: "The money market hedge fixes fewer dollars, so it is the worse choice for a receipt.", 2: "This doubles the difference between the two outcomes.", 3: "Both are certain, so the one fixing more dollars is better." },
+          why: "Both hedges give a certain amount, so for a receipt the better one fixes more dollars: the forward, by $1,412,600 - $1,405,300 = $7,300.",
           rev: []
         },
         {

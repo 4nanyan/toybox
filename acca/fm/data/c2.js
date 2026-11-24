@@ -31,7 +31,7 @@
         { t: "Payables days", d: "How long the business takes to pay suppliers on average: trade payables divided by credit purchases, times 365." }
       ],
       example: {
-        scenario: "Wendover Plastics Co buys raw materials of $730,000 a year and has cost of sales of $1,460,000 and credit sales of $2,190,000. At the year end it holds raw materials of $60,000, work in progress of $40,000 and finished goods of $120,000, is owed $300,000 by customers and owes suppliers $90,000.",
+        scenario: "Vendarix Plastics Co buys raw materials of $730,000 a year and has cost of sales of $1,460,000 and credit sales of $2,190,000. At the year end it holds raw materials of $60,000, work in progress of $40,000 and finished goods of $120,000, is owed $300,000 by customers and owes suppliers $90,000.",
         steps: [
           "Raw materials: $60,000 ÷ $730,000 x 365 = 30 days.",
           "Work in progress: $40,000 ÷ $1,460,000 x 365 = 10 days.",
@@ -87,7 +87,7 @@
         { t: "Sales revenue to net working capital", d: "Revenue divided by net working capital: how much revenue each $1 of working capital supports." }
       ],
       example: {
-        scenario: "Calderwick Co has revenue of $2,920,000 (all on credit), cost of sales of $1,825,000 and purchases of $1,825,000. It holds inventory of $250,000, receivables of $400,000 and cash of $50,000, and owes payables of $200,000 and an overdraft of $150,000.",
+        scenario: "Caldrevo Co has revenue of $2,920,000 (all on credit), cost of sales of $1,825,000 and purchases of $1,825,000. It holds inventory of $250,000, receivables of $400,000 and cash of $50,000, and owes payables of $200,000 and an overdraft of $150,000.",
         steps: [
           "Current ratio = ($250,000 + $400,000 + $50,000) ÷ ($200,000 + $150,000) = $700,000 ÷ $350,000 = 2.0:1.",
           "Quick ratio = $450,000 ÷ $350,000 = 1.29:1.",
@@ -96,7 +96,7 @@
           "Payables days = $200,000 ÷ $1,825,000 x 365 = 40 days.",
           "Sales to net working capital = $2,920,000 ÷ $350,000 = 8.3 times."
         ],
-        answer: "Calderwick's current assets cover its current liabilities twice, and its cash operating cycle is 50 + 50 - 40 = 60 days."
+        answer: "Caldrevo's current assets cover its current liabilities twice, and its cash operating cycle is 50 + 50 - 40 = 60 days."
       },
       traps: [
         { wrong: "A current ratio of 2:1 is right for every business.", right: "Norms differ by industry: a supermarket may run safely below 1:1." },
@@ -143,14 +143,14 @@
         { t: "Just-in-time", d: "A system that gets materials and makes goods only when they are needed, holding as little inventory as possible." }
       ],
       example: {
-        scenario: "Brackenridge Co uses 24,000 units a year of a part costing $20. Each order costs $90 and holding a unit for a year costs $3. The supplier offers a 2% discount on orders of 3,000 units or more.",
+        scenario: "Brakento Co uses 24,000 units a year of a part costing $20. Each order costs $90 and holding a unit for a year costs $3. The supplier offers a 2% discount on orders of 3,000 units or more.",
         steps: [
           "EOQ = √(2 x 90 x 24,000 ÷ 3) = √1,440,000 = 1,200 units.",
           "At 1,200: purchases $480,000 + ordering 20 x $90 = $1,800 + holding 600 x $3 = $1,800; total $483,600.",
           "At 3,000: purchases $480,000 x 0.98 = $470,400 + ordering 8 x $90 = $720 + holding 1,500 x $3 = $4,500; total $475,620.",
           "Ordering 3,000 saves $483,600 - $475,620 = $7,980 a year."
         ],
-        answer: "Brackenridge should take the discount and order 3,000 units at a time, saving $7,980 a year."
+        answer: "Brakento should take the discount and order 3,000 units at a time, saving $7,980 a year."
       },
       traps: [
         { wrong: "Holding cost is charged on the whole order quantity.", right: "It is charged on average inventory, Q ÷ 2 (plus buffer stock)." },
@@ -199,7 +199,7 @@
         { t: "Forfaiting", d: "Selling medium-term export receivables, usually guaranteed by a bank, at a discount and without recourse." }
       ],
       example: {
-        scenario: "Haldane Fabrics Co has credit sales of $4,380,000 a year and customers pay in 60 days. It plans a 1.5% discount for payment within 15 days and expects 40% of customers (by value) to take it; the rest will still pay in 60 days. The overdraft costs 9% a year.",
+        scenario: "Halvanti Fabrics Co has credit sales of $4,380,000 a year and customers pay in 60 days. It plans a 1.5% discount for payment within 15 days and expects 40% of customers (by value) to take it; the rest will still pay in 60 days. The overdraft costs 9% a year.",
         steps: [
           "Receivables now = $4,380,000 x 60 ÷ 365 = $720,000.",
           "New average days = 40% x 15 + 60% x 60 = 42 days; receivables = $4,380,000 x 42 ÷ 365 = $504,000.",
@@ -207,7 +207,7 @@
           "Discount cost = $4,380,000 x 40% x 1.5% = $26,280.",
           "Net cost = $26,280 - $19,440 = $6,840 a year."
         ],
-        answer: "The discount costs $6,840 a year more than it saves, so Haldane should not offer it unless it also cuts bad debts or admin."
+        answer: "The discount costs $6,840 a year more than it saves, so Halvanti should not offer it unless it also cuts bad debts or admin."
       },
       traps: [
         { wrong: "Apply the discount to all sales.", right: "Only the customers who take it get it: use the take-up rate." },
@@ -249,7 +249,7 @@
         { t: "Leading and lagging", d: "Paying foreign debts early (leading) or late (lagging) to benefit from an expected exchange rate movement." }
       ],
       example: {
-        scenario: "Pentland Hardware Co buys goods of $1,825,000 a year and pays at 45 days. A supplier offers 2% off for payment within 15 days. The overdraft costs 8% a year. Payables are measured on the amounts actually paid.",
+        scenario: "Pentrova Hardware Co buys goods of $1,825,000 a year and pays at 45 days. A supplier offers 2% off for payment within 15 days. The overdraft costs 8% a year. Payables are measured on the amounts actually paid.",
         steps: [
           "Annual cost of refusing = (1 + 2 ÷ 98)^(365 ÷ 30) - 1 = 27.9%, far above 8%.",
           "Discount gained = $1,825,000 x 2% = $36,500.",
@@ -257,7 +257,7 @@
           "Extra overdraft interest = ($225,000 - $73,500) x 8% = $12,120.",
           "Net benefit = $36,500 - $12,120 = $24,380 a year."
         ],
-        answer: "Pentland should take the discount: refusing it costs 27.9% a year, and taking it saves $24,380 a year net."
+        answer: "Pentrova should take the discount: refusing it costs 27.9% a year, and taking it saves $24,380 a year net."
       },
       traps: [
         { wrong: "Trade credit is always free.", right: "It costs the discount given up when a supplier offers one for early payment." },
@@ -304,7 +304,7 @@
         { t: "Centralised treasury", d: "One department that manages the cash, borrowing and investing of every company in a group." }
       ],
       example: {
-        scenario: "Thurlow Logistics Co must keep at least $10,000 in its bank account. The variance of its daily net cash flows is $4,000,000 (a standard deviation of $2,000), each purchase or sale of securities costs $25, and interest is 0.02% a day.",
+        scenario: "Thurvexa Logistics Co must keep at least $10,000 in its bank account. The variance of its daily net cash flows is $4,000,000 (a standard deviation of $2,000), each purchase or sale of securities costs $25, and interest is 0.02% a day.",
         steps: [
           "Spread = 3 x (0.75 x 25 x 4,000,000 ÷ 0.0002)^⅓.",
           "0.75 x 25 x 4,000,000 = 75,000,000; ÷ 0.0002 = 375,000,000,000.",
@@ -312,7 +312,7 @@
           "Upper limit = $10,000 + $21,634 = $31,634.",
           "Return point = $10,000 + $21,634 ÷ 3 = $17,211."
         ],
-        answer: "Thurlow buys securities when cash reaches $31,634, bringing it back to $17,211, and sells them if cash falls to $10,000."
+        answer: "Thurvexa buys securities when cash reaches $31,634, bringing it back to $17,211, and sells them if cash falls to $10,000."
       },
       traps: [
         { wrong: "Use the standard deviation in the Miller-Orr formula.", right: "The formula uses the variance, the standard deviation squared." },
@@ -346,7 +346,7 @@
     },
     {
       id: "c2a-02", o: "c2a", type: "num", marks: 2, diff: 1,
-      stem: "Glenhart Co, a wholesaler, holds inventory for 48 days on average, collects from customers in 55 days and pays suppliers after 37 days. What is its cash operating cycle? Give your answer in days, to the nearest day.",
+      stem: "Glenzari Co, a wholesaler, holds inventory for 48 days on average, collects from customers in 55 days and pays suppliers after 37 days. What is its cash operating cycle? Give your answer in days, to the nearest day.",
       answer: { value: 66, dp: 0, unit: "days" },
       steps: [
         "Cycle = inventory days + receivables days - payables days.",
@@ -357,8 +357,8 @@
     },
     {
       id: "c2a-03", o: "c2a", type: "mc", marks: 2, diff: 2,
-      stem: "Hollinbrook Co is a manufacturer. Using the figures below and a 365-day year, what is its cash operating cycle?",
-      table: { caption: "Hollinbrook Co: figures for the year", head: ["Item", "$"], rows: [["Raw material purchases (all on credit)", "438,000"], ["Cost of sales", "876,000"], ["Revenue (all on credit)", "1,460,000"], ["Raw materials inventory", "54,000"], ["Work in progress", "48,000"], ["Finished goods", "72,000"], ["Trade receivables", "200,000"], ["Trade payables", "48,000"]] },
+      stem: "Hollivar Co is a manufacturer. Using the figures below and a 365-day year, what is its cash operating cycle?",
+      table: { caption: "Hollivar Co: figures for the year", head: ["Item", "$"], rows: [["Raw material purchases (all on credit)", "438,000"], ["Cost of sales", "876,000"], ["Revenue (all on credit)", "1,460,000"], ["Raw materials inventory", "54,000"], ["Work in progress", "48,000"], ["Finished goods", "72,000"], ["Trade receivables", "200,000"], ["Trade payables", "48,000"]] },
       options: ["85 days", "185 days", "138 days", "105 days"],
       answer: 3,
       wrong: { 0: "This leaves out work in progress (20 days).", 1: "This adds payables days (40) instead of deducting them.", 2: "This measures receivables against cost of sales instead of revenue, giving 83 days instead of 50." },
@@ -367,8 +367,8 @@
     },
     {
       id: "c2a-04", o: "c2a", type: "num", marks: 2, diff: 2,
-      stem: "Mardale Co, a distributor, has the figures below. Using a 365-day year and measuring payables against cost of sales, what is its cash operating cycle? Give your answer in days, to the nearest day.",
-      table: { caption: "Mardale Co: figures for the year", head: ["Item", "$"], rows: [["Revenue (all on credit)", "876,000"], ["Cost of sales", "657,000"], ["Inventory", "90,000"], ["Trade receivables", "120,000"], ["Trade payables", "81,000"]] },
+      stem: "Mardevo Co, a distributor, has the figures below. Using a 365-day year and measuring payables against cost of sales, what is its cash operating cycle? Give your answer in days, to the nearest day.",
+      table: { caption: "Mardevo Co: figures for the year", head: ["Item", "$"], rows: [["Revenue (all on credit)", "876,000"], ["Cost of sales", "657,000"], ["Inventory", "90,000"], ["Trade receivables", "120,000"], ["Trade payables", "81,000"]] },
       answer: { value: 55, dp: 0, unit: "days" },
       steps: [
         "Inventory days = $90,000 ÷ $657,000 x 365 = 50 days.",
@@ -381,7 +381,7 @@
     },
     {
       id: "c2a-05", o: "c2a", type: "mc", marks: 2, diff: 2,
-      stem: "Tresham Co's cash operating cycle is 70 days. Next year it expects receivables days to fall by 5, payables days to rise by 10 and inventory days to rise by 3. What will its cycle be?",
+      stem: "Treshavo Co's cash operating cycle is 70 days. Next year it expects receivables days to fall by 5, payables days to rise by 10 and inventory days to rise by 3. What will its cycle be?",
       options: ["78 days", "58 days", "55 days", "88 days"],
       answer: 1,
       wrong: { 0: "This treats longer payables days as lengthening the cycle.", 2: "This leaves out the rise in inventory days.", 3: "This adds every change, whatever its direction." },
@@ -428,7 +428,7 @@
     },
     {
       id: "c2a-09", o: "c2a", type: "mc", marks: 2, diff: 2,
-      stem: "Larchway Co runs discount food stores. It holds goods for 12 days, sells only for cash and pays suppliers after 40 days. What does this tell you?",
+      stem: "Larchesto Co runs discount food stores. It holds goods for 12 days, sells only for cash and pays suppliers after 40 days. What does this tell you?",
       options: [
         "It must borrow to finance 52 days of trade",
         "It is overtrading and short of cash",
@@ -437,7 +437,7 @@
       ],
       answer: 3,
       wrong: { 0: "Payables days are deducted, not added: 12 + 0 - 40 = -28 days.", 1: "Nothing here shows overtrading; supplier credit is normal for a cash retailer.", 2: "Paying sooner would lengthen, not shorten, the cycle." },
-      why: "Cycle = 12 inventory days + 0 receivables days - 40 payables days = -28 days: Larchway receives cash from customers 28 days before it pays suppliers.",
+      why: "Cycle = 12 inventory days + 0 receivables days - 40 payables days = -28 days: Larchesto receives cash from customers 28 days before it pays suppliers.",
       rev: []
     },
     {
@@ -451,7 +451,7 @@
     },
     {
       id: "c2a-11", o: "c2a", type: "mc", marks: 2, diff: 2,
-      stem: "Nettlecombe Co's cash operating cycle is 70 days. Its inventory days are 60 and its payables days are 45. What are its receivables days?",
+      stem: "Nettravo Co's cash operating cycle is 70 days. Its inventory days are 60 and its payables days are 45. What are its receivables days?",
       options: ["85 days", "55 days", "25 days", "175 days"],
       answer: 1,
       wrong: { 0: "This reverses the signs of inventory and payables days: 70 + 60 - 45.", 2: "This leaves out inventory days: 70 - 45.", 3: "This adds all three figures together." },
@@ -483,7 +483,7 @@
     },
     {
       id: "c2a-14", o: "c2a", type: "num", marks: 2, diff: 3,
-      stem: "Rainford Co's cost of sales is $1,095,000 and its credit sales are $1,642,500 a year. It holds inventory of $135,000, is owed $225,000 by customers and owes suppliers $105,000. Payables are measured against cost of sales. If it cuts receivables days by 10 days, what will its cash operating cycle be? Use a 365-day year and give your answer in days, to the nearest day.",
+      stem: "Rainzova Co's cost of sales is $1,095,000 and its credit sales are $1,642,500 a year. It holds inventory of $135,000, is owed $225,000 by customers and owes suppliers $105,000. Payables are measured against cost of sales. If it cuts receivables days by 10 days, what will its cash operating cycle be? Use a 365-day year and give your answer in days, to the nearest day.",
       answer: { value: 50, dp: 0, unit: "days" },
       steps: [
         "Inventory days = $135,000 ÷ $1,095,000 x 365 = 45 days.",
@@ -496,7 +496,7 @@
     },
     {
       id: "c2a-15", o: "c2a", type: "mc", marks: 2, diff: 3,
-      stem: "Ingrid, finance director of Coldharbour Co, plans to cut the cash operating cycle by taking 30 extra days to pay its suppliers, most of whom are small firms. Which is the main risk of her plan?",
+      stem: "Ingrid, finance director of Coldrivo Co, plans to cut the cash operating cycle by taking 30 extra days to pay its suppliers, most of whom are small firms. Which is the main risk of her plan?",
       options: [
         "Its inventory days will rise as a result",
         "Its receivables days will rise",
@@ -511,8 +511,8 @@
     // c2b: working capital ratios
     {
       id: "c2b-01", o: "c2b", type: "num", marks: 2, diff: 1,
-      stem: "Using the figures below, what is Tenterby Co's current ratio? Give your answer to two decimal places.",
-      table: { caption: "Tenterby Co: extracts", head: ["Item", "$"], rows: [["Inventory", "312,000"], ["Trade receivables", "405,000"], ["Cash", "18,000"], ["Trade payables", "286,000"], ["Bank overdraft", "104,000"], ["Tax payable", "30,000"]] },
+      stem: "Using the figures below, what is Tenzaro Co's current ratio? Give your answer to two decimal places.",
+      table: { caption: "Tenzaro Co: extracts", head: ["Item", "$"], rows: [["Inventory", "312,000"], ["Trade receivables", "405,000"], ["Cash", "18,000"], ["Trade payables", "286,000"], ["Bank overdraft", "104,000"], ["Tax payable", "30,000"]] },
       answer: { value: 1.75, dp: 2, unit: ":1" },
       steps: [
         "Current assets = $312,000 + $405,000 + $18,000 = $735,000.",
@@ -524,8 +524,8 @@
     },
     {
       id: "c2b-02", o: "c2b", type: "mc", marks: 2, diff: 2,
-      stem: "Using the figures below, what is Wexcombe Co's quick ratio, to two decimal places?",
-      table: { caption: "Wexcombe Co: extracts", head: ["Item", "$"], rows: [["Inventory", "260,000"], ["Trade receivables", "330,000"], ["Cash", "45,000"], ["Trade payables", "240,000"], ["Bank overdraft", "110,000"]] },
+      stem: "Using the figures below, what is Wexolva Co's quick ratio, to two decimal places?",
+      table: { caption: "Wexolva Co: extracts", head: ["Item", "$"], rows: [["Inventory", "260,000"], ["Trade receivables", "330,000"], ["Cash", "45,000"], ["Trade payables", "240,000"], ["Bank overdraft", "110,000"]] },
       options: ["1.81:1", "1.56:1", "0.94:1", "1.07:1"],
       answer: 3,
       wrong: { 0: "This is the current ratio: it keeps inventory in.", 1: "This leaves the overdraft out of current liabilities.", 2: "This leaves out cash as well as inventory." },
@@ -534,7 +534,7 @@
     },
     {
       id: "c2b-03", o: "c2b", type: "num", marks: 2, diff: 2,
-      stem: "Ambleside Traders Co has revenue of $5,475,000, of which 80% is on credit. Its trade receivables are $648,000. What is its receivables collection period? Use a 365-day year and give your answer in days, to one decimal place.",
+      stem: "Ambrexa Traders Co has revenue of $5,475,000, of which 80% is on credit. Its trade receivables are $648,000. What is its receivables collection period? Use a 365-day year and give your answer in days, to one decimal place.",
       answer: { value: 54, dp: 1, unit: "days" },
       steps: [
         "Credit sales = $5,475,000 x 80% = $4,380,000.",
@@ -545,7 +545,7 @@
     },
     {
       id: "c2b-04", o: "c2b", type: "mc", marks: 2, diff: 2,
-      stem: "Corringham Co has revenue of $2,190,000, cost of sales of $1,642,500 and credit purchases of $1,460,000. Its trade payables are $180,000. What is its payables payment period, using a 365-day year?",
+      stem: "Corvanti Co has revenue of $2,190,000, cost of sales of $1,642,500 and credit purchases of $1,460,000. Its trade payables are $180,000. What is its payables payment period, using a 365-day year?",
       options: ["40 days", "45 days", "30 days", "8.1 days"],
       answer: 1,
       wrong: { 0: "This uses cost of sales; purchases are given, and they are what payables arise from.", 2: "This uses revenue, which is at selling price, not the cost of goods bought.", 3: "This divides purchases by payables, giving a turnover in times, not a period in days." },
@@ -554,7 +554,7 @@
     },
     {
       id: "c2b-05", o: "c2b", type: "num", marks: 2, diff: 2,
-      stem: "Selwick Co's cost of sales for the year was $2,880,000. Inventory was $340,000 at the start of the year and $380,000 at the end. What was its inventory turnover, based on average inventory? Give your answer in times a year, to one decimal place.",
+      stem: "Selwavo Co's cost of sales for the year was $2,880,000. Inventory was $340,000 at the start of the year and $380,000 at the end. What was its inventory turnover, based on average inventory? Give your answer in times a year, to one decimal place.",
       answer: { value: 8, dp: 1, unit: "times" },
       steps: [
         "Average inventory = ($340,000 + $380,000) ÷ 2 = $360,000.",
@@ -565,7 +565,7 @@
     },
     {
       id: "c2b-06", o: "c2b", type: "num", marks: 2, diff: 2,
-      stem: "Hemsby Co has revenue of $4,500,000, current assets of $1,150,000 and current liabilities of $790,000. What is its ratio of sales revenue to net working capital? Give your answer in times, to one decimal place.",
+      stem: "Hemvoria Co has revenue of $4,500,000, current assets of $1,150,000 and current liabilities of $790,000. What is its ratio of sales revenue to net working capital? Give your answer in times, to one decimal place.",
       answer: { value: 12.5, dp: 1, unit: "times" },
       steps: [
         "Net working capital = $1,150,000 - $790,000 = $360,000.",
@@ -576,7 +576,7 @@
     },
     {
       id: "c2b-07", o: "c2b", type: "mc", marks: 2, diff: 2,
-      stem: "Ottery Co's current ratio is 2.0:1, with current assets of $600,000 and current liabilities of $300,000. If it pays $100,000 of trade payables from its bank balance, what happens to its current ratio?",
+      stem: "Ottravia Co's current ratio is 2.0:1, with current assets of $600,000 and current liabilities of $300,000. If it pays $100,000 of trade payables from its bank balance, what happens to its current ratio?",
       options: [
         "It falls to 1.67:1",
         "It stays at 2.0:1",
@@ -627,7 +627,7 @@
     },
     {
       id: "c2b-11", o: "c2b", type: "mc", marks: 2, diff: 3,
-      stem: "Over two years Pennard Co's receivables collection period has risen from 42 to 61 days, while its credit terms stayed at 30 days and revenue was flat. Which is the most likely explanation?",
+      stem: "Over two years Pennaro Co's receivables collection period has risen from 42 to 61 days, while its credit terms stayed at 30 days and revenue was flat. Which is the most likely explanation?",
       options: [
         "Credit control has weakened or customers are in difficulty",
         "Customers are paying faster than the terms",
@@ -665,15 +665,15 @@
     },
     {
       id: "c2b-14", o: "c2b", type: "mc", marks: 2, diff: 3,
-      stem: "Kyle compares Fenmoor Co's ratios with the industry: current ratio 0.8:1 (industry 0.7:1), inventory days 9 (industry 11), receivables days 2 (industry 3) and payables days 38 (industry 35). Fenmoor is a grocery chain. What should Kyle conclude?",
+      stem: "Kyle compares Fenvara Co's ratios with the industry: current ratio 0.8:1 (industry 0.7:1), inventory days 9 (industry 11), receivables days 2 (industry 3) and payables days 38 (industry 35). Fenvara is a grocery chain. What should Kyle conclude?",
       options: [
-        "Fenmoor is in serious liquidity trouble",
-        "Fenmoor is over-capitalised",
+        "Fenvara is in serious liquidity trouble",
+        "Fenvara is over-capitalised",
         "Its ratios are in line with its industry",
-        "Fenmoor should give customers longer credit"
+        "Fenvara should give customers longer credit"
       ],
       answer: 2,
-      wrong: { 0: "A current ratio below 1 is normal for grocers, and Fenmoor's is above the industry's.", 1: "Its current assets are low, not excessive.", 3: "Grocers sell for cash; longer credit would only tie up cash." },
+      wrong: { 0: "A current ratio below 1 is normal for grocers, and Fenvara's is above the industry's.", 1: "Its current assets are low, not excessive.", 3: "Grocers sell for cash; longer credit would only tie up cash." },
       why: "Every ratio is close to or slightly better than the industry norm. Low current ratios are normal for cash retailers with fast-moving stock and supplier credit.",
       rev: []
     },
@@ -689,7 +689,7 @@
     // c2c: managing inventory
     {
       id: "c2c-01", o: "c2c", type: "num", marks: 2, diff: 1,
-      stem: "Ferncliffe Co uses 40,000 units of a component a year. Each order costs $50 to place and holding one unit for a year costs $1.60. What is the economic order quantity? Give your answer to the nearest unit.",
+      stem: "Fernolla Co uses 40,000 units of a component a year. Each order costs $50 to place and holding one unit for a year costs $1.60. What is the economic order quantity? Give your answer to the nearest unit.",
       answer: { value: 1581, dp: 0, unit: "units" },
       steps: [
         "EOQ = √(2 x Co x D ÷ Ch) = √(2 x 50 x 40,000 ÷ 1.60).",
@@ -700,32 +700,32 @@
     },
     {
       id: "c2c-02", o: "c2c", type: "num", marks: 2, diff: 2,
-      stem: "Dunmere Co needs 24,000 units a year. Each order costs $90 and holding a unit for a year costs $3. What is the total of its annual ordering and holding costs if it orders the economic order quantity each time? Give your answer to the nearest $.",
-      answer: { value: 3600, dp: 0, unit: "$" },
+      stem: "Dunvaro Co needs 50,000 units a year. Each order costs $100 and holding a unit for a year costs $2.50. What is the total of its annual ordering and holding costs if it orders the economic order quantity each time? Give your answer to the nearest $.",
+      answer: { value: 5000, dp: 0, unit: "$" },
       steps: [
-        "EOQ = √(2 x 90 x 24,000 ÷ 3) = √1,440,000 = 1,200 units.",
-        "Ordering cost = 24,000 ÷ 1,200 x $90 = 20 x $90 = $1,800.",
-        "Holding cost = 1,200 ÷ 2 x $3 = $1,800.",
-        "Total = $1,800 + $1,800 = $3,600."
+        "EOQ = √(2 x 100 x 50,000 ÷ 2.50) = √4,000,000 = 2,000 units.",
+        "Ordering cost = 50,000 ÷ 2,000 x $100 = 25 x $100 = $2,500.",
+        "Holding cost = 2,000 ÷ 2 x $2.50 = $2,500.",
+        "Total = $2,500 + $2,500 = $5,000."
       ],
       why: "At the EOQ the annual ordering and holding costs are equal; holding cost is charged on average inventory, half the order size.",
       rev: []
     },
     {
       id: "c2c-03", o: "c2c", type: "num", marks: 2, diff: 3,
-      stem: "Pitchford Co uses 24,000 units a year of a part priced at $20. Each order costs $90 and holding a unit for a year costs $3, whatever price is paid. Its economic order quantity is 1,200 units. The supplier offers a 2% discount on every unit if each order is for 3,000 units or more. By how much would Pitchford's total annual inventory cost fall if it ordered 3,000 units at a time instead of the EOQ? Give your answer to the nearest $.",
-      answer: { value: 7980, dp: 0, unit: "$" },
+      stem: "Pitchavo Co uses 50,000 units a year of a part priced at $8. Each order costs $100 and holding a unit for a year costs $2.50, whatever price is paid. Its economic order quantity is 2,000 units. The supplier offers a 1.5% discount on every unit if each order is for 5,000 units or more. By how much would Pitchavo's total annual inventory cost fall if it ordered 5,000 units at a time instead of the EOQ? Give your answer to the nearest $.",
+      answer: { value: 3750, dp: 0, unit: "$" },
       steps: [
-        "At 1,200: purchases 24,000 x $20 = $480,000; ordering 20 x $90 = $1,800; holding 600 x $3 = $1,800; total $483,600.",
-        "At 3,000: purchases $480,000 x 0.98 = $470,400; ordering 8 x $90 = $720; holding 1,500 x $3 = $4,500; total $475,620.",
-        "Fall in cost = $483,600 - $475,620 = $7,980."
+        "At 2,000: purchases 50,000 x $8 = $400,000; ordering 25 x $100 = $2,500; holding 1,000 x $2.50 = $2,500; total $405,000.",
+        "At 5,000: purchases $400,000 x 0.985 = $394,000; ordering 10 x $100 = $1,000; holding 2,500 x $2.50 = $6,250; total $401,250.",
+        "Fall in cost = $405,000 - $401,250 = $3,750."
       ],
-      why: "With a bulk discount, compare total cost including purchases at the EOQ and at the discount threshold: the $9,600 discount outweighs the $1,620 net rise in ordering and holding costs.",
+      why: "With a bulk discount, compare total cost including purchases at the EOQ and at the discount threshold: the $6,000 discount outweighs the $2,250 net rise in ordering and holding costs.",
       rev: []
     },
     {
       id: "c2c-04", o: "c2c", type: "num", marks: 2, diff: 1,
-      stem: "Wrenfield Co uses 150 units of a material a day. The supplier delivers 6 days after an order is placed, and Wrenfield keeps a buffer inventory of 300 units. At what level of inventory should it place an order? Give your answer to the nearest unit.",
+      stem: "Wrenzolo Co uses 150 units of a material a day. The supplier delivers 6 days after an order is placed, and Wrenzolo keeps a buffer inventory of 300 units. At what level of inventory should it place an order? Give your answer to the nearest unit.",
       answer: { value: 1200, dp: 0, unit: "units" },
       steps: [
         "Usage in the lead time = 150 x 6 = 900 units.",
@@ -802,7 +802,7 @@
     },
     {
       id: "c2c-10", o: "c2c", type: "mc", marks: 2, diff: 3,
-      stem: "Megan runs production at Ashgill Co, which makes garden furniture. Demand is highly seasonal, and its main timber supplier, overseas, often delivers late. The board wants to move to just-in-time purchasing to cut holding costs. What should Megan advise?",
+      stem: "Megan runs production at Asquelin Co, which makes garden furniture. Demand is highly seasonal, and its main timber supplier, overseas, often delivers late. The board wants to move to just-in-time purchasing to cut holding costs. What should Megan advise?",
       options: [
         "Adopt JIT at once, since holding costs will fall",
         "Adopt JIT and hold no buffer, to save the most",
@@ -830,7 +830,7 @@
     },
     {
       id: "c2c-12", o: "c2c", type: "mc", marks: 2, diff: 3,
-      stem: "Bradwell Co buys 10,000 units a year at $25 each. Each order costs $32 and holding cost is 16% of the purchase price per unit a year, so its EOQ is 400 units. The supplier offers 1% off every unit on orders of 1,000 or more. What is the effect on Bradwell's total annual inventory cost of ordering 1,000 units at a time instead of 400?",
+      stem: "Bradovia Co buys 10,000 units a year at $25 each. Each order costs $32 and holding cost is 16% of the purchase price per unit a year, so its EOQ is 400 units. The supplier offers 1% off every unit on orders of 1,000 or more. What is the effect on Bradovia's total annual inventory cost of ordering 1,000 units at a time instead of 400?",
       options: [
         "A fall of $2,500",
         "A rise of $700",
@@ -853,7 +853,7 @@
     },
     {
       id: "c2c-14", o: "c2c", type: "num", marks: 2, diff: 2,
-      stem: "Kilverton Co buys 18,000 units a year of an item priced at $15. Each order costs $100. Holding a unit for a year costs $0.50 for storage plus finance at 10% a year on its purchase price. What is the economic order quantity? Give your answer to the nearest unit.",
+      stem: "Kilvexa Co buys 18,000 units a year of an item priced at $15. Each order costs $100. Holding a unit for a year costs $0.50 for storage plus finance at 10% a year on its purchase price. What is the economic order quantity? Give your answer to the nearest unit.",
       answer: { value: 1342, dp: 0, unit: "units" },
       steps: [
         "Holding cost per unit = $0.50 + 10% x $15 = $2.00.",
@@ -879,7 +879,7 @@
     // c2d: managing receivables
     {
       id: "c2d-01", o: "c2d", type: "num", marks: 2, diff: 2,
-      stem: "Halsworth Co allows customers 40 days to pay but offers a 2% discount for payment within 10 days. What is the annual cost of the discount to Halsworth, on a compound basis? Use a 365-day year and give your answer as a percentage to one decimal place.",
+      stem: "Halsorra Co allows customers 40 days to pay but offers a 2% discount for payment within 10 days. What is the annual cost of the discount to Halsorra, on a compound basis? Use a 365-day year and give your answer as a percentage to one decimal place.",
       answer: { value: 27.9, dp: 1, unit: "%" },
       steps: [
         "Days saved t = 40 - 10 = 30.",
@@ -891,7 +891,7 @@
     },
     {
       id: "c2d-02", o: "c2d", type: "mc", marks: 2, diff: 2,
-      stem: "Raveley Co's customers normally pay in 40 days. It is considering a 1.5% discount for payment within 10 days. What is the annual cost of the discount, on a compound basis, using a 365-day year?",
+      stem: "Rovelza Co's customers normally pay in 40 days. It is considering a 1.5% discount for payment within 10 days. What is the annual cost of the discount, on a compound basis, using a 365-day year?",
       options: ["18.5%", "20.2%", "14.8%", "19.9%"],
       answer: 1,
       wrong: { 0: "This is the simple-interest cost, 1.5 ÷ 98.5 x 365 ÷ 30, without compounding.", 2: "This uses the full 40 days instead of the 30 days saved.", 3: "This compounds 1.5% without dividing by the $98.50 actually paid: 1.015^(365 ÷ 30) - 1." },
@@ -900,7 +900,7 @@
     },
     {
       id: "c2d-03", o: "c2d", type: "num", marks: 2, diff: 2,
-      stem: "Bellingham Co has annual credit sales of $7,300,000. Its customers take 60 days to pay. Tighter credit control would cut this to 45 days with no loss of sales. Receivables are financed by an overdraft at 8% a year. How much finance cost would Bellingham save each year? Use a 365-day year and give your answer to the nearest $.",
+      stem: "Bellonzi Co has annual credit sales of $7,300,000. Its customers take 60 days to pay. Tighter credit control would cut this to 45 days with no loss of sales. Receivables are financed by an overdraft at 8% a year. How much finance cost would Bellonzi save each year? Use a 365-day year and give your answer to the nearest $.",
       answer: { value: 24000, dp: 0, unit: "$" },
       steps: [
         "Receivables at 60 days = $7,300,000 x 60 ÷ 365 = $1,200,000.",
@@ -912,21 +912,21 @@
     },
     {
       id: "c2d-04", o: "c2d", type: "mc", marks: 2, diff: 3,
-      stem: "Tilsworth Co has credit sales of $4,380,000 a year and customers pay in 60 days. It plans a 1.5% discount for payment within 15 days and expects customers with 40% of sales to take it; the rest will still pay in 60 days. The overdraft costs 9% a year. What is the net annual effect of the discount?",
+      stem: "Tilvarno Co has credit sales of $5,840,000 a year and customers pay in 60 days. It plans a 2% discount for payment within 10 days and expects customers with half of its sales to take it; the rest will still pay in 60 days. The overdraft costs 10% a year. What is the net annual effect of the discount?",
       options: [
-        "A net benefit of $19,440",
-        "A net cost of $46,260",
-        "A net cost of $26,280",
-        "A net cost of $6,840"
+        "A net benefit of $40,000",
+        "A net cost of $76,800",
+        "A net cost of $58,400",
+        "A net cost of $18,400"
       ],
       answer: 3,
-      wrong: { 0: "This counts the finance saving but leaves out the cost of the discount.", 1: "This charges the discount on all sales, not only the 40% that take it.", 2: "This counts the discount cost but leaves out the finance saving." },
-      why: "Receivables fall from $720,000 (60 days) to $4,380,000 x (0.4 x 15 + 0.6 x 60) ÷ 365 = $504,000, saving $216,000 x 9% = $19,440. The discount costs $4,380,000 x 40% x 1.5% = $26,280. Net cost $6,840.",
+      wrong: { 0: "This counts the finance saving but leaves out the cost of the discount.", 1: "This charges the discount on all sales, not only the half that take it.", 2: "This counts the discount cost but leaves out the finance saving." },
+      why: "Receivables fall from $960,000 (60 days) to $5,840,000 x (0.5 x 10 + 0.5 x 60) ÷ 365 = $560,000, saving $400,000 x 10% = $40,000. The discount costs $5,840,000 x 50% x 2% = $58,400. Net cost $18,400.",
       rev: []
     },
     {
       id: "c2d-05", o: "c2d", type: "num", marks: 2, diff: 3,
-      stem: "Stonebury Co has credit sales of $6,570,000 a year and customers take 75 days to pay. A factor offers a non-recourse service for a fee of 1.75% of credit sales. It would cut the collection period to 45 days, save $40,000 a year of administration and remove bad debts, now 0.8% of credit sales. Receivables are financed at 8% a year. What is the net annual benefit of factoring? Use a 365-day year and give your answer to the nearest $.",
+      stem: "Stonavex Co has credit sales of $6,570,000 a year and customers take 75 days to pay. A factor offers a non-recourse service for a fee of 1.75% of credit sales. It would cut the collection period to 45 days, save $40,000 a year of administration and remove bad debts, now 0.8% of credit sales. Receivables are financed at 8% a year. What is the net annual benefit of factoring? Use a 365-day year and give your answer to the nearest $.",
       answer: { value: 20785, dp: 0, unit: "$" },
       steps: [
         "Receivables fall from $6,570,000 x 75 ÷ 365 = $1,350,000 to $6,570,000 x 45 ÷ 365 = $810,000.",
@@ -954,7 +954,7 @@
     },
     {
       id: "c2d-07", o: "c2d", type: "mc", marks: 2, diff: 2,
-      stem: "Petra, finance director of Cromwick Co, wants cash in advance on her invoices but does not want customers to know that a finance company is involved. Which service suits her best?",
+      stem: "Petra, finance director of Cromvella Co, wants cash in advance on her invoices but does not want customers to know that a finance company is involved. Which service suits her best?",
       options: [
         "Non-recourse factoring",
         "Factoring with recourse",
@@ -1015,7 +1015,7 @@
     },
     {
       id: "c2d-12", o: "c2d", type: "num", marks: 2, diff: 3,
-      stem: "Ellerby Co could win extra annual sales of $500,000 by offering credit to a riskier group of customers. Contribution is 30% of sales. These customers would take 73 days to pay, and 6% of their sales would become bad debts. Ellerby finances receivables at 10% a year on their invoice value. What is the net annual benefit of extending credit to them? Use a 365-day year and give your answer to the nearest $.",
+      stem: "Ellavont Co could win extra annual sales of $500,000 by offering credit to a riskier group of customers. Contribution is 30% of sales. These customers would take 73 days to pay, and 6% of their sales would become bad debts. Ellavont finances receivables at 10% a year on their invoice value. What is the net annual benefit of extending credit to them? Use a 365-day year and give your answer to the nearest $.",
       answer: { value: 110000, dp: 0, unit: "$" },
       steps: [
         "Extra contribution = $500,000 x 30% = $150,000.",
@@ -1028,7 +1028,7 @@
     },
     {
       id: "c2d-13", o: "c2d", type: "mc", marks: 2, diff: 2,
-      stem: "Callum is credit controller at Dorrington Co. Several large customers are now 90 days overdue on 30-day terms. Which step should normally come first?",
+      stem: "Callum is credit controller at Dorvanex Co. Several large customers are now 90 days overdue on 30-day terms. Which step should normally come first?",
       options: [
         "Sell the debts to a debt collection agency",
         "Start legal action against each customer",
@@ -1066,7 +1066,7 @@
     // c2e: managing payables
     {
       id: "c2e-01", o: "c2e", type: "num", marks: 2, diff: 2,
-      stem: "A supplier to Marwood Co allows 60 days' credit but offers a 1.5% discount for payment within 10 days. What is the annual cost to Marwood of not taking the discount, on a compound basis? Use a 365-day year and give your answer as a percentage to one decimal place.",
+      stem: "A supplier to Marvenzo Co allows 60 days' credit but offers a 1.5% discount for payment within 10 days. What is the annual cost to Marvenzo of not taking the discount, on a compound basis? Use a 365-day year and give your answer as a percentage to one decimal place.",
       answer: { value: 11.7, dp: 1, unit: "%" },
       steps: [
         "Extra days of credit gained by refusing = 60 - 10 = 50.",
@@ -1078,7 +1078,7 @@
     },
     {
       id: "c2e-02", o: "c2e", type: "mc", marks: 2, diff: 2,
-      stem: "A supplier offers Lymbridge Co a 2.5% discount for payment within 20 days instead of the usual 60 days. Lymbridge's overdraft costs 12% a year and has room to spare. What should Lymbridge do?",
+      stem: "A supplier offers Lymbrava Co a 2.5% discount for payment within 20 days instead of the usual 60 days. Lymbrava's overdraft costs 12% a year and has room to spare. What should Lymbrava do?",
       options: [
         "Refuse the discount: the overdraft costs 12%",
         "Take the discount: refusing costs about 26% a year",
@@ -1087,19 +1087,19 @@
       ],
       answer: 1,
       wrong: { 0: "Borrowing at 12% to pay early is cheaper than the 26% a year implied by refusing.", 2: "2.5% for 40 days is far more than 2.5% a year once annualised.", 3: "Borrowing on the overdraft to pay early still pays, since 12% is below 26%." },
-      why: "Cost of refusing = (1 + 2.5 ÷ 97.5)^(365 ÷ 40) - 1 = 26.0%. That is more than the 12% overdraft, so Lymbridge should borrow and take the discount.",
+      why: "Cost of refusing = (1 + 2.5 ÷ 97.5)^(365 ÷ 40) - 1 = 26.0%. That is more than the 12% overdraft, so Lymbrava should borrow and take the discount.",
       rev: []
     },
     {
       id: "c2e-03", o: "c2e", type: "num", marks: 2, diff: 3,
-      stem: "Southwold Co buys goods of $1,825,000 a year and pays at 45 days. Its supplier offers 2% off for payment within 15 days. Taking the discount would be financed by the overdraft at 8% a year. Measuring payables on the amounts actually paid and using a 365-day year, what is the net annual benefit of taking the discount? Give your answer to the nearest $.",
-      answer: { value: 24380, dp: 0, unit: "$" },
+      stem: "Sudrovia Co buys goods of $2,920,000 a year and pays at 50 days. Its supplier offers 1.5% off for payment within 20 days. Taking the discount would be financed by the overdraft at 7% a year. Measuring payables on the amounts actually paid and using a 365-day year, what is the net annual benefit of taking the discount? Give your answer to the nearest $.",
+      answer: { value: 26832, dp: 0, unit: "$" },
       steps: [
-        "Discount = $1,825,000 x 2% = $36,500.",
-        "Payables now = $1,825,000 x 45 ÷ 365 = $225,000.",
-        "Payables after = $1,788,500 x 15 ÷ 365 = $73,500.",
-        "Extra overdraft interest = ($225,000 - $73,500) x 8% = $12,120.",
-        "Net benefit = $36,500 - $12,120 = $24,380."
+        "Discount = $2,920,000 x 1.5% = $43,800.",
+        "Payables now = $2,920,000 x 50 ÷ 365 = $400,000.",
+        "Payables after = $2,876,200 x 20 ÷ 365 = $157,600.",
+        "Extra overdraft interest = ($400,000 - $157,600) x 7% = $16,968.",
+        "Net benefit = $43,800 - $16,968 = $26,832."
       ],
       why: "The benefit of an early payment discount is the discount itself; the cost is interest on the extra cash needed to pay sooner.",
       rev: []
@@ -1135,7 +1135,7 @@
     },
     {
       id: "c2e-06", o: "c2e", type: "num", marks: 2, diff: 3,
-      stem: "Hexworth Co buys 60,000 units a year at $10 each, ordering 5,000 units every month. The supplier offers 1% off every unit for orders of 15,000 units. Each order costs $200 and holding a unit for a year costs $0.80. By how much would Hexworth's total annual cost of buying and holding the units fall if it ordered 15,000 units at a time? Give your answer to the nearest $.",
+      stem: "Hexavant Co buys 60,000 units a year at $10 each, ordering 5,000 units every month. The supplier offers 1% off every unit for orders of 15,000 units. Each order costs $200 and holding a unit for a year costs $0.80. By how much would Hexavant's total annual cost of buying and holding the units fall if it ordered 15,000 units at a time? Give your answer to the nearest $.",
       answer: { value: 3600, dp: 0, unit: "$" },
       steps: [
         "Now: purchases $600,000 + ordering 12 x $200 = $2,400 + holding 2,500 x $0.80 = $2,000; total $604,400.",
@@ -1147,12 +1147,12 @@
     },
     {
       id: "c2e-07", o: "c2e", type: "match", marks: 2, diff: 2,
-      stem: "Atherby Co must pay a supplier in a foreign currency in three months. Match each action with what it does.",
+      stem: "Atrevo Co must pay a supplier in a foreign currency in three months. Match each action with what it does.",
       rows: [
         "Agreeing now a rate at which to buy the currency in three months",
         "Paying the supplier now, before the currency rises",
         "Using the company's own receipts in that currency to pay",
-        "Asking the supplier to invoice in Atherby's own currency"
+        "Asking the supplier to invoice in Atrevo's own currency"
       ],
       cols: ["Forward contract", "Leading", "Matching", "Invoicing in home currency"],
       answer: [0, 1, 2, 3],
@@ -1184,7 +1184,7 @@
     },
     {
       id: "c2e-10", o: "c2e", type: "num", marks: 2, diff: 2,
-      stem: "Burtonmere Co buys goods on credit of $2,190,000 a year and pays at 30 days. A new supplier agreement would let it pay at 45 days with no change in price. How much cash would this release? Use a 365-day year and give your answer to the nearest $.",
+      stem: "Burtanova Co buys goods on credit of $2,190,000 a year and pays at 30 days. A new supplier agreement would let it pay at 45 days with no change in price. How much cash would this release? Use a 365-day year and give your answer to the nearest $.",
       answer: { value: 90000, dp: 0, unit: "$" },
       steps: [
         "Payables at 30 days = $2,190,000 x 30 ÷ 365 = $180,000.",
@@ -1196,7 +1196,7 @@
     },
     {
       id: "c2e-11", o: "c2e", type: "mc", marks: 2, diff: 3,
-      stem: "Rosalind, treasurer of Cheddon Co, must pay a foreign supplier in its currency in 90 days. She expects that currency to strengthen sharply against her own. With no hedge in place, what is the best timing of the payment?",
+      stem: "Rosalind, treasurer of Chedrava Co, must pay a foreign supplier in its currency in 90 days. She expects that currency to strengthen sharply against her own. With no hedge in place, what is the best timing of the payment?",
       options: [
         "Pay as late as the terms allow, to lag",
         "Pay now, to lead",
@@ -1224,7 +1224,7 @@
     },
     {
       id: "c2e-13", o: "c2e", type: "mc", marks: 2, diff: 2,
-      stem: "Grantley Co pays its suppliers in 30 days. A supplier offers 1% off for payment within 10 days. Grantley's overdraft costs 9% a year. Which statement is correct?",
+      stem: "Grantova Co pays its suppliers in 30 days. A supplier offers 1% off for payment within 10 days. Grantova's overdraft costs 9% a year. Which statement is correct?",
       options: [
         "Refusing costs about 1% a year, so keep the 30 days' credit",
         "Refusing costs about 20% a year, so take the discount",
@@ -1233,7 +1233,7 @@
       ],
       answer: 1,
       wrong: { 0: "1% for 20 days is far more than 1% a year once annualised.", 2: "The cost is right, but borrowing at 9% to pay early is cheaper than effectively paying 20% for the credit.", 3: "This uses the full 30 days instead of the 20 days of credit gained by refusing." },
-      why: "Cost of refusing = (1 + 1 ÷ 99)^(365 ÷ 20) - 1 = 20.1% a year, well above the 9% overdraft, so Grantley should borrow and take the discount.",
+      why: "Cost of refusing = (1 + 1 ÷ 99)^(365 ÷ 20) - 1 = 20.1% a year, well above the 9% overdraft, so Grantova should borrow and take the discount.",
       rev: []
     },
     {
@@ -1253,7 +1253,7 @@
     // c2f: managing cash
     {
       id: "c2f-01", o: "c2f", type: "num", marks: 2, diff: 2,
-      stem: "Dorsington Co wants to manage its cash with the Miller-Orr model. Each purchase or sale of securities costs $50, the variance of its daily net cash flows is $9,000,000 and interest is 0.03% a day. What is the spread between the upper and lower limits? Give your answer to the nearest $.",
+      stem: "Dorsentia Co wants to manage its cash with the Miller-Orr model. Each purchase or sale of securities costs $50, the variance of its daily net cash flows is $9,000,000 and interest is 0.03% a day. What is the spread between the upper and lower limits? Give your answer to the nearest $.",
       answer: { value: 31201, dp: 0, unit: "$" },
       steps: [
         "Spread = 3 x (¾ x transaction cost x variance ÷ interest rate)^⅓.",
@@ -1265,7 +1265,7 @@
     },
     {
       id: "c2f-02", o: "c2f", type: "mc", marks: 2, diff: 3,
-      stem: "Hamblecote Co sets a minimum cash balance of $8,000. Each securities transaction costs $30, the standard deviation of daily net cash flows is $4,000 and interest is 0.025% a day. Using the Miller-Orr model, what is the return point?",
+      stem: "Hamblexo Co sets a minimum cash balance of $8,000. Each securities transaction costs $30, the standard deviation of daily net cash flows is $4,000 and interest is 0.025% a day. Using the Miller-Orr model, what is the return point?",
       options: ["$24,939", "$19,292", "$41,877", "$11,292"],
       answer: 1,
       wrong: { 0: "This puts the return point halfway up the spread instead of a third of the way.", 2: "This is the upper limit, $8,000 + the spread of $33,877.", 3: "This is a third of the spread without adding the lower limit." },
@@ -1274,7 +1274,7 @@
     },
     {
       id: "c2f-03", o: "c2f", type: "num", marks: 2, diff: 2,
-      stem: "Quarrendon Co needs $4,000,000 of cash a year, used evenly, and raises it by selling short-term investments. Each sale costs $50 and the investments earn 5% a year. Using the Baumol model, how much cash should it raise each time? Give your answer to the nearest $.",
+      stem: "Quarvelli Co needs $4,000,000 of cash a year, used evenly, and raises it by selling short-term investments. Each sale costs $50 and the investments earn 5% a year. Using the Baumol model, how much cash should it raise each time? Give your answer to the nearest $.",
       answer: { value: 89443, dp: 0, unit: "$" },
       steps: [
         "Amount = √(2 x cost per sale x annual cash needed ÷ interest rate).",
@@ -1285,7 +1285,7 @@
     },
     {
       id: "c2f-04", o: "c2f", type: "num", marks: 2, diff: 2,
-      stem: "Kemsley Co's sales were $100,000 in January, $120,000 in February and $150,000 in March. 20% of sales are for cash; of credit customers' payments, 50% of each month's sales is received in the following month, 28% two months after the sale, and 2% become bad debts. What are Kemsley's cash receipts from sales in March? Give your answer to the nearest $.",
+      stem: "Kemsora Co's sales were $100,000 in January, $120,000 in February and $150,000 in March. 20% of sales are for cash; of credit customers' payments, 50% of each month's sales is received in the following month, 28% two months after the sale, and 2% become bad debts. What are Kemsora's cash receipts from sales in March? Give your answer to the nearest $.",
       answer: { value: 118000, dp: 0, unit: "$" },
       steps: [
         "From March sales (cash) = 20% x $150,000 = $30,000.",
@@ -1349,7 +1349,7 @@
     },
     {
       id: "c2f-09", o: "c2f", type: "mc", marks: 2, diff: 2,
-      stem: "Nadia, treasurer of Fallowfield Co, has $2m of surplus cash that must be available to pay a tax bill in exactly three months. Which investment is most suitable?",
+      stem: "Nadia, treasurer of Falvetta Co, has $2m of surplus cash that must be available to pay a tax bill in exactly three months. Which investment is most suitable?",
       options: [
         "A three-month bank deposit or treasury bill",
         "Shares in a listed company",
@@ -1363,7 +1363,7 @@
     },
     {
       id: "c2f-10", o: "c2f", type: "mc", marks: 2, diff: 3,
-      stem: "Greywell Co starts April with $20,000 in the bank. In April it expects receipts of $118,000 and the following outgoings: purchases paid $70,000, wages $40,000, depreciation $8,000 and other overheads paid $22,000. What is the expected bank balance at the end of April?",
+      stem: "Greyvanti Co starts April with $20,000 in the bank. In April it expects receipts of $118,000 and the following outgoings: purchases paid $70,000, wages $40,000, depreciation $8,000 and other overheads paid $22,000. What is the expected bank balance at the end of April?",
       options: ["$(2,000)", "$14,000", "$6,000", "$(14,000)"],
       answer: 2,
       wrong: { 0: "This treats depreciation as a cash payment.", 1: "This adds depreciation back as if it were cash coming in.", 3: "This leaves out the opening balance." },
@@ -1372,7 +1372,7 @@
     },
     {
       id: "c2f-11", o: "c2f", type: "num", marks: 2, diff: 2,
-      stem: "Under the Miller-Orr model, Ruthwell Co has a lower limit of $5,000 and a spread of $18,000. Its cash balance has just reached the upper limit. How much should it spend on buying securities? Give your answer to the nearest $.",
+      stem: "Under the Miller-Orr model, Ruthvanto Co has a lower limit of $5,000 and a spread of $18,000. Its cash balance has just reached the upper limit. How much should it spend on buying securities? Give your answer to the nearest $.",
       answer: { value: 12000, dp: 0, unit: "$" },
       steps: [
         "Upper limit = $5,000 + $18,000 = $23,000.",
@@ -1421,7 +1421,7 @@
     },
     {
       id: "c2f-15", o: "c2f", type: "mc", marks: 2, diff: 3,
-      stem: "Oliver, finance manager of Pyrford Co, finds that the company keeps $3m in a current account paying no interest 'just in case', while its daily cash flows vary only a little. What should he recommend?",
+      stem: "Oliver, finance manager of Pyrvento Co, finds that the company keeps $3m in a current account paying no interest 'just in case', while its daily cash flows vary only a little. What should he recommend?",
       options: [
         "Keep the cash, since a larger buffer is always safer",
         "Invest the surplus short term, keeping a small buffer",
