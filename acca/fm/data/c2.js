@@ -511,8 +511,8 @@
     // c2b: working capital ratios
     {
       id: "c2b-01", o: "c2b", type: "num", marks: 2, diff: 1,
-      stem: "Using the figures below, what is Tenzaro Co's current ratio? Give your answer to two decimal places.",
-      table: { caption: "Tenzaro Co: extracts", head: ["Item", "$"], rows: [["Inventory", "312,000"], ["Trade receivables", "405,000"], ["Cash", "18,000"], ["Trade payables", "286,000"], ["Bank overdraft", "104,000"], ["Tax payable", "30,000"]] },
+      stem: "Using the figures below, what is Jorvessa Co's current ratio? Give your answer to two decimal places.",
+      table: { caption: "Jorvessa Co: extracts", head: ["Item", "$"], rows: [["Inventory", "312,000"], ["Trade receivables", "405,000"], ["Cash", "18,000"], ["Trade payables", "286,000"], ["Bank overdraft", "104,000"], ["Tax payable", "30,000"]] },
       answer: { value: 1.75, dp: 2, unit: ":1" },
       steps: [
         "Current assets = $312,000 + $405,000 + $18,000 = $735,000.",
@@ -618,16 +618,16 @@
         "Year-end balances may not be typical of the year",
         "Norms differ widely between industries",
         "Revenue may include cash sales as well as credit sales",
-        "The ratios are built from balance sheet figures"
+        "The ratios can be compared with those of earlier years"
       ],
       answer: 3,
       wrong: { 0: "Seasonal or window-dressed year-end balances can distort the ratios.", 1: "A ratio that is weak in one industry can be normal in another.", 2: "Mixing cash sales into revenue understates receivables days." },
-      why: "Using balance sheet figures is simply how the ratios are built; it is not in itself a limitation. The other three can make the ratios misleading.",
+      why: "Comparing with earlier years is a way of using the ratios well, not a reason for care. The other three can make the ratios misleading.",
       rev: []
     },
     {
       id: "c2b-11", o: "c2b", type: "mc", marks: 2, diff: 3,
-      stem: "Over two years Pennaro Co's receivables collection period has risen from 42 to 61 days, while its credit terms stayed at 30 days and revenue was flat. Which is the most likely explanation?",
+      stem: "Over two years Ostrevin Co's receivables collection period has risen from 42 to 61 days, while its credit terms stayed at 30 days and revenue was flat. Which is the most likely explanation?",
       options: [
         "Credit control has weakened or customers are in difficulty",
         "Customers are paying faster than the terms",
@@ -665,7 +665,7 @@
     },
     {
       id: "c2b-14", o: "c2b", type: "mc", marks: 2, diff: 3,
-      stem: "Kyle compares Fenvara Co's ratios with the industry: current ratio 0.8:1 (industry 0.7:1), inventory days 9 (industry 11), receivables days 2 (industry 3) and payables days 38 (industry 35). Fenvara is a grocery chain. What should Kyle conclude?",
+      stem: "Arjun compares Fenvara Co's ratios with the industry: current ratio 0.8:1 (industry 0.7:1), inventory days 9 (industry 11), receivables days 2 (industry 3) and payables days 38 (industry 35). Fenvara is a grocery chain. What should Arjun conclude?",
       options: [
         "Fenvara is in serious liquidity trouble",
         "Fenvara is over-capitalised",
@@ -713,14 +713,14 @@
     },
     {
       id: "c2c-03", o: "c2c", type: "num", marks: 2, diff: 3,
-      stem: "Pitchavo Co uses 50,000 units a year of a part priced at $8. Each order costs $100 and holding a unit for a year costs $2.50, whatever price is paid. Its economic order quantity is 2,000 units. The supplier offers a 1.5% discount on every unit if each order is for 5,000 units or more. By how much would Pitchavo's total annual inventory cost fall if it ordered 5,000 units at a time instead of the EOQ? Give your answer to the nearest $.",
-      answer: { value: 3750, dp: 0, unit: "$" },
+      stem: "Pitchavo Co uses 45,000 units a year of a part priced at $6. Each order costs $50 and holding a unit for a year costs $2.00, whatever price is paid. Its economic order quantity is 1,500 units. The supplier offers a 2% discount on every unit if each order is for 4,500 units or more. By how much would Pitchavo's total annual inventory cost fall if it ordered 4,500 units at a time instead of the EOQ? Give your answer to the nearest $.",
+      answer: { value: 3400, dp: 0, unit: "$" },
       steps: [
-        "At 2,000: purchases 50,000 x $8 = $400,000; ordering 25 x $100 = $2,500; holding 1,000 x $2.50 = $2,500; total $405,000.",
-        "At 5,000: purchases $400,000 x 0.985 = $394,000; ordering 10 x $100 = $1,000; holding 2,500 x $2.50 = $6,250; total $401,250.",
-        "Fall in cost = $405,000 - $401,250 = $3,750."
+        "At 1,500: purchases 45,000 x $6 = $270,000; ordering 30 x $50 = $1,500; holding 750 x $2.00 = $1,500; total $273,000.",
+        "At 4,500: purchases $270,000 x 0.98 = $264,600; ordering 10 x $50 = $500; holding 2,250 x $2.00 = $4,500; total $269,600.",
+        "Fall in cost = $273,000 - $269,600 = $3,400."
       ],
-      why: "With a bulk discount, compare total cost including purchases at the EOQ and at the discount threshold: the $6,000 discount outweighs the $2,250 net rise in ordering and holding costs.",
+      why: "With a bulk discount, compare total cost including purchases at the EOQ and at the discount threshold: the $5,400 discount outweighs the $2,000 net rise in ordering and holding costs.",
       rev: []
     },
     {
@@ -802,7 +802,7 @@
     },
     {
       id: "c2c-10", o: "c2c", type: "mc", marks: 2, diff: 3,
-      stem: "Megan runs production at Asquelin Co, which makes garden furniture. Demand is highly seasonal, and its main timber supplier, overseas, often delivers late. The board wants to move to just-in-time purchasing to cut holding costs. What should Megan advise?",
+      stem: "Folake runs production at Asquelin Co, which makes garden furniture. Demand is highly seasonal, and its main timber supplier, overseas, often delivers late. The board wants to move to just-in-time purchasing to cut holding costs. What should Folake advise?",
       options: [
         "Adopt JIT at once, since holding costs will fall",
         "Adopt JIT and hold no buffer, to save the most",
@@ -900,7 +900,7 @@
     },
     {
       id: "c2d-03", o: "c2d", type: "num", marks: 2, diff: 2,
-      stem: "Bellonzi Co has annual credit sales of $7,300,000. Its customers take 60 days to pay. Tighter credit control would cut this to 45 days with no loss of sales. Receivables are financed by an overdraft at 8% a year. How much finance cost would Bellonzi save each year? Use a 365-day year and give your answer to the nearest $.",
+      stem: "Qorvandel Co has annual credit sales of $7,300,000. Its customers take 60 days to pay. Tighter credit control would cut this to 45 days with no loss of sales. Receivables are financed by an overdraft at 8% a year. How much finance cost would Qorvandel save each year? Use a 365-day year and give your answer to the nearest $.",
       answer: { value: 24000, dp: 0, unit: "$" },
       steps: [
         "Receivables at 60 days = $7,300,000 x 60 ÷ 365 = $1,200,000.",
@@ -1028,7 +1028,7 @@
     },
     {
       id: "c2d-13", o: "c2d", type: "mc", marks: 2, diff: 2,
-      stem: "Callum is credit controller at Dorvanex Co. Several large customers are now 90 days overdue on 30-day terms. Which step should normally come first?",
+      stem: "Tomasz is credit controller at Dorvanex Co. Several large customers are now 90 days overdue on 30-day terms. Which step should normally come first?",
       options: [
         "Sell the debts to a debt collection agency",
         "Start legal action against each customer",
@@ -1092,7 +1092,7 @@
     },
     {
       id: "c2e-03", o: "c2e", type: "num", marks: 2, diff: 3,
-      stem: "Sudrovia Co buys goods of $2,920,000 a year and pays at 50 days. Its supplier offers 1.5% off for payment within 20 days. Taking the discount would be financed by the overdraft at 7% a year. Measuring payables on the amounts actually paid and using a 365-day year, what is the net annual benefit of taking the discount? Give your answer to the nearest $.",
+      stem: "Sudrovia Co buys goods of $2,920,000 a year and pays at 50 days. Its supplier offers 1.5% off for payment within 20 days. Taking the discount would be financed by the overdraft at 7% a year. Measure payables at the amount owed: now 50 days of the $2,920,000 paid at full price, and if the discount is taken 20 days of the discounted payments. Using a 365-day year, what is the net annual benefit of taking the discount? Give your answer to the nearest $.",
       answer: { value: 26832, dp: 0, unit: "$" },
       steps: [
         "Discount = $2,920,000 x 1.5% = $43,800.",
@@ -1147,12 +1147,12 @@
     },
     {
       id: "c2e-07", o: "c2e", type: "match", marks: 2, diff: 2,
-      stem: "Atrevo Co must pay a supplier in a foreign currency in three months. Match each action with what it does.",
+      stem: "Kuvalith Co must pay a supplier in a foreign currency in three months. Match each action with what it does.",
       rows: [
         "Agreeing now a rate at which to buy the currency in three months",
         "Paying the supplier now, before the currency rises",
         "Using the company's own receipts in that currency to pay",
-        "Asking the supplier to invoice in Atrevo's own currency"
+        "Asking the supplier to invoice in Kuvalith's own currency"
       ],
       cols: ["Forward contract", "Leading", "Matching", "Invoicing in home currency"],
       answer: [0, 1, 2, 3],
@@ -1196,7 +1196,7 @@
     },
     {
       id: "c2e-11", o: "c2e", type: "mc", marks: 2, diff: 3,
-      stem: "Rosalind, treasurer of Chedrava Co, must pay a foreign supplier in its currency in 90 days. She expects that currency to strengthen sharply against her own. With no hedge in place, what is the best timing of the payment?",
+      stem: "Yuki, treasurer of Chedrava Co, must pay a foreign supplier in its currency in 90 days. She expects that currency to strengthen sharply against her own. With no hedge in place, what is the best timing of the payment?",
       options: [
         "Pay as late as the terms allow, to lag",
         "Pay now, to lead",
@@ -1285,7 +1285,7 @@
     },
     {
       id: "c2f-04", o: "c2f", type: "num", marks: 2, diff: 2,
-      stem: "Kemsora Co's sales were $100,000 in January, $120,000 in February and $150,000 in March. 20% of sales are for cash; of credit customers' payments, 50% of each month's sales is received in the following month, 28% two months after the sale, and 2% become bad debts. What are Kemsora's cash receipts from sales in March? Give your answer to the nearest $.",
+      stem: "Kemsora Co's sales were $100,000 in January, $120,000 in February and $150,000 in March. 20% of each month's sales are for cash. Of each month's total sales, a further 50% is received in the following month and 28% two months after the sale; the remaining 2% become bad debts. What are Kemsora's cash receipts from sales in March? Give your answer to the nearest $.",
       answer: { value: 118000, dp: 0, unit: "$" },
       steps: [
         "From March sales (cash) = 20% x $150,000 = $30,000.",
@@ -1349,7 +1349,7 @@
     },
     {
       id: "c2f-09", o: "c2f", type: "mc", marks: 2, diff: 2,
-      stem: "Nadia, treasurer of Falvetta Co, has $2m of surplus cash that must be available to pay a tax bill in exactly three months. Which investment is most suitable?",
+      stem: "Nadia, treasurer of Zemplitra Co, has $2m of surplus cash that must be available to pay a tax bill in exactly three months. Which investment is most suitable?",
       options: [
         "A three-month bank deposit or treasury bill",
         "Shares in a listed company",
@@ -1421,7 +1421,7 @@
     },
     {
       id: "c2f-15", o: "c2f", type: "mc", marks: 2, diff: 3,
-      stem: "Oliver, finance manager of Pyrvento Co, finds that the company keeps $3m in a current account paying no interest 'just in case', while its daily cash flows vary only a little. What should he recommend?",
+      stem: "Diego, finance manager of Pyrvento Co, finds that the company keeps $3m in a current account paying no interest 'just in case', while its daily cash flows vary only a little. What should he recommend?",
       options: [
         "Keep the cash, since a larger buffer is always safer",
         "Invest the surplus short term, keeping a small buffer",
@@ -1437,7 +1437,7 @@
   mtq: [
     {
       id: "mtq-c2-01", area: "c", o: ["c2a", "c2b", "c2c"],
-      scenario: "Ravenqual Co distributes kitchen equipment to restaurants. Its finance director has prepared the figures below for a review of working capital. All sales are on credit, and payables are measured against cost of sales. Ravenqual's best-selling line, a commercial blender, has annual demand of 52,000 units; each order costs $160 to place and holding one blender for a year costs $2.60. At present Ravenqual orders 6,000 blenders at a time. The board is considering four changes: giving its largest customers 70 days' credit, agreeing 50 days' credit with suppliers, ordering blenders in the economic order quantity, and holding a larger buffer inventory. The sales director has also proposed tightening credit terms so that customers pay in 40 days instead of 50.",
+      scenario: "Ravenqual Co distributes kitchen equipment to restaurants. Its finance director has prepared the figures below for a review of working capital. All sales are on credit, and payables are measured against cost of sales. Ravenqual's best-selling line, a commercial blender, has annual demand of 52,000 units; each order costs $160 to place and holding one blender for a year costs $2.60. At present Ravenqual orders 6,000 blenders at a time. The board is considering four changes: giving its largest customers 70 days' credit, agreeing 50 days' credit with suppliers, ordering blenders in the economic order quantity, and holding a larger buffer inventory. The sales director has also proposed tightening credit control so that customers pay 10 days sooner than they do now.",
       table: { caption: "Ravenqual Co: figures for the year", head: ["Item", "$'000"], rows: [["Revenue", "7,300"], ["Cost of sales", "5,110"], ["Inventory", "700"], ["Trade receivables", "1,000"], ["Cash", "40"], ["Trade payables", "560"], ["Bank overdraft", "400"]] },
       items: [
         {
@@ -1484,12 +1484,12 @@
           ],
           cols: ["Lengthen", "Shorten"],
           answer: [0, 1, 1, 0],
-          why: "Longer customer credit and more buffer stock add days. Longer supplier credit takes days off. Ordering about 2,530 instead of 6,000 halves average inventory, cutting inventory days.",
+          why: "Longer customer credit and more buffer stock add days. Longer supplier credit takes days off. Ordering about 2,530 instead of 6,000 more than halves average inventory, cutting inventory days.",
           rev: []
         },
         {
           id: "mtq-c2-01-5", type: "mr", marks: 2, diff: 2,
-          stem: "Which TWO of the following would follow from the sales director's proposal, if customers paid in 40 days and sales were unchanged?",
+          stem: "Which TWO of the following would follow from the sales director's proposal, if customers paid 10 days sooner and sales were unchanged?",
           options: [
             "Receivables would fall by about $200,000",
             "Inventory days would fall by 10 days",
@@ -1663,12 +1663,12 @@
     },
     {
       id: "cr-c2-02", area: "c", o: ["c2c", "c2f"],
-      scenario: "Draventi Co distributes water filter cartridges to shops. It sells 100,000 cartridges a year, evenly through the year, and buys them from a single manufacturer at $12 each. Each order costs $150 to place and receive, and holding a cartridge in the warehouse for a year costs $1.20, whatever price is paid. The manufacturer has offered a discount on every cartridge in an order: 1% for orders of 10,000 or more and 1.5% for orders of 20,000 or more. Draventi's warehouse can hold up to 25,000 cartridges, and the manufacturer changes its filter design every two or three years, after which older cartridges are hard to sell. Draventi currently orders 4,000 cartridges at a time, a habit inherited from a previous warehouse manager, and the board is keen to cut costs after a difficult year. Shops order at short notice and expect delivery within two days, so running out of stock would lose sales to rival distributors. The operations director, Leona, has suggested moving instead to just-in-time deliveries; the manufacturer is 400 km away and has delivered late several times this year. Draventi's cash flows are irregular because shops pay at different times. The treasurer, Martin, wants to manage the bank balance with the Miller-Orr model. Draventi's bank requires a minimum balance of $30,000. Each purchase or sale of short-term securities costs $45, the standard deviation of daily net cash flows is $2,500, and short-term securities earn 0.025% a day. Over the past year the balance has ranged from just above the bank's minimum to more than $150,000. At present Martin keeps any surplus in the company's current account, which pays no interest, and moves money only when the balance looks too high or too low.",
-      table: { caption: "Draventi Co: data", head: ["Item", "Figure"], rows: [["Annual demand", "100,000 cartridges"], ["Price per cartridge", "$12"], ["Cost per order", "$150"], ["Holding cost per cartridge a year", "$1.20"], ["Discount for orders of 10,000 or more", "1%"], ["Discount for orders of 20,000 or more", "1.5%"], ["Minimum bank balance", "$30,000"], ["Cost per securities transaction", "$45"], ["Standard deviation of daily net cash flows", "$2,500"], ["Interest on short-term securities", "0.025% a day"]] },
+      scenario: "Yzmorant Co distributes water filter cartridges to shops. It sells 100,000 cartridges a year, evenly through the year, and buys them from a single manufacturer at $12 each. Each order costs $150 to place and receive, and holding a cartridge in the warehouse for a year costs $1.20, whatever price is paid. The manufacturer has offered a discount on every cartridge in an order: 1% for orders of 10,000 or more and 1.5% for orders of 20,000 or more. Yzmorant's warehouse can hold up to 25,000 cartridges, and the manufacturer changes its filter design every two or three years, after which older cartridges are hard to sell. Yzmorant currently orders 4,000 cartridges at a time, a habit inherited from a previous warehouse manager, and the board is keen to cut costs after a difficult year. Shops order at short notice and expect delivery within two days, so running out of stock would lose sales to rival distributors. The operations director, Amina, has suggested moving instead to just-in-time deliveries; the manufacturer is 400 km away and has delivered late several times this year. Yzmorant's cash flows are irregular because shops pay at different times. The treasurer, Martin, wants to manage the bank balance with the Miller-Orr model. Yzmorant's bank requires a minimum balance of $30,000. Each purchase or sale of short-term securities costs $45, the standard deviation of daily net cash flows is $2,500, and short-term securities earn 0.025% a day. Over the past year the balance has ranged from just above the bank's minimum to more than $150,000. At present Martin keeps any surplus in the company's current account, which pays no interest, and moves money only when the balance looks too high or too low.",
+      table: { caption: "Yzmorant Co: data", head: ["Item", "Figure"], rows: [["Annual demand", "100,000 cartridges"], ["Price per cartridge", "$12"], ["Cost per order", "$150"], ["Holding cost per cartridge a year", "$1.20"], ["Discount for orders of 10,000 or more", "1%"], ["Discount for orders of 20,000 or more", "1.5%"], ["Minimum bank balance", "$30,000"], ["Cost per securities transaction", "$45"], ["Standard deviation of daily net cash flows", "$2,500"], ["Interest on short-term securities", "0.025% a day"]] },
       items: [
         {
           id: "cr-c2-02-1", type: "fill", marks: 6, diff: 2, unit: "$",
-          stem: "Complete the following to find Draventi's best order quantity. Total annual cost means purchases plus ordering and holding costs.",
+          stem: "Complete the following to find Yzmorant's best order quantity. Total annual cost means purchases plus ordering and holding costs.",
           lines: [
             { t: "Economic order quantity (cartridges)", gap: { value: 5000, dp: 0 } },
             { t: "Total annual cost ordering the economic order quantity", gap: { value: 1206000, dp: 0 } },
@@ -1688,7 +1688,7 @@
         },
         {
           id: "cr-c2-02-2", type: "fill", marks: 4, diff: 2, unit: "$",
-          stem: "Using the Miller-Orr model, complete the following for Draventi's bank balance.",
+          stem: "Using the Miller-Orr model, complete the following for Yzmorant's bank balance.",
           lines: [
             { t: "Variance of daily net cash flows", gap: { value: 6250000, dp: 0 } },
             { t: "Spread between the upper and lower limits", gap: { value: 28348, dp: 0 } },
@@ -1706,22 +1706,22 @@
         },
         {
           id: "cr-c2-02-3", type: "write", marks: 5, diff: 2,
-          stem: "Discuss the matters Draventi should consider before ordering in larger quantities to earn the discount, and whether Leona's just-in-time proposal would suit it.",
+          stem: "Discuss the matters Yzmorant should consider before ordering in larger quantities to earn the discount, and whether Amina's just-in-time proposal would suit it.",
           guide: [
-            { p: "The EOQ model assumes constant demand, prices and costs and immediate delivery; Draventi's figures are estimates, so the cheapest quantity is only a guide.", m: 1 },
+            { p: "The EOQ model assumes constant demand, prices and costs and immediate delivery; Yzmorant's figures are estimates, so the cheapest quantity is only a guide.", m: 1 },
             { p: "The gain from the largest order over the 1% discount is small compared with total cost, so small errors in the holding cost could reverse the choice.", m: 1 },
             { p: "Larger orders raise average inventory and the risk of obsolescence: a design change every two or three years could leave unsold cartridges, a cost not in the $1.20 holding cost.", m: 1 },
             { p: "Storage: 20,000 cartridges fit the 25,000 capacity, but leave little room for buffer stock or growth.", m: 1 },
             { p: "More cash is tied up in inventory, which must be financed and puts pressure on liquidity.", m: 1 },
-            { p: "JIT needs reliable, nearby suppliers and steady demand; a supplier 400 km away with late deliveries makes stock-outs likely, so JIT does not suit Draventi now.", m: 1 },
+            { p: "JIT needs reliable, nearby suppliers and steady demand; a supplier 400 km away with late deliveries makes stock-outs likely, so JIT does not suit Yzmorant now.", m: 1 },
             { p: "JIT would also forgo the bulk discounts; it might be reconsidered if a closer or more reliable supplier were found.", m: 1 }
           ],
-          model: "The calculation suggests ordering 20,000 cartridges at a time, but the EOQ model behind it assumes demand, prices and costs are known and constant, so the answer is a guide. The gain from moving to 20,000 rather than 10,000 is small beside total costs of about $1.2m, and a modest error in the holding cost of $1.20 could reverse the ranking. Larger orders raise average inventory, and with a design change every two or three years Draventi risks being left with cartridges it cannot sell; that obsolescence cost is not in the holding cost. Orders of 20,000 fit the warehouse's 25,000 capacity, but leave little room for buffer stock or growth, and more cash is tied up in inventory, which must be financed. Draventi might therefore choose 10,000, accepting a slightly higher cost for lower risk, or order 20,000 only while the current design is expected to last. Leona's just-in-time proposal does not suit Draventi at present. JIT depends on reliable, nearby suppliers and steady demand; a single manufacturer 400 km away that has delivered late several times would cause stock-outs and lost sales. JIT would also give up the bulk discounts. It could be reconsidered if Draventi found a closer, more reliable supplier.",
+          model: "The calculation suggests ordering 20,000 cartridges at a time, but the EOQ model behind it assumes demand, prices and costs are known and constant, so the answer is a guide. The gain from moving to 20,000 rather than 10,000 is small beside total costs of about $1.2m, and a modest error in the holding cost of $1.20 could reverse the ranking. Larger orders raise average inventory, and with a design change every two or three years Yzmorant risks being left with cartridges it cannot sell; that obsolescence cost is not in the holding cost. Orders of 20,000 fit the warehouse's 25,000 capacity, but leave little room for buffer stock or growth, and more cash is tied up in inventory, which must be financed. Yzmorant might therefore choose 10,000, accepting a slightly higher cost for lower risk, or order 20,000 only while the current design is expected to last. Amina's just-in-time proposal does not suit Yzmorant at present. JIT depends on reliable, nearby suppliers and steady demand; a single manufacturer 400 km away that has delivered late several times would cause stock-outs and lost sales. JIT would also give up the bulk discounts. It could be reconsidered if Yzmorant found a closer, more reliable supplier.",
           rev: []
         },
         {
           id: "cr-c2-02-4", type: "write", marks: 5, diff: 2,
-          stem: "Explain how Martin would use the Miller-Orr model to manage Draventi's bank balance, and discuss the model's limitations and how the surplus cash could be invested.",
+          stem: "Explain how Martin would use the Miller-Orr model to manage Yzmorant's bank balance, and discuss the model's limitations and how the surplus cash could be invested.",
           guide: [
             { p: "When the balance rises to the upper limit, Martin buys securities to bring it back down to the return point.", m: 1 },
             { p: "When the balance falls to the lower limit set by the bank, he sells securities to bring it back up to the return point.", m: 1 },
@@ -1730,7 +1730,7 @@
             { p: "Limitation: transaction costs and interest rates may change, and the lower limit is set by management or the bank, not the model.", m: 1 },
             { p: "Surplus cash should go into safe, liquid short-term investments such as bank deposits, certificates of deposit or treasury bills, matched to when it may be needed.", m: 1 }
           ],
-          model: "Under the Miller-Orr model Martin sets the lower limit at the $30,000 the bank requires and calculates the spread from the cost of each transaction, the variance of daily cash flows and the daily interest rate. He lets the balance move freely between the limits. When it reaches the upper limit, he buys short-term securities to bring it back to the return point, a third of the spread above the lower limit; when it falls to the lower limit, he sells securities to restore the return point. This replaces his present judgement with a rule, keeps the number of transactions down and means surplus cash earns interest instead of sitting in a current account paying nothing. The model has limits. It assumes daily cash flows are random, with a stable and known variance; if Draventi's flows are seasonal or partly predictable, a cash budget would plan them better. The transaction cost and interest rate may change, and the lower limit comes from the bank, not from the model. The surplus should be invested where it is safe and can be turned into cash quickly, such as short-term bank deposits, certificates of deposit or treasury bills, with maturities matched to when Draventi may need the cash.",
+          model: "Under the Miller-Orr model Martin sets the lower limit at the $30,000 the bank requires and calculates the spread from the cost of each transaction, the variance of daily cash flows and the daily interest rate. He lets the balance move freely between the limits. When it reaches the upper limit, he buys short-term securities to bring it back to the return point, a third of the spread above the lower limit; when it falls to the lower limit, he sells securities to restore the return point. This replaces his present judgement with a rule, keeps the number of transactions down and means surplus cash earns interest instead of sitting in a current account paying nothing. The model has limits. It assumes daily cash flows are random, with a stable and known variance; if Yzmorant's flows are seasonal or partly predictable, a cash budget would plan them better. The transaction cost and interest rate may change, and the lower limit comes from the bank, not from the model. The surplus should be invested where it is safe and can be turned into cash quickly, such as short-term bank deposits, certificates of deposit or treasury bills, with maturities matched to when Yzmorant may need the cash.",
           rev: []
         }
       ],
