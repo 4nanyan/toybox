@@ -234,7 +234,7 @@
         3: "Staff numbers are inputs and are easy to count."
       },
       why: "Outcomes such as better health have no market price and no single number, so the body must rely on surrogate measures and qualitative judgement.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3a-02", o: "e3a", type: "mc", marks: 2, diff: 1,
@@ -247,7 +247,7 @@
         3: "'Absolute' describes a figure not expressed as a ratio, not a stand-in for an aim."
       },
       why: "A surrogate measure is a countable indicator linked to an aim that cannot itself be measured, used as its stand-in.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3a-03", o: "e3a", type: "mr", marks: 2, diff: 2,
@@ -266,7 +266,7 @@
         4: "Surrogate measures exist to track objectives; they do not replace them."
       },
       why: "What gets measured gets done: staff may hit the surrogate in ways that do not serve the aim, and unmeasured parts of the service lose attention.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3a-04", o: "e3a", type: "match", marks: 2, diff: 2,
@@ -280,7 +280,7 @@
       cols: ["Input", "Output", "Outcome"],
       answer: [1, 0, 2, 1],
       why: "Coaches' fees are resources used (input). Sessions run and attendance are activity delivered (outputs). Greater confidence a year later is the change the charity exists to bring about (outcome).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3a-05", o: "e3a", type: "mc", marks: 2, diff: 2,
@@ -298,7 +298,7 @@
         3: "A count of events is non-financial."
       },
       why: "Counting events shows activity, not whether residents' lives improved; an outcome measure, such as surveyed wellbeing or park use, would be closer to the aim.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3a-06", o: "e3a", type: "mc", marks: 2, diff: 2,
@@ -311,7 +311,7 @@
         3: "Both statements are true."
       },
       why: "Outputs are activity the body controls and records; outcomes depend also on outside factors and may take years to appear, which makes them harder to measure and attribute.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3a-07", o: "e3a", type: "mr", marks: 2, diff: 2,
@@ -330,7 +330,7 @@
         4: "Leaflets delivered are an output."
       },
       why: "Safer streets is about the effect on residents: actual crime levels and how safe people feel are outcome measures, the first counted, the second from a survey.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3a-08", o: "e3a", type: "mc", marks: 2, diff: 2,
@@ -348,7 +348,7 @@
         3: "Waiting time is not about the cost of inputs."
       },
       why: "This is gaming: the recorded figure improves while patients wait as long as before, so the measure no longer reflects the aim of timely care.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3a-09", o: "e3a", type: "match", marks: 2, diff: 1,
@@ -362,7 +362,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "Qualitative evidence complements counts, and many outcomes lag. Unmeasurable aims still matter and stay in the plan; a surrogate is only a stand-in and can diverge from the aim.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3a-10", o: "e3a", type: "mc", marks: 2, diff: 2,
@@ -380,7 +380,7 @@
         2: "Donations show fundraising, not the effect on users."
       },
       why: "Loneliness cannot be counted directly, so a basket of measures works best: outputs such as visits, plus a survey-based outcome measure tracked over time.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3a-11", o: "e3a", type: "mc", marks: 2, diff: 2,
@@ -398,7 +398,7 @@
         3: "Spending is an input and shows nothing about results."
       },
       why: "Many outcomes appear only after a long time lag, so interim measures such as people screened or changes in smoking help judge progress meanwhile.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3a-12", o: "e3a", type: "mr", marks: 2, diff: 1,
@@ -417,7 +417,7 @@
         3: "Leaving them out invites managers to neglect them."
       },
       why: "Several surrogates make gaming harder and cover more of the aim, and qualitative evidence captures quality that numbers miss.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3a-13", o: "e3a", type: "mc", marks: 2, diff: 2,
@@ -435,7 +435,7 @@
         2: "Time lags make it hard to judge results within a year."
       },
       why: "Inputs such as spending and staff are easy to record; the difficulty lies in measuring outcomes and quality, which are subjective, lagged and influenced by outside factors.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3a-14", o: "e3a", type: "mc", marks: 2, diff: 2,
@@ -453,7 +453,7 @@
         3: "Staff cost per visitor is an efficiency measure."
       },
       why: "School visits are an output linked to education, and teachers' feedback gives evidence of learning, so together they stand in for the aim better than money or input measures.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3a-15", o: "e3a", type: "mc", marks: 2, diff: 3,
@@ -466,7 +466,7 @@
         3: "Statement 1 is true: what gets measured gets done."
       },
       why: "Targets steer effort to what is counted, so unmeasured work suffers; but judging on inputs alone would ignore results entirely, so surrogates and qualitative evidence are still needed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3b-01", o: "e3b", type: "mc", marks: 2, diff: 1,
@@ -484,7 +484,7 @@
         2: "Their objectives are mainly non-financial, which is part of the difficulty."
       },
       why: "A company can judge trade-offs by their effect on profit; a public body has no common yardstick, so balancing objectives needs judgement and agreement.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3b-02", o: "e3b", type: "match", marks: 2, diff: 2,
@@ -498,7 +498,7 @@
       cols: ["Taxpayers", "Rural passengers", "Drivers", "Environmental groups"],
       answer: [2, 0, 3, 1],
       why: "Drivers want fair pay and shifts, taxpayers a low subsidy, environmental groups cleaner buses and rural passengers more frequent services: objectives that compete for one budget.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3b-03", o: "e3b", type: "mc", marks: 2, diff: 1,
@@ -516,7 +516,7 @@
         3: "Goal congruence concerns managers' aims matching the organisation's."
       },
       why: "Shorter waits usually need more assessors and so more spending; cutting spending pulls the other way. The council must decide how to balance the two.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3b-04", o: "e3b", type: "mc", marks: 2, diff: 1,
@@ -529,7 +529,7 @@
         2: "Optimising seeks the best possible result, not an acceptable one."
       },
       why: "Satisficing accepts 'good enough' on each objective, a common way for bodies with many competing aims to balance them.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3b-05", o: "e3b", type: "mr", marks: 2, diff: 2,
@@ -548,7 +548,7 @@
         3: "Constant change confuses staff and makes performance impossible to judge."
       },
       why: "Agreed priorities show how to trade objectives off, and a balanced set of targets stops managers chasing one objective at the expense of the rest.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3b-06", o: "e3b", type: "mc", marks: 2, diff: 2,
@@ -561,7 +561,7 @@
         3: "Both statements are true."
       },
       why: "Public priorities are political and shift with governments, and when objectives compete, the ones that are measured and published tend to win attention.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3b-07", o: "e3b", type: "mc", marks: 2, diff: 2,
@@ -579,7 +579,7 @@
         3: "Exam results remain the published measure."
       },
       why: "With competing objectives and one visible measure, effort flows to what is published; unmeasured or less visible objectives tend to be neglected.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3b-08", o: "e3b", type: "match", marks: 2, diff: 2,
@@ -593,7 +593,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 1, 0],
       why: "Donors and beneficiaries can differ. Public bodies have no profit objective to balance aims. Satisficing accepts an adequate level, not the best. Conflicting aims mean success on one can look like failure on another.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3b-09", o: "e3b", type: "mc", marks: 2, diff: 3,
@@ -611,7 +611,7 @@
         3: "Helping more people is not automatically better than helping a few a great deal."
       },
       why: "Without a common measure like profit, choosing between objectives that benefit different groups needs judgement, consultation and often political decisions.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3b-10", o: "e3b", type: "mc", marks: 2, diff: 2,
@@ -629,7 +629,7 @@
         2: "Reviewing targets together shows the trade-offs between them."
       },
       why: "Publishing one flattering measure hides the trade-offs, misleads stakeholders and encourages neglect of every other objective.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3b-11", o: "e3b", type: "mr", marks: 2, diff: 2,
@@ -648,7 +648,7 @@
         4: "This is a fact about businesses, not a clash between objectives."
       },
       why: "Visitor growth and business development can both harm the wildlife the authority must protect, so it must balance the three aims rather than maximise any one.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3b-12", o: "e3b", type: "mc", marks: 2, diff: 2,
@@ -666,7 +666,7 @@
         2: "The case shows a clash between aims, not agreement."
       },
       why: "Donors are key stakeholders and may restrict how gifts are used, which can pull against the trustees' view of where the charity does most good.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3b-13", o: "e3b", type: "mc", marks: 2, diff: 2,
@@ -679,7 +679,7 @@
         3: "Statement 2 is true: a balanced set of targets is a standard approach."
       },
       why: "A public body exists to deliver services, so no single financial aim captures its purpose; a balanced set of targets, reviewed together, shows the trade-offs.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3b-14", o: "e3b", type: "mc", marks: 2, diff: 1,
@@ -697,7 +697,7 @@
         3: "Measured objectives tend to attract effort."
       },
       why: "Many objectives make one simple measure impossible; performance must be judged on several measures together, which is the core difficulty.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3b-15", o: "e3b", type: "mc", marks: 2, diff: 2,
@@ -715,7 +715,7 @@
         3: "A surplus would reward the same cuts in maintenance."
       },
       why: "Judging on one objective led to the others being sacrificed; balanced targets covering every main objective make the trade-offs visible.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3c-01", o: "e3c", type: "num", marks: 2, diff: 1,
@@ -723,7 +723,7 @@
       answer: { value: 5400, dp: 0, unit: "$" },
       steps: ["Cost per pupil = $6,480,000 ÷ 1,200 = $5,400."],
       why: "A unit cost divides total cost by units of service; it can be compared with earlier years and similar schools, allowing for differences between them.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3c-02", o: "e3c", type: "num", marks: 2, diff: 1,
@@ -731,7 +731,7 @@
       answer: { value: 71.5, dp: 2, unit: "$" },
       steps: ["Cost per appointment = $1,573,000 ÷ 22,000 = $71.50."],
       why: "Cost per unit of output relates resources used to service delivered, a standard measure for public bodies that earn no profit.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3c-03", o: "e3c", type: "mc", marks: 2, diff: 2,
@@ -744,7 +744,7 @@
         3: "This is the change in the number of calls."
       },
       why: "Cost per call fell from $2,400,000 ÷ 160,000 = $15.00 to $2,520,000 ÷ 180,000 = $14.00: a fall of $1 ÷ $15 = 6.7%.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3c-04", o: "e3c", type: "num", marks: 2, diff: 1,
@@ -752,7 +752,7 @@
       answer: { value: 87.5, dp: 1, unit: "%" },
       steps: ["Share = $3,150,000 ÷ $3,600,000 x 100 = 87.5%."],
       why: "Donors and regulators often look at how much of a charity's spending reaches its cause rather than going on raising funds and running the organisation.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3c-05", o: "e3c", type: "mc", marks: 2, diff: 2,
@@ -770,7 +770,7 @@
         2: "League tables can rank any number of schools."
       },
       why: "Schools with very different intakes are compared as if alike, and staff may focus on what the table measures, such as entering pupils only for exams they will pass.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3c-06", o: "e3c", type: "match", marks: 2, diff: 1,
@@ -784,7 +784,7 @@
       cols: ["Input", "Output", "Outcome"],
       answer: [0, 2, 1, 0],
       why: "Supplies and nursing hours are resources used (inputs); operations carried out are the service delivered (output); walking unaided later is the effect on patients (outcome).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3c-07", o: "e3c", type: "num", marks: 2, diff: 2,
@@ -795,7 +795,7 @@
         "Average = 36,000 ÷ 4,000 = 9.0 minutes."
       ],
       why: "The overall average weights each area by its calls; a simple average of 7 and 15 (11 minutes) would overstate it. Reporting each area separately shows where performance is weaker.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3c-08", o: "e3c", type: "mr", marks: 2, diff: 2,
@@ -814,7 +814,7 @@
         4: "Profit can be calculated where there is revenue; it just says little about performance."
       },
       why: "With no profit objective and little or no charge for services, revenue does not reflect the value delivered, so profit or ROI says little about how well the body performs.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3c-09", o: "e3c", type: "mc", marks: 2, diff: 2,
@@ -832,7 +832,7 @@
         3: "Collection days do not affect the cost per tonne."
       },
       why: "Benchmarking must compare like with like: long rural routes raise the cost of collecting each tonne whatever the council's efficiency.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3c-10", o: "e3c", type: "num", marks: 2, diff: 2,
@@ -840,7 +840,7 @@
       answer: { value: 3750, dp: 0, unit: "$" },
       steps: ["Cost per trainee in work = $900,000 ÷ 240 = $3,750 (against $1,500 per trainee enrolled)."],
       why: "Dividing cost by successful outcomes, rather than by trainees enrolled, links spending to what the programme is for.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3c-11", o: "e3c", type: "mc", marks: 2, diff: 2,
@@ -853,7 +853,7 @@
         3: "Statement 1 is true: benchmarking shows better practice elsewhere."
       },
       why: "Benchmarking against similar bodies reveals scope to improve, but meeting targets is not proof of good service, as targets are partial and can be met in ways that harm it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3c-12", o: "e3c", type: "mc", marks: 2, diff: 1,
@@ -871,7 +871,7 @@
         3: "Computers are an input."
       },
       why: "Satisfaction surveys capture users' view of how well they were served, which counts of activity or resources cannot show.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3c-13", o: "e3c", type: "num", marks: 2, diff: 1,
@@ -879,7 +879,7 @@
       answer: { value: 3, dp: 1, unit: "per 1,000" },
       steps: ["Complaints per 1,000 users = 168 ÷ 56,000 x 1,000 = 3.0."],
       why: "Expressing complaints per 1,000 users allows a fair comparison over time and with services of different sizes.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3c-14", o: "e3c", type: "mc", marks: 2, diff: 1,
@@ -897,7 +897,7 @@
         3: "Occupancy shows how well capacity is used."
       },
       why: "The charity does not aim to earn a return on its assets, so ROCE says nothing about how well it helps homeless people.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3c-15", o: "e3c", type: "match", marks: 2, diff: 2,
@@ -911,7 +911,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "Lower unit cost may come from lower quality. Unit costs support comparison. Outcomes depend partly on outside factors. With no profit objective, non-financial indicators matter more in public bodies, not less.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3d-01", o: "e3d", type: "match", marks: 2, diff: 1,
@@ -924,7 +924,7 @@
       cols: ["Economy", "Efficiency", "Effectiveness"],
       answer: [2, 0, 1],
       why: "The price of salt concerns the cost of inputs (economy); kilometres per shift relate output to input (efficiency); fewer accidents show the objective being achieved (effectiveness).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3d-02", o: "e3d", type: "mc", marks: 2, diff: 1,
@@ -937,7 +937,7 @@
         2: "Equity concerns fairness in who receives services, not achieving objectives."
       },
       why: "Effectiveness compares what the service achieves with what it set out to achieve: its outcomes against its objectives.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3d-03", o: "e3d", type: "num", marks: 2, diff: 1,
@@ -945,7 +945,7 @@
       answer: { value: 85, dp: 0, unit: "$" },
       steps: ["Price per tonne = $204,000 ÷ 2,400 = $85, which is $5 above budget."],
       why: "The price paid for an input against budget or other buyers is an economy measure; paying more than planned for the same quality is poor economy.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3d-04", o: "e3d", type: "num", marks: 2, diff: 1,
@@ -953,7 +953,7 @@
       answer: { value: 84000, dp: 0, unit: "bins" },
       steps: ["Bins per crew = 1,512,000 ÷ 18 = 84,000."],
       why: "Output per unit of input, here bins per crew, is an efficiency measure.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3d-05", o: "e3d", type: "num", marks: 2, diff: 1,
@@ -961,7 +961,7 @@
       answer: { value: 65, dp: 1, unit: "%" },
       steps: ["Share = 416 ÷ 640 x 100 = 65.0%."],
       why: "Not reoffending is the result the programme aims for, so this is an effectiveness measure (a surrogate for rehabilitation).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3d-06", o: "e3d", type: "mc", marks: 2, diff: 2,
@@ -979,7 +979,7 @@
         3: "More accidents mean effectiveness has worsened."
       },
       why: "Cheaper inputs improve economy, but a lower-quality input that fails to meet the objective harms effectiveness: value for money needs all three Es.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3d-07", o: "e3d", type: "mr", marks: 2, diff: 2,
@@ -998,7 +998,7 @@
         4: "Spending against budget concerns economy and financial control."
       },
       why: "Efficiency relates outputs to inputs: patients treated per nurse, or its reverse, cost per patient treated.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3d-08", o: "e3d", type: "mc", marks: 2, diff: 1,
@@ -1016,7 +1016,7 @@
         2: "Breaking even is a financial result, not a measure of value delivered."
       },
       why: "Value for money is getting the best services from the resources available, judged by economy, efficiency and effectiveness together.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3d-09", o: "e3d", type: "num", marks: 2, diff: 2,
@@ -1028,7 +1028,7 @@
         "Fall = ($70.00 − $66.67) ÷ $70.00 x 100 = 4.8%."
       ],
       why: "Cost per inspection relates inputs to outputs, so its fall shows improved efficiency, although total spending rose.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3d-10", o: "e3d", type: "match", marks: 2, diff: 1,
@@ -1042,7 +1042,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "Economy concerns input costs and efficiency the ratio of output to input. Effectiveness is measured against objectives, and cheaper inputs can harm it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3d-11", o: "e3d", type: "mc", marks: 2, diff: 2,
@@ -1060,7 +1060,7 @@
         3: "Output per officer has risen, which is an improvement in efficiency."
       },
       why: "More arrests per officer is more output per unit of input; effectiveness has not visibly improved, as crime is unchanged.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3d-12", o: "e3d", type: "num", marks: 2, diff: 1,
@@ -1068,7 +1068,7 @@
       answer: { value: 10000, dp: 0, unit: "$" },
       steps: ["Saving = 50,000 x ($2.50 − $2.30) = 50,000 x $0.20 = $10,000."],
       why: "Buying inputs of the same quality for less is an improvement in economy.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3d-13", o: "e3d", type: "mc", marks: 2, diff: 2,
@@ -1081,7 +1081,7 @@
         3: "Statement 1 is true: much output can still fail the objective."
       },
       why: "A service can turn inputs into many outputs that fail to achieve its aims; value for money needs economy, efficiency and effectiveness together, not just low spending.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3d-14", o: "e3d", type: "mc", marks: 2, diff: 2,
@@ -1099,7 +1099,7 @@
         3: "This divides the total by those decided in time, the wrong way round."
       },
       why: "1,035 ÷ 1,150 = 90.0%, two points below the 92% target: an effectiveness measure of meeting the time objective.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "e3d-15", o: "e3d", type: "mr", marks: 2, diff: 2,
@@ -1118,7 +1118,7 @@
         4: "Cost per unit of output is efficiency."
       },
       why: "Economy concerns acquiring inputs, such as rooms and software, at the lowest cost for the quality needed, judged against budget or other buyers.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [
@@ -1136,7 +1136,7 @@
             "In 20X5 it was $3,600,000 ÷ 480,000 = $7.50."
           ],
           why: "Cost per visit relates inputs to outputs, an efficiency measure; it fell by $0.30 although total cost rose.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-e3-01-2", type: "num", marks: 2, diff: 1,
@@ -1147,7 +1147,7 @@
             "In 20X5 it was 480,000 ÷ 60 = 8,000."
           ],
           why: "Output per unit of staff input is an efficiency measure; it rose by about 4.8%.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-e3-01-3", type: "match", marks: 2, diff: 2,
@@ -1161,7 +1161,7 @@
           cols: ["Economy", "Efficiency", "Effectiveness"],
           answer: [1, 0, 2, 0],
           why: "Visits per staff member relate output to input (efficiency). Energy price and average pay are the cost of inputs (economy). Residents' regular use is the nearest measure here to the health aim (effectiveness).",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-e3-01-4", type: "mc", marks: 2, diff: 2,
@@ -1179,7 +1179,7 @@
             3: "Energy was cheaper per kWh; only average staff cost rose (from $33,000 to $34,000)."
           },
           why: "Cost per visit fell and visits per staff rose (efficiency), energy was cheaper (economy), but fewer residents use the centres regularly, so more visits came from fewer people.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-e3-01-5", type: "mr", marks: 2, diff: 3,
@@ -1198,10 +1198,10 @@
             4: "Economy concerns input costs; efficiency relates outputs to inputs."
           },
           why: "The aim is a non-quantifiable outcome, so surrogate measures must be used; and visit counts can rise while the share of residents reached falls, as here.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   cr: [
@@ -1244,7 +1244,7 @@
             "Mobility goal met = 4,672 ÷ 6,400 x 100 = 73.0% (20X5: 4,800 ÷ 6,000 = 80.0%): achievement of an objective, effectiveness."
           ],
           why: "Economy concerns the cost of inputs, efficiency the ratio of inputs to outputs, and effectiveness how far the service achieves its objectives.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "cr-e3-01-2", type: "write", marks: 6, diff: 2,
@@ -1264,7 +1264,7 @@
             { p: "Conclusion: the chair's claim is not supported; it rests on the published waiting time and cost per session (outputs), while effectiveness on the main health objective, the most important E, has fallen.", m: 1 }
           ],
           model: "Economy is mixed. Average pay per therapist rose from $48,000 to $50,000 because the extra therapists had to be recruited on a higher pay scale, so staff inputs cost more. Against this, premises and other running costs fell from $480,000 to $420,000 after the move to cheaper premises. Total spending rose to $2,520,000, $20,000 over the budget of $2,500,000, whereas in 20X5 the service spent $2,400,000 against a budget of $2,450,000.\n\nEfficiency appears to have improved strongly: cost per session fell from $50.00 to $45.00 and each therapist delivered 1,333 sessions instead of 1,200. However, much of this comes from cutting sessions from 45 to 30 minutes. A shorter session is a smaller unit of output, so the figures overstate the real gain. Patients now need 8.75 sessions each on average, against 8.0 before, so cost per patient discharged fell only from $400 to about $394, and cost per patient who met their mobility goal rose from $500 to about $539.\n\nEffectiveness is where the picture worsens. The average wait fell from 7 to 5 weeks, meeting the 6-week target, which is a real improvement. But the share of patients meeting their mobility goal fell from 80.0% to 73.0%, below the 80% target; in absolute terms 4,672 patients met their goal against 4,800 the year before, even though 400 more were discharged. Complaints rose from 60 to 96, or from 10 to 15 per 1,000 patients, which supports the patient groups' concerns about session length and access. Therapists' time on paperwork and the loss of two experienced therapists suggest quality may fall further.\n\nThe chair's claim is therefore not supported. It rests on the waiting time the league table publishes and on cost per session, both outputs. The service is cheaper per session and quicker to reach, but it restores mobility less well, which is its main purpose. Value for money requires economy, efficiency and effectiveness together, and the fall in effectiveness outweighs the efficiency gain.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "cr-e3-01-3", type: "write", marks: 6, diff: 2,
@@ -1283,10 +1283,10 @@
             { p: "Benchmark against similar boards, allowing for differences in patients, and review a balanced set of measures together.", m: 1 }
           ],
           model: "As a public service funded from the board's budget, the physiotherapy clinics cannot be judged by profit, so the board must rely on measures of its objectives, and these create several problems.\n\nFirst, the objectives conflict. Treating patients promptly, restoring their mobility and keeping within budget pull in different directions. The 20X6 changes show this clearly: shorter sessions cut waiting times and cost per session but appear to have harmed patients' recovery. With no common measure such as profit to weigh one objective against another, the board must agree priorities with its stakeholders, and these have different views: the government sets targets, patients and patient groups want thorough treatment close to home, referring doctors want prompt and effective care, therapists want manageable workloads, and taxpayers want low cost.\n\nSecond, the main objective is hard to measure. Restored mobility is judged against a goal agreed with each therapist, which is partly subjective and open to gaming: goals could be set lower so that the 80% target is met. Outcomes also depend on factors outside the service's control, such as patients' age, the severity of injuries and how much they exercise at home, and the mix of patients may differ between years. Mobility at discharge is also only a snapshot: some patients lose the gains later, others improve after discharge. Third, targets steer behaviour: the waiting-time target was met by shortening sessions, a change in quality that the main measures did not capture. The regional league table, which ranks boards on waiting times alone, adds to this pressure and ignores differences in the patients each board serves.\n\nThe board could add measures that cover what is missing: patient-reported mobility and satisfaction surveys some months after discharge; the rate at which discharged patients are referred back; average sessions and treatment time per patient; cost per patient discharged and per patient meeting their goal; missed appointments and travel times to the new premises; and staff turnover and vacancies. It should benchmark these against similar boards, allowing for differences in patients, and review a balanced set of measures together rather than any one target.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     }
   ]
 };
