@@ -1085,7 +1085,7 @@
       cols: ["Spokesperson", "Disseminator", "Resource allocator", "Negotiator"],
       answer: [3, 0, 2, 1],
       why: "Bargaining over a price is the negotiator role. Speaking to outsiders for the unit is spokesperson. Sharing out the budget is resource allocator. Passing information to her own staff is disseminator.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1c-16", o: "d1c", type: "mc", marks: 2, diff: 2,
@@ -1093,8 +1093,8 @@
       options: ["Legitimate", "Referent", "Expert", "Reward"],
       answer: 2,
       wrong: { 0: "Legitimate power comes from a post; Ines holds a junior one with no staff.", 1: "Referent power comes from personal appeal; the director defers to her knowledge.", 3: "Ines has no say over pay or promotion, so she holds no reward power." },
-      why: "Expert power rests on knowledge that others need. Ines influences a director without authority over him because only she understands the system.",
-      rev: []
+      why: "Expert power rests on knowledge that others need. Ines influences a director she has no authority over, because only she understands the system.",
+      rev: ['solve', 'fact']
     },
     {
       id: "d1c-17", o: "d1c", type: "mr", marks: 2, diff: 3,
@@ -1109,7 +1109,7 @@
       answer: [1, 3],
       wrong: { 0: "Leah answers to Marcus for the task, but Marcus stays accountable to his own superior.", 2: "A manager who delegates remains accountable for the outcome.", 4: "The team acted within its normal lines of authority; the gap was Marcus's failure to give Leah authority." },
       why: "Delegation passes authority for a task, not the manager's accountability. Marcus stays answerable to the director, and he gave Leah too little authority to obtain the figures she needed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1d-16", o: "d1d", type: "mc", marks: 2, diff: 3,
@@ -1123,7 +1123,7 @@
       answer: 1,
       wrong: { 0: "An unstructured task alone does not make the situation very unfavourable; with good relations it is moderate.", 2: "Task-oriented leaders do best in very favourable or very unfavourable situations, not moderate ones.", 3: "Fiedler held that a leader's style is fairly fixed, so the leader is matched to the situation." },
       why: "Good leader-member relations with an unstructured task and weak position power make a moderately favourable situation, where Fiedler found relationship-oriented (high LPC) leaders do best.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1e-16", o: "d1e", type: "mc", marks: 2, diff: 2,
@@ -1132,7 +1132,7 @@
       answer: 3,
       wrong: { 0: "A telling manager decides without asking staff for their views.", 1: "A selling manager decides first and then explains to win acceptance; Mehmet asks before deciding.", 2: "In joins, the manager accepts the group's decision; Mehmet overrides the team's choice." },
       why: "In the consults style the manager asks for staff views before deciding but keeps the final decision, as Mehmet does.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1b-17", o: "d1b", type: "match", marks: 2, diff: 3,
@@ -1146,7 +1146,7 @@
       cols: ["Taylor", "Fayol", "Mintzberg", "Drucker"],
       answer: [1, 2, 0, 3],
       why: "Unity of command is one of Fayol's principles. Mintzberg observed managers' real, interrupted work and its decisional roles. Timed methods and piece rates are Taylor's scientific management. Management by objectives is Drucker's.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1b-18", o: "d1b", type: "mc", marks: 2, diff: 2,
@@ -1155,7 +1155,7 @@
       answer: 3,
       wrong: { 0: "Taylor studied the best way to do each task, not the structure of authority.", 1: "Mintzberg described what managers actually do; he did not set principles of organisation.", 2: "Drucker stressed objectives and measuring performance, not the chain of authority." },
       why: "One boss each, one plan per objective, the scalar chain and stability of tenure are among Fayol's 14 principles of management.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1b-19", o: "d1b", type: "mc", marks: 2, diff: 2,
@@ -1164,7 +1164,7 @@
       answer: 2,
       wrong: { 0: "Fayol's functions include planning and controlling, but management by objectives is Drucker's idea.", 1: "Taylor set one best method for each task; he did not agree objectives with workers.", 3: "Mintzberg described managers' roles from observation; he did not propose objective setting." },
       why: "Drucker's manager sets objectives, organises, motivates and communicates, measures performance and develops people, and he promoted management by objectives.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1b-20", o: "d1b", type: "mc", marks: 1, diff: 2,
@@ -1173,7 +1173,7 @@
       answer: 1,
       wrong: { 0: "Fayol set out what management should consist of, from his own experience: a classical, prescriptive view.", 2: "Taylor studied workers' tasks to find the best method, not what managers do." },
       why: "Mintzberg observed managers and found their work brief, varied and fragmented, far from the orderly picture of the classical writers such as Fayol.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1d-17", o: "d1d", type: "match", marks: 2, diff: 3,
@@ -1187,7 +1187,7 @@
       cols: ["Adair", "Fiedler", "Bennis", "Blake and Mouton"],
       answer: [1, 0, 2, 3],
       why: "Matching a fixed style to the situation is Fiedler's contingency approach. Task, team and individual needs are Adair's three circles. Bennis contrasted leaders with managers. Two 1-9 scales make Blake and Mouton's managerial grid.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1d-18", o: "d1d", type: "mc", marks: 2, diff: 3,
@@ -1196,7 +1196,7 @@
       answer: 1,
       wrong: { 0: "Statement 1 is false and statement 2 is true.", 2: "Statement 1 is false: Fiedler saw style as fairly fixed, so the leader is matched to the situation.", 3: "Statement 2 is true: Adair saw leadership as functions that can be learned." },
       why: "Fiedler believed style is fairly fixed, so leaders should be matched to situations or the situation changed. Adair's action-centred leadership treats leadership as learnable functions.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1e-17", o: "d1e", type: "mc", marks: 2, diff: 2,
@@ -1205,7 +1205,7 @@
       answer: 3,
       wrong: { 0: "Blake and Mouton score concern for production and for people, not how far staff share decisions.", 1: "Fiedler matched task- or relationship-oriented leaders to situations.", 2: "Adair described the task, team and individual needs a leader must meet." },
       why: "The Ashridge studies set out tells, sells, consults and joins, in order of rising staff involvement, and found staff preferred the consults style.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d1e-18", o: "d1e", type: "mc", marks: 2, diff: 3,
@@ -1214,7 +1214,7 @@
       answer: 1,
       wrong: { 0: "Ashridge ranks styles by how far staff share decisions, on one scale.", 2: "Fiedler's LPC score places a leader on one scale, task or relationship, and he saw style as fixed rather than to be improved.", 3: "Adair's three circles are areas of need, not scores on two scales." },
       why: "Blake and Mouton's managerial grid scores concern for production and concern for people from 1 to 9 each; this manager is near 9,1 and is pointed to the 9,9 ideal.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

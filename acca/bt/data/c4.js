@@ -498,7 +498,7 @@
       answer: 1,
       wrong: { 0: "The cash flow statement shows cash moving over a period, not the assets held and debts owed.", 2: "Profit or loss shows performance over a period; it lists no assets or liabilities.", 3: "A sustainability report covers environmental and social performance, not security for a loan." },
       why: "The statement of financial position lists assets, liabilities and equity at a date, so a lender can judge solvency and see which assets could secure a loan.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c4b-18", o: "c4b", type: "mc", marks: 2, diff: 3,
@@ -512,7 +512,7 @@
       answer: 2,
       wrong: { 0: "A small first-time variance is the least significant of the three.", 1: "The rent variance is explained and beyond Lena's control, so investigating it gains nothing.", 3: "A variance adverse for four months running is significant whatever its size." },
       why: "Managers investigate variances that are significant, recur over several periods and are controllable. The detergent overspend is all three; the rent is explained and uncontrollable.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

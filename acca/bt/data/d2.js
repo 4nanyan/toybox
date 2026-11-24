@@ -258,7 +258,7 @@
       answer: [0, 3],
       wrong: { 1: "More cohesion feeds groupthink rather than curing it.", 2: "A chair who speaks first steers the rest; the leader should speak last.", 4: "Rushing leaves even less room for doubts to be raised." },
       why: "This is Janis's groupthink: agreement put before judgement. A devil's advocate and outside experts bring in challenge that the cohesive group suppresses.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d2a-18", o: "d2a", type: "mc", marks: 2, diff: 2,
@@ -267,7 +267,7 @@
       answer: 2,
       wrong: { 0: "Projection is seeing one's own feelings in others.", 1: "Stereotyping judges a person by a group they belong to; Hana judged from one of his own traits.", 3: "Selective perception notices only what fits a view; Hana let one strong trait colour the rest." },
       why: "The halo effect is letting one good trait, here a polished presentation, colour the whole view of a person.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

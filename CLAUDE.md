@@ -82,7 +82,9 @@ This repository is public. Never put personal or sensitive information in it:
   (acca/shared/study.js) follows the research on learning named in ROADMAP.md ("How ACCA practice teaches"): a try before
   each lesson, answers given as Sure / Not sure / I don't know, misses that come back (keys `acca-<paper>-missed-v1`,
   `acca-<paper>-conf-v1`), the key points recalled from memory near the end of a lesson, an unfinished lesson
-  reopened where it was left (`acca-<paper>-lesson-v1`); keep these when changing the study page or the deck. A paper's
+  reopened where it was left (`acca-<paper>-lesson-v1`); keep these when changing the study page or the deck. An outcome is
+  learnt after three different questions right and sure in a row (a 2-mark one, and a case where `exam.caseShare` is
+  set); it counts as kept for the exam only once recalled again on a later day. A paper's
   page shows its syllabus at a glance (acca/shared/panel.js: a cell per part in the banner, a chip per area above the
   list), and a part's page heads each outcome with its lesson's short name (`cap`). The study
   pages mark the paper's terms; a tap shows a plain-English definition (acca/shared/gloss.js, data/glossary.js, built

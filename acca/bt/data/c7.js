@@ -1144,7 +1144,7 @@
       answer: 2,
       wrong: { 0: "SaaS gives a ready-made application to use; the firm wants to build its own.", 1: "IaaS rents servers and storage, which the firm would still have to set up and run." },
       why: "Platform as a service gives tools to build and run your own applications, with the provider managing the servers and operating systems underneath.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7b-16", o: "c7b", type: "mc", marks: 2, diff: 2,
@@ -1158,7 +1158,7 @@
       answer: 2,
       wrong: { 0: "RPA copies fixed steps on structured data and does not learn from examples.", 1: "A fixed macro cannot handle free text written in many different ways, and does not improve.", 3: "A distributed ledger records transactions; it does not read or sort text." },
       why: "Machine learning learns patterns from data and improves with more examples; with natural language processing it can handle unstructured text such as emails.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7c-16", o: "c7c", type: "mc", marks: 2, diff: 3,
@@ -1172,7 +1172,7 @@
       answer: 3,
       wrong: { 0: "Analytics finds unusual items; it cannot by itself prove intent or fraud.", 1: "Unusual items need following up; they cannot be dismissed without enquiry.", 2: "Whole-population testing does not remove audit risk or the need for scepticism." },
       why: "Analytics points to where to look; the auditor must still investigate the exceptions and judge what they mean, with professional scepticism.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7d-16", o: "c7d", type: "mc", marks: 2, diff: 2,
@@ -1181,7 +1181,7 @@
       answer: 3,
       wrong: { 0: "Proof of work is a way of agreeing that blocks are valid; it does not pay anyone.", 1: "Only approved parties may join, so the blockchain is permissioned, not public.", 2: "Consensus confirms new blocks; it does not carry out the payment terms." },
       why: "A smart contract is a program on the blockchain that carries out an agreement automatically when set conditions are met, such as paying when a delivery is recorded.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7e-16", o: "c7e", type: "mc", marks: 2, diff: 2,
@@ -1190,7 +1190,7 @@
       answer: 2,
       wrong: { 0: "Ransomware encrypts files and demands payment; nothing has been locked here.", 1: "Spear phishing is a targeted message to trick a person, not a flood of traffic.", 3: "Spyware secretly gathers information, and no data has been taken." },
       why: "A denial of service attack floods a system so genuine users cannot reach it; when the traffic comes from many hijacked computers (a botnet) it is distributed (DDoS).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c7e-17", o: "c7e", type: "mr", marks: 2, diff: 2,
@@ -1205,7 +1205,7 @@
       answer: [1, 4],
       wrong: { 0: "Extra capacity answers a denial of service attack, not ransomware.", 2: "A drive on the same network would be encrypted again, whatever its size.", 3: "Paying gives no assurance the files return and invites further attacks." },
       why: "Training cuts the chance that staff open the malware, and offline back-ups out of the attackers' reach are the main route to recovery from ransomware.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

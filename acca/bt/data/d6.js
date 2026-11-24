@@ -238,7 +238,7 @@
       answer: 1,
       wrong: { 0: "In tell and listen the manager gives the assessment and then listens to the employee's views without judging.", 2: "In problem solving the manager gives no verdict; manager and employee work through the job's problems together." },
       why: "According to Maier, in tell and sell the manager tells the employee the result of the appraisal and sells it: persuades them to accept it and the plan.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6a-17", o: "d6a", type: "mc", marks: 1, diff: 2,
@@ -251,7 +251,7 @@
       answer: 2,
       wrong: { 0: "That is tell and listen: the manager's assessment comes first.", 1: "That is tell and sell: the manager persuades the employee to accept the verdict." },
       why: "In problem solving the manager does not pass judgement. Manager and employee discuss the job's problems, the employee helps assess their own work, and they agree goals and help together.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6a-18", o: "d6a", type: "match", marks: 2, diff: 2,
@@ -265,7 +265,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Tell and listen gives the verdict, then listens without judging. In tell and sell the manager decides and persuades, so the employee does not assess themselves. Problem solving agrees goals and help. 360-degree appraisal is a source of the assessment, not a way of running the interview.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6a-19", o: "d6a", type: "mc", marks: 2, diff: 3,
@@ -274,7 +274,7 @@
       answer: 0,
       wrong: { 1: "Statement 1 is true and statement 2 is false.", 2: "Statement 2 is false: listening without judging describes tell and listen; tell and sell persuades.", 3: "Statement 1 is true: it describes self-appraisal." },
       why: "Self-appraisal is the employee's own assessment, often prepared before the interview. In tell and sell the manager gives the verdict and persuades the employee to accept it; listening without judging is tell and listen.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6a-20", o: "d6a", type: "mc", marks: 2, diff: 2,
@@ -283,7 +283,7 @@
       answer: 2,
       wrong: { 0: "In tell and listen the manager invites and listens to the employee's views; Callum barely speaks.", 1: "In problem solving the manager gives no verdict and the two agree the plan together.", 3: "Upward appraisal is staff appraising their manager, not an approach to the interview." },
       why: "According to Maier, tell and sell means the manager gives the assessment and then persuades the employee to accept it and the improvement plan, as Farah does.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6a-21", o: "d6a", type: "mc", marks: 2, diff: 3,
@@ -292,7 +292,7 @@
       answer: 3,
       wrong: { 0: "Pieter neither gives a verdict nor persuades Joelle to accept one.", 1: "In tell and listen the manager gives the assessment first; Pieter gives none.", 2: "Joelle's scoring is a self-appraisal, a source of the assessment; the question asks how Pieter runs the interview." },
       why: "In the problem-solving approach the manager does not judge: the two discuss the job's problems, the employee takes part in assessing their own work, and they agree goals and help together.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6a-22", o: "d6a", type: "match", marks: 2, diff: 2,
@@ -305,11 +305,11 @@
       cols: ["Tell and sell", "Tell and listen", "Problem solving"],
       answer: [2, 1, 0],
       why: "No rating and goals agreed together is problem solving. A rating followed by listening to the employee's views without judging is tell and listen. A rating followed by persuading the employee to accept the plan is tell and sell.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d6a-23", o: "d6a", type: "mr", marks: 2, diff: 3,
-      stem: "Before her appraisal at Glenrock Software, project leader Eilidh receives a report that combines anonymous ratings from her manager, four colleagues on other projects, three developers who report to her and two clients. In the interview her manager uses the report to fix her rating and then presses her to accept the development plan he has already drawn up.\nWhich TWO terms describe Eilidh's appraisal?",
+      stem: "Before her appraisal at Glenrock Software, project leader Eilidh receives a report that combines ratings from her manager with anonymous ratings from four colleagues on other projects, three developers who report to her and two clients. In the interview her manager uses the report to fix her rating and then presses her to accept the development plan he has already drawn up.\nWhich TWO terms describe Eilidh's appraisal?",
       options: [
         "360-degree appraisal",
         "Upward appraisal",
@@ -320,7 +320,7 @@
       answer: [0, 2],
       wrong: { 1: "Upward appraisal uses only the views of subordinates; here peers, the manager and clients also take part.", 3: "In problem solving the manager gives no verdict and goals are agreed jointly.", 4: "Eilidh does not assess her own performance in the case." },
       why: "Views from the manager, peers, subordinates and clients make 360-degree appraisal, the source of the assessment. A manager who fixes the rating and persuades the employee to accept his plan uses tell and sell.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

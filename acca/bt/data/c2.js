@@ -1155,7 +1155,7 @@
       cols: ["Compliance", "Performance", "Decisions", "Safeguarding assets"],
       answer: [3, 0, 1, 2],
       why: "Two people counting cash protects an asset. A tax return filed on time keeps the group within the law. Results against budget measure performance. Costing an outsourcing option is information for a decision.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-17", o: "c2b", type: "mc", marks: 2, diff: 2,
@@ -1164,7 +1164,7 @@
       answer: 3,
       wrong: { 0: "The invoice is already in the purchase day book; entering it again would double the purchase.", 1: "The cash book records bank receipts and payments, and no cash moves here.", 2: "The sales day book lists sales invoices to customers." },
       why: "The journal records anything that does not belong in the other books of prime entry, such as corrections moving an amount between ledger accounts.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-17", o: "c2c", type: "mc", marks: 2, diff: 3,
@@ -1178,7 +1178,7 @@
       ],
       wrong: { 0: "This compares actual cost with the fixed budget for 10,000 cartons, ignoring the higher volume.", 1: "This flexes the fixed costs too ($28,000 x 1.2 = $33,600); fixed costs do not change with volume.", 2: "The size is right but cost below the flexed budget is favourable, not adverse." },
       why: "A flexed budget restates the budget at actual activity: variable costs for 12,000 cartons plus the same fixed costs, $32,000. Actual cost is $500 lower, a favourable variance.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-17", o: "c2d", type: "mc", marks: 2, diff: 2,
@@ -1192,7 +1192,7 @@
       answer: 1,
       wrong: { 0: "No borrowing cost is at stake; the problem is the exchange rate.", 2: "Credit risk is a customer failing to pay; Brookvale is the payer here.", 3: "The risk is the dollar cost rising, not a lack of cash to pay; more overdraft does not fix the rate." },
       why: "A payment in a foreign currency at a future date carries currency risk. A forward contract fixes the exchange rate now, hedging the cost in dollars.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2d-18", o: "c2d", type: "mc", marks: 2, diff: 2,
@@ -1201,7 +1201,7 @@
       answer: 1,
       wrong: { 0: "Its receivables and inventory are high, but it has too little finance for them, not a surplus.", 2: "Profit has risen; the problem is cash.", 3: "Nothing suggests Juniper is hiding income from the tax authorities." },
       why: "Overtrading is growth without enough finance: receivables and inventory rise faster than the cash to fund them, so a profitable business cannot pay its debts on time.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c2e-16", o: "c2e", type: "mr", marks: 2, diff: 3,
@@ -1216,7 +1216,7 @@
       answer: [1, 3],
       wrong: { 0: "Reporting to a manager in the area reviewed weakens independence further.", 2: "Auditing his own recent work is a self-review threat.", 4: "The external auditor reports to the shareholders on the accounts; it does not replace internal audit." },
       why: "Internal auditors need no operational duties in the areas they audit and a direct line to the audit committee, not to the managers whose work they review.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
