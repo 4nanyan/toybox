@@ -150,13 +150,12 @@
     },
     b4d: {
       cap: "Finance costs",
-      tldr: "Interest on residential lettings is not deducted; it gives a tax reducer of 20% of the lower of the costs and the property profits.",
+      tldr: "Interest on residential lettings is not deducted; it gives a tax reducer of 20% of the finance costs.",
       icon: "money",
       points: [
         { h: "What is restricted", t: "**Finance costs** of an individual letting **residential** property: mortgage interest, interest on loans to buy furniture, and loan arrangement fees. Capital repayments of a loan are never deductible at all." },
         { h: "No deduction", t: "Finance costs are **not deducted** when working out the property business profit. The profit is taxed in full as non-savings income." },
-        { h: "A tax reducer", t: "Instead, income tax is cut by **20% x the lower of** the finance costs (plus any brought forward) and the property business profits (after losses brought forward)." },
-        { h: "Unused costs", t: "Finance costs that exceed the property profits are **carried forward** and added to the next year's finance costs for the reducer." },
+        { h: "A tax reducer", t: "Instead, income tax is cut by a **tax reducer of 20% of the finance costs**, whatever the taxpayer's marginal rate." },
         { h: "Who it hurts", t: "A basic rate taxpayer gets 20% relief either way. A higher or additional rate taxpayer loses relief at 40% or 45%, and the larger profit can push income into a higher band." },
         { h: "Outside the rule", t: "Interest on a loan for **commercial** property (a shop, an office) is deducted in full. Companies letting residential property deduct their interest too." }
       ],
@@ -166,8 +165,7 @@
         rows: [
           { h: "Deducted from profit", cells: ["No", "Yes, in full"] },
           { h: "Relief given as", cells: ["20% tax reducer", "Lower taxable profit"] },
-          { h: "Value to a 40% taxpayer", cells: ["20p per £1 of interest", "40p per £1 of interest"] },
-          { h: "Excess over profits", cells: ["Carried forward for the reducer", "Part of a property loss"] }
+          { h: "Value to a 40% taxpayer", cells: ["20p per £1 of interest", "40p per £1 of interest"] }
         ]
       },
       terms: [
@@ -180,21 +178,20 @@
           "Property profit = £21,000 - £3,500 = £17,500 (interest not deducted).",
           "Taxable income = £45,000 + £17,500 - £12,570 = £49,930.",
           "Tax: £37,700 x 20% = £7,540; £12,230 x 40% = £4,892; total £12,432.",
-          "Tax reducer = 20% x lower of £6,200 and £17,500 = £1,240.",
+          "Tax reducer = 20% x £6,200 = £1,240.",
           "Income tax liability = £12,432 - £1,240 = £11,192."
         ],
         answer: "Emil's liability is £11,192. Had the interest been deductible, his 40% band would have given relief of £2,480, not £1,240."
       },
       traps: [
         { wrong: "Mortgage interest is deducted from the property profit.", right: "For residential lettings by individuals it gives a 20% tax reducer instead." },
-        { wrong: "The reducer is 20% of all the interest, whatever the profit.", right: "It is 20% of the lower of the finance costs and the property profits; the excess is carried forward." },
         { wrong: "The rule covers a shop let by an individual.", right: "Commercial lettings deduct interest in full." }
       ],
       check: {
         q: "Property profit is £8,000 and mortgage interest on the let house is £3,000. What is the tax reducer?",
         options: ["£600", "£1,600", "£1,200"],
         answer: 0,
-        why: "20% x the lower of £3,000 interest and £8,000 profit = £600."
+        why: "The reducer is 20% of the £3,000 of finance costs = £600."
       }
     },
     b4e: {
@@ -820,19 +817,19 @@
       answer: { value: 840, dp: 0, unit: "£" },
       steps: [
         "Property business profit = £12,000 - £2,500 = £9,500.",
-        "Tax reducer = 20% x lower of £4,200 (interest) and £9,500 (profit) = 20% x £4,200 = £840."
+        "Tax reducer = 20% x £4,200 = £840."
       ],
-      why: "Finance costs on residential lettings give relief as a basic rate tax reducer of 20% of the lower of the finance costs and the property business profits.",
+      why: "Finance costs on residential lettings are not deducted from the property profit; they give relief as a basic rate tax reducer of 20% of the finance costs.",
       rev: ['solve', 'fact']
     },
     {
       id: "b4d-03", o: "b4d", type: "mc", marks: 2, diff: 2,
-      stem: "Zehra Wong lets a house. In 2025/26 rents were £9,000, other allowable expenses £4,000 and mortgage interest £7,000. Her only other income is a salary of £28,000. What tax reducer is she given for 2025/26?",
-      options: ["£1,400", "£600", "Nil", "£1,000"],
-      answer: 3,
-      wrong: { 0: "This is 20% of all the interest; the reducer is limited by the property profit of £5,000.", 1: "This takes 20% of the interest less the other expenses, which is not how the limit works.", 2: "The interest is not deducted, so there is a profit of £5,000 and a reducer is due." },
-      why: "Property profit = £9,000 - £4,000 = £5,000. Reducer = 20% x lower of £7,000 and £5,000 = £1,000. The unused £2,000 of interest is carried forward.",
-      rev: ['solve', 'fact']
+      stem: "Zehra Wong lets a furnished flat. In 2025/26 rents were £14,000 and other allowable expenses £2,600. She also paid mortgage interest of £3,900 and a fee of £250 for arranging the mortgage. What tax reducer is she given for 2025/26?",
+      options: ["£780", "£830", "£1,660", "£2,280"],
+      answer: 1,
+      wrong: { 0: "This leaves out the arrangement fee, which is a finance cost too.", 2: "This gives relief at 40%; the reducer is always at 20%.", 3: "This is 20% of the property profit, not of the finance costs." },
+      why: "Mortgage interest and the arrangement fee are both finance costs of a residential letting. Reducer = 20% x (£3,900 + £250) = 20% x £4,150 = £830.",
+      rev: ['fact']
     },
     {
       id: "b4d-04", o: "b4d", type: "mc", marks: 2, diff: 2,
@@ -860,14 +857,15 @@
     },
     {
       id: "b4d-06", o: "b4d", type: "num", marks: 2, diff: 2,
-      stem: "Zuberi Okada has £1,500 of finance costs on residential lettings carried forward unrelieved from 2024/25. In 2025/26 his mortgage interest is £3,000 and his property business profit is £10,000. His only other income is a salary of £40,000. What tax reducer is he given for 2025/26? Give your answer to the nearest £.",
-      answer: { value: 900, dp: 0, unit: "£" },
+      stem: "Zuberi Okada has a salary of £180,000, so all his other income is taxed at the additional rate. He lets a house: in 2025/26 his property business profit is £10,000, and he paid mortgage interest of £3,000 on the house. How much more income tax does he pay for 2025/26 than he would if the interest were deductible from his property profit? Give your answer to the nearest £.",
+      answer: { value: 750, dp: 0, unit: "£" },
       steps: [
-        "Finance costs available = £1,500 brought forward + £3,000 = £4,500.",
-        "Tax reducer = 20% x lower of £4,500 and £10,000 = £900."
+        "If deductible, the interest would save tax at 45%: £3,000 x 45% = £1,350.",
+        "The tax reducer saves 20%: £3,000 x 20% = £600.",
+        "Extra tax = £1,350 - £600 = £750."
       ],
-      why: "Finance costs that could not be relieved because profits were too low are carried forward and added to the next year's finance costs.",
-      rev: ['solve', 'fact']
+      why: "Finance costs of a residential letting give relief only at 20% through the tax reducer, so an additional rate taxpayer loses relief at 45% - 20% = 25% of the costs.",
+      rev: ['fact']
     },
     {
       id: "b4d-07", o: "b4d", type: "mc", marks: 2, diff: 2,
@@ -894,28 +892,29 @@
     },
     {
       id: "b4d-09", o: "b4d", type: "num", marks: 2, diff: 3,
-      stem: "Nasir Kato's residential lettings show a profit of £6,000 for 2025/26 before a property business loss of £2,500 brought forward. His mortgage interest for the year is £4,000. His only other income is a salary of £30,000. What tax reducer is he given for 2025/26? Give your answer to the nearest £.",
-      answer: { value: 700, dp: 0, unit: "£" },
+      stem: "Nasir Kato has a salary of £30,000. He lets a house: in 2025/26 rents were £9,600 and other allowable expenses £1,800. He paid mortgage interest of £4,000 on the house and interest of £600 on a loan to buy furniture for it. He has no other income. What is his income tax liability for 2025/26? Give your answer to the nearest £.",
+      answer: { value: 4126, dp: 0, unit: "£" },
       steps: [
-        "Property profit after the loss brought forward = £6,000 - £2,500 = £3,500.",
-        "Tax reducer = 20% x lower of £4,000 and £3,500 = £700.",
-        "The unused £500 of interest is carried forward."
+        "Property profit = £9,600 - £1,800 = £7,800 (no interest deducted).",
+        "Taxable income = £30,000 + £7,800 - £12,570 = £25,230.",
+        "Tax: £25,230 x 20% = £5,046.",
+        "Tax reducer = 20% x (£4,000 + £600) = £920. Liability = £5,046 - £920 = £4,126."
       ],
-      why: "The reducer is limited by the property business profits after deducting brought forward property losses.",
-      rev: ['solve', 'fact']
+      why: "Interest on a loan to buy furniture for a let house is a finance cost like the mortgage interest: neither is deducted from the profit, and both give the 20% tax reducer.",
+      rev: ['fact']
     },
     {
       id: "b4d-10", o: "b4d", type: "match", marks: 2, diff: 2,
       stem: "Emilia Visser lets two houses and pays mortgage interest on both. Are the following statements true or false?",
       rows: [
         "The interest is deducted when working out her property business profit.",
-        "The relief she is given for the interest in 2025/26 is limited by reference to her property business profit for 2025/26.",
-        "Interest that is not relieved in 2025/26 is lost.",
+        "The relief she is given for the interest in 2025/26 is 20% of the interest, whatever her marginal rate.",
+        "The relief is given by deducting the interest from her total income.",
         "If she were a basic rate taxpayer, the restriction would cost her little or nothing."
       ],
       cols: ["True", "False"],
       answer: [1, 0, 1, 0],
-      why: "Interest is not deducted; the reducer is worked out on the lower of the interest and the property profit, so the profit limits it. Unused interest is carried forward. A basic rate taxpayer gets 20% relief either way.",
+      why: "Interest on residential lettings is not deducted from the property profit or from total income; it gives a tax reducer of 20% of the interest, cut from her income tax. A basic rate taxpayer gets 20% relief either way.",
       rev: ['fact']
     },
     {
@@ -933,9 +932,9 @@
       answer: { value: 1960, dp: 0, unit: "£" },
       steps: [
         "Property business profit = £24,000 - £5,400 = £18,600.",
-        "Tax reducer = 20% x lower of £9,800 and £18,600 = £1,960."
+        "Tax reducer = 20% x £9,800 = £1,960."
       ],
-      why: "The interest is below the property profit, so the reducer is 20% of all of it.",
+      why: "The mortgage interest is not deducted from the property profit; instead it gives a tax reducer of 20% of the interest.",
       rev: ['solve', 'fact']
     },
     {
@@ -944,17 +943,17 @@
       options: ["The taxpayer's highest rate", "8.75%", "40%", "20%"],
       answer: 3,
       wrong: { 0: "Relief is not given at the marginal rate; that is the point of the restriction.", 1: "8.75% is the basic rate for dividends, nothing to do with finance costs.", 2: "40% is the higher rate, the relief lost by the restriction." },
-      why: "The relief is a basic rate tax reducer: 20% of the lower of the finance costs and the property profits.",
+      why: "The relief is a basic rate tax reducer of 20% of the finance costs, whatever the taxpayer's marginal rate.",
       rev: ['solve', 'fact']
     },
     {
       id: "b4d-14", o: "b4d", type: "mc", marks: 2, diff: 2,
-      stem: "Lorenzo Tamm's residential property business profit for 2025/26 is £2,000 and his mortgage interest is £3,800. He had no finance costs brought forward, and his only other income is a salary of £25,000. How much finance cost does he carry forward to 2026/27?",
-      options: ["£1,800", "£360", "£3,800", "Nil"],
+      stem: "Lorenzo Tamm lets a house. In 2025/26 he paid his lender £5,200 on the house mortgage, of which £3,800 was interest and £1,400 a repayment of capital. He also paid £300 of interest on a loan to buy furniture for the house. What tax reducer is he given for 2025/26?",
+      options: ["£820", "£760", "£1,100", "£1,040"],
       answer: 0,
-      wrong: { 1: "This is 20% of the excess, a tax figure; the amount carried forward is the cost itself.", 2: "£2,000 of the interest is relieved in 2025/26, so only the excess carries forward.", 3: "Unrelieved finance costs are carried forward, not lost." },
-      why: "The reducer is 20% x lower of £3,800 and £2,000 = £400. The £1,800 of interest not relieved is carried forward to 2026/27.",
-      rev: ['solve', 'fact']
+      wrong: { 1: "This leaves out the interest on the furniture loan, which is a finance cost too.", 2: "This includes the capital repayment, which gives no relief at all.", 3: "This takes 20% of everything paid on the mortgage, capital included, and leaves out the furniture loan." },
+      why: "Finance costs are the interest on the mortgage and on the furniture loan, £3,800 + £300 = £4,100. Capital repayments are not finance costs. Reducer = 20% x £4,100 = £820.",
+      rev: ['fact']
     },
     {
       id: "b4d-15", o: "b4d", type: "num", marks: 2, diff: 3,
