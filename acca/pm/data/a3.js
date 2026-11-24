@@ -706,7 +706,7 @@
       answer: 1,
       wrong: { 0: "Association finds items that occur together at one time, such as in one basket; here the events follow one another in order.", 2: "Classification sorts cases into groups decided in advance; no groups are being assigned.", 3: "Clustering finds new groups of similar customers; this finds an order of events." },
       why: "Sequence analysis finds events that tend to follow one another over time, so the bank can offer the next product at the right moment.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "a3d-01", o: "a3d", type: "match", marks: 2, diff: 2,
@@ -779,7 +779,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 0],
       why: "Most reports are descriptive. Prescriptive analytics is the most demanding. Diagnostic analytics explains causes; recommending action is prescriptive. Predictive analytics forecasts what is likely, so it looks forward.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "a3d-08", o: "a3d", type: "mc", marks: 2, diff: 1,

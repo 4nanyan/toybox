@@ -1661,7 +1661,7 @@
         3: "Clarity is a quality of rewards, and the target is clearly stated."
       },
       why: "Equity requires standards to be equally demanding across units; one target for branches facing different competition is unfair.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "e1f-01", o: "e1f", type: "mc", marks: 2, diff: 2,
@@ -2198,10 +2198,10 @@
             4: "Paying sooner uses cash and weakens liquidity."
           },
           why: "Faster collection turns receivables into cash, and new equity used to clear the overdraft removes a current liability, so both improve liquidity.",
-          rev: ["fact"]
+          rev: ['solve', 'fact']
         }
       ],
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "mtq-e1-02", area: "e",
@@ -2502,7 +2502,7 @@
             "Utilisation: 20X6 = 44,700 ÷ 51,150 x 100 = 87.39%, so 87.4%; 20X5 = 39,996 ÷ 47,850 x 100 = 83.59%, so 83.6%."
           ],
           why: "Each count is turned into a rate so the two years, with different volumes, can be compared: retention against clients at the start, share against the whole market, utilisation against capacity.",
-          rev: ["fact"]
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-e1-02-2", type: "write", marks: 9, diff: 2,
@@ -2608,7 +2608,7 @@
           rev: ["solve", "fact"]
         }
       ],
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     }
   ]
 };

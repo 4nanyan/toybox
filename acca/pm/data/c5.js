@@ -519,7 +519,7 @@
         "= 18,000 + 14,400 + 24,000 = $56,400."
       ],
       why: "Buying R frees hours at $2 each against S's $4, though R costs more extra per unit ($6 against $4). Buying 1,200 units of S instead would cost $58,800.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "c5b-10", o: "c5b", type: "mc", marks: 2, diff: 2,
@@ -615,7 +615,7 @@
       answer: 2,
       wrong: { 0: "Redundancy is a cost of outsourcing, so it is deducted, not added.", 1: "This ignores the redundancy payments.", 3: "This is the redundancy cost, not the net saving." },
       why: "The one-off redundancy cost falls in the first year: 26,000 - 19,000 = $7,000. Later years save the full $26,000.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "c5c-03", o: "c5c", type: "mr", marks: 2, diff: 2,

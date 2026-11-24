@@ -681,7 +681,7 @@
         3: "This is the sales volume variance: 600 extra units at $19 of contribution."
       },
       why: "Flexed profit = 8,600 x ($40 − $12 − $9) − $60,000 = $103,400. Actual profit = $338,000 − $106,000 − $75,000 − $62,000 = $95,000: $8,400 below the flexed budget, adverse.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "d3c-03", o: "d3c", type: "num", marks: 2, diff: 2,
@@ -724,7 +724,7 @@
         3: "This is the difference between the fixed and flexed budgets, a volume effect."
       },
       why: "Flexed materials = 11,000 x $8 = $88,000. Actual $90,200 is $2,200 more: adverse. The fixed budget comparison wrongly suggests a saving.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "d3c-06", o: "d3c", type: "num", marks: 2, diff: 2,
@@ -735,7 +735,7 @@
         "Variance = 1,200 x $14 = $16,800 (F)."
       ],
       why: "The sales volume variance is the difference between budgeted and actual units valued at the standard contribution per unit; it equals fixed budget profit less flexed budget profit.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "d3c-07", o: "d3c", type: "mc", marks: 2, diff: 3,

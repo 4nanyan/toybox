@@ -927,6 +927,23 @@ from September 2025 (ACCA's technical article), so statements use its categories
   sideways scroll, a written task drawn and marked at 390 px; smoke tests for BT, MA, FA, LW and mock tests for MA and
   FA after the engine change. Not tested: a real phone, Safari/iOS, difficulty against ACCA's own specimen exam.
 
+**Performance Management (PM), the seventh paper (2026-11-24, UTC).** Source: ACCA's PM syllabus and study guide for
+September 2026 to June 2027. The exam: 180 minutes, pass mark 50%; Section A 15 objective test questions of 2 marks;
+Section B 3 cases of five 2-mark questions; Section C 2 constructed-response questions of 20 marks, one from
+performance measurement and control (area E) and one from decision-making or budgeting and control (C or D). An entry
+of `exam.crAreas` may now name several areas ('cd': one question from any of them). The formulae sheet PM gives
+(regression, learning curve, demand curve; no tables) is shown on PM's pages (acca/shared/formulae.js).
+- Content: 24 parts, 111 outcomes, 111 lessons, 1,607 questions (937 mc, 184 TWO-of, 206 grids, 280 numbers), 29
+  Section B cases, 14 Section C questions with 19 fill, 4 number and 27 write tasks. Written by nine agents, solved
+  blind part by part (one key wrong and corrected: a linear programming statement), fact-checked with every figure
+  recomputed (items that shared one data set and gave each other's answers away were given their own figures; case
+  tasks made independent; written tasks credit the learner's own earlier figures, as ACCA's markers do), changed items
+  solved blind again (all agreed), then stamped. Glossary: 419 terms in plain English, reviewed.
+- Tested in headless Chromium: PM smoke and mock (the keys and a fully ticked guide score 100%, 100 marks), gloss and
+  underline tests, every lesson at 390 and 320 px and tablet size, every PM screen at 320 px without sideways scroll;
+  smoke tests for the other papers after the engine change. Not tested: a real phone, Safari/iOS, difficulty against
+  ACCA's own specimen exam.
+
 **Audit and Assurance (AA), the sixth paper (2026-11-24, UTC).** Source: ACCA's AA syllabus and study guide for
 September 2026 to June 2027, under the ISAs, ISQM 1 and 2 and the IESBA Code as ACCA examines them now. The exam: 180
 minutes, pass mark 50%; Section A 3 cases of five 2-mark questions; Section B one 30-mark and two 20-mark
