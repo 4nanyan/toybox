@@ -33,7 +33,7 @@
         { t: "Property business loss", d: "An excess of allowable expenses over rents, carried forward against the next property business profits." }
       ],
       example: {
-        scenario: "Imelda Grashaw uses the accruals basis. She lets a flat for £950 a month all year and a house from 6 October 2025 for £1,200 a month. Costs: flat repairs £1,300; agent's fees on both £1,500; a new kitchen extension at the house £9,000; replacing the flat's fridge like for like £400, with the old one sold for £40. She has a property loss of £2,000 brought forward.",
+        scenario: "Greta Novotny uses the accruals basis. She lets a flat for £950 a month all year and a house from 6 October 2025 for £1,200 a month. Costs: flat repairs £1,300; agent's fees on both £1,500; a new kitchen extension at the house £9,000; replacing the flat's fridge like for like £400, with the old one sold for £40. She has a property loss of £2,000 brought forward.",
         steps: [
           "Rents: flat 12 x £950 = £11,400; house 6 x £1,200 = £7,200 (6 October to 5 April); total £18,600.",
           "Allowable costs: repairs £1,300 + agent's fees £1,500 + fridge £400 - £40 = £3,160.",
@@ -41,7 +41,7 @@
           "Profit = £18,600 - £3,160 = £15,440.",
           "Less the loss brought forward: £15,440 - £2,000 = £13,440."
         ],
-        answer: "Imelda's property income for 2025/26 is £13,440, taxed as non-savings income."
+        answer: "Greta's property income for 2025/26 is £13,440, taxed as non-savings income."
       },
       traps: [
         { wrong: "Each property is taxed separately.", right: "All UK lettings form one business; profits and losses are netted." },
@@ -83,14 +83,14 @@
         { t: "Alternative basis", d: "Taxing rent-a-room receipts above the limit as gross receipts less £7,500, with no deduction for actual expenses." }
       ],
       example: {
-        scenario: "Corwen Ashlake lets a furnished room in his home to a lodger for £165 a week for 52 weeks, and charges £20 a week for meals. His expenses on the letting, including food, are £2,300.",
+        scenario: "Lukas Salazar lets a furnished room in his home to a lodger for £165 a week for 52 weeks, and charges £20 a week for meals. His expenses on the letting, including food, are £2,300.",
         steps: [
           "Gross receipts = 52 x (£165 + £20) = £9,620: over £7,500, so not exempt.",
           "Normal basis: £9,620 - £2,300 = £7,320.",
           "Alternative basis: £9,620 - £7,500 = £2,120.",
-          "Corwen elects for the alternative basis, the lower figure."
+          "Lukas elects for the alternative basis, the lower figure."
         ],
-        answer: "Corwen's taxable property income from the lodger is £2,120."
+        answer: "Lukas's taxable property income from the lodger is £2,120."
       },
       traps: [
         { wrong: "The £7,500 limit is tested on profit.", right: "It is tested on gross receipts, including meals and services." },
@@ -99,7 +99,7 @@
         { wrong: "Receipts under £7,500 still give a taxable profit.", right: "They are exempt unless the taxpayer elects out, for example to claim a loss." }
       ],
       check: {
-        q: "A lodger in Paula's home pays her £6,800 for the year and her costs are £1,200. How much is taxable?",
+        q: "A lodger in Sofia's home pays her £6,800 for the year and her costs are £1,200. How much is taxable?",
         options: ["£5,600", "Nil", "£6,800"],
         answer: 1,
         why: "Gross receipts are below £7,500, so they are exempt under rent-a-room relief."
@@ -127,14 +127,14 @@
         { t: "Short lease", d: "A lease of 50 years or less; part of a premium for one is taxed as property income." }
       ],
       example: {
-        scenario: "Liesel Dornfeld grants a 16-year lease of a warehouse on 6 September 2025 for a premium of £35,000 and rent of £6,000 a year, payable monthly. She uses the accruals basis and has no expenses.",
+        scenario: "Amara Vega grants a 16-year lease of a warehouse on 6 September 2025 for a premium of £35,000 and rent of £6,000 a year, payable monthly. She uses the accruals basis and has no expenses.",
         steps: [
           "Part of the premium not taxed as income = £35,000 x 2% x (16 - 1) = £10,500.",
           "Income part = £35,000 - £10,500 = £24,500 (or £35,000 x 35 ÷ 50).",
           "Rent for 6 September 2025 to 5 April 2026 = £6,000 x 7/12 = £3,500.",
           "Property income = £24,500 + £3,500 = £28,000."
         ],
-        answer: "Liesel's property income for 2025/26 is £28,000, all taxed in the year the lease is granted."
+        answer: "Amara's property income for 2025/26 is £28,000, all taxed in the year the lease is granted."
       },
       traps: [
         { wrong: "The 2% is taken for every year of the lease.", right: "It is taken for every year after the first: (n - 1)." },
@@ -175,7 +175,7 @@
         { t: "Tax reducer", d: "An amount deducted from the income tax worked out on taxable income, rather than from income itself." }
       ],
       example: {
-        scenario: "Teodor Vashti lets two houses. Rents are £21,000, allowable expenses other than interest £3,500, and mortgage interest £6,200. His only other income is a salary of £45,000.",
+        scenario: "Emil Kiplagat lets two houses. Rents are £21,000, allowable expenses other than interest £3,500, and mortgage interest £6,200. His only other income is a salary of £45,000.",
         steps: [
           "Property profit = £21,000 - £3,500 = £17,500 (interest not deducted).",
           "Taxable income = £45,000 + £17,500 - £12,570 = £49,930.",
@@ -183,7 +183,7 @@
           "Tax reducer = 20% x lower of £6,200 and £17,500 = £1,240.",
           "Income tax liability = £12,432 - £1,240 = £11,192."
         ],
-        answer: "Teodor's liability is £11,192. Had the interest been deductible, his 40% band would have given relief of £2,480, not £1,240."
+        answer: "Emil's liability is £11,192. Had the interest been deductible, his 40% band would have given relief of £2,480, not £1,240."
       },
       traps: [
         { wrong: "Mortgage interest is deducted from the property profit.", right: "For residential lettings by individuals it gives a 20% tax reducer instead." },
@@ -226,7 +226,7 @@
         { t: "Non-savings income", d: "Income other than savings and dividends, such as employment, trading, pension and property income." }
       ],
       example: {
-        scenario: "Saskia Penhallow has a pension of £16,000, bank interest of £4,000 and dividends of £3,060 in 2025/26.",
+        scenario: "Ewa Kang has a pension of £16,000, bank interest of £4,000 and dividends of £3,060 in 2025/26.",
         steps: [
           "Non-savings: £16,000 - £12,570 = £3,430 taxable, at 20% = £686.",
           "Starting rate: £5,000 - £3,430 = £1,570 of savings at 0%.",
@@ -234,7 +234,7 @@
           "Remaining savings £4,000 - £1,570 - £1,000 = £1,430 at 20% = £286.",
           "Dividends: £500 at 0%; £2,560 at 8.75% = £224. Total tax = £686 + £286 + £224 = £1,196."
         ],
-        answer: "Saskia's income tax liability is £1,196."
+        answer: "Ewa's income tax liability is £1,196."
       },
       traps: [
         { wrong: "The starting rate is always available.", right: "Only if taxable non-savings income is below £5,000." },
@@ -279,14 +279,14 @@
         { t: "Ex interest", d: "Sold without the right to the next interest payment, which goes to the seller." }
       ],
       example: {
-        scenario: "Barnaby Coultwell holds £36,000 (nominal) of 5% gilts paying interest on 30 June and 31 December. He sells them cum interest on 31 August 2025. He also has bank interest of £700 and £300 of interest in a cash ISA.",
+        scenario: "Florin Fujita holds £36,000 (nominal) of 5% gilts paying interest on 30 June and 31 December. He sells them cum interest on 31 August 2025. He also has bank interest of £700 and £300 of interest in a cash ISA.",
         steps: [
           "He receives the 30 June 2025 interest: £36,000 x 5% x 6/12 = £900.",
-          "Sold cum interest, the buyer gets the December payment; Barnaby is taxed on interest from 1 July to 31 August: £36,000 x 5% x 2/12 = £300.",
+          "Sold cum interest, the buyer gets the December payment; Florin is taxed on interest from 1 July to 31 August: £36,000 x 5% x 2/12 = £300.",
           "Bank interest £700 is taxable; the ISA interest of £300 is exempt.",
           "Taxable savings income = £900 + £300 + £700 = £1,900."
         ],
-        answer: "Barnaby's taxable savings income is £1,900; the buyer is relieved for the £300 accrued to Barnaby."
+        answer: "Florin's taxable savings income is £1,900; the buyer is relieved for the £300 accrued to Florin."
       },
       traps: [
         { wrong: "Unused ISA allowance carries forward.", right: "The £20,000 limit is for each tax year only." },
@@ -306,8 +306,8 @@
     // b4a: property business profit and losses
     {
       id: "b4a-01", o: "b4a", type: "num", marks: 2, diff: 1,
-      stem: "Rhona Talbrook lets an unfurnished house for £1,100 a month throughout 2025/26 and uses the accruals basis. Her costs for the year are shown below. What is her property business profit for 2025/26? Give your answer to the nearest £.",
-      table: { caption: "Rhona Talbrook: costs of the letting, 2025/26", head: ["Cost", "£"], rows: [["Repairs to the boiler and gutters", "1,800"], ["Letting agent's fees", "1,320"], ["Buildings insurance", "560"], ["Building a rear extension", "12,000"]] },
+      stem: "Wanjiru Kovalenko lets an unfurnished house for £1,100 a month throughout 2025/26 and uses the accruals basis. Her costs for the year are shown below. What is her property business profit for 2025/26? Give your answer to the nearest £.",
+      table: { caption: "Wanjiru Kovalenko: costs of the letting, 2025/26", head: ["Cost", "£"], rows: [["Repairs to the boiler and gutters", "1,800"], ["Letting agent's fees", "1,320"], ["Buildings insurance", "560"], ["Building a rear extension", "12,000"]] },
       answer: { value: 9520, dp: 0, unit: "£" },
       steps: [
         "Rent = 12 x £1,100 = £13,200.",
@@ -315,20 +315,20 @@
         "Property business profit = £13,200 - £3,680 = £9,520."
       ],
       why: "Revenue costs incurred wholly and exclusively for the letting are deducted. An extension improves the property, so it is capital expenditure and gives no deduction from property income.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4a-02", o: "b4a", type: "mc", marks: 2, diff: 2,
-      stem: "Gwilym Fairhurst uses the accruals basis. He let a flat from 6 July 2025 at £900 a month, payable monthly in advance. The tenant paid the rent due on 6 March 2026 late, on 20 April 2026. Gwilym's allowable expenses for 2025/26 were £1,450. What is his property business profit for 2025/26?",
+      stem: "Gaurav Hussain uses the accruals basis. He let a flat from 6 July 2025 at £900 a month, payable monthly in advance. The tenant paid the rent due on 6 March 2026 late, on 20 April 2026. Gaurav's allowable expenses for 2025/26 were £1,450. What is his property business profit for 2025/26?",
       options: ["£6,650", "£5,750", "£9,350", "£8,100"],
       answer: 0,
       wrong: { 1: "This leaves out the March rent because it was paid after 5 April; under the accruals basis rent is taxed for the period it covers.", 2: "This taxes 12 months of rent, but the flat was let only from 6 July 2025: 9 months.", 3: "This is the rent with no deduction for the £1,450 of expenses." },
       why: "The accruals basis taxes the rent for the 9 months from 6 July 2025 to 5 April 2026, £8,100, whether or not it was paid by the year end. Profit = £8,100 - £1,450 = £6,650.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4a-03", o: "b4a", type: "num", marks: 2, diff: 2,
-      stem: "Dewi Arranmoor's property receipts are well below £150,000 and he has not elected out of the cash basis. In 2025/26 he received rents of £14,400, which include £1,200 paid in March 2026 for April 2026. He paid allowable expenses of £3,100 during 2025/26, including a £400 plumber's bill for work done in March 2025. What is his property business profit for 2025/26? Give your answer to the nearest £.",
+      stem: "Omar Janssens's property receipts are well below £150,000 and he has not elected out of the cash basis. In 2025/26 he received rents of £14,400, which include £1,200 paid in March 2026 for April 2026. He paid allowable expenses of £3,100 during 2025/26, including a £400 plumber's bill for work done in March 2025. What is his property business profit for 2025/26? Give your answer to the nearest £.",
       answer: { value: 11300, dp: 0, unit: "£" },
       steps: [
         "Under the cash basis, rent is taxed when received: £14,400, including the £1,200 received in advance.",
@@ -336,20 +336,20 @@
         "Property business profit = £14,400 - £3,100 = £11,300."
       ],
       why: "The cash basis applies automatically to property receipts of £150,000 or less. Receipts are taxed and expenses deducted in the tax year the cash moves, whichever period they relate to.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4a-04", o: "b4a", type: "mc", marks: 2, diff: 2,
-      stem: "Marisol Quenby lets a furnished flat. In 2025/26 she replaced its worn sofa with a larger, better one costing £1,600; a sofa like the old one would have cost £1,200. She sold the old sofa for £150. What deduction may Marisol claim in 2025/26 for the sofa?",
+      stem: "Tomoko Mbatha lets a furnished flat. In 2025/26 she replaced its worn sofa with a larger, better one costing £1,600; a sofa like the old one would have cost £1,200. She sold the old sofa for £150. What deduction may Tomoko claim in 2025/26 for the sofa?",
       options: ["£1,450", "£1,600", "£1,200", "£1,050"],
       answer: 3,
       wrong: { 0: "This deducts the cost of the better sofa; the improvement part of £400 gives no relief.", 1: "This is the full cost, with no restriction for the improvement and no deduction of the £150 received.", 2: "This restricts the cost to like for like but forgets to deduct the £150 received for the old sofa." },
       why: "Replacement of domestic items relief gives the cost of a like-for-like replacement, £1,200, less the proceeds of the old item, £150: £1,050.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4a-05", o: "b4a", type: "mr", marks: 2, diff: 1,
-      stem: "Hamish Elvery lets a house he owns to tenants. Which TWO of the following costs are deductible in working out his property business profit?",
+      stem: "Darius Valdez lets a house he owns to tenants. Which TWO of the following costs are deductible in working out his property business profit?",
       options: [
         "Replacing broken roof tiles after a storm",
         "Building a conservatory at the back of the house",
@@ -360,22 +360,22 @@
       answer: [0, 2],
       wrong: { 1: "A conservatory is an improvement: capital expenditure, not deductible.", 3: "The first furnishing of a let house gets no relief; only replacements qualify.", 4: "Repaying the loan itself is capital and never deductible." },
       why: "A repair that restores the roof and the agent's fees are revenue costs incurred wholly and exclusively for the letting, so both are deducted.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4a-06", o: "b4a", type: "num", marks: 2, diff: 2,
-      stem: "Kezia Morrant lets two houses. In 2025/26 house A made a profit of £8,200 and house B a loss of £1,500. She has a property business loss of £3,400 brought forward from 2024/25. What is her taxable property income for 2025/26? Give your answer to the nearest £.",
+      stem: "Hania Girard lets two houses. In 2025/26 house A made a profit of £8,200 and house B a loss of £1,500. She has a property business loss of £3,400 brought forward from 2024/25. What is her taxable property income for 2025/26? Give your answer to the nearest £.",
       answer: { value: 3300, dp: 0, unit: "£" },
       steps: [
         "Both houses are one property business: £8,200 - £1,500 = £6,700.",
         "Less the loss brought forward: £6,700 - £3,400 = £3,300."
       ],
       why: "All UK lettings are pooled into one property business, so the loss on house B is netted against house A. The brought forward loss is then set against the first available property profit.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4a-07", o: "b4a", type: "mc", marks: 2, diff: 1,
-      stem: "Kester Blaymire's lettings made a loss of £6,000 in 2025/26. He also earns a salary of £40,000. How is the loss relieved?",
+      stem: "Ravi Vidal's lettings made a loss of £6,000 in 2025/26. He also earns a salary of £40,000. How is the loss relieved?",
       options: [
         "Against his salary of 2025/26",
         "Against his salary of 2024/25, then 2025/26",
@@ -385,11 +385,11 @@
       answer: 2,
       wrong: { 0: "A property business loss cannot be set against employment income.", 1: "There is no carry back of a property business loss.", 3: "Property losses are not set against capital gains." },
       why: "A property business loss is carried forward and set against the first later property business profits. It never reduces employment or other income.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4a-08", o: "b4a", type: "match", marks: 2, diff: 2,
-      stem: "Tamsin Holloway's property receipts are £24,000 a year and she has made no election. Are the following statements about her property business true or false?",
+      stem: "Carmen Igwe's property receipts are £24,000 a year and she has made no election. Are the following statements about her property business true or false?",
       rows: [
         "Rent she receives in advance in March 2026 for April 2026 is taxed in 2025/26.",
         "A repair bill relating to 2025/26 but paid in May 2026 is deducted in 2025/26.",
@@ -399,11 +399,11 @@
       cols: ["True", "False"],
       answer: [0, 1, 1, 0],
       why: "With receipts of £150,000 or less the cash basis applies: receipts are taxed when received and expenses deducted when paid. She may elect for the accruals basis. Property profit is non-savings income.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4a-09", o: "b4a", type: "num", marks: 2, diff: 3,
-      stem: "Ruairi Penkethman uses the accruals basis. He let house 1 for £750 a month all through 2025/26, but when its tenant left in March 2026 she owed £1,500 that Ruairi will never recover. He let house 2 from 6 October 2025 for £1,000 a month. Expenses were £2,100 for house 1 and £900 for house 2, plus £300 for advertising house 2 in September 2025. What is his property business profit for 2025/26? Give your answer to the nearest £.",
+      stem: "Sanjay Odhiambo uses the accruals basis. He let house 1 for £750 a month all through 2025/26, but when its tenant left in March 2026 she owed £1,500 that Sanjay will never recover. He let house 2 from 6 October 2025 for £1,000 a month. Expenses were £2,100 for house 1 and £900 for house 2, plus £300 for advertising house 2 in September 2025. What is his property business profit for 2025/26? Give your answer to the nearest £.",
       answer: { value: 10200, dp: 0, unit: "£" },
       steps: [
         "House 1: rent 12 x £750 = £9,000, less irrecoverable rent £1,500 and expenses £2,100 = £5,400.",
@@ -411,7 +411,7 @@
         "Property business profit = £5,400 + £4,800 = £10,200."
       ],
       why: "Under the accruals basis, rent due is taxed but rent that proves irrecoverable is deducted. Both houses are one business, and advertising for a tenant is a revenue expense of the letting.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4a-10", o: "b4a", type: "mc", marks: 2, diff: 1,
@@ -420,11 +420,11 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: all UK lettings form one property business.", 1: "Statement 1 is also correct: property income is non-savings income.", 3: "Both statements are correct." },
       why: "An individual's UK lettings are one property business, so profits and losses on different properties are netted; the result is taxed as non-savings income.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4a-11", o: "b4a", type: "mc", marks: 2, diff: 2,
-      stem: "Lowri Strachan bought a flat in 2025 and let it furnished. Which of the following costs is NOT deductible from her rents?",
+      stem: "Consuelo Arslan bought a flat in 2025 and let it furnished. Which of the following costs is NOT deductible from her rents?",
       options: [
         "Council tax she paid while the flat was let",
         "Insurance of the building and its contents",
@@ -434,11 +434,11 @@
       answer: 3,
       wrong: { 0: "Council tax paid by the landlord while the property is let is a deductible expense.", 1: "Insurance is a revenue cost incurred wholly for the letting.", 2: "Redecoration is a repair, a revenue cost of the letting." },
       why: "Replacement of domestic items relief covers only replacements. The first furnishing of a let property is capital, so it gives no deduction.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4a-12", o: "b4a", type: "num", marks: 2, diff: 2,
-      stem: "Anwen Crosthwaite lets a furnished house for £850 a month all through 2025/26 and uses the accruals basis. She pays the council tax and utilities, £1,900 for the year. She replaced the washing machine with a similar model for £480; the old one was scrapped for nothing. She also spent £700 on redecoration. What is her property business profit? Give your answer to the nearest £.",
+      stem: "Yetunde Achterberg lets a furnished house for £850 a month all through 2025/26 and uses the accruals basis. She pays the council tax and utilities, £1,900 for the year. She replaced the washing machine with a similar model for £480; the old one was scrapped for nothing. She also spent £700 on redecoration. What is her property business profit? Give your answer to the nearest £.",
       answer: { value: 7120, dp: 0, unit: "£" },
       steps: [
         "Rent = 12 x £850 = £10,200.",
@@ -446,11 +446,11 @@
         "Property business profit = £10,200 - £3,080 = £7,120."
       ],
       why: "Costs the landlord bears for the let house are deductible. The washing machine is a like-for-like replacement with no sale proceeds, so its full cost qualifies for replacement of domestic items relief.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4a-13", o: "b4a", type: "mc", marks: 2, diff: 2,
-      stem: "Bryony Kettleby's receipts from her property business are £162,000 for 2025/26. On which basis is her property business profit worked out?",
+      stem: "Farah Park's receipts from her property business are £162,000 for 2025/26. On which basis is her property business profit worked out?",
       options: [
         "The accruals basis, as her receipts exceed £150,000",
         "The cash basis, as it is the default for property businesses",
@@ -459,21 +459,21 @@
       ],
       answer: 0,
       wrong: { 1: "The cash basis is the default only for receipts of £150,000 or less.", 2: "Above £150,000 there is no choice: the accruals basis must be used.", 3: "The limit for the cash basis for property is £150,000." },
-      why: "The cash basis applies to a property business only where receipts are £150,000 or less. Bryony's receipts are above the limit, so the accruals basis applies.",
-      rev: []
+      why: "The cash basis applies to a property business only where receipts are £150,000 or less. Farah's receipts are above the limit, so the accruals basis applies.",
+      rev: ['solve', 'fact']
     },
     {
       id: "b4a-14", o: "b4a", type: "mc", marks: 2, diff: 2,
-      stem: "Caspar Lindqvist let a house from 6 December 2025 at £2,400 a quarter, payable in advance on 6 December and 6 March. Both payments were made on time. His allowable expenses for 2025/26 were £500 and he has elected for the accruals basis. What is his property business profit for 2025/26?",
+      stem: "Xolani Romero let a house from 6 December 2025 at £2,400 a quarter, payable in advance on 6 December and 6 March. Both payments were made on time. His allowable expenses for 2025/26 were £500 and he has elected for the accruals basis. What is his property business profit for 2025/26?",
       options: ["£4,300", "£2,700", "£3,200", "£1,900"],
       answer: 1,
       wrong: { 0: "This taxes both payments received, £4,800, as the cash basis would; under the accruals basis only 4 months' rent is taxed.", 2: "This is the rent for the 4 months with no deduction for expenses.", 3: "This taxes only the first quarter's rent, £2,400, leaving out the month from 6 March to 5 April 2026." },
       why: "Under the accruals basis, rent is taxed for 6 December 2025 to 5 April 2026: 4 months x £800 = £3,200. Profit = £3,200 - £500 = £2,700.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4a-15", o: "b4a", type: "mc", marks: 2, diff: 3,
-      stem: "Fenella Oxspring has a property business loss of £5,000 brought forward. In 2025/26 her property business profit is £3,200 and her only other income is a salary of £11,000. How is the loss used?",
+      stem: "Ayesha Kapoor has a property business loss of £5,000 brought forward. In 2025/26 her property business profit is £3,200 and her only other income is a salary of £11,000. How is the loss used?",
       options: [
         "£3,200 against the 2025/26 profit, with £1,800 carried forward",
         "£3,200 against the property profit and £1,800 against the salary",
@@ -483,12 +483,12 @@
       answer: 0,
       wrong: { 1: "A property loss cannot be set against employment income.", 2: "The loss must be set against the first available property profit, even if the personal allowance is wasted.", 3: "No claim is needed and there is no choice: the loss is set off automatically as far as possible." },
       why: "A brought forward property loss is set against the first later property business profits as far as possible, with no option to hold it back. The unused £1,800 is carried forward.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // b4b: rent-a-room relief
     {
       id: "b4b-01", o: "b4b", type: "num", marks: 2, diff: 1,
-      stem: "Odette Rawcliffe lets a furnished room in her home to a lodger. Her gross receipts for 2025/26 are £9,600 and her expenses on the letting are £1,850. What is the lowest amount of property income she can be taxed on for 2025/26? Give your answer to the nearest £.",
+      stem: "Viktoria Bergstrom lets a furnished room in her home to a lodger. Her gross receipts for 2025/26 are £9,600 and her expenses on the letting are £1,850. What is the lowest amount of property income she can be taxed on for 2025/26? Give your answer to the nearest £.",
       answer: { value: 2100, dp: 0, unit: "£" },
       steps: [
         "Gross receipts of £9,600 exceed the rent-a-room limit of £7,500, so the letting is not exempt.",
@@ -496,20 +496,20 @@
         "Alternative basis: £9,600 - £7,500 = £2,100; this is the lower, so she elects for it."
       ],
       why: "Where gross receipts exceed £7,500, the taxpayer may choose between receipts less actual expenses and receipts less £7,500. Expenses are below £7,500, so the alternative basis is lower.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4b-02", o: "b4b", type: "mc", marks: 2, diff: 1,
-      stem: "Piran Hatherleigh lets a furnished room in his home to a student. Gross receipts for 2025/26 are £6,900 and his expenses are £2,400. He makes no election. What is his taxable property income from the letting?",
+      stem: "Leandro Zielinski lets a furnished room in his home to a student. Gross receipts for 2025/26 are £6,900 and his expenses are £2,400. He makes no election. What is his taxable property income from the letting?",
       options: ["Nil", "£4,500", "£6,900", "A loss of £600"],
       answer: 0,
       wrong: { 1: "This is the normal profit, but receipts below £7,500 are exempt.", 2: "Receipts are not taxed in full; they are within the rent-a-room limit.", 3: "There is no loss: the relief does not create one, and the normal profit is positive." },
       why: "Rent-a-room relief exempts gross receipts of £7,500 or less from furnished lettings in the taxpayer's own home, unless he elects out.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4b-03", o: "b4b", type: "num", marks: 2, diff: 2,
-      stem: "Yolanda Prestbury lets two furnished rooms in her home. Gross receipts for 2025/26 are £11,200 and her expenses are £4,300. What is the lowest taxable property income she can have from the lettings? Give your answer to the nearest £.",
+      stem: "Daniela Grasso lets two furnished rooms in her home. Gross receipts for 2025/26 are £11,200 and her expenses are £4,300. What is the lowest taxable property income she can have from the lettings? Give your answer to the nearest £.",
       answer: { value: 3700, dp: 0, unit: "£" },
       steps: [
         "Gross receipts of £11,200 are over £7,500.",
@@ -517,20 +517,20 @@
         "Alternative basis: £11,200 - £7,500 = £3,700, the lower figure."
       ],
       why: "With receipts over the limit, she can elect for the alternative basis, gross receipts less £7,500, because her actual expenses are less than £7,500.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4b-04", o: "b4b", type: "mc", marks: 2, diff: 2,
-      stem: "Ivor Drummond lets a furnished room in his home. Gross receipts are £8,400 for 2025/26 and expenses are £3,000. He wants the lowest taxable figure. How much property income is taxable?",
+      stem: "Mateo Dogan lets a furnished room in his home. Gross receipts are £8,400 for 2025/26 and expenses are £3,000. He wants the lowest taxable figure. How much property income is taxable?",
       options: ["£5,400", "Nil", "£900", "£8,400"],
       answer: 2,
       wrong: { 0: "This is the normal basis, which is higher than the alternative basis here.", 1: "Receipts exceed £7,500, so they are not fully exempt.", 3: "The receipts are not taxed in full: he may deduct expenses or the £7,500." },
       why: "Receipts exceed £7,500. Normal basis £8,400 - £3,000 = £5,400; alternative basis £8,400 - £7,500 = £900. He elects for the lower, £900.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4b-05", o: "b4b", type: "mc", marks: 2, diff: 3,
-      stem: "Henrietta Kilbride lets a furnished room in her home. Gross receipts for 2025/26 are £5,500, but heavy repairs took her expenses to £6,800. What should she do to obtain the best tax result?",
+      stem: "Ngozi Iqbal lets a furnished room in her home. Gross receipts for 2025/26 are £5,500, but heavy repairs took her expenses to £6,800. What should she do to obtain the best tax result?",
       options: [
         "Nothing: the receipts are exempt and the loss is relieved automatically",
         "Elect for the alternative basis to give a loss of £2,000",
@@ -540,7 +540,7 @@
       answer: 2,
       wrong: { 0: "When receipts are exempt, the expenses are ignored too, so no loss arises unless she elects out.", 1: "The alternative basis applies only to receipts above £7,500 and never gives a loss.", 3: "A property loss is carried forward against property profits; it cannot be set against other income." },
       why: "Exempt receipts take the expenses with them. Electing out of the relief taxes the letting on the normal basis, which gives a property loss of £1,300 to carry forward.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4b-06", o: "b4b", type: "mr", marks: 2, diff: 2,
@@ -555,11 +555,11 @@
       answer: [0, 2],
       wrong: { 1: "The flat is not in the owner's own home and is unfurnished.", 3: "The owner does not live in the house while it is let, so it is not her residence.", 4: "The cottage is not the owner's main residence." },
       why: "The relief covers furnished accommodation in the taxpayer's own main residence. Charges for meals are part of the gross receipts but do not stop the relief.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4b-07", o: "b4b", type: "num", marks: 2, diff: 2,
-      stem: "Selwyn Abercorn's lodger pays £150 a week for a furnished room in Selwyn's home and £30 a week for meals, for 52 weeks of 2025/26. Selwyn's expenses, including food, are £2,900. What is the lowest taxable property income Selwyn can have from the lodger? Give your answer to the nearest £.",
+      stem: "Taro Fontaine's lodger pays £150 a week for a furnished room in Taro's home and £30 a week for meals, for 52 weeks of 2025/26. Taro's expenses, including food, are £2,900. What is the lowest taxable property income Taro can have from the lodger? Give your answer to the nearest £.",
       answer: { value: 1860, dp: 0, unit: "£" },
       steps: [
         "Gross receipts = 52 x (£150 + £30) = £9,360.",
@@ -567,16 +567,16 @@
         "Alternative basis: £9,360 - £7,500 = £1,860, the lower figure."
       ],
       why: "The rent-a-room limit is tested on gross receipts, including charges for meals. Receipts exceed £7,500, and the alternative basis gives the lower figure.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4b-08", o: "b4b", type: "mc", marks: 2, diff: 2,
-      stem: "Ottoline Marchbank lets a furnished room in her home for £650 a month for the whole of 2025/26. Her expenses are £1,000. What is her lowest taxable property income from the letting?",
+      stem: "Efua Engel lets a furnished room in her home for £650 a month for the whole of 2025/26. Her expenses are £1,000. What is her lowest taxable property income from the letting?",
       options: ["Nil", "£6,800", "£300", "£7,800"],
       answer: 2,
       wrong: { 0: "Gross receipts of £7,800 exceed £7,500, so they are not exempt.", 1: "This is the normal basis, which is higher than the alternative basis.", 3: "This is the gross rent with no relief at all." },
       why: "Gross receipts are 12 x £650 = £7,800. Normal basis £6,800; alternative basis £7,800 - £7,500 = £300, the lower.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4b-09", o: "b4b", type: "match", marks: 2, diff: 2,
@@ -589,11 +589,11 @@
       cols: ["Exempt", "Alternative basis", "Normal basis"],
       answer: [0, 1, 2],
       why: "£7,000 is within the £7,500 limit: exempt. £12,000 less £7,500 (£4,500) is below £12,000 less £2,000. £9,000 less £7,800 (£1,200) is below £9,000 less £7,500 (£1,500).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4b-10", o: "b4b", type: "num", marks: 2, diff: 2,
-      stem: "Gethin Saltmarsh lets a furnished room in his home. Gross receipts are £10,000 for 2025/26 and his expenses are £8,100. What is the lowest taxable property income he can have from the letting? Give your answer to the nearest £.",
+      stem: "Joao Adeyemi lets a furnished room in his home. Gross receipts are £10,000 for 2025/26 and his expenses are £8,100. What is the lowest taxable property income he can have from the letting? Give your answer to the nearest £.",
       answer: { value: 1900, dp: 0, unit: "£" },
       steps: [
         "Gross receipts of £10,000 exceed £7,500.",
@@ -601,8 +601,8 @@
         "Alternative basis: £10,000 - £7,500 = £2,500.",
         "The normal basis is lower: £1,900."
       ],
-      why: "When actual expenses exceed £7,500, the normal basis gives the lower figure, so Gethin does not elect for the alternative basis.",
-      rev: []
+      why: "When actual expenses exceed £7,500, the normal basis gives the lower figure, so Joao does not elect for the alternative basis.",
+      rev: ['solve', 'fact']
     },
     {
       id: "b4b-11", o: "b4b", type: "mc", marks: 2, diff: 1,
@@ -611,20 +611,20 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: the relief is for lettings in the taxpayer's own home.", 1: "Statement 1 is also correct: the relief covers furnished accommodation.", 3: "Both are conditions of the relief." },
       why: "Rent-a-room relief applies to furnished accommodation let in the individual's own main residence.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4b-12", o: "b4b", type: "mc", marks: 2, diff: 2,
-      stem: "Romilly Ashdown's rent-a-room receipts for 2025/26 exceed £7,500 and she wants to be taxed on the alternative basis. By when must she make the election?",
+      stem: "Nadia Ozols's rent-a-room receipts for 2025/26 exceed £7,500 and she wants to be taxed on the alternative basis. By when must she make the election?",
       options: ["31 January 2027", "5 April 2026", "31 January 2028", "5 April 2029"],
       answer: 2,
       wrong: { 0: "31 January 2027 is the filing date for the 2025/26 online return, not the end of the election period.", 1: "The election may be made after the end of the tax year.", 3: "This is four years after the end of the tax year, a different time limit." },
       why: "An election for the alternative basis is made within 12 months of 31 January following the end of the tax year: for 2025/26, by 31 January 2028.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4b-13", o: "b4b", type: "num", marks: 2, diff: 2,
-      stem: "Hester Calloway let a furnished room in her home to a lodger for 40 weeks of 2025/26 at £190 a week. Her expenses were £950. What is the lowest taxable property income she can have from the letting? Give your answer to the nearest £.",
+      stem: "Ayana Papadopoulos let a furnished room in her home to a lodger for 40 weeks of 2025/26 at £190 a week. Her expenses were £950. What is the lowest taxable property income she can have from the letting? Give your answer to the nearest £.",
       answer: { value: 100, dp: 0, unit: "£" },
       steps: [
         "Gross receipts = 40 x £190 = £7,600: just over £7,500.",
@@ -632,7 +632,7 @@
         "Alternative basis: £7,600 - £7,500 = £100, the lower."
       ],
       why: "Receipts only slightly above the limit make the alternative basis very valuable: only the excess over £7,500 is taxed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4b-14", o: "b4b", type: "mc", marks: 2, diff: 2,
@@ -646,11 +646,11 @@
       answer: 1,
       wrong: { 0: "This is correct: gross receipts less the £7,500 limit.", 2: "This is correct: below £7,500 of expenses, the £7,500 gives the bigger deduction.", 3: "This is correct: the amount is taxed as property income." },
       why: "Under the alternative basis no actual expenses are deducted; the £7,500 takes their place.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4b-15", o: "b4b", type: "num", marks: 2, diff: 3,
-      stem: "Emrys Waldegrave is a higher rate taxpayer with a salary of £70,000. He lets a furnished room in his home: gross receipts for 2025/26 are £13,000 and expenses £4,000. He chooses the treatment that gives the lowest tax. How much income tax is payable on the letting? Give your answer to the nearest £.",
+      stem: "Ulf Andersen is a higher rate taxpayer with a salary of £70,000. He lets a furnished room in his home: gross receipts for 2025/26 are £13,000 and expenses £4,000. He chooses the treatment that gives the lowest tax. How much income tax is payable on the letting? Give your answer to the nearest £.",
       answer: { value: 2200, dp: 0, unit: "£" },
       steps: [
         "Normal basis: £13,000 - £4,000 = £9,000; alternative basis: £13,000 - £7,500 = £5,500.",
@@ -658,52 +658,52 @@
         "His salary already uses the basic rate band, so the £5,500 is taxed at 40%: £2,200."
       ],
       why: "Rent-a-room income is non-savings income taxed at the taxpayer's marginal rate. With a salary of £70,000, all of it falls in the higher rate band.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // b4c: premiums for short leases
     {
       id: "b4c-01", o: "b4c", type: "num", marks: 2, diff: 1,
-      stem: "On 6 June 2025 Alastair Pembury granted a 15-year lease of a shop for a premium of £40,000. How much of the premium is property income for 2025/26? Give your answer to the nearest £.",
+      stem: "On 6 June 2025 Obinna Abbasi granted a 15-year lease of a shop for a premium of £40,000. How much of the premium is property income for 2025/26? Give your answer to the nearest £.",
       answer: { value: 28800, dp: 0, unit: "£" },
       steps: [
         "Part not taxed as income = £40,000 x 2% x (15 - 1) = £11,200.",
         "Property income = £40,000 - £11,200 = £28,800."
       ],
       why: "For a lease of 50 years or less, the premium less 2% of it for each complete year after the first is taxed as property income in the year the lease is granted.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4c-02", o: "b4c", type: "mc", marks: 2, diff: 2,
-      stem: "Beatrix Holroyd granted a 21-year lease of a warehouse in 2025/26 for a premium of £60,000. How much of the premium is taxed as property income?",
+      stem: "Thandi Bautista granted a 21-year lease of a warehouse in 2025/26 for a premium of £60,000. How much of the premium is taxed as property income?",
       options: ["£24,000", "£34,800", "£60,000", "£36,000"],
       answer: 3,
       wrong: { 0: "This is the part that is not income: £60,000 x 2% x 20.", 1: "This takes 2% for all 21 years instead of for the 20 years after the first.", 2: "Only part of a premium for a short lease is income." },
       why: "Property income = £60,000 - (£60,000 x 2% x (21 - 1)) = £60,000 - £24,000 = £36,000, or 60% of the premium.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4c-03", o: "b4c", type: "num", marks: 2, diff: 1,
-      stem: "Crispin Arkwright granted a 40-year lease of an office in 2025/26 for a premium of £25,000. How much property income arises from the premium? Give your answer to the nearest £.",
+      stem: "Pradeep Novak granted a 40-year lease of an office in 2025/26 for a premium of £25,000. How much property income arises from the premium? Give your answer to the nearest £.",
       answer: { value: 5500, dp: 0, unit: "£" },
       steps: [
         "Part not taxed as income = £25,000 x 2% x (40 - 1) = £19,500.",
         "Property income = £25,000 - £19,500 = £5,500."
       ],
       why: "The longer the lease, the smaller the income part: 2% comes off for each year after the first, leaving 22% for a 40-year lease.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4c-04", o: "b4c", type: "mc", marks: 2, diff: 1,
-      stem: "Delphine Corrigan granted a 55-year lease of a factory unit in 2025/26 for a premium of £80,000. How much of the premium is property income?",
+      stem: "Katarzyna Tran granted a 55-year lease of a factory unit in 2025/26 for a premium of £80,000. How much of the premium is property income?",
       options: ["Nil", "£80,000", "£35,200", "£1,600"],
       answer: 0,
       wrong: { 1: "Only a premium for a lease of 50 years or less gives property income.", 2: "The formula for short leases does not apply to a 55-year lease.", 3: "There is no part of the premium taxed as income for a lease of over 50 years." },
       why: "A premium for a lease of more than 50 years is not property income; it is dealt with as a capital disposal.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4c-05", o: "b4c", type: "num", marks: 2, diff: 2,
-      stem: "On 6 July 2025 Evander Ruskell granted a 10-year lease of a workshop for a premium of £18,000 and rent of £6,000 a year, payable monthly. He uses the accruals basis. His allowable expenses for 2025/26 were £1,100. What is his property business profit for 2025/26? Give your answer to the nearest £.",
+      stem: "On 6 July 2025 Umar Yildiz granted a 10-year lease of a workshop for a premium of £18,000 and rent of £6,000 a year, payable monthly. He uses the accruals basis. His allowable expenses for 2025/26 were £1,100. What is his property business profit for 2025/26? Give your answer to the nearest £.",
       answer: { value: 18160, dp: 0, unit: "£" },
       steps: [
         "Premium taxed = £18,000 - (£18,000 x 2% x 9) = £18,000 - £3,240 = £14,760.",
@@ -711,20 +711,20 @@
         "Profit = £14,760 + £4,500 - £1,100 = £18,160."
       ],
       why: "The income part of a premium is added to the rents of the property business for the year the lease is granted, and the business's expenses are deducted from the total.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4c-06", o: "b4c", type: "mc", marks: 2, diff: 2,
-      stem: "Fleur Abernethy granted a 2-year lease of a lock-up garage in 2025/26 for a premium of £10,000. How much of the premium is property income?",
+      stem: "Xin Tesfaye granted a 2-year lease of a lock-up garage in 2025/26 for a premium of £10,000. How much of the premium is property income?",
       options: ["£9,600", "£10,000", "£200", "£9,800"],
       answer: 3,
       wrong: { 0: "This takes 2% for both years instead of for the one year after the first.", 1: "Only a 1-year lease has the whole premium taxed as income.", 2: "This is the part that is not income." },
       why: "Property income = £10,000 - (£10,000 x 2% x (2 - 1)) = £10,000 - £200 = £9,800.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4c-07", o: "b4c", type: "mc", marks: 2, diff: 2,
-      stem: "On 6 January 2026 Godric Lyndhurst granted a 20-year lease for a premium. When is the income part of the premium taxed?",
+      stem: "On 6 January 2026 Pavel Nikolaidis granted a 20-year lease for a premium. When is the income part of the premium taxed?",
       options: [
         "Spread evenly over the 20 years of the lease",
         "In 2026/27, the first full tax year of the lease",
@@ -734,31 +734,31 @@
       answer: 2,
       wrong: { 0: "The income part is not spread over the life of the lease.", 1: "It is taxed in the tax year of grant, which is 2025/26.", 3: "Tax arises when the lease is granted, not when it ends." },
       why: "The income part of a premium for a short lease is treated as rent received when the lease is granted, all in that tax year.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4c-08", o: "b4c", type: "num", marks: 2, diff: 1,
-      stem: "Harriet Wyndlow granted a 26-year lease of a shop in 2025/26 for a premium of £30,000. How much of the premium is property income? Give your answer to the nearest £.",
+      stem: "Yara Ulloa granted a 26-year lease of a shop in 2025/26 for a premium of £30,000. How much of the premium is property income? Give your answer to the nearest £.",
       answer: { value: 15000, dp: 0, unit: "£" },
       steps: [
         "Part not taxed as income = £30,000 x 2% x 25 = £15,000.",
         "Property income = £30,000 - £15,000 = £15,000."
       ],
       why: "For a 26-year lease, 2% x 25 = 50% of the premium is capital and 50% is property income.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4c-09", o: "b4c", type: "match", marks: 2, diff: 2,
-      stem: "Isadora Fenwick grants four leases in 2025/26, each for a premium. Match each lease to the percentage of its premium that is property income.",
+      stem: "Nilufar Andrade grants four leases in 2025/26, each for a premium. Match each lease to the percentage of its premium that is property income.",
       rows: ["A 1-year lease", "An 11-year lease", "A 31-year lease", "A 51-year lease"],
       cols: ["100%", "80%", "40%", "0%"],
       answer: [0, 1, 2, 3],
       why: "Income part = 100% - 2% x (n - 1): 1 year 100%, 11 years 80%, 31 years 40%. A lease of over 50 years gives no property income.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4c-10", o: "b4c", type: "mc", marks: 2, diff: 2,
-      stem: "Jasper Ellingham receives a premium of £50,000 for granting a 30-year lease. How is the part of the premium that is NOT property income treated?",
+      stem: "Hideo Ekwueme receives a premium of £50,000 for granting a 30-year lease. How is the part of the premium that is NOT property income treated?",
       options: [
         "It is exempt from tax altogether",
         "It is a part disposal of the property for capital gains tax",
@@ -768,11 +768,11 @@
       answer: 1,
       wrong: { 0: "It is not exempt; it is a capital receipt.", 2: "It is not income at all, and the income part is not spread.", 3: "A premium is not savings income." },
       why: "Only the income part is property income. The rest, 2% x (n - 1) of the premium, is a capital receipt, a part disposal for capital gains tax.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4c-11", o: "b4c", type: "num", marks: 2, diff: 3,
-      stem: "On 6 October 2025 Kirsty Monteagle granted a 12-year lease of an office for a premium of £50,000 and rent of £4,800 a year, payable quarterly in advance. She uses the accruals basis and paid £700 for repairs to the office in 2025/26. What is her property business profit for 2025/26? Give your answer to the nearest £.",
+      stem: "On 6 October 2025 Priya Koh granted a 12-year lease of an office for a premium of £50,000 and rent of £4,800 a year, payable quarterly in advance. She uses the accruals basis and paid £700 for repairs to the office in 2025/26. What is her property business profit for 2025/26? Give your answer to the nearest £.",
       answer: { value: 40700, dp: 0, unit: "£" },
       steps: [
         "Premium taxed = £50,000 - (£50,000 x 2% x 11) = £50,000 - £11,000 = £39,000.",
@@ -780,72 +780,72 @@
         "Profit = £39,000 + £2,400 - £700 = £40,700."
       ],
       why: "The income part of the premium and the rent for the months let are both property income of 2025/26; the repairs are deducted.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4c-12", o: "b4c", type: "mc", marks: 2, diff: 2,
-      stem: "Leopold Hartigan granted a 25-year lease in 2025/26 for a premium of £45,000. How much of the premium is property income?",
+      stem: "Sven Popescu granted a 25-year lease in 2025/26 for a premium of £45,000. How much of the premium is property income?",
       options: ["£23,400", "£22,500", "£21,600", "£45,000"],
       answer: 0,
       wrong: { 1: "This takes 2% for all 25 years, not the 24 after the first.", 2: "This is the part that is not income, 48% of the premium.", 3: "Only part of a short lease premium is income." },
       why: "Property income = £45,000 - (£45,000 x 2% x 24) = £45,000 - £21,600 = £23,400, or 52% of the premium.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4c-13", o: "b4c", type: "num", marks: 2, diff: 2,
-      stem: "Morwenna Treloar is a higher rate taxpayer whose salary uses up her basic rate band. In 2025/26 she granted a 6-year lease of a garage for a premium of £20,000; she has no other property income or expenses. How much income tax arises on the premium? Give your answer to the nearest £.",
+      stem: "Halima Quispe has a salary of £70,000, which uses up her basic rate band, and no other income. In 2025/26 she granted a 6-year lease of a garage for a premium of £20,000; she has no other property income or expenses. How much income tax arises on the premium? Give your answer to the nearest £.",
       answer: { value: 7200, dp: 0, unit: "£" },
       steps: [
         "Property income = £20,000 - (£20,000 x 2% x 5) = £18,000.",
         "Taxed at 40%: £18,000 x 40% = £7,200."
       ],
-      why: "The income part is non-savings income taxed at the landlord's marginal rate; the basic rate band is used, so it is taxed at 40%.",
-      rev: []
+      why: "The income part is non-savings income taxed at the landlord's marginal rate. Her salary uses the basic rate band and her total income of £88,000 stays below £100,000, so all of it is taxed at 40%.",
+      rev: ['solve', 'fact']
     },
     // b4d: finance costs on residential lettings
     {
       id: "b4d-01", o: "b4d", type: "num", marks: 2, diff: 1,
-      stem: "Niamh Coldbrook lets a house to tenants. In 2025/26 rents were £18,000, allowable expenses other than finance costs £3,200 and mortgage interest on the house £6,500. What is her property business profit for 2025/26? Give your answer to the nearest £.",
+      stem: "Mirela Esposito lets a house to tenants. In 2025/26 rents were £18,000, allowable expenses other than finance costs £3,200 and mortgage interest on the house £6,500. What is her property business profit for 2025/26? Give your answer to the nearest £.",
       answer: { value: 14800, dp: 0, unit: "£" },
       steps: [
         "Mortgage interest on a residential letting is not deducted.",
         "Property business profit = £18,000 - £3,200 = £14,800."
       ],
       why: "For individuals letting residential property, finance costs are not deducted in working out profit; they give a 20% tax reducer instead (here 20% x £6,500 = £1,300).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4d-02", o: "b4d", type: "num", marks: 2, diff: 1,
-      stem: "Oswin Hargreave lets a flat. In 2025/26 rents were £12,000, other allowable expenses £2,500 and interest on the loan used to buy the flat £4,200. What tax reducer does the interest give him for 2025/26? Give your answer to the nearest £.",
+      stem: "Rodrigo Jaramillo lets a flat. In 2025/26 rents were £12,000, other allowable expenses £2,500 and interest on the loan used to buy the flat £4,200. His only other income is a salary of £30,000. What tax reducer does the interest give him for 2025/26? Give your answer to the nearest £.",
       answer: { value: 840, dp: 0, unit: "£" },
       steps: [
         "Property business profit = £12,000 - £2,500 = £9,500.",
         "Tax reducer = 20% x lower of £4,200 (interest) and £9,500 (profit) = 20% x £4,200 = £840."
       ],
       why: "Finance costs on residential lettings give relief as a basic rate tax reducer of 20% of the lower of the finance costs and the property business profits.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4d-03", o: "b4d", type: "mc", marks: 2, diff: 2,
-      stem: "Philippa Strand lets a house. In 2025/26 rents were £9,000, other allowable expenses £4,000 and mortgage interest £7,000. What tax reducer is she given for 2025/26?",
+      stem: "Zehra Wong lets a house. In 2025/26 rents were £9,000, other allowable expenses £4,000 and mortgage interest £7,000. Her only other income is a salary of £28,000. What tax reducer is she given for 2025/26?",
       options: ["£1,400", "£600", "Nil", "£1,000"],
       answer: 3,
       wrong: { 0: "This is 20% of all the interest; the reducer is limited by the property profit of £5,000.", 1: "This takes 20% of the interest less the other expenses, which is not how the limit works.", 2: "The interest is not deducted, so there is a profit of £5,000 and a reducer is due." },
       why: "Property profit = £9,000 - £4,000 = £5,000. Reducer = 20% x lower of £7,000 and £5,000 = £1,000. The unused £2,000 of interest is carried forward.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4d-04", o: "b4d", type: "mc", marks: 2, diff: 2,
-      stem: "Quentin Bellamy lets a shop to a retailer. In 2025/26 rents were £15,000, interest on the loan to buy the shop £5,000 and other allowable expenses £1,000. What is his property business profit?",
+      stem: "Bilal Ito lets a shop to a retailer. In 2025/26 rents were £15,000, interest on the loan to buy the shop £5,000 and other allowable expenses £1,000. What is his property business profit?",
       options: ["£9,000", "£14,000", "£13,000", "£10,000"],
       answer: 0,
       wrong: { 1: "This treats the shop as residential, adding back the interest; commercial lettings deduct interest in full.", 2: "This deducts 20% of the interest as if it were a tax reducer.", 3: "This deducts the interest but leaves out the other expenses." },
       why: "The restriction on finance costs applies only to residential lettings. Interest on a commercial property is deducted in full: £15,000 - £5,000 - £1,000 = £9,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4d-05", o: "b4d", type: "mr", marks: 2, diff: 2,
-      stem: "Rosalind Ebworth lets houses to tenants and also lets a shop. Which TWO of the following costs give her relief only as a 20% tax reducer?",
+      stem: "Monica Ong lets houses to tenants and also lets a shop. Which TWO of the following costs are NOT deducted in working out her property business profit, but give her relief as a tax reducer instead?",
       options: [
         "Interest on the mortgage of a let house",
         "The fee for arranging the mortgage on a let house",
@@ -856,22 +856,22 @@
       answer: [0, 1],
       wrong: { 2: "The shop is commercial: its interest is deducted in full from rents.", 3: "Agent's fees are ordinary expenses deducted in full.", 4: "Capital repayments are not deductible and give no reducer." },
       why: "Finance costs of residential lettings, including mortgage interest and arrangement fees, are not deducted from profit; they give a basic rate tax reducer.",
-      rev: []
+      rev: ['fact']
     },
     {
       id: "b4d-06", o: "b4d", type: "num", marks: 2, diff: 2,
-      stem: "Sebastian Murchie has £1,500 of finance costs on residential lettings carried forward unrelieved from 2024/25. In 2025/26 his mortgage interest is £3,000 and his property business profit is £10,000. What tax reducer is he given for 2025/26? Give your answer to the nearest £.",
+      stem: "Zuberi Okada has £1,500 of finance costs on residential lettings carried forward unrelieved from 2024/25. In 2025/26 his mortgage interest is £3,000 and his property business profit is £10,000. His only other income is a salary of £40,000. What tax reducer is he given for 2025/26? Give your answer to the nearest £.",
       answer: { value: 900, dp: 0, unit: "£" },
       steps: [
         "Finance costs available = £1,500 brought forward + £3,000 = £4,500.",
         "Tax reducer = 20% x lower of £4,500 and £10,000 = £900."
       ],
       why: "Finance costs that could not be relieved because profits were too low are carried forward and added to the next year's finance costs.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4d-07", o: "b4d", type: "mc", marks: 2, diff: 2,
-      stem: "Thea Graveney, a higher rate taxpayer, pays £8,000 of mortgage interest on a let house, and her property profit is well above that. What is the effect on her of the restriction on finance costs, compared with deducting the interest?",
+      stem: "Hira Xu, a higher rate taxpayer, pays £8,000 of mortgage interest on a let house, and her property profit is well above that. What is the effect on her of the restriction on finance costs, compared with deducting the interest?",
       options: [
         "None: she gets relief at 40% either way",
         "She gets relief at 20% instead of 40%, costing her £1,600",
@@ -881,7 +881,7 @@
       answer: 1,
       wrong: { 0: "The reducer is always at 20%, not her marginal rate.", 2: "She still gets 20% relief through the tax reducer.", 3: "This is 40% of the interest, her whole relief under deduction, not the relief she loses." },
       why: "Deducting £8,000 would have saved £3,200 at 40%; the reducer saves £1,600 at 20%. She loses £1,600 of relief.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4d-08", o: "b4d", type: "mc", marks: 2, diff: 2,
@@ -890,11 +890,11 @@
       answer: 1,
       wrong: { 0: "Statement 1 is wrong: companies deduct their finance costs in full, and statement 2 is right.", 2: "Statement 1 is wrong: the restriction does not apply to companies.", 3: "Statement 2 is correct: individuals letting houses, furnished or not, are restricted." },
       why: "The restriction applies to individuals letting residential property, furnished or unfurnished. Companies are outside it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4d-09", o: "b4d", type: "num", marks: 2, diff: 3,
-      stem: "Ulrich Penmaen's residential lettings show a profit of £6,000 for 2025/26 before a property business loss of £2,500 brought forward. His mortgage interest for the year is £4,000. What tax reducer is he given for 2025/26? Give your answer to the nearest £.",
+      stem: "Nasir Kato's residential lettings show a profit of £6,000 for 2025/26 before a property business loss of £2,500 brought forward. His mortgage interest for the year is £4,000. His only other income is a salary of £30,000. What tax reducer is he given for 2025/26? Give your answer to the nearest £.",
       answer: { value: 700, dp: 0, unit: "£" },
       steps: [
         "Property profit after the loss brought forward = £6,000 - £2,500 = £3,500.",
@@ -902,41 +902,41 @@
         "The unused £500 of interest is carried forward."
       ],
       why: "The reducer is limited by the property business profits after deducting brought forward property losses.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4d-10", o: "b4d", type: "match", marks: 2, diff: 2,
-      stem: "Verity Ashcombe lets two houses and pays mortgage interest on both. Are the following statements true or false?",
+      stem: "Emilia Visser lets two houses and pays mortgage interest on both. Are the following statements true or false?",
       rows: [
         "The interest is deducted when working out her property business profit.",
-        "Her relief for the interest cannot be more than 20% of her property business profit.",
+        "The relief she is given for the interest in 2025/26 is limited by reference to her property business profit for 2025/26.",
         "Interest that is not relieved in 2025/26 is lost.",
         "If she were a basic rate taxpayer, the restriction would cost her little or nothing."
       ],
       cols: ["True", "False"],
       answer: [1, 0, 1, 0],
-      why: "Interest is not deducted; the 20% reducer is on the lower of interest and profit, so it cannot exceed 20% of the profit. Unused interest is carried forward. A basic rate taxpayer gets 20% relief either way.",
-      rev: []
+      why: "Interest is not deducted; the reducer is worked out on the lower of the interest and the property profit, so the profit limits it. Unused interest is carried forward. A basic rate taxpayer gets 20% relief either way.",
+      rev: ['fact']
     },
     {
       id: "b4d-11", o: "b4d", type: "mc", marks: 2, diff: 2,
-      stem: "Wilfred Carrow lets a house and a shop. In 2025/26 total rents were £20,000 and other allowable expenses £4,000. Interest was £3,000 on the house mortgage and £2,000 on the shop loan. What is his property business profit?",
+      stem: "Giorgos Nowak lets a house and a shop. In 2025/26 total rents were £20,000 and other allowable expenses £4,000. Interest was £3,000 on the house mortgage and £2,000 on the shop loan. What is his property business profit?",
       options: ["£11,000", "£16,000", "£14,000", "£13,400"],
       answer: 2,
       wrong: { 0: "This deducts the house interest too; it gives a tax reducer instead.", 1: "This adds back the shop interest, which is deductible as the shop is commercial.", 3: "This deducts 20% of the house interest, mixing the reducer into the profit." },
       why: "Shop interest is deductible; house interest is not. Profit = £20,000 - £4,000 - £2,000 = £14,000, with a tax reducer of 20% x £3,000 = £600.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4d-12", o: "b4d", type: "num", marks: 2, diff: 2,
-      stem: "Xanthe Rudgwick lets two houses. In 2025/26 rents were £24,000, other allowable expenses £5,400 and mortgage interest £9,800. What tax reducer is she given for 2025/26? Give your answer to the nearest £.",
+      stem: "Selin Dahl lets two houses. In 2025/26 rents were £24,000, other allowable expenses £5,400 and mortgage interest £9,800. Her only other income is a salary of £35,000. What tax reducer is she given for 2025/26? Give your answer to the nearest £.",
       answer: { value: 1960, dp: 0, unit: "£" },
       steps: [
         "Property business profit = £24,000 - £5,400 = £18,600.",
         "Tax reducer = 20% x lower of £9,800 and £18,600 = £1,960."
       ],
       why: "The interest is below the property profit, so the reducer is 20% of all of it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4d-13", o: "b4d", type: "mc", marks: 2, diff: 1,
@@ -945,20 +945,20 @@
       answer: 3,
       wrong: { 0: "Relief is not given at the marginal rate; that is the point of the restriction.", 1: "8.75% is the basic rate for dividends, nothing to do with finance costs.", 2: "40% is the higher rate, the relief lost by the restriction." },
       why: "The relief is a basic rate tax reducer: 20% of the lower of the finance costs and the property profits.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4d-14", o: "b4d", type: "mc", marks: 2, diff: 2,
-      stem: "Yorick Dunmore's residential property business profit for 2025/26 is £2,000 and his mortgage interest is £3,800. He had no finance costs brought forward. How much finance cost does he carry forward to 2026/27?",
+      stem: "Lorenzo Tamm's residential property business profit for 2025/26 is £2,000 and his mortgage interest is £3,800. He had no finance costs brought forward, and his only other income is a salary of £25,000. How much finance cost does he carry forward to 2026/27?",
       options: ["£1,800", "£360", "£3,800", "Nil"],
       answer: 0,
       wrong: { 1: "This is 20% of the excess, a tax figure; the amount carried forward is the cost itself.", 2: "£2,000 of the interest is relieved in 2025/26, so only the excess carries forward.", 3: "Unrelieved finance costs are carried forward, not lost." },
       why: "The reducer is 20% x lower of £3,800 and £2,000 = £400. The £1,800 of interest not relieved is carried forward to 2026/27.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4d-15", o: "b4d", type: "num", marks: 2, diff: 3,
-      stem: "Zinnia Blackett has a salary of £60,000. She lets a house: in 2025/26 rents were £15,000, other allowable expenses £2,000 and mortgage interest £5,000. She has no other income. What is her income tax liability for 2025/26? Give your answer to the nearest £.",
+      stem: "Fatima Goh has a salary of £60,000. She lets a house: in 2025/26 rents were £15,000, other allowable expenses £2,000 and mortgage interest £5,000. She has no other income. What is her income tax liability for 2025/26? Give your answer to the nearest £.",
       answer: { value: 15632, dp: 0, unit: "£" },
       steps: [
         "Property profit = £15,000 - £2,000 = £13,000 (interest not deducted).",
@@ -967,12 +967,12 @@
         "Less tax reducer 20% x £5,000 = £1,000. Liability = £15,632."
       ],
       why: "The property profit is taxed in full as non-savings income at her marginal rates; the interest is relieved only as a 20% reducer deducted from the tax.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // b4e: tax on savings and dividend income
     {
       id: "b4e-01", o: "b4e", type: "num", marks: 2, diff: 2,
-      stem: "Ffion Gartside has a salary of £14,000 and bank interest of £6,000 in 2025/26. What is her income tax liability? Give your answer to the nearest £.",
+      stem: "Magda Liu has a salary of £14,000 and bank interest of £6,000 in 2025/26. What is her income tax liability? Give your answer to the nearest £.",
       answer: { value: 572, dp: 0, unit: "£" },
       steps: [
         "Taxable non-savings income = £14,000 - £12,570 = £1,430, at 20% = £286.",
@@ -981,20 +981,20 @@
         "Remaining savings £6,000 - £3,570 - £1,000 = £1,430 at 20% = £286. Total £572."
       ],
       why: "Savings in the first £5,000 of taxable income are taxed at 0%, after taxable non-savings income; then a basic rate taxpayer has a £1,000 savings nil rate band.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4e-02", o: "b4e", type: "mc", marks: 2, diff: 2,
-      stem: "Gareth Inchbald has a salary of £60,000 and bank interest of £2,400 in 2025/26. How much income tax is charged on his interest?",
+      stem: "Nils Ghosh has a salary of £60,000 and bank interest of £2,400 in 2025/26. How much income tax is charged on his interest?",
       options: ["£760", "£560", "£960", "£380"],
       answer: 0,
       wrong: { 1: "This gives a £1,000 savings nil rate band, but he is a higher rate taxpayer with only £500.", 2: "This gives no savings nil rate band at all.", 3: "This taxes the interest at 20%, but his salary has used the basic rate band." },
-      why: "As a higher rate taxpayer, Gareth has a £500 savings nil rate band; the other £1,900 is taxed at 40% = £760.",
-      rev: []
+      why: "As a higher rate taxpayer, Nils has a £500 savings nil rate band; the other £1,900 is taxed at 40% = £760.",
+      rev: ['solve', 'fact']
     },
     {
       id: "b4e-03", o: "b4e", type: "num", marks: 2, diff: 2,
-      stem: "Hywel Brancaster has a salary of £40,000 and dividends of £6,100 in 2025/26. How much income tax is charged on his dividends? Give your answer to the nearest £.",
+      stem: "Nikos Jung has a salary of £40,000 and dividends of £6,100 in 2025/26. How much income tax is charged on his dividends? Give your answer to the nearest £.",
       answer: { value: 490, dp: 0, unit: "£" },
       steps: [
         "Taxable non-savings income = £40,000 - £12,570 = £27,430.",
@@ -1002,20 +1002,20 @@
         "Dividends: £500 at 0%; £5,600 at 8.75% = £490."
       ],
       why: "The first £500 of dividends is taxed at 0%; the rest within the basic rate band at the dividend basic rate of 8.75%.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4e-04", o: "b4e", type: "mc", marks: 2, diff: 2,
-      stem: "Iona Cheverell has a salary of £180,000 and bank interest of £3,000 in 2025/26. How much income tax is charged on her interest?",
+      stem: "Jia Nilsson has a salary of £180,000 and bank interest of £3,000 in 2025/26. How much income tax is charged on her interest?",
       options: ["£1,125", "£900", "£1,350", "£1,200"],
       answer: 2,
       wrong: { 0: "This gives a £500 savings nil rate band, but additional rate taxpayers have none.", 1: "This gives a £1,000 nil rate band, which is for basic rate taxpayers.", 3: "This taxes the interest at 40%, but her income is above £125,140." },
-      why: "Iona's taxable income is over £125,140, so she is an additional rate taxpayer with no savings nil rate band: £3,000 x 45% = £1,350.",
-      rev: []
+      why: "Jia's taxable income is over £125,140, so she is an additional rate taxpayer with no savings nil rate band: £3,000 x 45% = £1,350.",
+      rev: ['solve', 'fact']
     },
     {
       id: "b4e-05", o: "b4e", type: "num", marks: 2, diff: 3,
-      stem: "Jocasta Penrose has pension income of £10,000 and bank interest of £9,000 in 2025/26. What is her income tax liability? Give your answer to the nearest £.",
+      stem: "Zara Campos has pension income of £10,000 and bank interest of £9,000 in 2025/26. What is her income tax liability? Give your answer to the nearest £.",
       answer: { value: 86, dp: 0, unit: "£" },
       steps: [
         "The personal allowance of £12,570 covers the pension of £10,000 and £2,570 of the interest.",
@@ -1024,13 +1024,13 @@
         "Remaining £430 at 20% = £86."
       ],
       why: "With no taxable non-savings income, the full £5,000 starting rate band is available for savings, and then the £1,000 nil rate band of a basic rate taxpayer.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4e-06", o: "b4e", type: "mr", marks: 2, diff: 2,
       stem: "Which TWO of the following statements about 2025/26 are correct?",
       options: [
-        "An additional rate taxpayer has a dividend nil rate band of £500",
+        "Savings income in the first £5,000 of taxable income can be taxed at 0%",
         "The starting rate for savings applies whatever a person's non-savings income",
         "An additional rate taxpayer has no savings income nil rate band",
         "Income taxed in a nil rate band does not use up the basic rate band",
@@ -1038,12 +1038,12 @@
       ],
       answer: [0, 2],
       wrong: { 1: "The starting rate covers only savings within the first £5,000 of taxable income, so taxable non-savings income of £5,000 or more removes it.", 3: "Income in a nil rate band is still taxable income and uses up the band.", 4: "A higher rate taxpayer's savings nil rate band is £500." },
-      why: "The £500 dividend nil rate band is for every taxpayer, while the savings nil rate band is £1,000, £500 or nil depending on the taxpayer's highest rate band.",
-      rev: []
+      why: "Savings within the first £5,000 of taxable income can use the 0% starting rate, and the savings nil rate band is £1,000, £500 or nil depending on the taxpayer's highest rate band.",
+      rev: ['fact']
     },
     {
       id: "b4e-07", o: "b4e", type: "num", marks: 2, diff: 3,
-      stem: "Kenelm Ardsley has a salary of £48,170 and dividends of £10,100 in 2025/26. How much income tax is charged on his dividends? Give your answer to the nearest £.",
+      stem: "Cosmin Larsen has a salary of £48,170 and dividends of £10,100 in 2025/26. How much income tax is charged on his dividends? Give your answer to the nearest £.",
       answer: { value: 2840, dp: 0, unit: "£" },
       steps: [
         "Taxable non-savings income = £48,170 - £12,570 = £35,600, leaving £2,100 of the basic rate band.",
@@ -1052,7 +1052,7 @@
         "Remaining £10,100 - £500 - £1,600 = £8,000 at 33.75% = £2,700. Total £2,840."
       ],
       why: "The dividend nil rate band uses up part of the basic rate band, so less of the dividends falls at 8.75% and more at 33.75%.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4e-08", o: "b4e", type: "mc", marks: 2, diff: 1,
@@ -1066,11 +1066,11 @@
       answer: 3,
       wrong: { 0: "Non-savings income comes first, not savings.", 1: "Dividends are the top slice, after savings.", 2: "Dividends are taxed last, not first." },
       why: "Non-savings income is taxed first, then savings income, then dividend income as the top slice.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4e-09", o: "b4e", type: "num", marks: 2, diff: 2,
-      stem: "Lavinia Thursby has a salary of £30,000, bank interest of £3,000 and dividends of £4,500 in 2025/26. What is her income tax liability? Give your answer to the nearest £.",
+      stem: "Lina Moreau has a salary of £30,000, bank interest of £3,000 and dividends of £4,500 in 2025/26. What is her income tax liability? Give your answer to the nearest £.",
       answer: { value: 4236, dp: 0, unit: "£" },
       steps: [
         "Taxable non-savings income = £30,000 - £12,570 = £17,430, at 20% = £3,486.",
@@ -1078,30 +1078,30 @@
         "Savings: £1,000 at 0%; £2,000 at 20% = £400.",
         "Dividends: £500 at 0%; £4,000 at 8.75% = £350. Total £3,486 + £400 + £350 = £4,236."
       ],
-      why: "Each type of income is taxed in order with its own rates; as a basic rate taxpayer Lavinia has a £1,000 savings nil rate band and the £500 dividend nil rate band.",
-      rev: []
+      why: "Each type of income is taxed in order with its own rates; as a basic rate taxpayer Lina has a £1,000 savings nil rate band and the £500 dividend nil rate band.",
+      rev: ['solve', 'fact']
     },
     {
       id: "b4e-10", o: "b4e", type: "mc", marks: 2, diff: 3,
-      stem: "Morgan Selsdon has a salary of £36,000, bank interest of £1,000 and dividends of £15,000 in 2025/26. How much income tax is charged on the interest?",
+      stem: "Jonas Zaman has a salary of £36,000, bank interest of £1,000 and dividends of £15,000 in 2025/26. How much income tax is charged on the interest?",
       options: ["£100", "Nil", "£200", "£400"],
       answer: 0,
       wrong: { 1: "This gives the £1,000 nil rate band, but the dividends take his taxable income over £37,700, so he is a higher rate taxpayer.", 2: "This gives no savings nil rate band.", 3: "This taxes the interest at 40%, but the interest itself falls in the basic rate band." },
-      why: "Taxable income is £39,430, above £37,700, so Morgan is a higher rate taxpayer with a £500 nil rate band. The interest falls in the basic rate band: £500 at 0%, £500 at 20% = £100.",
-      rev: []
+      why: "Taxable income is £39,430, above £37,700, so Jonas is a higher rate taxpayer with a £500 nil rate band. The interest falls in the basic rate band: £500 at 0%, £500 at 20% = £100.",
+      rev: ['solve', 'fact']
     },
     {
       id: "b4e-11", o: "b4e", type: "match", marks: 2, diff: 1,
-      stem: "Nerys Coldharbour received the following income in 2025/26. Match each item to the type of income it is taxed as.",
+      stem: "Camila Karam received the following income in 2025/26. Match each item to the type of income it is taxed as.",
       rows: ["Interest on a bank deposit account", "A dividend from a UK company", "Interest on government stocks (gilts)", "Rent from a let flat"],
       cols: ["Non-savings", "Savings", "Dividend"],
       answer: [1, 2, 1, 0],
       why: "Bank interest and gilt interest are savings income; company dividends are dividend income; property income is non-savings income.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4e-12", o: "b4e", type: "num", marks: 2, diff: 3,
-      stem: "Osric Fellgate has a salary of £70,000, bank interest of £1,800 and dividends of £3,700 in 2025/26. What is his income tax liability? Give your answer to the nearest £.",
+      stem: "Yuto Ferrer has a salary of £70,000, bank interest of £1,800 and dividends of £3,700 in 2025/26. What is his income tax liability? Give your answer to the nearest £.",
       answer: { value: 17032, dp: 0, unit: "£" },
       steps: [
         "Taxable non-savings income = £70,000 - £12,570 = £57,430: £37,700 x 20% = £7,540; £19,730 x 40% = £7,892.",
@@ -1110,7 +1110,7 @@
         "Total = £7,540 + £7,892 + £520 + £1,080 = £17,032."
       ],
       why: "His salary uses the basic rate band, so savings above the £500 nil rate band are taxed at 40% and dividends above £500 at 33.75%.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4e-13", o: "b4e", type: "mc", marks: 2, diff: 2,
@@ -1124,16 +1124,16 @@
       answer: 1,
       wrong: { 0: "This is correct: banks pay interest gross.", 2: "This is correct: gilt interest is paid gross.", 3: "This is correct: nil rate band income is taxable income taxed at 0%." },
       why: "Dividends carry no tax credit; the amount received is the taxable dividend income, and there is nothing to deduct from the liability.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4e-14", o: "b4e", type: "mc", marks: 2, diff: 3,
-      stem: "Petra Wolstenholme has a salary of £49,050 and dividends of £2,020 in 2025/26. How much income tax is charged on her dividends?",
+      stem: "Shirin Aguirre has a salary of £49,050 and dividends of £2,020 in 2025/26. How much income tax is charged on her dividends?",
       options: ["£208", "£377", "£133", "£333"],
       answer: 3,
       wrong: { 0: "This lets the dividend nil rate band sit outside the basic rate band, so too much is taxed at 8.75%.", 1: "This gives no dividend nil rate band.", 2: "This taxes all the dividends above £500 at 8.75%, ignoring the higher rate." },
       why: "Taxable salary £36,480 leaves £1,220 of the basic rate band. £500 at 0% uses part of it; £720 at 8.75% = £63; £800 at 33.75% = £270. Total £333.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4e-15", o: "b4e", type: "mc", marks: 2, diff: 1,
@@ -1147,17 +1147,17 @@
       answer: 0,
       wrong: { 1: "These are the savings nil rate bands, not the dividend nil rate band.", 2: "Additional rate taxpayers also have the £500 dividend nil rate band.", 3: "£5,000 is the starting rate band for savings." },
       why: "Every individual has a £500 dividend nil rate band, whatever their rate of tax.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // b4f: tax-free investments and the accrued income scheme
     {
       id: "b4f-01", o: "b4f", type: "mc", marks: 2, diff: 1,
-      stem: "In May 2025 Quilla Ravensworth paid £12,000 into a cash ISA. What is the most she can pay into a stocks and shares ISA in the rest of 2025/26?",
+      stem: "In May 2025 Nanami Morel paid £12,000 into a cash ISA. What is the most she can pay into a stocks and shares ISA in the rest of 2025/26?",
       options: ["£8,000", "£20,000", "£12,000", "Nil"],
       answer: 0,
       wrong: { 1: "The £20,000 is the overall limit for all ISAs, not for each.", 2: "This is what she has already paid in, not what is left.", 3: "She may hold more than one kind of ISA in the same tax year within the overall limit." },
       why: "The ISA limit is £20,000 a tax year across all ISAs. She has used £12,000, so £8,000 remains.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4f-02", o: "b4f", type: "mr", marks: 2, diff: 1,
@@ -1172,41 +1172,41 @@
       answer: [0, 2],
       wrong: { 1: "Bank interest is taxable savings income.", 3: "Dividends outside an ISA are taxable dividend income.", 4: "Gilt interest is taxable savings income." },
       why: "Income within an ISA is exempt, and premium bond prizes are exempt. Other interest and dividends are taxable.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4f-03", o: "b4f", type: "num", marks: 2, diff: 2,
-      stem: "Rafferty Glenholm received the investment income below in 2025/26. What is his taxable savings income? Give your answer to the nearest £.",
-      table: { caption: "Rafferty Glenholm: investment income, 2025/26", head: ["Source", "£"], rows: [["Bank deposit interest", "1,800"], ["Interest on a cash ISA", "600"], ["Interest on NS&I savings certificates", "250"], ["Premium bond prize", "100"], ["Interest on gilts", "900"]] },
+      stem: "Wiremu Leon received the investment income below in 2025/26. What is the total of his savings income that is taxable, before any starting rate or savings nil rate band is applied? Give your answer to the nearest £.",
+      table: { caption: "Wiremu Leon: investment income, 2025/26", head: ["Source", "£"], rows: [["Bank deposit interest", "1,800"], ["Interest on a cash ISA", "600"], ["Interest on NS&I savings certificates", "250"], ["Premium bond prize", "100"], ["Interest on gilts", "900"]] },
       answer: { value: 2700, dp: 0, unit: "£" },
       steps: [
         "Exempt: ISA interest £600, savings certificate interest £250 and the premium bond prize £100.",
         "Taxable savings income = £1,800 + £900 = £2,700."
       ],
       why: "ISA income, NS&I savings certificate interest and premium bond prizes are exempt. Bank and gilt interest are taxable savings income.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4f-04", o: "b4f", type: "mc", marks: 2, diff: 3,
-      stem: "Sorcha Lindale held £30,000 (nominal) of 4% gilts, with interest paid on 30 June and 31 December. She received the interest on 30 June 2025 and sold the gilts cum interest on 31 October 2025. How much savings income from the gilts is taxed on her in 2025/26?",
+      stem: "Dagny Vogel held £30,000 (nominal) of 4% gilts, with interest paid on 30 June and 31 December. She received the interest on 30 June 2025 and sold the gilts cum interest on 31 October 2025. How much savings income from the gilts is taxed on her in 2025/26?",
       options: ["£600", "£1,000", "£1,200", "£400"],
       answer: 1,
       wrong: { 0: "This ignores the accrued income scheme, which taxes her on the interest built up to the sale.", 2: "This taxes a full year of interest, but she sold the gilts on 31 October.", 3: "This is only the accrued interest, leaving out the £600 she received in June." },
       why: "She receives £30,000 x 4% x 6/12 = £600 in June. On the cum interest sale she is taxed on interest accrued from 1 July to 31 October: £30,000 x 4% x 4/12 = £400. Total £1,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4f-05", o: "b4f", type: "mc", marks: 2, diff: 3,
-      stem: "Tobias Merriott held £24,000 (nominal) of 5% gilts, with interest paid on 30 June and 31 December. He sold them ex interest on 30 November 2025, so he received both the June and the December 2025 payments. How much savings income from the gilts is taxed on him in 2025/26?",
+      stem: "Carlos Bondarenko held £24,000 (nominal) of 5% gilts, with interest paid on 30 June and 31 December. He sold them ex interest on 30 November 2025, so he received both the June and the December 2025 payments. How much savings income from the gilts is taxed on him in 2025/26?",
       options: ["£1,100", "£1,200", "£700", "£1,300"],
       answer: 0,
       wrong: { 1: "This taxes both payments in full, ignoring the relief for interest after the sale.", 2: "This taxes the June payment and only the interest to the sale date, leaving out the rest of the December payment.", 3: "This adds the relief instead of deducting it." },
       why: "Each payment is £24,000 x 5% x 6/12 = £600. Sold ex interest, he is relieved for the interest after the sale, December: £24,000 x 5% x 1/12 = £100. Taxable = £600 + £600 - £100 = £1,100.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4f-06", o: "b4f", type: "mc", marks: 2, diff: 2,
-      stem: "Ulrika Hembury has never held any securities other than £4,000 (nominal) of gilts, which she sold cum interest during 2025/26. How is she taxed on the gilts?",
+      stem: "Paulina Navarro has never held any securities other than £4,000 (nominal) of gilts, which she sold cum interest during 2025/26. How is she taxed on the gilts?",
       options: [
         "On the interest accrued to the date of sale, under the accrued income scheme",
         "On the interest she actually received in 2025/26 only",
@@ -1216,25 +1216,25 @@
       answer: 1,
       wrong: { 0: "The accrued income scheme does not apply where the nominal value is £5,000 or less.", 2: "Gilt interest is taxable savings income.", 3: "The starting rate depends on her other income, not on the gilts." },
       why: "The accrued income scheme does not apply when the nominal value of a person's securities is £5,000 or less throughout the tax year and the year before; she is taxed only on interest received.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4f-07", o: "b4f", type: "match", marks: 2, diff: 2,
-      stem: "Vaughan Ellesmere is planning his savings for 2025/26. Are the following statements true or false?",
+      stem: "Hakan Kovacs is planning his savings for 2025/26. Are the following statements true or false?",
       rows: [
         "He may pay £20,000 into a cash ISA and nothing into other ISAs.",
         "If he pays in only £5,000 this year, he may pay in £35,000 next year.",
-        "Dividends on shares in his stocks and shares ISA are exempt from income tax.",
+        "Gains on investments in his stocks and shares ISA are exempt from capital gains tax.",
         "Interest on his cash ISA counts towards his savings income nil rate band."
       ],
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
-      why: "The £20,000 limit can all go into one kind of ISA. Unused allowance is lost. ISA income is exempt, so it is not taxable income and uses no nil rate band.",
-      rev: []
+      why: "The £20,000 limit can all go into one kind of ISA. Unused allowance is lost. ISA income and gains are exempt, so ISA interest is not taxable income and uses no nil rate band.",
+      rev: ['fact']
     },
     {
       id: "b4f-08", o: "b4f", type: "num", marks: 2, diff: 3,
-      stem: "Winifred Aske is a higher rate taxpayer whose salary uses up her basic rate band. Her bank interest is £2,500 a year. She moves £20,000 of her bank savings, which earn 4% a year, into a cash ISA paying the same rate. How much income tax will this save her each year? Give your answer to the nearest £.",
+      stem: "Marta Dvorak is a higher rate taxpayer whose salary uses up her basic rate band. Her bank interest is £2,500 a year. She moves £20,000 of her bank savings, which earn 4% a year, into a cash ISA paying the same rate. How much income tax will this save her each year? Give your answer to the nearest £.",
       answer: { value: 320, dp: 0, unit: "£" },
       steps: [
         "Interest moved into the ISA = £20,000 x 4% = £800, now exempt.",
@@ -1242,7 +1242,7 @@
         "Tax saved = £800 x 40% = £320."
       ],
       why: "The interest moved into the ISA would have been taxed at 40%, as her nil rate band is still used by the interest left outside.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4f-09", o: "b4f", type: "mc", marks: 2, diff: 2,
@@ -1251,16 +1251,16 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: gilts are exempt assets for capital gains tax.", 1: "Statement 1 is also correct: the interest is taxable savings income.", 3: "Both statements are correct." },
       why: "Gilt interest is taxable savings income received gross; gains on gilts are exempt from capital gains tax.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4f-10", o: "b4f", type: "mc", marks: 2, diff: 1,
-      stem: "Xavier Thrupp paid only £8,000 into ISAs in 2024/25. What is the most he can pay into ISAs in 2025/26?",
+      stem: "Kunle Schulz paid only £8,000 into ISAs in 2024/25. What is the most he can pay into ISAs in 2025/26?",
       options: ["£32,000", "£12,000", "£28,000", "£20,000"],
       answer: 3,
       wrong: { 0: "Unused allowance of £12,000 cannot be carried forward and added to this year's.", 1: "This is the unused part of last year's limit, not this year's limit.", 2: "There is no carry forward of the unused allowance." },
       why: "The ISA limit is £20,000 for each tax year; unused allowance is lost at the end of the year.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4f-11", o: "b4f", type: "mr", marks: 2, diff: 2,
@@ -1275,28 +1275,28 @@
       answer: [0, 2],
       wrong: { 1: "The buyer is relieved for the part accrued to the seller.", 3: "The seller is taxed on the payment received, less relief for the part after the sale.", 4: "Accrued income is savings income, not a capital gain." },
       why: "The scheme taxes interest on the person who held the securities while it built up: the seller to the date of sale, the buyer from then on.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4f-12", o: "b4f", type: "num", marks: 2, diff: 2,
-      stem: "Yasmin Holtby received the income below in 2025/26. What is her total taxable savings and dividend income? Give your answer to the nearest £.",
-      table: { caption: "Yasmin Holtby: investment income, 2025/26", head: ["Source", "£"], rows: [["Dividends on shares in a stocks and shares ISA", "2,000"], ["Dividends on other shares", "1,400"], ["Bank deposit interest", "1,500"], ["Building society interest", "300"]] },
+      stem: "Tamara Korhonen received the income below in 2025/26. What is her total taxable savings and dividend income? Give your answer to the nearest £.",
+      table: { caption: "Tamara Korhonen: investment income, 2025/26", head: ["Source", "£"], rows: [["Dividends on shares in a stocks and shares ISA", "2,000"], ["Dividends on other shares", "1,400"], ["Bank deposit interest", "1,500"], ["Building society interest", "300"]] },
       answer: { value: 3200, dp: 0, unit: "£" },
       steps: [
         "ISA dividends of £2,000 are exempt.",
         "Taxable = £1,400 + £1,500 + £300 = £3,200."
       ],
       why: "Only income inside the ISA is exempt; dividends on other shares and bank and building society interest are taxable.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4f-13", o: "b4f", type: "mc", marks: 2, diff: 3,
-      stem: "Zebedee Fawcett bought £30,000 (nominal) of 4% gilts cum interest on 31 October 2025 and received the interest of £600 due on 31 December 2025. The seller had last received interest on 30 June 2025. How much savings income from the gilts is taxed on Zebedee in 2025/26?",
-      options: ["£600", "£400", "£200", "£1,000"],
+      stem: "Jakub Soto bought £18,000 (nominal) of 5% gilts cum interest on 30 September 2025, with interest paid on 31 May and 30 November. He received the interest of £450 due on 30 November 2025; the seller had last received interest on 31 May 2025. Jakub still held the gilts on 5 April 2026. How much savings income from the gilts is taxed on Jakub in 2025/26?",
+      options: ["£450", "£300", "£150", "£750"],
       answer: 2,
       wrong: { 0: "This ignores his relief for the interest accrued to the seller.", 1: "This is the seller's accrued interest, for which he gets relief, not his own income.", 3: "This adds the accrued interest instead of deducting it." },
-      why: "Buying cum interest, he receives £600 but is relieved for the 4 months accrued to the seller, £30,000 x 4% x 4/12 = £400. Taxable = £600 - £400 = £200.",
-      rev: []
+      why: "Buying cum interest, he receives £18,000 x 5% x 6/12 = £450 but is relieved for the 4 months from 1 June to 30 September accrued to the seller, £18,000 x 5% x 4/12 = £300. Taxable = £450 - £300 = £150.",
+      rev: ['fact']
     },
     {
       id: "b4f-14", o: "b4f", type: "mc", marks: 2, diff: 1,
@@ -1310,11 +1310,11 @@
       answer: 1,
       wrong: { 0: "Income inside an ISA is not taxed at all.", 2: "ISA dividends are not taxable, so the nil rate band does not come into it.", 3: "There is no tax when investments leave an ISA." },
       why: "Income from investments held in an ISA is exempt from income tax, so it is left out of the computation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "b4f-15", o: "b4f", type: "num", marks: 2, diff: 3,
-      stem: "Mabel Corriston held £12,000 (nominal) of 6% gilts with interest paid on 31 March and 30 September. She received the interest on 30 September 2025 and sold the gilts cum interest on 31 January 2026. She also had bank interest of £700. What is her taxable savings income for 2025/26? Give your answer to the nearest £.",
+      stem: "Aditi Yoshida held £12,000 (nominal) of 6% gilts with interest paid on 31 March and 30 September. She received the interest on 30 September 2025 and sold the gilts cum interest on 31 January 2026. She also had bank interest of £700. What is her taxable savings income for 2025/26? Give your answer to the nearest £.",
       answer: { value: 1300, dp: 0, unit: "£" },
       steps: [
         "Interest received 30 September 2025 = £12,000 x 6% x 6/12 = £360. (The 31 March 2025 payment fell in 2024/25.)",
@@ -1322,15 +1322,15 @@
         "Taxable savings income = £360 + £240 + £700 = £1,300."
       ],
       why: "The nominal value is over £5,000, so the accrued income scheme applies: on a cum interest sale the seller is taxed on interest built up to the date of sale.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
     {
       id: "mtq-b4-01", area: "b", o: ["b4a", "b4c", "b4d"],
-      scenario: "Ottilie Varnham has elected to use the accruals basis for her property business. In 2025/26 she let a house all year and a flat from 6 September 2025, both residential. Before letting the flat she furnished it for the first time, at a cost of £2,000. On 6 January 2026 she granted a 20-year lease of a shop she owns for a premium of £24,000 and rent of £9,000 a year, payable quarterly in advance from that date. She has a property business loss of £1,800 brought forward from 2024/25. Her only other income is a salary of £52,000. Her figures for 2025/26 are below.",
+      scenario: "Svetlana Nguyen has elected to use the accruals basis for her property business. In 2025/26 she let a house all year and a flat from 6 September 2025, both residential. Before letting the flat she furnished it for the first time, at a cost of £2,000. On 6 January 2026 she granted a 20-year lease of a shop she owns for a premium of £24,000 and rent of £9,000 a year, payable quarterly in advance from that date. She has a property business loss of £1,800 brought forward from 2024/25. Her only other income is a salary of £52,000. Her figures for 2025/26 are below.",
       table: {
-        caption: "Ottilie Varnham: lettings, 2025/26",
+        caption: "Svetlana Nguyen: lettings, 2025/26",
         head: ["Item", "House", "Flat", "Shop"],
         rows: [
           ["Rent", "£1,250 a month", "£800 a month", "£9,000 a year"],
@@ -1352,7 +1352,7 @@
             "Profit = £15,000 - £4,350 = £10,650."
           ],
           why: "Repairs and agent's fees are revenue costs; the like-for-like cooker qualifies for replacement of domestic items relief, less the £50 received for the old one.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b4-01-2", type: "mc", marks: 2, diff: 2,
@@ -1361,7 +1361,7 @@
           answer: 2,
           wrong: { 0: "This deducts the first furnishing of £2,000, which gets no relief.", 1: "This counts 8 months of rent; 6 September to 5 April is 7 months.", 3: "This counts 12 months of rent, but the flat was let only from 6 September." },
           why: "Rent for 6 September 2025 to 5 April 2026 is 7 x £800 = £5,600; less insurance £350 = £5,250. The first furniture is capital.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b4-01-3", type: "num", marks: 2, diff: 2,
@@ -1372,20 +1372,20 @@
             "Property income = £24,000 - £9,120 = £14,880."
           ],
           why: "A premium for a lease of 50 years or less is taxed as property income, less 2% for each year after the first, in the year of grant.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b4-01-4", type: "mc", marks: 2, diff: 2,
-          stem: "What tax reducer is Ottilie given for finance costs in 2025/26?",
+          stem: "What tax reducer is Svetlana given for finance costs in 2025/26?",
           options: ["£880", "£1,060", "£1,760", "Nil"],
           answer: 0,
           wrong: { 1: "This includes the shop interest, which is deductible in full as the shop is commercial.", 2: "This gives relief at 40%; the reducer is always at 20%.", 3: "Interest on a residential letting gives a reducer, not nothing." },
           why: "Only the house interest is restricted. Property profits are far above £4,400, so the reducer is 20% x £4,400 = £880.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b4-01-5", type: "match", marks: 2, diff: 2,
-          stem: "Are the following statements about Ottilie's property business true or false?",
+          stem: "Are the following statements about Svetlana's property business true or false?",
           rows: [
             "The interest on the shop loan is deducted from her rents.",
             "The loss brought forward may be set against her salary.",
@@ -1395,16 +1395,16 @@
           cols: ["True", "False"],
           answer: [0, 1, 1, 0],
           why: "Interest on commercial property is deductible. Property losses go only against later property profits. First furnishing gets no relief. Property income is non-savings income.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "mtq-b4-02", area: "b", o: ["b4b", "b4e", "b4f"],
-      scenario: "Cedric Ormesby is retired. He lets a furnished room in his home to a lodger and chooses whichever treatment of the letting gives the lowest taxable income. His income for 2025/26 is shown below. He has no other income and makes no other claims.",
+      scenario: "Vicente Falk is retired. He lets a furnished room in his home to a lodger and chooses whichever treatment of the letting gives the lowest taxable income. His income for 2025/26 is shown below. He has no other income and makes no other claims.",
       table: {
-        caption: "Cedric Ormesby: income, 2025/26",
+        caption: "Vicente Falk: income, 2025/26",
         head: ["Source", "£"],
         rows: [
           ["Pensions (non-savings income)", "15,170"],
@@ -1419,28 +1419,28 @@
       items: [
         {
           id: "mtq-b4-02-1", type: "num", marks: 2, diff: 1,
-          stem: "What is Cedric's taxable property income from the lodger for 2025/26? Give your answer to the nearest £.",
+          stem: "What is Vicente's taxable property income from the lodger for 2025/26? Give your answer to the nearest £.",
           answer: { value: 1300, dp: 0, unit: "£" },
           steps: [
             "Gross receipts of £8,800 exceed £7,500.",
             "Normal basis: £8,800 - £1,900 = £6,900; alternative basis: £8,800 - £7,500 = £1,300.",
             "He chooses the alternative basis: £1,300."
           ],
-          why: "With receipts above the rent-a-room limit, Cedric may elect to be taxed on receipts less £7,500, lower than receipts less his actual expenses.",
-          rev: []
+          why: "With receipts above the rent-a-room limit, Vicente may elect to be taxed on receipts less £7,500, lower than receipts less his actual expenses.",
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b4-02-2", type: "mr", marks: 2, diff: 1,
-          stem: "Which TWO of Cedric's receipts are exempt from income tax?",
+          stem: "Which TWO of Vicente's receipts are exempt from income tax?",
           options: ["Bank deposit interest", "Dividends on shares held directly", "Dividends on ISA shares", "Premium bond prize", "Pensions"],
           answer: [2, 3],
           wrong: { 0: "Bank interest is taxable savings income.", 1: "Dividends outside an ISA are taxable dividend income.", 4: "Pensions are taxable non-savings income." },
           why: "Income from investments in an ISA and premium bond prizes are exempt from income tax.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b4-02-3", type: "num", marks: 2, diff: 3,
-          stem: "How much income tax is charged on Cedric's bank interest for 2025/26? Give your answer to the nearest £.",
+          stem: "How much income tax is charged on Vicente's bank interest for 2025/26? Give your answer to the nearest £.",
           answer: { value: 360, dp: 0, unit: "£" },
           steps: [
             "Non-savings income = £15,170 + £1,300 (lodger) = £16,470; taxable = £16,470 - £12,570 = £3,900.",
@@ -1449,28 +1449,28 @@
             "Remaining £3,900 - £1,100 - £1,000 = £1,800 at 20% = £360."
           ],
           why: "Taxable non-savings income is under £5,000, so part of the starting rate band is left for savings; then a basic rate taxpayer's £1,000 nil rate band applies.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b4-02-4", type: "mc", marks: 2, diff: 2,
-          stem: "How much income tax is charged on Cedric's dividends for 2025/26?",
+          stem: "How much income tax is charged on Vicente's dividends for 2025/26?",
           options: ["£534", "£595", "£490", "£1,890"],
           answer: 2,
-          wrong: { 0: "This gives no dividend nil rate band.", 1: "This taxes the ISA dividends too, which are exempt.", 3: "This taxes the dividends at 33.75%, but Cedric's income is within the basic rate band." },
+          wrong: { 0: "This gives no dividend nil rate band.", 1: "This taxes the ISA dividends too, which are exempt.", 3: "This taxes the dividends at 33.75%, but Vicente's income is within the basic rate band." },
           why: "ISA dividends are exempt. Of the £6,100 taxable, £500 is taxed at 0% and £5,600 at 8.75% = £490, all within the basic rate band.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-b4-02-5", type: "mc", marks: 2, diff: 3,
-          stem: "£400 of Cedric's bank interest comes from £10,000 that he could have held in a cash ISA, paying the same interest. How much income tax would he have saved for 2025/26 by doing so?",
+          stem: "£400 of Vicente's bank interest comes from £10,000 that he could have held in a cash ISA, paying the same interest. For this task, take it that his starting rate band and savings nil rate band would still be used in full by his other interest, and that his taxable income is within the basic rate band. How much income tax would he have saved for 2025/26 by doing so?",
           options: ["Nil", "£80", "£160", "£400"],
           answer: 1,
-          wrong: { 0: "The interest is not all covered by the 0% bands: £1,800 is taxed at 20%.", 2: "This uses 40%, but Cedric is a basic rate taxpayer.", 3: "This is the interest itself, not the tax on it." },
+          wrong: { 0: "The 0% bands are used by his other interest, so the £400 would have been taxed at 20%.", 2: "This uses 40%, but Vicente is a basic rate taxpayer.", 3: "This is the interest itself, not the tax on it." },
           why: "The 0% bands are already used by his other interest, so the £400 is part of the slice taxed at 20%: the ISA would save £400 x 20% = £80.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };
