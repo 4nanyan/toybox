@@ -421,11 +421,11 @@
     },
     {
       id: "b6b-11", o: "b6b", type: "mc", marks: 2, diff: 3,
-      stem: "Wenna Carlyon earns a salary of £52,570; her friend Jory Tregear has a trading profit of £52,570. How much more NIC does Wenna pay than Jory for 2025/26, counting only their own contributions?",
+      stem: "Wenna Carlyon earns a salary of £52,570; her friend Treve Tregear has a trading profit of £52,570. How much more NIC does Wenna pay than Treve for 2025/26, counting only their own contributions?",
       options: ["£754", "£1,508", "£800", "£2,308"],
       answer: 0,
-      wrong: { 1: "This doubles the difference in the main rates over the whole band.", 2: "This charges the 2% difference on the whole earnings above £12,570.", 3: "This is Jory's class 4, not the difference." },
-      why: "Wenna: £37,700 x 8% + £2,300 x 2% = £3,062. Jory: £37,700 x 6% + £2,300 x 2% = £2,308. Difference £754, from 8% against 6% on £37,700.",
+      wrong: { 1: "This doubles the difference in the main rates over the whole band.", 2: "This charges the 2% difference on the whole earnings above £12,570.", 3: "This is Treve's class 4, not the difference." },
+      why: "Wenna: £37,700 x 8% + £2,300 x 2% = £3,062. Treve: £37,700 x 6% + £2,300 x 2% = £2,308. Difference £754, from 8% against 6% on £37,700.",
       rev: []
     },
     {

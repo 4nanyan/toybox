@@ -58,7 +58,7 @@
         { h: "What is in it", t: "Everything the person owned at death at **market value**: homes, investments, cash, cars, and the proceeds of a policy on their own life paid to the estate. A long-term UK resident's assets abroad are included." },
         { h: "Debts", t: "Deduct debts owed at death, such as a mortgage on the home, a credit card balance or **income tax owed**. A debt secured on a property comes off that property's value." },
         { h: "Funeral expenses", t: "Deduct **reasonable funeral expenses**. Costs of administering the estate after death, such as legal and probate fees, are **not** deductible." },
-        { h: "Exempt legacies", t: "Legacies to a **spouse or civil partner** and to a **charity** are exempt. What is left is the chargeable estate." },
+        { h: "Exempt legacies", t: "Legacies to a **spouse or civil partner** are exempt, whatever their size. Legacies to anyone else, children included, are chargeable. What is left is the chargeable estate." },
         { h: "Bands for the estate", t: "Set the residence nil rate band (if the home goes to direct descendants) first, then the nil rate band left after **gross chargeable transfers in the seven years before death**." },
         { h: "Tax", t: "The chargeable estate above the bands is taxed at **40%**. There is no taper relief and no annual exemption on the death estate." }
       ],
@@ -67,7 +67,7 @@
         steps: [
           { h: "Assets at death", t: "At market value, worldwide if long-term UK resident" },
           { h: "Less debts and funeral", t: "Mortgages, taxes owed, reasonable funeral costs" },
-          { h: "Less exempt legacies", t: "To a spouse or civil partner, or a charity" },
+          { h: "Less exempt legacies", t: "To a spouse or civil partner" },
           { h: "Less bands", t: "Residence band, then nil rate band left" },
           { h: "Tax at 40%", t: "On what remains" }
         ]
@@ -79,21 +79,21 @@
         { t: "Personal representatives", d: "The people who deal with a dead person's estate: executors named in a will, or administrators if there is none." }
       ],
       example: {
-        scenario: "Tobiah died on 20 January 2026; his wife survives him. He owned a house worth £600,000 with a mortgage of £100,000, shares of £250,000 and cash of £60,000. He owed £8,000 and his funeral cost £5,000. He left £100,000 to his wife, £20,000 to a charity, and the rest, including the house, to his niece. He gave £120,000 (after exemptions) to his niece in 2022.",
+        scenario: "Tobiah died on 20 January 2026; his wife survives him. He owned a house worth £600,000 with a mortgage of £100,000, shares of £250,000 and cash of £60,000. He owed £8,000 and his funeral cost £5,000. He left £100,000 to his wife and the rest, including the house, to his niece. He gave £120,000 (after exemptions) to his niece in 2022.",
         steps: [
           "Assets less mortgage: £600,000 - £100,000 + £250,000 + £60,000 = £810,000.",
           "Less debts £8,000 and funeral £5,000 = £797,000.",
-          "Less exempt legacies to his wife and the charity, £120,000: chargeable estate £677,000.",
+          "Less the exempt legacy to his wife, £100,000: chargeable estate £697,000.",
           "The house goes to his niece, not a direct descendant: no residence nil rate band.",
           "Nil rate band = £325,000 - £120,000 (the 2022 PET) = £205,000.",
-          "Tax = (£677,000 - £205,000) x 40% = £188,800."
+          "Tax = (£697,000 - £205,000) x 40% = £196,800."
         ],
-        answer: "Inheritance tax on Tobiah's estate is £188,800."
+        answer: "Inheritance tax on Tobiah's estate is £196,800."
       },
       traps: [
         { wrong: "Probate and legal fees reduce the estate.", right: "Only debts owed at death and reasonable funeral costs are deducted." },
         { wrong: "The annual exemption reduces the estate.", right: "Annual exemptions apply only to lifetime gifts." },
-        { wrong: "A legacy to a child is exempt.", right: "Only legacies to a spouse or civil partner, or to charity, are exempt." },
+        { wrong: "A legacy to a child is exempt.", right: "Only legacies to a spouse or civil partner are exempt." },
         { wrong: "Lifetime gifts do not affect the estate's tax.", right: "Chargeable gifts in the seven years before death use up the nil rate band first." }
       ],
       check: {
@@ -109,7 +109,7 @@
       icon: "handshake",
       points: [
         { h: "Why it exists", t: "Legacies to a spouse or civil partner are exempt, so the first to die often **leaves part of the nil rate band unused**. That unused part can pass to the survivor." },
-        { h: "What uses the band", t: "The first spouse's band is used by **chargeable legacies** (to children, friends and others) and by **chargeable transfers in the seven years before that death**. Exempt legacies to the survivor or a charity use none." },
+        { h: "What uses the band", t: "The first spouse's band is used by **chargeable legacies** (to children, friends and others) and by **chargeable transfers in the seven years before that death**. Exempt legacies to the survivor use none." },
         { h: "As a percentage", t: "Work out the **unused percentage** of the band in force at the first death. That percentage is applied to the band **at the survivor's death**: £325,000 in 2025/26." },
         { h: "Up to double", t: "If none was used, the survivor gets 100% more: a band of up to **£650,000** on death." },
         { h: "A claim", t: "The survivor's personal representatives must **claim** it. It is available only between spouses and civil partners, not unmarried partners." },
@@ -163,7 +163,8 @@
         { h: "Direct descendants", t: "Children and grandchildren, including **step-, adopted and foster children**, and their spouses or civil partners. Nephews, nieces, brothers, sisters and friends do not count." },
         { h: "How much", t: "The RNRB is the **lower of £175,000 and the value of the home** passing to descendants, after deducting any mortgage on it." },
         { h: "Part shares", t: "If only part of the home goes to descendants, only that part's value counts towards the £175,000." },
-        { h: "Order", t: "Set the RNRB against the estate **first**, then the nil rate band left after lifetime gifts. Lifetime gifts never use the RNRB." }
+        { h: "Order", t: "Set the RNRB against the estate **first**, then the nil rate band left after lifetime gifts. Lifetime gifts never use the RNRB." },
+        { h: "From a late spouse", t: "A late spouse's or civil partner's **unused RNRB** can be claimed on the survivor's death, as a percentage, like the nil rate band: up to £350,000 in all, still capped at the home's value." }
       ],
       visual: {
         kind: "flow", title: "Is the residence nil rate band available?",
@@ -376,15 +377,15 @@
     // d2b: the death estate
     {
       id: "d2b-01", o: "d2b", type: "num", marks: 2, diff: 1,
-      stem: "Magnus died in January 2026, leaving £15,000 to a charity and the rest of his estate to his brother. His assets and liabilities at death are shown below. What is his chargeable estate? Give your answer to the nearest £.",
+      stem: "Magnus died in January 2026, leaving £15,000 to his wife, who survives him, and the rest of his estate to his brother. His assets and liabilities at death are shown below. What is his chargeable estate? Give your answer to the nearest £.",
       table: { caption: "Magnus: estate at death", head: ["Item", "£"], rows: [["House", "450,000"], ["Shares", "120,000"], ["Bank account", "35,000"], ["Car", "12,000"], ["Credit card balance owed", "3,000"], ["Funeral expenses", "6,000"]] },
       answer: { value: 593000, dp: 0, unit: "£" },
       steps: [
         "Assets = £450,000 + £120,000 + £35,000 + £12,000 = £617,000.",
         "Less debts and funeral: £3,000 + £6,000 = £9,000, leaving £608,000.",
-        "Less exempt legacy to charity £15,000 = £593,000."
+        "Less exempt legacy to his wife £15,000 = £593,000."
       ],
-      why: "The chargeable estate is the assets at death less debts, reasonable funeral costs and exempt legacies such as gifts to charity.",
+      why: "The chargeable estate is the assets at death less debts, reasonable funeral costs and exempt legacies, such as a legacy to a spouse.",
       rev: []
     },
     {
@@ -413,7 +414,7 @@
       stem: "Philippa died in January 2026. Which TWO of the following are deducted in working out her chargeable estate?",
       options: ["Her reasonable funeral expenses", "A legacy of £50,000 to her son", "The mortgage on her house", "The executors' fees for administering the estate", "A gift of £20,000 to her son two years earlier"],
       answer: [0, 2],
-      wrong: { 1: "A legacy to a son is chargeable; only legacies to a spouse or charity are exempt.", 3: "Costs of administering the estate after death are not deductible.", 4: "A lifetime gift is not part of the estate; it uses the nil rate band instead." },
+      wrong: { 1: "A legacy to a son is chargeable; only legacies to a spouse or civil partner are exempt.", 3: "Costs of administering the estate after death are not deductible.", 4: "A lifetime gift is not part of the estate; it uses the nil rate band instead." },
       why: "Debts owed at death, such as a mortgage, and reasonable funeral expenses are deducted from the estate.",
       rev: []
     },
@@ -422,13 +423,13 @@
       stem: "Are the following statements about the death estate true or false?",
       rows: [
         "The assets abroad of a long-term UK resident are included in the estate.",
-        "A legacy to a charity reduces the chargeable estate.",
+        "A legacy to a civil partner reduces the chargeable estate.",
         "Probate and legal fees reduce the estate.",
         "The annual exemption can be set against the death estate."
       ],
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
-      why: "Worldwide assets count for a long-term UK resident and charity legacies are exempt. Administration costs are not deductible, and annual exemptions apply only to lifetime gifts.",
+      why: "Worldwide assets count for a long-term UK resident and legacies to a civil partner are exempt. Administration costs are not deductible, and annual exemptions apply only to lifetime gifts.",
       rev: []
     },
     {
@@ -449,7 +450,7 @@
       stem: "Sylvester, who had never married, made a gift into a trust of £350,000 (gross) on 1 June 2020. He died on 1 January 2026, leaving a chargeable estate of £400,000 to his friend. What inheritance tax is payable on his estate?",
       options: ["£30,000", "£160,000", "£80,000", "£12,000"],
       answer: 1,
-      wrong: { 0: "This ignores the CLT, which used all of the nil rate band.", 2: "This uses the lifetime rate of 20%.", 3: "This applies taper relief, which is never given on the death estate." },
+      wrong: { 0: "This ignores the CLT, which used all of the nil rate band.", 2: "This uses the lifetime rate of 20%.", 3: "This ignores the CLT and applies taper relief, which is never given on the death estate." },
       why: "The CLT within seven years before death used the whole £325,000 band, so all £400,000 is taxed at 40% = £160,000.",
       rev: []
     },
@@ -468,9 +469,9 @@
     {
       id: "d2b-09", o: "d2b", type: "mc", marks: 2, diff: 1,
       stem: "Which of the following does NOT reduce Ulla's chargeable death estate?",
-      options: ["A legacy to her wife", "A legacy to a charity", "Income tax she owed at her death", "A legacy to her daughter"],
+      options: ["A legacy to her wife", "Her reasonable funeral expenses", "Income tax she owed at her death", "A legacy to her daughter"],
       answer: 3,
-      wrong: { 0: "Legacies to a spouse are exempt.", 1: "Legacies to a charity are exempt.", 2: "Tax owed at death is a deductible debt." },
+      wrong: { 0: "Legacies to a spouse are exempt.", 1: "Reasonable funeral expenses are deducted from the estate.", 2: "Tax owed at death is a deductible debt." },
       why: "A legacy to a daughter is chargeable; it may qualify for the residence nil rate band if it is the home, but it does not reduce the chargeable estate.",
       rev: []
     },
@@ -494,14 +495,14 @@
     },
     {
       id: "d2b-12", o: "d2b", type: "num", marks: 2, diff: 3,
-      stem: "Wilhelmina, who was divorced, died on 9 March 2026. On 1 April 2022 she gave £95,000 (after exemptions) to her brother. At death she owned shares and cash of £610,000; she owed £7,000 and her funeral cost £5,000. She left £20,000 to a charity and the rest to her cousin. What inheritance tax is payable on her estate? Give your answer to the nearest £.",
+      stem: "Wilhelmina, who was divorced, died on 9 March 2026. On 1 April 2022 she gave £95,000 (after exemptions) to her brother. At death she owned shares and cash of £610,000; she owed £27,000 and her funeral cost £5,000. She left her whole estate to her cousin. What inheritance tax is payable on her estate? Give your answer to the nearest £.",
       answer: { value: 139200, dp: 0, unit: "£" },
       steps: [
-        "Chargeable estate = £610,000 - £7,000 - £5,000 - £20,000 = £578,000.",
+        "Chargeable estate = £610,000 - £27,000 - £5,000 = £578,000.",
         "Band left = £325,000 - £95,000 (failed PET) = £230,000.",
         "Tax = (£578,000 - £230,000) x 40% = £139,200."
       ],
-      why: "Deduct debts, funeral costs and the exempt charity legacy; the failed PET uses part of the band before the estate.",
+      why: "Deduct debts and funeral costs; the failed PET uses part of the band before the estate.",
       rev: []
     },
     {
@@ -528,11 +529,11 @@
     },
     {
       id: "d2c-02", o: "d2c", type: "mc", marks: 2, diff: 2,
-      stem: "Cosima died in 2007/08, when the nil rate band was £300,000. She left £120,000 to her children and the rest to her husband, Dashiell. She made no lifetime gifts. Dashiell dies in February 2026. How much of Cosima's band can be transferred to him?",
-      options: ["£180,000", "£205,000", "£325,000", "£195,000"],
+      stem: "Cosima died in 2007/08, when the nil rate band was £300,000. She left £30,000 to her children and the rest to her husband, Dashiell. She made no lifetime gifts. Dashiell dies in February 2026. How much of Cosima's band can be transferred to him?",
+      options: ["£270,000", "£295,000", "£325,000", "£292,500"],
       answer: 3,
       wrong: { 0: "This transfers the unused amount in pounds instead of the unused percentage.", 1: "This deducts Cosima's legacies from the current band instead of working out a percentage.", 2: "Part of her band was used by the legacies to her children." },
-      why: "Unused = (£300,000 - £120,000) ÷ £300,000 = 60%. Transferred = 60% x £325,000, the band at Dashiell's death = £195,000.",
+      why: "Unused = (£300,000 - £30,000) ÷ £300,000 = 90%. Transferred = 90% x £325,000, the band at Dashiell's death = £292,500.",
       rev: []
     },
     {
@@ -594,9 +595,9 @@
     {
       id: "d2c-08", o: "d2c", type: "mr", marks: 2, diff: 2,
       stem: "Which TWO of the following reduce the nil rate band that a first spouse to die can pass to the survivor?",
-      options: ["A legacy to a child", "A legacy to the surviving spouse", "A gift into a trust three years before death", "A legacy to a charity", "A gift to a friend ten years before death"],
+      options: ["A legacy to a child", "A legacy to the surviving spouse", "A gift into a trust three years before death", "Gifts of £200 to each of five friends in the year before death", "A gift to a friend ten years before death"],
       answer: [0, 2],
-      wrong: { 1: "Legacies to a spouse are exempt and use no band.", 3: "Legacies to a charity are exempt and use no band.", 4: "A PET made more than seven years before death is exempt." },
+      wrong: { 1: "Legacies to a spouse are exempt and use no band.", 3: "Gifts of up to £250 to one person in a tax year are exempt small gifts and use no band.", 4: "A PET made more than seven years before death is exempt." },
       why: "The band is used by chargeable legacies and by chargeable transfers in the seven years before the first spouse's death.",
       rev: []
     },
@@ -736,7 +737,7 @@
     },
     {
       id: "d2d-10", o: "d2d", type: "mc", marks: 2, diff: 2,
-      stem: "In 2022 Mortimer gave his home, where he had lived for 30 years, to his daughter and moved into rented accommodation. He died in February 2026 owning only investments. Is a residence nil rate band available?",
+      stem: "In 2022 Mortimer gave his home, where he had lived for 30 years, to his daughter and moved into rented accommodation. He died in February 2026 owning only investments, which he left to his nephew. Is a residence nil rate band available?",
       options: ["Yes, £175,000 against the gift of the home", "Yes, £175,000 against his estate", "No, as the home is not part of his estate at death", "Yes, but only after seven years"],
       answer: 2,
       wrong: { 0: "The residence band is never available against lifetime gifts.", 1: "His estate contains no residence, so there is nothing for the band to apply to.", 3: "Survival does not create a residence band; it makes the PET exempt." },
@@ -777,7 +778,7 @@
   mtq: [
     {
       id: "mtq-d2-01", area: "d", o: ["d2a", "d2b", "d2d"],
-      scenario: "Halvard, who was divorced, died on 12 February 2026. On 1 September 2019 he made a gift into a trust of £210,000 (gross, after exemptions); no lifetime tax was due. On 5 October 2022 he gave £160,000 (after exemptions) to his son. At his death he owned his home, worth £380,000, which he left to his daughter, and investments of £420,000. He owed £10,000 and his funeral cost £5,000. He left £30,000 to a charity and the rest of his estate to his son.",
+      scenario: "Halvard, who was divorced, died on 12 February 2026. On 1 September 2019 he made a gift into a trust of £210,000 (gross, after exemptions); no lifetime tax was due. On 5 October 2022 he gave £160,000 (after exemptions) to his son. At his death he owned his home, worth £380,000, which he left to his daughter, and investments of £420,000. He owed £40,000 and his funeral cost £5,000. He left everything else to his son.",
       items: [
         {
           id: "mtq-d2-01-1", type: "num", marks: 2, diff: 3,
@@ -806,10 +807,10 @@
           answer: { value: 755000, dp: 0, unit: "£" },
           steps: [
             "Assets = £380,000 + £420,000 = £800,000.",
-            "Less debts £10,000 and funeral £5,000 = £785,000.",
-            "Less exempt legacy to charity £30,000 = £755,000."
+            "Less debts £40,000 and funeral £5,000 = £755,000.",
+            "No legacy is exempt: none goes to a spouse."
           ],
-          why: "Debts, reasonable funeral costs and exempt legacies to charity are deducted from the assets at death.",
+          why: "Debts owed at death and reasonable funeral costs are deducted from the assets at death.",
           rev: []
         },
         {
@@ -818,12 +819,12 @@
           rows: [
             "A residence nil rate band is available because his home passes to his daughter.",
             "The residence nil rate band can reduce the tax on the 2022 gift to his son.",
-            "The legacy to the charity is exempt.",
-            "£115,000 of the nil rate band is available against his estate."
+            "His funeral costs are deducted in working out his chargeable estate.",
+            "The residence nil rate band is set against his estate after the ordinary nil rate band."
           ],
           cols: ["True", "False"],
           answer: [0, 1, 0, 1],
-          why: "The home passes to a direct descendant, so the residence band applies to the estate only. The 2019 and 2022 gifts (£370,000) use the whole nil rate band, leaving none for the estate.",
+          why: "The home passes to a direct descendant, so the residence band applies, to the estate only, and is set against it before the nil rate band. Reasonable funeral costs are deducted.",
           rev: []
         },
         {
