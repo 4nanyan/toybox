@@ -758,6 +758,33 @@
       wrong: { 0: "Exchange rates matter only between currencies.", 2: "Tax rates do not change what a dollar buys.", 3: "Interest rates are a cost of borrowing, not the problem here." },
       why: "Inflation changes what a dollar buys, so historical cost adds and compares dollars of different purchasing power across years.",
       rev: ['solve', 'fact']
+    },
+    // Added 2026-11-24: cases in the specimen's style
+    {
+      id: "a2a-16", o: "a2a", type: "mc", marks: 2, diff: 2,
+      stem: "Velsen Co prepares its financial statements to 31 December 20X6. Its accountant, Mira Okafor, is deciding what to include in the statement of financial position. Under the Conceptual Framework an item is recognised only if it meets the definition of an element and recognising it gives useful information. Which of the following should Velsen recognise as an asset at 31 December 20X6?",
+      options: [
+        "An order for $200,000 of goods to be delivered and paid for in March 20X7",
+        "The expected benefit of the skilled workforce it trained during 20X6",
+        "A list of loyal customers built up by its own sales team over ten years",
+        "Its right to receive $60,000 from a customer for goods delivered in December"
+      ],
+      answer: 3,
+      wrong: { 0: "Neither side has performed: an executory contract like this is not recognised until one side does.", 1: "Velsen does not control its staff, who can leave, so their skills are not its asset.", 2: "A customer list built up internally cannot be measured faithfully and is not recognised (IAS 38 forbids it)." },
+      why: "A receivable is a present economic resource controlled by Velsen as a result of a past event (the delivery), with a reliable amount, so recognising it gives relevant information that represents it faithfully.",
+      rev: []
+    },
+    {
+      id: "a2c-16", o: "a2c", type: "num", marks: 2, diff: 2,
+      stem: "Quorn Co is measuring the value in use of a specialised moulding machine that has no active market. Its finance team, led by Daniel Arkwright, expects the machine to generate net cash inflows of $50,000 at the end of each of the next three years, after which it will be scrapped for nothing. The appropriate pre-tax discount rate is 10%, and the discount factors are 0.909, 0.826 and 0.751 for years 1 to 3. What is the machine's value in use? Give your answer to the nearest $.",
+      answer: { value: 124300, dp: 0, unit: "$" },
+      steps: [
+        "Sum of the discount factors for years 1 to 3 = 0.909 + 0.826 + 0.751 = 2.486.",
+        "Value in use = $50,000 x 2.486 = $124,300.",
+        "Check year by year: $45,450 + $41,300 + $37,550 = $124,300."
+      ],
+      why: "Value in use is the present value of the future cash flows expected from using an asset and from its disposal, discounted at a pre-tax rate.",
+      rev: []
     }
   ],
   mtq: [

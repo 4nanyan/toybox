@@ -245,6 +245,52 @@
       wrong: { 0: "This compares gross profit in money, which reflects size, not profit on each $1 of sales.", 1: "A margin removes the effect of size, so the two can be compared.", 2: "Higher revenue says nothing about the profit earned on each $1 of it." },
       why: "Gross profit margin = gross profit / revenue: Abbot $40,000 / $200,000 = 20%; Beckford $90,000 / $600,000 = 15%. Abbot earns 20 cents per $1 of sales, Beckford 15 cents.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "i1a-16", o: "i1a", type: "mc", marks: 2, diff: 2,
+      stem: "Ashton Ltd's current ratio rose from 1.5 to 3.2 during the year, mainly because cash has built up in a deposit account and inventory has grown well beyond what its sales need. Its managing director, Gwen, tells the bank that the rise shows the business is now far stronger. Which comment on her claim is most appropriate?",
+      options: [
+        "A higher current ratio always means better liquidity and management",
+        "The rise may show idle cash and excess inventory, not only strength",
+        "The rise shows the company cannot now pay its current liabilities",
+        "The current ratio says nothing about the ability to pay debts"
+      ],
+      answer: 1,
+      wrong: { 0: "A ratio that rises is not always an improvement: idle cash and surplus inventory earn little and cost money to hold.", 2: "A ratio of 3.2 means current assets cover current liabilities more than three times over.", 3: "The current ratio is a measure of short-term liquidity; the point is that a very high one can signal waste." },
+      why: "A ratio has to be read in context. Liquidity has risen, but cash left idle and inventory beyond need tie up funds that could earn a return, so a very high current ratio can show poor management of working capital.",
+      rev: []
+    },
+    {
+      id: "i1a-17", o: "i1a", type: "match", marks: 2, diff: 2,
+      stem: "Rhian Morgan, a lender, is reviewing Talgarth Ltd. Each of the ratios below has risen since last year, and Talgarth's directors describe every rise as good news. Could the rise in each ratio point to a problem?",
+      rows: [
+        "Current ratio",
+        "Inventory holding period",
+        "Receivables collection period",
+        "Gearing"
+      ],
+      cols: ["Yes","No"],
+      answer: [0,0,0,0],
+      why: "Every one could. A much higher current ratio can mean idle resources; longer inventory and receivables periods tie up cash; higher gearing means more risk. An increase in a ratio is not always an improvement.",
+      rev: []
+    },
+    {
+      id: "i1a-18", o: "i1a", type: "mr", marks: 2, diff: 2,
+      stem: "Which FOUR of these eight are limitations of ratio analysis based on a company's published financial statements?",
+      options: [
+        "The figures are historical and may be out of date",
+        "Ratios remove the effect of a business's size",
+        "Different accounting policies reduce comparability",
+        "Ratios can be compared with an industry average",
+        "Year-end figures may not be typical of the year",
+        "Trends can be seen over several years",
+        "Inflation distorts comparisons between years",
+        "Ratios turn large figures into simple measures"
+      ],
+      answer: [0,2,4,6],
+      wrong: { 1: "Removing the effect of size is a benefit of ratios: businesses of different sizes can be compared.", 3: "Comparison with an industry average is a use of ratios, not a limitation.", 5: "Seeing trends over time is a benefit of ratio analysis.", 7: "Simplifying large figures into measures is what makes ratios useful." },
+      why: "Published figures describe the past, may be distorted by seasonal trade or window dressing at the year end, are affected by the policies chosen, and are not adjusted for inflation. These limit what ratios can show.",
+      rev: []
     }
   ],
   mtq: []

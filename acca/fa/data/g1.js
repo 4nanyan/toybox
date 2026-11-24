@@ -45,7 +45,8 @@
         { wrong: "The owner's house can go in the business's assets.", right: "Under the business entity concept only the business's own assets are shown." },
         { wrong: "Drawings are an expense in profit or loss.", right: "They are a reduction of capital, shown in the statement of financial position." },
         { wrong: "Capital paid in by the owner is income.", right: "It increases equity directly; it is not revenue or profit." },
-        { wrong: "Assets + liabilities = equity.", right: "Assets = equity + liabilities, so equity = assets - liabilities." }
+        { wrong: "Assets + liabilities = equity.", right: "Assets = equity + liabilities, so equity = assets - liabilities." },
+        { wrong: "Title it 'for the year ended'.", right: "It shows one date: 'Statement of financial position as at 31 March 20X9'; a group's starts 'Consolidated'." }
       ],
       check: {
         q: "A business has assets of $70,000 and liabilities of $25,000. What is its equity?",
@@ -411,6 +412,20 @@
       ],
       why: "Equity equals net assets: total assets (carrying amount of non-current assets plus current assets) less all liabilities, current and non-current.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "g1b-16", o: "g1b", type: "mc", marks: 2, diff: 1,
+      stem: "Ceri Lloyd is drafting the statement of financial position of Fforest Ltd, a company with no subsidiaries, at the end of its financial year on 31 March 20X9. She wants the heading of the statement to follow the usual form for published financial statements. Which heading is correct?",
+      options: [
+        "Statement of financial position as at 31 March 20X9",
+        "Statement of financial position for the year ended 31 March 20X9",
+        "Consolidated statement of financial position as at 31 March 20X9",
+        "Statement of financial position for the period to 31 March 20X9"
+      ],
+      answer: 0,
+      wrong: { 1: "The statement of financial position shows the position on one date, so it is 'as at', not 'for the year ended'.", 2: "Fforest has no subsidiaries, so its statements are not consolidated.", 3: "A statement of financial position does not cover a period; it is a snapshot at the reporting date." },
+      why: "The statement of financial position shows assets, liabilities and equity at a single date, so its title says 'as at' the reporting date. Statements covering a period say 'for the year ended'.",
+      rev: []
     }
   ],
   mtq: [

@@ -980,6 +980,75 @@
       wrong: { 0: "Daily posting keeps the records up to date.", 1: "A timetable plans the work so reports are ready on time.", 2: "Bank feeds bring in transactions quickly." },
       why: "Leaving postings until the year end means the records are out of date for most of the year and reports cannot be produced when needed.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "c1c-16", o: "c1c", type: "mc", marks: 2, diff: 2,
+      stem: "Hollin Bakery started the month with assets of $84,000 and liabilities of $31,000. During the month it bought an oven for $6,000 on credit, paid a supplier $2,500 that it had owed since the month before, and its owner, Dara Quill, took $1,200 in cash for her own use. Nothing else happened in the month. What is the owner's capital at the end of the month?",
+      options: [
+        "$57,800",
+        "$51,800",
+        "$49,300",
+        "$54,200"
+      ],
+      answer: 1,
+      wrong: { 0: "This adds the oven to capital, but a purchase on credit raises assets and liabilities by the same $6,000, leaving capital unchanged.", 2: "This treats the payment to the supplier as an expense; it lowers cash and payables equally, so capital does not move.", 3: "This adds the drawings to capital; cash taken by the owner reduces capital." },
+      why: "Capital = assets - liabilities = $84,000 - $31,000 = $53,000. The credit purchase and the payment to the supplier change assets and liabilities equally; only the drawings of $1,200 reduce capital, to $51,800.",
+      rev: []
+    },
+    {
+      id: "c1c-17", o: "c1c", type: "num", marks: 2, diff: 2,
+      stem: "At 1 June, Brynmor Tools had total assets of $142,000 and capital of $95,000. In June it sold goods that had cost $8,000 to a customer on credit for $11,000, repaid $5,000 of its bank loan, and paid June's rent of $1,500 from its bank account. There were no other transactions. What are Brynmor Tools' total liabilities at 30 June? Give your answer to the nearest $.",
+      answer: { value: 42000, dp: 0, unit: "$" },
+      steps: [
+        "Liabilities at 1 June = assets - capital = $142,000 - $95,000 = $47,000.",
+        "The credit sale changes assets (inventory down $8,000, receivables up $11,000) and capital (profit $3,000), not liabilities.",
+        "Repaying the loan lowers liabilities by $5,000: $47,000 - $5,000 = $42,000.",
+        "Paying rent lowers cash and capital; liabilities stay at $42,000."
+      ],
+      why: "In the accounting equation only transactions that create or settle an obligation move liabilities. Here that is the loan repayment alone; the sale and the rent change assets and capital.",
+      rev: []
+    },
+    {
+      id: "c1b-16", o: "c1b", type: "mc", marks: 2, diff: 2,
+      stem: "Ffion Hale orders 40 chairs from Larkspur Furniture, which sends them with a delivery note. Two days later Larkspur's accounts team sends a document asking Ffion to pay $3,200 within 30 days. Ffion returns four damaged chairs, and Larkspur sends a document reducing what she owes by $320. At the month end Larkspur sends a document listing both of these and a balance due of $2,880. In order, which three documents did Larkspur send after the delivery note?",
+      options: [
+        "Invoice, debit note, remittance advice",
+        "Statement, credit note, invoice",
+        "Invoice, credit note, statement",
+        "Invoice, debit note, statement"
+      ],
+      answer: 2,
+      wrong: { 0: "A debit note is raised by the buyer, and a remittance advice is sent by the customer with a payment, not by the seller.", 1: "This reverses the order: the invoice asks for payment first, and the statement summarises the account at the month end.", 3: "The seller reduces a customer's debt with a credit note; a debit note is the buyer's own document." },
+      why: "The seller's invoice asks for payment, its credit note reduces the amount owed after a return, and its statement of account lists the month's invoices, credit notes and the balance due.",
+      rev: []
+    },
+    {
+      id: "c1a-16", o: "c1a", type: "mc", marks: 2, diff: 1,
+      stem: "Garth Ives runs a hardware shop. In one week he (1) sells paint to a walk-in customer who pays by debit card; (2) sells timber to a builder, who will pay at the end of next month; (3) buys a new till and pays for it at once by bank transfer; and (4) receives a bill for the shop's electricity, payable within 14 days. Which of these are credit transactions?",
+      options: [
+        "(2) only",
+        "(2) and (4) only",
+        "(1), (2) and (4)",
+        "(2), (3) and (4)"
+      ],
+      answer: 1,
+      wrong: { 0: "The electricity bill is also on credit: the supply has been received and payment is made later.", 2: "A card payment at the till is a cash sale for the shop: the money is received at once.", 3: "Paying at once by bank transfer is a cash transaction, whatever the method of payment." },
+      why: "A credit transaction is one where payment comes later than the goods or service. The sale to the builder and the electricity bill are both settled later; the card sale and the till paid at once are cash transactions.",
+      rev: []
+    },
+    {
+      id: "c1d-16", o: "c1d", type: "match", marks: 2, diff: 1,
+      stem: "Sabine Kroll's design firm moves its accounting to software that a provider runs on its own external servers and that staff reach through a web browser. Her finance manager, Theo, lists what the move means for the firm. Are his statements true or false?",
+      rows: [
+        "Staff can post entries from anywhere with an internet connection",
+        "The provider usually installs the software's updates",
+        "The firm relies on the provider to keep its data secure and available",
+        "The firm stays responsible for the accuracy of its own accounting records"
+      ],
+      cols: ["True","False"],
+      answer: [0,0,0,0],
+      why: "All four are true. Software held on external servers can be reached from any connected device and is kept up to date by the provider, so the firm depends on the provider's security and uptime; but recording transactions correctly remains the firm's own duty.",
+      rev: []
     }
   ],
   mtq: []

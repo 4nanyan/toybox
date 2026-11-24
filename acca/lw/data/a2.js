@@ -913,6 +913,35 @@
       answer: [1, 0, 0],
       why: "Only states can be parties to cases at the ICJ. A company resolves trade disputes in national courts or, where agreed, by arbitration, whose awards are enforceable in New York Convention states.",
       rev: ['solve', 'fact']
+    },
+    // added 2026-11-24 (audit against the specimen and examiner's reports)
+    {
+      id: "a2b-16", o: "a2b", type: "match", marks: 2, diff: 2,
+      stem: "Are the following statements about international conventions and model laws true or false?",
+      rows: [
+        "A model law binds a state once UNCITRAL adopts its text",
+        "A convention binds every member state of the UN once it comes into force",
+        "A state that adopts a model law must use its text without change",
+        "A state can never make a reservation when joining a convention"
+      ],
+      cols: ["True","False"],
+      answer: [1, 1, 1, 1],
+      why: "All four are false. A model law binds no one until a state passes it as its own law, and the state may change it. A convention binds only the states that join it, and a state may make a reservation where the convention allows.",
+      rev: []
+    },
+    {
+      id: "a2c-16", o: "a2c", type: "mr", marks: 2, diff: 1,
+      stem: "Which TWO of the following are functions of the World Trade Organization?",
+      options: [
+        "Settling trade disputes between its member states",
+        "Lending money to states with balance of payments problems",
+        "Running negotiations to lower barriers to trade",
+        "Drafting model laws on international commercial arbitration"
+      ],
+      answer: [0, 2],
+      wrong: { 1: "Lending to states in difficulty is the work of the International Monetary Fund, not the WTO.", 3: "Model laws on arbitration are drafted by UNCITRAL, a body of the UN." },
+      why: "The WTO sets the rules of trade between nations, runs negotiations to lower barriers, and settles disputes through panels and its Dispute Settlement Body.",
+      rev: []
     }
   ],
   mtq: [

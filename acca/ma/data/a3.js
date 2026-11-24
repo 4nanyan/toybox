@@ -995,7 +995,7 @@
     {
       id: "a3a-16", o: "a3a", type: "mc", marks: 2, diff: 1,
       stem: "Gareth is the supervisor of the assembly line at Lowther Furniture. He organises the work of twelve assemblers, checks quality and orders parts, but he does not work on any of the chairs himself. How should Gareth's salary be classified in Lowther's cost records?",
-      options: ["Selling and distribution cost","Direct labour","Administration overhead","Production overhead (indirect labour)"],
+      options: ["Selling and distribution cost","Direct labour","Administration overhead","Production overhead"],
       answer: 3,
       wrong: {"0":"Supervising assembly has nothing to do with selling or delivering.","1":"Direct labour works on the product itself; Gareth does not.","2":"He works in the factory, so his pay is a production cost, not administration."},
       why: "Labour in the factory that cannot be traced to units, such as supervision, is indirect labour and part of production overhead.",
@@ -1021,7 +1021,7 @@
     },
     {
       id: "a3b-17", o: "a3b", type: "match", marks: 2, diff: 2,
-      stem: "Are the following statements about cost classification true or false?",
+      stem: "Wenlock Ltd's trainee accountant has written these notes on classifying costs. Is each note true or false?",
       rows: ["Factory rent is a direct cost of each unit made","Salespeople's commission is a production cost","A cost that rises in steps as output grows is a variable cost"],
       cols: ["True","False"],
       answer: [1,1,1],

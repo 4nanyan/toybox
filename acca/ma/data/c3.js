@@ -1619,7 +1619,7 @@
     },
     {
       id: "c3g-16", o: "c3g", type: "mr", marks: 2, diff: 1,
-      stem: "Which TWO of the following are characteristics of services?",
+      stem: "Fernhill Hotels sells rooms, meals and spa treatments. Which TWO of the following correctly describe services such as these?",
       options: ["Perishability: an unused hotel room tonight cannot be stored","Homogeneity: each service is the same as the last","Intangibility: there is nothing physical to own","Services are made first and held in inventory"],
       answer: [0,2],
       wrong: {"1":"Services are heterogeneous: each one differs, as people deliver them.","3":"Services are consumed as they are produced, so they cannot be stored."},

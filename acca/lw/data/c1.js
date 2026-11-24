@@ -233,8 +233,8 @@
         { h: "Holder", t: "The **payee** in possession of the instrument, or a person in possession to whom it was **endorsed**, or who holds it with the last endorsement **in blank**. A holder may enforce it against the parties liable on it." },
         { h: "Protected holder", t: "A holder who took a **complete** instrument (or one completed as authorised) and, at that time, **knew of no defence** against it, no valid **claim** to it, and no **dishonour**, before the time to present it for payment had **expired**." },
         { h: "Clean hands", t: "A protected holder must also not have obtained the instrument by **fraud or theft**, or taken part in either. Every holder is **presumed** to be a protected holder unless the contrary is proved." },
-        { h: "Free of defences", t: "A party cannot raise against a protected holder most defences, such as that the **goods were faulty** under the underlying sale. A few remain, such as **forgery** of its signature, **incapacity**, and defences from its **own dealings** with that holder." },
-        { h: "Ordinary holder", t: "A holder that is **not protected** may face defences from the underlying deal that it **knew of** when it took the instrument, as well as other people's claims to it." },
+        { h: "Free of defences", t: "Most defences, such as **faulty goods**, fail against a protected holder; **forgery**, **incapacity** and its **own dealings** with that holder remain. A holder **not protected** also faces underlying defences it **knew of**, and others' claims." },
+        { h: "Presenting for payment", t: "A **demand** instrument is presented for payment **within one year of its date**; one payable at a set time, on **maturity** or the **two business days** after. Without due presentment the **drawer and endorsers** are freed; the acceptor or maker is not." },
         { h: "Signature needed", t: "No one is liable on an instrument **unless they signed it**. A person whose signature was **forged** is not liable; the forger is liable as if it had signed in its own name." },
         { h: "Primary liability", t: "The **maker** of a note and the **acceptor** of a bill must pay it according to its terms. The maker cannot exclude this. A drawee that has **not accepted** is not liable." },
         { h: "On dishonour", t: "The **drawer** and each **endorser** must pay if the instrument is **dishonoured** by non-acceptance or non-payment. An endorser may exclude this by 'without recourse'; a drawer may exclude liability for payment only if another party is liable." }
@@ -272,7 +272,8 @@
         { wrong: "A protected holder is free of every defence.", right: "Forgery, incapacity and defences from its own dealings still apply." },
         { wrong: "The drawer must pay first.", right: "The drawer pays only if the bill is dishonoured; the acceptor pays first." },
         { wrong: "Anyone who handled the bill is liable.", right: "Only those who signed it are liable on it." },
-        { wrong: "A maker may write 'without recourse'.", right: "A maker cannot exclude or limit its liability; an endorser can." }
+        { wrong: "A maker may write 'without recourse'.", right: "A maker cannot exclude or limit its liability; an endorser can." },
+        { wrong: "A bill can be presented for payment whenever the holder likes.", right: "A demand bill within one year of its date, a time bill on maturity or within two business days; late, the drawer and endorsers are freed." }
       ],
       check: {
         q: "Who must pay a promissory note according to its terms?",
@@ -1693,6 +1694,94 @@
       wrong: { 0: "Anyone, including a parent company, may give a guarantee.", 1: "Whether a letter of comfort binds depends on its wording and intention, not on a deed.", 2: "A guarantee usually covers the whole debt, capital and interest." },
       why: "The guarantor is bound to pay if the borrower defaults. A letter of comfort usually lacks the promise and intention needed for a binding contract.",
       rev: ['solve', 'fact']
+    },
+    // added 2026-11-24 (audit against the specimen and examiner's reports)
+    {
+      id: "c1c-16", o: "c1c", type: "mc", marks: 2, diff: 3,
+      stem: "Vantor Ltd, an exporter in one State, instructs its bank, Melk Bank, to send $50,000 by credit transfer to a supplier's bank in another State, with an execution date of 10 June. Melk Bank accepts the order on 8 June. Under the UNCITRAL Model Law on International Credit Transfers, which statement about Vantor's obligation to pay is correct?",
+      options: [
+        "Vantor must pay Melk Bank once Melk accepts, and payment is due at once on 8 June",
+        "Vantor must pay Melk Bank only once the supplier's bank accepts the order",
+        "Vantor must pay the supplier's bank once Melk Bank accepts the order",
+        "Vantor must pay Melk Bank once Melk accepts, but payment is not due until 10 June"
+      ],
+      answer: 3,
+      wrong: { 0: "The obligation arises on acceptance, but payment is not due until the execution date begins.", 1: "Vantor's obligation is owed to its own receiving bank and arises when that bank accepts, not when a later bank does.", 2: "A sender pays its own receiving bank, Melk Bank, not the beneficiary's bank." },
+      why: "Article 5(6): the sender becomes obliged to pay the receiving bank for the order when that bank accepts it, but payment is not due until the beginning of the execution date.",
+      rev: []
+    },
+    {
+      id: "c1c-17", o: "c1c", type: "mc", marks: 1, diff: 2,
+      stem: "Under the Model Law on International Credit Transfers, a sender becomes obliged to pay for a payment order when ________ accepts it.\nWhich words correctly complete this sentence?",
+      options: ["the beneficiary's bank", "the receiving bank", "the beneficiary"],
+      answer: 1,
+      wrong: { 0: "The beneficiary's bank is the last bank in the chain; the sender's obligation is owed to its own receiving bank.", 2: "The beneficiary does not accept payment orders; banks do." },
+      why: "The sender's obligation to pay arises when its receiving bank accepts the order, and payment falls due at the start of the execution date.",
+      rev: []
+    },
+    {
+      id: "c1d-15", o: "c1d", type: "mr", marks: 2, diff: 2,
+      stem: "Under the Convention's rules, which TWO of the following are true of a promissory note when it is made?",
+      options: [
+        "It contains an unconditional promise to pay",
+        "It contains an unconditional order to pay",
+        "It has two parties: the maker and the payee",
+        "It has three parties: the drawer, the drawee and the payee"
+      ],
+      answer: [0, 2],
+      wrong: { 1: "An unconditional order to pay is a bill of exchange, not a note.", 3: "Three parties is the shape of a bill of exchange." },
+      why: "A promissory note is the maker's written unconditional promise to pay a definite sum to the payee, so it starts with two parties.",
+      rev: []
+    },
+    {
+      id: "c1e-16", o: "c1e", type: "mc", marks: 1, diff: 1,
+      stem: "Under the UN Convention on International Bills of Exchange and International Promissory Notes, an instrument payable on demand must be presented for payment within ________ of its date.\nWhich words correctly complete this sentence?",
+      options: ["six months", "one year", "three years"],
+      answer: 1,
+      wrong: { 0: "Six months is not the Convention's limit for a demand instrument.", 2: "Three years is too long; the limit is one year from the date of the instrument." },
+      why: "An instrument payable on demand must be presented for payment within one year of its date; otherwise the drawer and endorsers are discharged.",
+      rev: []
+    },
+    {
+      id: "c1e-17", o: "c1e", type: "mc", marks: 1, diff: 2,
+      stem: "Petra Shipping holds a bill of exchange payable on demand, governed by the UN Convention on International Bills of Exchange and International Promissory Notes. Quorn Ltd drew the bill and Ranfurly Ltd endorsed it to Petra. Petra keeps the bill in a drawer and, with nothing to prevent it, presents it for payment two years after its date. The drawee refuses to pay. Which statement is correct?",
+      options: [
+        "Quorn and Ranfurly are no longer liable to Petra on the bill",
+        "Quorn and Ranfurly must pay, as the bill has been dishonoured",
+        "Only Ranfurly must pay, as Petra's own endorser"
+      ],
+      answer: 0,
+      wrong: { 1: "Their liability on dishonour depends on the bill being duly presented, and it was not.", 2: "An endorser is discharged in the same way as the drawer when the bill is not duly presented." },
+      why: "A demand instrument must be presented within one year of its date. If it is not duly presented, the drawer and the endorsers are not liable on it.",
+      rev: []
+    },
+    {
+      id: "c1e-18", o: "c1e", type: "mc", marks: 2, diff: 3,
+      stem: "Sorrel Ltd holds a bill of exchange governed by the UN Convention on International Bills of Exchange and International Promissory Notes. The bill is payable on 1 March; Tamsin SA accepted it, and Ulverton Ltd endorsed it to Sorrel. With nothing to prevent earlier presentment, Sorrel presents the bill to Tamsin for payment on 20 March, a normal business day. Tamsin does not pay. Which statement is correct?",
+      options: [
+        "Tamsin and Ulverton are both still liable, as Tamsin accepted the bill",
+        "Neither Tamsin nor Ulverton is liable, as Sorrel presented the bill late",
+        "Ulverton is still liable, but Tamsin is not, as Sorrel presented the bill late",
+        "Tamsin is still liable, but Ulverton is not, as Sorrel presented the bill late"
+      ],
+      answer: 3,
+      wrong: { 0: "Late presentment discharges the endorsers; acceptance keeps only the acceptor liable.", 1: "Failure to present duly does not discharge the acceptor.", 2: "This reverses the rule: the acceptor stays liable and the endorser is freed." },
+      why: "A bill payable at a definite time is presented on its maturity date or within the two business days after. Presented late, it no longer binds the drawer and endorsers, but the acceptor stays liable.",
+      rev: []
+    },
+    {
+      id: "c1f-27", o: "c1f", type: "match", marks: 2, diff: 2,
+      stem: "Are the following statements about documentary letters of credit true or false?",
+      rows: [
+        "The banks deal with documents, not with the goods",
+        "An irrevocable credit cannot be changed or cancelled without the agreement of the issuing bank, any confirming bank and the beneficiary",
+        "A confirming bank adds its own promise to pay to that of the issuing bank",
+        "The credit is separate from the sale contract it supports"
+      ],
+      cols: ["True","False"],
+      answer: [0, 0, 0, 0],
+      why: "All four are true. A credit is a promise to pay against complying documents, independent of the sale contract; an irrevocable credit can be changed only with the agreement of those bound by it; and a confirming bank adds its own undertaking.",
+      rev: []
     }
   ],
   mtq: [

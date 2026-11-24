@@ -272,6 +272,19 @@
       wrong: { 0: "The grant pays for an asset used over many years, so it is matched with the depreciation, not taken at once.", 2: "Completion does not change the matching: the cost is used up over the building's life.", 3: "Grants are recognised in profit or loss, not other comprehensive income." },
       why: "IAS 20 matches a grant with the costs it compensates; for a depreciable asset that cost is the depreciation charged over its useful life.",
       rev: ['solve', 'fact']
+    },
+    // Added 2026-11-24: a calculation case in the specimen's style
+    {
+      id: "b11a-18", o: "b11a", type: "num", marks: 2, diff: 2,
+      stem: "On 1 April 20X6 Otterburn Co bought a machine for $2,400,000 with a useful life of 8 years and no residual value, and on the same day received a government grant of $600,000 towards it. Otterburn accounts for grants towards assets as deferred income, released over the asset's life. Its year ends on 31 December. What deferred income is shown under non-current liabilities at 31 December 20X6? Give your answer to the nearest $.",
+      answer: { value: 468750, dp: 0, unit: "$" },
+      steps: [
+        "Release per year = $600,000 / 8 = $75,000; for 20X6 (9 months) = $56,250.",
+        "Deferred income at 31 December 20X6 = $600,000 - $56,250 = $543,750.",
+        "The release in 20X7, $75,000, is current; non-current = $543,750 - $75,000 = $468,750."
+      ],
+      why: "IAS 20 lets a grant towards an asset be shown as deferred income released to profit or loss as the asset is depreciated; the part to be released within a year is a current liability.",
+      rev: []
     }
   ],
   mtq: [

@@ -377,6 +377,7 @@
       },
       traps: [
         { wrong: "Damages cover every loss the breach caused.", right: "They are capped at what was foreseeable when the contract was made." },
+        { wrong: "The party in breach must keep the other side's loss down.", right: "The duty to mitigate rests on the party relying on the breach; failing it reduces the damages, never increases them." },
         { wrong: "Foreseeability is judged at the time of the breach.", right: "It is judged at the time the contract was concluded." },
         { wrong: "Lost profit cannot be claimed.", right: "Article 74 expressly includes loss of profit." },
         { wrong: "An exempt party is free of every remedy.", right: "Exemption bars damages only; avoidance, price reduction and interest stay open." },
@@ -1908,6 +1909,63 @@
       wrong: { 1: "Article 67(2) holds risk back until the goods are clearly identified, by markings, documents, notice or otherwise.", 2: "Article 68 passes risk on goods sold in transit from the time the contract is concluded.", 3: "Article 66: loss after risk has passed does not free the buyer from paying, unless it is due to the seller's act or omission." },
       why: "The CISG is not concerned with the effect of the contract on the property in the goods (Article 4(b)), and its risk rules in Articles 67 to 69 turn on handover to a carrier, conclusion of the contract or taking over, not on when ownership passes.",
       rev: ['solve', 'fact']
+    },
+    // added 2026-11-24 (audit against the specimen and examiner's reports)
+    {
+      id: "b2g-16", o: "b2g", type: "mc", marks: 1, diff: 2,
+      stem: "Ravello Glass agreed to sell 1,000 crates of bottles to Stenmark Drinks under a contract governed by the CISG. Stenmark wrongfully refused to take delivery, and Ravello avoided the contract. Another buyer at once offered Ravello almost the contract price, but Ravello turned the offer down and sold the bottles two months later at a much lower price. What is the likely effect on Ravello's damages?",
+      options: [
+        "They are reduced by the loss Ravello could have avoided",
+        "They are increased to cover the later, lower resale",
+        "They are unaffected, as Stenmark was the party in breach"
+      ],
+      answer: 0,
+      wrong: { 1: "Failing to mitigate never increases damages; the extra loss from waiting is Ravello's own.", 2: "The party in breach may claim a reduction where the other party failed to take reasonable measures to reduce its loss." },
+      why: "Article 77: the party relying on the breach must take reasonable measures to mitigate the loss. If it does not, the party in breach may claim a reduction equal to the loss that should have been avoided.",
+      rev: []
+    },
+    {
+      id: "b2g-17", o: "b2g", type: "mc", marks: 2, diff: 3,
+      stem: "Larkfield Machines, in one CISG Contracting State, agreed to build a press to the specification of Moreau Industries, in another, for $600,000. Before delivery Moreau said it no longer wanted the press, and Larkfield avoided the contract. Within a month Larkfield resold the press, in a reasonable way, to another buyer for $540,000, and spent $8,000 on transport and an agent's commission to make that sale. Larkfield had spent $450,000 building the press. What damages can Larkfield recover, assuming all the loss was foreseeable?",
+      options: ["$52,000", "$60,000", "$68,000", "$150,000"],
+      answer: 2,
+      steps: [
+        "Article 75: contract price less resale price: $600,000 - $540,000 = $60,000.",
+        "Further loss under Article 74: the costs of the resale, $8,000.",
+        "Total: $60,000 + $8,000 = $68,000.",
+        "Check: Larkfield should have received $600,000; it received $540,000 and paid $8,000 to get it, a net $532,000, so it is short by $68,000."
+      ],
+      wrong: { 0: "This deducts the resale costs instead of adding them as further loss.", 1: "This leaves out the further loss that Article 75 allows on top of the price difference.", 3: "This is the profit Larkfield expected over its building costs, ignoring that the resale recovered most of the price." },
+      why: "After avoidance and a reasonable resale, the seller recovers the contract price less the resale price, plus further foreseeable loss such as the costs of the resale: $60,000 + $8,000 = $68,000.",
+      rev: []
+    },
+    {
+      id: "b2g-18", o: "b2g", type: "mr", marks: 2, diff: 2,
+      stem: "Which TWO statements about mitigation of loss under Article 77 of the CISG are correct?",
+      options: [
+        "The party relying on the breach must take reasonable measures to reduce its loss",
+        "The party in breach must take reasonable measures to reduce the other party's loss",
+        "The party in breach may claim a reduction equal to the loss that should have been avoided",
+        "A party that fails to mitigate loses every remedy, including avoidance"
+      ],
+      answer: [0, 2],
+      wrong: { 1: "The duty rests on the party that suffers the breach and claims for it, not on the party in breach.", 3: "Failing to mitigate only reduces the damages; other remedies are not lost." },
+      why: "Article 77 puts the duty on the party relying on the breach. If it fails to take reasonable measures, the party in breach may claim a reduction of the damages by the loss that should have been mitigated.",
+      rev: []
+    },
+    {
+      id: "b2i-17", o: "b2i", type: "match", marks: 2, diff: 2,
+      stem: "Are the following statements about the passing of risk under the CISG true or false?",
+      rows: [
+        "Where the contract involves carriage and no particular place is fixed, risk passes when the goods are handed to the first carrier",
+        "The seller keeping the documents that control the goods does not stop risk passing",
+        "Risk does not pass until the goods are clearly identified to the contract",
+        "Once risk has passed, loss of the goods does not free the buyer from paying, unless the seller caused it"
+      ],
+      cols: ["True","False"],
+      answer: [0, 0, 0, 0],
+      why: "All four are true: Articles 66 and 67 pass risk to the buyer on handover to the first carrier, whatever the seller does with the documents, once the goods are identified; after that the buyer pays unless the seller caused the loss.",
+      rev: []
     }
   ],
   mtq: [
@@ -2037,6 +2095,57 @@
         }
       ],
       rev: ['solve', 'fact']
+    },
+    {
+      id: "mtq-b2-04", area: "b", o: ["b2f", "b2g", "b2h"],
+      scenario: "Corvina Textiles, in State X, agreed to sell 20,000 metres of printed cotton to Haldane Fashions, in State Y, for $200,000, for delivery in May. Both states are Contracting States to the CISG, and the contract says nothing about damages. In April Haldane told Corvina plainly that it would not take the cloth, because its own customer had cancelled an order. Corvina at once declared the contract avoided. The same week a wholesaler offered Corvina $185,000 for the cloth, but Corvina's sales director refused, hoping that prices would rise. Prices fell instead, and in August Corvina sold the cloth for $150,000. Corvina has no other loss and now claims damages from Haldane.",
+      items: [
+        {
+          id: "mtq-b2-04-1", type: "mr", marks: 2, diff: 2,
+          stem: "Which TWO statements about the parties' positions are correct?",
+          options: [
+            "Haldane's statement in April allowed Corvina to avoid the contract before the delivery date",
+            "Corvina had to wait until the delivery date in May before it could avoid the contract",
+            "Corvina's damages are not limited to what Haldane could have foreseen",
+            "Corvina had to take reasonable measures to reduce its loss",
+            "Haldane is exempt under Article 79, as its own customer cancelled"
+          ],
+          answer: [0, 3],
+          wrong: { 1: "Article 72 allows avoidance before the date for performance when it is clear that the other party will commit a fundamental breach.", 2: "Article 74 caps damages at the loss the party in breach foresaw or ought to have foreseen.", 4: "A customer's cancellation is an ordinary business risk, not an impediment beyond Haldane's control." },
+          why: "Haldane's clear refusal before delivery was an anticipatory fundamental breach, so Corvina could avoid at once (Article 72). Article 77 then required Corvina, as the party relying on the breach, to mitigate its loss.",
+          rev: []
+        },
+        {
+          id: "mtq-b2-04-2", type: "mc", marks: 2, diff: 3,
+          stem: "Ignoring interest, what damages is Corvina most likely to recover from Haldane?",
+          options: ["$0", "$15,000", "$50,000", "$200,000"],
+          answer: 1,
+          steps: [
+            "Loss on the actual resale: $200,000 - $150,000 = $50,000.",
+            "Loss Corvina should have avoided by accepting the reasonable offer: $185,000 - $150,000 = $35,000.",
+            "Damages after the Article 77 reduction: $50,000 - $35,000 = $15,000.",
+            "Check: had Corvina accepted $185,000, its loss would have been $200,000 - $185,000 = $15,000."
+          ],
+          wrong: { 0: "Failing to mitigate reduces the damages; it does not take them away altogether.", 2: "This ignores the reduction for the loss Corvina could have avoided by accepting $185,000.", 3: "This is the whole price, though Corvina kept and resold the cloth." },
+          why: "Corvina's damages are reduced by the loss it should have avoided (Article 77). A reasonable resale at $185,000 would have left a loss of $15,000, which is what it recovers.",
+          rev: []
+        },
+        {
+          id: "mtq-b2-04-3", type: "match", marks: 2, diff: 2,
+          stem: "Are the following statements about Corvina's claim true or false?",
+          rows: [
+            "It is Haldane, as the party in breach, that may claim the reduction for Corvina's failure to mitigate",
+            "Had Corvina accepted the $185,000 offer, it could still have claimed the $15,000 difference",
+            "Because Corvina avoided the contract, it cannot also claim damages",
+            "Corvina's damages are measured at the date of its August sale, whatever the delay"
+          ],
+          cols: ["True","False"],
+          answer: [0, 0, 1, 1],
+          why: "Article 77 lets the party in breach claim the reduction, and Article 75 gives a seller that resells reasonably the price difference. Avoidance keeps the right to damages (Article 81), and an unreasonable delay in reselling is not charged to Haldane.",
+          rev: []
+        }
+      ],
+      rev: []
     }
   ]
 };

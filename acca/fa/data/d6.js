@@ -846,6 +846,34 @@
       wrong: { 0: "Amortisation moves no cash and sets none aside.", 2: "Amortisation spreads cost; it is not a valuation.", 3: "Accounting amortisation follows IFRS, not tax rules." },
       why: "Under the accruals concept, the cost of an asset that earns revenue over several years is charged to those years through amortisation.",
       rev: ["solve", "fact"]
+    },
+    {
+      id: "d6b-16", o: "d6b", type: "mr", marks: 2, diff: 2,
+      stem: "Which TWO of the following statements about research and development costs under IAS 38 are correct?",
+      options: [
+        "Research costs are always recognised as an expense",
+        "Development costs that meet the criteria are always expensed",
+        "Development costs meeting all the criteria must be capitalised",
+        "Research costs may be capitalised if a profit is probable"
+      ],
+      answer: [0,2],
+      wrong: { 1: "Development costs that meet all the criteria must be recognised as an intangible asset.", 3: "Research can never be capitalised, as future economic benefits cannot be shown at that stage." },
+      why: "IAS 38 expenses all research. Development is capitalised once every criterion is met (technical feasibility, intention, ability to use or sell, future benefits, resources and reliable measurement); it is not a choice.",
+      rev: []
+    },
+    {
+      id: "d6b-17", o: "d6b", type: "match", marks: 2, diff: 2,
+      stem: "Are these statements about research and development costs under IAS 38 true or false?",
+      rows: [
+        "Research costs are capitalised when future benefits are probable",
+        "Development costs are always charged as an expense",
+        "Capitalised development costs are never amortised",
+        "Research expensed in an earlier year can be reinstated as an asset"
+      ],
+      cols: ["True","False"],
+      answer: [1,1,1,1],
+      why: "All four are false. Research is always an expense; development meeting the criteria must be capitalised and amortised from when the product is available for use; and costs once expensed are never reinstated.",
+      rev: []
     }
   ],
   mtq: []

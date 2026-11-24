@@ -513,6 +513,100 @@
       wrong: { 0: "The statement shows balances at the reporting date, not averages.", 1: "Most assets are at historical cost or carrying amount, not market value.", 2: "It shows the position at the reporting date, the end of the year." },
       why: "The statement of financial position is a snapshot at the reporting date, so seasonal swings or year-end timing can make its ratios untypical.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "i3a-16", o: "i3a", type: "mc", marks: 2, diff: 2,
+      stem: "Corran Ltd, a furniture retailer, cut its selling prices in 20X8 to win market share, and its revenue rose. Its finance director, Huw Pryce, tells the board the strategy has worked because profit from operations has held steady. Extracts from its statements of profit or loss are shown below. Which conclusion do the figures support?",
+      table: {caption: "Corran Ltd: extracts",head: ["","20X7 $","20X8 $"],rows: [["Revenue",800000,960000],["Gross profit",240000,268800],["Profit from operations",96000,96000]]},
+      options: [
+        "Gross margin was unchanged at 30% as gross profit rose",
+        "Gross margin fell from 30% to 28% while revenue rose by 20%",
+        "Operating margin stayed at 12% as profit from operations held",
+        "Gross margin fell from 30% to 25% as selling prices were cut"
+      ],
+      answer: 1,
+      wrong: { 0: "Gross profit rose by 12%, more slowly than revenue's 20%, so the margin fell.", 2: "The same profit on higher revenue is a lower margin: $96,000 / $960,000 = 10%.", 3: "This divides last year's gross profit by this year's revenue; 20X8's margin is $268,800 / $960,000 = 28%." },
+      why: "Gross margin = gross profit / revenue: 20X7 $240,000 / $800,000 = 30%, 20X8 $268,800 / $960,000 = 28%. Revenue rose by $160,000 / $800,000 = 20%. The price cut thinned every margin.",
+      rev: []
+    },
+    {
+      id: "i3a-17", o: "i3a", type: "mc", marks: 2, diff: 2,
+      stem: "Brisco Ltd builds garden sheds. During 20X8 it bought in large stocks of timber ahead of an expected price rise, and its cash balance fell. Its credit controller, Alys, has the extracts below and is asked whether the company's ability to pay its short-term debts has changed. Which statement is correct?",
+      table: {caption: "Brisco Ltd: current assets and liabilities at 31 December",head: ["","20X7 $","20X8 $"],rows: [["Inventory",40000,70000],["Trade receivables",30000,32000],["Cash",10000,2000],["Current liabilities",50000,65000]]},
+      options: [
+        "Current ratio 1.6 both years, so liquidity is unchanged",
+        "Current ratio up and quick ratio up, as current assets grew",
+        "Current ratio 1.6 both years; quick ratio down from 0.8 to 0.52",
+        "Current ratio 1.6 both years; quick ratio down from 0.8 to 0.49"
+      ],
+      answer: 2,
+      wrong: { 0: "The current ratio hides the change in its make-up: far more of the current assets are now inventory.", 1: "Current liabilities grew as fast as current assets, so the current ratio stayed at 1.6, and the quick ratio fell.", 3: "This leaves cash out of the quick ratio; cash is included, giving ($32,000 + $2,000) / $65,000 = 0.52." },
+      why: "Current ratio: $80,000 / $50,000 = 1.6 and $104,000 / $65,000 = 1.6. Quick ratio (without inventory): $40,000 / $50,000 = 0.8 and $34,000 / $65,000 = 0.52. Liquidity has worsened, as the extra assets are timber, not cash.",
+      rev: []
+    },
+    {
+      id: "i3b-16", o: "i3b", type: "mc", marks: 2, diff: 2,
+      stem: "Morwen Ltd's profit for the year rose by 25%, yet its bank balance went from $40,000 in hand to an overdraft of $15,000. During the year its receivables collection period rose from 40 to 75 days, and it bought new machinery, paying cash. A shareholder, Ifor Jenkins, asks how profit can rise while cash falls. Which explanation do these facts best support?",
+      options: [
+        "Profit must be overstated, as profit and cash should move together",
+        "The overdraft arose because most of the profit was paid out as tax",
+        "The higher profit must have come from selling non-current assets",
+        "Cash was tied up in slower-paying customers and spent on machinery"
+      ],
+      answer: 3,
+      wrong: { 0: "Profit and cash often differ: profit is earned when sales are made, cash comes when customers pay.", 1: "Nothing in the facts mentions tax; the receivables and the machinery explain the fall.", 2: "The facts show machinery being bought, not sold; nothing suggests a gain on disposal." },
+      why: "Profit is measured on an accruals basis. Customers taking 75 days rather than 40 left more of the year's sales unpaid, and the machinery used cash without being an expense in full, so cash fell as profit rose.",
+      rev: []
+    },
+    {
+      id: "i3a-18", o: "i3a", type: "mc", marks: 2, diff: 2,
+      stem: "Garrow Ltd took out a new loan of $200,000 in 20X8 to buy larger premises. At 31 December 20X7 its equity was $600,000 and its loans $100,000; at 31 December 20X8 its equity was $650,000 and its loans $300,000. Its bank measures gearing as debt / (debt + equity). How has Garrow Ltd's gearing changed?",
+      options: [
+        "Rose from 17% to 46%",
+        "Rose from 14% to 32%",
+        "Rose from 14% to 21%",
+        "Fell, as equity rose by $50,000"
+      ],
+      answer: 1,
+      wrong: { 0: "This divides debt by equity alone; the bank's measure divides debt by debt plus equity.", 2: "This uses only the new loan of $200,000; gearing uses all the debt, $300,000.", 3: "Equity rose, but debt trebled, so the share of funding from debt rose." },
+      why: "20X7: $100,000 / ($100,000 + $600,000) = 14%. 20X8: $300,000 / ($300,000 + $650,000) = 32%. More of Garrow's long-term funding now comes from debt, so the financial risk is higher.",
+      rev: []
+    },
+    {
+      id: "i3a-19", o: "i3a", type: "mr", marks: 2, diff: 3,
+      stem: "Kirkby Ltd's closing inventory has been overstated by $10,000. Which FOUR of these eight ratios are higher than they should be as a result?",
+      options: [
+        "Gross profit margin",
+        "Quick ratio",
+        "Operating profit margin",
+        "Receivables collection period",
+        "Current ratio",
+        "Gearing",
+        "Inventory holding period",
+        "Asset turnover"
+      ],
+      answer: [0,2,4,6],
+      wrong: { 1: "The quick ratio leaves inventory out, so it is unchanged.", 3: "Receivables and revenue are not affected, so the collection period is unchanged.", 5: "Overstated profit raises equity, so debt is a smaller share of funding: gearing is lower.", 7: "Capital employed is higher with revenue unchanged, so asset turnover is lower." },
+      why: "Overstated closing inventory lowers cost of sales, so gross and operating profit and both margins are too high. Current assets rise, so the current ratio rises, and higher inventory over lower cost of sales lengthens the holding period.",
+      rev: []
+    },
+    {
+      id: "i3a-20", o: "i3a", type: "mr", marks: 2, diff: 2,
+      stem: "Which FOUR of these eight changes, each on its own, would raise a company's gross profit margin?",
+      options: [
+        "Selling prices rise while unit costs stay the same",
+        "Distribution costs fall",
+        "A supplier cuts the purchase price of goods",
+        "Interest on a bank loan falls",
+        "Sales move towards higher-margin products",
+        "Selling prices fall to win more customers",
+        "Less inventory is lost to theft and damage",
+        "Sales volume rises at unchanged prices and costs"
+      ],
+      answer: [0,2,4,6],
+      wrong: { 1: "Distribution costs are charged below gross profit, so they do not change the gross margin.", 3: "Interest is a finance cost, below gross profit.", 5: "Lower prices with unchanged costs reduce gross profit per $1 of sales.", 7: "More sales at the same price and cost raise gross profit and revenue in proportion, so the margin is unchanged." },
+      why: "Gross margin is gross profit / revenue. It rises when prices rise faster than costs, when the cost of goods falls (cheaper purchases, less loss of inventory) or when the mix moves to higher-margin lines.",
+      rev: []
     }
   ],
   mtq: []

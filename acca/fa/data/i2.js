@@ -673,6 +673,45 @@
       wrong: { 0: "This multiplies ROCE by the asset turnover instead of dividing.", 2: "This takes ROCE as the margin, as if asset turnover were 1.", 3: "This is capital employed ÷ revenue, the inverse of asset turnover, not a margin." },
       why: "Asset turnover = $1,200,000 ÷ $600,000 = 2 times. Margin = ROCE ÷ asset turnover = 16% ÷ 2 = 8.0%. Check: PBIT = 16% x $600,000 = $96,000, and $96,000 ÷ $1,200,000 = 8%.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "i2b-16", o: "i2b", type: "num", marks: 2, diff: 1,
+      stem: "Ines Calloway, the credit controller of Harlow Cables Ltd, wants to know how long customers are taking to pay. In the year to 31 December 20X8 Harlow's credit sales were $730,000, and its trade receivables at 31 December 20X8 were $96,000. All sales are on credit. What is Harlow's receivables collection period for 20X8, using a 365-day year? Give your answer in days to the nearest whole day.",
+      answer: { value: 48, dp: 0, unit: "days" },
+      steps: [
+        "Receivables collection period = trade receivables / credit sales x 365.",
+        "$96,000 / $730,000 = 0.13151.",
+        "0.13151 x 365 = 48.0 days."
+      ],
+      why: "The receivables collection period measures how many days of credit sales are still unpaid at the year end: receivables divided by credit sales, times 365.",
+      rev: []
+    },
+    {
+      id: "i2a-16", o: "i2a", type: "num", marks: 2, diff: 2,
+      stem: "Penwith Ltd's directors are comparing the return the company earns on its long-term funds with the 12% interest rate on a new loan they have been offered. For the year to 31 March 20X9 its profit from operations was $84,000. At 31 March 20X9 its equity was $310,000, its long-term loan $110,000 and its current liabilities $45,000. What is Penwith Ltd's return on capital employed? Give your answer as a percentage to one decimal place.",
+      answer: { value: 20, dp: 1, unit: "%" },
+      steps: [
+        "Capital employed = equity + non-current liabilities = $310,000 + $110,000 = $420,000.",
+        "ROCE = profit from operations / capital employed = $84,000 / $420,000 = 0.200.",
+        "0.200 x 100 = 20.0%.",
+        "Current liabilities are not part of capital employed: adding them would give $84,000 / $465,000 = 18.1%."
+      ],
+      why: "ROCE compares profit before interest and tax with the long-term capital that earns it: equity plus non-current liabilities. Current liabilities are left out.",
+      rev: []
+    },
+    {
+      id: "i2c-16", o: "i2c", type: "mc", marks: 2, diff: 2,
+      stem: "Kelso Ltd's managing director, Rowan, notices that its return on capital employed fell from 18% in 20X7 to 15% in 20X8, although its operating profit margin was 10% in both years. She wants to know how hard the company's capital was working in 20X8. What was Kelso Ltd's asset turnover for 20X8?",
+      options: [
+        "1.8 times",
+        "0.67 times",
+        "5.0 times",
+        "1.5 times"
+      ],
+      answer: 3,
+      wrong: { 0: "This is the 20X7 asset turnover (18% / 10%), not 20X8's.", 1: "This divides the margin by ROCE; asset turnover is ROCE divided by the margin.", 2: "This subtracts the margin from ROCE; the ratios multiply, they do not add." },
+      why: "ROCE = operating profit margin x asset turnover, so asset turnover = ROCE / margin = 15% / 10% = 1.5 times. With the margin unchanged, the fall in ROCE came from capital producing less revenue.",
+      rev: []
     }
   ],
   mtq: []

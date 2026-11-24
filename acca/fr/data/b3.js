@@ -779,6 +779,30 @@
       ],
       why: "Under the cost model a reversal cannot take the land above the amount it would have had with no impairment, here its cost.",
       rev: ['solve', 'fact']
+    },
+    // Added 2026-11-24: calculation cases in the specimen's style
+    {
+      id: "b3b-16", o: "b3b", type: "mc", marks: 2, diff: 2,
+      stem: "At 31 December 20X6 Larch Co reviews a cutting machine for impairment after a fall in demand for its products. The machine's carrying amount is $480,000. A dealer would pay $400,000 for it, and removing and selling it would cost $15,000. Larch's directors estimate that the present value of the cash flows from continuing to use the machine is $430,000. What impairment loss should Larch recognise?",
+      options: ["$95,000", "$80,000", "$50,000", "$65,000"],
+      answer: 2,
+      wrong: { 0: "This compares the carrying amount with fair value less costs of disposal ($385,000), the lower of the two measures; recoverable amount is the higher.", 1: "This uses fair value without deducting the costs of disposal, and ignores value in use.", 3: "This adds the costs of disposal to fair value instead of deducting them." },
+      why: "Recoverable amount is the higher of fair value less costs of disposal ($385,000) and value in use ($430,000), so $430,000. The impairment loss is $480,000 - $430,000 = $50,000.",
+      rev: []
+    },
+    {
+      id: "b3c-15", o: "b3c", type: "num", marks: 2, diff: 3,
+      stem: "Marlow Co's bottling plant is a cash-generating unit. At 31 December 20X7 its assets are carried at: goodwill $200,000, property, plant and equipment $600,000, a patent $150,000 and receivables $50,000, which are stated at their recoverable amount. After a key customer left, the unit's recoverable amount is estimated at $700,000, and no single asset has a recoverable amount of its own. What is the carrying amount of the property, plant and equipment after the impairment loss is allocated? Give your answer in $'000.",
+      answer: { value: 520, dp: 0, unit: "$'000" },
+      steps: [
+        "Carrying amount of the unit = $200,000 + $600,000 + $150,000 + $50,000 = $1,000,000.",
+        "Impairment loss = $1,000,000 - $700,000 = $300,000.",
+        "Goodwill is written off first: $200,000, leaving $100,000.",
+        "The rest goes to the other assets in scope pro rata (receivables are already at recoverable amount): PPE $100,000 x 600/750 = $80,000; patent $20,000.",
+        "PPE = $600,000 - $80,000 = $520,000, or 520 in $'000."
+      ],
+      why: "IAS 36 allocates a unit's impairment loss first to goodwill, then to the other assets pro rata to their carrying amounts; an asset already at its recoverable amount, such as receivables, is not written down.",
+      rev: []
     }
   ],
   mtq: [

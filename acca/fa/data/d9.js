@@ -933,6 +933,20 @@
       wrong: { 0: "The ruling gives better evidence of a condition at the year end, so the figure is adjusted, not just noted.", 2: "The extra $15,000 relates to the obligation at the year end and belongs in 20X6.", 3: "The outflow is certain and measured, so it must be recognised." },
       why: "The court ruling is an adjusting event after the reporting period: it confirms the amount of an obligation that existed at the year end, so the provision is updated to $65,000.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "d9b-16", o: "d9b", type: "match", marks: 2, diff: 2,
+      stem: "Are these statements about IAS 37 Provisions, Contingent Liabilities and Contingent Assets true or false?",
+      rows: [
+        "A provision is recognised when an outflow is probable and can be reliably estimated",
+        "A contingent liability is disclosed unless the outflow is remote",
+        "A provision is reviewed and adjusted at each reporting date",
+        "A contingent asset is disclosed when an inflow is probable"
+      ],
+      cols: ["True","False"],
+      answer: [0,0,0,0],
+      why: "All four are true. A provision needs a present obligation, a probable outflow and a reliable estimate; contingent liabilities are disclosed unless remote; provisions are reviewed at each reporting date; contingent assets are disclosed when an inflow is probable.",
+      rev: []
     }
   ],
   mtq: []

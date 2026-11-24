@@ -503,7 +503,7 @@
     },
     {
       id: "d3a-16", o: "d3a", type: "match", marks: 2, diff: 2,
-      stem: "Are the following statements about fixed and flexible budgets true or false?",
+      stem: "Eilidh, a budget holder at Tarrant Ltd, has made these notes about fixed and flexible budgets. Is each note true or false?",
       rows: ["A fixed budget is the best basis for controlling variable costs when output changes","Flexing a budget replaces budgeted prices with actual prices","A flexible budget can be prepared only after the period has ended"],
       cols: ["True","False"],
       answer: [1,1,1],

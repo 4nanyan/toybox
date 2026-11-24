@@ -677,6 +677,34 @@
       wrong: { 0: "Criticism of the directors is exactly what the statement is meant to reveal.", 1: "The statement accompanies the resignation; no withdrawal is needed.", 2: "The new auditor has no say over the old auditor's statement." },
       why: "The company must send the statement of circumstances to members. Only a court, for example where the right is being abused, can relieve it of that duty.",
       rev: ['solve', 'fact']
+    },
+    // added 2026-11-24 (audit against the specimen and examiner's reports)
+    {
+      id: "f2b-16", o: "f2b", type: "mc", marks: 1, diff: 2,
+      stem: "Tessa is the auditor of Urquhart plc. The directors refuse to let her see the minutes of board meetings, saying they are confidential, and tell her she may not attend the annual general meeting, as she is not a member of the company. Which statement is correct?",
+      options: [
+        "She has a right to the minutes and to attend the general meeting",
+        "She has a right to attend the general meeting, but not to the minutes",
+        "She has a right to the minutes, but not to attend the general meeting"
+      ],
+      answer: 0,
+      wrong: { 1: "The auditor's access extends to all the company's books and records, minutes included.", 2: "An auditor may receive notice of, attend and speak at general meetings without being a member." },
+      why: "An auditor has a right of access at all times to the company's books, accounts and vouchers, and a right to receive notice of, attend and be heard at general meetings.",
+      rev: []
+    },
+    {
+      id: "f2c-16", o: "f2c", type: "match", marks: 2, diff: 2,
+      stem: "Under the Companies Act 2006, is each of these statements on the removal or resignation of an auditor true or false?",
+      rows: [
+        "The members may remove an auditor at any time by ordinary resolution, with special notice",
+        "An auditor facing removal may have written representations circulated to the members",
+        "Removal does not take away the auditor's right to compensation under its appointment",
+        "A resigning auditor that gives a statement of circumstances may require the directors to call a general meeting"
+      ],
+      cols: ["True","False"],
+      answer: [0, 0, 0, 0],
+      why: "All four are true: the members remove by ordinary resolution with special notice, the auditor may put its case to them, compensation rights survive, and a resigning auditor may require a meeting to explain.",
+      rev: []
     }
   ],
   mtq: [

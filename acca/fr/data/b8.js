@@ -693,6 +693,42 @@
       wrong: { 1: "Deferred tax may not be classified as current.", 2: "Deferred tax is a liability, not a reserve.", 3: "Deferred tax is shown separately, not netted against assets." },
       why: "Where assets and liabilities are split into current and non-current, deferred tax balances are never classified as current.",
       rev: ["solve", "fact"]
+    },
+    // Added 2026-11-24: cases in the specimen's style and TWO of 4
+    {
+      id: "b8a-16", o: "b8a", type: "num", marks: 2, diff: 2,
+      stem: "Carnforth Co prepares its statements to 31 December. In its 20X6 statements it provided $420,000 for the income tax on that year's profit. In September 20X7 it agreed the 20X6 tax with the tax authority at $445,000 and paid that amount. The estimated income tax on the profit for 20X7 is $510,000, to be paid in 20X8. Ignore deferred tax. What is the income tax expense in Carnforth's statement of profit or loss for 20X7? Give your answer to the nearest $.",
+      answer: { value: 535000, dp: 0, unit: "$" },
+      steps: [
+        "Under-provision for 20X6 = $445,000 - $420,000 = $25,000.",
+        "Tax expense for 20X7 = current estimate $510,000 + under-provision $25,000 = $535,000.",
+        "The liability at 31 December 20X7 is $510,000; the $25,000 does not stay in it, as 20X6 was paid in full."
+      ],
+      why: "An under-provision for an earlier year is a change in an accounting estimate, added to this year's tax expense; the year's estimate is the current tax liability.",
+      rev: []
+    },
+    {
+      id: "b8b-16", o: "b8b", type: "mr", marks: 2, diff: 2,
+      stem: "Bexley Co's accountant, Ana Ruiz, is listing the differences between the carrying amounts of Bexley's assets and liabilities and their tax bases at its year end, to find the temporary differences on which deferred tax arises. Which TWO of the following give rise to a taxable temporary difference?",
+      options: [
+        "A machine with a carrying amount of $340,000 and a tax base of $260,000",
+        "A warranty provision of $50,000 whose costs are deductible only when paid",
+        "Interest receivable of $12,000, taxed only when the cash is received",
+        "A fine of $5,000 for late filing, never deductible for tax"
+      ],
+      answer: [0, 2],
+      wrong: { 1: "A liability whose cost is deductible later has a tax base of nil: a deductible temporary difference, giving a deferred tax asset.", 3: "A cost that is never deductible is a permanent difference; no deferred tax arises." },
+      why: "An asset carried above its tax base will be taxed more in future: the machine (tax depreciation ahead of accounting) and the interest receivable (tax base nil) both give taxable temporary differences.",
+      rev: []
+    },
+    {
+      id: "b8c-16", o: "b8c", type: "mc", marks: 2, diff: 3,
+      stem: "At 31 December 20X6 Darcy Co had taxable temporary differences of $650,000 and a deferred tax liability of $162,500. At 31 December 20X7 its taxable temporary differences are $1,000,000, of which $200,000 arose from revaluing land during 20X7, with the gain in other comprehensive income. The tax rate is 25% in both years. What deferred tax charge appears in Darcy's statement of profit or loss for 20X7?",
+      options: ["$87,500", "$37,500", "$250,000", "$137,500"],
+      answer: 1,
+      wrong: { 0: "This charges the whole increase in the liability to profit or loss, including the part on the revaluation, which goes to OCI.", 2: "This is the closing liability, not the movement in the year.", 3: "This adds the tax on the revaluation to the whole increase, counting it twice." },
+      why: "Closing liability = $1,000,000 x 25% = $250,000; increase $87,500. Tax on the revaluation, $200,000 x 25% = $50,000, goes to OCI with the gain, leaving $37,500 in profit or loss.",
+      rev: []
     }
   ],
   mtq: [

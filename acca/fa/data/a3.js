@@ -407,6 +407,24 @@
       wrong: { 0: "Buying an asset or repaying a loan uses cash but is not an expense.", 2: "Drawings reduce equity but are distributions to the owner, not expenses.", 3: "Borrowing raises assets and liabilities equally and does not reduce equity." },
       why: "An expense reduces equity through a fall in assets or a rise in liabilities, excluding amounts paid to owners such as drawings or dividends.",
       rev: ["solve", "fact"]
+    },
+    {
+      id: "a3b-16", o: "a3b", type: "mr", marks: 2, diff: 2,
+      stem: "Which FOUR of these eight items are assets of Pennant Ltd at its year end?",
+      options: [
+        "Inventory held for sale",
+        "A loan from its bank",
+        "Amounts owed by customers for goods delivered",
+        "The skill of its experienced workforce",
+        "Rent paid in advance for next year",
+        "An order from a customer for goods to be made next month",
+        "A delivery van that it owns",
+        "The share capital it has issued"
+      ],
+      answer: [0,2,4,6],
+      wrong: { 1: "A bank loan is an obligation to pay out resources: a liability.", 3: "Pennant does not control its staff's skills, as employees can leave, so they are not its asset.", 5: "Neither side has done anything yet; an order alone gives no present right to economic benefits.", 7: "Share capital is equity, the owners' residual interest, not an asset." },
+      why: "An asset is a present economic resource controlled by the entity as a result of past events. Inventory, receivables, a prepayment (a right to next year's use of the premises) and an owned van all qualify.",
+      rev: []
     }
   ],
   mtq: []

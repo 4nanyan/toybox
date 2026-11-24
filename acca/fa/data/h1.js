@@ -945,6 +945,62 @@
       wrong: { 0: "Statement 2 is also correct: unrealised profit increases cost of sales.", 1: "Statement 1 is also correct: equal amounts come off revenue and cost of sales.", 3: "Both statements are correct." },
       why: "The same amount leaves revenue and cost of sales, so gross profit is unchanged by that step; the unrealised profit then raises cost of sales and lowers gross profit.",
       rev: ["solve", "fact"]
+    },
+    {
+      id: "h1a-16", o: "h1a", type: "mr", marks: 2, diff: 2,
+      stem: "Which TWO of the following statements about a group are correct?",
+      options: [
+        "A subsidiary is an entity controlled by another entity",
+        "Consolidated statements show the parent's own legal results",
+        "Non-controlling interest is the subsidiary's equity not owned by the parent",
+        "A subsidiary must be at least 75% owned by the parent"
+      ],
+      answer: [0,2],
+      wrong: { 1: "Consolidated statements show the group as one economic entity, not the parent's own legal results.", 3: "Control, usually more than half of the voting rights, makes a subsidiary; 75% is not required." },
+      why: "A parent controls its subsidiaries; consolidated statements present them as a single economic entity, and the part of a subsidiary's equity the parent does not own is the non-controlling interest.",
+      rev: []
+    },
+    {
+      id: "h1d-16", o: "h1d", type: "mc", marks: 2, diff: 1,
+      stem: "Ardent Co owns 75% of Bexley Co and 30% of Cray Co, an associate. All three have a 31 December year end. Ardent's accountant, Femi, is drafting the statement that shows the group's assets, liabilities and equity at 31 December 20X8. Which heading should the statement carry?",
+      options: [
+        "Consolidated statement of financial position as at 31 December 20X8",
+        "Consolidated statement of financial position for the year ended 31 December 20X8",
+        "Statement of financial position of Ardent Co as at 31 December 20X8",
+        "Consolidated statement of profit or loss as at 31 December 20X8"
+      ],
+      answer: 0,
+      wrong: { 1: "A statement of financial position is a snapshot at one date: 'as at', not 'for the year ended'.", 2: "This is Ardent's own statement; the group's statement, including Bexley, is consolidated.", 3: "Assets, liabilities and equity are in the statement of financial position; and a profit or loss statement covers a year." },
+      why: "A parent with a subsidiary presents consolidated statements. The one showing assets, liabilities and equity is the consolidated statement of financial position, as at the reporting date.",
+      rev: []
+    },
+    {
+      id: "h1e-16", o: "h1e", type: "match", marks: 2, diff: 2,
+      stem: "Mardale Co and its subsidiaries have a reporting date of 31 December 20X8. Which ending completes the title of each statement?",
+      rows: [
+        "Consolidated statement of financial position",
+        "Consolidated statement of profit or loss",
+        "Consolidated statement of profit or loss and other comprehensive income",
+        "Mardale Co's own statement of financial position"
+      ],
+      cols: ["as at 31 December 20X8","for the year ended 31 December 20X8"],
+      answer: [0,1,1,0],
+      why: "Statements of financial position, the group's or the parent's own, show one date: 'as at'. Statements of performance cover the year: 'for the year ended'. The word 'consolidated' marks the group's statements.",
+      rev: []
+    },
+    {
+      id: "h1a-17", o: "h1a", type: "match", marks: 2, diff: 1,
+      stem: "Are these statements about groups true or false?",
+      rows: [
+        "A subsidiary is an entity controlled by another entity",
+        "Consolidated statements present the group as a single economic entity",
+        "Non-controlling interest is the equity in a subsidiary not owned by the parent",
+        "Control can exist with less than half of the voting shares"
+      ],
+      cols: ["True","False"],
+      answer: [0,0,0,0],
+      why: "All four are true. Control defines a subsidiary and usually comes with more than half the votes, but can come from other rights; the group is presented as one economic entity, with the outside owners' share shown as non-controlling interest.",
+      rev: []
     }
   ],
   mtq: [
@@ -1514,6 +1570,117 @@
         }
       ],
       rev: ["solve", "fact"]
+    },
+    {
+      id: "mtq-h1-09", area: "h", o: ["h1e","h1a"],
+      scenario: "Tanat Co bought 80% of the ordinary shares of Vyrnwy Co on 1 April 20X8. Both companies prepare financial statements to 31 December, and their statements of profit or loss for the year to 31 December 20X8 are shown below. Vyrnwy's revenue, expenses and profit arose evenly over the year. After the acquisition Tanat sold goods to Vyrnwy for $60,000, at a gross margin of 25% on the selling price; one third of these goods were still in Vyrnwy's inventory at 31 December 20X8. There were no other transactions between the two companies, and goodwill has not been impaired.",
+      table: { caption: "Statements of profit or loss for the year to 31 December 20X8", head: ["","Tanat Co $","Vyrnwy Co $"], rows: [
+        ["Revenue",900000,480000],
+        ["Cost of sales","(540,000)","(288,000)"],
+        ["Gross profit",360000,192000],
+        ["Operating expenses","(180,000)","(96,000)"],
+        ["Profit before tax",180000,96000],
+        ["Income tax","(36,000)","(19,200)"],
+        ["Profit for the year",144000,76800]
+      ] },
+      items: [
+        {
+          id: "mtq-h1-09-1", type: "mc", marks: 1, diff: 1,
+          stem: "Which is the correct title for the statement that combines the results of Tanat Co and Vyrnwy Co?",
+          options: [
+            "Consolidated statement of profit or loss for the year ended 31 December 20X8",
+            "Consolidated statement of profit or loss as at 31 December 20X8",
+            "Statement of profit or loss of Tanat Co for the year ended 31 December 20X8",
+            "Consolidated statement of financial position for the year ended 31 December 20X8"
+          ],
+          answer: 0,
+          wrong: { 1: "Results build up over a period, so the title is 'for the year ended', not 'as at'.", 2: "This is Tanat's own statement; combining a parent and its subsidiary gives a consolidated statement.", 3: "Results are in the statement of profit or loss; a statement of financial position is 'as at' a date." },
+          why: "A group's statement of its results is consolidated and covers the year: 'Consolidated statement of profit or loss for the year ended 31 December 20X8'.",
+          rev: []
+        },
+        {
+          id: "mtq-h1-09-2", type: "num", marks: 3, diff: 2,
+          stem: "What is revenue in the consolidated statement of profit or loss for the year ended 31 December 20X8? Give your answer to the nearest $.",
+          answer: { value: 1200000, dp: 0, unit: "$" },
+          steps: [
+            "Vyrnwy's revenue since acquisition = $480,000 x 9/12 = $360,000.",
+            "Tanat + Vyrnwy = $900,000 + $360,000 = $1,260,000.",
+            "Less intra-group sales: $1,260,000 - $60,000 = $1,200,000."
+          ],
+          why: "A subsidiary's results are included only from the date of acquisition, time-apportioned here as they arose evenly, and sales within the group are removed.",
+          rev: []
+        },
+        {
+          id: "mtq-h1-09-3", type: "num", marks: 3, diff: 3,
+          stem: "What is cost of sales in the consolidated statement of profit or loss for the year ended 31 December 20X8? Give your answer to the nearest $.",
+          answer: { value: 701000, dp: 0, unit: "$" },
+          steps: [
+            "Vyrnwy's cost of sales since acquisition = $288,000 x 9/12 = $216,000.",
+            "Tanat + Vyrnwy = $540,000 + $216,000 = $756,000.",
+            "Less intra-group purchases: $756,000 - $60,000 = $696,000.",
+            "Unrealised profit = $60,000 x 1/3 x 25% = $5,000, added to cost of sales: $696,000 + $5,000 = $701,000."
+          ],
+          why: "Intra-group purchases come out of cost of sales along with the sales. The profit on goods still held in the group is unrealised, so it is removed by raising cost of sales (lowering closing inventory).",
+          rev: []
+        },
+        {
+          id: "mtq-h1-09-4", type: "mc", marks: 2, diff: 3,
+          stem: "What is the profit for the year attributable to the non-controlling interest?",
+          options: [
+            "$15,360",
+            "$11,520",
+            "$10,520",
+            "$46,080"
+          ],
+          answer: 1,
+          wrong: { 0: "This takes 20% of Vyrnwy's profit for the whole year; only the nine months since acquisition belong to the group.", 2: "This deducts the unrealised profit from Vyrnwy's profit, but Tanat made the sale, so the adjustment falls on the parent.", 3: "This is the parent's 80% share; the non-controlling interest is the other 20%." },
+          why: "NCI = 20% x Vyrnwy's post-acquisition profit = 20% x ($76,800 x 9/12) = 20% x $57,600 = $11,520. The unrealised profit arose on the parent's sale, so it does not reduce the NCI's share.",
+          rev: []
+        },
+        {
+          id: "mtq-h1-09-5", type: "mc", marks: 2, diff: 2,
+          stem: "What are operating expenses in the consolidated statement of profit or loss?",
+          options: [
+            "$204,000",
+            "$276,000",
+            "$247,000",
+            "$252,000"
+          ],
+          answer: 3,
+          wrong: { 0: "This adds Vyrnwy's expenses for the three months before the acquisition instead of the nine months after it.", 1: "This adds a full year of Vyrnwy's expenses; only the nine months after acquisition are included.", 2: "This takes the unrealised profit off operating expenses; it is adjusted through cost of sales." },
+          why: "Operating expenses = $180,000 + $96,000 x 9/12 = $180,000 + $72,000 = $252,000. The intra-group trading affects revenue and cost of sales only.",
+          rev: []
+        },
+        {
+          id: "mtq-h1-09-6", type: "match", marks: 2, diff: 2,
+          stem: "Are these statements about Tanat Co's consolidated statement of profit or loss true or false?",
+          rows: [
+            "Vyrnwy's revenue is included only from 1 April 20X8",
+            "The unrealised profit is taken off Vyrnwy's profit when working out the NCI's share",
+            "The $60,000 of intra-group sales is removed from both revenue and cost of sales",
+            "A dividend Vyrnwy paid to Tanat would be included in group revenue"
+          ],
+          cols: ["True","False"],
+          answer: [0,1,0,1],
+          why: "A subsidiary is consolidated from acquisition; intra-group sales leave both revenue and cost of sales. The parent sold the goods, so the unrealised profit is not charged to the NCI, and dividends within the group cancel out.",
+          rev: []
+        },
+        {
+          id: "mtq-h1-09-7", type: "mc", marks: 2, diff: 2,
+          stem: "What is the income tax expense in the consolidated statement of profit or loss?",
+          options: [
+            "$50,400",
+            "$55,200",
+            "$40,800",
+            "$36,000"
+          ],
+          answer: 0,
+          wrong: { 1: "This includes a full year of Vyrnwy's tax; only the nine months after acquisition belong to the group.", 2: "This includes Vyrnwy's tax for the three months before acquisition instead of the nine after.", 3: "This leaves out Vyrnwy altogether; the subsidiary's post-acquisition tax is added in full." },
+          why: "Income tax = $36,000 + $19,200 x 9/12 = $36,000 + $14,400 = $50,400. Each line of the subsidiary is added in full (not 80%) from the date of acquisition.",
+          rev: []
+        }
+      ],
+      rev: []
     }
   ]
 };

@@ -512,6 +512,48 @@
       wrong: { 1: "No cash has been paid yet; the purchase was on credit.", 2: "Equipment used for years is an asset, not an expense.", 3: "The supplier, not the owner, provided the finance." },
       why: "Every transaction has two equal effects. Buying equipment on credit adds a non-current asset and a liability to the supplier of the same amount.",
       rev: ["solve", "fact"]
+    },
+    {
+      id: "b1a-16", o: "b1a", type: "mc", marks: 2, diff: 2,
+      stem: "Pellow Ltd makes packaging. Shortly before its year end its main customer, which bought 70% of its output, went into liquidation. The directors have decided to stop trading and sell the company's assets within three months of the year end. The accountant, Kit, is preparing the year's financial statements. On what basis should they be prepared?",
+      options: [
+        "The going concern basis, with a note on the lost customer",
+        "A basis other than going concern, such as a break-up basis",
+        "The going concern basis, as trading continued at the year end",
+        "The accruals basis alone, as going concern is optional"
+      ],
+      answer: 1,
+      wrong: { 0: "A note does not cure the wrong basis: the directors intend to stop trading, so the going concern assumption fails.", 2: "What matters is whether the business will carry on in the foreseeable future, not whether it was trading at the year end.", 3: "Going concern is an underlying assumption, not optional; when it fails, a different basis is used." },
+      why: "Statements are prepared on a going concern basis unless management intends to liquidate or stop trading. Here it does, so a basis such as break-up values is used, with the basis disclosed.",
+      rev: []
+    },
+    {
+      id: "b1b-16", o: "b1b", type: "mc", marks: 2, diff: 1,
+      stem: "Gwilym Rhys runs a bicycle repair shop as a sole trader. He paid for a family holiday costing $3,000 from the business bank account, and his bookkeeper recorded it as a travel expense of the business. Gwilym says it makes no difference, as he owns the business and the money is his. Which concept does the bookkeeper's treatment breach?",
+      options: [
+        "The going concern concept",
+        "The business entity concept",
+        "The accruals concept",
+        "The materiality concept"
+      ],
+      answer: 1,
+      wrong: { 0: "Going concern is about whether the business will continue; it is not about separating the owner's spending.", 2: "Accruals is about matching income and expenses to the period; the holiday is not a business expense in any period.", 3: "Materiality is about whether an error matters, not about whose spending it is." },
+      why: "Under the business entity concept the business is accounted for apart from its owner, even when the law does not separate them. The holiday is drawings, which reduce capital, not an expense.",
+      rev: []
+    },
+    {
+      id: "b1a-17", o: "b1a", type: "match", marks: 2, diff: 2,
+      stem: "Are these statements about the accounting concepts true or false?",
+      rows: [
+        "Under the accruals concept, income is recognised when cash is received",
+        "Going concern assumes the business will be sold within 12 months",
+        "An item is material only if it is more than 5% of profit",
+        "Consistency means an accounting policy can never be changed"
+      ],
+      cols: ["True","False"],
+      answer: [1,1,1,1],
+      why: "All four are false. Accruals recognises income when earned; going concern assumes the business continues; materiality is a judgement of whether users' decisions could change, not a fixed percentage; a policy may change if the change gives more relevant, reliable information.",
+      rev: []
     }
   ],
   mtq: []

@@ -737,6 +737,48 @@
       answer: [0, 1, 2, 2],
       why: "A debit balance on the profit or loss account is a loss, which reduces the owner's capital: Dr Capital, Cr Profit or loss $3,400. Drawings are closed separately, and a sole trader has no retained earnings account.",
       rev: ["solve", "fact"]
+    },
+    {
+      id: "c2b-16", o: "c2b", type: "mc", marks: 2, diff: 2,
+      stem: "Moira Penhale's courier business, which is not registered for sales tax, buys a delivery van from Calder Motors for $18,000. She pays $5,000 by bank transfer on delivery and agrees to pay the rest in three months' time. The van will be used in the business for about five years. Which journal records the purchase of the van?",
+      options: [
+        "Dr Motor expenses $18,000; Cr Bank $5,000; Cr Other payables $13,000",
+        "Dr Motor vehicles $5,000; Cr Bank $5,000",
+        "Dr Motor vehicles $18,000; Cr Bank $18,000",
+        "Dr Motor vehicles $18,000; Cr Bank $5,000; Cr Other payables $13,000"
+      ],
+      answer: 3,
+      wrong: { 0: "The van will be used for years, so it is a non-current asset, not an expense of this period.", 1: "This records only the cash paid; the $13,000 still owed is a liability that must be recorded now.", 2: "Only $5,000 has left the bank; crediting bank with $18,000 overstates the payment." },
+      why: "The asset is recorded at its full cost of $18,000. The credit is split between the bank, for the $5,000 paid, and a payable for the $13,000 owed. The van is not bought for resale, so it is an other payable, not a trade payable.",
+      rev: []
+    },
+    {
+      id: "c2c-17", o: "c2c", type: "mc", marks: 2, diff: 2,
+      stem: "Tamsin Leigh balances the trade payables account of her bookshop at the end of April. The balance on 1 April was $6,400. During April she bought books on credit for $9,300, returned books costing $600 to suppliers, paid suppliers $7,800 by bank transfer and received a discount of $150 for paying one supplier early. What is the balance brought down on the trade payables account on 1 May?",
+      options: [
+        "$7,450 credit",
+        "$7,150 debit",
+        "$8,350 credit",
+        "$7,150 credit"
+      ],
+      answer: 3,
+      wrong: { 0: "This adds the discount received; a discount reduces the amount owed, so it is a debit to payables.", 1: "The figure is right but the side is wrong: amounts owed to suppliers are a credit balance.", 2: "This adds the returns; goods sent back reduce what is owed, so they are debited to payables." },
+      why: "Payables: $6,400 + $9,300 credit purchases - $600 returns - $7,800 paid - $150 discount = $7,150. It is a liability, so the balance brought down is on the credit side.",
+      rev: []
+    },
+    {
+      id: "c2a-16", o: "c2a", type: "mr", marks: 2, diff: 1,
+      stem: "Eluned Price runs a print studio and closes her general ledger at 31 March 20X6, the last day of her financial year. Her bookkeeper, Ianto, has listed the balances and must decide which to carry down into the new year and which to close off at the year end. Which TWO of these accounts are closed off to the statement of profit or loss?",
+      options: [
+        "Rent paid",
+        "Trade receivables",
+        "Sales returns",
+        "Bank loan"
+      ],
+      answer: [0,2],
+      wrong: { 1: "Trade receivables are an asset: the balance is carried down and is still owed to the business next year.", 3: "A bank loan is a liability: the balance is carried down until the loan is repaid." },
+      why: "Income and expense accounts, such as rent paid and sales returns (which reduce income), are closed off to the statement of profit or loss each year. Asset, liability and capital balances are carried down.",
+      rev: []
     }
   ],
   mtq: []

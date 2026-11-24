@@ -594,7 +594,7 @@
     },
     {
       id: "a4b-20", o: "a4b", type: "match", marks: 2, diff: 2,
-      stem: "Are the following statements about pie charts true or false?",
+      stem: "Sunniva has noted these points while drawing pie charts for Harbro Ltd's board pack. Is each point true or false?",
       rows: ["A slice with an angle of 90° shows 90% of the total","A pie chart is the clearest way to show how one cost changed over twelve months","Two pie charts drawn the same size show which year's total was larger","A slice's angle is its value divided by the total, multiplied by 100"],
       cols: ["True","False"],
       answer: [1,1,1,1],

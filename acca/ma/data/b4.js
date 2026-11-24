@@ -244,7 +244,7 @@
     },
     {
       id: "b4a-17", o: "b4a", type: "match", marks: 2, diff: 2,
-      stem: "Are the following statements about spreadsheets true or false?",
+      stem: "Callum, a new trainee at Pinfold Ltd, has written these notes about spreadsheets. Is each of his notes true or false?",
       rows: ["The reference $B$1 changes when its formula is copied to another cell","Copying =B2*C2 from D2 into D3 gives =B2*C2","A cell holding a formula shows the formula, not its result, on screen"],
       cols: ["True","False"],
       answer: [1,1,1],

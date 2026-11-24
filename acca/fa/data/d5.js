@@ -1189,6 +1189,20 @@
       wrong: { 0: "This keeps the old charge and ignores the revised residual value.", 1: "Debit and credit are swapped.", 3: "This restates earlier years with the new residual value, but a change in estimate is applied prospectively only." },
       why: "Old charge = ($44,000 - $8,000) ÷ 6 = $6,000. Carrying amount at 1 January 20X7 = $44,000 - $18,000 = $26,000. Charge = ($26,000 - $2,000) ÷ 3 = $8,000: Dr Depreciation expense, Cr Accumulated depreciation.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "d5a-16", o: "d5a", type: "match", marks: 2, diff: 1,
+      stem: "Are these statements about depreciation true or false?",
+      rows: [
+        "It spreads an asset's cost less residual value over its useful life",
+        "Land normally has an unlimited useful life",
+        "The reducing balance method suits assets giving more benefit in early years",
+        "Depreciation is a non-cash expense"
+      ],
+      cols: ["True","False"],
+      answer: [0,0,0,0],
+      why: "All four are true. Depreciation allocates the depreciable amount over the useful life; land usually has an unlimited life; reducing balance charges more early on; and it is an accounting allocation, not a fund of cash.",
+      rev: []
     }
   ],
   mtq: []

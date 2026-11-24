@@ -1336,6 +1336,48 @@
       wrong: { 1: "Recording the settlement as an award gives it an award's status, not merely that of a contract.", 2: "No registration turns it into a judgment; it is an award, enforceable as one." },
       why: "The Model Law gives an award on agreed terms the same status and effect as any other award on the merits, so the parties can enforce it as an award, for example under the New York Convention.",
       rev: ['solve', 'fact']
+    },
+    // added 2026-11-24 (audit against the specimen and examiner's reports)
+    {
+      id: "a3e-16", o: "a3e", type: "mc", marks: 1, diff: 2,
+      stem: "Orrin Freight and Pellow Mining are in an arbitration under a law based on the UNCITRAL Model Law. Pellow appointed one of the arbitrators without objecting to anything. While preparing its statement of defence, Pellow comes to believe that the arbitration agreement is void and wants to argue that the tribunal has no jurisdiction. By when must Pellow raise this plea?",
+      options: [
+        "No later than its statement of defence",
+        "Before it appointed its own arbitrator",
+        "At any time before the tribunal makes its award"
+      ],
+      answer: 0,
+      wrong: { 1: "Appointing, or taking part in appointing, an arbitrator does not stop a party raising the plea.", 2: "The plea must come by the statement of defence; the tribunal admits a later one only if it finds the delay justified." },
+      why: "Under Article 16(2) of the Model Law a plea that the tribunal has no jurisdiction is raised no later than the submission of the statement of defence, and having appointed an arbitrator does not bar it.",
+      rev: []
+    },
+    {
+      id: "a3e-17", o: "a3e", type: "mc", marks: 2, diff: 3,
+      stem: "In an arbitration under a law based on the UNCITRAL Model Law, Quist SA filed its statement of defence on 1 March without saying anything about jurisdiction. On 2 April the claimant, Harlow Ltd, added a new claim, and on 4 April Quist said that the new claim falls outside the arbitration agreement. On 20 April Quist said for the first time that the arbitration clause was never validly agreed, giving no reason for the delay. Which statement is correct?",
+      options: [
+        "Both pleas are out of time, as each came after the defence",
+        "The plea on the clause is late, but the plea on the new claim is in time",
+        "The plea on the new claim is late, but the plea on the clause is in time",
+        "Both pleas are in time, as the tribunal has not yet made its award"
+      ],
+      answer: 1,
+      wrong: { 0: "A plea that the tribunal is exceeding its authority is raised as soon as the matter arises, which Quist did on 4 April.", 2: "This reverses the two rules: the plea on the clause had to come by the statement of defence.", 3: "Neither plea may wait until the award; each has its own time limit." },
+      why: "Article 16(2): a plea of no jurisdiction comes no later than the statement of defence, so the 20 April plea is late; a plea that the tribunal is exceeding its authority is raised as soon as the matter arises, so the 4 April plea is in time.",
+      rev: []
+    },
+    {
+      id: "a3f-16", o: "a3f", type: "match", marks: 2, diff: 2,
+      stem: "Are the following statements about an award under the UNCITRAL Model Law true or false?",
+      rows: [
+        "The award must be made in writing",
+        "The award must state its date and the place of arbitration",
+        "The signatures of a majority of the arbitrators are enough, if the reason for a missing one is stated",
+        "A party may apply to set the award aside within three months of receiving it"
+      ],
+      cols: ["True","False"],
+      answer: [0, 0, 0, 0],
+      why: "All four are true. An award is in writing, dated and states the place of arbitration; a majority's signatures suffice when the missing one is explained; and an application to set it aside is made within three months of receiving it.",
+      rev: []
     }
   ],
   mtq: [

@@ -117,7 +117,7 @@
         { h: "Sole and aggregate", t: "A **corporation sole** is an office held by **one person at a time**, which continues as a legal person when the holder changes. A **corporation aggregate** has **many members** at once, as a company does." },
         { h: "How corporations are created", t: "**Chartered** corporations by a charter from the state (some old universities and professional bodies); **statutory** corporations by a law made for them; **registered** companies by registration under companies legislation, the most common." },
         { h: "By liability", t: "Registered companies may be **limited by shares**, **limited by guarantee** or **unlimited**. Most trading companies are limited by shares." },
-        { h: "Public company", t: "A **public company** may **offer its shares to the public** to raise capital. It must have at least a **minimum share capital** set by law, and usually faces **stricter rules** than a private company." },
+        { h: "Public company", t: "A **public company** may **offer its shares to the public**. It is always **limited**, may have a **single member**, needs two directors and a **minimum share capital** with each share at least a **quarter paid up**, and faces stricter rules." },
         { h: "Private company", t: "A **private company** may **not offer its shares to the public**. It suits family and owner-managed businesses, and has **fewer formalities**." },
         { h: "Listed is not the same", t: "A **listed** company is a public company whose shares are traded on a **stock exchange**. Every listed company is public, but **many public companies are not listed**." },
         { h: "Holding and subsidiary", t: "A company is a **subsidiary** of another, its **holding company**, when that other **controls** it, for example by holding most of its **voting rights** or being able to appoint most of its **board**. Each remains a separate person." },
@@ -154,6 +154,7 @@
       },
       traps: [
         { wrong: "Every public company is listed.", right: "Listing is optional; many public companies are not traded on any exchange." },
+        { wrong: "A public company needs at least two members.", right: "Any company, public or private, may have a single member; a public company needs two directors." },
         { wrong: "A private company may sell shares to the public if it advertises.", right: "Offering shares to the public is the mark of a public company." },
         { wrong: "A corporation sole is a company with one shareholder.", right: "It is an office held by one person at a time, not a company." },
         { wrong: "A subsidiary is part of its holding company in law.", right: "Each company in a group is a separate legal person." }
@@ -1193,6 +1194,62 @@
       wrong: { 0: "Section 214 makes directors personally contribute to the company's assets, a statutory lifting of the veil.", 2: "The courts lift the veil where a company is a facade to evade an existing obligation (Gilford Motor v Horne).", 3: "A disqualified person who manages a company is personally liable for its debts under the Company Directors Disqualification Act 1986 s.15." },
       why: "Owning all the shares and also working for the company is lawful and keeps the veil intact: Salomon v Salomon, and Lee v Lee's Air Farming, where the sole owner was still the company's employee.",
       rev: ['solve', 'fact']
+    },
+    // added 2026-11-24 (audit against the specimen and examiner's reports)
+    {
+      id: "d3b-16", o: "d3b", type: "match", marks: 2, diff: 2,
+      stem: "A member of a limited company asks about her position. Is each statement true or false?",
+      rows: [
+        "Limited liability means that the company's own liability for its debts is limited",
+        "A member whose shares are fully paid must still contribute up to their nominal value in a winding up",
+        "A member of a company limited by shares must pay the company's debts if its assets run out",
+        "Limited liability protects the company's creditors from loss"
+      ],
+      cols: ["True","False"],
+      answer: [1, 1, 1, 1],
+      why: "All four are false. The company pays its debts in full; it is the members' liability that is limited, to any amount unpaid on their shares. Creditors therefore bear the risk of the company failing.",
+      rev: []
+    },
+    {
+      id: "d3c-17", o: "d3c", type: "mr", marks: 2, diff: 2,
+      stem: "Which TWO of the following statements about public companies are correct?",
+      options: [
+        "A public company may be formed by a single subscriber",
+        "A public company may be registered as an unlimited company",
+        "A public company must have its shares traded on a stock exchange",
+        "Each allotted share of a public company must be at least a quarter paid up"
+      ],
+      answer: [0, 3],
+      wrong: { 1: "A public company is always a company limited by shares.", 2: "Listing is optional: many public companies are not traded on any exchange." },
+      why: "Any company, public or private, may have a single member. A public company is always limited, need not be listed, and each share it allots must be paid up to at least a quarter of its nominal value.",
+      rev: []
+    },
+    {
+      id: "d3c-18", o: "d3c", type: "mc", marks: 1, diff: 2,
+      stem: "Tobias Wren owns every share in Wren Holdings plc, a public company whose shares are not traded on any stock exchange. A rival tells him that the company is breaking the law, because a public company must have at least two members and must be listed. Is the rival right?",
+      options: [
+        "Partly, as a public company needs two members but need not be listed",
+        "No, as a public company may have one member and need not be listed",
+        "Partly, as a public company may have one member but must be listed"
+      ],
+      answer: 1,
+      wrong: { 0: "A public company may have a single member; it is two directors, not two members, that it needs.", 2: "Listing is optional for a public company." },
+      why: "Under the Companies Act 2006 any company may have one member, and a public company's shares need not be traded on a stock exchange.",
+      rev: []
+    },
+    {
+      id: "d3c-19", o: "d3c", type: "mc", marks: 2, diff: 3,
+      stem: "Ulla Brandt and Viktor Sane will form a company to run a chain of gyms and later offer its shares to the public, though they want no stock-exchange listing. Ulla is to hold all the shares, allotted at £60,000 nominal value and fully paid. Viktor is to be the only officer, as sole director. What change to the plan is needed if they register a public company?",
+      options: [
+        "The company must have a second member",
+        "The company must apply for a stock-exchange listing",
+        "The company must have a second director and a company secretary",
+        "The company must have a second member as well as a company secretary"
+      ],
+      answer: 2,
+      wrong: { 0: "A public company may have a single member.", 1: "A public company may offer shares to the public without being listed.", 3: "The secretary is needed, but a second member is not." },
+      why: "A public company needs at least two directors and a company secretary. One member is enough, listing is optional, and £60,000 fully paid meets the minimum share capital.",
+      rev: []
     }
   ],
   mtq: [

@@ -495,6 +495,20 @@
       wrong: { 0: "Deliberately low figures would be biased.", 1: "Estimates should be revised when circumstances change.", 2: "Estimates are the directors' responsibility." },
       why: "Estimates need care under uncertainty: reasonable, prudent and unbiased, and revised when new information shows the old estimate no longer holds.",
       rev: ["solve", "fact"]
+    },
+    {
+      id: "a5b-16", o: "a5b", type: "match", marks: 2, diff: 1,
+      stem: "Are these statements about the directors of a limited liability company true or false?",
+      rows: [
+        "They are responsible for preparing the financial statements",
+        "They must keep adequate accounting records",
+        "They must choose suitable accounting policies and apply them consistently",
+        "They stay responsible for the statements when an auditor has reported on them"
+      ],
+      cols: ["True","False"],
+      answer: [0,0,0,0],
+      why: "All four are true. Preparing statements that give a true and fair view, keeping records and choosing policies are the directors' duties; the auditor gives an opinion but does not take over their responsibility.",
+      rev: []
     }
   ],
   mtq: []

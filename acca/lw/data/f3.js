@@ -961,6 +961,62 @@
       wrong: { 0: "Altering the articles needs a special resolution.", 1: "A change of name may be made by special resolution.", 3: "A reduction of share capital needs a special resolution." },
       why: "A private limited company re-registers as unlimited only with the assent of every member (s.102), because each gives up limited liability. The other changes need a special resolution.",
       rev: ['solve', 'fact']
+    },
+    // added 2026-11-24 (audit against the specimen and examiner's reports)
+    {
+      id: "f3a-15", o: "f3a", type: "mc", marks: 1, diff: 2,
+      stem: "Vyner plc's board is preparing the notice of its annual general meeting. The draft gives the date, time and place, the general nature of the business and the right to appoint a proxy, and allows 14 clear days' notice. It does not say that the meeting is the annual general meeting. The members have not agreed to short notice. Which change is needed?",
+      options: [
+        "Give at least 21 days, but no need to say it is the AGM",
+        "Say it is the AGM and give at least 21 days",
+        "Say it is the AGM, but 14 days is enough"
+      ],
+      answer: 1,
+      wrong: { 0: "The notice of an AGM must say that the meeting is an annual general meeting.", 2: "A public company's AGM needs 21 clear days unless every member entitled to vote agrees to less." },
+      why: "A public company's AGM needs at least 21 clear days' notice, and the notice must state that the meeting is the annual general meeting.",
+      rev: []
+    },
+    {
+      id: "f3b-20", o: "f3b", type: "mc", marks: 2, diff: 3,
+      stem: "Wakefield Tiles Ltd, a private company, has 1,000 shares, each with one vote, held by five members. The directors circulate a written resolution to change the articles. Members holding 700 shares agree to it; the holder of 100 shares replies opposing it; the holders of the other 200 shares do not reply before the resolution lapses. Which statement is correct?",
+      options: [
+        "It is passed, as 700 of the 800 votes returned agreed",
+        "It is passed, as more than half of all the votes agreed",
+        "It fails, as it needed 75% of all members' votes and got 70%",
+        "It fails, as the articles cannot be changed by written resolution"
+      ],
+      answer: 2,
+      wrong: { 0: "A written resolution counts the votes of all eligible members, not only those who reply.", 1: "More than half is enough for an ordinary resolution, but changing the articles needs a special resolution.", 3: "A private company may pass a special resolution in writing; only removing a director or an auditor cannot be done that way." },
+      why: "Changing the articles needs a special resolution. In writing, that needs 75% of the total voting rights of eligible members: 750 of 1,000. 700 agreed, 70%, so it fails.",
+      rev: []
+    },
+    {
+      id: "f3c-18", o: "f3c", type: "match", marks: 2, diff: 2,
+      stem: "Are the following statements about calling a general meeting true or false?",
+      rows: [
+        "Members holding 5% of the paid-up voting capital may require the directors to call a general meeting",
+        "Directors who receive such a request must call the meeting within 21 days",
+        "A private company's general meeting needs at least 14 clear days' notice",
+        "The court may order a meeting where it is impracticable to call one in the normal way"
+      ],
+      cols: ["True","False"],
+      answer: [0, 0, 0, 0],
+      why: "All four are true: 5% may require a meeting (s.303), the directors call it within 21 days (s.304), 14 clear days is the general minimum (s.307), and the court may order a meeting (s.306).",
+      rev: []
+    },
+    {
+      id: "f3d-15", o: "f3d", type: "mr", marks: 2, diff: 2,
+      stem: "Which TWO statements about proxies at a general meeting are correct?",
+      options: [
+        "A member may appoint a proxy who is not a member",
+        "A proxy may attend and speak, but may not vote",
+        "A proxy may vote on a show of hands as well as on a poll",
+        "Only a member of the company may be appointed as a proxy"
+      ],
+      answer: [0, 2],
+      wrong: { 1: "A proxy may attend, speak and vote for the member.", 3: "A proxy need not be a member." },
+      why: "Every member entitled to vote may appoint a proxy, who need not be a member, to attend, speak and vote, including on a show of hands.",
+      rev: []
     }
   ],
   mtq: [

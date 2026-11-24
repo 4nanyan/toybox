@@ -818,6 +818,20 @@
       wrong: { 0: "This leaves out the sales tax; the supplier is owed the full invoice.", 1: "This deducts the sales tax instead of adding it.", 2: "This is only the sales tax, which is recoverable from the tax authority but still owed to the supplier." },
       why: "Pell owes the supplier the gross amount, $2,400. The $400 is debited to the sales tax account and $2,000 to purchases.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "e2a-16", o: "e2a", type: "match", marks: 2, diff: 2,
+      stem: "Are these statements about the payables ledger control account true or false?",
+      rows: [
+        "Its balance should equal the total of the balances in the payables ledger",
+        "Credit purchases from the purchases day book are credited to it",
+        "Payments to suppliers are debited to it",
+        "Checking it against the list of supplier balances helps find errors"
+      ],
+      cols: ["True","False"],
+      answer: [0,0,0,0],
+      why: "All four are true. The control account summarises the supplier accounts: credit purchases are credited, payments and returns debited, and agreeing it with the list of balances helps find errors.",
+      rev: []
     }
   ],
 

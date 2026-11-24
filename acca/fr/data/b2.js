@@ -568,6 +568,20 @@
       wrong: { 0: "This includes general administration, which is not directly attributable.", 1: "This includes the advertising, a selling cost.", 2: "This leaves out the patent amortisation, a directly attributable cost of the project." },
       why: "Directly attributable costs, including amortisation of patents used, are capitalised: $60,000 + $90,000 + $10,000 = $160,000.",
       rev: ['solve', 'fact']
+    },
+    // Added 2026-11-24: a calculation case in the specimen's style
+    {
+      id: "b2c-16", o: "b2c", type: "num", marks: 2, diff: 2,
+      stem: "Kelso Co is developing a new water filter. From January to March 20X6 it spent $120,000 on research into possible materials. On 1 April 20X6 every IAS 38 criterion for capitalising development costs was met, and from April to September it spent $40,000 a month on development. Production began on 1 October 20X6, and Kelso amortises development costs straight-line over 5 years from the start of production. What is the total charged to profit or loss for the project in the year ended 31 December 20X6? Give your answer to the nearest $.",
+      answer: { value: 132000, dp: 0, unit: "$" },
+      steps: [
+        "Research costs are expensed as incurred: $120,000.",
+        "Development costs capitalised from 1 April: 6 months x $40,000 = $240,000.",
+        "Amortisation from 1 October: $240,000 / 5 x 3/12 = $12,000.",
+        "Total charge = $120,000 + $12,000 = $132,000."
+      ],
+      why: "IAS 38 expenses research; development is capitalised only from the date all criteria are met, and amortised from when the product is available for use.",
+      rev: []
     }
   ],
   mtq: [

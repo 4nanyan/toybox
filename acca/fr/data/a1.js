@@ -915,6 +915,39 @@
       wrong: { 0: "The direction of the effect is irrelevant.", 2: "A change of auditor has no bearing on how a policy change is applied.", 3: "Audited comparatives are still restated." },
       why: "Retrospective application is required except to the extent that it is impracticable to determine the period-specific or cumulative effects of the change.",
       rev: ['solve', 'fact']
+    },
+    // Added 2026-11-24: cases in the specimen's style, and a grid whose rows share one answer
+    {
+      id: "a1a-16", o: "a1a", type: "mc", marks: 2, diff: 2,
+      stem: "Tomas Ferreira is the finance director of Quillon Co, which reports under its country's national rules. Those rules are a long list of detailed requirements with no statement of the principles behind them. Quillon has started selling a new kind of loyalty token, and no rule covers it. Tomas says the country should adopt a conceptual framework. Which of the following is the main benefit a framework would give him in this situation?",
+      options: [
+        "Principles from which a treatment for the new token can be reasoned",
+        "A binding rule for the token that overrides every national standard",
+        "An end to the need for any further standards to be written",
+        "The same treatment for the token in every country that uses it"
+      ],
+      answer: 0,
+      wrong: { 1: "A conceptual framework is not a standard and does not override standards; it guides where no standard applies.", 2: "Standards are still needed; the framework is the base on which they are written.", 3: "A framework in one country cannot make other countries account the same way." },
+      why: "A conceptual framework sets out the principles (objective, qualitative characteristics, elements, recognition and measurement) from which a consistent treatment can be worked out when no rule covers a transaction.",
+      rev: []
+    },
+    {
+      id: "a1d-15", o: "a1d", type: "mc", marks: 2, diff: 2,
+      stem: "Priya Nandakumar is reviewing the draft financial statements of Halvard Co. The directors have left out a note on a complex derivative because they fear readers will not understand it. Separately, two independent valuers given the same data valued Halvard's investment property within 2% of each other. Consider these statements. 1: Leaving out the derivative note makes the statements more understandable as the Conceptual Framework means it. 2: The valuers' close agreement is evidence that the valuation is verifiable. Which is correct?",
+      options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+      answer: 1,
+      wrong: { 0: "Complex matters must not be left out to make the statements easier to read: that would make them incomplete and possibly misleading.", 2: "Statement 1 is wrong: understandability does not allow complex but relevant information to be omitted.", 3: "Statement 2 is right: different knowledgeable, independent observers reaching close agreement is what verifiability means." },
+      why: "Understandability assumes users with reasonable knowledge who study the information with care; complex items are explained, not left out. Verifiability means independent, knowledgeable observers could reach consensus, though not necessarily complete agreement.",
+      rev: []
+    },
+    {
+      id: "a1b-16", o: "a1b", type: "match", marks: 2, diff: 2,
+      stem: "Is each of these an enhancing qualitative characteristic of useful financial information under the Conceptual Framework?",
+      rows: ["Comparability", "Verifiability", "Timeliness", "Understandability"],
+      cols: ["Yes", "No"],
+      answer: [0, 0, 0, 0],
+      why: "The Conceptual Framework names exactly four enhancing qualitative characteristics: comparability, verifiability, timeliness and understandability. Relevance and faithful representation are the two fundamental ones.",
+      rev: []
     }
   ],
   mtq: [

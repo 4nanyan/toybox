@@ -1197,20 +1197,20 @@
       type: "mc",
       marks: 2,
       diff: 2,
-      stem: "Rowan Tey is the audit senior on Dunwell Co. Dunwell's finance director tells her that Dunwell's largest customer, Ashgrove Co, is also audited by Rowan's firm. She asks Rowan to find out whether Ashgrove's audit team has any doubts about Ashgrove's going concern, and adds that Dunwell's audit fee will be 'looked at again' if the firm is unhelpful. Which of the following best describes the ethical issues raised?",
+      stem: "Nadia Brook has been the audit manager on Corriemoor Foods Co for two years. Corriemoor has just appointed her sister, Leila, as its financial controller, responsible for the accounting records and for preparing the draft financial statements. Nadia holds no shares in Corriemoor, and no one has disputed the audit or its fee. Which threat does Leila's appointment mainly create?",
       options: [
-        "An advocacy threat, as the firm would be promoting Dunwell",
-        "A self-review threat, as the firm would judge its own work",
-        "Confidentiality, plus an intimidation threat over the fee",
-        "A familiarity threat, as the senior knows both clients well"
+        "Familiarity, as a close relative holds a key post at the client",
+        "Self-review, as Nadia would be auditing records she prepared herself",
+        "Advocacy, as Nadia would be promoting Corriemoor's position to others",
+        "Intimidation, as Corriemoor is pressing the firm over the audit or fee"
       ],
-      answer: 2,
+      answer: 0,
       wrong: {
-        0: "Advocacy means taking the client's side in public, such as in a dispute; passing on information is not that.",
-        1: "Self-review needs the firm to evaluate work it did earlier; nothing here asks for that.",
-        3: "Nothing suggests a long or close relationship with either client."
+        1: "Leila, not Nadia, prepares the records; self-review needs the firm to evaluate its own earlier work.",
+        2: "Nothing asks Nadia to act for Corriemoor or promote it, as in a dispute or a share issue.",
+        3: "No pressure is described: there is no dispute and no threat over the fee."
       },
-      why: "Information about Ashgrove gained on its audit is confidential and may not be passed to Dunwell. The threat to review the fee is pressure on the firm: an intimidation threat.",
+      why: "A close family member in a post that influences the financial statements may make Nadia too sympathetic to, or too accepting of, her sister's work: a familiarity threat. The usual response is to remove Nadia from the audit team.",
       rev: []
     }
   ],

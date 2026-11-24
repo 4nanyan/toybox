@@ -495,6 +495,52 @@
       answer: [1, 0, 2, 1],
       why: "The insolvency confirms a year-end bad debt, so the figures change. The fire and the closure plan arose later and are material, so a note is given. An immaterial non-adjusting event needs neither.",
       rev: ["solve", "fact"]
+    },
+    {
+      id: "g4b-16", o: "g4b", type: "mr", marks: 2, diff: 2,
+      stem: "Halberd Ltd's year ends on 31 December 20X8. Which FOUR of these eight events, all occurring after the year end but before the statements are authorised for issue, are adjusting events?",
+      options: [
+        "Inventory held at the year end is sold below its cost",
+        "A fire destroys one of the company's warehouses",
+        "A customer owing money at the year end is declared bankrupt",
+        "The company issues new ordinary shares",
+        "A court case in progress at the year end is settled",
+        "The market value of its investments falls sharply",
+        "A fraud is found that shows the statements are wrong",
+        "The board announces plans to close a division"
+      ],
+      answer: [0,2,4,6],
+      wrong: { 1: "The fire is a new condition arising after the year end: a non-adjusting event, disclosed if material.", 3: "A share issue after the year end is a non-adjusting event.", 5: "A fall in market value after the year end reflects conditions that arose later: non-adjusting.", 7: "A plan announced after the year end is a non-adjusting event." },
+      why: "Adjusting events give evidence of conditions that existed at the year end: the inventory's net realisable value, the customer's inability to pay, the obligation in the court case and the errors found by the fraud.",
+      rev: []
+    },
+    {
+      id: "g4a-16", o: "g4a", type: "mr", marks: 2, diff: 1,
+      stem: "Which TWO of the following does IAS 10 require an entity to disclose about the authorisation of its financial statements?",
+      options: [
+        "The date the statements were authorised for issue",
+        "The date the auditors began their work",
+        "Who gave the authorisation for issue",
+        "The date the statements will be filed"
+      ],
+      answer: [0,2],
+      wrong: { 1: "The start of the audit is not an IAS 10 disclosure.", 3: "The filing date is not required; the window for events after the reporting period ends at authorisation." },
+      why: "IAS 10 asks for the date of authorisation for issue and who gave it, because events after that date are not reflected in the statements.",
+      rev: []
+    },
+    {
+      id: "g4b-17", o: "g4b", type: "match", marks: 2, diff: 2,
+      stem: "Corwen Ltd's year ends on 31 December 20X8 and its statements are authorised for issue on 20 March 20X9. Each event below occurs in between. Is each an adjusting event?",
+      rows: [
+        "A flood destroys inventory at its warehouse in February",
+        "It issues 100,000 new ordinary shares in January",
+        "The market value of its investments falls sharply in March",
+        "It buys a rival company in February"
+      ],
+      cols: ["Yes","No"],
+      answer: [1,1,1,1],
+      why: "None is adjusting. Each reflects conditions that arose after the year end, so each is non-adjusting and, if material, disclosed with its nature and estimated effect.",
+      rev: []
     }
   ],
   mtq: []

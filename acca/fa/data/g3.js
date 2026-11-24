@@ -64,7 +64,7 @@
         { h: "Property, plant, equipment", t: "For each class (IAS 16): the **measurement basis**, the **depreciation method**, the **useful lives or rates**, and a **reconciliation** of the carrying amount from the start to the end of the period." },
         { h: "The movements", t: "Cost: b/f **+ additions - disposals +/- revaluation** = c/f. Accumulated depreciation: b/f **+ charge - disposals** (and any eliminated on revaluation) = c/f. Carrying amount = cost - accumulated depreciation." },
         { h: "Revalued assets", t: "Also the **date of the revaluation**, whether an **independent valuer** was involved, and the carrying amount had the **cost model** been used." },
-        { h: "Intangible assets", t: "IAS 38 asks for the same kind of reconciliation, the amortisation methods, and whether useful lives are **finite or indefinite**." },
+        { h: "Intangible assets", t: "IAS 38, per class: useful lives **finite or indefinite**, the **lives or rates** and **amortisation methods**, a **reconciliation** (additions, amortisation, **impairment losses**, disposals) and, for an indefinite life, **the reasons** for that judgement." },
         { h: "Provisions", t: "For each class (IAS 37): opening balance **+ new provisions - amounts used - unused amounts reversed** = closing balance, with the nature, the expected timing and the uncertainties. No comparatives are needed for this reconciliation." },
         { h: "Contingencies", t: "Contingent liabilities: a brief description and, where practicable, the estimated effect, **unless the outflow is remote**. Contingent assets: only when an inflow is **probable**." },
         { h: "Events after the period", t: "The **date of authorisation** and who gave it; for each **material non-adjusting** event, its **nature** and an **estimate of its financial effect**, or a statement that none can be made." },
@@ -506,6 +506,119 @@
       ],
       why: "The carrying amount moves only by additions, disposals at carrying amount and the depreciation charge here, so the charge is the missing figure.",
       rev: ["solve", "fact"]
+    },
+    {
+      id: "g3b-16", o: "g3b", type: "mr", marks: 2, diff: 2,
+      stem: "Hollins Ltd capitalises development costs and amortises them over their useful lives. Which FOUR of these eight must its note on intangible assets disclose under IAS 38 Intangible Assets?",
+      options: [
+        "Whether each class has finite or indefinite useful lives",
+        "The names of the staff who developed each asset",
+        "The useful lives or amortisation rates used",
+        "The expected future sales from each project",
+        "The amortisation methods used",
+        "Research costs the company plans to spend next year",
+        "A reconciliation of the carrying amount from start to end of the year",
+        "Internally generated brands, at their estimated value"
+      ],
+      answer: [0,2,4,6],
+      wrong: { 1: "Who developed an asset is not an IAS 38 disclosure.", 3: "Forecast sales are not required; the note reports what has been capitalised and how it is amortised.", 5: "Planned future spending is not disclosed in the note.", 7: "Internally generated brands cannot be recognised under IAS 38, so they have no carrying amount to disclose." },
+      why: "For each class IAS 38 asks whether lives are finite or indefinite, the useful lives or rates and methods of amortisation, and a reconciliation of the carrying amount showing additions, amortisation, impairment losses and disposals.",
+      rev: []
+    },
+    {
+      id: "g3b-17", o: "g3b", type: "num", marks: 2, diff: 2,
+      stem: "Carrow Pharma Ltd is drafting the note on its capitalised development costs for the year to 31 December 20X8. The carrying amount at 1 January 20X8 was $240,000. In the year it capitalised $65,000 of development costs, charged amortisation of $48,000, and wrote off a project with a carrying amount of $22,000 as an impairment loss when it was abandoned. What carrying amount does the note show at 31 December 20X8? Give your answer to the nearest $.",
+      answer: { value: 235000, dp: 0, unit: "$" },
+      steps: [
+        "Carrying amount b/f + additions - amortisation - impairment losses = carrying amount c/f.",
+        "$240,000 + $65,000 = $305,000.",
+        "$305,000 - $48,000 - $22,000 = $235,000."
+      ],
+      why: "The IAS 38 note reconciles the carrying amount from the start to the end of the year: additions are added, and amortisation and impairment losses are taken off.",
+      rev: []
+    },
+    {
+      id: "g3b-18", o: "g3b", type: "mc", marks: 2, diff: 2,
+      stem: "Brenig Ltd owns a broadcasting licence that it can renew indefinitely at little cost, so it judges the licence to have an indefinite useful life and does not amortise it. What must its intangible assets note disclose about the licence?",
+      options: [
+        "The reasons for judging its useful life to be indefinite",
+        "The annual amortisation rate applied to it",
+        "The year in which it will be fully amortised",
+        "Its useful life measured in years"
+      ],
+      answer: 0,
+      wrong: { 1: "An asset with an indefinite useful life is not amortised, so there is no rate.", 2: "It is not amortised, so there is no year when amortisation ends.", 3: "An indefinite life cannot be stated in years; that is the point of the judgement." },
+      why: "For an intangible asset with an indefinite useful life, IAS 38 requires its carrying amount and the reasons supporting that assessment, as the judgement has a large effect on profit.",
+      rev: []
+    },
+    {
+      id: "g3b-19", o: "g3b", type: "mr", marks: 2, diff: 2,
+      stem: "Which TWO of the following are shown as movements in the reconciliation of the carrying amount of intangible assets in the notes?",
+      options: [
+        "Amortisation charged in the year",
+        "Research costs expensed in the year",
+        "Impairment losses recognised in the year",
+        "Advertising spent on the products"
+      ],
+      answer: [0,2],
+      wrong: { 1: "Research costs are never capitalised, so they never enter the carrying amount.", 3: "Advertising is an expense and is never part of an intangible asset's cost." },
+      why: "The reconciliation starts with the opening carrying amount and shows additions, disposals, amortisation and impairment losses to reach the closing carrying amount.",
+      rev: []
+    },
+    {
+      id: "g3b-20", o: "g3b", type: "match", marks: 2, diff: 2,
+      stem: "Halston Ltd carries its buildings at revalued amounts and revalued them during the year. Must its property, plant and equipment note disclose each of these?",
+      rows: [
+        "The effective date of the revaluation",
+        "Whether an independent valuer was involved",
+        "The carrying amount had the cost model been used",
+        "A reconciliation of the carrying amount from the start to the end of the year"
+      ],
+      cols: ["Yes","No"],
+      answer: [0,0,0,0],
+      why: "All four are required. IAS 16 asks for the reconciliation for every class, and for revalued classes the date of revaluation, whether an independent valuer was involved, and the carrying amount under the cost model.",
+      rev: []
+    },
+    {
+      id: "g3b-21", o: "g3b", type: "num", marks: 2, diff: 3,
+      stem: "Whitlow Ltd bought a building on 1 January 20X1 for $500,000. It is depreciated on the straight-line basis over 50 years with no residual value. On 31 December 20X8 it was revalued to $780,000 by an independent valuer. Its note must show the carrying amount the building would have had under the cost model. What is that carrying amount at 31 December 20X8? Give your answer to the nearest $.",
+      answer: { value: 420000, dp: 0, unit: "$" },
+      steps: [
+        "Annual depreciation at cost = $500,000 / 50 = $10,000.",
+        "Years from 1 January 20X1 to 31 December 20X8 = 8.",
+        "Accumulated depreciation = 8 x $10,000 = $80,000.",
+        "Carrying amount under the cost model = $500,000 - $80,000 = $420,000."
+      ],
+      why: "The cost-model figure shows users what the asset would be carried at without the revaluation: historical cost less the depreciation that cost would have borne.",
+      rev: []
+    },
+    {
+      id: "g3b-22", o: "g3b", type: "mr", marks: 2, diff: 1,
+      stem: "Which TWO of these must appear in the property, plant and equipment note of a company that carries its land at revalued amounts?",
+      options: [
+        "The effective date of the revaluation",
+        "The price a buyer offered for the land after the year end",
+        "Whether an independent valuer was involved",
+        "The value the directors expect at the next revaluation"
+      ],
+      answer: [0,2],
+      wrong: { 1: "An offer after the year end is not part of the IAS 16 note.", 3: "Expected future values are not disclosed; the note reports the revaluation made." },
+      why: "IAS 16 asks, for revalued items, for the effective date of the revaluation, whether an independent valuer was involved, and the carrying amount under the cost model.",
+      rev: []
+    },
+    {
+      id: "g3b-23", o: "g3b", type: "mc", marks: 2, diff: 2,
+      stem: "Yelland Ltd's year ends on 31 March 20X9. Its auditors finished their work on 4 June 20X9, the board authorised the financial statements for issue on 18 June 20X9, and the shareholders approved them at the annual general meeting on 30 July 20X9. What must the notes say about the authorisation of the statements?",
+      options: [
+        "That the shareholders approved them on 30 July 20X9",
+        "That the auditors completed their work on 4 June 20X9",
+        "That they were authorised at the year end, 31 March 20X9",
+        "That the board authorised them for issue on 18 June 20X9"
+      ],
+      answer: 3,
+      wrong: { 0: "The disclosure is of authorisation for issue, which here is the board's on 18 June, even though shareholders approve later.", 1: "The end of the audit is not the date of authorisation.", 2: "Statements are authorised after the year end, once prepared; the year end is not that date." },
+      why: "IAS 10 requires the date the statements were authorised for issue and who gave that authorisation, so users know which events up to that date have been reflected.",
+      rev: []
     }
   ],
   mtq: []

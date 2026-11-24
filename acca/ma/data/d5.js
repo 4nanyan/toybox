@@ -983,7 +983,7 @@
     },
     {
       id: "d5c-16", o: "d5c", type: "match", marks: 2, diff: 1,
-      stem: "Are the following statements about responsibility accounting true or false?",
+      stem: "These statements were made at a Norland Ltd training session on responsibility accounting. Is each true or false?",
       rows: ["A cost centre manager should be judged on the costs he or she can control","Head office costs apportioned to a division are not controllable by its manager","A cost may be controllable at one level of management but not at a lower one"],
       cols: ["True","False"],
       answer: [0,0,0],
