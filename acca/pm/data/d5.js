@@ -520,6 +520,64 @@
       },
       why: "Standard contribution is larger than standard profit by the fixed overhead per unit, so the same unit difference gives a larger volume variance under marginal costing.",
       rev: ["solve", "fact"]
+    },
+    // added 2026-11-24: cases (Section A style)
+    {
+      id: "d5a-16", o: "d5a", type: "num", marks: 2, diff: 2,
+      stem: "Ormsby Audio Co sells two models of headphones, which customers see as alternatives. It budgeted to sell 2,000 Pro headsets at a standard contribution of $15 each and 3,000 Lite headsets at $10 each. A rival's new product led many customers to trade down, and Ormsby actually sold 1,800 Pro and 3,700 Lite headsets. What is the total sales mix contribution variance? Give the size of the variance to the nearest $.",
+      answer: { value: 2000, dp: 0, unit: "$" },
+      steps: [
+        "Actual sales = 5,500 units; in the budgeted 40:60 mix: Pro 2,200, Lite 3,300.",
+        "Pro: (1,800 - 2,200) x $15 = $6,000 adverse.",
+        "Lite: (3,700 - 3,300) x $10 = $4,000 favourable.",
+        "Mix variance = $6,000 - $4,000 = $2,000 adverse."
+      ],
+      why: "Customers trading down to the lower-margin Lite gave a weaker blend than budgeted, valued at standard contributions: an adverse mix variance.",
+      rev: []
+    },
+    {
+      id: "d5a-17", o: "d5a", type: "mc", marks: 2, diff: 3,
+      stem: "Pennock Garden Co uses absorption costing. It budgeted to sell 1,000 units each of two related products: Rakes, with a standard profit of $8 and a standard contribution of $14 a unit, and Hoes, with a standard profit of $4 and a standard contribution of $9 a unit. It actually sold 900 Rakes and 1,300 Hoes. What is the sales quantity profit variance?",
+      options: ["$2,300 favourable", "$1,200 favourable", "$1,200 adverse", "$1,600 favourable"],
+      answer: 1,
+      wrong: {
+        0: "This uses standard contributions; under absorption costing the variance is valued at standard profit.",
+        2: "200 more units were sold in total than budgeted, so the quantity variance is favourable.",
+        3: "This values the 200 extra units at the Rake's profit of $8; use the weighted average standard profit."
+      },
+      why: "Weighted average standard profit = ($8,000 + $4,000) ÷ 2,000 = $6. Quantity variance = (2,200 - 2,000) x $6 = $1,200 favourable.",
+      rev: []
+    },
+    {
+      id: "d5a-18", o: "d5a", type: "mc", marks: 2, diff: 2,
+      stem: "Quenby Cosmetics Co sells a premium and a standard range of face cream through the same shops. During the quarter a competitor cut the price of its own premium cream, and many of Quenby's customers switched from Quenby's premium range to its standard range. Quenby's total units sold were exactly as budgeted, and its own prices did not change. Which combination of sales variances should Quenby expect for the quarter?",
+      options: [
+        "Adverse mix variance and nil quantity variance",
+        "Nil mix variance and adverse quantity variance",
+        "Favourable mix variance and nil quantity variance",
+        "Adverse mix variance and adverse quantity variance"
+      ],
+      answer: 0,
+      wrong: {
+        1: "Total units matched the budget, so the quantity variance is nil; the change was in the blend sold.",
+        2: "Customers moved to the lower-margin standard range, which is adverse, not favourable.",
+        3: "Total units sold equalled the budget, so there is no quantity variance."
+      },
+      why: "With total units as budgeted, the quantity variance is nil. A shift from the premium range to the lower-margin standard range gives an adverse mix variance.",
+      rev: []
+    },
+    {
+      id: "d5b-14", o: "d5b", type: "mc", marks: 2, diff: 2,
+      stem: "Westray Bikes Co sells three related models. Its sales report for the year shows a sales quantity contribution variance of $9,000 favourable and a total sales volume contribution variance of $3,000 adverse. The sales director, who is paid on the number of bikes sold, says the year went well. What was Westray's sales mix contribution variance for the year?",
+      options: ["$6,000 favourable", "$12,000 favourable", "$12,000 adverse", "$6,000 adverse"],
+      answer: 2,
+      wrong: {
+        0: "This adds the two variances; the mix variance is the volume variance less the quantity variance.",
+        1: "The size is right, but a favourable quantity variance with an adverse volume variance needs an adverse mix variance.",
+        3: "This subtracts the sizes, ignoring the directions."
+      },
+      why: "Sales volume variance = mix + quantity. $3,000 A = mix + $9,000 F, so mix = $12,000 A: more bikes were sold, but the blend favoured lower-margin models.",
+      rev: []
     }
   ],
   mtq: [
@@ -606,6 +664,81 @@
         }
       ],
       rev: ["solve", "fact"]
+    }
+  ],
+  cr: [
+    {
+      id: "cr-d5-01", area: "d", o: ["d5a", "d5b", "d7a", "d7d"],
+      scenario: "Halvard Drinks Co makes a single brand of chilled fruit juice, sold to supermarkets in three bottle sizes: Small, Medium and Large. Customers choose between the sizes, so sales of one affect sales of the others, and the budget is built on a planned sales mix. Halvard uses standard marginal costing. Its budget and actual results for the year just ended are below; actual variable costs per bottle were equal to standard. During the summer the sales director, Imogen, ran a promotion that cut the price of the Small bottle by 5%, and sales of the Small size rose sharply, partly at the expense of the Medium size. In the spring a competitor launched a family-size carton at a lower price than Halvard's Large bottle, and Halvard's Large sales fell from then on, even though Halvard raised the Large price slightly to cover a rise in glass costs. Industry data show that the total market for chilled juice grew by 8% in volume during the year, helped by a hot summer. Imogen is paid a bonus based on the number of bottles sold. In her report to the board she says: 'We sold 105,000 bottles against a budget of 100,000, 5% above target. This has been an excellent year for the sales team, and my bonus reflects it.' The finance director, Anders, has noted that total contribution was below budget, and has asked for an analysis of the sales variances before the bonus is approved. The board is also reviewing how the sales director should be rewarded in future, and has asked what the figures show about the sales team's performance.",
+      table: { caption: "Halvard Drinks Co: sales for the year", head: ["Size", "Budgeted bottles", "Standard price ($)", "Standard contribution ($)", "Actual bottles", "Actual price ($)"], rows: [["Small", "30,000", "2.00", "0.80", "42,000", "1.90"], ["Medium", "50,000", "3.00", "1.40", "48,000", "3.00"], ["Large", "20,000", "5.00", "2.60", "15,000", "5.10"], ["Total", "100,000", "", "", "105,000", ""]] },
+      items: [
+        {
+          id: "cr-d5-01-1", type: "fill", marks: 9, diff: 2, unit: "$",
+          stem: "Complete the sales variances for the year, to the nearest $, and state whether each is favourable or adverse.",
+          lines: [
+            { t: "Sales mix contribution variance", head: true },
+            { t: "Small ($)", gap: { value: 8400, dp: 0 } },
+            { t: "Small", gap: { choose: ["Favourable", "Adverse"], answer: 0 } },
+            { t: "Medium ($)", gap: { value: 6300, dp: 0 } },
+            { t: "Medium", gap: { choose: ["Favourable", "Adverse"], answer: 1 } },
+            { t: "Large ($)", gap: { value: 15600, dp: 0 } },
+            { t: "Large", gap: { choose: ["Favourable", "Adverse"], answer: 1 } },
+            { t: "Total sales mix contribution variance ($)", gap: { value: 13500, dp: 0 } },
+            { t: "Total sales mix contribution variance", gap: { choose: ["Favourable", "Adverse"], answer: 1 } },
+            { t: "Sales quantity contribution variance ($)", gap: { value: 7300, dp: 0 } },
+            { t: "Sales quantity contribution variance", gap: { choose: ["Favourable", "Adverse"], answer: 0 } },
+            { t: "Sales volume contribution variance ($)", gap: { value: 6200, dp: 0 }, total: true },
+            { t: "Sales volume contribution variance", gap: { choose: ["Favourable", "Adverse"], answer: 1 } },
+            { t: "Total sales price variance ($)", gap: { value: 2700, dp: 0 } },
+            { t: "Total sales price variance", gap: { choose: ["Favourable", "Adverse"], answer: 1 } }
+          ],
+          steps: [
+            "Actual bottles in the budgeted 30:50:20 mix: Small 31,500, Medium 52,500, Large 21,000 (total 105,000).",
+            "Mix: Small (42,000 - 31,500) x $0.80 = $8,400 F; Medium (48,000 - 52,500) x $1.40 = $6,300 A; Large (15,000 - 21,000) x $2.60 = $15,600 A; total $13,500 A.",
+            "Budgeted contribution = 30,000 x $0.80 + 50,000 x $1.40 + 20,000 x $2.60 = $146,000; weighted average = $146,000 ÷ 100,000 = $1.46.",
+            "Quantity = (105,000 - 100,000) x $1.46 = $7,300 F.",
+            "Volume = $7,300 F - $13,500 A = $6,200 A. Check: Small +12,000 x $0.80 = $9,600 F; Medium -2,000 x $1.40 = $2,800 A; Large -5,000 x $2.60 = $13,000 A; net $6,200 A.",
+            "Price: Small ($1.90 - $2.00) x 42,000 = $4,200 A; Medium nil; Large ($5.10 - $5.00) x 15,000 = $1,500 F; total $2,700 A."
+          ],
+          why: "Mix and quantity variances are valued at standard contribution, using the budgeted mix and the weighted average contribution; together they make the sales volume variance. Price variances use actual bottles sold.",
+          rev: []
+        },
+        {
+          id: "cr-d5-01-2", type: "write", marks: 5, diff: 2,
+          stem: "Explain what the sales mix and sales quantity variances show about Halvard's sales performance during the year.",
+          guide: [
+            { p: "The quantity variance of $7,300 F shows that selling 5,000 more bottles in total than budgeted, in the budgeted mix, would have added $7,300 of contribution.", m: 1 },
+            { p: "But the market grew by 8% while Halvard's bottles grew by only 5%, so Halvard lost market share; a budget revised for the market would have shown an adverse share variance.", m: 1 },
+            { p: "The mix variance of $13,500 A shows the bottles sold were weighted towards the low-margin Small size ($0.80 contribution) and away from the Large ($2.60).", m: 1 },
+            { p: "The Small promotion caused part of this: the Small size rose by 10,500 bottles above its share, partly taking sales from the Medium size, which earns $0.60 more contribution a bottle.", m: 1 },
+            { p: "The competitor's family carton caused the shortfall in Large bottles (6,000 below its share), the biggest single effect at $15,600 A, and the small price rise may have added to it.", m: 1 },
+            { p: "Overall the adverse mix outweighs the favourable quantity, giving a volume variance of $6,200 A; with the $2,700 A price variance, sales activity cost $8,900 of contribution against budget.", m: 1 },
+            { p: "The mix variance is meaningful here because customers choose between the sizes, so the products are substitutes and the planned mix matters.", m: 1 }
+          ],
+          model: "The sales quantity variance of $7,300 favourable shows that Halvard sold 5,000 more bottles than budgeted; had they been sold in the budgeted mix, contribution would have been $7,300 higher. This looks good, but the market for chilled juice grew by 8% in volume while Halvard's sales grew by only 5%, so Halvard's share of the market actually fell. Much of the extra volume came from the hot summer, not from the sales team.\n\nThe sales mix variance of $13,500 adverse shows that the bottles sold were weighted towards the Small size, which earns only $0.80 a bottle, and away from the Medium ($1.40) and Large ($2.60) sizes. Two causes stand out. The Small promotion raised Small sales 10,500 bottles above their budgeted share, but partly by taking sales from the Medium size, so customers moved to a bottle earning less. The competitor's cheaper family carton left Large sales 6,000 bottles below their share, the largest effect at $15,600 adverse, and the price rise on the Large bottle may have made this worse. Because customers choose between the sizes, the mix variance is a meaningful measure here.\n\nTaken together, the adverse mix outweighs the favourable quantity, giving a sales volume variance of $6,200 adverse, and with the $2,700 adverse price variance the sales function earned $8,900 less contribution than budgeted.",
+          why: "Explain means saying what each variance shows and why it arose in Halvard's case, with its effect on contribution; restating the figures alone earns nothing.",
+          rev: []
+        },
+        {
+          id: "cr-d5-01-3", type: "write", marks: 6, diff: 2,
+          stem: "Evaluate Imogen's claim that the year was excellent for the sales team, and discuss whether a bonus based on the number of bottles sold is appropriate for Halvard's sales director.",
+          guide: [
+            { p: "The claim rests on units alone: 105,000 bottles against 100,000 is 5% up, but contribution from sales was $8,900 below budget (volume $6,200 A, price $2,700 A).", m: 1 },
+            { p: "Against a market that grew 8%, a 5% rise is a loss of share, so the growth owed more to the hot summer than to the sales team.", m: 1 },
+            { p: "The promotion added Small bottles at a lower price and margin and drew customers from the Medium size: volume was bought at the cost of contribution.", m: 1 },
+            { p: "Some of the shortfall was outside Imogen's control: the competitor's carton and the glass cost rise; these should be separated before judging her (controllability).", m: 1 },
+            { p: "Even so, she controlled the promotion and the response to the competitor, so the adverse mix is partly her responsibility; the claim of an excellent year is not supported.", m: 1 },
+            { p: "A bonus on bottles sold rewards volume whatever the margin, encouraging discounts and pushing low-margin sizes, as happened here: it does not fit the company's aim of contribution.", m: 1 },
+            { p: "A better basis: contribution against a flexed or revised budget, the mix variance, market share or sales revenue, so the director gains only when the company does.", m: 1 },
+            { p: "The bonus should allow for factors outside the director's control, such as market size (planning variances), and should be clear and agreed in advance to motivate.", m: 1 },
+            { p: "A single measure invites gaming; a small set of measures (contribution, share, customer measures) balances short-term volume against long-term brand value.", m: 1 }
+          ],
+          model: "Imogen's claim rests on units sold. Halvard sold 105,000 bottles against a budget of 100,000, 5% above target, but the bottles earned less than planned: the sales volume variance is $6,200 adverse and the price variance $2,700 adverse, so the sales function earned $8,900 less contribution than budgeted. The extra volume also needs to be set against the market, which grew by 8%; a 5% rise means Halvard lost share, and much of the growth came from the hot summer.\n\nThe promotion explains part of the weak result. It sold more Small bottles at a lower price, and drew customers away from the more profitable Medium size, so volume was bought at the expense of contribution. Some of the shortfall was outside Imogen's control, such as the competitor's new carton and the rise in glass costs, and a fair appraisal would separate these, for example with a revised budget. But the promotion and the response to the competitor were her decisions, so the claim that the year was excellent is not supported.\n\nA bonus based on bottles sold is not appropriate. It rewards volume whatever the margin, so it encourages discounts and the selling of low-margin sizes, which is exactly what happened. The bonus should be tied to what Halvard wants, such as contribution against a budget flexed or revised for the market, market share, or the mix variance, and should exclude factors the director cannot control. A small balanced set of measures, agreed in advance and clearly explained, would motivate the director without rewarding sales that reduce profit.",
+          why: "Evaluate means weighing the claim against the evidence and reaching a judgement; discuss means giving points on both sides. Use the variances and the market data, not general points about bonuses.",
+          rev: []
+        }
+      ],
+      rev: []
     }
   ]
 };

@@ -379,6 +379,103 @@
       wrong: { 0: "The gift is within the £325,000 band, so no lifetime tax is due.", 1: "A gift into a trust is a CLT, not a PET.", 3: "Once seven years pass, the gift drops out of the look-back of later gifts and the estate." },
       why: "A CLT within the nil rate band bears no lifetime tax, and after seven years it no longer reduces the band for later transfers.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "d3a-15",
+      o: "d3a",
+      type: "mc",
+      marks: 2,
+      diff: 3,
+      stem: "Ignatia Holm, a retired judge, has pension income of £95,000 a year and spends about £50,000 of it. Since 2019 she has paid £400 a month out of her pension into a savings account for her grandson, and these payments leave her standard of living unchanged. On 15 August 2025 she gave him £20,000 from her capital on his wedding day. She made no other gifts in 2024/25 or 2025/26. What is the value of the potentially exempt transfer made on 15 August 2025?",
+      options: ["£16,300", "£11,500", "£14,500", "£9,000"],
+      answer: 1,
+      wrong: {
+        "0": "This treats the monthly payments as chargeable gifts; they are exempt as normal expenditure out of income and do not use the annual exemptions.",
+        "2": "The 2024/25 annual exemption is unused, as the monthly payments are exempt, so it is carried forward.",
+        "3": "A grandparent's marriage exemption is £2,500; £5,000 is for a parent."
+      },
+      why: "Wedding gift £20,000 - £2,500 (grandparent) - £3,000 (2025/26) - £3,000 (2024/25) = £11,500. The monthly payments are regular, out of income and keep her standard of living, so they are exempt.",
+      rev: []
+    },
+    {
+      id: "d3a-16",
+      o: "d3a",
+      type: "mr",
+      marks: 2,
+      diff: 2,
+      stem: "Leopold Ashdown, who is retired, pays his granddaughter's rent of £900 a month and wants the payments to be exempt from inheritance tax as normal expenditure out of income. Which TWO of the following are conditions of that exemption?",
+      options: [
+        "Each gift is £3,000 or less",
+        "The gifts are part of a regular pattern of giving",
+        "Leopold survives the gifts by seven years",
+        "The gifts go to a spouse or a direct descendant",
+        "Leopold keeps enough income for his usual standard of living"
+      ],
+      answer: [1, 4],
+      wrong: {
+        "0": "The exemption has no limit on size; £3,000 is the annual exemption.",
+        "2": "Surviving seven years makes a PET exempt; normal expenditure is exempt at once.",
+        "3": "The exemption applies whoever receives the gifts."
+      },
+      why: "Normal expenditure out of income is exempt, without limit, when the gifts are habitual, made out of income and leave the donor enough income to keep their usual standard of living.",
+      rev: []
+    },
+    {
+      id: "d3a-17",
+      o: "d3a",
+      type: "num",
+      marks: 2,
+      diff: 3,
+      stem: "On 1 March 2025 Thaddeus Kirkby gave £1,000 to a friend, his only gift in 2024/25. In 2025/26 he gave £200 to each of his four godchildren in May, £18,000 to his son on his wedding day on 14 June 2025, and £40,000 into a trust on 1 February 2026. Throughout 2025/26 he also paid £2,000 a quarter out of his surplus salary towards his mother's care home fees, as he has done for five years. What is the value of the potentially exempt transfer to his son? Give your answer to the nearest £.",
+      answer: { value: 8000, dp: 0, unit: "£" },
+      steps: [
+        "The £200 gifts are small gifts and the care fees are normal expenditure out of income: both exempt and use no annual exemption.",
+        "Wedding gift: £18,000 - £5,000 (parent) = £13,000.",
+        "Less the 2025/26 annual exemption £3,000 and the £2,000 left of 2024/25 (£3,000 - £1,000).",
+        "PET = £13,000 - £3,000 - £2,000 = £8,000; the trust gift later gets no annual exemption."
+      ],
+      why: "Exemptions are set in order: small gifts and normal expenditure first, then the marriage exemption, then the current year's annual exemption and the unused part of the previous year's.",
+      rev: []
+    },
+    {
+      id: "d3a-18",
+      o: "d3a",
+      type: "mc",
+      marks: 2,
+      diff: 2,
+      stem: "Rosalie Kwan earns a salary of £70,000 a year and lives comfortably on about £40,000 of it after tax. She has made several gifts to her nephew in 2025/26 and wants to know which can be exempt as normal expenditure out of income. Which of the following gifts can qualify?",
+      options: [
+        "A single gift of £8,000 from her savings towards his first car",
+        "£5,000 a year paid from the proceeds of selling her shares",
+        "£300 a month by standing order from her salary, paid for the last three years",
+        "£2,000 a quarter, which forces her to draw on savings to meet her living costs"
+      ],
+      answer: 2,
+      wrong: {
+        "0": "A one-off gift from savings is neither regular nor out of income.",
+        "1": "Share sale proceeds are capital, not income.",
+        "3": "Gifts that leave her unable to keep her usual standard of living from income do not qualify."
+      },
+      why: "The standing order is regular, paid out of salary and leaves her standard of living unaffected, so it is exempt with no limit.",
+      rev: []
+    },
+    {
+      id: "d3a-19",
+      o: "d3a",
+      type: "match",
+      marks: 2,
+      diff: 2,
+      stem: "Oswin Tarrant made the following gifts in 2025/26. Leaving aside the annual exemption, which of the two exemptions shown, if either, covers each gift?",
+      rows: [
+        "£220 to each of his six grandchildren at Christmas",
+        "£150 a month from his pension to his niece, as for the last four years",
+        "£260 to his neighbour, his only gift to her in the year",
+        "£10,000 from his savings to his son, his only gift to him"
+      ],
+      cols: ["Small gifts", "Normal expenditure", "Neither of these"],
+      answer: [0, 1, 2, 2],
+      why: "Gifts of up to £250 a recipient a year are small gifts, but £260 is over the limit, so none of it is covered. Regular gifts from income are normal expenditure. A one-off gift from savings is neither (the annual exemption may cover part).",
+      rev: []
     }
   ],
   mtq: [
@@ -437,6 +534,106 @@
         }
       ],
       rev: ['solve', 'fact']
+    },
+    {
+      id: "mtq-d3-02",
+      area: "d",
+      o: ["d3a", "d2a", "d4a"],
+      scenario: "Benedikt Harrowby is a wealthy businessman, long-term UK resident, married to Liesel, who is also long-term UK resident. His salary far exceeds his living costs. On 1 March 2021 he gave £120,000 (gross, after exemptions) to a trust for his nephews, on which no lifetime tax was due. His only gift in 2024/25 was £1,200 to a friend on 10 January 2025. Since 2021 he has paid £500 a month out of his surplus salary into a savings account for his grandson, and he continued to do so throughout 2025/26. His other gifts in 2025/26 are in the table. The gift on 1 December 2025 was into a discretionary trust for his grandchildren, and the trustees agreed to pay any inheritance tax due. Benedikt's daughter, Clara, plans to use the cash she received to help buy a flat, and asks whether she will have to pay any tax on it. Benedikt is in good health and plans to make further gifts in 2026/27, and he has asked how the tax on the trust gift would change if he paid it himself, and when it must be paid.",
+      table: {
+        caption: "Benedikt Harrowby: gifts in 2025/26",
+        head: ["Date", "Gift", "£"],
+        rows: [
+          ["15 May 2025", "To each of his five nephews", "200"],
+          ["20 June 2025", "To his daughter Clara on her wedding day", "24,000"],
+          ["1 September 2025", "To Liesel", "50,000"],
+          ["1 December 2025", "Into a discretionary trust", "400,000"]
+        ]
+      },
+      items: [
+        {
+          id: "mtq-d3-02-1",
+          type: "num",
+          marks: 2,
+          diff: 3,
+          stem: "What is the value of the potentially exempt transfer to Clara? Give your answer to the nearest £.",
+          answer: { value: 14200, dp: 0, unit: "£" },
+          steps: [
+            "Marriage exemption from a parent: £24,000 - £5,000 = £19,000.",
+            "Annual exemption 2025/26: £3,000 (the nephews' gifts are small gifts and the monthly payments are normal expenditure, so neither uses it).",
+            "2024/25 annual exemption left: £3,000 - £1,200 = £1,800.",
+            "PET = £19,000 - £3,000 - £1,800 = £14,200."
+          ],
+          why: "The marriage exemption comes first, then the current year's annual exemption and the unused part of the previous year's.",
+          rev: []
+        },
+        {
+          id: "mtq-d3-02-2",
+          type: "match",
+          marks: 2,
+          diff: 2,
+          stem: "How is each of the following of Benedikt's gifts treated for inheritance tax?",
+          rows: [
+            "£200 to each of his five nephews",
+            "£500 a month to his grandson's savings account",
+            "£50,000 to Liesel",
+            "£400,000 into the discretionary trust"
+          ],
+          cols: ["Exempt: small gifts", "Exempt: normal expenditure", "Exempt: spouse", "Chargeable lifetime transfer"],
+          answer: [0, 1, 2, 3],
+          why: "Gifts of up to £250 a person a year are small gifts; regular gifts from surplus income are normal expenditure; gifts between spouses are exempt; a gift into a trust is a chargeable lifetime transfer.",
+          rev: []
+        },
+        {
+          id: "mtq-d3-02-3",
+          type: "num",
+          marks: 2,
+          diff: 3,
+          stem: "What is the lifetime inheritance tax payable by the trustees on the gift of 1 December 2025? Give your answer to the nearest £.",
+          answer: { value: 39000, dp: 0, unit: "£" },
+          steps: [
+            "Annual exemptions for 2025/26 and 2024/25 were used by the gift to Clara, so the transfer is £400,000.",
+            "Nil rate band left = £325,000 - £120,000 (the 2021 chargeable transfer, within 7 years) = £205,000.",
+            "Excess = £400,000 - £205,000 = £195,000.",
+            "The trustees pay, so tax = £195,000 x 20% = £39,000."
+          ],
+          why: "Chargeable lifetime transfers in the seven years before reduce the nil rate band; tax paid by the trustees is 20% of the excess, with no grossing up.",
+          rev: []
+        },
+        {
+          id: "mtq-d3-02-4",
+          type: "mc",
+          marks: 2,
+          diff: 3,
+          stem: "If Benedikt had agreed to pay the lifetime tax himself, what would the gross chargeable transfer on 1 December 2025 have been?",
+          options: ["£448,750", "£439,000", "£400,000", "£418,750"],
+          answer: 0,
+          wrong: {
+            "1": "This adds tax at 20% of the excess; tax paid by the donor is grossed up at 20/80.",
+            "2": "When the donor pays, the tax is part of the loss to his estate and is added.",
+            "3": "This ignores the 2021 chargeable transfer, which reduces the nil rate band."
+          },
+          why: "Tax = £195,000 x 20/80 = £48,750, as the donor's payment of the tax also reduces his estate. Gross transfer = £400,000 + £48,750 = £448,750.",
+          rev: []
+        },
+        {
+          id: "mtq-d3-02-5",
+          type: "mc",
+          marks: 2,
+          diff: 2,
+          stem: "By what date must the lifetime inheritance tax on the gift of 1 December 2025 be paid?",
+          options: ["30 April 2026", "30 June 2026", "31 January 2027", "1 June 2026"],
+          answer: 1,
+          wrong: {
+            "0": "30 April after the tax year is the date for gifts made from 6 April to 30 September.",
+            "2": "31 January is the self-assessment date, not an inheritance tax date.",
+            "3": "The date is six months after the end of the month of the gift, not six months after the gift."
+          },
+          why: "For a chargeable lifetime transfer made from 1 October to 5 April, tax is due six months after the end of the month of the gift: 30 June 2026.",
+          rev: []
+        }
+      ],
+      rev: []
     }
   ]
 };

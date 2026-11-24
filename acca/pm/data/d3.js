@@ -1317,6 +1317,52 @@
       },
       why: "Managers who expect to be judged harshly against fixed targets protect themselves by making targets easier: budgetary slack.",
       rev: ["solve", "fact"]
+    },
+    // added 2026-11-24: cases (Section A style)
+    {
+      id: "d3b-15", o: "d3b", type: "mc", marks: 2, diff: 1,
+      stem: "Halberton Glass Co sets its labour standards from time-and-motion studies of its best operators working at full speed, with no allowance for machine breakdowns, idle time or rest breaks. Its supervisors report that operators have stopped trying to meet the standards, which they say no one could ever reach. Which kind of standard is Halberton using?",
+      options: ["An attainable standard", "A current standard", "An ideal standard", "A basic standard"],
+      answer: 2,
+      wrong: {
+        0: "An attainable standard allows for normal breakdowns, idle time and rest, so it can be met with effort.",
+        1: "A current standard is based on present working conditions, including their usual inefficiencies.",
+        3: "A basic standard is left unchanged for years to show trends; this one is set on perfect conditions."
+      },
+      why: "An ideal standard assumes perfect conditions with no allowance for losses or delays. Because it can almost never be met, it often demotivates staff, as at Halberton.",
+      rev: []
+    },
+    {
+      id: "d3c-15", o: "d3c", type: "mc", marks: 2, diff: 2,
+      stem: "Belvine Co's budget for March was for 20,000 units: revenue $600,000, variable costs $360,000 and fixed costs $150,000. It made and sold 18,000 units, with revenue of $558,000, variable costs of $333,000 and fixed costs of $152,000. Belvine's sales manager says March was a poor month because profit was below budget. What is the total difference between actual profit and the flexed budget profit for March?",
+      options: ["$17,000 adverse", "$7,000 favourable", "$24,000 adverse", "$7,000 adverse"],
+      answer: 1,
+      wrong: {
+        0: "This compares actual profit ($73,000) with the original budget ($90,000), mixing in the effect of lower volume.",
+        2: "This is the sales volume variance: 2,000 units x $12 contribution, which the flexed budget removes.",
+        3: "Actual profit of $73,000 is above the flexed $66,000, so the difference is favourable."
+      },
+      why: "Flexed profit = 18,000 x ($30 - $18) - $150,000 = $66,000. Actual = $558,000 - $333,000 - $152,000 = $73,000: $7,000 favourable. Lower profit than the original budget came from lower volume.",
+      rev: []
+    },
+    {
+      id: "d3d-15", o: "d3d", type: "mr", marks: 2, diff: 2,
+      stem: "Cleyton Hotels Co judges each hotel manager on a monthly report against budget. Head office sets room prices, chooses and buys the buildings, and runs all advertising centrally; hotel managers hire, roster and supervise their own staff and buy cleaning supplies locally. Which TWO costs in the report are controllable by a hotel manager?",
+      options: [
+        "A share of head office costs, allocated on revenue",
+        "Overtime paid to the hotel's own staff",
+        "Depreciation of the hotel building",
+        "Cleaning supplies bought for the hotel",
+        "The hotel's share of the national advertising campaign"
+      ],
+      answer: [1, 3],
+      wrong: {
+        0: "Head office costs and the basis for sharing them are decided centrally.",
+        2: "Head office chose and bought the building, so its depreciation is not the manager's decision.",
+        4: "Advertising is run centrally; the manager cannot change its cost."
+      },
+      why: "Managers should be judged only on what they control: here their staff rosters (overtime) and the local purchase of supplies.",
+      rev: []
     }
   ],
   mtq: [

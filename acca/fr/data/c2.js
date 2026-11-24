@@ -983,6 +983,79 @@
       wrong: { 0: "The share price says nothing about how the average was calculated.", 1: "Board size does not explain a margin gap.", 2: "Past dividends do not show whether the margin comparison is fair." },
       why: "An average is only a fair benchmark if it covers similar businesses and calculates margin the same way; otherwise the gap may not mean Zeals performs worse.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "c2a-16", o: "c2a", type: "num", marks: 2, diff: 2,
+      stem: "Hollin Co's statement of profit or loss for the year ended 30 June 20X7 shows operating profit of $6,300,000, investment income of $250,000 and a share of profit of its associate of $450,000, giving profit before financing and income taxes of $7,000,000. Finance costs were $900,000. At 30 June 20X7 its equity was $28,000,000 and its non-current loan notes $12,000,000. Taking capital employed as equity plus the non-current loan notes, what is Hollin's return on capital employed? Give your answer as a percentage to one decimal place.",
+      answer: { value: 17.5, dp: 1, unit: "%" },
+      steps: [
+        "ROCE uses profit before financing and income taxes: $7,000,000 (operating profit plus the investing category).",
+        "Capital employed = $28,000,000 + $12,000,000 = $40,000,000.",
+        "ROCE = 7,000 / 40,000 x 100 = 17.5% (operating profit alone would give 15.8%)."
+      ],
+      why: "ACCA's ROCE takes profit before financing and income taxes, the IFRS 18 subtotal that adds investment income and the share of an associate's profit to operating profit, over the long-term capital.",
+      rev: []
+    },
+    {
+      id: "c2a-17", o: "c2a", type: "mc", marks: 2, diff: 2,
+      stem: "At 31 December 20X6 Ravelin Co's statement of financial position shows equity of $18,000,000, 7% loan notes of $8,000,000, lease liabilities of $4,000,000 and a bank overdraft of $1,000,000 within current liabilities. Its bank's loan agreement defines gearing as debt ÷ (debt + equity), with debt being the loan notes and the lease liabilities. Using the bank's definition, what is Ravelin's gearing?",
+      options: ["40.0%", "66.7%", "41.9%", "30.8%"],
+      answer: 0,
+      wrong: { 1: "This is debt ÷ equity, a different formula from the one the agreement gives.", 2: "This adds the overdraft to debt, which the agreement's definition leaves out.", 3: "This leaves out the lease liabilities, which the definition counts as debt." },
+      why: "Debt = $8,000,000 + $4,000,000 = $12,000,000; gearing = 12,000 ÷ (12,000 + 18,000) = 40.0%. When a formula is given, use exactly that one.",
+      rev: []
+    },
+    {
+      id: "c2b-16", o: "c2b", type: "mc", marks: 2, diff: 2,
+      stem: "On 1 October 20X6 Selworthy Co bought all the shares of Dunster Co, a business that earns the same gross and operating margins as Selworthy. For the year ended 31 March 20X7 group revenue rose by 25% and the gross margin was unchanged at 35%, but the operating margin fell from 12% to 9%. Group operating expenses include $1.2m of legal and due diligence fees on the acquisition and $0.9m of redundancy costs from merging the two head offices. What best explains the fall in the operating margin?",
+      options: [
+        "Dunster's results are included only from 1 October 20X6",
+        "The goodwill on Dunster is in the closing capital employed",
+        "Dunster's revenue is consolidated without its cost of sales",
+        "The one-off deal fees and redundancy costs in operating expenses"
+      ],
+      answer: 3,
+      wrong: { 0: "Including six months of a business with the same margins raises revenue and costs together, so the margin does not change.", 1: "Goodwill in capital employed affects ROCE and asset turnover, not the operating margin.", 2: "Each line of the subsidiary is added in full; the unchanged gross margin shows cost of sales came in too." },
+      why: "An acquisition changes margins only if the new business earns different margins or brings one-off costs. Dunster's margins match, so the $2.1m of one-off costs explain the fall.",
+      rev: []
+    },
+    {
+      id: "c2b-17", o: "c2b", type: "mc", marks: 2, diff: 2,
+      stem: "Carrick Co and Tolvan Co are similar retailers, each with 20 stores. Carrick bought its stores with a bank loan; Tolvan took 15-year leases on its stores. Both apply IFRS 16. An analyst says that Tolvan's operating margin is lower than Carrick's because Tolvan bears a rent expense in operating costs that Carrick does not. Which statement about the analyst's view is correct?",
+      options: [
+        "It is right: lease rentals are charged in operating expenses",
+        "It is right, unless Tolvan treats its leases as short-term",
+        "It is wrong: Tolvan's cost is depreciation plus interest",
+        "It is wrong: lease costs go only to other comprehensive income"
+      ],
+      answer: 2,
+      wrong: { 0: "Under IFRS 16 a lessee recognises a right-of-use asset and a lease liability, not a rental expense.", 1: "A 15-year lease cannot be short-term; that election is only for leases of 12 months or less.", 3: "Lease costs go to profit or loss, as depreciation and finance costs, never to other comprehensive income." },
+      why: "Tolvan depreciates its right-of-use assets in operating costs and charges interest on its lease liabilities in finance costs, much as Carrick depreciates its stores and pays loan interest.",
+      rev: []
+    },
+    {
+      id: "c2c-16", o: "c2c", type: "num", marks: 2, diff: 2,
+      stem: "A bank is reviewing Wendron Co's request for a new loan. Wendron's profit before financing and income taxes of $4,200,000 for the year ended 31 March 20X7 includes a one-off gain of $600,000 on selling a warehouse. Its finance costs were $800,000, and the new loan would add $400,000 of interest a year. What would Wendron's interest cover be, using its underlying profit and including the new loan's interest? Give your answer in times, to one decimal place.",
+      answer: { value: 3, dp: 1, unit: "times" },
+      steps: [
+        "Underlying profit = $4,200,000 - $600,000 = $3,600,000.",
+        "Interest with the new loan = $800,000 + $400,000 = $1,200,000.",
+        "Interest cover = 3,600 / 1,200 = 3.0 times (5.25 times as reported, before the new loan)."
+      ],
+      why: "A lender judges whether future interest can be paid from profit that will recur, so it removes the one-off gain and adds the interest the new loan would bring.",
+      rev: []
+    },
+    {
+      id: "c2d-16", o: "c2d", type: "num", marks: 2, diff: 2,
+      stem: "Lenham Co carries its property, plant and equipment at historical cost. For the year ended 31 December 20X7 it has no investing income, its profit before financing and income taxes is $3,000,000 and its capital employed is $20,000,000. Valuing its property at current value at the start of the year would add $10,000,000 to capital employed (after the extra depreciation) and $400,000 to the year's depreciation. What would its return on capital employed be at current values? Give your answer as a percentage to one decimal place.",
+      answer: { value: 8.7, dp: 1, unit: "%" },
+      steps: [
+        "Profit = $3,000,000 - $400,000 = $2,600,000.",
+        "Capital employed = $20,000,000 + $10,000,000 = $30,000,000.",
+        "ROCE = 2,600 / 30,000 x 100 = 8.67%, or 8.7% to one decimal place (15.0% at historical cost)."
+      ],
+      why: "Old costs keep depreciation and capital employed low, so historical cost ROCE overstates the return the business earns on what its assets are worth today.",
+      rev: []
     }
   ],
   mtq: [

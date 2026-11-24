@@ -242,6 +242,23 @@
       wrong: { 0: "This would be an instalment date; Lisvaro is not large, so it pays in one sum.", 1: "This is the filing date for the return, 12 months after the period ends.", 2: "This is 12 months and 1 day after the period ends." },
       why: "A company that is not large pays its corporation tax 9 months and 1 day after the end of the accounting period: 1 October 2026.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "e4a-18",
+      o: "e4a",
+      type: "num",
+      marks: 2,
+      diff: 3,
+      stem: "Larkspur Ltd owns 100% of Mendip Valves Ltd, a trading company; there are no other companies. Larkspur Ltd changed its accounting date and prepared accounts for the nine months to 31 December 2025. Its taxable total profits for the period are £90,000. In the period it received dividends of £10,000 from Mendip Valves Ltd and £6,000 from an unconnected company. What is Larkspur Ltd's corporation tax liability for the nine months to 31 December 2025? Give your answer to the nearest £.",
+      answer: { value: 22500, dp: 0, unit: "£" },
+      steps: [
+        "Augmented profits = £90,000 + £6,000 = £96,000; the dividend from the 51% subsidiary is left out.",
+        "Limits are cut for one related 51% group company and for nine months: upper £250,000 ÷ 2 x 9/12 = £93,750.",
+        "Augmented profits of £96,000 exceed £93,750, so no marginal relief.",
+        "Corporation tax = £90,000 x 25% = £22,500."
+      ],
+      why: "The rate is set by augmented profits against limits shared among related 51% group companies and cut for a short period; here the unconnected dividend takes profits above the upper limit.",
+      rev: []
     }
   ],
   mtq: [
@@ -307,5 +324,126 @@
       rev: ['solve', 'fact']
     }
   ],
-  cr: []
+  cr: [
+    {
+      id: "cr-e4-01",
+      area: "e",
+      o: ["e2a", "e2b", "e2e", "e2f", "e4a"],
+      scenario: "Hollinbrook Kitchens Ltd is a UK resident company that makes fitted kitchens and prepares accounts to 31 March. It owns 60% of the shares of Orwen Ltd, a trading company; it has no other related 51% group companies and has never paid corporation tax by instalments. Its profit before tax for the year ended 31 March 2026 is £186,240, after the items in the table. Notes: (1) Repairs and renewals are £13,600 for repainting the factory and £18,000 for new moveable partitions for the design studio. (2) Entertaining is £3,700 for customers and £2,900 for the staff summer party. (3) Legal and professional fees are £3,150 for renewing a 15-year lease of the warehouse and £5,300 for buying shares as an investment. (4) Interest payable is £6,000 on a loan to buy factory machinery and £3,600 on a loan to buy an office building that the company lets out. (5) Gifts are 80 food hampers at £45 each and 200 pens carrying the company's logo at £6 each, all given to customers. (6) The leased car, used by the sales director, has CO2 emissions of 70 g/km. (7) The investment shares sold gave a chargeable gain, after indexation, of £10,400. (8) The rents are from the let office building. (9) Dividends received are £12,000 from Orwen Ltd and £8,000 from unconnected quoted companies. Bank interest is on a deposit account, on the accruals basis. Details for capital allowances are given in the task; new assets were unused, and the company claims the maximum allowances. It has no losses brought forward.",
+      table: {
+        caption: "Hollinbrook Kitchens Ltd: items in the statement of profit or loss, year ended 31 March 2026 (£)",
+        head: ["Item", "£"],
+        rows: [
+          ["Depreciation", "27,400"],
+          ["Repairs and renewals (note 1)", "31,600"],
+          ["Entertaining (note 2)", "6,600"],
+          ["Legal and professional fees (note 3)", "8,450"],
+          ["Interest payable (note 4)", "9,600"],
+          ["Gifts to customers (note 5)", "4,800"],
+          ["Car lease (note 6)", "6,800"],
+          ["Gift aid donation to a national charity", "1,500"],
+          ["Late payment penalty on VAT", "400"],
+          ["Bank interest receivable", "5,200"],
+          ["Dividends received (note 9)", "20,000"],
+          ["Profit on sale of investment shares (note 7)", "14,000"],
+          ["Rents receivable (note 8)", "11,000"],
+          ["Profit on disposal of a machine", "1,000"]
+        ]
+      },
+      items: [
+        {
+          id: "cr-e4-01-1",
+          type: "fill",
+          marks: 12,
+          diff: 3,
+          unit: "£",
+          stem: "Calculate Hollinbrook Kitchens Ltd's corporation tax liability for the year ended 31 March 2026, starting with the profit before tax. Enter 0 where no adjustment is needed.",
+          table: {
+            caption: "Hollinbrook Kitchens Ltd: capital allowance details, year ended 31 March 2026",
+            head: ["Item", "£"],
+            rows: [
+              ["Main pool at 1 April 2025", "48,000"],
+              ["Special rate pool at 1 April 2025", "14,000"],
+              ["New moveable partitions (note 1)", "18,000"],
+              ["New car with zero CO2 emissions, used by the managing director, partly privately", "24,000"],
+              ["Second-hand van", "16,000"],
+              ["New air-conditioning system for the factory (an integral feature)", "45,000"],
+              ["Proceeds of a machine sold from the main pool, below its cost", "3,000"]
+            ]
+          },
+          lines: [
+            { t: "Profit before tax", v: 186240 },
+            { t: "Add", head: true },
+            { t: "Depreciation", gap: { value: 27400, dp: 0 } },
+            { t: "Repairs and renewals", gap: { value: 18000, dp: 0 } },
+            { t: "Entertaining customers", gap: { value: 3700, dp: 0 } },
+            { t: "Staff summer party", gap: { value: 0, dp: 0 } },
+            { t: "Legal and professional fees", gap: { value: 5300, dp: 0 } },
+            { t: "Interest payable", gap: { value: 3600, dp: 0 } },
+            { t: "Gifts to customers", gap: { value: 3600, dp: 0 } },
+            { t: "Car lease", gap: { value: 1020, dp: 0 } },
+            { t: "Gift aid donation", gap: { value: 1500, dp: 0 } },
+            { t: "Late payment penalty on VAT", gap: { value: 400, dp: 0 } },
+            { t: "Deduct", head: true },
+            { t: "Bank interest receivable", gap: { value: 5200, dp: 0 } },
+            { t: "Dividends received", gap: { value: 20000, dp: 0 } },
+            { t: "Profit on sale of investment shares", gap: { value: 14000, dp: 0 } },
+            { t: "Rents receivable", gap: { value: 11000, dp: 0 } },
+            { t: "Profit on disposal of a machine", gap: { value: 1000, dp: 0 } },
+            { t: "Capital allowances", gap: { value: 111940, dp: 0 } },
+            { t: "Tax-adjusted trading profit", gap: { value: 87620, dp: 0 }, total: true },
+            { t: "Loan relationship income (net)", gap: { value: 1600, dp: 0 } },
+            { t: "Property business income", gap: { value: 11000, dp: 0 } },
+            { t: "Chargeable gain", gap: { value: 10400, dp: 0 } },
+            { t: "Total profits", gap: { value: 110620, dp: 0 }, total: true },
+            { t: "Less: qualifying charitable donation", gap: { value: 1500, dp: 0 } },
+            { t: "Taxable total profits", gap: { value: 109120, dp: 0 }, total: true },
+            { t: "Corporation tax at 25%", gap: { value: 27280, dp: 0 } },
+            { t: "Less: marginal relief", gap: { value: 110, dp: 0 } },
+            { t: "Corporation tax liability", gap: { value: 27170, dp: 0 }, total: true }
+          ],
+          steps: [
+            "Add back: depreciation £27,400; the partitions £18,000 (capital; the repainting is allowable); customer entertaining £3,700 (the staff party is allowable: 0).",
+            "Legal fees: renewing a short lease is allowable; buying shares is capital: add back £5,300.",
+            "Interest: the machinery loan is a trading loan relationship (allowable); the let-building loan is non-trading: add back £3,600.",
+            "Gifts: food hampers are always disallowed (80 x £45 = £3,600); branded pens under £50 each are allowable.",
+            "Car lease over 50 g/km: 15% x £6,800 = £1,020. The gift aid donation (£1,500) and the VAT penalty (£400) are added back.",
+            "Deduct income taxed elsewhere or exempt: interest £5,200, dividends £20,000, the profit on shares £14,000, rents £11,000 and the accounting profit on the machine £1,000.",
+            "Capital allowances: full expensing on the partitions £18,000; 100% FYA on the zero-emission car £24,000 (no private-use cut for a company); AIA on the van and the air conditioning £61,000; main pool (£48,000 - £3,000) x 18% = £8,100; special rate pool £14,000 x 6% = £840; total £111,940.",
+            "Trading profit = £186,240 + £64,520 - £51,200 - £111,940 = £87,620.",
+            "Loan relationship: £5,200 - £3,600 = £1,600. Total profits = £87,620 + £1,600 + £11,000 + £10,400 = £110,620; TTP = £110,620 - £1,500 = £109,120.",
+            "Augmented profits = £109,120 + £8,000 = £117,120 (Orwen Ltd's dividend is left out). With one related 51% company: upper limit £125,000, lower £25,000.",
+            "Tax at 25% = £27,280; marginal relief = (£125,000 - £117,120) x 3/200 x £109,120 ÷ £117,120 = £110; liability = £27,170."
+          ],
+          why: "Capital items, disallowed entertaining and gifts, the non-trading interest, 15% of the high-emission car lease, the donation and the penalty are added back; other income and gains are taxed under their own headings; limits are halved for the related 51% company.",
+          rev: []
+        },
+        {
+          id: "cr-e4-01-2",
+          type: "write",
+          marks: 3,
+          diff: 2,
+          stem: "Explain the treatment in your computation of the moveable partitions, the interest payable and the legal and professional fees.",
+          guide: [
+            {
+              p: "The partitions are new plant, not a repair of an existing asset: their £18,000 is capital, added back, and given full expensing (a 100% allowance) as new main-pool plant.",
+              m: 1
+            },
+            {
+              p: "Interest on the machinery loan is a trading loan relationship debit and stays deducted; interest on the loan for the let building is non-trading, so it is added back and set against the bank interest (net £1,600).",
+              m: 1
+            },
+            {
+              p: "Legal fees on renewing a short lease (50 years or less) are allowable; fees on buying shares are capital and added back.",
+              m: 1
+            },
+            { p: "The repainting is a revenue repair of the existing factory and stays deductible.", m: 1 }
+          ],
+          model: "The moveable partitions are new plant rather than a repair of the existing building, so their cost of £18,000 is capital and is added back. Because they are new and unused main-pool plant, the company claims full expensing on them, a 100% first-year allowance. The interest on the loan for factory machinery is a trading loan relationship debit, so it remains deductible from trading profit. The interest on the loan to buy the let office building is not for the trade: it is added back and set against the bank interest received as a non-trading loan relationship debit, leaving net loan relationship income of £1,600. Legal fees for renewing a short lease are allowable, but the fees for buying shares as an investment are capital and are added back.",
+          rev: []
+        }
+      ],
+      rev: []
+    }
+  ]
 };

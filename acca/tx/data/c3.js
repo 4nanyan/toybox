@@ -483,6 +483,85 @@
       ],
       why: "Letting relief is the lowest of the private residence relief, £40,000 and the gain on the let part.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "c3a-16",
+      o: "c3a",
+      type: "num",
+      marks: 2,
+      diff: 2,
+      stem: "Perpetua Lindqvist retired from the music business in 2024. On 1 October 2025 she sold a copyright in a collection of song lyrics for £30,000. She had bought it on 1 October 2019 for £24,000, when it had an unexpired life of 16 years. In the same month she sold an antique vase for £5,800 that had cost her £2,000. What is Perpetua's chargeable gain on the copyright? Give your answer to the nearest £.",
+      answer: { value: 15000, dp: 0, unit: "£" },
+      steps: [
+        "A copyright with 50 years or less to run is a wasting asset, but not a chattel, so it is chargeable.",
+        "Six years have passed, so 10 of the 16 years remain: allowable cost = £24,000 x 10 ÷ 16 = £15,000.",
+        "Gain = £30,000 - £15,000 = £15,000.",
+        "The vase (proceeds and cost both £6,000 or less) is exempt and does not affect the answer."
+      ],
+      why: "The cost of a wasting asset that is not a chattel is written off on a straight line over its life; only the part for the remaining life is deducted.",
+      rev: []
+    },
+    {
+      id: "c3a-17",
+      o: "c3a",
+      type: "mc",
+      marks: 2,
+      diff: 2,
+      stem: "On 1 July 2021 Hollis Quarrie, a former publisher, paid £42,000 for the copyright in a series of travel guides, which then had an unexpired life of 21 years. He sold the copyright on 1 July 2025 for £50,000, paying no selling costs. He has taxable income of £60,000 in 2025/26. What allowable cost is deducted in working out Hollis's chargeable gain on the copyright?",
+      options: ["£8,000", "£34,000", "£42,000", "£32,000"],
+      answer: 1,
+      wrong: {
+        "0": "£8,000 is the part of the cost that has wasted away (£42,000 x 4 ÷ 21), not the part deducted.",
+        "2": "A copyright is a wasting asset: only the cost for its remaining life is deducted, not the full £42,000.",
+        "3": "Four years have passed, leaving 17 years, not 16: £42,000 x 17 ÷ 21 = £34,000."
+      },
+      why: "Allowable cost = cost x remaining life ÷ life when acquired = £42,000 x 17 ÷ 21 = £34,000, as the cost of a wasting asset wastes away evenly.",
+      rev: []
+    },
+    {
+      id: "c3a-18",
+      o: "c3a",
+      type: "mr",
+      marks: 2,
+      diff: 2,
+      stem: "Ottoline Barraclough owns the copyright in a textbook, which has 30 years left to run, and plans to sell it in 2025/26. Which TWO of the following statements about the sale are correct?",
+      options: [
+        "The sale is exempt, as for a wasting chattel",
+        "The copyright is a wasting asset",
+        "The cost is written off at 18% a year on a reducing balance",
+        "Only the part of the cost for the remaining life is deducted",
+        "The gain is limited to 5/3 of the proceeds above £6,000"
+      ],
+      answer: [1, 3],
+      wrong: {
+        "0": "Only wasting chattels (tangible movable property) are exempt; a copyright is intangible, so its sale is chargeable.",
+        "2": "The 18% reducing balance is the main pool writing down allowance; a wasting asset's cost wastes away on a straight line.",
+        "4": "The 5/3 limit applies only to non-wasting chattels sold for over £6,000."
+      },
+      why: "An asset with a predictable life of 50 years or less is wasting. A wasting asset that is not a chattel is chargeable, with its cost restricted by remaining life over life at acquisition.",
+      rev: []
+    },
+    {
+      id: "c3a-19",
+      o: "c3a",
+      type: "mc",
+      marks: 2,
+      diff: 3,
+      stem: "On 1 January 2018 Ivo Castellan bought the copyright in a set of photographs for £18,000, when it had an unexpired life of 12 years. Demand for the photographs fell, and on 1 January 2026 he sold the copyright for £5,000. He made no other disposals in 2025/26 and has taxable income of £45,000. What is the capital gains result of the sale of the copyright?",
+      options: [
+        "An allowable loss of £13,000",
+        "No gain and no loss, as the proceeds are deemed to be £6,000",
+        "An allowable loss of £1,000",
+        "An exempt disposal, as the copyright is a wasting asset"
+      ],
+      answer: 2,
+      wrong: {
+        "0": "The full cost of £18,000 cannot be used: only the cost for the 4 years left, £6,000, is deducted.",
+        "1": "Deemed proceeds of £6,000 apply to chattels that cost over £6,000; a copyright is not a chattel.",
+        "3": "Only wasting chattels are exempt; a copyright is a chargeable wasting asset."
+      },
+      why: "Eight of the 12 years have passed: allowable cost = £18,000 x 4 ÷ 12 = £6,000, so the loss is £5,000 - £6,000 = £(1,000).",
+      rev: []
     }
   ],
   mtq: [

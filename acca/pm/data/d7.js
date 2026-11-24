@@ -1396,6 +1396,62 @@
       },
       why: "JIT needs measures of flow and delivery, and TQM needs targets that keep improving; both replace rewards that encourage stock and accept waste.",
       rev: ["solve", "fact"]
+    },
+    // added 2026-11-24: cases (Section A style)
+    {
+      id: "d7a-16", o: "d7a", type: "mc", marks: 2, diff: 2,
+      stem: "Farnley Textiles Co's variance report for October shows a material price variance of $6,400 favourable, a material usage variance of $9,100 adverse and a labour efficiency variance of $3,800 adverse. Labour rates were as standard, output was as budgeted, and no machines broke down. The purchasing manager says October was his best month. Which of the following is the MOST likely explanation of the three variances?",
+      options: [
+        "Cheaper, lower-grade yarn caused more waste and slower work",
+        "The buyer paid more for better yarn, which saved time in production",
+        "A new, less skilled workforce was hired at lower pay rates",
+        "Output was higher than budget, so more yarn and hours were used"
+      ],
+      answer: 0,
+      wrong: {
+        1: "Better yarn at a higher price would give an adverse price variance and favourable usage and efficiency.",
+        2: "Labour rates were as standard, so there is no sign of lower pay; this would also not explain the price saving on yarn.",
+        3: "Output was as budgeted, and variances are calculated on actual output, so higher output does not create them."
+      },
+      why: "Variances are often linked: a favourable price variance from cheaper materials can cause adverse usage (more waste) and labour efficiency (harder to work). In October the $6,400 saving is outweighed by $12,900 of adverse variances.",
+      rev: []
+    },
+    {
+      id: "d7d-16", o: "d7d", type: "mc", marks: 2, diff: 2,
+      stem: "Thornley Pharma Co pays its chief buyer, Malik, a bonus equal to 5% of any favourable material price variance. During the year Malik switched to buying the company's main ingredient in very large quantities to win a volume discount, and inventory of the ingredient rose from one month's use to five months' use. Which of the following is the MOST likely result of the bonus scheme?",
+      options: [
+        "Lower total costs, because the price variance captures every cost of buying",
+        "Higher holding costs and risk of expiry, not shown in the price variance",
+        "An adverse material price variance, which reduces Malik's bonus",
+        "A favourable usage variance, because more ingredient is available"
+      ],
+      answer: 1,
+      wrong: {
+        0: "The price variance ignores the costs of holding inventory, such as storage, financing and expiry.",
+        2: "Buying in bulk at a discount gives a favourable price variance, which raises the bonus.",
+        3: "Usage depends on how much is used per unit of output, not on how much is held in store."
+      },
+      why: "Rewarding one variance makes managers chase it: bulk buying earns the bonus but raises storage, finance and expiry costs that the price variance does not report.",
+      rev: []
+    },
+    {
+      id: "d7e-15", o: "d7e", type: "mr", marks: 2, diff: 2,
+      stem: "Arkwright Electronics Co has adopted just-in-time purchasing and total quality management. Its finance team still reports a material price variance each month and praises buyers whose variances are favourable. Which TWO of the following explain why this practice may harm Arkwright?",
+      options: [
+        "It encourages buying in bulk for discounts, which conflicts with just-in-time",
+        "It encourages buying cheaper, lower-quality parts, which conflicts with quality aims",
+        "It shows the cost of poor quality, such as rework and returns, too clearly",
+        "It is calculated too late to be of any use under just-in-time",
+        "It makes buyers favour long-term deals with a few reliable suppliers"
+      ],
+      answer: [0, 1],
+      wrong: {
+        2: "The price variance does not measure the cost of poor quality at all; that is part of the problem.",
+        3: "Timing is not the main issue: even a prompt price variance rewards the wrong behaviour.",
+        4: "Close links with a few reliable suppliers are what just-in-time wants, and price variances tend to work against them."
+      },
+      why: "Under JIT and TQM the aims are small, frequent deliveries and right-first-time quality. Praising favourable price variances rewards bulk buying and cheap parts, which work against both.",
+      rev: []
     }
   ],
   mtq: [

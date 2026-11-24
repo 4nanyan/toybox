@@ -2109,6 +2109,92 @@
       },
       why: "Benchmarking measures the business against the best performers, so it shows the gap and the practices that could close it.",
       rev: ["solve", "fact"]
+    },
+    // added 2026-11-24: cases (Section A style)
+    {
+      id: "e1a-16", o: "e1a", type: "num", marks: 2, diff: 2,
+      stem: "Brannock Co, a builders' merchant, reported a profit before tax of $1.50m for the year, after finance costs of $0.36m on its bank loans. At the year end its equity was $8.4m and its long-term bank loans were $3.6m. Its bank uses return on capital employed, based on profit before interest and tax and on equity plus long-term loans, to compare it with other merchants. What is Brannock's return on capital employed? Give your answer as a % to one decimal place.",
+      answer: { value: 15.5, dp: 1, unit: "%" },
+      steps: [
+        "Profit before interest and tax = $1.50m + $0.36m = $1.86m.",
+        "Capital employed = $8.4m + $3.6m = $12.0m.",
+        "ROCE = 1.86 ÷ 12.0 x 100 = 15.5%."
+      ],
+      why: "ROCE uses the profit earned for all providers of long-term capital, so finance costs are added back to profit before tax, and capital employed includes the loans.",
+      rev: []
+    },
+    {
+      id: "e1a-17", o: "e1a", type: "mc", marks: 2, diff: 2,
+      stem: "Cardow Supplies Co had revenue of $7.3m in the year, of which 80% was on credit and the rest paid in cash. Cost of sales was $4.38m. Trade receivables at the year end were $960,000. Cardow's credit terms are 45 days, and its credit controller left during the year. What is Cardow's trade receivables collection period, using a 365-day year?",
+      options: ["48 days", "60 days", "80 days", "240 days"],
+      answer: 1,
+      wrong: {
+        0: "This uses total revenue; only credit sales create receivables.",
+        2: "This uses cost of sales, which is the basis for inventory and payables days, not receivables.",
+        3: "This uses the 20% of revenue paid in cash instead of the credit sales."
+      },
+      why: "Credit sales = 80% x $7.3m = $5.84m. Collection period = $960,000 ÷ $5,840,000 x 365 = 60 days, well beyond the 45-day terms.",
+      rev: []
+    },
+    {
+      id: "e1b-16", o: "e1b", type: "num", marks: 2, diff: 1,
+      stem: "Sandor Couriers Co delivered 48,000 parcels in March, 44,160 of them on time. It received 312 complaints during the month, mostly about late or damaged parcels. Its contract with its largest customer requires fewer than 7 complaints per 1,000 parcels delivered. How many complaints per 1,000 parcels did Sandor receive in March? Give your answer to one decimal place.",
+      answer: { value: 6.5, dp: 1, unit: "per 1,000 parcels" },
+      steps: [
+        "Complaints per 1,000 parcels = 312 ÷ 48,000 x 1,000 = 6.5."
+      ],
+      why: "A non-financial indicator is stated as a rate so that months of different size can be compared: 6.5 is within the contract's limit of 7.",
+      rev: []
+    },
+    {
+      id: "e1c-16", o: "e1c", type: "mc", marks: 2, diff: 2,
+      stem: "Talbern Co makes kitchen units. Its revenue fell by 9% to $27.3m this year, while its gross margin stayed at 31%. A trade association report shows that the total market for kitchen units fell by 12% in value over the same year, as house sales slowed. Talbern's finance director has been asked what the revenue figure shows about the sales team's performance. Which conclusion is BEST supported by the information?",
+      options: [
+        "Talbern lost market share as its revenue fell",
+        "Talbern gained market share in a falling market",
+        "Talbern's fall in revenue came from price cuts",
+        "Talbern performed worse than last year in every way"
+      ],
+      answer: 1,
+      wrong: {
+        0: "Revenue fell less than the market (9% against 12%), so Talbern's share rose.",
+        2: "The gross margin held at 31%, which gives no sign of price cuts.",
+        3: "Margin held and share rose, so performance was not worse in every way."
+      },
+      why: "Results must be judged against the market: a 9% fall in a market down 12% means Talbern's share of the market rose, a relatively good result.",
+      rev: []
+    },
+    {
+      id: "e1d-16", o: "e1d", type: "mc", marks: 2, diff: 2,
+      stem: "Weldmoor Engineering Co pays its divisional managers a bonus if annual operating profit beats budget. In the last quarter of the year one manager, Seren, postponed machine servicing, cancelled a staff training course and delayed hiring a quality inspector, and her division beat its profit budget by $90,000. Which of the following would BEST discourage this behaviour in future?",
+      options: [
+        "Raise the bonus paid for beating the profit budget",
+        "Judge managers on profit for the final quarter only",
+        "Add maintenance and training measures to the bonus",
+        "Remove the budget and pay the bonus on actual profit alone"
+      ],
+      answer: 2,
+      wrong: {
+        0: "A larger reward for profit makes cutting long-term spending even more attractive.",
+        1: "A shorter period makes the short-term focus worse, not better.",
+        3: "A bonus on profit alone still rewards cutting servicing and training."
+      },
+      why: "Short-termism comes from rewarding a single short-term measure. Adding non-financial measures that cover long-term health, such as maintenance and training, removes the gain from cutting them.",
+      rev: []
+    },
+    {
+      id: "e1e-16", o: "e1e", type: "match", marks: 2, diff: 2,
+      stem: "Orbiston Gyms Co is building a balanced scorecard. Its strategy is to keep members for longer by offering well-kept equipment, new class formats and expert trainers, so that each site's revenue grows. Match each of its proposed measures to the perspective of the balanced scorecard it belongs to.",
+      rows: [
+        "Revenue per member",
+        "Share of members renewing each year",
+        "Average time to repair broken equipment",
+        "Training hours per trainer"
+      ],
+      cols: ["Financial", "Customer", "Internal business process", "Learning and growth"],
+      answer: [0, 1, 2, 3],
+      why: "Revenue is financial; renewal shows how members see the gym (customer); repair time measures a process Orbiston must excel at; staff training builds the ability to improve (learning and growth).",
+      rev: []
     }
   ],
   mtq: [
@@ -2609,6 +2695,79 @@
         }
       ],
       rev: ['solve', 'fact']
+    },
+    {
+      id: "cr-e1-03", area: "e",
+      o: ["e1a", "e1b", "e1c", "e1e", "e1g"],
+      scenario: "Brindlecote Co sells furniture and homeware online, delivering with its own vans. Its strategy is to win and keep customers through delivery on the day promised, excellent service and a distinctive range of own-brand products, and the board has used a balanced scorecard for two years to track this. 20X6 was a difficult year for the industry: consumer spending fell, and industry data show that the value of the online homeware market fell by 12%, from $1,200m in 20X5 to $1,056m. In March 20X6 Brindlecote moved all its stock from two old warehouses to one new automated warehouse, to cut handling costs in the long term. The move had teething problems: for several months the new picking system made errors, and some orders were packed with the wrong items or left the warehouse late. To protect profit, the board cut the training budget for 20X6 and froze pay for warehouse and delivery staff. In January 20X6 Brindlecote also launched a loyalty scheme that gives customers 10% off their third and later orders. The design team kept to its plan of launching new own-brand ranges, and several new ranges sold well. The chief executive has told shareholders that 20X6 was 'a year of solid progress in a tough market'. The finance director has prepared the scorecard data below and has asked you to analyse the year's performance for the board.",
+      table: {
+        caption: "Brindlecote Co: balanced scorecard data",
+        head: ["Item", "20X6", "20X5"],
+        rows: [
+          ["Revenue ($'000)", "43,680", "48,000"],
+          ["Operating profit ($'000)", "3,276", "4,320"],
+          ["Orders delivered", "560,000", "600,000"],
+          ["Orders delivered on the day promised", "515,200", "570,000"],
+          ["Orders returned", "39,200", "36,000"],
+          ["Customer satisfaction score (%)", "81", "86"],
+          ["Orders from repeat customers (%)", "44", "41"],
+          ["Warehouse and delivery cost per order ($)", "10.40", "9.50"],
+          ["New own-brand products launched", "65", "40"],
+          ["Revenue from products launched in the last two years (%)", "24", "18"],
+          ["Average number of staff", "400", "400"],
+          ["Staff leaving during the year", "104", "72"],
+          ["Training hours per employee", "15", "22"]
+        ]
+      },
+      items: [
+        {
+          id: "cr-e1-03-1", type: "fill", marks: 5, diff: 1, unit: "20X6",
+          stem: "Calculate the following measures for 20X6, giving each in the unit and to the rounding its line states. For comparison, the 20X5 figures are: operating margin 9.0%, average order value $80.00, orders delivered on the day promised 95.0%, return rate 6.0% and staff turnover 18.0%.",
+          lines: [
+            { t: "Operating profit margin (%, one decimal place)", gap: { value: 7.5, dp: 1 } },
+            { t: "Average order value ($, two decimal places)", gap: { value: 78, dp: 2 } },
+            { t: "Orders delivered on the day promised (% of orders delivered, one decimal place)", gap: { value: 92, dp: 1 } },
+            { t: "Return rate (% of orders delivered, one decimal place)", gap: { value: 7, dp: 1 } },
+            { t: "Staff turnover (% of average staff, one decimal place)", gap: { value: 26, dp: 1 } }
+          ],
+          steps: [
+            "Operating margin = 3,276 ÷ 43,680 x 100 = 7.5%.",
+            "Average order value = $43,680,000 ÷ 560,000 = $78.00.",
+            "On the day promised = 515,200 ÷ 560,000 x 100 = 92.0%.",
+            "Return rate = 39,200 ÷ 560,000 x 100 = 7.0%.",
+            "Staff turnover = 104 ÷ 400 x 100 = 26.0%."
+          ],
+          why: "Each measure is a rate, so years of different size can be compared. Read each label: the order value is in $, the rest are %.",
+          rev: []
+        },
+        {
+          id: "cr-e1-03-2", type: "write", marks: 15, diff: 2,
+          stem: "Using the four perspectives of the balanced scorecard as headings, analyse the performance of Brindlecote Co in 20X6 compared with 20X5, and comment on the chief executive's statement. (Up to 3 marks are available for calculations beyond those in task 1.)",
+          guide: [
+            { p: "Financial: revenue fell by 9.0% ($48.0m to $43.68m), but the market fell by 12%, so Brindlecote's share rose from 4.0% to about 4.1%: a relatively good result in a falling market.", m: 1 },
+            { p: "Financial: operating profit fell by 24% ($4.32m to $3.28m), far more than revenue, and the margin fell from 9.0% to 7.5%: costs did not fall with volume, and the warehouse move added cost.", m: 1 },
+            { p: "Financial: average order value fell from $80.00 to $78.00 and orders by 6.7%; the 10% loyalty discount on repeat orders is a likely cause of the lower order value.", m: 1 },
+            { p: "Financial: the training cut and pay freeze protected 20X6 profit, but at a cost to the other perspectives (short-termism).", m: 1 },
+            { p: "Customer: delivery on the day promised fell from 95.0% to 92.0%, which strikes at the heart of the strategy; the picking errors and late despatches at the new warehouse explain it.", m: 1 },
+            { p: "Customer: returns rose from 6.0% to 7.0% of orders (39,200 against 36,000 although fewer orders were delivered), consistent with wrong items being packed; returns cost handling and lost revenue.", m: 1 },
+            { p: "Customer: satisfaction fell from 86% to 81%, as late and wrong deliveries would suggest, which threatens future sales.", m: 1 },
+            { p: "Customer: orders from repeat customers rose from 41% to 44%, a strength, but bought partly through the loyalty discount, which lowers margin.", m: 1 },
+            { p: "Internal business process: warehouse and delivery cost per order rose from $9.50 to $10.40 (9.5%), although automation was meant to cut it: teething problems and fixed costs spread over fewer orders.", m: 1 },
+            { p: "Internal business process: the move should lower cost per order once the picking system works; 20X6 includes one-off disruption, so 20X7 is the fairer test.", m: 1 },
+            { p: "Learning and growth: own-brand launches rose from 40 to 65 and revenue from products launched in the last two years from 18% to 24%: innovation is strong and supports the distinctive-range strategy.", m: 1 },
+            { p: "Learning and growth: staff turnover rose from 18.0% to 26.0% (104 leavers), perhaps linked to the pay freeze; lost skills and the cost of recruiting and training replacements follow.", m: 1 },
+            { p: "Learning and growth: training hours per employee fell by 32% (22 to 15) just when new systems and new staff needed more training, which may explain picking errors.", m: 1 },
+            { p: "Links between the perspectives: less training and higher turnover lead to process errors, then late deliveries and returns, then lower satisfaction, which will reach revenue later.", m: 1 },
+            { p: "Comment on the statement: partly fair (share gained, innovation strong, repeat custom up) but service, the core of the strategy, and profit both weakened; 'solid progress' overstates it.", m: 1 },
+            { p: "Limits of the data: one year's comparison, market data in value only, and no competitor figures for delivery or satisfaction; the warehouse effect may be temporary.", m: 1 },
+            { p: "Additional calculations (1 mark each, up to 3): market share 4.0% to 4.1%; operating profit down 24.2%; orders down 6.7%; cost per order up 9.5%; training hours down 31.8%; returns up 8.9% in number.", m: 3 }
+          ],
+          model: "Financial perspective\nRevenue fell by 9.0%, from $48.0m to $43.68m. This must be judged against the market, which fell by 12%: Brindlecote's share rose from 4.0% to about 4.1%, a relatively good result. Profit is weaker. Operating profit fell by 24%, from $4.32m to $3.28m, and the margin from 9.0% to 7.5%, because costs did not fall with volume and the warehouse move added cost. Orders fell by 6.7% and average order value from $80.00 to $78.00, partly because of the 10% loyalty discount. The training cut and pay freeze protected this year's profit, but they create risks elsewhere.\n\nCustomer perspective\nThe strategy depends on delivery on the day promised, and this fell from 95.0% to 92.0% of orders, the result of the picking errors and late despatches at the new warehouse. Returns rose from 6.0% to 7.0% of orders, and in number from 36,000 to 39,200 although fewer orders were delivered, which fits wrong items being packed. Satisfaction fell from 86% to 81%, which threatens future sales. On the positive side, repeat customers placed 44% of orders against 41%, though this loyalty was partly bought with the discount.\n\nInternal business process perspective\nThe new warehouse was meant to cut handling costs, yet warehouse and delivery cost per order rose by 9.5%, from $9.50 to $10.40. Teething problems and the spreading of the warehouse's costs over fewer orders explain this. Once the picking system works, cost per order should fall, so 20X6 is distorted by one-off disruption and 20X7 will be the fairer test.\n\nLearning and growth perspective\nInnovation is a strength: own-brand launches rose from 40 to 65, and products launched in the last two years earned 24% of revenue against 18%, supporting the distinctive range. People are the weakness. Staff turnover rose from 18.0% to 26.0%, perhaps because of the pay freeze, losing skills and adding recruitment costs. Training hours per employee fell by 32%, from 22 to 15, just when new systems and new staff needed more training. These links matter: less training and higher turnover lead to process errors, then late and wrong deliveries, then lower satisfaction, which will reach revenue later.\n\nComment\nThe chief executive's statement is partly fair: Brindlecote gained share in a falling market, kept more repeat customers and launched successful ranges. But delivery, the core of its strategy, worsened, profit fell by almost a quarter, and the cuts in training and pay may store up problems. 'Solid progress' overstates the year. The data cover only two years and give no competitor figures for delivery or satisfaction, so the board should watch whether the warehouse problems are resolved in 20X7.",
+          why: "Use the four perspectives as headings, as the requirement asks: the marker looks for points under each. Each point needs the movement, its cause in the scenario and what it means; restating figures earns nothing, and comparing with the market (12% down) turns a 9% fall into a gain in share.",
+          rev: []
+        }
+      ],
+      rev: []
     }
   ]
 };

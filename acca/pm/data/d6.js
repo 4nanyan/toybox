@@ -1063,6 +1063,64 @@
       ],
       why: "The extra $0.20 an hour claimed moves $0.20 x 12,000 = $2,400 out of the operational variance and into planning, flattering the manager's results.",
       rev: ["solve", "fact"]
+    },
+    // added 2026-11-24: cases (Section A style)
+    {
+      id: "d6c-17", o: "d6c", type: "num", marks: 2, diff: 2,
+      stem: "Arnside Heating Co budgeted to sell 20,000 boilers, a 10% share of a national market forecast at 200,000 boilers, at a standard contribution of $25 a boiler. A fall in house building meant the market was only 180,000 boilers, but Arnside's sales team won new trade accounts and sold 19,800 boilers. What is Arnside's market share variance? Give the size of the variance to the nearest $.",
+      answer: { value: 45000, dp: 0, unit: "$" },
+      steps: [
+        "Revised budgeted sales = 10% x 180,000 = 18,000 boilers.",
+        "Market share variance = (19,800 - 18,000) x $25 = $45,000 favourable.",
+        "(Market size variance = (18,000 - 20,000) x $25 = $50,000 adverse; together $5,000 adverse, the sales volume variance.)"
+      ],
+      why: "The market share variance compares actual sales with the budgeted share of the actual market, at standard contribution; it measures the sales team, while the market size variance is a planning matter.",
+      rev: []
+    },
+    {
+      id: "d6c-18", o: "d6c", type: "mc", marks: 2, diff: 2,
+      stem: "Kirkby Metals Co set a standard price of $5.00 a kg for copper wire. Soon after the standard was set, a new export tax raised the market price for the whole period to $6.00 a kg. Kirkby's buyer bought and used 10,000 kg of wire at a total cost of $58,000. What is the operational material price variance?",
+      options: ["$8,000 adverse", "$10,000 adverse", "$2,000 adverse", "$2,000 favourable"],
+      answer: 3,
+      wrong: {
+        0: "This is the ordinary price variance against the original $5.00 standard; it mixes planning and operational effects.",
+        1: "This is the planning variance: the change in standard from $5.00 to $6.00 on 10,000 kg.",
+        2: "The buyer paid $5.80, below the revised $6.00, so the operational variance is favourable."
+      },
+      why: "Operational price variance = (revised standard price - actual price) x actual quantity = ($6.00 - $5.80) x 10,000 = $2,000 favourable. The buyer did well against the market price that applied.",
+      rev: []
+    },
+    {
+      id: "d6c-19", o: "d6c", type: "num", marks: 2, diff: 3,
+      stem: "Morland Yachts Co set a standard of 400 labour hours for each batch of a new hull, based on the first batch, ignoring learning. In fact an 80% learning curve applies from the first batch. In the period Morland made its first 8 batches, taking 1,750 hours, paid at the standard rate of $20 an hour. What is the operational labour efficiency variance, using the learning curve to revise the standard? Give the size of the variance to the nearest $.",
+      answer: { value: 2232, dp: 0, unit: "$" },
+      steps: [
+        "Cumulative average for 8 batches = 400 x 0.8³ = 204.8 hours.",
+        "Revised standard hours = 8 x 204.8 = 1,638.4 hours.",
+        "Operational efficiency = (1,638.4 - 1,750) x $20 = $2,232 adverse.",
+        "(Planning efficiency = (8 x 400 - 1,638.4) x $20 = $31,232 favourable.)"
+      ],
+      why: "The revised standard allows for learning, so the operational variance compares actual hours with what 8 batches should have taken on the learning curve, at the standard rate.",
+      rev: []
+    },
+    {
+      id: "d6b-15", o: "d6b", type: "mr", marks: 2, diff: 2,
+      stem: "Sedgefield Foods Co's managers have asked for its standards to be revised before the year's variances are reported. Its policy is to revise a standard only for changes that were outside managers' control and could not have been foreseen when the standard was set. Which TWO of the following reasons justify revising a standard?",
+      options: [
+        "A new government tax on imported cocoa raised its price for every buyer",
+        "The buyer failed to negotiate the bulk discount that was budgeted",
+        "A national wage agreement raised pay rates across the industry",
+        "Poor machine maintenance caused more waste than standard",
+        "The sales team missed its target for new customers"
+      ],
+      answer: [0, 2],
+      wrong: {
+        1: "Negotiating discounts is the buyer's job, so a missed discount is an operational matter, not a reason to revise.",
+        3: "Maintenance is within managers' control; the waste belongs in operational variances.",
+        4: "Winning customers is the sales team's task; missing the target is poor operational performance."
+      },
+      why: "A standard is revised only for changes beyond managers' control that could not have been foreseen, such as a new tax or an industry-wide pay deal. Revising for managers' own failures would hide poor performance.",
+      rev: []
     }
   ],
   mtq: [

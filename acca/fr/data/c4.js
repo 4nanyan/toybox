@@ -251,6 +251,20 @@
       answer: [0, 1, 0, 1],
       why: "IPSAS are based on IFRS, and differing frameworks hamper comparison. A charity keeps its surplus for its purposes; low costs say nothing alone about meeting the aims.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "c4a-16", o: "c4a", type: "mc", marks: 2, diff: 2,
+      stem: "Lowmoor Leisure Trust is a not-for-profit body that runs a town's swimming pools and sports halls under an agreement with the local council, whose aim is to get more residents active at a low cost to the public. This year it made a surplus of $0.2m on income of $9.0m, all of which it keeps for its work. A council officer asks which measure would best show whether the Trust is meeting its aims. Which should be recommended?",
+      options: [
+        "Its return on capital employed against leisure companies",
+        "Its surplus as a percentage of income, the higher the better",
+        "Its earnings per share against the previous year",
+        "The number of residents' visits and the cost to the council per visit"
+      ],
+      answer: 3,
+      wrong: { 0: "The Trust is not run to earn a return for owners, so a return measure built for companies does not test its aims.", 1: "A not-for-profit body aims to spend its income on its purpose; a large surplus may mean it is doing too little.", 2: "The Trust has no shareholders and no earnings per share." },
+      why: "A not-for-profit body is judged on what it achieves with its money: here residents' use of the facilities and the cost of each visit, the council's own aims.",
+      rev: []
     }
   ],
   mtq: [

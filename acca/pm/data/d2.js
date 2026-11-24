@@ -1168,6 +1168,60 @@
       wrong: { 1: "Two quarters cannot show a trend or a seasonal pattern.", 2: "Leaving out seasonality makes each quarter's forecast less accurate.", 3: "Random variations cannot be forecast; assuming large ones adds no information." },
       why: "Time series only project the past; adding management judgement and market information about known changes makes the forecast more realistic.",
       rev: ["solve", "fact"]
+    },
+    // added 2026-11-24: cases (Section A style)
+    {
+      id: "d2a-16", o: "d2a", type: "num", marks: 2, diff: 3,
+      stem: "Corvant Co is forecasting its machine maintenance costs. In January, when a cost index stood at 100, the factory ran 4,000 machine hours and maintenance cost $30,000. In June, when the index stood at 105, it ran 7,000 machine hours and maintenance cost $44,100. These were the lowest and highest activity levels of the half-year. Next quarter the index is expected to be 108 and the factory expects to run 6,000 machine hours a month. Using the high-low method, what is the forecast maintenance cost for a month next quarter? Give your answer to the nearest $.",
+      answer: { value: 41040, dp: 0, unit: "$" },
+      steps: [
+        "Restate June at January prices: $44,100 ÷ 1.05 = $42,000.",
+        "Variable cost = ($42,000 - $30,000) ÷ (7,000 - 4,000) = $4 a machine hour.",
+        "Fixed cost = $30,000 - 4,000 x $4 = $14,000 (index 100).",
+        "Forecast at index 100 = $14,000 + 6,000 x $4 = $38,000.",
+        "At index 108: $38,000 x 1.08 = $41,040."
+      ],
+      why: "Costs must be at the same price level before high-low is applied, or inflation is mistaken for variable cost; the result is then inflated to the forecast period's prices.",
+      rev: []
+    },
+    {
+      id: "d2b-16", o: "d2b", type: "num", marks: 2, diff: 2,
+      stem: "Pellow Couriers Co has used five months' data to relate its monthly delivery costs (y, in $'000) to the number of deliveries (x, in hundreds). The totals are: Σx = 50, Σy = 400, Σxy = 4,200 and Σx² = 540. The manager wants a forecast for a month with 1,400 deliveries. Using least squares regression (the formulae are on the formulae sheet), what is the forecast delivery cost for that month? Give your answer in $'000.",
+      answer: { value: 100, dp: 0, unit: "$'000" },
+      steps: [
+        "b = (nΣxy - ΣxΣy) ÷ (nΣx² - (Σx)²) = (5 x 4,200 - 50 x 400) ÷ (5 x 540 - 50²) = 1,000 ÷ 200 = 5.",
+        "a = Σy ÷ n - b x Σx ÷ n = 80 - 5 x 10 = 30.",
+        "1,400 deliveries is x = 14: y = 30 + 5 x 14 = 100, so $100,000."
+      ],
+      why: "The regression line y = a + bx gives a fixed cost of $30,000 and $5,000 for each hundred deliveries; x must be entered in the units the line was built on (hundreds).",
+      rev: []
+    },
+    {
+      id: "d2c-16", o: "d2c", type: "mc", marks: 2, diff: 2,
+      stem: "Stavely Marine Co builds boat hulls in batches for a new customer. The first batch took 200 labour hours. Records show that the first four batches took 512 hours in total. The production planner wants to know the rate of learning to budget for later batches. What rate of learning has Stavely experienced?",
+      options: ["64%", "86%", "52%", "80%"],
+      answer: 3,
+      wrong: {
+        0: "This is r squared: four batches is two doublings of output, so take the square root of 0.64.",
+        1: "This treats four batches as three doublings of output (a cube root); output has doubled only twice.",
+        2: "This compares the average of batches 2 to 4 with the first batch; the learning rate compares cumulative averages."
+      },
+      why: "Average time for four batches = 512 ÷ 4 = 128 hours. Four batches is two doublings, so r² = 128 ÷ 200 = 0.64 and r = 0.8: an 80% learning rate.",
+      rev: []
+    },
+    {
+      id: "d2d-16", o: "d2d", type: "num", marks: 2, diff: 3,
+      stem: "Hemsby Robotics Co is budgeting labour hours for a contract of 12 identical units. The first unit is expected to take 100 hours, and a 90% learning curve applies until the eighth unit is completed. From the ninth unit onwards learning stops, and every unit takes as long as the eighth. The learning index for a 90% curve is -0.152. How many labour hours should Hemsby budget for the 12 units? Give your answer to the nearest hour.",
+      answer: { value: 833, dp: 0, unit: "hours" },
+      steps: [
+        "Cumulative average for 8 units = 100 x 0.9³ = 72.9 hours; total = 583.2 hours.",
+        "Cumulative average for 7 units = 100 x 7^-0.152 = 74.39 hours; total = 520.76 hours.",
+        "Eighth unit = 583.2 - 520.76 = 62.44 hours.",
+        "Units 9 to 12 = 4 x 62.44 = 249.75 hours.",
+        "Total = 583.2 + 249.75 = 832.95, so 833 hours."
+      ],
+      why: "Once learning stops, each later unit takes the time of the last unit made under learning: the eighth unit's time, found as the total for 8 units less the total for 7.",
+      rev: []
     }
   ],
   mtq: [

@@ -472,6 +472,40 @@
       ],
       why: "Holdover into a depreciating asset follows the rollover rule for partial reinvestment: the proceeds not reinvested stay chargeable now, up to the gain; the other £40,000 of gain is held over.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "e5a-16",
+      o: "e5a",
+      type: "num",
+      marks: 2,
+      diff: 2,
+      stem: "Tolvanta Ltd owns 80% of the ordinary shares of Ushara Ltd; the other 20% belong to an unconnected investor. Both are UK resident trading companies with accounts to 31 March. For the year ended 31 March 2026 Ushara Ltd made a trading loss of £90,000 and had property business income of £10,000; Tolvanta Ltd had taxable total profits of £400,000. What is the maximum group relief that Tolvanta Ltd can claim from Ushara Ltd for the year? Give your answer to the nearest £.",
+      answer: { value: 90000, dp: 0, unit: "£" },
+      steps: [
+        "80% is at least 75%, so the two companies form a group relief group.",
+        "The holding decides only who is in the group; the surrender is not scaled to 80%.",
+        "Ushara may surrender its whole current-period loss without first setting it against its own property income.",
+        "Tolvanta's TTP of £400,000 can absorb it all: maximum £90,000."
+      ],
+      why: "A company in a 75% group may surrender any amount of its current-period trading loss, up to the claimant's available profits of the overlapping period; the minority holding does not reduce it.",
+      rev: []
+    },
+    {
+      id: "e5a-17",
+      o: "e5a",
+      type: "mc",
+      marks: 2,
+      diff: 2,
+      stem: "Varenta Ltd owns 85% of the ordinary shares of Wexmoor Ltd, and both are UK resident trading companies with years ended 31 March 2026. For that year Wexmoor Ltd made a trading loss of £60,000, and Varenta Ltd had taxable total profits of £35,000. Neither company has losses brought forward. What is the maximum group relief that Varenta Ltd can claim for the year ended 31 March 2026?",
+      options: ["£51,000", "£29,750", "£35,000", "£60,000"],
+      answer: 2,
+      wrong: {
+        "0": "This scales the loss to the 85% holding; the whole loss can be surrendered.",
+        "1": "This scales Varenta's profits to the holding; group relief is never scaled to the holding.",
+        "3": "The claim cannot exceed the claimant's taxable total profits of £35,000."
+      },
+      why: "In a 75% group the loss is not cut to the holding: the claim is the lower of the loss surrendered, £60,000, and Varenta's available profits, £35,000.",
+      rev: []
     }
   ],
   mtq: [
