@@ -678,16 +678,16 @@
       cols: ["Society", "Corporation", "Individual"],
       answer: [0, 1, 2],
       why: "A law reflecting what the public expects of business works at the level of society. A board policy is the stance the corporation takes. Anke's own choice is ethics at the level of the individual.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1b-16", o: "f1b", type: "mc", marks: 2, diff: 3,
-      stem: "Lars Gunnarson, a management accountant at Corvane Hotels, is preparing the quarterly forecast for the board. He has learnt that a tour operator providing a fifth of bookings is about to collapse. Nobody has asked him to hide it, and he has no personal interest in the forecast, but he decides on his own to leave the news out of the board pack, believing it would cause panic. Which fundamental principle does Lars breach?",
+      stem: "Lars Gunnarson, a management accountant at Corvane Hotels, is preparing the quarterly forecast for the board. He has learnt that a tour operator providing a fifth of bookings is about to collapse, but he keeps its bookings in the forecast at their usual level and says nothing to the board, as he thinks the news would only cause alarm. Nobody has asked him to do this, and he has no personal stake in the forecast and no tie to anyone affected by it. Which fundamental principle does Lars breach?",
       options: ["Objectivity", "Confidentiality", "Professional behaviour", "Integrity"],
       answer: 3,
-      wrong: { 0: "Objectivity is threatened by bias, a conflict of interest or undue influence; the case rules out pressure and personal interest.", 1: "Confidentiality concerns disclosing information outside; the board is entitled to it.", 2: "Professional behaviour concerns obeying the law and not discrediting the profession; leaving out facts users need is an integrity issue." },
-      why: "Integrity means being honest and never knowingly being linked with information that leaves out what users need, so that it misleads. Lars knowingly gives the board a misleading forecast.",
-      rev: []
+      wrong: { 0: "Objectivity is compromised by bias, a conflict of interest or the undue influence of others; Lars has no stake, no tie and no pressure on him.", 1: "Confidentiality concerns disclosing information outside; the board is entitled to it.", 2: "Professional behaviour concerns obeying the law and not discrediting the profession; leaving out facts users need is an integrity issue." },
+      why: "Integrity means being honest and never knowingly being linked with information that is misleading or leaves out what users need. Lars gives the board a forecast he knows to be misleading.",
+      rev: ['fact']
     },
     {
       id: "f1b-17", o: "f1b", type: "mc", marks: 2, diff: 3,
@@ -696,7 +696,7 @@
       answer: 0,
       wrong: { 1: "Integrity concerns honesty and misleading information; nothing dishonest has happened, and she believes the bid is best.", 2: "No information is being disclosed.", 3: "Nothing suggests she lacks the skill to judge the bids." },
       why: "A family link to a bidder is a conflict of interest that could bias, or seem to bias, her judgement, which is what objectivity guards against. She should declare it and step back from the choice.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1b-18", o: "f1b", type: "match", marks: 2, diff: 2,
@@ -705,7 +705,7 @@
       cols: ["Integrity", "Confidentiality", "Professional competence and due care", "Professional behaviour"],
       answer: [1, 2, 3, 0],
       why: "Telling friends about a client breaches confidentiality. Working beyond his skill without help breaches competence and due care. Running down rivals discredits the profession: professional behaviour. Signing figures he knows are false breaches integrity.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1c-16", o: "f1c", type: "mc", marks: 2, diff: 3,
@@ -714,7 +714,7 @@
       answer: 2,
       wrong: { 0: "Ruth's own state of mind may be unaffected; the partner's concern is how it looks to others.", 1: "Professional scepticism is a questioning attitude to evidence, not the effect of an interest in a client.", 3: "Competence concerns skill and diligence; nothing suggests Ruth lacks either." },
       why: "Independence in appearance means avoiding situations that would lead an informed third party to doubt the accountant's objectivity. Being unbiased is not enough: the work must also be seen to be unbiased.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

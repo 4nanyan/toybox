@@ -647,6 +647,24 @@
       wrong: { 0: "Employees, customers, suppliers, lenders and local communities also benefit, for example through secure jobs, stable contracts and a cleaner environment." },
       why: "Economic sustainability benefits many stakeholders: owners gain steadier returns, staff more secure jobs, suppliers stable relationships, lenders lower risk and communities jobs and a cleaner environment.",
       rev: ["solve", "fact"]
+    },
+    {
+      id: "a9b-19", o: "a9b", type: "mc", marks: 2, diff: 2,
+      stem: "Delling Brewery sends beer to pubs in metal kegs and cardboard cases. Its sustainability manager, Freya, has three proposals: (1) collect empty kegs from pubs, clean them and fill them again; (2) send used cardboard to a mill that turns it into new cases; (3) redesign the cases so that they use 30% less cardboard. According to the waste hierarchy, what is the order of preference for these proposals, from best to worst?",
+      options: ["1, 3, 2", "1, 2, 3", "3, 1, 2", "3, 2, 1"],
+      answer: 2,
+      wrong: { 0: "This puts reuse (1) above reduction (3); reducing waste at source comes first.", 1: "This puts reduction (3) last, when it is the most preferred option.", 3: "This puts recycling (2) above reuse (1); reuse keeps the item whole and ranks higher." },
+      why: "The waste hierarchy runs: prevent or reduce, reuse, recycle, recover energy, dispose. Using less cardboard (3) reduces, refilling kegs (1) reuses, and pulping cardboard into new cases (2) recycles.",
+      rev: []
+    },
+    {
+      id: "a9c-18", o: "a9c", type: "mr", marks: 2, diff: 2,
+      stem: "Corvell Packaging plans to spend $2 million on new machines that use 25% less energy and produce far less waste. The investment will take about six years to pay for itself through lower bills. Maeve, the finance director, must explain its benefits to the board, which is worried that profit will fall in the year the machines are installed. Which TWO benefits should she put to the board?",
+      options: ["Higher profit in the year the machines are installed", "Exemption from future environmental rules", "Less exposure to future rises in energy prices", "Lower energy and waste costs year after year", "A guaranteed rise in the share price this year"],
+      answer: [2, 3],
+      wrong: { 0: "The board is right that costs come first; the savings arrive over several years.", 1: "No investment exempts a firm from the law; it only makes compliance easier.", 4: "No share price rise is guaranteed; the gains build over the long term." },
+      why: "Economic sustainability brings lasting savings from using less energy and materials, and lowers risk, such as exposure to rising resource prices. Many benefits arrive over several years, so they are judged over the long term.",
+      rev: []
     }
   ],
   mtq: [

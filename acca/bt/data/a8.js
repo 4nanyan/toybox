@@ -1139,6 +1139,24 @@
       wrong: { 0: "Activity 2 also fits: bulk buying lowers input cost.", 1: "Activity 1 also fits: efficient presses cut the cost of each page.", 3: "Both activities lower unit cost, which is what a cost leader seeks." },
       why: "A cost leader stresses efficiency and cost control. Efficient presses and cheaper bulk paper both lower the cost of each page.",
       rev: ["solve", "fact"]
+    },
+    {
+      id: "a8c-17", o: "a8c", type: "match", marks: 2, diff: 2,
+      stem: "Ravenhill Bikes makes bicycles in its own factory. Its managing director, Joss, wants to understand where value is added and where costs are too high, so he asks you to sort four of the activities he observed last week using Porter's value chain. Match each activity to the part of the value chain it belongs to.",
+      rows: ["Agreeing a new price for steel tubing with a mill abroad", "Unloading tubing at the factory, checking it and putting it into store", "Upgrading the software that plans the production schedule", "Sending a mechanic to repair a bike still under warranty"],
+      cols: ["Inbound logistics", "Service", "Procurement", "Technology development"],
+      answer: [2, 0, 3, 1],
+      why: "Buying inputs and negotiating prices is procurement; receiving and storing them is inbound logistics. Improving IT systems is technology development. Work after the sale, such as warranty repairs, is service.",
+      rev: []
+    },
+    {
+      id: "a8f-15", o: "a8f", type: "mc", marks: 2, diff: 2,
+      stem: "Kittering Kitchens designs and fits kitchens. Its prices are close to its rivals' and its designs are popular. However, in the last year 12% of its jobs needed a return visit to correct faults, against about 3% for the best firms in its area. Each return visit costs a day's labour, and online reviews have begun to warn buyers about unfinished work. Alba, the owner, asks which key activity most needs attention to restore Kittering's competitiveness.",
+      options: ["New and more varied kitchen designs", "More promotion to strengthen its brand", "Cheaper materials to cut its costs", "The quality of its fitting work"],
+      answer: 3,
+      wrong: { 0: "Its designs are already popular; the problem lies in how the work is done.", 1: "More promotion does not stop the faults that damage reviews and cost money.", 2: "Cheaper materials could add to the faults; the costs come from rework." },
+      why: "Quality means consistently meeting customers' needs first time. Poor quality causes rework, extra cost and damage to reputation, and here it is the activity where Kittering falls behind rivals.",
+      rev: []
     }
   ],
   mtq: [

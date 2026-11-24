@@ -463,6 +463,33 @@
       wrong: { 0: "Duties continue after sale: product safety, recalls, after-sales service and care of customer data." },
       why: "Responsibility to customers lasts beyond the sale, for example fixing faults, recalling unsafe goods and protecting personal data.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "b5a-17", o: "b5a", type: "mc", marks: 2, diff: 3,
+      stem: "Greystone Quarries is profitable and complies with all planning and pollution laws. Last year it decided, with no legal requirement to do so, to stop buying from an overseas supplier found to be cheating its workers of overtime pay, and to insist that its remaining suppliers pay a living wage. This year it also gave $50,000 towards a new library in its home town. According to Carroll, which responsibility does the decision about the suppliers' workers mainly reflect?",
+      options: ["Economic", "Legal", "Ethical", "Philanthropic"],
+      answer: 2,
+      wrong: { 0: "The decision raises costs; it is not about making a profit.", 1: "The case says no law required it.", 3: "The library gift is philanthropic; dealing fairly with suppliers' workers is about avoiding harm." },
+      why: "Carroll's ethical responsibility is to be fair and avoid harm beyond what the law requires. Refusing to profit from the mistreatment of workers is ethical; the library donation is philanthropic.",
+      rev: []
+    },
+    {
+      id: "b5c-17", o: "b5c", type: "match", marks: 2, diff: 2,
+      stem: "Ravel Home Foods makes ready meals in three factories and sells them through supermarkets. After criticism in the local press, Tamsin, its sustainability director, has drafted a new code of conduct setting out the company's responsibilities. Match each commitment in the code to the stakeholder group, internal, connected or external, to which it is mainly owed.",
+      rows: ["Paying small suppliers within 30 days", "Funding cooking classes in schools near its factories", "Training all line staff in safe lifting", "Reporting results to investors honestly and on time"],
+      cols: ["Internal", "Connected", "External"],
+      answer: [1, 2, 0, 1],
+      why: "Suppliers and shareholders are connected by contract or investment. Schools near the factories are part of the local community, an external group. Line staff are internal stakeholders.",
+      rev: []
+    },
+    {
+      id: "b5c-18", o: "b5c", type: "mc", marks: 2, diff: 2,
+      stem: "A journalist tells Wexley Apparel that a factory in its supply chain makes children under 15 work night shifts. The factory is run by a subcontractor of one of Wexley's direct suppliers, and Wexley did not know about it. Kamal, the chief executive, wants Wexley to act responsibly towards those affected. Which response best meets Wexley's responsibilities?",
+      options: ["Take no action, as the factory is not a direct supplier", "Deny the report publicly to protect the brand", "Pay the journalist not to publish the story", "Investigate, require it to stop and audit the chain"],
+      answer: 3,
+      wrong: { 0: "Responsibility extends through the supply chain, not only to direct suppliers.", 1: "Denial without checking is dishonest and risks far worse damage if the report is true.", 2: "Paying to suppress a story is unethical and leaves the children at risk." },
+      why: "Responsibilities to suppliers include checking that they and their subcontractors treat workers fairly, with no child labour. Wexley should investigate, require the practice to stop and audit the chain.",
+      rev: []
     }
   ],
   mtq: [

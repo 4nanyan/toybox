@@ -463,7 +463,7 @@
       cols: ["Self-interest", "Self-review", "Familiarity", "Intimidation"],
       answer: [1, 2, 0, 3],
       why: "Fenna would check her own work: self-review. Gil's long, close relationship: familiarity. Hari's pay depends on the client: self-interest. The chief executive's threat pressures Ines: intimidation.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4a-17", o: "f4a", type: "mc", marks: 2, diff: 2,
@@ -472,7 +472,7 @@
       answer: 1,
       wrong: { 0: "Others prepared and reviewed the forecasts, so she is not checking her own work.", 2: "No long or close relationship is described.", 3: "The chief executive invites her; no pressure or threat is described." },
       why: "Promoting the employer's shares to investors means arguing its case, so her objectivity may suffer. This is the advocacy threat.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4a-18", o: "f4a", type: "mc", marks: 2, diff: 3,
@@ -481,7 +481,7 @@
       answer: 0,
       wrong: { 1: "Familiarity comes from a long or close relationship with people at the supplier; he hardly knows them.", 2: "He is not promoting Clarepack's position to anyone.", 3: "He is not reviewing his own earlier work." },
       why: "A financial interest held by a close family member counts as a personal interest. Dominic's household gains if Clarepack's invoices are approved, so his judgement could be swayed: a self-interest threat.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4c-16", o: "f4c", type: "mc", marks: 2, diff: 2,
@@ -490,7 +490,7 @@
       answer: 3,
       wrong: { 0: "Training builds competence but does not stop her overlooking faults in her own work.", 1: "A declaration addresses a personal interest, not the risk of checking her own work.", 2: "More time does not make it easier to see faults in work she built herself." },
       why: "Assessing her own model is a self-review threat: she is unlikely to spot or admit its faults. Review by someone not involved in building it is the workplace safeguard that addresses it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4c-17", o: "f4c", type: "mc", marks: 2, diff: 2,
@@ -499,7 +499,7 @@
       answer: 2,
       wrong: { 0: "Withdrawal is the last resort, when a threat cannot be reduced.", 1: "Going outside comes only after internal routes fail, and she does not yet know the facts.", 3: "Escalating comes after establishing the facts and following internal procedures." },
       why: "The process starts by establishing the facts, then identifying the issues and principles, following internal procedures, consulting and escalating, with withdrawal last. Freya has only overheard a remark.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f4c-18", o: "f4c", type: "mr", marks: 2, diff: 2,
@@ -508,7 +508,7 @@
       answer: [0, 2],
       wrong: { 1: "Written confirmation comes from the person Rowan is too close to, so it does not reduce the threat.", 3: "Training addresses competence, not a close personal relationship.", 4: "A higher fee adds a self-interest issue and does nothing about familiarity." },
       why: "Eleven years and close family ties create a familiarity threat. Rotating Rowan off the audit removes it, and an independent partner's review of key judgements reduces it.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

@@ -244,7 +244,7 @@
       answer: [0, 2],
       wrong: { 1: "The tickets could sway a decision he is about to make, so they must be refused.", 3: "A conflict must be declared and the person step back; price does not remove the conflict.", 4: "Passing the gift on still accepts it from a bidder, and it is not registered." },
       why: "The tickets are over the limit and come from a bidder during the choice, so they are registered and refused. The cousin is a conflict of interest, so Rowan declares it and steps back.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

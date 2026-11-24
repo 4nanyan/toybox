@@ -577,6 +577,15 @@
       wrong: { 0: "A later pension age shortens the time state pensions are paid.", 1: "Auto-enrolment builds private savings, so people rely less on the state.", 2: "Tax relief encourages people to save for their own retirement." },
       why: "Care homes meet the needs of older people but add to public spending and do nothing to cut pension costs. The other three measures shift or shorten reliance on the state pension.",
       rev: ["solve", "fact"]
+    },
+    {
+      id: "a6b-16", o: "a6b", type: "mr", marks: 2, diff: 2,
+      stem: "Country T's statistics office reports that over the last 15 years the birth rate has fallen steadily and life expectancy has risen by four years, while net migration has stayed close to zero. Maple & Rowe, which sells children's clothing and toys, and Vantage Care, which runs residential homes for older people, both use the report to plan for the next ten years. Which TWO effects should they expect?",
+      options: ["A falling dependency ratio in Country T", "Fewer young people entering the labour market over time", "Rising demand for Maple & Rowe's products", "Rising demand for places in Vantage Care's homes", "More working-age immigrants filling vacancies"],
+      answer: [1, 3],
+      wrong: { 0: "More older people and fewer workers coming through raise the dependency ratio.", 2: "A falling birth rate means fewer children, so demand for children's goods falls.", 4: "Net migration is close to zero, so immigration will not add to the labour supply." },
+      why: "A falling birth rate shrinks the number of young people reaching working age, and longer lives raise the number of older people needing care: an ageing population changes both demand and the supply of labour.",
+      rev: []
     }
   ],
   mtq: [

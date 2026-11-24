@@ -1253,6 +1253,15 @@
       wrong: { 0: "Statement 2 is also correct: the processor reports a breach to the controller.", 1: "Statement 1 is also correct: sub-processors need the controller's authorisation.", 3: "Both statements are correct." },
       why: "A processor acts on the controller's documented instructions: it may use sub-processors only with the controller's authorisation and must tell the controller of a breach without undue delay, so that the controller can meet its own duty to notify.",
       rev: ["solve", "fact"]
+    },
+    {
+      id: "a3b-21", o: "a3b", type: "mc", marks: 2, diff: 2,
+      stem: "Saltmarsh Foods is based in Country P, a member state of the European Union. The EU has just adopted a new measure on food labelling. Ines, Saltmarsh's compliance manager, notes that Country P's parliament has passed no law on the subject, but the measure itself states that it is binding in its entirety and applies to businesses in every member state from 1 March, with no national law needed. What kind of EU measure is this, and what must Saltmarsh do?",
+      options: ["A directive: wait until Country P passes its own law", "A regulation: comply from 1 March, with no national law needed", "A directive: comply from 1 March, as directives apply directly", "A regulation: comply only once Country P has passed its own law"],
+      answer: 1,
+      wrong: { 0: "A measure that applies directly in every member state is a regulation, not a directive.", 2: "Directives set a result that each state reaches through its own law; it is regulations that apply directly.", 3: "A regulation needs no national law before it binds businesses." },
+      why: "An EU regulation is directly applicable: it binds businesses in every member state from its stated date without national legislation. A directive, by contrast, must be brought into effect by each state's own law.",
+      rev: []
     }
   ],
   mtq: [

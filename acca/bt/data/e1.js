@@ -213,7 +213,7 @@
       answer: 2,
       wrong: { 0: "Doing it now treats it as urgent; the deadline is six weeks away, while the payroll file is due by noon.", 1: "Delegating suits urgent tasks that are not important; this plan matters to key objectives, so Oskar should keep it.", 3: "Leaving it until last suits work that is neither urgent nor important." },
       why: "The plan supports a key objective, so it is important, but its deadline is six weeks away, so it is not urgent. Important but not urgent work is planned and scheduled.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-18", o: "e1a", type: "match", marks: 2, diff: 2,
@@ -222,7 +222,7 @@
       cols: ["Do now", "Schedule", "Delegate", "Drop"],
       answer: [0, 2, 1, 3],
       why: "The board report is urgent and important: do it now. Toner is urgent but not important: delegate it. The new software is important to her reporting but not yet urgent: schedule it. The newsletter is neither: drop it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-19", o: "e1a", type: "mr", marks: 2, diff: 2,
@@ -231,7 +231,7 @@
       answer: [1, 3],
       wrong: { 0: "She starts each task as soon as it arrives, so she does not put work off.", 2: "She has no staff reporting to her, so there is no one to delegate to.", 4: "No meetings are mentioned in the case." },
       why: "Email alerts and colleagues' visits break her concentration all day: interruptions. Rewriting reports that are already good enough is perfectionism. Both waste her time.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

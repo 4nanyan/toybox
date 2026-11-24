@@ -1031,6 +1031,51 @@
       answer: [1, 0, 0, 1],
       why: "Principles-based codes rely on comply or explain, with shareholders judging any departure. Legal requirements with penalties, applied the same way to every company, describe a rules-based system.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "b4a-16", o: "b4a", type: "mc", marks: 2, diff: 2,
+      stem: "After a serious accident at its warehouse, the board of Tolland Freight sets up a group of four managers to investigate the causes and to send its findings and proposals to the board within three months. The board will then decide what action to take, and the group will be disbanded once it has reported. Which type of committee is this?",
+      options: ["Standing and executive", "Standing and advisory", "Ad hoc and executive", "Ad hoc and advisory"],
+      answer: 3,
+      wrong: { 0: "It is set up for one task and ends when it reports, and it cannot decide.", 1: "It is temporary, not permanent.", 2: "It only proposes; the board decides, so it is not executive." },
+      why: "A committee formed for one task and disbanded afterwards is ad hoc; one that only recommends, leaving the decision to the body that set it up, is advisory.",
+      rev: []
+    },
+    {
+      id: "b4c-16", o: "b4c", type: "mc", marks: 2, diff: 2,
+      stem: "Marisol chairs the monthly health and safety committee at Grantly Mills. At today's meeting only three of the eight members have arrived, although the standing orders require five to be present before any decision is taken. Two of those present want to approve a new fire-drill procedure at once because they think it is urgent. What should Marisol do?",
+      options: ["Hold the vote and use her casting vote if needed", "Let the secretary approve it and record it in the minutes", "Take no decision, as the meeting is not quorate", "Approve it herself as chair and report it later"],
+      answer: 2,
+      wrong: { 0: "A casting vote cannot cure the lack of a quorum.", 1: "The secretary records decisions; the secretary cannot make them.", 3: "The chair has no power to decide for the committee." },
+      why: "The chair must check that a quorum is present before business is done. Without the minimum number set by the standing orders, no valid decision can be taken.",
+      rev: []
+    },
+    {
+      id: "b4e-16", o: "b4e", type: "mc", marks: 2, diff: 2,
+      stem: "The shares of Kerrow plc are held by thousands of investors, none owning more than 2%. Duncan, its chief executive, receives a yearly bonus based on growth in revenue. He proposes buying three rival firms at high prices; the deals would raise revenue sharply but, analysts say, lower the return to shareholders. Which concept best describes the problem in this case?",
+      options: ["A lack of goal congruence", "Information asymmetry in favour of shareholders", "Bonding costs borne by shareholders", "Excessive monitoring by the board"],
+      answer: 0,
+      wrong: { 1: "Directors, not dispersed shareholders, have the better information.", 2: "Bonding costs are borne by directors, such as extra disclosure; the case is about misaligned aims.", 3: "Nothing in the case shows too much monitoring; if anything there is too little." },
+      why: "Goal congruence means directors' goals point the same way as shareholders'. A revenue-based bonus rewards Duncan for deals that lower shareholders' returns, so the goals conflict: an agency problem.",
+      rev: []
+    },
+    {
+      id: "b4f-17", o: "b4f", type: "mc", marks: 2, diff: 2,
+      stem: "Stellan plc is a listed retailer whose board has six executive directors and two non-executive directors. Its nomination committee, led by Ellen, wants to add one independent non-executive director and has shortlisted four candidates. Which candidate would most clearly be regarded as independent under good governance codes?",
+      options: ["Rhona, who was Stellan's finance director until last year", "Piet, who represents a fund owning 25% of Stellan's shares", "Mei, a retired banker with no ties to Stellan", "Arjun, whose consultancy earns large fees from Stellan"],
+      answer: 2,
+      wrong: { 0: "A recent employee is not independent.", 1: "A person representing a major shareholder is not independent.", 3: "A material business link with the company impairs independence." },
+      why: "An independent NED has no relationship that could cloud judgement: no recent employment, no material business link, no family ties and no role representing a major shareholder. Only Mei is free of these.",
+      rev: []
+    },
+    {
+      id: "b4f-18", o: "b4f", type: "match", marks: 2, diff: 2,
+      stem: "Hollins Engineering plc, a listed company, follows its national corporate governance code. Its board, chaired by Nadia, has three independent non-executive directors who sit on its board committees. This quarter the board has four matters to deal with. Under good governance practice, match each matter to the board committee that should handle it.",
+      rows: ["Setting the chief executive's bonus for the year", "Reviewing a report that controls over payments have failed", "Planning who will replace the finance director when she retires", "Recommending a new firm of external auditors"],
+      cols: ["Audit", "Remuneration", "Nomination"],
+      answer: [1, 0, 2, 0],
+      why: "The remuneration committee sets executive pay; the audit committee oversees internal controls and the external auditor; the nomination committee leads board appointments and succession.",
+      rev: []
     }
   ],
 

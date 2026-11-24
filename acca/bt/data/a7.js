@@ -8,10 +8,10 @@
         { h: "Products", t: "**Smart and connected** products and apps, **digital versions** of physical goods (e-books, streaming), more customisation, and **shorter product life cycles** as new versions arrive faster." },
         { h: "Processes", t: "How work is done: **CAD/CAM**, robots, online ordering, linked systems and data analysis. They usually **cut costs**, raise **speed and accuracy** and improve **quality**." },
         { h: "Information systems", t: "An integrated **(ERP)** system keeps **one shared database**: data is **entered once** and every department sees the same figures. Workflow software routes approvals; **cloud** systems give live data anywhere. Access controls are still needed." },
+        { h: "Types of information system", t: "**TPS**: records routine transactions (sales, purchases). **MIS**: regular summary reports for **middle managers**. **DSS**: **what-if** models for semi-structured decisions. **EIS**: summarised internal and **external** data for **senior managers**. Also **office automation** and **expert systems** (specialist rules)." },
         { h: "New business models", t: "**Subscription** (regular, predictable revenue instead of one-off sales), **freemium** (free basic service, paid extras), **platforms** and marketplaces earning a commission, and **pay-per-use**." },
         { h: "Types of e-commerce", t: "Buying and selling over the internet: **B2B** (business to business), **B2C** (business to consumer), **C2C** (consumer to consumer, such as an auction site) and **B2G** (business to government)." },
-        { h: "E-commerce: gains", t: "For a seller: a **wider, even global, market**; trading **24 hours a day**; a **lower cost per transaction**; and **data on customers** to personalise offers." },
-        { h: "E-commerce: risks", t: "Buyers **compare prices instantly** (more price competition); **lower barriers to entry** let new rivals in; cyber security and fraud; delivery and returns costs; and dependence on systems working." },
+        { h: "E-commerce: gains and risks", t: "Gains: a **wider, even global, market**, trading **24 hours a day**, a **lower cost per transaction**, **customer data**. Risks: buyers **compare prices instantly**, **lower barriers to entry**, cyber fraud, delivery and returns costs." },
         { h: "Cutting out the middle", t: "**Disintermediation**: the producer sells **direct**, removing intermediaries (an airline's own website instead of travel agents). **Reintermediation**: **new online intermediaries** appear, such as price comparison and booking sites." }
       ],
       visual: {
@@ -44,7 +44,8 @@
         { wrong: "Every use of technology is a product change", right: "Robots on a production line change the process, not what the customer buys." },
         { wrong: "E-commerce raises barriers to entry", right: "It usually lowers them, because no shops are needed, so the threat of new entrants rises." },
         { wrong: "Disintermediation means removing managers", right: "It removes intermediaries between producer and customer; removing management levels is delayering." },
-        { wrong: "Technology is always an opportunity", right: "It can make an existing product obsolete as easily as it opens a new market." }
+        { wrong: "Technology is always an opportunity", right: "It can make an existing product obsolete as easily as it opens a new market." },
+        { wrong: "A decision support system makes the decision", right: "It models options and what-if results; the manager still judges and decides. An expert system recommends from stored specialist rules." }
       ],
       check: {
         q: "A clothing brand closes its catalogue phone line and takes all orders through its own app. What has technology mainly changed?",
@@ -590,6 +591,78 @@
       wrong: { 1: "Automation cuts routine processing roles, but someone must build, run and check the systems.", 2: "New systems create new technical roles, so demand changes." },
       why: "AI removes much routine work but creates roles for programmers, data scientists and staff who design and check systems and their controls.",
       rev: ["solve", "fact"]
+    },
+    {
+      id: "a7a-16", o: "a7a", type: "mc", marks: 1, diff: 1,
+      stem: "A system that records each sale at the checkout and updates the inventory records as it does so is a ________.\n\nWhich word(s) correctly complete this sentence?",
+      options: ["decision support system", "transaction processing system", "executive information system"],
+      answer: 1,
+      wrong: { 0: "A decision support system models options for a manager; it does not record routine sales.", 2: "An executive information system gives senior managers summaries; it does not record each sale." },
+      why: "A transaction processing system records the routine, high-volume transactions of the business, such as sales and purchases, and keeps the records they affect up to date.",
+      rev: []
+    },
+    {
+      id: "a7a-17", o: "a7a", type: "mc", marks: 1, diff: 1,
+      stem: "Which type of information system lets a manager change the inputs to a model to see how different choices would affect the result?",
+      options: ["Management information system", "Office automation system", "Decision support system"],
+      answer: 2,
+      wrong: { 0: "A management information system produces regular summary reports; it does not let the user test options.", 1: "Office automation handles documents, email and calendars, not decision models." },
+      why: "A decision support system gives managers models and what-if analysis to explore options for semi-structured decisions. The manager still makes the decision.",
+      rev: []
+    },
+    {
+      id: "a7a-18", o: "a7a", type: "match", marks: 2, diff: 2,
+      stem: "Match each use to the type of information system that best serves it.",
+      rows: ["Headline internal and external figures for the board, with drill-down", "A weekly sales report by branch for area managers", "Recording each customer payment as it is received", "Testing options for next year's prices before deciding"],
+      cols: ["Transaction processing", "Management information", "Decision support", "Executive information"],
+      answer: [3, 1, 0, 2],
+      why: "Transaction processing systems record routine transactions; management information systems summarise them into regular reports for middle managers; decision support systems model options; executive information systems give senior managers summarised internal and external data.",
+      rev: []
+    },
+    {
+      id: "a7a-19", o: "a7a", type: "mc", marks: 2, diff: 2,
+      stem: "Priya is chief executive of Corran Hotels, a group of 40 hotels. She wants one screen that shows a few headline figures, such as the group's occupancy and revenue against target, with the option to look into any single hotel's results. She also wants it to show competitors' room prices and tourism forecasts from outside sources. She has no use for detailed lists of bookings. Which type of information system best meets her needs?",
+      options: ["Transaction processing system", "Management information system", "Expert system", "Executive information system"],
+      answer: 3,
+      wrong: { 0: "A transaction processing system records individual bookings, the detail Priya does not want.", 1: "A management information system gives middle managers regular internal reports; it is not built around external data and drill-down for the top.", 2: "An expert system gives advice in a narrow specialist field from stored rules." },
+      why: "An executive information system serves senior managers: it summarises internal and external data into key figures, usually on a dashboard, and lets the user drill down into the detail behind them.",
+      rev: []
+    },
+    {
+      id: "a7a-20", o: "a7a", type: "mc", marks: 2, diff: 3,
+      stem: "Tomasz, marketing manager at Hollin Paints, must decide whether to cut the price of its premium range. Demand is uncertain and rivals may respond. He uses a system into which he can enter different price cuts, sales volumes and rival reactions, and see at once the forecast effect on contribution for each, so that he can compare the options. He then makes the final choice himself. Which type of information system is Tomasz using?",
+      options: ["Management information system", "Decision support system", "Transaction processing system", "Expert system"],
+      answer: 1,
+      wrong: { 0: "A management information system gives regular reports in a set format; Tomasz is building and testing his own scenarios.", 2: "A transaction processing system records routine sales and purchases.", 3: "An expert system applies stored specialist rules to recommend an answer; here Tomasz explores options and judges." },
+      why: "A decision support system lets a manager model a semi-structured problem and test what-if options. It supports judgement: the manager, not the system, takes the decision.",
+      rev: []
+    },
+    {
+      id: "a7a-21", o: "a7a", type: "mc", marks: 2, diff: 2,
+      stem: "Each Monday the six area managers of Brightley Pharmacies receive a standard report produced automatically from the till and stock records. It shows last week's sales, gross margin and stock losses for each shop in their area against budget, and highlights shops more than 5% below target. The layout is the same every week and the managers cannot change the figures used. Which type of information system produces this report?",
+      options: ["Management information system", "Transaction processing system", "Executive information system", "Decision support system"],
+      answer: 0,
+      wrong: { 1: "The tills are the transaction processing system; the weekly summary built from their data is management information.", 2: "An executive information system serves senior managers with internal and external data and drill-down.", 3: "A decision support system lets the user change inputs and test options; this report is fixed." },
+      why: "A management information system turns transaction data into regular, summarised reports, often comparing results with budget and highlighting exceptions, for middle managers who control performance.",
+      rev: []
+    },
+    {
+      id: "a7a-22", o: "a7a", type: "mr", marks: 2, diff: 3,
+      stem: "Fenmoor Insurance plans three new systems: (1) software that records each premium received and each claim paid; (2) a system that applies rules drawn from its senior underwriters' knowledge to recommend whether to accept a new policy and at what premium; (3) shared calendars, email and document software for office staff. Rosa, the IT director, must explain to the board what kind of system each one is. Which TWO statements are correct?",
+      options: ["System 1 is a management information system", "System 1 is a transaction processing system", "System 3 is a decision support system", "System 2 is an expert system", "System 3 is an executive information system"],
+      answer: [1, 3],
+      wrong: { 0: "System 1 records individual transactions; a management information system summarises them into reports.", 2: "Calendars, email and document software are office automation, not decision models.", 4: "System 3 supports office staff with documents and communication; it gives the board no summarised data." },
+      why: "Recording premiums and claims is transaction processing. A system that holds specialists' knowledge as rules and gives advice in a narrow field is an expert system. System 3 is office automation.",
+      rev: []
+    },
+    {
+      id: "a7a-23", o: "a7a", type: "match", marks: 2, diff: 2,
+      stem: "Are the following statements about information systems true or false?",
+      rows: ["A management information system draws mainly on data captured by transaction processing systems", "An executive information system mainly gives supervisors detailed lists of transactions", "A decision support system takes the final decision in place of the manager", "An expert system holds specialist knowledge as rules to give advice in a narrow field"],
+      cols: ["True", "False"],
+      answer: [0, 1, 1, 0],
+      why: "MIS reports summarise transaction data. An EIS gives senior managers summarised internal and external data, not detail. A DSS models options but the manager decides. An expert system applies stored specialist rules.",
+      rev: []
     }
   ],
   mtq: [

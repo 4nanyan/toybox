@@ -211,16 +211,16 @@
       answer: 3,
       wrong: { 0: "The team is described as skilled.", 1: "The team is described as keen, so motivation is not the problem.", 2: "The case says the systems work well." },
       why: "Two managers give different priorities, so staff do not know whose instructions to follow or what they must achieve. Unclear authority and objectives are a cause in the work, not in the people.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-18", o: "e2a", type: "match", marks: 2, diff: 2,
-      stem: "Lowther Opticians has asked its area manager to look into poor results at one of its branches. She visits the branch for a week and lists four findings. Match each finding to whether it is a sign of ineffectiveness, a cause of ineffectiveness, or an effect on the branch's performance.",
-      rows: ["Receptionists have never been told which tasks are theirs", "Receptionists are often absent on Mondays", "Several patients have moved to a rival after missed appointments", "The booking system crashes most afternoons"],
+      stem: "Lowther Opticians has asked its area manager to look into poor results at one of its branches. She visits the branch for a week and lists four findings. Match each finding to whether it is a sign of ineffectiveness among the staff, a cause of it, or an effect on the branch's results.",
+      rows: ["Receptionists have never been told which tasks are theirs", "Receptionists are often absent on Mondays", "The branch's revenue is down a fifth on last year as patients move to a rival", "The booking system crashes most afternoons"],
       cols: ["Sign", "Cause", "Effect on performance"],
       answer: [1, 0, 2, 1],
-      why: "Unclear roles and an unreliable system lead to poor work, so they are causes. Frequent absence shows something is wrong, so it is a sign. Losing patients to a rival is the result for the branch's performance.",
-      rev: []
+      why: "Unclear roles and an unreliable system lead to poor work, so they are causes. Frequent absence shows something is wrong, so it is a sign. Falling revenue as patients leave is the result for the branch's performance.",
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-19", o: "e2a", type: "mc", marks: 2, diff: 2,
@@ -229,7 +229,7 @@
       answer: 2,
       wrong: { 0: "There is no disagreement in the case, and standards are falling, not rising.", 1: "Their errors were low before the extra work, so skill is not the issue.", 3: "No new systems are mentioned; the extra load is Gareth's cases." },
       why: "When others pick up the slack, their workload and stress rise and they too become ineffective. Left alone, one person's ineffectiveness spreads through the team: a vicious circle.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
