@@ -6,10 +6,10 @@
       tldr: "Overdrafts, short-term loans, trade credit and leases each suit a different short-term need; match finance to how long the need lasts.",
       icon: "coins",
       points: [
-        { h: "Overdraft", t: "A bank lets the account go below zero up to a **limit**. Interest is paid only on the amount drawn, day by day, but the bank can ask for it back **on demand**." },
+        { h: "Overdraft", t: "A bank lets the account go below zero up to a **limit**. Interest, usually at a **variable rate** above the bank's base rate, is paid only on the amount drawn, day by day, but the bank can ask for it back **on demand**." },
         { h: "Short-term loan", t: "A fixed sum for a fixed term, usually up to about three years, repaid on an agreed schedule. Interest is paid on the **whole amount**, but the bank cannot call it in while terms are kept." },
         { h: "Which to choose", t: "An overdraft suits a need that **rises and falls**; a loan suits a need that is known and lasts, such as buying an asset. An overdraft that never clears (a **hard core**) is better turned into a loan." },
-        { h: "Trade credit", t: "Paying suppliers on agreed terms is finance with **no interest**. Its cost is any early settlement discount given up, and stretching payment beyond terms harms the supplier relationship and the firm's credit rating." },
+        { h: "Trade credit", t: "Paying suppliers on agreed terms is finance with **no interest**. Its cost is any early settlement discount given up, which as a yearly rate is often far above an overdraft's, and stretching payment beyond terms harms the supplier relationship and the firm's credit rating." },
         { h: "Leases", t: "The lessee uses an asset and pays rentals; the lessor keeps ownership. A short lease with the lessor maintaining the asset (an **operating lease**) avoids a large outlay and the risk of the asset going out of date." },
         { h: "Matching", t: "Finance a need for **as long as it lasts**: short-term needs with short-term finance, long-term assets with long-term finance. Funding a factory by overdraft risks having to repay before the factory earns the cash." },
         { h: "Cost and risk", t: "Short-term finance is usually **cheaper** (lenders accept a lower rate for a shorter commitment) but **riskier**: it must be renewed often, at whatever rate applies then, and may be withdrawn." }
@@ -318,11 +318,11 @@
         "Short-term finance usually carries a lower interest rate than long-term finance.",
         "Short-term finance exposes a company to the risk of not being able to renew it.",
         "Taking the full credit period a supplier offers costs nothing if no discount is offered.",
-        "A hard-core overdraft is best left as an overdraft because it is cheaper."
+        "For the same need, a loan at a lower interest rate than an overdraft always costs less in $."
       ],
       cols: ["True", "False"],
       answer: [0, 0, 0, 1],
-      why: "Lenders usually accept lower rates for shorter terms, but the borrower must refinance. Paying within agreed terms is free credit. A balance that is always drawn is long-term borrowing and should be put on a loan.",
+      why: "Lenders usually accept lower rates for shorter terms, but the borrower must refinance. Paying within agreed terms is free credit. A loan charges interest on the whole sum for the whole term, so for a short or changing need it can cost more in $ than a dearer overdraft.",
       rev: []
     },
     {
@@ -340,12 +340,12 @@
     },
     {
       id: "e1a-05", o: "e1a", type: "mc", marks: 2, diff: 3,
-      table: { caption: "Corvena Co: cash needed next year", head: ["Months", "Amount needed"], rows: [["Months 1-4", "$300,000"], ["Months 5-12", "$100,000"]] },
-      stem: "Instead of an overdraft, Corvena Co could take a one-year loan of $300,000 at 6% a year, interest on the full sum. Cash not needed would be deposited at 1% a year. What is the net interest cost of the loan for the year?",
-      options: ["$18,000", "$16,000", "$15,000", "$16,667"],
-      answer: 3,
-      wrong: { 0: "This ignores the interest earned on the $200,000 not needed in months 5-12.", 1: "This credits deposit interest on $200,000 for twelve months instead of eight.", 2: "This is the cost of the overdraft at 9%, not of the loan." },
-      why: "Loan interest = $300,000 x 6% = $18,000. Surplus of $200,000 for 8 months earns $200,000 x 1% x 8/12 = $1,333. Net cost = $16,667, more than the overdraft's $15,000.",
+      table: { caption: "Lumetra Co: cash needed next year", head: ["Months", "Amount needed"], rows: [["Months 1-3", "$500,000"], ["Months 4-12", "$200,000"]] },
+      stem: "Lumetra Co will need the finance shown. It plans a one-year loan of $500,000 at 5% a year, interest charged on the full sum. Cash not needed would be deposited at 2% a year. What is the net interest cost of the loan for the year?",
+      options: ["$25,000", "$19,000", "$20,500", "$13,750"],
+      answer: 2,
+      wrong: { 0: "This ignores the interest earned on the $300,000 not needed in months 4-12.", 1: "This credits deposit interest on $300,000 for twelve months instead of nine.", 3: "This credits the surplus with the loan rate of 5% instead of the deposit rate of 2%." },
+      why: "Loan interest = $500,000 x 5% = $25,000. The surplus of $300,000 for 9 months earns $300,000 x 2% x 9/12 = $4,500. Net cost = $25,000 - $4,500 = $20,500.",
       rev: []
     },
     {
@@ -363,26 +363,26 @@
       rev: []
     },
     {
-      id: "e1a-07", o: "e1a", type: "mc", marks: 2, diff: 1,
-      stem: "When a supplier offers no discount for early payment, taking the full credit period agreed is a source of finance that ________. Which words correctly complete this sentence?",
+      id: "e1a-07", o: "e1a", type: "mc", marks: 2, diff: 2,
+      stem: "A supplier offers Kevrano Co a discount of 1.5% for paying within 10 days instead of the usual 40 days. What is the cost to Kevrano of taking the full 40 days' credit?",
       options: [
-        "costs the buyer's overdraft rate",
-        "costs nothing in interest",
-        "must be secured on inventory",
-        "is repayable on demand"
+        "Nothing, as the supplier charges no interest",
+        "About 20% a year: the 1.5% discount given up for 30 days' extra credit",
+        "1.5% a year: the discount given up",
+        "Kevrano's overdraft rate on the amount owed"
       ],
       answer: 1,
-      wrong: { 0: "No interest is charged on trade credit taken within the agreed terms.", 2: "Trade credit is normally unsecured.", 3: "Payment falls due at the end of the agreed credit period, not on demand." },
-      why: "Trade credit within agreed terms is interest-free; it has a cost only when a discount is given up or terms are broken.",
+      wrong: { 0: "Taking the longer credit means giving up the discount, which is a real cost.", 2: "The 1.5% is lost for only 30 days' extra credit; as a yearly rate it is far higher.", 3: "No bank is involved; the cost is the discount given up." },
+      why: "Paying $98.50 on day 10 or $100 on day 40 costs 1.5 ÷ 98.5 for 30 days: (100 ÷ 98.5)^(365 ÷ 30) - 1 = 20.2% a year.",
       rev: []
     },
     {
       id: "e1a-08", o: "e1a", type: "mc", marks: 2, diff: 2,
-      stem: "Consider these two statements. (1) A bank overdraft is normally repayable on demand. (2) Interest on a short-term loan is charged only on the part of the loan in use at any time. Which is correct?",
+      stem: "Consider these two statements. (1) A bank overdraft is normally repayable on demand. (2) Overdraft interest is usually charged at a variable rate, linked to the bank's base rate. Which is correct?",
       options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
-      answer: 0,
-      wrong: { 1: "Statement 2 describes an overdraft; a loan charges interest on the whole sum advanced.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: the bank can call in an overdraft at any time." },
-      why: "An overdraft is repayable on demand and charges interest on the balance drawn; a loan charges interest on the full amount advanced.",
+      answer: 2,
+      wrong: { 0: "Statement 2 is also correct: overdraft rates usually move with the bank's base rate.", 1: "Statement 1 is also correct: the bank can call in an overdraft at any time.", 3: "Both statements are correct." },
+      why: "An overdraft is repayable on demand, and its rate is usually a margin above base rate, so the cost rises when base rate rises.",
       rev: []
     },
     {
@@ -634,13 +634,13 @@
       stem: "Are the following statements about preference shares true or false?",
       rows: [
         "Preference dividends are paid before ordinary dividends.",
-        "Cumulative preference shares carry unpaid dividends forward to later years.",
-        "Preference dividends are deductible for tax.",
+        "Preference shareholders are repaid before ordinary shareholders in a liquidation.",
+        "A dividend not paid this year on non-cumulative preference shares must be made up in later years.",
         "Preference shareholders usually have full voting rights."
       ],
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
-      why: "Preference shares pay a fixed dividend before ordinary shares, and cumulative ones keep arrears owing. Dividends come from after-tax profit, and preference shares usually carry no vote.",
+      why: "Preference shares rank ahead of ordinary shares for dividends and, usually, for capital in a liquidation. Only cumulative shares carry arrears forward; a missed non-cumulative dividend is lost. Preference shares usually carry no vote.",
       rev: []
     },
     {
@@ -687,11 +687,11 @@
     },
     {
       id: "e1c-02", o: "e1c", type: "mc", marks: 2, diff: 2,
-      stem: "Calbrixa Co's shares trade at $5.40 cum rights before a 1 for 4 rights issue at $4.20, giving a theoretical ex-rights price of $5.16. What is the theoretical value of the rights attached to each existing share?",
-      options: ["$0.96", "$1.20", "$0.24", "$0.30"],
+      stem: "Merovix Co's shares trade at $4.20 cum rights. It makes a 1 for 5 rights issue at $3.00 a share. What is the theoretical value of the rights attached to each existing share?",
+      options: ["$1.00", "$1.20", "$0.20", "$0.24"],
       answer: 2,
-      wrong: { 0: "$0.96 is the value of the right to buy one new share; four existing shares carry it.", 1: "This uses the cum-rights price instead of TERP.", 3: "This divides the cum-rights price less the issue price by 4, instead of using TERP." },
-      why: "Value of a right per new share = $5.16 - $4.20 = $0.96. Four existing shares give one new share, so each carries $0.96 ÷ 4 = $0.24.",
+      wrong: { 0: "$1.00 is the value of the right to buy one new share; five existing shares carry it.", 1: "This is the cum-rights price less the issue price, per new share, instead of TERP less the issue price.", 3: "This divides the cum-rights price less the issue price by 5, instead of using TERP." },
+      why: "TERP = (5 x $4.20 + $3.00) ÷ 6 = $24.00 ÷ 6 = $4.00. Value of a right per new share = $4.00 - $3.00 = $1.00; five existing shares give one new share, so each carries $1.00 ÷ 5 = $0.20.",
       rev: []
     },
     {
@@ -879,11 +879,11 @@
     },
     {
       id: "e1d-04", o: "e1d", type: "mc", marks: 2, diff: 2,
-      stem: "Razeva Co uses a crane owned by its Islamic bank, paying a monthly rental. The bank remains the owner and is responsible for major repairs and insurance. Which contract is this?",
+      stem: "Razeva Co needs a crane for five years. Its Islamic bank buys the crane and Razeva pays the bank a monthly rental for its use. Which contract is this?",
       options: ["Sukuk", "Musharaka", "Ijara", "Murabaha"],
       answer: 2,
-      wrong: { 0: "Sukuk are certificates of asset ownership held by investors.", 1: "Musharaka is a partnership with shared capital.", 3: "In murabaha ownership passes to the buyer." },
-      why: "Ijara is the Islamic lease: the financier owns the asset, earns rentals and bears the responsibilities of ownership.",
+      wrong: { 0: "Sukuk are certificates of asset ownership held by investors.", 1: "Musharaka is a partnership with shared capital.", 3: "In murabaha the bank sells the asset to the client for a deferred price; here Razeva pays rent for its use." },
+      why: "Ijara is the Islamic lease: the financier buys the asset and earns rentals from the client for its use.",
       rev: []
     },
     {
@@ -1151,14 +1151,14 @@
     },
     {
       id: "e1e-12", o: "e1e", type: "num", marks: 2, diff: 2,
-      stem: "Morvexa Co has annual credit sales of $36.5m, all on credit and spread evenly over a 365-day year. It plans to cut its average collection period from 50 days to 40 days. How much cash will this release? Give your answer to the nearest $.",
-      answer: { value: 1000000, dp: 0, unit: "$" },
+      stem: "Morvexa Co's policy is to raise its dividend per share by 5% every year. Last year's dividend was 20 cents a share. It has 40 million shares and expects earnings after tax of $14m this year. How much of this year's earnings will be retained to finance investment? Give your answer in $ million, to one decimal place.",
+      answer: { value: 5.6, dp: 1, unit: "$m" },
       steps: [
-        "Sales per day = $36.5m ÷ 365 = $100,000.",
-        "Receivables at 50 days = $5.0m; at 40 days = $4.0m.",
-        "Cash released = $5.0m - $4.0m = $1,000,000."
+        "Dividend per share = 20 cents x 1.05 = 21 cents.",
+        "Total dividend = 40m x $0.21 = $8.4m.",
+        "Retained earnings = $14m - $8.4m = $5.6m."
       ],
-      why: "Better working capital management is internal finance: lower receivables free cash that would otherwise have to be raised.",
+      why: "With a steadily growing dividend the payout is set first, so retained earnings, the internal finance left for investment, take up every swing in earnings.",
       rev: []
     },
     {
@@ -1319,16 +1319,16 @@
         },
         {
           id: "cr-e1-01-3", type: "write", marks: 4, diff: 2,
-          stem: "Explain why the large discount in Option 1 need not harm Tarnexa's shareholders, and what the directors should weigh in setting the issue price.",
+          stem: "Explain why Tarnexa might raise the equity by a rights issue (Option 1) rather than by a placing of new shares with institutional investors, and the drawbacks of a rights issue for Tarnexa and its shareholders.",
           guide: [
-            { p: "The share price is expected to fall to the TERP, but each right is worth TERP less the issue price, so shareholders who take up or sell their rights keep the same wealth whatever the discount.", m: 1 },
-            { p: "Only shareholders who do nothing lose; the directors should make sure holders understand the offer, or arrange for lapsed rights to be sold for them.", m: 1 },
-            { p: "A deeper discount means more new shares for the same $18m: here 6m shares at $3.00 rather than fewer at a higher price.", m: 1 },
-            { p: "More shares lower earnings per share and dividends per share and raise the total dividend needed to keep the dividend per share unchanged.", m: 1 },
-            { p: "A large discount cuts the risk that the market price falls below the issue price before the offer closes, so the issue succeeds; it may lower the underwriting fee or make underwriting unnecessary.", m: 1 },
-            { p: "A smaller discount issues fewer shares, but raises the risk of failure and the cost of underwriting; the price must still attract the family and pension funds to take up their rights.", m: 1 }
+            { p: "A rights issue respects shareholders' pre-emption rights; a placing would need shareholders to vote to set them aside, which the family, with 30%, is unlikely to support.", m: 1 },
+            { p: "Control: the family keeps its 30% under a rights issue if it takes up its rights, while a placing with institutions would dilute the family and the pension funds, against the family's stated wish.", m: 1 },
+            { p: "A rights issue can be priced at a deep discount ($3.00 against $4.80) because the discount passes to existing holders through the value of their rights; a placing at a discount would pass that value to the new investors.", m: 1 },
+            { p: "Drawback: a rights issue is slower (about two months) and costs more, with underwriting fees and the cost of a full offer document; a placing is usually quicker and cheaper.", m: 1 },
+            { p: "Drawback: shareholders must find cash or sell their rights: the family needs 30% x $18m = $5.4m to keep its stake, and holders who do nothing lose value.", m: 1 },
+            { p: "Drawback: if the share price falls below $3.00 before the offer closes the issue would fail; Tarnexa needs underwriting to be sure of the $18m, which adds to the cost.", m: 1 }
           ],
-          model: "At $3.00 against a market price of $4.80, the rights issue is at a deep discount, but this need not harm shareholders. After the issue the share price is expected to fall to the theoretical ex-rights price of $4.44, and each right is worth the difference between that price and the $3.00 paid. A shareholder who takes up the rights, or sells them, therefore keeps the same wealth whatever discount is chosen. Only a shareholder who does nothing loses, so the directors should explain the offer clearly or arrange for lapsed rights to be sold on the holders' behalf. In setting the price, the directors should weigh the number of shares against the risk of failure. A deeper discount means more new shares for the same $18m, which lowers earnings and dividends per share and raises the total cash needed to maintain the dividend per share. On the other hand, a large discount makes it very unlikely that the market price falls below the issue price before the offer closes, so the issue is sure to succeed and underwriting is cheaper. A price closer to the market would issue fewer shares but would need underwriting at a higher fee.",
+          model: "A rights issue offers the new shares to existing shareholders in proportion to their holdings, so it respects their pre-emption rights. A placing with institutions would need shareholders to vote to set those rights aside, and the founding family, with 30% of the shares, is unlikely to agree. The family has said it does not want its stake diluted: under a rights issue it keeps its 30% by taking up its rights, while a placing would dilute both the family and the pension funds. A rights issue can also be priced at a deep discount, $3.00 against a market price of $4.80, because the discount goes to the existing holders through the value of their rights; a placing at a discount would hand that value to new investors instead. The drawbacks are that a rights issue is slower, at about two months, and dearer than a placing, with underwriting fees and the cost of a full offer. Shareholders must find cash or sell their rights: the family would need 30% x $18m = $5.4m to keep its stake, and any holder who does nothing loses value. Finally, if the share price fell below $3.00 before the offer closed the issue would fail, so Tarnexa needs underwriting to be sure of the $18m.",
           rev: []
         },
         {
@@ -1342,11 +1342,12 @@
             { p: "EPS next year: Option 1 = ($18.5m - $1.8m) x 0.75 ÷ 30m = 41.75 cents; Option 2 = ($18.5m - $3.06m) x 0.75 ÷ 24m = 48.25 cents (about 44.4 cents now).", m: 1 },
             { p: "Debt is cheaper: 7% before tax, 5.25% after tax, against the higher cost of equity, and interest is tax-deductible; Option 2 has lower issue costs than an underwritten rights issue.", m: 1 },
             { p: "Debt does not dilute control: the family's 30% is kept under Option 2, while under Option 1 it is kept only if the family pays to take up its rights.", m: 1 },
+            { p: "Timing: the loan notes could be arranged in about one month, against about two months for the rights issue, so the factory can be started sooner.", m: 1 },
             { p: "Debt must be repaid in ten years and needs security on the new factory; interest is a fixed commitment even in a poor year, while dividends can be cut.", m: 1 },
             { p: "The rights issue leaves room to borrow later and suits a cyclical business, but the expected EPS fall and the cash needed to keep dividends per share on 30m shares weigh against it.", m: 1 },
             { p: "A reasoned conclusion, for example: Option 2 if Tarnexa is confident in the factory's profits, given its EPS gain and the family's wishes; or a rights issue, or a mix, if the board puts more weight on the swings in profit and the sector's gearing.", m: 1 }
           ],
-          model: "Option 2 adds interest of $18m x 7% = $1.26m, so total interest becomes $3.06m. With operating profit expected to rise to $18.5m, interest cover falls from 8.9 times now to 6.0 times, against 10.3 times under Option 1. That is still above the covenant of 4 times, but operating profit could fall only to $12.24m before the covenant was breached, and the sector's profits have swung widely with the price of steel. Gearing at book value would rise from 50% to 80%, well above the sector average of about 60%, while the rights issue would cut it to about 38% ($30m ÷ $78m). Higher gearing raises financial risk, so shareholders may require a higher return, and lenders may set tighter terms on any future borrowing. In favour of debt, it is cheaper: 7% before tax and 5.25% after tax, well below the cost of equity, and an issue of loan notes costs less than an underwritten rights issue. The effect shows in earnings per share: under Option 2 next year's EPS would be ($18.5m - $3.06m) x 0.75 ÷ 24m = 48.25 cents, against 41.75 cents under Option 1, where the earnings are shared over 30m shares; EPS is about 44.4 cents now. Debt also keeps the founding family's 30% stake intact without the family having to find more cash, which matters given its wish not to be diluted. Against that, the loan notes must be repaid in ten years, need security over the new factory and carry interest that must be paid even in a poor year, while dividends can be cut. On balance, if the directors are confident the new factory will deliver the extra $2.5m a year, Option 2 gives higher EPS and respects the family's wishes. If they put more weight on the swings in sector profits and on keeping gearing near the sector average, the rights issue, or a mix of the two, is the safer choice.",
+          model: "Option 2 adds interest of $18m x 7% = $1.26m, so total interest becomes $3.06m. With operating profit expected to rise to $18.5m, interest cover falls from 8.9 times now to 6.0 times, against 10.3 times under Option 1. That is still above the covenant of 4 times, but operating profit could fall only to $12.24m before the covenant was breached, and the sector's profits have swung widely with the price of steel. Gearing at book value would rise from 50% to 80%, well above the sector average of about 60%, while the rights issue would cut it to about 38% ($30m ÷ $78m). Higher gearing raises financial risk, so shareholders may require a higher return, and lenders may set tighter terms on any future borrowing. In favour of debt, it is cheaper: 7% before tax and 5.25% after tax, well below the cost of equity, and an issue of loan notes costs less than an underwritten rights issue. The effect shows in earnings per share: under Option 2 next year's EPS would be ($18.5m - $3.06m) x 0.75 ÷ 24m = 48.25 cents, against 41.75 cents under Option 1, where the earnings are shared over 30m shares; EPS is about 44.4 cents now. Debt also keeps the founding family's 30% stake intact without the family having to find more cash, which matters given its wish not to be diluted. The loan notes could also be arranged in about a month, against two months for the rights issue. Against that, the loan notes must be repaid in ten years, need security over the new factory and carry interest that must be paid even in a poor year, while dividends can be cut. On balance, if the directors are confident the new factory will deliver the extra $2.5m a year, Option 2 gives higher EPS and respects the family's wishes. If they put more weight on the swings in sector profits and on keeping gearing near the sector average, the rights issue, or a mix of the two, is the safer choice.",
           rev: []
         }
       ],
