@@ -36,7 +36,11 @@
         },
         {
           h: "Cutting the penalty",
-          t: "Disclosure reduces it to a minimum: **unprompted** (before HMRC has reason to look) 0%, 20%, 30%; **prompted** 15%, 35%, 50%. A careless penalty may be **suspended** for up to 2 years. Failing to notify uses the same scale."
+          t: "Disclosure reduces it to a minimum: **unprompted** (before HMRC has reason to look) 0%, 20%, 30%; **prompted** 15%, 35%, 50%. A careless penalty may be **suspended** for up to 2 years."
+        },
+        {
+          h: "Failing to notify",
+          t: "A failure to notify chargeability is penalised on the **tax unpaid on 31 January** after the tax year, on the same behaviour scale. If the failure is **not deliberate**, the minimum is **0% unprompted** or **10% prompted** when HMRC is told within **12 months** of that date, and 10% or 20% when later. A **reasonable excuse** means no penalty."
         }
       ],
       visual: {
@@ -73,14 +77,14 @@
         }
       ],
       example: {
-        scenario: "Fennimore Dace files his 2025/26 return online on 30 September 2027 and pays the balancing payment of £9,000, due 31 January 2027, on the same day. Assume HMRC charges every penalty it can.",
+        scenario: "Teodora Ilić files her 2025/26 return online on 31 October 2027 and on the same day pays the balancing payment of £12,000, due 31 January 2027. The tax liability shown in the return is £12,000. Assume HMRC charges every penalty it can.",
         steps: [
-          "Interest: 31 January to 30 September 2027 is 8 months: £9,000 x 8.5% x 8/12 = £510.",
-          "Late payment: unpaid more than 6 months but not 12 months after the due date: 5% + 5% = 10% x £9,000 = £900.",
-          "Late filing: 8 months late: £100 + £10 x 90 days (£900) + 5% of £9,000 (£450, above the £300 minimum) = £1,450.",
-          "Total cost of being late = £510 + £900 + £1,450 = £2,860."
+          "Interest: 31 January to 31 October 2027 is 9 months: £12,000 x 8.5% x 9/12 = £765.",
+          "Late payment: unpaid more than 6 months but not 12 months after the due date: 5% + 5% = 10% x £12,000 = £1,200.",
+          "Late filing: 9 months late: £100 + £10 x 90 days (£900) + 5% of £12,000 (£600, above the £300 minimum) = £1,600.",
+          "Total cost of being late = £765 + £1,200 + £1,600 = £3,565."
         ],
-        answer: "Being eight months late costs Fennimore £2,860 on top of his £9,000 of tax."
+        answer: "Being nine months late costs Teodora £3,565 on top of her £12,000 of tax."
       },
       traps: [
         {
@@ -119,18 +123,18 @@
       answer: { value: 170, dp: 0, unit: "£" },
       steps: ["Period late: 31 January to 30 April 2027 = 3 months.", "Interest = £8,000 x 8.5% x 3/12 = £170."],
       why: "Interest on late tax runs at 8.5% a year from the due date until the tax is paid.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a6a-02", o: "a6a", type: "num", marks: 2, diff: 2,
-      stem: "Lowell Carne pays his 2025/26 balancing payment of £8,000, due on 31 January 2027, on 30 April 2027. What late payment penalty is due? Give your answer to the nearest £.",
-      answer: { value: 400, dp: 0, unit: "£" },
+      stem: "Zainab Okoye's balancing payment of £6,400 for 2025/26 was due on 31 January 2027. She pays it on 15 April 2027. What late payment penalty is due? Give your answer to the nearest £.",
+      answer: { value: 320, dp: 0, unit: "£" },
       steps: [
-        "The tax was unpaid more than 30 days after the due date, but paid within 6 months.",
-        "Penalty = 5% x £8,000 = £400."
+        "The tax was still unpaid 30 days after the due date, but was paid within 6 months of it.",
+        "Penalty = 5% x £6,400 = £320."
       ],
       why: "A balancing payment unpaid 30 days after the due date carries a 5% penalty; further 5% penalties follow at 6 and 12 months.",
-      rev: []
+      rev: ["fact"]
     },
     {
       id: "a6a-03", o: "a6a", type: "mc", marks: 2, diff: 1,
@@ -143,7 +147,7 @@
         3: "The 5% penalty starts at 6 months late."
       },
       why: "A return filed less than 3 months late carries the fixed penalty of £100.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a6a-04", o: "a6a", type: "num", marks: 2, diff: 2,
@@ -156,7 +160,7 @@
         "Total = £100 + £900 + £300 = £1,300."
       ],
       why: "Late filing penalties build up: £100, then daily penalties of up to £900, then 5% of the tax due at 6 months, at least £300.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a6a-05", o: "a6a", type: "mc", marks: 2, diff: 3,
@@ -169,7 +173,7 @@
         3: "This adds £300 to each 5% penalty instead of charging the higher of 5% and £300."
       },
       why: "£100 + £900 (90 days at £10) + 5% x £10,000 at 6 months (£500) + another 5% at 12 months (£500) = £2,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a6a-06", o: "a6a", type: "num", marks: 2, diff: 2,
@@ -181,11 +185,11 @@
         "Penalty = 15% x £6,000 = £900."
       ],
       why: "Error penalties are a percentage of potential lost revenue; for careless errors the range is 15% to 30% once disclosure is prompted.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a6a-07", o: "a6a", type: "mc", marks: 2, diff: 2,
-      stem: "Orla Penhallow deliberately overstated an expense in her return but did not try to hide it. Before HMRC has any reason to look, she tells HMRC in full. The potential lost revenue is £5,000. What is the minimum penalty?",
+      stem: "Orla Kowalczyk deliberately overstated an expense in her return but did not try to hide it. Before HMRC has any reason to look, she tells HMRC in full. The potential lost revenue is £5,000. What is the minimum penalty?",
       options: ["£1,750", "£3,500", "£0", "£1,000"],
       answer: 3,
       wrong: {
@@ -194,7 +198,7 @@
         2: "Only careless errors with unprompted disclosure can fall to nil."
       },
       why: "Deliberate, not concealed, with unprompted disclosure: minimum 20% x £5,000 = £1,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a6a-08", o: "a6a", type: "mc", marks: 2, diff: 2,
@@ -207,7 +211,7 @@
         2: "This is the prompted range for careless errors."
       },
       why: "Deliberate and concealed errors carry up to 100%, reduced by prompted disclosure to no less than 50%.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a6a-09", o: "a6a", type: "match", marks: 2, diff: 2,
@@ -221,7 +225,7 @@
       cols: ["No penalty", "30%", "70%", "100%"],
       answer: [2, 0, 3, 1],
       why: "Reasonable care: no penalty. Careless: up to 30%. Deliberate, not concealed: up to 70%. Deliberate and concealed: up to 100%.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a6a-10", o: "a6a", type: "mr", marks: 2, diff: 2,
@@ -240,11 +244,11 @@
         4: "Disclosure reductions apply to error and failure-to-notify penalties."
       },
       why: "Late payment penalties apply to balancing payments and CGT: 5% at 30 days, then further 5% charges at 6 and 12 months. POAs bear interest only.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a6a-11", o: "a6a", type: "num", marks: 2, diff: 2,
-      stem: "Thomasina Reyes's first payment on account of £5,000 for 2025/26 was due on 31 January 2026. She pays it on 31 May 2026. How much interest is charged? Work in months and give your answer to the nearest £.",
+      stem: "Thomasina Reyes's first payment on account of £5,000 for 2025/26 was due on 31 January 2026. She pays it on 31 May 2026. How much interest is charged? Work in whole months, and round only your final answer to the nearest £.",
       answer: { value: 142, dp: 0, unit: "£" },
       steps: [
         "Period late: 31 January to 31 May 2026 = 4 months.",
@@ -252,11 +256,11 @@
         "No late payment penalty: penalties do not apply to payments on account."
       ],
       why: "Late POAs carry interest from their due date; they never carry a late payment penalty.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a6a-12", o: "a6a", type: "mc", marks: 2, diff: 3,
-      stem: "Hamish Orrell's payments on account for 2025/26 would have been £6,500 each, but he claimed to reduce them to £4,000 each and paid these on time. His final 2025/26 income tax and class 4 NIC, after tax deducted at source, is £12,000; he paid the balancing payment on 31 January 2027. How much interest is charged on the payments on account? Work in months.",
+      stem: "Hamish Oduya's payments on account for 2025/26 would have been £6,500 each, but he claimed to reduce them to £4,000 each and paid these on time. His final 2025/26 income tax and class 4 NIC, after tax deducted at source, is £12,000; he paid the balancing payment on 31 January 2027. How much interest is charged on the payments on account? Work in months.",
       options: ["£255", "£319", "£340", "£170"],
       answer: 0,
       wrong: {
@@ -265,11 +269,11 @@
         3: "This charges interest on the first POA only."
       },
       why: "Correct POA = lower of £6,500 and £12,000 x 50% = £6,000; shortfall £2,000 each. First: £2,000 x 8.5% x 12/12 = £170; second: £2,000 x 8.5% x 6/12 = £85; total £255.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a6a-13", o: "a6a", type: "mc", marks: 2, diff: 1,
-      stem: "Kenwick Co's return for the year ended 31 March 2026 was due on 31 March 2027. It files on 20 May 2027; its two earlier returns were on time. What late filing penalty is charged?",
+      stem: "Velmora Co's return for the year ended 31 March 2026 was due on 31 March 2027. It files on 20 May 2027; its two earlier returns were on time. What late filing penalty is charged?",
       options: ["£100", "£200", "£500", "10% of the unpaid tax"],
       answer: 0,
       wrong: {
@@ -278,11 +282,11 @@
         3: "The 10% penalty applies when the return is more than 18 months after the period ends."
       },
       why: "A company return filed up to 3 months late carries a fixed penalty of £100.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a6a-14", o: "a6a", type: "mc", marks: 2, diff: 2,
-      stem: "Hallam Co's return for the year ended 31 December 2025 was due on 31 December 2026. It files on 31 May 2027; its earlier returns were on time. What late filing penalty is charged?",
+      stem: "Draskin Co's return for the year ended 31 December 2025 was due on 31 December 2026. It files on 31 May 2027; its earlier returns were on time. What late filing penalty is charged?",
       options: ["£100", "£1,000", "10% of the unpaid tax", "£200"],
       answer: 3,
       wrong: {
@@ -291,7 +295,7 @@
         2: "The 10% penalty applies only once the return is more than 18 months after the period ends."
       },
       why: "A company return more than 3 months late, but not persistently late, carries a fixed £200.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a6a-15", o: "a6a", type: "mc", marks: 2, diff: 2,
@@ -304,11 +308,11 @@
         3: "Statement 1 is correct: interest runs from the due date."
       },
       why: "Corporation tax paid late carries interest; the 5% late payment penalties apply to individuals' balancing payments and CGT.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a6a-16", o: "a6a", type: "num", marks: 2, diff: 2,
-      stem: "Kelso Co is not a large company. Its corporation tax of £48,000 for the year ended 31 March 2026 is paid on 1 April 2027. How much late payment interest is charged? Work in months and give your answer to the nearest £.",
+      stem: "Quintaro Co is not a large company. Its corporation tax of £48,000 for the year ended 31 March 2026 is paid on 1 April 2027. How much late payment interest is charged? Work in months and give your answer to the nearest £.",
       answer: { value: 1020, dp: 0, unit: "£" },
       steps: [
         "Due date = 9 months and 1 day after 31 March 2026 = 1 January 2027.",
@@ -316,11 +320,11 @@
         "Interest = £48,000 x 8.5% x 3/12 = £1,020."
       ],
       why: "Interest on a company's late corporation tax runs from the normal due date, 9 months and 1 day after the period ends.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a6a-17", o: "a6a", type: "mc", marks: 2, diff: 2,
-      stem: "Iona Strachan finds a careless error in her return. Before she tells HMRC, she receives a letter saying HMRC is opening a compliance check into that return. She then discloses the error in full. How is her disclosure treated?",
+      stem: "Ayesha Strachan finds a careless error in her return. Before she tells HMRC, she receives a letter saying HMRC is opening a compliance check into that return. She then discloses the error in full. How is her disclosure treated?",
       options: ["Unprompted", "Prompted", "Deliberate", "Not a disclosure"],
       answer: 1,
       wrong: {
@@ -329,7 +333,7 @@
         3: "A full disclosure still counts and reduces the penalty."
       },
       why: "A disclosure is prompted when made after the taxpayer has reason to believe HMRC has found, or is about to find, the error; her minimum is 15%.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a6a-18", o: "a6a", type: "mc", marks: 2, diff: 2,
@@ -347,7 +351,7 @@
         2: "Interest is not a penalty and cannot be suspended."
       },
       why: "Only careless error penalties can be suspended; they are cancelled if the taxpayer meets HMRC's conditions during the suspension.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a6a-19", o: "a6a", type: "num", marks: 2, diff: 2,
@@ -360,7 +364,7 @@
         "Penalty = 10% x £10,000 = £1,000."
       ],
       why: "Late payment penalties on CGT and balancing payments build up: 5% at 30 days, 5% more at 6 months and 5% more at 12 months.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a6a-20", o: "a6a", type: "num", marks: 2, diff: 3,
@@ -372,7 +376,7 @@
         "Interest = £4,000 x 3.5% x 3/12 = £35."
       ],
       why: "HMRC pays repayment interest at 3.5% only from the later of the due date and the date of payment, so paying early earns nothing extra.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a6a-21", o: "a6a", type: "mc", marks: 2, diff: 2,
@@ -385,14 +389,27 @@
         3: "35% is the prompted minimum for deliberate behaviour that is not concealed."
       },
       why: "Failure to notify uses the same behaviour scale as errors. Deliberate and concealed with prompted disclosure: minimum 50% x £8,000 = £4,000.",
-      rev: []
+      rev: ["solve", "fact"]
+    },
+    {
+      id: "a6a-22", o: "a6a", type: "mc", marks: 2, diff: 3,
+      stem: "Hana Novotná started letting a flat in 2025/26 but, through an oversight, did not notify HMRC that she was chargeable; her failure was not deliberate. HMRC wrote to her about the rent in November 2027, and she then told HMRC everything. The potential lost revenue, the tax unpaid on 31 January 2027, is £4,000. What is the minimum penalty for failing to notify?",
+      options: ["£0", "£400", "£600", "£800"],
+      answer: 1,
+      wrong: {
+        0: "A 0% minimum needs an unprompted disclosure; hers came after HMRC wrote to her.",
+        2: "15% is the prompted minimum for a careless error in a return; a failure to notify that is not deliberate has a 10% minimum when HMRC is told within 12 months.",
+        3: "20% applies when HMRC is told more than 12 months after the tax was due."
+      },
+      why: "A failure to notify that is not deliberate, disclosed after HMRC's prompt but within 12 months of the tax falling due (31 January 2027), has a minimum penalty of 10%: £4,000 x 10% = £400.",
+      rev: ["fact"]
     }
   ],
   mtq: [
     {
       id: "mtq-a6-01", area: "a",
       o: ["a6a"],
-      scenario: "Fennimore Dace is self-employed. His 2025/26 return was due online on 31 January 2027, and his balancing payment for 2025/26 of £9,000 was due the same day. He files the return and pays the £9,000 on 30 September 2027. HMRC then opens a compliance check and finds a careless error: Fennimore had claimed a private expense, which leaves further potential lost revenue of £2,400. Assume HMRC charges every penalty it can, and work interest in months.",
+      scenario: "Fennimore Dace is self-employed. His 2025/26 return was due online on 31 January 2027, and his balancing payment for 2025/26 of £9,000 was due the same day. He files the return and pays the £9,000 on 30 September 2027. HMRC then opens a compliance check and finds a careless error: Fennimore had claimed a private expense, which leaves further potential lost revenue of £2,400. The tax liability shown in the return is £9,000, and he had no payments on account to make for 2025/26. Assume HMRC charges every penalty it can, and work interest in months.",
       items: [
         {
           id: "mtq-a6-01-1", type: "num", marks: 2, diff: 2,
@@ -405,7 +422,7 @@
             "Not 12 months late, so no further penalty. Total = £1,450."
           ],
           why: "Filed 8 months late, the return attracts the fixed, daily and 6-month penalties.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-a6-01-2", type: "num", marks: 2, diff: 1,
@@ -413,7 +430,7 @@
           answer: { value: 510, dp: 0, unit: "£" },
           steps: ["31 January to 30 September 2027 = 8 months.", "Interest = £9,000 x 8.5% x 8/12 = £510."],
           why: "Interest runs at 8.5% a year from the due date to the date of payment.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-a6-01-3", type: "mc", marks: 2, diff: 2,
@@ -426,7 +443,7 @@
             3: "The £300 minimum belongs to late filing penalties, not late payment."
           },
           why: "Unpaid at 30 days (5%) and at 6 months (another 5%), paid before 12 months: 10% x £9,000 = £900.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-a6-01-4", type: "mc", marks: 2, diff: 2,
@@ -439,13 +456,13 @@
             3: "This runs from the careless maximum to 100%."
           },
           why: "Careless with prompted disclosure: 15% to 30% of £2,400, so £360 to £720.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-a6-01-5", type: "match", marks: 2, diff: 2,
           stem: "Are the following statements about Fennimore's position true or false?",
           rows: [
-            "Had he paid his payments on account late, they would have carried interest but no late payment penalty.",
+            "Had he had payments on account to make and paid them late, they would have carried interest but no late payment penalty.",
             "The interest on his late balancing payment is reduced because he paid voluntarily.",
             "HMRC may suspend the penalty for his careless error.",
             "His late payment penalty would have been 15% had he paid on 15 March 2028."
@@ -453,10 +470,10 @@
           cols: ["True", "False"],
           answer: [0, 1, 0, 0],
           why: "POAs bear interest only. Interest is never reduced. Careless penalties can be suspended. On 15 March 2028 the tax would be unpaid for over 12 months: 5% + 5% + 5% = 15%.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   cr: []

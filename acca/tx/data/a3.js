@@ -208,7 +208,7 @@
         "Kasimir Brandt, who started self-employment as a photographer in June 2025",
         "Imre Sallow, who first let a house in September 2025 and made a rental profit of £8,000",
         "Ines Garrow, an employee whose only income is a salary taxed in full under PAYE",
-        "Bastian Orme, whose only income is interest on a cash ISA",
+        "Bastian Okoro, whose only income is interest on a cash ISA",
         "Coralie Fenn, who has no income other than a state pension below her personal allowance"
       ],
       answer: [0, 1],
@@ -218,11 +218,11 @@
         4: "Income covered by the personal allowance creates no liability to notify."
       },
       why: "New trading income and new rental profit are not taxed at source, so each person must tell HMRC by 5 October 2026.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3a-02", o: "a3a", type: "mc", marks: 2, diff: 1,
-      stem: "Kasimir Brandt starts trading on 1 August 2025 and has not received a notice to file. By when must he notify HMRC that he is chargeable for 2025/26?",
+      stem: "Thandiwe Mokoena starts trading on 1 August 2025 and has not received a notice to file. By when must she notify HMRC that she is chargeable for 2025/26?",
       options: ["31 October 2025", "5 April 2026", "5 October 2026", "31 January 2027"],
       answer: 2,
       wrong: {
@@ -231,7 +231,7 @@
         3: "31 January 2027 is the online filing date, not the notification date."
       },
       why: "Chargeability must be notified by 5 October following the end of the tax year: 5 October 2026 for 2025/26.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3a-03", o: "a3a", type: "mc", marks: 2, diff: 1,
@@ -249,11 +249,11 @@
         3: "She filed before the paper deadline of 31 October 2026."
       },
       why: "If a paper return is filed by 31 October after the tax year, HMRC will compute the tax on the taxpayer's behalf.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3a-04", o: "a3a", type: "mc", marks: 2, diff: 2,
-      stem: "Talwyn Rees files her 2025/26 return online on 20 November 2026. What is the last date on which she can amend it?",
+      stem: "Priya Raghunathan files her 2025/26 return online on 20 November 2026. What is the last date on which she can amend it?",
       options: ["20 November 2027", "31 January 2027", "20 August 2027", "31 January 2028"],
       answer: 3,
       wrong: {
@@ -262,12 +262,12 @@
         2: "Nine months after filing is HMRC's limit for correcting obvious errors."
       },
       why: "A taxpayer may amend a return within 12 months of the filing date; the online filing date for 2025/26 is 31 January 2027.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3a-05", o: "a3a", type: "mc", marks: 2, diff: 2,
-      stem: "Vesna Kolar files her 2025/26 return online on 20 November 2026. It contains an obvious arithmetical error. By when can HMRC correct it?",
-      options: ["20 August 2027", "31 October 2027", "31 January 2028", "20 November 2027"],
+      stem: "Vesna Kolar files her 2025/26 return online on 14 December 2026. It contains an obvious arithmetical error. By when can HMRC correct it?",
+      options: ["14 September 2027", "31 October 2027", "31 January 2028", "14 December 2027"],
       answer: 0,
       wrong: {
         1: "This is nine months after the filing date, not after the day she filed.",
@@ -275,7 +275,7 @@
         3: "Twelve months after filing is the compliance check limit, not the correction limit."
       },
       why: "HMRC may correct obvious errors and omissions within 9 months of the day the return is actually filed.",
-      rev: []
+      rev: ["fact"]
     },
     {
       id: "a3a-06", o: "a3a", type: "match", marks: 2, diff: 2,
@@ -289,11 +289,11 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "Without a notice, an employee taxed fully under PAYE need not file. A notice must always be answered. Online returns calculate the tax. A partnership files its own return as well.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3a-07", o: "a3a", type: "mc", marks: 2, diff: 3,
-      stem: "Vesna Kolar does not file her return, and HMRC issues a determination of her tax. Consider these two statements. (1) The determination is replaced by her self-assessment when she files the return. (2) She can appeal against the determination to the First-tier Tribunal. Which is correct?",
+      stem: "Aiko Hirano does not file her return, and HMRC issues a determination of her tax. Consider these two statements. (1) The determination is replaced by her self-assessment when she files the return. (2) She can appeal against the determination to the First-tier Tribunal. Which is correct?",
       options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
       answer: 0,
       wrong: {
@@ -302,7 +302,7 @@
         3: "Statement 1 is correct: filing the return displaces the determination."
       },
       why: "A determination is HMRC's estimate when no return has been filed; it cannot be appealed, and the remedy is to file the return.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3a-08", o: "a3a", type: "mc", marks: 2, diff: 1,
@@ -315,7 +315,7 @@
         3: "HMRC checks returns but does not prepare them."
       },
       why: "Self-assessment puts the duty on the taxpayer to report income and gains and work out the tax, even if an agent prepares the return.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3a-09", o: "a3a", type: "mc", marks: 2, diff: 2,
@@ -333,7 +333,7 @@
         3: "A partnership is not a company and does not pay corporation tax."
       },
       why: "The partnership return shows the profit and its division; each partner's own return then includes their share, on which they pay income tax and class 4 NIC.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3a-10", o: "a3a", type: "mc", marks: 2, diff: 2,
@@ -351,7 +351,7 @@
         2: "Savings income is part of the income tax computation."
       },
       why: "VAT is accounted for on separate VAT returns; the self-assessment return covers income tax, class 4 NIC and CGT.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3a-11", o: "a3a", type: "mr", marks: 2, diff: 2,
@@ -364,11 +364,11 @@
         4: "Corporation tax is paid by companies."
       },
       why: "An individual's self-assessment covers income tax and CGT (and class 4 NIC for the self-employed).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3a-12", o: "a3a", type: "mc", marks: 2, diff: 2,
-      stem: "HMRC corrects what it thinks is an obvious error in Talwyn Rees's return. Talwyn believes the original figure was right. What can she do?",
+      stem: "HMRC corrects what it thinks is an obvious error in Saanvi Raman's return. Saanvi believes the original figure was right. What can she do?",
       options: [
         "Nothing: HMRC's corrections are final",
         "Reject the correction, so that it has no effect",
@@ -382,7 +382,7 @@
         3: "No appeal is needed: she can simply reject the correction."
       },
       why: "A correction under the obvious-error power can be rejected by the taxpayer, and it is then void; HMRC would need a compliance check to pursue the point.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3a-13", o: "a3a", type: "mc", marks: 2, diff: 3,
@@ -395,7 +395,7 @@
         3: "There is no 12-month period from the notice."
       },
       why: "The filing date is the later of the normal date (31 January 2027) and 3 months after the notice is issued (10 March 2027).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3a-14", o: "a3a", type: "num", marks: 2, diff: 2,
@@ -408,7 +408,7 @@
         "Payable through self-assessment = £7,486 - £6,486 PAYE = £1,000."
       ],
       why: "The return works out the whole year's income tax and deducts tax already collected at source under PAYE.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3a-15", o: "a3a", type: "mc", marks: 2, diff: 3,
@@ -421,7 +421,7 @@
         3: "Rental profit is not taxed at source, so tax is due on it."
       },
       why: "Taxable income £53,430: £7,540 + £15,730 x 40% (£6,292) = £13,832. Less PAYE £11,432 = £2,400, the rent taxed at 40%.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-01", o: "a3b", type: "mc", marks: 2, diff: 2,
@@ -434,7 +434,7 @@
         3: "5 October is the individuals' notification date."
       },
       why: "A company must notify HMRC within 3 months of the start of its first accounting period, which begins when it starts to trade.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-02", o: "a3b", type: "mc", marks: 2, diff: 1,
@@ -447,7 +447,7 @@
         2: "Nine months after the year end is not a filing date."
       },
       why: "A company's return is due 12 months after the end of its period of account: 31 March 2027.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-03", o: "a3b", type: "mc", marks: 2, diff: 3,
@@ -465,7 +465,7 @@
         3: "The first accounting period is the first 12 months; the period is not split evenly."
       },
       why: "A long period of account splits into the first 12 months and the remainder; both returns are due 12 months after the end of the period of account.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-04", o: "a3b", type: "mr", marks: 2, diff: 1,
@@ -478,7 +478,7 @@
         4: "Payroll records are kept for PAYE, not filed with the CT return."
       },
       why: "The return is filed online with the accounts and the corporation tax computations, both tagged in iXBRL.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-05", o: "a3b", type: "mc", marks: 2, diff: 2,
@@ -491,7 +491,7 @@
         3: "Four years from the end of the period is the limit for an overpayment relief claim, not an amendment."
       },
       why: "A company may amend its return within 12 months of the filing date, here 31 December 2026, so by 31 December 2027.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-06", o: "a3b", type: "mc", marks: 2, diff: 1,
@@ -504,7 +504,7 @@
         3: "Companies must file online."
       },
       why: "iXBRL tags each figure so HMRC's computers can read and analyse the accounts and computations.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-07", o: "a3b", type: "match", marks: 2, diff: 2,
@@ -518,7 +518,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 0],
       why: "Companies self-assess; all must file online; a long period gives two accounting periods and two returns; HMRC's correction power lasts 9 months from filing.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-08", o: "a3b", type: "mc", marks: 2, diff: 3,
@@ -531,11 +531,11 @@
         3: "Nine months after the year end is not a filing date."
       },
       why: "The filing date is the later of 12 months after the period of account (31 March 2026) and 3 months after the notice (1 June 2026).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-09", o: "a3b", type: "mc", marks: 2, diff: 2,
-      stem: "Bellwood Co is a small company with simple accounts. How can it most easily meet the iXBRL requirement?",
+      stem: "Fyndra Co is a small company with simple accounts. How can it most easily meet the iXBRL requirement?",
       options: [
         "By posting printed accounts to HMRC",
         "By using HMRC's free online software, which tags the accounts automatically",
@@ -549,7 +549,7 @@
         3: "No company is exempt from online filing in iXBRL."
       },
       why: "HMRC's own filing software produces iXBRL for simple accounts; others use commercial software or a tagging service.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-10", o: "a3b", type: "mc", marks: 2, diff: 2,
@@ -558,7 +558,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct.", 1: "Statement 1 is also correct.", 3: "Both statements are correct." },
       why: "The 3-month rule tells HMRC that a new company has come within the charge; the 12-month rule catches profits where no return has been asked for.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-11", o: "a3b", type: "mc", marks: 2, diff: 2,
@@ -576,7 +576,7 @@
         2: "Computations are filed with the return in iXBRL."
       },
       why: "Directors file their own self-assessment returns; they are not part of the company's filing.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-12", o: "a3b", type: "mc", marks: 2, diff: 3,
@@ -589,7 +589,7 @@
         2: "No filing date falls on 1 October 2026."
       },
       why: "The second accounting period runs from 1 October to 31 December 2025; like the first, its return is due 12 months after the period of account ends: 31 December 2026.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-13", o: "a3b", type: "match", marks: 2, diff: 1,
@@ -603,11 +603,11 @@
       cols: ["The company", "HMRC"],
       answer: [0, 1, 1, 0],
       why: "The company prepares the return, the liability and the iXBRL accounts; HMRC corrects obvious errors and may open a compliance check.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-14", o: "a3b", type: "mc", marks: 2, diff: 2,
-      stem: "Larkspur Co receives a notice to deliver a corporation tax return for the year ended 31 March 2026. It made a trading loss and owes no tax. What must it do?",
+      stem: "Pelvanto Co receives a notice to deliver a corporation tax return for the year ended 31 March 2026. It made a trading loss and owes no tax. What must it do?",
       options: [
         "Nothing, because no tax is due",
         "File the return by 31 March 2027",
@@ -621,11 +621,11 @@
         3: "The duty to file comes from the notice, not from a check."
       },
       why: "Once a notice to deliver is issued, the company must file by the filing date, 12 months after the period of account, whatever its result.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a3b-15", o: "a3b", type: "mc", marks: 2, diff: 3,
-      stem: "Stellan Co filed its return for the year ended 31 March 2025 on time. In May 2027 it finds that it overpaid corporation tax because of an error in that return. How can it recover the tax?",
+      stem: "Orvantis Co filed its return for the year ended 31 March 2025 on time. In May 2027 it finds that it overpaid corporation tax because of an error in that return. How can it recover the tax?",
       options: [
         "By amending the return, which it may do until 31 March 2028",
         "By appealing to the First-tier Tribunal",
@@ -639,7 +639,7 @@
         3: "Overpayment relief is still available."
       },
       why: "Once the 12-month amendment window has closed, an overpayment relief claim can be made within 4 years of the end of the accounting period.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [
@@ -659,7 +659,7 @@
             3: "5 April 2026 is the end of the tax year."
           },
           why: "A person with new untaxed income and no notice to file must notify by 5 October following the tax year.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-a3-01-2", type: "mc", marks: 2, diff: 2,
@@ -672,7 +672,7 @@
             2: "5 October is the notification date."
           },
           why: "With a notice issued in April, the paper return is due by 31 October 2026, and HMRC will compute the tax if it is filed by then.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-a3-01-3", type: "mc", marks: 2, diff: 2,
@@ -685,7 +685,7 @@
             3: "5 October is an individuals' date."
           },
           why: "A company must notify HMRC within 3 months of the start of its first accounting period: 1 May 2025 plus 3 months.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-a3-01-4", type: "match", marks: 2, diff: 3,
@@ -699,7 +699,7 @@
           cols: ["30 April 2026", "31 July 2026", "30 April 2027", "31 July 2027"],
           answer: [0, 1, 3, 3],
           why: "The 15 months split into 12 months to 30 April 2026 and 3 months to 31 July 2026; both returns are due 12 months after the period of account ends, on 31 July 2027.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-a3-01-5", type: "mc", marks: 2, diff: 2,
@@ -712,10 +712,10 @@
             3: "This is the filing date itself."
           },
           why: "An individual may amend within 12 months of the filing date: 31 January 2027 plus 12 months.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   cr: []

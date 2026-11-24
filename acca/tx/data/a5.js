@@ -202,7 +202,7 @@
   questions: [
     {
       id: "a5a-01", o: "a5a", type: "mc", marks: 2, diff: 1,
-      stem: "Ivo Penrose files his 2025/26 return online on 15 December 2026. What is the last date on which HMRC can give notice of a compliance check into it?",
+      stem: "Ivo Petrović files his 2025/26 return online on 15 December 2026. What is the last date on which HMRC can give notice of a compliance check into it?",
       options: ["31 January 2028", "5 April 2030", "31 January 2027", "15 December 2027"],
       answer: 3,
       wrong: {
@@ -211,20 +211,20 @@
         2: "This is the filing date itself."
       },
       why: "For a return filed by the due date, notice must be given within 12 months of the day it was filed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a5a-02", o: "a5a", type: "mc", marks: 2, diff: 2,
-      stem: "Kester Bloom files his 2025/26 return online on 20 March 2027, after the due date. What is the last date on which HMRC can give notice of a compliance check?",
-      options: ["20 March 2028", "31 January 2028", "30 April 2028", "31 July 2028"],
+      stem: "Kester Bloom files his 2025/26 return online on 5 June 2027, after the due date. What is the last date on which HMRC can give notice of a compliance check?",
+      options: ["5 June 2028", "30 April 2028", "31 July 2028", "31 October 2028"],
       answer: 2,
       wrong: {
         0: "For a late return, the limit runs to the next quarter day after the first anniversary.",
         1: "This quarter day falls before the first anniversary of filing.",
-        3: "31 July 2028 is a later quarter day; 30 April 2028 comes first after the anniversary."
+        3: "31 October 2028 is a later quarter day; 31 July 2028 comes first after the anniversary."
       },
-      why: "For a late return, notice may be given up to the quarter day following the first anniversary of filing: 20 March 2028, then 30 April 2028.",
-      rev: []
+      why: "For a late return, notice may be given up to the quarter day following the first anniversary of filing: 5 June 2028, then 31 July 2028.",
+      rev: ["fact"]
     },
     {
       id: "a5a-03", o: "a5a", type: "mc", marks: 2, diff: 3,
@@ -237,7 +237,7 @@
         2: "31 October 2028 comes first after the anniversary."
       },
       why: "The return was late (due 31 January 2027). First anniversary of filing: 10 August 2028; the next quarter day is 31 October 2028.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a5a-04", o: "a5a", type: "mr", marks: 2, diff: 2,
@@ -256,11 +256,11 @@
         4: "HMRC decides who carries out the check."
       },
       why: "HMRC may open a check at random or on risk, without giving a reason, into all or part of a return.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a5a-05", o: "a5a", type: "mc", marks: 2, diff: 2,
-      stem: "Highmoor Co, a company with no group, files its return for the year ended 31 March 2026 on 30 November 2026, before the filing date. What is the last date on which HMRC can give notice of a compliance check?",
+      stem: "Brevond Co, a company with no group, files its return for the year ended 31 March 2026 on 30 November 2026, before the filing date. What is the last date on which HMRC can give notice of a compliance check?",
       options: ["31 March 2027", "30 November 2027", "31 March 2028", "31 January 2028"],
       answer: 1,
       wrong: {
@@ -269,7 +269,7 @@
         3: "31 January is an individuals' date and is not used here."
       },
       why: "For a single company's return filed on time, notice must be given within 12 months of the day it was filed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a5a-06", o: "a5a", type: "mc", marks: 2, diff: 2,
@@ -287,11 +287,11 @@
         3: "The Supreme Court hears appeals on law from the Court of Appeal, not requests to close checks."
       },
       why: "A taxpayer may apply to the First-tier Tribunal, which can direct HMRC to issue a closure notice unless HMRC has reasonable grounds to continue.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a5a-07", o: "a5a", type: "mc", marks: 2, diff: 2,
-      stem: "HMRC issues Ivo Penrose a closure notice that amends his return and increases his tax. He disagrees. What should he do?",
+      stem: "HMRC issues Bilal Qureshi a closure notice that amends his return and increases his tax. He disagrees. What should he do?",
       options: [
         "Appeal in writing to HMRC within 30 days",
         "Refile the original return and ask HMRC to accept it",
@@ -305,7 +305,7 @@
         3: "Members of Parliament cannot cancel an HMRC notice."
       },
       why: "Amendments in a closure notice can be appealed against in writing within 30 days.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a5a-08", o: "a5a", type: "mc", marks: 2, diff: 2,
@@ -318,11 +318,11 @@
         2: "20 years is for deliberate behaviour."
       },
       why: "Where the loss is due to careless behaviour, the limit is 6 years from the end of the tax year: 5 April 2032.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a5a-09", o: "a5a", type: "mc", marks: 2, diff: 2,
-      stem: "Wexcombe Co deliberately understated its profits for the year ended 31 December 2025. What is the last date for HMRC to make a discovery assessment?",
+      stem: "Calvenor Co deliberately understated its profits for the year ended 31 December 2025. What is the last date for HMRC to make a discovery assessment?",
       options: ["31 December 2031", "31 December 2045", "31 December 2029", "5 April 2046"],
       answer: 1,
       wrong: {
@@ -331,7 +331,7 @@
         3: "A company's limit runs from the end of its accounting period, not a tax year."
       },
       why: "For deliberate behaviour the limit is 20 years from the end of the accounting period.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a5a-10", o: "a5a", type: "match", marks: 2, diff: 3,
@@ -345,7 +345,7 @@
       cols: ["31 January 2028", "5 April 2030", "5 April 2032", "5 April 2046"],
       answer: [1, 3, 0, 2],
       why: "Discovery: 4 years normally, 6 careless, 20 deliberate, from 5 April 2026. A return filed on 31 January 2027 is on time, so the check window is 12 months from that day.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a5a-11", o: "a5a", type: "mc", marks: 2, diff: 2,
@@ -358,11 +358,11 @@
         3: "Statement 1 is correct: checks may be random."
       },
       why: "Checks need no suspicion. After the window, a discovery assessment can recover tax lost through careless or deliberate behaviour or missing information.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a5a-12", o: "a5a", type: "mc", marks: 2, diff: 3,
-      stem: "During a compliance check, HMRC issues Ivo Penrose an information notice. Against which part of it can Ivo NOT appeal?",
+      stem: "During a compliance check, HMRC issues Tomasz Wierzba an information notice. Against which part of it can Tomasz NOT appeal?",
       options: [
         "A request for documents not reasonably required",
         "A request for documents older than the law requires",
@@ -376,7 +376,7 @@
         2: "He may appeal if the information is not reasonably required to check his return."
       },
       why: "A taxpayer may appeal against an information notice, except where it requires statutory records, which he must keep and produce.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a5a-13", o: "a5a", type: "mc", marks: 2, diff: 1,
@@ -389,7 +389,7 @@
         3: "A penalty notice charges a penalty; it does not end a check."
       },
       why: "The closure notice states HMRC's conclusions and any amendment to the return, and ends the check.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a5a-14", o: "a5a", type: "mc", marks: 2, diff: 3,
@@ -407,7 +407,7 @@
         3: "Missing information allows discovery, within 4 years."
       },
       why: "With reasonable care and full disclosure, HMRC had its chance in the check window; a change of view later is not a discovery it can act on.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a5a-15", o: "a5a", type: "mc", marks: 2, diff: 1,
@@ -420,11 +420,11 @@
         3: "This is the amendment deadline for an online return, not the check window."
       },
       why: "The return was filed on time, so HMRC has 12 months from the day it was filed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a5b-01", o: "a5b", type: "mc", marks: 2, diff: 1,
-      stem: "Imelda Royce receives an HMRC decision she disagrees with. Within what period must she appeal?",
+      stem: "Nkechi Eze receives an HMRC decision she disagrees with. Within what period must she appeal?",
       options: ["45 days", "60 days", "30 days", "12 months"],
       answer: 2,
       wrong: {
@@ -433,11 +433,11 @@
         3: "12 months is the amendment window, not the appeal period."
       },
       why: "An appeal must be made in writing to HMRC within 30 days of the decision, stating the grounds.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a5b-02", o: "a5b", type: "mc", marks: 2, diff: 2,
-      stem: "Imelda accepts HMRC's offer of an internal review of a disputed decision. Which statement about the review is correct?",
+      stem: "Sunniva Brekke accepts HMRC's offer of an internal review of a disputed decision. Which statement about the review is correct?",
       options: [
         "It is carried out by the officer who made the decision",
         "It is carried out by the First-tier Tribunal",
@@ -451,11 +451,11 @@
         3: "She may still go to the tribunal after the review."
       },
       why: "An internal review is done by an HMRC officer not previously involved and is normally completed within 45 days.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a5b-03", o: "a5b", type: "mc", marks: 2, diff: 2,
-      stem: "HMRC's internal review upholds the decision Imelda disputes. How long does she have to notify her appeal to the First-tier Tribunal?",
+      stem: "HMRC's internal review upholds the decision Farida Haidari disputes. How long does she have to notify her appeal to the First-tier Tribunal?",
       options: ["14 days", "30 days", "45 days", "12 months"],
       answer: 1,
       wrong: {
@@ -464,11 +464,11 @@
         3: "There is no 12-month period after a review."
       },
       why: "After the review's conclusion, the taxpayer has 30 days to notify the appeal to the tribunal.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a5b-04", o: "a5b", type: "mr", marks: 2, diff: 1,
-      stem: "Kester Bloom has appealed to HMRC against an amendment, and the two sides cannot agree. Which TWO routes are open to him?",
+      stem: "Kwame Asante has appealed to HMRC against an amendment, and the two sides cannot agree. Which TWO routes are open to him?",
       options: [
         "Ask for an internal review by HMRC",
         "Notify his appeal to the First-tier Tribunal",
@@ -483,7 +483,7 @@
         4: "Parliament makes law; it does not decide individual disputes."
       },
       why: "After appealing, a taxpayer may take an internal review or go to the First-tier Tribunal.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a5b-05", o: "a5b", type: "match", marks: 2, diff: 2,
@@ -497,15 +497,15 @@
       cols: ["First-tier Tribunal", "Upper Tribunal", "Court of Appeal", "Supreme Court"],
       answer: [1, 0, 3, 2],
       why: "The First-tier Tribunal hears appeals first; the Upper Tribunal hears appeals on law from it; the Court of Appeal hears appeals from the Upper Tribunal; the Supreme Court is the last step.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a5b-06", o: "a5b", type: "num", marks: 2, diff: 2,
-      stem: "A closure notice increases Gareth Vosper's tax by £20,000. He accepts £8,000 of it, appeals against the rest, and HMRC agrees to postpone the disputed amount. How much of the extra tax must Gareth pay by the normal due date? Give your answer to the nearest £.",
-      answer: { value: 8000, dp: 0, unit: "£" },
-      steps: ["Disputed tax = £20,000 - £8,000 = £12,000, postponed.", "Undisputed tax due on time = £8,000."],
+      stem: "An HMRC amendment increases Noor Haddad's tax by £15,600. She disputes £10,500 of it and appeals, and HMRC agrees to postpone the disputed amount. How much of the extra tax must Noor pay by the normal due date? Give your answer to the nearest £.",
+      answer: { value: 5100, dp: 0, unit: "£" },
+      steps: ["Disputed tax of £10,500 is postponed.", "Undisputed tax due on time = £15,600 - £10,500 = £5,100."],
       why: "Only disputed tax can be postponed; tax the taxpayer accepts is paid by the normal due date.",
-      rev: []
+      rev: ["fact"]
     },
     {
       id: "a5b-07", o: "a5b", type: "mc", marks: 2, diff: 2,
@@ -518,11 +518,11 @@
         3: "Statement 1 is correct."
       },
       why: "The First-tier Tribunal decides the facts; appeal to the Upper Tribunal lies on a point of law.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a5b-08", o: "a5b", type: "mc", marks: 2, diff: 2,
-      stem: "The First-tier Tribunal treats Ardent Co's appeal as a complex case. Where may it be heard instead?",
+      stem: "The First-tier Tribunal treats Lumivar Co's appeal as a complex case. Where may it be heard instead?",
       options: ["The Upper Tribunal", "The Court of Appeal", "An HMRC internal review", "The Supreme Court"],
       answer: 0,
       wrong: {
@@ -531,7 +531,7 @@
         3: "The Supreme Court hears only final appeals."
       },
       why: "A case allocated as complex may be transferred to the Upper Tribunal to be heard there first.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a5b-09", o: "a5b", type: "mc", marks: 2, diff: 1,
@@ -544,7 +544,7 @@
         3: "The Employment Tribunal does not hear tax appeals."
       },
       why: "The Upper Tribunal is a superior court of record: its decisions set precedent for the First-tier Tribunal.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a5b-10", o: "a5b", type: "mc", marks: 2, diff: 2,
@@ -562,11 +562,11 @@
         3: "A taxpayer can notify it within 30 days of a review's conclusion."
       },
       why: "First-tier decisions apply to the case decided; binding precedent comes from the Upper Tribunal and the courts.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a5b-11", o: "a5b", type: "mc", marks: 2, diff: 1,
-      stem: "Imelda Royce receives a penalty notice and wants to appeal. To whom does she first send her appeal?",
+      stem: "Ilinca Dobrescu receives a penalty notice and wants to appeal. To whom does she first send her appeal?",
       options: ["The First-tier Tribunal", "HMRC", "The Upper Tribunal", "HM Treasury"],
       answer: 1,
       wrong: {
@@ -575,7 +575,7 @@
         3: "The Treasury does not handle individual appeals."
       },
       why: "An appeal is first made in writing to HMRC within 30 days of the decision.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a5b-12", o: "a5b", type: "match", marks: 2, diff: 2,
@@ -589,7 +589,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Appeals are made within 30 days, with grounds. A review is optional, and only the disputed tax can be postponed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a5b-13", o: "a5b", type: "mc", marks: 2, diff: 2,
@@ -602,11 +602,11 @@
         2: "A discovery assessment collects tax found to be lost."
       },
       why: "Alternative dispute resolution uses an impartial HMRC facilitator to help both sides settle without a tribunal hearing.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a5b-14", o: "a5b", type: "mc", marks: 2, diff: 3,
-      stem: "Gareth Vosper postpones £12,000 of disputed tax and later loses his appeal. How is the £12,000 treated?",
+      stem: "Lucía Benítez postpones £7,400 of disputed tax and later loses her appeal. How is the £7,400 treated?",
       options: [
         "It becomes due with no interest, as payment was postponed",
         "It is cancelled because it was postponed",
@@ -620,11 +620,11 @@
         2: "Interest runs from the date the tax was first due."
       },
       why: "Postponed tax that turns out to be due carries interest from its original due date.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a5b-15", o: "a5b", type: "mc", marks: 2, diff: 2,
-      stem: "Kester Bloom loses his appeal on a point of law at the Upper Tribunal. Where may he appeal next?",
+      stem: "Joaquín Ibarra loses his appeal on a point of law at the Upper Tribunal. Where may he appeal next?",
       options: ["The First-tier Tribunal", "The Court of Appeal", "HMRC internal review", "The GAAR Advisory Panel"],
       answer: 1,
       wrong: {
@@ -633,7 +633,7 @@
         3: "The Panel gives opinions on GAAR cases; it does not hear appeals."
       },
       why: "Appeals from the Upper Tribunal go to the Court of Appeal, and from there to the Supreme Court.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [
@@ -658,7 +658,7 @@
             3: "There is a time limit: 12 months from filing for an on-time return."
           },
           why: "Her return was filed on time, so HMRC could give notice until 12 months after the day of filing: 18 November 2027.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-a5-01-2", type: "mc", marks: 2, diff: 3,
@@ -671,7 +671,7 @@
             3: "31 July 2028 is a later quarter day; 30 April 2028 comes first after the anniversary."
           },
           why: "For a late return, the window runs to the quarter day after the first anniversary of filing: 30 April 2028.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-a5-01-3", type: "mc", marks: 2, diff: 1,
@@ -689,15 +689,25 @@
             3: "A second check is not the way to dispute a conclusion."
           },
           why: "An amendment in a closure notice is appealed against in writing to HMRC within 30 days, with grounds.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
-          id: "mtq-a5-01-4", type: "num", marks: 2, diff: 2,
-          stem: "Perpetua applies to postpone the disputed tax and HMRC agrees. How much of the £4,200 increase must she pay by its normal due date? Give your answer to the nearest £.",
-          answer: { value: 1200, dp: 0, unit: "£" },
-          steps: ["Disputed and postponed: £3,000.", "Undisputed and payable on time: £4,200 - £3,000 = £1,200."],
-          why: "Only the disputed part of the tax can be postponed; the part she accepts is paid on time.",
-          rev: []
+          id: "mtq-a5-01-4", type: "mc", marks: 2, diff: 2,
+          stem: "Perpetua does not want to pay the disputed £3,000 until her appeal is settled. What must she do?",
+          options: [
+            "Apply to HMRC to postpone payment of the disputed tax",
+            "Nothing: making an appeal postpones all of the extra tax",
+            "Pay the £3,000 to the First-tier Tribunal to hold",
+            "Ask for an internal review, which suspends the whole £4,200"
+          ],
+          answer: 0,
+          wrong: {
+            1: "An appeal does not postpone tax by itself; she must apply, and only the disputed part can be postponed.",
+            2: "The tribunal does not hold tax; tax is paid to HMRC.",
+            3: "A review does not suspend payment, and the £1,200 she accepts is due on time in any case."
+          },
+          why: "A taxpayer who appeals may apply to postpone the disputed tax; the £1,200 she accepts is still paid by its normal due date.",
+          rev: ["fact"]
         },
         {
           id: "mtq-a5-01-5", type: "mr", marks: 2, diff: 2,
@@ -716,10 +726,10 @@
             4: "Postponed tax found due carries interest from its original due date."
           },
           why: "After an appeal, the taxpayer chooses an internal review or the First-tier Tribunal.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["fact"]
     }
   ],
   cr: []

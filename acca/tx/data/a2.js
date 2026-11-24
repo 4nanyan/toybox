@@ -157,14 +157,14 @@
         }
       ],
       example: {
-        scenario: "Taliesin Co pays salaries, charges VAT and makes profits. Its director, Wren Halloway, asks who she deals with for each part of the company's tax.",
+        scenario: "Talvenor Co pays salaries, charges VAT and makes profits. Its director, Wren Halloway, asks who she deals with for each part of the company's tax.",
         steps: [
           "Salaries: the company deducts income tax and NIC under PAYE and pays them to HMRC.",
           "VAT: the company files VAT returns with HMRC and pays over the VAT due.",
           "Profits: the company files a corporation tax return with HMRC, which may check it.",
           "Rates: none of these is set by HMRC; they come from the Finance Act, passed by Parliament on the Treasury's proposals."
         ],
-        answer: "HMRC administers and collects all three taxes; if Taliesin Co disagrees with an HMRC decision it can appeal to an independent tribunal."
+        answer: "HMRC administers and collects all three taxes; if Talvenor Co disagrees with an HMRC decision it can appeal to an independent tribunal."
       },
       traps: [
         {
@@ -254,7 +254,7 @@
         }
       ],
       example: {
-        scenario: "Three clients of a tax firm cut their tax in 2025/26. Juno Park puts £20,000 into a cash ISA. Garnet Co enters a circular series of loans that creates a £400,000 deductible loss with no real loss of money. Tobias Arden leaves £9,000 of cash sales out of his accounts.",
+        scenario: "Three clients of a tax firm cut their tax in 2025/26. Juno Park puts £20,000 into a cash ISA. Garnet Co enters a circular series of loans that creates a £400,000 deductible loss with no real loss of money. Tobias Nwachukwu leaves £9,000 of cash sales out of his accounts.",
         steps: [
           "Juno uses the ISA as Parliament intended: legal tax planning.",
           "Garnet Co's steps are contrived and the loss has no economic substance: legal in form, but abusive avoidance that HMRC can counteract under the GAAR.",
@@ -457,7 +457,7 @@
         }
       ],
       example: {
-        scenario: "Ingrid Solvay's adviser finds that £6,000 of rent was left out of Ingrid's 2024/25 return, already filed. Ingrid tells the adviser not to say anything.",
+        scenario: "Ingrid Haugeland's adviser finds that £6,000 of rent was left out of Ingrid's 2024/25 return, already filed. Ingrid tells the adviser not to say anything.",
         steps: [
           "Explain to Ingrid that the error leads to underpaid tax, interest and a penalty, which is smaller if she discloses before HMRC finds out.",
           "Advise her, in writing, to disclose the rent to HMRC.",
@@ -504,7 +504,7 @@
         3: "A tribunal decides disputes about the law as it stands."
       },
       why: "Budget proposals become law when Parliament passes the Finance Act.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2a-02", o: "a2a", type: "mr", marks: 2, diff: 2,
@@ -523,7 +523,7 @@
         4: "Decisions of the courts are case law, which binds later cases."
       },
       why: "Statements of practice and extra-statutory concessions are published by HMRC to explain or relax the law; they are not law themselves.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2a-03", o: "a2a", type: "mc", marks: 2, diff: 1,
@@ -536,7 +536,7 @@
         3: "Case law is made by the courts, not by ministers."
       },
       why: "Statutory instruments are secondary legislation: law made by a minister using powers an Act delegates, such as the PAYE regulations.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2a-04", o: "a2a", type: "match", marks: 2, diff: 2,
@@ -550,7 +550,7 @@
       cols: ["Primary legislation", "Secondary legislation", "Case law", "HMRC guidance, not law"],
       answer: [2, 0, 1, 3],
       why: "A court's ruling is case law; an Act is primary legislation; regulations made under an Act are secondary legislation; a concession is HMRC guidance.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2a-05", o: "a2a", type: "mc", marks: 2, diff: 2,
@@ -568,7 +568,7 @@
         2: "Guidance gives way to case law whatever the dates."
       },
       why: "Case law interprets statute and binds; HMRC manuals only set out HMRC's view and do not bind the courts.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2a-06", o: "a2a", type: "mc", marks: 2, diff: 2,
@@ -581,7 +581,7 @@
         3: "Statement 1 is correct: that is what a statement of practice is."
       },
       why: "Both are HMRC publications. Only Parliament (or a minister under an Act) can change the law.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2a-07", o: "a2a", type: "mc", marks: 2, diff: 1,
@@ -599,7 +599,7 @@
         3: "This is the tax year 2026/27."
       },
       why: "The tax year 2025/26 runs from 6 April 2025 to 5 April 2026.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2a-08", o: "a2a", type: "mc", marks: 2, diff: 2,
@@ -612,7 +612,7 @@
         3: "FY2025 runs from 1 April 2025 to 31 March 2026, so it covers the last 9 months."
       },
       why: "FY2025 is 1 April 2025 to 31 March 2026, so April to December 2025, 9 months, fall in it; the first 3 months fall in FY2024.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2a-09", o: "a2a", type: "match", marks: 2, diff: 2,
@@ -626,7 +626,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 0],
       why: "Secondary legislation needs a parent Act; the annual Finance Act enacts the Budget; the courts interpret statute. HMRC guidance does not bind the courts.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2a-10", o: "a2a", type: "mr", marks: 2, diff: 1,
@@ -645,7 +645,7 @@
         4: "A manual is HMRC guidance."
       },
       why: "Acts of Parliament, such as the Income Tax Act 2007 and the Taxation of Chargeable Gains Act 1992, are primary legislation.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2a-11", o: "a2a", type: "mc", marks: 2, diff: 2,
@@ -663,7 +663,7 @@
         2: "A Supreme Court decision is case law and binds lower courts."
       },
       why: "HMRC's manuals explain how HMRC applies the law; they are guidance, not law.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2a-12", o: "a2a", type: "mc", marks: 2, diff: 2,
@@ -681,7 +681,7 @@
         3: "The Budget announces proposals; they need a Finance Act to become law."
       },
       why: "Rates of tax are set by statute: Parliament enacts them in a Finance Act.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2a-13", o: "a2a", type: "mc", marks: 2, diff: 1,
@@ -694,7 +694,7 @@
         3: "A binding precedent comes from a court decision."
       },
       why: "Statements of practice set out HMRC's interpretation; they help taxpayers but are not law.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2a-14", o: "a2a", type: "mc", marks: 2, diff: 2,
@@ -712,7 +712,7 @@
         2: "This is FY2024: a financial year is named by the year in which it starts."
       },
       why: "A financial year runs from 1 April to 31 March and takes the name of the year it starts in, so FY2025 ends on 31 March 2026.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2a-15", o: "a2a", type: "mc", marks: 2, diff: 3,
@@ -725,7 +725,7 @@
         3: "Both statements are correct."
       },
       why: "Higher courts' decisions bind as precedent, but Parliament is sovereign and can pass an Act that changes the law a case decided.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2b-01", o: "a2b", type: "mr", marks: 2, diff: 1,
@@ -744,7 +744,7 @@
         4: "Appeals are heard by the independent tribunals."
       },
       why: "HMRC administers and collects taxes, including VAT, and national insurance contributions.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2b-02", o: "a2b", type: "match", marks: 2, diff: 2,
@@ -758,7 +758,7 @@
       cols: ["HM Treasury (the Chancellor)", "Parliament", "HMRC", "The tribunals"],
       answer: [2, 0, 3, 1],
       why: "HMRC checks returns; the Chancellor, head of the Treasury, presents the Budget; Parliament enacts it; the independent tribunals decide unresolved appeals.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2b-03", o: "a2b", type: "mc", marks: 2, diff: 1,
@@ -771,7 +771,7 @@
         3: "HMRC is not a court; disputes go to the independent tribunals."
       },
       why: "HMRC is a non-ministerial department: it is run by its board and officials, while ministers at the Treasury set policy.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2b-04", o: "a2b", type: "mc", marks: 2, diff: 2,
@@ -784,7 +784,7 @@
         3: "Statement 2 is correct: HMRC collects NIC."
       },
       why: "HMRC applies the law and collects tax and NIC; only Parliament can change a rate.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2b-05", o: "a2b", type: "mc", marks: 2, diff: 1,
@@ -802,7 +802,7 @@
         3: "Appeal rules are set by statute and the tribunals' procedure rules."
       },
       why: "The Charter states the standards of behaviour and values HMRC aims to meet, and what it expects from taxpayers in return.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2b-06", o: "a2b", type: "mc", marks: 2, diff: 2,
@@ -820,7 +820,7 @@
         2: "HMRC officers charge penalties for late filing."
       },
       why: "Council tax is collected by local authorities, not by HMRC.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2b-07", o: "a2b", type: "match", marks: 2, diff: 2,
@@ -834,7 +834,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "HMRC collects IHT and checks returns. Rates of tax are set by Parliament, and business rates are collected by local authorities.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2b-08", o: "a2b", type: "mr", marks: 2, diff: 1,
@@ -846,14 +846,14 @@
         3: "Business rates are collected by local authorities."
       },
       why: "HMRC administers the UK's national taxes, including CGT and corporation tax.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2b-09", o: "a2b", type: "mc", marks: 2, diff: 2,
-      stem: "Rosalind Fyfe is employed by Brackley Co and has no other income. How does the income tax on her salary reach HMRC?",
+      stem: "Rosalind Achterberg is employed by Brivault Co and has no other income. How does the income tax on her salary reach HMRC?",
       options: [
         "She pays it herself each 31 January",
-        "Brackley Co deducts it under PAYE and pays it to HMRC",
+        "Brivault Co deducts it under PAYE and pays it to HMRC",
         "HM Treasury collects it from her bank",
         "Her local authority collects it along with her council tax"
       ],
@@ -864,7 +864,7 @@
         3: "Local authorities collect council tax, not income tax."
       },
       why: "Under PAYE the employer deducts income tax and NIC from pay and pays them over to HMRC.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2b-10", o: "a2b", type: "mc", marks: 2, diff: 1,
@@ -873,7 +873,7 @@
       answer: 3,
       wrong: { 0: "HMRC collects VAT.", 1: "HMRC processes tax returns.", 2: "The tribunals hear tax appeals." },
       why: "The Treasury, under the Chancellor, decides tax policy and presents the Budget; HMRC carries the law into effect.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2b-11", o: "a2b", type: "mc", marks: 2, diff: 2,
@@ -891,7 +891,7 @@
         3: "A taxpayer can take an appeal to the independent tribunal; HMRC is not the final judge."
       },
       why: "HMRC officers charge penalties under statute; the taxpayer may then appeal to the tribunal.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2b-12", o: "a2b", type: "mc", marks: 2, diff: 2,
@@ -904,11 +904,11 @@
         3: "The tribunal hears disputes, not collection."
       },
       why: "HMRC is responsible for customs as well as revenue: it collects import VAT and customs duties.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2b-13", o: "a2b", type: "mc", marks: 2, diff: 2,
-      stem: "Taliesin Co disagrees with an HMRC officer's decision to refuse a claim, and the two sides cannot settle the matter. Who decides the dispute?",
+      stem: "Talvenor Co disagrees with an HMRC officer's decision to refuse a claim, and the two sides cannot settle the matter. Who decides the dispute?",
       options: ["A more senior HMRC officer, whose decision is final", "Parliament", "HM Treasury", "An independent tribunal"],
       answer: 3,
       wrong: {
@@ -917,7 +917,7 @@
         2: "The Treasury sets policy and does not decide individual cases."
       },
       why: "A dispute that cannot be settled goes to the independent tribunals, so HMRC is not the judge of its own decisions.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2b-14", o: "a2b", type: "mc", marks: 2, diff: 2,
@@ -930,7 +930,7 @@
         3: "Statement 1 is correct: the Charter sets out both sides."
       },
       why: "The Charter covers both sides of the relationship. HMRC, being non-ministerial, is run by its board, not by a minister.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2b-15", o: "a2b", type: "mr", marks: 2, diff: 2,
@@ -949,7 +949,7 @@
         4: "Business rates are a local tax."
       },
       why: "HMRC officers process returns, correct obvious errors and gather information in compliance checks; policy and rates are set elsewhere.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2c-01", o: "a2c", type: "match", marks: 2, diff: 1,
@@ -963,7 +963,7 @@
       cols: ["Tax evasion", "Legal tax planning"],
       answer: [0, 1, 0, 1],
       why: "Hiding income and inventing expenses deceive HMRC: evasion. Using an ISA or pension relief is using the law as intended.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2c-02", o: "a2c", type: "mc", marks: 2, diff: 1,
@@ -981,7 +981,7 @@
         3: "Timing a disposal is legal planning."
       },
       why: "Evasion is illegal: it reduces tax by deceit, such as hiding income or overstating expenses.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2c-03", o: "a2c", type: "mr", marks: 2, diff: 2,
@@ -1000,7 +1000,7 @@
         4: "Timing a disposal to fall in a later tax year is legal."
       },
       why: "Hiding income and overstating expenses deceive HMRC about the true tax due, which is evasion.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2c-04", o: "a2c", type: "mc", marks: 2, diff: 2,
@@ -1018,7 +1018,7 @@
         3: "How many people use an arrangement is not the test."
       },
       why: "This is the double reasonableness test: abuse is judged by whether the arrangement could reasonably be seen as a reasonable course of action.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2c-05", o: "a2c", type: "mc", marks: 2, diff: 1,
@@ -1031,7 +1031,7 @@
         3: "Statement 2 is correct: evasion is illegal."
       },
       why: "Avoidance works within the law; evasion is deceit and a crime.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2c-06", o: "a2c", type: "mc", marks: 2, diff: 2,
@@ -1049,7 +1049,7 @@
         3: "Late filing penalties are separate rules."
       },
       why: "The GAAR lets HMRC remove the tax advantage from arrangements that are abusive, on a just and reasonable basis.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2c-07", o: "a2c", type: "mc", marks: 2, diff: 2,
@@ -1067,7 +1067,7 @@
         3: "Desmond will report the gain for the year in which it falls."
       },
       why: "Choosing when a genuine sale happens, to use an exemption Parliament gives each year, is acceptable planning.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2c-08", o: "a2c", type: "mc", marks: 2, diff: 3,
@@ -1085,7 +1085,7 @@
         2: "The GAAR removes the advantage; it does not double the tax."
       },
       why: "Where the GAAR applies, HMRC adjusts the tax, for example by denying the artificial loss, after referring the case to the GAAR Advisory Panel.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2c-09", o: "a2c", type: "match", marks: 2, diff: 2,
@@ -1099,7 +1099,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 0, 1],
       why: "The GAAR targets arrangements with a main purpose of tax advantage that fail the reasonableness test; normal use of reliefs passes it. Hiding taxable income is evasion. Avoidance is legal.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2c-10", o: "a2c", type: "mc", marks: 2, diff: 2,
@@ -1112,7 +1112,7 @@
         3: "An outright gift between spouses to use lower rates is a reasonable course of action."
       },
       why: "Transferring income-producing assets outright to a spouse is a long-accepted use of the rules.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2c-11", o: "a2c", type: "mr", marks: 2, diff: 3,
@@ -1131,7 +1131,7 @@
         4: "Allowances on genuine spending are not abusive."
       },
       why: "Contrived steps and losses with no economic substance are the kinds of feature the GAAR points to as indicating abuse.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2c-12", o: "a2c", type: "mc", marks: 2, diff: 2,
@@ -1149,7 +1149,7 @@
         3: "The GAAR deals with abusive avoidance, not with concealment of income."
       },
       why: "Deliberate and concealed errors carry a penalty of up to 100% of the potential lost revenue, plus interest, and evasion can be prosecuted.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2c-13", o: "a2c", type: "mc", marks: 2, diff: 2,
@@ -1162,7 +1162,7 @@
         2: "Parliament makes law; it does not review individual cases."
       },
       why: "HMRC must obtain the opinion of the independent GAAR Advisory Panel before it counteracts under the GAAR.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2c-14", o: "a2c", type: "mc", marks: 2, diff: 1,
@@ -1175,7 +1175,7 @@
         2: "Abuse describes arrangements the GAAR counteracts, not intended use of reliefs."
       },
       why: "Tax mitigation, or tax planning, uses the law as intended and is accepted by HMRC.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2c-15", o: "a2c", type: "mc", marks: 2, diff: 3,
@@ -1188,7 +1188,7 @@
         3: "Statement 1 is correct: abusive avoidance is legal in form."
       },
       why: "The GAAR targets legal but abusive arrangements and counteracts their tax advantage; it does not turn avoidance into a crime.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2d-01", o: "a2d", type: "mc", marks: 2, diff: 1,
@@ -1206,7 +1206,7 @@
         3: "Non-residents are taxed on UK income."
       },
       why: "One country may tax income because it arises there and another because the person lives there; a DTA removes the double charge.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2d-02", o: "a2d", type: "mc", marks: 2, diff: 2,
@@ -1224,7 +1224,7 @@
         3: "Credit is capped at the UK tax on the same income; HMRC does not refund foreign tax."
       },
       why: "A DTA, or unilateral relief where there is no treaty, gives relief for the overseas tax, usually as a credit against the UK tax.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2d-03", o: "a2d", type: "mr", marks: 2, diff: 2,
@@ -1243,7 +1243,7 @@
         4: "A treaty may exempt some income or give credit; it does not exempt all overseas income."
       },
       why: "DTAs allocate taxing rights between the two countries and settle dual residence with tie-breaker tests.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2d-04", o: "a2d", type: "match", marks: 2, diff: 2,
@@ -1257,7 +1257,7 @@
       cols: ["Taxable in the UK", "Not taxable in the UK"],
       answer: [0, 1, 0, 0],
       why: "A UK resident is generally taxed on worldwide income; a non-resident only on UK income, such as rent from UK property. A non-resident's overseas earnings are outside UK tax.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2d-05", o: "a2d", type: "mc", marks: 2, diff: 2,
@@ -1270,7 +1270,7 @@
         3: "This adds the two taxes together."
       },
       why: "Credit relief is the lower of the overseas tax and the UK tax on the same income: £1,000. The other £500 of overseas tax is unrelieved.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2d-06", o: "a2d", type: "mc", marks: 2, diff: 2,
@@ -1283,7 +1283,7 @@
         3: "Statement 1 is correct: that is the exemption approach."
       },
       why: "A treaty may exempt income in one country, or let both tax it with credit given; the second still taxes it in two places.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2d-07", o: "a2d", type: "mc", marks: 2, diff: 1,
@@ -1296,7 +1296,7 @@
         3: "Overpayment relief is a claim to recover tax overpaid through an error in a return."
       },
       why: "Unilateral relief is given by the UK alone, by credit for overseas tax up to the UK tax on the same income.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2d-08", o: "a2d", type: "mc", marks: 2, diff: 2,
@@ -1314,7 +1314,7 @@
         3: "The treaty settles one country of residence; it does not make him resident nowhere."
       },
       why: "Tie-breaker tests, such as where he has a permanent home and his centre of vital interests, give him one residence for the treaty.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2d-09", o: "a2d", type: "mc", marks: 2, diff: 1,
@@ -1327,7 +1327,7 @@
         2: "The Charter is about HMRC's standards with taxpayers."
       },
       why: "The Organisation for Economic Co-operation and Development publishes the model tax convention on which most treaties are based.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2d-10", o: "a2d", type: "mc", marks: 2, diff: 2,
@@ -1345,7 +1345,7 @@
         3: "Treaties decide which country may tax each kind of income."
       },
       why: "UK rates are set by Parliament in the Finance Act; a treaty deals with how two systems interact.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2d-11", o: "a2d", type: "match", marks: 2, diff: 2,
@@ -1359,7 +1359,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 0, 1],
       why: "Residence brings worldwide income into UK tax and source brings UK income of non-residents in; the two bases overlap. Treaties are bilateral agreements between any two countries.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2d-12", o: "a2d", type: "mc", marks: 2, diff: 2,
@@ -1377,7 +1377,7 @@
         3: "Residence is decided by facts and tie-breakers, not by the payment."
       },
       why: "Treaties commonly cap or remove withholding tax on cross-border interest and dividends, leaving the lender's home country to tax it.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2d-13", o: "a2d", type: "mr", marks: 2, diff: 2,
@@ -1396,11 +1396,11 @@
         4: "Charging the higher rate is the result credit relief gives at most, not a relief method."
       },
       why: "Relief is given by exemption in one country, or by credit in the residence country for tax paid at source.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2d-14", o: "a2d", type: "mc", marks: 2, diff: 3,
-      stem: "Credit relief applies to overseas dividends received by Mabyn Tregear, a UK resident. The overseas tax was £600 and the UK tax on the dividends before relief is £2,000. How much UK tax remains payable on the dividends after relief?",
+      stem: "Credit relief applies to overseas dividends received by Leilani Kahale, a UK resident. The overseas tax was £600 and the UK tax on the dividends before relief is £2,000. How much UK tax remains payable on the dividends after relief?",
       options: ["£2,000", "£2,600", "£600", "£1,400"],
       answer: 3,
       wrong: {
@@ -1409,7 +1409,7 @@
         2: "This is the credit itself, not the UK tax left."
       },
       why: "Credit is the lower of £600 and £2,000, so £600; UK tax left = £2,000 - £600 = £1,400. In all she bears £2,000, the UK level.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2d-15", o: "a2d", type: "mc", marks: 2, diff: 2,
@@ -1427,11 +1427,11 @@
         3: "Treaties may reduce withholding tax, which does not detect evasion."
       },
       why: "Information exchange lets HMRC learn of income its residents hold abroad, which deters and detects evasion.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2e-01", o: "a2e", type: "mc", marks: 2, diff: 2,
-      stem: "Ingrid Solvay's tax adviser finds that £6,000 of rent was left out of her 2024/25 return. The adviser has explained the consequences and advised disclosure, but Ingrid refuses to tell HMRC. What should the adviser now do?",
+      stem: "Ingrid Haugeland's tax adviser finds that £6,000 of rent was left out of her 2024/25 return. The adviser has explained the consequences and advised disclosure, but Ingrid refuses to tell HMRC. What should the adviser now do?",
       options: [
         "Write to HMRC at once giving full details of the omitted rent and its amount",
         "Carry on acting and say nothing",
@@ -1445,7 +1445,7 @@
         2: "The return is the taxpayer's; the adviser cannot amend it without authority."
       },
       why: "The adviser must not be party to the error: they cease to act, notify HMRC of that alone, and consider a money laundering report.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2e-02", o: "a2e", type: "mr", marks: 2, diff: 1,
@@ -1458,7 +1458,7 @@
         4: "Speed is a service standard, not a principle."
       },
       why: "The five principles are integrity, objectivity, professional competence and due care, confidentiality and professional behaviour.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2e-03", o: "a2e", type: "mc", marks: 2, diff: 2,
@@ -1476,7 +1476,7 @@
         3: "Sending the file breaches confidentiality."
       },
       why: "Client information is confidential and is disclosed only with the client's permission or under a legal duty.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2e-04", o: "a2e", type: "mc", marks: 2, diff: 2,
@@ -1489,7 +1489,7 @@
         3: "The GAAR counteracts abusive arrangements; it is not an offence."
       },
       why: "Telling a person that a money laundering report has been made, or may be made, is tipping off, a criminal offence.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2e-05", o: "a2e", type: "mc", marks: 2, diff: 2,
@@ -1502,7 +1502,7 @@
         3: "Statement 2 is correct: the adviser cannot keep acting."
       },
       why: "The adviser advises disclosure, ceases to act if the client refuses, and considers a report; they do not give HMRC the details themselves.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2e-06", o: "a2e", type: "match", marks: 2, diff: 2,
@@ -1516,7 +1516,7 @@
       cols: ["Integrity", "Objectivity", "Professional competence and due care", "Confidentiality"],
       answer: [3, 2, 0, 1],
       why: "Gossip breaches confidentiality; work beyond one's skill breaches competence; a known falsehood breaches integrity; letting a fee bias advice breaches objectivity.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2e-07", o: "a2e", type: "mc", marks: 2, diff: 2,
@@ -1534,11 +1534,11 @@
         2: "Waiting while knowing of the error is the same as keeping it."
       },
       why: "An HMRC error in the client's favour is treated like any other error: the client should tell HMRC; if she refuses, the adviser follows the same steps as for undisclosed income.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2e-08", o: "a2e", type: "mc", marks: 2, diff: 2,
-      stem: "Nell and Bram Tarrant, a married couple who are divorcing, both ask Oakhurst & Co to advise them on dividing their assets. What does this raise for Oakhurst & Co?",
+      stem: "Nell and Bram Vermeulen, a married couple who are divorcing, both ask Ambrel & Co to advise them on dividing their assets. What does this raise for Ambrel & Co?",
       options: ["A conflict of interest", "Tipping off", "A failure to notify", "An abusive arrangement"],
       answer: 0,
       wrong: {
@@ -1547,7 +1547,7 @@
         3: "Nothing in the request is a tax arrangement."
       },
       why: "The two clients' interests conflict; the firm must disclose this to both and act only with adequate safeguards and their consent, or act for one only.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2e-09", o: "a2e", type: "match", marks: 2, diff: 2,
@@ -1561,11 +1561,11 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Proceeds of evasion are criminal property, with no lower limit; suspicions go to the MLRO; telling the client is tipping off.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2e-10", o: "a2e", type: "mc", marks: 2, diff: 1,
-      stem: "Before acting for a new client, Peverell & Co should ________. Which words correctly complete this sentence?",
+      stem: "Before acting for a new client, Quentril & Co should ________. Which words correctly complete this sentence?",
       options: [
         "file the client's last return again",
         "verify the client's identity and agree terms in an engagement letter",
@@ -1579,7 +1579,7 @@
         3: "Passwords are never needed and must not be held."
       },
       why: "Client due diligence (checking identity) is required under the money laundering rules, and an engagement letter sets the scope and terms of the work.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2e-11", o: "a2e", type: "mr", marks: 2, diff: 2,
@@ -1598,11 +1598,11 @@
         4: "Leaving it out would mislead HMRC."
       },
       why: "An adviser may advise on legal arrangements and their risks but must not mislead HMRC or help conceal anything.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2e-12", o: "a2e", type: "mc", marks: 2, diff: 2,
-      stem: "Thorne & Co has ceased to act for a client who refused to disclose income. What should its letter to HMRC say?",
+      stem: "Zorvane & Co has ceased to act for a client who refused to disclose income. What should its letter to HMRC say?",
       options: [
         "That the firm no longer acts for the client, with no reasons",
         "The amount of the undisclosed income",
@@ -1616,7 +1616,7 @@
         3: "HMRC should be told the firm no longer acts."
       },
       why: "HMRC is told only that the firm has ceased to act; giving reasons could breach confidentiality or amount to tipping off.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2e-13", o: "a2e", type: "mc", marks: 2, diff: 2,
@@ -1634,7 +1634,7 @@
         3: "Ceasing to act is required if the client refuses."
       },
       why: "Telling HMRC without consent breaches confidentiality; the adviser's legal duty is a money laundering report, not a disclosure to HMRC.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2e-14", o: "a2e", type: "mc", marks: 2, diff: 2,
@@ -1652,7 +1652,7 @@
         3: "A filed return can still be checked and corrected."
       },
       why: "The taxpayer is responsible for his own return, even when an agent prepares it; whether a penalty arises depends on whether he took reasonable care.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a2e-15", o: "a2e", type: "mc", marks: 2, diff: 2,
@@ -1665,7 +1665,7 @@
         3: "Statement 1 is correct: a legal duty to report overrides confidentiality."
       },
       why: "Confidentiality gives way to a legal duty such as money laundering reporting; serving the client never extends to misleading HMRC.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [
@@ -1681,7 +1681,7 @@
           cols: ["Tax evasion", "Acceptable tax planning", "Abusive avoidance (GAAR)"],
           answer: [0, 1, 1, 2],
           why: "Hiding income is evasion; the ISA and an outright gift to a spouse use the law as intended; a contrived scheme creating an artificial loss is the kind of arrangement the GAAR counteracts.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-a2-01-2", type: "mc", marks: 2, diff: 1,
@@ -1699,7 +1699,7 @@
             3: "A filed return can be corrected, and an adviser cannot ignore a known error."
           },
           why: "The first step is to explain the interest and penalties and advise Dorran to disclose; a prompt unprompted disclosure also lowers the penalty.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-a2-01-3", type: "mr", marks: 2, diff: 2,
@@ -1718,7 +1718,7 @@
             4: "A disclaimer does not let her act on returns known to be wrong."
           },
           why: "She cannot keep acting, so she ceases to act (telling HMRC only that) and reports to the MLRO without tipping Dorran off.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-a2-01-4", type: "mc", marks: 2, diff: 2,
@@ -1736,7 +1736,7 @@
             3: "Past use is not the test."
           },
           why: "The GAAR applies a double reasonableness test to arrangements whose main purpose, or one of whose main purposes, is a tax advantage.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-a2-01-5", type: "mc", marks: 2, diff: 2,
@@ -1749,10 +1749,10 @@
             3: "Statement 2 is correct: telling him would be tipping off."
           },
           why: "Confidentiality bars direct disclosure to HMRC, while the money laundering rules require a report and forbid tipping off.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   cr: []
