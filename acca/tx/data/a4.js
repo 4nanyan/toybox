@@ -105,8 +105,12 @@
           t: "Each POA is **50% of the relevant amount** for the previous year: income tax plus class 4 NIC, **less tax deducted at source** (PAYE, for example)."
         },
         {
-          h: "CGT is never on account",
-          t: "Capital gains tax is paid in full with the **balancing payment** on 31 January after the tax year; it is left out of the relevant amount."
+          h: "CGT is not in the POAs",
+          t: "Capital gains tax is left out of the relevant amount. It is normally paid in full with the **balancing payment** on 31 January after the tax year; the exception is a gain on UK residential property (below)."
+        },
+        {
+          h: "UK residential property: 60 days",
+          t: "A UK resident who sells **UK residential property** at a gain with CGT to pay (a let house or a second home, not a home covered in full by private residence relief) must file a **CGT return** and make a **payment on account of the CGT within 60 days of completion**, using the annual exempt amount and an estimate of the basic rate band left. It is set against the year's CGT; any balance is paid on 31 January."
         },
         {
           h: "When no POA is due",
@@ -114,7 +118,7 @@
         },
         {
           h: "The balancing payment",
-          t: "Balancing payment = this year's income tax + class 4 NIC + CGT, less tax deducted at source, less the POAs paid. If negative, HMRC **repays** the difference."
+          t: "Balancing payment = this year's income tax + class 4 NIC + CGT, less tax deducted at source, less the POAs paid (and any CGT already paid within 60 days on a residential property). If negative, HMRC **repays** the difference."
         },
         {
           h: "Claiming to reduce",
@@ -122,7 +126,7 @@
         },
         {
           h: "A late notice",
-          t: "If HMRC issues the notice to file after 31 October following the tax year, the balancing payment is due **3 months after the notice**."
+          t: "If the taxpayer notified chargeability by 5 October but HMRC issues the notice to file after 31 October following the tax year, the balancing payment is due **3 months after the notice**."
         }
       ],
       visual: {
@@ -131,7 +135,7 @@
         steps: [
           { h: "31 January 2026", t: "First POA: 50% of 2024/25 relevant amount" },
           { h: "31 July 2026", t: "Second POA: the same again" },
-          { h: "31 January 2027", t: "Balancing payment, with all CGT" },
+          { h: "31 January 2027", t: "Balancing payment, with the CGT" },
           { h: "Same day", t: "First POA for 2026/27, based on 2025/26" }
         ]
       },
@@ -148,7 +152,7 @@
         { t: "Tax deducted at source", d: "Tax taken before income reaches the taxpayer, such as PAYE on a salary." }
       ],
       example: {
-        scenario: "Freya Holm is self-employed. For 2024/25 her income tax was £12,400 and class 4 NIC £2,100, with no tax deducted at source. For 2025/26 her income tax is £16,800, class 4 NIC £2,300 and CGT £3,400.",
+        scenario: "Freya Holm is self-employed. For 2024/25 her income tax was £12,400 and class 4 NIC £2,100, with no tax deducted at source. For 2025/26 her income tax is £16,800, class 4 NIC £2,300 and CGT £3,400 on a sale of quoted shares.",
         steps: [
           "Relevant amount for 2024/25 = £12,400 + £2,100 = £14,500.",
           "Each 2025/26 POA = £14,500 x 50% = £7,250, due 31 January 2026 and 31 July 2026.",
@@ -159,7 +163,7 @@
         answer: "Freya pays £7,250 twice during 2026, then £8,000 + £9,550 = £17,550 on 31 January 2027."
       },
       traps: [
-        { wrong: "CGT is included in payments on account.", right: "CGT is paid with the balancing payment only." },
+        { wrong: "CGT is included in payments on account.", right: "CGT is left out of the POAs: it is paid with the balancing payment, or within 60 days of completion for UK residential property." },
         {
           wrong: "POAs are based on the current year's liability.",
           right: "They are based on the previous year's relevant amount."
@@ -243,14 +247,14 @@
         }
       ],
       example: {
-        scenario: "Ashgrove Co has taxable total profits of £2,400,000 for the year ended 31 March 2026, receives no dividends, has no related 51% group companies and was large in the previous year too.",
+        scenario: "Varnholt Co has taxable total profits of £2,400,000 for the year ended 31 March 2026, receives no dividends, has no related 51% group companies and was large in the previous year too.",
         steps: [
           "Augmented profits £2,400,000 exceed £1,500,000, and it was large last year, so instalments apply.",
           "Corporation tax = £2,400,000 x 25% = £600,000 (profits above £250,000, so the main rate).",
           "Each instalment = £600,000 x 25% = £150,000.",
           "Due 14 October 2025, 14 January 2026, 14 April 2026 and 14 July 2026."
         ],
-        answer: "Ashgrove Co pays four instalments of £150,000; half of its tax is paid before the year ends."
+        answer: "Varnholt Co pays four instalments of £150,000; half of its tax is paid before the year ends."
       },
       traps: [
         {
@@ -361,7 +365,7 @@
         3: "This is 6 months after the notice; the rule is 3 months."
       },
       why: "The paper filing date is the later of 31 October 2026 and 3 months after the notice (20 November 2026).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a4a-02", o: "a4a", type: "match", marks: 2, diff: 1,
@@ -370,7 +374,7 @@
       cols: ["5 October 2026", "31 October 2026", "31 January 2027", "31 January 2028"],
       answer: [2, 0, 3, 1],
       why: "Notification by 5 October, paper by 31 October, online by 31 January after the tax year; amendments within 12 months of the filing date.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a4a-03", o: "a4a", type: "mc", marks: 2, diff: 2,
@@ -383,7 +387,7 @@
         2: "The 4 years run from the end of the tax year, not from 31 January."
       },
       why: "Overpayment relief must be claimed within 4 years of the end of the tax year: 5 April 2030 for 2025/26.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a4a-04", o: "a4a", type: "mc", marks: 2, diff: 2,
@@ -396,7 +400,7 @@
         3: "The 12 months run from 31 January after the tax year, not 2 years from 5 April."
       },
       why: "A claim against total income must be made within 12 months of 31 January following the tax year of the loss: 31 January 2028.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a4a-05", o: "a4a", type: "mc", marks: 2, diff: 2,
@@ -409,7 +413,7 @@
         3: "4 years is the general rule; BADR has a shorter limit."
       },
       why: "BADR must be claimed within 12 months of 31 January following the tax year of the disposal (2025/26): 31 January 2028.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a4a-06", o: "a4a", type: "mc", marks: 2, diff: 2,
@@ -422,11 +426,11 @@
         3: "This is 3 years, not 4, after the end of the tax year."
       },
       why: "Gift relief falls under the general 4-year rule: within 4 years of the end of 2025/26, so by 5 April 2030.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a4a-07", o: "a4a", type: "mc", marks: 2, diff: 2,
-      stem: "Hawkmoor Co makes a trading loss in its year ended 31 March 2026 and wants to set it against its total profits of that year and carry it back. By when must it claim?",
+      stem: "Delvane Co makes a trading loss in its year ended 31 March 2026 and wants to set it against its total profits of that year and carry it back. By when must it claim?",
       options: ["31 March 2027", "31 March 2030", "1 January 2027", "31 March 2028"],
       answer: 3,
       wrong: {
@@ -435,11 +439,11 @@
         2: "This is the normal payment date."
       },
       why: "A company's claim against total profits, including carry back, is due within 2 years of the end of the loss-making accounting period.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a4a-08", o: "a4a", type: "mc", marks: 2, diff: 1,
-      stem: "Nethercott Co prepares accounts for the year ended 30 September 2025 and received its notice to deliver in October 2025. When is its corporation tax return due?",
+      stem: "Ruvello Co prepares accounts for the year ended 30 September 2025 and received its notice to deliver in October 2025. When is its corporation tax return due?",
       options: ["30 September 2026", "1 July 2026", "31 January 2027", "30 June 2026"],
       answer: 0,
       wrong: {
@@ -448,7 +452,7 @@
         3: "Nine months is not a filing period."
       },
       why: "A company's return is due 12 months after the end of its period of account.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a4a-09", o: "a4a", type: "mc", marks: 2, diff: 3,
@@ -461,7 +465,7 @@
         3: "Statement 1 is correct: the general 4-year rule applies."
       },
       why: "Both claims fall under the 4-year rule, ending on 5 April 2030; 31 January 2028 is the amendment deadline.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a4a-10", o: "a4a", type: "mr", marks: 2, diff: 3,
@@ -480,11 +484,11 @@
         4: "Gift relief runs to 5 April 2030."
       },
       why: "An amendment and a claim against total income both have 12 months from the 31 January 2027 filing date.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a4a-11", o: "a4a", type: "mc", marks: 2, diff: 2,
-      stem: "Kellow Co filed its return for the year ended 31 December 2025 on time. It later finds an error that made it overpay corporation tax. What is the last date for an overpayment relief claim?",
+      stem: "Pindrell Co filed its return for the year ended 31 December 2025 on time. It later finds an error that made it overpay corporation tax. What is the last date for an overpayment relief claim?",
       options: ["31 December 2027", "31 December 2029", "31 December 2026", "31 March 2030"],
       answer: 1,
       wrong: {
@@ -493,7 +497,7 @@
         3: "The 4 years run from the end of the accounting period, not from 31 March."
       },
       why: "A company's overpayment relief claim is due within 4 years of the end of the accounting period.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a4a-12", o: "a4a", type: "match", marks: 2, diff: 2,
@@ -507,7 +511,7 @@
       cols: ["True", "False"],
       answer: [1, 0, 1, 0],
       why: "The paper date is 31 October and the notification date 5 October. Rollover relief takes the general 4-year rule from the later year; a company's loss claim has 2 years.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a4a-13", o: "a4a", type: "mc", marks: 2, diff: 2,
@@ -520,7 +524,7 @@
         2: "12 months from 31 January is for loss relief and BADR."
       },
       why: "The marriage allowance election may be made up to 4 years after the end of the tax year.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a4a-14", o: "a4a", type: "mc", marks: 2, diff: 3,
@@ -538,7 +542,7 @@
         2: "Carrying a loss forward has the general 4-year limit."
       },
       why: "Relief against total income must be claimed within 12 months of 31 January following the tax year: 31 January 2028.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a4a-15", o: "a4a", type: "mc", marks: 2, diff: 1,
@@ -551,18 +555,18 @@
         3: "18 months is too long; it matters only for the tax-geared late filing penalty."
       },
       why: "The CT return is due 12 months after the end of the period of account (or 3 months after a late notice, if later).",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a4b-01", o: "a4b", type: "num", marks: 2, diff: 1,
-      stem: "Bryony Tull is self-employed. Her income tax for 2024/25 was £12,400 and her class 4 NIC £2,100; no tax was deducted at source. What is each of her payments on account for 2025/26? Give your answer to the nearest £.",
-      answer: { value: 7250, dp: 0, unit: "£" },
+      stem: "Bryony Tull is self-employed. Her income tax for 2024/25 was £10,900 and her class 4 NIC £1,700; no tax was deducted at source. What is each of her payments on account for 2025/26? Give your answer to the nearest £.",
+      answer: { value: 6300, dp: 0, unit: "£" },
       steps: [
-        "Relevant amount for 2024/25 = £12,400 + £2,100 = £14,500.",
-        "Each payment on account = £14,500 x 50% = £7,250."
+        "Relevant amount for 2024/25 = £10,900 + £1,700 = £12,600.",
+        "Each payment on account = £12,600 x 50% = £6,300."
       ],
       why: "Each POA is half of the previous year's income tax and class 4 NIC, less tax deducted at source.",
-      rev: []
+      rev: ["fact"]
     },
     {
       id: "a4b-02", o: "a4b", type: "mc", marks: 2, diff: 1,
@@ -580,23 +584,23 @@
         3: "31 October is a filing date, not a payment date."
       },
       why: "POAs are due on 31 January in the tax year and 31 July after it ends.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a4b-03", o: "a4b", type: "num", marks: 2, diff: 2,
-      stem: "Bryony Tull paid two payments on account of £7,250 each for 2025/26. Her 2025/26 income tax is £16,800, class 4 NIC £2,300 and capital gains tax £3,400, with no tax deducted at source. What is her balancing payment for 2025/26? Give your answer to the nearest £.",
-      answer: { value: 8000, dp: 0, unit: "£" },
+      stem: "Haruto Sasaki paid two payments on account of £5,900 each for 2025/26. His 2025/26 income tax is £13,200, class 4 NIC £1,900 and capital gains tax on a sale of quoted shares £2,750, with no tax deducted at source. What is his balancing payment for 2025/26? Give your answer to the nearest £.",
+      answer: { value: 6050, dp: 0, unit: "£" },
       steps: [
-        "Total due for 2025/26 = £16,800 + £2,300 + £3,400 = £22,500.",
-        "Less payments on account = 2 x £7,250 = £14,500.",
-        "Balancing payment = £22,500 - £14,500 = £8,000, due 31 January 2027."
+        "Total due for 2025/26 = £13,200 + £1,900 + £2,750 = £17,850.",
+        "Less payments on account = 2 x £5,900 = £11,800.",
+        "Balancing payment = £17,850 - £11,800 = £6,050, due 31 January 2027."
       ],
-      why: "The balancing payment brings in the rest of the income tax and class 4 NIC and all the CGT.",
-      rev: []
+      why: "The balancing payment brings in the rest of the income tax and class 4 NIC and all the CGT on the shares.",
+      rev: ["fact"]
     },
     {
       id: "a4b-04", o: "a4b", type: "mc", marks: 2, diff: 2,
-      stem: "For 2024/25 Godric Penhale's income tax was £9,800, of which £3,000 was deducted under PAYE. His class 4 NIC was £1,400 and his capital gains tax £2,600. What is each of his payments on account for 2025/26?",
+      stem: "For 2024/25 Godric Halvorsen's income tax was £9,800, of which £3,000 was deducted under PAYE. His class 4 NIC was £1,400 and his capital gains tax £2,600. What is each of his payments on account for 2025/26?",
       options: ["£5,400", "£5,600", "£4,100", "£8,200"],
       answer: 2,
       wrong: {
@@ -605,11 +609,11 @@
         3: "This is the whole relevant amount; each POA is half of it."
       },
       why: "Relevant amount = £9,800 - £3,000 + £1,400 = £8,200; PAYE is only 27% of £11,200, so POAs are due: £8,200 x 50% = £4,100 each.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a4b-05", o: "a4b", type: "mc", marks: 2, diff: 3,
-      stem: "For 2024/25 Marisol Treen's income tax was £20,000, of which £17,000 was deducted under PAYE. She has no class 4 NIC. What is each of her payments on account for 2025/26?",
+      stem: "For 2024/25 Marisol Etxeberria's income tax was £20,000, of which £17,000 was deducted under PAYE. She has no class 4 NIC. What is each of her payments on account for 2025/26?",
       options: ["£1,500", "£10,000", "£0", "£8,500"],
       answer: 2,
       wrong: {
@@ -618,7 +622,7 @@
         3: "This halves the PAYE, not the tax still due."
       },
       why: "PAYE covered £17,000 ÷ £20,000 = 85% of her liability, more than 80%, so no payments on account are required.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a4b-06", o: "a4b", type: "mr", marks: 2, diff: 1,
@@ -637,7 +641,7 @@
         4: "Employer NIC is the employer's cost, collected under PAYE."
       },
       why: "The relevant amount is income tax and class 4 NIC, less tax deducted at source.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a4b-07", o: "a4b", type: "match", marks: 2, diff: 2,
@@ -651,11 +655,11 @@
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
       why: "CGT is paid with the balancing payment on 31 January 2027. POAs follow the previous year; a relevant amount under £1,000 needs none.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a4b-08", o: "a4b", type: "num", marks: 2, diff: 3,
-      stem: "Dunstan Rook paid payments on account of £8,500 each for 2025/26. His 2025/26 income tax is £18,000, class 4 NIC £2,000 and CGT £1,500, with no tax deducted at source. How much must he pay on 31 January 2027 in total? Give your answer to the nearest £.",
+      stem: "Dunstan Rook paid payments on account of £8,500 each for 2025/26. His 2025/26 income tax is £18,000, class 4 NIC £2,000 and CGT £1,500 on a share sale, with no tax deducted at source. How much must he pay on 31 January 2027 in total? Give your answer to the nearest £.",
       answer: { value: 14500, dp: 0, unit: "£" },
       steps: [
         "Balancing payment for 2025/26 = £18,000 + £2,000 + £1,500 - £17,000 = £4,500.",
@@ -663,7 +667,7 @@
         "Total on 31 January 2027 = £4,500 + £10,000 = £14,500."
       ],
       why: "31 January brings both the balancing payment for the year just ended and the first POA for the current year.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a4b-09", o: "a4b", type: "mc", marks: 2, diff: 2,
@@ -676,7 +680,7 @@
         3: "Only the excess over the liability is repaid."
       },
       why: "She paid £13,000 against a liability of £11,000, so £2,000 is repaid.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a4b-10", o: "a4b", type: "mc", marks: 2, diff: 2,
@@ -694,7 +698,7 @@
         3: "An honest estimate that proves wrong is not evasion."
       },
       why: "A claim to reduce is allowed, but if the reduced POAs were too low, interest is charged on the shortfall from the POA due dates.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a4b-11", o: "a4b", type: "num", marks: 2, diff: 2,
@@ -706,11 +710,11 @@
         "First POA = £6,000 x 50% = £3,000, due 31 January 2026."
       ],
       why: "Tax deducted at source is taken off before halving; the 80% and £1,000 tests do not remove the POAs here.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a4b-12", o: "a4b", type: "mc", marks: 2, diff: 3,
-      stem: "HMRC issues Ulric Mabe a notice to file his 2025/26 return on 1 December 2026. When is his balancing payment for 2025/26 due?",
+      stem: "Ulric Szymanski told HMRC of his new source of income by 5 October 2026, as the rules require, and HMRC issues him a notice to file his 2025/26 return on 1 December 2026. When is his balancing payment for 2025/26 due?",
       options: ["31 January 2027", "1 March 2027", "1 December 2026", "31 July 2027"],
       answer: 1,
       wrong: {
@@ -718,8 +722,8 @@
         2: "Payment is not due on the day of the notice.",
         3: "31 July is a POA date."
       },
-      why: "When the notice to file is issued after 31 October following the tax year, the balancing payment is due 3 months after the notice.",
-      rev: []
+      why: "Where the taxpayer notified chargeability by 5 October but the notice to file is issued after 31 October following the tax year, the balancing payment is due 3 months after the notice.",
+      rev: ["solve", "fact"]
     },
     {
       id: "a4b-13", o: "a4b", type: "mc", marks: 2, diff: 2,
@@ -732,7 +736,7 @@
         3: "CGT is never paid on account."
       },
       why: "CGT on a share disposal is paid with the balancing payment, on 31 January following the tax year of the disposal.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a4b-14", o: "a4b", type: "num", marks: 2, diff: 2,
@@ -744,7 +748,7 @@
         "Each POA for 2026/27 = £22,400 x 50% = £11,200."
       ],
       why: "POAs for 2026/27 are half of the 2025/26 income tax and class 4 NIC after tax at source; CGT is excluded.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a4b-15", o: "a4b", type: "mc", marks: 2, diff: 2,
@@ -757,23 +761,41 @@
         3: "Statement 1 is correct: it is one of the two tests."
       },
       why: "The 80% test removes POAs; an honest claim to reduce that proves too low costs interest, not a penalty.",
-      rev: []
+      rev: ["solve", "fact"]
+    },
+    {
+      id: "a4b-16", o: "a4b", type: "mc", marks: 2, diff: 2,
+      stem: "Anouk Visser, a UK resident higher rate taxpayer, sells a house in the UK that she has always let to tenants. Completion is on 14 September 2025, and the sale gives her a chargeable gain with capital gains tax to pay. When must she first pay CGT on this gain?",
+      options: [
+        "Within 60 days of completion, with a CGT return",
+        "On 31 January 2027, with her balancing payment",
+        "In two payments on account, in January and July 2026",
+        "Within 12 months of the date of completion"
+      ],
+      answer: 0,
+      wrong: {
+        1: "That is the date for most gains, such as on shares; a gain on UK residential property needs a payment within 60 days.",
+        2: "CGT is never part of the income tax payments on account due on 31 January and 31 July.",
+        3: "There is no 12-month rule; the limit is 60 days from completion."
+      },
+      why: "A UK resident who disposes of UK residential property with CGT to pay must file a CGT return and pay CGT on account within 60 days of completion; any balance is due on 31 January 2027.",
+      rev: ["fact"]
     },
     {
       id: "a4c-01", o: "a4c", type: "num", marks: 2, diff: 1,
-      stem: "Ashgrove Co has taxable total profits of £2,400,000 for the year ended 31 March 2026. It receives no dividends, has no related 51% group companies and was large in the previous year. What is each quarterly instalment? Give your answer to the nearest £.",
-      answer: { value: 150000, dp: 0, unit: "£" },
+      stem: "Kestavan Co has taxable total profits of £3,200,000 for the year ended 31 March 2026. It receives no dividends, has no related 51% group companies and was large in the previous year. What is each quarterly instalment? Give your answer to the nearest £.",
+      answer: { value: 200000, dp: 0, unit: "£" },
       steps: [
-        "Augmented profits £2,400,000 exceed £1,500,000, so the company is large.",
-        "Corporation tax = £2,400,000 x 25% = £600,000.",
-        "Each instalment = £600,000 x 25% = £150,000."
+        "Augmented profits £3,200,000 exceed £1,500,000, so the company is large.",
+        "Corporation tax = £3,200,000 x 25% = £800,000.",
+        "Each instalment = £800,000 x 25% = £200,000."
       ],
       why: "A large company with a 12-month period pays a quarter of its estimated liability in each of four instalments.",
-      rev: []
+      rev: ["fact"]
     },
     {
       id: "a4c-02", o: "a4c", type: "mc", marks: 2, diff: 2,
-      stem: "Copperfield Co is a large company with a year ended 31 December 2025. When are its quarterly instalments due?",
+      stem: "Zanthe Co is a large company with a year ended 31 December 2025. When are its quarterly instalments due?",
       options: [
         "14 July 2025, 14 October 2025, 14 January 2026, 14 April 2026",
         "14 April 2025, 14 July 2025, 14 October 2025, 14 January 2026",
@@ -787,11 +809,11 @@
         3: "These are the dates for a year ending 31 March 2026."
       },
       why: "Instalments fall on the 14th of months 7, 10, 13 and 16 from the start of the period: July, October, January and April.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a4c-03", o: "a4c", type: "mc", marks: 2, diff: 2,
-      stem: "Brightwater Co has two related 51% group companies at the end of its previous accounting period. What is its profit threshold for quarterly instalments for the year ended 31 March 2026?",
+      stem: "Morvessa Co has two related 51% group companies at the end of its previous accounting period. What is its profit threshold for quarterly instalments for the year ended 31 March 2026?",
       options: ["£1,500,000", "£750,000", "£500,000", "£375,000"],
       answer: 2,
       wrong: {
@@ -800,11 +822,11 @@
         3: "This divides by four; there are three companies in all."
       },
       why: "£1,500,000 ÷ (2 related companies + 1) = £500,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a4c-04", o: "a4c", type: "mc", marks: 2, diff: 3,
-      stem: "Fernhill Co has no related 51% group companies. Its augmented profits were £900,000 for the year ended 31 March 2025 and £3,000,000 for the year ended 31 March 2026. When is its corporation tax for the year ended 31 March 2026 due?",
+      stem: "Talquin Co has no related 51% group companies. Its augmented profits were £900,000 for the year ended 31 March 2025 and £3,000,000 for the year ended 31 March 2026. When is its corporation tax for the year ended 31 March 2026 due?",
       options: ["In four instalments from 14 October 2025", "1 January 2027", "31 March 2027", "1 October 2026"],
       answer: 1,
       wrong: {
@@ -812,12 +834,12 @@
         2: "31 March 2027 is the filing date, not the payment date.",
         3: "This is six months after the year end, not nine months and a day."
       },
-      why: "Fernhill was not large last year and its profits are within £10 million, so it pays 9 months and 1 day after the year end.",
-      rev: []
+      why: "Talquin was not large last year and its profits are within £10 million, so it pays 9 months and 1 day after the year end.",
+      rev: ["solve", "fact"]
     },
     {
       id: "a4c-05", o: "a4c", type: "num", marks: 2, diff: 3,
-      stem: "Larchmont Co, a large company in previous years with no related 51% group companies, prepares accounts for the nine months to 31 December 2025, with taxable total profits of £1,800,000 and no dividends. What is each of its quarterly instalments? Give your answer to the nearest £.",
+      stem: "Elvaro Co, a large company in previous years with no related 51% group companies, prepares accounts for the nine months to 31 December 2025, with taxable total profits of £1,800,000 and no dividends. What is each of its quarterly instalments? Give your answer to the nearest £.",
       answer: { value: 150000, dp: 0, unit: "£" },
       steps: [
         "Threshold = £1,500,000 x 9/12 = £1,125,000; profits exceed it, so the company is large.",
@@ -825,25 +847,25 @@
         "Each instalment = £450,000 x 3/9 = £150,000."
       ],
       why: "For a short period each instalment is 3/n of the liability, n being the months in the period.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a4c-06", o: "a4c", type: "mc", marks: 2, diff: 3,
-      stem: "Larchmont Co is a large company whose accounting period runs from 1 April 2025 to 31 December 2025. When are its quarterly instalments due?",
+      stem: "Ystrel Co is a large company whose accounting period runs from 1 July 2025 to 31 March 2026. When are its quarterly instalments due?",
       options: [
+        "14 January 2026, 14 April 2026, 14 July 2026",
+        "14 January 2026, 14 April 2026, 14 July 2026, 14 October 2026",
         "14 October 2025, 14 January 2026, 14 April 2026",
-        "14 October 2025, 14 January 2026, 14 April 2026, 14 July 2026",
-        "14 July 2025, 14 October 2025, 14 January 2026",
-        "1 October 2026"
+        "1 January 2027"
       ],
       answer: 0,
       wrong: {
-        1: "No instalment falls after the 14th of the 4th month after the period ends (14 April 2026).",
-        2: "The first instalment is in month 7 from the start, October 2025.",
+        1: "No instalment falls after the 14th of the 4th month after the period ends (14 July 2026).",
+        2: "The first instalment is in month 7 from the start of the period, January 2026, not month 4.",
         3: "This is the normal date for a company that is not large."
       },
-      why: "First instalment in month 7 (October 2025), then every 3 months up to the 14th of the 4th month after the period ends (April 2026): three instalments.",
-      rev: []
+      why: "First instalment in month 7 (January 2026), then every 3 months up to the 14th of the 4th month after the period ends (July 2026): three instalments, each 3/9 of the liability.",
+      rev: ["fact"]
     },
     {
       id: "a4c-07", o: "a4c", type: "mr", marks: 2, diff: 2,
@@ -862,7 +884,7 @@
         4: "Directors' own gains are taxed on them, not the company."
       },
       why: "Augmented profits are taxable total profits plus exempt dividends received from companies outside the 51% group.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a4c-08", o: "a4c", type: "match", marks: 2, diff: 3,
@@ -876,11 +898,11 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 1, 0],
       why: "Only profits above £1,500,000 make a company large. In the first year as large, instalments are needed only if profits exceed £10 million.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a4c-09", o: "a4c", type: "num", marks: 2, diff: 2,
-      stem: "Sedgewick Co has two related 51% group companies and was large in the previous year. Its taxable total profits for the year ended 31 March 2026 are £700,000 and it receives no dividends. What is each quarterly instalment? Give your answer to the nearest £.",
+      stem: "Hollovar Co has two related 51% group companies and was large in the previous year. Its taxable total profits for the year ended 31 March 2026 are £700,000 and it receives no dividends. What is each quarterly instalment? Give your answer to the nearest £.",
       answer: { value: 43750, dp: 0, unit: "£" },
       steps: [
         "Threshold = £1,500,000 ÷ 3 = £500,000; profits of £700,000 exceed it, so the company is large.",
@@ -888,11 +910,11 @@
         "Each instalment = £175,000 x 25% = £43,750."
       ],
       why: "Sharing the threshold among related 51% group companies can make a company with moderate profits large.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a4c-10", o: "a4c", type: "mc", marks: 2, diff: 2,
-      stem: "Ormsby Co, large last year, has taxable total profits of £1,900,000 for the year ended 31 March 2026 and receives exempt dividends of £100,000 from companies outside its group. It has no related 51% group companies. What is each quarterly instalment?",
+      stem: "Ulvenna Co, large last year, has taxable total profits of £1,900,000 for the year ended 31 March 2026 and receives exempt dividends of £100,000 from companies outside its group. It has no related 51% group companies. What is each quarterly instalment?",
       options: ["£125,000", "£118,750", "£158,333", "£475,000"],
       answer: 1,
       wrong: {
@@ -901,11 +923,11 @@
         3: "This is the whole liability, not one instalment."
       },
       why: "Tax is on taxable total profits: £1,900,000 x 25% = £475,000; each instalment = £475,000 ÷ 4 = £118,750.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a4c-11", o: "a4c", type: "mc", marks: 2, diff: 2,
-      stem: "Kilnsey Co, a large company, underpays its first quarterly instalment for the year ended 31 March 2026. From when does interest run on the shortfall?",
+      stem: "Marquell Co, a large company, underpays its first quarterly instalment for the year ended 31 March 2026. From when does interest run on the shortfall?",
       options: ["1 January 2027", "31 March 2026", "14 October 2025", "31 March 2027"],
       answer: 2,
       wrong: {
@@ -914,7 +936,7 @@
         3: "This is the filing date."
       },
       why: "Interest on an underpaid instalment runs from that instalment's due date, here 14 October 2025.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a4c-12", o: "a4c", type: "mc", marks: 2, diff: 2,
@@ -927,7 +949,7 @@
         3: "Statement 1 is correct: instalments rest on the current-period estimate."
       },
       why: "Instalments are paid on the estimated current liability; the threshold is divided by the related 51% group companies plus one.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a4c-13", o: "a4c", type: "num", marks: 2, diff: 3,
@@ -939,7 +961,7 @@
         "Each instalment = £400,000 x 3/6 = £200,000, due 14 July 2025 and 14 October 2025."
       ],
       why: "With n = 6 months, each instalment is 3/6 of the liability; the last falls on the 14th of the 4th month after the period ends.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a4c-14", o: "a4c", type: "mc", marks: 2, diff: 3,
@@ -952,7 +974,7 @@
         3: "This counts two related companies; there are none at the end of the previous period."
       },
       why: "Related 51% group companies are counted at the end of the previous accounting period (31 March 2025), when Dovecote had none.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a4c-15", o: "a4c", type: "mc", marks: 2, diff: 1,
@@ -965,7 +987,7 @@
         3: "There is no such payment date; instalments use the 14th of set months."
       },
       why: "The normal due date is 9 months and 1 day after the end of the accounting period.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a4d-01", o: "a4d", type: "mc", marks: 2, diff: 1,
@@ -978,7 +1000,7 @@
         3: "The limit is 31 January, not 5 April."
       },
       why: "A person in business keeps records until 5 years after 31 January following the tax year: 31 January 2032.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a4d-02", o: "a4d", type: "mc", marks: 2, diff: 1,
@@ -991,7 +1013,7 @@
         3: "There is no 5-year rule for him."
       },
       why: "Individuals without business or letting income keep records until 1 year after 31 January following the tax year.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a4d-03", o: "a4d", type: "mc", marks: 2, diff: 1,
@@ -1004,7 +1026,7 @@
         2: "This is 4 years after the period ends."
       },
       why: "A company keeps records for 6 years from the end of the accounting period.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a4d-04", o: "a4d", type: "mc", marks: 2, diff: 1,
@@ -1017,7 +1039,7 @@
         3: "Percentage penalties apply to errors and late payment, not to record keeping."
       },
       why: "The penalty for failing to keep or preserve records is up to £3,000 for each tax year or accounting period.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a4d-05", o: "a4d", type: "match", marks: 2, diff: 2,
@@ -1031,7 +1053,7 @@
       cols: ["31 January 2028", "31 January 2031", "31 January 2032", "31 March 2032"],
       answer: [2, 0, 3, 1],
       why: "Letting or business: 5 years after 31 January following (2032 for 2025/26, 2031 for 2024/25). Others: 1 year after. Companies: 6 years from the period's end.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a4d-06", o: "a4d", type: "mr", marks: 2, diff: 1,
@@ -1050,11 +1072,11 @@
         4: "Personal items are not business records."
       },
       why: "Records must show all business receipts and expenses, with the supporting documents.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a4d-07", o: "a4d", type: "mc", marks: 2, diff: 3,
-      stem: "Rhiannon Dee is an employee with no business or letting income. For 2024/25 her record-keeping period ends on 31 January 2027, but HMRC opened a compliance check into her 2024/25 return in November 2026 and has not closed it. What should she do with the 2024/25 records?",
+      stem: "Rhiannon Oyelaran is an employee with no business or letting income. For 2024/25 her record-keeping period ends on 31 January 2027, but HMRC opened a compliance check into her 2024/25 return in November 2026 and has not closed it. What should she do with the 2024/25 records?",
       options: [
         "Destroy them on 31 January 2027",
         "Keep them until 31 January 2031",
@@ -1068,7 +1090,7 @@
         2: "Records are kept by the taxpayer; HMRC asks for what it needs."
       },
       why: "When a compliance check is still open at the end of the normal period, records must be kept until it is completed.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a4d-08", o: "a4d", type: "mc", marks: 2, diff: 2,
@@ -1081,7 +1103,7 @@
         3: "Statement 2 is correct: electronic records are acceptable."
       },
       why: "Records are not filed with the return; they may be kept in paper or electronic form.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a4d-09", o: "a4d", type: "mc", marks: 2, diff: 1,
@@ -1099,7 +1121,7 @@
         2: "Finance costs on the let property affect the tax."
       },
       why: "Private spending has nothing to do with the letting business; the others support figures in the return.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a4d-10", o: "a4d", type: "mc", marks: 2, diff: 2,
@@ -1112,7 +1134,7 @@
         3: "This is 5 years from 31 January 2025, the wrong 31 January."
       },
       why: "For 2024/25 the filing date is 31 January 2026; a person in business keeps records until 5 years after it: 31 January 2031.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a4d-11", o: "a4d", type: "mc", marks: 2, diff: 1,
@@ -1125,7 +1147,7 @@
         3: "Seven years is not the statutory period."
       },
       why: "Companies keep records for 6 years from the end of the accounting period.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a4d-12", o: "a4d", type: "match", marks: 2, diff: 2,
@@ -1139,7 +1161,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 0],
       why: "Businesses: 5 years after 31 January following; others: 1 year; companies: 6 years (not 4). The penalty is up to £3,000 per year.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a4d-13", o: "a4d", type: "mc", marks: 2, diff: 2,
@@ -1152,7 +1174,7 @@
         3: "31 March dates are for companies with a March year end."
       },
       why: "Anyone with property income keeps the year's records until 5 years after 31 January following the tax year.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a4d-14", o: "a4d", type: "num", marks: 2, diff: 2,
@@ -1160,7 +1182,7 @@
       answer: { value: 6000, dp: 0, unit: "£" },
       steps: ["The penalty is up to £3,000 for each tax year.", "Two tax years: 2 x £3,000 = £6,000."],
       why: "The record-keeping penalty applies separately to each tax year (or accounting period) for which records were not kept.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [
@@ -1175,7 +1197,7 @@
           ["Corvina: income tax", "£18,600", "£22,100"],
           ["Corvina: class 4 NIC", "£2,400", "£2,700"],
           ["Corvina: PAYE deducted", "£1,000", "£1,200"],
-          ["Corvina: capital gains tax", "Nil", "£3,600"],
+          ["Corvina: capital gains tax (quoted shares)", "Nil", "£3,600"],
           ["Tidewell Co: taxable total profits, year to 31 December 2025", "", "£2,000,000"]
         ]
       },
@@ -1189,32 +1211,32 @@
             "PAYE is under 5% of £21,000, so POAs are due: £20,000 x 50% = £10,000."
           ],
           why: "Each POA is half of the previous year's income tax and class 4 NIC, less tax deducted at source.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-a4-01-2", type: "num", marks: 2, diff: 2,
-          stem: "Assuming Corvina paid payments on account of £10,000 each for 2025/26, what is her balancing payment for 2025/26? Give your answer to the nearest £.",
-          answer: { value: 7200, dp: 0, unit: "£" },
+          stem: "Corvina claimed to reduce her payments on account for 2025/26 and paid £9,000 on each due date. What is her balancing payment for 2025/26? Give your answer to the nearest £.",
+          answer: { value: 9200, dp: 0, unit: "£" },
           steps: [
             "Income tax and class 4 NIC less PAYE = £22,100 + £2,700 - £1,200 = £23,600.",
             "Add CGT £3,600 = £27,200.",
-            "Less POAs £20,000 = £7,200, due 31 January 2027."
+            "Less payments on account paid 2 x £9,000 = £18,000: balancing payment £9,200, due 31 January 2027."
           ],
-          why: "The balancing payment settles the rest of the income tax and class 4 NIC, and all the CGT.",
-          rev: []
+          why: "The balancing payment settles the rest of the income tax and class 4 NIC, and all the CGT on the shares, after deducting what was actually paid on account.",
+          rev: ["fact"]
         },
         {
-          id: "mtq-a4-01-3", type: "mc", marks: 2, diff: 3,
-          stem: "Assuming the balancing payment for 2025/26 is £7,200, how much must Corvina pay in total on 31 January 2027?",
-          options: ["£7,200", "£20,800", "£17,200", "£19,000"],
-          answer: 3,
+          id: "mtq-a4-01-3", type: "mc", marks: 2, diff: 2,
+          stem: "What is Corvina's first payment on account for 2026/27, due on 31 January 2027?",
+          options: ["£12,400", "£11,800", "£13,600", "£10,000"],
+          answer: 1,
           wrong: {
-            0: "This leaves out the first POA for 2026/27.",
-            1: "This includes CGT in the 2026/27 POA.",
-            2: "This uses the 2025/26 POA of £10,000 instead of one based on 2025/26."
+            0: "This leaves out the PAYE deducted, which reduces the relevant amount.",
+            2: "This includes the CGT, which is never paid on account.",
+            3: "This repeats the 2025/26 POA; the 2026/27 POAs are based on the 2025/26 figures."
           },
-          why: "First POA for 2026/27 = £23,600 x 50% = £11,800; total = £7,200 + £11,800 = £19,000.",
-          rev: []
+          why: "Relevant amount for 2025/26 = £22,100 + £2,700 - £1,200 = £23,600; PAYE is far below 80% of the liability, so each 2026/27 POA is £23,600 x 50% = £11,800.",
+          rev: ["fact"]
         },
         {
           id: "mtq-a4-01-4", type: "num", marks: 2, diff: 1,
@@ -1226,7 +1248,7 @@
             "Each instalment = £500,000 x 25% = £125,000."
           ],
           why: "A large company with a 12-month period pays four equal instalments of its estimated liability.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-a4-01-5", type: "mc", marks: 2, diff: 2,
@@ -1239,10 +1261,10 @@
             3: "This is the filing date."
           },
           why: "Instalments fall in months 7, 10, 13 and 16 from 1 January 2025: the last is 14 April 2026.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["fact"]
     }
   ],
   cr: []

@@ -216,11 +216,11 @@
         4: "VAT on spending raises revenue; it does not reward saving or investment."
       },
       why: "Relief on pension contributions and tax-free ISA income reward people for saving, so the tax system is steering behaviour.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1a-02", o: "a1a", type: "num", marks: 2, diff: 2,
-      stem: "Petra Lund has employment income of £30,000 in 2025/26 and no other income. What is her average rate of income tax, measured against her total income of £30,000? Give your answer as a percentage to two decimal places.",
+      stem: "Petra Adeyinka has employment income of £30,000 in 2025/26 and no other income. What is her average rate of income tax, measured against her total income of £30,000? Give your answer as a percentage to two decimal places.",
       answer: { value: 11.62, dp: 2, unit: "%" },
       steps: [
         "Taxable income = £30,000 - £12,570 = £17,430.",
@@ -228,11 +228,11 @@
         "Average rate = £3,486 ÷ £30,000 x 100 = 11.62%."
       ],
       why: "The average rate is total tax divided by total income. It is below the 20% marginal rate because the first £12,570 is covered by the personal allowance.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1a-03", o: "a1a", type: "mc", marks: 2, diff: 2,
-      stem: "Arlo Fenwick has employment income of £110,000 in 2025/26 and no other income. He is offered a bonus of £1,000. By how much will his income tax rise if he takes the bonus?",
+      stem: "Arlo Morimoto has employment income of £110,000 in 2025/26 and no other income. He is offered a bonus of £1,000. By how much will his income tax rise if he takes the bonus?",
       options: ["£400", "£450", "£600", "£200"],
       answer: 2,
       wrong: {
@@ -241,7 +241,7 @@
         3: "This taxes only the £500 of allowance lost, not the bonus itself."
       },
       why: "The bonus is taxed at 40% (£400) and cuts his personal allowance by £1,000 ÷ 2 = £500, which is then taxed at 40% (£200): £600, an effective marginal rate of 60%.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1a-04", o: "a1a", type: "mc", marks: 2, diff: 1,
@@ -254,7 +254,7 @@
         2: "Ad valorem describes a tax charged as a percentage of value, such as VAT, not how its share of income moves."
       },
       why: "A progressive tax, such as UK income tax with its rising bands, takes a larger share of a larger income.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1a-05", o: "a1a", type: "num", marks: 2, diff: 2,
@@ -266,7 +266,7 @@
         "Share of income = £2,000 ÷ £25,000 x 100 = 8%."
       ],
       why: "VAT is one-sixth of a standard-rated VAT-inclusive price. Someone who spends a large share of a low income pays a larger share of income in VAT, which is why VAT is regressive against income.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1a-06", o: "a1a", type: "match", marks: 2, diff: 2,
@@ -285,7 +285,7 @@
       ],
       answer: [0, 1, 2, 3],
       why: "Emission-based car benefits push towards cleaner cars; a top rate takes more from the highest incomes; charity relief rewards giving; the annual investment allowance rewards investment in plant.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1a-07", o: "a1a", type: "mc", marks: 2, diff: 2,
@@ -298,11 +298,11 @@
         3: "Statement 1 is correct: income below the allowance and in lower bands pulls the average below the marginal rate."
       },
       why: "With rising bands, the next £1 is taxed at the top rate reached while the average includes income taxed at lower rates. A flat-rate spending tax takes a smaller share of a higher income.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1a-08", o: "a1a", type: "num", marks: 2, diff: 2,
-      stem: "Gideon Ashby has employment income of £70,000 in 2025/26 and no other income. His income rises to £80,000 in 2026/27, with the same rates and allowances. By how much does his income tax rise? Give your answer to the nearest £.",
+      stem: "Gideon Mwangi has employment income of £70,000 in 2025/26 and no other income. His income rises to £80,000 in 2026/27, with the same rates and allowances. By how much does his income tax rise? Give your answer to the nearest £.",
       answer: { value: 4000, dp: 0, unit: "£" },
       steps: [
         "Both incomes are above the basic rate band and below £100,000, so the extra £10,000 falls wholly in the higher rate band.",
@@ -310,7 +310,7 @@
         "Check: tax on £70,000 = £15,432; on £80,000: taxable £67,430 = £7,540 + £29,730 x 40% (£11,892) = £19,432; rise £4,000."
       ],
       why: "A rise in income is taxed at the marginal rate. Gideon's whole rise falls in the 40% band, and his personal allowance is untouched below £100,000.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1a-09", o: "a1a", type: "mc", marks: 2, diff: 1,
@@ -323,7 +323,7 @@
         3: "Pension relief encourages saving for retirement."
       },
       why: "High duties raise the price of tobacco to discourage smoking, while still raising revenue.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1a-10", o: "a1a", type: "mc", marks: 2, diff: 3,
@@ -336,7 +336,7 @@
         3: "This reduces the allowance by £1 for every £4 over £100,000; the rule is £1 for every £2."
       },
       why: "Her income is £20,000 over the £100,000 limit, so the allowance falls by £20,000 ÷ 2 = £10,000, leaving £12,570 - £10,000 = £2,570.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1a-11", o: "a1a", type: "match", marks: 2, diff: 2,
@@ -350,7 +350,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 0],
       why: "Lower tax leaves more to spend (fiscal policy); the allowance shelters low incomes; reliefs cost revenue to reward chosen behaviour; low car benefit rates for clean cars serve the environment.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1a-12", o: "a1a", type: "mc", marks: 2, diff: 2,
@@ -363,7 +363,7 @@
         3: "This averages the two band rates instead of weighting by the income in each band."
       },
       why: "Tax = £37,700 x 20% + £20,000 x 40% = £7,540 + £8,000 = £15,540. Average = £15,540 ÷ £57,700 = 26.93%. Her next £1 is taxed at 40%.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1a-13", o: "a1a", type: "mr", marks: 2, diff: 2,
@@ -382,7 +382,7 @@
         4: "Online filing is administration, not rate structure."
       },
       why: "A 0% allowance and rising band rates make the average rate rise as income rises, which is what makes a tax progressive.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1a-14", o: "a1a", type: "mc", marks: 2, diff: 2,
@@ -400,11 +400,11 @@
         3: "Emission-based percentages steer employers and employees towards cleaner cars."
       },
       why: "Rounding to the nearest pound is a working convention. The other three reward a chosen behaviour.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1a-15", o: "a1a", type: "num", marks: 2, diff: 3,
-      stem: "Lorcan Webb has employment income of £105,000 in 2025/26 and no other income. What is his income tax liability for 2025/26? Give your answer to the nearest £.",
+      stem: "Lorcan Ferreira has employment income of £105,000 in 2025/26 and no other income. What is his income tax liability for 2025/26? Give your answer to the nearest £.",
       answer: { value: 30432, dp: 0, unit: "£" },
       steps: [
         "Adjusted net income £105,000 is £5,000 over £100,000, so the allowance falls by £2,500 to £10,070.",
@@ -414,7 +414,7 @@
         "Income tax = £7,540 + £22,892 = £30,432."
       ],
       why: "Above £100,000 the personal allowance is cut by £1 for each £2 of income; the larger taxable income is then taxed through the bands.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1b-01", o: "a1b", type: "mr", marks: 2, diff: 1,
@@ -426,7 +426,7 @@
         1: "Excise duty is built into the price of the goods and borne by the buyer: an indirect tax."
       },
       why: "Inheritance tax and corporation tax are charged on, and borne by, the person whose wealth or profits they measure, so both are direct taxes.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1b-02", o: "a1b", type: "match", marks: 2, diff: 1,
@@ -435,7 +435,7 @@
       cols: ["Capital tax", "Revenue tax"],
       answer: [0, 1, 0, 1],
       why: "Capital taxes fall on gains and transfers of wealth (CGT and IHT). Taxes on income, profits and supplies, such as NIC and VAT, are revenue taxes.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1b-03", o: "a1b", type: "mc", marks: 2, diff: 1,
@@ -448,7 +448,7 @@
         3: "VAT is charged on supplies; it is not a tax on the gain."
       },
       why: "A company's chargeable gains form part of its taxable total profits and are charged to corporation tax.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1b-04", o: "a1b", type: "mc", marks: 2, diff: 1,
@@ -461,7 +461,7 @@
         3: "Proportional describes a rate structure, not who bears the tax."
       },
       why: "An indirect tax is collected by the seller and passed on in the price, so the consumer bears it, not the business that pays it over.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1b-05", o: "a1b", type: "mr", marks: 2, diff: 2,
@@ -480,7 +480,7 @@
         4: "VAT is charged on supplies by registered businesses, not on profit; Oswin is not registered."
       },
       why: "A sole trader's trading profit is part of his income, charged to income tax, and is also the base for class 4 NIC.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1b-06", o: "a1b", type: "mc", marks: 2, diff: 2,
@@ -493,7 +493,7 @@
         3: "Statement 2 is correct: a gift is a disposal, valued at market value."
       },
       why: "Companies pay corporation tax on their chargeable gains. A gift by an individual is a disposal for CGT at market value, even though no money is received.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1b-07", o: "a1b", type: "mc", marks: 2, diff: 1,
@@ -506,28 +506,28 @@
         2: "Corporation tax is charged on companies' profits."
       },
       why: "Inheritance tax is a capital tax, charged on transfers of wealth on death and on some lifetime gifts.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1b-08", o: "a1b", type: "match", marks: 2, diff: 2,
-      stem: "For each tax, choose who it is charged on, as TX-UK teaches it.",
+      stem: "For each tax, choose which taxpayers must pay it, or account for it to HMRC, as TX-UK teaches it.",
       rows: ["Income tax", "Corporation tax", "Capital gains tax", "Value added tax"],
       cols: ["Individuals", "Companies", "Both individuals and companies"],
       answer: [0, 1, 0, 2],
       why: "Individuals pay income tax and CGT; companies pay corporation tax on their income and gains; any registered business, whether a sole trader or a company, accounts for VAT.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1b-09", o: "a1b", type: "num", marks: 2, diff: 1,
-      stem: "Vardo Co, a VAT-registered retailer, sells a standard-rated coffee machine to a member of the public for £540, including VAT at 20%. How much VAT does the price include? Give your answer to the nearest £.",
+      stem: "Quelvin Co, a VAT-registered retailer, sells a standard-rated coffee machine to a member of the public for £540, including VAT at 20%. How much VAT does the price include? Give your answer to the nearest £.",
       answer: { value: 90, dp: 0, unit: "£" },
       steps: [
         "VAT in a VAT-inclusive standard-rated price = 20/120 = 1/6.",
         "VAT = £540 x 1/6 = £90.",
-        "Vardo pays the £90 to HMRC; the customer, as final consumer, bears it."
+        "Quelvin pays the £90 to HMRC; the customer, as final consumer, bears it."
       ],
       why: "An indirect tax is built into the price: the VAT fraction of a standard-rated inclusive price is 1/6, not 20%.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1b-10", o: "a1b", type: "mc", marks: 2, diff: 2,
@@ -540,11 +540,11 @@
         2: "This treats £12,000 as a VAT-inclusive price and removes one-sixth."
       },
       why: "A registered business making taxable supplies reclaims input VAT, so VAT is not its cost: the machine costs £12,000. The final consumer bears VAT.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1b-11", o: "a1b", type: "mc", marks: 2, diff: 2,
-      stem: "Kelda Price is an employee of Morrow Co, which provides her with a company car for private use. Which national insurance contribution does Morrow Co pay on the taxable benefit of the car?",
+      stem: "Kelda Szabo is an employee of Morrow Co, which provides her with a company car for private use. Which national insurance contribution does Morrow Co pay on the taxable benefit of the car?",
       options: ["Class 1A", "Class 1 employee", "Class 4", "Class 1 employer on cash pay only"],
       answer: 0,
       wrong: {
@@ -553,7 +553,7 @@
         3: "Employer class 1 NIC is charged on cash earnings; benefits such as a car carry class 1A instead."
       },
       why: "An employer pays class 1A NIC at 15% on taxable benefits such as a company car; it is a direct tax borne by the employer.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1b-12", o: "a1b", type: "mc", marks: 2, diff: 2,
@@ -571,7 +571,7 @@
         3: "Corporation tax is charged on companies, not on an individual's estate."
       },
       why: "Inheritance tax, a direct capital tax, is charged on the value of a person's estate at death.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1b-13", o: "a1b", type: "match", marks: 2, diff: 2,
@@ -585,7 +585,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 0],
       why: "IHT is borne by the estate or donor, so it is direct; VAT passes to the consumer; companies' gains are charged to corporation tax; class 1 NIC is charged on employment earnings.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1b-14", o: "a1b", type: "mc", marks: 2, diff: 1,
@@ -603,11 +603,11 @@
         2: "Income tax and NIC are both revenue taxes on income."
       },
       why: "CGT (on individuals' gains) and IHT (on transfers of wealth) are the UK's capital taxes.",
-      rev: []
+      rev: ["solve", "fact"]
     },
     {
       id: "a1b-15", o: "a1b", type: "mc", marks: 2, diff: 2,
-      stem: "Sorrel Dunn, an individual, sells an antique table at a gain in 2025/26 and also receives interest from a bank account. Which describes the taxes on these correctly?",
+      stem: "Sorrel Lindahl, an individual, sells an antique table at a gain in 2025/26 and also receives interest from a bank account. Which describes the taxes on these correctly?",
       options: [
         "Income tax on both, as a revenue tax",
         "Capital gains tax on both, as a capital tax",
@@ -621,14 +621,14 @@
         3: "A private individual selling a personal asset does not charge VAT."
       },
       why: "A gain on the disposal of an asset is charged to CGT, a capital tax; interest is savings income, charged to income tax, a revenue tax.",
-      rev: []
+      rev: ["solve", "fact"]
     }
   ],
   mtq: [
     {
       id: "mtq-a1-01", area: "a",
       o: ["a1a", "a1b"],
-      scenario: "Ida and Ravel Osgood are a married couple. In 2025/26 Ida is employed by Selcombe Co on a salary of £58,000, her only income, and she sells some quoted shares at a gain. Ravel runs a furniture workshop as a sole trader, registered for VAT, with a trading profit of £24,000. A newspaper reports that the government is thinking of raising the higher rate of income tax from 40% to 42%. Ida wants to understand the taxes the family pays and how the change would affect her.",
+      scenario: "Ida and Ravel Osgood are a married couple. In 2025/26 Ida is employed by Quorvane Co on a salary of £58,000, her only income, and she sells some quoted shares at a gain. Ravel runs a furniture workshop as a sole trader, registered for VAT, with a trading profit of £24,000. A newspaper reports that the government is thinking of raising the higher rate of income tax from 40% to 42%. Ida wants to understand the taxes the family pays and how the change would affect her.",
       table: {
         caption: "The Osgoods in 2025/26",
         head: ["Item", "Amount"],
@@ -641,16 +641,14 @@
       items: [
         {
           id: "mtq-a1-01-1", type: "num", marks: 2, diff: 1,
-          stem: "What is Ida's income tax liability for 2025/26 under the current rates? Give your answer to the nearest £.",
-          answer: { value: 10632, dp: 0, unit: "£" },
+          stem: "Ravel's trading profit of £24,000 is his only income. What is his income tax liability for 2025/26? Give your answer to the nearest £.",
+          answer: { value: 2286, dp: 0, unit: "£" },
           steps: [
-            "Taxable income = £58,000 - £12,570 = £45,430.",
-            "Basic rate: £37,700 x 20% = £7,540.",
-            "Higher rate: £7,730 x 40% = £3,092.",
-            "Income tax = £7,540 + £3,092 = £10,632."
+            "Taxable income = £24,000 - £12,570 = £11,430.",
+            "All of it falls in the basic rate band: £11,430 x 20% = £2,286."
           ],
-          why: "The personal allowance is deducted first; the first £37,700 of taxable income is taxed at 20% and the rest at 40%.",
-          rev: []
+          why: "A sole trader's profit is his income. The personal allowance is deducted first, and taxable income up to £37,700 is taxed at 20%.",
+          rev: ["fact"]
         },
         {
           id: "mtq-a1-01-2", type: "mc", marks: 2, diff: 2,
@@ -663,7 +661,7 @@
             3: "20% is the basic rate, which covers only part of her income."
           },
           why: "Tax of £10,632 (£7,540 + £7,730 x 40%) ÷ £58,000 = 18.33%. The average rate is below her 40% marginal rate because the tax is progressive.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-a1-01-3", type: "mr", marks: 2, diff: 1,
@@ -682,7 +680,7 @@
             4: "Class 1A NIC is paid by employers on employees' benefits."
           },
           why: "A sole trader's profit is income charged to income tax and is the base for class 4 NIC.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-a1-01-4", type: "match", marks: 2, diff: 2,
@@ -696,7 +694,7 @@
           cols: ["Direct and capital", "Direct and revenue", "Indirect"],
           answer: [0, 1, 2, 1],
           why: "CGT is a direct tax on capital gains. Income tax and NIC are direct taxes on income. VAT on Ravel's sales is collected by him and borne by his customers: an indirect tax.",
-          rev: []
+          rev: ["solve", "fact"]
         },
         {
           id: "mtq-a1-01-5", type: "mc", marks: 2, diff: 3,
@@ -709,10 +707,10 @@
             3: "This applies the extra 2% to the basic rate band, which stays at 20%."
           },
           why: "Only income in the higher rate band, £45,430 - £37,700 = £7,730, bears the extra 2%: £7,730 x 2% = £154.60, so £155.",
-          rev: []
+          rev: ["solve", "fact"]
         }
       ],
-      rev: []
+      rev: ["fact"]
     }
   ],
   cr: []
