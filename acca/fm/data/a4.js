@@ -115,11 +115,11 @@
       options: [
         "They are its primary objective",
         "They measure the wealth of its owners",
-        "They act as constraints within which it provides its service",
-        "They are irrelevant because it does not seek profit"
+        "They are irrelevant, because the charity does not seek to make a profit",
+        "They act as constraints within which it provides its service"
       ],
-      answer: 2,
-      wrong: { 0: "Its primary objective is to help homeless people.", 1: "A charity has no owners whose wealth it maximises.", 3: "It must still live within its funding, so financial objectives matter." },
+      answer: 3,
+      wrong: { 0: "Its primary objective is to help homeless people.", 1: "A charity has no owners whose wealth it maximises.", 2: "It must still live within its funding, so financial objectives matter." },
       why: "A not-for-profit body pursues a service aim; money is the means and the limit. Spending within income keeps the charity able to go on providing shelter.",
       rev: []
     },
@@ -142,7 +142,7 @@
       id: "a4a-03", o: "a4a", type: "mc", marks: 2, diff: 1,
       stem: "Which is most likely to be the primary objective of a state-funded hospital?",
       options: [
-        "To maximise the surplus of income over spending",
+        "To maximise the surplus of its income over its spending each year",
         "To provide high-quality care to patients within its budget",
         "To grow the number of staff it employs",
         "To maximise the fees it charges patients"
@@ -181,7 +181,7 @@
       options: [
         "Conflicting objectives among a not-for-profit body's stakeholders",
         "A conflict between shareholders and lenders",
-        "An agency problem between directors and shareholders",
+        "An agency problem between the trust's directors and its shareholders",
         "A failure of economy in purchasing"
       ],
       answer: 0,
@@ -193,13 +193,13 @@
       id: "a4a-07", o: "a4a", type: "mc", marks: 2, diff: 2,
       stem: "Why is it usually harder to set and measure objectives for a not-for-profit body than for a company?",
       options: [
-        "Not-for-profit bodies have no costs to measure",
-        "Not-for-profit bodies publish no accounts",
         "Their benefits are often non-financial and hard to measure",
+        "Not-for-profit bodies are not required to publish any accounts",
+        "Not-for-profit bodies have no costs to measure",
         "Their staff are unpaid volunteers"
       ],
-      answer: 2,
-      wrong: { 0: "They have costs like any organisation.", 1: "Most publish accounts.", 3: "Many employ paid staff." },
+      answer: 0,
+      wrong: { 2: "They have costs like any organisation.", 1: "Most publish accounts, and many must by law.", 3: "Many employ paid staff." },
       why: "Outcomes such as better health or education are not sold at a price, so there is no single money measure like profit or share price.",
       rev: []
     },
@@ -230,7 +230,7 @@
       id: "a4a-10", o: "a4a", type: "mc", marks: 2, diff: 1,
       stem: "Westerly Primary School is run by its local council. Which financial objective is it most likely to have?",
       options: [
-        "Maximise the surplus it reports to the council",
+        "Maximise the surplus it reports to the council each year",
         "Grow earnings per pupil each year",
         "Pay a dividend to the council",
         "Spend no more than the budget it has been given"
@@ -261,7 +261,7 @@
       options: [
         "Objectives can change with political priorities",
         "Objectives are set by shareholders",
-        "Objectives are fixed by law for many years",
+        "Objectives are fixed by law and stay the same for many years",
         "Objectives are always financial"
       ],
       answer: 0,
@@ -288,12 +288,12 @@
       stem: "Bellquist Animal Rescue, a charity, runs a café that makes a surplus of $40,000 a year. How should the surplus be used?",
       options: [
         "Paid to the café's managers as a bonus",
-        "Distributed to the charity's trustees",
         "Used to fund the charity's work or build reserves",
-        "Returned to donors in proportion to their gifts"
+        "Distributed to the charity's trustees",
+        "Returned to the donors in proportion to the size of their gifts"
       ],
-      answer: 2,
-      wrong: { 0: "Paying the surplus out as a bonus diverts it from the charity's aim.", 1: "Trustees cannot take the charity's surplus for themselves.", 3: "Donations are gifts; surpluses are not returned to donors." },
+      answer: 1,
+      wrong: { 0: "Paying the surplus out as a bonus diverts it from the charity's aim.", 2: "Trustees cannot take the charity's surplus for themselves.", 3: "Donations are gifts; surpluses are not returned to donors." },
       why: "Trading income is a means of funding the charity's purpose; any surplus is spent on that purpose or kept as reserves.",
       rev: []
     },
@@ -303,7 +303,7 @@
       options: [
         "Choose B, because the higher income is the trust's main objective",
         "Choose A, unless B's extra income is needed to keep services going",
-        "Choose B, because ticket income can be measured more easily",
+        "Choose B, because ticket income can be measured more easily than reach",
         "Choose either, because the two programmes cost the same"
       ],
       answer: 1,
@@ -349,13 +349,13 @@
       id: "a4b-04", o: "a4b", type: "mc", marks: 2, diff: 2,
       stem: "Which of the following is the best measure of the effectiveness of a fire and rescue service?",
       options: [
-        "The cost of each fire engine bought",
-        "The number of calls handled per firefighter",
         "The percentage of emergencies reached within the target time",
+        "The number of calls handled per firefighter employed in the year",
+        "The cost of each fire engine bought",
         "The total budget spent in the year"
       ],
-      answer: 2,
-      wrong: { 0: "The cost of inputs measures economy.", 1: "Output per staff member measures efficiency.", 3: "Total spending says nothing about results." },
+      answer: 0,
+      wrong: { 2: "The cost of inputs measures economy.", 1: "Output per staff member measures efficiency.", 3: "Total spending says nothing about results." },
       why: "Effectiveness asks whether the service achieves its objective; reaching emergencies quickly is central to saving lives and property.",
       rev: []
     },
@@ -455,12 +455,12 @@
       stem: "In the public sector, what does 'value for money' mean?",
       options: [
         "Spending as little as possible",
-        "Earning the highest possible surplus",
-        "Achieving economy, efficiency and effectiveness together",
-        "Meeting the budget exactly"
+        "Earning the highest possible surplus over the year's spending",
+        "Meeting the budget exactly",
+        "Achieving economy, efficiency and effectiveness together"
       ],
-      answer: 2,
-      wrong: { 0: "Low spending alone is economy, and can harm results.", 1: "A surplus is not the aim of a public body.", 3: "Meeting the budget says nothing about what was achieved." },
+      answer: 3,
+      wrong: { 0: "Low spending alone is economy, and can harm results.", 1: "A surplus is not the aim of a public body.", 2: "Meeting the budget says nothing about what was achieved." },
       why: "Value for money combines buying inputs well, using them well and achieving the objectives.",
       rev: []
     },
@@ -470,8 +470,8 @@
       options: [
         "Number of operations carried out",
         "Number of beds available",
-        "Hours of theatre time used",
-        "Share of patients free of symptoms a year after surgery"
+        "Hours of operating theatre time used in the year",
+        "Patients free of symptoms a year after surgery"
       ],
       answer: 3,
       wrong: { 0: "Operations are what the hospital does: an output.", 1: "Beds are an input or capacity measure.", 2: "Theatre time is an input." },
