@@ -30,14 +30,14 @@
         { t: "Linear programming", d: "A method of finding the best mix of products when several resources are scarce, by graph or equations." }
       ],
       example: {
-        scenario: "Rendwick Co makes products A and B. Demand is 2,000 A and 3,000 B. A needs 2 labour hours and 3 kg of material; B needs 1 hour and 4 kg. It has 8,000 labour hours and 15,000 kg of material.",
+        scenario: "Rendoval Co makes products A and B. Demand is 2,000 A and 3,000 B. A needs 2 labour hours and 3 kg of material; B needs 1 hour and 4 kg. It has 8,000 labour hours and 15,000 kg of material.",
         steps: [
           "Labour needed = 2,000 x 2 + 3,000 x 1 = 7,000 hours; 8,000 available: not scarce.",
           "Material needed = 2,000 x 3 + 3,000 x 4 = 18,000 kg; 15,000 available: short by 3,000 kg.",
           "Only material is scarce, so rank A and B by contribution per kg.",
           "If labour had also been short, linear programming would be needed."
         ],
-        answer: "Material is Rendwick's only limiting factor, so it ranks products by contribution per kg of material."
+        answer: "Material is Rendoval's only limiting factor, so it ranks products by contribution per kg of material."
       },
       traps: [
         { wrong: "The resource with the fewest units available is the limit.", right: "Compare what is needed with what is available for each resource." },
@@ -80,7 +80,7 @@
         { t: "Optimal production plan", d: "The quantities of each product that give the most contribution from the resources available." }
       ],
       example: {
-        scenario: "Brathwen Co makes three products using skilled labour, limited to 7,000 hours. X: contribution $30, 3 hours, demand 1,000. Y: contribution $20, 1 hour, demand 2,000. Z: contribution $40, 5 hours, demand 600.",
+        scenario: "Bratheno Co makes three products using skilled labour, limited to 7,000 hours. X: contribution $30, 3 hours, demand 1,000. Y: contribution $20, 1 hour, demand 2,000. Z: contribution $40, 5 hours, demand 600.",
         steps: [
           "Contribution per hour: X $10, Y $20, Z $8. Rank Y, X, Z.",
           "Y: 2,000 units x 1 hour = 2,000 hours; 5,000 left.",
@@ -88,7 +88,7 @@
           "Z: 2,000 ÷ 5 = 400 units (of 600 demanded).",
           "Contribution = 2,000 x $20 + 1,000 x $30 + 400 x $40 = $86,000."
         ],
-        answer: "Brathwen should make all the Y and X demanded and 400 Z, earning $86,000; ranking by contribution per unit would have put Z first."
+        answer: "Bratheno should make all the Y and X demanded and 400 Z, earning $86,000; ranking by contribution per unit would have put Z first."
       },
       traps: [
         { wrong: "Make the product with the highest contribution per unit first.", right: "Rank by contribution per unit of the scarce resource." },
@@ -134,7 +134,7 @@
         { t: "Non-negativity constraint", d: "The condition that output of each product cannot be less than nil." }
       ],
       example: {
-        scenario: "Ostervald Co makes x and y. Contribution is $8 per x and $6 per y. Labour: x needs 5 hours and y 2 hours; 2,200 hours. Material: x needs 1 kg and y 2 kg; 1,000 kg.",
+        scenario: "Osterlin Co makes x and y. Contribution is $8 per x and $6 per y. Labour: x needs 5 hours and y 2 hours; 2,200 hours. Material: x needs 1 kg and y 2 kg; 1,000 kg.",
         steps: [
           "Maximise C = 8x + 6y, subject to 5x + 2y ≤ 2,200; x + 2y ≤ 1,000; x, y ≥ 0.",
           "Intercepts: labour (0, 1,100) and (440, 0); material (0, 500) and (1,000, 0).",
@@ -142,7 +142,7 @@
           "Subtract the material equation from the labour one: 4x = 1,200, so x = 300; then 2y = 1,000 - 300, so y = 350.",
           "Contribution: (0, 500) $3,000; (440, 0) $3,520; (300, 350) $2,400 + $2,100 = $4,500."
         ],
-        answer: "Ostervald should make 300 x and 350 y for a contribution of $4,500, using all its labour and material."
+        answer: "Osterlin should make 300 x and 350 y for a contribution of $4,500, using all its labour and material."
       },
       traps: [
         { wrong: "The optimum is where the region is widest.", right: "It is the corner the iso-contribution line touches last, or the corner with the most contribution." },
@@ -185,7 +185,7 @@
         { t: "Binding constraint", d: "A constraint that is fully used at the optimal solution and so limits contribution." }
       ],
       example: {
-        scenario: "Ostervald Co maximises C = 8x + 6y subject to labour 5x + 2y ≤ 2,200 and material x + 2y ≤ 1,000. The optimum is x = 300, y = 350, contribution $4,500. Labour is paid $11 an hour, already deducted in contribution.",
+        scenario: "Osterlin Co maximises C = 8x + 6y subject to labour 5x + 2y ≤ 2,200 and material x + 2y ≤ 1,000. The optimum is x = 300, y = 350, contribution $4,500. Labour is paid $11 an hour, already deducted in contribution.",
         steps: [
           "Add one hour: 5x + 2y = 2,201 and x + 2y = 1,000.",
           "Subtract: 4x = 1,201, so x = 300.25; then 2y = 1,000 - 300.25, so y = 349.875.",
@@ -193,7 +193,7 @@
           "Shadow price of labour = $4,501.25 - $4,500 = $1.25 an hour.",
           "The most worth paying for an extra hour = $11 + $1.25 = $12.25."
         ],
-        answer: "Each extra labour hour is worth $1.25 of contribution, so Ostervald should pay no more than $12.25 an hour for extra hours, while labour stays binding."
+        answer: "Each extra labour hour is worth $1.25 of contribution, so Osterlin should pay no more than $12.25 an hour for extra hours, while labour stays binding."
       },
       traps: [
         { wrong: "The shadow price is the most to pay in total for an hour.", right: "If the normal rate is already in contribution, add it: the shadow price is the premium." },
@@ -236,14 +236,14 @@
         { t: "Non-binding constraint", d: "A constraint that is not fully used at the optimal solution, so it does not limit contribution." }
       ],
       example: {
-        scenario: "Ostervald Co's optimum is x = 300 and y = 350, using all its labour and material. A third resource, machine time, needs 1 hour per unit of each product, with 720 hours available.",
+        scenario: "Osterlin Co's optimum is x = 300 and y = 350, using all its labour and material. A third resource, machine time, needs 1 hour per unit of each product, with 720 hours available.",
         steps: [
           "Machine hours used = 300 x 1 + 350 x 1 = 650 hours.",
           "Slack = 720 - 650 = 70 hours.",
           "Machine time is not binding, so its shadow price is nil.",
           "The 70 hours could be hired out or used for maintenance; buying more machine time would add nothing."
         ],
-        answer: "Ostervald has 70 machine hours of slack: they limit nothing, so extra machine time is worth nil."
+        answer: "Osterlin has 70 machine hours of slack: they limit nothing, so extra machine time is worth nil."
       },
       traps: [
         { wrong: "Slack is the amount by which a resource is short.", right: "Slack is what is left unused at the optimum." },
@@ -263,17 +263,17 @@
     // c3a: identify the limiting factor and choose the technique
     {
       id: "c3a-01", o: "c3a", type: "mc", marks: 2, diff: 2,
-      stem: "Thrandell Co makes products A and B. Using the data below, which resource or resources limit its output next month?",
-      table: { caption: "Thrandell Co: next month", head: ["Item", "Product A", "Product B", "Available"], rows: [["Demand (units)", "2,000", "3,000", "-"], ["Labour hours per unit", "2", "1", "8,000 hours"], ["Material per unit", "3 kg", "4 kg", "15,000 kg"]] },
+      stem: "Thrandova Co makes products A and B. Using the data below, which resource or resources limit its output next month?",
+      table: { caption: "Thrandova Co: next month", head: ["Item", "Product A", "Product B", "Available"], rows: [["Demand (units)", "1,500", "2,500", "-"], ["Labour hours per unit", "3", "2", "10,000 hours"], ["Material per unit", "2 kg", "4 kg", "12,000 kg"]] },
       options: ["Labour only", "Material only", "Both labour and material", "Neither: demand is the limit"],
       answer: 1,
-      wrong: { 0: "Labour needed is 2,000 x 2 + 3,000 x 1 = 7,000 hours, within the 8,000 available.", 2: "Labour is not short, so only one resource limits output.", 3: "Material needed is 18,000 kg, more than the 15,000 kg available." },
-      why: "Compare need with availability: material needed = 2,000 x 3 + 3,000 x 4 = 18,000 kg against 15,000 kg, a shortfall; labour needs 7,000 of 8,000 hours.",
+      wrong: { 0: "Labour needed is 1,500 x 3 + 2,500 x 2 = 9,500 hours, within the 10,000 available.", 2: "Labour is not short, so only one resource limits output.", 3: "Material needed is 13,000 kg, more than the 12,000 kg available." },
+      why: "Compare need with availability: material needed = 1,500 x 2 + 2,500 x 4 = 13,000 kg against 12,000 kg, a shortfall; labour needs 9,500 of 10,000 hours.",
       rev: []
     },
     {
       id: "c3a-02", o: "c3a", type: "mc", marks: 2, diff: 1,
-      stem: "Uppingdale Co makes two products. Both labour hours and machine hours are less than it needs to meet demand. Which technique should it use to find the production plan that maximises contribution?",
+      stem: "Uvenkar Co makes two products. Both labour hours and machine hours are less than it needs to meet demand. Which technique should it use to find the production plan that maximises contribution?",
       options: [
         "Rank by contribution per unit",
         "Rank by contribution per labour hour",
@@ -324,7 +324,7 @@
     },
     {
       id: "c3a-06", o: "c3a", type: "num", marks: 2, diff: 2,
-      stem: "Varnwick Co makes products X and Y on the same machines. Demand is 1,500 units of X and 2,000 units of Y. X needs 2 machine hours a unit and Y needs 3. Only 7,500 machine hours are available. By how many machine hours does capacity fall short of what full demand needs? Give your answer to the nearest hour.",
+      stem: "Varnetto Co makes products X and Y on the same machines. Demand is 1,500 units of X and 2,000 units of Y. X needs 2 machine hours a unit and Y needs 3. Only 7,500 machine hours are available. By how many machine hours does capacity fall short of what full demand needs? Give your answer to the nearest hour.",
       answer: { value: 1500, dp: 0, unit: "hours" },
       steps: [
         "Hours needed for X = 1,500 x 2 = 3,000.",
@@ -365,7 +365,7 @@
     },
     {
       id: "c3a-09", o: "c3a", type: "mc", marks: 2, diff: 2,
-      stem: "Leila, production manager at Wellacombe Co, says that with labour hours short, the business should concentrate on its product with the highest contribution per unit. Which response is correct?",
+      stem: "Leila, production manager at Welbrisa Co, says that with labour hours short, the business should concentrate on its product with the highest contribution per unit. Which response is correct?",
       options: [
         "She is right, because unit contribution measures profitability",
         "She should rank by contribution per labour hour instead",
@@ -408,8 +408,8 @@
     },
     {
       id: "c3a-12", o: "c3a", type: "match", marks: 2, diff: 2,
-      stem: "Wolvercote Co has the data below for next month. Are the following statements true or false?",
-      table: { caption: "Wolvercote Co: next month", head: ["Item", "Product P", "Product Q", "Available"], rows: [["Demand (units)", "1,000", "800", "-"], ["Labour hours per unit", "4", "5", "8,500 hours"], ["Machine hours per unit", "1", "2", "2,400 hours"]] },
+      stem: "Wolvenna Co has the data below for next month. Are the following statements true or false?",
+      table: { caption: "Wolvenna Co: next month", head: ["Item", "Product P", "Product Q", "Available"], rows: [["Demand (units)", "1,000", "800", "-"], ["Labour hours per unit", "4", "5", "8,500 hours"], ["Machine hours per unit", "1", "2", "2,400 hours"]] },
       rows: [
         "Labour hours are a limiting factor.",
         "Machine hours are a limiting factor.",
@@ -437,7 +437,7 @@
     },
     {
       id: "c3a-14", o: "c3a", type: "mc", marks: 2, diff: 2,
-      stem: "Yarnbury Co finds it has more than enough labour, material and machine time to meet demand for all its products next year. What is the best production plan?",
+      stem: "Yarnessa Co finds it has more than enough labour, material and machine time to meet demand for all its products next year. What is the best production plan?",
       options: [
         "Make only the product with the highest contribution per labour hour",
         "Make every product up to its full demand",
@@ -465,8 +465,8 @@
     // c3b: one limiting factor, and make or buy
     {
       id: "c3b-01", o: "c3b", type: "num", marks: 2, diff: 2,
-      stem: "Abbotsmere Co makes three products. Labour is limited to 10,000 hours next month. Using the data below, what is the most contribution it can earn? Give your answer to the nearest $.",
-      table: { caption: "Abbotsmere Co: per unit", head: ["Product", "Contribution ($)", "Labour hours", "Demand (units)"], rows: [["R", "24", "4", "1,000"], ["S", "30", "6", "800"], ["T", "18", "2", "1,500"]] },
+      stem: "Abravent Co makes three products. Labour is limited to 10,000 hours next month. Using the data below, what is the most contribution it can earn? Give your answer to the nearest $.",
+      table: { caption: "Abravent Co: per unit", head: ["Product", "Contribution ($)", "Labour hours", "Demand (units)"], rows: [["R", "24", "4", "1,000"], ["S", "30", "6", "800"], ["T", "18", "2", "1,500"]] },
       answer: { value: 66000, dp: 0, unit: "$" },
       steps: [
         "Contribution per hour: R $6, S $5, T $9. Rank T, R, S.",
@@ -480,7 +480,7 @@
     },
     {
       id: "c3b-02", o: "c3b", type: "mc", marks: 2, diff: 1,
-      stem: "Bramcote Hill Co's material is in short supply. P earns a contribution of $40 a unit using 5 kg; Q earns $30 using 3 kg; R earns $50 using 10 kg. In what order should it make them?",
+      stem: "Bramtesk Co's material is in short supply. P earns a contribution of $40 a unit using 5 kg; Q earns $30 using 3 kg; R earns $50 using 10 kg. In what order should it make them?",
       options: ["R, P, Q", "Q, P, R", "P, Q, R", "R, Q, P"],
       answer: 1,
       wrong: { 0: "This ranks by contribution per unit, ignoring the material each uses.", 2: "P earns $8 a kg, less than Q's $10 a kg.", 3: "R earns only $5 a kg, the least." },
@@ -489,8 +489,8 @@
     },
     {
       id: "c3b-03", o: "c3b", type: "mc", marks: 2, diff: 2,
-      stem: "Carrowmore Co has 4,000 machine hours next month. Using the data below, how many units of M should it make?",
-      table: { caption: "Carrowmore Co: per unit", head: ["Product", "Contribution ($)", "Machine hours", "Demand (units)"], rows: [["K", "36", "3", "500"], ["L", "20", "1", "1,000"], ["M", "45", "5", "400"]] },
+      stem: "Carvolux Co has 4,000 machine hours next month. Using the data below, how many units of M should it make?",
+      table: { caption: "Carvolux Co: per unit", head: ["Product", "Contribution ($)", "Machine hours", "Demand (units)"], rows: [["K", "36", "3", "500"], ["L", "20", "1", "1,000"], ["M", "45", "5", "400"]] },
       options: ["400", "800", "300", "500"],
       answer: 2,
       wrong: { 0: "This ranks M first by contribution per unit and meets its full demand.", 1: "This gives all 4,000 hours to M, ignoring its demand and the other products.", 3: "This divides the 1,500 hours left by K's 3 hours a unit instead of M's 5." },
@@ -499,8 +499,8 @@
     },
     {
       id: "c3b-04", o: "c3b", type: "num", marks: 2, diff: 3,
-      stem: "Dalbeattie Moor Co needs 2,000 units of each of three components, which it can make or buy. Machine time is limited to 6,000 hours. Using the data below, what is the lowest total cost of obtaining all the components? Give your answer to the nearest $.",
-      table: { caption: "Dalbeattie Moor Co: per component", head: ["Component", "Variable cost to make ($)", "Buy-in price ($)", "Machine hours to make"], rows: [["J", "10", "16", "2"], ["K", "14", "18", "1"], ["L", "8", "14", "3"]] },
+      stem: "Dalvitra Co needs 2,000 units of each of three components, which it can make or buy. Machine time is limited to 6,000 hours. Using the data below, what is the lowest total cost of obtaining all the components? Give your answer to the nearest $.",
+      table: { caption: "Dalvitra Co: per component", head: ["Component", "Variable cost to make ($)", "Buy-in price ($)", "Machine hours to make"], rows: [["J", "10", "16", "2"], ["K", "14", "18", "1"], ["L", "8", "14", "3"]] },
       answer: { value: 76000, dp: 0, unit: "$" },
       steps: [
         "Extra cost of buying: J $6, K $4, L $6 a unit.",
@@ -551,7 +551,7 @@
     },
     {
       id: "c3b-08", o: "c3b", type: "num", marks: 2, diff: 2,
-      stem: "Elsworth Barn Co makes products A and B, with labour limited to 13,000 hours. A earns a contribution of $18 a unit in 3 hours, with demand of 2,000 units. B earns $28 a unit in 7 hours, with demand of 1,500 units. Fixed costs are $30,000. What is the most profit it can make? Give your answer to the nearest $.",
+      stem: "Elsparo Co makes products A and B, with labour limited to 13,000 hours. A earns a contribution of $18 a unit in 3 hours, with demand of 2,000 units. B earns $28 a unit in 7 hours, with demand of 1,500 units. Fixed costs are $30,000. What is the most profit it can make? Give your answer to the nearest $.",
       answer: { value: 34000, dp: 0, unit: "$" },
       steps: [
         "Contribution per hour: A $6, B $4. Make A first.",
@@ -565,7 +565,7 @@
     },
     {
       id: "c3b-09", o: "c3b", type: "num", marks: 2, diff: 3,
-      stem: "Tomasz plans production at Fairholme Co, where 3,000 labour hours are available. X earns $24 a unit in 3 hours, with demand of 1,000 units; Y earns $48 a unit in 4 hours, with demand of 150 units. A contract requires 200 units of X to be supplied whatever the plan. How many units of X should be made in total? Give your answer to the nearest unit.",
+      stem: "Tomasz plans production at Fairvanta Co, where 3,000 labour hours are available. X earns $24 a unit in 3 hours, with demand of 1,000 units; Y earns $48 a unit in 4 hours, with demand of 150 units. A contract requires 200 units of X to be supplied whatever the plan. How many units of X should be made in total? Give your answer to the nearest unit.",
       answer: { value: 800, dp: 0, unit: "units" },
       steps: [
         "Contract first: 200 X x 3 = 600 hours; 2,400 left.",
@@ -578,7 +578,7 @@
     },
     {
       id: "c3b-10", o: "c3b", type: "mc", marks: 2, diff: 2,
-      stem: "Glenmorrow Co's labour is scarce. Product W sells for $30 and has variable costs of $32 a unit. Where should W come in the production plan?",
+      stem: "Glemorvia Co's labour is scarce. Product W sells for $30 and has variable costs of $32 a unit. Where should W come in the production plan?",
       options: [
         "First, as it uses few labour hours",
         "Last, after all the other products are at full demand",
@@ -592,8 +592,8 @@
     },
     {
       id: "c3b-11", o: "c3b", type: "match", marks: 2, diff: 2,
-      stem: "Hexworthy Co's material is scarce. Using the data below, where does each product rank in the production plan?",
-      table: { caption: "Hexworthy Co: per unit", head: ["Product", "Contribution ($)", "Material (kg)"], rows: [["P", "30", "6"], ["Q", "24", "2"], ["R", "45", "5"]] },
+      stem: "Hexalune Co's material is scarce. Using the data below, where does each product rank in the production plan?",
+      table: { caption: "Hexalune Co: per unit", head: ["Product", "Contribution ($)", "Material (kg)"], rows: [["P", "30", "6"], ["Q", "24", "2"], ["R", "45", "5"]] },
       rows: ["P", "Q", "R"],
       cols: ["1st", "2nd", "3rd"],
       answer: [2, 0, 1],
@@ -602,7 +602,7 @@
     },
     {
       id: "c3b-12", o: "c3b", type: "mr", marks: 2, diff: 2,
-      stem: "Isleworth Vale Co's ranking says it should make only half the demand for its lowest-ranked product, a spare part for its own machines sold to existing customers. Which TWO of the following are good reasons to look again before cutting supply?",
+      stem: "Islantro Co's ranking says it should make only half the demand for its lowest-ranked product, a spare part for its own machines sold to existing customers. Which TWO of the following are good reasons to look again before cutting supply?",
       options: [
         "Customers who cannot get spare parts may buy their next machine elsewhere",
         "The spare part carries a large share of fixed overheads",
@@ -617,7 +617,7 @@
     },
     {
       id: "c3b-13", o: "c3b", type: "mc", marks: 2, diff: 2,
-      stem: "Jedburn Co makes three products and labour is its only limiting factor. Which of the following would NOT change its optimal production plan?",
+      stem: "Jedrosa Co makes three products and labour is its only limiting factor. Which of the following would NOT change its optimal production plan?",
       options: [
         "A rise in the selling price of one product",
         "A rise in the company's fixed costs",
@@ -631,7 +631,7 @@
     },
     {
       id: "c3b-14", o: "c3b", type: "num", marks: 2, diff: 2,
-      stem: "Kilbrannan Co has 9,000 labour hours. U earns a contribution of $20 a unit in 2 hours, with demand of 3,000 units; V earns $21 a unit in 3 hours, with demand of 2,000 units. How much contribution is lost because labour is limited, compared with meeting full demand? Give your answer to the nearest $.",
+      stem: "Kilvoren Co has 9,000 labour hours. U earns a contribution of $20 a unit in 2 hours, with demand of 3,000 units; V earns $21 a unit in 3 hours, with demand of 2,000 units. How much contribution is lost because labour is limited, compared with meeting full demand? Give your answer to the nearest $.",
       answer: { value: 21000, dp: 0, unit: "$" },
       steps: [
         "Per hour: U $10, V $7. Make U first: 3,000 x 2 = 6,000 hours; 3,000 left.",
@@ -644,7 +644,7 @@
     },
     {
       id: "c3b-15", o: "c3b", type: "mc", marks: 2, diff: 2,
-      stem: "Lamberhurst Vale Co can make a component for $22 of variable cost using 2 scarce machine hours, or buy it for $30. Its other use for machine hours earns a contribution of $5 an hour. Should it make or buy the component?",
+      stem: "Lambrexa Co can make a component for $22 of variable cost using 2 scarce machine hours, or buy it for $30. Its other use for machine hours earns a contribution of $5 an hour. Should it make or buy the component?",
       options: [
         "Make: making saves $8 a unit",
         "Buy: making saves $4 an hour, less than the $5 an hour the hours earn elsewhere",
@@ -659,7 +659,7 @@
     // c3c: linear programming
     {
       id: "c3c-01", o: "c3c", type: "mc", marks: 2, diff: 1,
-      stem: "Morvenhall Co makes x units of product X, earning a contribution of $20 each, and y units of product Y, earning $30 each. What is the objective function for a linear programming model of its production plan?",
+      stem: "Morvesta Co makes x units of product X, earning a contribution of $20 each, and y units of product Y, earning $30 each. What is the objective function for a linear programming model of its production plan?",
       options: [
         "Maximise C = 30x + 20y",
         "Maximise C = 20x + 30y",
@@ -682,8 +682,8 @@
     },
     {
       id: "c3c-03", o: "c3c", type: "num", marks: 2, diff: 3,
-      stem: "Nethersole Co makes X and Y. It wishes to maximise C = 20x + 30y, subject to the constraints below and x, y ≥ 0. What is the maximum contribution? Give your answer to the nearest $.",
-      table: { caption: "Nethersole Co: constraints", head: ["Resource", "Constraint"], rows: [["Labour hours", "2x + 4y ≤ 1,000"], ["Material (kg)", "3x + 2y ≤ 900"]] },
+      stem: "Nethravo Co makes X and Y. It wishes to maximise C = 20x + 30y, subject to the constraints below and x, y ≥ 0. What is the maximum contribution? Give your answer to the nearest $.",
+      table: { caption: "Nethravo Co: constraints", head: ["Resource", "Constraint"], rows: [["Labour hours", "2x + 4y ≤ 1,000"], ["Material (kg)", "3x + 2y ≤ 900"]] },
       answer: { value: 8500, dp: 0, unit: "$" },
       steps: [
         "Corners: (0, 250) from labour; (300, 0) from material; and where they cross.",
@@ -748,7 +748,7 @@
     },
     {
       id: "c3c-08", o: "c3c", type: "num", marks: 2, diff: 3,
-      stem: "Orvington Co wishes to maximise C = 12x + 16y, subject to material 4x + 2y ≤ 2,000 kg, labour x + 3y ≤ 1,500 hours, and x, y ≥ 0. How many units of x are in the optimal plan? Give your answer to the nearest unit.",
+      stem: "Orvantis Co wishes to maximise C = 12x + 16y, subject to material 4x + 2y ≤ 2,000 kg, labour x + 3y ≤ 1,500 hours, and x, y ≥ 0. How many units of x are in the optimal plan? Give your answer to the nearest unit.",
       answer: { value: 300, dp: 0, unit: "units" },
       steps: [
         "Corners: (0, 500) from labour; (500, 0) from material; and where they cross.",
@@ -775,7 +775,7 @@
     },
     {
       id: "c3c-10", o: "c3c", type: "mc", marks: 2, diff: 2,
-      stem: "Ravi, planner at Pemblewick Co, learns that no more than 200 units of product Y can be sold next month. How should this be shown in the linear programming model?",
+      stem: "Ravi, planner at Pemblora Co, learns that no more than 200 units of product Y can be sold next month. How should this be shown in the linear programming model?",
       options: ["y ≥ 200", "y ≤ 200", "x + y ≤ 200", "y = 200"],
       answer: 1,
       wrong: { 0: "This would force at least 200 units, the opposite of a sales limit.", 2: "The limit applies to Y alone, not to both products.", 3: "This forces exactly 200 units, though fewer may be best." },
@@ -798,8 +798,8 @@
     },
     {
       id: "c3c-12", o: "c3c", type: "mc", marks: 2, diff: 2,
-      stem: "Quillhaven Co wishes to maximise C = 15x + 25y. The corners of its feasible region are shown below. Which corner is optimal?",
-      table: { caption: "Quillhaven Co: corners of the feasible region", head: ["Corner", "x", "y"], rows: [["A", "0", "300"], ["B", "150", "250"], ["C", "300", "100"], ["D", "350", "0"]] },
+      stem: "Quillanto Co wishes to maximise C = 15x + 25y. The corners of its feasible region are shown below. Which corner is optimal?",
+      table: { caption: "Quillanto Co: corners of the feasible region", head: ["Corner", "x", "y"], rows: [["A", "0", "300"], ["B", "150", "250"], ["C", "300", "100"], ["D", "350", "0"]] },
       options: ["A", "B", "C", "D"],
       answer: 1,
       wrong: { 0: "A makes the most of y, the product with the higher unit contribution, but gives $7,500.", 2: "C gives $4,500 + $2,500 = $7,000.", 3: "D makes the most x but gives only $5,250." },
@@ -817,8 +817,8 @@
     },
     {
       id: "c3c-14", o: "c3c", type: "mc", marks: 2, diff: 3,
-      stem: "Rosthwaite Co wishes to maximise C = 5x + 8y. The chart shows its two constraints: labour, x + 2y ≤ 800, and machine time, 3x + 2y ≤ 1,200, with x, y ≥ 0. What is the optimal plan?",
-      chart: { kind: "line", title: "Rosthwaite Co: constraints", x: "Units of x", y: "Units of y", series: [{ label: "Labour: x + 2y = 800", points: [[0, 400], [800, 0]] }, { label: "Machine: 3x + 2y = 1,200", points: [[0, 600], [400, 0]] }] },
+      stem: "Rostavex Co wishes to maximise C = 5x + 8y. The chart shows its two constraints: labour, x + 2y ≤ 800, and machine time, 3x + 2y ≤ 1,200, with x, y ≥ 0. What is the optimal plan?",
+      chart: { kind: "line", title: "Rostavex Co: constraints", x: "Units of x", y: "Units of y", series: [{ label: "Labour: x + 2y = 800", points: [[0, 400], [800, 0]] }, { label: "Machine: 3x + 2y = 1,200", points: [[0, 600], [400, 0]] }] },
       options: ["x = 0, y = 400", "x = 400, y = 0", "x = 200, y = 300", "x = 0, y = 600"],
       answer: 2,
       wrong: { 0: "This corner gives $3,200, less than where the lines cross.", 1: "This corner gives $2,000.", 3: "This point breaks the labour constraint: 2 x 600 = 1,200 hours." },
@@ -856,7 +856,7 @@
     },
     {
       id: "c3d-02", o: "c3d", type: "num", marks: 2, diff: 3,
-      stem: "Stanwardine Co maximises C = 20x + 30y, subject to labour 2x + 4y ≤ 1,000 hours, material 3x + 2y ≤ 900 kg, and x, y ≥ 0. Both constraints bind at the optimum. What is the shadow price of one labour hour? Give your answer to two decimal places.",
+      stem: "Stanvarix Co maximises C = 20x + 30y, subject to labour 2x + 4y ≤ 1,000 hours, material 3x + 2y ≤ 900 kg, and x, y ≥ 0. Both constraints bind at the optimum. What is the shadow price of one labour hour? Give your answer to two decimal places.",
       answer: { value: 6.25, dp: 2, unit: "$" },
       steps: [
         "Optimum: x = 200, y = 150, C = $8,500.",
@@ -870,7 +870,7 @@
     },
     {
       id: "c3d-03", o: "c3d", type: "mc", marks: 2, diff: 1,
-      stem: "At Tallowby Co's optimal production plan, 300 of its 2,000 machine hours are unused. What is the shadow price of a machine hour?",
+      stem: "At Tallorin Co's optimal production plan, 300 of its 2,000 machine hours are unused. What is the shadow price of a machine hour?",
       options: ["Nil", "The machine's running cost per hour", "Contribution per machine hour of the best product", "Fixed overhead per machine hour"],
       answer: 0,
       wrong: { 1: "Running cost is a cost, not the value of an extra hour.", 2: "Extra hours cannot raise output, since 300 are already spare.", 3: "Fixed overhead does not change with the hours available." },
@@ -879,8 +879,8 @@
     },
     {
       id: "c3d-04", o: "c3d", type: "num", marks: 2, diff: 3,
-      stem: "Underfell Co has 5,000 labour hours, its only scarce resource. Using the data below, what is the shadow price of one labour hour? Give your answer to two decimal places.",
-      table: { caption: "Underfell Co: per unit", head: ["Product", "Contribution ($)", "Labour hours", "Demand (units)"], rows: [["E", "27", "3", "1,000"], ["F", "14", "2", "2,000"], ["G", "12", "3", "1,000"]] },
+      stem: "Undralis Co has 5,000 labour hours, its only scarce resource. Using the data below, what is the shadow price of one labour hour? Give your answer to two decimal places.",
+      table: { caption: "Undralis Co: per unit", head: ["Product", "Contribution ($)", "Labour hours", "Demand (units)"], rows: [["E", "27", "3", "1,000"], ["F", "14", "2", "2,000"], ["G", "12", "3", "1,000"]] },
       answer: { value: 7, dp: 2, unit: "$" },
       steps: [
         "Per hour: E $9, F $7, G $4. Rank E, F, G.",
@@ -894,7 +894,7 @@
     },
     {
       id: "c3d-05", o: "c3d", type: "mc", marks: 2, diff: 2,
-      stem: "Vennick Co's shadow price for labour is $6.25 an hour. Labour is normally paid $12 an hour, and contribution is worked out after this cost. What is the most Vennick should pay for an extra hour of labour?",
+      stem: "Venikor Co's shadow price for labour is $6.25 an hour. Labour is normally paid $12 an hour, and contribution is worked out after this cost. What is the most Venikor should pay for an extra hour of labour?",
       options: ["$6.25", "$12.00", "$18.25", "$5.75"],
       answer: 2,
       wrong: { 0: "This is the premium above the normal rate, not the total hourly rate.", 1: "This is the normal rate, ignoring the extra contribution an hour earns.", 3: "This is the difference between the rate and the shadow price." },
@@ -903,7 +903,7 @@
     },
     {
       id: "c3d-06", o: "c3d", type: "mc", marks: 2, diff: 2,
-      stem: "A shadow price of $4 a kg has been worked out for material at Wexcombe Fold Co. Why might it not apply if the company obtained a further 10,000 kg?",
+      stem: "A shadow price of $4 a kg has been worked out for material at Wexantra Co. Why might it not apply if the company obtained a further 10,000 kg?",
       options: [
         "Because shadow prices change every month",
         "Because another constraint may become binding before 10,000 kg are used",
@@ -935,7 +935,7 @@
     },
     {
       id: "c3d-09", o: "c3d", type: "mc", marks: 2, diff: 2,
-      stem: "Harriet manages production at Yewbarrow Co. Labour is binding with a shadow price of $6.25 an hour; the normal rate, already in contribution, is $12. Staff offer to work 100 extra hours at time and a half. What should she conclude?",
+      stem: "Harriet manages production at Yeveron Co. Labour is binding with a shadow price of $6.25 an hour; the normal rate, already in contribution, is $12. Staff offer to work 100 extra hours at time and a half. What should she conclude?",
       options: [
         "Accept: each hour adds $0.25 of contribution after its cost",
         "Reject: time and a half is more than the normal rate",
@@ -949,7 +949,7 @@
     },
     {
       id: "c3d-10", o: "c3d", type: "num", marks: 2, diff: 3,
-      stem: "Zennor Gate Co maximises C = 12x + 16y, subject to material 4x + 2y ≤ 2,000 kg, labour x + 3y ≤ 1,500 hours, and x, y ≥ 0. Both constraints bind at the optimum, x = 300 and y = 400. What is the shadow price of one labour hour? Give your answer to two decimal places.",
+      stem: "Zenavo Co maximises C = 12x + 16y, subject to material 4x + 2y ≤ 2,000 kg, labour x + 3y ≤ 1,500 hours, and x, y ≥ 0. Both constraints bind at the optimum, x = 300 and y = 400. What is the shadow price of one labour hour? Give your answer to two decimal places.",
       answer: { value: 4, dp: 2, unit: "$" },
       steps: [
         "Current contribution = 12 x 300 + 16 x 400 = $10,000.",
@@ -992,7 +992,7 @@
     },
     {
       id: "c3d-13", o: "c3d", type: "mc", marks: 2, diff: 2,
-      stem: "Arnwood Co's material, normally bought at $5 a kg, has a shadow price of $4 a kg. Contribution is worked out after material cost. What does this mean?",
+      stem: "Arnovel Co's material, normally bought at $5 a kg, has a shadow price of $4 a kg. Contribution is worked out after material cost. What does this mean?",
       options: [
         "Each extra kg, if bought at $5, would add $4 to contribution",
         "Material should be bought only if it costs $4 a kg or less",
@@ -1006,7 +1006,7 @@
     },
     {
       id: "c3d-14", o: "c3d", type: "num", marks: 2, diff: 2,
-      stem: "Bellister Co's labour hours are binding, with a shadow price of $3.50 an hour. It can obtain 50 more hours at the normal rate, and labour would stay binding. By how much would total contribution rise? Give your answer to the nearest $.",
+      stem: "Bellistra Co's labour hours are binding, with a shadow price of $3.50 an hour. It can obtain 50 more hours at the normal rate, and labour would stay binding. By how much would total contribution rise? Give your answer to the nearest $.",
       answer: { value: 175, dp: 0, unit: "$" },
       steps: [
         "Each extra hour adds the shadow price of $3.50.",
@@ -1047,7 +1047,7 @@
     },
     {
       id: "c3e-02", o: "c3e", type: "num", marks: 2, diff: 2,
-      stem: "Cauldwell Co's optimal plan is 200 units of X and 150 units of Y. Each unit of X and of Y needs 1 machine hour, and 400 machine hours are available. What is the slack on machine hours? Give your answer to the nearest hour.",
+      stem: "Caulvenna Co's optimal plan is 200 units of X and 150 units of Y. Each unit of X and of Y needs 1 machine hour, and 400 machine hours are available. What is the slack on machine hours? Give your answer to the nearest hour.",
       answer: { value: 50, dp: 0, unit: "hours" },
       steps: [
         "Machine hours used = 200 x 1 + 150 x 1 = 350.",
@@ -1058,7 +1058,7 @@
     },
     {
       id: "c3e-03", o: "c3e", type: "num", marks: 2, diff: 2,
-      stem: "Darrowfield Co's linear programming model includes a demand constraint of y ≤ 350. The optimal plan is x = 200 and y = 300. What is the slack on the demand constraint? Give your answer in units.",
+      stem: "Darrovix Co's linear programming model includes a demand constraint of y ≤ 350. The optimal plan is x = 200 and y = 300. What is the slack on the demand constraint? Give your answer in units.",
       answer: { value: 50, dp: 0, unit: "units" },
       steps: [
         "Demand allows up to 350 units of y.",
@@ -1102,7 +1102,7 @@
     },
     {
       id: "c3e-07", o: "c3e", type: "mc", marks: 2, diff: 2,
-      stem: "Nadia, operations director at Ebbsfold Co, finds that the optimal plan leaves 600 machine hours a month unused. Another firm wants to hire machine time. What should she conclude?",
+      stem: "Nadia, operations director at Ebbravia Co, finds that the optimal plan leaves 600 machine hours a month unused. Another firm wants to hire machine time. What should she conclude?",
       options: [
         "Hiring out the hours earns extra income without cutting contribution from the plan",
         "Hiring out the hours would reduce output of the products",
@@ -1116,7 +1116,7 @@
     },
     {
       id: "c3e-08", o: "c3e", type: "mc", marks: 2, diff: 3,
-      stem: "Fowlmere Co's optimal plan leaves 400 labour hours of slack each month, because material is the binding constraint. The production manager is judged partly on idle time. What does this mean for performance management?",
+      stem: "Folvanta Co's optimal plan leaves 400 labour hours of slack each month, because material is the binding constraint. The production manager is judged partly on idle time. What does this mean for performance management?",
       options: [
         "The manager should be blamed for the idle hours",
         "The idle hours result from the plan, so the manager should not be blamed for them",
@@ -1130,7 +1130,7 @@
     },
     {
       id: "c3e-09", o: "c3e", type: "num", marks: 2, diff: 2,
-      stem: "Gatesgarth Co must supply at least 100 units of X under a contract, so its model includes x ≥ 100. The optimal plan is x = 200 and y = 150. What is the surplus on the contract constraint? Give your answer in units.",
+      stem: "Gatrelli Co must supply at least 100 units of X under a contract, so its model includes x ≥ 100. The optimal plan is x = 200 and y = 150. What is the surplus on the contract constraint? Give your answer in units.",
       answer: { value: 100, dp: 0, unit: "units" },
       steps: [
         "Minimum required = 100 units of X.",
@@ -1142,17 +1142,17 @@
     },
     {
       id: "c3e-10", o: "c3e", type: "match", marks: 2, diff: 2,
-      stem: "Haverigg Co's optimal plan is x = 400 and y = 300. Using the constraints below, is each constraint binding or does it have slack?",
-      table: { caption: "Haverigg Co: constraints", head: ["Resource", "Constraint"], rows: [["Labour hours", "3x + 2y ≤ 1,800"], ["Material (kg)", "x + 2y ≤ 1,000"], ["Machine hours", "x + y ≤ 800"], ["Demand for y", "y ≤ 450"]] },
+      stem: "Havrenne Co's optimal plan is x = 500 and y = 200. Using the constraints below, is each constraint binding or does it have slack?",
+      table: { caption: "Havrenne Co: constraints", head: ["Resource", "Constraint"], rows: [["Labour hours", "2x + 5y ≤ 2,000"], ["Material (kg)", "4x + y ≤ 2,400"], ["Machine hours", "x + y ≤ 700"], ["Demand for y", "y ≤ 250"]] },
       rows: ["Labour hours", "Material", "Machine hours", "Demand for y"],
       cols: ["Binding", "Has slack"],
-      answer: [0, 0, 1, 1],
-      why: "Labour uses 1,200 + 600 = 1,800 and material 400 + 600 = 1,000: both fully used. Machine hours use 700 of 800, and demand allows 450 against 300 made.",
+      answer: [0, 1, 0, 1],
+      why: "Labour uses 1,000 + 1,000 = 2,000 and machines 500 + 200 = 700: both fully used. Material uses 2,000 + 200 = 2,200 of 2,400, and demand allows 250 against 200 made.",
       rev: []
     },
     {
       id: "c3e-11", o: "c3e", type: "mr", marks: 2, diff: 2,
-      stem: "Ivelbury Co's optimal plan leaves 1,500 kg of a material unused each month. Which TWO of the following are sensible responses?",
+      stem: "Ivelora Co's optimal plan leaves 1,500 kg of a material unused each month. Which TWO of the following are sensible responses?",
       options: [
         "Cut future purchases of the material to what the plan needs",
         "Pay a premium to secure more of the material",
@@ -1167,7 +1167,7 @@
     },
     {
       id: "c3e-12", o: "c3e", type: "num", marks: 2, diff: 2,
-      stem: "Jurby Co's optimal plan is 250 units of X and 400 units of Y. Each X uses 3 kg of material and each Y 2 kg; 1,800 kg are available. What is the slack on material? Give your answer in kg.",
+      stem: "Jurvanto Co's optimal plan is 250 units of X and 400 units of Y. Each X uses 3 kg of material and each Y 2 kg; 1,800 kg are available. What is the slack on material? Give your answer in kg.",
       answer: { value: 250, dp: 0, unit: "kg" },
       steps: [
         "Material used = 250 x 3 + 400 x 2 = 750 + 800 = 1,550 kg.",
@@ -1206,7 +1206,7 @@
     },
     {
       id: "c3e-15", o: "c3e", type: "num", marks: 2, diff: 3,
-      stem: "Kettlewell Co wishes to maximise C = 10x + 14y, subject to labour 3x + 2y ≤ 2,400 hours, machine time x + 2y ≤ 1,600 hours, material 2x + 2y ≤ 1,800 kg, and x, y ≥ 0. What is the slack on labour at the optimal solution? Give your answer in hours.",
+      stem: "Kettrova Co wishes to maximise C = 10x + 14y, subject to labour 3x + 2y ≤ 2,400 hours, machine time x + 2y ≤ 1,600 hours, material 2x + 2y ≤ 1,800 kg, and x, y ≥ 0. What is the slack on labour at the optimal solution? Give your answer in hours.",
       answer: { value: 400, dp: 0, unit: "hours" },
       steps: [
         "Corners include (0, 800), the machine and material crossing, the labour and material crossing, and (800, 0).",
@@ -1341,7 +1341,7 @@
           stem: "Advise the board on the two offers, and explain what the shadow prices and slack mean for the way Tavrossa's managers and their performance are managed.",
           guide: [
             { p: "Agency labour at $22 an hour costs more than the $20 an extra hour is worth ($14 + $6 shadow price), so each hour would cut contribution by $2: reject the offer.", m: 1 },
-            { p: "Extra hardwood at $8.50 a kg is below the $9 it is worth ($5 + $4), so each kg adds $0.50: accept, provided hardwood stays binding over the 1,000 kg.", m: 1 },
+            { p: "Extra hardwood at $8.50 a kg is below the $9 it is worth ($5 + $4), so each kg adds $0.50, about $500 for 1,000 kg: accept, provided hardwood stays binding over the 1,000 kg.", m: 1 },
             { p: "Shadow prices hold only while the same constraints bind; with more hardwood, machine hours, demand or labour may become binding and the value changes, so the plan should be re-solved.", m: 1 },
             { p: "The production director's ranking by labour hour alone is no longer right: with two scarce resources the best mix comes from linear programming.", m: 1 },
             { p: "Shadow prices show the true cost of wasting scarce labour and hardwood ($20 an hour, $9 a kg), so waste or inefficiency in these areas should be targeted and reported first.", m: 1 },
@@ -1350,7 +1350,7 @@
             { p: "Unmet Cora demand of 300 tables is a planned result, not a sales failure; sales staff should not be judged on it, and the company may wish to keep customers' goodwill, for example by offering later delivery.", m: 1 },
             { p: "Easing the binding constraints (recruiting and training staff, finding more hardwood suppliers) adds the most value and should be a priority.", m: 1 }
           ],
-          model: "The agency's labour should be declined. An extra skilled hour is worth its normal cost of $14 plus its shadow price of $6, $20 in total, but the agency charges $22, so every hour bought would reduce contribution by $2. The second hardwood supplier's offer should be accepted. An extra kg is worth $5 plus $4, $9, and the supplier charges $8.50, so each kg adds $0.50 of contribution. This assumes hardwood stays binding over the full 1,000 kg; as more hardwood arrives the mix moves towards Cora, and machine hours, Cora demand or labour may become the limit, so the plan should be re-solved before signing. The results also show that ranking by contribution per labour hour is no longer right, because two resources are short at once. For performance management, the shadow prices show what the scarce resources are really worth: wasting an hour of skilled labour costs Tavrossa $20 and a kg of hardwood $9, so efficiency and waste in these areas matter most and should be reported first, and the value could be used in internal charges so managers see it. Machine time has 600 hours of slack and a shadow price of nil: managers should not be held to account for idle machine time that the plan itself creates, and the spare hours could be hired out or used for maintenance. Equally, the 300 Cora tables of unmet demand are a planned result, not a sales failure. The biggest gains will come from easing the binding constraints, by recruiting and training skilled staff and finding further hardwood supplies.",
+          model: "The agency's labour should be declined. An extra skilled hour is worth its normal cost of $14 plus its shadow price of $6, $20 in total, but the agency charges $22, so every hour bought would reduce contribution by $2. The second hardwood supplier's offer should be accepted. An extra kg is worth $5 plus $4, $9, and the supplier charges $8.50, so each kg adds $0.50 of contribution. This assumes labour and hardwood stay binding over the full 1,000 kg. As more hardwood arrives the mix moves towards Vela benches, which use more hardwood and fewer hours, and with 1,000 kg more the plan becomes about 1,357 Vela and 914 Cora with the same two constraints binding, so the gain of about $500 holds; the plan should still be re-solved before signing. The results also show that ranking by contribution per labour hour is no longer right, because two resources are short at once. For performance management, the shadow prices show what the scarce resources are really worth: wasting an hour of skilled labour costs Tavrossa $20 and a kg of hardwood $9, so efficiency and waste in these areas matter most and should be reported first, and the value could be used in internal charges so managers see it. Machine time has 600 hours of slack and a shadow price of nil: managers should not be held to account for idle machine time that the plan itself creates, and the spare hours could be hired out or used for maintenance. Equally, the 300 Cora tables of unmet demand are a planned result, not a sales failure. The biggest gains will come from easing the binding constraints, by recruiting and training skilled staff and finding further hardwood supplies.",
           rev: []
         },
         {

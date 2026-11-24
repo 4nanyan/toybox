@@ -140,14 +140,14 @@
         { t: "Next best alternative", d: "The most valuable of the uses not chosen; its benefit is the opportunity cost." }
       ],
       example: {
-        scenario: "Brannock Co could use a spare unit of its warehouse for a new product line for one year. A neighbour has offered to rent the unit for $14,000 a year, and letting it would mean paying $1,500 for cleaning and repairs. Instead, the space could hold stock now kept in a rented store, saving $11,000 a year.",
+        scenario: "Branvoro Co could use a spare unit of its warehouse for a new product line for one year. A neighbour has offered to rent the unit for $14,000 a year, and letting it would mean paying $1,500 for cleaning and repairs. Instead, the space could hold stock now kept in a rented store, saving $11,000 a year.",
         steps: [
           "Alternative 1, let the unit: net benefit = $14,000 - $1,500 = $12,500.",
           "Alternative 2, store own stock there: saving of $11,000.",
           "Only one could be chosen, so take the best: $12,500.",
           "Opportunity cost of using the unit for the new line = $12,500 for the year."
         ],
-        answer: "The new line must be charged $12,500 for the space: the net rent Brannock gives up, the best alternative use."
+        answer: "The new line must be charged $12,500 for the space: the net rent Branvoro gives up, the best alternative use."
       },
       traps: [
         { wrong: "Add up every alternative given up.", right: "Only one alternative could be taken, so use the best one." },
@@ -395,7 +395,7 @@
     },
     {
       id: "c1b-04", o: "c1b", type: "mc", marks: 2, diff: 2,
-      stem: "A special order at Fennick Co needs 250 hours of labour. Staff are paid a guaranteed wage of $18 an hour and will have 200 idle hours next month, which are paid for anyway. The remaining hours would be worked as overtime, paid at time and a half. What is the relevant labour cost of the order?",
+      stem: "A special order at Fennavo Co needs 250 hours of labour. Staff are paid a guaranteed wage of $18 an hour and will have 200 idle hours next month, which are paid for anyway. The remaining hours would be worked as overtime, paid at time and a half. What is the relevant labour cost of the order?",
       options: ["$4,500", "$1,350", "$6,750", "$900"],
       answer: 1,
       wrong: { 0: "This charges all 250 hours at the basic rate, but 200 of them are paid anyway.", 2: "This charges all 250 hours at the overtime rate.", 3: "This charges the 50 overtime hours at the basic rate, leaving out the premium." },
@@ -451,7 +451,7 @@
     },
     {
       id: "c1b-09", o: "c1b", type: "mc", marks: 2, diff: 2,
-      stem: "Sallowmere Co needs a special machine for a three-month contract. It could buy one for $24,000 and sell it at the end of the contract for $15,000, or hire one for $2,500 a month. What is the relevant cost of the machine for the contract?",
+      stem: "Sallovix Co needs a special machine for a three-month contract. It could buy one for $24,000 and sell it at the end of the contract for $15,000, or hire one for $2,500 a month. What is the relevant cost of the machine for the contract?",
       options: ["$9,000", "$24,000", "$7,500", "$1,500"],
       answer: 2,
       wrong: { 0: "This is the net cost of buying and selling, dearer than hiring.", 1: "This ignores the $15,000 received when the machine is sold.", 3: "This is the difference between the two options, not the cost of either." },
@@ -474,7 +474,7 @@
     },
     {
       id: "c1b-11", o: "c1b", type: "mc", marks: 2, diff: 2,
-      stem: "A job at Pennaway Co needs 80 hours of labour. 50 hours will come from salaried staff with spare time this month; their salary works out at $25 an hour. The other 30 hours will be worked by casual staff hired for the job at $21 an hour. What is the relevant labour cost of the job?",
+      stem: "A job at Pennavo Co needs 80 hours of labour. 50 hours will come from salaried staff with spare time this month; their salary works out at $25 an hour. The other 30 hours will be worked by casual staff hired for the job at $21 an hour. What is the relevant labour cost of the job?",
       options: ["$630", "$1,880", "$2,000", "$1,680"],
       answer: 0,
       wrong: { 1: "This adds the salaried hours at $25, but those staff are paid anyway.", 2: "This charges all 80 hours at the salary rate, though only the casual hours cost extra.", 3: "This charges all 80 hours at the casual rate, though only 30 hours are hired." },
@@ -506,8 +506,8 @@
     },
     {
       id: "c1b-14", o: "c1b", type: "num", marks: 2, diff: 2,
-      stem: "Tarnhold Co is setting the minimum price for a one-off contract, using the data below. What is the minimum price that leaves Tarnhold no worse off? Give your answer to the nearest $.",
-      table: { caption: "Tarnhold Co: contract data", head: ["Item", "Detail"], rows: [["Material A", "200 kg, in regular use; held at $7 a kg, now $9 a kg"], ["Labour", "50 hours by temporary staff hired at $25 an hour"], ["Machine", "20 hours on a machine with spare capacity; running cost $4 an hour"], ["Fixed overhead", "$600 apportioned; total fixed overhead unchanged"]] },
+      stem: "Tarnvexa Co is setting the minimum price for a one-off contract, using the data below. What is the minimum price that leaves Tarnvexa no worse off? Give your answer to the nearest $.",
+      table: { caption: "Tarnvexa Co: contract data", head: ["Item", "Detail"], rows: [["Material A", "200 kg, in regular use; held at $7 a kg, now $9 a kg"], ["Labour", "50 hours by temporary staff hired at $25 an hour"], ["Machine", "20 hours on a machine with spare capacity; running cost $4 an hour"], ["Fixed overhead", "$600 apportioned; total fixed overhead unchanged"]] },
       answer: { value: 3130, dp: 0, unit: "$" },
       steps: [
         "Material A, in regular use: 200 x $9 = $1,800.",
@@ -521,7 +521,7 @@
     },
     {
       id: "c1b-15", o: "c1b", type: "mc", marks: 2, diff: 2,
-      stem: "Pietro, an accountant at Venmoor Co, is costing a contract. It will use a machine that would otherwise stand idle and will not be sold. Pietro wants to charge the contract with the machine's time-based depreciation of $1,500, because using it wears it out. What should be included for the machine?",
+      stem: "Pietro, an accountant at Venorix Co, is costing a contract. It will use a machine that would otherwise stand idle and will not be sold. Pietro wants to charge the contract with the machine's time-based depreciation of $1,500, because using it wears it out. What should be included for the machine?",
       options: [
         "The $1,500, because using the machine wears it out",
         "Only the extra running costs of using the machine",
@@ -562,7 +562,7 @@
     },
     {
       id: "c1c-03", o: "c1c", type: "num", marks: 2, diff: 2,
-      stem: "Mordant Co's machine time is fully used making product Q, which earns a contribution of $40 a unit and takes 4 machine hours a unit. A special order needs 60 machine hours, which would be taken from Q. What is the opportunity cost of the machine time for the order? Give your answer to the nearest $.",
+      stem: "Mordavex Co's machine time is fully used making product Q, which earns a contribution of $40 a unit and takes 4 machine hours a unit. A special order needs 60 machine hours, which would be taken from Q. What is the opportunity cost of the machine time for the order? Give your answer to the nearest $.",
       answer: { value: 600, dp: 0, unit: "$" },
       steps: [
         "Contribution lost per machine hour = $40 ÷ 4 = $10.",
@@ -573,7 +573,7 @@
     },
     {
       id: "c1c-04", o: "c1c", type: "mc", marks: 2, diff: 1,
-      stem: "Skelby Co will have 300 spare machine hours next month and nothing else to use them on. A contract would use 200 of those hours. What is the opportunity cost of the machine time for the contract?",
+      stem: "Skelvanta Co will have 300 spare machine hours next month and nothing else to use them on. A contract would use 200 of those hours. What is the opportunity cost of the machine time for the contract?",
       options: [
         "A share of the machine's annual depreciation",
         "The rate other firms charge to hire such a machine",
@@ -581,7 +581,7 @@
         "Nil"
       ],
       answer: 3,
-      wrong: { 0: "Depreciation is not a cash flow and is charged anyway.", 1: "Skelby has no one to hire the machine to, so no hire income is given up.", 2: "Absorbing overhead does not change spending, and nothing is given up." },
+      wrong: { 0: "Depreciation is not a cash flow and is charged anyway.", 1: "Skelvanta has no one to hire the machine to, so no hire income is given up.", 2: "Absorbing overhead does not change spending, and nothing is given up." },
       why: "The hours have no other use, so using them gives nothing up. Spare capacity has no opportunity cost.",
       rev: []
     },
@@ -602,7 +602,7 @@
     },
     {
       id: "c1c-06", o: "c1c", type: "num", marks: 2, diff: 2,
-      stem: "Wrenhallow Co owns an empty building, which it will keep whatever happens. A two-year project would use it. Otherwise it would be let for the two years at $18,000 a year, and letting would mean spending $2,000 a year on upkeep that the project would not need. What is the opportunity cost of using the building for the project? Give your answer to the nearest $.",
+      stem: "Wrenalto Co owns an empty building, which it will keep whatever happens. A two-year project would use it. Otherwise it would be let for the two years at $18,000 a year, and letting would mean spending $2,000 a year on upkeep that the project would not need. What is the opportunity cost of using the building for the project? Give your answer to the nearest $.",
       answer: { value: 32000, dp: 0, unit: "$" },
       steps: [
         "Net benefit of letting each year = $18,000 - $2,000 = $16,000.",
@@ -713,8 +713,8 @@
     },
     {
       id: "c1c-15", o: "c1c", type: "num", marks: 2, diff: 3,
-      stem: "Castellan Co's skilled staff are fully employed making product R. A contract needs 90 skilled hours, taken from R. R's data per unit are below. What is the opportunity cost (the contribution forgone) of using the skilled hours on the contract? Give your answer to the nearest $.",
-      table: { caption: "Castellan Co: product R, per unit", head: ["Item", "$"], rows: [["Selling price", "70"], ["Materials", "16"], ["Skilled labour (2 hours at $15 an hour)", "30"], ["Variable overhead", "4"]] },
+      stem: "Castevro Co's skilled staff are fully employed making product R. A contract needs 90 skilled hours, taken from R. R's data per unit are below. What is the opportunity cost (the contribution forgone) of using the skilled hours on the contract? Give your answer to the nearest $.",
+      table: { caption: "Castevro Co: product R, per unit", head: ["Item", "$"], rows: [["Selling price", "70"], ["Materials", "16"], ["Skilled labour (2 hours at $15 an hour)", "30"], ["Variable overhead", "4"]] },
       answer: { value: 900, dp: 0, unit: "$" },
       steps: [
         "Contribution per unit of R = $70 - $16 - $30 - $4 = $20.",

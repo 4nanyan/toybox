@@ -481,7 +481,7 @@
       id: "d1a-04", o: "d1a", type: "mc", marks: 2, diff: 2,
       stem: "Thrandell Co's strategy is to grow by offering the fastest delivery in its market. Its distribution manager has budgeted to cut costs by replacing next-day delivery with a three-day service. What does this show?",
       options: [
-        "The budget is not consistent with the strategy above it",
+        "The budget does not support the strategy above it",
         "The budget is a good operational plan for distribution",
         "The strategy should be changed to fit the budget",
         "The budget is too detailed for the tactical level"
@@ -617,7 +617,7 @@
       id: "d1a-14", o: "d1a", type: "mc", marks: 2, diff: 2,
       stem: "Which of the following is MOST likely to create conflict between the purposes of a budget?",
       options: [
-        "Using the same target both to motivate staff and for cash planning",
+        "One target used both to motivate and to plan cash",
         "Using the budget to authorise spending by department heads",
         "Using actual results against budget to find variances",
         "Using the budget to co-ordinate sales and production"
@@ -675,7 +675,7 @@
       options: [
         "Comparing June's actual costs with June's budget",
         "Revising next year's budget after this year's variances",
-        "Forecasting a cash shortfall in August and arranging a loan now",
+        "Arranging a loan now for a forecast August shortfall",
         "Investigating an adverse labour variance at month end"
       ],
       answer: 2,
@@ -711,7 +711,7 @@
       id: "d1b-08", o: "d1b", type: "mc", marks: 2, diff: 3,
       stem: "Ashvrell Co makes over 300 products in small batches. Its overheads, mostly set-ups, quality checks and material handling, are three times its direct labour cost, and are budgeted as a percentage of labour cost. Which change would MOST improve its overhead budget?",
       options: [
-        "Budget overheads from the activities and drivers that cause them",
+        "Budget overheads by activity and cost driver",
         "Budget overheads as last year's figure plus inflation",
         "Budget overheads as a percentage of sales revenue",
         "Impose the overhead budget from head office"
@@ -749,7 +749,7 @@
       stem: "Callum, finance director of Brentwick Co, wants a budgeting system that questions whether each support activity is needed and how it could be done more cheaply. He has the staff time for it every few years, not every year. What should he do?",
       options: [
         "Use zero-based budgeting each year for every department",
-        "Use zero-based reviews in rotation, with incremental budgets between",
+        "Review areas zero-based in turn, incremental between",
         "Use incremental budgeting with a fixed 5% cut",
         "Use a rolling budget updated every quarter"
       ],
@@ -793,8 +793,8 @@
       options: [
         "A wholly top-down budget set by the board",
         "A wholly bottom-up budget accepted as submitted",
-        "Board targets, with managers drafting budgets that are then negotiated",
-        "An incremental budget based on last year's results"
+        "Board targets, then negotiated drafts from managers",
+        "An incremental budget based on last year's actual results"
       ],
       answer: 2,
       wrong: { 0: "Imposing the budget wastes managers' knowledge and lowers commitment.", 1: "Accepting drafts as submitted risks slack and missing the group target.", 3: "Last year's figures use neither managers' knowledge nor the new target." },
@@ -863,8 +863,8 @@
       id: "d1c-05", o: "d1c", type: "mc", marks: 2, diff: 1,
       stem: "The master budget consists of ________. Which words correctly complete this sentence?",
       options: [
-        "the sales, production and labour budgets",
-        "the budgeted statement of profit or loss, statement of financial position and cash budget",
+        "the sales, production, labour and overhead budgets",
+        "the budgeted profit or loss, financial position and cash budget",
         "the budget for the principal budget factor",
         "the budget prepared by the board before any functional budget"
       ],
@@ -899,7 +899,7 @@
       stem: "Imogen manages the IT department of Corbett Co. Her budget is imposed by the board each year with no discussion. Which problem is she MOST likely to raise?",
       options: [
         "The budget will contain a great deal of slack",
-        "The budget takes too long to prepare",
+        "The budget takes far too long to prepare each year",
         "She has no ownership of targets that ignore what she knows",
         "Her targets change every quarter"
       ],
@@ -955,7 +955,7 @@
       id: "d1c-12", o: "d1c", type: "mc", marks: 2, diff: 2,
       stem: "Which of the following BEST describes a functional budget?",
       options: [
-        "A budget for a single function, such as production or selling",
+        "A budget for one function, such as selling",
         "A budget that changes with the level of activity",
         "A summary of all the budgets of the organisation",
         "A budget of cash receipts and payments"
@@ -1133,7 +1133,7 @@
       id: "d1d-12", o: "d1d", type: "mc", marks: 2, diff: 2,
       stem: "Nadia is preparing an activity-based budget for the purchasing department of Ellervane Co. Which of the following is NOT a step she needs?",
       options: [
-        "Identify the activities the department carries out",
+        "Identify the activities the purchasing department carries out",
         "Find the cost driver of each activity",
         "Forecast the volume of each cost driver",
         "Absorb the department's cost on direct labour hours"
@@ -1181,7 +1181,7 @@
       stem: "Which of the following BEST describes the beyond budgeting model?",
       options: [
         "Preparing the annual budget in more detail than before",
-        "Replacing the fixed annual budget with adaptive targets and forecasts",
+        "Replacing the annual budget with adaptive targets",
         "Preparing a separate budget for each product line",
         "Imposing budgets from head office to save time"
       ],
@@ -1240,7 +1240,7 @@
         "It needs a large change in culture and trust in managers",
         "It ties managers more tightly to fixed targets",
         "It lengthens the annual budget round",
-        "It stops the organisation from measuring performance"
+        "It stops the organisation from measuring its performance at all"
       ],
       answer: 0,
       wrong: { 1: "It removes fixed targets.", 2: "It replaces the annual budget round, saving time.", 3: "Performance is still measured, with KPIs and relative targets." },
@@ -1253,7 +1253,7 @@
       options: [
         "Its staff are not capable of making decisions",
         "It must keep within a fixed, approved spending limit",
-        "It has no competitors to benchmark against",
+        "It has no competitors to benchmark its performance against",
         "It cannot prepare rolling forecasts"
       ],
       answer: 1,
@@ -1314,7 +1314,7 @@
       options: [
         "A decentralised consultancy with expert team leaders",
         "A retail chain whose stores can be compared",
-        "A manufacturer in a stable market run by a few central managers",
+        "A centrally run manufacturer in a stable market",
         "A software firm in a fast-changing market"
       ],
       answer: 2,
@@ -1356,7 +1356,7 @@
       options: [
         "Targets would be set by the board with no discussion",
         "Targets would be fixed for three years instead of one",
-        "There would be no fixed figure to negotiate, as results are judged relative to others",
+        "No fixed figure would exist to argue over",
         "Bonuses would no longer be paid to sales managers"
       ],
       answer: 2,
@@ -1372,7 +1372,7 @@
         "A target the manager can meet with no extra effort",
         "A target well beyond anything achieved before",
         "A target somewhat above expected that the manager accepts as attainable",
-        "No target at all, so the manager is free to decide"
+        "No target at all, so the manager is free to decide what to do"
       ],
       answer: 2,
       wrong: { 0: "An easy target asks for little effort and builds in slack.", 1: "A target seen as unreachable tends to demotivate.", 3: "Without a target there is nothing to aim at or measure against." },
@@ -1483,7 +1483,7 @@
       stem: "Greyvarne Co sets each sales team a target 30% above last year in a market expected to grow by 3%. What is the MOST likely result?",
       options: [
         "Sales teams work harder and meet the target",
-        "Sales teams see the target as unreachable and effort falls",
+        "Teams see it as unreachable and effort falls",
         "Sales teams build slack into the target",
         "The target improves the accuracy of cash planning"
       ],
@@ -1524,7 +1524,7 @@
       id: "d1f-13", o: "d1f", type: "mc", marks: 2, diff: 1,
       stem: "Which of the following describes goal congruence in budgeting?",
       options: [
-        "Every department's budget totals the same amount",
+        "Every department's budget totals exactly the same amount of money",
         "Managers pursuing their own targets also serve the organisation's aims",
         "Budgets are set by the board without consultation",
         "Actual results always match the budget"
@@ -1678,7 +1678,7 @@
       options: [
         "Set tighter fixed budgets",
         "Revise the budget for the actual rainfall before judging performance",
-        "Stop measuring performance until rainfall is known",
+        "Stop measuring performance until the year's rainfall is known",
         "Use last year's results as next year's budget"
       ],
       answer: 1,
@@ -1704,8 +1704,8 @@
       id: "d1g-12", o: "d1g", type: "mc", marks: 2, diff: 3,
       stem: "Larch Fashion Co's product ranges change every season and demand depends on trends it cannot foresee. It currently sets one fixed budget a year. Which change would BEST suit its environment?",
       options: [
-        "Move to zero-based budgeting, done once a year",
-        "Prepare quarterly rolling budgets with scenarios for demand",
+        "Move to zero-based budgeting, done once a year in the autumn",
+        "Quarterly rolling budgets with demand scenarios",
         "Prepare the fixed budget earlier in the year",
         "Extend the fixed budget to cover two years"
       ],
@@ -1718,7 +1718,7 @@
       id: "d1g-13", o: "d1g", type: "mc", marks: 2, diff: 2,
       stem: "Which of the following BEST explains why comparability can suffer when a company changes its budgeting system?",
       options: [
-        "Budgets built on a new basis cannot be compared directly with old ones",
+        "New-basis budgets do not compare directly with old ones",
         "The new system prevents actual results from being recorded",
         "Variances can no longer be calculated",
         "Inflation can no longer be allowed for"
@@ -1732,8 +1732,8 @@
       id: "d1g-14", o: "d1g", type: "mc", marks: 2, diff: 2,
       stem: "Tomasz is finance director of Ribbrel Engineering, whose largest customer may cancel its contract next year. Which approach to the budget BEST deals with this uncertainty?",
       options: [
-        "Budget as if the contract will certainly continue",
-        "Prepare budgets with and without the contract and plan for both",
+        "Budget as if the contract will certainly continue for the year",
+        "Budget both with and without the contract",
         "Leave the contract out of all planning until it is decided",
         "Budget sales at last year's level"
       ],
@@ -1856,9 +1856,9 @@
       stem: "Ruth, a divisional manager at Kenvarra Co, will receive a large bonus if this year's profit beats budget. In the last week of the year she offers customers big discounts to take next year's orders early. What is the main ethical concern?",
       options: [
         "The discounts will raise next year's profit",
-        "She is moving profit between years to earn her bonus, at a cost to the company",
+        "She shifts profit between years for her bonus",
         "Customers should never be offered discounts",
-        "The budget did not include enough sales"
+        "The budget did not include enough sales for the final week"
       ],
       answer: 1,
       wrong: { 0: "Pulling orders forward lowers next year's sales, and the discounts reduce margin.", 2: "Discounts are normal; the problem is their purpose here.", 3: "The issue is her manipulation, not how the budget was set." },
@@ -1898,9 +1898,9 @@
       stem: "Fairvane Mining's budget for a new quarry includes extraction costs but not the cost of restoring the land when the quarry closes in ten years. What is the main weakness?",
       options: [
         "The budget overstates the quarry's costs",
-        "The budget understates the true cost and pushes it onto the future",
+        "The budget understates cost and leaves it to the future",
         "Restoration costs are not the company's concern",
-        "Extraction costs should be left out instead"
+        "Extraction costs should be left out of the budget instead"
       ],
       answer: 1,
       wrong: { 0: "Leaving out a cost understates, not overstates, the total.", 2: "The company is responsible for the land it uses and often has a legal duty to restore it.", 3: "Extraction costs are a real cost of operating the quarry." },
@@ -2041,7 +2041,7 @@
           options: [
             "Against this year's budget plus 3%",
             "Against a fixed target the manager agrees in the autumn",
-            "Against other divisions, competitors and benchmarks, after the period",
+            "Against peers and benchmarks, after the period",
             "Against the budget set by the board"
           ],
           answer: 2,
@@ -2054,7 +2054,7 @@
           stem: "Which action by Marisol is MOST likely to reduce the long-serving managers' resistance to a new budgeting system?",
           options: [
             "Introduce the new system across all divisions at once next month",
-            "Explain the reasons, train managers and pilot the system in one division",
+            "Explain why, train managers and pilot it in one division",
             "Keep the present bonus scheme tied to beating a fixed budget",
             "Replace the long-serving managers before making the change"
           ],
