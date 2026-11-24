@@ -959,6 +959,24 @@
       wrong: { 0: "Monitoring costs are borne by principals to watch agents, such as audit fees.", 2: "Residual loss is the value principals still lose despite monitoring and bonding." },
       why: "Jensen and Meckling divide agency costs into monitoring costs (paid by principals), bonding costs (taken on by agents, such as binding contract terms or extra reporting) and residual loss.",
       rev: ["solve", "fact"]
+    },
+    {
+      id: "a2a-17", o: "a2a", type: "match", marks: 2, diff: 2,
+      stem: "Lindell Dairies plans to close its creamery at Penhallow and move all production to its larger site 80 km away. Before the board decides, Ruth, the company secretary, lists those who have written to the company about the plan. Match each of them to the type of stakeholder they are in relation to Lindell.",
+      rows: ["The bank that lent Lindell the money to build the Penhallow site", "The food safety authority that must inspect the new production line", "The Penhallow site manager, who has been offered a post at the larger site", "The farmers' cooperative that sells all its members' milk to Lindell"],
+      cols: ["Internal", "Connected", "External"],
+      answer: [1, 2, 0, 1],
+      why: "A lender and a supplier are linked to Lindell by contract, so they are connected. The site manager works inside the company, so is internal. A regulator has power but no contract with Lindell, so it is external.",
+      rev: []
+    },
+    {
+      id: "a2b-17", o: "a2b", type: "mc", marks: 2, diff: 3,
+      stem: "Coldharbour Water will lay a new pipeline across farmland near the village of Ashby. Until now villagers have shown little interest. Edwin, who chairs the Ashby residents' group, has just learned that the work will close the main road into the village for six months, and he is writing to every household to complain. The road closure was approved by the planning authority last month and can no longer be challenged, and no villager's land is needed. According to Mendelow, how should Coldharbour now treat the residents' group?",
+      options: ["Minimal effort, as most villagers have shown little interest", "Keep satisfied, as the group can sway the planning authority", "Manage closely as a key player in the project", "Keep informed about the work and its timing"],
+      answer: 3,
+      wrong: { 0: "This reads the group's interest as it was; the road closure has made it high.", 1: "The approval cannot be challenged, so the group has little power over the project.", 2: "A key player needs high power as well as high interest." },
+      why: "Mendelow maps power against interest. The group's interest is now high, but with the closure approved and no land needed it has little power: high interest, low power means keep informed.",
+      rev: []
     }
   ],
   mtq: [

@@ -241,7 +241,7 @@
       answer: 3,
       wrong: { 0: "Collaborating seeks a solution that fully meets both sides' concerns; here neither is fully satisfied.", 1: "Accommodating means one side simply gives way; here both sides give something up.", 2: "Competing means one side wins at the other's expense; here each side concedes part." },
       why: "Compromising is moderate in both assertiveness and cooperativeness: each side gives up part of what it wants. It suits equal power and time pressure, as here.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4a-18", o: "e4a", type: "mc", marks: 2, diff: 3,
@@ -250,7 +250,7 @@
       answer: 0,
       wrong: { 1: "Compromising has each side give up part of its need; here both needs are too important to trade away.", 2: "Accommodating has one side give way, so the other side's essential need would be lost.", 3: "Competing imposes one side's view, losing the commitment both teams must give." },
       why: "Collaborating, high in assertiveness and cooperativeness, suits a case where both sides' concerns are too important to trade off, commitment is needed and there is time to find a solution meeting both.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e4a-19", o: "e4a", type: "mc", marks: 2, diff: 2,
@@ -259,7 +259,7 @@
       answer: 1,
       wrong: { 0: "No shared budget, staff or equipment is being fought over.", 2: "The case says the managers get on well.", 3: "The case says roles are clearly set out." },
       why: "Sales is rewarded for volume and fast delivery, production for low cost through long runs. The teams pursue goals that pull against each other, so different objectives are the source.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

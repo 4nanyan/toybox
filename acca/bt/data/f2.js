@@ -687,7 +687,7 @@
       answer: 1,
       wrong: { 0: "Rules make compliance easier to check, not harder; that is their main advantage.", 2: "A list of rules needs less judgement than principles, not more.", 3: "A body can discipline members under a rules-based code as well." },
       why: "A list cannot foresee every case, so members can keep to its letter while breaking its spirit, and a missing rule may be read as permission. Principles work in new situations and are harder to dodge.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2e-16", o: "f2e", type: "mc", marks: 2, diff: 2,
@@ -696,7 +696,7 @@
       answer: 2,
       wrong: { 0: "His line manager is the person involved, so he must go above or around him.", 1: "External reporting normally follows when internal routes fail or are compromised; an independent internal route is still open.", 3: "Contacting the firm could tip off those involved and let them hide evidence." },
       why: "Concerns go to the line manager unless that person is involved; then they go higher or through the whistleblowing channel. Mateo has checked the facts and kept notes, so this is his next step.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f2e-17", o: "f2e", type: "mc", marks: 2, diff: 2,
@@ -705,7 +705,7 @@
       answer: 3,
       wrong: { 0: "The finance director is involved, so raising it with him is not an independent route.", 1: "Going outside comes only when internal routes fail or are compromised; an independent internal route exists.", 2: "Telling the press is not a proper channel and would breach confidentiality." },
       why: "When senior management may be implicated, the concern goes to the audit committee or non-executive directors, who are independent of management. External reporting follows only if that route fails.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

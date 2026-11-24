@@ -479,7 +479,7 @@
       answer: 0,
       wrong: { 1: "In a circle each member talks to the two beside them; here members talk only to Quentin.", 2: "In an all-channel network everyone talks to everyone; here members do not talk to each other.", 3: "In a chain messages pass along a line of people; here each member links straight to Quentin." },
       why: "In a wheel every message passes through one central person. It is fast and accurate on simple tasks, and the centre is satisfied while those on the edge feel left out.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e5a-18", o: "e5a", type: "mr", marks: 2, diff: 2,
@@ -488,7 +488,7 @@
       answer: [0, 3],
       wrong: { 1: "A five-year forecast is strategic information for senior managers.", 2: "A quarterly comparison with budget is tactical information for middle managers.", 4: "Rivals' plans are external, strategic information." },
       why: "Harriet runs day-to-day work, so she needs operational information: detailed, current and internal, such as orders waiting and stock in each location, updated often.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e5c-17", o: "e5c", type: "mc", marks: 2, diff: 2,
@@ -497,7 +497,7 @@
       answer: 0,
       wrong: { 1: "It comes from the company's own management accountant, a reliable source, and its figures are correct.", 2: "The report arrives early each month, in time to be used.", 3: "The report covers everything in full; it is too much, not too little." },
       why: "Good information is fitted to the person who uses it. Each supervisor needs a page on their own farm, not 40 pages on all of them, so the report is not user-targeted and goes unread.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e5c-18", o: "e5c", type: "mc", marks: 2, diff: 2,
@@ -506,7 +506,7 @@
       answer: 1,
       wrong: { 0: "A delivery time contains no technical terms.", 2: "There was only one short message, not too much information.", 3: "Nothing suggests staff were afraid to pass on bad news." },
       why: "The meaning changed as the message passed through several people: distortion. Telling the gang directly, or confirming it in writing and seeking feedback, shortens the chain and removes the errors it adds.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

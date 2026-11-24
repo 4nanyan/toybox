@@ -1145,6 +1145,15 @@
       wrong: { 0: "A new partner shares the debts, but each partner remains liable without limit.", 1: "A trading name does not change the legal form or the partners' liability.", 3: "Hiring a manager changes who runs the business, not who is liable for its debts." },
       why: "Partners in an ordinary partnership have unlimited liability. A limited company is a separate legal person that owes its own debts, so shareholders risk only what they paid, or owe, on their shares.",
       rev: ["solve", "fact"]
+    },
+    {
+      id: "a1d-16", o: "a1d", type: "mc", marks: 2, diff: 3,
+      stem: "Harbourside Ferries was owned by the regional government until last year, when the government sold all of its shares to Tavira Holdings, a listed company. The government still pays Harbourside a fixed yearly sum under a ten-year contract to keep running an early-morning route that carries few passengers, and a transport regulator now sets maximum fares. Anouk, a local councillor, argues that Harbourside is still part of the public sector. In which sector is Harbourside now?",
+      options: ["Public sector, because the government pays for part of its service", "Neither sector, because it works under a public-private partnership", "Public sector, because a state regulator controls its fares", "Private sector, because a private company now owns it"],
+      answer: 3,
+      wrong: { 0: "Who pays does not decide the sector: a private firm paid under a government contract stays private.", 1: "A partnership contract does not move a firm out of a sector; the private partner stays in the private sector.", 2: "Regulation after privatisation does not change ownership; regulated firms are private." },
+      why: "The sector depends on ownership and control. After privatisation Harbourside is owned by Tavira Holdings, so it is in the private sector, even though it receives a government payment and its fares are regulated.",
+      rev: []
     }
   ],
   mtq: [
