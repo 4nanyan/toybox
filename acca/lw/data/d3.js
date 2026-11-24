@@ -143,7 +143,7 @@
         { t: "Subsidiary", d: "A company controlled by another company, its holding company." }
       ],
       example: {
-        scenario: "Harbinger Robotics Ltd, a private company owned by its three founders, needs 30 million to build a factory. A bank suggests selling shares to the public and later joining a stock exchange.",
+        scenario: "Harbinger Robotics Ltd, a private company owned by its three founders, needs £30 million to build a factory. A bank suggests selling shares to the public and later joining a stock exchange.",
         steps: [
           "As a private company, Harbinger may not offer its shares to the public.",
           "It must first re-register as a public company, which needs the minimum share capital.",
@@ -1208,7 +1208,7 @@
       cols: ["True","False"],
       answer: [1, 1, 1, 1],
       why: "All four are false. The company pays its debts in full; it is the members' liability that is limited, to any amount unpaid on their shares. Creditors therefore bear the risk of the company failing.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3c-17", o: "d3c", type: "mr", marks: 2, diff: 2,
@@ -1222,7 +1222,7 @@
       answer: [0, 3],
       wrong: { 1: "A public company is always a company limited by shares.", 2: "Listing is optional: many public companies are not traded on any exchange." },
       why: "Any company, public or private, may have a single member. A public company is always limited, need not be listed, and each share it allots must be paid up to at least a quarter of its nominal value.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3c-18", o: "d3c", type: "mc", marks: 1, diff: 2,
@@ -1235,7 +1235,7 @@
       answer: 1,
       wrong: { 0: "A public company may have a single member; it is two directors, not two members, that it needs.", 2: "Listing is optional for a public company." },
       why: "Under the Companies Act 2006 any company may have one member, and a public company's shares need not be traded on a stock exchange.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d3c-19", o: "d3c", type: "mc", marks: 2, diff: 3,
@@ -1249,7 +1249,7 @@
       answer: 2,
       wrong: { 0: "A public company may have a single member.", 1: "A public company may offer shares to the public without being listed.", 3: "The secretary is needed, but a second member is not." },
       why: "A public company needs at least two directors and a company secretary. One member is enough, listing is optional, and £60,000 fully paid meets the minimum share capital.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

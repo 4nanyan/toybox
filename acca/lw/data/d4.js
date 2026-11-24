@@ -1845,7 +1845,7 @@
       answer: 1,
       wrong: { 0: "Meeting the capital minimum is the condition for the certificate, not a replacement for it.", 2: "A quarter paid up is a condition for the certificate; the company still needs the certificate itself." },
       why: "A company registered as public may not do business or borrow until the registrar issues a trading certificate. Trading without one is an offence by the company and its officers.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "d4h-17", o: "d4h", type: "match", marks: 2, diff: 1,
@@ -1859,7 +1859,7 @@
       cols: ["True","False"],
       answer: [0, 0, 0, 0],
       why: "All four are true: the plc ending shows a public company; a special resolution changes the name; the company's rights and debts are unchanged; and a name already on the index cannot be used.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

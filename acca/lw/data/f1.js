@@ -1715,7 +1715,7 @@
       answer: 1,
       wrong: { 0: "A de facto director acts as a director and is held out as one; Rhiannon stays in the background.", 2: "The general duties apply to a shadow director so far as they are capable of applying.", 3: "A de jure director is one validly appointed, which Rhiannon never was." },
       why: "A person on whose directions the directors are accustomed to act is a shadow director, and the general duties of directors apply to a shadow director so far as they can.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1c-18", o: "f1c", type: "mc", marks: 1, diff: 2,
@@ -1728,7 +1728,7 @@
       answer: 0,
       wrong: { 1: "Section 168 needs only an ordinary resolution, whatever the articles say.", 2: "Members can remove a director at any time; the contract gives Quentin a claim for damages, not his office." },
       why: "Under the Companies Act 2006 s.168 members may remove a director by ordinary resolution at a meeting, with 28 days' special notice. Quentin keeps any claim for breach of his service contract.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1d-20", o: "f1d", type: "match", marks: 2, diff: 2,
@@ -1742,7 +1742,7 @@
       cols: ["True","False"],
       answer: [0, 0, 0, 0],
       why: "All four are true under the Company Directors Disqualification Act 1986: s.10 (fraudulent or wrongful trading), s.3 (persistent default), s.13 (the offence) and s.15 (personal liability).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "f1f-17", o: "f1f", type: "mr", marks: 2, diff: 1,
@@ -1756,7 +1756,7 @@
       answer: [0, 2],
       wrong: { 1: "A director's duties are owed to the company, not to the member who appointed them.", 3: "Following a shareholder's orders is the opposite of the duty to exercise independent judgement." },
       why: "The general duties include promoting the success of the company for its members as a whole (s.172) and exercising independent judgement (s.173).",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

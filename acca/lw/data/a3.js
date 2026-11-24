@@ -1349,7 +1349,7 @@
       answer: 0,
       wrong: { 1: "Appointing, or taking part in appointing, an arbitrator does not stop a party raising the plea.", 2: "The plea must come by the statement of defence; the tribunal admits a later one only if it finds the delay justified." },
       why: "Under Article 16(2) of the Model Law a plea that the tribunal has no jurisdiction is raised no later than the submission of the statement of defence, and having appointed an arbitrator does not bar it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3e-17", o: "a3e", type: "mc", marks: 2, diff: 3,
@@ -1363,7 +1363,7 @@
       answer: 1,
       wrong: { 0: "A plea that the tribunal is exceeding its authority is raised as soon as the matter arises, which Quist did on 4 April.", 2: "This reverses the two rules: the plea on the clause had to come by the statement of defence.", 3: "Neither plea may wait until the award; each has its own time limit." },
       why: "Article 16(2): a plea of no jurisdiction comes no later than the statement of defence, so the 20 April plea is late; a plea that the tribunal is exceeding its authority is raised as soon as the matter arises, so the 4 April plea is in time.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a3f-16", o: "a3f", type: "match", marks: 2, diff: 2,
@@ -1377,7 +1377,7 @@
       cols: ["True","False"],
       answer: [0, 0, 0, 0],
       why: "All four are true. An award is in writing, dated and states the place of arbitration; a majority's signatures suffice when the missing one is explained; and an application to set it aside is made within three months of receiving it.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

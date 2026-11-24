@@ -900,7 +900,7 @@
       cols: ["True","False"],
       answer: [0, 0, 0, 0],
       why: "All four are true. A private company may use a solvency statement; a public company must go to court, which makes sure creditors are protected; and only fully paid shares may be bought back.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3c-16", o: "e3c", type: "mc", marks: 2, diff: 3,
@@ -915,7 +915,7 @@
       ],
       wrong: { 1: "This deducts the share premium from the profits instead of the unrealised loss.", 2: "This compares net assets with called-up capital only, leaving out the undistributable share premium.", 3: "This is the private company rule; a public company must also cover its net unrealised losses." },
       why: "A public company may pay only so much that its net assets are not then below its called-up capital plus undistributable reserves: $780,000 - $600,000 = $180,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e3d-16", o: "e3d", type: "mc", marks: 1, diff: 2,
@@ -928,7 +928,7 @@
       answer: 0,
       wrong: { 1: "Directors are liable, but so is a member who knew or had reasonable grounds to believe the payment was unlawful.", 2: "The duty to repay does not wait for a winding up." },
       why: "A member who knew, or had reasonable grounds to believe, that a dividend was paid without distributable profits must repay it. Not knowing the law is no excuse (It's a Wrap v Gula).",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

@@ -927,7 +927,7 @@
       cols: ["True","False"],
       answer: [1, 1, 1, 1],
       why: "All four are false. A model law binds no one until a state passes it as its own law, and the state may change it. A convention binds only the states that join it, and a state may make a reservation where the convention allows.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "a2c-16", o: "a2c", type: "mr", marks: 2, diff: 1,
@@ -941,7 +941,7 @@
       answer: [0, 2],
       wrong: { 1: "Lending to states in difficulty is the work of the International Monetary Fund, not the WTO.", 3: "Model laws on arbitration are drafted by UNCITRAL, a body of the UN." },
       why: "The WTO sets the rules of trade between nations, runs negotiations to lower barriers, and settles disputes through panels and its Dispute Settlement Body.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [

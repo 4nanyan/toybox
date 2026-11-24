@@ -1328,7 +1328,7 @@
       answer: 2,
       wrong: { 0: "A share's class depends on all its rights; lacking a vote does not make it a preference share.", 1: "The rights of ordinary shares are set by the articles or terms of issue, which may give no vote." },
       why: "Shares carry the rights their terms give them. A company may have several classes of ordinary shares, including non-voting ordinary shares, which share in dividends and capital like the rest.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-17", o: "e1b", type: "mc", marks: 2, diff: 3,
@@ -1342,7 +1342,7 @@
       answer: 3,
       wrong: { 0: "A company may attach different voting rights to different classes of ordinary shares.", 1: "Shares whose rights differ form separate classes, whatever both are called.", 2: "Every dividend, preference or not, must be paid out of distributable profits, never out of capital." },
       why: "Shares whose rights differ from the rest form a separate class. A company, public or private, may issue several classes of ordinary shares with different votes.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-18", o: "e1b", type: "mr", marks: 2, diff: 2,
@@ -1356,7 +1356,7 @@
       answer: [0, 2],
       wrong: { 1: "No dividend, ordinary or preference, is owed until it is declared out of distributable profits.", 3: "A debt repayable on a fixed date is loan capital, such as a debenture, not a share." },
       why: "The rights of ordinary shares are whatever their terms give. A company may issue non-voting ordinary shares and may divide its ordinary shares into classes.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "e1d-16", o: "e1d", type: "match", marks: 2, diff: 2,
@@ -1370,7 +1370,7 @@
       cols: ["True","False"],
       answer: [0, 0, 0, 0],
       why: "All four are true: pre-emption covers equity shares issued wholly for cash but not bonus issues, a special resolution may disapply it, and an authority to allot is given for at most five years.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
