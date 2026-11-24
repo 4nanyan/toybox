@@ -145,7 +145,8 @@
       traps: [
         { wrong: "Written representations are optional.", right: "ISA 580 requires the representations on responsibilities, access and complete recording." },
         { wrong: "Any matter can be covered by a representation instead of testing.", right: "Specific representations suit matters of intention or knowledge, alongside other evidence." },
-        { wrong: "The uncorrected misstatements list is kept by the auditor only.", right: "A summary is included in or attached to the representation." }
+        { wrong: "The uncorrected misstatements list is kept by the auditor only.", right: "A summary is included in or attached to the representation." },
+        { wrong: "Ask for a written representation on any balance, such as purchases or additions to plant.", right: "Ask only where judgement or intent is involved or no other evidence exists; invoices, bank records and inspection cover purchases and additions." }
       ],
       check: {
         q: "Which of these is a representation ISA 580 always requires?",

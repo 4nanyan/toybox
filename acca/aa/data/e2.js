@@ -142,7 +142,8 @@
       traps: [
         { wrong: "Only financial ratios can signal going concern doubt.", right: "Operating and other signs, such as losing key staff or a lawsuit, count too." },
         { wrong: "A loss for one year means the business is not a going concern.", right: "A loss is a sign to weigh, not proof; mitigating factors count." },
-        { wrong: "Naming the sign is enough in the exam.", right: "Explain why each sign threatens the business's survival." }
+        { wrong: "Naming the sign is enough in the exam.", right: "Explain why each sign threatens the business's survival." },
+        { wrong: "A bonus issue of shares, or a decision to pay no dividend, signals going concern doubt.", right: "A bonus issue moves no cash, and choosing not to pay a dividend can be prudent. Only dividends in arrears, or stopped because cash has run out, point to doubt." }
       ],
       check: {
         q: "Which of these is an operating sign of going concern doubt?",

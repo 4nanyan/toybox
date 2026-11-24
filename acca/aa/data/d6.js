@@ -62,6 +62,7 @@
         { h: "Internal audit: three tests", t: "Use internal audit's work only if its **organisational status and policies** support objectivity, its staff are **competent**, and it works in a **systematic and disciplined** way, including quality control." },
         { h: "How much to use", t: "Use less of internal audit's work where there is **more judgement**, a **higher assessed risk**, or weaker objectivity and competence. Significant judgements stay with the external auditor." },
         { h: "Checking the work used", t: "Check the work was properly **planned, performed, supervised, reviewed and documented**, the evidence supports the conclusions, and **reperform** some of it." },
+        { h: "Detection risk", t: "Using internal audit's work never reduces the external auditor's **responsibility**. Relying on work that proves weak raises **detection risk**: the risk that the auditor's own procedures miss a material misstatement." },
         { h: "Direct assistance", t: "Internal auditors may do procedures **under the external auditor's direction**, where law allows. Not for **significant judgements**, high-risk areas, or work they were involved in; written agreements on confidentiality and non-interference are needed." }
       ],
       visual: {
