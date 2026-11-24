@@ -13,7 +13,7 @@
         { h: "Related 51% companies", t: "Divide both limits by **1 + the number of related 51% group companies**: companies under common control at more than 50%, UK or overseas. Dormant companies do not count." },
         { h: "Short periods", t: "For an accounting period of under 12 months, scale the limits by **months ÷ 12**. The rates are the same for FY2023 to FY2025, so a period that straddles 31 March needs no split." },
         { h: "Normal payment", t: "A company that is not large pays its corporation tax **9 months and 1 day** after the end of the accounting period." },
-        { h: "Quarterly instalments", t: "A **large** company (augmented profits over £1,500,000, divided and scaled like the limits) pays on the 14th of months **7, 10, 13 and 16** of a 12-month period, unless it was not large the year before." }
+        { h: "Quarterly instalments", t: "A **large** company (augmented profits over £1,500,000, shared and scaled like the limits) pays on the 14th of months **7, 10, 13 and 16**, unless it was not large the year before and profits are up to £10m." }
       ],
       visual: {
         kind: "compare", title: "Which rate applies (12 months, no related companies)",

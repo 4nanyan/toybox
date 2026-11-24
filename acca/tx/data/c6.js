@@ -11,7 +11,7 @@
         { h: "Qualifying assets", t: "**Land and buildings** occupied and used in the trade, **fixed plant and machinery**, and (for individuals) **goodwill**. Both old and new must be used in a trade, though not the same type." },
         { h: "The time window", t: "The new asset must be bought in the period from **12 months before** to **36 months after** the disposal." },
         { h: "Partial reinvestment", t: "If not all the **proceeds** are reinvested, the **amount not reinvested** is chargeable now (up to the gain); the rest of the gain is rolled over. If that amount exceeds the gain, there is no relief." },
-        { h: "Depreciating assets", t: "If the new asset has a life of **60 years or less**, such as fixed plant, the gain is **frozen**, not deducted. It is charged at the earliest of its **sale**, the end of its **use** in the trade, and **10 years** after purchase." },
+        { h: "Depreciating assets", t: "A new asset with a life of **60 years or less** (fixed plant) is depreciating: the gain is **frozen**, charged at the earliest of its **sale**, the end of its **use** in the trade and **10 years** after purchase." },
         { h: "Part business use", t: "If the old asset was used in the trade for only part of the time or only in part, only that **business share** of the gain can be rolled over." },
         { h: "Claim", t: "Within **4 years** of the end of the later tax year of the disposal and the purchase." }
       ],
@@ -791,12 +791,12 @@
   cr: [
     {
       id: "cr-c6-01", area: "c", o: ["c5b", "c6a", "c6b"],
-      scenario: "Clemency Harrowby is a UK resident with taxable income of £70,000 in 2025/26. She runs a joinery business as a sole trader, and until July 2025 she was also a director of Ravensmoor Ltd, an unquoted trading company. She has made no earlier claims for business asset disposal relief and has no capital losses. She made the three disposals below in 2025/26, and will make every claim that lowers her tax.\n\n(1) On 1 July 2025 she sold her entire holding of 30% of the ordinary shares and votes of Ravensmoor Ltd for £620,000. She bought the shares in 2010 for £95,000 and had been a director throughout her ownership.\n\n(2) On 1 September 2025 she sold her son a freehold workshop for £100,000. It had been used in her joinery business since she bought it in 2014 for £84,000, and was worth £210,000 on 1 September 2025. Her son will use it in his own business. Clemency's joinery business continues from other premises.\n\n(3) On 1 December 2025 she sold a warehouse used in her joinery business for £340,000. She had bought it in 2017 for £175,000. On 1 March 2026 she bought a new warehouse for the business for £300,000, which is used wholly in the joinery trade.\n\nRavensmoor Ltd holds no investments: all its chargeable assets are used in its trade. Clemency's other gains in 2025/26 are enough to use her annual exempt amount. She wants to understand how the reliefs work before she signs the claims.",
+      scenario: "Clemency Harrowby is a UK resident with taxable income of £70,000 in 2025/26. She runs a joinery business as a sole trader, and until July 2025 she was also a director of Ravenquill Ltd, an unquoted trading company. She has made no earlier claims for business asset disposal relief and has no capital losses. She made the three disposals below in 2025/26, and will make every claim that lowers her tax.\n\n(1) On 1 July 2025 she sold her entire holding of 30% of the ordinary shares and votes of Ravenquill Ltd for £620,000. She bought the shares in 2010 for £95,000 and had been a director throughout her ownership.\n\n(2) On 1 September 2025 she sold her son a freehold workshop for £100,000. It had been used in her joinery business since she bought it in 2014 for £84,000, and was worth £210,000 on 1 September 2025. Her son will use it in his own business. Clemency's joinery business continues from other premises.\n\n(3) On 1 December 2025 she sold a warehouse used in her joinery business for £340,000. She had bought it in 2017 for £175,000. On 1 March 2026 she bought a new warehouse for the business for £300,000, which is used wholly in the joinery trade.\n\nRavenquill Ltd holds no investments: all its chargeable assets are used in its trade. Clemency's other gains in 2025/26 are enough to use her annual exempt amount. She wants to understand how the reliefs work before she signs the claims.",
       table: {
         caption: "Clemency Harrowby: disposals in 2025/26",
         head: ["Disposal", "Date", "Proceeds or value (£)", "Cost (£)"],
         rows: [
-          ["30% of Ravensmoor Ltd shares", "1 July 2025", "620,000", "95,000"],
+          ["30% of Ravenquill Ltd shares", "1 July 2025", "620,000", "95,000"],
           ["Workshop sold to her son", "1 September 2025", "Value 210,000; price 100,000", "84,000"],
           ["Warehouse", "1 December 2025", "340,000", "175,000"],
           ["New warehouse bought", "1 March 2026", "Cost 300,000", "-"]
@@ -842,7 +842,7 @@
         },
         {
           id: "cr-c6-01-3", type: "fill", marks: 2, diff: 2, unit: "£",
-          stem: "Complete the following for the sale of the Ravensmoor Ltd shares, assuming business asset disposal relief is claimed. The annual exempt amount is used against other gains.",
+          stem: "Complete the following for the sale of the Ravenquill Ltd shares, assuming business asset disposal relief is claimed. The annual exempt amount is used against other gains.",
           lines: [
             { t: "Gain on the shares", v: 525000 },
             { t: "Capital gains tax on the share gain", gap: { value: 73500, dp: 0 } },
