@@ -485,7 +485,7 @@
         "F0 = 7.6522 pesos = $1."
       ],
       why: "The peso has the higher interest rate, so more pesos are given per $1 forward: the peso trades at a forward discount.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "g2b-14", o: "g2b", type: "mc", marks: 2, diff: 2,
@@ -717,7 +717,7 @@
           answer: 1,
           wrong: { 0: "This puts the dollar rate on top of the ratio.", 2: "This adds the 4% difference to spot instead of using the ratio.", 3: "This applies the dinar interest rate only, ignoring the dollar rate." },
           why: "F0 = 5.0000 x 1.07 ÷ 1.03 = 5.1942 dinars per $1.",
-          rev: ["fact"]
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-g2-01-3", type: "num", marks: 2, diff: 3,
@@ -728,7 +728,7 @@
             "Dollar cash flow = 2,600,000 ÷ 5.605536 = $463,827."
           ],
           why: "Apply the inflation ratio once a year to forecast the year 2 rate, then divide the dinar flow by it.",
-          rev: ["fact"]
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-g2-01-4", type: "match", marks: 2, diff: 2,
@@ -759,7 +759,7 @@
           rev: ["solve", "fact"]
         }
       ],
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     }
   ]
 };

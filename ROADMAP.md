@@ -927,6 +927,24 @@ from September 2025 (ACCA's technical article), so statements use its categories
   sideways scroll, a written task drawn and marked at 390 px; smoke tests for BT, MA, FA, LW and mock tests for MA and
   FA after the engine change. Not tested: a real phone, Safari/iOS, difficulty against ACCA's own specimen exam.
 
+**Financial Management (FM), the eighth paper (2026-11-24, UTC).** Source: ACCA's FM syllabus and study guide for
+September 2026 to June 2027 (unchanged from the year before) and ACCA's FM formulae sheet. The exam: 180 minutes, pass
+mark 50%; Sections A and B as PM; Section C 2 constructed-response questions of 20 marks mainly from working capital,
+investment appraisal and business finance (`crAreas: ['cde', 'cde']`; the mock never sets one question twice and takes
+two different areas when it can). FM's pages show ACCA's FM formulae and the present value and annuity tables.
+- Content: 27 parts, 88 outcomes, 88 lessons, 1,306 questions (784 mc, 129 TWO-of, 157 grids, 236 numbers), 29
+  Section B cases, 12 Section C questions with 17 fill, 4 number and 22 write tasks. Written by nine agents, solved
+  blind part by part (three keys in dispute, each settled: an option with two right answers, an interpolated cost of
+  debt on a rounding boundary, discounting by summed factors against the annuity factor), fact-checked with every
+  figure recomputed (items that shared data or gave away each other's answers given their own figures; every
+  discounting answer made method-proof by giving the factors; a lease-or-buy break-even corrected; company names that
+  were real places or firms, and a run of names from one country, replaced across the paper), changed items solved
+  blind again (all agreed), then stamped. Glossary: 368 terms in plain English, reviewed.
+- Tested in headless Chromium: FM smoke and mock (100 marks, the keys and a fully ticked guide score 100%), gloss and
+  underline tests, the formulae sheet (FM's formulae and two tables, no normal table; PM's and MA's unchanged), every
+  lesson at 390 and 320 px and tablet size, every FM screen at 320 px; smoke tests for every other paper after the
+  engine change. Not tested: a real phone, Safari/iOS, difficulty against ACCA's own specimen exam.
+
 **Performance Management (PM), the seventh paper (2026-11-24, UTC).** Source: ACCA's PM syllabus and study guide for
 September 2026 to June 2027. The exam: 180 minutes, pass mark 50%; Section A 15 objective test questions of 2 marks;
 Section B 3 cases of five 2-mark questions; Section C 2 constructed-response questions of 20 marks, one from

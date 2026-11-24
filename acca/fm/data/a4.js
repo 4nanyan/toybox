@@ -215,7 +215,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Trading income, with grants, donations and fees, funds many charities; they have no shareholders to set their objectives; public bodies' aims follow policy; limited funding makes cost control essential.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "a4a-09", o: "a4a", type: "mc", marks: 2, diff: 1,
@@ -552,10 +552,10 @@
             "As a percentage of budget = $0.3m ÷ $8.4m x 100 = 3.6%."
           ],
           why: "Staying within budget meets the trust's financial constraint. The underspend alone does not show value for money: unspent funds are care not given, so results must be judged too.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         }
       ],
-      rev: ['fact']
+      rev: ['solve', 'fact']
     }
   ]
 };

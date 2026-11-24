@@ -296,7 +296,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 0],
       why: "ke depends heavily on g, and with no dividends there is nothing to grow. g = b x re, so a higher retention ratio b gives faster growth, not slower. A higher price lowers the dividend yield D0(1 + g) ÷ P0, and so ke.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-08", o: "e2a", type: "mc", marks: 2, diff: 2,
@@ -354,7 +354,7 @@
       answer: 2,
       wrong: { 0: "This uses D0 instead of D0 x (1 + g).", 1: "This divides D1 by ke instead of by ke - g.", 3: "This divides D0 by ke, leaving out growth altogether." },
       why: "The growth model gives P0 = D0(1 + g) ÷ (ke - g) = $0.30 x 1.04 ÷ (0.10 - 0.04) = $0.312 ÷ 0.06 = $5.20; rearranged, it is the same formula that gives ke.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "e2a-13", o: "e2a", type: "num", marks: 2, diff: 3,
@@ -691,7 +691,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
       why: "Tax relief makes the company's cost lower than the lender's return, and a higher tax rate gives more relief, so the after-tax cost falls. A gain on redemption adds to the return. kd = I(1 - T) ÷ P0, so a lower price means a higher cost.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "e2c-11", o: "e2c", type: "num", marks: 2, diff: 3,
@@ -729,7 +729,7 @@
       answer: 2,
       wrong: { 0: "The tables give factors for rates from 1% to 20%.", 1: "Tax relief on interest does not depend on the discount rate.", 3: "The redemption value is in the NPV at both rates." },
       why: "Interpolation assumes the NPV changes in a straight line between the two rates; the true curve bends, so the closer the rates are to the IRR, the closer the estimate.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "e2c-14", o: "e2c", type: "num", marks: 2, diff: 1,
@@ -871,7 +871,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 0],
       why: "Market weights move with prices. The WACC uses kd after tax. Book equity is usually well below market value. An average rises when an item above it is added, if the other costs stay the same.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "e2d-10", o: "e2d", type: "mc", marks: 2, diff: 2,
@@ -992,7 +992,7 @@
           answer: 1,
           wrong: { 0: "This uses the bank loan's rate of 6% before tax.", 2: "This leaves out the bank loan.", 3: "This is a simple average of the three costs." },
           why: "Equity 30m x $3.40 = $102m; loan notes $40m x 0.98 = $39.2m; bank $10m at 6% x 0.75 = 4.5% after tax. WACC = (102 x 11% + 39.2 x 5% + 10 x 4.5%) ÷ 151.2 = (11.22 + 1.96 + 0.45) ÷ 151.2 = 9.01%.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-e2-01-5", type: "match", marks: 2, diff: 2,
@@ -1006,10 +1006,10 @@
           cols: ["True", "False"],
           answer: [0, 0, 0, 1],
           why: "The CAPM prices systematic risk through beta, and a beta above 1 means more systematic risk than the market; the growth model assumes the past rate continues. ke = Rf + 1.1 x (9% - Rf) = 9.9% - 0.1 x Rf, so a higher Rf lowers ke slightly.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         }
       ],
-      rev: ['fact']
+      rev: ['solve', 'fact']
     }
   ],
   cr: [
@@ -1037,7 +1037,7 @@
             "WACC = (110 x 11.50% + 49 x 5.66%) ÷ 159 = (12.65 + 2.77) ÷ 159 = 9.70%."
           ],
           why: "The WACC weights the CAPM cost of equity and the after-tax IRR of the loan notes by their market values.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-e2-01-2", type: "write", marks: 4, diff: 2,
@@ -1070,7 +1070,7 @@
           rev: ['solve', 'fact']
         }
       ],
-      rev: ['fact']
+      rev: ['solve', 'fact']
     }
   ]
 };

@@ -229,7 +229,7 @@
         3: "Valuations frame a range; the price is negotiated within it, not fixed at a midpoint."
       },
       why: "A deal needs a price between the seller's minimum and the buyer's maximum. With Ketterix the range is $5.0m to $6.2m; Plimzo's maximum of $4.6m is below the owners' $5.0m minimum.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "f1a-08", o: "f1a", type: "mr", marks: 2, diff: 2,
@@ -687,10 +687,10 @@
             3: "The accounts show the past at historical cost and leave out the patents and much else a buyer needs to know."
           },
           why: "The directors know Wraxlo from the inside, while Cradvik must rely on what it is told. Due diligence checks the information, and warranties from the sellers give Cradvik a claim if it proves untrue.",
-          rev: ["fact"]
+          rev: ['solve', 'fact']
         }
       ],
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     }
   ],
   cr: []

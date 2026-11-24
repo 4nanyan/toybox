@@ -323,7 +323,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 0, 1],
       why: "Lenders usually accept lower rates for shorter terms, but the borrower must refinance. Paying within agreed terms is free credit. A loan charges interest on the whole sum for the whole term, so for a short or changing need it can cost more in $ than a dearer overdraft.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-04", o: "e1a", type: "num", marks: 2, diff: 2,
@@ -346,7 +346,7 @@
       answer: 2,
       wrong: { 0: "This ignores the interest earned on the $300,000 not needed in months 4-12.", 1: "This credits deposit interest on $300,000 for twelve months instead of nine.", 3: "This credits the surplus with the loan rate of 5% instead of the deposit rate of 2%." },
       why: "Loan interest = $500,000 x 5% = $25,000. The surplus of $300,000 for 9 months earns $300,000 x 2% x 9/12 = $4,500. Net cost = $25,000 - $4,500 = $20,500.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-06", o: "e1a", type: "mc", marks: 2, diff: 2,
@@ -374,7 +374,7 @@
       answer: 1,
       wrong: { 0: "Taking the longer credit means giving up the discount, which is a real cost.", 2: "The 1.5% is lost for only 30 days' extra credit; as a yearly rate it is far higher.", 3: "No bank is involved; the cost is the discount given up." },
       why: "Paying $98.50 on day 10 or $100 on day 40 costs 1.5 ÷ 98.5 for 30 days: (100 ÷ 98.5)^(365 ÷ 30) - 1 = 20.2% a year.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-08", o: "e1a", type: "mc", marks: 2, diff: 2,
@@ -383,7 +383,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: overdraft rates usually move with the bank's base rate.", 1: "Statement 1 is also correct: the bank can call in an overdraft at any time.", 3: "Both statements are correct." },
       why: "An overdraft is repayable on demand, and its rate is usually a margin above base rate, so the cost rises when base rate rises.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "e1a-09", o: "e1a", type: "mc", marks: 2, diff: 2,
@@ -641,7 +641,7 @@
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
       why: "Preference shares rank ahead of ordinary shares for dividends and, usually, for capital in a liquidation. Only cumulative shares carry arrears forward; a missed non-cumulative dividend is lost. Preference shares usually carry no vote.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "e1b-14", o: "e1b", type: "mc", marks: 2, diff: 1,
@@ -692,7 +692,7 @@
       answer: 2,
       wrong: { 0: "$1.00 is the value of the right to buy one new share; five existing shares carry it.", 1: "This is the cum-rights price less the issue price, per new share, instead of TERP less the issue price.", 3: "This divides the cum-rights price less the issue price by 5, instead of using TERP." },
       why: "TERP = (5 x $4.20 + $3.00) ÷ 6 = $24.00 ÷ 6 = $4.00. Value of a right per new share = $4.00 - $3.00 = $1.00; five existing shares give one new share, so each carries $1.00 ÷ 5 = $0.20.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "e1c-03", o: "e1c", type: "mc", marks: 2, diff: 2,
@@ -1159,7 +1159,7 @@
         "Retained earnings = $14m - $8.4m = $5.6m."
       ],
       why: "With a steadily growing dividend the payout is set first, so retained earnings, the internal finance left for investment, take up every swing in earnings.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "e1e-13", o: "e1e", type: "mc", marks: 2, diff: 2,
@@ -1329,7 +1329,7 @@
             { p: "Drawback: if the share price falls below $3.00 before the offer closes the issue would fail; Tarnexa needs underwriting to be sure of the $18m, which adds to the cost.", m: 1 }
           ],
           model: "A rights issue offers the new shares to existing shareholders in proportion to their holdings, so it respects their pre-emption rights. A placing with institutions would need shareholders to vote to set those rights aside, and the founding family, with 30% of the shares, is unlikely to agree. The family has said it does not want its stake diluted: under a rights issue it keeps its 30% by taking up its rights, while a placing would dilute both the family and the pension funds. A rights issue can also be priced at a deep discount, $3.00 against a market price of $4.80, because the discount goes to the existing holders through the value of their rights; a placing at a discount would hand that value to new investors instead. The drawbacks are that a rights issue is slower, at about two months, and dearer than a placing, with underwriting fees and the cost of a full offer. Shareholders must find cash or sell their rights: the family would need 30% x $18m = $5.4m to keep its stake, and any holder who does nothing loses value. Finally, if the share price fell below $3.00 before the offer closed the issue would fail, so Tarnexa needs underwriting to be sure of the $18m.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-e1-01-4", type: "write", marks: 7, diff: 2,
@@ -1351,7 +1351,7 @@
           rev: ['solve', 'fact']
         }
       ],
-      rev: ['fact']
+      rev: ['solve', 'fact']
     }
   ]
 };

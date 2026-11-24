@@ -623,7 +623,7 @@
       answer: 3,
       wrong: { 0: "Seasonal or window-dressed year-end balances can distort the ratios.", 1: "A ratio that is weak in one industry can be normal in another.", 2: "Mixing cash sales into revenue understates receivables days." },
       why: "Comparing with earlier years is a way of using the ratios well, not a reason for care. The other three can make the ratios misleading.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "c2b-11", o: "c2b", type: "mc", marks: 2, diff: 3,
@@ -721,7 +721,7 @@
         "Fall in cost = $273,000 - $269,600 = $3,400."
       ],
       why: "With a bulk discount, compare total cost including purchases at the EOQ and at the discount threshold: the $5,400 discount outweighs the $2,000 net rise in ordering and holding costs.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "c2c-04", o: "c2c", type: "num", marks: 2, diff: 1,
@@ -1518,7 +1518,7 @@
             "Cost = (1 + 2 ÷ 98)^(365 ÷ 45) - 1 = 1.020408^8.1111 - 1 = 0.1781, so 17.8%."
           ],
           why: "Customers taking the discount pay 98 instead of 100, 45 days early; compounded over the year that is about twice the 9% overdraft rate.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c2-02-2", type: "mc", marks: 2, diff: 2,
@@ -1532,7 +1532,7 @@
           answer: 3,
           wrong: { 0: "1.5% is earned for 35 days; annualised it is about 17%, not 1.5%.", 1: "The cycle lengthens a little, but the cost of refusing is far above the cost of borrowing.", 2: "The overdraft has room, and borrowing at 9% to earn about 17% pays." },
           why: "Cost of refusing = (1 + 1.5 ÷ 98.5)^(365 ÷ 35) - 1 = 17.1% a year, against 9% for the overdraft, so Calvetro should borrow and take the discount.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c2-02-3", type: "num", marks: 2, diff: 3,
@@ -1544,7 +1544,7 @@
             "Return point = $25,000 + $38,682 ÷ 3 = $25,000 + $12,894 = $37,894."
           ],
           why: "The model uses the variance (standard deviation squared) and a daily interest rate to match daily cash flows; the return point is a third of the spread above the lower limit.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c2-02-4", type: "mc", marks: 2, diff: 2,
@@ -1558,7 +1558,7 @@
           answer: 1,
           wrong: { 0: "Selling securities brings cash in, which would raise the balance further.", 2: "Going down to the lower limit would leave no room before securities must be sold again, raising transaction costs.", 3: "The model returns cash to the return point, a third of the spread above the lower limit, not halfway." },
           why: "At the upper limit, surplus cash (two thirds of the spread) is used to buy securities, bringing the balance back to the return point.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c2-02-5", type: "match", marks: 2, diff: 2,
@@ -1572,10 +1572,10 @@
           cols: ["True", "False"],
           answer: [1, 1, 0, 0],
           why: "Faster collection lowers receivables and their finance cost; the discount is the cost. The lower limit is set by management, here the bank's minimum. The rate divides in the formula. Paying in 10 days instead of 45 shortens payables days.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         }
       ],
-      rev: ['fact']
+      rev: ['solve', 'fact']
     }
   ],
   cr: [
@@ -1630,7 +1630,7 @@
             "Net benefit = $73,000 + $273,750 + $130,000 - $365,000 = $111,750."
           ],
           why: "Factoring is judged on all its effects: cheaper or dearer finance on a smaller receivables balance, the bad debts the factor takes over, the administration saved, against the fee.",
-          rev: ['fact']
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-c2-01-3", type: "write", marks: 6, diff: 2,
@@ -1668,7 +1668,7 @@
           rev: ['solve', 'fact']
         }
       ],
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "cr-c2-02", area: "c", o: ["c2c", "c2f"],

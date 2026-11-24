@@ -223,7 +223,7 @@
       answer: 1,
       wrong: { 0: "C's payments of $420,000 exceed its receipts of $310,000, so C pays the net amount, not receives it.", 2: "This is C's gross payment to D; netting sets C's receipts against it.", 3: "This is D's net receipt, not C's position." },
       why: "C receives 120 from A + 190 from B = $310,000 and pays $420,000 to D, so it pays a net $110,000. Netting sets each company's receipts against its payments.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "g3a-03", o: "g3a", type: "mc", marks: 2, diff: 2,
@@ -414,7 +414,7 @@
       answer: 1,
       wrong: { 0: "This divides by the higher figure, the rate for selling euros, not buying them.", 2: "This multiplies by the rate instead of dividing.", 3: "This multiplies by the higher figure instead of dividing." },
       why: "Buying euros, Cardovan gets fewer euros per $1, so it divides by the lower figure: €900,000 ÷ 1.1620 = $774,527.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "g3b-03", o: "g3b", type: "mc", marks: 2, diff: 2,
@@ -423,7 +423,7 @@
       answer: 1,
       wrong: { 0: "This converts at €1.1500, the rate for buying euros, not selling them.", 2: "This uses the annual interest rates instead of six-month rates.", 3: "This converts the full receipt at spot, leaving out the loan and the deposit." },
       why: "Borrow €2,000,000 ÷ 1.025 = €1,951,220; convert at 1.1540 = $1,690,831; deposit at 1.6% = $1,717,885 (working from unrounded figures).",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "g3b-04", o: "g3b", type: "num", marks: 2, diff: 2,
@@ -447,7 +447,7 @@
         "Borrow €900,000 ÷ 1.009 = €891,972."
       ],
       why: "It borrows the present value of the receipt, so the €900,000 received repays the loan and its interest exactly.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "g3b-06", o: "g3b", type: "mc", marks: 2, diff: 2,
@@ -484,7 +484,7 @@
       answer: 2,
       wrong: { 0: "This is the spot rate used for conversion, before interest.", 1: "This is the other side of the spot quote.", 3: "This divides dollars by euros, giving dollars per euro in the wrong form." },
       why: "Effective rate = foreign amount ÷ dollar amount = €750,000 ÷ $618,000 = €1.2136 per $1.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "g3b-09", o: "g3b", type: "mc", marks: 2, diff: 2,
@@ -528,13 +528,13 @@
       options: [
         "Used the annual interest rates",
         "Converted at the wrong side of the spot quote",
-        "Deposited the full €600,000 instead of its present value",
+        "Deposited the full €400,000 instead of its present value",
         "Left out the interest on the dollar loan"
       ],
       answer: 2,
       wrong: { 0: "Annual rates would give about $335,534.", 1: "The wrong side would give about $322,423.", 3: "Leaving out the dollar interest would give about $317,618." },
       why: "€400,000 ÷ 1.2500 x 1.02 = $326,400: the colleague bought the full €400,000 instead of €400,000 ÷ 1.0075, so the deposit would grow to more than needed. The correct cost is about $323,970.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "g3b-13", o: "g3b", type: "mc", marks: 2, diff: 1,
@@ -585,7 +585,7 @@
       answer: 0,
       wrong: { 1: "Both hedges are binding once set up; that does not favour the forward.", 2: "The spot rate on the day is unknown; the choice is between certain outcomes.", 3: "Needing no borrowing matters only if Thorvina lacks borrowing capacity, which is not stated." },
       why: "Both hedges remove the risk, so the receiver chooses the one that fixes more dollars: $5,800 more from the money market hedge.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "g3c-02", o: "g3c", type: "mr", marks: 2, diff: 2,
@@ -676,7 +676,7 @@
         "Difference = $1,352,500 - $1,346,801 = $5,699."
       ],
       why: "Compare the certain outcomes of the two hedges; the forward for a receipt uses the higher figure of the quote.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "g3c-09", o: "g3c", type: "mc", marks: 2, diff: 2,
@@ -1003,7 +1003,7 @@
           answer: 1,
           wrong: { 0: "The money market hedge fixes fewer dollars, so it is the worse choice for a receipt.", 2: "This doubles the difference between the two outcomes.", 3: "Both are certain, so the one fixing more dollars is better." },
           why: "Both hedges give a certain amount, so for a receipt the better one fixes more dollars: the forward, by $1,412,600 - $1,405,300 = $7,300.",
-          rev: ["fact"]
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-g3-01-4", type: "mr", marks: 2, diff: 2,
@@ -1034,7 +1034,7 @@
           rev: ["solve", "fact"]
         }
       ],
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     }
   ]
 };

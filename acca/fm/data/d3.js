@@ -282,7 +282,7 @@
       cols: ["Yes", "No"],
       answer: [0, 1, 0, 0],
       why: "Probability analysis, expected values and simulation are built on probabilities, so they measure risk. Sensitivity analysis needs none: it shows how far an estimate can move before the NPV is nil, so it can be used even when no reliable probabilities exist.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "d3a-07", o: "d3a", type: "mc", marks: 2, diff: 2,
@@ -662,7 +662,7 @@
       answer: 1,
       wrong: { 0: "The expected NPV is a weighted average; for a one-off project it is not a possible result.", 2: "The chance of a positive NPV is 0.45 + 0.3 = 75%; $51,000 is an amount, not a probability.", 3: "There is a 25% chance of an NPV of -$30,000." },
       why: "An expected value is the average result over many repeats. A one-off project produces one of its possible outcomes, so the spread and the 25% chance of a loss matter too.",
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     },
     {
       id: "d3c-06", o: "d3c", type: "mr", marks: 2, diff: 2,
@@ -1036,7 +1036,7 @@
           answer: 2,
           wrong: { 0: "This divides the NPV by one year's revenue ($600,000) instead of the PV of revenue over the project's life.", 1: "This divides the NPV by the PV of the net cash flows ($570,600); a price change acts on the whole of revenue, not on net cash flow.", 3: "This divides the NPV by the initial investment." },
           why: "PV of revenue = 25,000 x $24 x 3.170 = $1,902,000. Sensitivity = $120,600 ÷ $1,902,000 = 6.3%.",
-          rev: ["fact"]
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-d3-01-3", type: "num", marks: 2, diff: 2,
@@ -1072,10 +1072,10 @@
           answer: [0, 3],
           wrong: { 1: "The expected NPV is an average; the most likely result is the NPV at 25,000 units, which has the highest probability.", 2: "Only volume is given probabilities; price and costs are held at their estimates, so price risk is left out.", 4: "Probabilities are estimates, and the board must still judge whether a 25% chance of a loss is acceptable." },
           why: "A 1% price cut loses 1% of revenue ($600,000 a year) with no saving, while a 1% fall in volume loses only 1% of contribution ($250,000 a year). Sensitivity analysis changes one estimate at a time, holding the others at their forecasts.",
-          rev: ["fact"]
+          rev: ['solve', 'fact']
         }
       ],
-      rev: ["fact"]
+      rev: ['solve', 'fact']
     }
   ],
   cr: [

@@ -354,7 +354,7 @@
       answer: [0, 4],
       wrong: { 1: "Just-in-time cuts inventory, which lowers holding costs but also lowers current assets and the current ratio.", 2: "Turning slow stock into cash improves liquidity, but a sale at the normal price adds to profit rather than reducing it.", 3: "A buy-back pays cash out of the business, so liquidity falls." },
       why: "Idle cash is safe but earns little. Long-term loans are usually dearer than an overdraft, but they remove the risk of the bank calling in the overdraft and raise net working capital.",
-      rev: ['fact']
+      rev: ['solve', 'fact']
     },
     {
       id: "c1b-04", o: "c1b", type: "match", marks: 2, diff: 2,
