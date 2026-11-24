@@ -570,6 +570,19 @@
           ['d6', 'D6', 4, 'Planning and operational variances'], ['d7', 'D7', 5, 'Variances and behaviour'], ['e1', 'E1', 7, 'Performance measures'],
           ['e2', 'E2', 6, 'Divisions and transfer prices'], ['e3', 'E3', 4, 'Public and not-for-profit']
         ];
+  // ACCA FM, the same way (acca/fm/data/outcomes.js)
+  const ACCA_FM_PARTS = [
+          ['a1', 'A1', 2, 'What financial management is'], ['a2', 'A2', 2, 'Financial objectives and strategy'], ['a3', 'A3', 4, 'Stakeholders and their objectives'],
+          ['a4', 'A4', 2, 'Objectives of not-for-profit bodies'], ['b1', 'B1', 3, 'The economy and government policy'], ['b2', 'B2', 5, 'Financial markets and institutions'],
+          ['b3', 'B3', 3, 'Money markets'], ['c1', 'C1', 3, 'What working capital is'], ['c2', 'C2', 6, 'Inventory, receivables, payables and cash'],
+          ['c3', 'C3', 2, 'Working capital needs and funding'], ['d1', 'D1', 6, 'Investment appraisal methods'], ['d2', 'D2', 3, 'Inflation and tax in DCF'],
+          ['d3', 'D3', 4, 'Risk and uncertainty in appraisal'], ['d4', 'D4', 3, 'Lease or buy, replacement, rationing'], ['e1', 'E1', 5, 'Sources of finance and raising it'],
+          ['e2', 'E2', 4, 'The cost of capital'], ['e3', 'E3', 4, 'Finance, gearing and risk'], ['e4', 'E4', 4, 'Capital structure theories'],
+          ['e5', 'E5', 3, 'Finance for small businesses'], ['f1', 'F1', 2, 'Why and how businesses are valued'], ['f2', 'F2', 3, 'Valuing shares'],
+          ['f3', 'F3', 1, 'Valuing debt and preference shares'], ['f4', 'F4', 3, 'Market efficiency in practice'], ['g1', 'G1', 2, 'Currency and interest rate risk'],
+          ['g2', 'G2', 3, 'Why exchange and interest rates move'], ['g3', 'G3', 4, 'Hedging currency risk'], ['g4', 'G4', 2, 'Hedging interest rate risk']
+        ];
+  const ACCA_FM_LIVE = [];
   const ACCA_PM_LIVE = ['a1', 'a2', 'a3', 'b1', 'b2', 'b3', 'b4', 'b5', 'c1', 'c2', 'c3', 'c4', 'c5', 'c6', 'd1', 'd2', 'd3', 'd4', 'd5', 'd6', 'd7', 'e1', 'e2', 'e3'];
   const ACCA_AA_LIVE = ['a1', 'a2', 'a3', 'a4', 'b1', 'b2', 'b3', 'b4', 'b5', 'b6', 'c1', 'c2', 'c3', 'c4', 'c5', 'c6', 'd1', 'd2', 'd3', 'd4', 'd5', 'd6', 'd7', 'e1', 'e2', 'e3', 'e4', 'e5'];
   const ACCA_FR_LIVE = ['a1', 'a2', 'a3', 'a4', 'b1', 'b2', 'b3', 'b4', 'b5', 'b6', 'b7', 'b8', 'b9', 'b10', 'b11', 'b12', 'c1', 'c2', 'c3', 'c4', 'd1', 'd2'];
@@ -980,6 +993,13 @@
             href: `acca/pm/study/?set=${id}`, soon: !ACCA_PM_LIVE.includes(id), title: { en: `${code} · ${title}` } })),
           name: { en: 'Performance Management (PM)', fr: 'Performance Management (PM)', 'zh-Hans': 'Performance Management (PM)', ja: 'Performance Management (PM)', ko: 'Performance Management (PM)', de: 'Performance Management (PM)' },
           desc: { en: 'Applied Skills · costing, decisions, budgets, performance', fr: 'Compétences appliquées · coûts, décisions, budgets, performance', 'zh-Hans': '应用技能 · 成本核算、决策、预算、绩效', ja: '応用スキル · 原価計算、意思決定、予算、業績', ko: '응용 기술 · 원가계산, 의사결정, 예산, 성과', de: 'Angewandte Fähigkeiten · Kostenrechnung, Entscheidungen, Budgets, Leistung' }
+        },
+        {
+          id: 'acca-fm', href: 'acca/fm/', group: 'papers',
+          parts: ACCA_FM_PARTS.map(([id, code, total, title], i) => ({ kind: 'outcomes', n: i + 1, total, storageKey: `acca-fm-${id}-v1`,
+            href: `acca/fm/study/?set=${id}`, soon: !ACCA_FM_LIVE.includes(id), title: { en: `${code} · ${title}` } })),
+          name: { en: 'Financial Management (FM)', fr: 'Financial Management (FM)', 'zh-Hans': 'Financial Management (FM)', ja: 'Financial Management (FM)', ko: 'Financial Management (FM)', de: 'Financial Management (FM)' },
+          desc: { en: 'Applied Skills · working capital, investment appraisal, finance, risk', fr: 'Compétences appliquées · fonds de roulement, investissements, financement, risques', 'zh-Hans': '应用技能 · 营运资本、投资评估、融资、风险', ja: '応用スキル · 運転資本、投資評価、資金調達、リスク', ko: '응용 기술 · 운전자본, 투자 평가, 자금 조달, 위험', de: 'Angewandte Fähigkeiten · Working Capital, Investitionsrechnung, Finanzierung, Risiko' }
         }
       ]
     }

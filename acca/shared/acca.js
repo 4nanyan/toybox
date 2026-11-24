@@ -19,7 +19,8 @@
     { id: 'lw', code: 'LW', name: 'Corporate and Business Law', path: 'lw/' },
     { id: 'fr', code: 'FR', name: 'Financial Reporting', path: 'fr/' },
     { id: 'aa', code: 'AA', name: 'Audit and Assurance', path: 'aa/' },
-    { id: 'pm', code: 'PM', name: 'Performance Management', path: 'pm/' }
+    { id: 'pm', code: 'PM', name: 'Performance Management', path: 'pm/' },
+    { id: 'fm', code: 'FM', name: 'Financial Management', path: 'fm/' }
   ];
   const PAPER = (document.body && document.body.dataset.paper) || 'bt';
   // Review items of a paper: its parts' storage keys are acca-<paper>-<part>-v1

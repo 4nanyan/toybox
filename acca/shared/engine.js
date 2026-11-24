@@ -125,7 +125,10 @@
     } else for (const g of shuffle((plan.crAreas || []).filter(g => (bank.cr || []).some(x => g.includes(x.area))), rnd)) {
       // (an entry of crAreas may name several areas, e.g. 'cd': one question from any of them, as PM's C or D)
       if (cr.length >= (plan.cr || 0)) break;
-      const pool = bank.cr.filter(x => g.includes(x.area)), x = pool[Math.floor(rnd() * pool.length)];
+      // (never the same question twice; a different area first when two entries share areas, as FM's 'cde', 'cde')
+      const all = bank.cr.filter(x => g.includes(x.area) && !cr.some(y => y.m.id === x.m.id));
+      if (!all.length) continue;
+      const fresh = all.filter(x => !cr.some(y => y.area === x.area)), pool = fresh.length ? fresh : all, x = pool[Math.floor(rnd() * pool.length)];
       cr.push({ m: x.m, area: x.area, section: 'C' });
     }
     if (cr.length < (plan.cr || 0)) return null;
