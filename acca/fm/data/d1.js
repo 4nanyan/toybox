@@ -165,8 +165,7 @@
       icon: "money",
       points: [
         { h: "The idea", t: "$1 today is worth more than $1 later, because it can be invested. **Discounting** turns future cash flows into their **present value** at the cost of capital." },
-        { h: "The method", t: "**NPV = sum of (cash flow x discount factor)**, including the outlay at time 0 (factor 1). Use the present value table: factor = 1 ÷ (1 + r) to the power n." },
-        { h: "Table factors", t: "This course, like the exam, uses the **3-decimal factors** of the present value and annuity tables. Where a question lists its factors, use those: a calculator's exact factors can move an answer by a few dollars." },
+        { h: "The method", t: "**NPV = sum of (cash flow x discount factor)**, outlay at time 0 included (factor 1). Use the tables' **3-decimal factors**, 1 ÷ (1 + r) to the power n, or those a question lists, as the exam does." },
         { h: "Timing", t: "**Time 0** is now; cash flows during a year are treated as arising at its **end** (year 1 = time 1). A payment at the start of year 2 is at time 1." },
         { h: "Decision rule", t: "Accept if NPV is **positive**: the project earns more than the cost of capital and raises shareholder wealth by its NPV. Between mutually exclusive projects, choose the **higher** NPV." },
         { h: "Annuities", t: "A constant cash flow for n years from year 1: **cash flow x annuity factor**. From year 3 to year 7: the 7-year factor less the 2-year factor." },

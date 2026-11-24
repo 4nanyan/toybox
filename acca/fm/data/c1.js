@@ -223,7 +223,7 @@
     },
     {
       id: "c1a-07", o: "c1a", type: "mc", marks: 2, diff: 2,
-      stem: "Rhiannon runs Vellora Co, a consultancy that bills clients when each project ends, usually three months after it starts, and gives them 30 days to pay. It holds almost no inventory. Which current asset is likely to be Vellora's largest?",
+      stem: "Amara runs Quentrabis Co, a consultancy that bills clients when each project ends, usually three months after it starts, and gives them 30 days to pay. It holds almost no inventory. Which current asset is likely to be Quentrabis's largest?",
       options: [
         "Raw materials held for projects",
         "Finished goods awaiting delivery",
@@ -329,7 +329,7 @@
     },
     {
       id: "c1b-02", o: "c1b", type: "mc", marks: 2, diff: 2,
-      stem: "Graeme, finance director of Kelvasto Co, proposes to double the company's buffer inventory so it never runs out of parts. What is the most likely effect?",
+      stem: "Kenji, finance director of Kelvasto Co, proposes to double the company's buffer inventory so it never runs out of parts. What is the most likely effect?",
       options: [
         "Liquidity falls and profitability rises",
         "Both liquidity and profitability rise",
@@ -347,12 +347,12 @@
       options: [
         "Keeping a larger cash balance in a current account",
         "Moving to just-in-time deliveries of materials",
-        "Paying suppliers early without any discount",
+        "Selling surplus finished goods for cash at their normal price",
         "Using surplus cash to buy back shares",
         "Raising a long-term loan to repay the overdraft"
       ],
       answer: [0, 4],
-      wrong: { 1: "Just-in-time cuts inventory, which lowers holding costs but also lowers current assets and the current ratio.", 2: "Paying early drains cash, so liquidity falls.", 3: "A buy-back pays cash out of the business, so liquidity falls." },
+      wrong: { 1: "Just-in-time cuts inventory, which lowers holding costs but also lowers current assets and the current ratio.", 2: "Turning slow stock into cash improves liquidity, but a sale at the normal price adds to profit rather than reducing it.", 3: "A buy-back pays cash out of the business, so liquidity falls." },
       why: "Idle cash is safe but earns little. Long-term loans are usually dearer than an overdraft, but they remove the risk of the bank calling in the overdraft and raise net working capital.",
       rev: []
     },
@@ -470,7 +470,7 @@
     },
     {
       id: "c1b-13", o: "c1b", type: "mc", marks: 2, diff: 3,
-      stem: "Tegan, treasurer of Aldovane Co, notes that revenue has doubled in two years, the overdraft is at its limit, suppliers are paid after 75 days instead of 40, and no new equity or loans have been raised. What should she advise first?",
+      stem: "Priya, treasurer of Aldovane Co, notes that revenue has doubled in two years, the overdraft is at its limit, suppliers are paid after 75 days instead of 40, and no new equity or loans have been raised. What should she advise first?",
       options: [
         "Raise long-term finance for the larger business",
         "Increase dividends to reward the growth",
@@ -577,7 +577,7 @@
     },
     {
       id: "c1c-07", o: "c1c", type: "mc", marks: 2, diff: 2,
-      stem: "Imogen joins Crestavio Co, a builders' merchant, as financial controller. Inventory and receivables together are 60% of total assets, and the overdraft funds most of them. Which should she treat as her most pressing working capital concern?",
+      stem: "Mateus joins Crestavio Co, a builders' merchant, as financial controller. Inventory and receivables together are 60% of total assets, and the overdraft funds most of them. Which should he treat as his most pressing working capital concern?",
       options: [
         "The depreciation policy for the company's warehouses",
         "The dividend paid to shareholders last year",
@@ -637,7 +637,7 @@
         "Repaying the overdraft is always better, because it lowers the company's risk",
         "Working capital decisions have no effect on shareholder wealth",
         "The cash should be held as a buffer and not used",
-        "Either use can add to shareholder wealth, since both put idle cash to work"
+        "Either use can add to shareholder wealth: saving 7% interest and earning a positive NPV both create value"
       ],
       answer: 3,
       wrong: { 0: "Lower risk is a benefit, but a positive-NPV project may add more value.", 1: "Cash released lowers costs or funds projects, which changes shareholder wealth.", 2: "Idle cash earns little; holding all of it is over-capitalisation." },
@@ -662,7 +662,7 @@
   mtq: [
     {
       id: "mtq-c1-01", area: "c", o: ["c1a", "c1b", "c1c"],
-      scenario: "Harvessa Co makes office furniture. Its finance director, Orla, is reviewing working capital ahead of a meeting with the bank. Extracts from the latest statement of financial position are shown below. Orla notes that the company keeps a large cash balance earning almost no interest, while customers are allowed 60 days' credit although the industry norm is 40 days. The managing director wants to keep the cash 'for safety' and argues that 'a high current ratio shows we are well run'.",
+      scenario: "Harvessa Co makes office furniture. Its finance director, Leila, is reviewing working capital ahead of a meeting with the bank. Extracts from the latest statement of financial position are shown below. Leila notes that the company keeps a large cash balance earning almost no interest, while customers are allowed 60 days' credit although the industry norm is 40 days. The managing director wants to keep the cash 'for safety' and argues that 'a high current ratio shows we are well run'.",
       table: { caption: "Harvessa Co: extracts at the year end", head: ["Item", "$'000"], rows: [["Raw materials", "420"], ["Finished goods", "510"], ["Trade receivables", "1,240"], ["Cash", "830"], ["Trade payables", "560"], ["Accruals", "90"], ["Loan repayable in six years", "1,500"]] },
       items: [
         {
