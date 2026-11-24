@@ -290,12 +290,12 @@
       rows: [
         "A small change in the estimate of g can change ke a great deal.",
         "The model cannot be used for a company that pays no dividends.",
-        "The model measures the systematic risk of the share explicitly.",
-        "The model needs the share price to be stated cum div."
+        "Under Gordon's model, retaining a larger share of earnings at the same return on reinvestment gives a lower growth rate.",
+        "Other things equal, a rise in the share price gives a lower cost of equity."
       ],
       cols: ["True", "False"],
-      answer: [0, 0, 1, 1],
-      why: "ke depends heavily on g, and with no dividends there is nothing to grow. Risk enters only through the share price, not explicitly as in the CAPM, and the price used is ex div.",
+      answer: [0, 0, 1, 0],
+      why: "ke depends heavily on g, and with no dividends there is nothing to grow. g = b x re, so a higher retention ratio b gives faster growth, not slower. A higher price lowers the dividend yield D0(1 + g) ÷ P0, and so ke.",
       rev: []
     },
     {
@@ -349,16 +349,11 @@
     },
     {
       id: "e2a-12", o: "e2a", type: "mc", marks: 2, diff: 2,
-      stem: "Which of the following is NOT a strength of the dividend growth model?",
-      options: [
-        "It is simple to apply",
-        "It uses the current market price of the share",
-        "It uses actual dividend data",
-        "It measures the share's systematic risk directly"
-      ],
-      answer: 3,
-      wrong: { 0: "Its simplicity is a strength.", 1: "Using the market price reflects investors' current view: a strength.", 2: "Real dividends give a factual starting point: a strength." },
-      why: "The growth model contains no measure of risk; it is the CAPM that measures systematic risk directly through beta.",
+      stem: "Nevora Co has just paid a dividend of 30 cents a share, and dividends are expected to grow at 4% a year. Its shareholders require a return of 10%. What ex-div share price is consistent with the dividend growth model?",
+      options: ["$5.00", "$3.12", "$5.20", "$3.00"],
+      answer: 2,
+      wrong: { 0: "This uses D0 instead of D0 x (1 + g).", 1: "This divides D1 by ke instead of by ke - g.", 3: "This divides D0 by ke, leaving out growth altogether." },
+      why: "The growth model gives P0 = D0(1 + g) ÷ (ke - g) = $0.30 x 1.04 ÷ (0.10 - 0.04) = $0.312 ÷ 0.06 = $5.20; rearranged, it is the same formula that gives ke.",
       rev: []
     },
     {
@@ -688,14 +683,14 @@
       id: "e2c-10", o: "e2c", type: "match", marks: 2, diff: 2,
       stem: "Are the following statements about the cost of debt true or false?",
       rows: [
-        "The after-tax cost of debt is lower than the return lenders receive.",
-        "The market price used should be ex interest.",
-        "For redeemable debt, tax relief is given on the redemption payment.",
-        "A bank loan's cost is its interest rate multiplied by (1 - T)."
+        "Tax relief on interest makes the after-tax cost of debt lower than the return lenders receive.",
+        "If the rate of corporation tax rises, the after-tax cost of a bank loan rises.",
+        "Redeemable loan notes trading below their redemption value cost more than their after-tax interest divided by their market price.",
+        "Two irredeemable loan notes with the same coupon have the same cost of debt, whatever their market prices."
       ],
       cols: ["True", "False"],
-      answer: [0, 0, 1, 0],
-      why: "Tax relief on interest makes the company's cost lower than the lender's return. Prices are ex interest. Only interest gets relief, not capital repaid.",
+      answer: [0, 1, 0, 1],
+      why: "Tax relief makes the company's cost lower than the lender's return, and a higher tax rate gives more relief, so the after-tax cost falls. A gain on redemption adds to the return. kd = I(1 - T) ÷ P0, so a lower price means a higher cost.",
       rev: []
     },
     {
@@ -723,17 +718,17 @@
       rev: []
     },
     {
-      id: "e2c-13", o: "e2c", type: "mc", marks: 2, diff: 2,
-      stem: "Which of the following is NOT one of the cash flows used to find the after-tax cost of redeemable debt?",
+      id: "e2c-13", o: "e2c", type: "mc", marks: 2, diff: 3,
+      stem: "An analyst finds the after-tax cost of a redeemable loan note by linear interpolation between its NPVs at 5% and 10%, instead of at 5% and 6%. Why is the result likely to be less accurate?",
       options: [
-        "The current ex-interest market price",
-        "Annual interest less tax relief",
-        "The redemption value",
-        "Tax relief on the redemption value"
+        "Discount factors above 6% are not in the present value tables",
+        "Tax relief on interest is given only at rates below 6%",
+        "The NPV does not fall in a straight line as the rate rises, so the error grows with the gap between the rates",
+        "Interpolation over a wide range leaves out the redemption value"
       ],
-      answer: 3,
-      wrong: { 0: "The market price is the time-0 flow.", 1: "After-tax interest is the yearly flow.", 2: "The redemption value is the final flow." },
-      why: "Only interest is tax-deductible; repaying the capital gets no tax relief, so the redemption value is used in full with no tax effect.",
+      answer: 2,
+      wrong: { 0: "The tables give factors for rates from 1% to 20%.", 1: "Tax relief on interest does not depend on the discount rate.", 3: "The redemption value is in the NPV at both rates." },
+      why: "Interpolation assumes the NPV changes in a straight line between the two rates; the true curve bends, so the closer the rates are to the IRR, the closer the estimate.",
       rev: []
     },
     {
@@ -871,11 +866,11 @@
         "A rise in the share price, other things equal, raises the weight of equity at market values.",
         "The WACC uses the cost of debt before tax.",
         "Book value weights usually understate the weight of equity.",
-        "The WACC is the same as the marginal cost of capital in every case."
+        "Other things equal, adding a source of finance that costs more than the present WACC raises the WACC."
       ],
       cols: ["True", "False"],
-      answer: [0, 1, 0, 1],
-      why: "Market weights move with prices. The WACC uses kd after tax. Book equity is usually well below market value. The marginal cost equals the WACC only if new finance keeps the same mix and costs.",
+      answer: [0, 1, 0, 0],
+      why: "Market weights move with prices. The WACC uses kd after tax. Book equity is usually well below market value. An average rises when an item above it is added, if the other costs stay the same.",
       rev: []
     },
     {
@@ -992,11 +987,11 @@
         },
         {
           id: "mtq-e2-01-4", type: "mc", marks: 2, diff: 2,
-          stem: "Rhian decides to use a cost of equity of 10% and an after-tax cost of 4% for the loan notes. What is Bravessi's WACC at market values, including the bank loan?",
-          options: ["8.18%", "8.08%", "8.33%", "6.17%"],
+          stem: "For a board paper, Rhian is told to use a cost of equity of 11% and an after-tax cost of 5% for the loan notes. What is Bravessi's WACC at market values, including the bank loan?",
+          options: ["9.11%", "9.01%", "9.33%", "6.83%"],
           answer: 1,
           wrong: { 0: "This uses the bank loan's rate of 6% before tax.", 2: "This leaves out the bank loan.", 3: "This is a simple average of the three costs." },
-          why: "Equity $102m; loan notes $39.2m; bank $10m at 4.5% after tax. WACC = (102 x 10% + 39.2 x 4% + 10 x 4.5%) ÷ 151.2 = (10.2 + 1.568 + 0.45) ÷ 151.2 = 8.08%.",
+          why: "Equity 30m x $3.40 = $102m; loan notes $40m x 0.98 = $39.2m; bank $10m at 6% x 0.75 = 4.5% after tax. WACC = (102 x 11% + 39.2 x 5% + 10 x 4.5%) ÷ 151.2 = (11.22 + 1.96 + 0.45) ÷ 151.2 = 9.01%.",
           rev: []
         },
         {
@@ -1005,12 +1000,12 @@
           rows: [
             "The CAPM figure reflects only Bravessi's systematic risk.",
             "The growth model figure depends on past growth continuing.",
-            "The bank loan should be weighted at nil, as it has no market price.",
-            "The loan notes' redemption value gets tax relief."
+            "An equity beta of 1.1 means Bravessi's shares carry more systematic risk than the market as a whole.",
+            "The CAPM figure would not change if the risk-free rate rose while the expected market return stayed at 9%."
           ],
           cols: ["True", "False"],
-          answer: [0, 0, 1, 1],
-          why: "The CAPM prices systematic risk through beta; the growth model assumes the past rate continues. A bank loan is weighted at the amount owed, and only interest gets tax relief.",
+          answer: [0, 0, 0, 1],
+          why: "The CAPM prices systematic risk through beta, and a beta above 1 means more systematic risk than the market; the growth model assumes the past rate continues. ke = Rf + 1.1 x (9% - Rf) = 9.9% - 0.1 x Rf, so a higher Rf lowers ke slightly.",
           rev: []
         }
       ],
@@ -1020,26 +1015,26 @@
   cr: [
     {
       id: "cr-e2-01", area: "e", o: ["e2b", "e2c", "e2d"],
-      scenario: "Pelmoray Co is a listed manufacturer of food packaging. Its board is reviewing the discount rate it uses for investment appraisal, which has not been updated for five years, and has asked for a new estimate of the company's weighted average cost of capital. Pelmoray has 40 million ordinary shares in issue, trading at $2.75 ex div. Its equity beta, estimated by a firm of analysts from five years of monthly share returns, is 1.25. The yield on short-term government bonds is 3.5% and the expected return on the market is 9.9%. Pelmoray also has $50m nominal of 6% loan notes, redeemable at par in six years, trading at $94 per $100 nominal ex interest. Corporation tax is 25%. The finance director has also estimated the cost of equity with the dividend growth model, using the dividend of 18 cents just paid and growth of 6% a year, the average over the last ten years, when the company grew quickly by winning large supermarket contracts. That gives a cost of equity of 12.9%. Several of those contracts come up for renewal next year, and the market for packaging is now mature. The board is considering a $30m investment in cold-storage warehouses, which would let Pelmoray offer storage and distribution to its food customers. Cold storage is a different business from packaging: its profits depend on energy prices and the volume of food moving through the warehouses, and listed cold-storage companies have higher asset betas than packaging firms. The investment would be financed entirely by a new issue of loan notes, which would raise Pelmoray's gearing well above its present level. The project is large: about a fifth of Pelmoray's present market value.",
+      scenario: "Pelmoray Co is a listed manufacturer of food packaging. Its board is reviewing the discount rate it uses for investment appraisal, which has not been updated for five years, and has asked for a new estimate of the company's weighted average cost of capital. Pelmoray has 40 million ordinary shares in issue, trading at $2.75 ex div. Its equity beta, estimated by a firm of analysts from five years of monthly share returns, is 1.25. The yield on short-term government bonds is 3.5% and the expected return on the market is 9.9%. Pelmoray also has $50m nominal of 7% loan notes, redeemable at par in six years, trading at $98 per $100 nominal ex interest. Corporation tax is 25%. The finance director has also estimated the cost of equity with the dividend growth model, using the dividend of 18 cents just paid and growth of 6% a year, the average over the last ten years, when the company grew quickly by winning large supermarket contracts. That gives a cost of equity of 12.9%. Several of those contracts come up for renewal next year, and the market for packaging is now mature. The board is considering a $30m investment in cold-storage warehouses, which would let Pelmoray offer storage and distribution to its food customers. Cold storage is a different business from packaging: its profits depend on energy prices and the volume of food moving through the warehouses, and listed cold-storage companies have higher asset betas than packaging firms. The investment would be financed entirely by a new issue of loan notes, which would raise Pelmoray's gearing well above its present level. The project is large: about a fifth of Pelmoray's present market value.",
       items: [
         {
           id: "cr-e2-01-1", type: "fill", marks: 10, diff: 2, unit: "Pelmoray Co",
           stem: "Calculate Pelmoray's weighted average cost of capital at market values, using the CAPM for the cost of equity. For the loan notes, use discount rates of 5% and 6%.",
           lines: [
             { t: "Cost of equity by the CAPM (%, two decimal places)", gap: { value: 11.5, dp: 2 } },
-            { t: "After-tax cost of the loan notes (%, two decimal places)", gap: { value: 5.71, dp: 2 } },
+            { t: "After-tax cost of the loan notes (%, two decimal places)", gap: { value: 5.66, dp: 2 } },
             { t: "Market value of equity ($m, one decimal place)", gap: { value: 110, dp: 1 } },
-            { t: "Market value of the loan notes ($m, one decimal place)", gap: { value: 47, dp: 1 } },
-            { t: "Weighted average cost of capital (%, two decimal places)", gap: { value: 9.77, dp: 2 }, total: true }
+            { t: "Market value of the loan notes ($m, one decimal place)", gap: { value: 49, dp: 1 } },
+            { t: "Weighted average cost of capital (%, two decimal places)", gap: { value: 9.7, dp: 2 }, total: true }
           ],
           steps: [
             "ke = 3.5% + 1.25 x (9.9% - 3.5%) = 3.5% + 1.25 x 6.4% = 3.5% + 8.0% = 11.50%.",
-            "After-tax interest = $6 x 0.75 = $4.50 a year for six years; redemption at $100.",
-            "NPV at 5% = -94 + 4.50 x 5.076 + 100 x 0.746 = -94 + 22.842 + 74.6 = +3.442.",
-            "NPV at 6% = -94 + 4.50 x 4.917 + 100 x 0.705 = -94 + 22.1265 + 70.5 = -1.3735.",
-            "kd = 5% + 3.442 ÷ (3.442 + 1.3735) x 1% = 5.71%.",
-            "Market value of equity = 40m x $2.75 = $110.0m; of debt = $50m x 0.94 = $47.0m; total $157m.",
-            "WACC = (110 x 11.50% + 47 x 5.71%) ÷ 157 = (12.65 + 2.68) ÷ 157 = 9.77%."
+            "After-tax interest = $7 x 0.75 = $5.25 a year for six years; redemption at $100.",
+            "NPV at 5% = -98 + 5.25 x 5.076 + 100 x 0.746 = -98 + 26.649 + 74.6 = +3.249.",
+            "NPV at 6% = -98 + 5.25 x 4.917 + 100 x 0.705 = -98 + 25.814 + 70.5 = -1.686.",
+            "kd = 5% + 3.249 ÷ (3.249 + 1.686) x 1% = 5.66%.",
+            "Market value of equity = 40m x $2.75 = $110.0m; of debt = $50m x 0.98 = $49.0m; total $159m.",
+            "WACC = (110 x 11.50% + 49 x 5.66%) ÷ 159 = (12.65 + 2.77) ÷ 159 = 9.70%."
           ],
           why: "The WACC weights the CAPM cost of equity and the after-tax IRR of the loan notes by their market values.",
           rev: []
@@ -1071,7 +1066,7 @@
             { p: "A better rate would be project-specific: use a cold-storage company's asset beta, regear it to Pelmoray's gearing after the project, and use the CAPM to find a risk-adjusted cost of equity and project WACC.", m: 1 },
             { p: "Sensitivity analysis on the discount rate would show how far the decision depends on the rate chosen.", m: 1 }
           ],
-          model: "Pelmoray's WACC of about 9.8% can be used to appraise a project only if three conditions hold. First, the project must have the same business risk as the company's existing operations. Cold storage is a different business from packaging: its profits depend on energy prices and the volume of food passing through the warehouses, and listed cold-storage companies have higher asset betas. The project is therefore riskier than Pelmoray's existing business, and investors would require a higher return than the WACC reflects. Secondly, the project's financing must leave the capital structure, and so the financial risk, unchanged. Financing the whole $30m with new loan notes would raise gearing well above its present level. Shareholders would bear more financial risk and require a higher return, and the new debt may cost more than the existing loan notes, so the WACC itself would change. Thirdly, the project should be small enough that the average cost of capital is a fair guide to the marginal cost of its finance. At about a fifth of Pelmoray's market value, this project is large. Using the current WACC could therefore lead Pelmoray to accept a project whose return does not cover its true risk, reducing shareholder wealth. A better approach is a project-specific rate: take the asset beta of a listed cold-storage company, regear it to reflect Pelmoray's gearing after the project, and use the CAPM to find a cost of equity, and then a WACC, that matches the project's risk and financing. Sensitivity analysis on the discount rate would show how much the decision depends on it.",
+          model: "Pelmoray's WACC of about 9.7% can be used to appraise a project only if three conditions hold. First, the project must have the same business risk as the company's existing operations. Cold storage is a different business from packaging: its profits depend on energy prices and the volume of food passing through the warehouses, and listed cold-storage companies have higher asset betas. The project is therefore riskier than Pelmoray's existing business, and investors would require a higher return than the WACC reflects. Secondly, the project's financing must leave the capital structure, and so the financial risk, unchanged. Financing the whole $30m with new loan notes would raise gearing well above its present level. Shareholders would bear more financial risk and require a higher return, and the new debt may cost more than the existing loan notes, so the WACC itself would change. Thirdly, the project should be small enough that the average cost of capital is a fair guide to the marginal cost of its finance. At about a fifth of Pelmoray's market value, this project is large. Using the current WACC could therefore lead Pelmoray to accept a project whose return does not cover its true risk, reducing shareholder wealth. A better approach is a project-specific rate: take the asset beta of a listed cold-storage company, regear it to reflect Pelmoray's gearing after the project, and use the CAPM to find a cost of equity, and then a WACC, that matches the project's risk and financing. Sensitivity analysis on the discount rate would show how much the decision depends on it.",
           rev: []
         }
       ],
