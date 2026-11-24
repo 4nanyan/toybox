@@ -244,11 +244,7 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "e4a-18",
-      o: "e4a",
-      type: "num",
-      marks: 2,
-      diff: 3,
+      id: "e4a-18", o: "e4a", type: "num", marks: 2, diff: 3,
       stem: "Larkspur Ltd owns 100% of Mendip Valves Ltd, a trading company; there are no other companies. Larkspur Ltd changed its accounting date and prepared accounts for the nine months to 31 December 2025. Its taxable total profits for the period are £90,000. In the period it received dividends of £10,000 from Mendip Valves Ltd and £6,000 from an unconnected company. What is Larkspur Ltd's corporation tax liability for the nine months to 31 December 2025? Give your answer to the nearest £.",
       answer: { value: 22500, dp: 0, unit: "£" },
       steps: [
@@ -326,9 +322,7 @@
   ],
   cr: [
     {
-      id: "cr-e4-01",
-      area: "e",
-      o: ["e2a", "e2b", "e2e", "e2f", "e4a"],
+      id: "cr-e4-01", area: "e", o: ["e2a", "e2b", "e2e", "e2f", "e4a"],
       scenario: "Hollinbrook Kitchens Ltd is a UK resident company that makes fitted kitchens and prepares accounts to 31 March. It owns 60% of the shares of Orwen Ltd, a trading company; it has no other related 51% group companies and has never paid corporation tax by instalments. Its profit before tax for the year ended 31 March 2026 is £186,240, after the items in the table. Notes: (1) Repairs and renewals are £13,600 for repainting the factory and £18,000 for new moveable partitions for the design studio. (2) Entertaining is £3,700 for customers and £2,900 for the staff summer party. (3) Legal and professional fees are £3,150 for renewing a 15-year lease of the warehouse and £5,300 for buying shares as an investment. (4) Interest payable is £6,000 on a loan to buy factory machinery and £3,600 on a loan to buy an office building that the company lets out. (5) Gifts are 80 food hampers at £45 each and 200 pens carrying the company's logo at £6 each, all given to customers. (6) The leased car, used by the sales director, has CO2 emissions of 70 g/km. (7) The investment shares sold gave a chargeable gain, after indexation, of £10,400. (8) The rents are from the let office building. (9) Dividends received are £12,000 from Orwen Ltd and £8,000 from unconnected quoted companies. Bank interest is on a deposit account, on the accruals basis. Details for capital allowances are given in the task; new assets were unused, and the company claims the maximum allowances. It has no losses brought forward.",
       table: {
         caption: "Hollinbrook Kitchens Ltd: items in the statement of profit or loss, year ended 31 March 2026 (£)",
@@ -352,11 +346,7 @@
       },
       items: [
         {
-          id: "cr-e4-01-1",
-          type: "fill",
-          marks: 12,
-          diff: 3,
-          unit: "£",
+          id: "cr-e4-01-1", type: "fill", marks: 12, diff: 3, unit: "£",
           stem: "Calculate Hollinbrook Kitchens Ltd's corporation tax liability for the year ended 31 March 2026, starting with the profit before tax. Enter 0 where no adjustment is needed.",
           table: {
             caption: "Hollinbrook Kitchens Ltd: capital allowance details, year ended 31 March 2026",
@@ -419,10 +409,7 @@
           rev: []
         },
         {
-          id: "cr-e4-01-2",
-          type: "write",
-          marks: 3,
-          diff: 2,
+          id: "cr-e4-01-2", type: "write", marks: 3, diff: 2,
           stem: "Explain the treatment in your computation of the moveable partitions, the interest payable and the legal and professional fees.",
           guide: [
             {

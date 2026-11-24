@@ -2003,6 +2003,113 @@
       ],
       why: "The price variance turns the actual cost into the actual quantity at standard price; the usage variance then gives the standard quantity for the output made.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "e2b-16", o: "e2b", type: "mc", marks: 2, diff: 2,
+      stem: "Part of Hartfell Ltd's variance spreadsheet for March is shown below. Column D of the sheet shows variances, with a positive figure for an adverse variance and a negative one for a favourable variance. Which formula should be entered in cell D5 to give the materials usage variance?",
+      table: {"caption":"Hartfell Ltd: materials, March","head":["Row","A","B","C"],"rows":[["1","","Standard","Actual"],["2","Units made","","4,000"],["3","Kg per unit","2.5",""],["4","Price per kg ($)","6.00",""],["5","Kg used","","10,400"],["6","Cost of kg used ($)","","60,320"]]},
+      options: ["=(C5-C2*B3)*C6/C5","=(C5-C2*B3)*B4","=C6-C5*B4","=(C5-B3)*B4"],
+      answer: 1,
+      wrong: {"0":"This values the extra kg at the actual price per kg; usage is valued at the standard price.","2":"This is the materials price variance: actual cost less actual kg at standard price.","3":"This compares kg used with the kg for one unit, leaving out output."},
+      why: "Usage variance = (actual kg - standard kg for actual output) x standard price = (10,400 - 4,000 x 2.5) x $6 = $2,400, positive so adverse.",
+      rev: []
+    },
+    {
+      id: "e2b-17", o: "e2b", type: "num", marks: 2, diff: 1,
+      stem: "Part of Ludlow Glass's variance spreadsheet is shown below. Column D of the sheet shows variances, with a positive figure for an adverse variance and a negative one for a favourable variance. Cell D6 contains the formula =C6-C5*B4. What value does D6 show? Give your answer to the nearest whole number.",
+      table: {"caption":"Ludlow Glass: materials, May","head":["Row","A","B","C"],"rows":[["1","","Standard","Actual"],["2","Units made","","2,050"],["3","Kg per unit","4",""],["4","Price per kg ($)","5.00",""],["5","Kg used","","8,200"],["6","Cost of kg used ($)","","41,820"]]},
+      answer: {"value":820,"dp":0,"unit":""},
+      steps: [
+        "C5*B4 = 8,200 x $5.00 = $41,000: the kg used at standard price.",
+        "D6 = 41,820 - 41,000 = 820.",
+        "This is the materials price variance, $820 adverse (positive)."
+      ],
+      why: "Actual cost less actual quantity at standard price is the materials price variance; it is positive because each kg cost $5.10, above standard.",
+      rev: []
+    },
+    {
+      id: "e2c-16", o: "e2c", type: "mc", marks: 2, diff: 2,
+      stem: "Part of Pendle Upholstery's labour variance spreadsheet is shown below. Column D of the sheet shows variances, with a positive figure for an adverse variance and a negative one for a favourable variance. Which formula should be entered in cell D5 to give the labour efficiency variance?",
+      table: {"caption":"Pendle Upholstery: labour, June","head":["Row","A","B","C"],"rows":[["1","","Standard","Actual"],["2","Units made","","1,500"],["3","Hours per unit","3",""],["4","Rate per hour ($)","14.00",""],["5","Hours paid","","4,750"],["6","Idle hours (in hours paid)","","150"],["7","Labour cost ($)","","66,975"]]},
+      options: ["=(C5-C6-C2*B3)*B4","=(C5-C2*B3)*B4","=C6*B4","=(C5-C6-C2*B3)*C7/C5"],
+      answer: 0,
+      wrong: {"1":"This uses hours paid, so the idle time is counted as inefficiency.","2":"This is the idle time variance.","3":"This values the extra hours at the actual rate; efficiency uses the standard rate."},
+      why: "Efficiency = (hours worked - standard hours for actual output) x standard rate = (4,600 - 4,500) x $14 = $1,400, adverse. Hours worked = paid less idle.",
+      rev: []
+    },
+    {
+      id: "e2c-17", o: "e2c", type: "mc", marks: 2, diff: 2,
+      stem: "Part of Ashby Packaging's labour variance spreadsheet is shown below. Column D of the sheet shows variances, with a positive figure for an adverse variance and a negative one for a favourable variance. Cell D5 contains the formula =C5-C2*B4. What does D5 show?",
+      table: {"caption":"Ashby Packaging: labour, July","head":["Row","A","B","C"],"rows":[["1","","Standard","Actual"],["2","Hours paid","","6,000"],["3","Hours worked","","5,880"],["4","Rate per hour ($)","12.50",""],["5","Labour cost ($)","","74,400"]]},
+      options: ["-600: an adverse labour efficiency variance","600: an adverse labour rate variance","900: an adverse labour rate variance","-600: a favourable labour rate variance"],
+      answer: 3,
+      wrong: {"0":"Actual cost less hours paid at the standard rate is the rate variance, not efficiency.","1":"74,400 - 75,000 is negative, which this sheet shows as favourable.","2":"This uses the 5,880 hours worked; the formula, and the rate variance, use hours paid."},
+      why: "C2*B4 = 6,000 x $12.50 = $75,000. D5 = 74,400 - 75,000 = -600: a $600 favourable rate variance, as the hours cost $12.40 each.",
+      rev: []
+    },
+    {
+      id: "e2d-16", o: "e2d", type: "mc", marks: 2, diff: 2,
+      stem: "Part of Bowland Castings' variance spreadsheet is shown below. Column D of the sheet shows variances, with a positive figure for an adverse variance and a negative one for a favourable variance. Which formula should be entered in cell D6 to give the variable overhead expenditure variance?",
+      table: {"caption":"Bowland Castings: variable overhead, August","head":["Row","A","B","C"],"rows":[["1","","Standard","Actual"],["2","Units made","","2,400"],["3","Labour hours per unit","1.5",""],["4","Variable overhead per hour ($)","6.00",""],["5","Hours worked","","3,700"],["6","Variable overhead cost ($)","","21,830"]]},
+      options: ["=C6-C5*B4","=C6-C2*B3*B4","=(C5-C2*B3)*B4","=C5*B4-C6"],
+      answer: 0,
+      wrong: {"1":"This compares actual cost with the standard cost of actual output: the total variance.","2":"This is the variable overhead efficiency variance.","3":"The sign is reversed: on this sheet an adverse variance must be positive."},
+      why: "Expenditure = actual cost - hours worked x standard rate = 21,830 - 3,700 x $6 = -370, a $370 favourable variance.",
+      rev: []
+    },
+    {
+      id: "e2d-17", o: "e2d", type: "num", marks: 2, diff: 2,
+      stem: "Part of Malham Dyes' variance spreadsheet is shown below. Column D of the sheet shows variances, with a positive figure for an adverse variance and a negative one for a favourable variance. Cell D7 contains the formula =(C5-C6-C2*B3)*B4. What value does D7 show? Give your answer to the nearest whole number.",
+      table: {"caption":"Malham Dyes: variable overhead, September","head":["Row","A","B","C"],"rows":[["1","","Standard","Actual"],["2","Units made","","2,400"],["3","Labour hours per unit","1.5",""],["4","Variable overhead per hour ($)","4.00",""],["5","Hours paid","","3,850"],["6","Idle hours (in hours paid)","","150"]]},
+      answer: {"value":400,"dp":0,"unit":""},
+      steps: [
+        "Hours worked = C5 - C6 = 3,850 - 150 = 3,700.",
+        "Standard hours for output = C2*B3 = 2,400 x 1.5 = 3,600.",
+        "D7 = (3,700 - 3,600) x 4.00 = 400: a $400 adverse variable overhead efficiency variance."
+      ],
+      why: "The formula is the variable overhead efficiency variance: hours worked (not paid, as no overhead is incurred in idle time) less standard hours, at the standard rate.",
+      rev: []
+    },
+    {
+      id: "e2e-16", o: "e2e", type: "mc", marks: 2, diff: 2,
+      stem: "Part of Kirkby Tiles' fixed overhead spreadsheet is shown below. Kirkby uses standard absorption costing and absorbs fixed overhead per unit. Column D of the sheet shows variances, with a positive figure for an adverse variance and a negative one for a favourable variance. Which formula should be entered in cell D3 to give the fixed overhead volume variance?",
+      table: {"caption":"Kirkby Tiles: fixed overhead, October","head":["Row","A","B","C"],"rows":[["1","","Budget","Actual"],["2","Output (units)","6,000","5,600"],["3","Absorption rate per unit ($)","15.00",""],["4","Fixed overhead ($)","90,000","91,300"]]},
+      options: ["=C4-C2*B3","=(C2-B2)*B3","=C4-B4","=(B2-C2)*B3"],
+      answer: 3,
+      wrong: {"0":"This is the total fixed overhead variance: actual cost less overhead absorbed.","1":"This gives -6,000, which this sheet would show as favourable, though output fell short of budget.","2":"This is the fixed overhead expenditure variance."},
+      why: "Volume = (budgeted output - actual output) x rate per unit = (6,000 - 5,600) x $15 = 6,000, positive: adverse, as output was below budget.",
+      rev: []
+    },
+    {
+      id: "e2e-17", o: "e2e", type: "num", marks: 2, diff: 1,
+      stem: "Part of Settle Boards' fixed overhead spreadsheet is shown below. Settle uses standard absorption costing. Column D of the sheet shows variances, with a positive figure for an adverse variance and a negative one for a favourable variance. Cell D4 contains the formula =C4-C2*B3. What value does D4 show? Give your answer to the nearest whole number.",
+      table: {"caption":"Settle Boards: fixed overhead, November","head":["Row","A","B","C"],"rows":[["1","","Budget","Actual"],["2","Output (units)","6,000","5,800"],["3","Absorption rate per unit ($)","14.00",""],["4","Fixed overhead ($)","84,000","86,150"]]},
+      answer: {"value":4950,"dp":0,"unit":""},
+      steps: [
+        "C2*B3 = 5,800 x $14 = $81,200: overhead absorbed.",
+        "D4 = 86,150 - 81,200 = 4,950.",
+        "This is the total fixed overhead variance, $4,950 adverse (under-absorbed)."
+      ],
+      why: "Actual fixed overhead less overhead absorbed (actual output x rate per unit) is the total fixed overhead variance: expenditure $2,150 (A) plus volume $2,800 (A).",
+      rev: []
+    },
+    {
+      id: "e2f-16", o: "e2f", type: "match", marks: 2, diff: 2,
+      stem: "Are the following statements about how variances interrelate true or false?",
+      rows: ["Buying a cheaper, lower-grade material can only lead to favourable variances","Using less skilled, lower-paid workers can only lead to favourable variances","An adverse labour efficiency variance cannot be caused by the material bought"],
+      cols: ["True","False"],
+      answer: [1,1,1],
+      why: "All three are false. Cheap material gives a favourable price variance but may raise usage and labour time; cheaper staff give a favourable rate variance but may work more slowly and waste more; poor material slows workers.",
+      rev: []
+    },
+    {
+      id: "e2g-16", o: "e2g", type: "match", marks: 2, diff: 1,
+      stem: "Should Corran Ltd's management accountant consider each of the following when deciding whether to investigate a variance?",
+      rows: ["The size of the variance compared with the standard","Whether the variance has grown over several months","The cost of investigating compared with the likely benefit","Whether the cause can be controlled"],
+      cols: ["Yes","No"],
+      answer: [0,0,0,0],
+      why: "All four matter: materiality, the trend, cost against benefit and controllability are the usual tests of whether a variance is worth investigating.",
+      rev: []
     }
   ],
   mtq: [
@@ -2159,6 +2266,124 @@
         }
       ],
       rev: ['solve', 'fact']
+    },
+    {
+      id: "mtq-e2-03", area: "e", o: ["e2b","e2c","e2d","e2e"],
+      scenario: "Fenmoor Pottery makes one product, a stoneware casserole, and uses standard absorption costing. Its management accountant, Delyth, has set up the variance spreadsheet below for October. Column D (not shown) will hold the variances, with a positive figure for an adverse variance and a negative one for a favourable variance. Fixed overhead is absorbed per unit on budgeted output. No time was idle in October, so hours paid equal hours worked.",
+      table: {"caption":"Fenmoor Pottery: October","head":["Row","A","B","C"],"rows":[["1","","Standard or budget","Actual"],["2","Output (units)","2,000","2,100"],["3","Clay per unit (kg)","3",""],["4","Clay price per kg ($)","8.00",""],["5","Clay used (kg)","","6,500"],["6","Clay cost ($)","","50,700"],["7","Labour hours per unit","2",""],["8","Labour rate per hour ($)","15.00",""],["9","Labour hours worked","","4,300"],["10","Labour cost ($)","","63,640"],["11","Variable overhead per hour ($)","4.00",""],["12","Variable overhead cost ($)","","17,630"],["13","Fixed overhead ($)","36,000","35,200"]]},
+      items: [
+        {
+          id: "mtq-e2-03-1", type: "mc", marks: 2, diff: 1,
+          stem: "Which formula should Delyth enter in cell D6 to give the materials price variance?",
+          options: ["=C6-C2*B3*B4","=C6-C5*B4","=(C5-C2*B3)*B4","=C5*B4-C6"],
+          answer: 1,
+          wrong: {"0":"This compares actual cost with the standard cost of actual output: the total materials variance.","2":"This is the materials usage variance.","3":"The sign is reversed: on this sheet an adverse variance must be positive."},
+          why: "Price variance = actual cost - actual kg x standard price = 50,700 - 6,500 x 8 = -1,300: $1,300 favourable.",
+          rev: []
+        },
+        {
+          id: "mtq-e2-03-2", type: "num", marks: 2, diff: 1,
+          stem: "What is the size of the labour efficiency variance for October? Give your answer to the nearest $.",
+          answer: {"value":1500,"dp":0,"unit":"$"},
+          steps: [
+            "Standard hours for actual output = 2,100 x 2 = 4,200.",
+            "Hours worked = 4,300, so 100 hours more than standard.",
+            "Efficiency variance = 100 x $15 = $1,500 (adverse)."
+          ],
+          why: "Efficiency compares hours worked with the standard hours for actual output, valued at the standard rate.",
+          rev: []
+        },
+        {
+          id: "mtq-e2-03-3", type: "fill", marks: 4, diff: 2, unit: "$",
+          stem: "Complete the sizes of the following variances for October, to the nearest $ (the direction is not asked here).",
+          lines: [
+            {"t":"Variance","head":true},
+            {"t":"Materials usage","gap":{"value":1600,"dp":0}},
+            {"t":"Labour rate","gap":{"value":860,"dp":0}},
+            {"t":"Variable overhead expenditure","gap":{"value":430,"dp":0}},
+            {"t":"Fixed overhead volume","gap":{"value":1800,"dp":0}}
+          ],
+          steps: [
+            "Materials usage: (6,500 - 2,100 x 3) x $8 = 200 x $8 = $1,600 (A).",
+            "Labour rate: 4,300 x $15 = $64,500 - $63,640 = $860 (F).",
+            "Variable overhead expenditure: $17,630 - 4,300 x $4 = $17,630 - $17,200 = $430 (A).",
+            "Fixed overhead volume: rate per unit = $36,000 / 2,000 = $18; (2,100 - 2,000) x $18 = $1,800 (F)."
+          ],
+          why: "Each variance compares an actual figure with the standard for what was actually done: kg for actual output, hours worked at the standard rate, and actual against budgeted output at the absorption rate.",
+          rev: []
+        },
+        {
+          id: "mtq-e2-03-4", type: "match", marks: 2, diff: 2,
+          stem: "Is each of the following variances for October favourable or adverse?",
+          rows: ["Materials price","Labour rate","Variable overhead efficiency","Fixed overhead expenditure"],
+          cols: ["Favourable","Adverse"],
+          answer: [0,0,1,0],
+          why: "Clay cost $7.80 a kg against $8 (F); labour $14.80 an hour against $15 (F); 4,300 hours against 4,200 standard (A); fixed overhead $35,200 against a $36,000 budget (F).",
+          rev: []
+        }
+      ],
+      rev: []
+    },
+    {
+      id: "mtq-e2-04", area: "e", o: ["e2a","e2b","e2h","e3b"],
+      scenario: "Gorsey Drinks bottles a fruit cordial and uses standard marginal costing. Its management accountant, Tomas, keeps the spreadsheet below for each month; the figures are for March. Column D (not shown) holds the variances, with a positive figure for a favourable variance and a negative one for an adverse variance. All bottles made in March were sold in March.",
+      table: {"caption":"Gorsey Drinks: March","head":["Row","A","B","C"],"rows":[["1","","Budget or standard","Actual"],["2","Bottles made and sold","20,000","21,000"],["3","Selling price per bottle ($)","6.00",""],["4","Sales revenue ($)","","123,900"],["5","Concentrate per bottle (litres)","0.5",""],["6","Concentrate price per litre ($)","4.00",""],["7","Concentrate used (litres)","","10,800"],["8","Concentrate cost ($)","","42,120"],["9","Other variable cost per bottle ($)","1.50",""],["10","Other variable cost ($)","","31,920"],["11","Fixed overhead ($)","28,000","28,900"]]},
+      items: [
+        {
+          id: "mtq-e2-04-1", type: "mc", marks: 2, diff: 2,
+          stem: "Which formula should Tomas enter in cell D2 to give the sales volume variance for March?",
+          options: ["=(C2-B2)*(B3-B5*B6-B9-B11/B2)","=(C2-B2)*B3","=(C2-B2)*(B3-B5*B6-B9)","=C4-C2*B3"],
+          answer: 2,
+          wrong: {"0":"This values the extra bottles at standard profit, the absorption costing basis; Gorsey uses marginal costing.","1":"This values the extra bottles at the selling price, ignoring their variable cost.","3":"This is the selling price variance."},
+          why: "Under marginal costing, sales volume variance = (actual - budgeted bottles) x standard contribution = 1,000 x ($6 - $2 - $1.50) = $2,500, positive: favourable.",
+          rev: []
+        },
+        {
+          id: "mtq-e2-04-2", type: "mc", marks: 2, diff: 2,
+          stem: "Cell D8 contains the formula =C7*B6-C8. What does D8 show?",
+          options: ["1,080: the concentrate total variance, favourable","-1,200: the concentrate usage variance, adverse","-120: the concentrate total variance, adverse","1,080: the concentrate price variance, favourable"],
+          answer: 3,
+          wrong: {"0":"Actual litres at standard price less actual cost isolates price only, not the total.","1":"The usage variance compares standard litres for output with litres used: (C2*B5-C7)*B6.","2":"The total variance compares the standard cost of output, C2*B5*B6, with actual cost."},
+          why: "C7*B6 = 10,800 x $4 = $43,200; less actual cost $42,120 = 1,080. Positive on this sheet means favourable: concentrate cost $3.90 a litre, under standard.",
+          rev: []
+        },
+        {
+          id: "mtq-e2-04-3", type: "num", marks: 2, diff: 2,
+          stem: "In April Gorsey made 19,000 bottles and reported a concentrate usage variance of $1,600 adverse, at the standard price of $4.00 a litre. How many litres of concentrate were used in April? Give your answer to the nearest litre.",
+          answer: {"value":9900,"dp":0,"unit":"litres"},
+          steps: [
+            "Standard litres for actual output = 19,000 x 0.5 = 9,500.",
+            "Extra litres = $1,600 / $4.00 = 400 (adverse, so more were used).",
+            "Litres used = 9,500 + 400 = 9,900."
+          ],
+          why: "Usage variance = (standard litres for actual output - actual litres) x standard price, so the variance divided by the standard price gives the extra litres.",
+          rev: []
+        },
+        {
+          id: "mtq-e2-04-4", type: "fill", marks: 4, diff: 3, unit: "$",
+          stem: "Complete Gorsey's marginal costing operating statement for March, to the nearest $.",
+          lines: [
+            {"t":"Budgeted contribution","v":50000},
+            {"t":"Sales volume contribution variance (F)","gap":{"value":2500,"dp":0}},
+            {"t":"Standard contribution on actual sales","gap":{"value":52500,"dp":0},"total":true},
+            {"t":"Selling price variance (A)","v":2100},
+            {"t":"Variable cost variances, net (A)","v":540},
+            {"t":"Actual contribution","gap":{"value":49860,"dp":0},"total":true},
+            {"t":"Actual fixed overhead","v":28900},
+            {"t":"Actual profit","gap":{"value":20960,"dp":0},"total":true}
+          ],
+          steps: [
+            "Standard contribution = $6.00 - 0.5 x $4.00 - $1.50 = $2.50 a bottle.",
+            "Sales volume contribution variance = (21,000 - 20,000) x $2.50 = $2,500 (F).",
+            "Standard contribution on actual sales = 21,000 x $2.50 = $52,500.",
+            "Actual contribution = revenue $123,900 - variable costs ($42,120 + $31,920) = $49,860; check: $52,500 - $2,100 - $540 = $49,860.",
+            "Actual profit = $49,860 - $28,900 = $20,960."
+          ],
+          why: "The middle line, standard contribution on actual sales, is actual bottles at standard contribution. Fixed overhead comes only after actual contribution, so its expenditure variance plays no part in reaching contribution.",
+          rev: []
+        }
+      ],
+      rev: []
     }
   ]
 };

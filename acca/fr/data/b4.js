@@ -102,7 +102,8 @@
         { wrong: "Biological assets are carried at cost and depreciated.", right: "They are at fair value less costs to sell, unless fair value cannot be measured reliably at first." },
         { wrong: "Fair value changes go to OCI.", right: "IAS 41 gains and losses go to profit or loss." },
         { wrong: "Fruit trees are biological assets under IAS 41.", right: "Bearer plants are IAS 16 assets; only their fruit is IAS 41." },
-        { wrong: "Transport to market is a cost to sell.", right: "It is deducted to reach fair value; costs to sell are deducted after." }
+        { wrong: "Transport to market is a cost to sell.", right: "It is deducted to reach fair value; costs to sell are deducted after." },
+        { wrong: "Harvesting costs are costs to sell.", right: "Picking, shearing or felling are expenses of the period; costs to sell are only the extra costs of selling, such as commissions and levies." }
       ],
       check: {
         q: "Where is a gain from the change in fair value less costs to sell of a dairy herd recognised?",

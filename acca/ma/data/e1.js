@@ -536,6 +536,24 @@
       answer: [0, 0, 1, 1],
       why: "Attainable standards allow for normal loss. The absorption card adds fixed overhead, so it is higher. The rate uses budgeted, not actual, activity, and selling costs are not production costs.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "e1a-16", o: "e1a", type: "match", marks: 2, diff: 1,
+      stem: "Are the following statements about standard costing true or false?",
+      rows: ["A standard gives a benchmark against which actual cost is controlled","An ideal standard allows for no wastage or idle time","Standard costing suits the repeated production of identical units","An attainable standard allows for normal losses and some idle time"],
+      cols: ["True","False"],
+      answer: [0,0,0,0],
+      why: "All four are true: standards are benchmarks for control; ideal standards assume perfect conditions; standard costing fits repetitive output; attainable standards build in normal inefficiencies.",
+      rev: []
+    },
+    {
+      id: "e1a-17", o: "e1a", type: "mr", marks: 2, diff: 1,
+      stem: "Which TWO of the following are sources of information for setting a standard price per kg of material?",
+      options: ["Time and motion studies of the workforce","Forecasts of price inflation for the period","Suppliers' price lists and quotations","Last period's labour efficiency variance"],
+      answer: [1,2],
+      wrong: {"0":"Time and motion studies set standard labour times, not material prices.","3":"A labour variance says nothing about what material will cost."},
+      why: "A material price standard rests on what suppliers will charge: quotations, price lists, expected discounts and forecast inflation.",
+      rev: []
     }
   ],
   mtq: [

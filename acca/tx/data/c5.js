@@ -476,28 +476,16 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "c5b-16",
-      o: "c5b",
-      type: "mc",
-      marks: 2,
-      diff: 3,
+      id: "c5b-16", o: "c5b", type: "mc", marks: 2, diff: 3,
       stem: "Marisol Achebe has taxable income of £30,200 in 2025/26. In August 2025 she sold her 25% holding in Fenwick Brae Ltd, a trading company she has worked for since it was formed in 2012, at a gain of £60,000. In January 2026 she sold a let house at a gain of £20,000. She has made no earlier claim for business asset disposal relief and has no capital losses. What is Marisol's capital gains tax liability for 2025/26?",
       options: ["£12,780", "£12,030", "£13,200", "£12,480"],
       answer: 3,
-      wrong: {
-        "0": "This sets the annual exempt amount against the qualifying gain: (£57,000 x 14%) + (£20,000 x 24%). It saves more against the gain taxed at 24%.",
-        "1": "This gives the house gain the unused basic rate band of £7,500 at 18%; the qualifying gain uses the band first.",
-        "2": "This leaves out the annual exempt amount of £3,000."
-      },
+      wrong: { 0: "This sets the annual exempt amount against the qualifying gain: (£57,000 x 14%) + (£20,000 x 24%). It saves more against the gain taxed at 24%.", 1: "This gives the house gain the unused basic rate band of £7,500 at 18%; the qualifying gain uses the band first.", 2: "This leaves out the annual exempt amount of £3,000." },
       why: "Qualifying gain £60,000 x 14% = £8,400; it uses the £7,500 of unused basic rate band first. House: (£20,000 - £3,000) x 24% = £4,080. Total £12,480.",
       rev: []
     },
     {
-      id: "c5b-17",
-      o: "c5b",
-      type: "num",
-      marks: 2,
-      diff: 3,
+      id: "c5b-17", o: "c5b", type: "num", marks: 2, diff: 3,
       stem: "Cosmin Albescu sold the whole of his joinery business, which he had run for nine years, in December 2025, making gains of £150,000 that qualify for business asset disposal relief. In 2025/26 he also sold quoted shares at a gain of £25,000 and other quoted shares at a loss of £4,000. His taxable income is £18,000 and he has made no earlier claims. What is Cosmin's capital gains tax liability for 2025/26? Give your answer to the nearest £.",
       answer: { value: 25320, dp: 0, unit: "£" },
       steps: [
@@ -511,19 +499,11 @@
       rev: []
     },
     {
-      id: "c5b-18",
-      o: "c5b",
-      type: "mc",
-      marks: 2,
-      diff: 3,
+      id: "c5b-18", o: "c5b", type: "mc", marks: 2, diff: 3,
       stem: "Fenella Strouth has taxable income of £12,000 in 2025/26. In November 2025 she sold her 10% holding in Arkwood Tiles Ltd, a trading company of which she has been a director for six years, at a gain of £20,000. She also sold an investment property at a gain of £30,000. She has made no earlier claim for business asset disposal relief and has no losses. What is Fenella's capital gains tax liability for 2025/26?",
       options: ["£7,738", "£8,938", "£9,058", "£9,280"],
       answer: 1,
-      wrong: {
-        "0": "This leaves the whole unused basic rate band of £25,700 to the property gain; the qualifying gain uses the band first.",
-        "2": "This sets the annual exempt amount against the qualifying gain instead of the property gain.",
-        "3": "This taxes all the property gain at 24%, ignoring the £5,700 of band left after the qualifying gain."
-      },
+      wrong: { 0: "This leaves the whole unused basic rate band of £25,700 to the property gain; the qualifying gain uses the band first.", 2: "This sets the annual exempt amount against the qualifying gain instead of the property gain.", 3: "This taxes all the property gain at 24%, ignoring the £5,700 of band left after the qualifying gain." },
       why: "Qualifying gain £20,000 x 14% = £2,800, using £20,000 of the £25,700 band. Property: £27,000 taxable; £5,700 x 18% = £1,026 and £21,300 x 24% = £5,112. Total £8,938.",
       rev: []
     }
@@ -594,9 +574,7 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "mtq-c5-02",
-      area: "c",
-      o: ["c5a", "c5b", "c3a", "c1b"],
+      id: "mtq-c5-02", area: "c", o: ["c5a", "c5b", "c3a", "c1b"],
       scenario: "Ingrid Solvang is a UK resident who works as a self-employed consultant; her taxable income for 2025/26 is £24,700. From 2016 until she sold her shares on 20 August 2025 she was a director of Brennick Ltd, a trading company, and she held 12% of its ordinary shares from 2014. In 2019 she sold a previous business and claimed business asset disposal relief on gains of £800,000. During 2025/26 she made the disposals set out in the table. The copyright, bought on 1 May 2020 for £27,000 when it had an unexpired life of 15 years, was sold on 1 May 2025. The bracelet, an antique, had cost her £3,100 in 2008 and was sold at auction with no selling costs. Her private car, a classic sports car, had cost £22,000 and was sold for £31,000. The gilts had been bought for £18,000 in 2021. Ingrid's husband, Lars, is a higher rate taxpayer who made no disposals in 2025/26. Ingrid has no capital losses brought forward, and she intends to claim every relief available to her. She asks for advice on the gains she must report and on the capital gains tax she will pay by 31 January 2027, as she is planning to buy a holiday flat in 2026 and wants to know how much of her savings she will need to set aside.",
       table: {
         caption: "Ingrid Solvang: disposals in 2025/26",
@@ -611,10 +589,7 @@
       },
       items: [
         {
-          id: "mtq-c5-02-1",
-          type: "num",
-          marks: 2,
-          diff: 2,
+          id: "mtq-c5-02-1", type: "num", marks: 2, diff: 2,
           stem: "What is Ingrid's chargeable gain on the copyright? Give your answer to the nearest £.",
           answer: { value: 12000, dp: 0, unit: "£" },
           steps: [
@@ -626,10 +601,7 @@
           rev: []
         },
         {
-          id: "mtq-c5-02-2",
-          type: "num",
-          marks: 2,
-          diff: 2,
+          id: "mtq-c5-02-2", type: "num", marks: 2, diff: 2,
           stem: "What is Ingrid's chargeable gain on the antique bracelet? Give your answer to the nearest £.",
           answer: { value: 3000, dp: 0, unit: "£" },
           steps: [
@@ -641,42 +613,25 @@
           rev: []
         },
         {
-          id: "mtq-c5-02-3",
-          type: "mc",
-          marks: 2,
-          diff: 3,
+          id: "mtq-c5-02-3", type: "mc", marks: 2, diff: 3,
           stem: "How much of Ingrid's gain on the Brennick Ltd shares qualifies for business asset disposal relief?",
           options: ["£320,000", "£120,000", "£200,000", "Nil"],
           answer: 2,
-          wrong: {
-            "0": "The whole gain would qualify only if the lifetime limit were unused; £800,000 of it went in 2019.",
-            "1": "£120,000 is the part of the gain above the remaining limit, which is taxed at the normal rates.",
-            "3": "Ingrid held at least 5% and was a director for 2 years before the sale, so the shares qualify."
-          },
+          wrong: { 0: "The whole gain would qualify only if the lifetime limit were unused; £800,000 of it went in 2019.", 1: "£120,000 is the part of the gain above the remaining limit, which is taxed at the normal rates.", 3: "Ingrid held at least 5% and was a director for 2 years before the sale, so the shares qualify." },
           why: "Gain = £410,000 - £90,000 = £320,000. The lifetime limit of £1,000,000 has £200,000 left, so £200,000 is taxed at 14% and £120,000 at the normal rates.",
           rev: []
         },
         {
-          id: "mtq-c5-02-4",
-          type: "mr",
-          marks: 2,
-          diff: 1,
+          id: "mtq-c5-02-4", type: "mr", marks: 2, diff: 1,
           stem: "Which TWO of Ingrid's disposals are exempt from capital gains tax?",
           options: ["The copyright", "The private car", "The Brennick Ltd shares", "The gilts", "The antique bracelet"],
           answer: [1, 3],
-          wrong: {
-            "0": "A copyright is an intangible wasting asset, so its sale is chargeable.",
-            "2": "Shares in a company are chargeable assets, even when relief applies.",
-            "4": "A non-wasting chattel sold for over £6,000 is chargeable, with the gain limited by the 5/3 rule."
-          },
+          wrong: { 0: "A copyright is an intangible wasting asset, so its sale is chargeable.", 2: "Shares in a company are chargeable assets, even when relief applies.", 4: "A non-wasting chattel sold for over £6,000 is chargeable, with the gain limited by the 5/3 rule." },
           why: "Private cars and gilts are exempt assets, so neither the gain on the car nor the gain on the gilts is taxed.",
           rev: []
         },
         {
-          id: "mtq-c5-02-5",
-          type: "num",
-          marks: 2,
-          diff: 3,
+          id: "mtq-c5-02-5", type: "num", marks: 2, diff: 3,
           stem: "For this task only, assume that Ingrid's gains for 2025/26 are £200,000 qualifying for business asset disposal relief and £150,000 not qualifying, and that her taxable income is £24,700. What is her capital gains tax liability for 2025/26? Give your answer to the nearest £.",
           answer: { value: 63280, dp: 0, unit: "£" },
           steps: [

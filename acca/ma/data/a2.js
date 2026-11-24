@@ -773,6 +773,46 @@
       wrong: { 0: "Keying twice doubles the staff cost of capture.", 2: "Readings more frequent than decisions need add storage and analysis cost with no benefit.", 3: "New surveys are primary data, the dearest kind; suitable secondary data is cheaper." },
       why: "Capture costs fall when only useful data is collected and when data others have already collected can be reused, provided it fits the decision.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "a2c-16", o: "a2c", type: "mc", marks: 2, diff: 2,
+      stem: "Hedda runs the warehouse at Tolland Ltd. Since a new system was installed, pickers scan the barcode on every item they pick, the data goes to a server, analysts build a weekly stock report from it, and managers read the report each Monday. Which of these is a cost of capturing the data, rather than of processing or reporting it?",
+      options: ["Pickers' time scanning each item picked","Analysts' time building the weekly report","Managers' time reading and acting on it","Server time producing the stock valuation"],
+      answer: 0,
+      wrong: {"1":"Building the report uses data already captured: it is a reporting cost.","2":"Reading the report is a cost of using the information, after capture.","3":"Running the valuation processes data already held on the server."},
+      why: "Capture is the act of recording data at its source; here the pickers' scanning. Processing, analysing and reporting come later and are costs of using the data, not of capturing it.",
+      rev: []
+    },
+    {
+      id: "a2c-17", o: "a2c", type: "num", marks: 2, diff: 2,
+      stem: "At Dunmore Ltd, clerks key in 1,200 supplier invoices a week, taking 2 minutes each, and are paid $18 an hour. Invoice-scanning software that reads the invoices costs $90 a week. A supervisor, paid $30 an hour, spends 5 hours a week analysing the invoice data for a report. What is the weekly cost of capturing the invoice data? Give your answer to the nearest $.",
+      answer: {"value":810,"dp":0,"unit":"$"},
+      steps: [
+        "Keying in: 1,200 x 2 minutes = 2,400 minutes = 40 hours.",
+        "Clerks' cost = 40 x $18 = $720.",
+        "Scanning software = $90.",
+        "Capture cost = $720 + $90 = $810; the supervisor's analysis is a later reporting cost and is left out."
+      ],
+      why: "Capture costs are those of recording the data: the clerks' keying time and the scanning software. Analysing data already captured is a processing and reporting cost.",
+      rev: []
+    },
+    {
+      id: "a2a-16", o: "a2a", type: "match", marks: 2, diff: 1,
+      stem: "Are the following statements about the sources of data true or false?",
+      rows: ["Readings from sensors on a production line are machine data","Records of sales made at the tills are transaction data","Reviews customers post online are human-sourced data"],
+      cols: ["True","False"],
+      answer: [0,0,0],
+      why: "All three are true: sensors and machines create machine data, business events such as sales create transaction data, and people's posts, messages and reviews are human-sourced data.",
+      rev: []
+    },
+    {
+      id: "a2b-16", o: "a2b", type: "mr", marks: 2, diff: 1,
+      stem: "Which TWO of the following are secondary data for Hollin Stores, a chain of shops?",
+      options: ["Time studies of its checkout staff by its own team","A trade association's published survey of the retail sector","A questionnaire Hollin sends to its own customers","Government population statistics for the towns it trades in"],
+      answer: [1,3],
+      wrong: {"0":"Data gathered first-hand by Hollin's own team is primary.","2":"Hollin collects this itself for its own purpose: primary data."},
+      why: "Secondary data was collected by someone else for another purpose and is reused; primary data is collected first-hand for the purpose in hand.",
+      rev: []
     }
   ]
 };

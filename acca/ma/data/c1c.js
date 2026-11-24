@@ -1286,6 +1286,40 @@
       wrong: { 0: "This adds the two amounts as if both were over-absorbed; Machining is under-absorbed.", 1: "The size is right but the direction is wrong: the factory absorbed more than it spent.", 3: "This adds the two amounts as if both were under-absorbed; Assembly is over-absorbed." },
       why: "Machining: 3,100 x 20 = $62,000 absorbed against $64,000 spent, $2,000 under. Assembly: 5,500 x 8 = $44,000 against $41,000, $3,000 over. Net: $1,000 over-absorbed.",
       rev: ["solve", "fact"]
+    },
+    {
+      id: "c1c5-16", o: "c1c5", type: "num", marks: 2, diff: 2,
+      stem: "Wexcombe Ltd absorbs production overhead at a predetermined $14 per machine hour. At the year end its under- and over-absorbed overhead account shows a credit entry of $5,600, the balance transferred from the production overhead control account. Actual production overhead for the year was $327,600. How many machine hours were worked? Give your answer to the nearest hour.",
+      answer: {"value":23800,"dp":0,"unit":"hours"},
+      steps: [
+        "A credit in the under- and over-absorbed account is over-absorbed overhead.",
+        "Overhead absorbed = actual $327,600 + over-absorbed $5,600 = $333,200.",
+        "Hours worked = $333,200 / $14 = 23,800 hours."
+      ],
+      why: "Over-absorbed overhead is credited to the under- and over-absorbed account (and on to profit). Absorbed overhead = OAR x actual hours, so dividing absorbed overhead by the OAR gives the hours.",
+      rev: []
+    },
+    {
+      id: "c1c5-17", o: "c1c5", type: "mc", marks: 2, diff: 2,
+      stem: "Ruthin Ltd's production overhead control account for March is shown below. Which of the following correctly describes the $3,600 balance?",
+      table: {"caption":"Ruthin Ltd: production overhead control, March ($)","head":["Debit","$","Credit","$"],"rows":[["Indirect materials","12,000","Work in progress","56,400"],["Indirect labour","30,000","Profit or loss","3,600"],["Factory expenses","18,000","",""],["Total","60,000","Total","60,000"]]},
+      options: ["Over-absorbed; a debit to work in progress","Over-absorbed; a credit in profit or loss","Under-absorbed; a credit in profit or loss","Under-absorbed; a debit in profit or loss"],
+      answer: 3,
+      wrong: {"0":"Nothing more goes to work in progress; it took absorbed overhead only.","1":"The transfer sits on the credit side of this account, but that is because actual overhead ($60,000) exceeded absorbed ($56,400).","2":"Under-absorbed overhead is an extra cost, so it is debited to profit or loss."},
+      why: "Actual overhead $60,000 less absorbed $56,400 leaves $3,600 under-absorbed. It is credited to the control account to clear it and debited to profit or loss, lowering profit.",
+      rev: []
+    },
+    {
+      id: "c1c5-18", o: "c1c5", type: "num", marks: 2, diff: 2,
+      stem: "Tenby Ltd absorbs production overhead at $9 per labour hour, and 15,200 labour hours were worked in the year. Its under- and over-absorbed overhead account shows a debit entry of $2,880 transferred from the production overhead control account. What was Tenby's actual production overhead for the year? Give your answer to the nearest $.",
+      answer: {"value":139680,"dp":0,"unit":"$"},
+      steps: [
+        "Overhead absorbed = 15,200 x $9 = $136,800.",
+        "A debit in the under- and over-absorbed account is under-absorbed overhead.",
+        "Actual overhead = $136,800 + $2,880 = $139,680."
+      ],
+      why: "Under-absorbed overhead means actual overhead exceeded the amount absorbed, so actual = absorbed + under-absorbed.",
+      rev: []
     }
   ],
   mtq: []

@@ -1031,6 +1031,15 @@
       wrong: { 0: "Hours actually worked are actual hours, used in efficiency and capacity.", 2: "Budgeted hours are a planned quantity of time, not a measure of work.", 3: "That describes a time rate of pay, not a unit of output." },
       why: "A standard hour measures output: the work that should be done in an hour. It lets different products be added together.",
       rev: ["solve", "fact"]
+    },
+    {
+      id: "c1b3-16", o: "c1b3", type: "match", marks: 2, diff: 2,
+      stem: "Are the following statements about pay schemes true or false?",
+      rows: ["Straight piecework pays a worker for the hours attended","Time-based pay rewards a worker directly for working faster","Under piecework with a guaranteed minimum, a worker can never earn more than the minimum"],
+      cols: ["True","False"],
+      answer: [1,1,1],
+      why: "All three are false. Piecework pays per unit made; time-based pay is the same however fast the work; the guarantee is a floor, and a fast worker earns above it.",
+      rev: []
     }
   ],
   mtq: []

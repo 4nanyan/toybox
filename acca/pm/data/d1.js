@@ -120,7 +120,7 @@
         { h: "Incremental: uses and problems", t: "Quick, cheap and easy to understand. But it **carries forward** past waste and slack, encourages **spend it or lose it**, and does not question whether an activity is needed." },
         { h: "Zero-based: uses and problems", t: "Removes waste, questions every activity and focuses on value. But it is **slow and costly**, needs skills, can threaten staff, and short-term ranking may cut long-term spending such as training." },
         { h: "Rolling: uses and problems", t: "Keeps plans **realistic** and always a year ahead, so managers think forward. But it repeats the work each period, needs good systems, and moving targets can **demotivate** or blur accountability." },
-        { h: "Activity-based: uses and problems", t: "Links overheads to what **drives** them, shows the cost of activities and helps control them. But it needs activity data, identifying drivers is hard, and some costs have no clear driver." },
+        { h: "Activity-based: uses and problems", t: "Links overheads to their **drivers** and helps control activities. But implementing it **costs** staff time and new data systems, so it must pass **cost-benefit**; drivers are hard to identify and some costs have none." },
         { h: "Top-down and bottom-up", t: "**Top-down** is quick and keeps to strategy but can demotivate and miss local knowledge. **Bottom-up** builds ownership and uses that knowledge but takes time and invites **budgetary slack**." }
       ],
       visual: {
@@ -155,7 +155,8 @@
         { wrong: "A flexible budget is one that managers may change at will.", right: "It is flexed to actual activity using cost behaviour, not renegotiated." },
         { wrong: "Zero-based budgeting has no costs of its own.", right: "It takes much management time and skill, which is why it is often used every few years or for chosen areas." },
         { wrong: "Rolling budgets make targets more reliable for appraisal.", right: "Targets keep moving, which can blur accountability if appraisal is not designed for it." },
-        { wrong: "The master budget is drawn up first.", right: "It sums up the functional budgets, so it comes last." }
+        { wrong: "The master budget is drawn up first.", right: "It sums up the functional budgets, so it comes last." },
+        { wrong: "Writing 'ABB is costly' explains a problem.", right: "Explain it in context: implementing ABB takes staff time and new systems to record drivers, so its benefit must exceed that cost." }
       ],
       check: {
         q: "Which budget is most useful for judging cost control when actual output differs from the plan?",
@@ -175,7 +176,8 @@
         { h: "Rolling", t: "When a period ends, **drop it** and add the same length at the far end. Base the new period on the latest actuals, adjusted for growth and price changes, and review the periods in between." },
         { h: "Activity-based", t: "List the activities, find each one's **cost driver**, forecast the driver volume, then budget **driver volume x cost per driver** plus any fixed cost of the activity." },
         { h: "Percentages", t: "Changes combine by multiplying: 10% more volume and 4% inflation means x 1.10 x 1.04 = x 1.144, not x 1.14. Fixed costs take the inflation but not the volume change." },
-        { h: "Check your base", t: "Read the question for the base: last year's **budget** or **actual**, which items recur, which costs vary with units and which with another driver." }
+        { h: "Check your base", t: "Read the question for the base: last year's **budget** or **actual**, which items recur, which costs vary with units and which with another driver." },
+        { h: "Production budget", t: "Production = **sales + closing inventory - opening inventory** of finished goods. If a share of output is rejected, divide the good units needed by the good share. Material purchases follow the same pattern." }
       ],
       visual: {
         kind: "flow", title: "Flexing a budget",
@@ -210,7 +212,8 @@
         { wrong: "Flex a semi-variable cost in proportion to units.", right: "Only its variable part changes; split it first." },
         { wrong: "Fixed costs are flexed down when output falls.", right: "Fixed costs stay at the budgeted amount whatever the activity." },
         { wrong: "Apply inflation and volume growth by adding the percentages.", right: "Multiply them: x 1.10 x 1.04, not x 1.14." },
-        { wrong: "An incremental budget starts from last year's figure as it stands.", right: "Remove one-off items first, then adjust for volume and prices." }
+        { wrong: "An incremental budget starts from last year's figure as it stands.", right: "Remove one-off items first, then adjust for volume and prices." },
+        { wrong: "Production equals budgeted sales.", right: "Add the closing inventory wanted and deduct the opening inventory held." }
       ],
       check: {
         q: "A fixed cost of $20,000 was budgeted for 5,000 units. Actual output is 6,000 units. What is the flexed budget for this cost?",

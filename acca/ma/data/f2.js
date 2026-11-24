@@ -2498,6 +2498,64 @@
       ],
       why: "Residual income starts from profit, so depreciation is deducted from the cash inflow first. Leaving it out would give $102,000.",
       rev: ["solve", "fact"]
+    },
+    {
+      id: "f2a-27", o: "f2a", type: "mc", marks: 2, diff: 2,
+      stem: "Gilda is reviewing the liquidity of Haverly Ltd. At the year end Haverly had inventory of $84,000, trade receivables of $96,000 and cash of $16,000. Its current liabilities were trade payables of $120,000 and a bank overdraft of $30,000. What was Haverly's quick (acid test) ratio, to two decimal places?",
+      options: ["0.75","1.31","0.93","1.63"],
+      answer: 0,
+      wrong: {"1":"This is the current ratio: it includes inventory.","2":"This leaves the overdraft out of current liabilities.","3":"This is the current ratio with the overdraft left out."},
+      why: "Quick ratio = (current assets - inventory) / current liabilities = ($96,000 + $16,000) / ($120,000 + $30,000) = 0.75.",
+      rev: []
+    },
+    {
+      id: "f2b-25", o: "f2b", type: "mc", marks: 2, diff: 2,
+      stem: "Amira works out the inventory holding period of Fenland Fresh, a wholesaler of fresh fruit and vegetables, as 438 days. Fenland's warehouse holds produce for a few days before it is delivered to shops. What should Amira conclude?",
+      options: ["Fenland's inventory is very efficiently managed","Fenland holds too much inventory and should cut it","The figure is not reasonable: she has probably made an error","The figure is normal for a wholesaler"],
+      answer: 2,
+      wrong: {"0":"A long holding period is the opposite of efficient management.","1":"Fresh produce would rot long before 438 days; the figure points to a mistake, not a fact.","3":"No fresh-food business can hold produce for over a year."},
+      why: "Every ratio should be checked against what the business does. Fresh food is held for days, so 438 days suggests an error, such as dividing by a monthly figure or using the wrong data.",
+      rev: []
+    },
+    {
+      id: "f2h-27", o: "f2h", type: "num", marks: 2, diff: 2,
+      stem: "Yarrow division has net assets of $2,400,000 and a controllable profit of $340,000, and the group's cost of capital is 12%. Its manager, Pieter, is considering a project that would cost $500,000 and add $70,000 a year to profit. What would Yarrow's residual income be if Pieter accepts the project? Give your answer to the nearest $.",
+      answer: {"value":62000,"dp":0,"unit":"$"},
+      steps: [
+        "Profit with the project = $340,000 + $70,000 = $410,000.",
+        "Net assets with the project = $2,400,000 + $500,000 = $2,900,000.",
+        "Imputed interest = 12% x $2,900,000 = $348,000.",
+        "Residual income = $410,000 - $348,000 = $62,000."
+      ],
+      why: "Residual income = profit - cost of capital x net assets. The project earns 14%, above 12%, so RI rises from $52,000 to $62,000.",
+      rev: []
+    },
+    {
+      id: "f2c-15", o: "f2c", type: "match", marks: 2, diff: 1,
+      stem: "Are the following perspectives of Kaplan and Norton's balanced scorecard?",
+      rows: ["Customer","Internal business process","Innovation and learning","Financial"],
+      cols: ["Yes","No"],
+      answer: [0,0,0,0],
+      why: "All four are: the balanced scorecard looks at performance from the financial, customer, internal business process and innovation and learning perspectives.",
+      rev: []
+    },
+    {
+      id: "f2d-15", o: "f2d", type: "mr", marks: 2, diff: 1,
+      stem: "Which TWO of the following statements about critical success factors (CSFs) are correct?",
+      options: ["A CSF is an area where the organisation must do well to succeed","Each CSF is measured by one or more key performance indicators","A CSF must be a financial measure","CSFs are the same for every business in an industry"],
+      answer: [0,1],
+      wrong: {"2":"Many CSFs, such as quality or speed of delivery, are non-financial.","3":"CSFs depend on each organisation's own strategy, so rivals can differ."},
+      why: "CSFs are the few things that must go right for the strategy to work; KPIs measure how well each is being achieved.",
+      rev: []
+    },
+    {
+      id: "f2e-15", o: "f2e", type: "match", marks: 2, diff: 2,
+      stem: "Are the following statements about value for money true or false?",
+      rows: ["Economy means achieving the organisation's objectives","Efficiency means buying resources at the lowest cost","Effectiveness means getting the most output from each unit of input"],
+      cols: ["True","False"],
+      answer: [1,1,1],
+      why: "All three are false: each describes another E. Economy is buying inputs cheaply; efficiency is output per unit of input; effectiveness is achieving objectives.",
+      rev: []
     }
   ],
   mtq: [

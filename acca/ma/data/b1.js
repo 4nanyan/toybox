@@ -234,6 +234,24 @@
       wrong: { 0: "A census examines everything, so a sample is not always more accurate.", 2: "A sample needs careful planning of method and size to be useful.", 3: "Every sample carries some risk that it differs from the population." },
       why: "When a test destroys the item, testing every carton would leave nothing to sell, so a sample is the only practical choice.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "b1a-18", o: "b1a", type: "mc", marks: 2, diff: 1,
+      stem: "Oriel Research is surveying shoppers in a town centre. Each interviewer must speak to 40 men and 60 women aged over 18, and may stop anyone who passes until the numbers in each group are reached. No list of the town's shoppers is used. Which sampling method is this?",
+      options: ["Stratified random sampling","Quota sampling","Cluster sampling","Systematic sampling"],
+      answer: 1,
+      wrong: {"0":"Stratified sampling draws at random within each group from a sampling frame; here interviewers choose.","2":"Cluster sampling picks whole groups, such as streets, and surveys everyone in them.","3":"Systematic sampling picks every nth item from a list."},
+      why: "Quota sampling sets how many of each group to interview but lets interviewers choose who; it is non-random and needs no sampling frame.",
+      rev: []
+    },
+    {
+      id: "b1a-19", o: "b1a", type: "match", marks: 2, diff: 2,
+      stem: "Are the following statements about sampling methods true or false?",
+      rows: ["Quota sampling is a random sampling method","Cluster sampling takes some items from every group in the population","Choosing every tenth name on a list is simple random sampling"],
+      cols: ["True","False"],
+      answer: [1,1,1],
+      why: "All three are false. Quota sampling leaves the choice to the interviewer; taking items from every group is stratified sampling; every tenth name is systematic sampling.",
+      rev: []
     }
   ]
 };

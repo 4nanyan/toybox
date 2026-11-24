@@ -940,6 +940,54 @@
       wrong: { 0: "Absorption costing is the method IAS 2 requires for published inventory.", 1: "Absorption costing charges fixed production costs to products; it is marginal-cost pricing that risks ignoring them.", 3: "Absorption costing treats production costs as product costs and non-production costs as period costs." },
       why: "Absorption rates depend on budgeted overhead and output and on bases chosen to share overhead, so unit costs rest on estimates and judgement.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "c2c-16", o: "c2c", type: "mc", marks: 2, diff: 3,
+      stem: "Ormsby Ltd sells one product at $30 with a variable cost of $12. Fixed production overhead is $40,000 a month, absorbed on normal output of 5,000 units, and fixed selling costs are $10,000 a month. In month 1 it made 5,000 units and sold 4,000; in month 2 it made 4,000 and sold 5,000. There was no opening inventory. What were the absorption costing profits?",
+      options: ["Month 1 $30,000; month 2 $32,000","Month 1 $30,000; month 2 $40,000","Month 1 $14,000; month 2 $48,000","Month 1 $22,000; month 2 $40,000"],
+      answer: 0,
+      wrong: {"1":"Month 2 leaves out the $8,000 under-absorbed overhead: only 4,000 units absorbed $8 each.","2":"This reverses the inventory adjustment: profit is higher under absorption costing when inventory rises.","3":"These are the marginal costing profits."},
+      why: "OAR = $8. Marginal: month 1 4,000 x $18 - $50,000 = $22,000; month 2 5,000 x $18 - $50,000 = $40,000. Absorption adds 1,000 x $8 in month 1 ($30,000) and deducts it in month 2 ($32,000).",
+      rev: []
+    },
+    {
+      id: "c2c-17", o: "c2c", type: "mc", marks: 2, diff: 3,
+      stem: "Pilling Ltd sells one product at $25 with a variable cost of $15. Fixed production overhead is $60,000 a month, absorbed on normal output of 6,000 units, and other fixed costs are $8,000 a month. It made 6,000 units in each of months 1 and 2, and sold 5,000 in month 1 and 7,000 in month 2. There was no opening inventory. What were the absorption costing results?",
+      options: ["Loss $8,000 in month 1; profit $2,000 in month 2","Loss $18,000 in month 1; profit $2,000 in month 2","Loss $28,000 in month 1; profit $12,000 in month 2","Loss $8,000 in both months"],
+      answer: 3,
+      wrong: {"0":"Month 2 is left at the marginal result, though inventory fell by 1,000 units.","1":"These are the marginal costing results.","2":"This adjusts the marginal results the wrong way: building inventory raises absorption profit."},
+      why: "OAR = $10. Marginal: month 1 5,000 x $10 - $68,000 = -$18,000; month 2 7,000 x $10 - $68,000 = $2,000. Absorption: -$18,000 + $10,000 = -$8,000, and $2,000 - $10,000 = -$8,000.",
+      rev: []
+    },
+    {
+      id: "c2c-18", o: "c2c", type: "num", marks: 2, diff: 1,
+      stem: "In June, Selsey Ltd's marginal costing profit was $14,500. Its inventory of finished goods fell from 2,300 units to 1,800 units during the month, and fixed production overhead is absorbed at $6 a unit. What was the absorption costing profit for June? Give your answer to the nearest $.",
+      answer: {"value":11500,"dp":0,"unit":"$"},
+      steps: [
+        "Fall in inventory = 2,300 - 1,800 = 500 units.",
+        "Fixed overhead released from inventory = 500 x $6 = $3,000.",
+        "Absorption profit = $14,500 - $3,000 = $11,500."
+      ],
+      why: "When inventory falls, absorption costing charges this period with fixed overhead carried in from earlier periods, so its profit is lower than marginal profit by the change in units x the fixed overhead rate.",
+      rev: []
+    },
+    {
+      id: "c2c-19", o: "c2c", type: "mc", marks: 2, diff: 2,
+      stem: "Tolworth Ltd had no inventory at the start of January. It built up 800 units of inventory in January and sold them all in February, ending February with no inventory. Fixed production overhead is absorbed at $7 a unit. Its absorption costing profit for January and February together was $56,000. What was its marginal costing profit for the two months together?",
+      options: ["$61,600","$56,000","$50,400","$44,800"],
+      answer: 1,
+      wrong: {"0":"This adds the January adjustment back but ignores the February reversal.","2":"This deducts January's 800 x $7 but forgets it is reversed in February.","3":"This deducts the adjustment for both months instead of letting them cancel."},
+      why: "Over the two months inventory starts and ends at nil, so all fixed overhead is charged in the period under both methods: the profits are the same.",
+      rev: []
+    },
+    {
+      id: "c2d-16", o: "c2d", type: "match", marks: 2, diff: 1,
+      stem: "Are the following statements about marginal and absorption costing true or false?",
+      rows: ["Under marginal costing, profit cannot be raised simply by building up inventory","Absorption costing is required for inventory in published financial statements","Marginal costing shows contribution, which helps short-term decisions"],
+      cols: ["True","False"],
+      answer: [0,0,0],
+      why: "All three are true. Marginal costing charges fixed overhead in full each period, so making extra units does not shift it into inventory; IAS 2 requires production overhead in inventory; contribution is the basis of short-term decisions.",
+      rev: []
     }
   ],
   mtq: []

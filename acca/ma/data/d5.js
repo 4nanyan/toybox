@@ -980,6 +980,15 @@
       wrong: { 0: "The manager cannot control them, so they should not reduce controllable profit.", 2: "Showing them lets the manager see the full cost the division must cover.", 3: "They are costs, not revenue." },
       why: "Uncontrollable central costs are reported after controllable profit, so the manager is judged on controllable profit but still sees the full picture.",
       rev: ["solve", "fact"]
+    },
+    {
+      id: "d5c-16", o: "d5c", type: "match", marks: 2, diff: 1,
+      stem: "Are the following statements about responsibility accounting true or false?",
+      rows: ["A cost centre manager should be judged on the costs he or she can control","Head office costs apportioned to a division are not controllable by its manager","A cost may be controllable at one level of management but not at a lower one"],
+      cols: ["True","False"],
+      answer: [0,0,0],
+      why: "All three are true: managers answer for what they control; apportioned head office costs are set elsewhere; a senior manager may control a cost (such as rent) that a junior one cannot.",
+      rev: []
     }
   ],
   mtq: [

@@ -241,6 +241,15 @@
       wrong: { 0: "Goal seek finds the input that reaches a target result; it does not format cells.", 1: "A pivot table summarises data by category; it does not highlight single values.", 3: "Absolute referencing fixes a cell reference when a formula is copied." },
       why: "Conditional formatting applies a format, such as red text, to any cell that meets a set condition, so exceptions stand out without manual checking.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "b4a-17", o: "b4a", type: "match", marks: 2, diff: 2,
+      stem: "Are the following statements about spreadsheets true or false?",
+      rows: ["The reference $B$1 changes when its formula is copied to another cell","Copying =B2*C2 from D2 into D3 gives =B2*C2","A cell holding a formula shows the formula, not its result, on screen"],
+      cols: ["True","False"],
+      answer: [1,1,1],
+      why: "All three are false. $B$1 is absolute and stays fixed; a relative formula copied one row down becomes =B3*C3; a cell shows the result, with the formula in the formula bar.",
+      rev: []
     }
   ]
 };

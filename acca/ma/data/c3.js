@@ -1607,6 +1607,46 @@
       wrong: { 0: "Statement 2 is also true: it is the basic calculation of service cost per unit.", 1: "Statement 1 is also true: a patient-day in intensive care uses far more than one on a general ward.", 3: "Both statements are true." },
       why: "Cost per unit is total cost ÷ units provided, but units such as patient-days hide differences in the work each needs, so comparisons must be of like with like.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "c3d-16", o: "c3d", type: "match", marks: 2, diff: 2,
+      stem: "Are the following statements about process losses true or false?",
+      rows: ["Normal loss is valued at the full cost per unit","An abnormal gain reduces profit","Abnormal loss units are valued at their scrap value only"],
+      cols: ["True","False"],
+      answer: [1,1,1],
+      why: "All three are false. Normal loss carries only its scrap value (or nil); an abnormal gain is credited to profit; abnormal loss is valued at the cost per expected unit, the same as good output.",
+      rev: []
+    },
+    {
+      id: "c3g-16", o: "c3g", type: "mr", marks: 2, diff: 1,
+      stem: "Which TWO of the following are characteristics of services?",
+      options: ["Perishability: an unused hotel room tonight cannot be stored","Homogeneity: each service is the same as the last","Intangibility: there is nothing physical to own","Services are made first and held in inventory"],
+      answer: [0,2],
+      wrong: {"1":"Services are heterogeneous: each one differs, as people deliver them.","3":"Services are consumed as they are produced, so they cannot be stored."},
+      why: "Services are intangible, perishable, heterogeneous and produced and consumed at once (simultaneity).",
+      rev: []
+    },
+    {
+      id: "c3h-16", o: "c3h", type: "num", marks: 2, diff: 2,
+      stem: "Branwell Coaches runs a route on which each journey is 120 km. Each coach has 50 seats. On a typical day there are 4 peak journeys at 90% of seats filled and 6 off-peak journeys at 40% filled. The cost of running the route for a day is $6,120. What is the cost per passenger-km? Give your answer in $ to two decimal places.",
+      answer: {"value":0.17,"dp":2,"unit":"$"},
+      steps: [
+        "Peak: 4 journeys x 120 km x (50 x 90% = 45 passengers) = 21,600 passenger-km.",
+        "Off-peak: 6 x 120 km x (50 x 40% = 20 passengers) = 14,400 passenger-km.",
+        "Total = 36,000 passenger-km.",
+        "Cost per passenger-km = $6,120 / 36,000 = $0.17."
+      ],
+      why: "Passenger-km = journeys x distance x passengers carried. Each type of journey is weighted by its own load before adding, then the cost is divided by the total.",
+      rev: []
+    },
+    {
+      id: "c3h-17", o: "c3h", type: "mc", marks: 2, diff: 2,
+      stem: "Kelso Trams runs a 10 km route with trams that carry up to 200 passengers. In a week there are 300 peak journeys, each 85% full, and 500 off-peak journeys, each 35% full. How many passenger-km did Kelso carry in the week?",
+      options: ["1,600,000","960,000","860,000","86,000"],
+      answer: 2,
+      wrong: {"0":"This assumes every tram ran full.","1":"This uses the simple average load of 60% for every journey, not weighting by the number of journeys.","3":"This counts passenger-journeys and leaves out the 10 km."},
+      why: "Peak: 300 x 10 x 170 = 510,000; off-peak: 500 x 10 x 70 = 350,000. Total 860,000 passenger-km.",
+      rev: []
     }
   ],
   mtq: []

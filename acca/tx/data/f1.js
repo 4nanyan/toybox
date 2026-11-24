@@ -675,19 +675,11 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "f1a-16",
-      o: "f1a",
-      type: "mc",
-      marks: 2,
-      diff: 3,
+      id: "f1a-16", o: "f1a", type: "mc", marks: 2, diff: 3,
       stem: "Bryony Calder makes bespoke shop fittings. Her taxable supplies have been about £3,000 a month, so she is not registered for VAT. On 10 March 2026 she signs a contract to fit out a department store; the work, worth £95,000 excluding VAT, will be completed and invoiced within the next 30 days. She expects her other supplies to stay at about £3,000 a month. From when must Bryony be registered for VAT?",
       options: ["From 1 April 2026", "From 1 May 2026", "From the end of the 30-day period", "From 10 March 2026"],
       answer: 3,
-      wrong: {
-        "0": "Registration does not wait for the start of the next month; it begins on the first day of the 30 days.",
-        "1": "This follows the historic test; the future test applies here.",
-        "2": "The end of the 30 days is the deadline for notifying HMRC, not the start of registration."
-      },
+      wrong: { 0: "Registration does not wait for the start of the next month; it begins on the first day of the 30 days.", 1: "This follows the historic test; the future test applies here.", 2: "The end of the 30 days is the deadline for notifying HMRC, not the start of registration." },
       why: "Under the future test, taxable supplies in the next 30 days alone are expected to exceed £90,000, so registration starts at the beginning of the 30 days: 10 March 2026.",
       rev: []
     }
@@ -761,9 +753,7 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "mtq-f1-02",
-      area: "f",
-      o: ["f1a", "f1b", "f3a", "f2a"],
+      id: "mtq-f1-02", area: "f", o: ["f1a", "f1b", "f3a", "f2a"],
       scenario: "Elodie Marchbank began trading on 1 March 2025, making handmade furniture that she sells mainly to members of the public through her website, with a few pieces sold to local shops. All her sales are standard-rated, and her monthly sales, excluding VAT, are in the table. She does not expect any single month's sales to exceed £15,000. Before registering for VAT she bought: a laptop on 10 March 2025 (VAT £300), still used in the business; a printer in June 2025 (VAT £80), which broke and was thrown away in December 2025; advertising in August 2025 (VAT £220); accountancy services in November 2025 (VAT £150); and timber in February 2026 (VAT £640), still held when she registered. She has VAT invoices for all of these. Once registered, Elodie is thinking of joining the flat rate scheme, under which the percentage for her trade is 14%. In the quarter to 30 June 2026 she expects sales of £33,000 excluding VAT, and purchases of £1,500 of materials plus VAT; none of her purchases will be capital goods. The shops she supplies often take 60 days to pay her, and she pays her suppliers when she orders. She wants to know whether registration will affect her prices, as most of her customers cannot reclaim VAT.",
       table: {
         caption: "Elodie Marchbank: monthly standard-rated sales (£)",
@@ -776,26 +766,16 @@
       },
       items: [
         {
-          id: "mtq-f1-02-1",
-          type: "mc",
-          marks: 2,
-          diff: 2,
+          id: "mtq-f1-02-1", type: "mc", marks: 2, diff: 2,
           stem: "From what date must Elodie be registered for VAT?",
           options: ["1 March 2026", "30 March 2026", "1 April 2026", "1 May 2026"],
           answer: 2,
-          wrong: {
-            "0": "The limit is passed at the end of February; registration starts at the end of the following month.",
-            "1": "30 March 2026 is the last day for notifying HMRC.",
-            "3": "This is a month too late: the limit is passed at the end of February, and registration starts at the end of March."
-          },
+          wrong: { 0: "The limit is passed at the end of February; registration starts at the end of the following month.", 1: "30 March 2026 is the last day for notifying HMRC.", 3: "This is a month too late: the limit is passed at the end of February, and registration starts at the end of March." },
           why: "Running totals: end of December £72,000, January £82,000, February £92,000, over £90,000. She notifies by 30 March and is registered from 1 April 2026.",
           rev: []
         },
         {
-          id: "mtq-f1-02-2",
-          type: "num",
-          marks: 2,
-          diff: 3,
+          id: "mtq-f1-02-2", type: "num", marks: 2, diff: 3,
           stem: "How much pre-registration input VAT can Elodie reclaim on her first VAT return? Give your answer to the nearest £.",
           answer: { value: 1090, dp: 0, unit: "£" },
           steps: [
@@ -807,10 +787,7 @@
           rev: []
         },
         {
-          id: "mtq-f1-02-3",
-          type: "num",
-          marks: 2,
-          diff: 3,
+          id: "mtq-f1-02-3", type: "num", marks: 2, diff: 3,
           stem: "If Elodie joins the flat rate scheme from registration, how much VAT will she pay for the quarter to 30 June 2026? Give your answer to the nearest £.",
           answer: { value: 5148, dp: 0, unit: "£" },
           steps: [
@@ -822,10 +799,7 @@
           rev: []
         },
         {
-          id: "mtq-f1-02-4",
-          type: "mc",
-          marks: 2,
-          diff: 2,
+          id: "mtq-f1-02-4", type: "mc", marks: 2, diff: 2,
           stem: "If Elodie used the cash accounting scheme instead of the flat rate scheme, which statement would be correct?",
           options: [
             "She would pay output VAT only when her customers paid her",
@@ -834,19 +808,12 @@
             "Bad debt relief would need a separate claim once a debt was 6 months overdue"
           ],
           answer: 0,
-          wrong: {
-            "1": "Under cash accounting input VAT is also reclaimed only when suppliers are paid.",
-            "2": "A business can join from registration if expected taxable turnover is up to £1,350,000.",
-            "3": "Under cash accounting bad debt relief is automatic, as output VAT is never paid on unpaid invoices."
-          },
+          wrong: { 1: "Under cash accounting input VAT is also reclaimed only when suppliers are paid.", 2: "A business can join from registration if expected taxable turnover is up to £1,350,000.", 3: "Under cash accounting bad debt relief is automatic, as output VAT is never paid on unpaid invoices." },
           why: "Cash accounting follows the cash: output VAT is due when customers pay, which helps a business whose customers pay slowly.",
           rev: []
         },
         {
-          id: "mtq-f1-02-5",
-          type: "mr",
-          marks: 2,
-          diff: 2,
+          id: "mtq-f1-02-5", type: "mr", marks: 2, diff: 2,
           stem: "Which TWO of the following are consequences for Elodie of being registered for VAT?",
           options: [
             "Her customers, mostly the public, can reclaim the VAT she charges",
@@ -856,11 +823,7 @@
             "She must file a VAT return every month"
           ],
           answer: [1, 3],
-          wrong: {
-            "0": "Members of the public are not registered and cannot reclaim VAT.",
-            "2": "Pre-registration VAT is reclaimable only within the 4-year (goods still held) and 6-month (services) limits.",
-            "4": "Returns are normally quarterly; monthly returns suit repayment traders."
-          },
+          wrong: { 0: "Members of the public are not registered and cannot reclaim VAT.", 2: "Pre-registration VAT is reclaimable only within the 4-year (goods still held) and 6-month (services) limits.", 4: "Returns are normally quarterly; monthly returns suit repayment traders." },
           why: "A registered trader must charge output VAT, which a public customer bears, and must keep digital records and file under Making Tax Digital.",
           rev: []
         }

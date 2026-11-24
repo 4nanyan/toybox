@@ -1012,7 +1012,7 @@
         "Dunster's results are included only from 1 October 20X6",
         "The goodwill on Dunster is in the closing capital employed",
         "Dunster's revenue is consolidated without its cost of sales",
-        "The one-off deal fees and redundancy costs in operating expenses"
+        "One-off deal and redundancy costs in operating expenses"
       ],
       answer: 3,
       wrong: { 0: "Including six months of a business with the same margins raises revenue and costs together, so the margin does not change.", 1: "Goodwill in capital employed affects ROCE and asset turnover, not the operating margin.", 2: "Each line of the subsidiary is added in full; the unchanged gross margin shows cost of sales came in too." },

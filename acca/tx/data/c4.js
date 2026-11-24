@@ -965,16 +965,11 @@
       rev: ['solve', 'fact']
     },
     {
-      id: "mtq-c4-02",
-      area: "c",
-      o: ["c4a", "c4b", "c4c", "c2c"],
+      id: "mtq-c4-02", area: "c", o: ["c4a", "c4b", "c4c", "c2c"],
       scenario: "Henrike Dalmayne, a UK resident, is an additional rate taxpayer who manages a portfolio of quoted shares. She is married to Oskar, who has no income and has made no disposals. Her dealings in 2025/26 are below; none of the companies is her personal company, and she has made no earlier claims for any relief. Ashvale plc: on 1 March 2012 she bought 6,000 shares for £18,000. On 1 June 2016 Ashvale plc made a 1 for 2 bonus issue. On 10 June 2019 she bought 2,000 shares for £9,000. On 20 August 2025 she sold 5,000 shares for £30,000, and on 5 September 2025 she bought 1,000 shares for £5,600. Belvane plc: on 1 December 2025 she gave 4,000 shares to her son. On that day Belvane plc's shares were quoted at 316p to 324p, and the average of the day's recorded bargains was 321p. Corrin plc: she had owned 10,000 shares, bought in 2015 for £20,000. On 14 January 2026 Dexter plc took over Corrin plc, giving for each Corrin share two Dexter plc ordinary shares, each worth £3 just after the takeover, and £1.50 in cash. Fossway plc: on 2 March 2026 she gave 3,000 shares, which had cost her £7,500, to Oskar; he plans to sell them in 2026/27, using his own annual exempt amount and basic rate band. Henrike has capital losses brought forward of £2,000. She is thinking of selling her Dexter plc shares in 2026/27 and asks how their cost will be found.",
       items: [
         {
-          id: "mtq-c4-02-1",
-          type: "num",
-          marks: 2,
-          diff: 3,
+          id: "mtq-c4-02-1", type: "num", marks: 2, diff: 3,
           stem: "What is Henrike's total chargeable gain on the sale of the 5,000 Ashvale plc shares on 20 August 2025? Give your answer to the nearest £.",
           answer: { value: 14582, dp: 0, unit: "£" },
           steps: [
@@ -987,26 +982,16 @@
           rev: []
         },
         {
-          id: "mtq-c4-02-2",
-          type: "mc",
-          marks: 2,
-          diff: 2,
+          id: "mtq-c4-02-2", type: "mc", marks: 2, diff: 2,
           stem: "What are the deemed disposal proceeds of Henrike's gift of Belvane plc shares?",
           options: ["£12,640", "£12,720", "£12,800", "£12,840"],
           answer: 2,
-          wrong: {
-            "0": "This uses the lower quoted price of 316p; the rule takes the mid-point.",
-            "1": "This adds a quarter of the difference to the lower price, an old rule; the mid-point is used.",
-            "3": "This uses the average of the day's bargains, 321p; for capital gains tax the value is the mid-point of the two quoted prices."
-          },
+          wrong: { 0: "This uses the lower quoted price of 316p; the rule takes the mid-point.", 1: "This adds a quarter of the difference to the lower price, an old rule; the mid-point is used.", 3: "This uses the average of the day's bargains, 321p; for capital gains tax the value is the mid-point of the two quoted prices." },
           why: "A gift is a disposal at market value; quoted shares are valued at the mid-point of the two quoted prices: 316p + 1/2 x 8p = 320p x 4,000 = £12,800.",
           rev: []
         },
         {
-          id: "mtq-c4-02-3",
-          type: "num",
-          marks: 2,
-          diff: 3,
+          id: "mtq-c4-02-3", type: "num", marks: 2, diff: 3,
           stem: "What is Henrike's chargeable gain arising on 14 January 2026 from the takeover of Corrin plc? Give your answer to the nearest £.",
           answer: { value: 11000, dp: 0, unit: "£" },
           steps: [
@@ -1019,26 +1004,16 @@
           rev: []
         },
         {
-          id: "mtq-c4-02-4",
-          type: "mc",
-          marks: 2,
-          diff: 2,
+          id: "mtq-c4-02-4", type: "mc", marks: 2, diff: 2,
           stem: "What will be the cost of Henrike's Dexter plc shares when she sells them in 2026/27?",
           options: ["£16,000", "£20,000", "£60,000", "£4,000"],
           answer: 0,
-          wrong: {
-            "1": "Part of the original £20,000 was used against the cash received in the takeover.",
-            "2": "£60,000 is the market value of the Dexter shares; in a takeover they take over the old shares' cost, not their value.",
-            "3": "£4,000 is the part of the cost used against the cash; the Dexter shares take the rest."
-          },
+          wrong: { 1: "Part of the original £20,000 was used against the cash received in the takeover.", 2: "£60,000 is the market value of the Dexter shares; in a takeover they take over the old shares' cost, not their value.", 3: "£4,000 is the part of the cost used against the cash; the Dexter shares take the rest." },
           why: "The Dexter shares take the Corrin shares' cost less the part used against the cash: £20,000 - £4,000 = £16,000 (£20,000 x £60,000 ÷ £75,000).",
           rev: []
         },
         {
-          id: "mtq-c4-02-5",
-          type: "match",
-          marks: 2,
-          diff: 2,
+          id: "mtq-c4-02-5", type: "match", marks: 2, diff: 2,
           stem: "Are the following statements about the gift of Fossway plc shares to Oskar true or false?",
           rows: [
             "Henrike makes a gain on the gift, worked out at market value",

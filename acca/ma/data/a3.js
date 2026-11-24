@@ -991,6 +991,42 @@
       wrong: { 0: "Cost per unit suits a cost centre and ignores revenue and capital.", 2: "Sales volume suits a revenue centre and ignores costs and capital.", 4: "Headcount says nothing about returns on the capital controlled." },
       why: "An investment centre manager controls profit and capital, so measures setting profit against capital, ROI and residual income, fit best.",
       rev: ["solve", "fact"]
+    },
+    {
+      id: "a3a-16", o: "a3a", type: "mc", marks: 2, diff: 1,
+      stem: "Gareth is the supervisor of the assembly line at Lowther Furniture. He organises the work of twelve assemblers, checks quality and orders parts, but he does not work on any of the chairs himself. How should Gareth's salary be classified in Lowther's cost records?",
+      options: ["Selling and distribution cost","Direct labour","Administration overhead","Production overhead (indirect labour)"],
+      answer: 3,
+      wrong: {"0":"Supervising assembly has nothing to do with selling or delivering.","1":"Direct labour works on the product itself; Gareth does not.","2":"He works in the factory, so his pay is a production cost, not administration."},
+      why: "Labour in the factory that cannot be traced to units, such as supervision, is indirect labour and part of production overhead.",
+      rev: []
+    },
+    {
+      id: "a3b-16", o: "a3b", type: "mc", marks: 2, diff: 1,
+      stem: "Tilly Bakes pays the driver of its delivery van a salary of $2,000 a month plus $0.40 for every delivery made. In a month with no deliveries the driver is still paid the salary. How does the driver's pay behave as the number of deliveries changes?",
+      options: ["Semi-variable","Stepped fixed","Variable","Fixed"],
+      answer: 0,
+      wrong: {"1":"A stepped cost jumps at set activity levels; this one rises a little with every delivery.","2":"A variable cost is nil at nil activity; here the salary is paid regardless.","3":"The pay rises with deliveries, so it is not fixed."},
+      why: "A semi-variable cost has a fixed part ($2,000 a month) and a variable part ($0.40 a delivery), so it rises with activity from a base above nil.",
+      rev: []
+    },
+    {
+      id: "a3e-16", o: "a3e", type: "mc", marks: 2, diff: 2,
+      stem: "Ingrid manages the spa at Jarrow Hotels. She sets the spa's prices, controls its costs and is judged on its profit. Since this year she may also buy new equipment for the spa up to $200,000 without asking head office. Which type of responsibility centre is the spa now?",
+      options: ["Revenue centre","Profit centre","Investment centre","Cost centre"],
+      answer: 2,
+      wrong: {"0":"A revenue centre answers for revenue only, yet Ingrid controls costs too.","1":"It was a profit centre; deciding on capital spending makes it an investment centre.","3":"A cost centre answers for costs only."},
+      why: "A manager who controls revenue, costs and the investment in assets runs an investment centre, judged by measures such as ROI or residual income.",
+      rev: []
+    },
+    {
+      id: "a3b-17", o: "a3b", type: "match", marks: 2, diff: 2,
+      stem: "Are the following statements about cost classification true or false?",
+      rows: ["Factory rent is a direct cost of each unit made","Salespeople's commission is a production cost","A cost that rises in steps as output grows is a variable cost"],
+      cols: ["True","False"],
+      answer: [1,1,1],
+      why: "All three are false. Rent cannot be traced to units, so it is an overhead; commission is a selling cost; a cost rising in steps is stepped fixed, fixed over each range of activity.",
+      rev: []
     }
   ]
 };

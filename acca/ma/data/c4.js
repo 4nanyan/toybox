@@ -249,6 +249,15 @@
       wrong: { 0: "This is true: research, design and development costs are part of the life-cycle cost.", 1: "This is true: a product profitable in its best years may still lose money once all its life costs are counted.", 3: "This is true: the idea fits any project or service with costs spread over several years." },
       why: "Life-cycle costing looks at the whole life of a product rather than separate accounting periods, so reporting profit one year at a time describes traditional reporting, not life-cycle costing.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "c4a-22", o: "c4a", type: "match", marks: 2, diff: 1,
+      stem: "Are the following statements about alternative costing methods true or false?",
+      rows: ["Activity-based costing charges overheads to products using cost drivers","A target cost is the target selling price less the target profit","Life-cycle costing includes costs incurred before production starts"],
+      cols: ["True","False"],
+      answer: [0,0,0],
+      why: "All three are true: ABC absorbs each activity's cost by its driver; target cost = target price - target profit; life-cycle costing covers design and development through to decommissioning.",
+      rev: []
     }
   ],
   mtq: []

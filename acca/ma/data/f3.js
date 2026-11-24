@@ -572,6 +572,24 @@
       answer: [0, 1, 0, 1],
       why: "A hidden bracket of equal strength and a combined cover keep use and esteem value while cutting cost. Glass that cracks and an outdoor light without a seal lose use value, so they fail the test.",
       rev: ['solve', 'fact']
+    },
+    {
+      id: "f3a-16", o: "f3a", type: "mr", marks: 2, diff: 1,
+      stem: "Which TWO of the following are cost reduction rather than cost control?",
+      options: ["Redesigning a product so it uses fewer parts","Investigating variances from standard cost","Keeping each department's spending within budget","Carrying out value analysis of a component"],
+      answer: [0,3],
+      wrong: {"1":"Investigating variances keeps costs to the standard set: cost control.","2":"Holding spending to budget keeps costs at the target level: cost control."},
+      why: "Cost control keeps costs within targets; cost reduction lowers the targets themselves for good, without lowering value.",
+      rev: []
+    },
+    {
+      id: "f3b-16", o: "f3b", type: "match", marks: 2, diff: 1,
+      stem: "Are the following statements about value analysis true or false?",
+      rows: ["It examines what a product's parts do for the customer","It seeks to cut cost without lowering the value to the customer","Esteem value is one of the kinds of value it considers"],
+      cols: ["True","False"],
+      answer: [0,0,0],
+      why: "All three are true: value analysis studies each function, aims to keep value while cutting cost, and considers cost, exchange, use and esteem value.",
+      rev: []
     }
   ],
   mtq: [
